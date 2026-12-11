@@ -34,7 +34,7 @@ export function SharedGameFooter({
   opponent,
   onReact,
   onAsking,
-  mutate,
+  refreshGame,
 }: SharedGameFooterProps) {
   const say = useSpeaker();
   return (
@@ -55,7 +55,7 @@ export function SharedGameFooter({
                 id={detail.id}
                 token={token}
                 moves={state.moves.length}
-                onDone={() => void mutate()}
+                onDone={() => void refreshGame()}
                 /*
                   No refresh of its own here: the board hands itself back the
                   moment it reads the game as over (`useMatchAddress`), and a

@@ -90,9 +90,8 @@ export const SITE_SETTING_SPECS = {
    * `site.test.ts` holds these two to them.
    *
    * The fast one is used only while the player a board waits on is on the site.
-   * Two seconds is its floor because SWR drops an ask made within two seconds
-   * of the last, so a board set faster would say one number and keep another;
-   * fifteen is its ceiling because past that it is no longer the fast one.
+   * The fast setting is bounded to two through fifteen seconds. Two seconds
+   * limits the request rate and fifteen matches the ordinary minimum.
    *
    * The ordinary one is never under fifteen, which is John's standing cost rule
    * ("no client polling faster than about 15 s") and not a number this panel

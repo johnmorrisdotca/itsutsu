@@ -1,5 +1,6 @@
 "use client";
 
+import { useMutation } from "@tanstack/react-query";
 import { useEffect, useState } from "react";
 
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
@@ -10,6 +11,7 @@ import { deadlineFor, isOverdue } from "@/lib/history/deadline";
 import type { GameDetail } from "@/lib/history/gameHistory.types";
 import { useHydrated } from "@/lib/ui/hydrated";
 import { refusalOr } from "@/lib/api/refusalText";
+import type { LiveGameCache } from "./sharedGame.types";
 
 /**
  * The clock on a shared match, and the two courtesies around it.
@@ -30,7 +32,8 @@ export function useMatchClock({
   yourTurn,
   token,
   onError,
-  mutate,
+  updateGame,
+  refreshGame,
 }: {
   detail: GameDetail;
   state: GameState;
@@ -38,8 +41,7 @@ export function useMatchClock({
   yourTurn: boolean;
   token: string | null;
   onError: (said: string | null) => void;
-  mutate: (next?: GameDetail, options?: { revalidate: boolean }) => Promise<unknown>;
-}) {
+} & LiveGameCache) {
   const say = useSpeaker();
   /*
    * A once-a-second tick keeps the countdown honest between polls, and stops
@@ -76,22 +78,26 @@ export function useMatchClock({
   /** Whether claiming ends the game outright or only takes their turn. */
   const endsTheGame = detail.timeoutPenalty === "game" || detail.clockMode === "game";
 
+  const { mutateAsync: sendClockChange } = useMutation({
+    mutationFn: (path: string) => fetch(`/api/games/${detail.id}/${path}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ token }),
+    }),
+  });
+
   /** Asks the server, and takes its answer as the truth rather than guessing. */
   async function ask(path: string, refused: string, refreshOnRefusal: boolean) {
     if (token === null) return;
     onError(null);
-    const response = await fetch(`/api/games/${detail.id}/${path}`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ token }),
-    });
+    const response = await sendClockChange(path);
     if (!response.ok) {
       const said = (await response.json().catch(() => null)) as { error?: string } | null;
       onError(refusalOr(said, say, refused));
-      if (refreshOnRefusal) await mutate();
+      if (refreshOnRefusal) await refreshGame();
       return;
     }
-    await mutate((await response.json()) as GameDetail, { revalidate: false });
+    await updateGame((await response.json()) as GameDetail);
   }
 
   return {

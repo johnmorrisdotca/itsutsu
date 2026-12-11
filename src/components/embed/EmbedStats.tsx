@@ -1,6 +1,6 @@
 "use client";
 
-import useSWR from "swr";
+import { useQuery } from "@tanstack/react-query";
 
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
 import type { Locale } from "@/lib/i18n/i18n.types";
@@ -21,8 +21,8 @@ import { RecordFigure } from "@/components/players/PlayerRecord";
  * It fails quiet. A host page should not sprout an error box because a
  * summary endpoint was slow, so when there is nothing to show, nothing shows.
  */
-const fetcher = async (url: string): Promise<EmbedSummary> => {
-  const response = await fetch(url);
+const fetcher = async (url: string, signal: AbortSignal): Promise<EmbedSummary> => {
+  const response = await fetch(url, { signal });
   if (!response.ok) throw new Error(String(response.status));
   return response.json() as Promise<EmbedSummary>;
 };
@@ -58,15 +58,17 @@ export function EmbedStats({
    * LOADED ONCE, NOT POLLED. This asked every minute for as long as somebody
    * else's page stayed open in front of a reader — sixty function calls an hour
    * per open embed, each a count over every finished game — to refresh a total
-   * nobody watches tick. SWR asks again when the host's tab is shown again
-   * (`revalidateOnFocus`, its default), which is when a newer number can be
-   * read. A hidden tab never asked: that was SWR's default too.
+   * nobody watches tick. The query asks again when the host's tab is shown,
+   * which is when a newer number can be read.
    */
-  const { data } = useSWR<EmbedSummary>(
-    `/api/embed/summary?${query.toString()}`,
-    fetcher,
-    { shouldRetryOnError: false },
-  );
+  const url = `/api/embed/summary?${query.toString()}`;
+  const { data } = useQuery({
+    queryKey: [url],
+    queryFn: ({ signal }) => fetcher(url, signal),
+    staleTime: 2_000,
+    refetchOnWindowFocus: true,
+    retry: false,
+  });
 
   if (data === undefined) return null;
 

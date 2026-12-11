@@ -19,8 +19,8 @@ import { IDLE_STOP_MS } from "./live.constants";
  *
  * When a stir wakes a sleeping board, `onWake` is called at once: a board that
  * has been asleep is out of date, and the reader who just pressed something is
- * about to act on it. SWR's own focus handler may ask in the same moment; its
- * ask is deduplicated against this one, so a return is one request.
+ * about to act on it. The query's focus handler may ask in the same moment.
+ * Both use the same in-flight request.
  *
  * Passive listeners that write a timestamp and nothing else while the board is
  * awake — nothing re-renders on a keypress unless it wakes something.

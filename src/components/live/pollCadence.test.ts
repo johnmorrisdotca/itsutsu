@@ -38,9 +38,8 @@ describe("how often a live board asks what has happened", () => {
     expect(POLL_FAST_MS).toBeLessThan(POLL_MS);
   });
 
-  it("asks fast at a cadence SWR really keeps, which the suite's floor cannot raise", () => {
-    const SWR_DEDUPING_MS = 2_000;
-    expect(POLL_FAST_MS).toBeGreaterThan(SWR_DEDUPING_MS);
+  it("keeps the fast cadence above two seconds and at least as long as the suite floor", () => {
+    expect(POLL_FAST_MS).toBeGreaterThan(2_000);
     expect(POLL_FAST_MS).toBeGreaterThanOrEqual(POLL_RELIEF_FLOOR_MS);
   });
 
@@ -129,15 +128,8 @@ describe("the end-to-end suite's relief on the cadence", () => {
     }
   });
 
-  it("cannot make a board ask faster than SWR would really ask", () => {
-    /*
-     * SWR drops an ask made within its two-second `dedupingInterval` of the
-     * last, so a floor at or under it would have the page state a cadence it
-     * does not keep — which is what a floor of one second did at the suite's
-     * relief of 20, measured by e2e/live-poll-cadence.spec.ts.
-     */
-    const SWR_DEDUPING_MS = 2_000;
-    expect(POLL_RELIEF_FLOOR_MS).toBeGreaterThan(SWR_DEDUPING_MS);
+  it("limits the suite's relief to the polling floor", () => {
+    expect(POLL_RELIEF_FLOOR_MS).toBeGreaterThan(2_000);
     expect(pollEvery({ nodeEnv: "development", relief: "1000" })).toBe(POLL_RELIEF_FLOOR_MS);
     // The suite's own RATE_LIMIT_RELIEF is 20, which the floor holds.
     expect(pollEvery({ nodeEnv: "development", relief: "20" })).toBe(POLL_RELIEF_FLOOR_MS);

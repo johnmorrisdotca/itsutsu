@@ -59,9 +59,8 @@ export const POLL_MS = 15_000;
  * between two present players is about 480 asks from the two boards, where
  * fifteen seconds made 160.
  *
- * Above SWR's two-second dedupe, so the board keeps the cadence it states, and
- * above `POLL_RELIEF_FLOOR_MS`, so the suite's relief can only bring it down
- * to the floor — `pollCadence.test.ts` holds both.
+ * Above `POLL_RELIEF_FLOOR_MS`, so the suite's relief can only bring it down
+ * to the floor, as `pollCadence.test.ts` holds.
  *
  * A DEFAULT, like `POLL_MS`: John again, the same day, "Can we make that an
  * admin site level config tweak? So have a default that admin can change
@@ -119,14 +118,8 @@ export const IDLE_STOP_MS = 6 * 60 * 1000;
  * The fastest the end-to-end suite's relief may make a board ask — see
  * `pollEvery`.
  *
- * Two and a half seconds, not one, and not for the suite's comfort: SWR drops
- * any ask made within its `dedupingInterval` (two seconds) of the last, so a
- * board told to ask every second really asks every two, while saying one. At
- * the suite's relief of 20 that is exactly what happened, and the cadence spec
- * caught the page claiming a number it did not keep. Above the dedupe, the
- * cadence a board states is the cadence it runs — and it is the two and a half
- * seconds the two-seat specs were written against. It holds for either cadence:
- * at the suite's relief both `POLL_MS` and `POLL_FAST_MS` come out at the floor.
+ * Two and a half seconds is the cadence the two-seat specs expect. At the
+ * suite's relief both `POLL_MS` and `POLL_FAST_MS` are reduced to this floor.
  */
 export const POLL_RELIEF_FLOOR_MS = 2_500;
 

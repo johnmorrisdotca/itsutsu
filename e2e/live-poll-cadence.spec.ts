@@ -36,7 +36,7 @@ import { gamesMade, namesPlayedUnder } from "./tidy";
  * that keeps the two-seat specs quick (see `pollEvery`). The production number
  * itself is the unit test's to hold.
  *
- * A hidden tab is made hidden the way the page and SWR read it —
+ * A hidden tab is made hidden the way the page and TanStack Query read it —
  * `visibilityState` and a `visibilitychange` — because a headless browser has
  * no second tab to put in front of this one. Everything else is done as a
  * reader does it: the button is pressed, the key is pressed, the stone is
@@ -75,8 +75,10 @@ async function countPolls(page: Page, path: string) {
     window.fetch = (input: RequestInfo | URL, init?: RequestInit) => {
       const url = new URL(input instanceof Request ? input.url : String(input), location.href);
       const method = (init?.method ?? (input instanceof Request ? input.method : "GET")).toUpperCase();
-      if (method !== "GET" || url.pathname !== ours) return real(input, init);
-      polls.asked += 1;
+      const poll = method === "GET" && url.pathname === ours;
+      const move = method === "POST" && url.pathname === `${ours}/moves`;
+      if (!poll && !move) return real(input, init);
+      if (poll) polls.asked += 1;
       polls.inFlight += 1;
       let open = true;
       const close = () => {
@@ -139,7 +141,13 @@ async function spend(page: Page, ms: number, step = STEP) {
   }
 }
 
-/** Hidden or shown, as the page and SWR both read it. */
+/** Let the query observer publish the answer on the fake clock's next tick. */
+async function publishAnswer(page: Page) {
+  await settle(page);
+  await page.clock.runFor(1);
+}
+
+/** Hidden or shown, as the page and TanStack Query both read it. */
 async function lookAway(page: Page, state: "hidden" | "visible") {
   await page.evaluate((to) => {
     Object.defineProperty(document, "visibilityState", { configurable: true, get: () => to });
@@ -266,6 +274,7 @@ test.describe("how often an open board asks the server", () => {
        */
       await expect(page.getByTestId("idle-modal")).toBeVisible();
       await page.getByTestId("idle-confirm").click();
+      await publishAnswer(page);
       await expect(page.getByTestId("idle-modal")).toHaveCount(0);
       await expect(page.getByRole("button", { name: "D6, White stone" })).toBeVisible();
       await expect(page.getByTestId("live-paused")).toHaveCount(0);
@@ -286,8 +295,8 @@ test.describe("how often an open board asks the server", () => {
       /*
        * A SHORT LOOK AWAY, under the idle window, so nothing has gone to sleep
        * and the only thing that can bring the move in when the tab comes back is
-       * SWR's `revalidateOnFocus`. The clock moves one millisecond, which fires
-       * SWR's deferred focus handler and no poll: a board that caught up by
+       * the query's focus refetch. The clock moves one millisecond to publish
+       * that answer: a board that caught up by
        * waiting for its interval would not show the stone.
        */
       await lookAway(page, "hidden");
@@ -299,7 +308,7 @@ test.describe("how often an open board asks the server", () => {
       console.log(`[cadence] one hidden tab, 2 minutes, ${STEP} ms steps: ${shortHide} requests`);
 
       await lookAway(page, "visible");
-      await page.clock.runFor(1);
+      await publishAnswer(page);
       await expect(page.getByRole("button", { name: "D6, White stone" })).toBeVisible();
       // Soft, so one run reports the short look away and the long one together.
       expect.soft(shortHide, "a hidden tab asked the server").toBe(0);
@@ -317,7 +326,7 @@ test.describe("how often an open board asks the server", () => {
       console.log(`[cadence] one hidden tab, 60 minutes: ${hour} requests`);
 
       await lookAway(page, "visible");
-      await page.clock.runFor(1);
+      await publishAnswer(page);
       await expect(page.getByTestId("reaction-log")).toContainText("👏");
       expect.soft(hour, "a hidden tab asked the server").toBe(0);
       expect.soft(await asked(page), "coming back asked more than once").toBe(away + hour + 1);
@@ -337,6 +346,7 @@ test.describe("how often an open board asks the server", () => {
       const moved = await white.request.post(`/api/games/${game.id}/moves`, { data: { token: game.whiteToken, row: 3, col: 3 } });
       expect(moved.status(), await moved.text()).toBe(201);
       await page.keyboard.press("Shift");
+      await publishAnswer(page);
       await expect(page.getByRole("button", { name: "D6, White stone" })).toBeVisible();
       await expect(page.getByTestId("live-paused")).toHaveCount(0);
       expect(await asked(page)).toBe(asleep + 1);
@@ -353,6 +363,7 @@ test.describe("how often an open board asks the server", () => {
       const before = await asked(page);
 
       await playAt(page, SIZE, 4, 4);
+      await publishAnswer(page);
       await expect(page.getByRole("button", { name: "E5, Black stone" })).toBeVisible();
       // The move's advance has had its say, so the page has finished answering the move.
       await expect(page.getByTestId("nothing-waiting")).toBeVisible();

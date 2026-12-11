@@ -418,7 +418,7 @@ describe("the live board's two intervals", () => {
     expect(acceptSiteSetting("livePollOrdinary", "14")).toEqual({ ok: false, problem: expect.stringContaining("15 to 60") });
   });
 
-  it("never lets the fast board ask inside SWR's two-second dedupe", () => {
+  it("keeps the fast setting at two seconds or longer", () => {
     expect(SITE_SETTING_SPECS.livePollFast.min).toBeGreaterThanOrEqual(2);
     expect(acceptSiteSetting("livePollFast", "1").ok).toBe(false);
   });

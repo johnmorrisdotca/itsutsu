@@ -97,7 +97,7 @@ export function SharedGame({
     () => readQuiet(initial.id),
     () => false,
   );
-  const { game: detail, mutate, paused, resume, pollEvery, hurrying, asking, answeredAt } = useLiveGame(initial, seat, poll);
+  const { game: detail, postMove, updateGame, refreshGame, paused, resume, pollEvery, hurrying, asking, answeredAt } = useLiveGame(initial, seat, poll);
   const state = settleFromRecord(replayGame(detail), detail);
   // Which way up, and a Reversi board's felt: this reader's own, reaching neither the game nor the other seat.
   const { board, turned, chooseFelt } = useSharedBoard(initial.id, appearance, state.settings, seat);
@@ -130,7 +130,7 @@ export function SharedGame({
   const { hand, rotate, flip, toggleSingle } = usePieceHand(state);
   const choosesColour = VARIANT_SPECS[state.settings.variant].anyColour;
   // The colour this reader's seat chose for its pieces, asked on its first move and changeable after (`SeatColourChooser`).
-  const seatColour = { gameId: initial.id, seat, token, colours: detail.colours, appearance: board, state, yourTurn, saves: keepsColour, onChanged: (colours: GameDetail["colours"]) => void mutate((now) => (now === undefined ? now : { ...now, colours }), { revalidate: false }) };
+  const seatColour = { gameId: initial.id, seat, token, colours: detail.colours, appearance: board, state, yourTurn, saves: keepsColour, onChanged: (colours: GameDetail["colours"]) => void updateGame((now) => now === undefined ? now : { ...now, colours }) };
   const [placing, setPlacing] = useState<Stone>(STONES.black);
 
   // A move played is a board finished with, so long as the turn actually ended
@@ -202,22 +202,17 @@ export function SharedGame({
      * response exactly as before. Claiming it and then failing to post would
      * leave the game waiting for a move nobody is working on.
      */
-    const response = await fetch(`/api/games/${detail.id}/moves`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ token, ...body, ...(bot.answering ? { botReply: true } : {}) }),
-    });
-
+    const response = await postMove({ token, ...body, ...(bot.answering ? { botReply: true } : {}) });
     if (!response.ok) {
       const payload = (await response.json().catch(() => null)) as {
         error?: string;
       } | null;
       setError(refusalText(payload, say, "live.moveCouldNotBePlayed"));
-      await mutate();
+      await refreshGame();
       return;
     }
     const after = (await response.json()) as GameDetail;
-    await mutate(after, { revalidate: false });
+    await updateGame(after);
     await advance(after, seat);
   }
 
@@ -325,7 +320,7 @@ export function SharedGame({
     token,
     ignoring,
     quiet,
-    mutate,
+    updateGame,
   });
 
   /*
@@ -388,7 +383,8 @@ export function SharedGame({
         yourTurn={yourTurn}
         token={token}
         onError={setError}
-        mutate={mutate}
+        updateGame={updateGame}
+        refreshGame={refreshGame}
       />
       </div>
 
@@ -483,7 +479,7 @@ export function SharedGame({
         opponent={opponent}
         onReact={react}
         onAsking={whileAsking}
-        mutate={mutate}
+        refreshGame={refreshGame}
       />
       <ReactionLog reactions={shown} />
       </div>

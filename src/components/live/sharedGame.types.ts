@@ -1,5 +1,4 @@
 import type { ComponentProps } from "react";
-import type { KeyedMutator } from "swr";
 
 import type { Appearance } from "@/components/board/board.types";
 import type { AfterMove, MoveConfirm } from "@/lib/preferences/turnFlow";
@@ -9,6 +8,11 @@ import type { GameDetail } from "@/lib/history/gameHistory.types";
 import type { LiveBoardIntervals } from "@/lib/site/site.types";
 
 import type { ReactionBar } from "./Reactions";
+
+export type LiveGameCache = {
+  updateGame: (next: GameDetail | ((before: GameDetail | undefined) => GameDetail | undefined)) => Promise<void>;
+  refreshGame: () => Promise<void>;
+};
 
 /**
  * The shapes a shared board and the parts around it are handed.
@@ -100,7 +104,7 @@ export type SharedGameFooterProps = {
   opponent: NonNullable<SharedGameProps["opponent"]> | null;
   onReact: ComponentProps<typeof ReactionBar>["onSend"];
   onAsking: NonNullable<ComponentProps<typeof ResignButton>["onAsking"]>;
-  mutate: KeyedMutator<GameDetail>;
+  refreshGame: LiveGameCache["refreshGame"];
 };
 
 /** The two answers that decide how a turn feels; see `lib/preferences/turnFlow.ts`. */

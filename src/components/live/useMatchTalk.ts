@@ -1,9 +1,12 @@
 "use client";
 
+import { useMutation } from "@tanstack/react-query";
+
 import { otherStone } from "@/lib/gomoku/engine";
 import type { Stone } from "@/lib/gomoku/gomoku.types";
 import type { GameDetail, GameReaction } from "@/lib/history/gameHistory.types";
 import type { ReactionEmoji } from "@/lib/history/reactions.constants";
+import type { LiveGameCache } from "./sharedGame.types";
 
 /**
  * What is said in a match, and who hears it.
@@ -23,7 +26,7 @@ export function useMatchTalk({
   token,
   ignoring,
   quiet,
-  mutate,
+  updateGame,
 }: {
   detail: GameDetail;
   seat: Stone | null;
@@ -32,11 +35,19 @@ export function useMatchTalk({
   ignoring: readonly string[];
   /** Whether this one game is muted, which is a thing a watcher cannot do. */
   quiet: boolean;
-  mutate: (next?: GameDetail, options?: { revalidate: boolean }) => Promise<unknown>;
+  updateGame: LiveGameCache["updateGame"];
 }): {
   shown: GameReaction[];
   say: (emoji: ReactionEmoji, moveNumber: number | null, text: string | null) => Promise<void>;
 } {
+  const { mutateAsync: sendReaction } = useMutation({
+    mutationFn: (reaction: { emoji: ReactionEmoji; moveNumber: number | null; text: string | null }) =>
+      fetch(`/api/games/${detail.id}/reactions`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ token, ...reaction }),
+      }),
+  });
   const silenced = new Set<string>(ignoring);
   if (quiet && seat !== null) silenced.add(otherStone(seat));
 
@@ -44,15 +55,11 @@ export function useMatchTalk({
     shown: (detail.reactions ?? []).filter((reaction) => !silenced.has(reaction.stone)),
     say: async (emoji, moveNumber, text) => {
       if (token === null) return;
-      const response = await fetch(`/api/games/${detail.id}/reactions`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ token, emoji, moveNumber, text }),
-      });
+      const response = await sendReaction({ emoji, moveNumber, text });
       // A word that did not arrive is not worth interrupting a game over; the
       // next poll brings the truth either way.
       if (response.ok) {
-        await mutate((await response.json()) as GameDetail, { revalidate: false });
+        await updateGame((await response.json()) as GameDetail);
       }
     },
   };

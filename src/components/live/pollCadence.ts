@@ -31,8 +31,8 @@ import { POLL_FAST_MS, POLL_MS, POLL_RELIEF_FLOOR_MS } from "./live.constants";
  * its own and the page gets the real one. Through the config's `env` rather
  * than a variable of its own, so no `.env` anywhere needs a new line; Next
  * writes the value into the bundle at build time, and at the suite's relief
- * of 20 the floor holds the board at two and a half seconds, above SWR's own
- * two-second dedupe (`POLL_RELIEF_FLOOR_MS`). Both cadences are divided and
+ * of 20 the floor holds the board at two and a half seconds
+ * (`POLL_RELIEF_FLOOR_MS`). Both cadences are divided and
  * floored the same way, so at the suite's relief they are both the floor.
  */
 export function pollEvery(
@@ -95,10 +95,10 @@ export function waitingOnSomebodyHere({
  * than by a browser; `e2e/live-poll-cadence.spec.ts` counts what a browser
  * actually sends.
  *
- * Zero is SWR's own word for "do not poll", and it means exactly that here: a
+ * Zero disables the poll: a
  * finished game, a board asleep, or a tab nobody is looking at. A hidden tab
  * does not ask at all any more — not slowly, not for a while. Nobody is reading
- * it, and `revalidateOnFocus` fetches the moment somebody does, so the board a
+ * it, and the query refetches on focus, so the board a
  * person comes back to is current either way. Otherwise it is `fast` while the
  * player it waits on is here, and `every` when not.
  */

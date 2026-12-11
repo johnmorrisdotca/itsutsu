@@ -110,7 +110,7 @@ over it, so a row without a board to draw does not compile.
 
 The live two-player board's cadence, reused rather than rewritten:
 `pollInterval`, `pollEvery`, `POLL_MS`, `POLL_FAST_MS`, `useBoardAwake` and
-`IDLE_STOP_MS` from `src/components/live/`. `useOnlineTable` hands them to SWR
+`IDLE_STOP_MS` from `src/components/live/`. `useOnlineTable` hands them to TanStack Query
 exactly as `useLiveGame` does.
 
 - **The ordinary cadence on your own turn**, as the live board keeps: nobody
@@ -123,7 +123,7 @@ exactly as `useLiveGame` does.
   the last two minutes (`PRESENT_WITHIN_MS`). Never for a computer's seat, an
   open seat, or a member under 13 (whose presence is never shown). The page
   says which on `data-poll-hurrying`.
-- **Never from a hidden tab** (`refreshWhenHidden: false`; SWR asks on focus),
+- **Never from a hidden tab** (`refetchIntervalInBackground: false`, with a refetch on focus),
   and **not at all after six minutes with nothing happening** (`IDLE_STOP_MS`),
   until a press, a key, focus or the tab being shown wakes it.
 - **A poll is one indexed read** — `GET /api/tables/<id>` reads the version,
@@ -133,8 +133,8 @@ exactly as `useLiveGame` does.
   reader is stamped as seen (`touchMemberFromPoll`), as the live board does.
   Only a changed table reads the seats and names and sends the table (a few
   hundred bytes of state).
-- **One server call per page view**: the table page renders the table on the
-  server, and SWR starts from it (`fallbackData`) without asking again.
+- **The table is visible on first paint.** The page renders it on the server
+  and supplies `initialData`. The query checks for a newer version on mount.
 - **No held connections, no timers on the server, nothing replayed per poll.**
 
 So one open table costs at most 4 polls a minute (15 s) — 20 (3 s) only while

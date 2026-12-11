@@ -1,6 +1,6 @@
 "use client";
 
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { focusManager, QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { useState, type ReactNode } from "react";
 
 import { registerJaText } from "@/lib/i18n/jaRegistry";
@@ -8,6 +8,21 @@ import type { Locale } from "@/lib/i18n/i18n.types";
 import type { JaText } from "@/lib/i18n/jaText.types";
 
 import { LocaleProvider } from "./LocaleProvider";
+
+// Live queries also catch up when the window regains focus without being hidden.
+if (typeof window !== "undefined") {
+  focusManager.setEventListener((notify) => {
+    const shown = () => {
+      if (document.visibilityState !== "hidden") notify();
+    };
+    document.addEventListener("visibilitychange", shown);
+    window.addEventListener("focus", shown);
+    return () => {
+      document.removeEventListener("visibilitychange", shown);
+      window.removeEventListener("focus", shown);
+    };
+  });
+}
 
 /**
  * THE ROOT OF EVERY PAGE, WHATEVER THE READER'S LANGUAGE, AND THE ONLY WAY A
@@ -46,6 +61,8 @@ export function JaLocale({ locale, text, children }: { locale: Locale; text?: Ja
           refetchOnWindowFocus: false,
           retry: 1,
         },
+        // A submitted action keeps its immediate network failure instead of replaying on reconnect.
+        mutations: { networkMode: "always" },
       },
     }),
   );

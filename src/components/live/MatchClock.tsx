@@ -1,7 +1,5 @@
 "use client";
 
-import type { KeyedMutator } from "swr";
-
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
 import { gameCopy } from "@/components/game/game.constants";
 import { stoneName } from "@/lib/gomoku/seatWords";
@@ -16,6 +14,7 @@ import { describeRemaining } from "@/lib/history/deadline";
 import type { Speaker } from "@/lib/i18n/i18n";
 import { FORFEITS_TO_LOSE } from "@/lib/history/moveTime.constants";
 import type { GameDetail } from "@/lib/history/gameHistory.types";
+import type { LiveGameCache } from "./sharedGame.types";
 import { useMatchClock } from "./useMatchClock";
 
 /**
@@ -37,7 +36,8 @@ export function MatchClock({
   yourTurn,
   token,
   onError,
-  mutate,
+  updateGame,
+  refreshGame,
 }: {
   detail: GameDetail;
   state: GameState;
@@ -45,8 +45,7 @@ export function MatchClock({
   yourTurn: boolean;
   token: string | null;
   onError: (message: string | null) => void;
-  mutate: KeyedMutator<GameDetail>;
-}) {
+} & LiveGameCache) {
   const say = useSpeaker();
   const GAME_COPY = gameCopy(say);
   const { deadline, now, overdue, canClaim, endsTheGame, give, claim } = useMatchClock({
@@ -56,7 +55,8 @@ export function MatchClock({
     yourTurn,
     token,
     onError,
-    mutate,
+    updateGame,
+    refreshGame,
   });
 
   return (

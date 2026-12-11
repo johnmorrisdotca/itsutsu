@@ -1,5 +1,6 @@
 "use client";
 
+import { useMutation } from "@tanstack/react-query";
 import { useRouter } from "next/navigation";
 import { ResultMark } from "@/components/game/ResultMark";
 import { RESULT_MARKS } from "@/components/game/resultMark.constants";
@@ -47,7 +48,7 @@ export function OnlineTable({ initial, appearance, intervals, gameHref, gameLabe
   const ONLINE_COPY = onlineWords(say.locale);
   const hydrated = useHydrated();
   const router = useRouter();
-  const { view, mutate, paused, resume, hurrying, every } = useOnlineTable(initial, intervals);
+  const { view, updateTable, refreshTable, paused, resume, hurrying, every } = useOnlineTable(initial, intervals);
   const rules = onlineRulesOf(view.game);
   const shown = ONLINE_VIEWS[view.game];
   const names = view.seats.map((seat) => seat.name).join("\n");
@@ -59,20 +60,24 @@ export function OnlineTable({ initial, appearance, intervals, gameHref, gameLabe
   const [problem, setProblem] = useState<string | null>(null);
   const [confirming, setConfirming] = useState<"leave" | "end" | null>(null);
 
+  const { mutateAsync: postMove } = useMutation({
+    mutationFn: ({ move, seat }: { move: unknown; seat: number }) => fetch(`/api/tables/${view.id}/moves`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ moves: view.moveCount, seat, move }),
+    }),
+  });
+
   const send = useCallback(
     async (move: unknown, seat: number) => {
       setSending(true);
       setProblem(null);
       try {
-        const answer = await fetch(`/api/tables/${view.id}/moves`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ moves: view.moveCount, seat, move }),
-        });
+        const answer = await postMove({ move, seat });
         const body = (await answer.json().catch(() => null)) as (OnlineTableView & { error?: string; table?: OnlineTableView | null }) | null;
-        if (answer.ok && body !== null) await mutate(body, { revalidate: false });
+        if (answer.ok && body !== null) await updateTable(body);
         else {
-          if (body?.table) await mutate(body.table, { revalidate: false });
+          if (body?.table) await updateTable(body.table);
           setProblem(refusalOr(body, say, ONLINE_COPY.couldNotStart));
         }
       } catch {
@@ -81,7 +86,7 @@ export function OnlineTable({ initial, appearance, intervals, gameHref, gameLabe
         setSending(false);
       }
     },
-    [view.id, view.moveCount, mutate, ONLINE_COPY.couldNotStart, say],
+    [postMove, updateTable, ONLINE_COPY.couldNotStart, say],
   );
   const { thinking } = useComputerTurn({ view, rules, send, sending });
 
@@ -95,7 +100,7 @@ export function OnlineTable({ initial, appearance, intervals, gameHref, gameLabe
       return;
     }
     if (what === "leave") router.push("/play");
-    else await mutate();
+    else await refreshTable();
   };
 
   const playing = view.status === ONLINE_STATUS.playing;
@@ -119,7 +124,7 @@ export function OnlineTable({ initial, appearance, intervals, gameHref, gameLabe
   const colours = view.seats.map((one) => one.colour);
   const chooseColour = async (_seat: number, colour: PieceColour | null) => {
     const response = await fetch(`/api/tables/${view.id}/colour`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ colour }) });
-    if (response.ok) void mutate();
+    if (response.ok) void refreshTable();
   };
 
   // What the board's column holds, whichever way it is laid out.

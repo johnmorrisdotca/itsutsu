@@ -1,6 +1,6 @@
 "use client";
 
-import useSWR from "swr";
+import { useQuery } from "@tanstack/react-query";
 
 import { PANEL_CLASS } from "@/components/ui/ui.constants";
 import type { GameDetail } from "@/lib/history/gameHistory.types";
@@ -18,7 +18,7 @@ import { VisualMoves } from "./VisualMoves";
  * board hears of, from either side, reaches this list through that one cache.
  */
 export function LiveMovesPanel({ initial }: { initial: GameDetail }) {
-  const { data } = useSWR<GameDetail>(`/api/games/${initial.id}`, null, { fallbackData: initial });
+  const { data } = useQuery<GameDetail>({ queryKey: [`/api/games/${initial.id}`], enabled: false });
   return (
     <div className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="live-moves-panel">
       <LiveMoves detail={data ?? initial} />

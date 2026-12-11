@@ -1,14 +1,15 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
-import useSWR, { type KeyedMutator } from "swr";
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 
 import type { Stone } from "@/lib/gomoku/gomoku.types";
 import { replayGame } from "@/lib/gomoku/replay";
-import type { GameDetail, SeatsHere } from "@/lib/history/gameHistory.types";
+import type { GameDetail } from "@/lib/history/gameHistory.types";
 import type { LiveBoardIntervals } from "@/lib/site/site.types";
 import { pollEvery, pollInterval, waitingOnSomebodyHere } from "./pollCadence";
 import { useBoardAwake } from "./useBoardAwake";
+import type { LiveGameCache } from "./sharedGame.types";
 
 /**
  * Keeping a board current, at a price the site can pay.
@@ -22,7 +23,7 @@ import { useBoardAwake } from "./useBoardAwake";
  *  - every `POLL_MS` (fifteen seconds) while somebody is looking at it, and
  *    every `POLL_FAST_MS` (three) while the player it is waiting on is on the
  *    site — John's one exception, see `POLL_FAST_MS`;
- *  - never from a hidden tab — `revalidateOnFocus` asks the moment it is shown;
+ *  - never from a hidden tab — focus brings it up to date when shown;
  *  - not at all once `IDLE_STOP_MS` pass with nothing happening, on the board
  *    or from the reader, until a press, a key, focus or the tab being shown
  *    wakes it and it asks at once;
@@ -37,12 +38,6 @@ import { useBoardAwake } from "./useBoardAwake";
  * with their reasons, the choice between them is `pollInterval`, and
  * `e2e/live-poll-cadence.spec.ts` counts what a browser really sends.
  */
-
-const fetcher = async (url: string): Promise<GameDetail> => {
-  const response = await fetch(url);
-  if (!response.ok) throw new Error(`load failed: ${response.status}`);
-  return response.json();
-};
 
 function subscribeVisibility(onChange: () => void): () => void {
   document.addEventListener("visibilitychange", onChange);
@@ -74,9 +69,9 @@ export function useLiveGame(
   initial: GameDetail,
   seat: Stone | null,
   intervals: LiveBoardIntervals,
-): {
+): LiveGameCache & {
   game: GameDetail;
-  mutate: KeyedMutator<GameDetail>;
+  postMove: (body: Record<string, unknown>) => Promise<Response>;
   /** The game is in play and the board has stopped asking for want of anything happening. */
   paused: boolean;
   /** Wakes a paused board, which asks at once. */
@@ -89,28 +84,20 @@ export function useLiveGame(
   /** Whether that is the fast cadence, because the player it waits on is here. */
   hurrying: boolean;
 } {
-  const [polling, setPolling] = useState(initial.status === "active");
+  const queryClient = useQueryClient();
+  const url = `/api/games/${initial.id}`;
+  const queryKey = useMemo(() => [url], [url]);
   const visible = usePageVisible();
   const every = pollEvery(undefined, intervals.ordinaryMs);
   const fast = pollEvery(undefined, intervals.fastMs);
   /*
-   * WHO IS HERE, AS LAST SAID. Only the polled answer carries it; a move's own
-   * answer, a clock's and a remark's go into the cache without it, and nobody
-   * left because somebody moved. So it is kept from the last answer that said,
-   * rather than read off whatever the cache holds — and null until one has,
-   * which asks at the ordinary cadence.
-   */
-  const [here, setHere] = useState<SeatsHere | null>(initial.here ?? null);
-  /*
    * Whether this board is waiting on somebody who is here — decided below from
-   * the game SWR hands back, and held here because the cadence has to be handed
-   * to SWR before that game is. See the end of the hook.
+   * the game in the cache, and held here so each answer is replayed once.
    */
   const [otherHere, setOtherHere] = useState(false);
 
   /*
-   * Waking asks at once, through SWR's own mutate — which does not exist until
-   * `useSWR` below has run, so the wake reaches it through a ref.
+   * Waking asks at once. It shares any fetch already started by focus.
    */
   const refetch = useRef<() => void>(() => {});
   const onWake = useCallback(() => refetch.current(), []);
@@ -118,65 +105,92 @@ export function useLiveGame(
 
   /*
    * WHEN THE LAST ANSWER ARRIVED, so the page can say when the next ask is
-   * due. `useSWR`'s `refreshInterval` is a timer nothing outside can read, so
-   * the moment of each answer is written down in `onSuccess` and the countdown
+   * due. The moment of each server answer is recorded by the query function
+   * before publishing it to the cache, and the countdown
    * is arithmetic on it — client-side only, no request of its own, and no
    * React state: a state update a second changed how often the board asked
    * under the cadence spec's fake clock, which is the one thing a countdown
    * to the next ask must not do.
    */
   const answeredAt = useRef<number>(0);
-  const interval = pollInterval({ polling, awake, visible, otherHere, every, fast });
-  const { data, mutate } = useSWR(`/api/games/${initial.id}`, fetcher, {
-    fallbackData: initial,
-    refreshInterval: interval,
-    onSuccess: (latest) => {
-      setPolling(latest.status === "active");
-      const said = latest.here;
-      if (said !== undefined) setHere((was) => (was?.black === said.black && was?.white === said.white ? was : said));
-      // The moment of this answer, for the countdown to the next ask. A ref, not state: nothing re-renders for it.
-      answeredAt.current = clockNow();
+  const { data: game, refetch: fetchGame } = useQuery({
+    queryKey,
+    queryFn: async ({ signal }): Promise<GameDetail> => {
+      const response = await fetch(url, { signal });
+      if (!response.ok) throw new Error(`load failed: ${response.status}`);
+      const latest = (await response.json()) as GameDetail;
+      if (!signal.aborted) answeredAt.current = clockNow();
+      return latest;
     },
-    refreshWhenHidden: false,
-    revalidateOnFocus: true,
+    initialData: initial,
+    staleTime: 2_000,
+    refetchOnMount: "always",
+    refetchOnWindowFocus: true,
+    refetchInterval: (query) => pollInterval({
+      polling: query.state.data?.status === "active",
+      awake, visible, otherHere, every, fast,
+    }),
+    refetchIntervalInBackground: false,
+  });
+  const { mutateAsync: postMove } = useMutation({
+    mutationFn: (body: Record<string, unknown>) => fetch(`${url}/moves`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    }),
   });
 
   useEffect(() => {
-    refetch.current = () => void mutate();
-  }, [mutate]);
+    refetch.current = () => void fetchGame({ cancelRefetch: false });
+  }, [fetchGame]);
+
+  const refreshGame = useCallback(
+    () => queryClient.invalidateQueries({ queryKey, exact: true }),
+    [queryClient, queryKey],
+  );
+  const updateGame = useCallback<LiveGameCache["updateGame"]>(async (update) => {
+    // An in-flight GET may have read the board before the write landed.
+    await queryClient.cancelQueries({ queryKey, exact: true });
+    queryClient.setQueryData<GameDetail>(queryKey, (before) => {
+      const next = typeof update === "function" ? update(before) : update;
+      // A move, clock change or reaction does not report who is here.
+      return next && next.here === undefined && before?.here !== undefined
+        ? { ...next, here: before.here }
+        : next;
+    });
+  }, [queryClient, queryKey]);
 
   /*
    * ANY CHANGE ON THE BOARD KEEPS IT AWAKE — a move from either side, a
    * reaction, an offer, the clock, a name — however it arrived. A board that is
    * changing is never put to sleep.
    *
-   * A change in CONTENT, not in the object. SWR usually hands back the same
+   * A change in CONTENT, not in the object. The cache usually hands back the same
    * object for an identical answer, and this used to trust that; but a new
    * object with the same game in it arrived at the very moment a board fell
    * asleep once the picture of every position was drawn beside it by itself,
    * and each one woke the board again — polling for the whole hour the idle
    * rule exists to stop. So the game is compared by what it says. The string
-   * is a few kilobytes, made only when SWR hands over a new object.
+   * is a few kilobytes, made only when the cache hands over a new object.
    *
    * WHO IS HERE IS LEFT OUT. Somebody arriving or leaving is not something
    * happening on the board, and a player who dips in and out of the site must
    * not keep their opponent's board awake past `IDLE_STOP_MS`.
    */
-  const content = useMemo(() => JSON.stringify(data === undefined ? null : { ...data, here: null }), [data]);
+  const content = useMemo(() => JSON.stringify({ ...game, here: null }), [game]);
   useEffect(() => {
     stir();
   }, [content, stir]);
 
-  const game = data ?? initial;
   /*
-   * WHOSE TURN IT IS, from the engine, once per game SWR hands over. Any answer
+   * WHOSE TURN IT IS, from the engine, once per cached game. Any answer
    * can change it — the other seat's move from a poll, or the reader's own from
    * the move's answer — and the reader's own move is exactly when the board
    * starts waiting on somebody, so it is read off whatever the cache now holds.
    */
   const toPlay = useMemo(() => replayGame(game).toPlay, [game]);
   const waiting = waitingOnSomebodyHere({
-    here,
+    here: game.here ?? null,
     toPlay,
     seat,
     blackMemberId: game.blackMemberId,
@@ -184,7 +198,7 @@ export function useLiveGame(
   });
   /*
    * Handed back to the state the cadence above was worked out from: React
-   * renders again at once, before anything is committed, so SWR is given the
+   * renders again at once, before anything is committed, so the query gets the
    * new cadence in the same moment the game that changed it arrives — rather
    * than finishing a fifteen-second wait it started before the reader moved.
    */
@@ -192,9 +206,13 @@ export function useLiveGame(
 
   // A stable getter, so the countdown can read the moment without anything re-rendering.
   const readAnsweredAt = useCallback(() => answeredAt.current, []);
+  const polling = game.status === "active";
+  const interval = pollInterval({ polling, awake, visible, otherHere, every, fast });
   return {
     game,
-    mutate,
+    postMove,
+    updateGame,
+    refreshGame,
     paused: polling && !awake,
     resume: stir,
     pollEvery: otherHere ? fast : every,
@@ -205,7 +223,7 @@ export function useLiveGame(
   };
 }
 
-/** The clock, read from a callback — outside render, whatever the linter takes an inline callback for. */
+/** The reply's timestamp is read in the query function, after the network response arrives. */
 function clockNow(): number {
   return Date.now();
 }
