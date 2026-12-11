@@ -1,4 +1,5 @@
 import { redirect, notFound } from "next/navigation";
+import { headers } from "next/headers";
 
 import { GameDefaultsForm } from "@/components/mine/GameDefaultsForm";
 import { KEEP_FINISHED_DEFAULT } from "@/lib/history/retention";
@@ -22,12 +23,11 @@ import { ProfileForm, type ProfileFields } from "@/components/mine/ProfileForm";
 import { SettingsForm } from "@/components/mine/SettingsForm";
 import { RemoveAccount } from "@/components/mine/RemoveAccount";
 import { WhatWeHold } from "@/components/mine/WhatWeHold";
-import { signedInRecently } from "@/lib/auth/removeAccountRules";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { Tabs } from "@/components/ui/Tabs";
 import { currentMemberRow, currentSession } from "@/lib/auth/currentSession";
 import { fetchProfile } from "@/lib/auth/members";
-import { isGoogleAuthConfigured } from "@/lib/auth/google";
+import { hasFreshGoogleSignIn, isGoogleAuthConfigured } from "@/lib/auth/google";
 import { PLAYER_SESSION_DAYS } from "@/lib/auth/session";
 import { gameDefaultsFrom } from "@/components/game/gameDefaults";
 import { phraseStatus } from "@/lib/phrase/phraseStore";
@@ -256,7 +256,7 @@ export default async function MePage({ searchParams }: PageProps<"/me">) {
                 />
                 {/* What we keep, then the way to have none of it kept: the privacy page's promise, as two panels (PRIV-04). */}
                 {member !== null ? <WhatWeHold member={member} band={band} consented={age.consented} /> : null}
-                <RemoveAccount name={name} google={Boolean(member?.email)} fresh={signedInRecently(me)} />
+                <RemoveAccount name={name} google={Boolean(row.email)} fresh={!row.email || await hasFreshGoogleSignIn(row.email, await headers())} />
               </div>
             ) : null}
 

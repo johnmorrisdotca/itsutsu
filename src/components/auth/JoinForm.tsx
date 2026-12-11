@@ -1,9 +1,7 @@
 "use client";
 
-import Link from "@/components/ui/Link";
 import { useRouter } from "next/navigation";
 import { useQueryClient } from "@tanstack/react-query";
-import { signIn } from "next-auth/react";
 import { useId, useState, type FormEvent } from "react";
 
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
@@ -17,6 +15,7 @@ import {
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import { CODE_WORDS } from "@/lib/invite/inviteCode";
 import type { RegistrationMode } from "@/lib/site/site.types";
+import { authClient } from "@/lib/auth/googleClient";
 import { safeDestination } from "@/lib/auth/redirect";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 import { refusalText } from "@/lib/api/refusalText";
@@ -99,6 +98,33 @@ export function JoinForm({
   // door, which always has its own fields.
   const showSubmit =
     mode === "admin" || (!shut && (!googleReady || pending !== null || showInviteCode));
+
+  async function startGoogle() {
+    setError(null);
+    try {
+      const { error } = await authClient.signIn.social({
+        provider: "google",
+        callbackURL: `/api/session/google?next=${encodeURIComponent(next)}`,
+      });
+      if (error) setError(say.say("auth.join.googleFailed", { error: error.code ?? String(error.status) }));
+    } catch {
+      setError(say.say("auth.join.unreachable"));
+    }
+  }
+
+  async function clearPendingGoogle() {
+    setError(null);
+    try {
+      const { error } = await authClient.signOut();
+      if (error) {
+        setError(say.say("auth.join.googleFailed", { error: error.code ?? String(error.status) }));
+        return;
+      }
+      router.refresh();
+    } catch {
+      setError(say.say("auth.join.unreachable"));
+    }
+  }
 
   async function submit(event: FormEvent) {
     event.preventDefault();
@@ -192,8 +218,7 @@ export function JoinForm({
         <>
           <button
             type="button"
-            // NextAuth starts sign-in from a POST with its CSRF token; a plain link only bounces back here.
-            onClick={() => void signIn("google", { callbackUrl: `/api/session/google?next=${next}` })}
+            onClick={() => void startGoogle()}
             className={`${BUTTON_BASE} ${BUTTON_STRONG} w-full py-2`}
             data-testid="google-signin"
             data-next={next}
@@ -295,9 +320,9 @@ export function JoinForm({
             {busy ? say.say("auth.join.checking") : say.say("auth.join.enter")}
           </button>
           {pending !== null ? (
-            <Link href="/api/auth/signout" className="text-xs text-muted underline underline-offset-4">
+            <button type="button" onClick={() => void clearPendingGoogle()} className="text-xs text-muted underline underline-offset-4">
               {say.say("auth.join.notYou")}
-            </Link>
+            </button>
           ) : null}
         </div>
       ) : null}

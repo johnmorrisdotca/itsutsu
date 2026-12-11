@@ -25,7 +25,7 @@ through Prisma. Vercel runs it; GitHub Actions checks, builds and deploys it.
    │          ▼                 ▼                    ▼                  ▼
    │    Neon Postgres     Sumilabu              Resend             Google
    │    (Prisma)          (task board,          (email: invites,   (sign-in,
-   │                       site settings)        your-turn notes)   via next-auth)
+   │                       site settings)        your-turn notes)   via Better Auth)
    │
    └─ in the browser: the engine, the one-screen board, and the computer
       players' thinking (a web worker)
@@ -55,9 +55,10 @@ Three services beyond the database:
   one sender (`src/lib/mail/sendMail.ts`) and caps kept in the database
   (`EmailSendCount`): fifty a day and a thousand a month for the site, five a
   day per member. `docs/email.md` has the detail.
-- **Google** proves a member's address at sign-in, through next-auth
-  (`src/lib/auth/google.ts`). It proves identity only; membership is decided
-  here.
+- **Google** proves a member's address at sign-in through Better Auth
+  (`src/lib/auth/google.ts`). Better Auth keeps its OAuth state and session in
+  cookies, with no database adapter. `/api/session/google` decides membership
+  and issues the site's own session. Google returns to `/api/auth/callback/google`.
 
 ## Code layout
 
@@ -231,7 +232,7 @@ The main endpoints:
 | A shared game | `.../moves`, `.../settings`, `.../sit`, `.../sit-as`, `.../resign`, `.../cancel`, `.../timeout`, `.../time`, `.../reactions`, `.../applause`, `.../verdict`, `.../hide`, `.../offer/{accept,decline,withdraw}` under `/api/games/[id]` |
 | Players | `/api/players`, `/api/members`, `/api/members/[id]/endings`, `/api/ladder` |
 | Me | `/api/me`, `/api/me/phrase`, `/api/me/phrase/draw`, `/api/buddies`, `/api/ignores`, `/api/messages` |
-| Getting in | `/api/session`, `/api/session/google`, `/api/auth/[...nextauth]`, `/api/invites` (operator), `/api/invites/mine` (a member inviting a friend), `/api/invites/[code]` |
+| Getting in | `/api/session`, `/api/session/google`, `/api/auth/[...all]`, `/api/invites` (operator), `/api/invites/mine` (a member inviting a friend), `/api/invites/[code]` |
 | Operator | `/api/admin/members/[id]/{claim,phrase,phrase/draw}`, `PATCH /api/members`, `/api/site`, `/api/embed-tokens` |
 | Embeds | `/api/embed/summary` |
 

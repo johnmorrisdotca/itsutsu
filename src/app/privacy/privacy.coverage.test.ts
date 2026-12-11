@@ -103,6 +103,8 @@ describe("the privacy page", () => {
     expect(cookies).toContain("keeps you signed in");
     expect(cookies).toContain("remembers your language");
     expect(cookies).toContain("notes you just changed it");
+    expect(cookies).toContain("remember your Google sign-in in this browser");
+    expect(cookies).toContain("the account details from Google are encrypted");
     // And the seat cookie, which has a prefix rather than a name.
     expect(read("src/lib/history/seatCookie.ts")).toContain("export function seatCookieName");
     expect(cookies).toContain("one for each game you took a seat at");
@@ -163,7 +165,7 @@ describe("the privacy page", () => {
     const pkg = JSON.parse(read("package.json")) as { dependencies: Record<string, string> };
     const deps = Object.keys(pkg.dependencies);
     const services = section("services");
-    expect(deps).toContain("next-auth");
+    expect(deps).toContain("better-auth");
     expect(services).toContain("Google");
     expect(services).toContain("Vercel");
     expect(services).toContain("Neon");

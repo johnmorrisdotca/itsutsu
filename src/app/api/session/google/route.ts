@@ -1,10 +1,9 @@
-import { getServerSession } from "next-auth";
 import { NextResponse } from "next/server";
 
 import { isAdminEmail } from "@/lib/auth/admin";
-import { authOptions } from "@/lib/auth/google";
+import { getGoogleSession, verifiedGoogleEmail } from "@/lib/auth/google";
 import { attachAddress } from "@/lib/auth/inviteMember";
-import { admitMember, findMember, foldEmail } from "@/lib/auth/members";
+import { admitMember, findMember, isBanned } from "@/lib/auth/members";
 import { safeDestination } from "@/lib/auth/redirect";
 import {
   ADMIN_SESSION_DAYS,
@@ -39,17 +38,18 @@ export async function GET(request: Request) {
   const url = new URL(request.url);
   const destination = safeDestination(url.searchParams.get("next"));
 
-  const google = await getServerSession(authOptions);
-  const email = google?.user?.email;
-  if (!email) return NextResponse.redirect(new URL("/join", url.origin));
-  const name = google?.user?.name ?? "";
-  const picture = google?.user?.image ?? "";
+  const google = await getGoogleSession(request.headers);
+  const email = verifiedGoogleEmail(google?.user);
+  if (email === null) return NextResponse.redirect(new URL("/join", url.origin));
+  if (await isBanned(email)) return NextResponse.redirect(new URL("/join?error=access_denied", url.origin));
+  const name = google?.user.name ?? "";
+  const picture = google?.user.image ?? "";
 
   if (isAdminEmail(email)) {
     // The operator is a member too: listed, with a profile, like everyone else.
     const operator = await admitMember({ email, name, picture });
     return grant(
-      { kind: "admin", email: foldEmail(email), memberId: operator.id, name, picture, exp: expiryInDays(ADMIN_SESSION_DAYS) },
+      { kind: "admin", email, memberId: operator.id, name, picture, exp: expiryInDays(ADMIN_SESSION_DAYS) },
       ADMIN_SESSION_DAYS,
       destination,
       url.origin,
@@ -104,7 +104,7 @@ export async function GET(request: Request) {
   return grant(
     {
       kind: "player",
-      email: foldEmail(email),
+      email,
       memberId: admitted.id,
       name: admitted.name,
       picture,

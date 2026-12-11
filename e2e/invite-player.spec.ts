@@ -195,12 +195,11 @@ test.describe("a player who came in with an invite code", () => {
     // GOOGLE: back to the welcome, and the button starts Google's sign-in, returning through the route that attaches the address.
     await page.goto("/me?welcome=1");
     await ready(page, "welcome-keep");
-    // Nothing leaves this machine: NextAuth's answer is stood in for, and sends the browser home rather than to Google.
-    await page.route("**/api/auth/signin/google", (route) => route.fulfill({ json: { url: `${baseURL}/me` } }));
-    const started = page.waitForRequest((request) => request.url().includes("/api/auth/signin/google") && request.method() === "POST");
+    // Stand in for Better Auth's redirect so the browser stays on this machine.
+    await page.route("**/api/auth/sign-in/social", (route) => route.fulfill({ json: { redirect: true, url: `${baseURL}/me` } }));
+    const started = page.waitForRequest((request) => request.url().endsWith("/api/auth/sign-in/social") && request.method() === "POST");
     await page.getByTestId("welcome-link-google").click();
-    const form = new URLSearchParams((await started).postData() ?? "");
-    expect(form.get("callbackUrl")).toBe("/api/session/google?next=%2Fme");
+    expect((await started).postDataJSON()).toMatchObject({ provider: "google", callbackURL: "/api/session/google?next=%2Fme" });
     await expect(page).toHaveURL(/\/me$/);
 
     /*

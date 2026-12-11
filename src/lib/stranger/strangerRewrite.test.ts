@@ -60,9 +60,14 @@ describe("anybody who might be more than an ordinary stranger is answered live",
   });
 
   it("never rewrites a request carrying Google sign-in's cookies, which the door reads", () => {
-    expect(rewrittenTo(ask("/join", { cookie: "next-auth.session-token=x" }))).toBeNull();
-    expect(rewrittenTo(ask("/join", { cookie: "__Secure-next-auth.session-token=x" }))).toBeNull();
-    expect(rewrittenTo(ask("/join", { cookie: "next-auth.csrf-token=x" }))).toBeNull();
+    expect(rewrittenTo(ask("/join", { cookie: "better-auth.session_token=x" }))).toBeNull();
+    expect(rewrittenTo(ask("/join", { cookie: "__Secure-better-auth.session_data.0=x" }))).toBeNull();
+    expect(rewrittenTo(ask("/join", { cookie: "better-auth.oauth_state=x" }))).toBeNull();
+  });
+
+  it("leaves Better Auth's routes live for a stranger", () => {
+    expect(rewrittenTo(ask("/api/auth/callback/google?code=example"))).toBeNull();
+    expect(rewrittenTo(ask("/api/auth/sign-in/social", { method: "POST" }))).toBeNull();
   });
 
   it("never rewrites a request that is not a read", () => {

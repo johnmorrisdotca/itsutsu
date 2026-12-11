@@ -1,12 +1,12 @@
-import { NextResponse } from "next/server";
+import { NextResponse, type NextRequest } from "next/server";
 import { z } from "zod";
 
 import { badRequest, readJson, refuse, serverError } from "@/lib/api/apiResponse";
 import { RATE_LIMITS, overLimit } from "@/lib/api/rateLimit";
-import { getServerSession } from "next-auth";
 
 import { isOperatorLogin } from "@/lib/auth/admin";
-import { authOptions } from "@/lib/auth/google";
+import { getGoogleSession, verifiedGoogleEmail } from "@/lib/auth/google";
+import { clearGoogleCookies } from "@/lib/auth/googleCookies";
 import { admitInviteMember, legacyInviteMemberId } from "@/lib/auth/inviteMember";
 import { memberKeyOf } from "@/lib/auth/memberKey";
 import { admitMember, findMember, foldEmail, isBanned, touchMember } from "@/lib/auth/members";
@@ -147,8 +147,9 @@ export async function POST(request: Request) {
      * Asked BEFORE the code is spent, so a door that is going to refuse does
      * not use up somebody's invitation doing it.
      */
-    const google = await getServerSession(authOptions);
-    const email = google?.user?.email ?? null;
+    const google = await getGoogleSession(request.headers);
+    const email = verifiedGoogleEmail(google?.user);
+    if (google !== null && email === null) return refused();
     // A shut account is shut whatever code is presented at the door.
     if (email !== null && (await isBanned(email))) return refused();
     /*
@@ -172,8 +173,8 @@ export async function POST(request: Request) {
     if (email !== null) {
       const member = await admitMember({
         email,
-        name: google?.user?.name ?? "",
-        picture: google?.user?.image ?? "",
+        name: google?.user.name ?? "",
+        picture: google?.user.image ?? "",
         invitedWith: redeemed.code,
       });
       return await grant(
@@ -208,24 +209,12 @@ export async function POST(request: Request) {
  * so the next sign-in asks Google again rather than silently reusing the
  * last account — which matters on a shared phone.
  */
-export async function DELETE() {
+export async function DELETE(request: NextRequest) {
   const response = new NextResponse(null, { status: 204 });
   response.cookies.set(SESSION_COOKIE, "", { ...sessionCookieOptions(0), maxAge: 0 });
-  for (const name of GOOGLE_COOKIES) {
-    response.cookies.set(name, "", { path: "/", maxAge: 0 });
-  }
+  clearGoogleCookies(request, response);
   return response;
 }
-
-/** next-auth's own cookies, under both the plain and the secure-prefixed names. */
-const GOOGLE_COOKIES = [
-  "next-auth.session-token",
-  "__Secure-next-auth.session-token",
-  "next-auth.callback-url",
-  "__Secure-next-auth.callback-url",
-  "next-auth.csrf-token",
-  "__Host-next-auth.csrf-token",
-];
 
 function refused(): NextResponse {
   return refuse(401, "err.session.codeNotAccepted", undefined, { headers: { "Cache-Control": "no-store" } });

@@ -1,10 +1,12 @@
-import { NextResponse } from "next/server";
+import { NextResponse, type NextRequest } from "next/server";
 import { z } from "zod";
 
 import { badRequest, NO_STORE, readJson, refuse, serverError } from "@/lib/api/apiResponse";
 import { overLimit } from "@/lib/api/rateLimit";
 import { currentMemberRow, currentSession } from "@/lib/auth/currentSession";
-import { removalConfirmed, signedInRecently } from "@/lib/auth/removeAccountRules";
+import { hasFreshGoogleSignIn } from "@/lib/auth/google";
+import { clearGoogleCookies } from "@/lib/auth/googleCookies";
+import { removalConfirmed } from "@/lib/auth/removeAccountRules";
 import { removeMember } from "@/lib/auth/removeMember";
 import { SESSION_COOKIE, sessionCookieOptions } from "@/lib/auth/session";
 
@@ -21,7 +23,7 @@ const bodySchema = z.object({
  * what goes is said on the Profile tab before the press and on the privacy
  * page.
  */
-export async function POST(request: Request) {
+export async function POST(request: NextRequest) {
   try {
     const tooMany = overLimit(request, "write");
     if (tooMany !== null) return tooMany;
@@ -37,13 +39,14 @@ export async function POST(request: Request) {
     if (!removalConfirmed(body.data.confirm, row.name)) {
       return refuse(422, "err.remove.notConfirmed", undefined, { reason: "not-confirmed", headers: NO_STORE });
     }
-    if (!signedInRecently(session)) {
+    if (row.email && !(await hasFreshGoogleSignIn(row.email, request.headers))) {
       return refuse(409, "err.remove.signInAgain", undefined, { reason: "sign-in-again", headers: NO_STORE });
     }
 
     const removal = await removeMember(row.id, { blankSeats: body.data.blankSeats });
     const response = NextResponse.json({ removed: removal !== null }, { headers: NO_STORE });
     response.cookies.set(SESSION_COOKIE, "", { ...sessionCookieOptions(0), maxAge: 0 });
+    clearGoogleCookies(request, response);
     return response;
   } catch (error) {
     console.error(error);

@@ -1,9 +1,9 @@
 "use client";
 
 import Link from "@/components/ui/Link";
-import { signIn } from "next-auth/react";
 
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG } from "@/components/ui/ui.constants";
+import { authClient } from "@/lib/auth/googleClient";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 
 import type { KeepThisAccountProps } from "./keepThisAccount.types";
@@ -44,8 +44,7 @@ export function KeepThisAccount({ days, googleReady, place = "welcome" }: KeepTh
           <div className="flex flex-1 flex-col gap-1">
             <button
               type="button"
-              // NextAuth starts sign-in from a POST with its CSRF token; a plain link only bounces back.
-              onClick={() => void signIn("google", { callbackUrl: AFTER_GOOGLE })}
+              onClick={() => void authClient.signIn.social({ provider: "google", callbackURL: AFTER_GOOGLE })}
               className={`${BUTTON_BASE} ${BUTTON_STRONG} px-4 py-2`}
               data-testid={id("link-google")}
             >
