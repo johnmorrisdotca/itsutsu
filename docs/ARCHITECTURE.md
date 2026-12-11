@@ -341,10 +341,10 @@ Migrations run before the new code goes live and are written to be additive,
 so the old code keeps working while the switch happens. A push cancels a
 deploy still in progress, since a superseded deploy is worth nothing, which
 means the last push of a session should be followed by one check of what
-production serves: `vercel ls itsutsu --prod --json --limit 1` and its
-`githubCommitSha` (AGENTS.md, step 8 of the checklist), because the site is
-behind a bot challenge that answers a plain `curl` with 429. `ci.yml` runs the
-same checks on pull requests only.
+production serves: `vercel ls itsutsu --prod --format json` and the first
+deployment's `githubCommitSha` (AGENTS.md, step 8 of the checklist), because
+the site is behind a bot challenge that answers a plain `curl` with 429.
+`ci.yml` runs the same checks on pull requests only.
 
 Before any migration or data write against production, take a Neon branch and
 a dump to the DiskStation first. `AGENTS.md`, "Back It Up Before You Migrate
