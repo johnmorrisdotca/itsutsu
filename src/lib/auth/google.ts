@@ -1,8 +1,10 @@
 import "server-only";
 
-import type { NextAuthOptions } from "next-auth";
-import GoogleProvider from "next-auth/providers/google";
+import { betterAuth } from "better-auth/minimal";
+import { nextCookies } from "better-auth/next-js";
 
+import { foldEmail } from "./foldEmail";
+import { FRESH_SIGN_IN_MINUTES } from "./removeAccountRules";
 
 /**
  * Google sign-in: the front door.
@@ -29,41 +31,58 @@ function firstEnv(names: string[]): string | null {
 
 const clientId = firstEnv(["AUTH_GOOGLE_ID", "GOOGLE_CLIENT_ID"]);
 const clientSecret = firstEnv(["AUTH_GOOGLE_SECRET", "GOOGLE_CLIENT_SECRET"]);
-const secret = firstEnv(["AUTH_SECRET", "NEXTAUTH_SECRET"]);
+const secret = firstEnv(["AUTH_SECRET"]);
+const baseURL = firstEnv(["BETTER_AUTH_URL", "NEXTAUTH_URL"]);
+const GOOGLE_SESSION_SECONDS = 30 * 24 * 60 * 60;
+
+export const auth = clientId && clientSecret && secret
+  ? betterAuth({
+      secret,
+      baseURL: baseURL ?? undefined,
+      socialProviders: {
+        google: {
+          clientId,
+          clientSecret,
+          prompt: "select_account",
+          disableIdTokenSignIn: true,
+          // Better Auth refuses a profile without an address before making a session.
+          mapProfileToUser: (profile) => profile.email_verified === true ? {} : { email: "" },
+        },
+      },
+      session: {
+        expiresIn: GOOGLE_SESSION_SECONDS,
+        cookieCache: {
+          enabled: true,
+          strategy: "jwe",
+          maxAge: GOOGLE_SESSION_SECONDS,
+          refreshCache: true,
+        },
+      },
+      account: { storeStateStrategy: "cookie", storeAccountCookie: false },
+      onAPIError: { errorURL: "/join" },
+      telemetry: { enabled: false },
+      plugins: [nextCookies()],
+    })
+  : null;
 
 /** False when no credentials are set, so the UI can hide a button that cannot work. */
 export function isGoogleAuthConfigured(): boolean {
-  return Boolean(clientId && clientSecret && secret);
+  return auth !== null;
 }
 
-export const authOptions: NextAuthOptions = {
-  providers:
-    clientId && clientSecret
-      ? [
-          GoogleProvider({
-            clientId,
-            clientSecret,
-            // Always ask which account, rather than silently reusing one.
-            authorization: { params: { prompt: "select_account" } },
-          }),
-        ]
-      : [],
-  session: { strategy: "jwt" },
-  pages: { signIn: "/join", error: "/join" },
-  callbacks: {
-    /*
-     * Identity only. Membership is decided at /api/session/google, where the
-     * site's own cookie is minted, so that admitting or removing somebody
-     * takes effect on their next visit rather than when a Google session
-     * happens to lapse.
-     */
-    signIn({ account, profile }) {
-      if (account?.provider !== "google") return false;
-      const email = (profile as { email?: string; email_verified?: boolean }) ?? {};
-      // An unverified Google address proves nothing about who holds it.
-      if (email.email_verified === false) return false;
-      return typeof email.email === "string" && email.email.length > 0;
-    },
-  },
-  secret: secret ?? undefined,
-};
+export async function getGoogleSession(headers: Headers) {
+  return auth === null ? null : auth.api.getSession({ headers });
+}
+
+/** An unverified Google address proves nothing about who holds it. */
+export function verifiedGoogleEmail(user?: { email: string; emailVerified: boolean }): string | null {
+  return user?.emailVerified === true && user.email.trim() !== "" ? foldEmail(user.email) : null;
+}
+
+/** Removal needs a recent Google sign-in for this address, even if the site cookie was just issued. */
+export async function hasFreshGoogleSignIn(email: string, headers: Headers): Promise<boolean> {
+  const google = await getGoogleSession(headers);
+  if (google === null || verifiedGoogleEmail(google.user) !== foldEmail(email)) return false;
+  const age = Date.now() - google.session.createdAt.getTime();
+  return age >= 0 && age <= FRESH_SIGN_IN_MINUTES * 60_000;
+}

@@ -1,11 +1,11 @@
 "use client";
 
-import { signIn } from "next-auth/react";
 import { useRouter } from "next/navigation";
 import { useQueryClient } from "@tanstack/react-query";
 import { useState, type FormEvent } from "react";
 
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG, INPUT_CLASS, TAP_HEIGHT } from "@/components/ui/ui.constants";
+import { authClient } from "@/lib/auth/googleClient";
 import { removalConfirmed, removalPhrase } from "@/lib/auth/removeAccountRules";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 
@@ -100,7 +100,7 @@ export function RemoveAccount({ name, google, fresh }: RemoveAccountProps) {
             <div className="flex flex-col gap-1">
               <button
                 type="button"
-                onClick={() => void signIn("google", { callbackUrl: AFTER_GOOGLE })}
+                onClick={() => void authClient.signIn.social({ provider: "google", callbackURL: AFTER_GOOGLE })}
                 className={`${BUTTON_BASE} ${BUTTON_QUIET} self-start px-4 py-2`}
                 data-testid="remove-account-sign-in"
               >

@@ -1,74 +1,94 @@
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { betterAuth } from "better-auth/minimal";
+import { describe, expect, it, vi } from "vitest";
 
-import { authOptions } from "./google";
+const origin = "https://itsutsu.example.test";
 
-/**
- * The Google sign-in gate.
- *
- * Google proves an address; the door decides membership. What is tested here
- * is that the callback admits exactly a verified Google address and nothing
- * else — no other provider, no unverified address, no missing profile — since
- * everything downstream (/api/session/google) trusts what got through.
- */
+vi.stubEnv("AUTH_SECRET", "a-test-secret-long-enough-for-google-auth");
+vi.stubEnv("AUTH_GOOGLE_ID", "test-google-client-id");
+vi.stubEnv("AUTH_GOOGLE_SECRET", "test-google-client-secret");
+vi.stubEnv("BETTER_AUTH_URL", undefined);
+vi.stubEnv("NEXTAUTH_URL", origin);
+const { auth } = await import("./google");
+const { GET, POST } = await import("@/app/api/auth/[...all]/route");
+vi.unstubAllEnvs();
 
-const original = process.env.ADMIN_EMAILS;
-
-beforeEach(() => {
-  process.env.ADMIN_EMAILS = "john@spxis.com";
-});
-
-afterEach(() => {
-  if (original === undefined) delete process.env.ADMIN_EMAILS;
-  else process.env.ADMIN_EMAILS = original;
-});
-
-type SignInCallback = NonNullable<NonNullable<typeof authOptions.callbacks>["signIn"]>;
-type SignInArgs = Parameters<SignInCallback>[0];
-
-/** Calls the callback with just the fields it reads. */
-function signIn(args: {
-  provider?: string;
-  email?: string;
-  verified?: boolean;
-}): ReturnType<SignInCallback> {
-  const callback = authOptions.callbacks?.signIn;
-  if (!callback) throw new Error("google.ts defines no signIn callback");
-  return callback({
-    user: {} as never,
-    account: args.provider === undefined ? null : ({ provider: args.provider } as never),
-    profile:
-      args.email === undefined && args.verified === undefined
-        ? undefined
-        : ({ email: args.email, email_verified: args.verified } as never),
-  } as SignInArgs);
+function startSignIn(provider: string) {
+  return POST(new Request(`${origin}/api/auth/sign-in/social`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Origin: origin },
+    body: JSON.stringify({ provider, callbackURL: "/api/session/google?next=%2Fgames" }),
+  }));
 }
 
-describe("google sign-in", () => {
-  it("lets a verified Google account complete the sign-in", () => {
-    expect(signIn({ provider: "google", email: "john@spxis.com", verified: true })).toBe(true);
+describe("Google's Better Auth route", () => {
+  it("starts Google from the existing origin and keeps the registered callback URI", async () => {
+    const response = await startSignIn("google");
+    expect(response.status).toBe(200);
+    const body = await response.json();
+    expect(body.redirect).toBe(true);
+    const authorize = new URL(body.url);
+    expect(authorize.origin).toBe("https://accounts.google.com");
+    expect(authorize.searchParams.get("redirect_uri")).toBe(`${origin}/api/auth/callback/google`);
+    expect(authorize.searchParams.get("prompt")).toBe("select_account");
+    expect(response.headers.get("set-cookie")).toContain("__Secure-better-auth.oauth_state=");
   });
 
-  it("lets a stranger's verified account sign in too — the door decides membership, not this", () => {
-    expect(signIn({ provider: "google", email: "stranger@example.com", verified: true })).toBe(true);
+  it("refuses providers other than Google", async () => {
+    const response = await startSignIn("github");
+    expect(response.status).toBe(404);
+    expect(await response.json()).toMatchObject({ code: "PROVIDER_NOT_FOUND" });
+    expect(response.headers.has("set-cookie")).toBe(false);
   });
 
-  it("refuses a profile with no address, which nothing downstream could admit", () => {
-    expect(signIn({ provider: "google", verified: true })).toBe(false);
+  it("finishes Google sign-in and reads the session on a fresh instance from cookies alone", async () => {
+    if (auth === null) throw new Error("Google sign-in must be configured for this test");
+    const context = await auth.$context;
+    const provider = context.socialProviders.find(({ id }) => id === "google");
+    if (provider === undefined) throw new Error("Google provider is missing");
+    const user = { email: "player@example.test", emailVerified: true, name: "Kiko", image: "" };
+    // Stand in for Google's answer to the code exchange; Better Auth still handles state and sessions.
+    const exchange = vi.spyOn(provider, "validateAuthorizationCode").mockResolvedValue({ accessToken: "test-access-token" });
+    const profile = vi.spyOn(provider, "getUserInfo").mockResolvedValue({ user, data: { sub: "google-id" } });
+    try {
+      const started = await startSignIn("google");
+      const authorization = new URL((await started.json()).url);
+      const query = new URLSearchParams({ code: "test-code", state: authorization.searchParams.get("state")! });
+      const callback = await GET(new Request(`${origin}/api/auth/callback/google?${query}`, {
+        headers: { Cookie: started.headers.getSetCookie()[0]!.split(";", 1)[0]! },
+      }));
+      expect(callback.status).toBe(302);
+      expect(callback.headers.get("location")).toBe("/api/session/google?next=%2Fgames");
+
+      const cookies = callback.headers.getSetCookie().map((cookie) => cookie.split(";", 1)[0]!);
+      expect(cookies.some((cookie) => cookie.startsWith("__Secure-better-auth.session_token="))).toBe(true);
+      expect(cookies.some((cookie) => cookie.startsWith("__Secure-better-auth.session_data="))).toBe(true);
+      expect(cookies.some((cookie) => cookie.startsWith("__Secure-better-auth.account_data="))).toBe(false);
+      const headers = new Headers({ Cookie: cookies.join("; "), Origin: origin });
+      const fresh = betterAuth(auth.options);
+      expect(await fresh.api.getSession({ headers })).toMatchObject({ user });
+      const signedOut = await fresh.handler(new Request(`${origin}/api/auth/sign-out`, { method: "POST", headers }));
+      expect(signedOut.status).toBe(200);
+      expect(signedOut.headers.getSetCookie()).toEqual(expect.arrayContaining([
+        expect.stringMatching(/__Secure-better-auth\.session_token=;.*Max-Age=0/),
+        expect.stringMatching(/__Secure-better-auth\.session_data=;.*Max-Age=0/),
+      ]));
+    } finally {
+      profile.mockRestore();
+      exchange.mockRestore();
+    }
   });
 
-  it("refuses an unverified address", () => {
-    expect(signIn({ provider: "google", email: "john@spxis.com", verified: false })).toBe(false);
+  it("takes a failed Google callback back to the join page", async () => {
+    const response = await GET(new Request(`${origin}/api/auth/callback/google?error=access_denied`));
+    expect(response.status).toBe(302);
+    expect(new URL(response.headers.get("location")!, origin).pathname).toBe("/join");
   });
 
-  it("refuses a provider that is not google", () => {
-    expect(signIn({ provider: "credentials", email: "john@spxis.com", verified: true })).toBe(false);
-  });
-
-  it("refuses a sign-in that carries no account at all", () => {
-    expect(signIn({ email: "john@spxis.com", verified: true })).toBe(false);
-  });
-
-  it("refuses a sign-in that carries no profile", () => {
-    expect(signIn({ provider: "google" })).toBe(false);
+  it("gives Better Auth no address to sign in with when Google did not verify it", async () => {
+    const mapProfile = auth?.options.socialProviders.google.mapProfileToUser;
+    expect(mapProfile).toBeTypeOf("function");
+    const profile = { email: "player@example.test" } as Parameters<NonNullable<typeof mapProfile>>[0];
+    expect(await mapProfile?.({ ...profile, email_verified: false })).toEqual({ email: "" });
+    expect(await mapProfile?.({ ...profile, email_verified: true })).toEqual({});
   });
 });

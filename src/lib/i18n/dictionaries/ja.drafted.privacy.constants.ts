@@ -135,10 +135,12 @@ export const JA_DRAFTED_PRIVACY: Partial<Record<PhraseKey, DraftedPhrase>> = {
   ),
 
   "privacy.cookies.h": r("クッキー", "Cookies"),
-  "privacy.cookies.paraA": r(
-    "クッキーは、サイトを動かすためだけに使います。サインイン状態を保つもの、言語を覚えておくもの、言語をいま変えたことを記録する短期間のもの、そしてサインインせずにリンクから席に着いた対局ごとのもの（リンクを持つブラウザが席を保てるようにするため）です。Googleでサインインする間は、サインイン用のライブラリが、その手順のためだけの短期間のクッキーを設定します。広告用や分析用のクッキーはなく、第三者のものも一切ありません。",
-    "Cookies are used only to run the site. One that keeps you signed in, one that remembers your language, a short-lived one that records that you have just changed your language, and one for each game where you took a seat from a link without signing in (so that the browser holding the link can keep the seat). While you sign in with Google, the sign-in library sets short-lived cookies just for that step. There are no cookies for advertising or analytics, and no third party's at all.",
-  ),
+  "privacy.cookies.paraA": {
+    text: "クッキーは、サイトを動かすためだけに使います。サインイン状態を保つもの、言語を覚えておくもの、言語をいま変えたことを記録する短期間のもの、そしてサインインせずにリンクから席に着いた対局ごとのもの（リンクを持つブラウザが席を保てるようにするため）です。Googleでのサインインを完了するために、短期間だけ有効なクッキーを使います。このブラウザでは、Googleでサインインしたことを別のクッキーで覚えておきます。Googleから受け取ったアカウント情報は暗号化します。広告用や分析用のクッキーはなく、第三者のものも一切ありません。",
+    back: "Cookies are used only to run the site. One that keeps you signed in, one that remembers your language, a short-lived one that records that you have just changed your language, and one for each game where you took a seat from a link without signing in (so that the browser holding the link can keep the seat). To complete signing in with Google, we use a cookie that is valid only for a short time. In this browser, we use other cookies to remember that you signed in with Google. We encrypt the account information received from Google. There are no cookies for advertising or analytics, and no third party's at all.",
+    review: { by: "agent", on: "2026-12-11" },
+    ask: "Legal text (the Privacy page). The Google sign-in clauses were reviewed against the English on 2026-12-11. A native read is still wanted.",
+  },
   "privacy.cookies.paraB": r(
     "ブラウザは、このサイトのためのいくつかの情報を、自身の保存領域にも保存します。これらは端末の中にとどまります。途中でやめた練習盤の対局、対局についての自分だけのメモ、盤をどちら向きにしたか、「盤だけ表示」を選んだかどうか、閉じた結果カード、そして新規対局の画面で選んでいる途中の選択です。このうち1つだけは端末の外に出ます。不具合を報告すると、ブラウザは自分用のランダムなIDを保存し、報告のたびにそれを送ります。同じブラウザからの複数の報告を、多くの人からの報告と区別できるようにするためです。これは名前でも、アドレスでも、アカウントでもありません。ブラウザでこのサイトのデータを消去すると、これらはすべて消えます。",
     "The browser also keeps some information for this site in its own storage area. These stay inside your device. A practice-board game you stopped partway, your own private notes on a game, which way round you turned a board, whether you chose \"盤だけ表示\", result cards you closed, and the choices you are partway through making on the new-game screen. Only one of these leaves your device. When you report a problem, the browser keeps a random ID for itself and sends it with each report, so that several reports from the same browser can be told apart from reports by many people. It is not your name, your address or your account. If you clear this site's data in your browser, all of these disappear.",

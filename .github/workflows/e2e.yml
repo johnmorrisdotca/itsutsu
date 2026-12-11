@@ -150,7 +150,7 @@ jobs:
           AUTH_SECRET="ci-only-not-a-real-secret"
           ADMIN_EMAILS="operator@example.test"
           ADMIN_TOKEN="ci-only-operator-token"
-          NEXTAUTH_URL="http://localhost:6700"
+          BETTER_AUTH_URL="http://localhost:6700"
           AUTH_GOOGLE_ID="ci-only-not-a-real-client-id"
           AUTH_GOOGLE_SECRET="ci-only-not-a-real-client-secret"
           RATE_LIMIT_RELIEF=20

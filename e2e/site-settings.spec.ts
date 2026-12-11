@@ -21,13 +21,8 @@ import { gamesMade, namesPlayedUnder } from "./tidy";
  * through the API and then checks the API agrees, which would be a test about
  * the API.
  *
- * WHAT IT DELIBERATELY DOES NOT DO. It never completes a Google sign-in,
- * because a spec cannot: `getServerSession` reads a cookie only a live OAuth
- * round trip sets, so "a throwaway Google identity becomes a member with no
- * code" is unreachable from a browser here and is covered in
- * `signup.test.ts` instead, with Google mocked. Reaching for a shortcut — a
- * hand-forged next-auth cookie, say — would be a test taking a route no reader
- * takes, which is this repository's own name for a test that proves nothing.
+ * `signup.test.ts` covers a completed Google sign-in with the Better Auth
+ * session mocked. The browser exercises the controls without visiting Google.
  *
  * IT PUTS THE SITE BACK. These are the only settings on this site that are not
  * scoped to one member, so a run that left `registration` on `closed` would
@@ -162,6 +157,11 @@ test("stops new members without shutting the site, and the door says that too", 
    */
   await expect(door.getByTestId("google-signin")).toBeVisible();
   await expect(door.getByTestId("invite-code")).toHaveCount(0);
+  await ready(door, "join-form");
+  await door.route("**/api/auth/sign-in/social", (route) => route.fulfill({ json: { redirect: false } }));
+  const signIn = door.waitForRequest((request) => request.url().endsWith("/api/auth/sign-in/social") && request.method() === "POST");
+  await door.getByTestId("google-signin").click();
+  expect((await signIn).postDataJSON()).toMatchObject({ provider: "google", callbackURL: "/api/session/google?next=%2Fgames" });
   await context.close();
 });
 

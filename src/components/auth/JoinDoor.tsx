@@ -1,5 +1,5 @@
-import { getServerSession } from "next-auth";
 import Link from "@/components/ui/Link";
+import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { Suspense } from "react";
 
@@ -14,7 +14,7 @@ import { versionStamps } from "@/lib/version";
 import { BrandAvatar, BrandWordmark } from "@/components/layout/BrandMarks";
 import { isAdminEmail } from "@/lib/auth/admin";
 import { currentSession } from "@/lib/auth/currentSession";
-import { authOptions, isGoogleAuthConfigured } from "@/lib/auth/google";
+import { getGoogleSession, isGoogleAuthConfigured, verifiedGoogleEmail } from "@/lib/auth/google";
 import { findMember } from "@/lib/auth/members";
 import { safeDestination } from "@/lib/auth/redirect";
 import { fetchSiteSettings } from "@/lib/site/siteStore";
@@ -44,11 +44,11 @@ export async function JoinDoor({ searchParams, kept = false }: { searchParams: R
 
   if ((await currentSession()) !== null) redirect(next);
 
-  const google = await getServerSession(authOptions);
-  const email = google?.user?.email ?? null;
+  const google = kept ? null : await getGoogleSession(await headers());
+  const email = verifiedGoogleEmail(google?.user);
   const pending =
     email !== null && !isAdminEmail(email) && (await findMember(email)) === null
-      ? { name: google?.user?.name ?? "", email }
+      ? { name: google?.user.name ?? "", email }
       : null;
   /*
    * What the operator has said about signing up, so the door can say it too.

@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
+import { isGoogleCookie } from "@/lib/auth/googleCookies";
 import { SESSION_COOKIE } from "@/lib/auth/session";
 import { OFFERED_LOCALES } from "@/lib/i18n/dictionaries";
 import { DEFAULT_LOCALE, LANG_CHOSEN_COOKIE, LANG_COOKIE } from "@/lib/i18n/i18n.constants";
@@ -44,11 +45,6 @@ import { strangerRouteFor } from "./strangerRoutes";
  *  - The address reads its query and has one (`strangerRouteFor`).
  */
 
-/** Google sign-in's cookies (next-auth), whatever the prefix a secure deployment adds. */
-function carriesSignInCookie(request: NextRequest): boolean {
-  return request.cookies.getAll().some((cookie) => cookie.name.includes("next-auth"));
-}
-
 /** The query a kept copy may be answered for: Next's own `_rsc` (a client navigation) and, for the door, where to go after. */
 function queryIsAnswerable(request: NextRequest, readsQuery: boolean, door: boolean): boolean {
   for (const key of request.nextUrl.searchParams.keys()) {
@@ -62,7 +58,7 @@ function queryIsAnswerable(request: NextRequest, readsQuery: boolean, door: bool
 export function strangerRewrite(request: NextRequest): NextResponse | null {
   if (reliefAllowed() && request.headers.get(ASK_FOR_KEPT_COPY) !== "1") return null;
   if (request.method !== "GET" && request.method !== "HEAD") return null;
-  if (request.cookies.has(SESSION_COOKIE) || carriesSignInCookie(request)) return null;
+  if (request.cookies.has(SESSION_COOKIE) || request.cookies.getAll().some(({ name }) => isGoogleCookie(name))) return null;
 
   const { pathname } = request.nextUrl;
   const route = strangerRouteFor(pathname);

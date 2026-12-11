@@ -1,4 +1,7 @@
+import { NextRequest } from "next/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
+
+import { expiryInDays, PLAYER_SESSION_DAYS, SESSION_COOKIE, signSession, verifySession } from "@/lib/auth/session";
 
 /**
  * The two doors a stranger can become a member through, and the one question
@@ -12,30 +15,32 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
  * two routes; this one can, and the last block does.
  *
  * Google is mocked because the identity is the one thing a test cannot make for
- * real: `getServerSession` reads a cookie a live OAuth round trip sets. That is
+ * real: Better Auth reads cookies a live OAuth round trip sets. That is
  * also why this is here rather than in the browser suite — the branch these
  * cover is unreachable from a spec, so covering it anywhere else would be
  * covering it nowhere. What a browser CAN drive is the panel and the door's
  * copy, and `e2e/site-settings.spec.ts` drives those.
  */
 
-const googleUser = { email: "stranger@example.com", name: "A Stranger", image: "" };
+const googleUser = { email: "stranger@example.com", name: "A Stranger", image: "", emailVerified: true };
 let signedInWithGoogle: typeof googleUser | null = googleUser;
-let existingMember: { email: string; name: string; picture: string } | null = null;
+let existingMember: { email: string; name: string; picture: string; id?: string } | null = null;
 let mode = "invite-only";
+let banned = false;
 
 const admitMember = vi.fn(async (input: { email: string; name: string }) => ({
+  id: existingMember?.id ?? "m-member",
   email: input.email,
   name: input.name,
   picture: "",
   created: existingMember === null,
 }));
 
-vi.mock("next-auth", () => ({
-  getServerSession: async () =>
+vi.mock("@/lib/auth/google", async (original) => ({
+  ...await original<typeof import("@/lib/auth/google")>(),
+  getGoogleSession: async () =>
     signedInWithGoogle === null ? null : { user: signedInWithGoogle },
 }));
-vi.mock("@/lib/auth/google", () => ({ authOptions: {}, isGoogleAuthConfigured: () => true }));
 vi.mock("@/lib/api/rateLimit", () => ({
   overLimit: () => null,
   RATE_LIMITS: { read: {}, redeemCode: {}, adminSignIn: {} },
@@ -44,13 +49,12 @@ vi.mock("@/lib/auth/members", () => ({
   findMember: async () => existingMember,
   admitMember: (input: { email: string; name: string }) => admitMember(input),
   foldEmail: (email: string) => email.toLowerCase(),
-  isBanned: async () => false,
+  isBanned: async () => banned,
   touchMember: async () => ({ banned: false }),
 }));
 vi.mock("@/lib/site/siteStore", () => ({ registrationMode: async () => mode }));
-vi.mock("@/lib/invite/inviteStore", () => ({
-  redeemInviteCode: async () => ({ ok: true, code: "hoshi-kuma-nami" }),
-}));
+const redeemInviteCode = vi.fn(async () => ({ ok: true, code: "hoshi-kuma-nami" }));
+vi.mock("@/lib/invite/inviteStore", () => ({ redeemInviteCode: () => redeemInviteCode() }));
 /*
  * The account a code makes for somebody with no Google identity — no address,
  * a placeholder name to change on the welcome. Faked, like `admitMember` above,
@@ -58,14 +62,15 @@ vi.mock("@/lib/invite/inviteStore", () => ({
  * is written.
  */
 const admitInviteMember = vi.fn(async () => ({ id: "m-guest", name: "Guest ABCD" }));
+const attachAddress = vi.fn<(id: string, email: string) => Promise<boolean>>(async () => false);
 vi.mock("@/lib/auth/inviteMember", () => ({
   admitInviteMember: () => admitInviteMember(),
-  attachAddress: async () => false,
+  attachAddress: (id: string, email: string) => attachAddress(id, email),
   legacyInviteMemberId: async () => "m-legacy",
 }));
 
 const { GET: googleDoor } = await import("./google/route");
-const { POST: codeDoor } = await import("./route");
+const { DELETE: signOut, POST: codeDoor } = await import("./route");
 
 beforeEach(() => {
   process.env.AUTH_SECRET = "a-secret-long-enough-to-be-accepted";
@@ -73,13 +78,69 @@ beforeEach(() => {
   signedInWithGoogle = googleUser;
   existingMember = null;
   mode = "invite-only";
-  admitMember.mockClear();
+  banned = false;
+  vi.clearAllMocks();
 });
 
 /** A completed Google sign-in arriving at the callback with nothing else. */
-function googleReturning(): Request {
-  return new Request("https://itsutsu.com/api/session/google?next=/games");
+function googleReturning(cookie?: string): Request {
+  return new Request("https://itsutsu.com/api/session/google?next=/games", {
+    headers: cookie === undefined ? undefined : { cookie },
+  });
 }
+
+describe("Google identity at both doors", () => {
+  it.each(["unverified", "banned"])("refuses a %s address before issuing a session or spending a code", async (reason) => {
+    mode = "open";
+    if (reason === "unverified") signedInWithGoogle = { ...googleUser, emailVerified: false };
+    else banned = true;
+
+    const google = await googleDoor(googleReturning());
+    const invite = await codeDoor(codePresented());
+    expect(new URL(google.headers.get("location")!).pathname).toBe("/join");
+    expect(google.cookies.has(SESSION_COOKIE)).toBe(false);
+    expect(invite.status).toBe(401);
+    expect(invite.cookies.has(SESSION_COOKIE)).toBe(false);
+    expect(redeemInviteCode).not.toHaveBeenCalled();
+    expect(admitMember).not.toHaveBeenCalled();
+    expect(admitInviteMember).not.toHaveBeenCalled();
+  });
+
+  it("exchanges a verified operator identity for the site's admin session", async () => {
+    signedInWithGoogle = { ...googleUser, email: "operator@itsutsu.com" };
+    mode = "closed";
+    const response = await googleDoor(googleReturning());
+    expect(await verifySession(response.cookies.get(SESSION_COOKIE)?.value)).toMatchObject({
+      kind: "admin", email: signedInWithGoogle.email, memberId: "m-member",
+    });
+  });
+
+  it("attaches a verified address to the member already signed in with an invite", async () => {
+    const cookie = await signSession({ kind: "player", memberId: "m-guest", exp: expiryInDays(PLAYER_SESSION_DAYS) });
+    attachAddress.mockImplementationOnce(async () => {
+      existingMember = { email: googleUser.email, name: "Guest ABCD", picture: "", id: "m-guest" };
+      return true;
+    });
+    const response = await googleDoor(googleReturning(`${SESSION_COOKIE}=${cookie}`));
+    expect(attachAddress).toHaveBeenCalledWith("m-guest", googleUser.email);
+    expect(response.headers.get("location")).toBe("https://itsutsu.com/games");
+    expect(await verifySession(response.cookies.get(SESSION_COOKIE)?.value)).toMatchObject({
+      kind: "player", email: googleUser.email, memberId: "m-guest",
+    });
+  });
+});
+
+it("signs out of the site and Google, including secure and chunked cookies", async () => {
+  const names = ["better-auth.session_token", "__Secure-better-auth.session_data.0", "__Secure-better-auth.oauth_state"];
+  const response = await signOut(new NextRequest("https://itsutsu.com/api/session", {
+    method: "DELETE",
+    headers: { cookie: [...names, SESSION_COOKIE, "lang"].map((name) => `${name}=x`).join("; ") },
+  }));
+  expect(response.status).toBe(204);
+  for (const name of [...names, SESSION_COOKIE]) expect(response.cookies.get(name)?.maxAge).toBe(0);
+  expect(response.cookies.has("lang")).toBe(false);
+  expect(response.cookies.get(names[1]!)?.secure).toBe(true);
+});
 
 /** A three-word code presented while a Google identity waits at the door. */
 function codePresented(): Request {

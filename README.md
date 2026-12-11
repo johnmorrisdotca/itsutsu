@@ -530,7 +530,7 @@ The variables that matter first, all described in `.env.example`:
 | `AUTH_SECRET` | Signs sessions, embed tokens and the stop links in member emails, at least 16 characters. Without it the gate stays open in development and refuses everything in production |
 | `ADMIN_EMAILS` | The operator's addresses. Locally, end the list with `operator@example.test`, which the browser suite signs in as |
 | `ADMIN_TOKEN` | Lets local tooling and the browser suite act as the operator without Google |
-| `AUTH_GOOGLE_ID`, `AUTH_GOOGLE_SECRET`, `NEXTAUTH_URL` | Google sign-in |
+| `AUTH_GOOGLE_ID`, `AUTH_GOOGLE_SECRET`, `BETTER_AUTH_URL` | Google sign-in and the site's origin. Existing `NEXTAUTH_URL` settings still work |
 | `RATE_LIMIT_RELIEF` | `20` for the browser suite, which drives the site from one address. Ignored in production |
 | `SUMILABU_BOARD_URL` and the `*_DEV_TOKEN`s | The shared features board and settings store, on the development project |
 
@@ -1580,10 +1580,10 @@ against needing Redis on the hot path.
 
 ## Who gets in
 
-Google is the front door; an invite code is the side door. `signIn` in
-`src/lib/auth/google.ts` admits any verified Google address — it proves
-identity only — and `/api/session/google` then decides membership: an
-`ADMIN_EMAILS` address gets the operator's cookie, a `Member` row gets a
+Google is the front door; an invite code is the side door. Better Auth in
+`src/lib/auth/google.ts` verifies the Google address and keeps the Google
+session in the browser with encrypted session data. `/api/session/google`
+decides membership: an `ADMIN_EMAILS` address gets the operator's cookie, a `Member` row gets a
 member's cookie (name and picture included), and anyone else is sent back to
 `/join`, where their Google identity waits for an invite code. Redeeming a code
 while a Google identity is waiting creates the `Member` row: the first sign-in
@@ -1799,7 +1799,7 @@ One-time setup:
 2. Create the Vercel project (`npx vercel link` from the repo, or the
    dashboard) and set in its production environment: `DATABASE_URL`,
    `DIRECT_URL`, `AUTH_SECRET`, `ADMIN_EMAILS`, `ADMIN_TOKEN`,
-   `AUTH_GOOGLE_ID`, `AUTH_GOOGLE_SECRET`, `NEXTAUTH_URL`, `RESEND_API_KEY`,
+   `AUTH_GOOGLE_ID`, `AUTH_GOOGLE_SECRET`, `BETTER_AUTH_URL`, `RESEND_API_KEY`,
    the production Sumilabu tokens (`SUMILABU_BOARD_TOKEN`,
    `SUMILABU_SETTINGS_TOKEN`) and, if the board is to be embedded anywhere,
    `EMBED_ALLOWED_ORIGINS`.

@@ -37,6 +37,7 @@ export const memberRowFor = cache(async (by: MemberKey["by"], value: string) =>
     where: by === "id" ? { id: value } : { email: foldEmail(value) },
     select: {
       id: true,
+      email: true,
       /* The name, for the few things that need to say who is acting and used to
          take it from Google's word in the cookie — a member who came in with a
          code has no Google word to take. */
