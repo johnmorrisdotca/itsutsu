@@ -52,7 +52,7 @@ describe("the procedures block", () => {
       "git push -q --atomic origin HEAD:main",
       "first failed job",
       "gh run rerun $RUN --failed",
-      "vercel@latest ls itsutsu --prod",
+      "vercel@54.20.1 ls itsutsu --prod",
       "429",
       "neonctl branches create",
       "No AI attribution",

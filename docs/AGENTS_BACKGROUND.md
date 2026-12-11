@@ -391,7 +391,7 @@ a minute.
 production is serving with ONE call that asks Vercel's API, not the site:
 
 ```sh
-npx -y vercel@latest ls itsutsu --prod --scope spxis-projects-0d6306b4 --json --limit 1 2>/dev/null | jq -r '.deployments[0] | "\(.state) \(.meta.githubCommitSha)"'
+npx -y vercel@54.20.1 ls itsutsu --prod --scope spxis-projects-0d6306b4 --format json 2>/dev/null | jq -r '.deployments[0] | "\(.state) \(.meta.githubCommitSha)"'
 ```
 
 It must print `READY` and the `$SHA` you pushed; the version is `jq -r .version
@@ -2499,7 +2499,7 @@ than the run — once.** Since 2026-10-07 the site is behind Vercel Bot Protecti
 set to Challenge, so a plain `curl https://itsutsu.com/games` answers 429 and
 reads nothing (it used to be the check, `curl … | grep -oE '0\.[0-9]+\.[0-9]+'`).
 Ask Vercel's API instead, which loads no page:
-`npx -y vercel@latest ls itsutsu --prod --scope spxis-projects-0d6306b4 --json --limit 1 2>/dev/null | jq -r '.deployments[0] | "\(.state) \(.meta.githubCommitSha)"'`
+`npx -y vercel@54.20.1 ls itsutsu --prod --scope spxis-projects-0d6306b4 --format json 2>/dev/null | jq -r '.deployments[0] | "\(.state) \(.meta.githubCommitSha)"'`
 must print `READY` and the sha you pushed. It is a check, never a wait: not in a
 loop, not on a timer. One load of `/games` was about 2.9 seconds of server
 render with database reads, billed as Fluid Active CPU, and on 2026-09-15 the

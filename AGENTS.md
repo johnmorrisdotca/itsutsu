@@ -385,7 +385,7 @@ a minute.
 production is serving with ONE call that asks Vercel's API, not the site:
 
 ```sh
-npx -y vercel@latest ls itsutsu --prod --scope spxis-projects-0d6306b4 --json --limit 1 2>/dev/null | jq -r '.deployments[0] | "\(.state) \(.meta.githubCommitSha)"'
+npx -y vercel@54.20.1 ls itsutsu --prod --scope spxis-projects-0d6306b4 --format json 2>/dev/null | jq -r '.deployments[0] | "\(.state) \(.meta.githubCommitSha)"'
 ```
 
 It must print `READY` and the `$SHA` you pushed; the version is `jq -r .version
