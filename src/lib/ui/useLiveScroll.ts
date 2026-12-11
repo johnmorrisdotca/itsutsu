@@ -157,6 +157,7 @@ export function useLiveScroll<Item>({
             if (!Array.isArray(page.items)) throw new Error("That was not a page of anything.");
             return page;
           },
+          staleTime: 0,
           retry: false,
           networkMode: "always",
         });
