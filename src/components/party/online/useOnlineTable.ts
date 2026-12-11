@@ -5,7 +5,7 @@ import { useQuery, useQueryClient } from "@tanstack/react-query";
 
 import { pollEvery, pollInterval } from "@/components/live/pollCadence";
 import { useBoardAwake } from "@/components/live/useBoardAwake";
-import { usePageVisible } from "@/components/live/useLiveGame";
+import { pageIsVisible, usePageVisible } from "@/components/live/useLiveGame";
 import type { OnlineTableView } from "@/lib/party/online/online.types";
 import { tableWaits } from "@/lib/party/online/onlineSeats";
 import type { LiveBoardIntervals } from "@/lib/site/site.types";
@@ -66,6 +66,7 @@ export function useOnlineTable(
     },
     refetchIntervalInBackground: false,
     refetchOnWindowFocus: true,
+    refetchOnReconnect: pageIsVisible,
   });
 
   useEffect(() => {

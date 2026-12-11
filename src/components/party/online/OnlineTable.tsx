@@ -61,10 +61,10 @@ export function OnlineTable({ initial, appearance, intervals, gameHref, gameLabe
   const [confirming, setConfirming] = useState<"leave" | "end" | null>(null);
 
   const { mutateAsync: postMove } = useMutation({
-    mutationFn: ({ move, seat }: { move: unknown; seat: number }) => fetch(`/api/tables/${view.id}/moves`, {
+    mutationFn: ({ move, seat, moves }: { move: unknown; seat: number; moves: number }) => fetch(`/api/tables/${view.id}/moves`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ moves: view.moveCount, seat, move }),
+      body: JSON.stringify({ moves, seat, move }),
     }),
   });
 
@@ -73,7 +73,7 @@ export function OnlineTable({ initial, appearance, intervals, gameHref, gameLabe
       setSending(true);
       setProblem(null);
       try {
-        const answer = await postMove({ move, seat });
+        const answer = await postMove({ move, seat, moves: view.moveCount });
         const body = (await answer.json().catch(() => null)) as (OnlineTableView & { error?: string; table?: OnlineTableView | null }) | null;
         if (answer.ok && body !== null) await updateTable(body);
         else {
@@ -86,7 +86,7 @@ export function OnlineTable({ initial, appearance, intervals, gameHref, gameLabe
         setSending(false);
       }
     },
-    [postMove, updateTable, ONLINE_COPY.couldNotStart, say],
+    [postMove, updateTable, view.moveCount, ONLINE_COPY.couldNotStart, say],
   );
   const { thinking } = useComputerTurn({ view, rules, send, sending });
 

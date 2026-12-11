@@ -12,8 +12,13 @@ import { LocaleProvider } from "./LocaleProvider";
 // Live queries also catch up when the window regains focus without being hidden.
 if (typeof window !== "undefined") {
   focusManager.setEventListener((notify) => {
+    let focusAfter = 0;
     const shown = () => {
-      if (document.visibilityState !== "hidden") notify();
+      const now = Date.now();
+      if (document.visibilityState === "hidden" || now < focusAfter) return;
+      // Showing a tab and focusing its window can deliver both events.
+      focusAfter = now + 5_000;
+      notify();
     };
     document.addEventListener("visibilitychange", shown);
     window.addEventListener("focus", shown);

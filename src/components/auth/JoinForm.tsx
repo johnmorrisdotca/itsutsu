@@ -2,6 +2,7 @@
 
 import Link from "@/components/ui/Link";
 import { useRouter } from "next/navigation";
+import { useQueryClient } from "@tanstack/react-query";
 import { signIn } from "next-auth/react";
 import { useId, useState, type FormEvent } from "react";
 
@@ -70,6 +71,7 @@ export function JoinForm({
   notice?: string;
 }) {
   const router = useRouter();
+  const queryClient = useQueryClient();
   const say = useSpeaker();
   const hydrated = useHydrated();
   const next = nextFromAddress && hydrated ? nextInAddress(nextAsDrawn) : nextAsDrawn;
@@ -134,6 +136,7 @@ export function JoinForm({
        * the one thing the site needs to ask.
        */
       const landed = (await response.json().catch(() => null)) as { welcome?: boolean } | null;
+      queryClient.clear();
       router.replace(landed?.welcome === true ? `/me?welcome=1&next=${encodeURIComponent(next)}` : next);
       router.refresh();
     } catch {

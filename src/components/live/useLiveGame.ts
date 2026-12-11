@@ -44,11 +44,15 @@ function subscribeVisibility(onChange: () => void): () => void {
   return () => document.removeEventListener("visibilitychange", onChange);
 }
 
+export function pageIsVisible(): boolean {
+  return document.visibilityState !== "hidden";
+}
+
 /** Whether this tab is the one being looked at. Shared with a party table's page (`useOnlineTable`), which asks the same way. */
 export function usePageVisible(): boolean {
   return useSyncExternalStore(
     subscribeVisibility,
-    () => document.visibilityState !== "hidden",
+    pageIsVisible,
     // On the server, and for the first paint, assume somebody is looking: a
     // board that starts slow and speeds up reads worse than the reverse.
     () => true,
@@ -69,6 +73,7 @@ export function useLiveGame(
   initial: GameDetail,
   seat: Stone | null,
   intervals: LiveBoardIntervals,
+  token: string | null,
 ): LiveGameCache & {
   game: GameDetail;
   postMove: (body: Record<string, unknown>) => Promise<Response>;
@@ -126,6 +131,7 @@ export function useLiveGame(
     staleTime: 2_000,
     refetchOnMount: "always",
     refetchOnWindowFocus: true,
+    refetchOnReconnect: pageIsVisible,
     refetchInterval: (query) => pollInterval({
       polling: query.state.data?.status === "active",
       awake, visible, otherHere, every, fast,
@@ -136,7 +142,7 @@ export function useLiveGame(
     mutationFn: (body: Record<string, unknown>) => fetch(`${url}/moves`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(body),
+      body: JSON.stringify({ token, ...body }),
     }),
   });
 

@@ -97,7 +97,7 @@ export function SharedGame({
     () => readQuiet(initial.id),
     () => false,
   );
-  const { game: detail, postMove, updateGame, refreshGame, paused, resume, pollEvery, hurrying, asking, answeredAt } = useLiveGame(initial, seat, poll);
+  const { game: detail, postMove, updateGame, refreshGame, paused, resume, pollEvery, hurrying, asking, answeredAt } = useLiveGame(initial, seat, poll, token);
   const state = settleFromRecord(replayGame(detail), detail);
   // Which way up, and a Reversi board's felt: this reader's own, reaching neither the game nor the other seat.
   const { board, turned, chooseFelt } = useSharedBoard(initial.id, appearance, state.settings, seat);
@@ -202,7 +202,7 @@ export function SharedGame({
      * response exactly as before. Claiming it and then failing to post would
      * leave the game waiting for a move nobody is working on.
      */
-    const response = await postMove({ token, ...body, ...(bot.answering ? { botReply: true } : {}) });
+    const response = await postMove({ ...body, ...(bot.answering ? { botReply: true } : {}) });
     if (!response.ok) {
       const payload = (await response.json().catch(() => null)) as {
         error?: string;

@@ -2,6 +2,7 @@
 
 import { signIn } from "next-auth/react";
 import { useRouter } from "next/navigation";
+import { useQueryClient } from "@tanstack/react-query";
 import { useState, type FormEvent } from "react";
 
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG, INPUT_CLASS, TAP_HEIGHT } from "@/components/ui/ui.constants";
@@ -27,6 +28,7 @@ const AFTER_GOOGLE = `/api/session/google?next=${encodeURIComponent("/me/profile
  */
 export function RemoveAccount({ name, google, fresh }: RemoveAccountProps) {
   const router = useRouter();
+  const queryClient = useQueryClient();
   const say = useSpeaker();
   const REMOVE_COPY = removeCopy(say);
   const hydrated = useHydrated();
@@ -49,6 +51,7 @@ export function RemoveAccount({ name, google, fresh }: RemoveAccountProps) {
       body: JSON.stringify({ confirm: typed, blankSeats }),
     });
     if (response.ok) {
+      queryClient.clear();
       // Replaced rather than pushed, so Back does not return to a page for an account that is gone; refreshed, so no cached page still thinks it exists.
       router.replace("/");
       router.refresh();

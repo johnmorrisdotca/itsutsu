@@ -67,6 +67,7 @@ export function EmbedStats({
     queryFn: ({ signal }) => fetcher(url, signal),
     staleTime: 2_000,
     refetchOnWindowFocus: true,
+    refetchOnReconnect: () => document.visibilityState !== "hidden",
     retry: false,
   });
 
