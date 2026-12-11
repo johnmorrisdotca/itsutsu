@@ -1,6 +1,7 @@
 "use client";
 
-import type { ReactNode } from "react";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { useState, type ReactNode } from "react";
 
 import { registerJaText } from "@/lib/i18n/jaRegistry";
 import type { Locale } from "@/lib/i18n/i18n.types";
@@ -37,6 +38,21 @@ import { LocaleProvider } from "./LocaleProvider";
  * Japanese, about 46 KB compressed, where an English reader pays nothing.
  */
 export function JaLocale({ locale, text, children }: { locale: Locale; text?: JaText; children: ReactNode }) {
+  const [queryClient] = useState(
+    () => new QueryClient({
+      defaultOptions: {
+        queries: {
+          staleTime: 3 * 60_000,
+          refetchOnWindowFocus: false,
+          retry: 1,
+        },
+      },
+    }),
+  );
   if (text !== undefined) registerJaText(text);
-  return <LocaleProvider locale={locale}>{children}</LocaleProvider>;
+  return (
+    <QueryClientProvider client={queryClient}>
+      <LocaleProvider locale={locale}>{children}</LocaleProvider>
+    </QueryClientProvider>
+  );
 }
