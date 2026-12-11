@@ -2,7 +2,7 @@
 
 import { useId, useState } from "react";
 import { ConfirmButton } from "@/components/ui/ConfirmButton";
-import useSWR from "swr";
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 
 import { Button, SectionTitle } from "@/components/ui/Controls";
 import { INPUT_CLASS, TONE_CLASS } from "@/components/ui/ui.constants";
@@ -11,12 +11,14 @@ import type { InviteSummary } from "@/lib/invite/inviteStore";
 /** How many codes the list shows before it folds. */
 const RECENT_INVITES = 5;
 
-type SessionInfo = { signedIn: boolean; admin: boolean; email: string | null };
+import { sessionQuery } from "./sessionQuery";
 
-const json = async <T,>(url: string): Promise<T> => {
-  const response = await fetch(url);
+const INVITES_KEY = ["/api/invites"] as const;
+
+const json = async (signal: AbortSignal): Promise<{ items: InviteSummary[] }> => {
+  const response = await fetch(INVITES_KEY[0], { signal });
   if (!response.ok) throw new Error(String(response.status));
-  return response.json() as Promise<T>;
+  return response.json();
 };
 
 /**
@@ -28,13 +30,25 @@ const json = async <T,>(url: string): Promise<T> => {
  * about to be read aloud or texted to somebody.
  */
 export function AdminInvites() {
-  const { data: session } = useSWR<SessionInfo>("/api/session", json);
+  const { data: session } = useQuery(sessionQuery);
   const isAdmin = session?.admin === true;
 
-  const { data, mutate } = useSWR<{ items: InviteSummary[] }>(
-    isAdmin ? "/api/invites" : null,
-    json,
-  );
+  const queryClient = useQueryClient();
+  const { data } = useQuery({
+    queryKey: INVITES_KEY,
+    queryFn: ({ signal }) => json(signal),
+    enabled: isAdmin,
+  });
+  const { mutateAsync: createInvite } = useMutation({
+    mutationFn: (body: { note: string; maxUses: number }) => fetch(INVITES_KEY[0], {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    }),
+  });
+  const { mutateAsync: revokeInvite } = useMutation({
+    mutationFn: (code: string) => fetch(`${INVITES_KEY[0]}/${encodeURIComponent(code)}`, { method: "DELETE" }),
+  });
 
   const [note, setNote] = useState("");
   /*
@@ -56,17 +70,13 @@ export function AdminInvites() {
   async function mint() {
     setBusy(true);
     try {
-      const response = await fetch("/api/invites", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ note, maxUses: onceOnly ? 1 : 0 }),
-      });
+      const response = await createInvite({ note, maxUses: onceOnly ? 1 : 0 });
       if (response.ok) {
         setMinted((await response.json()) as InviteSummary);
         setNote("");
         setOnceOnly(false);
         setCopied(false);
-        await mutate();
+        await queryClient.invalidateQueries({ queryKey: INVITES_KEY, exact: true });
       }
     } finally {
       setBusy(false);
@@ -74,9 +84,9 @@ export function AdminInvites() {
   }
 
   async function revoke(code: string) {
-    await fetch(`/api/invites/${encodeURIComponent(code)}`, { method: "DELETE" });
+    await revokeInvite(code);
     if (minted?.code === code) setMinted(null);
-    await mutate();
+    await queryClient.invalidateQueries({ queryKey: INVITES_KEY, exact: true });
   }
 
   async function copy(code: string) {

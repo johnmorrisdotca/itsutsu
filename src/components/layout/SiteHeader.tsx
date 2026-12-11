@@ -1,7 +1,8 @@
 import { Suspense } from "react";
 import Link from "@/components/ui/Link";
 
-import { AccountMenu, type Who } from "@/components/auth/AccountMenu";
+import { AccountMenu } from "@/components/auth/AccountMenu";
+import type { Who } from "@/components/auth/accountMenu.types";
 import { currentSession } from "@/lib/auth/currentSession";
 import { memberKeyOf } from "@/lib/auth/memberKey";
 import { currentSpeaker } from "@/lib/i18n/currentLocale";

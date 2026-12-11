@@ -2,7 +2,7 @@
 
 import { Paired } from "@/components/i18n/Paired";
 import { useState } from "react";
-import useSWR from "swr";
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 
 import { ConfirmButton } from "@/components/ui/ConfirmButton";
 import { Button, RowActions } from "@/components/ui/Controls";
@@ -20,8 +20,10 @@ import { MemberRemoveModal } from "./MemberRemoveModal";
 import { MemberWordsModal } from "./MemberWordsModal";
 import type { ClaimSubject, WordsSubject } from "./admin.types";
 
-const json = async (url: string) => {
-  const response = await fetch(url);
+const MEMBERS_KEY = ["/api/members"] as const;
+
+const json = async (signal: AbortSignal) => {
+  const response = await fetch(MEMBERS_KEY[0], { signal });
   if (!response.ok) throw new Error("not the operator");
   return response.json();
 };
@@ -57,13 +59,22 @@ function day(iso: string): string {
  * words were last set, which came down with the list.
  */
 export function AdminMembers() {
-  const { data, mutate } = useSWR<{
+  const queryClient = useQueryClient();
+  const { data } = useQuery<{
     items: MemberSummary[];
     total?: number;
     people?: number;
     robots?: number;
     shown?: number;
-  }>("/api/members", json);
+  }>({ queryKey: MEMBERS_KEY, queryFn: ({ signal }) => json(signal) });
+  const invalidateMembers = () => queryClient.invalidateQueries({ queryKey: MEMBERS_KEY, exact: true });
+  const { mutateAsync: patchMember } = useMutation({
+    mutationFn: (body: Record<string, unknown>) => fetch(MEMBERS_KEY[0], {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    }),
+  });
   const [busy, setBusy] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   /** The member whose Words modal is open, or null. One at a time. */
@@ -76,18 +87,14 @@ export function AdminMembers() {
   async function change(body: Record<string, unknown>, email: string) {
     setBusy(email);
     setError(null);
-    const response = await fetch("/api/members", {
-      method: "PATCH",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(body),
-    });
+    const response = await patchMember(body);
     setBusy(null);
     if (!response.ok) {
       const payload = (await response.json().catch(() => null)) as { error?: string } | null;
       setError(payload?.error ?? "That did not go through.");
       return;
     }
-    await mutate();
+    await invalidateMembers();
   }
 
   /*
@@ -330,14 +337,14 @@ export function AdminMembers() {
             server's to state, and one request after a save is the same thing
             every other control on this list already does.
           */
-          onSaved={() => void mutate()}
+          onSaved={() => void invalidateMembers()}
         />
       )}
       {removing === null ? null : (
-        <MemberRemoveModal member={removing} onClose={() => setRemoving(null)} onRemoved={() => void mutate()} />
+        <MemberRemoveModal member={removing} onClose={() => setRemoving(null)} onRemoved={() => void invalidateMembers()} />
       )}
       {claim === null ? null : (
-        <MemberClaimModal member={claim} onClose={() => setClaim(null)} onAttached={() => void mutate()} />
+        <MemberClaimModal member={claim} onClose={() => setClaim(null)} onAttached={() => void invalidateMembers()} />
       )}
     </section>
   );

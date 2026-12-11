@@ -1,7 +1,7 @@
 "use client";
 
 import { type ReactNode, useId, useState } from "react";
-import useSWR from "swr";
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 
 import { PanelFrame, PanelGroup, PanelRow, PanelState } from "@/components/admin/ControlPanel";
 import { ConfirmButton } from "@/components/ui/ConfirmButton";
@@ -23,10 +23,12 @@ type Loaded = {
   locked?: Partial<Record<SiteSettingKey, string | null>>;
 };
 
-const json = async <T,>(url: string): Promise<T> => {
-  const response = await fetch(url);
+const SITE_KEY = ["/api/site"] as const;
+
+const json = async (signal: AbortSignal): Promise<Loaded> => {
+  const response = await fetch(SITE_KEY[0], { signal });
   if (!response.ok) throw new Error(String(response.status));
-  return response.json() as Promise<T>;
+  return response.json();
 };
 
 /**
@@ -45,7 +47,15 @@ const json = async <T,>(url: string): Promise<T> => {
  * so what is shown is what the site will do.
  */
 export function AdminSite({ modes = null }: { /** Server-rendered rows for the Modes group: Test mode (`TestModeControl`). */ modes?: ReactNode }) {
-  const { data, error, mutate } = useSWR<Loaded>("/api/site", json);
+  const queryClient = useQueryClient();
+  const { data, isError } = useQuery({ queryKey: SITE_KEY, queryFn: ({ signal }) => json(signal) });
+  const { mutateAsync: putSetting } = useMutation({
+    mutationFn: (body: { key: SiteSettingKey; value: string | null }) => fetch(SITE_KEY[0], {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    }),
+  });
   const [busy, setBusy] = useState<SiteSettingKey | null>(null);
   const [problem, setProblem] = useState<string | null>(null);
   const hydrated = useHydrated();
@@ -55,23 +65,19 @@ export function AdminSite({ modes = null }: { /** Server-rendered rows for the M
    * changed this" would read as a fact about the site when it is a fact about
    * a failed request. So it says so, and draws no control until it can read.
    */
-  const unreadable = error !== undefined && data === undefined;
+  const unreadable = isError && data === undefined;
 
   async function save(key: SiteSettingKey, value: string | null) {
     setBusy(key);
     setProblem(null);
     try {
-      const response = await fetch("/api/site", {
-        method: "PUT",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ key, value }),
-      });
+      const response = await putSetting({ key, value });
       if (!response.ok) {
         const body = (await response.json().catch(() => null)) as { error?: string } | null;
         setProblem(body?.error ?? "That was not saved.");
         return;
       }
-      await mutate();
+      await queryClient.invalidateQueries({ queryKey: SITE_KEY, exact: true });
     } finally {
       setBusy(null);
     }

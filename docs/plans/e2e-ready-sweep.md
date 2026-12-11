@@ -228,7 +228,7 @@ a queue with two games in it is a strict-mode violation rather than a wait.
 | `xp-history` | the XP tab and Show more | none | NOT NEEDED — links |
 | `xp-leaderboard` | sortable heads, Top, the two cross-links | none | NOT NEEDED — links |
 | `xp-levels` | the rungs either side | none | NOT NEEDED — links |
-| `admin-words` | the Words link on a member's row, and the modal | `admin-members` | LEFT — the rows come from `useSWR` with no fallback, so a VISIBLE row is already proof the browser has taken over; the spec waits for one before touching it. A mark was added to the panel anyway, for the next spec that needs it. |
+| `admin-words` | the Words link on a member's row, and the modal | `admin-members` | LEFT — the rows come from `useQuery` in the browser, so the spec waits for a visible row before touching it. A mark was added to the panel for the next spec that needs it. |
 
 ## The race, reproduced twice
 

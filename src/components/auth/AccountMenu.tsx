@@ -5,22 +5,16 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
 import Link from "@/components/ui/Link";
 import { useRouter } from "next/navigation";
 import { Suspense, useEffect, useRef, useState } from "react";
-import useSWR from "swr";
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 import { TAP_HEIGHT } from "@/components/ui/ui.constants";
 import { LanguagePicker } from "@/components/layout/LanguagePicker";
 import { FEED_PATH } from "@/lib/feed/feed.constants";
 
 import { ADMIN_SHORTCUTS } from "./admin.constants";
-import type { MenuLanguages, MenuVersion } from "./accountMenu.types";
+import type { MenuLanguages, MenuVersion, Who } from "./accountMenu.types";
+import { sessionQuery } from "./sessionQuery";
 import { useSitePathname } from "@/lib/stranger/useSitePathname";
-
-export type Who = { signedIn: boolean; admin: boolean; email: string | null; name: string | null; picture: string | null; member: boolean };
-
-const fetcher = async (url: string): Promise<Who | null> => {
-  const response = await fetch(url);
-  return response.ok ? response.json() : null;
-};
 
 /*
  * The operator's corners of the Admin page, one click nearer. Tabs of the one
@@ -76,14 +70,21 @@ export function AccountMenu({
    * and signs afresh — a cookie only a request can set. Everybody else was
    * already seen by this page's own render (`currentSession` → `touchMember`,
    * with the day's XP), so the question was a paid request that told the
-   * browser nothing new, on every page view. The menu's own actions still
-   * `mutate()`, and signing in or out reloads the page.
+   * browser nothing new, on every page view.
    */
-  const { data, mutate } = useSWR("/api/session", fetcher, {
-    fallbackData: initial,
-    revalidateOnMount: admit,
-    revalidateOnFocus: false,
-    revalidateIfStale: false,
+  const { data: admitted } = useQuery({
+    ...sessionQuery,
+    enabled: admit,
+    placeholderData: initial,
+    refetchOnMount: "always",
+  });
+  const data = admit ? admitted : initial;
+  const queryClient = useQueryClient();
+  const { mutateAsync: deleteSession } = useMutation({
+    mutationFn: () => fetch("/api/session", { method: "DELETE" }),
+  });
+  const { mutateAsync: rememberLanguage } = useMutation({
+    mutationFn: (href: string) => fetch(href, { redirect: "manual", cache: "no-store", credentials: "same-origin" }),
   });
   const say = useSpeaker();
   /*
@@ -136,10 +137,12 @@ export function AccountMenu({
 
   async function signOut() {
     setOpenAt(null);
-    await fetch("/api/session", { method: "DELETE" });
+    await queryClient.cancelQueries({ queryKey: sessionQuery.queryKey, exact: true });
+    await deleteSession();
     // The pages kept for offline play were drawn for whoever was signed in, so they go with them.
     await forgetKeptPages();
-    await mutate();
+    // Any cached member data belongs to the session that just ended.
+    queryClient.clear();
     router.push("/");
     router.refresh();
   }
@@ -163,7 +166,7 @@ export function AccountMenu({
    */
   async function chooseLanguage(href: string) {
     try {
-      await fetch(href, { redirect: "manual", cache: "no-store", credentials: "same-origin" });
+      await rememberLanguage(href);
     } catch {
       window.location.assign(href);
       return;

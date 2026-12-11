@@ -140,7 +140,7 @@ describe("the list pays nothing for the link", () => {
   it("asks the server for nothing per row", () => {
     const rows = sources.list.slice(sources.list.indexOf("members.map"));
     expect(rows, "the members list fetches something per row").not.toMatch(/fetch\(/);
-    expect(rows).not.toMatch(/useSWR/);
+    expect(rows).not.toMatch(/\buse(?:Query|Queries)\b/);
   });
 
   it("mounts the modal only while it is open", () => {

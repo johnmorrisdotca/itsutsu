@@ -34,8 +34,9 @@ export const PROFILE_WIDTH = {
 export const MY_PUZZLE_ROW = "flex flex-wrap items-center gap-x-3 gap-y-1 rounded-lg border border-rule px-3 py-2 text-sm";
 
 /**
- * The key the header's badge and strip share in SWR's cache: one answer for
+ * The key the header's badge and strip share in the query cache: one answer for
  * both, seeded by the page's own render (`HeaderCountsSeed`) and refreshed
  * from this route only when a tab comes back into focus.
  */
-export const MINE_KEY = "/api/games/mine";
+export const MINE_PATH = "/api/games/mine";
+export const MINE_KEY = [MINE_PATH, "counts"] as const;

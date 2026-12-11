@@ -1,12 +1,13 @@
 "use client";
 
 import { useId, useState } from "react";
-import useSWR from "swr";
+import { useMutation, useQuery } from "@tanstack/react-query";
 
 import { Button, SectionTitle } from "@/components/ui/Controls";
 import { INPUT_CLASS, TONE_CLASS } from "@/components/ui/ui.constants";
 
-type SessionInfo = { signedIn: boolean; admin: boolean; email: string | null };
+import { sessionQuery } from "./sessionQuery";
+
 
 type MintedEmbed = {
   token: string;
@@ -15,12 +16,6 @@ type MintedEmbed = {
   scope: "board" | "data";
   expiresInDays: number;
   snippet: string;
-};
-
-const json = async <T,>(url: string): Promise<T> => {
-  const response = await fetch(url);
-  if (!response.ok) throw new Error(String(response.status));
-  return response.json() as Promise<T>;
 };
 
 /**
@@ -33,7 +28,14 @@ const json = async <T,>(url: string): Promise<T> => {
  * Edge runtime. Expiry retires them, and EMBED_TOKEN_EPOCH retires them all.
  */
 export function AdminEmbeds() {
-  const { data: session } = useSWR<SessionInfo>("/api/session", json);
+  const { data: session } = useQuery(sessionQuery);
+  const { mutateAsync: createEmbed } = useMutation({
+    mutationFn: (body: { label: string; scope: MintedEmbed["scope"] }) => fetch("/api/embed-tokens", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    }),
+  });
   const [label, setLabel] = useState("");
   const [withData, setWithData] = useState(false);
   const [minted, setMinted] = useState<MintedEmbed | null>(null);
@@ -47,13 +49,9 @@ export function AdminEmbeds() {
     if (label.trim() === "") return;
     setBusy(true);
     try {
-      const response = await fetch("/api/embed-tokens", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          label: label.trim(),
-          scope: withData ? "data" : "board",
-        }),
+      const response = await createEmbed({
+        label: label.trim(),
+        scope: withData ? "data" : "board",
       });
       if (response.ok) {
         setMinted((await response.json()) as MintedEmbed);

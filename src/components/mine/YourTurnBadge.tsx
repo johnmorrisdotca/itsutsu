@@ -1,18 +1,10 @@
 "use client";
 
-import useSWR from "swr";
-
+import { useHeaderCounts } from "@/components/layout/useHeaderCounts";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
 import { myGamesCopy } from "./mine.copy";
-import { MINE_KEY } from "./mine.constants";
-
-const fetcher = async (url: string): Promise<{ yourMove: number; offered?: number } | null> => {
-  const response = await fetch(url);
-  // A visitor with no session gets nothing, and shows nothing.
-  return response.ok ? response.json() : null;
-};
 
 /**
  * How many games are waiting on this browser, beside "Play" in the header.
@@ -87,13 +79,8 @@ const fetcher = async (url: string): Promise<{ yourMove: number; offered?: numbe
  *   really serving, and coming back to the tab is a better signal than a
  *   timer: it happens when somebody is there to read the answer.
  *
- * `dedupingInterval` is written down rather than left to the default, because
- * it is the thing that keeps "read it on every page" from meaning "read it on
- * every click". Two seconds: a burst of navigation — a double click, a run
- * through three pages — is one fetch, while a deliberate move and then a look
- * at the queue is two, which is right. Longer would be cheaper and would start
- * showing a stale count immediately after the move that changed it, which is
- * precisely when somebody is looking.
+ * The three header readouts share one query. Its two-second freshness window
+ * avoids another request immediately after a seed or a focus refresh.
  *
  * WHAT IT COSTS, SAID PLAINLY: the count can be stale between navigations. A
  * game somebody else moves in while you sit on one page is not shown until you
@@ -103,13 +90,7 @@ const fetcher = async (url: string): Promise<{ yourMove: number; offered?: numbe
  */
 export function YourTurnBadge() {
   const say = useSpeaker();
-  const { data } = useSWR(MINE_KEY, fetcher, {
-    refreshInterval: 0,
-    // The page's own render hands the count over (`HeaderCountsSeed`): nothing is asked as the page arrives.
-    revalidateOnMount: false,
-    revalidateOnFocus: true,
-    dedupingInterval: 2_000,
-  });
+  const data = useHeaderCounts();
   /*
    * BOTH KINDS OF WAITING, IN ONE PIP. A game wanting a move and an offer
    * wanting an answer are both things waiting on the reader, and a badge that

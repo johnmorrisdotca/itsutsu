@@ -1,20 +1,11 @@
 "use client";
 
 import Link from "@/components/ui/Link";
-import useSWR from "swr";
 
 import { GameCount } from "@/components/games/GameCount";
-import { MINE_KEY } from "@/components/mine/mine.constants";
-import type { RatedRecord } from "@/lib/rating/ratedRecord";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
-
-type Mine = { yourMove: number; going?: number; offered?: number; record?: RatedRecord | null; ip?: number | null };
-
-const fetcher = async (url: string): Promise<Mine | null> => {
-  const response = await fetch(url);
-  return response.ok ? response.json() : null;
-};
+import { useHeaderCounts } from "./useHeaderCounts";
 
 const ITEM = "whitespace-nowrap underline-offset-4 hover:text-ink hover:underline";
 
@@ -22,7 +13,7 @@ const ITEM = "whitespace-nowrap underline-offset-4 hover:text-ink hover:underlin
  * The line's half that changes with play: what is waiting on the reader, and
  * their rated record.
  *
- * The SAME request as the badge beside Play, by the same key, so SWR answers
+ * The SAME request as the badge beside Play, by the same key, so the cache answers
  * both from one fetch: the line costs no request of its own. Each number goes
  * where it points — the waiting games to /play, and each of won, lost and
  * drawn to exactly those rated games, by id, through `GameCount`.
@@ -31,7 +22,7 @@ export function StripGames({ memberId }: { memberId: string }) {
   const hydrated = useHydrated();
   const say = useSpeaker();
   // Seeded by the page's own render (`HeaderCountsSeed`), so nothing is asked as the page arrives; a tab coming back into focus asks.
-  const { data } = useSWR(MINE_KEY, fetcher, { refreshInterval: 0, revalidateOnMount: false, revalidateOnFocus: true, dedupingInterval: 2_000 });
+  const data = useHeaderCounts();
   const moves = data?.yourMove ?? 0;
   const offers = data?.offered ?? 0;
   const going = data?.going ?? 0;
@@ -90,7 +81,7 @@ export function StripGames({ memberId }: { memberId: string }) {
  */
 export function StripIp() {
   const say = useSpeaker();
-  const { data } = useSWR(MINE_KEY, fetcher, { refreshInterval: 0, revalidateOnMount: false, revalidateOnFocus: true, dedupingInterval: 2_000 });
+  const data = useHeaderCounts();
   const ip = data?.ip;
   if (ip === undefined || ip === null) return null;
   return (
