@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useId, useState } from "react";
+import { useQuery } from "@tanstack/react-query";
 
 import type { PlayerSuggestion } from "@/lib/history/gameHistory.types";
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
@@ -34,39 +35,31 @@ export function PlayerNameInput({
 }) {
   const say = useSpeaker();
   const listId = useId();
-  const [suggestions, setSuggestions] = useState<PlayerSuggestion[]>([]);
-
   const query = value.trim();
+  const [settled, setSettled] = useState("");
+  const [lastAnswer, setLastAnswer] = useState<PlayerSuggestion[]>([]);
 
   useEffect(() => {
     if (query.length === 0) return;
-
-    const controller = new AbortController();
-    const timer = setTimeout(async () => {
-      try {
-        const response = await fetch(
-          `/api/players?q=${encodeURIComponent(query)}`,
-          { signal: controller.signal },
-        );
-        if (!response.ok) return;
-        const body = (await response.json()) as { items: PlayerSuggestion[] };
-        setSuggestions(body.items);
-      } catch {
-        // An aborted or failed lookup just means no suggestions this keystroke.
-      }
-    }, DEBOUNCE_MS);
-
-    return () => {
-      controller.abort();
-      clearTimeout(timer);
-    };
+    const timer = setTimeout(() => setSettled(query), DEBOUNCE_MS);
+    return () => clearTimeout(timer);
   }, [query]);
 
-  /*
-   * Derived rather than cleared in the effect: an empty box has no
-   * suggestions by definition, so there is no state to synchronise.
-   */
-  const visible = query.length === 0 ? [] : suggestions;
+  const { data } = useQuery({
+    queryKey: ["/api/players", query],
+    enabled: query.length > 0 && query === settled,
+    queryFn: async ({ signal }): Promise<PlayerSuggestion[]> => {
+      const response = await fetch(`/api/players?q=${encodeURIComponent(query)}`, { signal });
+      if (!response.ok) throw new Error(`lookup failed: ${response.status}`);
+      const body = (await response.json()) as { items: PlayerSuggestion[] };
+      return body.items;
+    },
+    retry: false,
+    refetchOnReconnect: false,
+  });
+  // Keep the last suggestions while typing or after a failed lookup.
+  if (data !== undefined && data !== lastAnswer) setLastAnswer(data);
+  const visible = query.length === 0 ? [] : data ?? lastAnswer;
 
   return (
     <>

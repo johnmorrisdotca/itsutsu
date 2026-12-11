@@ -1,12 +1,12 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useQuery } from "@tanstack/react-query";
 
 import { keepaliveFetch } from "@/lib/api/keepaliveFetch";
 
 import { GAME_STATUS, SEATS, STONES } from "@/lib/gomoku/gomoku.constants";
 import { hasHeadStart } from "@/lib/gomoku/rules/headStart";
-import type { Seat } from "@/lib/gomoku/gomoku.types";
 import type { GameHistoryPage } from "@/lib/history/gameHistory.types";
 import { winStreak } from "@/lib/history/streaks";
 import type { WinStreaks } from "./GameReviewPanel";
@@ -21,7 +21,7 @@ const NO_STREAKS: WinStreaks = { one: null, two: null };
  * A seat's run of consecutive wins, read back from the record it was just
  * filed in. Anonymous seats have no record to read, so they stay unknown.
  */
-async function fetchStreak(name: string): Promise<number | null> {
+async function fetchStreak(name: string, signal: AbortSignal): Promise<number | null> {
   if (name === "") return null;
   const query = new URLSearchParams({
     player: name,
@@ -29,7 +29,7 @@ async function fetchStreak(name: string): Promise<number | null> {
     order: "desc",
     limit: String(STREAK_WINDOW),
   });
-  const response = await fetch(`/api/games?${query}`);
+  const response = await fetch(`/api/games?${query}`, { signal });
   if (!response.ok) return null;
   const page = (await response.json()) as GameHistoryPage;
   /*
@@ -55,42 +55,36 @@ export function useGameRecording(
   kept: { active: boolean; synced: boolean } = { active: false, synced: false },
 ): WinStreaks {
   const recorded = useRef(new Set<string>());
-  /*
-   * Streaks are remembered against the game they were read for, so a new game
-   * or a rewound one reports nothing rather than the last game's run.
-   */
-  const [streaks, setStreaks] = useState<{ game: string; value: WinStreaks }>({
-    game: "",
-    value: NO_STREAKS,
-  });
+  const [filed, setFiled] = useState<ReadonlySet<string>>(() => new Set());
   const { state, names } = session;
-  const signature = state.moves
+  const moves = state.moves
     .map((move) => `${move.row},${move.col},${move.stone}`)
     .join("|");
+  const signature = `${state.settings.variant}:${state.settings.seed}:${moves}`;
+  const finished = state.status === GAME_STATUS.won || state.status === GAME_STATUS.draw;
+  const ready = finished && (kept.active ? kept.synced : filed.has(signature));
+  const oneName = names[SEATS.one].trim();
+  const twoName = names[SEATS.two].trim();
+
+  // Wait for the finished position to reach the record before reading the streaks.
+  const { data: streaks } = useQuery({
+    queryKey: ["/api/games", "streaks", signature, oneName, twoName],
+    enabled: ready,
+    queryFn: async ({ signal }): Promise<WinStreaks> => {
+      const one = fetchStreak(oneName, signal);
+      const [first, second] = await Promise.all([one, oneName === twoName ? one : fetchStreak(twoName, signal)]);
+      return { one: first, two: second };
+    },
+    staleTime: 0,
+    refetchOnReconnect: false,
+    retry: false,
+  });
 
   useEffect(() => {
-    const finished =
-      state.status === GAME_STATUS.won || state.status === GAME_STATUS.draw;
-    if (!finished) return;
-    if (kept.active && !kept.synced) return;
-
-    if (recorded.current.has(signature)) return;
+    if (!finished || kept.active || recorded.current.has(signature)) return;
     recorded.current.add(signature);
 
     const nameFor = (stone: "black" | "white") => names[state.seats[stone]].trim();
-    const seatName = (seat: Seat) => names[seat].trim();
-    const readStreaks = async () => {
-      const [one, two] = await Promise.all([
-        fetchStreak(seatName(SEATS.one)),
-        fetchStreak(seatName(SEATS.two)),
-      ]);
-      setStreaks({ game: signature, value: { one, two } });
-    };
-    if (kept.active) {
-      void readStreaks().catch(() => recorded.current.delete(signature));
-      return;
-    }
-
     const body = {
       blackName: nameFor(STONES.black),
       whiteName: nameFor(STONES.white),
@@ -124,15 +118,15 @@ export function useGameRecording(
      * always did. See `keepaliveFetch`.
      */
     void keepaliveFetch("/api/games", "POST", body)
-      .then(async (response) => {
+      .then((response) => {
         if (!response.ok) throw new Error("not recorded");
-        await readStreaks();
+        setFiled((previous) => new Set(previous).add(signature));
       })
       .catch(() => {
         // A game that could not be filed is not a reason to interrupt play.
         recorded.current.delete(signature);
       });
-  }, [kept.active, kept.synced, names, signature, state]);
+  }, [finished, kept.active, names, signature, state]);
 
-  return streaks.game === signature ? streaks.value : NO_STREAKS;
+  return ready ? streaks ?? NO_STREAKS : NO_STREAKS;
 }

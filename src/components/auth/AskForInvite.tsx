@@ -1,6 +1,7 @@
 "use client";
 
 import { useActionState, useId, useRef, useState } from "react";
+import { useMutation } from "@tanstack/react-query";
 
 import { askForInvite, issueInviteRequestStamp } from "@/app/join/askForInvite.actions";
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
@@ -35,6 +36,7 @@ export function AskForInvite({ stamp, open = false, stampOnOpen = false }: { sta
   const say = useSpeaker();
   const [state, send, sending] = useActionState(askForInvite, IDLE);
   const aboutHint = useId();
+  const { mutateAsync: issueStamp } = useMutation({ mutationFn: issueInviteRequestStamp, gcTime: 0 });
   // undefined: not asked for yet. null: asked, and the site has no secret to sign with.
   const [issued, setIssued] = useState<string | null | undefined>(undefined);
   const asked = useRef(false);
@@ -44,7 +46,7 @@ export function AskForInvite({ stamp, open = false, stampOnOpen = false }: { sta
   function whenOpened(opened: boolean) {
     if (!stampOnOpen || !opened || asked.current) return;
     asked.current = true;
-    void issueInviteRequestStamp().then(setIssued, () => {
+    void issueStamp().then(setIssued, () => {
       asked.current = false;
     });
   }

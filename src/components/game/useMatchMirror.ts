@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useQueryClient } from "@tanstack/react-query";
 
 import { keepaliveFetch } from "@/lib/api/keepaliveFetch";
 import { MOVE_KINDS, VARIANT_SPECS } from "@/lib/gomoku/gomoku.constants";
@@ -143,6 +144,7 @@ export function useMatchMirror(
   /** The match the address named, when the page was opened at one. */
   given: string | null,
 ): { matchId: string | null; synced: boolean } {
+  const queryClient = useQueryClient();
   const { record, state, names } = session;
   const { settings, opener } = state;
   const { seed, variant } = settings;
@@ -200,10 +202,19 @@ export function useMatchMirror(
         remember({ seed, variant, id });
         setBound({ key, id });
       }
+      const url = `/api/games/${id}`;
       if (server.current === null) {
-        const response = await fetch(`/api/games/${id}`);
-        if (!response.ok) throw new Error("not found");
-        const detail = (await response.json()) as GameDetail;
+        const detail = await queryClient.fetchQuery({
+          queryKey: [url, "mirror"],
+          queryFn: async ({ signal }): Promise<GameDetail> => {
+            const response = await fetch(url, { signal });
+            if (!response.ok) throw new Error("not found");
+            return response.json();
+          },
+          staleTime: 0,
+          retry: false,
+          networkMode: "always",
+        });
         server.current = detail.moves.map((move: GameMove) =>
           requestFor(move.kind, move.row, move.col, move.stone, move.from, move.cells, anyColour) ?? {},
         );
@@ -214,14 +225,17 @@ export function useMatchMirror(
         common += 1;
       }
       if (have.length > common) {
-        const response = await call(`/api/games/${id}/moves`, "DELETE", { keep: common });
+        const response = await call(`${url}/moves`, "DELETE", { keep: common });
         if (!response.ok) throw new Error("not taken back");
         server.current = have.slice(0, common);
       }
       for (let i = common; i < target.length; i += 1) {
-        const response = await call(`/api/games/${id}/moves`, "POST", target[i]);
+        const response = await call(`${url}/moves`, "POST", target[i]);
         if (!response.ok) throw new Error("not kept");
         server.current.push(target[i]);
+      }
+      if (have.length > common || target.length > common) {
+        void queryClient.invalidateQueries({ queryKey: [url], exact: true, refetchType: "none" });
       }
       setSyncedTo(record);
     }
@@ -235,7 +249,7 @@ export function useMatchMirror(
     });
     // Names are read when the match is created; a later change does not re-send moves.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [enabled, key, bound, record, settings, variant, seed, opener]);
+  }, [enabled, key, bound, record, settings, variant, seed, opener, queryClient]);
 
   return { matchId: bound.key === key ? bound.id : null, synced: syncedTo === record };
 }

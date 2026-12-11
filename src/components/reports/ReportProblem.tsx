@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { useQueryClient } from "@tanstack/react-query";
 
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
 import { LocalTime } from "@/components/ui/LocalTime";
@@ -54,6 +55,7 @@ function reporterRef(): string {
  */
 export function ReportProblem({ version }: { version: string }) {
   const pathname = useSitePathname();
+  const queryClient = useQueryClient();
   const say = useSpeaker();
   const hydrated = useHydrated();
   const dialog = useRef<HTMLDialogElement>(null);
@@ -91,7 +93,14 @@ export function ReportProblem({ version }: { version: string }) {
     // Half-written words are kept across a close; anything else asks again.
     if (phase === "writing") return;
     setPhase("checking");
-    setPhase((await reportingOpen()) ? "writing" : "paused");
+    const available = await queryClient.fetchQuery({
+      queryKey: ["reportingOpen"],
+      queryFn: () => reportingOpen(),
+      staleTime: 0,
+      retry: false,
+      networkMode: "always",
+    });
+    setPhase(available ? "writing" : "paused");
   }
 
   async function send() {

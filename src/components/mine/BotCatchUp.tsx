@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { useRouter } from "next/navigation";
+import { useQueryClient } from "@tanstack/react-query";
 
 import { botInSeat } from "@/lib/bots/bots";
 import { CATCH_UP_MOVES, CATCH_UP_TIMEOUT_MS } from "@/lib/bots/bots.constants";
@@ -72,6 +73,7 @@ import type { GameState } from "@/lib/gomoku/gomoku.types";
  */
 export function BotCatchUp({ games }: { games: CatchUpSeat[] }) {
   const router = useRouter();
+  const queryClient = useQueryClient();
   /*
    * The games as ONE STRING, so a re-render with the same ones does not start
    * the run again — an array prop is a new array every render, and an effect
@@ -143,10 +145,18 @@ export function BotCatchUp({ games }: { games: CatchUpSeat[] }) {
       });
     };
 
-    const read = async (id: string): Promise<GameDetail | null> => {
-      const answer = await fetch(`/api/games/${id}`, { signal: abort.signal, cache: "no-store" });
-      if (!answer.ok) return null;
-      return (await answer.json()) as GameDetail;
+    const read = (id: string): Promise<GameDetail | null> => {
+      const url = `/api/games/${id}`;
+      return queryClient.fetchQuery({
+        queryKey: [url, "catch-up"],
+        queryFn: async (): Promise<GameDetail | null> => {
+          const answer = await fetch(url, { signal: abort.signal, cache: "no-store" });
+          return answer.ok ? answer.json() : null;
+        },
+        staleTime: 0,
+        retry: false,
+        networkMode: "always",
+      });
     };
 
     /** Posts one turn the way the board does, and hands back the game as it now stands. */
@@ -193,6 +203,9 @@ export function BotCatchUp({ games }: { games: CatchUpSeat[] }) {
         played = true;
         detail = after;
       }
+      if (played) void queryClient.invalidateQueries({
+        queryKey: [`/api/games/${seat.id}`], exact: true, refetchType: "none",
+      });
       return played;
     };
 
@@ -242,7 +255,7 @@ export function BotCatchUp({ games }: { games: CatchUpSeat[] }) {
         settle(null);
       }
     };
-  }, [key]);
+  }, [key, queryClient]);
 
   return null;
 }

@@ -1,6 +1,7 @@
 "use client";
 
 import { Paired } from "@/components/i18n/Paired";
+import { useQueryClient } from "@tanstack/react-query";
 import { useEffect, useState } from "react";
 
 import { Button } from "@/components/ui/Controls";
@@ -47,6 +48,7 @@ export function EndPositions({
   variants: readonly RuleVariant[];
 }) {
   const say = useSpeaker();
+  const queryClient = useQueryClient();
   const ENDINGS_COPY = endingsCopy(say);
   const hydrated = useHydrated();
   const [variant, setVariant] = useState<RuleVariant>(variants[0]);
@@ -66,9 +68,18 @@ export function EndPositions({
     setNote(null);
     await nextPaint();
     try {
-      const answer = await fetch(`/api/members/${encodeURIComponent(memberId)}/endings?variant=${variant}&outcome=${outcome}`);
-      if (!answer.ok) throw new Error(`status ${answer.status}`);
-      const { games } = (await answer.json()) as { games: GameDetail[] };
+      const url = `/api/members/${encodeURIComponent(memberId)}/endings?variant=${variant}&outcome=${outcome}`;
+      const { games } = await queryClient.fetchQuery({
+        queryKey: [url],
+        queryFn: async ({ signal }): Promise<{ games: GameDetail[] }> => {
+          const answer = await fetch(url, { signal });
+          if (!answer.ok) throw new Error(`status ${answer.status}`);
+          return answer.json();
+        },
+        staleTime: 0,
+        retry: false,
+        networkMode: "always",
+      });
       const size = commonSize(games);
       const onBoard = games.filter((game) => game.size === size);
       const frames: MosaicFrame[] = [];

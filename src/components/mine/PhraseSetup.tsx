@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
 
 import { BUTTON_QUIET, BUTTON_STRONG, BUTTON_TAP } from "@/components/ui/ui.constants";
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
@@ -15,6 +16,8 @@ import { emptyArrangement, reconcileArrangement, swapBoxes, type Arrangement } f
 import { WordCandidates } from "./WordCandidates";
 import { WordTiles } from "./WordTiles";
 import { refusalOr } from "@/lib/api/refusalText";
+
+const PHRASE_STATUS_KEY = ["/api/me/phrase"] as const;
 
 /**
  * The four-word phrase, on its own tab of the member's page.
@@ -49,7 +52,20 @@ export function PhraseSetup({ initial }: { initial: PhraseStatusFields }) {
   // The date the words were set is written in the reader's own zone and language, which only the browser knows: it is drawn once `hydrated`, never by the server.
   const say = useSpeaker();
   const WORDS_COPY = wordsCopy(say);
-  const [status, setStatus] = useState(initial);
+  const queryClient = useQueryClient();
+  const { data: status } = useQuery({
+    queryKey: PHRASE_STATUS_KEY,
+    queryFn: async ({ signal }): Promise<PhraseStatusFields> => {
+      const response = await fetch(PHRASE_STATUS_KEY[0], { signal });
+      if (!response.ok) throw new Error(`status ${response.status}`);
+      return response.json();
+    },
+    initialData: initial,
+    refetchOnMount: false,
+    refetchOnReconnect: false,
+    networkMode: "always",
+    retry: false,
+  });
   const [picking, setPicking] = useState(false);
   const [ticket, setTicket] = useState<string | null>(null);
   const [slots, setSlots] = useState<(string | null)[]>([]);
@@ -116,12 +132,6 @@ export function PhraseSetup({ initial }: { initial: PhraseStatusFields }) {
     setArranged((shown) => swapBoxes(shown, from, to));
   }
 
-  async function refreshStatus(): Promise<void> {
-    const response = await fetch("/api/me/phrase");
-    if (!response.ok) return;
-    setStatus((await response.json()) as PhraseStatusFields);
-  }
-
   async function save(): Promise<void> {
     if (ticket === null || !acknowledged) return;
     setBusy(true);
@@ -139,7 +149,7 @@ export function PhraseSetup({ initial }: { initial: PhraseStatusFields }) {
     }
     // The words are done with the moment they are saved: nothing here keeps them.
     cancel();
-    await refreshStatus();
+    await queryClient.invalidateQueries({ queryKey: PHRASE_STATUS_KEY, exact: true });
     setSaved(true);
     router.refresh();
   }
@@ -155,7 +165,7 @@ export function PhraseSetup({ initial }: { initial: PhraseStatusFields }) {
       setError(refusalOr(payload, say, WORDS_COPY.removeFailed));
       return;
     }
-    await refreshStatus();
+    await queryClient.invalidateQueries({ queryKey: PHRASE_STATUS_KEY, exact: true });
     router.refresh();
   }
 

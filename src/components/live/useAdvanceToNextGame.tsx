@@ -3,9 +3,11 @@
 import Link from "@/components/ui/Link";
 import { useRouter } from "next/navigation";
 import { useCallback, useRef, useState } from "react";
+import { useQueryClient } from "@tanstack/react-query";
 
 import { gameCopy } from "@/components/game/game.constants";
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { MINE_PATH } from "@/components/mine/mine.constants";
 import type { Asking } from "@/components/ui/ui.types";
 import { botInSeat } from "@/lib/bots/bots";
 import type { Stone } from "@/lib/gomoku/gomoku.types";
@@ -54,6 +56,7 @@ type Onward = { after: GameDetail; seat: Stone };
 export function useAdvanceToNextGame(afterMove: AfterMove = AFTER_MOVE.nextWaiting) {
   const GAME_COPY = gameCopy(useSpeaker());
   const router = useRouter();
+  const queryClient = useQueryClient();
   const [nowhereToGo, setNowhereToGo] = useState(false);
   /**
    * A ref rather than state, because nothing is drawn from it and a move has to
@@ -80,12 +83,20 @@ export function useAdvanceToNextGame(afterMove: AfterMove = AFTER_MOVE.nextWaiti
         return;
       }
 
-      const response = await fetch("/api/games/mine");
       // A queue that cannot be read is not an empty queue: say nothing and
       // leave them where they are, rather than reporting "nothing is waiting"
       // on the strength of a failed request.
-      if (!response.ok) return;
-      const { groups } = (await response.json()) as { groups?: { yourMove?: MyGame[] } };
+      const queue = await queryClient.fetchQuery({
+        queryKey: [MINE_PATH, "queue"],
+        queryFn: async ({ signal }): Promise<{ groups?: { yourMove?: MyGame[] } } | null> => {
+          const response = await fetch(MINE_PATH, { signal });
+          return response.ok ? response.json() : null;
+        },
+        staleTime: 0,
+        retry: false,
+        networkMode: "always",
+      });
+      if (queue === null) return;
 
       /*
        * The same game only, where that is the answer — Pente to Pente, not
@@ -98,14 +109,14 @@ export function useAdvanceToNextGame(afterMove: AfterMove = AFTER_MOVE.nextWaiti
        * asked for. Somebody who chose this asked to stay within one game.
        */
       const sameAs = afterMove === AFTER_MOVE.sameGame ? after.variant : undefined;
-      const next = nextWaiting(groups?.yourMove ?? [], after.id, sameAs);
+      const next = nextWaiting(queue.groups?.yourMove ?? [], after.id, sameAs);
       if (next === null) {
         setNowhereToGo(true);
         return;
       }
       router.push(matchPath(next.game.variant, next.game.id));
     },
-    [router, afterMove],
+    [router, afterMove, queryClient],
   );
 
   /**

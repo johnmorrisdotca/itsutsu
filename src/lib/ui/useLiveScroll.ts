@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { useQueryClient } from "@tanstack/react-query";
 
 import type { PagedEnvelope } from "@/lib/api/paging.types";
 
@@ -110,6 +111,7 @@ export function useLiveScroll<Item>({
   /** The cursor the server's own page ended at, or null when it was the whole list. */
   from: string | null;
 }): LiveScrollState<Item> {
+  const queryClient = useQueryClient();
   /*
    * WHICH REQUEST THESE PAGES BELONG TO.
    *
@@ -146,10 +148,18 @@ export function useLiveScroll<Item>({
       try {
         const url = new URL(endpoint, window.location.origin);
         url.searchParams.set("cursor", cursor);
-        const response = await fetch(url.toString());
-        if (!response.ok) throw new Error(`The record answered ${response.status}.`);
-        const body = (await response.json()) as PagedEnvelope<Item>;
-        if (!Array.isArray(body.items)) throw new Error("That was not a page of anything.");
+        const body = await queryClient.fetchQuery({
+          queryKey: [endpoint, cursor],
+          queryFn: async ({ signal }): Promise<PagedEnvelope<Item>> => {
+            const response = await fetch(url.toString(), { signal });
+            if (!response.ok) throw new Error(`The record answered ${response.status}.`);
+            const page = (await response.json()) as PagedEnvelope<Item>;
+            if (!Array.isArray(page.items)) throw new Error("That was not a page of anything.");
+            return page;
+          },
+          retry: false,
+          networkMode: "always",
+        });
 
         setPages((held) => {
           /*
@@ -178,7 +188,7 @@ export function useLiveScroll<Item>({
         setLoading(false);
       }
     },
-    [asked, endpoint],
+    [asked, endpoint, queryClient],
   );
 
   useEffect(() => {

@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { useQueryClient } from "@tanstack/react-query";
 
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
 import Link from "@/components/ui/Link";
@@ -40,6 +41,7 @@ const NONE: readonly WallpaperCrossword[] = [];
 
 export function KumimojiWallpaper() {
   const [fetched, setFetched] = useState<WallpaperFetch>({ state: "idle" });
+  const queryClient = useQueryClient();
   const say = useSpeaker();
   const KUMIMOJI_WALLPAPER_COPY = kumimojiWallpaperCopy(say.locale);
   const game = puzzleName(PUZZLE_KINDS.kumimoji, say.locale);
@@ -47,7 +49,13 @@ export function KumimojiWallpaper() {
   function load() {
     if (fetched.state === "loading" || fetched.state === "ready") return;
     setFetched({ state: "loading" });
-    myFinishedCrosswords().then(
+    queryClient.fetchQuery({
+      queryKey: ["myFinishedCrosswords"],
+      queryFn: () => myFinishedCrosswords(),
+      staleTime: 0,
+      retry: false,
+      networkMode: "always",
+    }).then(
       (rows) => setFetched({ state: "ready", rows }),
       (error: unknown) => {
         console.error("[kumimoji wallpaper] could not fetch", error);
