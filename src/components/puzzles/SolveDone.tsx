@@ -1,5 +1,6 @@
 "use client";
 
+import { pairedText } from "@/lib/gomoku/seatWords";
 import Link from "@/components/ui/Link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
@@ -14,8 +15,8 @@ import { viewHref } from "@/lib/history/myGamesViews";
 import { joinQuery, mySolvePath, playPath, setUpPath } from "@/lib/gomoku/slugs";
 import { helpOpensOn, solveHelpSays } from "@/lib/puzzles/solveHelp";
 import { puzzleQuery } from "@/lib/puzzles/puzzleAddress";
-import { puzzleName } from "@/lib/puzzles/puzzleCopy";
-import { PUZZLE_CLOCK_DISPLAY, PUZZLE_KINDS, PUZZLE_SPECS } from "@/lib/puzzles/puzzles.constants";
+import { clockDisplay, puzzleName } from "@/lib/puzzles/puzzleCopy";
+import { PUZZLE_KINDS, PUZZLE_SPECS } from "@/lib/puzzles/puzzles.constants";
 import type { Puzzle } from "@/lib/puzzles/puzzles.types";
 import { clockText } from "@/lib/puzzles/clockText";
 import { wordCountOfGivens } from "@/lib/puzzles/gomoji/futago";
@@ -87,9 +88,9 @@ export function SolveDone({
     const seed = puzzle.kind === "solitaire" ? freshSolitaireSeed(isAnyDeal(puzzle.seed)) : puzzle.kind === "suido" ? freshSuidoSeed(suidoKindOfSeed(puzzle.seed), suidoSquaresOfSeed(puzzle.seed)) : dodge ? freshDodgeSeed() : backwards ? freshBackwardsSeed() : freshSeedOf(words);
     router.push(joinQuery(playPath(puzzle.kind), puzzleQuery({ size: puzzle.size, level: puzzle.level, seed, checks, strict, headStart, words, dodge, backwards, clock })));
   };
-  const timed = PUZZLE_CLOCK_DISPLAY[clock];
+  const timed = clockDisplay(say.locale)[clock];
   // "Tortoise 亀" for an English reader, 亀 for a Japanese one, whose script the kanji is.
-  const timedName = say.pairsWithKanji ? `${timed.label} ${timed.kanji}` : timed.kanji;
+  const timedName = pairedText(say, timed.label, timed.kanji);
   /*
    * A CARD GAME IS WON OR GIVEN UP, never solved: Solitaire's Give up hands the
    * game in as ended (`runOut`), kept among the member's finished games and

@@ -64,7 +64,7 @@ export default async function TablePage({ params, searchParams }: PageProps<"/ga
     return (
       <Page board>
         <SiteHeader />
-        <PageTitle title={ONLINE_COPY.title} kanji={say.locale === "ja" ? "" : ONLINE_COPY.kanji} />
+        <PageTitle title={ONLINE_COPY.title} kanji={say.pairsWithKanji ? ONLINE_COPY.kanji : ""} />
         <p className={`${PANEL_CLASS} text-sm`} data-testid="online-seat-notice">
           {notice}
         </p>
@@ -84,7 +84,7 @@ export default async function TablePage({ params, searchParams }: PageProps<"/ga
       <GameTrailNav game={{ label: gameNameFor(view.game, say), href: gamePath(view.game) }} steps={[{ label: ONLINE_COPY.title }]} />
       {/* Furniture, for just the board, and quiet while a game is played on it (`PlayingNow`). */}
       <div data-chrome data-quiet-in-play>
-        <PageTitle title={say.say("party.onlineTableTitle", { game: gameNameFor(view.game, say) })} kanji={say.locale === "ja" ? "" : ONLINE_COPY.kanji} lead={ONLINE_COPY.lead} />
+        <PageTitle title={say.say("party.onlineTableTitle", { game: gameNameFor(view.game, say) })} kanji={say.pairsWithKanji ? ONLINE_COPY.kanji : ""} lead={ONLINE_COPY.lead} />
       </div>
       {notice !== null ? (
         <p className={`${PANEL_CLASS} text-sm`} data-testid="online-seat-notice">

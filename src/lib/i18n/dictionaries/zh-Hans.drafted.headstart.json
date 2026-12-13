@@ -1,0 +1,19 @@
+{
+  "phrases": {
+    "headstart.stonesDescription": { "text": "Stones set on the star points before the first move. The other colour then moves first, and komi is half a point.", "back": "Stones set on the star points before the first move. The other colour then moves first, and komi is half a point.", "ask": "Awaiting translation." },
+    "headstart.cornersDescription": { "text": "Discs of this colour on the corners before the first move, which nothing can ever turn.", "back": "Discs of this colour on the corners before the first move, which nothing can ever turn.", "ask": "Awaiting translation." },
+    "headstart.menDescription": { "text": "Men taken off the other side's back row before the first move: odds of a man, as the clubs gave them.", "back": "Men taken off the other side's back row before the first move: odds of a man, as the clubs gave them.", "ask": "Awaiting translation." },
+    "headstart.fromGo": { "text": "Go", "back": "Go", "ask": "Awaiting translation." },
+    "headstart.fromOthello": { "text": "Othello", "back": "Othello", "ask": "Awaiting translation." },
+    "headstart.fromDraughts": { "text": "Draughts", "back": "Draughts", "ask": "Awaiting translation." },
+    "headstart.stones.one": { "text": "1 handicap stone", "back": "1 handicap stone", "ask": "Awaiting translation." },
+    "headstart.stones.other": { "text": "{count} handicap stones", "back": "{count} handicap stones", "ask": "Awaiting translation." },
+    "headstart.corners.one": { "text": "1 corner", "back": "1 corner", "ask": "Awaiting translation." },
+    "headstart.corners.other": { "text": "{count} corners", "back": "{count} corners", "ask": "Awaiting translation." },
+    "headstart.men.one": { "text": "a man off the other side", "back": "a man off the other side", "ask": "Awaiting translation." },
+    "headstart.men.other": { "text": "{count} men off the other side", "back": "{count} men off the other side", "ask": "Awaiting translation." },
+    "headstart.freeTurn.one": { "text": "1 free turn", "back": "1 free turn", "ask": "Awaiting translation." },
+    "headstart.freeTurn.other": { "text": "{count} free turns", "back": "{count} free turns", "ask": "Awaiting translation." },
+    "headstart.described": { "text": "{colour} head start: {parts}", "back": "{colour} head start: {parts}", "ask": "Awaiting translation." }
+  }
+}

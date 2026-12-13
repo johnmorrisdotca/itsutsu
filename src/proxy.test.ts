@@ -856,7 +856,7 @@ describe("remembering a language asked for in the address", () => {
   });
 
   it("sets neither cookie for a language the site does not speak", async () => {
-    for (const wrong of ["de", "zh", "es", "klingon", "", "JA"]) {
+    for (const wrong of ["it", "zh", "nl", "klingon", "", "JA"]) {
       const response = await proxy(ask(`/games?lang=${wrong}`));
       expect(response.status, `lang=${wrong} must not redirect`).toBe(200);
       expect(cookiesOn(response), `lang=${wrong} must keep nothing`).toEqual({});

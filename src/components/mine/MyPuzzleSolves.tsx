@@ -33,7 +33,7 @@ function helpWords(solve: MySolve, say: Speaker): string | null {
     // A word's one help is its Head start, kept as a hint (`headStart.ts`), and said as what it was.
     hintsWords(solve.kind, solve.level, solve.hintsUsed, say)?.toLowerCase() ?? null,
   ].filter((part) => part !== null);
-  return parts.length === 0 ? say.say("pset.mine.noHelp") : parts.join(say.locale === "ja" ? "、" : ", ");
+  return parts.length === 0 ? say.say("pset.mine.noHelp") : parts.join(!say.spacesBetweenWords ? "、" : ", ");
 }
 
 /**

@@ -135,5 +135,5 @@ export function pieceColourName(say: Speaker, colour: PieceColour): string {
 
 export function offerWords(colour: PieceColour, say: Speaker): string {
   const name = pieceColourName(say, colour);
-  return `${say.locale === "ja" ? "" : " "}${say.say("pieces.refusal.free", { colour: name })}`;
+  return `${!say.spacesBetweenWords ? "" : " "}${say.say("pieces.refusal.free", { colour: name })}`;
 }

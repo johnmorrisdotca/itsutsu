@@ -1,7 +1,7 @@
+import { dictionaryFor } from "./jaText";
 import { describe, expect, it } from "vitest";
 
 import { fill, placeholdersIn, speaker } from "./i18n";
-import { PHRASES } from "./i18n.constants";
 
 describe("filling a sentence in", () => {
   it("puts the value where the name is", () => {
@@ -37,9 +37,8 @@ describe("saying something", () => {
     expect(speaker("ja").say("rules.play.button")).toBe("遊ぶ →");
   });
 
-  it("falls back to the English original for a language with no dictionary", () => {
-    // `de` is declared in LOCALES and has nothing to say yet.
-    expect(speaker("de").say("rules.object")).toBe(PHRASES["rules.object"]);
+  it("reads the selected dictionary for a newly offered language", () => {
+    expect(speaker("de").say("rules.object")).toBe(dictionaryFor("de")["rules.object"]);
   });
 });
 
@@ -74,7 +73,7 @@ describe("LOCALE + JP", () => {
    * Han scripts stacked is the same redundancy, whichever two.
    */
   it("shows no second copy to a Chinese reader either", () => {
-    expect(speaker("zh").pair("nav.players", "対局者").kanji).toBeNull();
+    expect(speaker("zh-Hans").pair("nav.players", "対局者").kanji).toBeNull();
   });
 
   it("says null rather than an empty string when there is no pairing", () => {
@@ -110,7 +109,7 @@ describe("a name, which is nobody's to translate", () => {
    * questions forbids.
    */
   it("does not hand Japanese orthography to a Chinese reader", () => {
-    const shown = speaker("zh").pairName("Gomoku", "五目並べ");
+    const shown = speaker("zh-Hant").pairName("Gomoku", "五目並べ");
     expect(shown.text).toBe("Gomoku");
     expect(shown.kanji).toBeNull();
   });

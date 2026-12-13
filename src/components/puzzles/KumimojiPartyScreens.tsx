@@ -174,7 +174,7 @@ export function KumimojiPartyOrder({ game, onEnd }: { game: PartyGame; onEnd: ()
 
 /** A word in brackets after a name: " (bot)" in English, "（コンピュータ）" in Japanese. */
 function marked(say: Speaker, key: PhraseKey): string {
-  return say.locale === "ja" ? `（${say.say(key)}）` : ` (${say.say(key)})`;
+  return !say.spacesBetweenWords ? `（${say.say(key)}）` : ` (${say.say(key)})`;
 }
 
 /** The line over the finish: who won, how. */

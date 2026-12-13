@@ -71,7 +71,7 @@ export function JaLocale({ locale, text, children }: { locale: Locale; text?: Ja
       },
     }),
   );
-  if (text !== undefined) registerJaText(text);
+  if (locale !== "en" && text !== undefined) registerJaText(text, locale);
   return (
     <QueryClientProvider client={queryClient}>
       <LocaleProvider locale={locale}>{children}</LocaleProvider>

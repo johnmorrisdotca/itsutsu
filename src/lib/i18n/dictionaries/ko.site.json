@@ -1,0 +1,60 @@
+{
+  "phrases": {
+    "nav.about": {
+      "text": "About",
+      "where": "the About page's own heading"
+    },
+    "nav.rules": {
+      "text": "Rules",
+      "where": "the Rules trail and heading on a game's rules page"
+    },
+    "nav.record": {
+      "text": "Game history",
+      "where": "the Game history page's title"
+    },
+    "nav.players": {
+      "text": "Players",
+      "where": "the Players page heading"
+    },
+    "nav.everyGame": {
+      "text": "All games",
+      "where": "the All games heading on /games, over the catalogue"
+    },
+    "nav.learn": {
+      "text": "Learn",
+      "where": "the Learn heading on its own page"
+    },
+    "nav.admin": {
+      "text": "Admin",
+      "where": "the Admin page's own heading, the join form, and the operator badge"
+    },
+    "filter.board": {
+      "text": "Board",
+      "where": "the Board section of every rules page"
+    },
+    "filter.rules": {
+      "text": "Rules",
+      "where": "the Rules field in the record's filter bar"
+    },
+    "rules.object": {
+      "text": "Objective",
+      "where": "the Objective section of every rules page"
+    },
+    "rules.board": {
+      "text": "Board",
+      "where": "the Board section of every rules page"
+    },
+    "rules.play": {
+      "text": "How to play",
+      "where": "the How to play section of every rules page"
+    },
+    "rules.house": {
+      "text": "House rules",
+      "where": "the House rules section of every rules page"
+    },
+    "rules.learn": {
+      "text": "Learn",
+      "where": "the Learn panel in a game's rules sidebar"
+    }
+  }
+}

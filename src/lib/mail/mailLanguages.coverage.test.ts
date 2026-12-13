@@ -1,3 +1,4 @@
+import { OFFERED_LOCALES as LOCALES } from "@/lib/i18n/dictionaries";
 import { describe, expect, it } from "vitest";
 
 import { RESULT_REASONS } from "@/components/history/resultCard.constants";
@@ -31,7 +32,7 @@ import { noticeMail } from "./noticeMail";
  * typed is theirs in any language), and a game whose own-script name is not Japanese (Caro is "Cờ ca-rô").
  */
 
-const LOCALES: readonly Locale[] = ["en", "ja"];
+
 const NAMES = ["Itsutsu", "Hanako", "Kuro", "Kenji", "Tanaka", "Morris", "ID", "retired-game", "Cờ ca-rô"];
 const STOP = "https://itsutsu.com/stop/t0k3n";
 const DAY = 24 * 60 * 60 * 1000;
@@ -112,7 +113,10 @@ describe.each(LOCALES)("every notice in %s", (locale) => {
       expect(mail.text, `${name}: no way to the reader's games`).toContain("https://itsutsu.com/play");
     }
   });
+});
 
+describe.each(["en", "ja"] as const)("the language of each %s notice", (locale) => {
+  const notices = everyNotice(locale);
   it(locale === "ja" ? "has no English sentence in it, and is Japanese from its subject to its footer" : "has no Japanese in it", () => {
     for (const { name, mail } of notices) {
       if (locale === "ja") {

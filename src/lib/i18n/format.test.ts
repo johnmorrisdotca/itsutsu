@@ -4,7 +4,7 @@ import { calendarDay, calendarMonth, readerDay } from "@/lib/ui/when";
 
 import { OFFERED_LOCALES } from "./dictionaries";
 import { FORMATS } from "./format.constants";
-import { formatSpecFor, listIn, listPiecesIn, numberIn, pluralFormIn, wordsIn } from "./format";
+import { listIn, listPiecesIn, numberIn, pluralFormIn, wordsIn } from "./format";
 import { speaker } from "./i18n";
 import { LOCALE_LIST } from "./i18n.constants";
 
@@ -33,8 +33,13 @@ describe("every language the site offers writes dates, numbers and lists", () =>
     }
   });
 
-  it("reads English for a language with no row, as an unanswered phrase does", () => {
-    expect(formatSpecFor("de")).toBe(FORMATS.en);
+  it.each([
+    ["zh-Hans", "12,345.6", "2026年10月6日"], ["zh-Hant", "12,345.6", "2026年10月6日"],
+    ["de", "12.345,6", "6. Oktober 2026"], ["fr", "12\u00a0345,6", "6 octobre 2026"],
+    ["es", "12.345,6", "6 de octubre de 2026"], ["ko", "12,345.6", "2026년 10월 6일"],
+  ] as const)("%s formats a number and a calendar day", (locale, number, date) => {
+    expect(numberIn(locale, 12345.6)).toBe(number);
+    expect(calendarDay(locale, "2026-10-06", "long")).toBe(date);
   });
 });
 

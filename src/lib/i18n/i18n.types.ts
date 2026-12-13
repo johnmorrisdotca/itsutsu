@@ -1,32 +1,26 @@
 /**
  * The shapes the site's languages are described with.
  *
- * Two ideas live here and are deliberately kept apart. A `Locale` is a
- * language the site has a name and a script for; a language it can actually
- * *speak* is one that also has a dictionary, which is a different question
- * and is answered by `OFFERED_LOCALES` in `i18n.constants.ts`. Offering a
- * language the site cannot yet say anything in would be a picker entry that
- * does nothing — a value in range that means "nothing".
+ * The picker order and regional conventions live in `i18n.constants.ts`.
  */
 
 /** A language the site has a name and a script for. */
-export type Locale = "en" | "es" | "ja" | "zh" | "de";
+export type Locale = "en" | "ja" | "zh-Hans" | "zh-Hant" | "de" | "fr" | "es" | "ko";
 
 /**
  * The writing system a language is set in, as far as the LOCALE + JP pairing
  * is concerned — which is the only question this site asks of it.
  *
- * `han` is the one that matters: Japanese and Chinese are already written in
- * the script the kanji beside a heading is written in, so for a reader of
- * either there is no pairing left to make. Everything else is `latin` here,
- * which is a simplification the day a Cyrillic or Arabic locale arrives: the
- * value that has to be right is only ever "is this the kanji's own script".
+ * Han-script readers see a single heading. Hangul and Latin-script headings
+ * keep the site’s Japanese name alongside the reader’s language.
  */
-export type Script = "latin" | "han";
+export type Script = "latin" | "han" | "hangul";
 
 export type LocaleSpec = {
-  /** BCP 47, for the `lang` attribute and for `Intl`. */
+  /** BCP 47, for the document and its language links. */
   tag: string;
+  /** Regional conventions for dates, times and numbers. */
+  formatTag: string;
   /** What the language calls itself, which is what a picker should show. */
   endonym: string;
   /** What an English reader calls it, for prose and for a title attribute. */

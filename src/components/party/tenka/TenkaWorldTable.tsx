@@ -41,9 +41,9 @@ export function TenkaWorldTable({ say }: { say: Speaker }) {
                     .map((territory) => {
                       const name = territoryName(TENKA_TERRITORIES[territory], say);
                       const sea = TENKA_TERRITORIES[territory].sea.map((other) => territoryName(TENKA_TERRITORIES[other], say));
-                      return sea.length > 0 ? say.say("party.tenka.bySea", { name, others: sea.join(say.locale === "ja" ? "、" : ", ") }) : name;
+                      return sea.length > 0 ? say.say("party.tenka.bySea", { name, others: sea.join(!say.spacesBetweenWords ? "、" : ", ") }) : name;
                     })
-                    .join(say.locale === "ja" ? "；" : "; ")}
+                    .join(!say.spacesBetweenWords ? "；" : "; ")}
                 </td>
               </tr>
             ))}

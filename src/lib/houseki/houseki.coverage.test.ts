@@ -1,3 +1,4 @@
+import { OFFERED_LOCALES } from "@/lib/i18n/dictionaries";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 
@@ -117,7 +118,7 @@ describe("every Houseki game is finished, not just declared", () => {
   });
 
   it.each(HOUSEKI_KIND_LIST)("%s tells a reader what it is, in English and in Japanese", (kind) => {
-    for (const locale of ["en", "ja"] as const) {
+    for (const locale of OFFERED_LOCALES) {
       const copy = housekiCopy(kind, locale);
       for (const text of [copy.label, copy.kanji, copy.tagline, copy.origin, copy.board]) expect(text.length, `${kind} ${locale}`).toBeGreaterThan(0);
       expect(copy.rules.length, `${kind} ${locale}`).toBeGreaterThanOrEqual(5);

@@ -13,5 +13,5 @@ import type { JaPartyText } from "./jaText.types";
  * hold what the Japanese says for each of an English table's sentences.
  */
 export function partyTable<T>(english: T, name: keyof JaPartyText["tables"], locale: Locale): T {
-  return locale === "ja" ? overlay(english, jaText().party.tables[name] as never) : english;
+  return locale !== "en" ? overlay(english, jaText(locale).party.tables[name] as never) : english;
 }

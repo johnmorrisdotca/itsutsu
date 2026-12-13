@@ -1,0 +1,22 @@
+{
+  "phrases": {
+    "messages.title": { "text": "Messages", "back": "Messages", "ask": "Awaiting translation." },
+    "messages.with": { "text": "Between you and {who}", "back": "Between you and {who}", "ask": "Awaiting translation." },
+    "messages.placeholder": { "text": "Write to them…", "back": "Write to them…", "ask": "Awaiting translation." },
+    "messages.send": { "text": "Send", "back": "Send", "ask": "Awaiting translation." },
+    "messages.failed": { "text": "That did not send. Try again in a moment.", "back": "That did not send. Try again in a moment.", "ask": "Awaiting translation." },
+    "messages.empty": { "text": "Nothing written yet. Say hello — it reaches their inbox.", "back": "Nothing written yet. Say hello — it reaches their inbox.", "ask": "Awaiting translation." },
+    "messages.ignored": { "text": "You have ignored them, so nothing they write is shown here, and you cannot write to them until you take it off.", "back": "You have ignored them, so nothing they write is shown here, and you cannot write to them until you take it off.", "ask": "Awaiting translation." },
+    "messages.you": { "text": "You", "back": "You", "ask": "Awaiting translation." },
+    "messages.childClosed": { "text": "This player is under 13, so only the people on their own buddy list can write to them. If they add you as a buddy, you can write here.", "back": "This player is under 13, so only the people on their own buddy list can write to them. If they add you as a buddy, you can write here.", "ask": "Awaiting translation." },
+    "messages.nobody": { "text": "There is nobody here by that name to write to.", "back": "There is nobody here by that name to write to.", "ask": "Awaiting translation." },
+    "messages.refuseNoSuchMember": { "text": "There is nobody by that name to write to.", "back": "There is nobody by that name to write to.", "ask": "Awaiting translation." },
+    "messages.refuseNotAPerson": { "text": "Only a person can be written to — a bot does not read.", "back": "Only a person can be written to — a bot does not read.", "ask": "Awaiting translation." },
+    "messages.refuseToYourself": { "text": "That is you.", "back": "That is you.", "ask": "Awaiting translation." },
+    "messages.refuseNotTaking": { "text": "They are not taking messages from you.", "back": "They are not taking messages from you.", "ask": "Awaiting translation." },
+    "messages.refuseYouIgnore": { "text": "You have ignored them. Take that off to write to them.", "back": "You have ignored them. Take that off to write to them.", "ask": "Awaiting translation." },
+    "messages.refuseChild": { "text": "This player is under 13, so only the people on their own buddy list can write to them.", "back": "This player is under 13, so only the people on their own buddy list can write to them.", "ask": "Awaiting translation." },
+    "messages.refuseEmpty": { "text": "Say something first.", "back": "Say something first.", "ask": "Awaiting translation." },
+    "messages.refuseTooLong": { "text": "That is too long for a message.", "back": "That is too long for a message.", "ask": "Awaiting translation." }
+  }
+}

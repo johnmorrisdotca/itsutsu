@@ -81,7 +81,7 @@ export function TenkaHand({
               onClick={() => onMove({ kind: TENKA_MOVES.trade, cards })}
               data-testid="tenka-trade"
             >
-              {say.say("party.tenka.tradeKinds", { trade: TENKA_COPY.trade(tradeValue(game.trades)), kinds: cards.map((card) => KIND_WORDS(cardKind(card, tenkaMapOf(game)))).join(say.locale === "ja" ? "、" : ", ") })}
+              {say.say("party.tenka.tradeKinds", { trade: TENKA_COPY.trade(tradeValue(game.trades)), kinds: cards.map((card) => KIND_WORDS(cardKind(card, tenkaMapOf(game)))).join(!say.spacesBetweenWords ? "、" : ", ") })}
             </button>
           ))}
         </>

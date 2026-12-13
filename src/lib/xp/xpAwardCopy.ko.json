@@ -1,0 +1,541 @@
+{
+  "awards": {
+    "joined": {
+      "label": "Joined",
+      "blurb": "For being here at all. Once, ever.",
+      "sentence": "Welcome to Itsutsu.",
+      "back": "Joined. For being here at all. Once, ever.. Welcome to Itsutsu.",
+      "ask": "Awaiting translation."
+    },
+    "dailyVisit": {
+      "label": "A new day",
+      "blurb": "For looking in, once a day.",
+      "sentence": "Good to see you again.",
+      "back": "A new day. For looking in, once a day.. Good to see you again.",
+      "ask": "Awaiting translation."
+    },
+    "dayStreak7": {
+      "label": "Seven days running",
+      "blurb": "For a week of days without missing one.",
+      "sentence": "Seven days in a row.",
+      "back": "Seven days running. For a week of days without missing one.. Seven days in a row.",
+      "ask": "Awaiting translation."
+    },
+    "dayStreak30": {
+      "label": "Thirty days running",
+      "blurb": "For a month of days without missing one.",
+      "sentence": "Thirty days in a row.",
+      "back": "Thirty days running. For a month of days without missing one.. Thirty days in a row.",
+      "ask": "Awaiting translation."
+    },
+    "dayStreak100": {
+      "label": "A hundred days running",
+      "blurb": "For a hundred days without missing one.",
+      "sentence": "A hundred days in a row.",
+      "back": "A hundred days running. For a hundred days without missing one.. A hundred days in a row.",
+      "ask": "Awaiting translation."
+    },
+    "dayStreak365": {
+      "label": "A year running",
+      "blurb": "For a whole year without missing a day. It repeats, so it is worth repeating for.",
+      "sentence": "A year without missing a day.",
+      "back": "A year running. For a whole year without missing a day. It repeats, so it is worth repeating for.. A year without missing a day.",
+      "ask": "Awaiting translation."
+    },
+    "weekendGame": {
+      "label": "Weekend game",
+      "blurb": "For finishing a game at the weekend. Once a weekend.",
+      "sentence": "A game at the weekend.",
+      "back": "Weekend game. For finishing a game at the weekend. Once a weekend.. A game at the weekend.",
+      "ask": "Awaiting translation."
+    },
+    "backFromAway": {
+      "label": "Back from away",
+      "blurb": "For coming back after time away.",
+      "sentence": "Welcome back.",
+      "back": "Back from away. For coming back after time away.. Welcome back.",
+      "ask": "Awaiting translation."
+    },
+    "yearHere": {
+      "label": "A year on Itsutsu",
+      "blurb": "For every year since you joined, with a hundred games played here.",
+      "sentence": "Another year on Itsutsu.",
+      "back": "A year on Itsutsu. For every year since you joined, with a hundred games played here.. Another year on Itsutsu.",
+      "ask": "Awaiting translation."
+    },
+    "yearsHere5": {
+      "label": "Five years on Itsutsu",
+      "blurb": "For five years since you joined, with a hundred games played here. Once.",
+      "sentence": "Five years on Itsutsu.",
+      "back": "Five years on Itsutsu. For five years since you joined, with a hundred games played here. Once.. Five years on Itsutsu.",
+      "ask": "Awaiting translation."
+    },
+    "yearsHere10": {
+      "label": "Ten years on Itsutsu",
+      "blurb": "For ten years since you joined, with a hundred games played here. Once.",
+      "sentence": "Ten years on Itsutsu.",
+      "back": "Ten years on Itsutsu. For ten years since you joined, with a hundred games played here. Once.. Ten years on Itsutsu.",
+      "ask": "Awaiting translation."
+    },
+    "firstGameEver": {
+      "label": "Your first game",
+      "blurb": "For finishing your very first game here.",
+      "sentence": "Your first game on Itsutsu.",
+      "back": "Your first game. For finishing your very first game here.. Your first game on Itsutsu.",
+      "ask": "Awaiting translation."
+    },
+    "gameFinished": {
+      "label": "Game finished",
+      "blurb": "For seeing a game through, won or lost.",
+      "sentence": "A game seen through.",
+      "back": "Game finished. For seeing a game through, won or lost.. A game seen through.",
+      "ask": "Awaiting translation."
+    },
+    "gameWon": {
+      "label": "Game won",
+      "blurb": "For winning one, on top of what finishing it paid.",
+      "sentence": "A game won.",
+      "back": "Game won. For winning one, on top of what finishing it paid.. A game won.",
+      "ask": "Awaiting translation."
+    },
+    "wonVsPerson": {
+      "label": "Won against a person",
+      "blurb": "On top of the win, for beating somebody rather than something.",
+      "sentence": "Beat a real person.",
+      "back": "Won against a person. On top of the win, for beating somebody rather than something.. Beat a real person.",
+      "ask": "Awaiting translation."
+    },
+    "wonVsBuddy": {
+      "label": "Won against a buddy",
+      "blurb": "On top again, for beating somebody on your buddy list.",
+      "sentence": "Beat one of your buddies.",
+      "back": "Won against a buddy. On top again, for beating somebody on your buddy list.. Beat one of your buddies.",
+      "ask": "Awaiting translation."
+    },
+    "revengeWin": {
+      "label": "Turned it around",
+      "blurb": "For beating somebody at a game they had beaten you at. Once per rivalry.",
+      "sentence": "You turned that one around.",
+      "back": "Turned it around. For beating somebody at a game they had beaten you at. Once per rivalry.. You turned that one around.",
+      "ask": "Awaiting translation."
+    },
+    "longGame": {
+      "label": "A long game",
+      "blurb": "For a game that went the distance.",
+      "sentence": "That one went the distance.",
+      "back": "A long game. For a game that went the distance.. That one went the distance.",
+      "ask": "Awaiting translation."
+    },
+    "comeback": {
+      "label": "A comeback",
+      "blurb": "For winning a game you were losing.",
+      "sentence": "Won from behind.",
+      "back": "A comeback. For winning a game you were losing.. Won from behind.",
+      "ask": "Awaiting translation."
+    },
+    "winStreak3": {
+      "label": "Three in a row",
+      "blurb": "For three wins without a loss between them.",
+      "sentence": "Three wins in a row.",
+      "back": "Three in a row. For three wins without a loss between them.. Three wins in a row.",
+      "ask": "Awaiting translation."
+    },
+    "winStreak5": {
+      "label": "Five in a row",
+      "blurb": "For five wins without a loss between them.",
+      "sentence": "Five wins in a row.",
+      "back": "Five in a row. For five wins without a loss between them.. Five wins in a row.",
+      "ask": "Awaiting translation."
+    },
+    "winStreak10": {
+      "label": "Ten in a row",
+      "blurb": "For ten wins without a loss between them.",
+      "sentence": "Ten wins in a row.",
+      "back": "Ten in a row. For ten wins without a loss between them.. Ten wins in a row.",
+      "ask": "Awaiting translation."
+    },
+    "upsetWin": {
+      "label": "An upset",
+      "blurb": "On top of the win, for beating an established player rated at least a hundred above you.",
+      "sentence": "You beat somebody better than you.",
+      "back": "An upset. On top of the win, for beating an established player rated at least a hundred above you.. You beat somebody better than you.",
+      "ask": "Awaiting translation."
+    },
+    "bigUpsetWin": {
+      "label": "A big upset",
+      "blurb": "On top of the win, for beating an established player rated at least two hundred above you.",
+      "sentence": "You beat somebody far better than you.",
+      "back": "A big upset. On top of the win, for beating an established player rated at least two hundred above you.. You beat somebody far better than you.",
+      "ask": "Awaiting translation."
+    },
+    "giantKilled": {
+      "label": "A giant killed",
+      "blurb": "On top of the win, for beating a highly ranked player rated at least three hundred above you.",
+      "sentence": "You beat one of the best players here.",
+      "back": "A giant killed. On top of the win, for beating a highly ranked player rated at least three hundred above you.. You beat one of the best players here.",
+      "ask": "Awaiting translation."
+    },
+    "firstOfVariant": {
+      "label": "A game you had not played",
+      "blurb": "For your first game of a game. There are {games} of them.",
+      "sentence": "A game you had never played.",
+      "back": "A game you had not played. For your first game of a game. There are {games} of them.. A game you had never played.",
+      "ask": "Awaiting translation."
+    },
+    "firstWinAtVariant": {
+      "label": "First win at a game",
+      "blurb": "For your first win at one of the {games}.",
+      "sentence": "Your first win at this one.",
+      "back": "First win at a game. For your first win at one of the {games}.. Your first win at this one.",
+      "ask": "Awaiting translation."
+    },
+    "firstOfFamily": {
+      "label": "A family you had not met",
+      "blurb": "For your first game from one of the {families} families.",
+      "sentence": "A whole family you had not met.",
+      "back": "A family you had not met. For your first game from one of the {families} families.. A whole family you had not met.",
+      "ask": "Awaiting translation."
+    },
+    "everyFamilyPlayed": {
+      "label": "Every family played",
+      "blurb": "For playing a game from all {families} families.",
+      "sentence": "All {families} families played.",
+      "back": "Every family played. For playing a game from all {families} families.. All {families} families played.",
+      "ask": "Awaiting translation."
+    },
+    "everyVariantPlayed": {
+      "label": "Every game played",
+      "blurb": "For playing all {games} games on the site.",
+      "sentence": "All {games} games played.",
+      "back": "Every game played. For playing all {games} games on the site.. All {games} games played.",
+      "ask": "Awaiting translation."
+    },
+    "everyVariantWonInFamily": {
+      "label": "A family won",
+      "blurb": "For winning at every game in a family of more than one game. Paid on the win that completes it.",
+      "sentence": "You have won at every game in this family.",
+      "back": "A family won. For winning at every game in a family of more than one game. Paid on the win that completes it.. You have won at every game in this family.",
+      "ask": "Awaiting translation."
+    },
+    "puzzleSolved": {
+      "label": "Puzzle solved",
+      "blurb": "For solving a puzzle right through, checked by the site. The same puzzle pays once.",
+      "sentence": "A puzzle solved.",
+      "back": "Puzzle solved. For solving a puzzle right through, checked by the site. The same puzzle pays once.. A puzzle solved.",
+      "ask": "Awaiting translation."
+    },
+    "puzzleEnded": {
+      "label": "Puzzle played out",
+      "blurb": "For playing a puzzle to its end without solving it: a word to its last guess, or any puzzle until its clock runs out. The same puzzle pays once.",
+      "sentence": "A puzzle played to the end.",
+      "back": "Puzzle played out. For playing a puzzle to its end without solving it: a word to its last guess, or any puzzle until its clock runs out. The same puzzle pays once.. A puzzle played to the end.",
+      "ask": "Awaiting translation."
+    },
+    "raceWon": {
+      "label": "Race won",
+      "blurb": "For the faster correct solve when two people race one puzzle.",
+      "sentence": "You won the race.",
+      "back": "Race won. For the faster correct solve when two people race one puzzle.. You won the race.",
+      "ask": "Awaiting translation."
+    },
+    "wins10": {
+      "label": "Ten wins at a game",
+      "blurb": "For your tenth win at one of the games. Once per game.",
+      "sentence": "Ten wins at this game.",
+      "back": "Ten wins at a game. For your tenth win at one of the games. Once per game.. Ten wins at this game.",
+      "ask": "Awaiting translation."
+    },
+    "wins100": {
+      "label": "A hundred wins at a game",
+      "blurb": "For your hundredth win at one of the games. Once per game.",
+      "sentence": "A hundred wins at this game.",
+      "back": "A hundred wins at a game. For your hundredth win at one of the games. Once per game.. A hundred wins at this game.",
+      "ask": "Awaiting translation."
+    },
+    "wins250": {
+      "label": "Two hundred and fifty wins",
+      "blurb": "For two hundred and fifty wins at one of the games. Once per game.",
+      "sentence": "Two hundred and fifty wins at this game.",
+      "back": "Two hundred and fifty wins. For two hundred and fifty wins at one of the games. Once per game.. Two hundred and fifty wins at this game.",
+      "ask": "Awaiting translation."
+    },
+    "wins500": {
+      "label": "Five hundred wins at a game",
+      "blurb": "For five hundred wins at one of the games. Once per game.",
+      "sentence": "Five hundred wins at this game.",
+      "back": "Five hundred wins at a game. For five hundred wins at one of the games. Once per game.. Five hundred wins at this game.",
+      "ask": "Awaiting translation."
+    },
+    "wins1000": {
+      "label": "A thousand wins at a game",
+      "blurb": "For a thousand wins at one of the games. Once per game.",
+      "sentence": "A thousand wins at this game.",
+      "back": "A thousand wins at a game. For a thousand wins at one of the games. Once per game.. A thousand wins at this game.",
+      "ask": "Awaiting translation."
+    },
+    "losses10": {
+      "label": "Good Sport",
+      "blurb": "For ten losses at one game. Somebody needed a game worth winning.",
+      "sentence": "Ten losses at this game. A good sport.",
+      "back": "Good Sport. For ten losses at one game. Somebody needed a game worth winning.. Ten losses at this game. A good sport.",
+      "ask": "Awaiting translation."
+    },
+    "losses50": {
+      "label": "Sparring Partner",
+      "blurb": "For fifty losses at one game. Everybody gets better against you.",
+      "sentence": "Fifty losses at this game. A sparring partner.",
+      "back": "Sparring Partner. For fifty losses at one game. Everybody gets better against you.. Fifty losses at this game. A sparring partner.",
+      "ask": "Awaiting translation."
+    },
+    "losses100": {
+      "label": "Stepping Stone",
+      "blurb": "For a hundred losses at one game. Winners climbed on you, and thank you.",
+      "sentence": "A hundred losses at this game. A stepping stone.",
+      "back": "Stepping Stone. For a hundred losses at one game. Winners climbed on you, and thank you.. A hundred losses at this game. A stepping stone.",
+      "ask": "Awaiting translation."
+    },
+    "losses250": {
+      "label": "Worthy Opponent",
+      "blurb": "For two hundred and fifty losses at one game, and still sitting down to play.",
+      "sentence": "Two hundred and fifty losses at this game. A worthy opponent.",
+      "back": "Worthy Opponent. For two hundred and fifty losses at one game, and still sitting down to play.. Two hundred and fifty losses at this game. A worthy opponent.",
+      "ask": "Awaiting translation."
+    },
+    "losses500": {
+      "label": "Never Gives Up",
+      "blurb": "For five hundred losses at one game. Nobody could make you stop.",
+      "sentence": "Five hundred losses at this game. You never give up.",
+      "back": "Never Gives Up. For five hundred losses at one game. Nobody could make you stop.. Five hundred losses at this game. You never give up.",
+      "ask": "Awaiting translation."
+    },
+    "losses1000": {
+      "label": "Legend of Grit",
+      "blurb": "For a thousand losses at one game. A legend of grit.",
+      "sentence": "A thousand losses at this game. A legend of grit.",
+      "back": "Legend of Grit. For a thousand losses at one game. A legend of grit.. A thousand losses at this game. A legend of grit.",
+      "ask": "Awaiting translation."
+    },
+    "draws10": {
+      "label": "Stalemate Artist",
+      "blurb": "For ten drawn games at one game. Nobody got past you, and you got past nobody.",
+      "sentence": "Ten draws at this game. A stalemate artist.",
+      "back": "Stalemate Artist. For ten drawn games at one game. Nobody got past you, and you got past nobody.. Ten draws at this game. A stalemate artist.",
+      "ask": "Awaiting translation."
+    },
+    "fullHouse": {
+      "label": "Full House",
+      "blurb": "For your first full board: twenty games at once, every one of them answered by an opponent.",
+      "sentence": "A full house. Twenty games on the go.",
+      "back": "Full House. For your first full board: twenty games at once, every one of them answered by an opponent.. A full house. Twenty games on the go.",
+      "ask": "Awaiting translation."
+    },
+    "cleanSweepFirst": {
+      "label": "First Clean Sweep",
+      "blurb": "On top of the day's Clean Sweep, for the first day you kept a full board moving. Once.",
+      "sentence": "Your first clean sweep.",
+      "back": "First Clean Sweep. On top of the day's Clean Sweep, for the first day you kept a full board moving. Once.. Your first clean sweep.",
+      "ask": "Awaiting translation."
+    },
+    "cleanSweep": {
+      "label": "Clean Sweep",
+      "blurb": "For a day at a full board with nothing left waiting on your move, and moves made that day.",
+      "sentence": "A clean sweep: nothing left waiting on you.",
+      "back": "Clean Sweep. For a day at a full board with nothing left waiting on your move, and moves made that day.. A clean sweep: nothing left waiting on you.",
+      "ask": "Awaiting translation."
+    },
+    "fullHouseCombo7": {
+      "label": "Full House Combo ×7",
+      "blurb": "For seven clean sweeps in a row: a full board, kept moving, every day for a week.",
+      "sentence": "Seven days of full houses, kept moving.",
+      "back": "Full House Combo ×7. For seven clean sweeps in a row: a full board, kept moving, every day for a week.. Seven days of full houses, kept moving.",
+      "ask": "Awaiting translation."
+    },
+    "fullHouseCombo15": {
+      "label": "Full House Combo ×15",
+      "blurb": "For fifteen clean sweeps in a row: a full board, kept moving, every day.",
+      "sentence": "Fifteen days of full houses, kept moving.",
+      "back": "Full House Combo ×15. For fifteen clean sweeps in a row: a full board, kept moving, every day.. Fifteen days of full houses, kept moving.",
+      "ask": "Awaiting translation."
+    },
+    "fullHouseCombo30": {
+      "label": "Full House Combo ×30",
+      "blurb": "For thirty clean sweeps in a row: a month at a full board, kept moving.",
+      "sentence": "Thirty days of full houses, kept moving.",
+      "back": "Full House Combo ×30. For thirty clean sweeps in a row: a month at a full board, kept moving.. Thirty days of full houses, kept moving.",
+      "ask": "Awaiting translation."
+    },
+    "fullHouseCombo60": {
+      "label": "Full House Combo ×60",
+      "blurb": "For sixty clean sweeps in a row: two months at a full board, kept moving.",
+      "sentence": "Sixty days of full houses, kept moving.",
+      "back": "Full House Combo ×60. For sixty clean sweeps in a row: two months at a full board, kept moving.. Sixty days of full houses, kept moving.",
+      "ask": "Awaiting translation."
+    },
+    "fullHouseCombo120": {
+      "label": "Full House Combo ×120",
+      "blurb": "For a hundred and twenty clean sweeps in a row: four months at a full board.",
+      "sentence": "A hundred and twenty days of full houses.",
+      "back": "Full House Combo ×120. For a hundred and twenty clean sweeps in a row: four months at a full board.. A hundred and twenty days of full houses.",
+      "ask": "Awaiting translation."
+    },
+    "fullHouseCombo250": {
+      "label": "Full House Combo ×250",
+      "blurb": "For two hundred and fifty clean sweeps in a row at a full board.",
+      "sentence": "Two hundred and fifty days of full houses.",
+      "back": "Full House Combo ×250. For two hundred and fifty clean sweeps in a row at a full board.. Two hundred and fifty days of full houses.",
+      "ask": "Awaiting translation."
+    },
+    "fullHouseCombo500": {
+      "label": "Full House Combo ×500",
+      "blurb": "For five hundred clean sweeps in a row at a full board.",
+      "sentence": "Five hundred days of full houses.",
+      "back": "Full House Combo ×500. For five hundred clean sweeps in a row at a full board.. Five hundred days of full houses.",
+      "ask": "Awaiting translation."
+    },
+    "fullHouseCombo1000": {
+      "label": "Full House Combo ×1000",
+      "blurb": "For a thousand clean sweeps in a row at a full board. Nobody gets here by accident.",
+      "sentence": "A thousand days of full houses.",
+      "back": "Full House Combo ×1000. For a thousand clean sweeps in a row at a full board. Nobody gets here by accident.. A thousand days of full houses.",
+      "ask": "Awaiting translation."
+    },
+    "gradeBeaten": {
+      "label": "A grade beaten",
+      "blurb": "For your first win against one of the five computer grades.",
+      "sentence": "A computer grade beaten.",
+      "back": "A grade beaten. For your first win against one of the five computer grades.. A computer grade beaten.",
+      "ask": "Awaiting translation."
+    },
+    "everyGradeBeaten": {
+      "label": "Every grade beaten",
+      "blurb": "For beating all five computer grades. The hardest ordinary goal here.",
+      "sentence": "All five grades beaten.",
+      "back": "Every grade beaten. For beating all five computer grades. The hardest ordinary goal here.. All five grades beaten.",
+      "ask": "Awaiting translation."
+    },
+    "specialistBeaten": {
+      "label": "A specialist beaten",
+      "blurb": "For beating one of the two specialists at their own game.",
+      "sentence": "A specialist beaten at their own game.",
+      "back": "A specialist beaten. For beating one of the two specialists at their own game.. A specialist beaten at their own game.",
+      "ask": "Awaiting translation."
+    },
+    "firstBuddy": {
+      "label": "Your first buddy",
+      "blurb": "For adding somebody to your buddy list for the first time.",
+      "sentence": "Your first buddy.",
+      "back": "Your first buddy. For adding somebody to your buddy list for the first time.. Your first buddy.",
+      "ask": "Awaiting translation."
+    },
+    "buddyAdded": {
+      "label": "A buddy added",
+      "blurb": "For adding somebody to your buddy list.",
+      "sentence": "A buddy added.",
+      "back": "A buddy added. For adding somebody to your buddy list.. A buddy added.",
+      "ask": "Awaiting translation."
+    },
+    "challengeSent": {
+      "label": "Game offered",
+      "blurb": "For offering somebody a game.",
+      "sentence": "Game offered.",
+      "back": "Game offered. For offering somebody a game.. Game offered.",
+      "ask": "Awaiting translation."
+    },
+    "challengeAnswered": {
+      "label": "Offer answered",
+      "blurb": "For answering somebody's offer of a game with a move.",
+      "sentence": "Offer answered.",
+      "back": "Offer answered. For answering somebody's offer of a game with a move.. Offer answered.",
+      "ask": "Awaiting translation."
+    },
+    "rematchPlayed": {
+      "label": "A rematch",
+      "blurb": "For taking a rematch. A game worth playing twice.",
+      "sentence": "A rematch.",
+      "back": "A rematch. For taking a rematch. A game worth playing twice.. A rematch.",
+      "ask": "Awaiting translation."
+    },
+    "forkPlayed": {
+      "label": "A fork",
+      "blurb": "For playing a position on from the middle of a finished game.",
+      "sentence": "A position played on.",
+      "back": "A fork. For playing a position on from the middle of a finished game.. A position played on.",
+      "ask": "Awaiting translation."
+    },
+    "timeGiven": {
+      "label": "Time given",
+      "blurb": "For giving your opponent more time when they needed it.",
+      "sentence": "That was sporting.",
+      "back": "Time given. For giving your opponent more time when they needed it.. That was sporting.",
+      "ask": "Awaiting translation."
+    },
+    "applauseGiven": {
+      "label": "Applause given",
+      "blurb": "For applauding a game somebody played.",
+      "sentence": "Applause given.",
+      "back": "Applause given. For applauding a game somebody played.. Applause given.",
+      "ask": "Awaiting translation."
+    },
+    "nameSet": {
+      "label": "A name set",
+      "blurb": "For choosing what you are called here.",
+      "sentence": "Your name is set.",
+      "back": "A name set. For choosing what you are called here.. Your name is set.",
+      "ask": "Awaiting translation."
+    },
+    "countrySet": {
+      "label": "A country set",
+      "blurb": "For saying where you are playing from.",
+      "sentence": "Your country is set.",
+      "back": "A country set. For saying where you are playing from.. Your country is set.",
+      "ask": "Awaiting translation."
+    },
+    "bioSet": {
+      "label": "Something about you",
+      "blurb": "For writing a line about yourself on your page.",
+      "sentence": "Your page says something about you.",
+      "back": "Something about you. For writing a line about yourself on your page.. Your page says something about you.",
+      "ask": "Awaiting translation."
+    },
+    "wordsSet": {
+      "label": "Four words set",
+      "blurb": "For setting the four words that let you take a seat on any device.",
+      "sentence": "Your four words are set.",
+      "back": "Four words set. For setting the four words that let you take a seat on any device.. Your four words are set.",
+      "ask": "Awaiting translation."
+    },
+    "seatClaimedElsewhere": {
+      "label": "A seat on another device",
+      "blurb": "For taking your seat on somebody else's screen with your four words.",
+      "sentence": "You took your seat on another device.",
+      "back": "A seat on another device. For taking your seat on somebody else's screen with your four words.. You took your seat on another device.",
+      "ask": "Awaiting translation."
+    }
+  },
+  "importedVolumes": {
+    "importedGames": {
+      "label": "Games played elsewhere",
+      "blurb": "Credit for games finished on another site, from the record kept of them here.",
+      "back": "Games played elsewhere. Credit for games finished on another site, from the record kept of them here.",
+      "ask": "Awaiting translation."
+    },
+    "importedWins": {
+      "label": "Games won elsewhere",
+      "blurb": "Credit for games won on another site, on top of finishing them.",
+      "back": "Games won elsewhere. Credit for games won on another site, on top of finishing them.",
+      "ask": "Awaiting translation."
+    },
+    "importedTournamentGames": {
+      "label": "Tournament games elsewhere",
+      "blurb": "Credit for tournament games finished on another site, worth more than ordinary play.",
+      "back": "Tournament games elsewhere. Credit for tournament games finished on another site, worth more than ordinary play.",
+      "ask": "Awaiting translation."
+    },
+    "importedTournamentWins": {
+      "label": "Tournament wins elsewhere",
+      "blurb": "Credit for tournament games won on another site.",
+      "back": "Tournament wins elsewhere. Credit for tournament games won on another site.",
+      "ask": "Awaiting translation."
+    }
+  }
+}

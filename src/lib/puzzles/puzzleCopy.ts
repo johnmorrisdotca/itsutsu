@@ -31,8 +31,8 @@ import type { PuzzleClock, PuzzleKind, PuzzleLevel } from "./puzzles.types";
  */
 export function puzzleCopy(kind: PuzzleKind, locale: Locale): VariantCopy {
   const english = PUZZLE_DISPLAY[kind];
-  if (locale !== "ja") return english;
-  const copy = overlay(english, jaText().puzzles.copy[kind] as never);
+  if (locale === "en") return english;
+  const copy = overlay(english, jaText(locale).puzzles.copy[kind] as never);
   // A description in the "inspired by" line that no Japanese table of the puzzle gives is said in Japanese (`inspiredBy.ts`).
   return { ...copy, inspiredBy: inspiredByIn(copy.inspiredBy, locale) };
 }
@@ -42,7 +42,7 @@ export function puzzleCopy(kind: PuzzleKind, locale: Locale): VariantCopy {
  * kanji beside it (ナンプレ, 水道), which is its Japanese name.
  */
 export function puzzleName(kind: PuzzleKind, locale: Locale): string {
-  const copy = PUZZLE_DISPLAY[kind];
+  const copy = locale === "en" || locale === "ja" ? PUZZLE_DISPLAY[kind] : puzzleCopy(kind, locale);
   return locale === "ja" ? copy.kanji : copy.label;
 }
 
@@ -53,7 +53,7 @@ export function levelDisplay(locale: Locale): typeof PUZZLE_LEVEL_DISPLAY {
 
 /** A level's name in a sentence: "easy", or 初級. */
 export function levelName(level: PuzzleLevel, locale: Locale): string {
-  const display = PUZZLE_LEVEL_DISPLAY[level];
+  const display = levelDisplay(locale)[level];
   return locale === "ja" ? display.kanji : display.label.toLowerCase();
 }
 
@@ -64,14 +64,14 @@ export function clockDisplay(locale: Locale): typeof PUZZLE_CLOCK_DISPLAY {
 
 /** A countdown's name in a sentence: "Tortoise", or 亀. */
 export function clockName(clock: PuzzleClock, locale: Locale): string {
-  const display = PUZZLE_CLOCK_DISPLAY[clock];
+  const display = clockDisplay(locale)[clock];
   return locale === "ja" ? display.kanji : display.label;
 }
 
 /** `checkAllowanceWords` in the reader's language. */
 export function checkAllowanceWordsIn(allowed: number | null, locale: Locale): { label: string; kanji: string; blurb: string } {
   const english = checkAllowanceWords(allowed);
-  return locale === "ja" ? { ...english, blurb: pickLine(jaText().puzzles.tables.checkAllowance, [allowed]) ?? english.blurb } : english;
+  return locale !== "en" ? { ...english, blurb: pickLine(jaText(locale).puzzles.tables.checkAllowance, [allowed]) ?? english.blurb } : english;
 }
 
 /** The line under the level chips on a puzzle's set-up screen, in the reader's language (`levelBlurb`). */
@@ -95,13 +95,13 @@ export function jiraiGridDisplay(locale: Locale): typeof JIRAI_GRID_DISPLAY {
 
 /** A level's name as a label or a heading: "Easy", or 初級. */
 export function levelLabel(level: PuzzleLevel, locale: Locale): string {
-  const display = PUZZLE_LEVEL_DISPLAY[level];
+  const display = levelDisplay(locale)[level];
   return locale === "ja" ? display.kanji : display.label;
 }
 
 /** A level's name, or what an unknown one was called, for a kept row. */
 export function levelLabelOf(level: string, locale: Locale): string {
-  const display = PUZZLE_LEVEL_DISPLAY[level as PuzzleLevel];
+  const display = levelDisplay(locale)[level as PuzzleLevel];
   return display === undefined ? level : locale === "ja" ? display.kanji : display.label;
 }
 
@@ -112,7 +112,7 @@ export function wordStyleDisplay(locale: Locale): typeof WORD_STYLE_DISPLAY {
 
 /** A level's name inside a sentence, lower case where the language has case: "easy", or 初級; what a kept row called it, when this site does not know it. */
 export function levelNameOf(level: string, locale: Locale): string {
-  const display = PUZZLE_LEVEL_DISPLAY[level as PuzzleLevel];
+  const display = levelDisplay(locale)[level as PuzzleLevel];
   return display === undefined ? level : locale === "ja" ? display.kanji : display.label.toLowerCase();
 }
 

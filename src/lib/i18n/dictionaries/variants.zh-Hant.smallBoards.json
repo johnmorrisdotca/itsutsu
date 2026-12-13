@@ -1,0 +1,93 @@
+{
+  "variants": {
+    "nineMensMorris": {
+      "label": ["Nine Men's Morris", "Nine Men's Morris"],
+      "tagline": ["Lay nine men, then move them along the lines. Three in a line take one of your opponent's.", "Lay nine men, then move them along the lines. Three in a line take one of your opponent's."],
+      "origin": ["One of the oldest board games still played. Monks cut boards for it into the cloister seats of English cathedrals such as Norwich, Canterbury and Westminster Abbey, and Alfonso X's Book of Games described it in 1283.", "One of the oldest board games still played. Monks cut boards for it into the cloister seats of English cathedrals such as Norwich, Canterbury and Westminster Abbey, and Alfonso X's Book of Games described it in 1283."],
+      "rules": [
+        ["Each player has nine men. First they are laid, one a turn, on any empty point.", "Each player has nine men. First they are laid, one a turn, on any empty point."],
+        ["Three of your men along one drawn line make a mill. Making one lets you take a man of your opponent's off the board: any that is not in a mill, unless all of them are.", "Three of your men along one drawn line make a mill. Making one lets you take a man of your opponent's off the board: any that is not in a mill, unless all of them are."],
+        ["Once all nine are laid, a turn moves one of your men along a line to the empty point next to it. Pick a man, then the point it goes to.", "Once all nine are laid, a turn moves one of your men along a line to the empty point next to it. Pick a man, then the point it goes to."],
+        ["Down to three men, yours fly: a move can go to any empty point.", "Down to three men, yours fly: a move can go to any empty point."],
+        ["You win when your opponent is down to two men, or has no move to make. Fifty moves each with no man laid or taken is a draw, which is this site's count and not an old rule.", "You win when your opponent is down to two men, or has no move to make. Fifty moves each with no man laid or taken is a draw, which is this site's count and not an old rule."]
+      ],
+      "board": ["A corner has two neighbours and the middle of the middle square's side has four. Lay where you will still have room to move.", "A corner has two neighbours and the middle of the middle square's side has four. Lay where you will still have room to move."],
+      "ask": "Awaiting translation."
+    },
+    "tictactoe": {
+      "label": ["Tic-tac-toe", "Tic-tac-toe"],
+      "tagline": ["Three in a row on a 3×3 board.", "Three in a row on a 3×3 board."],
+      "origin": ["The one everybody knows.", "The one everybody knows."],
+      "rules": [
+        ["Players take turns placing one stone.", "Players take turns placing one stone."],
+        ["Three in a row, in any direction, wins.", "Three in a row, in any direction, wins."],
+        ["With sound play it is always a draw, which is the whole lesson of the game.", "With sound play it is always a draw, which is the whole lesson of the game."]
+      ],
+      "board": ["3×3.", "3×3."],
+      "ask": "Awaiting translation."
+    },
+    "wildTicTacToe": {
+      "label": ["Wild Tic-tac-toe", "Wild Tic-tac-toe"],
+      "tagline": ["Place either mark. Three in a row of either wins for whoever makes it.", "Place either mark. Three in a row of either wins for whoever makes it."],
+      "origin": ["The traditional wild form of tic-tac-toe.", "The traditional wild form of tic-tac-toe."],
+      "rules": [
+        ["Each turn you place one stone of either colour.", "Each turn you place one stone of either colour."],
+        ["Whoever completes three in a row, of either colour, wins.", "Whoever completes three in a row, of either colour, wins."],
+        ["A full board with no three is a draw.", "A full board with no three is a draw."]
+      ],
+      "board": ["3×3.", "3×3."],
+      "ask": "Awaiting translation."
+    },
+    "notakto": {
+      "label": ["Notakto", "Notakto"],
+      "tagline": ["Only black stones. Whoever makes three in a row loses.", "Only black stones. Whoever makes three in a row loses."],
+      "origin": ["The traditional all-X misère form of tic-tac-toe, on one board.", "The traditional all-X misère form of tic-tac-toe, on one board."],
+      "rules": [
+        ["Every stone is black, whoever places it.", "Every stone is black, whoever places it."],
+        ["A player who completes three in a row loses.", "A player who completes three in a row loses."],
+        ["The full game is played across several boards at once; this is the single-board form.", "The full game is played across several boards at once; this is the single-board form."]
+      ],
+      "board": ["3×3.", "3×3."],
+      "ask": "Awaiting translation."
+    },
+    "trapThree": {
+      "label": ["Trap Three", "Trap Three"],
+      "tagline": ["Four in a row wins. Three in a row loses.", "Four in a row wins. Three in a row loses."],
+      "origin": ["Our version of the four-wins-three-loses game on a square board.", "Our version of the four-wins-three-loses game on a square board."],
+      "rules": [
+        ["Players take turns placing one stone. Either colour may open.", "Players take turns placing one stone. Either colour may open."],
+        ["Four in a row, in any direction, wins.", "Four in a row, in any direction, wins."],
+        ["Making exactly three of your own in a row loses on the spot, unless the same stone makes four.", "Making exactly three of your own in a row loses on the spot, unless the same stone makes four."],
+        ["The board is small, so every stone narrows what you can safely play next.", "The board is small, so every stone narrows what you can safely play next."]
+      ],
+      "board": ["5×5.", "5×5."],
+      "ask": "Awaiting translation."
+    },
+    "squareFour": {
+      "label": ["Square Four", "Square Four"],
+      "tagline": ["Four pieces each. Line them up, or make a square.", "Four pieces each. Line them up, or make a square."],
+      "origin": ["Our version of the place-then-slide game with a square as a second way to win.", "Our version of the place-then-slide game with a square as a second way to win."],
+      "rules": [
+        ["Each player has four pieces. First they are placed, one a turn; then a turn moves one of your pieces one step to an adjacent empty point, in any direction.", "Each player has four pieces. First they are placed, one a turn; then a turn moves one of your pieces one step to an adjacent empty point, in any direction."],
+        ["Four in a row, in any direction, wins. So does four of your pieces in a 2×2 square.", "Four in a row, in any direction, wins. So does four of your pieces in a 2×2 square."],
+        ["Both ways to win count during the placing phase as well.", "Both ways to win count during the placing phase as well."],
+        ["Pick a piece to move, then the point it goes to.", "Pick a piece to move, then the point it goes to."]
+      ],
+      "board": ["5×5.", "5×5."],
+      "ask": "Awaiting translation."
+    },
+    "makerBreaker": {
+      "label": ["Maker and Breaker", "Maker and Breaker"],
+      "tagline": ["Both players place either colour. One wants a five, the other wants none.", "Both players place either colour. One wants a five, the other wants none."],
+      "origin": ["Our name for the classic order-versus-chaos game published in 1981, which mathematicians call a maker-breaker game.", "Our name for the classic order-versus-chaos game published in 1981, which mathematicians call a maker-breaker game."],
+      "rules": [
+        ["The first player is the Maker and wants five in a row of either colour, anywhere. The second is the Breaker and wants the board to fill with no five.", "The first player is the Maker and wants five in a row of either colour, anywhere. The second is the Breaker and wants the board to fill with no five."],
+        ["Each turn you place one stone of whichever colour you like.", "Each turn you place one stone of whichever colour you like."],
+        ["A five of either colour, whoever placed the last stone of it, is a win for the Maker.", "A five of either colour, whoever placed the last stone of it, is a win for the Maker."],
+        ["A full board with no five is a win for the Breaker.", "A full board with no five is a win for the Breaker."]
+      ],
+      "board": ["6×6.", "6×6."],
+      "ask": "Awaiting translation."
+    }
+  }
+}

@@ -1,3 +1,5 @@
+import { COPY_LOCALES } from "./copyLocale";
+import { draftedText } from "./draftedText.build";
 import type { Dictionary } from "./dictionaries";
 import { JA_DRAFTED } from "./dictionaries/ja.drafted.constants";
 import { JA_ALREADY_SAID } from "./dictionaries/ja.site.constants";
@@ -29,4 +31,5 @@ export const JA: Dictionary = Object.fromEntries(
 export const DICTIONARIES: Partial<Record<Locale, Dictionary>> = {
   en: PHRASES,
   ja: JA,
+  ...Object.fromEntries(COPY_LOCALES.filter((locale) => locale !== "en" && locale !== "ja").map((locale) => [locale, draftedText(locale).phrases])),
 };

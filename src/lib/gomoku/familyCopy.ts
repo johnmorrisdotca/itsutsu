@@ -9,12 +9,12 @@ import type { GameFamily } from "./families.types";
  * place of the English title, as with a game's name.
  */
 export function familyBlurb(family: Pick<GameFamily, "key" | "blurb">, locale: Locale): string {
-  if (locale !== "ja") return family.blurb;
-  return jaText().families[family.key] ?? family.blurb;
+  if (locale === "en") return family.blurb;
+  return jaText(locale).families[family.key] ?? family.blurb;
 }
 
 /** Why a game is also shelved on another family, in the reader's language. */
 export function listingWhy(game: string, familyKey: string, why: string, locale: Locale): string {
-  if (locale !== "ja") return why;
-  return jaText().alsoListed[`${game}/${familyKey}`] ?? why;
+  if (locale === "en") return why;
+  return jaText(locale).alsoListed[`${game}/${familyKey}`] ?? why;
 }

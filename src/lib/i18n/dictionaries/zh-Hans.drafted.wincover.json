@@ -1,0 +1,17 @@
+{
+  "phrases": {
+    "wincover.seeBoard": { "text": "See the board", "back": "See the board", "ask": "Awaiting translation." },
+    "wincover.solved": { "text": "Solved", "back": "Solved", "ask": "Awaiting translation." },
+    "wincover.won": { "text": "Won", "back": "Won", "ask": "Awaiting translation." },
+    "wincover.youWin": { "text": "You win", "back": "You win", "ask": "Awaiting translation." },
+    "wincover.wins": { "text": "{who} wins", "back": "{who} wins", "ask": "Awaiting translation." },
+    "wincover.shareWin": { "text": "{who} share the win", "back": "{who} share the win", "ask": "Awaiting translation." },
+    "wincover.draw": { "text": "Draw", "back": "Draw", "ask": "Awaiting translation." },
+    "wincover.you": { "text": "You", "back": "You", "ask": "Awaiting translation." },
+    "wincover.afterTime": { "text": " in {time}", "back": " in {time}", "ask": "Awaiting translation." },
+    "wincover.afterTimeMoves": { "text": " in {time}, in {moves}", "back": " in {time}, in {moves}", "ask": "Awaiting translation." },
+    "wincover.againSamePlayers": { "text": "Play again, same players", "back": "Play again, same players", "ask": "Awaiting translation." },
+    "wincover.playAgain": { "text": "Play again", "back": "Play again", "ask": "Awaiting translation." },
+    "wincover.computer": { "text": "The computer", "back": "The computer", "ask": "Awaiting translation." }
+  }
+}

@@ -35,7 +35,7 @@ export default async function DicePage() {
       <PageTitle title={say.say("nav.games")} kanji="種目" />
       <Tabs tabs={GAMES_TABS} active="dice" base="/games" label={say.say("gamepages.catalogueTabs")} />
       <p className="text-sm text-muted">{weave(say.say("pages.diceIntro"), { kanji: <span className="font-mincho">コロコロ</span> })}</p>
-      <DiceRollerClient locale={say.tag} />
+      <DiceRollerClient locale={say.formatTag} />
       <p className="text-xs text-muted" data-testid="dice-about">
         {weave(say.say("pages.diceAbout"), {
           github: (

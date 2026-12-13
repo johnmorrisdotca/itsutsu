@@ -62,22 +62,16 @@ import { PHRASES_CTABLE } from "./phrases.ctable.constants";
 import { PHRASES_ERR } from "./phrases.err.constants";
 import { PHRASES_CHK } from "./phrases.chk.constants";
 
-/**
- * The languages the site knows about, and the English it speaks in by default.
- *
- * Knowing about a language is not the same as speaking it: `dictionaries.ts`
- * decides which of these are actually offered, by asking which ones have
- * something to say. `zh` and `de` are declared here with no dictionary on
- * purpose — they are the next ones wanted, and declaring them is what lets
- * the Chinese pairing question below be answered in data rather than in an
- * argument.
- */
+/** Picker order, document language and regional formatting conventions. */
 export const LOCALES: Record<Locale, LocaleSpec> = {
-  en: { tag: "en", endonym: "English", english: "English", script: "latin", kanjiReadsAsOwn: false },
-  es: { tag: "es", endonym: "Español", english: "Spanish", script: "latin", kanjiReadsAsOwn: false },
-  ja: { tag: "ja", endonym: "日本語", english: "Japanese", script: "han", kanjiReadsAsOwn: true },
-  zh: { tag: "zh", endonym: "中文", english: "Chinese", script: "han", kanjiReadsAsOwn: false },
-  de: { tag: "de", endonym: "Deutsch", english: "German", script: "latin", kanjiReadsAsOwn: false },
+  en: { tag: "en", formatTag: "en", endonym: "English", english: "English", script: "latin", kanjiReadsAsOwn: false },
+  ja: { tag: "ja", formatTag: "ja", endonym: "日本語", english: "Japanese", script: "han", kanjiReadsAsOwn: true },
+  "zh-Hans": { tag: "zh-Hans", formatTag: "zh-CN", endonym: "简体中文", english: "Chinese (Simplified)", script: "han", kanjiReadsAsOwn: false },
+  "zh-Hant": { tag: "zh-Hant", formatTag: "zh-TW", endonym: "繁體中文", english: "Chinese (Traditional)", script: "han", kanjiReadsAsOwn: false },
+  de: { tag: "de", formatTag: "de-DE", endonym: "Deutsch", english: "German", script: "latin", kanjiReadsAsOwn: false },
+  fr: { tag: "fr", formatTag: "fr-CA", endonym: "Français", english: "French", script: "latin", kanjiReadsAsOwn: false },
+  es: { tag: "es", formatTag: "es-ES", endonym: "Español", english: "Spanish", script: "latin", kanjiReadsAsOwn: false },
+  ko: { tag: "ko", formatTag: "ko-KR", endonym: "한국어", english: "Korean", script: "hangul", kanjiReadsAsOwn: false },
 };
 
 export const LOCALE_LIST = Object.keys(LOCALES) as readonly Locale[];

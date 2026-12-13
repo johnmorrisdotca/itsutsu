@@ -97,7 +97,7 @@ export function LevelPicker({
         const role = roleOf(level);
         const roleWords = role === null ? "" : role.role === "teaches" ? say.say("pmaze.pick.teaches", { words: role.words }) : say.say("pmaze.pick.test");
         const triesWords = tries === 0 ? "" : say.count("pmaze.pick.attempts", tries);
-        const aboutWords = describe === undefined ? "" : `${say.locale === "ja" ? "、" : ", "}${describe(level)}`;
+        const aboutWords = describe === undefined ? "" : `${!say.spacesBetweenWords ? "、" : ", "}${describe(level)}`;
         const solved = time !== undefined;
         // A level solved is never locked: a board solved before the levels were renumbered may sit in a block not yet open, and it is still yours.
         const locked = level > open && !solved;

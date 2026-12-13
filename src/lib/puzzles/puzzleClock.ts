@@ -1,6 +1,7 @@
 import { speaker, type Speaker } from "../i18n/i18n";
 import { DEFAULT_LOCALE } from "../i18n/i18n.constants";
 
+import { clockName } from "./puzzleCopy";
 import { PUZZLE_CLOCK_DISPLAY, PUZZLE_CLOCK_LIST, offersClock } from "./puzzles.constants";
 import type { PuzzleClock, PuzzleKind } from "./puzzles.types";
 
@@ -81,5 +82,5 @@ export function countdownSaying(clock: PuzzleClock, leftMs: number | null, say: 
  * an animal, not a clock.
  */
 export function clockWord(clock: string, say: Speaker = speaker(DEFAULT_LOCALE)): string {
-  return isPuzzleClock(clock) && clock !== "none" ? say.say("puzzle.clock.countdown", { clock: say.locale === "ja" ? PUZZLE_CLOCK_DISPLAY[clock].kanji : PUZZLE_CLOCK_DISPLAY[clock].label }) : "";
+  return isPuzzleClock(clock) && clock !== "none" ? say.say("puzzle.clock.countdown", { clock: clockName(clock, say.locale) }) : "";
 }

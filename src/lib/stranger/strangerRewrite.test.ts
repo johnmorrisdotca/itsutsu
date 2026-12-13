@@ -41,7 +41,7 @@ describe("a stranger is answered from the kept copy of an open page", () => {
   it("does the same for a crawler that says nothing about language, and for a reader of English", () => {
     expect(rewrittenTo(ask("/learn"))).toBe("/stranger/learn");
     expect(rewrittenTo(ask("/learn", { language: "en-GB,en;q=0.9" }))).toBe("/stranger/learn");
-    expect(rewrittenTo(ask("/learn", { language: "de-DE,de;q=0.9" }))).toBe("/stranger/learn");
+    expect(rewrittenTo(ask("/learn", { language: "it-IT,it;q=0.9" }))).toBe("/stranger/learn");
   });
 
   it("keeps Next's own query on a client navigation, so the router's cache key still matches", () => {

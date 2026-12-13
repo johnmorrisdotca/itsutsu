@@ -18,7 +18,7 @@ import type { Locale } from "./i18n.types";
  * page that only formats a number does not carry the phrase catalogue.)
  */
 export function formatSpecFor(locale: Locale): FormatSpec {
-  return FORMATS[locale] ?? (FORMATS.en as FormatSpec);
+  return FORMATS[locale];
 }
 
 /**
@@ -34,7 +34,7 @@ export function numberIn(locale: Locale, value: number): string {
   // A very large or very small number prints with an exponent; leave it alone rather than mangle it.
   if (/e/i.test(text)) return String(value);
   const [whole = "0", fraction] = text.split(".");
-  const grouped = whole.replace(/\B(?=(\d{3})+(?!\d))/g, spec.group);
+  const grouped = locale === "es" && whole.length < 5 ? whole : whole.replace(/\B(?=(\d{3})+(?!\d))/g, spec.group);
   const sign = value < 0 ? "-" : "";
   return fraction === undefined ? `${sign}${grouped}` : `${sign}${grouped}${spec.decimal}${fraction}`;
 }
@@ -43,6 +43,7 @@ export function numberIn(locale: Locale, value: number): string {
 export type PluralForm = "one" | "other";
 
 export function pluralFormIn(locale: Locale, count: number): PluralForm {
+  if (locale === "fr" && Math.abs(count) < 2) return "one";
   return formatSpecFor(locale).hasSingular && count === 1 ? "one" : "other";
 }
 

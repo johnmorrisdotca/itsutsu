@@ -14,14 +14,14 @@ import type { Outlook } from "./analysis.types";
  */
 export function outlookCopy(outlook: Outlook, locale: Locale): { label: string; kanji: string; tone: AdviceTone; detail: string } {
   const english = OUTLOOK_DISPLAY[outlook];
-  if (locale !== "ja") return english;
-  const ja = jaText().outlooks[outlook];
+  if (locale === "en") return english;
+  const ja = jaText(locale).outlooks[outlook];
   return { ...english, label: ja.label, detail: ja.detail };
 }
 
 /** The losing-move note's heading and detail, in the reader's language. */
 export function fatalMoveCopy(locale: Locale): { label: string; kanji: string; detail: string } {
-  if (locale !== "ja") return FATAL_MOVE_DISPLAY;
-  const ja = jaText().fatalMove;
+  if (locale === "en") return FATAL_MOVE_DISPLAY;
+  const ja = jaText(locale).fatalMove;
   return { ...FATAL_MOVE_DISPLAY, label: ja.label, detail: ja.detail };
 }

@@ -76,7 +76,10 @@ export function negotiate(
     const exact = tags.get(tag);
     if (exact !== undefined) return exact;
     const base = tag.split("-")[0] ?? "";
-    const loose = tags.get(base);
+    const language = base === "zh"
+      ? (tag.split("-").some((part) => ["hant", "tw", "hk", "mo"].includes(part)) ? "zh-hant" : "zh-hans")
+      : base;
+    const loose = tags.get(language);
     if (loose !== undefined) return loose;
   }
   return null;

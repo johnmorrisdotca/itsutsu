@@ -57,7 +57,7 @@ export function FeedList({
       </section>
     );
   }
-  const dates = new Intl.DateTimeFormat(say.tag, FEED_DATE_FORMAT);
+  const dates = new Intl.DateTimeFormat(say.formatTag, FEED_DATE_FORMAT);
   return (
     <div className="flex flex-col gap-6" data-testid="feed">
       {days.map((day) => {

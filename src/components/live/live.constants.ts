@@ -412,7 +412,7 @@ export const doorstepCopy = (say: Speaker) => {
   sit: (who: string) => say.say("live.sit", { who }) + (say.pairsWithKanji ? " 着席" : ""),
   change: pairText("live.change", "変更"),
   /** Who a game against a computer player drawn at random is against, before the draw. */
-  drawnFrom: (names: readonly string[]) => say.say("live.drawnFrom", { names: names.join(say.locale === "ja" ? "、" : ", ") }),
+  drawnFrom: (names: readonly string[]) => say.say("live.drawnFrom", { names: names.join(!say.spacesBetweenWords ? "、" : ", ") }),
   /** Once this doorstep has made its game, the same control opens its board. */
   board: pairText("live.board", "対局へ"),
   made: say.say("live.made"),

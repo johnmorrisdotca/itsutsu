@@ -1,0 +1,20 @@
+{
+  "phrases": {
+    "casual.levels.one": { "text": "{count} level", "back": "{count} level", "ask": "Awaiting translation." },
+    "casual.levels.other": { "text": "{count} levels", "back": "{count} levels", "ask": "Awaiting translation." },
+    "casual.stories.one": { "text": "{count} story", "back": "{count} story", "ask": "Awaiting translation." },
+    "casual.stories.other": { "text": "{count} stories", "back": "{count} stories", "ask": "Awaiting translation." },
+    "casual.offered": { "text": "{levels} to play alone.", "back": "{levels} to play alone.", "ask": "Awaiting translation." },
+    "casual.boardLine": { "text": "{levels}. {board}", "back": "{levels}. {board}", "ask": "Awaiting translation." },
+    "casual.line": { "text": "{levels} to play alone; unrated, kept in your browser.", "back": "{levels} to play alone; unrated, kept in your browser.", "ask": "Awaiting translation." },
+    "casual.source": { "text": "On {site}: played alone, unrated, and worth no points", "back": "On {site}: played alone, unrated, and worth no points", "ask": "Awaiting translation." },
+    "casual.levelOf": { "text": "{word} {level} of {total}", "back": "{word} {level} of {total}", "ask": "Awaiting translation." },
+    "casual.cardGoing": { "text": "{word} {level} {going}", "back": "{word} {level} {going}", "ask": "Awaiting translation." },
+    "casual.familyLine": { "text": "{count}, each played alone for a minute or two a level. Nothing here is rated or scored; the levels you win are kept in this browser.", "back": "{count}, each played alone for a minute or two a level. Nothing here is rated or scored; the levels you win are kept in this browser.", "ask": "Awaiting translation." },
+    "casual.house.alone": { "text": "Played alone, with a finger or the mouse, and on a phone as on a desk. Nothing here is rated, and a level won earns no points and no experience.", "back": "Played alone, with a finger or the mouse, and on a phone as on a desk. Nothing here is rated, and a level won earns no points and no experience.", "ask": "Awaiting translation." },
+    "casual.house.kept": { "text": "Your progress, the levels you have won in each game and the one you were on, is kept only in the browser you play in. Clear the site's data and it starts again; it follows you to no other device.", "back": "Your progress, the levels you have won in each game and the one you were on, is kept only in the browser you play in. Clear the site's data and it starts again; it follows you to no other device.", "ask": "Awaiting translation." },
+    "casual.house.physics": { "text": "The physics is the Karakuri package's own and runs in your browser at a fixed sixtieth of a second a step, with nothing random in it, so a level plays the same way every time and on every device.", "back": "The physics is the Karakuri package's own and runs in your browser at a fixed sixtieth of a second a step, with nothing random in it, so a level plays the same way every time and on every device.", "ask": "Awaiting translation." },
+    "casual.house.solved": { "text": "Every level can be won: each was proved by a search, or by playing it out, before it was kept.", "back": "Every level can be won: each was proved by a search, or by playing it out, before it was kept.", "ask": "Awaiting translation." },
+    "casual.house.restart": { "text": "Restart begins the level again; Give up ends it unsolved; New game goes back to choose a level, and leaves the one you were on where it is.", "back": "Restart begins the level again; Give up ends it unsolved; New game goes back to choose a level, and leaves the one you were on where it is.", "ask": "Awaiting translation." }
+  }
+}

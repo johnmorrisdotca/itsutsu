@@ -36,9 +36,9 @@ export function xpEventCopy(type: XpEventType, locale: Locale = "en"): Pick<XpEv
    * paid in.
    */
   const counts = { games: inWords(RULE_VARIANT_LIST.length, language), families: inWords(RECORDED_FAMILIES.length, language) };
-  if (language === "ja") {
-    const words = jaText().awards[type];
-    return { label: spec.kanji, kanji: spec.kanji, blurb: fill(words.blurb, counts), sentence: fill(words.sentence, counts) };
+  if (language !== "en") {
+    const words = jaText(language).awards[type];
+    return { label: words.label ?? spec.kanji, kanji: spec.kanji, blurb: fill(words.blurb, counts), sentence: fill(words.sentence, counts) };
   }
   const words = XP_AWARD_COPY.en[type];
   return { label: words.label, kanji: spec.kanji, blurb: fill(words.blurb, counts), sentence: fill(words.sentence, counts) };

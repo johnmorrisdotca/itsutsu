@@ -40,7 +40,7 @@ export async function CasualPlayPage({ kind, level }: { kind: CasualKind; level:
       <div data-bare-only>
         <BoardMasthead story={{ kind: CASUAL_COPY.card, kanji: copy.kanji, title: name, source: say.say("casual.source", { site: SITE_NAME }) }} />
       </div>
-      <GameTrailNav game={{ label: name, href: gamePath(kind), testId: "play-up" }} steps={[{ label: say.say("gamescreen.setUpTitle"), href: setUpPath(kind) }, { label: `${CASUAL_COPY.levelWord(kind === "choiceStory")}${say.locale === "ja" ? "" : " "}${level}` }]} />
+      <GameTrailNav game={{ label: name, href: gamePath(kind), testId: "play-up" }} steps={[{ label: say.say("gamescreen.setUpTitle"), href: setUpPath(kind) }, { label: `${CASUAL_COPY.levelWord(kind === "choiceStory")}${!say.spacesBetweenWords ? "" : " "}${level}` }]} />
       <BoardScaled>
         <CasualPlay key={level} kind={kind} level={level} />
       </BoardScaled>

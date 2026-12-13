@@ -23,7 +23,7 @@ export function inALine(say: Speaker, names: readonly string[]): string {
 
 /** The small dot between two facts in a caption: a spaced middle dot in English, a bare one in Japanese. */
 export function dotOf(say: Speaker): string {
-  return say.locale === "ja" ? "・" : " · ";
+  return !say.spacesBetweenWords ? "・" : " · ";
 }
 
 /**

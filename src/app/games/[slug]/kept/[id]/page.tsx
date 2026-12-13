@@ -74,7 +74,7 @@ export default async function KeptGamePage({ params }: PageProps<"/games/[slug]/
     <Page>
       <SiteHeader />
       <GameTrailNav game={{ label: gameNameFor(key, say), href: gamePath(key) }} steps={[{ label: KEPT_COPY.title }]} />
-      <PageTitle title={own ? KEPT_COPY.title : KEPT_COPY.theirs.title} kanji={say.locale === "ja" ? "" : KEPT_COPY.kanji} lead={own ? lead : KEPT_COPY.theirs.lead} />
+      <PageTitle title={own ? KEPT_COPY.title : KEPT_COPY.theirs.title} kanji={say.pairsWithKanji ? KEPT_COPY.kanji : ""} lead={own ? lead : KEPT_COPY.theirs.lead} />
       <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="kept-game" data-state={state} data-game={key}>
         <div className="flex items-center gap-3">
           <GameThumb variant={key} size="regular" />

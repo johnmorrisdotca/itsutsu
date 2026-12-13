@@ -1,0 +1,831 @@
+{
+  "puzzles": {
+    "tables": {
+      "suido": {
+        "kinds": {
+          "drains": {
+            "label": ["Drains", "Drains"],
+            "blurb": ["Lead the water to every drain. Pieces the water does not need are spares: leave them facing any way.", "Lead the water to every drain. Pieces the water does not need are spares: leave them facing any way."]
+          },
+          "network": {
+            "label": ["Network", "Network"],
+            "blurb": ["Every piece must carry water, so there are no spares: the whole board is one set of pipes.", "Every piece must carry water, so there are no spares: the whole board is one set of pipes."]
+          },
+          "inlet-outlet": {
+            "label": ["Inlet to outlet", "Inlet to outlet"],
+            "blurb": ["The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry.", "The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry."]
+          }
+        },
+        "squares": {
+          "none": {
+            "label": ["Single pieces", "Single pieces"],
+            "blurb": ["Every piece is one square, and a tap turns that piece.", "Every piece is one square, and a tap turns that piece."]
+          },
+          "big": {
+            "label": ["Big pieces", "Big pieces"],
+            "blurb": ["Some pieces are big: four squares that are one piece, with up to eight openings. A tap turns the whole piece a quarter, where it stands. A network, so every piece must carry water.", "Some pieces are big: four squares that are one piece, with up to eight openings. A tap turns the whole piece a quarter, where it stands. A network, so every piece must carry water."]
+          },
+          "turn": {
+            "label": ["Block turns", "Block turns"],
+            "blurb": ["Some squares of four pieces are ringed: a tap turns all four together a quarter, each moving round to the next place as it turns. A network, so every piece must carry water.", "Some squares of four pieces are ringed: a tap turns all four together a quarter, each moving round to the next place as it turns. A network, so every piece must carry water."]
+          }
+        },
+        "twists": {
+          "drains": {
+            "label": ["Drains", "Drains"],
+            "says": ["Reach every drain. Pieces the water does not need may stay dry, facing any way.", "Reach every drain. Pieces the water does not need may stay dry, facing any way."]
+          },
+          "pumps": {
+            "label": ["Pumps", "Pumps"],
+            "says": ["More than one pump, each feeding its own pipes.", "More than one pump, each feeding its own pipes."]
+          },
+          "locked": {
+            "label": ["Locked pieces", "Locked pieces"],
+            "says": ["A piece with a padlock cannot be turned. It already faces the right way, so build from it.", "A piece with a padlock cannot be turned. It already faces the right way, so build from it."]
+          },
+          "walls": {
+            "label": ["Walls", "Walls"],
+            "says": ["Water cannot cross a wall: a pipe open towards one runs out.", "Water cannot cross a wall: a pipe open towards one runs out."]
+          },
+          "wrap": {
+            "label": ["Edges join", "Edges join"],
+            "says": ["The edges of the board join: water leaving the right side comes in at the left, and out of the bottom at the top. A dashed rim shows it.", "The edges of the board join: water leaving the right side comes in at the left, and out of the bottom at the top. A dashed rim shows it."]
+          },
+          "inlet-outlet": {
+            "label": ["Inlet to outlet", "Inlet to outlet"],
+            "says": ["The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry.", "The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry."]
+          },
+          "big-pieces": {
+            "label": ["Big pieces", "Big pieces"],
+            "says": ["A big piece fills four squares and has up to eight openings. One tap turns the whole piece a quarter, where it stands.", "A big piece fills four squares and has up to eight openings. One tap turns the whole piece a quarter, where it stands."]
+          },
+          "block-turns": {
+            "label": ["Block turns", "Block turns"],
+            "says": ["Where four pieces are ringed by a dashed line, a tap turns all four together: each moves round to the next place as it turns. They cannot be turned on their own.", "Where four pieces are ringed by a dashed line, a tap turns all four together: each moves round to the next place as it turns. They cannot be turned on their own."]
+          }
+        },
+        "chips": {
+          "difficulty": {
+            "label": ["Difficulty", "Difficulty"],
+            "says": ["How hard this level measured among boards of its size: how little is plain at the first look, how many looks it takes, and how much has to be tried.", "How hard this level measured among boards of its size: how little is plain at the first look, how many looks it takes, and how much has to be tried."]
+          },
+          "teaches": {
+            "says": ["This block's new idea: its 15th level shows it gently.", "This block's new idea: its 15th level shows it gently."]
+          },
+          "tests": {
+            "label": ["Block's test", "Block's test"],
+            "says": ["This block's test: its 16th level uses its twist hard.", "This block's test: its 16th level uses its twist hard."]
+          }
+        },
+        "modes": {
+          "levels": {
+            "label": ["Levels", "Levels"],
+            "says": ["Fixed boards at every size, easy to hard, the same for everybody: 256 at each size to 14×14, and 64 on the huge ones.", "Fixed boards at every size, easy to hard, the same for everybody: 256 at each size to 14×14, and 64 on the huge ones."]
+          },
+          "make": {
+            "label": ["Make a board", "Make a board"],
+            "says": ["A new board each time, at a size and a level you choose.", "A new board each time, at a size and a level you choose."]
+          }
+        },
+        "sets": {
+          "aria": ["Levels", "Levels"],
+          "classic": {
+            "label": ["Classic", "Classic"],
+            "says": ["Fixed boards at every size, easy to hard: 256 at each size to 14×14 and 64 on the huge ones.", "Fixed boards at every size, easy to hard: 256 at each size to 14×14 and 64 on the huge ones."]
+          },
+          "big": {
+            "label": ["Big pieces", "Big pieces"],
+            "says": ["Sixty-four levels from the easiest to the hardest across every size, each with big pieces among the ordinary ones, more of them and trickier ones as the levels climb.", "Sixty-four levels from the easiest to the hardest across every size, each with big pieces among the ordinary ones, more of them and trickier ones as the levels climb."]
+          }
+        },
+        "copy": {
+          "bigNote": ["Sixty-four levels with big pieces among the ordinary ones, easy to hard across every size from 5×5 to 20×20, and each has exactly one answer. The first levels have a few plain big pieces; later ones have more of them, with trickier shapes inside, and take in blocks that turn as one, a second pump, walls and edges that join. A block of 16 opens when the one before it is all solved.", "Sixty-four levels with big pieces among the ordinary ones, easy to hard across every size from 5×5 to 20×20, and each has exactly one answer. The first levels have a few plain big pieces; later ones have more of them, with trickier shapes inside, and take in blocks that turn as one, a second pump, walls and edges that join. A block of 16 opens when the one before it is all solved."],
+          "levelsNote": ["Every size has fixed levels, 256 of them up to 14×14 and 64 on the huge boards, easy to hard, and each has exactly one answer. A level can come with a twist: several pumps, locked pieces, walls, edges that join, or a single path from an inlet to an outlet. A block of 16 levels opens when the one before it is solved.", "Every size has fixed levels, 256 of them up to 14×14 and 64 on the huge boards, easy to hard, and each has exactly one answer. A level can come with a twist: several pumps, locked pieces, walls, edges that join, or a single path from an inlet to an outlet. A block of 16 levels opens when the one before it is solved."],
+          "levelsLine": ["Also fixed levels at each of 16 sizes, easy to hard: 256 at each from 5×5 to 14×14 and the long boards 5×7, 6×10 and 8×14, and 64 at each of the huge 20×20, 28×28 and 20×50.", "Also fixed levels at each of 16 sizes, easy to hard: 256 at each from 5×5 to 14×14 and the long boards 5×7, 6×10 and 8×14, and 64 at each of the huge 20×20, 28×28 and 20×50."],
+          "levelsNoHint": ["A level has no hint, so a time on it is one anybody can be compared with", "A level has no hint, so a time on it is one anybody can be compared with"],
+          "levelsNoHelp": ["A level has no hint and no clock, so a time on it is one anybody can be compared with.", "A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "howTo": ["Tap a piece to turn it a quarter. The water runs from the pump along every pipe that joins, and drips out of any open end.", "Tap a piece to turn it a quarter. The water runs from the pump along every pipe that joins, and drips out of any open end."],
+          "turn": ["Turn", "Turn"],
+          "status": {
+            "by": 0,
+            "is": {
+              "inlet-outlet": {
+                "by": 1,
+                "is": {
+                  "true": {
+                    "by": 2,
+                    "is": {
+                      "1": {
+                        "by": 3,
+                        "is": {
+                          "1": {
+                            "by": 4,
+                            "is": {
+                              "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                              "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                            },
+                            "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                          }
+                        },
+                        "other": {
+                          "by": 4,
+                          "is": {
+                            "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                            "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                          },
+                          "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                        }
+                      }
+                    },
+                    "other": {
+                      "by": 3,
+                      "is": {
+                        "1": {
+                          "by": 4,
+                          "is": {
+                            "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                            "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                          },
+                          "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                        }
+                      },
+                      "other": {
+                        "by": 4,
+                        "is": {
+                          "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                          "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                        },
+                        "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                      }
+                    }
+                  },
+                  "false": {
+                    "by": 2,
+                    "is": {
+                      "1": {
+                        "by": 3,
+                        "is": {
+                          "1": {
+                            "by": 4,
+                            "is": {
+                              "0": ["1 piece wet, nothing leaking.", "1 piece wet, nothing leaking."],
+                              "1": ["1 piece wet, 1 open end leaking.", "1 piece wet, 1 open end leaking."]
+                            },
+                            "other": ["1 piece wet, {4} open ends leaking.", "1 piece wet, {4} open ends leaking."]
+                          }
+                        },
+                        "other": {
+                          "by": 4,
+                          "is": {
+                            "0": ["1 piece wet, nothing leaking.", "1 piece wet, nothing leaking."],
+                            "1": ["1 piece wet, 1 open end leaking.", "1 piece wet, 1 open end leaking."]
+                          },
+                          "other": ["1 piece wet, {4} open ends leaking.", "1 piece wet, {4} open ends leaking."]
+                        }
+                      }
+                    },
+                    "other": {
+                      "by": 3,
+                      "is": {
+                        "1": {
+                          "by": 4,
+                          "is": {
+                            "0": ["{2} pieces wet, nothing leaking.", "{2} pieces wet, nothing leaking."],
+                            "1": ["{2} pieces wet, 1 open end leaking.", "{2} pieces wet, 1 open end leaking."]
+                          },
+                          "other": ["{2} pieces wet, {4} open ends leaking.", "{2} pieces wet, {4} open ends leaking."]
+                        }
+                      },
+                      "other": {
+                        "by": 4,
+                        "is": {
+                          "0": ["{2} pieces wet, nothing leaking.", "{2} pieces wet, nothing leaking."],
+                          "1": ["{2} pieces wet, 1 open end leaking.", "{2} pieces wet, 1 open end leaking."]
+                        },
+                        "other": ["{2} pieces wet, {4} open ends leaking.", "{2} pieces wet, {4} open ends leaking."]
+                      }
+                    }
+                  }
+                },
+                "other": {
+                  "by": 2,
+                  "is": {
+                    "1": {
+                      "by": 3,
+                      "is": {
+                        "1": {
+                          "by": 4,
+                          "is": {
+                            "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                            "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                          },
+                          "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                        }
+                      },
+                      "other": {
+                        "by": 4,
+                        "is": {
+                          "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                          "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                        },
+                        "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                      }
+                    }
+                  },
+                  "other": {
+                    "by": 3,
+                    "is": {
+                      "1": {
+                        "by": 4,
+                        "is": {
+                          "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                          "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                        },
+                        "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                      }
+                    },
+                    "other": {
+                      "by": 4,
+                      "is": {
+                        "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                        "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                      },
+                      "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                    }
+                  }
+                }
+              },
+              "network": {
+                "by": 1,
+                "is": {
+                  "true": {
+                    "by": 2,
+                    "is": {
+                      "1": {
+                        "by": 3,
+                        "is": {
+                          "1": {
+                            "by": 4,
+                            "is": {
+                              "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
+                              "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                            },
+                            "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                          }
+                        },
+                        "other": {
+                          "by": 4,
+                          "is": {
+                            "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
+                            "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                          },
+                          "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                        }
+                      }
+                    },
+                    "other": {
+                      "by": 3,
+                      "is": {
+                        "1": {
+                          "by": 4,
+                          "is": {
+                            "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
+                            "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                          },
+                          "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                        }
+                      },
+                      "other": {
+                        "by": 4,
+                        "is": {
+                          "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
+                          "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                        },
+                        "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                      }
+                    }
+                  },
+                  "false": {
+                    "by": 2,
+                    "is": {
+                      "1": {
+                        "by": 3,
+                        "is": {
+                          "1": {
+                            "by": 4,
+                            "is": {
+                              "0": ["1 of 1 piece wet, nothing leaking.", "1 of 1 piece wet, nothing leaking."],
+                              "1": ["1 of 1 piece wet, 1 open end leaking.", "1 of 1 piece wet, 1 open end leaking."]
+                            },
+                            "other": ["1 of 1 piece wet, {4} open ends leaking.", "1 of 1 piece wet, {4} open ends leaking."]
+                          }
+                        },
+                        "other": {
+                          "by": 4,
+                          "is": {
+                            "0": ["1 of {3} pieces wet, nothing leaking.", "1 of {3} pieces wet, nothing leaking."],
+                            "1": ["1 of {3} pieces wet, 1 open end leaking.", "1 of {3} pieces wet, 1 open end leaking."]
+                          },
+                          "other": ["1 of {3} pieces wet, {4} open ends leaking.", "1 of {3} pieces wet, {4} open ends leaking."]
+                        }
+                      }
+                    },
+                    "other": {
+                      "by": 3,
+                      "is": {
+                        "1": {
+                          "by": 4,
+                          "is": {
+                            "0": ["{2} of 1 piece wet, nothing leaking.", "{2} of 1 piece wet, nothing leaking."],
+                            "1": ["{2} of 1 piece wet, 1 open end leaking.", "{2} of 1 piece wet, 1 open end leaking."]
+                          },
+                          "other": ["{2} of 1 piece wet, {4} open ends leaking.", "{2} of 1 piece wet, {4} open ends leaking."]
+                        }
+                      },
+                      "other": {
+                        "by": 4,
+                        "is": {
+                          "0": ["{2} of {3} pieces wet, nothing leaking.", "{2} of {3} pieces wet, nothing leaking."],
+                          "1": ["{2} of {3} pieces wet, 1 open end leaking.", "{2} of {3} pieces wet, 1 open end leaking."]
+                        },
+                        "other": ["{2} of {3} pieces wet, {4} open ends leaking.", "{2} of {3} pieces wet, {4} open ends leaking."]
+                      }
+                    }
+                  }
+                },
+                "other": {
+                  "by": 2,
+                  "is": {
+                    "1": {
+                      "by": 3,
+                      "is": {
+                        "1": {
+                          "by": 4,
+                          "is": {
+                            "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
+                            "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                          },
+                          "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                        }
+                      },
+                      "other": {
+                        "by": 4,
+                        "is": {
+                          "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
+                          "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                        },
+                        "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                      }
+                    }
+                  },
+                  "other": {
+                    "by": 3,
+                    "is": {
+                      "1": {
+                        "by": 4,
+                        "is": {
+                          "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
+                          "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                        },
+                        "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                      }
+                    },
+                    "other": {
+                      "by": 4,
+                      "is": {
+                        "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
+                        "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                      },
+                      "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                    }
+                  }
+                }
+              },
+              "drains": {
+                "by": 1,
+                "is": {
+                  "true": {
+                    "by": 2,
+                    "is": {
+                      "1": {
+                        "by": 3,
+                        "is": {
+                          "1": {
+                            "by": 4,
+                            "is": {
+                              "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
+                              "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                            },
+                            "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          }
+                        },
+                        "other": {
+                          "by": 4,
+                          "is": {
+                            "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
+                            "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          },
+                          "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        }
+                      }
+                    },
+                    "other": {
+                      "by": 3,
+                      "is": {
+                        "1": {
+                          "by": 4,
+                          "is": {
+                            "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
+                            "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          },
+                          "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        }
+                      },
+                      "other": {
+                        "by": 4,
+                        "is": {
+                          "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
+                          "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        },
+                        "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      }
+                    }
+                  },
+                  "false": {
+                    "by": 2,
+                    "is": {
+                      "1": {
+                        "by": 3,
+                        "is": {
+                          "1": {
+                            "by": 4,
+                            "is": {
+                              "0": ["1 of 1 drain reached, nothing leaking.", "1 of 1 drain reached, nothing leaking."],
+                              "1": ["1 of 1 drain reached, 1 open end leaking.", "1 of 1 drain reached, 1 open end leaking."]
+                            },
+                            "other": ["1 of 1 drain reached, {4} open ends leaking.", "1 of 1 drain reached, {4} open ends leaking."]
+                          }
+                        },
+                        "other": {
+                          "by": 4,
+                          "is": {
+                            "0": ["1 of {3} drains reached, nothing leaking.", "1 of {3} drains reached, nothing leaking."],
+                            "1": ["1 of {3} drains reached, 1 open end leaking.", "1 of {3} drains reached, 1 open end leaking."]
+                          },
+                          "other": ["1 of {3} drains reached, {4} open ends leaking.", "1 of {3} drains reached, {4} open ends leaking."]
+                        }
+                      }
+                    },
+                    "other": {
+                      "by": 3,
+                      "is": {
+                        "1": {
+                          "by": 4,
+                          "is": {
+                            "0": ["{2} of 1 drain reached, nothing leaking.", "{2} of 1 drain reached, nothing leaking."],
+                            "1": ["{2} of 1 drain reached, 1 open end leaking.", "{2} of 1 drain reached, 1 open end leaking."]
+                          },
+                          "other": ["{2} of 1 drain reached, {4} open ends leaking.", "{2} of 1 drain reached, {4} open ends leaking."]
+                        }
+                      },
+                      "other": {
+                        "by": 4,
+                        "is": {
+                          "0": ["{2} of {3} drains reached, nothing leaking.", "{2} of {3} drains reached, nothing leaking."],
+                          "1": ["{2} of {3} drains reached, 1 open end leaking.", "{2} of {3} drains reached, 1 open end leaking."]
+                        },
+                        "other": ["{2} of {3} drains reached, {4} open ends leaking.", "{2} of {3} drains reached, {4} open ends leaking."]
+                      }
+                    }
+                  }
+                },
+                "other": {
+                  "by": 2,
+                  "is": {
+                    "1": {
+                      "by": 3,
+                      "is": {
+                        "1": {
+                          "by": 4,
+                          "is": {
+                            "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
+                            "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          },
+                          "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        }
+                      },
+                      "other": {
+                        "by": 4,
+                        "is": {
+                          "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
+                          "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        },
+                        "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      }
+                    }
+                  },
+                  "other": {
+                    "by": 3,
+                    "is": {
+                      "1": {
+                        "by": 4,
+                        "is": {
+                          "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
+                          "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        },
+                        "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      }
+                    },
+                    "other": {
+                      "by": 4,
+                      "is": {
+                        "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
+                        "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      },
+                      "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                    }
+                  }
+                }
+              }
+            },
+            "other": {
+              "by": 1,
+              "is": {
+                "true": {
+                  "by": 2,
+                  "is": {
+                    "1": {
+                      "by": 3,
+                      "is": {
+                        "1": {
+                          "by": 4,
+                          "is": {
+                            "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
+                            "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          },
+                          "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        }
+                      },
+                      "other": {
+                        "by": 4,
+                        "is": {
+                          "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
+                          "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        },
+                        "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      }
+                    }
+                  },
+                  "other": {
+                    "by": 3,
+                    "is": {
+                      "1": {
+                        "by": 4,
+                        "is": {
+                          "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
+                          "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        },
+                        "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      }
+                    },
+                    "other": {
+                      "by": 4,
+                      "is": {
+                        "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
+                        "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      },
+                      "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                    }
+                  }
+                },
+                "false": {
+                  "by": 2,
+                  "is": {
+                    "1": {
+                      "by": 3,
+                      "is": {
+                        "1": {
+                          "by": 4,
+                          "is": {
+                            "0": ["1 of 1 drain reached, nothing leaking.", "1 of 1 drain reached, nothing leaking."],
+                            "1": ["1 of 1 drain reached, 1 open end leaking.", "1 of 1 drain reached, 1 open end leaking."]
+                          },
+                          "other": ["1 of 1 drain reached, {4} open ends leaking.", "1 of 1 drain reached, {4} open ends leaking."]
+                        }
+                      },
+                      "other": {
+                        "by": 4,
+                        "is": {
+                          "0": ["1 of {3} drains reached, nothing leaking.", "1 of {3} drains reached, nothing leaking."],
+                          "1": ["1 of {3} drains reached, 1 open end leaking.", "1 of {3} drains reached, 1 open end leaking."]
+                        },
+                        "other": ["1 of {3} drains reached, {4} open ends leaking.", "1 of {3} drains reached, {4} open ends leaking."]
+                      }
+                    }
+                  },
+                  "other": {
+                    "by": 3,
+                    "is": {
+                      "1": {
+                        "by": 4,
+                        "is": {
+                          "0": ["{2} of 1 drain reached, nothing leaking.", "{2} of 1 drain reached, nothing leaking."],
+                          "1": ["{2} of 1 drain reached, 1 open end leaking.", "{2} of 1 drain reached, 1 open end leaking."]
+                        },
+                        "other": ["{2} of 1 drain reached, {4} open ends leaking.", "{2} of 1 drain reached, {4} open ends leaking."]
+                      }
+                    },
+                    "other": {
+                      "by": 4,
+                      "is": {
+                        "0": ["{2} of {3} drains reached, nothing leaking.", "{2} of {3} drains reached, nothing leaking."],
+                        "1": ["{2} of {3} drains reached, 1 open end leaking.", "{2} of {3} drains reached, 1 open end leaking."]
+                      },
+                      "other": ["{2} of {3} drains reached, {4} open ends leaking.", "{2} of {3} drains reached, {4} open ends leaking."]
+                    }
+                  }
+                }
+              },
+              "other": {
+                "by": 2,
+                "is": {
+                  "1": {
+                    "by": 3,
+                    "is": {
+                      "1": {
+                        "by": 4,
+                        "is": {
+                          "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
+                          "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        },
+                        "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      }
+                    },
+                    "other": {
+                      "by": 4,
+                      "is": {
+                        "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
+                        "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      },
+                      "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                    }
+                  }
+                },
+                "other": {
+                  "by": 3,
+                  "is": {
+                    "1": {
+                      "by": 4,
+                      "is": {
+                        "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
+                        "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      },
+                      "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                    }
+                  },
+                  "other": {
+                    "by": 4,
+                    "is": {
+                      "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
+                      "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                    },
+                    "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "tobiishi": {
+        "chips": {
+          "difficulty": {
+            "label": ["Difficulty", "Difficulty"],
+            "says": ["How many jumps the shortest way to the goal has: 3 is one mark, 6 is three and 9 is five. More jumps means more pegs, and more ways to get stuck.", "How many jumps the shortest way to the goal has: 3 is one mark, 6 is three and 9 is five. More jumps means more pegs, and more ways to get stuck."]
+          }
+        },
+        "copy": {
+          "levelsNote": ["A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with.", "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "howTo": ["Tap a peg, then the empty hole it should jump to, or drag it there. Leave one peg, in the goal.", "Tap a peg, then the empty hole it should jump to, or drag it there. Leave one peg, in the goal."],
+          "status": {
+            "by": 0,
+            "is": {
+              "1": {
+                "by": 1,
+                "is": {
+                  "1": ["1 peg left after 1 jump.", "1 peg left after 1 jump."]
+                },
+                "other": ["1 peg left after {1} jumps.", "1 peg left after {1} jumps."]
+              }
+            },
+            "other": {
+              "by": 1,
+              "is": {
+                "1": ["{0} pegs left after 1 jump.", "{0} pegs left after 1 jump."]
+              },
+              "other": ["{0} pegs left after {1} jumps.", "{0} pegs left after {1} jumps."]
+            }
+          },
+          "stuck": ["No jump is left. Undo a jump and try another order.", "No jump is left. Undo a jump and try another order."],
+          "wrongHole": ["One peg is left, but not in the goal. Undo and try another order.", "One peg is left, but not in the goal. Undo and try another order."],
+          "levelsLine": ["27 of 3 jumps, 27 of 6 jumps, 27 of 9 jumps: nine boards, three goal holes each.", "27 of 3 jumps, 27 of 6 jumps, 27 of 9 jumps: nine boards, three goal holes each."]
+        }
+      },
+      "cube": {
+        "label": ["A {0}×{0} cube. Drag a sticker to turn its layer, or drag around the cube to look at it.", "A {0}×{0} cube. Drag a sticker to turn its layer, or drag around the cube to look at it."],
+        "inspecting": ["Look it over: the clock starts in {0} or with your first turn.", "Look it over: the clock starts in {0} or with your first turn."],
+        "howTo": ["Drag a sticker to turn its layer; drag around the cube to look. Wheel over a sticker turns its row, Ctrl+wheel its column, Shift+wheel its face. Keys: R L U D F B, Shift for back, M E S, x y z, a digit first for an inner layer.", "Drag a sticker to turn its layer; drag around the cube to look. Wheel over a sticker turns its row, Ctrl+wheel its column, Shift+wheel its face. Keys: R L U D F B, Shift for back, M E S, x y z, a digit first for an inner layer."],
+        "solving": ["Turn it until every face is one colour.", "Turn it until every face is one colour."],
+        "scramble": ["Scramble", "Scramble"],
+        "undo": ["Undo", "Undo"],
+        "giveUp": ["Give up", "Give up"],
+        "resetLook": ["Front on", "Front on"],
+        "moves": {
+          "by": 0,
+          "is": {
+            "1": ["1 move", "1 move"]
+          },
+          "other": ["{0} moves", "{0} moves"]
+        },
+        "zoomGroup": ["Zoom the cube", "Zoom the cube"],
+        "zoomIn": ["Zoom the cube in", "Zoom the cube in"],
+        "zoomOut": ["Zoom the cube out", "Zoom the cube out"],
+        "zoomReset": ["Put the cube back to its first size", "Put the cube back to its first size"],
+        "zoomHow": ["Pinch, or hold Alt and use the wheel, to zoom.", "Pinch, or hold Alt and use the wheel, to zoom."],
+        "replayStart": ["The scramble", "The scramble"],
+        "replayAt": ["Move {0} of {1}", "Move {0} of {1}"],
+        "replaySolved": ["Step through the solve with the scrubber, from the scramble to solved.", "Step through the solve with the scrubber, from the scramble to solved."],
+        "replayGivenUp": ["Given up here: step back through how it got there.", "Given up here: step back through how it got there."],
+        "replayNone": ["The scramble, as it was dealt.", "The scramble, as it was dealt."],
+        "guideOpen": ["Show me how", "Show me how"],
+        "guideCost": ["Shows the next step of the beginner's method. A solve that uses it still counts, but scores no points and stays off the fastest tables.", "Shows the next step of the beginner's method. A solve that uses it still counts, but scores no points and stays off the fastest tables."],
+        "guideNext": ["Next", "Next"],
+        "guideLeft": {
+          "by": 0,
+          "is": {
+            "1": ["1 step to go", "1 step to go"]
+          },
+          "other": ["{0} steps to go", "{0} steps to go"]
+        },
+        "guideTurn": ["Turn it for me", "Turn it for me"],
+        "guideHide": ["Hide", "Hide"],
+        "guideOnCube": ["Show me on the cube", "Show me on the cube"],
+        "guideOffCube": ["Stop showing it on the cube", "Stop showing it on the cube"],
+        "guideMoveNow": ["Now", "Now"],
+        "guideShow": ["Show the next step", "Show the next step"],
+        "guideSizes": ["The step-by-step help is for the 2×2 and 3×3.", "The step-by-step help is for the 2×2 and 3×3."],
+        "guideLearn": ["Learn the method", "Learn the method"]
+      },
+      "tsunagiChips": {
+        "difficulty": {
+          "label": ["Difficulty", "Difficulty"],
+          "says": ["How hard this level measured among this size's levels: its corners, the guessing it asks for, the cells you cannot fill by forced moves, and its longest line.", "How hard this level measured among this size's levels: its corners, the guessing it asks for, the cells you cannot fill by forced moves, and its longest line."]
+        },
+        "bridges": {
+          "label": ["Bridges", "Bridges"],
+          "says": ["A bridge is crossed by two lines: one straight across, a different one straight down. Neither may turn on it, and both must cross.", "A bridge is crossed by two lines: one straight across, a different one straight down. Neither may turn on it, and both must cross."]
+        },
+        "walls": {
+          "label": ["Walls", "Walls"],
+          "says": ["No line may cross a wall, or go into a blocked cell.", "No line may cross a wall, or go into a blocked cell."]
+        },
+        "waypoints": {
+          "label": ["Waypoints", "Waypoints"],
+          "says": ["A ring on a cell is a waypoint: the line of its colour must pass through it, and no other line may.", "A ring on a cell is a waypoint: the line of its colour must pass through it, and no other line may."]
+        },
+        "wrap": {
+          "label": ["Wrap", "Wrap"],
+          "says": ["The edges join: a line leaving one side comes back in on the other. Drag off an edge onto its faded copy, then carry on from the line's end on the far side.", "The edges join: a line leaving one side comes back in on the other. Drag off an edge onto its faded copy, then carry on from the line's end on the far side."]
+        },
+        "portals": {
+          "label": ["Portals", "Portals"],
+          "says": ["Two rings alike are a portal. A line that goes into one comes out of the other, going the same way, and both rings are cells it fills. Each portal is gone through by exactly one line, once. Point at a ring, or tap it, to see its partner.", "Two rings alike are a portal. A line that goes into one comes out of the other, going the same way, and both rings are cells it fills. Each portal is gone through by exactly one line, once. Point at a ring, or tap it, to see its partner."]
+        },
+        "explosions": {
+          "label": ["Explosions", "Explosions"],
+          "says": ["Every few strokes, a drawn line is broken: cut back to half, or on the hardest boards wiped with a line beside it cut too. The count under the board says when the next one goes off. The same strokes always break the same line, and the stroke that solves the level sets nothing off.", "Every few strokes, a drawn line is broken: cut back to half, or on the hardest boards wiped with a line beside it cut too. The count under the board says when the next one goes off. The same strokes always break the same line, and the stroke that solves the level sets nothing off."]
+        },
+        "strokes": {
+          "label": ["Stroke limit", "Stroke limit"],
+          "says": ["Only so many strokes: every time you lift your finger having changed the board, one is spent, and Undo gives none back. Run out before it is solved and Restart gives you them all again.", "Only so many strokes: every time you lift your finger having changed the board, one is spent, and Undo gives none back. Run out before it is solved and Restart gives you them all again."]
+        },
+        "sparse": {
+          "label": ["Few lines", "Few lines"],
+          "says": ["Fewer pairs than a board this size usually has, so each line is long and has far to go. No new rule: the distance is the difficulty.", "Fewer pairs than a board this size usually has, so each line is long and has far to go. No new rule: the distance is the difficulty."]
+        },
+        "hexagon": {
+          "label": ["Hexagon", "Hexagon"],
+          "says": ["A honeycomb: every cell has six neighbours, so a line may run up and down, side to side, and along both slants.", "A honeycomb: every cell has six neighbours, so a line may run up and down, side to side, and along both slants."]
+        },
+        "teaches": {
+          "label": ["New: {0}", "New: {0}"],
+          "says": ["This block's new idea: its 15th level shows it gently.", "This block's new idea: its 15th level shows it gently."]
+        },
+        "tests": {
+          "label": ["Block's test", "Block's test"],
+          "says": ["This block's test: its 16th level uses its twist hard.", "This block's test: its 16th level uses its twist hard."]
+        }
+      }
+    }
+  }
+}

@@ -203,7 +203,7 @@ export function MahjongSolve({
             <SolveHint hinting={hinting} onHint={hint} disabled={pausing.paused || pairs.length === 0} racing={race !== null} />
           </div>
           <p className="min-h-[4lh] text-sm text-muted sm:min-h-[3lh]" data-testid="mahjong-said" data-stuck={stuck ? "true" : "false"} aria-live="polite">
-            {line} <span className="whitespace-nowrap">{say.locale === "ja" ? "・" : "· "}{say.count("pcard.mj.status", pairs.length, { tiles: String(tilesLeft(cells)) })}</span>
+            {line} <span className="whitespace-nowrap">{!say.spacesBetweenWords ? "・" : "· "}{say.count("pcard.mj.status", pairs.length, { tiles: String(tilesLeft(cells)) })}</span>
           </p>
           <MahjongFreeToggle />
           <MahjongFindToggle />

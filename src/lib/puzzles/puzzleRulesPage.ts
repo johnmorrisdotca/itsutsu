@@ -86,7 +86,7 @@ export function puzzleRulesPage(kind: PuzzleKind, say: Speaker = speaker(DEFAULT
                     : spec.tiles === true
                       ? "puzzle.rules.proofTiles"
                       : "puzzle.rules.proofGrid";
-  const board = [`${heading}${colonOf(say)}${sizes}${stopOf(say)}${say.locale === "ja" ? "" : " "}${copy.board}`, word(proof)];
+  const board = [`${heading}${colonOf(say)}${sizes}${stopOf(say)}${!say.spacesBetweenWords ? "" : " "}${copy.board}`, word(proof)];
   const play = [
     ...copy.rules.slice(1),
     ...(spec.wordGrid === undefined

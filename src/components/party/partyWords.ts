@@ -70,7 +70,7 @@ export const tableWords = (locale: Locale): typeof PARTY_TABLE_WORDS => partyTab
  * its English name, which tests and styles read, so what is shown comes from here and the label is left as it is.
  */
 export function marbleLabel(marble: { label: string }, locale: Locale): string {
-  if (locale !== "ja") return marble.label;
+  if (locale === "en") return marble.label;
   const at = PARTY_MARBLES.findIndex((one) => one.label === marble.label);
   if (at >= 0) return marbleWords(locale)[at]?.label ?? marble.label;
   const chosen = Object.values(PIECE_COLOURS).find((one) => one.label === marble.label);

@@ -4,7 +4,7 @@ import { jaText } from "../i18n/jaText";
 import { BOT_PROFILES } from "./opponent.constants";
 import type { BotProfile, BotTier } from "./opponent.types";
 
-const IN_JAPANESE = new Map<BotTier, BotProfile>();
+const localized = new WeakMap<object, BotProfile>();
 
 /**
  * A computer player's profile in the reader's language. Japanese puts its own
@@ -18,16 +18,16 @@ const IN_JAPANESE = new Map<BotTier, BotProfile>();
  */
 export function botProfile(tier: BotTier, locale: Locale): BotProfile {
   const english = BOT_PROFILES[tier];
-  if (locale !== "ja") return english;
-  const made = IN_JAPANESE.get(tier);
+  if (locale === "en") return english;
+  const ja = jaText(locale).bots[tier];
+  const made = localized.get(ja);
   if (made !== undefined) return made;
-  const ja = jaText().bots[tier];
   const profile: BotProfile = { ...english, strength: ja.strength, blurb: ja.blurb };
-  IN_JAPANESE.set(tier, profile);
+  localized.set(ja, profile);
   return profile;
 }
 
 /** What a computer player's own page says about it, in the reader's language; the English comes from the caller. */
 export function botBio(tier: BotTier, english: string, locale: Locale): string {
-  return locale === "ja" ? jaText().bots[tier].bio : english;
+  return locale !== "en" ? jaText(locale).bots[tier].bio : english;
 }

@@ -121,7 +121,7 @@ export function TobiishiSolve({
       {ref === null ? null : (
         <span className="text-xs">
           {" "}
-          · {say.pairName(tobiishiPackOf(ref.pack).title.en, tobiishiPackOf(ref.pack).title.ja).text}{say.locale === "ja" ? "、" : ", "}{say.pairName(tobiishiGoalOf(ref).names.en, tobiishiGoalOf(ref).names.ja).text}
+          · {say.pairName(tobiishiPackOf(ref.pack).title.en, tobiishiPackOf(ref.pack).title.ja).text}{!say.spacesBetweenWords ? "、" : ", "}{say.pairName(tobiishiGoalOf(ref).names.en, tobiishiGoalOf(ref).names.ja).text}
         </span>
       )}
     </>

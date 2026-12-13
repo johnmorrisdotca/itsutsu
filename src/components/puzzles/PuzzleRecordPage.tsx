@@ -1,3 +1,4 @@
+import { pairedText } from "@/lib/gomoku/seatWords";
 import Link from "@/components/ui/Link";
 
 import { GameTrail } from "@/components/games/GameTrail";
@@ -11,8 +12,8 @@ import type { Speaker } from "@/lib/i18n/i18n";
 import { gamePath, setUpPath, standingsPath } from "@/lib/gomoku/slugs";
 import { monthWords, weekWords } from "@/lib/history/recordMonth";
 import { PUZZLE_RECORD_SORTS, puzzleRecordAsked, puzzleRecordHref, type PuzzleRecordAsked } from "@/lib/puzzles/puzzleRecordAddress";
-import { PUZZLE_CLOCK_DISPLAY, PUZZLE_KINDS } from "@/lib/puzzles/puzzles.constants";
-import { levelLabel, puzzleName } from "@/lib/puzzles/puzzleCopy";
+import { PUZZLE_KINDS } from "@/lib/puzzles/puzzles.constants";
+import { clockDisplay, levelLabel, puzzleName } from "@/lib/puzzles/puzzleCopy";
 import { FUTAGO_DISPLAY } from "@/lib/puzzles/gomoji/futago";
 import { YOTSUGO_DISPLAY } from "@/lib/puzzles/gomoji/yotsugo";
 import type { WordCount } from "@/lib/puzzles/gomoji/words.types";
@@ -172,9 +173,9 @@ function chipsOf(kind: PuzzleKind, asked: PuzzleRecordAsked, whose: string | nul
 
 /** A clock as a chip says it: "Rabbit 兎, one minute", or "No clock". */
 function clockWords(clock: PuzzleClock, say: Speaker): string {
-  const shown = PUZZLE_CLOCK_DISPLAY[clock];
+  const shown = clockDisplay(say.locale)[clock];
   if (shown.ms === null) return say.locale === "ja" ? "時計なし" : shown.label;
-  return `${say.pairsWithKanji ? `${shown.label} ${shown.kanji}` : shown.kanji} ${shown.time}`;
+  return `${pairedText(say, shown.label, shown.kanji)} ${shown.time}`;
 }
 
 /** The count of words a Gomoji hid as a chip says it: "One word 一語", "Futago 双子", "Yotsugo 四つ子". */

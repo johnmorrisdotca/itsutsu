@@ -5,6 +5,9 @@ import { describe, expect, it } from "vitest";
 
 import { chainTo, pageRoots, reachOf, sourceGraph } from "../pageFunctionGraph";
 
+import { COPY_LOCALES, type DraftLocale } from "./copyLocale";
+import { draftedText } from "./draftedText.build";
+import { PHRASES, PHRASE_KEYS } from "./i18n.constants";
 import { jaBack } from "./copyJa.types";
 import { JA_DRAFTED } from "./dictionaries/ja.drafted.constants";
 import { FATAL_MOVE_COPY_JA, OUTLOOK_COPY_JA } from "./dictionaries/analysis.ja.constants";
@@ -14,8 +17,12 @@ import { BOT_COPY_JA } from "./dictionaries/bots.ja.constants";
 import { HANDICAP_COPY_JA, OPENING_COPY_JA, SECOND_STONE_COPY_JA } from "./dictionaries/openings.ja.constants";
 import { VARIANT_COPY_JA } from "./dictionaries/variants.ja.constants";
 import { PUZZLE_COPY_JA } from "./dictionaries/puzzles.ja.constants";
-import { overlayLines } from "./copyTable";
+import { isCases, overlayLines } from "./copyTable";
 import { buildCopyText, buildPhraseText, jaTextJson, PUZZLE_TABLES_AUTHORED } from "./jaText.build";
+import { variantCopy } from "../gomoku/variantCopy";
+import { speaker } from "./i18n";
+import { registerJaText } from "./jaRegistry";
+import { jaText } from "./jaText";
 import { loadJaText } from "./jaText.data";
 import { packText, unpackText } from "@/lib/packed/pack";
 import { LEVEL_NAMES_JA } from "../xp/levelNames.ja.constants";
@@ -43,6 +50,64 @@ import { IMPORTED_VOLUME_COPY_JA, XP_AWARD_COPY_JA } from "../xp/xpAwardCopy.ja.
 
 const ROOT = resolve(__dirname, "../../..");
 const TEXT_FILE = "src/lib/i18n/jaText.generated.json.br";
+
+// Remove a language once its drafts have been translated and reviewed.
+const NOT_YET_TRANSLATED: readonly DraftLocale[] = ["zh-Hans", "zh-Hant", "de", "fr", "es", "ko"];
+
+// Functions may need different case branches in each language (for example, one box or two boxes).
+function missingCopy(reference: unknown, actual: unknown, path = "copy"): string[] {
+  if (typeof reference === "string" || isCases(reference)) {
+    return (typeof actual === "string" && actual.trim() !== "") || isCases(actual) ? [] : [path];
+  }
+  if (!reference || typeof reference !== "object") return [];
+  if (!actual || typeof actual !== "object") return [path];
+  if (Array.isArray(reference) && (!Array.isArray(actual) || actual.length !== reference.length)) return [path];
+  return Object.entries(reference).flatMap(([key, value]) =>
+    missingCopy(value, (actual as Record<string, unknown>)[key], `${path}.${key}`));
+}
+
+describe.each(COPY_LOCALES.filter((locale) => locale !== "en" && locale !== "ja"))("%s dictionary", (locale) => {
+  const { phrases, drafted, copy } = draftedText(locale);
+  const path = resolve(ROOT, `src/lib/i18n/${locale}Text.generated.json.br`);
+  const json = jaTextJson(phrases, copy);
+
+  it("serves exactly the text in its authored files", () => {
+    if (process.env.JA_TEXT_WRITE === "1" && (!existsSync(path) || unpackText(readFileSync(path)) !== json)) {
+      writeFileSync(path, packText(json));
+    }
+    expect(unpackText(readFileSync(path))).toBe(json);
+    expect(loadJaText(locale)).toEqual({ ...copy, phrases });
+  });
+
+  it("has the full phrase catalogue with its source or review notes", () => {
+    expect(missingCopy(buildCopyText(), copy)).toEqual([]);
+    if (!NOT_YET_TRANSLATED.includes(locale)) expect(phrases).not.toEqual(PHRASES);
+    expect(Object.keys(phrases).sort()).toEqual([...PHRASE_KEYS].sort());
+    for (const row of Object.values(drafted)) {
+      expect(row.where || row.back).toBeTruthy();
+      if (!row.where && (!NOT_YET_TRANSLATED.includes(locale) || !row.ask)) expect(row.review?.on).toBeTruthy();
+    }
+  });
+});
+
+it("uses the selected browser dictionary for phrases and game copy across language changes", () => {
+  const original = jaText("fr");
+  const german = variantCopy("freestyle", "de");
+  const edited = {
+    ...original,
+    phrases: { ...original.phrases, "rules.object": "Objectif" },
+    variants: { ...original.variants, freestyle: { ...original.variants.freestyle, tagline: "Cinq en ligne" } },
+  };
+  try {
+    registerJaText(edited, "fr");
+    expect(speaker("fr").say("rules.object")).toBe("Objectif");
+    expect(variantCopy("freestyle", "fr").tagline).toBe("Cinq en ligne");
+    expect(variantCopy("freestyle", "de")).toBe(german);
+    expect(speaker("de").say("rules.object")).toBe(loadJaText("de").phrases["rules.object"]);
+  } finally {
+    registerJaText(original, "fr");
+  }
+});
 
 describe("the Japanese a reader is given", () => {
   if (process.env.JA_TEXT_WRITE === "1") {
@@ -219,7 +284,7 @@ describe("where the back-translations can be reached from", () => {
     expect(importers, "only the server's loader imports the Japanese").toEqual([SWAPPED_FOR_A_BROWSER]);
     expect(files.get(LAYOUT)?.reaches).toContain(WHERE_A_BROWSER_IS_GIVEN_JAPANESE);
     const layout = readFileSync(resolve(ROOT, LAYOUT), "utf8");
-    expect(layout).toMatch(/<JaLocale locale=\{locale\} text=\{locale === "ja" \? jaText\(\) : undefined\}>/);
+    expect(layout).toMatch(/<JaLocale locale=\{locale\} text=\{locale === "en" \? undefined : jaText\(locale\)\}>/);
     // One component for every language: a different one at the same place is a different thing to React, and
     // choosing a language would rebuild the whole page, shutting the account menu that was used to choose it.
     expect(layout, "the layout must not draw a second provider for another language").not.toMatch(/<LocaleProvider\b/);
