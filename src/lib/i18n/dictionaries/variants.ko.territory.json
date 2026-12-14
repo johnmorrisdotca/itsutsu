@@ -1,98 +1,98 @@
 {
   "variants": {
     "breakthrough": {
-      "label": ["Breakthrough", "Breakthrough"],
-      "tagline": ["Two rows of men each. Step forward, take on the diagonal, and be first to the far side.", "Two rows of men each. Step forward, take on the diagonal, and be first to the far side."],
-      "origin": ["Dan Troyka's game of 2000, which won the 8×8 Game Design Competition the following year. It has a chess board and no chess in it: one kind of man and one rule for moving it.", "Dan Troyka's game of 2000, which won the 8×8 Game Design Competition the following year. It has a chess board and no chess in it: one kind of man and one rule for moving it."],
+      "label": ["브레이크스루", "Breakthrough"],
+      "tagline": ["각자 두 줄의 말. 앞으로 이동하고, 대각선으로 잡고, 가장 먼저 맞은편에 닿으세요.", "Two rows of men each. Step forward, take on the diagonal, and be first to the far side."],
+      "origin": ["Dan Troyka의 2000년 게임으로, 이듬해 8×8 게임 디자인 대회에서 우승했어요. 체스판을 쓰지만 체스는 들어 있지 않아요. 말은 한 종류뿐이고, 움직이는 규칙도 하나뿐이에요.", "Dan Troyka's game of 2000, which won the 8×8 Game Design Competition the following year. It has a chess board and no chess in it: one kind of man and one rule for moving it."],
       "rules": [
-        ["Each player has two rows of men. Black moves first, up the board.", "Each player has two rows of men. Black moves first, up the board."],
-        ["A man steps one square forward, straight or on a diagonal, to an empty square.", "A man steps one square forward, straight or on a diagonal, to an empty square."],
-        ["It takes only on the diagonal: step onto an enemy man diagonally ahead, and it is gone. A man straight ahead blocks the way.", "It takes only on the diagonal: step onto an enemy man diagonally ahead, and it is gone. A man straight ahead blocks the way."],
-        ["The first man to reach the far row wins. So does taking the other side's last man. A man only ever goes forward, so a game cannot be drawn.", "The first man to reach the far row wins. So does taking the other side's last man. A man only ever goes forward, so a game cannot be drawn."]
+        ["각 플레이어는 말이 두 줄이에요. 흑이 먼저 두고, 판 위쪽으로 나아가요.", "Each player has two rows of men. Black moves first, up the board."],
+        ["말은 앞쪽으로 한 칸, 똑바로 또는 대각선으로 빈 칸에 이동해요.", "A man steps one square forward, straight or on a diagonal, to an empty square."],
+        ["대각선으로만 잡아요. 대각선 앞의 상대 말이 있는 칸으로 이동하면 그 말은 사라져요. 바로 앞에 있는 말은 길을 막아요.", "It takes only on the diagonal: step onto an enemy man diagonally ahead, and it is gone. A man straight ahead blocks the way."],
+        ["맨 끝 행에 가장 먼저 닿은 말의 주인이 이겨요. 상대의 마지막 말을 잡아도 이겨요. 말은 앞으로만 가기 때문에 무승부는 있을 수 없어요.", "The first man to reach the far row wins. So does taking the other side's last man. A man only ever goes forward, so a game cannot be drawn."]
       ],
-      "board": ["8×8. Keep men on your back row as long as you can: a man that has left it never comes back to guard it.", "8×8. Keep men on your back row as long as you can: a man that has left it never comes back to guard it."],
-      "ask": "Awaiting translation."
+      "board": ["8×8. 되도록 오래 맨 뒤 행에 말을 남겨 두세요. 한번 떠난 말은 돌아와서 지켜 주지 못해요.", "8×8. Keep men on your back row as long as you can: a man that has left it never comes back to guard it."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "linesOfAction": {
-      "label": ["Lines of Action", "Lines of Action"],
-      "tagline": ["A man moves as far as there are men on its line. Join all of yours to win.", "A man moves as far as there are men on its line. Join all of yours to win."],
-      "origin": ["Claude Soucie invented it, and Sid Sackson's book A Gamut of Games published it in 1969. It has been a favourite of game-playing programs since. The rule that decides how far a man moves changes every time anything moves or is taken.", "Claude Soucie invented it, and Sid Sackson's book A Gamut of Games published it in 1969. It has been a favourite of game-playing programs since. The rule that decides how far a man moves changes every time anything moves or is taken."],
+      "label": ["라인즈 오브 액션", "Lines of Action"],
+      "tagline": ["말은 자기 줄에 있는 말의 수만큼 움직여요. 내 말을 모두 이으면 이겨요.", "A man moves as far as there are men on its line. Join all of yours to win."],
+      "origin": ["Claude Soucie가 고안했고, 1969년에 Sid Sackson의 책 A Gamut of Games에 실렸어요. 그 뒤로 게임 프로그램이 즐겨 다루는 게임이에요. 말이 얼마나 멀리 가는지를 정하는 규칙은, 무엇이 움직이거나 잡힐 때마다 달라져요.", "Claude Soucie invented it, and Sid Sackson's book A Gamut of Games published it in 1969. It has been a favourite of game-playing programs since. The rule that decides how far a man moves changes every time anything moves or is taken."],
       "rules": [
-        ["Each player has twelve men on two opposite edges. Black moves first.", "Each player has twelve men on two opposite edges. Black moves first."],
-        ["A man moves along a row, a column or a diagonal, exactly as many squares as there are men of either colour on that line.", "A man moves along a row, a column or a diagonal, exactly as many squares as there are men of either colour on that line."],
-        ["It may jump its own men but never the other side's, and it takes an enemy man by landing on it.", "It may jump its own men but never the other side's, and it takes an enemy man by landing on it."],
-        ["Win by joining all your men into one group, touching along sides or corners. A move that joins both sides wins for the one who moved.", "Win by joining all your men into one group, touching along sides or corners. A move that joins both sides wins for the one who moved."],
-        ["A hundred moves each with nothing taken is a draw, which is this site's count and not the published rule.", "A hundred moves each with nothing taken is a draw, which is this site's count and not the published rule."]
+        ["각 플레이어는 마주 보는 두 가장자리에 말이 12개예요. 흑이 먼저 둬요.", "Each player has twelve men on two opposite edges. Black moves first."],
+        ["말은 행, 열, 대각선을 따라, 그 줄에 있는 양쪽 색 말의 수만큼 정확히 이동해요.", "A man moves along a row, a column or a diagonal, exactly as many squares as there are men of either colour on that line."],
+        ["자기 말은 뛰어넘을 수 있지만 상대 말은 절대 넘을 수 없고, 상대 말이 있는 칸에 도착해서 잡아요.", "It may jump its own men but never the other side's, and it takes an enemy man by landing on it."],
+        ["내 말을 모두 하나의 무리로 이으면 이겨요. 변이나 모서리가 맞닿으면 이어진 거예요. 양쪽을 모두 하나로 잇는 수는 그 수를 둔 사람이 이겨요.", "Win by joining all your men into one group, touching along sides or corners. A move that joins both sides wins for the one who moved."],
+        ["잡은 말 없이 양쪽이 각각 100수씩 두면 무승부예요. 이 횟수는 이 사이트의 기준이고, 공식 규칙에는 없어요.", "A hundred moves each with nothing taken is a draw, which is this site's count and not the published rule."]
       ],
-      "board": ["8×8. Take with care: the fewer men the other side has, the fewer it has to join.", "8×8. Take with care: the fewer men the other side has, the fewer it has to join."],
-      "ask": "Awaiting translation."
+      "board": ["8×8. 조심해서 잡으세요. 상대의 말이 적을수록 상대가 이어야 할 말도 적어져요.", "8×8. Take with care: the fewer men the other side has, the fewer it has to join."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "amazons": {
-      "label": ["Amazons", "Amazons"],
-      "tagline": ["Move a queen, then shoot an arrow. The side left with no move loses.", "Move a queen, then shoot an arrow. The side left with no move loses."],
-      "origin": ["Walter Zamkauskas of Argentina made it in 1988. There is no taking and no luck: the board fills up with arrows until somebody has nowhere left to go, and much of the game is fencing off a room of your own.", "Walter Zamkauskas of Argentina made it in 1988. There is no taking and no luck: the board fills up with arrows until somebody has nowhere left to go, and much of the game is fencing off a room of your own."],
+      "label": ["아마조네스", "Amazons"],
+      "tagline": ["퀸을 움직인 다음 화살을 쏘세요. 둘 수 있는 수가 없어진 쪽이 져요.", "Move a queen, then shoot an arrow. The side left with no move loses."],
+      "origin": ["아르헨티나의 Walter Zamkauskas가 1988년에 만들었어요. 말을 잡는 일도 운도 없어요. 누군가 갈 곳이 없어질 때까지 판이 화살로 채워지고, 게임의 상당 부분은 나만의 방을 울타리로 막는 일이에요.", "Walter Zamkauskas of Argentina made it in 1988. There is no taking and no luck: the board fills up with arrows until somebody has nowhere left to go, and much of the game is fencing off a room of your own."],
       "rules": [
-        ["Each player has four queens. White moves first.", "Each player has four queens. White moves first."],
-        ["A turn is two things: move one of your queens any distance along a row, column or diagonal, over nothing, and then shoot an arrow from where it landed, the same way.", "A turn is two things: move one of your queens any distance along a row, column or diagonal, over nothing, and then shoot an arrow from where it landed, the same way."],
-        ["An arrow's square is gone for good. Nothing can stop on it or cross it. A queen may shoot back the way it came.", "An arrow's square is gone for good. Nothing can stop on it or cross it. A queen may shoot back the way it came."],
-        ["A player who cannot move and shoot on their turn has lost. There are no draws.", "A player who cannot move and shoot on their turn has lost. There are no draws."]
+        ["각 플레이어는 퀸이 4개예요. 백이 먼저 둬요.", "Each player has four queens. White moves first."],
+        ["한 차례는 두 가지예요. 퀸 하나를 행, 열, 대각선을 따라 아무 거리나, 아무것도 넘지 않고 이동한 다음, 도착한 곳에서 같은 방식으로 화살을 쏴요.", "A turn is two things: move one of your queens any distance along a row, column or diagonal, over nothing, and then shoot an arrow from where it landed, the same way."],
+        ["화살이 꽂힌 칸은 영원히 사라져요. 그 칸에는 멈출 수도 지나갈 수도 없어요. 퀸은 온 길을 되돌아 쏠 수도 있어요.", "An arrow's square is gone for good. Nothing can stop on it or cross it. A queen may shoot back the way it came."],
+        ["자기 차례에 이동하고 쏠 수 없는 플레이어가 패배해요. 무승부는 없어요.", "A player who cannot move and shoot on their turn has lost. There are no draws."]
       ],
-      "board": ["10×10. Early on, stand where your queens reach the most squares; later, fence off a room only they can get to, and count it.", "10×10. Early on, stand where your queens reach the most squares; later, fence off a room only they can get to, and count it."],
-      "ask": "Awaiting translation."
+      "board": ["10×10. 초반에는 내 퀸이 가장 많은 칸에 닿는 자리에 서세요. 나중에는 내 퀸만 갈 수 있는 방을 울타리로 막고, 그 칸 수를 세세요.", "10×10. Early on, stand where your queens reach the most squares; later, fence off a room only they can get to, and count it."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "go": {
-      "label": ["Go", "Go"],
-      "tagline": ["Surround more of the board than the other colour. Capture by taking a group's last liberty.", "Surround more of the board than the other colour. Capture by taking a group's last liberty."],
-      "origin": ["The oldest game still played in its original form: from China, at least 2,500 years old, and the subject of the earliest written game rules anywhere. It reached Japan by the 7th century, where the name most of the world knows it by — Go, short for igo — comes from.", "The oldest game still played in its original form: from China, at least 2,500 years old, and the subject of the earliest written game rules anywhere. It reached Japan by the 7th century, where the name most of the world knows it by — Go, short for igo — comes from."],
+      "label": ["바둑", "Go"],
+      "tagline": ["상대 색보다 판을 더 많이 둘러싸세요. 무리의 마지막 활로를 막으면 따내요.", "Surround more of the board than the other colour. Capture by taking a group's last liberty."],
+      "origin": ["지금도 원래 모습 그대로 두는 가장 오래된 게임이에요. 중국에서 시작되어 적어도 2,500년이 되었고, 세계에서 가장 오래된 문서화된 게임 규칙의 주제이기도 해요. 7세기까지는 일본에 전해졌고, 세계 대부분이 이 게임을 부르는 이름인 Go는 igo의 줄임말로, 일본에서 비롯되었어요.", "The oldest game still played in its original form: from China, at least 2,500 years old, and the subject of the earliest written game rules anywhere. It reached Japan by the 7th century, where the name most of the world knows it by — Go, short for igo — comes from."],
       "rules": [
-        ["Players take turns placing one stone on any empty intersection. Black always opens. Stones never move once placed.", "Players take turns placing one stone on any empty intersection. Black always opens. Stones never move once placed."],
-        ["A stone touches its orthogonal neighbours only, not the diagonals. A connected group of one colour shares its liberties — the empty points touching any stone in it — and a group with none left is captured, every stone of it, at once.", "A stone touches its orthogonal neighbours only, not the diagonals. A connected group of one colour shares its liberties — the empty points touching any stone in it — and a group with none left is captured, every stone of it, at once."],
-        ["You may not play a stone that would leave your own group with no liberties, unless doing so captures an enemy group and so gives it one. A move that would exactly retake the single stone a capture just lifted is forbidden for one turn — the ko rule — so a capture cannot be instantly undone.", "You may not play a stone that would leave your own group with no liberties, unless doing so captures an enemy group and so gives it one. A move that would exactly retake the single stone a capture just lifted is forbidden for one turn — the ko rule — so a capture cannot be instantly undone."],
-        ["Either side may pass instead of playing. Two passes in a row end the game.", "Either side may pass instead of playing. Two passes in a row end the game."],
-        ["The board is then counted: every stone left on it, plus every empty point surrounded by one colour alone, is a point for that colour. White receives a fixed 6.5-point bonus, komi, for playing second. Higher total wins; the half point means it is never a tie.", "The board is then counted: every stone left on it, plus every empty point surrounded by one colour alone, is a point for that colour. White receives a fixed 6.5-point bonus, komi, for playing second. Higher total wins; the half point means it is never a tie."]
+        ["플레이어는 차례대로 아무 빈 교차점에 돌을 하나씩 놓아요. 흑이 언제나 먼저 시작해요. 한 번 놓은 돌은 움직이지 않아요.", "Players take turns placing one stone on any empty intersection. Black always opens. Stones never move once placed."],
+        ["돌은 상하좌우 이웃과만 맞닿고, 대각선과는 맞닿지 않아요. 이어진 같은 색 돌의 무리는 활로를 함께 써요. 활로는 무리의 어느 돌에든 맞닿은 빈 점이에요. 활로가 하나도 남지 않은 무리는 그 돌 전체가 한꺼번에 따내져요.", "A stone touches its orthogonal neighbours only, not the diagonals. A connected group of one colour shares its liberties — the empty points touching any stone in it — and a group with none left is captured, every stone of it, at once."],
+        ["자기 무리의 활로가 하나도 남지 않게 되는 곳에는 돌을 놓을 수 없어요. 다만 그 수로 상대 무리를 따내서 활로가 생기면 놓을 수 있어요. 방금 따낸 돌 한 개를 곧바로 다시 따내는 수는 한 차례 동안 금지돼요. 이것이 패 규칙이고, 따낸 것을 곧바로 되돌릴 수 없게 해 줘요.", "You may not play a stone that would leave your own group with no liberties, unless doing so captures an enemy group and so gives it one. A move that would exactly retake the single stone a capture just lifted is forbidden for one turn — the ko rule — so a capture cannot be instantly undone."],
+        ["어느 편이든 두는 대신 패스할 수 있어요. 연달아 두 번 패스하면 대국이 끝나요.", "Either side may pass instead of playing. Two passes in a row end the game."],
+        ["그다음 판을 집계해요. 판에 남은 모든 돌과, 한 색만 둘러싼 모든 빈 점이 그 색의 점수예요. 백은 두 번째로 두는 대가로 6.5점의 덤을 고정으로 받아요. 합계가 높은 쪽이 이겨요. 반 점이 있어서 비기는 일은 없어요.", "The board is then counted: every stone left on it, plus every empty point surrounded by one colour alone, is a point for that colour. White receives a fixed 6.5-point bonus, komi, in return for playing second. Higher total wins; the half point means it is never a tie."]
       ],
-      "board": ["19×19 is the full game; 13×13 and 9×9 play much faster and are the usual way to learn. Star points mark the traditional handicap spots.", "19×19 is the full game; 13×13 and 9×9 play much faster and are the usual way to learn. Star points mark the traditional handicap spots."],
-      "ask": "Awaiting translation."
+      "board": ["19×19가 정식 크기예요. 13×13과 9×9는 훨씬 빨리 끝나서 배울 때 보통 쓰는 크기예요. 화점은 전통적인 접바둑의 자리를 나타내요.", "19×19 is the full game; 13×13 and 9×9 play much faster and are the usual way to learn. Star points mark the traditional handicap spots."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "hex": {
-      "label": ["Hex", "Hex"],
-      "tagline": ["Join your own two sides of the board with an unbroken chain. A draw is impossible.", "Join your own two sides of the board with an unbroken chain. A draw is impossible."],
-      "origin": ["Found twice: by Piet Hein in Copenhagen in 1942, and again by John Nash at Princeton in 1948, who is said to have proved that the first player wins with perfect play without anyone finding out how. The proof that it cannot end in a draw is the same argument.", "Found twice: by Piet Hein in Copenhagen in 1942, and again by John Nash at Princeton in 1948, who is said to have proved that the first player wins with perfect play without anyone finding out how. The proof that it cannot end in a draw is the same argument."],
+      "label": ["헥스", "Hex"],
+      "tagline": ["판에서 내 쪽 두 변을 끊기지 않는 사슬로 이으세요. 무승부는 있을 수 없어요.", "Join your own two sides of the board with an unbroken chain. A draw is impossible."],
+      "origin": ["두 번 발견되었어요. 1942년 코펜하겐의 Piet Hein이, 그리고 1948년 프린스턴의 John Nash가 다시 찾아냈어요. Nash는 완벽하게 두면 선수가 이긴다는 것을 증명했다고 전해지지만, 아무도 그 방법을 알아내지는 못했어요. 무승부로 끝날 수 없다는 증명도 같은 논리예요.", "Found twice: by Piet Hein in Copenhagen in 1942, and again by John Nash at Princeton in 1948, who is said to have proved that the first player wins with perfect play without anyone finding out how. The proof that it cannot end in a draw is the same argument."],
       "rules": [
-        ["The board is a rhombus ruled as a triangular lattice; a stone sits where the lines cross, and each point touches six others. Black owns the top and bottom sides, White the left and right.", "The board is a rhombus ruled as a triangular lattice; a stone sits where the lines cross, and each point touches six others. Black owns the top and bottom sides, White the left and right."],
-        ["Players take turns placing one stone on any empty point. Nothing ever moves, and nothing is ever taken.", "Players take turns placing one stone on any empty point. Nothing ever moves, and nothing is ever taken."],
-        ["The first to join their own two sides with an unbroken chain of their stones wins.", "The first to join their own two sides with an unbroken chain of their stones wins."],
-        ["A full board always has exactly one winner, so there are no draws: the two chains cannot both cross, and they cannot both fail.", "A full board always has exactly one winner, so there are no draws: the two chains cannot both cross, and they cannot both fail."],
-        ["Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it.", "Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it."]
+        ["판은 삼각형 격자로 선을 그은 마름모예요. 돌은 선이 만나는 곳에 놓고, 한 점은 여섯 점과 맞닿아요. 흑은 위쪽과 아래쪽 변을, 백은 왼쪽과 오른쪽 변을 가져요.", "The board is a rhombus ruled as a triangular lattice; a stone sits where the lines cross, and each point touches six others. Black owns the top and bottom sides, White the left and right."],
+        ["플레이어는 차례대로 아무 빈 점에 돌을 하나씩 놓아요. 한 번 놓은 돌은 움직이지 않고, 잡히는 돌도 없어요.", "Players take turns placing one stone on any empty point. Nothing ever moves, and nothing is ever taken."],
+        ["자기 쪽 두 변을 끊기지 않는 돌의 사슬로 가장 먼저 이은 쪽이 이겨요.", "The first to join their own two sides with an unbroken chain of their stones wins."],
+        ["판이 가득 차면 승자는 언제나 정확히 한 명이에요. 그래서 무승부는 없어요. 두 사슬이 동시에 가로지를 수도, 동시에 실패할 수도 없기 때문이에요.", "A full board always has exactly one winner, so there are no draws: the two chains cannot both cross, and they cannot both fail."],
+        ["흑은 첫 돌을 놓는 이점이 있어서, 스왑 오프닝이 제공돼요. 백은 흑의 첫 수에 응수하는 대신 그 수를 자기 것으로 가져올 수 있어요.", "Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it."]
       ],
-      "board": ["11×11 is the usual size, and the one the world championship uses; 13×13 and 19×19 are played too. The corners belong to both of their sides.", "11×11 is the usual size, and the one the world championship uses; 13×13 and 19×19 are played too. The corners belong to both of their sides."],
-      "ask": "Awaiting translation."
+      "board": ["11×11이 흔히 쓰는 크기이고, 세계 선수권도 이 크기를 써요. 13×13과 19×19도 해요. 모서리는 두 변 모두의 것이에요.", "11×11 is the usual size, and the one the world championship uses; 13×13 and 19×19 are played too. The corners belong to both of their sides."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "halma": {
-      "label": ["Halma", "Halma"],
-      "tagline": ["A race across the board: step, or jump chains over any piece, and fill the far corner first.", "A race across the board: step, or jump chains over any piece, and fill the far corner first."],
-      "origin": ["Invented in Boston in 1883 by George Howard Monks, a surgeon, and named from the Greek for a jump. The play-by-mail sites kept it beside the line games; the family played it on ItsYourTurn.", "Invented in Boston in 1883 by George Howard Monks, a surgeon, and named from the Greek for a jump. The play-by-mail sites kept it beside the line games; the family played it on ItsYourTurn."],
+      "label": ["할마", "Halma"],
+      "tagline": ["판을 가로지르는 경주예요. 한 칸 이동하거나, 어떤 말이든 뛰어넘는 연속 뛰어넘기로 가서, 맞은편 모서리를 가장 먼저 채우세요.", "A race across the board: step, or jump chains over any piece, and fill the far corner first."],
+      "origin": ["1883년 보스턴에서 외과의사 George Howard Monks가 고안했고, ‘뛰다’를 뜻하는 그리스어에서 이름을 땄어요. 우편 대국 사이트들은 이것을 줄 잇기 게임 곁에 두었고, 가족이 ItsYourTurn에서 두었어요.", "Invented in Boston in 1883 by George Howard Monks, a surgeon, and named from the Greek for a jump. The play-by-mail sites kept it beside the line games; the family played it on ItsYourTurn."],
       "rules": [
-        ["Each side starts with its pieces filling a camp in one corner: nineteen on the 16×16 board, thirteen on 10×10, ten on 8×8.", "Each side starts with its pieces filling a camp in one corner: nineteen on the 16×16 board, thirteen on 10×10, ten on 8×8."],
-        ["A move is one piece, either a step to a neighbouring empty square in any direction, or a jump over an adjacent piece of either colour into the empty square beyond. A jump may go on jumping in the same move as long as there is a piece to cross.", "A move is one piece, either a step to a neighbouring empty square in any direction, or a jump over an adjacent piece of either colour into the empty square beyond. A jump may go on jumping in the same move as long as there is a piece to cross."],
-        ["Nothing is ever captured. A piece jumped over stays where it is.", "Nothing is ever captured. A piece jumped over stays where it is."],
-        ["The first side to fill the far camp wins. A side that stays at home to block loses anyway once every other square in the camp is taken.", "The first side to fill the far camp wins. A side that stays at home to block loses anyway once every other square in the camp is taken."]
+        ["각 편은 한쪽 모서리의 진영을 말로 채운 채 시작해요. 16×16 판에서는 19개, 10×10에서는 13개, 8×8에서는 10개예요.", "Each side starts with its pieces filling a camp in one corner: nineteen on the 16×16 board, thirteen on 10×10, ten on 8×8."],
+        ["한 수는 말 하나를 움직이는 것으로, 어느 방향이든 이웃한 빈 칸으로 한 칸 이동하거나, 어느 색이든 이웃한 말을 넘어 그 너머의 빈 칸으로 뛰어넘어요. 뛰어넘기는 건널 말이 있는 한 같은 수 안에서 계속할 수 있어요.", "A move is one piece, either a step to a neighbouring empty square in any direction, or a jump over an adjacent piece of either colour into the empty square beyond. A jump may go on jumping in the same move as long as there is a piece to cross."],
+        ["잡는 일은 없어요. 뛰어넘은 말은 제자리에 그대로 있어요.", "Nothing is ever captured. A piece jumped over stays where it is."],
+        ["맞은편 진영을 가장 먼저 채우는 쪽이 이겨요. 막으려고 본진에 남아 있는 쪽도, 진영의 나머지 칸이 모두 차면 결국 져요.", "The first side to fill the far camp wins. A side that stays at home to block loses anyway once every other square in the camp is taken."]
       ],
-      "board": ["16×16 is Halma as published, with nineteen pieces a side; 10×10 and 8×8 are the quick boards, with thirteen and ten. Played in the squares, like Reversi.", "16×16 is Halma as published, with nineteen pieces a side; 10×10 and 8×8 are the quick boards, with thirteen and ten. Played in the squares, like Reversi."],
-      "ask": "Awaiting translation."
+      "board": ["16×16이 정식으로 발표된 할마로, 한 편에 말 19개예요. 10×10과 8×8은 빠르게 끝나는 판이고, 말이 각각 13개와 10개예요. 리버시처럼 칸 안에 두어요.", "16×16 is Halma as published, with nineteen pieces a side; 10×10 and 8×8 are the quick boards, with thirteen and ten. Played in the squares, like Reversi."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "chineseCheckers": {
-      "label": ["Chinese Checkers", "Chinese Checkers"],
-      "tagline": ["Fill the point of the star directly opposite yours, one step or jump-chain at a time.", "Fill the point of the star directly opposite yours, one step or jump-chain at a time."],
-      "origin": ["Invented in Germany in 1892 as Stern-Halma — \"star Halma\" — a six-pointed board built for the American game Halma, itself only nine years old. An American toy company sold it from 1928 under the name it is known by now, Chinese Checkers, though the game has no connection to China at all: the name was chosen to sound exotic to buyers.", "Invented in Germany in 1892 as Stern-Halma — \"star Halma\" — a six-pointed board built for the American game Halma, itself only nine years old. An American toy company sold it from 1928 under the name it is known by now, Chinese Checkers, though the game has no connection to China at all: the name was chosen to sound exotic to buyers."],
+      "label": ["차이니즈 체커", "Chinese Checkers"],
+      "tagline": ["한 칸 이동이나 연속 뛰어넘기로 내 꼭짓점의 정반대에 있는 별의 꼭짓점을 채우세요.", "Fill the point of the star directly opposite yours, one step or jump-chain at a time."],
+      "origin": ["1892년 독일에서 Stern-Halma(“별 할마”)라는 이름으로 발명되었어요. 겨우 아홉 살이던 미국 게임 할마를 위해 만든 여섯 꼭짓점의 판이에요. 미국의 한 장난감 회사가 1928년부터 지금 알려진 이름인 차이니즈 체커로 팔았지만, 이 게임은 중국과 아무 관련이 없어요. 구매자에게 이국적으로 들리도록 고른 이름이에요.", "Invented in Germany in 1892 as Stern-Halma — \"star Halma\" — a six-pointed board built for the American game Halma, itself only nine years old. An American toy company sold it from 1928 under the name it is known by now, Chinese Checkers, though the game has no connection to China at all: the name was chosen to sound exotic to buyers."],
       "rules": [
-        ["Each side has ten pieces, filling one point of the star at the start: black at the top, white at the bottom.", "Each side has ten pieces, filling one point of the star at the start: black at the top, white at the bottom."],
-        ["A move is one piece: a step to a neighbouring empty cell, or a jump over an adjacent piece of either colour into the empty cell straight beyond it. A jump may go on jumping in the same move, turning corners, as long as each jump crosses a piece.", "A move is one piece: a step to a neighbouring empty cell, or a jump over an adjacent piece of either colour into the empty cell straight beyond it. A jump may go on jumping in the same move, turning corners, as long as each jump crosses a piece."],
-        ["Nothing is ever captured. A piece jumped over stays exactly where it is.", "Nothing is ever captured. A piece jumped over stays exactly where it is."],
-        ["The first side to fill the point directly opposite its own wins.", "The first side to fill the point directly opposite its own wins."]
+        ["각 편은 말이 10개이고, 시작할 때 별의 한 꼭짓점을 채워요. 흑은 위쪽, 백은 아래쪽이에요.", "Each side has ten pieces, filling one point of the star at the start: black at the top, white at the bottom."],
+        ["한 수는 말 하나를 움직이는 것으로, 이웃한 빈 칸으로 한 칸 이동하거나, 어느 색이든 이웃한 말을 넘어 바로 그 너머의 빈 칸으로 뛰어넘어요. 뛰어넘기는, 매번 말 하나를 넘기만 하면 방향을 꺾어 가며 같은 수 안에서 계속할 수 있어요.", "A move is one piece: a step to a neighbouring empty cell, or a jump over an adjacent piece of either colour into the empty cell straight beyond it. A jump may go on jumping in the same move, turning corners, as long as each jump crosses a piece."],
+        ["잡는 일은 없어요. 뛰어넘은 말은 정확히 그 자리에 그대로 있어요.", "Nothing is ever captured. A piece jumped over stays exactly where it is."],
+        ["자기 꼭짓점의 정반대 꼭짓점을 가장 먼저 채우는 쪽이 이겨요.", "The first side to fill the point directly opposite its own wins."]
       ],
-      "board": ["The standard 121-hole star board, ten pieces a side, playing point to point straight across it. The full board seats up to six; this site plays the two-player form, the two points furthest apart.", "The standard 121-hole star board, ten pieces a side, playing point to point straight across it. The full board seats up to six; this site plays the two-player form, the two points furthest apart."],
-      "ask": "Awaiting translation."
+      "board": ["표준 121구멍 별 모양 판이고, 한 편에 말 10개예요. 판을 가로질러 꼭짓점에서 꼭짓점으로 곧장 나아가요. 전체 판에는 최대 6명이 앉을 수 있지만, 이 사이트는 2인용으로 해요. 가장 멀리 떨어진 두 꼭짓점을 쓰는 방식이에요.", "The standard 121-hole star board, ten pieces a side, playing point to point straight across it. The full board seats up to six; this site plays the two-player form, the two points furthest apart."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

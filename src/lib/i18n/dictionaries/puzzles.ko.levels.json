@@ -3,359 +3,359 @@
     "tables": {
       "levelDisplay": {
         "easy": {
-            "label": ["Easy", "Easy"],
-          "blurb": ["Every step can be found by looking; nothing has to be tried.", "Every step can be found by looking; nothing has to be tried."]
+            "label": ["쉬움", "Easy"],
+          "blurb": ["모든 단계를 눈으로 보고 찾을 수 있어요. 일단 넣어 볼 필요가 없어요.", "Every step can be found by looking; nothing has to be tried."]
         },
         "medium": {
-            "label": ["Medium", "Medium"],
-          "blurb": ["Looking gets you most of the way; somewhere you have to try one thing and see.", "Looking gets you most of the way; somewhere you have to try one thing and see."]
+            "label": ["보통", "Medium"],
+          "blurb": ["눈으로 보기만 해도 대부분 풀려요. 어딘가에서는 한 가지를 넣어 보고 확인해야 해요.", "Looking gets you most of the way; somewhere you have to try one thing and see."]
         },
         "hard": {
-            "label": ["Hard", "Hard"],
-          "blurb": ["More than one place where you have to try something and see.", "More than one place where you have to try something and see."]
+            "label": ["어려움", "Hard"],
+          "blurb": ["일단 넣어 보고 확인해야 하는 곳이 두 군데 이상 있어요.", "More than one place where you have to try something and see."]
         },
         "extra-hard": {
-            "label": ["Extra hard", "Extra hard"],
-          "blurb": ["The most places where you have to try something and see.", "The most places where you have to try something and see."]
+            "label": ["매우 어려움", "Extra hard"],
+          "blurb": ["일단 넣어 보고 확인해야 하는 곳이 가장 많아요.", "The most places where you have to try something and see."]
         }
       },
       "clockDisplay": {
         "none": {
-            "label": ["No clock", "No clock"],
-          "label": ["No clock", "No clock"],
-          "blurb": ["The clock counts up and never runs out: take as long as it takes.", "The clock counts up and never runs out: take as long as it takes."]
+            "label": ["시계 없음", "No clock"],
+          "label": ["시계 없음", "No clock"],
+          "blurb": ["시계는 위로 올라가기만 하고 끝나지 않아요. 얼마든지 천천히 하세요.", "The clock counts up and never runs out: take as long as it takes."]
         },
         "tortoise": {
-            "label": ["Tortoise", "Tortoise"],
-          "label": ["Tortoise", "Tortoise"],
-          "blurb": ["Five minutes, counting down. Out of time ends it unsolved, and it is kept as it stood.", "Five minutes, counting down. Out of time ends it unsolved, and it is kept as it stood."]
+            "label": ["거북이", "Tortoise"],
+          "label": ["거북이", "Tortoise"],
+          "blurb": ["5분에서 거꾸로 세어요. 시간이 다 되면 풀지 못한 채 끝나고, 그때 상태 그대로 저장돼요.", "Five minutes, counting down. Out of time ends it unsolved, and it is kept as it stood."]
         },
         "fox": {
-            "label": ["Fox", "Fox"],
-          "label": ["Fox", "Fox"],
-          "blurb": ["Three minutes, counting down. Out of time ends it unsolved, and it is kept as it stood.", "Three minutes, counting down. Out of time ends it unsolved, and it is kept as it stood."]
+            "label": ["여우", "Fox"],
+          "label": ["여우", "Fox"],
+          "blurb": ["3분에서 거꾸로 세어요. 시간이 다 되면 풀지 못한 채 끝나고, 그때 상태 그대로 저장돼요.", "Three minutes, counting down. Out of time ends it unsolved, and it is kept as it stood."]
         },
         "rabbit": {
-            "label": ["Rabbit", "Rabbit"],
-          "label": ["Rabbit", "Rabbit"],
-          "blurb": ["One minute, counting down. Out of time ends it unsolved, and it is kept as it stood.", "One minute, counting down. Out of time ends it unsolved, and it is kept as it stood."]
+            "label": ["토끼", "Rabbit"],
+          "label": ["토끼", "Rabbit"],
+          "blurb": ["1분에서 거꾸로 세어요. 시간이 다 되면 풀지 못한 채 끝나고, 그때 상태 그대로 저장돼요.", "One minute, counting down. Out of time ends it unsolved, and it is kept as it stood."]
         }
       },
       "levelBlurbs": {
         "hachinosu": {
-          "easy": ["A smaller hive, finished at about a third of its points.", "A smaller hive, finished at about a third of its points."],
-          "medium": ["Finished at nearly half of its points.", "Finished at nearly half of its points."],
-          "hard": ["A bigger hive, finished at three fifths of its points.", "A bigger hive, finished at three fifths of its points."]
+          "easy": ["더 작은 벌집으로, 점수의 약 3분의 1에서 끝나요.", "A smaller hive, finished at about a third of its points."],
+          "medium": ["점수의 거의 절반에서 끝나요.", "Finished at nearly half of its points."],
+          "hard": ["더 큰 벌집으로, 점수의 5분의 3에서 끝나요.", "A bigger hive, finished at three fifths of its points."]
         },
         "kuniate": {
-          "easy": ["The best-known countries: the biggest, and Europe's.", "The best-known countries: the biggest, and Europe's."],
-          "medium": ["The hundred or so most people have heard of.", "The hundred or so most people have heard of."],
-          "hard": ["Any of the world's 195 countries.", "Any of the world's 195 countries."]
+          "easy": ["가장 잘 알려진 나라들이에요. 가장 큰 나라들과 유럽의 나라들이 나와요.", "The best-known countries: the biggest, and Europe's."],
+          "medium": ["대부분의 사람이 들어 본 백여 개 나라예요.", "The hundred or so most people have heard of."],
+          "hard": ["세계의 195개국 어디든 나와요.", "Any of the world's 195 countries."]
         },
         "gomoji": {
-          "easy": ["One of the commonest words, and eight guesses to find it in.", "One of the commonest words, and eight guesses to find it in."],
-          "medium": ["A wider list of words, and seven guesses.", "A wider list of words, and seven guesses."],
-          "hard": ["A wider list of words, and six guesses, the classic count.", "A wider list of words, and six guesses, the classic count."],
-          "extra-hard": ["A wider list of words, and six guesses, the classic count.", "A wider list of words, and six guesses, the classic count."]
+          "easy": ["가장 흔한 낱말 중 하나이고, 찾을 기회는 여덟 번이에요.", "One of the commonest words, and eight guesses to find it in."],
+          "medium": ["더 넓은 낱말 목록에서 나오고, 기회는 일곱 번이에요.", "A wider list of words, and seven guesses."],
+          "hard": ["더 넓은 낱말 목록에서 나오고, 기회는 기본인 여섯 번이에요.", "A wider list of words, and six guesses, the classic count."],
+          "extra-hard": ["더 넓은 낱말 목록에서 나오고, 기회는 기본인 여섯 번이에요.", "A wider list of words, and six guesses, the classic count."]
         },
         "gomojiMot": {
-          "easy": ["One of the commonest words, and eight guesses to find it in.", "One of the commonest words, and eight guesses to find it in."],
-          "medium": ["A wider list of words, and seven guesses.", "A wider list of words, and seven guesses."],
-          "hard": ["A wider list of words, and six guesses, the classic count.", "A wider list of words, and six guesses, the classic count."],
-          "extra-hard": ["A wider list of words, and six guesses, the classic count.", "A wider list of words, and six guesses, the classic count."]
+          "easy": ["가장 흔한 낱말 중 하나이고, 찾을 기회는 여덟 번이에요.", "One of the commonest words, and eight guesses to find it in."],
+          "medium": ["더 넓은 낱말 목록에서 나오고, 기회는 일곱 번이에요.", "A wider list of words, and seven guesses."],
+          "hard": ["더 넓은 낱말 목록에서 나오고, 기회는 기본인 여섯 번이에요.", "A wider list of words, and six guesses, the classic count."],
+          "extra-hard": ["더 넓은 낱말 목록에서 나오고, 기회는 기본인 여섯 번이에요.", "A wider list of words, and six guesses, the classic count."]
         },
         "gomojiWort": {
-          "easy": ["One of the commonest words, and eight guesses to find it in.", "One of the commonest words, and eight guesses to find it in."],
-          "medium": ["A wider list of words, and seven guesses.", "A wider list of words, and seven guesses."],
-          "hard": ["A wider list of words, and six guesses, the classic count.", "A wider list of words, and six guesses, the classic count."],
-          "extra-hard": ["A wider list of words, and six guesses, the classic count.", "A wider list of words, and six guesses, the classic count."]
+          "easy": ["가장 흔한 낱말 중 하나이고, 찾을 기회는 여덟 번이에요.", "One of the commonest words, and eight guesses to find it in."],
+          "medium": ["더 넓은 낱말 목록에서 나오고, 기회는 일곱 번이에요.", "A wider list of words, and seven guesses."],
+          "hard": ["더 넓은 낱말 목록에서 나오고, 기회는 기본인 여섯 번이에요.", "A wider list of words, and six guesses, the classic count."],
+          "extra-hard": ["더 넓은 낱말 목록에서 나오고, 기회는 기본인 여섯 번이에요.", "A wider list of words, and six guesses, the classic count."]
         },
         "gomojiKana": {
-          "easy": ["One of the commonest words, a free black word and seven guesses: eight rows.", "One of the commonest words, a free black word and seven guesses: eight rows."],
-          "medium": ["A wider list of words, a free black word and six guesses: seven rows.", "A wider list of words, a free black word and six guesses: seven rows."],
-          "hard": ["A wider list of words, six guesses and no free word.", "A wider list of words, six guesses and no free word."],
-          "extra-hard": ["A wider list of words, six guesses and no free word.", "A wider list of words, six guesses and no free word."]
+          "easy": ["가장 흔한 낱말 중 하나, 공짜로 주어지는 검은 낱말 하나, 기회 일곱 번이라서 모두 여덟 줄이에요.", "One of the commonest words, a free black word and seven guesses: eight rows."],
+          "medium": ["더 넓은 낱말 목록, 공짜로 주어지는 검은 낱말 하나, 기회 여섯 번이라서 모두 일곱 줄이에요.", "A wider list of words, a free black word and six guesses: seven rows."],
+          "hard": ["더 넓은 낱말 목록에, 기회는 여섯 번이고 공짜 낱말은 없어요.", "A wider list of words, six guesses and no free word."],
+          "extra-hard": ["더 넓은 낱말 목록에, 기회는 여섯 번이고 공짜 낱말은 없어요.", "A wider list of words, six guesses and no free word."]
         },
         "gomojiPop": {
-          "easy": ["A word from the pop list with its category shown, and eight guesses to find it in.", "A word from the pop list with its category shown, and eight guesses to find it in."],
-          "medium": ["The same list and clue, and seven guesses.", "The same list and clue, and seven guesses."],
-          "hard": ["The same list and clue, and six guesses, the classic count.", "The same list and clue, and six guesses, the classic count."]
+          "easy": ["팝 목록에서 고른 낱말이고 분류가 함께 보이며, 찾을 기회는 여덟 번이에요.", "A word from the pop list with its category shown, and eight guesses to find it in."],
+          "medium": ["같은 목록과 단서에, 기회는 일곱 번이에요.", "The same list and clue, and seven guesses."],
+          "hard": ["같은 목록과 단서에, 기회는 기본인 여섯 번이에요.", "The same list and clue, and six guesses, the classic count."]
         },
         "tsunagi": {
-          "easy": ["The first third of a size's levels: every line can be found by looking.", "The first third of a size's levels: every line can be found by looking."],
-          "medium": ["The middle third: longer lines, and somewhere one has to be tried.", "The middle third: longer lines, and somewhere one has to be tried."],
-          "hard": ["The last third: winding lines, and more than one place to try something and see.", "The last third: winding lines, and more than one place to try something and see."]
+          "easy": ["각 크기의 레벨 중 처음 3분의 1이에요. 모든 선을 눈으로 보고 찾을 수 있어요.", "The first third of a size's levels: every line can be found by looking."],
+          "medium": ["가운데 3분의 1이에요. 선이 더 길고, 어딘가에서는 일단 넣어 봐야 해요.", "The middle third: longer lines, and somewhere one has to be tried."],
+          "hard": ["마지막 3분의 1이에요. 선이 구불구불하고, 일단 넣어 보고 확인해야 하는 곳이 두 군데 이상 있어요.", "The last third: winding lines, and more than one place to try something and see."]
         },
         "kumimoji": {
-          "easy": ["The most wild tiles: 8 in a Short game from the Classic hand.", "The most wild tiles: 8 in a Short game from the Classic hand."],
-          "medium": ["Half as many wild tiles: 4 in a Short game from the Classic hand.", "Half as many wild tiles: 4 in a Short game from the Classic hand."],
-          "hard": ["No wild tiles: every tile is the letter or kana printed on it.", "No wild tiles: every tile is the letter or kana printed on it."]
+          "easy": ["와일드 타일이 가장 많아요. 클래식 패로 하는 짧은 게임에서 8개예요.", "The most wild tiles: 8 in a Short game from the Classic hand."],
+          "medium": ["와일드 타일이 절반이에요. 클래식 패로 하는 짧은 게임에서 4개예요.", "Half as many wild tiles: 4 in a Short game from the Classic hand."],
+          "hard": ["와일드 타일이 없어요. 모든 타일은 적혀 있는 글자나 가나 문자 그대로예요.", "No wild tiles: every tile is the letter or kana printed on it."]
         },
         "cube": {
-          "easy": ["A few turns from solved: 4 on the 3×3, enough to take back by looking.", "A few turns from solved: 4 on the 3×3, enough to take back by looking."],
-          "medium": ["9 turns on the 3×3: too many to take back by looking, so it has to be solved.", "9 turns on the 3×3: too many to take back by looking, so it has to be solved."],
-          "hard": ["A full scramble, as long as a competition's: 25 turns on the 3×3.", "A full scramble, as long as a competition's: 25 turns on the 3×3."]
+          "easy": ["맞춰진 상태에서 몇 번만 돌린 정도예요. 3×3에서 4번이라 눈으로 보고 되돌릴 수 있어요.", "A few turns from solved: 4 on the 3×3, enough to take back by looking."],
+          "medium": ["3×3에서 9번 돌려요. 눈으로 보고 되돌리기엔 너무 많아서 직접 풀어야 해요.", "9 turns on the 3×3: too many to take back by looking, so it has to be solved."],
+          "hard": ["대회에서 쓰는 것만큼 길게 완전히 섞어요. 3×3에서 25번 돌려요.", "A full scramble, as long as a competition's: 25 turns on the 3×3."]
         },
         "meikyuu": {
-          "easy": ["The first third of a size's levels: short ways through, but every one has wrong turns to avoid, and they end quickly.", "The first third of a size's levels: short ways through, but every one has wrong turns to avoid, and they end quickly."],
-          "medium": ["The middle third: longer ways, and branches that lead a long way before they stop.", "The middle third: longer ways, and branches that lead a long way before they stop."],
-          "hard": ["The last third: the longest ways and the most forks, and in the biggest mazes much more to look at.", "The last third: the longest ways and the most forks, and in the biggest mazes much more to look at."]
+          "easy": ["각 크기의 레벨 중 처음 3분의 1이에요. 길이 짧지만 모두 피해야 할 잘못된 갈림길이 있고, 금방 끝나요.", "The first third of a size's levels: short ways through, but every one has wrong turns to avoid, and they end quickly."],
+          "medium": ["가운데 3분의 1이에요. 길이 더 길고, 한참 이어지다가 끊기는 가지가 있어요.", "The middle third: longer ways, and branches that lead a long way before they stop."],
+          "hard": ["마지막 3분의 1이에요. 가장 긴 길과 가장 많은 갈림길이 있고, 가장 큰 미로에서는 훨씬 더 볼 것이 많아요.", "The last third: the longest ways and the most forks, and in the biggest mazes much more to look at."]
         },
         "tobiishi": {
-          "easy": ["Three jumps to the goal: four pegs, and one way in the right order, among a few wrong ones.", "Three jumps to the goal: four pegs, and one way in the right order, among a few wrong ones."],
-          "medium": ["Six jumps to the goal: seven pegs, with more ways to get stuck before the last one.", "Six jumps to the goal: seven pegs, with more ways to get stuck before the last one."],
-          "hard": ["Nine jumps to the goal: ten pegs, and the right order has to be found before you start taking pegs.", "Nine jumps to the goal: ten pegs, and the right order has to be found before you start taking pegs."]
+          "easy": ["목표까지 세 번 뛰어요. 말뚝이 네 개이고, 몇 가지 잘못된 순서 속에서 올바른 순서는 하나예요.", "Three jumps to the goal: four pegs, and one way in the right order, among a few wrong ones."],
+          "medium": ["목표까지 여섯 번 뛰어요. 말뚝이 일곱 개이고, 마지막 전에 막힐 수 있는 길이 더 많아요.", "Six jumps to the goal: seven pegs, with more ways to get stuck before the last one."],
+          "hard": ["목표까지 아홉 번 뛰어요. 말뚝이 열 개이고, 말뚝을 뽑기 시작하기 전에 올바른 순서를 찾아야 해요.", "Nine jumps to the goal: ten pegs, and the right order has to be found before you start taking pegs."]
         },
         "suido": {
-          "easy": ["Among the plainer boards of its size: most pieces can be settled by looking at what is beside them.", "Among the plainer boards of its size: most pieces can be settled by looking at what is beside them."],
-          "medium": ["A middling board of its size: some places can only be settled by working out what the pieces around them need.", "A middling board of its size: some places can only be settled by working out what the pieces around them need."],
-          "hard": ["Among the harder boards of its size: much stays open until you work it through, and somewhere you may have to try a turn and see.", "Among the harder boards of its size: much stays open until you work it through, and somewhere you may have to try a turn and see."]
+          "easy": ["크기가 같은 판 중 비교적 쉬운 판이에요. 대부분의 조각은 옆에 있는 것만 봐도 정할 수 있어요.", "Among the plainer boards of its size: most pieces can be settled by looking at what is beside them."],
+          "medium": ["크기가 같은 판 중 보통인 판이에요. 몇몇 자리는 둘러싼 조각들에게 무엇이 필요한지 따져 봐야만 정할 수 있어요.", "A middling board of its size: some places can only be settled by working out what the pieces around them need."],
+          "hard": ["크기가 같은 판 중 비교적 어려운 판이에요. 끝까지 따져 보기 전에는 많은 곳이 열려 있고, 어딘가에서는 한 번 돌려 보고 확인해야 할 수도 있어요.", "Among the harder boards of its size: much stays open until you work it through, and somewhere you may have to try a turn and see."]
         },
         "solitaire": {
-          "easy": ["Through the stock as many times as you like.", "Through the stock as many times as you like."],
-          "medium": ["Three times through the stock, and no more.", "Three times through the stock, and no more."],
-          "hard": ["Once through the stock: every card turned is seen once.", "Once through the stock: every card turned is seen once."]
+          "easy": ["스톡을 원하는 만큼 넘길 수 있어요.", "Through the stock as many times as you like."],
+          "medium": ["스톡을 세 번까지 넘길 수 있고, 그 이상은 안 돼요.", "Three times through the stock, and no more."],
+          "hard": ["스톡을 한 번만 넘겨요. 넘긴 카드는 모두 한 번씩만 볼 수 있어요.", "Once through the stock: every card turned is seen once."]
         },
         "freecell": {
-          "medium": ["Every card is face up from the start: fewer free cells make the deal harder.", "Every card is face up from the start: fewer free cells make the deal harder."]
+          "medium": ["처음부터 모든 카드가 앞면이에요. 프리 셀이 적을수록 판이 더 어려워져요.", "Every card is face up from the start: fewer free cells make the deal harder."]
         },
         "spider": {
-          "medium": ["More suits make the game harder: a run moves as a whole only while it is all one suit.", "More suits make the game harder: a run moves as a whole only while it is all one suit."]
+          "medium": ["무늬가 많을수록 게임이 어려워져요. 카드 묶음은 모두 같은 무늬일 때만 통째로 옮길 수 있어요.", "More suits make the game harder: a run moves as a whole only while it is all one suit."]
         },
         "bridges": {
-          "easy": ["Counting alone: every island against what the islands in line with it can still give.", "Counting alone: every island against what the islands in line with it can still give."],
-          "medium": ["Counting, and the joining rule: no group of islands may close itself off from the rest.", "Counting, and the joining rule: no group of islands may close itself off from the rest."],
-          "hard": ["Somewhere counting and joining both run out, and a bridge has to be tried and seen.", "Somewhere counting and joining both run out, and a bridge has to be tried and seen."]
+          "easy": ["세기만으로 풀려요. 각 섬을 같은 줄에 있는 섬들이 아직 줄 수 있는 수와 견주어 보세요.", "Counting alone: every island against what the islands in line with it can still give."],
+          "medium": ["세기에 더해 잇기 규칙이 필요해요. 어떤 섬 무리도 나머지와 떨어져 닫혀 버리면 안 돼요.", "Counting, and the joining rule: no group of islands may close itself off from the rest."],
+          "hard": ["어딘가에서는 세기와 잇기가 모두 막혀서 다리를 일단 놓아 보고 확인해야 해요.", "Somewhere counting and joining both run out, and a bridge has to be tried and seen."]
         },
         "pictureLogic": {
-          "easy": ["The ends alone: slide each line's runs to one side and the other, and shade where they overlap.", "The ends alone: slide each line's runs to one side and the other, and shade where they overlap."],
-          "medium": ["Somewhere the ends run out, and a whole line has to be read against what its crossing lines have settled.", "Somewhere the ends run out, and a whole line has to be read against what its crossing lines have settled."],
-          "hard": ["Somewhere even whole lines run out, and a square has to be tried and followed until a clue breaks.", "Somewhere even whole lines run out, and a square has to be tried and followed until a clue breaks."]
+          "easy": ["양 끝만으로 풀려요. 각 줄의 연속 칸 묶음을 한쪽으로 밀고 다른 쪽으로도 밀어 본 다음, 겹치는 곳을 칠하세요.", "The ends alone: slide each line's runs to one side and the other, and shade where they overlap."],
+          "medium": ["어딘가에서는 양 끝만으로는 막혀서, 교차하는 줄들이 이미 정한 것과 견주어 한 줄 전체를 읽어야 해요.", "Somewhere the ends run out, and a whole line has to be read against what its crossing lines have settled."],
+          "hard": ["어딘가에서는 줄 전체로도 막혀서, 칸 하나를 일단 칠해 보고 단서가 어긋날 때까지 따라가 봐야 해요.", "Somewhere even whole lines run out, and a square has to be tried and followed until a clue breaks."]
         },
         "mahjong": {
-          "easy": ["The most forgiving of five deals: a pair taken carelessly seldom leaves you stuck.", "The most forgiving of five deals: a pair taken carelessly seldom leaves you stuck."],
-          "medium": ["A middling deal: now and then a pair taken too soon closes off another.", "A middling deal: now and then a pair taken too soon closes off another."],
-          "hard": ["The least forgiving of five deals: take the wrong pair early and you will need Undo or Shuffle.", "The least forgiving of five deals: take the wrong pair early and you will need Undo or Shuffle."]
+          "easy": ["다섯 가지 배치 중 가장 너그러워요. 아무 생각 없이 짝을 가져가도 막히는 일이 드물어요.", "The most forgiving of five deals: a pair taken carelessly seldom leaves you stuck."],
+          "medium": ["보통인 배치예요. 가끔 너무 일찍 가져간 짝 때문에 다른 짝이 막혀요.", "A middling deal: now and then a pair taken too soon closes off another."],
+          "hard": ["다섯 가지 배치 중 가장 까다로워요. 일찍 잘못된 짝을 가져가면 되돌리기나 섞기가 필요해요.", "The least forgiving of five deals: take the wrong pair early and you will need Undo or Shuffle."]
         },
         "jirai": {
-          "easy": ["About one square in eight is a mine.", "About one square in eight is a mine."],
-          "medium": ["About one square in six is a mine.", "About one square in six is a mine."],
-          "hard": ["About one square in five is a mine: closer to the expert board of the classic game.", "About one square in five is a mine: closer to the expert board of the classic game."],
-          "extra-hard": ["One square in four is a mine: thicker than the expert board of the classic game, and still never a guess.", "One square in four is a mine: thicker than the expert board of the classic game, and still never a guess."]
+          "easy": ["여덟 칸 중 한 칸쯤이 지뢰예요.", "About one square in eight is a mine."],
+          "medium": ["여섯 칸 중 한 칸쯤이 지뢰예요.", "About one square in six is a mine."],
+          "hard": ["다섯 칸 중 한 칸쯤이 지뢰예요. 클래식 지뢰찾기의 고급 판에 가까워요.", "About one square in five is a mine: closer to the expert board of the classic game."],
+          "extra-hard": ["네 칸 중 한 칸이 지뢰예요. 클래식 지뢰찾기의 고급 판보다 빽빽하지만 찍을 필요는 여전히 없어요.", "One square in four is a mine: thicker than the expert board of the classic game, and still never a guess."]
         },
         "koushi": {
-          "easy": ["Solvable in 8 swaps, with 13 to do it in, and the commonest words.", "Solvable in 8 swaps, with 13 to do it in, and the commonest words."],
-          "medium": ["Solvable in 10 swaps, with 15 to do it in, and the commonest words.", "Solvable in 10 swaps, with 15 to do it in, and the commonest words."],
-          "hard": ["Solvable in 12 swaps, with 17 to do it in, and a wider list of words.", "Solvable in 12 swaps, with 17 to do it in, and a wider list of words."]
+          "easy": ["8번 교환으로 풀 수 있고 13번까지 쓸 수 있어요. 가장 흔한 낱말이 나와요.", "Solvable in 8 swaps, with 13 to do it in, and the commonest words."],
+          "medium": ["10번 교환으로 풀 수 있고 15번까지 쓸 수 있어요. 가장 흔한 낱말이 나와요.", "Solvable in 10 swaps, with 15 to do it in, and the commonest words."],
+          "hard": ["12번 교환으로 풀 수 있고 17번까지 쓸 수 있어요. 더 넓은 낱말 목록에서 나와요.", "Solvable in 12 swaps, with 17 to do it in, and a wider list of words."]
         }
       },
       "cardSizes": {
         "hachinosu": {
-          "legend": ["Language", "Language"],
-          "heading": ["Languages", "Languages"],
+          "legend": ["언어", "Language"],
+          "heading": ["언어", "Languages"],
           "word": {
             "by": 0,
             "is": {
-              "1": ["English", "English"],
-              "2": ["French", "French"],
-              "3": ["German", "German"]
+              "1": ["영어", "English"],
+              "2": ["프랑스어", "French"],
+              "3": ["독일어", "German"]
             },
             "other": ["{0}", "{0}"]
           }
         },
         "kuniate": {
-          "legend": ["Clue", "Clue"],
-          "heading": ["Clues", "Clues"],
+          "legend": ["단서", "Clue"],
+          "heading": ["단서", "Clues"],
           "word": {
             "by": 0,
             "is": {
-              "1": ["Outline", "Outline"],
-              "2": ["Flag", "Flag"],
-              "3": ["Capital", "Capital"]
+              "1": ["윤곽", "Outline"],
+              "2": ["국기", "Flag"],
+              "3": ["수도", "Capital"]
             },
             "other": ["{0}", "{0}"]
           }
         },
         "tobiishi": {
-          "legend": ["Length", "Length"],
-          "heading": ["Lengths", "Lengths"],
+          "legend": ["길이", "Length"],
+          "heading": ["길이", "Lengths"],
           "word": {
             "by": 0,
             "is": {
-              "3": ["Short", "Short"],
-              "6": ["Medium", "Medium"],
-              "9": ["Long", "Long"]
+              "3": ["짧게", "Short"],
+              "6": ["보통", "Medium"],
+              "9": ["길게", "Long"]
             },
             "other": ["{0}", "{0}"]
           }
         },
         "meikyuu": {
-          "legend": ["Size", "Size"],
-          "heading": ["Sizes", "Sizes"],
+          "legend": ["크기", "Size"],
+          "heading": ["크기", "Sizes"],
           "word": {
             "by": 0,
             "is": {
-              "1": ["Small", "Small"],
-              "2": ["Medium", "Medium"],
-              "3": ["Large", "Large"],
-              "4": ["Huge", "Huge"],
-              "5": ["Colossal", "Colossal"],
-              "609": ["Tall 6×9", "Tall 6×9"],
-              "812": ["Tall 8×12", "Tall 8×12"],
-              "1015": ["Tall 10×15", "Tall 10×15"],
-              "1218": ["Tall 12×18", "Tall 12×18"],
-              "1624": ["Tall 16×24", "Tall 16×24"],
-              "2030": ["Tall 20×30", "Tall 20×30"],
-              "6496": ["Colossal tall 64×96", "Colossal tall 64×96"],
-              "7001": ["Small cube", "Small cube"],
-              "7002": ["Medium cube", "Medium cube"],
-              "7003": ["Large cube", "Large cube"],
-              "7004": ["Huge cube", "Huge cube"],
-              "7005": ["Colossal cube", "Colossal cube"],
-              "7011": ["Small sphere", "Small sphere"],
-              "7012": ["Medium sphere", "Medium sphere"],
-              "7013": ["Large sphere", "Large sphere"],
-              "7014": ["Huge sphere", "Huge sphere"],
-              "7015": ["Colossal sphere", "Colossal sphere"],
-              "7021": ["Small octahedron", "Small octahedron"],
-              "7022": ["Medium octahedron", "Medium octahedron"],
-              "7023": ["Large octahedron", "Large octahedron"],
-              "7024": ["Huge octahedron", "Huge octahedron"],
-              "7025": ["Colossal octahedron", "Colossal octahedron"],
-              "7031": ["Small icosahedron", "Small icosahedron"],
-              "7032": ["Medium icosahedron", "Medium icosahedron"],
-              "7033": ["Large icosahedron", "Large icosahedron"],
-              "7034": ["Huge icosahedron", "Huge icosahedron"],
-              "7035": ["Colossal icosahedron", "Colossal icosahedron"],
-              "7041": ["Small tetrahedron", "Small tetrahedron"],
-              "7042": ["Medium tetrahedron", "Medium tetrahedron"],
-              "7043": ["Large tetrahedron", "Large tetrahedron"],
-              "7044": ["Huge tetrahedron", "Huge tetrahedron"],
-              "7045": ["Colossal tetrahedron", "Colossal tetrahedron"],
-              "7051": ["Small triangular prism", "Small triangular prism"],
-              "7052": ["Medium triangular prism", "Medium triangular prism"],
-              "7053": ["Large triangular prism", "Large triangular prism"],
-              "7054": ["Huge triangular prism", "Huge triangular prism"],
-              "7055": ["Colossal triangular prism", "Colossal triangular prism"],
-              "7061": ["Small trapezohedron", "Small trapezohedron"],
-              "7062": ["Medium trapezohedron", "Medium trapezohedron"],
-              "7063": ["Large trapezohedron", "Large trapezohedron"],
-              "7064": ["Huge trapezohedron", "Huge trapezohedron"],
-              "7065": ["Colossal trapezohedron", "Colossal trapezohedron"],
-              "7071": ["Small dodecahedron", "Small dodecahedron"],
-              "7072": ["Medium dodecahedron", "Medium dodecahedron"],
-              "7073": ["Large dodecahedron", "Large dodecahedron"],
-              "7074": ["Huge dodecahedron", "Huge dodecahedron"],
-              "7075": ["Colossal dodecahedron", "Colossal dodecahedron"],
-              "7081": ["Small rhombic dodecahedron", "Small rhombic dodecahedron"],
-              "7082": ["Medium rhombic dodecahedron", "Medium rhombic dodecahedron"],
-              "7083": ["Large rhombic dodecahedron", "Large rhombic dodecahedron"],
-              "7084": ["Huge rhombic dodecahedron", "Huge rhombic dodecahedron"],
-              "7085": ["Colossal rhombic dodecahedron", "Colossal rhombic dodecahedron"],
-              "7091": ["Small bipyramid", "Small bipyramid"],
-              "7092": ["Medium bipyramid", "Medium bipyramid"],
-              "7093": ["Large bipyramid", "Large bipyramid"],
-              "7094": ["Huge bipyramid", "Huge bipyramid"],
-              "7095": ["Colossal bipyramid", "Colossal bipyramid"],
-              "7101": ["Small icositetrahedron", "Small icositetrahedron"],
-              "7102": ["Medium icositetrahedron", "Medium icositetrahedron"],
-              "7103": ["Large icositetrahedron", "Large icositetrahedron"],
-              "7104": ["Huge icositetrahedron", "Huge icositetrahedron"],
-              "7105": ["Colossal icositetrahedron", "Colossal icositetrahedron"],
-              "7111": ["Small triacontahedron", "Small triacontahedron"],
-              "7112": ["Medium triacontahedron", "Medium triacontahedron"],
-              "7113": ["Large triacontahedron", "Large triacontahedron"],
-              "7114": ["Huge triacontahedron", "Huge triacontahedron"],
-              "7115": ["Colossal triacontahedron", "Colossal triacontahedron"],
-              "7121": ["Small box", "Small box"],
-              "7122": ["Medium box", "Medium box"],
-              "7123": ["Large box", "Large box"],
-              "7124": ["Huge box", "Huge box"],
-              "7125": ["Colossal box", "Colossal box"],
-              "7131": ["Small cross", "Small cross"],
-              "7132": ["Medium cross", "Medium cross"],
-              "7133": ["Large cross", "Large cross"],
-              "7134": ["Huge cross", "Huge cross"],
-              "7135": ["Colossal cross", "Colossal cross"],
-              "7141": ["Small ring", "Small ring"],
-              "7142": ["Medium ring", "Medium ring"],
-              "7143": ["Large ring", "Large ring"],
-              "7144": ["Huge ring", "Huge ring"],
-              "7145": ["Colossal ring", "Colossal ring"],
-              "7151": ["Small torus", "Small torus"],
-              "7152": ["Medium torus", "Medium torus"],
-              "7153": ["Large torus", "Large torus"],
-              "7154": ["Huge torus", "Huge torus"],
-              "7155": ["Colossal torus", "Colossal torus"],
-              "7161": ["Small star", "Small star"],
-              "7162": ["Medium star", "Medium star"],
-              "7163": ["Large star", "Large star"],
-              "7164": ["Huge star", "Huge star"],
-              "7165": ["Colossal star", "Colossal star"],
-              "7171": ["Small heart", "Small heart"],
-              "7172": ["Medium heart", "Medium heart"],
-              "7173": ["Large heart", "Large heart"],
-              "7174": ["Huge heart", "Huge heart"],
-              "7175": ["Colossal heart", "Colossal heart"]
+              "1": ["작게", "Small"],
+              "2": ["보통", "Medium"],
+              "3": ["크게", "Large"],
+              "4": ["아주 크게", "Huge"],
+              "5": ["거대", "Colossal"],
+              "609": ["세로 6×9", "Tall 6×9"],
+              "812": ["세로 8×12", "Tall 8×12"],
+              "1015": ["세로 10×15", "Tall 10×15"],
+              "1218": ["세로 12×18", "Tall 12×18"],
+              "1624": ["세로 16×24", "Tall 16×24"],
+              "2030": ["세로 20×30", "Tall 20×30"],
+              "6496": ["거대 세로 64×96", "Colossal tall 64×96"],
+              "7001": ["작은 정육면체", "Small cube"],
+              "7002": ["중간 정육면체", "Medium cube"],
+              "7003": ["큰 정육면체", "Large cube"],
+              "7004": ["아주 큰 정육면체", "Huge cube"],
+              "7005": ["거대한 정육면체", "Colossal cube"],
+              "7011": ["작은 구", "Small sphere"],
+              "7012": ["중간 구", "Medium sphere"],
+              "7013": ["큰 구", "Large sphere"],
+              "7014": ["아주 큰 구", "Huge sphere"],
+              "7015": ["거대한 구", "Colossal sphere"],
+              "7021": ["작은 정팔면체", "Small octahedron"],
+              "7022": ["중간 정팔면체", "Medium octahedron"],
+              "7023": ["큰 정팔면체", "Large octahedron"],
+              "7024": ["아주 큰 정팔면체", "Huge octahedron"],
+              "7025": ["거대한 정팔면체", "Colossal octahedron"],
+              "7031": ["작은 정이십면체", "Small icosahedron"],
+              "7032": ["중간 정이십면체", "Medium icosahedron"],
+              "7033": ["큰 정이십면체", "Large icosahedron"],
+              "7034": ["아주 큰 정이십면체", "Huge icosahedron"],
+              "7035": ["거대한 정이십면체", "Colossal icosahedron"],
+              "7041": ["작은 정사면체", "Small tetrahedron"],
+              "7042": ["중간 정사면체", "Medium tetrahedron"],
+              "7043": ["큰 정사면체", "Large tetrahedron"],
+              "7044": ["아주 큰 정사면체", "Huge tetrahedron"],
+              "7045": ["거대한 정사면체", "Colossal tetrahedron"],
+              "7051": ["작은 삼각기둥", "Small triangular prism"],
+              "7052": ["중간 삼각기둥", "Medium triangular prism"],
+              "7053": ["큰 삼각기둥", "Large triangular prism"],
+              "7054": ["아주 큰 삼각기둥", "Huge triangular prism"],
+              "7055": ["거대한 삼각기둥", "Colossal triangular prism"],
+              "7061": ["작은 트라페조헤드론", "Small trapezohedron"],
+              "7062": ["중간 트라페조헤드론", "Medium trapezohedron"],
+              "7063": ["큰 트라페조헤드론", "Large trapezohedron"],
+              "7064": ["아주 큰 트라페조헤드론", "Huge trapezohedron"],
+              "7065": ["거대한 트라페조헤드론", "Colossal trapezohedron"],
+              "7071": ["작은 정십이면체", "Small dodecahedron"],
+              "7072": ["중간 정십이면체", "Medium dodecahedron"],
+              "7073": ["큰 정십이면체", "Large dodecahedron"],
+              "7074": ["아주 큰 정십이면체", "Huge dodecahedron"],
+              "7075": ["거대한 정십이면체", "Colossal dodecahedron"],
+              "7081": ["작은 마름모십이면체", "Small rhombic dodecahedron"],
+              "7082": ["중간 마름모십이면체", "Medium rhombic dodecahedron"],
+              "7083": ["큰 마름모십이면체", "Large rhombic dodecahedron"],
+              "7084": ["아주 큰 마름모십이면체", "Huge rhombic dodecahedron"],
+              "7085": ["거대한 마름모십이면체", "Colossal rhombic dodecahedron"],
+              "7091": ["작은 쌍뿔", "Small bipyramid"],
+              "7092": ["중간 쌍뿔", "Medium bipyramid"],
+              "7093": ["큰 쌍뿔", "Large bipyramid"],
+              "7094": ["아주 큰 쌍뿔", "Huge bipyramid"],
+              "7095": ["거대한 쌍뿔", "Colossal bipyramid"],
+              "7101": ["작은 이십사면체", "Small icositetrahedron"],
+              "7102": ["중간 이십사면체", "Medium icositetrahedron"],
+              "7103": ["큰 이십사면체", "Large icositetrahedron"],
+              "7104": ["아주 큰 이십사면체", "Huge icositetrahedron"],
+              "7105": ["거대한 이십사면체", "Colossal icositetrahedron"],
+              "7111": ["작은 삼십면체", "Small triacontahedron"],
+              "7112": ["중간 삼십면체", "Medium triacontahedron"],
+              "7113": ["큰 삼십면체", "Large triacontahedron"],
+              "7114": ["아주 큰 삼십면체", "Huge triacontahedron"],
+              "7115": ["거대한 삼십면체", "Colossal triacontahedron"],
+              "7121": ["작은 직육면체", "Small box"],
+              "7122": ["중간 직육면체", "Medium box"],
+              "7123": ["큰 직육면체", "Large box"],
+              "7124": ["아주 큰 직육면체", "Huge box"],
+              "7125": ["거대한 직육면체", "Colossal box"],
+              "7131": ["작은 십자", "Small cross"],
+              "7132": ["중간 십자", "Medium cross"],
+              "7133": ["큰 십자", "Large cross"],
+              "7134": ["아주 큰 십자", "Huge cross"],
+              "7135": ["거대한 십자", "Colossal cross"],
+              "7141": ["작은 고리", "Small ring"],
+              "7142": ["중간 고리", "Medium ring"],
+              "7143": ["큰 고리", "Large ring"],
+              "7144": ["아주 큰 고리", "Huge ring"],
+              "7145": ["거대한 고리", "Colossal ring"],
+              "7151": ["작은 토러스", "Small torus"],
+              "7152": ["중간 토러스", "Medium torus"],
+              "7153": ["큰 토러스", "Large torus"],
+              "7154": ["아주 큰 토러스", "Huge torus"],
+              "7155": ["거대한 토러스", "Colossal torus"],
+              "7161": ["작은 별", "Small star"],
+              "7162": ["중간 별", "Medium star"],
+              "7163": ["큰 별", "Large star"],
+              "7164": ["아주 큰 별", "Huge star"],
+              "7165": ["거대한 별", "Colossal star"],
+              "7171": ["작은 하트", "Small heart"],
+              "7172": ["중간 하트", "Medium heart"],
+              "7173": ["큰 하트", "Large heart"],
+              "7174": ["아주 큰 하트", "Huge heart"],
+              "7175": ["거대한 하트", "Colossal heart"]
             },
             "other": ["{0}", "{0}"]
           }
         },
         "solitaire": {
-          "legend": ["Draw", "Draw"],
-          "heading": ["Draws", "Draws"],
-          "word": ["draw {0}", "draw {0}"]
+          "legend": ["뽑기", "Draw"],
+          "heading": ["뽑기", "Draws"],
+          "word": ["{0}장 뽑기", "draw {0}"]
         },
         "freecell": {
-          "legend": ["Free cells", "Free cells"],
-          "heading": ["Free cells", "Free cells"],
+          "legend": ["프리 셀", "Free cells"],
+          "heading": ["프리 셀", "Free cells"],
           "word": {
             "by": 0,
             "is": {
-              "1": ["1 cell", "1 cell"]
+              "1": ["셀 1개", "1 cell"]
             },
-            "other": ["{0} cells", "{0} cells"]
+            "other": ["셀 {0}개", "{0} cells"]
           }
         },
         "spider": {
-          "legend": ["Suits", "Suits"],
-          "heading": ["Suits", "Suits"],
+          "legend": ["무늬", "Suits"],
+          "heading": ["무늬", "Suits"],
           "word": {
             "by": 0,
             "is": {
-              "1": ["1 suit", "1 suit"]
+              "1": ["무늬 1개", "1 suit"]
             },
-            "other": ["{0} suits", "{0} suits"]
+            "other": ["무늬 {0}개", "{0} suits"]
           }
         }
       },
       "checkAllowance": {
         "by": 0,
         "is": {
-          "1": ["One Check or Show, so spend it well. Running out takes them away; the puzzle goes on.", "One Check or Show, so spend it well. Running out takes them away; the puzzle goes on."],
-          "3": ["Three Checks or Shows between them. Running out takes them away; the puzzle goes on.", "Three Checks or Shows between them. Running out takes them away; the puzzle goes on."],
-          "null": ["Check and Show as often as you like: Check says how many cells are wrong, Show marks which.", "Check and Show as often as you like: Check says how many cells are wrong, Show marks which."]
+          "1": ["확인과 보여 주기를 합쳐서 한 번만 쓸 수 있으니 잘 쓰세요. 다 쓰면 쓸 수 없지만 퍼즐은 계속돼요.", "One Check or Show, so spend it well. Running out takes them away; the puzzle goes on."],
+          "3": ["확인과 보여 주기를 합쳐서 세 번 쓸 수 있어요. 다 쓰면 쓸 수 없지만 퍼즐은 계속돼요.", "Three Checks or Shows between them. Running out takes them away; the puzzle goes on."],
+          "null": ["확인과 보여 주기를 얼마든지 쓸 수 있어요. 확인은 틀린 칸이 몇 개인지 알려 주고, 보여 주기는 어느 칸인지 표시해 줘요.", "Check and Show as often as you like: Check says how many cells are wrong, Show marks which."]
         },
-        "other": ["{0} Checks or Shows between them. Running out takes them away; the puzzle goes on.", "{0} Checks or Shows between them. Running out takes them away; the puzzle goes on."]
+        "other": ["확인과 보여 주기를 합쳐서 {0}번 쓸 수 있어요. 다 쓰면 쓸 수 없지만 퍼즐은 계속돼요.", "{0} Checks or Shows between them. Running out takes them away; the puzzle goes on."]
       },
       "jiraiLevelBlurbs": {
-        "easy": ["About one square in eight is a mine.", "About one square in eight is a mine."],
-        "medium": ["About one square in six is a mine.", "About one square in six is a mine."],
-        "hard": ["About one square in five is a mine: closer to the expert board of the classic game.", "About one square in five is a mine: closer to the expert board of the classic game."],
-        "extra-hard": ["One square in four is a mine: thicker than the expert board of the classic game, and still never a guess.", "One square in four is a mine: thicker than the expert board of the classic game, and still never a guess."]
+        "easy": ["여덟 칸 중 한 칸쯤이 지뢰예요.", "About one square in eight is a mine."],
+        "medium": ["여섯 칸 중 한 칸쯤이 지뢰예요.", "About one square in six is a mine."],
+        "hard": ["다섯 칸 중 한 칸쯤이 지뢰예요. 클래식 지뢰찾기의 고급 판에 가까워요.", "About one square in five is a mine: closer to the expert board of the classic game."],
+        "extra-hard": ["네 칸 중 한 칸이 지뢰예요. 클래식 지뢰찾기의 고급 판보다 빽빽하지만 찍을 필요는 여전히 없어요.", "One square in four is a mine: thicker than the expert board of the classic game, and still never a guess."]
       },
       "jiraiGridDisplay": {
         "square": {
-          "blurb": ["The classic count: every square counts the mines in the eight squares round it, corners included.", "The classic count: every square counts the mines in the eight squares round it, corners included."]
+          "blurb": ["기본 세기예요. 모든 칸이 모서리까지 포함해 둘러싼 여덟 칸의 지뢰 수를 세요.", "The classic count: every square counts the mines in the eight squares round it, corners included."]
         },
         "orthogonal": {
-          "blurb": ["Every square counts only the four beside it: above, below, left and right.", "Every square counts only the four beside it: above, below, left and right."]
+          "blurb": ["모든 칸이 바로 옆의 네 칸, 즉 위, 아래, 왼쪽, 오른쪽의 지뢰만 세요.", "Every square counts only the four beside it: above, below, left and right."]
         },
         "hex": {
-          "blurb": ["The squares are hexagons, and each counts the six that touch it.", "The squares are hexagons, and each counts the six that touch it."]
+          "blurb": ["칸이 육각형이고, 각 칸이 맞닿은 여섯 칸을 세요.", "The squares are hexagons, and each counts the six that touch it."]
         },
         "wrap": {
-          "blurb": ["The edges join: the left edge meets the right and the top meets the bottom, so no square is on the edge.", "The edges join: the left edge meets the right and the top meets the bottom, so no square is on the edge."]
+          "blurb": ["가장자리가 이어져요. 왼쪽 가장자리는 오른쪽과, 위쪽은 아래쪽과 만나서 가장자리에 있는 칸이 없어요.", "The edges join: the left edge meets the right and the top meets the bottom, so no square is on the edge."]
         }
       }
     }

@@ -1,10 +1,10 @@
 {
   "phrases": {
-    "pieces.refusal.free": { "text": "{colour} is free.", "back": "{colour} is free.", "ask": "Awaiting translation." },
-    "pieces.seat.same": { "text": "The other side already plays in that colour.", "back": "The other side already plays in that colour.", "ask": "Awaiting translation." },
-    "pieces.seat.alike": { "text": "That colour is too like the other side's pieces to tell apart.", "back": "That colour is too like the other side's pieces to tell apart.", "ask": "Awaiting translation." },
-    "pieces.table.same": { "text": "Another player at the table has that colour.", "back": "Another player at the table has that colour.", "ask": "Awaiting translation." },
-    "pieces.table.letter": { "text": "Another player's marble carries that colour's letter.", "back": "Another player's marble carries that colour's letter.", "ask": "Awaiting translation." },
-    "pieces.table.alike": { "text": "That colour is too like another player's marbles to tell apart.", "back": "That colour is too like another player's marbles to tell apart.", "ask": "Awaiting translation." }
+    "pieces.refusal.free": { "text": "{colour} 색은 사용할 수 있어요.", "back": "{colour} is free.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "pieces.seat.same": { "text": "상대편이 이미 그 색으로 하고 있어요.", "back": "The other side already plays in that colour.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "pieces.seat.alike": { "text": "그 색은 상대편의 말과 구별하기 어려울 만큼 비슷해요.", "back": "That colour is too like the other side's pieces to tell apart.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "pieces.table.same": { "text": "테이블의 다른 플레이어가 그 색을 쓰고 있어요.", "back": "Another player at the table has that colour.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "pieces.table.letter": { "text": "다른 플레이어의 구슬에 그 색의 글자가 쓰여 있어요.", "back": "Another player's marble carries that colour's letter.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "pieces.table.alike": { "text": "그 색은 다른 플레이어의 구슬과 구별하기 어려울 만큼 비슷해요.", "back": "That colour is too like another player's marbles to tell apart.", "review": { "by": "agent", "on": "2026-12-15" } }
   }
 }

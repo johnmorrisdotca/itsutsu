@@ -3,80 +3,80 @@
     "tables": {
       "wordStyles": {
         "reversi": {
-          "blurb": ["Letters sit in the squares of a Reversi board.", "Letters sit in the squares of a Reversi board."]
+          "blurb": ["글자가 리버시 판의 칸 안에 놓여요.", "Letters sit in the squares of a Reversi board."]
         },
         "gomoku": {
-          "blurb": ["Letters sit on the crossings of a Gomoku board.", "Letters sit on the crossings of a Gomoku board."]
+          "blurb": ["글자가 오목판의 교차점 위에 놓여요.", "Letters sit on the crossings of a Gomoku board."]
         },
         "tiles": {
-          "blurb": ["Letters sit on plain white tiles inside the board.", "Letters sit on plain white tiles inside the board."]
+          "blurb": ["글자가 판 안의 단순한 흰색 타일 위에 놓여요.", "Letters sit on plain white tiles inside the board."]
         }
       },
       "kumimojiShots": {
         "build": {
-          "alt": ["A phone playing an English game: BLADE across the wooden table and BEND down from its B, with W, B and B left in the hand and Draw waiting until they are laid.", "A phone playing an English game: BLADE across the wooden table and BEND down from its B, with W, B and B left in the hand and Draw waiting until they are laid."],
-          "caption": ["Tap a tile, then a square. The table grows with the crossword.", "Tap a tile, then a square. The table grows with the crossword."]
+          "alt": ["영어로 게임을 하는 휴대폰 화면: 나무 탁자 위에 BLADE가 가로로 놓여 있고, 그 B에서 BEND가 세로로 내려와 있어요. 손에는 W, B, B가 남아 있고, 이 글자들을 모두 놓을 때까지 뽑기는 기다리고 있어요.", "A phone playing an English game: BLADE across the wooden table and BEND down from its B, with W, B and B left in the hand and Draw waiting until they are laid."],
+          "caption": ["타일을 탭한 다음 칸을 탭하세요. 크로스워드와 함께 탁자가 커져요.", "Tap a tile, then a square. The table grows with the crossword."]
         },
         "japanese": {
-          "alt": ["A phone playing in Japanese: あそこ laid across, そ and こ carrying ぞ and ご small in their corners, and the charcoal 五 wild chosen in the hand with a list to pick the kana it stands for.", "A phone playing in Japanese: あそこ laid across, そ and こ carrying ぞ and ご small in their corners, and the charcoal 五 wild chosen in the hand with a list to pick the kana it stands for."],
-          "caption": ["In Japanese a tile plays as every form in its corner. 五 is wild.", "In Japanese a tile plays as every form in its corner. 五 is wild."]
+          "alt": ["일본어로 하는 휴대폰 화면: あそこ가 가로로 놓여 있고, そ와 こ의 모서리에 작은 ぞ와 ご가 붙어 있어요. 손에는 숯색 와일드 타일 五가 골라져 있고, 이 타일이 어떤 가나를 대신할지 고르는 목록이 열려 있어요.", "A phone playing in Japanese: あそこ laid across, そ and こ carrying ぞ and ご small in their corners, and the charcoal 五 wild chosen in the hand with a list to pick the kana it stands for."],
+          "caption": ["일본어에서는 타일 하나가 모서리에 붙은 모든 형태로 쓰여요. 五는 와일드예요.", "In Japanese a tile plays as every form in its corner. 五 is wild."]
         },
         "help": {
-          "alt": ["AWAIT across and AUNT down on the table, and Help has put SOT at the front of the hand, which the line under the table says.", "AWAIT across and AUNT down on the table, and Help has put SOT at the front of the hand, which the line under the table says."],
-          "caption": ["Help spells a word from your hand. Finding its place is still yours.", "Help spells a word from your hand. Finding its place is still yours."]
+          "alt": ["탁자 위에 AWAIT가 가로로, AUNT가 세로로 놓여 있고, 도움말이 손 패 맨 앞에 SOT를 놓았어요. 탁자 아래의 줄에 그렇게 적혀 있어요.", "AWAIT across and AUNT down on the table, and Help has put SOT at the front of the hand, which the line under the table says."],
+          "caption": ["도움말은 손 패로 만들 수 있는 낱말을 알려 줘요. 놓을 자리를 찾는 것은 여전히 내 몫이에요.", "Help spells a word from your hand. Finding its place is still yours."]
         },
         "turn": {
-          "alt": ["The BLADE and BEND crossword with the table turned a quarter: BLADE runs down the screen and BEND right to left, every tile upright, with the arrows open under Turn, Arrows and Fit.", "The BLADE and BEND crossword with the table turned a quarter: BLADE runs down the screen and BEND right to left, every tile upright, with the arrows open under Turn, Arrows and Fit."],
-          "caption": ["Turn the table a quarter. The tiles stay upright.", "Turn the table a quarter. The tiles stay upright."]
+          "alt": ["탁자를 4분의 1바퀴 돌린 BLADE와 BEND 크로스워드: BLADE는 화면 위에서 아래로, BEND는 오른쪽에서 왼쪽으로 이어지고, 타일은 모두 바로 서 있어요. 돌리기, 화살표, 맞추기 아래의 화살표가 열려 있어요.", "The BLADE and BEND crossword with the table turned a quarter: BLADE runs down the screen and BEND right to left, every tile upright, with the arrows open under Turn, Arrows and Fit."],
+          "caption": ["탁자를 4분의 1바퀴 돌려 보세요. 타일은 바로 서 있어요.", "Turn the table a quarter. The tiles stay upright."]
         },
         "wallpaper": {
-          "alt": ["A wallpaper of twelve finished crosswords, nine English and three Japanese, each on its own square of wood with its day and its count of tiles, under a bar reading Kumimoji · 12 crosswords.", "A wallpaper of twelve finished crosswords, nine English and three Japanese, each on its own square of wood with its day and its count of tiles, under a bar reading Kumimoji · 12 crosswords."],
-          "caption": ["Every crossword you finish is kept, and your record draws them as one wallpaper. These twelve are ones the game laid out itself.", "Every crossword you finish is kept, and your record draws them as one wallpaper. These twelve are ones the game laid out itself."]
+          "alt": ["끝낸 크로스워드 열두 개의 배경화면이에요. 영어 아홉 개와 일본어 세 개가 각각 나무 판 한 칸에 날짜와 타일 수와 함께 놓여 있고, 위쪽 막대에는 Kumimoji · 크로스워드 12개라고 적혀 있어요.", "A wallpaper of twelve finished crosswords, nine English and three Japanese, each on its own square of wood with its day and its count of tiles, under a bar reading Kumimoji · 12 crosswords."],
+          "caption": ["끝낸 크로스워드는 모두 저장되고, 기록 화면에서 하나의 배경화면으로 그려져요. 이 열두 개는 게임이 직접 만들어 낸 것이에요.", "Every crossword you finish is kept, and your record draws them as one wallpaper. These twelve are ones the game laid out itself."]
         }
       },
       "kumimojiWallpaper": {
-        "openLabel": ["Wallpaper of your crosswords", "Wallpaper of your crosswords"],
-        "heading": ["Crossword wallpaper", "Crossword wallpaper"],
-        "loading": ["Fetching your finished crosswords…", "Fetching your finished crosswords…"],
-        "failed": ["Your crosswords could not be fetched just now. Close this and try again.", "Your crosswords could not be fetched just now. Close this and try again."],
-        "empty": ["You have not finished a crossword yet. Every one you finish is kept, and this picture lays them all out together.", "You have not finished a crossword yet. Every one you finish is kept, and this picture lays them all out together."],
-        "emptyLink": ["Build your first →", "Build your first →"],
+        "openLabel": ["내 크로스워드 배경화면", "Wallpaper of your crosswords"],
+        "heading": ["크로스워드 배경화면", "Crossword wallpaper"],
+        "loading": ["끝낸 크로스워드를 불러오는 중…", "Fetching your finished crosswords…"],
+        "failed": ["지금은 크로스워드를 불러올 수 없어요. 이 창을 닫고 다시 시도해 주세요.", "Your crosswords could not be fetched just now. Close this and try again."],
+        "empty": ["아직 끝낸 크로스워드가 없어요. 끝낸 크로스워드는 모두 저장되고, 이 그림에 한꺼번에 펼쳐져요.", "You have not finished a crossword yet. Every one you finish is kept, and this picture lays them all out together."],
+        "emptyLink": ["첫 번째 만들기 →", "Build your first →"],
         "name": {
           "by": 1,
           "is": {
-            "1": ["{0} · one crossword", "{0} · one crossword"]
+            "1": ["{0} · 크로스워드 1개", "{0} · one crossword"]
           },
-          "other": ["{0} · {1} crosswords", "{0} · {1} crosswords"]
+          "other": ["{0} · 크로스워드 {1}개", "{0} · {1} crosswords"]
         },
-        "newest": ["your newest {0}", "your newest {0}"],
+        "newest": ["최근 {0}개", "your newest {0}"],
         "tiles": {
           "by": 0,
           "is": {
-            "1": ["1 tile", "1 tile"]
+            "1": ["타일 1개", "1 tile"]
           },
-          "other": ["{0} tiles", "{0} tiles"]
+          "other": ["타일 {0}개", "{0} tiles"]
         },
-        "range": ["{0} to {1}", "{0} to {1}"],
+        "range": ["{0} ~ {1}", "{0} to {1}"],
         "alt": {
           "by": 0,
           "is": {
-            "1": ["Your finished crossword, laid out as one picture", "Your finished crossword, laid out as one picture"]
+            "1": ["끝낸 크로스워드를 하나의 그림으로 펼친 것", "Your finished crossword, laid out as one picture"]
           },
-          "other": ["Your {0} finished crosswords, laid out as one picture", "Your {0} finished crosswords, laid out as one picture"]
+          "other": ["끝낸 크로스워드 {0}개를 하나의 그림으로 펼친 것", "Your {0} finished crosswords, laid out as one picture"]
         }
       },
       "look": {
-        "press": ["Colours", "Colours"],
-        "title": ["Colours", "Colours"],
-        "blurb": ["Pick a ready-made set, or mix your own. The maze always stays easy to see.", "Pick a ready-made set, or mix your own. The maze always stays easy to see."],
-        "themes": ["Ready-made sets", "Ready-made sets"],
-        "own": ["Make your own", "Make your own"],
-        "frame": ["Border", "Border"],
-        "paper": ["Background", "Background"],
-        "ink": ["Maze", "Maze"],
-        "reset": ["Reset", "Reset"],
-        "done": ["Done", "Done"],
-        "adjusted": ["The maze's lines were changed a little so they stay easy to see on this background.", "The maze's lines were changed a little so they stay easy to see on this background."]
+        "press": ["색상", "Colours"],
+        "title": ["색상", "Colours"],
+        "blurb": ["미리 만들어진 세트를 고르거나 직접 섞어 보세요. 미로는 항상 잘 보이도록 유지돼요.", "Pick a ready-made set, or mix your own. The maze always stays easy to see."],
+        "themes": ["미리 만들어진 세트", "Ready-made sets"],
+        "own": ["직접 만들기", "Make your own"],
+        "frame": ["테두리", "Border"],
+        "paper": ["배경", "Background"],
+        "ink": ["미로", "Maze"],
+        "reset": ["초기화", "Reset"],
+        "done": ["완료", "Done"],
+        "adjusted": ["이 배경에서도 잘 보이도록 미로의 선을 조금 바꿨어요.", "The maze's lines were changed a little so they stay easy to see on this background."]
       }
     }
   }

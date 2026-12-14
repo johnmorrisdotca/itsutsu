@@ -2,515 +2,515 @@
   "party": {
     "tables": {
       "partyScreen": {
-        "title": ["Pass and play", "Pass and play"],
-        "resume": ["Continue the pass-and-play game", "Continue the pass-and-play game"],
-        "howMany": ["How many are playing?", "How many are playing?"],
-        "names": ["Names, if you like", "Names, if you like"],
-        "start": ["Start", "Start"],
-        "again": ["Play again, same table", "Play again, same table"],
-        "pick": ["Tap one of your pieces, then where it should go. A jump can chain: tap where the last jump lands.", "Tap one of your pieces, then where it should go. A jump can chain: tap where the last jump lands."],
-        "stuck": ["Nobody can move. The game is over with no winner.", "Nobody can move. The game is over with no winner."],
-        "kept": ["Kept in this browser: leave and come back, and it is here.", "Kept in this browser: leave and come back, and it is here."],
-        "card": ["Pass and play on this device", "Pass and play on this device"],
-        "idleDetail": ["Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
-        "idleKept": ["This game is kept in this browser. It will be here when you come back.", "This game is kept in this browser. It will be here when you come back."]
+        "title": ["한 기기로 같이 하기", "Pass and play"],
+        "resume": ["한 기기로 같이 하던 게임 이어하기", "Continue the pass-and-play game"],
+        "howMany": ["몇 명이 하나요?", "How many are playing?"],
+        "names": ["원하면 이름을 적어 주세요", "Names, if you like"],
+        "start": ["시작", "Start"],
+        "again": ["같은 테이블로 다시 하기", "Play again, same table"],
+        "pick": ["내 말 하나를 누른 뒤, 갈 곳을 누르세요. 이어서 뛸 수도 있어요. 마지막 점프로 도착한 곳을 누르세요.", "Tap one of your pieces, then where it should go. You can keep jumping: tap where the last jump lands."],
+        "stuck": ["아무도 움직일 수 없어요. 승자 없이 게임이 끝났어요.", "Nobody can move. The game is over with no winner."],
+        "kept": ["이 브라우저에 보관돼요. 나갔다가 돌아와도 그대로 있어요.", "Kept in this browser: leave and come back, and it is here."],
+        "card": ["한 기기로 같이 하기 (이 기기)", "Pass and play (this device)"],
+        "idleDetail": ["몇 분 동안 이 테이블에서 아무 움직임이 없었어요. 여기에는 시계가 없어서 게임은 그냥 기다려요.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
+        "idleKept": ["이 게임은 이 브라우저에 보관돼요. 돌아오면 여기 있을 거예요.", "This game is kept in this browser. It will be here when you come back."]
       },
       "raceCopy": {
         "chineseCheckers": {
-          "offer": ["Pass and play: 2–6 players on this device", "Pass and play: 2–6 players on this device"],
-          "lead": ["Chinese Checkers for two, three, four or six people round one phone or tablet. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated.", "Chinese Checkers for two, three, four or six people round one phone or tablet. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
-          "farCamp": ["the far point", "the far point"],
-          "about": ["About Chinese Checkers, its rules and its rated game for two", "About Chinese Checkers, its rules and its rated game for two"]
+          "offer": ["한 기기로 같이 하기: 이 기기에서 2~6명", "Pass and play: 2–6 players on this device"],
+          "lead": ["차이니즈 체커는 휴대폰이나 태블릿 하나를 둘러싸고 두 명, 세 명, 네 명 또는 여섯 명이 해요. 내 차례를 마친 뒤 기기를 넘기세요 — 아니면 ‘여러 기기’를 골라 각자 자기 기기에서 할 수도 있어요. 여기서는 레이팅에 반영되지 않아요.", "Chinese Checkers for two, three, four or six people round one phone or tablet. Finish your turn, then pass the device on — or choose Several devices, and each plays on their own. Nothing here is rated."],
+          "farCamp": ["맞은편 꼭짓점", "the far point"],
+          "about": ["차이니즈 체커, 그 규칙과 두 명이 하는 레이팅 게임에 대하여", "About Chinese Checkers, its rules and its rated game for two"]
         },
         "halma": {
-          "offer": ["Pass and play: 2 or 4 players on this device", "Pass and play: 2 or 4 players on this device"],
-          "lead": ["Halma for four people round one phone or tablet, or for two: each races their pieces from their own corner into the corner opposite, thirteen each when four play and nineteen when two do. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated.", "Halma for four people round one phone or tablet, or for two: each races their pieces from their own corner into the corner opposite, thirteen each when four play and nineteen when two do. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
-          "farCamp": ["the far corner", "the far corner"],
-          "about": ["About Halma, its rules and its rated game for two", "About Halma, its rules and its rated game for two"]
+          "offer": ["한 기기로 같이 하기: 이 기기에서 2명 또는 4명", "Pass and play: 2 or 4 players on this device"],
+          "lead": ["할마는 휴대폰이나 태블릿 하나를 둘러싸고 네 명이, 또는 두 명이 해요. 각자 자기 모서리의 말을 맞은편 모서리로 보내며, 네 명이면 열세 개씩, 두 명이면 열아홉 개씩이에요. 내 차례를 마친 뒤 기기를 넘기세요 — 아니면 ‘여러 기기’를 골라 각자 자기 기기에서 할 수도 있어요. 여기서는 레이팅에 반영되지 않아요.", "Halma for four people round one phone or tablet, or for two: each sends their pieces from their own corner to the corner opposite, thirteen each when four play and nineteen when two do. Finish your turn, then pass the device on — or choose Several devices, and each plays on their own. Nothing here is rated."],
+          "farCamp": ["맞은편 모서리", "the far corner"],
+          "about": ["할마, 그 규칙과 두 명이 하는 레이팅 게임에 대하여", "About Halma, its rules and its rated game for two"]
         }
       },
       "marbles": [
         {
-          "label": ["Red", "Red"]
+          "label": ["빨강", "Red"]
         },
         {
-          "label": ["Blue", "Blue"]
+          "label": ["파랑", "Blue"]
         },
         {
-          "label": ["Yellow", "Yellow"]
+          "label": ["노랑", "Yellow"]
         },
         {
-          "label": ["Green", "Green"]
+          "label": ["초록", "Green"]
         },
         {
-          "label": ["Purple", "Purple"]
+          "label": ["보라", "Purple"]
         },
         {
-          "label": ["White", "White"]
+          "label": ["흰색", "White"]
         },
         {
-          "label": ["Orange", "Orange"]
+          "label": ["주황", "Orange"]
         },
         {
-          "label": ["Sky blue", "Sky blue"]
+          "label": ["하늘색", "Sky blue"]
         }
       ],
       "dots": {
-        "lead": ["Dots and Boxes for two to six people round one phone or tablet. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated.", "Dots and Boxes for two to six people round one phone or tablet. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
-        "board": ["Which board?", "Which board?"],
-        "lines": ["{0} lines", "{0} lines"],
-        "tap": ["Tap between two dots to draw a line. Close a box and it is yours, and you draw again.", "Tap between two dots to draw a line. Close a box and it is yours, and you draw again."],
+        "lead": ["도트 앤 박스는 휴대폰이나 태블릿 하나를 둘러싸고 2~6명이 해요. 내 차례를 마친 뒤 기기를 넘기세요 — 아니면 ‘여러 기기’를 골라 각자 자기 기기에서 할 수도 있어요. 여기서는 레이팅에 반영되지 않아요.", "Dots and Boxes for two to six people round one phone or tablet. Finish your turn, then pass the device on — or choose Several devices, and each plays on their own. Nothing here is rated."],
+        "board": ["어떤 판으로 할까요?", "Which board?"],
+        "lines": ["선 {0}개", "{0} lines"],
+        "tap": ["두 점 사이를 눌러 선을 그으세요. 상자를 완성하면 내 것이 되고, 한 번 더 그어요.", "Tap between two dots to draw a line. Close a box and it is yours, and you draw again."],
         "closed": {
           "by": 0,
           "is": {
-            "2": ["Closed two boxes: draw again.", "Closed two boxes: draw again."]
+            "2": ["상자 두 개를 완성했어요: 한 번 더 그으세요.", "Closed two boxes: draw again."]
           },
-          "other": ["Closed a box: draw again.", "Closed a box: draw again."]
+          "other": ["상자를 완성했어요: 한 번 더 그으세요.", "Closed a box: draw again."]
         },
         "boxes": {
           "by": 0,
           "is": {
-            "1": ["1 box", "1 box"]
+            "1": ["상자 1개", "1 box"]
           },
-          "other": ["{0} boxes", "{0} boxes"]
+          "other": ["상자 {0}개", "{0} boxes"]
         },
-        "drawn": ["{0} of {1} lines drawn.", "{0} of {1} lines drawn."],
-        "play": ["Play →", "Play →"],
-        "about": ["About Dots and Boxes and its rules", "About Dots and Boxes and its rules"]
+        "drawn": ["선 {1}개 중 {0}개를 그었어요.", "{0} of {1} lines drawn."],
+        "play": ["플레이 →", "Play →"],
+        "about": ["도트 앤 박스와 그 규칙에 대하여", "About Dots and Boxes and its rules"]
       },
       "ghost": {
-        "lead": ["Superghost for two to eight people round one phone or tablet, in English or Japanese. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated.", "Superghost for two to eight people round one phone or tablet, in English or Japanese. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
-        "language": ["Which language?", "Which language?"],
+        "lead": ["슈퍼 고스트는 휴대폰이나 태블릿 하나를 둘러싸고 2~8명이 해요. 영어 또는 일본어로 할 수 있어요. 내 차례를 마친 뒤 기기를 넘기세요 — 아니면 ‘여러 기기’를 골라 각자 자기 기기에서 할 수도 있어요. 여기서는 레이팅에 반영되지 않아요.", "Superghost for two to eight people round one phone or tablet, in English or Japanese. Finish your turn, then pass the device on — or choose Several devices, and each plays on their own. Nothing here is rated."],
+        "language": ["어떤 언어로 할까요?", "Which language?"],
         "languages": {
           "english": {
-            "name": ["English", "English"],
-            "words": ["SCOWL's English words", "SCOWL's English words"]
+            "name": ["영어", "English"],
+            "words": ["SCOWL의 영어 단어", "SCOWL's English words"]
           },
           "japanese": {
-            "words": ["JMdict's readings, in Kumimoji's kana", "JMdict's readings, in Kumimoji's kana"]
+            "words": ["JMdict의 읽기를 Kumimoji의 가나로 적은 것", "JMdict's readings, written in Kumimoji's kana"]
           }
         },
-        "table": ["Players", "Players"],
-        "loading": ["Fetching the word list…", "Fetching the word list…"],
-        "failed": ["The word list could not be fetched. Check the connection, then reload the page.", "The word list could not be fetched. Check the connection, then reload the page."],
-        "pick": ["Tap a letter, then Add before or Add after — or challenge.", "Tap a letter, then Add before or Add after — or challenge."],
-        "pickJapanese": ["Tap a kana, then Add before or Add after — or challenge. が is played as か, ゃ as や.", "Tap a kana, then Add before or Add after — or challenge. が is played as か, ゃ as や."],
+        "table": ["플레이어", "Players"],
+        "loading": ["단어 목록을 가져오는 중…", "Fetching the word list…"],
+        "failed": ["단어 목록을 가져올 수 없었어요. 연결을 확인한 뒤 페이지를 새로 고치세요.", "The word list could not be fetched. Check the connection, then reload the page."],
+        "pick": ["글자를 누른 뒤 ‘앞에 붙이기’ 또는 ‘뒤에 붙이기’를 누르세요 — 또는 도전하세요.", "Tap a letter, then Add before or Add after — or challenge."],
+        "pickJapanese": ["가나를 누른 뒤 ‘앞에 붙이기’ 또는 ‘뒤에 붙이기’를 누르세요 — 또는 도전하세요. が는 か로, ゃ는 や로 쳐요.", "Tap a kana, then Add before or Add after — or challenge. が is played as か, ゃ as や."],
         "addBefore": {
           "by": 0,
           "is": {
-            "null": ["Add before", "Add before"]
+            "null": ["앞에 붙이기", "Add before"]
           },
-          "other": ["Add {0} before", "Add {0} before"]
+          "other": ["앞에 {0} 붙이기", "Add {0} before"]
         },
         "addAfter": {
           "by": 0,
           "is": {
-            "null": ["Add after", "Add after"]
+            "null": ["뒤에 붙이기", "Add after"]
           },
-          "other": ["Add {0} after", "Add {0} after"]
+          "other": ["뒤에 {0} 붙이기", "Add {0} after"]
         },
         "challenge": {
           "by": 0,
           "is": {
-            "null": ["Challenge", "Challenge"]
+            "null": ["도전", "Challenge"]
           },
-          "other": ["Challenge {0}", "Challenge {0}"]
+          "other": ["도전: {0}", "Challenge {0}"]
         },
-        "noChallenge": ["Nothing to challenge until somebody adds a letter.", "Nothing to challenge until somebody adds a letter."],
-        "empty": ["No letters yet", "No letters yet"],
-        "answer": ["{1} challenged {0}. {0}, type the word you had in mind, then Enter.", "{1} challenged {0}. {0}, type the word you had in mind, then Enter."],
-        "typed": ["Your word", "Your word"],
-        "cannot": ["I can't name one", "I can't name one"],
+        "noChallenge": ["누군가 글자를 붙이기 전에는 도전할 것이 없어요.", "Nothing to challenge until somebody adds a letter."],
+        "empty": ["아직 글자가 없어요", "No letters yet"],
+        "answer": ["도전: {1} → {0}. {0}: 생각해 둔 단어를 입력하고 Enter를 누르세요.", "Challenge: {1} to {0}. {0}: type the word you had in mind, then Enter."],
+        "typed": ["내 단어", "Your word"],
+        "cannot": ["댈 수 없어요", "I can't name one"],
         "problems": {
-          "letters": ["Only the game's letters, please.", "Only the game's letters, please."],
-          "short": ["A word of {0} letters or more.", "A word of {0} letters or more."],
-          "missing": ["The word must have {0} in it, its letters together and in order.", "The word must have {0} in it, its letters together and in order."],
-          "unknown": ["{0} is not in the site's word list. Try another, or give up the round.", "{0} is not in the site's word list. Try another, or give up the round."]
+          "letters": ["게임의 글자만 입력해 주세요.", "Only the game's letters, please."],
+          "short": ["{0}글자 이상의 단어여야 해요.", "A word of {0} letters or more."],
+          "missing": ["단어에 다음 글자가 붙어서 순서대로 들어 있어야 해요: {0}", "The word must have {0} in it, its letters together and in order."],
+          "unknown": ["사이트의 단어 목록에 없는 단어예요: {0}. 다른 단어를 대거나, 이번 라운드를 포기하세요.", "{0} is not in the site's word list. Try another, or give up the round."]
         },
         "lost": {
-          "spelled": ["{0} finished {1}, a word, and takes a letter.", "{0} finished {1}, a word, and takes a letter."],
-          "named": ["{0} named {1}, so {2} takes a letter.", "{0} named {1}, so {2} takes a letter."],
-          "caught": ["{0} could not name a word, and takes a letter.", "{0} could not name a word, and takes a letter."],
+          "spelled": ["{0}: 단어 {1} 완성. 글자를 하나 받아요.", "{0} finished {1}, a word, and takes a letter."],
+          "named": ["{0} 님의 단어: {1}. 글자를 하나 받는 사람: {2}.", "{0}'s word: {1}. The one who takes a letter: {2}."],
+          "caught": ["{0}: 단어를 대지 못했어요. 글자를 하나 받아요.", "{0} could not name a word, and takes a letter."],
           "example": {
             "by": 0,
             "is": {
-              "null": ["Nor could the word list.", "Nor could the word list."]
+              "null": ["단어 목록에서도 찾을 수 없었어요.", "The word list could not find one either."]
             },
-            "other": ["The list had {0}.", "The list had {0}."]
+            "other": ["목록에 있던 단어: {0}.", "The list had {0}."]
           }
         },
-        "out": ["Out", "Out"],
-        "isOut": ["{0} is out.", "{0} is out."],
-        "turn": ["’s turn", "’s turn"],
-        "answering": [" must name a word", " must name a word"],
-        "wins": ["{0} wins: the last player left.", "{0} wins: the last player left."],
+        "out": ["탈락", "Out"],
+        "isOut": ["{0}: 탈락했어요.", "{0} is out."],
+        "turn": [" 님의 차례", "’s turn"],
+        "answering": [" 님이 단어를 대야 해요", " must name a word"],
+        "wins": ["승자: {0} — 마지막으로 남은 플레이어.", "{0} wins: the last player left."],
         "rounds": {
           "by": 0,
           "is": {
-            "1": ["1 round played.", "1 round played."]
+            "1": ["1라운드를 했어요.", "1 round played."]
           },
-          "other": ["{0} rounds played.", "{0} rounds played."]
+          "other": ["{0}라운드를 했어요.", "{0} rounds played."]
         },
-        "outAt": ["Take every letter and you are out.", "Take every letter and you are out."],
+        "outAt": ["글자를 모두 받으면 탈락해요.", "Take every letter and you are out."],
         "lettersLeft": {
           "by": 1,
           "is": {
-            "": ["{0}: no letters", "{0}: no letters"]
+            "": ["{0}: 글자 없음", "{0}: no letters"]
           },
           "other": ["{0}: {1}", "{0}: {1}"]
         },
-        "play": ["Play →", "Play →"],
-        "about": ["About Superghost and its rules", "About Superghost and its rules"]
+        "play": ["플레이 →", "Play →"],
+        "about": ["슈퍼 고스트와 그 규칙에 대하여", "About Superghost and its rules"]
       },
       "mancala": {
-        "lead": ["Mancala for two, passed across one phone or tablet: Kalah, the default, or Oware. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated.", "Mancala for two, passed across one phone or tablet: Kalah, the default, or Oware. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
-        "rules": ["Which rules?", "Which rules?"],
-        "names": ["Names, if you like", "Names, if you like"],
+        "lead": ["만칼라는 휴대폰이나 태블릿 하나를 둘러싸고 두 명이 해요. 기본은 Kalah이고, Oware도 있어요. 내 차례를 마친 뒤 기기를 넘기세요 — 아니면 ‘여러 기기’를 골라 각자 자기 기기에서 할 수도 있어요. 여기서는 레이팅에 반영되지 않아요.", "Mancala for two, passed across one phone or tablet: Kalah, the default, or Oware. Finish your turn, then pass the device on — or choose Several devices, and each plays on their own. Nothing here is rated."],
+        "rules": ["어떤 규칙으로 할까요?", "Which rules?"],
+        "names": ["원하면 이름을 적어 주세요", "Names, if you like"],
         "ruleLine": {
-          "kalah": ["Sow into your store. Last seed home: sow again. Last in an empty pit: capture across.", "Sow into your store. Last seed home: sow again. Last in an empty pit: capture across."],
-          "oware": ["Stores keep captures only. Make 2 or 3 on their side: take them. 25 wins.", "Stores keep captures only. Make 2 or 3 on their side: take them. 25 wins."]
+          "kalah": ["내 스토어에도 씨앗을 뿌려요. 마지막 씨앗이 스토어에 들어가면 한 번 더 뿌려요. 마지막 씨앗이 빈 구덩이에 들어가면 맞은편 구덩이의 씨앗을 따내요.", "Sow into your store. Last seed in the store: sow once more. Last seed in an empty pit: capture the seeds opposite."],
+          "oware": ["스토어에는 딴 씨앗만 모아요. 상대 쪽 구덩이를 2개나 3개로 만들면 그 씨앗을 가져가요. 25개를 모으면 승리.", "Stores keep captures only. Make a pit on their side 2 or 3: take those seeds. 25 wins."]
         },
-        "tap": ["Tap one of your pits, ringed in your colour, to sow its seeds.", "Tap one of your pits, ringed in your colour, to sow its seeds."],
-        "feed": ["{0} has no seeds: you must sow into their row if you can.", "{0} has no seeds: you must sow into their row if you can."],
-        "again": ["Another turn: {0}'s last seed fell in their store.", "Another turn: {0}'s last seed fell in their store."],
-        "captured": ["{0} captured {1}.", "{0} captured {1}."],
-        "grandSlam": ["Grand slam: it would take all {1}'s seeds, so {0} takes none.", "Grand slam: it would take all {1}'s seeds, so {0} takes none."],
+        "tap": ["내 색으로 테두리가 쳐진 내 구덩이 하나를 눌러 씨앗을 뿌리세요.", "Tap one of your pits, ringed in your colour, to sow its seeds."],
+        "feed": ["{0}: 씨앗이 없어요. 가능하면 그 줄에 씨앗을 뿌려야 해요.", "{0} has no seeds: you must sow into their row if you can."],
+        "again": ["한 번 더: {0} 님의 마지막 씨앗이 스토어에 들어갔어요.", "Another turn: {0}'s last seed fell in their store."],
+        "captured": ["{0}: {1} 땄어요.", "{0} captured {1}."],
+        "grandSlam": ["그랜드 슬램: {1} 님의 씨앗을 전부 따게 되므로, {0} 님은 하나도 따지 못해요.", "Grand slam: it would take all of {1}'s seeds, so {0} takes none."],
         "seeds": {
           "by": 0,
           "is": {
-            "1": ["1 seed", "1 seed"]
+            "1": ["씨앗 1개", "1 seed"]
           },
-          "other": ["{0} seeds", "{0} seeds"]
+          "other": ["씨앗 {0}개", "{0} seeds"]
         },
         "sowings": {
           "by": 0,
           "is": {
-            "1": ["1 sowing", "1 sowing"]
+            "1": ["뿌리기 1번", "1 sowing"]
           },
-          "other": ["{0} sowings", "{0} sowings"]
+          "other": ["뿌리기 {0}번", "{0} sowings"]
         },
         "ending": {
-          "rowEmpty": ["A row ran out of seeds, and each player took what was left on their side.", "A row ran out of seeds, and each player took what was left on their side."],
-          "majority": ["More than half the seeds were taken.", "More than half the seeds were taken."],
-          "even": ["Twenty-four each.", "Twenty-four each."],
-          "cannotFeed": ["One row was empty and nothing could be sown into it, so each player took the seeds on their side.", "One row was empty and nothing could be sown into it, so each player took the seeds on their side."],
-          "repeated": ["The same position came round a third time, so each player took the seeds on their side.", "The same position came round a third time, so each player took the seeds on their side."]
+          "rowEmpty": ["한 줄에 씨앗이 다 떨어져서, 각 플레이어가 자기 쪽에 남은 것을 가져갔어요.", "A row ran out of seeds, and each player took what was left on their side."],
+          "majority": ["씨앗의 절반을 넘게 땄어요.", "More than half the seeds were taken."],
+          "even": ["각자 24개.", "Twenty-four each."],
+          "cannotFeed": ["한 줄이 비었는데 거기에 뿌릴 수 있는 것이 없어서, 각 플레이어가 자기 쪽 씨앗을 가져갔어요.", "One row was empty and nothing could be sown into it, so each player took the seeds on their side."],
+          "repeated": ["같은 국면이 세 번째로 나와서, 각 플레이어가 자기 쪽 씨앗을 가져갔어요.", "The same position came round a third time, so each player took the seeds on their side."]
         },
-        "store": ["store", "store"],
-        "taken": ["taken", "taken"],
-        "play": ["Play →", "Play →"],
-        "about": ["About Mancala and its rules", "About Mancala and its rules"]
+        "store": ["스토어", "store"],
+        "taken": ["딴 것", "taken"],
+        "play": ["플레이 →", "Play →"],
+        "about": ["만칼라와 그 규칙에 대하여", "About Mancala and its rules"]
       },
       "train": {
-        "lead": ["Mexican Train for two to eight round one phone or tablet, with a computer in any seat you like. Hands are secret: the table covers yours between turns. Nothing here is rated or kept anywhere but this browser.", "Mexican Train for two to eight round one phone or tablet, with a computer in any seat you like. Hands are secret: the table covers yours between turns. Nothing here is rated or kept anywhere but this browser."],
-        "set": ["Which set?", "Which set?"],
+        "lead": ["멕시칸 트레인은 휴대폰이나 태블릿 하나를 둘러싸고 2~8명이 하며, 원하는 자리에 컴퓨터를 앉힐 수 있어요. 패는 비밀이라서, 차례 사이에 테이블이 내 패를 가려요. 여기서는 레이팅에 반영되지 않으며, 이 브라우저 말고는 어디에도 보관되지 않아요.", "Mexican Train for two to eight round one phone or tablet, with a computer in any seat you like. Hands are secret: the table covers yours between turns. Nothing here is rated or kept anywhere but this browser."],
+        "set": ["어떤 세트로 할까요?", "Which set?"],
         "setLine": {
-          "9": ["55 tiles, 10 rounds. Quicker, with fewer pips.", "55 tiles, 10 rounds. Quicker, with fewer pips."],
-          "12": ["91 tiles, 13 rounds. The set the game is sold with.", "91 tiles, 13 rounds. The set the game is sold with."],
-          "15": ["136 tiles, 16 rounds. A long evening.", "136 tiles, 16 rounds. A long evening."]
+          "9": ["타일 55개, 10라운드. 더 빠르고 점이 적어요.", "55 tiles, 10 rounds. Quicker, with fewer pips."],
+          "12": ["타일 91개, 13라운드. 게임이 판매되는 기본 세트예요.", "91 tiles, 13 rounds. The set the game is sold with."],
+          "15": ["타일 136개, 16라운드. 긴 저녁에 어울려요.", "136 tiles, 16 rounds. A long evening."]
         },
-        "howMany": ["How many are playing?", "How many are playing?"],
-        "seats": ["Players", "Players"],
-        "computer": ["Computer", "Computer"],
-        "computerHelp": ["A computer plays this seat", "A computer plays this seat"],
-        "house": ["House rules", "House rules"],
-        "lengthLabel": ["Rounds", "Rounds"],
+        "howMany": ["몇 명이 하나요?", "How many are playing?"],
+        "seats": ["플레이어", "Players"],
+        "computer": ["컴퓨터", "Computer"],
+        "computerHelp": ["컴퓨터가 이 자리를 플레이해요", "A computer plays this seat"],
+        "house": ["하우스 룰", "House rules"],
+        "lengthLabel": ["라운드", "Rounds"],
         "lengths": {
-          "full": ["Every round", "Every round"],
-          "short": ["A short game", "A short game"]
+          "full": ["모든 라운드", "Every round"],
+          "short": ["짧은 게임", "A short game"]
         },
         "lengthLine": {
-          "full": ["One for every double, the highest down to blank.", "One for every double, the highest down to blank."],
-          "short": ["Half as many, from the highest double.", "Half as many, from the highest double."]
+          "full": ["더블마다 하나씩, 가장 높은 것에서 블랭크까지.", "One for every double, the highest down to blank."],
+          "short": ["절반만, 가장 높은 더블부터.", "Half as many, from the highest double."]
         },
-        "doublesLabel": ["Doubles", "Doubles"],
+        "doublesLabel": ["더블", "Doubles"],
         "doubles": {
-          "one": ["One at a time", "One at a time"],
-          "chain": ["Chained", "Chained"]
+          "one": ["하나씩", "One at a time"],
+          "chain": ["이어서", "Chained"]
         },
         "doublesLine": {
-          "one": ["Cover a double before anything else.", "Cover a double before anything else."],
-          "chain": ["Lay more doubles, then cover the last first.", "Lay more doubles, then cover the last first."]
+          "one": ["더블은 다른 무엇보다 먼저 덮어요.", "Cover a double before anything else."],
+          "chain": ["더블을 더 놓은 뒤, 마지막 것부터 덮어요.", "Lay more doubles, then cover the last first."]
         },
-        "mexicanLabel": ["Mexican Train", "Mexican Train"],
+        "mexicanLabel": ["멕시칸 트레인", "Mexican Train"],
         "mexican": {
-          "any": ["Open from the start", "Open from the start"],
-          "ownFirst": ["After your own", "After your own"]
+          "any": ["처음부터 열림", "Open from the start"],
+          "ownFirst": ["내 열차 다음", "After your own"]
         },
         "mexicanLine": {
-          "any": ["Anybody may lay on it at any time.", "Anybody may lay on it at any time."],
-          "ownFirst": ["Only once your own train has begun.", "Only once your own train has begun."]
+          "any": ["누구든 언제든 놓을 수 있어요.", "Anybody may lay on it at any time."],
+          "ownFirst": ["내 열차가 시작된 뒤에만 가능해요.", "Only once your own train has begun."]
         },
-        "hub": ["Hub", "Hub"],
-        "mexicanTrain": ["Mexican Train", "Mexican Train"],
-        "boneyard": ["{0} to draw", "{0} to draw"],
-        "round": ["Round {0} of {1}", "Round {0} of {1}"],
-        "engine": ["Double {0} in the hub", "Double {0} in the hub"],
+        "hub": ["허브", "Hub"],
+        "mexicanTrain": ["멕시칸 트레인", "Mexican Train"],
+        "boneyard": ["뽑을 타일 {0}개", "{0} to draw"],
+        "round": ["{1}라운드 중 {0}라운드", "Round {0} of {1}"],
+        "engine": ["허브에 더블 {0}", "Double {0} in the hub"],
         "tiles": {
           "by": 0,
           "is": {
-            "1": ["1 tile", "1 tile"]
+            "1": ["타일 1개", "1 tile"]
           },
-          "other": ["{0} tiles", "{0} tiles"]
+          "other": ["타일 {0}개", "{0} tiles"]
         },
         "more": ["+{0}", "+{0}"],
-        "pass": ["Pass the device to {0}", "Pass the device to {0}"],
-        "passNote": ["Their tiles are hidden until they say it is them.", "Their tiles are hidden until they say it is them."],
-        "iAm": ["I’m {0}", "I’m {0}"],
-        "hide": ["Hide my tiles", "Hide my tiles"],
-        "yourTiles": ["{0}’s tiles", "{0}’s tiles"],
-        "tap": ["Drag a tile onto a lit train, or tap it and then the train. Tap a tile twice to lay it where it alone fits.", "Drag a tile onto a lit train, or tap it and then the train. Tap a tile twice to lay it where it alone fits."],
-        "pick": ["{0} chosen: tap a lit train to lay it.", "{0} chosen: tap a lit train to lay it."],
-        "nowhere": ["That tile goes nowhere now.", "That tile goes nowhere now."],
-        "draw": ["Draw a tile", "Draw a tile"],
-        "passTurn": ["Pass: marker out", "Pass: marker out"],
-        "mustDraw": ["Nothing to lay: draw a tile.", "Nothing to lay: draw a tile."],
+        "pass": ["기기를 넘길 사람: {0}", "Pass the device to {0}"],
+        "passNote": ["그 사람이 자기라고 누르기 전까지 타일이 숨겨져요.", "Their tiles are hidden until they say it is them."],
+        "iAm": ["{0}: 나예요", "I’m {0}"],
+        "hide": ["내 타일 가리기", "Hide my tiles"],
+        "yourTiles": ["{0} 님의 타일", "{0}’s tiles"],
+        "tap": ["타일을 밝은 열차로 끌어 놓거나, 타일을 누른 뒤 열차를 누르세요. 한 곳에만 맞을 때는 타일을 두 번 눌러 거기에 놓을 수 있어요.", "Drag a tile onto a lit train, or tap it and then the train. Tap a tile twice to lay it where it alone fits."],
+        "pick": ["{0} 선택됨: 놓을 밝은 열차를 누르세요.", "{0} chosen: tap a lit train to lay it."],
+        "nowhere": ["그 타일은 지금 놓을 곳이 없어요.", "That tile goes nowhere now."],
+        "draw": ["타일 뽑기", "Draw a tile"],
+        "passTurn": ["패스: 마커 꺼내기", "Pass: marker out"],
+        "mustDraw": ["놓을 것이 없어요: 타일을 뽑으세요.", "Nothing to lay: draw a tile."],
         "mustPass": {
           "by": 0,
           "is": {
-            "true": ["The tile drawn will not go: pass, and your marker goes out.", "The tile drawn will not go: pass, and your marker goes out."],
-            "false": ["Nothing to lay and nothing to draw: pass, and your marker goes out.", "Nothing to lay and nothing to draw: pass, and your marker goes out."]
+            "true": ["뽑은 타일은 놓을 수 없어요: 패스하면 내 마커가 나가요.", "The tile drawn will not go: pass, and your marker goes out."],
+            "false": ["놓을 것도 뽑을 것도 없어요: 패스하면 내 마커가 나가요.", "Nothing to lay and nothing to draw: pass, and your marker goes out."]
           },
-          "other": ["The tile drawn will not go: pass, and your marker goes out.", "The tile drawn will not go: pass, and your marker goes out."]
+          "other": ["뽑은 타일은 놓을 수 없어요: 패스하면 내 마커가 나가요.", "The tile drawn will not go: pass, and your marker goes out."]
         },
-        "cover": ["The double {0} on {1} must be covered first.", "The double {0} on {1} must be covered first."],
-        "thinking": ["{0} is thinking…", "{0} is thinking…"],
-        "turn": ["{0} to play", "{0} to play"],
-        "laid": ["{0} laid {1} on {2}.", "{0} laid {1} on {2}."],
-        "drew": ["{0} drew a tile.", "{0} drew a tile."],
-        "passed": ["{0} passed, and put their marker out.", "{0} passed, and put their marker out."],
-        "roundOver": ["Round {0} is over", "Round {0} is over"],
-        "wentOut": ["{0} went out.", "{0} went out."],
-        "blocked": ["Nobody could lay a tile and there was nothing left to draw.", "Nobody could lay a tile and there was nothing left to draw."],
-        "nextRound": ["Deal the next round", "Deal the next round"],
-        "scores": ["Scores", "Scores"],
+        "cover": ["먼저 덮어야 하는 더블: {1}의 {0}.", "The double {0} on {1} must be covered first."],
+        "thinking": ["{0}: 생각 중…", "{0} is thinking…"],
+        "turn": ["차례: {0}", "{0} to play"],
+        "laid": ["{0}: {2}에 {1} 놓음.", "{0} laid {1} on {2}."],
+        "drew": ["{0}: 타일을 한 개 뽑았어요.", "{0} drew a tile."],
+        "passed": ["{0}: 패스했고 마커를 꺼냈어요.", "{0} passed, and put their marker out."],
+        "roundOver": ["{0}라운드 종료", "Round {0} is over"],
+        "wentOut": ["{0}: 모두 털어서 나갔어요.", "{0} went out."],
+        "blocked": ["아무도 타일을 놓을 수 없고 뽑을 것도 남지 않았어요.", "Nobody could lay a tile and there was nothing left to draw."],
+        "nextRound": ["다음 라운드 타일 나누기", "Deal the tiles for the next round"],
+        "scores": ["점수", "Scores"],
         "pips": {
           "by": 0,
           "is": {
-            "1": ["1 pip", "1 pip"]
+            "1": ["점 1개", "1 pip"]
           },
-          "other": ["{0} pips", "{0} pips"]
+          "other": ["점 {0}개", "{0} pips"]
         },
-        "total": ["Total", "Total"],
-        "lowestWins": ["Lowest total wins.", "Lowest total wins."],
-        "wins": ["{0} wins with the lowest total.", "{0} wins with the lowest total."],
-        "share": ["{0} share the win with the lowest total.", "{0} share the win with the lowest total."],
-        "their": ["{0}’s train", "{0}’s train"],
-        "play": ["Play →", "Play →"],
-        "about": ["About Mexican Train and its rules", "About Mexican Train and its rules"]
+        "total": ["합계", "Total"],
+        "lowestWins": ["합계가 가장 낮은 사람이 이겨요.", "Lowest total wins."],
+        "wins": ["승자: {0} — 합계가 가장 낮아요.", "{0} wins with the lowest total."],
+        "share": ["공동 승자: {0} — 합계가 가장 낮아요.", "{0} share the win with the lowest total."],
+        "their": ["{0} 님의 열차", "{0}’s train"],
+        "play": ["플레이 →", "Play →"],
+        "about": ["멕시칸 트레인과 그 규칙에 대하여", "About Mexican Train and its rules"]
       },
       "pairGo": {
-        "title": ["Pair Go", "Pair Go"],
-        "offer": ["Pair Go: two teams of two on this device", "Pair Go: two teams of two on this device"],
-        "resume": ["Continue the Pair Go game", "Continue the Pair Go game"],
-        "lead": ["Go for four: two teams of two, Black and White, round one phone or tablet. The turns go round the table — Black's first player, White's first, Black's second, White's second — and partners may not talk. Or choose Several devices, and each plays on their own, with the site's Go programs in any seat you like. Nothing here is rated.", "Go for four: two teams of two, Black and White, round one phone or tablet. The turns go round the table — Black's first player, White's first, Black's second, White's second — and partners may not talk. Or choose Several devices, and each plays on their own, with the site's Go programs in any seat you like. Nothing here is rated."],
-        "teams": ["The two teams", "The two teams"],
+        "title": ["페어 바둑", "Pair Go"],
+        "offer": ["페어 바둑: 이 기기에서 2인 2팀", "Pair Go: two teams of two on this device"],
+        "resume": ["페어 바둑 이어하기", "Continue the Pair Go game"],
+        "lead": ["네 명이 하는 바둑이에요. 흑과 백 두 팀이 휴대폰이나 태블릿 하나를 둘러싸고 해요. 차례는 테이블을 돌아가요 — 흑의 첫 번째, 백의 첫 번째, 흑의 두 번째, 백의 두 번째 플레이어 — 그리고 파트너끼리는 말하면 안 돼요. 아니면 ‘여러 기기’를 골라 각자 자기 기기에서 할 수도 있고, 사이트의 바둑 프로그램을 원하는 자리에 앉힐 수 있어요. 여기서는 레이팅에 반영되지 않아요.", "Go for four: two teams of two, Black and White, round one phone or tablet. The turns go round the table — Black's first player, White's first, Black's second, White's second — and partners may not talk. Or choose Several devices, and each plays on their own, with the site's Go programs in any seat you like. Nothing here is rated."],
+        "teams": ["두 팀", "The two teams"],
         "seatLabel": {
           "by": 1,
           "is": {
-            "0": ["{0}, plays first", "{0}, plays first"],
-            "1": ["{0}, plays second", "{0}, plays second"],
-            "2": ["{0}, plays third", "{0}, plays third"],
-            "3": ["{0}, plays fourth", "{0}, plays fourth"]
+            "0": ["{0}, 첫 번째로 둬요", "{0}, plays first"],
+            "1": ["{0}, 두 번째로 둬요", "{0}, plays second"],
+            "2": ["{0}, 세 번째로 둬요", "{0}, plays third"],
+            "3": ["{0}, 네 번째로 둬요", "{0}, plays fourth"]
           }
         },
-        "size": ["Board", "Board"],
-        "start": ["Start", "Start"],
-        "pass": ["Pass", "Pass"],
-        "resign": ["Resign", "Resign"],
-        "confirmResign": ["Resign for {0}? The other team wins.", "Resign for {0}? The other team wins."],
-        "resignYes": ["Yes, resign", "Yes, resign"],
-        "again": ["Play again, same teams", "Play again, same teams"],
-        "noTalking": ["Partners play in turn and may not talk.", "Partners play in turn and may not talk."],
-        "passed": ["{0} passed. Another pass now ends the game, and the board is counted.", "{0} passed. Another pass now ends the game, and the board is counted."],
-        "counted": ["Two passes in a row: the board is counted, stones and walled-in ground.", "Two passes in a row: the board is counted, stones and walled-in ground."],
-        "kept": ["Kept in this browser: leave and come back, and it is here.", "Kept in this browser: leave and come back, and it is here."],
-        "idleDetail": ["Nothing has moved for a couple of minutes. Pair Go has no clock, so nothing is lost.", "Nothing has moved for a couple of minutes. Pair Go has no clock, so nothing is lost."],
-        "away": ["The Pair Go game is kept in this browser; come back to it whenever the table is ready.", "The Pair Go game is kept in this browser; come back to it whenever the table is ready."],
-        "card": ["Pair Go on this device", "Pair Go on this device"],
-        "about": ["About Go, its rules and its rated game for two →", "About Go, its rules and its rated game for two →"]
+        "size": ["판", "Board"],
+        "start": ["시작", "Start"],
+        "pass": ["패스", "Pass"],
+        "resign": ["기권", "Resign"],
+        "confirmResign": ["{0} 쪽이 기권할까요? 상대 팀이 이겨요.", "Shall {0} resign? The other team wins."],
+        "resignYes": ["네, 기권", "Yes, resign"],
+        "again": ["같은 팀으로 다시 하기", "Play again, same teams"],
+        "noTalking": ["파트너끼리 번갈아 두며, 말하면 안 돼요.", "Partners play in turn and may not talk."],
+        "passed": ["{0}: 패스했어요. 지금 한 번 더 패스하면 게임이 끝나고 판을 계가해요.", "{0} passed. Another pass now ends the game, and the board is counted."],
+        "counted": ["연속 두 번 패스: 판을 계가해요. 돌과 에워싼 집을 함께 세어요.", "Two passes in a row: the board is counted. Stones and walled-in ground are counted together."],
+        "kept": ["이 브라우저에 보관돼요. 나갔다가 돌아와도 그대로 있어요.", "Kept in this browser: leave and come back, and it is here."],
+        "idleDetail": ["몇 분 동안 아무 움직임이 없었어요. 페어 바둑에는 시계가 없으니 잃는 것은 없어요.", "Nothing has moved for a couple of minutes. Pair Go has no clock, so nothing is lost."],
+        "away": ["페어 바둑 게임은 이 브라우저에 보관돼요. 테이블이 준비되면 언제든 돌아오세요.", "The Pair Go game is kept in this browser; come back to it whenever the table is ready."],
+        "card": ["이 기기의 페어 바둑", "Pair Go on this device"],
+        "about": ["바둑, 그 규칙과 두 명이 하는 레이팅 게임에 대하여 →", "About Go, its rules and its rated game for two →"]
       },
       "blocks": {
-        "title": ["Block Five for four", "Block Five for four"],
-        "offer": ["Pass and play: 4 players on this device", "Pass and play: 4 players on this device"],
-        "resume": ["Continue the Block Five game for four", "Continue the Block Five game for four"],
-        "lead": ["A different game from Block Five for two: four people round one phone or tablet, a corner each, each laying their own twenty-one shapes of one to five squares. Every new piece must touch one of your own at a corner and never along a side. When nobody can lay another piece, the most squares covered wins. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated.", "A different game from Block Five for two: four people round one phone or tablet, a corner each, each laying their own twenty-one shapes of one to five squares. Every new piece must touch one of your own at a corner and never along a side. When nobody can lay another piece, the most squares covered wins. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
-        "names": ["The four players, a corner each", "The four players, a corner each"],
-        "start": ["Start", "Start"],
-        "preview": ["Each player starts from the corner in their colour.", "Each player starts from the corner in their colour."],
-        "tray": ["Your pieces", "Your pieces"],
-        "how": ["Choose a piece, turn or flip it, then tap where it goes. Tap it again to lay it.", "Choose a piece, turn or flip it, then tap where it goes. Tap it again to lay it."],
-        "keys": ["Keys: R turns, F flips.", "Keys: R turns, F flips."],
+        "title": ["네 명이 하는 블록 오목", "Block Five for four"],
+        "offer": ["한 기기로 같이 하기: 이 기기에서 4명", "Pass and play: 4 players on this device"],
+        "resume": ["네 명이 하는 블록 오목 이어하기", "Continue the Block Five game for four"],
+        "lead": ["두 명이 하는 블록 오목과는 다른 게임이에요. 휴대폰이나 태블릿 하나를 둘러싸고 네 명이 모서리 하나씩 차지하고, 각자 한 칸에서 다섯 칸까지로 이루어진 조각 스물한 개를 놓아요. 새 조각은 반드시 내 조각의 모서리에 닿아야 하고, 변으로 닿으면 안 돼요. 아무도 더 놓을 수 없을 때, 가장 많은 칸을 덮은 사람이 이겨요. 내 차례를 마친 뒤 기기를 넘기세요 — 아니면 ‘여러 기기’를 골라 각자 자기 기기에서 할 수도 있어요. 여기서는 레이팅에 반영되지 않아요.", "A different game from Block Five for two: four people round one phone or tablet, a corner each, each laying their own twenty-one pieces made of one to five squares. Every new piece must touch one of your own at a corner and never along a side. When nobody can lay another piece, the most squares covered wins. Finish your turn, then pass the device on — or choose Several devices, and each plays on their own. Nothing here is rated."],
+        "names": ["플레이어 네 명, 모서리 하나씩", "Four players, a corner each"],
+        "start": ["시작", "Start"],
+        "preview": ["각 플레이어는 자기 색의 모서리에서 시작해요.", "Each player starts from the corner in their colour."],
+        "tray": ["내 조각", "Your pieces"],
+        "how": ["조각을 고르고, 돌리거나 뒤집은 뒤, 놓을 곳을 누르세요. 다시 누르면 놓아요.", "Choose a piece, turn or flip it, then tap where it goes. Tap it again to lay it."],
+        "keys": ["키: R은 회전, F는 뒤집기.", "Keys: R turns, F flips."],
         "refusals": {
-          "over": ["The game is over.", "The game is over."],
-          "used": ["That piece is already on the board.", "That piece is already on the board."],
-          "offBoard": ["It does not fit on the board there.", "It does not fit on the board there."],
-          "taken": ["Part of it would cover a square already taken.", "Part of it would cover a square already taken."],
-          "sideTouch": ["It would touch one of your own pieces along a side.", "It would touch one of your own pieces along a side."],
-          "firstCorner": ["Your first piece must cover your own corner square.", "Your first piece must cover your own corner square."],
-          "noCorner": ["It must touch one of your own pieces corner to corner.", "It must touch one of your own pieces corner to corner."]
+          "over": ["게임이 끝났어요.", "The game is over."],
+          "used": ["그 조각은 이미 판에 있어요.", "That piece is already on the board."],
+          "offBoard": ["거기에 놓으면 판에 들어가지 않아요.", "Placed there it does not fit on the board."],
+          "taken": ["일부가 이미 차지된 칸을 덮게 돼요.", "Part of it would cover a square already taken."],
+          "sideTouch": ["내 조각과 변으로 닿게 돼요.", "It would touch one of your own pieces along a side."],
+          "firstCorner": ["첫 조각은 내 모서리 칸을 덮어야 해요.", "Your first piece must cover your own corner square."],
+          "noCorner": ["내 조각과 모서리끼리 닿아야 해요.", "It must touch one of your own pieces corner to corner."]
         },
-        "out": ["Out", "Out"],
-        "sittingOut": ["Passing for the rest of the game, with no piece that fits: {0}.", "Passing for the rest of the game, with no piece that fits: {0}."],
+        "out": ["탈락", "Out"],
+        "sittingOut": ["맞는 조각이 없어서 남은 게임 동안 패스해요: {0}.", "No piece fits, so passing for the rest of the game: {0}."],
         "squares": {
           "by": 0,
           "is": {
-            "1": ["1 square", "1 square"]
+            "1": ["칸 1개", "1 square"]
           },
-          "other": ["{0} squares", "{0} squares"]
+          "other": ["칸 {0}개", "{0} squares"]
         },
-        "piecesLeft": ["{0} left", "{0} left"],
-        "won": ["{0} wins, with {1} squares covered.", "{0} wins, with {1} squares covered."],
-        "shared": ["{0} share the win, with {1} squares each.", "{0} share the win, with {1} squares each."],
-        "ended": ["Nobody can lay another piece: the game is over, and the squares are counted.", "Nobody can lay another piece: the game is over, and the squares are counted."],
-        "again": ["Play again, same table", "Play again, same table"],
-        "kept": ["Kept in this browser: leave and come back, and it is here.", "Kept in this browser: leave and come back, and it is here."],
-        "idleDetail": ["Nothing has been laid at this table for a couple of minutes. There is no clock here; the game simply waits.", "Nothing has been laid at this table for a couple of minutes. There is no clock here; the game simply waits."],
-        "idleKept": ["This game is kept in this browser. It will be here when you come back.", "This game is kept in this browser. It will be here when you come back."],
-        "card": ["Pass and play on this device", "Pass and play on this device"],
-        "about": ["About Block Five, its rules and its rated game for two", "About Block Five, its rules and its rated game for two"]
+        "piecesLeft": ["{0}개 남음", "{0} left"],
+        "won": ["승자: {0} — 칸 {1}개를 덮었어요.", "{0} wins, with {1} squares covered."],
+        "shared": ["공동 승자: {0} — 각 칸 {1}개.", "{0} share the win, with {1} squares each."],
+        "ended": ["아무도 더 놓을 수 없어요. 게임이 끝나고 칸을 세어요.", "Nobody can lay another piece. The game is over and the squares are counted."],
+        "again": ["같은 테이블로 다시 하기", "Play again, same table"],
+        "kept": ["이 브라우저에 보관돼요. 나갔다가 돌아와도 그대로 있어요.", "Kept in this browser: leave and come back, and it is here."],
+        "idleDetail": ["몇 분 동안 이 테이블에서 아무것도 놓이지 않았어요. 여기에는 시계가 없어서 게임은 그냥 기다려요.", "Nothing has been laid at this table for a couple of minutes. There is no clock here; the game simply waits."],
+        "idleKept": ["이 게임은 이 브라우저에 보관돼요. 돌아오면 여기 있을 거예요.", "This game is kept in this browser. It will be here when you come back."],
+        "card": ["한 기기로 같이 하기 (이 기기)", "Pass and play (this device)"],
+        "about": ["블록 오목, 그 규칙과 두 명이 하는 레이팅 게임에 대하여", "About Block Five, its rules and its rated game for two"]
       },
       "kept": {
-        "title": ["From your history", "From your history"],
-        "going": ["Still going. Carry on with it on this device, where you left it.", "Still going. Carry on with it on this device, where you left it."],
-        "over": ["Finished. Open it on this device to see the table as it ended.", "Finished. Open it on this device to see the table as it ended."],
-        "left": ["Put away before it ended. Open it on this device to carry on from where it stopped.", "Put away before it ended. Open it on this device to carry on from where it stopped."],
-        "carryOn": ["Carry on here", "Carry on here"],
-        "look": ["Open the finished game", "Open the finished game"],
-        "opening": ["Opening…", "Opening…"],
-        "retired": ["Played on a version of this game that has since changed, so the table cannot be opened again. Who played and how it ended is kept here.", "Played on a version of this game that has since changed, so the table cannot be opened again. Who played and how it ended is kept here."],
-        "unreadable": ["This device cannot open that game. It may have been kept by an older version of the site.", "This device cannot open that game. It may have been kept by an older version of the site."],
-        "replaces": ["A game of this kind already going on this device stays in your history, and can be opened from there again.", "A game of this kind already going on this device stays in your history, and can be opened from there again."],
-        "back": ["Your history", "Your history"],
+        "title": ["내 기록에서", "From your history"],
+        "going": ["아직 진행 중이에요. 이 기기에서, 두던 곳부터 이어서 하세요.", "Still going. Carry on with it on this device, where you left it."],
+        "over": ["끝났어요. 이 기기에서 열면 끝난 모습의 테이블을 볼 수 있어요.", "Finished. Open it on this device to see the table as it ended."],
+        "left": ["끝나기 전에 치워 뒀어요. 이 기기에서 열면 멈춘 곳부터 이어서 할 수 있어요.", "Put away before it ended. Open it on this device to carry on from where it stopped."],
+        "carryOn": ["여기서 이어하기", "Carry on here"],
+        "look": ["끝난 게임 열기", "Open the finished game"],
+        "opening": ["여는 중…", "Opening…"],
+        "retired": ["그 뒤에 바뀐 버전의 게임으로 플레이해서 테이블을 다시 열 수 없어요. 누가 했고 어떻게 끝났는지는 여기에 남아 있어요.", "Played on a version of this game that has since changed, so the table cannot be opened again. Who played and how it ended is kept here."],
+        "unreadable": ["이 기기에서는 그 게임을 열 수 없어요. 사이트의 이전 버전이 보관한 것일 수 있어요.", "This device cannot open that game. It may have been kept by an older version of the site."],
+        "replaces": ["이 기기에서 이미 진행 중인 같은 종류의 게임은 내 기록에 남아 있으며, 거기서 다시 열 수 있어요.", "A game of this kind already going on this device stays in your history, and can be opened from there again."],
+        "back": ["내 기록", "Your history"],
         "theirs": {
-          "title": ["From a player's history", "From a player's history"],
-          "whose": ["Kept in the history of", "Kept in the history of"],
-          "lead": ["Played on their device and kept in their history. Who sat where, and how it ended.", "Played on their device and kept in their history. Who sat where, and how it ended."],
-          "back": ["Their games", "Their games"]
+          "title": ["플레이어의 기록에서", "From a player's history"],
+          "whose": ["기록 주인", "Kept in the history of"],
+          "lead": ["그 사람의 기기에서 플레이해 그 사람의 기록에 보관되었어요. 누가 어디에 앉았고 어떻게 끝났는지 볼 수 있어요.", "Played on their device and kept in their history. Who sat where, and how it ended."],
+          "back": ["그 사람의 게임", "Their games"]
         }
       },
       "cardTable": {
-        "howMany": ["How many are playing?", "How many are playing?"],
-        "length": ["How long", "How long"],
-        "seats": ["Who sits where", "Who sits where"],
-        "person": ["Person", "Person"],
-        "computer": ["Computer", "Computer"],
-        "onePerson": ["Every table needs a person: at least one seat is yours.", "Every table needs a person: at least one seat is yours."],
-        "start": ["Start", "Start"],
-        "kept": ["Kept in this browser: leave and come back, and it is here.", "Kept in this browser: leave and come back, and it is here."],
-        "passTo": ["Pass the device to {0}", "Pass the device to {0}"],
-        "passNote": ["Nobody's cards are shown until they have it.", "Nobody's cards are shown until they have it."],
-        "ready": ["I am {0}: show my cards", "I am {0}: show my cards"],
-        "yourHand": ["Your hand", "Your hand"],
-        "handOf": ["{0}'s hand", "{0}'s hand"],
-        "thinking": ["{0} is thinking…", "{0} is thinking…"],
-        "over": ["Game over", "Game over"],
-        "won": ["{0} won.", "{0} won."],
-        "again": ["Play again, same table", "Play again, same table"],
-        "keepTurning": ["Keep turning", "Keep turning"],
-        "stopTurning": ["Stop turning", "Stop turning"],
-        "soundOn": ["Card sound on", "Card sound on"],
-        "soundOff": ["Card sound off", "Card sound off"],
+        "howMany": ["몇 명이 하나요?", "How many are playing?"],
+        "length": ["길이", "How long"],
+        "seats": ["누가 어디에 앉나요", "Who sits where"],
+        "person": ["사람", "Person"],
+        "computer": ["컴퓨터", "Computer"],
+        "onePerson": ["모든 테이블에는 사람이 필요해요. 적어도 한 자리는 내 자리예요.", "Every table needs a person: at least one seat is yours."],
+        "start": ["시작", "Start"],
+        "kept": ["이 브라우저에 보관돼요. 나갔다가 돌아와도 그대로 있어요.", "Kept in this browser: leave and come back, and it is here."],
+        "passTo": ["기기를 넘길 사람: {0}", "Pass the device to {0}"],
+        "passNote": ["받을 때까지 아무의 카드도 보이지 않아요.", "Nobody's cards are shown until they have it."],
+        "ready": ["{0}: 나예요, 내 카드 보기", "I am {0}: show my cards"],
+        "yourHand": ["내 패", "Your hand"],
+        "handOf": ["{0} 님의 패", "{0}'s hand"],
+        "thinking": ["{0}: 생각 중…", "{0} is thinking…"],
+        "over": ["게임 끝", "Game over"],
+        "won": ["승자: {0}", "{0} won."],
+        "again": ["같은 테이블로 다시 하기", "Play again, same table"],
+        "keepTurning": ["계속 뒤집기", "Keep turning"],
+        "stopTurning": ["뒤집기 멈춤", "Stop turning"],
+        "soundOn": ["카드 소리 켜짐", "Card sound on"],
+        "soundOff": ["카드 소리 꺼짐", "Card sound off"],
         "cards": {
           "by": 0,
           "is": {
-            "1": ["1 card", "1 card"]
+            "1": ["카드 1장", "1 card"]
           },
-          "other": ["{0} cards", "{0} cards"]
+          "other": ["카드 {0}장", "{0} cards"]
         },
-        "computerTag": ["computer", "computer"],
-        "scores": ["Scores", "Scores"],
-        "lead": ["{0} round one phone or tablet: a person or a computer in every seat. Nothing here is rated or kept anywhere but this browser.", "{0} round one phone or tablet: a person or a computer in every seat. Nothing here is rated or kept anywhere but this browser."],
-        "play": ["Play →", "Play →"],
-        "card": ["Cards on this device", "Cards on this device"],
-        "about": ["About {0}, its rules and its family", "About {0}, its rules and its family"],
-        "idleDetail": ["Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
-        "idleKept": ["This game is kept in this browser. It will be here when you come back.", "This game is kept in this browser. It will be here when you come back."]
+        "computerTag": ["컴퓨터", "computer"],
+        "scores": ["점수", "Scores"],
+        "lead": ["{0} 게임은 휴대폰이나 태블릿 하나를 둘러싸고 해요. 모든 자리에 사람이나 컴퓨터가 앉아요. 여기서는 레이팅에 반영되지 않으며, 이 브라우저 말고는 어디에도 보관되지 않아요.", "The {0} game is played round one phone or tablet: a person or a computer in every seat. Nothing here is rated or kept anywhere but this browser."],
+        "play": ["플레이 →", "Play →"],
+        "card": ["이 기기의 카드", "Cards on this device"],
+        "about": ["{0}, 그 규칙과 계열에 대하여", "About {0}, its rules and its family"],
+        "idleDetail": ["몇 분 동안 이 테이블에서 아무 움직임이 없었어요. 여기에는 시계가 없어서 게임은 그냥 기다려요.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
+        "idleKept": ["이 게임은 이 브라우저에 보관돼요. 돌아오면 여기 있을 거예요.", "This game is kept in this browser. It will be here when you come back."]
       },
       "online": {
-        "where": ["Where are you playing?", "Where are you playing?"],
-        "here": ["This device", "This device"],
-        "several": ["Several devices", "Several devices"],
-        "hereNote": ["Pass one phone or tablet round the table.", "Pass one phone or tablet round the table."],
-        "severalNote": ["Each player on their own phone or computer. Invite a buddy, send a link, or give a seat to a computer.", "Each player on their own phone or computer. Invite a buddy, send a link, or give a seat to a computer."],
-        "seats": ["Who sits where", "Who sits where"],
-        "you": ["You", "You"],
-        "link": ["Anyone with the link", "Anyone with the link"],
-        "computer": ["Computer", "Computer"],
+        "where": ["어디에서 플레이하나요?", "Where are you playing?"],
+        "here": ["이 기기", "This device"],
+        "several": ["여러 기기", "Several devices"],
+        "hereNote": ["휴대폰이나 태블릿 하나를 테이블 둘레로 돌려요.", "Pass one phone or tablet round the table."],
+        "severalNote": ["각자 자기 휴대폰이나 컴퓨터에서 해요. 친구를 초대하거나, 링크를 보내거나, 자리를 컴퓨터에 맡기세요.", "Each player on their own phone or computer. Invite a buddy, send a link, or give a seat to a computer."],
+        "seats": ["누가 어디에 앉나요", "Who sits where"],
+        "you": ["나", "You"],
+        "link": ["링크를 가진 누구나", "Anyone with the link"],
+        "computer": ["컴퓨터", "Computer"],
         "computerLabel": {
           "by": 0,
           "is": {
-            "Computer": ["Computer", "Computer"]
+            "Computer": ["컴퓨터", "Computer"]
           },
-          "other": ["Computer: {0}", "Computer: {0}"]
+          "other": ["컴퓨터: {0}", "Computer: {0}"]
         },
-        "buddyLabel": ["Buddy: {0}", "Buddy: {0}"],
+        "buddyLabel": ["친구: {0}", "Buddy: {0}"],
         "keptNote": {
           "by": 0,
           "is": {
-            "true": ["Kept on the site: it waits on everybody's My games, and nothing here is rated.", "Kept on the site: it waits on everybody's My games, and nothing here is rated."],
-            "false": ["Add buddies first: a member under 13 fills the other seats with people from their own buddy list.", "Add buddies first: a member under 13 fills the other seats with people from their own buddy list."]
+            "true": ["사이트에 보관돼요. 모두의 ‘내 게임’에서 기다리며, 여기서는 레이팅에 반영되지 않아요.", "Kept on the site: it waits on everybody's My games, and nothing here is rated."],
+            "false": ["먼저 친구를 추가하세요. 만 13세 미만 회원은 나머지 자리를 자기 친구 목록의 사람들로 채워요.", "Add buddies first: a member under 13 fills the other seats with people from their own buddy list."]
           },
-          "other": ["Kept on the site: it waits on everybody's My games, and nothing here is rated.", "Kept on the site: it waits on everybody's My games, and nothing here is rated."]
+          "other": ["사이트에 보관돼요. 모두의 ‘내 게임’에서 기다리며, 여기서는 레이팅에 반영되지 않아요.", "Kept on the site: it waits on everybody's My games, and nothing here is rated."]
         },
-        "start": ["Start online game", "Start online game"],
-        "starting": ["Starting…", "Starting…"],
-        "couldNotStart": ["The game could not be started.", "The game could not be started."],
-        "tenkaLead": ["Tenka for two to six people round one phone or tablet: take the world a territory at a time, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated.", "Tenka for two to six people round one phone or tablet: take the world a territory at a time, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
-        "trainLead": ["Mexican Train for two to eight round one phone or tablet, with a computer in any seat you like. Hands are secret: the table covers yours between turns. Or choose Several devices, and each plays on their own, seeing only their own tiles. Nothing here is rated.", "Mexican Train for two to eight round one phone or tablet, with a computer in any seat you like. Hands are secret: the table covers yours between turns. Or choose Several devices, and each plays on their own, seeing only their own tiles. Nothing here is rated."],
-        "title": ["Online table", "Online table"],
-        "lead": ["Each player on their own device. Only the seat whose turn it is can move; everybody else sees it arrive.", "Each player on their own device. Only the seat whose turn it is can move; everybody else sees it arrive."],
-        "seatsHeading": ["Players", "Players"],
-        "yours": ["(you)", "(you)"],
-        "openSeat": ["Open seat", "Open seat"],
-        "openNote": ["Waiting for somebody to open its link.", "Waiting for somebody to open its link."],
-        "computerSeat": ["Computer", "Computer"],
-        "yourTurn": ["Your turn.", "Your turn."],
-        "waitingOn": ["Waiting on {0}.", "Waiting on {0}."],
-        "waitingOpen": ["Waiting for somebody to take the open seat.", "Waiting for somebody to take the open seat."],
-        "sending": ["Sending…", "Sending…"],
-        "computerThinking": ["{0} is thinking, in this browser…", "{0} is thinking, in this browser…"],
-        "sendLink": ["Send this link to whoever you want in the open seat. Whoever opens it, signed in, takes it.", "Send this link to whoever you want in the open seat. Whoever opens it, signed in, takes it."],
-        "linkMessage": ["Sit at my table of {0}: {1}", "Sit at my table of {0}: {1}"],
-        "leave": ["Leave the table", "Leave the table"],
-        "leaveConfirm": ["Leave? Your seat opens for somebody else.", "Leave? Your seat opens for somebody else."],
-        "leaveYes": ["Yes, leave", "Yes, leave"],
-        "end": ["End the table", "End the table"],
-        "endConfirm": ["End the table for everybody, with nobody winning?", "End the table for everybody, with nobody winning?"],
-        "endYes": ["Yes, end it", "Yes, end it"],
-        "keep": ["Keep playing", "Keep playing"],
+        "start": ["온라인 게임 시작", "Start online game"],
+        "starting": ["시작하는 중…", "Starting…"],
+        "couldNotStart": ["게임을 시작할 수 없었어요.", "The game could not be started."],
+        "tenkaLead": ["Tenka는 휴대폰이나 태블릿 하나를 둘러싸고 2~6명이 해요. 영토를 하나씩 차지하며 세계를 넓혀 가고, 내 차례를 마치면 기기를 넘기세요 — 아니면 ‘여러 기기’를 골라 각자 자기 기기에서 할 수도 있어요. 여기서는 레이팅에 반영되지 않아요.", "Tenka for two to six people round one phone or tablet: take territories one at a time to widen your hold on the world, and when your turn ends pass the device on — or choose Several devices, and each plays on their own. Nothing here is rated."],
+        "trainLead": ["멕시칸 트레인은 휴대폰이나 태블릿 하나를 둘러싸고 2~8명이 하며, 원하는 자리에 컴퓨터를 앉힐 수 있어요. 패는 비밀이라서, 차례 사이에 테이블이 내 패를 가려요. 아니면 ‘여러 기기’를 골라 각자 자기 기기에서 할 수도 있고, 그러면 자기 타일만 봐요. 여기서는 레이팅에 반영되지 않아요.", "Mexican Train for two to eight round one phone or tablet, with a computer in any seat you like. Hands are secret: the table covers yours between turns. Or choose Several devices, and each plays on their own, seeing only their own tiles. Nothing here is rated."],
+        "title": ["온라인 테이블", "Online table"],
+        "lead": ["각자 자기 기기에서 해요. 차례가 된 자리만 움직일 수 있고, 다른 사람들은 그것이 도착하는 것을 봐요.", "Each player on their own device. Only the seat whose turn it is can move; everybody else sees it arrive."],
+        "seatsHeading": ["플레이어", "Players"],
+        "yours": ["(나)", "(you)"],
+        "openSeat": ["빈 자리", "Open seat"],
+        "openNote": ["누군가 링크를 열기를 기다리는 중이에요.", "Waiting for somebody to open its link."],
+        "computerSeat": ["컴퓨터", "Computer"],
+        "yourTurn": ["내 차례예요.", "Your turn."],
+        "waitingOn": ["기다리는 중: {0}", "Waiting on {0}."],
+        "waitingOpen": ["누군가 빈 자리에 앉기를 기다리는 중이에요.", "Waiting for somebody to take the open seat."],
+        "sending": ["보내는 중…", "Sending…"],
+        "computerThinking": ["{0}: 이 브라우저에서 생각 중…", "{0} is thinking, in this browser…"],
+        "sendLink": ["빈 자리에 앉히고 싶은 사람에게 이 링크를 보내세요. 로그인한 상태로 링크를 여는 사람이 그 자리에 앉아요.", "Send this link to whoever you want in the open seat. Whoever opens it, signed in, takes it."],
+        "linkMessage": ["내 {0} 테이블에 앉으세요: {1}", "Sit at my table of {0}: {1}"],
+        "leave": ["테이블 나가기", "Leave the table"],
+        "leaveConfirm": ["나갈까요? 내 자리는 다른 사람을 위해 비워져요.", "Leave? Your seat opens for somebody else."],
+        "leaveYes": ["네, 나갈게요", "Yes, leave"],
+        "end": ["테이블 끝내기", "End the table"],
+        "endConfirm": ["승자 없이 모두를 위해 테이블을 끝낼까요?", "End the table for everybody, with nobody winning?"],
+        "endYes": ["네, 끝내요", "Yes, end it"],
+        "keep": ["계속하기", "Keep playing"],
         "ended": {
           "by": 0,
           "is": {
-            "null": ["This table was ended. Nobody won.", "This table was ended. Nobody won."]
+            "null": ["이 테이블은 끝났어요. 승자는 없어요.", "This table was ended. Nobody won."]
           },
-          "other": ["{0} ended this table. Nobody won.", "{0} ended this table. Nobody won."]
+          "other": ["{0} 님이 이 테이블을 끝냈어요. 승자는 없어요.", "{0} ended this table. Nobody won."]
         },
-        "idleDetail": ["It is your turn and nothing has happened for a couple of minutes. There is no clock at this table; it simply waits for you.", "It is your turn and nothing has happened for a couple of minutes. There is no clock at this table; it simply waits for you."],
-        "idleKept": ["This table is kept on the site. It is on My games whenever you come back.", "This table is kept on the site. It is on My games whenever you come back."],
-        "paused": ["Stopped checking for moves while nothing was happening. Tap anywhere to check again.", "Stopped checking for moves while nothing was happening. Tap anywhere to check again."],
-        "full": ["That seat was taken before you opened its link.", "That seat was taken before you opened its link."],
-        "over": ["That table is over.", "That table is over."],
-        "refused": ["You could not take that seat:", "You could not take that seat:"],
-        "about": ["About the game and its rules", "About the game and its rules"],
-        "myHeading": ["Online tables", "Online tables"],
-        "myHint": ["Party games on several devices. Your move first.", "Party games on several devices. Your move first."],
-        "myFinishedHeading": ["Finished tables", "Finished tables"],
-        "myFinishedHint": ["The newest twenty party tables you sat at.", "The newest twenty party tables you sat at."],
-        "myYourMove": ["Your move", "Your move"],
-        "myTheirMove": ["{0}’s move", "{0}’s move"],
-        "myOpen": ["Waiting for the open seat", "Waiting for the open seat"],
-        "myNone": ["No online tables.", "No online tables."],
-        "myNoneFinished": ["No tables finished yet.", "No tables finished yet."],
-        "myFind": ["Find a party game", "Find a party game"],
-        "myOpenTable": ["Open", "Open"],
-        "myRetired": ["Started on an older version of the game: it cannot be played on", "Started on an older version of the game: it cannot be played on"],
-        "myLook": ["Look", "Look"],
+        "idleDetail": ["내 차례인데 몇 분 동안 아무 일도 없었어요. 이 테이블에는 시계가 없어서, 내가 올 때까지 그냥 기다려요.", "It is your turn and nothing has happened for a couple of minutes. There is no clock at this table; it simply waits for you."],
+        "idleKept": ["이 테이블은 사이트에 보관돼요. 돌아오면 언제든 ‘내 게임’에 있어요.", "This table is kept on the site. It is on My games whenever you come back."],
+        "paused": ["아무 일도 없는 동안에는 수 확인을 멈췄어요. 아무 곳이나 누르면 다시 확인해요.", "Stopped checking for moves while nothing was happening. Tap anywhere to check again."],
+        "full": ["그 링크를 열기 전에 그 자리가 이미 찼어요.", "That seat was taken before you opened its link."],
+        "over": ["그 테이블은 끝났어요.", "That table is over."],
+        "refused": ["그 자리에 앉을 수 없었어요:", "You could not take that seat:"],
+        "about": ["게임과 그 규칙에 대하여", "About the game and its rules"],
+        "myHeading": ["온라인 테이블", "Online tables"],
+        "myHint": ["여러 기기로 하는 파티 게임이에요. 내 차례가 먼저 나와요.", "Party games on several devices. Your move first."],
+        "myFinishedHeading": ["끝난 테이블", "Finished tables"],
+        "myFinishedHint": ["내가 앉았던 가장 최근 파티 테이블 스무 개예요.", "The newest twenty party tables you sat at."],
+        "myYourMove": ["내 차례", "Your move"],
+        "myTheirMove": ["{0} 님의 차례", "{0}’s move"],
+        "myOpen": ["빈 자리를 기다리는 중", "Waiting for the open seat"],
+        "myNone": ["온라인 테이블이 없어요.", "No online tables."],
+        "myNoneFinished": ["끝난 테이블이 아직 없어요.", "No tables finished yet."],
+        "myFind": ["파티 게임 찾기", "Find a party game"],
+        "myOpenTable": ["열기", "Open"],
+        "myRetired": ["게임의 이전 버전에서 시작해서 이어서 할 수 없어요", "Started on an older version of the game: it cannot be played on"],
+        "myLook": ["보기", "Look"],
         "result": {
-          "won": ["You won.", "You won."],
-          "shared": ["You shared the win.", "You shared the win."],
-          "lost": ["Somebody else won.", "Somebody else won."],
-          "ended": ["Ended, nobody won.", "Ended, nobody won."]
+          "won": ["내가 이겼어요.", "You won."],
+          "shared": ["공동 승리했어요.", "You shared the win."],
+          "lost": ["다른 사람이 이겼어요.", "Somebody else won."],
+          "ended": ["끝났어요. 승자는 없어요.", "Ended, nobody won."]
         }
       }
     }

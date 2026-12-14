@@ -2,114 +2,114 @@
   "party": {
     "copy": {
       "saveTheCharacter": {
-        "label": ["Save the Character", "Save the Character"],
-        "tagline": ["Draw one line to shelter him, let go, and keep him safe from the bees and the rocks for three seconds.", "Draw one line to shelter him, let go, and keep him safe from the bees and the rocks for three seconds."],
-        "origin": ["A kind of small physics game that fills phones: draw a shape, let it fall, and see whether it holds. The rules here are our own, on the Karakuri package's physics, with bees, rocks and a line, all drawn in code. Nobody owns the idea.", "A kind of small physics game that fills phones: draw a shape, let it fall, and see whether it holds. The rules here are our own, on the Karakuri package's physics, with bees, rocks and a line, all drawn in code. Nobody owns the idea."],
+        "label": ["캐릭터를 구해라", "Save the Character"],
+        "tagline": ["선을 하나 그어 그를 지켜 주세요. 손을 떼고, 벌과 돌로부터 3초 동안 그를 안전하게 지키세요.", "Draw one line to shelter him, let go, and keep him safe from the bees and the rocks for three seconds."],
+        "origin": ["휴대폰에 가득한 작은 물리 게임의 한 종류예요. 모양을 그리고, 떨어뜨리고, 버티는지 지켜봐요. 여기 규칙은 우리가 만든 것으로, Karakuri 패키지의 물리 엔진 위에서 돌아가요. 벌, 돌, 선은 모두 코드로 그렸어요. 아이디어는 누구의 소유도 아니에요.", "A kind of small physics game that fills phones: draw a shape, let it fall, and see whether it holds. The rules here are our own, on the Karakuri package's physics, with bees, rocks and a line, all drawn in code. Nobody owns the idea."],
         "rules": [
-          ["Before you let go, nothing moves. Put a finger down and drag to draw one line. It uses ink, shown by the bar at the foot of the board; when the ink is gone the line stops. A line shorter than a thumb is thrown away and you draw again.", "Before you let go, nothing moves. Put a finger down and drag to draw one line. It uses ink, shown by the bar at the foot of the board; when the ink is gone the line stops. A line shorter than a thumb is thrown away and you draw again."],
-          ["When you let go, the line becomes a solid body and falls under gravity, landing on the ledges and on the character, and the danger starts.", "When you let go, the line becomes a solid body and falls under gravity, landing on the ledges and on the character, and the danger starts."],
-          ["Bees fly straight at the character and go over or round whatever blocks them. Rocks fall from the marks at the top and bounce off the line.", "Bees fly straight at the character and go over or round whatever blocks them. Rocks fall from the marks at the top and bounce off the line."],
-          ["Win: three seconds after you let go, with all the danger arrived, the character has not been touched and has not fallen off his ledge.", "Win: three seconds after you let go, with all the danger arrived, the character has not been touched and has not fallen off his ledge."],
-          ["Lose: a bee or a rock touches him, or he falls off. There is only one line; Restart gives you the same level to draw again.", "Lose: a bee or a rock touches him, or he falls off. There is only one line; Restart gives you the same level to draw again."]
+          ["손을 떼기 전에는 아무것도 움직이지 않아요. 손가락을 대고 드래그해서 선을 하나 그어요. 선은 잉크를 쓰고, 판 아래쪽의 막대에 남은 양이 보여요. 잉크가 다 떨어지면 선이 멈춰요. 엄지손가락보다 짧은 선은 버려지고 다시 그려요.", "Before you let go, nothing moves. Put a finger down and drag to draw one line. It uses ink, shown by the bar at the foot of the board; when the ink is gone the line stops. A line shorter than a thumb is thrown away and you draw again."],
+          ["손을 떼면 선이 단단한 물체가 되어 중력으로 떨어지고, 턱과 캐릭터 위에 내려앉아요. 그러면서 위험이 시작돼요.", "When you let go, the line becomes a solid body and falls under gravity, landing on the ledges and on the character, and the danger starts."],
+          ["벌은 캐릭터를 향해 곧장 날아오고, 가로막는 것은 넘거나 돌아가요. 돌은 위쪽의 표시에서 떨어지고 선에 부딪혀 튕겨요.", "Bees fly straight at the character and go over or round whatever blocks them. Rocks fall from the marks at the top and bounce off the line."],
+          ["승리: 손을 뗀 지 3초 뒤, 모든 위험이 온 상태에서 캐릭터가 벌이나 돌에 닿지 않았고 턱에서 떨어지지도 않았어요.", "Win: three seconds after you let go, with all the danger arrived, the character has not been touched by a bee or a rock and has not fallen off his ledge."],
+          ["패배: 벌이나 돌이 그에게 닿거나, 그가 떨어져요. 선은 하나뿐이에요. 다시 시작을 누르면 같은 레벨을 다시 그릴 수 있어요.", "Lose: a bee or a rock touches him, or he falls off. There is only one line; Restart gives you the same level to draw again."]
         ],
-        "board": ["Five levels, from bees along the ground to a small ledge with no floor under it. A line that closes in round him on the side the danger comes from wins; a line over his head does not stop bees from the side.", "Five levels, from bees along the ground to a small ledge with no floor under it. A line that closes in round him on the side the danger comes from wins; a line over his head does not stop bees from the side."],
-        "ask": "Awaiting translation."
+        "board": ["레벨은 다섯 개예요. 땅을 따라 날아오는 벌부터 바닥이 없는 작은 턱까지 있어요. 위험이 오는 쪽에서 그를 감싸듯 닫히는 선이 이겨요. 머리 위의 선은 옆에서 오는 벌을 막지 못해요.", "Five levels, from bees along the ground to a small ledge with no floor under it. A line that closes in round him on the side the danger comes from wins; a line over his head does not stop bees from the side."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "pinRescue": {
-        "label": ["Pin Rescue", "Pin Rescue"],
-        "tagline": ["Pull the pins in the right order: keep the hero out of the lava, and get him or the gold to the safe place.", "Pull the pins in the right order: keep the hero out of the lava, and get him or the gold to the safe place."],
-        "origin": ["A kind of small physics game of pins and puzzles: something rests on a pin, and what happens when you pull it is the game. The rules here are our own, on the Karakuri package's physics, with lava, water and stone made of particles. Nobody owns the idea.", "A kind of small physics game of pins and puzzles: something rests on a pin, and what happens when you pull it is the game. The rules here are our own, on the Karakuri package's physics, with lava, water and stone made of particles. Nobody owns the idea."],
+        "label": ["핀 구출", "Pin Rescue"],
+        "tagline": ["핀을 알맞은 순서로 뽑으세요. 영웅을 용암에서 떼어 놓고, 그나 금을 안전한 곳에 가져다 놓으세요.", "Pull the pins in the right order: keep the hero out of the lava, and get him or the gold to the safe place."],
+        "origin": ["핀과 퍼즐로 하는 작은 물리 게임의 한 종류예요. 무언가가 핀 위에 놓여 있고, 핀을 뽑았을 때 일어나는 일이 곧 게임이에요. 여기 규칙은 우리가 만든 것으로, Karakuri 패키지의 물리 엔진 위에서 돌아가요. 용암, 물, 돌은 입자로 만들어져요. 아이디어는 누구의 소유도 아니에요.", "A kind of small physics game of pins and puzzles: something rests on a pin, and what happens when you pull it is the game. The rules here are our own, on the Karakuri package's physics, with lava, water and stone made of particles. Nobody owns the idea."],
         "rules": [
-          ["A pin is a bar that slides out of the wall holding it. Tap a pin, or its ring, to pull it. Once pulled it stays out.", "A pin is a bar that slides out of the wall holding it. Tap a pin, or its ring, to pull it. Once pulled it stays out."],
-          ["Pulling a pin lets what rests on it fall: the hero, the gold, the lava, the water. The hero and the gold are discs that fall, roll and rest; lava and water are heaps of particles that fall and pour.", "Pulling a pin lets what rests on it fall: the hero, the gold, the lava, the water. The hero and the gold are discs that fall, roll and rest; lava and water are heaps of particles that fall and pour."],
-          ["Lava that touches the hero loses. So do spikes. Where the gold has to be saved, lava that touches the gold loses too.", "Lava that touches the hero loses. So do spikes. Where the gold has to be saved, lava that touches the gold loses too."],
-          ["Water that meets lava turns both to stone, which stays where it formed and is solid: the hero can stand on it.", "Water that meets lava turns both to stone, which stays where it formed and is solid: the hero can stand on it."],
-          ["Win: the hero (or the gold, in some levels) is at rest in the safe place, the green dashed box. Nothing is on a clock; wait for things to settle between pulls.", "Win: the hero (or the gold, in some levels) is at rest in the safe place, the green dashed box. Nothing is on a clock; wait for things to settle between pulls."]
+          ["핀은 그것을 붙잡고 있는 벽에서 빠져나오는 막대예요. 핀이나 그 고리를 탭해서 뽑아요. 한 번 뽑으면 그대로 빠져 있어요.", "A pin is a bar that slides out of the wall holding it. Tap a pin, or its ring, to pull it. Once pulled it stays out."],
+          ["핀을 뽑으면 그 위에 놓여 있던 것이 떨어져요. 영웅, 금, 용암, 물이에요. 영웅과 금은 떨어지고, 구르고, 멈추는 원반이에요. 용암과 물은 입자 더미라서 떨어지고 흘러내려요.", "Pulling a pin lets what rests on it fall: the hero, the gold, the lava, the water. The hero and the gold are discs that fall, roll and rest; lava and water are heaps of particles that fall and pour."],
+          ["용암이 영웅에게 닿으면 져요. 가시도 마찬가지예요. 금을 지켜야 하는 곳에서는 용암이 금에 닿아도 져요.", "Lava that touches the hero loses. So do spikes. Where the gold has to be saved, lava that touches the gold loses too."],
+          ["물이 용암과 만나면 둘 다 돌이 돼요. 돌은 생긴 자리에 그대로 있고 단단해서 영웅이 그 위에 설 수 있어요.", "Water that meets lava turns both to stone, which stays where it formed and is solid: the hero can stand on it."],
+          ["승리: 영웅(레벨에 따라 금)이 안전한 곳, 곧 초록색 점선 상자 안에서 멈춰 있어요. 시간제한은 없어요. 핀을 뽑는 사이에 물체들이 가라앉기를 기다리세요.", "Win: the hero (or the gold, in some levels) is at rest in the safe place, the green dashed box. Nothing is on a clock; wait for things to settle between pulls."]
         ],
-        "board": ["Five levels, with more pins and more ways to lose each time. Pull too soon (the hero's pin while the water is still falling) and he goes before the crust is made.", "Five levels, with more pins and more ways to lose each time. Pull too soon (the hero's pin while the water is still falling) and he goes before the crust is made."],
-        "ask": "Awaiting translation."
+        "board": ["레벨은 다섯 개이고, 갈수록 핀도 지는 방법도 많아져요. 너무 일찍 뽑으면(물이 아직 떨어지는 중에 영웅의 핀을 뽑으면) 껍질이 만들어지기 전에 영웅이 가 버려요.", "Five levels, with more pins and more ways to lose each time. Pull too soon (the hero's pin while the water is still falling) and he goes before the crust is made."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "nutsAndBolts": {
-        "label": ["Nuts and Bolts", "Nuts and Bolts"],
-        "tagline": ["Unscrew the plates in the right order: tap a free screw, and a plate with none left falls away.", "Unscrew the plates in the right order: tap a free screw, and a plate with none left falls away."],
-        "origin": ["A kind of small sorting-and-order puzzle: plates pinned in layers by screws, and the game is the order they come out in. The rules here are our own, and the fewest slots each level needs is worked out by a search, so every level can be won. Nobody owns the idea.", "A kind of small sorting-and-order puzzle: plates pinned in layers by screws, and the game is the order they come out in. The rules here are our own, and the fewest slots each level needs is worked out by a search, so every level can be won. Nobody owns the idea."],
+        "label": ["너트와 볼트", "Nuts and Bolts"],
+        "tagline": ["알맞은 순서로 판을 풀어내세요. 자유로운 나사를 탭하면, 나사가 하나도 남지 않은 판이 떨어져 나가요.", "Unscrew the plates in the right order: tap a free screw, and a plate with none left falls away."],
+        "origin": ["정리하고 순서를 맞추는 작은 퍼즐의 한 종류예요. 판들이 나사로 여러 겹 고정되어 있고, 나사를 빼는 순서가 곧 게임이에요. 여기 규칙은 우리가 만든 것이고, 각 레벨에 필요한 최소 슬롯 수는 탐색으로 구해서 모든 레벨을 이길 수 있어요. 아이디어는 누구의 소유도 아니에요.", "A kind of small sorting-and-order puzzle: plates pinned in layers by screws, and the game is the order they come out in. The rules here are our own, and the fewest slots each level needs is worked out by a search, so every level can be won. Nobody owns the idea."],
         "rules": [
-          ["Plates lie in layers, pinned to the board by two to five screws each. A plate on top hides the screws of the plates under it that it covers.", "Plates lie in layers, pinned to the board by two to five screws each. A plate on top hides the screws of the plates under it that it covers."],
-          ["Tap a screw that is showing to move it to a holding slot at the bottom. A covered screw cannot be tapped.", "Tap a screw that is showing to move it to a holding slot at the bottom. A covered screw cannot be tapped."],
-          ["A plate with no screw left falls off the board, and the screws it held leave their slots, so the slots they took are free again.", "A plate with no screw left falls off the board, and the screws it held leave their slots, so the slots they took are free again."],
-          ["Win: every plate has fallen. Lose: every holding slot is full and a plate is still on the board.", "Win: every plate has fallen. Lose: every holding slot is full and a plate is still on the board."],
-          ["Each level has exactly as many slots as the best order of play needs, so taking screws from many plates at once fills them and loses.", "Each level has exactly as many slots as the best order of play needs, so taking screws from many plates at once fills them and loses."]
+          ["판들은 여러 겹으로 놓여 있고, 각각 나사 두 개에서 다섯 개로 판에 고정돼요. 위에 있는 판은 자신이 덮은 아래 판들의 나사를 가려요.", "Plates lie in layers, pinned to the board by two to five screws each. A plate on top hides the screws of the plates under it that it covers."],
+          ["보이는 나사를 탭하면 아래쪽 보관 슬롯으로 옮겨져요. 가려진 나사는 탭할 수 없어요.", "Tap a screw that is showing to move it to a holding slot at the bottom. A covered screw cannot be tapped."],
+          ["나사가 하나도 남지 않은 판은 판에서 떨어져 나가요. 그 판이 잡고 있던 나사들은 슬롯을 떠나서, 그들이 차지했던 슬롯이 다시 비어요.", "A plate with no screw left falls off the board, and the screws it held leave their slots, so the slots they took are free again."],
+          ["승리: 모든 판이 떨어졌어요. 패배: 모든 보관 슬롯이 가득 찼는데 판이 아직 남아 있어요.", "Win: every plate has fallen. Lose: every holding slot is full and a plate is still on the board."],
+          ["각 레벨의 슬롯 수는 가장 좋은 순서로 했을 때 필요한 만큼이에요. 그래서 여러 판에서 한꺼번에 나사를 빼면 슬롯이 가득 차서 져요.", "Each level has exactly as many slots as the best order of play needs, so taking screws from many plates at once fills them and loses."]
         ],
-        "board": ["Five levels, from three plates and six screws to seven plates and twenty-two. Finish one plate at a time where you can.", "Five levels, from three plates and six screws to seven plates and twenty-two. Finish one plate at a time where you can."],
-        "ask": "Awaiting translation."
+        "board": ["레벨은 다섯 개이고, 판 세 개와 나사 여섯 개에서 판 일곱 개와 나사 스물두 개까지 있어요. 가능하면 한 번에 판 하나씩 끝내세요.", "Five levels, from three plates and six screws to seven plates and twenty-two. Finish one plate at a time where you can."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "stretchGrabber": {
-        "label": ["Stretch Grabber", "Stretch Grabber"],
-        "tagline": ["Lead a stretchy arm round pegs and walls to the star, without touching anything red.", "Lead a stretchy arm round pegs and walls to the star, without touching anything red."],
-        "origin": ["A kind of small reaching puzzle: an arm that grows from a base, a way round things, and hazards to keep clear of. The rules here are our own. The shortest route to the star in each level was found by a search, and the arm is given that length and a little slack. Nobody owns the idea.", "A kind of small reaching puzzle: an arm that grows from a base, a way round things, and hazards to keep clear of. The rules here are our own. The shortest route to the star in each level was found by a search, and the arm is given that length and a little slack. Nobody owns the idea."],
+        "label": ["스트레치 그래버", "Stretch Grabber"],
+        "tagline": ["늘어나는 팔을 말뚝과 벽을 돌아 별까지 이끄세요. 빨간 것에는 아무것도 닿으면 안 돼요.", "Lead a stretchy arm round pegs and walls to the star, without touching anything red."],
+        "origin": ["작은 뻗기 퍼즐의 한 종류예요. 받침에서 자라는 팔, 사물을 돌아가는 길, 피해야 할 위험이 있어요. 여기 규칙은 우리가 만든 것이에요. 각 레벨에서 별까지 가는 가장 짧은 경로를 탐색으로 찾고, 팔에는 그 길이에 약간의 여유를 더해 줘요. 아이디어는 누구의 소유도 아니에요.", "A kind of small reaching puzzle: an arm that grows from a base, a way round things, and hazards to keep clear of. The rules here are our own. The shortest route to the star in each level was found by a search, and the arm is given that length and a little slack. Nobody owns the idea."],
         "rules": [
-          ["Take hold of the arm's tip with a finger or the mouse and lead it. The arm is the path the tip has taken from the base.", "Take hold of the arm's tip with a finger or the mouse and lead it. The arm is the path the tip has taken from the base."],
-          ["The tip cannot enter a peg or a wall, so it slides along them and the arm bends round. The arm stretches only so far; bring the tip back along it and it draws in.", "The tip cannot enter a peg or a wall, so it slides along them and the arm bends round. The arm stretches only so far; bring the tip back along it and it draws in."],
-          ["Win: the tip touches the star.", "Win: the tip touches the star."],
-          ["Lose: any part of the arm touches a red blob or a laser beam. It is at once.", "Lose: any part of the arm touches a red blob or a laser beam. It is at once."],
-          ["Let go and the arm stays where it is; take hold of the tip again to go on.", "Let go and the arm stays where it is; take hold of the tip again to go on."]
+          ["팔의 끝을 손가락이나 마우스로 잡고 이끄세요. 팔은 끝이 받침에서부터 지나온 경로예요.", "Take hold of the arm's tip with a finger or the mouse and lead it. The arm is the path the tip has taken from the base."],
+          ["끝은 말뚝이나 벽 안으로 들어갈 수 없어서 그것들을 따라 미끄러지고 팔이 그 둘레를 돌아 휘어요. 팔은 일정한 길이까지만 늘어나요. 끝을 팔을 따라 되돌리면 팔이 줄어들어요.", "The tip cannot enter a peg or a wall, so it slides along them and the arm bends round. The arm stretches only so far; bring the tip back along it and it draws in."],
+          ["승리: 끝이 별에 닿아요.", "Win: the tip touches the star."],
+          ["패배: 팔의 어느 부분이든 빨간 덩어리나 레이저 빔에 닿아요. 바로 져요.", "Lose: any part of the arm touches a red blob or a laser beam. It is at once."],
+          ["손을 떼면 팔은 그 자리에 있어요. 계속하려면 끝을 다시 잡으세요.", "Let go and the arm stays where it is; take hold of the tip again to go on."]
         ],
-        "board": ["Five levels with less arm to spare each time: in the last, the arm is only a little longer than the shortest way.", "Five levels with less arm to spare each time: in the last, the arm is only a little longer than the shortest way."],
-        "ask": "Awaiting translation."
+        "board": ["레벨은 다섯 개이고, 갈수록 팔의 여유가 줄어들어요. 마지막 레벨에서 팔은 가장 짧은 길보다 조금 더 긴 정도예요.", "Five levels with less arm to spare each time: in the last, the arm is only a little longer than the shortest way."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "gridEscape": {
-        "label": ["Grid Escape", "Grid Escape"],
-        "tagline": ["Slide the blocks along their lanes to clear a way, and take the key block out through the exit.", "Slide the blocks along their lanes to clear a way, and take the key block out through the exit."],
-        "origin": ["A sliding-block puzzle in the family of the car-park puzzles that have been played on paper and plastic for a century. The rules here are written from the rules alone, and every level shows its fewest possible moves, worked out by a search of every position. Nobody owns the idea.", "A sliding-block puzzle in the family of the car-park puzzles that have been played on paper and plastic for a century. The rules here are written from the rules alone, and every level shows its fewest possible moves, worked out by a search of every position. Nobody owns the idea."],
+        "label": ["격자 탈출", "Grid Escape"],
+        "tagline": ["블록을 길을 따라 밀어 길을 열고, 열쇠 블록을 출구로 꺼내세요.", "Slide the blocks along their lanes to clear a way, and take the key block out through the exit."],
+        "origin": ["한 세기 동안 종이와 플라스틱으로 해 온 주차장 퍼즐 계열의 슬라이딩 블록 퍼즐이에요. 규칙은 규칙만 보고 써서 만들었고, 모든 레벨에는 모든 국면을 탐색해서 구한 최소 이동 횟수가 표시돼요. 아이디어는 누구의 소유도 아니에요.", "A sliding-block puzzle in the family of the car-park puzzles that have been played on paper and plastic for a century. The rules here are written from the rules alone, and every level shows its fewest possible moves, worked out by a search of every position. Nobody owns the idea."],
         "rules": [
-          ["The board is 6 by 6. Blocks are 1 cell wide and 2 or 3 long, laid across or down, and slide only along their length. A block cannot pass another or leave the board.", "The board is 6 by 6. Blocks are 1 cell wide and 2 or 3 long, laid across or down, and slide only along their length. A block cannot pass another or leave the board."],
-          ["One block, gold with a key on it, lies across the third row. The exit is the gap in the right edge of that row.", "One block, gold with a key on it, lies across the third row. The exit is the gap in the right edge of that row."],
-          ["A move is one block slid from where it was to where it is let go, by any number of cells. A block let go where it started is not a move.", "A move is one block slid from where it was to where it is let go, by any number of cells. A block let go where it started is not a move."],
-          ["Win: the key block reaches the exit. Lose: the moves run out; each level allows twice its fewest moves, and six more.", "Win: the key block reaches the exit. Lose: the moves run out; each level allows twice its fewest moves, and six more."]
+          ["판은 6×6이에요. 블록은 폭이 1칸이고 길이가 2칸이나 3칸이며, 가로나 세로로 놓여 있고 길이 방향으로만 미끄러져요. 블록은 다른 블록을 지나가거나 판 밖으로 나갈 수 없어요.", "The board is 6 by 6. Blocks are 1 cell wide and 2 or 3 long, laid across or down, and slide only along their length. A block cannot pass another or leave the board."],
+          ["열쇠가 그려진 금색 블록 하나가 세 번째 행에 가로로 놓여 있어요. 출구는 그 행의 오른쪽 가장자리에 있는 틈이에요.", "One block, gold with a key on it, lies across the third row. The exit is the gap in the right edge of that row."],
+          ["한 번의 이동은 블록 하나를 있던 곳에서 손을 놓은 곳까지, 몇 칸이든 미는 것이에요. 시작한 곳에서 손을 놓은 블록은 이동으로 치지 않아요.", "A move is one block slid from where it was to where it is let go, by any number of cells. A block let go where it started is not a move."],
+          ["승리: 열쇠 블록이 출구에 닿아요. 패배: 이동 횟수가 바닥나요. 각 레벨은 최소 이동 횟수의 두 배에 6번을 더한 만큼 허용해요.", "Win: the key block reaches the exit. Lose: the moves run out; each level allows twice its fewest moves, and six more."]
         ],
-        "board": ["Five levels, from 7 moves to 36 at the fewest.", "Five levels, from 7 moves to 36 at the fewest."],
-        "ask": "Awaiting translation."
+        "board": ["레벨은 다섯 개이고, 최소 이동 횟수가 7번에서 36번까지예요.", "Five levels, from 7 moves to 36 at the fewest."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "ropeCut": {
-        "label": ["Rope Cut", "Rope Cut"],
-        "tagline": ["Swipe across a rope to cut it, and bring the lantern home without letting it fall into the pit.", "Swipe across a rope to cut it, and bring the lantern home without letting it fall into the pit."],
-        "origin": ["A kind of small physics game of ropes and timing: something hangs, you cut, and it falls or swings. The rules here are our own, on the Karakuri package's physics, with a lantern, hooks, a basket and a button. Nobody owns the idea.", "A kind of small physics game of ropes and timing: something hangs, you cut, and it falls or swings. The rules here are our own, on the Karakuri package's physics, with a lantern, hooks, a basket and a button. Nobody owns the idea."],
+        "label": ["밧줄 자르기", "Rope Cut"],
+        "tagline": ["밧줄을 가로질러 쓸어서 자르고, 랜턴이 구덩이에 떨어지지 않게 집으로 가져가세요.", "Swipe across a rope to cut it, and bring the lantern home without letting it fall into the pit."],
+        "origin": ["밧줄과 타이밍으로 하는 작은 물리 게임의 한 종류예요. 무언가가 매달려 있고, 내가 자르면 떨어지거나 흔들려요. 여기 규칙은 우리가 만든 것으로, Karakuri 패키지의 물리 엔진 위에서 돌아가요. 랜턴, 갈고리, 바구니, 버튼이 있어요. 아이디어는 누구의 소유도 아니에요.", "A kind of small physics game of ropes and timing: something hangs, you cut, and it falls or swings. The rules here are our own, on the Karakuri package's physics, with a lantern, hooks, a basket and a button. Nobody owns the idea."],
         "rules": [
-          ["A rope is a chain of points. Its top is fixed to a hook; its bottom is the lantern, which is heavy and round and rests on platforms.", "A rope is a chain of points. Its top is fixed to a hook; its bottom is the lantern, which is heavy and round and rests on platforms."],
-          ["Swipe across a rope (drag a finger or the mouse over it) to cut it. A swipe cuts every rope link it crosses; a swipe that crosses nothing does nothing.", "Swipe across a rope (drag a finger or the mouse over it) to cut it. A swipe cuts every rope link it crosses; a swipe that crosses nothing does nothing."],
-          ["The lantern hangs still until the first cut, then everything moves by the physics.", "The lantern hangs still until the first cut, then everything moves by the physics."],
-          ["Win: the lantern reaches the target (inside the green dashed box) or, in the button levels, touches the red button.", "Win: the lantern reaches the target (inside the green dashed box) or, in the button levels, touches the red button."],
-          ["Lose: the lantern falls below the board, into the spiked pit, or out of the sides. Some levels need the right moment, not just the right rope.", "Lose: the lantern falls below the board, into the spiked pit, or out of the sides. Some levels need the right moment, not just the right rope."]
+          ["밧줄은 점들의 사슬이에요. 위쪽은 갈고리에 고정되어 있고, 아래쪽은 랜턴이에요. 랜턴은 무겁고 둥글며 발판 위에 놓여 있어요.", "A rope is a chain of points. Its top is fixed to a hook; its bottom is the lantern, which is heavy and round and rests on platforms."],
+          ["밧줄을 가로질러 쓸면(손가락이나 마우스로 위를 드래그) 잘려요. 한 번 쓸면 그 사이에 걸친 밧줄 마디가 모두 잘려요. 아무것도 가로지르지 않은 쓸기는 아무 일도 하지 않아요.", "Swipe across a rope (drag a finger or the mouse over it) to cut it. A swipe cuts every rope link it crosses; a swipe that crosses nothing does nothing."],
+          ["랜턴은 첫 번째로 자를 때까지 가만히 매달려 있고, 그다음부터는 모든 것이 물리 법칙대로 움직여요.", "The lantern hangs still until the first cut, then everything moves by the physics."],
+          ["승리: 랜턴이 목표(초록색 점선 상자 안)에 닿아요. 버튼 레벨에서는 빨간 버튼에 닿아요.", "Win: the lantern reaches the target (inside the green dashed box) or, in the button levels, touches the red button."],
+          ["패배: 랜턴이 판 아래로, 가시 구덩이로, 또는 옆으로 빠져나가요. 어떤 레벨은 알맞은 밧줄뿐 아니라 알맞은 순간도 필요해요.", "Lose: the lantern falls below the board, into the spiked pit, or out of the sides. Some levels need the right moment, not just the right rope."]
         ],
-        "board": ["Five levels, from one rope over a basket to three ropes, a wall and a button on a high ledge.", "Five levels, from one rope over a basket to three ropes, a wall and a button on a high ledge."],
-        "ask": "Awaiting translation."
+        "board": ["레벨은 다섯 개이고, 바구니 위의 밧줄 하나에서 밧줄 세 개, 벽, 높은 턱 위의 버튼까지 있어요.", "Five levels, from one rope over a basket to three ropes, a wall and a button on a high ledge."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "tubeSort": {
-        "label": ["Tube Sort", "Tube Sort"],
-        "tagline": ["Pour coloured layers from tube to tube until every filled tube holds one colour.", "Pour coloured layers from tube to tube until every filled tube holds one colour."],
-        "origin": ["A kind of small sorting puzzle, played with coloured liquid or layers in tubes. The rules here are our own, and every level was dealt from a fixed seed and kept only if a search finds a way to win it and a dead end can be reached from it. Nobody owns the idea.", "A kind of small sorting puzzle, played with coloured liquid or layers in tubes. The rules here are our own, and every level was dealt from a fixed seed and kept only if a search finds a way to win it and a dead end can be reached from it. Nobody owns the idea."],
+        "label": ["튜브 정렬", "Tube Sort"],
+        "tagline": ["색깔 층을 튜브에서 튜브로 부어서, 채워진 튜브마다 한 가지 색만 담기게 하세요.", "Pour coloured layers from tube to tube until every filled tube holds one colour."],
+        "origin": ["튜브에 든 색깔 액체나 층으로 하는 작은 정렬 퍼즐의 한 종류예요. 여기 규칙은 우리가 만든 것이고, 모든 레벨은 정해진 시드로 나눠서, 탐색으로 이기는 방법을 찾을 수 있고 막다른 길에도 이를 수 있는 경우에만 남겼어요. 아이디어는 누구의 소유도 아니에요.", "A kind of small sorting puzzle, played with coloured liquid or layers in tubes. The rules here are our own, and every level was dealt from a fixed seed and kept only if a search finds a way to win it and a dead end can be reached from it. Nobody owns the idea."],
         "rules": [
-          ["A tube holds up to four layers, each one colour. Tap a tube to pick it up, then tap another to pour the top colour across.", "A tube holds up to four layers, each one colour. Tap a tube to pick it up, then tap another to pour the top colour across."],
-          ["A pour is allowed when the tube poured from is not empty and the one poured into is not full and is either empty or has the same colour on top. It moves the whole run of that colour on top, as far as there is room.", "A pour is allowed when the tube poured from is not empty and the one poured into is not full and is either empty or has the same colour on top. It moves the whole run of that colour on top, as far as there is room."],
-          ["Win: every tube that has anything in it holds a single colour.", "Win: every tube that has anything in it holds a single colour."],
-          ["Lose: no pour that does anything is left. Pouring a tube of one colour into an empty tube changes nothing, and does not count as a way out.", "Lose: no pour that does anything is left. Pouring a tube of one colour into an empty tube changes nothing, and does not count as a way out."],
-          ["Each colour has its own small mark, so that they can be told apart without the colour.", "Each colour has its own small mark, so that they can be told apart without the colour."]
+          ["튜브에는 층이 최대 네 개 들어가고, 층마다 색이 하나예요. 튜브를 탭해서 집어 들고, 다른 튜브를 탭해서 맨 위 색을 옮겨 부어요.", "A tube holds up to four layers, each one colour. Tap a tube to pick it up, then tap another to pour the top colour across."],
+          ["붓는 튜브가 비어 있지 않고, 받는 튜브가 가득 차지 않았으며, 비어 있거나 맨 위가 같은 색이면 부을 수 있어요. 맨 위에서 그 색이 이어진 부분 전체가, 자리가 있는 만큼 옮겨져요.", "A pour is allowed when the tube poured from is not empty and the one poured into is not full and is either empty or has the same colour on top. It moves the whole run of that colour on top, as far as there is room."],
+          ["승리: 무언가 들어 있는 모든 튜브가 한 가지 색만 담고 있어요.", "Win: every tube that has anything in it holds a single colour."],
+          ["패배: 의미 있는 붓기가 남아 있지 않아요. 한 가지 색의 튜브를 빈 튜브에 붓는 것은 아무것도 바꾸지 않고, 빠져나가는 방법으로 치지 않아요.", "Lose: no pour that does anything is left. Pouring a tube of one colour into an empty tube changes nothing, and does not count as a way out."],
+          ["색마다 작은 표시가 있어서 색 없이도 구분할 수 있어요.", "Each colour has its own small mark, so that they can be told apart without the colour."]
         ],
-        "board": ["Five levels, from 3 colours in 4 tubes to 7 colours in 8. Keep the empty tube free as long as you can.", "Five levels, from 3 colours in 4 tubes to 7 colours in 8. Keep the empty tube free as long as you can."],
-        "ask": "Awaiting translation."
+        "board": ["레벨은 다섯 개이고, 튜브 4개에 색 3가지에서 튜브 8개에 색 7가지까지 있어요. 빈 튜브는 가능한 한 오래 비워 두세요.", "Five levels, from 3 colours in 4 tubes to 7 colours in 8. Keep the empty tube free as long as you can."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "choiceStory": {
-        "label": ["Choice Story", "Choice Story"],
-        "tagline": ["A story in three stages: at each, pick the tool that helps.", "A story in three stages: at each, pick the tool that helps."],
-        "origin": ["A kind of small storybook game for children and grown-ups alike: something is in the way, and there are two tools to choose from. The words are plain and friendly, and the worst that ever happens is a splash, a boing or a flump. All the pictures are drawn in code. Nobody owns the idea.", "A kind of small storybook game for children and grown-ups alike: something is in the way, and there are two tools to choose from. The words are plain and friendly, and the worst that ever happens is a splash, a boing or a flump. All the pictures are drawn in code. Nobody owns the idea."],
+        "label": ["선택 이야기", "Choice Story"],
+        "tagline": ["세 단계로 이루어진 이야기예요. 단계마다 도움이 되는 도구를 고르세요.", "A story in three stages: at each, pick the tool that helps."],
+        "origin": ["아이와 어른 모두를 위한 작은 이야기책 게임의 한 종류예요. 무언가가 길을 막고 있고, 고를 수 있는 도구가 두 가지 있어요. 말은 쉽고 다정하며, 일어날 수 있는 가장 나쁜 일은 풍덩, 보잉, 털썩 정도예요. 그림은 모두 코드로 그렸어요. 아이디어는 누구의 소유도 아니에요.", "A kind of small storybook game for children and grown-ups alike: something is in the way, and there are two tools to choose from. The words are plain and friendly, and the worst that ever happens is a splash, a boing or a flump. All the pictures are drawn in code. Nobody owns the idea."],
         "rules": [
-          ["Each level is one story of three stages. A stage shows what is in the way, the character, and two tools to tap.", "Each level is one story of three stages. A stage shows what is in the way, the character, and two tools to tap."],
-          ["Tap the right tool: a little animation shows it working and the next stage begins. After the third the story is won.", "Tap the right tool: a little animation shows it working and the next stage begins. After the third the story is won."],
-          ["Tap the wrong tool: it plays a harmless failure, a message says why it did not help, and the stage is tried again. The slips are counted, and the story ends with three stars if there were none.", "Tap the wrong tool: it plays a harmless failure, a message says why it did not help, and the stage is tried again. The slips are counted, and the story ends with three stars if there were none."],
-          ["There is no clock and no way to run out of tries.", "There is no clock and no way to run out of tries."]
+          ["레벨마다 세 단계의 이야기가 하나씩 있어요. 한 단계에는 길을 막는 것, 캐릭터, 탭할 수 있는 도구 두 가지가 나와요.", "Each level is one story of three stages. A stage shows what is in the way, the character, and two tools to tap."],
+          ["알맞은 도구를 탭하면 그것이 작동하는 짧은 애니메이션이 나오고 다음 단계가 시작돼요. 세 번째 단계 뒤에는 이야기를 이긴 거예요.", "Tap the right tool: a little animation shows it working and the next stage begins. After the third the story is won."],
+          ["틀린 도구를 탭하면 해롭지 않은 실패 장면이 나오고, 왜 도움이 되지 않았는지 메시지가 알려 주고, 그 단계를 다시 해 봐요. 실수는 세어지고, 실수가 없었다면 이야기는 별 세 개로 끝나요.", "Tap the wrong tool: it plays a harmless failure, a message says why it did not help, and the stage is tried again. The slips are counted, and the story ends with three stars if there were none."],
+          ["시간제한도 없고 시도 횟수가 바닥나는 일도 없어요.", "There is no clock and no way to run out of tries."]
         ],
-        "board": ["Four stories, twelve stages: a rainy walk, a night in the cave, a snow day and treasure island.", "Four stories, twelve stages: a rainy walk, a night in the cave, a snow day and treasure island."],
-        "ask": "Awaiting translation."
+        "board": ["이야기는 네 편이고 단계는 열두 개예요. 비 오는 날의 산책, 동굴에서의 밤, 눈 오는 날, 보물섬이에요.", "Four stories, twelve stages: a rainy walk, a night in the cave, a snow day and treasure island."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       }
     }
   }

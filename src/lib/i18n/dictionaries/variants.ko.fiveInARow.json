@@ -1,110 +1,110 @@
 {
   "variants": {
     "freestyle": {
-      "label": ["Gomoku", "Gomoku"],
-      "tagline": ["Five or more in a row wins.", "Five or more in a row wins."],
-      "origin": ["The game as it is played everywhere, with no restrictions at all: the plain name belongs to the plain game, and the others are this one with a rule tightened.", "The game as it is played everywhere, with no restrictions at all: the plain name belongs to the plain game, and the others are this one with a rule tightened."],
+      "label": ["오목", "Gomoku"],
+      "tagline": ["다섯 개 이상이 한 줄로 이어지면 이겨요.", "Five or more in a row wins."],
+      "origin": ["어디서나 하는 그대로의 게임이에요. 제한이 전혀 없어요. 수식어 없는 이름은 평범한 게임의 것이고, 나머지는 이 게임에 규칙을 더한 거예요.", "The game as it is played everywhere, with no restrictions at all: the plain name belongs to the plain game, and the others are this one with a rule tightened."],
       "rules": [
-        ["Players take turns placing one stone on any empty intersection.", "Players take turns placing one stone on any empty intersection."],
-        ["The first to line up five or more of their own stones, in any direction, wins.", "The first to line up five or more of their own stones, in any direction, wins."],
-        ["An overline of six or more counts as a win.", "An overline of six or more counts as a win."],
-        ["Either colour may open, or the first stone can be drawn by lot.", "Either colour may open, or the first stone can be drawn by lot."]
+        ["플레이어는 차례대로 아무 빈 교차점에 돌을 하나씩 놓아요.", "Players take turns placing one stone on any empty intersection."],
+        ["자기 돌 다섯 개 이상을 어느 방향으로든 한 줄로 가장 먼저 늘어놓는 쪽이 이겨요.", "The first to line up five or more of their own stones, in any direction, wins."],
+        ["여섯 개 이상의 장목도 승리로 쳐요.", "An overline of six or more counts as a win."],
+        ["어느 색이든 먼저 시작할 수 있고, 첫 돌을 추첨으로 정할 수도 있어요.", "Either colour may open, or the first stone can be drawn by lot."]
       ],
-      "board": ["Any size. Black has a proven forced win on 15×15 with perfect play, so stronger players give the first stone away or pick an opening protocol.", "Any size. Black has a proven forced win on 15×15 with perfect play, so stronger players give the first stone away or pick an opening protocol."],
-      "ask": "Awaiting translation."
+      "board": ["크기는 자유예요. 15×15에서는 완벽하게 두면 흑이 이긴다는 것이 증명되어 있어서, 더 강한 플레이어들은 첫 돌을 양보하거나 오프닝 규약을 골라요.", "Any size. Black has a proven forced win on 15×15 with perfect play, so stronger players give the first stone away or pick an opening protocol."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "standard": {
-      "label": ["Tournament Gomoku", "Tournament Gomoku"],
-      "tagline": ["Exactly five wins. Six or more does not.", "Exactly five wins. Six or more does not."],
-      "origin": ["The tournament form of Gomoku, as played at Gomocup: the plain game with the overline taken away.", "The tournament form of Gomoku, as played at Gomocup: the plain game with the overline taken away."],
+      "label": ["토너먼트 오목", "Tournament Gomoku"],
+      "tagline": ["정확히 다섯 개일 때만 이겨요. 여섯 개 이상은 아니에요.", "Exactly five wins. Six or more does not."],
+      "origin": ["Gomocup에서 하는 토너먼트 형식의 오목이에요. 평범한 게임에서 장목을 없앤 거예요.", "The tournament form of Gomoku, as played at Gomocup: the plain game with the overline taken away."],
       "rules": [
-        ["Players take turns placing one stone.", "Players take turns placing one stone."],
-        ["Exactly five in a row wins. An overline (長連) of six or more is not a win — play simply continues.", "Exactly five in a row wins. An overline (長連) of six or more is not a win — play simply continues."],
-        ["Black always opens.", "Black always opens."],
-        ["Nothing else is forbidden: a double three or a double four is legal for both sides.", "Nothing else is forbidden: a double three or a double four is legal for both sides."]
+        ["플레이어는 차례대로 돌을 하나씩 놓아요.", "Players take turns placing one stone."],
+        ["정확히 다섯 개가 한 줄로 이어지면 이겨요. 여섯 개 이상의 장목(長連)은 승리가 아니에요. 그냥 대국이 계속돼요.", "Exactly five in a row wins. An overline (長連) of six or more is not a win — play simply continues."],
+        ["흑이 항상 먼저 시작해요.", "Black always opens."],
+        ["그 밖에 금지되는 것은 없어요. 삼삼이나 사사도 양쪽 모두에게 허용돼요.", "Nothing else is forbidden: a double three or a double four is legal for both sides."]
       ],
-      "board": ["15×15 is the tournament size.", "15×15 is the tournament size."],
-      "ask": "Awaiting translation."
+      "board": ["15×15가 토너먼트 크기예요.", "15×15 is the tournament size."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "renju": {
-      "label": ["Renju", "Renju"],
-      "tagline": ["Black may not make a double three, a double four or an overline. White may.", "Black may not make a double three, a double four or an overline. White may."],
-      "origin": ["The Japanese tournament game, codified by the Renju International Federation.", "The Japanese tournament game, codified by the Renju International Federation."],
+      "label": ["렌주", "Renju"],
+      "tagline": ["흑은 삼삼, 사사, 장목을 만들 수 없어요. 백은 만들 수 있어요.", "Black may not make a double three, a double four or an overline. White may."],
+      "origin": ["일본의 토너먼트 게임으로, 국제 렌주 연맹이 규칙을 정리했어요.", "The Japanese tournament game, codified by the Renju International Federation."],
       "rules": [
-        ["Black opens. Black wins with exactly five; white wins with five or more.", "Black opens. Black wins with exactly five; white wins with five or more."],
-        ["Black may not play a stone that makes two open threes at once (三三), two fours at once (四四), or six or more in a row (長連). Those points are marked on the board and cannot be played.", "Black may not play a stone that makes two open threes at once (三三), two fours at once (四四), or six or more in a row (長連). Those points are marked on the board and cannot be played."],
-        ["A five made at the same moment as a forbidden shape still wins for black.", "A five made at the same moment as a forbidden shape still wins for black."],
-        ["A three only counts if the point that would turn it into an open four is itself allowed. The engine reads that ahead, so the marks are exact.", "A three only counts if the point that would turn it into an open four is itself allowed. The engine reads that ahead, so the marks are exact."],
-        ["White has no restrictions of any kind.", "White has no restrictions of any kind."]
+        ["흑이 먼저 시작해요. 흑은 정확히 다섯 개로 이기고, 백은 다섯 개 이상이면 이겨요.", "Black opens. Black wins with exactly five; white wins with five or more."],
+        ["흑은 열린 3을 동시에 두 개 만드는 돌 (三三), 4를 동시에 두 개 만드는 돌 (四四), 여섯 개 이상이 이어지는 돌 (長連)을 놓을 수 없어요. 그런 점은 판에 표시되고 둘 수 없어요.", "Black may not play a stone that makes two open threes at once (三三), two fours at once (四四), or six or more in a row (長連). Those points are marked on the board and cannot be played."],
+        ["금지된 모양과 같은 순간에 만들어진 다섯 개는 여전히 흑의 승리예요.", "A five made at the same moment as a forbidden shape still wins for black."],
+        ["3은 그것을 열린 4로 만드는 점이 그 자체로 허용될 때만 3으로 쳐요. 엔진이 그것을 미리 읽기 때문에, 표시는 정확해요.", "A three only counts if the point that would turn it into an open four is itself allowed. The engine reads that ahead, so the marks are exact."],
+        ["백에게는 어떤 종류의 제한도 없어요.", "White has no restrictions of any kind."]
       ],
-      "board": ["15×15. Choose the RIF opening to play the classic restricted start with a colour swap.", "15×15. Choose the RIF opening to play the classic restricted start with a colour swap."],
-      "ask": "Awaiting translation."
+      "board": ["15×15. RIF 오프닝을 고르면 색을 바꾸는 고전적인 제한 시작으로 둘 수 있어요.", "15×15. Choose the RIF opening to play the classic restricted start with a colour swap."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "omok": {
-      "label": ["Omok", "Omok"],
-      "tagline": ["The double three is forbidden for both sides. Overlines win.", "The double three is forbidden for both sides. Overlines win."],
-      "origin": ["The Korean game, played on a 15×15 or 19×19 board.", "The Korean game, played on a 15×15 or 19×19 board."],
+      "label": ["한국식 오목", "Omok"],
+      "tagline": ["삼삼은 양쪽 모두에게 금지돼요. 장목은 이겨요.", "The double three is forbidden for both sides. Overlines win."],
+      "origin": ["한국의 게임으로, 15×15 또는 19×19 판에서 해요.", "The Korean game, played on a 15×15 or 19×19 board."],
       "rules": [
-        ["Players take turns placing one stone. Black opens.", "Players take turns placing one stone. Black opens."],
-        ["Neither player may make two open threes with one stone (삼삼). Those points are marked and cannot be played.", "Neither player may make two open threes with one stone (삼삼). Those points are marked and cannot be played."],
-        ["Five or more in a row wins for either side, so an overline counts.", "Five or more in a row wins for either side, so an overline counts."],
-        ["Double fours are allowed.", "Double fours are allowed."]
+        ["플레이어는 차례대로 돌을 하나씩 놓아요. 흑이 먼저 시작해요.", "Players take turns placing one stone. Black opens."],
+        ["어느 플레이어도 돌 하나로 열린 3을 두 개 만들 수 없어요 (삼삼). 그런 점은 표시되고 둘 수 없어요.", "Neither player may make two open threes with one stone (삼삼). Those points are marked and cannot be played."],
+        ["다섯 개 이상이 한 줄로 이어지면 어느 쪽이든 이겨요. 그래서 장목도 승리예요.", "Five or more in a row wins for either side, so an overline counts."],
+        ["사사는 허용돼요.", "Double fours are allowed."]
       ],
-      "board": ["15×15 or 19×19.", "15×15 or 19×19."],
-      "ask": "Awaiting translation."
+      "board": ["15×15 또는 19×19.", "15×15 or 19×19."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "caro": {
       "label": ["Caro", "Caro"],
-      "tagline": ["Exactly five wins, and only if it is not shut in at both ends.", "Exactly five wins, and only if it is not shut in at both ends."],
-      "origin": ["The Vietnamese game, traditionally played on squared paper.", "The Vietnamese game, traditionally played on squared paper."],
+      "tagline": ["정확히 다섯 개이면서 양끝이 막히지 않았을 때만 이겨요.", "Exactly five wins, and only if it is not shut in at both ends."],
+      "origin": ["베트남의 게임으로, 전통적으로 모눈종이에서 해요.", "The Vietnamese game, traditionally played on squared paper."],
       "rules": [
-        ["Players take turns placing one stone. Black opens.", "Players take turns placing one stone. Black opens."],
-        ["Exactly five in a row wins. An overline does not.", "Exactly five in a row wins. An overline does not."],
-        ["A five with an opponent's stone at both ends does not win (chặn hai đầu). The edge of the board is not a block.", "A five with an opponent's stone at both ends does not win (chặn hai đầu). The edge of the board is not a block."],
-        ["No shape is forbidden for either side.", "No shape is forbidden for either side."]
+        ["플레이어는 차례대로 돌을 하나씩 놓아요. 흑이 먼저 시작해요.", "Players take turns placing one stone. Black opens."],
+        ["정확히 다섯 개가 한 줄로 이어지면 이겨요. 장목은 아니에요.", "Exactly five in a row wins. An overline does not."],
+        ["양끝에 상대 돌이 있는 다섯 개는 이기지 못해요 (chặn hai đầu). 판의 가장자리는 막힌 것으로 치지 않아요.", "A five with an opponent's stone at both ends does not win (chặn hai đầu). The edge of the board is not a block."],
+        ["어느 쪽에게도 금지된 모양은 없어요.", "No shape is forbidden for either side."]
       ],
-      "board": ["Any size; the larger the board, the more room to block.", "Any size; the larger the board, the more room to block."],
-      "ask": "Awaiting translation."
+      "board": ["크기는 자유예요. 판이 클수록 막을 여지가 더 많아요.", "Any size; the larger the board, the more room to block."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "connect6": {
-      "label": ["Connect6", "Connect6"],
-      "tagline": ["Two stones a turn. Six in a row wins.", "Two stones a turn. Six in a row wins."],
-      "origin": ["Devised by I-Chen Wu in 2003 and played at the Computer Olympiad.", "Devised by I-Chen Wu in 2003 and played at the Computer Olympiad."],
+      "label": ["커넥트6", "Connect6"],
+      "tagline": ["한 차례에 돌 두 개. 여섯 개를 한 줄로 이으면 이겨요.", "Two stones a turn. Six in a row wins."],
+      "origin": ["2003년 I-Chen Wu가 고안했고, 컴퓨터 올림피아드에서 했어요.", "Devised by I-Chen Wu in 2003 and played at the Computer Olympiad."],
       "rules": [
-        ["Black opens with a single stone. From then on each player places two stones per turn.", "Black opens with a single stone. From then on each player places two stones per turn."],
-        ["Six or more in a row wins.", "Six or more in a row wins."],
-        ["Nothing is forbidden and there is no swap: placing two stones a turn is what balances the first move.", "Nothing is forbidden and there is no swap: placing two stones a turn is what balances the first move."],
-        ["A line of four with both ends open is already unstoppable, so threats arrive faster than in gomoku.", "A line of four with both ends open is already unstoppable, so threats arrive faster than in gomoku."]
+        ["흑은 돌 하나로 시작해요. 그다음부터는 플레이어가 한 차례에 돌 두 개를 놓아요.", "Black opens with a single stone. From then on each player places two stones per turn."],
+        ["여섯 개 이상이 한 줄로 이어지면 이겨요.", "Six or more in a row wins."],
+        ["금지되는 것은 없고 스왑도 없어요. 한 차례에 돌 두 개를 놓는 것이 첫 수의 균형을 맞춰 줘요.", "Nothing is forbidden and there is no swap: placing two stones a turn is what balances the first move."],
+        ["양끝이 열린 4는 이미 막을 수 없어서, 오목보다 위협이 더 빨리 와요.", "A line of four with both ends open is already unstoppable, so threats arrive faster than in gomoku."]
       ],
-      "board": ["19×19 is the standard board. 15×15 gives a shorter game.", "19×19 is the standard board. 15×15 gives a shorter game."],
-      "ask": "Awaiting translation."
+      "board": ["19×19가 표준 판이에요. 15×15는 더 짧은 게임이 돼요.", "19×19 is the standard board. 15×15 gives a shorter game."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "misereFive": {
-      "label": ["Misère Five", "Misère Five"],
-      "tagline": ["Five in a row loses. Make your opponent complete it.", "Five in a row loses. Make your opponent complete it."],
-      "origin": ["The traditional losing form of gomoku.", "The traditional losing form of gomoku."],
+      "label": ["미제르 오목", "Misère Five"],
+      "tagline": ["다섯 개를 한 줄로 이으면 져요. 상대가 완성하게 만드세요.", "Five in a row loses. Make your opponent complete it."],
+      "origin": ["오목의 전통적인 지는 방식이에요.", "The traditional losing form of gomoku."],
       "rules": [
-        ["Players take turns placing one stone. Either colour may open.", "Players take turns placing one stone. Either colour may open."],
-        ["A player who makes five or more in a row loses.", "A player who makes five or more in a row loses."],
-        ["If the board fills with no five, the player who opened wins.", "If the board fills with no five, the player who opened wins."],
-        ["Every stone you place is one fewer safe point later. The game is about counting them.", "Every stone you place is one fewer safe point later. The game is about counting them."]
+        ["플레이어는 차례대로 돌을 하나씩 놓아요. 어느 색이든 먼저 시작할 수 있어요.", "Players take turns placing one stone. Either colour may open."],
+        ["다섯 개 이상을 한 줄로 만든 플레이어가 져요.", "A player who makes five or more in a row loses."],
+        ["다섯 개 없이 판이 가득 차면, 먼저 시작한 플레이어가 이겨요.", "If the board fills with no five, the player who opened wins."],
+        ["돌을 하나 놓을 때마다 나중에 둘 수 있는 안전한 점이 하나씩 줄어요. 이 게임은 그것을 세는 게임이에요.", "Every stone you place is one fewer safe point later. The game is about counting them."]
       ],
-      "board": ["9×9 is sharp; 15×15 is a long, slow squeeze.", "9×9 is sharp; 15×15 is a long, slow squeeze."],
-      "ask": "Awaiting translation."
+      "board": ["9×9는 날카롭고, 15×15는 길고 느린 조이기예요.", "9×9 is sharp; 15×15 is a long, slow squeeze."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "hexFive": {
-      "label": ["Hex Five", "Hex Five"],
-      "tagline": ["Five in a row on a hexagon of hexagons: six neighbours a cell, three ways to line them up.", "Five in a row on a hexagon of hexagons: six neighbours a cell, three ways to line them up."],
-      "origin": ["Our own game. Gomoku moved onto the honeycomb lattice: the same board Hexversi turns discs on, read instead as a line game, with the centre open and no discs to count.", "Our own game. Gomoku moved onto the honeycomb lattice: the same board Hexversi turns discs on, read instead as a line game, with the centre open and no discs to count."],
+      "label": ["헥스 오목", "Hex Five"],
+      "tagline": ["육각형 칸으로 이루어진 육각형 판에서 다섯 개를 한 줄로 이으세요. 한 칸에 이웃이 여섯, 줄을 만드는 방향은 세 가지예요.", "Five in a row on a hexagon of hexagons: six neighbours a cell, three ways to line them up."],
+      "origin": ["우리만의 게임이에요. 오목을 벌집 격자로 옮긴 거예요. Hexversi에서 돌을 뒤집는 것과 같은 판을 줄 게임으로 읽고, 가운데는 열려 있고 세어야 할 돌은 없어요.", "Our own game. Gomoku moved onto the honeycomb lattice: the same board Hexversi turns discs on, read instead as a line game, with the centre open and no discs to count."],
       "rules": [
-        ["The board is a hexagon of hexagon cells; a stone sits where the lines cross, and each point touches six others, as Hex's own board does. Nothing is sealed at the centre — the first stone of the game may go there.", "The board is a hexagon of hexagon cells; a stone sits where the lines cross, and each point touches six others, as Hex's own board does. Nothing is sealed at the centre — the first stone of the game may go there."],
-        ["Players take turns placing one stone on an empty point.", "Players take turns placing one stone on an empty point."],
-        ["A line only runs along three of the six neighbour directions — the lattice's own axes. The other two directions a square board would read as diagonals are not lines here.", "A line only runs along three of the six neighbour directions — the lattice's own axes. The other two directions a square board would read as diagonals are not lines here."],
-        ["Five or more stones of one colour in an unbroken line along one of those three axes wins.", "Five or more stones of one colour in an unbroken line along one of those three axes wins."],
-        ["Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it.", "Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it."]
+        ["판은 육각형 칸으로 이루어진 육각형이고, 돌은 선이 만나는 곳에 놓아요. 한 점은 헥스의 판처럼 여섯 점과 맞닿아요. 가운데는 막혀 있지 않아요. 게임의 첫 돌을 거기에 놓아도 돼요.", "The board is a hexagon of hexagon cells; a stone sits where the lines cross, and each point touches six others, as Hex's own board does. Nothing is sealed at the centre — the first stone of the game may go there."],
+        ["플레이어는 차례대로 빈 점에 돌을 하나씩 놓아요.", "Players take turns placing one stone on an empty point."],
+        ["줄은 여섯 이웃 방향 중 세 방향, 즉 격자 자체의 축을 따라서만 이어져요. 정사각형 판이라면 대각선으로 읽을 나머지 두 방향은 여기서는 줄이 아니에요.", "A line only runs along three of the six neighbour directions — the lattice's own axes. The other two directions a square board would read as diagonals are not lines here."],
+        ["이 세 축 중 하나를 따라 끊김 없이 한 줄로 이어진 같은 색 돌 다섯 개 이상이면 이겨요.", "Five or more stones of one colour in an unbroken line along one of those three axes wins."],
+        ["흑은 첫 돌을 놓는 이점이 있어서, 스왑 오프닝이 제공돼요. 백은 흑의 첫 수에 응수하는 대신 그 수를 자기 것으로 가져올 수 있어요.", "Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it."]
       ],
-      "board": ["Four hexagons, the same four Honeycomb is played on: 37 cells at four a side, 61 at five, 91 at six, and 127 at seven. 91 is the default, the same board Honeycomb opens on.", "Four hexagons, the same four Honeycomb is played on: 37 cells at four a side, 61 at five, 91 at six, and 127 at seven. 91 is the default, the same board Honeycomb opens on."],
-      "ask": "Awaiting translation."
+      "board": ["육각형 판 네 가지로, 벌집이 쓰는 네 가지와 같아요. 한 변이 4칸이면 37칸, 5칸이면 61칸, 6칸이면 91칸, 7칸이면 127칸이에요. 기본은 91칸이고, 벌집이 시작하는 판과 같아요.", "Four hexagons, the same four Honeycomb is played on: 37 cells at four a side, 61 at five, 91 at six, and 127 at seven. 91 is the default, the same board Honeycomb opens on."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

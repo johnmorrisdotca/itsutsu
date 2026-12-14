@@ -3,17 +3,17 @@
     "copy": {
       "hitofude": {
         "label": ["Hitofude", "Hitofude"],
-        "tagline": ["Draw one line through every square, passing the numbers in order.", "Draw one line through every square, passing the numbers in order."],
-        "inspiredBy": ["the one-line number path puzzle", "the one-line number path puzzle"],
-        "origin": ["A route that visits every point of a board exactly once is called a Hamiltonian path, after the Irish mathematician William Rowan Hamilton, who made a game of one in 1857. Drawn through a grid with its stops numbered, it has become a favourite puzzle of the day. 一筆 means one stroke of the brush: the line is never lifted. The boards here are made by our own code, a new one from every seed.", "A route that visits every point of a board exactly once is called a Hamiltonian path, after the Irish mathematician William Rowan Hamilton, who made a game of one in 1857. Drawn through a grid with its stops numbered, it has become a favourite puzzle of the day. 一筆 means one stroke of the brush: the line is never lifted. The boards here are made by our own code, a new one from every seed."],
+        "tagline": ["모든 칸을 지나는 선을 하나 그어, 숫자를 순서대로 지나가세요.", "Draw one line through every square, passing the numbers in order."],
+        "inspiredBy": ["한 줄로 잇는 숫자 경로 퍼즐", "the one-line number path puzzle"],
+        "origin": ["판 위의 모든 점을 정확히 한 번씩 지나는 경로를 해밀턴 경로라고 해요. 1857년에 이를 게임으로 만든 아일랜드의 수학자 윌리엄 로언 해밀턴의 이름에서 따왔어요. 번호가 매겨진 격자 위에 그리는 이 퍼즐은 요즘 매일 즐기는 인기 퍼즐이 되었어요. 一筆은 붓을 떼지 않고 한 번에 긋는다는 뜻이에요. 선을 한 번도 떼지 않아요. 여기 있는 판은 우리 코드가 직접 만들며, 시드마다 새 판이 나와요.", "A route that visits every point of a board exactly once is called a Hamiltonian path, after the Irish mathematician William Rowan Hamilton, who made a game of one in 1857. Drawn through a grid with its stops numbered, it has become a favourite puzzle of the day. 一筆 means one stroke of the brush: the line is never lifted. The boards here are made by our own code, a new one from every seed."],
         "rules": [
-          ["Draw one line from the square numbered 1 to the highest number, moving up, down, left or right, one square at a time.", "Draw one line from the square numbered 1 to the highest number, moving up, down, left or right, one square at a time."],
-          ["The line must pass the numbers in order and go through every square exactly once. A number out of its turn stops the line.", "The line must pass the numbers in order and go through every square exactly once. A number out of its turn stops the line."],
-          ["Drag from the end of the line, or tap a square beside it. Drag back along the line, or tap a square on it, to take back what comes after.", "Drag from the end of the line, or tap a square beside it. Drag back along the line, or tap a square on it, to take back what comes after."],
-          ["Every board has exactly one answer. The clock starts on your first step and stops when the last square is filled. Check tells you how many squares are off the answer, never which.", "Every board has exactly one answer. The clock starts on your first step and stops when the last square is filled. Check tells you how many squares are off the answer, never which."]
+          ["1이 적힌 칸에서 가장 큰 숫자까지 한 칸씩 위, 아래, 왼쪽, 오른쪽으로 움직이며 선을 하나 그으세요.", "Draw one line from the square numbered 1 to the highest number, moving up, down, left or right, one square at a time."],
+          ["선은 숫자를 순서대로 지나야 하고 모든 칸을 정확히 한 번씩 지나야 해요. 순서가 아닌 숫자를 만나면 선이 멈춰요.", "The line must pass the numbers in order and go through every square exactly once. A number out of its turn stops the line."],
+          ["선의 끝에서 드래그하거나 그 옆 칸을 탭하세요. 선을 따라 거꾸로 드래그하거나 선 위의 칸을 탭하면 그 뒤에 그은 선이 지워져요.", "Drag from the end of the line, or tap a square beside it. Drag back along the line, or tap a square on it, to take back what comes after."],
+          ["모든 판에는 정답이 딱 하나 있어요. 시계는 첫걸음에 시작해서 마지막 칸이 채워지면 멈춰요. 확인은 정답과 다른 칸이 몇 개인지만 알려 주고, 어느 칸인지는 알려 주지 않아요.", "Every board has exactly one answer. The clock starts on your first step and stops when the last square is filled. Check tells you how many squares are off the answer, never which."]
         ],
-        "board": ["6×6 is the usual size. 5×5 is quick; 7×7 and 8×8 are longer. At every size there are three levels: easy gives plenty of numbers, and hard only the ones the one answer needs.", "6×6 is the usual size. 5×5 is quick; 7×7 and 8×8 are longer. At every size there are three levels: easy gives plenty of numbers, and hard only the ones the one answer needs."],
-        "ask": "Awaiting translation."
+        "board": ["기본 크기는 6×6이에요. 5×5는 빠르게 끝나고, 7×7과 8×8은 더 오래 걸려요. 어느 크기에서든 레벨은 세 가지예요. 쉬움은 숫자를 넉넉히 주고, 어려움은 정답이 하나로 정해지는 데 꼭 필요한 숫자만 줘요.", "6×6 is the usual size. 5×5 is quick; 7×7 and 8×8 are longer. At every size there are three levels: easy gives plenty of numbers, and hard only the ones the one answer needs."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       }
     }
   }

@@ -2,88 +2,88 @@
   "puzzles": {
     "tables": {
       "bridges": {
-        "howTo": ["Tap an island, then one in line with it: once for a bridge, twice for two, three times to clear. Or drag between them.", "Tap an island, then one in line with it: once for a bridge, twice for two, three times to clear. Or drag between them."],
-        "chosen": ["Now tap an island in line with it, across or down.", "Now tap an island in line with it, across or down."],
-        "crossing": ["That bridge would cross another. Take the other one away first.", "That bridge would cross another. Take the other one away first."],
-        "allNumbers": ["Every island has its number, and it is not the answer yet: are they all joined into one?", "Every island has its number, and it is not the answer yet: are they all joined into one?"]
+        "howTo": ["섬을 탭한 다음, 같은 줄에 있는 섬을 탭하세요. 한 번 탭하면 다리 하나, 두 번이면 다리 둘, 세 번이면 지워져요. 두 섬 사이를 드래그해도 돼요.", "Tap an island, then one in line with it: once for a bridge, twice for two, three times to clear. Or drag between them."],
+        "chosen": ["이제 같은 가로줄이나 세로줄에 있는 섬을 탭하세요.", "Now tap an island in line with it, across or down."],
+        "crossing": ["그 다리는 다른 다리와 겹쳐요. 먼저 다른 다리를 없애세요.", "That bridge would cross another. Take the other one away first."],
+        "allNumbers": ["모든 섬의 숫자가 채워졌지만 아직 정답은 아니에요. 섬이 전부 하나로 이어졌나요?", "Every island has its number, and it is not the answer yet: are they all joined into one?"]
       },
       "bridgesCells": {
-        ".": ["cleared", "cleared"],
-        "-": ["one bridge across", "one bridge across"],
-        "=": ["two bridges across", "two bridges across"],
-        "|": ["one bridge down", "one bridge down"],
-        "H": ["two bridges down", "two bridges down"]
+        ".": ["비어 있음", "cleared"],
+        "-": ["가로 다리 하나", "one bridge across"],
+        "=": ["가로 다리 둘", "two bridges across"],
+        "|": ["세로 다리 하나", "one bridge down"],
+        "H": ["세로 다리 둘", "two bridges down"]
       },
       "picture": {
-        "howTo": ["Tap to shade, again for ✕, again to clear. Drag along a row or column to do the same to every square like the first.", "Tap to shade, again for ✕, again to clear. Drag along a row or column to do the same to every square like the first."],
-        "howToMark": ["Tap to mark ✕, again to shade, again to clear. Drag along a row or column to do the same to every square like the first.", "Tap to mark ✕, again to shade, again to clear. Drag along a row or column to do the same to every square like the first."],
+        "howTo": ["탭하면 칠해지고, 한 번 더 탭하면 ✕, 또 탭하면 지워져요. 행이나 열을 따라 드래그하면 처음 칸과 같은 칸이 모두 똑같이 바뀌어요.", "Tap to shade, again for ✕, again to clear. Drag along a row or column to do the same to every square like the first."],
+        "howToMark": ["탭하면 ✕ 표시, 한 번 더 탭하면 칠해지고, 또 탭하면 지워져요. 행이나 열을 따라 드래그하면 처음 칸과 같은 칸이 모두 똑같이 바뀌어요.", "Tap to mark ✕, again to shade, again to clear. Drag along a row or column to do the same to every square like the first."],
         "pens": {
-          "shade": ["Shade", "Shade"],
-          "mark": ["Mark ✕", "Mark ✕"]
+          "shade": ["칠하기", "Shade"],
+          "mark": ["✕ 표시", "Mark ✕"]
         },
-        "pensLabel": ["First tap", "First tap"]
+        "pensLabel": ["첫 번째 탭", "First tap"]
       },
       "pictureCells": {
-        ".": ["cleared", "cleared"],
-        "#": ["shaded", "shaded"],
-        "x": ["marked empty", "marked empty"]
+        ".": ["비어 있음", "cleared"],
+        "#": ["칠함", "shaded"],
+        "x": ["빈 칸으로 표시함", "marked empty"]
       },
       "pencil": {
         "shikaku": {
-          "howTo": ["Tap one corner of a rectangle, then the opposite corner.", "Tap one corner of a rectangle, then the opposite corner."],
-          "corner": ["Now tap the opposite corner.", "Now tap the opposite corner."],
-          "step": ["a rectangle", "a rectangle"]
+          "howTo": ["직사각형의 한 모서리를 탭한 다음, 반대쪽 모서리를 탭하세요.", "Tap one corner of a rectangle, then the opposite corner."],
+          "corner": ["이제 반대쪽 모서리를 탭하세요.", "Now tap the opposite corner."],
+          "step": ["직사각형", "a rectangle"]
         },
         "akari": {
-          "howTo": ["Tap a white square to put a bulb in it.", "Tap a white square to put a bulb in it."],
-          "step": ["a bulb", "a bulb"]
+          "howTo": ["하얀 칸을 탭하면 전구가 놓여요.", "Tap a white square to put a bulb in it."],
+          "step": ["전구", "a bulb"]
         },
         "loop": {
-          "howTo": ["Tap a line between two dots to draw it.", "Tap a line between two dots to draw it."],
-          "step": ["a line", "a line"]
+          "howTo": ["두 점 사이의 선을 탭하면 선이 그려져요.", "Tap a line between two dots to draw it."],
+          "step": ["선", "a line"]
         },
         "hitori": {
-          "howTo": ["Tap a square to shade it.", "Tap a square to shade it."],
-          "step": ["shaded", "shaded"]
+          "howTo": ["칸을 탭하면 칠해져요.", "Tap a square to shade it."],
+          "step": ["칠함", "shaded"]
         },
         "regions": {
-          "howTo": ["Tap a cell, then a number.", "Tap a cell, then a number."]
+          "howTo": ["칸을 탭한 다음 숫자를 탭하세요.", "Tap a cell, then a number."]
         },
         "crossSums": {
-          "howTo": ["Tap a white cell, then a digit.", "Tap a white cell, then a digit."]
+          "howTo": ["하얀 칸을 탭한 다음 숫자를 탭하세요.", "Tap a white cell, then a digit."]
         }
       },
       "jirai": {
-        "howTo": ["Tap a square to uncover it. Press and hold, or turn on Flag, to flag a mine.", "Tap a square to uncover it. Press and hold, or turn on Flag, to flag a mine."],
-        "flagging": ["Flag is on: tap a square to flag it, and again to take the flag off.", "Flag is on: tap a square to flag it, and again to take the flag off."],
-        "label": ["Jirai board, {0} by {0}. Tap a square to uncover it; press and hold, or right-click, to flag it.", "Jirai board, {0} by {0}. Tap a square to uncover it; press and hold, or right-click, to flag it."],
+        "howTo": ["칸을 탭하면 열려요. 길게 누르거나 깃발 모드를 켜면 지뢰에 깃발을 꽂을 수 있어요.", "Tap a square to uncover it. Press and hold, or turn on Flag, to flag a mine."],
+        "flagging": ["깃발 모드가 켜져 있어요. 칸을 탭하면 깃발이 꽂히고, 다시 탭하면 깃발이 없어져요.", "Flag is on: tap a square to flag it, and again to take the flag off."],
+        "label": ["Jirai 판, {0}×{0}. 칸을 탭하면 열려요. 길게 누르거나 오른쪽 클릭하면 깃발을 꽂을 수 있어요.", "Jirai board, {0} by {0}. Tap a square to uncover it; press and hold, or right-click, to flag it."],
         "minesLeft": {
           "by": 0,
           "is": {
             "1": {
               "by": 1,
               "is": {
-                "0": ["1 mine left", "1 mine left"],
-                "1": ["1 mine left · 1 mistake", "1 mine left · 1 mistake"]
+                "0": ["남은 지뢰 1개", "1 mine left"],
+                "1": ["남은 지뢰 1개 · 실수 1번", "1 mine left · 1 mistake"]
               },
-              "other": ["1 mine left · {1} mistakes", "1 mine left · {1} mistakes"]
+              "other": ["남은 지뢰 1개 · 실수 {1}번", "1 mine left · {1} mistakes"]
             }
           },
           "other": {
             "by": 1,
             "is": {
-              "0": ["{0} mines left", "{0} mines left"],
-              "1": ["{0} mines left · 1 mistake", "{0} mines left · 1 mistake"]
+              "0": ["남은 지뢰 {0}개", "{0} mines left"],
+              "1": ["남은 지뢰 {0}개 · 실수 1번", "{0} mines left · 1 mistake"]
             },
-            "other": ["{0} mines left · {1} mistakes", "{0} mines left · {1} mistakes"]
+            "other": ["남은 지뢰 {0}개 · 실수 {1}번", "{0} mines left · {1} mistakes"]
           }
         },
         "boom": {
           "by": 0,
           "is": {
-            "1": ["That was a mine. It is flagged where it lies, and counted as a mistake.", "That was a mine. It is flagged where it lies, and counted as a mistake."]
+            "1": ["지뢰였어요. 그 자리에 깃발이 꽂히고 실수로 세어져요.", "That was a mine. It is flagged where it lies, and counted as a mistake."]
           },
-          "other": ["{0} mines. They are flagged where they lie, and counted as mistakes.", "{0} mines. They are flagged where they lie, and counted as mistakes."]
+          "other": ["지뢰 {0}개예요. 그 자리에 깃발이 꽂히고 실수로 세어져요.", "{0} mines. They are flagged where they lie, and counted as mistakes."]
         }
       }
     }
