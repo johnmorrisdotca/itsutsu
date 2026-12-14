@@ -1,108 +1,108 @@
 {
   "variants": {
     "toroidalFive": {
-      "label": ["Toroidal Five", "Toroidal Five"],
-      "tagline": ["Five in a row on a board with no edges: every side joins its opposite.", "Five in a row on a board with no edges: every side joins its opposite."],
-      "origin": ["Our own game. Gomoku wrapped onto a torus, so the board has a middle everywhere and a corner nowhere.", "Our own game. Gomoku wrapped onto a torus, so the board has a middle everywhere and a corner nowhere."],
+      "label": ["环面五子棋", "Toroidal Five"],
+      "tagline": ["在没有边的棋盘上五子连线：每条边都与对边相连。", "Five in a row on a board with no edges: every side joins its opposite."],
+      "origin": ["我们自己的游戏。把五子棋裹到环面上，所以棋盘处处是中间，没有角。", "Our own game. Gomoku wrapped onto a torus, so the board has a middle everywhere and a corner nowhere."],
       "rules": [
-        ["Five in a row wins, as in freestyle.", "Five in a row wins, as in freestyle."],
-        ["The left and right edges join, and so do the top and bottom: a line running off one side continues from the other.", "The left and right edges join, and so do the top and bottom: a line running off one side continues from the other."],
-        ["Every intersection is therefore a centre intersection. There are no corners to hide in and no edge to shut a line against.", "Every intersection is therefore a centre intersection. There are no corners to hide in and no edge to shut a line against."],
-        ["A line still has to be five distinct stones — a run cannot wrap the whole way round and meet itself.", "A line still has to be five distinct stones — a run cannot wrap the whole way round and meet itself."]
+        ["五子连成一线获胜，和自由五子棋一样。", "Five in a row wins, as in freestyle."],
+        ["左右两边相连，上下两边也相连：一条线从一侧穿出，会从另一侧继续。", "The left and right edges join, and so do the top and bottom: a line running off one side continues from the other."],
+        ["因此每个交叉点都是中心交叉点。没有可躲的角，也没有可用来封堵一条线的边。", "Every intersection is therefore a centre intersection. There are no corners to hide in and no edge to shut a line against."],
+        ["一条线仍然必须是五颗不同的棋子——一排棋子不能绕棋盘整整一圈再与自己相接。", "A line still has to be five distinct stones — a run cannot wrap the whole way round and meet itself."]
       ],
-      "board": ["15×15 by default. A smaller board makes the wrapping easier to see.", "15×15 by default. A smaller board makes the wrapping easier to see."],
-      "ask": "Awaiting translation."
+      "board": ["默认15×15。棋盘小一些，更容易看清回绕。", "15×15 by default. A smaller board makes the wrapping easier to see."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "obstacleFive": {
-      "label": ["Obstacle Five", "Obstacle Five"],
-      "tagline": ["Five in a row across a board scattered with dead squares and hotspots.", "Five in a row across a board scattered with dead squares and hotspots."],
-      "origin": ["Our own game. The dead squares and hotspots of the drop family, on a board where stones stay where they are put.", "Our own game. The dead squares and hotspots of the drop family, on a board where stones stay where they are put."],
+      "label": ["障碍五子棋", "Obstacle Five"],
+      "tagline": ["在散布着废格和热点的棋盘上五子连线。", "Five in a row across a board scattered with dead squares and hotspots."],
+      "origin": ["我们自己的游戏。落子系列中的废格和热点，放在棋子落下就不动的棋盘上。", "Our own game. The dead squares and hotspots of the drop family, on a board where stones stay where they are put."],
       "rules": [
-        ["Five in a row wins.", "Five in a row wins."],
-        ["Six squares are dead: no stone may be played there, and no line runs through them.", "Six squares are dead: no stone may be played there, and no line runs through them."],
-        ["Two squares are hotspots, which count as a stone of either colour. A line may run through one.", "Two squares are hotspots, which count as a stone of either colour. A line may run through one."],
-        ["Because a hotspot serves both sides, the same one can sit in a line of each colour. A stone only ever counts for its own colour, so one played in the gap of the other colour's line blocks it.", "Because a hotspot serves both sides, the same one can sit in a line of each colour. A stone only ever counts for its own colour, so one played in the gap of the other colour's line blocks it."],
-        ["The squares are drawn from the game's seed, so both players see the same board and a replay lands them in the same places.", "The squares are drawn from the game's seed, so both players see the same board and a replay lands them in the same places."]
+        ["五子连成一线获胜。", "Five in a row wins."],
+        ["六个格子是废格：不能在上面落子，连线也不穿过。", "Six squares are dead: no stone may be played there, and no line runs through them."],
+        ["两个格子是热点，算作任一颜色的棋子。一条线可以穿过热点。", "Two squares are hotspots, which count as a stone of either colour. A line may run through one."],
+        ["因为热点对双方都有用，同一个热点可以同时出现在双方的连线里。一颗棋子只算它自己的颜色，所以下在另一种颜色连线空档里的棋子会挡住它。", "Because a hotspot serves both sides, the same one can sit in a line of each colour. A stone only ever counts for its own colour, so one played in the gap of the other colour's line blocks it."],
+        ["这些格子由本局的种子抽取，所以双方看到的棋盘相同，回放时它们也落在同样的位置。", "The squares are drawn from the game's seed, so both players see the same board and a replay lands them in the same places."]
       ],
-      "board": ["15×15 by default; the same eight squares are scattered whatever the size.", "15×15 by default; the same eight squares are scattered whatever the size."],
-      "ask": "Awaiting translation."
+      "board": ["默认15×15；无论棋盘多大，都散布同样的八个格子。", "15×15 by default; the same eight squares are scattered whatever the size."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "scatteredRocks": {
-      "label": ["Scattered Rocks", "Scattered Rocks"],
-      "tagline": ["Five in a row around twelve rocks and two hotspots, all there from the first move.", "Five in a row around twelve rocks and two hotspots, all there from the first move."],
-      "origin": ["Our own game, not a version of a published one. Obstacle Five's rocks and hotspots, twice as many rocks and anywhere on the board, chosen because two equal bots split sixty games 34 to 24 on it where plain five in a row went 60 to 0 to black.", "Our own game, not a version of a published one. Obstacle Five's rocks and hotspots, twice as many rocks and anywhere on the board, chosen because two equal bots split sixty games 34 to 24 on it where plain five in a row went 60 to 0 to black."],
+      "label": ["散落的岩石", "Scattered Rocks"],
+      "tagline": ["围绕十二块岩石和两个热点五子连线，从第一步起它们就都在。", "Five in a row around twelve rocks and two hotspots, all there from the first move."],
+      "origin": ["我们自己的游戏，不是某个已出版游戏的版本。障碍五子棋的岩石和热点，岩石多了一倍，可以在棋盘上任何位置，选它是因为两个实力相当的机器人在它上面下六十局是34比24，而普通五子连线是黑方60比0。", "Our own game, not a version of a published one. Obstacle Five's rocks and hotspots, twice as many rocks and anywhere on the board, chosen because two equal bots split sixty games 34 to 24 on it where plain five in a row went 60 to 0 to black."],
       "rules": [
-        ["Five in a row wins.", "Five in a row wins."],
-        ["Twelve points are rocks: no stone may be played there, and no line runs through one.", "Twelve points are rocks: no stone may be played there, and no line runs through one."],
-        ["Two points are hotspots, which count as a stone of either colour: a line of either colour may run through one, so the same hotspot can serve both players at once.", "Two points are hotspots, which count as a stone of either colour: a line of either colour may run through one, so the same hotspot can serve both players at once."],
-        ["The rocks and hotspots are laid from the game's seed anywhere but the centre point, so both players see the same board and a replay puts them in the same places.", "The rocks and hotspots are laid from the game's seed anywhere but the centre point, so both players see the same board and a replay puts them in the same places."]
+        ["五子连成一线获胜。", "Five in a row wins."],
+        ["十二个点是岩石：不能在上面落子，连线也不穿过。", "Twelve points are rocks: no stone may be played there, and no line runs through one."],
+        ["两个点是热点，算作任一颜色的棋子：任一颜色的线都可以穿过它，所以同一个热点可以同时为双方所用。", "Two points are hotspots, which count as a stone of either colour: a line of either colour may run through one, so the same hotspot can serve both players at once."],
+        ["岩石和热点由本局的种子布置在除中心点以外的任何位置，所以双方看到的棋盘相同，回放时它们也落在同样的位置。", "The rocks and hotspots are laid from the game's seed anywhere but the centre point, so both players see the same board and a replay puts them in the same places."]
       ],
-      "board": ["15×15 only: the board the rocks were tried on. Look at where the rocks cut the long lines before placing the first stone.", "15×15 only: the board the rocks were tried on. Look at where the rocks cut the long lines before placing the first stone."],
-      "ask": "Awaiting translation."
+      "board": ["只有15×15：试验岩石所用的棋盘。下第一颗棋子之前，先看看岩石把哪些长线截断了。", "15×15 only: the board the rocks were tried on. Look at where the rocks cut the long lines before placing the first stone."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "rockfall": {
-      "label": ["Rockfall", "Rockfall"],
-      "tagline": ["Five in a row on an open board, until twenty rocks and two hotspots fall after the eighth stone.", "Five in a row on an open board, until twenty rocks and two hotspots fall after the eighth stone."],
-      "origin": ["Our own game, not a version of a published one. Chosen from the same playtest as Scattered Rocks: over sixty games between two equal bots it went 23 to 21 with sixteen drawn, the closest to even of every board tried.", "Our own game, not a version of a published one. Chosen from the same playtest as Scattered Rocks: over sixty games between two equal bots it went 23 to 21 with sixteen drawn, the closest to even of every board tried."],
+      "label": ["落石", "Rockfall"],
+      "tagline": ["在空棋盘上五子连线，直到第八颗棋子之后落下二十块岩石和两个热点。", "Five in a row on an open board, until twenty rocks and two hotspots fall after the eighth stone."],
+      "origin": ["我们自己的游戏，不是某个已出版游戏的版本。选自与散落的岩石相同的试玩：两个实力相当的机器人下六十局，结果是23比21，另有十六局和棋，是所有试过的棋盘中最接近均势的。", "Our own game, not a version of a published one. Chosen from the same playtest as Scattered Rocks: over sixty games between two equal bots it went 23 to 21 with sixteen drawn, the closest to even of every board tried."],
       "rules": [
-        ["Five in a row wins, and the board starts empty.", "Five in a row wins, and the board starts empty."],
-        ["When the eighth stone has been played, twenty rocks and two hotspots fall onto the board, laid from the game's seed.", "When the eighth stone has been played, twenty rocks and two hotspots fall onto the board, laid from the game's seed."],
-        ["A rock or hotspot that falls on a stone is lost: the stone stays. A hotspot that would finish a five by itself is lost too, so the fall never decides a game.", "A rock or hotspot that falls on a stone is lost: the stone stays. A hotspot that would finish a five by itself is lost too, so the fall never decides a game."],
-        ["A rock is a point no stone may be played on and no line runs through. A hotspot counts as a stone of either colour, so a line of either colour may run through it.", "A rock is a point no stone may be played on and no line runs through. A hotspot counts as a stone of either colour, so a line of either colour may run through it."]
+        ["五子连成一线获胜，棋盘开局为空。", "Five in a row wins, and the board starts empty."],
+        ["第八颗棋子下完后，二十块岩石和两个热点按本局的种子落到棋盘上。", "When the eighth stone has been played, twenty rocks and two hotspots fall onto the board, laid from the game's seed."],
+        ["落在棋子上的岩石或热点会作废：棋子留着。单靠自己就能凑成五连的热点也会作废，所以落下的东西绝不会决定胜负。", "A rock or hotspot that falls on a stone is lost: the stone stays. A hotspot that would finish a five by itself is lost too, so the fall never decides a game."],
+        ["岩石是一个不能落子、连线也不穿过的点。热点算作任一颜色的棋子，所以任一颜色的线都可以穿过它。", "A rock is a point no stone may be played on and no line runs through. A hotspot counts as a stone of either colour, so a line of either colour may run through it."]
       ],
-      "board": ["15×15 only: the board the rocks were tried on. A line built early may be cut by the fall, so the first eight stones are about room as much as shape.", "15×15 only: the board the rocks were tried on. A line built early may be cut by the fall, so the first eight stones are about room as much as shape."],
-      "ask": "Awaiting translation."
+      "board": ["只有15×15：试验岩石所用的棋盘。早早形成的线可能被落下的东西截断，所以前八颗棋子既要看形状，也要看空间。", "15×15 only: the board the rocks were tried on. A line built early may be cut by the fall, so the first eight stones are about room as much as shape."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dominoFive": {
-      "label": ["Domino Five", "Domino Five"],
-      "tagline": ["Gomoku with dominoes: every piece is two stones, and not always yours.", "Gomoku with dominoes: every piece is two stones, and not always yours."],
-      "origin": ["Our own game. Both players draw the same random run of dominoes and can see what is coming.", "Our own game. Both players draw the same random run of dominoes and can see what is coming."],
+      "label": ["多米诺五子棋", "Domino Five"],
+      "tagline": ["用多米诺骨牌下的五子棋：每块牌是两颗棋子，而且不一定是你的颜色。", "Gomoku with dominoes: every piece is two stones, and not always yours."],
+      "origin": ["我们自己的游戏。双方抽到同样的随机多米诺序列，并且能看到接下来是什么。", "Our own game. Both players draw the same random run of dominoes and can see what is coming."],
       "rules": [
-        ["Each turn you must lay the next domino in the queue: two stones side by side, black-black, white-white, black-white or white-black. Turn it any way you like.", "Each turn you must lay the next domino in the queue: two stones side by side, black-black, white-white, black-white or white-black. Turn it any way you like."],
-        ["Both players draw from the same queue, so your fifth piece is your opponent's fifth piece. The next three are shown to both.", "Both players draw from the same queue, so your fifth piece is your opponent's fifth piece. The next three are shown to both."],
-        ["Five in a row wins for its colour, whoever laid the stones. A domino that completes both colours at once is a draw.", "Five in a row wins for its colour, whoever laid the stones. A domino that completes both colours at once is a draw."],
-        ["If no domino fits anywhere, the turn passes; two passes in a row end the game as a draw.", "If no domino fits anywhere, the turn passes; two passes in a row end the game as a draw."]
+        ["每回合你必须放下队列中的下一块多米诺：并排的两颗棋子，黑黑、白白、黑白或白黑。可以任意旋转。", "Each turn you must lay the next domino in the queue: two stones side by side, black-black, white-white, black-white or white-black. Turn it any way you like."],
+        ["双方从同一条队列中抽取，所以你的第五块就是对手的第五块。接下来的三块对双方都可见。", "Both players draw from the same queue, so your fifth piece is your opponent's fifth piece. The next three are shown to both."],
+        ["五子连成一线，属于这种颜色的一方获胜，无论是谁放的棋子。一块多米诺同时让两种颜色都连成五子，则为和棋。", "Five in a row wins for its colour, whoever laid the stones. A domino that completes both colours at once is a draw."],
+        ["如果没有任何地方能放下多米诺，这回合跳过；连续两次跳过，游戏以和棋结束。", "If no domino fits anywhere, the turn passes; two passes in a row end the game as a draw."]
       ],
-      "board": ["15×15 by default; 13×13 for a sharper game, 19×19 for a long one.", "15×15 by default; 13×13 for a sharper game, 19×19 for a long one."],
-      "ask": "Awaiting translation."
+      "board": ["默认15×15；13×13更紧张，19×19更长。", "15×15 by default; 13×13 for a sharper game, 19×19 for a long one."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "blockFive": {
-      "label": ["Block Five", "Block Five"],
-      "tagline": ["Gomoku with falling-block pieces: four stones each, two of each colour.", "Gomoku with falling-block pieces: four stones each, two of each colour."],
-      "origin": ["Our own game. The seven four-square shapes, coloured two and two, in a queue both players share.", "Our own game. The seven four-square shapes, coloured two and two, in a queue both players share."],
+      "label": ["阻挡五子棋", "Block Five"],
+      "tagline": ["用落块形状的棋块下五子棋：每块四颗棋子，每种颜色两颗。", "Gomoku with falling-block pieces: four stones each, two of each colour."],
+      "origin": ["我们自己的游戏。七种四格形状，两黑两白着色，排在双方共用的队列里。", "Our own game. The seven four-square shapes, coloured two and two, in a queue both players share."],
       "rules": [
-        ["Each turn you lay the next piece in the queue: one of the seven four-square shapes, holding two black and two white stones. Rotate or flip it as you like.", "Each turn you lay the next piece in the queue: one of the seven four-square shapes, holding two black and two white stones. Rotate or flip it as you like."],
-        ["Both players draw from the same queue, and the next three pieces are shown to both, as in a two-player falling-block match.", "Both players draw from the same queue, and the next three pieces are shown to both, as in a two-player falling-block match."],
-        ["Instead of a piece you may lay a single stone of your own colour to fill a gap. Each player has six singles for the whole game.", "Instead of a piece you may lay a single stone of your own colour to fill a gap. Each player has six singles for the whole game."],
-        ["Five in a row wins for its colour, whoever laid it. Both colours at once is a draw. If nothing fits and no singles remain, the turn passes; two passes in a row is a draw.", "Five in a row wins for its colour, whoever laid it. Both colours at once is a draw. If nothing fits and no singles remain, the turn passes; two passes in a row is a draw."]
+        ["每回合你放下队列中的下一块：七种四格形状之一，含两颗黑子和两颗白子。可以任意旋转或翻转。", "Each turn you lay the next piece in the queue: one of the seven four-square shapes, holding two black and two white stones. Rotate or flip it as you like."],
+        ["双方从同一条队列中抽取，接下来的三块对双方都可见，就像双人落块对战一样。", "Both players draw from the same queue, and the next three pieces are shown to both, as in a two-player falling-block match."],
+        ["你也可以不放整块，而放一颗自己颜色的单子来填补空缺。每位玩家整局有六颗单子。", "Instead of a piece you may lay a single stone of your own colour to fill a gap. Each player has six singles for the whole game."],
+        ["五子连成一线，属于这种颜色的一方获胜，无论是谁放的。两种颜色同时连成则为和棋。如果没有地方能放，也没有单子可用，这回合跳过；连续两次跳过则为和棋。", "Five in a row wins for its colour, whoever laid it. Both colours at once is a draw. If nothing fits and no singles remain, the turn passes; two passes in a row is a draw."]
       ],
-      "board": ["15×15 by default; 19×19 gives the shapes room.", "15×15 by default; 19×19 gives the shapes room."],
-      "ask": "Awaiting translation."
+      "board": ["默认15×15；19×19给形状留出更多空间。", "15×15 by default; 19×19 gives the shapes room."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "twistFive": {
-      "label": ["Twist Five", "Twist Five"],
-      "tagline": ["Place a stone, then turn one quarter of the board. Five wins.", "Place a stone, then turn one quarter of the board. Five wins."],
-      "origin": ["Our version of the quadrant-rotation game, on four 3×3 quadrants.", "Our version of the quadrant-rotation game, on four 3×3 quadrants."],
+      "label": ["旋转五子棋", "Twist Five"],
+      "tagline": ["放一颗棋子，然后旋转棋盘的四分之一。五连获胜。", "Place a stone, then turn one quarter of the board. Five wins."],
+      "origin": ["我们版本的象限旋转游戏，用四个3×3的象限。", "Our version of the quadrant-rotation game, on four 3×3 quadrants."],
       "rules": [
-        ["A move is two parts: place a stone anywhere, then turn any one of the four 3×3 quadrants a quarter, either way.", "A move is two parts: place a stone anywhere, then turn any one of the four 3×3 quadrants a quarter, either way."],
-        ["Five in a row, anywhere on the board and for either colour, ends the game after the turn. Five made by placing alone wins at once.", "Five in a row, anywhere on the board and for either colour, ends the game after the turn. Five made by placing alone wins at once."],
-        ["If the turn makes five for both colours, the game is a draw.", "If the turn makes five for both colours, the game is a draw."],
-        ["A full board with no five, after its last turn, is a draw.", "A full board with no five, after its last turn, is a draw."]
+        ["一步棋分两部分：先在任意位置放一颗棋子，然后把四个3×3象限中的任意一个旋转四分之一圈，方向不限。", "A move is two parts: place a stone anywhere, then turn any one of the four 3×3 quadrants a quarter, either way."],
+        ["任何位置、任何一种颜色的五连，都会在这个回合之后结束游戏。仅靠放子形成的五连立即获胜。", "Five in a row, anywhere on the board and for either colour, ends the game after the turn. Five made by placing alone wins at once."],
+        ["如果这个回合让两种颜色都形成五连，则为和棋。", "If the turn makes five for both colours, the game is a draw."],
+        ["棋盘下满而在最后一个回合之后没有五连，为和棋。", "A full board with no five, after its last turn, is a draw."]
       ],
-      "board": ["6×6, divided into four quadrants.", "6×6, divided into four quadrants."],
-      "ask": "Awaiting translation."
+      "board": ["6×6，分为四个象限。", "6×6, divided into four quadrants."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "twistFour": {
-      "label": ["Twist Four", "Twist Four"],
-      "tagline": ["The small twist game: four 2×2 quadrants, four in a row.", "The small twist game: four 2×2 quadrants, four in a row."],
-      "origin": ["Our own smaller board for the rotation mechanic.", "Our own smaller board for the rotation mechanic."],
+      "label": ["旋转四子棋", "Twist Four"],
+      "tagline": ["小型旋转游戏：四个2×2的象限，四子连线。", "The small twist game: four 2×2 quadrants, four in a row."],
+      "origin": ["我们为旋转机制设计的更小的棋盘。", "Our own smaller board for the rotation mechanic."],
       "rules": [
-        ["Place a stone, then turn any one of the four 2×2 quadrants a quarter.", "Place a stone, then turn any one of the four 2×2 quadrants a quarter."],
-        ["Four in a row, anywhere and for either colour, wins after the turn.", "Four in a row, anywhere and for either colour, wins after the turn."],
-        ["Four for both at once is a draw, and so is a full board.", "Four for both at once is a draw, and so is a full board."]
+        ["放一颗棋子，然后把四个2×2象限中的任意一个旋转四分之一圈。", "Place a stone, then turn any one of the four 2×2 quadrants a quarter."],
+        ["任何位置、任何一种颜色的四连，在这个回合之后获胜。", "Four in a row, anywhere and for either colour, wins after the turn."],
+        ["双方同时四连则为和棋，棋盘下满也是和棋。", "Four for both at once is a draw, and so is a full board."]
       ],
-      "board": ["4×4. Fast and surprisingly sharp.", "4×4. Fast and surprisingly sharp."],
-      "ask": "Awaiting translation."
+      "board": ["4×4。节奏快，出人意料地紧张。", "4×4. Fast and surprisingly sharp."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

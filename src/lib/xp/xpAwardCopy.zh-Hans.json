@@ -1,541 +1,541 @@
 {
   "awards": {
     "joined": {
-      "label": "Joined",
-      "blurb": "For being here at all. Once, ever.",
-      "sentence": "Welcome to Itsutsu.",
+      "label": "加入",
+      "blurb": "因为你来到这里。只有一次。",
+      "sentence": "欢迎来到Itsutsu。",
       "back": "Joined. For being here at all. Once, ever.. Welcome to Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dailyVisit": {
-      "label": "A new day",
-      "blurb": "For looking in, once a day.",
-      "sentence": "Good to see you again.",
+      "label": "新的一天",
+      "blurb": "因为你每天来看一眼。",
+      "sentence": "很高兴再次见到你。",
       "back": "A new day. For looking in, once a day.. Good to see you again.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dayStreak7": {
-      "label": "Seven days running",
-      "blurb": "For a week of days without missing one.",
-      "sentence": "Seven days in a row.",
+      "label": "连续七天",
+      "blurb": "因为连续一周，一天都没有落下。",
+      "sentence": "连续七天。",
       "back": "Seven days running. For a week of days without missing one.. Seven days in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dayStreak30": {
-      "label": "Thirty days running",
-      "blurb": "For a month of days without missing one.",
-      "sentence": "Thirty days in a row.",
+      "label": "连续三十天",
+      "blurb": "因为连续一个月，一天都没有落下。",
+      "sentence": "连续三十天。",
       "back": "Thirty days running. For a month of days without missing one.. Thirty days in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dayStreak100": {
-      "label": "A hundred days running",
-      "blurb": "For a hundred days without missing one.",
-      "sentence": "A hundred days in a row.",
+      "label": "连续一百天",
+      "blurb": "因为连续一百天，一天都没有落下。",
+      "sentence": "连续一百天。",
       "back": "A hundred days running. For a hundred days without missing one.. A hundred days in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dayStreak365": {
-      "label": "A year running",
-      "blurb": "For a whole year without missing a day. It repeats, so it is worth repeating for.",
-      "sentence": "A year without missing a day.",
+      "label": "连续一年",
+      "blurb": "因为一整年没有落下一天。它会重复发放，所以值得为它一再坚持。",
+      "sentence": "一年没有落下一天。",
       "back": "A year running. For a whole year without missing a day. It repeats, so it is worth repeating for.. A year without missing a day.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "weekendGame": {
-      "label": "Weekend game",
-      "blurb": "For finishing a game at the weekend. Once a weekend.",
-      "sentence": "A game at the weekend.",
+      "label": "周末游戏",
+      "blurb": "因为在周末完成了一局游戏。每个周末一次。",
+      "sentence": "周末的一局游戏。",
       "back": "Weekend game. For finishing a game at the weekend. Once a weekend.. A game at the weekend.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "backFromAway": {
-      "label": "Back from away",
-      "blurb": "For coming back after time away.",
-      "sentence": "Welcome back.",
+      "label": "离开后回来",
+      "blurb": "因为离开一段时间后回来了。",
+      "sentence": "欢迎回来。",
       "back": "Back from away. For coming back after time away.. Welcome back.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearHere": {
-      "label": "A year on Itsutsu",
-      "blurb": "For every year since you joined, with a hundred games played here.",
-      "sentence": "Another year on Itsutsu.",
+      "label": "在Itsutsu一年",
+      "blurb": "因为自你加入以来的每一年，且在这里玩过一百局游戏。",
+      "sentence": "在Itsutsu又一年。",
       "back": "A year on Itsutsu. For every year since you joined, with a hundred games played here.. Another year on Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearsHere5": {
-      "label": "Five years on Itsutsu",
-      "blurb": "For five years since you joined, with a hundred games played here. Once.",
-      "sentence": "Five years on Itsutsu.",
+      "label": "在Itsutsu五年",
+      "blurb": "因为自你加入以来满五年，且在这里玩过一百局游戏。只有一次。",
+      "sentence": "在Itsutsu五年。",
       "back": "Five years on Itsutsu. For five years since you joined, with a hundred games played here. Once.. Five years on Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearsHere10": {
-      "label": "Ten years on Itsutsu",
-      "blurb": "For ten years since you joined, with a hundred games played here. Once.",
-      "sentence": "Ten years on Itsutsu.",
+      "label": "在Itsutsu十年",
+      "blurb": "因为自你加入以来满十年，且在这里玩过一百局游戏。只有一次。",
+      "sentence": "在Itsutsu十年。",
       "back": "Ten years on Itsutsu. For ten years since you joined, with a hundred games played here. Once.. Ten years on Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstGameEver": {
-      "label": "Your first game",
-      "blurb": "For finishing your very first game here.",
-      "sentence": "Your first game on Itsutsu.",
+      "label": "你的第一局游戏",
+      "blurb": "因为你完成了在这里的第一局游戏。",
+      "sentence": "你在Itsutsu的第一局游戏。",
       "back": "Your first game. For finishing your very first game here.. Your first game on Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "gameFinished": {
-      "label": "Game finished",
-      "blurb": "For seeing a game through, won or lost.",
-      "sentence": "A game seen through.",
+      "label": "完成一局",
+      "blurb": "因为把一局游戏下完，无论输赢。",
+      "sentence": "把一局游戏下完。",
       "back": "Game finished. For seeing a game through, won or lost.. A game seen through.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "gameWon": {
-      "label": "Game won",
-      "blurb": "For winning one, on top of what finishing it paid.",
-      "sentence": "A game won.",
+      "label": "赢下一局",
+      "blurb": "因为赢了一局，在完成对局所得的奖励之外另给。",
+      "sentence": "赢下一局。",
       "back": "Game won. For winning one, on top of what finishing it paid.. A game won.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wonVsPerson": {
-      "label": "Won against a person",
-      "blurb": "On top of the win, for beating somebody rather than something.",
-      "sentence": "Beat a real person.",
+      "label": "战胜玩家",
+      "blurb": "在获胜之外，因为你击败的是一个人，而不是一个程序。",
+      "sentence": "击败了一位真人。",
       "back": "Won against a person. On top of the win, for beating somebody rather than something.. Beat a real person.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wonVsBuddy": {
-      "label": "Won against a buddy",
-      "blurb": "On top again, for beating somebody on your buddy list.",
-      "sentence": "Beat one of your buddies.",
+      "label": "战胜好友",
+      "blurb": "再加一份，因为你击败了好友名单里的人。",
+      "sentence": "击败了你的一位好友。",
       "back": "Won against a buddy. On top again, for beating somebody on your buddy list.. Beat one of your buddies.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "revengeWin": {
-      "label": "Turned it around",
-      "blurb": "For beating somebody at a game they had beaten you at. Once per rivalry.",
-      "sentence": "You turned that one around.",
+      "label": "扭转局面",
+      "blurb": "因为你在对方曾经赢过你的那个游戏里反过来击败了对方。每对对手只有一次。",
+      "sentence": "你扭转了那一局。",
       "back": "Turned it around. For beating somebody at a game they had beaten you at. Once per rivalry.. You turned that one around.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longGame": {
-      "label": "A long game",
-      "blurb": "For a game that went the distance.",
-      "sentence": "That one went the distance.",
+      "label": "漫长的一局",
+      "blurb": "因为一局游戏打满了全程。",
+      "sentence": "那一局打满了全程。",
       "back": "A long game. For a game that went the distance.. That one went the distance.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "comeback": {
-      "label": "A comeback",
-      "blurb": "For winning a game you were losing.",
-      "sentence": "Won from behind.",
+      "label": "逆转",
+      "blurb": "因为赢下了一局本来落后的游戏。",
+      "sentence": "后来居上获胜。",
       "back": "A comeback. For winning a game you were losing.. Won from behind.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winStreak3": {
-      "label": "Three in a row",
-      "blurb": "For three wins without a loss between them.",
-      "sentence": "Three wins in a row.",
+      "label": "三连胜",
+      "blurb": "因为三场胜利之间没有败绩。",
+      "sentence": "连胜三场。",
       "back": "Three in a row. For three wins without a loss between them.. Three wins in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winStreak5": {
-      "label": "Five in a row",
-      "blurb": "For five wins without a loss between them.",
-      "sentence": "Five wins in a row.",
+      "label": "五连胜",
+      "blurb": "因为五场胜利之间没有败绩。",
+      "sentence": "连胜五场。",
       "back": "Five in a row. For five wins without a loss between them.. Five wins in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winStreak10": {
-      "label": "Ten in a row",
-      "blurb": "For ten wins without a loss between them.",
-      "sentence": "Ten wins in a row.",
+      "label": "十连胜",
+      "blurb": "因为十场胜利之间没有败绩。",
+      "sentence": "连胜十场。",
       "back": "Ten in a row. For ten wins without a loss between them.. Ten wins in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "upsetWin": {
-      "label": "An upset",
-      "blurb": "On top of the win, for beating an established player rated at least a hundred above you.",
-      "sentence": "You beat somebody better than you.",
+      "label": "爆冷",
+      "blurb": "在获胜之外，因为击败了等级分至少比你高一百的稳定玩家。",
+      "sentence": "你击败了比你强的人。",
       "back": "An upset. On top of the win, for beating an established player rated at least a hundred above you.. You beat somebody better than you.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "bigUpsetWin": {
-      "label": "A big upset",
-      "blurb": "On top of the win, for beating an established player rated at least two hundred above you.",
-      "sentence": "You beat somebody far better than you.",
+      "label": "大爆冷",
+      "blurb": "在获胜之外，因为击败了等级分至少比你高两百的稳定玩家。",
+      "sentence": "你击败了远比你强的人。",
       "back": "A big upset. On top of the win, for beating an established player rated at least two hundred above you.. You beat somebody far better than you.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "giantKilled": {
-      "label": "A giant killed",
-      "blurb": "On top of the win, for beating a highly ranked player rated at least three hundred above you.",
-      "sentence": "You beat one of the best players here.",
+      "label": "巨人杀手",
+      "blurb": "在获胜之外，因为击败了等级分至少比你高三百的高排名玩家。",
+      "sentence": "你击败了这里最强的玩家之一。",
       "back": "A giant killed. On top of the win, for beating a highly ranked player rated at least three hundred above you.. You beat one of the best players here.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstOfVariant": {
-      "label": "A game you had not played",
-      "blurb": "For your first game of a game. There are {games} of them.",
-      "sentence": "A game you had never played.",
+      "label": "没玩过的游戏",
+      "blurb": "因为你第一次玩一个游戏。共有{games}个。",
+      "sentence": "一个你从没玩过的游戏。",
       "back": "A game you had not played. For your first game of a game. There are {games} of them.. A game you had never played.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstWinAtVariant": {
-      "label": "First win at a game",
-      "blurb": "For your first win at one of the {games}.",
-      "sentence": "Your first win at this one.",
+      "label": "某游戏的首胜",
+      "blurb": "因为你在这{games}个游戏之一中第一次获胜。",
+      "sentence": "你在这个游戏中的首胜。",
       "back": "First win at a game. For your first win at one of the {games}.. Your first win at this one.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstOfFamily": {
-      "label": "A family you had not met",
-      "blurb": "For your first game from one of the {families} families.",
-      "sentence": "A whole family you had not met.",
+      "label": "没接触过的系列",
+      "blurb": "因为你第一次玩{families}个系列之一的游戏。",
+      "sentence": "一整个你从没接触过的系列。",
       "back": "A family you had not met. For your first game from one of the {families} families.. A whole family you had not met.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyFamilyPlayed": {
-      "label": "Every family played",
-      "blurb": "For playing a game from all {families} families.",
-      "sentence": "All {families} families played.",
+      "label": "玩遍每个系列",
+      "blurb": "因为你玩了全部{families}个系列中的游戏。",
+      "sentence": "玩遍全部{families}个系列。",
       "back": "Every family played. For playing a game from all {families} families.. All {families} families played.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyVariantPlayed": {
-      "label": "Every game played",
-      "blurb": "For playing all {games} games on the site.",
-      "sentence": "All {games} games played.",
+      "label": "玩遍每个游戏",
+      "blurb": "因为你玩了本站全部{games}个游戏。",
+      "sentence": "玩遍全部{games}个游戏。",
       "back": "Every game played. For playing all {games} games on the site.. All {games} games played.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyVariantWonInFamily": {
-      "label": "A family won",
-      "blurb": "For winning at every game in a family of more than one game. Paid on the win that completes it.",
-      "sentence": "You have won at every game in this family.",
+      "label": "拿下一个系列",
+      "blurb": "因为你在一个含多个游戏的系列中，每个游戏都赢过。在完成它的那一场胜利上发放。",
+      "sentence": "你已赢遍这个系列中的每个游戏。",
       "back": "A family won. For winning at every game in a family of more than one game. Paid on the win that completes it.. You have won at every game in this family.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "puzzleSolved": {
-      "label": "Puzzle solved",
-      "blurb": "For solving a puzzle right through, checked by the site. The same puzzle pays once.",
-      "sentence": "A puzzle solved.",
+      "label": "谜题已解",
+      "blurb": "因为一道谜题完整解出，并经本站检查。同一道谜题只发放一次。",
+      "sentence": "解出一道谜题。",
       "back": "Puzzle solved. For solving a puzzle right through, checked by the site. The same puzzle pays once.. A puzzle solved.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "puzzleEnded": {
-      "label": "Puzzle played out",
-      "blurb": "For playing a puzzle to its end without solving it: a word to its last guess, or any puzzle until its clock runs out. The same puzzle pays once.",
-      "sentence": "A puzzle played to the end.",
+      "label": "谜题已玩完",
+      "blurb": "因为一道谜题玩到了结尾但没有解出：一个单词猜到最后一次，或者任何谜题直到计时用完。同一道谜题只发放一次。",
+      "sentence": "一道谜题玩到了结尾。",
       "back": "Puzzle played out. For playing a puzzle to its end without solving it: a word to its last guess, or any puzzle until its clock runs out. The same puzzle pays once.. A puzzle played to the end.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "raceWon": {
-      "label": "Race won",
-      "blurb": "For the faster correct solve when two people race one puzzle.",
-      "sentence": "You won the race.",
+      "label": "赢下竞赛",
+      "blurb": "因为两个人比赛解同一道谜题时，更快解对。",
+      "sentence": "你赢下了这场竞赛。",
       "back": "Race won. For the faster correct solve when two people race one puzzle.. You won the race.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins10": {
-      "label": "Ten wins at a game",
-      "blurb": "For your tenth win at one of the games. Once per game.",
-      "sentence": "Ten wins at this game.",
+      "label": "某游戏十胜",
+      "blurb": "因为你在其中一个游戏中取得第十场胜利。每个游戏一次。",
+      "sentence": "在这个游戏中十胜。",
       "back": "Ten wins at a game. For your tenth win at one of the games. Once per game.. Ten wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins100": {
-      "label": "A hundred wins at a game",
-      "blurb": "For your hundredth win at one of the games. Once per game.",
-      "sentence": "A hundred wins at this game.",
+      "label": "某游戏一百胜",
+      "blurb": "因为你在其中一个游戏中取得第一百场胜利。每个游戏一次。",
+      "sentence": "在这个游戏中一百胜。",
       "back": "A hundred wins at a game. For your hundredth win at one of the games. Once per game.. A hundred wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins250": {
-      "label": "Two hundred and fifty wins",
-      "blurb": "For two hundred and fifty wins at one of the games. Once per game.",
-      "sentence": "Two hundred and fifty wins at this game.",
+      "label": "某游戏250胜",
+      "blurb": "因为你在其中一个游戏中取得第250场胜利。每个游戏一次。",
+      "sentence": "在这个游戏中250胜。",
       "back": "Two hundred and fifty wins. For two hundred and fifty wins at one of the games. Once per game.. Two hundred and fifty wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins500": {
-      "label": "Five hundred wins at a game",
-      "blurb": "For five hundred wins at one of the games. Once per game.",
-      "sentence": "Five hundred wins at this game.",
+      "label": "某游戏五百胜",
+      "blurb": "因为你在其中一个游戏中取得五百场胜利。每个游戏一次。",
+      "sentence": "在这个游戏中五百胜。",
       "back": "Five hundred wins at a game. For five hundred wins at one of the games. Once per game.. Five hundred wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins1000": {
-      "label": "A thousand wins at a game",
-      "blurb": "For a thousand wins at one of the games. Once per game.",
-      "sentence": "A thousand wins at this game.",
+      "label": "某游戏一千胜",
+      "blurb": "因为你在其中一个游戏中取得一千场胜利。每个游戏一次。",
+      "sentence": "在这个游戏中一千胜。",
       "back": "A thousand wins at a game. For a thousand wins at one of the games. Once per game.. A thousand wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses10": {
-      "label": "Good Sport",
-      "blurb": "For ten losses at one game. Somebody needed a game worth winning.",
-      "sentence": "Ten losses at this game. A good sport.",
-      "back": "Good Sport. For ten losses at one game. Somebody needed a game worth winning.. Ten losses at this game. A good sport.",
-      "ask": "Awaiting translation."
+      "label": "好风度",
+      "blurb": "因为在一个游戏中输了十局。总得有人给对手一场值得赢的对局。",
+      "sentence": "在这个游戏中输了十局。好风度。",
+      "back": "For ten losses at one game. Somebody has to give an opponent a game worth winning.",
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses50": {
-      "label": "Sparring Partner",
-      "blurb": "For fifty losses at one game. Everybody gets better against you.",
-      "sentence": "Fifty losses at this game. A sparring partner.",
+      "label": "陪练",
+      "blurb": "因为在一个游戏中输了五十局。每个人跟你下都能变强。",
+      "sentence": "在这个游戏中输了五十局。一位陪练。",
       "back": "Sparring Partner. For fifty losses at one game. Everybody gets better against you.. Fifty losses at this game. A sparring partner.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses100": {
-      "label": "Stepping Stone",
-      "blurb": "For a hundred losses at one game. Winners climbed on you, and thank you.",
-      "sentence": "A hundred losses at this game. A stepping stone.",
+      "label": "垫脚石",
+      "blurb": "因为在一个游戏中输了一百局。赢家踩着你向上爬，谢谢你。",
+      "sentence": "在这个游戏中输了一百局。一块垫脚石。",
       "back": "Stepping Stone. For a hundred losses at one game. Winners climbed on you, and thank you.. A hundred losses at this game. A stepping stone.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses250": {
-      "label": "Worthy Opponent",
-      "blurb": "For two hundred and fifty losses at one game, and still sitting down to play.",
-      "sentence": "Two hundred and fifty losses at this game. A worthy opponent.",
+      "label": "值得尊敬的对手",
+      "blurb": "因为在一个游戏中输了250局，仍然坐下来下。",
+      "sentence": "在这个游戏中输了250局。一位值得尊敬的对手。",
       "back": "Worthy Opponent. For two hundred and fifty losses at one game, and still sitting down to play.. Two hundred and fifty losses at this game. A worthy opponent.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses500": {
-      "label": "Never Gives Up",
-      "blurb": "For five hundred losses at one game. Nobody could make you stop.",
-      "sentence": "Five hundred losses at this game. You never give up.",
+      "label": "永不放弃",
+      "blurb": "因为在一个游戏中输了五百局。没人能让你停下。",
+      "sentence": "在这个游戏中输了五百局。你从不放弃。",
       "back": "Never Gives Up. For five hundred losses at one game. Nobody could make you stop.. Five hundred losses at this game. You never give up.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses1000": {
-      "label": "Legend of Grit",
-      "blurb": "For a thousand losses at one game. A legend of grit.",
-      "sentence": "A thousand losses at this game. A legend of grit.",
+      "label": "坚韧传奇",
+      "blurb": "因为在一个游戏中输了一千局。一位坚韧的传奇。",
+      "sentence": "在这个游戏中输了一千局。一位坚韧的传奇。",
       "back": "Legend of Grit. For a thousand losses at one game. A legend of grit.. A thousand losses at this game. A legend of grit.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "draws10": {
-      "label": "Stalemate Artist",
-      "blurb": "For ten drawn games at one game. Nobody got past you, and you got past nobody.",
-      "sentence": "Ten draws at this game. A stalemate artist.",
+      "label": "和棋大师",
+      "blurb": "因为在一个游戏中和棋十局。没人能赢过你，你也没赢过任何人。",
+      "sentence": "在这个游戏中和棋十局。和棋大师。",
       "back": "Stalemate Artist. For ten drawn games at one game. Nobody got past you, and you got past nobody.. Ten draws at this game. A stalemate artist.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouse": {
-      "label": "Full House",
-      "blurb": "For your first full board: twenty games at once, every one of them answered by an opponent.",
-      "sentence": "A full house. Twenty games on the go.",
+      "label": "满座",
+      "blurb": "因为你第一次下满全部座位：同时进行二十局，每一局都有对手回应。",
+      "sentence": "满座。同时进行着二十局。",
       "back": "Full House. For your first full board: twenty games at once, every one of them answered by an opponent.. A full house. Twenty games on the go.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "cleanSweepFirst": {
-      "label": "First Clean Sweep",
-      "blurb": "On top of the day's Clean Sweep, for the first day you kept a full board moving. Once.",
-      "sentence": "Your first clean sweep.",
+      "label": "首次清空",
+      "blurb": "在当天“清空”奖励之外，因为你第一天让满座的对局一直在走。只有一次。",
+      "sentence": "你的第一次清空。",
       "back": "First Clean Sweep. On top of the day's Clean Sweep, for the first day you kept a full board moving. Once.. Your first clean sweep.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "cleanSweep": {
-      "label": "Clean Sweep",
-      "blurb": "For a day at a full board with nothing left waiting on your move, and moves made that day.",
-      "sentence": "A clean sweep: nothing left waiting on you.",
+      "label": "清空",
+      "blurb": "因为一天内保持满座，没有任何一局还在等你走棋，并且当天走过棋。",
+      "sentence": "一次清空：没有任何对局在等你。",
       "back": "Clean Sweep. For a day at a full board with nothing left waiting on your move, and moves made that day.. A clean sweep: nothing left waiting on you.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo7": {
-      "label": "Full House Combo ×7",
-      "blurb": "For seven clean sweeps in a row: a full board, kept moving, every day for a week.",
-      "sentence": "Seven days of full houses, kept moving.",
+      "label": "满座连击×7",
+      "blurb": "因为连续七次清空：满座，保持走棋，持续一周的每一天。",
+      "sentence": "七天满座，保持走棋。",
       "back": "Full House Combo ×7. For seven clean sweeps in a row: a full board, kept moving, every day for a week.. Seven days of full houses, kept moving.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo15": {
-      "label": "Full House Combo ×15",
-      "blurb": "For fifteen clean sweeps in a row: a full board, kept moving, every day.",
-      "sentence": "Fifteen days of full houses, kept moving.",
+      "label": "满座连击×15",
+      "blurb": "因为连续十五次清空：满座，保持走棋，每一天都是。",
+      "sentence": "十五天满座，保持走棋。",
       "back": "Full House Combo ×15. For fifteen clean sweeps in a row: a full board, kept moving, every day.. Fifteen days of full houses, kept moving.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo30": {
-      "label": "Full House Combo ×30",
-      "blurb": "For thirty clean sweeps in a row: a month at a full board, kept moving.",
-      "sentence": "Thirty days of full houses, kept moving.",
+      "label": "满座连击×30",
+      "blurb": "因为连续三十次清空：一个月保持满座，一直走棋。",
+      "sentence": "三十天满座，保持走棋。",
       "back": "Full House Combo ×30. For thirty clean sweeps in a row: a month at a full board, kept moving.. Thirty days of full houses, kept moving.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo60": {
-      "label": "Full House Combo ×60",
-      "blurb": "For sixty clean sweeps in a row: two months at a full board, kept moving.",
-      "sentence": "Sixty days of full houses, kept moving.",
+      "label": "满座连击×60",
+      "blurb": "因为连续六十次清空：两个月保持满座，一直走棋。",
+      "sentence": "六十天满座，保持走棋。",
       "back": "Full House Combo ×60. For sixty clean sweeps in a row: two months at a full board, kept moving.. Sixty days of full houses, kept moving.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo120": {
-      "label": "Full House Combo ×120",
-      "blurb": "For a hundred and twenty clean sweeps in a row: four months at a full board.",
-      "sentence": "A hundred and twenty days of full houses.",
+      "label": "满座连击×120",
+      "blurb": "因为连续一百二十次清空：四个月保持满座。",
+      "sentence": "一百二十天满座。",
       "back": "Full House Combo ×120. For a hundred and twenty clean sweeps in a row: four months at a full board.. A hundred and twenty days of full houses.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo250": {
-      "label": "Full House Combo ×250",
-      "blurb": "For two hundred and fifty clean sweeps in a row at a full board.",
-      "sentence": "Two hundred and fifty days of full houses.",
+      "label": "满座连击×250",
+      "blurb": "因为连续250次保持满座并清空。",
+      "sentence": "250天满座。",
       "back": "Full House Combo ×250. For two hundred and fifty clean sweeps in a row at a full board.. Two hundred and fifty days of full houses.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo500": {
-      "label": "Full House Combo ×500",
-      "blurb": "For five hundred clean sweeps in a row at a full board.",
-      "sentence": "Five hundred days of full houses.",
+      "label": "满座连击×500",
+      "blurb": "因为连续五百次保持满座并清空。",
+      "sentence": "五百天满座。",
       "back": "Full House Combo ×500. For five hundred clean sweeps in a row at a full board.. Five hundred days of full houses.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo1000": {
-      "label": "Full House Combo ×1000",
-      "blurb": "For a thousand clean sweeps in a row at a full board. Nobody gets here by accident.",
-      "sentence": "A thousand days of full houses.",
+      "label": "满座连击×1000",
+      "blurb": "因为连续一千次保持满座并清空。没人是偶然走到这一步的。",
+      "sentence": "一千天满座。",
       "back": "Full House Combo ×1000. For a thousand clean sweeps in a row at a full board. Nobody gets here by accident.. A thousand days of full houses.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "gradeBeaten": {
-      "label": "A grade beaten",
-      "blurb": "For your first win against one of the five computer grades.",
-      "sentence": "A computer grade beaten.",
+      "label": "击败一个等级",
+      "blurb": "因为你第一次战胜五个机器人等级之一。",
+      "sentence": "击败了一个机器人等级。",
       "back": "A grade beaten. For your first win against one of the five computer grades.. A computer grade beaten.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyGradeBeaten": {
-      "label": "Every grade beaten",
-      "blurb": "For beating all five computer grades. The hardest ordinary goal here.",
-      "sentence": "All five grades beaten.",
+      "label": "击败每个等级",
+      "blurb": "因为击败了全部五个机器人等级。这里最难的普通目标。",
+      "sentence": "击败了全部五个等级。",
       "back": "Every grade beaten. For beating all five computer grades. The hardest ordinary goal here.. All five grades beaten.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "specialistBeaten": {
-      "label": "A specialist beaten",
-      "blurb": "For beating one of the two specialists at their own game.",
-      "sentence": "A specialist beaten at their own game.",
+      "label": "击败一位专家",
+      "blurb": "因为在其中一位专家擅长的游戏里击败了这位专家。",
+      "sentence": "在专家自己的拿手游戏里将其击败。",
       "back": "A specialist beaten. For beating one of the two specialists at their own game.. A specialist beaten at their own game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstBuddy": {
-      "label": "Your first buddy",
-      "blurb": "For adding somebody to your buddy list for the first time.",
-      "sentence": "Your first buddy.",
+      "label": "你的第一位好友",
+      "blurb": "因为你第一次把某人加入好友名单。",
+      "sentence": "你的第一位好友。",
       "back": "Your first buddy. For adding somebody to your buddy list for the first time.. Your first buddy.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "buddyAdded": {
-      "label": "A buddy added",
-      "blurb": "For adding somebody to your buddy list.",
-      "sentence": "A buddy added.",
+      "label": "添加了好友",
+      "blurb": "因为把某人加入好友名单。",
+      "sentence": "添加了一位好友。",
       "back": "A buddy added. For adding somebody to your buddy list.. A buddy added.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "challengeSent": {
-      "label": "Game offered",
-      "blurb": "For offering somebody a game.",
-      "sentence": "Game offered.",
+      "label": "发出对局邀请",
+      "blurb": "因为邀请某人下一局。",
+      "sentence": "发出了对局邀请。",
       "back": "Game offered. For offering somebody a game.. Game offered.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "challengeAnswered": {
-      "label": "Offer answered",
-      "blurb": "For answering somebody's offer of a game with a move.",
-      "sentence": "Offer answered.",
+      "label": "回应邀请",
+      "blurb": "因为用走一步棋回应了某人的对局邀请。",
+      "sentence": "回应了邀请。",
       "back": "Offer answered. For answering somebody's offer of a game with a move.. Offer answered.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "rematchPlayed": {
-      "label": "A rematch",
-      "blurb": "For taking a rematch. A game worth playing twice.",
-      "sentence": "A rematch.",
+      "label": "再来一局",
+      "blurb": "因为接受了再来一局。一局值得玩两次的游戏。",
+      "sentence": "再来一局。",
       "back": "A rematch. For taking a rematch. A game worth playing twice.. A rematch.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "forkPlayed": {
-      "label": "A fork",
-      "blurb": "For playing a position on from the middle of a finished game.",
-      "sentence": "A position played on.",
+      "label": "分支",
+      "blurb": "因为从一局已结束对局的中间继续下一个局面。",
+      "sentence": "继续下了一个局面。",
       "back": "A fork. For playing a position on from the middle of a finished game.. A position played on.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "timeGiven": {
-      "label": "Time given",
-      "blurb": "For giving your opponent more time when they needed it.",
-      "sentence": "That was sporting.",
+      "label": "给了时间",
+      "blurb": "因为在对手需要时给了对方更多时间。",
+      "sentence": "这很有风度。",
       "back": "Time given. For giving your opponent more time when they needed it.. That was sporting.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "applauseGiven": {
-      "label": "Applause given",
-      "blurb": "For applauding a game somebody played.",
-      "sentence": "Applause given.",
+      "label": "点了赞",
+      "blurb": "因为给别人下的一局游戏点赞。",
+      "sentence": "点了赞。",
       "back": "Applause given. For applauding a game somebody played.. Applause given.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "nameSet": {
-      "label": "A name set",
-      "blurb": "For choosing what you are called here.",
-      "sentence": "Your name is set.",
+      "label": "设置了名字",
+      "blurb": "因为选了你在这里的称呼。",
+      "sentence": "你的名字已设置。",
       "back": "A name set. For choosing what you are called here.. Your name is set.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "countrySet": {
-      "label": "A country set",
-      "blurb": "For saying where you are playing from.",
-      "sentence": "Your country is set.",
+      "label": "设置了国家",
+      "blurb": "因为说明了你在哪里玩。",
+      "sentence": "你的国家已设置。",
       "back": "A country set. For saying where you are playing from.. Your country is set.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "bioSet": {
-      "label": "Something about you",
-      "blurb": "For writing a line about yourself on your page.",
-      "sentence": "Your page says something about you.",
+      "label": "关于你的一点内容",
+      "blurb": "因为在你的页面上写了一句关于自己的话。",
+      "sentence": "你的页面上有关于你的内容。",
       "back": "Something about you. For writing a line about yourself on your page.. Your page says something about you.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wordsSet": {
-      "label": "Four words set",
-      "blurb": "For setting the four words that let you take a seat on any device.",
-      "sentence": "Your four words are set.",
+      "label": "设置了四个词",
+      "blurb": "因为设置了能让你在任何设备上入座的四个词。",
+      "sentence": "你的四个词已设置。",
       "back": "Four words set. For setting the four words that let you take a seat on any device.. Your four words are set.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "seatClaimedElsewhere": {
-      "label": "A seat on another device",
-      "blurb": "For taking your seat on somebody else's screen with your four words.",
-      "sentence": "You took your seat on another device.",
+      "label": "在另一台设备上入座",
+      "blurb": "因为用你的四个词在别人的屏幕上入座。",
+      "sentence": "你在另一台设备上入座了。",
       "back": "A seat on another device. For taking your seat on somebody else's screen with your four words.. You took your seat on another device.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "importedVolumes": {
     "importedGames": {
-      "label": "Games played elsewhere",
-      "blurb": "Credit for games finished on another site, from the record kept of them here.",
+      "label": "在别处玩过的对局",
+      "blurb": "为在另一个站点完成的对局所给的积分，依据这里保存的记录。",
       "back": "Games played elsewhere. Credit for games finished on another site, from the record kept of them here.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "importedWins": {
-      "label": "Games won elsewhere",
-      "blurb": "Credit for games won on another site, on top of finishing them.",
+      "label": "在别处赢下的对局",
+      "blurb": "为在另一个站点赢下的对局所给的积分，在完成对局之外另给。",
       "back": "Games won elsewhere. Credit for games won on another site, on top of finishing them.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "importedTournamentGames": {
-      "label": "Tournament games elsewhere",
-      "blurb": "Credit for tournament games finished on another site, worth more than ordinary play.",
+      "label": "在别处的锦标赛对局",
+      "blurb": "为在另一个站点完成的锦标赛对局所给的积分，比普通对局价值更高。",
       "back": "Tournament games elsewhere. Credit for tournament games finished on another site, worth more than ordinary play.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "importedTournamentWins": {
-      "label": "Tournament wins elsewhere",
-      "blurb": "Credit for tournament games won on another site.",
+      "label": "在别处的锦标赛胜利",
+      "blurb": "为在另一个站点赢下的锦标赛对局所给的积分。",
       "back": "Tournament wins elsewhere. Credit for tournament games won on another site.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

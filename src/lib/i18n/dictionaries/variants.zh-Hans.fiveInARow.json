@@ -1,110 +1,110 @@
 {
   "variants": {
     "freestyle": {
-      "label": ["Gomoku", "Gomoku"],
-      "tagline": ["Five or more in a row wins.", "Five or more in a row wins."],
-      "origin": ["The game as it is played everywhere, with no restrictions at all: the plain name belongs to the plain game, and the others are this one with a rule tightened.", "The game as it is played everywhere, with no restrictions at all: the plain name belongs to the plain game, and the others are this one with a rule tightened."],
+      "label": ["五子棋", "Gomoku"],
+      "tagline": ["五子或更多连成一线获胜。", "Five or more in a row wins."],
+      "origin": ["全世界通行的下法，没有任何限制：最朴素的名字属于最朴素的游戏，其他的都是在这个游戏上收紧了一条规则。", "The game as it is played everywhere, with no restrictions at all: the plain name belongs to the plain game, and the others are this one with a rule tightened."],
       "rules": [
-        ["Players take turns placing one stone on any empty intersection.", "Players take turns placing one stone on any empty intersection."],
-        ["The first to line up five or more of their own stones, in any direction, wins.", "The first to line up five or more of their own stones, in any direction, wins."],
-        ["An overline of six or more counts as a win.", "An overline of six or more counts as a win."],
-        ["Either colour may open, or the first stone can be drawn by lot.", "Either colour may open, or the first stone can be drawn by lot."]
+        ["玩家轮流在任意空的交叉点上放一颗棋子。", "Players take turns placing one stone on any empty intersection."],
+        ["率先把五颗或更多自己的棋子沿任意方向排成一线者获胜。", "The first to line up five or more of their own stones, in any direction, wins."],
+        ["六子或更多的长连也算获胜。", "An overline of six or more counts as a win."],
+        ["任何一种颜色都可以先下，或者通过抽签决定第一颗棋子。", "Either colour may open, or the first stone can be drawn by lot."]
       ],
-      "board": ["Any size. Black has a proven forced win on 15×15 with perfect play, so stronger players give the first stone away or pick an opening protocol.", "Any size. Black has a proven forced win on 15×15 with perfect play, so stronger players give the first stone away or pick an opening protocol."],
-      "ask": "Awaiting translation."
+      "board": ["任意大小。在15×15上，黑方在完美下法下有已被证明的必胜法，所以较强的棋手会让出先手，或选用某种开局协议。", "Any size. Black has a proven forced win on 15×15 with perfect play, so stronger players give the first stone away or pick an opening protocol."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "standard": {
-      "label": ["Tournament Gomoku", "Tournament Gomoku"],
-      "tagline": ["Exactly five wins. Six or more does not.", "Exactly five wins. Six or more does not."],
-      "origin": ["The tournament form of Gomoku, as played at Gomocup: the plain game with the overline taken away.", "The tournament form of Gomoku, as played at Gomocup: the plain game with the overline taken away."],
+      "label": ["比赛规则五子棋", "Tournament Gomoku"],
+      "tagline": ["恰好五子获胜。六子或更多不算。", "Exactly five wins. Six or more does not."],
+      "origin": ["五子棋的比赛形式，如在Gomocup上所下的那样：去掉长连的朴素游戏。", "The tournament form of Gomoku, as played at Gomocup: the plain game with the overline taken away."],
       "rules": [
-        ["Players take turns placing one stone.", "Players take turns placing one stone."],
-        ["Exactly five in a row wins. An overline (長連) of six or more is not a win — play simply continues.", "Exactly five in a row wins. An overline (長連) of six or more is not a win — play simply continues."],
-        ["Black always opens.", "Black always opens."],
-        ["Nothing else is forbidden: a double three or a double four is legal for both sides.", "Nothing else is forbidden: a double three or a double four is legal for both sides."]
+        ["玩家轮流放一颗棋子。", "Players take turns placing one stone."],
+        ["恰好五子连成一线获胜。六子或更多的长连（長連）不算获胜——对局直接继续。", "Exactly five in a row wins. An overline (長連) of six or more is not a win — play simply continues."],
+        ["黑方总是先下。", "Black always opens."],
+        ["没有其他禁手：双三或双四对双方都是合法的。", "Nothing else is forbidden: a double three or a double four is legal for both sides."]
       ],
-      "board": ["15×15 is the tournament size.", "15×15 is the tournament size."],
-      "ask": "Awaiting translation."
+      "board": ["15×15是比赛尺寸。", "15×15 is the tournament size."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "renju": {
-      "label": ["Renju", "Renju"],
-      "tagline": ["Black may not make a double three, a double four or an overline. White may.", "Black may not make a double three, a double four or an overline. White may."],
-      "origin": ["The Japanese tournament game, codified by the Renju International Federation.", "The Japanese tournament game, codified by the Renju International Federation."],
+      "label": ["连珠", "Renju"],
+      "tagline": ["黑方不能形成双三、双四或长连。白方可以。", "Black may not make a double three, a double four or an overline. White may."],
+      "origin": ["日本的比赛游戏，由国际连珠联盟（Renju International Federation）制定规则。", "The Japanese tournament game, codified by the Renju International Federation."],
       "rules": [
-        ["Black opens. Black wins with exactly five; white wins with five or more.", "Black opens. Black wins with exactly five; white wins with five or more."],
-        ["Black may not play a stone that makes two open threes at once (三三), two fours at once (四四), or six or more in a row (長連). Those points are marked on the board and cannot be played.", "Black may not play a stone that makes two open threes at once (三三), two fours at once (四四), or six or more in a row (長連). Those points are marked on the board and cannot be played."],
-        ["A five made at the same moment as a forbidden shape still wins for black.", "A five made at the same moment as a forbidden shape still wins for black."],
-        ["A three only counts if the point that would turn it into an open four is itself allowed. The engine reads that ahead, so the marks are exact.", "A three only counts if the point that would turn it into an open four is itself allowed. The engine reads that ahead, so the marks are exact."],
-        ["White has no restrictions of any kind.", "White has no restrictions of any kind."]
+        ["黑方先下。黑方恰好五子获胜；白方五子或更多获胜。", "Black opens. Black wins with exactly five; white wins with five or more."],
+        ["黑方不能下这样的棋子：同时形成两个活三（三三）、两个四（四四），或六子及以上连成一线（長連）。这些点在棋盘上有标记，不能落子。", "Black may not play a stone that makes two open threes at once (三三), two fours at once (四四), or six or more in a row (長連). Those points are marked on the board and cannot be played."],
+        ["与禁手形状同时形成的五连，对黑方仍然获胜。", "A five made at the same moment as a forbidden shape still wins for black."],
+        ["只有当能把一个三变成活四的那个点本身是允许落子的，这个三才算数。引擎会提前计算这一点，所以标记是精确的。", "A three only counts if the point that would turn it into an open four is itself allowed. The engine reads that ahead, so the marks are exact."],
+        ["白方没有任何限制。", "White has no restrictions of any kind."]
       ],
-      "board": ["15×15. Choose the RIF opening to play the classic restricted start with a colour swap.", "15×15. Choose the RIF opening to play the classic restricted start with a colour swap."],
-      "ask": "Awaiting translation."
+      "board": ["15×15。选择RIF开局，可以下带换色的经典禁手开局。", "15×15. Choose the RIF opening to play the classic restricted start with a colour swap."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "omok": {
       "label": ["Omok", "Omok"],
-      "tagline": ["The double three is forbidden for both sides. Overlines win.", "The double three is forbidden for both sides. Overlines win."],
-      "origin": ["The Korean game, played on a 15×15 or 19×19 board.", "The Korean game, played on a 15×15 or 19×19 board."],
+      "tagline": ["双三对双方都是禁手。长连获胜。", "The double three is forbidden for both sides. Overlines win."],
+      "origin": ["韩国的游戏，在15×15或19×19的棋盘上下。", "The Korean game, played on a 15×15 or 19×19 board."],
       "rules": [
-        ["Players take turns placing one stone. Black opens.", "Players take turns placing one stone. Black opens."],
-        ["Neither player may make two open threes with one stone (삼삼). Those points are marked and cannot be played.", "Neither player may make two open threes with one stone (삼삼). Those points are marked and cannot be played."],
-        ["Five or more in a row wins for either side, so an overline counts.", "Five or more in a row wins for either side, so an overline counts."],
-        ["Double fours are allowed.", "Double fours are allowed."]
+        ["玩家轮流放一颗棋子。黑方先下。", "Players take turns placing one stone. Black opens."],
+        ["任何一方都不能用一颗棋子形成两个活三（삼삼）。这些点有标记，不能落子。", "Neither player may make two open threes with one stone (삼삼). Those points are marked and cannot be played."],
+        ["五子或更多连成一线，任何一方都获胜，所以长连也算。", "Five or more in a row wins for either side, so an overline counts."],
+        ["双四是允许的。", "Double fours are allowed."]
       ],
-      "board": ["15×15 or 19×19.", "15×15 or 19×19."],
-      "ask": "Awaiting translation."
+      "board": ["15×15或19×19。", "15×15 or 19×19."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "caro": {
       "label": ["Caro", "Caro"],
-      "tagline": ["Exactly five wins, and only if it is not shut in at both ends.", "Exactly five wins, and only if it is not shut in at both ends."],
-      "origin": ["The Vietnamese game, traditionally played on squared paper.", "The Vietnamese game, traditionally played on squared paper."],
+      "tagline": ["恰好五子获胜，而且两端不能都被堵住。", "Exactly five wins, and only if it is not shut in at both ends."],
+      "origin": ["越南的游戏，传统上在方格纸上下。", "The Vietnamese game, traditionally played on squared paper."],
       "rules": [
-        ["Players take turns placing one stone. Black opens.", "Players take turns placing one stone. Black opens."],
-        ["Exactly five in a row wins. An overline does not.", "Exactly five in a row wins. An overline does not."],
-        ["A five with an opponent's stone at both ends does not win (chặn hai đầu). The edge of the board is not a block.", "A five with an opponent's stone at both ends does not win (chặn hai đầu). The edge of the board is not a block."],
-        ["No shape is forbidden for either side.", "No shape is forbidden for either side."]
+        ["玩家轮流放一颗棋子。黑方先下。", "Players take turns placing one stone. Black opens."],
+        ["恰好五子连成一线获胜。长连不算。", "Exactly five in a row wins. An overline does not."],
+        ["两端都有对手棋子的五连不获胜（chặn hai đầu）。棋盘的边缘不算堵。", "A five with an opponent's stone at both ends does not win (chặn hai đầu). The edge of the board is not a block."],
+        ["对双方都没有禁手形状。", "No shape is forbidden for either side."]
       ],
-      "board": ["Any size; the larger the board, the more room to block.", "Any size; the larger the board, the more room to block."],
-      "ask": "Awaiting translation."
+      "board": ["任意大小；棋盘越大，可供封堵的空间越多。", "Any size; the larger the board, the more room to block."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "connect6": {
-      "label": ["Connect6", "Connect6"],
-      "tagline": ["Two stones a turn. Six in a row wins.", "Two stones a turn. Six in a row wins."],
-      "origin": ["Devised by I-Chen Wu in 2003 and played at the Computer Olympiad.", "Devised by I-Chen Wu in 2003 and played at the Computer Olympiad."],
+      "label": ["六子棋", "Connect6"],
+      "tagline": ["每回合两子。六子连成一线获胜。", "Two stones a turn. Six in a row wins."],
+      "origin": ["I-Chen Wu于2003年设计，在计算机奥林匹克上比赛。", "Devised by I-Chen Wu in 2003 and played at the Computer Olympiad."],
       "rules": [
-        ["Black opens with a single stone. From then on each player places two stones per turn.", "Black opens with a single stone. From then on each player places two stones per turn."],
-        ["Six or more in a row wins.", "Six or more in a row wins."],
-        ["Nothing is forbidden and there is no swap: placing two stones a turn is what balances the first move.", "Nothing is forbidden and there is no swap: placing two stones a turn is what balances the first move."],
-        ["A line of four with both ends open is already unstoppable, so threats arrive faster than in gomoku.", "A line of four with both ends open is already unstoppable, so threats arrive faster than in gomoku."]
+        ["黑方先下一颗棋子。此后每位玩家每回合下两颗棋子。", "Black opens with a single stone. From then on each player places two stones per turn."],
+        ["六子或更多连成一线获胜。", "Six or more in a row wins."],
+        ["没有禁手，也没有交换：每回合下两颗棋子，正是用来平衡先手的。", "Nothing is forbidden and there is no swap: placing two stones a turn is what balances the first move."],
+        ["两端都开放的四连已经无法阻止，所以威胁比在五子棋里来得更快。", "A line of four with both ends open is already unstoppable, so threats arrive faster than in gomoku."]
       ],
-      "board": ["19×19 is the standard board. 15×15 gives a shorter game.", "19×19 is the standard board. 15×15 gives a shorter game."],
-      "ask": "Awaiting translation."
+      "board": ["19×19是标准棋盘。15×15的对局更短。", "19×19 is the standard board. 15×15 gives a shorter game."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "misereFive": {
-      "label": ["Misère Five", "Misère Five"],
-      "tagline": ["Five in a row loses. Make your opponent complete it.", "Five in a row loses. Make your opponent complete it."],
-      "origin": ["The traditional losing form of gomoku.", "The traditional losing form of gomoku."],
+      "label": ["反向五子棋", "Misère Five"],
+      "tagline": ["五子连线者输。让你的对手去完成它。", "Five in a row loses. Make your opponent complete it."],
+      "origin": ["五子棋传统的落败形式。", "The traditional losing form of gomoku."],
       "rules": [
-        ["Players take turns placing one stone. Either colour may open.", "Players take turns placing one stone. Either colour may open."],
-        ["A player who makes five or more in a row loses.", "A player who makes five or more in a row loses."],
-        ["If the board fills with no five, the player who opened wins.", "If the board fills with no five, the player who opened wins."],
-        ["Every stone you place is one fewer safe point later. The game is about counting them.", "Every stone you place is one fewer safe point later. The game is about counting them."]
+        ["玩家轮流放一颗棋子。任何一种颜色都可以先下。", "Players take turns placing one stone. Either colour may open."],
+        ["形成五子或更多连成一线的玩家判负。", "A player who makes five or more in a row loses."],
+        ["如果棋盘下满而没有五连，先下的一方获胜。", "If the board fills with no five, the player who opened wins."],
+        ["你每放一颗棋子，之后的安全点就少一个。这个游戏就是数这些点。", "Every stone you place is one fewer safe point later. The game is about counting them."]
       ],
-      "board": ["9×9 is sharp; 15×15 is a long, slow squeeze.", "9×9 is sharp; 15×15 is a long, slow squeeze."],
-      "ask": "Awaiting translation."
+      "board": ["9×9很紧张；15×15是漫长而缓慢的挤压。", "9×9 is sharp; 15×15 is a long, slow squeeze."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "hexFive": {
-      "label": ["Hex Five", "Hex Five"],
-      "tagline": ["Five in a row on a hexagon of hexagons: six neighbours a cell, three ways to line them up.", "Five in a row on a hexagon of hexagons: six neighbours a cell, three ways to line them up."],
-      "origin": ["Our own game. Gomoku moved onto the honeycomb lattice: the same board Hexversi turns discs on, read instead as a line game, with the centre open and no discs to count.", "Our own game. Gomoku moved onto the honeycomb lattice: the same board Hexversi turns discs on, read instead as a line game, with the centre open and no discs to count."],
+      "label": ["六边五子棋", "Hex Five"],
+      "tagline": ["在六边形组成的大六边形上五子连线：每格有六个邻格，有三种排列方式。", "Five in a row on a hexagon of hexagons: six neighbours a cell, three ways to line them up."],
+      "origin": ["我们自己的游戏。把五子棋搬到蜂巢格阵上：和Hexversi翻转棋子用的是同一块棋盘，这里改作连线游戏来读，中心是开放的，也没有要数的棋子。", "Our own game. Gomoku moved onto the honeycomb lattice: the same board Hexversi turns discs on, read instead as a line game, with the centre open and no discs to count."],
       "rules": [
-        ["The board is a hexagon of hexagon cells; a stone sits where the lines cross, and each point touches six others, as Hex's own board does. Nothing is sealed at the centre — the first stone of the game may go there.", "The board is a hexagon of hexagon cells; a stone sits where the lines cross, and each point touches six others, as Hex's own board does. Nothing is sealed at the centre — the first stone of the game may go there."],
-        ["Players take turns placing one stone on an empty point.", "Players take turns placing one stone on an empty point."],
-        ["A line only runs along three of the six neighbour directions — the lattice's own axes. The other two directions a square board would read as diagonals are not lines here.", "A line only runs along three of the six neighbour directions — the lattice's own axes. The other two directions a square board would read as diagonals are not lines here."],
-        ["Five or more stones of one colour in an unbroken line along one of those three axes wins.", "Five or more stones of one colour in an unbroken line along one of those three axes wins."],
-        ["Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it.", "Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it."]
+        ["棋盘是由六边形格子组成的大六边形；棋子放在线的交叉处，每个点与另外六个点相邻，和六贯棋自己的棋盘一样。中心没有封死——本局的第一颗棋子可以下在那里。", "The board is a hexagon of hexagon cells; a stone sits where the lines cross, and each point touches six others, as Hex's own board does. Nothing is sealed at the centre — the first stone of the game may go there."],
+        ["玩家轮流在空点上放一颗棋子。", "Players take turns placing one stone on an empty point."],
+        ["一条线只沿六个邻接方向中的三个延伸——格阵自己的轴线。方形棋盘会当作对角线来读的另外两个方向，在这里不算连线。", "A line only runs along three of the six neighbour directions — the lattice's own axes. The other two directions a square board would read as diagonals are not lines here."],
+        ["同一种颜色的五颗或更多棋子沿这三条轴线之一连成不间断的一线，即获胜。", "Five or more stones of one colour in an unbroken line along one of those three axes wins."],
+        ["黑方有先下一子的优势，所以提供交换开局：白方可以把黑方的开局一手当作自己的，而不是去应对它。", "Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it."]
       ],
-      "board": ["Four hexagons, the same four Honeycomb is played on: 37 cells at four a side, 61 at five, 91 at six, and 127 at seven. 91 is the default, the same board Honeycomb opens on.", "Four hexagons, the same four Honeycomb is played on: 37 cells at four a side, 61 at five, 91 at six, and 127 at seven. 91 is the default, the same board Honeycomb opens on."],
-      "ask": "Awaiting translation."
+      "board": ["四种六边形棋盘，与蜂巢棋所用的相同：每边四格共37格，五格共61格，六格共91格，七格共127格。默认是91格，与蜂巢棋开局所用的是同一块棋盘。", "Four hexagons, the same four Honeycomb is played on: 37 cells at four a side, 61 at five, 91 at six, and 127 at seven. 91 is the default, the same board Honeycomb opens on."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

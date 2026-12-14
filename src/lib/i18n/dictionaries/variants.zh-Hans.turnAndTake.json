@@ -1,109 +1,109 @@
 {
   "variants": {
     "reversi": {
-      "label": ["Reversi", "Reversi"],
-      "tagline": ["Bracket a run of the other colour and it turns. Most discs at the end wins.", "Bracket a run of the other colour and it turns. Most discs at the end wins."],
-      "origin": ["The flipping game as the world plays it now: the fixed centre, the forced pass, the count. Japan set the rules down in 1973.", "The flipping game as the world plays it now: the fixed centre, the forced pass, the count. Japan set the rules down in 1973."],
+      "label": ["黑白棋", "Reversi"],
+      "tagline": ["夹住一排对方颜色的棋子，它们就会翻转。终局时棋子多的一方获胜。", "Bracket a run of the other colour and it turns. Most discs at the end wins."],
+      "origin": ["如今世界各地所玩的翻转游戏：固定的中心、强制停着、数子。日本于1973年制定了规则。", "The flipping game as the world plays it now: the fixed centre, the forced pass, the count. Japan set the rules down in 1973."],
       "rules": [
-        ["The centre starts with two discs of each colour on the diagonals.", "The centre starts with two discs of each colour on the diagonals."],
-        ["A disc goes only where it brackets one or more of the other colour in a straight run, with one of your own at the far end. Every bracketed run turns.", "A disc goes only where it brackets one or more of the other colour in a straight run, with one of your own at the far end. Every bracketed run turns."],
-        ["A colour with nowhere to go passes; the turn stays with the other colour until both are stuck.", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
-        ["When neither can move, the discs are counted. More wins; equal is a draw.", "When neither can move, the discs are counted. More wins; equal is a draw."]
+        ["开局时，中心的对角线上各有两枚每种颜色的棋子。", "The centre starts with two discs of each colour on the diagonals."],
+        ["棋子只能下在这样的位置：沿直线夹住对方颜色的一个或多个棋子，且另一端有你自己的棋子。每一排被夹住的棋子都会翻转。", "A disc goes only where it brackets one or more of the other colour in a straight run, with one of your own at the far end. Every bracketed run turns."],
+        ["无处可下的一方停着；轮次仍在另一方，直到双方都无子可下。", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
+        ["双方都无法移动时，数棋子。多者获胜；相等为和棋。", "When neither can move, the discs are counted. More wins; equal is a draw."]
       ],
-      "board": ["8×8. The corners cannot be turned once taken, which is most of the strategy.", "8×8. The corners cannot be turned once taken, which is most of the strategy."],
-      "ask": "Awaiting translation."
+      "board": ["8×8。角上的棋子一旦占下就无法翻转，这是策略的大部分所在。", "8×8. The corners cannot be turned once taken, which is most of the strategy."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "classicReversi": {
-      "label": ["Classic Reversi", "Classic Reversi"],
-      "tagline": ["The 1880s rule: the players lay the first four discs themselves. Any flipping game here can be set up either way.", "The 1880s rule: the players lay the first four discs themselves. Any flipping game here can be set up either way."],
-      "origin": ["The English parlour game before the fixed opening: the centre four were placed by the players, in turn, so two openings were possible.", "The English parlour game before the fixed opening: the centre four were placed by the players, in turn, so two openings were possible."],
+      "label": ["经典黑白棋", "Classic Reversi"],
+      "tagline": ["1880年代的规则：前四枚棋子由玩家自己摆放。这里任何翻转类游戏都可以用两种方式开局。", "The 1880s rule: the players lay the first four discs themselves. Any flipping game here can be set up either way."],
+      "origin": ["固定开局出现之前的英国室内游戏：中心的四枚棋子由玩家轮流摆放，所以有两种开局。", "The English parlour game before the fixed opening: the centre four were placed by the players, in turn, so two openings were possible."],
       "rules": [
-        ["The board starts empty. The first four discs are laid in the centre four squares, one a turn, without turning anything.", "The board starts empty. The first four discs are laid in the centre four squares, one a turn, without turning anything."],
-        ["From the fifth disc on, a disc goes only where it brackets a run of the other colour, which turns.", "From the fifth disc on, a disc goes only where it brackets a run of the other colour, which turns."],
-        ["A colour with nowhere to go passes.", "A colour with nowhere to go passes."],
-        ["When neither can move, the discs are counted. More wins; equal is a draw.", "When neither can move, the discs are counted. More wins; equal is a draw."]
+        ["棋盘开局为空。前四枚棋子摆在中心的四个格子里，每回合一枚，不翻转任何棋子。", "The board starts empty. The first four discs are laid in the centre four squares, one a turn, without turning anything."],
+        ["从第五枚棋子开始，棋子只能下在夹住一排对方颜色棋子的位置，这排棋子会翻转。", "From the fifth disc on, a disc goes only where it brackets a run of the other colour, which turns."],
+        ["无处可下的一方停着。", "A colour with nowhere to go passes."],
+        ["双方都无法移动时，数棋子。多者获胜；相等为和棋。", "When neither can move, the discs are counted. More wins; equal is a draw."]
       ],
-      "board": ["8×8. Laying the centre yourself allows the parallel opening the fixed rule rules out.", "8×8. Laying the centre yourself allows the parallel opening the fixed rule rules out."],
-      "ask": "Awaiting translation."
+      "board": ["8×8。自己摆放中心，就允许了固定规则所排除的平行开局。", "8×8. Laying the centre yourself allows the parallel opening the fixed rule rules out."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "antiReversi": {
-      "label": ["Anti-Reversi", "Anti-Reversi"],
-      "tagline": ["Everything turns as usual, but the fewer discs wins.", "Everything turns as usual, but the fewer discs wins."],
-      "origin": ["The giveaway form. Every rule is the same; the object is upside down, so the corners become the last thing you want.", "The giveaway form. Every rule is the same; the object is upside down, so the corners become the last thing you want."],
+      "label": ["反向黑白棋", "Anti-Reversi"],
+      "tagline": ["一切翻转照常，但棋子少者获胜。", "Everything turns as usual, but the fewer discs wins."],
+      "origin": ["送子形式。规则完全相同；目标却是反过来的，所以角成了你最不想要的东西。", "The giveaway form. Every rule is the same; the object is upside down, so the corners become the last thing you want."],
       "rules": [
-        ["The centre starts with two discs of each colour on the diagonals.", "The centre starts with two discs of each colour on the diagonals."],
-        ["A disc goes only where it brackets a run of the other colour, which turns. You may not decline a move that is available.", "A disc goes only where it brackets a run of the other colour, which turns. You may not decline a move that is available."],
-        ["A colour with nowhere to go passes.", "A colour with nowhere to go passes."],
-        ["When neither can move, the discs are counted. Fewer wins; equal is a draw.", "When neither can move, the discs are counted. Fewer wins; equal is a draw."]
+        ["开局时，中心的对角线上各有两枚每种颜色的棋子。", "The centre starts with two discs of each colour on the diagonals."],
+        ["棋子只能下在夹住一排对方颜色棋子的位置，这排棋子会翻转。有着法可走时不能放弃。", "A disc goes only where it brackets a run of the other colour, which turns. You may not decline a move that is available."],
+        ["无处可下的一方停着。", "A colour with nowhere to go passes."],
+        ["双方都无法移动时，数棋子。少者获胜；相等为和棋。", "When neither can move, the discs are counted. Fewer wins; equal is a draw."]
       ],
-      "board": ["8×8. Giving the other side discs is the whole game; a corner is a liability.", "8×8. Giving the other side discs is the whole game; a corner is a liability."],
-      "ask": "Awaiting translation."
+      "board": ["8×8。把棋子送给对方就是整个游戏；角是个负担。", "8×8. Giving the other side discs is the whole game; a corner is a liability."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "miniReversi": {
-      "label": ["Mini Reversi", "Mini Reversi"],
-      "tagline": ["The flipping game on a 4×4 or 6×6 board, which can grow to 8×8 mid-game.", "The flipping game on a 4×4 or 6×6 board, which can grow to 8×8 mid-game."],
-      "origin": ["The small boards the game is taught and studied on. 6×6 has been solved — a second-player win — which is no help at all over a real board.", "The small boards the game is taught and studied on. 6×6 has been solved — a second-player win — which is no help at all over a real board."],
+      "label": ["迷你黑白棋", "Mini Reversi"],
+      "tagline": ["4×4或6×6棋盘上的翻转游戏，可以在对局中扩大到8×8。", "The flipping game on a 4×4 or 6×6 board, which can grow to 8×8 mid-game."],
+      "origin": ["教学和研究这个游戏所用的小棋盘。6×6已经被解决——后手获胜——这对真正的棋盘毫无帮助。", "The small boards the game is taught and studied on. 6×6 has been solved — a second-player win — which is no help at all over a real board."],
       "rules": [
-        ["The centre starts with two discs of each colour on the diagonals.", "The centre starts with two discs of each colour on the diagonals."],
-        ["A disc goes only where it brackets a run of the other colour, which turns.", "A disc goes only where it brackets a run of the other colour, which turns."],
-        ["A colour with nowhere to go passes.", "A colour with nowhere to go passes."],
-        ["When neither can move, the discs are counted. More wins; equal is a draw.", "When neither can move, the discs are counted. More wins; equal is a draw."],
-        ["If the board feels small, both players may agree to grow it: the position moves to the centre of the next size up and play goes on.", "If the board feels small, both players may agree to grow it: the position moves to the centre of the next size up and play goes on."]
+        ["开局时，中心的对角线上各有两枚每种颜色的棋子。", "The centre starts with two discs of each colour on the diagonals."],
+        ["棋子只能下在夹住一排对方颜色棋子的位置，这排棋子会翻转。", "A disc goes only where it brackets a run of the other colour, which turns."],
+        ["无处可下的一方停着。", "A colour with nowhere to go passes."],
+        ["双方都无法移动时，数棋子。多者获胜；相等为和棋。", "When neither can move, the discs are counted. More wins; equal is a draw."],
+        ["如果觉得棋盘太小，双方玩家可以约定扩大它：局面移到下一个尺寸的中心，对局继续。", "If the board feels small, both players may agree to grow it: the position moves to the centre of the next size up and play goes on."]
       ],
-      "board": ["4×4, 6×6 or 8×8, and the smaller boards can grow.", "4×4, 6×6 or 8×8, and the smaller boards can grow."],
-      "ask": "Awaiting translation."
+      "board": ["4×4、6×6或8×8，小棋盘可以扩大。", "4×4, 6×6 or 8×8, and the smaller boards can grow."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "grandReversi": {
-      "label": ["Grand Reversi", "Grand Reversi"],
-      "tagline": ["The flipping game on a 10×10 board: a longer game, with more middle to fight over before anyone reaches an edge.", "The flipping game on a 10×10 board: a longer game, with more middle to fight over before anyone reaches an edge."],
-      "origin": ["The big board the play-by-mail sites kept beside the usual one — ItsYourTurn called it Flipversi 10×10. The same rules, thirty-six more squares, and the corners farther from everything.", "The big board the play-by-mail sites kept beside the usual one — ItsYourTurn called it Flipversi 10×10. The same rules, thirty-six more squares, and the corners farther from everything."],
+      "label": ["大黑白棋", "Grand Reversi"],
+      "tagline": ["10×10棋盘上的翻转游戏：对局更长，在任何人到达边缘之前，有更多的中盘可以争夺。", "The flipping game on a 10×10 board: a longer game, with more middle to fight over before anyone reaches an edge."],
+      "origin": ["邮寄对弈网站在通常棋盘之外保留的大棋盘——ItsYourTurn称它为Flipversi 10×10。规则相同，多了三十六个格子，角离一切都更远。", "The big board the play-by-mail sites kept beside the usual one — ItsYourTurn called it Flipversi 10×10. The same rules, thirty-six more squares, and the corners farther from everything."],
       "rules": [
-        ["The centre starts with two discs of each colour on the diagonals, as on the small board.", "The centre starts with two discs of each colour on the diagonals, as on the small board."],
-        ["A disc goes only where it brackets one or more of the other colour in a straight run, with one of your own at the far end. Every bracketed run turns.", "A disc goes only where it brackets one or more of the other colour in a straight run, with one of your own at the far end. Every bracketed run turns."],
-        ["A colour with nowhere to go passes; the turn stays with the other colour until both are stuck.", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
-        ["When neither can move, the discs are counted. More wins; equal is a draw.", "When neither can move, the discs are counted. More wins; equal is a draw."]
+        ["开局时，中心的对角线上各有两枚每种颜色的棋子，和小棋盘一样。", "The centre starts with two discs of each colour on the diagonals, as on the small board."],
+        ["棋子只能下在这样的位置：沿直线夹住对方颜色的一个或多个棋子，且另一端有你自己的棋子。每一排被夹住的棋子都会翻转。", "A disc goes only where it brackets one or more of the other colour in a straight run, with one of your own at the far end. Every bracketed run turns."],
+        ["无处可下的一方停着；轮次仍在另一方，直到双方都无子可下。", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
+        ["双方都无法移动时，数棋子。多者获胜；相等为和棋。", "When neither can move, the discs are counted. More wins; equal is a draw."]
       ],
-      "board": ["10×10, and only that. Ninety-six discs go down instead of sixty, and the edges are two squares farther from the centre, so the opening runs long before either side touches one.", "10×10, and only that. Ninety-six discs go down instead of sixty, and the edges are two squares farther from the centre, so the opening runs long before either side touches one."],
-      "ask": "Awaiting translation."
+      "board": ["只有10×10。下的棋子是九十六枚，而不是六十枚，边缘离中心远了两格，所以在任何一方碰到边缘之前，开局阶段会很长。", "10×10, and only that. Ninety-six discs go down instead of sixty, and the edges are two squares farther from the centre, so the opening runs long before either side touches one."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "honeycomb": {
-      "label": ["Honeycomb", "Honeycomb"],
-      "tagline": ["Reversi on a hexagon of hexagons: six ways to bracket a run, six corners that never turn.", "Reversi on a hexagon of hexagons: six ways to bracket a run, six corners that never turn."],
-      "origin": ["The flipping game moved onto the hexagon lattice, as the play-by-mail sites did under the name Hexversi. Every cell touches six others instead of eight, the centre is sealed, and the six discs round it are where the game begins. Our own board, drawn as a honeycomb rather than a grey grid.", "The flipping game moved onto the hexagon lattice, as the play-by-mail sites did under the name Hexversi. Every cell touches six others instead of eight, the centre is sealed, and the six discs round it are where the game begins. Our own board, drawn as a honeycomb rather than a grey grid."],
+      "label": ["蜂巢棋", "Honeycomb"],
+      "tagline": ["六边形棋盘上的黑白棋：夹住一排有六个方向，六个角永不翻转。", "Reversi on a hexagon of hexagons: six ways to bracket a run, six corners that never turn."],
+      "origin": ["翻转游戏移到了六边形格阵上，邮寄对弈网站就是这样做的，名为Hexversi。每个格子与另外六个而不是八个相邻，中心被封死，围着它的六枚棋子是对局的起点。这是我们自己的棋盘，画成蜂巢，而不是灰色网格。", "The flipping game moved onto the hexagon lattice, as the play-by-mail sites did under the name Hexversi. Every cell touches six others instead of eight, the centre is sealed, and the six discs round it are where the game begins. Our own board, drawn as a honeycomb rather than a grey grid."],
       "rules": [
-        ["The centre cell is sealed. The six cells round it start with three discs of each colour, alternating round the ring.", "The centre cell is sealed. The six cells round it start with three discs of each colour, alternating round the ring."],
-        ["A disc goes only where it brackets one or more of the other colour in a straight run along one of the six lattice directions, with one of your own at the far end. Every bracketed run turns.", "A disc goes only where it brackets one or more of the other colour in a straight run along one of the six lattice directions, with one of your own at the far end. Every bracketed run turns."],
-        ["A colour with nowhere to go passes; the turn stays with the other colour until both are stuck.", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
-        ["When neither can move, the discs are counted. More wins; equal is a draw.", "When neither can move, the discs are counted. More wins; equal is a draw."]
+        ["中心格被封死。围绕它的六个格子开局时有每种颜色三枚棋子，沿圈交替排列。", "The centre cell is sealed. The six cells round it start with three discs of each colour, alternating round the ring."],
+        ["棋子只能下在这样的位置：沿六个格阵方向之一，沿直线夹住对方颜色的一个或多个棋子，且另一端有你自己的棋子。每一排被夹住的棋子都会翻转。", "A disc goes only where it brackets one or more of the other colour in a straight run along one of the six lattice directions, with one of your own at the far end. Every bracketed run turns."],
+        ["无处可下的一方停着；轮次仍在另一方，直到双方都无子可下。", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
+        ["双方都无法移动时，数棋子。多者获胜；相等为和棋。", "When neither can move, the discs are counted. More wins; equal is a draw."]
       ],
-      "board": ["Four hexagons, all with the centre sealed: 91 cells at six a side, which is the board Hexversi is played on; 37 at four for a quick game; 61 at five; and 127 at seven, which runs about half as long again as the 91. The six corners cannot be turned once taken, which is most of the strategy, as on the square.", "Four hexagons, all with the centre sealed: 91 cells at six a side, which is the board Hexversi is played on; 37 at four for a quick game; 61 at five; and 127 at seven, which runs about half as long again as the 91. The six corners cannot be turned once taken, which is most of the strategy, as on the square."],
-      "ask": "Awaiting translation."
+      "board": ["四种六边形棋盘，中心都封死：每边六格共91格，是Hexversi所用的棋盘；每边四格共37格，用来快下；每边五格共61格；每边七格共127格，比91格的大约长一半。六个角一旦占下就无法翻转，这是策略的大部分所在，和方形棋盘一样。", "Four hexagons, all with the centre sealed: 91 cells at six a side, which is the board Hexversi is played on; 37 at four for a quick game; 61 at five; and 127 at seven, which runs about half as long again as the 91. The six corners cannot be turned once taken, which is most of the strategy, as on the square."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "ninuki": {
-      "label": ["Ninuki-renju", "Ninuki-renju"],
-      "tagline": ["Five in a row wins. So does capturing five pairs.", "Five in a row wins. So does capturing five pairs."],
-      "origin": ["The Japanese capture game, and the ancestor of the boxed capture games sold in the West.", "The Japanese capture game, and the ancestor of the boxed capture games sold in the West."],
+      "label": ["Ninuki连珠", "Ninuki-renju"],
+      "tagline": ["五子连成一线获胜。吃掉五对也获胜。", "Five in a row wins. So does capturing five pairs."],
+      "origin": ["日本的吃子游戏，也是西方出售的盒装吃子游戏的祖先。", "The Japanese capture game, and the ancestor of the boxed capture games sold in the West."],
       "rules": [
-        ["Players take turns placing one stone.", "Players take turns placing one stone."],
-        ["Flank exactly two enemy stones in a line, with your own stone at each end, and the pair is captured and removed. Only the stone that closes the trap captures — moving into a flanked position is safe.", "Flank exactly two enemy stones in a line, with your own stone at each end, and the pair is captured and removed. Only the stone that closes the trap captures — moving into a flanked position is safe."],
-        ["Five or more in a row wins. Capturing five pairs also wins.", "Five or more in a row wins. Capturing five pairs also wins."],
-        ["Captured points are open again, so a broken line can be rebuilt and a five can be prevented by taking a stone out of it first.", "Captured points are open again, so a broken line can be rebuilt and a five can be prevented by taking a stone out of it first."]
+        ["玩家轮流放一颗棋子。", "Players take turns placing one stone."],
+        ["夹住一条线上恰好两颗敌方棋子，两端各有你自己的棋子，这一对就被吃掉并移走。只有合围的那颗棋子才吃子——走进被夹住的位置是安全的。", "Flank exactly two enemy stones in a line, with your own stone at each end, and the pair is captured and removed. Only the stone that closes the trap captures — moving into a flanked position is safe."],
+        ["五子或更多连成一线获胜。吃掉五对也获胜。", "Five or more in a row wins. Capturing five pairs also wins."],
+        ["被吃掉的点又空出来了，所以被打断的线可以重建，一条五连也可以先吃掉其中一颗棋子来阻止。", "Captured points are open again, so a broken line can be rebuilt and a five can be prevented by taking a stone out of it first."]
       ],
-      "board": ["Traditionally a 19×19 go board. Pair it with the Pro opening for the tournament form.", "Traditionally a 19×19 go board. Pair it with the Pro opening for the tournament form."],
-      "ask": "Awaiting translation."
+      "board": ["传统上是19×19的围棋盘。配合Pro开局，就是比赛形式。", "Traditionally a 19×19 go board. Pair it with the Pro opening for the tournament form."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "sannuki": {
-      "label": ["Sannuki-renju", "Sannuki-renju"],
-      "tagline": ["The capture game where a flank takes a pair or a triple. Fifteen stones win.", "The capture game where a flank takes a pair or a triple. Fifteen stones win."],
-      "origin": ["Our name for the three-removal form of the capture game, played in the West as a tournament variant since the 1980s.", "Our name for the three-removal form of the capture game, played in the West as a tournament variant since the 1980s."],
+      "label": ["Sannuki连珠", "Sannuki-renju"],
+      "tagline": ["夹住就能吃掉一对或三颗的吃子游戏。吃掉十五颗棋子获胜。", "The capture game where a flank takes a pair or a triple. Fifteen stones win."],
+      "origin": ["我们对这种一次最多吃三子的吃子游戏的称呼，1980年代起在西方作为比赛变体下。", "Our name for the three-removal form of the capture game, played in the West as a tournament variant since the 1980s."],
       "rules": [
-        ["Players take turns placing one stone.", "Players take turns placing one stone."],
-        ["Flank exactly two or exactly three enemy stones in a line, with your own stone at each end, and they are captured. Only the closing stone captures.", "Flank exactly two or exactly three enemy stones in a line, with your own stone at each end, and they are captured. Only the closing stone captures."],
-        ["Five or more in a row wins. Capturing fifteen stones also wins.", "Five or more in a row wins. Capturing fifteen stones also wins."],
-        ["A four can be broken by capturing out of it, and a captured point is open again.", "A four can be broken by capturing out of it, and a captured point is open again."]
+        ["玩家轮流放一颗棋子。", "Players take turns placing one stone."],
+        ["夹住一条线上恰好两颗或恰好三颗敌方棋子，两端各有你自己的棋子，它们就被吃掉。只有合围的那颗棋子才吃子。", "Flank exactly two or exactly three enemy stones in a line, with your own stone at each end, and they are captured. Only the closing stone captures."],
+        ["五子或更多连成一线获胜。吃掉十五颗棋子也获胜。", "Five or more in a row wins. Capturing fifteen stones also wins."],
+        ["四连可以通过吃掉其中的棋子来打断，被吃掉的点又空出来了。", "A four can be broken by capturing out of it, and a captured point is open again."]
       ],
-      "board": ["19×19 traditionally; 15×15 for a shorter game.", "19×19 traditionally; 15×15 for a shorter game."],
-      "ask": "Awaiting translation."
+      "board": ["传统上19×19；想下得短一些用15×15。", "19×19 traditionally; 15×15 for a shorter game."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }
