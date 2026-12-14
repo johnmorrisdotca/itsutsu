@@ -3,17 +3,17 @@
     "copy": {
       "hachinosu": {
         "label": ["Hachinosu", "Hachinosu"],
-        "tagline": ["Make words from seven letters, always using the one in the middle.", "Make words from seven letters, always using the one in the middle."],
-        "inspiredBy": ["the seven-letter hive of words", "the seven-letter hive of words"],
-        "origin": ["Seven letters in a ring round one more is a word puzzle the newspapers made a habit of. 蜂の巣 means a beehive. The hives here are made by our own code from Kotoba, our open-source word lists, which are built from real dictionaries of each language.", "Seven letters in a ring round one more is a word puzzle the newspapers made a habit of. 蜂の巣 means a beehive. The hives here are made by our own code from Kotoba, our open-source word lists, which are built from real dictionaries of each language."],
+        "tagline": ["Forme palabras con siete letras, usando siempre la del centro.", "Make words from seven letters, always using the one in the middle."],
+        "inspiredBy": ["la colmena de palabras de siete letras", "the seven-letter hive of words"],
+        "origin": ["Siete letras en un anillo alrededor de una más es un puzle de palabras que los periódicos convirtieron en costumbre. 蜂の巣 significa colmena. Las colmenas de aquí las crea nuestro propio código a partir de Kotoba, nuestras listas de palabras de código abierto, construidas con diccionarios reales de cada idioma.", "Seven letters in a ring round one more is a word puzzle the newspapers made a habit of. 蜂の巣 means a beehive. The hives here are made by our own code from Kotoba, our open-source word lists, which are built from real dictionaries of each language."],
         "rules": [
-          ["Make words of four letters or more from the seven in the hive. Every word must use the centre letter, and a letter can be used as often as you like.", "Make words of four letters or more from the seven in the hive. Every word must use the centre letter, and a letter can be used as often as you like."],
-          ["A four-letter word is worth 1 point. A longer one is worth a point for each of its letters.", "A four-letter word is worth 1 point. A longer one is worth a point for each of its letters."],
-          ["Reach the goal to finish the hive. The common words alone can always reach it, and any other word on the list counts too.", "Reach the goal to finish the hive. The common words alone can always reach it, and any other word on the list counts too."],
-          ["Today's puzzle is the same hive for everybody in each language. Any other is a new hive from its number.", "Today's puzzle is the same hive for everybody in each language. Any other is a new hive from its number."]
+          ["Forme palabras de cuatro letras o más con las siete de la colmena. Cada palabra debe usar la letra central, y una letra se puede usar tantas veces como se quiera.", "Make words of four letters or more from the seven in the hive. Every word must use the centre letter, and a letter can be used as often as you like."],
+          ["Una palabra de cuatro letras vale 1 punto. Una más larga vale un punto por cada una de sus letras.", "A four-letter word is worth 1 point. A longer one is worth a point for each of its letters."],
+          ["Alcance la meta para terminar la colmena. Las palabras comunes bastan siempre para alcanzarla, y cualquier otra palabra de la lista también cuenta.", "Reach the goal to finish the hive. The common words alone can always reach it, and any other word on the list counts too."],
+          ["El puzle de hoy es la misma colmena para todos en cada idioma. Cualquier otra es una colmena nueva a partir de su número.", "Today's puzzle is the same hive for everybody in each language. Any other is a new hive from its number."]
         ],
-        "board": ["Choose English, French or German; accents and umlauts are left off. Easy asks for about a third of what the hive's common words are worth, medium nearly half, and hard three fifths.", "Choose English, French or German; accents and umlauts are left off. Easy asks for about a third of what the hive's common words are worth, medium nearly half, and hard three fifths."],
-        "ask": "Awaiting translation."
+        "board": ["Elija inglés, francés o alemán; se omiten los acentos y las diéresis. Fácil pide cerca de un tercio de lo que valen las palabras comunes de la colmena, medio casi la mitad, y difícil tres quintos.", "Choose English, French or German; accents and umlauts are left off. Easy asks for about a third of what the hive's common words are worth, medium nearly half, and hard three fifths."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       }
     }
   }

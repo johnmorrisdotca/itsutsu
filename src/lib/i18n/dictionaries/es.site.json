@@ -1,59 +1,59 @@
 {
   "phrases": {
     "nav.about": {
-      "text": "About",
+      "text": "Acerca de",
       "where": "the About page's own heading"
     },
     "nav.rules": {
-      "text": "Rules",
+      "text": "Reglas",
       "where": "the Rules trail and heading on a game's rules page"
     },
     "nav.record": {
-      "text": "Game history",
+      "text": "Historial de partidas",
       "where": "the Game history page's title"
     },
     "nav.players": {
-      "text": "Players",
+      "text": "Jugadores",
       "where": "the Players page heading"
     },
     "nav.everyGame": {
-      "text": "All games",
+      "text": "Todos los juegos",
       "where": "the All games heading on /games, over the catalogue"
     },
     "nav.learn": {
-      "text": "Learn",
+      "text": "Aprender",
       "where": "the Learn heading on its own page"
     },
     "nav.admin": {
-      "text": "Admin",
+      "text": "Administración",
       "where": "the Admin page's own heading, the join form, and the operator badge"
     },
     "filter.board": {
-      "text": "Board",
+      "text": "Tablero",
       "where": "the Board section of every rules page"
     },
     "filter.rules": {
-      "text": "Rules",
+      "text": "Reglas",
       "where": "the Rules field in the record's filter bar"
     },
     "rules.object": {
-      "text": "Objective",
+      "text": "Objetivo",
       "where": "the Objective section of every rules page"
     },
     "rules.board": {
-      "text": "Board",
+      "text": "Tablero",
       "where": "the Board section of every rules page"
     },
     "rules.play": {
-      "text": "How to play",
+      "text": "Cómo jugar",
       "where": "the How to play section of every rules page"
     },
     "rules.house": {
-      "text": "House rules",
+      "text": "Reglas de la casa",
       "where": "the House rules section of every rules page"
     },
     "rules.learn": {
-      "text": "Learn",
+      "text": "Aprender",
       "where": "the Learn panel in a game's rules sidebar"
     }
   }

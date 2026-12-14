@@ -1,44 +1,44 @@
 {
   "outlooks": {
     "won": {
-      "label": ["Won", "Won"],
-      "detail": ["Five in a row. The game is over.", "Five in a row. The game is over."],
-      "ask": "Awaiting translation."
+      "label": ["Ganada", "Won"],
+      "detail": ["Cinco en línea. La partida ha terminado.", "Five in a row. The game is over."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winning": {
-      "label": ["You can force a win", "You can force a win"],
-      "detail": ["There is a line here the other side cannot stop. Do you see it?", "There is a line here the other side cannot stop. Do you see it?"],
-      "ask": "Awaiting translation."
+      "label": ["Puede forzar la victoria", "You can force a win"],
+      "detail": ["Hay una línea que el otro bando no puede detener. ¿La ve?", "There is a line here the other side cannot stop. Do you see it?"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "ahead": {
-      "label": ["You have the initiative", "You have the initiative"],
-      "detail": ["Your threats are the ones being answered. Keep them coming.", "Your threats are the ones being answered. Keep them coming."],
-      "ask": "Awaiting translation."
+      "label": ["Tiene la iniciativa", "You have the initiative"],
+      "detail": ["Sus amenazas son las que se están respondiendo. Siga creándolas.", "Your threats are the ones being answered. Keep them coming."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "even": {
-      "label": ["Even", "Even"],
-      "detail": ["Nothing forced on the board yet.", "Nothing forced on the board yet."],
-      "ask": "Awaiting translation."
+      "label": ["Igualada", "Even"],
+      "detail": ["Todavía no hay nada forzado en el tablero.", "Nothing forced on the board yet."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "danger": {
-      "label": ["You must answer this", "You must answer this"],
-      "detail": ["There is a threat on the board. Deal with it or it becomes a five.", "There is a threat on the board. Deal with it or it becomes a five."],
-      "ask": "Awaiting translation."
+      "label": ["Debe responder a esto", "You must answer this"],
+      "detail": ["Hay una amenaza en el tablero. Hágale frente o se convertirá en cinco en línea.", "There is a threat on the board. Deal with it or it becomes a five."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "critical": {
-      "label": ["One move from losing", "One move from losing"],
-      "detail": ["Block now, in exactly the right place, or the next stone settles it.", "Block now, in exactly the right place, or the next stone settles it."],
-      "ask": "Awaiting translation."
+      "label": ["A una jugada de perder", "One move from losing"],
+      "detail": ["Bloquee ahora, justo en el lugar correcto, o la próxima piedra lo decidirá.", "Block now, in exactly the right place, or the next stone settles it."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "lost": {
-      "label": ["This is lost", "This is lost"],
-      "detail": ["Your opponent has a win you can no longer stop, if they find it.", "Your opponent has a win you can no longer stop, if they find it."],
-      "ask": "Awaiting translation."
+      "label": ["Esto está perdido", "This is lost"],
+      "detail": ["Su oponente tiene una victoria que ya no puede detener, si la encuentra.", "Your opponent has a win you can no longer stop, if they find it."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "fatalMove": {
-    "label": ["Losing move", "Losing move"],
-    "detail": ["This move handed the game away. It was still playable before it.", "This move handed the game away. It was still playable before it."],
-    "ask": "Awaiting translation."
+    "label": ["Jugada perdedora", "Losing move"],
+    "detail": ["Esta jugada entregó la partida. Antes todavía se podía jugar.", "This move handed the game away. It was still playable before it."],
+    "review": { "by": "agent", "on": "2026-12-15" }
   }
 }

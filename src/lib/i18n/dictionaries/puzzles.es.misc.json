@@ -3,80 +3,80 @@
     "tables": {
       "wordStyles": {
         "reversi": {
-          "blurb": ["Letters sit in the squares of a Reversi board.", "Letters sit in the squares of a Reversi board."]
+          "blurb": ["Las letras se colocan en las casillas de un tablero de Reversi.", "Letters sit in the squares of a Reversi board."]
         },
         "gomoku": {
-          "blurb": ["Letters sit on the crossings of a Gomoku board.", "Letters sit on the crossings of a Gomoku board."]
+          "blurb": ["Las letras se colocan en los cruces de un tablero de Gomoku.", "Letters sit on the crossings of a Gomoku board."]
         },
         "tiles": {
-          "blurb": ["Letters sit on plain white tiles inside the board.", "Letters sit on plain white tiles inside the board."]
+          "blurb": ["Las letras se colocan sobre fichas blancas lisas dentro del tablero.", "Letters sit on plain white tiles inside the board."]
         }
       },
       "kumimojiShots": {
         "build": {
-          "alt": ["A phone playing an English game: BLADE across the wooden table and BEND down from its B, with W, B and B left in the hand and Draw waiting until they are laid.", "A phone playing an English game: BLADE across the wooden table and BEND down from its B, with W, B and B left in the hand and Draw waiting until they are laid."],
-          "caption": ["Tap a tile, then a square. The table grows with the crossword.", "Tap a tile, then a square. The table grows with the crossword."]
+          "alt": ["Un teléfono con una partida en inglés: BLADE en horizontal sobre la mesa de madera y BEND hacia abajo desde su B, con W, B y B restantes en la mano y Robar a la espera hasta que se coloquen.", "A phone playing an English game: BLADE across the wooden table and BEND down from its B, with W, B and B left in the hand and Draw waiting until they are laid."],
+          "caption": ["Toque una ficha y luego una casilla. La mesa crece con el crucigrama.", "Tap a tile, then a square. The table grows with the crossword."]
         },
         "japanese": {
-          "alt": ["A phone playing in Japanese: あそこ laid across, そ and こ carrying ぞ and ご small in their corners, and the charcoal 五 wild chosen in the hand with a list to pick the kana it stands for.", "A phone playing in Japanese: あそこ laid across, そ and こ carrying ぞ and ご small in their corners, and the charcoal 五 wild chosen in the hand with a list to pick the kana it stands for."],
-          "caption": ["In Japanese a tile plays as every form in its corner. 五 is wild.", "In Japanese a tile plays as every form in its corner. 五 is wild."]
+          "alt": ["Un teléfono con una partida en japonés: あそこ colocado en horizontal, そ y こ con ぞ y ご pequeños en sus esquinas, y el 五 comodín color carbón elegido en la mano, con una lista para escoger el kana al que sustituye.", "A phone playing in Japanese: あそこ laid across, そ and こ carrying ぞ and ご small in their corners, and the charcoal 五 wild chosen in the hand with a list to pick the kana it stands for."],
+          "caption": ["En japonés una ficha se juega como cada una de las formas de su esquina. 五 es comodín.", "In Japanese a tile plays as every form in its corner. 五 is wild."]
         },
         "help": {
-          "alt": ["AWAIT across and AUNT down on the table, and Help has put SOT at the front of the hand, which the line under the table says.", "AWAIT across and AUNT down on the table, and Help has put SOT at the front of the hand, which the line under the table says."],
-          "caption": ["Help spells a word from your hand. Finding its place is still yours.", "Help spells a word from your hand. Finding its place is still yours."]
+          "alt": ["AWAIT en horizontal y AUNT hacia abajo sobre la mesa, y Ayuda ha puesto SOT al frente de la mano, como dice la línea bajo la mesa.", "AWAIT across and AUNT down on the table, and Help has put SOT at the front of the hand, which the line under the table says."],
+          "caption": ["Ayuda forma una palabra con su mano. Encontrar su lugar sigue siendo cosa suya.", "Help spells a word from your hand. Finding its place is still yours."]
         },
         "turn": {
-          "alt": ["The BLADE and BEND crossword with the table turned a quarter: BLADE runs down the screen and BEND right to left, every tile upright, with the arrows open under Turn, Arrows and Fit.", "The BLADE and BEND crossword with the table turned a quarter: BLADE runs down the screen and BEND right to left, every tile upright, with the arrows open under Turn, Arrows and Fit."],
-          "caption": ["Turn the table a quarter. The tiles stay upright.", "Turn the table a quarter. The tiles stay upright."]
+          "alt": ["El crucigrama de BLADE y BEND con la mesa girada un cuarto de vuelta: BLADE baja por la pantalla y BEND va de derecha a izquierda, con todas las fichas derechas, y las flechas abiertas bajo Girar, Flechas y Ajustar.", "The BLADE and BEND crossword with the table turned a quarter: BLADE runs down the screen and BEND right to left, every tile upright, with the arrows open under Turn, Arrows and Fit."],
+          "caption": ["Gire la mesa un cuarto de vuelta. Las fichas se quedan derechas.", "Turn the table a quarter. The tiles stay upright."]
         },
         "wallpaper": {
-          "alt": ["A wallpaper of twelve finished crosswords, nine English and three Japanese, each on its own square of wood with its day and its count of tiles, under a bar reading Kumimoji · 12 crosswords.", "A wallpaper of twelve finished crosswords, nine English and three Japanese, each on its own square of wood with its day and its count of tiles, under a bar reading Kumimoji · 12 crosswords."],
-          "caption": ["Every crossword you finish is kept, and your record draws them as one wallpaper. These twelve are ones the game laid out itself.", "Every crossword you finish is kept, and your record draws them as one wallpaper. These twelve are ones the game laid out itself."]
+          "alt": ["Un fondo de pantalla de doce crucigramas terminados, nueve en inglés y tres en japonés, cada uno sobre su propio cuadrado de madera con su día y su cantidad de fichas, bajo una barra que dice Kumimoji · 12 crucigramas.", "A wallpaper of twelve finished crosswords, nine English and three Japanese, each on its own square of wood with its day and its count of tiles, under a bar reading Kumimoji · 12 crosswords."],
+          "caption": ["Cada crucigrama que termina se guarda, y su registro los dibuja como un solo fondo de pantalla. Estos doce son crucigramas que el propio juego colocó.", "Every crossword you finish is kept, and your record draws them as one wallpaper. These twelve are ones the game laid out itself."]
         }
       },
       "kumimojiWallpaper": {
-        "openLabel": ["Wallpaper of your crosswords", "Wallpaper of your crosswords"],
-        "heading": ["Crossword wallpaper", "Crossword wallpaper"],
-        "loading": ["Fetching your finished crosswords…", "Fetching your finished crosswords…"],
-        "failed": ["Your crosswords could not be fetched just now. Close this and try again.", "Your crosswords could not be fetched just now. Close this and try again."],
-        "empty": ["You have not finished a crossword yet. Every one you finish is kept, and this picture lays them all out together.", "You have not finished a crossword yet. Every one you finish is kept, and this picture lays them all out together."],
-        "emptyLink": ["Build your first →", "Build your first →"],
+        "openLabel": ["Fondo de pantalla de sus crucigramas", "Wallpaper of your crosswords"],
+        "heading": ["Fondo de pantalla de crucigramas", "Crossword wallpaper"],
+        "loading": ["Descargando sus crucigramas terminados…", "Fetching your finished crosswords…"],
+        "failed": ["No se pudieron descargar sus crucigramas en este momento. Cierre esto y vuelva a intentarlo.", "Your crosswords could not be fetched just now. Close this and try again."],
+        "empty": ["Todavía no ha terminado ningún crucigrama. Cada uno que termine se guarda, y esta imagen los coloca todos juntos.", "You have not finished a crossword yet. Every one you finish is kept, and this picture lays them all out together."],
+        "emptyLink": ["Cree el primero →", "Build your first →"],
         "name": {
           "by": 1,
           "is": {
-            "1": ["{0} · one crossword", "{0} · one crossword"]
+            "1": ["{0} · un crucigrama", "{0} · one crossword"]
           },
-          "other": ["{0} · {1} crosswords", "{0} · {1} crosswords"]
+          "other": ["{0} · {1} crucigramas", "{0} · {1} crosswords"]
         },
-        "newest": ["your newest {0}", "your newest {0}"],
+        "newest": ["sus {0} más recientes", "your newest {0}"],
         "tiles": {
           "by": 0,
           "is": {
-            "1": ["1 tile", "1 tile"]
+            "1": ["1 ficha", "1 tile"]
           },
-          "other": ["{0} tiles", "{0} tiles"]
+          "other": ["{0} fichas", "{0} tiles"]
         },
-        "range": ["{0} to {1}", "{0} to {1}"],
+        "range": ["{0} a {1}", "{0} to {1}"],
         "alt": {
           "by": 0,
           "is": {
-            "1": ["Your finished crossword, laid out as one picture", "Your finished crossword, laid out as one picture"]
+            "1": ["Su crucigrama terminado, colocado como una sola imagen", "Your finished crossword, laid out as one picture"]
           },
-          "other": ["Your {0} finished crosswords, laid out as one picture", "Your {0} finished crosswords, laid out as one picture"]
+          "other": ["Sus {0} crucigramas terminados, colocados como una sola imagen", "Your {0} finished crosswords, laid out as one picture"]
         }
       },
       "look": {
-        "press": ["Colours", "Colours"],
-        "title": ["Colours", "Colours"],
-        "blurb": ["Pick a ready-made set, or mix your own. The maze always stays easy to see.", "Pick a ready-made set, or mix your own. The maze always stays easy to see."],
-        "themes": ["Ready-made sets", "Ready-made sets"],
-        "own": ["Make your own", "Make your own"],
-        "frame": ["Border", "Border"],
-        "paper": ["Background", "Background"],
-        "ink": ["Maze", "Maze"],
-        "reset": ["Reset", "Reset"],
-        "done": ["Done", "Done"],
-        "adjusted": ["The maze's lines were changed a little so they stay easy to see on this background.", "The maze's lines were changed a little so they stay easy to see on this background."]
+        "press": ["Colores", "Colours"],
+        "title": ["Colores", "Colours"],
+        "blurb": ["Elija un conjunto ya preparado, o mezcle el suyo. El laberinto siempre se ve con facilidad.", "Pick a ready-made set, or mix your own. The maze always stays easy to see."],
+        "themes": ["Conjuntos ya preparados", "Ready-made sets"],
+        "own": ["Cree el suyo", "Make your own"],
+        "frame": ["Borde", "Border"],
+        "paper": ["Fondo", "Background"],
+        "ink": ["Laberinto", "Maze"],
+        "reset": ["Restablecer", "Reset"],
+        "done": ["Hecho", "Done"],
+        "adjusted": ["Se cambiaron un poco las líneas del laberinto para que se vean bien sobre este fondo.", "The maze's lines were changed a little so they stay easy to see on this background."]
       }
     }
   }

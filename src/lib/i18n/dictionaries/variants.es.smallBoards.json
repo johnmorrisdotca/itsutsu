@@ -1,93 +1,93 @@
 {
   "variants": {
     "nineMensMorris": {
-      "label": ["Nine Men's Morris", "Nine Men's Morris"],
-      "tagline": ["Lay nine men, then move them along the lines. Three in a line take one of your opponent's.", "Lay nine men, then move them along the lines. Three in a line take one of your opponent's."],
-      "origin": ["One of the oldest board games still played. Monks cut boards for it into the cloister seats of English cathedrals such as Norwich, Canterbury and Westminster Abbey, and Alfonso X's Book of Games described it in 1283.", "One of the oldest board games still played. Monks cut boards for it into the cloister seats of English cathedrals such as Norwich, Canterbury and Westminster Abbey, and Alfonso X's Book of Games described it in 1283."],
+      "label": ["Molino", "Nine Men's Morris"],
+      "tagline": ["Coloque nueve fichas y luego muévalas por las líneas. Tres en una línea capturan una de su oponente.", "Lay nine men, then move them along the lines. Three in a line take one of your opponent's."],
+      "origin": ["Uno de los juegos de tablero más antiguos que aún se juegan. Los monjes tallaron tableros para él en los asientos de los claustros de catedrales inglesas como Norwich, Canterbury y la abadía de Westminster, y el Libro de los juegos de Alfonso X lo describió en 1283.", "One of the oldest board games still played. Monks cut boards for it into the cloister seats of English cathedrals such as Norwich, Canterbury and Westminster Abbey, and Alfonso X's Book of Games described it in 1283."],
       "rules": [
-        ["Each player has nine men. First they are laid, one a turn, on any empty point.", "Each player has nine men. First they are laid, one a turn, on any empty point."],
-        ["Three of your men along one drawn line make a mill. Making one lets you take a man of your opponent's off the board: any that is not in a mill, unless all of them are.", "Three of your men along one drawn line make a mill. Making one lets you take a man of your opponent's off the board: any that is not in a mill, unless all of them are."],
-        ["Once all nine are laid, a turn moves one of your men along a line to the empty point next to it. Pick a man, then the point it goes to.", "Once all nine are laid, a turn moves one of your men along a line to the empty point next to it. Pick a man, then the point it goes to."],
-        ["Down to three men, yours fly: a move can go to any empty point.", "Down to three men, yours fly: a move can go to any empty point."],
-        ["You win when your opponent is down to two men, or has no move to make. Fifty moves each with no man laid or taken is a draw, which is this site's count and not an old rule.", "You win when your opponent is down to two men, or has no move to make. Fifty moves each with no man laid or taken is a draw, which is this site's count and not an old rule."]
+        ["Cada jugador tiene nueve fichas. Primero se colocan, una por turno, en cualquier punto vacío.", "Each player has nine men. First they are laid, one a turn, on any empty point."],
+        ["Tres de sus fichas en una misma línea dibujada forman un molino. Hacer uno le permite retirar del tablero una ficha de su oponente: cualquiera que no esté en un molino, salvo que todas lo estén.", "Three of your men along one drawn line make a mill. Making one lets you take a man of your opponent's off the board: any that is not in a mill, unless all of them are."],
+        ["Una vez colocadas las nueve, cada turno mueve una de sus fichas por una línea hasta el punto vacío contiguo. Elija una ficha y luego el punto al que va.", "Once all nine are laid, a turn moves one of your men along a line to the empty point next to it. Pick a man, then the point it goes to."],
+        ["Con solo tres fichas, las suyas vuelan: una jugada puede ir a cualquier punto vacío.", "Down to three men, yours fly: a move can go to any empty point."],
+        ["Gana cuando su oponente se queda con dos fichas, o sin jugada posible. Cincuenta jugadas cada uno sin colocar ni capturar ninguna ficha son tablas, conteo que es de este sitio y no de una regla antigua.", "You win when your opponent is down to two men, or has no move to make. Fifty moves each with no man laid or taken is a draw, which is this site's count and not an old rule."]
       ],
-      "board": ["A corner has two neighbours and the middle of the middle square's side has four. Lay where you will still have room to move.", "A corner has two neighbours and the middle of the middle square's side has four. Lay where you will still have room to move."],
-      "ask": "Awaiting translation."
+      "board": ["Una esquina tiene dos vecinos y la mitad del lado del cuadrado central tiene cuatro. Coloque donde aún tenga espacio para moverse.", "A corner has two neighbours and the middle of the middle square's side has four. Lay where you will still have room to move."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "tictactoe": {
-      "label": ["Tic-tac-toe", "Tic-tac-toe"],
-      "tagline": ["Three in a row on a 3×3 board.", "Three in a row on a 3×3 board."],
-      "origin": ["The one everybody knows.", "The one everybody knows."],
+      "label": ["Tres en raya", "Tic-tac-toe"],
+      "tagline": ["Tres en línea en un tablero de 3×3.", "Three in a row on a 3×3 board."],
+      "origin": ["El que todo el mundo conoce.", "The one everybody knows."],
       "rules": [
-        ["Players take turns placing one stone.", "Players take turns placing one stone."],
-        ["Three in a row, in any direction, wins.", "Three in a row, in any direction, wins."],
-        ["With sound play it is always a draw, which is the whole lesson of the game.", "With sound play it is always a draw, which is the whole lesson of the game."]
+        ["Los jugadores se turnan para colocar una piedra.", "Players take turns placing one stone."],
+        ["Tres en línea, en cualquier dirección, ganan.", "Three in a row, in any direction, wins."],
+        ["Con juego correcto siempre son tablas, que es toda la lección del juego.", "With sound play it is always a draw, which is the whole lesson of the game."]
       ],
       "board": ["3×3.", "3×3."],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wildTicTacToe": {
-      "label": ["Wild Tic-tac-toe", "Wild Tic-tac-toe"],
-      "tagline": ["Place either mark. Three in a row of either wins for whoever makes it.", "Place either mark. Three in a row of either wins for whoever makes it."],
-      "origin": ["The traditional wild form of tic-tac-toe.", "The traditional wild form of tic-tac-toe."],
+      "label": ["Tres en raya loco", "Wild Tic-tac-toe"],
+      "tagline": ["Coloque cualquiera de las dos marcas. Tres en línea de cualquiera de ellas ganan para quien las haga.", "Place either mark. Three in a row of either wins for whoever makes it."],
+      "origin": ["La forma loca tradicional del tres en raya.", "The traditional wild form of tic-tac-toe."],
       "rules": [
-        ["Each turn you place one stone of either colour.", "Each turn you place one stone of either colour."],
-        ["Whoever completes three in a row, of either colour, wins.", "Whoever completes three in a row, of either colour, wins."],
-        ["A full board with no three is a draw.", "A full board with no three is a draw."]
+        ["En cada turno se coloca una piedra de cualquiera de los dos colores.", "Each turn you place one stone of either colour."],
+        ["Quien complete tres en línea, de cualquiera de los dos colores, gana.", "Whoever completes three in a row, of either colour, wins."],
+        ["Un tablero lleno sin ningún tres son tablas.", "A full board with no three is a draw."]
       ],
       "board": ["3×3.", "3×3."],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "notakto": {
       "label": ["Notakto", "Notakto"],
-      "tagline": ["Only black stones. Whoever makes three in a row loses.", "Only black stones. Whoever makes three in a row loses."],
-      "origin": ["The traditional all-X misère form of tic-tac-toe, on one board.", "The traditional all-X misère form of tic-tac-toe, on one board."],
+      "tagline": ["Solo piedras negras. Quien haga tres en línea pierde.", "Only black stones. Whoever makes three in a row loses."],
+      "origin": ["La forma tradicional a perder del tres en raya con solo X, en un solo tablero.", "The traditional all-X misère form of tic-tac-toe, on one board."],
       "rules": [
-        ["Every stone is black, whoever places it.", "Every stone is black, whoever places it."],
-        ["A player who completes three in a row loses.", "A player who completes three in a row loses."],
-        ["The full game is played across several boards at once; this is the single-board form.", "The full game is played across several boards at once; this is the single-board form."]
+        ["Todas las piedras son negras, las coloque quien las coloque.", "Every stone is black, whoever places it."],
+        ["Quien complete tres en línea pierde.", "A player who completes three in a row loses."],
+        ["El juego completo se juega en varios tableros a la vez; esta es la forma de un solo tablero.", "The full game is played across several boards at once; this is the single-board form."]
       ],
       "board": ["3×3.", "3×3."],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "trapThree": {
-      "label": ["Trap Three", "Trap Three"],
-      "tagline": ["Four in a row wins. Three in a row loses.", "Four in a row wins. Three in a row loses."],
-      "origin": ["Our version of the four-wins-three-loses game on a square board.", "Our version of the four-wins-three-loses game on a square board."],
+      "label": ["Trampa de tres", "Trap Three"],
+      "tagline": ["Cuatro en línea ganan. Tres en línea hacen perder.", "Four in a row wins. Three in a row loses."],
+      "origin": ["Nuestra versión del juego en que cuatro ganan y tres pierden, en un tablero cuadrado.", "Our version of the four-wins-three-loses game on a square board."],
       "rules": [
-        ["Players take turns placing one stone. Either colour may open.", "Players take turns placing one stone. Either colour may open."],
-        ["Four in a row, in any direction, wins.", "Four in a row, in any direction, wins."],
-        ["Making exactly three of your own in a row loses on the spot, unless the same stone makes four.", "Making exactly three of your own in a row loses on the spot, unless the same stone makes four."],
-        ["The board is small, so every stone narrows what you can safely play next.", "The board is small, so every stone narrows what you can safely play next."]
+        ["Los jugadores se turnan para colocar una piedra. Cualquiera de los dos colores puede abrir.", "Players take turns placing one stone. Either colour may open."],
+        ["Cuatro en línea, en cualquier dirección, ganan.", "Four in a row, in any direction, wins."],
+        ["Formar exactamente tres propias en línea hace perder en el acto, a menos que la misma piedra forme cuatro.", "Making exactly three of your own in a row loses on the spot, unless the same stone makes four."],
+        ["El tablero es pequeño, así que cada piedra reduce lo que se puede jugar después sin riesgo.", "The board is small, so every stone narrows what you can safely play next."]
       ],
       "board": ["5×5.", "5×5."],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "squareFour": {
-      "label": ["Square Four", "Square Four"],
-      "tagline": ["Four pieces each. Line them up, or make a square.", "Four pieces each. Line them up, or make a square."],
-      "origin": ["Our version of the place-then-slide game with a square as a second way to win.", "Our version of the place-then-slide game with a square as a second way to win."],
+      "label": ["Cuadrado de cuatro", "Square Four"],
+      "tagline": ["Cuatro piezas cada uno. Aliníelas o forme un cuadrado.", "Four pieces each. Line them up, or make a square."],
+      "origin": ["Nuestra versión del juego de colocar y luego deslizar, con un cuadrado como segunda manera de ganar.", "Our version of the place-then-slide game with a square as a second way to win."],
       "rules": [
-        ["Each player has four pieces. First they are placed, one a turn; then a turn moves one of your pieces one step to an adjacent empty point, in any direction.", "Each player has four pieces. First they are placed, one a turn; then a turn moves one of your pieces one step to an adjacent empty point, in any direction."],
-        ["Four in a row, in any direction, wins. So does four of your pieces in a 2×2 square.", "Four in a row, in any direction, wins. So does four of your pieces in a 2×2 square."],
-        ["Both ways to win count during the placing phase as well.", "Both ways to win count during the placing phase as well."],
-        ["Pick a piece to move, then the point it goes to.", "Pick a piece to move, then the point it goes to."]
+        ["Cada jugador tiene cuatro piezas. Primero se colocan, una por turno; luego cada turno mueve una de sus piezas un paso a un punto vacío adyacente, en cualquier dirección.", "Each player has four pieces. First they are placed, one a turn; then a turn moves one of your pieces one step to an adjacent empty point, in any direction."],
+        ["Cuatro en línea, en cualquier dirección, ganan. También ganan cuatro de sus piezas en un cuadrado de 2×2.", "Four in a row, in any direction, wins. So does four of your pieces in a 2×2 square."],
+        ["Las dos maneras de ganar cuentan también durante la fase de colocación.", "Both ways to win count during the placing phase as well."],
+        ["Elija una pieza para mover y luego el punto al que va.", "Pick a piece to move, then the point it goes to."]
       ],
       "board": ["5×5.", "5×5."],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "makerBreaker": {
-      "label": ["Maker and Breaker", "Maker and Breaker"],
-      "tagline": ["Both players place either colour. One wants a five, the other wants none.", "Both players place either colour. One wants a five, the other wants none."],
-      "origin": ["Our name for the classic order-versus-chaos game published in 1981, which mathematicians call a maker-breaker game.", "Our name for the classic order-versus-chaos game published in 1981, which mathematicians call a maker-breaker game."],
+      "label": ["Construir y romper", "Maker and Breaker"],
+      "tagline": ["Ambos jugadores colocan cualquiera de los dos colores. Uno quiere un cinco, el otro no quiere ninguno.", "Both players place either colour. One wants a five, the other wants none."],
+      "origin": ["Nuestro nombre para el clásico juego de orden contra caos publicado en 1981, que los matemáticos llaman juego de constructor y rompedor.", "Our name for the classic order-versus-chaos game published in 1981, which mathematicians call a maker-breaker game."],
       "rules": [
-        ["The first player is the Maker and wants five in a row of either colour, anywhere. The second is the Breaker and wants the board to fill with no five.", "The first player is the Maker and wants five in a row of either colour, anywhere. The second is the Breaker and wants the board to fill with no five."],
-        ["Each turn you place one stone of whichever colour you like.", "Each turn you place one stone of whichever colour you like."],
-        ["A five of either colour, whoever placed the last stone of it, is a win for the Maker.", "A five of either colour, whoever placed the last stone of it, is a win for the Maker."],
-        ["A full board with no five is a win for the Breaker.", "A full board with no five is a win for the Breaker."]
+        ["El primer jugador es el Constructor y quiere cinco en línea de cualquiera de los dos colores, en cualquier lugar. El segundo es el Rompedor y quiere que el tablero se llene sin ningún cinco.", "The first player is the Maker and wants five in a row of either colour, anywhere. The second is the Breaker and wants the board to fill with no five."],
+        ["En cada turno se coloca una piedra del color que se prefiera.", "Each turn you place one stone of whichever colour you like."],
+        ["Un cinco de cualquiera de los dos colores, sea quien sea quien colocó su última piedra, es una victoria del Constructor.", "A five of either colour, whoever placed the last stone of it, is a win for the Maker."],
+        ["Un tablero lleno sin ningún cinco es una victoria del Rompedor.", "A full board with no five is a win for the Breaker."]
       ],
       "board": ["6×6.", "6×6."],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

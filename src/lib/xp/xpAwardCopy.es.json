@@ -1,541 +1,541 @@
 {
   "awards": {
     "joined": {
-      "label": "Joined",
-      "blurb": "For being here at all. Once, ever.",
-      "sentence": "Welcome to Itsutsu.",
+      "label": "Se unió",
+      "blurb": "Por estar aquí, sin más. Una sola vez, para siempre.",
+      "sentence": "Le damos la bienvenida a Itsutsu.",
       "back": "Joined. For being here at all. Once, ever.. Welcome to Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dailyVisit": {
-      "label": "A new day",
-      "blurb": "For looking in, once a day.",
-      "sentence": "Good to see you again.",
+      "label": "Un día nuevo",
+      "blurb": "Por pasarse por aquí, una vez al día.",
+      "sentence": "Qué bien verle de nuevo.",
       "back": "A new day. For looking in, once a day.. Good to see you again.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dayStreak7": {
-      "label": "Seven days running",
-      "blurb": "For a week of days without missing one.",
-      "sentence": "Seven days in a row.",
+      "label": "Siete días seguidos",
+      "blurb": "Por una semana de días sin faltar a ninguno.",
+      "sentence": "Siete días seguidos.",
       "back": "Seven days running. For a week of days without missing one.. Seven days in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dayStreak30": {
-      "label": "Thirty days running",
-      "blurb": "For a month of days without missing one.",
-      "sentence": "Thirty days in a row.",
+      "label": "Treinta días seguidos",
+      "blurb": "Por un mes de días sin faltar a ninguno.",
+      "sentence": "Treinta días seguidos.",
       "back": "Thirty days running. For a month of days without missing one.. Thirty days in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dayStreak100": {
-      "label": "A hundred days running",
-      "blurb": "For a hundred days without missing one.",
-      "sentence": "A hundred days in a row.",
+      "label": "Cien días seguidos",
+      "blurb": "Por cien días sin faltar a ninguno.",
+      "sentence": "Cien días seguidos.",
       "back": "A hundred days running. For a hundred days without missing one.. A hundred days in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dayStreak365": {
-      "label": "A year running",
-      "blurb": "For a whole year without missing a day. It repeats, so it is worth repeating for.",
-      "sentence": "A year without missing a day.",
+      "label": "Un año seguido",
+      "blurb": "Por un año entero sin faltar un día. Se repite, así que vale la pena repetir.",
+      "sentence": "Un año sin faltar un día.",
       "back": "A year running. For a whole year without missing a day. It repeats, so it is worth repeating for.. A year without missing a day.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "weekendGame": {
-      "label": "Weekend game",
-      "blurb": "For finishing a game at the weekend. Once a weekend.",
-      "sentence": "A game at the weekend.",
+      "label": "Partida de fin de semana",
+      "blurb": "Por terminar una partida en fin de semana. Una vez por fin de semana.",
+      "sentence": "Una partida en fin de semana.",
       "back": "Weekend game. For finishing a game at the weekend. Once a weekend.. A game at the weekend.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "backFromAway": {
-      "label": "Back from away",
-      "blurb": "For coming back after time away.",
-      "sentence": "Welcome back.",
+      "label": "De vuelta tras una ausencia",
+      "blurb": "Por volver tras un tiempo ausente.",
+      "sentence": "Le damos la bienvenida de nuevo.",
       "back": "Back from away. For coming back after time away.. Welcome back.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearHere": {
-      "label": "A year on Itsutsu",
-      "blurb": "For every year since you joined, with a hundred games played here.",
-      "sentence": "Another year on Itsutsu.",
+      "label": "Un año en Itsutsu",
+      "blurb": "Por cada año desde que se registró, con cien partidas jugadas aquí.",
+      "sentence": "Otro año en Itsutsu.",
       "back": "A year on Itsutsu. For every year since you joined, with a hundred games played here.. Another year on Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearsHere5": {
-      "label": "Five years on Itsutsu",
-      "blurb": "For five years since you joined, with a hundred games played here. Once.",
-      "sentence": "Five years on Itsutsu.",
+      "label": "Cinco años en Itsutsu",
+      "blurb": "Por cinco años desde que se registró, con cien partidas jugadas aquí. Una vez.",
+      "sentence": "Cinco años en Itsutsu.",
       "back": "Five years on Itsutsu. For five years since you joined, with a hundred games played here. Once.. Five years on Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearsHere10": {
-      "label": "Ten years on Itsutsu",
-      "blurb": "For ten years since you joined, with a hundred games played here. Once.",
-      "sentence": "Ten years on Itsutsu.",
+      "label": "Diez años en Itsutsu",
+      "blurb": "Por diez años desde que se registró, con cien partidas jugadas aquí. Una vez.",
+      "sentence": "Diez años en Itsutsu.",
       "back": "Ten years on Itsutsu. For ten years since you joined, with a hundred games played here. Once.. Ten years on Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstGameEver": {
-      "label": "Your first game",
-      "blurb": "For finishing your very first game here.",
-      "sentence": "Your first game on Itsutsu.",
+      "label": "Su primera partida",
+      "blurb": "Por terminar su primerísima partida aquí.",
+      "sentence": "Su primera partida en Itsutsu.",
       "back": "Your first game. For finishing your very first game here.. Your first game on Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "gameFinished": {
-      "label": "Game finished",
-      "blurb": "For seeing a game through, won or lost.",
-      "sentence": "A game seen through.",
+      "label": "Partida terminada",
+      "blurb": "Por llevar una partida hasta el final, ganada o perdida.",
+      "sentence": "Una partida llevada hasta el final.",
       "back": "Game finished. For seeing a game through, won or lost.. A game seen through.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "gameWon": {
-      "label": "Game won",
-      "blurb": "For winning one, on top of what finishing it paid.",
-      "sentence": "A game won.",
+      "label": "Partida ganada",
+      "blurb": "Por ganar una, además de lo que pagó terminarla.",
+      "sentence": "Una partida ganada.",
       "back": "Game won. For winning one, on top of what finishing it paid.. A game won.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wonVsPerson": {
-      "label": "Won against a person",
-      "blurb": "On top of the win, for beating somebody rather than something.",
-      "sentence": "Beat a real person.",
+      "label": "Ganada contra una persona",
+      "blurb": "Además de la victoria, por vencer a alguien y no a algo.",
+      "sentence": "Venció a una persona real.",
       "back": "Won against a person. On top of the win, for beating somebody rather than something.. Beat a real person.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wonVsBuddy": {
-      "label": "Won against a buddy",
-      "blurb": "On top again, for beating somebody on your buddy list.",
-      "sentence": "Beat one of your buddies.",
+      "label": "Ganada contra un amigo",
+      "blurb": "Además, por vencer a alguien de su lista de amigos.",
+      "sentence": "Venció a uno de sus amigos.",
       "back": "Won against a buddy. On top again, for beating somebody on your buddy list.. Beat one of your buddies.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "revengeWin": {
-      "label": "Turned it around",
-      "blurb": "For beating somebody at a game they had beaten you at. Once per rivalry.",
-      "sentence": "You turned that one around.",
+      "label": "Le dio la vuelta",
+      "blurb": "Por vencer a alguien en un juego en el que esa persona le había vencido. Una vez por rivalidad.",
+      "sentence": "Usted le dio la vuelta a esa.",
       "back": "Turned it around. For beating somebody at a game they had beaten you at. Once per rivalry.. You turned that one around.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longGame": {
-      "label": "A long game",
-      "blurb": "For a game that went the distance.",
-      "sentence": "That one went the distance.",
+      "label": "Una partida larga",
+      "blurb": "Por una partida que llegó hasta el final.",
+      "sentence": "Esa llegó hasta el final.",
       "back": "A long game. For a game that went the distance.. That one went the distance.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "comeback": {
-      "label": "A comeback",
-      "blurb": "For winning a game you were losing.",
-      "sentence": "Won from behind.",
+      "label": "Una remontada",
+      "blurb": "Por ganar una partida que iba perdiendo.",
+      "sentence": "Ganada desde atrás.",
       "back": "A comeback. For winning a game you were losing.. Won from behind.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winStreak3": {
-      "label": "Three in a row",
-      "blurb": "For three wins without a loss between them.",
-      "sentence": "Three wins in a row.",
+      "label": "Tres seguidas",
+      "blurb": "Por tres victorias sin ninguna derrota entre ellas.",
+      "sentence": "Tres victorias seguidas.",
       "back": "Three in a row. For three wins without a loss between them.. Three wins in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winStreak5": {
-      "label": "Five in a row",
-      "blurb": "For five wins without a loss between them.",
-      "sentence": "Five wins in a row.",
+      "label": "Cinco seguidas",
+      "blurb": "Por cinco victorias sin ninguna derrota entre ellas.",
+      "sentence": "Cinco victorias seguidas.",
       "back": "Five in a row. For five wins without a loss between them.. Five wins in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winStreak10": {
-      "label": "Ten in a row",
-      "blurb": "For ten wins without a loss between them.",
-      "sentence": "Ten wins in a row.",
+      "label": "Diez seguidas",
+      "blurb": "Por diez victorias sin ninguna derrota entre ellas.",
+      "sentence": "Diez victorias seguidas.",
       "back": "Ten in a row. For ten wins without a loss between them.. Ten wins in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "upsetWin": {
-      "label": "An upset",
-      "blurb": "On top of the win, for beating an established player rated at least a hundred above you.",
-      "sentence": "You beat somebody better than you.",
+      "label": "Una sorpresa",
+      "blurb": "Además de la victoria, por vencer a un jugador establecido con una valoración al menos cien puntos por encima de la suya.",
+      "sentence": "Venció a alguien mejor que usted.",
       "back": "An upset. On top of the win, for beating an established player rated at least a hundred above you.. You beat somebody better than you.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "bigUpsetWin": {
-      "label": "A big upset",
-      "blurb": "On top of the win, for beating an established player rated at least two hundred above you.",
-      "sentence": "You beat somebody far better than you.",
+      "label": "Una gran sorpresa",
+      "blurb": "Además de la victoria, por vencer a un jugador establecido con una valoración al menos doscientos puntos por encima de la suya.",
+      "sentence": "Venció a alguien mucho mejor que usted.",
       "back": "A big upset. On top of the win, for beating an established player rated at least two hundred above you.. You beat somebody far better than you.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "giantKilled": {
-      "label": "A giant killed",
-      "blurb": "On top of the win, for beating a highly ranked player rated at least three hundred above you.",
-      "sentence": "You beat one of the best players here.",
+      "label": "Un gigante abatido",
+      "blurb": "Además de la victoria, por vencer a un jugador muy bien clasificado con una valoración al menos trescientos puntos por encima de la suya.",
+      "sentence": "Venció a uno de los mejores jugadores de aquí.",
       "back": "A giant killed. On top of the win, for beating a highly ranked player rated at least three hundred above you.. You beat one of the best players here.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstOfVariant": {
-      "label": "A game you had not played",
-      "blurb": "For your first game of a game. There are {games} of them.",
-      "sentence": "A game you had never played.",
+      "label": "Un juego que no había jugado",
+      "blurb": "Por su primera partida de un juego. Hay {games} de ellos.",
+      "sentence": "Un juego al que nunca había jugado.",
       "back": "A game you had not played. For your first game of a game. There are {games} of them.. A game you had never played.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstWinAtVariant": {
-      "label": "First win at a game",
-      "blurb": "For your first win at one of the {games}.",
-      "sentence": "Your first win at this one.",
+      "label": "Primera victoria en un juego",
+      "blurb": "Por su primera victoria en uno de los {games}.",
+      "sentence": "Su primera victoria en este.",
       "back": "First win at a game. For your first win at one of the {games}.. Your first win at this one.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstOfFamily": {
-      "label": "A family you had not met",
-      "blurb": "For your first game from one of the {families} families.",
-      "sentence": "A whole family you had not met.",
+      "label": "Una familia que no conocía",
+      "blurb": "Por su primera partida de una de las {families} familias.",
+      "sentence": "Toda una familia que no conocía.",
       "back": "A family you had not met. For your first game from one of the {families} families.. A whole family you had not met.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyFamilyPlayed": {
-      "label": "Every family played",
-      "blurb": "For playing a game from all {families} families.",
-      "sentence": "All {families} families played.",
+      "label": "Todas las familias jugadas",
+      "blurb": "Por jugar una partida de cada una de las {families} familias.",
+      "sentence": "Las {families} familias jugadas.",
       "back": "Every family played. For playing a game from all {families} families.. All {families} families played.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyVariantPlayed": {
-      "label": "Every game played",
-      "blurb": "For playing all {games} games on the site.",
-      "sentence": "All {games} games played.",
+      "label": "Todos los juegos jugados",
+      "blurb": "Por jugar a los {games} juegos del sitio.",
+      "sentence": "Los {games} juegos jugados.",
       "back": "Every game played. For playing all {games} games on the site.. All {games} games played.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyVariantWonInFamily": {
-      "label": "A family won",
-      "blurb": "For winning at every game in a family of more than one game. Paid on the win that completes it.",
-      "sentence": "You have won at every game in this family.",
+      "label": "Una familia ganada",
+      "blurb": "Por ganar en todos los juegos de una familia de más de un juego. Se paga con la victoria que la completa.",
+      "sentence": "Ha ganado en todos los juegos de esta familia.",
       "back": "A family won. For winning at every game in a family of more than one game. Paid on the win that completes it.. You have won at every game in this family.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "puzzleSolved": {
-      "label": "Puzzle solved",
-      "blurb": "For solving a puzzle right through, checked by the site. The same puzzle pays once.",
-      "sentence": "A puzzle solved.",
+      "label": "Puzle resuelto",
+      "blurb": "Por resolver un puzle de principio a fin, comprobado por el sitio. El mismo puzle se paga una vez.",
+      "sentence": "Un puzle resuelto.",
       "back": "Puzzle solved. For solving a puzzle right through, checked by the site. The same puzzle pays once.. A puzzle solved.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "puzzleEnded": {
-      "label": "Puzzle played out",
-      "blurb": "For playing a puzzle to its end without solving it: a word to its last guess, or any puzzle until its clock runs out. The same puzzle pays once.",
-      "sentence": "A puzzle played to the end.",
+      "label": "Puzle jugado hasta el final",
+      "blurb": "Por jugar un puzle hasta su final sin resolverlo: una palabra hasta su último intento, o cualquier puzle hasta que se acaba su reloj. El mismo puzle se paga una vez.",
+      "sentence": "Un puzle jugado hasta el final.",
       "back": "Puzzle played out. For playing a puzzle to its end without solving it: a word to its last guess, or any puzzle until its clock runs out. The same puzzle pays once.. A puzzle played to the end.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "raceWon": {
-      "label": "Race won",
-      "blurb": "For the faster correct solve when two people race one puzzle.",
-      "sentence": "You won the race.",
+      "label": "Carrera ganada",
+      "blurb": "Por la resolución correcta más rápida cuando dos personas compiten en un puzle.",
+      "sentence": "Ganó la carrera.",
       "back": "Race won. For the faster correct solve when two people race one puzzle.. You won the race.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins10": {
-      "label": "Ten wins at a game",
-      "blurb": "For your tenth win at one of the games. Once per game.",
-      "sentence": "Ten wins at this game.",
+      "label": "Diez victorias en un juego",
+      "blurb": "Por su décima victoria en uno de los juegos. Una vez por juego.",
+      "sentence": "Diez victorias en este juego.",
       "back": "Ten wins at a game. For your tenth win at one of the games. Once per game.. Ten wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins100": {
-      "label": "A hundred wins at a game",
-      "blurb": "For your hundredth win at one of the games. Once per game.",
-      "sentence": "A hundred wins at this game.",
+      "label": "Cien victorias en un juego",
+      "blurb": "Por su victoria número cien en uno de los juegos. Una vez por juego.",
+      "sentence": "Cien victorias en este juego.",
       "back": "A hundred wins at a game. For your hundredth win at one of the games. Once per game.. A hundred wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins250": {
-      "label": "Two hundred and fifty wins",
-      "blurb": "For two hundred and fifty wins at one of the games. Once per game.",
-      "sentence": "Two hundred and fifty wins at this game.",
+      "label": "Doscientas cincuenta victorias",
+      "blurb": "Por doscientas cincuenta victorias en uno de los juegos. Una vez por juego.",
+      "sentence": "Doscientas cincuenta victorias en este juego.",
       "back": "Two hundred and fifty wins. For two hundred and fifty wins at one of the games. Once per game.. Two hundred and fifty wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins500": {
-      "label": "Five hundred wins at a game",
-      "blurb": "For five hundred wins at one of the games. Once per game.",
-      "sentence": "Five hundred wins at this game.",
+      "label": "Quinientas victorias en un juego",
+      "blurb": "Por quinientas victorias en uno de los juegos. Una vez por juego.",
+      "sentence": "Quinientas victorias en este juego.",
       "back": "Five hundred wins at a game. For five hundred wins at one of the games. Once per game.. Five hundred wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins1000": {
-      "label": "A thousand wins at a game",
-      "blurb": "For a thousand wins at one of the games. Once per game.",
-      "sentence": "A thousand wins at this game.",
+      "label": "Mil victorias en un juego",
+      "blurb": "Por mil victorias en uno de los juegos. Una vez por juego.",
+      "sentence": "Mil victorias en este juego.",
       "back": "A thousand wins at a game. For a thousand wins at one of the games. Once per game.. A thousand wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses10": {
-      "label": "Good Sport",
-      "blurb": "For ten losses at one game. Somebody needed a game worth winning.",
-      "sentence": "Ten losses at this game. A good sport.",
+      "label": "Espíritu deportivo",
+      "blurb": "Por diez derrotas en un juego. Alguien necesitaba un juego que mereciera la pena ganar.",
+      "sentence": "Diez derrotas en este juego. Espíritu deportivo.",
       "back": "Good Sport. For ten losses at one game. Somebody needed a game worth winning.. Ten losses at this game. A good sport.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses50": {
-      "label": "Sparring Partner",
-      "blurb": "For fifty losses at one game. Everybody gets better against you.",
-      "sentence": "Fifty losses at this game. A sparring partner.",
+      "label": "Sparring",
+      "blurb": "Por cincuenta derrotas en un juego. Todo el mundo mejora contra usted.",
+      "sentence": "Cincuenta derrotas en este juego. Un sparring.",
       "back": "Sparring Partner. For fifty losses at one game. Everybody gets better against you.. Fifty losses at this game. A sparring partner.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses100": {
-      "label": "Stepping Stone",
-      "blurb": "For a hundred losses at one game. Winners climbed on you, and thank you.",
-      "sentence": "A hundred losses at this game. A stepping stone.",
+      "label": "Peldaño",
+      "blurb": "Por cien derrotas en un juego. Los ganadores se subieron a usted, y se lo agradecen.",
+      "sentence": "Cien derrotas en este juego. Un peldaño.",
       "back": "Stepping Stone. For a hundred losses at one game. Winners climbed on you, and thank you.. A hundred losses at this game. A stepping stone.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses250": {
-      "label": "Worthy Opponent",
-      "blurb": "For two hundred and fifty losses at one game, and still sitting down to play.",
-      "sentence": "Two hundred and fifty losses at this game. A worthy opponent.",
+      "label": "Rival digno",
+      "blurb": "Por doscientas cincuenta derrotas en un juego, y aun así sentarse a jugar.",
+      "sentence": "Doscientas cincuenta derrotas en este juego. Un rival digno.",
       "back": "Worthy Opponent. For two hundred and fifty losses at one game, and still sitting down to play.. Two hundred and fifty losses at this game. A worthy opponent.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses500": {
-      "label": "Never Gives Up",
-      "blurb": "For five hundred losses at one game. Nobody could make you stop.",
-      "sentence": "Five hundred losses at this game. You never give up.",
+      "label": "Nunca se rinde",
+      "blurb": "Por quinientas derrotas en un juego. Nadie pudo hacerle parar.",
+      "sentence": "Quinientas derrotas en este juego. Usted nunca se rinde.",
       "back": "Never Gives Up. For five hundred losses at one game. Nobody could make you stop.. Five hundred losses at this game. You never give up.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses1000": {
-      "label": "Legend of Grit",
-      "blurb": "For a thousand losses at one game. A legend of grit.",
-      "sentence": "A thousand losses at this game. A legend of grit.",
+      "label": "Leyenda de tenacidad",
+      "blurb": "Por mil derrotas en un juego. Una leyenda de tenacidad.",
+      "sentence": "Mil derrotas en este juego. Una leyenda de tenacidad.",
       "back": "Legend of Grit. For a thousand losses at one game. A legend of grit.. A thousand losses at this game. A legend of grit.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "draws10": {
-      "label": "Stalemate Artist",
-      "blurb": "For ten drawn games at one game. Nobody got past you, and you got past nobody.",
-      "sentence": "Ten draws at this game. A stalemate artist.",
+      "label": "Artista del empate",
+      "blurb": "Por diez partidas empatadas en un juego. Nadie le superó, y usted no superó a nadie.",
+      "sentence": "Diez empates en este juego. Un artista del empate.",
       "back": "Stalemate Artist. For ten drawn games at one game. Nobody got past you, and you got past nobody.. Ten draws at this game. A stalemate artist.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouse": {
-      "label": "Full House",
-      "blurb": "For your first full board: twenty games at once, every one of them answered by an opponent.",
-      "sentence": "A full house. Twenty games on the go.",
+      "label": "Casa llena",
+      "blurb": "Por su primer tablero lleno: veinte partidas a la vez, cada una respondida por un oponente.",
+      "sentence": "Una casa llena. Veinte partidas en marcha.",
       "back": "Full House. For your first full board: twenty games at once, every one of them answered by an opponent.. A full house. Twenty games on the go.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "cleanSweepFirst": {
-      "label": "First Clean Sweep",
-      "blurb": "On top of the day's Clean Sweep, for the first day you kept a full board moving. Once.",
-      "sentence": "Your first clean sweep.",
+      "label": "Primera barrida limpia",
+      "blurb": "Además de la Barrida limpia del día, por el primer día en que mantuvo en movimiento un tablero lleno. Una vez.",
+      "sentence": "Su primera barrida limpia.",
       "back": "First Clean Sweep. On top of the day's Clean Sweep, for the first day you kept a full board moving. Once.. Your first clean sweep.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "cleanSweep": {
-      "label": "Clean Sweep",
-      "blurb": "For a day at a full board with nothing left waiting on your move, and moves made that day.",
-      "sentence": "A clean sweep: nothing left waiting on you.",
+      "label": "Barrida limpia",
+      "blurb": "Por un día con un tablero lleno sin nada esperando su jugada, y jugadas hechas ese día.",
+      "sentence": "Una barrida limpia: no queda nada esperándole.",
       "back": "Clean Sweep. For a day at a full board with nothing left waiting on your move, and moves made that day.. A clean sweep: nothing left waiting on you.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo7": {
-      "label": "Full House Combo ×7",
-      "blurb": "For seven clean sweeps in a row: a full board, kept moving, every day for a week.",
-      "sentence": "Seven days of full houses, kept moving.",
+      "label": "Combo de casa llena ×7",
+      "blurb": "Por siete barridas limpias seguidas: un tablero lleno, en movimiento, todos los días durante una semana.",
+      "sentence": "Siete días de casa llena, en movimiento.",
       "back": "Full House Combo ×7. For seven clean sweeps in a row: a full board, kept moving, every day for a week.. Seven days of full houses, kept moving.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo15": {
-      "label": "Full House Combo ×15",
-      "blurb": "For fifteen clean sweeps in a row: a full board, kept moving, every day.",
-      "sentence": "Fifteen days of full houses, kept moving.",
+      "label": "Combo de casa llena ×15",
+      "blurb": "Por quince barridas limpias seguidas: un tablero lleno, en movimiento, todos los días.",
+      "sentence": "Quince días de casa llena, en movimiento.",
       "back": "Full House Combo ×15. For fifteen clean sweeps in a row: a full board, kept moving, every day.. Fifteen days of full houses, kept moving.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo30": {
-      "label": "Full House Combo ×30",
-      "blurb": "For thirty clean sweeps in a row: a month at a full board, kept moving.",
-      "sentence": "Thirty days of full houses, kept moving.",
+      "label": "Combo de casa llena ×30",
+      "blurb": "Por treinta barridas limpias seguidas: un mes con un tablero lleno, en movimiento.",
+      "sentence": "Treinta días de casa llena, en movimiento.",
       "back": "Full House Combo ×30. For thirty clean sweeps in a row: a month at a full board, kept moving.. Thirty days of full houses, kept moving.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo60": {
-      "label": "Full House Combo ×60",
-      "blurb": "For sixty clean sweeps in a row: two months at a full board, kept moving.",
-      "sentence": "Sixty days of full houses, kept moving.",
+      "label": "Combo de casa llena ×60",
+      "blurb": "Por sesenta barridas limpias seguidas: dos meses con un tablero lleno, en movimiento.",
+      "sentence": "Sesenta días de casa llena, en movimiento.",
       "back": "Full House Combo ×60. For sixty clean sweeps in a row: two months at a full board, kept moving.. Sixty days of full houses, kept moving.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo120": {
-      "label": "Full House Combo ×120",
-      "blurb": "For a hundred and twenty clean sweeps in a row: four months at a full board.",
-      "sentence": "A hundred and twenty days of full houses.",
+      "label": "Combo de casa llena ×120",
+      "blurb": "Por ciento veinte barridas limpias seguidas: cuatro meses con un tablero lleno.",
+      "sentence": "Ciento veinte días de casa llena.",
       "back": "Full House Combo ×120. For a hundred and twenty clean sweeps in a row: four months at a full board.. A hundred and twenty days of full houses.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo250": {
-      "label": "Full House Combo ×250",
-      "blurb": "For two hundred and fifty clean sweeps in a row at a full board.",
-      "sentence": "Two hundred and fifty days of full houses.",
+      "label": "Combo de casa llena ×250",
+      "blurb": "Por doscientas cincuenta barridas limpias seguidas con un tablero lleno.",
+      "sentence": "Doscientos cincuenta días de casa llena.",
       "back": "Full House Combo ×250. For two hundred and fifty clean sweeps in a row at a full board.. Two hundred and fifty days of full houses.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo500": {
-      "label": "Full House Combo ×500",
-      "blurb": "For five hundred clean sweeps in a row at a full board.",
-      "sentence": "Five hundred days of full houses.",
+      "label": "Combo de casa llena ×500",
+      "blurb": "Por quinientas barridas limpias seguidas con un tablero lleno.",
+      "sentence": "Quinientos días de casa llena.",
       "back": "Full House Combo ×500. For five hundred clean sweeps in a row at a full board.. Five hundred days of full houses.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo1000": {
-      "label": "Full House Combo ×1000",
-      "blurb": "For a thousand clean sweeps in a row at a full board. Nobody gets here by accident.",
-      "sentence": "A thousand days of full houses.",
+      "label": "Combo de casa llena ×1000",
+      "blurb": "Por mil barridas limpias seguidas con un tablero lleno. Nadie llega aquí por accidente.",
+      "sentence": "Mil días de casa llena.",
       "back": "Full House Combo ×1000. For a thousand clean sweeps in a row at a full board. Nobody gets here by accident.. A thousand days of full houses.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "gradeBeaten": {
-      "label": "A grade beaten",
-      "blurb": "For your first win against one of the five computer grades.",
-      "sentence": "A computer grade beaten.",
+      "label": "Un nivel vencido",
+      "blurb": "Por su primera victoria contra uno de los cinco niveles de bot.",
+      "sentence": "Un nivel de bot vencido.",
       "back": "A grade beaten. For your first win against one of the five computer grades.. A computer grade beaten.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyGradeBeaten": {
-      "label": "Every grade beaten",
-      "blurb": "For beating all five computer grades. The hardest ordinary goal here.",
-      "sentence": "All five grades beaten.",
+      "label": "Todos los niveles vencidos",
+      "blurb": "Por vencer a los cinco niveles de bot. La meta ordinaria más difícil de aquí.",
+      "sentence": "Los cinco niveles vencidos.",
       "back": "Every grade beaten. For beating all five computer grades. The hardest ordinary goal here.. All five grades beaten.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "specialistBeaten": {
-      "label": "A specialist beaten",
-      "blurb": "For beating one of the two specialists at their own game.",
-      "sentence": "A specialist beaten at their own game.",
+      "label": "Un especialista vencido",
+      "blurb": "Por vencer a uno de los dos especialistas en su propio juego.",
+      "sentence": "Un especialista vencido en su propio juego.",
       "back": "A specialist beaten. For beating one of the two specialists at their own game.. A specialist beaten at their own game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstBuddy": {
-      "label": "Your first buddy",
-      "blurb": "For adding somebody to your buddy list for the first time.",
-      "sentence": "Your first buddy.",
+      "label": "Su primer amigo",
+      "blurb": "Por añadir a alguien a su lista de amigos por primera vez.",
+      "sentence": "Su primer amigo.",
       "back": "Your first buddy. For adding somebody to your buddy list for the first time.. Your first buddy.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "buddyAdded": {
-      "label": "A buddy added",
-      "blurb": "For adding somebody to your buddy list.",
-      "sentence": "A buddy added.",
+      "label": "Un amigo añadido",
+      "blurb": "Por añadir a alguien a su lista de amigos.",
+      "sentence": "Un amigo añadido.",
       "back": "A buddy added. For adding somebody to your buddy list.. A buddy added.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "challengeSent": {
-      "label": "Game offered",
-      "blurb": "For offering somebody a game.",
-      "sentence": "Game offered.",
+      "label": "Partida ofrecida",
+      "blurb": "Por ofrecer una partida a alguien.",
+      "sentence": "Partida ofrecida.",
       "back": "Game offered. For offering somebody a game.. Game offered.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "challengeAnswered": {
-      "label": "Offer answered",
-      "blurb": "For answering somebody's offer of a game with a move.",
-      "sentence": "Offer answered.",
+      "label": "Oferta respondida",
+      "blurb": "Por responder con una jugada a la oferta de partida de alguien.",
+      "sentence": "Oferta respondida.",
       "back": "Offer answered. For answering somebody's offer of a game with a move.. Offer answered.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "rematchPlayed": {
-      "label": "A rematch",
-      "blurb": "For taking a rematch. A game worth playing twice.",
-      "sentence": "A rematch.",
+      "label": "Una revancha",
+      "blurb": "Por aceptar una revancha. Una partida que vale la pena jugar dos veces.",
+      "sentence": "Una revancha.",
       "back": "A rematch. For taking a rematch. A game worth playing twice.. A rematch.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "forkPlayed": {
-      "label": "A fork",
-      "blurb": "For playing a position on from the middle of a finished game.",
-      "sentence": "A position played on.",
+      "label": "Una bifurcación",
+      "blurb": "Por seguir jugando una posición desde la mitad de una partida terminada.",
+      "sentence": "Una posición continuada.",
       "back": "A fork. For playing a position on from the middle of a finished game.. A position played on.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "timeGiven": {
-      "label": "Time given",
-      "blurb": "For giving your opponent more time when they needed it.",
-      "sentence": "That was sporting.",
+      "label": "Tiempo regalado",
+      "blurb": "Por dar más tiempo a su oponente cuando lo necesitó.",
+      "sentence": "Fue un gesto deportivo.",
       "back": "Time given. For giving your opponent more time when they needed it.. That was sporting.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "applauseGiven": {
-      "label": "Applause given",
-      "blurb": "For applauding a game somebody played.",
-      "sentence": "Applause given.",
+      "label": "Aplauso dado",
+      "blurb": "Por aplaudir una partida que alguien jugó.",
+      "sentence": "Aplauso dado.",
       "back": "Applause given. For applauding a game somebody played.. Applause given.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "nameSet": {
-      "label": "A name set",
-      "blurb": "For choosing what you are called here.",
-      "sentence": "Your name is set.",
+      "label": "Un nombre elegido",
+      "blurb": "Por elegir cómo le llaman aquí.",
+      "sentence": "Su nombre está elegido.",
       "back": "A name set. For choosing what you are called here.. Your name is set.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "countrySet": {
-      "label": "A country set",
-      "blurb": "For saying where you are playing from.",
-      "sentence": "Your country is set.",
+      "label": "Un país indicado",
+      "blurb": "Por decir desde dónde juega.",
+      "sentence": "Su país está indicado.",
       "back": "A country set. For saying where you are playing from.. Your country is set.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "bioSet": {
-      "label": "Something about you",
-      "blurb": "For writing a line about yourself on your page.",
-      "sentence": "Your page says something about you.",
+      "label": "Algo sobre usted",
+      "blurb": "Por escribir una línea sobre usted en su página.",
+      "sentence": "Su página dice algo sobre usted.",
       "back": "Something about you. For writing a line about yourself on your page.. Your page says something about you.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wordsSet": {
-      "label": "Four words set",
-      "blurb": "For setting the four words that let you take a seat on any device.",
-      "sentence": "Your four words are set.",
+      "label": "Cuatro palabras definidas",
+      "blurb": "Por definir las cuatro palabras que le permiten ocupar un asiento en cualquier dispositivo.",
+      "sentence": "Sus cuatro palabras están definidas.",
       "back": "Four words set. For setting the four words that let you take a seat on any device.. Your four words are set.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "seatClaimedElsewhere": {
-      "label": "A seat on another device",
-      "blurb": "For taking your seat on somebody else's screen with your four words.",
-      "sentence": "You took your seat on another device.",
+      "label": "Un asiento en otro dispositivo",
+      "blurb": "Por ocupar su asiento en la pantalla de otra persona con sus cuatro palabras.",
+      "sentence": "Ocupó su asiento en otro dispositivo.",
       "back": "A seat on another device. For taking your seat on somebody else's screen with your four words.. You took your seat on another device.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "importedVolumes": {
     "importedGames": {
-      "label": "Games played elsewhere",
-      "blurb": "Credit for games finished on another site, from the record kept of them here.",
+      "label": "Partidas jugadas en otro sitio",
+      "blurb": "Crédito por partidas terminadas en otro sitio, a partir del registro que se conserva de ellas aquí.",
       "back": "Games played elsewhere. Credit for games finished on another site, from the record kept of them here.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "importedWins": {
-      "label": "Games won elsewhere",
-      "blurb": "Credit for games won on another site, on top of finishing them.",
+      "label": "Partidas ganadas en otro sitio",
+      "blurb": "Crédito por partidas ganadas en otro sitio, además de terminarlas.",
       "back": "Games won elsewhere. Credit for games won on another site, on top of finishing them.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "importedTournamentGames": {
-      "label": "Tournament games elsewhere",
-      "blurb": "Credit for tournament games finished on another site, worth more than ordinary play.",
+      "label": "Partidas de torneo en otro sitio",
+      "blurb": "Crédito por partidas de torneo terminadas en otro sitio, que valen más que el juego ordinario.",
       "back": "Tournament games elsewhere. Credit for tournament games finished on another site, worth more than ordinary play.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "importedTournamentWins": {
-      "label": "Tournament wins elsewhere",
-      "blurb": "Credit for tournament games won on another site.",
+      "label": "Victorias de torneo en otro sitio",
+      "blurb": "Crédito por partidas de torneo ganadas en otro sitio.",
       "back": "Tournament wins elsewhere. Credit for tournament games won on another site.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

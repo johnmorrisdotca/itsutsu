@@ -1,103 +1,103 @@
 {
   "variants": {
     "dropFour": {
-      "label": ["Drop Four", "Drop Four"],
-      "tagline": ["Stones fall to the bottom of their column. Four in a row wins.", "Stones fall to the bottom of their column. Four in a row wins."],
-      "origin": ["Our version of the upright four-in-a-row game, with a magnet under the board instead of a frame.", "Our version of the upright four-in-a-row game, with a magnet under the board instead of a frame."],
+      "label": ["Cuatro en caída", "Drop Four"],
+      "tagline": ["Las piedras caen hasta el fondo de su columna. Cuatro en línea ganan.", "Stones fall to the bottom of their column. Four in a row wins."],
+      "origin": ["Nuestra versión del juego vertical de cuatro en línea, con un imán bajo el tablero en lugar de un marco.", "Our version of the upright four-in-a-row game, with a magnet under the board instead of a frame."],
       "rules": [
-        ["Play anywhere in a column and the stone slides to the lowest empty point in it, as if the board were upright and the stones magnetic.", "Play anywhere in a column and the stone slides to the lowest empty point in it, as if the board were upright and the stones magnetic."],
-        ["Four in a row, in any direction, wins.", "Four in a row, in any direction, wins."],
-        ["A full board with no four is a draw.", "A full board with no four is a draw."],
-        ["Either colour may open.", "Either colour may open."]
+        ["Juegue en cualquier lugar de una columna y la piedra se desliza hasta el punto vacío más bajo de ella, como si el tablero estuviera en vertical y las piedras fueran magnéticas.", "Play anywhere in a column and the stone slides to the lowest empty point in it, as if the board were upright and the stones magnetic."],
+        ["Cuatro en línea, en cualquier dirección, ganan.", "Four in a row, in any direction, wins."],
+        ["Un tablero lleno sin ningún cuatro son tablas.", "A full board with no four is a draw."],
+        ["Cualquiera de los dos colores puede abrir.", "Either colour may open."]
       ],
-      "board": ["7×7 is the classic feel. 9×9 gives a longer game.", "7×7 is the classic feel. 9×9 gives a longer game."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 da la sensación clásica. 9×9 da una partida más larga.", "7×7 is the classic feel. 9×9 gives a longer game."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "ringDrop": {
-      "label": ["Ring Drop", "Ring Drop"],
-      "tagline": ["Drop Four on a cylinder: the left and right edges join.", "Drop Four on a cylinder: the left and right edges join."],
-      "origin": ["Our version of the cylindrical four-in-a-row variant.", "Our version of the cylindrical four-in-a-row variant."],
+      "label": ["Caída en anillo", "Ring Drop"],
+      "tagline": ["Cuatro en caída en un cilindro: los bordes izquierdo y derecho se unen.", "Drop Four on a cylinder: the left and right edges join."],
+      "origin": ["Nuestra versión de la variante cilíndrica del cuatro en línea.", "Our version of the cylindrical four-in-a-row variant."],
       "rules": [
-        ["Stones fall to the bottom of their column, as in Drop Four.", "Stones fall to the bottom of their column, as in Drop Four."],
-        ["The left edge joins the right, so a line may run off one side and continue on the other.", "The left edge joins the right, so a line may run off one side and continue on the other."],
-        ["Four in a row wins.", "Four in a row wins."]
+        ["Las piedras caen hasta el fondo de su columna, como en Cuatro en caída.", "Stones fall to the bottom of their column, as in Drop Four."],
+        ["El borde izquierdo se une con el derecho, así que una línea puede salir por un lado y continuar por el otro.", "The left edge joins the right, so a line may run off one side and continue on the other."],
+        ["Cuatro en línea ganan.", "Four in a row wins."]
       ],
-      "board": ["7×7 or 9×9.", "7×7 or 9×9."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 o 9×9.", "7×7 or 9×9."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "holeDrop": {
-      "label": ["Hole Drop", "Hole Drop"],
-      "tagline": ["One square is dead: nothing can land on it or count through it.", "One square is dead: nothing can land on it or count through it."],
-      "origin": ["Our version of the dead-square four-in-a-row variant.", "Our version of the dead-square four-in-a-row variant."],
+      "label": ["Caída con agujeros", "Hole Drop"],
+      "tagline": ["Una casilla está muerta: nada puede caer en ella ni contar a través de ella.", "One square is dead: nothing can land on it or count through it."],
+      "origin": ["Nuestra versión de la variante del cuatro en línea con una casilla muerta.", "Our version of the dead-square four-in-a-row variant."],
       "rules": [
-        ["Stones fall to the bottom of their column.", "Stones fall to the bottom of their column."],
-        ["One square, chosen at random when the game starts, is a hole. Nothing can rest on it, a falling stone drops past it, and no line runs through it.", "One square, chosen at random when the game starts, is a hole. Nothing can rest on it, a falling stone drops past it, and no line runs through it."],
-        ["Four in a row wins.", "Four in a row wins."]
+        ["Las piedras caen hasta el fondo de su columna.", "Stones fall to the bottom of their column."],
+        ["Una casilla, elegida al azar al empezar la partida, es un agujero. Nada puede quedarse en él, una piedra que cae lo atraviesa y ninguna línea pasa por él.", "One square, chosen at random when the game starts, is a hole. Nothing can rest on it, a falling stone drops past it, and no line runs through it."],
+        ["Cuatro en línea ganan.", "Four in a row wins."]
       ],
-      "board": ["7×7 or 9×9. The hole is never on the bottom row.", "7×7 or 9×9. The hole is never on the bottom row."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 o 9×9. El agujero nunca está en la fila inferior.", "7×7 or 9×9. The hole is never on the bottom row."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "hotDrop": {
-      "label": ["Hot Drop", "Hot Drop"],
-      "tagline": ["A hotspot counts as either colour, and a hole counts as nothing.", "A hotspot counts as either colour, and a hole counts as nothing."],
-      "origin": ["Our version of the double-trouble four-in-a-row variant.", "Our version of the double-trouble four-in-a-row variant."],
+      "label": ["Caída ardiente", "Hot Drop"],
+      "tagline": ["Una casilla ardiente cuenta como cualquiera de los dos colores, y un agujero no cuenta como nada.", "A hotspot counts as either colour, and a hole counts as nothing."],
+      "origin": ["Nuestra versión de la variante del cuatro en línea con doble problema.", "Our version of the double-trouble four-in-a-row variant."],
       "rules": [
-        ["Stones fall to the bottom of their column.", "Stones fall to the bottom of their column."],
-        ["One random square is a hotspot: it is a stone of whichever colour is counting, so it can be part of your line or your opponent's.", "One random square is a hotspot: it is a stone of whichever colour is counting, so it can be part of your line or your opponent's."],
-        ["One random square is a hole that nothing can land on.", "One random square is a hole that nothing can land on."],
-        ["Four in a row wins, the hotspot counting. A stone only ever counts for its own colour, so one dropped into the gap of your opponent's line blocks it.", "Four in a row wins, the hotspot counting. A stone only ever counts for its own colour, so one dropped into the gap of your opponent's line blocks it."]
+        ["Las piedras caen hasta el fondo de su columna.", "Stones fall to the bottom of their column."],
+        ["Una casilla al azar es una casilla ardiente: es una piedra del color que esté contando, así que puede formar parte de su línea o de la de su oponente.", "One random square is a hotspot: it is a stone of whichever colour is counting, so it can be part of your line or your opponent's."],
+        ["Una casilla al azar es un agujero en el que nada puede caer.", "One random square is a hole that nothing can land on."],
+        ["Cuatro en línea ganan, contando la casilla ardiente. Una piedra solo cuenta para su propio color, así que la que cae en el hueco de la línea de su oponente la bloquea.", "Four in a row wins, the hotspot counting. A stone only ever counts for its own colour, so one dropped into the gap of your opponent's line blocks it."]
       ],
-      "board": ["7×7 or 9×9.", "7×7 or 9×9."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 o 9×9.", "7×7 or 9×9."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "clearDrop": {
-      "label": ["Clear Drop", "Clear Drop"],
-      "tagline": ["A full bottom row vanishes and everything drops a row.", "A full bottom row vanishes and everything drops a row."],
-      "origin": ["Our version of the row-clearing four-in-a-row variant, borrowing the falling-block game's rule.", "Our version of the row-clearing four-in-a-row variant, borrowing the falling-block game's rule."],
+      "label": ["Caída que borra", "Clear Drop"],
+      "tagline": ["Una fila inferior llena desaparece y todo baja una fila.", "A full bottom row vanishes and everything drops a row."],
+      "origin": ["Nuestra versión de la variante del cuatro en línea que borra filas, tomando la regla del juego de bloques que caen.", "Our version of the row-clearing four-in-a-row variant, borrowing the falling-block game's rule."],
       "rules": [
-        ["Stones fall to the bottom of their column.", "Stones fall to the bottom of their column."],
-        ["When the bottom row fills, it disappears and every stone above it drops one row. The game goes on.", "When the bottom row fills, it disappears and every stone above it drops one row. The game goes on."],
-        ["Four in a row wins, and a four made by the stone that fills the row wins before the row clears.", "Four in a row wins, and a four made by the stone that fills the row wins before the row clears."]
+        ["Las piedras caen hasta el fondo de su columna.", "Stones fall to the bottom of their column."],
+        ["Cuando la fila inferior se llena, desaparece y todas las piedras de encima bajan una fila. La partida continúa.", "When the bottom row fills, it disappears and every stone above it drops one row. The game goes on."],
+        ["Cuatro en línea ganan, y un cuatro hecho por la piedra que llena la fila gana antes de que la fila se borre.", "Four in a row wins, and a four made by the stone that fills the row wins before the row clears."]
       ],
-      "board": ["7×7 or 9×9.", "7×7 or 9×9."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 o 9×9.", "7×7 or 9×9."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "giveawayDrop": {
-      "label": ["Giveaway Drop", "Giveaway Drop"],
-      "tagline": ["Making four loses. Force your opponent into it.", "Making four loses. Force your opponent into it."],
-      "origin": ["Our version of the giveaway four-in-a-row variant.", "Our version of the giveaway four-in-a-row variant."],
+      "label": ["Caída a perder", "Giveaway Drop"],
+      "tagline": ["Hacer cuatro hace perder. Obligue a su oponente a hacerlo.", "Making four loses. Force your opponent into it."],
+      "origin": ["Nuestra versión de la variante a perder del cuatro en línea.", "Our version of the giveaway four-in-a-row variant."],
       "rules": [
-        ["Stones fall to the bottom of their column.", "Stones fall to the bottom of their column."],
-        ["A player who makes four in a row loses.", "A player who makes four in a row loses."],
-        ["You may not play directly on top of your opponent's last stone while any other column has room.", "You may not play directly on top of your opponent's last stone while any other column has room."],
-        ["If the board fills with no four, the player who opened wins.", "If the board fills with no four, the player who opened wins."]
+        ["Las piedras caen hasta el fondo de su columna.", "Stones fall to the bottom of their column."],
+        ["Quien haga cuatro en línea pierde.", "A player who makes four in a row loses."],
+        ["No se puede jugar justo encima de la última piedra del oponente mientras otra columna tenga espacio.", "You may not play directly on top of your opponent's last stone while any other column has room."],
+        ["Si el tablero se llena sin ningún cuatro, gana quien abrió.", "If the board fills with no four, the player who opened wins."]
       ],
-      "board": ["7×7 or 9×9.", "7×7 or 9×9."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 o 9×9.", "7×7 or 9×9."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wormDrop": {
-      "label": ["Wormhole Drop", "Wormhole Drop"],
-      "tagline": ["Two squares are joined: a line entering one comes out of the other.", "Two squares are joined: a line entering one comes out of the other."],
-      "origin": ["Our version of the wormhole four-in-a-row variant.", "Our version of the wormhole four-in-a-row variant."],
+      "label": ["Caída con agujero de gusano", "Wormhole Drop"],
+      "tagline": ["Dos casillas están unidas: una línea que entra por una sale por la otra.", "Two squares are joined: a line entering one comes out of the other."],
+      "origin": ["Nuestra versión de la variante del cuatro en línea con agujero de gusano.", "Our version of the wormhole four-in-a-row variant."],
       "rules": [
-        ["Stones fall to the bottom of their column.", "Stones fall to the bottom of their column."],
-        ["Two random squares are the mouths of a wormhole. Nothing can land on them, and a line that runs into one continues from the square beyond the other. The mouths themselves do not count.", "Two random squares are the mouths of a wormhole. Nothing can land on them, and a line that runs into one continues from the square beyond the other. The mouths themselves do not count."],
-        ["Four in a row wins, through the wormhole or not.", "Four in a row wins, through the wormhole or not."]
+        ["Las piedras caen hasta el fondo de su columna.", "Stones fall to the bottom of their column."],
+        ["Dos casillas al azar son las bocas de un agujero de gusano. Nada puede caer en ellas, y una línea que llega a una continúa desde la casilla que hay tras la otra. Las bocas en sí no cuentan.", "Two random squares are the mouths of a wormhole. Nothing can land on them, and a line that runs into one continues from the square beyond the other. The mouths themselves do not count."],
+        ["Cuatro en línea ganan, pasen o no por el agujero de gusano.", "Four in a row wins, through the wormhole or not."]
       ],
-      "board": ["7×7, 9×9 or 10×10.", "7×7, 9×9 or 10×10."],
-      "ask": "Awaiting translation."
+      "board": ["7×7, 9×9 o 10×10.", "7×7, 9×9 or 10×10."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "edgeDrop": {
-      "label": ["Edge Drop", "Edge Drop"],
-      "tagline": ["Gravity from all four edges: a stone must rest on something.", "Gravity from all four edges: a stone must rest on something."],
-      "origin": ["Our version of the four-edge gravity variant.", "Our version of the four-edge gravity variant."],
+      "label": ["Caída de borde", "Edge Drop"],
+      "tagline": ["Gravedad desde los cuatro bordes: una piedra debe apoyarse en algo.", "Gravity from all four edges: a stone must rest on something."],
+      "origin": ["Nuestra versión de la variante de gravedad desde los cuatro bordes.", "Our version of the four-edge gravity variant."],
       "rules": [
-        ["A stone may be placed on any edge of the board, or beside a stone that is already there — above, below, left or right. Nothing floats.", "A stone may be placed on any edge of the board, or beside a stone that is already there — above, below, left or right. Nothing floats."],
-        ["Four in a row wins.", "Four in a row wins."],
-        ["The board fills from the outside in, so the centre is the last ground to take.", "The board fills from the outside in, so the centre is the last ground to take."]
+        ["Una piedra puede colocarse en cualquier borde del tablero, o junto a una piedra que ya esté allí: arriba, abajo, a la izquierda o a la derecha. Nada flota.", "A stone may be placed on any edge of the board, or beside a stone that is already there — above, below, left or right. Nothing floats."],
+        ["Cuatro en línea ganan.", "Four in a row wins."],
+        ["El tablero se llena de fuera hacia dentro, así que el centro es el último terreno que se toma.", "The board fills from the outside in, so the centre is the last ground to take."]
       ],
-      "board": ["7×7 or 9×9.", "7×7 or 9×9."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 o 9×9.", "7×7 or 9×9."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }
