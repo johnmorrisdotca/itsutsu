@@ -1,93 +1,93 @@
 {
   "variants": {
     "nineMensMorris": {
-      "label": ["Nine Men's Morris", "Nine Men's Morris"],
-      "tagline": ["Lay nine men, then move them along the lines. Three in a line take one of your opponent's.", "Lay nine men, then move them along the lines. Three in a line take one of your opponent's."],
-      "origin": ["One of the oldest board games still played. Monks cut boards for it into the cloister seats of English cathedrals such as Norwich, Canterbury and Westminster Abbey, and Alfonso X's Book of Games described it in 1283.", "One of the oldest board games still played. Monks cut boards for it into the cloister seats of English cathedrals such as Norwich, Canterbury and Westminster Abbey, and Alfonso X's Book of Games described it in 1283."],
+      "label": ["九子棋", "Nine Men's Morris"],
+      "tagline": ["先擺下九顆棋子，再沿著線移動它們。三顆棋子連成一線，就能吃掉對手的一顆。", "Lay nine men, then move them along the lines. Three in a line take one of your opponent's."],
+      "origin": ["這是現在仍在玩的最古老桌遊之一。僧侶把棋盤刻在英國大教堂的迴廊座位上，如諾里奇、坎特伯里和西敏寺，卡斯提亞的阿方索十世（Alfonso X）在 1283 年的《Book of Games》中也描述過它。", "One of the oldest board games still played. Monks cut boards for it into the cloister seats of English cathedrals such as Norwich, Canterbury and Westminster Abbey, and Alfonso X's Book of Games described it in 1283."],
       "rules": [
-        ["Each player has nine men. First they are laid, one a turn, on any empty point.", "Each player has nine men. First they are laid, one a turn, on any empty point."],
-        ["Three of your men along one drawn line make a mill. Making one lets you take a man of your opponent's off the board: any that is not in a mill, unless all of them are.", "Three of your men along one drawn line make a mill. Making one lets you take a man of your opponent's off the board: any that is not in a mill, unless all of them are."],
-        ["Once all nine are laid, a turn moves one of your men along a line to the empty point next to it. Pick a man, then the point it goes to.", "Once all nine are laid, a turn moves one of your men along a line to the empty point next to it. Pick a man, then the point it goes to."],
-        ["Down to three men, yours fly: a move can go to any empty point.", "Down to three men, yours fly: a move can go to any empty point."],
-        ["You win when your opponent is down to two men, or has no move to make. Fifty moves each with no man laid or taken is a draw, which is this site's count and not an old rule.", "You win when your opponent is down to two men, or has no move to make. Fifty moves each with no man laid or taken is a draw, which is this site's count and not an old rule."]
+        ["每位玩家有九顆棋子。一開始先擺子，每回合一顆，放在任何空點上。", "Each player has nine men. First they are laid, one a turn, on any empty point."],
+        ["你的三顆棋子排在同一條畫好的線上，就成了一個磨坊。成了磨坊，就可以把對手的一顆棋子從棋盤上拿走：任何不在磨坊裡的都可以，除非全部都在磨坊裡。", "Three of your men along one drawn line make a mill. Making one lets you take a man of your opponent's off the board: any that is not in a mill, unless all of them are."],
+        ["九顆都擺完後，每回合把你的一顆棋子沿線移到旁邊的空點。先選棋子，再選它要去的點。", "Once all nine are laid, a turn moves one of your men along a line to the empty point next to it. Pick a man, then the point it goes to."],
+        ["只剩三顆棋子時，你的棋子可以飛：可以走到任何空點。", "Down to three men, yours fly: a move can go to any empty point."],
+        ["當對手只剩兩顆棋子，或無棋可走時，你就獲勝。雙方各走五十步都沒有擺子或吃子，就是和局，這個步數是本站自訂的，不是古時的規則。", "You win when your opponent is down to two men, or has no move to make. Fifty moves each with no man laid or taken is a draw, which is this site's count and not an old rule."]
       ],
-      "board": ["A corner has two neighbours and the middle of the middle square's side has four. Lay where you will still have room to move.", "A corner has two neighbours and the middle of the middle square's side has four. Lay where you will still have room to move."],
-      "ask": "Awaiting translation."
+      "board": ["角落有兩個鄰點，中間那個方形的邊中點有四個。要擺在以後還有空間移動的地方。", "A corner has two neighbours and the middle of the middle square's side has four. Lay where you will still have room to move."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "tictactoe": {
-      "label": ["Tic-tac-toe", "Tic-tac-toe"],
-      "tagline": ["Three in a row on a 3×3 board.", "Three in a row on a 3×3 board."],
-      "origin": ["The one everybody knows.", "The one everybody knows."],
+      "label": ["井字遊戲", "Tic-tac-toe"],
+      "tagline": ["在 3×3 的棋盤上連成三子。", "Three in a row on a 3×3 board."],
+      "origin": ["人人都知道的那一個。", "The one everybody knows."],
       "rules": [
-        ["Players take turns placing one stone.", "Players take turns placing one stone."],
-        ["Three in a row, in any direction, wins.", "Three in a row, in any direction, wins."],
-        ["With sound play it is always a draw, which is the whole lesson of the game.", "With sound play it is always a draw, which is the whole lesson of the game."]
+        ["玩家輪流下一顆棋子。", "Players take turns placing one stone."],
+        ["朝任何方向連成三子就獲勝。", "Three in a row, in any direction, wins."],
+        ["只要下得正確，一定是和局，這就是這個遊戲的全部教訓。", "With sound play it is always a draw, which is the whole lesson of the game."]
       ],
-      "board": ["3×3.", "3×3."],
-      "ask": "Awaiting translation."
+      "board": ["3×3。", "3×3."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wildTicTacToe": {
-      "label": ["Wild Tic-tac-toe", "Wild Tic-tac-toe"],
-      "tagline": ["Place either mark. Three in a row of either wins for whoever makes it.", "Place either mark. Three in a row of either wins for whoever makes it."],
-      "origin": ["The traditional wild form of tic-tac-toe.", "The traditional wild form of tic-tac-toe."],
+      "label": ["任意井字遊戲", "Wild Tic-tac-toe"],
+      "tagline": ["任選一種記號下。任一種顏色連成三子，由連成的人獲勝。", "Place either mark. Three in a row of either wins for whoever makes it."],
+      "origin": ["井字遊戲傳統的任意玩法。", "The traditional wild form of tic-tac-toe."],
       "rules": [
-        ["Each turn you place one stone of either colour.", "Each turn you place one stone of either colour."],
-        ["Whoever completes three in a row, of either colour, wins.", "Whoever completes three in a row, of either colour, wins."],
-        ["A full board with no three is a draw.", "A full board with no three is a draw."]
+        ["每個回合你可以下任一種顏色的一顆棋子。", "Each turn you place one stone of either colour."],
+        ["不論哪一種顏色，誰連成三子誰就獲勝。", "Whoever completes three in a row, of either colour, wins."],
+        ["棋盤下滿而沒有三連，是和局。", "A full board with no three is a draw."]
       ],
-      "board": ["3×3.", "3×3."],
-      "ask": "Awaiting translation."
+      "board": ["3×3。", "3×3."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "notakto": {
       "label": ["Notakto", "Notakto"],
-      "tagline": ["Only black stones. Whoever makes three in a row loses.", "Only black stones. Whoever makes three in a row loses."],
-      "origin": ["The traditional all-X misère form of tic-tac-toe, on one board.", "The traditional all-X misère form of tic-tac-toe, on one board."],
+      "tagline": ["只有黑棋。連成三子的人就輸。", "Only black stones. Whoever makes three in a row loses."],
+      "origin": ["井字遊戲傳統的全部都是 X 的輸家玩法，在單一棋盤上進行。", "The traditional all-X misère form of tic-tac-toe, on one board."],
       "rules": [
-        ["Every stone is black, whoever places it.", "Every stone is black, whoever places it."],
-        ["A player who completes three in a row loses.", "A player who completes three in a row loses."],
-        ["The full game is played across several boards at once; this is the single-board form.", "The full game is played across several boards at once; this is the single-board form."]
+        ["每顆棋子都是黑的，不論是誰下的。", "Every stone is black, whoever places it."],
+        ["連成三子的玩家就輸。", "A player who completes three in a row loses."],
+        ["完整的遊戲是同時在多個棋盤上進行；這裡是單一棋盤的形式。", "The full game is played across several boards at once; this is the single-board form."]
       ],
-      "board": ["3×3.", "3×3."],
-      "ask": "Awaiting translation."
+      "board": ["3×3。", "3×3."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "trapThree": {
-      "label": ["Trap Three", "Trap Three"],
-      "tagline": ["Four in a row wins. Three in a row loses.", "Four in a row wins. Three in a row loses."],
-      "origin": ["Our version of the four-wins-three-loses game on a square board.", "Our version of the four-wins-three-loses game on a square board."],
+      "label": ["三連陷阱", "Trap Three"],
+      "tagline": ["連成四子獲勝。連成三子就輸。", "Four in a row wins. Three in a row loses."],
+      "origin": ["我們在方形棋盤上玩的「四連贏、三連輸」遊戲版本。", "Our version of the four-wins-three-loses game on a square board."],
       "rules": [
-        ["Players take turns placing one stone. Either colour may open.", "Players take turns placing one stone. Either colour may open."],
-        ["Four in a row, in any direction, wins.", "Four in a row, in any direction, wins."],
-        ["Making exactly three of your own in a row loses on the spot, unless the same stone makes four.", "Making exactly three of your own in a row loses on the spot, unless the same stone makes four."],
-        ["The board is small, so every stone narrows what you can safely play next.", "The board is small, so every stone narrows what you can safely play next."]
+        ["玩家輪流下一顆棋子。任何一種顏色都可以先下。", "Players take turns placing one stone. Either colour may open."],
+        ["朝任何方向連成四子就獲勝。", "Four in a row, in any direction, wins."],
+        ["剛好連成三顆自己的棋子，當場就輸，除非同一顆棋子同時連成四子。", "Making exactly three of your own in a row loses on the spot, unless the same stone makes four."],
+        ["棋盤很小，所以每下一顆棋子，都會縮小你接下來能安全下的範圍。", "The board is small, so every stone narrows what you can safely play next."]
       ],
-      "board": ["5×5.", "5×5."],
-      "ask": "Awaiting translation."
+      "board": ["5×5。", "5×5."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "squareFour": {
-      "label": ["Square Four", "Square Four"],
-      "tagline": ["Four pieces each. Line them up, or make a square.", "Four pieces each. Line them up, or make a square."],
-      "origin": ["Our version of the place-then-slide game with a square as a second way to win.", "Our version of the place-then-slide game with a square as a second way to win."],
+      "label": ["方陣四子", "Square Four"],
+      "tagline": ["每人四顆棋子。把它們排成一線，或排成一個方形。", "Four pieces each. Line them up, or make a square."],
+      "origin": ["我們「先擺子、再滑動」遊戲的版本，多了方形作為第二種獲勝方式。", "Our version of the place-then-slide game with a square as a second way to win."],
       "rules": [
-        ["Each player has four pieces. First they are placed, one a turn; then a turn moves one of your pieces one step to an adjacent empty point, in any direction.", "Each player has four pieces. First they are placed, one a turn; then a turn moves one of your pieces one step to an adjacent empty point, in any direction."],
-        ["Four in a row, in any direction, wins. So does four of your pieces in a 2×2 square.", "Four in a row, in any direction, wins. So does four of your pieces in a 2×2 square."],
-        ["Both ways to win count during the placing phase as well.", "Both ways to win count during the placing phase as well."],
-        ["Pick a piece to move, then the point it goes to.", "Pick a piece to move, then the point it goes to."]
+        ["每位玩家有四顆棋子。一開始先擺子，每回合一顆；之後每回合把你的一顆棋子朝任何方向移動一步，到相鄰的空點。", "Each player has four pieces. First they are placed, one a turn; then a turn moves one of your pieces one step to an adjacent empty point, in any direction."],
+        ["朝任何方向連成四子就獲勝。你的四顆棋子排成 2×2 的方形，也算獲勝。", "Four in a row, in any direction, wins. So does four of your pieces in a 2×2 square."],
+        ["兩種獲勝方式在擺子階段也都算數。", "Both ways to win count during the placing phase as well."],
+        ["先選要移動的棋子，再選它要去的點。", "Pick a piece to move, then the point it goes to."]
       ],
-      "board": ["5×5.", "5×5."],
-      "ask": "Awaiting translation."
+      "board": ["5×5。", "5×5."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "makerBreaker": {
-      "label": ["Maker and Breaker", "Maker and Breaker"],
-      "tagline": ["Both players place either colour. One wants a five, the other wants none.", "Both players place either colour. One wants a five, the other wants none."],
-      "origin": ["Our name for the classic order-versus-chaos game published in 1981, which mathematicians call a maker-breaker game.", "Our name for the classic order-versus-chaos game published in 1981, which mathematicians call a maker-breaker game."],
+      "label": ["建造者與破壞者", "Maker and Breaker"],
+      "tagline": ["雙方都可以下任一種顏色。一方要連成五子，另一方要讓五子連不成。", "Both players place either colour. One wants a five, the other wants none."],
+      "origin": ["這是我們對 1981 年出版的經典「秩序對混亂」遊戲的稱呼，數學家稱它為建造者與破壞者遊戲（maker-breaker game）。", "Our name for the classic order-versus-chaos game published in 1981, which mathematicians call a maker-breaker game."],
       "rules": [
-        ["The first player is the Maker and wants five in a row of either colour, anywhere. The second is the Breaker and wants the board to fill with no five.", "The first player is the Maker and wants five in a row of either colour, anywhere. The second is the Breaker and wants the board to fill with no five."],
-        ["Each turn you place one stone of whichever colour you like.", "Each turn you place one stone of whichever colour you like."],
-        ["A five of either colour, whoever placed the last stone of it, is a win for the Maker.", "A five of either colour, whoever placed the last stone of it, is a win for the Maker."],
-        ["A full board with no five is a win for the Breaker.", "A full board with no five is a win for the Breaker."]
+        ["先手是建造者，要在任何地方連成任一種顏色的五子。後手是破壞者，要讓棋盤下滿而沒有五連。", "The first player is the Maker and wants five in a row of either colour, anywhere. The second is the Breaker and wants the board to fill with no five."],
+        ["每個回合你可以下任一種顏色的一顆棋子。", "Each turn you place one stone of whichever colour you like."],
+        ["任一種顏色的五連，不論最後一顆是誰下的，都是建造者獲勝。", "A five of either colour, whoever placed the last stone of it, is a win for the Maker."],
+        ["棋盤下滿而沒有五連，是破壞者獲勝。", "A full board with no five is a win for the Breaker."]
       ],
-      "board": ["6×6.", "6×6."],
-      "ask": "Awaiting translation."
+      "board": ["6×6。", "6×6."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

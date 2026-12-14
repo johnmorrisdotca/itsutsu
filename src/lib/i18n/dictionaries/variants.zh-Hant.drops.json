@@ -1,103 +1,103 @@
 {
   "variants": {
     "dropFour": {
-      "label": ["Drop Four", "Drop Four"],
-      "tagline": ["Stones fall to the bottom of their column. Four in a row wins.", "Stones fall to the bottom of their column. Four in a row wins."],
-      "origin": ["Our version of the upright four-in-a-row game, with a magnet under the board instead of a frame.", "Our version of the upright four-in-a-row game, with a magnet under the board instead of a frame."],
+      "label": ["四連落子", "Drop Four"],
+      "tagline": ["棋子會落到所在直行的底部。連成四子就獲勝。", "Stones fall to the bottom of their column. Four in a row wins."],
+      "origin": ["我們對直立式四連棋的版本，棋盤下面是磁鐵，而不是框架。", "Our version of the upright four-in-a-row game, with a magnet under the board instead of a frame."],
       "rules": [
-        ["Play anywhere in a column and the stone slides to the lowest empty point in it, as if the board were upright and the stones magnetic.", "Play anywhere in a column and the stone slides to the lowest empty point in it, as if the board were upright and the stones magnetic."],
-        ["Four in a row, in any direction, wins.", "Four in a row, in any direction, wins."],
-        ["A full board with no four is a draw.", "A full board with no four is a draw."],
-        ["Either colour may open.", "Either colour may open."]
+        ["下在一條直行的任何位置，棋子都會滑到那一行最低的空點，就像棋盤是直立的、棋子帶有磁性。", "Play anywhere in a column and the stone slides to the lowest empty point in it, as if the board were upright and the stones magnetic."],
+        ["朝任何方向連成四子就獲勝。", "Four in a row, in any direction, wins."],
+        ["棋盤下滿而沒有四連，是和局。", "A full board with no four is a draw."],
+        ["任何一種顏色都可以先下。", "Either colour may open."]
       ],
-      "board": ["7×7 is the classic feel. 9×9 gives a longer game.", "7×7 is the classic feel. 9×9 gives a longer game."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 是經典的手感。9×9 讓遊戲更長。", "7×7 is the classic feel. 9×9 gives a longer game."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "ringDrop": {
-      "label": ["Ring Drop", "Ring Drop"],
-      "tagline": ["Drop Four on a cylinder: the left and right edges join.", "Drop Four on a cylinder: the left and right edges join."],
-      "origin": ["Our version of the cylindrical four-in-a-row variant.", "Our version of the cylindrical four-in-a-row variant."],
+      "label": ["環形落子", "Ring Drop"],
+      "tagline": ["圓柱上的四連落子：左右兩邊相連。", "Drop Four on a cylinder: the left and right edges join."],
+      "origin": ["我們對圓柱形四連棋變體的版本。", "Our version of the cylindrical four-in-a-row variant."],
       "rules": [
-        ["Stones fall to the bottom of their column, as in Drop Four.", "Stones fall to the bottom of their column, as in Drop Four."],
-        ["The left edge joins the right, so a line may run off one side and continue on the other.", "The left edge joins the right, so a line may run off one side and continue on the other."],
-        ["Four in a row wins.", "Four in a row wins."]
+        ["棋子會落到所在直行的底部，和四連落子一樣。", "Stones fall to the bottom of their column, as in Drop Four."],
+        ["左邊與右邊相連，所以一條線可以從一側穿出去，再從另一側接續。", "The left edge joins the right, so a line may run off one side and continue on the other."],
+        ["連成四子就獲勝。", "Four in a row wins."]
       ],
-      "board": ["7×7 or 9×9.", "7×7 or 9×9."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 或 9×9。", "7×7 or 9×9."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "holeDrop": {
-      "label": ["Hole Drop", "Hole Drop"],
-      "tagline": ["One square is dead: nothing can land on it or count through it.", "One square is dead: nothing can land on it or count through it."],
-      "origin": ["Our version of the dead-square four-in-a-row variant.", "Our version of the dead-square four-in-a-row variant."],
+      "label": ["破洞落子", "Hole Drop"],
+      "tagline": ["有一格是死格：沒有棋子能落在上面，連線也不能穿過它。", "One square is dead: nothing can land on it or count through it."],
+      "origin": ["我們對死格四連棋變體的版本。", "Our version of the dead-square four-in-a-row variant."],
       "rules": [
-        ["Stones fall to the bottom of their column.", "Stones fall to the bottom of their column."],
-        ["One square, chosen at random when the game starts, is a hole. Nothing can rest on it, a falling stone drops past it, and no line runs through it.", "One square, chosen at random when the game starts, is a hole. Nothing can rest on it, a falling stone drops past it, and no line runs through it."],
-        ["Four in a row wins.", "Four in a row wins."]
+        ["棋子會落到所在直行的底部。", "Stones fall to the bottom of their column."],
+        ["有一格在遊戲開始時隨機選出，是一個洞。沒有任何棋子能停在上面，落下的棋子會掉過它，也沒有連線穿過它。", "One square, chosen at random when the game starts, is a hole. Nothing can rest on it, a falling stone drops past it, and no line runs through it."],
+        ["連成四子就獲勝。", "Four in a row wins."]
       ],
-      "board": ["7×7 or 9×9. The hole is never on the bottom row.", "7×7 or 9×9. The hole is never on the bottom row."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 或 9×9。洞永遠不會出現在最底排。", "7×7 or 9×9. The hole is never on the bottom row."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "hotDrop": {
-      "label": ["Hot Drop", "Hot Drop"],
-      "tagline": ["A hotspot counts as either colour, and a hole counts as nothing.", "A hotspot counts as either colour, and a hole counts as nothing."],
-      "origin": ["Our version of the double-trouble four-in-a-row variant.", "Our version of the double-trouble four-in-a-row variant."],
+      "label": ["燙手落子", "Hot Drop"],
+      "tagline": ["熱點同時算作任一種顏色，洞則什麼都不算。", "A hotspot counts as either colour, and a hole counts as nothing."],
+      "origin": ["我們對雙重麻煩四連棋變體的版本。", "Our version of the double-trouble four-in-a-row variant."],
       "rules": [
-        ["Stones fall to the bottom of their column.", "Stones fall to the bottom of their column."],
-        ["One random square is a hotspot: it is a stone of whichever colour is counting, so it can be part of your line or your opponent's.", "One random square is a hotspot: it is a stone of whichever colour is counting, so it can be part of your line or your opponent's."],
-        ["One random square is a hole that nothing can land on.", "One random square is a hole that nothing can land on."],
-        ["Four in a row wins, the hotspot counting. A stone only ever counts for its own colour, so one dropped into the gap of your opponent's line blocks it.", "Four in a row wins, the hotspot counting. A stone only ever counts for its own colour, so one dropped into the gap of your opponent's line blocks it."]
+        ["棋子會落到所在直行的底部。", "Stones fall to the bottom of their column."],
+        ["有一個隨機的格子是熱點：它是正在計算的那種顏色的棋子，所以它可以成為你的連線，也可以成為對手的連線的一部分。", "One random square is a hotspot: it is a stone of whichever colour is counting, so it can be part of your line or your opponent's."],
+        ["有一個隨機的格子是洞，沒有任何棋子能落在上面。", "One random square is a hole that nothing can land on."],
+        ["連成四子就獲勝，熱點也算在內。一顆棋子只算自己顏色的，所以落在對手連線缺口上的棋子，可以擋住那條線。", "Four in a row wins, the hotspot counting. A stone only ever counts for its own colour, so one dropped into the gap of your opponent's line blocks it."]
       ],
-      "board": ["7×7 or 9×9.", "7×7 or 9×9."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 或 9×9。", "7×7 or 9×9."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "clearDrop": {
-      "label": ["Clear Drop", "Clear Drop"],
-      "tagline": ["A full bottom row vanishes and everything drops a row.", "A full bottom row vanishes and everything drops a row."],
-      "origin": ["Our version of the row-clearing four-in-a-row variant, borrowing the falling-block game's rule.", "Our version of the row-clearing four-in-a-row variant, borrowing the falling-block game's rule."],
+      "label": ["清盤落子", "Clear Drop"],
+      "tagline": ["最底下一排填滿就會消失，所有棋子下降一排。", "A full bottom row vanishes and everything drops a row."],
+      "origin": ["我們對清除整排四連棋變體的版本，借用了落下方塊遊戲的規則。", "Our version of the row-clearing four-in-a-row variant, borrowing the falling-block game's rule."],
       "rules": [
-        ["Stones fall to the bottom of their column.", "Stones fall to the bottom of their column."],
-        ["When the bottom row fills, it disappears and every stone above it drops one row. The game goes on.", "When the bottom row fills, it disappears and every stone above it drops one row. The game goes on."],
-        ["Four in a row wins, and a four made by the stone that fills the row wins before the row clears.", "Four in a row wins, and a four made by the stone that fills the row wins before the row clears."]
+        ["棋子會落到所在直行的底部。", "Stones fall to the bottom of their column."],
+        ["最底下一排填滿時，它就會消失，上面的每顆棋子都下降一排。遊戲繼續進行。", "When the bottom row fills, it disappears and every stone above it drops one row. The game goes on."],
+        ["連成四子就獲勝，填滿那一排的棋子所連成的四連，會在那一排被清除之前就獲勝。", "Four in a row wins, and a four made by the stone that fills the row wins before the row clears."]
       ],
-      "board": ["7×7 or 9×9.", "7×7 or 9×9."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 或 9×9。", "7×7 or 9×9."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "giveawayDrop": {
-      "label": ["Giveaway Drop", "Giveaway Drop"],
-      "tagline": ["Making four loses. Force your opponent into it.", "Making four loses. Force your opponent into it."],
-      "origin": ["Our version of the giveaway four-in-a-row variant.", "Our version of the giveaway four-in-a-row variant."],
+      "label": ["送子落子", "Giveaway Drop"],
+      "tagline": ["連成四子就輸。要逼你的對手去連。", "Making four loses. Force your opponent into it."],
+      "origin": ["我們對送子四連棋變體的版本。", "Our version of the giveaway four-in-a-row variant."],
       "rules": [
-        ["Stones fall to the bottom of their column.", "Stones fall to the bottom of their column."],
-        ["A player who makes four in a row loses.", "A player who makes four in a row loses."],
-        ["You may not play directly on top of your opponent's last stone while any other column has room.", "You may not play directly on top of your opponent's last stone while any other column has room."],
-        ["If the board fills with no four, the player who opened wins.", "If the board fills with no four, the player who opened wins."]
+        ["棋子會落到所在直行的底部。", "Stones fall to the bottom of their column."],
+        ["連成四子的玩家就輸。", "A player who makes four in a row loses."],
+        ["只要還有其他直行有空位，你就不能直接下在對手最後一顆棋子的正上方。", "You may not play directly on top of your opponent's last stone while any other column has room."],
+        ["如果棋盤下滿而沒有四連，先下的玩家獲勝。", "If the board fills with no four, the player who opened wins."]
       ],
-      "board": ["7×7 or 9×9.", "7×7 or 9×9."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 或 9×9。", "7×7 or 9×9."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wormDrop": {
-      "label": ["Wormhole Drop", "Wormhole Drop"],
-      "tagline": ["Two squares are joined: a line entering one comes out of the other.", "Two squares are joined: a line entering one comes out of the other."],
-      "origin": ["Our version of the wormhole four-in-a-row variant.", "Our version of the wormhole four-in-a-row variant."],
+      "label": ["蟲洞落子", "Wormhole Drop"],
+      "tagline": ["兩個格子相連：一條線進入其中一個，會從另一個出來。", "Two squares are joined: a line entering one comes out of the other."],
+      "origin": ["我們對蟲洞四連棋變體的版本。", "Our version of the wormhole four-in-a-row variant."],
       "rules": [
-        ["Stones fall to the bottom of their column.", "Stones fall to the bottom of their column."],
-        ["Two random squares are the mouths of a wormhole. Nothing can land on them, and a line that runs into one continues from the square beyond the other. The mouths themselves do not count.", "Two random squares are the mouths of a wormhole. Nothing can land on them, and a line that runs into one continues from the square beyond the other. The mouths themselves do not count."],
-        ["Four in a row wins, through the wormhole or not.", "Four in a row wins, through the wormhole or not."]
+        ["棋子會落到所在直行的底部。", "Stones fall to the bottom of their column."],
+        ["有兩個隨機的格子是蟲洞的兩個洞口。沒有任何棋子能落在上面，一條線碰到其中一個，就會從另一個洞口之後的格子繼續。洞口本身不算。", "Two random squares are the mouths of a wormhole. Nothing can land on them, and a line that runs into one continues from the square beyond the other. The mouths themselves do not count."],
+        ["連成四子就獲勝，不論有沒有穿過蟲洞。", "Four in a row wins, through the wormhole or not."]
       ],
-      "board": ["7×7, 9×9 or 10×10.", "7×7, 9×9 or 10×10."],
-      "ask": "Awaiting translation."
+      "board": ["7×7、9×9 或 10×10。", "7×7, 9×9 or 10×10."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "edgeDrop": {
-      "label": ["Edge Drop", "Edge Drop"],
-      "tagline": ["Gravity from all four edges: a stone must rest on something.", "Gravity from all four edges: a stone must rest on something."],
-      "origin": ["Our version of the four-edge gravity variant.", "Our version of the four-edge gravity variant."],
+      "label": ["邊緣落子", "Edge Drop"],
+      "tagline": ["重力來自四個邊緣：棋子必須靠在某個東西上。", "Gravity from all four edges: a stone must rest on something."],
+      "origin": ["我們對四邊重力變體的版本。", "Our version of the four-edge gravity variant."],
       "rules": [
-        ["A stone may be placed on any edge of the board, or beside a stone that is already there — above, below, left or right. Nothing floats.", "A stone may be placed on any edge of the board, or beside a stone that is already there — above, below, left or right. Nothing floats."],
-        ["Four in a row wins.", "Four in a row wins."],
-        ["The board fills from the outside in, so the centre is the last ground to take.", "The board fills from the outside in, so the centre is the last ground to take."]
+        ["棋子可以放在棋盤的任何一個邊緣，或緊鄰已有棋子的上、下、左、右。沒有任何東西會浮在空中。", "A stone may be placed on any edge of the board, or beside a stone that is already there — above, below, left or right. Nothing floats."],
+        ["連成四子就獲勝。", "Four in a row wins."],
+        ["棋盤從外往內填滿，所以中心是最後才能佔到的地方。", "The board fills from the outside in, so the centre is the last ground to take."]
       ],
-      "board": ["7×7 or 9×9.", "7×7 or 9×9."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 或 9×9。", "7×7 or 9×9."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

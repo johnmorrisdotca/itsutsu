@@ -1,15 +1,15 @@
 {
   "phrases": {
-    "cubemethod.speedLabel": { "text": "How fast", "back": "How fast", "ask": "Awaiting translation." },
-    "cubemethod.speedSlow": { "text": "Slow", "back": "Slow", "ask": "Awaiting translation." },
-    "cubemethod.speedNormal": { "text": "Normal", "back": "Normal", "ask": "Awaiting translation." },
-    "cubemethod.speedFast": { "text": "Fast", "back": "Fast", "ask": "Awaiting translation." },
-    "cubemethod.replayStep": { "text": "Replay the step", "back": "Replay the step", "ask": "Awaiting translation." },
-    "cubemethod.begins": { "text": "The step begins here", "back": "The step begins here", "ask": "Awaiting translation." },
-    "cubemethod.turnsLabel": { "text": "The turns of this step", "back": "The turns of this step", "ask": "Awaiting translation." },
-    "cubemethod.watching": { "text": "Watch the turns one at a time. Pause to look closer, step back and on to go over one again, or drag the bar to jump. Turn the cube yourself to carry on by hand from there.", "back": "Watch the turns one at a time. Pause to look closer, step back and on to go over one again, or drag the bar to jump. Turn the cube yourself to carry on by hand from there.", "ask": "Awaiting translation." },
-    "cubemethod.lessonEnd": { "text": "Done: that step is finished, and the cube is as it should be. Go back over any turn, replay it from the start, or turn the cube yourself.", "back": "Done: that step is finished, and the cube is as it should be. Go back over any turn, replay it from the start, or turn the cube yourself.", "ask": "Awaiting translation." },
-    "cubemethod.hideTurns": { "text": "Hide the turns", "back": "Hide the turns", "ask": "Awaiting translation." },
-    "cubemethod.makeTurn": { "text": "Turn this one for me", "back": "Turn this one for me", "ask": "Awaiting translation." }
+    "cubemethod.speedLabel": { "text": "速度", "back": "How fast", "review": { "by": "agent", "on": "2026-12-15" } },
+    "cubemethod.speedSlow": { "text": "慢", "back": "Slow", "review": { "by": "agent", "on": "2026-12-15" } },
+    "cubemethod.speedNormal": { "text": "正常", "back": "Normal", "review": { "by": "agent", "on": "2026-12-15" } },
+    "cubemethod.speedFast": { "text": "快", "back": "Fast", "review": { "by": "agent", "on": "2026-12-15" } },
+    "cubemethod.replayStep": { "text": "回放這一步", "back": "Replay the step", "review": { "by": "agent", "on": "2026-12-15" } },
+    "cubemethod.begins": { "text": "這一步從這裡開始", "back": "The step begins here", "review": { "by": "agent", "on": "2026-12-15" } },
+    "cubemethod.turnsLabel": { "text": "這一步的轉動", "back": "The turns of this step", "review": { "by": "agent", "on": "2026-12-15" } },
+    "cubemethod.watching": { "text": "一次看一個轉動。可以暫停仔細看，用上一步和下一步重看某個轉動，或拖曳進度條跳到想看的地方。也可以自己轉動方塊，從那裡接著手動繼續。", "back": "Watch the turns one at a time. Pause to look closer, step back and on to go over one again, or drag the bar to jump. Turn the cube yourself to carry on by hand from there.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "cubemethod.lessonEnd": { "text": "完成：這一步已經做完，方塊也到了該有的狀態。你可以回頭看任何一個轉動，從頭回放，或自己轉動方塊。", "back": "Done: that step is finished, and the cube is as it should be. Go back over any turn, replay it from the start, or turn the cube yourself.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "cubemethod.hideTurns": { "text": "隱藏轉動", "back": "Hide the turns", "review": { "by": "agent", "on": "2026-12-15" } },
+    "cubemethod.makeTurn": { "text": "幫我轉這一步", "back": "Turn this one for me", "review": { "by": "agent", "on": "2026-12-15" } }
   }
 }

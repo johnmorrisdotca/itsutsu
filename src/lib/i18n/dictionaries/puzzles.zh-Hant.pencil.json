@@ -3,111 +3,111 @@
     "copy": {
       "shikaku": {
         "label": ["Shikaku", "Shikaku"],
-        "tagline": ["Cut the grid into rectangles, each holding one number that says how many cells it covers.", "Cut the grid into rectangles, each holding one number that says how many cells it covers."],
-        "inspiredBy": ["Shikaku, the rectangle-dividing pencil puzzle", "Shikaku, the rectangle-dividing pencil puzzle"],
-        "origin": ["A pencil puzzle published in Japan by Nikoli as 四角に切れ (shikaku ni kire, 'cut into rectangles'), and found elsewhere as Divide by Box and Rectangles. 四角 (shikaku) is the word for a rectangle or a square. The puzzles here are made by Kazu, our open-source package, each with exactly one answer.", "A pencil puzzle published in Japan by Nikoli as 四角に切れ (shikaku ni kire, 'cut into rectangles'), and found elsewhere as Divide by Box and Rectangles. 四角 (shikaku) is the word for a rectangle or a square. The puzzles here are made by Kazu, our open-source package, each with exactly one answer."],
+        "tagline": ["把格子切成一個個長方形，每個長方形裡有一個數字，表示它佔了幾格。", "Cut the grid into rectangles, each holding one number that says how many cells it covers."],
+        "inspiredBy": ["Shikaku，分割長方形的紙筆謎題", "Shikaku, the rectangle-dividing pencil puzzle"],
+        "origin": ["由 Nikoli 在日本發行的紙筆謎題，原名為四角に切れ（shikaku ni kire，「切成長方形」），在其他地方也叫做 Divide by Box 和 Rectangles。四角（shikaku）指的是長方形或正方形。這裡的謎題由我們的開源套件 Kazu 製作，每一題都只有一個答案。", "A pencil-and-paper puzzle published in Japan by Nikoli under the original name 四角に切れ (shikaku ni kire, 'cut into rectangles'), also called Divide by Box and Rectangles elsewhere. 四角 (shikaku) refers to a rectangle or a square. The puzzles here are made by Kazu, our open-source package, and every puzzle has only one answer."],
         "rules": [
-          ["Cut the grid into rectangles so that every cell is in exactly one. A square counts as a rectangle.", "Cut the grid into rectangles so that every cell is in exactly one. A square counts as a rectangle."],
-          ["Every rectangle holds exactly one number, and the number is its area: how many cells it covers.", "Every rectangle holds exactly one number, and the number is its area: how many cells it covers."],
-          ["Tap one corner of a rectangle and then the opposite corner to draw it; or press on one corner and drag to the other. A rectangle drawn over others takes their place.", "Tap one corner of a rectangle and then the opposite corner to draw it; or press on one corner and drag to the other. A rectangle drawn over others takes their place."],
-          ["Remove, under the board, lets you tap a rectangle to take it away. Undo takes back the last change.", "Remove, under the board, lets you tap a rectangle to take it away. Undo takes back the last change."],
-          ["Every puzzle has exactly one answer. The clock starts on your first rectangle and stops when the last cell is covered rightly. Check tells you how many rectangles are wrong, never which.", "Every puzzle has exactly one answer. The clock starts on your first rectangle and stops when the last cell is covered rightly. Check tells you how many rectangles are wrong, never which."]
+          ["把格子切成長方形，讓每一格都剛好屬於一個長方形。正方形也算長方形。", "Cut the grid into rectangles so that every cell is in exactly one. A square counts as a rectangle."],
+          ["每個長方形裡剛好有一個數字，這個數字就是它的面積：它佔了幾格。", "Every rectangle holds exactly one number, and the number is its area: how many cells it covers."],
+          ["點一下長方形的一個角，再點對角，就能畫出它；或者按住一個角，拖曳到另一個角。畫在其他長方形上面的長方形，會取代它們。", "Tap one corner of a rectangle and then the opposite corner to draw it; or press on one corner and drag to the other. A rectangle drawn over others takes their place."],
+          ["棋盤下方的「移除」可以讓你點一個長方形把它拿掉。「復原」可以悔回上一個動作。", "Remove, under the board, lets you tap a rectangle to take it away. Undo takes back the last change."],
+          ["每個謎題都只有一個答案。計時從你的第一個長方形開始，到最後一格被正確涵蓋時停止。「檢查」會告訴你有幾個長方形是錯的，但不會告訴你是哪幾個。", "Every puzzle has exactly one answer. The clock starts on your first rectangle and stops when the last cell is covered rightly. Check tells you how many rectangles are wrong, never which."]
         ],
-        "board": ["7×7 is the usual size. 5×5 is quick; 10×10 and 14×14 are longer. At every size there are four levels, from easy, where every rectangle can be found by looking, to extra hard.", "7×7 is the usual size. 5×5 is quick; 10×10 and 14×14 are longer. At every size there are four levels, from easy, where every rectangle can be found by looking, to extra hard."],
-        "ask": "Awaiting translation."
+        "board": ["7×7 是常見的大小。5×5 很快；10×10 和 14×14 比較久。每種大小都有四個難度，從簡單（每個長方形看一看就能找出來）到超難。", "7×7 is the usual size. 5×5 is quick; 10×10 and 14×14 are longer. At every size there are four levels, from easy, where every rectangle can be found by looking, to extra hard."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "akari": {
         "label": ["Akari", "Akari"],
-        "tagline": ["Place bulbs so that every white square is lit, no two bulbs light each other, and every number has its bulbs beside it.", "Place bulbs so that every white square is lit, no two bulbs light each other, and every number has its bulbs beside it."],
-        "inspiredBy": ["the lamps-in-a-gallery pencil puzzle", "the lamps-in-a-gallery pencil puzzle"],
-        "origin": ["A pencil puzzle published in Japan by Nikoli as Light Up, 美術館 (bijutsukan, 'art gallery'), and also called Akari, 明かり, 'light'. Bulbs shine along their row and column until a black square stops them. The puzzles here are made by Kazu, our open-source package, each with exactly one answer.", "A pencil puzzle published in Japan by Nikoli as Light Up, 美術館 (bijutsukan, 'art gallery'), and also called Akari, 明かり, 'light'. Bulbs shine along their row and column until a black square stops them. The puzzles here are made by Kazu, our open-source package, each with exactly one answer."],
+        "tagline": ["放上燈泡，讓每個白色格子都被照亮，沒有兩個燈泡互相照到，而且每個數字旁邊都剛好有那麼多個燈泡。", "Place bulbs so that every white square is lit, no two bulbs light each other, and every number has its bulbs beside it."],
+        "inspiredBy": ["美術館裡放燈的紙筆謎題", "the lamps-in-a-gallery pencil puzzle"],
+        "origin": ["由 Nikoli 在日本發行的紙筆謎題，名為 Light Up、美術館（bijutsukan，「美術館」），也叫做 Akari、明かり，意思是「光」。燈泡沿著它所在的橫列和直行發光，直到被黑色格子擋住。這裡的謎題由我們的開源套件 Kazu 製作，每一題都只有一個答案。", "A pencil-and-paper puzzle published in Japan by Nikoli under the names Light Up and 美術館 (bijutsukan, 'art museum'), also called Akari and 明かり, meaning 'light'. A bulb shines along its row and column until a black square blocks it. The puzzles here are made by Kazu, our open-source package, and every puzzle has only one answer."],
         "rules": [
-          ["Put a bulb in some of the white squares. A bulb lights its own square and every white square in line with it, across and down, until a black square or the edge of the board.", "Put a bulb in some of the white squares. A bulb lights its own square and every white square in line with it, across and down, until a black square or the edge of the board."],
-          ["Every white square must be lit.", "Every white square must be lit."],
-          ["No bulb may be lit by another: two bulbs never see each other along a row or column.", "No bulb may be lit by another: two bulbs never see each other along a row or column."],
-          ["A number in a black square says how many bulbs touch it, above, below and to each side. A black square with no number can have any.", "A number in a black square says how many bulbs touch it, above, below and to each side. A black square with no number can have any."],
-          ["Tap a white square to put a bulb in it, and again to take it out. Every puzzle has exactly one answer. The clock starts on your first bulb and stops when the board is right. Check tells you how many bulbs are wrong, never which.", "Tap a white square to put a bulb in it, and again to take it out. Every puzzle has exactly one answer. The clock starts on your first bulb and stops when the board is right. Check tells you how many bulbs are wrong, never which."]
+          ["在部分白色格子裡放上燈泡。燈泡會照亮自己所在的格子，以及與它同一橫列、同一直行的每個白色格子，直到遇到黑色格子或棋盤邊緣。", "Put a bulb in some of the white squares. A bulb lights its own square and every white square in line with it, across and down, until a black square or the edge of the board."],
+          ["每個白色格子都必須被照亮。", "Every white square must be lit."],
+          ["燈泡不能被另一個燈泡照到：兩個燈泡絕不能在同一橫列或直行上彼此看見。", "No bulb may be lit by another: two bulbs never see each other along a row or column."],
+          ["黑色格子裡的數字表示有幾個燈泡緊貼著它，包含上、下和左右兩側。沒有數字的黑色格子，旁邊可以有任意數量的燈泡。", "A number in a black square says how many bulbs touch it, above, below and to each side. A black square with no number can have any."],
+          ["點一下白色格子就放上燈泡，再點一下就拿掉。每個謎題都只有一個答案。計時從你的第一個燈泡開始，到棋盤正確時停止。「檢查」會告訴你有幾個燈泡是錯的，但不會告訴你是哪幾個。", "Tap a white square to put a bulb in it, and again to take it out. Every puzzle has exactly one answer. The clock starts on your first bulb and stops when the board is right. Check tells you how many bulbs are wrong, never which."]
         ],
-        "board": ["7×7 is the usual size. 5×5 is quick; 10×10 and 14×14 are longer. At every size there are four levels, from easy, with most numbers printed, to extra hard, with as few as the one answer allows.", "7×7 is the usual size. 5×5 is quick; 10×10 and 14×14 are longer. At every size there are four levels, from easy, with most numbers printed, to extra hard, with as few as the one answer allows."],
-        "ask": "Awaiting translation."
+        "board": ["7×7 是常見的大小。5×5 很快；10×10 和 14×14 比較久。每種大小都有四個難度，從簡單（印出大部分數字）到超難（只印出能保證唯一答案的最少數字）。", "7×7 is the usual size. 5×5 is quick; 10×10 and 14×14 are longer. At every size there are four levels, from easy, with most numbers printed, to extra hard, with as few as the one answer allows."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "loop": {
-        "label": ["Loop", "Loop"],
-        "tagline": ["Draw one loop along the grid's lines so that every number has exactly that many of its four sides on the loop.", "Draw one loop along the grid's lines so that every number has exactly that many of its four sides on the loop."],
-        "inspiredBy": ["the loop-drawing pencil puzzle", "the loop-drawing pencil puzzle"],
-        "origin": ["A loop puzzle developed by the Japanese publisher Nikoli and found under many other names. 輪 (wa) is Japanese for a ring or loop. The puzzles here are made by Kazu, our open-source package, each with exactly one answer.", "A loop puzzle developed by the Japanese publisher Nikoli and found under many other names. 輪 (wa) is Japanese for a ring or loop. The puzzles here are made by Kazu, our open-source package, each with exactly one answer."],
+        "label": ["迴路", "Loop"],
+        "tagline": ["沿著格線畫出一條迴路，讓每個數字的四條邊裡，剛好有那麼多條在迴路上。", "Draw one loop along the grid's lines so that every number has exactly that many of its four sides on the loop."],
+        "inspiredBy": ["畫迴路的紙筆謎題", "the loop-drawing pencil puzzle"],
+        "origin": ["由日本出版社 Nikoli 發展出來的迴路謎題，在其他地方有許多不同的名稱。輪（wa）在日文裡是環或圈的意思。這裡的謎題由我們的開源套件 Kazu 製作，每一題都只有一個答案。", "A loop puzzle developed by the Japanese publisher Nikoli and found elsewhere under many different names. 輪 (wa) means a ring or circle in Japanese. The puzzles here are made by Kazu, our open-source package, and every puzzle has only one answer."],
         "rules": [
-          ["Draw a single closed loop along the lines of the grid, joining the dots. It never crosses itself or branches.", "Draw a single closed loop along the lines of the grid, joining the dots. It never crosses itself or branches."],
-          ["A number in a cell says how many of that cell's four sides the loop runs along. A cell with no number can have any.", "A number in a cell says how many of that cell's four sides the loop runs along. A cell with no number can have any."],
-          ["Tap a line between two dots to draw it, and again to take it out.", "Tap a line between two dots to draw it, and again to take it out."],
-          ["Every puzzle has exactly one answer. The clock starts on your first line and stops when the loop is right. Check tells you how many lines are wrong, never which.", "Every puzzle has exactly one answer. The clock starts on your first line and stops when the loop is right. Check tells you how many lines are wrong, never which."],
-          ["Loop is known elsewhere as Slitherlink, Fences, Takegaki and Loopy.", "Loop is known elsewhere as Slitherlink, Fences, Takegaki and Loopy."]
+          ["沿著格線，把圓點連起來，畫出一條單一的封閉迴路。它不能自己交叉，也不能分岔。", "Draw a single closed loop along the lines of the grid, joining the dots. It never crosses itself or branches."],
+          ["格子裡的數字表示迴路沿著該格四條邊中的幾條。沒有數字的格子，可以有任意數量。", "A number in a cell says how many of that cell's four sides the loop runs along. A cell with no number can have any."],
+          ["點一下兩個圓點之間的線就畫上，再點一下就拿掉。", "Tap a line between two dots to draw it, and again to take it out."],
+          ["每個謎題都只有一個答案。計時從你的第一條線開始，到迴路正確時停止。「檢查」會告訴你有幾條線是錯的，但不會告訴你是哪幾條。", "Every puzzle has exactly one answer. The clock starts on your first line and stops when the loop is right. Check tells you how many lines are wrong, never which."],
+          ["迴路在其他地方也叫做 Slitherlink、Fences、Takegaki 和 Loopy。", "Loop is known elsewhere as Slitherlink, Fences, Takegaki and Loopy."]
         ],
-        "board": ["7×7 is the usual size. 5×5 is quick and 10×10 is longer. At every size there are four levels, from easy, with most numbers printed, to extra hard, with as few as the one answer allows.", "7×7 is the usual size. 5×5 is quick and 10×10 is longer. At every size there are four levels, from easy, with most numbers printed, to extra hard, with as few as the one answer allows."],
-        "ask": "Awaiting translation."
+        "board": ["7×7 是常見的大小。5×5 很快，10×10 比較久。每種大小都有四個難度，從簡單（印出大部分數字）到超難（只印出能保證唯一答案的最少數字）。", "7×7 is the usual size. 5×5 is quick and 10×10 is longer. At every size there are four levels, from easy, with most numbers printed, to extra hard, with as few as the one answer allows."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "hitori": {
         "label": ["Hitori", "Hitori"],
-        "tagline": ["Shade squares so no number repeats in any row or column, no two shaded squares touch, and the squares left stay joined up.", "Shade squares so no number repeats in any row or column, no two shaded squares touch, and the squares left stay joined up."],
-        "inspiredBy": ["the shade-the-repeats pencil puzzle", "the shade-the-repeats pencil puzzle"],
-        "origin": ["A pencil puzzle published in Japan by Nikoli as ひとりにしてくれ (hitori ni shite kure, 'leave me alone'). 一人 (hitori) means one person, or alone: each number left unshaded stands alone in its row and column. The puzzles here are made by Kazu, our open-source package, each with exactly one answer.", "A pencil puzzle published in Japan by Nikoli as ひとりにしてくれ (hitori ni shite kure, 'leave me alone'). 一人 (hitori) means one person, or alone: each number left unshaded stands alone in its row and column. The puzzles here are made by Kazu, our open-source package, each with exactly one answer."],
+        "tagline": ["把格子塗黑，讓任何橫列或直行都沒有重複的數字，沒有兩個塗黑的格子相接，而且剩下的格子保持相連。", "Shade squares so no number repeats in any row or column, no two shaded squares touch, and the squares left stay joined up."],
+        "inspiredBy": ["把重複的數字塗黑的紙筆謎題", "the shade-the-repeats pencil puzzle"],
+        "origin": ["由 Nikoli 在日本發行的紙筆謎題，原名為ひとりにしてくれ（hitori ni shite kure，「讓我一個人靜一靜」）。一人（hitori）的意思是一個人，或獨自一人：每個沒塗黑的數字，在它的橫列和直行裡都是獨一無二的。這裡的謎題由我們的開源套件 Kazu 製作，每一題都只有一個答案。", "A pencil-and-paper puzzle published in Japan by Nikoli under the original name ひとりにしてくれ (hitori ni shite kure, 'leave me alone'). 一人 (hitori) means one person, or alone: each number left unshaded is the only one of its kind in its row and column. The puzzles here are made by Kazu, our open-source package, and every puzzle has only one answer."],
         "rules": [
-          ["Shade some of the squares so that no number appears twice among the unshaded squares in any row or column.", "Shade some of the squares so that no number appears twice among the unshaded squares in any row or column."],
-          ["Two shaded squares may not touch along a side.", "Two shaded squares may not touch along a side."],
-          ["All the unshaded squares must be joined up, one group, side to side: shading may not cut the board in two.", "All the unshaded squares must be joined up, one group, side to side: shading may not cut the board in two."],
-          ["Tap a square to shade it, and again to clear it.", "Tap a square to shade it, and again to clear it."],
-          ["Every puzzle has exactly one answer. The clock starts on your first square and stops when the board is right. Check tells you how many squares are wrong, never which.", "Every puzzle has exactly one answer. The clock starts on your first square and stops when the board is right. Check tells you how many squares are wrong, never which."]
+          ["塗黑一部分格子，讓任何橫列或直行中，沒塗黑的格子裡都沒有重複出現的數字。", "Shade some of the squares so that no number appears twice among the unshaded squares in any row or column."],
+          ["兩個塗黑的格子不能邊對邊相接。", "Two shaded squares may not touch along a side."],
+          ["所有沒塗黑的格子必須連成一個整體，邊與邊相連：塗黑的格子不能把棋盤切成兩半。", "All the unshaded squares must be joined up, one group, side to side: shading may not cut the board in two."],
+          ["點一下格子就塗黑，再點一下就清除。", "Tap a square to shade it, and again to clear it."],
+          ["每個謎題都只有一個答案。計時從你的第一個格子開始，到棋盤正確時停止。「檢查」會告訴你有幾個格子是錯的，但不會告訴你是哪幾個。", "Every puzzle has exactly one answer. The clock starts on your first square and stops when the board is right. Check tells you how many squares are wrong, never which."]
         ],
-        "board": ["7×7 is the usual size. 5×5 is quick; 9×9 and 12×12 are longer. At every size there are four levels, from easy, where the rules alone settle it, to extra hard.", "7×7 is the usual size. 5×5 is quick; 9×9 and 12×12 are longer. At every size there are four levels, from easy, where the rules alone settle it, to extra hard."],
-        "ask": "Awaiting translation."
+        "board": ["7×7 是常見的大小。5×5 很快；9×9 和 12×12 比較久。每種大小都有四個難度，從簡單（光靠規則就能解開）到超難。", "7×7 is the usual size. 5×5 is quick; 9×9 and 12×12 are longer. At every size there are four levels, from easy, where the rules alone settle it, to extra hard."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "crossSums": {
-        "label": ["Cross Sums", "Cross Sums"],
-        "tagline": ["Fill the white cells with 1 to 9 so every run adds up to its clue and never repeats a digit.", "Fill the white cells with 1 to 9 so every run adds up to its clue and never repeats a digit."],
-        "inspiredBy": ["the crossword of sums", "the crossword of sums"],
-        "origin": ["A crossword made of sums. Jacob E. Funk, a Canadian working for Dell Magazines, devised it in 1966 as Cross Sums, and it became hugely popular in Japan, from where its best-known name has come back. 合計 (gōkei) is Japanese for a total. The puzzles here are made by Kazu, our open-source package, each with exactly one answer.", "A crossword made of sums. Jacob E. Funk, a Canadian working for Dell Magazines, devised it in 1966 as Cross Sums, and it became hugely popular in Japan, from where its best-known name has come back. 合計 (gōkei) is Japanese for a total. The puzzles here are made by Kazu, our open-source package, each with exactly one answer."],
+        "label": ["交叉和", "Cross Sums"],
+        "tagline": ["用 1 到 9 填滿白色格子，讓每一段的總和都等於它的線索，而且數字不重複。", "Fill the white cells with 1 to 9 so every run adds up to its clue and never repeats a digit."],
+        "inspiredBy": ["數字加總的填字謎題", "the crossword of sums"],
+        "origin": ["由加總組成的填字謎題。為戴爾雜誌（Dell Magazines）工作的加拿大人 Jacob E. Funk 在 1966 年以 Cross Sums 之名發明了它，後來在日本大受歡迎，最廣為人知的名稱也是從那裡傳回來的。合計（gōkei）在日文裡是總和的意思。這裡的謎題由我們的開源套件 Kazu 製作，每一題都只有一個答案。", "A crossword made of sums. Jacob E. Funk, a Canadian working for Dell Magazines, invented it in 1966 under the name Cross Sums, and it became very popular in Japan, from where its best-known name came back. 合計 (gōkei) means a total in Japanese. The puzzles here are made by Kazu, our open-source package, and every puzzle has only one answer."],
         "rules": [
-          ["Fill every white cell with a digit from 1 to 9.", "Fill every white cell with a digit from 1 to 9."],
-          ["A black cell holds clues. The number at its top right is the sum of the white cells running to its right; the number at its bottom left is the sum of the white cells running down from it.", "A black cell holds clues. The number at its top right is the sum of the white cells running to its right; the number at its bottom left is the sum of the white cells running down from it."],
-          ["Within one run, no digit may appear twice.", "Within one run, no digit may appear twice."],
-          ["Tap a white cell, then a digit.", "Tap a white cell, then a digit."],
-          ["Every puzzle has exactly one answer. The clock starts on your first digit and stops when every run is right. Check tells you how many cells are wrong, never which.", "Every puzzle has exactly one answer. The clock starts on your first digit and stops when every run is right. Check tells you how many cells are wrong, never which."],
-          ["Cross Sums is known elsewhere as Kakuro, Kakkuro and Cross-sums.", "Cross Sums is known elsewhere as Kakuro, Kakkuro and Cross-sums."]
+          ["在每個白色格子裡填入 1 到 9 的數字。", "Fill every white cell with a digit from 1 to 9."],
+          ["黑色格子裡有線索。右上角的數字是往它右邊延伸的白色格子的總和；左下角的數字是從它往下延伸的白色格子的總和。", "A black cell holds clues. The number at its top right is the sum of the white cells running to its right; the number at its bottom left is the sum of the white cells running down from it."],
+          ["同一段裡，同一個數字不能出現兩次。", "Within one run, no digit may appear twice."],
+          ["點一下白色格子，再點一個數字。", "Tap a white cell, then a digit."],
+          ["每個謎題都只有一個答案。計時從你的第一個數字開始，到每一段都正確時停止。「檢查」會告訴你有幾個格子是錯的，但不會告訴你是哪幾個。", "Every puzzle has exactly one answer. The clock starts on your first digit and stops when every run is right. Check tells you how many cells are wrong, never which."],
+          ["交叉和在其他地方也叫做 Kakuro、Kakkuro 和 Cross-sums。", "Cross Sums is known elsewhere as Kakuro, Kakkuro and Cross-sums."]
         ],
-        "board": ["8×8 is the usual size, counting the row and column of sums. 6×6 is quick; 10×10 and 12×12 are longer, with runs of up to nine cells, and best on a tablet or a computer, where the cells are big enough to tap.", "8×8 is the usual size, counting the row and column of sums. 6×6 is quick; 10×10 and 12×12 are longer, with runs of up to nine cells, and best on a tablet or a computer, where the cells are big enough to tap."],
-        "ask": "Awaiting translation."
+        "board": ["8×8 是常見的大小，包含放總和的那一列和那一行。6×6 很快；10×10 和 12×12 比較久，最長的段有九格，最適合在平板或電腦上玩，因為格子夠大，好點選。", "8×8 is the usual size, counting the row and column of sums. 6×6 is quick; 10×10 and 12×12 are longer, with runs of up to nine cells, and best on a tablet or a computer, where the cells are big enough to tap."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "regions": {
-        "label": ["Regions", "Regions"],
-        "tagline": ["Fill every cell with a number so that each group of cells with the same number is exactly that many cells big.", "Fill every cell with a number so that each group of cells with the same number is exactly that many cells big."],
-        "inspiredBy": ["the number-the-regions pencil puzzle", "the number-the-regions pencil puzzle"],
-        "origin": ["A pencil puzzle in which the numbers say how big their region is, published in Japan by Nikoli in the 1980s and since by many others. 区画 (kukaku) is Japanese for a block or plot of land. The puzzles here are made by Kazu, our open-source package, each with exactly one answer.", "A pencil puzzle in which the numbers say how big their region is, published in Japan by Nikoli in the 1980s and since by many others. 区画 (kukaku) is Japanese for a block or plot of land. The puzzles here are made by Kazu, our open-source package, each with exactly one answer."],
+        "label": ["區域", "Regions"],
+        "tagline": ["在每一格填入數字，讓相同數字組成的每一群格子，大小剛好等於那個數字。", "Fill every cell with a number so that each group of cells with the same number is exactly that many cells big."],
+        "inspiredBy": ["為區域填數字的紙筆謎題", "the number-the-regions pencil puzzle"],
+        "origin": ["數字表示所屬區域大小的紙筆謎題，1980 年代由 Nikoli 在日本發行，後來有許多其他出版者也跟進。区画（kukaku）在日文裡是一個街區或一塊地的意思。這裡的謎題由我們的開源套件 Kazu 製作，每一題都只有一個答案。", "A pencil-and-paper puzzle in which the numbers say how big their region is, published by Nikoli in Japan in the 1980s and later by many other publishers. 区画 (kukaku) means a block or a plot of land in Japanese. The puzzles here are made by Kazu, our open-source package, and every puzzle has only one answer."],
         "rules": [
-          ["Fill every empty cell with a number. Cells with the same number that touch along a side form a region, and a region's number is how many cells it has.", "Fill every empty cell with a number. Cells with the same number that touch along a side form a region, and a region's number is how many cells it has."],
-          ["A 3 sits in a region of three cells, a 1 stands on its own, and so on. A region does not need a printed number in it.", "A 3 sits in a region of three cells, a 1 stands on its own, and so on. A region does not need a printed number in it."],
-          ["Two regions of the same size may not touch along a side, or they would be one region.", "Two regions of the same size may not touch along a side, or they would be one region."],
-          ["Tap a cell, then a number. The printed numbers stay where they are.", "Tap a cell, then a number. The printed numbers stay where they are."],
-          ["Every puzzle has exactly one answer. The clock starts on your first number and stops when the grid is right. Check tells you how many cells are wrong, never which.", "Every puzzle has exactly one answer. The clock starts on your first number and stops when the grid is right. Check tells you how many cells are wrong, never which."],
-          ["Regions is known elsewhere as Fillomino and as Allied Occupation.", "Regions is known elsewhere as Fillomino and as Allied Occupation."]
+          ["在每個空格填入數字。邊與邊相接且數字相同的格子組成一個區域，區域的數字就是它有幾格。", "Fill every empty cell with a number. Cells with the same number that touch along a side form a region, and a region's number is how many cells it has."],
+          ["3 在一個三格的區域裡，1 自己一格，依此類推。區域裡不一定要有印好的數字。", "A 3 sits in a region of three cells, a 1 stands on its own, and so on. A region does not need a printed number in it."],
+          ["兩個大小相同的區域不能邊對邊相接，否則它們就會變成同一個區域。", "Two regions of the same size may not touch along a side, or they would be one region."],
+          ["點一下格子，再點一個數字。印好的數字不會移動。", "Tap a cell, then a number. The printed numbers stay where they are."],
+          ["每個謎題都只有一個答案。計時從你的第一個數字開始，到格子正確時停止。「檢查」會告訴你有幾個格子是錯的，但不會告訴你是哪幾個。", "Every puzzle has exactly one answer. The clock starts on your first number and stops when the grid is right. Check tells you how many cells are wrong, never which."],
+          ["區域在其他地方也叫做 Fillomino 和 Allied Occupation。", "Regions is known elsewhere as Fillomino and as Allied Occupation."]
         ],
-        "board": ["8×8 is the usual size. 6×6 is quick; 10×10 and 12×12 are longer. At every size there are four levels, from easy, with most numbers printed, to extra hard, with as few as the one answer allows.", "8×8 is the usual size. 6×6 is quick; 10×10 and 12×12 are longer. At every size there are four levels, from easy, with most numbers printed, to extra hard, with as few as the one answer allows."],
-        "ask": "Awaiting translation."
+        "board": ["8×8 是常見的大小。6×6 很快；10×10 和 12×12 比較久。每種大小都有四個難度，從簡單（印出大部分數字）到超難（只印出能保證唯一答案的最少數字）。", "8×8 is the usual size. 6×6 is quick; 10×10 and 12×12 are longer. At every size there are four levels, from easy, with most numbers printed, to extra hard, with as few as the one answer allows."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "jirai": {
         "label": ["Jirai", "Jirai"],
-        "tagline": ["Uncover every safe square without a single guess: each board is dealt so that its numbers alone are enough, on squares, hexagons, a heart or a star.", "Uncover every safe square without a single guess: each board is dealt so that its numbers alone are enough, on squares, hexagons, a heart or a star."],
-        "inspiredBy": ["the mine-finding puzzle sold as Minesweeper", "the mine-finding puzzle sold as Minesweeper"],
-        "origin": ["A grid of covered squares with mines hidden among them, uncovered by the numbers that say how many of a square's neighbours are mines. Its beginnings are disputed, and it reached nearly everyone as a game that came with Microsoft Windows in the 1990s. 地雷 (jirai) is Japanese for a land mine. The boards here are dealt by Jirai, our open-source package, which proves each one can be finished from its clues alone, so a guess is never needed.", "A grid of covered squares with mines hidden among them, uncovered by the numbers that say how many of a square's neighbours are mines. Its beginnings are disputed, and it reached nearly everyone as a game that came with Microsoft Windows in the 1990s. 地雷 (jirai) is Japanese for a land mine. The boards here are dealt by Jirai, our open-source package, which proves each one can be finished from its clues alone, so a guess is never needed."],
+        "tagline": ["不用猜任何一步，就翻開每個安全的格子：每個棋盤的發牌方式都讓光靠數字就夠用，形狀有正方形、六角形、愛心或星形。", "Uncover every safe square without a single guess: each board is dealt so that its numbers alone are enough, on squares, hexagons, a heart or a star."],
+        "inspiredBy": ["以踩地雷之名販售的找地雷謎題", "the mine-finding puzzle sold as Minesweeper"],
+        "origin": ["由被蓋住的格子組成的格子盤，地雷藏在其中，要靠數字翻開，數字表示一個格子周圍有幾個鄰格是地雷。它的起源有爭議，但在 1990 年代隨著 Microsoft Windows 附贈的遊戲，幾乎傳到了每個人手上。地雷（jirai）在日文裡是地雷的意思。這裡的棋盤由我們的開源套件 Jirai 發出，它會證明每一個棋盤都能只靠線索完成，所以永遠不需要猜。", "A grid of covered squares with mines hidden among them, uncovered with the help of numbers that say how many neighbouring squares of a square are mines. Its origin is disputed, but in the 1990s it reached nearly everyone as a game that came with Microsoft Windows. 地雷 (jirai) means a land mine in Japanese. The boards here are dealt by Jirai, our open-source package, which proves that every one can be completed from its clues alone, so guessing is never needed."],
         "rules": [
-          ["Uncover every square that has no mine. An uncovered square shows how many of its neighbours are mines; a blank one has none, and the squares round it uncover themselves.", "Uncover every square that has no mine. An uncovered square shows how many of its neighbours are mines; a blank one has none, and the squares round it uncover themselves."],
-          ["Neighbours depend on the board you choose: the eight squares round one, the four beside it, the six hexagons that touch it, or, on a wraparound board, the squares across the edge, because the edges join.", "Neighbours depend on the board you choose: the eight squares round one, the four beside it, the six hexagons that touch it, or, on a wraparound board, the squares across the edge, because the edges join."],
-          ["Tap a square to uncover it. Turn on Flag, press and hold a square, or right-click it, to flag a square you know is a mine, and again to take the flag off. Tap an uncovered number that has all its flags to uncover the rest of the squares round it.", "Tap a square to uncover it. Turn on Flag, press and hold a square, or right-click it, to flag a square you know is a mine, and again to take the flag off. Tap an uncovered number that has all its flags to uncover the rest of the squares round it."],
-          ["You never have to guess. The middle of the board is uncovered for you, and every board is dealt so that the numbers always prove at least one square safe or mined.", "You never have to guess. The middle of the board is uncovered for you, and every board is dealt so that the numbers always prove at least one square safe or mined."],
-          ["A mine you uncover is flagged where it lies and counted as a mistake, which costs what a Hint does; it does not end the puzzle.", "A mine you uncover is flagged where it lies and counted as a mistake, which costs what a Hint does; it does not end the puzzle."],
-          ["Every board has its own mines: the clock starts on your first move and stops when the last safe square is uncovered. Check says how many flags are wrong and how many safe squares are left, never which. Show marks the wrong flags. Hint uncovers a square the numbers prove safe.", "Every board has its own mines: the clock starts on your first move and stops when the last safe square is uncovered. Check says how many flags are wrong and how many safe squares are left, never which. Show marks the wrong flags. Hint uncovers a square the numbers prove safe."]
+          ["翻開每一個沒有地雷的格子。翻開的格子會顯示它的鄰格有幾個是地雷；空白的格子表示沒有，周圍的格子會自動翻開。", "Uncover every square that has no mine. An uncovered square shows how many of its neighbours are mines; a blank one has none, and the squares round it uncover themselves."],
+          ["鄰格取決於你選的棋盤：周圍的八格、旁邊的四格、與它相接的六個六角形，或者在環繞式棋盤上，跨過邊緣的格子，因為邊緣是相連的。", "Neighbours depend on the board you choose: the eight squares round one, the four beside it, the six hexagons that touch it, or, on a wraparound board, the squares across the edge, because the edges join."],
+          ["點一下格子就翻開它。打開「旗標」、按住格子不放，或對格子按右鍵，就能在你確定是地雷的格子上插旗，再做一次就拿掉旗子。點一下已插滿旗子的已翻開數字，就會翻開它周圍其餘的格子。", "Tap a square to uncover it. Turn on Flag, press and hold a square, or right-click it, to flag a square you know is a mine, and again to take the flag off. Tap an uncovered number that has all its flags to uncover the rest of the squares round it."],
+          ["你永遠不必猜。棋盤中間已經幫你翻開，而且每個棋盤的發牌方式都讓數字至少總能證明一個格子是安全的或是地雷。", "You never have to guess. The middle of the board is uncovered for you, and every board is dealt so that the numbers always prove at least one square safe or mined."],
+          ["你翻到的地雷會直接在原處插旗，並算作一次失誤，代價和一次「提示」一樣；它不會結束謎題。", "A mine you uncover is flagged where it lies and counted as a mistake, which costs what a Hint does; it does not end the puzzle."],
+          ["每個棋盤都有自己的地雷：計時從你的第一步開始，到最後一個安全格子被翻開時停止。「檢查」會告訴你有幾面旗子是錯的，還有幾個安全格子沒翻開，但不會告訴你是哪幾個。「顯示」會標出錯誤的旗子。「提示」會翻開一個數字能證明安全的格子。", "Every board has its own mines: the clock starts on your first move and stops when the last safe square is uncovered. Check says how many flags are wrong and how many safe squares are left, never which. Show marks the wrong flags. Hint uncovers a square the numbers prove safe."]
         ],
-        "board": ["9×9 is the usual size. 7×7 is quick; 12×12 and 16×16 are longer, and 32×32, the Huge board, is more than a thousand squares: on a phone you zoom in and move about it. The heart, star and hexagon shapes need at least 9×9. Four neighbours gives more blanks and fewer numbers than the classic eight; hexagons count six; wraparound has no edge squares.", "9×9 is the usual size. 7×7 is quick; 12×12 and 16×16 are longer, and 32×32, the Huge board, is more than a thousand squares: on a phone you zoom in and move about it. The heart, star and hexagon shapes need at least 9×9. Four neighbours gives more blanks and fewer numbers than the classic eight; hexagons count six; wraparound has no edge squares."],
-        "ask": "Awaiting translation."
+        "board": ["9×9 是常見的大小。7×7 很快；12×12 和 16×16 比較久，32×32 是「特大」棋盤，有一千多格：在手機上要放大並四處移動。愛心、星形和六角形的形狀至少要 9×9。四個鄰格比經典的八個鄰格有更多空白、更少數字；六角形算六個；環繞式沒有邊緣格子。", "9×9 is the usual size. 7×7 is quick; 12×12 and 16×16 are longer, and 32×32, the Huge board, is more than a thousand squares: on a phone you zoom in and move about it. The heart, star and hexagon shapes need at least 9×9. Four neighbours gives more blanks and fewer numbers than the classic eight; hexagons count six; wraparound has no edge squares."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       }
     }
   }

@@ -3,359 +3,359 @@
     "tables": {
       "levelDisplay": {
         "easy": {
-            "label": ["Easy", "Easy"],
-          "blurb": ["Every step can be found by looking; nothing has to be tried.", "Every step can be found by looking; nothing has to be tried."]
+            "label": ["簡單", "Easy"],
+          "blurb": ["每一步都能靠觀察找出來，完全不用試。", "Every step can be found by looking; nothing has to be tried."]
         },
         "medium": {
-            "label": ["Medium", "Medium"],
-          "blurb": ["Looking gets you most of the way; somewhere you have to try one thing and see.", "Looking gets you most of the way; somewhere you have to try one thing and see."]
+            "label": ["中等", "Medium"],
+          "blurb": ["靠觀察就能走完大半；中間有一處得先試一步看看。", "Looking gets you most of the way; somewhere you have to try one thing and see."]
         },
         "hard": {
-            "label": ["Hard", "Hard"],
-          "blurb": ["More than one place where you have to try something and see.", "More than one place where you have to try something and see."]
+            "label": ["困難", "Hard"],
+          "blurb": ["有不只一處需要先試一步看看。", "More than one place where you have to try something and see."]
         },
         "extra-hard": {
-            "label": ["Extra hard", "Extra hard"],
-          "blurb": ["The most places where you have to try something and see.", "The most places where you have to try something and see."]
+            "label": ["超難", "Extra hard"],
+          "blurb": ["需要試一步看看的地方最多。", "The most places where you have to try something and see."]
         }
       },
       "clockDisplay": {
         "none": {
-            "label": ["No clock", "No clock"],
-          "label": ["No clock", "No clock"],
-          "blurb": ["The clock counts up and never runs out: take as long as it takes.", "The clock counts up and never runs out: take as long as it takes."]
+            "label": ["不計時", "No clock"],
+          "label": ["不計時", "No clock"],
+          "blurb": ["計時器只會往上數，不會時間到：想花多久都可以。", "The clock counts up and never runs out: take as long as it takes."]
         },
         "tortoise": {
-            "label": ["Tortoise", "Tortoise"],
-          "label": ["Tortoise", "Tortoise"],
-          "blurb": ["Five minutes, counting down. Out of time ends it unsolved, and it is kept as it stood.", "Five minutes, counting down. Out of time ends it unsolved, and it is kept as it stood."]
+            "label": ["烏龜", "Tortoise"],
+          "label": ["烏龜", "Tortoise"],
+          "blurb": ["倒數五分鐘。時間到就以未解開結束，並保留當時的盤面。", "Five minutes, counting down. Out of time ends it unsolved, and it is kept as it stood."]
         },
         "fox": {
-            "label": ["Fox", "Fox"],
-          "label": ["Fox", "Fox"],
-          "blurb": ["Three minutes, counting down. Out of time ends it unsolved, and it is kept as it stood.", "Three minutes, counting down. Out of time ends it unsolved, and it is kept as it stood."]
+            "label": ["狐狸", "Fox"],
+          "label": ["狐狸", "Fox"],
+          "blurb": ["倒數三分鐘。時間到就以未解開結束，並保留當時的盤面。", "Three minutes, counting down. Out of time ends it unsolved, and it is kept as it stood."]
         },
         "rabbit": {
-            "label": ["Rabbit", "Rabbit"],
-          "label": ["Rabbit", "Rabbit"],
-          "blurb": ["One minute, counting down. Out of time ends it unsolved, and it is kept as it stood.", "One minute, counting down. Out of time ends it unsolved, and it is kept as it stood."]
+            "label": ["兔子", "Rabbit"],
+          "label": ["兔子", "Rabbit"],
+          "blurb": ["倒數一分鐘。時間到就以未解開結束，並保留當時的盤面。", "One minute, counting down. Out of time ends it unsolved, and it is kept as it stood."]
         }
       },
       "levelBlurbs": {
         "hachinosu": {
-          "easy": ["A smaller hive, finished at about a third of its points.", "A smaller hive, finished at about a third of its points."],
-          "medium": ["Finished at nearly half of its points.", "Finished at nearly half of its points."],
-          "hard": ["A bigger hive, finished at three fifths of its points.", "A bigger hive, finished at three fifths of its points."]
+          "easy": ["較小的蜂巢，達到約三分之一的點數就算完成。", "A smaller hive, finished at about a third of its points."],
+          "medium": ["達到將近一半的點數就算完成。", "Finished at nearly half of its points."],
+          "hard": ["較大的蜂巢，達到五分之三的點數就算完成。", "A bigger hive, finished at three fifths of its points."]
         },
         "kuniate": {
-          "easy": ["The best-known countries: the biggest, and Europe's.", "The best-known countries: the biggest, and Europe's."],
-          "medium": ["The hundred or so most people have heard of.", "The hundred or so most people have heard of."],
-          "hard": ["Any of the world's 195 countries.", "Any of the world's 195 countries."]
+          "easy": ["最廣為人知的國家：面積最大的，還有歐洲各國。", "The best-known countries: the biggest, and Europe's."],
+          "medium": ["大多數人聽過的一百個左右。", "The hundred or so most people have heard of."],
+          "hard": ["世界上 195 個國家，任何一個都可能出現。", "Any of the world's 195 countries."]
         },
         "gomoji": {
-          "easy": ["One of the commonest words, and eight guesses to find it in.", "One of the commonest words, and eight guesses to find it in."],
-          "medium": ["A wider list of words, and seven guesses.", "A wider list of words, and seven guesses."],
-          "hard": ["A wider list of words, and six guesses, the classic count.", "A wider list of words, and six guesses, the classic count."],
-          "extra-hard": ["A wider list of words, and six guesses, the classic count.", "A wider list of words, and six guesses, the classic count."]
+          "easy": ["最常見的單字之一，有 8 次猜測機會。", "One of the commonest words, and eight guesses to find it in."],
+          "medium": ["單字範圍更廣，有 7 次猜測機會。", "A wider list of words, and seven guesses."],
+          "hard": ["單字範圍更廣，有 6 次猜測機會，這是經典的次數。", "A wider list of words, and six guesses, the classic count."],
+          "extra-hard": ["單字範圍更廣，有 6 次猜測機會，這是經典的次數。", "A wider list of words, and six guesses, the classic count."]
         },
         "gomojiMot": {
-          "easy": ["One of the commonest words, and eight guesses to find it in.", "One of the commonest words, and eight guesses to find it in."],
-          "medium": ["A wider list of words, and seven guesses.", "A wider list of words, and seven guesses."],
-          "hard": ["A wider list of words, and six guesses, the classic count.", "A wider list of words, and six guesses, the classic count."],
-          "extra-hard": ["A wider list of words, and six guesses, the classic count.", "A wider list of words, and six guesses, the classic count."]
+          "easy": ["最常見的單字之一，有 8 次猜測機會。", "One of the commonest words, and eight guesses to find it in."],
+          "medium": ["單字範圍更廣，有 7 次猜測機會。", "A wider list of words, and seven guesses."],
+          "hard": ["單字範圍更廣，有 6 次猜測機會，這是經典的次數。", "A wider list of words, and six guesses, the classic count."],
+          "extra-hard": ["單字範圍更廣，有 6 次猜測機會，這是經典的次數。", "A wider list of words, and six guesses, the classic count."]
         },
         "gomojiWort": {
-          "easy": ["One of the commonest words, and eight guesses to find it in.", "One of the commonest words, and eight guesses to find it in."],
-          "medium": ["A wider list of words, and seven guesses.", "A wider list of words, and seven guesses."],
-          "hard": ["A wider list of words, and six guesses, the classic count.", "A wider list of words, and six guesses, the classic count."],
-          "extra-hard": ["A wider list of words, and six guesses, the classic count.", "A wider list of words, and six guesses, the classic count."]
+          "easy": ["最常見的單字之一，有 8 次猜測機會。", "One of the commonest words, and eight guesses to find it in."],
+          "medium": ["單字範圍更廣，有 7 次猜測機會。", "A wider list of words, and seven guesses."],
+          "hard": ["單字範圍更廣，有 6 次猜測機會，這是經典的次數。", "A wider list of words, and six guesses, the classic count."],
+          "extra-hard": ["單字範圍更廣，有 6 次猜測機會，這是經典的次數。", "A wider list of words, and six guesses, the classic count."]
         },
         "gomojiKana": {
-          "easy": ["One of the commonest words, a free black word and seven guesses: eight rows.", "One of the commonest words, a free black word and seven guesses: eight rows."],
-          "medium": ["A wider list of words, a free black word and six guesses: seven rows.", "A wider list of words, a free black word and six guesses: seven rows."],
-          "hard": ["A wider list of words, six guesses and no free word.", "A wider list of words, six guesses and no free word."],
-          "extra-hard": ["A wider list of words, six guesses and no free word.", "A wider list of words, six guesses and no free word."]
+          "easy": ["最常見的單字之一，附贈一個黑色單字，再加 7 次猜測機會，共 8 列。", "One of the commonest words, a free black word and seven guesses: eight rows."],
+          "medium": ["單字範圍更廣，附贈一個黑色單字，再加 6 次猜測機會，共 7 列。", "A wider list of words, a free black word and six guesses: seven rows."],
+          "hard": ["單字範圍更廣，有 6 次猜測機會，沒有附贈的單字。", "A wider list of words, six guesses and no free word."],
+          "extra-hard": ["單字範圍更廣，有 6 次猜測機會，沒有附贈的單字。", "A wider list of words, six guesses and no free word."]
         },
         "gomojiPop": {
-          "easy": ["A word from the pop list with its category shown, and eight guesses to find it in.", "A word from the pop list with its category shown, and eight guesses to find it in."],
-          "medium": ["The same list and clue, and seven guesses.", "The same list and clue, and seven guesses."],
-          "hard": ["The same list and clue, and six guesses, the classic count.", "The same list and clue, and six guesses, the classic count."]
+          "easy": ["從流行詞庫中挑一個單字，並顯示它的類別，有 8 次猜測機會。", "A word from the pop list with its category shown, and eight guesses to find it in."],
+          "medium": ["同樣的詞庫和提示，有 7 次猜測機會。", "The same list and clue, and seven guesses."],
+          "hard": ["同樣的詞庫和提示，有 6 次猜測機會，這是經典的次數。", "The same list and clue, and six guesses, the classic count."]
         },
         "tsunagi": {
-          "easy": ["The first third of a size's levels: every line can be found by looking.", "The first third of a size's levels: every line can be found by looking."],
-          "medium": ["The middle third: longer lines, and somewhere one has to be tried.", "The middle third: longer lines, and somewhere one has to be tried."],
-          "hard": ["The last third: winding lines, and more than one place to try something and see.", "The last third: winding lines, and more than one place to try something and see."]
+          "easy": ["每種大小的前三分之一關卡：每一條線都能靠觀察找出來。", "The first third of a size's levels: every line can be found by looking."],
+          "medium": ["中間三分之一：線更長，其中有一處得先試試看。", "The middle third: longer lines, and somewhere one has to be tried."],
+          "hard": ["最後三分之一：線彎彎曲曲，有不只一處需要先試一步看看。", "The last third: winding lines, and more than one place to try something and see."]
         },
         "kumimoji": {
-          "easy": ["The most wild tiles: 8 in a Short game from the Classic hand.", "The most wild tiles: 8 in a Short game from the Classic hand."],
-          "medium": ["Half as many wild tiles: 4 in a Short game from the Classic hand.", "Half as many wild tiles: 4 in a Short game from the Classic hand."],
-          "hard": ["No wild tiles: every tile is the letter or kana printed on it.", "No wild tiles: every tile is the letter or kana printed on it."]
+          "easy": ["萬用牌最多：經典手牌的短局有 8 張。", "The most wild tiles: 8 in a Short game of the Classic hand."],
+          "medium": ["萬用牌少一半：經典手牌的短局有 4 張。", "Half as many wild tiles: 4 in a Short game of the Classic hand."],
+          "hard": ["沒有萬用牌：每張牌都是上面印的字母或假名。", "No wild tiles: every tile is the letter or kana printed on it."]
         },
         "cube": {
-          "easy": ["A few turns from solved: 4 on the 3×3, enough to take back by looking.", "A few turns from solved: 4 on the 3×3, enough to take back by looking."],
-          "medium": ["9 turns on the 3×3: too many to take back by looking, so it has to be solved.", "9 turns on the 3×3: too many to take back by looking, so it has to be solved."],
-          "hard": ["A full scramble, as long as a competition's: 25 turns on the 3×3.", "A full scramble, as long as a competition's: 25 turns on the 3×3."]
+          "easy": ["離還原只差幾步：3×3 只轉 4 下，看一看就能轉回去。", "A few turns from solved: 4 on the 3×3, enough to take back by looking."],
+          "medium": ["3×3 轉 9 下：多到光靠看沒辦法轉回去，得真的去解。", "9 turns on the 3×3: too many to take back by looking, so it has to be solved."],
+          "hard": ["完全打亂，跟比賽用的一樣長：3×3 轉 25 下。", "A full scramble, as long as a competition's: 25 turns on the 3×3."]
         },
         "meikyuu": {
-          "easy": ["The first third of a size's levels: short ways through, but every one has wrong turns to avoid, and they end quickly.", "The first third of a size's levels: short ways through, but every one has wrong turns to avoid, and they end quickly."],
-          "medium": ["The middle third: longer ways, and branches that lead a long way before they stop.", "The middle third: longer ways, and branches that lead a long way before they stop."],
-          "hard": ["The last third: the longest ways and the most forks, and in the biggest mazes much more to look at.", "The last third: the longest ways and the most forks, and in the biggest mazes much more to look at."]
+          "easy": ["每種大小的前三分之一關卡：路徑短，但每一關都有要避開的岔路，而且很快就會走到盡頭。", "The first third of a size's levels: short ways through, but every one has wrong turns to avoid, and they end quickly."],
+          "medium": ["中間三分之一：路徑更長，岔路也會走很遠才到盡頭。", "The middle third: longer ways, and branches that lead a long way before they stop."],
+          "hard": ["最後三分之一：路徑最長、岔路最多，最大的迷宮裡要看的地方多得多。", "The last third: the longest ways and the most forks, and in the biggest mazes much more to look at."]
         },
         "tobiishi": {
-          "easy": ["Three jumps to the goal: four pegs, and one way in the right order, among a few wrong ones.", "Three jumps to the goal: four pegs, and one way in the right order, among a few wrong ones."],
-          "medium": ["Six jumps to the goal: seven pegs, with more ways to get stuck before the last one.", "Six jumps to the goal: seven pegs, with more ways to get stuck before the last one."],
-          "hard": ["Nine jumps to the goal: ten pegs, and the right order has to be found before you start taking pegs.", "Nine jumps to the goal: ten pegs, and the right order has to be found before you start taking pegs."]
+          "easy": ["跳 3 次到終點：4 顆棋子，在幾個錯誤的走法中，只有一種正確順序。", "Three jumps to the goal: four pegs, and one way in the right order, among a few wrong ones."],
+          "medium": ["跳 6 次到終點：7 顆棋子，在最後一步之前更容易卡住。", "Six jumps to the goal: seven pegs, with more ways to get stuck before the last one."],
+          "hard": ["跳 9 次到終點：10 顆棋子，要先找出正確順序，才能開始吃子。", "Nine jumps to the goal: ten pegs, and the right order has to be found before you start taking pegs."]
         },
         "suido": {
-          "easy": ["Among the plainer boards of its size: most pieces can be settled by looking at what is beside them.", "Among the plainer boards of its size: most pieces can be settled by looking at what is beside them."],
-          "medium": ["A middling board of its size: some places can only be settled by working out what the pieces around them need.", "A middling board of its size: some places can only be settled by working out what the pieces around them need."],
-          "hard": ["Among the harder boards of its size: much stays open until you work it through, and somewhere you may have to try a turn and see.", "Among the harder boards of its size: much stays open until you work it through, and somewhere you may have to try a turn and see."]
+          "easy": ["同樣大小中比較單純的棋盤：大多數管片看旁邊就能確定。", "Among the plainer boards of its size: most pieces can be settled by looking at what is beside them."],
+          "medium": ["同樣大小中難度適中的棋盤：有些地方得推算周圍的管片需要什麼，才能確定。", "A middling board of its size: some places can only be settled by working out what the pieces around them need."],
+          "hard": ["同樣大小中比較難的棋盤：很多地方要一步步推算才會明朗，有些地方可能得先轉一下試試看。", "Among the harder boards of its size: much stays open until you work it through, and somewhere you may have to try a turn and see."]
         },
         "solitaire": {
-          "easy": ["Through the stock as many times as you like.", "Through the stock as many times as you like."],
-          "medium": ["Three times through the stock, and no more.", "Three times through the stock, and no more."],
-          "hard": ["Once through the stock: every card turned is seen once.", "Once through the stock: every card turned is seen once."]
+          "easy": ["牌堆想翻幾輪都可以。", "Through the stock as many times as you like."],
+          "medium": ["牌堆翻三輪，不能再多。", "Three times through the stock, and no more."],
+          "hard": ["牌堆只翻一輪：每張翻出來的牌只會看到一次。", "Once through the stock: every card turned is seen once."]
         },
         "freecell": {
-          "medium": ["Every card is face up from the start: fewer free cells make the deal harder.", "Every card is face up from the start: fewer free cells make the deal harder."]
+          "medium": ["所有牌一開始就是正面朝上：空格越少，這一局越難。", "Every card is face up from the start: fewer free cells make the deal harder."]
         },
         "spider": {
-          "medium": ["More suits make the game harder: a run moves as a whole only while it is all one suit.", "More suits make the game harder: a run moves as a whole only while it is all one suit."]
+          "medium": ["花色越多，遊戲越難：只有整串都是同一花色時，才能一起移動。", "More suits make the game harder: a run moves as a whole only while it is all one suit."]
         },
         "bridges": {
-          "easy": ["Counting alone: every island against what the islands in line with it can still give.", "Counting alone: every island against what the islands in line with it can still give."],
-          "medium": ["Counting, and the joining rule: no group of islands may close itself off from the rest.", "Counting, and the joining rule: no group of islands may close itself off from the rest."],
-          "hard": ["Somewhere counting and joining both run out, and a bridge has to be tried and seen.", "Somewhere counting and joining both run out, and a bridge has to be tried and seen."]
+          "easy": ["只靠計數：每座島都要對照同一直線上其他島還能給的橋數。", "Counting alone: every island against what the islands in line with it can still give."],
+          "medium": ["靠計數，再加上連通規則：任何一群島都不能和其他島隔絕開來。", "Counting, and the joining rule: no group of islands may close itself off from the rest."],
+          "hard": ["有一處計數和連通都用完了，得先試著搭一座橋看看。", "Somewhere counting and joining both run out, and a bridge has to be tried and seen."]
         },
         "pictureLogic": {
-          "easy": ["The ends alone: slide each line's runs to one side and the other, and shade where they overlap.", "The ends alone: slide each line's runs to one side and the other, and shade where they overlap."],
-          "medium": ["Somewhere the ends run out, and a whole line has to be read against what its crossing lines have settled.", "Somewhere the ends run out, and a whole line has to be read against what its crossing lines have settled."],
-          "hard": ["Somewhere even whole lines run out, and a square has to be tried and followed until a clue breaks.", "Somewhere even whole lines run out, and a square has to be tried and followed until a clue breaks."]
+          "easy": ["只看兩端：把每一行的連續段分別往兩邊推到底，重疊的地方就塗黑。", "The ends alone: slide each line's runs to one side and the other, and shade where they overlap."],
+          "medium": ["有一處兩端的線索用完了，得對照交叉的線已經確定的部分，讀整條線。", "Somewhere the ends run out, and a whole line has to be read against what its crossing lines have settled."],
+          "hard": ["有一處連整條線都用完了，得先試填一格，一路推下去，直到某個線索出現矛盾。", "Somewhere even whole lines run out, and a square has to be tried and followed until a clue breaks."]
         },
         "mahjong": {
-          "easy": ["The most forgiving of five deals: a pair taken carelessly seldom leaves you stuck.", "The most forgiving of five deals: a pair taken carelessly seldom leaves you stuck."],
-          "medium": ["A middling deal: now and then a pair taken too soon closes off another.", "A middling deal: now and then a pair taken too soon closes off another."],
-          "hard": ["The least forgiving of five deals: take the wrong pair early and you will need Undo or Shuffle.", "The least forgiving of five deals: take the wrong pair early and you will need Undo or Shuffle."]
+          "easy": ["五種牌局中最寬鬆的：隨手消掉一對，也很少會讓你卡住。", "The most forgiving of five deals: a pair taken carelessly seldom leaves you stuck."],
+          "medium": ["難度適中的牌局：偶爾太早消掉一對，會擋住另一對。", "A middling deal: now and then a pair taken too soon closes off another."],
+          "hard": ["五種牌局中最嚴苛的：太早消錯一對，就得用復原或重新洗牌。", "The least forgiving of five deals: take the wrong pair early and you will need Undo or Shuffle."]
         },
         "jirai": {
-          "easy": ["About one square in eight is a mine.", "About one square in eight is a mine."],
-          "medium": ["About one square in six is a mine.", "About one square in six is a mine."],
-          "hard": ["About one square in five is a mine: closer to the expert board of the classic game.", "About one square in five is a mine: closer to the expert board of the classic game."],
-          "extra-hard": ["One square in four is a mine: thicker than the expert board of the classic game, and still never a guess.", "One square in four is a mine: thicker than the expert board of the classic game, and still never a guess."]
+          "easy": ["大約每 8 格有 1 顆地雷。", "About one square in eight is a mine."],
+          "medium": ["大約每 6 格有 1 顆地雷。", "About one square in six is a mine."],
+          "hard": ["大約每 5 格有 1 顆地雷：更接近經典遊戲的專家級棋盤。", "About one square in five is a mine: closer to the expert board of the classic game."],
+          "extra-hard": ["每 4 格就有 1 顆地雷：比經典遊戲的專家級棋盤更密，而且依然不用靠猜。", "One square in four is a mine: thicker than the expert board of the classic game, and still never a guess."]
         },
         "koushi": {
-          "easy": ["Solvable in 8 swaps, with 13 to do it in, and the commonest words.", "Solvable in 8 swaps, with 13 to do it in, and the commonest words."],
-          "medium": ["Solvable in 10 swaps, with 15 to do it in, and the commonest words.", "Solvable in 10 swaps, with 15 to do it in, and the commonest words."],
-          "hard": ["Solvable in 12 swaps, with 17 to do it in, and a wider list of words.", "Solvable in 12 swaps, with 17 to do it in, and a wider list of words."]
+          "easy": ["8 次交換就能解開，可用 13 次，使用最常見的單字。", "Solvable in 8 swaps, with 13 to do it in, and the commonest words."],
+          "medium": ["10 次交換就能解開，可用 15 次，使用最常見的單字。", "Solvable in 10 swaps, with 15 to do it in, and the commonest words."],
+          "hard": ["12 次交換就能解開，可用 17 次，單字範圍更廣。", "Solvable in 12 swaps, with 17 to do it in, and a wider list of words."]
         }
       },
       "cardSizes": {
         "hachinosu": {
-          "legend": ["Language", "Language"],
-          "heading": ["Languages", "Languages"],
+          "legend": ["語言", "Language"],
+          "heading": ["語言", "Languages"],
           "word": {
             "by": 0,
             "is": {
-              "1": ["English", "English"],
-              "2": ["French", "French"],
-              "3": ["German", "German"]
+              "1": ["英文", "English"],
+              "2": ["法文", "French"],
+              "3": ["德文", "German"]
             },
             "other": ["{0}", "{0}"]
           }
         },
         "kuniate": {
-          "legend": ["Clue", "Clue"],
-          "heading": ["Clues", "Clues"],
+          "legend": ["線索", "Clue"],
+          "heading": ["線索", "Clues"],
           "word": {
             "by": 0,
             "is": {
-              "1": ["Outline", "Outline"],
-              "2": ["Flag", "Flag"],
-              "3": ["Capital", "Capital"]
+              "1": ["輪廓", "Outline"],
+              "2": ["國旗", "Flag"],
+              "3": ["首都", "Capital"]
             },
             "other": ["{0}", "{0}"]
           }
         },
         "tobiishi": {
-          "legend": ["Length", "Length"],
-          "heading": ["Lengths", "Lengths"],
+          "legend": ["長度", "Length"],
+          "heading": ["長度", "Lengths"],
           "word": {
             "by": 0,
             "is": {
-              "3": ["Short", "Short"],
-              "6": ["Medium", "Medium"],
-              "9": ["Long", "Long"]
+              "3": ["短", "Short"],
+              "6": ["中", "Medium"],
+              "9": ["長", "Long"]
             },
             "other": ["{0}", "{0}"]
           }
         },
         "meikyuu": {
-          "legend": ["Size", "Size"],
-          "heading": ["Sizes", "Sizes"],
+          "legend": ["大小", "Size"],
+          "heading": ["大小", "Sizes"],
           "word": {
             "by": 0,
             "is": {
-              "1": ["Small", "Small"],
-              "2": ["Medium", "Medium"],
-              "3": ["Large", "Large"],
-              "4": ["Huge", "Huge"],
-              "5": ["Colossal", "Colossal"],
-              "609": ["Tall 6×9", "Tall 6×9"],
-              "812": ["Tall 8×12", "Tall 8×12"],
-              "1015": ["Tall 10×15", "Tall 10×15"],
-              "1218": ["Tall 12×18", "Tall 12×18"],
-              "1624": ["Tall 16×24", "Tall 16×24"],
-              "2030": ["Tall 20×30", "Tall 20×30"],
-              "6496": ["Colossal tall 64×96", "Colossal tall 64×96"],
-              "7001": ["Small cube", "Small cube"],
-              "7002": ["Medium cube", "Medium cube"],
-              "7003": ["Large cube", "Large cube"],
-              "7004": ["Huge cube", "Huge cube"],
-              "7005": ["Colossal cube", "Colossal cube"],
-              "7011": ["Small sphere", "Small sphere"],
-              "7012": ["Medium sphere", "Medium sphere"],
-              "7013": ["Large sphere", "Large sphere"],
-              "7014": ["Huge sphere", "Huge sphere"],
-              "7015": ["Colossal sphere", "Colossal sphere"],
-              "7021": ["Small octahedron", "Small octahedron"],
-              "7022": ["Medium octahedron", "Medium octahedron"],
-              "7023": ["Large octahedron", "Large octahedron"],
-              "7024": ["Huge octahedron", "Huge octahedron"],
-              "7025": ["Colossal octahedron", "Colossal octahedron"],
-              "7031": ["Small icosahedron", "Small icosahedron"],
-              "7032": ["Medium icosahedron", "Medium icosahedron"],
-              "7033": ["Large icosahedron", "Large icosahedron"],
-              "7034": ["Huge icosahedron", "Huge icosahedron"],
-              "7035": ["Colossal icosahedron", "Colossal icosahedron"],
-              "7041": ["Small tetrahedron", "Small tetrahedron"],
-              "7042": ["Medium tetrahedron", "Medium tetrahedron"],
-              "7043": ["Large tetrahedron", "Large tetrahedron"],
-              "7044": ["Huge tetrahedron", "Huge tetrahedron"],
-              "7045": ["Colossal tetrahedron", "Colossal tetrahedron"],
-              "7051": ["Small triangular prism", "Small triangular prism"],
-              "7052": ["Medium triangular prism", "Medium triangular prism"],
-              "7053": ["Large triangular prism", "Large triangular prism"],
-              "7054": ["Huge triangular prism", "Huge triangular prism"],
-              "7055": ["Colossal triangular prism", "Colossal triangular prism"],
-              "7061": ["Small trapezohedron", "Small trapezohedron"],
-              "7062": ["Medium trapezohedron", "Medium trapezohedron"],
-              "7063": ["Large trapezohedron", "Large trapezohedron"],
-              "7064": ["Huge trapezohedron", "Huge trapezohedron"],
-              "7065": ["Colossal trapezohedron", "Colossal trapezohedron"],
-              "7071": ["Small dodecahedron", "Small dodecahedron"],
-              "7072": ["Medium dodecahedron", "Medium dodecahedron"],
-              "7073": ["Large dodecahedron", "Large dodecahedron"],
-              "7074": ["Huge dodecahedron", "Huge dodecahedron"],
-              "7075": ["Colossal dodecahedron", "Colossal dodecahedron"],
-              "7081": ["Small rhombic dodecahedron", "Small rhombic dodecahedron"],
-              "7082": ["Medium rhombic dodecahedron", "Medium rhombic dodecahedron"],
-              "7083": ["Large rhombic dodecahedron", "Large rhombic dodecahedron"],
-              "7084": ["Huge rhombic dodecahedron", "Huge rhombic dodecahedron"],
-              "7085": ["Colossal rhombic dodecahedron", "Colossal rhombic dodecahedron"],
-              "7091": ["Small bipyramid", "Small bipyramid"],
-              "7092": ["Medium bipyramid", "Medium bipyramid"],
-              "7093": ["Large bipyramid", "Large bipyramid"],
-              "7094": ["Huge bipyramid", "Huge bipyramid"],
-              "7095": ["Colossal bipyramid", "Colossal bipyramid"],
-              "7101": ["Small icositetrahedron", "Small icositetrahedron"],
-              "7102": ["Medium icositetrahedron", "Medium icositetrahedron"],
-              "7103": ["Large icositetrahedron", "Large icositetrahedron"],
-              "7104": ["Huge icositetrahedron", "Huge icositetrahedron"],
-              "7105": ["Colossal icositetrahedron", "Colossal icositetrahedron"],
-              "7111": ["Small triacontahedron", "Small triacontahedron"],
-              "7112": ["Medium triacontahedron", "Medium triacontahedron"],
-              "7113": ["Large triacontahedron", "Large triacontahedron"],
-              "7114": ["Huge triacontahedron", "Huge triacontahedron"],
-              "7115": ["Colossal triacontahedron", "Colossal triacontahedron"],
-              "7121": ["Small box", "Small box"],
-              "7122": ["Medium box", "Medium box"],
-              "7123": ["Large box", "Large box"],
-              "7124": ["Huge box", "Huge box"],
-              "7125": ["Colossal box", "Colossal box"],
-              "7131": ["Small cross", "Small cross"],
-              "7132": ["Medium cross", "Medium cross"],
-              "7133": ["Large cross", "Large cross"],
-              "7134": ["Huge cross", "Huge cross"],
-              "7135": ["Colossal cross", "Colossal cross"],
-              "7141": ["Small ring", "Small ring"],
-              "7142": ["Medium ring", "Medium ring"],
-              "7143": ["Large ring", "Large ring"],
-              "7144": ["Huge ring", "Huge ring"],
-              "7145": ["Colossal ring", "Colossal ring"],
-              "7151": ["Small torus", "Small torus"],
-              "7152": ["Medium torus", "Medium torus"],
-              "7153": ["Large torus", "Large torus"],
-              "7154": ["Huge torus", "Huge torus"],
-              "7155": ["Colossal torus", "Colossal torus"],
-              "7161": ["Small star", "Small star"],
-              "7162": ["Medium star", "Medium star"],
-              "7163": ["Large star", "Large star"],
-              "7164": ["Huge star", "Huge star"],
-              "7165": ["Colossal star", "Colossal star"],
-              "7171": ["Small heart", "Small heart"],
-              "7172": ["Medium heart", "Medium heart"],
-              "7173": ["Large heart", "Large heart"],
-              "7174": ["Huge heart", "Huge heart"],
-              "7175": ["Colossal heart", "Colossal heart"]
+              "1": ["小", "Small"],
+              "2": ["中", "Medium"],
+              "3": ["大", "Large"],
+              "4": ["特大", "Huge"],
+              "5": ["巨大", "Colossal"],
+              "609": ["直式 6×9", "Tall 6×9"],
+              "812": ["直式 8×12", "Tall 8×12"],
+              "1015": ["直式 10×15", "Tall 10×15"],
+              "1218": ["直式 12×18", "Tall 12×18"],
+              "1624": ["直式 16×24", "Tall 16×24"],
+              "2030": ["直式 20×30", "Tall 20×30"],
+              "6496": ["巨大直式 64×96", "Colossal tall 64×96"],
+              "7001": ["小立方體", "Small cube"],
+              "7002": ["中立方體", "Medium cube"],
+              "7003": ["大立方體", "Large cube"],
+              "7004": ["特大立方體", "Huge cube"],
+              "7005": ["巨大立方體", "Colossal cube"],
+              "7011": ["小球體", "Small sphere"],
+              "7012": ["中球體", "Medium sphere"],
+              "7013": ["大球體", "Large sphere"],
+              "7014": ["特大球體", "Huge sphere"],
+              "7015": ["巨大球體", "Colossal sphere"],
+              "7021": ["小八面體", "Small octahedron"],
+              "7022": ["中八面體", "Medium octahedron"],
+              "7023": ["大八面體", "Large octahedron"],
+              "7024": ["特大八面體", "Huge octahedron"],
+              "7025": ["巨大八面體", "Colossal octahedron"],
+              "7031": ["小二十面體", "Small icosahedron"],
+              "7032": ["中二十面體", "Medium icosahedron"],
+              "7033": ["大二十面體", "Large icosahedron"],
+              "7034": ["特大二十面體", "Huge icosahedron"],
+              "7035": ["巨大二十面體", "Colossal icosahedron"],
+              "7041": ["小四面體", "Small tetrahedron"],
+              "7042": ["中四面體", "Medium tetrahedron"],
+              "7043": ["大四面體", "Large tetrahedron"],
+              "7044": ["特大四面體", "Huge tetrahedron"],
+              "7045": ["巨大四面體", "Colossal tetrahedron"],
+              "7051": ["小三角柱", "Small triangular prism"],
+              "7052": ["中三角柱", "Medium triangular prism"],
+              "7053": ["大三角柱", "Large triangular prism"],
+              "7054": ["特大三角柱", "Huge triangular prism"],
+              "7055": ["巨大三角柱", "Colossal triangular prism"],
+              "7061": ["小偏方面體", "Small trapezohedron"],
+              "7062": ["中偏方面體", "Medium trapezohedron"],
+              "7063": ["大偏方面體", "Large trapezohedron"],
+              "7064": ["特大偏方面體", "Huge trapezohedron"],
+              "7065": ["巨大偏方面體", "Colossal trapezohedron"],
+              "7071": ["小十二面體", "Small dodecahedron"],
+              "7072": ["中十二面體", "Medium dodecahedron"],
+              "7073": ["大十二面體", "Large dodecahedron"],
+              "7074": ["特大十二面體", "Huge dodecahedron"],
+              "7075": ["巨大十二面體", "Colossal dodecahedron"],
+              "7081": ["小菱形十二面體", "Small rhombic dodecahedron"],
+              "7082": ["中菱形十二面體", "Medium rhombic dodecahedron"],
+              "7083": ["大菱形十二面體", "Large rhombic dodecahedron"],
+              "7084": ["特大菱形十二面體", "Huge rhombic dodecahedron"],
+              "7085": ["巨大菱形十二面體", "Colossal rhombic dodecahedron"],
+              "7091": ["小雙錐", "Small bipyramid"],
+              "7092": ["中雙錐", "Medium bipyramid"],
+              "7093": ["大雙錐", "Large bipyramid"],
+              "7094": ["特大雙錐", "Huge bipyramid"],
+              "7095": ["巨大雙錐", "Colossal bipyramid"],
+              "7101": ["小二十四面體", "Small icositetrahedron"],
+              "7102": ["中二十四面體", "Medium icositetrahedron"],
+              "7103": ["大二十四面體", "Large icositetrahedron"],
+              "7104": ["特大二十四面體", "Huge icositetrahedron"],
+              "7105": ["巨大二十四面體", "Colossal icositetrahedron"],
+              "7111": ["小三十面體", "Small triacontahedron"],
+              "7112": ["中三十面體", "Medium triacontahedron"],
+              "7113": ["大三十面體", "Large triacontahedron"],
+              "7114": ["特大三十面體", "Huge triacontahedron"],
+              "7115": ["巨大三十面體", "Colossal triacontahedron"],
+              "7121": ["小長方體", "Small box"],
+              "7122": ["中長方體", "Medium box"],
+              "7123": ["大長方體", "Large box"],
+              "7124": ["特大長方體", "Huge box"],
+              "7125": ["巨大長方體", "Colossal box"],
+              "7131": ["小十字", "Small cross"],
+              "7132": ["中十字", "Medium cross"],
+              "7133": ["大十字", "Large cross"],
+              "7134": ["特大十字", "Huge cross"],
+              "7135": ["巨大十字", "Colossal cross"],
+              "7141": ["小環", "Small ring"],
+              "7142": ["中環", "Medium ring"],
+              "7143": ["大環", "Large ring"],
+              "7144": ["特大環", "Huge ring"],
+              "7145": ["巨大環", "Colossal ring"],
+              "7151": ["小環面", "Small torus"],
+              "7152": ["中環面", "Medium torus"],
+              "7153": ["大環面", "Large torus"],
+              "7154": ["特大環面", "Huge torus"],
+              "7155": ["巨大環面", "Colossal torus"],
+              "7161": ["小星形", "Small star"],
+              "7162": ["中星形", "Medium star"],
+              "7163": ["大星形", "Large star"],
+              "7164": ["特大星形", "Huge star"],
+              "7165": ["巨大星形", "Colossal star"],
+              "7171": ["小愛心", "Small heart"],
+              "7172": ["中愛心", "Medium heart"],
+              "7173": ["大愛心", "Large heart"],
+              "7174": ["特大愛心", "Huge heart"],
+              "7175": ["巨大愛心", "Colossal heart"]
             },
             "other": ["{0}", "{0}"]
           }
         },
         "solitaire": {
-          "legend": ["Draw", "Draw"],
-          "heading": ["Draws", "Draws"],
-          "word": ["draw {0}", "draw {0}"]
+          "legend": ["翻牌", "Draw"],
+          "heading": ["翻牌", "Draws"],
+          "word": ["每次翻 {0} 張", "draw {0}"]
         },
         "freecell": {
-          "legend": ["Free cells", "Free cells"],
-          "heading": ["Free cells", "Free cells"],
+          "legend": ["空格", "Free cells"],
+          "heading": ["空格", "Free cells"],
           "word": {
             "by": 0,
             "is": {
-              "1": ["1 cell", "1 cell"]
+              "1": ["1 個空格", "1 cell"]
             },
-            "other": ["{0} cells", "{0} cells"]
+            "other": ["{0} 個空格", "{0} cells"]
           }
         },
         "spider": {
-          "legend": ["Suits", "Suits"],
-          "heading": ["Suits", "Suits"],
+          "legend": ["花色", "Suits"],
+          "heading": ["花色", "Suits"],
           "word": {
             "by": 0,
             "is": {
-              "1": ["1 suit", "1 suit"]
+              "1": ["1 種花色", "1 suit"]
             },
-            "other": ["{0} suits", "{0} suits"]
+            "other": ["{0} 種花色", "{0} suits"]
           }
         }
       },
       "checkAllowance": {
         "by": 0,
         "is": {
-          "1": ["One Check or Show, so spend it well. Running out takes them away; the puzzle goes on.", "One Check or Show, so spend it well. Running out takes them away; the puzzle goes on."],
-          "3": ["Three Checks or Shows between them. Running out takes them away; the puzzle goes on.", "Three Checks or Shows between them. Running out takes them away; the puzzle goes on."],
-          "null": ["Check and Show as often as you like: Check says how many cells are wrong, Show marks which.", "Check and Show as often as you like: Check says how many cells are wrong, Show marks which."]
+          "1": ["只有一次「檢查」或「顯示」，要好好把握。用完就沒有了；謎題還是可以繼續玩。", "One Check or Show, so spend it well. Running out takes them away; the puzzle goes on."],
+          "3": ["「檢查」和「顯示」合計三次。用完就沒有了；謎題還是可以繼續玩。", "Three Checks or Shows between them. Running out takes them away; the puzzle goes on."],
+          "null": ["「檢查」和「顯示」想用幾次都可以：「檢查」會告訴你有幾格錯了，「顯示」會標出是哪幾格。", "Check and Show as often as you like: Check says how many cells are wrong, Show marks which."]
         },
-        "other": ["{0} Checks or Shows between them. Running out takes them away; the puzzle goes on.", "{0} Checks or Shows between them. Running out takes them away; the puzzle goes on."]
+        "other": ["「檢查」和「顯示」合計 {0} 次。用完就沒有了；謎題還是可以繼續玩。", "{0} Checks or Shows between them. Running out takes them away; the puzzle goes on."]
       },
       "jiraiLevelBlurbs": {
-        "easy": ["About one square in eight is a mine.", "About one square in eight is a mine."],
-        "medium": ["About one square in six is a mine.", "About one square in six is a mine."],
-        "hard": ["About one square in five is a mine: closer to the expert board of the classic game.", "About one square in five is a mine: closer to the expert board of the classic game."],
-        "extra-hard": ["One square in four is a mine: thicker than the expert board of the classic game, and still never a guess.", "One square in four is a mine: thicker than the expert board of the classic game, and still never a guess."]
+        "easy": ["大約每 8 格有 1 顆地雷。", "About one square in eight is a mine."],
+        "medium": ["大約每 6 格有 1 顆地雷。", "About one square in six is a mine."],
+        "hard": ["大約每 5 格有 1 顆地雷：更接近經典遊戲的專家級棋盤。", "About one square in five is a mine: closer to the expert board of the classic game."],
+        "extra-hard": ["每 4 格就有 1 顆地雷：比經典遊戲的專家級棋盤更密，而且依然不用靠猜。", "One square in four is a mine: thicker than the expert board of the classic game, and still never a guess."]
       },
       "jiraiGridDisplay": {
         "square": {
-          "blurb": ["The classic count: every square counts the mines in the eight squares round it, corners included.", "The classic count: every square counts the mines in the eight squares round it, corners included."]
+          "blurb": ["經典算法：每一格會數出周圍八格的地雷數，包括四個角落。", "The classic count: every square counts the mines in the eight squares round it, corners included."]
         },
         "orthogonal": {
-          "blurb": ["Every square counts only the four beside it: above, below, left and right.", "Every square counts only the four beside it: above, below, left and right."]
+          "blurb": ["每一格只數旁邊的四格：上、下、左、右。", "Every square counts only the four beside it: above, below, left and right."]
         },
         "hex": {
-          "blurb": ["The squares are hexagons, and each counts the six that touch it.", "The squares are hexagons, and each counts the six that touch it."]
+          "blurb": ["格子是六邊形，每一格會數出與它相接的六格。", "The squares are hexagons, and each counts the six that touch it."]
         },
         "wrap": {
-          "blurb": ["The edges join: the left edge meets the right and the top meets the bottom, so no square is on the edge.", "The edges join: the left edge meets the right and the top meets the bottom, so no square is on the edge."]
+          "blurb": ["邊緣相連：左邊接右邊，上邊接下邊，所以沒有格子位在邊緣。", "The edges join: the left edge meets the right and the top meets the bottom, so no square is on the edge."]
         }
       }
     }

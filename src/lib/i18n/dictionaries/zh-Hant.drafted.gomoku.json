@@ -1,19 +1,19 @@
 {
   "phrases": {
-    "gomoku.seatOne": { "text": "Player 1", "back": "Player 1", "ask": "Awaiting translation." },
-    "gomoku.seatTwo": { "text": "Player 2", "back": "Player 2", "ask": "Awaiting translation." },
-    "gomoku.playerNumber": { "text": "Player {number}", "back": "Player {number}", "ask": "Awaiting translation." },
-    "gomoku.obstacleNone": { "text": "Every intersection is playable.", "back": "Every intersection is playable.", "ask": "Awaiting translation." },
-    "gomoku.obstacleHoshi": { "text": "The star points are sealed off. Tengen, at the centre, stays open.", "back": "The star points are sealed off. Tengen, at the centre, stays open.", "ask": "Awaiting translation." },
-    "gomoku.drawNone": { "text": "No limit. The game ends when somebody wins or the board fills.", "back": "No limit. The game ends when somebody wins or the board fills.", "ask": "Awaiting translation." },
-    "gomoku.drawHalf": { "text": "A draw once half as many moves as the board has points have been played with nobody winning.", "back": "A draw once half as many moves as the board has points have been played with nobody winning.", "ask": "Awaiting translation." },
-    "gomoku.drawThreeQuarters": { "text": "A draw once three quarters as many moves as the board has points have been played with nobody winning.", "back": "A draw once three quarters as many moves as the board has points have been played with nobody winning.", "ask": "Awaiting translation." },
-    "gomoku.cells": { "text": "{count} cells", "back": "{count} cells", "ask": "Awaiting translation." },
-    "gomoku.hexagon": { "text": "a hexagon of {count} cells", "back": "a hexagon of {count} cells", "ask": "Awaiting translation." },
-    "gomoku.hexagram": { "text": "a hexagram of {count} cells", "back": "a hexagram of {count} cells", "ask": "Awaiting translation." },
-    "gomoku.squareA": { "text": "a {size}×{size} board", "back": "a {size}×{size} board", "ask": "Awaiting translation." },
-    "gomoku.squareAn": { "text": "an {size}×{size} board", "back": "an {size}×{size} board", "ask": "Awaiting translation." },
-    "gomoku.shelfGuests": { "text": "{games} from other families", "back": "{games} from other families", "ask": "Awaiting translation." },
-    "gomoku.shelfBoth": { "text": "{games}, and {guests} from other families", "back": "{games}, and {guests} from other families", "ask": "Awaiting translation." }
+    "gomoku.seatOne": { "text": "玩家 1", "back": "Player 1", "review": { "by": "agent", "on": "2026-12-15" } },
+    "gomoku.seatTwo": { "text": "玩家 2", "back": "Player 2", "review": { "by": "agent", "on": "2026-12-15" } },
+    "gomoku.playerNumber": { "text": "玩家 {number}", "back": "Player {number}", "review": { "by": "agent", "on": "2026-12-15" } },
+    "gomoku.obstacleNone": { "text": "每個交叉點都可以下。", "back": "Every intersection is playable.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "gomoku.obstacleHoshi": { "text": "星位被封住。中心的 tengen 保持開放。", "back": "The star points are sealed off. Tengen, at the centre, stays open.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "gomoku.drawNone": { "text": "沒有限制。有人獲勝或棋盤下滿時，遊戲就結束。", "back": "No limit. The game ends when somebody wins or the board fills.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "gomoku.drawHalf": { "text": "下了棋盤點數一半的步數仍沒有人獲勝，就是和局。", "back": "A draw once half as many moves as the board has points have been played with nobody winning.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "gomoku.drawThreeQuarters": { "text": "下了棋盤點數四分之三的步數仍沒有人獲勝，就是和局。", "back": "A draw once three quarters as many moves as the board has points have been played with nobody winning.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "gomoku.cells": { "text": "{count} 格", "back": "{count} cells", "review": { "by": "agent", "on": "2026-12-15" } },
+    "gomoku.hexagon": { "text": "{count} 格的六邊形", "back": "a hexagon of {count} cells", "review": { "by": "agent", "on": "2026-12-15" } },
+    "gomoku.hexagram": { "text": "{count} 格的六角星形", "back": "a hexagram of {count} cells", "review": { "by": "agent", "on": "2026-12-15" } },
+    "gomoku.squareA": { "text": "{size}×{size} 的棋盤", "back": "a {size}×{size} board", "review": { "by": "agent", "on": "2026-12-15" } },
+    "gomoku.squareAn": { "text": "{size}×{size} 的棋盤", "back": "an {size}×{size} board", "review": { "by": "agent", "on": "2026-12-15" } },
+    "gomoku.shelfGuests": { "text": "{games}，來自其他類別", "back": "{games} from other categories", "review": { "by": "agent", "on": "2026-12-15" } },
+    "gomoku.shelfBoth": { "text": "{games}，另有 {guests} 來自其他類別", "back": "{games}, and {guests} from other categories", "review": { "by": "agent", "on": "2026-12-15" } }
   }
 }

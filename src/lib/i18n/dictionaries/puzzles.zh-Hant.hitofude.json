@@ -3,17 +3,17 @@
     "copy": {
       "hitofude": {
         "label": ["Hitofude", "Hitofude"],
-        "tagline": ["Draw one line through every square, passing the numbers in order.", "Draw one line through every square, passing the numbers in order."],
-        "inspiredBy": ["the one-line number path puzzle", "the one-line number path puzzle"],
-        "origin": ["A route that visits every point of a board exactly once is called a Hamiltonian path, after the Irish mathematician William Rowan Hamilton, who made a game of one in 1857. Drawn through a grid with its stops numbered, it has become a favourite puzzle of the day. 一筆 means one stroke of the brush: the line is never lifted. The boards here are made by our own code, a new one from every seed.", "A route that visits every point of a board exactly once is called a Hamiltonian path, after the Irish mathematician William Rowan Hamilton, who made a game of one in 1857. Drawn through a grid with its stops numbered, it has become a favourite puzzle of the day. 一筆 means one stroke of the brush: the line is never lifted. The boards here are made by our own code, a new one from every seed."],
+        "tagline": ["畫一條線穿過每一格，並依序經過各個數字。", "Draw one line through every square, passing the numbers in order."],
+        "inspiredBy": ["一筆畫數字路徑謎題", "the one-line number path puzzle"],
+        "origin": ["一條剛好經過棋盤上每一個點一次的路線，稱為哈密頓路徑，名稱來自愛爾蘭數學家 William Rowan Hamilton，他在 1857 年把它做成一種遊戲。把它畫在格子裡，並標上要經過的順序數字，就成了現在人人喜愛的每日謎題。一筆的意思是一筆畫：線永遠不會離開紙面。這裡的棋盤由我們自己的程式製作，每個種子都會產生一個新的。", "A route that visits every point of a board exactly once is called a Hamiltonian path, after the Irish mathematician William Rowan Hamilton, who made a game of one in 1857. Drawn through a grid with its stops numbered, it has become a favourite puzzle of the day. 一筆 means one stroke of the brush: the line is never lifted. The boards here are made by our own code, a new one from every seed."],
         "rules": [
-          ["Draw one line from the square numbered 1 to the highest number, moving up, down, left or right, one square at a time.", "Draw one line from the square numbered 1 to the highest number, moving up, down, left or right, one square at a time."],
-          ["The line must pass the numbers in order and go through every square exactly once. A number out of its turn stops the line.", "The line must pass the numbers in order and go through every square exactly once. A number out of its turn stops the line."],
-          ["Drag from the end of the line, or tap a square beside it. Drag back along the line, or tap a square on it, to take back what comes after.", "Drag from the end of the line, or tap a square beside it. Drag back along the line, or tap a square on it, to take back what comes after."],
-          ["Every board has exactly one answer. The clock starts on your first step and stops when the last square is filled. Check tells you how many squares are off the answer, never which.", "Every board has exactly one answer. The clock starts on your first step and stops when the last square is filled. Check tells you how many squares are off the answer, never which."]
+          ["畫一條線，從標著 1 的格子畫到最大的數字，每次往上、下、左或右移動一格。", "Draw one line from the square numbered 1 to the highest number, moving up, down, left or right, one square at a time."],
+          ["線必須依序經過各個數字，而且剛好經過每一格一次。數字不照順序出現，線就會停住。", "The line must pass the numbers in order and go through every square exactly once. A number out of its turn stops the line."],
+          ["從線的尾端開始拖曳，或點一下它旁邊的格子。沿著線往回拖曳，或點線上的一格，就能收回後面的部分。", "Drag from the end of the line, or tap a square beside it. Drag back along the line, or tap a square on it, to take back what comes after."],
+          ["每個棋盤都只有一個答案。計時從你的第一步開始，到最後一格填滿時停止。「檢查」會告訴你有幾格和答案不符，但不會告訴你是哪幾格。", "Every board has exactly one answer. The clock starts on your first step and stops when the last square is filled. Check tells you how many squares are off the answer, never which."]
         ],
-        "board": ["6×6 is the usual size. 5×5 is quick; 7×7 and 8×8 are longer. At every size there are three levels: easy gives plenty of numbers, and hard only the ones the one answer needs.", "6×6 is the usual size. 5×5 is quick; 7×7 and 8×8 are longer. At every size there are three levels: easy gives plenty of numbers, and hard only the ones the one answer needs."],
-        "ask": "Awaiting translation."
+        "board": ["6×6 是常見的大小。5×5 很快；7×7 和 8×8 比較久。每種大小都有三個難度：簡單給出很多數字，困難則只給唯一答案所需要的那些。", "6×6 is the usual size. 5×5 is quick; 7×7 and 8×8 are longer. At every size there are three levels: easy gives plenty of numbers, and hard only the ones the one answer needs."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       }
     }
   }

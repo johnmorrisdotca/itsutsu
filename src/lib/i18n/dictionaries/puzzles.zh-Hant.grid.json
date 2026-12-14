@@ -2,88 +2,88 @@
   "puzzles": {
     "tables": {
       "bridges": {
-        "howTo": ["Tap an island, then one in line with it: once for a bridge, twice for two, three times to clear. Or drag between them.", "Tap an island, then one in line with it: once for a bridge, twice for two, three times to clear. Or drag between them."],
-        "chosen": ["Now tap an island in line with it, across or down.", "Now tap an island in line with it, across or down."],
-        "crossing": ["That bridge would cross another. Take the other one away first.", "That bridge would cross another. Take the other one away first."],
-        "allNumbers": ["Every island has its number, and it is not the answer yet: are they all joined into one?", "Every island has its number, and it is not the answer yet: are they all joined into one?"]
+        "howTo": ["點一下一座島，再點與它在同一直線上的另一座：點一次架一座橋，點兩次架兩座，點三次就清除。也可以在它們之間拖曳。", "Tap an island, then one in line with it: once for a bridge, twice for two, three times to clear. Or drag between them."],
+        "chosen": ["現在點與它在同一直線上的島，橫向或直向都可以。", "Now tap an island in line with it, across or down."],
+        "crossing": ["那座橋會跨過另一座橋。請先把另一座拆掉。", "That bridge would cross another. Take the other one away first."],
+        "allNumbers": ["每座島都達到它的數字了，但還不是答案：它們是不是全部連成一體了？", "Every island has its number, and it is not the answer yet: are they all joined into one?"]
       },
       "bridgesCells": {
-        ".": ["cleared", "cleared"],
-        "-": ["one bridge across", "one bridge across"],
-        "=": ["two bridges across", "two bridges across"],
-        "|": ["one bridge down", "one bridge down"],
-        "H": ["two bridges down", "two bridges down"]
+        ".": ["已清除", "cleared"],
+        "-": ["橫向一座橋", "one bridge across"],
+        "=": ["橫向兩座橋", "two bridges across"],
+        "|": ["直向一座橋", "one bridge down"],
+        "H": ["直向兩座橋", "two bridges down"]
       },
       "picture": {
-        "howTo": ["Tap to shade, again for ✕, again to clear. Drag along a row or column to do the same to every square like the first.", "Tap to shade, again for ✕, again to clear. Drag along a row or column to do the same to every square like the first."],
-        "howToMark": ["Tap to mark ✕, again to shade, again to clear. Drag along a row or column to do the same to every square like the first.", "Tap to mark ✕, again to shade, again to clear. Drag along a row or column to do the same to every square like the first."],
+        "howTo": ["點一下塗黑，再點一下標 ✕，再點一下就清除。沿著一列或一行拖曳，就會對與第一格相同的每一格做同樣的操作。", "Tap to shade, again for ✕, again to clear. Drag along a row or column to do the same to every square like the first."],
+        "howToMark": ["點一下標 ✕，再點一下塗黑，再點一下就清除。沿著一列或一行拖曳，就會對與第一格相同的每一格做同樣的操作。", "Tap to mark ✕, again to shade, again to clear. Drag along a row or column to do the same to every square like the first."],
         "pens": {
-          "shade": ["Shade", "Shade"],
-          "mark": ["Mark ✕", "Mark ✕"]
+          "shade": ["塗黑", "Shade"],
+          "mark": ["標 ✕", "Mark ✕"]
         },
-        "pensLabel": ["First tap", "First tap"]
+        "pensLabel": ["第一下點擊", "First tap"]
       },
       "pictureCells": {
-        ".": ["cleared", "cleared"],
-        "#": ["shaded", "shaded"],
-        "x": ["marked empty", "marked empty"]
+        ".": ["已清除", "cleared"],
+        "#": ["已塗黑", "shaded"],
+        "x": ["已標為空白", "marked empty"]
       },
       "pencil": {
         "shikaku": {
-          "howTo": ["Tap one corner of a rectangle, then the opposite corner.", "Tap one corner of a rectangle, then the opposite corner."],
-          "corner": ["Now tap the opposite corner.", "Now tap the opposite corner."],
-          "step": ["a rectangle", "a rectangle"]
+          "howTo": ["點一下長方形的一個角，再點對角。", "Tap one corner of a rectangle, then the opposite corner."],
+          "corner": ["現在點對角。", "Now tap the opposite corner."],
+          "step": ["一個長方形", "a rectangle"]
         },
         "akari": {
-          "howTo": ["Tap a white square to put a bulb in it.", "Tap a white square to put a bulb in it."],
-          "step": ["a bulb", "a bulb"]
+          "howTo": ["點一下白色格子，就放上燈泡。", "Tap a white square to put a bulb in it."],
+          "step": ["一個燈泡", "a bulb"]
         },
         "loop": {
-          "howTo": ["Tap a line between two dots to draw it.", "Tap a line between two dots to draw it."],
-          "step": ["a line", "a line"]
+          "howTo": ["點一下兩個圓點之間的線，就畫上它。", "Tap a line between two dots to draw it."],
+          "step": ["一條線", "a line"]
         },
         "hitori": {
-          "howTo": ["Tap a square to shade it.", "Tap a square to shade it."],
-          "step": ["shaded", "shaded"]
+          "howTo": ["點一下格子，就塗黑它。", "Tap a square to shade it."],
+          "step": ["已塗黑", "shaded"]
         },
         "regions": {
-          "howTo": ["Tap a cell, then a number.", "Tap a cell, then a number."]
+          "howTo": ["點一下格子，再點一個數字。", "Tap a cell, then a number."]
         },
         "crossSums": {
-          "howTo": ["Tap a white cell, then a digit.", "Tap a white cell, then a digit."]
+          "howTo": ["點一下白色格子，再點一個數字。", "Tap a white cell, then a digit."]
         }
       },
       "jirai": {
-        "howTo": ["Tap a square to uncover it. Press and hold, or turn on Flag, to flag a mine.", "Tap a square to uncover it. Press and hold, or turn on Flag, to flag a mine."],
-        "flagging": ["Flag is on: tap a square to flag it, and again to take the flag off.", "Flag is on: tap a square to flag it, and again to take the flag off."],
-        "label": ["Jirai board, {0} by {0}. Tap a square to uncover it; press and hold, or right-click, to flag it.", "Jirai board, {0} by {0}. Tap a square to uncover it; press and hold, or right-click, to flag it."],
+        "howTo": ["點一下格子就翻開它。長按，或打開「旗標」，就能插旗標示地雷。", "Tap a square to uncover it. Press and hold, or turn on Flag, to flag a mine."],
+        "flagging": ["「旗標」已開啟：點一下格子就插旗，再點一下就拿掉旗子。", "Flag is on: tap a square to flag it, and again to take the flag off."],
+        "label": ["Jirai 棋盤，{0}×{0}。點一下格子就翻開它；長按，或按右鍵，就能插旗。", "Jirai board, {0} by {0}. Tap a square to uncover it; press and hold, or right-click, to flag it."],
         "minesLeft": {
           "by": 0,
           "is": {
             "1": {
               "by": 1,
               "is": {
-                "0": ["1 mine left", "1 mine left"],
-                "1": ["1 mine left · 1 mistake", "1 mine left · 1 mistake"]
+                "0": ["剩 1 顆地雷", "1 mine left"],
+                "1": ["剩 1 顆地雷 · 1 次失誤", "1 mine left · 1 mistake"]
               },
-              "other": ["1 mine left · {1} mistakes", "1 mine left · {1} mistakes"]
+              "other": ["剩 1 顆地雷 · {1} 次失誤", "1 mine left · {1} mistakes"]
             }
           },
           "other": {
             "by": 1,
             "is": {
-              "0": ["{0} mines left", "{0} mines left"],
-              "1": ["{0} mines left · 1 mistake", "{0} mines left · 1 mistake"]
+              "0": ["剩 {0} 顆地雷", "{0} mines left"],
+              "1": ["剩 {0} 顆地雷 · 1 次失誤", "{0} mines left · 1 mistake"]
             },
-            "other": ["{0} mines left · {1} mistakes", "{0} mines left · {1} mistakes"]
+            "other": ["剩 {0} 顆地雷 · {1} 次失誤", "{0} mines left · {1} mistakes"]
           }
         },
         "boom": {
           "by": 0,
           "is": {
-            "1": ["That was a mine. It is flagged where it lies, and counted as a mistake.", "That was a mine. It is flagged where it lies, and counted as a mistake."]
+            "1": ["那是一顆地雷。它會直接在原處插旗，並算作一次失誤。", "That was a mine. It is flagged where it lies, and counted as a mistake."]
           },
-          "other": ["{0} mines. They are flagged where they lie, and counted as mistakes.", "{0} mines. They are flagged where they lie, and counted as mistakes."]
+          "other": ["{0} 顆地雷。它們會直接在原處插旗，並算作失誤。", "{0} mines. They are flagged where they lie, and counted as mistakes."]
         }
       }
     }

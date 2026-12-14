@@ -1,7 +1,7 @@
 {
   "phrases": {
-    "handicapoffer.already": { "text": "Already a rule of {game} for {colour}.", "back": "Already a rule of {game} for {colour}.", "ask": "Awaiting translation." },
-    "handicapoffer.twoStones": { "text": "Only in a game that places two stones a turn.", "back": "Only in a game that places two stones a turn.", "ask": "Awaiting translation." },
-    "handicapoffer.captures": { "text": "Only in a game with captures.", "back": "Only in a game with captures.", "ask": "Awaiting translation." }
+    "handicapoffer.already": { "text": "這已經是 {game} 中{colour}的規則了。", "back": "Already a rule of {game} for {colour}.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "handicapoffer.twoStones": { "text": "只適用於每回合下兩顆棋子的遊戲。", "back": "Only in a game that places two stones a turn.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "handicapoffer.captures": { "text": "只適用於有吃子的遊戲。", "back": "Only in a game with captures.", "review": { "by": "agent", "on": "2026-12-15" } }
   }
 }

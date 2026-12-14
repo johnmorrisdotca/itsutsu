@@ -1,44 +1,44 @@
 {
   "outlooks": {
     "won": {
-      "label": ["Won", "Won"],
-      "detail": ["Five in a row. The game is over.", "Five in a row. The game is over."],
-      "ask": "Awaiting translation."
+      "label": ["獲勝", "Won"],
+      "detail": ["連成五子，對局結束。", "Five in a row. The game is over."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winning": {
-      "label": ["You can force a win", "You can force a win"],
-      "detail": ["There is a line here the other side cannot stop. Do you see it?", "There is a line here the other side cannot stop. Do you see it?"],
-      "ask": "Awaiting translation."
+      "label": ["你能強制取勝", "You can force a win"],
+      "detail": ["這裡有一條對方擋不住的路線，你看出來了嗎？", "There is a line here the other side cannot stop. Do you see it?"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "ahead": {
-      "label": ["You have the initiative", "You have the initiative"],
-      "detail": ["Your threats are the ones being answered. Keep them coming.", "Your threats are the ones being answered. Keep them coming."],
-      "ask": "Awaiting translation."
+      "label": ["你掌握主動", "You have the initiative"],
+      "detail": ["對方一直在應付你的威脅，繼續施壓吧。", "Your threats are the ones being answered. Keep them coming."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "even": {
-      "label": ["Even", "Even"],
-      "detail": ["Nothing forced on the board yet.", "Nothing forced on the board yet."],
-      "ask": "Awaiting translation."
+      "label": ["勢均力敵", "Even"],
+      "detail": ["棋盤上還沒有強制的進攻。", "Nothing forced on the board yet."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "danger": {
-      "label": ["You must answer this", "You must answer this"],
-      "detail": ["There is a threat on the board. Deal with it or it becomes a five.", "There is a threat on the board. Deal with it or it becomes a five."],
-      "ask": "Awaiting translation."
+      "label": ["你必須應對這裡", "You must answer this"],
+      "detail": ["棋盤上有一個威脅。不處理的話，它就會變成五連。", "There is a threat on the board. Deal with it or it becomes a five."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "critical": {
-      "label": ["One move from losing", "One move from losing"],
-      "detail": ["Block now, in exactly the right place, or the next stone settles it.", "Block now, in exactly the right place, or the next stone settles it."],
-      "ask": "Awaiting translation."
+      "label": ["再一步就輸了", "One move from losing"],
+      "detail": ["現在就要在正確的位置擋住，否則下一顆棋子就分出勝負。", "Block now, in exactly the right place, or the next stone settles it."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "lost": {
-      "label": ["This is lost", "This is lost"],
-      "detail": ["Your opponent has a win you can no longer stop, if they find it.", "Your opponent has a win you can no longer stop, if they find it."],
-      "ask": "Awaiting translation."
+      "label": ["這局輸定了", "This is lost"],
+      "detail": ["對方有一條你再也擋不住的致勝路線，只要他們找得到。", "Your opponent has a win you can no longer stop, if they find it."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "fatalMove": {
-    "label": ["Losing move", "Losing move"],
-    "detail": ["This move handed the game away. It was still playable before it.", "This move handed the game away. It was still playable before it."],
-    "ask": "Awaiting translation."
+    "label": ["敗著", "Losing move"],
+    "detail": ["這一步把勝局拱手讓人。在這一步之前，局面還能繼續下。", "This move handed the game away. It was still playable before it."],
+    "review": { "by": "agent", "on": "2026-12-15" }
   }
 }
