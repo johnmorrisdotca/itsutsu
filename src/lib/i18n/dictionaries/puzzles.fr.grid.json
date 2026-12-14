@@ -2,88 +2,88 @@
   "puzzles": {
     "tables": {
       "bridges": {
-        "howTo": ["Tap an island, then one in line with it: once for a bridge, twice for two, three times to clear. Or drag between them.", "Tap an island, then one in line with it: once for a bridge, twice for two, three times to clear. Or drag between them."],
-        "chosen": ["Now tap an island in line with it, across or down.", "Now tap an island in line with it, across or down."],
-        "crossing": ["That bridge would cross another. Take the other one away first.", "That bridge would cross another. Take the other one away first."],
-        "allNumbers": ["Every island has its number, and it is not the answer yet: are they all joined into one?", "Every island has its number, and it is not the answer yet: are they all joined into one?"]
+        "howTo": ["Touchez une île, puis une autre alignée avec elle : une fois pour un pont, deux fois pour deux, trois fois pour effacer. Ou faites glisser de l’une à l’autre.", "Tap an island, then one in line with it: once for a bridge, twice for two, three times to clear. Or drag between them."],
+        "chosen": ["Touchez maintenant une île alignée avec elle, à l’horizontale ou à la verticale.", "Now tap an island in line with it, horizontally or vertically."],
+        "crossing": ["Ce pont croiserait un autre pont. Enlevez d’abord l’autre.", "That bridge would cross another. Take the other one away first."],
+        "allNumbers": ["Chaque île a son compte de ponts, mais ce n’est pas encore la solution : sont-elles toutes reliées en un seul groupe?", "Every island has its count of bridges, but it is not the answer yet: are they all joined into one group?"]
       },
       "bridgesCells": {
-        ".": ["cleared", "cleared"],
-        "-": ["one bridge across", "one bridge across"],
-        "=": ["two bridges across", "two bridges across"],
-        "|": ["one bridge down", "one bridge down"],
-        "H": ["two bridges down", "two bridges down"]
+        ".": ["effacée", "cleared"],
+        "-": ["un pont à l’horizontale", "one bridge across"],
+        "=": ["deux ponts à l’horizontale", "two bridges across"],
+        "|": ["un pont à la verticale", "one bridge down"],
+        "H": ["deux ponts à la verticale", "two bridges down"]
       },
       "picture": {
-        "howTo": ["Tap to shade, again for ✕, again to clear. Drag along a row or column to do the same to every square like the first.", "Tap to shade, again for ✕, again to clear. Drag along a row or column to do the same to every square like the first."],
-        "howToMark": ["Tap to mark ✕, again to shade, again to clear. Drag along a row or column to do the same to every square like the first.", "Tap to mark ✕, again to shade, again to clear. Drag along a row or column to do the same to every square like the first."],
+        "howTo": ["Touchez pour noircir, de nouveau pour ✕, de nouveau pour effacer. Faites glisser le long d’une rangée ou d’une colonne pour faire la même chose à chaque case semblable à la première.", "Tap to shade, again for ✕, again to clear. Drag along a row or column to do the same to every square like the first."],
+        "howToMark": ["Touchez pour marquer ✕, de nouveau pour noircir, de nouveau pour effacer. Faites glisser le long d’une rangée ou d’une colonne pour faire la même chose à chaque case semblable à la première.", "Tap to mark ✕, again to shade, again to clear. Drag along a row or column to do the same to every square like the first."],
         "pens": {
-          "shade": ["Shade", "Shade"],
-          "mark": ["Mark ✕", "Mark ✕"]
+          "shade": ["Noircir", "Shade"],
+          "mark": ["Marquer ✕", "Mark ✕"]
         },
-        "pensLabel": ["First tap", "First tap"]
+        "pensLabel": ["Premier toucher", "First tap"]
       },
       "pictureCells": {
-        ".": ["cleared", "cleared"],
-        "#": ["shaded", "shaded"],
-        "x": ["marked empty", "marked empty"]
+        ".": ["effacée", "cleared"],
+        "#": ["noircie", "shaded"],
+        "x": ["marquée vide", "marked empty"]
       },
       "pencil": {
         "shikaku": {
-          "howTo": ["Tap one corner of a rectangle, then the opposite corner.", "Tap one corner of a rectangle, then the opposite corner."],
-          "corner": ["Now tap the opposite corner.", "Now tap the opposite corner."],
-          "step": ["a rectangle", "a rectangle"]
+          "howTo": ["Touchez un coin d’un rectangle, puis le coin opposé.", "Tap one corner of a rectangle, then the opposite corner."],
+          "corner": ["Touchez maintenant le coin opposé.", "Now tap the opposite corner."],
+          "step": ["un rectangle", "a rectangle"]
         },
         "akari": {
-          "howTo": ["Tap a white square to put a bulb in it.", "Tap a white square to put a bulb in it."],
-          "step": ["a bulb", "a bulb"]
+          "howTo": ["Touchez une case blanche pour y mettre une ampoule.", "Tap a white square to put a bulb in it."],
+          "step": ["une ampoule", "a bulb"]
         },
         "loop": {
-          "howTo": ["Tap a line between two dots to draw it.", "Tap a line between two dots to draw it."],
-          "step": ["a line", "a line"]
+          "howTo": ["Touchez une ligne entre deux points pour la tracer.", "Tap a line between two dots to draw it."],
+          "step": ["une ligne", "a line"]
         },
         "hitori": {
-          "howTo": ["Tap a square to shade it.", "Tap a square to shade it."],
-          "step": ["shaded", "shaded"]
+          "howTo": ["Touchez une case pour la noircir.", "Tap a square to shade it."],
+          "step": ["noircie", "shaded"]
         },
         "regions": {
-          "howTo": ["Tap a cell, then a number.", "Tap a cell, then a number."]
+          "howTo": ["Touchez une case, puis un nombre.", "Tap a cell, then a number."]
         },
         "crossSums": {
-          "howTo": ["Tap a white cell, then a digit.", "Tap a white cell, then a digit."]
+          "howTo": ["Touchez une case blanche, puis un chiffre.", "Tap a white cell, then a digit."]
         }
       },
       "jirai": {
-        "howTo": ["Tap a square to uncover it. Press and hold, or turn on Flag, to flag a mine.", "Tap a square to uncover it. Press and hold, or turn on Flag, to flag a mine."],
-        "flagging": ["Flag is on: tap a square to flag it, and again to take the flag off.", "Flag is on: tap a square to flag it, and again to take the flag off."],
-        "label": ["Jirai board, {0} by {0}. Tap a square to uncover it; press and hold, or right-click, to flag it.", "Jirai board, {0} by {0}. Tap a square to uncover it; press and hold, or right-click, to flag it."],
+        "howTo": ["Touchez une case pour la découvrir. Appuyez longuement, ou activez Drapeau, pour marquer une mine d’un drapeau.", "Tap a square to uncover it. Press and hold, or turn on Flag, to flag a mine."],
+        "flagging": ["Drapeau est activé : touchez une case pour y mettre un drapeau, et de nouveau pour l’enlever.", "Flag is on: tap a square to flag it, and again to take the flag off."],
+        "label": ["Plateau de Jirai, {0} sur {0}. Touchez une case pour la découvrir; appuyez longuement, ou faites un clic droit, pour y mettre un drapeau.", "Jirai board, {0} by {0}. Tap a square to uncover it; press and hold, or right-click, to flag it."],
         "minesLeft": {
           "by": 0,
           "is": {
             "1": {
               "by": 1,
               "is": {
-                "0": ["1 mine left", "1 mine left"],
-                "1": ["1 mine left · 1 mistake", "1 mine left · 1 mistake"]
+                "0": ["1 mine restante", "1 mine left"],
+                "1": ["1 mine restante · 1 erreur", "1 mine left · 1 mistake"]
               },
-              "other": ["1 mine left · {1} mistakes", "1 mine left · {1} mistakes"]
+              "other": ["1 mine restante · {1} erreurs", "1 mine left · {1} mistakes"]
             }
           },
           "other": {
             "by": 1,
             "is": {
-              "0": ["{0} mines left", "{0} mines left"],
-              "1": ["{0} mines left · 1 mistake", "{0} mines left · 1 mistake"]
+              "0": ["{0} mines restantes", "{0} mines left"],
+              "1": ["{0} mines restantes · 1 erreur", "{0} mines left · 1 mistake"]
             },
-            "other": ["{0} mines left · {1} mistakes", "{0} mines left · {1} mistakes"]
+            "other": ["{0} mines restantes · {1} erreurs", "{0} mines left · {1} mistakes"]
           }
         },
         "boom": {
           "by": 0,
           "is": {
-            "1": ["That was a mine. It is flagged where it lies, and counted as a mistake.", "That was a mine. It is flagged where it lies, and counted as a mistake."]
+            "1": ["C’était une mine. Elle est marquée d’un drapeau là où elle se trouve, et comptée comme une erreur.", "That was a mine. It is flagged where it lies, and counted as a mistake."]
           },
-          "other": ["{0} mines. They are flagged where they lie, and counted as mistakes.", "{0} mines. They are flagged where they lie, and counted as mistakes."]
+          "other": ["{0} mines. Elles sont marquées d’un drapeau là où elles se trouvent, et comptées comme des erreurs.", "{0} mines. They are flagged where they lie, and counted as mistakes."]
         }
       }
     }

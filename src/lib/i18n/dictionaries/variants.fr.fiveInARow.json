@@ -2,109 +2,109 @@
   "variants": {
     "freestyle": {
       "label": ["Gomoku", "Gomoku"],
-      "tagline": ["Five or more in a row wins.", "Five or more in a row wins."],
-      "origin": ["The game as it is played everywhere, with no restrictions at all: the plain name belongs to the plain game, and the others are this one with a rule tightened.", "The game as it is played everywhere, with no restrictions at all: the plain name belongs to the plain game, and the others are this one with a rule tightened."],
+      "tagline": ["Cinq alignés ou plus gagnent.", "Five or more in a row wins."],
+      "origin": ["Le jeu tel qu’on le joue partout, sans aucune restriction : le nom simple revient au jeu simple, et les autres sont celui-ci avec une règle resserrée.", "The game as it is played everywhere, with no restrictions at all: the plain name belongs to the plain game, and the others are this one with a rule tightened."],
       "rules": [
-        ["Players take turns placing one stone on any empty intersection.", "Players take turns placing one stone on any empty intersection."],
-        ["The first to line up five or more of their own stones, in any direction, wins.", "The first to line up five or more of their own stones, in any direction, wins."],
-        ["An overline of six or more counts as a win.", "An overline of six or more counts as a win."],
-        ["Either colour may open, or the first stone can be drawn by lot.", "Either colour may open, or the first stone can be drawn by lot."]
+        ["Les joueurs posent tour à tour une pierre sur n’importe quelle intersection vide.", "Players take turns placing one stone on any empty intersection."],
+        ["Le premier à aligner cinq pierres ou plus de sa couleur, dans n’importe quelle direction, gagne.", "The first to line up five or more of their own stones, in any direction, wins."],
+        ["Une surligne de six ou plus compte comme une victoire.", "An overline of six or more counts as a win."],
+        ["L’une ou l’autre couleur peut ouvrir, ou la première pierre peut être tirée au sort.", "Either colour may open, or the first stone can be drawn by lot."]
       ],
-      "board": ["Any size. Black has a proven forced win on 15×15 with perfect play, so stronger players give the first stone away or pick an opening protocol.", "Any size. Black has a proven forced win on 15×15 with perfect play, so stronger players give the first stone away or pick an opening protocol."],
-      "ask": "Awaiting translation."
+      "board": ["N’importe quelle taille. Noir a une victoire forcée prouvée sur 15×15 avec un jeu parfait, si bien que les joueurs plus forts renoncent à la première pierre ou choisissent un protocole d’ouverture.", "Any size. Black has a proven forced win on 15×15 with perfect play, so stronger players give the first stone away or pick an opening protocol."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "standard": {
-      "label": ["Tournament Gomoku", "Tournament Gomoku"],
-      "tagline": ["Exactly five wins. Six or more does not.", "Exactly five wins. Six or more does not."],
-      "origin": ["The tournament form of Gomoku, as played at Gomocup: the plain game with the overline taken away.", "The tournament form of Gomoku, as played at Gomocup: the plain game with the overline taken away."],
+      "label": ["Gomoku de tournoi", "Tournament Gomoku"],
+      "tagline": ["Exactement cinq gagnent. Six ou plus ne gagnent pas.", "Exactly five wins. Six or more does not."],
+      "origin": ["La forme de tournoi du gomoku, telle qu’on la joue au Gomocup : le jeu simple, sans la surligne.", "The tournament form of Gomoku, as played at Gomocup: the plain game with the overline taken away."],
       "rules": [
-        ["Players take turns placing one stone.", "Players take turns placing one stone."],
-        ["Exactly five in a row wins. An overline (長連) of six or more is not a win — play simply continues.", "Exactly five in a row wins. An overline (長連) of six or more is not a win — play simply continues."],
-        ["Black always opens.", "Black always opens."],
-        ["Nothing else is forbidden: a double three or a double four is legal for both sides.", "Nothing else is forbidden: a double three or a double four is legal for both sides."]
+        ["Les joueurs posent tour à tour une pierre.", "Players take turns placing one stone."],
+        ["Exactement cinq alignés gagnent. Une surligne (長連) de six ou plus n’est pas une victoire — la partie continue simplement.", "Exactly five in a row wins. An overline (長連) of six or more is not a win — play simply continues."],
+        ["Noir ouvre toujours.", "Black always opens."],
+        ["Rien d’autre n’est interdit : un double trois ou un double quatre est légal pour les deux camps.", "Nothing else is forbidden: a double three or a double four is legal for both sides."]
       ],
-      "board": ["15×15 is the tournament size.", "15×15 is the tournament size."],
-      "ask": "Awaiting translation."
+      "board": ["15×15 est la taille de tournoi.", "15×15 is the tournament size."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "renju": {
       "label": ["Renju", "Renju"],
-      "tagline": ["Black may not make a double three, a double four or an overline. White may.", "Black may not make a double three, a double four or an overline. White may."],
-      "origin": ["The Japanese tournament game, codified by the Renju International Federation.", "The Japanese tournament game, codified by the Renju International Federation."],
+      "tagline": ["Noir ne peut pas faire de double trois, de double quatre ni de surligne. Blanc le peut.", "Black may not make a double three, a double four or an overline. White may."],
+      "origin": ["Le jeu de tournoi japonais, codifié par la Fédération internationale de renju.", "The Japanese tournament game, codified by the Renju International Federation."],
       "rules": [
-        ["Black opens. Black wins with exactly five; white wins with five or more.", "Black opens. Black wins with exactly five; white wins with five or more."],
-        ["Black may not play a stone that makes two open threes at once (三三), two fours at once (四四), or six or more in a row (長連). Those points are marked on the board and cannot be played.", "Black may not play a stone that makes two open threes at once (三三), two fours at once (四四), or six or more in a row (長連). Those points are marked on the board and cannot be played."],
-        ["A five made at the same moment as a forbidden shape still wins for black.", "A five made at the same moment as a forbidden shape still wins for black."],
-        ["A three only counts if the point that would turn it into an open four is itself allowed. The engine reads that ahead, so the marks are exact.", "A three only counts if the point that would turn it into an open four is itself allowed. The engine reads that ahead, so the marks are exact."],
-        ["White has no restrictions of any kind.", "White has no restrictions of any kind."]
+        ["Noir ouvre. Noir gagne avec exactement cinq; Blanc gagne avec cinq ou plus.", "Black opens. Black wins with exactly five; White wins with five or more."],
+        ["Noir ne peut pas jouer une pierre qui forme deux trois ouverts à la fois (三三), deux quatre à la fois (四四), ou six alignés ou plus (長連). Ces points sont marqués sur le plateau et ne peuvent pas être joués.", "Black may not play a stone that makes two open threes at once (三三), two fours at once (四四), or six or more in a row (長連). Those points are marked on the board and cannot be played."],
+        ["Un cinq formé au même moment qu’une figure interdite fait quand même gagner Noir.", "A five made at the same moment as a forbidden shape still wins for black."],
+        ["Un trois ne compte que si le point qui le transformerait en quatre ouvert est lui-même permis. Le moteur le lit à l’avance, de sorte que les marques sont exactes.", "A three only counts if the point that would turn it into an open four is itself allowed. The engine reads that ahead, so the marks are exact."],
+        ["Blanc n’a aucune restriction d’aucune sorte.", "White has no restrictions of any kind."]
       ],
-      "board": ["15×15. Choose the RIF opening to play the classic restricted start with a colour swap.", "15×15. Choose the RIF opening to play the classic restricted start with a colour swap."],
-      "ask": "Awaiting translation."
+      "board": ["15×15. Choisissez l’ouverture RIF pour jouer le départ restreint classique avec un échange de couleurs.", "15×15. Choose the RIF opening to play the classic restricted start with a colour swap."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "omok": {
       "label": ["Omok", "Omok"],
-      "tagline": ["The double three is forbidden for both sides. Overlines win.", "The double three is forbidden for both sides. Overlines win."],
-      "origin": ["The Korean game, played on a 15×15 or 19×19 board.", "The Korean game, played on a 15×15 or 19×19 board."],
+      "tagline": ["Le double trois est interdit aux deux camps. Les surlignes gagnent.", "The double three is forbidden for both sides. Overlines win."],
+      "origin": ["Le jeu coréen, joué sur un plateau de 15×15 ou de 19×19.", "The Korean game, played on a 15×15 or 19×19 board."],
       "rules": [
-        ["Players take turns placing one stone. Black opens.", "Players take turns placing one stone. Black opens."],
-        ["Neither player may make two open threes with one stone (삼삼). Those points are marked and cannot be played.", "Neither player may make two open threes with one stone (삼삼). Those points are marked and cannot be played."],
-        ["Five or more in a row wins for either side, so an overline counts.", "Five or more in a row wins for either side, so an overline counts."],
-        ["Double fours are allowed.", "Double fours are allowed."]
+        ["Les joueurs posent tour à tour une pierre. Noir ouvre.", "Players take turns placing one stone. Black opens."],
+        ["Aucun des joueurs ne peut former deux trois ouverts avec une seule pierre (삼삼). Ces points sont marqués et ne peuvent pas être joués.", "Neither player may make two open threes with one stone (삼삼). Those points are marked and cannot be played."],
+        ["Cinq alignés ou plus gagnent pour l’un ou l’autre camp, de sorte qu’une surligne compte.", "Five or more in a row wins for either side, so an overline counts."],
+        ["Les doubles quatre sont permis.", "Double fours are allowed."]
       ],
-      "board": ["15×15 or 19×19.", "15×15 or 19×19."],
-      "ask": "Awaiting translation."
+      "board": ["15×15 ou 19×19.", "15×15 or 19×19."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "caro": {
       "label": ["Caro", "Caro"],
-      "tagline": ["Exactly five wins, and only if it is not shut in at both ends.", "Exactly five wins, and only if it is not shut in at both ends."],
-      "origin": ["The Vietnamese game, traditionally played on squared paper.", "The Vietnamese game, traditionally played on squared paper."],
+      "tagline": ["Exactement cinq gagnent, et seulement s’ils ne sont pas enfermés aux deux bouts.", "Exactly five wins, and only if it is not shut in at both ends."],
+      "origin": ["Le jeu vietnamien, traditionnellement joué sur du papier quadrillé.", "The Vietnamese game, traditionally played on squared paper."],
       "rules": [
-        ["Players take turns placing one stone. Black opens.", "Players take turns placing one stone. Black opens."],
-        ["Exactly five in a row wins. An overline does not.", "Exactly five in a row wins. An overline does not."],
-        ["A five with an opponent's stone at both ends does not win (chặn hai đầu). The edge of the board is not a block.", "A five with an opponent's stone at both ends does not win (chặn hai đầu). The edge of the board is not a block."],
-        ["No shape is forbidden for either side.", "No shape is forbidden for either side."]
+        ["Les joueurs posent tour à tour une pierre. Noir ouvre.", "Players take turns placing one stone. Black opens."],
+        ["Exactement cinq alignés gagnent. Une surligne ne gagne pas.", "Exactly five in a row wins. An overline does not."],
+        ["Un cinq avec une pierre adverse à chaque bout ne gagne pas (chặn hai đầu). Le bord du plateau n’est pas un blocage.", "A five with an opponent's stone at both ends does not win (chặn hai đầu). The edge of the board is not a block."],
+        ["Aucune figure n’est interdite pour l’un ou l’autre camp.", "No shape is forbidden for either side."]
       ],
-      "board": ["Any size; the larger the board, the more room to block.", "Any size; the larger the board, the more room to block."],
-      "ask": "Awaiting translation."
+      "board": ["N’importe quelle taille; plus le plateau est grand, plus il y a de place pour bloquer.", "Any size; the larger the board, the more room to block."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "connect6": {
       "label": ["Connect6", "Connect6"],
-      "tagline": ["Two stones a turn. Six in a row wins.", "Two stones a turn. Six in a row wins."],
-      "origin": ["Devised by I-Chen Wu in 2003 and played at the Computer Olympiad.", "Devised by I-Chen Wu in 2003 and played at the Computer Olympiad."],
+      "tagline": ["Deux pierres par tour. Six alignés gagnent.", "Two stones a turn. Six in a row wins."],
+      "origin": ["Conçu par I-Chen Wu en 2003 et joué à l’Olympiade informatique.", "Devised by I-Chen Wu in 2003 and played at the Computer Olympiad."],
       "rules": [
-        ["Black opens with a single stone. From then on each player places two stones per turn.", "Black opens with a single stone. From then on each player places two stones per turn."],
-        ["Six or more in a row wins.", "Six or more in a row wins."],
-        ["Nothing is forbidden and there is no swap: placing two stones a turn is what balances the first move.", "Nothing is forbidden and there is no swap: placing two stones a turn is what balances the first move."],
-        ["A line of four with both ends open is already unstoppable, so threats arrive faster than in gomoku.", "A line of four with both ends open is already unstoppable, so threats arrive faster than in gomoku."]
+        ["Noir ouvre avec une seule pierre. Ensuite, chaque joueur pose deux pierres par tour.", "Black opens with a single stone. From then on each player places two stones per turn."],
+        ["Six alignés ou plus gagnent.", "Six or more in a row wins."],
+        ["Rien n’est interdit et il n’y a pas d’échange : c’est de poser deux pierres par tour qui équilibre le premier coup.", "Nothing is forbidden and there is no swap: placing two stones a turn is what balances the first move."],
+        ["Une ligne de quatre aux deux bouts ouverts est déjà imparable, de sorte que les menaces arrivent plus vite qu’au gomoku.", "A line of four with both ends open is already unstoppable, so threats arrive faster than in gomoku."]
       ],
-      "board": ["19×19 is the standard board. 15×15 gives a shorter game.", "19×19 is the standard board. 15×15 gives a shorter game."],
-      "ask": "Awaiting translation."
+      "board": ["19×19 est le plateau standard. Le 15×15 donne une partie plus courte.", "19×19 is the standard board. 15×15 gives a shorter game."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "misereFive": {
-      "label": ["Misère Five", "Misère Five"],
-      "tagline": ["Five in a row loses. Make your opponent complete it.", "Five in a row loses. Make your opponent complete it."],
-      "origin": ["The traditional losing form of gomoku.", "The traditional losing form of gomoku."],
+      "label": ["Cinq à qui perd gagne", "Misère Five"],
+      "tagline": ["Cinq alignés perdent. Obligez votre adversaire à les compléter.", "Five in a row loses. Make your opponent complete it."],
+      "origin": ["La forme perdante traditionnelle du gomoku.", "The traditional losing form of gomoku."],
       "rules": [
-        ["Players take turns placing one stone. Either colour may open.", "Players take turns placing one stone. Either colour may open."],
-        ["A player who makes five or more in a row loses.", "A player who makes five or more in a row loses."],
-        ["If the board fills with no five, the player who opened wins.", "If the board fills with no five, the player who opened wins."],
-        ["Every stone you place is one fewer safe point later. The game is about counting them.", "Every stone you place is one fewer safe point later. The game is about counting them."]
+        ["Les joueurs posent tour à tour une pierre. L’une ou l’autre couleur peut ouvrir.", "Players take turns placing one stone. Either colour may open."],
+        ["Un joueur qui forme cinq alignés ou plus perd.", "A player who makes five or more in a row loses."],
+        ["Si le plateau se remplit sans aucun cinq, le joueur qui a ouvert gagne.", "If the board fills with no five, the player who opened wins."],
+        ["Chaque pierre que vous posez, c’est un point sûr de moins plus tard. Le jeu consiste à les compter.", "Every stone you place is one fewer safe point later. The game is about counting them."]
       ],
-      "board": ["9×9 is sharp; 15×15 is a long, slow squeeze.", "9×9 is sharp; 15×15 is a long, slow squeeze."],
-      "ask": "Awaiting translation."
+      "board": ["Le 9×9 est vif; le 15×15 est un long étau qui se resserre lentement.", "9×9 is sharp; 15×15 is a long, slow squeeze."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "hexFive": {
-      "label": ["Hex Five", "Hex Five"],
-      "tagline": ["Five in a row on a hexagon of hexagons: six neighbours a cell, three ways to line them up.", "Five in a row on a hexagon of hexagons: six neighbours a cell, three ways to line them up."],
-      "origin": ["Our own game. Gomoku moved onto the honeycomb lattice: the same board Hexversi turns discs on, read instead as a line game, with the centre open and no discs to count.", "Our own game. Gomoku moved onto the honeycomb lattice: the same board Hexversi turns discs on, read instead as a line game, with the centre open and no discs to count."],
+      "label": ["Cinq hexagonal", "Hex Five"],
+      "tagline": ["Cinq en ligne sur un hexagone d’hexagones : six voisines par case, trois façons de les aligner.", "Five in a row on a hexagon of hexagons: six neighbours a cell, three ways to line them up."],
+      "origin": ["Notre propre jeu. Le gomoku transporté sur le réseau en nid d’abeilles : le même plateau sur lequel l’Hexversi retourne des disques, lu plutôt comme un jeu d’alignement, avec le centre libre et aucun disque à compter.", "Our own game. Gomoku moved onto the honeycomb lattice: the same board Hexversi turns discs on, read instead as a line game, with the centre open and no discs to count."],
       "rules": [
-        ["The board is a hexagon of hexagon cells; a stone sits where the lines cross, and each point touches six others, as Hex's own board does. Nothing is sealed at the centre — the first stone of the game may go there.", "The board is a hexagon of hexagon cells; a stone sits where the lines cross, and each point touches six others, as Hex's own board does. Nothing is sealed at the centre — the first stone of the game may go there."],
-        ["Players take turns placing one stone on an empty point.", "Players take turns placing one stone on an empty point."],
-        ["A line only runs along three of the six neighbour directions — the lattice's own axes. The other two directions a square board would read as diagonals are not lines here.", "A line only runs along three of the six neighbour directions — the lattice's own axes. The other two directions a square board would read as diagonals are not lines here."],
-        ["Five or more stones of one colour in an unbroken line along one of those three axes wins.", "Five or more stones of one colour in an unbroken line along one of those three axes wins."],
-        ["Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it.", "Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it."]
+        ["Le plateau est un hexagone de cases hexagonales; une pierre se pose là où les lignes se croisent, et chaque point en touche six autres, comme sur le plateau du Hex. Rien n’est scellé au centre — la première pierre de la partie peut y aller.", "The board is a hexagon of hexagon cells; a stone sits where the lines cross, and each point touches six others, as Hex's own board does. Nothing is sealed at the centre — the first stone of the game may go there."],
+        ["Les joueurs posent tour à tour une pierre sur un point vide.", "Players take turns placing one stone on an empty point."],
+        ["Une ligne ne suit que trois des six directions voisines — les axes propres au réseau. Les deux autres directions qu’un plateau carré lirait comme des diagonales ne sont pas des lignes ici.", "A line only runs along three of the six neighbour directions — the lattice's own axes. The other two directions a square board would read as diagonals are not lines here."],
+        ["Cinq pierres ou plus d’une couleur, en ligne ininterrompue le long de l’un de ces trois axes, gagnent.", "Five or more stones of one colour in an unbroken line along one of those three axes wins."],
+        ["Noir a l’avantage de la première pierre, donc l’ouverture avec échange est proposée : Blanc peut prendre le premier coup de Noir comme le sien au lieu d’y répondre.", "Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it."]
       ],
-      "board": ["Four hexagons, the same four Honeycomb is played on: 37 cells at four a side, 61 at five, 91 at six, and 127 at seven. 91 is the default, the same board Honeycomb opens on.", "Four hexagons, the same four Honeycomb is played on: 37 cells at four a side, 61 at five, 91 at six, and 127 at seven. 91 is the default, the same board Honeycomb opens on."],
-      "ask": "Awaiting translation."
+      "board": ["Quatre hexagones, les mêmes quatre que ceux du Nid d’abeilles : 37 cases à quatre par côté, 61 à cinq, 91 à six et 127 à sept. Le 91 est le plateau par défaut, le même sur lequel le Nid d’abeilles s’ouvre.", "Four hexagons, the same four Honeycomb is played on: 37 cells at four a side, 61 at five, 91 at six, and 127 at seven. 91 is the default, the same board Honeycomb opens on."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

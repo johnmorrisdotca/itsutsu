@@ -31,7 +31,7 @@ export function suitNamed(suit: CardSuit, say: Speaker): string {
 
 /** A rank as a request names it: "sevens" and "queens", or 7 and クイーン. */
 export function ranksNamed(rank: CardRank, say: Speaker): string {
-  if (say.locale !== "ja") return rankWords(rank);
+  if (say.locale === "en") return rankWords(rank);
   const face = FACES[rank];
   return face === undefined ? String(rank) : say.say(face);
 }

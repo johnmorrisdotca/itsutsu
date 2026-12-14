@@ -2,96 +2,96 @@
   "puzzles": {
     "tables": {
       "mahjong": {
-        "howTo": ["Tap a free tile, then its match — or drag one onto the other. Double-tap takes a tile with its free match.", "Tap a free tile, then its match — or drag one onto the other. Double-tap takes a tile with its free match."],
-        "chosen": ["Now its match: another free tile the same.", "Now its match: another free tile the same."],
-        "blocked": ["That tile is not free: something lies on it, or it is held on both sides.", "That tile is not free: something lies on it, or it is held on both sides."],
-        "noMatch": ["Those two do not match.", "Those two do not match."],
-        "stuck": ["No free pair is left. Shuffle the tiles, or Undo.", "No free pair is left. Shuffle the tiles, or Undo."],
-        "hopeless": ["No shuffle can free these: Undo to go back.", "No shuffle can free these: Undo to go back."],
-        "shuffled": ["Shuffled: the tiles left are laid again where they lay.", "Shuffled: the tiles left are laid again where they lay."],
-        "freeOn": ["Free tiles lit", "Free tiles lit"],
-        "freeOff": ["Classic look", "Classic look"],
+        "howTo": ["Touchez une tuile libre, puis son assortie — ou faites glisser l’une sur l’autre. Un double toucher prend une tuile avec son assortie libre.", "Tap a free tile, then its match — or drag one onto the other. Double-tap takes a tile with its free match."],
+        "chosen": ["Touchez maintenant son assortie : une autre tuile libre identique.", "Now tap its match: another free tile, identical."],
+        "blocked": ["Cette tuile n’est pas libre : quelque chose repose dessus, ou elle est bloquée des deux côtés.", "That tile is not free: something lies on it, or it is held on both sides."],
+        "noMatch": ["Ces deux tuiles ne sont pas assorties.", "Those two do not match."],
+        "stuck": ["Plus aucune paire libre. Mélangez les tuiles ou utilisez Annuler.", "No free pair is left. Shuffle the tiles or use Undo."],
+        "hopeless": ["Aucun mélange ne peut les libérer : Utilisez Annuler pour revenir en arrière.", "No shuffle can free these: Use Undo to go back."],
+        "shuffled": ["Tuiles mélangées : les tuiles restantes sont replacées dans les mêmes emplacements.", "Tiles shuffled: the tiles left are put back in the same places."],
+        "freeOn": ["Tuiles libres éclairées", "Free tiles lit"],
+        "freeOff": ["Aspect classique", "Classic look"],
         "freeBlurb": {
-          "on": ["Blocked tiles are dimmed, so the free ones stand out.", "Blocked tiles are dimmed, so the free ones stand out."],
-          "off": ["Every tile looks alike, as on a real table: find the free ones yourself.", "Every tile looks alike, as on a real table: find the free ones yourself."]
+          "on": ["Les tuiles bloquées sont assombries, pour que les libres ressortent.", "Blocked tiles are dimmed, so the free ones stand out."],
+          "off": ["Toutes les tuiles se ressemblent, comme sur une vraie table : trouvez vous-même les libres.", "Every tile looks alike, as on a real table: find the free ones yourself."]
         },
-        "findOn": ["Find", "Find"],
-        "findOff": ["No find", "No find"],
+        "findOn": ["Trouver", "Find"],
+        "findOff": ["Sans recherche", "No find"],
         "findBlurb": {
-          "on": ["Point at or choose a tile and its matches light up: a solid ring can be taken with it now, a dashed one is held.", "Point at or choose a tile and its matches light up: a solid ring can be taken with it now, a dashed one is held."],
-          "off": ["Matches are not shown: look for them yourself.", "Matches are not shown: look for them yourself."]
+          "on": ["Pointez ou choisissez une tuile et ses assorties s’illuminent : un anneau plein marque une tuile qui peut être prise avec elle maintenant, un anneau en tirets, une tuile encore retenue.", "Point at or choose a tile and its matches light up: a solid ring marks a tile that can be taken with it now, a dashed ring, a tile still held back."],
+          "off": ["Les assorties ne sont pas montrées : cherchez-les vous-même.", "Matches are not shown: look for them yourself."]
         },
-        "noFreeMatch": ["No free tile matches that one: here is another pair.", "No free tile matches that one: here is another pair."],
-        "bonusGroup": ["Any flower, any season", "Any flower, any season"],
-        "bonusSame": ["Identical", "Identical"],
+        "noFreeMatch": ["Aucune tuile libre n’est assortie à celle-là : voici une autre paire.", "No free tile matches that one: here is another pair."],
+        "bonusGroup": ["N’importe quelle fleur, n’importe quelle saison", "Any flower, any season"],
+        "bonusSame": ["Identiques", "Identical"],
         "bonusBlurb": {
-          "group": ["The usual rule: any flower takes any flower and any season any season.", "The usual rule: any flower takes any flower and any season any season."],
-          "same": ["Flowers and seasons come in identical pairs, and match only their twin.", "Flowers and seasons come in identical pairs, and match only their twin."]
+          "group": ["La règle habituelle : n’importe quelle fleur va avec n’importe quelle fleur et n’importe quelle saison avec n’importe quelle saison.", "The usual rule: any flower takes any flower and any season any season."],
+          "same": ["Les fleurs et les saisons viennent en paires identiques, et ne s’assortissent qu’avec leur jumelle.", "Flowers and seasons come in identical pairs, and match only their twin."]
         },
-        "tableLead": ["Two to four take turns on one layout, a pair a turn; dragons and winds score most.", "Two to four take turns on one layout, a pair a turn; dragons and winds score most."]
+        "tableLead": ["De deux à quatre joueurs jouent à tour de rôle sur une même disposition, une paire par tour; les dragons et les vents rapportent le plus.", "Two to four take turns on one layout, a pair a turn; dragons and winds score most."]
       },
       "freeCell": {
-        "howTo": ["Drag a card, or tap it and then where it goes. Tap a card twice to send it home.", "Drag a card, or tap it and then where it goes. Tap a card twice to send it home."],
-        "picked": ["Now tap where it goes, or tap it again to put it back.", "Now tap where it goes, or tap it again to put it back."],
-        "cannot": ["That cannot go there: a run moves only as far as the free cells and empty columns allow.", "That cannot go there: a run moves only as far as the free cells and empty columns allow."],
-        "stuck": ["No move is left: no card can go anywhere. Undo, or deal again.", "No move is left: no card can go anywhere. Undo, or deal again."],
-        "finishing": ["Every card left can go home: they are going.", "Every card left can go home: they are going."]
+        "howTo": ["Faites glisser une carte, ou touchez-la puis l’endroit où elle va. Touchez une carte deux fois pour l’envoyer à sa place.", "Drag a card, or tap it and then where it goes. Tap a card twice to send it home."],
+        "picked": ["Touchez maintenant l’endroit où elle va, ou touchez-la de nouveau pour la remettre.", "Now tap where it goes, or tap it again to put it back."],
+        "cannot": ["Elle ne peut pas aller là : une suite ne se déplace que dans la mesure où les cellules libres et les colonnes vides le permettent.", "That cannot go there: a run moves only as far as the free cells and empty columns allow."],
+        "stuck": ["Plus aucun coup possible : aucune carte ne peut être déplacée. Utilisez Annuler ou redistribuez.", "No move is possible: no card can be moved. Use Undo, or deal again."],
+        "finishing": ["Toutes les cartes restantes peuvent aller aux fondations : elles y sont envoyées.", "Every card left can go to the foundations: they are being sent there."]
       },
       "spider": {
-        "howTo": ["Drag a card, or tap it and then the column it goes on. Tap a card twice to move it where it fits best.", "Drag a card, or tap it and then the column it goes on. Tap a card twice to move it where it fits best."],
-        "picked": ["Now tap the column it goes on, or tap it again to put it back.", "Now tap the column it goes on, or tap it again to put it back."],
-        "cannot": ["That cannot go there: a card goes on one a rank higher, and a run moves only if it is all one suit.", "That cannot go there: a card goes on one a rank higher, and a run moves only if it is all one suit."],
-        "cannotDeal": ["The stock cannot deal while a column is empty.", "The stock cannot deal while a column is empty."],
-        "stuck": ["No move is left. Undo, or deal again.", "No move is left. Undo, or deal again."],
-        "finishing": ["Every card is showing: the rest are being put in order.", "Every card is showing: the rest are being put in order."],
+        "howTo": ["Faites glisser une carte, ou touchez-la puis la colonne où elle va. Touchez une carte deux fois pour la déplacer là où elle convient le mieux.", "Drag a card, or tap it and then the column it goes on. Tap a card twice to move it where it fits best."],
+        "picked": ["Touchez maintenant la colonne où elle va, ou touchez-la de nouveau pour la remettre.", "Now tap the column it goes on, or tap it again to put it back."],
+        "cannot": ["Elle ne peut pas aller là : une carte se place sur une carte de valeur immédiatement supérieure, et une suite ne se déplace que si elle est toute d’une même couleur.", "That cannot go there: a card goes on a card of the next value up, and a run moves only if it is all one suit."],
+        "cannotDeal": ["Le talon ne peut pas distribuer tant qu’une colonne est vide.", "The stock cannot deal while a column is empty."],
+        "stuck": ["Plus aucun coup. Utilisez Annuler ou redistribuez.", "No move is left. Use Undo, or deal again."],
+        "finishing": ["Toutes les cartes sont face visible : le reste est rangé automatiquement.", "Every card is face up: the rest is being put in order automatically."],
         "dealsLeft": {
           "by": 0,
           "is": {
-            "0": ["The stock is dealt.", "The stock is dealt."],
-            "1": ["1 deal left in the stock.", "1 deal left in the stock."]
+            "0": ["Le talon est épuisé.", "The stock is used up."],
+            "1": ["1 distribution restante dans le talon.", "1 deal left in the stock."]
           },
-          "other": ["{0} deals left in the stock.", "{0} deals left in the stock."]
+          "other": ["{0} distributions restantes dans le talon.", "{0} deals left in the stock."]
         }
       },
       "solitaire": {
-        "howTo": ["Drag a card, or tap it and then where it goes. Tap a card twice to send it home.", "Drag a card, or tap it and then where it goes. Tap a card twice to send it home."],
-        "picked": ["Now tap where it goes, or tap it again to put it back.", "Now tap where it goes, or tap it again to put it back."],
-        "cannot": ["That card cannot go there.", "That card cannot go there."],
-        "stuck": ["No move is left: the stock is spent and no card can go anywhere. Deal again to play on.", "No move is left: the stock is spent and no card can go anywhere. Deal again to play on."],
-        "finishing": ["Every card is face up: the rest are going home.", "Every card is face up: the rest are going home."],
+        "howTo": ["Faites glisser une carte, ou touchez-la puis l’endroit où elle va. Touchez une carte deux fois pour l’envoyer à sa place.", "Drag a card, or tap it and then where it goes. Tap a card twice to send it home."],
+        "picked": ["Touchez maintenant l’endroit où elle va, ou touchez-la de nouveau pour la remettre.", "Now tap where it goes, or tap it again to put it back."],
+        "cannot": ["Cette carte ne peut pas aller là.", "That card cannot go there."],
+        "stuck": ["Plus aucun coup : le talon est épuisé et aucune carte ne peut être déplacée. Redistribuez pour continuer à jouer.", "No move is left: the stock is used up and no card can be moved. Deal again to play on."],
+        "finishing": ["Toutes les cartes sont face visible : les autres sont envoyées aux fondations.", "Every card is face up: the rest are being sent to the foundations."],
         "passesLeft": {
           "by": 0,
           "is": {
-            "0": ["Last time through the stock.", "Last time through the stock."],
-            "1": ["1 more time through the stock after this.", "1 more time through the stock after this."],
-            "Infinity": ["Turn the stock as often as you like.", "Turn the stock as often as you like."]
+            "0": ["Dernier passage dans le talon.", "Last time through the stock."],
+            "1": ["1 autre passage dans le talon après celui-ci.", "1 more time through the stock after this."],
+            "Infinity": ["Retournez le talon aussi souvent que vous voulez.", "Turn the stock as often as you like."]
           },
-          "other": ["{0} more times through the stock after this.", "{0} more times through the stock after this."]
+          "other": ["{0} autres passages dans le talon après celui-ci.", "{0} more times through the stock after this."]
         }
       },
       "solitaireOptions": {
         "deals": {
           "winnable": {
-            "label": ["Winnable deals", "Winnable deals"],
-            "says": ["Every deal has already been won by our solver, so it can be won.", "Every deal has already been won by our solver, so it can be won."]
+            "label": ["Donnes gagnables", "Winnable deals"],
+            "says": ["Chaque donne a déjà été gagnée par notre solveur, donc elle peut être gagnée.", "Every deal has already been won by our solver, so it can be won."]
           },
           "any": {
-            "label": ["Any deal", "Any deal"],
-            "says": ["The shuffle as it falls, as with a real deck: some deals cannot be won.", "The shuffle as it falls, as with a real deck: some deals cannot be won."]
+            "label": ["N’importe quelle donne", "Any deal"],
+            "says": ["Le mélange tel quel, comme avec un vrai jeu de cartes : certaines donnes ne peuvent pas être gagnées.", "The shuffle as it comes, as with a real deck: some deals cannot be won."]
           }
         },
         "scores": {
           "none": {
-            "label": ["No score", "No score"],
-            "says": ["Just the clock and the count of moves.", "Just the clock and the count of moves."]
+            "label": ["Sans pointage", "No score"],
+            "says": ["Seulement la minuterie et le nombre de coups.", "Just the clock and the count of moves."]
           },
           "standard": {
             "label": ["Standard", "Standard"],
-            "says": ["10 a card home, 5 from the waste to a column and for a card turned over; a bonus for speed.", "10 a card home, 5 from the waste to a column and for a card turned over; a bonus for speed."]
+            "says": ["10 par carte envoyée aux fondations, 5 pour une carte passée de la défausse à une colonne ou retournée; un bonus de vitesse.", "10 for each card sent to the foundations, 5 for a card moved from the waste to a column or turned over; a speed bonus."]
           },
           "vegas": {
             "label": ["Vegas", "Vegas"],
-            "says": ["52 down for the deck and 5 back for every card home: points only, never money.", "52 down for the deck and 5 back for every card home: points only, never money."]
+            "says": ["On perd 52 pour le jeu de cartes et on regagne 5 par carte envoyée aux fondations : des points seulement, jamais de l’argent.", "52 lost for the deck and 5 won back for each card sent to the foundations: points only, never money."]
           }
         }
       }

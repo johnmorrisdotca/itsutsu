@@ -5,107 +5,107 @@
         "kinds": {
           "drains": {
             "label": ["Drains", "Drains"],
-            "blurb": ["Lead the water to every drain. Pieces the water does not need are spares: leave them facing any way.", "Lead the water to every drain. Pieces the water does not need are spares: leave them facing any way."]
+            "blurb": ["Conduisez l’eau jusqu’à chaque drain. Les pièces dont l’eau n’a pas besoin sont de rechange : laissez-les orientées dans n’importe quel sens.", "Lead the water to every drain. Pieces the water does not need are spares: leave them facing any way."]
           },
           "network": {
-            "label": ["Network", "Network"],
-            "blurb": ["Every piece must carry water, so there are no spares: the whole board is one set of pipes.", "Every piece must carry water, so there are no spares: the whole board is one set of pipes."]
+            "label": ["Réseau", "Network"],
+            "blurb": ["Chaque pièce doit transporter de l’eau, alors il n’y a pas de pièces de rechange : tout le plateau forme un seul ensemble de tuyaux.", "Every piece must carry water, so there are no spares: the whole board is one set of pipes."]
           },
           "inlet-outlet": {
-            "label": ["Inlet to outlet", "Inlet to outlet"],
-            "blurb": ["The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry.", "The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry."]
+            "label": ["De l’entrée à la sortie", "Inlet to outlet"],
+            "blurb": ["L’eau entre en haut à gauche et doit sortir en bas à droite, par un seul chemin sans embranchements. Les autres pièces sont des leurres et restent sèches.", "The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry."]
           }
         },
         "squares": {
           "none": {
-            "label": ["Single pieces", "Single pieces"],
-            "blurb": ["Every piece is one square, and a tap turns that piece.", "Every piece is one square, and a tap turns that piece."]
+            "label": ["Pièces simples", "Single pieces"],
+            "blurb": ["Chaque pièce est un seul carré, et un toucher tourne cette pièce.", "Every piece is one square, and a tap turns that piece."]
           },
           "big": {
-            "label": ["Big pieces", "Big pieces"],
-            "blurb": ["Some pieces are big: four squares that are one piece, with up to eight openings. A tap turns the whole piece a quarter, where it stands. A network, so every piece must carry water.", "Some pieces are big: four squares that are one piece, with up to eight openings. A tap turns the whole piece a quarter, where it stands. A network, so every piece must carry water."]
+            "label": ["Grosses pièces", "Big pieces"],
+            "blurb": ["Certaines pièces sont grosses : quatre carrés qui forment une seule pièce, avec jusqu’à huit ouvertures. Un toucher tourne toute la pièce d’un quart de tour, sur place. C’est un réseau : chaque pièce doit transporter de l’eau.", "Some pieces are big: four squares that are one piece, with up to eight openings. A tap turns the whole piece a quarter, where it stands. It is a network: every piece must carry water."]
           },
           "turn": {
-            "label": ["Block turns", "Block turns"],
-            "blurb": ["Some squares of four pieces are ringed: a tap turns all four together a quarter, each moving round to the next place as it turns. A network, so every piece must carry water.", "Some squares of four pieces are ringed: a tap turns all four together a quarter, each moving round to the next place as it turns. A network, so every piece must carry water."]
+            "label": ["Rotation par bloc", "Block turns"],
+            "blurb": ["Certains carrés de quatre pièces sont entourés : un toucher tourne les quatre ensemble d’un quart de tour, chacune passant à la place suivante en tournant. C’est un réseau : chaque pièce doit transporter de l’eau.", "Some squares of four pieces are ringed: a tap turns all four together a quarter, each moving round to the next place as it turns. It is a network: every piece must carry water."]
           }
         },
         "twists": {
           "drains": {
             "label": ["Drains", "Drains"],
-            "says": ["Reach every drain. Pieces the water does not need may stay dry, facing any way.", "Reach every drain. Pieces the water does not need may stay dry, facing any way."]
+            "says": ["Atteignez chaque drain. Les pièces dont l’eau n’a pas besoin peuvent rester sèches, orientées dans n’importe quel sens.", "Reach every drain. Pieces the water does not need may stay dry, facing any way."]
           },
           "pumps": {
-            "label": ["Pumps", "Pumps"],
-            "says": ["More than one pump, each feeding its own pipes.", "More than one pump, each feeding its own pipes."]
+            "label": ["Pompes", "Pumps"],
+            "says": ["Plus d’une pompe, chacune alimentant ses propres tuyaux.", "More than one pump, each feeding its own pipes."]
           },
           "locked": {
-            "label": ["Locked pieces", "Locked pieces"],
-            "says": ["A piece with a padlock cannot be turned. It already faces the right way, so build from it.", "A piece with a padlock cannot be turned. It already faces the right way, so build from it."]
+            "label": ["Pièces verrouillées", "Locked pieces"],
+            "says": ["Une pièce munie d’un cadenas ne peut pas être tournée. Elle est déjà orientée dans le bon sens, alors construisez à partir d’elle.", "A piece with a padlock cannot be turned. It already faces the right way, so build from it."]
           },
           "walls": {
-            "label": ["Walls", "Walls"],
-            "says": ["Water cannot cross a wall: a pipe open towards one runs out.", "Water cannot cross a wall: a pipe open towards one runs out."]
+            "label": ["Murs", "Walls"],
+            "says": ["L’eau ne peut pas traverser un mur : un tuyau ouvert vers un mur s’écoule.", "Water cannot cross a wall: a pipe open towards one runs out."]
           },
           "wrap": {
-            "label": ["Edges join", "Edges join"],
-            "says": ["The edges of the board join: water leaving the right side comes in at the left, and out of the bottom at the top. A dashed rim shows it.", "The edges of the board join: water leaving the right side comes in at the left, and out of the bottom at the top. A dashed rim shows it."]
+            "label": ["Bords reliés", "Edges join"],
+            "says": ["Les bords du plateau se rejoignent : l’eau qui sort par la droite entre par la gauche, et celle qui sort par le bas entre par le haut. Un rebord pointillé l’indique.", "The edges of the board join: water leaving the right side comes in at the left, and out of the bottom at the top. A dashed rim shows it."]
           },
           "inlet-outlet": {
-            "label": ["Inlet to outlet", "Inlet to outlet"],
-            "says": ["The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry.", "The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry."]
+            "label": ["De l’entrée à la sortie", "Inlet to outlet"],
+            "says": ["L’eau entre en haut à gauche et doit sortir en bas à droite, par un seul chemin sans embranchements. Les autres pièces sont des leurres et restent sèches.", "The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry."]
           },
           "big-pieces": {
-            "label": ["Big pieces", "Big pieces"],
-            "says": ["A big piece fills four squares and has up to eight openings. One tap turns the whole piece a quarter, where it stands.", "A big piece fills four squares and has up to eight openings. One tap turns the whole piece a quarter, where it stands."]
+            "label": ["Grosses pièces", "Big pieces"],
+            "says": ["Une grosse pièce occupe quatre carrés et a jusqu’à huit ouvertures. Un seul toucher tourne toute la pièce d’un quart de tour, sur place.", "A big piece fills four squares and has up to eight openings. One tap turns the whole piece a quarter, where it stands."]
           },
           "block-turns": {
-            "label": ["Block turns", "Block turns"],
-            "says": ["Where four pieces are ringed by a dashed line, a tap turns all four together: each moves round to the next place as it turns. They cannot be turned on their own.", "Where four pieces are ringed by a dashed line, a tap turns all four together: each moves round to the next place as it turns. They cannot be turned on their own."]
+            "label": ["Rotation par bloc", "Block turns"],
+            "says": ["Là où quatre pièces sont entourées d’une ligne pointillée, un toucher tourne les quatre ensemble : chacune passe à la place suivante en tournant. Elles ne peuvent pas être tournées seules.", "Where four pieces are ringed by a dashed line, a tap turns all four together: each moves round to the next place as it turns. They cannot be turned on their own."]
           }
         },
         "chips": {
           "difficulty": {
-            "label": ["Difficulty", "Difficulty"],
-            "says": ["How hard this level measured among boards of its size: how little is plain at the first look, how many looks it takes, and how much has to be tried.", "How hard this level measured among boards of its size: how little is plain at the first look, how many looks it takes, and how much has to be tried."]
+            "label": ["Difficulté", "Difficulty"],
+            "says": ["Difficulté de ce niveau par rapport aux plateaux de même taille : ce qui saute aux yeux au premier regard, le nombre de regards qu’il faut et le nombre d’essais nécessaires.", "Difficulty of this level compared with boards of the same size: what stands out at first sight, how many looks it takes and how many attempts are needed."]
           },
           "teaches": {
-            "says": ["This block's new idea: its 15th level shows it gently.", "This block's new idea: its 15th level shows it gently."]
+            "says": ["La nouvelle idée de ce bloc : son 15e niveau la présente en douceur.", "This block's new idea: its 15th level shows it gently."]
           },
           "tests": {
-            "label": ["Block's test", "Block's test"],
-            "says": ["This block's test: its 16th level uses its twist hard.", "This block's test: its 16th level uses its twist hard."]
+            "label": ["Épreuve du bloc", "Block's test"],
+            "says": ["L’épreuve de ce bloc : son 16e niveau exploite fortement sa variante.", "This block's test: its 16th level uses its twist hard."]
           }
         },
         "modes": {
           "levels": {
-            "label": ["Levels", "Levels"],
-            "says": ["Fixed boards at every size, easy to hard, the same for everybody: 256 at each size to 14×14, and 64 on the huge ones.", "Fixed boards at every size, easy to hard, the same for everybody: 256 at each size to 14×14, and 64 on the huge ones."]
+            "label": ["Niveaux", "Levels"],
+            "says": ["Plateaux fixes à chaque taille, de facile à difficile, les mêmes pour tout le monde : 256 à chaque taille jusqu’à 14×14, et 64 sur les très grands.", "Fixed boards at every size, easy to hard, the same for everybody: 256 at each size to 14×14, and 64 on the huge ones."]
           },
           "make": {
-            "label": ["Make a board", "Make a board"],
-            "says": ["A new board each time, at a size and a level you choose.", "A new board each time, at a size and a level you choose."]
+            "label": ["Créer un plateau", "Make a board"],
+            "says": ["Un nouveau plateau chaque fois, à la taille et au niveau que vous choisissez.", "A new board each time, at a size and a level you choose."]
           }
         },
         "sets": {
-          "aria": ["Levels", "Levels"],
+          "aria": ["Niveaux", "Levels"],
           "classic": {
-            "label": ["Classic", "Classic"],
-            "says": ["Fixed boards at every size, easy to hard: 256 at each size to 14×14 and 64 on the huge ones.", "Fixed boards at every size, easy to hard: 256 at each size to 14×14 and 64 on the huge ones."]
+            "label": ["Classique", "Classic"],
+            "says": ["Plateaux fixes à chaque taille, de facile à difficile : 256 à chaque taille jusqu’à 14×14 et 64 sur les très grands.", "Fixed boards at every size, easy to hard: 256 at each size to 14×14 and 64 on the huge ones."]
           },
           "big": {
-            "label": ["Big pieces", "Big pieces"],
-            "says": ["Sixty-four levels from the easiest to the hardest across every size, each with big pieces among the ordinary ones, more of them and trickier ones as the levels climb.", "Sixty-four levels from the easiest to the hardest across every size, each with big pieces among the ordinary ones, more of them and trickier ones as the levels climb."]
+            "label": ["Grosses pièces", "Big pieces"],
+            "says": ["Soixante-quatre niveaux du plus facile au plus difficile à toutes les tailles, chacun avec de grosses pièces parmi les pièces ordinaires, plus nombreuses et plus délicates à mesure que les niveaux montent.", "Sixty-four levels from the easiest to the hardest across every size, each with big pieces among the ordinary ones, more of them and trickier ones as the levels climb."]
           }
         },
         "copy": {
-          "bigNote": ["Sixty-four levels with big pieces among the ordinary ones, easy to hard across every size from 5×5 to 20×20, and each has exactly one answer. The first levels have a few plain big pieces; later ones have more of them, with trickier shapes inside, and take in blocks that turn as one, a second pump, walls and edges that join. A block of 16 opens when the one before it is all solved.", "Sixty-four levels with big pieces among the ordinary ones, easy to hard across every size from 5×5 to 20×20, and each has exactly one answer. The first levels have a few plain big pieces; later ones have more of them, with trickier shapes inside, and take in blocks that turn as one, a second pump, walls and edges that join. A block of 16 opens when the one before it is all solved."],
-          "levelsNote": ["Every size has fixed levels, 256 of them up to 14×14 and 64 on the huge boards, easy to hard, and each has exactly one answer. A level can come with a twist: several pumps, locked pieces, walls, edges that join, or a single path from an inlet to an outlet. A block of 16 levels opens when the one before it is solved.", "Every size has fixed levels, 256 of them up to 14×14 and 64 on the huge boards, easy to hard, and each has exactly one answer. A level can come with a twist: several pumps, locked pieces, walls, edges that join, or a single path from an inlet to an outlet. A block of 16 levels opens when the one before it is solved."],
-          "levelsLine": ["Also fixed levels at each of 16 sizes, easy to hard: 256 at each from 5×5 to 14×14 and the long boards 5×7, 6×10 and 8×14, and 64 at each of the huge 20×20, 28×28 and 20×50.", "Also fixed levels at each of 16 sizes, easy to hard: 256 at each from 5×5 to 14×14 and the long boards 5×7, 6×10 and 8×14, and 64 at each of the huge 20×20, 28×28 and 20×50."],
-          "levelsNoHint": ["A level has no hint, so a time on it is one anybody can be compared with", "A level has no hint, so a time on it is one anybody can be compared with"],
-          "levelsNoHelp": ["A level has no hint and no clock, so a time on it is one anybody can be compared with.", "A level has no hint and no clock, so a time on it is one anybody can be compared with."],
-          "howTo": ["Tap a piece to turn it a quarter. The water runs from the pump along every pipe that joins, and drips out of any open end.", "Tap a piece to turn it a quarter. The water runs from the pump along every pipe that joins, and drips out of any open end."],
-          "turn": ["Turn", "Turn"],
+          "bigNote": ["Soixante-quatre niveaux avec de grosses pièces parmi les pièces ordinaires, de facile à difficile à toutes les tailles de 5×5 à 20×20, et chacun a exactement une solution. Les premiers niveaux ont quelques grosses pièces simples; les suivants en ont davantage, avec des formes plus délicates à l’intérieur, et font intervenir des blocs qui tournent d’un seul tenant, une deuxième pompe, des murs et des bords reliés. Un bloc de 16 s’ouvre quand le précédent est entièrement résolu.", "Sixty-four levels with big pieces among the ordinary ones, easy to hard across every size from 5×5 to 20×20, and each has exactly one answer. The first levels have a few plain big pieces; later ones have more of them, with trickier shapes inside, and take in blocks that turn as one, a second pump, walls and edges that join. A block of 16 opens when the one before it is all solved."],
+          "levelsNote": ["Chaque taille a des niveaux fixes, 256 jusqu’à 14×14 et 64 sur les très grands plateaux, de facile à difficile, et chacun a exactement une solution. Un niveau peut venir avec une variante : plusieurs pompes, pièces verrouillées, murs, bords reliés, ou un seul chemin de l’entrée à la sortie. Un bloc de 16 niveaux s’ouvre quand le précédent est résolu.", "Every size has fixed levels, 256 of them up to 14×14 and 64 on the huge boards, easy to hard, and each has exactly one answer. A level can come with a twist: several pumps, locked pieces, walls, edges that join, or a single path from an inlet to an outlet. A block of 16 levels opens when the one before it is solved."],
+          "levelsLine": ["Aussi des niveaux fixes à chacune des 16 tailles, de facile à difficile : 256 à chacune de 5×5 à 14×14 et des plateaux longs 5×7, 6×10 et 8×14, et 64 à chacune des très grandes tailles 20×20, 28×28 et 20×50.", "Also fixed levels at each of 16 sizes, easy to hard: 256 at each from 5×5 to 14×14 and the long boards 5×7, 6×10 and 8×14, and 64 at each of the huge 20×20, 28×28 and 20×50."],
+          "levelsNoHint": ["Un niveau n’a pas d’indice, alors un temps sur l’un peut être comparé à celui de n’importe qui", "A level has no hint, so a time on it is one anybody can be compared with"],
+          "levelsNoHelp": ["Un niveau n’a ni indice ni chronomètre, alors un temps sur l’un peut être comparé à celui de n’importe qui.", "A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "howTo": ["Touchez une pièce pour la tourner d’un quart de tour. L’eau coule de la pompe le long de chaque tuyau relié, et s’égoutte par toute extrémité ouverte.", "Tap a piece to turn it a quarter. The water runs from the pump along every pipe that joins, and drips out of any open end."],
+          "turn": ["Tourner", "Turn"],
           "status": {
             "by": 0,
             "is": {
@@ -121,19 +121,19 @@
                           "1": {
                             "by": 4,
                             "is": {
-                              "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
-                              "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                              "0": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                              "1": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                             },
-                            "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                            "other": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                           }
                         },
                         "other": {
                           "by": 4,
                           "is": {
-                            "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
-                            "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                            "0": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                            "1": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                           },
-                          "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                          "other": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                         }
                       }
                     },
@@ -143,19 +143,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
-                            "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                            "0": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                            "1": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                           },
-                          "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                          "other": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
-                          "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                          "0": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                          "1": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                         },
-                        "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                        "other": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                       }
                     }
                   },
@@ -168,19 +168,19 @@
                           "1": {
                             "by": 4,
                             "is": {
-                              "0": ["1 piece wet, nothing leaking.", "1 piece wet, nothing leaking."],
-                              "1": ["1 piece wet, 1 open end leaking.", "1 piece wet, 1 open end leaking."]
+                              "0": ["Pièces mouillées : 1, aucune fuite.", "1 piece wet, nothing leaking."],
+                              "1": ["Pièces mouillées : 1, 1 extrémité ouverte qui fuit.", "1 piece wet, 1 open end leaking."]
                             },
-                            "other": ["1 piece wet, {4} open ends leaking.", "1 piece wet, {4} open ends leaking."]
+                            "other": ["Pièces mouillées : 1, {4} extrémités ouvertes qui fuient.", "1 piece wet, {4} open ends leaking."]
                           }
                         },
                         "other": {
                           "by": 4,
                           "is": {
-                            "0": ["1 piece wet, nothing leaking.", "1 piece wet, nothing leaking."],
-                            "1": ["1 piece wet, 1 open end leaking.", "1 piece wet, 1 open end leaking."]
+                            "0": ["Pièces mouillées : 1, aucune fuite.", "1 piece wet, nothing leaking."],
+                            "1": ["Pièces mouillées : 1, 1 extrémité ouverte qui fuit.", "1 piece wet, 1 open end leaking."]
                           },
-                          "other": ["1 piece wet, {4} open ends leaking.", "1 piece wet, {4} open ends leaking."]
+                          "other": ["Pièces mouillées : 1, {4} extrémités ouvertes qui fuient.", "1 piece wet, {4} open ends leaking."]
                         }
                       }
                     },
@@ -190,19 +190,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["{2} pieces wet, nothing leaking.", "{2} pieces wet, nothing leaking."],
-                            "1": ["{2} pieces wet, 1 open end leaking.", "{2} pieces wet, 1 open end leaking."]
+                            "0": ["Pièces mouillées : {2}, aucune fuite.", "{2} pieces wet, nothing leaking."],
+                            "1": ["Pièces mouillées : {2}, 1 extrémité ouverte qui fuit.", "{2} pieces wet, 1 open end leaking."]
                           },
-                          "other": ["{2} pieces wet, {4} open ends leaking.", "{2} pieces wet, {4} open ends leaking."]
+                          "other": ["Pièces mouillées : {2}, {4} extrémités ouvertes qui fuient.", "{2} pieces wet, {4} open ends leaking."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["{2} pieces wet, nothing leaking.", "{2} pieces wet, nothing leaking."],
-                          "1": ["{2} pieces wet, 1 open end leaking.", "{2} pieces wet, 1 open end leaking."]
+                          "0": ["Pièces mouillées : {2}, aucune fuite.", "{2} pieces wet, nothing leaking."],
+                          "1": ["Pièces mouillées : {2}, 1 extrémité ouverte qui fuit.", "{2} pieces wet, 1 open end leaking."]
                         },
-                        "other": ["{2} pieces wet, {4} open ends leaking.", "{2} pieces wet, {4} open ends leaking."]
+                        "other": ["Pièces mouillées : {2}, {4} extrémités ouvertes qui fuient.", "{2} pieces wet, {4} open ends leaking."]
                       }
                     }
                   }
@@ -216,19 +216,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
-                            "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                            "0": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                            "1": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                           },
-                          "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                          "other": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
-                          "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                          "0": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                          "1": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                         },
-                        "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                        "other": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                       }
                     }
                   },
@@ -238,19 +238,19 @@
                       "1": {
                         "by": 4,
                         "is": {
-                          "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
-                          "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                          "0": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                          "1": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                         },
-                        "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                        "other": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                       }
                     },
                     "other": {
                       "by": 4,
                       "is": {
-                        "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
-                        "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                        "0": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                        "1": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                       },
-                      "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                      "other": ["L’eau va de l’entrée à la sortie par un seul chemin, et rien ne fuit.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                     }
                   }
                 }
@@ -267,19 +267,19 @@
                           "1": {
                             "by": 4,
                             "is": {
-                              "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
-                              "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                              "0": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."],
+                              "1": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."]
                             },
-                            "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                            "other": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."]
                           }
                         },
                         "other": {
                           "by": 4,
                           "is": {
-                            "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
-                            "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                            "0": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."],
+                            "1": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."]
                           },
-                          "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                          "other": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."]
                         }
                       }
                     },
@@ -289,19 +289,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
-                            "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                            "0": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."],
+                            "1": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."]
                           },
-                          "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                          "other": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
-                          "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                          "0": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."],
+                          "1": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."]
                         },
-                        "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                        "other": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."]
                       }
                     }
                   },
@@ -314,19 +314,19 @@
                           "1": {
                             "by": 4,
                             "is": {
-                              "0": ["1 of 1 piece wet, nothing leaking.", "1 of 1 piece wet, nothing leaking."],
-                              "1": ["1 of 1 piece wet, 1 open end leaking.", "1 of 1 piece wet, 1 open end leaking."]
+                              "0": ["Pièces mouillées : 1 sur 1, aucune fuite.", "1 of 1 piece wet, nothing leaking."],
+                              "1": ["Pièces mouillées : 1 sur 1, 1 extrémité ouverte qui fuit.", "1 of 1 piece wet, 1 open end leaking."]
                             },
-                            "other": ["1 of 1 piece wet, {4} open ends leaking.", "1 of 1 piece wet, {4} open ends leaking."]
+                            "other": ["Pièces mouillées : 1 sur 1, {4} extrémités ouvertes qui fuient.", "1 of 1 piece wet, {4} open ends leaking."]
                           }
                         },
                         "other": {
                           "by": 4,
                           "is": {
-                            "0": ["1 of {3} pieces wet, nothing leaking.", "1 of {3} pieces wet, nothing leaking."],
-                            "1": ["1 of {3} pieces wet, 1 open end leaking.", "1 of {3} pieces wet, 1 open end leaking."]
+                            "0": ["Pièces mouillées : 1 sur {3}, aucune fuite.", "1 of {3} pieces wet, nothing leaking."],
+                            "1": ["Pièces mouillées : 1 sur {3}, 1 extrémité ouverte qui fuit.", "1 of {3} pieces wet, 1 open end leaking."]
                           },
-                          "other": ["1 of {3} pieces wet, {4} open ends leaking.", "1 of {3} pieces wet, {4} open ends leaking."]
+                          "other": ["Pièces mouillées : 1 sur {3}, {4} extrémités ouvertes qui fuient.", "1 of {3} pieces wet, {4} open ends leaking."]
                         }
                       }
                     },
@@ -336,19 +336,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["{2} of 1 piece wet, nothing leaking.", "{2} of 1 piece wet, nothing leaking."],
-                            "1": ["{2} of 1 piece wet, 1 open end leaking.", "{2} of 1 piece wet, 1 open end leaking."]
+                            "0": ["Pièces mouillées : {2} sur 1, aucune fuite.", "{2} of 1 piece wet, nothing leaking."],
+                            "1": ["Pièces mouillées : {2} sur 1, 1 extrémité ouverte qui fuit.", "{2} of 1 piece wet, 1 open end leaking."]
                           },
-                          "other": ["{2} of 1 piece wet, {4} open ends leaking.", "{2} of 1 piece wet, {4} open ends leaking."]
+                          "other": ["Pièces mouillées : {2} sur 1, {4} extrémités ouvertes qui fuient.", "{2} of 1 piece wet, {4} open ends leaking."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["{2} of {3} pieces wet, nothing leaking.", "{2} of {3} pieces wet, nothing leaking."],
-                          "1": ["{2} of {3} pieces wet, 1 open end leaking.", "{2} of {3} pieces wet, 1 open end leaking."]
+                          "0": ["Pièces mouillées : {2} sur {3}, aucune fuite.", "{2} of {3} pieces wet, nothing leaking."],
+                          "1": ["Pièces mouillées : {2} sur {3}, 1 extrémité ouverte qui fuit.", "{2} of {3} pieces wet, 1 open end leaking."]
                         },
-                        "other": ["{2} of {3} pieces wet, {4} open ends leaking.", "{2} of {3} pieces wet, {4} open ends leaking."]
+                        "other": ["Pièces mouillées : {2} sur {3}, {4} extrémités ouvertes qui fuient.", "{2} of {3} pieces wet, {4} open ends leaking."]
                       }
                     }
                   }
@@ -362,19 +362,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
-                            "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                            "0": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."],
+                            "1": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."]
                           },
-                          "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                          "other": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
-                          "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                          "0": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."],
+                          "1": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."]
                         },
-                        "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                        "other": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."]
                       }
                     }
                   },
@@ -384,19 +384,19 @@
                       "1": {
                         "by": 4,
                         "is": {
-                          "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
-                          "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                          "0": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."],
+                          "1": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."]
                         },
-                        "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                        "other": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."]
                       }
                     },
                     "other": {
                       "by": 4,
                       "is": {
-                        "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
-                        "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                        "0": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."],
+                        "1": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."]
                       },
-                      "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                      "other": ["Chaque pièce est mouillée et rien ne fuit.", "Every piece is wet and nothing leaks."]
                     }
                   }
                 }
@@ -413,19 +413,19 @@
                           "1": {
                             "by": 4,
                             "is": {
-                              "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                              "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                              "0": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."],
+                              "1": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                             },
-                            "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                            "other": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                           }
                         },
                         "other": {
                           "by": 4,
                           "is": {
-                            "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                            "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                            "0": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."],
+                            "1": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                           },
-                          "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "other": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                         }
                       }
                     },
@@ -435,19 +435,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                            "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                            "0": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."],
+                            "1": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                           },
-                          "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "other": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                          "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "0": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."],
+                          "1": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                         },
-                        "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "other": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                       }
                     }
                   },
@@ -460,19 +460,19 @@
                           "1": {
                             "by": 4,
                             "is": {
-                              "0": ["1 of 1 drain reached, nothing leaking.", "1 of 1 drain reached, nothing leaking."],
-                              "1": ["1 of 1 drain reached, 1 open end leaking.", "1 of 1 drain reached, 1 open end leaking."]
+                              "0": ["Drains atteints : 1 sur 1, aucune fuite.", "1 of 1 drain reached, nothing leaking."],
+                              "1": ["Drains atteints : 1 sur 1, 1 extrémité ouverte qui fuit.", "1 of 1 drain reached, 1 open end leaking."]
                             },
-                            "other": ["1 of 1 drain reached, {4} open ends leaking.", "1 of 1 drain reached, {4} open ends leaking."]
+                            "other": ["Drains atteints : 1 sur 1, {4} extrémités ouvertes qui fuient.", "1 of 1 drain reached, {4} open ends leaking."]
                           }
                         },
                         "other": {
                           "by": 4,
                           "is": {
-                            "0": ["1 of {3} drains reached, nothing leaking.", "1 of {3} drains reached, nothing leaking."],
-                            "1": ["1 of {3} drains reached, 1 open end leaking.", "1 of {3} drains reached, 1 open end leaking."]
+                            "0": ["Drains atteints : 1 sur {3}, aucune fuite.", "1 of {3} drains reached, nothing leaking."],
+                            "1": ["Drains atteints : 1 sur {3}, 1 extrémité ouverte qui fuit.", "1 of {3} drains reached, 1 open end leaking."]
                           },
-                          "other": ["1 of {3} drains reached, {4} open ends leaking.", "1 of {3} drains reached, {4} open ends leaking."]
+                          "other": ["Drains atteints : 1 sur {3}, {4} extrémités ouvertes qui fuient.", "1 of {3} drains reached, {4} open ends leaking."]
                         }
                       }
                     },
@@ -482,19 +482,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["{2} of 1 drain reached, nothing leaking.", "{2} of 1 drain reached, nothing leaking."],
-                            "1": ["{2} of 1 drain reached, 1 open end leaking.", "{2} of 1 drain reached, 1 open end leaking."]
+                            "0": ["Drains atteints : {2} sur 1, aucune fuite.", "{2} of 1 drain reached, nothing leaking."],
+                            "1": ["Drains atteints : {2} sur 1, 1 extrémité ouverte qui fuit.", "{2} of 1 drain reached, 1 open end leaking."]
                           },
-                          "other": ["{2} of 1 drain reached, {4} open ends leaking.", "{2} of 1 drain reached, {4} open ends leaking."]
+                          "other": ["Drains atteints : {2} sur 1, {4} extrémités ouvertes qui fuient.", "{2} of 1 drain reached, {4} open ends leaking."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["{2} of {3} drains reached, nothing leaking.", "{2} of {3} drains reached, nothing leaking."],
-                          "1": ["{2} of {3} drains reached, 1 open end leaking.", "{2} of {3} drains reached, 1 open end leaking."]
+                          "0": ["Drains atteints : {2} sur {3}, aucune fuite.", "{2} of {3} drains reached, nothing leaking."],
+                          "1": ["Drains atteints : {2} sur {3}, 1 extrémité ouverte qui fuit.", "{2} of {3} drains reached, 1 open end leaking."]
                         },
-                        "other": ["{2} of {3} drains reached, {4} open ends leaking.", "{2} of {3} drains reached, {4} open ends leaking."]
+                        "other": ["Drains atteints : {2} sur {3}, {4} extrémités ouvertes qui fuient.", "{2} of {3} drains reached, {4} open ends leaking."]
                       }
                     }
                   }
@@ -508,19 +508,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                            "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                            "0": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."],
+                            "1": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                           },
-                          "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "other": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                          "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "0": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."],
+                          "1": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                         },
-                        "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "other": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                       }
                     }
                   },
@@ -530,19 +530,19 @@
                       "1": {
                         "by": 4,
                         "is": {
-                          "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                          "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "0": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."],
+                          "1": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                         },
-                        "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "other": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                       }
                     },
                     "other": {
                       "by": 4,
                       "is": {
-                        "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                        "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "0": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."],
+                        "1": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                       },
-                      "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      "other": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                     }
                   }
                 }
@@ -560,19 +560,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                            "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                            "0": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."],
+                            "1": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                           },
-                          "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "other": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                          "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "0": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."],
+                          "1": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                         },
-                        "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "other": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                       }
                     }
                   },
@@ -582,19 +582,19 @@
                       "1": {
                         "by": 4,
                         "is": {
-                          "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                          "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "0": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."],
+                          "1": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                         },
-                        "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "other": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                       }
                     },
                     "other": {
                       "by": 4,
                       "is": {
-                        "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                        "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "0": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."],
+                        "1": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                       },
-                      "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      "other": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                     }
                   }
                 },
@@ -607,19 +607,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["1 of 1 drain reached, nothing leaking.", "1 of 1 drain reached, nothing leaking."],
-                            "1": ["1 of 1 drain reached, 1 open end leaking.", "1 of 1 drain reached, 1 open end leaking."]
+                            "0": ["Drains atteints : 1 sur 1, aucune fuite.", "1 of 1 drain reached, nothing leaking."],
+                            "1": ["Drains atteints : 1 sur 1, 1 extrémité ouverte qui fuit.", "1 of 1 drain reached, 1 open end leaking."]
                           },
-                          "other": ["1 of 1 drain reached, {4} open ends leaking.", "1 of 1 drain reached, {4} open ends leaking."]
+                          "other": ["Drains atteints : 1 sur 1, {4} extrémités ouvertes qui fuient.", "1 of 1 drain reached, {4} open ends leaking."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["1 of {3} drains reached, nothing leaking.", "1 of {3} drains reached, nothing leaking."],
-                          "1": ["1 of {3} drains reached, 1 open end leaking.", "1 of {3} drains reached, 1 open end leaking."]
+                          "0": ["Drains atteints : 1 sur {3}, aucune fuite.", "1 of {3} drains reached, nothing leaking."],
+                          "1": ["Drains atteints : 1 sur {3}, 1 extrémité ouverte qui fuit.", "1 of {3} drains reached, 1 open end leaking."]
                         },
-                        "other": ["1 of {3} drains reached, {4} open ends leaking.", "1 of {3} drains reached, {4} open ends leaking."]
+                        "other": ["Drains atteints : 1 sur {3}, {4} extrémités ouvertes qui fuient.", "1 of {3} drains reached, {4} open ends leaking."]
                       }
                     }
                   },
@@ -629,19 +629,19 @@
                       "1": {
                         "by": 4,
                         "is": {
-                          "0": ["{2} of 1 drain reached, nothing leaking.", "{2} of 1 drain reached, nothing leaking."],
-                          "1": ["{2} of 1 drain reached, 1 open end leaking.", "{2} of 1 drain reached, 1 open end leaking."]
+                          "0": ["Drains atteints : {2} sur 1, aucune fuite.", "{2} of 1 drain reached, nothing leaking."],
+                          "1": ["Drains atteints : {2} sur 1, 1 extrémité ouverte qui fuit.", "{2} of 1 drain reached, 1 open end leaking."]
                         },
-                        "other": ["{2} of 1 drain reached, {4} open ends leaking.", "{2} of 1 drain reached, {4} open ends leaking."]
+                        "other": ["Drains atteints : {2} sur 1, {4} extrémités ouvertes qui fuient.", "{2} of 1 drain reached, {4} open ends leaking."]
                       }
                     },
                     "other": {
                       "by": 4,
                       "is": {
-                        "0": ["{2} of {3} drains reached, nothing leaking.", "{2} of {3} drains reached, nothing leaking."],
-                        "1": ["{2} of {3} drains reached, 1 open end leaking.", "{2} of {3} drains reached, 1 open end leaking."]
+                        "0": ["Drains atteints : {2} sur {3}, aucune fuite.", "{2} of {3} drains reached, nothing leaking."],
+                        "1": ["Drains atteints : {2} sur {3}, 1 extrémité ouverte qui fuit.", "{2} of {3} drains reached, 1 open end leaking."]
                       },
-                      "other": ["{2} of {3} drains reached, {4} open ends leaking.", "{2} of {3} drains reached, {4} open ends leaking."]
+                      "other": ["Drains atteints : {2} sur {3}, {4} extrémités ouvertes qui fuient.", "{2} of {3} drains reached, {4} open ends leaking."]
                     }
                   }
                 }
@@ -655,19 +655,19 @@
                       "1": {
                         "by": 4,
                         "is": {
-                          "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                          "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "0": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."],
+                          "1": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                         },
-                        "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "other": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                       }
                     },
                     "other": {
                       "by": 4,
                       "is": {
-                        "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                        "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "0": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."],
+                        "1": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                       },
-                      "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      "other": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                     }
                   }
                 },
@@ -677,19 +677,19 @@
                     "1": {
                       "by": 4,
                       "is": {
-                        "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                        "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "0": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."],
+                        "1": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                       },
-                      "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      "other": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                     }
                   },
                   "other": {
                     "by": 4,
                     "is": {
-                      "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                      "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      "0": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."],
+                      "1": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                     },
-                    "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                    "other": ["Chaque drain est atteint et rien ne fuit.", "Every drain is reached and nothing leaks."]
                   }
                 }
               }
@@ -700,130 +700,130 @@
       "tobiishi": {
         "chips": {
           "difficulty": {
-            "label": ["Difficulty", "Difficulty"],
-            "says": ["How many jumps the shortest way to the goal has: 3 is one mark, 6 is three and 9 is five. More jumps means more pegs, and more ways to get stuck.", "How many jumps the shortest way to the goal has: 3 is one mark, 6 is three and 9 is five. More jumps means more pegs, and more ways to get stuck."]
+            "label": ["Difficulté", "Difficulty"],
+            "says": ["Le nombre de sauts du plus court chemin vers l’objectif : 3 vaut une marque, 6 en vaut trois et 9 en vaut cinq. Plus de sauts veut dire plus de chevilles, et plus de façons de se retrouver bloqué.", "How many jumps the shortest way to the goal has: 3 is one mark, 6 is three and 9 is five. More jumps means more pegs, and more ways to get stuck."]
           }
         },
         "copy": {
-          "levelsNote": ["A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with.", "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
-          "howTo": ["Tap a peg, then the empty hole it should jump to, or drag it there. Leave one peg, in the goal.", "Tap a peg, then the empty hole it should jump to, or drag it there. Leave one peg, in the goal."],
+          "levelsNote": ["Un niveau est un plateau avec quelques chevilles et un trou d’objectif, le même pour tout le monde. Choisissez une longueur, puis n’importe quel niveau : Commencer joue le premier que vous n’avez pas résolu. Un niveau n’a ni indice ni chronomètre, alors un temps sur l’un peut être comparé à celui de n’importe qui.", "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "howTo": ["Touchez une cheville, puis le trou vide où elle doit sauter, ou faites-l’y glisser. Laissez une seule cheville, dans l’objectif.", "Tap a peg, then the empty hole it should jump to, or drag it there. Leave one peg, in the goal."],
           "status": {
             "by": 0,
             "is": {
               "1": {
                 "by": 1,
                 "is": {
-                  "1": ["1 peg left after 1 jump.", "1 peg left after 1 jump."]
+                  "1": ["Chevilles restantes : 1. Sauts : 1.", "1 peg left after 1 jump."]
                 },
-                "other": ["1 peg left after {1} jumps.", "1 peg left after {1} jumps."]
+                "other": ["Chevilles restantes : 1. Sauts : {1}.", "1 peg left after {1} jumps."]
               }
             },
             "other": {
               "by": 1,
               "is": {
-                "1": ["{0} pegs left after 1 jump.", "{0} pegs left after 1 jump."]
+                "1": ["Chevilles restantes : {0}. Sauts : 1.", "{0} pegs left after 1 jump."]
               },
-              "other": ["{0} pegs left after {1} jumps.", "{0} pegs left after {1} jumps."]
+              "other": ["Chevilles restantes : {0}. Sauts : {1}.", "{0} pegs left after {1} jumps."]
             }
           },
-          "stuck": ["No jump is left. Undo a jump and try another order.", "No jump is left. Undo a jump and try another order."],
-          "wrongHole": ["One peg is left, but not in the goal. Undo and try another order.", "One peg is left, but not in the goal. Undo and try another order."],
-          "levelsLine": ["27 of 3 jumps, 27 of 6 jumps, 27 of 9 jumps: nine boards, three goal holes each.", "27 of 3 jumps, 27 of 6 jumps, 27 of 9 jumps: nine boards, three goal holes each."]
+          "stuck": ["Aucun saut n’est possible. Annulez un saut et essayez un autre ordre.", "No jump is left. Undo a jump and try another order."],
+          "wrongHole": ["Il reste une cheville, mais pas dans l’objectif. Annulez et essayez un autre ordre.", "One peg is left, but not in the goal. Undo and try another order."],
+          "levelsLine": ["27 niveaux de 3 sauts, 27 de 6 sauts, 27 de 9 sauts : neuf plateaux, trois trous d’objectif chacun.", "27 of 3 jumps, 27 of 6 jumps, 27 of 9 jumps: nine boards, three goal holes each."]
         }
       },
       "cube": {
-        "label": ["A {0}×{0} cube. Drag a sticker to turn its layer, or drag around the cube to look at it.", "A {0}×{0} cube. Drag a sticker to turn its layer, or drag around the cube to look at it."],
-        "inspecting": ["Look it over: the clock starts in {0} or with your first turn.", "Look it over: the clock starts in {0} or with your first turn."],
-        "howTo": ["Drag a sticker to turn its layer; drag around the cube to look. Wheel over a sticker turns its row, Ctrl+wheel its column, Shift+wheel its face. Keys: R L U D F B, Shift for back, M E S, x y z, a digit first for an inner layer.", "Drag a sticker to turn its layer; drag around the cube to look. Wheel over a sticker turns its row, Ctrl+wheel its column, Shift+wheel its face. Keys: R L U D F B, Shift for back, M E S, x y z, a digit first for an inner layer."],
-        "solving": ["Turn it until every face is one colour.", "Turn it until every face is one colour."],
-        "scramble": ["Scramble", "Scramble"],
-        "undo": ["Undo", "Undo"],
-        "giveUp": ["Give up", "Give up"],
-        "resetLook": ["Front on", "Front on"],
+        "label": ["Un cube {0}×{0}. Faites glisser une pastille pour tourner sa couche, ou glissez autour du cube pour l’examiner.", "A {0}×{0} cube. Drag a sticker to turn its layer, or drag around the cube to look at it."],
+        "inspecting": ["Examinez-le : le chronomètre démarre dans {0} ou à votre premier mouvement.", "Look it over: the clock starts in {0} or with your first turn."],
+        "howTo": ["Faites glisser une pastille pour tourner sa couche; glissez autour du cube pour l’examiner. La molette sur une pastille tourne sa rangée, Ctrl+molette sa colonne, Maj+molette sa face. Touches : R L U D F B, Maj pour l’arrière, M E S, x y z, un chiffre d’abord pour une couche intérieure.", "Drag a sticker to turn its layer; drag around the cube to look. Wheel over a sticker turns its row, Ctrl+wheel its column, Shift+wheel its face. Keys: R L U D F B, Shift for back, M E S, x y z, a digit first for an inner layer."],
+        "solving": ["Tournez-le jusqu’à ce que chaque face soit d’une seule couleur.", "Turn it until every face is one colour."],
+        "scramble": ["Mélanger", "Scramble"],
+        "undo": ["Annuler", "Undo"],
+        "giveUp": ["Abandonner", "Give up"],
+        "resetLook": ["De face", "Front on"],
         "moves": {
           "by": 0,
           "is": {
-            "1": ["1 move", "1 move"]
+            "1": ["1 mouvement", "1 move"]
           },
-          "other": ["{0} moves", "{0} moves"]
+          "other": ["{0} mouvements", "{0} moves"]
         },
-        "zoomGroup": ["Zoom the cube", "Zoom the cube"],
-        "zoomIn": ["Zoom the cube in", "Zoom the cube in"],
-        "zoomOut": ["Zoom the cube out", "Zoom the cube out"],
-        "zoomReset": ["Put the cube back to its first size", "Put the cube back to its first size"],
-        "zoomHow": ["Pinch, or hold Alt and use the wheel, to zoom.", "Pinch, or hold Alt and use the wheel, to zoom."],
-        "replayStart": ["The scramble", "The scramble"],
-        "replayAt": ["Move {0} of {1}", "Move {0} of {1}"],
-        "replaySolved": ["Step through the solve with the scrubber, from the scramble to solved.", "Step through the solve with the scrubber, from the scramble to solved."],
-        "replayGivenUp": ["Given up here: step back through how it got there.", "Given up here: step back through how it got there."],
-        "replayNone": ["The scramble, as it was dealt.", "The scramble, as it was dealt."],
-        "guideOpen": ["Show me how", "Show me how"],
-        "guideCost": ["Shows the next step of the beginner's method. A solve that uses it still counts, but scores no points and stays off the fastest tables.", "Shows the next step of the beginner's method. A solve that uses it still counts, but scores no points and stays off the fastest tables."],
-        "guideNext": ["Next", "Next"],
+        "zoomGroup": ["Zoomer le cube", "Zoom the cube"],
+        "zoomIn": ["Agrandir le cube", "Zoom the cube in"],
+        "zoomOut": ["Réduire le cube", "Zoom the cube out"],
+        "zoomReset": ["Remettre le cube à sa taille initiale", "Put the cube back to its first size"],
+        "zoomHow": ["Pincez, ou maintenez Alt et utilisez la molette, pour zoomer.", "Pinch, or hold Alt and use the wheel, to zoom."],
+        "replayStart": ["Le mélange", "The scramble"],
+        "replayAt": ["Mouvement {0} sur {1}", "Move {0} of {1}"],
+        "replaySolved": ["Parcourez la solution avec le curseur, du mélange jusqu’au cube résolu.", "Step through the solve with the scrubber, from the scramble to solved."],
+        "replayGivenUp": ["Abandonné ici : revenez en arrière pour voir comment on en est arrivé là.", "Given up here: step back through how it got there."],
+        "replayNone": ["Le mélange, tel qu’il a été distribué.", "The scramble, as it was dealt."],
+        "guideOpen": ["Montrez-moi comment", "Show me how"],
+        "guideCost": ["Affiche la prochaine étape de la méthode pour débutants. Une résolution qui l’utilise compte quand même, mais ne rapporte aucun point et reste hors des tableaux des plus rapides.", "Shows the next step of the beginner's method. A solve that uses it still counts, but scores no points and stays off the fastest tables."],
+        "guideNext": ["Suivant", "Next"],
         "guideLeft": {
           "by": 0,
           "is": {
-            "1": ["1 step to go", "1 step to go"]
+            "1": ["1 étape restante", "1 step to go"]
           },
-          "other": ["{0} steps to go", "{0} steps to go"]
+          "other": ["{0} étapes restantes", "{0} steps to go"]
         },
-        "guideTurn": ["Turn it for me", "Turn it for me"],
-        "guideHide": ["Hide", "Hide"],
-        "guideOnCube": ["Show me on the cube", "Show me on the cube"],
-        "guideOffCube": ["Stop showing it on the cube", "Stop showing it on the cube"],
-        "guideMoveNow": ["Now", "Now"],
-        "guideShow": ["Show the next step", "Show the next step"],
-        "guideSizes": ["The step-by-step help is for the 2×2 and 3×3.", "The step-by-step help is for the 2×2 and 3×3."],
-        "guideLearn": ["Learn the method", "Learn the method"]
+        "guideTurn": ["Tournez-le pour moi", "Turn it for me"],
+        "guideHide": ["Masquer", "Hide"],
+        "guideOnCube": ["Montrez-moi sur le cube", "Show me on the cube"],
+        "guideOffCube": ["Ne plus l’afficher sur le cube", "Stop showing it on the cube"],
+        "guideMoveNow": ["Maintenant", "Now"],
+        "guideShow": ["Afficher la prochaine étape", "Show the next step"],
+        "guideSizes": ["L’aide pas à pas est offerte pour les 2×2 et 3×3.", "The step-by-step help is for the 2×2 and 3×3."],
+        "guideLearn": ["Apprendre la méthode", "Learn the method"]
       },
       "tsunagiChips": {
         "difficulty": {
-          "label": ["Difficulty", "Difficulty"],
-          "says": ["How hard this level measured among this size's levels: its corners, the guessing it asks for, the cells you cannot fill by forced moves, and its longest line.", "How hard this level measured among this size's levels: its corners, the guessing it asks for, the cells you cannot fill by forced moves, and its longest line."]
+          "label": ["Difficulté", "Difficulty"],
+          "says": ["La difficulté de ce niveau mesurée parmi les niveaux de cette taille : ses coins, les essais à l’aveugle qu’il exige, les cases qu’on ne peut pas remplir par des coups forcés, et sa plus longue ligne.", "How hard this level measured among this size's levels: its corners, the guessing it asks for, the cells you cannot fill by forced moves, and its longest line."]
         },
         "bridges": {
-          "label": ["Bridges", "Bridges"],
-          "says": ["A bridge is crossed by two lines: one straight across, a different one straight down. Neither may turn on it, and both must cross.", "A bridge is crossed by two lines: one straight across, a different one straight down. Neither may turn on it, and both must cross."]
+          "label": ["Ponts", "Bridges"],
+          "says": ["Un pont est franchi par deux lignes : l’une tout droit en travers, une autre tout droit vers le bas. Aucune ne peut tourner dessus, et les deux doivent le traverser.", "A bridge is crossed by two lines: one straight across, a different one straight down. Neither may turn on it, and both must cross."]
         },
         "walls": {
-          "label": ["Walls", "Walls"],
-          "says": ["No line may cross a wall, or go into a blocked cell.", "No line may cross a wall, or go into a blocked cell."]
+          "label": ["Murs", "Walls"],
+          "says": ["Aucune ligne ne peut traverser un mur ni entrer dans une case bloquée.", "No line may cross a wall, or go into a blocked cell."]
         },
         "waypoints": {
-          "label": ["Waypoints", "Waypoints"],
-          "says": ["A ring on a cell is a waypoint: the line of its colour must pass through it, and no other line may.", "A ring on a cell is a waypoint: the line of its colour must pass through it, and no other line may."]
+          "label": ["Points de passage", "Waypoints"],
+          "says": ["Un anneau sur une case est un point de passage : la ligne de sa couleur doit y passer, et aucune autre ligne ne le peut.", "A ring on a cell is a waypoint: the line of its colour must pass through it, and no other line may."]
         },
         "wrap": {
-          "label": ["Wrap", "Wrap"],
-          "says": ["The edges join: a line leaving one side comes back in on the other. Drag off an edge onto its faded copy, then carry on from the line's end on the far side.", "The edges join: a line leaving one side comes back in on the other. Drag off an edge onto its faded copy, then carry on from the line's end on the far side."]
+          "label": ["Bords bouclés", "Wrap"],
+          "says": ["Les bords se rejoignent : une ligne qui quitte un côté revient par l’autre. Glissez au-delà d’un bord sur sa copie estompée, puis poursuivez à partir du bout de la ligne de l’autre côté.", "The edges join: a line leaving one side comes back in on the other. Drag off an edge onto its faded copy, then carry on from the line's end on the far side."]
         },
         "portals": {
-          "label": ["Portals", "Portals"],
-          "says": ["Two rings alike are a portal. A line that goes into one comes out of the other, going the same way, and both rings are cells it fills. Each portal is gone through by exactly one line, once. Point at a ring, or tap it, to see its partner.", "Two rings alike are a portal. A line that goes into one comes out of the other, going the same way, and both rings are cells it fills. Each portal is gone through by exactly one line, once. Point at a ring, or tap it, to see its partner."]
+          "label": ["Portails", "Portals"],
+          "says": ["Deux anneaux identiques forment un portail. Une ligne qui entre dans l’un sort par l’autre, dans la même direction, et les deux anneaux sont des cases qu’elle remplit. Chaque portail est traversé par exactement une ligne, une seule fois. Pointez un anneau, ou touchez-le, pour voir son partenaire.", "Two rings alike are a portal. A line that goes into one comes out of the other, going the same way, and both rings are cells it fills. Each portal is gone through by exactly one line, once. Point at a ring, or tap it, to see its partner."]
         },
         "explosions": {
           "label": ["Explosions", "Explosions"],
-          "says": ["Every few strokes, a drawn line is broken: cut back to half, or on the hardest boards wiped with a line beside it cut too. The count under the board says when the next one goes off. The same strokes always break the same line, and the stroke that solves the level sets nothing off.", "Every few strokes, a drawn line is broken: cut back to half, or on the hardest boards wiped with a line beside it cut too. The count under the board says when the next one goes off. The same strokes always break the same line, and the stroke that solves the level sets nothing off."]
+          "says": ["Tous les quelques tracés, une ligne dessinée est brisée : réduite de moitié, ou, sur les plateaux les plus difficiles, effacée alors qu’une ligne voisine est aussi coupée. Le compte sous le plateau indique quand la prochaine se déclenche. Les mêmes tracés brisent toujours la même ligne, et le tracé qui résout le niveau ne déclenche rien.", "Every few strokes, a drawn line is broken: cut back to half, or on the hardest boards wiped with a line beside it cut too. The count under the board says when the next one goes off. The same strokes always break the same line, and the stroke that solves the level sets nothing off."]
         },
         "strokes": {
-          "label": ["Stroke limit", "Stroke limit"],
-          "says": ["Only so many strokes: every time you lift your finger having changed the board, one is spent, and Undo gives none back. Run out before it is solved and Restart gives you them all again.", "Only so many strokes: every time you lift your finger having changed the board, one is spent, and Undo gives none back. Run out before it is solved and Restart gives you them all again."]
+          "label": ["Limite de tracés", "Stroke limit"],
+          "says": ["Un nombre limité de tracés : chaque fois que vous levez le doigt après avoir modifié le plateau, un tracé est dépensé, et Annuler n’en rend aucun. Si vous n’en avez plus avant d’avoir résolu le niveau, Recommencer vous les rend tous.", "Only so many strokes: every time you lift your finger having changed the board, one is spent, and Undo gives none back. Run out before it is solved and Restart gives you them all again."]
         },
         "sparse": {
-          "label": ["Few lines", "Few lines"],
-          "says": ["Fewer pairs than a board this size usually has, so each line is long and has far to go. No new rule: the distance is the difficulty.", "Fewer pairs than a board this size usually has, so each line is long and has far to go. No new rule: the distance is the difficulty."]
+          "label": ["Peu de lignes", "Few lines"],
+          "says": ["Moins de paires qu’un plateau de cette taille n’en a d’habitude, alors chaque ligne est longue et a beaucoup de chemin à parcourir. Aucune nouvelle règle : la distance fait la difficulté.", "Fewer pairs than a board this size usually has, so each line is long and has far to go. No new rule: the distance is the difficulty."]
         },
         "hexagon": {
-          "label": ["Hexagon", "Hexagon"],
-          "says": ["A honeycomb: every cell has six neighbours, so a line may run up and down, side to side, and along both slants.", "A honeycomb: every cell has six neighbours, so a line may run up and down, side to side, and along both slants."]
+          "label": ["Hexagone", "Hexagon"],
+          "says": ["Un nid d’abeilles : chaque case a six voisines, alors une ligne peut aller de haut en bas, d’un côté à l’autre, et le long des deux obliques.", "A honeycomb: every cell has six neighbours, so a line may run up and down, side to side, and along both slants."]
         },
         "teaches": {
-          "label": ["New: {0}", "New: {0}"],
-          "says": ["This block's new idea: its 15th level shows it gently.", "This block's new idea: its 15th level shows it gently."]
+          "label": ["Nouveau : {0}", "New: {0}"],
+          "says": ["La nouvelle idée de ce bloc : son 15e niveau la présente en douceur.", "This block's new idea: its 15th level shows it gently."]
         },
         "tests": {
-          "label": ["Block's test", "Block's test"],
-          "says": ["This block's test: its 16th level uses its twist hard.", "This block's test: its 16th level uses its twist hard."]
+          "label": ["Épreuve du bloc", "Block's test"],
+          "says": ["L’épreuve de ce bloc : son 16e niveau exploite fortement sa variante.", "This block's test: its 16th level uses its twist hard."]
         }
       }
     }

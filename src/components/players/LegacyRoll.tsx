@@ -48,7 +48,7 @@ export async function LegacyRoll({
             </Link>
             <span className="text-muted">
               {say.say("players.rollLine", {
-                possessive: say.locale === "ja" ? "" : (legacy.possessive ?? "their"),
+                possessive: say.locale === "en" ? (legacy.possessive ?? "their") : "",
                 sites: say.list(legacy.sources.map((source) => source.site)),
               })}
             </span>

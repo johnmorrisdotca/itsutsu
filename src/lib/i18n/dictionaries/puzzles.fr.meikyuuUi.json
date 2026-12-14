@@ -4,257 +4,257 @@
       "meikyuu": {
         "shape": {
           "square": {
-            "says": ["Square cells, in columns and rows.", "Square cells, in columns and rows."]
+            "says": ["Cases carrées, en colonnes et en rangées.", "Square cells, in columns and rows."]
           },
           "hex": {
-            "says": ["Hexagonal cells, six neighbours each, every other row shifted.", "Hexagonal cells, six neighbours each, every other row shifted."]
+            "says": ["Cases hexagonales, six voisines chacune, une rangée sur deux décalée.", "Hexagonal cells, six neighbours each, every other row shifted."]
           },
           "triangle": {
-            "says": ["Triangular cells pointing up and down in turn, three neighbours each.", "Triangular cells pointing up and down in turn, three neighbours each."]
+            "says": ["Cases triangulaires pointant tour à tour vers le haut et vers le bas, trois voisines chacune.", "Triangular cells pointing up and down in turn, three neighbours each."]
           },
           "circle": {
-            "says": ["Rings round a middle cell, the outer rings with more cells than the inner.", "Rings round a middle cell, the outer rings with more cells than the inner."]
+            "says": ["Anneaux autour d’une case centrale, les anneaux extérieurs ayant plus de cases que les intérieurs.", "Rings round a middle cell, the outer rings with more cells than the inner."]
           },
           "heart": {
-            "says": ["Square cells inside the outline of a heart.", "Square cells inside the outline of a heart."]
+            "says": ["Cases carrées à l’intérieur du contour d’un cœur.", "Square cells inside the outline of a heart."]
           },
           "leaf": {
-            "says": ["Square cells inside the outline of a leaf.", "Square cells inside the outline of a leaf."]
+            "says": ["Cases carrées à l’intérieur du contour d’une feuille.", "Square cells inside the outline of a leaf."]
           },
           "star": {
-            "says": ["Square cells inside the outline of a star.", "Square cells inside the outline of a star."]
+            "says": ["Cases carrées à l’intérieur du contour d’une étoile.", "Square cells inside the outline of a star."]
           },
           "ring": {
-            "says": ["Square cells in a ring, round a hole in the middle.", "Square cells in a ring, round a hole in the middle."]
+            "says": ["Cases carrées en anneau, autour d’un trou au milieu.", "Square cells in a ring, round a hole in the middle."]
           },
           "diamond": {
-            "says": ["Square cells inside a diamond.", "Square cells inside a diamond."]
+            "says": ["Cases carrées à l’intérieur d’un losange.", "Square cells inside a diamond."]
           },
           "cross": {
-            "says": ["Square cells in the shape of a cross.", "Square cells in the shape of a cross."]
+            "says": ["Cases carrées en forme de croix.", "Square cells in the shape of a cross."]
           },
           "moon": {
-            "says": ["Square cells in the shape of a crescent moon.", "Square cells in the shape of a crescent moon."]
+            "says": ["Cases carrées en forme de croissant de lune.", "Square cells in the shape of a crescent moon."]
           },
           "hexagon": {
-            "says": ["Hexagonal cells, in the shape of one big hexagon.", "Hexagonal cells, in the shape of one big hexagon."]
+            "says": ["Cases hexagonales, en forme d’un grand hexagone.", "Hexagonal cells, in the shape of one big hexagon."]
           },
           "pyramid": {
-            "says": ["Triangular cells, in the shape of one big triangle.", "Triangular cells, in the shape of one big triangle."]
+            "says": ["Cases triangulaires, en forme d’un grand triangle.", "Triangular cells, in the shape of one big triangle."]
           }
         },
         "way": {
           "enter-leave": {
-            "label": ["In and out", "In and out"],
-            "says": ["In at one door in the outer wall, out at another, the two as far apart as the maze allows.", "In at one door in the outer wall, out at another, the two as far apart as the maze allows."]
+            "label": ["Entrer et sortir", "In and out"],
+            "says": ["Entrer par une porte du mur extérieur, sortir par une autre, les deux aussi éloignées que le labyrinthe le permet.", "In at one door in the outer wall, out at another, the two as far apart as the maze allows."]
           },
           "to-goal": {
-            "label": ["Find the goal", "Find the goal"],
-            "says": ["From a cell inside the maze to a dot hidden deep in it.", "From a cell inside the maze to a dot hidden deep in it."]
+            "label": ["Trouver l’arrivée", "Find the goal"],
+            "says": ["D’une case à l’intérieur du labyrinthe jusqu’à un point caché au fond.", "From a cell inside the maze to a dot hidden deep in it."]
           },
           "centre-out": {
-            "label": ["Out from the middle", "Out from the middle"],
-            "says": ["From the middle of the shape out through a door in the outer wall.", "From the middle of the shape out through a door in the outer wall."]
+            "label": ["Sortir du milieu", "Out from the middle"],
+            "says": ["Du milieu de la forme jusqu’à l’extérieur par une porte du mur extérieur.", "From the middle of the shape out through a door in the outer wall."]
           },
           "keys": {
-            "label": ["Keys", "Keys"],
-            "says": ["From inside, picking up every key on the way to a door in the outer wall. A key is at the end of a branch, so each costs a detour. It is picked up by passing over it, and stays picked up when you draw back.", "From inside, picking up every key on the way to a door in the outer wall. A key is at the end of a branch, so each costs a detour. It is picked up by passing over it, and stays picked up when you draw back."]
+            "label": ["Clés", "Keys"],
+            "says": ["De l’intérieur, en ramassant chaque clé en chemin jusqu’à une porte du mur extérieur. Une clé est au bout d’une branche, alors chacune coûte un détour. On la ramasse en passant dessus, et elle reste ramassée quand vous revenez en arrière.", "From inside, picking up every key on the way to a door in the outer wall. A key is at the end of a branch, so each costs a detour. It is picked up by passing over it, and stays picked up when you draw back."]
           }
         },
         "solid": {
           "cube": {
-            "says": ["A d6: six square faces, each cut into squares, joined across every edge: four ways out of every cell.", "A d6: six square faces, each cut into squares, joined across every edge: four ways out of every cell."]
+            "says": ["Un d6 : six faces carrées, chacune découpée en carrés, jointes à travers chaque arête : quatre sorties depuis chaque case.", "A d6: six square faces, each cut into squares, joined across every edge: four ways out of every cell."]
           },
           "sphere": {
-            "says": ["A globe cut into hexagons, like a football, with twelve pentagons for corners: six ways out of a cell, five at a corner.", "A globe cut into hexagons, like a football, with twelve pentagons for corners: six ways out of a cell, five at a corner."]
+            "says": ["Un globe découpé en hexagones, comme un ballon de soccer, avec douze pentagones pour coins : six sorties depuis une case, cinq à un coin.", "A globe cut into hexagons, like a football, with twelve pentagons for corners: six ways out of a cell, five at a corner."]
           },
           "octahedron": {
-            "says": ["A d8: eight triangular faces, each cut into small triangles: three ways out of every cell.", "A d8: eight triangular faces, each cut into small triangles: three ways out of every cell."]
+            "says": ["Un d8 : huit faces triangulaires, chacune découpée en petits triangles : trois sorties depuis chaque case.", "A d8: eight triangular faces, each cut into small triangles: three ways out of every cell."]
           },
           "icosahedron": {
-            "says": ["A d20: twenty triangular faces, each cut into small triangles: three ways out of every cell.", "A d20: twenty triangular faces, each cut into small triangles: three ways out of every cell."]
+            "says": ["Un d20 : vingt faces triangulaires, chacune découpée en petits triangles : trois sorties depuis chaque case.", "A d20: twenty triangular faces, each cut into small triangles: three ways out of every cell."]
           },
           "tetrahedron": {
-            "says": ["A d4: four triangular faces, each cut into small triangles: three ways out of every cell.", "A d4: four triangular faces, each cut into small triangles: three ways out of every cell."]
+            "says": ["Un d4 : quatre faces triangulaires, chacune découpée en petits triangles : trois sorties depuis chaque case.", "A d4: four triangular faces, each cut into small triangles: three ways out of every cell."]
           },
           "prism": {
-            "says": ["A d3, the long die that rolls on its three sides: two triangles and three long rectangles, cut into squares and triangles.", "A d3, the long die that rolls on its three sides: two triangles and three long rectangles, cut into squares and triangles."]
+            "says": ["Un d3, le dé long qui roule sur ses trois côtés : deux triangles et trois longs rectangles, découpés en carrés et en triangles.", "A d3, the long die that rolls on its three sides: two triangles and three long rectangles, cut into squares and triangles."]
           },
           "trapezohedron": {
-            "says": ["A d10: ten kites, each cut into small squares: four ways out of every cell.", "A d10: ten kites, each cut into small squares: four ways out of every cell."]
+            "says": ["Un d10 : dix cerfs-volants, chacun découpé en petits carrés : quatre sorties depuis chaque case.", "A d10: ten kites, each cut into small squares: four ways out of every cell."]
           },
           "dodecahedron": {
-            "says": ["A d12: twelve pentagons, each cut into five squares: four ways out of every cell.", "A d12: twelve pentagons, each cut into five squares: four ways out of every cell."]
+            "says": ["Un d12 : douze pentagones, chacun découpé en cinq carrés : quatre sorties depuis chaque case.", "A d12: twelve pentagons, each cut into five squares: four ways out of every cell."]
           },
           "rhombic-dodecahedron": {
-            "says": ["The other d12: twelve diamonds, each cut into small squares: four ways out of every cell.", "The other d12: twelve diamonds, each cut into small squares: four ways out of every cell."]
+            "says": ["L’autre d12 : douze losanges, chacun découpé en petits carrés : quatre sorties depuis chaque case.", "The other d12: twelve diamonds, each cut into small squares: four ways out of every cell."]
           },
           "bipyramid": {
-            "says": ["A d16: sixteen triangles round two points, each cut into small triangles: three ways out of every cell.", "A d16: sixteen triangles round two points, each cut into small triangles: three ways out of every cell."]
+            "says": ["Un d16 : seize triangles autour de deux points, chacun découpé en petits triangles : trois sorties depuis chaque case.", "A d16: sixteen triangles round two points, each cut into small triangles: three ways out of every cell."]
           },
           "icositetrahedron": {
-            "says": ["A d24: twenty-four kites, each cut into small squares: four ways out of every cell.", "A d24: twenty-four kites, each cut into small squares: four ways out of every cell."]
+            "says": ["Un d24 : vingt-quatre cerfs-volants, chacun découpé en petits carrés : quatre sorties depuis chaque case.", "A d24: twenty-four kites, each cut into small squares: four ways out of every cell."]
           },
           "triacontahedron": {
-            "says": ["A d30: thirty diamonds, each cut into small squares: four ways out of every cell.", "A d30: thirty diamonds, each cut into small squares: four ways out of every cell."]
+            "says": ["Un d30 : trente losanges, chacun découpé en petits carrés : quatre sorties depuis chaque case.", "A d30: thirty diamonds, each cut into small squares: four ways out of every cell."]
           },
           "box": {
-            "says": ["A brick, three by two by one: its six faces cut into squares, joined across every edge.", "A brick, three by two by one: its six faces cut into squares, joined across every edge."]
+            "says": ["Une brique, trois sur deux sur un : ses six faces découpées en carrés, jointes à travers chaque arête.", "A brick, three by two by one: its six faces cut into squares, joined across every edge."]
           },
           "cross": {
-            "says": ["A plus sign in three dimensions: seven cubes, a cube on every face of the middle one. An arm can hide the part behind it, so the solid turns to a cell it hides.", "A plus sign in three dimensions: seven cubes, a cube on every face of the middle one. An arm can hide the part behind it, so the solid turns to a cell it hides."]
+            "says": ["Un signe plus en trois dimensions : sept cubes, un cube sur chaque face de celui du milieu. Un bras peut cacher ce qui est derrière lui, alors le solide tourne vers une case qu’il cache.", "A plus sign in three dimensions: seven cubes, a cube on every face of the middle one. An arm can hide the part behind it, so the solid turns to a cell it hides."]
           },
           "ring": {
-            "says": ["Eight cubes in a square round a hole. The far side shows through the hole, so the solid turns to a cell the near side hides.", "Eight cubes in a square round a hole. The far side shows through the hole, so the solid turns to a cell the near side hides."]
+            "says": ["Huit cubes en carré autour d’un trou. Le côté éloigné se voit à travers le trou, alors le solide tourne vers une case que le côté proche cache.", "Eight cubes in a square round a hole. The far side shows through the hole, so the solid turns to a cell the near side hides."]
           },
           "torus": {
-            "says": ["A doughnut: a tube bent into a ring, cut into squares all the way round both ways. The far side shows through the hole.", "A doughnut: a tube bent into a ring, cut into squares all the way round both ways. The far side shows through the hole."]
+            "says": ["Un tore, en forme de beigne : un tube courbé en anneau, découpé en carrés tout autour dans les deux sens. Le côté éloigné se voit à travers le trou.", "A torus, doughnut-shaped: a tube bent into a ring, cut into squares all the way round both ways. The far side shows through the hole."]
           },
           "star": {
-            "says": ["A five-pointed star, tips up, a little thick: its two faces and the rim round them are one surface. Turn it to its back or its rim to follow your line.", "A five-pointed star, tips up, a little thick: its two faces and the rim round them are one surface. Turn it to its back or its rim to follow your line."]
+            "says": ["Une étoile à cinq branches, pointe en haut, un peu épaisse : ses deux faces et le pourtour qui les entoure forment une seule surface. Tournez-la vers son dos ou son pourtour pour suivre votre ligne.", "A five-pointed star, tips up, a little thick: its two faces and the rim round them are one surface. Turn it to its back or its rim to follow your line."]
           },
           "heart": {
-            "says": ["A rounded heart with a cleft at the top, cut into small triangles: three ways out of every cell.", "A rounded heart with a cleft at the top, cut into small triangles: three ways out of every cell."]
+            "says": ["Un cœur arrondi avec une échancrure en haut, découpé en petits triangles : trois sorties depuis chaque case.", "A rounded heart with a cleft at the top, cut into small triangles: three ways out of every cell."]
           }
         },
         "surface": {
-          "label": ["Over the surface", "Over the surface"],
-          "says": ["From a cell on one side of the solid to a dot far across it, over the whole surface. Turn the solid to follow your line: it turns by itself when the line reaches the edge of the side you can see.", "From a cell on one side of the solid to a dot far across it, over the whole surface. Turn the solid to follow your line: it turns by itself when the line reaches the edge of the side you can see."]
+          "label": ["Sur la surface", "Over the surface"],
+          "says": ["D’une case d’un côté du solide jusqu’à un point loin de là, sur toute la surface. Tournez le solide pour suivre votre ligne : il tourne de lui-même quand la ligne atteint le bord du côté visible.", "From a cell on one side of the solid to a dot far across it, over the whole surface. Turn the solid to follow your line: it turns by itself when the line reaches the edge of the side you can see."]
         },
         "step": {
           "small": {
-            "label": ["Small", "Small"],
-            "says": ["About a hundred cells: the quick ones.", "About a hundred cells: the quick ones."]
+            "label": ["Petit", "Small"],
+            "says": ["Environ une centaine de cases : les plus rapides.", "About a hundred cells: the quick ones."]
           },
           "medium": {
-            "label": ["Medium", "Medium"],
-            "says": ["About three hundred cells.", "About three hundred cells."]
+            "label": ["Moyen", "Medium"],
+            "says": ["Environ trois cents cases.", "About three hundred cells."]
           },
           "large": {
-            "label": ["Large", "Large"],
-            "says": ["About six hundred and fifty cells: they take a while, and want the solid turned again and again.", "About six hundred and fifty cells: they take a while, and want the solid turned again and again."]
+            "label": ["Grand", "Large"],
+            "says": ["Environ six cent cinquante cases : ils prennent du temps, et demandent que le solide soit tourné encore et encore.", "About six hundred and fifty cells: they take a while, and want the solid turned again and again."]
           },
           "huge": {
-            "label": ["Huge", "Huge"],
-            "says": ["About thirteen hundred cells: zoom in, and turn the solid often.", "About thirteen hundred cells: zoom in, and turn the solid often."]
+            "label": ["Très grand", "Huge"],
+            "says": ["Environ treize cents cases : zoomez, et tournez souvent le solide.", "About thirteen hundred cells: zoom in, and turn the solid often."]
           },
           "colossal": {
             "label": ["Colossal", "Colossal"],
-            "says": ["About four thousand cells, the hardest there are: a cell is a finger wide only when you zoom in four times, so play it zoomed in and move about it.", "About four thousand cells, the hardest there are: a cell is a finger wide only when you zoom in four times, so play it zoomed in and move about it."]
+            "says": ["Environ quatre mille cases, les plus difficiles qui existent : une case n’a la largeur d’un doigt qu’en zoomant quatre fois, alors jouez en zoomant et déplacez-vous dedans.", "About four thousand cells, the hardest there are: a cell is a finger wide only when you zoom in four times, so play it zoomed in and move about it."]
           }
         },
         "turn": {
-          "legend": ["Turn the solid", "Turn the solid"],
-          "left": ["Turn left", "Turn left"],
-          "right": ["Turn right", "Turn right"],
-          "up": ["Turn up", "Turn up"],
-          "down": ["Turn down", "Turn down"],
-          "faceMe": ["Face me", "Face me"],
-          "faceMeSays": ["Turn the solid so that the end of your line faces you. With no line yet it is the start.", "Turn the solid so that the end of your line faces you. With no line yet it is the start."],
-          "only": ["Turn only", "Turn only"],
-          "onlySays": ["While it is on, a finger turns the solid wherever it drags and draws nothing. Press it again to draw. Dragging away from the end of your line turns the solid anyway.", "While it is on, a finger turns the solid wherever it drags and draws nothing. Press it again to draw. Dragging away from the end of your line turns the solid anyway."],
-          "howTo": ["Press the green start and drag along the passages. Drag away from your line, or press the arrows, to turn the solid; it turns by itself when your line reaches the edge of the side you can see. Face me brings the end of the line to the front.", "Press the green start and drag along the passages. Drag away from your line, or press the arrows, to turn the solid; it turns by itself when your line reaches the edge of the side you can see. Face me brings the end of the line to the front."]
+          "legend": ["Tourner le solide", "Turn the solid"],
+          "left": ["Tourner à gauche", "Turn left"],
+          "right": ["Tourner à droite", "Turn right"],
+          "up": ["Tourner vers le haut", "Turn up"],
+          "down": ["Tourner vers le bas", "Turn down"],
+          "faceMe": ["Face à moi", "Face me"],
+          "faceMeSays": ["Tourne le solide pour que le bout de votre ligne soit face à vous. S’il n’y a pas encore de ligne, c’est le départ.", "Turn the solid so that the end of your line faces you. With no line yet it is the start."],
+          "only": ["Rotation seule", "Turn only"],
+          "onlySays": ["Tant qu’il est activé, un doigt tourne le solide où qu’il glisse et ne dessine rien. Appuyez de nouveau pour dessiner. Glisser loin du bout de votre ligne tourne le solide de toute façon.", "While it is on, a finger turns the solid wherever it drags and draws nothing. Press it again to draw. Dragging away from the end of your line turns the solid anyway."],
+          "howTo": ["Appuyez sur le départ vert et glissez le long des passages. Glissez loin de votre ligne, ou appuyez sur les flèches, pour tourner le solide; il tourne de lui-même quand votre ligne atteint le bord du côté visible. Face à moi amène le bout de la ligne à l’avant.", "Press the green start and drag along the passages. Drag away from your line, or press the arrows, to turn the solid; it turns by itself when your line reaches the edge of the side you can see. Face me brings the end of the line to the front."]
         },
         "chips": {
           "difficulty": {
-            "label": ["Difficulty", "Difficulty"],
-            "says": ["How hard this level is to play, on a scale of 0 to 100: how long the way through is, how many forks it has, how often heading straight for the goal goes wrong, how far the wrong turns go, and how much of the map the way crosses. A way that stays in one corner counts for less.", "How hard this level is to play, on a scale of 0 to 100: how long the way through is, how many forks it has, how often heading straight for the goal goes wrong, how far the wrong turns go, and how much of the map the way crosses. A way that stays in one corner counts for less."]
+            "label": ["Difficulté", "Difficulty"],
+            "says": ["La difficulté de jouer ce niveau, sur une échelle de 0 à 100 : la longueur du chemin, le nombre de fourches, la fréquence à laquelle foncer vers l’arrivée est une erreur, la longueur des mauvais détours, et la part de la carte que le chemin traverse. Un chemin qui reste dans un coin compte pour moins.", "How hard this level is to play, on a scale of 0 to 100: how long the way through is, how many forks it has, how often heading straight for the goal goes wrong, how far the wrong turns go, and how much of the map the way crosses. A way that stays in one corner counts for less."]
           }
         },
         "wayUp": {
-          "legend": ["Tall mazes, which way up", "Tall mazes, which way up"],
+          "legend": ["Grands labyrinthes hauts, dans quel sens", "Tall mazes, which way up"],
           "auto": {
             "label": ["Auto", "Auto"],
-            "says": ["Upright on a phone held upright, and lying on its side where the screen is wide enough for it to be bigger that way.", "Upright on a phone held upright, and lying on its side where the screen is wide enough for it to be bigger that way."]
+            "says": ["Debout sur un téléphone tenu à la verticale, et couché sur le côté là où l’écran est assez large pour qu’il soit plus grand ainsi.", "Upright on a phone held upright, and lying on its side where the screen is wide enough for it to be bigger that way."]
           },
           "portrait": {
-            "label": ["Upright", "Upright"],
-            "says": ["Always stood up, two columns to three rows, as the maze was made.", "Always stood up, two columns to three rows, as the maze was made."]
+            "label": ["Debout", "Upright"],
+            "says": ["Toujours debout, deux colonnes pour trois rangées, comme le labyrinthe a été créé.", "Always stood up, two columns to three rows, as the maze was made."]
           },
           "landscape": {
-            "label": ["Lying down", "Lying down"],
-            "says": ["Always on its side, a quarter turn, which fits a wide screen. The line you draw is the same line either way up.", "Always on its side, a quarter turn, which fits a wide screen. The line you draw is the same line either way up."]
+            "label": ["Couché", "Lying down"],
+            "says": ["Toujours sur le côté, d’un quart de tour, ce qui convient à un écran large. La ligne que vous tracez est la même dans les deux sens.", "Always on its side, a quarter turn, which fits a wide screen. The line you draw is the same line either way up."]
           }
         },
         "progress": {
-          "legend": ["Solved", "Solved"],
-          "of": ["{0} of {1}", "{0} of {1}"],
-          "whole": ["All solved", "All solved"],
-          "cheer": ["Every {0} level is solved: all {1}. Well done!", "Every {0} level is solved: all {1}. Well done!"],
-          "last": ["That was the last one: all {1} {0} levels are solved. Well done!", "That was the last one: all {1} {0} levels are solved. Well done!"],
-          "yours": ["Your progress", "Your progress"]
+          "legend": ["Résolus", "Solved"],
+          "of": ["{0} sur {1}", "{0} of {1}"],
+          "whole": ["Tous résolus", "All solved"],
+          "cheer": ["Tous les niveaux (taille : {0}) sont résolus : les {1}. Bravo!", "Every {0} level is solved: all {1}. Well done!"],
+          "last": ["C’était le dernier : les {1} niveaux (taille : {0}) sont résolus. Bravo!", "That was the last one: all {1} {0} levels are solved. Well done!"],
+          "yours": ["Votre progression", "Your progress"]
         },
         "move": {
-          "press": ["Move", "Move"],
-          "says": ["While it is on, a finger drags the view of a zoomed maze and draws nothing. Press it again to draw.", "While it is on, a finger drags the view of a zoomed maze and draws nothing. Press it again to draw."],
+          "press": ["Déplacer", "Move"],
+          "says": ["Tant qu’il est activé, un doigt fait glisser la vue d’un labyrinthe zoomé et ne dessine rien. Appuyez de nouveau pour dessiner.", "While it is on, a finger drags the view of a zoomed maze and draws nothing. Press it again to draw."],
           "edge": {
-            "label": ["Slide the view when the line reaches the edge", "Slide the view when the line reaches the edge"],
-            "says": ["On a zoomed maze, a line drawn to the edge of the board moves the view along with it, gently. Switch it off to move the view yourself, with Move or two fingers.", "On a zoomed maze, a line drawn to the edge of the board moves the view along with it, gently. Switch it off to move the view yourself, with Move or two fingers."]
+            "label": ["Faire glisser la vue quand la ligne atteint le bord", "Slide the view when the line reaches the edge"],
+            "says": ["Sur un labyrinthe zoomé, une ligne tracée jusqu’au bord du plateau déplace la vue avec elle, doucement. Désactivez-le pour déplacer la vue vous-même, avec Déplacer ou deux doigts.", "On a zoomed maze, a line drawn to the edge of the board moves the view along with it, gently. Switch it off to move the view yourself, with Move or two fingers."]
           }
         },
         "stone": {
-          "press": ["Stone", "Stone"],
-          "says": ["Lay a stone: with it on, tap a cell beside your line to shut that passage, and the line cannot go in. Tap a stone to take it up. Press again to draw. A stone goes at most two cells along the passages from your line.", "Lay a stone: with it on, tap a cell beside your line to shut that passage, and the line cannot go in. Tap a stone to take it up. Press again to draw. A stone goes at most two cells along the passages from your line."],
-          "how": ["Stone mode. Tap a cell beside your line, up to two cells along the passages from it, to lay a stone the line cannot enter. Tap a stone to take it up.", "Stone mode. Tap a cell beside your line, up to two cells along the passages from it, to lay a stone the line cannot enter. Tap a stone to take it up."],
-          "other": ["You can also hold a finger on a cell beside your line for half a second to lay a stone, or hold Shift and press an arrow key at the end of your line.", "You can also hold a finger on a cell beside your line for half a second to lay a stone, or hold Shift and press an arrow key at the end of your line."],
-          "left": ["Stones left: {0}", "Stones left: {0}"],
-          "laid": ["Stones laid: {0}", "Stones laid: {0}"],
-          "legend": ["Stones", "Stones"],
+          "press": ["Pierre", "Stone"],
+          "says": ["Poser une pierre : activé, touchez une case à côté de votre ligne pour fermer ce passage, et la ligne ne peut pas y entrer. Touchez une pierre pour la reprendre. Appuyez de nouveau pour dessiner. Une pierre se pose au plus à deux cases le long des passages à partir de votre ligne.", "Lay a stone: with it on, tap a cell beside your line to shut that passage, and the line cannot go in. Tap a stone to take it up. Press again to draw. A stone goes at most two cells along the passages from your line."],
+          "how": ["Mode pierre. Touchez une case à côté de votre ligne, à au plus deux cases le long des passages à partir d’elle, pour poser une pierre que la ligne ne peut pas franchir. Touchez une pierre pour la reprendre.", "Stone mode. Tap a cell beside your line, up to two cells along the passages from it, to lay a stone the line cannot enter. Tap a stone to take it up."],
+          "other": ["Vous pouvez aussi maintenir un doigt sur une case à côté de votre ligne pendant une demi-seconde pour poser une pierre, ou maintenir Maj et appuyer sur une flèche au bout de votre ligne.", "You can also hold a finger on a cell beside your line for half a second to lay a stone, or hold Shift and press an arrow key at the end of your line."],
+          "left": ["Pierres restantes : {0}", "Stones left: {0}"],
+          "laid": ["Pierres posées : {0}", "Stones laid: {0}"],
+          "legend": ["Pierres", "Stones"],
           "limited": {
-            "label": ["A few", "A few"],
-            "says": ["A few stones at once, more for a bigger maze: 4 for a small one, 9 for a huge one, 13 for a colossal one. Take one up and you have it back.", "A few stones at once, more for a bigger maze: 4 for a small one, 9 for a huge one, 13 for a colossal one. Take one up and you have it back."]
+            "label": ["Quelques-unes", "A few"],
+            "says": ["Quelques pierres à la fois, plus pour un plus grand labyrinthe : 4 pour un petit, 9 pour un très grand, 13 pour un colossal. Reprenez-en une et elle vous revient.", "A few stones at once, more for a bigger maze: 4 for a small one, 9 for a huge one, 13 for a colossal one. Take one up and you have it back."]
           },
           "unlimited": {
-            "label": ["As many as I like", "As many as I like"],
-            "says": ["No limit on how many stones lie at once. They still go only beside your line.", "No limit on how many stones lie at once. They still go only beside your line."]
+            "label": ["Autant que je veux", "As many as I like"],
+            "says": ["Aucune limite au nombre de pierres posées à la fois. Elles ne se posent toujours qu’à côté de votre ligne.", "No limit on how many stones lie at once. They still go only beside your line."]
           },
-          "note": ["A stone is only for you: it is never part of your answer, and it is kept with your game, so it is still there when you come back.", "A stone is only for you: it is never part of your answer, and it is kept with your game, so it is still there when you come back."]
+          "note": ["Une pierre n’est que pour vous : elle ne fait jamais partie de votre réponse, et elle est conservée avec votre partie, alors elle est encore là à votre retour.", "A stone is only for you: it is never part of your answer, and it is kept with your game, so it is still there when you come back."]
         },
         "shapeCopy": {
-          "legend": ["Shape", "Shape"],
+          "legend": ["Forme", "Shape"],
           "square": {
-            "label": ["Square", "Square"],
-            "says": ["Mazes in a square box: four sizes, from small to huge.", "Mazes in a square box: four sizes, from small to huge."]
+            "label": ["Carré", "Square"],
+            "says": ["Labyrinthes dans une boîte carrée : quatre tailles, de petite à très grande.", "Mazes in a square box: four sizes, from small to huge."]
           },
           "tall": {
-            "label": ["Tall", "Tall"],
-            "says": ["Mazes in a tall box, two columns to three rows, made to be played on a phone held upright. They lie on their side on a wide screen.", "Mazes in a tall box, two columns to three rows, made to be played on a phone held upright. They lie on their side on a wide screen."]
+            "label": ["Haut", "Tall"],
+            "says": ["Labyrinthes dans une boîte haute, deux colonnes pour trois rangées, faits pour être joués sur un téléphone tenu à la verticale. Ils se couchent sur le côté sur un écran large.", "Mazes in a tall box, two columns to three rows, made to be played on a phone held upright. They lie on their side on a wide screen."]
           },
           "colossal": {
             "label": ["Colossal", "Colossal"],
-            "says": ["The biggest mazes there are, about ten thousand cells: one in a square box and one in a tall one. Zoom in, and move about it.", "The biggest mazes there are, about ten thousand cells: one in a square box and one in a tall one. Zoom in, and move about it."]
+            "says": ["Les plus grands labyrinthes qui existent, environ dix mille cases : un dans une boîte carrée et un dans une boîte haute. Zoomez, et déplacez-vous dedans.", "The biggest mazes there are, about ten thousand cells: one in a square box and one in a tall one. Zoom in, and move about it."]
           },
           "solid": {
             "label": ["3D", "3D"],
-            "says": ["Mazes over the whole surface of a solid: a die (a d3 to a d30) or a shape (a globe, a box, a cross, a ring, a torus, a star or a heart). Turn it to follow your line round.", "Mazes over the whole surface of a solid: a die (a d3 to a d30) or a shape (a globe, a box, a cross, a ring, a torus, a star or a heart). Turn it to follow your line round."]
+            "says": ["Labyrinthes sur toute la surface d’un solide : un dé (d3 à d30) ou une forme (un globe, une boîte, une croix, un anneau, un tore, une étoile ou un cœur). Tournez-le pour suivre votre ligne.", "Mazes over the whole surface of a solid: a die (a d3 to a d30) or a shape (a globe, a box, a cross, a ring, a torus, a star or a heart). Turn it to follow your line round."]
           },
-          "stepLegend": ["Size of the solid", "Size of the solid"],
-          "moreTall": ["Bigger, to {0} →", "Bigger, to {0} →"],
-          "lessTall": ["← Smaller, from {0}", "← Smaller, from {0}"]
+          "stepLegend": ["Taille du solide", "Size of the solid"],
+          "moreTall": ["Plus grand, jusqu’à {0} →", "Bigger, to {0} →"],
+          "lessTall": ["← Plus petit, à partir de {0}", "← Smaller, from {0}"]
         },
         "copy": {
-          "levelsNote": ["A level is a maze, the same for everybody, and each size has 256 levels in order from easy to hard (128 for each colossal one, 64 for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with.", "A level is a maze, the same for everybody, and each size has 256 levels in order from easy to hard (128 for each colossal one, 64 for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
-          "levelsLine": ["256 levels in each of four sizes (small, medium, large, huge) and in each of six tall ones for a phone held upright, each size easy to hard, 128 in each of two colossal ones of about ten thousand cells, and 64 in each of five sizes of eighteen solids to turn.", "256 levels in each of four sizes (small, medium, large, huge) and in each of six tall ones for a phone held upright, each size easy to hard, 128 in each of two colossal ones of about ten thousand cells, and 64 in each of five sizes of eighteen solids to turn."],
-          "howTo": ["Press the start dot and drag. The line follows the corridors, and drawing back shortens it. To shut a passage, press Stone and tap a cell beside your line, or hold a finger on it.", "Press the start dot and drag. The line follows the corridors, and drawing back shortens it. To shut a passage, press Stone and tap a cell beside your line, or hold a finger on it."],
+          "levelsNote": ["Un niveau est un labyrinthe, le même pour tout le monde, et chaque taille compte 256 niveaux classés de facile à difficile (128 pour chaque colossal, 64 pour chaque taille d’un solide). Choisissez-en un : Commencer joue le premier que vous n’avez pas résolu. Un niveau n’a ni indice ni chronomètre, alors un temps sur l’un peut être comparé à celui de n’importe qui.", "A level is a maze, the same for everybody, and each size has 256 levels in order from easy to hard (128 for each colossal one, 64 for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "levelsLine": ["256 niveaux dans chacune de quatre tailles (petite, moyenne, grande, très grande) et dans chacune de six tailles hautes pour un téléphone tenu à la verticale, chaque taille de facile à difficile, 128 dans chacune de deux colossales d’environ dix mille cases, et 64 dans chacune de cinq tailles de dix-huit solides à tourner.", "256 levels in each of four sizes (small, medium, large, huge) and in each of six tall ones for a phone held upright, each size easy to hard, 128 in each of two colossal ones of about ten thousand cells, and 64 in each of five sizes of eighteen solids to turn."],
+          "howTo": ["Appuyez sur le point de départ et glissez. La ligne suit les corridors, et revenir en arrière la raccourcit. Pour fermer un passage, appuyez sur Pierre et touchez une case à côté de votre ligne, ou maintenez un doigt dessus.", "Press the start dot and drag. The line follows the corridors, and drawing back shortens it. To shut a passage, press Stone and tap a cell beside your line, or hold a finger on it."],
           "status": {
             "by": 0,
             "is": {
               "1": {
                 "by": 2,
                 "is": {
-                  "0": ["1 cell drawn.", "1 cell drawn."],
-                  "1": ["1 cell drawn. {1} of 1 key picked up.", "1 cell drawn. {1} of 1 key picked up."]
+                  "0": ["1 case tracée.", "1 cell drawn."],
+                  "1": ["1 case tracée. Clés ramassées : {1} sur 1.", "1 cell drawn. {1} of 1 key picked up."]
                 },
-                "other": ["1 cell drawn. {1} of {2} keys picked up.", "1 cell drawn. {1} of {2} keys picked up."]
+                "other": ["1 case tracée. Clés ramassées : {1} sur {2}.", "1 cell drawn. {1} of {2} keys picked up."]
               }
             },
             "other": {
               "by": 2,
               "is": {
-                "0": ["{0} cells drawn.", "{0} cells drawn."],
-                "1": ["{0} cells drawn. {1} of 1 key picked up.", "{0} cells drawn. {1} of 1 key picked up."]
+                "0": ["Cases tracées : {0}.", "{0} cells drawn."],
+                "1": ["Cases tracées : {0}. Clés ramassées : {1} sur 1.", "{0} cells drawn. {1} of 1 key picked up."]
               },
-              "other": ["{0} cells drawn. {1} of {2} keys picked up.", "{0} cells drawn. {1} of {2} keys picked up."]
+              "other": ["Cases tracées : {0}. Clés ramassées : {1} sur {2}.", "{0} cells drawn. {1} of {2} keys picked up."]
             }
           }
         }
