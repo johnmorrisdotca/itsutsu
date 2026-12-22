@@ -75,6 +75,7 @@ export const JA_DRAFTED_ADVANTAGE: Partial<Record<PhraseKey, DraftedPhrase>> = {
     text: "勝ちは線ではなく正方形で、双方とも最初から最後まで同じ4つの駒を使います。数えても同じ数にしかならず、読める線もありません。",
     back: "A win is a square, not a line, and both sides use the same four pieces from start to finish. Counting only gives the same number, and there is no line to read.",
     review: AGENT_READ,
+    ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again.",
   },
   "advantage.unreadableAsymmetric": {
     text: "ここでは2人の目的が違い、片方は線を作ろうとし、もう片方はあらゆる線を防ごうとします。双方が優劣を比べられる共通の数字はありません。",

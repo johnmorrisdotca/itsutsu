@@ -34,7 +34,7 @@
     "pword.headStart.dodge": { "text": "피해 다니는 단어는 아직 아무것도 숨기지 않아서, 첫 추측 전에 검은색으로 바꿀 것이 없어요.", "back": "A word that dodges hides nothing yet, so there is nothing to turn black before the first guess.", "review": { "by": "agent", "on": "2026-12-15" } },
     "pword.headStart.backwards": { "text": "거꾸로 하는 방식에서는 선행 이점이 글자를 빼앗기만 하므로 쓸 수 없어요.", "back": "In the backwards way, a head start would only take letters away, so it cannot be used.", "review": { "by": "agent", "on": "2026-12-15" } },
     "pword.headStart.notEasy": { "text": "선행 이점은 쉬움에서만 쓸 수 있어요. 쓰려면 쉬움을 고르세요.", "back": "A head start is for Easy only: choose Easy to use one.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "pword.headStart.chosen": { "text": "{which} 없는 {unit} {count}개가 검은색으로 시작해요. 줄을 쓰지 않는 무료 추측이에요. 점수 {points}점이 깎여요.", "back": "{unit} {count} not in {which} start black. A free guess that uses no row. It takes off {points} points.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "pword.headStart.chosen": { "text": "{which} 없는 {unit} {count}개가 검은색으로 시작해요. 줄을 쓰지 않는 무료 추측이에요. 점수 {points}점이 깎여요.", "back": "{unit} {count} not in {which} start black. A free guess that uses no row. It takes off {points} points.", "review": { "by": "agent", "on": "2026-12-15" }, "ask": "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
     "pword.headStart.letters": { "text": "글자", "back": "letters", "review": { "by": "agent", "on": "2026-12-15" } },
     "pword.headStart.kana": { "text": "가나", "back": "kana", "review": { "by": "agent", "on": "2026-12-15" } },
     "pword.headStart.whichFour": { "text": "네 단어 중 어느 것에도", "back": "any of the four words", "review": { "by": "agent", "on": "2026-12-15" } },

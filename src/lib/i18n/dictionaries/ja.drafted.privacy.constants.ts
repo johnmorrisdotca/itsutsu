@@ -48,6 +48,7 @@ export const JA_DRAFTED_PRIVACY: Partial<Record<PhraseKey, DraftedPhrase>> = {
   "privacy.short.paraB": r(
     "閲覧は誰でもでき、遊ぶには招待が必要です。招待のない訪問者も、ゲームとその規則、「五つについて」「学び」「感謝」のページ、そしてこのページを読めますが、会員についての情報は何も見えません。お名前、戦績、順位は、サインインしている人にだけ表示されます。",
     "Anyone can read, and an invitation is needed to play. A visitor with no invitation can also read the games and their rules, the pages \"五つについて\", \"学び\" and \"感謝\", and this page, but sees no information about any member. Your name, record and standing are shown only to people who are signed in.",
+    `The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again. ${ASK_LEGAL}`,
   ),
 
   "privacy.what.h": r("保存する情報", "Information we keep"),

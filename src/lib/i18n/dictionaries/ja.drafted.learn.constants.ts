@@ -147,10 +147,10 @@ export const JA_DRAFTED_LEARN: Partial<Record<PhraseKey, DraftedPhrase>> = {
     "黒は、三三、四四、長連を作れません。白は3つとも作ることができ、白の長連は勝ちです。この規則の狙いは、黒の先手の有利がちょうどそれくらいの価値だと見て、双方を互角にすることです。",
     "Black may not make a double three, a double four or an overline. White may make all three, and white's overline wins. The aim of the rules is to judge that black's advantage of moving first is worth about that much, and so to make the two sides even.",
   ),
-  "learn.renju.restrictB": r(
+  "learn.renju.restrictB": { ...r(
     "白にとっては、何よりもひとつのことを意味します。黒を禁手の点へ追い込むことです。黒が打てない点は、白が守る必要のない点です。黒の自然な勝ちの石が三三になるように形を組めば、黒には勝ちの石がありません。",
     "For white this means one thing above all: drive black towards forbidden points. A point black may not play is a point white does not have to defend. If white builds the shape so that black's natural winning stone would be a three-three, black has no winning stone.",
-  ),
+  ), ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
   "learn.renju.threeH": r(
     "三とは何か、正確には",
     "What a three is, precisely",
@@ -236,10 +236,10 @@ export const JA_DRAFTED_LEARN: Partial<Record<PhraseKey, DraftedPhrase>> = {
     "組に1つ足してできた活三は、ふさぐのではなく、取って消せることがよくあります。",
     "An open three built from a pair plus one can often be captured away instead of being blocked.",
   ),
-  "learn.caps.defenceC": r(
+  "learn.caps.defenceC": { ...r(
     "5組を取れば、そのまま勝ちです。3組か4組を取った時点では、取る狙いはどれも四と同じくらい相手に受けを強いるものになります。",
     "Capturing five pairs wins outright. At three or four captures, every threat to capture is as forcing as a four.",
-  ),
+  ), ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
   "learn.caps.proH": r(
     "プロ開局",
     "The Pro opening",
@@ -270,10 +270,10 @@ export const JA_DRAFTED_LEARN: Partial<Record<PhraseKey, DraftedPhrase>> = {
     "Connect6：1手に石を2つ",
     "Connect6: two stones a turn",
   ),
-  "learn.six.summary": r(
+  "learn.six.summary": { ...r(
     "狙いは2つ組で現れ、両端が空いた4つの並びは、それだけで決め手になります。",
     "Threats arrive in pairs, and a line of four with open ends is already decisive.",
-  ),
+  ), ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
   "learn.six.countH": r(
     "狙いは2つずつ数える",
     "Count threats in twos",
@@ -324,14 +324,14 @@ export const JA_DRAFTED_LEARN: Partial<Record<PhraseKey, DraftedPhrase>> = {
     "偶奇",
     "Parity",
   ),
-  "learn.drops.parityA": r(
+  "learn.drops.parityA": { ...r(
     "列の数が奇数で行の数が偶数の盤では、双方が最後まで打ちきると、先手が偶数行の最後の点を埋め、後手が奇数行の最後の点を埋めることになります。そのため、奇数行の狙いは一方に、偶数行の狙いはもう一方に有利です。下から行を数えて、どの行が自分のものかを覚えておきましょう。",
     "On a board with an odd number of columns and an even number of rows, if both sides play it out, the player who moved first will fill the last point of an even row and the second player the last point of an odd row. So threats on odd rows favour one side and threats on even rows favour the other. Count the rows from the bottom and remember which are mine.",
-  ),
-  "learn.drops.parityB": r(
+  ), ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
+  "learn.drops.parityB": { ...r(
     "中央の列が最も価値があります。すべての横の並びと、2本の斜めの並びが、その列を通るからです。",
     "The middle column is worth the most, because every horizontal line and both diagonals pass through it.",
-  ),
+  ), ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
   "learn.drops.variantsH": r(
     "各種のゲーム",
     "The variants",
@@ -370,10 +370,10 @@ export const JA_DRAFTED_LEARN: Partial<Record<PhraseKey, DraftedPhrase>> = {
     "区画で考え、1回の回転で崩れる並びには頼らないことです。",
     "Think in quadrants, and never rely on a line that a single turn undoes.",
   ),
-  "learn.twist.edgeH": r(
+  "learn.twist.edgeH": { ...r(
     "区画の境をまたぐ並びは並びではない",
     "A line across a quadrant edge is not a line",
-  ),
+  ), ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
   "learn.twist.edgeA": r(
     "毎回の手の最後に、ひとつの区画が回ります。ひとつの区画から別の区画へまたがる並びは、そのどちらを回しても崩れます。ひとつの区画の中にある並びは、ほかの3つの区画の回転にはすべて耐え、自分の区画を回しても、動くだけです。",
     "Every turn ends with a quadrant rotating. A line that crosses from one quadrant into another can be broken by turning either one. A line that lives inside a single quadrant survives every turn of the other three, and turning its own quadrant only moves it.",
@@ -412,10 +412,10 @@ export const JA_DRAFTED_LEARN: Partial<Record<PhraseKey, DraftedPhrase>> = {
     "罠三",
     "Trap Three",
   ),
-  "learn.small.trapA": r(
+  "learn.small.trapA": { ...r(
     "置く石は1つごとに、次に打てる手を狭めます。自分の石で三を作る石は、負けになるので、実際には自分にとって打てない手です。自分の安全な手と、相手の安全な手を数えましょう。",
     "Every stone I place narrows what I can play next: a stone that would make three of my own is, in practice, illegal for me, because it loses. Count my safe moves, and count the opponent's.",
-  ),
+  ), ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
   "learn.small.trapB": r(
     "勝つための考え方は、相手に安全な手を残さないことです。5×5の盤では、それがすぐに来ます。空いているどの点も、相手には三、自分には四になる局面を目指して打ちましょう。",
     "The winning idea is to leave the opponent with no safe move. On a 5×5 board that comes quickly. Play towards a position where every empty point makes a three for the opponent and a four for me.",
@@ -444,10 +444,10 @@ export const JA_DRAFTED_LEARN: Partial<Record<PhraseKey, DraftedPhrase>> = {
     "三目並べ",
     "Tic-tac-toe",
   ),
-  "learn.small.tttA": r(
+  "learn.small.tttA": { ...r(
     "最初の手は中央が最強で、それに対する最強の返しは角です。最初の手を辺に打つのがいちばん弱いですが、両方が正しく打てば引き分けになります。",
     "The centre is the strongest first move, and a corner is the strongest reply to it. Playing the first move on an edge is weakest, but if both sides play correctly, it ends in a draw.",
-  ),
+  ), ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
   "learn.small.tttB": r(
     "勝つための考え方はひとつ、フォークです。2つの並びを同時に2つにする手のことです。引き分けにする戦略は、すべて、防ぐべきフォークの一覧です。",
     "The only winning idea is the fork: a move that makes two lines of two at once. Every drawing strategy is a list of forks to prevent.",
@@ -476,10 +476,10 @@ export const JA_DRAFTED_LEARN: Partial<Record<PhraseKey, DraftedPhrase>> = {
     "石はすべて黒で、3つ並べると負けです。盤を、生きている並び（空き点が2つ以上あり、まだ三になっていない）と、死んだ並びの集まりと考えましょう。",
     "Every stone is black, and making three in a row loses. Think of the board as a set of lines that are alive (two or more empty points, no three yet) and dead.",
   ),
-  "learn.small.notaktoB": r(
+  "learn.small.notaktoB": { ...r(
     "3×3の盤が1枚なら、先手は、正しく打たれると負けます。中央が唯一安全な出だしですが、それでも負けます。候補の手ごとに、そのあとに残る安全な手を数えましょう。先に尽きたほうが負けなので、偶数を残します。",
     "On a single 3×3 board the first player loses against correct play: the centre is the only safe start, and it still loses. After each candidate move, count the safe moves left. The player who runs out first loses, so I should leave an even number.",
-  ),
+  ), ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
   "learn.small.makerH": r(
     "作り手と壊し手",
     "Maker and Breaker",

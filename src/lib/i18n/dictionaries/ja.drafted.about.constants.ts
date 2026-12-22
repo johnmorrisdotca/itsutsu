@@ -45,10 +45,10 @@ export const JA_DRAFTED_ABOUT: Partial<Record<PhraseKey, DraftedPhrase>> = {
     "連珠の親戚で、石を取れる<game ninuki>二抜き連珠</game>は、2つの石を両側から挟んで取ることができます。これは意外な形で太平洋を渡りました。1977年、オクラホマ州スティルウォーターのレストランで働いていたゲーリー・ガブレルがこれを<game ninuki><em>ペンテ</em></game>に仕立て、ペンテは1980年代初めのアメリカで、最もよく売れた抽象ゲームのひとつになりました。ペンテは創設者が母と最もよく遊んだゲームで、ここにある石取りのゲームも同じ源から来ています。",
     "Renju's relative, ninuki-renju, in which a pair of stones can be captured by bracketing it, crossed the Pacific in an unexpected way. In 1977 Gary Gabrel, who was working at a restaurant in Stillwater, Oklahoma, turned it into Pente, and Pente became one of the best-selling abstract games in America in the early 1980s. Pente is the game the founder played most with his mother, and the capture games here come from the same source.",
   ),
-  "about.stones.d": r(
+  "about.stones.d": { ...r(
     "この系統は広がり続けてきました。<game connect6>Connect6</game>は2003年に台湾の呉毅成教授が考案したもので、先手の有利をすっかり消すひとつの工夫があります。黒の最初の1手のあとは、毎回2つずつ石を置くのです。<game tictactoe>三目並べ</game>はこの系統で最も古く、3つ並べる盤はローマの床に刻まれており、そこでは<em>terni lapilli</em>と呼ばれていました。石を落とす<game dropFour>コネクトフォー</game>は1974年にミルトン・ブラッドリー社が発売し、1988年には解かれています。先手は中央の列から始めれば勝てます。ここにある落とすゲームは、その発想から出発して八方に広がっています。",
     "The family has kept growing. Connect6 was devised in 2003 by Professor I-Chen Wu of Taiwan, with one idea that erases the first player's advantage entirely: after black's single first stone, each turn places two stones. Tic-tac-toe is the oldest of the family; boards for lining up three are carved into Roman floors, where it was called terni lapilli. Connect Four, in which stones are dropped, was released by Milton Bradley in 1974 and was solved in 1988: the first player wins by starting in the middle column. The drop games here start from that idea and spread out in eight directions.",
-  ),
+  ), ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
   "about.stones.hogetsu": r(
     "<jp>浦月</jp>（<em>Hogetsu</em>）、斜めの開局です。連珠では26の開局すべてに月や星の名が付いており、この開局は黒にとって非常に強いため、大会の規則では、これを打たれた白が席を入れ替えられます。",
     "Hogetsu, the diagonal opening. In renju all twenty-six openings are named after the moon and stars, and because this opening is very strong for black, the tournament rules let white swap seats after it.",
@@ -149,10 +149,10 @@ export const JA_DRAFTED_ABOUT: Partial<Record<PhraseKey, DraftedPhrase>> = {
     "<game reversi>オセロ</game>は、創設者が父と何よりもよく遊んだゲームで、何時間も続けて遊び、しっかり上達しました。そして、意外に思われますが、日本のゲームです。その祖先の<game classicReversi>リバーシ</game>は、1880年代のイギリスの室内遊戯で、2人の発明者が、新聞の投書欄で自分が考案者だと言い争いました。今、世界で遊ばれている形、つまり、中央に4枚を置く決まった開始、8×8の盤、ムーア人とヴェネチア人を描いたシェイクスピアの劇にちなんだ名前、黒と白が裏返し合うという形は、日本の長谷川五郎が定め、1973年に日本で発売されました。1977年の第1回世界選手権以来、世界チャンピオンの大半は日本から出ており、このゲームの一言の売り文句「覚えるのに1分、極めるのに一生」も日本の宣伝文句です。",
     "Othello was the game the founder played most with his father, for hours at a stretch, and he got properly good at it. It is, perhaps surprisingly, a Japanese game. Its ancestor Reversi was an English parlour game of the 1880s, and two inventors argued in the letters column of a newspaper over who had devised it. The form now played around the world, with the fixed start of four discs in the centre, the 8×8 board, the name taken from Shakespeare's play about a Moor and a Venetian, and black and white flipping each other, was fixed by Goro Hasegawa of Japan and released in Japan in 1973. Since the first world championship in 1977 most world champions have come from Japan, and the game's one-line selling point, \"a minute to learn, a lifetime to master\", is also a Japanese slogan.",
   ),
-  "about.othello.b": r(
+  "about.othello.b": { ...r(
     "オセロは、ひとつの大事な点で五目並べの正反対です。<game freestyle>五目並べ</game>では一度置いた石は永久にそのままですが、オセロでは終わるまで何も自分のものではなく、50手目でほぼ一色に染まった盤が、60手目には相手のものになることもあります。両方を何年も遊ぶと、一種の二重の視点が身につきます。局面を、線の集まりとして、そして、辺と角の集まりとして、同時に見る視点です。ここには今、次のものが盤に載っています。家族が遊んだままの<game reversi>オセロ</game>、開始が自由な古い<game classicReversi>リバーシ</game>、石が少ないほうが勝つ<game antiReversi>逆リバーシ</game>、対局の途中で大きな盤に広げられる<game miniReversi>小リバーシ</game>、辺が2マス遠くなる<game grandReversi>大リバーシ</game>、そして<game honeycomb>同じゲームを六角形で遊ぶ</game>もので、並びは8方向ではなく6方向にでき、取れる角も4つではなく6つあります。",
     "In one important respect Othello is the opposite of five in a row. In gomoku a stone stays for ever once placed, but in Othello nothing is mine until the end, and a board that is nearly all one colour at move 50 can belong to the opponent at move 60. Playing both for years gives a kind of double vision: seeing a position at once as a set of lines and as a set of edges and corners. The following are on the board here now: Othello as the family played it, the old Reversi with a free start, the reversed Reversi in which having fewer discs wins, the small Reversi that can grow to a bigger board mid-game, the large Reversi whose edges are two squares further off, and the same game played on a hexagon, where lines can run in six directions rather than eight and there are six corners to take rather than four.",
-  ),
+  ), ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
   "about.othello.c": r(
     "オセロは、古い議論にも決着をつけました。自由な五目並べは1993年に、連珠は2001年に解かれました。どちらも先手の勝ちで、連珠に制限があるのはそのためです。6×6のオセロは、同じ年に<em>後手</em>の勝ちだと示されました。完全な盤は2023年まで残り、滝沢弘樹が、双方が最善を尽くすと引き分けで、32枚ずつになると示しました。誰も完璧には打てないでしょうが、それがこのゲームの面白さです。",
     "Othello also settled an old argument. Free gomoku was solved in 1993 and renju in 2001, both as first-player wins, which is why renju has restrictions. 6×6 Othello was shown in the same year to be a win for the second player. The full board remained unsolved until 2023, when Hiroki Takizawa showed that with best play on both sides it is a draw, thirty-two discs each. Nobody will ever play it perfectly, but that is what makes the game interesting.",
@@ -757,10 +757,10 @@ export const JA_DRAFTED_ABOUT: Partial<Record<PhraseKey, DraftedPhrase>> = {
     "自分のレーティング − 相手のレーティング",
     "my rating minus the opponent's rating",
   ),
-  "about.elo.caption": r(
+  "about.elo.caption": { ...r(
     "イロ式があなたに期待する成績です。レーティングが等しいなら、1局あたり半点。200点上なら、4局で3勝。400点上なら、10局で9勝。期待を上回れば、その不足分にKを掛けただけレーティングが上がります。",
     "What the Elo method expects of me. With equal ratings, half a point per game. With 200 points more, three wins in four games. With 400 points more, nine wins in ten. If I beat the expectation, my rating rises by the shortfall times K.",
-  ),
+  ), ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
 
   // How strong the bots are
   "about.bots.title": r(
@@ -1166,14 +1166,14 @@ export const JA_DRAFTED_ABOUT: Partial<Record<PhraseKey, DraftedPhrase>> = {
     "間接",
     "Indirect",
   ),
-  "about.openings.table": r(
+  "about.openings.table": { ...r(
     "連珠の26の開局です。白の2手目が黒の隣にあるものが13、斜めにあるものが13です。どれも月（月）か星（星）にちなんだ名前で、その名前は3手目の位置を表しています。",
     "The twenty-six renju openings: thirteen where white's second stone is beside black's, and thirteen where it is diagonal. Every one is named after a moon (月) or a star (星), and the name stands for the position of the third stone.",
-  ),
-  "about.openings.a": r(
+  ), ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
+  "about.openings.a": { ...r(
     "<game renju>連珠</game>は、この系統のなかで、名前のついた定まった開局を持つ唯一のゲームで、その名前は小さな詩のようです。白の2手目は、黒の最初の石のすぐ隣（<em>直接</em>開局）か、そこから斜めの位置（<em>間接</em>開局）に置かれ、黒の3手目は、どちらの場合も13か所のうちのひとつに置かれます。合わせて26の開局があり、それぞれ月か星にちなんだ名前です。そのうち<jp>花月</jp>（Kagetsu）と<jp>浦月</jp>（Hogetsu）は黒にとって非常に強く、現代の大会の規則は、主にそれを抑えるために存在します。2017年から世界選手権で使われている規則は、提案したエストニアの選手にちなんでSoosõrv-8と呼ばれ、先手が開局を指名し、後手は席を入れ替えることができ、5手目は複数の候補から選ぶ形で提示されます。これにより、どちらの側も、勝ちが分かっている形へ持っていくことはできません。",
     "Renju is the one game in this family with a canon of named openings, and the names are like a small poem. White's second stone goes either right beside black's first stone (a direct opening) or diagonally from it (an indirect opening), and in either case black's third stone lands on one of thirteen points. That makes twenty-six openings, each named after a moon or a star. Two of them, Kagetsu and Hogetsu, are so strong for black that the modern tournament rules exist largely to blunt them. Under the rule used at world championships since 2017, called Soosõrv-8 after the Estonian player who proposed it, the first player names the opening, the second may swap seats, and the fifth move is offered as a choice among several, so that neither side can steer the game into a known win.",
-  ),
+  ), ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
   "about.openings.b": {
     ...r(
       "世界選手権は、1989年の京都以来2年ごとに開かれ、優勝者は日本、ロシア、エストニア、中国、台湾から順に出ています。現在の時代では、中国のQi Guanが何度か優勝しており、最も強い挑戦者はロシアとエストニアから来ています。対局は、国際連珠連盟が1手ずつ公開しています。それらの対局を決める開局は、ほとんどが間接開局（浦月とその近くの形）です。花月以外の直接開局では、白にとって楽な対局になりすぎるからです。ここの学習の棚には、そこから生まれる形をまとめた<in /learn/renju>連珠の手引き</in>があり、<game renju>連珠の盤</game>は、同じ3つの禁手で遊びます。",
@@ -1201,10 +1201,10 @@ export const JA_DRAFTED_ABOUT: Partial<Record<PhraseKey, DraftedPhrase>> = {
     "<game dropFour>コネクトフォー</game>は、この系統のなかで、コンピュータが最初に解き終えたゲームです。ミルトン・ブラッドリー社が1974年に発売し、1988年10月にジェームズ・アレンがユーズネットのニュースグループで、先手が勝つと発表し、その2週間後に、ヴィクター・アリスが、アムステルダム自由大学の修士論文で、同じことを独立に証明しました。探索ではなく9つの経験則から作ったプログラムによるものです。盤には、規則に合う局面が4,531,985,219,092あります。結果は正確です。中央の列から始めれば先手が勝ち、その隣の列から始めれば引き分け、ほかの列から始めれば、正しく打てば後手が勝ちます。のちにジョン・トロンプが、すべての開始局面の値を計算し、どれでも調べられます。",
     "Connect Four is the game in this family that a computer solved first. Milton Bradley released it in 1974. In October 1988 James Allen announced on a Usenet newsgroup that the first player wins, and two weeks later Victor Allis independently proved the same thing in his master's thesis at the Vrije Universiteit Amsterdam, using a program built from nine rules of thumb, not a search. The board has 4,531,985,219,092 positions allowed by the rules. The result is exact. If the first player starts in the middle column, the first player wins; if in the columns beside it, the game is a draw; if in any other column, the second player wins with correct play. John Tromp later calculated the value of every starting position, and you can look any of them up.",
   ),
-  "about.drop.b": r(
+  "about.drop.b": { ...r(
     "だからといって、人間にとって易しいゲームになるわけではなく、そこに賭け遊びの名手が登場します。ここ数年、ニューヨークの公園や広場（ワシントン・スクエア、ユニオン・スクエア、タイムズ・スクエアの歩道）では、通りがかりの人を相手に、お金を賭けてコネクトフォーを打つ小さな商売があり、腕に覚えのある誰とでも対戦する常連がいます。その映像は世界中に広まりました。常連は、ほとんどの対局に勝ち、ときには別の誰かと話しながらでも勝ちます。チェスの打ち手が定跡を知っているように、狙いの形を覚えているからです。映像のなかの子どもたちは、人々の記憶に残る部分です。「奇数の狙い」の形を覚えた6、7歳の子どもは、覚えていない大人に毎回勝ち、対局は短いので、人だかりができます。それが、解かれたゲームの教訓のすべてです。答えが知られていることではなく、答えを学べるということです。ここの<game dropFour>落とすゲーム</game>は、標準の盤から出発して八方に広がり、どれもまだ解かれていません。",
     "None of that makes it an easy game for a person, and this is where the hustlers come in. For some years now the parks and squares of New York (Washington Square, Union Square, the pavements of Times Square) have had a small business of playing Connect Four for money against passers-by, with regulars who will play anyone who thinks they have a chance. The video footage has spread everywhere. The regulars win almost every game, sometimes while talking to someone else, because they have memorised the threats the way a chess player knows an opening. The children in the clips are the part people remember. A child of six or seven who has learned the pattern of \"odd threats\" beats an adult who has not, every time, and the games are short enough for a crowd to gather. That is the whole lesson of a solved game: it is not that the answer is known, it is that the answer can be learned. The drop games here start from the standard board and spread out in eight directions, and none of them is solved.",
-  ),
+  ), ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
 
   // Sites worth knowing
   "about.sites.title": r(

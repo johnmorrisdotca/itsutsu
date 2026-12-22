@@ -104,6 +104,7 @@ export const JA_DRAFTED_LIVE: Partial<Record<PhraseKey, DraftedPhrase>> = {
     text: "対局する相手は{who}です。ゲームと規則を選んで始めると、すぐ相手の一覧に入ります。相手が承諾する必要はありません。",
     back: "Your opponent is {who}. When you choose the game and the rules and start, it goes straight into their list. They do not need to accept.",
     review: AGENT_READ,
+    ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again.",
   },
   "live.again": {
     text: "{who}ともう一局",

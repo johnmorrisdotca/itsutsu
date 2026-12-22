@@ -209,6 +209,7 @@ export const JA_DRAFTED_RULESPAGE: Partial<Record<PhraseKey, DraftedPhrase>> = {
     text: "駒を自陣に残してふさいでも、向かい側の頂点のほかのマスがすべて埋まった時点で負けです。",
     back: "Even if a side keeps pieces at home to block, it loses the moment every other cell of the far point has been filled.",
     review: AGENT_READ,
+    ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again.",
   },
   "rulespage.object.flipsFewer": {
     text: "終局時に、相手の色より石が少なければ勝ちです。石は通常どおりひっくり返しますが、目的は逆さまです。",

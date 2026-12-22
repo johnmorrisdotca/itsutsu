@@ -190,6 +190,7 @@ export const JA_DRAFTED_PWORD: Partial<Record<PhraseKey, DraftedPhrase>> = {
     text: "{which}入っていない{unit}が{count}個、最初から黒になります。行を使わない無料の予想ですが、{points}点かかります。",
     back: "{count} {unit} not in {which} start black: a free guess that uses no row. It costs {points} points.",
     review: AGENT_READ_2026_11_02,
+    ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again.",
   },
   "pword.headStart.letters": {
     text: "文字",

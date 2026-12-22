@@ -444,6 +444,7 @@ export const JA_DRAFTED_PUZZLE: Partial<Record<PhraseKey, DraftedPhrase>> = {
     text: "どの配りも、取り切れます。配ったブラウザが、先に牌を2枚ずつ逆の順に並べるので、その順で取り切れます。ほかの順で取り切っても、取り切ったことになります。",
     back: "Every deal can be cleared: the browser that deals it lays the tiles out pair by pair in reverse first, so the order it laid them in clears it, and any other order that clears it counts as well.",
     review: AGENT_READ,
+    ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again.",
   },
   "puzzle.rules.proofTiles": {
     text: "どの袋も、使い切れます。配ったブラウザが、先にタイルを1つのクロスワードとして並べるので、ほかの並べ方のクロスワードでも、使い切ったことになります。",
