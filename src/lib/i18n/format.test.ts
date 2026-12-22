@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 
 import { calendarDay, calendarMonth, readerDay } from "@/lib/ui/when";
 
-import { OFFERED_LOCALES } from "./dictionaries";
+import { COPY_LOCALES } from "./copyLocale";
 import { FORMATS } from "./format.constants";
 import { listIn, listPiecesIn, numberIn, pluralFormIn, wordsIn } from "./format";
 import { speaker } from "./i18n";
@@ -18,7 +18,7 @@ import { LOCALE_LIST } from "./i18n.constants";
 
 describe("every language the site offers writes dates, numbers and lists", () => {
   it("has a row for each of them", () => {
-    for (const locale of OFFERED_LOCALES) expect(FORMATS[locale], `${locale} has no row in format.constants.ts`).toBeDefined();
+    for (const locale of COPY_LOCALES) expect(FORMATS[locale], `${locale} has no row in format.constants.ts`).toBeDefined();
   });
 
   it("gives every row twelve months, seven weekdays and a shape for each date style", () => {

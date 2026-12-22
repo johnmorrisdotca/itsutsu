@@ -1,4 +1,4 @@
-import { OFFERED_LOCALES } from "@/lib/i18n/dictionaries";
+import { COPY_LOCALES } from "@/lib/i18n/copyLocale";
 import { solveSteps, turnAll } from "@johnmorrisdotca/kyuubu";
 import { describe, expect, it } from "vitest";
 
@@ -43,7 +43,7 @@ describe("a cube to practise a step on", () => {
   });
 
   it("says every stage in words", () => {
-    for (const locale of OFFERED_LOCALES) {
+    for (const locale of COPY_LOCALES) {
       const words = cubeStageWords(speaker(locale));
       for (const stage of new Set([...CUBE_STAGES_BY_SIZE[2], ...CUBE_STAGES_BY_SIZE[3]])) expect(words[stage].title.length).toBeGreaterThan(0);
     }

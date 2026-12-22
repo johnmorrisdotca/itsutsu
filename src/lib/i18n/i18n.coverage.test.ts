@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
+import { COPY_LOCALES, WAITING_LOCALES } from "./copyLocale";
 import { OFFERED_LOCALES, languageOptions, speaks } from "./dictionaries";
 import { DICTIONARIES } from "./dictionaries.review";
 import { placeholdersIn, speaker } from "./i18n";
@@ -54,10 +55,10 @@ describe("every language the site names", () => {
 });
 
 describe("a language is offered only when it can be spoken", () => {
-  it("offers exactly the languages that have a dictionary", () => {
+  it("offers exactly the languages that have a dictionary and are not waiting", () => {
     expect([...OFFERED_LOCALES]).toEqual(LOCALE_LIST.filter((locale) => speaks(locale)));
     /* The list is written down (`COPY_LOCALES`) so that nothing which only asks "is it offered?" has to import the words; this is what keeps it true. */
-    expect([...OFFERED_LOCALES]).toEqual(LOCALE_LIST.filter((locale) => DICTIONARIES[locale] !== undefined));
+    expect([...OFFERED_LOCALES]).toEqual(LOCALE_LIST.filter((locale) => DICTIONARIES[locale] !== undefined && !WAITING_LOCALES.includes(locale)));
   });
 
   it("always offers the language the site is written in", () => {
@@ -68,15 +69,15 @@ describe("a language is offered only when it can be spoken", () => {
    * A picker entry that does nothing is worse than no picker entry: it is a
    * promise the site cannot keep, and it looks identical to one it can.
    */
-  it("offers all eight registered languages", () => {
-    expect(OFFERED_LOCALES).toEqual(LOCALE_LIST);
+  it("words all eight registered languages and offers the two that are ready", () => {
+    expect(COPY_LOCALES).toEqual(LOCALE_LIST);
+    expect(OFFERED_LOCALES).toEqual(["en", "ja"]);
   });
 
   it("gives the picker everything it needs to draw a language", () => {
     const options = languageOptions();
     expect(options.map((one) => [one.locale, one.endonym])).toEqual([
-      ["en", "English"], ["ja", "日本語"], ["zh-Hans", "简体中文"], ["zh-Hant", "繁體中文"],
-      ["de", "Deutsch"], ["fr", "Français"], ["es", "Español"], ["ko", "한국어"],
+      ["en", "English"], ["ja", "日本語"],
     ]);
     for (const option of options) {
       expect(option.endonym.trim()).not.toBe("");
@@ -86,7 +87,7 @@ describe("a language is offered only when it can be spoken", () => {
   });
 });
 
-describe.each(OFFERED_LOCALES)("%s, as a language the site offers", (locale) => {
+describe.each(COPY_LOCALES)("%s, as a language the site is worded in", (locale) => {
   const dictionary = DICTIONARIES[locale];
 
   it("answers every phrase", () => {

@@ -1,4 +1,4 @@
-import { OFFERED_LOCALES as LOCALES } from "@/lib/i18n/dictionaries";
+import { COPY_LOCALES as LOCALES } from "@/lib/i18n/copyLocale";
 import { describe, expect, it } from "vitest";
 
 import { RESULT_REASONS } from "@/components/history/resultCard.constants";
