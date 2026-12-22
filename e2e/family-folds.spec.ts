@@ -83,23 +83,28 @@ test("a member's open and shut families are kept on the account, and taken back 
 test.describe("a reader with no account", () => {
   test.use({ storageState: { cookies: [], origins: [] } });
 
+  const kept = (page: Page) => page.evaluate(() => window.localStorage.getItem("itsutsu.familyFolds"));
+
   test("keeps them in this browser, there and back", async ({ page }) => {
     await openGames(page);
     await isOpen(page, OTHER, false);
 
     await family(page, OTHER).locator("summary").click();
     await isOpen(page, OTHER, true);
+    // The browser says a fold was toggled a moment after it opens, and that is when it is kept.
+    await expect.poll(() => kept(page)).toBe(JSON.stringify({ drops: "open" }));
     await page.reload();
     await expect(family(page, FIRST)).toHaveAttribute("data-ready", "true");
     await isOpen(page, OTHER, true);
 
     await family(page, OTHER).locator("summary").click();
     await isOpen(page, OTHER, false);
+    await expect.poll(() => kept(page)).toBe(JSON.stringify({ drops: "shut" }));
     await page.reload();
     await expect(family(page, FIRST)).toHaveAttribute("data-ready", "true");
     await isOpen(page, OTHER, false);
     // Kept in the browser, never sent anywhere.
-    expect(await page.evaluate(() => window.localStorage.getItem("itsutsu.familyFolds"))).toBe(JSON.stringify({ drops: "shut" }));
+    expect(await kept(page)).toBe(JSON.stringify({ drops: "shut" }));
   });
 });
 

@@ -84,7 +84,10 @@ test.describe("the actions on a player's page", () => {
     const off = row.getByTestId("buddy-toggle");
     await expect(off).toHaveAttribute("data-ready", "true");
     await off.click();
-    await expect(off).toHaveText("☆ Buddy");
+    // The page is drawn again without her, often before the star can be read as empty.
+    await expect(row).toHaveCount(0);
+    await page.reload();
+    await expect(page.getByTestId("buddy-row").filter({ hasText: "Chibi" })).toHaveCount(0);
     await mine.close();
   });
 
