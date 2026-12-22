@@ -4,108 +4,108 @@
       "suido": {
         "kinds": {
           "drains": {
-            "label": ["Drains", "Drains"],
-            "blurb": ["Lead the water to every drain. Pieces the water does not need are spares: leave them facing any way.", "Lead the water to every drain. Pieces the water does not need are spares: leave them facing any way."]
+            "label": ["排水口", "Drains"],
+            "blurb": ["把水引到每個排水口。水用不到的管片是備用的：朝哪個方向都可以。", "Lead the water to every drain. Pieces the water does not need are spares: leave them facing any way."]
           },
           "network": {
-            "label": ["Network", "Network"],
-            "blurb": ["Every piece must carry water, so there are no spares: the whole board is one set of pipes.", "Every piece must carry water, so there are no spares: the whole board is one set of pipes."]
+            "label": ["管網", "Network"],
+            "blurb": ["每個管片都必須有水流過，所以沒有備用片：整個棋盤是一整套水管。", "Every piece must carry water, so there are no spares: the whole board is one set of pipes."]
           },
           "inlet-outlet": {
-            "label": ["Inlet to outlet", "Inlet to outlet"],
-            "blurb": ["The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry.", "The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry."]
+            "label": ["入口到出口", "Inlet to outlet"],
+            "blurb": ["水從左上角流入，必須從右下角流出，只有一條路徑，沒有分支。其他管片是誘餌，保持乾燥。", "The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry."]
           }
         },
         "squares": {
           "none": {
-            "label": ["Single pieces", "Single pieces"],
-            "blurb": ["Every piece is one square, and a tap turns that piece.", "Every piece is one square, and a tap turns that piece."]
+            "label": ["單塊管片", "Single pieces"],
+            "blurb": ["每個管片佔一格，點一下就轉動該管片。", "Every piece is one square, and a tap turns that piece."]
           },
           "big": {
-            "label": ["Big pieces", "Big pieces"],
-            "blurb": ["Some pieces are big: four squares that are one piece, with up to eight openings. A tap turns the whole piece a quarter, where it stands. A network, so every piece must carry water.", "Some pieces are big: four squares that are one piece, with up to eight openings. A tap turns the whole piece a quarter, where it stands. A network, so every piece must carry water."]
+            "label": ["大塊管片", "Big pieces"],
+            "blurb": ["有些管片很大：四格合成一塊，最多有八個開口。點一下就把整塊原地轉四分之一圈。這是管網，所以每個管片都必須有水流過。", "Some pieces are big: four squares that are one piece, with up to eight openings. A tap turns the whole piece a quarter, where it stands. A network, so every piece must carry water."]
           },
           "turn": {
-            "label": ["Block turns", "Block turns"],
-            "blurb": ["Some squares of four pieces are ringed: a tap turns all four together a quarter, each moving round to the next place as it turns. A network, so every piece must carry water.", "Some squares of four pieces are ringed: a tap turns all four together a quarter, each moving round to the next place as it turns. A network, so every piece must carry water."]
+            "label": ["區塊旋轉", "Block turns"],
+            "blurb": ["有些由四個管片組成的方塊被圈了起來：點一下，四個一起轉四分之一圈，每個轉到下一個位置。這是管網，所以每個管片都必須有水流過。", "Some squares of four pieces are ringed: a tap turns all four together a quarter, each moving round to the next place as it turns. A network, so every piece must carry water."]
           }
         },
         "twists": {
           "drains": {
-            "label": ["Drains", "Drains"],
-            "says": ["Reach every drain. Pieces the water does not need may stay dry, facing any way.", "Reach every drain. Pieces the water does not need may stay dry, facing any way."]
+            "label": ["排水口", "Drains"],
+            "says": ["接通每個排水口。水用不到的管片可以保持乾燥，朝哪個方向都可以。", "Reach every drain. Pieces the water does not need may stay dry, facing any way."]
           },
           "pumps": {
-            "label": ["Pumps", "Pumps"],
-            "says": ["More than one pump, each feeding its own pipes.", "More than one pump, each feeding its own pipes."]
+            "label": ["幫浦", "Pumps"],
+            "says": ["不只一台幫浦，每台各供應自己的水管。", "More than one pump, each feeding its own pipes."]
           },
           "locked": {
-            "label": ["Locked pieces", "Locked pieces"],
-            "says": ["A piece with a padlock cannot be turned. It already faces the right way, so build from it.", "A piece with a padlock cannot be turned. It already faces the right way, so build from it."]
+            "label": ["鎖定的管片", "Locked pieces"],
+            "says": ["有掛鎖的管片不能轉動。它已經朝向正確的方向，所以從它開始接。", "A piece with a padlock cannot be turned. It already faces the right way, so build from it."]
           },
           "walls": {
-            "label": ["Walls", "Walls"],
-            "says": ["Water cannot cross a wall: a pipe open towards one runs out.", "Water cannot cross a wall: a pipe open towards one runs out."]
+            "label": ["牆", "Walls"],
+            "says": ["水不能穿過牆：朝牆開口的水管，水會在那裡流失。", "Water cannot cross a wall: a pipe open towards one runs out."]
           },
           "wrap": {
-            "label": ["Edges join", "Edges join"],
-            "says": ["The edges of the board join: water leaving the right side comes in at the left, and out of the bottom at the top. A dashed rim shows it.", "The edges of the board join: water leaving the right side comes in at the left, and out of the bottom at the top. A dashed rim shows it."]
+            "label": ["邊緣相連", "Edges join"],
+            "says": ["棋盤的邊緣相連：從右側流出的水會從左側流入，從下方流出的水會從上方流入。虛線邊框標出了這一點。", "The edges of the board join: water leaving the right side comes in at the left, and out of the bottom at the top. A dashed rim shows it."]
           },
           "inlet-outlet": {
-            "label": ["Inlet to outlet", "Inlet to outlet"],
-            "says": ["The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry.", "The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry."]
+            "label": ["入口到出口", "Inlet to outlet"],
+            "says": ["水從左上角流入，必須從右下角流出，只有一條路徑，沒有分支。其他管片是誘餌，保持乾燥。", "The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry."]
           },
           "big-pieces": {
-            "label": ["Big pieces", "Big pieces"],
-            "says": ["A big piece fills four squares and has up to eight openings. One tap turns the whole piece a quarter, where it stands.", "A big piece fills four squares and has up to eight openings. One tap turns the whole piece a quarter, where it stands."]
+            "label": ["大塊管片", "Big pieces"],
+            "says": ["一塊大管片佔四格，最多有八個開口。點一下就把整塊原地轉四分之一圈。", "A big piece fills four squares and has up to eight openings. One tap turns the whole piece a quarter, where it stands."]
           },
           "block-turns": {
-            "label": ["Block turns", "Block turns"],
-            "says": ["Where four pieces are ringed by a dashed line, a tap turns all four together: each moves round to the next place as it turns. They cannot be turned on their own.", "Where four pieces are ringed by a dashed line, a tap turns all four together: each moves round to the next place as it turns. They cannot be turned on their own."]
+            "label": ["區塊旋轉", "Block turns"],
+            "says": ["被虛線圈起來的四個管片，點一下就一起轉動：每個轉到下一個位置。它們不能單獨轉動。", "Where four pieces are ringed by a dashed line, a tap turns all four together: each moves round to the next place as it turns. They cannot be turned on their own."]
           }
         },
         "chips": {
           "difficulty": {
-            "label": ["Difficulty", "Difficulty"],
-            "says": ["How hard this level measured among boards of its size: how little is plain at the first look, how many looks it takes, and how much has to be tried.", "How hard this level measured among boards of its size: how little is plain at the first look, how many looks it takes, and how much has to be tried."]
+            "label": ["難度", "Difficulty"],
+            "says": ["這一關在同樣大小的棋盤中量出的難度：第一眼能看出多少、要看幾次，以及有多少需要試。", "How hard this level measured among boards of its size: how little is plain at the first look, how many looks it takes, and how much has to be tried."]
           },
           "teaches": {
-            "says": ["This block's new idea: its 15th level shows it gently.", "This block's new idea: its 15th level shows it gently."]
+            "says": ["這一組的新點子：它的第 15 關會輕鬆地展示它。", "This block's new idea: its 15th level shows it gently."]
           },
           "tests": {
-            "label": ["Block's test", "Block's test"],
-            "says": ["This block's test: its 16th level uses its twist hard.", "This block's test: its 16th level uses its twist hard."]
+            "label": ["這一組的測驗", "Block's test"],
+            "says": ["這一組的測驗：它的第 16 關會把它的變化用到極致。", "This block's test: its 16th level uses its twist hard."]
           }
         },
         "modes": {
           "levels": {
-            "label": ["Levels", "Levels"],
-            "says": ["Fixed boards at every size, easy to hard, the same for everybody: 256 at each size to 14×14, and 64 on the huge ones.", "Fixed boards at every size, easy to hard, the same for everybody: 256 at each size to 14×14, and 64 on the huge ones."]
+            "label": ["關卡", "Levels"],
+            "says": ["每種大小都有固定的棋盤，從簡單到困難，對所有人都一樣：14×14 以內每種大小 256 關，特大的 64 關。", "Fixed boards at every size, easy to hard, the same for everybody: 256 at each size to 14×14, and 64 on the huge ones."]
           },
           "make": {
-            "label": ["Make a board", "Make a board"],
-            "says": ["A new board each time, at a size and a level you choose.", "A new board each time, at a size and a level you choose."]
+            "label": ["自製棋盤", "Make a board"],
+            "says": ["每次都是新的棋盤，大小和難度由你選。", "A new board each time, at a size and a level you choose."]
           }
         },
         "sets": {
-          "aria": ["Levels", "Levels"],
+          "aria": ["關卡", "Levels"],
           "classic": {
-            "label": ["Classic", "Classic"],
-            "says": ["Fixed boards at every size, easy to hard: 256 at each size to 14×14 and 64 on the huge ones.", "Fixed boards at every size, easy to hard: 256 at each size to 14×14 and 64 on the huge ones."]
+            "label": ["經典", "Classic"],
+            "says": ["每種大小都有固定的棋盤，從簡單到困難：14×14 以內每種大小 256 關，特大的 64 關。", "Fixed boards at every size, easy to hard: 256 at each size to 14×14 and 64 on the huge ones."]
           },
           "big": {
-            "label": ["Big pieces", "Big pieces"],
-            "says": ["Sixty-four levels from the easiest to the hardest across every size, each with big pieces among the ordinary ones, more of them and trickier ones as the levels climb.", "Sixty-four levels from the easiest to the hardest across every size, each with big pieces among the ordinary ones, more of them and trickier ones as the levels climb."]
+            "label": ["大塊管片", "Big pieces"],
+            "says": ["六十四關，從最簡單到最難，涵蓋每種大小，每一關都在一般管片之間加入大塊管片，關卡越高，大塊越多、形狀越刁鑽。", "Sixty-four levels from the easiest to the hardest across every size, each with big pieces among the ordinary ones, more of them and trickier ones as the levels climb."]
           }
         },
         "copy": {
-          "bigNote": ["Sixty-four levels with big pieces among the ordinary ones, easy to hard across every size from 5×5 to 20×20, and each has exactly one answer. The first levels have a few plain big pieces; later ones have more of them, with trickier shapes inside, and take in blocks that turn as one, a second pump, walls and edges that join. A block of 16 opens when the one before it is all solved.", "Sixty-four levels with big pieces among the ordinary ones, easy to hard across every size from 5×5 to 20×20, and each has exactly one answer. The first levels have a few plain big pieces; later ones have more of them, with trickier shapes inside, and take in blocks that turn as one, a second pump, walls and edges that join. A block of 16 opens when the one before it is all solved."],
-          "levelsNote": ["Every size has fixed levels, 256 of them up to 14×14 and 64 on the huge boards, easy to hard, and each has exactly one answer. A level can come with a twist: several pumps, locked pieces, walls, edges that join, or a single path from an inlet to an outlet. A block of 16 levels opens when the one before it is solved.", "Every size has fixed levels, 256 of them up to 14×14 and 64 on the huge boards, easy to hard, and each has exactly one answer. A level can come with a twist: several pumps, locked pieces, walls, edges that join, or a single path from an inlet to an outlet. A block of 16 levels opens when the one before it is solved."],
-          "levelsLine": ["Also fixed levels at each of 16 sizes, easy to hard: 256 at each from 5×5 to 14×14 and the long boards 5×7, 6×10 and 8×14, and 64 at each of the huge 20×20, 28×28 and 20×50.", "Also fixed levels at each of 16 sizes, easy to hard: 256 at each from 5×5 to 14×14 and the long boards 5×7, 6×10 and 8×14, and 64 at each of the huge 20×20, 28×28 and 20×50."],
-          "levelsNoHint": ["A level has no hint, so a time on it is one anybody can be compared with", "A level has no hint, so a time on it is one anybody can be compared with"],
-          "levelsNoHelp": ["A level has no hint and no clock, so a time on it is one anybody can be compared with.", "A level has no hint and no clock, so a time on it is one anybody can be compared with."],
-          "howTo": ["Tap a piece to turn it a quarter. The water runs from the pump along every pipe that joins, and drips out of any open end.", "Tap a piece to turn it a quarter. The water runs from the pump along every pipe that joins, and drips out of any open end."],
-          "turn": ["Turn", "Turn"],
+          "bigNote": ["六十四個在一般管片之間加入大塊管片的關卡，從 5×5 到 20×20 的每種大小，從簡單到困難，每一關都只有一個答案。最初的關卡只有少數單純的大塊管片；後面的關卡有更多，裡面的形狀更刁鑽，還加入會一起轉動的區塊、第二台幫浦、牆，以及相連的邊緣。每 16 關為一組，前一組全部解開後才會開啟下一組。", "Sixty-four levels with big pieces among the ordinary ones, easy to hard across every size from 5×5 to 20×20, and each has exactly one answer. The first levels have a few plain big pieces; later ones have more of them, with trickier shapes inside, and take in blocks that turn as one, a second pump, walls and edges that join. A block of 16 opens when the one before it is all solved."],
+          "levelsNote": ["每種大小都有固定的關卡，14×14 以內是 256 關，特大的棋盤是 64 關，從簡單到困難，每一關都只有一個答案。關卡可能附帶變化：多台幫浦、鎖定的管片、牆、相連的邊緣，或從入口到出口的單一路徑。每 16 關為一組，前一組解開後才會開啟下一組。", "Every size has fixed levels, 256 of them up to 14×14 and 64 on the huge boards, easy to hard, and each has exactly one answer. A level can come with a twist: several pumps, locked pieces, walls, edges that join, or a single path from an inlet to an outlet. A block of 16 levels opens when the one before it is solved."],
+          "levelsLine": ["另外，16 種大小也都有固定關卡，從簡單到困難：5×5 到 14×14 以及長形棋盤 5×7、6×10 和 8×14 每種 256 關，特大的 20×20、28×28 和 20×50 每種 64 關。", "Also fixed levels at each of 16 sizes, easy to hard: 256 at each from 5×5 to 14×14 and the long boards 5×7, 6×10 and 8×14, and 64 at each of the huge 20×20, 28×28 and 20×50."],
+          "levelsNoHint": ["關卡沒有提示，所以在上面的成績，是任何人都能拿來比較的", "A level has no hint, so a time on it is one anybody can be compared with"],
+          "levelsNoHelp": ["關卡沒有提示也沒有計時，所以在上面的成績，是任何人都能拿來比較的。", "A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "howTo": ["點一下管片就轉動四分之一圈。水從幫浦出發，沿著每一條相接的水管流動，並從任何開口的一端滴出去。", "Tap a piece to turn it a quarter. The water runs from the pump along every pipe that joins, and drips out of any open end."],
+          "turn": ["轉動", "Turn"],
           "status": {
             "by": 0,
             "is": {
@@ -121,19 +121,19 @@
                           "1": {
                             "by": 4,
                             "is": {
-                              "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
-                              "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                              "0": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                              "1": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                             },
-                            "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                            "other": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                           }
                         },
                         "other": {
                           "by": 4,
                           "is": {
-                            "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
-                            "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                            "0": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                            "1": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                           },
-                          "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                          "other": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                         }
                       }
                     },
@@ -143,19 +143,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
-                            "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                            "0": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                            "1": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                           },
-                          "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                          "other": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
-                          "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                          "0": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                          "1": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                         },
-                        "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                        "other": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                       }
                     }
                   },
@@ -168,19 +168,19 @@
                           "1": {
                             "by": 4,
                             "is": {
-                              "0": ["1 piece wet, nothing leaking.", "1 piece wet, nothing leaking."],
-                              "1": ["1 piece wet, 1 open end leaking.", "1 piece wet, 1 open end leaking."]
+                              "0": ["1 個管片濕了，沒有漏水。", "1 piece wet, nothing leaking."],
+                              "1": ["1 個管片濕了，1 個開口在漏水。", "1 piece wet, 1 open end leaking."]
                             },
-                            "other": ["1 piece wet, {4} open ends leaking.", "1 piece wet, {4} open ends leaking."]
+                            "other": ["1 個管片濕了，{4} 個開口在漏水。", "1 piece wet, {4} open ends leaking."]
                           }
                         },
                         "other": {
                           "by": 4,
                           "is": {
-                            "0": ["1 piece wet, nothing leaking.", "1 piece wet, nothing leaking."],
-                            "1": ["1 piece wet, 1 open end leaking.", "1 piece wet, 1 open end leaking."]
+                            "0": ["1 個管片濕了，沒有漏水。", "1 piece wet, nothing leaking."],
+                            "1": ["1 個管片濕了，1 個開口在漏水。", "1 piece wet, 1 open end leaking."]
                           },
-                          "other": ["1 piece wet, {4} open ends leaking.", "1 piece wet, {4} open ends leaking."]
+                          "other": ["1 個管片濕了，{4} 個開口在漏水。", "1 piece wet, {4} open ends leaking."]
                         }
                       }
                     },
@@ -190,19 +190,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["{2} pieces wet, nothing leaking.", "{2} pieces wet, nothing leaking."],
-                            "1": ["{2} pieces wet, 1 open end leaking.", "{2} pieces wet, 1 open end leaking."]
+                            "0": ["{2} 個管片濕了，沒有漏水。", "{2} pieces wet, nothing leaking."],
+                            "1": ["{2} 個管片濕了，1 個開口在漏水。", "{2} pieces wet, 1 open end leaking."]
                           },
-                          "other": ["{2} pieces wet, {4} open ends leaking.", "{2} pieces wet, {4} open ends leaking."]
+                          "other": ["{2} 個管片濕了，{4} 個開口在漏水。", "{2} pieces wet, {4} open ends leaking."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["{2} pieces wet, nothing leaking.", "{2} pieces wet, nothing leaking."],
-                          "1": ["{2} pieces wet, 1 open end leaking.", "{2} pieces wet, 1 open end leaking."]
+                          "0": ["{2} 個管片濕了，沒有漏水。", "{2} pieces wet, nothing leaking."],
+                          "1": ["{2} 個管片濕了，1 個開口在漏水。", "{2} pieces wet, 1 open end leaking."]
                         },
-                        "other": ["{2} pieces wet, {4} open ends leaking.", "{2} pieces wet, {4} open ends leaking."]
+                        "other": ["{2} 個管片濕了，{4} 個開口在漏水。", "{2} pieces wet, {4} open ends leaking."]
                       }
                     }
                   }
@@ -216,19 +216,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
-                            "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                            "0": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                            "1": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                           },
-                          "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                          "other": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
-                          "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                          "0": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                          "1": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                         },
-                        "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                        "other": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                       }
                     }
                   },
@@ -238,19 +238,19 @@
                       "1": {
                         "by": 4,
                         "is": {
-                          "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
-                          "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                          "0": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                          "1": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                         },
-                        "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                        "other": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                       }
                     },
                     "other": {
                       "by": 4,
                       "is": {
-                        "0": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
-                        "1": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                        "0": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."],
+                        "1": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                       },
-                      "other": ["The water runs from the inlet to the outlet in one path, and nothing leaks.", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
+                      "other": ["水從入口沿著單一路徑流到出口，沒有漏水。", "The water runs from the inlet to the outlet in one path, and nothing leaks."]
                     }
                   }
                 }
@@ -267,19 +267,19 @@
                           "1": {
                             "by": 4,
                             "is": {
-                              "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
-                              "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                              "0": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."],
+                              "1": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
                             },
-                            "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                            "other": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
                           }
                         },
                         "other": {
                           "by": 4,
                           "is": {
-                            "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
-                            "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                            "0": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."],
+                            "1": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
                           },
-                          "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                          "other": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
                         }
                       }
                     },
@@ -289,19 +289,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
-                            "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                            "0": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."],
+                            "1": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
                           },
-                          "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                          "other": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
-                          "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                          "0": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."],
+                          "1": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
                         },
-                        "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                        "other": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
                       }
                     }
                   },
@@ -314,19 +314,19 @@
                           "1": {
                             "by": 4,
                             "is": {
-                              "0": ["1 of 1 piece wet, nothing leaking.", "1 of 1 piece wet, nothing leaking."],
-                              "1": ["1 of 1 piece wet, 1 open end leaking.", "1 of 1 piece wet, 1 open end leaking."]
+                              "0": ["1 個管片中有 1 個濕了，沒有漏水。", "1 of 1 piece wet, nothing leaking."],
+                              "1": ["1 個管片中有 1 個濕了，1 個開口在漏水。", "1 of 1 piece wet, 1 open end leaking."]
                             },
-                            "other": ["1 of 1 piece wet, {4} open ends leaking.", "1 of 1 piece wet, {4} open ends leaking."]
+                            "other": ["1 個管片中有 1 個濕了，{4} 個開口在漏水。", "1 of 1 piece wet, {4} open ends leaking."]
                           }
                         },
                         "other": {
                           "by": 4,
                           "is": {
-                            "0": ["1 of {3} pieces wet, nothing leaking.", "1 of {3} pieces wet, nothing leaking."],
-                            "1": ["1 of {3} pieces wet, 1 open end leaking.", "1 of {3} pieces wet, 1 open end leaking."]
+                            "0": ["{3} 個管片中有 1 個濕了，沒有漏水。", "1 of {3} pieces wet, nothing leaking."],
+                            "1": ["{3} 個管片中有 1 個濕了，1 個開口在漏水。", "1 of {3} pieces wet, 1 open end leaking."]
                           },
-                          "other": ["1 of {3} pieces wet, {4} open ends leaking.", "1 of {3} pieces wet, {4} open ends leaking."]
+                          "other": ["{3} 個管片中有 1 個濕了，{4} 個開口在漏水。", "1 of {3} pieces wet, {4} open ends leaking."]
                         }
                       }
                     },
@@ -336,19 +336,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["{2} of 1 piece wet, nothing leaking.", "{2} of 1 piece wet, nothing leaking."],
-                            "1": ["{2} of 1 piece wet, 1 open end leaking.", "{2} of 1 piece wet, 1 open end leaking."]
+                            "0": ["1 個管片中有 {2} 個濕了，沒有漏水。", "{2} of 1 piece wet, nothing leaking."],
+                            "1": ["1 個管片中有 {2} 個濕了，1 個開口在漏水。", "{2} of 1 piece wet, 1 open end leaking."]
                           },
-                          "other": ["{2} of 1 piece wet, {4} open ends leaking.", "{2} of 1 piece wet, {4} open ends leaking."]
+                          "other": ["1 個管片中有 {2} 個濕了，{4} 個開口在漏水。", "{2} of 1 piece wet, {4} open ends leaking."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["{2} of {3} pieces wet, nothing leaking.", "{2} of {3} pieces wet, nothing leaking."],
-                          "1": ["{2} of {3} pieces wet, 1 open end leaking.", "{2} of {3} pieces wet, 1 open end leaking."]
+                          "0": ["{3} 個管片中有 {2} 個濕了，沒有漏水。", "{2} of {3} pieces wet, nothing leaking."],
+                          "1": ["{3} 個管片中有 {2} 個濕了，1 個開口在漏水。", "{2} of {3} pieces wet, 1 open end leaking."]
                         },
-                        "other": ["{2} of {3} pieces wet, {4} open ends leaking.", "{2} of {3} pieces wet, {4} open ends leaking."]
+                        "other": ["{3} 個管片中有 {2} 個濕了，{4} 個開口在漏水。", "{2} of {3} pieces wet, {4} open ends leaking."]
                       }
                     }
                   }
@@ -362,19 +362,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
-                            "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                            "0": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."],
+                            "1": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
                           },
-                          "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                          "other": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
-                          "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                          "0": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."],
+                          "1": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
                         },
-                        "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                        "other": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
                       }
                     }
                   },
@@ -384,19 +384,19 @@
                       "1": {
                         "by": 4,
                         "is": {
-                          "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
-                          "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                          "0": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."],
+                          "1": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
                         },
-                        "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                        "other": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
                       }
                     },
                     "other": {
                       "by": 4,
                       "is": {
-                        "0": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."],
-                        "1": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                        "0": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."],
+                        "1": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
                       },
-                      "other": ["Every piece is wet and nothing leaks.", "Every piece is wet and nothing leaks."]
+                      "other": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
                     }
                   }
                 }
@@ -413,19 +413,19 @@
                           "1": {
                             "by": 4,
                             "is": {
-                              "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                              "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                              "0": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."],
+                              "1": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                             },
-                            "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                            "other": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                           }
                         },
                         "other": {
                           "by": 4,
                           "is": {
-                            "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                            "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                            "0": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."],
+                            "1": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                           },
-                          "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "other": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                         }
                       }
                     },
@@ -435,19 +435,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                            "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                            "0": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."],
+                            "1": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                           },
-                          "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "other": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                          "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "0": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."],
+                          "1": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                         },
-                        "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "other": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                       }
                     }
                   },
@@ -460,19 +460,19 @@
                           "1": {
                             "by": 4,
                             "is": {
-                              "0": ["1 of 1 drain reached, nothing leaking.", "1 of 1 drain reached, nothing leaking."],
-                              "1": ["1 of 1 drain reached, 1 open end leaking.", "1 of 1 drain reached, 1 open end leaking."]
+                              "0": ["1 個排水口中有 1 個接通了，沒有漏水。", "1 of 1 drain reached, nothing leaking."],
+                              "1": ["1 個排水口中有 1 個接通了，1 個開口在漏水。", "1 of 1 drain reached, 1 open end leaking."]
                             },
-                            "other": ["1 of 1 drain reached, {4} open ends leaking.", "1 of 1 drain reached, {4} open ends leaking."]
+                            "other": ["1 個排水口中有 1 個接通了，{4} 個開口在漏水。", "1 of 1 drain reached, {4} open ends leaking."]
                           }
                         },
                         "other": {
                           "by": 4,
                           "is": {
-                            "0": ["1 of {3} drains reached, nothing leaking.", "1 of {3} drains reached, nothing leaking."],
-                            "1": ["1 of {3} drains reached, 1 open end leaking.", "1 of {3} drains reached, 1 open end leaking."]
+                            "0": ["{3} 個排水口中有 1 個接通了，沒有漏水。", "1 of {3} drains reached, nothing leaking."],
+                            "1": ["{3} 個排水口中有 1 個接通了，1 個開口在漏水。", "1 of {3} drains reached, 1 open end leaking."]
                           },
-                          "other": ["1 of {3} drains reached, {4} open ends leaking.", "1 of {3} drains reached, {4} open ends leaking."]
+                          "other": ["{3} 個排水口中有 1 個接通了，{4} 個開口在漏水。", "1 of {3} drains reached, {4} open ends leaking."]
                         }
                       }
                     },
@@ -482,19 +482,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["{2} of 1 drain reached, nothing leaking.", "{2} of 1 drain reached, nothing leaking."],
-                            "1": ["{2} of 1 drain reached, 1 open end leaking.", "{2} of 1 drain reached, 1 open end leaking."]
+                            "0": ["1 個排水口中有 {2} 個接通了，沒有漏水。", "{2} of 1 drain reached, nothing leaking."],
+                            "1": ["1 個排水口中有 {2} 個接通了，1 個開口在漏水。", "{2} of 1 drain reached, 1 open end leaking."]
                           },
-                          "other": ["{2} of 1 drain reached, {4} open ends leaking.", "{2} of 1 drain reached, {4} open ends leaking."]
+                          "other": ["1 個排水口中有 {2} 個接通了，{4} 個開口在漏水。", "{2} of 1 drain reached, {4} open ends leaking."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["{2} of {3} drains reached, nothing leaking.", "{2} of {3} drains reached, nothing leaking."],
-                          "1": ["{2} of {3} drains reached, 1 open end leaking.", "{2} of {3} drains reached, 1 open end leaking."]
+                          "0": ["{3} 個排水口中有 {2} 個接通了，沒有漏水。", "{2} of {3} drains reached, nothing leaking."],
+                          "1": ["{3} 個排水口中有 {2} 個接通了，1 個開口在漏水。", "{2} of {3} drains reached, 1 open end leaking."]
                         },
-                        "other": ["{2} of {3} drains reached, {4} open ends leaking.", "{2} of {3} drains reached, {4} open ends leaking."]
+                        "other": ["{3} 個排水口中有 {2} 個接通了，{4} 個開口在漏水。", "{2} of {3} drains reached, {4} open ends leaking."]
                       }
                     }
                   }
@@ -508,19 +508,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                            "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                            "0": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."],
+                            "1": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                           },
-                          "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "other": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                          "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "0": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."],
+                          "1": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                         },
-                        "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "other": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                       }
                     }
                   },
@@ -530,19 +530,19 @@
                       "1": {
                         "by": 4,
                         "is": {
-                          "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                          "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "0": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."],
+                          "1": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                         },
-                        "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "other": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                       }
                     },
                     "other": {
                       "by": 4,
                       "is": {
-                        "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                        "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "0": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."],
+                        "1": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                       },
-                      "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      "other": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                     }
                   }
                 }
@@ -560,19 +560,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                            "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                            "0": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."],
+                            "1": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                           },
-                          "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "other": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                          "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "0": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."],
+                          "1": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                         },
-                        "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "other": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                       }
                     }
                   },
@@ -582,19 +582,19 @@
                       "1": {
                         "by": 4,
                         "is": {
-                          "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                          "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "0": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."],
+                          "1": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                         },
-                        "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "other": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                       }
                     },
                     "other": {
                       "by": 4,
                       "is": {
-                        "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                        "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "0": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."],
+                        "1": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                       },
-                      "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      "other": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                     }
                   }
                 },
@@ -607,19 +607,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["1 of 1 drain reached, nothing leaking.", "1 of 1 drain reached, nothing leaking."],
-                            "1": ["1 of 1 drain reached, 1 open end leaking.", "1 of 1 drain reached, 1 open end leaking."]
+                            "0": ["1 個排水口中有 1 個接通了，沒有漏水。", "1 of 1 drain reached, nothing leaking."],
+                            "1": ["1 個排水口中有 1 個接通了，1 個開口在漏水。", "1 of 1 drain reached, 1 open end leaking."]
                           },
-                          "other": ["1 of 1 drain reached, {4} open ends leaking.", "1 of 1 drain reached, {4} open ends leaking."]
+                          "other": ["1 個排水口中有 1 個接通了，{4} 個開口在漏水。", "1 of 1 drain reached, {4} open ends leaking."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["1 of {3} drains reached, nothing leaking.", "1 of {3} drains reached, nothing leaking."],
-                          "1": ["1 of {3} drains reached, 1 open end leaking.", "1 of {3} drains reached, 1 open end leaking."]
+                          "0": ["{3} 個排水口中有 1 個接通了，沒有漏水。", "1 of {3} drains reached, nothing leaking."],
+                          "1": ["{3} 個排水口中有 1 個接通了，1 個開口在漏水。", "1 of {3} drains reached, 1 open end leaking."]
                         },
-                        "other": ["1 of {3} drains reached, {4} open ends leaking.", "1 of {3} drains reached, {4} open ends leaking."]
+                        "other": ["{3} 個排水口中有 1 個接通了，{4} 個開口在漏水。", "1 of {3} drains reached, {4} open ends leaking."]
                       }
                     }
                   },
@@ -629,19 +629,19 @@
                       "1": {
                         "by": 4,
                         "is": {
-                          "0": ["{2} of 1 drain reached, nothing leaking.", "{2} of 1 drain reached, nothing leaking."],
-                          "1": ["{2} of 1 drain reached, 1 open end leaking.", "{2} of 1 drain reached, 1 open end leaking."]
+                          "0": ["1 個排水口中有 {2} 個接通了，沒有漏水。", "{2} of 1 drain reached, nothing leaking."],
+                          "1": ["1 個排水口中有 {2} 個接通了，1 個開口在漏水。", "{2} of 1 drain reached, 1 open end leaking."]
                         },
-                        "other": ["{2} of 1 drain reached, {4} open ends leaking.", "{2} of 1 drain reached, {4} open ends leaking."]
+                        "other": ["1 個排水口中有 {2} 個接通了，{4} 個開口在漏水。", "{2} of 1 drain reached, {4} open ends leaking."]
                       }
                     },
                     "other": {
                       "by": 4,
                       "is": {
-                        "0": ["{2} of {3} drains reached, nothing leaking.", "{2} of {3} drains reached, nothing leaking."],
-                        "1": ["{2} of {3} drains reached, 1 open end leaking.", "{2} of {3} drains reached, 1 open end leaking."]
+                        "0": ["{3} 個排水口中有 {2} 個接通了，沒有漏水。", "{2} of {3} drains reached, nothing leaking."],
+                        "1": ["{3} 個排水口中有 {2} 個接通了，1 個開口在漏水。", "{2} of {3} drains reached, 1 open end leaking."]
                       },
-                      "other": ["{2} of {3} drains reached, {4} open ends leaking.", "{2} of {3} drains reached, {4} open ends leaking."]
+                      "other": ["{3} 個排水口中有 {2} 個接通了，{4} 個開口在漏水。", "{2} of {3} drains reached, {4} open ends leaking."]
                     }
                   }
                 }
@@ -655,19 +655,19 @@
                       "1": {
                         "by": 4,
                         "is": {
-                          "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                          "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                          "0": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."],
+                          "1": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                         },
-                        "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "other": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                       }
                     },
                     "other": {
                       "by": 4,
                       "is": {
-                        "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                        "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "0": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."],
+                        "1": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                       },
-                      "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      "other": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                     }
                   }
                 },
@@ -677,19 +677,19 @@
                     "1": {
                       "by": 4,
                       "is": {
-                        "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                        "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                        "0": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."],
+                        "1": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                       },
-                      "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      "other": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                     }
                   },
                   "other": {
                     "by": 4,
                     "is": {
-                      "0": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."],
-                      "1": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                      "0": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."],
+                      "1": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                     },
-                    "other": ["Every drain is reached and nothing leaks.", "Every drain is reached and nothing leaks."]
+                    "other": ["每個排水口都接通了，沒有漏水。", "Every drain is reached and nothing leaks."]
                   }
                 }
               }
@@ -700,130 +700,130 @@
       "tobiishi": {
         "chips": {
           "difficulty": {
-            "label": ["Difficulty", "Difficulty"],
-            "says": ["How many jumps the shortest way to the goal has: 3 is one mark, 6 is three and 9 is five. More jumps means more pegs, and more ways to get stuck.", "How many jumps the shortest way to the goal has: 3 is one mark, 6 is three and 9 is five. More jumps means more pegs, and more ways to get stuck."]
+            "label": ["難度", "Difficulty"],
+            "says": ["到終點的最短路徑有幾次跳躍：3 次是一個標記，6 次是三個，9 次是五個。跳躍越多，棋子越多，也越容易卡住。", "How many jumps the shortest way to the goal has: 3 is one mark, 6 is three and 9 is five. More jumps means more pegs, and more ways to get stuck."]
           }
         },
         "copy": {
-          "levelsNote": ["A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with.", "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
-          "howTo": ["Tap a peg, then the empty hole it should jump to, or drag it there. Leave one peg, in the goal.", "Tap a peg, then the empty hole it should jump to, or drag it there. Leave one peg, in the goal."],
+          "levelsNote": ["一個關卡是一個棋盤，上面有幾顆棋子和一個終點洞，對所有人都一樣。選一個長度，再選其中任何一關：「開始」會玩你還沒解開的第一關。關卡沒有提示也沒有計時，所以在上面的成績，是任何人都能拿來比較的。", "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "howTo": ["點一下棋子，再點它該跳進的空洞，或把它拖過去。最後只留一顆棋子，在終點。", "Tap a peg, then the empty hole it should jump to, or drag it there. Leave one peg, in the goal."],
           "status": {
             "by": 0,
             "is": {
               "1": {
                 "by": 1,
                 "is": {
-                  "1": ["1 peg left after 1 jump.", "1 peg left after 1 jump."]
+                  "1": ["跳 1 次後剩 1 顆棋子。", "1 peg left after 1 jump."]
                 },
-                "other": ["1 peg left after {1} jumps.", "1 peg left after {1} jumps."]
+                "other": ["跳 {1} 次後剩 1 顆棋子。", "1 peg left after {1} jumps."]
               }
             },
             "other": {
               "by": 1,
               "is": {
-                "1": ["{0} pegs left after 1 jump.", "{0} pegs left after 1 jump."]
+                "1": ["跳 1 次後剩 {0} 顆棋子。", "{0} pegs left after 1 jump."]
               },
-              "other": ["{0} pegs left after {1} jumps.", "{0} pegs left after {1} jumps."]
+              "other": ["跳 {1} 次後剩 {0} 顆棋子。", "{0} pegs left after {1} jumps."]
             }
           },
-          "stuck": ["No jump is left. Undo a jump and try another order.", "No jump is left. Undo a jump and try another order."],
-          "wrongHole": ["One peg is left, but not in the goal. Undo and try another order.", "One peg is left, but not in the goal. Undo and try another order."],
-          "levelsLine": ["27 of 3 jumps, 27 of 6 jumps, 27 of 9 jumps: nine boards, three goal holes each.", "27 of 3 jumps, 27 of 6 jumps, 27 of 9 jumps: nine boards, three goal holes each."]
+          "stuck": ["沒有可跳的了。請復原一次跳躍，換個順序試試。", "No jump is left. Undo a jump and try another order."],
+          "wrongHole": ["只剩一顆棋子，但不在終點。請復原，換個順序試試。", "One peg is left, but not in the goal. Undo and try another order."],
+          "levelsLine": ["3 次跳躍的 27 關、6 次跳躍的 27 關、9 次跳躍的 27 關：共九個棋盤，每個有三個終點洞。", "27 of 3 jumps, 27 of 6 jumps, 27 of 9 jumps: nine boards, three goal holes each."]
         }
       },
       "cube": {
-        "label": ["A {0}×{0} cube. Drag a sticker to turn its layer, or drag around the cube to look at it.", "A {0}×{0} cube. Drag a sticker to turn its layer, or drag around the cube to look at it."],
-        "inspecting": ["Look it over: the clock starts in {0} or with your first turn.", "Look it over: the clock starts in {0} or with your first turn."],
-        "howTo": ["Drag a sticker to turn its layer; drag around the cube to look. Wheel over a sticker turns its row, Ctrl+wheel its column, Shift+wheel its face. Keys: R L U D F B, Shift for back, M E S, x y z, a digit first for an inner layer.", "Drag a sticker to turn its layer; drag around the cube to look. Wheel over a sticker turns its row, Ctrl+wheel its column, Shift+wheel its face. Keys: R L U D F B, Shift for back, M E S, x y z, a digit first for an inner layer."],
-        "solving": ["Turn it until every face is one colour.", "Turn it until every face is one colour."],
-        "scramble": ["Scramble", "Scramble"],
-        "undo": ["Undo", "Undo"],
-        "giveUp": ["Give up", "Give up"],
-        "resetLook": ["Front on", "Front on"],
+        "label": ["{0}×{0} 的方塊。拖曳貼紙來轉動它所在的那一層，或在方塊周圍拖曳來觀察它。", "A {0}×{0} cube. Drag a sticker to turn its layer, or drag around the cube to look at it."],
+        "inspecting": ["先看一看：計時會在 {0} 後開始，或從你的第一次轉動開始。", "Look it over: the clock starts in {0} or with your first turn."],
+        "howTo": ["拖曳貼紙來轉動它所在的層；在方塊周圍拖曳來觀察。滾輪滾在貼紙上轉動它所在的列，Ctrl+滾輪轉動它所在的行，Shift+滾輪轉動它所在的面。按鍵：R L U D F B，加 Shift 為反向，M E S，x y z，先輸入數字可轉動內層。", "Drag a sticker to turn its layer; drag around the cube to look. Wheel over a sticker turns its row, Ctrl+wheel its column, Shift+wheel its face. Keys: R L U D F B, Shift for back, M E S, x y z, a digit first for an inner layer."],
+        "solving": ["轉動它，直到每一面都是同一種顏色。", "Turn it until every face is one colour."],
+        "scramble": ["打亂", "Scramble"],
+        "undo": ["復原", "Undo"],
+        "giveUp": ["放棄", "Give up"],
+        "resetLook": ["正面朝前", "Front on"],
         "moves": {
           "by": 0,
           "is": {
-            "1": ["1 move", "1 move"]
+            "1": ["1 步", "1 move"]
           },
-          "other": ["{0} moves", "{0} moves"]
+          "other": ["{0} 步", "{0} moves"]
         },
-        "zoomGroup": ["Zoom the cube", "Zoom the cube"],
-        "zoomIn": ["Zoom the cube in", "Zoom the cube in"],
-        "zoomOut": ["Zoom the cube out", "Zoom the cube out"],
-        "zoomReset": ["Put the cube back to its first size", "Put the cube back to its first size"],
-        "zoomHow": ["Pinch, or hold Alt and use the wheel, to zoom.", "Pinch, or hold Alt and use the wheel, to zoom."],
-        "replayStart": ["The scramble", "The scramble"],
-        "replayAt": ["Move {0} of {1}", "Move {0} of {1}"],
-        "replaySolved": ["Step through the solve with the scrubber, from the scramble to solved.", "Step through the solve with the scrubber, from the scramble to solved."],
-        "replayGivenUp": ["Given up here: step back through how it got there.", "Given up here: step back through how it got there."],
-        "replayNone": ["The scramble, as it was dealt.", "The scramble, as it was dealt."],
-        "guideOpen": ["Show me how", "Show me how"],
-        "guideCost": ["Shows the next step of the beginner's method. A solve that uses it still counts, but scores no points and stays off the fastest tables.", "Shows the next step of the beginner's method. A solve that uses it still counts, but scores no points and stays off the fastest tables."],
-        "guideNext": ["Next", "Next"],
+        "zoomGroup": ["縮放方塊", "Zoom the cube"],
+        "zoomIn": ["放大方塊", "Zoom the cube in"],
+        "zoomOut": ["縮小方塊", "Zoom the cube out"],
+        "zoomReset": ["把方塊恢復成原本的大小", "Put the cube back to its first size"],
+        "zoomHow": ["兩指捏合，或按住 Alt 再用滾輪，就能縮放。", "Pinch, or hold Alt and use the wheel, to zoom."],
+        "replayStart": ["打亂的樣子", "The scramble"],
+        "replayAt": ["第 {0} 步，共 {1} 步", "Move {0} of {1}"],
+        "replaySolved": ["用滑桿一步步回看解法，從打亂到解開。", "Step through the solve with the scrubber, from the scramble to solved."],
+        "replayGivenUp": ["在這裡放棄了：一步步回看它是怎麼走到這一步的。", "Given up here: step back through how it got there."],
+        "replayNone": ["發出時的打亂樣子。", "The scramble, as it was dealt."],
+        "guideOpen": ["教我怎麼解", "Show me how"],
+        "guideCost": ["顯示初學者解法的下一步。使用它的解題仍然算數，但不得分，也不會列入最快排行。", "Shows the next step of the beginner's method. A solve that uses it still counts, but scores no points and stays off the fastest tables."],
+        "guideNext": ["下一步", "Next"],
         "guideLeft": {
           "by": 0,
           "is": {
-            "1": ["1 step to go", "1 step to go"]
+            "1": ["還有 1 步", "1 step to go"]
           },
-          "other": ["{0} steps to go", "{0} steps to go"]
+          "other": ["還有 {0} 步", "{0} steps to go"]
         },
-        "guideTurn": ["Turn it for me", "Turn it for me"],
-        "guideHide": ["Hide", "Hide"],
-        "guideOnCube": ["Show me on the cube", "Show me on the cube"],
-        "guideOffCube": ["Stop showing it on the cube", "Stop showing it on the cube"],
-        "guideMoveNow": ["Now", "Now"],
-        "guideShow": ["Show the next step", "Show the next step"],
-        "guideSizes": ["The step-by-step help is for the 2×2 and 3×3.", "The step-by-step help is for the 2×2 and 3×3."],
-        "guideLearn": ["Learn the method", "Learn the method"]
+        "guideTurn": ["幫我轉", "Turn it for me"],
+        "guideHide": ["隱藏", "Hide"],
+        "guideOnCube": ["在方塊上顯示給我看", "Show me on the cube"],
+        "guideOffCube": ["不要在方塊上顯示", "Stop showing it on the cube"],
+        "guideMoveNow": ["現在", "Now"],
+        "guideShow": ["顯示下一步", "Show the next step"],
+        "guideSizes": ["逐步輔助只適用於 2×2 和 3×3。", "The step-by-step help is for the 2×2 and 3×3."],
+        "guideLearn": ["學習解法", "Learn the method"]
       },
       "tsunagiChips": {
         "difficulty": {
-          "label": ["Difficulty", "Difficulty"],
-          "says": ["How hard this level measured among this size's levels: its corners, the guessing it asks for, the cells you cannot fill by forced moves, and its longest line.", "How hard this level measured among this size's levels: its corners, the guessing it asks for, the cells you cannot fill by forced moves, and its longest line."]
+          "label": ["難度", "Difficulty"],
+          "says": ["這一關在同樣大小的關卡中量出的難度：它的轉角、需要猜測的程度、無法靠必然步驟填入的格子，以及它最長的線。", "How hard this level measured among this size's levels: its corners, the guessing it asks for, the cells you cannot fill by forced moves, and its longest line."]
         },
         "bridges": {
-          "label": ["Bridges", "Bridges"],
-          "says": ["A bridge is crossed by two lines: one straight across, a different one straight down. Neither may turn on it, and both must cross.", "A bridge is crossed by two lines: one straight across, a different one straight down. Neither may turn on it, and both must cross."]
+          "label": ["橋", "Bridges"],
+          "says": ["一座橋有兩條線穿過：一條橫著直直穿過，另一條不同的直直往下。兩條都不能在橋上轉彎，而且兩條都必須穿過。", "A bridge is crossed by two lines: one straight across, a different one straight down. Neither may turn on it, and both must cross."]
         },
         "walls": {
-          "label": ["Walls", "Walls"],
-          "says": ["No line may cross a wall, or go into a blocked cell.", "No line may cross a wall, or go into a blocked cell."]
+          "label": ["牆", "Walls"],
+          "says": ["任何線都不能穿過牆，或進入被封住的格子。", "No line may cross a wall, or go into a blocked cell."]
         },
         "waypoints": {
-          "label": ["Waypoints", "Waypoints"],
-          "says": ["A ring on a cell is a waypoint: the line of its colour must pass through it, and no other line may.", "A ring on a cell is a waypoint: the line of its colour must pass through it, and no other line may."]
+          "label": ["中繼點", "Waypoints"],
+          "says": ["格子上的圓圈是中繼點：該顏色的線必須經過它，其他線則不能。", "A ring on a cell is a waypoint: the line of its colour must pass through it, and no other line may."]
         },
         "wrap": {
-          "label": ["Wrap", "Wrap"],
-          "says": ["The edges join: a line leaving one side comes back in on the other. Drag off an edge onto its faded copy, then carry on from the line's end on the far side.", "The edges join: a line leaving one side comes back in on the other. Drag off an edge onto its faded copy, then carry on from the line's end on the far side."]
+          "label": ["環繞", "Wrap"],
+          "says": ["邊緣相連：從一側離開的線會從另一側回來。把線拖出邊緣，放到它淡化的副本上，再從遠端那一側線的尾端繼續。", "The edges join: a line leaving one side comes back in on the other. Drag off an edge onto its faded copy, then carry on from the line's end on the far side."]
         },
         "portals": {
-          "label": ["Portals", "Portals"],
-          "says": ["Two rings alike are a portal. A line that goes into one comes out of the other, going the same way, and both rings are cells it fills. Each portal is gone through by exactly one line, once. Point at a ring, or tap it, to see its partner.", "Two rings alike are a portal. A line that goes into one comes out of the other, going the same way, and both rings are cells it fills. Each portal is gone through by exactly one line, once. Point at a ring, or tap it, to see its partner."]
+          "label": ["傳送門", "Portals"],
+          "says": ["兩個一樣的圓圈是一組傳送門。進入其中一個的線，會從另一個出來，方向不變，而且兩個圓圈都是它填入的格子。每組傳送門剛好由一條線穿過一次。指向圓圈或點一下它，就能看到它的另一半。", "Two rings alike are a portal. A line that goes into one comes out of the other, going the same way, and both rings are cells it fills. Each portal is gone through by exactly one line, once. Point at a ring, or tap it, to see its partner."]
         },
         "explosions": {
-          "label": ["Explosions", "Explosions"],
-          "says": ["Every few strokes, a drawn line is broken: cut back to half, or on the hardest boards wiped with a line beside it cut too. The count under the board says when the next one goes off. The same strokes always break the same line, and the stroke that solves the level sets nothing off.", "Every few strokes, a drawn line is broken: cut back to half, or on the hardest boards wiped with a line beside it cut too. The count under the board says when the next one goes off. The same strokes always break the same line, and the stroke that solves the level sets nothing off."]
+          "label": ["爆炸", "Explosions"],
+          "says": ["每隔幾筆，就有一條畫好的線被破壞：被截到剩一半，或在最難的棋盤上被整條清掉，連旁邊的線也一起被截斷。棋盤下方的計數會告訴你下一次什麼時候爆炸。相同的筆畫永遠會破壞同一條線，而解開關卡的那一筆不會引發任何爆炸。", "Every few strokes, a drawn line is broken: cut back to half, or on the hardest boards wiped with a line beside it cut too. The count under the board says when the next one goes off. The same strokes always break the same line, and the stroke that solves the level sets nothing off."]
         },
         "strokes": {
-          "label": ["Stroke limit", "Stroke limit"],
-          "says": ["Only so many strokes: every time you lift your finger having changed the board, one is spent, and Undo gives none back. Run out before it is solved and Restart gives you them all again.", "Only so many strokes: every time you lift your finger having changed the board, one is spent, and Undo gives none back. Run out before it is solved and Restart gives you them all again."]
+          "label": ["筆畫上限", "Stroke limit"],
+          "says": ["筆畫數量有限：每次你改變了棋盤並把手指抬起，就用掉一筆，「復原」不會還給你。還沒解開就用完的話，「重來」會把它們全部還給你。", "Only so many strokes: every time you lift your finger having changed the board, one is spent, and Undo gives none back. Run out before it is solved and Restart gives you them all again."]
         },
         "sparse": {
-          "label": ["Few lines", "Few lines"],
-          "says": ["Fewer pairs than a board this size usually has, so each line is long and has far to go. No new rule: the distance is the difficulty.", "Fewer pairs than a board this size usually has, so each line is long and has far to go. No new rule: the distance is the difficulty."]
+          "label": ["少線", "Few lines"],
+          "says": ["比這個大小的棋盤通常有的組數更少，所以每條線都很長，要走很遠。沒有新規則：距離就是難度。", "Fewer pairs than a board this size usually has, so each line is long and has far to go. No new rule: the distance is the difficulty."]
         },
         "hexagon": {
-          "label": ["Hexagon", "Hexagon"],
-          "says": ["A honeycomb: every cell has six neighbours, so a line may run up and down, side to side, and along both slants.", "A honeycomb: every cell has six neighbours, so a line may run up and down, side to side, and along both slants."]
+          "label": ["六角形", "Hexagon"],
+          "says": ["蜂巢：每個格子有六個鄰格，所以線可以上下、左右，以及沿著兩種斜向行進。", "A honeycomb: every cell has six neighbours, so a line may run up and down, side to side, and along both slants."]
         },
         "teaches": {
-          "label": ["New: {0}", "New: {0}"],
-          "says": ["This block's new idea: its 15th level shows it gently.", "This block's new idea: its 15th level shows it gently."]
+          "label": ["新：{0}", "New: {0}"],
+          "says": ["這一組的新點子：它的第 15 關會輕鬆地展示它。", "This block's new idea: its 15th level shows it gently."]
         },
         "tests": {
-          "label": ["Block's test", "Block's test"],
-          "says": ["This block's test: its 16th level uses its twist hard.", "This block's test: its 16th level uses its twist hard."]
+          "label": ["這一組的測驗", "Block's test"],
+          "says": ["這一組的測驗：它的第 16 關會把它的變化用到極致。", "This block's test: its 16th level uses its twist hard."]
         }
       }
     }

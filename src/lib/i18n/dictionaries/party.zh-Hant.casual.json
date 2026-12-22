@@ -2,114 +2,114 @@
   "party": {
     "copy": {
       "saveTheCharacter": {
-        "label": ["Save the Character", "Save the Character"],
-        "tagline": ["Draw one line to shelter him, let go, and keep him safe from the bees and the rocks for three seconds.", "Draw one line to shelter him, let go, and keep him safe from the bees and the rocks for three seconds."],
-        "origin": ["A kind of small physics game that fills phones: draw a shape, let it fall, and see whether it holds. The rules here are our own, on the Karakuri package's physics, with bees, rocks and a line, all drawn in code. Nobody owns the idea.", "A kind of small physics game that fills phones: draw a shape, let it fall, and see whether it holds. The rules here are our own, on the Karakuri package's physics, with bees, rocks and a line, all drawn in code. Nobody owns the idea."],
+        "label": ["拯救角色", "Save the Character"],
+        "tagline": ["畫一條線保護他，放開手，讓他在蜜蜂和石頭的攻擊下平安撐過三秒。", "Draw one line to shelter him, let go, and keep him safe from the bees and the rocks for three seconds."],
+        "origin": ["一種塞滿手機的小型物理遊戲：畫一個形狀，讓它掉下去，看它撐不撐得住。這裡的規則是我們自己的，建立在 Karakuri 套件的物理運算上，蜜蜂、石頭和線條全部都是用程式碼畫出來的。這個點子沒有人擁有。", "A kind of small physics game that fills phones: draw a shape, let it fall, and see whether it holds. The rules here are our own, on the Karakuri package's physics, with bees, rocks and a line, all drawn in code. Nobody owns the idea."],
         "rules": [
-          ["Before you let go, nothing moves. Put a finger down and drag to draw one line. It uses ink, shown by the bar at the foot of the board; when the ink is gone the line stops. A line shorter than a thumb is thrown away and you draw again.", "Before you let go, nothing moves. Put a finger down and drag to draw one line. It uses ink, shown by the bar at the foot of the board; when the ink is gone the line stops. A line shorter than a thumb is thrown away and you draw again."],
-          ["When you let go, the line becomes a solid body and falls under gravity, landing on the ledges and on the character, and the danger starts.", "When you let go, the line becomes a solid body and falls under gravity, landing on the ledges and on the character, and the danger starts."],
-          ["Bees fly straight at the character and go over or round whatever blocks them. Rocks fall from the marks at the top and bounce off the line.", "Bees fly straight at the character and go over or round whatever blocks them. Rocks fall from the marks at the top and bounce off the line."],
-          ["Win: three seconds after you let go, with all the danger arrived, the character has not been touched and has not fallen off his ledge.", "Win: three seconds after you let go, with all the danger arrived, the character has not been touched and has not fallen off his ledge."],
-          ["Lose: a bee or a rock touches him, or he falls off. There is only one line; Restart gives you the same level to draw again.", "Lose: a bee or a rock touches him, or he falls off. There is only one line; Restart gives you the same level to draw again."]
+          ["放開手之前，什麼都不會動。手指按下去並拖曳，畫出一條線。畫線會消耗墨水，棋盤底部的長條會顯示墨水量；墨水用完，線就畫不下去了。比拇指還短的線會被丟棄，你得重新畫。", "Before you let go, nothing moves. Put a finger down and drag to draw one line. It uses ink, shown by the bar at the foot of the board; when the ink is gone the line stops. A line shorter than a thumb is thrown away and you draw again."],
+          ["放開手後，線會變成實心物體，受重力掉落，落在平台和角色身上，危險也隨之開始。", "When you let go, the line becomes a solid body and falls under gravity, landing on the ledges and on the character, and the danger starts."],
+          ["蜜蜂會直直飛向角色，遇到擋住的東西就從上面或旁邊繞過去。石頭會從頂端的標記處掉下來，並在線上彈開。", "Bees fly straight at the character and go over or round whatever blocks them. Rocks fall from the marks at the top and bounce off the line."],
+          ["獲勝：放開手三秒後，所有危險都已到達，而角色沒有被碰到，也沒有從他的平台上掉下去。", "Win: three seconds after you let go, with all the danger arrived, the character has not been touched and has not fallen off his ledge."],
+          ["落敗：蜜蜂或石頭碰到他，或是他掉下去。只有一條線可畫；「重新開始」會讓你在同一關重新畫一次。", "Lose: a bee or a rock touches him, or he falls off. There is only one line; Restart gives you the same level to draw again."]
         ],
-        "board": ["Five levels, from bees along the ground to a small ledge with no floor under it. A line that closes in round him on the side the danger comes from wins; a line over his head does not stop bees from the side.", "Five levels, from bees along the ground to a small ledge with no floor under it. A line that closes in round him on the side the danger comes from wins; a line over his head does not stop bees from the side."],
-        "ask": "Awaiting translation."
+        "board": ["共五關，從沿著地面飛來的蜜蜂，到底下沒有地板的小平台。從危險來的那一側把他圍起來的線會獲勝；擋在他頭頂的線擋不住從側面來的蜜蜂。", "Five levels, from bees along the ground to a small ledge with no floor under it. A line that closes in round him on the side the danger comes from wins; a line over his head does not stop bees from the side."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "pinRescue": {
-        "label": ["Pin Rescue", "Pin Rescue"],
-        "tagline": ["Pull the pins in the right order: keep the hero out of the lava, and get him or the gold to the safe place.", "Pull the pins in the right order: keep the hero out of the lava, and get him or the gold to the safe place."],
-        "origin": ["A kind of small physics game of pins and puzzles: something rests on a pin, and what happens when you pull it is the game. The rules here are our own, on the Karakuri package's physics, with lava, water and stone made of particles. Nobody owns the idea.", "A kind of small physics game of pins and puzzles: something rests on a pin, and what happens when you pull it is the game. The rules here are our own, on the Karakuri package's physics, with lava, water and stone made of particles. Nobody owns the idea."],
+        "label": ["拔釘救援", "Pin Rescue"],
+        "tagline": ["依照正確的順序拔釘子：不要讓英雄掉進岩漿，並讓他或金幣到達安全的地方。", "Pull the pins in the right order: keep the hero out of the lava, and get him or the gold to the safe place."],
+        "origin": ["一種釘子加謎題的小型物理遊戲：東西靠釘子撐住，拔掉釘子之後會發生什麼，就是遊戲的玩法。這裡的規則是我們自己的，建立在 Karakuri 套件的物理運算上，岩漿、水和石頭都是用粒子做成的。這個點子沒有人擁有。", "A kind of small physics game of pins and puzzles: something rests on a pin, and what happens when you pull it is the game. The rules here are our own, on the Karakuri package's physics, with lava, water and stone made of particles. Nobody owns the idea."],
         "rules": [
-          ["A pin is a bar that slides out of the wall holding it. Tap a pin, or its ring, to pull it. Once pulled it stays out.", "A pin is a bar that slides out of the wall holding it. Tap a pin, or its ring, to pull it. Once pulled it stays out."],
-          ["Pulling a pin lets what rests on it fall: the hero, the gold, the lava, the water. The hero and the gold are discs that fall, roll and rest; lava and water are heaps of particles that fall and pour.", "Pulling a pin lets what rests on it fall: the hero, the gold, the lava, the water. The hero and the gold are discs that fall, roll and rest; lava and water are heaps of particles that fall and pour."],
-          ["Lava that touches the hero loses. So do spikes. Where the gold has to be saved, lava that touches the gold loses too.", "Lava that touches the hero loses. So do spikes. Where the gold has to be saved, lava that touches the gold loses too."],
-          ["Water that meets lava turns both to stone, which stays where it formed and is solid: the hero can stand on it.", "Water that meets lava turns both to stone, which stays where it formed and is solid: the hero can stand on it."],
-          ["Win: the hero (or the gold, in some levels) is at rest in the safe place, the green dashed box. Nothing is on a clock; wait for things to settle between pulls.", "Win: the hero (or the gold, in some levels) is at rest in the safe place, the green dashed box. Nothing is on a clock; wait for things to settle between pulls."]
+          ["釘子是一根從固定它的牆裡滑出來的桿子。點一下釘子或它的圓環就能把它拔出來。拔出來之後就不會再回去。", "A pin is a bar that slides out of the wall holding it. Tap a pin, or its ring, to pull it. Once pulled it stays out."],
+          ["拔掉釘子後，靠它撐住的東西就會掉下去：英雄、金幣、岩漿、水。英雄和金幣是圓盤，會掉落、滾動並停住；岩漿和水是一堆堆粒子，會掉落並流動。", "Pulling a pin lets what rests on it fall: the hero, the gold, the lava, the water. The hero and the gold are discs that fall, roll and rest; lava and water are heaps of particles that fall and pour."],
+          ["岩漿碰到英雄就落敗，尖刺也一樣。在必須保住金幣的關卡裡，岩漿碰到金幣也會落敗。", "Lava that touches the hero loses. So do spikes. Where the gold has to be saved, lava that touches the gold loses too."],
+          ["水碰到岩漿，兩者都會變成石頭；石頭會停在形成的位置，而且是堅硬的：英雄可以站在上面。", "Water that meets lava turns both to stone, which stays where it formed and is solid: the hero can stand on it."],
+          ["獲勝：英雄（有些關卡是金幣）靜止停在安全的地方，也就是綠色虛線框內。沒有任何計時；每次拔釘子之間，等東西都穩定下來。", "Win: the hero (or the gold, in some levels) is at rest in the safe place, the green dashed box. Nothing is on a clock; wait for things to settle between pulls."]
         ],
-        "board": ["Five levels, with more pins and more ways to lose each time. Pull too soon (the hero's pin while the water is still falling) and he goes before the crust is made.", "Five levels, with more pins and more ways to lose each time. Pull too soon (the hero's pin while the water is still falling) and he goes before the crust is made."],
-        "ask": "Awaiting translation."
+        "board": ["共五關，每一關的釘子越來越多，輸的方式也越來越多。拔得太早（水還在往下掉時就拔英雄的釘子），他就會在石殼形成之前掉下去。", "Five levels, with more pins and more ways to lose each time. Pull too soon (the hero's pin while the water is still falling) and he goes before the crust is made."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "nutsAndBolts": {
-        "label": ["Nuts and Bolts", "Nuts and Bolts"],
-        "tagline": ["Unscrew the plates in the right order: tap a free screw, and a plate with none left falls away.", "Unscrew the plates in the right order: tap a free screw, and a plate with none left falls away."],
-        "origin": ["A kind of small sorting-and-order puzzle: plates pinned in layers by screws, and the game is the order they come out in. The rules here are our own, and the fewest slots each level needs is worked out by a search, so every level can be won. Nobody owns the idea.", "A kind of small sorting-and-order puzzle: plates pinned in layers by screws, and the game is the order they come out in. The rules here are our own, and the fewest slots each level needs is worked out by a search, so every level can be won. Nobody owns the idea."],
+        "label": ["螺絲螺帽", "Nuts and Bolts"],
+        "tagline": ["依照正確的順序拆下板子：點一下沒被壓住的螺絲，螺絲全被拆光的板子就會掉落。", "Unscrew the plates in the right order: tap a free screw, and a plate with none left falls away."],
+        "origin": ["一種小型的分類排序謎題：板子一層層被螺絲固定住，遊戲的重點是它們被拆下來的順序。這裡的規則是我們自己的，每一關最少需要的暫存格數量都是用搜尋算出來的，所以每一關都能通關。這個點子沒有人擁有。", "A kind of small sorting-and-order puzzle: plates pinned in layers by screws, and the game is the order they come out in. The rules here are our own, and the fewest slots each level needs is worked out by a search, so every level can be won. Nobody owns the idea."],
         "rules": [
-          ["Plates lie in layers, pinned to the board by two to five screws each. A plate on top hides the screws of the plates under it that it covers.", "Plates lie in layers, pinned to the board by two to five screws each. A plate on top hides the screws of the plates under it that it covers."],
-          ["Tap a screw that is showing to move it to a holding slot at the bottom. A covered screw cannot be tapped.", "Tap a screw that is showing to move it to a holding slot at the bottom. A covered screw cannot be tapped."],
-          ["A plate with no screw left falls off the board, and the screws it held leave their slots, so the slots they took are free again.", "A plate with no screw left falls off the board, and the screws it held leave their slots, so the slots they took are free again."],
-          ["Win: every plate has fallen. Lose: every holding slot is full and a plate is still on the board.", "Win: every plate has fallen. Lose: every holding slot is full and a plate is still on the board."],
-          ["Each level has exactly as many slots as the best order of play needs, so taking screws from many plates at once fills them and loses.", "Each level has exactly as many slots as the best order of play needs, so taking screws from many plates at once fills them and loses."]
+          ["板子一層層疊放，每塊板子用兩到五顆螺絲固定在棋盤上。上面的板子會遮住它所蓋住的下層板子的螺絲。", "Plates lie in layers, pinned to the board by two to five screws each. A plate on top hides the screws of the plates under it that it covers."],
+          ["點一下露出來的螺絲，把它移到底部的暫存格。被遮住的螺絲不能點。", "Tap a screw that is showing to move it to a holding slot at the bottom. A covered screw cannot be tapped."],
+          ["螺絲全部被拆光的板子會從棋盤上掉下去，它固定用的螺絲會離開暫存格，原本佔用的暫存格就空出來了。", "A plate with no screw left falls off the board, and the screws it held leave their slots, so the slots they took are free again."],
+          ["獲勝：所有板子都掉下去了。落敗：所有暫存格都滿了，棋盤上卻還有板子。", "Win: every plate has fallen. Lose: every holding slot is full and a plate is still on the board."],
+          ["每一關的暫存格數量，剛好是最佳玩法所需要的數量，所以同時從很多塊板子上拿螺絲，會把暫存格塞滿而落敗。", "Each level has exactly as many slots as the best order of play needs, so taking screws from many plates at once fills them and loses."]
         ],
-        "board": ["Five levels, from three plates and six screws to seven plates and twenty-two. Finish one plate at a time where you can.", "Five levels, from three plates and six screws to seven plates and twenty-two. Finish one plate at a time where you can."],
-        "ask": "Awaiting translation."
+        "board": ["共五關，從三塊板子、六顆螺絲，到七塊板子、二十二顆螺絲。盡可能一次完成一塊板子。", "Five levels, from three plates and six screws to seven plates and twenty-two. Finish one plate at a time where you can."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "stretchGrabber": {
-        "label": ["Stretch Grabber", "Stretch Grabber"],
-        "tagline": ["Lead a stretchy arm round pegs and walls to the star, without touching anything red.", "Lead a stretchy arm round pegs and walls to the star, without touching anything red."],
-        "origin": ["A kind of small reaching puzzle: an arm that grows from a base, a way round things, and hazards to keep clear of. The rules here are our own. The shortest route to the star in each level was found by a search, and the arm is given that length and a little slack. Nobody owns the idea.", "A kind of small reaching puzzle: an arm that grows from a base, a way round things, and hazards to keep clear of. The rules here are our own. The shortest route to the star in each level was found by a search, and the arm is given that length and a little slack. Nobody owns the idea."],
+        "label": ["伸縮抓取", "Stretch Grabber"],
+        "tagline": ["引導一條有彈性的手臂繞過柱子和牆壁，抵達星星，而且不能碰到任何紅色的東西。", "Lead a stretchy arm round pegs and walls to the star, without touching anything red."],
+        "origin": ["一種小型的伸手謎題：手臂從底座長出來，要繞過各種障礙，還要避開危險物。這裡的規則是我們自己的。每一關到星星的最短路線都是用搜尋找出來的，手臂的長度就是那個長度再加一點餘裕。這個點子沒有人擁有。", "A kind of small reaching puzzle: an arm that grows from a base, a way round things, and hazards to keep clear of. The rules here are our own. The shortest route to the star in each level was found by a search, and the arm is given that length and a little slack. Nobody owns the idea."],
         "rules": [
-          ["Take hold of the arm's tip with a finger or the mouse and lead it. The arm is the path the tip has taken from the base.", "Take hold of the arm's tip with a finger or the mouse and lead it. The arm is the path the tip has taken from the base."],
-          ["The tip cannot enter a peg or a wall, so it slides along them and the arm bends round. The arm stretches only so far; bring the tip back along it and it draws in.", "The tip cannot enter a peg or a wall, so it slides along them and the arm bends round. The arm stretches only so far; bring the tip back along it and it draws in."],
-          ["Win: the tip touches the star.", "Win: the tip touches the star."],
-          ["Lose: any part of the arm touches a red blob or a laser beam. It is at once.", "Lose: any part of the arm touches a red blob or a laser beam. It is at once."],
-          ["Let go and the arm stays where it is; take hold of the tip again to go on.", "Let go and the arm stays where it is; take hold of the tip again to go on."]
+          ["用手指或滑鼠抓住手臂的前端，帶著它移動。手臂就是前端從底座出發走過的路徑。", "Take hold of the arm's tip with a finger or the mouse and lead it. The arm is the path the tip has taken from the base."],
+          ["前端不能進入柱子或牆壁，所以會沿著它們滑動，手臂也會跟著彎曲繞過。手臂只能伸長到一定的長度；把前端沿著手臂拉回來，手臂就會縮短。", "The tip cannot enter a peg or a wall, so it slides along them and the arm bends round. The arm stretches only so far; bring the tip back along it and it draws in."],
+          ["獲勝：前端碰到星星。", "Win: the tip touches the star."],
+          ["落敗：手臂的任何部分碰到紅色圓團或雷射光束。會立刻落敗。", "Lose: any part of the arm touches a red blob or a laser beam. It is at once."],
+          ["放開手，手臂就停在原處；再抓住前端就能繼續。", "Let go and the arm stays where it is; take hold of the tip again to go on."]
         ],
-        "board": ["Five levels with less arm to spare each time: in the last, the arm is only a little longer than the shortest way.", "Five levels with less arm to spare each time: in the last, the arm is only a little longer than the shortest way."],
-        "ask": "Awaiting translation."
+        "board": ["共五關，手臂的餘裕一關比一關少：最後一關，手臂只比最短路線長一點點。", "Five levels with less arm to spare each time: in the last, the arm is only a little longer than the shortest way."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "gridEscape": {
-        "label": ["Grid Escape", "Grid Escape"],
-        "tagline": ["Slide the blocks along their lanes to clear a way, and take the key block out through the exit.", "Slide the blocks along their lanes to clear a way, and take the key block out through the exit."],
-        "origin": ["A sliding-block puzzle in the family of the car-park puzzles that have been played on paper and plastic for a century. The rules here are written from the rules alone, and every level shows its fewest possible moves, worked out by a search of every position. Nobody owns the idea.", "A sliding-block puzzle in the family of the car-park puzzles that have been played on paper and plastic for a century. The rules here are written from the rules alone, and every level shows its fewest possible moves, worked out by a search of every position. Nobody owns the idea."],
+        "label": ["網格逃脫", "Grid Escape"],
+        "tagline": ["沿著軌道滑動方塊，清出一條路，讓鑰匙方塊從出口出去。", "Slide the blocks along their lanes to clear a way, and take the key block out through the exit."],
+        "origin": ["一種滑塊謎題，屬於停車場謎題這一類，這類謎題在紙上和塑膠玩具上已經玩了一百年。這裡的規則完全依據規則本身寫成，每一關都標示出最少步數，是搜尋過每一種局面算出來的。這個點子沒有人擁有。", "A sliding-block puzzle in the family of the car-park puzzles that have been played on paper and plastic for a century. The rules here are written from the rules alone, and every level shows its fewest possible moves, worked out by a search of every position. Nobody owns the idea."],
         "rules": [
-          ["The board is 6 by 6. Blocks are 1 cell wide and 2 or 3 long, laid across or down, and slide only along their length. A block cannot pass another or leave the board.", "The board is 6 by 6. Blocks are 1 cell wide and 2 or 3 long, laid across or down, and slide only along their length. A block cannot pass another or leave the board."],
-          ["One block, gold with a key on it, lies across the third row. The exit is the gap in the right edge of that row.", "One block, gold with a key on it, lies across the third row. The exit is the gap in the right edge of that row."],
-          ["A move is one block slid from where it was to where it is let go, by any number of cells. A block let go where it started is not a move.", "A move is one block slid from where it was to where it is let go, by any number of cells. A block let go where it started is not a move."],
-          ["Win: the key block reaches the exit. Lose: the moves run out; each level allows twice its fewest moves, and six more.", "Win: the key block reaches the exit. Lose: the moves run out; each level allows twice its fewest moves, and six more."]
+          ["棋盤是 6 乘 6。方塊寬 1 格、長 2 或 3 格，橫放或直放，只能沿著自己的長邊方向滑動。方塊不能穿過另一個方塊，也不能離開棋盤。", "The board is 6 by 6. Blocks are 1 cell wide and 2 or 3 long, laid across or down, and slide only along their length. A block cannot pass another or leave the board."],
+          ["有一個金色、上面有鑰匙的方塊，橫放在第三列。出口就是該列右邊緣的缺口。", "One block, gold with a key on it, lies across the third row. The exit is the gap in the right edge of that row."],
+          ["一步是把一個方塊從原本的位置滑到你放開手的位置，可以滑任意格數。放開手時回到原位的方塊不算一步。", "A move is one block slid from where it was to where it is let go, by any number of cells. A block let go where it started is not a move."],
+          ["獲勝：鑰匙方塊抵達出口。落敗：步數用完；每一關允許的步數是最少步數的兩倍再加六步。", "Win: the key block reaches the exit. Lose: the moves run out; each level allows twice its fewest moves, and six more."]
         ],
-        "board": ["Five levels, from 7 moves to 36 at the fewest.", "Five levels, from 7 moves to 36 at the fewest."],
-        "ask": "Awaiting translation."
+        "board": ["共五關，最少步數從 7 步到 36 步。", "Five levels, from 7 moves to 36 at the fewest."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "ropeCut": {
-        "label": ["Rope Cut", "Rope Cut"],
-        "tagline": ["Swipe across a rope to cut it, and bring the lantern home without letting it fall into the pit.", "Swipe across a rope to cut it, and bring the lantern home without letting it fall into the pit."],
-        "origin": ["A kind of small physics game of ropes and timing: something hangs, you cut, and it falls or swings. The rules here are our own, on the Karakuri package's physics, with a lantern, hooks, a basket and a button. Nobody owns the idea.", "A kind of small physics game of ropes and timing: something hangs, you cut, and it falls or swings. The rules here are our own, on the Karakuri package's physics, with a lantern, hooks, a basket and a button. Nobody owns the idea."],
+        "label": ["剪繩子", "Rope Cut"],
+        "tagline": ["用手指劃過繩子把它剪斷，讓燈籠平安回家，不要讓它掉進坑裡。", "Swipe across a rope to cut it, and bring the lantern home without letting it fall into the pit."],
+        "origin": ["一種小型的繩子加時機的物理遊戲：東西掛著，你剪斷繩子，它就會掉下去或擺盪。這裡的規則是我們自己的，建立在 Karakuri 套件的物理運算上，有燈籠、掛鉤、籃子和按鈕。這個點子沒有人擁有。", "A kind of small physics game of ropes and timing: something hangs, you cut, and it falls or swings. The rules here are our own, on the Karakuri package's physics, with a lantern, hooks, a basket and a button. Nobody owns the idea."],
         "rules": [
-          ["A rope is a chain of points. Its top is fixed to a hook; its bottom is the lantern, which is heavy and round and rests on platforms.", "A rope is a chain of points. Its top is fixed to a hook; its bottom is the lantern, which is heavy and round and rests on platforms."],
-          ["Swipe across a rope (drag a finger or the mouse over it) to cut it. A swipe cuts every rope link it crosses; a swipe that crosses nothing does nothing.", "Swipe across a rope (drag a finger or the mouse over it) to cut it. A swipe cuts every rope link it crosses; a swipe that crosses nothing does nothing."],
-          ["The lantern hangs still until the first cut, then everything moves by the physics.", "The lantern hangs still until the first cut, then everything moves by the physics."],
-          ["Win: the lantern reaches the target (inside the green dashed box) or, in the button levels, touches the red button.", "Win: the lantern reaches the target (inside the green dashed box) or, in the button levels, touches the red button."],
-          ["Lose: the lantern falls below the board, into the spiked pit, or out of the sides. Some levels need the right moment, not just the right rope.", "Lose: the lantern falls below the board, into the spiked pit, or out of the sides. Some levels need the right moment, not just the right rope."]
+          ["繩子是由一串點組成的鏈條。繩子的頂端固定在掛鉤上；底端是燈籠，燈籠又重又圓，放在平台上。", "A rope is a chain of points. Its top is fixed to a hook; its bottom is the lantern, which is heavy and round and rests on platforms."],
+          ["用手指或滑鼠劃過繩子（在繩子上拖曳）就能剪斷它。一劃會剪斷它經過的每一段繩子；沒經過任何東西的一劃不會有任何效果。", "Swipe across a rope (drag a finger or the mouse over it) to cut it. A swipe cuts every rope link it crosses; a swipe that crosses nothing does nothing."],
+          ["在第一次剪斷之前，燈籠靜止地掛著，之後一切都依照物理運算移動。", "The lantern hangs still until the first cut, then everything moves by the physics."],
+          ["獲勝：燈籠抵達目標（綠色虛線框內），或者在有按鈕的關卡裡，碰到紅色按鈕。", "Win: the lantern reaches the target (inside the green dashed box) or, in the button levels, touches the red button."],
+          ["落敗：燈籠掉到棋盤下方、掉進有尖刺的坑，或是從兩側掉出去。有些關卡需要抓對時機，而不只是剪對繩子。", "Lose: the lantern falls below the board, into the spiked pit, or out of the sides. Some levels need the right moment, not just the right rope."]
         ],
-        "board": ["Five levels, from one rope over a basket to three ropes, a wall and a button on a high ledge.", "Five levels, from one rope over a basket to three ropes, a wall and a button on a high ledge."],
-        "ask": "Awaiting translation."
+        "board": ["共五關，從籃子上方的一條繩子，到三條繩子、一面牆和高處平台上的按鈕。", "Five levels, from one rope over a basket to three ropes, a wall and a button on a high ledge."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "tubeSort": {
-        "label": ["Tube Sort", "Tube Sort"],
-        "tagline": ["Pour coloured layers from tube to tube until every filled tube holds one colour.", "Pour coloured layers from tube to tube until every filled tube holds one colour."],
-        "origin": ["A kind of small sorting puzzle, played with coloured liquid or layers in tubes. The rules here are our own, and every level was dealt from a fixed seed and kept only if a search finds a way to win it and a dead end can be reached from it. Nobody owns the idea.", "A kind of small sorting puzzle, played with coloured liquid or layers in tubes. The rules here are our own, and every level was dealt from a fixed seed and kept only if a search finds a way to win it and a dead end can be reached from it. Nobody owns the idea."],
+        "label": ["試管排序", "Tube Sort"],
+        "tagline": ["把彩色的層從一根試管倒到另一根，直到每根裝了東西的試管都只有一種顏色。", "Pour coloured layers from tube to tube until every filled tube holds one colour."],
+        "origin": ["一種小型的排序謎題，用試管裡的彩色液體或色層來玩。這裡的規則是我們自己的，每一關都由固定的種子發牌產生，而且只有在搜尋找得到通關方法、並且從該局面能走到死路時才會保留。這個點子沒有人擁有。", "A kind of small sorting puzzle, played with coloured liquid or layers in tubes. The rules here are our own, and every level was dealt from a fixed seed and kept only if a search finds a way to win it and a dead end can be reached from it. Nobody owns the idea."],
         "rules": [
-          ["A tube holds up to four layers, each one colour. Tap a tube to pick it up, then tap another to pour the top colour across.", "A tube holds up to four layers, each one colour. Tap a tube to pick it up, then tap another to pour the top colour across."],
-          ["A pour is allowed when the tube poured from is not empty and the one poured into is not full and is either empty or has the same colour on top. It moves the whole run of that colour on top, as far as there is room.", "A pour is allowed when the tube poured from is not empty and the one poured into is not full and is either empty or has the same colour on top. It moves the whole run of that colour on top, as far as there is room."],
-          ["Win: every tube that has anything in it holds a single colour.", "Win: every tube that has anything in it holds a single colour."],
-          ["Lose: no pour that does anything is left. Pouring a tube of one colour into an empty tube changes nothing, and does not count as a way out.", "Lose: no pour that does anything is left. Pouring a tube of one colour into an empty tube changes nothing, and does not count as a way out."],
-          ["Each colour has its own small mark, so that they can be told apart without the colour.", "Each colour has its own small mark, so that they can be told apart without the colour."]
+          ["一根試管最多裝四層，每層一種顏色。點一下試管把它拿起來，再點另一根，就能把最上面的顏色倒過去。", "A tube holds up to four layers, each one colour. Tap a tube to pick it up, then tap another to pour the top colour across."],
+          ["倒的那根試管不是空的、被倒入的那根沒有滿，而且是空的或最上層顏色相同時，才可以倒。它會把最上面那一整段同色的層移過去，直到沒有空間為止。", "A pour is allowed when the tube poured from is not empty and the one poured into is not full and is either empty or has the same colour on top. It moves the whole run of that colour on top, as far as there is room."],
+          ["獲勝：每根裝了東西的試管都只有單一顏色。", "Win: every tube that has anything in it holds a single colour."],
+          ["落敗：已經沒有任何有效的倒法。把只有一種顏色的試管倒進空試管不會有任何改變，也不算是出路。", "Lose: no pour that does anything is left. Pouring a tube of one colour into an empty tube changes nothing, and does not count as a way out."],
+          ["每種顏色都有自己的小標記，所以不靠顏色也能分辨。", "Each colour has its own small mark, so that they can be told apart without the colour."]
         ],
-        "board": ["Five levels, from 3 colours in 4 tubes to 7 colours in 8. Keep the empty tube free as long as you can.", "Five levels, from 3 colours in 4 tubes to 7 colours in 8. Keep the empty tube free as long as you can."],
-        "ask": "Awaiting translation."
+        "board": ["共五關，從 4 根試管 3 種顏色，到 8 根試管 7 種顏色。盡量讓空試管保持空著。", "Five levels, from 3 colours in 4 tubes to 7 colours in 8. Keep the empty tube free as long as you can."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "choiceStory": {
-        "label": ["Choice Story", "Choice Story"],
-        "tagline": ["A story in three stages: at each, pick the tool that helps.", "A story in three stages: at each, pick the tool that helps."],
-        "origin": ["A kind of small storybook game for children and grown-ups alike: something is in the way, and there are two tools to choose from. The words are plain and friendly, and the worst that ever happens is a splash, a boing or a flump. All the pictures are drawn in code. Nobody owns the idea.", "A kind of small storybook game for children and grown-ups alike: something is in the way, and there are two tools to choose from. The words are plain and friendly, and the worst that ever happens is a splash, a boing or a flump. All the pictures are drawn in code. Nobody owns the idea."],
+        "label": ["選擇故事", "Choice Story"],
+        "tagline": ["一個分成三個階段的故事：每個階段都要挑出能幫上忙的工具。", "A story in three stages: at each, pick the tool that helps."],
+        "origin": ["一種大小朋友都適合的小型繪本遊戲：有東西擋住了路，而你有兩種工具可以選。文字簡單友善，最糟的情況也不過是撲通一聲、咚的一下或啪的一聲。所有圖片都是用程式碼畫出來的。這個點子沒有人擁有。", "A kind of small storybook game for children and grown-ups alike: something is in the way, and there are two tools to choose from. The words are plain and friendly, and the worst that ever happens is a splash, a boing or a flump. All the pictures are drawn in code. Nobody owns the idea."],
         "rules": [
-          ["Each level is one story of three stages. A stage shows what is in the way, the character, and two tools to tap.", "Each level is one story of three stages. A stage shows what is in the way, the character, and two tools to tap."],
-          ["Tap the right tool: a little animation shows it working and the next stage begins. After the third the story is won.", "Tap the right tool: a little animation shows it working and the next stage begins. After the third the story is won."],
-          ["Tap the wrong tool: it plays a harmless failure, a message says why it did not help, and the stage is tried again. The slips are counted, and the story ends with three stars if there were none.", "Tap the wrong tool: it plays a harmless failure, a message says why it did not help, and the stage is tried again. The slips are counted, and the story ends with three stars if there were none."],
-          ["There is no clock and no way to run out of tries.", "There is no clock and no way to run out of tries."]
+          ["每一關是一個分成三個階段的故事。每個階段會顯示擋路的東西、角色，以及兩種可以點的工具。", "Each level is one story of three stages. A stage shows what is in the way, the character, and two tools to tap."],
+          ["點對工具：一小段動畫會顯示它發揮作用，然後進入下一個階段。第三個階段之後，就完成了這個故事。", "Tap the right tool: a little animation shows it working and the next stage begins. After the third the story is won."],
+          ["點錯工具：會播放一段無傷大雅的失敗畫面，並以訊息說明為什麼沒有幫上忙，然後這個階段重來。失誤會被計算，如果完全沒有失誤，故事結束時會獲得三顆星。", "Tap the wrong tool: it plays a harmless failure, a message says why it did not help, and the stage is tried again. The slips are counted, and the story ends with three stars if there were none."],
+          ["沒有計時，也不會用完嘗試次數。", "There is no clock and no way to run out of tries."]
         ],
-        "board": ["Four stories, twelve stages: a rainy walk, a night in the cave, a snow day and treasure island.", "Four stories, twelve stages: a rainy walk, a night in the cave, a snow day and treasure island."],
-        "ask": "Awaiting translation."
+        "board": ["共四個故事、十二個階段：下雨天散步、洞穴裡的夜晚、下雪天，以及寶藏島。", "Four stories, twelve stages: a rainy walk, a night in the cave, a snow day and treasure island."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       }
     }
   }

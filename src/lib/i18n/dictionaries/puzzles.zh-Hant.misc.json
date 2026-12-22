@@ -3,80 +3,80 @@
     "tables": {
       "wordStyles": {
         "reversi": {
-          "blurb": ["Letters sit in the squares of a Reversi board.", "Letters sit in the squares of a Reversi board."]
+          "blurb": ["字母放在黑白棋棋盤的格子裡。", "Letters sit in the squares of a Reversi board."]
         },
         "gomoku": {
-          "blurb": ["Letters sit on the crossings of a Gomoku board.", "Letters sit on the crossings of a Gomoku board."]
+          "blurb": ["字母放在五子棋棋盤的交叉點上。", "Letters sit on the crossings of a Gomoku board."]
         },
         "tiles": {
-          "blurb": ["Letters sit on plain white tiles inside the board.", "Letters sit on plain white tiles inside the board."]
+          "blurb": ["字母放在棋盤內純白的字牌上。", "Letters sit on plain white tiles inside the board."]
         }
       },
       "kumimojiShots": {
         "build": {
-          "alt": ["A phone playing an English game: BLADE across the wooden table and BEND down from its B, with W, B and B left in the hand and Draw waiting until they are laid.", "A phone playing an English game: BLADE across the wooden table and BEND down from its B, with W, B and B left in the hand and Draw waiting until they are laid."],
-          "caption": ["Tap a tile, then a square. The table grows with the crossword.", "Tap a tile, then a square. The table grows with the crossword."]
+          "alt": ["手機上玩英文遊戲的畫面：BLADE 橫放在木頭桌面上，BEND 從它的 B 往下接，手上還剩 W、B 和 B，在它們都放下之前「抽牌」要等著。", "A phone playing an English game: BLADE across the wooden table and BEND down from its B, with W, B and B left in the hand and Draw waiting until they are laid."],
+          "caption": ["點一下字牌，再點一個格子。桌面會隨著填字一起變大。", "Tap a tile, then a square. The table grows with the crossword."]
         },
         "japanese": {
-          "alt": ["A phone playing in Japanese: あそこ laid across, そ and こ carrying ぞ and ご small in their corners, and the charcoal 五 wild chosen in the hand with a list to pick the kana it stands for.", "A phone playing in Japanese: あそこ laid across, そ and こ carrying ぞ and ご small in their corners, and the charcoal 五 wild chosen in the hand with a list to pick the kana it stands for."],
-          "caption": ["In Japanese a tile plays as every form in its corner. 五 is wild.", "In Japanese a tile plays as every form in its corner. 五 is wild."]
+          "alt": ["手機上用日文玩的畫面：あそこ橫放，そ和こ的角落上有小小的ぞ和ご，炭黑色的萬用牌「五」在手牌中被選中，旁邊有一份清單可以挑選它代表的假名。", "A phone playing in Japanese: あそこ laid across, そ and こ carrying ぞ and ご small in their corners, and the charcoal 五 wild chosen in the hand with a list to pick the kana it stands for."],
+          "caption": ["在日文中，一張字牌可以當作它角落上的每一種形式。「五」是萬用牌。", "In Japanese a tile plays as every form in its corner. 五 is wild."]
         },
         "help": {
-          "alt": ["AWAIT across and AUNT down on the table, and Help has put SOT at the front of the hand, which the line under the table says.", "AWAIT across and AUNT down on the table, and Help has put SOT at the front of the hand, which the line under the table says."],
-          "caption": ["Help spells a word from your hand. Finding its place is still yours.", "Help spells a word from your hand. Finding its place is still yours."]
+          "alt": ["桌面上橫著 AWAIT、直著 AUNT，「輔助」把 SOT 放到手牌的最前面，桌面下方那一行字也這樣說明。", "AWAIT across and AUNT down on the table, and Help has put SOT at the front of the hand, which the line under the table says."],
+          "caption": ["「輔助」會用你的手牌拼出一個單字。找出它該放的位置，仍然是你的事。", "Help spells a word from your hand. Finding its place is still yours."]
         },
         "turn": {
-          "alt": ["The BLADE and BEND crossword with the table turned a quarter: BLADE runs down the screen and BEND right to left, every tile upright, with the arrows open under Turn, Arrows and Fit.", "The BLADE and BEND crossword with the table turned a quarter: BLADE runs down the screen and BEND right to left, every tile upright, with the arrows open under Turn, Arrows and Fit."],
-          "caption": ["Turn the table a quarter. The tiles stay upright.", "Turn the table a quarter. The tiles stay upright."]
+          "alt": ["BLADE 和 BEND 的填字，桌面轉了四分之一圈：BLADE 在螢幕上由上往下，BEND 由右往左，每張字牌都是正的，「旋轉」、「箭頭」和「符合視窗」底下的箭頭是展開的。", "The BLADE and BEND crossword with the table turned a quarter: BLADE runs down the screen and BEND right to left, every tile upright, with the arrows open under Turn, Arrows and Fit."],
+          "caption": ["把桌面轉四分之一圈。字牌保持正的。", "Turn the table a quarter. The tiles stay upright."]
         },
         "wallpaper": {
-          "alt": ["A wallpaper of twelve finished crosswords, nine English and three Japanese, each on its own square of wood with its day and its count of tiles, under a bar reading Kumimoji · 12 crosswords.", "A wallpaper of twelve finished crosswords, nine English and three Japanese, each on its own square of wood with its day and its count of tiles, under a bar reading Kumimoji · 12 crosswords."],
-          "caption": ["Every crossword you finish is kept, and your record draws them as one wallpaper. These twelve are ones the game laid out itself.", "Every crossword you finish is kept, and your record draws them as one wallpaper. These twelve are ones the game laid out itself."]
+          "alt": ["十二個完成的填字組成的桌布，九個英文、三個日文，每個都放在自己的一塊木頭方格上，附上日期和字牌數，上方的列寫著 Kumimoji · 12 個填字。", "A wallpaper of twelve finished crosswords, nine English and three Japanese, each on its own square of wood with its day and its count of tiles, under a bar reading Kumimoji · 12 crosswords."],
+          "caption": ["你完成的每個填字都會被保存，你的紀錄會把它們畫成一張桌布。這十二個是遊戲自己擺出來的。", "Every crossword you finish is kept, and your record draws them as one wallpaper. These twelve are ones the game laid out itself."]
         }
       },
       "kumimojiWallpaper": {
-        "openLabel": ["Wallpaper of your crosswords", "Wallpaper of your crosswords"],
-        "heading": ["Crossword wallpaper", "Crossword wallpaper"],
-        "loading": ["Fetching your finished crosswords…", "Fetching your finished crosswords…"],
-        "failed": ["Your crosswords could not be fetched just now. Close this and try again.", "Your crosswords could not be fetched just now. Close this and try again."],
-        "empty": ["You have not finished a crossword yet. Every one you finish is kept, and this picture lays them all out together.", "You have not finished a crossword yet. Every one you finish is kept, and this picture lays them all out together."],
-        "emptyLink": ["Build your first →", "Build your first →"],
+        "openLabel": ["你的填字桌布", "Wallpaper of your crosswords"],
+        "heading": ["填字桌布", "Crossword wallpaper"],
+        "loading": ["正在取得你完成的填字…", "Fetching your finished crosswords…"],
+        "failed": ["目前無法取得你的填字。請關閉這個視窗再試一次。", "Your crosswords could not be fetched just now. Close this and try again."],
+        "empty": ["你還沒有完成任何一個填字。你完成的每一個都會被保存，這張圖會把它們全部排在一起。", "You have not finished a crossword yet. Every one you finish is kept, and this picture lays them all out together."],
+        "emptyLink": ["建立你的第一個 →", "Build your first →"],
         "name": {
           "by": 1,
           "is": {
-            "1": ["{0} · one crossword", "{0} · one crossword"]
+            "1": ["{0} · 1 個填字", "{0} · one crossword"]
           },
-          "other": ["{0} · {1} crosswords", "{0} · {1} crosswords"]
+          "other": ["{0} · {1} 個填字", "{0} · {1} crosswords"]
         },
-        "newest": ["your newest {0}", "your newest {0}"],
+        "newest": ["你最新的 {0} 個", "your newest {0}"],
         "tiles": {
           "by": 0,
           "is": {
-            "1": ["1 tile", "1 tile"]
+            "1": ["1 張字牌", "1 tile"]
           },
-          "other": ["{0} tiles", "{0} tiles"]
+          "other": ["{0} 張字牌", "{0} tiles"]
         },
-        "range": ["{0} to {1}", "{0} to {1}"],
+        "range": ["{0} 到 {1}", "{0} to {1}"],
         "alt": {
           "by": 0,
           "is": {
-            "1": ["Your finished crossword, laid out as one picture", "Your finished crossword, laid out as one picture"]
+            "1": ["你完成的填字，排成一張圖", "Your finished crossword, laid out as one picture"]
           },
-          "other": ["Your {0} finished crosswords, laid out as one picture", "Your {0} finished crosswords, laid out as one picture"]
+          "other": ["你完成的 {0} 個填字，排成一張圖", "Your {0} finished crosswords, laid out as one picture"]
         }
       },
       "look": {
-        "press": ["Colours", "Colours"],
-        "title": ["Colours", "Colours"],
-        "blurb": ["Pick a ready-made set, or mix your own. The maze always stays easy to see.", "Pick a ready-made set, or mix your own. The maze always stays easy to see."],
-        "themes": ["Ready-made sets", "Ready-made sets"],
-        "own": ["Make your own", "Make your own"],
-        "frame": ["Border", "Border"],
-        "paper": ["Background", "Background"],
-        "ink": ["Maze", "Maze"],
-        "reset": ["Reset", "Reset"],
-        "done": ["Done", "Done"],
-        "adjusted": ["The maze's lines were changed a little so they stay easy to see on this background.", "The maze's lines were changed a little so they stay easy to see on this background."]
+        "press": ["顏色", "Colours"],
+        "title": ["顏色", "Colours"],
+        "blurb": ["選一組現成的配色，或自己調配。迷宮永遠都會保持容易看清楚。", "Pick a ready-made set, or mix your own. The maze always stays easy to see."],
+        "themes": ["現成的配色", "Ready-made sets"],
+        "own": ["自己調配", "Make your own"],
+        "frame": ["邊框", "Border"],
+        "paper": ["背景", "Background"],
+        "ink": ["迷宮", "Maze"],
+        "reset": ["重設", "Reset"],
+        "done": ["完成", "Done"],
+        "adjusted": ["迷宮的線條稍微調整過，讓它們在這個背景上依然容易看清楚。", "The maze's lines were changed a little so they stay easy to see on this background."]
       }
     }
   }
