@@ -2,6 +2,7 @@ import type { NextConfig } from "next";
 
 import { formerSettingAddresses } from "./src/lib/catalogue/formerAddresses";
 import { readLadderFingerprint } from "./src/lib/gomoku/ladderFingerprint";
+import { WAITING_LOCALES } from "./src/lib/i18n/copyLocale";
 
 /**
  * Who may embed the board.
@@ -101,6 +102,8 @@ const nextConfig: NextConfig = {
       "node_modules/.pnpm/**/@prisma/client/runtime/*.{map,d.ts,d.mts}",
       "node_modules/.pnpm/**/.prisma/client/libquery_engine-{darwin,debian,linux-musl,windows}*",
       "node_modules/.pnpm/**/.prisma/client/{query_engine_bg.wasm,wasm*,edge.js,index-browser.js,*.d.ts}",
+      // A language nobody is offered yet is never read, and six of them were 1.3 MB of every function.
+      ...WAITING_LOCALES.map((locale) => `src/lib/i18n/${locale}Text.generated.json.br`),
     ],
   },
   /*
