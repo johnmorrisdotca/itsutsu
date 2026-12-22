@@ -12,7 +12,7 @@ import type { BotTier } from "@/lib/gomoku/opponent.types";
 /**
  * GAMES TO TUNE THE COMPUTER'S JUDGEMENT FROM — asked for by name.
  *
- * `pnpm bots:eval-games`, on John's own machines. The line games' score for a
+ * `pnpm bots:eval-games`, on the owner's own machines. The line games' score for a
  * position is hand-set: a window of five points is worth 1, 4, 16, 64 or 256 as
  * it holds one to four of a colour's stones. The documented way to set such
  * numbers properly is Texel's: gather many positions from real games, each with

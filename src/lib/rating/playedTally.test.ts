@@ -108,7 +108,7 @@ function asFetchPlayedTalliesWould(games: readonly Row[], ids: readonly string[]
  *   - a game with BOTH SEATS UNBOUND — "Meijin" against "Hidemasa Tamenoki",
  *     played before those member rows existed. A name fallback pulls it into a
  *     total it was never bound to;
- *   - a game AGAINST YOURSELF, which John has played. Both seats carry the one
+ *   - a game AGAINST YOURSELF, which the owner has played. Both seats carry the one
  *     id, and a naive pass over the seats gives him a win and a loss out of one
  *     game;
  *   - a game with ONE seat bound and the other loose, which is most of the

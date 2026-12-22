@@ -6,7 +6,7 @@ import { decodeCells } from "../src/lib/puzzles/puzzleCode";
 import { freshPuzzleSeed, playAt, ready } from "./support";
 
 /**
- * PLAYING WITH NO CONNECTION (public/sw.js). John, 2026-09-30: "Allow the
+ * PLAYING WITH NO CONNECTION (public/sw.js). The owner, 2026-09-30: "Allow the
  * user to play certain games off-line", then "So the site needs an offline
  * mode."
  *

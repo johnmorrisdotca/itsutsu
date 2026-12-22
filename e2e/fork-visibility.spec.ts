@@ -12,7 +12,7 @@ const tidyAway = gamesMade();
  * When the fork control is offered, on a finished game's replay and on a
  * live one's board.
  *
- * John, on a game he had just lost: "What is the point of the PLAY FROM MOVE
+ * The owner, on a game he had just lost: "What is the point of the PLAY FROM MOVE
  * 26 button? Why do I want to play from the END where I lost??? ... It should
  * probably only show up when someone browses through their game history as
  * the game is going on... but not shown by a viewer as it forces another game

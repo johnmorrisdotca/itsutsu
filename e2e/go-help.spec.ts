@@ -5,7 +5,7 @@ import { gamesMade, namesPlayedUnder } from "./tidy";
 import { ready } from "./support";
 
 /**
- * GO SAYS WHAT A BEGINNER NEEDS TOLD — John, 2026-09-23, his first game.
+ * GO SAYS WHAT A BEGINNER NEEDS TOLD — the owner, 2026-09-23, his first game.
  *
  * He was winning; the computer had passed; he played into his own group's eye
  * and lost it all with the next stone. Nothing on the board had said the game

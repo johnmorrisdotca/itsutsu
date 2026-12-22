@@ -14,7 +14,7 @@ import type { KeptBase } from "./setUp.types";
 /**
  * A COMPUTER PLAYER DRAWN AT RANDOM.
  *
- * John: "or a Bot, a random Bot or whatever other options the site has." Three
+ * The owner: "or a Bot, a random Bot or whatever other options the site has." Three
  * promises, each tested here: it is a choice offered beside the programs it is
  * drawn from, never a default; it survives the address as "random" rather than
  * as whichever program a first draw happened to pick; and it is drawn once, as

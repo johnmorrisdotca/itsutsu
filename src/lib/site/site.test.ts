@@ -373,7 +373,7 @@ describe("the registry is complete", () => {
 });
 
 /*
- * How often a live board asks, set on the panel. John, 2026-09-26: "Can we make
+ * How often a live board asks, set on the panel. The owner, 2026-09-26: "Can we make
  * that an admin site level config tweak? So have a default that admin can
  * change live?" A value that cannot be used falls back to THAT setting's
  * default, never to a bound — "1" is not a request for two seconds.
@@ -413,7 +413,7 @@ describe("the live board's two intervals", () => {
     expect(settings).toEqual({ ...DEFAULT_SITE_SETTINGS, livePollOrdinary: 45, registration: "open" });
   });
 
-  it("never lets the ordinary board ask faster than every fifteen seconds, John's standing cost rule", () => {
+  it("never lets the ordinary board ask faster than every fifteen seconds, the owner's standing cost rule", () => {
     expect(SITE_SETTING_SPECS.livePollOrdinary.min).toBe(15);
     expect(acceptSiteSetting("livePollOrdinary", "14")).toEqual({ ok: false, problem: expect.stringContaining("15 to 60") });
   });

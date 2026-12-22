@@ -7,7 +7,7 @@ import { playAt, ready, readyHere } from "./support";
 /**
  * A GAME PROPOSED TO A PERSON IS AN OFFER UNTIL THEY ACCEPT IT.
  *
- * John, about a game forked out of a position — "PLAY FROM MOVE 26" — where the
+ * The owner, about a game forked out of a position — "PLAY FROM MOVE 26" — where the
  * other player is handed a board they never agreed to: "the opponent should get
  * the option to refuse the game… no penalties for refusing."
  *
@@ -645,7 +645,7 @@ test.describe("a game against a computer player", () => {
 
 test.describe("a fork from a position", () => {
   /*
-   * THE CASE JOHN RAISED — "PLAY FROM MOVE 26" — and the one that makes the
+   * THE CASE THE OWNER RAISED — "PLAY FROM MOVE 26" — and the one that makes the
    * grouping rule more than tidiness: a fork copies moves across, so an offered
    * board has stones on it and a position with a real colour to move. Every
    * other rule in the queue would have called that "your move".

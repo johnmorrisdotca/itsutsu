@@ -280,7 +280,7 @@ for (const width of [1280, 390]) {
   test.describe(`Tenka's map at ${width} pixels`, () => {
     test.use({ viewport: { width, height: 844 } });
 
-    // John, 2026-09-29: N. America did nothing, Asia was not full width, and the ways round the world could not be seen.
+    // The owner, 2026-09-29: N. America did nothing, Asia was not full width, and the ways round the world could not be seen.
     test("every Look at frames its continent whole and large, and the Bering Strait is crossed from a tag at the edge", async ({ page }) => {
       await page.goto("/games/tenka");
       await page.evaluate(([key, text]) => window.localStorage.setItem(key, text), [KEPT, encodeTenka(acrossTheStrait())]);

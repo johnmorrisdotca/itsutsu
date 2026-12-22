@@ -12,7 +12,7 @@ import { EVERY_GAME_KEY, EVERY_KIND_KEY, RECORDED_GAME_KEYS } from "./gameKeys";
 import { GAME_SETTINGS, isSettingKind, kindOfAddress, kindOfSetting, listedGameOf, settingQuery, settingsOf } from "./gameSettings";
 
 /**
- * ONE GOMOJI, ITS LANGUAGES AND WORD LISTS SETTINGS OF IT. John, 2026-09-28:
+ * ONE GOMOJI, ITS LANGUAGES AND WORD LISTS SETTINGS OF IT. The owner, 2026-09-28:
  * "just have 1 and allow language selection", then "this is the correct way
  * we should handle our language variants or corpus variants."
  */

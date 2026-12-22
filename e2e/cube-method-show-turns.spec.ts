@@ -3,7 +3,7 @@ import { expect, test, type Locator, type Page } from "@playwright/test";
 import { ready } from "./support";
 
 /**
- * THE METHOD PAGE'S "SHOW THE TURNS", DRAWN ON THE CUBE (`/learn/cube`). John,
+ * THE METHOD PAGE'S "SHOW THE TURNS", DRAWN ON THE CUBE (`/learn/cube`). The owner,
  * step 1 ("Hold it white side down"): "clicking Show the turns doesn't show
  * anything but the codes. No arrows explaining visually what to do." So the
  * next turn is drawn on the cube with Kyuubu's own guide (the layer lit and an

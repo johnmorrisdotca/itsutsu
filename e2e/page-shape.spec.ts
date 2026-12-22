@@ -9,7 +9,7 @@ import { gamesMade, namesPlayedUnder } from "./tidy";
 /**
  * EVERY PAGE HAS THE SAME SHAPE: ONE TITLE, AT ONE SIZE, ON THE PAPER.
  *
- * John, 2026-09-24, with /players, /about, /, /play and /games side by side:
+ * The owner, 2026-09-24, with /players, /about, /, /play and /games side by side:
  * "each page has a different page... some pages are in a box, others are
  * not. Some headers are different sizes for pages next to each other. This is
  * HIGHLY INCONSISTENT." The rule is written over `PAGE_TITLE` in
@@ -48,7 +48,7 @@ const NO_TITLE: Record<string, string> = {
   "/games/[slug]/match/[id]": "a live game is a board too; a finished one is titled by its players",
 };
 
-/** The one page whose h1 is not a title: the home page's hero, John's exception, at its own size. */
+/** The one page whose h1 is not a title: the home page's hero, the owner's exception, at its own size. */
 const HERO: Record<string, string> = {
   "/": "the home page opens with its hero, which is its own thing and is not measured as a title",
 };

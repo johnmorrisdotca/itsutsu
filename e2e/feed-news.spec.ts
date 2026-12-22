@@ -6,7 +6,7 @@ import { GAME_ADDED } from "../src/lib/catalogue/gameAdded.data";
 import { ready } from "./support";
 
 /**
- * THE SITE'S NEWS ON THE EVERYONE TAB (John, 2026-09-26): a game played for
+ * THE SITE'S NEWS ON THE EVERYONE TAB (the owner, 2026-09-26): a game played for
  * the first time, a new leader, a top computer grade beaten, a first win or
  * loss, a new best time — and the day's new games in one line.
  *

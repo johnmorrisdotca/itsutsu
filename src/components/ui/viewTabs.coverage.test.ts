@@ -6,7 +6,7 @@ import { describe, expect, it } from "vitest";
 /**
  * A CHOICE OF WHAT A PAGE SHOWS IS DRAWN AS TABS, never as a row of filled pills.
  *
- * John, 2026-09-25, at /xp and /players beside My games: "we are using tabs vs
+ * The owner, 2026-09-25, at /xp and /players beside My games: "we are using tabs vs
  * buttons... should be tabs everywhere right?" Seven rows of dark pills chose
  * what a page listed — who, which XP, which view of the champions, a game's
  * letter and kind, the open seats' pace, rating and penalty, the backlog's

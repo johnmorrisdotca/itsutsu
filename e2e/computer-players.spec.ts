@@ -11,7 +11,7 @@ import { suiteOperator } from "./operator";
  * Their member rows are written the first time anything needs them, and until
  * this page wrote them nothing anybody visits did — so they existed in the
  * code and not in the database, and the directory that ought to have listed
- * them had nothing to list. John looked for them on /players and on the
+ * them had nothing to list. The owner looked for them on /players and on the
  * operator's members list and found neither.
  *
  * THIS FILE WAS RED ON ITS OWN SECOND RUN, and the cause was not the

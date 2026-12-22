@@ -4,7 +4,7 @@ import { memberContext, memberIdFor, removeMember } from "./members";
 import { ready } from "./support";
 
 /**
- * MESSAGES BETWEEN MEMBERS, off the board (John, 2026-09-08), with the ignore
+ * MESSAGES BETWEEN MEMBERS, off the board (the owner, 2026-09-08), with the ignore
  * list in full. Driven as members would: from the other player's page, Write;
  * the message reaches their inbox and their side of the thread; and once they
  * ignore the writer, the writer is refused and nothing more from them shows.

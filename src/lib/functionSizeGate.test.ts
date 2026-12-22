@@ -19,7 +19,7 @@ const baseline = {
   ],
 };
 
-/* John, 2026-09-23, on UmaKuma's gate: "no more than 20% sounds reasonable." */
+/* The owner, 2026-09-23, on UmaKuma's gate: "no more than 20% sounds reasonable." */
 describe("the function-size gate", () => {
   it("passes a function within 20% of its recorded size", () => {
     const [verdict] = judgeFunctionSizes([pages(29.9)], baseline);

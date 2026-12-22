@@ -11,7 +11,7 @@ import { GAME_ENDING_COPY } from "./gameEnding.constants";
  * EVERY GAME IN PROGRESS OFFERS THE SAME CONTROLS: Continue and New game on its
  * front door, Resign (or Give up) and New game under its board.
  *
- * John, 2026-10-02, at Tenka's front door, which showed a lone "Continue →",
+ * The owner, 2026-10-02, at Tenka's front door, which showed a lone "Continue →",
  * and its table, where the only way to start over was a small button in a
  * corner: "Where is the option to start a new game, rather than Continue/
  * Resume? Where is the quit game or lose button, aka Resign? … We have to be
@@ -193,7 +193,7 @@ describe("the practice board resigns through the shared button", () => {
 });
 
 /**
- * A table round one device can be resigned from (John, 2026-10-02: "add Resign
+ * A table round one device can be resigned from (the owner, 2026-10-02: "add Resign
  * to the hot-seat tables"). The rule is `lib/party/resign.ts`; the row is
  * `TableEnding`; the kept store reads the resignation back. A table that has
  * no Resign must say why.

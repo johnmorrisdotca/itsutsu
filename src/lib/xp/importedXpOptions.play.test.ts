@@ -1,5 +1,5 @@
 /**
- * THE NUMBERS JOHN APPROVED, PRINTED FROM THE REAL KEPT RECORDS.
+ * THE NUMBERS THE OWNER APPROVED, PRINTED FROM THE REAL KEPT RECORDS.
  *
  * Report only. It reads `legacyPlayers.data.ts`, which is in the repository,
  * and prices every eligible record under every row of `IMPORTED_XP_CANDIDATES`.
@@ -62,7 +62,7 @@ async function itsutsuXp(): Promise<{ from: string; get: (legacy: (typeof LEGACY
 }
 
 describe("imported XP, every candidate setting, over the real kept records", () => {
-  it.runIf(ASKED)("prints the table John chose from", async () => {
+  it.runIf(ASKED)("prints the table the owner chose from", async () => {
     const records = LEGACY_PLAYERS.filter(importedXpEligible);
     const local = await itsutsuXp();
 
@@ -93,7 +93,7 @@ describe("imported XP, every candidate setting, over the real kept records", () 
     const names = Object.keys(IMPORTED_XP_CANDIDATES) as ImportedXpCandidate[];
     for (const name of names) {
       const rules = IMPORTED_XP_CANDIDATES[name];
-      say(`\nSETTING ${name}${name === IMPORTED_XP_SETTING ? "  ← in force, approved by John" : ""}`);
+      say(`\nSETTING ${name}${name === IMPORTED_XP_SETTING ? "  ← in force, approved by the owner" : ""}`);
       say(
         `  game ${rules.game}, win ${rules.win}, tournaments ×${rules.tournamentMultiple},` +
           ` years ${rules.years ? "yes" : "no"}, milestones at one game ${rules.gameMilestones ? "yes" : "no"}`,

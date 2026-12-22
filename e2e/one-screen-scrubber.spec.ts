@@ -4,7 +4,7 @@ import { playAt, readyHere } from "./support";
 
 /**
  * A game played on one screen has a scrubber from the empty board to the last
- * move, and opens as one picture of every position — John, on such a match:
+ * move, and opens as one picture of every position — the owner, on such a match:
  * "Where is the scrubber to move from 1 to last move… Also no images for this
  * game too."
  */

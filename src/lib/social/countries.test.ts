@@ -7,12 +7,12 @@ import { COUNTRY_ALIASES, COUNTRY_CODES } from "./countries.constants";
  * The flag beside somebody's name.
  *
  * The profile form promised that a member's country shows on the players
- * page, and it never did — John had set his own to Canada and his mother's to
+ * page, and it never did — the owner had set his own to Canada and his mother's to
  * Japan and neither appeared. The field is free text, so this has to read
  * what people wrote rather than what a form would have made them pick.
  */
 describe("countryFrom", () => {
-  it("finds the two John set, which is where this came from", () => {
+  it("finds the two the owner set, which is where this came from", () => {
     expect(countryFrom("Canada")).toEqual({ code: "CA", name: "Canada", flag: "🇨🇦" });
     expect(countryFrom("Japan")).toEqual({ code: "JP", name: "Japan", flag: "🇯🇵" });
   });
@@ -128,7 +128,7 @@ describe("flagOf", () => {
 });
 
 /**
- * A country in a reader's own language. John, 2026-10-06: "発祥：Japan" must read "発祥：日本". The names are the
+ * A country in a reader's own language. The owner, 2026-10-06: "発祥：Japan" must read "発祥：日本". The names are the
  * `countries.*` phrases, so Japanese comes from the packed file and the English from the catalogue.
  */
 describe("a country named in the reader's language", () => {

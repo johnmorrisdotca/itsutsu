@@ -36,7 +36,7 @@ test.afterAll(async () => {
 /**
  * Everything somebody has played, on the page about them.
  *
- * John's argument for it is a growth argument and a fair one: showing
+ * The owner's argument for it is a growth argument and a fair one: showing
  * somebody the record they already have is a reason to come and play here.
  * It only works if the page is honest about what the figures are — a record
  * nobody can check and nobody can trust to be current is not a hook, it is a
@@ -195,7 +195,7 @@ test.describe("a combined record", () => {
 /**
  * How much of a record the page leads with.
  *
- * John's argument again, one step further: somebody who played four thousand
+ * The owner's argument again, one step further: somebody who played four thousand
  * games elsewhere and twenty here should not have to find a control before the
  * page reflects that. So the headline counts everywhere by default, and
  * narrowing to this site is what somebody asks for.
@@ -210,7 +210,7 @@ test.describe("how much of a record the page leads with", () => {
    * `linkedKey: "john morris"`, and that file is a static array compiled into
    * the server — nothing a spec can set or seed points the lookup at a record
    * of its own. A test-only record would be a change to `src/`, and a second
-   * John Morris made to carry his would be a second John Morris on his own
+   * the owner's account made to carry his would be a second record of him on his own
    * site, which is what he asked to have removed.
    *
    * So the name stays, and nothing else of his is used: no address, and no
@@ -338,7 +338,7 @@ test.describe("how much of a record the page leads with", () => {
       const noteBox = await note.boundingBox();
       /*
        * WHAT SITS BETWEEN, AND WHY THE NUMBER IS WHAT IT IS. The figures, then
-       * the standing John put under them (the level and XP block), then that
+       * the standing the owner put under them (the level and XP block), then that
        * standing's one link — "How this XP was earned", 0.197.0 — then the line
        * saying every site is counted, then this warning. 200 held until the link
        * arrived and measured 218.6 after it: the link is a 16px gap and a 16px

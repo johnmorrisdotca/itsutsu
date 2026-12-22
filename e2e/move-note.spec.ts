@@ -5,7 +5,7 @@ import { gamesMade, namesPlayedUnder } from "./tidy";
 import { ready } from "./support";
 
 /**
- * A NOTE GOES WITH THE MOVE — John, 2026-09-16, after ItsYourTurn's message
+ * A NOTE GOES WITH THE MOVE — the owner, 2026-09-16, after ItsYourTurn's message
  * box on the move screen: offered where the move is sent, not further down the
  * page. Driven as a player would: place the stone, open the note, pick an
  * emoji, type a line, Submit — and the other player's board shows it.

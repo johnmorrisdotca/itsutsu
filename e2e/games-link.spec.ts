@@ -134,7 +134,7 @@ test.describe("a game's name leads to that game", () => {
 
   test("a game's page shows the games people have played of it", async ({ page, request }) => {
     /*
-     * John, standing on what was then /rules/tic-tac-toe: "where are the played
+     * The owner, standing on what was then /rules/tic-tac-toe: "where are the played
      * games????" There were four of them, filed, one click away and invisible —
      * the page had a staged screenshot and the real games were a small text
      * link below four blocks of rules.

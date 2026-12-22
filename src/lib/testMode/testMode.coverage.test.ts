@@ -53,7 +53,7 @@ const EXCEPTIONS: Record<string, string> = {
   "src/lib/rating/players.ts": "its one Member list resolves whose a name is (memberIdForName), which must see every member; the ladders read ladder.ts and variantRatings.ts, which leave test members out through hiddenMemberIds; fetchLeaders here is called by nothing",
   "src/lib/record/rivalryRead.ts": "reads the two members a head-to-head names, by id — nothing to hide among",
   "src/lib/site/siteNumbers.ts": "counts only members with no unclaimableBecause at all, which already leaves every test member out, whatever the reader",
-  "src/lib/social/childReach.ts": "who a child member may reach — a safety rule, deliberately untouched until reviewed with John",
+  "src/lib/social/childReach.ts": "who a child member may reach — a safety rule, deliberately untouched until reviewed with the owner",
   "src/lib/xp/importedXpPay.ts": "the imported-XP payer's own runner, which only ever touches kept records, never test members — out of scope by construction",
   "src/lib/party/online/server/tableCreate.ts": "reads the buddies a table's maker named, by id, each checked against the maker's own buddy list — an explicit list chosen upstream, nothing to hide among",
   "src/lib/xp/xpOfMembers.ts": "reads an explicit list of ids an upstream, already-filtered query chose, the same shape as nameTagsOf",

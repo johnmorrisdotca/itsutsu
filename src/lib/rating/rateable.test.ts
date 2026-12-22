@@ -10,7 +10,7 @@ const say = speaker("en");
 
 /** A game played straight: what every case below is, unless it says otherwise. */
 const straight = { headStart: NO_HEAD_START, handicap: NO_HANDICAP };
-/** A handicap on black, the stronger player's own seat in the case John described. */
+/** A handicap on black, the stronger player's own seat in the case the owner described. */
 const handicapped = { headStart: NO_HEAD_START, handicap: { ...NO_HANDICAP, stone: STONES.black, doubleThree: true } };
 
 describe("ratingRefusal", () => {
@@ -186,7 +186,7 @@ describe("gameRatingRefusal", () => {
 });
 
 /**
- * A HANDICAP GAME MOVES NOBODY'S RATING. John, asked whether a game with a
+ * A HANDICAP GAME MOVES NOBODY'S RATING. The owner, asked whether a game with a
  * handicap should move both players' ratings: "Fine don't".
  */
 describe("gameRatingRefusal and a handicap", () => {

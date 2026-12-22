@@ -4,7 +4,7 @@ import type { Page } from "@playwright/test";
  * What a page's width looks like to somebody reading it, measured in the
  * browser rather than read from the source.
  *
- * Two things are measured, because John has found both by eye, over and over,
+ * Two things are measured, because the owner has found both by eye, over and over,
  * and nothing caught either:
  *
  * - THE FRAME: the left and right edges of everything the page draws under
@@ -51,7 +51,7 @@ export type PageWidthReading = {
 
 /**
  * A capped block narrower than this share of the room it has is reported.
- * John's examples stop at 50–75%; a few per cent short is a rounding of a
+ * The owner's examples stop at 50–75%; a few per cent short is a rounding of a
  * grid, not a column that stops half way.
  */
 export const CAPPED_TEXT_RATIO = 0.9;

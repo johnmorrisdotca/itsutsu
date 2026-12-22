@@ -7,14 +7,14 @@ import { namesPlayedUnder, removeGame } from "./tidy";
 /**
  * NOTHING ON MY GAMES SPILLS OUT OF ITS BOX ON A PHONE.
  *
- * Two of John's iPhone screenshots, 2026-09-26. In Open seats the Game cell
+ * Two of the owner's iPhone screenshots, 2026-09-26. In Open seats the Game cell
  * wrapped "Tic-tac-toe" over three lines and the next column's "No clock" and
  * "3×3" were drawn over it; on Their move, Resign opened its question in a
  * green panel wider than the card, cut off at the screen's edge. Both are
  * measured here as boxes at 390×844, since a picture that overlaps still has
  * every element present and visible: each cell's content inside its own cell,
  * and the question on the screen with both answers on it. Resign has since
- * moved into the row's "⋯" (John, the same day: the biggest button on a row
+ * moved into the row's "⋯" (the owner, the same day: the biggest button on a row
  * was Resign), so the row's way in is measured too.
  */
 const PHONE = { width: 390, height: 844 };

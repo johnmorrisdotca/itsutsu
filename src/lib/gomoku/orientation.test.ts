@@ -9,7 +9,7 @@ import type { GameSettings, Stone } from "./gomoku.types";
 /**
  * A board is drawn from the side of the person looking at it.
  *
- * John, opening Halma: the board feels backwards. It was — his camp was the
+ * The owner, opening Halma: the board feels backwards. It was — his camp was the
  * far corner, because every board was drawn the same way round for everybody
  * regardless of which seat they were in.
  *
@@ -37,7 +37,7 @@ function drawnHome(settings: GameSettings, stone: Stone, flipped: boolean): numb
 
 describe("which way round a board is drawn", () => {
   it("turns Halma round for the player whose camp is the far corner", () => {
-    // The game John was looking at. Black's camp is the first rows; white's is
+    // The game the owner was looking at. Black's camp is the first rows; white's is
     // mirrored into the last, so only one of them was ever facing it right.
     const halma = settingsFor("halma");
     expect(boardStartsFlipped(halma, STONES.black)).toBe(true);

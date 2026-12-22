@@ -24,7 +24,7 @@ const tidyAway = gamesMade();
 /**
  * A GAME IS STATED IN FULL BEFORE IT IS WRITTEN — AND NOW ON ONE SCREEN.
  *
- * John, having asked several times: "I still DO NOT, after asking many times,
+ * The owner, having asked several times: "I still DO NOT, after asking many times,
  * see a secondary page, after pressing Start the game… we go straight to the
  * game rather than the Doorstep screen which confirms settings. We do not want
  * to see that Game board with all the settings on the side… show the settings
@@ -265,7 +265,7 @@ test.describe("stating a game before it is written", () => {
      * chose — `matchSeat` compares the whole game — and the button already
      * names who is waiting. The page after it printed both a third time, and
      * made the two routes whose rules a reader never chooses three presses
-     * long. John: "no game or process should take 3 screens/clicks."
+     * long. The owner: "no game or process should take 3 screens/clicks."
      *
      * The doorstep is still where a seat is read COLD, from the waiting room:
      * that is `open-seat-standing.spec.ts`, and it still has its screen.

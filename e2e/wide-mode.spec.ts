@@ -7,7 +7,7 @@ import { TENKA_TERRITORIES, tenkaNeighbours } from "../src/lib/party/tenka/tenka
 import { ready } from "./support";
 
 /**
- * A WIDE GAME ON A DESK. John, 2026-09-29, at Tenka at a desk and in its "Just
+ * A WIDE GAME ON A DESK. The owner, 2026-09-29, at Tenka at a desk and in its "Just
  * the board": "some games on desktop should have full width/height option.
  * where once play starts the map/board can be wider/bigger… I don't think we
  * need some stuff like the Colour picker once the game has started… notice in

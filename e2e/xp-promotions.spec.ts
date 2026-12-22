@@ -12,7 +12,7 @@ import { countScope } from "./support";
 /**
  * RECENT PROMOTIONS 昇級 — WHO WENT UP A LEVEL, READ FROM THE LEDGER.
  *
- * John: "BUG: Where is the recent promotions page?" This drives it the way a
+ * The owner: "BUG: Where is the recent promotions page?" This drives it the way a
  * reader reaches it: from the leaderboard's own link, then a filter chip, then a
  * level's link out of a line. Nothing sets an address by hand past the arrival,
  * and nothing reloads.

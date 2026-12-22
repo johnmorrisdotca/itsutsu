@@ -19,7 +19,7 @@ const tidyAway = gamesMade();
 
 /*
  * This file was called "starting a game is one sentence" and tested a one-line
- * form in the lobby with dropdowns in it. John called that very bad design and
+ * form in the lobby with dropdowns in it. The owner called that very bad design and
  * asked for a screen where the game, the board, the pace and the opponent are
  * all settled before anything exists. The sentence is gone.
  *
@@ -144,7 +144,7 @@ test.describe("asking for a game", () => {
     /*
      * On My games since 2026-09-24, beside the games the reader has going: the
      * one-line sentence that stood beside them on /games went, New game being
-     * the one place a game is set up (John: "in Games there is a Post a Seat
+     * the one place a game is set up (the owner: "in Games there is a Post a Seat
      * button which seems to do a lot of what New Game does").
      */
     await page.goto("/play");

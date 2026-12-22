@@ -62,7 +62,7 @@ const tidyAway = gamesMade();
 /**
  * THE SET-UP SCREEN REMEMBERS WHAT WAS CHOSEN, IN ITS ADDRESS.
  *
- * John, with Checkers chosen on /games/new: "We need Memory when viewing Gaming
+ * The owner, with Checkers chosen on /games/new: "We need Memory when viewing Gaming
  * pages... a refresh loses the Checkers selections..." Every case here RELOADS,
  * goes Back or opens the address somewhere else, because each of those is the
  * errand being tested — the house rule against reloading is about not hiding a
@@ -156,7 +156,7 @@ test.describe("the set-up screen keeps its choices", () => {
       expect(asked, "choosing a game asked the server").toEqual([]);
       expect(await documentMark(page)).toBe("same document");
 
-      // THE RELOAD, which is John's complaint.
+      // THE RELOAD, which is the owner's complaint.
       await page.reload();
       await ready(page, "set-up-game");
       await expect(chosenGame(page)).toHaveAttribute("data-variant", "checkers");

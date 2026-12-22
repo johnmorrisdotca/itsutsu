@@ -6,7 +6,7 @@ import { describe, expect, it } from "vitest";
 /**
  * "SIGNED IN" MEANS HOLDING A SESSION; WHO SOMEBODY IS MEANS THEIR MEMBER ID.
  *
- * Everybody John invites comes in with a code, and a code redeemed without
+ * Everybody the owner invites comes in with a code, and a code redeemed without
  * Google behind it makes a session with no address and no member row. Five
  * pages decided "signed in" by asking for the address — `email !== null`,
  * `Boolean(me?.email)` — so those people were shown the set-up screen with every

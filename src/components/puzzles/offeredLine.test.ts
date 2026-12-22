@@ -8,7 +8,7 @@ import { offeredLine } from "./offeredLine";
 import { sizeWord } from "./puzzles.constants";
 
 /**
- * A FRONT DOOR NAMES EVERY BOARD ITS SET-UP OFFERS. John, 2026-09-26:
+ * A FRONT DOOR NAMES EVERY BOARD ITS SET-UP OFFERS. The owner, 2026-09-26:
  * Tsunagi's said "4×4, 5×5, 6×6, 7×7 · easy, medium, hard" while its set-up
  * offered 8×8 and 9×9 behind "Bigger boards". The line is `offeredLine`, the
  * boards are `sizesOffered`, and the set-ups read the same list.

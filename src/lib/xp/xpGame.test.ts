@@ -181,7 +181,7 @@ describe("winning against somebody", () => {
   });
 
   it("pays neither when the other seat is nobody", () => {
-    // An unbound seat, or a member playing themselves. John has played himself;
+    // An unbound seat, or a member playing themselves. The owner has played himself;
     // that game is a win over nobody.
     expect(types(won)).not.toContain("wonVsPerson");
     expect(types(beat({ id: null }))).not.toContain("wonVsPerson");

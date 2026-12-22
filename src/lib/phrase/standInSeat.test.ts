@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 /**
- * The kitchen table: one iPad, John signed in, and his daughter taking the
+ * The kitchen table: one iPad, the owner signed in, and his daughter taking the
  * other seat as HERSELF so the game counts in her record and on her ladder.
  *
  * The thing being tested is that claiming a seat this way is an ordinary seat

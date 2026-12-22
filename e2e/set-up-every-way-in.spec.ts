@@ -7,7 +7,7 @@ import { chooseGame, chosenBoard, chosenOpponent, openMoreSettings, ready } from
 /**
  * EVERY WAY OF STARTING A GAME GOES THROUGH THE SETUP SCREEN FIRST.
  *
- * John, for the third time, looking at a computer player's page: "The Play
+ * The owner, for the third time, looking at a computer player's page: "The Play
  * button for user takes us right to a game which is Gomoku and you have to
  * change the game, otherwise you're playing Gomoku with an accidental click (or
  * just clicking around). I keep telling you we need to take the user to the Game
@@ -55,12 +55,12 @@ async function setUpScreen(page: Page) {
  * below already proved that a press lands on the setup screen rather than on a
  * board. What none of them said was what the screen SAYS before its button is
  * pressed — and for a long time the press went straight to a board, which is
- * the complaint John made four times: "we go straight to the game rather than
+ * the complaint the owner made four times: "we go straight to the game rather than
  * the Doorstep screen which confirms settings".
  *
  * That was answered with a second screen, and this followed every entry point
  * one press onto it. The second screen was saying what the first had just
- * said, so it is one screen again (John, 2026-09-21: "one too many screens…
+ * said, so it is one screen again (the owner, 2026-09-21: "one too many screens…
  * too much repeat info") — and the requirement is unchanged, so what this
  * checks is unchanged: before anything is written, the whole game is stated.
  *
@@ -93,7 +93,7 @@ test.describe("every way into a game reaches the setup screen", () => {
     await page.goto(`/players/${theirId}`);
 
     /*
-     * The heading's own offer, which is the button John was looking at. Clicked
+     * The heading's own offer, which is the button the owner was looking at. Clicked
      * rather than read: it used to POST a game of Gomoku and land on the board.
      */
     const offer = page.getByTestId("player-actions").getByTestId("challenge");
@@ -172,7 +172,7 @@ test.describe("every way into a game reaches the setup screen", () => {
     await rows.first().getByTestId("challenge").click();
 
     /*
-     * THE CASE JOHN REPORTED. This button knew a program and nothing else, and
+     * THE CASE THE OWNER REPORTED. This button knew a program and nothing else, and
      * a program plays every game here — so the one thing the row could never
      * decide was WHICH game, and it decided Gomoku, silently, every time.
      */
@@ -240,7 +240,7 @@ test.describe("every way into a game reaches the setup screen", () => {
 
   /*
    * THE ONE-LINE SENTENCE ON THE LOBBY, AND ITS TWO CASES, WENT WITH IT on
-   * 2026-09-24. John: "in Games there is a Post a Seat button which seems to do
+   * 2026-09-24. The owner: "in Games there is a Post a Seat button which seems to do
    * a lot of what New Game does… the Dropdown doesn't even reflect the correct
    * 8 sections!" New game is the one place a game is set up; every case below
    * reaches it.

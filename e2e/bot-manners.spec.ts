@@ -26,7 +26,7 @@ const PLAYER = { email: `manners-${stamp}@example.test`, name: under(`Manners${s
 /**
  * The computer players say hello, and thank you for the game.
  *
- * John played draughts against Dan, used the phrase buttons that sit under
+ * The owner played draughts against Dan, used the phrase buttons that sit under
  * every board to say hello and to thank him at the end, and Dan said nothing
  * either time. The three of them hold seats, carry ratings and have pages of
  * their own; saying nothing at all made them a mechanism rather than an
@@ -115,7 +115,7 @@ test.describe("a computer player's manners", () => {
 
   test("says thank you at the move it ended on, not before the first stone", async () => {
     /*
-     * John found this on his own game: the record groups what was said by the
+     * The owner found this on his own game: the record groups what was said by the
      * move it was said at, and the computer's goodbye was filed under BEFORE
      * THE FIRST STONE — so a reader saw a program thanking them for a game
      * that had not started, sitting above a message of their own from move 42.

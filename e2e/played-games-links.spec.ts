@@ -13,9 +13,9 @@ import { loadEveryWordList } from "./wordLists";
 test.beforeAll(loadEveryWordList);
 
 /**
- * EVERY FIGURE ABOUT PLAYING LEADS TO THE PLAYING. John, 2026-09-26, on Hidden
+ * EVERY FIGURE ABOUT PLAYING LEADS TO THE PLAYING. The owner, 2026-09-26, on Hidden
  * Stones' standings — a points board and the fastest times ("5x5 easy 2:41
- * John M."): "No way to view played games.. clicking a name takes us to
+ * …"): "No way to view played games.. clicking a name takes us to
  * profile and no links to the Game Played History viewer. Look throughout all
  * our games pages, and make sure there are ways to view historic, played,
  * past, friend, etc games."

@@ -9,7 +9,7 @@ const under = namesPlayedUnder();
 /**
  * Giving a game up from the board a player is actually looking at.
  *
- * John, on a game his twelve-year-old was playing: "My daughter pressed
+ * The owner, on a game his twelve-year-old was playing: "My daughter pressed
  * REsign in the TicTacToe game. Not working. Even the confirmation after
  * confirming the game doesn't end. BUG."
  *
@@ -18,7 +18,7 @@ const under = namesPlayedUnder();
  * button's `router.refresh()` redraws the very list it sits in. Nothing
  * exercised the other place the same button appears, which is the board in
  * `SharedGame` — the place a player actually reaches for it, and the place
- * John's daughter did. There the page is a live client session holding its own
+ * the owner's daughter did. There the page is a live client session holding its own
  * state, so "the server ended the game" and "the screen says so" are two
  * different claims, and only one of them was being made.
  *
@@ -51,7 +51,7 @@ test.describe("giving up, from the board", () => {
      * It used to play as the operator, and was red on every fresh database
      * with nothing wrong with resigning at all. The board carries a player
      * onward to their next waiting game the moment a move ends their turn —
-     * `useAdvanceToNextGame`, which John asked for: "you play your move, then
+     * `useAdvanceToNextGame`, which the owner asked for: "you play your move, then
      * the next game opens up" — and the operator's queue part-way through a
      * full run holds whatever the two hundred specs before this one left
      * waiting. So the stone below landed, the board pushed itself to a

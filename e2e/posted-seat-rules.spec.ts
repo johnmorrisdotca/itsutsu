@@ -14,7 +14,7 @@ let made = 0;
 /**
  * THE RULES OF A GAME NOBODY HAS ANSWERED YET.
  *
- * John posted an open seat, changed the board size while it was still waiting,
+ * The owner posted an open seat, changed the board size while it was still waiting,
  * and the page crashed. The narrow bug was worth fixing; the gap behind it was
  * the one he named — who the opponent is, what board it is on, how far along the
  * game is, is a matrix, and no cell of it should ever produce a hard crash.
@@ -22,7 +22,7 @@ let made = 0;
  * WHAT HAS CHANGED SINCE, AND WHY THIS FILE READS DIFFERENTLY NOW. These cases
  * used to walk that matrix by clicking the panel's own controls. There are none:
  * every game is agreed on the doorstep before it is written, and a board does not
- * re-offer its rules — the same sentence of John's that asked for the doorstep
+ * re-offer its rules — the same sentence of the owner's that asked for the doorstep
  * asked for this ("we do not want to see that Game board with all the settings on
  * the side"). So the panel is a statement at every stage, including this one.
  *
@@ -158,7 +158,7 @@ test.describe("the rules panel on a game still waiting for somebody", () => {
   /**
    * THE GAME IS THE ONE RULE THAT MAY NOT MOVE, AND THIS IS WHY.
    *
-   * The crash John reported was the symptom: /games/gomoku/match/<id> named the
+   * The crash the owner reported was the symptom: /games/gomoku/match/<id> named the
    * game as well as the match, somebody changed the game, and the board he was
    * sitting at answered "there is no page at this address". Nothing threw; the
    * page 404ed itself out from under him, which from a chair looks exactly like

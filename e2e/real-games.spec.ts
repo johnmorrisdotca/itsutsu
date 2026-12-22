@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 /**
- * A GAME MADE OF ITS OWN GAMES (John, 2026-09-10): the final positions of the
+ * A GAME MADE OF ITS OWN GAMES (the owner, 2026-09-10): the final positions of the
  * last games played out, on the game's page, each leading to its game — for
  * members; a visitor is shown what the panel is and the way to ask in.
  *

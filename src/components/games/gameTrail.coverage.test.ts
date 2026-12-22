@@ -11,7 +11,7 @@ import { code } from "./sourceScan";
 /**
  * EVERY PAGE UNDER A GAME OPENS ITS TRAIL WITH GAMES.
  *
- * John, 2026-09-25: a game's page read "Games / Gomoji Mot", its set-up
+ * The owner, 2026-09-25: a game's page read "Games / Gomoji Mot", its set-up
  * "Gomoji Mot / Set up" and its board "Gomoji Mot / Set up / Play" — the root
  * gone one step down, because each page wrote its own trail and most began at
  * the game. `GameTrail` draws it once. This reads the source and fails the

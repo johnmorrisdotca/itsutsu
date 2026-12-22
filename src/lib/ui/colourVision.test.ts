@@ -8,7 +8,7 @@ describe("colour distance as another reader sees it", () => {
     expect(colourDistance("#000000", "#ffffff", null)).toBeCloseTo(100, 0);
   });
 
-  it("reads the two pairs of John's ticket as it did: the dark theme's green against grey, and orange against yellow, were close", () => {
+  it("reads the two pairs of the owner's ticket as it did: the dark theme's green against grey, and orange against yellow, were close", () => {
     // --moss, --muted, --ochre and the kana yellow as the dark theme had them.
     expect(leastColourDistance("#93ab88", "#9b958c")).toBeGreaterThan(9);
     expect(leastColourDistance("#93ab88", "#9b958c")).toBeLessThan(11);

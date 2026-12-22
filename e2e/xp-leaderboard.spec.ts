@@ -288,7 +288,7 @@ test("an order the board does not have gives the board, and says so", async ({ p
 /**
  * TODAY AND 7 DAYS: EARNED HERE, UNDER EITHER SCOPE.
  *
- * John: "XP tables aren't useful if they don't tell us how much you went up each
+ * The owner: "XP tables aren't useful if they don't tell us how much you went up each
  * day". The member and every award are this spec's own: 20 won here today, 30
  * of another site's credit today, 100 three days ago, and 400 ten days ago that
  * neither column may count. The imported 30 is never a gain — it is in the

@@ -11,7 +11,7 @@ import { PAIRED_NAME, code, inside, insideControl, isGameName, namesPrinted } fr
 /**
  * Nothing is a dead end, and this is what keeps it that way.
  *
- * Two rules, in John's words:
+ * Two rules, in the owner's words:
  *
  *   "If you see a name of a game, it's clickable."
  *   "If you see a W/L/T record, each number you see should be clickable —
@@ -513,8 +513,8 @@ describe("a count of games said through a phrase is still the way into those gam
  * A PUZZLE'S TIME IS THE WAY INTO THAT SOLVE, AND A SCORE IS THE WAY INTO WHAT
  * IT WAS MADE OF.
  *
- * John, 2026-09-26, on a puzzle's standings — a points leaderboard, and the
- * fastest times such as "5x5 easy 2:41 John M.": "No way to view played
+ * The owner, 2026-09-26, on a puzzle's standings — a points leaderboard, and the
+ * fastest times such as "5x5 easy 2:41 …": "No way to view played
  * games.. clicking a name takes us to profile and no links to the Game Played
  * History viewer." Every time on that page was printed as plain text, and so
  * was every points figure, on a page whose whole subject is those numbers. The
@@ -604,7 +604,7 @@ describe("a puzzle's time and a score lead to what they were made of", () => {
   });
 
   it("the boards that print times and scores print them through the components that link them", () => {
-    // The page John was on, and the panels of it every puzzle's front door draws.
+    // The page the owner was on, and the panels of it every puzzle's front door draws.
     const read = (path: string) => readFileSync(path, "utf8");
     expect(read("src/components/puzzles/PuzzleFastest.tsx")).toContain("<SolveTime");
     // Gomoji's table (every puzzle's): a solve's own points open that solve, and so does its Replay.

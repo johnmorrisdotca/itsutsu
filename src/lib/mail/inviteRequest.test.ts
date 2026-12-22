@@ -7,7 +7,7 @@ import { inviteRequestLimits, mailLimits } from "./mailLimits";
 import { INVITE_REQUEST, inviteRequestMail, readInviteRequest, sendInviteRequest } from "./inviteRequest";
 
 /*
- * John, asking for this form: "Request an invite sends me an email using the
+ * The owner, asking for this form: "Request an invite sends me an email using the
  * email service." And straight after: "Also prevent spam bots making requests
  * and breaking my limits." Every case below is one of those two sentences.
  */
@@ -72,7 +72,7 @@ describe("reading an invite request", () => {
   });
 });
 
-describe("the email John receives", () => {
+describe("the email the owner receives", () => {
   it("goes to the site's own address, and a reply goes to the visitor", () => {
     const mail = inviteRequestMail({ email: "ana@example.com", name: "Ana", about: "Hello." });
     expect(mail.to).toBe(CONTACT_ADDRESS);

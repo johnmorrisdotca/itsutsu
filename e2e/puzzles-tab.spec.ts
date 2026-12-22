@@ -6,7 +6,7 @@ import { decodeCells } from "../src/lib/puzzles/puzzleCode";
 import { freshPuzzleSeed, ready } from "./support";
 
 /**
- * MY GAMES' SOLVED PUZZLES, on Completed among the finished games. John,
+ * MY GAMES' SOLVED PUZZLES, on Completed among the finished games. The owner,
  * 2026-09-25: "where will the completed puzzles go… where are the scores?!",
  * 2026-09-26: "All completed should be in ONE tab", and 2026-09-30: "Complete
  * games page should list everything together." This solves one, then finds it

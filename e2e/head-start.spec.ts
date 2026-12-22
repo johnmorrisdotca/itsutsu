@@ -11,7 +11,7 @@ const tidyAway = gamesMade();
 /**
  * A HEAD START FOR THE WEAKER PLAYER, ONE CASE PER KIND, EACH SHOWN ON THE BOARD.
  *
- * John chose "Free moves + traditional": turns in hand at the start for every
+ * The owner chose "Free moves + traditional": turns in hand at the start for every
  * game, and each game's own custom where it has one — Go's handicap stones on the
  * star points, Othello's corners, draughts' odds of a man.
  *

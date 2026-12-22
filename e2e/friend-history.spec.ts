@@ -4,7 +4,7 @@ import { PARTY_SLUGS } from "../src/lib/gomoku/slugs";
 import { PLAYER_STATE, ready } from "./support";
 
 /**
- * SOMEBODY ELSE'S WHOLE HISTORY, ON THEIR PAGE. John, 2026-09-30: "Be able to
+ * SOMEBODY ELSE'S WHOLE HISTORY, ON THEIR PAGE. The owner, 2026-09-30: "Be able to
  * browse the history of all your friends as well", then "viewing your buddy
  * profile page". A card game one member started on their device is on their
  * player page for another member, read from their side, and opens to be

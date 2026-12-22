@@ -81,7 +81,7 @@ test.describe("the stone puzzle", () => {
   });
 
   /*
-   * LINES, beside Hint where hints were chosen. John, 2026-09-26: "When toggled
+   * LINES, beside Hint where hints were chosen. The owner, 2026-09-26: "When toggled
    * on, we show lasers (or lines) from each stone in all 4 directions… the
    * button could be called LINES and only appears when Hints are on." Driven
    * by clicking, on and off, and counted as one hint for the puzzle however
@@ -147,7 +147,7 @@ test.describe("the stone puzzle", () => {
   });
 
   /*
-   * THE BEGINNER'S 4×4 AND THE 12×12. John, 2026-09-26: "is it possible to add
+   * THE BEGINNER'S 4×4 AND THE 12×12. The owner, 2026-09-26: "is it possible to add
    * a 12x12 game? and a beginner 4x4 game?" Each played to the end through its
    * cells; a 4×4 is easy only, and its set-up says so by switching Hard off.
    */

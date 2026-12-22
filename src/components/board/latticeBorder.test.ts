@@ -4,7 +4,7 @@ import { borderTiles } from "./latticeBorder";
 
 /**
  * Where the coordinates of a lattice board go — derived from the array, so
- * John's observation about the honeycomb ("one side has 1 to 6 and the other
+ * the owner's observation about the honeycomb ("one side has 1 to 6 and the other
  * 7 to 12... because of the shape") comes out of the rule rather than being
  * drawn by hand.
  */

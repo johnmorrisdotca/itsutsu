@@ -3,7 +3,7 @@ import { expect, test, type Locator } from "@playwright/test";
 import { readyHere } from "./support";
 
 /**
- * The picture of every position in its two shapes. John, 2026-09-25, looking
+ * The picture of every position in its two shapes. The owner, 2026-09-25, looking
  * at AlphaGo against Lee Sedol as one picture: a bar across the top naming the
  * game, a grid that ends on its last tile, and "a 1080P shape and a vertical
  * iPhone popular format shape". It starts on the shape the reader's screen is,
@@ -44,7 +44,7 @@ test("on a wide screen the picture starts landscape at 1920×1080's shape, and t
   // 211 moves are more than one picture holds, so the choice of which is offered.
   await expect(dialog.getByTestId("mosaic-pick-spread")).toBeChecked();
 
-  // Headed as ours, with its name and the game's (John, 2026-09-26), and the picture above what changes it.
+  // Headed as ours, with its name and the game's (the owner, 2026-09-26), and the picture above what changes it.
   await expect(dialog.getByTestId("mosaic-masthead")).toContainText("Game wallpaper");
   await expect(dialog.getByTestId("mosaic-game-name")).toContainText("AlphaGo");
   const pictureBottom = (await picture.boundingBox())!;

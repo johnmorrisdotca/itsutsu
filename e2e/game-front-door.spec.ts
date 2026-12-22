@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 /**
  * A game's own page is where the whole errand is done.
  *
- * John, standing on what was then /rules/connect-six: "Go to a game. Read the
+ * The owner, standing on what was then /rules/connect-six: "Go to a game. Read the
  * rules. See who's played. See any games that were played. See who's the best
  * at that game. See the recent games played. See the last game played. Play
  * that game. Decide that this game isn't one I want to play, but the Variant
@@ -112,7 +112,7 @@ test.describe("a game's page answers the whole errand", () => {
 
     /*
      * THE TABLE IS ALWAYS DRAWN NOW, full or empty. It used to be replaced by
-     * a sentence when nobody had a standing, and John overruled that: "empty
+     * a sentence when nobody had a standing, and the owner overruled that: "empty
      * tables are fine! show the table. Show nothing has been played yet... and
      * that's a change to have a link saying - be the first to play!" So the
      * headings are the thing to assert, and what is under them is what varies.
@@ -152,7 +152,7 @@ test.describe("a game's page answers the whole errand", () => {
      *
      * ON PLAYED HERE, NOT ON THE LADDER, and that is a decision rather than an
      * accident. The ladder beside it is a side-view — rank, player, rating, in
-     * a 288px column — because John asked for one in those words, and a column
+     * a 288px column — because the owner asked for one in those words, and a column
      * of actions does not belong in it. Played here is in the wide column and
      * is literally the people who played this game, which is what the
      * criterion names. Both of his asks are kept; neither is traded away.
@@ -170,7 +170,7 @@ test.describe("a game's page answers the whole errand", () => {
 /**
  * THE FRONT DOOR IS OPEN, AND THE PEOPLE BEHIND IT ARE NOT.
  *
- * John's rule: "strangers should be able to browse the site, the games, the
+ * The owner's rule: "strangers should be able to browse the site, the games, the
  * rules etc... they need to register to play." So a game's page, its rules and
  * its family are readable without an invite — and the ladder on that page is
  * members' names, their ratings and their records, which is the site's data

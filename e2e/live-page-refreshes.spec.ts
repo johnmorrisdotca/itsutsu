@@ -114,7 +114,7 @@ test.describe("a live page's own hand-backs keep the document", () => {
       const game = (await started.json()) as { id: string; blackToken: string };
       mine(game.id);
 
-      // John takes black by his own link, then comes back to the game the usual way: from /play.
+      // The owner takes black by his own link, then comes back to the game the usual way: from /play.
       const page = await johnContext.newPage();
       await page.goto(`/games/gomoku/match/${game.id}/seat/${game.blackToken}`);
       await page.goto("/play");

@@ -16,7 +16,7 @@ import { code } from "./sourceScan";
  * same word said twice, and a reader of English was shown kanji where a
  * component would have chosen. AGENTS.md already says a label is one language
  * on one line (`OneName`); this is the gate that holds the rest to it
- * (ENJA-03, John, 2026-10-06: "every word on the site in English and Japanese").
+ * (ENJA-03, the owner, 2026-10-06: "every word on the site in English and Japanese").
  *
  * The rule is read from the source, like `gamePictures.coverage.test.ts`
  * beside it. A `font-mincho` span in a page or a component fails unless:
@@ -49,7 +49,7 @@ const BELOW = 3;
 const SPAN = /font-mincho|PAGE_TITLE_KANJI\}|SECTION_HEADING_KANJI\}/;
 
 const GLYPH = "A glyph drawn as a picture (aria-hidden), not a word beside a word: its kanji comes through `pairOf`, which is empty for a reader of Japanese";
-const OPERATOR = "An operator's page: John reads it, and no member does (ALLOWED_FILES in the i18n gate says the same of the admin pages)";
+const OPERATOR = "An operator's page: the owner reads it, and no member does (ALLOWED_FILES in the i18n gate says the same of the admin pages)";
 const BRAND_IN_PROSE = "The site's name in kanji, or a word the sentence is about, written inside a sentence: the sentence is the phrase, and it carries this word in both languages";
 
 const EXCEPTIONS: Record<string, { count: number; why: string }> = {

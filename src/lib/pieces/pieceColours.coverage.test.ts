@@ -4,7 +4,7 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
 /**
- * EVERY GAME WITH PIECES A PLAYER OWNS OFFERS THEM A COLOUR. John,
+ * EVERY GAME WITH PIECES A PLAYER OWNS OFFERS THEM A COLOUR. The owner,
  * 2026-09-29: "This is for essentially all games." Held from the source, as
  * the site's other gates are, so a new table or a new way of drawing a live
  * board cannot ship in the ordinary colours only:

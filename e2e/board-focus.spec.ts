@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 import { ready, readyHere } from "./support";
 
 /**
- * ANY BOARD, OPENED ON ITS OWN. John, 2026-09-25, on /famous: "mouse over the
+ * ANY BOARD, OPENED ON ITS OWN. The owner, 2026-09-25, on /famous: "mouse over the
  * Container holding the Board, Scrubber, controls and there should be a small
  * button that allows us to Make only that Board/Controls a Modal to view
  * without distractions." The button, the modal over the whole screen, the

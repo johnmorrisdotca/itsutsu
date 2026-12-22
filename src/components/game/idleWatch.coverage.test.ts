@@ -6,7 +6,7 @@ import { describe, expect, it } from "vitest";
 /**
  * EVERY SURFACE A PERSON PLAYS ON ASKS "ARE YOU STILL THERE?"
  *
- * John, 2026-09-24: "don't we have the ARE YOU THERE Modal that we have in other
+ * The owner, 2026-09-24: "don't we have the ARE YOU THERE Modal that we have in other
  * games? All games should have that... why do we have games that don't have
  * it????" Only the practice board asked. A live game went quiet without a word
  * and a puzzle ran its clock on for whoever had walked away, and nothing knew
@@ -132,7 +132,7 @@ describe("the idle question", () => {
   });
 
   /*
-   * AND WHAT IS PLAYED IS KEPT. John, 2026-09-24, having paused a puzzle and
+   * AND WHAT IS PLAYED IS KEPT. The owner, 2026-09-24, having paused a puzzle and
    * clicked away: "why is it not showing up in my current games list?… that
    * seems like a BIG MISS". A game was always kept — on the site, or in this
    * browser for the practice board — and a puzzle lived only in its tab. A

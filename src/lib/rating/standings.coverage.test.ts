@@ -203,7 +203,7 @@ describe("the two ladders cannot disagree", () => {
    *
    * Each ending once wrote its own `!isHotSeat(row) && row.rated` in front of
    * the writer: four copies of one rule, and not one of them could see a
-   * handicap, so a game with one moved both players' ratings. John, asked
+   * handicap, so a game with one moved both players' ratings. The owner, asked
    * whether it should: "Fine don't". The endings ask `countsOnLadder` now,
    * which asks `gameRatingRefusal` — the question the pages ask — and this
    * fails any call to the writer that is not behind it, so the next refusal is

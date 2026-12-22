@@ -21,7 +21,7 @@ const under = namesPlayedUnder();
 /**
  * Playing that game again.
  *
- * John's report was "No rematch option!!!". What a finished game offered was a
+ * The owner's report was "No rematch option!!!". What a finished game offered was a
  * fork labelled "Play from move 0" — which is what you do to a game still
  * being played — and one real Rematch button that was addressed to an email,
  * so it could never appear against a computer player. That is the case it is
@@ -65,7 +65,7 @@ test.describe("a finished game offers to be played again", () => {
      * AND THEY HAVE TO ACCEPT IT BEFORE ANYBODY CAN PLAY IT.
      *
      * A challenge is an OFFER now — the other person accepts or declines, and
-     * declining costs nothing (John: "the opponent should get the option to
+     * declining costs nothing (the owner: "the opponent should get the option to
      * refuse the game"). So the game above has one seat bound and one offered,
      * and the moves route answers 409 to either token until the question is
      * answered. That is the feature working, and the two lines below are what a

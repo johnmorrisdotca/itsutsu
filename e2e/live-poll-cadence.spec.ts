@@ -8,7 +8,7 @@ import { gamesMade, namesPlayedUnder } from "./tidy";
 /**
  * HOW OFTEN AN OPEN BOARD ASKS THE SERVER, COUNTED RATHER THAN BELIEVED.
  *
- * John, 2026-09-15: "we have to stop doing things like that that will eat up
+ * The owner, 2026-09-15: "we have to stop doing things like that that will eat up
  * CPU time." A live board polled every two and a half seconds while it was
  * looked at, and every thirty while it was not, for an hour after the last
  * move. The cadence is held by a unit test (`pollCadence.test.ts`); this holds
@@ -268,7 +268,7 @@ test.describe("how often an open board asks the server", () => {
 
       /*
        * The reader comes back to "Are you still there?" — a seat holder left an
-       * hour is asked, as on every surface a person plays on (John, 2026-09-24:
+       * hour is asked, as on every surface a person plays on (the owner, 2026-09-24:
        * "All games should have that") — and "Still here" is the press that
        * wakes the board: one ask, at once, with no clock moved.
        */

@@ -6,7 +6,7 @@ import { openSetUpPage } from "./support";
 /**
  * A GAME ON TWO SHELVES IS ONE GAME.
  *
- * John, 2026-09-15: Small boards held Tic-tac-toe and no small Reversi, though
+ * The owner, 2026-09-15: Small boards held Tic-tac-toe and no small Reversi, though
  * one would belong there just as much — "a family is a way of finding a game,
  * not a filing cabinet". So Mini Reversi lived under Turn and take and was listed
  * under Small boards too (`ALSO_LISTED_IN`); on 2026-10-05 that listing made way
@@ -46,7 +46,7 @@ async function pickFrom(page: Page, family: string, note: string | null): Promis
 
   /*
    * Where it lives is said on the line under the games, for the game chosen:
-   * a tile is one fixed box with no third line to give it (John, 2026-09-24: "Game
+   * a tile is one fixed box with no third line to give it (the owner, 2026-09-24: "Game
    * boxes should also be consistent").
    */
   const line = page.getByTestId("set-up-variant-hint");

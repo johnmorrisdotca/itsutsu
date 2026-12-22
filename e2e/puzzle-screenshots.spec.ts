@@ -272,7 +272,7 @@ test.describe("puzzle screenshots", () => {
         }
       } else if (scene.kind === "gomoji") {
         /*
-         * A TITLE PICTURE, NOT A POSITION. John, 2026-10-01: "a clearer GO MO JI
+         * A TITLE PICTURE, NOT A POSITION. The owner, 2026-10-01: "a clearer GO MO JI
          * in 3 lines, large tiles, for better visibility, on a nice board ... in 3
          * colours: WHITE, YELLOW and GREEN." Three rows are played as a person
          * plays them so the grid draws real stones, then the board's own stones
@@ -382,7 +382,7 @@ test.describe("puzzle screenshots", () => {
       } else if (scene.kind === "kumimoji") {
         // Tapped from the hand onto the table, as a player lays them; Fit and the pad are controls, not part of the picture.
         await page.addStyleTag({ content: '[data-testid="kumimoji-fit"], [data-testid="kumimoji-arrows"], [data-testid="kumimoji-pad"] { display: none !important; }' });
-        // On the default board, ruled as the default Reversi board is: John, 2026-09-26, "grid lines, and the default light brown board".
+        // On the default board, ruled as the default Reversi board is: the owner, 2026-09-26, "grid lines, and the default light brown board".
         // The operator's colour is put back after the picture, since it is kept on the account every other scene reads.
         feltBefore = await page.locator('[data-testid="felt-patches"] [aria-checked="true"]').first().getAttribute("data-testid");
         await page.getByTestId("felt-wood").click();
@@ -390,7 +390,7 @@ test.describe("puzzle screenshots", () => {
         await expect(page.getByTestId("kumimoji-table")).toHaveAttribute("data-board", "reversi");
         /*
          * A TITLE PICTURE: KUMI across the top, MOJI hanging down from its M,
-         * and KUMI again across the foot, ending in MOJI's I. John, 2026-10-01:
+         * and KUMI again across the foot, ending in MOJI's I. The owner, 2026-10-01:
          * "KUMI and MOJI joined in a cross, and then KUMI joined again with MOJI
          * from the top going down." Ten hand tiles are tapped onto the table's
          * squares as a player lays them, then lettered for the title; the table
@@ -549,7 +549,7 @@ test.describe("puzzle screenshots", () => {
       await expect(grid).toBeVisible();
       // The board in its wood and nothing round it, as a game's picture is taken (game-screenshots.spec.ts):
       // the letters and numbers along a played board's edges are for playing it, not for its picture.
-      // John, 2026-09-26: "they do not have a numbered border."
+      // The owner, 2026-09-26: "they do not have a numbered border."
       // The wood itself (`BoardFrame`'s surface), square or, for a Gomoji of an odd length, a square wider than tall.
       const board = grid.getByTestId("board-surface").first();
       await expect(board).toBeVisible();

@@ -8,7 +8,7 @@ import { ready } from "./support";
 
 /**
  * TSUNAGI'S FIRST TWISTS, played by dragging: bridges (a block's 15th teaches
- * them, its 16th tests them), then walls. John, 2026-09-26: bridges first, then
+ * them, its 16th tests them), then walls. The owner, 2026-09-26: bridges first, then
  * walls and blocked cells, and a row under every board saying what the level
  * asks. Each line is drawn through the centres of its cells as a finger draws
  * it — over a bridge too — never set by an address.

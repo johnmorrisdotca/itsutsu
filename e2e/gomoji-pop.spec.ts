@@ -30,7 +30,7 @@ const NAME = PUZZLE_DISPLAY[KIND].label;
 test.describe("Pop Gomoji", () => {
   test("its old front door leads to the one Gomoji, which names it among its languages and word lists", async ({ page }) => {
     await page.goto(AT);
-    // One Gomoji now: its old address is a setting of it (John, 2026-09-28: "just have 1 and allow language selection").
+    // One Gomoji now: its old address is a setting of it (the owner, 2026-09-28: "just have 1 and allow language selection").
     await expect(page).toHaveURL(/\/games\/gomoji\?list=pop$/);
     await expect(page.getByTestId("game-front-door").getByRole("heading", { level: 1 })).toHaveText(/^Gomoji/);
     await expect(page.getByTestId("inspired-by")).toContainText("Wordle");

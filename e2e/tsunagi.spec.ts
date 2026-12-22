@@ -316,7 +316,7 @@ test.describe("Tsunagi", () => {
 });
 
 /*
- * THE NEXT LEVEL IS THE LOWEST ONE NOT YET SOLVED. John, 2026-09-26, with a
+ * THE NEXT LEVEL IS THE LOWEST ONE NOT YET SOLVED. The owner, 2026-09-26, with a
  * screenshot of 5×5 level 10 solved and "Level 11 →" offered: 11 is not to be
  * offered until 1 to 10 are done. Level 10 at 8×8 is solved here by dragging,
  * on an account that has solved nothing else at 8×8.
@@ -349,7 +349,7 @@ test.describe("Tsunagi's next level", () => {
 });
 
 /*
- * CHECK: WHICH PAIRS ARE NOT JOINED YET. John, 2026-09-26: a button that
+ * CHECK: WHICH PAIRS ARE NOT JOINED YET. The owner, 2026-09-26: a button that
  * flashes the colours whose lines are not complete, for somebody who overlooks
  * a pair that only looks connected. It says which pairs, never where a line goes.
  */
@@ -383,7 +383,7 @@ test.describe("Tsunagi's Check", () => {
 
 /*
  * A SOLVED LEVEL OPENS SOLVED; RESTART PLAYS IT AGAIN; ATTEMPTS ARE COUNTED.
- * John, 2026-09-26: opening a completed level shows it solved, not a fresh
+ * The owner, 2026-09-26: opening a completed level shows it solved, not a fresh
  * board; only Restart starts it again; the attempts at each level are kept
  * and shown beside it. Counted on the account, so they survive leaving.
  */
@@ -482,7 +482,7 @@ test.describe("Tsunagi on a phone", () => {
 });
 
 /*
- * THE SIZES FIT THE PAGE AT EVERY WIDTH. John, 2026-09-26: beside the board of
+ * THE SIZES FIT THE PAGE AT EVERY WIDTH. The owner, 2026-09-26: beside the board of
  * levels, at narrower desk widths, the size tiles ran off the right edge and
  * "Bigger boards" was cut in half. Measured on both shelves at a phone, the
  * narrow desk widths he named, and a wide one: no sideways scroll, and every
@@ -526,9 +526,9 @@ for (const width of [390, 820, 1024, 1280]) {
 
 /*
  * CHOOSING A LEVEL NEVER MOVES THE PAGE. The set-up's preview is the chosen
- * level's own board (John, 2026-09-26: "the board should be a preview that
+ * level's own board (the owner, 2026-09-26: "the board should be a preview that
  * changes with each choice"), and like every set-up, nothing on it changes
- * height as something is chosen (John, 2026-09-24: "We cannot have the heights
+ * height as something is chosen (the owner, 2026-09-24: "We cannot have the heights
  * change in Mobile or Desktop"). Chosen in turn: a plain level, a block's
  * lesson and its test, one solved and one locked — the preview, its caption,
  * Start and the chips under it each keep the room their longest takes.

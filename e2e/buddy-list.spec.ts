@@ -10,7 +10,7 @@ const tidyAway = gamesMade();
 /**
  * THE PEOPLE YOU PLAY, ON A PAGE OF THEIR OWN.
  *
- * John, 2026-09-21: "We need Buddy LIst page." There was a buddy list before
+ * The owner, 2026-09-21: "We need Buddy LIst page." There was a buddy list before
  * this — folded into a tab of the account screen, beside the ignore roll and
  * the invitations — and no page anywhere whose subject was the handful of
  * people somebody actually plays.
@@ -76,7 +76,7 @@ test.describe("the buddy list", () => {
 
   test("reaches a board against a buddy in two presses", async ({ browser, baseURL }) => {
     /*
-     * THE COUNT IS THE POINT. John measured three — open the list of people
+     * THE COUNT IS THE POINT. The owner measured three — open the list of people
      * you know on the set-up screen, press them, press Begin — and said it
      * should be two. From here it is the offer and Begin, and this fails if a
      * third screen ever comes back between them.

@@ -14,7 +14,7 @@ import { standingOf } from "./onlineSeats";
 
 /**
  * KUMIMOJI ON SEVERAL DEVICES: the server takes the browser's word for the
- * words (John, 2026-09-29), and checks everything else it can for nothing —
+ * words (the owner, 2026-09-29), and checks everything else it can for nothing —
  * the bag a set-up dealt, and that every tile a turn leaves was in the seat's
  * hand, on its table, or drawn from the pool.
  */

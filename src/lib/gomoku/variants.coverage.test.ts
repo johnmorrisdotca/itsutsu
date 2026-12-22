@@ -130,7 +130,7 @@ describe("every game is finished, not just playable", () => {
   });
 
   /*
-   * IN JAPANESE TOO. John, 2026-10-06: every word on the site in English and
+   * IN JAPANESE TOO. The owner, 2026-10-06: every word on the site in English and
    * Japanese. A game's own words (tagline, origin, every rule bullet, the board
    * advice) are `VARIANT_COPY_JA`, a sibling row typed `Record<RuleVariant, …>`,
    * so a game with none does not compile; this holds what the type cannot see:
@@ -190,7 +190,7 @@ describe("every game is finished, not just playable", () => {
   /*
    * A game may also be shown on another family's shelf, for discovery
    * (`ALSO_LISTED_IN`): the same game, never a copy, with a reason, and never
-   * twice on one shelf. John, 2026-09-15: a family is a way of finding a game,
+   * twice on one shelf. The owner, 2026-09-15: a family is a way of finding a game,
    * not a filing cabinet — and a shelf, not a complete list.
    */
   it("lists a game on another shelf only with a reason, on a real family that is not its home", () => {
@@ -210,7 +210,7 @@ describe("every game is finished, not just playable", () => {
   });
 
   it("shows no more than eight games on any shelf", () => {
-    // John: "I want to have MAX 8 items per family". Guests count: they are on the shelf.
+    // The owner: "I want to have MAX 8 items per family". Guests count: they are on the shelf.
     for (const family of GAME_FAMILIES) {
       const shown = gamesShownIn(family).map((game) => game.variant);
       expect(shown.length, `${family.title} shows ${shown.length}: ${shown.join(", ")}`).toBeLessThanOrEqual(

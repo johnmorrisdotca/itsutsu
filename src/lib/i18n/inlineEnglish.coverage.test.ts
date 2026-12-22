@@ -29,7 +29,7 @@ import {
  * script's list may not grow past it, and it may not keep a path the script
  * has dropped, so finishing an area is a visible change to BOTH files and an
  * area that was finished cannot quietly come back. A new path here is a
- * decision for John and not for whoever finds the gate in their way: the way
+ * decision for the owner and not for whoever finds the gate in their way: the way
  * out is to put the text through `PHRASES`.
  *
  * Nothing here reads the clock, the network or a database.

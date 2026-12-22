@@ -6,7 +6,7 @@ import { freshPuzzleSeed, ready } from "./support";
 /**
  * A PUZZLE'S SET-UP NAMES THE RUN IT WOULD RESUME, AND START NEVER RESUMES IT.
  *
- * John, 2026-10-06, on a phone, at the Cube's set-up: "I set up the game as a
+ * The owner, 2026-10-06, on a phone, at the Cube's set-up: "I set up the game as a
  * 2 x 2, go down and then say continue. And it starts with a 3x3 game. It's
  * confusing to offer a continue when I think I was setting up a new game." A
  * kept 3×3 Easy was the first of three equal black presses, called Continue and

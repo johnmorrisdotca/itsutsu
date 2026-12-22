@@ -10,7 +10,7 @@ import { memberContext, removeMember } from "./members";
 import { ready } from "./support";
 
 /**
- * FINISHING A SIZE. John, 2026-10-02: "are any levels locked? I like the small levels being all playable I think but
+ * FINISHING A SIZE. The owner, 2026-10-02: "are any levels locked? I like the small levels being all playable I think but
  * encouraging people to finish them all." Nothing is locked; what there is instead is how many of each size are solved,
  * on the set-up and the front door, and a mark and a line of cheer, never a window, when a size is whole.
  *

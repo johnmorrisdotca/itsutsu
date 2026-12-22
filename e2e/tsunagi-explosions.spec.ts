@@ -9,7 +9,7 @@ import { TSUNAGI_7 } from "@johnmorrisdotca/tsunagi/levels-7";
 import { ready } from "./support";
 
 /**
- * TSUNAGI'S EXPLOSIONS, played by dragging. John's row: every so many strokes
+ * TSUNAGI'S EXPLOSIONS, played by dragging. The owner's row: every so many strokes
  * a drawn line is broken, with a warning first, and which line is decided by
  * the level and the strokes made. The spec draws the answer a line a stroke,
  * reads the warning a stroke before, and checks the page broke exactly the line

@@ -48,7 +48,7 @@ test.describe("what has shipped", () => {
 });
 
 /*
- * UmaKuma's row (John, 2026-09-24): the number and the date at the right on one
+ * UmaKuma's row (the owner, 2026-09-24): the number and the date at the right on one
  * line, the title under it, and the release opens only when it has more to say.
  */
 test("a release is its number, its date at the right and its title, and opens only when there is more", async ({ page }) => {
@@ -72,7 +72,7 @@ test("a release is its number, its date at the right and its title, and opens on
 });
 
 /*
- * John, 2026-09-30: "Allow times to be revealed when the user touches the
+ * The owner, 2026-09-30: "Allow times to be revealed when the user touches the
  * date… add a row below and display nice full date." Clicked, as a reader
  * would, and clicked again to take it away.
  */

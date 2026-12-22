@@ -43,7 +43,7 @@ describe("ratedAtCreation", () => {
   });
 
   /*
-   * AND FOR A GAME WITH A HANDICAP, FOR THE SAME REASON. John, asked whether a
+   * AND FOR A GAME WITH A HANDICAP, FOR THE SAME REASON. The owner, asked whether a
    * handicap game should move both players' ratings: "Fine don't". Stored rated,
    * it would be listed among the games a ladder's count links to, a count it is
    * never in.

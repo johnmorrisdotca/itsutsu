@@ -168,7 +168,7 @@ describe("what a claim refuses", () => {
   });
 
   /*
-   * John, 2026-09-09: a row marked unclaimable stands as it is. It is never the
+   * The owner, 2026-09-09: a row marked unclaimable stands as it is. It is never the
    * row a record is attached to either — a kept record, a seed or a program
    * takes nothing on.
    */

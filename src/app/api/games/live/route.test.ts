@@ -283,7 +283,7 @@ describe("POST /api/games/live — the body the setup screen sends", () => {
   });
 
   /*
-   * And a handicap somebody chose reaches the game. John: "you're playing
+   * And a handicap somebody chose reaches the game. The owner: "you're playing
    * someone who's not very strong — you want to, in the settings page, give
    * yourself a handicap to help them out." The engine has had handicaps all
    * along and no screen could ask for one, so this is the first request in the

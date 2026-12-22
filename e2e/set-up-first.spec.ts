@@ -6,7 +6,7 @@ import { openSetUpPage } from "./support";
 /**
  * Nothing is settled at a board.
  *
- * John's objection, twice: he wants the game, the board, the pace and the
+ * The owner's objection, twice: he wants the game, the board, the pace and the
  * opponent locked in before he ever lands on something that looks like a
  * board. The screen that does that already existed at /games/<game>/new — what
  * did not was a way to reach it that meant what it said.

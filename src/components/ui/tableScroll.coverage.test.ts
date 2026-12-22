@@ -8,7 +8,7 @@ import { TABLE_SCROLL } from "./ui.constants";
 /**
  * EVERY TABLE SCROLLS ITSELF, SO NO PAGE SCROLLS SIDEWAYS ON A PHONE.
  *
- * John, 2026-09-21: "Make sure these boards, etc fit on a mobile device."
+ * The owner, 2026-09-21: "Make sure these boards, etc fit on a mobile device."
  *
  * A table of records has six or seven columns that cannot be narrowed below
  * their own words, so on a 390-pixel phone it is simply wider than the screen.

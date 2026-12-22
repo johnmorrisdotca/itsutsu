@@ -110,7 +110,7 @@ test.describe("the pages that stay open", () => {
 
   test("the games, the rules and the learning are readable without an invite", async ({ page }) => {
     /*
-     * READING IS OPEN, PLAYING IS GATED — John's rule, and what these are.
+     * READING IS OPEN, PLAYING IS GATED — the owner's rule, and what these are.
      * /rules and /rules/<game> used to be the open pair; a game is one address
      * with its facets underneath now, so the catalogue, a game, and what that
      * game IS are what a stranger may read.
@@ -142,7 +142,7 @@ test.describe("the pages that stay open", () => {
 
   test("the thank-you page is readable, and leads nobody to a player's page", async ({ page }) => {
     /*
-     * John, 2026-09-24: "Yes, all Thanks pages should be public." It is the
+     * The owner, 2026-09-24: "Yes, all Thanks pages should be public." It is the
      * one open page that names members, each because they asked to be. The
      * player pages stay behind the invite, so a stranger reads the handles and
      * is given no address under them.
@@ -165,7 +165,7 @@ test.describe("the pages that stay open", () => {
      * onto the rules page broke that the day it went out — real members' names,
      * their games, and links to their pages, on an address anybody could guess.
      *
-     * It was the same concern John had raised from the other side. He asked for
+     * It was the same concern the owner had raised from the other side. He asked for
      * his twelve-year-old's surname off the site's lists, and this handed it to
      * strangers in a link: the page read "Hanako M." and the href beside it
      * read /players/hanako-morris.

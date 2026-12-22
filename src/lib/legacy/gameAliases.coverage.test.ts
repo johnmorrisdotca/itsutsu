@@ -7,7 +7,7 @@ import { LEGACY_PLAYERS } from "./legacyPlayers.data";
 /**
  * The alias gate: every game a kept record names has been decided.
  *
- * John, looking at his own ItsYourTurn record with Anti-Checkers, Backgammon,
+ * The owner, looking at his own ItsYourTurn record with Anti-Checkers, Backgammon,
  * Checkers, Crowded Checkers and Halma 10x10 all drawn plain: "why does our
  * site not have links for Anti-Checkers, Checkers, Halma 10x10, crowded, etc?
  * we have to always make sure we go through the site to catch these things

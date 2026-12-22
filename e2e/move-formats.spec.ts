@@ -5,7 +5,7 @@ import { playAt, ready } from "./support";
 /**
  * THE RECORD IN EVERY FORMAT WE READ, CHOSEN ON THE RECORD AND KEPT.
  *
- * John, 2026-09-25: "IYT is 1. f6 g7 / 2. g6 h6… We should have a tertiary
+ * The owner, 2026-09-25: "IYT is 1. f6 g7 / 2. g6 h6… We should have a tertiary
  * button that offers to display in all the known formats we support. and save
  * to memory." Chosen by a press, seen on the record, still chosen on the next
  * visit — and switched back, because the suite's operator is shared.

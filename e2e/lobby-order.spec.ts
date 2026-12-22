@@ -11,7 +11,7 @@ const tidyAway = gamesMade();
  *
  * "Your games" grows without limit as somebody plays, and it used to sit
  * above the panel that starts one — so the primary action moved further down
- * the page every week, and John found the dropdown a full scroll below the
+ * the page every week, and the owner found the dropdown a full scroll below the
  * fold. That is the same complaint that made the start panel one sentence in
  * the first place, arriving by a different route.
  *
@@ -56,7 +56,7 @@ test.describe("the lobby", () => {
     expect(box!.y, "New game sits above the games somebody already has").toBeLessThan((await mine.boundingBox())!.y);
 
     /*
-     * AND THE LIBRARY OPENS ON ITS GAMES. John: "Games page has a FULL page of
+     * AND THE LIBRARY OPENS ON ITS GAMES. The owner: "Games page has a FULL page of
      * text before you get down to the different families." The first family is
      * on the first screen.
      */

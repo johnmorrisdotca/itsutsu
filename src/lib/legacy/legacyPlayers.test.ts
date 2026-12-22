@@ -23,7 +23,7 @@ describe("legacy records", () => {
   /**
    * A kept record has its own address, but the first place anybody looks for
    * somebody's history is that person's own page. Until linkedKey was set on
-   * John's record it existed and appeared nowhere he would look.
+   * the owner's record it existed and appeared nowhere he would look.
    */
   it("shows a kept record on the live account it belongs to", () => {
     const linked = findLinkedLegacies("john morris");
@@ -60,7 +60,7 @@ describe("legacy records", () => {
       "GoldToken.com",
     ]);
 
-    // John was Incognito on one site and John Morris on the other.
+    // The owner was Incognito on one site and under his full name on the other.
     const john = findLegacyPlayer("jmorris");
     expect(john?.sources.map((source) => source.site)).toEqual([
       "ItsYourTurn.com",

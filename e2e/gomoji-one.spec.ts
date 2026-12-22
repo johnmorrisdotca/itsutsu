@@ -18,7 +18,7 @@ test.beforeAll(loadEveryWordList);
 test.beforeAll(prepareEveryPuzzle);
 
 /**
- * ONE GOMOJI, ITS LANGUAGE AND WORD LIST CHOSEN ON ITS SET-UP. John,
+ * ONE GOMOJI, ITS LANGUAGE AND WORD LIST CHOSEN ON ITS SET-UP. The owner,
  * 2026-09-28, at five Gomoji cards on one shelf: "just have 1 and allow
  * language selection". Driven as a reader drives it: the one set-up, a
  * language pressed, Start, and a guess typed in that language — every

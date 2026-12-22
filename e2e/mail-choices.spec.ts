@@ -6,7 +6,7 @@ import { ready } from "./support";
 import { removeMemberById, seedMember } from "./members";
 
 /**
- * WHAT A MEMBER HEARS ABOUT BY EMAIL, chosen where John asked for it: "on
+ * WHAT A MEMBER HEARS ABOUT BY EMAIL, chosen where the owner asked for it: "on
  * signup and in profile". A row a kind under one switch for all of it, each at
  * its stated default until chosen — a finished game on, a your-turn off — and
  * kept on the account.

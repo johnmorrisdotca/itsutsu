@@ -200,7 +200,7 @@ describe("paying the difference, and only once", () => {
 });
 
 describe("who is eligible, and what a justification names", () => {
-  it("counts every kept record as verified today, as John said", () => {
+  it("counts every kept record as verified today, as the owner said", () => {
     expect(LEGACY_PLAYERS.every(importedXpEligible)).toBe(true);
   });
 
@@ -211,7 +211,7 @@ describe("who is eligible, and what a justification names", () => {
 });
 
 describe("the settings table", () => {
-  it("builds with John's approved setting: site rates, tournaments at one and a half, years and milestones", () => {
+  it("builds with the owner's approved setting: site rates, tournaments at one and a half, years and milestones", () => {
     expect(IMPORTED_XP_RULES).toEqual({
       game: XP_EVENT_SPECS.gameFinished.points,
       win: XP_EVENT_SPECS.gameWon.points,

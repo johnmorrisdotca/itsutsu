@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 /**
- * The Players page, and the zeros John actually saw.
+ * The Players page, and the zeros the owner actually saw.
  *
  * "Why does Hanachan has 0 games played???" — 0.129.1. She had seven games and
  * a rating of 1519, and the directory printed nought beside her name.

@@ -24,7 +24,7 @@ const place = (row: number, col: number) => ({ kind: MOVE_KINDS.place, row, col 
 
 /*
  * Black's corner group on the top right, with two eyes at (0,8) and (1,7):
- * the shape John's winning group had, reduced to the corner.
+ * the shape the owner's winning group had, reduced to the corner.
  */
 const TWO_EYES: [number, number, Stone][] = [
   [0, 6, STONES.black], [0, 7, STONES.black], [1, 6, STONES.black], [1, 8, STONES.black],

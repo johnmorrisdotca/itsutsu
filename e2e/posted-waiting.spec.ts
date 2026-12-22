@@ -8,7 +8,7 @@ const under = namesPlayedUnder();
 /**
  * A seat posted for anyone reads as waiting, not as a game under way.
  *
- * John posted a seat meaning to wait, and the board told him "Your move — you
+ * The owner posted a seat meaning to wait, and the board told him "Your move — you
  * are Black" against an opponent who did not exist yet. Everything about it
  * was true and none of it was what was happening.
  *

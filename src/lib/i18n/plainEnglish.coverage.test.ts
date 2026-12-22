@@ -6,7 +6,7 @@ import { describe, expect, it } from "vitest";
 /**
  * A LABEL THE GLOSSARY RETIRED DOES NOT COME BACK.
  *
- * John, 2026-09-29, at a finished Solitaire reading "How it ended: Solved /
+ * The owner, 2026-09-29, at a finished Solitaire reading "How it ended: Solved /
  * Puzzle: draw 1 · Easy / Help: None", hours after two hundred labels had been
  * renamed: "Did we NOT have an English review to prevent crap words like
  * this???" There was one, and nothing held it: the next game built beside it

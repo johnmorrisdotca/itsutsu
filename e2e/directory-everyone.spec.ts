@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 /**
  * The Everyone button, which did nothing.
  *
- * John found it: narrowed to People, clicking "Everyone 全員" left the page on
+ * The owner found it: narrowed to People, clicking "Everyone 全員" left the page on
  * People. Not a dead button — a button asking for exactly the thing it was
  * offering to remove.
  *

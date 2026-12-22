@@ -11,7 +11,7 @@ import { freshPuzzleSeed, ready } from "./support";
 /**
  * EVERY LETTER CAN BE READ, IN BOTH THEMES.
  *
- * John, 2026-09-28, on Kumimoji in dark mode: "The tiles seem to be all
+ * The owner, 2026-09-28, on Kumimoji in dark mode: "The tiles seem to be all
  * clear! BUG: MAJOR". A tile is white in both themes, and its letter was
  * written in `text-ink`, the theme's ink — charcoal by day and ivory by
  * night — so at night every letter was white on white. The same fault sat

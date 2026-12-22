@@ -15,7 +15,7 @@ import { hexagonRadius, inHexagon } from "@/lib/gomoku/rules/hexagon";
 /**
  * THE HEXAGON FILLS ITS FRAME, AND THE BOARD LISTS ARE IN ORDER.
  *
- * Both are John's, 2026-09-21, looking at the thirteen board: "Why is there
+ * Both are the owner's, 2026-09-21, looking at the thirteen board: "Why is there
  * such a border around 13x13? If that's the largest, it shoud fill the page…
  * and the order of the Boards, on all pages should be numerical."
  *

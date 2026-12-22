@@ -106,7 +106,7 @@ describe("a record is shown one way", () => {
      * dutifully used `RecordCells` and then built its own table around them —
      * so the figures agreed and the COLUMNS did not. Five pages, four column
      * orders, two spellings of the same three counts, and one of them a list
-     * of cards rather than a table at all. John: "Stats tables have to look
+     * of cards rather than a table at all. The owner: "Stats tables have to look
      * the same… Make sure we show the same columns in all places."
      *
      * So the headings and the cells may only be drawn by the component that

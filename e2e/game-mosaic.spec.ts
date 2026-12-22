@@ -7,7 +7,7 @@ import { isPrefetch, ready, readyHere, winningSequence } from "./support";
  * browser, and offered as a file.
  *
  * The page asks the server for nothing while it does it: the spec counts the
- * requests the press sends and expects none. That is the whole of John's
+ * requests the press sends and expects none. That is the whole of the owner's
  * condition for the feature — "don't do them on the server… I want to avoid
  * making features that… would waste server time" — so it is asserted, not
  * assumed.

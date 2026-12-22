@@ -37,7 +37,7 @@ import { standingData } from "./xpStanding";
  *
  * **The operator's address is never touched.** `/me` for the stored admin
  * session is a real person's real row on a developer's machine, and a spec that
- * read it would be asserting about whatever John happened to have earned that
+ * read it would be asserting about whatever the owner happened to have earned that
  * week.
  */
 
@@ -321,7 +321,7 @@ test.describe("a member's own XP", () => {
     baseURL,
   }) => {
     /*
-     * John's rule: "empty tables are fine! show the table. Show nothing has been
+     * The owner's rule: "empty tables are fine! show the table. Show nothing has been
      * played yet… and that's a change to have a link saying - be the first to
      * play!" Every member on the site has an empty ledger today, so this is the
      * state the tab is in for almost everybody who opens it.

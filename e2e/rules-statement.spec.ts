@@ -19,7 +19,7 @@ const under = namesPlayedUnder();
  *
  * Both halves are closed now, and by the same change. Every game is agreed on
  * the doorstep before it is written, so there is nothing left for a board to
- * ask — John's second sentence about the whole business was "we do not want to
+ * ask — the owner's second sentence about the whole business was "we do not want to
  * see that Game board with all the settings on the side". The panel states, at
  * every stage, and folds what it states under a line saying what it is.
  */

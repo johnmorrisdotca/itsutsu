@@ -243,7 +243,7 @@ test.describe("backlog", () => {
  * The board is the operator's.
  *
  * It used to be open to every member, on the argument that a request only the
- * operator can file goes back to living in a chat window. John decided
+ * operator can file goes back to living in a chat window. The owner decided
  * otherwise, and the half that matters is not the missing navigation link —
  * it is that a member's cookie reaches no further than a stranger's.
  */

@@ -137,7 +137,7 @@ describe("every event can explain itself", () => {
     const { points } = XP_EVENT_SPECS[type];
     expect(points).toBeGreaterThan(0);
     expect(Number.isInteger(points)).toBe(true);
-    // John's rule from the curve, applied to the awards as well: a number
+    // The owner's rule from the curve, applied to the awards as well: a number
     // ending in 0 or 5 reads as a decision rather than as arithmetic.
     expect(points % 5).toBe(0);
   });
@@ -181,7 +181,7 @@ describe("the economy holds its shape", () => {
     // owner's to redo, and it is said so here rather than the old figure being
     // left to pass.
     //
-    // 23,290 since eleven families became eight on 2026-09-22 (John: "Less
+    // 23,290 since eleven families became eight on 2026-09-22 (the owner: "Less
     // categories"). THE CEILING WENT DOWN, which is the direction worth saying
     // out loud: three fewer first-games-of-a-family at 150 each (−450), and one
     // fewer family that can be won, because Territory and Connections were two
@@ -190,7 +190,7 @@ describe("the economy holds its shape", () => {
     // but somebody starting today can reach 750 less than somebody who started
     // yesterday. The climb table is the XP owner's to redo either way.
     //
-    // 22,840 since the races joined Territory on 2026-09-24 (John: "merge
+    // 22,840 since the races joined Territory on 2026-09-24 (the owner: "merge
     // Races + Territory", to make room under the cap of eight for a family
     // of number puzzles): one fewer family to meet (−150) and one fewer to
     // win (−300). The same direction as the last merge, and the same note:
@@ -242,7 +242,7 @@ describe("the economy holds its shape", () => {
   });
 
   it("prices nothing at or below zero, so no award can ever take XP away", () => {
-    // John: "You can never lose XP of course." A penalty award would be one row
+    // The owner: "You can never lose XP of course." A penalty award would be one row
     // in this table, so this is the half of the rule the catalogue owns;
     // `awardXp.test.ts` gates the writer, which only ever increments.
     for (const type of types) expect(XP_EVENT_SPECS[type].points, type).toBeGreaterThan(0);
@@ -258,7 +258,7 @@ describe("the economy holds its shape", () => {
     expect(XP_EVENT_SPECS.dailyVisit.points).toBeLessThan(XP_EVENT_SPECS.gameFinished.points);
   });
 
-  it("prices a first win at a game as John asked, and a family won above a family met", () => {
+  it("prices a first win at a game as the owner asked, and a family won above a family met", () => {
     // "something like five or 10" for a first win. A family won was left to us
     // to balance: winning every game of a family is harder than playing one of
     // it, so it pays twice `firstOfFamily`. See the note on the row.
@@ -330,7 +330,7 @@ describe("what is priced and not yet paid", () => {
     // Which leaves `comeback`, refused in writing. Every other kind in the
     // catalogue is paid by something.
     //
-    // John's package of 2026-09-14 added fifteen: the milestones at one game on
+    // The owner's package of 2026-09-14 added fifteen: the milestones at one game on
     // `recordPlayed`, and the anniversaries on the first visit of a day.
     //
     // The Numbers family added `puzzleSolved`, paid by `POST /api/puzzles/solved`.
@@ -554,7 +554,7 @@ describe("a stored flash, read back", () => {
 });
 
 /**
- * WHO MAY EARN WHAT. John: the programs earn from their games like anyone, and
+ * WHO MAY EARN WHAT. The owner: the programs earn from their games like anyone, and
  * "people will have to earn XP through other means which the Robots don't do."
  * So every award is on one side of the line: for an act only a person performs,
  * or a fact about a finished game. A new award has to be sorted the day it is
@@ -605,7 +605,7 @@ describe("every award is either people-only or a game result", () => {
     XP_EVENTS.losses500,
     XP_EVENTS.losses1000,
     XP_EVENTS.draws10,
-    /* The full-board awards sit on this side only while John has not said they
+    /* The full-board awards sit on this side only while the owner has not said they
        are for people only — `XP_FULL_BOARD_PEOPLE_ONLY`, one line. */
     ...(XP_FULL_BOARD_PEOPLE_ONLY ? [] : XP_FULL_BOARD_TYPES),
   ] as const;
@@ -634,7 +634,7 @@ describe("every award is either people-only or a game result", () => {
     expect(XP_PEOPLE_ONLY).toEqual(xpPeopleOnlyWith(XP_FULL_BOARD_PEOPLE_ONLY));
     const earnsBoth = xpPeopleOnlyWith(false);
     for (const type of XP_FULL_BOARD_TYPES) expect(earnsBoth.has(type), type).toBe(false);
-    // John's other answer: every one of them on the people side, and nothing else moved.
+    // The owner's other answer: every one of them on the people side, and nothing else moved.
     const peopleOnly = xpPeopleOnlyWith(true);
     for (const type of XP_FULL_BOARD_TYPES) expect(peopleOnly.has(type), type).toBe(true);
     expect(peopleOnly.size - earnsBoth.size).toBe(XP_FULL_BOARD_TYPES.length);
@@ -642,7 +642,7 @@ describe("every award is either people-only or a game result", () => {
 });
 
 /**
- * IMPORTED EXPERIENCE IS NEVER ITSUTSU EXPERIENCE. John: "we will show filters,
+ * IMPORTED EXPERIENCE IS NEVER ITSUTSU EXPERIENCE. The owner: "we will show filters,
  * that show worldwide XP ... and the Itsutsu only XP as well". Itsutsu only is
  * `Member.xp`, so nothing imported may ever be written there, looked up as an
  * Itsutsu award, or summed into the Itsutsu ledger check — and each of those is

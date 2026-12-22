@@ -12,7 +12,7 @@ import { suiteOperator } from "./operator";
 import { ready } from "./support";
 
 /**
- * TSUNAGI'S BIG BOARDS ON A PHONE. John, 2026-09-26: boards bigger than a phone
+ * TSUNAGI'S BIG BOARDS ON A PHONE. The owner, 2026-09-26: boards bigger than a phone
  * comfortably shows, played with Kumimoji's zoom, pan and Fit, and "never page
  * scrolling while dragging". At 390 wide: a 10×10 level solved by dragging, the
  * page not moving under a finger drawing a line, the pad and Fit, and the wheel

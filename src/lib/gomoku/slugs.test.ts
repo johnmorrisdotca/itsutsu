@@ -128,7 +128,7 @@ describe("the way to the setup screen", () => {
 
   /*
    * A REMATCH LEAVES THE GAME OUT OF THE PATH ON PURPOSE. /games/new is where
-   * the game is still a choice, which is the whole of John's "I want to play
+   * the game is still a choice, which is the whole of the owner's "I want to play
    * Bob at Reversi, but I want to try that variant" — a rematch that locked the
    * game because its address named one could not offer that.
    */

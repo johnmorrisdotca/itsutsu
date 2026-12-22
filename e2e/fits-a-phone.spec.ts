@@ -5,7 +5,7 @@ import { openSetup, ready } from "./support";
 /**
  * EVERY BOARD FITS A PHONE, SIDEWAYS.
  *
- * John, 2026-09-21: "Make sure these boards fit on a mobile device."
+ * The owner, 2026-09-21: "Make sure these boards fit on a mobile device."
  *
  * The one that did not was the honeycomb. A hexagon board is a square array
  * sheared into a lattice, and `HEXAGON_TRANSFORM` fits the HEXAGON rather than
@@ -128,7 +128,7 @@ for (const path of PAGES) {
 /**
  * AND EVERY CONTROL IS BIG ENOUGH TO PRESS.
  *
- * John, 2026-09-21: "in mobile, the buttons are small, targets are hard to
+ * The owner, 2026-09-21: "in mobile, the buttons are small, targets are hard to
  * hit." Measured before this: every button on the site stood 30 pixels, every
  * select 30, every text box 34 — and the members table carried forty-nine of
  * those buttons in its rows, which is where you challenge somebody.

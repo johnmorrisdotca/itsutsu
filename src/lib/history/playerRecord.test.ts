@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 /**
  * A record follows the person, not the spelling.
  *
- * John, looking at the Players page on 0.129.1: "Why does Hanachan has 0 games
+ * The owner, looking at the Players page on 0.129.1: "Why does Hanachan has 0 games
  * played???" She had seven. Nothing was lost and no migration was needed — the
  * question was wrong.
  *
@@ -81,7 +81,7 @@ describe("a member who has renamed", () => {
   it("had no record at all when asked for by their new name — the bug", async () => {
     stored = [asBlack("a", true), asBlack("b", false)];
 
-    // No member id: exactly what the page used to ask, and the answer John saw.
+    // No member id: exactly what the page used to ask, and the answer the owner saw.
     const record = await fetchPlayerRecord("Hanachan");
 
     expect(record.games, "this is the reported bug, kept as the thing being fixed").toBe(0);

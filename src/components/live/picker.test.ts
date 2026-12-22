@@ -26,7 +26,7 @@ import { MOST_GAMES_ON_A_SHELF } from "./picker.constants";
  *    different one already chosen.
  *  - A picker where the open family and the chosen game are two separate
  *    pieces of state can show one family's games over another family's
- *    boards. That one shipped, and John found it in a minute.
+ *    boards. That one shipped, and the owner found it in a minute.
  */
 describe("which family the picker opens on", () => {
   it("opens on the family holding the chosen game, for every game there is", () => {
@@ -164,7 +164,7 @@ describe("a game on two shelves", () => {
 
   it("stays on the shelf it was picked from, without moving the game", () => {
     /*
-     * John: a family is a way of finding a game. Somebody who opened Small
+     * The owner: a family is a way of finding a game. Somebody who opened Small
      * boards and picked Mini Reversi is still reading Small boards, and a tap
      * on it again has not asked for Tic-tac-toe.
      */
@@ -193,7 +193,7 @@ describe("a game on two shelves", () => {
 
 /*
  * THE SET-UP SCREEN KEEPS ONE HEIGHT, AND THESE ARE THE TWO COUNTS IT IS
- * BUILT FOR. John, 2026-09-24: "We cannot have the heights change in Mobile or
+ * BUILT FOR. The owner, 2026-09-24: "We cannot have the heights change in Mobile or
  * Desktop… We need to plan for 4 boards with predictable height." The rows the
  * games' panel keeps (`PICK_GAMES_PANEL`) are counted for the largest shelf,
  * and the sizes' grid has four places. A ninth game on a shelf or a fifth size
@@ -223,7 +223,7 @@ describe("what the set-up screen keeps room for", () => {
 });
 
 /*
- * ONE LIST OF FAMILIES, WHEREVER A GAME IS CHOSEN. John, 2026-09-24, with the
+ * ONE LIST OF FAMILIES, WHEREVER A GAME IS CHOSEN. The owner, 2026-09-24, with the
  * old "post a seat" form's dropdown open on /games: "the Dropdown doesn't even
  * reflect the correct 8 sections! we need tests for that." That form built its
  * own list — board-game families only, grouped its own way — beside the set-up

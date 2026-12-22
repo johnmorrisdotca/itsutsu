@@ -24,7 +24,7 @@ import { freshPuzzleSeed, ready } from "./support";
  * trusting anything a previous run left behind. Each case opens in a browser
  * context of its own, so no kept game from another case is in its storage.
  *
- * Nothing in the game is secret (John, 2026-09-28: "there are no secrets
+ * Nothing in the game is secret (the owner, 2026-09-28: "there are no secrets
  * because they are face up"): the pass screen marks that the device has
  * changed hands, over tables and hands anybody may look at, read-only.
  */

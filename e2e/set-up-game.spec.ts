@@ -85,7 +85,7 @@ test.describe("setting a game up before it exists", () => {
     /*
      * Reversi is 8×8 and nothing else, so there is no CHOICE of board — and
      * since 0.158.7 the board is shown anyway, as one block, checked like any
-     * chosen board. John asked for that in as many words: "the Reversi games
+     * chosen board. The owner asked for that in as many words: "the Reversi games
      * don't even have a board size… they should! It should show the board size
      * (default) being used." A picker with one option is not a choice, and the
      * board is still a fact about the game somebody is about to play.

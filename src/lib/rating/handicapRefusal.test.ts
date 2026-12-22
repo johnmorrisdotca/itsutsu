@@ -16,7 +16,7 @@ const say = speaker("en");
  *
  * A game with a handicap on either colour was rated like any other, so both
  * players' ratings moved over a game one of them had agreed to play on harder
- * rules. John, asked whether it should: "Fine don't".
+ * rules. The owner, asked whether it should: "Fine don't".
  */
 
 const black = { headStart: NO_HEAD_START, handicap: { ...NO_HANDICAP, stone: STONES.black, doubleThree: true } };

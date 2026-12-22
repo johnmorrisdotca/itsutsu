@@ -17,7 +17,7 @@ import type { BotTier } from "@/lib/gomoku/opponent.types";
  * speaks the Gomocup (Piskvork) protocol, the plain-text one every competition
  * engine answers — START, INFO, BOARD, and a move back as "x,y" — so it works
  * with any of them, and it contains nothing of theirs: the engine is a separate
- * program on this machine, never part of this repository. John, 2026-09-17: run
+ * program on this machine, never part of this repository. The owner, 2026-09-17: run
  * it against Rapfi, the Gomocup champion, to know whether we are less, equal or
  * better; see the memory note on GPL for why Rapfi lives beside itsutsu and not
  * inside it.

@@ -6,14 +6,14 @@ import { aComputerOpponent, chooseOpponent, openChoice, openRulesGroup, ready } 
 /**
  * A SETTLED CHOICE IS FOLDED DOWN TO WHAT IT IS, AND ONE TAP FROM BEING CHANGED.
  *
- * John, 2026-09-18, setting up a game he had mostly already settled: "we see a
+ * The owner, 2026-09-18, setting up a game he had mostly already settled: "we see a
  * lot of options again which we have to scroll through. We should actually
  * collapse certain sections, so that the user sees what was selected, and if
  * they want to change it, they tap it… Pro is selected… I wouldn't change it…
  * Same goes for The computer. Keep it closed to Guoshou."
  *
  * THE FOLD THIS SCREEN USED TO HAVE WAS THROWN OUT FOR BEING UNREADABLE — one
- * grey line and a small ›, and John's words then were "where are the options to
+ * grey line and a small ›, and the owner's words then were "where are the options to
  * change other settings? … so very hard to see". So the promise being kept here
  * is narrow and worth checking by eye rather than by structure:
  *
@@ -133,7 +133,7 @@ test.describe("the set-up screen folds a choice it already has", () => {
     const { context, page } = await setUpPage(browser, baseURL!, "fold-fresh", "/games/gomoku/new");
 
     /*
-     * THE HALF THAT KEEPS THIS FROM BEING THE FOLD JOHN THREW OUT, and it is
+     * THE HALF THAT KEEPS THIS FROM BEING THE FOLD THE OWNER THREW OUT, and it is
      * no longer "nothing folds".
      *
      * It used to be: a screen where nobody had been chosen was a screen full of
@@ -141,7 +141,7 @@ test.describe("the set-up screen folds a choice it already has", () => {
      * is NOT a screen with no answer — "post the seat for anyone" is chosen,
      * and drawn, chosen, above those lists. Reading that as nobody meant
      * thirteen full-width tiles under an answer nobody had to change, which is
-     * four phone-fulls of scrolling to reach Begin (John, 2026-09-21).
+     * four phone-fulls of scrolling to reach Begin (the owner, 2026-09-21).
      *
      * So the rule this case holds is the real one: NO FOLD ON THIS SCREEN HAS
      * AN EMPTY SUMMARY. A closed row that says nothing is the fold that was

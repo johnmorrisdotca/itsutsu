@@ -14,7 +14,7 @@ let games = 0;
 /**
  * The moves of a game, where a game is read.
  *
- * John, twice: "WHERE ARE THE GAMES PLAYED WHEN VIEWING A GAME??? where is the
+ * The owner, twice: "WHERE ARE THE GAMES PLAYED WHEN VIEWING A GAME??? where is the
  * game history???" A practice game against yourself listed its moves all
  * along; a real game — being played, or finished — showed a board and a count.
  *
@@ -90,7 +90,7 @@ test.describe("the moves of a game are listed where the game is read", () => {
 });
 
 /*
- * WHAT A READER CHOOSES ABOUT A FINISHED GAME'S RECORD IS KEPT. John,
+ * WHAT A READER CHOOSES ABOUT A FINISHED GAME'S RECORD IS KEPT. The owner,
  * 2026-09-25: "Show move numbers needs memory, we lose it on refresh", "Move
  * list I thought I asked for ability to be in multi-formats", and "Moves might
  * be collapsed or hidden naturally as some people might not want it." Each is

@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 /**
  * The front door, after the lobby became two pages.
  *
- * Two things John found looking at it: the hero offered Play, Rules and Learn
+ * Two things the owner found looking at it: the hero offered Play, Rules and Learn
  * and never mentioned the catalogue — the page a first-time visitor actually
  * wants, reachable only from the navigation. And Play carried 遊ぶ while
  * everything beside it carried nothing, which read as deliberate while Play
@@ -16,7 +16,7 @@ import { expect, test } from "@playwright/test";
 test.describe("the front door", () => {
   /*
    * THE HERO DOES NOT REPEAT THE HEADER. It carried Play, New game and Games
-   * under a header offering My games, New game and Games; John, 2026-09-29:
+   * under a header offering My games, New game and Games; the owner, 2026-09-29:
    * "Home page seems to have redundant buttons?", then "remove dedenant.
    * redesign it slightly yes." The hero keeps what only it leads to.
    */

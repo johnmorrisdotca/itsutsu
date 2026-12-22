@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 /**
  * EVERY BOARD IS THE SAME BOARD, AND THE SET-UP PREVIEW IS ALWAYS A LIVE ONE.
  *
- * John, 2026-09-24, with Numbers chosen on the set-up screen: a screenshot of
+ * The owner, 2026-09-24, with Numbers chosen on the set-up screen: a screenshot of
  * one 9×9 sat where every game draws its wooden board at the chosen size.
  * "Each image is supposed to change based on size and type… the rest of the
  * board should look like the rest of the boards", and "The effect of having

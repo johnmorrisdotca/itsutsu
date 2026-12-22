@@ -66,7 +66,7 @@ test.describe("seat links", () => {
     /*
      * The stronger rule, and the one that covers what the per-seat one
      * cannot. A computer player never follows a link, so its seat is never
-     * stamped and read as free for ever — John found both QR codes on screen
+     * stamped and read as free for ever — the owner found both QR codes on screen
      * in a game he was already playing against Kyu. More generally: once play
      * has begun there is nobody left to invite, and a link still on screen is
      * only a credential for somebody to read over your shoulder.

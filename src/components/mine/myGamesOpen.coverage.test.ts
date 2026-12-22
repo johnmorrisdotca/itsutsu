@@ -120,7 +120,7 @@ describe("opening a capped group", () => {
 
   /*
    * AND NOTHING IS ADDED TO A GROUP WITH NOTHING TO SAY. This is the ordinary
-   * case — every group inside its cap — and it is John's daily page: an empty
+   * case — every group inside its cap — and it is the owner's daily page: an empty
    * flex row under all five panels would be a gap introduced by a feature that
    * had nothing to offer there.
    */

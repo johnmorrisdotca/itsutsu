@@ -9,7 +9,7 @@ import { freshPuzzleSeed, ready } from "./support";
 /**
  * NOTHING YOU PRESS OR PLAY ON IS TEXT TO SELECT; WHAT YOU READ IS.
  *
- * John, 2026-09-28, with a screenshot of Kumimoji's play page where a drag had
+ * The owner, 2026-09-28, with a screenshot of Kumimoji's play page where a drag had
  * painted the tray's heading, "37 in the bag", the board-style chips, Draw,
  * Trade, To hand, All back and the letters on the tiles blue: "Site wide:
  * Buttons and labels should usually not be selectable… when these are play
@@ -18,7 +18,7 @@ import { freshPuzzleSeed, ready } from "./support";
  * Every case here does what a reader does to select — Select All from the
  * keyboard, a drag with the mouse, a triple click — and reads what the
  * browser selected, because a computed style is a claim about the page and
- * the selection is the thing John saw. The computed styles are asked as well,
+ * the selection is the thing the owner saw. The computed styles are asked as well,
  * on every control and every element of every play surface, so a surface a
  * gesture happened to miss is still held. And the other half is asked every
  * time: the rules, a move list, a member's name and a text box are still

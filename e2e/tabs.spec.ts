@@ -31,7 +31,7 @@ test.describe("a page of many sections is tabs", () => {
   });
 
   test("an address naming a tab that is not there is not found, and so is the first tab by name", async ({ page }) => {
-    // Tabs are paths (John, 2026-09-26): one page, one address, and no quiet fallback that keeps a dead link looking alive.
+    // Tabs are paths (the owner, 2026-09-26): one page, one address, and no quiet fallback that keeps a dead link looking alive.
     expect((await page.goto("/players/chibi/myspace"))?.status()).toBe(404);
     expect((await page.goto("/admin/access"))?.status()).toBe(404);
     // Nor does the old query open anything but the plain page.

@@ -52,7 +52,7 @@ describe("nothing on the words tab is typed", () => {
 
 describe("every control on it is a fingertip target", () => {
   /*
-   * John, twice, on this feature: the buttons are too small. This is the
+   * The owner, twice, on this feature: the buttons are too small. This is the
    * screen his daughter uses, so it uses the forty-eight-pixel button and
    * never the mouse-sized one, and the boxes and the offer are drawn larger
    * still.

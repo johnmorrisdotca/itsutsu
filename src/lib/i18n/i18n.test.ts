@@ -44,7 +44,7 @@ describe("saying something", () => {
 });
 
 /*
- * John's rule: the kanji stays put whatever language is chosen, and the
+ * The owner's rule: the kanji stays put whatever language is chosen, and the
  * English half beside it is the half that switches. These are the cases that
  * rule does not state and cannot survive without.
  */

@@ -23,7 +23,7 @@ const under = namesPlayedUnder();
  * "is kept on the record" PLAYS A MOVE, and it was red on two of four runs
  * here for a reason that had nothing to do with phrases. The board carries a
  * player onward to their next waiting game the moment a move ends their turn
- * — `useAdvanceToNextGame`, which John asked for: "you play your move, then
+ * — `useAdvanceToNextGame`, which the owner asked for: "you play your move, then
  * the next game opens up" — and `/api/games/mine` builds that queue from the
  * request's seat cookies AND from the account. The suite signs in as the
  * operator, whose queue on a developer's machine holds the twenty-odd boards

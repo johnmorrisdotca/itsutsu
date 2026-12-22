@@ -7,7 +7,7 @@ import { ready } from "./support";
  * SOMEBODY WHO KNOWS NOBODY HERE CAN ASK TO BE LET IN — AND A SCRIPT CANNOT
  * USE THAT TO SPEND THE SITE'S EMAIL.
  *
- * John, 2026-09-22: "Request an invite sends me an email using the email
+ * The owner, 2026-09-22: "Request an invite sends me an email using the email
  * service." / "Also prevent spam bots making requests and breaking my limits."
  *
  * As a visitor with no session, which is who this is for. The dev server never

@@ -8,7 +8,7 @@ const tidyAway = gamesMade();
 /**
  * Nobody plays both sides of a seat they posted for somebody else.
  *
- * John posted a seat for anyone to answer and then played both colours of it
+ * The owner posted a seat for anyone to answer and then played both colours of it
  * himself, while the game sat on the noticeboard still asking for an
  * opponent — so a stranger could have sat down into a game already several
  * moves old, and because the two seat names can differ the result went to the
@@ -75,9 +75,9 @@ test.describe("answering your own posted seat", () => {
 
   test("does not offer the poster their own seat on the board", async ({ page }) => {
     /*
-     * The half the refusal did not cover, and the one John saw: the server
-     * said no, and the lobby went on saying "Sit down with John Morris" on
-     * John's own screen, against a seat he had posted himself. An offer the
+     * The half the refusal did not cover, and the one the owner saw: the server
+     * said no, and the lobby went on saying "Sit down with" the owner on
+     * the owner's own screen, against a seat he had posted himself. An offer the
      * site will then reject is worse than no offer.
      *
      * It had been excluded by the browser's seat cookies, which is the wrong

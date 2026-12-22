@@ -32,7 +32,7 @@ test("a visitor with no invite sees it too", async ({ browser }) => {
   await stranger.close();
 });
 
-/* John, 2026-09-24: "For our Beta badges, clicking on them should take us to the Beta testers page or thank you page!" */
+/* The owner, 2026-09-24: "For our Beta badges, clicking on them should take us to the Beta testers page or thank you page!" */
 test("the Beta mark leads to the thank-you page, from the hero and from the header", async ({ page }) => {
   await page.goto("/");
   await page.locator("header[data-chrome]").getByTestId("beta-mark").click();

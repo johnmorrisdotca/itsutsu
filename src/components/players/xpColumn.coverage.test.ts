@@ -6,7 +6,7 @@ import { describe, expect, it } from "vitest";
 /**
  * EVERY TABLE OF PEOPLE'S RECORDS SHOWS XP, AND THIS IS WHAT KEEPS IT THAT WAY.
  *
- * John, on 2026-09-14, looking at a site where the members list had the column
+ * The owner, on 2026-09-14, looking at a site where the members list had the column
  * and nothing else did:
  *
  *   "Make sure all STATS tables actually show the userXP in them too… never
@@ -172,7 +172,7 @@ describe("every RecordTable shows the XP column unless it says why not", () => {
     expect(read).toMatch(/id:\s*\{\s*in:\s*ids\s*\}/);
   });
 
-  it("puts XP directly after the rating, where John placed it", () => {
+  it("puts XP directly after the rating, where the owner placed it", () => {
     /*
      * "display directly after the Played column... never mind after the Rating
      * column for now." The order is `recordTrailing.tsx`'s: the rating cell,
@@ -204,12 +204,12 @@ describe("every RecordTable shows the XP column unless it says why not", () => {
 const HAND_BUILT_WITHOUT_XP: Record<string, string> = {
   /*
    * `LadderSideView` on a game's page: rank, player, rating and nothing else,
-   * because John asked for exactly that — "it should be a side-view so not the
+   * because the owner asked for exactly that — "it should be a side-view so not the
    * real view you see in a full page obviously... less columns". The whole
    * ladder one link under it carries the column. The same file's
    * `StandingsTable` is a `RecordTable` and is held by the checks above.
    */
-  "src/components/players/Standings.tsx": "a side-view John asked to keep to three columns; the whole ladder has XP",
+  "src/components/players/Standings.tsx": "a side-view the owner asked to keep to three columns; the whole ladder has XP",
 };
 
 describe("a table built by hand with a person's rating on it has XP after the rating", () => {
@@ -252,7 +252,7 @@ describe("a table built by hand with a person's rating on it has XP after the ra
 describe("a person's own page shows their standing where a stranger reads it", () => {
   it("draws MemberLevel under the record figures, from the member row", () => {
     /*
-     * The header John asked for: "the Name of the person, Stats/Record and XP
+     * The header the owner asked for: "the Name of the person, Stats/Record and XP
      * + XP level Name". The name is the `<h1>`, the record is `PlayerFigures`,
      * and the standing follows it — after, not inside the heading, and from
      * the member row untouched so that a member whose XP was never read draws
@@ -273,7 +273,7 @@ describe("a person's own page shows their standing where a stranger reads it", (
 
   it("draws it for a program too, so nothing hands the rule an engine name to refuse on", () => {
     /*
-     * John, on the live site: "i still don't see Levels for all equally and
+     * The owner, on the live site: "i still don't see Levels for all equally and
      * bots don't have XP". A program's page draws the block like anyone's, so
      * the page passes the total and nothing that says what kind of member it
      * is — and `MemberLevel` takes nothing of the sort.
@@ -287,7 +287,7 @@ describe("a person's own page shows their standing where a stranger reads it", (
 
 /**
  * A PROGRAM'S CELL SHOWS ITS XP. It read "–" for two releases, on a reading of
- * "Everyone is level 1 if 0xp." as "everyone who is a person"; John, on the
+ * "Everyone is level 1 if 0xp." as "everyone who is a person"; the owner, on the
  * live site: "i still don't see Levels for all equally and bots don't have XP".
  * So the rule that decides a standing takes a total and nothing about what
  * kind of member holds it, the awarder pays a program from its games, and the

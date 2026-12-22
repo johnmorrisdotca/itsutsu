@@ -85,7 +85,7 @@ describe("which language to answer in", () => {
    * into the cookie and redirects; the account still says Japanese for one
    * more request. If the account wins that argument, the page they changed
    * the language on is the one page that does not change — and since it will
-   * be true of the next page, and the one after, it reads as permanent. John
+   * be true of the next page, and the one after, it reads as permanent. The owner
    * could not get out of Japanese, which he does not read.
    *
    * So a click has a source of its own, above the account, true for exactly

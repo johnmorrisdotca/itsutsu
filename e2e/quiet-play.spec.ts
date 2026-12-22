@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 import { ready } from "./support";
 
 /**
- * QUIET WHILE PLAYING (`PlayingNow`). John, 2026-09-30: "minimal distractions
+ * QUIET WHILE PLAYING (`PlayingNow`). The owner, 2026-09-30: "minimal distractions
  * [while playing] a game … For all games." While a game is being played the
  * site's sections, New game, the member's figures, the table's title and the
  * footer go; the wordmark, the account and the trail back stay. The set-up

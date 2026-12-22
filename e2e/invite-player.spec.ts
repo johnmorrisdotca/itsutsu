@@ -10,7 +10,7 @@ import { gamesMade } from "./tidy";
 /**
  * SOMEBODY WHO CAME IN WITH AN INVITE CODE HAS A FULL ACCOUNT.
  *
- * John chose it: "give them a full account". Redeeming a code used to let a
+ * The owner chose it: "give them a full account". Redeeming a code used to let a
  * browser in and nothing more — no member row, no address — so everybody he
  * invited could post a seat and nothing else: every challenge, computer game,
  * buddy, ignore, mark and saved board answered 401. Redeeming a code makes a

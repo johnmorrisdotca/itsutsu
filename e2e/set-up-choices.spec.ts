@@ -24,7 +24,7 @@ const tidyAway = gamesMade();
 /**
  * THE OPENING, THE RATING AND THE OPPONENT, AS TILES.
  *
- * John, on the set-up screen: "UGLY dropdown… much better than a dropdown." The
+ * The owner, on the set-up screen: "UGLY dropdown… much better than a dropdown." The
  * game and the board went first; these three were the selects left. Every case
  * here CLICKS the tile a reader clicks — never a form value — and never reloads,
  * because a reload throws away exactly the client state a picker's bugs live in.
@@ -179,7 +179,7 @@ test.describe("the last three choices on the set-up screen are tiles", () => {
      * Reversi is played with the free opening and nothing else — and the draft
      * follows it, since Pro carried over would be made as Free anyway and the
      * summary would be lying. It used to be drawn as a plain card with no
-     * radio, a fact rather than a picker of one; John read the same shape on
+     * radio, a fact rather than a picker of one; the owner read the same shape on
      * Checkers' sole board as "unchosen", so a sole opening is now a checked
      * radio tile like a chosen opening among several, and says it is sole.
      */

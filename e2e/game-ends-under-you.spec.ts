@@ -18,7 +18,7 @@ const tidyAway = gamesMade();
 /**
  * What a game does when it ends while you are sitting in front of it.
  *
- * John lost a game of Tournament Gomoku to the computer player Kyu and asked
+ * The owner lost a game of Tournament Gomoku to the computer player Kyu and asked
  * "where's the rematch button and all the other things we should have in the
  * game page?" There was none — and the reason was not the rematch. A match has
  * one address in two presentations, and the SERVER picks between them from the
@@ -128,7 +128,7 @@ test.describe("a game that ends while you are looking at it", () => {
 
     /*
      * Played the way a player plays it. Mine are scattered so that WHITE is the
-     * one who makes three — John's case, where the move that ends the game is
+     * one who makes three — the owner's case, where the move that ends the game is
      * the one that lands under you while you are looking at it.
      */
     await myStone(0, 0);
@@ -158,7 +158,7 @@ test.describe("a game that ends while you are looking at it", () => {
     await expect(heading).toContainText(them.name);
 
     /*
-     * And the live furniture is gone. These two are what John's screenshot
+     * And the live furniture is gone. These two are what the owner's screenshot
      * showed on a game that had been over for hours: a mute checkbox for an
      * opponent who cannot speak again, and a line in the present tense saying
      * he IS playing black against Kyu. Neither carries a status condition, so
@@ -188,7 +188,7 @@ test.describe("a game that ends while you are looking at it", () => {
     baseURL,
   }) => {
     /*
-     * The case John actually met. Of the rated games here with two bound seats,
+     * The case the owner actually met. Of the rated games here with two bound seats,
      * only a handful are between two people — so a rematch that does not work
      * against a program works almost nowhere. A computer player has no address
      * at all, which is why this asks for the game again by NAMING THE GAME

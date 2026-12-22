@@ -8,7 +8,7 @@ import { PAGE_WIDTH } from "./Page";
 /**
  * ONE WIDTH FOR EVERY PAGE, AND TEXT THAT RUNS IT.
  *
- * John, 2026-09-24: "We can't have pages be one width on one page, and then
+ * The owner, 2026-09-24: "We can't have pages be one width on one page, and then
  * change width in other pages. It needs to be consistent." And, of text that
  * stops at half the page beside cards that run the whole of it: "it should be
  * full width, or there should be a reason for that."

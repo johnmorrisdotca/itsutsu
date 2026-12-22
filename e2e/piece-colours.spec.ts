@@ -6,7 +6,7 @@ import { matchIdIn, ready, submitIfPending } from "./support";
 import { clearAbandonedSeats, gamesMade } from "./tidy";
 
 /**
- * EACH PLAYER CHOOSES THE COLOUR OF THEIR OWN PIECES. John, 2026-09-29: "allow
+ * EACH PLAYER CHOOSES THE COLOUR OF THEIR OWN PIECES. The owner, 2026-09-29: "allow
  * people to select their Marble colour when they lay their first move, or at
  * Options setup… and just like we have the board colour selection we can have
  * the marble selection… we just do colours, nice colours… This is for
@@ -160,7 +160,7 @@ test.describe("each player's piece colour", () => {
     await expect(page.locator('[data-testid="set-up-seat-colour"][data-seat="0"]')).toHaveAttribute("data-colour", "teal");
     await page.getByTestId("party-start").click();
     await ready(page, "party-checkers");
-    // In the game, on their turn: the colours are one small control, closed until asked for (John: "I don't think we need some stuff like the Colour picker once the game has started").
+    // In the game, on their turn: the colours are one small control, closed until asked for (the owner: "I don't think we need some stuff like the Colour picker once the game has started").
     const mine = page.getByTestId("party-seat-colour");
     await expect(mine).toHaveAttribute("data-seat", "0");
     await expect(mine).toHaveAttribute("data-colour", "teal");

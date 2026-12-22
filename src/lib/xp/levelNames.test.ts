@@ -8,7 +8,7 @@ import { XP_LEVELS } from "./xpCurve";
 /**
  * A numbered series is one name with different trailing numerals, "PlayStation 2"
  * / "PlayStation 5" or "Pixel 1" / "Pixel 2". Two of them close together read as
- * counting, which is the one thing John asked the ladder not to do.
+ * counting, which is the one thing the owner asked the ladder not to do.
  */
 const SERIES = /^(.+?)\s+(\d+|[IVX]+)$/;
 

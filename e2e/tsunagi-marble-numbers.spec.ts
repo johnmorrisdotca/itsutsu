@@ -3,7 +3,7 @@ import { expect, test, type Locator, type Page } from "@playwright/test";
 import { ready } from "./support";
 
 /**
- * EVERY MARBLE'S NUMBER SITS INSIDE ITS MARBLE. John, 2026-09-28, on Tsunagi's
+ * EVERY MARBLE'S NUMBER SITS INSIDE ITS MARBLE. The owner, 2026-09-28, on Tsunagi's
  * set-up at 12×12 in Numbers: "higher levels have numbers that are too big
  * since the squares have gotten smaller." The number was a fixed font size, so
  * on a big board a 16 was wider than the marble it was written on.

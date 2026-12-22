@@ -15,7 +15,7 @@ async function choose(page: import("@playwright/test").Page, locale: string) {
 /**
  * Choosing a language, and choosing back.
  *
- * John, on 0.126.0 in production: "BUG: Can't change back to ENG from JP."
+ * The owner, on 0.126.0 in production: "BUG: Can't change back to ENG from JP."
  *
  * WHY IT SURVIVED A CAREFUL REVIEW, which is the part worth keeping. The i18n
  * work was verified thoroughly and in ONE DIRECTION: `?lang=es` sets the
@@ -44,7 +44,7 @@ test.describe("the language a reader chooses", () => {
    *
    * A language now lands on the ACCOUNT of whoever is signed in, and the
    * suite is signed in as the operator, which on a developer's machine is
-   * John's own row. Left as they were, cases three and four end on Japanese —
+   * the owner's own row. Left as they were, cases three and four end on Japanese —
    * so the run would have written Japanese onto his account, every spec after
    * these would have rendered in a language he does not read, and so would
    * his own site. AGENTS.md says it in one line: a spec must not assert
@@ -79,7 +79,7 @@ test.describe("the language a reader chooses", () => {
 
     /*
      * THE ASSERTION THIS FILE EXISTS FOR. Everything above it was already
-     * true when John reported the bug.
+     * true when the owner reported the bug.
      */
     await page.getByTestId("language-picker").locator('[data-locale="en"]').click();
     await expect(current(page), "a reader who chose Japanese could not choose back").toHaveAttribute(
@@ -141,7 +141,7 @@ test.describe("the language a reader chooses", () => {
 
 /**
  * A member chooses their language once, and every device they sign in on
- * speaks it. John: "I think language is another cross device thing."
+ * speaks it. The owner: "I think language is another cross device thing."
  *
  * EVERY CASE BRINGS ITS OWN MEMBER, and every "other device" is a browser
  * context of its own with its own sign-in, no language cookie and no `?lang=`

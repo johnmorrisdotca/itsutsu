@@ -8,7 +8,7 @@ import { ready } from "./support";
 import { drawWithMouse, drawWithTouch, strokesOf } from "./tsunagiFinger";
 
 /*
- * THE LEVELS WITH PORTALS (Tsunagi 1.5.0, 2026-10-05). John asked "does Tsunagi have warps where you enter one side
+ * THE LEVELS WITH PORTALS (Tsunagi 1.5.0, 2026-10-05). The owner asked "does Tsunagi have warps where you enter one side
  * and leave another?": it has wrap, which is the edges, and a portal is the same thing inside the board — two rings
  * alike, and a line that goes into one comes out of the other going the same way. A second set of levels, chosen by
  * "Portals" in the set-up's options, thirty-two a size. What is held here is that a person finds them, sees the two

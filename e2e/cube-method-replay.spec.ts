@@ -3,7 +3,7 @@ import { expect, test, type Locator, type Page } from "@playwright/test";
 import { ready } from "./support";
 
 /**
- * THE METHOD PAGE'S "TURN IT FOR ME", AS A REPLAY (`/learn/cube`). John, on a
+ * THE METHOD PAGE'S "TURN IT FOR ME", AS A REPLAY (`/learn/cube`). The owner, on a
  * phone, at step 8: "it ends in like a second. It's completely useless because
  * I can't see what happens. I can't even step through." So it is played a turn
  * at a time at a pace that can be followed, and every control a reader would

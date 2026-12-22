@@ -15,7 +15,7 @@ describe("standingsOf", () => {
       { id: "b", xp: 0, xpEverywhere: 0 },
     ]);
     expect(map.get("a")).toBe(1_275);
-    // Nought is a number and prints as one — John: "Everyone is level 1 if 0xp."
+    // Nought is a number and prints as one — the owner: "Everyone is level 1 if 0xp."
     expect(map.get("b")).toBe(0);
   });
 
@@ -25,7 +25,7 @@ describe("standingsOf", () => {
   });
 
   it("answers a program's total like anyone's — a nought is a nought", () => {
-    // A program's cell used to be "–" whatever its row stored. John: "bots
+    // A program's cell used to be "–" whatever its row stored. The owner: "bots
     // don't have XP" — they do now, from their games, and the map says so.
     const map = standingsOf([{ id: "bot", xp: 0, xpEverywhere: 0 }]);
     expect(map.has("bot")).toBe(true);
