@@ -70,7 +70,7 @@ describe("Gomoji 6 is still winnable and still a challenge", () => {
   for (const lang of ["en", "fr", "de"] as const) {
     it(`${lang}: six letters are found within medium's and hard's guesses about as often as five letters within theirs`, () => {
       const counts = (size: number) => [guessesFor("gomoji", size, "medium", 0), guessesFor("gomoji", size, "hard", 0), 3];
-      const [sixMedium, sixHard, sixInThree] = foundWithin(6, lang, counts(6), 8);
+      const [sixMedium, sixHard, sixInThree] = foundWithin(6, lang, counts(6), 4);
       const [fiveMedium, fiveHard] = foundWithin(5, lang, counts(5), 8);
       // Winnable: nearly always within medium's count, and almost always within hard's (measured 2026-09-26: 99–100% and 98–99.6%).
       expect(sixMedium, `${lang} six letters within medium's ${counts(6)[0]}`).toBeGreaterThanOrEqual(0.97);

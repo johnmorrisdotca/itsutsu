@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import { guessMeaning } from "./guessMeaning";
 import { KANA_MEANING_BLOCKED, LINE_LONGEST, meaningLine } from "./meaningLine";
 
-const word = (written: string, meaning: string, reading = "かみ"): Word => ({ written, reading, forms: [written], meaning, senses: [], kinds: "", common: true });
+const word = (written: string, meaning: string, reading = "かみ"): Word => ({ written, reading, forms: [written], meaning, senses: [], kinds: "", common: true, rank: 1, priority: [] });
 
 describe("the line a kana guess's meaning is said in", () => {
   it("puts the commonest words on one line, each with its first plain gloss", () => {

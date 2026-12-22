@@ -18,80 +18,80 @@ importers:
   .:
     dependencies:
       '@johnmorrisdotca/chizu':
-        specifier: 1.5.0
-        version: 1.5.0
+        specifier: 2.3.0
+        version: 2.3.0(@johnmorrisdotca/kuni@1.22.0)
       '@johnmorrisdotca/domino':
-        specifier: 1.1.1
-        version: 1.1.1
+        specifier: 1.2.1
+        version: 1.2.1
       '@johnmorrisdotca/gunjin':
-        specifier: 0.2.0
-        version: 0.2.0
+        specifier: 0.4.0
+        version: 0.4.0
       '@johnmorrisdotca/hata':
-        specifier: 1.7.3
-        version: 1.7.3
+        specifier: 1.36.0
+        version: 1.36.0(react@19.2.8)
       '@johnmorrisdotca/hitotsu':
-        specifier: 1.6.0
-        version: 1.6.0(react@19.2.8)
+        specifier: 1.7.0
+        version: 1.7.0(react@19.2.8)
       '@johnmorrisdotca/houseki':
         specifier: 0.5.0
         version: 0.5.0
       '@johnmorrisdotca/jarajara':
-        specifier: 1.8.0
-        version: 1.8.0
+        specifier: 1.10.0
+        version: 1.10.0
       '@johnmorrisdotca/jirai':
-        specifier: 0.4.1
-        version: 0.4.1(react@19.2.8)
+        specifier: 0.6.0
+        version: 0.6.0(react@19.2.8)
       '@johnmorrisdotca/jisho':
-        specifier: 2.0.0
-        version: 2.0.0
+        specifier: 2.12.0
+        version: 2.12.0
       '@johnmorrisdotca/karakuri':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: 0.3.1
+        version: 0.3.1
       '@johnmorrisdotca/kazu':
-        specifier: 2.2.0
-        version: 2.2.0
-      '@johnmorrisdotca/korokoro':
-        specifier: 1.15.1
-        version: 1.15.1(react@19.2.8)
-      '@johnmorrisdotca/kotoba':
-        specifier: 1.4.0
-        version: 1.4.0
-      '@johnmorrisdotca/kumimoji':
-        specifier: 1.4.0
-        version: 1.4.0(react@19.2.8)
-      '@johnmorrisdotca/kuni':
-        specifier: 1.4.0
-        version: 1.4.0
-      '@johnmorrisdotca/kyuubu':
-        specifier: 1.14.0
-        version: 1.14.0(react@19.2.8)
-      '@johnmorrisdotca/meikyuu':
-        specifier: 3.1.1
-        version: 3.1.1
-      '@johnmorrisdotca/narabe':
-        specifier: 1.4.0
-        version: 1.4.0(react@19.2.8)
-      '@johnmorrisdotca/sugoroku':
-        specifier: 1.0.1
-        version: 1.0.1
-      '@johnmorrisdotca/suido':
-        specifier: 1.5.0
-        version: 1.5.0
-      '@johnmorrisdotca/tane':
-        specifier: 1.2.1
-        version: 1.2.1(react@19.2.8)
-      '@johnmorrisdotca/tenka':
         specifier: 2.3.0
-        version: 2.3.0(@johnmorrisdotca/korokoro@1.15.1(react@19.2.8))(@johnmorrisdotca/toranpu@2.16.0(react@19.2.8))(react@19.2.8)
-      '@johnmorrisdotca/tobiishi':
-        specifier: 0.2.2
-        version: 0.2.2
-      '@johnmorrisdotca/toranpu':
-        specifier: 2.16.0
-        version: 2.16.0(react@19.2.8)
-      '@johnmorrisdotca/tsunagi':
+        version: 2.3.0
+      '@johnmorrisdotca/korokoro':
+        specifier: 1.17.0
+        version: 1.17.0(react@19.2.8)
+      '@johnmorrisdotca/kotoba':
+        specifier: 1.14.0
+        version: 1.14.0
+      '@johnmorrisdotca/kumimoji':
+        specifier: 1.7.1
+        version: 1.7.1(react@19.2.8)
+      '@johnmorrisdotca/kuni':
+        specifier: 1.22.0
+        version: 1.22.0
+      '@johnmorrisdotca/kyuubu':
+        specifier: 1.15.0
+        version: 1.15.0(react@19.2.8)
+      '@johnmorrisdotca/meikyuu':
+        specifier: 3.4.0
+        version: 3.4.0
+      '@johnmorrisdotca/narabe':
+        specifier: 1.5.0
+        version: 1.5.0(react@19.2.8)
+      '@johnmorrisdotca/sugoroku':
+        specifier: 1.2.1
+        version: 1.2.1
+      '@johnmorrisdotca/suido':
         specifier: 1.8.0
         version: 1.8.0
+      '@johnmorrisdotca/tane':
+        specifier: 1.4.0
+        version: 1.4.0(react@19.2.8)
+      '@johnmorrisdotca/tenka':
+        specifier: 2.5.0
+        version: 2.5.0(@johnmorrisdotca/korokoro@1.17.0(react@19.2.8))(@johnmorrisdotca/toranpu@2.18.0(react@19.2.8))(react@19.2.8)
+      '@johnmorrisdotca/tobiishi':
+        specifier: 0.4.0
+        version: 0.4.0
+      '@johnmorrisdotca/toranpu':
+        specifier: 2.18.0
+        version: 2.18.0(react@19.2.8)
+      '@johnmorrisdotca/tsunagi':
+        specifier: 1.10.1
+        version: 1.10.1
       '@prisma/client':
         specifier: ^6.19.3
         version: 6.19.3(prisma@6.19.3(typescript@5.9.3))(typescript@5.9.3)
@@ -462,25 +462,41 @@ packages:
   '@isaacs/nonrecursive-glob-match@1.0.3':
     resolution: {integrity: sha512-SI7kyKHq4XXDRozw+r9GlRZkia1ZkFrpLW98r2IC2Bpr8YkFGE3fvjzmxCG0x78A++69HmDNrDvSMYBZmHGpKA==}
 
-  '@johnmorrisdotca/chizu@1.5.0':
-    resolution: {integrity: sha512-Nbs+uZHzIlzK/P51ZaCm0tQIu5FVGGRF6RDmUj302Q0O/tfmFeoyf3ZMNBkjaozcxU/1YbCE3FaVfRIX7GhYLg==}
+  '@johnmorrisdotca/chizu@2.3.0':
+    resolution: {integrity: sha512-PGNCYIlAwC4dOcY/eX8fYYOLJPVAnlbld9hYPrhLK6+5HBlrrVPlDWaka9SN14H5T6Qit2mOSzznsWXakxpVnQ==}
     engines: {node: '>=22'}
+    peerDependencies:
+      '@johnmorrisdotca/kuni': '>=1.6.0'
+    peerDependenciesMeta:
+      '@johnmorrisdotca/kuni':
+        optional: true
 
-  '@johnmorrisdotca/domino@1.1.1':
-    resolution: {integrity: sha512-gNTlK6zUWLMReLLgDtOndBMUZdOMqH5o4YGse27E2nHr/MTgCizDsMdZpnrjfBsIzp3Sga/sg8tyiqWqlPeeDw==}
+  '@johnmorrisdotca/domino@1.2.1':
+    resolution: {integrity: sha512-IZqj4xUVCNwjaqsEBbT8yRh8mHo3h6yNag8JpFLK7AFKSx1mmFOnwhwE0GVRcKLg/rENFIehKGh0fURpvllrcQ==}
     engines: {node: '>=22'}
     hasBin: true
 
-  '@johnmorrisdotca/gunjin@0.2.0':
-    resolution: {integrity: sha512-qz2h+Q7v+m5NRBpvAVdQty9f/u7aN6bC6yv5VJhZzlm7NuGx5EAYgLeyKJtQSY4oNny1+4L0gD3sfUSfC8HIiQ==}
+  '@johnmorrisdotca/gunjin@0.4.0':
+    resolution: {integrity: sha512-oHG4abwISEp5oSht+1X0/gddBtgJ+iNvQPOJ+hhBxc5aNDBk9i6zO1Y99KGFlOpvXL/4ttPW4/8mMMbe2rrHHg==}
     engines: {node: '>=22'}
 
-  '@johnmorrisdotca/hata@1.7.3':
-    resolution: {integrity: sha512-pcRbO1mRkOF/nhfTvLTMRZHZqQMDBWkmWtq3np4+iCTMV6O+r+4SDJSpOrv22yjqBMfYNYFVkpMPySJJ/gow5w==}
+  '@johnmorrisdotca/hata@1.36.0':
+    resolution: {integrity: sha512-ve2fMbTniLPOCrTmJYkdEAEz9Yrf/yMBl4Fy/ZuNGQl5Z03Em2Soi8K/GXZoGu2+PDW12lva1PYdgINurQdZ2Q==}
     engines: {node: '>=24'}
+    peerDependencies:
+      react: '>=18'
+      svelte: '>=5'
+      vue: '>=3.3'
+    peerDependenciesMeta:
+      react:
+        optional: true
+      svelte:
+        optional: true
+      vue:
+        optional: true
 
-  '@johnmorrisdotca/hitotsu@1.6.0':
-    resolution: {integrity: sha512-UPUghbjELMAY20J5fYXGt88kAFHZIn8aLD6uvHiW9ZmPWd6kFSF+vzXcCMG7NiqTaet+veJtC2CzpXaKx4+g2w==}
+  '@johnmorrisdotca/hitotsu@1.7.0':
+    resolution: {integrity: sha512-/hsUvv82sdGHbBGw7GcCecBwmTsgiHUtvmHZCWduJ3d2fGF6/TeUxBijxvkY7iqtqKFxlP1u5JtNGsBVOXQoUg==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -493,13 +509,13 @@ packages:
     resolution: {integrity: sha512-OUQzyu66pTZOOp2lqTY1WZ2FFz1ErwTnb6DsSdVjCpgk+qkNEXQlSubeMALYStuI5l5HzMufuZcsfLIfGdOl6A==}
     engines: {node: '>=22'}
 
-  '@johnmorrisdotca/jarajara@1.8.0':
-    resolution: {integrity: sha512-BNwYs3ub1kje7ZWNm7NuIPwDNQ8v2Y7PRkkYRrgMUZhVRVFpTVsxpT1xj7jHT7HmdASKKrkt/biVJwohkMAUqw==}
+  '@johnmorrisdotca/jarajara@1.10.0':
+    resolution: {integrity: sha512-g6jYJwu/fJUObSghXnMyTfonfzfXLaC/MU4DsGH3B/yLnLPxrUdK1E/9FnkvosNPFbcx5RXqMv72TrgQaHfCMg==}
     engines: {node: '>=22'}
     hasBin: true
 
-  '@johnmorrisdotca/jirai@0.4.1':
-    resolution: {integrity: sha512-BxMaiq8S06xDlBv3TbR3ksO55h7xaxtN6T+G4AKa+YJstAz+FDH+PuNb+FECsZMttz1azIDnAq2jiXNZ3ep4+Q==}
+  '@johnmorrisdotca/jirai@0.6.0':
+    resolution: {integrity: sha512-jf/yyByCcq6xUn/WphLhTW1c+aj895/eCo1qAFSvPn0HlLoOzfNvy8hhRrLL1ZV8N2joUGLWtUyBeUQO7NdMzA==}
     engines: {node: '>=22'}
     peerDependencies:
       react: '>=18'
@@ -507,20 +523,20 @@ packages:
       react:
         optional: true
 
-  '@johnmorrisdotca/jisho@2.0.0':
-    resolution: {integrity: sha512-wNyIdt8nSiHsxNBZbCPCCpJGO+hPlZqbn3VYsF7Dg0u1ZnxSNEVckXkCdvKoqnpKBRD629vCSQj6EU6Lp2ZtTw==}
+  '@johnmorrisdotca/jisho@2.12.0':
+    resolution: {integrity: sha512-hxHNcCM/Is04r2FmBUtEyD7P85wHqJEplIKgX/tGeVibSnB0mm7vKDtQ4jQnLBMwRvjFdNA8Ugw/lpm2Jlpn4w==}
     engines: {node: '>=22'}
 
-  '@johnmorrisdotca/karakuri@0.1.1':
-    resolution: {integrity: sha512-YBuHfoTBfXti2zafjBFWNJ0FsWHhfxLheFBAqkfKowxxbnpiGtE3fScZYqyqOaTMBERVnVfpoa0VR+TCHd8OhQ==}
+  '@johnmorrisdotca/karakuri@0.3.1':
+    resolution: {integrity: sha512-NcaojVdOz1nCNwECQlMLm71Z+ygGvavK0oi5Rq5FHfuYukYhqNCmJWLFDEGBCtIFXcolimdhGoa+8+ROGdGD5Q==}
     engines: {node: '>=22'}
 
-  '@johnmorrisdotca/kazu@2.2.0':
-    resolution: {integrity: sha512-mNA/diMavmMoUWcNIJNPkwFJNwWY22IUUGyuCWAxT269EHNS/urfEpNVkcPFkJuH0nyY2eAVYO8vxdQdBn6IPg==}
+  '@johnmorrisdotca/kazu@2.3.0':
+    resolution: {integrity: sha512-JrD6BQt1U9gkzUW0gO4yX3Lp8tNSkEqq8fpqpWHNz2lBgBawOvqaaprmZlqJ0ePbympCJzklDlCjo9dY6DLuiA==}
     engines: {node: '>=22'}
 
-  '@johnmorrisdotca/korokoro@1.15.1':
-    resolution: {integrity: sha512-hLIjivuad3pJdTxTYO59Ijz0xrPp8yLyFd8h0dlVqz+3QtTIU0vwF32yiTeHviDL19aAeF/VPd5jb7nTuCuPYA==}
+  '@johnmorrisdotca/korokoro@1.17.0':
+    resolution: {integrity: sha512-abJmOwgNXnpCBglfmNOum3QN0qvMkJ62vCLXtE4vkh05VFzXg3BS44Jh8f/wj1JAcHNCQeKPjPyz9bEEy6xX/Q==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -532,13 +548,13 @@ packages:
       vue:
         optional: true
 
-  '@johnmorrisdotca/kotoba@1.4.0':
-    resolution: {integrity: sha512-WfJXGPzvUvy4Bhr9OayqfYL5t1AKQ09jWdrK/dA0yaX8rzDs8KI81n4sFVYpoaoPRRINvyKe45xRlbbldd0t4Q==}
+  '@johnmorrisdotca/kotoba@1.14.0':
+    resolution: {integrity: sha512-le0Oy3z5dToREPcW/CuWc0QlwYq4gB94KGv/q8cSNbyLC3UV01+A8mrMdMtHEpN/x8l23E+I6PGz3j6UNToXyg==}
     engines: {node: '>=22'}
     hasBin: true
 
-  '@johnmorrisdotca/kumimoji@1.4.0':
-    resolution: {integrity: sha512-QSNW/WqO7TKzW2szWn1rW7vHbVtEzCoflg7280nJTWucgb8NImcz+aea9LNAzKdXpInqqzCQu4aHBNXjkpL2Fg==}
+  '@johnmorrisdotca/kumimoji@1.7.1':
+    resolution: {integrity: sha512-hUfkR7+29UktnKfxbhBZJEnc+QyJ60C/uhiQsEwhmQo/9vewul4T73hcbG21rp3gq9h52LNr5qKN36ya7Lv21w==}
     engines: {node: '>=22'}
     peerDependencies:
       react: '>=18'
@@ -546,12 +562,12 @@ packages:
       react:
         optional: true
 
-  '@johnmorrisdotca/kuni@1.4.0':
-    resolution: {integrity: sha512-rMal4ngyC4yKmhBZMCrbUolUivAFpqe/tdamJ8Y2qoCtZXdIeCNiwS/HWRcdRgK5yhKMQMZw243saoJx0bJUyQ==}
+  '@johnmorrisdotca/kuni@1.22.0':
+    resolution: {integrity: sha512-AiVOLGgP9RlGWoK394Ka/+OBGz2/n1xfCK/iR5IUxz/Tc/NVByhmxsYqQu0o1esJywJBPPzpkMqbh/3nl60hwg==}
     engines: {node: '>=24'}
 
-  '@johnmorrisdotca/kyuubu@1.14.0':
-    resolution: {integrity: sha512-j9UIWt1qZ3hccbxxpc2BrsgtMm3IfHPdh9vu9kTe9OrZ4N+PgjuhtBXSxQ/GS4y1ryylDkNTdE/gL00H1jqD1Q==}
+  '@johnmorrisdotca/kyuubu@1.15.0':
+    resolution: {integrity: sha512-UqIcjcjdb1CyW4aIwRhWptEnyvekqb0M9VRBbG8+VrCw7mcCv8rWlDzOxdqTKnD8Wby4FAFQES1Qw2VdTR+5Qg==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -560,30 +576,12 @@ packages:
       react:
         optional: true
 
-  '@johnmorrisdotca/meikyuu@3.1.1':
-    resolution: {integrity: sha512-CUvODE5m/lb+TaU533yxY8EPDha8j9oSTDKny1Xbi5B4tsQfBE9nlixyE69Q8kWIJurotTjsdCOEaToRwbfNdg==}
+  '@johnmorrisdotca/meikyuu@3.4.0':
+    resolution: {integrity: sha512-xqsMNr6qSBXB4dwiepilUkEt+jp4CmNFtE/1UDcqW9gzSw4Q/nLkm+1hWfiNKraXOBAqqx7U+I2DwToV9rZmzg==}
     engines: {node: '>=22'}
 
-  '@johnmorrisdotca/narabe@1.4.0':
-    resolution: {integrity: sha512-JPWFQS9MsKszPurPvsa45zvOZYbftIXUeMwdM7lcR9aevw/u+4mYgjgzwzFkJUGVVlSIAVc364fjcWHKVAT+WA==}
-    engines: {node: '>=22'}
-    hasBin: true
-    peerDependencies:
-      react: '>=18'
-    peerDependenciesMeta:
-      react:
-        optional: true
-
-  '@johnmorrisdotca/sugoroku@1.0.1':
-    resolution: {integrity: sha512-w+OnAmpNZS3q8lPsgmTw6DCG6prrw6joZlFAtDN1zRvghblrdl/EXDaD92VMq9FiBsc8rZLBZnIVE6oRrY+Eyw==}
-    engines: {node: '>=22'}
-
-  '@johnmorrisdotca/suido@1.5.0':
-    resolution: {integrity: sha512-a+TnMBn53crw12HBfiv+PYEe0zvcJAhveFNUVcH89RsqRhW+YgLk8Y9CtgUuUJu3bwRSNla/Q+YtmECiZo5SDg==}
-    engines: {node: '>=22'}
-
-  '@johnmorrisdotca/tane@1.2.1':
-    resolution: {integrity: sha512-wt15bpeanbgSA4SqOl6zO9cWEmpywNuHEePAshcLw0bbyugki4gxc9a/g4oiNNVfiMsk8jV77B4W9x2EO9IWmw==}
+  '@johnmorrisdotca/narabe@1.5.0':
+    resolution: {integrity: sha512-IulZGLbiBkXzNNpDJXmRZMV2EefLz5hzuoln+p4/qGd2hl5dQ9FFbBewsrTEHKUTuVPXBExeAgNANLoAkTEpYw==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -592,8 +590,26 @@ packages:
       react:
         optional: true
 
-  '@johnmorrisdotca/tenka@2.3.0':
-    resolution: {integrity: sha512-prb6cswMzQO3hsuXr0EFgUSZ+4zOAe9kSQFfB9sjJ2y9r20nn7eXHEgXov4LbWLu1lIin/9sAVXRFrS4CniP4g==}
+  '@johnmorrisdotca/sugoroku@1.2.1':
+    resolution: {integrity: sha512-XLEUuFWBpChHSF6ZymD9yfkFtNPqgtgNmJTXHjlYnwQYyIqOL7+HORJIXKlW1wwHVfQzCAfECVKSaukL4et0IA==}
+    engines: {node: '>=22'}
+
+  '@johnmorrisdotca/suido@1.8.0':
+    resolution: {integrity: sha512-8Hgq4uTZN4wvhQWE+wn3ehCVTELuyhVZffbCApZK85gU+xia8EAthA0rIsG8zj9TpfNPF461PxII1UjWu0Cziw==}
+    engines: {node: '>=22'}
+
+  '@johnmorrisdotca/tane@1.4.0':
+    resolution: {integrity: sha512-r5N/18x+AnvEYiDZQDEFGlWPIH4fvNJZzu3WxDr01ApKDcOSiZzPSwMxBSuxwMhoP55ss/J3bH3Lns7ZOihwzg==}
+    engines: {node: '>=22'}
+    hasBin: true
+    peerDependencies:
+      react: '>=18'
+    peerDependenciesMeta:
+      react:
+        optional: true
+
+  '@johnmorrisdotca/tenka@2.5.0':
+    resolution: {integrity: sha512-rmPUXEzTLsfGB0GtbncsSpABTjz9fA+zLKHZnZxiCS3Md344mBMirOeDOcV36UEV4H1iX+qDzEIOk9opBMffeg==}
     engines: {node: '>=22'}
     peerDependencies:
       '@johnmorrisdotca/korokoro': '>=1.15.0 <2'
@@ -607,12 +623,12 @@ packages:
       react:
         optional: true
 
-  '@johnmorrisdotca/tobiishi@0.2.2':
-    resolution: {integrity: sha512-zgG2Zjo7UuoTo72Wv1V94WW5TfxyW84k7P0HOyEugSek8gnJKH96LNnYBha9qXMHZlhml74dHGoSpQUBqJfaIw==}
+  '@johnmorrisdotca/tobiishi@0.4.0':
+    resolution: {integrity: sha512-Sl6sYdVWIfgB2yHFg6+Ff0BCtry57dME9vzlv3tTkmblp1YH98F+AOWPbFUc5G1CGgvLcLK5fzPnH3X1SUfX2A==}
     engines: {node: '>=22'}
 
-  '@johnmorrisdotca/toranpu@2.16.0':
-    resolution: {integrity: sha512-bGvbd2dY9JGlyOggK0HICfLWBk0pIU10nbciNVt27BSYq6p6PF9rw+JBtWH1SOv2wkhVA08LCBavxz+D2u1qpg==}
+  '@johnmorrisdotca/toranpu@2.18.0':
+    resolution: {integrity: sha512-vKBxy7yoKZkGR3TrXyltFWsQLR/2BNAc0azbfsVXThCOtMMP52Lq7OGh3nFzFkhwQxM4HqiQk/Zmdt0GcG09EA==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -621,8 +637,8 @@ packages:
       react:
         optional: true
 
-  '@johnmorrisdotca/tsunagi@1.8.0':
-    resolution: {integrity: sha512-126Vp6IHejPAB3xiF6tAbkBr2B/sw/KsZP8i3vQOWvxyE8GaHarnhrSEaLyoKQ4FrKkfMkCG1z1enC0g9Bl/hw==}
+  '@johnmorrisdotca/tsunagi@1.10.1':
+    resolution: {integrity: sha512-kuOmTI9DySk3taEtC149jmbhWFRDtLF0c21QtatuBENVP85EjiZSTj7Q5GAkCIBdiruusEO4G1hhHk7Iw4IaOQ==}
     engines: {node: '>=22'}
 
   '@jridgewell/gen-mapping@0.3.13':
@@ -3219,75 +3235,79 @@ snapshots:
 
   '@isaacs/nonrecursive-glob-match@1.0.3': {}
 
-  '@johnmorrisdotca/chizu@1.5.0': {}
+  '@johnmorrisdotca/chizu@2.3.0(@johnmorrisdotca/kuni@1.22.0)':
+    optionalDependencies:
+      '@johnmorrisdotca/kuni': 1.22.0
 
-  '@johnmorrisdotca/domino@1.1.1': {}
+  '@johnmorrisdotca/domino@1.2.1': {}
 
-  '@johnmorrisdotca/gunjin@0.2.0': {}
+  '@johnmorrisdotca/gunjin@0.4.0': {}
 
-  '@johnmorrisdotca/hata@1.7.3': {}
+  '@johnmorrisdotca/hata@1.36.0(react@19.2.8)':
+    optionalDependencies:
+      react: 19.2.8
 
-  '@johnmorrisdotca/hitotsu@1.6.0(react@19.2.8)':
+  '@johnmorrisdotca/hitotsu@1.7.0(react@19.2.8)':
     optionalDependencies:
       react: 19.2.8
 
   '@johnmorrisdotca/houseki@0.5.0': {}
 
-  '@johnmorrisdotca/jarajara@1.8.0': {}
+  '@johnmorrisdotca/jarajara@1.10.0': {}
 
-  '@johnmorrisdotca/jirai@0.4.1(react@19.2.8)':
+  '@johnmorrisdotca/jirai@0.6.0(react@19.2.8)':
     optionalDependencies:
       react: 19.2.8
 
-  '@johnmorrisdotca/jisho@2.0.0': {}
+  '@johnmorrisdotca/jisho@2.12.0': {}
 
-  '@johnmorrisdotca/karakuri@0.1.1': {}
+  '@johnmorrisdotca/karakuri@0.3.1': {}
 
-  '@johnmorrisdotca/kazu@2.2.0': {}
+  '@johnmorrisdotca/kazu@2.3.0': {}
 
-  '@johnmorrisdotca/korokoro@1.15.1(react@19.2.8)':
+  '@johnmorrisdotca/korokoro@1.17.0(react@19.2.8)':
     optionalDependencies:
       react: 19.2.8
 
-  '@johnmorrisdotca/kotoba@1.4.0': {}
+  '@johnmorrisdotca/kotoba@1.14.0': {}
 
-  '@johnmorrisdotca/kumimoji@1.4.0(react@19.2.8)':
+  '@johnmorrisdotca/kumimoji@1.7.1(react@19.2.8)':
     optionalDependencies:
       react: 19.2.8
 
-  '@johnmorrisdotca/kuni@1.4.0': {}
+  '@johnmorrisdotca/kuni@1.22.0': {}
 
-  '@johnmorrisdotca/kyuubu@1.14.0(react@19.2.8)':
+  '@johnmorrisdotca/kyuubu@1.15.0(react@19.2.8)':
     optionalDependencies:
       react: 19.2.8
 
-  '@johnmorrisdotca/meikyuu@3.1.1': {}
+  '@johnmorrisdotca/meikyuu@3.4.0': {}
 
-  '@johnmorrisdotca/narabe@1.4.0(react@19.2.8)':
+  '@johnmorrisdotca/narabe@1.5.0(react@19.2.8)':
     optionalDependencies:
       react: 19.2.8
 
-  '@johnmorrisdotca/sugoroku@1.0.1': {}
+  '@johnmorrisdotca/sugoroku@1.2.1': {}
 
-  '@johnmorrisdotca/suido@1.5.0': {}
+  '@johnmorrisdotca/suido@1.8.0': {}
 
-  '@johnmorrisdotca/tane@1.2.1(react@19.2.8)':
+  '@johnmorrisdotca/tane@1.4.0(react@19.2.8)':
     optionalDependencies:
       react: 19.2.8
 
-  '@johnmorrisdotca/tenka@2.3.0(@johnmorrisdotca/korokoro@1.15.1(react@19.2.8))(@johnmorrisdotca/toranpu@2.16.0(react@19.2.8))(react@19.2.8)':
+  '@johnmorrisdotca/tenka@2.5.0(@johnmorrisdotca/korokoro@1.17.0(react@19.2.8))(@johnmorrisdotca/toranpu@2.18.0(react@19.2.8))(react@19.2.8)':
     optionalDependencies:
-      '@johnmorrisdotca/korokoro': 1.15.1(react@19.2.8)
-      '@johnmorrisdotca/toranpu': 2.16.0(react@19.2.8)
+      '@johnmorrisdotca/korokoro': 1.17.0(react@19.2.8)
+      '@johnmorrisdotca/toranpu': 2.18.0(react@19.2.8)
       react: 19.2.8
 
-  '@johnmorrisdotca/tobiishi@0.2.2': {}
+  '@johnmorrisdotca/tobiishi@0.4.0': {}
 
-  '@johnmorrisdotca/toranpu@2.16.0(react@19.2.8)':
+  '@johnmorrisdotca/toranpu@2.18.0(react@19.2.8)':
     optionalDependencies:
       react: 19.2.8
 
-  '@johnmorrisdotca/tsunagi@1.8.0': {}
+  '@johnmorrisdotca/tsunagi@1.10.1': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:

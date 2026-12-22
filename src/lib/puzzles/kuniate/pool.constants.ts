@@ -49,5 +49,5 @@ export const KUNIATE_GUESSES: ReadonlySet<string> = new Set(words(
   "VN VU WF WS XK YE YT ZA ZM ZW ",
 ));
 
-/** Answers Hata has no flag for at 1.7.2: asked by outline or capital, never by a flag. */
-export const KUNIATE_NO_FLAG: ReadonlySet<string> = new Set(["OM"]);
+/** Answers Hata has no flag for, asked by outline or capital and never by a flag: none at 1.36.0. */
+export const KUNIATE_NO_FLAG: ReadonlySet<string> = new Set();

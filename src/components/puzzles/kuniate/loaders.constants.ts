@@ -339,6 +339,7 @@ export const KUNIATE_FLAGS: Readonly<Record<string, () => Promise<{ default: str
   NP: () => import("@johnmorrisdotca/hata/flags/np"),
   NR: () => import("@johnmorrisdotca/hata/flags/nr"),
   NZ: () => import("@johnmorrisdotca/hata/flags/nz"),
+  OM: () => import("@johnmorrisdotca/hata/flags/om"),
   PA: () => import("@johnmorrisdotca/hata/flags/pa"),
   PE: () => import("@johnmorrisdotca/hata/flags/pe"),
   PG: () => import("@johnmorrisdotca/hata/flags/pg"),

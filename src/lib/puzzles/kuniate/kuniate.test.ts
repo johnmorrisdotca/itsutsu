@@ -92,7 +92,7 @@ describe("kuniate: the list is held to the packages", () => {
     expect(place.capital?.en?.length).toBeGreaterThan(0);
     expect(place.capital?.ja?.length).toBeGreaterThan(0);
     expect(facts(code)?.point ?? facts(code)?.capitalPoint).toBeTruthy();
-    expect(existsSync(moduleOf("chizu", `data/countries/${code.toLowerCase()}.js`)), `${code} has no outline`).toBe(true);
+    expect(existsSync(moduleOf("chizu", `data/countries/${code.toLowerCase()}.data.js`)), `${code} has no outline`).toBe(true);
   });
 
   it.each(KUNIATE_HARD)("%s has a flag, or is listed as having none and never asked by one", async (code) => {

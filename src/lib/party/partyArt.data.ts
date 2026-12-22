@@ -7,4 +7,4 @@
  *
  *   pnpm screenshots:party
  */
-export const PARTY_ART_FINGERPRINT = "20d704ab9c2924f0";
+export const PARTY_ART_FINGERPRINT = "d3d65752747c988f";
