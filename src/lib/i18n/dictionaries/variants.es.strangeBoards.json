@@ -1,108 +1,108 @@
 {
   "variants": {
     "toroidalFive": {
-      "label": ["Toroidal Five", "Toroidal Five"],
-      "tagline": ["Five in a row on a board with no edges: every side joins its opposite.", "Five in a row on a board with no edges: every side joins its opposite."],
-      "origin": ["Our own game. Gomoku wrapped onto a torus, so the board has a middle everywhere and a corner nowhere.", "Our own game. Gomoku wrapped onto a torus, so the board has a middle everywhere and a corner nowhere."],
+      "label": ["Cinco toroidal", "Toroidal Five"],
+      "tagline": ["Cinco en línea en un tablero sin bordes: cada lado se une con su opuesto.", "Five in a row on a board with no edges: every side joins its opposite."],
+      "origin": ["Un juego propio. El Gomoku envuelto en un toro, de modo que el tablero tiene centro en todas partes y esquina en ninguna.", "Our own game. Gomoku wrapped onto a torus, so the board has a middle everywhere and a corner nowhere."],
       "rules": [
-        ["Five in a row wins, as in freestyle.", "Five in a row wins, as in freestyle."],
-        ["The left and right edges join, and so do the top and bottom: a line running off one side continues from the other.", "The left and right edges join, and so do the top and bottom: a line running off one side continues from the other."],
-        ["Every intersection is therefore a centre intersection. There are no corners to hide in and no edge to shut a line against.", "Every intersection is therefore a centre intersection. There are no corners to hide in and no edge to shut a line against."],
-        ["A line still has to be five distinct stones — a run cannot wrap the whole way round and meet itself.", "A line still has to be five distinct stones — a run cannot wrap the whole way round and meet itself."]
+        ["Gana quien haga cinco en línea, como en el Gomoku libre.", "Five in a row wins, as in freestyle."],
+        ["Los bordes izquierdo y derecho se unen, y también el superior y el inferior: una línea que sale por un lado continúa desde el otro.", "The left and right edges join, and so do the top and bottom: a line running off one side continues from the other."],
+        ["Por eso, cada intersección es una intersección central. No hay esquinas donde esconderse ni bordes contra los que cerrar una línea.", "Every intersection is therefore a centre intersection. There are no corners to hide in and no edge to shut a line against."],
+        ["Una línea sigue necesitando cinco piedras distintas: una hilera no puede dar toda la vuelta y encontrarse consigo misma.", "A line still has to be five distinct stones — a run cannot wrap the whole way round and meet itself."]
       ],
-      "board": ["15×15 by default. A smaller board makes the wrapping easier to see.", "15×15 by default. A smaller board makes the wrapping easier to see."],
-      "ask": "Awaiting translation."
+      "board": ["15×15 por defecto. Un tablero más pequeño hace más fácil ver cómo se envuelve.", "15×15 by default. A smaller board makes the wrapping easier to see."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "obstacleFive": {
-      "label": ["Obstacle Five", "Obstacle Five"],
-      "tagline": ["Five in a row across a board scattered with dead squares and hotspots.", "Five in a row across a board scattered with dead squares and hotspots."],
-      "origin": ["Our own game. The dead squares and hotspots of the drop family, on a board where stones stay where they are put.", "Our own game. The dead squares and hotspots of the drop family, on a board where stones stay where they are put."],
+      "label": ["Cinco con obstáculos", "Obstacle Five"],
+      "tagline": ["Cinco en línea en un tablero salpicado de casillas muertas y casillas ardientes.", "Five in a row across a board scattered with dead squares and hotspots."],
+      "origin": ["Un juego propio. Las casillas muertas y ardientes de la familia de las caídas, en un tablero donde las piedras se quedan donde se ponen.", "Our own game. The dead squares and hotspots of the drop family, on a board where stones stay where they are put."],
       "rules": [
-        ["Five in a row wins.", "Five in a row wins."],
-        ["Six squares are dead: no stone may be played there, and no line runs through them.", "Six squares are dead: no stone may be played there, and no line runs through them."],
-        ["Two squares are hotspots, which count as a stone of either colour. A line may run through one.", "Two squares are hotspots, which count as a stone of either colour. A line may run through one."],
-        ["Because a hotspot serves both sides, the same one can sit in a line of each colour. A stone only ever counts for its own colour, so one played in the gap of the other colour's line blocks it.", "Because a hotspot serves both sides, the same one can sit in a line of each colour. A stone only ever counts for its own colour, so one played in the gap of the other colour's line blocks it."],
-        ["The squares are drawn from the game's seed, so both players see the same board and a replay lands them in the same places.", "The squares are drawn from the game's seed, so both players see the same board and a replay lands them in the same places."]
+        ["Gana quien haga cinco en línea.", "Five in a row wins."],
+        ["Seis casillas están muertas: no se puede jugar ninguna piedra en ellas y ninguna línea pasa por ellas.", "Six squares are dead: no stone may be played there, and no line runs through them."],
+        ["Dos casillas son casillas ardientes, que cuentan como una piedra de cualquiera de los dos colores. Una línea puede pasar por una.", "Two squares are hotspots, which count as a stone of either colour. A line may run through one."],
+        ["Como una casilla ardiente sirve a ambos bandos, la misma puede estar en una línea de cada color. Una piedra solo cuenta para su propio color, así que la que se juega en el hueco de la línea del otro color la bloquea.", "Because a hotspot serves both sides, the same one can sit in a line of each colour. A stone only ever counts for its own colour, so one played in the gap of the other colour's line blocks it."],
+        ["Las casillas se obtienen de la semilla de la partida, así que ambos jugadores ven el mismo tablero y una repetición los lleva a los mismos lugares.", "The squares are drawn from the game's seed, so both players see the same board and a replay lands them in the same places."]
       ],
-      "board": ["15×15 by default; the same eight squares are scattered whatever the size.", "15×15 by default; the same eight squares are scattered whatever the size."],
-      "ask": "Awaiting translation."
+      "board": ["15×15 por defecto; las mismas ocho casillas se reparten sea cual sea el tamaño.", "15×15 by default; the same eight squares are scattered whatever the size."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "scatteredRocks": {
-      "label": ["Scattered Rocks", "Scattered Rocks"],
-      "tagline": ["Five in a row around twelve rocks and two hotspots, all there from the first move.", "Five in a row around twelve rocks and two hotspots, all there from the first move."],
-      "origin": ["Our own game, not a version of a published one. Obstacle Five's rocks and hotspots, twice as many rocks and anywhere on the board, chosen because two equal bots split sixty games 34 to 24 on it where plain five in a row went 60 to 0 to black.", "Our own game, not a version of a published one. Obstacle Five's rocks and hotspots, twice as many rocks and anywhere on the board, chosen because two equal bots split sixty games 34 to 24 on it where plain five in a row went 60 to 0 to black."],
+      "label": ["Rocas dispersas", "Scattered Rocks"],
+      "tagline": ["Cinco en línea alrededor de doce rocas y dos casillas ardientes, presentes desde la primera jugada.", "Five in a row around twelve rocks and two hotspots, all there from the first move."],
+      "origin": ["Un juego propio, no una versión de uno publicado. Las rocas y casillas ardientes de Cinco con obstáculos, con el doble de rocas y en cualquier lugar del tablero, elegido porque dos bots iguales repartieron sesenta partidas 34 a 24 en él, mientras que el cinco en línea simple terminó 60 a 0 a favor de las negras.", "Our own game, not a version of a published one. Obstacle Five's rocks and hotspots, twice as many rocks and anywhere on the board, chosen because two equal bots split sixty games 34 to 24 on it where plain five in a row went 60 to 0 to black."],
       "rules": [
-        ["Five in a row wins.", "Five in a row wins."],
-        ["Twelve points are rocks: no stone may be played there, and no line runs through one.", "Twelve points are rocks: no stone may be played there, and no line runs through one."],
-        ["Two points are hotspots, which count as a stone of either colour: a line of either colour may run through one, so the same hotspot can serve both players at once.", "Two points are hotspots, which count as a stone of either colour: a line of either colour may run through one, so the same hotspot can serve both players at once."],
-        ["The rocks and hotspots are laid from the game's seed anywhere but the centre point, so both players see the same board and a replay puts them in the same places.", "The rocks and hotspots are laid from the game's seed anywhere but the centre point, so both players see the same board and a replay puts them in the same places."]
+        ["Gana quien haga cinco en línea.", "Five in a row wins."],
+        ["Doce puntos son rocas: no se puede jugar ninguna piedra en ellos y ninguna línea pasa por ninguno.", "Twelve points are rocks: no stone may be played there, and no line runs through one."],
+        ["Dos puntos son casillas ardientes, que cuentan como una piedra de cualquiera de los dos colores: una línea de cualquiera de los dos colores puede pasar por una, así que la misma casilla ardiente puede servir a ambos jugadores a la vez.", "Two points are hotspots, which count as a stone of either colour: a line of either colour may run through one, so the same hotspot can serve both players at once."],
+        ["Las rocas y las casillas ardientes se colocan a partir de la semilla de la partida en cualquier lugar salvo el punto central, así que ambos jugadores ven el mismo tablero y una repetición los pone en los mismos lugares.", "The rocks and hotspots are laid from the game's seed anywhere but the centre point, so both players see the same board and a replay puts them in the same places."]
       ],
-      "board": ["15×15 only: the board the rocks were tried on. Look at where the rocks cut the long lines before placing the first stone.", "15×15 only: the board the rocks were tried on. Look at where the rocks cut the long lines before placing the first stone."],
-      "ask": "Awaiting translation."
+      "board": ["Solo 15×15: el tablero en el que se probaron las rocas. Mire dónde cortan las rocas las líneas largas antes de colocar la primera piedra.", "15×15 only: the board the rocks were tried on. Look at where the rocks cut the long lines before placing the first stone."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "rockfall": {
-      "label": ["Rockfall", "Rockfall"],
-      "tagline": ["Five in a row on an open board, until twenty rocks and two hotspots fall after the eighth stone.", "Five in a row on an open board, until twenty rocks and two hotspots fall after the eighth stone."],
-      "origin": ["Our own game, not a version of a published one. Chosen from the same playtest as Scattered Rocks: over sixty games between two equal bots it went 23 to 21 with sixteen drawn, the closest to even of every board tried.", "Our own game, not a version of a published one. Chosen from the same playtest as Scattered Rocks: over sixty games between two equal bots it went 23 to 21 with sixteen drawn, the closest to even of every board tried."],
+      "label": ["Caída de rocas", "Rockfall"],
+      "tagline": ["Cinco en línea en un tablero abierto, hasta que veinte rocas y dos casillas ardientes caen después de la octava piedra.", "Five in a row on an open board, until twenty rocks and two hotspots fall after the eighth stone."],
+      "origin": ["Un juego propio, no una versión de uno publicado. Elegido en la misma prueba de juego que Rocas dispersas: en sesenta partidas entre dos bots iguales terminó 23 a 21 con dieciséis tablas, el más parejo de todos los tableros probados.", "Our own game, not a version of a published one. Chosen from the same playtest as Scattered Rocks: over sixty games between two equal bots it went 23 to 21 with sixteen drawn, the closest to even of every board tried."],
       "rules": [
-        ["Five in a row wins, and the board starts empty.", "Five in a row wins, and the board starts empty."],
-        ["When the eighth stone has been played, twenty rocks and two hotspots fall onto the board, laid from the game's seed.", "When the eighth stone has been played, twenty rocks and two hotspots fall onto the board, laid from the game's seed."],
-        ["A rock or hotspot that falls on a stone is lost: the stone stays. A hotspot that would finish a five by itself is lost too, so the fall never decides a game.", "A rock or hotspot that falls on a stone is lost: the stone stays. A hotspot that would finish a five by itself is lost too, so the fall never decides a game."],
-        ["A rock is a point no stone may be played on and no line runs through. A hotspot counts as a stone of either colour, so a line of either colour may run through it.", "A rock is a point no stone may be played on and no line runs through. A hotspot counts as a stone of either colour, so a line of either colour may run through it."]
+        ["Gana quien haga cinco en línea, y el tablero empieza vacío.", "Five in a row wins, and the board starts empty."],
+        ["Cuando se ha jugado la octava piedra, caen sobre el tablero veinte rocas y dos casillas ardientes, colocadas a partir de la semilla de la partida.", "When the eighth stone has been played, twenty rocks and two hotspots fall onto the board, laid from the game's seed."],
+        ["Una roca o casilla ardiente que cae sobre una piedra se pierde: la piedra se queda. Una casilla ardiente que completaría un cinco por sí sola también se pierde, así que la caída nunca decide una partida.", "A rock or hotspot that falls on a stone is lost: the stone stays. A hotspot that would finish a five by itself is lost too, so the fall never decides a game."],
+        ["Una roca es un punto en el que no se puede jugar ninguna piedra y por el que no pasa ninguna línea. Una casilla ardiente cuenta como una piedra de cualquiera de los dos colores, así que una línea de cualquiera de los dos colores puede pasar por ella.", "A rock is a point no stone may be played on and no line runs through. A hotspot counts as a stone of either colour, so a line of either colour may run through it."]
       ],
-      "board": ["15×15 only: the board the rocks were tried on. A line built early may be cut by the fall, so the first eight stones are about room as much as shape.", "15×15 only: the board the rocks were tried on. A line built early may be cut by the fall, so the first eight stones are about room as much as shape."],
-      "ask": "Awaiting translation."
+      "board": ["Solo 15×15: el tablero en el que se probaron las rocas. Una línea construida pronto puede quedar cortada por la caída, así que las primeras ocho piedras tratan tanto del espacio como de la forma.", "15×15 only: the board the rocks were tried on. A line built early may be cut by the fall, so the first eight stones are about room as much as shape."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dominoFive": {
-      "label": ["Domino Five", "Domino Five"],
-      "tagline": ["Gomoku with dominoes: every piece is two stones, and not always yours.", "Gomoku with dominoes: every piece is two stones, and not always yours."],
-      "origin": ["Our own game. Both players draw the same random run of dominoes and can see what is coming.", "Our own game. Both players draw the same random run of dominoes and can see what is coming."],
+      "label": ["Cinco dominó", "Domino Five"],
+      "tagline": ["Gomoku con dominós: cada pieza son dos piedras, y no siempre suyas.", "Gomoku with dominoes: every piece is two stones, and not always yours."],
+      "origin": ["Un juego propio. Ambos jugadores sacan la misma serie aleatoria de dominós y pueden ver lo que viene.", "Our own game. Both players draw the same random run of dominoes and can see what is coming."],
       "rules": [
-        ["Each turn you must lay the next domino in the queue: two stones side by side, black-black, white-white, black-white or white-black. Turn it any way you like.", "Each turn you must lay the next domino in the queue: two stones side by side, black-black, white-white, black-white or white-black. Turn it any way you like."],
-        ["Both players draw from the same queue, so your fifth piece is your opponent's fifth piece. The next three are shown to both.", "Both players draw from the same queue, so your fifth piece is your opponent's fifth piece. The next three are shown to both."],
-        ["Five in a row wins for its colour, whoever laid the stones. A domino that completes both colours at once is a draw.", "Five in a row wins for its colour, whoever laid the stones. A domino that completes both colours at once is a draw."],
-        ["If no domino fits anywhere, the turn passes; two passes in a row end the game as a draw.", "If no domino fits anywhere, the turn passes; two passes in a row end the game as a draw."]
+        ["En cada turno debe colocar el siguiente dominó de la cola: dos piedras una al lado de otra, negra-negra, blanca-blanca, negra-blanca o blanca-negra. Gírelo como quiera.", "Each turn you must lay the next domino in the queue: two stones side by side, black-black, white-white, black-white or white-black. Turn it any way you like."],
+        ["Ambos jugadores sacan de la misma cola, así que su quinta pieza es la quinta pieza de su oponente. Los tres siguientes se muestran a ambos.", "Both players draw from the same queue, so your fifth piece is your opponent's fifth piece. The next three are shown to both."],
+        ["Cinco en línea gana para su color, la haya colocado quien la haya colocado. Un dominó que completa ambos colores a la vez son tablas.", "Five in a row wins for its colour, whoever laid the stones. A domino that completes both colours at once is a draw."],
+        ["Si ningún dominó cabe en ninguna parte, se pasa el turno; dos pases seguidos terminan la partida en tablas.", "If no domino fits anywhere, the turn passes; two passes in a row end the game as a draw."]
       ],
-      "board": ["15×15 by default; 13×13 for a sharper game, 19×19 for a long one.", "15×15 by default; 13×13 for a sharper game, 19×19 for a long one."],
-      "ask": "Awaiting translation."
+      "board": ["15×15 por defecto; 13×13 para una partida más reñida, 19×19 para una larga.", "15×15 by default; 13×13 for a sharper game, 19×19 for a long one."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "blockFive": {
-      "label": ["Block Five", "Block Five"],
-      "tagline": ["Gomoku with falling-block pieces: four stones each, two of each colour.", "Gomoku with falling-block pieces: four stones each, two of each colour."],
-      "origin": ["Our own game. The seven four-square shapes, coloured two and two, in a queue both players share.", "Our own game. The seven four-square shapes, coloured two and two, in a queue both players share."],
+      "label": ["Cinco bloqueado", "Block Five"],
+      "tagline": ["Gomoku con piezas de bloques que caen: cuatro piedras cada una, dos de cada color.", "Gomoku with falling-block pieces: four stones each, two of each colour."],
+      "origin": ["Un juego propio. Las siete formas de cuatro cuadrados, coloreadas dos y dos, en una cola que comparten ambos jugadores.", "Our own game. The seven four-square shapes, coloured two and two, in a queue both players share."],
       "rules": [
-        ["Each turn you lay the next piece in the queue: one of the seven four-square shapes, holding two black and two white stones. Rotate or flip it as you like.", "Each turn you lay the next piece in the queue: one of the seven four-square shapes, holding two black and two white stones. Rotate or flip it as you like."],
-        ["Both players draw from the same queue, and the next three pieces are shown to both, as in a two-player falling-block match.", "Both players draw from the same queue, and the next three pieces are shown to both, as in a two-player falling-block match."],
-        ["Instead of a piece you may lay a single stone of your own colour to fill a gap. Each player has six singles for the whole game.", "Instead of a piece you may lay a single stone of your own colour to fill a gap. Each player has six singles for the whole game."],
-        ["Five in a row wins for its colour, whoever laid it. Both colours at once is a draw. If nothing fits and no singles remain, the turn passes; two passes in a row is a draw.", "Five in a row wins for its colour, whoever laid it. Both colours at once is a draw. If nothing fits and no singles remain, the turn passes; two passes in a row is a draw."]
+        ["En cada turno coloca la siguiente pieza de la cola: una de las siete formas de cuatro cuadrados, con dos piedras negras y dos blancas. Gírela o voltéela como quiera.", "Each turn you lay the next piece in the queue: one of the seven four-square shapes, holding two black and two white stones. Rotate or flip it as you like."],
+        ["Ambos jugadores sacan de la misma cola, y las tres piezas siguientes se muestran a ambos, como en una partida de bloques que caen para dos jugadores.", "Both players draw from the same queue, and the next three pieces are shown to both, as in a two-player falling-block match."],
+        ["En lugar de una pieza puede colocar una sola piedra de su propio color para llenar un hueco. Cada jugador tiene seis sueltas para toda la partida.", "Instead of a piece you may lay a single stone of your own colour to fill a gap. Each player has six singles for the whole game."],
+        ["Cinco en línea gana para su color, la haya colocado quien la haya colocado. Ambos colores a la vez son tablas. Si nada cabe y no quedan sueltas, se pasa el turno; dos pases seguidos son tablas.", "Five in a row wins for its colour, whoever laid it. Both colours at once is a draw. If nothing fits and no singles remain, the turn passes; two passes in a row is a draw."]
       ],
-      "board": ["15×15 by default; 19×19 gives the shapes room.", "15×15 by default; 19×19 gives the shapes room."],
-      "ask": "Awaiting translation."
+      "board": ["15×15 por defecto; 19×19 da espacio a las formas.", "15×15 by default; 19×19 gives the shapes room."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "twistFive": {
-      "label": ["Twist Five", "Twist Five"],
-      "tagline": ["Place a stone, then turn one quarter of the board. Five wins.", "Place a stone, then turn one quarter of the board. Five wins."],
-      "origin": ["Our version of the quadrant-rotation game, on four 3×3 quadrants.", "Our version of the quadrant-rotation game, on four 3×3 quadrants."],
+      "label": ["Cinco con giro", "Twist Five"],
+      "tagline": ["Coloque una piedra y luego gire una cuarta parte del tablero. Cinco gana.", "Place a stone, then turn one quarter of the board. Five wins."],
+      "origin": ["Nuestra versión del juego de rotación de cuadrantes, con cuatro cuadrantes de 3×3.", "Our version of the quadrant-rotation game, on four 3×3 quadrants."],
       "rules": [
-        ["A move is two parts: place a stone anywhere, then turn any one of the four 3×3 quadrants a quarter, either way.", "A move is two parts: place a stone anywhere, then turn any one of the four 3×3 quadrants a quarter, either way."],
-        ["Five in a row, anywhere on the board and for either colour, ends the game after the turn. Five made by placing alone wins at once.", "Five in a row, anywhere on the board and for either colour, ends the game after the turn. Five made by placing alone wins at once."],
-        ["If the turn makes five for both colours, the game is a draw.", "If the turn makes five for both colours, the game is a draw."],
-        ["A full board with no five, after its last turn, is a draw.", "A full board with no five, after its last turn, is a draw."]
+        ["Una jugada tiene dos partes: coloque una piedra en cualquier lugar y luego gire cualquiera de los cuatro cuadrantes de 3×3 un cuarto de vuelta, en cualquier sentido.", "A move is two parts: place a stone anywhere, then turn any one of the four 3×3 quadrants a quarter, either way."],
+        ["Cinco en línea, en cualquier parte del tablero y de cualquiera de los dos colores, termina la partida después del giro. Un cinco hecho solo con la colocación gana de inmediato.", "Five in a row, anywhere on the board and for either colour, ends the game after the turn. Five made by placing alone wins at once."],
+        ["Si el giro forma cinco para ambos colores, la partida termina en tablas.", "If the turn makes five for both colours, the game is a draw."],
+        ["Un tablero lleno sin cinco, después de su último turno, termina en tablas.", "A full board with no five, after its last turn, is a draw."]
       ],
-      "board": ["6×6, divided into four quadrants.", "6×6, divided into four quadrants."],
-      "ask": "Awaiting translation."
+      "board": ["6×6, dividido en cuatro cuadrantes.", "6×6, divided into four quadrants."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "twistFour": {
-      "label": ["Twist Four", "Twist Four"],
-      "tagline": ["The small twist game: four 2×2 quadrants, four in a row.", "The small twist game: four 2×2 quadrants, four in a row."],
-      "origin": ["Our own smaller board for the rotation mechanic.", "Our own smaller board for the rotation mechanic."],
+      "label": ["Cuatro con giro", "Twist Four"],
+      "tagline": ["El juego de giro pequeño: cuatro cuadrantes de 2×2, cuatro en línea.", "The small twist game: four 2×2 quadrants, four in a row."],
+      "origin": ["Nuestro tablero más pequeño para la mecánica de rotación.", "Our own smaller board for the rotation mechanic."],
       "rules": [
-        ["Place a stone, then turn any one of the four 2×2 quadrants a quarter.", "Place a stone, then turn any one of the four 2×2 quadrants a quarter."],
-        ["Four in a row, anywhere and for either colour, wins after the turn.", "Four in a row, anywhere and for either colour, wins after the turn."],
-        ["Four for both at once is a draw, and so is a full board.", "Four for both at once is a draw, and so is a full board."]
+        ["Coloque una piedra y luego gire cualquiera de los cuatro cuadrantes de 2×2 un cuarto de vuelta.", "Place a stone, then turn any one of the four 2×2 quadrants a quarter."],
+        ["Cuatro en línea, en cualquier parte y de cualquiera de los dos colores, gana después del giro.", "Four in a row, anywhere and for either colour, wins after the turn."],
+        ["Cuatro para ambos a la vez son tablas, y también lo es un tablero lleno.", "Four for both at once is a draw, and so is a full board."]
       ],
-      "board": ["4×4. Fast and surprisingly sharp.", "4×4. Fast and surprisingly sharp."],
-      "ask": "Awaiting translation."
+      "board": ["4×4. Rápido y sorprendentemente reñido.", "4×4. Fast and surprisingly sharp."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

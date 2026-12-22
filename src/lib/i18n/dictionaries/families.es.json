@@ -1,86 +1,86 @@
 {
   "families": {
     "five-in-a-row": {
-      "blurb": ["The classic and its tournament forms. Start with Gomoku; the rest tighten the rules.", "The classic and its tournament forms. Start with Gomoku; the rest tighten the rules."],
-      "ask": "Awaiting translation."
+      "blurb": ["El clásico y sus formas de torneo. Empiece por el Gomoku; los demás endurecen las reglas.", "The classic and its tournament forms. Start with Gomoku; the rest tighten the rules."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "drops": {
-      "blurb": ["Stones fall to the bottom of their column. Quick, and good on a phone.", "Stones fall to the bottom of their column. Quick, and good on a phone."],
-      "ask": "Awaiting translation."
+      "blurb": ["Las piedras caen hasta el fondo de su columna. Rápido, y bueno en el teléfono.", "Stones fall to the bottom of their column. Quick, and good on a phone."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "flips": {
-      "blurb": ["Nothing is yours until the end. Bracket a run of the other colour and it turns, or take a pair off the board.", "Nothing is yours until the end. Bracket a run of the other colour and it turns, or take a pair off the board."],
-      "ask": "Awaiting translation."
+      "blurb": ["Nada es suyo hasta el final. Encierre una línea del otro color y se voltea, o retire un par del tablero.", "Nothing is yours until the end. Bracket a run of the other colour and it turns, or take a pair off the board."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "strange-boards": {
-      "blurb": ["Boards that do not behave: edges that join, rocks in the way from the start or falling part way through, pieces laid from a queue, and quarters that turn.", "Boards that do not behave: edges that join, rocks in the way from the start or falling part way through, pieces laid from a queue, and quarters that turn."],
-      "ask": "Awaiting translation."
+      "blurb": ["Tableros que no se comportan: bordes que se unen, rocas en el camino desde el principio o que caen a mitad de partida, piezas colocadas desde una cola y cuartos que giran.", "Boards that do not behave: edges that join, rocks in the way from the start or falling part way through, pieces laid from a queue, and quarters that turn."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "checkers": {
-      "blurb": ["No lines, no queue, no board full of stones. Jump the other side's pieces off, or be left with no move at all.", "No lines, no queue, no board full of stones. Jump the other side's pieces off, or be left with no move at all."],
-      "ask": "Awaiting translation."
+      "blurb": ["Sin líneas, sin cola, sin un tablero lleno de piedras. Salte las piezas del otro bando fuera del tablero, o quédese sin ninguna jugada.", "No lines, no queue, no board full of stones. Jump the other side's pieces off, or be left with no move at all."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "territory": {
-      "blurb": ["No lines to make. Win by where you stand when it ends: surround more of the board than the other side, join your own men or your two edges, reach the far side first, or leave the other side nowhere to go.", "No lines to make. Win by where you stand when it ends: surround more of the board than the other side, join your own men or your two edges, reach the far side first, or leave the other side nowhere to go."],
-      "ask": "Awaiting translation."
+      "blurb": ["Sin líneas que hacer. Se gana por dónde se está cuando termina: rodee más parte del tablero que el otro bando, una sus propias fichas o sus dos bordes, llegue primero al lado opuesto, o deje al otro bando sin adónde ir.", "No lines to make. Win by where you stand when it ends: surround more of the board than the other side, join your own men or your two edges, reach the far side first, or leave the other side nowhere to go."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "small-boards": {
-      "blurb": ["Games you can read to the end, games where the trick is what you must not do, and Nine Men's Morris, where men are laid, moved and taken.", "Games you can read to the end, games where the trick is what you must not do, and Nine Men's Morris, where men are laid, moved and taken."],
-      "ask": "Awaiting translation."
+      "blurb": ["Juegos que se pueden leer hasta el final, juegos en los que el truco es lo que no se debe hacer, y el Molino, donde las fichas se colocan, se mueven y se capturan.", "Games you can read to the end, games where the trick is what you must not do, and Nine Men's Morris, where men are laid, moved and taken."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "numbers": {
-      "blurb": ["Puzzles for one: a grid or a board, a few givens, and an answer to work out. Solve it on your own, against the clock.", "Puzzles for one: a grid or a board, a few givens, and an answer to work out. Solve it on your own, against the clock."],
-      "ask": "Awaiting translation."
+      "blurb": ["Puzles para una persona: una cuadrícula o un tablero, unos pocos datos iniciales y una respuesta por hallar. Resuélvalo por su cuenta, contra el reloj.", "Puzzles for one: a grid or a board, a few givens, and an answer to work out. Solve it on your own, against the clock."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "logic": {
-      "blurb": ["Puzzles for one to reason out: bridges, pipes, pictures, stones, marbles, mahjong tiles and a cube to turn.", "Puzzles for one to reason out: bridges, pipes, pictures, stones, marbles, mahjong tiles and a cube to turn."],
-      "ask": "Awaiting translation."
+      "blurb": ["Puzles para una persona que se resuelven razonando: puentes, tuberías, dibujos, piedras, canicas, fichas de mahjong y un cubo que girar.", "Puzzles for one to reason out: bridges, pipes, pictures, stones, marbles, mahjong tiles and a cube to turn."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "pencil": {
-      "blurb": ["Puzzles for one to work out with a pencil: cut a grid into rectangles, light every square, draw one loop, shade the repeats, add up the runs, number the regions, clear the mines and draw one line through every square.", "Puzzles for one to work out with a pencil: cut a grid into rectangles, light every square, draw one loop, shade the repeats, add up the runs, number the regions, clear the mines and draw one line through every square."],
-      "ask": "Awaiting translation."
+      "blurb": ["Puzles para una persona que se resuelven con lápiz: corte una cuadrícula en rectángulos, ilumine cada casilla, dibuje un bucle, sombree los repetidos, sume los tramos, numere las regiones, despeje las minas y dibuje una línea por cada casilla.", "Puzzles for one to work out with a pencil: cut a grid into rectangles, light every square, draw one loop, shade the repeats, add up the runs, number the regions, clear the mines and draw one line through every square."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "cards": {
-      "blurb": ["Games with a deck of cards, drawn by us: Solitaire, FreeCell and Spider for one, and the family card games round one device, with a computer in any empty seat.", "Games with a deck of cards, drawn by us: Solitaire, FreeCell and Spider for one, and the family card games round one device, with a computer in any empty seat."],
-      "ask": "Awaiting translation."
+      "blurb": ["Juegos con una baraja de cartas, dibujada por nosotros: Solitario, FreeCell y Araña para una persona, y los juegos de cartas familiares en un solo dispositivo, con un bot en cualquier asiento vacío.", "Games with a deck of cards, drawn by us: Solitaire, FreeCell and Spider for one, and the family card games round one device, with a computer in any empty seat."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "table-cards": {
-      "blurb": ["Card games for a table, played a card at a time with a computer in any empty seat: take none of the hearts, bid the tricks you will take, peg your way to 121 at cribbage, turn your cards over at War, or match the colour or the number to be first out of cards at Hitotsu.", "Card games for a table, played a card at a time with a computer in any empty seat: take none of the hearts, bid the tricks you will take, peg your way to 121 at cribbage, turn your cards over at War, or match the colour or the number to be first out of cards at Hitotsu."],
-      "ask": "Awaiting translation."
+      "blurb": ["Juegos de cartas para una mesa, jugados carta a carta con un bot en cualquier asiento vacío: no se lleve ningún corazón, apueste las bazas que hará, anote hasta 121 en el Cribbage, dé la vuelta a sus cartas en la Guerra, o iguale el color o el número para quedarse primero sin cartas en Hitotsu.", "Card games for a table, played a card at a time with a computer in any empty seat: take none of the hearts, bid the tricks you will take, peg your way to 121 at cribbage, turn your cards over at War, or match the colour or the number to be first out of cards at Hitotsu."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "tables": {
-      "blurb": ["Backgammon and the games played on its board: race fifteen checkers home and hit the other side's blots, with the doubling cube for a match. Four checkers back, all on one point, three each, off the bar, played to lose, or the Roman game with three dice.", "Backgammon and the games played on its board: race fifteen checkers home and hit the other side's blots, with the doubling cube for a match. Four checkers back, all on one point, three each, off the bar, played to lose, or the Roman game with three dice."],
-      "ask": "Awaiting translation."
+      "blurb": ["El Backgammon y los juegos que se juegan en su tablero: lleve quince fichas a casa y golpee las fichas solas del otro bando, con el cubo de doblaje para un match. Cuatro fichas atrás, todas en una punta, tres cada uno, fuera de la barra, jugado a perder, o el juego romano con tres dados.", "Backgammon and the games played on its board: race fifteen checkers home and hit the other side's blots, with the doubling cube for a match. Four checkers back, all on one point, three each, off the bar, played to lose, or the Roman game with three dice."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dice": {
-      "blurb": ["Games the dice decide: roll, hold the ones you want and score what they make, press your luck, bid on what is under everybody's cup, pass counters round the table, or race your pawns home by what they show.", "Games the dice decide: roll, hold the ones you want and score what they make, press your luck, bid on what is under everybody's cup, pass counters round the table, or race your pawns home by what they show."],
-      "ask": "Awaiting translation."
+      "blurb": ["Juegos que deciden los dados: tire, guarde los que quiera y anote lo que formen, tiente a la suerte, apueste sobre lo que hay bajo el cubilete de cada uno, pase fichas por la mesa o lleve sus peones a casa según lo que muestren.", "Games the dice decide: roll, hold the ones you want and score what they make, press your luck, bid on what is under everybody's cup, pass counters round the table, or race your pawns home by what they show."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "party": {
-      "blurb": ["Games for a group round one phone or tablet. Take your turn, then pass it on: sow seeds, conquer the world, lay dominoes, or hide your army from the player beside you.", "Games for a group round one phone or tablet. Take your turn, then pass it on: sow seeds, conquer the world, lay dominoes, or hide your army from the player beside you."],
-      "ask": "Awaiting translation."
+      "blurb": ["Juegos para un grupo en torno a un teléfono o una tableta. Juegue su turno y páselo: siembre semillas, conquiste el mundo, coloque dominós o esconda su ejército del jugador de al lado.", "Games for a group round one phone or tablet. Take your turn, then pass it on: sow seeds, conquer the world, lay dominoes, or hide your army from the player beside you."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "word-games": {
-      "blurb": ["Games made of letters: a hidden word to find in six guesses, in English, French, German or kana, a crossword to build from your own tiles, six words to swap into a lattice, a word to add letters to without finishing it, a country to name from its shape, flag or capital, and seven letters in a hive to make words from.", "Games made of letters: a hidden word to find in six guesses, in English, French, German or kana, a crossword to build from your own tiles, six words to swap into a lattice, a word to add letters to without finishing it, a country to name from its shape, flag or capital, and seven letters in a hive to make words from."],
-      "ask": "Awaiting translation."
+      "blurb": ["Juegos hechos de letras: una palabra oculta que encontrar en seis intentos, en inglés, francés, alemán o kana, un crucigrama que armar con sus propias fichas, seis palabras que intercambiar en una retícula, una palabra a la que añadir letras sin terminarla, un país que nombrar por su forma, bandera o capital, y siete letras en una colmena para formar palabras.", "Games made of letters: a hidden word to find in six guesses, in English, French, German or kana, a crossword to build from your own tiles, six words to swap into a lattice, a word to add letters to without finishing it, a country to name from its shape, flag or capital, and seven letters in a hive to make words from."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "karakuri": {
-      "blurb": ["Small games for a finger, a minute or two a level. Slide a block out, pour the colours apart, unscrew the plates, pull the pins in the right order, cut the right rope, draw a shelter, stretch an arm round the pegs, or choose the right tool for the job. Played alone, never rated, nothing to sign up for.", "Small games for a finger, a minute or two a level. Slide a block out, pour the colours apart, unscrew the plates, pull the pins in the right order, cut the right rope, draw a shelter, stretch an arm round the pegs, or choose the right tool for the job. Played alone, never rated, nothing to sign up for."],
-      "ask": "Awaiting translation."
+      "blurb": ["Juegos pequeños para un dedo, uno o dos minutos por nivel. Deslice un bloque para sacarlo, separe los colores vertiéndolos, desatornille las placas, saque los alfileres en el orden correcto, corte la cuerda correcta, dibuje un refugio, estire un brazo alrededor de las clavijas o elija la herramienta adecuada para el trabajo. Se juega en solitario, nunca con valoración, y sin nada a lo que registrarse.", "Small games for a finger, a minute or two a level. Slide a block out, pour the colours apart, unscrew the plates, pull the pins in the right order, cut the right rope, draw a shelter, stretch an arm round the pegs, or choose the right tool for the job. Played alone, never rated, nothing to sign up for."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "houseki": {
-      "blurb": ["Gem and stone puzzles for one, a level at a time. Cycle a falling column of three, turn a pair into chains, take groups of stones, swap neighbours, set a magnetic block down on a floor that pulls, or lay three shapes on a board and clear full lines. Fifty or more graded levels in each, with lessons and a Daily, played alone. A level won earns points.", "Gem and stone puzzles for one, a level at a time. Cycle a falling column of three, turn a pair into chains, take groups of stones, swap neighbours, set a magnetic block down on a floor that pulls, or lay three shapes on a board and clear full lines. Fifty or more graded levels in each, with lessons and a Daily, played alone. A level won earns points."],
-      "ask": "Awaiting translation."
+      "blurb": ["Puzles de gemas y piedras para una persona, un nivel cada vez. Haga rotar una columna de tres que cae, convierta una pareja en cadenas, tome grupos de piedras, intercambie las vecinas, ponga un bloque magnético sobre un suelo que atrae, o coloque tres formas en un tablero y borre líneas completas. Cincuenta o más niveles graduados en cada uno, con lecciones y un reto diario, en solitario. Un nivel ganado da puntos.", "Gem and stone puzzles for one, a level at a time. Cycle a falling column of three, turn a pair into chains, take groups of stones, swap neighbours, set a magnetic block down on a floor that pulls, or lay three shapes on a board and clear full lines. Fifty or more graded levels in each, with lessons and a Daily, played alone. A level won earns points."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "alsoListed": {
     "chineseCheckers/checkers": {
-      "why": ["Checkers by name only: nothing is taken and nothing is crowned — you are racing your ten pieces to the far point of the star.", "Checkers by name only: nothing is taken and nothing is crowned — you are racing your ten pieces to the far point of the star."],
-      "ask": "Awaiting translation."
+      "why": ["Damas solo de nombre: no se captura nada ni se corona nada; usted corre con sus diez piezas hacia la punta opuesta de la estrella.", "Checkers by name only: nothing is taken and nothing is crowned — you are racing your ten pieces to the far point of the star."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "chineseCheckers/party": {
-      "why": ["Pass and play for up to six: two, three, four or six players round one device, each racing ten pieces across the star.", "Pass and play for up to six: two, three, four or six players round one device, each racing ten pieces across the star."],
-      "ask": "Awaiting translation."
+      "why": ["Pasar y jugar para hasta seis: dos, tres, cuatro o seis jugadores en un solo dispositivo, cada uno llevando diez piezas por la estrella.", "Pass and play for up to six: two, three, four or six players round one device, each racing ten pieces across the star."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

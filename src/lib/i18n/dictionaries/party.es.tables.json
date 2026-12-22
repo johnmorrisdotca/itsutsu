@@ -3,549 +3,549 @@
     "tables": {
       "hitotsuHouse": {
         "stacking": {
-          "legend": ["Stacking draw cards", "Stacking draw cards"],
+          "legend": ["Cartas de robar acumulables", "Stacking draw cards"],
           "names": {
-            "off": ["Off", "Off"],
-            "same": ["Same card", "Same card"],
-            "any": ["Any draw card", "Any draw card"]
+            "off": ["Desactivado", "Off"],
+            "same": ["La misma carta", "Same card"],
+            "any": ["Cualquier carta de robar", "Any draw card"]
           },
           "lines": {
-            "off": ["A draw card is taken at once.", "A draw card is taken at once."],
-            "same": ["+2 on +2, +4 on +4: the next takes the total.", "+2 on +2, +4 on +4: the next takes the total."],
-            "any": ["Progressive: any draw card on any.", "Progressive: any draw card on any."]
+            "off": ["Una carta de robar se roba de inmediato.", "A draw card is taken at once."],
+            "same": ["+2 sobre +2, +4 sobre +4: el siguiente roba el total.", "+2 on +2, +4 on +4: the next takes the total."],
+            "any": ["Progresivo: cualquier carta de robar sobre cualquier otra.", "Progressive: any draw card on any."]
           }
         },
         "jumpIn": {
-          "legend": ["Jump-in", "Jump-in"],
-          "on": ["Play an identical card out of turn.", "Play an identical card out of turn."],
-          "off": ["Nobody plays out of turn.", "Nobody plays out of turn."],
-          "people": ["Played with one person and computers.", "Played with one person and computers."]
+          "legend": ["Intervención", "Jump-in"],
+          "on": ["Se juega una carta idéntica fuera de turno.", "Play an identical card out of turn."],
+          "off": ["Nadie juega fuera de turno.", "Nobody plays out of turn."],
+          "people": ["Se juega con una persona y bots.", "Played with one person and computers."]
         },
         "sevenZero": {
-          "legend": ["Sevens and zeros", "Sevens and zeros"],
-          "on": ["A 7 swaps hands; a 0 passes every hand on.", "A 7 swaps hands; a 0 passes every hand on."],
-          "off": ["Sevens and zeros are plain numbers.", "Sevens and zeros are plain numbers."]
+          "legend": ["Sietes y ceros", "Sevens and zeros"],
+          "on": ["Un 7 intercambia las manos; un 0 pasa todas las manos al siguiente.", "A 7 swaps hands; a 0 passes every hand on."],
+          "off": ["Los sietes y los ceros son números normales.", "Sevens and zeros are plain numbers."]
         },
         "drawToMatch": {
-          "legend": ["Drawing", "Drawing"],
-          "on": ["Draw until a card goes.", "Draw until a card goes."],
-          "off": ["Draw one card.", "Draw one card."]
+          "legend": ["Robar cartas", "Drawing"],
+          "on": ["Se roban cartas hasta que una sirva.", "Draw until a card goes."],
+          "off": ["Se roba una carta.", "Draw one card."]
         },
         "wildFour": {
-          "legend": ["Wild Draw Four", "Wild Draw Four"],
+          "legend": ["Comodín +4", "Wild Draw Four"],
           "names": {
-            "challenge": ["May be challenged", "May be challenged"],
-            "strict": ["No bluffing", "No bluffing"]
+            "challenge": ["Se puede desafiar", "May be challenged"],
+            "strict": ["Sin faroles", "No bluffing"]
           },
           "lines": {
-            "challenge": ["Play it any time; the next player may challenge.", "Play it any time; the next player may challenge."],
-            "strict": ["Only with nothing of the colour; no challenge.", "Only with nothing of the colour; no challenge."]
+            "challenge": ["Se juega en cualquier momento; el siguiente jugador puede desafiar.", "Play it any time; the next player may challenge."],
+            "strict": ["Solo sin ninguna carta del color; no se puede desafiar.", "Only with nothing of the colour; no challenge."]
           }
         }
       },
       "hitotsu": {
-        "lead": ["Hitotsu for two to eight round one phone or tablet, with a computer in any seat — or choose Several devices, and each plays on their own. Match the colour or the number, and call Hitotsu! with one card left. Nothing here is rated.", "Hitotsu for two to eight round one phone or tablet, with a computer in any seat — or choose Several devices, and each plays on their own. Match the colour or the number, and call Hitotsu! with one card left. Nothing here is rated."],
-        "mode": ["Which game?", "Which game?"],
-        "classic": ["Classic", "Classic"],
-        "classicLine": ["Seven cards each, to 500, the published rules.", "Seven cards each, to 500, the published rules."],
-        "party": ["Party", "Party"],
-        "partyLine": ["Five cards each, one hand, and the party rules on.", "Five cards each, one hand, and the party rules on."],
-        "howMany": ["How many are playing?", "How many are playing?"],
-        "length": ["How long", "How long"],
-        "oneHand": ["One hand", "One hand"],
-        "to": ["To {0}", "To {0}"],
-        "seats": ["Who sits where", "Who sits where"],
-        "house": ["House rules", "House rules"],
-        "on": ["On", "On"],
-        "off": ["Off", "Off"],
-        "start": ["Start", "Start"],
-        "computer": ["Computer", "Computer"],
-        "onePerson": ["Every table needs a person: at least one seat is yours.", "Every table needs a person: at least one seat is yours."],
-        "kept": ["Kept in this browser: leave and come back, and it is here.", "Kept in this browser: leave and come back, and it is here."],
-        "yourHand": ["Your hand", "Your hand"],
-        "handOf": ["{0}'s hand", "{0}'s hand"],
-        "passTo": ["Pass the device to {0}", "Pass the device to {0}"],
-        "passNote": ["Nobody's cards are shown until they have it.", "Nobody's cards are shown until they have it."],
-        "ready": ["I am {0}: show my cards", "I am {0}: show my cards"],
-        "thinking": ["{0} is thinking…", "{0} is thinking…"],
-        "toPlay": ["{0} to play", "{0} to play"],
-        "follow": ["{0} to follow", "{0} to follow"],
+        "lead": ["Hitotsu para dos a ocho personas en torno a un solo teléfono o tableta, con un bot en el lugar que quiera, o elija “Varios dispositivos” y cada uno juega en el suyo. Iguale el color o el número y diga ¡Hitotsu! cuando le quede una carta. Nada de esto cuenta para la valoración.", "Hitotsu for two to eight round one phone or tablet, with a computer in any seat — or choose Several devices, and each plays on their own. Match the colour or the number, and call Hitotsu! with one card left. Nothing here is rated."],
+        "mode": ["¿Qué modo de juego?", "Which game?"],
+        "classic": ["Clásico", "Classic"],
+        "classicLine": ["Siete cartas cada uno, hasta 500, las reglas publicadas.", "Seven cards each, to 500, the published rules."],
+        "party": ["Fiesta", "Party"],
+        "partyLine": ["Cinco cartas cada uno, una mano y con las reglas de fiesta activadas.", "Five cards each, one hand, and the party rules on."],
+        "howMany": ["¿Cuántas personas juegan?", "How many are playing?"],
+        "length": ["Duración", "How long"],
+        "oneHand": ["Una mano", "One hand"],
+        "to": ["Hasta {0}", "To {0}"],
+        "seats": ["Quién se sienta dónde", "Who sits where"],
+        "house": ["Reglas de la casa", "House rules"],
+        "on": ["Activado", "On"],
+        "off": ["Desactivado", "Off"],
+        "start": ["Empezar", "Start"],
+        "computer": ["Bot", "Computer"],
+        "onePerson": ["Toda mesa necesita una persona: al menos un lugar es suyo.", "Every table needs a person: at least one seat is yours."],
+        "kept": ["Guardada en este navegador: puede salir y volver, y seguirá aquí.", "Kept in this browser: leave and come back, and it is here."],
+        "yourHand": ["Su mano", "Your hand"],
+        "handOf": ["Mano de {0}", "{0}'s hand"],
+        "passTo": ["Pase el dispositivo a {0}", "Pass the device to {0}"],
+        "passNote": ["Nadie ve sus cartas hasta que tenga el dispositivo.", "Nobody's cards are shown until they have it."],
+        "ready": ["Soy {0}: mostrar mis cartas", "I am {0}: show my cards"],
+        "thinking": ["{0} está pensando…", "{0} is thinking…"],
+        "toPlay": ["Juega {0}", "{0} to play"],
+        "follow": ["Sigue {0}", "{0} to follow"],
         "round": {
           "by": 0,
           "is": {
-            "true": ["Play goes to the left ↻", "Play goes to the left ↻"],
-            "false": ["Play goes to the right ↺", "Play goes to the right ↺"]
+            "true": ["El juego va hacia la izquierda ↻", "Play goes to the left ↻"],
+            "false": ["El juego va hacia la derecha ↺", "Play goes to the right ↺"]
           },
-          "other": ["Play goes to the left ↻", "Play goes to the left ↻"]
+          "other": ["El juego va hacia la izquierda ↻", "Play goes to the left ↻"]
         },
-        "facing": ["{0} faces +{1}: stack a draw card, or take them.", "{0} faces +{1}: stack a draw card, or take them."],
-        "challengeOpen": ["{0}: take the four, or challenge {1}'s Wild Draw Four.", "{0}: take the four, or challenge {1}'s Wild Draw Four."],
-        "drew": ["{0} drew: play the card drawn if it goes, or keep it.", "{0} drew: play the card drawn if it goes, or keep it."],
+        "facing": ["{0} se enfrenta a +{1}: puede acumular otra carta de robar o robarlas.", "{0} faces +{1}: stack a draw card, or take them."],
+        "challengeOpen": ["{0}: robar las cuatro o desafiar el Comodín +4 de {1}.", "{0}: take the four, or challenge {1}'s Wild Draw Four."],
+        "drew": ["{0} robó una carta: puede jugarla si sirve, o quedársela.", "{0} drew: play the card drawn if it goes, or keep it."],
         "stock": {
           "by": 0,
           "is": {
-            "0": ["No stock", "No stock"]
+            "0": ["Mazo vacío", "No stock"]
           },
-          "other": ["{0} to draw", "{0} to draw"]
+          "other": ["{0} para robar", "{0} to draw"]
         },
-        "play": ["Play", "Play"],
-        "playWhy": ["Choose a card that matches the colour or the number.", "Choose a card that matches the colour or the number."],
-        "notThat": ["That card does not go on this one.", "That card does not go on this one."],
-        "draw": ["Draw", "Draw"],
-        "keep": ["Keep it", "Keep it"],
-        "pass": ["Pass", "Pass"],
-        "take": ["Take {0}", "Take {0}"],
-        "challenge": ["Challenge", "Challenge"],
-        "call": ["Hitotsu!", "Hitotsu!"],
-        "called": ["Hitotsu! called", "Hitotsu! called"],
-        "callHelp": ["Call it before your second-last card goes down, or take two.", "Call it before your second-last card goes down, or take two."],
-        "jumpIn": ["Jump in", "Jump in"],
-        "callColour": ["Call {0}", "Call {0}"],
-        "swapWith": ["Swap with {0}", "Swap with {0}"],
+        "play": ["Jugar", "Play"],
+        "playWhy": ["Elija una carta que coincida en color o número.", "Choose a card that matches the colour or the number."],
+        "notThat": ["Esa carta no se puede poner sobre esta.", "That card does not go on this one."],
+        "draw": ["Robar", "Draw"],
+        "keep": ["Quedársela", "Keep it"],
+        "pass": ["Pasar", "Pass"],
+        "take": ["Robar {0}", "Take {0}"],
+        "challenge": ["Desafiar", "Challenge"],
+        "call": ["¡Hitotsu!", "Hitotsu!"],
+        "called": ["¡Hitotsu! dicho", "Hitotsu! called"],
+        "callHelp": ["Dígalo antes de bajar su penúltima carta, o robe dos.", "Call it before your second-last card goes down, or take two."],
+        "jumpIn": ["Intervenir", "Jump in"],
+        "callColour": ["Elegir {0}", "Choose {0}"],
+        "swapWith": ["Intercambiar con {0}", "Swap with {0}"],
         "cards": {
           "by": 0,
           "is": {
-            "1": ["1 card", "1 card"]
+            "1": ["1 carta", "1 card"]
           },
-          "other": ["{0} cards", "{0} cards"]
+          "other": ["{0} cartas", "{0} cards"]
         },
-        "one": ["Hitotsu!", "Hitotsu!"],
-        "over": ["Game over", "Game over"],
-        "won": ["{0} won.", "{0} won."],
-        "again": ["Play again, same table", "Play again, same table"],
-        "scores": ["Scores", "Scores"],
-        "scoreWords": ["Points, first to the total wins", "Points, first to the total wins"],
-        "handWords": ["One hand: first out wins", "One hand: first out wins"],
-        "about": ["About Hitotsu, its rules and its family", "About Hitotsu, its rules and its family"],
-        "playButton": ["Play →", "Play →"],
-        "card": ["Cards on this device", "Cards on this device"],
-        "idleDetail": ["Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
-        "idleKept": ["This game is kept in this browser. It will be here when you come back.", "This game is kept in this browser. It will be here when you come back."]
+        "one": ["¡Hitotsu!", "Hitotsu!"],
+        "over": ["Fin de la partida", "Game over"],
+        "won": ["{0} ganó.", "{0} won."],
+        "again": ["Jugar otra vez, misma mesa", "Play again, same table"],
+        "scores": ["Puntuaciones", "Scores"],
+        "scoreWords": ["Puntos: gana quien llegue primero al total", "Points, first to the total wins"],
+        "handWords": ["Una mano: gana quien se quede primero sin cartas", "One hand: first out wins"],
+        "about": ["Sobre Hitotsu, sus reglas y su familia", "About Hitotsu, its rules and its family"],
+        "playButton": ["Jugar →", "Play →"],
+        "card": ["Cartas en este dispositivo", "Cards on this device"],
+        "idleDetail": ["No se ha movido nada en esta mesa desde hace un par de minutos. Aquí no hay reloj; la partida simplemente espera.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
+        "idleKept": ["Esta partida se guarda en este navegador. Estará aquí cuando vuelva.", "This game is kept in this browser. It will be here when you come back."]
       },
       "yacht": {
-        "lead": ["Yacht for one to eight round one phone or tablet, with a computer in any seat you like: five dice, three rolls, a sheet of thirteen boxes. Nothing here is rated or kept anywhere but this browser.", "Yacht for one to eight round one phone or tablet, with a computer in any seat you like: five dice, three rolls, a sheet of thirteen boxes. Nothing here is rated or kept anywhere but this browser."],
-        "play": ["Play Yacht", "Play Yacht"],
-        "howMany": ["How many are playing?", "How many are playing?"],
-        "alone": ["Alone: fill the sheet and beat your best.", "Alone: fill the sheet and beat your best."],
-        "seats": ["Who is at the table", "Who is at the table"],
-        "computer": ["Computer", "Computer"],
-        "computerHelp": ["A computer plays this seat, in this browser.", "A computer plays this seat, in this browser."],
-        "roll": ["Roll", "Roll"],
-        "rollFirst": ["Roll the dice", "Roll the dice"],
+        "lead": ["Yacht para una a ocho personas en torno a un solo teléfono o tableta, con un bot en el lugar que quiera: cinco dados, tres tiradas, una hoja de trece casillas. Nada de esto cuenta para la valoración ni se guarda en otro sitio que no sea este navegador.", "Yacht for one to eight round one phone or tablet, with a computer in any seat you like: five dice, three rolls, a sheet of thirteen boxes. Nothing here is rated or kept anywhere but this browser."],
+        "play": ["Jugar Yacht", "Play Yacht"],
+        "howMany": ["¿Cuántas personas juegan?", "How many are playing?"],
+        "alone": ["En solitario: llene la hoja y supere su mejor marca.", "Alone: fill the sheet and beat your best."],
+        "seats": ["Quién está en la mesa", "Who is at the table"],
+        "computer": ["Bot", "Computer"],
+        "computerHelp": ["Un bot juega en este lugar, en este navegador.", "A computer plays this seat, in this browser."],
+        "roll": ["Tirar", "Roll"],
+        "rollFirst": ["Tirar los dados", "Roll the dice"],
         "rollsLeft": {
           "by": 0,
           "is": {
-            "1": ["1 roll left", "1 roll left"]
+            "1": ["Queda 1 tirada", "1 roll left"]
           },
-          "other": ["{0} rolls left", "{0} rolls left"]
+          "other": ["Quedan {0} tiradas", "{0} rolls left"]
         },
-        "noRolls": ["No rolls left: choose a box", "No rolls left: choose a box"],
-        "tapToHold": ["Tap a die to hold it; tap a box to score.", "Tap a die to hold it; tap a box to score."],
-        "tapTray": ["Tap the tray or press Roll to throw.", "Tap the tray or press Roll to throw."],
-        "held": ["Held", "Held"],
+        "noRolls": ["No quedan tiradas: elija una casilla", "No rolls left: choose a box"],
+        "tapToHold": ["Toque un dado para retenerlo; toque una casilla para anotar.", "Tap a die to hold it; tap a box to score."],
+        "tapTray": ["Toque la bandeja o pulse Tirar para lanzar.", "Tap the tray or press Roll to throw."],
+        "held": ["Retenido", "Held"],
         "turn": {
           "by": 1,
           "is": {
-            "0": ["{0} to roll", "{0} to roll"]
+            "0": ["Tira {0}", "{0} to roll"]
           },
-          "other": ["{0}: roll {1} of 3", "{0}: roll {1} of 3"]
+          "other": ["{0}: tirada {1} de 3", "{0}: roll {1} of 3"]
         },
-        "thinking": ["{0} is rolling…", "{0} is rolling…"],
-        "wrote": ["{0} scored {1} for {2}.", "{0} scored {1} for {2}."],
-        "sheet": ["Score sheet", "Score sheet"],
-        "box": ["Box", "Box"],
-        "upper": ["Upper total", "Upper total"],
-        "bonus": ["Bonus (63 or more)", "Bonus (63 or more)"],
+        "thinking": ["{0} está tirando…", "{0} is rolling…"],
+        "wrote": ["{0} anotó {1} en {2}.", "{0} scored {1} for {2}."],
+        "sheet": ["Hoja de puntuación", "Score sheet"],
+        "box": ["Casilla", "Box"],
+        "upper": ["Total superior", "Upper total"],
+        "bonus": ["Bono (63 o más)", "Bonus (63 or more)"],
         "total": ["Total", "Total"],
-        "highestWins": ["Highest total wins.", "Highest total wins."],
-        "wins": ["{0} wins!", "{0} wins!"],
-        "share": ["{0} share the win.", "{0} share the win."],
-        "aloneScored": ["Your sheet is full: {0} points.", "Your sheet is full: {0} points."],
-        "sound": ["Sound", "Sound"],
-        "soundOn": ["Dice sound on", "Dice sound on"],
-        "soundOff": ["Dice sound off", "Dice sound off"],
-        "about": ["About Yacht and its rules", "About Yacht and its rules"]
+        "highestWins": ["Gana el total más alto.", "Highest total wins."],
+        "wins": ["¡{0} gana!", "{0} wins!"],
+        "share": ["{0} comparten la victoria.", "{0} share the win."],
+        "aloneScored": ["Su hoja está llena: {0} puntos.", "Your sheet is full: {0} points."],
+        "sound": ["Sonido", "Sound"],
+        "soundOn": ["Sonido de dados activado", "Dice sound on"],
+        "soundOff": ["Sonido de dados desactivado", "Dice sound off"],
+        "about": ["Sobre Yacht y sus reglas", "About Yacht and its rules"]
       },
       "yachtBoxes": {
         "ones": {
-          "name": ["Ones", "Ones"],
-          "hint": ["every 1", "every 1"]
+          "name": ["Unos", "Ones"],
+          "hint": ["todos los 1", "every 1"]
         },
         "twos": {
-          "name": ["Twos", "Twos"],
-          "hint": ["every 2", "every 2"]
+          "name": ["Doses", "Twos"],
+          "hint": ["todos los 2", "every 2"]
         },
         "threes": {
-          "name": ["Threes", "Threes"],
-          "hint": ["every 3", "every 3"]
+          "name": ["Treses", "Threes"],
+          "hint": ["todos los 3", "every 3"]
         },
         "fours": {
-          "name": ["Fours", "Fours"],
-          "hint": ["every 4", "every 4"]
+          "name": ["Cuatros", "Fours"],
+          "hint": ["todos los 4", "every 4"]
         },
         "fives": {
-          "name": ["Fives", "Fives"],
-          "hint": ["every 5", "every 5"]
+          "name": ["Cincos", "Fives"],
+          "hint": ["todos los 5", "every 5"]
         },
         "sixes": {
-          "name": ["Sixes", "Sixes"],
-          "hint": ["every 6", "every 6"]
+          "name": ["Seises", "Sixes"],
+          "hint": ["todos los 6", "every 6"]
         },
         "threeKind": {
-          "name": ["Three of a kind", "Three of a kind"],
-          "hint": ["all dice", "all dice"]
+          "name": ["Trío", "Three of a kind"],
+          "hint": ["todos los dados", "all dice"]
         },
         "fourKind": {
-          "name": ["Four of a kind", "Four of a kind"],
-          "hint": ["all dice", "all dice"]
+          "name": ["Póker", "Four of a kind"],
+          "hint": ["todos los dados", "all dice"]
         },
         "fullHouse": {
-          "name": ["Full house", "Full house"]
+          "name": ["Full", "Full house"]
         },
         "smallStraight": {
-          "name": ["Small straight", "Small straight"],
-          "hint": ["4 in a row: 30", "4 in a row: 30"]
+          "name": ["Escalera pequeña", "Small straight"],
+          "hint": ["4 seguidos: 30", "4 in a row: 30"]
         },
         "largeStraight": {
-          "name": ["Large straight", "Large straight"],
-          "hint": ["5 in a row: 40", "5 in a row: 40"]
+          "name": ["Escalera grande", "Large straight"],
+          "hint": ["5 seguidos: 40", "5 in a row: 40"]
         },
         "yacht": {
           "name": ["Yacht", "Yacht"],
-          "hint": ["5 alike: 50", "5 alike: 50"]
+          "hint": ["5 iguales: 50", "5 alike: 50"]
         },
         "chance": {
           "name": ["Chance", "Chance"],
-          "hint": ["all dice", "all dice"]
+          "hint": ["todos los dados", "all dice"]
         }
       },
       "sugoroku": {
-        "lead": ["{0} for two round one phone or tablet, against the computer at four strengths, or on two devices, each on their own. The dice are thrown for you. Nothing here is rated.", "{0} for two round one phone or tablet, against the computer at four strengths, or on two devices, each on their own. The dice are thrown for you. Nothing here is rated."],
-        "play": ["Play", "Play"],
-        "card": ["Tables on this device", "Tables on this device"],
-        "matchLength": ["How long", "How long"],
-        "seats": ["Who plays", "Who plays"],
-        "youAre": ["Player", "Player"],
-        "person": ["Person", "Person"],
-        "computer": ["Computer", "Computer"],
-        "strength": ["Strength", "Strength"],
-        "start": ["Start", "Start"],
-        "startOnline": ["Start the table", "Start the table"],
-        "onePerson": ["Every table needs a person: at least one seat is yours.", "Every table needs a person: at least one seat is yours."],
-        "white": ["White", "White"],
-        "black": ["Black", "Black"],
-        "roll": ["Roll the dice", "Roll the dice"],
-        "rolling": ["Waiting…", "Waiting…"],
-        "done": ["Done", "Done"],
-        "undo": ["Undo", "Undo"],
-        "double": ["Double", "Double"],
-        "take": ["Take", "Take"],
-        "drop": ["Drop", "Drop"],
-        "noMove": ["No legal move: press Done.", "No legal move: press Done."],
-        "chooseChecker": ["Tap a checker to move it, then the point it goes to.", "Tap a checker to move it, then the point it goes to."],
+        "lead": ["{0} para dos en torno a un solo teléfono o tableta, contra el bot en cuatro niveles, o en dos dispositivos, cada uno en el suyo. Los dados se tiran por usted. Nada de esto cuenta para la valoración.", "{0} for two round one phone or tablet, against the computer at four strengths, or on two devices, each on their own. The dice are thrown for you. Nothing here is rated."],
+        "play": ["Jugar", "Play"],
+        "card": ["Mesas en este dispositivo", "Tables on this device"],
+        "matchLength": ["Duración", "How long"],
+        "seats": ["Quién juega", "Who plays"],
+        "youAre": ["Jugador", "Player"],
+        "person": ["Persona", "Person"],
+        "computer": ["Bot", "Computer"],
+        "strength": ["Nivel", "Strength"],
+        "start": ["Empezar", "Start"],
+        "startOnline": ["Iniciar la mesa", "Start the table"],
+        "onePerson": ["Toda mesa necesita una persona: al menos un lugar es suyo.", "Every table needs a person: at least one seat is yours."],
+        "white": ["Blanco", "White"],
+        "black": ["Negro", "Black"],
+        "roll": ["Tirar los dados", "Roll the dice"],
+        "rolling": ["Esperando…", "Waiting…"],
+        "done": ["Listo", "Done"],
+        "undo": ["Deshacer", "Undo"],
+        "double": ["Doblar", "Double"],
+        "take": ["Aceptar", "Take"],
+        "drop": ["Rechazar", "Drop"],
+        "noMove": ["No hay jugada legal: pulse Listo.", "No legal move: press Done."],
+        "chooseChecker": ["Toque una ficha para moverla y luego la punta a la que va.", "Tap a checker to move it, then the point it goes to."],
         "moreToPlay": {
           "by": 0,
           "is": {
-            "1": ["One die left to play.", "One die left to play."]
+            "1": ["Queda un dado por jugar.", "One die left to play."]
           },
-          "other": ["{0} dice left to play.", "{0} dice left to play."]
+          "other": ["Quedan {0} dados por jugar.", "{0} dice left to play."]
         },
-        "thinking": ["{0} is thinking…", "{0} is thinking…"],
-        "over": ["Match over", "Match over"],
-        "gameOver": ["Game over", "Game over"],
-        "again": ["Play again, same table", "Play again, same table"],
-        "kept": ["Kept in this browser: leave and come back, and it is here.", "Kept in this browser: leave and come back, and it is here."],
-        "about": ["About this game, its rules and its family", "About this game, its rules and its family"],
-        "soundOn": ["Dice sound on", "Dice sound on"],
-        "soundOff": ["Dice sound off", "Dice sound off"],
-        "idleDetail": ["Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
-        "idleKept": ["This game is kept in this browser. It will be here when you come back.", "This game is kept in this browser. It will be here when you come back."],
-        "boardLabel": ["The {0} board", "The {0} board"]
+        "thinking": ["{0} está pensando…", "{0} is thinking…"],
+        "over": ["Fin del encuentro", "Match over"],
+        "gameOver": ["Fin de la partida", "Game over"],
+        "again": ["Jugar otra vez, misma mesa", "Play again, same table"],
+        "kept": ["Guardada en este navegador: puede salir y volver, y seguirá aquí.", "Kept in this browser: leave and come back, and it is here."],
+        "about": ["Sobre este juego, sus reglas y su familia", "About this game, its rules and its family"],
+        "soundOn": ["Sonido de dados activado", "Dice sound on"],
+        "soundOff": ["Sonido de dados desactivado", "Dice sound off"],
+        "idleDetail": ["No se ha movido nada en esta mesa desde hace un par de minutos. Aquí no hay reloj; la partida simplemente espera.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
+        "idleKept": ["Esta partida se guarda en este navegador. Estará aquí cuando vuelva.", "This game is kept in this browser. It will be here when you come back."],
+        "boardLabel": ["El tablero de {0}", "The {0} board"]
       },
       "sugorokuStrengthNames": {
-        "random": ["Beginner", "Beginner"],
+        "random": ["Principiante", "Beginner"],
         "greedy": ["Casual", "Casual"],
-        "careful": ["Careful", "Careful"],
-        "strong": ["Strong", "Strong"]
+        "careful": ["Cuidadoso", "Careful"],
+        "strong": ["Fuerte", "Strong"]
       },
       "sugorokuStrengthLines": {
-        "random": ["Plays any legal move, never doubles, and takes every double.", "Plays any legal move, never doubles, and takes every double."],
-        "greedy": ["Plays the move that leaves the best position, with no look ahead.", "Plays the move that leaves the best position, with no look ahead."],
-        "careful": ["Looks one turn ahead at its best four plays, and doubles and takes sensibly.", "Looks one turn ahead at its best four plays, and doubles and takes sensibly."],
-        "strong": ["Looks one turn ahead at its best ten plays, and doubles and takes sensibly.", "Looks one turn ahead at its best ten plays, and doubles and takes sensibly."]
+        "random": ["Hace cualquier jugada legal, nunca dobla y acepta todos los doblajes.", "Plays any legal move, never doubles, and takes every double."],
+        "greedy": ["Hace la jugada que deja la mejor posición, sin mirar más adelante.", "Plays the move that leaves the best position, with no look ahead."],
+        "careful": ["Mira un turno adelante sus cuatro mejores jugadas, y dobla y acepta con criterio.", "Looks one turn ahead at its best four plays, and doubles and takes sensibly."],
+        "strong": ["Mira un turno adelante sus diez mejores jugadas, y dobla y acepta con criterio.", "Looks one turn ahead at its best ten plays, and doubles and takes sensibly."]
       },
       "diceWar": {
-        "lead": ["Dice War for two to eight round one phone or tablet, with a computer in any seat you like: everybody rolls, the highest total scores, and a tie is war. Nothing here is rated or kept anywhere but this browser.", "Dice War for two to eight round one phone or tablet, with a computer in any seat you like: everybody rolls, the highest total scores, and a tie is war. Nothing here is rated or kept anywhere but this browser."],
-        "play": ["Play Dice War", "Play Dice War"],
-        "howMany": ["How many are playing?", "How many are playing?"],
-        "seats": ["Who sits where", "Who sits where"],
-        "person": ["Person", "Person"],
-        "computer": ["Computer", "Computer"],
-        "computerHelp": ["A computer rolls for this seat, in this browser.", "A computer rolls for this seat, in this browser."],
-        "dice": ["Dice each", "Dice each"],
-        "diceHelp": ["Each player rolls this many dice, added up.", "Each player rolls this many dice, added up."],
-        "sides": ["Sides on each die", "Sides on each die"],
-        "goal": ["Play to", "Play to"],
-        "points": ["{0} points", "{0} points"],
-        "rounds": ["{0} rounds", "{0} rounds"],
-        "odds": ["Each throw: {0} somebody wins outright, {1} it is war.", "Each throw: {0} somebody wins outright, {1} it is war."],
-        "onePerson": ["Every table needs a person: at least one seat is yours.", "Every table needs a person: at least one seat is yours."],
-        "start": ["Start", "Start"],
-        "roll": ["Roll", "Roll"],
-        "rollDice": ["Roll the dice", "Roll the dice"],
-        "rolling": ["Rolling…", "Rolling…"],
-        "yourTurn": ["Press Roll.", "Press Roll."],
-        "thinking": ["The computers roll next.", "The computers roll next."],
-        "war": ["War", "War"],
+        "lead": ["Guerra de dados para dos a ocho personas en torno a un solo teléfono o tableta, con un bot en el lugar que quiera: todos tiran, anota el total más alto, y un empate es guerra. Nada de esto cuenta para la valoración ni se guarda en otro sitio que no sea este navegador.", "Dice War for two to eight round one phone or tablet, with a computer in any seat you like: everybody rolls, the highest total scores, and a tie is war. Nothing here is rated or kept anywhere but this browser."],
+        "play": ["Jugar Guerra de dados", "Play Dice War"],
+        "howMany": ["¿Cuántas personas juegan?", "How many are playing?"],
+        "seats": ["Quién se sienta dónde", "Who sits where"],
+        "person": ["Persona", "Person"],
+        "computer": ["Bot", "Computer"],
+        "computerHelp": ["Un bot tira por este lugar, en este navegador.", "A computer rolls for this seat, in this browser."],
+        "dice": ["Dados por jugador", "Dice each"],
+        "diceHelp": ["Cada jugador tira esta cantidad de dados, y se suman.", "Each player rolls this many dice, added up."],
+        "sides": ["Caras de cada dado", "Sides on each die"],
+        "goal": ["Jugar hasta", "Play to"],
+        "points": ["{0} puntos", "{0} points"],
+        "rounds": ["{0} rondas", "{0} rounds"],
+        "odds": ["En cada tirada: gana alguien sin más ({0}) o hay guerra ({1}).", "Each throw: somebody wins outright ({0}), or it is war ({1})."],
+        "onePerson": ["Toda mesa necesita una persona: al menos un lugar es suyo.", "Every table needs a person: at least one seat is yours."],
+        "start": ["Empezar", "Start"],
+        "roll": ["Tirar", "Roll"],
+        "rollDice": ["Tirar los dados", "Roll the dice"],
+        "rolling": ["Tirando…", "Rolling…"],
+        "yourTurn": ["Pulse Tirar.", "Press Roll."],
+        "thinking": ["Los bots tiran después.", "The computers roll next."],
+        "war": ["Guerra", "War"],
         "stake": {
           "by": 0,
           "is": {
-            "1": ["1 point at stake", "1 point at stake"]
+            "1": ["1 punto en juego", "1 point at stake"]
           },
-          "other": ["{0} points at stake", "{0} points at stake"]
+          "other": ["{0} puntos en juego", "{0} points at stake"]
         },
-        "scoreHeading": ["Points", "Points"],
+        "scoreHeading": ["Puntos", "Points"],
         "total": ["total {0}", "total {0}"],
-        "notIn": ["not in this war", "not in this war"],
-        "over": ["Game over", "Game over"],
-        "won": ["{0} won.", "{0} won."],
-        "again": ["Play again, same table", "Play again, same table"],
-        "soundOn": ["Dice sound on", "Dice sound on"],
-        "soundOff": ["Dice sound off", "Dice sound off"],
-        "kept": ["Kept in this browser: leave and come back, and it is here.", "Kept in this browser: leave and come back, and it is here."],
-        "card": ["Dice on this device", "Dice on this device"],
-        "about": ["About Dice War, its rules and its family", "About Dice War, its rules and its family"],
-        "idleDetail": ["Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
-        "idleKept": ["This game is kept in this browser. It will be here when you come back.", "This game is kept in this browser. It will be here when you come back."]
+        "notIn": ["fuera de esta guerra", "not in this war"],
+        "over": ["Fin de la partida", "Game over"],
+        "won": ["{0} ganó.", "{0} won."],
+        "again": ["Jugar otra vez, misma mesa", "Play again, same table"],
+        "soundOn": ["Sonido de dados activado", "Dice sound on"],
+        "soundOff": ["Sonido de dados desactivado", "Dice sound off"],
+        "kept": ["Guardada en este navegador: puede salir y volver, y seguirá aquí.", "Kept in this browser: leave and come back, and it is here."],
+        "card": ["Dados en este dispositivo", "Dice on this device"],
+        "about": ["Sobre la Guerra de dados, sus reglas y su familia", "About Dice War, its rules and its family"],
+        "idleDetail": ["No se ha movido nada en esta mesa desde hace un par de minutos. Aquí no hay reloj; la partida simplemente espera.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
+        "idleKept": ["Esta partida se guarda en este navegador. Estará aquí cuando vuelva.", "This game is kept in this browser. It will be here when you come back."]
       },
       "pachisi": {
-        "lead": ["Pachisi for two to four round one phone or tablet, with a computer in any seat you like: race your four pawns round the cross and home, sending your opponents back as you go. Nothing here is rated or kept anywhere but this browser.", "Pachisi for two to four round one phone or tablet, with a computer in any seat you like: race your four pawns round the cross and home, sending your opponents back as you go. Nothing here is rated or kept anywhere but this browser."],
-        "play": ["Play Pachisi", "Play Pachisi"],
-        "howMany": ["How many are playing?", "How many are playing?"],
-        "seats": ["Who is at the table", "Who is at the table"],
-        "computer": ["Computer", "Computer"],
-        "computerHelp": ["A computer plays this seat, in this browser.", "A computer plays this seat, in this browser."],
-        "roll": ["Roll the dice", "Roll the dice"],
-        "toRoll": ["{0} to roll", "{0} to roll"],
-        "toMove": ["{0} to move", "{0} to move"],
-        "thinking": ["{0} is playing…", "{0} is playing…"],
-        "choose": ["Choose a number, then tap a ringed pawn to move it that far.", "Choose a number, then tap a ringed pawn to move it that far."],
-        "both": ["{0}: both dice", "{0}: both dice"],
-        "bonus": ["{0} bonus", "{0} bonus"],
-        "noMove": ["Nothing could move.", "Nothing could move."],
-        "moved": ["{0} moved a pawn {1}.", "{0} moved a pawn {1}."],
-        "entered": ["{0} brought a pawn out of the nest.", "{0} brought a pawn out of the nest."],
-        "took": [" {0}'s pawn goes back to the nest, and 20 to move.", " {0}'s pawn goes back to the nest, and 20 to move."],
-        "home": [" A pawn home, and 10 to move.", " A pawn home, and 10 to move."],
-        "thirdDouble": ["{0} threw a third double: their leading pawn goes back to the nest.", "{0} threw a third double: their leading pawn goes back to the nest."],
-        "home4": ["{0} of 4 home", "{0} of 4 home"],
-        "about": ["About Pachisi and its rules", "About Pachisi and its rules"]
+        "lead": ["Pachisi para dos a cuatro personas en torno a un solo teléfono o tableta, con un bot en el lugar que quiera: lleve sus cuatro fichas por la cruz hasta casa, mandando de vuelta a sus rivales por el camino. Nada de esto cuenta para la valoración ni se guarda en otro sitio que no sea este navegador.", "Pachisi for two to four round one phone or tablet, with a computer in any seat you like: race your four pawns round the cross and home, sending your opponents back as you go. Nothing here is rated or kept anywhere but this browser."],
+        "play": ["Jugar Pachisi", "Play Pachisi"],
+        "howMany": ["¿Cuántas personas juegan?", "How many are playing?"],
+        "seats": ["Quién está en la mesa", "Who is at the table"],
+        "computer": ["Bot", "Computer"],
+        "computerHelp": ["Un bot juega en este lugar, en este navegador.", "A computer plays this seat, in this browser."],
+        "roll": ["Tirar los dados", "Roll the dice"],
+        "toRoll": ["Tira {0}", "{0} to roll"],
+        "toMove": ["Mueve {0}", "{0} to move"],
+        "thinking": ["{0} está jugando…", "{0} is playing…"],
+        "choose": ["Elija un número y luego toque una ficha rodeada para moverla esa distancia.", "Choose a number, then tap a ringed pawn to move it that far."],
+        "both": ["{0}: ambos dados", "{0}: both dice"],
+        "bonus": ["Bono de {0}", "{0} bonus"],
+        "noMove": ["Nada se pudo mover.", "Nothing could move."],
+        "moved": ["{0} movió una ficha {1}.", "{0} moved a pawn {1}."],
+        "entered": ["{0} sacó una ficha del nido.", "{0} brought a pawn out of the nest."],
+        "took": [" La ficha de {0} vuelve al nido, y quedan 20 por mover.", " {0}'s pawn goes back to the nest, and 20 to move."],
+        "home": [" Una ficha en casa, y quedan 10 por mover.", " A pawn home, and 10 to move."],
+        "thirdDouble": ["{0} sacó un tercer doble: su ficha más adelantada vuelve al nido.", "{0} threw a third double: their leading pawn goes back to the nest."],
+        "home4": ["{0} de 4 en casa", "{0} of 4 home"],
+        "about": ["Sobre Pachisi y sus reglas", "About Pachisi and its rules"]
       },
       "gunjinSides": [
         {
-          "label": ["Red", "Red"]
+          "label": ["Rojo", "Red"]
         },
         {
-          "label": ["Blue", "Blue"]
+          "label": ["Azul", "Blue"]
         }
       ],
       "gunjinPlacing": {
-        "luzhanqi-mini": ["The flag goes on a headquarters (a marked square on your back row), mines on your back row, and bombs not on your front row.", "The flag goes on a headquarters (a marked square on your back row), mines on your back row, and bombs not on your front row."],
-        "gunjin-shogi": ["A mine may not stand on D or F of your front row.", "A mine may not stand on D or F of your front row."]
+        "luzhanqi-mini": ["La bandera va en un cuartel general (una casilla marcada de su fila trasera), las minas en su fila trasera y las bombas, no en su primera fila.", "The flag goes on a headquarters (a marked square on your back row), mines on your back row, and bombs not on your front row."],
+        "gunjin-shogi": ["Una mina no puede estar en la D ni en la F de su primera fila.", "A mine may not stand on D or F of your front row."]
       },
       "gunjinBoards": {
         "56": {
-          "note": ["14 pieces, camps and headquarters", "14 pieces, camps and headquarters"]
+          "note": ["14 piezas, campamentos y cuarteles generales", "14 pieces, camps and headquarters"]
         },
         "72": {
-          "note": ["21 pieces, a spy and a flag that can march", "21 pieces, a spy and a flag that can march"]
+          "note": ["21 piezas, un espía y una bandera que puede avanzar", "21 pieces, a spy and a flag that can march"]
         },
         "81": {
-          "note": ["31 pieces, aircraft, tanks and mines", "31 pieces, aircraft, tanks and mines"]
+          "note": ["31 piezas, aviones, tanques y minas", "31 pieces, aircraft, tanks and mines"]
         },
         "100": {
-          "note": ["40 pieces, lakes, bombs and scouts", "40 pieces, lakes, bombs and scouts"]
+          "note": ["40 piezas, lagos, bombas y exploradores", "40 pieces, lakes, bombs and scouts"]
         }
       },
       "gunjin": {
-        "lead": ["Gunjin for two, round one phone or tablet: armies of hidden pieces, where you know your own ranks and never theirs. The phone is covered between turns, so nobody sees what they should not. Nothing here is rated.", "Gunjin for two, round one phone or tablet: armies of hidden pieces, where you know your own ranks and never theirs. The phone is covered between turns, so nobody sees what they should not. Nothing here is rated."],
-        "which": ["Which game?", "Which game?"],
-        "seats": ["Who plays", "Who plays"],
-        "red": ["Red, at the near side, arranges and moves first", "Red, at the near side, arranges and moves first"],
-        "blue": ["Blue, at the far side", "Blue, at the far side"],
-        "start": ["Start", "Start"],
-        "play": ["Play →", "Play →"],
-        "kept": ["Kept in this browser: leave and come back, and it is here.", "Kept in this browser: leave and come back, and it is here."],
-        "card": ["Gunjin on this device", "Gunjin on this device"],
-        "about": ["About Gunjin, its boards and its rules", "About Gunjin, its boards and its rules"],
-        "arrange": ["{0}: arrange your pieces", "{0}: arrange your pieces"],
-        "arrangeNote": ["Only you should be looking. Everyone else look away.", "Only you should be looking. Everyone else look away."],
-        "arrangeHelp": ["Press Shuffle for a layout. Tap one of your pieces, then another piece or an empty square on your side to swap or move it. Press Finish setup when you are happy.", "Press Shuffle for a layout. Tap one of your pieces, then another piece or an empty square on your side to swap or move it. Press Finish setup when you are happy."],
-        "shuffle": ["Shuffle", "Shuffle"],
-        "finish": ["Finish setup", "Finish setup"],
-        "invalid": ["That arrangement does not meet this game's rules.", "That arrangement does not meet this game's rules."],
-        "yourPieces": ["Your pieces", "Your pieces"],
-        "turn": ["{0} to move", "{0} to move"],
-        "passSetUp": ["{0} is next to arrange their pieces.", "{0} is next to arrange their pieces."],
-        "passPlay": ["{0} is next to move.", "{0} is next to move."],
-        "passStart": ["Nothing of the board is shown until they press that it is them.", "Nothing of the board is shown until they press that it is them."],
-        "passFirst": ["{0}: start arranging my pieces", "{0}: start arranging my pieces"],
-        "passFirstNote": ["Pieces are arranged in secret, one player at a time.", "Pieces are arranged in secret, one player at a time."],
-        "newsFirst": ["Both sides have arranged their pieces. Red moves first.", "Both sides have arranged their pieces. Red moves first."],
-        "pickPiece": ["Choose one of your pieces.", "Choose one of your pieces."],
-        "pickTarget": ["{0}: choose a lit square, or another piece.", "{0}: choose a lit square, or another piece."],
-        "noMoves": ["That piece cannot move.", "That piece cannot move."],
-        "arranging": ["arranging", "arranging"],
+        "lead": ["Gunjin para dos, en torno a un solo teléfono o tableta: ejércitos de piezas ocultas, donde usted conoce sus propios rangos y nunca los del rival. El teléfono se tapa entre turnos, para que nadie vea lo que no debe. Nada de esto cuenta para la valoración.", "Gunjin for two, round one phone or tablet: armies of hidden pieces, where you know your own ranks and never theirs. The phone is covered between turns, so nobody sees what they should not. Nothing here is rated."],
+        "which": ["¿Qué juego?", "Which game?"],
+        "seats": ["Quién juega", "Who plays"],
+        "red": ["Rojo, en el lado cercano, coloca y mueve primero", "Red, at the near side, arranges and moves first"],
+        "blue": ["Azul, en el lado lejano", "Blue, at the far side"],
+        "start": ["Empezar", "Start"],
+        "play": ["Jugar →", "Play →"],
+        "kept": ["Guardada en este navegador: puede salir y volver, y seguirá aquí.", "Kept in this browser: leave and come back, and it is here."],
+        "card": ["Gunjin en este dispositivo", "Gunjin on this device"],
+        "about": ["Sobre Gunjin, sus tableros y sus reglas", "About Gunjin, its boards and its rules"],
+        "arrange": ["{0}: coloque sus piezas", "{0}: arrange your pieces"],
+        "arrangeNote": ["Solo usted debe mirar. Los demás, miren hacia otro lado.", "Only you should be looking. Everyone else look away."],
+        "arrangeHelp": ["Pulse “Mezclar” para obtener una disposición. Toque una de sus piezas y luego otra pieza o una casilla vacía de su lado para intercambiarla o moverla. Pulse “Terminar disposición” cuando esté conforme.", "Press Shuffle for a layout. Tap one of your pieces, then another piece or an empty square on your side to swap or move it. Press Finish setup when you are happy."],
+        "shuffle": ["Mezclar", "Shuffle"],
+        "finish": ["Terminar disposición", "Finish setup"],
+        "invalid": ["Esa disposición no cumple las reglas de este juego.", "That arrangement does not meet this game's rules."],
+        "yourPieces": ["Sus piezas", "Your pieces"],
+        "turn": ["Mueve {0}", "{0} to move"],
+        "passSetUp": ["{0} es el siguiente en colocar sus piezas.", "{0} is next to arrange their pieces."],
+        "passPlay": ["{0} es el siguiente en mover.", "{0} is next to move."],
+        "passStart": ["No se muestra nada del tablero hasta que quien sigue pulse que es su turno.", "Nothing of the board is shown until they press that it is them."],
+        "passFirst": ["{0}: empezar a colocar mis piezas", "{0}: start arranging my pieces"],
+        "passFirstNote": ["Las piezas se colocan en secreto, un jugador a la vez.", "Pieces are arranged in secret, one player at a time."],
+        "newsFirst": ["Ambos bandos han colocado sus piezas. Mueve primero Rojo.", "Both sides have arranged their pieces. Red moves first."],
+        "pickPiece": ["Elija una de sus piezas.", "Choose one of your pieces."],
+        "pickTarget": ["{0}: elija una casilla iluminada u otra pieza.", "{0}: choose a lit square, or another piece."],
+        "noMoves": ["Esa pieza no puede moverse.", "That piece cannot move."],
+        "arranging": ["colocando", "arranging"],
         "piecesLeft": {
           "by": 0,
           "is": {
-            "1": ["1 piece left", "1 piece left"]
+            "1": ["1 pieza restante", "1 piece left"]
           },
-          "other": ["{0} pieces left", "{0} pieces left"]
+          "other": ["{0} piezas restantes", "{0} pieces left"]
         },
-        "waitingToArrange": ["{0} is arranging their pieces. Yours are placed and hidden; the board opens when they have finished.", "{0} is arranging their pieces. Yours are placed and hidden; the board opens when they have finished."],
-        "watching": ["Waiting for the other player. The board is only to look at until it is your turn.", "Waiting for the other player. The board is only to look at until it is your turn."],
-        "lastMove": ["Recent moves", "Recent moves"],
-        "noMovesYet": ["No moves yet.", "No moves yet."],
-        "gameOver": ["Game over", "Game over"],
+        "waitingToArrange": ["{0} está colocando sus piezas. Las suyas están colocadas y ocultas; el tablero se abre cuando termine.", "{0} is arranging their pieces. Yours are placed and hidden; the board opens when they have finished."],
+        "watching": ["Esperando al otro jugador. El tablero es solo para mirar hasta que sea su turno.", "Waiting for the other player. The board is only to look at until it is your turn."],
+        "lastMove": ["Jugadas recientes", "Recent moves"],
+        "noMovesYet": ["Aún no hay jugadas.", "No moves yet."],
+        "gameOver": ["Fin de la partida", "Game over"],
         "drawn": {
           "by": 0,
           "is": {
-            "null": ["Drawn.", "Drawn."]
+            "null": ["Tablas.", "Drawn."]
           },
-          "other": ["Drawn: {0}.", "Drawn: {0}."]
+          "other": ["Tablas: {0}.", "Drawn: {0}."]
         },
-        "offerDraw": ["Offer a draw", "Offer a draw"],
-        "offerDrawAsk": ["Offer {1} a draw for {0}? The game ends level if they accept; if they decline, play goes on.", "Offer {1} a draw for {0}? The game ends level if they accept; if they decline, play goes on."],
-        "offerDrawYes": ["Offer a draw", "Offer a draw"],
-        "drawOffered": ["{0} has offered a draw.", "{0} has offered a draw."],
-        "drawAsk": ["{0} offers a draw. Accept it and the game ends level; decline it, or just move, and play goes on.", "{0} offers a draw. Accept it and the game ends level; decline it, or just move, and play goes on."],
-        "drawAccept": ["Accept the draw", "Accept the draw"],
-        "drawDecline": ["Decline", "Decline"],
-        "drawWaiting": ["You offered {0} a draw. It waits for their answer; a move of theirs declines it.", "You offered {0} a draw. It waits for their answer; a move of theirs declines it."],
+        "offerDraw": ["Ofrecer tablas", "Offer a draw"],
+        "offerDrawAsk": ["¿Ofrecer tablas a {1} en nombre de {0}? La partida termina en tablas si las acepta; si las rechaza, el juego continúa.", "Offer {1} a draw for {0}? The game ends level if they accept; if they decline, play goes on."],
+        "offerDrawYes": ["Ofrecer tablas", "Offer a draw"],
+        "drawOffered": ["{0} ha ofrecido tablas.", "{0} has offered a draw."],
+        "drawAsk": ["{0} ofrece tablas. Si las acepta, la partida termina en tablas; si las rechaza, o simplemente mueve, el juego continúa.", "{0} offers a draw. Accept it and the game ends level; decline it, or just move, and play goes on."],
+        "drawAccept": ["Aceptar las tablas", "Accept the draw"],
+        "drawDecline": ["Rechazar", "Decline"],
+        "drawWaiting": ["Usted ofreció tablas a {0}. Se espera su respuesta; si mueve, las rechaza.", "You offered {0} a draw. It waits for their answer; a move of theirs declines it."],
         "wins": {
           "by": 1,
           "is": {
-            "null": ["{0} wins.", "{0} wins."]
+            "null": ["{0} gana.", "{0} wins."]
           },
-          "other": ["{0} wins: {1}.", "{0} wins: {1}."]
+          "other": ["{0} gana: {1}.", "{0} wins: {1}."]
         },
-        "finalNote": ["Every piece is shown now the game is over.", "Every piece is shown now the game is over."],
-        "again": ["Play again, same table", "Play again, same table"],
-        "boardLabel": ["The {0} board", "The {0} board"],
-        "hiddenBoard": ["The board is covered while the phone is passed.", "The board is covered while the phone is passed."],
-        "chosen": ["{0} chosen", "{0} chosen"],
-        "opponent": ["Opponent piece", "Opponent piece"],
-        "empty": ["empty", "empty"],
-        "lake": ["lake, nothing can enter", "lake, nothing can enter"],
+        "finalNote": ["Ahora que la partida ha terminado, se muestran todas las piezas.", "Every piece is shown now the game is over."],
+        "again": ["Jugar otra vez, misma mesa", "Play again, same table"],
+        "boardLabel": ["El tablero de {0}", "The {0} board"],
+        "hiddenBoard": ["El tablero se tapa mientras se pasa el teléfono.", "The board is covered while the phone is passed."],
+        "chosen": ["Elegida: {0}", "{0} chosen"],
+        "opponent": ["Pieza del rival", "Opponent piece"],
+        "empty": ["vacía", "empty"],
+        "lake": ["lago, nada puede entrar", "lake, nothing can enter"],
         "cell": ["{0}, {1}", "{0}, {1}"],
-        "idleDetail": ["Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
-        "idleKept": ["This game is kept in this browser. It will be here when you come back.", "This game is kept in this browser. It will be here when you come back."]
+        "idleDetail": ["No se ha movido nada en esta mesa desde hace un par de minutos. Aquí no hay reloj; la partida simplemente espera.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
+        "idleKept": ["Esta partida se guarda en este navegador. Estará aquí cuando vuelva.", "This game is kept in this browser. It will be here when you come back."]
       },
       "tenkaNeutral": {
         "label": ["Neutral", "Neutral"]
       },
       "tenkaRegions": {
-        "northAmerica": ["N. America", "N. America"],
-        "southAmerica": ["S. America", "S. America"],
-        "europe": ["Europe", "Europe"],
-        "africa": ["Africa", "Africa"],
+        "northAmerica": ["Norteamérica", "N. America"],
+        "southAmerica": ["Sudamérica", "S. America"],
+        "europe": ["Europa", "Europe"],
+        "africa": ["África", "Africa"],
         "asia": ["Asia", "Asia"],
         "australia": ["Australia", "Australia"],
-        "britishIsles": ["Britain", "Britain"],
-        "scandinavia": ["Nordic", "Nordic"],
+        "britishIsles": ["Gran Bretaña", "Britain"],
+        "scandinavia": ["Nórdicos", "Nordic"],
         "iberia": ["Iberia", "Iberia"],
-        "maghreb": ["Maghreb", "Maghreb"],
-        "france": ["France", "France"],
-        "germany": ["Germany", "Germany"],
-        "centralEurope": ["Central", "Central"],
-        "italy": ["Italy", "Italy"],
-        "balkans": ["Balkans", "Balkans"],
-        "baltic": ["Baltic", "Baltic"],
-        "easternEurope": ["East", "East"]
+        "maghreb": ["Magreb", "Maghreb"],
+        "france": ["Francia", "France"],
+        "germany": ["Alemania", "Germany"],
+        "centralEurope": ["Centro", "Central"],
+        "italy": ["Italia", "Italy"],
+        "balkans": ["Balcanes", "Balkans"],
+        "baltic": ["Báltico", "Baltic"],
+        "easternEurope": ["Este", "East"]
       },
       "tenka": {
-        "lead": ["Tenka for two to six people round one phone or tablet: take the world a territory at a time, then pass it on. Nothing here is rated or kept anywhere but this browser.", "Tenka for two to six people round one phone or tablet: take the world a territory at a time, then pass it on. Nothing here is rated or kept anywhere but this browser."],
-        "length": ["How long?", "How long?"],
-        "mapChoice": ["Map", "Map"],
+        "lead": ["Tenka para dos a seis personas en torno a un solo teléfono o tableta: tome el mundo un territorio a la vez y luego pase el dispositivo. Nada de esto cuenta para la valoración ni se guarda en otro sitio que no sea este navegador.", "Tenka for two to six people round one phone or tablet: take the world a territory at a time, then pass it on. Nothing here is rated or kept anywhere but this browser."],
+        "length": ["¿Cuánto dura?", "How long?"],
+        "mapChoice": ["Mapa", "Map"],
         "mapWords": {
           "by": 0,
           "is": {
-            "europe": ["Europe", "Europe"]
+            "europe": ["Europa", "Europe"]
           },
-          "other": ["The world", "The world"]
+          "other": ["El mundo", "The world"]
         },
-        "placing": ["Starting armies", "Starting armies"],
-        "placingAuto": ["Placed for you", "Placed for you"],
-        "placingHand": ["Place them in turn", "Place them in turn"],
-        "placingNote": ["Placed for you starts at once; in turn, everybody places one army at a time round the table.", "Placed for you starts at once; in turn, everybody places one army at a time round the table."],
-        "play": ["Play →", "Play →"],
-        "about": ["About Tenka and its rules", "About Tenka and its rules"],
-        "oldSave": ["The Tenka game kept on this device was played on a map that has since changed, so it cannot be continued. Start a new game below.", "The Tenka game kept on this device was played on a map that has since changed, so it cannot be continued. Start a new game below."],
+        "placing": ["Ejércitos iniciales", "Starting armies"],
+        "placingAuto": ["Colocados automáticamente", "Placed for you"],
+        "placingHand": ["Colocarlos por turnos", "Place them in turn"],
+        "placingNote": ["Colocados automáticamente: se empieza de inmediato; por turnos: cada uno coloca un ejército a la vez en torno a la mesa.", "Placed for you starts at once; in turn, everybody places one army at a time round the table."],
+        "play": ["Jugar →", "Play →"],
+        "about": ["Sobre Tenka y sus reglas", "About Tenka and its rules"],
+        "oldSave": ["La partida de Tenka guardada en este dispositivo se jugó con un mapa que ya cambió, así que no se puede continuar. Empiece una partida nueva abajo.", "The Tenka game kept on this device was played on a map that has since changed, so it cannot be continued. Start a new game below."],
         "steps": [
-          ["Place", "Place"],
-          ["Attack", "Attack"],
-          ["Fortify", "Fortify"],
-          ["End turn", "End turn"]
+          ["Colocar", "Place"],
+          ["Atacar", "Attack"],
+          ["Reagrupar", "Fortify"],
+          ["Terminar turno", "End turn"]
         ],
-        "passTo": ["Pass to {0}", "Pass to {0}"],
-        "ready": ["I'm {0}: start my turn", "I'm {0}: start my turn"],
+        "passTo": ["Pasar a {0}", "Pass to {0}"],
+        "ready": ["Soy {0}: empezar mi turno", "I'm {0}: start my turn"],
         "place": {
           "by": 0,
           "is": {
-            "1": ["1 army to place: tap your territories.", "1 army to place: tap your territories."]
+            "1": ["1 ejército por colocar: toque sus territorios.", "1 army to place: tap your territories."]
           },
-          "other": ["{0} armies to place: tap your territories.", "{0} armies to place: tap your territories."]
+          "other": ["{0} ejércitos por colocar: toque sus territorios.", "{0} armies to place: tap your territories."]
         },
-        "setUp": ["Set-up: place one army on a territory of yours ({0} left).", "Set-up: place one army on a territory of yours ({0} left)."],
-        "placeAll": ["All {0} on {1}", "All {0} on {1}"],
-        "mustTrade": ["Five cards or more: trade a set before placing.", "Five cards or more: trade a set before placing."],
-        "attackHint": ["Tap one of your territories with two armies or more, then a neighbour to attack.", "Tap one of your territories with two armies or more, then a neighbour to attack."],
-        "attackTarget": ["{0} attacks {1}", "{0} attacks {1}"],
-        "roll": ["Roll {0}", "Roll {0}"],
-        "blitz": ["Roll until decided", "Roll until decided"],
-        "doneAttacking": ["Done attacking", "Done attacking"],
-        "occupy": ["{0} is yours. How many armies move in?", "{0} is yours. How many armies move in?"],
-        "moveIn": ["Move {0} in", "Move {0} in"],
-        "fortifyHint": ["Move armies once between two of your territories joined by your own land, or end your turn.", "Move armies once between two of your territories joined by your own land, or end your turn."],
-        "fortifyPair": ["From {0} to {1}", "From {0} to {1}"],
-        "fortify": ["Move {0}", "Move {0}"],
-        "endTurn": ["End turn", "End turn"],
+        "setUp": ["Preparación: coloque un ejército en un territorio suyo (quedan {0}).", "Set-up: place one army on a territory of yours ({0} left)."],
+        "placeAll": ["Los {0} en {1}", "All {0} on {1}"],
+        "mustTrade": ["Cinco cartas o más: cambie una combinación antes de colocar.", "Five cards or more: trade a set before placing."],
+        "attackHint": ["Toque uno de sus territorios con dos ejércitos o más y luego un vecino para atacar.", "Tap one of your territories with two armies or more, then a neighbour to attack."],
+        "attackTarget": ["{0} ataca {1}", "{0} attacks {1}"],
+        "roll": ["Tirar {0}", "Roll {0}"],
+        "blitz": ["Tirar hasta decidir", "Roll until decided"],
+        "doneAttacking": ["Terminar de atacar", "Done attacking"],
+        "occupy": ["Ha conquistado {0}. ¿Cuántos ejércitos entran?", "{0} is yours. How many armies move in?"],
+        "moveIn": ["Entrar con {0}", "Move {0} in"],
+        "fortifyHint": ["Mueva ejércitos una vez entre dos de sus territorios unidos por tierra propia, o termine su turno.", "Move armies once between two of your territories joined by your own land, or end your turn."],
+        "fortifyPair": ["De {0} a {1}", "From {0} to {1}"],
+        "fortify": ["Mover {0}", "Move {0}"],
+        "endTurn": ["Terminar turno", "End turn"],
         "armies": {
           "by": 0,
           "is": {
-            "1": ["1 army", "1 army"]
+            "1": ["1 ejército", "1 army"]
           },
-          "other": ["{0} armies", "{0} armies"]
+          "other": ["{0} ejércitos", "{0} armies"]
         },
         "territories": {
           "by": 0,
           "is": {
-            "1": ["1 territory", "1 territory"]
+            "1": ["1 territorio", "1 territory"]
           },
-          "other": ["{0} territories", "{0} territories"]
+          "other": ["{0} territorios", "{0} territories"]
         },
         "cards": {
           "by": 0,
           "is": {
-            "1": ["1 card", "1 card"]
+            "1": ["1 carta", "1 card"]
           },
-          "other": ["{0} cards", "{0} cards"]
+          "other": ["{0} cartas", "{0} cards"]
         },
-        "hand": ["Your cards", "Your cards"],
-        "noCards": ["No cards yet: take a territory this turn to earn one.", "No cards yet: take a territory this turn to earn one."],
-        "trade": ["Trade for {0}", "Trade for {0}"],
-        "out": ["out", "out"],
+        "hand": ["Sus cartas", "Your cards"],
+        "noCards": ["Aún no hay cartas: conquiste un territorio este turno para ganar una.", "No cards yet: take a territory this turn to earn one."],
+        "trade": ["Cambiar por {0}", "Trade for {0}"],
+        "out": ["fuera", "out"],
         "mapOf": {
           "by": 0,
           "is": {
-            "europe": ["Map of Europe", "Map of Europe"]
+            "europe": ["Mapa de Europa", "Map of Europe"]
           },
-          "other": ["Map of the world", "Map of the world"]
+          "other": ["Mapa del mundo", "Map of the world"]
         },
-        "fit": ["Move and zoom the map", "Move and zoom the map"],
-        "regions": ["Look at", "Look at"],
-        "world": ["World", "World"],
+        "fit": ["Mover y acercar el mapa", "Move and zoom the map"],
+        "regions": ["Ver", "Look at"],
+        "world": ["Mundo", "World"],
         "wrapTo": {
           "by": 1,
           "is": {
@@ -554,85 +554,85 @@
           },
           "other": ["{0} →", "{0} →"]
         },
-        "wrapNote": ["{0}, across the Bering Strait", "{0}, across the Bering Strait"]
+        "wrapNote": ["{0}, al otro lado del estrecho de Bering", "{0}, across the Bering Strait"]
       },
       "casual": {
-        "card": ["Casual game", "Casual game"],
-        "never": ["Unrated, worth no points, kept only in this browser.", "Unrated, worth no points, kept only in this browser."],
-        "setUpTitle": ["Choose a level", "Choose a level"],
+        "card": ["Partida casual", "Casual game"],
+        "never": ["Sin valoración, sin puntos, guardada solo en este navegador.", "Unrated, worth no points, kept only in this browser."],
+        "setUpTitle": ["Elija un nivel", "Choose a level"],
         "start": {
           "by": 1,
           "is": {
-            "true": ["Start story {0} →", "Start story {0} →"],
-            "false": ["Start level {0} →", "Start level {0} →"]
+            "true": ["Empezar historia {0} →", "Start story {0} →"],
+            "false": ["Empezar nivel {0} →", "Start level {0} →"]
           },
-          "other": ["Start story {0} →", "Start story {0} →"]
+          "other": ["Empezar historia {0} →", "Start story {0} →"]
         },
         "levelWord": {
           "by": 0,
           "is": {
-            "true": ["Story", "Story"],
-            "false": ["Level", "Level"]
+            "true": ["Historia", "Story"],
+            "false": ["Nivel", "Level"]
           },
-          "other": ["Story", "Story"]
+          "other": ["Historia", "Story"]
         },
-        "won": ["Won", "Won"],
-        "going": ["In progress", "In progress"],
-        "fresh": ["Not yet played", "Not yet played"],
+        "won": ["Ganado", "Won"],
+        "going": ["En curso", "In progress"],
+        "fresh": ["Sin jugar", "Not yet played"],
         "wonOf": {
           "by": 2,
           "is": {
-            "true": ["{0} of {1} stories won", "{0} of {1} stories won"],
-            "false": ["{0} of {1} levels won", "{0} of {1} levels won"]
+            "true": ["{0} de {1} historias ganadas", "{0} of {1} stories won"],
+            "false": ["{0} de {1} niveles ganados", "{0} of {1} levels won"]
           },
-          "other": ["{0} of {1} stories won", "{0} of {1} stories won"]
+          "other": ["{0} de {1} historias ganadas", "{0} of {1} stories won"]
         },
-        "resume": ["Continue →", "Continue →"],
+        "resume": ["Continuar →", "Continue →"],
         "continueLevel": {
           "by": 1,
           "is": {
-            "true": ["Continue story {0} →", "Continue story {0} →"],
-            "false": ["Continue level {0} →", "Continue level {0} →"]
+            "true": ["Continuar historia {0} →", "Continue story {0} →"],
+            "false": ["Continuar nivel {0} →", "Continue level {0} →"]
           },
-          "other": ["Continue story {0} →", "Continue story {0} →"]
+          "other": ["Continuar historia {0} →", "Continue story {0} →"]
         },
-        "about": ["About this game", "About this game"],
+        "about": ["Sobre este juego", "About this game"],
         "wonTitle": {
           "by": 1,
           "is": {
-            "true": ["Story {0} won", "Story {0} won"],
-            "false": ["Level {0} won", "Level {0} won"]
+            "true": ["Historia {0} ganada", "Story {0} won"],
+            "false": ["Nivel {0} ganado", "Level {0} won"]
           },
-          "other": ["Story {0} won", "Story {0} won"]
+          "other": ["Historia {0} ganada", "Story {0} won"]
         },
-        "lostTitle": ["Not this time", "Not this time"],
-        "gaveUpTitle": ["You gave up", "You gave up"],
+        "lostTitle": ["Esta vez no", "Not this time"],
+        "gaveUpTitle": ["Usted se rindió", "You gave up"],
         "gaveUpText": {
           "by": 1,
           "is": {
-            "true": ["Story {0} is left unsolved. It stays open to try again.", "Story {0} is left unsolved. It stays open to try again."],
-            "false": ["Level {0} is left unsolved. It stays open to try again.", "Level {0} is left unsolved. It stays open to try again."]
+            "true": ["La historia {0} queda sin resolver. Sigue abierta para volver a intentarla.", "Story {0} is left unsolved. It stays open to try again."],
+            "false": ["El nivel {0} queda sin resolver. Sigue abierto para volver a intentarlo.", "Level {0} is left unsolved. It stays open to try again."]
           },
-          "other": ["Story {0} is left unsolved. It stays open to try again.", "Story {0} is left unsolved. It stays open to try again."]
+          "other": ["La historia {0} queda sin resolver. Sigue abierta para volver a intentarla.", "Story {0} is left unsolved. It stays open to try again."]
         },
-        "next": ["Next level →", "Next level →"],
-        "nextStory": ["Next story →", "Next story →"],
-        "again": ["Try again", "Try again"],
-        "playAgain": ["Play again", "Play again"],
-        "idleDetail": ["Nothing has moved for a couple of minutes. There is no clock here; the level simply waits.", "Nothing has moved for a couple of minutes. There is no clock here; the level simply waits."],
-        "idleKept": ["Your levels won are kept in this browser. This one will be here when you come back.", "Your levels won are kept in this browser. This one will be here when you come back."],
-        "allDone": ["Every level is won. Play any of them again, or choose another game.", "Every level is won. Play any of them again, or choose another game."],
-        "levels": ["Choose a level", "Choose a level"],
-        "restart": ["Restart", "Restart"],
-        "restartKeeps": ["Starts this level again.", "Starts this level again."],
-        "rulesLink": ["Rules", "Rules"],
-        "idle": ["Loading the game…", "Loading the game…"],
-        "board": ["{0}, level {1}", "{0}, level {1}"]
+        "next": ["Siguiente nivel →", "Next level →"],
+        "nextStory": ["Siguiente historia →", "Next story →"],
+        "again": ["Intentar de nuevo", "Try again"],
+        "playAgain": ["Jugar otra vez", "Play again"],
+        "idleDetail": ["No se ha movido nada desde hace un par de minutos. Aquí no hay reloj; el nivel simplemente espera.", "Nothing has moved for a couple of minutes. There is no clock here; the level simply waits."],
+        "idleKept": ["Los niveles que ha ganado se guardan en este navegador. Este estará aquí cuando vuelva.", "Your levels won are kept in this browser. This one will be here when you come back."],
+        "allDone": ["Todos los niveles están ganados. Juegue cualquiera de nuevo, o elija otro juego.", "Every level is won. Play any of them again, or choose another game."],
+        "levels": ["Elija un nivel", "Choose a level"],
+        "restart": ["Reiniciar", "Restart"],
+        "restartKeeps": ["Empieza este nivel otra vez.", "Starts this level again."],
+        "rulesLink": ["Reglas", "Rules"],
+        "idle": ["Cargando el juego…", "Loading the game…"],
+        "board": ["{0}, nivel {1}", "{0}, level {1}"]
       },
       "cardBacks": {
-        "classic-red": ["Classic red", "Classic red"],
-        "classic-blue": ["Classic blue", "Classic blue"],
-        "ink-dots": ["Ink dots", "Ink dots"]
+        "classic-red": ["Rojo clásico", "Classic red"],
+        "classic-blue": ["Azul clásico", "Classic blue"],
+        "ink-dots": ["Puntos de tinta", "Ink dots"]
       }
     }
   }
