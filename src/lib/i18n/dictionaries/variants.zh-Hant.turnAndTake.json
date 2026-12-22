@@ -6,8 +6,8 @@
       "origin": ["這是現在全世界所玩的翻棋遊戲：固定的中心、強制的虛手、最後計數。日本在 1973 年訂下了這些規則。", "The flipping game as the world plays it now: the fixed centre, the forced pass, the count. Japan set the rules down in 1973."],
       "rules": [
         ["中心一開始在對角線上各有兩顆黑棋和兩顆白棋。", "The centre starts with two discs of each colour on the diagonals."],
-        ["棋子只能下在這樣的位置：沿直線夾住一顆或多顆另一種顏色的棋子，且另一端有你自己的棋子。每一排被夾住的棋子都會翻面。", "A disc goes only where it brackets one or more of the other colour in a straight run, with one of your own at the far end. Every bracketed run turns."],
-        ["沒有地方可下的一方虛手；輪次留給另一方，直到雙方都無法下子。", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
+        ["只能下在能沿直線夾住對方棋子的位置。新下的棋子與原有的己方棋子分居兩端，中間連在一起的對方棋子全都要翻面；一手可以同時夾住好幾個方向。", "You can only play where your move brackets opposing pieces in a straight line. The new piece and one of your existing pieces form the ends, and every contiguous opposing piece between them flips. One move can bracket pieces in several directions."],
+        ["沒有合法落點就虛手，換對方下。雙方都沒有合法落點時，對局結束。", "If you have no legal placement, pass so the other side plays. The game ends when neither side has a legal placement."],
         ["當雙方都無法下子時，就數棋子。多的獲勝；相同就是和局。", "When neither can move, the discs are counted. More wins; equal is a draw."]
       ],
       "board": ["8×8。角落一旦佔到就無法被翻，這就是大部分的策略。", "8×8. The corners cannot be turned once taken, which is most of the strategy."],
@@ -36,13 +36,13 @@
         ["沒有地方可下的一方虛手。", "A colour with nowhere to go passes."],
         ["當雙方都無法下子時，就數棋子。少的獲勝；相同就是和局。", "When neither can move, the discs are counted. Fewer wins; equal is a draw."]
       ],
-      "board": ["8×8。把棋子送給對方就是整個遊戲；角落是個負擔。", "8×8. Giving the other side discs is the whole game; a corner is a liability."],
+      "board": ["8×8。想辦法把自己的棋子讓對手翻走，角落反而是負擔。", "8×8. Try to get your opponent to flip your pieces to their color. Corners are a liability."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "miniReversi": {
       "label": ["迷你黑白棋", "Mini Reversi"],
       "tagline": ["在 4×4 或 6×6 棋盤上的翻棋遊戲，遊戲中途還可以擴大到 8×8。", "The flipping game on a 4×4 or 6×6 board, which can grow to 8×8 mid-game."],
-      "origin": ["這是用來教學和研究這個遊戲的小棋盤。6×6 已經被解開——後手獲勝——但對真正的棋盤一點幫助也沒有。", "The small boards the game is taught and studied on. 6×6 has been solved — a second-player win — which is no help at all over a real board."],
+      "origin": ["小棋盤適合教學和研究。6×6 已經求解，雙方都走最好的下法時，後手獲勝；這個結果不能直接套用到完整棋盤。", "The small boards are for teaching and study. The 6×6 board has been solved: the second player wins with best play by both sides. This result does not carry over to the full board."],
       "rules": [
         ["中心一開始在對角線上各有兩顆黑棋和兩顆白棋。", "The centre starts with two discs of each colour on the diagonals."],
         ["棋子只能下在夾住一排另一種顏色棋子的位置，被夾的棋子會翻面。", "A disc goes only where it brackets a run of the other colour, which turns."],
@@ -55,7 +55,7 @@
     },
     "grandReversi": {
       "label": ["大型黑白棋", "Grand Reversi"],
-      "tagline": ["10×10 棋盤上的翻棋遊戲：遊戲更長，在任何人碰到邊緣之前，有更多中盤可以爭奪。", "The flipping game on a 10×10 board: a longer game, with more middle to fight over before anyone reaches an edge."],
+      "tagline": ["10×10 的翻棋遊戲。棋局較長，光是搶佔棋盤中間就有得下，沒那麼快碰到邊緣。", "A flipping game on 10×10. Games are longer, with more room to fight for the center before reaching the edges."],
       "origin": ["這是通訊對弈網站在一般棋盤旁保留的大棋盤——ItsYourTurn 稱它為 Flipversi 10×10。規則相同，多了三十六個格子，角落離一切更遠。", "The big board the play-by-mail sites kept beside the usual one — ItsYourTurn called it Flipversi 10×10. The same rules, thirty-six more squares, and the corners farther from everything."],
       "rules": [
         ["中心一開始在對角線上各有兩顆黑棋和兩顆白棋，和小棋盤一樣。", "The centre starts with two discs of each colour on the diagonals, as on the small board."],
@@ -63,7 +63,7 @@
         ["沒有地方可下的一方虛手；輪次留給另一方，直到雙方都無法下子。", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
         ["當雙方都無法下子時，就數棋子。多的獲勝；相同就是和局。", "When neither can move, the discs are counted. More wins; equal is a draw."]
       ],
-      "board": ["只有 10×10。下的是九十六顆棋子，不是六十顆，而且邊緣離中心遠了兩格，所以在任何一方碰到邊緣之前，開局會持續很久。", "10×10, and only that. Ninety-six discs go down instead of sixty, and the edges are two squares farther from the centre, so the opening runs long before either side touches one."],
+      "board": ["只有 10×10。扣掉開局的四顆棋子，還能下 96 顆，一般棋盤則是 60 顆。從棋盤中央跨過的整段距離多了兩格，因此開局要多下幾手才會碰到邊緣。", "10×10 only. Beyond the four starting discs, there are 96 placements instead of 60 on the regular board. The span across the center is two squares wider, so it takes more opening moves to reach an edge."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "honeycomb": {

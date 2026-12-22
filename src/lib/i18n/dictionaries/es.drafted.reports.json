@@ -7,7 +7,7 @@
     "reports.paused": { "text": "Los informes están en pausa por un momento. Inténtelo de nuevo un poco más tarde.", "back": "Reporting is paused for a moment. Please try again a little later.", "review": { "by": "agent", "on": "2026-12-15" } },
     "reports.sent": { "text": "Gracias. Nos ha llegado, con la página en la que estaba.", "back": "Thank you. It has reached us, with the page you were on.", "review": { "by": "agent", "on": "2026-12-15" } },
     "reports.question": { "text": "¿Qué pasó?", "back": "What happened?", "review": { "by": "agent", "on": "2026-12-15" } },
-    "reports.placeholder": { "text": "La jugada que hice se puso en el punto equivocado, en un teléfono, después de pulsar Deshacer.", "back": "The move I made went on the wrong point, on a phone, after I pressed Undo.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "reports.placeholder": { "text": "En el teléfono, después de tocar Deshacer, mi jugada apareció en la intersección equivocada.", "back": "On my phone, after tapping Undo, my move appeared on the wrong intersection.", "review": { "by": "agent", "on": "2026-12-15" } },
     "reports.removeShot": { "text": "Quitar la captura de pantalla", "back": "Remove the screenshot", "review": { "by": "agent", "on": "2026-12-15" } },
     "reports.addShot": { "text": "Añadir una captura de pantalla", "back": "Add a screenshot", "review": { "by": "agent", "on": "2026-12-15" } },
     "reports.pasteShot": { "text": "o pegue una en el cuadro", "back": "or paste one into the box", "review": { "by": "agent", "on": "2026-12-15" } },

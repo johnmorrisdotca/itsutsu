@@ -41,11 +41,11 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "cards": {
-      "blurb": ["Juegos con una baraja de cartas, dibujada por nosotros: Solitario, FreeCell y Araña para una persona, y los juegos de cartas familiares en un solo dispositivo, con un bot en cualquier asiento vacío.", "Games with a deck of cards, drawn by us: Solitaire, FreeCell and Spider for one, and the family card games round one device, with a computer in any empty seat."],
+      "blurb": ["Juegos con una baraja de cartas, dibujada por nosotros: Solitario, FreeCell y Araña para una persona, y los juegos de cartas familiares en un solo dispositivo, con un bot en cualquier lugar vacío.", "Games with a deck of cards, drawn by us: Solitaire, FreeCell and Spider for one, and the family card games round one device, with a computer in any empty seat."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "table-cards": {
-      "blurb": ["Juegos de cartas para una mesa, jugados carta a carta con un bot en cualquier asiento vacío: no se lleve ningún corazón, apueste las bazas que hará, anote hasta 121 en el Cribbage, dé la vuelta a sus cartas en la Guerra, o iguale el color o el número para quedarse primero sin cartas en Hitotsu.", "Card games for a table, played a card at a time with a computer in any empty seat: take none of the hearts, bid the tricks you will take, peg your way to 121 at cribbage, turn your cards over at War, or match the colour or the number to be first out of cards at Hitotsu."],
+      "blurb": ["Juegos de cartas para una mesa, jugados carta a carta con un bot en cualquier lugar vacío: no se lleve ningún corazón, apueste las bazas que hará, anote hasta 121 en el Cribbage, dé la vuelta a sus cartas en la Guerra, o iguale el color o el número para quedarse primero sin cartas en Hitotsu.", "Card games for a table, played a card at a time with a computer in any empty seat: take none of the hearts, bid the tricks you will take, peg your way to 121 at cribbage, turn your cards over at War, or match the colour or the number to be first out of cards at Hitotsu."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "tables": {

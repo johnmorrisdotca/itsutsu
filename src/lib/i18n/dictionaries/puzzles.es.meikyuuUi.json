@@ -172,7 +172,7 @@
             "says": ["Siempre de pie, dos columnas por tres filas, tal como se hizo el laberinto.", "Always stood up, two columns to three rows, as the maze was made."]
           },
           "landscape": {
-            "label": ["Tumbado", "Lying down"],
+            "label": ["Acostado", "Lying down"],
             "says": ["Siempre de lado, un cuarto de vuelta, lo que encaja en una pantalla ancha. La línea que dibuja es la misma línea en cualquier posición.", "Always on its side, a quarter turn, which fits a wide screen. The line you draw is the same line either way up."]
           }
         },

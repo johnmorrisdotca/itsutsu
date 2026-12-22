@@ -26,14 +26,14 @@
         "bonusSame": ["똑같은 것끼리", "Identical"],
         "bonusBlurb": {
           "group": ["보통 규칙이에요. 꽃은 어떤 꽃과도, 계절은 어떤 계절과도 짝이 돼요.", "The usual rule: any flower takes any flower and any season any season."],
-          "same": ["꽃과 계절은 똑같은 것끼리 짝을 이루고, 쌍둥이와만 짝이 돼요.", "Flowers and seasons come in identical pairs, and match only their twin."]
+          "same": ["꽃과 계절 타일은 같은 그림의 타일과만 짝을 이뤄요.", "Flower and season tiles match only tiles with the identical picture."]
         },
-        "tableLead": ["두 명에서 네 명이 한 판을 두고 번갈아 하며, 차례마다 한 쌍씩 가져가요. 용과 바람 타일의 점수가 가장 높아요.", "Two to four take turns on one layout, a pair a turn; dragons and winds score most."]
+        "tableLead": ["2~4명이 같은 배치에서 번갈아 한 쌍씩 가져가요. 삼원패와 풍패의 점수가 가장 높아요.", "Two to four players take turns removing one pair at a time from the same layout. Dragon and wind tiles are worth the most."]
       },
       "freeCell": {
         "howTo": ["카드를 드래그하거나, 카드를 탭한 다음 놓을 곳을 탭하세요. 카드를 두 번 탭하면 홈으로 보내요.", "Drag a card, or tap it and then where it goes. Tap a card twice to send it home."],
         "picked": ["이제 놓을 곳을 탭하세요. 같은 카드를 다시 탭하면 제자리로 돌아가요.", "Now tap where it goes, or tap it again to put it back."],
-        "cannot": ["거기에는 놓을 수 없어요. 카드 묶음은 프리 셀과 빈 열이 허용하는 만큼만 옮길 수 있어요.", "That cannot go there: a run moves only as far as the free cells and empty columns allow."],
+        "cannot": ["거기에는 놓을 수 없어요. 빈 셀과 빈 열의 수에 따라 한꺼번에 옮길 수 있는 카드 수가 정해져요.", "You cannot place the cards there. The number of free cells and empty columns determines how many cards you can move at once."],
         "stuck": ["더 이상 둘 수가 없어요. 어떤 카드도 옮길 수 없어요. 되돌리기를 하거나 다시 나눠 보세요.", "No move is left: no card can go anywhere. Undo, or deal again."],
         "finishing": ["남은 카드를 모두 홈으로 보낼 수 있어요. 지금 보내는 중이에요.", "Every card left can go home: they are going."]
       },
@@ -47,7 +47,7 @@
         "dealsLeft": {
           "by": 0,
           "is": {
-            "0": ["스톡을 모두 나눠 줬어요.", "The stock is dealt."],
+            "0": ["뽑는 더미의 카드를 모두 나눠 줬어요.", "All cards in the stock have been dealt."],
             "1": ["스톡에 나눠 줄 차례가 1번 남았어요.", "1 deal left in the stock."]
           },
           "other": ["스톡에 나눠 줄 차례가 {0}번 남았어요.", "{0} deals left in the stock."]
@@ -87,7 +87,7 @@
           },
           "standard": {
             "label": ["표준", "Standard"],
-            "says": ["카드 한 장을 홈으로 보내면 10점, 웨이스트에서 열로 옮기거나 카드를 뒤집으면 5점이에요. 빠르게 끝내면 보너스가 있어요.", "10 a card home, 5 from the waste to a column and for a card turned over; a bonus for speed."]
+            "says": ["카드를 홈에 놓으면 한 장당 10점, 넘긴 카드 더미에서 열로 옮기거나 카드를 뒤집으면 5점이에요. 빨리 끝내면 보너스를 받아요.", "Earn ten points per card sent home and five for moving a card from the waste to a column or turning a card over. Finishing quickly earns a bonus."]
           },
           "vegas": {
             "label": ["베가스", "Vegas"],

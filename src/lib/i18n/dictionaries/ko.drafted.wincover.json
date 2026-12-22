@@ -10,7 +10,7 @@
     "wincover.you": { "text": "나", "back": "You", "review": { "by": "agent", "on": "2026-12-15" } },
     "wincover.afterTime": { "text": " — {time} 만에", "back": " — in {time}", "review": { "by": "agent", "on": "2026-12-15" } },
     "wincover.afterTimeMoves": { "text": " — {time} 만에, 총 {moves}", "back": " — in {time}, {moves} in total", "review": { "by": "agent", "on": "2026-12-15" } },
-    "wincover.againSamePlayers": { "text": "같은 플레이어로 다시 하기", "back": "Play again, same players", "review": { "by": "agent", "on": "2026-12-15" } },
+    "wincover.againSamePlayers": { "text": "같은 상대와 다시 하기", "back": "Play the same opponent again", "review": { "by": "agent", "on": "2026-12-15" } },
     "wincover.playAgain": { "text": "다시 하기", "back": "Play again", "review": { "by": "agent", "on": "2026-12-15" } },
     "wincover.computer": { "text": "봇", "back": "The bot", "review": { "by": "agent", "on": "2026-12-15" } }
   }

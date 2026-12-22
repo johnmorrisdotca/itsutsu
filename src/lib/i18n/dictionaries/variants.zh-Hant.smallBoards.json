@@ -79,7 +79,7 @@
     "makerBreaker": {
       "label": ["建造者與破壞者", "Maker and Breaker"],
       "tagline": ["雙方都可以下任一種顏色。一方要連成五子，另一方要讓五子連不成。", "Both players place either colour. One wants a five, the other wants none."],
-      "origin": ["這是我們對 1981 年出版的經典「秩序對混亂」遊戲的稱呼，數學家稱它為建造者與破壞者遊戲（maker-breaker game）。", "Our name for the classic order-versus-chaos game published in 1981, which mathematicians call a maker-breaker game."],
+      "origin": ["這是我們為 1981 年出版的經典遊戲 Order and Chaos 取的名稱。數學上，這類遊戲稱為建造者與破壞者遊戲（maker-breaker game）。", "This is our name for the classic game Order and Chaos, published in 1981. Mathematicians call this type of game a maker-breaker game."],
       "rules": [
         ["先手是建造者，要在任何地方連成任一種顏色的五子。後手是破壞者，要讓棋盤下滿而沒有五連。", "The first player is the Maker and wants five in a row of either colour, anywhere. The second is the Breaker and wants the board to fill with no five."],
         ["每個回合你可以下任一種顏色的一顆棋子。", "Each turn you place one stone of whichever colour you like."],

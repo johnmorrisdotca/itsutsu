@@ -3,7 +3,7 @@
     "dropFour": {
       "label": ["드롭 포", "Drop Four"],
       "tagline": ["돌은 자기 열의 맨 아래로 떨어져요. 네 개를 한 줄로 이으면 이겨요.", "Stones fall to the bottom of their column. Four in a row wins."],
-      "origin": ["세워 놓고 하는 네 줄 잇기 게임의 우리 버전으로, 틀 대신 판 밑에 자석이 있어요.", "Our version of the upright four-in-a-row game, with a magnet under the board instead of a frame."],
+      "origin": ["세로로 세워 두고 돌 네 개를 한 줄로 잇는 게임이에요. 틀 대신 판 밑에 자석을 둔 방식으로 만들었어요.", "Our version of the upright game of four stones in a row. It uses a magnet below the board in place of a frame."],
       "rules": [
         ["열의 어디에 놓든 돌은 그 열에서 가장 아래의 빈 점으로 미끄러져요. 판이 세워져 있고 돌이 자석인 것처럼요.", "Play anywhere in a column and the stone slides to the lowest empty point in it, as if the board were upright and the stones magnetic."],
         ["어느 방향이든 네 개가 한 줄로 이어지면 이겨요.", "Four in a row, in any direction, wins."],
@@ -27,7 +27,7 @@
     },
     "holeDrop": {
       "label": ["홀 드롭", "Hole Drop"],
-      "tagline": ["한 칸은 죽은 칸이에요. 아무것도 그 위에 놓일 수 없고, 그 칸을 지나서 세어지지도 않아요.", "One square is dead: nothing can land on it or count through it."],
+      "tagline": ["구멍에는 돌을 놓을 수 없고, 돌을 이은 줄도 그 칸을 지나지 못해요.", "No stone can land in the hole, and no line of stones can pass through it."],
       "origin": ["죽은 칸이 있는 네 줄 잇기 변형의 우리 버전이에요.", "Our version of the dead-square four-in-a-row variant."],
       "rules": [
         ["돌은 자기 열의 맨 아래로 떨어져요.", "Stones fall to the bottom of their column."],
@@ -39,7 +39,7 @@
     },
     "hotDrop": {
       "label": ["핫 드롭", "Hot Drop"],
-      "tagline": ["핫스팟은 어느 색으로든 세어지고, 구멍은 아무것으로도 세어지지 않아요.", "A hotspot counts as either colour, and a hole counts as nothing."],
+      "tagline": ["핫스팟은 흑과 백 어느 쪽 돌로도 셀 수 있어요. 구멍은 어느 쪽 줄에도 포함되지 않아요.", "A hotspot counts as either a black or a white stone. The hole does not count in either side’s line."],
       "origin": ["이중 골칫거리 네 줄 잇기 변형의 우리 버전이에요.", "Our version of the double-trouble four-in-a-row variant."],
       "rules": [
         ["돌은 자기 열의 맨 아래로 떨어져요.", "Stones fall to the bottom of their column."],
@@ -89,7 +89,7 @@
     },
     "edgeDrop": {
       "label": ["엣지 드롭", "Edge Drop"],
-      "tagline": ["네 가장자리 모두에서 중력이 작용해요. 돌은 무언가에 기대 있어야 해요.", "Gravity from all four edges: a stone must rest on something."],
+      "tagline": ["돌은 판의 네 가장자리나 다른 돌에 맞닿게 놓아요.", "Place a stone along any of the four edges or next to another stone."],
       "origin": ["네 가장자리 중력 변형의 우리 버전이에요.", "Our version of the four-edge gravity variant."],
       "rules": [
         ["돌은 판의 어느 가장자리에든, 또는 이미 놓인 돌의 옆(위, 아래, 왼쪽, 오른쪽)에 놓을 수 있어요. 공중에 뜨는 돌은 없어요.", "A stone may be placed on any edge of the board, or beside a stone that is already there — above, below, left or right. Nothing floats."],

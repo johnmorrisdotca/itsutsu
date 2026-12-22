@@ -162,14 +162,14 @@
           }
         },
         "wayUp": {
-          "legend": ["高的迷宮，要用哪一邊朝上", "Tall mazes, which way up"],
+          "legend": ["直式迷宮的方向", "Orientation of portrait mazes."],
           "auto": {
             "label": ["自動", "Auto"],
             "says": ["手機直拿時直立，在螢幕夠寬、橫過來會比較大的地方就橫放。", "Upright on a phone held upright, and lying on its side where the screen is wide enough for it to be bigger that way."]
           },
           "portrait": {
             "label": ["直立", "Upright"],
-            "says": ["一律直立，兩欄對三列，就是迷宮做出來的樣子。", "Always stood up, two columns to three rows, as the maze was made."]
+            "says": ["固定直放。迷宮寬高比為 2：3，維持原本方向。", "Always portrait. The maze keeps its originally built orientation and its 2:3 width-to-height ratio."]
           },
           "landscape": {
             "label": ["橫放", "Lying down"],
@@ -217,8 +217,8 @@
             "says": ["方形框裡的迷宮：四種大小，從小到特大。", "Mazes in a square box: four sizes, from small to huge."]
           },
           "tall": {
-            "label": ["高", "Tall"],
-            "says": ["高形框裡的迷宮，兩欄對三列，做來給直拿的手機玩。在寬螢幕上它們會橫放。", "Mazes in a tall box, two columns to three rows, made to be played on a phone held upright. They lie on their side on a wide screen."]
+            "label": ["直式", "Portrait."],
+            "says": ["寬高比為 2：3 的直式迷宮，適合直拿手機玩。螢幕夠寬時會橫放。", "Portrait mazes with a width-to-height ratio of 2:3 suit phones held upright. They rotate to landscape on wide screens."]
           },
           "colossal": {
             "label": ["超大", "Colossal"],
@@ -233,7 +233,7 @@
           "lessTall": ["← 更小，從 {0} 開始", "← Smaller, from {0}"]
         },
         "copy": {
-          "levelsNote": ["一個關卡就是一個迷宮，每個人都一樣，每種大小有 256 個關卡，從易到難依序排列（每個超大的有 128 個，每種大小的立體有 64 個）。可以任選一個：「開始」會玩你第一個還沒解開的關卡。關卡沒有提示也沒有計時，所以上面的時間可以和任何人比較。", "A level is a maze, the same for everybody, and each size has 256 levels in order from easy to hard (128 for each colossal one, 64 for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "levelsNote": ["同一關的迷宮對所有人都一樣。一般和直式迷宮每種尺寸各 256 關，超大迷宮各 128 關，立體迷宮每種大小各 64 關，全部由易到難排列。你可以任選一關，或按「開始」玩第一個還沒解開的關卡。固定關卡沒有提示或倒數時限，大家可以比較解題時間。", "Each level has the same maze for everyone. There are 256 levels for each standard or portrait size, 128 for each colossal size and 64 for each size of a solid, all ordered by difficulty. Choose any level or press Start to play the first unsolved one. Fixed levels provide no hints or countdown time limit, so solving times can be compared."],
           "levelsLine": ["四種大小（小、中、大、特大）各有 256 個關卡，給直拿手機的六種高形迷宮也各有 256 個，每種大小都從易到難；兩種大約一萬格的超大迷宮各有 128 個；十八種可以轉動的立體，五種大小各有 64 個。", "256 levels in each of four sizes (small, medium, large, huge) and in each of six tall ones for a phone held upright, each size easy to hard, 128 in each of two colossal ones of about ten thousand cells, and 64 in each of five sizes of eighteen solids to turn."],
           "howTo": ["按住起點圓點並拖曳。線會沿著走廊前進，往回畫就會縮短。要封住通道，請按「石頭」再點一下你的線旁邊的一格，或在上面按住手指。", "Press the start dot and drag. The line follows the corridors, and drawing back shortens it. To shut a passage, press Stone and tap a cell beside your line, or hold a finger on it."],
           "status": {

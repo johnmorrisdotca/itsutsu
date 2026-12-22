@@ -10,23 +10,23 @@
     },
     "pro": {
       "label": "Pro",
-      "tagline": ["黑方的第二颗棋子必须离开中央5×5。", "Black's second stone must leave the central 5×5."],
+      "tagline": ["黑方第二手须下在中央5×5区域之外。", "Black's second move must be outside the central 5×5 area."],
       "rules": [
-        ["黑方在tengen，即中心点开局。", "Black opens at tengen, the centre point."],
+        ["黑方第一手下在天元，也就是棋盘中心。", "Black's first move is at tengen, the center of the board."],
         ["白方的第一颗棋子可以下在任何位置。", "White's first stone may go anywhere."],
-        ["黑方的第二颗棋子，即第三手，必须落在中央5×5方块之外。", "Black's second stone, move three, must land outside the central 5×5 square."],
+        ["黑方第二手，也就是全局第三手，必须落在棋盘中央的5×5区域之外。", "Black’s second move, the third of the game, must be outside the central 5×5 area."],
         ["此后对局不再受限。这也是吃子游戏中的比赛规则。", "After that the game is unrestricted. This is also the tournament rule in the capture game."]
       ],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longPro": {
       "label": "Long Pro",
-      "tagline": ["黑方的第二颗棋子必须离开中央7×7。", "Black's second stone must leave the central 7×7."],
+      "tagline": ["黑方第二手须下在中央7×7区域之外。", "Black's second move must be outside the central 7×7 area."],
       "rules": [
-        ["黑方在tengen开局。", "Black opens at tengen."],
+        ["黑方第一手下在天元。", "Black's first move is at tengen."],
         ["白方的第一颗棋子可以下在任何位置。", "White's first stone may go anywhere."],
-        ["黑方的第二颗棋子，即第三手，必须落在中央7×7方块之外。", "Black's second stone, move three, must land outside the central 7×7 square."],
-        ["对先手来说，比Pro更严格的让子。", "A stiffer handicap than Pro for the first player."]
+        ["黑方第二手，也就是全局第三手，必须落在棋盘中央的7×7区域之外。", "Black’s second move, the third of the game, must be outside the central 7×7 area."],
+        ["相比 Pro 开局，这种规则对先手的限制更严。", "This rule restricts the first player more than the Pro opening does."]
       ],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
@@ -36,51 +36,51 @@
       "rules": [
         ["玩家1在棋盘上任意位置摆三颗棋子：黑、白、黑。", "Player 1 places three stones: black, white, black, anywhere on the board."],
         ["玩家2看过局面后，选择执黑或执白。", "Player 2 looks at the position and chooses to play black or white."],
-        ["无论谁执白，下一步都由白方走。选择方的棋钟在其思考时运行。", "White moves next, whoever holds it. The chooser's clock runs while they decide."]
+        ["选定颜色后，下一步由白方走。选色时，负责选色的玩家的棋钟继续走。", "Once colors are chosen, white moves next. The choosing player’s clock keeps running while they decide."]
       ],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "swap2": {
       "label": "Swap2",
-      "tagline": ["与交换相同，但选择方可以再加两颗棋子，把选择权交还。", "As Swap, but the chooser may add two stones and hand the choice back."],
+      "tagline": ["沿用换色开局的规则，但负责选色的一方可以再摆两颗棋子，让对方选色。", "Uses the Swap opening rules, but the player who chooses may place two more stones and let the other player choose colors."],
       "rules": [
         ["玩家1摆三颗棋子：黑、白、黑。", "Player 1 places three stones: black, white, black."],
         ["玩家2选择：执黑、执白，或再加两颗棋子——先白后黑——并让玩家1来选颜色。", "Player 2 chooses: play black, play white, or add two more stones — white then black — and let Player 1 choose the colour instead."],
-        ["颜色确定后，下一步由白方走。", "White moves next once colours are settled."],
-        ["五子棋世界锦标赛所用的开局，因为很难摆出一个公平的三子局面。", "The opening used at the Gomoku World Championship, because a fair three-stone position is hard to set."]
+        ["选定颜色后，下一步由白方走。", "Once colors are chosen, white moves next."],
+        ["五子棋世界锦标赛采用这种开局，因为只用三颗棋子很难摆出双方均势的局面。", "The Gomoku World Championship uses this opening because it is hard to set up an even position with only three stones."]
       ],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "rif": {
       "label": "RIF",
-      "tagline": ["经典连珠开局：中心、3×3、5×5，然后白方可以交换。", "The classic renju opening: centre, 3×3, 5×5, then white may swap."],
+      "tagline": ["经典连珠开局：先下天元，再依次落在中央3×3和5×5区域内，最后白方可以换色。", "The classic Renju opening: start on tengen, then play inside the central 3×3 and 5×5 areas in order. White may then swap colors."],
       "rules": [
-        ["黑方在tengen开局。", "Black opens at tengen."],
-        ["白方的第一颗棋子必须与它相邻，在中央3×3之内。", "White's first stone must touch it, inside the central 3×3."],
+        ["黑方第一手下在天元。", "Black's first move is at tengen."],
+        ["白方第一手必须下在天元旁边，也就是中央3×3区域内。", "White’s first move must be next to tengen, inside the central 3×3 area."],
         ["黑方的第二颗棋子必须落在中央5×5之内。", "Black's second stone must land inside the central 5×5."],
-        ["然后白方选择继续执白，还是改执黑。完整的比赛规则还要求黑方提出两个第五手，由白方否决其一；这里没有强制执行这一步。", "White then chooses to keep white or take black. The full tournament rule also has black offer two fifth moves for white to reject one; that step is not enforced here."]
+        ["接下来由白方选择继续执白还是换执黑。完整的比赛规则还要求黑方为第五手提出两个候选落点，由白方否决其中一个。本站不强制这一步。", "White then chooses whether to stay white or swap to black. The full tournament rule requires black to propose two candidate points for the fifth move and white to reject one. This site does not enforce that step."]
       ],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "sakata": {
       "label": "Sakata",
-      "tagline": ["RIF的开局和交换；然后第五颗棋子留在7×7之内。", "The RIF start and swap; then the fifth stone stays inside the 7×7."],
+      "tagline": ["按 RIF 规则开局和换色，第五手必须落在中央7×7区域内。", "Open and swap according to RIF rules. The fifth move must land inside the central 7×7 area."],
       "rules": [
-        ["黑方在tengen开局，白方的第一颗棋子在3×3之内与它相邻，黑方的第二颗落在5×5之内。", "Black opens at tengen, white's first stone touches it inside the 3×3, and black's second lands inside the 5×5."],
+        ["黑方第一手下在天元，白方第一手须与天元相邻，落在中央3×3区域内，黑方第二手须下在中央5×5区域内。", "Black opens at tengen. White's first move must be adjacent to tengen, within the central 3×3, and Black's second move must be within the central 5×5."],
         ["然后白方选择继续执白，还是改执黑。", "White then chooses to keep white or take black."],
         ["白方的第二颗棋子，即第四手，可以下在任何位置。", "White's second stone, move four, may go anywhere."],
-        ["黑方的第三颗棋子，即第五手，必须落在中央7×7之内。只有一个第五手，而不是可选的几个，这正是Sakata与RIF规则的区别。", "Black's third stone, move five, must land inside the central 7×7. There is one fifth move, not a choice of them, which is what sets Sakata apart from the RIF rule."]
+        ["黑方第三手，也就是全局第五手，必须落在中央7×7区域内。Sakata 和 RIF 的区别在于，黑方直接下第五手，只需选一个落点。", "Black’s third move, the fifth of the game, must land inside the central 7×7 area. Sakata differs from RIF in that black plays the fifth move directly, choosing just one point."]
       ],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "tarannikov": {
       "label": "Tarannikov",
-      "tagline": ["五个嵌套的方块，前五颗棋子之后每次都有机会交换。", "Five nested squares, and a chance to swap after each of the first five stones."],
+      "tagline": ["前五手各有一个落子范围，一层比一层大。每落一子，对方都可以选择交换颜色。", "Each of the first five moves has a placement area, each larger than the last. After each move the other player may swap colors."],
       "rules": [
-        ["第一颗棋子下在tengen；第二颗在3×3之内，第三颗在5×5之内，第四颗在7×7之内，第五颗在9×9之内。", "The first stone goes on tengen; the second inside the 3×3, the third inside the 5×5, the fourth inside the 7×7 and the fifth inside the 9×9."],
-        ["这五颗棋子中每一颗之后，没有下这颗棋子的玩家可以交换颜色，也可以保留自己的颜色。", "After each of those five stones, the player who did not lay it may swap colours or keep their own."],
-        ["颜色始终照常交替；变的只是执有它们的座位。", "Colours alternate as usual throughout; only the seats holding them change."],
-        ["从第六颗棋子起，对局不再受限。因为交换如此频繁，任何一步不平衡的棋子都等于把自己的颜色拱手让人。", "From the sixth stone the game is unrestricted. Because the swap comes so often, an unbalanced stone at any point simply hands its colour away."]
+        ["第一手下在天元，第二到第五手分别下在中央3×3、5×5、7×7和9×9区域内。", "The first move is at tengen. Moves two through five are in the central 3×3, 5×5, 7×7 and 9×9 areas respectively."],
+        ["前五手每落一子，对方都可以决定是否换色。", "After each of the first five stones, the other player may decide whether to swap colors."],
+        ["黑白仍然轮流落子，换色只改变谁执黑、谁执白。", "Black and white still alternate. Swapping only changes who plays black and who plays white."],
+        ["从第六手起，落子不再受限。前五手都能换色，谁要是摆出明显偏向自己一方的局面，对手就能换色，把优势拿走。", "From the sixth move onward, there are no placement restrictions. Since swapping is possible after each of the first five moves, if a player sets up a position that favors their color, the other player can swap and take the advantage."]
       ],
       "review": { "by": "agent", "on": "2026-12-15" }
     }
@@ -99,37 +99,37 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "overline": {
-      "description": ["完全不能形成六子或更多连成一线，六连也不算获胜。", "May not make six or more in a row at all, and six never wins."],
+      "description": ["禁止下出六子或更多棋子连成一线的长连，六连也不算获胜。", "An overline of six or more stones is forbidden, and six in a row does not win either."],
       "from": ["连珠", "Renju"],
       "label": ["禁长连", "No overline"],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "exactLine": {
-      "description": ["长连不算获胜；这条线必须恰好是规定的长度。", "An overline does not win; the line must be exactly the length."],
+      "description": ["只有恰好连成规定数量的棋子才算获胜，长连不算。", "Only connecting exactly the required number of stones wins. An overline does not count."],
       "from": ["比赛规则五子棋、连珠", "Tournament Gomoku, Renju"],
       "label": ["恰好五子", "Exactly five"],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "openLine": {
-      "description": ["两端都被对手堵住的线不算获胜。", "A line shut in at both ends by the opponent does not win."],
+      "description": ["连成一线后，如果两端都被对手堵住，就不算获胜。", "A completed line does not win if the opponent blocks both ends."],
       "from": ["Caro", "Caro"],
-      "label": ["仅限开放的线", "Open line only"],
+      "label": ["至少一端未封", "At least one end unblocked."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longerLine": {
       "description": ["需要比对手多连一子。", "Needs one more stone in a row than the opponent."],
-      "from": ["一种传统的五子棋让子", "A traditional gomoku handicap"],
+      "from": ["五子棋的一种传统让棋规则", "A traditional Gomoku handicap rule"],
       "label": ["多连一子", "One more in a row"],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "singleStone": {
       "description": ["游戏规定每回合下两颗时，每回合只下一颗。", "Places one stone a turn where the game gives two."],
       "from": ["六子棋", "Connect6"],
-      "label": ["每回合一颗棋子", "One stone a turn"],
+      "label": ["每回合一子", "One stone per turn"],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "noCaptures": {
-      "description": ["夹住一对也吃不到任何东西。", "Flanking a pair takes nothing."],
+      "description": ["即使夹住对方的一对棋子，也不能吃掉它们。", "Even if you flank an opposing pair, you cannot capture it."],
       "from": ["Ninuki连珠", "Ninuki-renju"],
       "label": ["不能吃子", "No captures"],
       "review": { "by": "agent", "on": "2026-12-15" }

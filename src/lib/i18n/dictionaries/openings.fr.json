@@ -10,7 +10,7 @@
     },
     "pro": {
       "label": "Pro",
-      "tagline": ["La deuxième pierre de Noir doit sortir du 5×5 central.", "Black's second stone must leave the central 5×5."],
+      "tagline": ["Posez la deuxième pierre noire hors du carré central de 5 × 5.", "Place Black’s second stone outside the central 5 × 5 square."],
       "rules": [
         ["Noir ouvre au tengen, le point central.", "Black opens at tengen, the centre point."],
         ["La première pierre de Blanc peut aller n’importe où.", "White's first stone may go anywhere."],
@@ -21,7 +21,7 @@
     },
     "longPro": {
       "label": "Long Pro",
-      "tagline": ["La deuxième pierre de Noir doit sortir du 7×7 central.", "Black's second stone must leave the central 7×7."],
+      "tagline": ["Posez la deuxième pierre noire hors du carré central de 7 × 7.", "Place Black’s second stone outside the central 7 × 7 square."],
       "rules": [
         ["Noir ouvre au tengen.", "Black opens at tengen."],
         ["La première pierre de Blanc peut aller n’importe où.", "White's first stone may go anywhere."],
@@ -42,7 +42,7 @@
     },
     "swap2": {
       "label": "Swap2",
-      "tagline": ["Comme Swap, mais celui qui choisit peut ajouter deux pierres et renvoyer le choix à l’autre.", "As Swap, but the chooser may add two stones and hand the choice back."],
+      "tagline": ["Comme à l’ouverture Swap, la personne qui choisit peut prendre une couleur. Elle peut aussi ajouter deux pierres et laisser l’autre personne choisir.", "As in the Swap opening, the chooser can pick a colour. They can also place two extra stones and let the other person choose."],
       "rules": [
         ["Le joueur 1 place trois pierres : noire, blanche, noire.", "Player 1 places three stones: black, white, black."],
         ["Le joueur 2 choisit : jouer Noir, jouer Blanc, ou ajouter deux pierres de plus — blanche puis noire — et laisser plutôt le joueur 1 choisir la couleur.", "Player 2 chooses: play black, play white, or add two more stones — white then black — and let Player 1 choose the colour instead."],
@@ -79,7 +79,7 @@
       "rules": [
         ["La première pierre va sur le tengen; la deuxième à l’intérieur du 3×3, la troisième à l’intérieur du 5×5, la quatrième à l’intérieur du 7×7 et la cinquième à l’intérieur du 9×9.", "The first stone goes on tengen; the second inside the 3×3, the third inside the 5×5, the fourth inside the 7×7 and the fifth inside the 9×9."],
         ["Après chacune de ces cinq pierres, le joueur qui ne l’a pas posée peut échanger les couleurs ou garder la sienne.", "After each of those five stones, the player who did not lay it may swap colours or keep their own."],
-        ["Les couleurs alternent comme d’habitude tout du long; seules les places qui les tiennent changent.", "Colours alternate as usual throughout; only the seats holding them change."],
+        ["Les couleurs continuent d’alterner. Un échange change seulement la personne qui joue chaque couleur.", "Colours keep alternating. A swap only changes the person playing each colour."],
         ["À partir de la sixième pierre, la partie est sans restriction. Comme l’échange revient si souvent, une pierre déséquilibrée, à n’importe quel moment, cède simplement sa couleur à l’autre.", "From the sixth stone the game is unrestricted. Because the swap comes so often, an unbalanced stone at any point simply hands its colour away."]
       ],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -101,11 +101,11 @@
     "overline": {
       "description": ["Ne peut jamais faire six alignés ou plus, et six ne gagnent jamais.", "May not make six or more in a row at all, and six never wins."],
       "from": ["Renju", "Renju"],
-      "label": ["Pas de surligne", "No overline"],
+      "label": ["Au plus cinq pierres alignées", "At most five stones in a row"],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "exactLine": {
-      "description": ["Une surligne ne gagne pas; la ligne doit avoir exactement la longueur voulue.", "An overline does not win; the line must be exactly the length."],
+      "description": ["Un alignement trop long ne gagne pas. Il faut exactement le nombre de pierres demandé.", "An overline does not win. You need exactly the required number of stones."],
       "from": ["Gomoku de tournoi, Renju", "Tournament Gomoku, Renju"],
       "label": ["Exactement cinq", "Exactly five"],
       "review": { "by": "agent", "on": "2026-12-15" }

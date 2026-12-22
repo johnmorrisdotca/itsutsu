@@ -22,7 +22,7 @@
         ["Una ficha se mueve por una fila, una columna o una diagonal, exactamente tantas casillas como fichas, de cualquier color, haya en esa línea.", "A man moves along a row, a column or a diagonal, exactly as many squares as there are men of either colour on that line."],
         ["Puede saltar sobre sus propias fichas, pero nunca sobre las del otro bando, y captura una ficha enemiga al caer sobre ella.", "It may jump its own men but never the other side's, and it takes an enemy man by landing on it."],
         ["Gana quien une todas sus fichas en un solo grupo, tocándose por los lados o por las esquinas. Una jugada que une a ambos bandos gana para quien la hizo.", "Win by joining all your men into one group, touching along sides or corners. A move that joins both sides wins for the one who moved."],
-        ["Cien jugadas cada uno sin capturar nada son tablas, conteo que es de este sitio y no de la regla publicada.", "A hundred moves each with nothing taken is a draw, which is this site's count and not the published rule."]
+        ["En este sitio, hay empate tras cien jugadas por jugador sin capturas. Este límite no forma parte de las reglas publicadas.", "On this site, there is a tie after a hundred moves per player without captures. This limit is not part of the published rules."]
       ],
       "board": ["8×8. Capture con cuidado: cuantas menos fichas tenga el otro bando, menos tiene que unir.", "8×8. Take with care: the fewer men the other side has, the fewer it has to join."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -35,7 +35,7 @@
         ["Cada jugador tiene cuatro damas. Las blancas mueven primero.", "Each player has four queens. White moves first."],
         ["Un turno consta de dos cosas: mueva una de sus damas cualquier distancia por una fila, columna o diagonal, sin pasar sobre nada, y luego dispare una flecha desde donde cayó, del mismo modo.", "A turn is two things: move one of your queens any distance along a row, column or diagonal, over nothing, and then shoot an arrow from where it landed, the same way."],
         ["La casilla de una flecha queda fuera de juego para siempre. Nada puede detenerse en ella ni cruzarla. Una dama puede disparar hacia atrás, por donde vino.", "An arrow's square is gone for good. Nothing can stop on it or cross it. A queen may shoot back the way it came."],
-        ["Quien no pueda mover y disparar en su turno ha perdido. No hay tablas.", "A player who cannot move and shoot on their turn has lost. There are no draws."]
+        ["Pierde quien no pueda mover y disparar en su turno. No hay empate.", "Whoever cannot move and shoot on their turn loses. There is no tie."]
       ],
       "board": ["10×10. Al principio, colóquese donde sus damas alcancen más casillas; más tarde, cerque una sala a la que solo ellas puedan llegar, y cuéntela.", "10×10. Early on, stand where your queens reach the most squares; later, fence off a room only they can get to, and count it."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -56,7 +56,7 @@
     },
     "hex": {
       "label": ["Hex", "Hex"],
-      "tagline": ["Una los dos lados propios del tablero con una cadena ininterrumpida. Las tablas son imposibles.", "Join your own two sides of the board with an unbroken chain. A draw is impossible."],
+      "tagline": ["Una sus dos lados del tablero con una cadena continua. No puede haber empate.", "Join your two sides of the board with a continuous chain. A tie is impossible."],
       "origin": ["Descubierto dos veces: por Piet Hein en Copenhague en 1942, y de nuevo por John Nash en Princeton en 1948, de quien se dice que demostró que el primer jugador gana con juego perfecto sin que nadie averiguara cómo. La demostración de que no puede acabar en tablas es el mismo argumento.", "Found twice: by Piet Hein in Copenhagen in 1942, and again by John Nash at Princeton in 1948, who is said to have proved that the first player wins with perfect play without anyone finding out how. The proof that it cannot end in a draw is the same argument."],
       "rules": [
         ["El tablero es un rombo trazado como una retícula triangular; una piedra se sitúa donde se cruzan las líneas, y cada punto toca otros seis. Las negras poseen los lados superior e inferior, las blancas el izquierdo y el derecho.", "The board is a rhombus ruled as a triangular lattice; a stone sits where the lines cross, and each point touches six others. Black owns the top and bottom sides, White the left and right."],

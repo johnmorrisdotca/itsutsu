@@ -457,9 +457,9 @@
     },
     "forkPlayed": {
       "label": "分支",
-      "blurb": "因为从一局已结束对局的中间继续下一个局面。",
-      "sentence": "继续下了一个局面。",
-      "back": "A fork. For playing a position on from the middle of a finished game.. A position played on.",
+      "blurb": "从一局已结束的对局里选一个中途局面，接着另下一局。",
+      "sentence": "已从旧局面另开一局。",
+      "back": "Fork. Start a new game from a position in the middle of a finished game. Continued from an earlier position.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "timeGiven": {

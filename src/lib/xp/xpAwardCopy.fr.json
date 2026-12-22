@@ -3,15 +3,15 @@
     "joined": {
       "label": "Inscription",
       "blurb": "Pour être ici, tout simplement. Une seule fois.",
-      "sentence": "Bienvenue sur Itsutsu.",
-      "back": "Joined. For being here at all. Once, ever.. Welcome to Itsutsu.",
+      "sentence": "Bienvenue sur itsutsu.",
+      "back": "Welcome to itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dailyVisit": {
       "label": "Un nouveau jour",
-      "blurb": "Pour avoir jeté un coup d’œil ici, une fois par jour.",
+      "blurb": "Pour une visite sur le site. Une fois par jour.",
       "sentence": "Content de vous revoir.",
-      "back": "A new day. For looking in, once a day.. Good to see you again.",
+      "back": "For a visit to the site. Once per day.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dayStreak7": {
@@ -37,9 +37,9 @@
     },
     "dayStreak365": {
       "label": "Un an de suite",
-      "blurb": "Pour une année entière sans manquer un jour. Cela se répète, donc cela vaut la peine de recommencer.",
+      "blurb": "Pour une année entière de visites sans manquer un jour. Cette récompense peut être gagnée de nouveau.",
       "sentence": "Un an sans manquer un jour.",
-      "back": "A year running. For a whole year without missing a day. It repeats, so it is worth repeating for.. A year without missing a day.",
+      "back": "For a full year of visits without missing a day. This award can be earned again.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "weekendGame": {
@@ -50,38 +50,38 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "backFromAway": {
-      "label": "De retour d’absence",
+      "label": "Retour après une absence",
       "blurb": "Pour être de retour après une absence.",
-      "sentence": "Bon retour.",
-      "back": "Back from away. For coming back after time away.. Welcome back.",
+      "sentence": "Heureux de vous revoir.",
+      "back": "Glad to see you again.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearHere": {
-      "label": "Un an sur Itsutsu",
+      "label": "Un an sur itsutsu",
       "blurb": "Pour chaque année depuis votre inscription, avec cent parties jouées ici.",
-      "sentence": "Une année de plus sur Itsutsu.",
-      "back": "A year on Itsutsu. For every year since you joined, with a hundred games played here.. Another year on Itsutsu.",
+      "sentence": "Une année de plus sur itsutsu.",
+      "back": "One more year on itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearsHere5": {
-      "label": "Cinq ans sur Itsutsu",
+      "label": "Cinq ans sur itsutsu",
       "blurb": "Pour cinq ans depuis votre inscription, avec cent parties jouées ici. Une seule fois.",
-      "sentence": "Cinq ans sur Itsutsu.",
-      "back": "Five years on Itsutsu. For five years since you joined, with a hundred games played here. Once.. Five years on Itsutsu.",
+      "sentence": "Cinq ans sur itsutsu.",
+      "back": "Five years on itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearsHere10": {
-      "label": "Dix ans sur Itsutsu",
+      "label": "Dix ans sur itsutsu",
       "blurb": "Pour dix ans depuis votre inscription, avec cent parties jouées ici. Une seule fois.",
-      "sentence": "Dix ans sur Itsutsu.",
-      "back": "Ten years on Itsutsu. For ten years since you joined, with a hundred games played here. Once.. Ten years on Itsutsu.",
+      "sentence": "Dix ans sur itsutsu.",
+      "back": "Ten years on itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstGameEver": {
       "label": "Votre première partie",
       "blurb": "Pour avoir terminé votre toute première partie ici.",
-      "sentence": "Votre première partie sur Itsutsu.",
-      "back": "Your first game. For finishing your very first game here.. Your first game on Itsutsu.",
+      "sentence": "Votre première partie sur itsutsu.",
+      "back": "Your first game on itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "gameFinished": {
@@ -100,9 +100,9 @@
     },
     "wonVsPerson": {
       "label": "Gagné contre une personne",
-      "blurb": "En plus de la victoire, pour avoir battu quelqu’un plutôt que quelque chose.",
-      "sentence": "Vous avez battu une vraie personne.",
-      "back": "Won against a person. On top of the win, for beating somebody rather than something.. Beat a real person.",
+      "blurb": "Un bonus pour une victoire contre une personne.",
+      "sentence": "Vous avez battu un adversaire humain.",
+      "back": "You beat a human opponent.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wonVsBuddy": {
@@ -115,8 +115,8 @@
     "revengeWin": {
       "label": "Renversement",
       "blurb": "Pour avoir battu quelqu’un à un jeu où cette personne vous avait battu. Une fois par rivalité.",
-      "sentence": "Vous avez renversé celle-là.",
-      "back": "Turned it around. For beating somebody at a game they had beaten you at. Once per rivalry.. You turned that one around.",
+      "sentence": "Vous avez pris votre revanche.",
+      "back": "You got your revenge.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longGame": {
@@ -156,30 +156,30 @@
     },
     "upsetWin": {
       "label": "Une surprise",
-      "blurb": "En plus de la victoire, pour avoir battu un joueur établi coté au moins cent points au-dessus de vous.",
+      "blurb": "Un bonus pour avoir battu un joueur dont la cote établie dépasse la vôtre d’au moins 100 points.",
       "sentence": "Vous avez battu quelqu’un de meilleur que vous.",
-      "back": "An upset. On top of the win, for beating an established player rated at least a hundred above you.. You beat somebody better than you.",
+      "back": "A bonus for beating a player whose established rating is at least 100 points above yours.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "bigUpsetWin": {
       "label": "Une grosse surprise",
-      "blurb": "En plus de la victoire, pour avoir battu un joueur établi coté au moins deux cents points au-dessus de vous.",
+      "blurb": "Un bonus pour avoir battu un joueur dont la cote établie dépasse la vôtre d’au moins 200 points.",
       "sentence": "Vous avez battu quelqu’un de bien meilleur que vous.",
-      "back": "A big upset. On top of the win, for beating an established player rated at least two hundred above you.. You beat somebody far better than you.",
+      "back": "A bonus for beating a player whose established rating is at least 200 points above yours.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "giantKilled": {
       "label": "Un géant abattu",
-      "blurb": "En plus de la victoire, pour avoir battu un joueur très bien classé coté au moins trois cents points au-dessus de vous.",
+      "blurb": "Un bonus pour avoir battu un joueur très bien classé dont la cote dépasse la vôtre d’au moins 300 points.",
       "sentence": "Vous avez battu l’un des meilleurs joueurs d’ici.",
-      "back": "A giant killed. On top of the win, for beating a highly ranked player rated at least three hundred above you.. You beat one of the best players here.",
+      "back": "A bonus for beating a highly ranked player rated at least 300 points above you.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstOfVariant": {
-      "label": "Un jeu que vous n’aviez pas joué",
+      "label": "Nouveau jeu essayé",
       "blurb": "Pour votre première partie d’un jeu. Il y en a {games}.",
       "sentence": "Un jeu que vous n’aviez jamais joué.",
-      "back": "A game you had not played. For your first game of a game. There are {games} of them.. A game you had never played.",
+      "back": "New game tried",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstWinAtVariant": {
@@ -190,10 +190,10 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstOfFamily": {
-      "label": "Une famille que vous ne connaissiez pas",
+      "label": "Nouvelle famille essayée",
       "blurb": "Pour votre première partie d’une des {families} familles.",
-      "sentence": "Toute une famille que vous ne connaissiez pas.",
-      "back": "A family you had not met. For your first game from one of the {families} families.. A whole family you had not met.",
+      "sentence": "Vous avez essayé un jeu d’une nouvelle famille.",
+      "back": "You tried a game in a new family.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyFamilyPlayed": {
@@ -212,9 +212,9 @@
     },
     "everyVariantWonInFamily": {
       "label": "Une famille gagnée",
-      "blurb": "Pour avoir gagné à chaque jeu d’une famille de plus d’un jeu. Versé à la victoire qui la complète.",
+      "blurb": "Pour avoir gagné à tous les jeux d’une même famille qui en compte plusieurs. La dernière victoire déclenche la récompense.",
       "sentence": "Vous avez gagné à chaque jeu de cette famille.",
-      "back": "A family won. For winning at every game in a family of more than one game. Paid on the win that completes it.. You have won at every game in this family.",
+      "back": "For winning at every game in a family with more than one game. The final win triggers the award.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "puzzleSolved": {
@@ -226,9 +226,9 @@
     },
     "puzzleEnded": {
       "label": "Casse-tête joué jusqu’au bout",
-      "blurb": "Pour avoir joué un casse-tête jusqu’à sa fin sans le résoudre : un mot jusqu’à son dernier essai, ou n’importe quel casse-tête jusqu’à la fin de sa minuterie. Le même casse-tête ne rapporte qu’une fois.",
+      "blurb": "Pour avoir épuisé vos essais dans un jeu de mots ou atteint la fin du temps imparti dans un casse-tête sans le résoudre. Chaque casse-tête ne rapporte qu’une fois.",
       "sentence": "Un casse-tête joué jusqu’au bout.",
-      "back": "Puzzle played out. For playing a puzzle to its end without solving it: a word to its last guess, or any puzzle until its clock runs out. The same puzzle pays once.. A puzzle played to the end.",
+      "back": "For using all your guesses in a word game or running out of time on a puzzle without solving it. Each puzzle earns this award only once.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "raceWon": {
@@ -289,9 +289,9 @@
     },
     "losses100": {
       "label": "Marchepied",
-      "blurb": "Pour cent défaites à un jeu. Des gagnants ont grimpé sur vous, et ils vous remercient.",
+      "blurb": "Pour cent défaites au même jeu. Les victoires de vos adversaires les ont fait monter au classement, et ils vous en remercient.",
       "sentence": "Cent défaites à ce jeu. Un marchepied.",
-      "back": "Stepping Stone. For a hundred losses at one game. Winners climbed on you, and thank you.. A hundred losses at this game. A stepping stone.",
+      "back": "For a hundred losses at the same game. Your opponents’ wins moved them up the leaderboard, and they thank you for it.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses250": {
@@ -318,85 +318,85 @@
     "draws10": {
       "label": "Artiste de l’impasse",
       "blurb": "Pour dix parties nulles à un jeu. Personne ne vous a dépassé, et vous n’avez dépassé personne.",
-      "sentence": "Dix nulles à ce jeu. Un artiste de l’impasse.",
-      "back": "Stalemate Artist. For ten drawn games at one game. Nobody got past you, and you got past nobody.. Ten draws at this game. A stalemate artist.",
+      "sentence": "Dix parties nulles à ce jeu. L’art de tenir bon.",
+      "back": "Ten draws at this game. The art of holding on.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouse": {
       "label": "Salle comble",
-      "blurb": "Pour votre premier plateau plein : vingt parties à la fois, chacune avec un adversaire qui répond.",
+      "blurb": "Pour vos vingt premières parties en cours en même temps, chacune contre un adversaire qui répond.",
       "sentence": "Une salle comble. Vingt parties en cours.",
-      "back": "Full House. For your first full board: twenty games at once, every one of them answered by an opponent.. A full house. Twenty games on the go.",
+      "back": "For your first twenty games in progress at the same time, each against an opponent who responds.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "cleanSweepFirst": {
-      "label": "Première ardoise propre",
-      "blurb": "En plus de l’ardoise propre du jour, pour le premier jour où vous avez fait avancer un plateau plein. Une seule fois.",
-      "sentence": "Votre première ardoise propre.",
-      "back": "First Clean Sweep. On top of the day's Clean Sweep, for the first day you kept a full board moving. Once.. Your first clean sweep.",
+      "label": "Première journée à jour",
+      "blurb": "Un bonus pour la première journée où vous avez joué alors que vingt parties étaient en cours et qu’il ne vous restait aucun coup à jouer. Une seule fois.",
+      "sentence": "Votre première journée sans coup en attente.",
+      "back": "Your first day with no move waiting.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "cleanSweep": {
-      "label": "Ardoise propre",
-      "blurb": "Pour une journée à plateau plein sans rien qui attende votre coup, et des coups joués ce jour-là.",
-      "sentence": "Une ardoise propre : plus rien ne vous attend.",
-      "back": "Clean Sweep. For a day at a full board with nothing left waiting on your move, and moves made that day.. A clean sweep: nothing left waiting on you.",
+      "label": "À jour dans vos parties",
+      "blurb": "Pour une journée où vous avez joué avec vingt parties en cours, sans laisser de coup en attente.",
+      "sentence": "Vous êtes à jour dans vos parties. Aucun coup en attente.",
+      "back": "You are caught up on your games. No move is waiting.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo7": {
-      "label": "Combo salle comble ×7",
-      "blurb": "Pour sept ardoises propres de suite : un plateau plein, qui avance, chaque jour pendant une semaine.",
-      "sentence": "Sept jours de salles combles, qui avancent.",
-      "back": "Full House Combo ×7. For seven clean sweeps in a row: a full board, kept moving, every day for a week.. Seven days of full houses, kept moving.",
+      "label": "À jour pendant 7 jours",
+      "blurb": "Pour sept jours de suite à jouer avec vingt parties en cours, sans laisser de coup en attente.",
+      "sentence": "7 jours avec vingt parties en cours et aucun coup en attente.",
+      "back": "Seven days with twenty games in progress and no move waiting.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo15": {
-      "label": "Combo salle comble ×15",
-      "blurb": "Pour quinze ardoises propres de suite : un plateau plein, qui avance, chaque jour.",
-      "sentence": "Quinze jours de salles combles, qui avancent.",
-      "back": "Full House Combo ×15. For fifteen clean sweeps in a row: a full board, kept moving, every day.. Fifteen days of full houses, kept moving.",
+      "label": "À jour pendant 15 jours",
+      "blurb": "Pour quinze jours de suite à jouer avec vingt parties en cours, sans laisser de coup en attente.",
+      "sentence": "15 jours avec vingt parties en cours et aucun coup en attente.",
+      "back": "Fifteen days with twenty games in progress and no move waiting.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo30": {
-      "label": "Combo salle comble ×30",
-      "blurb": "Pour trente ardoises propres de suite : un mois à plateau plein, qui avance.",
-      "sentence": "Trente jours de salles combles, qui avancent.",
-      "back": "Full House Combo ×30. For thirty clean sweeps in a row: a month at a full board, kept moving.. Thirty days of full houses, kept moving.",
+      "label": "À jour pendant 30 jours",
+      "blurb": "Pour trente jours de suite à jouer avec vingt parties en cours, sans laisser de coup en attente.",
+      "sentence": "30 jours avec vingt parties en cours et aucun coup en attente.",
+      "back": "Thirty days with twenty games in progress and no move waiting.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo60": {
-      "label": "Combo salle comble ×60",
-      "blurb": "Pour soixante ardoises propres de suite : deux mois à plateau plein, qui avance.",
-      "sentence": "Soixante jours de salles combles, qui avancent.",
-      "back": "Full House Combo ×60. For sixty clean sweeps in a row: two months at a full board, kept moving.. Sixty days of full houses, kept moving.",
+      "label": "À jour pendant 60 jours",
+      "blurb": "Pour soixante jours de suite à jouer avec vingt parties en cours, sans laisser de coup en attente.",
+      "sentence": "60 jours avec vingt parties en cours et aucun coup en attente.",
+      "back": "Sixty days with twenty games in progress and no move waiting.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo120": {
-      "label": "Combo salle comble ×120",
-      "blurb": "Pour cent vingt ardoises propres de suite : quatre mois à plateau plein.",
-      "sentence": "Cent vingt jours de salles combles.",
-      "back": "Full House Combo ×120. For a hundred and twenty clean sweeps in a row: four months at a full board.. A hundred and twenty days of full houses.",
+      "label": "À jour pendant 120 jours",
+      "blurb": "Pour cent vingt jours de suite à jouer avec vingt parties en cours, sans laisser de coup en attente.",
+      "sentence": "120 jours avec vingt parties en cours et aucun coup en attente.",
+      "back": "A hundred and twenty days with twenty games in progress and no move waiting.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo250": {
-      "label": "Combo salle comble ×250",
-      "blurb": "Pour deux cent cinquante ardoises propres de suite à plateau plein.",
-      "sentence": "Deux cent cinquante jours de salles combles.",
-      "back": "Full House Combo ×250. For two hundred and fifty clean sweeps in a row at a full board.. Two hundred and fifty days of full houses.",
+      "label": "À jour pendant 250 jours",
+      "blurb": "Pour deux cent cinquante jours de suite à jouer avec vingt parties en cours, sans laisser de coup en attente.",
+      "sentence": "250 jours avec vingt parties en cours et aucun coup en attente.",
+      "back": "Two hundred and fifty days with twenty games in progress and no move waiting.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo500": {
-      "label": "Combo salle comble ×500",
-      "blurb": "Pour cinq cents ardoises propres de suite à plateau plein.",
-      "sentence": "Cinq cents jours de salles combles.",
-      "back": "Full House Combo ×500. For five hundred clean sweeps in a row at a full board.. Five hundred days of full houses.",
+      "label": "À jour pendant 500 jours",
+      "blurb": "Pour cinq cents jours de suite à jouer avec vingt parties en cours, sans laisser de coup en attente.",
+      "sentence": "500 jours avec vingt parties en cours et aucun coup en attente.",
+      "back": "Five hundred days with twenty games in progress and no move waiting.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo1000": {
-      "label": "Combo salle comble ×1000",
-      "blurb": "Pour mille ardoises propres de suite à plateau plein. Personne n’arrive ici par accident.",
-      "sentence": "Mille jours de salles combles.",
-      "back": "Full House Combo ×1000. For a thousand clean sweeps in a row at a full board. Nobody gets here by accident.. A thousand days of full houses.",
+      "label": "À jour pendant 1000 jours",
+      "blurb": "Pour mille jours de suite à jouer avec vingt parties en cours, sans laisser de coup en attente. Il faut de la détermination pour en arriver là.",
+      "sentence": "1000 jours avec vingt parties en cours et aucun coup en attente.",
+      "back": "A thousand days with twenty games in progress and no move waiting.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "gradeBeaten": {
@@ -435,17 +435,17 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "challengeSent": {
-      "label": "Partie proposée",
-      "blurb": "Pour avoir proposé une partie à quelqu’un.",
-      "sentence": "Partie proposée.",
-      "back": "Game offered. For offering somebody a game.. Game offered.",
+      "label": "Invitation à jouer",
+      "blurb": "Pour avoir invité quelqu’un à jouer.",
+      "sentence": "Vous avez envoyé une invitation à jouer.",
+      "back": "You sent an invitation to play.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "challengeAnswered": {
-      "label": "Offre acceptée",
-      "blurb": "Pour avoir répondu par un coup à l’offre de partie de quelqu’un.",
-      "sentence": "Offre acceptée.",
-      "back": "Offer answered. For answering somebody's offer of a game with a move.. Offer answered.",
+      "label": "Invitation acceptée",
+      "blurb": "Pour avoir répondu à une invitation en jouant votre premier coup.",
+      "sentence": "Vous avez accepté l’invitation.",
+      "back": "You accepted the invitation.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "rematchPlayed": {
@@ -456,10 +456,10 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "forkPlayed": {
-      "label": "Une bifurcation",
-      "blurb": "Pour avoir poursuivi une position à partir du milieu d’une partie terminée.",
-      "sentence": "Une position poursuivie.",
-      "back": "A fork. For playing a position on from the middle of a finished game.. A position played on.",
+      "label": "Repartir d’une position",
+      "blurb": "Pour avoir commencé une nouvelle partie à partir d’une position d’une partie terminée.",
+      "sentence": "Vous avez repris le jeu à partir d’une position choisie.",
+      "back": "You resumed play from a chosen position.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "timeGiven": {

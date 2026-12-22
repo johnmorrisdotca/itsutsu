@@ -3,110 +3,110 @@
     "copy": {
       "saveTheCharacter": {
         "label": ["拯救角色", "Save the Character"],
-        "tagline": ["画一条线来保护他，松手，让他在三秒钟内躲开蜜蜂和石头。", "Draw one line to shelter him, let go, and keep him safe from the bees and the rocks for three seconds."],
-        "origin": ["一种充斥手机的小型物理游戏：画一个形状，让它落下，看它能不能撑住。这里的规则是我们自己的，基于Karakuri软件包的物理引擎，蜜蜂、石头和线条都是用代码画出来的。这个创意不属于任何人。", "A kind of small physics game that fills phones: draw a shape, let it fall, and see whether it holds. The rules here are our own, on the Karakuri package's physics, with bees, rocks and a line, all drawn in code. Nobody owns the idea."],
+        "tagline": ["画一条线保护角色。松手后，让他撑过三秒，别被蜜蜂或石头碰到。", "Draw one line to protect the character. After letting go, keep him safe for three seconds without letting bees or rocks touch him."],
+        "origin": ["这类物理小游戏在手机上很常见：画个形状，让它落下，看看能不能撑住。本站用 Karakuri 软件包模拟物理效果，规则由我们制定，蜜蜂、石头和线条都用代码绘制。这个点子不属于任何人。", "This type of physics minigame is common on phones: draw a shape, let it fall and see if it holds. This site uses the Karakuri package for physics, we set the rules, and bees, rocks and lines are drawn in code. Nobody owns the idea."],
         "rules": [
-          ["松手之前，什么都不会动。手指按下并拖动，画出一条线。它会消耗墨水，由棋盘底部的墨水条显示；墨水用完，线就停下。比拇指还短的线会被丢掉，你需要重新画。", "Before you let go, nothing moves. Put a finger down and drag to draw one line. It uses ink, shown by the bar at the foot of the board; when the ink is gone the line stops. A line shorter than a thumb is thrown away and you draw again."],
-          ["松手后，线变成一个实体并在重力作用下落下，落在台阶和角色身上，危险随之开始。", "When you let go, the line becomes a solid body and falls under gravity, landing on the ledges and on the character, and the danger starts."],
+          ["按住并拖动手指画一条线，松手前画面里的东西都不会动。底部的墨水条显示剩余墨水，用完就不能再画长。线比拇指还短的话，就得重画。", "Press and drag your finger to draw one line. Nothing in the scene moves until you let go. The ink bar at the bottom shows the ink remaining. Once it runs out, you cannot extend the line. If the line is shorter than a thumb, you have to redraw it."],
+          ["松手后，画出的线会变成实体，在重力作用下落到平台和角色身上。这时危险就来了。", "When you let go, the line you drew becomes solid and falls under gravity onto the platforms and character. That is when the danger starts."],
           ["蜜蜂径直飞向角色，并越过或绕过挡住它们的东西。石头从顶部的标记处落下，碰到线会弹开。", "Bees fly straight at the character and go over or round whatever blocks them. Rocks fall from the marks at the top and bounce off the line."],
-          ["获胜：松手三秒后，所有危险都已到来，角色没有被碰到，也没有从他的台阶上掉下去。", "Win: three seconds after you let go, with all the danger arrived, the character has not been touched and has not fallen off his ledge."],
-          ["落败：蜜蜂或石头碰到了他，或者他掉了下去。只有一条线；“重新开始”会给你同一关，让你重新画。", "Lose: a bee or a rock touches him, or he falls off. There is only one line; Restart gives you the same level to draw again."]
+          ["获胜：松手三秒后，所有危险都已出现，角色既没被碰到，也没从平台上掉下去。", "Win: Three seconds after you let go, all hazards have appeared, and the character has neither been touched nor fallen off the platform."],
+          ["落败：角色被蜜蜂或石头碰到，或从平台上掉下去。每次只能画一条线，点「重新开始」可以在同一关重画。", "Lose: The character is touched by a bee or rock or falls off the platform. You can draw only one line per attempt. Tap Restart to redraw on the same level."]
         ],
-        "board": ["五个关卡，从沿着地面飞来的蜜蜂，到下面没有地板的小台阶。在危险来的那一侧，把他围起来的线能获胜；挡在他头顶上的线挡不住从侧面来的蜜蜂。", "Five levels, from bees along the ground to a small ledge with no floor under it. A line that closes in round him on the side the danger comes from wins; a line over his head does not stop bees from the side."],
+        "board": ["五个关卡，从贴地飞来的蜜蜂到下方悬空的小平台。把危险来袭的一侧围住，就能护住角色。只遮住头顶，挡不住从侧面飞来的蜜蜂。", "Five levels, from bees flying close to the ground to a small platform with nothing below. Enclose the side the danger comes from to protect the character. Covering only his head cannot stop bees flying in from the side."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "pinRescue": {
         "label": ["拔针救援", "Pin Rescue"],
-        "tagline": ["按正确的顺序拔掉针：让英雄远离岩浆，并让他或金子到达安全的地方。", "Pull the pins in the right order: keep the hero out of the lava, and get him or the gold to the safe place."],
-        "origin": ["一种关于针和谜题的小型物理游戏：有东西搁在一根针上，你拔掉它之后会发生什么，就是游戏本身。这里的规则是我们自己的，基于Karakuri软件包的物理引擎，岩浆、水和石头都由粒子组成。这个创意不属于任何人。", "A kind of small physics game of pins and puzzles: something rests on a pin, and what happens when you pull it is the game. The rules here are our own, on the Karakuri package's physics, with lava, water and stone made of particles. Nobody owns the idea."],
+        "tagline": ["按正确顺序拔针，让主角避开岩浆，把他或金子送到安全区。", "Pull the pins in the right order, keep the hero away from lava, and get him or the gold into the safe area."],
+        "origin": ["这是个拔针解谜的物理小游戏。东西搁在插针上，拔掉插针，看看接下来会发生什么。本站用 Karakuri 软件包模拟物理效果，规则由我们制定，岩浆、水和石头都由粒子组成。这个点子不属于任何人。", "This is a physics minigame where you pull pins to solve puzzles. Things rest on the pins. Pull a pin and see what happens next. This site uses the Karakuri package for physics, we set the rules, and lava, water and stone are made of particles. Nobody owns the idea."],
         "rules": [
-          ["针是一根从固定它的墙里滑出来的杆。点按一根针或它的环，把它拔出来。拔出之后就一直在外面。", "A pin is a bar that slides out of the wall holding it. Tap a pin, or its ring, to pull it. Once pulled it stays out."],
-          ["拔掉一根针，搁在它上面的东西就会落下：英雄、金子、岩浆、水。英雄和金子是会落下、滚动并停住的圆盘；岩浆和水是会落下并流动的粒子堆。", "Pulling a pin lets what rests on it fall: the hero, the gold, the lava, the water. The hero and the gold are discs that fall, roll and rest; lava and water are heaps of particles that fall and pour."],
-          ["碰到英雄的岩浆会让你落败。尖刺也一样。在需要保住金子的关卡里，碰到金子的岩浆也会让你落败。", "Lava that touches the hero loses. So do spikes. Where the gold has to be saved, lava that touches the gold loses too."],
-          ["水遇到岩浆，两者都会变成石头，石头留在形成的地方并且是固体：英雄可以站在上面。", "Water that meets lava turns both to stone, which stays where it formed and is solid: the hero can stand on it."],
-          ["获胜：英雄（或者在有些关卡里是金子）静止在安全的地方，也就是绿色虚线框里。没有任何东西有时间限制；在两次拔针之间，等东西都稳定下来。", "Win: the hero (or the gold, in some levels) is at rest in the safe place, the green dashed box. Nothing is on a clock; wait for things to settle between pulls."]
+          ["插针是插在墙里的杆子。点插针或拉环就能把它拔出，拔出后不会复位。", "A pin is a rod inserted into a wall. Tap the pin or its ring to pull it out. It will not reset once pulled."],
+          ["拔掉插针，上面的主角、金子、岩浆或水就会落下。主角和金子都是圆盘，落下后会滚动，最后停住。岩浆和水由许多粒子组成，落下后会流动。", "Pull a pin and the hero, gold, lava or water resting on it falls. The hero and gold are both discs that roll after falling and eventually stop. Lava and water consist of many particles and flow after falling."],
+          ["主角碰到岩浆或尖刺就会落败。需要保住金子的关卡里，金子碰到岩浆也算落败。", "You lose if the hero touches lava or spikes. In levels where you need to save the gold, you also lose if the gold touches lava."],
+          ["水和岩浆一接触，就会一起凝固成石头。石头会留在原地，主角可以站在上面。", "When water and lava meet, they solidify together into stone. The stone stays in place, and the hero can stand on it."],
+          ["获胜：主角停在绿色虚线框标出的安全区内。有些关卡需要让金子停在安全区内。没有限时，每拔一根针，等画面里的东西都停稳了再拔下一根。", "Win: The hero comes to rest in the safe area marked by the green dashed box. Some levels require the gold to come to rest in the safe area. There is no time limit. After each pull, wait until everything on screen settles before pulling the next pin."]
         ],
-        "board": ["五个关卡，每次都有更多的针和更多落败的方式。拔得太早（水还在落下时就拔英雄的针），他就会在硬壳形成之前掉下去。", "Five levels, with more pins and more ways to lose each time. Pull too soon (the hero's pin while the water is still falling) and he goes before the crust is made."],
+        "board": ["共有五关，越往后插针越多，也越容易出错。水还没落完就拔掉主角脚下的插针，他会在岩浆表面凝固前掉下去。", "There are five levels, with more pins and more ways to go wrong as you progress. If you pull the pin under the hero before the water finishes falling, he will fall before the lava surface solidifies."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "nutsAndBolts": {
         "label": ["螺母与螺栓", "Nuts and Bolts"],
-        "tagline": ["按正确的顺序拧下板子：点按一颗没被盖住的螺丝，没有螺丝的板子就会掉下来。", "Unscrew the plates in the right order: tap a free screw, and a plate with none left falls away."],
-        "origin": ["一种小型的分类和排序谜题：板子被螺丝一层层固定，游戏就是它们被拆下来的顺序。这里的规则是我们自己的，每一关所需的最少槽位数是通过搜索算出来的，所以每一关都能通关。这个创意不属于任何人。", "A kind of small sorting-and-order puzzle: plates pinned in layers by screws, and the game is the order they come out in. The rules here are our own, and the fewest slots each level needs is worked out by a search, so every level can be won. Nobody owns the idea."],
+        "tagline": ["按正确顺序拆下板子。点一下露出的螺丝就能拆掉它，一块板子的螺丝全拆完，板子就会掉下来。", "Remove the plates in the right order. Tap an exposed screw to remove it. A plate falls once all its screws have been removed."],
+        "origin": ["这是个讲究分类和拆卸顺序的小游戏，几层板子用螺丝固定在一起。规则由我们制定，每一关都通过搜索算出了过关所需的最少槽位数，所以关关都有解。这个点子不属于任何人。", "This minigame is about sorting and removal order, with several layers of plates held together by screws. We set the rules and used a search to calculate the fewest slots needed to clear each level, so every level has a solution. Nobody owns the idea."],
         "rules": [
-          ["板子分层放置，每块用两到五颗螺丝固定在板上。上面的板子会遮住它盖住的下面的板子的螺丝。", "Plates lie in layers, pinned to the board by two to five screws each. A plate on top hides the screws of the plates under it that it covers."],
+          ["木板叠放，每块用两到五颗螺丝固定在底板上。上层木板会挡住下层木板的部分螺丝。", "The boards are layered, each fixed to the backing with two to five screws. Upper boards cover some screws on lower boards."],
           ["点按一颗露出来的螺丝，把它移到底部的一个暂存槽里。被盖住的螺丝不能点按。", "Tap a screw that is showing to move it to a holding slot at the bottom. A covered screw cannot be tapped."],
-          ["没有螺丝的板子会从棋盘上掉下，它固定的那些螺丝会离开槽位，所以它们占用的槽位又空出来了。", "A plate with no screw left falls off the board, and the screws it held leave their slots, so the slots they took are free again."],
-          ["获胜：每块板子都掉下去了。落败：每个暂存槽都满了，棋盘上还有板子。", "Win: every plate has fallen. Lose: every holding slot is full and a plate is still on the board."],
-          ["每一关的槽位数正好等于最佳玩法所需的数量，所以同时从很多板子上拿螺丝会把槽位填满而落败。", "Each level has exactly as many slots as the best order of play needs, so taking screws from many plates at once fills them and loses."]
+          ["一块板子的螺丝全拆完，板子就会从底板上掉下来。原先固定这块板子的螺丝也会从暂存槽里移走，腾出槽位。", "Once all screws have been removed from a plate, it falls off the backing board. The screws that held the plate in place are removed from the holding slots, freeing them."],
+          ["获胜：所有板子都掉下来了。落败：暂存槽全满了，底板上却还有板子。", "Win: All plates have fallen. Lose: All holding slots are full while a plate remains on the backing board."],
+          ["每关的暂存槽只够最省槽位的拆法用。同时从太多块板子上拆螺丝，就会占满暂存槽而落败。", "Each level has only enough holding slots for the most slot-efficient removal order. Remove screws from too many plates at once and you will fill the slots and lose."]
         ],
-        "board": ["五个关卡，从三块板子六颗螺丝，到七块板子二十二颗螺丝。能做到的话，一次完成一块板子。", "Five levels, from three plates and six screws to seven plates and twenty-two. Finish one plate at a time where you can."],
+        "board": ["共有五关，第一关有三块板子、六颗螺丝，最后一关有七块板子、二十二颗螺丝。尽量拆完一块板子再拆下一块。", "There are five levels. The first has three plates and six screws and the last has seven plates and twenty-two screws. Try to finish removing one plate before starting the next."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "stretchGrabber": {
         "label": ["伸缩抓手", "Stretch Grabber"],
-        "tagline": ["引导一条伸缩手臂绕过钉子和墙壁到达星星，不要碰到任何红色的东西。", "Lead a stretchy arm round pegs and walls to the star, without touching anything red."],
-        "origin": ["一种小型的够取谜题：一条从底座生长出来的手臂，一条绕过障碍的路，以及要躲开的危险。这里的规则是我们自己的。每一关到星星的最短路线是通过搜索找出来的，手臂被赋予这个长度再加一点余量。这个创意不属于任何人。", "A kind of small reaching puzzle: an arm that grows from a base, a way round things, and hazards to keep clear of. The rules here are our own. The shortest route to the star in each level was found by a search, and the arm is given that length and a little slack. Nobody owns the idea."],
+        "tagline": ["拖动伸缩手臂，绕过钉子和墙壁去够星星，别碰到红色的东西。", "Drag the stretchy arm around pegs and walls to reach the star without touching anything red."],
+        "origin": ["这是个伸手够星星的小游戏。手臂从底座伸出，你要绕过障碍、避开危险。规则由我们制定，每关都通过搜索找出到星星的最短路线，手臂比这条路线稍长一点。这个点子不属于任何人。", "This is a minigame about stretching an arm to reach a star. The arm extends from its base, and you have to go around obstacles and avoid hazards. We set the rules and used a search to find the shortest route to the star in each level. The arm is a little longer than that route. Nobody owns the idea."],
         "rules": [
-          ["用手指或鼠标抓住手臂的尖端并引导它。手臂就是尖端从底座出发走过的路径。", "Take hold of the arm's tip with a finger or the mouse and lead it. The arm is the path the tip has taken from the base."],
-          ["尖端不能进入钉子或墙壁，所以它会沿着它们滑动，手臂随之弯曲。手臂只能伸这么长；把尖端沿着手臂拉回，它就会收回来。", "The tip cannot enter a peg or a wall, so it slides along them and the arm bends round. The arm stretches only so far; bring the tip back along it and it draws in."],
+          ["用手指或鼠标拖动手臂前端。前端从底座走过的路线，就是手臂伸出的形状。", "Drag the tip of the arm with a finger or mouse. The route the tip takes from the base determines the shape of the extended arm."],
+          ["手臂前端穿不过钉子和墙壁，只能沿边缘滑动，手臂也会跟着弯过去。手臂能伸出的长度有限，沿原路拖回前端，就能把它收短。", "The arm tip cannot pass through pegs or walls. It slides along their edges, and the arm bends around them. The arm can extend only so far. Drag the tip back along its path to shorten it."],
           ["获胜：尖端碰到星星。", "Win: the tip touches the star."],
-          ["落败：手臂的任何部分碰到红色的团块或激光束。这是立刻发生的。", "Lose: any part of the arm touches a red blob or a laser beam. It is at once."],
+          ["落败：手臂任何部位一碰到红色团块或激光束，就会立即落败。", "Lose: You lose immediately if any part of the arm touches a red blob or a laser beam."],
           ["松手后手臂留在原处；再次抓住尖端就能继续。", "Let go and the arm stays where it is; take hold of the tip again to go on."]
         ],
-        "board": ["五个关卡，每次手臂多余的长度都更少：最后一关里，手臂只比最短路线长一点点。", "Five levels with less arm to spare each time: in the last, the arm is only a little longer than the shortest way."],
+        "board": ["共有五关，手臂的长度余量一关比一关少。最后一关，手臂只比最短路线长一点点。", "There are five levels, with less spare arm length in each successive level. In the last level, the arm is just a little longer than the shortest route."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "gridEscape": {
         "label": ["网格逃脱", "Grid Escape"],
-        "tagline": ["沿着滑道滑动方块来清出一条路，把钥匙方块从出口带出去。", "Slide the blocks along their lanes to clear a way, and take the key block out through the exit."],
-        "origin": ["一种滑块谜题，属于一个世纪以来在纸和塑料上玩的停车场谜题一类。这里的规则只根据规则本身写成，每一关都显示它的最少步数，这是通过搜索每一个局面算出来的。这个创意不属于任何人。", "A sliding-block puzzle in the family of the car-park puzzles that have been played on paper and plastic for a century. The rules here are written from the rules alone, and every level shows its fewest possible moves, worked out by a search of every position. Nobody owns the idea."],
+        "tagline": ["沿滑道移动方块，腾出一条路，让钥匙方块滑出出口。", "Slide blocks along their lanes to clear a path and slide the key block out through the exit."],
+        "origin": ["这是一类停车场式的滑块谜题。早在百年前，人们就在纸上或用塑料滑块玩这类谜题。本站只依据玩法规则制作，每关都逐一搜索所有局面，算出并显示最少步数。这个点子不属于任何人。", "This is a car-park-style sliding-block puzzle. A century ago, people were already playing this type of puzzle on paper or with plastic blocks. This version is based solely on the rules and searches all positions for each level to calculate and display the fewest moves. Nobody owns the idea."],
         "rules": [
-          ["棋盘是6×6。方块宽1格，长2或3格，横放或竖放，只能沿着它们的长度方向滑动。方块不能越过另一个方块，也不能离开棋盘。", "The board is 6 by 6. Blocks are 1 cell wide and 2 or 3 long, laid across or down, and slide only along their length. A block cannot pass another or leave the board."],
-          ["有一个方块，金色并带着钥匙，横放在第三行。出口是那一行右边缘的缺口。", "One block, gold with a key on it, lies across the third row. The exit is the gap in the right edge of that row."],
-          ["一步是把一个方块从原来的位置滑到松手的位置，可以滑任意多格。松手时回到起点的方块不算一步。", "A move is one block slid from where it was to where it is let go, by any number of cells. A block let go where it started is not a move."],
-          ["获胜：钥匙方块到达出口。落败：步数用完；每一关允许的步数是它最少步数的两倍再加六步。", "Win: the key block reaches the exit. Lose: the moves run out; each level allows twice its fewest moves, and six more."]
+          ["棋盘有6×6格。方块宽1格，长2格或3格，横放的只能左右滑，竖放的只能上下滑。方块不能穿过其他方块，也不能滑出棋盘。", "The board is 6 by 6 cells. Blocks are one cell wide and two or three cells long. Horizontal blocks only slide left or right, and vertical blocks only slide up or down. Blocks cannot pass through other blocks or slide off the board."],
+          ["第三行横放着一个标有钥匙的金色方块。这一行右边的缺口就是出口。", "A gold block marked with a key lies horizontally in the third row. The gap on the right of that row is the exit."],
+          ["拖动一个方块，松手就算一步，滑几格都一样。在原位松手不计步。", "Drag a block and release it to count one move, however many cells it slides. Releasing it in its original position does not count."],
+          ["获胜：钥匙方块到达出口。落败：用完步数还没到出口。每关的步数上限是最少步数的两倍再加六步。", "Win: The key block reaches the exit. Lose: You run out of moves before reaching the exit. Each level's move limit is twice the fewest moves plus six."]
         ],
         "board": ["五个关卡，最少步数从7步到36步。", "Five levels, from 7 moves to 36 at the fewest."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "ropeCut": {
         "label": ["割绳子", "Rope Cut"],
-        "tagline": ["在绳子上划过去把它割断，把灯笼安全带回家，不要让它掉进坑里。", "Swipe across a rope to cut it, and bring the lantern home without letting it fall into the pit."],
-        "origin": ["一种关于绳子和时机的小型物理游戏：有东西悬挂着，你割断，它就落下或摆动。这里的规则是我们自己的，基于Karakuri软件包的物理引擎，有灯笼、钩子、篮子和按钮。这个创意不属于任何人。", "A kind of small physics game of ropes and timing: something hangs, you cut, and it falls or swings. The rules here are our own, on the Karakuri package's physics, with a lantern, hooks, a basket and a button. Nobody owns the idea."],
+        "tagline": ["划过绳子把它割断，让灯笼安全回家，别掉进坑里。", "Swipe across the rope to cut it, get the lantern safely home, and keep it out of the pit."],
+        "origin": ["这个物理小游戏考验割绳子的时机。割断绳子，悬挂的东西就会掉落或摆动。本站用 Karakuri 软件包模拟物理效果，规则由我们制定，游戏里有灯笼、挂钩、篮子和按钮。这个点子不属于任何人。", "This physics minigame tests when you cut a rope. Cut the rope and whatever is hanging falls or swings. This site uses the Karakuri package for physics, we set the rules, and the game has a lantern, hooks, a basket and a button. Nobody owns the idea."],
         "rules": [
-          ["绳子是一串点。它的顶端固定在钩子上；它的底端是灯笼，灯笼又重又圆，停在平台上。", "A rope is a chain of points. Its top is fixed to a hook; its bottom is the lantern, which is heavy and round and rests on platforms."],
-          ["在绳子上划过去（用手指或鼠标在上面拖过）来割断它。一次划动会割断它经过的每一节绳子；什么都没划到的划动没有任何作用。", "Swipe across a rope (drag a finger or the mouse over it) to cut it. A swipe cuts every rope link it crosses; a swipe that crosses nothing does nothing."],
-          ["灯笼在第一次割断之前一直静止悬挂，然后一切都按物理规律运动。", "The lantern hangs still until the first cut, then everything moves by the physics."],
+          ["绳子由一串相连的点组成，上端固定在挂钩上，下端拴着又重又圆的灯笼。灯笼可以停在平台上。", "The rope consists of a chain of connected points, with its upper end fixed to a hook and its lower end tied to the heavy, round lantern. The lantern can rest on platforms."],
+          ["用手指划过绳子，或按住鼠标拖过绳子，就能割断它。划到哪一节，就割断哪一节。没划到绳子就不会有变化。", "Swipe a finger across the rope or hold and drag the mouse across it to cut it. Every rope segment the swipe crosses is cut. Nothing changes if the swipe misses the ropes."],
+          ["第一次割绳前，灯笼悬在原处不动。一割断，场景里的东西就会按物理规律运动。", "Until the first cut, the lantern hangs in place. Once you cut a rope, things in the scene move according to physics."],
           ["获胜：灯笼到达目标（绿色虚线框内），或者在按钮关卡里，碰到红色按钮。", "Win: the lantern reaches the target (inside the green dashed box) or, in the button levels, touches the red button."],
-          ["落败：灯笼掉到棋盘下方、掉进带尖刺的坑，或从两侧掉出去。有些关卡需要把握正确的时机，而不只是割对绳子。", "Lose: the lantern falls below the board, into the spiked pit, or out of the sides. Some levels need the right moment, not just the right rope."]
+          ["落败：灯笼掉出画面底部或两侧，或落进有尖刺的坑里。有些关卡既要割对绳子，也要选对时机。", "Lose: The lantern falls out of the bottom or sides of the scene or into a spiked pit. Some levels require cutting the right rope at the right time."]
         ],
         "board": ["五个关卡，从篮子上方的一根绳子，到三根绳子、一堵墙和高台阶上的一个按钮。", "Five levels, from one rope over a basket to three ropes, a wall and a button on a high ledge."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "tubeSort": {
         "label": ["试管排序", "Tube Sort"],
-        "tagline": ["把彩色的层从一根试管倒到另一根，直到每根有东西的试管里都只有一种颜色。", "Pour coloured layers from tube to tube until every filled tube holds one colour."],
-        "origin": ["一种小型的分类谜题，用试管里的彩色液体或层来玩。这里的规则是我们自己的，每一关都是由固定的种子发出来的，只有当搜索能找到获胜的办法、并且从中能走到死局时才保留。这个创意不属于任何人。", "A kind of small sorting puzzle, played with coloured liquid or layers in tubes. The rules here are our own, and every level was dealt from a fixed seed and kept only if a search finds a way to win it and a dead end can be reached from it. Nobody owns the idea."],
+        "tagline": ["在试管之间倒来倒去，直到每根装有液体的试管里都只剩一种颜色。", "Pour liquid between tubes until each tube containing liquid holds just one color."],
+        "origin": ["这是个给试管里的彩色液体分层归类的小游戏，规则由我们制定。每关用固定的随机种子生成，只有搜得到通关路线、也可能走进死局的关卡才会保留。这个点子不属于任何人。", "This minigame is about sorting layers of colored liquid in tubes, and we set the rules. Each level is generated using a fixed random seed, and we keep only levels where a search finds a solution and a dead end can also be reached. Nobody owns the idea."],
         "rules": [
-          ["一根试管最多装四层，每层一种颜色。点按一根试管把它拿起来，再点按另一根，把顶部的颜色倒过去。", "A tube holds up to four layers, each one colour. Tap a tube to pick it up, then tap another to pour the top colour across."],
-          ["当倒出的试管不是空的，倒入的试管没满，并且要么是空的，要么顶部是相同的颜色时，才可以倒。它会把顶部这种颜色的整段一起倒过去，只要有空间就倒多少。", "A pour is allowed when the tube poured from is not empty and the one poured into is not full and is either empty or has the same colour on top. It moves the whole run of that colour on top, as far as there is room."],
-          ["获胜：每根里面有东西的试管都只有一种颜色。", "Win: every tube that has anything in it holds a single colour."],
-          ["落败：没有任何有效的倒法了。把只有一种颜色的试管倒进空试管什么都不会改变，也不算是出路。", "Lose: no pour that does anything is left. Pouring a tube of one colour into an empty tube changes nothing, and does not count as a way out."],
-          ["每种颜色都有自己的小标记，这样没有颜色也能区分它们。", "Each colour has its own small mark, so that they can be told apart without the colour."]
+          ["每根试管最多装四层液体，每层一种颜色。先点一根试管，再点另一根，就能把最上面的颜色倒过去。", "Each tube holds up to four layers of liquid, each of one color. Tap one tube and then another to pour the top color over."],
+          ["要倒出的试管里得有液体。接收的试管得有空位，而且要么是空的，要么最上层颜色跟倒出的相同。顶部相连的同色液体会一起倒过去，直到倒完或倒满。", "The source tube must contain liquid. The receiving tube must have room and be either empty or have the same color on top. Consecutive layers of the same color at the top pour together until they are all poured or the receiving tube is full."],
+          ["获胜：每根装有液体的试管里都只剩一种颜色。", "Win: Each tube containing liquid holds just one color."],
+          ["落败：已经没有能改变局面的倒法了。把一种颜色从一根试管倒进空试管，只是给它换个位置，不算有出路。", "Lose: No pours that change the position remain. Pouring a single color from one tube into an empty tube merely changes its location and does not count as a way out."],
+          ["每种颜色都有自己的小标记，光看标记也能区分。", "Each color has its own small mark, so you can tell the colors apart by the marks alone."]
         ],
-        "board": ["五个关卡，从4根试管里的3种颜色，到8根里的7种颜色。尽可能长时间地保持空试管不被占用。", "Five levels, from 3 colours in 4 tubes to 7 colours in 8. Keep the empty tube free as long as you can."],
+        "board": ["共有五关，从4根试管、3种颜色，到8根试管、7种颜色。尽量让空试管多空一会儿。", "There are five levels, from four tubes and three colors to eight tubes and seven colors. Try to keep the empty tube empty for as long as possible."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "choiceStory": {
-        "label": ["选择故事", "Choice Story"],
-        "tagline": ["一个分三个阶段的故事：每个阶段，选一个能帮上忙的工具。", "A story in three stages: at each, pick the tool that helps."],
-        "origin": ["一种小型的故事书游戏，大人小孩都适合：有东西挡着路，有两个工具可选。文字平实友好，最糟的情况也只是扑通一声、嘣的一下或扑的一响。所有图画都是用代码画出来的。这个创意不属于任何人。", "A kind of small storybook game for children and grown-ups alike: something is in the way, and there are two tools to choose from. The words are plain and friendly, and the worst that ever happens is a splash, a boing or a flump. All the pictures are drawn in code. Nobody owns the idea."],
+        "label": ["故事闯关", "Story Challenge"],
+        "tagline": ["每个故事分三段，每一段都要选一个能帮上忙的工具。", "Each story has three stages. In each one, choose a tool that can help."],
+        "origin": ["这是个大人孩子都能玩的绘本小游戏。遇到挡路的东西，就从两个工具里选一个。故事用语简单亲切，就算选错，顶多也就是扑通一声、蹦一下，或是软绵绵地摔一跤。插图都用代码绘制。这个点子不属于任何人。", "This is a picture-book minigame for adults and children alike. When something blocks the way, choose one of two tools. The language is simple and friendly. If you choose wrong, the worst is a splash, a bounce or a soft tumble. All illustrations are drawn with code. Nobody owns the idea."],
         "rules": [
-          ["每一关是一个分三个阶段的故事。每个阶段会显示挡路的东西、角色，以及两个可以点按的工具。", "Each level is one story of three stages. A stage shows what is in the way, the character, and two tools to tap."],
-          ["点按正确的工具：一小段动画会展示它起作用，然后下一个阶段开始。第三个阶段之后，故事就赢了。", "Tap the right tool: a little animation shows it working and the next stage begins. After the third the story is won."],
-          ["点按错误的工具：会播放一次无害的失败，并有消息说明为什么没有帮上忙，然后这个阶段重新尝试。失误会被计数，如果没有失误，故事会以三颗星结束。", "Tap the wrong tool: it plays a harmless failure, a message says why it did not help, and the stage is tried again. The slips are counted, and the story ends with three stars if there were none."],
-          ["没有时间限制，也不会用完尝试次数。", "There is no clock and no way to run out of tries."]
+          ["每关是一个分三段的故事。每一段都会出现角色、挡路的东西和两个可选的工具，点一下就能选。", "Each level is a three-stage story. Each stage shows the character, an obstacle and two tools. Tap one to choose it."],
+          ["选对工具后，动画会演示工具怎么帮上忙，然后进入下一阶段。三个阶段都完成，就通关了。", "When you pick the right tool, an animation shows how it helps, then the next stage begins. Complete all three stages to clear the level."],
+          ["选错工具会播一小段无伤大雅的失败动画，告诉你为什么没能帮上忙，然后让你重试这一段。每次选错都会记下来，一次都没错就能拿到三颗星。", "Choosing the wrong tool plays a short animation of a harmless failure, tells you why it did not help, and lets you retry that stage. Each wrong choice is counted. Get them all right and you earn three stars."],
+          ["不限时，也不限尝试次数。", "There is no time limit or attempt limit."]
         ],
         "board": ["四个故事，十二个阶段：雨中散步、山洞里的一夜、下雪天和宝藏岛。", "Four stories, twelve stages: a rainy walk, a night in the cave, a snow day and treasure island."],
         "review": { "by": "agent", "on": "2026-12-15" }

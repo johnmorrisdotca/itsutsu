@@ -7,7 +7,7 @@
       "rules": [
         ["連成五子就獲勝，和自由五子棋一樣。", "Five in a row wins, as in freestyle."],
         ["左右兩邊相連，上下兩邊也相連：一條線從一側穿出去，會從另一側接續。", "The left and right edges join, and so do the top and bottom: a line running off one side continues from the other."],
-        ["所以每個交叉點都是中心的交叉點。沒有角落可以躲，也沒有邊緣可以用來封住一條線。", "Every intersection is therefore a centre intersection. There are no corners to hide in and no edge to shut a line against."],
+        ["棋盤每個交叉點的位置地位相同。沒有角落可以躲，也沒有邊緣可以擋住連線。", "Every intersection on the board is equivalent. There are no corners to hide in or edges to block a line."],
         ["一條線仍然必須是五顆不同的棋子——一排不能繞整整一圈再接回自己。", "A line still has to be five distinct stones — a run cannot wrap the whole way round and meet itself."]
       ],
       "board": ["預設為 15×15。較小的棋盤讓環繞更容易看清楚。", "15×15 by default. A smaller board makes the wrapping easier to see."],
@@ -22,7 +22,7 @@
         ["有六格是死格：不能在那裡下棋子，也沒有連線穿過。", "Six squares are dead: no stone may be played there, and no line runs through them."],
         ["有兩格是熱點，同時算作任一方的棋子。連線可以穿過其中一個。", "Two squares are hotspots, which count as a stone of either colour. A line may run through one."],
         ["因為熱點同時為雙方服務，同一個熱點可以同時出現在兩種顏色的連線裡。一顆棋子只算自己顏色的，所以下在另一種顏色連線缺口上的棋子，可以擋住那條線。", "Because a hotspot serves both sides, the same one can sit in a line of each colour. A stone only ever counts for its own colour, so one played in the gap of the other colour's line blocks it."],
-        ["這些格子由本局的亂數種子決定，所以雙方看到的棋盤相同，回放時也會落在同樣的位置。", "The squares are drawn from the game's seed, so both players see the same board and a replay lands them in the same places."]
+        ["這些格子的位置由本局的亂數種子決定，因此雙方看到的棋盤相同，重播時位置也一樣。", "The locations are determined by the game's random seed, so both players see the same board and the locations match in replay."]
       ],
       "board": ["預設為 15×15；不論尺寸，都是同樣的八格散布在棋盤上。", "15×15 by default; the same eight squares are scattered whatever the size."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -35,19 +35,19 @@
         ["連成五子就獲勝。", "Five in a row wins."],
         ["有十二個點是岩石：不能在那裡下棋子，也沒有連線穿過。", "Twelve points are rocks: no stone may be played there, and no line runs through one."],
         ["有兩個點是熱點，同時算作任一方的棋子：任一種顏色的連線都可以穿過其中一個，所以同一個熱點可以同時為兩位玩家服務。", "Two points are hotspots, which count as a stone of either colour: a line of either colour may run through one, so the same hotspot can serve both players at once."],
-        ["岩石和熱點由本局的亂數種子決定，落在中心點以外的任何地方，所以雙方看到的棋盤相同，回放時也會落在同樣的位置。", "The rocks and hotspots are laid from the game's seed anywhere but the centre point, so both players see the same board and a replay puts them in the same places."]
+        ["岩石和熱點的位置由本局的亂數種子決定，可落在正中央以外的任何地方。雙方看到的棋盤相同，重播時位置也一樣。", "The rocks and hot spots are determined by the game's random seed and can appear anywhere except the center. Both players see the same board, and the locations match in replay."]
       ],
       "board": ["只有 15×15：這是試過岩石的棋盤。下第一顆棋子之前，先看看岩石把長線切在哪裡。", "15×15 only: the board the rocks were tried on. Look at where the rocks cut the long lines before placing the first stone."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "rockfall": {
       "label": ["落石", "Rockfall"],
-      "tagline": ["在空棋盤上連成五子，直到第八顆棋子之後落下二十塊岩石和兩個熱點。", "Five in a row on an open board, until twenty rocks and two hotspots fall after the eighth stone."],
+      "tagline": ["一開始棋盤上沒有障礙。第八顆棋子下完後，會落下二十塊岩石和兩個熱點。連成五子就獲勝。", "The board begins without obstacles. After the eighth stone, twenty rocks and two hot spots drop. Make five in a row to win."],
       "origin": ["我們自己的遊戲，不是任何已出版遊戲的版本。和散落岩石出自同一次試玩：兩個實力相當的電腦對手六十局下來是 23 比 21，和局十六，是所有試過的棋盤中最接近平衡的。", "Our own game, not a version of a published one. Chosen from the same playtest as Scattered Rocks: over sixty games between two equal bots it went 23 to 21 with sixteen drawn, the closest to even of every board tried."],
       "rules": [
         ["連成五子就獲勝，棋盤一開始是空的。", "Five in a row wins, and the board starts empty."],
         ["第八顆棋子下完之後，二十塊岩石和兩個熱點會落到棋盤上，位置由本局的亂數種子決定。", "When the eighth stone has been played, twenty rocks and two hotspots fall onto the board, laid from the game's seed."],
-        ["落在棋子上的岩石或熱點會消失：棋子留著。單獨就能完成五連的熱點也會消失，所以這次落下絕不會決定勝負。", "A rock or hotspot that falls on a stone is lost: the stone stays. A hotspot that would finish a five by itself is lost too, so the fall never decides a game."],
+        ["岩石或熱點如果落在已有棋子的位置，就會消失，棋子留在原處。只要熱點一落下就會讓原有棋子連成五子，那個熱點也會消失，因此落石不會直接決定勝負。", "A rock or hot spot that lands on an occupied point disappears and leaves the stone in place. A hot spot that would immediately complete a line of five with existing stones also disappears, so the drop cannot decide the game by itself."],
         ["岩石是任何棋子都不能下、也沒有連線穿過的點。熱點同時算作任一方的棋子，所以任一種顏色的連線都可以穿過它。", "A rock is a point no stone may be played on and no line runs through. A hotspot counts as a stone of either colour, so a line of either colour may run through it."]
       ],
       "board": ["只有 15×15：這是試過岩石的棋盤。早先建立的連線可能被落石切斷，所以前八顆棋子除了形狀，也要考慮空間。", "15×15 only: the board the rocks were tried on. A line built early may be cut by the fall, so the first eight stones are about room as much as shape."],
@@ -82,7 +82,7 @@
     "twistFive": {
       "label": ["旋轉五子棋", "Twist Five"],
       "tagline": ["下一顆棋子，再把棋盤的四分之一轉一下。連成五子就獲勝。", "Place a stone, then turn one quarter of the board. Five wins."],
-      "origin": ["我們的象限旋轉遊戲版本，由四個 3×3 的象限組成。", "Our version of the quadrant-rotation game, on four 3×3 quadrants."],
+      "origin": ["這是我們自製的旋轉棋盤玩法，把棋盤分成四個可以轉動的 3×3 區塊。", "Our version of the rotating-board game divides the board into four rotating 3×3 sections."],
       "rules": [
         ["一步棋有兩個部分：在任何地方下一顆棋子，再把四個 3×3 象限中的任何一個朝任一方向旋轉四分之一圈。", "A move is two parts: place a stone anywhere, then turn any one of the four 3×3 quadrants a quarter, either way."],
         ["棋盤上任何地方、任一種顏色連成五子，都會在這回合之後結束遊戲。只靠下子就連成的五子，立刻獲勝。", "Five in a row, anywhere on the board and for either colour, ends the game after the turn. Five made by placing alone wins at once."],

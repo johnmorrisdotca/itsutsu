@@ -5,7 +5,7 @@
         "kinds": {
           "drains": {
             "label": ["Drains", "Drains"],
-            "blurb": ["Conduisez l’eau jusqu’à chaque drain. Les pièces dont l’eau n’a pas besoin sont de rechange : laissez-les orientées dans n’importe quel sens.", "Lead the water to every drain. Pieces the water does not need are spares: leave them facing any way."]
+            "blurb": ["Amenez l’eau à chaque drain. Les autres pièces peuvent rester sèches, quelle que soit leur orientation.", "Bring water to every drain. Other pieces can stay dry, regardless of their orientation."]
           },
           "network": {
             "label": ["Réseau", "Network"],
@@ -45,7 +45,7 @@
           },
           "walls": {
             "label": ["Murs", "Walls"],
-            "says": ["L’eau ne peut pas traverser un mur : un tuyau ouvert vers un mur s’écoule.", "Water cannot cross a wall: a pipe open towards one runs out."]
+            "says": ["L’eau ne traverse pas les murs. Un tuyau qui débouche sur un mur fuit.", "Water does not go through walls. A pipe opening onto a wall leaks."]
           },
           "wrap": {
             "label": ["Bords reliés", "Edges join"],
@@ -67,7 +67,7 @@
         "chips": {
           "difficulty": {
             "label": ["Difficulté", "Difficulty"],
-            "says": ["Difficulté de ce niveau par rapport aux plateaux de même taille : ce qui saute aux yeux au premier regard, le nombre de regards qu’il faut et le nombre d’essais nécessaires.", "Difficulty of this level compared with boards of the same size: what stands out at first sight, how many looks it takes and how many attempts are needed."]
+            "says": ["La difficulté compare ce niveau aux autres de même taille, selon le nombre de rotations évidentes, de déductions et d’essais nécessaires.", "Difficulty compares this level to others of the same size based on how many obvious turns, deductions and trials are required."]
           },
           "teaches": {
             "says": ["La nouvelle idée de ce bloc : son 15e niveau la présente en douceur.", "This block's new idea: its 15th level shows it gently."]
@@ -102,8 +102,8 @@
           "bigNote": ["Soixante-quatre niveaux avec de grosses pièces parmi les pièces ordinaires, de facile à difficile à toutes les tailles de 5×5 à 20×20, et chacun a exactement une solution. Les premiers niveaux ont quelques grosses pièces simples; les suivants en ont davantage, avec des formes plus délicates à l’intérieur, et font intervenir des blocs qui tournent d’un seul tenant, une deuxième pompe, des murs et des bords reliés. Un bloc de 16 s’ouvre quand le précédent est entièrement résolu.", "Sixty-four levels with big pieces among the ordinary ones, easy to hard across every size from 5×5 to 20×20, and each has exactly one answer. The first levels have a few plain big pieces; later ones have more of them, with trickier shapes inside, and take in blocks that turn as one, a second pump, walls and edges that join. A block of 16 opens when the one before it is all solved."],
           "levelsNote": ["Chaque taille a des niveaux fixes, 256 jusqu’à 14×14 et 64 sur les très grands plateaux, de facile à difficile, et chacun a exactement une solution. Un niveau peut venir avec une variante : plusieurs pompes, pièces verrouillées, murs, bords reliés, ou un seul chemin de l’entrée à la sortie. Un bloc de 16 niveaux s’ouvre quand le précédent est résolu.", "Every size has fixed levels, 256 of them up to 14×14 and 64 on the huge boards, easy to hard, and each has exactly one answer. A level can come with a twist: several pumps, locked pieces, walls, edges that join, or a single path from an inlet to an outlet. A block of 16 levels opens when the one before it is solved."],
           "levelsLine": ["Aussi des niveaux fixes à chacune des 16 tailles, de facile à difficile : 256 à chacune de 5×5 à 14×14 et des plateaux longs 5×7, 6×10 et 8×14, et 64 à chacune des très grandes tailles 20×20, 28×28 et 20×50.", "Also fixed levels at each of 16 sizes, easy to hard: 256 at each from 5×5 to 14×14 and the long boards 5×7, 6×10 and 8×14, and 64 at each of the huge 20×20, 28×28 and 20×50."],
-          "levelsNoHint": ["Un niveau n’a pas d’indice, alors un temps sur l’un peut être comparé à celui de n’importe qui", "A level has no hint, so a time on it is one anybody can be compared with"],
-          "levelsNoHelp": ["Un niveau n’a ni indice ni chronomètre, alors un temps sur l’un peut être comparé à celui de n’importe qui.", "A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "levelsNoHint": ["Les niveaux se jouent sans indice. Les temps sont donc comparables d’un joueur à l’autre.", "Levels are played without hints. Times can therefore be compared across players."],
+          "levelsNoHelp": ["Les niveaux se jouent sans indice ni compte à rebours. Comparez votre temps à celui des autres joueurs.", "Levels are played without hints or a countdown. Compare your time with those of other players."],
           "howTo": ["Touchez une pièce pour la tourner d’un quart de tour. L’eau coule de la pompe le long de chaque tuyau relié, et s’égoutte par toute extrémité ouverte.", "Tap a piece to turn it a quarter. The water runs from the pump along every pipe that joins, and drips out of any open end."],
           "turn": ["Tourner", "Turn"],
           "status": {
@@ -705,8 +705,8 @@
           }
         },
         "copy": {
-          "levelsNote": ["Un niveau est un plateau avec quelques chevilles et un trou d’objectif, le même pour tout le monde. Choisissez une longueur, puis n’importe quel niveau : Commencer joue le premier que vous n’avez pas résolu. Un niveau n’a ni indice ni chronomètre, alors un temps sur l’un peut être comparé à celui de n’importe qui.", "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
-          "howTo": ["Touchez une cheville, puis le trou vide où elle doit sauter, ou faites-l’y glisser. Laissez une seule cheville, dans l’objectif.", "Tap a peg, then the empty hole it should jump to, or drag it there. Leave one peg, in the goal."],
+          "levelsNote": ["Chaque niveau présente les mêmes chevilles et le même trou d’arrivée pour tout le monde. Choisissez une longueur et un niveau. Le bouton Commencer ouvre le premier niveau que vous n’avez pas résolu. Il n’y a ni indice ni compte à rebours, ce qui permet de comparer les temps.", "Each level has the same pegs and destination hole for everyone. Choose a length and a level. Start opens the first level you have not solved. There are no hints or countdown, so times can be compared."],
+          "howTo": ["Touchez une cheville, puis le trou d’arrivée du saut, ou faites-la glisser jusqu’au trou. La dernière cheville doit rester dans le trou marqué.", "Tap a peg and then the hole it will jump to, or drag it to the hole. The last peg must be left in the marked hole."],
           "status": {
             "by": 0,
             "is": {
@@ -734,7 +734,7 @@
       "cube": {
         "label": ["Un cube {0}×{0}. Faites glisser une pastille pour tourner sa couche, ou glissez autour du cube pour l’examiner.", "A {0}×{0} cube. Drag a sticker to turn its layer, or drag around the cube to look at it."],
         "inspecting": ["Examinez-le : le chronomètre démarre dans {0} ou à votre premier mouvement.", "Look it over: the clock starts in {0} or with your first turn."],
-        "howTo": ["Faites glisser une pastille pour tourner sa couche; glissez autour du cube pour l’examiner. La molette sur une pastille tourne sa rangée, Ctrl+molette sa colonne, Maj+molette sa face. Touches : R L U D F B, Maj pour l’arrière, M E S, x y z, un chiffre d’abord pour une couche intérieure.", "Drag a sticker to turn its layer; drag around the cube to look. Wheel over a sticker turns its row, Ctrl+wheel its column, Shift+wheel its face. Keys: R L U D F B, Shift for back, M E S, x y z, a digit first for an inner layer."],
+        "howTo": ["Faites glisser une pastille pour tourner sa couche. Faites glisser autour du cube pour l’examiner. La molette sur une pastille tourne sa rangée, Ctrl+molette sa colonne et Maj+molette sa face. Au clavier, utilisez R L U D F B, avec Maj pour tourner en sens inverse, M E S, x y z, ou un chiffre avant la touche pour une couche intérieure.", "Drag a sticker to turn its layer. Drag around the cube to inspect it. The wheel over a sticker turns its row, Ctrl+wheel its column, and Shift+wheel its face. On the keyboard, use R L U D F B, with Shift to turn in reverse, M E S, x y z, or a number before the key for an inner layer."],
         "solving": ["Tournez-le jusqu’à ce que chaque face soit d’une seule couleur.", "Turn it until every face is one colour."],
         "scramble": ["Mélanger", "Scramble"],
         "undo": ["Annuler", "Undo"],
@@ -757,7 +757,7 @@
         "replaySolved": ["Parcourez la solution avec le curseur, du mélange jusqu’au cube résolu.", "Step through the solve with the scrubber, from the scramble to solved."],
         "replayGivenUp": ["Abandonné ici : revenez en arrière pour voir comment on en est arrivé là.", "Given up here: step back through how it got there."],
         "replayNone": ["Le mélange, tel qu’il a été distribué.", "The scramble, as it was dealt."],
-        "guideOpen": ["Montrez-moi comment", "Show me how"],
+        "guideOpen": ["Afficher la méthode", "Show the method"],
         "guideCost": ["Affiche la prochaine étape de la méthode pour débutants. Une résolution qui l’utilise compte quand même, mais ne rapporte aucun point et reste hors des tableaux des plus rapides.", "Shows the next step of the beginner's method. A solve that uses it still counts, but scores no points and stays off the fastest tables."],
         "guideNext": ["Suivant", "Next"],
         "guideLeft": {
@@ -767,9 +767,9 @@
           },
           "other": ["{0} étapes restantes", "{0} steps to go"]
         },
-        "guideTurn": ["Tournez-le pour moi", "Turn it for me"],
+        "guideTurn": ["Faire la rotation", "Make the turn"],
         "guideHide": ["Masquer", "Hide"],
-        "guideOnCube": ["Montrez-moi sur le cube", "Show me on the cube"],
+        "guideOnCube": ["Afficher sur le cube", "Show on the cube"],
         "guideOffCube": ["Ne plus l’afficher sur le cube", "Stop showing it on the cube"],
         "guideMoveNow": ["Maintenant", "Now"],
         "guideShow": ["Afficher la prochaine étape", "Show the next step"],
@@ -783,7 +783,7 @@
         },
         "bridges": {
           "label": ["Ponts", "Bridges"],
-          "says": ["Un pont est franchi par deux lignes : l’une tout droit en travers, une autre tout droit vers le bas. Aucune ne peut tourner dessus, et les deux doivent le traverser.", "A bridge is crossed by two lines: one straight across, a different one straight down. Neither may turn on it, and both must cross."]
+          "says": ["Deux lignes doivent traverser chaque pont en ligne droite, l’une à l’horizontale, l’autre à la verticale. Aucune ne peut tourner sur le pont.", "Two lines must cross every bridge straight across, one horizontally and the other vertically. Neither may turn on the bridge."]
         },
         "walls": {
           "label": ["Murs", "Walls"],
@@ -811,7 +811,7 @@
         },
         "sparse": {
           "label": ["Peu de lignes", "Few lines"],
-          "says": ["Moins de paires qu’un plateau de cette taille n’en a d’habitude, alors chaque ligne est longue et a beaucoup de chemin à parcourir. Aucune nouvelle règle : la distance fait la difficulté.", "Fewer pairs than a board this size usually has, so each line is long and has far to go. No new rule: the distance is the difficulty."]
+          "says": ["Avec moins de paires que sur les autres plateaux de cette taille, les lignes doivent parcourir de plus grandes distances. Les règles sont les mêmes.", "With fewer pairs than on other boards of this size, lines must travel farther. The rules are the same."]
         },
         "hexagon": {
           "label": ["Hexagone", "Hexagon"],

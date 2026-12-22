@@ -9,7 +9,7 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "flips": {
-      "blurb": ["直到結束之前，沒有任何東西是你的。夾住一排另一種顏色的棋子，它們就會翻面，或從棋盤上吃掉一對。", "Nothing is yours until the end. Bracket a run of the other colour and it turns, or take a pair off the board."],
+      "blurb": ["棋局結束前，棋子隨時可能易主。夾住對方一整排棋子就能翻面，有些玩法則是夾住一對就能吃掉。", "Until the game ends, pieces can change sides at any time. Trap a whole row of opposing pieces to flip them, or in some games trap a pair to capture it."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "strange-boards": {
@@ -17,7 +17,7 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "checkers": {
-      "blurb": ["沒有連線、沒有待放的一排牌、也不會有滿滿一盤棋子。把對方的棋子跳吃出棋盤，不然就是自己無棋可走。", "No lines, no row of waiting pieces, no board full of stones. Jump the other side's pieces off, or be left with no move at all."],
+      "blurb": ["不用連線，沒有等著落下的棋子，也不用填滿棋盤。跳過對手的棋子就能吃掉它們，無棋可走的一方落敗。", "No lines to make, no pieces waiting to drop, and no board to fill. Jump opposing pieces to capture them. The player with no move loses."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "territory": {
@@ -49,7 +49,7 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "tables": {
-      "blurb": ["雙陸棋，以及在它的棋盤上玩的遊戲：把十五顆棋子賽跑送回家，並吃掉對方落單的棋子，比賽中還有加倍骰。四顆棋子在後面、全部在同一個點、各三顆、從中條出來、玩到輸，或是用三顆骰子玩的羅馬遊戲。", "Backgammon and the games played on its board: race fifteen checkers home and take the other side's lone pieces, with the doubling cube for a match. Four checkers back, all on one point, three each, off the bar, played to lose, or the Roman game with three dice."],
+      "blurb": ["雙陸棋及其變體：搶先把十五顆棋子移出棋盤，途中可以吃掉對方落單的棋子，也可以用加倍骰提高賭注。變體有四顆棋子留在後方、全擠在同一點、每方只用三顆、從棋盤中線進場、以落敗為目標，以及用三顆骰子的古羅馬玩法。", "Backgammon and its variants: race to bear off all fifteen pieces, hit your opponent's lone pieces along the way, and use the doubling cube to raise the stakes. Variants leave four pieces behind, stack all pieces on one point, use only three each, enter from the bar, aim to lose, or use three dice in the ancient Roman game."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dice": {
@@ -75,11 +75,11 @@
   },
   "alsoListed": {
     "chineseCheckers/checkers": {
-      "why": ["只是名字上的跳棋：沒有棋子被吃，也沒有升王——你是在讓你的十顆棋子賽跑到星形的對角。", "Checkers by name only: nothing is taken and nothing is crowned — you are racing your ten pieces to the far point of the star."],
+      "why": ["跳棋不吃子，也不升王。搶先把自己的十顆棋子全移到星形棋盤的對角就贏了。", "Chinese checkers has no captures or crowning. Win by moving all ten of your pieces to the opposite point of the star board first."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "chineseCheckers/party": {
-      "why": ["同機輪流玩，最多六人：兩人、三人、四人或六人共用一個裝置，每人讓十顆棋子賽跑穿過星形。", "Pass and play for up to six: two, three, four or six players round one device, each racing ten pieces across the star."],
+      "why": ["兩人、三人、四人或六人可共用一台裝置輪流玩。看誰先把自己的十顆棋子移到星形棋盤對面。", "Two, three, four or six people can share a device and take turns. See who gets their ten pieces across the star board first."],
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   }

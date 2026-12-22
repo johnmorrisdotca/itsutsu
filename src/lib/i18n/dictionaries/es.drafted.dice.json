@@ -21,9 +21,9 @@
     "party.dice.points": { "text": "{points} puntos", "back": "{points} points", "review": { "by": "agent", "on": "2026-12-15" } },
     "party.dice.playTo": { "text": "Jugar hasta", "back": "Play to", "review": { "by": "agent", "on": "2026-12-15" } },
     "party.dice.pointsTo": { "text": "{points} puntos", "back": "{points} points", "review": { "by": "agent", "on": "2026-12-15" } },
-    "party.dice.scoresTo": { "text": "Guardado, el primero en llegar a {points}", "back": "Banked, first to {points}", "review": { "by": "agent", "on": "2026-12-15" } },
+    "party.dice.scoresTo": { "text": "Puntos guardados. Gana quien llegue primero a {points}.", "back": "Banked points. Whoever reaches {points} first wins.", "review": { "by": "agent", "on": "2026-12-15" } },
     "party.dice.turnPoints": { "text": "{name}: {points} en este turno", "back": "{name}: {points} this turn", "review": { "by": "agent", "on": "2026-12-15" } },
-    "party.dice.pig.first": { "text": "Tire tantas veces como se atreva. Un 1 pierde el turno. Gana el primero en llegar a {points}.", "back": "Throw as often as you dare. A 1 loses the turn. First to {points} wins.", "review": { "by": "agent", "on": "2026-12-15" }, "ask": "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
+    "party.dice.pig.first": { "text": "Tire tantas veces como quiera. Si saca un 1, termina su turno y pierde los puntos de ese turno. Gana quien llegue primero a {points}.", "back": "Roll as often as you like. If you roll a 1, your turn ends and you lose the points from that turn. The first to reach {points} wins.", "review": { "by": "agent", "on": "2026-12-15" }, "ask": "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
     "party.dice.pig.rolled": { "text": "{name} sacó un {die}: {points} en este turno.", "back": "{name} threw a {die}: {points} this turn.", "review": { "by": "agent", "on": "2026-12-15" } },
     "party.dice.pig.bust": { "text": "{name} sacó un 1 y perdió {points}.", "back": "{name} threw a 1 and lost {points}.", "review": { "by": "agent", "on": "2026-12-15" } },
     "party.dice.ten.first": { "text": "Tire seis dados, aparte los que puntúan y guarde antes de que una tirada no puntúe nada. El primero en llegar a {points} inicia la última ronda.", "back": "Throw six dice, set aside what scores, and bank before a throw scores nothing. First to {points} starts the last round.", "review": { "by": "agent", "on": "2026-12-15" } },
@@ -66,6 +66,6 @@
     "party.dice.sayu.startWith": { "text": "Cada uno empieza con", "back": "Each starts with", "review": { "by": "agent", "on": "2026-12-15" } },
     "party.dice.sayu.count.one": { "text": "{count} ficha", "back": "{count} counter", "review": { "by": "agent", "on": "2026-12-15" } },
     "party.dice.sayu.count.other": { "text": "{count} fichas", "back": "{count} counters", "review": { "by": "agent", "on": "2026-12-15" } },
-    "gamepages.diceNote": { "text": "{count}, que se juega en solitario o entre varias personas en torno a un dispositivo, con un bot en cualquier asiento. No hay nada en juego: lo que cuenta una partida se queda en esa partida.", "back": "{count}, played alone or by a table of people round one device, with a computer in any seat. Nothing is at stake: what a game counts stays in that game.", "review": { "by": "agent", "on": "2026-12-15" } }
+    "gamepages.diceNote": { "text": "{count}, que se juega en solitario o entre varias personas en torno a un dispositivo, con un bot en cualquier lugar. No hay nada en juego: lo que cuenta una partida se queda en esa partida.", "back": "{count}, played alone or by a table of people round one device, with a computer in any seat. Nothing is at stake: what a game counts stays in that game.", "review": { "by": "agent", "on": "2026-12-15" } }
   }
 }

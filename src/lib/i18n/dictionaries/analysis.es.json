@@ -7,38 +7,38 @@
     },
     "winning": {
       "label": ["Puede forzar la victoria", "You can force a win"],
-      "detail": ["Hay una línea que el otro bando no puede detener. ¿La ve?", "There is a line here the other side cannot stop. Do you see it?"],
+      "detail": ["Hay una línea que su rival no puede detener. ¿La ve?", "There is a line your opponent cannot stop. Do you see it?"],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "ahead": {
       "label": ["Tiene la iniciativa", "You have the initiative"],
-      "detail": ["Sus amenazas son las que se están respondiendo. Siga creándolas.", "Your threats are the ones being answered. Keep them coming."],
+      "detail": ["Su rival está respondiendo a sus amenazas. Siga creando más.", "Your opponent is responding to your threats. Keep creating more."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "even": {
       "label": ["Igualada", "Even"],
-      "detail": ["Todavía no hay nada forzado en el tablero.", "Nothing forced on the board yet."],
+      "detail": ["Por ahora, ninguna jugada es forzada.", "For now, no move is forced."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "danger": {
-      "label": ["Debe responder a esto", "You must answer this"],
-      "detail": ["Hay una amenaza en el tablero. Hágale frente o se convertirá en cinco en línea.", "There is a threat on the board. Deal with it or it becomes a five."],
+      "label": ["Debe responder", "You must respond"],
+      "detail": ["Hay una amenaza en el tablero. Bloquéela antes de que su rival complete cinco en línea.", "There is a threat on the board. Block it before your opponent completes five in a row."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "critical": {
       "label": ["A una jugada de perder", "One move from losing"],
-      "detail": ["Bloquee ahora, justo en el lugar correcto, o la próxima piedra lo decidirá.", "Block now, in exactly the right place, or the next stone settles it."],
+      "detail": ["Bloquee ya en la intersección exacta o la próxima piedra decidirá la partida.", "Block now at the exact intersection or the next stone will decide the game."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "lost": {
-      "label": ["Esto está perdido", "This is lost"],
-      "detail": ["Su oponente tiene una victoria que ya no puede detener, si la encuentra.", "Your opponent has a win you can no longer stop, if they find it."],
+      "label": ["Posición perdida", "Lost position"],
+      "detail": ["Si su rival encuentra la secuencia ganadora, ya no podrá impedir que gane.", "If your opponent finds the winning sequence, you will no longer be able to prevent them from winning."],
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "fatalMove": {
     "label": ["Jugada perdedora", "Losing move"],
-    "detail": ["Esta jugada entregó la partida. Antes todavía se podía jugar.", "This move handed the game away. It was still playable before it."],
+    "detail": ["Esta jugada le costó la partida. Hasta entonces aún tenía opciones.", "This move cost you the game. Until then you still had options."],
     "review": { "by": "agent", "on": "2026-12-15" }
   }
 }

@@ -15,7 +15,7 @@
     "messages.refuseToYourself": { "text": "Ese es usted.", "back": "That is you.", "review": { "by": "agent", "on": "2026-12-15" } },
     "messages.refuseNotTaking": { "text": "Esta persona no acepta mensajes suyos.", "back": "They are not taking messages from you.", "review": { "by": "agent", "on": "2026-12-15" } },
     "messages.refuseYouIgnore": { "text": "Usted ha ignorado a esta persona. Quite eso para escribirle.", "back": "You have ignored them. Take that off to write to them.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "messages.refuseChild": { "text": "Este jugador es menor de 13 años, así que solo las personas de su propia lista de amistades pueden escribirle.", "back": "This player is under 13, so only the people on their own buddy list can write to them.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "messages.refuseChild": { "text": "Este jugador es menor de 13 años. Solo las personas de su lista de amigos pueden escribirle.", "back": "This player is under 13. Only people on their friends list can write to them.", "review": { "by": "agent", "on": "2026-12-15" } },
     "messages.refuseEmpty": { "text": "Diga algo primero.", "back": "Say something first.", "review": { "by": "agent", "on": "2026-12-15" } },
     "messages.refuseTooLong": { "text": "Eso es demasiado largo para un mensaje.", "back": "That is too long for a message.", "review": { "by": "agent", "on": "2026-12-15" } }
   }

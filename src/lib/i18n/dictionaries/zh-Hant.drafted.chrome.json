@@ -22,7 +22,7 @@
     "chrome.menu.settings": { "text": "設定", "back": "Settings", "review": { "by": "agent", "on": "2026-12-15" } },
     "chrome.menu.whatsNew": { "text": "最新消息 →", "back": "What's new →", "review": { "by": "agent", "on": "2026-12-15" } },
     "chrome.offline.intro": { "text": "你開啟過的遊戲會存在這台裝置上，離線也能玩。也可以趁還有訊號時，現在就全部存下來。", "back": "A game you open is kept on this device to play offline. Or keep them all now, before you lose the signal.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "chrome.offline.keepAll": { "text": "全部遊戲存為離線可玩", "back": "Keep every game offline", "review": { "by": "agent", "on": "2026-12-15" } },
+    "chrome.offline.keepAll": { "text": "儲存所有遊戲供離線玩", "back": "Save all games for offline play.", "review": { "by": "agent", "on": "2026-12-15" } },
     "chrome.offline.keeping": { "text": "正在把所有遊戲存到這台裝置：已完成 {done} / {total} 頁，目前 {size}⋯⋯", "back": "Keeping every game on this device: {done} of {total} pages, {size} so far…", "review": { "by": "agent", "on": "2026-12-15" } },
     "chrome.offline.done": { "text": "所有遊戲都已存在這台裝置上（{size}），沒有網路也都能玩。", "back": "Every game is kept on this device ({size}), so each one plays with no connection.", "review": { "by": "agent", "on": "2026-12-15" } },
     "chrome.offline.again": { "text": "重新儲存", "back": "Keep again", "review": { "by": "agent", "on": "2026-12-15" } },

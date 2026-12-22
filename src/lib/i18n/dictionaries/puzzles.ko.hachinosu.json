@@ -5,7 +5,7 @@
         "label": ["Hachinosu", "Hachinosu"],
         "tagline": ["글자 일곱 개로 낱말을 만들되, 가운데 글자를 항상 사용하세요.", "Make words from seven letters, always using the one in the middle."],
         "inspiredBy": ["일곱 글자 벌집 낱말 퍼즐", "the seven-letter hive of words"],
-        "origin": ["한가운데 글자 하나를 일곱 글자가 둘러싼 이 낱말 퍼즐은 신문에서 습관처럼 즐기던 퍼즐이에요. 蜂の巣는 벌집이라는 뜻이에요. 여기 나오는 벌집은 우리 코드가 오픈 소스 낱말 목록인 Kotoba로 만들어요. Kotoba는 언어별 실제 사전을 바탕으로 만들어졌어요.", "Seven letters in a ring round one more is a word puzzle the newspapers made a habit of. 蜂の巣 means a beehive. The hives here are made by our own code from Kotoba, our open-source word lists, which are built from real dictionaries of each language."],
+        "origin": ["가운데 한 글자와 그 둘레의 여섯 글자로 낱말을 만드는 퍼즐이에요. 신문 독자들이 꾸준히 즐겨 왔어요. 蜂の巣는 벌집이라는 뜻이에요. 이곳의 벌집은 언어별 실제 사전을 바탕으로 만든 오픈 소스 낱말 목록 Kotoba를 사용해 직접 생성해요.", "This word puzzle uses a center letter and six surrounding letters to make words. Newspaper readers have long enjoyed it. 蜂の巣 means beehive. Our puzzles are generated using Kotoba, our open-source word lists built from real dictionaries for each language."],
         "rules": [
           ["벌집의 일곱 글자로 네 글자 이상의 낱말을 만드세요. 모든 낱말에는 가운데 글자가 들어가야 하고, 글자는 몇 번이든 쓸 수 있어요.", "Make words of four letters or more from the seven in the hive. Every word must use the centre letter, and a letter can be used as often as you like."],
           ["네 글자 낱말은 1점이에요. 더 긴 낱말은 글자 수만큼 점수를 받아요.", "A four-letter word is worth 1 point. A longer one is worth a point for each of its letters."],

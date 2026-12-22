@@ -2,7 +2,7 @@
   "variants": {
     "dropFour": {
       "label": ["Quatre en chute", "Drop Four"],
-      "tagline": ["Les pierres tombent au bas de leur colonne. Quatre alignés gagnent.", "Stones fall to the bottom of their column. Four in a row wins."],
+      "tagline": ["Les pierres tombent au bas de leur colonne. Alignez-en quatre pour gagner.", "Stones fall to the bottom of their column. Line up four to win."],
       "origin": ["Notre version du jeu de quatre en ligne à la verticale, avec un aimant sous le plateau au lieu d’un cadre.", "Our version of the upright four-in-a-row game, with a magnet under the board instead of a frame."],
       "rules": [
         ["Jouez n’importe où dans une colonne et la pierre glisse jusqu’au point vide le plus bas, comme si le plateau était debout et les pierres magnétiques.", "Play anywhere in a column and the stone slides to the lowest empty point in it, as if the board were upright and the stones magnetic."],
@@ -43,7 +43,7 @@
       "origin": ["Notre version de la variante du quatre en ligne à double complication.", "Our version of the double-complication four-in-a-row variant."],
       "rules": [
         ["Les pierres tombent au bas de leur colonne.", "Stones fall to the bottom of their column."],
-        ["Une case au hasard est un point chaud : c’est une pierre de la couleur qui compte, de sorte qu’elle peut faire partie de votre ligne ou de celle de votre adversaire.", "One random square is a hotspot: it is a stone of whichever colour is counting, so it can be part of your line or your opponent's."],
+        ["Une case choisie au hasard devient un point chaud. Elle compte comme une pierre de votre couleur ou de celle de votre adversaire, selon l’alignement.", "A randomly selected square becomes a hot point. It counts as a stone of your colour or your opponent’s colour, depending on the line."],
         ["Une case au hasard est un trou sur lequel rien ne peut se poser.", "One random square is a hole that nothing can land on."],
         ["Quatre alignés gagnent, le point chaud comptant. Une pierre ne compte jamais que pour sa propre couleur; une pierre déposée dans la case manquante de la ligne de votre adversaire la bloque donc.", "Four in a row wins, the hotspot counting. A stone only ever counts for its own colour, so one dropped into the missing square of your opponent's line blocks it."]
       ],

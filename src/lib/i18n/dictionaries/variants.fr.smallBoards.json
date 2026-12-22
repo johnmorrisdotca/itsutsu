@@ -1,14 +1,14 @@
 {
   "variants": {
     "nineMensMorris": {
-      "label": ["Moulin", "Nine Men's Morris"],
+      "label": ["Jeu du moulin", "Nine Men’s Morris"],
       "tagline": ["Posez neuf pions, puis déplacez-les le long des lignes. Trois alignés en prennent un à votre adversaire.", "Lay nine men, then move them along the lines. Three in a line take one of your opponent's."],
       "origin": ["L’un des plus anciens jeux de plateau encore joués. Des moines y ont gravé des plateaux dans les bancs des cloîtres de cathédrales anglaises comme Norwich, Canterbury et l’abbaye de Westminster, et le Livre des jeux d’Alphonse X le décrivait en 1283.", "One of the oldest board games still played. Monks cut boards for it into the cloister seats of English cathedrals such as Norwich, Canterbury and Westminster Abbey, and Alfonso X's Book of Games described it in 1283."],
       "rules": [
         ["Chaque joueur a neuf pions. On commence par les poser, un par tour, sur n’importe quel point vide.", "Each player has nine men. First they are laid, one a turn, on any empty point."],
         ["Trois de vos pions alignés sur une même ligne tracée forment un moulin. En faire un vous permet de retirer du plateau un pion de votre adversaire : n’importe lequel qui ne fait pas partie d’un moulin, sauf si tous en font partie.", "Three of your men along one drawn line make a mill. Making one lets you take a man of your opponent's off the board: any that is not in a mill, unless all of them are."],
         ["Une fois les neuf pions posés, un tour consiste à déplacer l’un de vos pions le long d’une ligne vers le point vide voisin. Choisissez un pion, puis le point où il va.", "Once all nine are laid, a turn moves one of your men along a line to the empty point next to it. Pick a man, then the point it goes to."],
-        ["Quand il ne vous reste que trois pions, ils volent : un coup peut aller vers n’importe quel point vide.", "Down to three men, yours fly: a move can go to any empty point."],
+        ["S’il vous reste trois pions, vous pouvez déplacer chacun d’eux vers n’importe quelle intersection vide. C’est ce qu’on appelle voler.", "If you have three men left, you can move any of them to any empty intersection. This is called flying."],
         ["Vous gagnez quand votre adversaire est réduit à deux pions, ou n’a aucun coup à jouer. Cinquante coups chacun sans pion posé ni pris, c’est une partie nulle; ce décompte est celui de ce site, et non une ancienne règle.", "You win when your opponent is down to two men, or has no move to make. Fifty moves each with no man laid or taken is a draw, which is this site's count and not an old rule."]
       ],
       "board": ["Un coin a deux voisins, et le milieu du côté du carré du milieu en a quatre. Posez là où il vous restera de la place pour bouger.", "A corner has two neighbours and the middle of the middle square's side has four. Lay where you will still have room to move."],

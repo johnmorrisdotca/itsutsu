@@ -24,8 +24,8 @@
     {
       "level": 4,
       "name": "Joystick",
-      "note": "Huit directions et une boule rouge au bout, la façon dont une génération tenait un jeu.",
-      "back": "Joystick. Eight directions and a red ball on top, the way a generation held a game.",
+      "note": "Huit directions et une boule rouge au bout. Toute une génération a joué la main sur ce manche.",
+      "back": "Joystick. Eight directions and a red ball on top. A whole generation played with its hand on that stick.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -66,22 +66,22 @@
     {
       "level": 10,
       "name": "Joueur 1",
-      "note": "La première place sur chaque borne et chaque canapé : celle pour qui le jeu a été fait.",
-      "back": "Player One. The first slot on every cabinet and every couch: the one the game was built for.",
+      "note": "La première place à la borne comme sur le canapé : le jeu a été conçu pour la personne qui l’occupe.",
+      "back": "Player 1. The first seat at the cabinet or on the couch: the game was made for the person in that seat.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 11,
       "name": "Tic-tac-toe",
-      "note": "Trois en ligne sur neuf cases : le premier jeu que tout le monde apprend, et le premier dont on apprend qu’il ne peut pas être gagné.",
-      "back": "Tic-Tac-Toe. Three in a row on nine squares: the first game anyone learns, and the first one anyone learns cannot be won.",
+      "note": "Trois en ligne sur neuf cases. C’est souvent le premier jeu qu’on apprend et le premier où l’on découvre qu’un jeu parfait des deux côtés mène à la partie nulle.",
+      "back": "Tic-tac-toe. Three in a row on nine squares. It is often the first game you learn and the first where you discover that perfect play on both sides leads to a draw.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 12,
       "name": "ColecoVision",
-      "note": "Coleco, 1982 : Donkey Kong dans la boîte, et un module d’extension qui jouait aussi les cartouches de l’Atari rival.",
-      "back": "ColecoVision. Coleco, 1982: Donkey Kong in the box, and an expansion module that played the rival Atari's cartridges too.",
+      "note": "Coleco, 1982 : Donkey Kong est compris, et un module d’extension permet même de jouer avec les cartouches de l’Atari rivale.",
+      "back": "ColecoVision. Coleco, 1982: Donkey Kong is included, and an expansion module even lets you play using cartridges from the rival Atari.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -101,8 +101,8 @@
     {
       "level": 15,
       "name": "Puissance 4",
-      "note": "Milton Bradley, 1974 : quatre en ligne avec la gravité qui place les jetons, résolu en 1988 et joué comme s’il ne l’avait jamais été.",
-      "back": "Connect Four. Milton Bradley, 1974: four in a row with gravity doing the placing, solved in 1988 and played as if it never was.",
+      "note": "Milton Bradley, 1974 : les jetons tombent et il faut en aligner quatre. Le jeu a été résolu en 1988, et on y joue encore comme si de rien n’était.",
+      "back": "Connect Four. Milton Bradley, 1974: the counters fall and you have to line up four. The game was solved in 1988, and people still play it as though nothing had happened.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -122,15 +122,15 @@
     {
       "level": 18,
       "name": "Dame!",
-      "note": "Les dames : atteignez la rangée du fond, faites empiler une deuxième pièce sur la vôtre, et reculez pour la première fois de votre vie.",
-      "back": "King Me. Checkers: reach the far row, get a second piece stacked on top, and move backwards for the first time in your life.",
+      "note": "Aux dames, amenez un pion à la dernière rangée. On en empile un autre dessus pour en faire une dame, et vous pouvez enfin reculer.",
+      "back": "King me! In checkers, get a man to the last rank. Another is stacked on it to make it a king, and you can finally move backwards.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 19,
       "name": "Game Boy",
-      "note": "1989 : quatre nuances de vert, trente heures sur deux piles AA, et Tetris dans la boîte.",
-      "back": "Game Boy. 1989: four shades of green, thirty hours on two AAs, and Tetris in the box.",
+      "note": "1989 : quatre nuances de vert, quatre piles AA et Tetris dans la boîte.",
+      "back": "Game Boy. 1989: four shades of green, four AA batteries and Tetris in the box.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -157,8 +157,8 @@
     {
       "level": 23,
       "name": "Gomoku",
-      "note": "Cinq en ligne sur un plateau de Go, joué au Japon pendant des siècles avec des pierres empruntées à un jeu plus difficile; ce site porte son nom.",
-      "back": "Gomoku. Five in a row on a Go board, played in Japan for centuries with stones borrowed from a harder game; this site is named for it.",
+      "note": "Cinq pierres à aligner sur un plateau de go. Au Japon, on y joue depuis des siècles avec les pierres d’un jeu plus difficile. C’est de cet alignement que le site tire son nom.",
+      "back": "Gomoku. Five stones to line up on a go board. In Japan, it has been played for centuries with the stones of a harder game. The site takes its name from that line.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -171,8 +171,8 @@
     {
       "level": 25,
       "name": "Super Nintendo",
-      "note": "1991 : le Mode 7, une manette à quatre boutons de couleur, et la ludothèque dont on soutient encore qu’elle est la meilleure de tous les temps.",
-      "back": "Super Nintendo. 1991: Mode 7, a pad with four coloured buttons, and the library still argued to be the best there ever was.",
+      "note": "1991 : le mode 7, une manette à quatre boutons de couleur et un catalogue de jeux que certains considèrent encore comme le meilleur de tous les temps.",
+      "back": "Super Nintendo. 1991: Mode 7, a controller with four coloured buttons and a game library some still consider the best of all time.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -199,8 +199,8 @@
     {
       "level": 29,
       "name": "Super Metroid",
-      "note": "1994 : la carte, l’ambiance, et les animaux que vous pouviez retourner sauver; pour beaucoup, le meilleur jeu de la console.",
-      "back": "Super Metroid. 1994: the map, the mood, and the animals you could go back to save; for many, the best game on the system.",
+      "note": "1994 : la carte, l’ambiance et les animaux que vous pouviez revenir sauver. Pour beaucoup, c’est le meilleur jeu de la console.",
+      "back": "Super Metroid. 1994: the map, the atmosphere and the animals you could go back to save. For many, it’s the best game on the console.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -241,22 +241,22 @@
     {
       "level": 35,
       "name": "Nintendo 64",
-      "note": "1996 : une manette à trois branches, quatre ports de manette, et le stick analogique que toutes les consoles ont copié depuis.",
-      "back": "Nintendo 64. 1996: a three-pronged pad, four controller ports, and the analog stick every console since has copied.",
+      "note": "1996 : une manette à trois branches, quatre ports pour les manettes et un levier analogique que toutes les consoles ont copié depuis.",
+      "back": "Nintendo 64. 1996: a three-pronged controller, four controller ports and an analog stick every console has copied since.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 36,
       "name": "Super Mario 64",
-      "note": "1996 : la première fois qu’un stick faisait avancer un personnage dans un vrai monde rond en trois dimensions.",
-      "back": "Super Mario 64. 1996: the first time a stick moved a man through a real, round, three-dimensional world.",
+      "note": "1996 : pour la première fois, un levier analogique permettait de faire évoluer un personnage dans un véritable monde en trois dimensions.",
+      "back": "Super Mario 64. 1996: for the first time, an analog stick let a character move through a truly three-dimensional world.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 37,
       "name": "Joseki",
-      "note": "Les séquences de coin établies du Go, apprises par cœur puis, dit le proverbe, oubliées.",
-      "back": "Joseki. Go's settled corner sequences, learned by heart and then, the proverb says, forgotten.",
+      "note": "Au go, les suites de coups éprouvées dans les coins. On les apprend par cœur, puis on les oublie, dit le proverbe.",
+      "back": "Joseki. In go, tried and tested sequences of moves in the corners. Learn them by heart, then forget them, as the proverb goes.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -283,8 +283,8 @@
     {
       "level": 41,
       "name": "Pokémon Rouge",
-      "note": "Game Freak, 1996 : cent cinquante et un d’entre eux, un câble de liaison, et l’échange de cour d’école qui a lancé un monde.",
-      "back": "Pokémon Red. Game Freak, 1996: a hundred and fifty-one of them, a link cable, and the playground trade that started a world.",
+      "note": "Game Freak, 1996 : 151 Pokémon, un câble de liaison et les échanges dans la cour d’école qui ont donné vie à tout un univers.",
+      "back": "Pokémon Red. Game Freak, 1996: 151 Pokémon, a link cable and the playground trades that brought a whole world to life.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -311,8 +311,8 @@
     {
       "level": 45,
       "name": "Solitaire",
-      "note": "Windows 3.0, 1990 : un jeu de cartes de stagiaire livré pour apprendre au monde à glisser avec une souris, et la cascade de cartes rebondissantes quand on gagnait.",
-      "back": "Solitaire. Windows 3.0, 1990: an intern's card game shipped to teach the world to drag with a mouse, and the cascade of bouncing cards when you won.",
+      "note": "Windows 3.0, 1990 : un jeu de cartes programmé par un stagiaire pour apprendre au monde à faire glisser des objets à la souris. À la victoire, les cartes rebondissaient en cascade.",
+      "back": "Solitaire. Windows 3.0, 1990: a card game programmed by an intern to teach the world to drag things with a mouse. On winning, the cards bounced in a cascade.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -325,8 +325,8 @@
     {
       "level": 47,
       "name": "Cote Elo",
-      "note": "Arpad Elo, 1960 : le nombre qui dit à quel point vous êtes bon, inventé pour les échecs et maintenant derrière chaque classement, celui-ci compris.",
-      "back": "Elo Rating. Arpad Elo, 1960: the number that says how good you are, invented for chess and now behind every ladder, this one included.",
+      "note": "Arpad Elo, 1960 : le nombre qui mesure votre force de jeu. Créé pour les échecs, il inspire des classements comme celui d’ici.",
+      "back": "Elo rating. Arpad Elo, 1960: the number that measures your playing strength. Created for chess, it inspires leaderboards like this one.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -339,22 +339,22 @@
     {
       "level": 49,
       "name": "Pente",
-      "note": "Gary Gabrel, 1977 : cinq en ligne ou cinq paires capturées, inventé dans une pizzeria de l’Oklahoma et encore joué ici.",
-      "back": "Pente. Gary Gabrel, 1977: five in a row or five pairs captured, invented in a pizza parlour in Oklahoma and played here still.",
+      "note": "Gary Gabrel a créé le jeu en 1977 dans une pizzeria de l’Oklahoma. Alignez cinq pierres ou capturez cinq paires pour gagner. On y joue encore ici.",
+      "back": "Pente. Gary Gabrel created the game in 1977 in an Oklahoma pizzeria. Line up five stones or capture five pairs to win. It is still played here.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 50,
       "name": "PlayStation 2",
-      "note": "Sony, 2000 : un lecteur DVD qui se trouvait à lire des jeux, et 155 millions vendues, plus que toute autre console avant ou depuis.",
-      "back": "PlayStation 2. Sony, 2000: a DVD player that happened to play games, and 155 million sold, more than any console before or since.",
+      "note": "Sony, 2000 : un lecteur DVD qui faisait aussi console de jeu, vendu à 155 millions d’exemplaires. Aucune console n’avait alors atteint ce chiffre.",
+      "back": "PlayStation 2. Sony, 2000: a DVD player that doubled as a game console, selling 155 million units. No console had reached that figure at the time.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 51,
       "name": "Fuseki",
-      "note": "L’ouverture du Go : des pierres disposées pour une partie décidée cent coups plus tard; les Japonais emploient le mot pour tout travail de préparation.",
-      "back": "Fuseki. Go's opening: stones laid out for a game decided a hundred moves later; the Japanese use the word for any groundwork.",
+      "note": "Au go, la phase d’ouverture. On dispose les premières pierres en vue d’une partie qui pourrait se décider cent coups plus tard. En japonais, le mot sert aussi à parler de préparatifs.",
+      "back": "Fuseki. In go, the opening phase. You set out the first stones for a game that might be decided a hundred moves later. In Japanese, the word is also used for preparations.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -367,8 +367,8 @@
     {
       "level": 53,
       "name": "Prise en passant",
-      "note": "La règle la plus étrange des échecs : un pion capturé sur une case où il n’a jamais atterri, et celle dont tout débutant jure qu’elle a été inventée.",
-      "back": "En Passant. Chess's strangest rule: a pawn captured on a square it never landed on, and the one every beginner swears was made up.",
+      "note": "Aux échecs, si un pion adverse avance de deux cases et arrive à côté du vôtre, vous pouvez le prendre au coup suivant comme s’il n’avait avancé que d’une case. De quoi faire croire aux débutants que vous venez d’inventer la règle.",
+      "back": "En passant. In chess, if an opposing pawn advances two squares and lands beside yours, you can capture it on your next move as if it had advanced only one square. Enough to make beginners think you just made up the rule.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -381,8 +381,8 @@
     {
       "level": 55,
       "name": "T-Spin",
-      "note": "Le coup le plus durement gagné de Tetris : tourner le T dans une fente où il n’aurait jamais pu tomber, et un double rapporte plus qu’un Tetris.",
-      "back": "T-Spin. Tetris's hardest-earned move: twist the T into a slot it could never have fallen into, and a double scores more than a Tetris.",
+      "note": "Le coup le plus difficile à placer dans Tetris : faites pivoter le T pour l’insérer dans une fente où il ne pourrait pas tomber tout droit. Un double rapporte plus qu’un Tetris.",
+      "back": "T-Spin. The hardest move to pull off in Tetris: rotate the T into a slot it could not fall straight into. A double scores more than a Tetris.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -395,8 +395,8 @@
     {
       "level": 57,
       "name": "Nintendo DS",
-      "note": "2004 : deux écrans, un stylet, et 154 millions vendues, un écran tactile trois ans avant l’iPhone.",
-      "back": "Nintendo DS. 2004: two screens, a stylus, and 154 million sold, a touchscreen three years before the iPhone.",
+      "note": "2004 : deux écrans, un stylet et 154 millions de consoles vendues. L’écran tactile est arrivé trois ans avant l’iPhone.",
+      "back": "Nintendo DS. 2004: two screens, a stylus and 154 million consoles sold. The touchscreen came three years before the iPhone.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -409,8 +409,8 @@
     {
       "level": 59,
       "name": "Renju",
-      "note": "Le Gomoku avec les mains de Noir liées : pas de double trois, pas de ligne de six ou plus. La forme de tournoi du jeu, Japon, 1899.",
-      "back": "Renju. Gomoku with black's hands tied: no double threes, no overlines. The tournament form of the game, Japan, 1899.",
+      "note": "La forme de tournoi du gomoku, nommée au Japon en 1899. Aux noirs, les doubles trois, les doubles quatre et les alignements d’au moins six pierres sont interdits.",
+      "back": "Renju. The tournament form of Gomoku, named in Japan in 1899. Double threes, double fours and lines of at least six stones are forbidden to Black.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -430,15 +430,15 @@
     {
       "level": 62,
       "name": "Videau",
-      "note": "Backgammon, New York, années 1920 : un dé marqué de 2 à 64, et un tour passé à offrir de doubler la mise, que l’autre camp doit accepter ou abandonner.",
-      "back": "Doubling Cube. Backgammon, New York, the 1920s: a die marked 2 to 64, and a turn spent offering to double the stakes, which the other side must take or concede.",
+      "note": "Backgammon, New York, années 1920. Les faces du videau vont de 2 à 64. Avant de lancer les dés, proposez de doubler l’enjeu. L’autre camp accepte ou vous cède la partie.",
+      "back": "Doubling cube. Backgammon, New York, 1920s. The cube’s faces run from 2 to 64. Before rolling, offer to double the stakes. The other side accepts or concedes the game.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 63,
       "name": "Ko",
-      "note": "La règle du Go contre la répétition du plateau : le combat qu’on ne peut gagner qu’en menaçant quelque chose de plus gros ailleurs.",
-      "back": "Ko. Go's rule against repeating the board: the fight you can only win by threatening something bigger somewhere else.",
+      "note": "La règle du go qui interdit de reprendre aussitôt une pierre dans un ko. Pour gagner la bataille, menacez quelque chose de plus important ailleurs sur le plateau.",
+      "back": "Ko. The go rule forbidding immediate recapture of a stone in a ko. To win the fight, threaten something more important elsewhere on the board.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -472,8 +472,8 @@
     {
       "level": 68,
       "name": "The Last of Us",
-      "note": "Naughty Dog, 2013 : une girafe, un mensonge à la fin, et l’histoire qui a fait grandir tout le médium.",
-      "back": "The Last of Us. Naughty Dog, 2013: a giraffe, a lie at the end, and the story that made the whole medium grow up.",
+      "note": "Naughty Dog, 2013 : une girafe, un mensonge à la fin et une histoire qui a fait mûrir le jeu vidéo.",
+      "back": "The Last of Us. Naughty Dog, 2013: a giraffe, a lie at the end and a story that helped video games grow up.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -507,8 +507,8 @@
     {
       "level": 73,
       "name": "Speedrun",
-      "note": "Any%, sans bogue ou 100 % : le même jeu, terminé en une fraction du temps que ses créateurs pensaient nécessaire.",
-      "back": "Speedrun. Any%, glitchless or 100%: the same game, finished in a fraction of the time its makers thought it took.",
+      "note": "Any%, sans bogue ou 100 % : le même jeu, terminé en une fraction du temps que ses créateurs pensaient nécessaire.",
+      "back": "Speedrun. Any%, glitchless or 100%: the same game finished in a fraction of the time its creators thought necessary.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -549,8 +549,8 @@
     {
       "level": 79,
       "name": "Mot compte triple",
-      "note": "Scrabble, Alfred Butts, 1938 : huit cases rouges sur le pourtour, et un mot étiré sur deux d’entre elles pour neuf fois sa valeur.",
-      "back": "Triple Word Score. Scrabble, Alfred Butts, 1938: eight red squares around the rim, and a word stretched across two of them for nine times its worth.",
+      "note": "Scrabble, Alfred Butts, 1938 : huit cases rouges sur le pourtour. Un mot qui en couvre deux rapporte neuf fois sa valeur.",
+      "back": "Triple word score. Scrabble, Alfred Butts, 1938: eight red squares around the rim. A word covering two of them scores nine times its value.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -576,9 +576,9 @@
     },
     {
       "level": 83,
-      "name": "Partie sans coup reçu",
-      "note": "Un jeu entier, de boss en boss, sans subir un seul point de dégâts; une erreur et c’est le retour au début.",
-      "back": "No-Hit Run. A whole game, boss to boss, without taking a single point of damage; one slip and it is back to the start.",
+      "name": "Sans subir de dégâts",
+      "note": "Terminez le jeu, de boss en boss, sans subir un seul point de dégâts. À la moindre erreur, retour au début.",
+      "back": "No damage taken. Finish the game, from boss to boss, without taking a single point of damage. One slip and it is back to the start.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -619,8 +619,8 @@
     {
       "level": 89,
       "name": "Image parfaite",
-      "note": "Une commande sur l’unique image sur soixante qui fonctionne : la différence entre un bon joueur et le meilleur en vie.",
-      "back": "Frame Perfect. An input on the one frame in sixty that works: the difference between a good player and the best one alive.",
+      "note": "Appuyez sur la bonne touche à la seule image sur soixante où ça fonctionne. C’est ce qui distingue les bons joueurs des meilleurs.",
+      "back": "Frame perfect. Press the right button on the one frame out of sixty where it works. That is what sets the best players apart from good ones.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -632,16 +632,16 @@
     },
     {
       "level": 91,
-      "name": "Tirer la lune",
-      "note": "Cœurs : prendre tous les cœurs et la dame de pique, les levées qui devraient vous couler, et donner les 26 points à tous les autres.",
-      "back": "Shoot the Moon. Hearts: take every heart and the queen of spades, the tricks that should sink you, and hand all 26 points to everybody else.",
+      "name": "Grand chelem",
+      "note": "À la dame de pique, ramassez tous les cœurs et la dame de pique. Ces cartes devraient vous faire perdre, mais si vous les prenez toutes, chaque adversaire reçoit 26 points.",
+      "back": "Shooting the moon. In Hearts, take every heart and the queen of spades. Those cards ought to make you lose, but if you take them all, every opponent gets 26 points.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 92,
       "name": "Échec et mat",
-      "note": "Le roi n’a nulle part où aller, et il n’y a plus rien à dire : le plus vieux mot de victoire qui existe.",
-      "back": "Checkmate. The king has nowhere to go, and there is nothing left to say: the oldest winning word there is.",
+      "note": "Le roi est en échec et aucun coup ne peut le sauver. La partie est finie, sur le plus ancien mot de victoire qui soit.",
+      "back": "Checkmate. The king is in check and no move can save it. The game ends on the oldest word for victory there is.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -654,8 +654,8 @@
     {
       "level": 94,
       "name": "Tengen",
-      "note": "L’origine du ciel : le point central du plateau de Go, le premier coup le plus audacieux qui soit, et un titre disputé depuis 1976.",
-      "back": "Tengen. The origin of heaven: the centre point of the Go board, the boldest first move there is, and a title fought for since 1976.",
+      "note": "L’origine du ciel : l’intersection centrale du plateau de go, le premier coup le plus audacieux qui soit et un titre disputé depuis 1976.",
+      "back": "Tengen. The origin of heaven: the central intersection of the go board, the boldest opening move there is and a title contested since 1976.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -668,15 +668,15 @@
     {
       "level": 96,
       "name": "Coup 37",
-      "note": "AlphaGo contre Lee Sedol, deuxième partie, 2016 : un coup qu’aucun humain n’aurait joué, à une chance sur dix mille, et le moment où une machine a été jugée créative.",
-      "back": "Move 37. AlphaGo v Lee Sedol, game two, 2016: a move no human would play, at one-in-ten-thousand odds, and the moment a machine was called creative.",
+      "note": "AlphaGo contre Lee Sedol, deuxième partie, 2016. Les chances qu’un humain joue ce coup étaient estimées à une sur dix mille. C’est le jour où l’on a parlé de créativité à propos d’une machine.",
+      "back": "Move 37. AlphaGo against Lee Sedol, game two, 2016. The chances of a human playing this move were estimated at one in ten thousand. It was the day people spoke of creativity in a machine.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 97,
-      "name": "Meilleur score",
+      "name": "Meilleur pointage",
       "note": "Trois initiales en haut de la borne, et tout ce pour quoi l’arcade a jamais existé.",
-      "back": "High Score. Three initials at the top of the cabinet, and everything the arcade was ever for.",
+      "back": "High score. Three initials at the top of the cabinet, and everything the arcade was ever for.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -689,8 +689,8 @@
     {
       "level": 99,
       "name": "Quinte flush royale",
-      "note": "La main imbattable du poker : du dix à l’as d’une même couleur, servie environ une fois toutes les 649 740 mains de cinq cartes.",
-      "back": "Royal Flush. Poker's unbeatable hand: ten to ace in one suit, dealt about once in every 649,740 five-card hands.",
+      "note": "La main imbattable au poker : du dix à l’as dans la même couleur. Elle est distribuée environ une fois toutes les 649 740 mains de cinq cartes.",
+      "back": "Royal flush. The unbeatable hand in poker: ten through ace in the same suit. It is dealt about once in every 649,740 five-card hands.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {

@@ -66,7 +66,7 @@
             "says": ["Ein W6: sechs quadratische Flächen, jede in Quadrate geteilt, über jede Kante verbunden: vier Wege aus jeder Zelle.", "A d6: six square faces, each cut into squares, joined across every edge: four ways out of every cell."]
           },
           "sphere": {
-            "says": ["Eine Kugel, in Sechsecke geteilt wie ein Fußball, mit zwölf Fünfecken als Ecken: sechs Wege aus einer Zelle, fünf an einer Ecke.", "A globe cut into hexagons, like a football, with twelve pentagons for corners: six ways out of a cell, five at a corner."]
+            "says": ["Die Kugel ist wie ein Fußball in Sechsecke und zwölf Fünfecke geteilt. Jede sechseckige Zelle hat sechs mögliche Ausgänge, jede fünfeckige fünf.", "The sphere is divided like a football into hexagons and twelve pentagons. Each hexagonal cell has six possible exits, each pentagonal one five."]
           },
           "octahedron": {
             "says": ["Ein W8: acht dreieckige Flächen, jede in kleine Dreiecke geteilt: drei Wege aus jeder Zelle.", "A d8: eight triangular faces, each cut into small triangles: three ways out of every cell."]
@@ -127,7 +127,7 @@
             "says": ["Etwa hundert Zellen: die schnellen.", "About a hundred cells: the quick ones."]
           },
           "medium": {
-            "label": ["Mittel", "Medium"],
+            "label": ["Die meisten Schritte lassen sich direkt ableiten. An einer Stelle müssen Sie eine Möglichkeit ausprobieren.", "Most steps can be worked out directly. In one spot you must try an option."],
             "says": ["Etwa dreihundert Zellen.", "About three hundred cells."]
           },
           "large": {
@@ -140,7 +140,7 @@
           },
           "colossal": {
             "label": ["Kolossal", "Colossal"],
-            "says": ["Etwa viertausend Zellen, die schwersten überhaupt: Eine Zelle ist nur bei vierfachem Hineinzoomen einen Finger breit, spielen Sie also hineingezoomt und bewegen Sie sich darin.", "About four thousand cells, the hardest there are: a cell is a finger wide only when you zoom in four times, so play zoomed in and move about it."]
+            "says": ["Rund 4.000 Zellen. Zoomen Sie auf die vierfache Größe, damit ein Feld etwa fingerbreit ist, und verschieben Sie beim Spielen die Ansicht.", "Around 4,000 cells. Zoom to four times the size so a cell is about a finger wide, and pan the view as you play."]
           }
         },
         "turn": {
@@ -162,17 +162,17 @@
           }
         },
         "wayUp": {
-          "legend": ["Hohe Labyrinthe, Ausrichtung", "Tall mazes, which way up"],
+          "legend": ["Ausrichtung hoher Labyrinthe", "Orientation of tall mazes"],
           "auto": {
             "label": ["Automatisch", "Auto"],
             "says": ["Aufrecht auf einem aufrecht gehaltenen Handy und auf der Seite liegend, wo der Bildschirm breit genug ist, dass es so größer wird.", "Upright on a phone held upright, and lying on its side where the screen is wide enough for it to be bigger that way."]
           },
           "portrait": {
             "label": ["Aufrecht", "Upright"],
-            "says": ["Immer aufrecht, zwei Spalten auf drei Zeilen, wie das Labyrinth gemacht wurde.", "Always stood up, two columns to three rows, as the maze was made."]
+            "says": ["Immer im Hochformat, im Seitenverhältnis 2:3.", "Always in portrait orientation, with a 2:3 aspect ratio."]
           },
           "landscape": {
-            "label": ["Liegend", "Lying down"],
+            "label": ["Querformat", "Landscape"],
             "says": ["Immer auf der Seite, eine Vierteldrehung, was zu einem breiten Bildschirm passt. Die Linie, die Sie zeichnen, ist in beiden Ausrichtungen dieselbe.", "Always on its side, a quarter turn, which fits a wide screen. The line you draw is the same line either way up."]
           }
         },
@@ -180,8 +180,8 @@
           "legend": ["Gelöst", "Solved"],
           "of": ["{0} von {1}", "{0} of {1}"],
           "whole": ["Alle gelöst", "All solved"],
-          "cheer": ["Alle Stufen der Größe {0} sind gelöst: alle {1}. Gut gemacht!", "Every {0} level is solved: all {1}. Well done!"],
-          "last": ["Das war die letzte: Alle {1} Stufen der Größe {0} sind gelöst. Gut gemacht!", "That was the last one: all {1} {0} levels are solved. Well done!"],
+          "cheer": ["Alle {1} Level der Größe {0} sind gelöst. Gut gemacht!", "All {1} levels at size {0} are solved. Well done!"],
+          "last": ["Das war das letzte Level. Sie haben alle {1} Level der Größe {0} gelöst. Gut gemacht!", "That was the final level. You solved all {1} levels at size {0}. Well done!"],
           "yours": ["Ihr Fortschritt", "Your progress"]
         },
         "move": {
@@ -205,7 +205,7 @@
             "says": ["Ein paar Steine gleichzeitig, mehr bei einem größeren Labyrinth: 4 bei einem kleinen, 9 bei einem riesigen, 13 bei einem kolossalen. Nehmen Sie einen auf, und Sie haben ihn zurück.", "A few stones at once, more for a bigger maze: 4 for a small one, 9 for a huge one, 13 for a colossal one. Take one up and you have it back."]
           },
           "unlimited": {
-            "label": ["So viele ich will", "As many as I like"],
+            "label": ["Unbegrenzt", "Unlimited"],
             "says": ["Keine Begrenzung, wie viele Steine gleichzeitig liegen. Sie kommen trotzdem nur neben Ihre Linie.", "No limit on how many stones lie at once. They still go only beside your line."]
           },
           "note": ["Ein Stein gehört nur Ihnen: Er ist nie Teil Ihrer Antwort und wird mit Ihrer Partie gespeichert, ist also noch da, wenn Sie zurückkommen.", "A stone is only for you: it is never part of your answer, and it is kept with your game, so it is still there when you come back."]
@@ -218,7 +218,7 @@
           },
           "tall": {
             "label": ["Hoch", "Tall"],
-            "says": ["Labyrinthe in einem hohen Kasten, zwei Spalten auf drei Zeilen, gemacht für ein aufrecht gehaltenes Handy. Auf einem breiten Bildschirm liegen sie auf der Seite.", "Mazes in a tall box, two columns to three rows, made to be played on a phone held upright. They lie on their side on a wide screen."]
+            "says": ["Labyrinthe im Format 2:3 für hochkant gehaltene Handys. Auf einem breiten Bildschirm werden sie gedreht.", "Mazes in a 2:3 format for phones held upright. On a wide screen they are rotated."]
           },
           "colossal": {
             "label": ["Kolossal", "Colossal"],
@@ -234,7 +234,7 @@
         },
         "copy": {
           "levelsNote": ["Eine Stufe ist ein Labyrinth, für alle gleich, und jede Größe hat 256 Stufen in der Reihenfolge von leicht bis schwer (128 für jede kolossale, 64 für jede Größe eines Körpers). Wählen Sie eine beliebige: „Start“ spielt die erste, die Sie noch nicht gelöst haben. Eine Stufe hat keinen Tipp und keine Uhr, daher ist eine Zeit darauf eine, mit der sich alle vergleichen lassen.", "A level is a maze, the same for everybody, and each size has 256 levels in order from easy to hard (128 for each colossal one, 64 for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
-          "levelsLine": ["256 Stufen in jeder von vier Größen (klein, mittel, groß, riesig) und in jeder von sechs hohen für ein aufrecht gehaltenes Handy, jede Größe von leicht bis schwer, 128 in jeder von zwei kolossalen mit etwa zehntausend Zellen und 64 in jeder von fünf Größen von achtzehn Körpern zum Drehen.", "256 levels in each of four sizes (small, medium, large, huge) and in each of six tall ones for a phone held upright, each size easy to hard, 128 in each of two colossal ones of about ten thousand cells, and 64 in each of five sizes of eighteen solids to turn."],
+          "levelsLine": ["Je 256 Level in vier quadratischen und sechs hohen Größen, jeweils von leicht bis schwer. In den zwei kolossalen Größen mit rund 10.000 Zellen gibt es je 128 Level. Für jeden der 18 drehbaren Körper gibt es fünf Größen mit je 64 Leveln.", "There are 256 levels each in four square and six tall sizes, from easy to hard. The two colossal sizes with around 10,000 cells each have 128 levels. Each of the 18 rotating solids comes in five sizes with 64 levels each."],
           "howTo": ["Drücken Sie den Startpunkt und ziehen Sie. Die Linie folgt den Gängen, und beim Zurückzeichnen wird sie kürzer. Um einen Gang zu sperren, drücken Sie „Stein“ und tippen auf eine Zelle neben Ihrer Linie, oder halten Sie einen Finger darauf.", "Press the start dot and drag. The line follows the corridors, and drawing back shortens it. To shut a passage, press Stone and tap a cell beside your line, or hold a finger on it."],
           "status": {
             "by": 0,

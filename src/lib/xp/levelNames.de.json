@@ -73,22 +73,22 @@
     {
       "level": 11,
       "name": "Tic-Tac-Toe",
-      "note": "Drei in einer Reihe auf neun Feldern: das erste Spiel, das jeder lernt, und das erste, von dem jeder lernt, dass man es nicht gewinnen kann.",
-      "back": "Tic-Tac-Toe. Three in a row on nine squares: the first game anyone learns, and the first one anyone learns cannot be won.",
+      "note": "Drei in einer Reihe auf neun Feldern. Das erste Spiel, das viele kennenlernen, und das erste, bei dem sie lernen, dass bei fehlerfreiem Spiel niemand gewinnt.",
+      "back": "Tic-tac-toe. Three in a row on nine squares. The first game many people learn, and the first to teach them that nobody wins if both sides play without mistakes.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 12,
       "name": "ColecoVision",
-      "note": "Coleco, 1982: Donkey Kong in der Packung und ein Erweiterungsmodul, das auch die Module des konkurrierenden Atari spielte.",
-      "back": "ColecoVision. Coleco, 1982: Donkey Kong in the box, and an expansion module that played the rival Atari's cartridges too.",
+      "note": "Coleco, 1982: Donkey Kong lag bei. Mit einem Erweiterungsmodul liefen auch die Spielmodule des Atari-Konkurrenten.",
+      "back": "ColecoVision. Coleco, 1982: Donkey Kong was included. An expansion module also ran its Atari rival’s cartridges.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 13,
       "name": "NES",
-      "note": "Nintendo Entertainment System, 1985: die Box, die Spiele von den Toten zurückholte.",
-      "back": "NES. Nintendo Entertainment System, 1985: the box that brought games back from the dead.",
+      "note": "Nintendo Entertainment System, 1985: die Konsole, die dem Markt für Videospiele neues Leben einhauchte.",
+      "back": "NES. Nintendo Entertainment System, 1985: the console that breathed new life into the video game market.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -122,8 +122,8 @@
     {
       "level": 18,
       "name": "Zur Dame werden",
-      "note": "Amerikanische Dame: Erreicht man die hinterste Reihe, wird ein zweiter Stein obenauf gestapelt, und man zieht zum ersten Mal im Leben rückwärts.",
-      "back": "Become a Queen. American Checkers: reach the far row, get a second piece stacked on top, and move backwards for the first time in your life.",
+      "note": "In Amerikanischer Dame wird ein Stein auf der gegnerischen Grundreihe zur Dame. Man stapelt einen zweiten Stein darauf und darf mit der Dame auch rückwärts ziehen.",
+      "back": "Become a king. In American checkers a piece becomes a king on the opponent's back rank. A second piece is stacked on top and the king can also move backwards.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -150,8 +150,8 @@
     {
       "level": 22,
       "name": "Sonic the Hedgehog",
-      "note": "1991: ein blauer Igel mit Attitüde, gebaut, um schneller zu rennen, als ein Klempner je springen könnte.",
-      "back": "Sonic the Hedgehog. 1991: a blue hedgehog with attitude, built to run faster than a plumber could ever jump.",
+      "note": "1991: ein frecher blauer Igel, der schneller rennt, als ein Klempner je springen könnte.",
+      "back": "Sonic the Hedgehog. 1991: a cheeky blue hedgehog that runs faster than a plumber could ever jump.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -164,8 +164,8 @@
     {
       "level": 24,
       "name": "TurboGrafx-16",
-      "note": "NEC, 1989: Japans PC Engine, für Amerika umbenannt, ein 8-Bit-Prozessor hinter der 16 im Namen und Spiele auf Karten in der Größe einer Kreditkarte.",
-      "back": "TurboGrafx-16. NEC, 1989: Japan's PC Engine renamed for America, an 8-bit processor behind the 16 in its name, and games on cards the size of a credit card.",
+      "note": "NEC, 1989: Die japanische PC Engine bekam für den US-Markt einen neuen Namen. Hinter der 16 steckt ein 8-Bit-Prozessor, und die Spiele kamen auf Karten im Kreditkartenformat.",
+      "back": "TurboGrafx-16. NEC, 1989: Japan’s PC Engine received a new name for the US market. The 16 hides an 8-bit processor, and games came on credit-card-sized cards.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -178,8 +178,8 @@
     {
       "level": 26,
       "name": "Hadouken",
-      "note": "Street Fighter II, 1991: Viertelkreis nach vorn und Schlag, der erste Spezialzug, den jeder Gamer zu werfen lernte.",
-      "back": "Hadouken. Street Fighter II, 1991: quarter-circle forward and punch, the first special move every gamer learned to throw.",
+      "note": "Street Fighter II, 1991: Viertelkreis nach vorn, dann Schlag. Für viele war das der erste Spezialangriff, den sie gelernt haben.",
+      "back": "Hadouken. Street Fighter II, 1991: quarter-circle forward, then punch. For many it was the first special attack they learned.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -220,8 +220,8 @@
     {
       "level": 32,
       "name": "Doom",
-      "note": "id Software, 1993: Shareware, eine Schrotflinte und das erste Spiel, wofür das Büronetzwerk heimlich da war.",
-      "back": "Doom. id Software, 1993: shareware, a shotgun, and the first game your office network was secretly for.",
+      "note": "id Software, 1993: Shareware, eine Schrotflinte und das erste Spiel, für das das Büronetzwerk heimlich herhalten musste.",
+      "back": "Doom. id Software, 1993: shareware, a shotgun, and the first game the office network was secretly put to use for.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -234,8 +234,8 @@
     {
       "level": 34,
       "name": "Gambit",
-      "note": "Schach: einen Bauern in der Eröffnung für etwas Besseres als einen Bauern opfern, und das Wort, das sich seither jeder Plan geliehen hat.",
-      "back": "Gambit. Chess: give up a pawn in the opening for something better than a pawn, and the word every plan since has borrowed.",
+      "note": "Im Schach ein Bauernopfer in der Eröffnung, etwa für mehr Entwicklung oder Initiative. Längst heißt auch außerhalb des Schachs ein solches Wagnis Gambit.",
+      "back": "Gambit. In chess, a pawn sacrifice in the opening, for instance for better development or initiative. Such a risk is now called a gambit outside chess too.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -255,8 +255,8 @@
     {
       "level": 37,
       "name": "Joseki",
-      "note": "Gos feststehende Eckfolgen, auswendig gelernt und dann, so sagt das Sprichwort, vergessen.",
-      "back": "Joseki. Go's settled corner sequences, learned by heart and then, the proverb says, forgotten.",
+      "note": "Bewährte Zugfolgen in den Ecken beim Go. Lernen Sie sie auswendig, und dann vergessen Sie sie wieder, rät ein Sprichwort.",
+      "back": "Joseki. Established sequences in the corners in Go. Learn them by heart, then forget them again, advises a proverb.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -311,15 +311,15 @@
     {
       "level": 45,
       "name": "Solitär",
-      "note": "Windows 3.0, 1990: das Kartenspiel eines Praktikanten, ausgeliefert, um der Welt das Ziehen mit der Maus beizubringen, und der Schwall springender Karten, wenn man gewann.",
-      "back": "Solitaire. Windows 3.0, 1990: an intern's card game shipped to teach the world to drag with a mouse, and the cascade of bouncing cards when you won.",
+      "note": "Windows 3.0, 1990: Ein Praktikant programmierte das Kartenspiel. Es sollte der Welt das Ziehen mit der Maus beibringen. Wer gewann, bekam eine Kaskade hüpfender Karten.",
+      "back": "Solitaire. Windows 3.0, 1990: an intern programmed the card game. It was meant to teach the world to drag with a mouse. Winning brought a cascade of bouncing cards.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 46,
       "name": "StarCraft",
-      "note": "Blizzard, 1998: drei Völker, eine Balance, die seither niemand erreicht hat, und ein Spiel, das Südkorea ins Fernsehen brachte.",
-      "back": "StarCraft. Blizzard, 1998: three races, a balance nobody has matched since, and a game South Korea put on television.",
+      "note": "Blizzard, 1998: drei Völker, eine Spielbalance, die bis heute ihresgleichen sucht, und ein Spiel, das in Südkorea im Fernsehen lief.",
+      "back": "StarCraft. Blizzard, 1998: three races, a game balance that remains unmatched, and a game broadcast on television in South Korea.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -353,8 +353,8 @@
     {
       "level": 51,
       "name": "Fuseki",
-      "note": "Gos Eröffnung: Steine, die für eine Partie gelegt werden, die hundert Züge später entschieden wird; in Japan wird das Wort für jede Vorarbeit benutzt.",
-      "back": "Fuseki. Go's opening: stones laid out for a game decided a hundred moves later; in Japan the word is used for any groundwork.",
+      "note": "Die Eröffnung beim Go. Die ersten Steine bereiten eine Partie vor, die sich erst hundert Züge später entscheidet. In Japan steht das Wort auch für Vorarbeit im Allgemeinen.",
+      "back": "Fuseki. The opening in Go. The first stones lay the groundwork for a game that is decided only a hundred moves later. In Japan the word also means groundwork in general.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -367,8 +367,8 @@
     {
       "level": 53,
       "name": "En Passant",
-      "note": "Die seltsamste Regel im Schach: ein Bauer, der auf einem Feld geschlagen wird, auf dem er nie landete, und die Regel, von der jeder Anfänger schwört, sie sei erfunden.",
-      "back": "En Passant. Chess's strangest rule: a pawn captured on a square it never landed on, and the one every beginner swears was made up.",
+      "note": "Zieht ein Bauer zwei Felder vor, kann ein gegnerischer Bauer ihn im nächsten Zug auf dem übersprungenen Feld schlagen. Viele halten die Regel beim ersten Hören für erfunden.",
+      "back": "En passant. If a pawn advances two squares, an opposing pawn may capture it on the next move on the square it passed over. Many think the rule is made up when they first hear it.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -409,8 +409,8 @@
     {
       "level": 59,
       "name": "Renju",
-      "note": "Gomoku mit gefesselten Händen für Schwarz: keine Drei-Drei, keine Überlängen. Die Turnierform des Spiels, Japan, 1899.",
-      "back": "Renju. Gomoku with black's hands tied: no double threes, no overlines. The tournament form of the game, Japan, 1899.",
+      "note": "Die japanische Turnierform von Gomoku, seit 1899 unter dem Namen Renju bekannt. Schwarz darf keine Doppeldreier, Doppelvierer oder Überlängen bilden.",
+      "back": "Renju. The Japanese tournament form of gomoku, known as renju since 1899. Black cannot form double threes, double fours or overlines.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -423,22 +423,22 @@
     {
       "level": 61,
       "name": "Portal",
-      "note": "Valve, 2007: eine Waffe, die zwei Löcher machte, ein Computer, der Versprechen über Kuchen machte, und ein Lied über dem Abspann.",
-      "back": "Portal. Valve, 2007: a gun that made two holes, a computer that made promises about cake, and a song over the credits.",
+      "note": "Valve, 2007: eine Waffe, die zwei Portale öffnet, ein Computer, der Kuchen verspricht, und ein Lied im Abspann.",
+      "back": "Portal. Valve, 2007: a gun that opens two portals, a computer that promises cake, and a song in the credits.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 62,
       "name": "Doppelwürfel",
-      "note": "Backgammon, New York, 1920er Jahre: ein Würfel mit den Zahlen 2 bis 64 und ein Zug, der dafür aufgewendet wird, die Einsätze zu verdoppeln, was die andere Seite annehmen oder aufgeben muss.",
-      "back": "Doubling Cube. Backgammon, New York, the 1920s: a die marked 2 to 64, and a turn spent offering to double the stakes, which the other side must take or concede.",
+      "note": "Backgammon, New York, 1920er-Jahre. Der Würfel trägt die Werte 2, 4, 8, 16, 32 und 64. Wer am Zug ist, kann vor dem Würfeln eine Verdopplung anbieten, sofern der Würfel in der Mitte liegt oder der eigenen Seite gehört. Die andere Seite nimmt an oder gibt die Partie zum bisherigen Wert auf.",
+      "back": "Doubling Cube. Backgammon, New York, the 1920s. The cube shows 2, 4, 8, 16, 32 and 64. Before rolling, the player to move may offer a double if the cube is in the centre or belongs to their side. The other side accepts or concedes the game at its old value.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 63,
       "name": "Ko",
-      "note": "Gos Regel gegen die Wiederholung der Stellung auf dem Brett: der Kampf, den man nur gewinnen kann, indem man anderswo etwas Größeres bedroht.",
-      "back": "Ko. Go's rule against repeating the board: the fight you can only win by threatening something bigger somewhere else.",
+      "note": "Die Ko-Regel im Go verbietet den sofortigen Rückschlag, wenn er die vorherige Stellung wiederherstellen würde. Um ein Ko zu gewinnen, kann man zuerst an anderer Stelle eine größere Drohung aufbauen.",
+      "back": "Ko. The ko rule in Go forbids an immediate recapture if it would restore the previous position. To win a ko, you can first make a bigger threat elsewhere.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -465,8 +465,8 @@
     {
       "level": 67,
       "name": "Tesuji",
-      "note": "Gos Wort für den geschickten Zug: den, der eine Stellung funktionieren lässt, und den, den eine stärkere Person findet, ohne hinzusehen.",
-      "back": "Tesuji. Go's word for the skilful move: the one that makes a position work, and the one a stronger player finds without looking.",
+      "note": "Im Go ein besonders geschickter Zug, der eine Stellung zum Vorteil der eigenen Seite löst. Erfahrene Spielende erkennen ihn auf Anhieb.",
+      "back": "Tesuji. In Go, an especially skilful move that resolves a position in favour of the side making it. Experienced players recognise it at a glance.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -514,15 +514,15 @@
     {
       "level": 74,
       "name": "PlayStation 5",
-      "note": "Sony, 2020: ein DualSense, der gegen die Finger drückt, und die Konsole, die ein Jahr lang niemand in einem Laden finden konnte.",
-      "back": "PlayStation 5. Sony, 2020: a DualSense that pushes back on your fingers, and the console nobody could find in a shop for a year.",
+      "note": "Sony, 2020: Der DualSense lässt Sie den Widerstand in den Schultertasten spüren. Die Konsole war ein Jahr lang im Laden kaum zu bekommen.",
+      "back": "PlayStation 5. Sony, 2020: the DualSense lets you feel resistance in its triggers. The console was almost impossible to find in shops for a year.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 75,
       "name": "Platin-Trophäe",
-      "note": "Jede Trophäe im Spiel, eine Platin dafür als Beleg und ein Grund, das eigene Profil zweimal anzuschauen.",
-      "back": "Platinum Trophy. Every trophy in the game, one platinum to show for it, and a reason to look at your own profile twice.",
+      "note": "Die Platin-Trophäe belegt, dass Sie alle dafür erforderlichen Trophäen im Spiel geholt haben. Ein guter Grund, das eigene Profil noch einmal zu öffnen.",
+      "back": "Platinum Trophy. The platinum trophy shows you earned all trophies required for it in the game. A good reason to open your profile again.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -542,8 +542,8 @@
     {
       "level": 78,
       "name": "Ryuo",
-      "note": "Drachenkönig: der beförderte Turm im Shogi und der Titel, nach dem eine seiner acht Kronen benannt ist.",
-      "back": "Ryuo. Dragon King: shogi's promoted rook, and the title one of its eight crowns is named for.",
+      "note": "Der Drachenkönig ist der beförderte Turm im Shōgi. Nach ihm ist einer der acht großen Titel im Shōgi benannt.",
+      "back": "Ryuo. The dragon king is the promoted rook in shogi. One of shogi’s eight major titles is named after it.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -570,15 +570,15 @@
     {
       "level": 82,
       "name": "Zugzwang",
-      "note": "Das Schachwort für eine Stellung, in der jeder Zug alles verschlechtert und der einzige Gewinnzug wäre, nicht ziehen zu müssen.",
-      "back": "Zugzwang. Chess's word for a position where every move makes things worse, and the only winning move would be not to have to.",
+      "note": "Im Schach ist man im Zugzwang, wenn jeder erlaubte Zug die eigene Stellung verschlechtert. Könnte man aussetzen, stünde man besser da.",
+      "back": "Zugzwang. In chess a player is in zugzwang if every legal move worsens their position. They would be better off if they could pass.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 83,
-      "name": "Run ohne Treffer",
+      "name": "No-Hit-Run",
       "note": "Ein ganzes Spiel, von Boss zu Boss, ohne einen einzigen Schadenspunkt zu nehmen; ein Fehler, und es geht zurück zum Anfang.",
-      "back": "No-Hit Run. A whole game, boss to boss, without taking a single point of damage; one slip and it is back to the start.",
+      "back": "No-Hit Run. A whole game, from boss to boss, without taking a single point of damage. One mistake and it is back to the start.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -591,8 +591,8 @@
     {
       "level": 85,
       "name": "Evo Moment 37",
-      "note": "2004: Daigo pariert alle fünfzehn Treffer von Chun-Lis Super mit einem Pixel Leben, und ein Saal steht schreiend auf.",
-      "back": "Evo Moment 37. 2004: Daigo parries all fifteen hits of Chun-Li's super on one pixel of health, and a room stands up screaming.",
+      "note": "2004 pariert Daigo alle fünfzehn Treffer von Chun-Lis Superangriff mit nur noch einem Pixel auf der Lebensleiste. Der ganze Saal springt jubelnd auf.",
+      "back": "Evo Moment 37. In 2004 Daigo parries all fifteen hits of Chun-Li’s super attack with only one pixel left on his health bar. The whole room leaps up cheering.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -605,8 +605,8 @@
     {
       "level": 87,
       "name": "Unsterbliche Partie",
-      "note": "Anderssen gegen Kieseritzky, London 1851: eine Dame, zwei Türme und ein Läufer verschenkt, und ein Matt, das noch heute an der Wand hängt.",
-      "back": "Immortal Game. Anderssen v Kieseritzky, London 1851: a queen, two rooks and a bishop given away, and a mate still on the wall.",
+      "note": "Anderssen gegen Kieseritzky, London 1851. Anderssen opfert die Dame, beide Türme und einen Läufer. Das Matt ist bis heute berühmt.",
+      "back": "Immortal Game. Anderssen against Kieseritzky, London 1851. Anderssen sacrifices the queen, both rooks and a bishop. The mate is still famous today.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -619,8 +619,8 @@
     {
       "level": 89,
       "name": "Frame Perfect",
-      "note": "Eine Eingabe auf dem einen Bild von sechzig, das funktioniert: der Unterschied zwischen guten Spielenden und den besten der Welt.",
-      "back": "Frame Perfect. An input on the one frame in sixty that works: the difference between good players and the very best in the world.",
+      "note": "Eine Eingabe muss genau in dem einen von sechzig Bildern erfolgen, in dem sie funktioniert. Daran zeigt sich der Unterschied zwischen guten Spielenden und der Weltspitze.",
+      "back": "Frame Perfect. An input has to happen in the one frame out of sixty in which it works. That is where the difference between good players and the world’s best shows.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -632,16 +632,16 @@
     },
     {
       "level": 91,
-      "name": "Shoot the Moon",
-      "note": "Hearts: alle Herzen und die Pikdame nehmen, die Stiche, die einen eigentlich versenken sollten, und alle 26 Punkte an alle anderen verteilen.",
-      "back": "Shoot the Moon. Hearts: take every heart and the queen of spades, the tricks that should sink you, and hand all 26 points to everybody else.",
+      "name": "Durchmarsch",
+      "note": "Bei Hearts nehmen Sie alle Herzkarten und die Pik-Dame. Normalerweise bringen diese Karten Strafpunkte. Nehmen Sie sie alle, bekommen stattdessen alle anderen je 26 Punkte.",
+      "back": "Shoot the moon. In Hearts you take all the hearts and the queen of spades. Those cards usually earn penalty points. If you take them all, everyone else gets 26 points each.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 92,
       "name": "Schachmatt",
-      "note": "Der König kann nirgends hin, und es bleibt nichts mehr zu sagen: das älteste Gewinnwort, das es gibt.",
-      "back": "Checkmate. The king has nowhere to go, and there is nothing left to say: the oldest winning word there is.",
+      "note": "Der König steht im Schach, und kein erlaubter Zug kann ihn retten. Die Partie ist entschieden.",
+      "back": "Checkmate. The king is in check and no legal move can save it. The game is decided.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -661,8 +661,8 @@
     {
       "level": 95,
       "name": "Endgegner",
-      "note": "Der letzte, der, für den jeder andere Kampf Übung war; der Name für den, den alle anderen besiegen müssen.",
-      "back": "Final Boss. The last one, the one every other fight was practice for; the name for whoever everyone else has to beat.",
+      "note": "Auf diesen letzten Gegner haben Sie sich in allen vorigen Kämpfen vorbereitet. Jetzt müssen Sie ihn besiegen.",
+      "back": "Final Boss. All the previous fights prepared you for this last opponent. Now you have to beat them.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -689,8 +689,8 @@
     {
       "level": 99,
       "name": "Royal Flush",
-      "note": "Pokers unschlagbare Hand: Zehn bis Ass in einer Farbe, ausgeteilt etwa einmal in 649.740 Fünf-Karten-Händen.",
-      "back": "Royal Flush. Poker's unbeatable hand: ten to ace in one suit, dealt about once in every 649,740 five-card hands.",
+      "note": "Die höchste Hand im Poker: Zehn, Bube, Dame, König und Ass derselben Kartenfarbe. Sie kommt im Schnitt einmal auf 649.740 Hände mit fünf Karten.",
+      "back": "Royal Flush. The highest hand in poker: ten, jack, queen, king and ace of the same suit. It occurs on average once in 649,740 five-card hands.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {

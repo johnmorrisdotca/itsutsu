@@ -162,17 +162,17 @@
           }
         },
         "wayUp": {
-          "legend": ["Grands labyrinthes hauts, dans quel sens", "Tall mazes, which way up"],
+          "legend": ["Orientation des labyrinthes en hauteur", "Orientation of tall mazes"],
           "auto": {
             "label": ["Auto", "Auto"],
             "says": ["Debout sur un téléphone tenu à la verticale, et couché sur le côté là où l’écran est assez large pour qu’il soit plus grand ainsi.", "Upright on a phone held upright, and lying on its side where the screen is wide enough for it to be bigger that way."]
           },
           "portrait": {
-            "label": ["Debout", "Upright"],
+            "label": ["Portrait", "Portrait"],
             "says": ["Toujours debout, deux colonnes pour trois rangées, comme le labyrinthe a été créé.", "Always stood up, two columns to three rows, as the maze was made."]
           },
           "landscape": {
-            "label": ["Couché", "Lying down"],
+            "label": ["Paysage", "Landscape"],
             "says": ["Toujours sur le côté, d’un quart de tour, ce qui convient à un écran large. La ligne que vous tracez est la même dans les deux sens.", "Always on its side, a quarter turn, which fits a wide screen. The line you draw is the same line either way up."]
           }
         },
@@ -185,7 +185,7 @@
           "yours": ["Votre progression", "Your progress"]
         },
         "move": {
-          "press": ["Déplacer", "Move"],
+          "press": ["Déplacer la vue", "Pan the view"],
           "says": ["Tant qu’il est activé, un doigt fait glisser la vue d’un labyrinthe zoomé et ne dessine rien. Appuyez de nouveau pour dessiner.", "While it is on, a finger drags the view of a zoomed maze and draws nothing. Press it again to draw."],
           "edge": {
             "label": ["Faire glisser la vue quand la ligne atteint le bord", "Slide the view when the line reaches the edge"],
@@ -205,7 +205,7 @@
             "says": ["Quelques pierres à la fois, plus pour un plus grand labyrinthe : 4 pour un petit, 9 pour un très grand, 13 pour un colossal. Reprenez-en une et elle vous revient.", "A few stones at once, more for a bigger maze: 4 for a small one, 9 for a huge one, 13 for a colossal one. Take one up and you have it back."]
           },
           "unlimited": {
-            "label": ["Autant que je veux", "As many as I like"],
+            "label": ["Illimitées", "Unlimited"],
             "says": ["Aucune limite au nombre de pierres posées à la fois. Elles ne se posent toujours qu’à côté de votre ligne.", "No limit on how many stones lie at once. They still go only beside your line."]
           },
           "note": ["Une pierre n’est que pour vous : elle ne fait jamais partie de votre réponse, et elle est conservée avec votre partie, alors elle est encore là à votre retour.", "A stone is only for you: it is never part of your answer, and it is kept with your game, so it is still there when you come back."]
@@ -218,7 +218,7 @@
           },
           "tall": {
             "label": ["Haut", "Tall"],
-            "says": ["Labyrinthes dans une boîte haute, deux colonnes pour trois rangées, faits pour être joués sur un téléphone tenu à la verticale. Ils se couchent sur le côté sur un écran large.", "Mazes in a tall box, two columns to three rows, made to be played on a phone held upright. They lie on their side on a wide screen."]
+            "says": ["Labyrinthes deux colonnes sur trois rangées en proportion, conçus pour un téléphone à la verticale. Ils pivoteront sur un écran large.", "Mazes with a two-column to three-row aspect ratio, designed for an upright phone. They rotate on a wide screen."]
           },
           "colossal": {
             "label": ["Colossal", "Colossal"],
@@ -233,7 +233,7 @@
           "lessTall": ["← Plus petit, à partir de {0}", "← Smaller, from {0}"]
         },
         "copy": {
-          "levelsNote": ["Un niveau est un labyrinthe, le même pour tout le monde, et chaque taille compte 256 niveaux classés de facile à difficile (128 pour chaque colossal, 64 pour chaque taille d’un solide). Choisissez-en un : Commencer joue le premier que vous n’avez pas résolu. Un niveau n’a ni indice ni chronomètre, alors un temps sur l’un peut être comparé à celui de n’importe qui.", "A level is a maze, the same for everybody, and each size has 256 levels in order from easy to hard (128 for each colossal one, 64 for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "levelsNote": ["Chaque niveau propose le même labyrinthe à tout le monde. Il y a 256 niveaux par taille, du plus facile au plus difficile, 128 par taille colossale et 64 par taille de solide. Choisissez un niveau ou appuyez sur Commencer pour ouvrir le premier qui reste à résoudre. Les niveaux se jouent sans indice ni compte à rebours, ce qui permet de comparer les temps.", "Every level gives the same maze to everyone. There are 256 levels per size, from easiest to hardest, 128 per colossal size and 64 per solid size. Choose a level or press Start to open the first one still unsolved. Levels have no hints or countdown, so times can be compared."],
           "levelsLine": ["256 niveaux dans chacune de quatre tailles (petite, moyenne, grande, très grande) et dans chacune de six tailles hautes pour un téléphone tenu à la verticale, chaque taille de facile à difficile, 128 dans chacune de deux colossales d’environ dix mille cases, et 64 dans chacune de cinq tailles de dix-huit solides à tourner.", "256 levels in each of four sizes (small, medium, large, huge) and in each of six tall ones for a phone held upright, each size easy to hard, 128 in each of two colossal ones of about ten thousand cells, and 64 in each of five sizes of eighteen solids to turn."],
           "howTo": ["Appuyez sur le point de départ et glissez. La ligne suit les corridors, et revenir en arrière la raccourcit. Pour fermer un passage, appuyez sur Pierre et touchez une case à côté de votre ligne, ou maintenez un doigt dessus.", "Press the start dot and drag. The line follows the corridors, and drawing back shortens it. To shut a passage, press Stone and tap a cell beside your line, or hold a finger on it."],
           "status": {
@@ -242,16 +242,16 @@
               "1": {
                 "by": 2,
                 "is": {
-                  "0": ["1 case tracée.", "1 cell drawn."],
-                  "1": ["1 case tracée. Clés ramassées : {1} sur 1.", "1 cell drawn. {1} of 1 key picked up."]
+                  "0": ["Tracé : 1 case.", "Path: 1 square."],
+                  "1": ["Tracé : 1 case. Clés ramassées : {1} sur 1.", "Path: 1 square. Keys collected: {1} out of 1."]
                 },
-                "other": ["1 case tracée. Clés ramassées : {1} sur {2}.", "1 cell drawn. {1} of {2} keys picked up."]
+                "other": ["Tracé : 1 case. Clés ramassées : {1} sur {2}.", "Path: 1 square. Keys collected: {1} out of {2}."]
               }
             },
             "other": {
               "by": 2,
               "is": {
-                "0": ["Cases tracées : {0}.", "{0} cells drawn."],
+                "0": ["Cases parcourues : {0}.", "Squares visited: {0}."],
                 "1": ["Cases tracées : {0}. Clés ramassées : {1} sur 1.", "{0} cells drawn. {1} of 1 key picked up."]
               },
               "other": ["Cases tracées : {0}. Clés ramassées : {1} sur {2}.", "{0} cells drawn. {1} of {2} keys picked up."]

@@ -59,9 +59,9 @@
       "origin": ["Un juego propio. Ambos jugadores sacan la misma serie aleatoria de dominós y pueden ver lo que viene.", "Our own game. Both players draw the same random run of dominoes and can see what is coming."],
       "rules": [
         ["En cada turno debe colocar el siguiente dominó de la cola: dos piedras una al lado de otra, negra-negra, blanca-blanca, negra-blanca o blanca-negra. Gírelo como quiera.", "Each turn you must lay the next domino in the queue: two stones side by side, black-black, white-white, black-white or white-black. Turn it any way you like."],
-        ["Ambos jugadores sacan de la misma cola, así que su quinta pieza es la quinta pieza de su oponente. Los tres siguientes se muestran a ambos.", "Both players draw from the same queue, so your fifth piece is your opponent's fifth piece. The next three are shown to both."],
+        ["Ambos jugadores sacan de la misma cola, así que su quinta pieza es la quinta pieza de su rival. Los tres siguientes se muestran a ambos.", "Both players draw from the same queue, so your fifth piece is your opponent's fifth piece. The next three are shown to both."],
         ["Cinco en línea gana para su color, la haya colocado quien la haya colocado. Un dominó que completa ambos colores a la vez son tablas.", "Five in a row wins for its colour, whoever laid the stones. A domino that completes both colours at once is a draw."],
-        ["Si ningún dominó cabe en ninguna parte, se pasa el turno; dos pases seguidos terminan la partida en tablas.", "If no domino fits anywhere, the turn passes; two passes in a row end the game as a draw."]
+        ["Si no cabe ningún dominó, pase. Dos pases seguidos terminan la partida en empate.", "If no domino fits, pass. Two consecutive passes end the game in a tie."]
       ],
       "board": ["15×15 por defecto; 13×13 para una partida más reñida, 19×19 para una larga.", "15×15 by default; 13×13 for a sharper game, 19×19 for a long one."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -86,8 +86,8 @@
       "rules": [
         ["Una jugada tiene dos partes: coloque una piedra en cualquier lugar y luego gire cualquiera de los cuatro cuadrantes de 3×3 un cuarto de vuelta, en cualquier sentido.", "A move is two parts: place a stone anywhere, then turn any one of the four 3×3 quadrants a quarter, either way."],
         ["Cinco en línea, en cualquier parte del tablero y de cualquiera de los dos colores, termina la partida después del giro. Un cinco hecho solo con la colocación gana de inmediato.", "Five in a row, anywhere on the board and for either colour, ends the game after the turn. Five made by placing alone wins at once."],
-        ["Si el giro forma cinco para ambos colores, la partida termina en tablas.", "If the turn makes five for both colours, the game is a draw."],
-        ["Un tablero lleno sin cinco, después de su último turno, termina en tablas.", "A full board with no five, after its last turn, is a draw."]
+        ["Si el giro forma cinco en línea para ambos colores, la partida termina en empate.", "If the twist makes five in a row for both colors, the game ends in a tie."],
+        ["Si al terminar el último turno el tablero está lleno y no hay cinco en línea, hay empate.", "If the board is full at the end of the last turn and there is no five in a row, there is a tie."]
       ],
       "board": ["6×6, dividido en cuatro cuadrantes.", "6×6, divided into four quadrants."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -99,7 +99,7 @@
       "rules": [
         ["Coloque una piedra y luego gire cualquiera de los cuatro cuadrantes de 2×2 un cuarto de vuelta.", "Place a stone, then turn any one of the four 2×2 quadrants a quarter."],
         ["Cuatro en línea, en cualquier parte y de cualquiera de los dos colores, gana después del giro.", "Four in a row, anywhere and for either colour, wins after the turn."],
-        ["Cuatro para ambos a la vez son tablas, y también lo es un tablero lleno.", "Four for both at once is a draw, and so is a full board."]
+        ["Si ambos colores forman cuatro en línea a la vez o el tablero se llena sin ganador, hay empate.", "If both colors make four in a row at once or the board fills without a winner, there is a tie."]
       ],
       "board": ["4×4. Rápido y sorprendentemente reñido.", "4×4. Fast and surprisingly sharp."],
       "review": { "by": "agent", "on": "2026-12-15" }

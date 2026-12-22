@@ -27,7 +27,7 @@
     "pcard.mj.took": { "text": "{name}取走了{pair}，+{points}", "back": "{name} took {pair} +{points}", "review": { "by": "agent", "on": "2026-12-15" } },
     "pcard.mj.again": { "text": "，再取一次", "back": ", and goes again", "review": { "by": "agent", "on": "2026-12-15" } },
     "pcard.mj.wins": { "text": "{name}获胜。", "back": "{name} wins.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "pcard.mj.share": { "text": "{names}共享胜利。", "back": "{names} share the win.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "pcard.mj.share": { "text": "{names}并列获胜。", "back": "{names} tie for the win.", "review": { "by": "agent", "on": "2026-12-15" } },
     "pcard.mj.endAsk": { "text": "为所有人结束吗？牌局不会被保存。", "back": "End it for everybody? It is not kept.", "review": { "by": "agent", "on": "2026-12-15" } },
     "pcard.mj.seatTitle": { "text": "{wind}位", "back": "{wind} seat", "review": { "by": "agent", "on": "2026-12-15" } },
     "pcard.mj.computerPlays": { "text": "机器人担任{wind}位", "back": "A computer plays the {wind} seat", "review": { "by": "agent", "on": "2026-12-15" } },

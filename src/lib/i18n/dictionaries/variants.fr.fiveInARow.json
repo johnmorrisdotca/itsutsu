@@ -7,7 +7,7 @@
       "rules": [
         ["Les joueurs posent tour à tour une pierre sur n’importe quelle intersection vide.", "Players take turns placing one stone on any empty intersection."],
         ["Le premier à aligner cinq pierres ou plus de sa couleur, dans n’importe quelle direction, gagne.", "The first to line up five or more of their own stones, in any direction, wins."],
-        ["Une surligne de six ou plus compte comme une victoire.", "An overline of six or more counts as a win."],
+        ["Un alignement de six pierres ou plus donne aussi la victoire.", "A line of six or more stones also wins."],
         ["L’une ou l’autre couleur peut ouvrir, ou la première pierre peut être tirée au sort.", "Either colour may open, or the first stone can be drawn by lot."]
       ],
       "board": ["N’importe quelle taille. Noir a une victoire forcée prouvée sur 15×15 avec un jeu parfait, si bien que les joueurs plus forts renoncent à la première pierre ou choisissent un protocole d’ouverture.", "Any size. Black has a proven forced win on 15×15 with perfect play, so stronger players give the first stone away or pick an opening protocol."],
@@ -16,10 +16,10 @@
     "standard": {
       "label": ["Gomoku de tournoi", "Tournament Gomoku"],
       "tagline": ["Exactement cinq gagnent. Six ou plus ne gagnent pas.", "Exactly five wins. Six or more does not."],
-      "origin": ["La forme de tournoi du gomoku, telle qu’on la joue au Gomocup : le jeu simple, sans la surligne.", "The tournament form of Gomoku, as played at Gomocup: the plain game with the overline taken away."],
+      "origin": ["Le gomoku tel qu’on le joue en tournoi, notamment à la Gomocup. Il faut exactement cinq pierres en ligne pour gagner.", "Gomoku as played in tournaments, including the Gomocup. It takes exactly five in a row to win."],
       "rules": [
         ["Les joueurs posent tour à tour une pierre.", "Players take turns placing one stone."],
-        ["Exactement cinq alignés gagnent. Une surligne (長連) de six ou plus n’est pas une victoire — la partie continue simplement.", "Exactly five in a row wins. An overline (長連) of six or more is not a win — play simply continues."],
+        ["Un alignement de cinq pierres exactement donne la victoire. Si l’alignement compte six pierres ou plus (長連), la partie continue.", "A line of exactly five stones wins. If the line contains six stones or more (長連), play continues."],
         ["Noir ouvre toujours.", "Black always opens."],
         ["Rien d’autre n’est interdit : un double trois ou un double quatre est légal pour les deux camps.", "Nothing else is forbidden: a double three or a double four is legal for both sides."]
       ],
@@ -28,7 +28,7 @@
     },
     "renju": {
       "label": ["Renju", "Renju"],
-      "tagline": ["Noir ne peut pas faire de double trois, de double quatre ni de surligne. Blanc le peut.", "Black may not make a double three, a double four or an overline. White may."],
+      "tagline": ["Les noirs ne peuvent pas faire de double trois, de double quatre ni d’alignement de plus de cinq pierres. Ces coups sont permis aux blancs.", "Black cannot make a double three, a double four or a line of more than five stones. These moves are allowed for White."],
       "origin": ["Le jeu de tournoi japonais, codifié par la Fédération internationale de renju.", "The Japanese tournament game, codified by the Renju International Federation."],
       "rules": [
         ["Noir ouvre. Noir gagne avec exactement cinq; Blanc gagne avec cinq ou plus.", "Black opens. Black wins with exactly five; White wins with five or more."],
@@ -42,7 +42,7 @@
     },
     "omok": {
       "label": ["Omok", "Omok"],
-      "tagline": ["Le double trois est interdit aux deux camps. Les surlignes gagnent.", "The double three is forbidden for both sides. Overlines win."],
+      "tagline": ["Les deux camps ne peuvent pas jouer de double trois. Un alignement de plus de cinq pierres donne la victoire.", "Neither side may play a double three. A line of more than five stones wins."],
       "origin": ["Le jeu coréen, joué sur un plateau de 15×15 ou de 19×19.", "The Korean game, played on a 15×15 or 19×19 board."],
       "rules": [
         ["Les joueurs posent tour à tour une pierre. Noir ouvre.", "Players take turns placing one stone. Black opens."],
@@ -59,7 +59,7 @@
       "origin": ["Le jeu vietnamien, traditionnellement joué sur du papier quadrillé.", "The Vietnamese game, traditionally played on squared paper."],
       "rules": [
         ["Les joueurs posent tour à tour une pierre. Noir ouvre.", "Players take turns placing one stone. Black opens."],
-        ["Exactement cinq alignés gagnent. Une surligne ne gagne pas.", "Exactly five in a row wins. An overline does not."],
+        ["Un alignement de cinq pierres exactement peut donner la victoire. Un alignement plus long ne compte pas.", "A line of exactly five stones can win. A longer line does not count."],
         ["Un cinq avec une pierre adverse à chaque bout ne gagne pas (chặn hai đầu). Le bord du plateau n’est pas un blocage.", "A five with an opponent's stone at both ends does not win (chặn hai đầu). The edge of the board is not a block."],
         ["Aucune figure n’est interdite pour l’un ou l’autre camp.", "No shape is forbidden for either side."]
       ],
@@ -74,7 +74,7 @@
         ["Noir ouvre avec une seule pierre. Ensuite, chaque joueur pose deux pierres par tour.", "Black opens with a single stone. From then on each player places two stones per turn."],
         ["Six alignés ou plus gagnent.", "Six or more in a row wins."],
         ["Rien n’est interdit et il n’y a pas d’échange : c’est de poser deux pierres par tour qui équilibre le premier coup.", "Nothing is forbidden and there is no swap: placing two stones a turn is what balances the first move."],
-        ["Une ligne de quatre aux deux bouts ouverts est déjà imparable, de sorte que les menaces arrivent plus vite qu’au gomoku.", "A line of four with both ends open is already unstoppable, so threats arrive faster than in gomoku."]
+        ["Un quatre ouvert aux deux bouts oblige l’adversaire à poser deux pierres pour le bloquer. Une menace supplémentaire qui exige un troisième blocage rend la position gagnante.", "An open four at both ends forces the opponent to play two stones to block it. An additional threat that requires a third block makes the position winning."]
       ],
       "board": ["19×19 est le plateau standard. Le 15×15 donne une partie plus courte.", "19×19 is the standard board. 15×15 gives a shorter game."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -99,7 +99,7 @@
       "rules": [
         ["Le plateau est un hexagone de cases hexagonales; une pierre se pose là où les lignes se croisent, et chaque point en touche six autres, comme sur le plateau du Hex. Rien n’est scellé au centre — la première pierre de la partie peut y aller.", "The board is a hexagon of hexagon cells; a stone sits where the lines cross, and each point touches six others, as Hex's own board does. Nothing is sealed at the centre — the first stone of the game may go there."],
         ["Les joueurs posent tour à tour une pierre sur un point vide.", "Players take turns placing one stone on an empty point."],
-        ["Une ligne ne suit que trois des six directions voisines — les axes propres au réseau. Les deux autres directions qu’un plateau carré lirait comme des diagonales ne sont pas des lignes ici.", "A line only runs along three of the six neighbour directions — the lattice's own axes. The other two directions a square board would read as diagonals are not lines here."],
+        ["Vous pouvez former un alignement sur chacun des trois axes du plateau hexagonal. Chaque axe a deux directions opposées.", "You can make a line along any of the hexagonal board’s three axes. Each axis has two opposite directions."],
         ["Cinq pierres ou plus d’une couleur, en ligne ininterrompue le long de l’un de ces trois axes, gagnent.", "Five or more stones of one colour in an unbroken line along one of those three axes wins."],
         ["Noir a l’avantage de la première pierre, donc l’ouverture avec échange est proposée : Blanc peut prendre le premier coup de Noir comme le sien au lieu d’y répondre.", "Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it."]
       ],

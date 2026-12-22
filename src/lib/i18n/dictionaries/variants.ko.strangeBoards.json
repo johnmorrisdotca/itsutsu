@@ -99,7 +99,7 @@
       "rules": [
         ["돌을 놓은 다음, 2×2 사분면 네 개 중 하나를 골라 4분의 1바퀴 돌려요.", "Place a stone, then turn any one of the four 2×2 quadrants a quarter."],
         ["판 어디에서든 어느 색이든 네 개가 한 줄로 이어지면, 차례가 끝난 뒤 이겨요.", "Four in a row, anywhere and for either colour, wins after the turn."],
-        ["두 색 모두 동시에 네 개가 만들어지면 무승부이고, 판이 가득 찬 경우도 무승부예요.", "Four for both at once is a draw, and so is a full board."]
+        ["두 색이 동시에 네 개를 잇거나, 마지막 차례가 끝날 때 승리한 줄 없이 판이 가득 차면 무승부예요.", "It is a draw if both colors connect four at once, or if the board is full without a winning line after the final turn."]
       ],
       "board": ["4×4. 빠르고 뜻밖에 날카로워요.", "4×4. Fast and surprisingly sharp."],
       "review": { "by": "agent", "on": "2026-12-15" }

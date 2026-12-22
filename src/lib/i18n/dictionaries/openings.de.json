@@ -26,7 +26,7 @@
         ["Schwarz eröffnet auf tengen.", "Black opens at tengen."],
         ["Der erste Stein von Weiß darf überallhin.", "White's first stone may go anywhere."],
         ["Der zweite Stein von Schwarz, Zug drei, muss außerhalb des mittleren 7×7-Quadrats landen.", "Black's second stone, move three, must land outside the central 7×7 square."],
-        ["Ein strengeres Handicap als Pro für die erste Seite.", "A stiffer handicap than Pro for the first player."]
+        ["Die erste Seite ist stärker eingeschränkt als bei Pro.", "The first side is restricted more than in Pro."]
       ],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
@@ -56,7 +56,7 @@
       "tagline": ["Die klassische Renju-Eröffnung: Mitte, 3×3, 5×5, dann darf Weiß tauschen.", "The classic renju opening: centre, 3×3, 5×5, then white may swap."],
       "rules": [
         ["Schwarz eröffnet auf tengen.", "Black opens at tengen."],
-        ["Der erste Stein von Weiß muss ihn berühren, innerhalb des mittleren 3×3.", "White's first stone must touch it, inside the central 3×3."],
+        ["Weiß setzt den ersten Stein auf einen der acht Schnittpunkte direkt neben der Mitte.", "White places the first stone on one of the eight intersections immediately next to the centre."],
         ["Der zweite Stein von Schwarz muss innerhalb des mittleren 5×5 landen.", "Black's second stone must land inside the central 5×5."],
         ["Weiß wählt dann, Weiß zu behalten oder Schwarz zu nehmen. Nach der vollständigen Turnierregel bietet Schwarz außerdem zwei fünfte Züge an, von denen Weiß einen ablehnt; dieser Schritt wird hier nicht durchgesetzt.", "White then chooses to keep white or take black. The full tournament rule also has black offer two fifth moves for white to reject one; that step is not enforced here."]
       ],
@@ -64,7 +64,7 @@
     },
     "sakata": {
       "label": "Sakata",
-      "tagline": ["Der RIF-Start und Tausch; dann bleibt der fünfte Stein innerhalb des 7×7.", "The RIF start and swap; then the fifth stone stays inside the 7×7."],
+      "tagline": ["Wie RIF mit Farbtausch, danach muss der fünfte Stein im mittleren 7×7-Bereich liegen.", "Like RIF with a colour swap, after which the fifth stone must be in the central 7×7 area."],
       "rules": [
         ["Schwarz eröffnet auf tengen, der erste Stein von Weiß berührt ihn innerhalb des 3×3, und der zweite von Schwarz landet innerhalb des 5×5.", "Black opens at tengen, white's first stone touches it inside the 3×3, and black's second lands inside the 5×5."],
         ["Weiß wählt dann, Weiß zu behalten oder Schwarz zu nehmen.", "White then chooses to keep white or take black."],
@@ -89,17 +89,17 @@
     "doubleThree": {
       "description": ["Darf mit einem Stein keine zwei offenen Dreier bilden.", "May not make two open threes with one stone."],
       "from": ["Renju, Omok", "Renju, Omok"],
-      "label": ["Keine Doppeldrei", "No double three"],
+      "label": ["Kein Doppeldreier", "No double three"],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "doubleFour": {
       "description": ["Darf mit einem Stein keine zwei Vierer bilden.", "May not make two fours with one stone."],
       "from": ["Renju", "Renju"],
-      "label": ["Keine Doppelvier", "No double four"],
+      "label": ["Kein Doppelvierer", "No double four"],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "overline": {
-      "description": ["Darf überhaupt keine sechs oder mehr in einer Reihe bilden, und sechs gewinnen nie.", "May not make six or more in a row at all, and six never wins."],
+      "description": ["Eine Reihe aus sechs oder mehr Steinen ist unzulässig und zählt nicht als Sieg.", "A line of six or more stones is illegal and does not count as a win."],
       "from": ["Renju", "Renju"],
       "label": ["Keine Überlänge", "No overline"],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -113,7 +113,7 @@
     "openLine": {
       "description": ["Eine Reihe, die von der Gegenseite an beiden Enden eingeschlossen ist, gewinnt nicht.", "A line shut in at both ends by the opponent does not win."],
       "from": ["Caro", "Caro"],
-      "label": ["Nur offene Reihe", "Open line only"],
+      "label": ["Mindestens ein freies Ende", "At least one open end"],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longerLine": {
@@ -131,7 +131,7 @@
     "noCaptures": {
       "description": ["Ein eingeschlossenes Paar wird nicht genommen.", "Flanking a pair takes nothing."],
       "from": ["Ninuki-renju", "Ninuki-renju"],
-      "label": ["Kein Schlagen", "No captures"],
+      "label": ["Schlagen verboten", "Capturing forbidden"],
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   },

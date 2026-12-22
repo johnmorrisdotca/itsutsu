@@ -5,7 +5,7 @@
         "howTo": ["Tippen Sie eine Insel an und dann eine in einer Linie mit ihr: einmal für eine Brücke, zweimal für zwei, dreimal zum Löschen. Oder ziehen Sie zwischen ihnen.", "Tap an island, then one in line with it: once for a bridge, twice for two, three times to clear. Or drag between them."],
         "chosen": ["Tippen Sie nun eine Insel in einer Linie mit ihr an, waagerecht oder senkrecht.", "Now tap an island in line with it, across or down."],
         "crossing": ["Diese Brücke würde eine andere kreuzen. Nehmen Sie zuerst die andere weg.", "That bridge would cross another. Take the other one away first."],
-        "allNumbers": ["Jede Insel hat ihre Zahl, und es ist noch nicht die Lösung: Sind alle zu einer verbunden?", "Every island has its number, and it is not the answer yet: are they all joined into one?"]
+        "allNumbers": ["Alle Inseln haben die richtige Zahl an Brücken. Sind sie auch zu einem einzigen Netz verbunden?", "Every island has the right number of bridges. Are they also connected in one network?"]
       },
       "bridgesCells": {
         ".": ["gelöscht", "cleared"],
@@ -15,8 +15,8 @@
         "H": ["zwei Brücken senkrecht", "two bridges down"]
       },
       "picture": {
-        "howTo": ["Tippen zum Färben, noch einmal für ✕, noch einmal zum Löschen. Ziehen Sie über eine Zeile oder Spalte, um allen Feldern, die dem ersten gleichen, dasselbe zu tun.", "Tap to shade, again for ✕, again to clear. Drag along a row or column to do the same to every square like the first."],
-        "howToMark": ["Tippen zum Markieren mit ✕, noch einmal zum Färben, noch einmal zum Löschen. Ziehen Sie über eine Zeile oder Spalte, um allen Feldern, die dem ersten gleichen, dasselbe zu tun.", "Tap to mark ✕, again to shade, again to clear. Drag along a row or column to do the same to every square like the first."],
+        "howTo": ["Tippen Sie ein Feld an, um es zu färben. Tippen Sie erneut für ✕ und ein drittes Mal zum Löschen. Ziehen Sie über eine Zeile oder Spalte, um dieselbe Änderung auf Felder im gleichen Ausgangszustand anzuwenden.", "Tap a square to shade it. Tap again for ✕ and a third time to clear it. Drag across a row or column to apply the same change to squares in the same starting state."],
+        "howToMark": ["Tippen Sie ein Feld an, um es mit ✕ zu markieren. Tippen Sie erneut zum Färben und ein drittes Mal zum Löschen. Ziehen Sie über eine Zeile oder Spalte, um dieselbe Änderung auf Felder im gleichen Ausgangszustand anzuwenden.", "Tap a square to mark it with ✕. Tap again to shade it and a third time to clear it. Drag across a row or column to apply the same change to squares in the same starting state."],
         "pens": {
           "shade": ["Färben", "Shade"],
           "mark": ["✕ markieren", "Mark ✕"]
@@ -47,14 +47,14 @@
           "step": ["gefärbt", "shaded"]
         },
         "regions": {
-          "howTo": ["Tippen Sie eine Zelle an und dann eine Zahl.", "Tap a cell, then a number."]
+          "howTo": ["Tippen Sie erst ein Feld und dann eine Zahl an.", "Tap a square first, then a number."]
         },
         "crossSums": {
-          "howTo": ["Tippen Sie eine weiße Zelle an und dann eine Ziffer.", "Tap a white cell, then a digit."]
+          "howTo": ["Tippen Sie erst ein weißes Feld und dann eine Ziffer an.", "Tap a white square first, then a digit."]
         }
       },
       "jirai": {
-        "howTo": ["Tippen Sie ein Feld an, um es aufzudecken. Gedrückt halten oder Flagge einschalten, um eine Mine zu markieren.", "Tap a square to uncover it. Press and hold, or turn on Flag, to flag a mine."],
+        "howTo": ["Tippen Sie ein Feld an, um es aufzudecken. Halten Sie das Feld gedrückt oder schalten Sie den Flaggenmodus ein, um eine vermutete Mine zu markieren.", "Tap a square to reveal it. Press and hold the square or turn on flag mode to mark a suspected mine."],
         "flagging": ["Flagge ist an: Tippen Sie ein Feld an, um es zu markieren, und noch einmal, um die Flagge zu entfernen.", "Flag is on: tap a square to flag it, and again to take the flag off."],
         "label": ["Jirai-Brett, {0} mal {0}. Tippen Sie ein Feld an, um es aufzudecken; gedrückt halten oder rechts klicken, um es zu markieren.", "Jirai board, {0} by {0}. Tap a square to uncover it; press and hold, or right-click, to flag it."],
         "minesLeft": {

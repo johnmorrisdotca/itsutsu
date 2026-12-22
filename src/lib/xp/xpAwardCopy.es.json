@@ -3,8 +3,8 @@
     "joined": {
       "label": "Se unió",
       "blurb": "Por estar aquí, sin más. Una sola vez, para siempre.",
-      "sentence": "Le damos la bienvenida a Itsutsu.",
-      "back": "Joined. For being here at all. Once, ever.. Welcome to Itsutsu.",
+      "sentence": "Le damos la bienvenida a itsutsu.",
+      "back": "Joined. Just for being here. Once, ever. Welcome to itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dailyVisit": {
@@ -37,9 +37,9 @@
     },
     "dayStreak365": {
       "label": "Un año seguido",
-      "blurb": "Por un año entero sin faltar un día. Se repite, así que vale la pena repetir.",
+      "blurb": "Por visitar el sitio todos los días durante un año. Puede volver a ganar este premio cada vez que complete la racha.",
       "sentence": "Un año sin faltar un día.",
-      "back": "A year running. For a whole year without missing a day. It repeats, so it is worth repeating for.. A year without missing a day.",
+      "back": "A year running. For visiting the site every day for a year. You can earn this award again each time you complete the streak. A year without missing a day.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "weekendGame": {
@@ -59,29 +59,29 @@
     "yearHere": {
       "label": "Un año en Itsutsu",
       "blurb": "Por cada año desde que se registró, con cien partidas jugadas aquí.",
-      "sentence": "Otro año en Itsutsu.",
-      "back": "A year on Itsutsu. For every year since you joined, with a hundred games played here.. Another year on Itsutsu.",
+      "sentence": "Otro año en itsutsu.",
+      "back": "A year on itsutsu. For each year since you signed up, with one hundred games played here. Another year on itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearsHere5": {
       "label": "Cinco años en Itsutsu",
       "blurb": "Por cinco años desde que se registró, con cien partidas jugadas aquí. Una vez.",
-      "sentence": "Cinco años en Itsutsu.",
-      "back": "Five years on Itsutsu. For five years since you joined, with a hundred games played here. Once.. Five years on Itsutsu.",
+      "sentence": "Cinco años en itsutsu.",
+      "back": "Five years on itsutsu. For five years since you signed up, with one hundred games played here. Once. Five years on itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearsHere10": {
       "label": "Diez años en Itsutsu",
       "blurb": "Por diez años desde que se registró, con cien partidas jugadas aquí. Una vez.",
-      "sentence": "Diez años en Itsutsu.",
-      "back": "Ten years on Itsutsu. For ten years since you joined, with a hundred games played here. Once.. Ten years on Itsutsu.",
+      "sentence": "Diez años en itsutsu.",
+      "back": "Ten years on itsutsu. For ten years since you signed up, with one hundred games played here. Once. Ten years on itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstGameEver": {
       "label": "Su primera partida",
       "blurb": "Por terminar su primerísima partida aquí.",
-      "sentence": "Su primera partida en Itsutsu.",
-      "back": "Your first game. For finishing your very first game here.. Your first game on Itsutsu.",
+      "sentence": "Su primera partida en itsutsu.",
+      "back": "Your first game. For finishing your very first game here. Your first game on itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "gameFinished": {
@@ -93,9 +93,9 @@
     },
     "gameWon": {
       "label": "Partida ganada",
-      "blurb": "Por ganar una, además de lo que pagó terminarla.",
+      "blurb": "Por ganar una partida. Estos XP se suman a los que recibió por terminarla.",
       "sentence": "Una partida ganada.",
-      "back": "Game won. For winning one, on top of what finishing it paid.. A game won.",
+      "back": "Game won. For winning a game. This XP is added to the XP you received for finishing it. A game won.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wonVsPerson": {
@@ -115,8 +115,8 @@
     "revengeWin": {
       "label": "Le dio la vuelta",
       "blurb": "Por vencer a alguien en un juego en el que esa persona le había vencido. Una vez por rivalidad.",
-      "sentence": "Usted le dio la vuelta a esa.",
-      "back": "Turned it around. For beating somebody at a game they had beaten you at. Once per rivalry.. You turned that one around.",
+      "sentence": "Esta vez ganó usted.",
+      "back": "Turned it around. For beating someone at a game they had beaten you at. Once per rivalry. This time you won.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longGame": {
@@ -129,8 +129,8 @@
     "comeback": {
       "label": "Una remontada",
       "blurb": "Por ganar una partida que iba perdiendo.",
-      "sentence": "Ganada desde atrás.",
-      "back": "A comeback. For winning a game you were losing.. Won from behind.",
+      "sentence": "Remontó y ganó la partida.",
+      "back": "A comeback. For winning a game you were losing. You came back and won the game.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winStreak3": {
@@ -156,16 +156,16 @@
     },
     "upsetWin": {
       "label": "Una sorpresa",
-      "blurb": "Además de la victoria, por vencer a un jugador establecido con una valoración al menos cien puntos por encima de la suya.",
+      "blurb": "Además de los XP por ganar, recibe este premio por vencer a un jugador con una valoración consolidada de al menos cien puntos más que la suya.",
       "sentence": "Venció a alguien mejor que usted.",
-      "back": "An upset. On top of the win, for beating an established player rated at least a hundred above you.. You beat somebody better than you.",
+      "back": "An upset. In addition to XP for winning, you receive this award for defeating a player whose established rating is at least a hundred points higher than yours. You beat someone better than you.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "bigUpsetWin": {
       "label": "Una gran sorpresa",
-      "blurb": "Además de la victoria, por vencer a un jugador establecido con una valoración al menos doscientos puntos por encima de la suya.",
+      "blurb": "Además de los XP por ganar, recibe este premio por vencer a un jugador con una valoración consolidada de al menos doscientos puntos más que la suya.",
       "sentence": "Venció a alguien mucho mejor que usted.",
-      "back": "A big upset. On top of the win, for beating an established player rated at least two hundred above you.. You beat somebody far better than you.",
+      "back": "A big upset. In addition to XP for winning, you receive this award for defeating a player whose established rating is at least two hundred points higher than yours. You beat someone much better than you.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "giantKilled": {
@@ -212,23 +212,23 @@
     },
     "everyVariantWonInFamily": {
       "label": "Una familia ganada",
-      "blurb": "Por ganar en todos los juegos de una familia de más de un juego. Se paga con la victoria que la completa.",
+      "blurb": "Por ganar en todos los juegos de una familia con dos juegos o más. Recibe el premio con la victoria que completa la familia.",
       "sentence": "Ha ganado en todos los juegos de esta familia.",
-      "back": "A family won. For winning at every game in a family of more than one game. Paid on the win that completes it.. You have won at every game in this family.",
+      "back": "A family won. For winning at every game in a family with two or more games. You get the award with the victory that completes the family. You have won at every game in this family.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "puzzleSolved": {
       "label": "Puzle resuelto",
-      "blurb": "Por resolver un puzle de principio a fin, comprobado por el sitio. El mismo puzle se paga una vez.",
+      "blurb": "Por resolver un puzle cuya solución verifica el sitio. Recibe este premio una vez por puzle.",
       "sentence": "Un puzle resuelto.",
-      "back": "Puzzle solved. For solving a puzzle right through, checked by the site. The same puzzle pays once.. A puzzle solved.",
+      "back": "Puzzle solved. For solving a puzzle whose solution the site verifies. You receive this award once per puzzle. A puzzle solved.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "puzzleEnded": {
       "label": "Puzle jugado hasta el final",
-      "blurb": "Por jugar un puzle hasta su final sin resolverlo: una palabra hasta su último intento, o cualquier puzle hasta que se acaba su reloj. El mismo puzle se paga una vez.",
+      "blurb": "Por llegar al último intento de un puzle de palabras o agotar el tiempo de cualquier puzle sin resolverlo. Recibe este premio una vez por puzle.",
       "sentence": "Un puzle jugado hasta el final.",
-      "back": "Puzzle played out. For playing a puzzle to its end without solving it: a word to its last guess, or any puzzle until its clock runs out. The same puzzle pays once.. A puzzle played to the end.",
+      "back": "Puzzle played out. For reaching the final guess in a word puzzle or running out of time in any puzzle without solving it. You receive this award once per puzzle. A puzzle played to the end.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "raceWon": {
@@ -289,9 +289,9 @@
     },
     "losses100": {
       "label": "Peldaño",
-      "blurb": "Por cien derrotas en un juego. Los ganadores se subieron a usted, y se lo agradecen.",
+      "blurb": "Por cien derrotas en un juego. Quienes ganaron mejoraron jugando con usted y se lo agradecen.",
       "sentence": "Cien derrotas en este juego. Un peldaño.",
-      "back": "Stepping Stone. For a hundred losses at one game. Winners climbed on you, and thank you.. A hundred losses at this game. A stepping stone.",
+      "back": "Stepping Stone. For a hundred losses at one game. The winners got better by playing with you and thank you for it. A hundred losses at this game. A stepping stone.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses250": {
@@ -324,9 +324,9 @@
     },
     "fullHouse": {
       "label": "Casa llena",
-      "blurb": "Por su primer tablero lleno: veinte partidas a la vez, cada una respondida por un oponente.",
+      "blurb": "Por su primer tablero lleno: veinte partidas a la vez, con al menos una jugada del rival en cada una.",
       "sentence": "Una casa llena. Veinte partidas en marcha.",
-      "back": "Full House. For your first full board: twenty games at once, every one of them answered by an opponent.. A full house. Twenty games on the go.",
+      "back": "Full House. For your first full board: twenty games at once, each with at least one move by your opponent. A full house. Twenty games on the go.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "cleanSweepFirst": {
@@ -338,9 +338,9 @@
     },
     "cleanSweep": {
       "label": "Barrida limpia",
-      "blurb": "Por un día con un tablero lleno sin nada esperando su jugada, y jugadas hechas ese día.",
+      "blurb": "Por hacer jugadas durante el día y dejar al día las veinte partidas de un tablero lleno.",
       "sentence": "Una barrida limpia: no queda nada esperándole.",
-      "back": "Clean Sweep. For a day at a full board with nothing left waiting on your move, and moves made that day.. A clean sweep: nothing left waiting on you.",
+      "back": "Clean Sweep. For making moves that day and getting all twenty games on a full board up to date. A clean sweep: nothing left waiting for you.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo7": {
@@ -436,16 +436,16 @@
     },
     "challengeSent": {
       "label": "Partida ofrecida",
-      "blurb": "Por ofrecer una partida a alguien.",
-      "sentence": "Partida ofrecida.",
-      "back": "Game offered. For offering somebody a game.. Game offered.",
+      "blurb": "Por enviarle a alguien una invitación para jugar.",
+      "sentence": "Invitación enviada.",
+      "back": "Game offered. For sending someone an invitation to play. Invitation sent.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "challengeAnswered": {
       "label": "Oferta respondida",
-      "blurb": "Por responder con una jugada a la oferta de partida de alguien.",
-      "sentence": "Oferta respondida.",
-      "back": "Offer answered. For answering somebody's offer of a game with a move.. Offer answered.",
+      "blurb": "Por responder con una jugada a una invitación para jugar.",
+      "sentence": "Invitación respondida.",
+      "back": "Offer answered. For responding to an invitation to play with a move. Invitation answered.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "rematchPlayed": {
@@ -457,16 +457,16 @@
     },
     "forkPlayed": {
       "label": "Una bifurcación",
-      "blurb": "Por seguir jugando una posición desde la mitad de una partida terminada.",
+      "blurb": "Por iniciar una partida desde una posición intermedia de una partida terminada.",
       "sentence": "Una posición continuada.",
-      "back": "A fork. For playing a position on from the middle of a finished game.. A position played on.",
+      "back": "A fork. For starting a game from a position midway through a completed game. A position played on.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "timeGiven": {
       "label": "Tiempo regalado",
-      "blurb": "Por dar más tiempo a su oponente cuando lo necesitó.",
+      "blurb": "Por darle más tiempo a su rival cuando lo necesitó.",
       "sentence": "Fue un gesto deportivo.",
-      "back": "Time given. For giving your opponent more time when they needed it.. That was sporting.",
+      "back": "Time given. For giving your opponent more time when they needed it. That was sporting.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "applauseGiven": {
@@ -499,16 +499,16 @@
     },
     "wordsSet": {
       "label": "Cuatro palabras definidas",
-      "blurb": "Por definir las cuatro palabras que le permiten ocupar un asiento en cualquier dispositivo.",
+      "blurb": "Por elegir las cuatro palabras con las que puede ocupar su lugar en cualquier dispositivo.",
       "sentence": "Sus cuatro palabras están definidas.",
-      "back": "Four words set. For setting the four words that let you take a seat on any device.. Your four words are set.",
+      "back": "Four words set. For choosing the four words you can use to take your seat on any device. Your four words are set.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "seatClaimedElsewhere": {
       "label": "Un asiento en otro dispositivo",
-      "blurb": "Por ocupar su asiento en la pantalla de otra persona con sus cuatro palabras.",
-      "sentence": "Ocupó su asiento en otro dispositivo.",
-      "back": "A seat on another device. For taking your seat on somebody else's screen with your four words.. You took your seat on another device.",
+      "blurb": "Por ocupar su lugar en el dispositivo de otra persona con sus cuatro palabras.",
+      "sentence": "Ocupó su lugar en otro dispositivo.",
+      "back": "A seat on another device. For using your four words to take your seat on someone else’s device. You took your seat on another device.",
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   },

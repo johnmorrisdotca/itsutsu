@@ -47,9 +47,9 @@
       "rules": [
         ["玩家輪流在任何空的交叉點下一顆棋子。黑方永遠先下。棋子一旦下好就不會移動。", "Players take turns placing one stone on any empty intersection. Black always opens. Stones never move once placed."],
         ["一顆棋子只與上下左右四個鄰點相接，不含斜角。同一種顏色相連的一群棋子共用它們的氣——也就是與群中任何一顆棋子相鄰的空點——沒有氣的一群，整群的每一顆棋子都會立刻被提走。", "A stone touches its orthogonal neighbours only, not the diagonals. A connected group of one colour shares its liberties — the empty points touching any stone in it — and a group with none left is captured, every stone of it, at once."],
-        ["你不能下一顆會讓自己的棋群失去所有氣的子，除非這步棋同時吃掉敵方的一群，從而讓它有了氣。剛好提回上一手被提走的那一顆單子，在一個回合內是禁止的——這是劫的規則——所以吃子不能被立刻抵消。", "You may not play a stone that would leave your own group with no liberties, unless doing so captures an enemy group and so gives it one. A move that would exactly retake the single stone a capture just lifted is forbidden for one turn — the ko rule — so a capture cannot be instantly undone."],
+        ["不能把自己的棋下到沒氣，除非落子時同時提掉對方的棋，使自己的棋有氣。打劫時不能立刻回提、讓棋盤回到上一手之前的局面，得先在別處下一手。", "You cannot leave your own group without liberties unless the move captures opposing stones and gives your group a liberty. Under ko, you cannot immediately recapture and restore the position from before the last move. First play a move elsewhere."],
         ["任何一方都可以虛手而不下子。連續兩次虛手，遊戲結束。", "Either side may pass instead of playing. Two passes in a row end the game."],
-        ["接著計算棋盤：留在棋盤上的每一顆棋子，加上每個只被單一種顏色圍住的空點，都是那種顏色的一點。白方因為後下，另外固定獲得 6.5 點的補償，稱為貼目。總數較高者獲勝；半點讓它永遠不會平手。", "The board is then counted: every stone left on it, plus every empty point surrounded by one colour alone, is a point for that colour. White receives a fixed 6.5-point bonus, komi, for playing second. Higher total wins; the half point means it is never a tie."]
+        ["終局採面積計分。棋盤上留下的己方棋子各算一點，只由己方圍住的空點也各算一點。白方後下，固定加 6.5 點，稱為貼目。總分高的一方獲勝。因為貼目有半點，總分不會相同。", "The game uses area scoring. Each of your stones remaining on the board counts one point, as does each empty point surrounded only by your side. White gets a fixed 6.5 points for going second, called komi. The higher total wins. Because komi includes a half point, the totals cannot tie."]
       ],
       "board": ["19×19 是完整的遊戲；13×13 和 9×9 下起來快很多，是常見的學習方式。星位標出傳統的讓子位置。", "19×19 is the full game; 13×13 and 9×9 play much faster and are the usual way to learn. Star points mark the traditional handicap spots."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -82,7 +82,7 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "chineseCheckers": {
-      "label": ["中國跳棋", "Chinese Checkers"],
+      "label": ["跳棋", "Chinese checkers."],
       "tagline": ["填滿正對面的星角，一步一步走，或連續跳。", "Fill the point of the star directly opposite yours, one step or jump-chain at a time."],
       "origin": ["1892 年在德國發明，叫做 Stern-Halma——「星形哈爾馬」——是為美國遊戲哈爾馬設計的六角星棋盤，而哈爾馬當時才出現九年。一家美國玩具公司從 1928 年起以現在大家熟悉的名字「Chinese Checkers」販售，不過這個遊戲和中國毫無關係：這個名字是為了讓買家覺得有異國風情才取的。", "Invented in Germany in 1892 as Stern-Halma — \"star Halma\" — a six-pointed board built for the American game Halma, itself only nine years old. An American toy company sold it from 1928 under the name it is known by now, Chinese Checkers, though the game has no connection to China at all: the name was chosen to sound exotic to buyers."],
       "rules": [

@@ -19,8 +19,8 @@
           "house": ["每一塊領地，除了顏色，還會標上擁有者的字母，所以不用分辨兩種顏色來計數。中立軍隊是灰色，標有 N。", "Every territory shows its owner's letter as well as their colour, so nobody has to tell two colours apart to count. The neutral army is grey, with N."],
           "more": [
             ["起始軍隊：兩位玩家各 40（中立軍隊也是 40），三位各 35，四位各 30，五位各 25，六位各 20。若要快速開始，會隨機放置；你也可以選擇手動，繞著牌桌一次放一個。", "Starting armies: forty each for two players (and forty for the neutral army), thirty-five each for three, thirty for four, twenty-five for five, twenty for six. They are placed at random to start quickly, or by hand, one at a time round the table, if you choose."],
-            ["防守方一律擲出允許的最多骰子數——兩個軍隊以上擲兩顆，只有一個軍隊擲一顆——因為骰子多從來不會對防守不利。骰子由遊戲來擲，而不是由人來擲，重新載入頁面也不會再擲一次：每一顆骰子都隨遊戲保存。", "The defender always throws as many dice as allowed — two with two armies or more, one with one — since more never hurts a defence. Dice are thrown by the game, not by a person, and a reloaded page throws nothing again: every die is kept with the game."],
-            ["一張卡會顯示一塊領地，以及三種類型之一：陸、海或空。包含你持有的某塊領地的一組卡，會直接在那塊領地上多放兩個軍隊。牌堆用完後，換掉的卡會放回牌堆底下。", "A card shows a territory and one of three kinds: land, sea or air. A set that includes a territory you hold puts two more armies straight onto it. Cards traded in go back under the deck once it runs out."],
+            ["防守方總是擲規則允許的最多骰子數：有兩支以上部隊就擲兩顆，只有一支就擲一顆。多擲骰子對防守方沒有壞處。遊戲會代擲並保存每個結果，重新載入頁面也不會重擲。", "The defender always rolls the maximum permitted: two dice with two or more units, and one die with one unit. More dice cannot hurt the defender. The game rolls and saves each result, so reloading does not reroll."],
+            ["每張牌標示一塊領地，以及陸、海、空三種部隊其中一種。如果換出的牌組有你持有的領地，就在那塊領地上多放兩支部隊。牌堆用完後，換出的牌會放回牌堆底下。", "Each card shows a territory and one of three unit types: land, sea or air. If a traded set includes a territory you own, place two extra units there. Once the deck runs out, traded cards go back under the deck."],
             ["在設定時選擇「多台裝置」，每位玩家就會在自己的手機或電腦上玩：可以是好友、任何有連結的人，坐在任何座位。每個人看得到自己正面朝上的卡，以及其他每個人手上有幾張；回合之間，牌桌會在「我的對局」等待。", "Choose Several devices at the set-up and each player plays on their own phone or computer: a buddy, anyone with the link, in any seat. Each sees their own cards face up and how many everybody else holds; the table waits on My games between turns."]
           ]
         },
@@ -30,9 +30,9 @@
         },
         "diceWar": {
           "turn": ["上方那一行會說明這是第幾輪，以及上一次擲骰的結果。按「擲骰子」：牌桌上的每個人同時擲骰，電腦的骰子也會一起出現，每位玩家的骰子和總點數都寫在自己那一列。總點數最高者得分；並列最高的玩家會被圈起來並標上「戰爭」，只有他們再擲一次。", "The line at the top says which round it is and what the last throw did. Press Roll the dice: every person at the table throws at once, the computers' dice come with theirs, and each player's dice and their total are written in their row. The highest total scores; players tied for it are ringed and marked War, and only they roll again."],
-          "house": ["骰子由 Korokoro 擲出，這是「骰子」分頁背後的開源骰子套件，使用你裝置自己的密碼學產生器，而且每一次擲骰都隨遊戲保存，所以重新載入頁面也不會再擲一次。電腦的骰子則來自遊戲的種子。沒有任何東西是隱藏的，所以不需要傳裝置：牌桌上的任何人都可以按「擲骰子」。骰子的聲音在你開啟之前是關閉的。", "The dice are thrown by Korokoro, the open-source dice package behind the Dice tab, from your device's own cryptographic generator, and every throw is kept with the game, so a reloaded page throws nothing again. A computer's dice come from the game's seed. Nothing is hidden, so there is no device to pass: anybody at the table presses Roll. The sound of the dice is off until you turn it on."],
+          "house": ["擲骰由「骰子」分頁使用的開源套件 Korokoro 處理。玩家擲骰使用裝置內建的密碼學亂數產生器，電腦則使用遊戲的亂數種子。每次結果都會存進對局，重新載入頁面也不會重擲。所有骰子都看得到，不用傳裝置，任何人都能按「擲骰子」。骰子音效預設關閉。", "Rolls are handled by Korokoro, the open-source package used by the Dice tab. Players roll using the device's built-in cryptographic random number generator, while computers use the game's random seed. Each roll is saved with the game, so reloading does not reroll. All dice are visible and there is no need to pass the device. Anyone can press Roll Dice. Dice sounds are off by default."],
           "more": [
-            ["只剩電腦的戰爭，會在上一次擲骰後稍待片刻，替它們擲出。", "A war left to computers alone is thrown for them, a moment after the last throw."],
+            ["如果只有電腦玩家進入加賽，遊戲會稍等一下再替它們擲骰。", "If only computer players enter the tiebreaker, the game rolls for them after a brief pause."],
             ["一再平手的一輪會繼續下去；一百次戰爭後就會喊停，沒有人得分，而在骰子有兩面以上的情況下，這實際上不會發生。", "A round that ties again and again goes on; after a hundred wars it is called off and nobody scores, which with two or more sides to a die never happens in practice."]
           ]
         },
@@ -40,7 +40,7 @@
           "turn": ["上方那一行會說明輪到誰，以及這是第幾次擲骰。按「擲骰」或點骰盤來擲；點一顆骰子來保留它（它會被圈起來並標上「保留」），再點一次就放開它。每個你能填入的格子都會顯示填入後的得分；點一格就把它寫下，骰子就傳給下一位。", "The line at the top says whose turn it is and which roll this is. Press Roll, or tap the dice tray, to throw; tap a die to hold it (it is ringed and marked HELD) and tap again to let it go. Every box you could write the dice into shows what it would score; tap one to write it down, and the dice pass on."],
           "house": ["骰子由遊戲以全新的隨機種子擲出，而且每一次擲骰都隨遊戲保存，所以重新載入頁面也不會再擲一次。電腦可以坐任何座位，並在瀏覽器中運作，一次一小步，讓牌桌上的人能看著。骰子的聲音在你開啟之前是關閉的。", "Dice are thrown by the game from a fresh random seed, and every roll is kept with the game, so a reloaded page throws nothing again. A computer can take any seat and plays in the browser, a moment at a time so the table can watch. The sound of the dice is off until you turn it on."],
           "more": [
-            ["第二次擲出快艇不會再得分：快艇格填滿後，五個相同的點數會像任何其他擲骰一樣，寫進另一個格子。", "Rolling a second Yacht scores nothing more: once the Yacht box is filled, five of a kind is written into another box like any other throw."]
+            ["第二次擲出快艇沒有額外獎分。填過快艇格後，再擲出五顆同點，照一般規則填進其他格子。", "A second Yacht earns no bonus. If the Yacht box is already filled, write another five of a kind in another box under the usual rules."]
           ]
         },
         "pachisi": {
@@ -56,13 +56,13 @@
           "house": ["兩個以上的人共用一台裝置時，牌桌會要求在每個回合之間依名字把裝置傳給下一位，在對方說已拿到裝置之前，不會顯示任何人的牌；只有一位真人加電腦的牌桌，則不會要求。每張牌的角落都帶有它顏色對應的五行字——火是紅、土是黃、木是綠、水是藍——所以顏色從來不是唯一的辨識方式。在設定時選擇「多台裝置」，每位玩家就會在自己的手機或電腦上玩：可以是好友、任何有連結的人，或任何座位上的電腦，每個人只看得到自己的手牌。", "When two or more people share the device, the table asks for it to be passed on by name between turns, and shows nobody's cards until that player says they have it; a table of one person and computers never asks. Every card carries its colour's element in its corners — 火 red, 土 yellow, 木 green, 水 blue — so colour is never the only sign of it. Choose Several devices at the set-up and each player plays on their own phone or computer: a buddy, anyone with the link or a computer in any seat, each seeing only their own hand."],
           "more": [
             ["家規，每一項都在設定時選擇，正式規則排在最前面：", "The house rules, each a choice at the set-up, the published rule first:"],
-            ["疊牌：關閉（正式規則）；同一種牌，即 +2 疊在 +2 上、萬用 +4 疊在萬用 +4 上；或任何抽牌（累進抽牌），萬用 +4 也能疊在 +2 上，而被指定顏色的 +2 也能疊在萬用 +4 上。下一位無法疊牌的玩家，要拿走全部的總數。", "Stacking: off (the published rule); the same card, a Draw Two on a Draw Two and a Wild Draw Four on a Wild Draw Four; or any draw card (progressive draw), a Wild Draw Four on a Draw Two too, and a Draw Two of the colour called on a Wild Draw Four. The next player who cannot stack takes the whole total."],
+            ["疊牌可關閉（正式規則），也可設定為只疊同類牌，或讓所有抽牌效果累加。只疊同類牌時，+2 只能疊 +2，萬用 +4 只能疊萬用 +4。開放累加時，萬用 +4 也能疊在 +2 上，符合指定顏色的 +2 也能疊在萬用 +4 上。第一位無法再疊的玩家要抽足累計張數。", "Stacking can be off under the official rules, restricted to the same type, or cumulative across all draw effects. In same-type stacking, +2 stacks only on +2 and Wild +4 only on Wild +4. In cumulative stacking, Wild +4 can also go on +2, and a +2 of the called color can go on Wild +4. The first player who cannot stack draws the full accumulated number."],
             ["插牌：任何人只要手上有和最上面那張完全相同的牌（相同顏色，且數字或符號相同），就可以不按順序打出，然後從那位玩家開始繼續出牌。只有一位真人加電腦的牌桌也能玩，這時其他手牌是電腦的。", "Jump-in: a card identical to the one on top, the same colour and the same number or symbol, may be played out of turn by anybody holding one, and play goes on from that player. Played at a table of one person with computers, where the other hands are the computers'."],
             ["7 和 0：7 讓你和你選的玩家交換手牌，0 則讓每個人的手牌依出牌方向往下傳。", "Sevens and zeros: a seven swaps your hand with a player of your choice, and a zero passes every hand on, in the direction of play."],
             ["抽到能出為止：一直抽，直到抽到能出的牌，而不是只抽一張。", "Draw until you can play: draw until a card goes, rather than one."],
             ["不能唬人：只有在你手上沒有任何與最上面那張同色的牌時，才能打出萬用 +4，而且它不能被挑戰。", "No bluffing: a Wild Draw Four may go down only when you hold nothing of the colour on top, and it cannot be challenged."],
-            ["派對模式：每人五張牌、只打一手，並開啟疊牌、插牌和 7 與 0 規則。", "Party mode: five cards each, one hand, and stacking, jumping in and sevens and zeros on."],
-            ["第一張翻開的牌一定是數字牌；翻出的功能牌或萬用牌，會放回牌堆底下。作為最後一張牌打出的抽牌，仍然由下一位玩家拿走，並計入他們的分數。", "The first card turned up is always a number; an action card or a wild turned up goes back under the stock. A draw card played as your last card is still taken by the next player, and counts against them."]
+            ["派對模式：每人發五張牌，只打一輪，並開啟疊牌、插牌和 7 與 0 規則。", "Party mode: deal each player five cards, play one round, and enable stacking, jump-ins and 7 and 0."],
+            ["第一張翻開的牌一定是數字牌。先翻到的功能牌和萬用牌要放回牌堆底。有人以抽牌牌出完手牌時，下一位玩家仍要抽牌，抽到的牌也算進手牌分數。", "The first exposed card is a number card. Put any action cards and wilds turned up first back at the bottom of the deck. If a draw card is someone's last card, the next player still draws, and those cards count toward their hand's points."]
           ]
         },
         "gunjin": {

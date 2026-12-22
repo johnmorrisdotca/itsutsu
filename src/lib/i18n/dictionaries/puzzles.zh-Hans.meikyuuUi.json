@@ -180,8 +180,8 @@
           "legend": ["已解出", "Solved"],
           "of": ["{0}/{1}", "{0} of {1}"],
           "whole": ["全部解出", "All solved"],
-          "cheer": ["每个{0}关卡都解出了：全部{1}个。太棒了！", "Every {0} level is solved: all {1}. Well done!"],
-          "last": ["这是最后一个：全部{1}个{0}关卡都解出了。太棒了！", "That was the last one: all {1} {0} levels are solved. Well done!"],
+          "cheer": ["太棒了！{0}的关卡你全解开了，一共{1}关。", "Well done! You solved all the {0} levels, {1} in total."],
+          "last": ["这是最后一关。太棒了，{0}的{1}关你全解开了！", "That was the last level. Great job solving all {1} levels of {0}!"],
           "yours": ["你的进度", "Your progress"]
         },
         "move": {
@@ -233,7 +233,7 @@
           "lessTall": ["← 更小，从{0}", "← Smaller, from {0}"]
         },
         "copy": {
-          "levelsNote": ["一关就是一个迷宫，对每个人都一样，每种大小有256关，从易到难依次排列（每种超巨有128关，立体每种大小有64关）。可以任选一关：“开始”会玩你还没解出的第一关。一关没有提示也没有计时，所以上面的用时可以和任何人比较。", "A level is a maze, the same for everybody, and each size has 256 levels in order from easy to hard (128 for each colossal one, 64 for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "levelsNote": ["每关都是固定迷宫，所有玩家拿到的题目相同。每种尺寸有256关，按难度由低到高排列。每种超大尺寸有128关，每种立体尺寸有64关。你可以任选一关，也可以点「开始」进入第一道未解开的关卡。关卡没有提示，也不限时，因此用时可以和其他玩家比较。", "Each level is a fixed maze, identical for all players. Each size has 256 levels in ascending difficulty, each extra-large size has 128, and each 3D size has 64. Pick a level or select Start to open the first unsolved one. Levels have no hints or time limit, so you can compare your times with others."],
           "levelsLine": ["四种大小（小、中、大、巨大）各有256关，竖着拿手机玩的六种高迷宫也各有256关，每种大小都从易到难；两种约一万个格子的超巨迷宫各有128关；十八种要转动的立体，五种大小各有64关。", "256 levels in each of four sizes (small, medium, large, huge) and in each of six tall ones for a phone held upright, each size easy to hard, 128 in each of two colossal ones of about ten thousand cells, and 64 in each of five sizes of eighteen solids to turn."],
           "howTo": ["按住起点，然后拖动。线沿着走廊走，往回拖会把它缩短。要封住一条通道，按“石子”，再点按你的线旁边的格子，或在上面按住手指。", "Press the start dot and drag. The line follows the corridors, and drawing back shortens it. To shut a passage, press Stone and tap a cell beside your line, or hold a finger on it."],
           "status": {

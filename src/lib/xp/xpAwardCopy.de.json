@@ -2,9 +2,9 @@
   "awards": {
     "joined": {
       "label": "Beigetreten",
-      "blurb": "Fürs Dabeisein überhaupt. Nur einmal.",
-      "sentence": "Willkommen bei Itsutsu.",
-      "back": "Joined. For being here at all. Once, ever.. Welcome to Itsutsu.",
+      "blurb": "Für Ihren ersten Besuch, einmalig.",
+      "sentence": "Willkommen bei itsutsu.",
+      "back": "Welcome to itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dailyVisit": {
@@ -37,9 +37,9 @@
     },
     "dayStreak365": {
       "label": "Ein Jahr in Folge",
-      "blurb": "Für ein ganzes Jahr ohne einen verpassten Tag. Es wiederholt sich, also lohnt sich auch die Wiederholung.",
+      "blurb": "Für ein ganzes Jahr ohne Unterbrechung. Für jedes weitere volle Jahr können Sie die Auszeichnung erneut erhalten.",
       "sentence": "Ein Jahr ohne einen verpassten Tag.",
-      "back": "A year running. For a whole year without missing a day. It repeats, so it is worth repeating for.. A year without missing a day.",
+      "back": "For a full year without a break. You can earn the award again for each additional full year.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "weekendGame": {
@@ -57,38 +57,38 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearHere": {
-      "label": "Ein Jahr auf Itsutsu",
+      "label": "Ein Jahr auf itsutsu",
       "blurb": "Für jedes Jahr, seit Sie sich registriert haben, mit hundert hier gespielten Partien.",
-      "sentence": "Noch ein Jahr auf Itsutsu.",
-      "back": "A year on Itsutsu. For every year since you joined, with a hundred games played here.. Another year on Itsutsu.",
+      "sentence": "Noch ein Jahr auf itsutsu.",
+      "back": "Another year on itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearsHere5": {
-      "label": "Fünf Jahre auf Itsutsu",
+      "label": "Fünf Jahre auf itsutsu",
       "blurb": "Für fünf Jahre, seit Sie sich registriert haben, mit hundert hier gespielten Partien. Einmalig.",
-      "sentence": "Fünf Jahre auf Itsutsu.",
-      "back": "Five years on Itsutsu. For five years since you joined, with a hundred games played here. Once.. Five years on Itsutsu.",
+      "sentence": "Fünf Jahre auf itsutsu.",
+      "back": "Five years on itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearsHere10": {
-      "label": "Zehn Jahre auf Itsutsu",
+      "label": "Zehn Jahre auf itsutsu",
       "blurb": "Für zehn Jahre, seit Sie sich registriert haben, mit hundert hier gespielten Partien. Einmalig.",
-      "sentence": "Zehn Jahre auf Itsutsu.",
-      "back": "Ten years on Itsutsu. For ten years since you joined, with a hundred games played here. Once.. Ten years on Itsutsu.",
+      "sentence": "Zehn Jahre auf itsutsu.",
+      "back": "Ten years on itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstGameEver": {
       "label": "Ihre erste Partie",
       "blurb": "Fürs Beenden Ihrer allerersten Partie hier.",
-      "sentence": "Ihre erste Partie auf Itsutsu.",
-      "back": "Your first game. For finishing your very first game here.. Your first game on Itsutsu.",
+      "sentence": "Ihre erste Partie auf itsutsu.",
+      "back": "Your first game on itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "gameFinished": {
       "label": "Partie beendet",
-      "blurb": "Fürs Zu-Ende-Spielen einer Partie, gewonnen oder verloren.",
+      "blurb": "Für eine beendete Partie, ob Sie gewonnen oder verloren haben.",
       "sentence": "Eine Partie zu Ende gespielt.",
-      "back": "Game finished. For seeing a game through, won or lost.. A game seen through.",
+      "back": "For finishing a game, whether you won or lost.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "gameWon": {
@@ -100,23 +100,23 @@
     },
     "wonVsPerson": {
       "label": "Gegen eine Person gewonnen",
-      "blurb": "Zusätzlich zum Sieg dafür, jemanden statt etwas besiegt zu haben.",
+      "blurb": "Zusätzlich zum Sieg dafür, gegen einen Menschen gewonnen zu haben.",
       "sentence": "Eine echte Person besiegt.",
-      "back": "Won against a person. On top of the win, for beating somebody rather than something.. Beat a real person.",
+      "back": "On top of the win, for winning against a human.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wonVsBuddy": {
       "label": "Gegen einen Freund gewonnen",
-      "blurb": "Noch einmal obendrauf dafür, jemanden auf Ihrer Freundesliste besiegt zu haben.",
+      "blurb": "Zusätzlich zum Sieg dafür, gegen jemanden auf Ihrer Freundesliste gewonnen zu haben.",
       "sentence": "Einen Ihrer Freunde besiegt.",
-      "back": "Won against a buddy. On top again, for beating somebody on your buddy list.. Beat one of your buddies.",
+      "back": "On top of the win, for winning against someone on your friends list.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "revengeWin": {
       "label": "Das Blatt gewendet",
       "blurb": "Dafür, jemanden in einem Spiel zu besiegen, in dem die Person Sie besiegt hatte. Einmal pro Rivalität.",
-      "sentence": "Das haben Sie gewendet.",
-      "back": "Turned it around. For beating somebody at a game they had beaten you at. Once per rivalry.. You turned that one around.",
+      "sentence": "Diesmal haben Sie das Blatt gewendet.",
+      "back": "This time you turned things around.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longGame": {
@@ -129,8 +129,8 @@
     "comeback": {
       "label": "Ein Comeback",
       "blurb": "Fürs Gewinnen einer Partie, in der Sie zurücklagen.",
-      "sentence": "Von hinten gewonnen.",
-      "back": "A comeback. For winning a game you were losing.. Won from behind.",
+      "sentence": "Sie haben trotz Rückstand gewonnen.",
+      "back": "You won after being behind.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winStreak3": {
@@ -156,16 +156,16 @@
     },
     "upsetWin": {
       "label": "Eine Überraschung",
-      "blurb": "Zusätzlich zum Sieg dafür, eine etablierte Person besiegt zu haben, deren Wertung mindestens hundert über Ihrer lag.",
+      "blurb": "Zusätzlich zum Sieg dafür, jemanden mit einer etablierten Wertung von mindestens 100 Punkten über Ihrer besiegt zu haben.",
       "sentence": "Sie haben jemand Besseren besiegt.",
-      "back": "An upset. On top of the win, for beating an established player rated at least a hundred above you.. You beat somebody better than you.",
+      "back": "On top of the win, for beating someone with an established rating at least 100 points higher than yours.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "bigUpsetWin": {
       "label": "Eine große Überraschung",
-      "blurb": "Zusätzlich zum Sieg dafür, eine etablierte Person besiegt zu haben, deren Wertung mindestens zweihundert über Ihrer lag.",
+      "blurb": "Zusätzlich zum Sieg dafür, jemanden mit einer etablierten Wertung von mindestens 200 Punkten über Ihrer besiegt zu haben.",
       "sentence": "Sie haben jemand weit Besseren besiegt.",
-      "back": "A big upset. On top of the win, for beating an established player rated at least two hundred above you.. You beat somebody far better than you.",
+      "back": "On top of the win, for beating someone with an established rating at least 200 points higher than yours.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "giantKilled": {
@@ -176,24 +176,24 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstOfVariant": {
-      "label": "Ein Spiel, das Sie nicht gespielt hatten",
-      "blurb": "Für Ihre erste Partie eines Spiels. Es gibt {games} davon.",
+      "label": "Ein neues Spiel",
+      "blurb": "Für Ihre erste Partie in einem der {games} Spiele.",
       "sentence": "Ein Spiel, das Sie noch nie gespielt hatten.",
-      "back": "A game you had not played. For your first game of a game. There are {games} of them.. A game you had never played.",
+      "back": "For your first game in any of the {games} games.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstWinAtVariant": {
       "label": "Erster Sieg bei einem Spiel",
       "blurb": "Für Ihren ersten Sieg bei einem der {games}.",
-      "sentence": "Ihr erster Sieg bei diesem.",
-      "back": "First win at a game. For your first win at one of the {games}.. Your first win at this one.",
+      "sentence": "Ihr erster Sieg in diesem Spiel.",
+      "back": "Your first win in this game.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstOfFamily": {
-      "label": "Eine Familie, die Sie nicht kannten",
+      "label": "Neue Spielfamilie",
       "blurb": "Für Ihre erste Partie aus einer der {families} Familien.",
       "sentence": "Eine ganze Familie, die Sie nicht kannten.",
-      "back": "A family you had not met. For your first game from one of the {families} families.. A whole family you had not met.",
+      "back": "New game family",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyFamilyPlayed": {
@@ -211,10 +211,10 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyVariantWonInFamily": {
-      "label": "Eine Familie gewonnen",
+      "label": "Siege in der ganzen Spielfamilie",
       "blurb": "Fürs Gewinnen bei jedem Spiel einer Familie mit mehr als einem Spiel. Wird beim Sieg ausgezahlt, der sie vervollständigt.",
       "sentence": "Sie haben bei jedem Spiel dieser Familie gewonnen.",
-      "back": "A family won. For winning at every game in a family of more than one game. Paid on the win that completes it.. You have won at every game in this family.",
+      "back": "Wins across the whole game family",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "puzzleSolved": {
@@ -282,16 +282,16 @@
     },
     "losses50": {
       "label": "Sparringspartner",
-      "blurb": "Für fünfzig Niederlagen bei einem Spiel. Alle werden gegen Sie besser.",
+      "blurb": "Für fünfzig Niederlagen in einem Spiel. Wer gegen Sie spielt, sammelt Erfahrung.",
       "sentence": "Fünfzig Niederlagen bei diesem Spiel. Ein Sparringspartner.",
-      "back": "Sparring Partner. For fifty losses at one game. Everybody gets better against you.. Fifty losses at this game. A sparring partner.",
+      "back": "For fifty losses in one game. Whoever plays against you gains experience.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses100": {
       "label": "Sprungbrett",
-      "blurb": "Für hundert Niederlagen bei einem Spiel. Gewinnende sind auf Ihnen hochgeklettert und danken Ihnen.",
+      "blurb": "Für hundert Niederlagen in einem Spiel. Wer gegen Sie gewonnen hat, hat an diesen Partien dazugelernt und kann Ihnen dafür danken.",
       "sentence": "Hundert Niederlagen bei diesem Spiel. Ein Sprungbrett.",
-      "back": "Stepping Stone. For a hundred losses at one game. Winners climbed on you, and thank you.. A hundred losses at this game. A stepping stone.",
+      "back": "For a hundred losses in one game. The people who beat you learned from those games and have you to thank for it.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses250": {
@@ -324,9 +324,9 @@
     },
     "fullHouse": {
       "label": "Volles Haus",
-      "blurb": "Für Ihr erstes volles Brett: zwanzig Partien gleichzeitig, in jeder hat die Gegenseite geantwortet.",
+      "blurb": "Zum ersten Mal laufen zwanzig Partien gleichzeitig, und in jeder hat Ihr Gegenüber schon gezogen.",
       "sentence": "Ein volles Haus. Zwanzig Partien laufen.",
-      "back": "Full House. For your first full board: twenty games at once, every one of them answered by an opponent.. A full house. Twenty games on the go.",
+      "back": "For the first time, twenty games are under way at once, and your opponent has already moved in each.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "cleanSweepFirst": {
@@ -338,9 +338,9 @@
     },
     "cleanSweep": {
       "label": "Klarschiff",
-      "blurb": "Für einen Tag bei vollem Brett, an dem nichts mehr auf Ihren Zug wartet, und Züge, die an diesem Tag gemacht wurden.",
+      "blurb": "Für einen Tag mit vollem Haus, an dem Sie gezogen haben und am Ende in keiner Partie mehr am Zug sind.",
       "sentence": "Klarschiff: Nichts wartet mehr auf Sie.",
-      "back": "Clean Sweep. For a day at a full board with nothing left waiting on your move, and moves made that day.. A clean sweep: nothing left waiting on you.",
+      "back": "For a day with a full house, when you have made moves and no game is still waiting for your turn at the end.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo7": {
@@ -400,17 +400,17 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "gradeBeaten": {
-      "label": "Eine Stufe geschlagen",
+      "label": "Erster Sieg gegen einen Stufenbot",
       "blurb": "Für Ihren ersten Sieg gegen eine der fünf Bot-Stufen.",
       "sentence": "Eine Bot-Stufe geschlagen.",
-      "back": "A grade beaten. For your first win against one of the five computer grades.. A computer grade beaten.",
+      "back": "First win against a graded bot",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyGradeBeaten": {
-      "label": "Jede Stufe geschlagen",
+      "label": "Alle fünf Stufenbots besiegt",
       "blurb": "Dafür, alle fünf Bot-Stufen geschlagen zu haben. Das schwerste gewöhnliche Ziel hier.",
       "sentence": "Alle fünf Stufen geschlagen.",
-      "back": "Every grade beaten. For beating all five computer grades. The hardest ordinary goal here.. All five grades beaten.",
+      "back": "Beat all five graded bots",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "specialistBeaten": {
@@ -421,17 +421,17 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstBuddy": {
-      "label": "Ihr erster Freund",
+      "label": "Erster Eintrag in der Freundesliste",
       "blurb": "Dafür, zum ersten Mal jemanden zu Ihrer Freundesliste hinzuzufügen.",
-      "sentence": "Ihr erster Freund.",
-      "back": "Your first buddy. For adding somebody to your buddy list for the first time.. Your first buddy.",
+      "sentence": "Ihre Freundesliste hat ihren ersten Eintrag.",
+      "back": "Your friends list has its first entry.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "buddyAdded": {
-      "label": "Ein Freund hinzugefügt",
+      "label": "Zur Freundesliste hinzugefügt",
       "blurb": "Dafür, jemanden zu Ihrer Freundesliste hinzuzufügen.",
-      "sentence": "Ein Freund hinzugefügt.",
-      "back": "A buddy added. For adding somebody to your buddy list.. A buddy added.",
+      "sentence": "Sie haben jemanden zur Freundesliste hinzugefügt.",
+      "back": "You added someone to your friends list.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "challengeSent": {
@@ -456,10 +456,10 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "forkPlayed": {
-      "label": "Eine Abzweigung",
+      "label": "Ab einer früheren Stellung",
       "blurb": "Dafür, eine Stellung aus der Mitte einer beendeten Partie weiterzuspielen.",
       "sentence": "Eine Stellung weitergespielt.",
-      "back": "A fork. For playing a position on from the middle of a finished game.. A position played on.",
+      "back": "From an earlier position",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "timeGiven": {
@@ -470,17 +470,17 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "applauseGiven": {
-      "label": "Applaus gegeben",
+      "label": "Applaus gespendet",
       "blurb": "Dafür, einer gespielten Partie zu applaudieren.",
-      "sentence": "Applaus gegeben.",
-      "back": "Applause given. For applauding a game somebody played.. Applause given.",
+      "sentence": "Sie haben für eine Partie applaudiert.",
+      "back": "You applauded a game.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "nameSet": {
-      "label": "Ein Name festgelegt",
+      "label": "Spielername festgelegt",
       "blurb": "Dafür, zu wählen, wie Sie hier heißen.",
       "sentence": "Ihr Name ist festgelegt.",
-      "back": "A name set. For choosing what you are called here.. Your name is set.",
+      "back": "Player name set",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "countrySet": {
@@ -515,26 +515,26 @@
   "importedVolumes": {
     "importedGames": {
       "label": "Anderswo gespielte Partien",
-      "blurb": "Anrechnung für auf einer anderen Seite beendete Partien, aus dem hier geführten Nachweis darüber.",
-      "back": "Games played elsewhere. Credit for games finished on another site, from the record kept of them here.",
+      "blurb": "XP-Gutschrift für beendete Partien aus einer hier gespeicherten Bilanz einer anderen Website.",
+      "back": "XP credit for finished games from a record from another site saved here.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "importedWins": {
       "label": "Anderswo gewonnene Partien",
-      "blurb": "Anrechnung für auf einer anderen Seite gewonnene Partien, zusätzlich zum Beenden.",
-      "back": "Games won elsewhere. Credit for games won on another site, on top of finishing them.",
+      "blurb": "Zusätzliche XP-Gutschrift für gewonnene Partien auf einer anderen Website.",
+      "back": "Additional XP credit for games won on another site.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "importedTournamentGames": {
       "label": "Turnierpartien anderswo",
-      "blurb": "Anrechnung für auf einer anderen Seite beendete Turnierpartien, mehr wert als gewöhnliches Spiel.",
-      "back": "Tournament games elsewhere. Credit for tournament games finished on another site, worth more than ordinary play.",
+      "blurb": "XP-Gutschrift für beendete Turnierpartien auf einer anderen Website. Sie zählen mehr als normale Partien.",
+      "back": "XP credit for finished tournament games on another site. They are worth more than ordinary games.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "importedTournamentWins": {
       "label": "Turniersiege anderswo",
-      "blurb": "Anrechnung für auf einer anderen Seite gewonnene Turnierpartien.",
-      "back": "Tournament wins elsewhere. Credit for tournament games won on another site.",
+      "blurb": "XP-Gutschrift für gewonnene Turnierpartien auf einer anderen Website.",
+      "back": "XP credit for tournament games won on another site.",
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   }

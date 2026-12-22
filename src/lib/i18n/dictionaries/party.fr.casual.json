@@ -16,8 +16,8 @@
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "pinRescue": {
-        "label": ["Sauvetage à l’épingle", "Pin Rescue"],
-        "tagline": ["Retirez les épingles dans le bon ordre : gardez le héros hors de la lave, et amenez-le, ou l’or, à l’abri.", "Pull the pins in the right order: keep the hero out of the lava, and get him or the gold to the safe place."],
+        "label": ["Sauvetage à goupilles", "Pin rescue"],
+        "tagline": ["Retirez les goupilles dans le bon ordre pour mettre le héros ou l’or à l’abri de la lave.", "Pull the pins in the right order to bring the hero or the gold to safety from the lava."],
         "origin": ["Un genre de petit jeu de physique à épingles et casse-tête : quelque chose repose sur une épingle, et ce qui arrive quand on la retire est le jeu. Les règles ici sont les nôtres, sur la physique du module Karakuri, avec de la lave, de l’eau et de la pierre faites de particules. Personne ne détient l’idée.", "A kind of small physics game of pins and puzzles: something rests on a pin, and what happens when you pull it is the game. The rules here are our own, on the Karakuri package's physics, with lava, water and stone made of particles. Nobody owns the idea."],
         "rules": [
           ["Une épingle est une barre qui sort en coulissant du mur qui la tient. Touchez une épingle, ou son anneau, pour la retirer. Une fois retirée, elle reste dehors.", "A pin is a bar that slides out of the wall holding it. Tap a pin, or its ring, to pull it. Once pulled it stays out."],
@@ -36,7 +36,7 @@
         "rules": [
           ["Les plaques sont posées en couches, fixées au plateau par deux à cinq vis chacune. Une plaque du dessus cache les vis des plaques en dessous qu’elle recouvre.", "Plates lie in layers, pinned to the board by two to five screws each. A plate on top hides the screws of the plates under it that it covers."],
           ["Touchez une vis visible pour la déplacer vers un emplacement de réserve en bas. Une vis recouverte ne peut pas être touchée.", "Tap a screw that is showing to move it to a holding slot at the bottom. A covered screw cannot be tapped."],
-          ["Une plaque sans vis restante tombe du plateau, et les vis qu’elle tenait quittent leurs emplacements, de sorte que les emplacements qu’elles occupaient sont de nouveau libres.", "A plate with no screw left falls off the board, and the screws it held leave their slots, so the slots they took are free again."],
+          ["Une plaque tombe dès qu’elle n’est plus vissée. Les vis qui la tenaient disparaissent et libèrent leurs places dans la réserve.", "A plate falls once all its screws are removed. The screws that held it disappear and free their places in the reserve."],
           ["Victoire : chaque plaque est tombée. Défaite : chaque emplacement de réserve est plein et une plaque est encore sur le plateau.", "Win: every plate has fallen. Lose: every holding slot is full and a plate is still on the board."],
           ["Chaque niveau a exactement autant d’emplacements que l’ordre de jeu idéal en demande, de sorte que prendre des vis de beaucoup de plaques à la fois les remplit et fait perdre.", "Each level has exactly as many slots as the best order of play needs, so taking screws from many plates at once fills them and loses."]
         ],
@@ -44,8 +44,8 @@
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "stretchGrabber": {
-        "label": ["Attrape-étirement", "Stretch Grabber"],
-        "tagline": ["Conduisez un bras étirable autour de chevilles et de murs jusqu’à l’étoile, sans toucher rien de rouge.", "Lead a stretchy arm round pegs and walls to the star, without touching anything red."],
+        "label": ["Bras extensible", "Stretchable arm"],
+        "tagline": ["Guidez le bras extensible entre les chevilles et les murs jusqu’à l’étoile en évitant tout ce qui est rouge.", "Guide the stretchable arm between pegs and walls to the star, avoiding anything red."],
         "origin": ["Un genre de petit casse-tête d’allonge : un bras qui pousse à partir d’une base, un chemin à trouver parmi les obstacles, et des dangers à éviter. Les règles ici sont les nôtres. Le chemin le plus court jusqu’à l’étoile dans chaque niveau a été trouvé par une recherche, et le bras reçoit cette longueur et un peu de mou. Personne ne détient l’idée.", "A kind of small reaching puzzle: an arm that grows from a base, a way round things, and hazards to keep clear of. The rules here are our own. The shortest route to the star in each level was found by a search, and the arm is given that length and a little slack. Nobody owns the idea."],
         "rules": [
           ["Saisissez le bout du bras avec un doigt ou la souris et conduisez-le. Le bras est le chemin que le bout a suivi depuis la base.", "Take hold of the arm's tip with a finger or the mouse and lead it. The arm is the path the tip has taken from the base."],
@@ -59,7 +59,7 @@
       },
       "gridEscape": {
         "label": ["Évasion de la grille", "Grid Escape"],
-        "tagline": ["Faites glisser les blocs le long de leurs couloirs pour dégager un chemin, et sortez le bloc à clé par la sortie.", "Slide the blocks along their lanes to clear a way, and take the key block out through the exit."],
+        "tagline": ["Faites glisser les blocs pour dégager le passage et amener le bloc marqué d’une clé jusqu’à la sortie.", "Slide the blocks to clear a path and bring the key-marked block to the exit."],
         "origin": ["Un casse-tête de blocs coulissants de la famille des casse-tête de stationnement qui se jouent sur papier et en plastique depuis un siècle. Les règles ici sont écrites à partir des seules règles, et chaque niveau affiche son nombre minimal de coups, calculé par une recherche de toutes les positions. Personne ne détient l’idée.", "A sliding-block puzzle in the family of the car-park puzzles that have been played on paper and plastic for a century. The rules here are written from the rules alone, and every level shows its fewest possible moves, worked out by a search of every position. Nobody owns the idea."],
         "rules": [
           ["Le plateau est de 6 sur 6. Les blocs font 1 case de large et 2 ou 3 de long, posés à l’horizontale ou à la verticale, et ne glissent que dans le sens de leur longueur. Un bloc ne peut pas passer un autre ni quitter le plateau.", "The board is 6 by 6. Blocks are 1 cell wide and 2 or 3 long, laid horizontally or vertically, and slide only along their length. A block cannot pass another or leave the board."],

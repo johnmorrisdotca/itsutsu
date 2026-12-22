@@ -7,26 +7,26 @@
         "howMany": ["几个人玩？", "How many are playing?"],
         "names": ["名字（可选）", "Names, if you like"],
         "start": ["开始", "Start"],
-        "again": ["再来一局，原班人马", "Play again, same table"],
-        "pick": ["点按你的一枚棋子，再点按它要去的位置。跳跃可以连续进行：点按上一次跳跃的落点即可。", "Tap one of your pieces, then where it should go. A jump can chain: tap where the last jump lands."],
-        "stuck": ["没有人能走棋。游戏结束，没有赢家。", "Nobody can move. The game is over with no winner."],
-        "kept": ["保存在这个浏览器中：离开后再回来，牌局还在。", "Kept in this browser: leave and come back, and it is here."],
-        "card": ["本设备上的同屏对战", "Pass and play on this device"],
-        "idleDetail": ["这一桌已有几分钟没有动静。这里没有棋钟，游戏会一直等待。", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
-        "idleKept": ["这局游戏保存在这个浏览器中，你回来时它还在。", "This game is kept in this browser. It will be here when you come back."]
+        "again": ["同桌再来一局", "Play again with the same table"],
+        "pick": ["先点自己的棋子，再点要走到的格子。跳完后可以继续跳，点刚才的落点即可。", "Tap your piece, then the square you want to move to. You can keep jumping after a jump. Tap the square you just landed on."],
+        "stuck": ["所有玩家都无棋可走，对局结束，无人获胜。", "No player can move. The game ends with no winner."],
+        "kept": ["进度已保存在当前浏览器，回来还能接着玩。", "Progress is saved in this browser. You can continue when you come back."],
+        "card": ["在这台设备上同屏对战", "Pass and play on this device"],
+        "idleDetail": ["这桌已经几分钟没走棋了。对局没有棋钟，随时都能接着走。", "No moves have been made at this table for a few minutes. There is no game clock, so you can continue whenever you like."],
+        "idleKept": ["这场对局已保存在当前浏览器，回来还能接着玩。", "This game is saved in this browser. You can continue when you come back."]
       },
       "raceCopy": {
         "chineseCheckers": {
-          "offer": ["同屏对战：本设备上2–6位玩家", "Pass and play: 2–6 players on this device"],
-          "lead": ["中国跳棋适合两、三、四或六人围着一部手机或平板玩。轮到你时走一步，然后传给下一位——也可以选择“多台设备”，各玩各的。这里不计等级分。", "Chinese Checkers for two, three, four or six people round one phone or tablet. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
+          "offer": ["同屏对战（2至6人）", "Pass and play (2 to 6 players)"],
+          "lead": ["中国跳棋支持两人、三人、四人或六人共用一部手机或平板。走完自己的回合，就把设备传给下一位。也可以选「多台设备」，每人用自己的设备玩。对局不计等级分。", "Chinese Checkers supports two, three, four or six players sharing one phone or tablet. After taking your turn, pass the device to the next player. Or choose Several devices and play on your own devices. Games are unrated."],
           "farCamp": ["对面的顶角", "the far point"],
-          "about": ["关于中国跳棋、它的规则和双人等级分对局", "About Chinese Checkers, its rules and its rated game for two"]
+          "about": ["了解中国跳棋的规则与双人等级分对局", "About Chinese Checkers, its rules and its rated two-player games"]
         },
         "halma": {
-          "offer": ["同屏对战：本设备上2或4位玩家", "Pass and play: 2 or 4 players on this device"],
-          "lead": ["哈尔马棋适合四人围着一部手机或平板玩，也可以两人玩：每人把自己的棋子从自己的角赶到对面的角，四人玩时每人十三枚，两人玩时每人十九枚。轮到你时走一步，然后传给下一位——也可以选择“多台设备”，各玩各的。这里不计等级分。", "Halma for four people round one phone or tablet, or for two: each races their pieces from their own corner into the corner opposite, thirteen each when four play and nineteen when two do. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
+          "offer": ["同屏对战（2人或4人）", "Pass and play (2 or 4 players)"],
+          "lead": ["哈尔马棋支持四人或两人共用一部手机或平板。每人都要把自己的棋子从起始角走到对角。四人玩时每人十三枚棋子，两人玩时每人十九枚。走完自己的回合，就把设备传给下一位。也可以选「多台设备」，每人用自己的设备玩。对局不计等级分。", "Halma supports four or two players sharing one phone or tablet. Each player races their pieces from their starting corner to the opposite corner. With four players, each has thirteen pieces, and with two players, nineteen. Take your turn and pass the device to the next player. Or choose Several devices and play on your own devices. Games are unrated."],
           "farCamp": ["对面的角落", "the far corner"],
-          "about": ["关于哈尔马棋、它的规则和双人等级分对局", "About Halma, its rules and its rated game for two"]
+          "about": ["了解哈尔马棋的规则与双人等级分对局", "About Halma, its rules and its rated two-player games"]
         }
       },
       "marbles": [
@@ -56,16 +56,16 @@
         }
       ],
       "dots": {
-        "lead": ["点格棋适合两到六人围着一部手机或平板玩。轮到你时画一条线，然后传给下一位——也可以选择“多台设备”，各玩各的。这里不计等级分。", "Dots and Boxes for two to six people round one phone or tablet. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
+        "lead": ["点格棋支持两到六人共用一部手机或平板。完成自己的回合后，把设备传给下一位。也可以选「多台设备」，每人用自己的设备玩。对局不计等级分。", "Dots and Boxes supports two to six players sharing one phone or tablet. Pass the device to the next player after finishing your turn. Or choose Several devices and play on your own devices. Games are unrated."],
         "board": ["选哪种棋盘？", "Which board?"],
         "lines": ["{0}条线", "{0} lines"],
-        "tap": ["点按两个点之间来画一条线。围成一个格子，它就归你，并且你再画一条线。", "Tap between two dots to draw a line. Close a box and it is yours, and you draw again."],
+        "tap": ["点两个点之间的位置画线。围成一格，这格就归你，接着再画一条线。", "Tap between two dots to draw a line. Close a box and it is yours. Then draw another line."],
         "closed": {
           "by": 0,
           "is": {
-            "2": ["围成了两个格子：再画一条线。", "Closed two boxes: draw again."]
+            "2": ["围成两格，再画一条线。", "Closed two boxes. Draw another line."]
           },
-          "other": ["围成了一个格子：再画一条线。", "Closed a box: draw again."]
+          "other": ["围成一格，再画一条线。", "Closed one box. Draw another line."]
         },
         "boxes": {
           "by": 0,
@@ -74,12 +74,12 @@
           },
           "other": ["{0}个格子", "{0} boxes"]
         },
-        "drawn": ["{1}条线中已画{0}条。", "{0} of {1} lines drawn."],
-        "play": ["开始→", "Play →"],
+        "drawn": ["共{1}条线，已画{0}条。", "There are {1} lines in total, with {0} drawn."],
+        "play": ["开始 →", "Play →"],
         "about": ["关于点格棋及其规则", "About Dots and Boxes and its rules"]
       },
       "ghost": {
-        "lead": ["Superghost适合两到八人围着一部手机或平板玩，可选英语或日语。轮到你时添一个字母，然后传给下一位——也可以选择“多台设备”，各玩各的。这里不计等级分。", "Superghost for two to eight people round one phone or tablet, in English or Japanese. Take your turn and add a letter, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
+        "lead": ["Superghost 支持两到八人共用一部手机或平板，可用英语或日语玩。轮到你时添一个字母，然后把设备传给下一位。也可以选「多台设备」，每人用自己的设备玩。对局不计等级分。", "Superghost supports two to eight players sharing one phone or tablet, in English or Japanese. On your turn, add a letter and pass the device to the next player. Or choose Several devices and play on your own devices. Games are unrated."],
         "language": ["选哪种语言？", "Which language?"],
         "languages": {
           "english": {
@@ -87,27 +87,27 @@
             "words": ["SCOWL的英语单词", "SCOWL's English words"]
           },
           "japanese": {
-            "words": ["JMdict的读音，用Kumimoji的假名", "JMdict's readings, in Kumimoji's kana"]
+            "words": ["JMdict 词条读音，用 Kumimoji 假名表示", "Pronunciations from JMdict entries, written in Kumimoji kana"]
           }
         },
         "table": ["玩家", "Players"],
         "loading": ["正在获取词表……", "Fetching the word list…"],
         "failed": ["无法获取词表。请检查网络连接，然后重新加载页面。", "The word list could not be fetched. Check the connection, then reload the page."],
-        "pick": ["点按一个字母，再点“前面添加”或“后面添加”——或者质疑。", "Tap a letter, then Add before or Add after — or challenge."],
-        "pickJapanese": ["点按一个假名，再点“前面添加”或“后面添加”——或者质疑。が按か算，ゃ按や算。", "Tap a kana, then Add before or Add after — or challenge. が is played as か, ゃ as や."],
+        "pick": ["先选字母，再点「加在前面」或「加在后面」。你也可以直接质疑。", "Choose a letter, then tap Add before or Add after. You can also challenge directly."],
+        "pickJapanese": ["先选假名，再点「加在前面」或「加在后面」。你也可以直接质疑。が算作か，ゃ算作や。", "Choose a kana, then tap Add before or Add after. You can also challenge directly. が counts as か, and ゃ as や."],
         "addBefore": {
           "by": 0,
           "is": {
-            "null": ["前面添加", "Add before"]
+            "null": ["加在前面", "Add before"]
           },
-          "other": ["在前面添加{0}", "Add {0} before"]
+          "other": ["前面加{0}", "Add {0} before"]
         },
         "addAfter": {
           "by": 0,
           "is": {
-            "null": ["后面添加", "Add after"]
+            "null": ["加在后面", "Add after"]
           },
-          "other": ["在后面添加{0}", "Add {0} after"]
+          "other": ["后面加{0}", "Add {0} after"]
         },
         "challenge": {
           "by": 0,
@@ -116,19 +116,19 @@
           },
           "other": ["质疑{0}", "Challenge {0}"]
         },
-        "noChallenge": ["有人添加字母之前，没有可质疑的内容。", "Nothing to challenge until somebody adds a letter."],
+        "noChallenge": ["有人添了字母后才能质疑。", "You can challenge only after someone adds a letter."],
         "empty": ["还没有字母", "No letters yet"],
-        "answer": ["{1}质疑了{0}。{0}，请输入你心里想的那个单词，然后按回车。", "{1} challenged {0}. {0}, type the word you had in mind, then Enter."],
+        "answer": ["{1}质疑了{0}。{0}，输入你想到的单词，再按回车。", "{1} challenged {0}. {0}, enter the word you had in mind and press Enter."],
         "typed": ["你的单词", "Your word"],
         "cannot": ["我说不出来", "I can't name one"],
         "problems": {
           "letters": ["请只使用游戏中的字母。", "Only the game's letters, please."],
           "short": ["单词至少要有{0}个字母。", "A word of {0} letters or more."],
-          "missing": ["单词必须包含{0}，其字母要连在一起，且顺序不变。", "The word must have {0} in it, its letters together and in order."],
-          "unknown": ["{0}不在网站的词表中。请换一个，或者放弃这一轮。", "{0} is not in the site's word list. Try another, or give up the round."]
+          "missing": ["单词里必须连续出现{0}，字母顺序也要一样。", "The word must contain {0} as consecutive letters in the same order."],
+          "unknown": ["{0}不在本站词表里。换个单词试试，或者放弃这一轮。", "{0} is not in this site's word list. Try another word or give up this round."]
         },
         "lost": {
-          "spelled": ["{0}拼完了{1}，它是一个单词，所以记一个字母。", "{0} finished {1}, a word, and takes a letter."],
+          "spelled": ["{0}拼出了完整的单词{1}，因此记一个字母。", "{0} completed the word {1} and takes one letter."],
           "named": ["{0}说出了{1}，所以{2}记一个字母。", "{0} named {1}, so {2} takes a letter."],
           "caught": ["{0}说不出单词，记一个字母。", "{0} could not name a word, and takes a letter."],
           "example": {
@@ -143,7 +143,7 @@
         "isOut": ["{0}出局了。", "{0} is out."],
         "turn": ["的回合", "’s turn"],
         "answering": ["必须说出一个单词", " must name a word"],
-        "wins": ["{0}获胜：最后留下的玩家。", "{0} wins: the last player left."],
+        "wins": ["{0}留到最后，赢了！", "{0} was the last one left and won!"],
         "rounds": {
           "by": 0,
           "is": {
@@ -316,15 +316,15 @@
         },
         "size": ["棋盘", "Board"],
         "start": ["开始", "Start"],
-        "pass": ["停着", "Pass"],
+        "pass": ["虚手", "Pass."],
         "resign": ["认输", "Resign"],
         "confirmResign": ["替{0}认输？对方队伍获胜。", "Resign for {0}? The other team wins."],
         "resignYes": ["是，认输", "Yes, resign"],
         "again": ["再来一局，原队伍", "Play again, same teams"],
         "noTalking": ["搭档轮流落子，不能交谈。", "Partners play in turn and may not talk."],
-        "passed": ["{0}停着了。现在再有一次停着，对局就结束，并开始数棋盘。", "{0} passed. Another pass now ends the game, and the board is counted."],
-        "counted": ["连续两次停着：开始数棋盘，数棋子加围住的空地。", "Two passes in a row: the board is counted, stones and walled-in ground."],
-        "kept": ["保存在这个浏览器中：离开后再回来，牌局还在。", "Kept in this browser: leave and come back, and it is here."],
+        "passed": ["{0}下了虚手。再有一方下虚手，对局就结束，开始数子。", "{0} passed. If the other side passes too, the game ends and counting begins."],
+        "counted": ["双方连续下虚手，开始数子：棋子和围住的空点都计入。", "Both sides passed in succession. Count stones and surrounded intersections."],
+        "kept": ["对局保存在当前浏览器中，回来后可以接着下。", "The game is saved in this browser. You can resume when you return."],
         "idleDetail": ["已有几分钟没有动静。双人围棋没有棋钟，所以不会有任何损失。", "Nothing has moved for a couple of minutes. Pair Go has no clock, so nothing is lost."],
         "away": ["双人围棋对局保存在这个浏览器中；等牌桌准备好了，随时可以回来继续。", "The Pair Go game is kept in this browser; come back to it whenever the table is ready."],
         "card": ["本设备上的双人围棋", "Pair Go on this device"],
@@ -499,7 +499,7 @@
         "myFinishedHint": ["你坐过的最新二十张派对牌桌。", "The newest twenty party tables you sat at."],
         "myYourMove": ["轮到你", "Your move"],
         "myTheirMove": ["轮到{0}", "{0}’s move"],
-        "myOpen": ["等待空座位", "Waiting for the open seat"],
+        "myOpen": ["等待玩家入座", "Waiting for a player to take a seat."],
         "myNone": ["没有联机牌桌。", "No online tables."],
         "myNoneFinished": ["还没有已结束的牌桌。", "No tables finished yet."],
         "myFind": ["找个派对游戏", "Find a party game"],

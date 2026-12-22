@@ -78,7 +78,7 @@
           },
           "other": ["왼쪽으로 진행 ↻", "Play goes to the left ↻"]
         },
-        "facing": ["{0}: 마주한 것 +{1}. 드로 카드를 쌓거나 받으세요.", "{0} faces +{1}: stack a draw card, or take them."],
+        "facing": ["{0} 님, +{1}장이 쌓였어요. 드로 카드를 더 내거나 카드를 받으세요.", "{0}, +{1} cards have accumulated. Add a draw card or take the cards."],
         "challengeOpen": ["{0}: 네 장을 받거나, {1} 님의 와일드 드로 포에 도전하세요.", "{0}: take the four, or challenge {1}'s Wild Draw Four."],
         "drew": ["{0}: 한 장을 뽑았어요. 낼 수 있으면 뽑은 카드를 내고, 아니면 가지세요.", "{0} drew: play the card drawn if it goes, or keep it."],
         "stock": {
@@ -92,7 +92,7 @@
         "playWhy": ["색이나 숫자가 맞는 카드를 고르세요.", "Choose a card that matches the colour or the number."],
         "notThat": ["그 카드는 이 카드 위에 낼 수 없어요.", "That card does not go on this one."],
         "draw": ["뽑기", "Draw"],
-        "keep": ["가지기", "Keep it"],
+        "keep": ["패에 넣기", "Keep in hand"],
         "pass": ["패스", "Pass"],
         "take": ["{0}장 받기", "Take {0}"],
         "challenge": ["도전", "Challenge"],
@@ -112,7 +112,7 @@
         "one": ["Hitotsu!", "Hitotsu!"],
         "over": ["게임 끝", "Game over"],
         "won": ["승자: {0}", "{0} won."],
-        "again": ["같은 테이블로 다시 하기", "Play again, same table"],
+        "again": ["같은 멤버로 다시 하기", "Play again with the same players"],
         "scores": ["점수", "Scores"],
         "scoreWords": ["점수제, 합계에 먼저 도달하면 승리", "Points, first to the total wins"],
         "handWords": ["한 판: 먼저 다 내면 승리", "One hand: first out wins"],
@@ -240,9 +240,9 @@
         "undo": ["무르기", "Undo"],
         "double": ["더블", "Double"],
         "take": ["받기", "Take"],
-        "drop": ["포기", "Drop"],
+        "drop": ["거절", "Decline the double"],
         "noMove": ["둘 수 있는 수가 없어요: ‘완료’를 누르세요.", "No legal move: press Done."],
-        "chooseChecker": ["말을 눌러 움직이고, 갈 포인트를 누르세요.", "Tap a checker to move it, then the point it goes to."],
+        "chooseChecker": ["말을 고른 뒤 옮길 포인트를 누르세요.", "Choose a piece, then tap the point you want to move it to."],
         "moreToPlay": {
           "by": 0,
           "is": {
@@ -253,7 +253,7 @@
         "thinking": ["{0}: 생각 중…", "{0} is thinking…"],
         "over": ["매치 끝", "Match over"],
         "gameOver": ["게임 끝", "Game over"],
-        "again": ["같은 테이블로 다시 하기", "Play again, same table"],
+        "again": ["같은 멤버로 다시 하기", "Play again with the same players"],
         "kept": ["이 브라우저에 보관돼요. 나갔다가 돌아와도 그대로 있어요.", "Kept in this browser: leave and come back, and it is here."],
         "about": ["이 게임, 그 규칙과 계열에 대하여", "About this game, its rules and its family"],
         "soundOn": ["주사위 소리 켜짐", "Dice sound on"],
@@ -309,7 +309,7 @@
         "notIn": ["이번 전쟁에 불참", "not in this war"],
         "over": ["게임 끝", "Game over"],
         "won": ["승자: {0}", "{0} won."],
-        "again": ["같은 테이블로 다시 하기", "Play again, same table"],
+        "again": ["같은 멤버로 다시 하기", "Play again with the same players"],
         "soundOn": ["주사위 소리 켜짐", "Dice sound on"],
         "soundOff": ["주사위 소리 꺼짐", "Dice sound off"],
         "kept": ["이 브라우저에 보관돼요. 나갔다가 돌아와도 그대로 있어요.", "Kept in this browser: leave and come back, and it is here."],
@@ -335,8 +335,8 @@
         "noMove": ["움직일 수 있는 것이 없었어요.", "Nothing could move."],
         "moved": ["{0}: 말을 {1}만큼 움직였어요.", "{0} moved a pawn {1}."],
         "entered": ["{0}: 말 하나를 둥지에서 꺼냈어요.", "{0} brought a pawn out of the nest."],
-        "took": [" {0} 님의 말이 둥지로 돌아가고, 20을 움직일 수 있어요.", " {0}'s pawn goes back to the nest, and 20 to move."],
-        "home": [" 말 하나가 집에 도착했고, 10을 움직일 수 있어요.", " A pawn home, and 10 to move."],
+        "took": [" {0} 님의 말이 둥지로 돌아갔어요. 보너스로 20칸을 움직일 수 있어요.", " {0}’s piece went back to its nest. You may move 20 squares as a bonus."],
+        "home": [" 말 하나가 집에 도착했어요. 보너스로 10칸을 움직일 수 있어요.", " A piece reached home. You may move 10 squares as a bonus."],
         "thirdDouble": ["{0}: 세 번째 더블이 나와서, 선두 말이 둥지로 돌아가요.", "{0} threw a third double: their leading pawn goes back to the nest."],
         "home4": ["4개 중 {0}개 도착", "{0} of 4 home"],
         "about": ["파치시와 그 규칙에 대하여", "About Pachisi and its rules"]
@@ -431,12 +431,12 @@
           "other": ["승자: {0} — {1}.", "{0} wins: {1}."]
         },
         "finalNote": ["게임이 끝나서 모든 말이 공개돼요.", "Every piece is shown now the game is over."],
-        "again": ["같은 테이블로 다시 하기", "Play again, same table"],
+        "again": ["같은 멤버로 다시 하기", "Play again with the same players"],
         "boardLabel": ["{0} 판", "The {0} board"],
         "hiddenBoard": ["휴대폰을 넘기는 동안 판은 가려져 있어요.", "The board is covered while the phone is passed."],
         "chosen": ["{0} 선택됨", "{0} chosen"],
         "opponent": ["상대의 말", "Opponent piece"],
-        "empty": ["빈 칸", "empty"],
+        "empty": ["빈칸", "Empty square"],
         "lake": ["호수, 아무것도 들어갈 수 없음", "lake, nothing can enter"],
         "cell": ["{0}, {1}", "{0}, {1}"],
         "idleDetail": ["몇 분 동안 이 테이블에서 아무 움직임이 없었어요. 여기에는 시계가 없어서 게임은 그냥 기다려요.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
@@ -610,10 +610,10 @@
         "gaveUpText": {
           "by": 1,
           "is": {
-            "true": ["스토리 {0}: 풀리지 않은 채로 남았어요. 다시 도전할 수 있게 열려 있어요.", "Story {0} is left unsolved. It stays open to try again."],
-            "false": ["레벨 {0}: 풀리지 않은 채로 남았어요. 다시 도전할 수 있게 열려 있어요.", "Level {0} is left unsolved. It stays open to try again."]
+            "true": ["스토리 {0}를 끝내지 못했어요. 언제든 다시 도전할 수 있어요.", "You did not finish story {0}. Try again anytime."],
+            "false": ["레벨 {0}을 풀지 못했어요. 언제든 다시 도전할 수 있어요.", "You did not solve level {0}. Try again anytime."]
           },
-          "other": ["스토리 {0}: 풀리지 않은 채로 남았어요. 다시 도전할 수 있게 열려 있어요.", "Story {0} is left unsolved. It stays open to try again."]
+          "other": ["스토리 {0}를 끝내지 못했어요. 언제든 다시 도전할 수 있어요.", "You did not finish story {0}. Try again anytime."]
         },
         "next": ["다음 레벨 →", "Next level →"],
         "nextStory": ["다음 스토리 →", "Next story →"],

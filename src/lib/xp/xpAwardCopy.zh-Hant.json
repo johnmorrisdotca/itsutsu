@@ -3,8 +3,8 @@
     "joined": {
       "label": "加入",
       "blurb": "因為你來到這裡。一生只有一次。",
-      "sentence": "歡迎來到 Itsutsu。",
-      "back": "Joined. For being here at all. Once, ever.. Welcome to Itsutsu.",
+      "sentence": "歡迎來到 itsutsu。",
+      "back": "Joined. An award for being here at all, once ever. Welcome to itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dailyVisit": {
@@ -57,31 +57,31 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearHere": {
-      "label": "在 Itsutsu 滿一年",
+      "label": "在 itsutsu 滿一年",
       "blurb": "自你加入以來每滿一年，並在這裡玩滿一百局。",
-      "sentence": "又在 Itsutsu 過了一年。",
-      "back": "A year on Itsutsu. For every year since you joined, with a hundred games played here.. Another year on Itsutsu.",
+      "sentence": "在 itsutsu 又過了一年。",
+      "back": "Another year. An award for each anniversary after you have played at least a hundred games here. Another year at itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearsHere5": {
-      "label": "在 Itsutsu 滿五年",
+      "label": "在 itsutsu 滿五年",
       "blurb": "自你加入滿五年，並在這裡玩滿一百局。僅一次。",
-      "sentence": "在 Itsutsu 滿五年。",
-      "back": "Five years on Itsutsu. For five years since you joined, with a hundred games played here. Once.. Five years on Itsutsu.",
+      "sentence": "在 itsutsu 滿五年。",
+      "back": "Five years. An award for reaching five years since joining and playing at least a hundred games here, once. Five years at itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearsHere10": {
-      "label": "在 Itsutsu 滿十年",
+      "label": "在 itsutsu 滿十年",
       "blurb": "自你加入滿十年，並在這裡玩滿一百局。僅一次。",
-      "sentence": "在 Itsutsu 滿十年。",
-      "back": "Ten years on Itsutsu. For ten years since you joined, with a hundred games played here. Once.. Ten years on Itsutsu.",
+      "sentence": "在 itsutsu 滿十年。",
+      "back": "Ten years. An award for reaching ten years since joining and playing at least a hundred games here, once. Ten years at itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstGameEver": {
       "label": "你的第一局",
       "blurb": "因為完成你在這裡的第一局。",
-      "sentence": "你在 Itsutsu 的第一局。",
-      "back": "Your first game. For finishing your very first game here.. Your first game on Itsutsu.",
+      "sentence": "你在 itsutsu 的第一局。",
+      "back": "First game. An award for finishing your first game here. Your first game at itsutsu.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "gameFinished": {
@@ -93,9 +93,9 @@
     },
     "gameWon": {
       "label": "贏得對局",
-      "blurb": "因為贏了一局，加在完成它所得的之上。",
+      "blurb": "除了下完一局的獎勵，獲勝還能再得這一筆。",
       "sentence": "贏了一局。",
-      "back": "Game won. For winning one, on top of what finishing it paid.. A game won.",
+      "back": "Game won. An extra award for winning, on top of the award for finishing. Won a game.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wonVsPerson": {
@@ -115,8 +115,8 @@
     "revengeWin": {
       "label": "扭轉局勢",
       "blurb": "因為在對方曾擊敗你的遊戲中擊敗了他。每個對手只有一次。",
-      "sentence": "你扭轉了那一局。",
-      "back": "Turned it around. For beating somebody at a game they had beaten you at. Once per rivalry.. You turned that one around.",
+      "sentence": "你在同一款遊戲扳回一勝。",
+      "back": "Turned it around. For beating someone at a game in which they previously beat you. Once per rivalry. You won one back in the same game.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longGame": {
@@ -198,9 +198,9 @@
     },
     "everyFamilyPlayed": {
       "label": "玩遍每個類別",
-      "blurb": "因為玩過全部 {families} 個類別中的遊戲。",
+      "blurb": "{families} 個類別，每類至少玩過一款遊戲。",
       "sentence": "玩遍全部 {families} 個類別。",
-      "back": "Every family played. For playing a game from all {families} families.. All {families} families played.",
+      "back": "Every family played. For playing at least one game in each of the {families} families. All {families} families played.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyVariantPlayed": {
@@ -233,9 +233,9 @@
     },
     "raceWon": {
       "label": "競賽獲勝",
-      "blurb": "因為兩個人競賽同一個謎題時，更快解出正確答案。",
+      "blurb": "和另一位玩家解同一題時，先解出正確答案。",
       "sentence": "你贏了競賽。",
-      "back": "Race won. For the faster correct solve when two people race one puzzle.. You won the race.",
+      "back": "Race won. You gave the correct solution first when two players raced the same puzzle. You won the race.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins10": {
@@ -311,8 +311,8 @@
     "losses1000": {
       "label": "毅力傳奇",
       "blurb": "因為在一個遊戲輸了一千局。一位毅力的傳奇。",
-      "sentence": "在這個遊戲輸了一千局。一位毅力的傳奇。",
-      "back": "Legend of Grit. For a thousand losses at one game. A legend of grit.. A thousand losses at this game. A legend of grit.",
+      "sentence": "在這款遊戲輸了一千局，還是繼續玩。毅力傳奇。",
+      "back": "Legend of Grit. For losing a thousand games at one game. A legend of grit. You lost a thousand games at this game and still keep playing. A legend of grit.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "draws10": {
@@ -338,9 +338,9 @@
     },
     "cleanSweep": {
       "label": "一掃而空",
-      "blurb": "因為一整天滿載，沒有任何對局等著你走，而且那天有走棋。",
+      "blurb": "對局數一整天都維持在上限，當天也下過棋，而且沒有任何對局在等你下。",
       "sentence": "一掃而空：沒有任何對局在等你。",
-      "back": "Clean Sweep. For a day at a full board with nothing left waiting on your move, and moves made that day.. A clean sweep: nothing left waiting on you.",
+      "back": "Clean Sweep. A day spent with a full board, having made moves and with no games left waiting for your move. A clean sweep: nothing left waiting on you.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo7": {
@@ -401,16 +401,16 @@
     },
     "gradeBeaten": {
       "label": "擊敗一個級別",
-      "blurb": "因為首次擊敗五個電腦級別之一。",
+      "blurb": "首次擊敗五個等級中的一位電腦對手。",
       "sentence": "擊敗了一個電腦級別。",
-      "back": "A grade beaten. For your first win against one of the five computer grades.. A computer grade beaten.",
+      "back": "Beat a bot tier. For first defeating one of the five computer opponent levels. You beat a computer opponent level.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyGradeBeaten": {
       "label": "擊敗每個級別",
-      "blurb": "因為擊敗全部五個電腦級別。這裡最難的一般目標。",
+      "blurb": "五個等級的電腦對手都擊敗過。這是本站最難達成的全站目標。",
       "sentence": "五個級別全部擊敗。",
-      "back": "Every grade beaten. For beating all five computer grades. The hardest ordinary goal here.. All five grades beaten.",
+      "back": "Beat all five bot tiers. For defeating all five levels of computer opponents, the hardest general goal here. All five tiers beaten.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "specialistBeaten": {
@@ -457,9 +457,9 @@
     },
     "forkPlayed": {
       "label": "分支",
-      "blurb": "因為從一局已結束的對局中途繼續下一個局面。",
+      "blurb": "從已結束對局的某個局面另開一局並接著下。",
       "sentence": "繼續下了一個局面。",
-      "back": "A fork. For playing a position on from the middle of a finished game.. A position played on.",
+      "back": "Branched game. For starting a new game from a position in a finished game and playing on. You continued a position.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "timeGiven": {
@@ -515,14 +515,14 @@
   "importedVolumes": {
     "importedGames": {
       "label": "在別處玩過的對局",
-      "blurb": "依這裡保存的紀錄，為在另一個網站完成的對局所給的經驗值。",
-      "back": "Games played elsewhere. Experience given for games finished on another site, from the record kept of them here.",
+      "blurb": "依本站保存的紀錄，補發你在其他網站完成對局的經驗值。",
+      "back": "Games played elsewhere. XP awarded for games completed on another site, based on the records preserved here.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "importedWins": {
       "label": "在別處贏的對局",
-      "blurb": "為在另一個網站贏得的對局所給的經驗值，加在完成它們所得的之上。",
-      "back": "Games won elsewhere. Experience given for games won on another site, on top of what finishing them paid.",
+      "blurb": "依站外勝場補發的經驗值，另計在完成對局的獎勵之上。",
+      "back": "Games won elsewhere. XP for games won on other sites, in addition to the awards for finishing them.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "importedTournamentGames": {

@@ -3,12 +3,12 @@
     "tables": {
       "partyScreen": {
         "title": ["同機輪流玩", "Pass and play"],
-        "resume": ["繼續同機輪流玩的對局", "Continue the pass-and-play game"],
+        "resume": ["繼續同機對局", "Continue the same-device game."],
         "howMany": ["有幾個人玩？", "How many are playing?"],
         "names": ["名字（選填）", "Names, if you like"],
         "start": ["開始", "Start"],
-        "again": ["再玩一局，同一桌", "Play again, same table"],
-        "pick": ["點一顆你的棋子，再點它要去的位置。跳躍可以連續：點選上一次跳躍落下的位置。", "Tap one of your pieces, then where it should go. A jump can chain: tap where the last jump lands."],
+        "again": ["原班人馬再玩一局", "Play again with the same players."],
+        "pick": ["先點自己的棋子，再點目的地。如果連跳，請點最後一跳的落點。", "Tap your piece, then tap its destination. For consecutive jumps, tap the landing point of the final jump."],
         "stuck": ["沒有人能走了。對局結束，沒有贏家。", "Nobody can move. The game is over with no winner."],
         "kept": ["保存在這個瀏覽器中：離開再回來，它還在。", "Kept in this browser: leave and come back, and it is here."],
         "card": ["這台裝置上的同機輪流玩", "Pass and play on this device"],
@@ -18,9 +18,9 @@
       "raceCopy": {
         "chineseCheckers": {
           "offer": ["同機輪流玩：這台裝置上 2–6 位玩家", "Pass and play: 2–6 players on this device"],
-          "lead": ["中國跳棋，適合兩人、三人、四人或六人圍著一支手機或平板玩。輪到你就下，然後傳給下一位——也可以選擇「多台裝置」，各人用自己的裝置玩。這裡不計積分。", "Chinese Checkers for two, three, four or six people round one phone or tablet. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
+          "lead": ["跳棋適合兩人、三人、四人或六人共用手機或平板玩。下完就把裝置傳給下一位。也可以選「多台裝置」，各用自己的裝置玩。這裡不計積分。", "Chinese checkers is for two, three, four or six people sharing a phone or tablet. Pass the device to the next player after your turn. You can also choose “Several devices” to play on your own devices. Games here are unrated."],
           "farCamp": ["對面的尖角", "the far point"],
-          "about": ["關於中國跳棋、它的規則，以及計入積分的雙人對局", "About Chinese Checkers, its rules and its rated game for two"]
+          "about": ["跳棋介紹、規則與計分雙人對局", "About Chinese checkers, its rules and rated two-player games."]
         },
         "halma": {
           "offer": ["同機輪流玩：這台裝置上 2 或 4 位玩家", "Pass and play: 2 or 4 players on this device"],
@@ -75,7 +75,7 @@
           "other": ["{0} 格", "{0} boxes"]
         },
         "drawn": ["已畫 {0} / {1} 條線。", "{0} of {1} lines drawn."],
-        "play": ["玩 →", "Play →"],
+        "play": ["開始玩 →", "Start playing →"],
         "about": ["關於點格棋及其規則", "About Dots and Boxes and its rules"]
       },
       "ghost": {
@@ -91,7 +91,7 @@
           }
         },
         "table": ["玩家", "Players"],
-        "loading": ["正在取得單字表⋯⋯", "Fetching the word list…"],
+        "loading": ["正在載入單字表……", "Loading the word list…"],
         "failed": ["無法取得單字表。請檢查網路連線，然後重新載入頁面。", "The word list could not be fetched. Check the connection, then reload the page."],
         "pick": ["點一個字母，再選「加在前面」或「加在後面」——或提出挑戰。", "Tap a letter, then Add before or Add after — or challenge."],
         "pickJapanese": ["點一個假名，再選「加在前面」或「加在後面」——或提出挑戰。が 當作 か 來下，ゃ 當作 や 來下。", "Tap a kana, then Add before or Add after — or challenge. が is played as か, ゃ as や."],
@@ -134,7 +134,7 @@
           "example": {
             "by": 0,
             "is": {
-              "null": ["單字表也說不出來。", "Nor could the word list."]
+              "null": ["單字表裡也找不到。", "The word list has no match either."]
             },
             "other": ["單字表裡有 {0}。", "The list had {0}."]
           }
@@ -143,7 +143,7 @@
         "isOut": ["{0} 出局了。", "{0} is out."],
         "turn": [" 的回合", "’s turn"],
         "answering": [" 必須說出一個單字", " must name a word"],
-        "wins": ["{0} 獲勝：最後留下的玩家。", "{0} wins: the last player left."],
+        "wins": ["{0} 留到最後，獲勝！", "{0} is the last player left and wins!"],
         "rounds": {
           "by": 0,
           "is": {
@@ -159,16 +159,16 @@
           },
           "other": ["{0}：{1}", "{0}: {1}"]
         },
-        "play": ["玩 →", "Play →"],
+        "play": ["開始玩 →", "Start playing →"],
         "about": ["關於 Superghost 及其規則", "About Superghost and its rules"]
       },
       "mancala": {
-        "lead": ["曼卡拉，兩人傳著一支手機或平板玩：預設是 Kalah，或選 Oware。輪到你就下，然後傳給下一位——也可以選擇「多台裝置」，各人用自己的裝置玩。這裡不計積分。", "Mancala for two, passed across one phone or tablet: Kalah, the default, or Oware. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
+        "lead": ["播棋適合兩人共用一支手機或平板。預設是 Kalah，也能選 Oware。下完就把裝置傳給對方。也可以選「多台裝置」，各用自己的裝置玩。這裡不計積分。", "Mancala is for two players sharing a phone or tablet. Kalah is the default, and you can also select Oware. Pass the device to the other player when done. You can also choose “Several devices” to use your own devices. Games here are unrated."],
         "rules": ["哪種規則？", "Which rules?"],
         "names": ["名字（選填）", "Names, if you like"],
         "ruleLine": {
-          "kalah": ["播種到你的得分洞。最後一顆落在得分洞：再播一次。最後一顆落在空洞：吃掉對面。", "Sow into your store. Last seed home: sow again. Last in an empty pit: capture across."],
-          "oware": ["得分洞只存放吃到的子。在對方那邊湊成 2 或 3 顆：就全部吃掉。先到 25 顆者獲勝。", "Stores keep captures only. Make 2 or 3 on their side: take them. 25 wins."]
+          "kalah": ["可以播進自己的得分洞。最後一顆落在自己的得分洞就再播一次；落在自己這排的空洞，就能吃掉正對面洞裡的種子。", "Sow into your own store. If the last seed lands in your store, sow again. If it lands in an empty pit on your side, you can capture the seeds directly opposite it."],
+          "oware": ["得分洞只放吃到的種子。最後一顆讓對手的小洞剛好有 2 或 3 顆種子，就能吃掉它們。先拿到 25 顆的人獲勝。", "Stores hold only captured seeds. If the last seed brings an opposing pit to exactly 2 or 3 seeds, capture them. First to 25 seeds wins."]
         },
         "tap": ["點選一個你的小洞（圈有你的顏色），把裡面的種子播出去。", "Tap one of your pits, ringed in your colour, to sow its seeds."],
         "feed": ["{0} 沒有種子：如果可以，你必須播到他們那一排。", "{0} has no seeds: you must sow into their row if you can."],
@@ -197,9 +197,9 @@
           "repeated": ["同一個局面第三次出現，所以雙方各自拿走自己這邊的種子。", "The same position came round a third time, so each player took the seeds on their side."]
         },
         "store": ["得分洞", "store"],
-        "taken": ["已吃", "taken"],
-        "play": ["玩 →", "Play →"],
-        "about": ["關於曼卡拉及其規則", "About Mancala and its rules"]
+        "taken": ["已吃種子", "Seeds captured."],
+        "play": ["開始玩 →", "Start playing →"],
+        "about": ["播棋介紹與規則", "About Mancala and its rules."]
       },
       "train": {
         "lead": ["墨西哥火車，適合兩到八人圍著一支手機或平板玩，任何座位都可以放電腦。手牌是機密：輪到下一位時，桌面會把你的牌蓋住。這裡不計積分，也不保存在這個瀏覽器以外的地方。", "Mexican Train for two to eight round one phone or tablet, with a computer in any seat you like. Hands are secret: the table covers yours between turns. Nothing here is rated or kept anywhere but this browser."],
@@ -213,10 +213,10 @@
         "seats": ["玩家", "Players"],
         "computer": ["電腦", "Computer"],
         "computerHelp": ["由電腦操作這個座位", "A computer plays this seat"],
-        "house": ["家規", "House rules"],
+        "house": ["自訂規則", "House rules."],
         "lengthLabel": ["輪數", "Rounds"],
         "lengths": {
-          "full": ["每一輪", "Every round"],
+          "full": ["完整", "Full."],
           "short": ["短局", "A short game"]
         },
         "lengthLine": {
@@ -235,7 +235,7 @@
         "mexicanLabel": ["墨西哥火車", "Mexican Train"],
         "mexican": {
           "any": ["一開始就開放", "Open from the start"],
-          "ownFirst": ["自己的火車之後", "After your own"]
+          "ownFirst": ["開出自己的火車後", "After starting your train."]
         },
         "mexicanLine": {
           "any": ["任何人隨時都可以放牌上去。", "Anybody may lay on it at any time."],
@@ -255,7 +255,7 @@
         },
         "more": ["+{0}", "+{0}"],
         "pass": ["把裝置傳給 {0}", "Pass the device to {0}"],
-        "passNote": ["在他們說是自己之前，他們的骨牌都會隱藏。", "Their tiles are hidden until they say it is them."],
+        "passNote": ["等對方確認接手，才會顯示骨牌。", "The tiles are shown only after the next player confirms they have the device."],
         "iAm": ["我是 {0}", "I’m {0}"],
         "hide": ["隱藏我的骨牌", "Hide my tiles"],
         "yourTiles": ["{0} 的骨牌", "{0}’s tiles"],
@@ -268,10 +268,10 @@
         "mustPass": {
           "by": 0,
           "is": {
-            "true": ["抽到的骨牌放不上去：請不出，你的標記會亮出。", "The tile drawn will not go: pass, and your marker goes out."],
-            "false": ["沒有可放的，也沒有可抽的：請不出，你的標記會亮出。", "Nothing to lay and nothing to draw: pass, and your marker goes out."]
+            "true": ["抽到的骨牌無處可放。請跳過，並亮出你的標記。", "The drawn tile has nowhere to go. Pass and reveal your marker."],
+            "false": ["沒有骨牌可放，也無牌可抽。請跳過，並亮出你的標記。", "You cannot place or draw a tile. Pass and reveal your marker."]
           },
-          "other": ["抽到的骨牌放不上去：請不出，你的標記會亮出。", "The tile drawn will not go: pass, and your marker goes out."]
+          "other": ["抽到的骨牌無處可放。請跳過，並亮出你的標記。", "The drawn tile has nowhere to go. Pass and reveal your marker."]
         },
         "cover": ["{1} 上的雙牌 {0} 必須先蓋住。", "The double {0} on {1} must be covered first."],
         "thinking": ["{0} 思考中⋯⋯", "{0} is thinking…"],
@@ -296,14 +296,14 @@
         "wins": ["{0} 以最低總分獲勝。", "{0} wins with the lowest total."],
         "share": ["{0} 以最低總分並列獲勝。", "{0} share the win with the lowest total."],
         "their": ["{0} 的火車", "{0}’s train"],
-        "play": ["玩 →", "Play →"],
+        "play": ["開始玩 →", "Start playing →"],
         "about": ["關於墨西哥火車及其規則", "About Mexican Train and its rules"]
       },
       "pairGo": {
-        "title": ["雙人圍棋", "Pair Go"],
-        "offer": ["雙人圍棋：這台裝置上兩隊各兩人", "Pair Go: two teams of two on this device"],
-        "resume": ["繼續雙人圍棋對局", "Continue the Pair Go game"],
-        "lead": ["四人圍棋：兩隊各兩人，黑方與白方，圍著一支手機或平板玩。輪流順序是——黑方第一位、白方第一位、黑方第二位、白方第二位——搭檔之間不可交談。也可以選擇「多台裝置」，各人用自己的裝置玩，任何座位都可以放本站的圍棋程式。這裡不計積分。", "Go for four: two teams of two, Black and White, round one phone or tablet. The turns go round the table — Black's first player, White's first, Black's second, White's second — and partners may not talk. Or choose Several devices, and each plays on their own, with the site's Go programs in any seat you like. Nothing here is rated."],
+        "title": ["雙打圍棋", "Pair Go."],
+        "offer": ["雙打圍棋：兩隊各兩人，共用一台裝置", "Pair Go: two teams of two sharing one device."],
+        "resume": ["繼續雙打圍棋", "Continue Pair Go."],
+        "lead": ["雙打圍棋由兩隊各兩人共用手機或平板。黑白雙方依序由第一位、第二位輪流下棋，搭檔之間不能交談。也可以選「多台裝置」，各用自己的裝置玩。任何座位都可以由本站的圍棋程式代打。這裡不計積分。", "Pair Go is played by two teams of two sharing a phone or tablet. Black and White alternate, with each side's first and second players taking turns in order. Partners cannot talk. You can also choose “Several devices” to use your own devices. The site's Go program can play any seat. Games here are unrated."],
         "teams": ["兩隊", "The two teams"],
         "seatLabel": {
           "by": 1,
@@ -320,14 +320,14 @@
         "resign": ["認輸", "Resign"],
         "confirmResign": ["要替 {0} 認輸嗎？另一隊會獲勝。", "Resign for {0}? The other team wins."],
         "resignYes": ["是，認輸", "Yes, resign"],
-        "again": ["再玩一局，同一批隊伍", "Play again, same teams"],
+        "again": ["原隊伍再下一局", "Play again with the same teams."],
         "noTalking": ["搭檔輪流下棋，不可交談。", "Partners play in turn and may not talk."],
-        "passed": ["{0} 虛手了。現在若再有一次虛手，對局就結束，並開始計算棋盤。", "{0} passed. Another pass now ends the game, and the board is counted."],
-        "counted": ["連續兩次虛手：開始計算棋盤，包含棋子與圍起來的地盤。", "Two passes in a row: the board is counted, stones and walled-in ground."],
+        "passed": ["{0} 下了虛手。下一手如果也是虛手，就結束對局並開始數子。", "{0} passed. If the next move is also a pass, end the game and start counting."],
+        "counted": ["連續兩手都是虛手，開始數子。棋子和圍出的地盤都算。", "Two consecutive passes, so start counting. Both stones and enclosed territory count."],
         "kept": ["保存在這個瀏覽器中：離開再回來，它還在。", "Kept in this browser: leave and come back, and it is here."],
-        "idleDetail": ["已有幾分鐘沒有動靜。雙人圍棋沒有棋鐘，所以沒有任何損失。", "Nothing has moved for a couple of minutes. Pair Go has no clock, so nothing is lost."],
-        "away": ["雙人圍棋對局保存在這個瀏覽器中；等這一桌準備好，隨時可以回來繼續。", "The Pair Go game is kept in this browser; come back to it whenever the table is ready."],
-        "card": ["這台裝置上的雙人圍棋", "Pair Go on this device"],
+        "idleDetail": ["已閒置幾分鐘。雙打圍棋沒有棋鐘，隨時都能繼續下。", "Idle for a few minutes. Pair Go has no clock, and you can continue any time."],
+        "away": ["雙打圍棋的進度會存在這個瀏覽器。等大家準備好，就能回來繼續下。", "Pair Go progress is saved in this browser. When everyone is ready, come back and continue."],
+        "card": ["這台裝置上的雙打圍棋", "Pair Go on this device."],
         "about": ["關於圍棋、它的規則，以及計入積分的雙人對局 →", "About Go, its rules and its rated game for two →"]
       },
       "blocks": {
@@ -351,7 +351,7 @@
           "noCorner": ["它必須以角對角的方式碰到你自己的某個棋塊。", "It must touch one of your own pieces corner to corner."]
         },
         "out": ["出局", "Out"],
-        "sittingOut": ["在剩下的對局中一直虛手，因為沒有放得下的棋塊：{0}。", "Passing for the rest of the game, with no piece that fits: {0}."],
+        "sittingOut": ["已無棋塊可放，剩餘回合都會跳過：{0}。", "No pieces can be placed, so all remaining turns are skipped: {0}."],
         "squares": {
           "by": 0,
           "is": {
@@ -363,7 +363,7 @@
         "won": ["{0} 獲勝，覆蓋了 {1} 格。", "{0} wins, with {1} squares covered."],
         "shared": ["{0} 並列獲勝，各覆蓋 {1} 格。", "{0} share the win, with {1} squares each."],
         "ended": ["沒有人能再放棋塊：對局結束，開始計算格數。", "Nobody can lay another piece: the game is over, and the squares are counted."],
-        "again": ["再玩一局，同一桌", "Play again, same table"],
+        "again": ["原班人馬再玩一局", "Play again with the same players."],
         "kept": ["保存在這個瀏覽器中：離開再回來，它還在。", "Kept in this browser: leave and come back, and it is here."],
         "idleDetail": ["這一桌已有幾分鐘沒有放下任何東西。這裡沒有計時，對局只會等待。", "Nothing has been laid at this table for a couple of minutes. There is no timer here; the game just waits."],
         "idleKept": ["這一局保存在這個瀏覽器中。你回來時它還在。", "This game is kept in this browser. It will be here when you come back."],
@@ -373,7 +373,7 @@
       "kept": {
         "title": ["來自你的紀錄", "From your history"],
         "going": ["仍在進行中。請在這台裝置上，從你離開的地方繼續。", "Still going. Carry on with it on this device, where you left it."],
-        "over": ["已結束。請在這台裝置上開啟，查看這一桌結束時的樣子。", "Finished. Open it on this device to see the table as it ended."],
+        "over": ["這局已結束。請在這台裝置上開啟，查看最後的局面。", "This game is over. Open it on this device to see the final position."],
         "left": ["尚未結束就先擱置了。請在這台裝置上開啟，從停下來的地方繼續。", "Set aside before it ended. Open it on this device to carry on from where it stopped."],
         "carryOn": ["在這裡繼續", "Carry on here"],
         "look": ["開啟已結束的對局", "Open the finished game"],
@@ -385,7 +385,7 @@
         "theirs": {
           "title": ["來自玩家的紀錄", "From a player's history"],
           "whose": ["保存在以下玩家的紀錄中", "Kept in the history of"],
-          "lead": ["在他們的裝置上玩，並保存在他們的紀錄裡。誰坐在哪裡，以及如何結束。", "Played on their device and kept in their history. Who sat where, and how it ended."],
+          "lead": ["這是在玩家自己的裝置上進行並存入紀錄的對局。你可以查看每個座位是誰，以及對局結果。", "This game was played on the players' own device and saved in their history. You can see who sat in each seat and how it ended."],
           "back": ["他們的對局", "Their games"]
         }
       },
@@ -406,7 +406,7 @@
         "thinking": ["{0} 思考中⋯⋯", "{0} is thinking…"],
         "over": ["遊戲結束", "Game over"],
         "won": ["{0} 獲勝。", "{0} won."],
-        "again": ["再玩一局，同一桌", "Play again, same table"],
+        "again": ["原班人馬再玩一局", "Play again with the same players."],
         "keepTurning": ["繼續翻牌", "Keep turning"],
         "stopTurning": ["停止翻牌", "Stop turning"],
         "soundOn": ["牌的聲音已開啟", "Card sound on"],
@@ -421,7 +421,7 @@
         "computerTag": ["電腦", "computer"],
         "scores": ["得分", "Scores"],
         "lead": ["{0}，適合圍著一支手機或平板玩：每個座位可以是真人或電腦。這裡不計積分，也不保存在這個瀏覽器以外的地方。", "{0} round one phone or tablet: a person or a computer in every seat. Nothing here is rated or kept anywhere but this browser."],
-        "play": ["玩 →", "Play →"],
+        "play": ["開始玩 →", "Start playing →"],
         "card": ["這台裝置上的牌類遊戲", "Cards on this device"],
         "about": ["關於 {0}、它的規則及其所屬類別", "About {0}, its rules and the category it belongs to"],
         "idleDetail": ["這一桌已有幾分鐘沒有動靜。這裡沒有計時，對局只會等待。", "Nothing has moved at this table for a couple of minutes. There is no timer here; the game just waits."],
@@ -459,19 +459,19 @@
         "tenkaLead": ["Tenka，適合兩到六人圍著一支手機或平板玩：一次占領一塊領地、拿下全世界，再傳給下一位——也可以選擇「多台裝置」，各人用自己的裝置玩。這裡不計積分。", "Tenka for two to six people round one phone or tablet: take the world a territory at a time, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
         "trainLead": ["墨西哥火車，適合兩到八人圍著一支手機或平板玩，任何座位都可以放電腦。手牌是機密：輪到下一位時，桌面會把你的牌蓋住。也可以選擇「多台裝置」，各人用自己的裝置玩，只看得到自己的骨牌。這裡不計積分。", "Mexican Train for two to eight round one phone or tablet, with a computer in any seat you like. Hands are secret: the table covers yours between turns. Or choose Several devices, and each plays on their own, seeing only their own tiles. Nothing here is rated."],
         "title": ["線上牌桌", "Online table"],
-        "lead": ["每位玩家用自己的裝置。只有輪到的座位能動，其他人會看到它送過來。", "Each player on their own device. Only the seat whose turn it is can move; everybody else sees it arrive."],
+        "lead": ["每位玩家都用自己的裝置。只有輪到的人能出牌或行動，其他玩家也會看到結果。", "Each player uses their own device. Only the player whose turn it is can play a card or take an action, and everyone else sees the result."],
         "seatsHeading": ["玩家", "Players"],
         "yours": ["（你）", "(you)"],
         "openSeat": ["空位", "Open seat"],
-        "openNote": ["等人打開它的連結。", "Waiting for somebody to open its link."],
+        "openNote": ["等候玩家開啟邀請連結。", "Waiting for a player to open the invitation link."],
         "computerSeat": ["電腦", "Computer"],
         "yourTurn": ["輪到你了。", "Your turn."],
         "waitingOn": ["等待 {0}。", "Waiting on {0}."],
-        "waitingOpen": ["等人坐進空位。", "Waiting for somebody to take the open seat."],
+        "waitingOpen": ["等候玩家入座。", "Waiting for a player to take a seat."],
         "sending": ["傳送中⋯⋯", "Sending…"],
         "computerThinking": ["{0} 正在這個瀏覽器中思考⋯⋯", "{0} is thinking, in this browser…"],
-        "sendLink": ["把這個連結傳給你想邀請坐進空位的人。誰登入後打開它，就會坐進去。", "Send this link to whoever you want to invite into the open seat. Whoever opens it, signed in, takes it."],
-        "linkMessage": ["來坐我的 {0} 牌桌：{1}", "Sit at my table of {0}: {1}"],
+        "sendLink": ["把連結傳給你想邀請的人。對方登入後開啟連結，就能入座。", "Send the link to the person you want to invite. They can take the seat by opening it after signing in."],
+        "linkMessage": ["來跟我玩 {0}：{1}", "Come play {0} with me: {1}"],
         "leave": ["離開牌桌", "Leave the table"],
         "leaveConfirm": ["要離開嗎？你的座位會讓給別人。", "Leave? Your seat opens for somebody else."],
         "leaveYes": ["是，離開", "Yes, leave"],
@@ -488,7 +488,7 @@
         },
         "idleDetail": ["輪到你了，而且已有幾分鐘沒有動靜。這張牌桌沒有計時；它只會等你。", "It is your turn and nothing has happened for a couple of minutes. There is no timer at this table; it just waits for you."],
         "idleKept": ["這張牌桌保存在本站上。你隨時回來，它都在「我的對局」中。", "This table is kept on the site. It is on My games whenever you come back."],
-        "paused": ["沒有動靜時，已停止檢查新的走法。點一下任何地方即可再次檢查。", "Stopped checking for new moves while nothing was happening. Tap anywhere to check again."],
+        "paused": ["閒置了一段時間，已暫停更新對局。點一下畫面任一處即可重新檢查。", "The game has been idle for a while, so updates are paused. Tap anywhere on the screen to check again."],
         "full": ["在你打開連結之前，那個座位已被別人坐走了。", "That seat was taken before you opened its link."],
         "over": ["那張牌桌已結束。", "That table is over."],
         "refused": ["你無法坐進那個座位：", "You could not take that seat:"],
@@ -499,7 +499,7 @@
         "myFinishedHint": ["你坐過的最新二十張派對牌桌。", "The newest twenty party tables you sat at."],
         "myYourMove": ["輪到你", "Your move"],
         "myTheirMove": ["輪到 {0}", "{0}’s move"],
-        "myOpen": ["等待空位", "Waiting for the open seat"],
+        "myOpen": ["等候玩家入座", "Waiting for a player to take a seat."],
         "myNone": ["沒有線上牌桌。", "No online tables."],
         "myNoneFinished": ["還沒有已結束的牌桌。", "No tables finished yet."],
         "myFind": ["找一個派對遊戲", "Find a party game"],
@@ -509,7 +509,7 @@
         "result": {
           "won": ["你獲勝了。", "You won."],
           "shared": ["你和別人並列獲勝。", "You shared the win."],
-          "lost": ["別人獲勝了。", "Somebody else won."],
+          "lost": ["你落敗了。", "You lost."],
           "ended": ["已結束，沒有人獲勝。", "Ended, nobody won."]
         }
       }

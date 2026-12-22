@@ -12,10 +12,10 @@
       "label": "프로",
       "tagline": ["흑의 두 번째 돌은 중앙 5×5 밖에 놓아야 해요.", "Black's second stone must leave the central 5×5."],
       "rules": [
-        ["흑은 중앙점인 tengen에서 시작해요.", "Black opens at tengen, the centre point."],
+        ["흑은 판 한가운데의 천원에서 시작해요.", "Black starts at tengen in the center of the board."],
         ["백의 첫 돌은 어디에든 놓을 수 있어요.", "White's first stone may go anywhere."],
         ["흑의 두 번째 돌, 즉 세 번째 수는 중앙 5×5 정사각형 밖에 놓아야 해요.", "Black's second stone, move three, must land outside the central 5×5 square."],
-        ["그 뒤로는 제한이 없어요. 잡기 게임의 토너먼트 규칙도 이거예요.", "After that the game is unrestricted. This is also the tournament rule in the capture game."]
+        ["그 뒤에는 제한이 없어요. 따내기 게임의 대회 규칙도 같아요.", "There are no restrictions after that. Capture games use the same rule in tournaments."]
       ],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
@@ -23,7 +23,7 @@
       "label": "롱 프로",
       "tagline": ["흑의 두 번째 돌은 중앙 7×7 밖에 놓아야 해요.", "Black's second stone must leave the central 7×7."],
       "rules": [
-        ["흑은 tengen에서 시작해요.", "Black opens at tengen."],
+        ["흑은 천원에서 시작해요.", "Black starts at tengen."],
         ["백의 첫 돌은 어디에든 놓을 수 있어요.", "White's first stone may go anywhere."],
         ["흑의 두 번째 돌, 즉 세 번째 수는 중앙 7×7 정사각형 밖에 놓아야 해요.", "Black's second stone, move three, must land outside the central 7×7 square."],
         ["선수에게는 프로보다 더 엄격한 핸디캡이에요.", "A stiffer handicap than Pro for the first player."]
@@ -55,7 +55,7 @@
       "label": "RIF",
       "tagline": ["고전적인 렌주 오프닝이에요. 중앙, 3×3, 5×5 순서이고, 그다음 백이 스왑할 수 있어요.", "The classic renju opening: centre, 3×3, 5×5, then white may swap."],
       "rules": [
-        ["흑은 tengen에서 시작해요.", "Black opens at tengen."],
+        ["흑은 천원에서 시작해요.", "Black starts at tengen."],
         ["백의 첫 돌은 그 돌에 맞닿게, 중앙 3×3 안에 놓아야 해요.", "White's first stone must touch it, inside the central 3×3."],
         ["흑의 두 번째 돌은 중앙 5×5 안에 놓아야 해요.", "Black's second stone must land inside the central 5×5."],
         ["그다음 백은 백을 유지할지 흑을 가져올지 골라요. 전체 토너먼트 규칙에는 흑이 다섯 번째 수 두 가지를 제시하고 백이 그중 하나를 거부하는 단계도 있어요. 그 단계는 여기서 적용하지 않아요.", "White then chooses to keep white or take black. The full tournament rule also has black offer two fifth moves for white to reject one; that step is not enforced here."]
@@ -66,7 +66,7 @@
       "label": "Sakata",
       "tagline": ["RIF의 시작과 스왑은 같고, 그다음 다섯 번째 돌은 7×7 안에 있어야 해요.", "The RIF start and swap; then the fifth stone stays inside the 7×7."],
       "rules": [
-        ["흑은 tengen에서 시작하고, 백의 첫 돌은 3×3 안에서 그 돌에 맞닿고, 흑의 두 번째 돌은 5×5 안에 놓여요.", "Black opens at tengen, white's first stone touches it inside the 3×3, and black's second lands inside the 5×5."],
+        ["흑은 천원에서 시작해요. 백의 첫 돌은 중앙 3×3 안에서 첫 흑돌 바로 옆에 놓고, 흑의 두 번째 돌은 중앙 5×5 안에 놓아요.", "Black starts at tengen. White’s first stone goes adjacent to Black’s first stone within the central 3×3, and Black’s second stone goes within the central 5×5."],
         ["그다음 백은 백을 유지할지 흑을 가져올지 골라요.", "White then chooses to keep white or take black."],
         ["백의 두 번째 돌, 즉 네 번째 수는 어디에든 놓을 수 있어요.", "White's second stone, move four, may go anywhere."],
         ["흑의 세 번째 돌, 즉 다섯 번째 수는 중앙 7×7 안에 놓아야 해요. 다섯 번째 수는 하나뿐이고 여러 개 중에서 고르는 것이 아니에요. 이것이 Sakata를 RIF 규칙과 구별해 줘요.", "Black's third stone, move five, must land inside the central 7×7. There is one fifth move, not a choice of them, which is what sets Sakata apart from the RIF rule."]
@@ -77,7 +77,7 @@
       "label": "Tarannikov",
       "tagline": ["중첩된 정사각형 다섯 개, 그리고 처음 다섯 돌 뒤마다 스왑할 기회가 있어요.", "Five nested squares, and a chance to swap after each of the first five stones."],
       "rules": [
-        ["첫 돌은 tengen에, 두 번째는 3×3 안에, 세 번째는 5×5 안에, 네 번째는 7×7 안에, 다섯 번째는 9×9 안에 놓아요.", "The first stone goes on tengen; the second inside the 3×3, the third inside the 5×5, the fourth inside the 7×7 and the fifth inside the 9×9."],
+        ["첫 돌은 천원에 놓아요. 두 번째부터 다섯 번째까지는 각각 중앙 3×3, 5×5, 7×7, 9×9 안에 놓아요.", "The first stone goes at tengen. The second through fifth stones go within the central 3×3, 5×5, 7×7 and 9×9, respectively."],
         ["그 다섯 돌 각각을 놓은 뒤, 그 돌을 놓지 않은 플레이어가 색을 바꾸거나 자기 색을 유지할 수 있어요.", "After each of those five stones, the player who did not lay it may swap colours or keep their own."],
         ["색은 내내 평소처럼 번갈아 두고, 바뀌는 것은 그 색을 가진 자리뿐이에요.", "Colours alternate as usual throughout; only the seats holding them change."],
         ["여섯 번째 돌부터는 제한이 없어요. 스왑이 그렇게 자주 있기 때문에, 균형이 맞지 않는 돌은 어느 시점에서든 그냥 그 색을 내주는 셈이에요.", "From the sixth stone the game is unrestricted. Because the swap comes so often, an unbalanced stone at any point simply hands its colour away."]
@@ -87,13 +87,13 @@
   },
   "handicaps": {
     "doubleThree": {
-      "description": ["돌 하나로 열린 3을 두 개 만들 수 없어요.", "May not make two open threes with one stone."],
+      "description": ["한 수로 열린 삼을 두 개 만들 수 없어요.", "You cannot make two open threes with one move."],
       "from": ["렌주, 한국식 오목", "Renju, Omok"],
       "label": ["삼삼 금지", "No double three"],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "doubleFour": {
-      "description": ["돌 하나로 4를 두 개 만들 수 없어요.", "May not make two fours with one stone."],
+      "description": ["한 수로 사를 두 개 만들 수 없어요.", "You cannot make two fours with one move."],
       "from": ["렌주", "Renju"],
       "label": ["사사 금지", "No double four"],
       "review": { "by": "agent", "on": "2026-12-15" }

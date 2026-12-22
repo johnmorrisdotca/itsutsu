@@ -9,7 +9,7 @@
           ["放開手之前，什麼都不會動。手指按下去並拖曳，畫出一條線。畫線會消耗墨水，棋盤底部的長條會顯示墨水量；墨水用完，線就畫不下去了。比拇指還短的線會被丟棄，你得重新畫。", "Before you let go, nothing moves. Put a finger down and drag to draw one line. It uses ink, shown by the bar at the foot of the board; when the ink is gone the line stops. A line shorter than a thumb is thrown away and you draw again."],
           ["放開手後，線會變成實心物體，受重力掉落，落在平台和角色身上，危險也隨之開始。", "When you let go, the line becomes a solid body and falls under gravity, landing on the ledges and on the character, and the danger starts."],
           ["蜜蜂會直直飛向角色，遇到擋住的東西就從上面或旁邊繞過去。石頭會從頂端的標記處掉下來，並在線上彈開。", "Bees fly straight at the character and go over or round whatever blocks them. Rocks fall from the marks at the top and bounce off the line."],
-          ["獲勝：放開手三秒後，所有危險都已到達，而角色沒有被碰到，也沒有從他的平台上掉下去。", "Win: three seconds after you let go, with all the danger arrived, the character has not been touched and has not fallen off his ledge."],
+          ["獲勝：放開手三秒後，所有危險都已出現，角色沒有被碰到，也沒有掉下平台。", "Win: three seconds after you let go, all hazards have arrived and the character has stayed untouched and on the platform."],
           ["落敗：蜜蜂或石頭碰到他，或是他掉下去。只有一條線可畫；「重新開始」會讓你在同一關重新畫一次。", "Lose: a bee or a rock touches him, or he falls off. There is only one line; Restart gives you the same level to draw again."]
         ],
         "board": ["共五關，從沿著地面飛來的蜜蜂，到底下沒有地板的小平台。從危險來的那一側把他圍起來的線會獲勝；擋在他頭頂的線擋不住從側面來的蜜蜂。", "Five levels, from bees along the ground to a small ledge with no floor under it. A line that closes in round him on the side the danger comes from wins; a line over his head does not stop bees from the side."],
@@ -51,16 +51,16 @@
           ["用手指或滑鼠抓住手臂的前端，帶著它移動。手臂就是前端從底座出發走過的路徑。", "Take hold of the arm's tip with a finger or the mouse and lead it. The arm is the path the tip has taken from the base."],
           ["前端不能進入柱子或牆壁，所以會沿著它們滑動，手臂也會跟著彎曲繞過。手臂只能伸長到一定的長度；把前端沿著手臂拉回來，手臂就會縮短。", "The tip cannot enter a peg or a wall, so it slides along them and the arm bends round. The arm stretches only so far; bring the tip back along it and it draws in."],
           ["獲勝：前端碰到星星。", "Win: the tip touches the star."],
-          ["落敗：手臂的任何部分碰到紅色圓團或雷射光束。會立刻落敗。", "Lose: any part of the arm touches a red blob or a laser beam. It is at once."],
+          ["落敗：手臂任何一處碰到紅色圓球或雷射光束，就立刻落敗。", "Lose: if any part of the arm touches a red blob or a laser beam, you lose immediately."],
           ["放開手，手臂就停在原處；再抓住前端就能繼續。", "Let go and the arm stays where it is; take hold of the tip again to go on."]
         ],
         "board": ["共五關，手臂的餘裕一關比一關少：最後一關，手臂只比最短路線長一點點。", "Five levels with less arm to spare each time: in the last, the arm is only a little longer than the shortest way."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "gridEscape": {
-        "label": ["網格逃脫", "Grid Escape"],
+        "label": ["滑塊逃脫", "Sliding Block Escape."],
         "tagline": ["沿著軌道滑動方塊，清出一條路，讓鑰匙方塊從出口出去。", "Slide the blocks along their lanes to clear a way, and take the key block out through the exit."],
-        "origin": ["一種滑塊謎題，屬於停車場謎題這一類，這類謎題在紙上和塑膠玩具上已經玩了一百年。這裡的規則完全依據規則本身寫成，每一關都標示出最少步數，是搜尋過每一種局面算出來的。這個點子沒有人擁有。", "A sliding-block puzzle in the family of the car-park puzzles that have been played on paper and plastic for a century. The rules here are written from the rules alone, and every level shows its fewest possible moves, worked out by a search of every position. Nobody owns the idea."],
+        "origin": ["這是一種停車場式的滑塊謎題。從紙上到塑膠玩具，這類謎題已經有人玩了一百年。本站依原有規則實作，每一關都搜尋過所有局面，並標出通關所需的最少步數。這個點子沒有人擁有。", "This is a parking-lot-style sliding-block puzzle, a type played on paper and with plastic toys for a hundred years. The site implements the original rules and has searched all positions for each level, showing the minimum moves to clear it. Nobody owns the idea."],
         "rules": [
           ["棋盤是 6 乘 6。方塊寬 1 格、長 2 或 3 格，橫放或直放，只能沿著自己的長邊方向滑動。方塊不能穿過另一個方塊，也不能離開棋盤。", "The board is 6 by 6. Blocks are 1 cell wide and 2 or 3 long, laid across or down, and slide only along their length. A block cannot pass another or leave the board."],
           ["有一個金色、上面有鑰匙的方塊，橫放在第三列。出口就是該列右邊緣的缺口。", "One block, gold with a key on it, lies across the third row. The exit is the gap in the right edge of that row."],
@@ -86,12 +86,12 @@
       },
       "tubeSort": {
         "label": ["試管排序", "Tube Sort"],
-        "tagline": ["把彩色的層從一根試管倒到另一根，直到每根裝了東西的試管都只有一種顏色。", "Pour coloured layers from tube to tube until every filled tube holds one colour."],
-        "origin": ["一種小型的排序謎題，用試管裡的彩色液體或色層來玩。這裡的規則是我們自己的，每一關都由固定的種子發牌產生，而且只有在搜尋找得到通關方法、並且從該局面能走到死路時才會保留。這個點子沒有人擁有。", "A kind of small sorting puzzle, played with coloured liquid or layers in tubes. The rules here are our own, and every level was dealt from a fixed seed and kept only if a search finds a way to win it and a dead end can be reached from it. Nobody owns the idea."],
+        "tagline": ["把彩色液體在試管之間倒來倒去，直到每根有液體的試管都只剩一種顏色。", "Pour the colored liquid from tube to tube until every occupied tube holds only one color."],
+        "origin": ["用試管裡的彩色液體或色層來玩的排序謎題。本站自訂規則，每關都用固定的亂數種子產生，並經搜尋確認既有解法，也可能走入死路。這個點子沒有人擁有。", "A sorting puzzle played with colored liquid or layers in tubes. The site uses its own rules and generates each level from a fixed random seed. It searches to confirm that each has a solution and can also reach a dead end. Nobody owns the idea."],
         "rules": [
           ["一根試管最多裝四層，每層一種顏色。點一下試管把它拿起來，再點另一根，就能把最上面的顏色倒過去。", "A tube holds up to four layers, each one colour. Tap a tube to pick it up, then tap another to pour the top colour across."],
           ["倒的那根試管不是空的、被倒入的那根沒有滿，而且是空的或最上層顏色相同時，才可以倒。它會把最上面那一整段同色的層移過去，直到沒有空間為止。", "A pour is allowed when the tube poured from is not empty and the one poured into is not full and is either empty or has the same colour on top. It moves the whole run of that colour on top, as far as there is room."],
-          ["獲勝：每根裝了東西的試管都只有單一顏色。", "Win: every tube that has anything in it holds a single colour."],
+          ["獲勝：每根有液體的試管都只剩一種顏色。", "Win: every occupied tube contains only one color."],
           ["落敗：已經沒有任何有效的倒法。把只有一種顏色的試管倒進空試管不會有任何改變，也不算是出路。", "Lose: no pour that does anything is left. Pouring a tube of one colour into an empty tube changes nothing, and does not count as a way out."],
           ["每種顏色都有自己的小標記，所以不靠顏色也能分辨。", "Each colour has its own small mark, so that they can be told apart without the colour."]
         ],
@@ -99,7 +99,7 @@
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "choiceStory": {
-        "label": ["選擇故事", "Choice Story"],
+        "label": ["故事選工具", "Choose Tools for the Story."],
         "tagline": ["一個分成三個階段的故事：每個階段都要挑出能幫上忙的工具。", "A story in three stages: at each, pick the tool that helps."],
         "origin": ["一種大小朋友都適合的小型繪本遊戲：有東西擋住了路，而你有兩種工具可以選。文字簡單友善，最糟的情況也不過是撲通一聲、咚的一下或啪的一聲。所有圖片都是用程式碼畫出來的。這個點子沒有人擁有。", "A kind of small storybook game for children and grown-ups alike: something is in the way, and there are two tools to choose from. The words are plain and friendly, and the worst that ever happens is a splash, a boing or a flump. All the pictures are drawn in code. Nobody owns the idea."],
         "rules": [

@@ -72,9 +72,9 @@
     },
     {
       "level": 11,
-      "name": "Tres en raya",
-      "note": "Tres en línea sobre nueve casillas: el primer juego que alguien aprende, y el primero que se aprende que no se puede ganar.",
-      "back": "Tic-Tac-Toe. Three in a row on nine squares: the first game anyone learns, and the first one anyone learns cannot be won.",
+      "name": "Tres en línea",
+      "note": "Tres en línea en nueve casillas. Es el primer juego que muchos aprenden y el primero en el que descubren que, si ambos juegan bien, nadie gana.",
+      "back": "Three in a row. Three in a row on nine squares: the first game many people learn, and the first in which they discover that no one wins if both play well.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -150,8 +150,8 @@
     {
       "level": 22,
       "name": "Sonic the Hedgehog",
-      "note": "1991: un erizo azul con actitud, construido para correr más rápido de lo que un fontanero podría saltar jamás.",
-      "back": "Sonic the Hedgehog. 1991: a blue hedgehog with attitude, built to run faster than a plumber could ever jump.",
+      "note": "1991: un erizo azul con actitud, hecho para correr más rápido de lo que jamás podría saltar un plomero.",
+      "back": "Sonic the Hedgehog. 1991: a blue hedgehog with attitude, made to run faster than a plumber could ever jump.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -360,15 +360,15 @@
     {
       "level": 52,
       "name": "GameCube",
-      "note": "2001: una fiambrera morada con asa, discos diminutos y un mando tan bueno que los jugadores de Smash aún se niegan a dejarlo.",
-      "back": "GameCube. 2001: a purple lunchbox with a handle, tiny discs, and a controller so good Smash players still refuse to give it up.",
+      "note": "2001: una lonchera morada con asa, discos diminutos y un control tan bueno que los jugadores de Smash todavía se niegan a soltarlo.",
+      "back": "GameCube. 2001: a purple lunchbox with a handle, tiny discs, and a controller so good Smash players still refuse to let go of it.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 53,
       "name": "Captura al paso",
-      "note": "La regla más extraña del ajedrez: un peón capturado en una casilla en la que nunca aterrizó, y la que todo principiante jura que se inventaron.",
-      "back": "En Passant. Chess's strangest rule: a pawn captured on a square it never landed on, and the one every beginner swears was made up.",
+      "note": "La regla más extraña del ajedrez: tras un avance de dos casillas, un peón rival puede capturar de inmediato como si el avance hubiera sido de una sola casilla. Todo principiante jura que acaban de inventarla.",
+      "back": "En passant. Chess’s strangest rule: after a two-square advance, an opposing pawn can capture immediately as if the advance had been only one square. Every beginner swears it was just made up.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -381,8 +381,8 @@
     {
       "level": 55,
       "name": "T-Spin",
-      "note": "El movimiento más difícil de ganar del Tetris: girar la T hasta un hueco al que nunca habría podido caer, y un doble puntúa más que un Tetris.",
-      "back": "T-Spin. Tetris's hardest-earned move: twist the T into a slot it could never have fallen into, and a double scores more than a Tetris.",
+      "note": "Una de las jugadas más difíciles de Tetris: gire la T para encajarla en un hueco al que no podría llegar solo con la caída. Un T-Spin doble da más puntos que un Tetris.",
+      "back": "T-Spin. One of the hardest moves in Tetris: rotate the T to fit it into a gap it could not reach by dropping alone. A double T-Spin scores more points than a Tetris.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -640,8 +640,8 @@
     {
       "level": 92,
       "name": "Jaque mate",
-      "note": "El rey no tiene adónde ir y no queda nada por decir: la palabra ganadora más antigua que existe.",
-      "back": "Checkmate. The king has nowhere to go, and there is nothing left to say: the oldest winning word there is.",
+      "note": "El rey está en jaque y no hay jugada legal que lo salve. La palabra ganadora más antigua que existe.",
+      "back": "Checkmate. The king is in check and there is no legal move to save it. The oldest winning word there is.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {

@@ -6,7 +6,7 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winning": {
-      "label": ["你能強制取勝", "You can force a win"],
+      "label": ["你有必勝下法", "You have a winning sequence."],
       "detail": ["這裡有一條對方擋不住的路線，你看出來了嗎？", "There is a line here the other side cannot stop. Do you see it?"],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
@@ -17,12 +17,12 @@
     },
     "even": {
       "label": ["勢均力敵", "Even"],
-      "detail": ["棋盤上還沒有強制的進攻。", "Nothing forced on the board yet."],
+      "detail": ["目前雙方都沒有能迫使對手應招的攻勢。", "Neither side currently has an attack that forces a response."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "danger": {
-      "label": ["你必須應對這裡", "You must answer this"],
-      "detail": ["棋盤上有一個威脅。不處理的話，它就會變成五連。", "There is a threat on the board. Deal with it or it becomes a five."],
+      "label": ["你得先擋住這裡", "You need to block here first."],
+      "detail": ["對方有機會連成五子，這一手得先擋住。", "Your opponent can make five in a row. Block it on this move."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "critical": {
@@ -32,13 +32,13 @@
     },
     "lost": {
       "label": ["這局輸定了", "This is lost"],
-      "detail": ["對方有一條你再也擋不住的致勝路線，只要他們找得到。", "Your opponent has a win you can no longer stop, if they find it."],
+      "detail": ["只要對方找到那條路線，就能一路取勝，你已經擋不住了。", "If your opponent finds that line, they can play it through to win, and you can no longer stop it."],
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "fatalMove": {
     "label": ["敗著", "Losing move"],
-    "detail": ["這一步把勝局拱手讓人。在這一步之前，局面還能繼續下。", "This move handed the game away. It was still playable before it."],
+    "detail": ["這一手讓對方有了必勝下法。原本這局還有得下。", "This move gave your opponent a winning sequence. Before it, the game was still playable."],
     "review": { "by": "agent", "on": "2026-12-15" }
   }
 }

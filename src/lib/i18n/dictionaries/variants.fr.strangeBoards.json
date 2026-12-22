@@ -68,7 +68,7 @@
     },
     "blockFive": {
       "label": ["Cinq bloqué", "Block Five"],
-      "tagline": ["Le gomoku avec des pièces à blocs qui tombent : quatre pierres chacune, deux de chaque couleur.", "Gomoku with falling-block pieces: four stones each, two of each colour."],
+      "tagline": ["Du gomoku avec des pièces de quatre cases, chacune composée de deux pierres noires et de deux pierres blanches.", "Gomoku with four-square pieces, each made of two black stones and two white stones."],
       "origin": ["Notre propre jeu. Les sept formes à quatre cases, colorées deux et deux, dans une file que les deux joueurs partagent.", "Our own game. The seven four-square shapes, coloured two and two, in a queue both players share."],
       "rules": [
         ["À chaque tour, vous posez la pièce suivante de la file : l’une des sept formes à quatre cases, contenant deux pierres noires et deux pierres blanches. Tournez-la ou retournez-la comme vous voulez.", "Each turn you lay the next piece in the queue: one of the seven four-square shapes, holding two black and two white stones. Rotate or flip it as you like."],

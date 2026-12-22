@@ -3,7 +3,7 @@
     "gomoku.seatOne": { "text": "Jugador 1", "back": "Player 1", "review": { "by": "agent", "on": "2026-12-15" } },
     "gomoku.seatTwo": { "text": "Jugador 2", "back": "Player 2", "review": { "by": "agent", "on": "2026-12-15" } },
     "gomoku.playerNumber": { "text": "Jugador {number}", "back": "Player {number}", "review": { "by": "agent", "on": "2026-12-15" } },
-    "gomoku.obstacleNone": { "text": "Todas las intersecciones se pueden jugar.", "back": "Every intersection is playable.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "gomoku.obstacleNone": { "text": "Puede jugar en cualquier intersección.", "back": "You can play on any intersection.", "review": { "by": "agent", "on": "2026-12-15" } },
     "gomoku.obstacleHoshi": { "text": "Los puntos estrella están sellados. El tengen, en el centro, sigue abierto.", "back": "The star points are sealed off. Tengen, at the centre, stays open.", "review": { "by": "agent", "on": "2026-12-15" } },
     "gomoku.drawNone": { "text": "Sin límite. La partida termina cuando alguien gana o el tablero se llena.", "back": "No limit. The game ends when somebody wins or the board fills.", "review": { "by": "agent", "on": "2026-12-15" } },
     "gomoku.drawHalf": { "text": "Tablas cuando se han jugado la mitad de jugadas que puntos tiene el tablero sin que nadie gane.", "back": "A draw once half as many moves as the board has points have been played with nobody winning.", "review": { "by": "agent", "on": "2026-12-15" } },

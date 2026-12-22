@@ -6,10 +6,10 @@
         "tagline": ["填滿格子，讓每一列、每一行和每一宮裡，每個數字都只出現一次。一個人玩，只有一個答案。", "Fill the grid so every row, column and box holds each number once. One person, one answer."],
         "origin": ["Howard Garns 的 Number Place，1979 年由 Dell 刊出；Nikoli 在 1984 年把它帶到日本，取名為 Sudoku（數獨），從那裡傳遍了全世界。", "Howard Garns's Number Place, printed by Dell in 1979; Nikoli took it to Japan in 1984 and named it Sudoku, and from there it went round the world."],
         "rules": [
-          ["在每個空格裡填入從 1 到格子邊長的數字，讓每一列、每一行和每一宮裡，每個數字都剛好出現一次。", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
-          ["已經印好的數字就是給定數字。它們不會移動，而這裡的每個謎題都只有一個符合它們的答案。", "The numbers already printed are the givens. They stay where they are, and every puzzle here has exactly one answer that fits them."],
-          ["16×16 的「巨人」有十六個符號：1 到 9，再用 A 到 G 代表 10 到 16。25×25 的「巨像」有二十五個：用 A 到 P 代表 10 到 25。可以輸入字母，或按它的按鍵。", "The 16×16 Giant has sixteen symbols: 1 to 9, then A to G for 10 to 16. The 25×25 Colossus has twenty-five: A to P for 10 to 25. Type the letter, or press its key."],
-          ["簡單難度不用猜：每一格都能從已有的數字推理出來。中等和困難則需要你先試試看。", "There is no guessing at the easy level: every cell can be found by reasoning from what is already there. Medium and hard ask you to try something and see."],
+          ["在空格填入 1 到棋盤邊長的整數。每一橫列、每一直行和每一宮都要讓各個數字剛好出現一次。", "Enter whole numbers from 1 to the board's side length in the blanks. Every row, column and box must contain each number exactly once."],
+          ["題目原本的數字不能更改。每題都只有一個符合這些數字的解答。", "The original numbers in the puzzle cannot be changed. Each puzzle has only one solution consistent with them."],
+          ["16×16 的「巨人」使用 1 到 9，再用 A 到 G 代表 10 到 16。25×25 的「巨像」也使用 1 到 9，再用 A 到 P 代表 10 到 25。可以直接輸入字母，或點畫面上的按鍵。", "The 16×16 Giant uses 1 to 9, then A through G for 10 through 16. The 25×25 Colossus also uses 1 to 9, then A through P for 10 through 25. Type a letter or tap its on-screen key."],
+          ["簡單題的每個空格都能直接推算，不用猜。普通和困難題要先試填，再往下推算。", "Every blank in an easy puzzle can be deduced directly, without guessing. Medium and hard puzzles require trying a value before reasoning further."],
           ["計時從你的第一次輸入開始，到最後一格正確時停止。「檢查」會告訴你有幾格是錯的，但不會告訴你是哪幾格。", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
         ],
         "board": ["3×3 宮的 9×9 是人人都知道的謎題。2×2 宮的 4×4 一分鐘就結束，適合給小孩玩；宮是兩列高、三行寬的 6×6 介於兩者之間。16×16 的「巨人」，宮是四乘四，9 之後用字母 A 到 G；最適合在平板或電腦上玩，因為格子夠大，好點選。25×25 的「巨像」，宮是五乘五，一路用到字母 P；在手機上要放大並四處移動，而簡單的一題仍然光靠觀察就能解開。", "9×9 with 3×3 boxes is the puzzle everybody knows. 4×4 with 2×2 boxes is over in a minute and is the one to give a child; 6×6 with boxes two rows tall and three wide sits between. 16×16, the Giant, has boxes four by four and the letters A to G after 9; it is best on a tablet or a computer, where its cells are big enough to tap. 25×25, the Colossus, has boxes five by five and runs on to the letter P; on a phone you zoom in and move about it, and an easy one is still found by looking alone."],
@@ -22,7 +22,7 @@
         "rules": [
           ["在每一列、每一行和每個區域各放一顆黑色棋子。", "Place a black stone in every row, every column and every region, one each."],
           ["任何兩顆棋子都不能相接，連角落相碰也不行。", "No two stones may touch, not even at a corner."],
-          ["每個謎題都只有一個答案。點一下格子放棋子，再點一下標上叉叉，表示你已排除這一格，再點一下就清除；當每一列的棋子都正確時，謎題就完成了。", "Every puzzle has exactly one answer. Tap a cell once for a stone, again for a cross to mark a cell you have ruled out, and again to clear it; the puzzle is done when every row's stone is right."],
+          ["每題只有一個解答。點一下放棋子，再點一下標上叉叉，表示此格已排除，再點一下清除。每一橫列、每一直行和每個區域都各有一顆棋子，而且棋子彼此不相接，就解開了。", "Each puzzle has one solution. Tap once to place a stone, again to mark an X to rule the cell out, and again to clear it. The puzzle is solved when every row, column and region has one stone and no stones touch."],
           ["簡單的謎題光靠觀察就能解開；困難的謎題則需要你在某處先試放一顆棋子看看。", "Easy puzzles yield to looking alone; hard ones ask you to try a stone somewhere and see."]
         ],
         "board": ["7×7 是日常的大小。4×4 是第一道謎題，只有簡單難度；12×12 要花一整個晚上。", "7×7 is the everyday size. 4×4 is a first puzzle, easy only; 12×12 is an evening."],
@@ -47,7 +47,7 @@
         "rules": [
           ["在每個空格裡填入從 1 到格子邊長的數字，讓每一列、每一行和每個框線圍起來的區域裡，每個數字都剛好出現一次。", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each outlined region holds every number exactly once."],
           ["區域用較粗的線畫出，每個區域的格數都和格子的寬度一樣多，形狀各不相同。", "The regions are drawn in heavier lines, and each has as many cells as the grid is wide, in a shape of its own."],
-          ["每個謎題都只有一個答案。簡單難度光靠推理就能解開；中等和困難則需要你先試試看。", "Every puzzle has exactly one answer. Easy yields to reasoning alone; medium and hard ask you to try something and see."],
+          ["每題都只有一個答案。簡單題光靠推理就能解開。普通和困難題要先試填，再往下推算。", "Each puzzle has only one solution. Easy puzzles can be solved through deduction alone. Medium and hard puzzles require trying a value before reasoning further."],
           ["計時從你的第一次輸入開始，到最後一格正確時停止。「檢查」會告訴你有幾格是錯的，但不會告訴你是哪幾格。", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
         ],
         "board": ["7×7 是常見的大小。5×5 很快；9×9 是把宮切碎的經典格子。", "7×7 is the usual size. 5×5 is quick; 9×9 is the classic grid with the boxes cut up."],
@@ -58,7 +58,7 @@
         "tagline": ["兩條長對角線裡，每個數字也都必須只出現一次的數獨。", "Sudoku where the two long diagonals must hold each number once too."],
         "origin": ["加在數獨上最常見的額外規則：兩條對角線也算作一組。報紙把它刊成 Sudoku X，The Daily Mail 則刊出六乘六的版本。", "The most common extra rule laid on Sudoku: the two diagonals count as groups as well. Newspapers print it as Sudoku X, The Daily Mail at six by six."],
         "rules": [
-          ["在每個空格裡填入從 1 到格子邊長的數字，讓每一列、每一行和每一宮裡，每個數字都剛好出現一次。", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
+          ["在空格填入 1 到棋盤邊長的整數。每一橫列、每一直行和每一宮都要讓各個數字剛好出現一次。", "Enter whole numbers from 1 to the board’s side length in the blanks. Each row, column and box must contain each number exactly once."],
           ["兩條長對角線（從角到角上了色）裡，每個數字也都必須剛好出現一次。", "The two long diagonals, shaded corner to corner, must each hold every number exactly once as well."],
           ["每個謎題都只有一個答案，而對角線也是得出答案的一部分：印出的數字比一般格子所需要的更少。", "Every puzzle has exactly one answer, and the diagonals are part of reaching it: fewer numbers are printed than a plain grid would need."],
           ["計時從你的第一次輸入開始，到最後一格正確時停止。「檢查」會告訴你有幾格是錯的，但不會告訴你是哪幾格。", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
@@ -68,7 +68,7 @@
       },
       "sumCages": {
         "label": ["殺手數獨", "Killer Sudoku"],
-        "tagline": ["完全沒有印出數字的數獨：虛線框每一個都給出框內數字的總和。", "Sudoku with no numbers printed: dashed cages each give the sum of the numbers inside them."],
+        "tagline": ["這種數獨沒有預填數字，每個虛線框會標出框內數字的總和。", "This type of Sudoku has no prefilled digits. Each dotted cage shows the sum of its numbers."],
         "origin": ["1990 年代在日本以「加總數字填格」的名稱流行，2005 年由 The Times 以 Killer Sudoku 之名推廣而聞名，每天和一般格子一起刊出。", "Played in Japan in the 1990s as sum number place, and made famous as Killer Sudoku by The Times in 2005, which printed it daily beside the plain grid."],
         "rules": [
           ["在每個格子裡填入從 1 到格子邊長的數字，讓每一列、每一行和每一宮裡，每個數字都剛好出現一次。", "Fill every cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
@@ -94,12 +94,12 @@
       },
       "blackAndWhite": {
         "label": ["黑白配", "Black and White"],
-        "tagline": ["用黑棋和白棋填滿格子：每一列和每一行都有各一半，而且同一條線上絕不能有三個一樣的。", "Fill the grid with black and white stones: half of each in every row and column, and never three alike in a line."],
+        "tagline": ["用黑棋和白棋填滿棋盤。每一橫列和每一直行都要黑白各半，也不能有連續三顆同色棋子。", "Fill the board with black and white stones. Each row and column must have half of each color, and cannot contain three consecutive stones of one color."],
         "origin": ["二進位謎題，大約在 2009 年由 Adolfo Zanellati 製作，Peter De Schepper 和 Frank Coussement 也獨立做出，以 Takuzu 和 Binairo 之名刊出。LinkedIn 每天都有它的一種版本，叫做 Tango，使用太陽和月亮。", "The binary puzzle made around 2009 by Adolfo Zanellati and, separately, by Peter De Schepper and Frank Coussement, printed as Takuzu and Binairo. LinkedIn plays a form of it daily as Tango, with suns and moons."],
         "rules": [
           ["在每個空格裡放一顆黑棋或白棋。", "Fill every empty cell with a black stone or a white one."],
           ["每一列和每一行裡，黑棋和白棋的數量一樣多。", "Every row and every column holds as many black stones as white ones."],
-          ["同一種顏色的三顆棋子，絕不能在一條線上並排，不論橫向或直向。在這裡，連續三個是唯一不能做出來的事。", "Never three stones of one colour side by side in a line, across or down. Here three in a row is the one thing you may not make."],
+          ["橫向和直向都不能有連續三顆同色棋子。", "There cannot be three consecutive stones of the same color horizontally or vertically."],
           ["任何兩列都不能相同，任何兩行也都不能相同。", "No two rows are the same, and no two columns are the same."],
           ["點一下格子放黑棋，再點一下變白棋，再點一下就清除。印好的棋子不會移動，而且每個謎題都只有一個答案。", "Tap a cell once for black, again for white, again to clear it. The printed stones stay where they are, and every puzzle has exactly one answer."]
         ],

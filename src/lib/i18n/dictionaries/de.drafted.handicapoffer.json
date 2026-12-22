@@ -2,6 +2,6 @@
   "phrases": {
     "handicapoffer.already": { "text": "Bereits eine Regel von {game} für {colour}.", "back": "Already a rule of {game} for {colour}.", "review": { "by": "agent", "on": "2026-12-15" } },
     "handicapoffer.twoStones": { "text": "Nur in einem Spiel, in dem pro Zug zwei Steine gesetzt werden.", "back": "Only in a game that places two stones a turn.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "handicapoffer.captures": { "text": "Nur in einem Spiel mit Schlagen.", "back": "Only in a game with captures.", "review": { "by": "agent", "on": "2026-12-15" } }
+    "handicapoffer.captures": { "text": "Nur in Spielen mit Schlagregel.", "back": "Only in games with a capture rule.", "review": { "by": "agent", "on": "2026-12-15" } }
   }
 }

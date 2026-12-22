@@ -2,7 +2,7 @@
   "party": {
     "copy": {
       "saveTheCharacter": {
-        "label": ["캐릭터를 구해라", "Save the Character"],
+        "label": ["캐릭터 구하기", "Rescue the character"],
         "tagline": ["선을 하나 그어 그를 지켜 주세요. 손을 떼고, 벌과 돌로부터 3초 동안 그를 안전하게 지키세요.", "Draw one line to shelter him, let go, and keep him safe from the bees and the rocks for three seconds."],
         "origin": ["휴대폰에 가득한 작은 물리 게임의 한 종류예요. 모양을 그리고, 떨어뜨리고, 버티는지 지켜봐요. 여기 규칙은 우리가 만든 것으로, Karakuri 패키지의 물리 엔진 위에서 돌아가요. 벌, 돌, 선은 모두 코드로 그렸어요. 아이디어는 누구의 소유도 아니에요.", "A kind of small physics game that fills phones: draw a shape, let it fall, and see whether it holds. The rules here are our own, on the Karakuri package's physics, with bees, rocks and a line, all drawn in code. Nobody owns the idea."],
         "rules": [
@@ -10,7 +10,7 @@
           ["손을 떼면 선이 단단한 물체가 되어 중력으로 떨어지고, 턱과 캐릭터 위에 내려앉아요. 그러면서 위험이 시작돼요.", "When you let go, the line becomes a solid body and falls under gravity, landing on the ledges and on the character, and the danger starts."],
           ["벌은 캐릭터를 향해 곧장 날아오고, 가로막는 것은 넘거나 돌아가요. 돌은 위쪽의 표시에서 떨어지고 선에 부딪혀 튕겨요.", "Bees fly straight at the character and go over or round whatever blocks them. Rocks fall from the marks at the top and bounce off the line."],
           ["승리: 손을 뗀 지 3초 뒤, 모든 위험이 온 상태에서 캐릭터가 벌이나 돌에 닿지 않았고 턱에서 떨어지지도 않았어요.", "Win: three seconds after you let go, with all the danger arrived, the character has not been touched by a bee or a rock and has not fallen off his ledge."],
-          ["패배: 벌이나 돌이 그에게 닿거나, 그가 떨어져요. 선은 하나뿐이에요. 다시 시작을 누르면 같은 레벨을 다시 그릴 수 있어요.", "Lose: a bee or a rock touches him, or he falls off. There is only one line; Restart gives you the same level to draw again."]
+          ["벌이나 돌이 캐릭터에 닿거나 캐릭터가 떨어지면 져요. 선은 하나만 그릴 수 있어요. ‘다시 시작’을 눌러 같은 레벨에 다시 도전해 보세요.", "You lose if a bee or stone hits the character or the character falls. You can draw only one line. Press Restart to try the same level again."]
         ],
         "board": ["레벨은 다섯 개예요. 땅을 따라 날아오는 벌부터 바닥이 없는 작은 턱까지 있어요. 위험이 오는 쪽에서 그를 감싸듯 닫히는 선이 이겨요. 머리 위의 선은 옆에서 오는 벌을 막지 못해요.", "Five levels, from bees along the ground to a small ledge with no floor under it. A line that closes in round him on the side the danger comes from wins; a line over his head does not stop bees from the side."],
         "review": { "by": "agent", "on": "2026-12-15" }
@@ -26,7 +26,7 @@
           ["물이 용암과 만나면 둘 다 돌이 돼요. 돌은 생긴 자리에 그대로 있고 단단해서 영웅이 그 위에 설 수 있어요.", "Water that meets lava turns both to stone, which stays where it formed and is solid: the hero can stand on it."],
           ["승리: 영웅(레벨에 따라 금)이 안전한 곳, 곧 초록색 점선 상자 안에서 멈춰 있어요. 시간제한은 없어요. 핀을 뽑는 사이에 물체들이 가라앉기를 기다리세요.", "Win: the hero (or the gold, in some levels) is at rest in the safe place, the green dashed box. Nothing is on a clock; wait for things to settle between pulls."]
         ],
-        "board": ["레벨은 다섯 개이고, 갈수록 핀도 지는 방법도 많아져요. 너무 일찍 뽑으면(물이 아직 떨어지는 중에 영웅의 핀을 뽑으면) 껍질이 만들어지기 전에 영웅이 가 버려요.", "Five levels, with more pins and more ways to lose each time. Pull too soon (the hero's pin while the water is still falling) and he goes before the crust is made."],
+        "board": ["레벨은 다섯 개예요. 갈수록 핀이 늘고 실패하기 쉬워요. 물이 아직 떨어지는 중에 영웅 아래의 핀을 뽑으면 용암이 돌로 굳기 전에 영웅이 떨어져요.", "There are five levels with more pins and more ways to lose as you progress. If you pull the pin under the hero while the water is still falling, the hero falls before the lava hardens to stone."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "nutsAndBolts": {
@@ -76,7 +76,7 @@
         "origin": ["밧줄과 타이밍으로 하는 작은 물리 게임의 한 종류예요. 무언가가 매달려 있고, 내가 자르면 떨어지거나 흔들려요. 여기 규칙은 우리가 만든 것으로, Karakuri 패키지의 물리 엔진 위에서 돌아가요. 랜턴, 갈고리, 바구니, 버튼이 있어요. 아이디어는 누구의 소유도 아니에요.", "A kind of small physics game of ropes and timing: something hangs, you cut, and it falls or swings. The rules here are our own, on the Karakuri package's physics, with a lantern, hooks, a basket and a button. Nobody owns the idea."],
         "rules": [
           ["밧줄은 점들의 사슬이에요. 위쪽은 갈고리에 고정되어 있고, 아래쪽은 랜턴이에요. 랜턴은 무겁고 둥글며 발판 위에 놓여 있어요.", "A rope is a chain of points. Its top is fixed to a hook; its bottom is the lantern, which is heavy and round and rests on platforms."],
-          ["밧줄을 가로질러 쓸면(손가락이나 마우스로 위를 드래그) 잘려요. 한 번 쓸면 그 사이에 걸친 밧줄 마디가 모두 잘려요. 아무것도 가로지르지 않은 쓸기는 아무 일도 하지 않아요.", "Swipe across a rope (drag a finger or the mouse over it) to cut it. A swipe cuts every rope link it crosses; a swipe that crosses nothing does nothing."],
+          ["손가락이나 마우스로 밧줄을 가로질러 그으면 닿은 밧줄이 모두 잘려요. 밧줄을 건드리지 않으면 아무 일도 일어나지 않아요.", "Swipe across the ropes with a finger or mouse to cut every rope touched. If the swipe touches no rope, nothing happens."],
           ["랜턴은 첫 번째로 자를 때까지 가만히 매달려 있고, 그다음부터는 모든 것이 물리 법칙대로 움직여요.", "The lantern hangs still until the first cut, then everything moves by the physics."],
           ["승리: 랜턴이 목표(초록색 점선 상자 안)에 닿아요. 버튼 레벨에서는 빨간 버튼에 닿아요.", "Win: the lantern reaches the target (inside the green dashed box) or, in the button levels, touches the red button."],
           ["패배: 랜턴이 판 아래로, 가시 구덩이로, 또는 옆으로 빠져나가요. 어떤 레벨은 알맞은 밧줄뿐 아니라 알맞은 순간도 필요해요.", "Lose: the lantern falls below the board, into the spiked pit, or out of the sides. Some levels need the right moment, not just the right rope."]
@@ -100,7 +100,7 @@
       },
       "choiceStory": {
         "label": ["선택 이야기", "Choice Story"],
-        "tagline": ["세 단계로 이루어진 이야기예요. 단계마다 도움이 되는 도구를 고르세요.", "A story in three stages: at each, pick the tool that helps."],
+        "tagline": ["이야기는 세 단계로 진행돼요. 단계마다 문제를 해결할 도구를 고르세요.", "The story has three steps. Choose a tool to solve the problem at each step."],
         "origin": ["아이와 어른 모두를 위한 작은 이야기책 게임의 한 종류예요. 무언가가 길을 막고 있고, 고를 수 있는 도구가 두 가지 있어요. 말은 쉽고 다정하며, 일어날 수 있는 가장 나쁜 일은 풍덩, 보잉, 털썩 정도예요. 그림은 모두 코드로 그렸어요. 아이디어는 누구의 소유도 아니에요.", "A kind of small storybook game for children and grown-ups alike: something is in the way, and there are two tools to choose from. The words are plain and friendly, and the worst that ever happens is a splash, a boing or a flump. All the pictures are drawn in code. Nobody owns the idea."],
         "rules": [
           ["레벨마다 세 단계의 이야기가 하나씩 있어요. 한 단계에는 길을 막는 것, 캐릭터, 탭할 수 있는 도구 두 가지가 나와요.", "Each level is one story of three stages. A stage shows what is in the way, the character, and two tools to tap."],

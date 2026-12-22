@@ -11,7 +11,7 @@
     "summary.openingDecidesAgainst": { "text": "對手是 {against}。第一批棋子落下後，由 {opening} 開局決定誰執哪一色。", "back": "Against {against}. The {opening} opening decides who plays which colour, once the first stones are down.", "review": { "by": "agent", "on": "2026-12-15" } },
     "summary.lotPosted": { "text": "建立對局時會抽籤決定誰執黑。", "back": "Who plays black is drawn by lot as the game is made.", "review": { "by": "agent", "on": "2026-12-15" } },
     "summary.lotAgainst": { "text": "對手是 {against}。按下開始時會抽籤決定誰執黑。", "back": "Against {against}. Who plays black is drawn by lot as you press Start.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "summary.settledPosted": { "text": "這個座位已張貼，等人來接；建立對局時會確定執哪一色。", "back": "The seat is posted for whoever answers it; the colours are settled when the game is made.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "summary.settledPosted": { "text": "這個座位會開放給其他玩家。執哪一色，在建立對局時決定。", "back": "The seat is offered to other players. The color is decided when the game is created.", "review": { "by": "agent", "on": "2026-12-15" } },
     "summary.settledAgainst": { "text": "對手是 {against}。建立對局時會確定執哪一色。", "back": "Against {against}. The colours are settled when the game is made.", "review": { "by": "agent", "on": "2026-12-15" } },
     "summary.seatedPosted": { "text": "你是{mine}，{order}。{theirs}的座位已張貼在遊戲頁面上，等人來接。", "back": "You are {mine} and {order}. The {theirs} seat is posted on the games page for whoever answers it.", "review": { "by": "agent", "on": "2026-12-15" } },
     "summary.seatedAgainst": { "text": "對手是 {against}，執{theirs}；你是{mine}，{order}。", "back": "Against {against}, who plays {theirs}; you are {mine} and {order}.", "review": { "by": "agent", "on": "2026-12-15" } },
@@ -23,6 +23,6 @@
     "summary.againstPlayer": { "text": "對手：{player}", "back": "Against {player}", "review": { "by": "agent", "on": "2026-12-15" } },
     "summary.againstHandOver": { "text": "對手：你把座位交給的人", "back": "Against whoever you hand the seat to", "review": { "by": "agent", "on": "2026-12-15" } },
     "summary.computerNamed": { "text": "{name}（電腦）", "back": "{name} (a computer)", "review": { "by": "agent", "on": "2026-12-15" } },
-    "summary.postForAnyone": { "text": "張貼座位，開放任何人", "back": "Post the seat for anyone", "review": { "by": "agent", "on": "2026-12-15" } }
+    "summary.postForAnyone": { "text": "公開座位", "back": "Post an open seat.", "review": { "by": "agent", "on": "2026-12-15" } }
   }
 }

@@ -1,43 +1,43 @@
 {
   "bots": {
     "minaPark": {
-      "strength": ["가장 순함, 수비형", "Gentlest, defensive"],
+      "strength": ["아주 쉬움 · 수비형", "Very easy · Defensive"],
       "blurb": ["눈앞에 있는 것에만 대응하고 더 멀리 보지 않아요. Mina는 다가오는 것을 막지만 놓치는 것이 아주 많아요. 계획하지 않고 반응하기 때문이에요. 초보자의 수비가 실제로 그래요.", "Answers what is in front of her and does not look further. Mina blocks what she sees coming and misses a great deal, because she is reacting rather than planning — which is what a beginner's defence actually is."],
       "bio": ["Mina는 학교에서 오목을 배웠고 대부분의 사람이 시작하는 방식으로 둬요. 방금 내가 한 것을 보고 거기에 대응하고, 그 이상은 내다보지 않아요. 만들기보다 막는 일이 더 많은데, 그렇게 정해서가 아니라 막는 것은 계획 없이도 보이기 때문이에요. 놓치는 것이 아주 많아서 누구든 이길 수 있어요.", "Mina learned omok at school and plays it the way most people start: she looks at what you have just done and answers it, and she does not look any further than that. She blocks more than she builds — not because she decided to, but because blocking is what you can see without a plan. She misses a great deal and is beatable by anyone."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "kenjiArakawa": {
-      "strength": ["어려움, 공격형", "Hard, attacking"],
+      "strength": ["어려움 · 공격형", "Hard · Attacking"],
       "blurb": ["Meijin의 실력을 공격에 쏟는 상대예요. Kenji는 문제를 푸는 것보다 내게 문제를 내는 쪽을 좋아하고, 이 실력에서는 그 문제가 진짜예요. 하지만 그러려고 대국을 내주는 일은 절대 없어요.", "Meijin's strength aimed forward. Kenji would rather hand you a problem than solve one, and at this strength the problems are real — but he never gives a game away to do it."],
       "bio": ["Kenji는 Meijin의 실력으로 두고 그 실력을 온전히 나를 향해 써요. 문제에 답하는 것보다 문제를 내는 쪽을 좋아해서, 그를 상대하는 대국은 대부분 그의 위협 중 어느 것을 진지하게 받아들일지 내가 정하는 일이에요. 그러려고 대국을 내주는 일은 절대 없어요. 공격은 도박이 아니라 취향이에요.", "Kenji plays at Meijin's strength and spends it entirely on you. He would rather set a problem than answer one, so a game against him is mostly you deciding which of his threats to take seriously. He never gives a game away to do it — the attack is a preference, not a gamble."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "liWenjing": {
-      "strength": ["가장 강함, 수비형", "Strongest, defensive"],
+      "strength": ["최강 · 수비형", "Strongest · Defensive"],
       "blurb": ["国手의 실력을 내가 만드는 것에 겨눠요. Wenjing은 자기가 원했던 점보다 내가 원했던 점을 먼저 차지하고, 대국이 자기에게 오기를 기다려요.", "国手's strength aimed at whatever you are building. Wenjing takes the point you wanted before she takes the one she wanted, and waits for the game to come to her."],
       "bio": ["Wenjing은 国手의 실력으로 두고 그것을 내가 만드는 모든 것에 겨눠요. 자기가 원했던 점보다 내가 원했던 점을 먼저 차지하는데, 이기는 데 느린 방법이지만 서두르게 하기가 아주 어려운 방법이에요. 그를 상대한 대국은 한 수에 진다기보다 내가 아이디어가 다 떨어져서 끝나는 경우가 많아요.", "Wenjing plays at 国手's strength and points it at whatever you are building. She takes the point you wanted before she takes the one she wanted, which is a slow way to win and a very hard one to hurry. Games against her tend to end with you having run out of ideas rather than having been beaten by one."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "amaraOkafor": {
-      "strength": ["보통, 변화형", "Medium, changeable"],
+      "strength": ["보통 · 변칙형", "Medium · Changeable"],
       "blurb": ["Dan의 실력으로 두면서 그 방식에 대한 마음을 바꿔요. Amara는 한동안 나를 몰아붙이다가, 조용해져서 모든 것에 대응하다가, 다시 돌아와요. 어려운 점은 지금 어느 쪽을 상대하는지 모른다는 것이에요.", "Plays at Dan's strength and changes her mind about how. Amara hounds you for a while, then goes quiet and answers everything, then comes back — and the hard part is not knowing which one you are playing."],
       "bio": ["Amara는 Dan의 실력으로 두고, 그 실력을 쓰는 방식에 대한 마음을 바꿔요. 여섯 수나 일곱 수 동안 나를 몰아붙이다가, 조용해져서 내가 시도하는 모든 것에 대응하다가, 다시 덤벼요. 무작위는 전혀 아니에요. 그냥 기분이 있고 그 기분이 바뀌는 것이에요.", "Amara plays at Dan's strength and changes her mind about how to use it. She will hound you for six or seven moves, then go quiet and answer everything you try, then come back at you. Nothing about it is random — she is simply in a mood, and the mood turns over."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "ingridSolheim": {
-      "strength": ["쉬움, 수비형", "Easy, defensive"],
+      "strength": ["쉬움 · 수비형", "Easy · Defensive"],
       "blurb": ["Kyu의 실력으로 두고 만들기 전에 먼저 대응해요. Ingrid는 놓치는 것이 있고 스스로도 알지만, 서두르게 하기가 아주 어려워요. 그에게 지는 플레이어들은 대개 자기 조급함에 져요.", "Plays at Kyu's strength and answers before she builds. Ingrid misses things and knows it, but she is very hard to hurry — the players who lose to her mostly lose to their own impatience."],
       "bio": ["Ingrid는 베르겐에서 30년 동안 아이들을 가르치며, 기다리면 판이 무엇을 해야 하는지 알려 준다고 가르쳤고, 가르친 대로 둬요. 늘 내 위협이 먼저이고, 자기 계획은 그 뒤 어딘가에 있어요. 강하지 않고 강한 척도 하지 않아요. Kyu의 실력으로 두고 놓치는 것이 있어요. 그저 서두르게 하기가 아주 어려울 뿐이에요.", "Ingrid spent thirty years teaching children in Bergen that the board tells you what to do if you wait, and she plays the way she taught: your threat first, always, her own plan somewhere after it. She is not strong and does not pretend to be — she plays at Kyu's strength and misses things. She is simply very hard to hurry."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "rafaDuarte": {
-      "strength": ["보통, 공격형", "Medium, attacking"],
+      "strength": ["보통 · 공격형", "Medium · Attacking"],
       "blurb": ["Dan의 실력으로 두고, 늘 질문을 던지는 쪽이 되고 싶어 해요. Rafa는 위협에 답하는 것보다 위협을 만드는 속도가 빠르고, 그것이 생각보다 자주 통해요. 통하지 않을 때는 지켜보던 모두가 그보다 한 수 먼저 그것을 알아챘어요.", "Plays at Dan's strength and would always rather be the one asking the question. Rafa builds threats faster than he answers them, which works more often than it should — and when it does not, everyone watching saw it coming a move before he did."],
       "bio": ["Rafa는 상파울루의 한 광장에 있는 콘크리트 탁자에서 체커를 배웠어요. 거기의 규칙은 단순해요. 가장 길게 잡을 수 있는 것을 잡고, 지금 잡는다는 거예요. 오목은 늦게 만났고 그 습관은 버린 적이 없어요. Dan의 실력으로 두고, 내 문제 하나를 푸는 것보다 내게 문제를 풀게 하는 쪽을 좋아해요. Dan과 같은 플레이어이지만 반대쪽을 향해 있어요.", "Rafa learned draughts on a concrete table in a São Paulo square, where the rule is simple: you take the longest capture, and you take it now. He came to five-in-a-row late and never unlearned the habit. He plays at Dan's strength and would rather make you solve a problem than solve one of yours — the same player as Dan, pointed the other way."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "razryad": {
-      "strength": ["가장 순함", "Gentlest"],
+      "strength": ["아주 쉬움", "Very easy"],
       "blurb": ["이제 막 시작했어요. Razryad는 그럴듯해 보이는 수를 두고 우연히 눈에 들어온 승리는 잡지만 대부분 놓치고, 가져가는 것보다 내주는 것이 더 많아요. 처음 상대하기 좋고 처음 이기기 좋은 상대예요.", "Just starting. Razryad plays a reasonable-looking move and will take a win it happens to see, but it misses most of them and gives away more than it takes. The one to play first, and the one to beat first."],
       "bio": ["разряд — 봇이고, 다섯 중 가장 순해요. 이 단어는 러시아 아마추어가 어떤 스포츠에서 갖는 등급을 뜻하는데, 러시아에서는 렌주가 스포츠예요. Razryad는 이길 수 있는 상황의 약 3분의 1만 승리를 알아보고, 가끔 차례를 날려 버려요. 이 봇과의 대국은 레이팅에 반영되고, 이 봇 자신의 기록도 마찬가지예요.", "разряд — a bot, and the gentlest of the five. The word is the classification a Russian amateur holds in a sport, and renju is a sport there. Razryad sees a win about a third of the time it has one, and throws a turn away now and then. Games against it are rated, and so is its own record."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -61,43 +61,43 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "guoshou": {
-      "strength": ["전반적으로 가장 강함", "Strongest all-round"],
+      "strength": ["종합 최강", "Strongest overall"],
       "blurb": ["나라의 손이에요. Guoshou는 움직이기 전에 Meijin보다 판의 더 많은 부분을 따지고 두 수 더 읽도록 요청받아서, 큰 판과 끝내기에서 티가 나요. 내가 아껴 두던 위협에 내가 두기도 전에 대응해요. 작은 판에서는 둘 다 같은 깊이에서 생각 시간이 바닥나서 비슷하게 둬요. 둘 중 누구든 이기면 누군가에게 말할 만해요.", "The nation's hand. Guoshou weighs more of the board than Meijin before it moves and is asked to read two moves further, which tells on the big boards and in an endgame: a threat you were saving is answered before you play it. On the small boards the two of them run out of thinking time at the same depth and play much alike. Beating either is worth telling somebody about."],
       "bio": ["国手 — 봇이고, 등급이 있는 다섯 중 가장 강해요. 이 단어는 ‘나라의 손’이라는 뜻이고, 오목이 함께 자란 보드게임에서 중국이 가장 뛰어난 선수에게 준 칭호예요. Guoshou는 Meijin보다 더 멀리 읽고 움직이기 전에 판의 더 많은 부분을 따져요. 그리고 이 사이트의 어떤 게임이든 둬요. 전문가 봇들은 하지 않는 일이에요. 이 봇과의 대국은 레이팅에 반영되고, 이 봇 자신의 기록도 마찬가지예요.", "国手 — a bot, and the strongest of the graded five. The word means the nation's hand, and is the title China gave its finest player of the board games five-in-a-row grew up beside. Guoshou reads further than Meijin and weighs more of the board before it moves, and it will play anything on this site — which is the one thing the specialists will not. Games against it are rated, and so is its own record."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "tamenoki": {
-      "strength": ["리버시에서 가장 강함", "Strongest at Reversi"],
+      "strength": ["리버시 최강", "Strongest at Reversi"],
       "blurb": ["리버시이고, 거의 그것뿐이에요. Tamenoki는 리버시 플레이어가 세는 것을 세요. 모서리, 모서리를 내주게 되는 칸, 내게 남은 대응 수를요. 그리고 마지막 열두 칸은 짐작하지 않고 정확히 끝까지 두어요. 내가 중반에 쌓은 돌의 우위는 그가 내게서 빼앗으려고 두는 바로 그것이에요.", "Reversi, and almost nothing else. Tamenoki counts what a Reversi player counts — corners, the squares that give a corner away, how many replies you have left — and plays the last dozen squares out exactly rather than guessing at them. The disc lead you build in the middle of the game is the thing he is playing to take off you."],
       "bio": ["為乃木秀正 — 봇이고, 여기서 한 가지 게임만 하는 유일한 봇이에요. Tamenoki는 리버시를 두고, 리버시 플레이어가 읽듯이 읽어요. 모서리가 먼저이고, 그다음 양쪽에 남은 둘 수 있는 곳, 그다음 최전선, 돌은 맨 마지막이에요. 끝에 이르면 마지막 열두 칸은 판단하지 않고 정확히 세어요. 이 이름은 오델로 세계 챔피언에 일곱 번 오르고 그 게임을 한 사람 중 가장 뛰어나다고 평가받는 Hideshi Tamenori에게 바치는 헌정이에요. 이 봇과의 대국은 레이팅에 반영되고, 이 봇 자신의 기록도 마찬가지예요.", "為乃木秀正 — a bot, and the only one here that plays one game. Tamenoki plays Reversi, and reads it as a Reversi player does: corners first, then what each side has left to play, then the front line, and the discs last of all — until the end, where he counts the last dozen squares out exactly rather than judging them. The name is an homage to Hideshi Tamenori, seven times world champion at Othello and generally reckoned the finest ever to play it. Games against him are rated, and so is his own record."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "meritalu": {
-      "strength": ["오목에서 가장 강함", "Strongest at five in a row"],
+      "strength": ["오목 최강", "Strongest at Gomoku"],
       "blurb": ["오목이고, 거의 그것뿐이에요. Meritalu는 모양이 아니라 위협을 세요. 대응해야 하는 4, 아무도 막을 수 없는 열린 4, 돌 하나로 만든 두 위협으로 대국을 끝내는 것을요. 비기는 일이 없다는 점이 그와 등급 봇들의 차이예요.", "Five in a row, and almost nothing else. Meritalu counts threats rather than shape: the four you have to answer, the open four nobody can, and the two threats made by one stone that end the game. He will not be drawn with, which is the difference between him and the grades."],
       "bio": ["봇이고, 여기서 오목과 그 밖의 거의 아무것도 하지 않는 유일한 봇이에요. Meritalu는 모양이 아니라 위협을 세요. 대응해야 하는 4, 막을 수 없는 열린 4, 한 번에 두 위협을 만드는 돌을요. 이 이름은 렌주 세계 챔피언에 네 번 오르고 그 타이틀을 가진 첫 유럽인인 Ando Meritee에게 바치는 헌정이에요. 이 봇과의 대국은 레이팅에 반영되고, 이 봇 자신의 기록도 마찬가지예요.", "A bot, and the only one here that plays five in a row and little else. Meritalu counts threats rather than shape: the four that has to be answered, the open four that cannot be, and the stone that makes two threats at once. The name is an homage to Ando Meritee, four times world champion at renju and the first European to hold the title. Games against him are rated, and so is his own record."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "monkton": {
-      "strength": ["차이니즈 체커에서 가장 강함", "Strongest at Chinese Checkers"],
+      "strength": ["차이니즈 체커 최강", "Strongest at Chinese Checkers"],
       "blurb": ["경주 게임이고, 거의 그것뿐이에요. Monkton은 경주 플레이어가 세는 것을 세요. 판이 실제로 그려진 격자 위에서 말마다 남은 걸음 수를, 말마다 맞은편 진영의 칸 하나를 정해 두고 진영의 뒤쪽부터 채우면서요. 그가 정말 노리는 것은 내가 뒤에 남겨 두는 말이에요. 내 마지막 말이 들어올 때까지 게임은 끝나지 않고, 그는 내가 멋진 중반을 쌓게 두고 먼저 끝내요. 할마도 두고, 서로 길을 막는 것이 곧 게임인 붐비는 판에서 가장 잘해요.", "The race games, and almost nothing else. Monkton counts what a race player counts — how many steps each piece has left, on the lattice the board is actually drawn on, with a square of the far camp set aside for every piece and the back of the camp filled first. What he is really playing for is the piece you leave behind: the game is not over until your last one is in, and he will let you build a pretty middlegame and finish first. He plays Halma too, and is at his best on the crowded boards where getting in each other's way is the game."],
       "bio": ["봇이고, 여기서 경주 게임을 하는 유일한 봇이에요. Monkton은 할마와 차이니즈 체커를 두고, 경주 플레이어처럼 읽어요. 판이 실제로 그려진 격자 위에서 말마다 남은 걸음 수를 세고, 말마다 맞은편 진영의 칸 하나를 정해 두고, 진영의 앞쪽보다 뒤쪽을 먼저 채워요. 그가 노리는 것은 내가 뒤에 남겨 둔 말이에요. 내 마지막 말이 들어올 때까지 게임은 끝나지 않아요. 별 모양 판과, 서로 길을 막는 것이 곧 게임인 붐비는 할마 판에서 가장 강해요. 열여섯 점이 있는 큰 판은 거의 곧은 경주일 만큼 트여 있어서 최상위 등급 봇들보다 나을 것이 없어요. 이 이름은 1880년대에 할마를 고안한 보스턴의 외과 의사 George Howard Monks에게 바치는 헌정이에요. 차이니즈 체커는 그의 게임을 별 모양으로 옮긴 것이고, 둘 다 이름을 따올 챔피언이 있었던 적이 없어요. 이 봇과의 대국은 레이팅에 반영되고, 이 봇 자신의 기록도 마찬가지예요.", "A bot, and the only one here that plays the race games. Monkton plays Halma and Chinese Checkers, and reads them the way a race player does: how many steps each piece has left, counted on the lattice the board is really drawn on, with a square of the far camp set aside for every piece and the back of the camp filled before the front. The piece you leave behind is the one he is playing for — the game is not over until your last one is in. He is at his strongest on the star and on the crowded Halma boards, where getting in each other's way is the game; on the big sixteen-point board, which is open enough to be nearly a straight race, he is no better than the top grades. The name is an homage to George Howard Monks, the Boston surgeon who devised Halma in the 1880s; Chinese Checkers is his game on a star, and neither has ever had a champion to name a player after. Games against him are rated, and so is his own record."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "tinsdale": {
-      "strength": ["체커와 드래프트에서 가장 강함", "Strongest at checkers and draughts"],
+      "strength": ["체커·드래프트 최강", "Strongest at Checkers and Draughts"],
       "blurb": ["체커와 다섯 가지 드래프트 게임이고, 그 밖에는 없어요. Tinsdale은 드래프트 플레이어가 세는 것을 세요. 먼저 말의 수(킹은 보통 말 두 개 반), 그다음 자기 뒷줄(내가 킹으로 만들 말이 남아 있는 동안은 내주지 않아요), 그리고 판의 가운데를요. 앞서 있으면 교환해요. 다섯 대 넷은 게임이지만, 둘 대 하나는 아니에요. 뒤처져 있으면 교환하지 않아요.", "Checkers and the five draughts games, and nothing else. Tinsdale counts what a draughts player counts — material first, a king at two and a half men, then his own back row, which he will not give up while you still have a man to crown, and the middle of the board. Ahead, he trades: five against four is a game, two against one is not. Behind, he will not."],
       "bio": ["봇이고, 여기서 체커와 드래프트를 두는 유일한 봇이에요. Tinsdale은 체커와 국제 드래프트, 브라질 드래프트, 캐나다 체커, 러시아 드래프트, 풀 체커를 두고, 드래프트 플레이어처럼 읽어요. 먼저 말의 수, 그다음 킹이 될 수 있는 말이 있는 동안 지키는 뒷줄, 판의 가운데, 그리고 앞서 있을 때 교환할 이유예요. 이 이름은 체커 세계 챔피언으로 45년 동안 일곱 번만 지고 그 게임을 한 사람 중 가장 뛰어나다고 평가받는 Marion Tinsley에게 바치는 헌정이에요. 이 봇과의 대국은 레이팅에 반영되고, 이 봇 자신의 기록도 마찬가지예요.", "A bot, and the only one here that plays checkers and draughts. Tinsdale plays English checkers and the international, Brazilian, Canadian, Russian and pool games, and reads them as a draughts player does: material first, then the back row he keeps while there is a man that could crown, the middle of the board, and a reason to trade when he is ahead. The name is an homage to Marion Tinsley, world champion at checkers, who lost seven games in forty-five years and is generally reckoned the finest ever to play it. Games against him are rated, and so is his own record."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "hondo": {
-      "strength": ["작은 판 바둑에서 가장 강함", "Strongest at Go on the small boards"],
-      "blurb": ["바둑이고, 그 밖에는 없어요. Hondō는 클럽 플레이어가 먼저 보는 곳을 봐요. 빈 점마다 어느 쪽 돌이 더 가까운지로 누구의 집인지, 어느 그룹이 숨이 모자란지요. 내 그룹이 단수이면 그가 잡으려는 그룹이고, 그의 그룹이 단수이면 그가 살리려는 그룹이에요.", "Go, and nothing else. Hondō looks where a club player looks first: whose ground each empty point is, by whose stones are nearer, and which groups are short of breath. A group of yours in atari is one he means to take, and one of his is one he means to save."],
+      "strength": ["작은 판 바둑 최강", "Strongest at small-board Go"],
+      "blurb": ["바둑만 둬요. Hondō는 동호인이 먼저 보는 곳부터 살펴요. 빈 교차점마다 어느 쪽 돌이 더 가까운지 보고 누구 집인지 가늠하고, 활로가 부족한 돌 무리를 찾아요. 내 돌이 단수에 걸리면 잡으려 하고, 자기 돌이 단수에 걸리면 살리려 해요.", "It only plays Go. Hondō starts by looking where club players do. At each empty intersection it checks which side’s stones are closer to estimate whose territory it is, and looks for groups low on liberties. If your stones are in atari it tries to capture them, and if its own are in atari it tries to save them."],
       "bio": ["本堂秀策 — 봇이고, 여기서 바둑만 두는 유일한 봇이에요. Hondō는 클럽 플레이어처럼 판을 읽어요. 빈 점마다 어느 쪽 돌이 더 가까운지로 누구의 집인지, 어느 그룹이 활로가 모자란지요. 단수에 걸린 그룹은 다른 무엇을 생각하기 전에 잡거나 살려요. 이 이름은 성에서 열린 대국 19년 동안 한 번도 지지 않았고 일본의 모든 바둑 학생이 존경하도록 배우는 Hon'inbō Shūsaku에게 바치는 헌정이에요. 이 봇과의 대국은 레이팅에 반영되고, 이 봇 자신의 기록도 마찬가지예요.", "本堂秀策 — a bot, and the only one here that plays Go and nothing else. Hondō reads the board as a club player does: whose ground each empty point is, by whose stones are nearer to it, and which groups are short of liberties — the one in atari is taken or saved before anything else is thought about. The name is an homage to Hon'inbō Shūsaku, unbeaten in nineteen years of castle games and the player every Japanese student of the game is taught to revere. Games against him are rated, and so is his own record."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wuyi": {
-      "strength": ["커넥트6에서 가장 강함", "Strongest at Connect6"],
+      "strength": ["커넥트6 최강", "Strongest at Connect6"],
       "blurb": ["커넥트6이고, 그 밖에는 없어요. Wuyi는 커넥트6 플레이어가 세는 것을 세요. 양쪽에 줄이 몇 개 있는지가 아니라, 그것을 모두 막으려면 돌이 몇 개 필요한지를요. 한 차례에 두 개가 누구에게나 전부이므로 위협이 한꺼번에 셋이면 이긴 게임이에요. 그는 첫 돌부터 셋을 향해 쌓아 가요.", "Connect6, and nothing else. Wuyi counts what a Connect6 player counts: not how many lines each side has, but how many stones it would take to block them all. Two a turn is all anybody has, so three threats at once is a won game — and he is building towards three from the first stone."],
       "bio": ["吳一辰 — 봇이고, 여기서 커넥트6만 두는 유일한 봇이에요. Wuyi는 이 게임 자체의 이론대로 읽어요. 위협은 돌 두 개가 모자란 여섯 줄이고, 돌 하나로 막을 수 있고, 한 차례는 돌 두 개예요. 그래서 중요한 것은 판 위의 모든 위협을 막으려면 돌이 몇 개 필요한가이고, 셋이면 이겨요. 이 이름은 2003년에 커넥트6를 발명하고 그 오프닝을 푸는 작업을 이끈 I-Chen Wu에게 바치는 헌정이에요. 이 봇과의 대국은 레이팅에 반영되고, 이 봇 자신의 기록도 마찬가지예요.", "吳一辰 — a bot, and the only one here that plays Connect6 and nothing else. Wuyi reads it as the game's own theory does: a threat is six with two stones missing, one stone blocks it, and a turn is two stones — so what matters is how many stones it would take to block every threat on the board, and three is a win. The name is an homage to I-Chen Wu, who invented Connect6 in 2003 and led the work that solved its openings. Games against him are rated, and so is his own record."],
       "review": { "by": "agent", "on": "2026-12-15" }

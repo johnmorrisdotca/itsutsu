@@ -13,11 +13,11 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "strange-boards": {
-      "blurb": ["Bretter, die sich nicht benehmen: Ränder, die sich verbinden, Felsen, die von Anfang an im Weg sind oder mittendrin fallen, Teile, die aus einer Warteschlange gelegt werden, und Viertel, die sich drehen.", "Boards that do not behave: edges that join, rocks in the way from the start or falling part way through, pieces laid from a queue, and quarters that turn."],
+      "blurb": ["Bretter mit verbundenen Rändern, Felsen, die schon am Anfang im Weg liegen oder später herunterfallen, Formen aus einer festen Reihenfolge und drehbaren Vierteln.", "Boards with connected edges, rocks that get in the way at the start or fall later, pieces from a set sequence, and rotating quarters."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "checkers": {
-      "blurb": ["Keine Reihen, keine Warteschlange, kein Brett voller Steine. Schlagen Sie die Steine der Gegenseite durch Sprünge vom Brett, oder bleiben Sie ohne Zug zurück.", "No lines, no queue, no board full of stones. Jump the other side’s pieces off the board, or be left with no move at all."],
+      "blurb": ["Ziehen und springen Sie mit Ihren Steinen. Wer alle gegnerischen Steine schlägt oder der Gegenseite keinen Zug mehr lässt, gewinnt.", "Move and jump with your pieces. Whoever captures all opposing pieces or leaves the other side without a move wins."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "territory": {
@@ -41,7 +41,7 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "cards": {
-      "blurb": ["Spiele mit einem Kartenspiel, von uns gezeichnet: Solitär, FreeCell und Spider für eine Person sowie die Familienkartenspiele an einem Gerät, mit einem Bot auf jedem freien Platz.", "Games with a deck of cards, drawn by us: Solitaire, FreeCell and Spider for one, and the family card games round one device, with a bot in any empty seat."],
+      "blurb": ["Spiele mit eigens gestalteten Karten: Solitär, FreeCell und Spider für eine Person sowie Kartenspiele für die ganze Runde an einem Gerät. Bots können beliebige Plätze übernehmen.", "Games with specially designed cards: Solitaire, FreeCell and Spider for one person, plus card games for the whole table on one device. Bots can take any seat."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "table-cards": {
@@ -65,17 +65,17 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "karakuri": {
-      "blurb": ["Kleine Spiele für einen Finger, eine oder zwei Minuten pro Stufe. Schieben Sie einen Block heraus, gießen Sie die Farben auseinander, schrauben Sie die Platten ab, ziehen Sie die Stifte in der richtigen Reihenfolge, schneiden Sie das richtige Seil durch, zeichnen Sie einen Unterschlupf, strecken Sie einen Arm um die Stifte oder wählen Sie das richtige Werkzeug für die Aufgabe. Allein gespielt, nie gewertet, ohne Registrierung.", "Small games for a finger, a minute or two a level. Slide a block out, pour the colours apart, unscrew the plates, pull the pins in the right order, cut the right rope, draw a shelter, stretch an arm round the pegs, or choose the right tool for the job. Played alone, never rated, nothing to sign up for."],
+      "blurb": ["Kleine Spiele für einen Finger. Ein Level dauert etwa ein bis zwei Minuten. Schieben Sie einen Block aus dem Raster, sortieren Sie Farben, lösen Sie Schrauben, ziehen Sie Stifte, schneiden Sie ein Seil durch, zeichnen Sie einen Schutz, führen Sie einen Greifarm um Hindernisse oder wählen Sie das passende Werkzeug. Spielen Sie allein und ohne Registrierung. Die Spiele sind ungewertet.", "Small one-finger games. A level takes about one or two minutes. Slide a block out of the grid, sort colours, remove screws, pull pins, cut a rope, draw a barrier, guide a gripping arm around obstacles or choose the right tool. Play alone without registering. The games are unrated."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "houseki": {
-      "blurb": ["Edelstein- und Steinrätsel für eine Person, Stufe für Stufe. Drehen Sie eine fallende Dreiersäule durch, machen Sie aus einem Paar Ketten, nehmen Sie Steingruppen, tauschen Sie Nachbarn, setzen Sie einen Magnetblock auf einem Boden ab, der anzieht, oder legen Sie drei Formen auf ein Brett und räumen Sie volle Reihen. In jedem fünfzig oder mehr Stufen mit steigendem Schwierigkeitsgrad, mit Lektionen und einer täglichen Aufgabe, allein gespielt. Eine gewonnene Stufe bringt Punkte.", "Gem and stone puzzles for one, a level at a time. Cycle a falling column of three, turn a pair into chains, take groups of stones, swap neighbours, set a magnetic block down on a floor that pulls, or lay three shapes on a board and clear full lines. Fifty or more graded levels in each, with lessons and a Daily, played alone. A level won earns points."],
+      "blurb": ["Edelstein- und Steinrätsel für eine Person. Wechseln Sie die Farben in einer fallenden Dreiersäule, lösen Sie mit Steinpaaren Kettenreaktionen aus, entfernen Sie Steingruppen, tauschen Sie benachbarte Edelsteine, setzen Sie Magnetblöcke auf einem wechselnden Boden ab oder füllen Sie Reihen mit drei Formen. Jedes Spiel hat mindestens fünfzig Level mit steigender Schwierigkeit, Lektionen und ein Tagesspiel. Ein gewonnenes Level bringt Punkte.", "Gem and stone puzzles for one player. Cycle the colours in a falling column of three, create chain reactions with pairs, remove groups of stones, swap adjacent gems, place magnetic blocks on a changing floor or fill rows with three shapes. Every game has at least fifty levels of increasing difficulty, lessons and a daily game. A won level earns points."],
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "alsoListed": {
     "chineseCheckers/checkers": {
-      "why": ["Kein Damespiel, auch wenn es im Englischen „Chinese Checkers“ heißt: Nichts wird genommen und nichts gekrönt — Sie lassen Ihre zehn Steine zur gegenüberliegenden Spitze des Sterns laufen.", "Not a checkers game, even though it is called \"Chinese Checkers\" in English: nothing is taken and nothing is crowned — you race your ten pieces to the far point of the star."],
+      "why": ["Bei Sternhalma bringen Sie Ihre zehn Figuren in die gegenüberliegende Sternspitze. Der englische Name lautet „Chinese Checkers“. Geschlagen oder zur Dame gekrönt wird dabei nichts.", "In Chinese checkers you bring your ten pieces to the opposite star point. The English name is “Chinese Checkers.” There is no capturing or crowning."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "chineseCheckers/party": {

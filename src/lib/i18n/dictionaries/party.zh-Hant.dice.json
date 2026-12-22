@@ -25,12 +25,12 @@
           ["如果六顆骰子都放一旁，就是全骰得分：可以重新擲全部六顆骰子，並繼續累積這回合的分數。", "Set aside all six and you have hot dice: throw all six again, and keep adding to your turn."],
           ["有人存到目標分數後，其他人還各有一回合可以超過他。總分最高的人獲勝，同分的人共同獲勝。", "When somebody banks their way to the score, everybody else has one more turn to pass them. The highest total wins, and level totals share it."]
         ],
-        "board": ["一萬點是完整的玩法；五千點或兩千點則比較短。可以 2 到 8 人玩，任何座位都可以由電腦對手擔任。沒有上桌的最低分數門檻：任何一次存入都算數。", "Ten thousand is the full game; five thousand or two thousand are shorter. Two to eight can play, with a computer in any seat. There is no least score to get on the board: any bank counts."],
+        "board": ["完整玩法是 10,000 分，想玩短一點可以選 5,000 或 2,000 分。支援 2 到 8 人，任何座位都可以由電腦對手擔任。起始計分沒有門檻，每次存入的分數都算。", "The full game is 10,000 points. For a shorter game, pick 5,000 or 2,000. It supports 2 to 8 players, and any seat can be a computer opponent. There is no minimum to start scoring, and every banked score counts."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "liarsDice": {
         "label": ["吹牛骰子", "Liar's Dice"],
-        "tagline": ["每個人的骰子都是藏起來的。對所有杯子下面的骰子叫點，或是喊上一個叫點是謊話。", "Everybody's dice are hidden. Bid on what is under all the cups, or call the last bid a lie."],
+        "tagline": ["每個人都把骰子藏在杯子底下。猜整桌同一點數至少有幾顆，或喊「抓！」質疑上一位玩家的叫點。", "Everyone hides their dice under their cup. Call how many dice of one value the table has at minimum, or call “Liar!” to challenge the previous bid."],
         "origin": ["一種虛張聲勢的遊戲，據說是來自南美洲的古老遊戲，在那裡叫做 dudo，意思是「我懷疑」。它到底有多古老，沒有人能證明。只要有骰子和杯子的地方，酒吧裡和船上都有人玩過，也沒有人擁有它。", "A bluffing game told of as an old one from South America, where it is called dudo, \"I doubt\". How old it really is nobody can show. It has been played in bars and on ships wherever there were dice and cups, and no one owns it."],
         "rules": [
           ["每個人都祕密擲出自己的骰子，而且只看自己的。1 是萬用點：可以當作任何點數，所以沒有人會叫 1 的點。", "Everybody throws their dice in secret and looks only at their own. Ones are wild: they count as any number, so nobody bids on them."],
@@ -48,7 +48,7 @@
         "origin": ["一種整桌人一起玩的遊戲，屬於一個古老的類別：由骰子把籌碼從一個人手上傳到另一個人手上，沒有人能做任何決定。這裡的名稱是我們自己取的，來自日文的「左右」（sayū，意思是「左與右」）。籌碼就只是籌碼：它們只存在於一局遊戲裡，離開這個遊戲就沒有任何價值。", "A game for a whole table, of the old family in which the dice pass counters from hand to hand and nobody decides anything. Its name here is our own, from the Japanese 左右, sayū, \"left and right\". The counters are only counters: they exist inside one game and are worth nothing outside it."],
         "rules": [
           ["每個人一開始的籌碼數量相同。輪到你時，你手上每有一個籌碼就擲一顆骰子，最多三顆。", "Everybody starts with the same number of counters. On your turn throw one die for each counter you hold, three dice at most."],
-          ["每顆骰子會讓一個籌碼傳出去：1 傳給你左邊的玩家，2 傳給你右邊的玩家，3 放進彩池。4、5 或 6 則留在你手上。", "Each die sends a counter on: a 1 to the player on your left, a 2 to the player on your right, a 3 into the pot. A 4, 5 or 6 stays with you."],
+          ["每顆骰子各決定一個籌碼的去向。擲出 1 就傳給左邊的玩家，2 傳給右邊的玩家，3 放進彩池，4、5、6 則留在手上。", "Each die determines what happens to one counter. On a 1 pass it left, on a 2 pass it right, on a 3 put it in the pot, and on a 4, 5 or 6 keep it."],
           ["手上沒有籌碼就不用擲骰子，但還沒有出局：鄰座也許還會傳一個給你。", "Hold no counters and you do not throw, but you are not out: a neighbour may yet pass you one."],
           ["當只剩一位玩家手上還有籌碼時，他就獲勝，並贏得彩池裡的籌碼。", "When only one player still holds counters, they win, and the pot with them."]
         ],
@@ -66,7 +66,7 @@
           "turn": ["最上面那一行會顯示輪到誰，以及這回合到目前為止累積的分數。按「擲骰」或點一下骰盤來擲骰子。點選你想放一旁的骰子，骰盤下方的按鈕會顯示它們的得分；按「放一旁」，再按「擲骰」重擲剩下的骰子，或按「存入」保留這回合的分數。沒有得分的骰子，不能和有得分的骰子一起選。", "The line at the top says whose turn it is and what the turn has made so far. Press Roll, or tap the tray, to throw. Tap the dice you want to set aside, and the press under the tray says what they score; press Set aside, then Roll to throw what is left or Bank to keep the turn. Dice that score nothing cannot be chosen together with ones that do."],
           "house": ["骰子是由遊戲用全新的隨機種子擲出，每一次擲骰都會跟著這局遊戲一起保存，所以重新載入頁面後不會擲出新的結果。任何座位都可以由電腦對手擔任，電腦對手在瀏覽器裡執行，每次停頓一下，讓整桌的人看得清楚。骰子的聲音一開始是關閉的，要等你開啟才會有聲音。", "The dice are thrown by the game from a fresh random seed, and every throw is kept with the game, so a reloaded page throws nothing new. A computer can take any seat and plays in the browser, a moment at a time so the table can watch. The sound of the dice stays off until you turn it on."],
           "more": [
-            ["沒有上桌的最低分數門檻，同一回合稍後再擲出第二組三個一樣的骰子也沒有額外加分：只有同一次擲出的骰子才能一起計分。", "There is no least score to get on the board, and nothing extra for a second set of three thrown later in the turn: only dice from the same throw score together."]
+            ["起始計分沒有門檻。同一回合後來又擲出三顆同點，也不能跟前一次擲出的合計。只有同一次擲出的骰子才能湊成一組計分。", "There is no minimum opening score. If you roll another three of a kind later in the same turn, it cannot be combined with the previous roll. Only dice from the same roll can form a scoring group."]
           ]
         },
         "liarsDice": {

@@ -10,9 +10,9 @@
             "any": ["任何抽牌", "Any draw card"]
           },
           "lines": {
-            "off": ["抽牌會立刻拿走。", "A draw card is taken at once."],
+            "off": ["抽牌效果立即生效。", "Draw effects apply immediately."],
             "same": ["+2 疊 +2、+4 疊 +4：下一位拿走總數。", "+2 on +2, +4 on +4: the next takes the total."],
-            "any": ["累進：任何抽牌都能疊在任何抽牌上。", "Progressive: any draw card on any."]
+            "any": ["抽牌效果可累加。萬用 +4 可以疊 +2，也可以用符合指定顏色的 +2 疊萬用 +4。", "Draw effects can accumulate. A Wild +4 may stack on +2, and a +2 matching the called color may stack on Wild +4."]
           }
         },
         "jumpIn": {
@@ -49,13 +49,13 @@
         "classic": ["經典", "Classic"],
         "classicLine": ["每人七張牌，玩到 500 分，採正式規則。", "Seven cards each, to 500, the published rules."],
         "party": ["派對", "Party"],
-        "partyLine": ["每人五張牌、只打一手，並開啟派對規則。", "Five cards each, one hand, and the party rules on."],
+        "partyLine": ["每人五張牌，只打一輪，並開啟派對規則。", "Five cards each, one round, with party rules enabled."],
         "howMany": ["有幾個人玩？", "How many are playing?"],
         "length": ["對局長度", "How long"],
-        "oneHand": ["一手", "One hand"],
+        "oneHand": ["一輪", "One round."],
         "to": ["到 {0} 分", "To {0}"],
         "seats": ["誰坐哪裡", "Who sits where"],
-        "house": ["家規", "House rules"],
+        "house": ["自訂規則", "House rules."],
         "on": ["開", "On"],
         "off": ["關", "Off"],
         "start": ["開始", "Start"],
@@ -78,18 +78,18 @@
           },
           "other": ["出牌方向往左 ↻", "Play goes to the left ↻"]
         },
-        "facing": ["{0} 面臨 +{1}：疊上一張抽牌，或拿走。", "{0} faces +{1}: stack a draw card, or take them."],
+        "facing": ["輪到 {0} 處理 +{1}：疊一張有抽牌效果的牌，或抽足張數。", "It is {0}'s turn to deal with +{1}: stack a draw card, or draw the required number."],
         "challengeOpen": ["{0}：拿走這四張，或挑戰 {1} 的萬用 +4。", "{0}: take the four, or challenge {1}'s Wild +4."],
         "drew": ["{0} 抽了牌：如果抽到的牌能出就出，或保留。", "{0} drew: play the card drawn if it goes, or keep it."],
         "stock": {
           "by": 0,
           "is": {
-            "0": ["沒有牌堆", "No stock"]
+            "0": ["牌堆已空", "The draw pile is empty."]
           },
           "other": ["剩 {0} 張可抽", "{0} to draw"]
         },
         "play": ["出牌", "Play"],
-        "playWhy": ["請選擇與顏色或數字相符的牌。", "Choose a card that matches the colour or the number."],
+        "playWhy": ["請選顏色、數字或符號相符的牌，也可以出萬用牌。", "Choose a card matching the color, number or symbol, or play a wild."],
         "notThat": ["那張牌不能出在這張上面。", "That card does not go on this one."],
         "draw": ["抽牌", "Draw"],
         "keep": ["保留", "Keep it"],
@@ -112,12 +112,12 @@
         "one": ["Hitotsu!", "Hitotsu!"],
         "over": ["遊戲結束", "Game over"],
         "won": ["{0} 獲勝。", "{0} won."],
-        "again": ["再玩一局，同一桌", "Play again, same table"],
+        "again": ["原班人馬再玩一局", "Play again with the same players."],
         "scores": ["得分", "Scores"],
         "scoreWords": ["計分，先到總分者獲勝", "Points, first to the total wins"],
-        "handWords": ["一手：第一個出完者獲勝", "One hand: first out wins"],
+        "handWords": ["打一輪，先出完牌的人獲勝。", "Play one round. The first to empty their hand wins."],
         "about": ["關於 Hitotsu、它的規則及其所屬類別", "About Hitotsu, its rules and the category it belongs to"],
-        "playButton": ["玩 →", "Play →"],
+        "playButton": ["開始玩 →", "Start playing →"],
         "card": ["這台裝置上的牌類遊戲", "Cards on this device"],
         "idleDetail": ["這一桌已有幾分鐘沒有動靜。這裡沒有計時，對局只會等待。", "Nothing has moved at this table for a few minutes. There is no timer here; the game just waits."],
         "idleKept": ["這一局保存在這個瀏覽器中。你回來時它還在。", "This game is kept in this browser. It will be here when you come back."]
@@ -139,8 +139,8 @@
           },
           "other": ["還剩 {0} 次擲骰", "{0} rolls left"]
         },
-        "noRolls": ["沒有擲骰次數了：請選一格", "No rolls left: choose a box"],
-        "tapToHold": ["點一顆骰子來保留它；點一格來得分。", "Tap a die to hold it; tap a box to score."],
+        "noRolls": ["擲骰次數已用完，請選一格計分。", "No rolls left. Choose a box to score."],
+        "tapToHold": ["點骰子就能保留，點計分格就能填入分數。", "Tap a die to hold it and tap a scoring box to enter the score."],
         "tapTray": ["點骰盤或按「擲骰」來擲。", "Tap the tray or press Roll to throw."],
         "held": ["保留", "Held"],
         "turn": {
@@ -242,7 +242,7 @@
         "take": ["接受", "Take"],
         "drop": ["放棄", "Drop"],
         "noMove": ["沒有合法的走法：請按「完成」。", "No legal move: press Done."],
-        "chooseChecker": ["點一顆棋子來移動它，再點它要去的點。", "Tap a checker to move it, then the point it goes to."],
+        "chooseChecker": ["先點棋子，再點要移到的位置。", "Tap a checker, then tap its destination."],
         "moreToPlay": {
           "by": 0,
           "is": {
@@ -253,7 +253,7 @@
         "thinking": ["{0} 思考中⋯⋯", "{0} is thinking…"],
         "over": ["對戰結束", "Match over"],
         "gameOver": ["遊戲結束", "Game over"],
-        "again": ["再玩一局，同一桌", "Play again, same table"],
+        "again": ["原班人馬再玩一局", "Play again with the same players."],
         "kept": ["保存在這個瀏覽器中：離開再回來，它還在。", "Kept in this browser: leave and come back, and it is here."],
         "about": ["關於這款遊戲、它的規則及其所屬類別", "About this game, its rules and the category it belongs to"],
         "soundOn": ["骰子聲音已開啟", "Dice sound on"],
@@ -283,9 +283,9 @@
         "computer": ["電腦", "Computer"],
         "computerHelp": ["由電腦在這個瀏覽器中為這個座位擲骰。", "A computer rolls for this seat, in this browser."],
         "dice": ["每人骰子數", "Dice each"],
-        "diceHelp": ["每位玩家擲這麼多顆骰子，加總。", "Each player rolls this many dice, added up."],
+        "diceHelp": ["每人擲出指定顆數，再把點數加總。", "Each player rolls the specified number of dice and adds the results."],
         "sides": ["每顆骰子的面數", "Sides on each die"],
-        "goal": ["玩到", "Play to"],
+        "goal": ["結束條件", "End condition."],
         "points": ["{0} 分", "{0} points"],
         "rounds": ["{0} 輪", "{0} rounds"],
         "odds": ["每次擲骰：{0} 直接分出勝負，{1} 進入戰爭。", "Each throw: {0} somebody wins outright, {1} it is war."],
@@ -306,10 +306,10 @@
         },
         "scoreHeading": ["得分", "Points"],
         "total": ["總計 {0}", "total {0}"],
-        "notIn": ["不在這場戰爭中", "not in this war"],
+        "notIn": ["未進入加賽", "Not in the tiebreaker."],
         "over": ["遊戲結束", "Game over"],
         "won": ["{0} 獲勝。", "{0} won."],
-        "again": ["再玩一局，同一桌", "Play again, same table"],
+        "again": ["原班人馬再玩一局", "Play again with the same players."],
         "soundOn": ["骰子聲音已開啟", "Dice sound on"],
         "soundOff": ["骰子聲音已關閉", "Dice sound off"],
         "kept": ["保存在這個瀏覽器中：離開再回來，它還在。", "Kept in this browser: leave and come back, and it is here."],
@@ -334,11 +334,11 @@
         "bonus": ["{0} 獎勵", "{0} bonus"],
         "noMove": ["沒有任何棋子能走。", "Nothing could move."],
         "moved": ["{0} 把一顆棋子移動了 {1} 格。", "{0} moved a pawn {1} squares."],
-        "entered": ["{0} 把一顆棋子從巢中帶出來。", "{0} brought a pawn out of the nest."],
-        "took": ["{0} 的一顆棋子回到巢中，另有 20 步可走。", "{0}'s pawn goes back to the nest, and there are 20 more steps to move."],
-        "home": ["一顆棋子到家，另有 10 步可走。", "A pawn is home, and there are 10 more steps to move."],
-        "thirdDouble": ["{0} 第三次擲出雙骰：領先的那顆棋子回到巢中。", "{0} threw a third double: the leading pawn goes back to the nest."],
-        "home4": ["{0} / 4 到家", "{0} of 4 home"],
+        "entered": ["{0} 讓一顆棋子從基地進場。", "{0} brings a piece onto the board from base."],
+        "took": ["{0} 的一顆棋子被送回基地。吃子的一方可以再走 20 步。", "One of {0}'s pieces is sent back to base. The capturing player gets 20 more steps."],
+        "home": ["一顆棋子抵達終點，可以再走 10 步。", "A piece reached the finish, awarding 10 more steps."],
+        "thirdDouble": ["{0} 第三次擲出兩顆同點，跑在最前面的棋子回到基地。", "{0} rolled doubles for the third time, so their leading piece returns to base."],
+        "home4": ["{0}／4 顆抵達終點", "{0} of 4 pieces at the finish."],
         "about": ["關於 Pachisi 及其規則", "About Pachisi and its rules"]
       },
       "gunjinSides": [
@@ -374,7 +374,7 @@
         "red": ["紅方，在近側，先佈陣、先走", "Red, at the near side, arranges and moves first"],
         "blue": ["藍方，在遠側", "Blue, at the far side"],
         "start": ["開始", "Start"],
-        "play": ["玩 →", "Play →"],
+        "play": ["開始玩 →", "Start playing →"],
         "kept": ["保存在這個瀏覽器中：離開再回來，它還在。", "Kept in this browser: leave and come back, and it is here."],
         "card": ["這台裝置上的陸軍棋", "Gunjin on this device"],
         "about": ["關於陸軍棋、它的棋盤與規則", "About Gunjin, its boards and its rules"],
@@ -415,9 +415,9 @@
           },
           "other": ["和局：{0}。", "Drawn: {0}."]
         },
-        "offerDraw": ["提和", "Offer a draw"],
-        "offerDrawAsk": ["要向 {1} 提和（代表 {0}）嗎？如果對方接受，這局就是和局；如果對方拒絕，對局繼續。", "Offer {1} a draw for {0}? If they accept, the game is a draw; if they decline, play goes on."],
-        "offerDrawYes": ["提和", "Offer a draw"],
+        "offerDraw": ["提議和局", "Offer a draw."],
+        "offerDrawAsk": ["要代表 {0} 向 {1} 提議和局嗎？對方接受就以和局結束，拒絕就繼續對局。", "Offer {1} a draw on behalf of {0}? If they accept, the game ends in a draw. If they decline, play continues."],
+        "offerDrawYes": ["提議和局", "Offer a draw."],
         "drawOffered": ["{0} 提出了和局。", "{0} has offered a draw."],
         "drawAsk": ["{0} 提出和局。接受的話，這局就是和局；拒絕，或直接走棋，對局就會繼續。", "{0} offers a draw. Accept it and the game is a draw; decline it, or just move, and play goes on."],
         "drawAccept": ["接受和局", "Accept the draw"],
@@ -431,7 +431,7 @@
           "other": ["{0} 獲勝：{1}。", "{0} wins: {1}."]
         },
         "finalNote": ["對局結束，現在每顆棋子都會顯示出來。", "Every piece is shown now the game is over."],
-        "again": ["再玩一局，同一桌", "Play again, same table"],
+        "again": ["原班人馬再玩一局", "Play again with the same players."],
         "boardLabel": ["{0} 棋盤", "The {0} board"],
         "hiddenBoard": ["傳遞手機時，棋盤會被蓋住。", "The board is covered while the phone is passed."],
         "chosen": ["已選 {0}", "{0} chosen"],
@@ -452,8 +452,8 @@
         "africa": ["非洲", "Africa"],
         "asia": ["亞洲", "Asia"],
         "australia": ["澳洲", "Australia"],
-        "britishIsles": ["英國", "Britain"],
-        "scandinavia": ["北歐", "Nordic"],
+        "britishIsles": ["不列顛群島", "British Isles."],
+        "scandinavia": ["斯堪地那維亞", "Scandinavia."],
         "iberia": ["伊比利半島", "Iberian Peninsula"],
         "maghreb": ["馬格里布", "Maghreb"],
         "france": ["法國", "France"],
@@ -478,8 +478,8 @@
         "placing": ["起始軍隊", "Starting armies"],
         "placingAuto": ["由系統放置", "Placed for you"],
         "placingHand": ["輪流放置", "Place them in turn"],
-        "placingNote": ["「由系統放置」會立刻開始；「輪流放置」則由每個人繞著牌桌，一次放一個軍隊。", "Placed for you starts at once; in turn, everybody places one army at a time round the table."],
-        "play": ["玩 →", "Play →"],
+        "placingNote": ["選「由系統放置」就能立刻開始。選「輪流放置」則依座位順序，每人一次放一支部隊。", "Choose Automatic Placement to start immediately. Choose Take Turns Placing to place one unit at a time in seat order."],
+        "play": ["開始玩 →", "Start playing →"],
         "about": ["關於 Tenka 及其規則", "About Tenka and its rules"],
         "oldSave": ["這台裝置上保存的 Tenka 對局使用的地圖後來已更動，所以無法繼續。請在下方開始新的一局。", "The Tenka game kept on this device used a map that has since changed, so it cannot be continued. Start a new game below."],
         "steps": [
@@ -493,30 +493,30 @@
         "place": {
           "by": 0,
           "is": {
-            "1": ["要放置 1 個軍隊：點你的領地。", "1 army to place: tap your territories."]
+            "1": ["還有 1 支部隊待部署，請點你的領地。", "One unit left to deploy. Tap your territory."]
           },
-          "other": ["要放置 {0} 個軍隊：點你的領地。", "{0} armies to place: tap your territories."]
+          "other": ["還有 {0} 支部隊待部署，請點你的領地。", "{0} units left to deploy. Tap your territory."]
         },
-        "setUp": ["設定階段：在你的一塊領地上放一個軍隊（剩 {0} 個）。", "Set-up: place one army on a territory of yours ({0} left)."],
-        "placeAll": ["全部 {0} 個放在 {1}", "All {0} on {1}"],
-        "mustTrade": ["有五張卡或更多：放置之前先換掉一組。", "Five cards or more: trade a set before placing."],
-        "attackHint": ["點你的一塊有兩個以上軍隊的領地，再點相鄰的領地來進攻。", "Tap one of your territories with two armies or more, then a neighbour to attack."],
+        "setUp": ["在自己的一塊領地上部署一支部隊（還剩 {0} 支）。", "Deploy one unit to a territory you own ({0} left)."],
+        "placeAll": ["將 {0} 支部隊全放到 {1}", "Place all {0} units in {1}."],
+        "mustTrade": ["手牌有五張以上，請先換一組牌再部署。", "You have at least five cards. Trade a set before deploying."],
+        "attackHint": ["先點一塊有至少兩支部隊的己方領地，再點相鄰的領地進攻。", "Tap one of your territories with at least two units, then tap a neighboring territory to attack."],
         "attackTarget": ["{0} 進攻 {1}", "{0} attacks {1}"],
         "roll": ["擲 {0}", "Roll {0}"],
         "blitz": ["擲到分出勝負", "Roll until decided"],
         "doneAttacking": ["進攻完畢", "Done attacking"],
-        "occupy": ["{0} 現在是你的了。要移入多少軍隊？", "{0} is yours. How many armies move in?"],
+        "occupy": ["你已佔領 {0}，要移入幾支部隊？", "You captured {0}. How many units do you want to move in?"],
         "moveIn": ["移入 {0}", "Move {0} in"],
-        "fortifyHint": ["在由你自己的土地相連的兩塊領地之間，移動一次軍隊，或結束你的回合。", "Move armies once between two of your territories joined by your own land, or end your turn."],
+        "fortifyHint": ["可以在兩塊由己方領地相連的領地之間調動一次部隊，也可以直接結束回合。", "You may move units once between two territories connected through your own territory, or end the turn."],
         "fortifyPair": ["從 {0} 到 {1}", "From {0} to {1}"],
         "fortify": ["移動 {0}", "Move {0}"],
         "endTurn": ["結束回合", "End turn"],
         "armies": {
           "by": 0,
           "is": {
-            "1": ["1 個軍隊", "1 army"]
+            "1": ["1 支部隊", "1 unit."]
           },
-          "other": ["{0} 個軍隊", "{0} armies"]
+          "other": ["{0} 支部隊", "{0} units."]
         },
         "territories": {
           "by": 0,
@@ -528,12 +528,12 @@
         "cards": {
           "by": 0,
           "is": {
-            "1": ["1 張卡", "1 card"]
+            "1": ["1 張牌", "1 card."]
           },
-          "other": ["{0} 張卡", "{0} cards"]
+          "other": ["{0} 張牌", "{0} cards."]
         },
-        "hand": ["你的卡", "Your cards"],
-        "noCards": ["還沒有卡：這個回合占領一塊領地就能得到一張。", "No cards yet: take a territory this turn to earn one."],
+        "hand": ["你的手牌", "Your hand."],
+        "noCards": ["還沒有手牌。這回合佔領一塊領地就能拿到一張牌。", "You have no cards yet. Capture a territory this turn to get one card."],
         "trade": ["換取 {0}", "Trade for {0}"],
         "out": ["出局", "out"],
         "mapOf": {
@@ -610,10 +610,10 @@
         "gaveUpText": {
           "by": 1,
           "is": {
-            "true": ["故事 {0} 尚未解開。它仍保持開放，可以再試。", "Story {0} is left unsolved. It stays open to try again."],
-            "false": ["第 {0} 關尚未解開。它仍保持開放，可以再試。", "Level {0} is left unsolved. It stays open to try again."]
+            "true": ["故事 {0} 還沒完成，隨時可以再試。", "Story {0} is still unfinished. You can try again at any time."],
+            "false": ["第 {0} 關還沒解開，隨時可以再試。", "Level {0} is still unsolved. You can try again at any time."]
           },
-          "other": ["故事 {0} 尚未解開。它仍保持開放，可以再試。", "Story {0} is left unsolved. It stays open to try again."]
+          "other": ["故事 {0} 還沒完成，隨時可以再試。", "Story {0} is still unfinished. You can try again at any time."]
         },
         "next": ["下一關 →", "Next level →"],
         "nextStory": ["下一個故事 →", "Next story →"],

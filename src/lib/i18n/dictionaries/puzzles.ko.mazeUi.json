@@ -9,7 +9,7 @@
           },
           "network": {
             "label": ["네트워크", "Network"],
-            "blurb": ["모든 조각이 물을 날라야 하므로 여분이 없어요. 판 전체가 하나의 파이프 묶음이에요.", "Every piece must carry water, so there are no spares: the whole board is one set of pipes."]
+            "blurb": ["판 전체가 하나의 물길로 이어져야 해요. 물이 흐르지 않는 파이프 조각이 있으면 안 돼요.", "The entire board must form one connected water network. Every pipe piece must carry water."]
           },
           "inlet-outlet": {
             "label": ["유입구에서 유출구까지", "Inlet to outlet"],
@@ -23,11 +23,11 @@
           },
           "big": {
             "label": ["큰 조각", "Big pieces"],
-            "blurb": ["일부 조각은 커요. 네 칸이 한 조각이고 입구가 최대 여덟 개예요. 탭하면 조각 전체가 제자리에서 4분의 1바퀴 돌아요. 네트워크이므로 모든 조각이 물을 날라야 해요.", "Some pieces are big: four squares that are one piece, with up to eight openings. A tap turns the whole piece a quarter, where it stands. A network, so every piece must carry water."]
+            "blurb": ["큰 조각 하나는 네 칸을 차지하고 입구가 최대 여덟 개예요. 탭하면 큰 조각 전체가 제자리에서 4분의 1바퀴 돌아요. 네트워크에서는 모든 조각으로 물이 흘러야 해요.", "A large piece occupies four cells and has up to eight openings. Tap to turn the whole piece a quarter turn in place. In a network, water must flow through every piece."]
           },
           "turn": {
             "label": ["블록 돌리기", "Block turns"],
-            "blurb": ["조각 네 개가 있는 일부 정사각형은 테두리가 둘러져 있어요. 탭하면 네 조각이 함께 4분의 1바퀴 돌고, 각각 돌면서 다음 자리로 옮겨 가요. 네트워크이므로 모든 조각이 물을 날라야 해요.", "Some squares of four pieces are ringed: a tap turns all four together a quarter, each moving round to the next place as it turns. A network, so every piece must carry water."]
+            "blurb": ["테두리로 묶인 조각 네 개 중 하나를 탭하면 네 조각이 함께 4분의 1바퀴 돌아요. 각 조각도 돌면서 다음 칸으로 옮겨 가요. 네트워크에서는 모든 조각으로 물이 흘러야 해요.", "Tap one of four pieces grouped within a border to rotate all four a quarter turn. Each piece turns and moves to the next cell. In a network, water must flow through every piece."]
           }
         },
         "twists": {
@@ -70,11 +70,11 @@
             "says": ["같은 크기의 판 중에서 이 레벨이 얼마나 어려운지 잰 값이에요. 첫눈에 분명한 것이 얼마나 적은지, 몇 번 살펴봐야 하는지, 얼마나 많이 시험해 봐야 하는지를 봐요.", "How hard this level measured among boards of its size: how little is plain at the first look, how many looks it takes, and how much has to be tried."]
           },
           "teaches": {
-            "says": ["이 블록의 새로운 아이디어예요. 15번째 레벨이 부드럽게 보여 줘요.", "This block's new idea: its 15th level shows it gently."]
+            "says": ["15번째 레벨에서 이 묶음의 새 규칙을 가볍게 익혀요.", "Level 15 gives an easy introduction to this block’s new rule."]
           },
           "tests": {
             "label": ["블록의 시험", "Block's test"],
-            "says": ["이 블록의 시험이에요. 16번째 레벨이 그 변화를 세게 써요.", "This block's test: its 16th level uses its twist hard."]
+            "says": ["16번째 레벨은 이 묶음의 새 규칙을 제대로 써 봐야 풀 수 있어요.", "Level 16 requires using the block’s new rule to solve it."]
           }
         },
         "modes": {
@@ -103,7 +103,7 @@
           "levelsNote": ["모든 크기에 고정된 레벨이 있어요. 14×14까지는 256개, 아주 큰 판은 64개이고 쉬움부터 어려움까지 있으며, 각각 정답이 정확히 하나예요. 레벨에는 변화가 붙을 수 있어요. 펌프 여러 개, 잠긴 조각, 벽, 이어지는 가장자리, 또는 유입구에서 유출구까지 하나의 길이에요. 16개 레벨로 된 한 블록은 앞 블록을 풀면 열려요.", "Every size has fixed levels, 256 of them up to 14×14 and 64 on the huge boards, easy to hard, and each has exactly one answer. A level can come with a twist: several pumps, locked pieces, walls, edges that join, or a single path from an inlet to an outlet. A block of 16 levels opens when the one before it is solved."],
           "levelsLine": ["16가지 크기마다 고정된 레벨도 있어요. 쉬움에서 어려움까지, 5×5부터 14×14까지와 긴 판 5×7, 6×10, 8×14는 크기마다 256개, 아주 큰 20×20, 28×28, 20×50은 크기마다 64개예요.", "Also fixed levels at each of 16 sizes, easy to hard: 256 at each from 5×5 to 14×14 and the long boards 5×7, 6×10 and 8×14, and 64 at each of the huge 20×20, 28×28 and 20×50."],
           "levelsNoHint": ["레벨에는 힌트가 없으므로 그 기록은 누구와도 비교할 수 있어요", "A level has no hint, so a time on it is one anybody can be compared with"],
-          "levelsNoHelp": ["레벨에는 힌트도 시계도 없으므로 그 기록은 누구와도 비교할 수 있어요.", "A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "levelsNoHelp": ["고정 레벨에는 힌트도 시간 제한도 없어요. 누구와도 기록을 비교할 수 있어요.", "Fixed levels have no hints or time limit. Your records can be compared with anyone’s."],
           "howTo": ["조각을 탭하면 4분의 1바퀴 돌아요. 물은 펌프에서 이어진 모든 파이프를 따라 흐르고, 열린 끝에서는 새어 나와요.", "Tap a piece to turn it a quarter. The water runs from the pump along every pipe that joins, and drips out of any open end."],
           "turn": ["돌리기", "Turn"],
           "status": {
@@ -706,7 +706,7 @@
         },
         "copy": {
           "levelsNote": ["레벨은 말뚝 몇 개와 목표 구멍이 있는 판이고 모든 사람에게 같아요. 길이를 고른 다음 그 안의 레벨을 고르세요. 시작은 아직 풀지 않은 첫 레벨을 해요. 레벨에는 힌트도 시계도 없으므로 그 기록은 누구와도 비교할 수 있어요.", "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
-          "howTo": ["말뚝을 탭한 다음 뛰어 갈 빈 구멍을 탭하거나, 말뚝을 그곳으로 드래그하세요. 말뚝 하나만 목표에 남기세요.", "Tap a peg, then the empty hole it should jump to, or drag it there. Leave one peg, in the goal."],
+          "howTo": ["말뚝을 탭한 다음 뛰어갈 빈 구멍을 탭하거나, 말뚝을 그곳으로 드래그하세요. 목표 구멍에 말뚝 하나만 남기면 돼요.", "Tap a peg and the empty hole it will jump to, or drag the peg there. Leave only one peg in the target hole."],
           "status": {
             "by": 0,
             "is": {
@@ -733,8 +733,8 @@
       },
       "cube": {
         "label": ["{0}×{0} 큐브예요. 스티커를 드래그하면 그 층이 돌아가고, 큐브 주변을 드래그하면 큐브를 둘러볼 수 있어요.", "A {0}×{0} cube. Drag a sticker to turn its layer, or drag around the cube to look at it."],
-        "inspecting": ["살펴보세요. 시계는 {0} 뒤에 또는 첫 번째 돌리기와 함께 시작해요.", "Look it over: the clock starts in {0} or with your first turn."],
-        "howTo": ["스티커를 드래그하면 그 층이 돌아가요. 큐브 주변을 드래그하면 둘러볼 수 있어요. 스티커 위에서 휠을 굴리면 그 행이, Ctrl+휠은 그 열이, Shift+휠은 그 면이 돌아가요. 키: R L U D F B, 뒷면은 Shift, M E S, x y z, 안쪽 층은 앞에 숫자를 붙여요.", "Drag a sticker to turn its layer; drag around the cube to look. Wheel over a sticker turns its row, Ctrl+wheel its column, Shift+wheel its face. Keys: R L U D F B, Shift for back, M E S, x y z, a digit first for an inner layer."],
+        "inspecting": ["큐브를 먼저 살펴보세요. {0} 뒤에 시간이 재기 시작해요. 그 전에 층을 돌리면 바로 시작돼요.", "Inspect the cube first. Timing begins after {0}, or immediately if you turn a layer before then."],
+        "howTo": ["스티커를 드래그하면 그 층이 돌아가고, 큐브 주변을 드래그하면 전체를 돌려 볼 수 있어요. 스티커 위에서 휠을 굴리면 행, Ctrl과 함께 굴리면 열, Shift와 함께 굴리면 면이 돌아가요. 키보드에서는 R L U D F B로 면, M E S로 가운데 층, x y z로 큐브 전체를 돌려요. Shift를 함께 누르면 반대 방향으로 돌려요. 안쪽 층을 돌리려면 앞에 숫자를 입력하세요.", "Drag a sticker to turn its layer, or drag around the cube to turn your view. Wheel over a sticker turns its row, Ctrl with the wheel turns its column, and Shift with the wheel turns its face. On the keyboard, R L U D F B turn faces, M E S turn middle layers, and x y z turn the whole cube. Hold Shift to reverse the turn. Enter a number first for an inner layer."],
         "solving": ["모든 면이 한 가지 색이 될 때까지 돌리세요.", "Turn it until every face is one colour."],
         "scramble": ["섞기", "Scramble"],
         "undo": ["되돌리기", "Undo"],
@@ -815,15 +815,15 @@
         },
         "hexagon": {
           "label": ["육각형", "Hexagon"],
-          "says": ["벌집이에요. 모든 칸에 이웃이 여섯이라서 선이 위아래, 좌우, 그리고 두 대각선 방향으로 갈 수 있어요.", "A honeycomb: every cell has six neighbours, so a line may run up and down, side to side, and along both slants."]
+          "says": ["벌집 모양 판이에요. 안쪽 칸은 여섯 이웃과 맞닿아 있어요. 선은 칸의 변을 따라 이어진 여섯 방향 중 하나로 갈 수 있어요.", "A honeycomb board. Interior cells touch six neighbors. A line can run in any of the six directions connected by the cell edges."]
         },
         "teaches": {
           "label": ["새로운 것: {0}", "New: {0}"],
-          "says": ["이 블록의 새로운 아이디어예요. 15번째 레벨이 부드럽게 보여 줘요.", "This block's new idea: its 15th level shows it gently."]
+          "says": ["15번째 레벨에서 이 묶음의 새 규칙을 가볍게 익혀요.", "Level 15 gives an easy introduction to this block’s new rule."]
         },
         "tests": {
           "label": ["블록의 시험", "Block's test"],
-          "says": ["이 블록의 시험이에요. 16번째 레벨이 그 변화를 세게 써요.", "This block's test: its 16th level uses its twist hard."]
+          "says": ["16번째 레벨은 이 묶음의 새 규칙을 제대로 써 봐야 풀 수 있어요.", "Level 16 requires using the block’s new rule to solve it."]
         }
       }
     }

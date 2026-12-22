@@ -1,7 +1,7 @@
 {
   "families": {
     "five-in-a-row": {
-      "blurb": ["经典及其比赛形式。从五子棋开始；其余的都是收紧规则。", "The classic and its tournament forms. Start with Gomoku; the rest tighten the rules."],
+      "blurb": ["经典五子棋及其比赛变体。先从五子棋玩起，其他变体的规则更严格。", "Classic Gomoku and its tournament variants. Start with Gomoku. The other variants have stricter rules."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "drops": {
@@ -9,23 +9,23 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "flips": {
-      "blurb": ["到终局之前，没有什么是你的。夹住一排对方颜色的棋子，它们就会翻转，或者把一对棋子从棋盘上吃掉。", "Nothing is yours until the end. Bracket a run of the other colour and it turns, or take a pair off the board."],
+      "blurb": ["胜负要到最后才见分晓。夹住一排对方的棋子，就能翻转它们；有些玩法则是夹住一对棋子，把它们吃掉。", "The result is only settled at the end. Trap a row of opposing pieces to flip them. In some variants you trap a pair and capture them."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "strange-boards": {
-      "blurb": ["不守规矩的棋盘：相连的边，从一开始就挡路或下到一半落下的岩石，从队列中摆放的棋块，以及可以旋转的象限。", "Boards that do not behave: edges that join, rocks in the way from the start or falling part way through, pieces laid from a queue, and quarters that turn."],
+      "blurb": ["这些棋盘各有花样：有的边缘相连，有的开局就有石块挡路，或下到一半才落下石块，还有的要按顺序摆放棋块，或能转动棋盘的四个分区。", "These boards each have a twist: some have connected edges, some have rocks in the way from the start or falling partway through, and others have pieces placed in order or four sections of the board that can be turned."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "checkers": {
-      "blurb": ["没有连线，没有队列，棋盘上也没有满满的棋子。把对方的棋子跳吃下棋盘，否则就会无棋可走。", "No lines, no queue, no board full of stones. Jump the other side's pieces off, or be left with no move at all."],
+      "blurb": ["这类游戏不用连线，也不用排队落子，棋盘开局也没摆满。跳过对方的棋子就能吃掉它，最后无棋可走的一方落败。", "These games require no lines or queues of stones and do not start with a full board. Jump an opposing piece to capture it. The side left without a move loses."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "territory": {
-      "blurb": ["没有线要连。看终局时你站在哪里取胜：围住比对方更多的棋盘，把你自己的棋子或你的两条边连起来，率先到达对面，或让对方无路可走。", "No lines to make. Win by where you stand when it ends: surround more of the board than the other side, join your own men or your two edges, reach the far side first, or leave the other side nowhere to go."],
+      "blurb": ["这类游戏不靠排成一线取胜。这些游戏的胜负取决于棋子最后的位置：比对方围住更多地盘、连通自己的棋子或棋盘的两条边、抢先到达对面，或让对方无棋可走。", "These games are not won by making a line. These games are won by the final positions of the pieces: surround more territory than your opponent, connect your pieces or two edges of the board, reach the other side first, or leave the opponent with no move."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "small-boards": {
-      "blurb": ["能一直算到底的游戏，诀窍在于不能做什么的游戏，还有九子棋——棋子被布下、移动和吃掉。", "Games you can read to the end, games where the trick is what you must not do, and Nine Men's Morris, where men are laid, moved and taken."],
+      "blurb": ["有的游戏可以一路算到终局，有的考你能不能避开规则禁止的走法。还有九子棋，要摆棋子、移动棋子，再吃掉对方的棋子。", "Some games can be calculated all the way to the end, and some test whether you can avoid forbidden moves. There is also Nine Men’s Morris, where you place and move pieces and capture opposing pieces."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "numbers": {
@@ -41,19 +41,19 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "cards": {
-      "blurb": ["用一副牌玩的游戏，由我们绘制：一个人玩的纸牌接龙、空当接龙和蜘蛛纸牌，以及围着一台设备玩的家庭纸牌游戏，任何空座位都有机器人代打。", "Games with a deck of cards, drawn by us: Solitaire, FreeCell and Spider for one, and the family card games round one device, with a computer in any empty seat."],
+      "blurb": ["用本站绘制的纸牌玩游戏：一个人可以玩纸牌接龙、空当接龙和蜘蛛纸牌，也可以和家人朋友共用一台设备打牌。空位都可以由机器人补上。", "Play with cards illustrated by the site: play Solitaire, FreeCell and Spider alone, or share a device to play cards with family and friends. Bots can fill any empty seats."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "table-cards": {
-      "blurb": ["桌上的纸牌游戏，一次出一张牌，任何空座位都有机器人代打：一张红桃都不拿，叫出你要赢的墩数，在克里比奇中一路计分到121，在战争中翻开你的牌，或在Hitotsu中让颜色或数字相配，率先出完牌。", "Card games for a table, played a card at a time with a computer in any empty seat: take none of the hearts, bid the tricks you will take, peg your way to 121 at cribbage, turn your cards over at War, or match the colour or the number to be first out of cards at Hitotsu."],
+      "blurb": ["这些游戏一张张出牌，空位都可以由机器人补上：红心大战里躲开红桃，叫牌游戏里报出你要赢的墩数，克里比奇里抢先拿到 121 分，「战争」里比谁翻出的牌大，Hitotsu 里按颜色或数字接牌，争取先出完手牌。", "These games are played one card at a time and bots can fill empty seats: avoid hearts in Hearts, bid the tricks you will take in bidding games, race to 121 in Cribbage, compare turned-over cards in War, or match colors or numbers in Hitotsu to empty your hand first."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "tables": {
-      "blurb": ["双陆棋及其棋盘上玩的游戏：把十五颗棋子跑回家，击中对方的孤子，比赛中还有加倍骰。四颗棋子在后，全部在一个点位上，各三颗，从中央栏出发，输了才赢，或者用三颗骰子玩的罗马游戏。", "Backgammon and the games played on its board: race fifteen checkers home and hit the other side's blots, with the doubling cube for a match. Four checkers back, all on one point, three each, off the bar, played to lose, or the Roman game with three dice."],
+      "blurb": ["双陆棋和在同一棋盘上玩的变体：比谁先把十五枚棋子送回家，途中可以吃掉对方的单子。比赛还用加倍骰。其他玩法有四子留后、全子同点、每方三子、从中央栏出发、反向玩法，以及用三颗骰子的古罗马玩法。", "Backgammon and variants on the same board: race to get fifteen pieces home and hit opposing blots along the way. Matches also use a doubling cube. Other variants include four pieces back, all pieces on one point, three pieces a side, starting from the bar, playing to lose, and the Roman game with three dice."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dice": {
-      "blurb": ["由骰子决定的游戏：掷骰，保留你想要的点数并按它们组成的牌型计分，冒险碰运气，对每个人杯子底下的骰子叫价，把筹码在桌边传递，或者按骰子显示的点数让你的棋子赛跑回家。", "Games the dice decide: roll, hold the ones you want and score what they make, press your luck, bid on what is under everybody's cup, pass counters round the table, or race your pawns home by what they show."],
+      "blurb": ["掷骰子，留下想保留的骰子，按掷出的组合计分。你还可以继续掷骰碰运气、猜大家骰盅下某个点数有几颗、在玩家之间传递筹码，或按骰子点数抢先把棋子送回家。", "Roll, keep the dice you want, and score their combination. You can also press your luck and roll again, bid how many dice of a face are under everyone’s cups, pass counters among players, or use the dice to race your pieces home."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "party": {
@@ -61,25 +61,25 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "word-games": {
-      "blurb": ["由字母组成的游戏：用六次猜测找出一个隐藏的单词，可以用英语、法语、德语或假名；用你自己的字母块拼出填字游戏；把六个单词交换进一个格阵；给一个单词添字母却不能把它拼完；根据形状、旗帜或首都说出一个国家；以及用蜂巢里的七个字母组词。", "Games made of letters: a hidden word to find in six guesses, in English, French, German or kana, a crossword to build from your own tiles, six words to swap into a lattice, a word to add letters to without finishing it, a country to name from its shape, flag or capital, and seven letters in a hive to make words from."],
+      "blurb": ["六次之内猜出隐藏的词，可以玩英语、法语、德语或日语假名版。也可以用自己的字母牌拼填字格，交换字母把六个词拼进网格，给词逐个添字母却不能先拼出完整的词，根据轮廓、国旗或首都猜国家，或者用蜂巢里的七个字母组词。", "Find the hidden word in six guesses in English, French, German or Japanese kana. Or build a crossword with your own tiles, swap letters to make six words fit a grid, add letters without being the one to finish a word, guess a country from its outline, flag or capital, or make words from seven letters in a hive."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "karakuri": {
-      "blurb": ["给手指玩的小游戏，每关一两分钟。把木块滑出来，把颜色倒开，拧下板子，按正确顺序拔掉销钉，剪断正确的绳子，画一个避难所，把手臂伸长绕过桩子，或为任务选对工具。独自游玩，从不计分，无需注册。", "Small games for a finger, a minute or two a level. Slide a block out, pour the colours apart, unscrew the plates, pull the pins in the right order, cut the right rope, draw a shelter, stretch an arm round the pegs, or choose the right tool for the job. Played alone, never rated, nothing to sign up for."],
+      "blurb": ["一指就能玩的小游戏，每关一两分钟。滑出木块、把不同颜色的液体分开、拧下螺丝卸掉板子、按顺序拔销钉、剪对绳子、画出庇护所、伸长手臂绕过桩子，或者给任务选对工具。单人游玩，无需注册，也不计等级分。", "One-finger minigames, a minute or two per level. Slide out blocks, separate colored liquids, unscrew and remove plates, pull pins in order, cut the right rope, draw a shelter, stretch an arm around pegs, or choose the right tool. Play alone, with no sign-up and no rating."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "houseki": {
-      "blurb": ["一次一关、一个人玩的宝石和石头谜题。旋转一列下落的三颗，把一对变成连锁，拿走成组的石头，交换相邻的，把一块磁性方块放到有吸力的地板上，或把三种形状摆在棋盘上消除满行。每种都有五十关以上的分级关卡，附带教学和每日挑战，独自游玩。通过一关会得到积分。", "Gem and stone puzzles for one, a level at a time. Cycle a falling column of three, turn a pair into chains, take groups of stones, swap neighbours, set a magnetic block down on a floor that pulls, or lay three shapes on a board and clear full lines. Fifty or more graded levels in each, with lessons and a Daily, played alone. A level won earns points."],
+      "blurb": ["单人宝石和石块谜题，一次挑战一关。可以调整一列三颗下落宝石的顺序，用一对宝石触发连锁，消除成组的石块，交换相邻的棋块，把磁性方块放到会吸住它的地板上，或摆放三种形状的方块，消除填满的整行。每种玩法都有至少五十关，难度分级，还有教学和每日挑战。通关可获积分。", "Solo gem and stone puzzles, one level at a time. Cycle a falling column of three gems, use a pair to trigger chains, remove groups of stones, swap adjacent pieces, put a magnetic block on a floor that attracts it, or place three shapes to clear full rows. Each game has at least fifty graded levels, tutorials and a daily challenge. Clearing a level earns points."],
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "alsoListed": {
     "chineseCheckers/checkers": {
-      "why": ["只在名字上是跳棋：没有吃子，没有升王——你要把你的十枚棋子赛跑到星形的对面角。", "Checkers by name only: nothing is taken and nothing is crowned — you are racing your ten pieces to the far point of the star."],
+      "why": ["中国跳棋虽叫跳棋，却不用吃子，也不用升王。谁先把自己的十枚棋子全部移进星形棋盘对面的营地，谁就赢。", "Chinese Checkers has checkers in its name, but there is no capturing or crowning. The first to move all ten pieces into the opposite camp on the star board wins."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "chineseCheckers/party": {
-      "why": ["同屏对战，最多六人：两人、三人、四人或六人围着一台设备，每人把十枚棋子赛跑穿过星形棋盘。", "Pass and play for up to six: two, three, four or six players round one device, each racing ten pieces across the star."],
+      "why": ["两人、三人、四人或六人可共用一台设备轮流下棋。比比谁先把自己的十枚棋子全部移进星形棋盘对面的营地。", "Two, three, four or six people can take turns on one device. Race to move all ten of your pieces into the opposite camp on the star board."],
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   }

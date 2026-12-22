@@ -37,10 +37,10 @@
       "kumimojiWallpaper": {
         "openLabel": ["Fond d’écran de vos mots croisés", "Wallpaper of your crosswords"],
         "heading": ["Fond d’écran de mots croisés", "Crossword wallpaper"],
-        "loading": ["Récupération de vos mots croisés terminés…", "Fetching your finished crosswords…"],
+        "loading": ["Chargement de vos grilles terminées…", "Loading your completed crosswords…"],
         "failed": ["Vos mots croisés n’ont pas pu être récupérés pour le moment. Fermez cette fenêtre et réessayez.", "Your crosswords could not be fetched just now. Close this and try again."],
         "empty": ["Vous n’avez pas encore terminé de mots croisés. Chacun de ceux que vous terminez est conservé, et cette image les dispose tous ensemble.", "You have not finished a crossword yet. Every one of those you finish is kept, and this picture lays them all out together."],
-        "emptyLink": ["Construisez votre premier →", "Build your first →"],
+        "emptyLink": ["Créer ma première grille →", "Build my first grid →"],
         "name": {
           "by": 1,
           "is": {
@@ -71,7 +71,7 @@
         "blurb": ["Choisissez un jeu de couleurs prêt à l’emploi, ou composez le vôtre. Le labyrinthe reste toujours facile à voir.", "Pick a ready-made set, or mix your own. The maze always stays easy to see."],
         "themes": ["Jeux de couleurs prêts à l’emploi", "Ready-made sets"],
         "own": ["Créez le vôtre", "Make your own"],
-        "frame": ["Bordure", "Border"],
+        "frame": ["Bordure du plateau", "Board border"],
         "paper": ["Fond", "Background"],
         "ink": ["Labyrinthe", "Maze"],
         "reset": ["Réinitialiser", "Reset"],

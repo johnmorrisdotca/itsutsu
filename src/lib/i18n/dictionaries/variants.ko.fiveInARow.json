@@ -10,12 +10,12 @@
         ["여섯 개 이상의 장목도 승리로 쳐요.", "An overline of six or more counts as a win."],
         ["어느 색이든 먼저 시작할 수 있고, 첫 돌을 추첨으로 정할 수도 있어요.", "Either colour may open, or the first stone can be drawn by lot."]
       ],
-      "board": ["크기는 자유예요. 15×15에서는 완벽하게 두면 흑이 이긴다는 것이 증명되어 있어서, 더 강한 플레이어들은 첫 돌을 양보하거나 오프닝 규약을 골라요.", "Any size. Black has a proven forced win on 15×15 with perfect play, so stronger players give the first stone away or pick an opening protocol."],
+      "board": ["판 크기를 고를 수 있어요. 15×15에서는 양쪽이 최선의 수를 두면 흑이 이긴다는 것이 증명됐어요. 그래서 실력 차이가 나면 강한 쪽이 첫 수를 양보하거나 별도의 오프닝 규칙을 골라요.", "You can choose the board size. On 15×15 it has been proved that Black wins if both sides play their best moves. So when there is a difference in skill, the stronger player gives up the first move or chooses a separate opening rule."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "standard": {
       "label": ["토너먼트 오목", "Tournament Gomoku"],
-      "tagline": ["정확히 다섯 개일 때만 이겨요. 여섯 개 이상은 아니에요.", "Exactly five wins. Six or more does not."],
+      "tagline": ["돌을 정확히 다섯 개 이어야 이겨요. 여섯 개부터는 장목이에요.", "Exactly five stones in a row wins. A row of six or more is an overline."],
       "origin": ["Gomocup에서 하는 토너먼트 형식의 오목이에요. 평범한 게임에서 장목을 없앤 거예요.", "The tournament form of Gomoku, as played at Gomocup: the plain game with the overline taken away."],
       "rules": [
         ["플레이어는 차례대로 돌을 하나씩 놓아요.", "Players take turns placing one stone."],
@@ -32,9 +32,9 @@
       "origin": ["일본의 토너먼트 게임으로, 국제 렌주 연맹이 규칙을 정리했어요.", "The Japanese tournament game, codified by the Renju International Federation."],
       "rules": [
         ["흑이 먼저 시작해요. 흑은 정확히 다섯 개로 이기고, 백은 다섯 개 이상이면 이겨요.", "Black opens. Black wins with exactly five; white wins with five or more."],
-        ["흑은 열린 3을 동시에 두 개 만드는 돌 (三三), 4를 동시에 두 개 만드는 돌 (四四), 여섯 개 이상이 이어지는 돌 (長連)을 놓을 수 없어요. 그런 점은 판에 표시되고 둘 수 없어요.", "Black may not play a stone that makes two open threes at once (三三), two fours at once (四四), or six or more in a row (長連). Those points are marked on the board and cannot be played."],
-        ["금지된 모양과 같은 순간에 만들어진 다섯 개는 여전히 흑의 승리예요.", "A five made at the same moment as a forbidden shape still wins for black."],
-        ["3은 그것을 열린 4로 만드는 점이 그 자체로 허용될 때만 3으로 쳐요. 엔진이 그것을 미리 읽기 때문에, 표시는 정확해요.", "A three only counts if the point that would turn it into an open four is itself allowed. The engine reads that ahead, so the marks are exact."],
+        ["흑은 한 수로 열린 삼을 두 개 만들거나(三三), 사를 두 개 만들거나(四四), 여섯 개 이상을 이을 수 없어요(長連). 해당 교차점은 판에 표시되며 흑이 둘 수 없어요.", "Black cannot make two open threes (三三), two fours (四四), or a row of six or more (長連) in one move. Those intersections are marked on the board and Black cannot play there."],
+        ["흑이 정확히 다섯 개를 이으면, 같은 수로 금수 모양을 함께 만들더라도 이겨요.", "If Black connects exactly five, Black wins even if the same move creates a forbidden shape."],
+        ["합법적인 수로 열린 사를 만들 수 있어야 삼으로 쳐요. 사이트는 그 수까지 읽어서 금수 자리를 표시해요.", "A three counts only if an open four can be made legally. The site reads ahead to that move to mark forbidden points."],
         ["백에게는 어떤 종류의 제한도 없어요.", "White has no restrictions of any kind."]
       ],
       "board": ["15×15. RIF 오프닝을 고르면 색을 바꾸는 고전적인 제한 시작으로 둘 수 있어요.", "15×15. Choose the RIF opening to play the classic restricted start with a colour swap."],
@@ -55,7 +55,7 @@
     },
     "caro": {
       "label": ["Caro", "Caro"],
-      "tagline": ["정확히 다섯 개이면서 양끝이 막히지 않았을 때만 이겨요.", "Exactly five wins, and only if it is not shut in at both ends."],
+      "tagline": ["돌 다섯 개를 정확히 이어야 이겨요. 양끝이 모두 상대 돌에 막힌 줄은 승리로 치지 않아요.", "Exactly five stones in a row wins. A line blocked by opposing stones at both ends does not win."],
       "origin": ["베트남의 게임으로, 전통적으로 모눈종이에서 해요.", "The Vietnamese game, traditionally played on squared paper."],
       "rules": [
         ["플레이어는 차례대로 돌을 하나씩 놓아요. 흑이 먼저 시작해요.", "Players take turns placing one stone. Black opens."],
@@ -74,7 +74,7 @@
         ["흑은 돌 하나로 시작해요. 그다음부터는 플레이어가 한 차례에 돌 두 개를 놓아요.", "Black opens with a single stone. From then on each player places two stones per turn."],
         ["여섯 개 이상이 한 줄로 이어지면 이겨요.", "Six or more in a row wins."],
         ["금지되는 것은 없고 스왑도 없어요. 한 차례에 돌 두 개를 놓는 것이 첫 수의 균형을 맞춰 줘요.", "Nothing is forbidden and there is no swap: placing two stones a turn is what balances the first move."],
-        ["양끝이 열린 4는 이미 막을 수 없어서, 오목보다 위협이 더 빨리 와요.", "A line of four with both ends open is already unstoppable, so threats arrive faster than in gomoku."]
+        ["양끝이 열린 사를 막으려면 돌 두 개가 필요해요. 상대에게 이런 위협을 모두 막는 데 돌 세 개 이상이 필요하면 한 차례에 막을 수 없어요.", "A four open at both ends takes two stones to block. If the opponent needs three or more stones to block all such threats, they cannot do so in one turn."]
       ],
       "board": ["19×19가 표준 판이에요. 15×15는 더 짧은 게임이 돼요.", "19×19 is the standard board. 15×15 gives a shorter game."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -89,7 +89,7 @@
         ["다섯 개 없이 판이 가득 차면, 먼저 시작한 플레이어가 이겨요.", "If the board fills with no five, the player who opened wins."],
         ["돌을 하나 놓을 때마다 나중에 둘 수 있는 안전한 점이 하나씩 줄어요. 이 게임은 그것을 세는 게임이에요.", "Every stone you place is one fewer safe point later. The game is about counting them."]
       ],
-      "board": ["9×9는 날카롭고, 15×15는 길고 느린 조이기예요.", "9×9 is sharp; 15×15 is a long, slow squeeze."],
+      "board": ["9×9에서는 금방 안전한 자리가 줄어요. 15×15에서는 상대가 피할 곳을 더 오래 좁혀 가야 해요.", "On 9×9, safe moves disappear quickly. On 15×15, it takes longer to narrow down your opponent’s safe options."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "hexFive": {

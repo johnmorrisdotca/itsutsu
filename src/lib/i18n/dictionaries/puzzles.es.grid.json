@@ -35,7 +35,7 @@
           "step": ["un rectángulo", "a rectangle"]
         },
         "akari": {
-          "howTo": ["Toque una casilla blanca para poner una bombilla en ella.", "Tap a white square to put a bulb in it."],
+          "howTo": ["Toque una casilla blanca para colocar una bombilla.", "Tap a white square to place a light bulb."],
           "step": ["una bombilla", "a bulb"]
         },
         "loop": {
@@ -54,7 +54,7 @@
         }
       },
       "jirai": {
-        "howTo": ["Toque una casilla para descubrirla. Mantenga pulsada, o active Bandera, para marcar una mina con una bandera.", "Tap a square to uncover it. Press and hold, or turn on Flag, to flag a mine."],
+        "howTo": ["Toque una casilla para descubrirla. Para marcar una posible mina, mantenga presionada la casilla o active Bandera y luego tóquela.", "Tap a square to uncover it. To flag a possible mine, press and hold the square or turn on Flag and then tap it."],
         "flagging": ["Bandera está activada: toque una casilla para marcarla, y otra vez para quitar la bandera.", "Flag is on: tap a square to flag it, and again to take the flag off."],
         "label": ["Tablero de Jirai, {0} por {0}. Toque una casilla para descubrirla; mantenga pulsada, o haga clic derecho, para marcarla con una bandera.", "Jirai board, {0} by {0}. Tap a square to uncover it; press and hold, or right-click, to flag it."],
         "minesLeft": {

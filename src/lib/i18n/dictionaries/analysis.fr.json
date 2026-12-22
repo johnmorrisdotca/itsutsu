@@ -12,7 +12,7 @@
     },
     "ahead": {
       "label": ["Vous menez le jeu", "You are dictating play"],
-      "detail": ["Votre adversaire doit répondre à vos menaces. Continuez d’en créer.", "Your opponent has to answer your threats. Keep creating them."],
+      "detail": ["Votre adversaire doit parer vos menaces. Continuez à le mettre sous pression.", "Your opponent has to fend off your threats. Keep putting pressure on them."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "even": {

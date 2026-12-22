@@ -2,7 +2,7 @@
   "phrases": {
     "mosaic.heading": { "text": "게임 배경화면", "back": "Game wallpaper", "review": { "by": "agent", "on": "2026-12-15" } },
     "mosaic.openLabel": { "text": "모든 국면", "back": "Every position", "review": { "by": "agent", "on": "2026-12-15" } },
-    "mosaic.blurb": { "text": "이 게임의 모든 국면을 순서대로, 화면 크기의 이미지 한 장에 담아요. 브라우저에서 만들며, 어디로도 전송되지 않아요.", "back": "Every position of this game, in order, on one image the size of your screen. Made in your browser; nothing is sent anywhere.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "mosaic.blurb": { "text": "게임의 모든 형세를 순서대로 한 장에 담아 배경화면으로 만들어요. 이미지는 브라우저에서 만들며 어디에도 보내지 않아요.", "back": "Make a wallpaper showing every position of the game in order in a single image. The image is made in your browser and is not sent anywhere.", "review": { "by": "agent", "on": "2026-12-15" } },
     "mosaic.make": { "text": "그림 만들기", "back": "Make the picture", "review": { "by": "agent", "on": "2026-12-15" } },
     "mosaic.making": { "text": "그리는 중…", "back": "Drawing…", "review": { "by": "agent", "on": "2026-12-15" } },
     "mosaic.download": { "text": "다운로드", "back": "Download", "review": { "by": "agent", "on": "2026-12-15" } },

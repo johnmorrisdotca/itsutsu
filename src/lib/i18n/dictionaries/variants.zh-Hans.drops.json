@@ -31,7 +31,7 @@
       "origin": ["我们版本的废格四连棋变体。", "Our version of the dead-square four-in-a-row variant."],
       "rules": [
         ["棋子会落到所在列的底部。", "Stones fall to the bottom of their column."],
-        ["开局时随机选定一个格子作为洞。没有东西能停在上面，下落的棋子会掉过它，连线也不穿过它。", "One square, chosen at random when the game starts, is a hole. Nothing can rest on it, a falling stone drops past it, and no line runs through it."],
+        ["开局时随机选一格作为洞。棋子会从洞里掉下去，无法停在这一格，也不能隔着洞连成一线。", "A random square becomes a hole at the start. Pieces fall through it and cannot stop there. A line cannot extend across the hole."],
         ["四子连成一线获胜。", "Four in a row wins."]
       ],
       "board": ["7×7或9×9。洞从不在最底行。", "7×7 or 9×9. The hole is never on the bottom row."],
@@ -81,7 +81,7 @@
       "origin": ["我们版本的虫洞四连棋变体。", "Our version of the wormhole four-in-a-row variant."],
       "rules": [
         ["棋子会落到所在列的底部。", "Stones fall to the bottom of their column."],
-        ["两个随机格子是虫洞的洞口。没有东西能落在上面，线碰到一个洞口后，会从另一个洞口之后的格子继续。洞口本身不计数。", "Two random squares are the mouths of a wormhole. Nothing can land on them, and a line that runs into one continues from the square beyond the other. The mouths themselves do not count."],
+        ["棋盘上随机出现两个虫洞入口，棋子不能停在入口上。连线碰到一个入口时，会从另一个入口后面的格子接着算。两个入口本身都不计入连线。", "Two wormhole openings appear at random. Pieces cannot stop on them. A line reaching one opening continues in the square just past the other. Neither opening counts toward the line."],
         ["四子连成一线获胜，无论是否穿过虫洞。", "Four in a row wins, through the wormhole or not."]
       ],
       "board": ["7×7、9×9或10×10。", "7×7, 9×9 or 10×10."],

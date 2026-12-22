@@ -7,7 +7,7 @@
       "rules": [
         ["중앙에는 시작할 때 두 색의 돌이 대각선으로 두 개씩 놓여 있어요.", "The centre starts with two discs of each colour on the diagonals."],
         ["돌은 반대쪽 끝에 내 돌이 있고 그 사이에 다른 색 돌이 한 개 이상 곧게 끼워지는 곳에만 놓을 수 있어요. 끼워진 줄은 모두 뒤집혀요.", "A disc goes only where it brackets one or more of the other colour in a straight run, with one of your own at the far end. Every bracketed run turns."],
-        ["둘 곳이 없는 색은 패스해요. 양쪽 모두 막힐 때까지 차례는 다른 색에게 남아요.", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
+        ["둘 곳이 없으면 패스해서 상대에게 차례를 넘겨요. 다음 차례에 둘 곳이 생기면 다시 둘 수 있어요.", "If you have nowhere to play, pass the turn to your opponent. If you have a legal move on your next turn, you can play again."],
         ["양쪽 모두 둘 수 없으면 돌을 세요. 많은 쪽이 이기고, 같으면 무승부예요.", "When neither can move, the discs are counted. More wins; equal is a draw."]
       ],
       "board": ["8×8. 모서리는 한번 차지하면 뒤집히지 않아요. 이것이 전략의 대부분이에요.", "8×8. The corners cannot be turned once taken, which is most of the strategy."],
@@ -42,7 +42,7 @@
     "miniReversi": {
       "label": ["미니 리버시", "Mini Reversi"],
       "tagline": ["4×4 또는 6×6 판에서 하는 뒤집기 게임이에요. 대국 도중에 8×8로 키울 수 있어요.", "The flipping game on a 4×4 or 6×6 board, which can grow to 8×8 mid-game."],
-      "origin": ["게임을 가르치고 연구할 때 쓰는 작은 판이에요. 6×6은 풀렸어요. 후수의 승리예요. 하지만 진짜 판을 두는 데는 전혀 도움이 안 돼요.", "The small boards the game is taught and studied on. 6×6 has been solved — a second-player win — which is no help at all over a real board."],
+      "origin": ["작은 판은 입문과 연구에 쓰여요. 6×6 판에서는 양쪽이 최선의 수를 두면 후공이 이긴다는 것이 밝혀졌어요. 이 결과만으로 8×8 판에서 어떻게 이길지는 알 수 없어요.", "Small boards are used for teaching and research. On 6×6 it has been shown that the second player wins with optimal play from both sides. This result alone does not tell you how to win on 8×8."],
       "rules": [
         ["중앙에는 시작할 때 두 색의 돌이 대각선으로 두 개씩 놓여 있어요.", "The centre starts with two discs of each colour on the diagonals."],
         ["돌은 다른 색의 줄을 끼우는 곳에만 놓을 수 있고, 끼운 줄은 뒤집혀요.", "A disc goes only where it brackets a run of the other colour, which turns."],
@@ -60,7 +60,7 @@
       "rules": [
         ["중앙에는 작은 판처럼 시작할 때 두 색의 돌이 대각선으로 두 개씩 놓여 있어요.", "The centre starts with two discs of each colour on the diagonals, as on the small board."],
         ["돌은 반대쪽 끝에 내 돌이 있고 그 사이에 다른 색 돌이 한 개 이상 곧게 끼워지는 곳에만 놓을 수 있어요. 끼워진 줄은 모두 뒤집혀요.", "A disc goes only where it brackets one or more of the other colour in a straight run, with one of your own at the far end. Every bracketed run turns."],
-        ["둘 곳이 없는 색은 패스해요. 양쪽 모두 막힐 때까지 차례는 다른 색에게 남아요.", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
+        ["둘 곳이 없으면 패스해서 상대에게 차례를 넘겨요. 다음 차례에 둘 곳이 생기면 다시 둘 수 있어요.", "If you have nowhere to play, pass the turn to your opponent. If you have a legal move on your next turn, you can play again."],
         ["양쪽 모두 둘 수 없으면 돌을 세요. 많은 쪽이 이기고, 같으면 무승부예요.", "When neither can move, the discs are counted. More wins; equal is a draw."]
       ],
       "board": ["10×10 하나뿐이에요. 돌은 60개가 아니라 96개가 놓이고, 가장자리는 중앙에서 두 칸 더 멀어서, 누구든 가장자리에 닿기 훨씬 전에 오프닝이 길게 이어져요.", "10×10, and only that. Ninety-six discs go down instead of sixty, and the edges are two squares farther from the centre, so the opening runs long before either side touches one."],
@@ -69,11 +69,11 @@
     "honeycomb": {
       "label": ["벌집", "Honeycomb"],
       "tagline": ["육각형으로 이루어진 육각형 판의 리버시예요. 줄을 끼우는 방향은 여섯 가지이고, 절대 뒤집히지 않는 모서리가 여섯 곳이에요.", "Reversi on a hexagon of hexagons: six ways to bracket a run, six corners that never turn."],
-      "origin": ["뒤집기 게임을 육각형 격자로 옮긴 거예요. 우편 대국 사이트들이 Hexversi라는 이름으로 했던 것이에요. 모든 칸이 여덟이 아니라 여섯 칸과 맞닿고, 가운데는 막혀 있고, 그 둘레의 돌 여섯 개에서 게임이 시작돼요. 우리만의 판으로, 회색 격자가 아니라 벌집처럼 그렸어요.", "The flipping game moved onto the hexagon lattice, as the play-by-mail sites did under the name Hexversi. Every cell touches six others instead of eight, the centre is sealed, and the six discs round it are where the game begins. Our own board, drawn as a honeycomb rather than a grey grid."],
+      "origin": ["우편 대국 사이트에서 Hexversi라고 부르던 육각형 리버시예요. 안쪽 칸은 여섯 칸과 맞닿아요. 가운데 칸은 막혀 있고, 그 둘레에 돌 여섯 개를 놓고 시작해요. 이 사이트에서는 판을 벌집 모양으로 그렸어요.", "This is the hexagonal Reversi correspondence sites called Hexversi. Interior spaces touch six neighbors. The center is blocked and play starts with six pieces around it. This site draws the board like a honeycomb."],
       "rules": [
         ["가운데 칸은 막혀 있어요. 그 둘레의 여섯 칸에는 시작할 때 두 색의 돌이 세 개씩, 고리를 따라 번갈아 놓여 있어요.", "The centre cell is sealed. The six cells round it start with three discs of each colour, alternating round the ring."],
         ["돌은 여섯 격자 방향 중 하나를 따라 다른 색 돌을 한 개 이상 곧게 끼우고, 반대쪽 끝에 내 돌이 있는 곳에만 놓을 수 있어요. 끼워진 줄은 모두 뒤집혀요.", "A disc goes only where it brackets one or more of the other colour in a straight run along one of the six lattice directions, with one of your own at the far end. Every bracketed run turns."],
-        ["둘 곳이 없는 색은 패스해요. 양쪽 모두 막힐 때까지 차례는 다른 색에게 남아요.", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
+        ["둘 곳이 없으면 패스해서 상대에게 차례를 넘겨요. 다음 차례에 둘 곳이 생기면 다시 둘 수 있어요.", "If you have nowhere to play, pass the turn to your opponent. If you have a legal move on your next turn, you can play again."],
         ["양쪽 모두 둘 수 없으면 돌을 세요. 많은 쪽이 이기고, 같으면 무승부예요.", "When neither can move, the discs are counted. More wins; equal is a draw."]
       ],
       "board": ["네 가지 육각형 판이 있고, 모두 가운데가 막혀 있어요. 한 변이 6칸인 91칸은 Hexversi를 하던 판이에요. 한 변이 4칸인 37칸은 빠른 게임용, 5칸인 61칸, 7칸인 127칸이 있고, 127칸은 91칸보다 대국이 절반쯤 더 길어요. 여섯 모서리는 한번 차지하면 뒤집히지 않아요. 이것이 전략의 대부분이에요. 정사각형 판처럼요.", "Four hexagons, all with the centre sealed: 91 cells at six a side, which is the board Hexversi is played on; 37 at four for a quick game; 61 at five; and 127 at seven, which runs about half as long again as the 91. The six corners cannot be turned once taken, which is most of the strategy, as on the square."],
@@ -85,7 +85,7 @@
       "origin": ["일본의 잡기 게임으로, 서양에서 상자째 파는 잡기 게임들의 조상이에요.", "The Japanese capture game, and the ancestor of the boxed capture games sold in the West."],
       "rules": [
         ["플레이어는 차례대로 돌을 하나씩 놓아요.", "Players take turns placing one stone."],
-        ["한 줄로 있는 상대 돌 정확히 2개를 양끝에 내 돌을 놓아 끼우면, 그 한 쌍은 잡혀서 치워져요. 덫을 닫는 돌만 따낼 수 있어요. 이미 끼워진 자리에 스스로 들어가는 것은 안전해요.", "Flank exactly two enemy stones in a line, with your own stone at each end, and the pair is captured and removed. Only the stone that closes the trap captures — moving into a flanked position is safe."],
+        ["상대 돌 두 개가 나란히 있고 한쪽 끝에 내 돌이 있다면 반대쪽 끝을 막아 한 쌍을 따내요. 바깥쪽에서 마지막으로 막는 수만 따내기로 쳐요. 이미 양쪽이 막혀 있는 곳에 스스로 돌을 놓아도 그 수로 잡히지 않아요.", "If two opposing stones are in a row with your stone at one end, close the opposite end to capture the pair. Only the move that closes the outside makes a capture. A stone played into a gap already blocked on both sides is not taken on that move."],
         ["다섯 개 이상이 한 줄로 이어지면 이겨요. 다섯 쌍을 따내도 이겨요.", "Five or more in a row wins. Capturing five pairs also wins."],
         ["따낸 점은 다시 비어 있어서, 끊어진 줄을 다시 이을 수 있고, 5개가 되기 전에 그 안의 돌을 따내서 막을 수 있어요.", "Captured points are open again, so a broken line can be rebuilt and a five can be prevented by taking a stone out of it first."]
       ],
@@ -94,11 +94,11 @@
     },
     "sannuki": {
       "label": ["Sannuki-renju", "Sannuki-renju"],
-      "tagline": ["양끝에서 끼우면 두 개 또는 세 개를 따내는 잡기 게임이에요. 돌 열다섯 개를 따내면 이겨요.", "The capture game where a flank takes a pair or a triple. Fifteen stones win."],
+      "tagline": ["상대 돌을 양쪽에서 막아 두 개나 세 개씩 따내는 게임이에요. 돌을 열다섯 개 따내면 이겨요.", "In this capture game, bracket opposing stones to take them in groups of two or three. Capture fifteen stones to win."],
       "origin": ["잡기 게임을 세 개 제거 형태로 한 것을 우리가 부르는 이름이에요. 서양에서는 1980년대부터 토너먼트 변형으로 해 왔어요.", "Our name for the three-removal form of the capture game, played in the West as a tournament variant since the 1980s."],
       "rules": [
         ["플레이어는 차례대로 돌을 하나씩 놓아요.", "Players take turns placing one stone."],
-        ["한 줄로 있는 상대 돌 정확히 2개 또는 정확히 3개를 양끝에 내 돌을 놓아 끼우면 잡혀요. 닫는 돌만 따낼 수 있어요.", "Flank exactly two or exactly three enemy stones in a line, with your own stone at each end, and they are captured. Only the closing stone captures."],
+        ["상대 돌이 두 개나 세 개 나란히 있고 한쪽 끝에 내 돌이 있다면, 반대쪽에 돌을 놓아 따내요. 바깥쪽에서 마지막으로 막는 수만 따내기로 쳐요.", "If two or three opposing stones are in a row with your stone at one end, play at the opposite end to capture them. Only the move that closes the outside makes a capture."],
         ["다섯 개 이상이 한 줄로 이어지면 이겨요. 돌 열다섯 개를 따내도 이겨요.", "Five or more in a row wins. Capturing fifteen stones also wins."],
         ["4개가 이어진 줄은 그 안의 돌을 따내서 끊을 수 있고, 따낸 점은 다시 비어 있어요.", "A four can be broken by capturing out of it, and a captured point is open again."]
       ],

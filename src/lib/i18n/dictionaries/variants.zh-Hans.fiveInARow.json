@@ -95,7 +95,7 @@
     "hexFive": {
       "label": ["六边五子棋", "Hex Five"],
       "tagline": ["在六边形组成的大六边形上五子连线：每格有六个邻格，有三种排列方式。", "Five in a row on a hexagon of hexagons: six neighbours a cell, three ways to line them up."],
-      "origin": ["我们自己的游戏。把五子棋搬到蜂巢格阵上：和Hexversi翻转棋子用的是同一块棋盘，这里改作连线游戏来读，中心是开放的，也没有要数的棋子。", "Our own game. Gomoku moved onto the honeycomb lattice: the same board Hexversi turns discs on, read instead as a line game, with the centre open and no discs to count."],
+      "origin": ["这是本站原创的变体，把五子棋搬到了蜂窝棋盘上。它和 Hexversi 用同一种棋盘，不过中央留空，要比的是谁先连成一线。", "This is our original variant that moves five-in-a-row to a honeycomb board. It uses the same board as Hexversi, with the center left empty, and the goal is to form a line first."],
       "rules": [
         ["棋盘是由六边形格子组成的大六边形；棋子放在线的交叉处，每个点与另外六个点相邻，和六贯棋自己的棋盘一样。中心没有封死——本局的第一颗棋子可以下在那里。", "The board is a hexagon of hexagon cells; a stone sits where the lines cross, and each point touches six others, as Hex's own board does. Nothing is sealed at the centre — the first stone of the game may go there."],
         ["玩家轮流在空点上放一颗棋子。", "Players take turns placing one stone on an empty point."],

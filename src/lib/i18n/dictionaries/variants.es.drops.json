@@ -7,7 +7,7 @@
       "rules": [
         ["Juegue en cualquier lugar de una columna y la piedra se desliza hasta el punto vacío más bajo de ella, como si el tablero estuviera en vertical y las piedras fueran magnéticas.", "Play anywhere in a column and the stone slides to the lowest empty point in it, as if the board were upright and the stones magnetic."],
         ["Cuatro en línea, en cualquier dirección, ganan.", "Four in a row, in any direction, wins."],
-        ["Un tablero lleno sin ningún cuatro son tablas.", "A full board with no four is a draw."],
+        ["Si el tablero se llena sin cuatro en línea, hay empate.", "If the board fills without four in a row, there is a tie."],
         ["Cualquiera de los dos colores puede abrir.", "Either colour may open."]
       ],
       "board": ["7×7 da la sensación clásica. 9×9 da una partida más larga.", "7×7 is the classic feel. 9×9 gives a longer game."],
@@ -43,9 +43,9 @@
       "origin": ["Nuestra versión de la variante del cuatro en línea con doble problema.", "Our version of the double-trouble four-in-a-row variant."],
       "rules": [
         ["Las piedras caen hasta el fondo de su columna.", "Stones fall to the bottom of their column."],
-        ["Una casilla al azar es una casilla ardiente: es una piedra del color que esté contando, así que puede formar parte de su línea o de la de su oponente.", "One random square is a hotspot: it is a stone of whichever colour is counting, so it can be part of your line or your opponent's."],
+        ["Una casilla al azar es una casilla ardiente: es una piedra del color que esté contando, así que puede formar parte de su línea o de la de su rival.", "One random square is a hotspot: it is a stone of whichever colour is counting, so it can be part of your line or your opponent's."],
         ["Una casilla al azar es un agujero en el que nada puede caer.", "One random square is a hole that nothing can land on."],
-        ["Cuatro en línea ganan, contando la casilla ardiente. Una piedra solo cuenta para su propio color, así que la que cae en el hueco de la línea de su oponente la bloquea.", "Four in a row wins, the hotspot counting. A stone only ever counts for its own colour, so one dropped into the gap of your opponent's line blocks it."]
+        ["Cuatro en línea ganan, contando la casilla ardiente. Una piedra solo cuenta para su propio color, así que la que cae en el hueco de la línea de su rival la bloquea.", "Four in a row wins, the hotspot counting. A stone only ever counts for its own colour, so one dropped into the gap of your opponent's line blocks it."]
       ],
       "board": ["7×7 o 9×9.", "7×7 or 9×9."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -64,12 +64,12 @@
     },
     "giveawayDrop": {
       "label": ["Caída a perder", "Giveaway Drop"],
-      "tagline": ["Hacer cuatro hace perder. Obligue a su oponente a hacerlo.", "Making four loses. Force your opponent into it."],
+      "tagline": ["Hacer cuatro hace perder. Obligue a su rival a hacerlo.", "Making four loses. Force your opponent into it."],
       "origin": ["Nuestra versión de la variante a perder del cuatro en línea.", "Our version of the giveaway four-in-a-row variant."],
       "rules": [
         ["Las piedras caen hasta el fondo de su columna.", "Stones fall to the bottom of their column."],
         ["Quien haga cuatro en línea pierde.", "A player who makes four in a row loses."],
-        ["No se puede jugar justo encima de la última piedra del oponente mientras otra columna tenga espacio.", "You may not play directly on top of your opponent's last stone while any other column has room."],
+        ["No se puede jugar justo encima de la última piedra del rival mientras otra columna tenga espacio.", "You may not play directly on top of your opponent's last stone while any other column has room."],
         ["Si el tablero se llena sin ningún cuatro, gana quien abrió.", "If the board fills with no four, the player who opened wins."]
       ],
       "board": ["7×7 o 9×9.", "7×7 or 9×9."],

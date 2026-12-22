@@ -47,8 +47,8 @@
     "gamepages.yourGamesOf": { "text": "你的对局", "back": "Your games", "review": { "by": "agent", "on": "2026-12-15" } },
     "gamepages.wikipedia": { "text": "在维基百科上阅读{game}的介绍 ↗", "back": "Read about {game} on Wikipedia ↗", "review": { "by": "agent", "on": "2026-12-15" } },
     "gamepages.gamesLead": { "text": "这里几乎每个游戏都是五子连珠，只改动了一个想法。每个名字都通向对应的游戏——它的规则、战绩、排名和一块棋盘。", "back": "Almost every game here is five in a row with one idea changed. Every name leads to that game — its rules, its record, its standings and a board.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "gamepages.publicRead": { "text": "这里的每个游戏都可以免费阅读——规则、它是什么、它从哪里来，以及它所属的系列。想玩则需要邀请。", "back": "Every game here is free to read about — the rules, what it is, where it came from, and the family it belongs to. Playing one needs an invite.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "gamepages.askInvite": { "text": "没有邀请？申请一个", "back": "No invite? Ask for one", "review": { "by": "agent", "on": "2026-12-15" } },
+    "gamepages.publicRead": { "text": "所有游戏的规则、玩法、来历和所属系列都可以免费查看。想玩需要邀请码。", "back": "The rules, gameplay, origins and family of each game are free to read. An invite code is needed to play.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "gamepages.askInvite": { "text": "申请邀请码", "back": "Request an invite code.", "review": { "by": "agent", "on": "2026-12-15" } },
     "gamepages.haveInvite": { "text": "我有邀请 →", "back": "I have an invite →", "review": { "by": "agent", "on": "2026-12-15" } },
     "gamepages.publicLead": { "text": "这里几乎每个游戏都是五子连珠，只改动了一个想法。下面的每个名字都通向对应的游戏，三种查看列表的方式是同样的游戏，只是排列不同。", "back": "Almost every game here is five in a row with one idea changed. Every name below leads to that game, and the three ways of looking at the list are the same games arranged differently.", "review": { "by": "agent", "on": "2026-12-15" } },
     "gamepages.inThisFamily": { "text": "这个系列中有{count}，包括{game}。", "back": "{count} in this family, including {game}.", "review": { "by": "agent", "on": "2026-12-15" } },
@@ -77,7 +77,7 @@
     "gamepages.linkRules": { "text": "规则", "back": "rules", "review": { "by": "agent", "on": "2026-12-15" } },
     "gamepages.linkHistory": { "text": "历史", "back": "history", "review": { "by": "agent", "on": "2026-12-15" } },
     "gamepages.linkGame": { "text": "游戏", "back": "the game", "review": { "by": "agent", "on": "2026-12-15" } },
-    "gamepages.eloNote": { "text": "这里的等级分是本游戏自己的Elo，从1600开始，只由两位具名成员之间的{game}对局来变动。前几局排名为未定级，稳定下来之前为暂定，满二十局后为已确定。", "back": "Ratings here are this game's own Elo, starting at 1600 and moved only by games of {game} between two named members. A standing is unrated for the first few games, provisional while it settles, and established after twenty.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "gamepages.eloNote": { "text": "每种游戏单独计算 Elo 等级分，从1600分起步。只有两位具名成员之间的{game}对局才会改变这里的等级分。前几局为未定级，随后为暂定，打满二十局后正式定级。", "back": "Each game has its own Elo rating, starting at 1600. Only games of {game} between two named members change the rating here. The first few games are unrated, then provisional, and the rating is established after twenty games.", "review": { "by": "agent", "on": "2026-12-15" } },
     "gamepages.ask": { "text": "申请", "back": "Ask", "review": { "by": "agent", "on": "2026-12-15" } },
     "gamepages.noRatedGames": { "text": "成员之间还没有{game}的计分对局。", "back": "No rated games of {game} between members yet.", "review": { "by": "agent", "on": "2026-12-15" } },
     "gamepages.beFirst": { "text": "成为第一个玩{game}的人 →", "back": "Be the first to play {game} →", "review": { "by": "agent", "on": "2026-12-15" } },
@@ -132,7 +132,7 @@
     "gamepages.realEmpty": { "text": "这里还没有人完成过这个游戏的对局，所以没有可画的内容。", "back": "Nobody has finished a game of this here yet, so there is nothing to draw.", "review": { "by": "agent", "on": "2026-12-15" } },
     "gamepages.realFirst": { "text": "成为第一个玩的人 →", "back": "Be the first to play →", "review": { "by": "agent", "on": "2026-12-15" } },
     "gamepages.realShut": { "text": "成员在这里下过的对局棋盘只对成员开放。", "back": "The boards of games members have played here are for members.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "gamepages.realJoin": { "text": "没有邀请？申请一个 →", "back": "No invite? Ask for one →", "review": { "by": "agent", "on": "2026-12-15" } },
+    "gamepages.realJoin": { "text": "申请邀请码 →", "back": "Request an invite code →", "review": { "by": "agent", "on": "2026-12-15" } },
     "gamepages.realOpen": { "text": "打开这个游戏", "back": "Open this game", "review": { "by": "agent", "on": "2026-12-15" } }
   }
 }

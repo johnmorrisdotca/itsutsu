@@ -7,11 +7,11 @@
         "howMany": ["Combien de joueurs?", "How many are playing?"],
         "names": ["Les noms, si vous voulez", "Names, if you like"],
         "start": ["Commencer", "Start"],
-        "again": ["Rejouer, même table", "Play again, same table"],
+        "again": ["Rejouer avec les mêmes joueurs", "Play again with the same players"],
         "pick": ["Touchez un de vos pions, puis l’endroit où il doit aller. Un saut peut s’enchaîner : touchez l’endroit où le dernier saut se termine.", "Tap one of your pieces, then where it should go. A jump can chain: tap where the last jump lands."],
         "stuck": ["Personne ne peut bouger. La partie est terminée sans gagnant.", "Nobody can move. The game is over with no winner."],
         "kept": ["Conservée dans ce navigateur : quittez et revenez, elle sera là.", "Kept in this browser: leave and come back, and it is here."],
-        "card": ["Passer l’appareil, sur cet appareil", "Pass and play on this device"],
+        "card": ["Sur un seul appareil", "On one device"],
         "idleDetail": ["Rien n’a bougé à cette table depuis quelques minutes. Il n’y a pas de minuterie ici; la partie attend simplement.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
         "idleKept": ["Cette partie est conservée dans ce navigateur. Elle sera là à votre retour.", "This game is kept in this browser. It will be here when you come back."]
       },
@@ -20,13 +20,13 @@
           "offer": ["Passer l’appareil : de 2 à 6 joueurs sur cet appareil", "Pass and play: 2–6 players on this device"],
           "lead": ["Dames chinoises pour deux, trois, quatre ou six personnes autour d’un seul téléphone ou d’une seule tablette. Jouez votre tour, puis passez l’appareil — ou choisissez Plusieurs appareils, et chacun joue sur le sien. Rien ici n’est classé.", "Chinese Checkers for two, three, four or six people round one phone or tablet. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
           "farCamp": ["la pointe opposée", "the far point"],
-          "about": ["À propos des Dames chinoises, de leurs règles et de leur partie classée à deux", "About Chinese Checkers, its rules and its rated game for two"]
+          "about": ["Dames chinoises : règles et parties cotées à deux", "Chinese checkers: rules and rated two-player games"]
         },
         "halma": {
           "offer": ["Passer l’appareil : 2 ou 4 joueurs sur cet appareil", "Pass and play: 2 or 4 players on this device"],
           "lead": ["Halma pour quatre personnes autour d’un seul téléphone ou d’une seule tablette, ou pour deux : chacune fait avancer ses pions de son propre coin vers le coin opposé, treize chacune à quatre joueurs et dix-neuf chacune à deux. Jouez votre tour, puis passez l’appareil — ou choisissez Plusieurs appareils, et chacun joue sur le sien. Rien ici n’est classé.", "Halma for four people round one phone or tablet, or for two: each races their pieces from their own corner into the corner opposite, thirteen each when four play and nineteen when two do. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
           "farCamp": ["le coin opposé", "the far corner"],
-          "about": ["À propos de Halma, de ses règles et de sa partie classée à deux", "About Halma, its rules and its rated game for two"]
+          "about": ["Halma : règles et parties cotées à deux", "Halma: rules and rated two-player games"]
         }
       },
       "marbles": [
@@ -59,7 +59,7 @@
         "lead": ["Pipopipette pour deux à six personnes autour d’un seul téléphone ou d’une seule tablette. Jouez votre tour, puis passez l’appareil — ou choisissez Plusieurs appareils, et chacun joue sur le sien. Rien ici n’est classé.", "Dots and Boxes for two to six people round one phone or tablet. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
         "board": ["Quel plateau?", "Which board?"],
         "lines": ["{0} traits", "{0} lines"],
-        "tap": ["Touchez entre deux points pour tracer un trait. Fermez une case et elle est à vous, et vous jouez de nouveau.", "Tap between two dots to draw a line. Close a box and it is yours, and you draw again."],
+        "tap": ["Touchez entre deux points pour tracer un trait. Si vous fermez une case, elle est à vous et vous tracez un autre trait.", "Tap between two dots to draw a line. If you close a box, it is yours and you draw another line."],
         "closed": {
           "by": 0,
           "is": {
@@ -74,7 +74,7 @@
           },
           "other": ["{0} cases", "{0} boxes"]
         },
-        "drawn": ["{0} traits sur {1} tracés.", "{0} of {1} lines drawn."],
+        "drawn": ["Traits tracés : {0} sur {1}.", "Lines drawn: {0} out of {1}."],
         "play": ["Jouer →", "Play →"],
         "about": ["À propos de Pipopipette et de ses règles", "About Dots and Boxes and its rules"]
       },
@@ -118,13 +118,13 @@
         },
         "noChallenge": ["Rien à contester tant que personne n’a ajouté de lettre.", "Nothing to challenge until somebody adds a letter."],
         "empty": ["Pas encore de lettres", "No letters yet"],
-        "answer": ["{1} a contesté {0}. {0}, tapez le mot que vous aviez en tête, puis Entrée.", "{1} challenged {0}. {0}, type the word you had in mind, then Enter."],
+        "answer": ["{1} a contesté {0}. {0}, entrez le mot que vous aviez en tête et appuyez sur Entrée.", "{1} challenged {0}. {0}, enter the word you were thinking of and press Enter."],
         "typed": ["Votre mot", "Your word"],
         "cannot": ["Je n’en trouve pas", "I can't name one"],
         "problems": {
           "letters": ["Seulement les lettres du jeu, s’il vous plaît.", "Only the game's letters, please."],
           "short": ["Un mot de {0} lettres ou plus.", "A word of {0} letters or more."],
-          "missing": ["Le mot doit contenir {0}, ses lettres ensemble et dans l’ordre.", "The word must have {0} in it, its letters together and in order."],
+          "missing": ["Le mot doit contenir le fragment {0} d’un seul tenant, dans le même ordre.", "The word must contain the fragment {0} in one unbroken sequence, in the same order."],
           "unknown": ["{0} n’est pas dans la liste de mots du site. Essayez-en un autre, ou abandonnez la manche.", "{0} is not in the site's word list. Try another, or give up the round."]
         },
         "lost": {
@@ -134,9 +134,9 @@
           "example": {
             "by": 0,
             "is": {
-              "null": ["La liste de mots non plus.", "Nor could the word list."]
+              "null": ["Aucun mot correspondant dans la liste.", "No matching word in the list."]
             },
-            "other": ["La liste avait {0}.", "The list had {0}."]
+            "other": ["La liste contient par exemple {0}.", "For example, the list contains {0}."]
           }
         },
         "out": ["Hors jeu", "Out"],
@@ -167,7 +167,7 @@
         "rules": ["Quelles règles?", "Which rules?"],
         "names": ["Les noms, si vous voulez", "Names, if you like"],
         "ruleLine": {
-          "kalah": ["Semez dans votre réserve. Dernière graine dans la réserve : rejouez. Dernière dans un trou vide : capturez en face.", "Sow into your store. Last seed in the store: play again. Last in an empty pit: capture across."],
+          "kalah": ["Si la dernière graine tombe dans votre réserve, rejouez. Si elle tombe dans un de vos trous vides, prenez aussi les graines d’en face, s’il y en a.", "If the last seed lands in your store, play again. If it lands in one of your empty pits, also capture the seeds opposite it, if any."],
           "oware": ["Les réserves ne gardent que les captures. Portez un trou adverse à 2 ou 3 graines : prenez-les. Il faut 25 graines pour gagner.", "Stores keep only captures. Bring an opposing pit to 2 or 3 seeds: take them. 25 seeds wins."]
         },
         "tap": ["Touchez un de vos trous, entouré de votre couleur, pour en semer les graines.", "Tap one of your pits, ringed in your colour, to sow its seeds."],
@@ -192,7 +192,7 @@
         "ending": {
           "rowEmpty": ["Une rangée s’est vidée de ses graines, et chaque joueur a pris ce qui restait de son côté.", "A row emptied of its seeds, and each player took what was left on their side."],
           "majority": ["Plus de la moitié des graines ont été prises.", "More than half the seeds were taken."],
-          "even": ["Vingt-quatre chacun.", "Twenty-four each."],
+          "even": ["Chaque camp a 24 graines.", "Each side has 24 seeds."],
           "cannotFeed": ["Une rangée était vide et rien ne pouvait y être semé, alors chaque joueur a pris les graines de son côté.", "One row was empty and nothing could be sown into it, so each player took the seeds on their side."],
           "repeated": ["La même position est revenue une troisième fois, alors chaque joueur a pris les graines de son côté.", "The same position came round a third time, so each player took the seeds on their side."]
         },
@@ -259,29 +259,29 @@
         "iAm": ["Je suis {0}", "I’m {0}"],
         "hide": ["Cacher mes dominos", "Hide my tiles"],
         "yourTiles": ["Dominos : {0}", "Tiles: {0}"],
-        "tap": ["Glissez un domino sur un train éclairé, ou touchez-le puis le train. Touchez un domino deux fois pour le poser à l’unique endroit où il convient.", "Drag a tile onto a lit train, or tap it and then the train. Tap a tile twice to lay it where it alone fits."],
+        "tap": ["Faites glisser un domino vers un train en surbrillance, ou touchez le domino puis le train. Si le domino ne convient qu’à un train, touchez-le deux fois pour le poser.", "Drag a domino to a highlighted train, or tap the domino and then the train. If the domino fits just one train, tap it twice to play it."],
         "pick": ["{0} choisi : touchez un train éclairé pour le poser.", "{0} chosen: tap a lit train to lay it."],
         "nowhere": ["Ce domino ne va nulle part pour l’instant.", "That tile goes nowhere now."],
-        "draw": ["Piocher un domino", "Draw a tile"],
+        "draw": ["Piger un domino", "Draw a domino"],
         "passTurn": ["Passer : marqueur sorti", "Pass: marker out"],
-        "mustDraw": ["Rien à poser : piochez un domino.", "Nothing to lay: draw a tile."],
+        "mustDraw": ["Aucun domino à poser. Pigez-en un.", "No playable domino. Draw one."],
         "mustPass": {
           "by": 0,
           "is": {
-            "true": ["Le domino pioché ne va pas : passez, et votre marqueur est sorti.", "The tile drawn will not go: pass, and your marker goes out."],
-            "false": ["Rien à poser et rien à piocher : passez, et votre marqueur est sorti.", "Nothing to lay and nothing to draw: pass, and your marker goes out."]
+            "true": ["Le domino pigé ne convient pas. Passez pour signaler que votre train est ouvert.", "The domino you drew does not fit. Pass to mark your train as open."],
+            "false": ["Aucun domino à poser et la pioche est vide. Passez pour signaler que votre train est ouvert.", "There is no playable domino and the stock is empty. Pass to mark your train as open."]
           },
-          "other": ["Le domino pioché ne va pas : passez, et votre marqueur est sorti.", "The tile drawn will not go: pass, and your marker goes out."]
+          "other": ["Le domino pigé ne convient pas. Passez pour signaler que votre train est ouvert.", "The domino you drew does not fit. Pass to mark your train as open."]
         },
         "cover": ["Le double {0} sur {1} doit être couvert en premier.", "The double {0} on {1} must be covered first."],
         "thinking": ["{0} réfléchit…", "{0} is thinking…"],
         "turn": ["À {0} de jouer", "{0} to play"],
         "laid": ["{0} a posé {1} sur {2}.", "{0} laid {1} on {2}."],
-        "drew": ["{0} a pioché un domino.", "{0} drew a tile."],
+        "drew": ["{0} a pigé un domino.", "{0} drew a domino."],
         "passed": ["{0} a passé et sorti son marqueur.", "{0} passed, and put their marker out."],
         "roundOver": ["La manche {0} est terminée", "Round {0} is over"],
         "wentOut": ["{0} a posé son dernier domino.", "{0} laid their last tile."],
-        "blocked": ["Personne n’a pu poser de domino et il ne restait rien à piocher.", "Nobody could lay a tile and there was nothing left to draw."],
+        "blocked": ["Personne n’a pu poser de domino et la pioche était vide.", "No one could play a domino and the stock was empty."],
         "nextRound": ["Distribuer la manche suivante", "Deal the next round"],
         "scores": ["Pointages", "Scores"],
         "pips": {
@@ -303,7 +303,7 @@
         "title": ["Pair Go", "Pair Go"],
         "offer": ["Pair Go : deux équipes de deux sur cet appareil", "Pair Go: two teams of two on this device"],
         "resume": ["Poursuivre la partie de Pair Go", "Continue the Pair Go game"],
-        "lead": ["Go à quatre : deux équipes de deux, Noir et Blanc, autour d’un seul téléphone ou d’une seule tablette. Les tours se succèdent autour de la table — première personne de Noir, première de Blanc, deuxième de Noir, deuxième de Blanc — et les partenaires n’ont pas le droit de se parler. Ou choisissez Plusieurs appareils, et chacun joue sur le sien, avec les robots de Go du site à n’importe quelle place. Rien ici n’est classé.", "Go for four: two teams of two, Black and White, round one phone or tablet. The turns go round the table — Black's first person, White's first, Black's second, White's second — and partners may not talk. Or choose Several devices, and each plays on their own, with the site's Go bots in any seat. Nothing here is rated."],
+        "lead": ["Jouez au go à quatre sur un téléphone ou une tablette, en équipes de deux, les noirs et les blancs. L’ordre des tours est noir, blanc, noir, blanc. Les partenaires ne peuvent pas se parler. Choisissez Plusieurs appareils pour jouer chacun sur le vôtre. L’ordinateur peut occuper n’importe quelle place. Les parties sont sans cote.", "Play four-player go on a phone or tablet, in teams of two, Black and White. The turn order is black, white, black, white. Partners may not talk. Choose Several devices to play on your own devices. The computer can fill any seat. Games are unrated."],
         "teams": ["Les deux équipes", "The two teams"],
         "seatLabel": {
           "by": 1,
@@ -323,18 +323,18 @@
         "again": ["Rejouer, mêmes équipes", "Play again, same teams"],
         "noTalking": ["Les partenaires jouent à tour de rôle et n’ont pas le droit de se parler.", "Partners play in turn and may not talk."],
         "passed": ["{0} a passé. Une autre passe met maintenant fin à la partie, et le plateau est compté.", "{0} passed. Another pass now ends the game, and the board is counted."],
-        "counted": ["Deux passes de suite : le plateau est compté, pierres et territoire encerclé.", "Two passes in a row: the board is counted, stones and walled-in ground."],
+        "counted": ["Après deux passes de suite, comptez les pierres sur le plateau et le territoire encerclé.", "After two consecutive passes, count the stones on the board and the enclosed territory."],
         "kept": ["Conservée dans ce navigateur : quittez et revenez, elle sera là.", "Kept in this browser: leave and come back, and it is here."],
         "idleDetail": ["Rien n’a bougé depuis quelques minutes. Pair Go n’a pas de minuterie; rien n’est donc perdu.", "Nothing has moved for a couple of minutes. Pair Go has no clock, so nothing is lost."],
         "away": ["La partie de Pair Go est conservée dans ce navigateur; revenez-y quand la table sera prête.", "The Pair Go game is kept in this browser; come back to it whenever the table is ready."],
         "card": ["Pair Go sur cet appareil", "Pair Go on this device"],
-        "about": ["À propos du Go, de ses règles et de sa partie classée à deux →", "About Go, its rules and its rated game for two →"]
+        "about": ["Go : règles et parties cotées à deux →", "Go: rules and rated two-player games →"]
       },
       "blocks": {
         "title": ["Cinq bloqué à quatre", "Block Five for four"],
         "offer": ["Passer l’appareil : 4 joueurs sur cet appareil", "Pass and play: 4 players on this device"],
         "resume": ["Poursuivre la partie de Cinq bloqué à quatre", "Continue the Block Five game for four"],
-        "lead": ["Un jeu différent de Cinq bloqué à deux : quatre personnes autour d’un seul téléphone ou d’une seule tablette, un coin chacune, chacune posant ses vingt et une formes de un à cinq carrés. Chaque nouvelle pièce doit toucher une des vôtres par un coin, et jamais le long d’un côté. Quand personne ne peut poser une autre pièce, la personne qui a couvert le plus de carrés gagne. Jouez votre tour, puis passez l’appareil — ou choisissez Plusieurs appareils, et chacun joue sur le sien. Rien ici n’est classé.", "A different game from Block Five for two: four people round one phone or tablet, a corner each, each laying their own twenty-one shapes of one to five squares. Every new piece must touch one of your own at a corner and never along a side. When nobody can lay another piece, the person who has covered the most squares wins. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
+        "lead": ["À quatre autour d’un téléphone ou d’une tablette, chacun part d’un coin avec 21 pièces de une à cinq cases. Une fois sa première pièce posée, chaque joueur doit faire toucher les suivantes à ses propres pièces par un coin, sans les faire se toucher par les côtés. Quand plus personne ne peut jouer, gagne la personne qui couvre le plus de cases. Passez-vous l’appareil à chaque tour, ou choisissez Plusieurs appareils. La partie est sans cote.", "Four players share a phone or tablet, each starting from a corner with 21 pieces of one to five squares. After placing the first piece, each player must make later pieces touch their own pieces corner to corner without touching along a side. When nobody can play, the player covering the most squares wins. Pass the device each turn, or choose Several devices. The game is unrated."],
         "names": ["Les quatre joueurs, un coin chacun", "The four players, a corner each"],
         "start": ["Commencer", "Start"],
         "preview": ["Chaque joueur part du coin de sa couleur.", "Each player starts from the corner in their colour."],
@@ -351,7 +351,7 @@
           "noCorner": ["Elle doit toucher une de vos propres pièces coin contre coin.", "It must touch one of your own pieces corner to corner."]
         },
         "out": ["Hors jeu", "Out"],
-        "sittingOut": ["Passe pour le reste de la partie, sans pièce qui convienne : {0}.", "Passing for the rest of the game, with no piece that fits: {0}."],
+        "sittingOut": ["{0} ne peut plus poser de pièce et passe jusqu’à la fin.", "{0} cannot place another piece and passes for the rest of the game."],
         "squares": {
           "by": 0,
           "is": {
@@ -360,15 +360,15 @@
           "other": ["{0} carrés", "{0} squares"]
         },
         "piecesLeft": ["{0} restantes", "{0} left"],
-        "won": ["{0} gagne, avec {1} carrés couverts.", "{0} wins, with {1} squares covered."],
-        "shared": ["{0} se partagent la victoire, avec {1} carrés chacun.", "{0} share the win, with {1} squares each."],
+        "won": ["{0} gagne. Cases couvertes : {1}.", "{0} wins. Squares covered: {1}."],
+        "shared": ["{0} se partagent la victoire. Cases couvertes par personne : {1}.", "{0} share the win. Squares covered per person: {1}."],
         "ended": ["Personne ne peut poser une autre pièce : la partie est terminée, et les carrés sont comptés.", "Nobody can lay another piece: the game is over, and the squares are counted."],
         "again": ["Rejouer, même table", "Play again, same table"],
         "kept": ["Conservée dans ce navigateur : quittez et revenez, elle sera là.", "Kept in this browser: leave and come back, and it is here."],
         "idleDetail": ["Rien n’a été posé à cette table depuis quelques minutes. Il n’y a pas de minuterie ici; la partie attend simplement.", "Nothing has been laid at this table for a couple of minutes. There is no clock here; the game simply waits."],
         "idleKept": ["Cette partie est conservée dans ce navigateur. Elle sera là à votre retour.", "This game is kept in this browser. It will be here when you come back."],
-        "card": ["Passer l’appareil, sur cet appareil", "Pass and play on this device"],
-        "about": ["À propos de Cinq bloqué, de ses règles et de sa partie classée à deux", "About Block Five, its rules and its rated game for two"]
+        "card": ["Sur un seul appareil", "On one device"],
+        "about": ["Cinq bloqué : règles et parties cotées à deux", "Cinq bloqué: rules and rated two-player games"]
       },
       "kept": {
         "title": ["De votre historique", "From your history"],
@@ -378,7 +378,7 @@
         "carryOn": ["Continuer ici", "Carry on here"],
         "look": ["Ouvrir la partie terminée", "Open the finished game"],
         "opening": ["Ouverture…", "Opening…"],
-        "retired": ["Jouée sur une version de ce jeu qui a changé depuis; la table ne peut donc plus être ouverte. Qui a joué et comment elle s’est terminée est conservé ici.", "Played on a version of this game that has since changed, so the table cannot be opened again. Who played and how it ended is kept here."],
+        "retired": ["Les règles de ce jeu ont changé depuis cette partie. Vous pouvez encore voir qui y a joué et comment elle s’est terminée.", "The rules of this game have changed since this game was played. You can still see who played and how it ended."],
         "unreadable": ["Cet appareil ne peut pas ouvrir cette partie. Elle a peut-être été conservée par une version plus ancienne du site.", "This device cannot open that game. It may have been kept by an older version of the site."],
         "replaces": ["Une partie de ce genre déjà en cours sur cet appareil reste dans votre historique, et peut y être rouverte.", "A game of this kind already going on this device stays in your history, and can be opened from there again."],
         "back": ["Votre historique", "Your history"],
@@ -392,7 +392,7 @@
       "cardTable": {
         "howMany": ["Combien de joueurs?", "How many are playing?"],
         "length": ["Durée", "How long"],
-        "seats": ["Qui s’assoit où", "Who sits where"],
+        "seats": ["Places à la table", "Seats at the table"],
         "person": ["Personne", "Person"],
         "computer": ["Ordinateur", "Computer"],
         "onePerson": ["Chaque table a besoin d’une personne : au moins une place est la vôtre.", "Every table needs a person: at least one seat is yours."],
@@ -420,7 +420,7 @@
         },
         "computerTag": ["ordinateur", "computer"],
         "scores": ["Pointages", "Scores"],
-        "lead": ["{0}, autour d’un seul téléphone ou d’une seule tablette : une personne ou un ordinateur à chaque place. Rien ici n’est classé ni conservé ailleurs que dans ce navigateur.", "{0} round one phone or tablet: a person or a computer in every seat. Nothing here is rated or kept anywhere but this browser."],
+        "lead": ["{0}, sur un seul téléphone ou une seule tablette. Chaque place est occupée par une personne ou par l’ordinateur. La partie est sans cote et reste dans ce navigateur.", "{0}, on a single phone or tablet. Each seat is filled by a person or by the computer. The game is unrated and stays in this browser."],
         "play": ["Jouer →", "Play →"],
         "card": ["Cartes sur cet appareil", "Cards on this device"],
         "about": ["À propos du jeu {0}, de ses règles et de sa famille", "About the game {0}, its rules and its family"],
@@ -433,7 +433,7 @@
         "several": ["Plusieurs appareils", "Several devices"],
         "hereNote": ["Faites circuler un téléphone ou une tablette autour de la table.", "Pass one phone or tablet round the table."],
         "severalNote": ["Chaque joueur sur son propre téléphone ou ordinateur. Invitez un ami, envoyez un lien, ou donnez une place à un ordinateur.", "Each player on their own phone or computer. Invite a buddy, send a link, or give a seat to a computer."],
-        "seats": ["Qui s’assoit où", "Who sits where"],
+        "seats": ["Places à la table", "Seats at the table"],
         "you": ["Vous", "You"],
         "link": ["Toute personne ayant le lien", "Anyone with the link"],
         "computer": ["Ordinateur", "Computer"],
@@ -448,10 +448,10 @@
         "keptNote": {
           "by": 0,
           "is": {
-            "true": ["Conservée sur le site : elle attend chez chaque participant, dans Mes parties, et rien ici n’est classé.", "Kept on the site: it waits with each participant, in My games, and nothing here is rated."],
+            "true": ["Le site conserve la partie dans Mes parties pour chaque participant. La partie est sans cote.", "The site saves the game in My games for each participant. The game is unrated."],
             "false": ["Ajoutez d’abord des amis : un membre de moins de 13 ans remplit les autres places avec des personnes de sa propre liste d’amis.", "Add buddies first: a member under 13 fills the other seats with people from their own buddy list."]
           },
-          "other": ["Conservée sur le site : elle attend chez chaque participant, dans Mes parties, et rien ici n’est classé.", "Kept on the site: it waits with each participant, in My games, and nothing here is rated."]
+          "other": ["Le site conserve la partie dans Mes parties pour chaque participant. La partie est sans cote.", "The site saves the game in My games for each participant. The game is unrated."]
         },
         "start": ["Commencer la partie en ligne", "Start online game"],
         "starting": ["Démarrage…", "Starting…"],
@@ -463,11 +463,11 @@
         "seatsHeading": ["Joueurs", "Players"],
         "yours": ["(vous)", "(you)"],
         "openSeat": ["Place libre", "Open seat"],
-        "openNote": ["En attente que quelqu’un ouvre son lien.", "Waiting for somebody to open its link."],
+        "openNote": ["Cette place attend la personne qui a reçu le lien.", "This seat is waiting for the person who received the link."],
         "computerSeat": ["Ordinateur", "Computer"],
         "yourTurn": ["À vous de jouer.", "Your turn."],
         "waitingOn": ["En attente de {0}.", "Waiting on {0}."],
-        "waitingOpen": ["En attente que quelqu’un prenne la place libre.", "Waiting for somebody to take the open seat."],
+        "waitingOpen": ["Une place est encore libre.", "One seat is still open."],
         "sending": ["Envoi…", "Sending…"],
         "computerThinking": ["{0} réfléchit, dans ce navigateur…", "{0} is thinking, in this browser…"],
         "sendLink": ["Envoyez ce lien à la personne que vous voulez voir prendre la place libre. Celle qui l’ouvre, une fois connectée, prend la place.", "Send this link to the person you want to see take the open seat. Whoever opens it, once signed in, takes the seat."],
@@ -482,7 +482,7 @@
         "ended": {
           "by": 0,
           "is": {
-            "null": ["Cette table a été terminée. Personne n’a gagné.", "This table was ended. Nobody won."]
+            "null": ["La table a été fermée sans gagnant.", "The table was closed without a winner."]
           },
           "other": ["{0} a terminé cette table. Personne n’a gagné.", "{0} ended this table. Nobody won."]
         },
@@ -494,7 +494,7 @@
         "refused": ["Vous n’avez pas pu prendre cette place :", "You could not take that seat:"],
         "about": ["À propos du jeu et de ses règles", "About the game and its rules"],
         "myHeading": ["Tables en ligne", "Online tables"],
-        "myHint": ["Jeux de société sur plusieurs appareils. Les tables où c’est votre tour d’abord.", "Party games on several devices. Your move first."],
+        "myHint": ["Jeux de société sur plusieurs appareils. Les tables où c’est à vous de jouer s’affichent en premier.", "Table games on multiple devices. Tables waiting for your move appear first."],
         "myFinishedHeading": ["Tables terminées", "Finished tables"],
         "myFinishedHint": ["Les vingt tables de jeux de société les plus récentes où vous avez pris place.", "The newest twenty party tables you took a seat at."],
         "myYourMove": ["À vous", "Your move"],

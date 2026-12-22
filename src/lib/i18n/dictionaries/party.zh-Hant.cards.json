@@ -2,16 +2,16 @@
   "party": {
     "copy": {
       "hearts": {
-        "label": ["傷心小棧", "Hearts"],
+        "label": ["紅心大戰", "Hearts."],
         "tagline": ["不要吃到任何紅心，也絕不要吃到黑桃 Q——或者乾脆全部收下，來個射月。", "Take no hearts and never the queen of spades — or take every one of them and shoot the moon."],
         "origin": ["一種吃墩遊戲，自 1880 年代起在北美流行，是源自西班牙與法國 Reversis 的這一類遊戲中最後出現的一個，目標是盡量少得分。它多年來隨桌上型電腦免費附贈，大多數人就是這樣學會的。這個遊戲沒有人擁有。", "A trick-taking game played in North America since the 1880s, the last of a family of games going back to the Spanish and French Reversis, in which the aim is to win as few points as possible. It came free with desktop computers for years, which is how most people learned it. Nobody owns it."],
         "rules": [
           ["三到四位玩家。整副牌全部發完，每人十三張；三人玩時，先拿掉方塊 2，每人拿十七張。", "Three or four players. The whole pack is dealt out, thirteen each; with three, the two of diamonds is taken out first and each holds seventeen."],
           ["每一輪開始出牌前，每位玩家要傳出三張牌：先傳給左邊，再傳給右邊，再傳給對面，再來是不傳，如此循環（三人玩時：左、右、不傳）。", "Before each deal's play, each player passes three cards: to the left, then to the right, then across, then keeping them, round and round (with three at the table: left, right, keep)."],
-          ["梅花 2 先出，開啟第一墩。能跟花色就必須跟；沒有該花色就可以出任何牌。出的牌中，花色與領出相同且最大的牌贏得這一墩，並先出下一墩。A 最大。", "The two of clubs leads the first trick. Follow suit if you can; if you cannot, play anything. The highest card of the suit led takes the trick and leads the next. Aces are high."],
+          ["第一墩由拿到梅花 2 的人先出這張牌。其他人有同花色就必須跟牌，沒有才可以出其他花色。同花色中點數最大的人吃下這一墩，並先出下一墩。A 最大。", "The holder of the two of clubs leads the first trick with that card. Everyone else must follow suit if they can and may play another suit only if they cannot. The highest card of the suit led takes the trick and leads the next. Aces are high."],
           ["每吃到一張紅心就算你被罰一分，黑桃 Q 是十三分。第一墩不能出有分數的牌；在有人把紅心墊在別的花色上之前，也不能先出紅心。", "Every heart taken is a point against you, and the queen of spades is thirteen. No points may be played to the first trick, and hearts may not be led until one has been thrown on another suit."],
           ["如果在一輪中拿下全部二十六分，就算射月成功：你得 0 分，其他每位玩家各得二十六分。", "Take all twenty-six points in one deal and you shoot the moon: you score nothing, and every other player twenty-six."],
-          ["有人達到遊戲的總分時，分數最低的人獲勝：短局是 50 分，一般是 100 分。", "When somebody reaches the game's total — 50 for a short game, 100 for the usual one — the lowest score wins."]
+          ["有人達到或超過目標分數時，總分最低的人獲勝。短局是 50 分，一般是 100 分。", "When someone reaches or exceeds the target score, the lowest total wins. The target is 50 points for a short game and 100 for a standard game."]
         ],
         "board": ["四人是經典的玩法；三人也可以。晚上玩一整場選 100 分，想快一點就選 50 分。任何座位都可以由電腦對手擔任，所以一個人也能和三個電腦對手對戰。", "Four players is the classic table; three works too. Choose 100 points for an evening and 50 for a quicker game. Any seat can be a computer, so one person can play three of them."],
         "review": { "by": "agent", "on": "2026-12-15" }
@@ -59,21 +59,21 @@
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "crazyEights": {
-        "label": ["瘋狂八", "Crazy Eights"],
+        "label": ["瘋狂八點", "Crazy Eights."],
         "tagline": ["出相同花色或相同點數的牌，出 8 可以指定任何花色，搶先把手牌出完。", "Match the suit or the rank, play an eight to call any suit, and be first to empty your hand."],
         "origin": ["一種出完牌的遊戲，自二十世紀中期起在英國和北美流行，市面上的彩色卡牌遊戲就是以它為基礎。它用一副普通的撲克牌來玩，也沒有人擁有它。", "A shedding game played in Britain and North America since the middle of the twentieth century, and the game the commercial colour-card games are built on. It is played with an ordinary pack, and nobody owns it."],
         "rules": [
           ["兩到七位玩家：兩人時每人七張牌，更多人時每人五張。牌堆最上面的一張翻開，作為棄牌堆的開始；如果翻到 8，就放回牌堆底下。", "Two to seven players: seven cards each for two, five for more. The top card of the stock is turned up to start the discard pile; an eight turned up goes back under the stock."],
           ["輪到你時，出一張花色或點數與最上面那張牌相同的牌。8 是萬用牌：可以出在任何牌上，並指定接下來必須出的花色。", "On your turn, play a card that matches the top card's suit or its rank. Eights are wild: play one on anything, and name the suit that must follow."],
           ["如果無法出牌，就抽一張牌。如果抽到的牌可以出，你可以出；否則你的回合就結束。牌堆用完時，把最上面那張牌下面的棄牌洗成新的牌堆；如果連棄牌也沒有了，無法出牌的玩家就跳過。", "If you cannot play, draw one card. If it can be played you may play it; otherwise your turn is over. When the stock runs out, the discards under the top card are shuffled into a new one; when there are none left either, a player who cannot play passes."],
-          ["第一個出完手牌的人贏得這一手，並得到其他每個人手上剩下牌的分數：8 是五十分，K、Q 或 J 是十分，A 是一分，其餘的牌依牌面點數計算。如果每位玩家輪流都跳過，這一手就形成僵局，由手牌分數最少的人獲勝。", "The first player out of cards wins the hand and scores what everybody else still holds: fifty for an eight, ten for a king, queen or jack, one for an ace, and the face value of the rest. A hand where every player passes in turn is blocked, and goes to whoever holds the least."],
+          ["最先出完手牌的人贏得這輪，並拿到其他人手上剩餘牌的分數。8 算 50 分，K、Q、J 各 10 分，A 算 1 分，其餘依牌面點數計算。如果所有玩家都接連跳過，這輪就由手牌總點數最低的人獲勝。", "The first player out of cards wins the round and scores the points left in everyone else's hands. An eight is worth 50, kings, queens and jacks are worth 10 each, an ace is worth 1, and the rest are worth their face value. If everyone passes in succession, the player holding the fewest points wins the round."],
           ["第一個達到遊戲總分（50、100 或 200 分）的人獲勝。", "The first to the game's total — 50, 100 or 200 points — wins."]
         ],
         "board": ["三人或四人是一般的玩法；可以坐二到七人。一般選 100 分，想快一點選 50 分，想玩久一點選 200 分。", "Three or four is the usual table; it seats two to seven. Choose 100 points for the usual game, 50 for a quick one and 200 for a long one."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "spades": {
-        "label": ["黑桃牌戲", "Spades"],
+        "label": ["黑桃", "Spades."],
         "tagline": ["叫出你和搭檔會贏得的墩數，然後正好贏得那麼多墩——黑桃永遠是王牌。", "Bid the tricks you and your partner will take, then take exactly that many — spades are always trumps."],
         "origin": ["一種搭檔吃墩遊戲，1930 年代起源於美國，是橋牌和惠斯特的簡化版本，黑桃永遠是王牌，每位玩家各自叫牌。它在第二次世界大戰期間經由軍隊流傳開來，此後一直是北美最常玩的紙牌遊戲之一。這個遊戲沒有人擁有。", "A partnership trick-taking game from the United States of the 1930s, a simpler cousin of Bridge and Whist in which spades are always trumps and each player bids for themselves. It spread through the armed forces in the Second World War and has been one of the most played card games in North America ever since. Nobody owns it."],
         "rules": [
@@ -82,13 +82,13 @@
           ["發牌者左邊的人領出第一墩。能跟花色就必須跟；沒有該花色就可以出任何牌。黑桃是王牌：最大的黑桃贏得這一墩，如果沒有黑桃，就是領出花色中最大的牌。A 最大。在有人把黑桃墊在別的花色上之前，不能先出黑桃，除非你手上沒有別的牌。", "The dealer's left leads the first trick. Follow suit if you can; if you cannot, play anything. Spades are trumps: the highest spade takes the trick, or else the highest card of the suit led. Aces are high. Spades may not be led until one has been played on another suit, unless you hold nothing else."],
           ["達成你的目標，每叫一墩得十分，每多贏一墩得一分，這多贏的墩叫做 bag；贏得比叫的少，每叫一墩就扣十分。一組搭檔每累積十個 bag，就要被扣一百分。", "Make your contract and score ten points for every trick bid and one for every trick over, which is a bag; take fewer and lose ten for every trick bid. Every ten bags a partnership gathers cost it a hundred points."],
           ["叫 nil 的人如果一墩都沒贏，就得一百分；只要贏了哪怕一墩，就被扣一百分；搭檔的叫牌獨立計算，叫 nil 的人贏的任何一墩都算 bag。", "Nil scores a hundred if its bidder takes no trick at all, and costs a hundred if they take even one; their partner's bid stands on its own, and any trick the nil bidder takes is a bag."],
-          ["第一組達到遊戲總分的搭檔獲勝，總分是 200、300 或一般的 500；一組搭檔如果掉到負的總分，就輸了。結束時如果同分，就再發一輪牌。", "The first partnership to the game's total — 200, 300 or the usual 500 — wins; a partnership that sinks to minus that total loses. Level at the end, and another deal is played."]
+          ["先達到目標分數的一隊獲勝，可選 200 分、300 分或一般的 500 分。任何一隊低到目標分數的負值就落敗。結束時兩隊同分就再打一輪。", "The first team to reach the target wins. Choose 200, 300 or the standard 500 points. A team that falls to the negative of the target loses. If the teams are tied at the end, play another round."]
         ],
         "board": ["永遠是四人，二對二：一個人加三個電腦對手、兩個人當搭檔對戰兩個電腦對手，或四個人共用一台裝置。一般選 500 分，想快一點選 300 或 200 分。", "Always four, two against two: one person and three computers, two people as partners against two computers, or four people round one device. Choose 500 for the usual game, 300 or 200 for a quicker one."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "ginRummy": {
-        "label": ["金拉密", "Gin Rummy"],
+        "label": ["金恩拉密", "Gin Rummy."],
         "tagline": ["抽牌、棄牌，把你的十張牌整理成組合和順子——然後敲牌，或是一張不剩地完成 gin。", "Draw, throw, and turn your ten cards into sets and runs — then knock, or go gin with nothing left over."],
         "origin": ["一種源自美國的雙人拉密遊戲，據說是 1909 年由惠斯特老師 Elwood Baker 和他的兒子研發出來的，是比較古老的 Knock Rummy 的快速版本。它在 1930 到 1940 年代風靡好萊塢，此後一直是北美經典的雙人牌戲。這個遊戲沒有人擁有。", "A two-player rummy game from the United States, said to have been worked out in 1909 by the whist teacher Elwood Baker and his son as a faster cousin of the older game of Knock Rummy. It swept Hollywood in the 1930s and 1940s, and has been the classic two-player card game of North America ever since. Nobody owns it."],
         "rules": [
@@ -96,7 +96,7 @@
           ["輪到你時，從牌堆頂或棄牌堆頂抽一張牌，然後丟一張牌到棄牌堆上。剛從棄牌堆拿到的牌，不能直接再丟回去。", "On your turn, draw one card, from the top of the stock or the top of the discard pile, then throw one card onto the pile. A card just taken from the pile may not go straight back."],
           ["組合是同一點數的三張或四張，或同一花色連續的三張以上，A 當作最小。每張不在任何組合裡的牌都是雜牌：A 算一分，J、Q、K 算十分，其餘依牌面點數計算。", "Melds are three or four cards of one rank, or three or more in a row in one suit, with the ace low. Every card in no meld is deadwood: an ace counts one, a jack, queen or king ten, and the rest their number."],
           ["雜牌總共不超過十分時，你可以敲牌：把你的牌蓋著丟出去，然後攤開手牌。另一位玩家也攤開手牌，並把符合你組合的牌補上去。你得到雜牌分數的差額；如果對方的雜牌和你一樣少或更少，就是反超，對方得到差額再加 25 分。", "With ten or fewer points of deadwood you may knock: throw your card face down and lay your hand out. The other player lays out theirs and lays off any card that fits your melds. You score the difference in deadwood; if they have as little as you or less, they undercut you and score the difference and 25."],
-          ["如果敲牌時完全沒有雜牌，就是 gin：你得 25 分，再加上對方所有的雜牌分數，而且對方不能補牌。如果牌堆只剩兩張牌而沒有人出完，這一手就是和局，沒有人得分。", "Knock with no deadwood at all and it is gin: you score 25 and all their deadwood, and they may lay nothing off. If the stock runs down to two cards with nobody out, the hand is drawn and nobody scores."],
+          ["敲牌時完全沒有雜牌，就叫 gin。你得 25 分，再加上對方所有雜牌的分數，而且對方不能補牌。牌堆只剩兩張牌時，如果還沒有人敲牌，這輪就算和局，雙方都不得分。", "Knocking with no unmatched cards is called gin. Score 25 points plus the value of all opposing unmatched cards, and your opponent cannot lay off cards. If the deck is down to two cards and nobody has knocked, the round is a draw and neither player scores."],
           ["第一個達到遊戲總分（50、100 或 150 分）的人獲勝。", "The first to the game's total — 50, 100 or 150 points — wins."]
         ],
         "board": ["永遠是兩人：一個人對電腦對手，或兩個人共用一台裝置輪流玩。一般選 100 分，想快一點選 50 分，想玩久一點選 150 分。", "Always two: one person against the computer, or two people passing one device. Choose 100 points for the usual game, 50 for a quick one and 150 for a long one."],
@@ -118,11 +118,11 @@
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "cribbage": {
-        "label": ["Cribbage", "Cribbage"],
+        "label": ["克里比奇", "Cribbage."],
         "tagline": ["把兩張牌放進 crib，邊出牌邊用記分釘記下 15、對子和順子，然後計算手牌——先拿到 121 分的人獲勝。", "Lay two to the crib, peg fifteens, pairs and runs as the cards go down, then count your hand — first to 121 wins."],
         "origin": ["一種十七世紀初的英國牌戲，據說是詩人 John Suckling 爵士的作品，他是從一種叫 Noddy 的較古老遊戲改編而成。它用釘子在有孔的板子上記分，所以隨著出牌，兩位玩家眼前的分數都會繞著板子前進。所有說英語的國家都有人玩，也是美國潛艇上唯一允許玩的牌戲。這個遊戲沒有人擁有。", "An English game of the early seventeenth century, credited to the poet Sir John Suckling, who is said to have made it out of an older game called Noddy. It is scored with pegs on a board of holes, so the score moves round in front of both players as the cards go down. Played in every English-speaking country, and the one card game allowed aboard American submarines. Nobody owns it."],
         "rules": [
-          ["兩位玩家，每人六張牌。每人蓋著放兩張牌到 crib，crib 屬於發牌者；然後把牌堆最上面的牌切開並翻出來，作為起始牌。如果切出 J，發牌者得兩分，稱為 his heels。", "Two players, six cards each. Each lays two away face down to the crib, which belongs to the dealer; then the top of the pack is cut and turned up as the starter. A jack cut scores the dealer two, his heels."],
+          ["兩人各拿六張牌，各選兩張蓋著放進底牌堆（crib）。底牌堆歸發牌者。切牌後翻開一張當起始牌；如果翻到 J，發牌者得兩分，這叫 his heels。", "Deal six cards to each player. Each puts two cards face down into the crib, which belongs to the dealer. Cut the deck and turn up a starter. If it is a jack, the dealer scores two, called his heels."],
           ["記分出牌：從非發牌者開始，輪流每次出一張牌，並喊出目前的總點數，總點數不能超過三十一。湊成十五得兩分，湊成三十一得兩分；一對得兩分，三張相同得六分，四張相同得十二分；三張以上的順子，不論順序，每張牌得一分。", "The pegging: from the dealer's other hand, lay a card at a time in turn, calling the running count, which may not pass thirty-one. Fifteen scores two and thirty-one two; a pair two, three alike six and four alike twelve; a run of three or more, in any order, a point a card."],
           ["如果你無法在不超過三十一的情況下出牌，就說 go，另一位玩家只要還能出牌就繼續出。最後出牌的人因為 go 得一分，然後總點數從零重新開始。整輪最後一張出的牌得一分。", "If you cannot play without passing thirty-one, you say go and the other player plays on while they can. Whoever laid the last card scores one for the go, and the count starts again from nought. The last card of all scores one."],
           ["亮牌計分：每手四張牌連同起始牌，每組加起來是十五的牌得兩分，每一對得兩分，每個順子每張牌得一分，手牌中有四張同花色得四分（連同起始牌是五張則得五分），與起始牌同花色的 J 得一分，稱為 his nobs。crib 屬於發牌者，只有在五張牌都同花色時才算同花得分。", "The show: each hand of four, with the starter, scores two for every set of cards adding up to fifteen, two for every pair, a point a card for every run, four for four of a suit in the hand (five with the starter), and one for the jack of the starter's suit, his nobs. The crib is the dealer's, and scores a flush only when all five are one suit."],
@@ -162,7 +162,7 @@
       },
       "stackUp": {
         "label": ["疊牌", "Stack Up"],
-        "tagline": ["建立四個共用的牌堆，從 1 疊到 12，搶先把你整堆的專屬牌堆全部出完。", "Build four shared piles from 1 up to 12, and be the first to play out your whole stock pile."],
+        "tagline": ["把四個共用牌堆從 1 疊到 12，搶先出完自己專屬牌堆裡的牌。", "Build the four shared piles from 1 to 12 and be first to play all the cards in your stock pile."],
         "origin": ["一種屬於 Spite and Malice 這一類的接龍遊戲，適合兩人或更多人玩，二十世紀初傳入北美，此後以許多盒裝版本販售，其中一個版本還有自己的編號牌組。疊牌採用這一類遊戲的基本規則，搭配專屬的牌組：1 到 12 的每個數字各十二張，另外還有十八張萬用牌。", "A game of the Spite and Malice family of patience games for two or more, which came to North America in the early twentieth century and has been sold in many boxed forms since, one of them with a numbered deck of its own. Stack Up plays the family's plain rules with a deck of its own: twelve of each number from 1 to 12, and eighteen wilds."],
         "rules": [
           ["兩到六位玩家。每人發到一個專屬牌堆，依選擇是 10、15 或 20 張，背面朝上，只有最上面一張翻開。其餘的牌是抽牌堆。", "Two to six players. Each is dealt a stock pile, 10, 15 or 20 cards as chosen, face down but for the top card. The rest of the cards are the draw pile."],

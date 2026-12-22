@@ -6,9 +6,9 @@
       "origin": ["수 세기 동안 지중해와 중동 일대에서 즐기던 뛰어넘기 잡기 게임 알케르크에서 이어져 왔어요. 프랑스의 한 규칙 제정자가 1100년경 이것을 체스판에 옮기고 의무 잡기를 더했다고 전해져요. 이 사이트에서 하는 영국식은 18세기에 문서로 정리되었고, 거의 그대로 대서양을 건너 미국 체커가 되었어요.", "Descended from alquerque, a jumping-capture game played around the Mediterranean and the Middle East for centuries; a French rule-maker is said to have set it on a chessboard and added the forced capture around 1100. The English form the site plays here was written down in the 18th century and crossed the Atlantic largely unchanged, as American checkers."],
       "rules": [
         ["각 편은 일반 말 12개로, 자기 쪽 세 행의 어두운 칸을 채워요. 흑이 먼저 둬요.", "Each side has twelve men, filling the dark squares of its own three rows. Black moves first."],
-        ["일반 말은 대각선 앞쪽으로 한 칸, 빈 칸으로 이동해요.", "A man moves one square diagonally forward, onto an empty square."],
+        ["일반 말은 대각선 앞쪽에 있는 빈칸으로 한 칸 이동해요.", "A regular piece moves one square diagonally forward to an empty square."],
         ["잡기는 이웃한 상대 말을 뛰어넘어 그 너머의 빈 칸으로 가는 것이고, 반드시 해야 해요. 내 말 중 하나라도 잡을 수 있으면 한 칸 이동 대신 그 잡기 중 하나를 반드시 해야 해요.", "Capturing is a jump over an adjacent enemy piece into the empty square beyond, and it is forced: if any of your pieces can capture, you must play one of those captures rather than a step."],
-        ["잡은 뒤 도착한 자리에서 또 잡을 수 있는 말은 같은 수 안에서 계속 뛰어넘어요. 도중에 킹이 된 일반 말은 항상 거기서 멈춰요. 연속 잡기를 이어 갈 수 있는 것은 킹뿐이고, 그것도 다음 수부터예요.", "A piece that captures and can capture again from where it lands keeps jumping in the same move. A man crowned partway through always stops there — only a king may carry a chain on, and only on a later move."],
+        ["상대 말을 잡고 도착한 곳에서 또 잡을 수 있으면 같은 차례에 계속 뛰어넘어요. 도중에 일반 말이 킹이 되면 그 자리에서 차례가 끝나요. 새 킹은 다음 차례부터 다시 움직일 수 있어요.", "If another opposing piece can be captured from the landing spot, keep jumping on the same turn. If a man is crowned during the capture, the turn ends there. The new king can move again on its next turn."],
         ["맨 끝 행에 닿은 일반 말은 킹이 되고, 그때부터는 앞으로뿐 아니라 뒤로도 이동하고 잡을 수 있어요.", "A man reaching the far row is crowned a king, and may then move and capture backward as well as forward."],
         ["상대에게 움직일 수 있는 말이 하나도 없게 만들면 이겨요. 말이 하나도 남지 않았거나, 남은 말이 모두 갇힌 경우예요.", "The game is won by leaving the other side with no piece that can move: no pieces left, or every one shut in."]
       ],
@@ -22,7 +22,7 @@
       "rules": [
         ["각 편은 일반 말 20개로, 자기 쪽 네 행의 어두운 칸을 채워요. 백이 먼저 둬요.", "Each side has twenty men on the dark squares of its own four rows. White moves first."],
         ["일반 말은 대각선 앞쪽으로 한 칸 이동해요. 이웃한 상대 말을 뛰어넘어 그 너머의 빈 칸으로 가는 방식으로 잡고, 앞으로도 뒤로도 잡을 수 있어요.", "A man steps one square diagonally forward. It captures by jumping an adjacent enemy piece into the empty square beyond it, forward or backward."],
-        ["잡기는 의무이고, 가장 많이 잡는 것도 의무예요. 가장 많은 말을 잡는 잡기만 둘 수 있고, 킹도 일반 말처럼 1개로 세요.", "Capturing is forced, and so is taking the most you can: only a capture that takes the greatest number of pieces may be played, a king counting as one piece like a man."],
+        ["잡을 수 있으면 반드시 잡아야 해요. 잡는 방법이 여러 가지라면 상대 말을 가장 많이 잡는 수만 둘 수 있어요. 킹과 일반 말은 모두 한 개로 세어요.", "Capture if you can. If there is more than one capture sequence, only moves taking the most opposing pieces are legal. Kings and regular pieces each count as one."],
         ["잡기는 더 잡을 말이 있는 동안 방향을 꺾어 가며 이어져요. 잡힌 말은 잡기가 끝난 뒤에야 판에서 치워지고, 같은 말을 두 번 뛰어넘을 수 없어요.", "A capture carries on, turning corners, while there is more to take. The pieces it takes come off the board only when it is over, and none may be jumped twice."],
         ["일반 말은 수가 맨 끝 행에서 끝날 때만 킹이 돼요. 잡기 도중에 그 행을 지나가는 것은 인정되지 않아요. 킹은 날아다녀요. 열린 대각선을 따라 아무 거리나 이동하고, 아무리 먼 말이라도 잡아서 그 너머의 아무 빈 칸에 내릴 수 있어요.", "A man is crowned a king only when its move ends on the far row; crossing that row partway through a capture does not count. A king flies: it moves any distance along an open diagonal, and takes a piece at any distance, landing on any empty square beyond it."],
         ["움직일 수 있는 말이 없는 편이 져요. 같은 국면이 같은 편의 차례로 세 번째 나타나거나, 킹만 움직이고 잡은 말이 없는 채로 양쪽이 각각 25수씩 지나거나, 킹 하나만 남은 상대에게 말 3개로 양쪽이 각각 16수 안에 이기지 못하거나, 말 2개 대 1개로 5수 안에 이기지 못하면 무승부예요.", "A side with no piece that can move has lost. It is a draw when a position comes round a third time with the same side to move, after twenty-five moves each in which only kings have moved and nothing was taken, or when three pieces against a lone king are not won in sixteen moves each, or two pieces against one in five."]
@@ -32,7 +32,7 @@
     },
     "brazilianDraughts": {
       "label": ["브라질 드래프트", "Brazilian Draughts"],
-      "tagline": ["8×8 판에서 하는 국제 규칙이에요. 일반 말도 뒤로 잡고, 킹은 날아다니고, 가장 길게 잡는 것이 의무예요.", "The international rules on the 8×8 board: men take backward, kings fly, and the longest capture is compulsory."],
+      "tagline": ["8×8 판에서 하는 국제 드래프트 규칙이에요. 일반 말도 뒤쪽으로 잡을 수 있고, 킹은 대각선으로 멀리 이동해요. 말을 잡을 때는 가장 많이 잡는 수를 골라야 해요.", "International draughts rules on an 8×8 board. Regular pieces can capture backward and kings can move far along a diagonal. When capturing, choose a move that takes the most pieces."],
       "origin": ["더 작은 판에서, 미국 체커와 같은 일반 말 12개로 두는 국제 드래프트예요. 브라질에서, 그리고 1985년부터는 8×8 드래프트 세계 선수권에서 이렇게 둬요. 여기 규칙은 브라질 드래프트 연맹(CBJD, Regras Oficiais)의 규칙이고, 무승부 규정이 8×8 판에 대한 FMJD 규칙과 달라요. 둘이 다를 때 이 게임은 브라질 쪽을 따라요.", "International draughts on the smaller board and with the twelve men of American checkers, as it is played in Brazil and, since 1985, at the world championships of 8×8 draughts. The rules here are those of Brazil's draughts confederation (CBJD, Regras Oficiais), whose draws differ from the FMJD's rules for the 8×8 board; where the two disagree, this game follows Brazil's."],
       "rules": [
         ["각 편은 일반 말 12개로, 자기 쪽 세 행의 어두운 칸을 채워요. 백이 먼저 둬요.", "Each side has twelve men on the dark squares of its own three rows. White moves first."],

@@ -7,7 +7,7 @@
           "blurb": ["Jeder Schritt lässt sich durch Hinschauen finden; nichts muss ausprobiert werden.", "Every step can be found by looking; nothing has to be tried."]
         },
         "medium": {
-            "label": ["Mittel", "Medium"],
+            "label": ["Die meisten Schritte lassen sich direkt ableiten. An einer Stelle müssen Sie eine Möglichkeit ausprobieren.", "Most steps can be worked out directly. In one spot you must try an option."],
           "blurb": ["Mit Hinschauen kommen Sie meist weit; an einer Stelle müssen Sie etwas ausprobieren und sehen, was passiert.", "Looking gets you most of the way; somewhere you have to try one thing and see."]
         },
         "hard": {
@@ -28,17 +28,17 @@
         "tortoise": {
             "label": ["Schildkröte", "Tortoise"],
           "label": ["Schildkröte", "Tortoise"],
-          "blurb": ["Fünf Minuten, abwärts gezählt. Läuft die Zeit ab, endet das Rätsel ungelöst und bleibt im aktuellen Stand gespeichert.", "Five minutes, counting down. Out of time ends it unsolved, and it is kept as it stood."]
+          "blurb": ["Sie haben fünf Minuten. Läuft die Zeit ab, wird das ungelöste Rätsel im aktuellen Stand gespeichert.", "You have five minutes. When time runs out, the unsolved puzzle is saved in its current state."]
         },
         "fox": {
             "label": ["Fuchs", "Fox"],
           "label": ["Fuchs", "Fox"],
-          "blurb": ["Drei Minuten, abwärts gezählt. Läuft die Zeit ab, endet das Rätsel ungelöst und bleibt im aktuellen Stand gespeichert.", "Three minutes, counting down. Out of time ends it unsolved, and it is kept as it stood."]
+          "blurb": ["Sie haben drei Minuten. Läuft die Zeit ab, wird das ungelöste Rätsel im aktuellen Stand gespeichert.", "You have three minutes. When time runs out, the unsolved puzzle is saved in its current state."]
         },
         "rabbit": {
             "label": ["Kaninchen", "Rabbit"],
           "label": ["Kaninchen", "Rabbit"],
-          "blurb": ["Eine Minute, abwärts gezählt. Läuft die Zeit ab, endet das Rätsel ungelöst und bleibt im aktuellen Stand gespeichert.", "One minute, counting down. Out of time ends it unsolved, and it is kept as it stood."]
+          "blurb": ["Sie haben eine Minute. Läuft die Zeit ab, wird das ungelöste Rätsel im aktuellen Stand gespeichert.", "You have one minute. When time runs out, the unsolved puzzle is saved in its current state."]
         }
       },
       "levelBlurbs": {
@@ -102,9 +102,9 @@
           "hard": ["Das letzte Drittel: die längsten Wege und die meisten Gabelungen, und in den größten Labyrinthen viel mehr zu überblicken.", "The last third: the longest ways and the most forks, and in the biggest mazes much more to look at."]
         },
         "tobiishi": {
-          "easy": ["Drei Sprünge bis zum Ziel: vier Pflöcke und ein Weg in der richtigen Reihenfolge, unter ein paar falschen.", "Three jumps to the goal: four pegs, and one way in the right order, among a few wrong ones."],
-          "medium": ["Sechs Sprünge bis zum Ziel: sieben Pflöcke, mit mehr Möglichkeiten, vor dem letzten Sprung festzustecken.", "Six jumps to the goal: seven pegs, with more ways to get stuck before the last one."],
-          "hard": ["Neun Sprünge bis zum Ziel: zehn Pflöcke, und die richtige Reihenfolge muss gefunden werden, bevor Sie anfangen, Pflöcke zu nehmen.", "Nine jumps to the goal: ten pegs, and the right order has to be found before you start taking pegs."]
+          "easy": ["Vier Stifte, drei Sprünge bis zum Ziel. Finden Sie unter ein paar falschen Wegen die richtige Reihenfolge.", "Four pegs, three jumps to the goal. Find the right sequence among a few wrong paths."],
+          "medium": ["Sieben Stifte, sechs Sprünge bis zum Ziel. Es gibt mehr Möglichkeiten, vor dem letzten Sprung steckenzubleiben.", "Seven pegs, six jumps to the goal. There are more ways to get stuck before the last jump."],
+          "hard": ["Zehn Stifte, neun Sprünge bis zum Ziel. Planen Sie die Reihenfolge, bevor Sie die ersten Stifte entfernen.", "Ten pegs, nine jumps to the goal. Plan the sequence before removing the first pegs."]
         },
         "suido": {
           "easy": ["Eines der einfacheren Bretter seiner Größe: Die meisten Teile lassen sich festlegen, indem man auf ihre Nachbarn schaut.", "One of the simpler boards of its size: most pieces can be settled by looking at what is beside them."],
@@ -144,9 +144,9 @@
           "extra-hard": ["Jedes vierte Feld ist eine Mine: dichter als das Expertenbrett des klassischen Spiels, und trotzdem ohne Raten lösbar.", "One square in four is a mine: denser than the expert board of the classic game, and still solvable without guessing."]
         },
         "koushi": {
-          "easy": ["Lösbar mit 8 Vertauschungen, bei 13 erlaubten, und die häufigsten Wörter.", "Solvable in 8 swaps, with 13 to do it in, and the commonest words."],
-          "medium": ["Lösbar mit 10 Vertauschungen, bei 15 erlaubten, und die häufigsten Wörter.", "Solvable in 10 swaps, with 15 to do it in, and the commonest words."],
-          "hard": ["Lösbar mit 12 Vertauschungen, bei 17 erlaubten, und eine breitere Wortliste.", "Solvable in 12 swaps, with 17 to do it in, and a wider list of words."]
+          "easy": ["Die häufigsten Wörter. Lösbar in 8 Tauschzügen, 13 sind erlaubt.", "The most common words. Solvable in 8 swaps, 13 are allowed."],
+          "medium": ["Die häufigsten Wörter. Lösbar in 10 Tauschzügen, 15 sind erlaubt.", "The most common words. Solvable in 10 swaps, 15 are allowed."],
+          "hard": ["Eine größere Wortliste. Lösbar in 12 Tauschzügen, 17 sind erlaubt.", "A larger word list. Solvable in 12 swaps, 17 are allowed."]
         }
       },
       "cardSizes": {
@@ -183,7 +183,7 @@
             "by": 0,
             "is": {
               "3": ["Kurz", "Short"],
-              "6": ["Mittel", "Medium"],
+              "6": ["Die meisten Schritte lassen sich direkt ableiten. An einer Stelle müssen Sie eine Möglichkeit ausprobieren.", "Most steps can be worked out directly. In one spot you must try an option."],
               "9": ["Lang", "Long"]
             },
             "other": ["{0}", "{0}"]
@@ -196,7 +196,7 @@
             "by": 0,
             "is": {
               "1": ["Klein", "Small"],
-              "2": ["Mittel", "Medium"],
+              "2": ["Die meisten Schritte lassen sich direkt ableiten. An einer Stelle müssen Sie eine Möglichkeit ausprobieren.", "Most steps can be worked out directly. In one spot you must try an option."],
               "3": ["Groß", "Large"],
               "4": ["Riesig", "Huge"],
               "5": ["Kolossal", "Colossal"],
@@ -332,11 +332,11 @@
       "checkAllowance": {
         "by": 0,
         "is": {
-          "1": ["Einmal Prüfen oder Zeigen, also setzen Sie es mit Bedacht ein. Ist es aufgebraucht, sind beide weg; das Rätsel geht weiter.", "One Check or Show, so spend it well. Running out takes them away; the puzzle goes on."],
-          "3": ["Dreimal Prüfen oder Zeigen zusammen. Sind sie aufgebraucht, sind beide weg; das Rätsel geht weiter.", "Three Checks or Shows between them. Running out takes them away; the puzzle goes on."],
-          "null": ["Prüfen und Zeigen, so oft Sie möchten: Prüfen sagt, wie viele Zellen falsch sind, Zeigen markiert, welche.", "Check and Show as often as you like: Check says how many cells are wrong, Show marks which."]
+          "1": ["Sie können einmal „Prüfen“ oder „Zeigen“ wählen. Danach können Sie das Rätsel ohne diese Hilfen weiterspielen.", "You can choose Check or Show once. Afterwards you can keep playing the puzzle without those aids."],
+          "3": ["Sie können „Prüfen“ und „Zeigen“ insgesamt dreimal nutzen. Danach können Sie das Rätsel ohne diese Hilfen weiterspielen.", "You can use Check and Show three times in total. Afterwards you can keep playing the puzzle without those aids."],
+          "null": ["Sie können beliebig oft prüfen oder Fehler anzeigen lassen. „Prüfen“ zählt die falschen Felder, „Zeigen“ markiert sie.", "You can check or show errors as often as you like. Check counts the incorrect squares, Show marks them."]
         },
-        "other": ["{0} Mal Prüfen oder Zeigen zusammen. Sind sie aufgebraucht, sind beide weg; das Rätsel geht weiter.", "{0} Checks or Shows between them. Running out takes them away; the puzzle goes on."]
+        "other": ["Sie können „Prüfen“ und „Zeigen“ zusammen {0}-mal nutzen. Danach können Sie das Rätsel ohne diese Hilfen weiterspielen.", "You can use Check and Show a combined {0} times. Afterwards you can keep playing the puzzle without those aids."]
       },
       "jiraiLevelBlurbs": {
         "easy": ["Etwa jedes achte Feld ist eine Mine.", "About one square in eight is a mine."],
@@ -349,10 +349,10 @@
           "blurb": ["Die klassische Zählung: Jedes Feld zählt die Minen in den acht Feldern ringsum, Ecken eingeschlossen.", "The classic count: every square counts the mines in the eight squares round it, corners included."]
         },
         "orthogonal": {
-          "blurb": ["Jedes Feld zählt nur die vier daneben: oben, unten, links und rechts.", "Every square counts only the four beside it: above, below, left and right."]
+          "blurb": ["Jedes Feld zählt Minen in den vier direkt angrenzenden Feldern, oben, unten, links und rechts.", "Each square counts mines in the four directly neighbouring squares, above, below, left and right."]
         },
         "hex": {
-          "blurb": ["Die Felder sind Sechsecke, und jedes zählt die sechs, die es berühren.", "The squares are hexagons, and each counts the six that touch it."]
+          "blurb": ["Jedes Feld ist ein Sechseck und zählt Minen in seinen sechs Nachbarfeldern.", "Each cell is a hexagon and counts mines in its six neighbours."]
         },
         "wrap": {
           "blurb": ["Die Ränder sind verbunden: Der linke Rand trifft auf den rechten und der obere auf den unteren, sodass kein Feld am Rand liegt.", "The edges join: the left edge meets the right and the top meets the bottom, so no square is on the edge."]

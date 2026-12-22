@@ -161,7 +161,7 @@
     "pset.mine.strict": { "text": "estricto", "back": "strict", "review": { "by": "agent", "on": "2026-12-15" } },
     "pset.mine.countdownLeft": { "text": "{countdown}, quedan {time}", "back": "{countdown}, {time} left", "review": { "by": "agent", "on": "2026-12-15" } },
     "pset.mine.allLevels": { "text": "Todos los niveles", "back": "All levels", "review": { "by": "agent", "on": "2026-12-15" } },
-    "pset.front.picture": { "text": "Un puzle de {title} a medio hacer", "back": "A {title} puzzle part way through", "review": { "by": "agent", "on": "2026-12-15" } },
+    "pset.front.picture": { "text": "Un puzle de {title} en curso", "back": "A {title} puzzle in progress", "review": { "by": "agent", "on": "2026-12-15" } },
     "pset.front.todaysDeal": { "text": "El reparto de hoy →", "back": "Today's deal →", "review": { "by": "agent", "on": "2026-12-15" } },
     "pset.front.todaysPuzzle": { "text": "El puzle de hoy →", "back": "Today's puzzle →", "review": { "by": "agent", "on": "2026-12-15" } },
     "pset.front.ourVersion": { "text": "Nuestra versión de {name}.", "back": "Our version of {name}.", "review": { "by": "agent", "on": "2026-12-15" } },

@@ -79,7 +79,7 @@
       "rules": [
         ["La primera piedra va en el tengen; la segunda dentro del 3×3, la tercera dentro del 5×5, la cuarta dentro del 7×7 y la quinta dentro del 9×9.", "The first stone goes on tengen; the second inside the 3×3, the third inside the 5×5, the fourth inside the 7×7 and the fifth inside the 9×9."],
         ["Después de cada una de esas cinco piedras, el jugador que no la colocó puede intercambiar los colores o conservar el suyo.", "After each of those five stones, the player who did not lay it may swap colours or keep their own."],
-        ["Los colores se alternan como de costumbre en todo momento; solo cambian los asientos que los tienen.", "Colours alternate as usual throughout; only the seats holding them change."],
+        ["Los colores se alternan como de costumbre en todo momento; solo cambian los lugares que los tienen.", "Colours alternate as usual throughout; only the seats holding them change."],
         ["A partir de la sexta piedra la partida no tiene restricciones. Como el intercambio llega con tanta frecuencia, una piedra desequilibrada en cualquier momento simplemente regala su color.", "From the sixth stone the game is unrestricted. Because the swap comes so often, an unbalanced stone at any point simply hands its colour away."]
       ],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -111,13 +111,13 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "openLine": {
-      "description": ["Una línea cerrada por el oponente en ambos extremos no gana.", "A line shut in at both ends by the opponent does not win."],
+      "description": ["Una línea cerrada por el rival en ambos extremos no gana.", "A line shut in at both ends by the opponent does not win."],
       "from": ["Caro", "Caro"],
       "label": ["Solo línea abierta", "Open line only"],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longerLine": {
-      "description": ["Necesita una piedra más en línea que el oponente.", "Needs one more stone in a row than the opponent."],
+      "description": ["Necesita una piedra más en línea que el rival.", "Needs one more stone in a row than the opponent."],
       "from": ["Una desventaja tradicional del Gomoku", "A traditional gomoku handicap"],
       "label": ["Una más en línea", "One more in a row"],
       "review": { "by": "agent", "on": "2026-12-15" }

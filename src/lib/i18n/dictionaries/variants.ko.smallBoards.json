@@ -8,7 +8,7 @@
         ["각 플레이어는 말이 아홉 개예요. 먼저 한 차례에 하나씩 아무 빈 점에 놓아요.", "Each player has nine men. First they are laid, one a turn, on any empty point."],
         ["그려진 한 선 위에 내 말 세 개가 놓이면 밀이 돼요. 밀을 만들면 상대의 말 하나를 판에서 가져올 수 있어요. 밀에 속하지 않은 말이면 아무거나 되고, 전부 밀에 속해 있으면 그중 아무거나 돼요.", "Three of your men along one drawn line make a mill. Making one lets you take a man of your opponent's off the board: any that is not in a mill, unless all of them are."],
         ["아홉 개를 모두 놓은 뒤에는, 한 차례에 말 하나를 선을 따라 옆의 빈 점으로 옮겨요. 말을 고른 다음, 갈 점을 고르세요.", "Once all nine are laid, a turn moves one of your men along a line to the empty point next to it. Pick a man, then the point it goes to."],
-        ["말이 세 개만 남으면 내 말은 날아다녀요. 아무 빈 점으로나 옮길 수 있어요.", "Down to three men, yours fly: a move can go to any empty point."],
+        ["말이 세 개만 남으면 선을 따라 움직이는 제한이 풀려요. 자기 차례에 말 하나를 빈 교차점 어디로든 옮길 수 있어요.", "With only three pieces left, you are no longer limited to moving along the lines. On your turn, move one piece to any empty intersection."],
         ["상대의 말이 두 개로 줄거나 둘 수 있는 수가 없으면 이겨요. 말을 놓거나 잡는 일 없이 양쪽이 각각 50수씩 지나면 무승부예요. 이 횟수는 이 사이트의 기준이고, 옛 규칙에는 없어요.", "You win when your opponent is down to two men, or has no move to make. Fifty moves each with no man laid or taken is a draw, which is this site's count and not an old rule."]
       ],
       "board": ["모서리는 이웃이 둘이고, 가운데 정사각형 변의 한가운데는 이웃이 넷이에요. 움직일 여유가 남아 있는 곳에 놓으세요.", "A corner has two neighbours and the middle of the middle square's side has four. Lay where you will still have room to move."],
@@ -78,7 +78,7 @@
     },
     "makerBreaker": {
       "label": ["메이커와 브레이커", "Maker and Breaker"],
-      "tagline": ["두 플레이어 모두 어느 색이든 놓아요. 한 사람은 다섯 개를 원하고, 다른 사람은 하나도 원하지 않아요.", "Both players place either colour. One wants a five, the other wants none."],
+      "tagline": ["두 사람 모두 어느 색이든 놓을 수 있어요. 메이커는 한 색으로 다섯 돌을 잇고, 브레이커는 그런 줄이 하나도 생기지 않도록 막아요.", "Both players can place either color. Maker tries to connect five stones of one color and Breaker tries to prevent all such lines."],
       "origin": ["1981년에 발표된 고전 질서 대 혼돈 게임을 우리가 부르는 이름이에요. 수학자들은 이것을 메이커-브레이커 게임이라고 불러요.", "Our name for the classic order-versus-chaos game published in 1981, which mathematicians call a maker-breaker game."],
       "rules": [
         ["선수가 메이커로, 판 어디에서든 어느 색이든 다섯 개가 한 줄로 이어지길 원해요. 후수는 브레이커로, 다섯 개 없이 판이 가득 차길 원해요.", "The first player is the Maker and wants five in a row of either colour, anywhere. The second is the Breaker and wants the board to fill with no five."],

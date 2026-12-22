@@ -13,7 +13,7 @@
           },
           "inlet-outlet": {
             "label": ["Einlass zum Auslass", "Inlet to outlet"],
-            "blurb": ["Das Wasser kommt oben links herein und muss unten rechts wieder hinaus, auf einem Weg ohne Abzweigungen. Die anderen Teile sind Attrappen und bleiben trocken.", "The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry."]
+            "blurb": ["Leiten Sie das Wasser ohne Abzweigung vom Einlass oben links zum Auslass unten rechts. Alle übrigen Rohrstücke bleiben trocken.", "Route water without branches from the inlet at top left to the outlet at bottom right. All other pipes stay dry."]
           }
         },
         "squares": {
@@ -53,7 +53,7 @@
           },
           "inlet-outlet": {
             "label": ["Einlass zum Auslass", "Inlet to outlet"],
-            "says": ["Das Wasser kommt oben links herein und muss unten rechts wieder hinaus, auf einem Weg ohne Abzweigungen. Die anderen Teile sind Attrappen und bleiben trocken.", "The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry."]
+            "says": ["Leiten Sie das Wasser ohne Abzweigung vom Einlass oben links zum Auslass unten rechts. Alle übrigen Rohrstücke bleiben trocken.", "Route water without branches from the inlet at top left to the outlet at bottom right. All other pipes stay dry."]
           },
           "big-pieces": {
             "label": ["Große Teile", "Big pieces"],
@@ -67,10 +67,10 @@
         "chips": {
           "difficulty": {
             "label": ["Schwierigkeit", "Difficulty"],
-            "says": ["Wie schwer dieses Level unter Brettern seiner Größe gemessen wurde: wie wenig auf den ersten Blick klar ist, wie viele Blicke es braucht und wie viel ausprobiert werden muss.", "How hard this level measured among boards of its size: how little is plain at the first look, how many looks it takes, and how much has to be tried."]
+            "says": ["Die Schwierigkeit im Vergleich zu gleich großen Brettern hängt davon ab, wie viel sich direkt ableiten lässt, wie viele Schritte nötig sind und wie oft Sie etwas ausprobieren müssen.", "Difficulty relative to boards of the same size depends on how much can be inferred immediately, how many steps are needed, and how often you have to try something."]
           },
           "teaches": {
-            "says": ["Die neue Idee dieses Blocks: Sein 15. Level zeigt sie sanft.", "This block's new idea: its 15th level shows it gently."]
+            "says": ["Level 15 führt die Besonderheit dieses Blocks ein.", "Level 15 introduces this block’s new feature."]
           },
           "tests": {
             "label": ["Test des Blocks", "Block's test"],
@@ -102,8 +102,8 @@
           "bigNote": ["Vierundsechzig Level mit großen Teilen unter den gewöhnlichen, von Leicht bis Schwer über jede Größe von 5×5 bis 20×20, und jedes hat genau eine Lösung. Die ersten Level haben ein paar schlichte große Teile; spätere haben mehr davon, mit kniffligeren Formen darin, und beziehen Blöcke ein, die sich als eines drehen, eine zweite Pumpe, Wände und Ränder, die sich verbinden. Ein Block aus 16 öffnet sich, wenn der davor ganz gelöst ist.", "Sixty-four levels with big pieces among the ordinary ones, easy to hard across every size from 5×5 to 20×20, and each has exactly one answer. The first levels have a few plain big pieces; later ones have more of them, with trickier shapes inside, and take in blocks that turn as one, a second pump, walls and edges that join. A block of 16 opens when the one before it is all solved."],
           "levelsNote": ["Jede Größe hat feste Level, 256 davon bis 14×14 und 64 bei den riesigen Brettern, von Leicht bis Schwer, und jedes hat genau eine Lösung. Ein Level kann mit einer Besonderheit kommen: mehrere Pumpen, gesperrte Teile, Wände, Ränder, die sich verbinden, oder ein einziger Weg von einem Einlass zu einem Auslass. Ein Block aus 16 Leveln öffnet sich, wenn der davor gelöst ist.", "Every size has fixed levels, 256 of them up to 14×14 and 64 on the huge boards, easy to hard, and each has exactly one answer. A level can come with a twist: several pumps, locked pieces, walls, edges that join, or a single path from an inlet to an outlet. A block of 16 levels opens when the one before it is solved."],
           "levelsLine": ["Außerdem feste Level bei jeder von 16 Größen, von Leicht bis Schwer: 256 bei jeder von 5×5 bis 14×14 und den langen Brettern 5×7, 6×10 und 8×14, und 64 bei jedem der riesigen 20×20, 28×28 und 20×50.", "Also fixed levels at each of 16 sizes, easy to hard: 256 at each from 5×5 to 14×14 and the long boards 5×7, 6×10 and 8×14, and 64 at each of the huge 20×20, 28×28 and 20×50."],
-          "levelsNoHint": ["Ein Level hat keinen Tipp, daher ist eine Zeit darauf eine, mit der sich jeder vergleichen lassen kann", "A level has no hint, so a time on it is one anybody can be compared with"],
-          "levelsNoHelp": ["Ein Level hat keinen Tipp und keine Uhr, daher ist eine Zeit darauf eine, mit der sich jeder vergleichen lassen kann.", "A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "levelsNoHint": ["In diesem Level stehen keine Tipps zur Verfügung. So sind die Zeiten vergleichbar.", "There are no hints in this level. This makes times comparable."],
+          "levelsNoHelp": ["Das Level hat weder Tipps noch ein Zeitlimit. Die Lösungszeiten sind damit vergleichbar.", "The level has neither hints nor a time limit. That makes solve times comparable."],
           "howTo": ["Tippen Sie ein Teil an, um es um ein Viertel zu drehen. Das Wasser läuft von der Pumpe durch jedes Rohr, das anschließt, und tropft aus jedem offenen Ende.", "Tap a piece to turn it a quarter. The water runs from the pump along every pipe that joins, and drips out of any open end."],
           "turn": ["Drehen", "Turn"],
           "status": {
@@ -168,19 +168,19 @@
                           "1": {
                             "by": 4,
                             "is": {
-                              "0": ["1 Teil nass, nichts leckt.", "1 piece wet, nothing leaking."],
-                              "1": ["1 Teil nass, 1 offenes Ende leckt.", "1 piece wet, 1 open end leaking."]
+                              "0": ["1 Teil führt Wasser. Alles ist dicht.", "1 piece carries water. Nothing leaks."],
+                              "1": ["1 Teil führt Wasser. Ein Ende ist undicht.", "1 piece carries water. One end leaks."]
                             },
-                            "other": ["1 Teil nass, {4} offene Enden lecken.", "1 piece wet, {4} open ends leaking."]
+                            "other": ["1 Teil führt Wasser. {4} Enden sind undicht.", "1 piece carries water. {4} ends leak."]
                           }
                         },
                         "other": {
                           "by": 4,
                           "is": {
-                            "0": ["1 Teil nass, nichts leckt.", "1 piece wet, nothing leaking."],
-                            "1": ["1 Teil nass, 1 offenes Ende leckt.", "1 piece wet, 1 open end leaking."]
+                            "0": ["1 Teil führt Wasser. Alles ist dicht.", "1 piece carries water. Nothing leaks."],
+                            "1": ["1 Teil führt Wasser. Ein Ende ist undicht.", "1 piece carries water. One end leaks."]
                           },
-                          "other": ["1 Teil nass, {4} offene Enden lecken.", "1 piece wet, {4} open ends leaking."]
+                          "other": ["1 Teil führt Wasser. {4} Enden sind undicht.", "1 piece carries water. {4} ends leak."]
                         }
                       }
                     },
@@ -190,19 +190,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["{2} Teile nass, nichts leckt.", "{2} pieces wet, nothing leaking."],
-                            "1": ["{2} Teile nass, 1 offenes Ende leckt.", "{2} pieces wet, 1 open end leaking."]
+                            "0": ["{2} Teile führen Wasser. Alles ist dicht.", "{2} pieces carry water. Nothing leaks."],
+                            "1": ["{2} Teile führen Wasser. Ein Ende ist undicht.", "{2} pieces carry water. One end leaks."]
                           },
-                          "other": ["{2} Teile nass, {4} offene Enden lecken.", "{2} pieces wet, {4} open ends leaking."]
+                          "other": ["{2} Teile führen Wasser. {4} Enden sind undicht.", "{2} pieces carry water. {4} ends leak."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["{2} Teile nass, nichts leckt.", "{2} pieces wet, nothing leaking."],
-                          "1": ["{2} Teile nass, 1 offenes Ende leckt.", "{2} pieces wet, 1 open end leaking."]
+                          "0": ["{2} Teile führen Wasser. Alles ist dicht.", "{2} pieces carry water. Nothing leaks."],
+                          "1": ["{2} Teile führen Wasser. Ein Ende ist undicht.", "{2} pieces carry water. One end leaks."]
                         },
-                        "other": ["{2} Teile nass, {4} offene Enden lecken.", "{2} pieces wet, {4} open ends leaking."]
+                        "other": ["{2} Teile führen Wasser. {4} Enden sind undicht.", "{2} pieces carry water. {4} ends leak."]
                       }
                     }
                   }
@@ -267,19 +267,19 @@
                           "1": {
                             "by": 4,
                             "is": {
-                              "0": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."],
-                              "1": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."]
+                              "0": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."],
+                              "1": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."]
                             },
-                            "other": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."]
+                            "other": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."]
                           }
                         },
                         "other": {
                           "by": 4,
                           "is": {
-                            "0": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."],
-                            "1": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."]
+                            "0": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."],
+                            "1": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."]
                           },
-                          "other": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."]
+                          "other": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."]
                         }
                       }
                     },
@@ -289,19 +289,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."],
-                            "1": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."]
+                            "0": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."],
+                            "1": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."]
                           },
-                          "other": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."]
+                          "other": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."],
-                          "1": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."]
+                          "0": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."],
+                          "1": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."]
                         },
-                        "other": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."]
+                        "other": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."]
                       }
                     }
                   },
@@ -362,19 +362,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."],
-                            "1": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."]
+                            "0": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."],
+                            "1": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."]
                           },
-                          "other": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."]
+                          "other": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."],
-                          "1": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."]
+                          "0": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."],
+                          "1": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."]
                         },
-                        "other": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."]
+                        "other": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."]
                       }
                     }
                   },
@@ -384,19 +384,19 @@
                       "1": {
                         "by": 4,
                         "is": {
-                          "0": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."],
-                          "1": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."]
+                          "0": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."],
+                          "1": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."]
                         },
-                        "other": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."]
+                        "other": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."]
                       }
                     },
                     "other": {
                       "by": 4,
                       "is": {
-                        "0": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."],
-                        "1": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."]
+                        "0": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."],
+                        "1": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."]
                       },
-                      "other": ["Jedes Teil ist nass, und nichts leckt.", "Every piece is wet and nothing leaks."]
+                      "other": ["Alle Teile führen Wasser. Alles ist dicht.", "All pieces carry water. Nothing leaks."]
                     }
                   }
                 }
@@ -706,29 +706,29 @@
         },
         "copy": {
           "levelsNote": ["Ein Level ist ein Brett mit ein paar Pflöcken darauf und einem Ziel-Loch, für alle dasselbe. Wählen Sie eine Länge, dann ein beliebiges Level davon: Start spielt das erste, das Sie noch nicht gelöst haben. Ein Level hat keinen Tipp und keine Uhr, daher ist eine Zeit darauf eine, mit der sich jeder vergleichen lässt.", "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
-          "howTo": ["Tippen Sie einen Pflock an und dann das leere Loch, zu dem er springen soll, oder ziehen Sie ihn dorthin. Lassen Sie einen Pflock übrig, im Ziel.", "Tap a peg, then the empty hole it should jump to, or drag it there. Leave one peg, in the goal."],
+          "howTo": ["Tippen Sie einen Stift an und dann das freie Zielloch für den Sprung. Sie können den Stift auch dorthin ziehen. Am Schluss muss ein Stift im markierten Zielloch übrig sein.", "Tap a peg and then the empty destination hole for the jump. You can also drag the peg there. At the end one peg must remain in the marked goal hole."],
           "status": {
             "by": 0,
             "is": {
               "1": {
                 "by": 1,
                 "is": {
-                  "1": ["1 Pflock übrig nach 1 Sprung.", "1 peg left after 1 jump."]
+                  "1": ["Nach 1 Sprung ist 1 Stift übrig.", "After 1 jump, 1 peg remains."]
                 },
-                "other": ["1 Pflock übrig nach {1} Sprüngen.", "1 peg left after {1} jumps."]
+                "other": ["Nach {1} Sprüngen ist 1 Stift übrig.", "After {1} jumps, 1 peg remains."]
               }
             },
             "other": {
               "by": 1,
               "is": {
-                "1": ["{0} Pflöcke übrig nach 1 Sprung.", "{0} pegs left after 1 jump."]
+                "1": ["Nach 1 Sprung sind {0} Stifte übrig.", "After 1 jump, {0} pegs remain."]
               },
-              "other": ["{0} Pflöcke übrig nach {1} Sprüngen.", "{0} pegs left after {1} jumps."]
+              "other": ["Nach {1} Sprüngen sind {0} Stifte übrig.", "After {1} jumps, {0} pegs remain."]
             }
           },
           "stuck": ["Kein Sprung mehr möglich. Nehmen Sie einen Sprung zurück und probieren Sie eine andere Reihenfolge.", "No jump is left. Undo a jump and try another order."],
-          "wrongHole": ["Ein Pflock ist übrig, aber nicht im Ziel. Zurücknehmen und eine andere Reihenfolge probieren.", "One peg is left, but not in the goal. Undo and try another order."],
-          "levelsLine": ["27 mit 3 Sprüngen, 27 mit 6 Sprüngen, 27 mit 9 Sprüngen: neun Bretter, jeweils drei Ziel-Löcher.", "27 of 3 jumps, 27 of 6 jumps, 27 of 9 jumps: nine boards, three goal holes each."]
+          "wrongHole": ["Ein Stift ist übrig, liegt aber im falschen Loch. Nehmen Sie einen Sprung zurück und versuchen Sie es in anderer Reihenfolge.", "One peg remains, but it is in the wrong hole. Undo a jump and try a different order."],
+          "levelsLine": ["Je 27 Level mit 3, 6 oder 9 Sprüngen, auf neun Brettern mit je drei Ziellöchern.", "27 levels each with 3, 6 or 9 jumps, on nine boards with three goal holes each."]
         }
       },
       "cube": {
@@ -751,13 +751,13 @@
         "zoomIn": ["Würfel vergrößern", "Zoom the cube in"],
         "zoomOut": ["Würfel verkleinern", "Zoom the cube out"],
         "zoomReset": ["Würfel auf die ursprüngliche Größe zurücksetzen", "Put the cube back to its first size"],
-        "zoomHow": ["Zum Zoomen zusammenziehen, oder Alt halten und das Mausrad benutzen.", "Pinch, or hold Alt and use the wheel, to zoom."],
+        "zoomHow": ["Ziehen Sie zum Zoomen zwei Finger zusammen oder auseinander. Mit der Maus halten Sie Alt und drehen am Mausrad.", "To zoom, pinch two fingers together or spread them apart. With a mouse, hold Alt and scroll."],
         "replayStart": ["Die Verdrehung", "The scramble"],
         "replayAt": ["Zug {0} von {1}", "Move {0} of {1}"],
         "replaySolved": ["Gehen Sie mit dem Schieberegler Schritt für Schritt durch die Lösung, von der Verdrehung bis zum gelösten Würfel.", "Step through the solve with the scrubber, from the scramble to solved."],
-        "replayGivenUp": ["Hier aufgegeben: Gehen Sie zurück, wie es dahin kam.", "Given up here: step back through how it got there."],
-        "replayNone": ["Die Verdrehung, wie sie ausgeteilt wurde.", "The scramble, as it was dealt."],
-        "guideOpen": ["Zeigen Sie mir, wie", "Show me how"],
+        "replayGivenUp": ["An dieser Stelle wurde aufgegeben. Mit dem Regler können Sie die vorherigen Züge ansehen.", "The game was given up here. Use the slider to see the previous moves."],
+        "replayNone": ["Der Würfel vor der ersten Drehung.", "The cube before the first turn."],
+        "guideOpen": ["Lösungshilfe", "Solution guide"],
         "guideCost": ["Zeigt den nächsten Schritt der Anfängermethode. Eine Lösung, die ihn nutzt, zählt weiterhin, bringt aber keine Punkte und bleibt aus den Tabellen der Schnellsten heraus.", "Shows the next step of the beginner's method. A solve that uses it still counts, but scores no points and stays off the fastest tables."],
         "guideNext": ["Weiter", "Next"],
         "guideLeft": {
@@ -807,7 +807,7 @@
         },
         "strokes": {
           "label": ["Strichlimit", "Stroke limit"],
-          "says": ["Nur so viele Striche: Jedes Mal, wenn Sie den Finger abheben, nachdem Sie das Brett verändert haben, wird einer verbraucht, und Rückgängig gibt keinen zurück. Wenn sie aufgebraucht sind, bevor es gelöst ist, gibt Neu starten sie Ihnen alle wieder.", "Only so many strokes: every time you lift your finger having changed the board, one is spent, and Undo gives none back. Run out before it is solved and Restart gives you them all again."]
+          "says": ["Nach jeder Änderung am Brett zählt das Loslassen als ein Strich. „Rückgängig“ gibt keinen Strich zurück. Sind alle Striche aufgebraucht, können Sie das Level mit „Neu starten“ noch einmal versuchen.", "After each change to the board, releasing counts as one stroke. Undo does not restore a stroke. If you run out of strokes, use Restart to try the level again."]
         },
         "sparse": {
           "label": ["Wenige Linien", "Few lines"],
@@ -815,11 +815,11 @@
         },
         "hexagon": {
           "label": ["Sechseck", "Hexagon"],
-          "says": ["Eine Bienenwabe: Jede Zelle hat sechs Nachbarn, daher kann eine Linie auf und ab, seitwärts und entlang beider Schrägen verlaufen.", "A honeycomb: every cell has six neighbours, so a line may run up and down, side to side, and along both slants."]
+          "says": ["In der Bienenwabe hat ein Feld bis zu sechs Nachbarn. Linien können in jede der sechs Richtungen weiterlaufen.", "In the honeycomb, a cell has up to six neighbours. Lines can continue in any of the six directions."]
         },
         "teaches": {
           "label": ["Neu: {0}", "New: {0}"],
-          "says": ["Die neue Idee dieses Blocks: Sein 15. Level zeigt sie sanft.", "This block's new idea: its 15th level shows it gently."]
+          "says": ["Level 15 führt die Besonderheit dieses Blocks ein.", "Level 15 introduces this block’s new feature."]
         },
         "tests": {
           "label": ["Test des Blocks", "Block's test"],

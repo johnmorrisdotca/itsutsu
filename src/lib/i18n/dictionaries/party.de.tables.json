@@ -10,7 +10,7 @@
             "any": ["Jede Ziehkarte", "Any draw card"]
           },
           "lines": {
-            "off": ["Eine Ziehkarte wird sofort genommen.", "A draw card is taken at once."],
+            "off": ["Die nächste Person zieht die angegebene Anzahl sofort.", "The next person immediately draws the stated number."],
             "same": ["+2 auf +2, +4 auf +4: Die nächste Person nimmt die Summe.", "+2 on +2, +4 on +4: the next takes the total."],
             "any": ["Progressiv: jede Ziehkarte auf jede.", "Progressive: any draw card on any."]
           }
@@ -61,7 +61,7 @@
         "start": ["Start", "Start"],
         "computer": ["Bot", "Computer"],
         "onePerson": ["Jeder Tisch braucht einen Menschen: Mindestens ein Platz gehört Ihnen.", "Every table needs a person: at least one seat is yours."],
-        "kept": ["In diesem Browser gespeichert: Gehen Sie weg und kommen Sie zurück, dann ist es noch da.", "Kept in this browser: leave and come back, and it is here."],
+        "kept": ["Die Partie bleibt in diesem Browser gespeichert, bis Sie weiterspielen.", "The game stays saved in this browser until you resume."],
         "yourHand": ["Ihre Hand", "Your hand"],
         "handOf": ["Hand von {0}", "{0}'s hand"],
         "passTo": ["Gerät an {0} weitergeben", "Pass the device to {0}"],
@@ -78,7 +78,7 @@
           },
           "other": ["Das Spiel läuft nach links ↻", "Play goes to the left ↻"]
         },
-        "facing": ["{0} steht vor +{1}: Ziehkarte daraufstapeln oder die Karten nehmen.", "{0} faces +{1}: stack a draw card, or take them."],
+        "facing": ["{0} muss {1} Karten ziehen oder eine weitere Ziehkarte ausspielen.", "{0} must draw {1} cards or play another draw card."],
         "challengeOpen": ["{0}: die vier Karten nehmen oder den Plus-Vier-Joker von {1} anfechten.", "{0}: take the four, or challenge {1}'s Wild Draw Four."],
         "drew": ["{0} hat gezogen: die gezogene Karte ausspielen, wenn sie passt, oder behalten.", "{0} drew: play the card drawn if it goes, or keep it."],
         "stock": {
@@ -89,7 +89,7 @@
           "other": ["{0} zum Ziehen", "{0} to draw"]
         },
         "play": ["Ausspielen", "Play"],
-        "playWhy": ["Wählen Sie eine Karte, die zu Farbe oder Zahl passt.", "Choose a card that matches the colour or the number."],
+        "playWhy": ["Wählen Sie eine Karte, die zu Farbe, Zahl oder Symbol passt, oder einen Joker.", "Choose a card that matches the colour, number or symbol, or a wild."],
         "notThat": ["Diese Karte passt nicht darauf.", "That card does not go on this one."],
         "draw": ["Ziehen", "Draw"],
         "keep": ["Behalten", "Keep it"],
@@ -112,9 +112,9 @@
         "one": ["Hitotsu!", "Hitotsu!"],
         "over": ["Spiel beendet", "Game over"],
         "won": ["{0} hat gewonnen.", "{0} won."],
-        "again": ["Nochmal spielen, gleicher Tisch", "Play again, same table"],
+        "again": ["Neue Runde mit denselben Personen", "New round with the same players"],
         "scores": ["Punktestand", "Scores"],
-        "scoreWords": ["Punkte, wer zuerst die Gesamtzahl erreicht, gewinnt", "Points, first to the total wins"],
+        "scoreWords": ["Wer zuerst die Zielpunktzahl erreicht, gewinnt.", "The first to reach the target score wins."],
         "handWords": ["Eine Runde: Wer zuerst keine Karten mehr hat, gewinnt", "One hand: first out wins"],
         "about": ["Über Hitotsu, seine Regeln und seine Spielfamilie", "About Hitotsu, its rules and its family"],
         "playButton": ["Spielen →", "Play →"],
@@ -140,7 +140,7 @@
           "other": ["Noch {0} Würfe", "{0} rolls left"]
         },
         "noRolls": ["Keine Würfe mehr: Wählen Sie ein Feld", "No rolls left: choose a box"],
-        "tapToHold": ["Tippen Sie auf einen Würfel, um ihn zu halten; tippen Sie auf ein Feld, um zu werten.", "Tap a die to hold it; tap a box to score."],
+        "tapToHold": ["Tippen Sie zum Behalten einen Würfel an. Wählen Sie ein Feld, um die Punkte einzutragen.", "Tap a die to keep it. Choose a box to record the score."],
         "tapTray": ["Tippen Sie auf das Tablett oder auf „Würfeln“, um zu werfen.", "Tap the tray or press Roll to throw."],
         "held": ["Gehalten", "Held"],
         "turn": {
@@ -212,7 +212,7 @@
         },
         "yacht": {
           "name": ["Yacht", "Yacht"],
-          "hint": ["5 gleiche: 50", "5 alike: 50"]
+          "hint": ["5 gleiche Würfel: 50", "5 matching dice: 50"]
         },
         "chance": {
           "name": ["Chance", "Chance"],
@@ -240,8 +240,8 @@
         "undo": ["Rückgängig", "Undo"],
         "double": ["Verdoppeln", "Double"],
         "take": ["Annehmen", "Take"],
-        "drop": ["Aufgeben", "Drop"],
-        "noMove": ["Kein regelgerechter Zug möglich: Tippen Sie auf „Fertig“.", "No legal move: press Done."],
+        "drop": ["Ablehnen", "Decline"],
+        "noMove": ["Kein Zug möglich. Tippen Sie auf „Fertig“.", "No legal move. Tap Done."],
         "chooseChecker": ["Tippen Sie auf einen Stein, um ihn zu ziehen, und dann auf den Punkt, auf den er soll.", "Tap a checker to move it, then the point it goes to."],
         "moreToPlay": {
           "by": 0,
@@ -253,8 +253,8 @@
         "thinking": ["{0} denkt nach…", "{0} is thinking…"],
         "over": ["Match beendet", "Match over"],
         "gameOver": ["Spiel beendet", "Game over"],
-        "again": ["Nochmal spielen, gleicher Tisch", "Play again, same table"],
-        "kept": ["In diesem Browser gespeichert: Gehen Sie weg und kommen Sie zurück, dann ist es noch da.", "Kept in this browser: leave and come back, and it is here."],
+        "again": ["Neue Runde mit denselben Personen", "New round with the same players"],
+        "kept": ["Die Partie bleibt in diesem Browser gespeichert, bis Sie weiterspielen.", "The game stays saved in this browser until you resume."],
         "about": ["Über dieses Spiel, seine Regeln und seine Spielfamilie", "About this game, its rules and its family"],
         "soundOn": ["Würfelton an", "Dice sound on"],
         "soundOff": ["Würfelton aus", "Dice sound off"],
@@ -271,8 +271,8 @@
       "sugorokuStrengthLines": {
         "random": ["Spielt irgendeinen zulässigen Zug, verdoppelt nie und nimmt jede Verdopplung an.", "Plays any legal move, never doubles, and takes every double."],
         "greedy": ["Spielt den Zug, der die beste Stellung hinterlässt, ohne vorauszublicken.", "Plays the move that leaves the best position, with no look ahead."],
-        "careful": ["Blickt einen Zug voraus auf seine vier besten Spielzüge und verdoppelt und nimmt sinnvoll an.", "Looks one turn ahead at its best four plays, and doubles and takes sensibly."],
-        "strong": ["Blickt einen Zug voraus auf seine zehn besten Spielzüge und verdoppelt und nimmt sinnvoll an.", "Looks one turn ahead at its best ten plays, and doubles and takes sensibly."]
+        "careful": ["Prüft die vier besten Züge einen Zug weit im Voraus und entscheidet, wann sich Verdoppeln oder Annehmen lohnt.", "Looks one turn ahead for the four best moves and decides when doubling or taking is worthwhile."],
+        "strong": ["Prüft die zehn besten Züge einen Zug weit im Voraus und entscheidet, wann sich Verdoppeln oder Annehmen lohnt.", "Looks one turn ahead for the ten best moves and decides when doubling or taking is worthwhile."]
       },
       "diceWar": {
         "lead": ["Würfelkrieg für zwei bis acht Personen an einem Handy oder Tablet, mit einem Bot auf jedem gewünschten Platz: Alle würfeln, die höchste Summe punktet, und bei Gleichstand gibt es Krieg. Hier gibt es keine Wertung, und nichts wird anderswo als in diesem Browser gespeichert.", "Dice War for two to eight round one phone or tablet, with a computer in any seat you like: everybody rolls, the highest total scores, and a tie is war. Nothing here is rated or kept anywhere but this browser."],
@@ -309,10 +309,10 @@
         "notIn": ["nicht in diesem Krieg", "not in this war"],
         "over": ["Spiel beendet", "Game over"],
         "won": ["{0} hat gewonnen.", "{0} won."],
-        "again": ["Nochmal spielen, gleicher Tisch", "Play again, same table"],
+        "again": ["Neue Runde mit denselben Personen", "New round with the same players"],
         "soundOn": ["Würfelton an", "Dice sound on"],
         "soundOff": ["Würfelton aus", "Dice sound off"],
-        "kept": ["In diesem Browser gespeichert: Gehen Sie weg und kommen Sie zurück, dann ist es noch da.", "Kept in this browser: leave and come back, and it is here."],
+        "kept": ["Die Partie bleibt in diesem Browser gespeichert, bis Sie weiterspielen.", "The game stays saved in this browser until you resume."],
         "card": ["Würfel auf diesem Gerät", "Dice on this device"],
         "about": ["Über den Würfelkrieg, seine Regeln und seine Spielfamilie", "About Dice War, its rules and its family"],
         "idleDetail": ["Seit ein paar Minuten hat sich an diesem Tisch nichts bewegt. Hier gibt es keine Uhr; das Spiel wartet einfach.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
@@ -332,11 +332,11 @@
         "choose": ["Wählen Sie eine Zahl und tippen Sie dann auf eine eingekreiste Figur, um sie so weit zu ziehen.", "Choose a number, then tap a ringed pawn to move it that far."],
         "both": ["{0}: beide Würfel", "{0}: both dice"],
         "bonus": ["{0} Bonus", "{0} bonus"],
-        "noMove": ["Nichts konnte ziehen.", "Nothing could move."],
+        "noMove": ["Keine Figur kann ziehen.", "No piece can move."],
         "moved": ["{0} hat eine Figur um {1} gezogen.", "{0} moved a pawn {1}."],
         "entered": ["{0} hat eine Figur aus dem Nest geholt.", "{0} brought a pawn out of the nest."],
-        "took": [" Die Figur von {0} geht zurück ins Nest, und 20 sind zu ziehen.", " {0}'s pawn goes back to the nest, and 20 to move."],
-        "home": [" Eine Figur ist zu Hause, und 10 sind zu ziehen.", " A pawn home, and 10 to move."],
+        "took": [" Die Figur von {0} geht zurück ins Nest. Sie dürfen 20 Felder weiterziehen.", "{0}’s piece goes back to its nest. You may advance 20 spaces."],
+        "home": [" Eine Figur ist im Ziel. Sie dürfen 10 Felder weiterziehen.", "One piece is home. You may advance 10 spaces."],
         "thirdDouble": ["{0} hat zum dritten Mal einen Pasch gewürfelt: Die vorderste Figur geht zurück ins Nest.", "{0} threw a third double: their leading pawn goes back to the nest."],
         "home4": ["{0} von 4 zu Hause", "{0} of 4 home"],
         "about": ["Über Pachisi und seine Regeln", "About Pachisi and its rules"]
@@ -375,7 +375,7 @@
         "blue": ["Blau, auf der fernen Seite", "Blue, at the far side"],
         "start": ["Start", "Start"],
         "play": ["Spielen →", "Play →"],
-        "kept": ["In diesem Browser gespeichert: Gehen Sie weg und kommen Sie zurück, dann ist es noch da.", "Kept in this browser: leave and come back, and it is here."],
+        "kept": ["Die Partie bleibt in diesem Browser gespeichert, bis Sie weiterspielen.", "The game stays saved in this browser until you resume."],
         "card": ["Gunjin auf diesem Gerät", "Gunjin on this device"],
         "about": ["Über Gunjin, seine Bretter und seine Regeln", "About Gunjin, its boards and its rules"],
         "arrange": ["{0}: Stellen Sie Ihre Figuren auf", "{0}: arrange your pieces"],
@@ -416,13 +416,13 @@
           "other": ["Remis: {0}.", "Drawn: {0}."]
         },
         "offerDraw": ["Remis anbieten", "Offer a draw"],
-        "offerDrawAsk": ["Soll {0} {1} ein Remis anbieten? Die Partie endet remis, wenn angenommen wird; bei einer Ablehnung geht das Spiel weiter.", "Offer {1} a draw for {0}? The game ends level if they accept; if they decline, play goes on."],
+        "offerDrawAsk": ["Soll {0} der Person {1} Remis anbieten? Wenn sie annimmt, endet die Partie remis. Wenn sie ablehnt, geht die Partie weiter.", "Should {0} offer a draw to {1}? If they accept, the game ends in a draw. If they decline, the game continues."],
         "offerDrawYes": ["Remis anbieten", "Offer a draw"],
         "drawOffered": ["{0} hat Remis angeboten.", "{0} has offered a draw."],
-        "drawAsk": ["{0} bietet Remis an. Nehmen Sie an, endet die Partie remis; lehnen Sie ab oder ziehen Sie einfach, geht das Spiel weiter.", "{0} offers a draw. Accept it and the game ends level; decline it, or just move, and play goes on."],
+        "drawAsk": ["{0} bietet Remis an. Nehmen Sie an, um die Partie mit Remis zu beenden. Sie können auch ablehnen oder weiterspielen.", "{0} offers a draw. Accept to end the game in a draw. You can also decline or play on."],
         "drawAccept": ["Remis annehmen", "Accept the draw"],
         "drawDecline": ["Ablehnen", "Decline"],
-        "drawWaiting": ["Sie haben {0} Remis angeboten. Es wartet auf die Antwort; ein Zug der anderen Seite lehnt es ab.", "You offered {0} a draw. It waits for their answer; a move of theirs declines it."],
+        "drawWaiting": ["Ihr Remisangebot an {0} wartet auf eine Antwort. Zieht Ihr Gegenüber, gilt das Angebot als abgelehnt.", "Your draw offer to {0} is waiting for an answer. If your opponent moves, the offer is declined."],
         "wins": {
           "by": 1,
           "is": {
@@ -431,13 +431,13 @@
           "other": ["{0} gewinnt: {1}.", "{0} wins: {1}."]
         },
         "finalNote": ["Jetzt, da die Partie beendet ist, werden alle Figuren gezeigt.", "Every piece is shown now the game is over."],
-        "again": ["Nochmal spielen, gleicher Tisch", "Play again, same table"],
+        "again": ["Neue Runde mit denselben Personen", "New round with the same players"],
         "boardLabel": ["Brett: {0}", "Board: {0}"],
         "hiddenBoard": ["Das Brett ist verdeckt, solange das Handy weitergereicht wird.", "The board is covered while the phone is passed."],
         "chosen": ["{0} gewählt", "{0} chosen"],
         "opponent": ["Gegnerische Figur", "Opponent piece"],
         "empty": ["leer", "empty"],
-        "lake": ["See, nichts kann hinein", "lake, nothing can enter"],
+        "lake": ["See, gesperrtes Feld", "Lake, blocked square"],
         "cell": ["{0}, {1}", "{0}, {1}"],
         "idleDetail": ["Seit ein paar Minuten hat sich an diesem Tisch nichts bewegt. Hier gibt es keine Uhr; das Spiel wartet einfach.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
         "idleKept": ["Dieses Spiel wird in diesem Browser gespeichert. Es ist noch da, wenn Sie zurückkommen.", "This game is kept in this browser. It will be here when you come back."]
@@ -458,11 +458,11 @@
         "maghreb": ["Maghreb", "Maghreb"],
         "france": ["Frankreich", "France"],
         "germany": ["Deutschland", "Germany"],
-        "centralEurope": ["Mitte", "Central"],
+        "centralEurope": ["Mitteleuropa", "Central Europe"],
         "italy": ["Italien", "Italy"],
         "balkans": ["Balkan", "Balkans"],
         "baltic": ["Baltikum", "Baltic"],
-        "easternEurope": ["Osten", "East"]
+        "easternEurope": ["Osteuropa", "Eastern Europe"]
       },
       "tenka": {
         "lead": ["Tenka für zwei bis sechs Personen an einem Handy oder Tablet: Erobern Sie die Welt Gebiet für Gebiet und geben Sie das Gerät dann weiter. Hier gibt es keine Wertung, und nichts wird anderswo als in diesem Browser gespeichert.", "Tenka for two to six people round one phone or tablet: take the world a territory at a time, then pass it on. Nothing here is rated or kept anywhere but this browser."],
@@ -505,7 +505,7 @@
         "roll": ["{0} würfeln", "Roll {0}"],
         "blitz": ["Bis zur Entscheidung würfeln", "Roll until decided"],
         "doneAttacking": ["Angriff beenden", "Done attacking"],
-        "occupy": ["{0} gehört Ihnen. Wie viele Armeen ziehen ein?", "{0} is yours. How many armies move in?"],
+        "occupy": ["Sie haben {0} erobert. Wie viele Armeen sollen dorthin ziehen?", "You conquered {0}. How many armies should move in?"],
         "moveIn": ["{0} einziehen lassen", "Move {0} in"],
         "fortifyHint": ["Verschieben Sie einmal Armeen zwischen zwei Ihrer Gebiete, die durch eigenes Land verbunden sind, oder beenden Sie Ihren Zug.", "Move armies once between two of your territories joined by your own land, or end your turn."],
         "fortifyPair": ["Von {0} nach {1}", "From {0} to {1}"],
@@ -558,7 +558,7 @@
       },
       "casual": {
         "card": ["Gelegenheitsspiel", "Casual game"],
-        "never": ["Ohne Wertung, keine Punkte wert, nur in diesem Browser gespeichert.", "Unrated, worth no points, kept only in this browser."],
+        "never": ["Ungewertet, ohne Punkte und nur in diesem Browser gespeichert.", "Unrated, with no points, and saved only in this browser."],
         "setUpTitle": ["Level wählen", "Choose a level"],
         "start": {
           "by": 1,
@@ -617,8 +617,8 @@
         },
         "next": ["Nächstes Level →", "Next level →"],
         "nextStory": ["Nächste Geschichte →", "Next story →"],
-        "again": ["Nochmal versuchen", "Try again"],
-        "playAgain": ["Nochmal spielen", "Play again"],
+        "again": ["Erneut versuchen", "Try again"],
+        "playAgain": ["Erneut spielen", "Play again"],
         "idleDetail": ["Seit ein paar Minuten hat sich nichts bewegt. Hier gibt es keine Uhr; das Level wartet einfach.", "Nothing has moved for a couple of minutes. There is no clock here; the level simply waits."],
         "idleKept": ["Ihre gewonnenen Level werden in diesem Browser gespeichert. Dieses ist wieder da, wenn Sie zurückkommen.", "Your levels won are kept in this browser. This one will be here when you come back."],
         "allDone": ["Alle Level sind gewonnen. Spielen Sie eines davon erneut oder wählen Sie ein anderes Spiel.", "Every level is won. Play any of them again, or choose another game."],

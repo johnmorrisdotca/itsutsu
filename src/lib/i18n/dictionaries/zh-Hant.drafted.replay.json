@@ -29,7 +29,7 @@
     "replay.forkSays": { "text": "從棋盤上目前的局面（第 {move} 步）開出新的一局，對手仍是同一位玩家，你們各自保留原本的顏色。你要先設定棋鐘，而這一局會維持原樣。", "back": "A new game from the position on the board, move {move}, against the same player, each of you keeping your colour. You set the clock first, and this game stays as it ended.", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.forkHint": { "text": "回到較早的某一步，就可以從那個局面接著和同一位玩家另下新的一局。", "back": "Step back to an earlier move, and you can play a new game on from that position against the same player.", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.forkLabel": { "text": "從第 {move} 步開始下", "back": "Play from move {move}", "review": { "by": "agent", "on": "2026-12-15" } },
-    "replay.said": { "text": "他們說的話", "back": "What they said", "review": { "by": "agent", "on": "2026-12-15" } },
+    "replay.said": { "text": "對局留言", "back": "Game messages.", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.sent": { "text": "他們送出的內容", "back": "What they sent", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.beforeGame": { "text": "對局前", "back": "Before the game", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.moveNumber": { "text": "第 {move} 步", "back": "Move {move}", "review": { "by": "agent", "on": "2026-12-15" } },

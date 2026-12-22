@@ -17,7 +17,7 @@
     "summary.seatedAgainst": { "text": "对战{against}，对方执{theirs}；你执{mine}，{order}。", "back": "Against {against}, who plays {theirs}; you are {mine} and {order}.", "review": { "by": "agent", "on": "2026-12-15" } },
     "summary.moveFirst": { "text": "先走", "back": "move first", "review": { "by": "agent", "on": "2026-12-15" } },
     "summary.moveSecond": { "text": "后走", "back": "move second", "review": { "by": "agent", "on": "2026-12-15" } },
-    "summary.offerNote": { "text": "这是一个邀请：{them}可以接受或拒绝，拒绝不会让任何人付出代价。", "back": "This is an offer: {them} can accept or decline it, and declining costs nobody anything.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "summary.offerNote": { "text": "这是对局邀请，{them}可以接受或拒绝。拒绝不会影响任何一方。", "back": "This is a game invitation. {them} can accept or decline. Declining has no effect on either side.", "review": { "by": "agent", "on": "2026-12-15" } },
     "summary.gameOn": { "text": "{name}，{board}。", "back": "{name} on {board}.", "review": { "by": "agent", "on": "2026-12-15" } },
     "summary.gameOnBlocked": { "text": "{name}，{board}，星位被封锁。", "back": "{name} on {board}, with the star points blocked.", "review": { "by": "agent", "on": "2026-12-15" } },
     "summary.againstPlayer": { "text": "对战{player}", "back": "Against {player}", "review": { "by": "agent", "on": "2026-12-15" } },

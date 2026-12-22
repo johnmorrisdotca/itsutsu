@@ -10,7 +10,7 @@
             "any": ["N’importe quelle carte de pioche", "Any draw card"]
           },
           "lines": {
-            "off": ["On pioche tout de suite.", "A draw card is taken at once."],
+            "off": ["Pigez les cartes tout de suite.", "Draw the cards right away."],
             "same": ["+2 sur +2, +4 sur +4 : le joueur suivant pioche le total.", "+2 on +2, +4 on +4: the next takes the total."],
             "any": ["Progressif : n’importe quelle carte de pioche sur une autre.", "Progressive: any draw card on any."]
           }
@@ -28,8 +28,8 @@
         },
         "drawToMatch": {
           "legend": ["Pioche", "Drawing"],
-          "on": ["Piocher jusqu’à ce qu’une carte puisse être jouée.", "Draw until a card goes."],
-          "off": ["Piocher une seule carte.", "Draw one card."]
+          "on": ["Piger jusqu’à obtenir une carte jouable.", "Draw until you get a playable card."],
+          "off": ["Piger une seule carte.", "Draw just one card."]
         },
         "wildFour": {
           "legend": ["Joker +4", "Wild Draw Four"],
@@ -47,14 +47,14 @@
         "lead": ["Hitotsu, de deux à huit joueurs autour d’un seul téléphone ou d’une seule tablette, avec un ordinateur à n’importe quelle place — ou choisissez Plusieurs appareils, et chacun joue sur le sien. Jouez une carte de la même couleur ou du même numéro, et annoncez Hitotsu! quand il ne vous reste qu’une carte. Rien ici n’est classé.", "Hitotsu for two to eight round one phone or tablet, with a computer in any seat — or choose Several devices, and each plays on their own. Match the colour or the number, and call Hitotsu! with one card left. Nothing here is rated."],
         "mode": ["Quel jeu?", "Which game?"],
         "classic": ["Classique", "Classic"],
-        "classicLine": ["Sept cartes chacun, jusqu’à 500, selon les règles officielles.", "Seven cards each, to 500, the published rules."],
+        "classicLine": ["Sept cartes par personne, jusqu’à 500 points, selon les règles publiées.", "Seven cards per person, up to 500 points, following the published rules."],
         "party": ["Fête", "Party"],
         "partyLine": ["Cinq cartes chacun, une seule main, avec les règles de fête.", "Five cards each, one hand, and the party rules on."],
         "howMany": ["Combien de joueurs?", "How many are playing?"],
         "length": ["Durée", "How long"],
         "oneHand": ["Une main", "One hand"],
         "to": ["Jusqu’à {0}", "To {0}"],
-        "seats": ["Qui s’assoit où", "Who sits where"],
+        "seats": ["Places à la table", "Seats at the table"],
         "house": ["Règles maison", "House rules"],
         "on": ["Activé", "On"],
         "off": ["Désactivé", "Off"],
@@ -78,9 +78,9 @@
           },
           "other": ["Le jeu va vers la gauche ↻", "Play goes to the left ↻"]
         },
-        "facing": ["{0} fait face à +{1} : cumuler une carte de pioche, ou les piocher.", "{0} faces +{1}: stack a draw card, or take them."],
+        "facing": ["{0} doit piger +{1} cartes ou ajouter une carte à piger au cumul.", "{0} must draw +{1} cards or add a draw card to the stack."],
         "challengeOpen": ["{0} : prendre les quatre cartes, ou contester le Joker +4 joué par {1}.", "{0}: take the four cards, or challenge the Wild Draw Four played by {1}."],
-        "drew": ["{0} a pioché : jouer la carte piochée si elle peut l’être, ou la garder.", "{0} drew: play the card drawn if it goes, or keep it."],
+        "drew": ["{0} a pigé une carte. Jouez-la si elle convient ou gardez-la.", "{0} drew a card. Play it if it fits or keep it."],
         "stock": {
           "by": 0,
           "is": {
@@ -89,16 +89,16 @@
           "other": ["{0} dans la pioche", "{0} to draw"]
         },
         "play": ["Jouer", "Play"],
-        "playWhy": ["Choisissez une carte de la même couleur ou du même numéro.", "Choose a card that matches the colour or the number."],
+        "playWhy": ["Choisissez une carte de même couleur, de même numéro ou de même symbole, ou jouez un joker.", "Choose a card of the same colour, number or symbol, or play a wild card."],
         "notThat": ["Cette carte ne peut pas être jouée sur celle-ci.", "That card does not go on this one."],
-        "draw": ["Piocher", "Draw"],
+        "draw": ["Piger", "Draw"],
         "keep": ["La garder", "Keep it"],
         "pass": ["Passer", "Pass"],
         "take": ["Prendre {0}", "Take {0}"],
         "challenge": ["Contester", "Challenge"],
         "call": ["Hitotsu!", "Hitotsu!"],
         "called": ["Hitotsu! annoncé", "Hitotsu! called"],
-        "callHelp": ["Annoncez-le avant de poser votre avant-dernière carte, sinon piochez-en deux.", "Call it before your second-last card goes down, or take two."],
+        "callHelp": ["Annoncez-le avant de jouer votre avant-dernière carte, sinon vous devrez en piger deux.", "Call it before playing your next-to-last card or you will have to draw two."],
         "jumpIn": ["Intervenir", "Jump in"],
         "callColour": ["Annoncer {0}", "Call {0}"],
         "swapWith": ["Échanger avec {0}", "Swap with {0}"],
@@ -141,7 +141,7 @@
         },
         "noRolls": ["Plus de lancers : choisissez une case", "No rolls left: choose a box"],
         "tapToHold": ["Touchez un dé pour le garder; touchez une case pour marquer.", "Tap a die to hold it; tap a box to score."],
-        "tapTray": ["Touchez le plateau ou appuyez sur Lancer pour lancer les dés.", "Tap the tray or press Roll to throw."],
+        "tapTray": ["Touchez le plateau ou le bouton Lancer.", "Tap the board or the Roll button."],
         "held": ["Gardé", "Held"],
         "turn": {
           "by": 1,
@@ -154,7 +154,7 @@
         "wrote": ["{0} a marqué {1} pour {2}.", "{0} scored {1} for {2}."],
         "sheet": ["Feuille de pointage", "Score sheet"],
         "box": ["Case", "Box"],
-        "upper": ["Total supérieur", "Upper total"],
+        "upper": ["Total de la section du haut", "Upper section total"],
         "bonus": ["Bonus (63 ou plus)", "Bonus (63 or more)"],
         "total": ["Total", "Total"],
         "highestWins": ["Le total le plus élevé gagne.", "Highest total wins."],
@@ -220,7 +220,7 @@
         }
       },
       "sugoroku": {
-        "lead": ["{0}, à deux autour d’un seul téléphone ou d’une seule tablette, contre l’ordinateur à quatre niveaux de force, ou sur deux appareils, chacun sur le sien. Les dés sont lancés pour vous. Rien ici n’est classé.", "{0} for two round one phone or tablet, against the computer at four strengths, or on two devices, each on their own. The dice are thrown for you. Nothing here is rated."],
+        "lead": ["{0} se joue à deux sur un seul appareil ou sur deux appareils, ou contre l’ordinateur à quatre niveaux de force. Le jeu lance les dés. Les parties sont sans cote.", "{0} is played by two players on one device or two devices, or against the computer at four difficulty levels. The game rolls the dice. Games are unrated."],
         "play": ["Jouer", "Play"],
         "card": ["Tables sur cet appareil", "Tables on this device"],
         "matchLength": ["Durée", "How long"],
@@ -242,7 +242,7 @@
         "take": ["Accepter", "Take"],
         "drop": ["Refuser", "Drop"],
         "noMove": ["Aucun coup légal : appuyez sur Terminé.", "No legal move: press Done."],
-        "chooseChecker": ["Touchez un pion pour le déplacer, puis la flèche où il va.", "Tap a checker to move it, then the point it goes to."],
+        "chooseChecker": ["Touchez le pion à déplacer, puis sa flèche de destination.", "Tap the checker to move, then its destination point."],
         "moreToPlay": {
           "by": 0,
           "is": {
@@ -278,12 +278,12 @@
         "lead": ["La Guerre des dés, de deux à huit joueurs autour d’un seul téléphone ou d’une seule tablette, avec un ordinateur à n’importe quelle place : tout le monde lance, le total le plus élevé marque, et une égalité, c’est la guerre. Rien ici n’est classé ni conservé ailleurs que dans ce navigateur.", "Dice War for two to eight round one phone or tablet, with a computer in any seat: everybody rolls, the highest total scores, and a tie is war. Nothing here is rated or kept anywhere but this browser."],
         "play": ["Jouer à la Guerre des dés", "Play Dice War"],
         "howMany": ["Combien de joueurs?", "How many are playing?"],
-        "seats": ["Qui s’assoit où", "Who sits where"],
+        "seats": ["Places à la table", "Seats at the table"],
         "person": ["Personne", "Person"],
         "computer": ["Ordinateur", "Computer"],
         "computerHelp": ["Un ordinateur lance les dés pour cette place, dans ce navigateur.", "A computer rolls for this seat, in this browser."],
         "dice": ["Dés par joueur", "Dice per player"],
-        "diceHelp": ["Chaque joueur lance ce nombre de dés, additionnés.", "Each player rolls this many dice, added up."],
+        "diceHelp": ["Le jeu additionne les dés lancés par chaque joueur.", "The game adds up the dice rolled by each player."],
         "sides": ["Faces par dé", "Sides on each die"],
         "goal": ["Jouer jusqu’à", "Play to"],
         "points": ["{0} points", "{0} points"],
@@ -335,8 +335,8 @@
         "noMove": ["Aucun pion ne pouvait bouger.", "Nothing could move."],
         "moved": ["{0} a avancé un pion de {1}.", "{0} moved a pawn {1}."],
         "entered": ["{0} a sorti un pion du nid.", "{0} brought a pawn out of the nest."],
-        "took": [" Un pion adverse retourne au nid ({0}), et 20 à avancer.", " An opposing pawn goes back to the nest ({0}), and 20 to move."],
-        "home": [" Un pion arrivé, et 10 à avancer.", " A pawn home, and 10 to move."],
+        "took": [" Un pion adverse retourne au nid ({0}). Vous pouvez avancer un pion de 20 cases.", " An opposing pawn goes back to the nest ({0}). You may move a pawn 20 spaces."],
+        "home": [" Un pion est arrivé au but. Vous pouvez avancer un pion de 10 cases.", " A pawn reached home. You may move a pawn 10 spaces."],
         "thirdDouble": ["{0} a fait un troisième double : son pion de tête retourne au nid.", "{0} threw a third double: their leading pawn goes back to the nest."],
         "home4": ["{0} sur 4 arrivés", "{0} of 4 home"],
         "about": ["À propos de Pachisi et de ses règles", "About Pachisi and its rules"]
@@ -368,7 +368,7 @@
         }
       },
       "gunjin": {
-        "lead": ["Gunjin, à deux, autour d’un seul téléphone ou d’une seule tablette : des armées de pièces cachées, où vous connaissez vos propres rangs et jamais ceux de l’adversaire. Le téléphone est couvert entre les tours, pour que personne ne voie ce qu’il ne devrait pas. Rien ici n’est classé.", "Gunjin for two, round one phone or tablet: armies of hidden pieces, where you know your own ranks and never theirs. The phone is covered between turns, so nobody sees what they should not. Nothing here is rated."],
+        "lead": ["Gunjin se joue à deux sur un seul téléphone ou une seule tablette. Vous voyez le rang de vos pièces, tandis que celui des pièces adverses reste caché. L’écran masque le plateau pendant que vous passez l’appareil. La partie est sans cote.", "Gunjin is played by two people sharing one phone or tablet. You see your pieces’ ranks, while the opponent’s ranks stay hidden. The screen hides the board while you pass the device. The game is unrated."],
         "which": ["Quel jeu?", "Which game?"],
         "seats": ["Qui joue", "Who plays"],
         "red": ["Rouge, du côté proche, dispose ses pièces et joue en premier", "Red, at the near side, arranges and moves first"],
@@ -388,7 +388,7 @@
         "turn": ["À {0} de jouer", "{0} to move"],
         "passSetUp": ["{0} dispose ses pièces ensuite.", "{0} is next to arrange their pieces."],
         "passPlay": ["{0} joue ensuite.", "{0} is next to move."],
-        "passStart": ["Rien du plateau n’est montré tant que la personne n’a pas appuyé pour confirmer que c’est elle.", "Nothing of the board is shown until they press that it is them."],
+        "passStart": ["Le plateau reste masqué jusqu’à ce que la personne confirme qu’elle a l’appareil.", "The board stays hidden until the person confirms they have the device."],
         "passFirst": ["{0} : commencer à disposer mes pièces", "{0}: start arranging my pieces"],
         "passFirstNote": ["Les pièces sont disposées en secret, une personne à la fois.", "Pieces are arranged in secret, one person at a time."],
         "newsFirst": ["Les deux camps ont disposé leurs pièces. Rouge joue en premier.", "Both sides have arranged their pieces. Red moves first."],
@@ -411,9 +411,9 @@
         "drawn": {
           "by": 0,
           "is": {
-            "null": ["Nulle.", "Drawn."]
+            "null": ["Partie nulle.", "Draw."]
           },
-          "other": ["Nulle : {0}.", "Drawn: {0}."]
+          "other": ["Partie nulle : {0}.", "Draw: {0}."]
         },
         "offerDraw": ["Proposer la nulle", "Offer a draw"],
         "offerDrawAsk": ["Proposer la nulle à {1} de la part de {0}? La partie se termine à égalité si cette personne accepte; si elle refuse, le jeu continue.", "Offer {1} a draw on behalf of {0}? The game ends level if they accept; if they decline, play goes on."],
@@ -489,7 +489,7 @@
           ["Fin du tour", "End turn"]
         ],
         "passTo": ["Passer à {0}", "Pass to {0}"],
-        "ready": ["Je suis {0} : commencer mon tour", "I'm {0}: start my turn"],
+        "ready": ["Commencer mon tour ({0})", "Start my turn ({0})"],
         "place": {
           "by": 0,
           "is": {
@@ -503,11 +503,11 @@
         "attackHint": ["Touchez un de vos territoires comptant deux armées ou plus, puis un voisin pour attaquer.", "Tap one of your territories with two armies or more, then a neighbour to attack."],
         "attackTarget": ["{0} attaque {1}", "{0} attacks {1}"],
         "roll": ["Lancer {0}", "Roll {0}"],
-        "blitz": ["Lancer jusqu’à la décision", "Roll until decided"],
+        "blitz": ["Lancer jusqu’à l’issue du combat", "Roll until the battle is decided"],
         "doneAttacking": ["Fin des attaques", "Done attacking"],
         "occupy": ["{0} est à vous. Combien d’armées y entrent?", "{0} is yours. How many armies move in?"],
         "moveIn": ["Y déplacer {0}", "Move {0} in"],
-        "fortifyHint": ["Déplacez des armées une seule fois entre deux de vos territoires reliés par votre propre terrain, ou terminez votre tour.", "Move armies once between two of your territories joined by your own land, or end your turn."],
+        "fortifyHint": ["Vous pouvez déplacer des armées une seule fois entre deux territoires reliés par des territoires que vous contrôlez, ou terminer votre tour.", "You may move armies once between two territories connected by territories you control, or end your turn."],
         "fortifyPair": ["{0} vers {1}", "{0} to {1}"],
         "fortify": ["Déplacer {0}", "Move {0}"],
         "endTurn": ["Fin du tour", "End turn"],
@@ -559,7 +559,7 @@
       "casual": {
         "card": ["Partie libre", "Casual game"],
         "never": ["Non classée, sans points, conservée seulement dans ce navigateur.", "Unrated, worth no points, kept only in this browser."],
-        "setUpTitle": ["Choisissez un niveau", "Choose a level"],
+        "setUpTitle": ["Choisir un niveau", "Choose a level"],
         "start": {
           "by": 1,
           "is": {
@@ -610,19 +610,19 @@
         "gaveUpText": {
           "by": 1,
           "is": {
-            "true": ["L’histoire {0} n’est pas résolue. Elle reste ouverte pour un nouvel essai.", "Story {0} is not solved. It stays open to try again."],
-            "false": ["Le niveau {0} n’est pas résolu. Il reste ouvert pour un nouvel essai.", "Level {0} is not solved. It stays open to try again."]
+            "true": ["L’histoire {0} reste à terminer. Vous pouvez réessayer.", "Story {0} remains unfinished. You can try again."],
+            "false": ["Le niveau {0} reste à terminer. Vous pouvez réessayer.", "Level {0} remains unfinished. You can try again."]
           },
-          "other": ["L’histoire {0} n’est pas résolue. Elle reste ouverte pour un nouvel essai.", "Story {0} is not solved. It stays open to try again."]
+          "other": ["L’histoire {0} reste à terminer. Vous pouvez réessayer.", "Story {0} remains unfinished. You can try again."]
         },
         "next": ["Niveau suivant →", "Next level →"],
         "nextStory": ["Histoire suivante →", "Next story →"],
         "again": ["Réessayer", "Try again"],
         "playAgain": ["Rejouer", "Play again"],
         "idleDetail": ["Rien n’a bougé depuis quelques minutes. Il n’y a pas de minuterie ici; le niveau attend simplement.", "Nothing has moved for a couple of minutes. There is no clock here; the level simply waits."],
-        "idleKept": ["Vos niveaux réussis sont conservés dans ce navigateur. Celui-ci sera là à votre retour.", "Your levels won are kept in this browser. This one will be here when you come back."],
+        "idleKept": ["Votre progression est enregistrée dans ce navigateur. Vous pourrez reprendre ce niveau à votre retour.", "Your progress is saved in this browser. You can resume this level when you return."],
         "allDone": ["Tous les niveaux sont réussis. Rejouez-en un, ou choisissez un autre jeu.", "Every level is won. Play any of them again, or choose another game."],
-        "levels": ["Choisissez un niveau", "Choose a level"],
+        "levels": ["Choisir un niveau", "Choose a level"],
         "restart": ["Recommencer", "Restart"],
         "restartKeeps": ["Recommence ce niveau.", "Starts this level again."],
         "rulesLink": ["Règles", "Rules"],

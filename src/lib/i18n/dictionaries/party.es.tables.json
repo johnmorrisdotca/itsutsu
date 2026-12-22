@@ -10,7 +10,7 @@
             "any": ["Cualquier carta de robar", "Any draw card"]
           },
           "lines": {
-            "off": ["Una carta de robar se roba de inmediato.", "A draw card is taken at once."],
+            "off": ["El siguiente jugador roba de inmediato cuando alguien juega una carta de robo.", "The next player draws immediately when someone plays a draw card."],
             "same": ["+2 sobre +2, +4 sobre +4: el siguiente roba el total.", "+2 on +2, +4 on +4: the next takes the total."],
             "any": ["Progresivo: cualquier carta de robar sobre cualquier otra.", "Progressive: any draw card on any."]
           }
@@ -60,7 +60,7 @@
         "off": ["Desactivado", "Off"],
         "start": ["Empezar", "Start"],
         "computer": ["Bot", "Computer"],
-        "onePerson": ["Toda mesa necesita una persona: al menos un lugar es suyo.", "Every table needs a person: at least one seat is yours."],
+        "onePerson": ["Al menos un lugar en la mesa debe ser suyo.", "At least one seat at the table must be yours."],
         "kept": ["Guardada en este navegador: puede salir y volver, y seguirá aquí.", "Kept in this browser: leave and come back, and it is here."],
         "yourHand": ["Su mano", "Your hand"],
         "handOf": ["Mano de {0}", "{0}'s hand"],
@@ -79,7 +79,7 @@
           "other": ["El juego va hacia la izquierda ↻", "Play goes to the left ↻"]
         },
         "facing": ["{0} se enfrenta a +{1}: puede acumular otra carta de robar o robarlas.", "{0} faces +{1}: stack a draw card, or take them."],
-        "challengeOpen": ["{0}: robar las cuatro o desafiar el Comodín +4 de {1}.", "{0}: take the four, or challenge {1}'s Wild Draw Four."],
+        "challengeOpen": ["{0}: robe las cuatro cartas o desafíe el Comodín +4 de {1}.", "{0}: draw the four cards or challenge {1}’s Wild +4."],
         "drew": ["{0} robó una carta: puede jugarla si sirve, o quedársela.", "{0} drew: play the card drawn if it goes, or keep it."],
         "stock": {
           "by": 0,
@@ -215,7 +215,7 @@
           "hint": ["5 iguales: 50", "5 alike: 50"]
         },
         "chance": {
-          "name": ["Chance", "Chance"],
+          "name": ["Azar", "Chance"],
           "hint": ["todos los dados", "all dice"]
         }
       },
@@ -388,10 +388,10 @@
         "turn": ["Mueve {0}", "{0} to move"],
         "passSetUp": ["{0} es el siguiente en colocar sus piezas.", "{0} is next to arrange their pieces."],
         "passPlay": ["{0} es el siguiente en mover.", "{0} is next to move."],
-        "passStart": ["No se muestra nada del tablero hasta que quien sigue pulse que es su turno.", "Nothing of the board is shown until they press that it is them."],
+        "passStart": ["El tablero se muestra cuando el siguiente jugador confirma que es su turno.", "The board is shown when the next player confirms it is their turn."],
         "passFirst": ["{0}: empezar a colocar mis piezas", "{0}: start arranging my pieces"],
         "passFirstNote": ["Las piezas se colocan en secreto, un jugador a la vez.", "Pieces are arranged in secret, one player at a time."],
-        "newsFirst": ["Ambos bandos han colocado sus piezas. Mueve primero Rojo.", "Both sides have arranged their pieces. Red moves first."],
+        "newsFirst": ["Ambos jugadores ya colocaron sus piezas. Empieza el jugador rojo.", "Both players have set up their pieces. Red starts."],
         "pickPiece": ["Elija una de sus piezas.", "Choose one of your pieces."],
         "pickTarget": ["{0}: elija una casilla iluminada u otra pieza.", "{0}: choose a lit square, or another piece."],
         "noMoves": ["Esa pieza no puede moverse.", "That piece cannot move."],
@@ -411,18 +411,18 @@
         "drawn": {
           "by": 0,
           "is": {
-            "null": ["Tablas.", "Drawn."]
+            "null": ["Empate.", "Tie."]
           },
-          "other": ["Tablas: {0}.", "Drawn: {0}."]
+          "other": ["Empate: {0}.", "Tie: {0}."]
         },
-        "offerDraw": ["Ofrecer tablas", "Offer a draw"],
-        "offerDrawAsk": ["¿Ofrecer tablas a {1} en nombre de {0}? La partida termina en tablas si las acepta; si las rechaza, el juego continúa.", "Offer {1} a draw for {0}? The game ends level if they accept; if they decline, play goes on."],
-        "offerDrawYes": ["Ofrecer tablas", "Offer a draw"],
-        "drawOffered": ["{0} ha ofrecido tablas.", "{0} has offered a draw."],
-        "drawAsk": ["{0} ofrece tablas. Si las acepta, la partida termina en tablas; si las rechaza, o simplemente mueve, el juego continúa.", "{0} offers a draw. Accept it and the game ends level; decline it, or just move, and play goes on."],
-        "drawAccept": ["Aceptar las tablas", "Accept the draw"],
+        "offerDraw": ["Proponer empate", "Offer a tie"],
+        "offerDrawAsk": ["¿Proponer un empate a {1} de parte de {0}? Si acepta, la partida termina en empate. Si rechaza la propuesta, sigue la partida.", "Offer a tie to {1} on behalf of {0}? If they accept, the game ends in a tie. If they decline, the game continues."],
+        "offerDrawYes": ["Proponer empate", "Offer a tie"],
+        "drawOffered": ["{0} propuso un empate.", "{0} offered a tie."],
+        "drawAsk": ["{0} propone un empate. Si acepta, termina la partida. Si rechaza la propuesta o hace una jugada, la partida continúa.", "{0} offers a tie. If you accept, the game ends. If you decline or make a move, the game continues."],
+        "drawAccept": ["Aceptar empate", "Accept tie"],
         "drawDecline": ["Rechazar", "Decline"],
-        "drawWaiting": ["Usted ofreció tablas a {0}. Se espera su respuesta; si mueve, las rechaza.", "You offered {0} a draw. It waits for their answer; a move of theirs declines it."],
+        "drawWaiting": ["Le propuso un empate a {0}. Falta su respuesta. Si hace una jugada, se rechaza la propuesta.", "You offered a tie to {0}. Their response is pending. If they make a move, the offer is declined."],
         "wins": {
           "by": 1,
           "is": {
@@ -437,7 +437,7 @@
         "chosen": ["Elegida: {0}", "{0} chosen"],
         "opponent": ["Pieza del rival", "Opponent piece"],
         "empty": ["vacía", "empty"],
-        "lake": ["lago, nada puede entrar", "lake, nothing can enter"],
+        "lake": ["lago, casilla inaccesible", "lake, inaccessible square"],
         "cell": ["{0}, {1}", "{0}, {1}"],
         "idleDetail": ["No se ha movido nada en esta mesa desde hace un par de minutos. Aquí no hay reloj; la partida simplemente espera.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
         "idleKept": ["Esta partida se guarda en este navegador. Estará aquí cuando vuelva.", "This game is kept in this browser. It will be here when you come back."]

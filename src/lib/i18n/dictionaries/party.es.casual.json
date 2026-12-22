@@ -44,7 +44,7 @@
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "stretchGrabber": {
-        "label": ["Agarrador elástico", "Stretch Grabber"],
+        "label": ["Pinza extensible", "Extendable grabber"],
         "tagline": ["Guíe un brazo elástico alrededor de clavijas y paredes hasta la estrella, sin tocar nada rojo.", "Lead a stretchy arm round pegs and walls to the star, without touching anything red."],
         "origin": ["Un tipo de pequeño puzle de alcanzar: un brazo que crece desde una base, un camino rodeando cosas y peligros que esquivar. Las reglas de aquí son propias. El camino más corto hasta la estrella en cada nivel se encontró con una búsqueda, y al brazo se le da esa longitud y un poco de holgura. Nadie es propietario de la idea.", "A kind of small reaching puzzle: an arm that grows from a base, a way round things, and hazards to keep clear of. The rules here are our own. The shortest route to the star in each level was found by a search, and the arm is given that length and a little slack. Nobody owns the idea."],
         "rules": [

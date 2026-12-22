@@ -2,7 +2,7 @@
   "outlooks": {
     "won": {
       "label": ["승리", "Won"],
-      "detail": ["다섯 개가 한 줄로 이어졌어요. 대국이 끝났어요.", "Five in a row. The game is over."],
+      "detail": ["돌 다섯 개가 한 줄로 이어졌어요. 대국이 끝났어요.", "Five stones form a row. The game is over."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winning": {
@@ -17,12 +17,12 @@
     },
     "even": {
       "label": ["팽팽해요", "Even"],
-      "detail": ["아직 판 위에 강제되는 수순이 없어요.", "Nothing forced on the board yet."],
+      "detail": ["아직 반드시 응수해야 할 수는 없어요.", "There is no move that must be answered yet."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "danger": {
       "label": ["이 수를 막아야 해요", "You must answer this"],
-      "detail": ["판 위에 위협이 있어요. 막지 않으면 다섯 개가 이어져요.", "There is a threat on the board. Deal with it or it becomes a five."],
+      "detail": ["상대의 위협을 막지 않으면 돌 다섯 개가 한 줄로 이어져요.", "If you do not block the opponent’s threat, five stones will form a row."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "critical": {
@@ -31,14 +31,14 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "lost": {
-      "label": ["이 대국은 졌어요", "This is lost"],
-      "detail": ["상대가 찾아내기만 하면, 이제 막을 수 없는 승리 수순이 있어요.", "Your opponent has a win you can no longer stop, if they find it."],
+      "label": ["패배를 막을 수 없어요", "You cannot prevent defeat"],
+      "detail": ["상대에게 막을 수 없는 승리 수순이 있어요. 상대가 그 수순을 찾아내면 져요.", "Your opponent has an unstoppable winning line. If they find it, you lose."],
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "fatalMove": {
     "label": ["패착", "Losing move"],
-    "detail": ["이 수로 대국을 내주고 말았어요. 그전에는 둘 수 있는 수였어요.", "This move handed the game away. It was still playable before it."],
+    "detail": ["이 수 때문에 대국에서 지게 됐어요. 이 수를 두기 전에는 아직 해볼 만했어요.", "This move cost you the game. Before it, the game was still playable."],
     "review": { "by": "agent", "on": "2026-12-15" }
   }
 }

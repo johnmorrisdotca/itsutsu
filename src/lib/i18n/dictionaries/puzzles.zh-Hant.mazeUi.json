@@ -13,7 +13,7 @@
           },
           "inlet-outlet": {
             "label": ["入口到出口", "Inlet to outlet"],
-            "blurb": ["水從左上角流入，必須從右下角流出，只有一條路徑，沒有分支。其他管片是誘餌，保持乾燥。", "The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry."]
+            "blurb": ["讓水沿著一條沒有分岔的路線從左上角流到右下角。其他管片不用接。", "Make water flow from the top left to the bottom right along one unbranched path. Leave the other tiles disconnected."]
           }
         },
         "squares": {
@@ -53,7 +53,7 @@
           },
           "inlet-outlet": {
             "label": ["入口到出口", "Inlet to outlet"],
-            "says": ["水從左上角流入，必須從右下角流出，只有一條路徑，沒有分支。其他管片是誘餌，保持乾燥。", "The water comes in at the top left and must leave at the bottom right, in one path with no branches. The other pieces are decoys and stay dry."]
+            "says": ["讓水沿著一條沒有分岔的路線從左上角流到右下角。其他管片不用接。", "Make water flow from the top left to the bottom right along one unbranched path. Leave the other tiles disconnected."]
           },
           "big-pieces": {
             "label": ["大塊管片", "Big pieces"],
@@ -67,14 +67,14 @@
         "chips": {
           "difficulty": {
             "label": ["難度", "Difficulty"],
-            "says": ["這一關在同樣大小的棋盤中量出的難度：第一眼能看出多少、要看幾次，以及有多少需要試。", "How hard this level measured among boards of its size: how little is plain at the first look, how many looks it takes, and how much has to be tried."]
+            "says": ["和同樣大小的棋盤相比，這關有多少能一眼看出、多少要反覆推算、多少得先試試看。", "The difficulty relative to boards of the same size, based on how much is immediately visible, how much takes repeated deductions, and how much needs trying."]
           },
           "teaches": {
-            "says": ["這一組的新點子：它的第 15 關會輕鬆地展示它。", "This block's new idea: its 15th level shows it gently."]
+            "says": ["第 15 關會用較簡單的棋盤介紹這組的新玩法。", "Level 15 introduces this set's new mechanic on an easier board."]
           },
           "tests": {
-            "label": ["這一組的測驗", "Block's test"],
-            "says": ["這一組的測驗：它的第 16 關會把它的變化用到極致。", "This block's test: its 16th level uses its twist hard."]
+            "label": ["本組挑戰", "Set challenge."],
+            "says": ["第 16 關是本組挑戰，會充分運用這些變化。", "Level 16 is the set's challenge. It makes full use of these variations."]
           }
         },
         "modes": {
@@ -102,8 +102,8 @@
           "bigNote": ["六十四個在一般管片之間加入大塊管片的關卡，從 5×5 到 20×20 的每種大小，從簡單到困難，每一關都只有一個答案。最初的關卡只有少數單純的大塊管片；後面的關卡有更多，裡面的形狀更刁鑽，還加入會一起轉動的區塊、第二台幫浦、牆，以及相連的邊緣。每 16 關為一組，前一組全部解開後才會開啟下一組。", "Sixty-four levels with big pieces among the ordinary ones, easy to hard across every size from 5×5 to 20×20, and each has exactly one answer. The first levels have a few plain big pieces; later ones have more of them, with trickier shapes inside, and take in blocks that turn as one, a second pump, walls and edges that join. A block of 16 opens when the one before it is all solved."],
           "levelsNote": ["每種大小都有固定的關卡，14×14 以內是 256 關，特大的棋盤是 64 關，從簡單到困難，每一關都只有一個答案。關卡可能附帶變化：多台幫浦、鎖定的管片、牆、相連的邊緣，或從入口到出口的單一路徑。每 16 關為一組，前一組解開後才會開啟下一組。", "Every size has fixed levels, 256 of them up to 14×14 and 64 on the huge boards, easy to hard, and each has exactly one answer. A level can come with a twist: several pumps, locked pieces, walls, edges that join, or a single path from an inlet to an outlet. A block of 16 levels opens when the one before it is solved."],
           "levelsLine": ["另外，16 種大小也都有固定關卡，從簡單到困難：5×5 到 14×14 以及長形棋盤 5×7、6×10 和 8×14 每種 256 關，特大的 20×20、28×28 和 20×50 每種 64 關。", "Also fixed levels at each of 16 sizes, easy to hard: 256 at each from 5×5 to 14×14 and the long boards 5×7, 6×10 and 8×14, and 64 at each of the huge 20×20, 28×28 and 20×50."],
-          "levelsNoHint": ["關卡沒有提示，所以在上面的成績，是任何人都能拿來比較的", "A level has no hint, so a time on it is one anybody can be compared with"],
-          "levelsNoHelp": ["關卡沒有提示也沒有計時，所以在上面的成績，是任何人都能拿來比較的。", "A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "levelsNoHint": ["固定關卡沒有提示，大家都能用同樣的條件比較成績。", "Fixed levels provide no hints, so everyone can compare results under the same conditions."],
+          "levelsNoHelp": ["固定關卡不提供提示，也沒有倒數時限。大家可以用同樣的條件比較解題時間。", "Fixed levels offer no hints or countdown time limit. Everyone can compare solving times under the same conditions."],
           "howTo": ["點一下管片就轉動四分之一圈。水從幫浦出發，沿著每一條相接的水管流動，並從任何開口的一端滴出去。", "Tap a piece to turn it a quarter. The water runs from the pump along every pipe that joins, and drips out of any open end."],
           "turn": ["轉動", "Turn"],
           "status": {
@@ -267,19 +267,19 @@
                           "1": {
                             "by": 4,
                             "is": {
-                              "0": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."],
-                              "1": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
+                              "0": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."],
+                              "1": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."]
                             },
-                            "other": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
+                            "other": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."]
                           }
                         },
                         "other": {
                           "by": 4,
                           "is": {
-                            "0": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."],
-                            "1": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
+                            "0": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."],
+                            "1": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."]
                           },
-                          "other": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
+                          "other": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."]
                         }
                       }
                     },
@@ -289,19 +289,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."],
-                            "1": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
+                            "0": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."],
+                            "1": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."]
                           },
-                          "other": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
+                          "other": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."],
-                          "1": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
+                          "0": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."],
+                          "1": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."]
                         },
-                        "other": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
+                        "other": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."]
                       }
                     }
                   },
@@ -362,19 +362,19 @@
                         "1": {
                           "by": 4,
                           "is": {
-                            "0": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."],
-                            "1": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
+                            "0": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."],
+                            "1": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."]
                           },
-                          "other": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
+                          "other": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."]
                         }
                       },
                       "other": {
                         "by": 4,
                         "is": {
-                          "0": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."],
-                          "1": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
+                          "0": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."],
+                          "1": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."]
                         },
-                        "other": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
+                        "other": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."]
                       }
                     }
                   },
@@ -384,19 +384,19 @@
                       "1": {
                         "by": 4,
                         "is": {
-                          "0": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."],
-                          "1": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
+                          "0": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."],
+                          "1": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."]
                         },
-                        "other": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
+                        "other": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."]
                       }
                     },
                     "other": {
                       "by": 4,
                       "is": {
-                        "0": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."],
-                        "1": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
+                        "0": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."],
+                        "1": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."]
                       },
-                      "other": ["每個管片都濕了，沒有漏水。", "Every piece is wet and nothing leaks."]
+                      "other": ["水已流過所有管片，沒有漏水。", "Water has reached every pipe tile, with no leaks."]
                     }
                   }
                 }
@@ -705,7 +705,7 @@
           }
         },
         "copy": {
-          "levelsNote": ["一個關卡是一個棋盤，上面有幾顆棋子和一個終點洞，對所有人都一樣。選一個長度，再選其中任何一關：「開始」會玩你還沒解開的第一關。關卡沒有提示也沒有計時，所以在上面的成績，是任何人都能拿來比較的。", "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "levelsNote": ["每一關都有固定的棋盤、棋子和終點洞，對所有人都一樣。先選跳躍次數，再選關卡。按「開始」會進入第一個還沒解開的關卡。固定關卡沒有提示或倒數時限，可以公平比較解題時間。", "Each level has a fixed board, pegs and goal hole, the same for everyone. Choose the jump count, then a level. Start opens the first unsolved level. Fixed levels provide no hints or countdown limit, so solving times can be compared fairly."],
           "howTo": ["點一下棋子，再點它該跳進的空洞，或把它拖過去。最後只留一顆棋子，在終點。", "Tap a peg, then the empty hole it should jump to, or drag it there. Leave one peg, in the goal."],
           "status": {
             "by": 0,
@@ -734,7 +734,7 @@
       "cube": {
         "label": ["{0}×{0} 的方塊。拖曳貼紙來轉動它所在的那一層，或在方塊周圍拖曳來觀察它。", "A {0}×{0} cube. Drag a sticker to turn its layer, or drag around the cube to look at it."],
         "inspecting": ["先看一看：計時會在 {0} 後開始，或從你的第一次轉動開始。", "Look it over: the clock starts in {0} or with your first turn."],
-        "howTo": ["拖曳貼紙來轉動它所在的層；在方塊周圍拖曳來觀察。滾輪滾在貼紙上轉動它所在的列，Ctrl+滾輪轉動它所在的行，Shift+滾輪轉動它所在的面。按鍵：R L U D F B，加 Shift 為反向，M E S，x y z，先輸入數字可轉動內層。", "Drag a sticker to turn its layer; drag around the cube to look. Wheel over a sticker turns its row, Ctrl+wheel its column, Shift+wheel its face. Keys: R L U D F B, Shift for back, M E S, x y z, a digit first for an inner layer."],
+        "howTo": ["拖曳貼紙可轉動所在層。在方塊周圍拖曳可換角度。游標指向貼紙時，滾輪轉動所在的列，Ctrl＋滾輪轉動所在的行，Shift＋滾輪轉動所在的面。鍵盤可用 R、L、U、D、F、B（加 Shift 反轉）、M、E、S 和 x、y、z。先按數字再按轉動鍵可轉內層。", "Drag a sticker to turn its layer. Drag around the cube to change your angle. With the cursor on a sticker, use the wheel to turn its row, Ctrl plus wheel for its column, and Shift plus wheel for its face. Use R, L, U, D, F, B (add Shift to reverse), M, E, S and x, y, z on the keyboard. Press a number before the turn key to turn an inner layer."],
         "solving": ["轉動它，直到每一面都是同一種顏色。", "Turn it until every face is one colour."],
         "scramble": ["打亂", "Scramble"],
         "undo": ["復原", "Undo"],
@@ -756,9 +756,9 @@
         "replayAt": ["第 {0} 步，共 {1} 步", "Move {0} of {1}"],
         "replaySolved": ["用滑桿一步步回看解法，從打亂到解開。", "Step through the solve with the scrubber, from the scramble to solved."],
         "replayGivenUp": ["在這裡放棄了：一步步回看它是怎麼走到這一步的。", "Given up here: step back through how it got there."],
-        "replayNone": ["發出時的打亂樣子。", "The scramble, as it was dealt."],
+        "replayNone": ["方塊一開始打亂的樣子。", "The cube as it was originally scrambled."],
         "guideOpen": ["教我怎麼解", "Show me how"],
-        "guideCost": ["顯示初學者解法的下一步。使用它的解題仍然算數，但不得分，也不會列入最快排行。", "Shows the next step of the beginner's method. A solve that uses it still counts, but scores no points and stays off the fastest tables."],
+        "guideCost": ["顯示入門解法的下一步。照著解仍會記錄完成，但不會得分，也不列入速度排行榜。", "Show the next move in the beginner method. A solve using it still counts as completed, but earns no score and does not appear on the speed leaderboard."],
         "guideNext": ["下一步", "Next"],
         "guideLeft": {
           "by": 0,
@@ -769,8 +769,8 @@
         },
         "guideTurn": ["幫我轉", "Turn it for me"],
         "guideHide": ["隱藏", "Hide"],
-        "guideOnCube": ["在方塊上顯示給我看", "Show me on the cube"],
-        "guideOffCube": ["不要在方塊上顯示", "Stop showing it on the cube"],
+        "guideOnCube": ["在方塊上顯示", "Show on cube."],
+        "guideOffCube": ["在方塊上隱藏", "Hide on cube."],
         "guideMoveNow": ["現在", "Now"],
         "guideShow": ["顯示下一步", "Show the next step"],
         "guideSizes": ["逐步輔助只適用於 2×2 和 3×3。", "The step-by-step help is for the 2×2 and 3×3."],
@@ -779,11 +779,11 @@
       "tsunagiChips": {
         "difficulty": {
           "label": ["難度", "Difficulty"],
-          "says": ["這一關在同樣大小的關卡中量出的難度：它的轉角、需要猜測的程度、無法靠必然步驟填入的格子，以及它最長的線。", "How hard this level measured among this size's levels: its corners, the guessing it asks for, the cells you cannot fill by forced moves, and its longest line."]
+          "says": ["和同尺寸的關卡相比，這關的難度取決於轉彎數、需要猜測的程度、無法直接推知的格數，以及最長那條線的長度。", "Difficulty compared with levels of the same size depends on the number of turns, how much guessing is needed, the number of cells that cannot be determined directly, and the length of the longest line."]
         },
         "bridges": {
           "label": ["橋", "Bridges"],
-          "says": ["一座橋有兩條線穿過：一條橫著直直穿過，另一條不同的直直往下。兩條都不能在橋上轉彎，而且兩條都必須穿過。", "A bridge is crossed by two lines: one straight across, a different one straight down. Neither may turn on it, and both must cross."]
+          "says": ["每座橋都必須有兩條不同的線通過，一條走橫向，另一條走直向。兩條線都要直直穿過，不能在橋上轉彎。", "Each bridge requires two different lines to pass through, one horizontally and one vertically. Both must go straight through, without turning on the bridge."]
         },
         "walls": {
           "label": ["牆", "Walls"],
@@ -810,20 +810,20 @@
           "says": ["筆畫數量有限：每次你改變了棋盤並把手指抬起，就用掉一筆，「復原」不會還給你。還沒解開就用完的話，「重來」會把它們全部還給你。", "Only so many strokes: every time you lift your finger having changed the board, one is spent, and Undo gives none back. Run out before it is solved and Restart gives you them all again."]
         },
         "sparse": {
-          "label": ["少線", "Few lines"],
-          "says": ["比這個大小的棋盤通常有的組數更少，所以每條線都很長，要走很遠。沒有新規則：距離就是難度。", "Fewer pairs than a board this size usually has, so each line is long and has far to go. No new rule: the distance is the difficulty."]
+          "label": ["長線", "Long lines."],
+          "says": ["配對比同樣大小的棋盤少，每條線也拉得更長。規則一樣，只是要連得更遠。", "There are fewer pairs than on other boards of the same size, so each line is longer. The rules are the same, and connections travel farther."]
         },
         "hexagon": {
           "label": ["六角形", "Hexagon"],
-          "says": ["蜂巢：每個格子有六個鄰格，所以線可以上下、左右，以及沿著兩種斜向行進。", "A honeycomb: every cell has six neighbours, so a line may run up and down, side to side, and along both slants."]
+          "says": ["蜂巢棋盤的每格有六個相鄰格。線只能沿六邊形共用的邊，從一格畫到下一格。", "Each cell of the honeycomb board has six neighbors. Lines can move between cells only across the shared edges of the hexagons."]
         },
         "teaches": {
           "label": ["新：{0}", "New: {0}"],
-          "says": ["這一組的新點子：它的第 15 關會輕鬆地展示它。", "This block's new idea: its 15th level shows it gently."]
+          "says": ["第 15 關會用較簡單的棋盤介紹這組的新玩法。", "Level 15 introduces this set's new mechanic on an easier board."]
         },
         "tests": {
-          "label": ["這一組的測驗", "Block's test"],
-          "says": ["這一組的測驗：它的第 16 關會把它的變化用到極致。", "This block's test: its 16th level uses its twist hard."]
+          "label": ["本組挑戰", "Set challenge."],
+          "says": ["第 16 關是本組挑戰，會充分運用這些變化。", "Level 16 is the set's challenge. It makes full use of these variations."]
         }
       }
     }

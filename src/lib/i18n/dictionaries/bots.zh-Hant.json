@@ -1,7 +1,7 @@
 {
   "bots": {
     "minaPark": {
-      "strength": ["最溫和，防守型", "Gentlest, defensive"],
+      "strength": ["入門，防守型", "Beginner, defensive."],
       "blurb": ["只回應眼前的狀況，不往更遠處看。Mina 會擋住她看得到的威脅，卻漏掉很多，因為她是在反應而不是在規劃——這正是初學者防守的真實樣子。", "Answers what is in front of her and does not look further. Mina blocks what she sees coming and misses a great deal, because she is reacting rather than planning — which is what a beginner's defence actually is."],
       "bio": ["Mina 在學校學會了 omok，也用大多數人入門時的方式下：她看你剛下了什麼，就回應什麼，不會再往更遠處看。她擋的比建立的多——不是她決定要這樣，而是因為擋棋是不需要計畫就能看到的事。她漏掉很多，任何人都能打敗她。", "Mina learned omok at school and plays it the way most people start: she looks at what you have just done and answers it, and she does not look any further than that. She blocks more than she builds — not because she decided to, but because blocking is what you can see without a plan. She misses a great deal and is beatable by anyone."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -19,7 +19,7 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "amaraOkafor": {
-      "strength": ["中等，善變", "Medium, changeable"],
+      "strength": ["普通，善變", "Medium, changeable."],
       "blurb": ["以段位的棋力下棋，而且會改變她的打法。Amara 會先緊追你一陣子，然後安靜下來，回應你的每一步，然後又回來進攻——難的是你不知道你在和哪一個她對戰。", "Plays at Dan's strength and changes her mind about how. Amara hounds you for a while, then goes quiet and answers everything, then comes back — and the hard part is not knowing which one you are playing."],
       "bio": ["Amara 以段位的棋力下棋，並隨時改變使用的方式。她會連續六、七步緊追你，然後安靜下來，回應你嘗試的每一步，然後再回頭進攻你。這一切都不是隨機的——她只是有她的心情，而心情會輪替。", "Amara plays at Dan's strength and changes her mind about how to use it. She will hound you for six or seven moves, then go quiet and answer everything you try, then come back at you. Nothing about it is random — she is simply in a mood, and the mood turns over."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -31,13 +31,13 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "rafaDuarte": {
-      "strength": ["中等，攻擊型", "Medium, attacking"],
+      "strength": ["普通，攻擊型", "Medium, attacking."],
       "blurb": ["以段位的棋力下棋，而且永遠寧可是提問的那一方。Rafa 建立威脅的速度比回應威脅更快，這比應該的情況更常奏效——而當它沒有奏效時，旁觀的每個人都比他早一步看出來。", "Plays at Dan's strength and would always rather be the one asking the question. Rafa builds threats faster than he answers them, which works more often than it should — and when it does not, everyone watching saw it coming a move before he did."],
       "bio": ["Rafa 在聖保羅一座廣場的水泥桌上學會了西洋跳棋，那裡的規則很簡單：要吃最長的連吃，而且現在就吃。他很晚才接觸五子連線，卻從未改掉那個習慣。他以段位的棋力下棋，寧可讓你解題，也不想解你的題——和 Dan 是同一種棋手，只是朝相反的方向。", "Rafa learned draughts on a concrete table in a São Paulo square, where the rule is simple: you take the longest capture, and you take it now. He came to five-in-a-row late and never unlearned the habit. He plays at Dan's strength and would rather make you solve a problem than solve one of yours — the same player as Dan, pointed the other way."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "razryad": {
-      "strength": ["最溫和", "Gentlest"],
+      "strength": ["入門", "Beginner."],
       "blurb": ["剛起步。Razryad 會下看起來合理的一步，碰巧看到的勝利也會拿下，但大多數都會漏掉，給出的比拿到的多。是第一個該對戰的對手，也是第一個該打敗的對手。", "Just starting. Razryad plays a reasonable-looking move and will take a win it happens to see, but it misses most of them and gives away more than it takes. The one to play first, and the one to beat first."],
       "bio": ["разряд——一個電腦對手，也是五位中最溫和的。這個詞是俄羅斯業餘運動員所持有的等級分類，而連珠在那裡是一項運動。Razryad 在有勝利機會時，大約只有三分之一的機率看到，而且偶爾會白白浪費一個回合。與它對戰的對局會計算積分，它自己的戰績也一樣。", "разряд — a bot, and the gentlest of the five. The word is the classification a Russian amateur holds in a sport, and renju is a sport there. Razryad sees a win about a third of the time it has one, and throws a turn away now and then. Games against it are rated, and so is its own record."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -49,19 +49,19 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dan": {
-      "strength": ["中等", "Medium"],
+      "strength": ["普通", "Medium."],
       "blurb": ["有段位。Dan 會回應棋盤上實際出現的狀況——它不會讓你在它面前完成一條線——在沒有被迫應對時就自己建立。它看得不遠，所以仍然可以被人以更好的計畫勝過。", "Graded. Dan answers what is actually on the board — it will not let you finish a line in front of it — and builds when nothing is forced. It does not see far, so it can still be out-planned."],
       "bio": ["段——一個電腦對手，也是五位中居中的。Dan 會用你可能的回應來檢查每一步，所以不會讓你在它面前完成一條線。它不會看得比這更遠。與 Dan 對戰的對局會計算積分，它自己的戰績也一樣。", "段 — a bot, and the middle of the five. Dan checks every move against what you could do in reply, so it will not let you finish a line in front of it. It does not look further than that. Games against Dan are rated, and so is its own record."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "meijin": {
       "strength": ["困難", "Hard"],
-      "blurb": ["大師。Meijin 會在威脅落下前就看出來，會回應四和三，而且絕不會在回應時送你一個勝利。做好輸掉前幾局的準備。", "The master. Meijin reads the threats before they land, answers a four and a three, and never hands you a win in reply. Expect to lose the first few."],
+      "blurb": ["大師級。Meijin 能預先看出威脅，知道怎麼應對三和四，也不會一忙著防守就讓你直接獲勝。前幾局可要做好落敗的準備。", "Master level. Meijin spots threats in advance, knows how to respond to threes and fours, and never hands you an immediate win while defending. Be prepared to lose the first few games."],
       "bio": ["名人——一個電腦對手，也是五位中第二強的。Meijin 在可以推算連線的遊戲中會往前看好幾步，並在威脅落下前就回應。與 Meijin 對戰的對局會計算積分，它自己的戰績也一樣。", "名人 — a bot, and the second strongest of the five. Meijin reads several moves ahead in the games where lines can be read, and answers a threat before it lands. Games against Meijin are rated, and so is its own record."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "guoshou": {
-      "strength": ["全能最強", "Strongest all-round"],
+      "strength": ["全站最強", "Strongest across all games on the site."],
       "blurb": ["國家之手。Guoshou 在走棋前會考慮比 Meijin 更多的棋盤範圍，並被要求再往後多讀兩步，這在大棋盤和殘局中特別明顯：你正在保留的威脅，會在你下之前就被回應了。在小棋盤上，兩者會在同樣的深度用完思考時間，下得很相似。打敗其中任何一個，都值得跟別人說一聲。", "The nation's hand. Guoshou weighs more of the board than Meijin before it moves and is asked to read two moves further, which tells on the big boards and in an endgame: a threat you were saving is answered before you play it. On the small boards the two of them run out of thinking time at the same depth and play much alike. Beating either is worth telling somebody about."],
       "bio": ["國手——一個電腦對手，也是五個有等級的對手中最強的。這個詞的意思是國家之手，是中國對五子連線一路相伴成長的那些棋類遊戲中最優秀棋手的稱號。Guoshou 比 Meijin 讀得更遠，在走棋前會考慮更多棋盤範圍，而且本站的任何遊戲它都會下——這是專精型的對手做不到的。與它對戰的對局會計算積分，它自己的戰績也一樣。", "国手 — a bot, and the strongest of the graded five. The word means the nation's hand, and is the title China gave its finest player of the board games five-in-a-row grew up beside. Guoshou reads further than Meijin and weighs more of the board before it moves, and it will play anything on this site — which is the one thing the specialists will not. Games against it are rated, and so is its own record."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -69,23 +69,23 @@
     "tamenoki": {
       "strength": ["黑白棋最強", "Strongest at Reversi"],
       "blurb": ["黑白棋，幾乎只下黑白棋。Tamenoki 計算黑白棋棋手會計算的東西——角、會把角讓給對手的格子、你還剩幾種回應——並把最後十幾格精確地算完，而不是用猜的。你在中盤建立起來的棋子領先優勢，正是他要從你手上拿走的東西。", "Reversi, and almost nothing else. Tamenoki counts what a Reversi player counts — corners, the squares that give a corner away, how many replies you have left — and plays the last dozen squares out exactly rather than guessing at them. The disc lead you build in the middle of the game is the thing he is playing to take off you."],
-      "bio": ["為乃木秀正——一個電腦對手，也是這裡唯一只下一種遊戲的。Tamenoki 下黑白棋，也用黑白棋棋手的方式來讀棋：先看角，再看雙方各自還剩多少步可走，然後是前線，最後才是棋子數——直到終局，他會把最後十幾格精確地算完，而不是用判斷。這個名字是向 Hideshi Tamenori 致敬，他是七屆奧賽羅世界冠軍，一般認為是史上下得最好的人。與他對戰的對局會計算積分，他自己的戰績也一樣。", "為乃木秀正 — a bot, and the only one here that plays one game. Tamenoki plays Reversi, and reads it as a Reversi player does: corners first, then what each side has left to play, then the front line, and the discs last of all — until the end, where he counts the last dozen squares out exactly rather than judging them. The name is an homage to Hideshi Tamenori, seven times world champion at Othello and generally reckoned the finest ever to play it. Games against him are rated, and so is his own record."],
+      "bio": ["這裡專攻黑白棋的電腦對手。Tamenoki 像黑白棋棋手一樣看棋：先看角落，再看雙方各有多少合法下法，接著看前線，最後才算棋子數。到了終局，它會把最後十幾格精確算完。名字是向七屆 Othello 世界冠軍為則英司（Hideshi Tamenori）致敬，他普遍被視為史上最強的黑白棋棋手。和 Tamenoki 對局時，雙方都會計算積分。", "The computer opponent here that specializes in Reversi. Tamenoki reads the board like a Reversi player: corners first, then the number of legal moves each side has, then the frontier, and finally the disc count. In the endgame it calculates the last dozen or so squares exactly. The name honors seven-time Othello world champion Hideshi Tamenori, who is widely considered the strongest Reversi player ever. Both sides are rated in a game against Tamenoki."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "meritalu": {
-      "strength": ["五子連線最強", "Strongest at five in a row"],
+      "strength": ["五子棋類最強", "Strongest at five-in-a-row games."],
       "blurb": ["五子連線，幾乎只下五子連線。Meritalu 計算的是威脅，而不是棋形：你必須回應的四、沒有人能擋的活四，以及一顆棋子形成兩個威脅而結束對局的棋。他不會被拖進和局，這是他和那些等級型電腦對手的差別。", "Five in a row, and almost nothing else. Meritalu counts threats rather than shape: the four you have to answer, the open four nobody can, and the two threats made by one stone that end the game. He will not be drawn with, which is the difference between him and the grades."],
       "bio": ["一個電腦對手，也是這裡唯一只下五子連線的。Meritalu 計算的是威脅，而不是棋形：必須回應的四、沒有人能擋的活四，以及一顆棋子同時形成兩個威脅的棋。這個名字是向 Ando Meritee 致敬，他是四屆連珠世界冠軍，也是第一位拿到這個頭銜的歐洲人。與他對戰的對局會計算積分，他自己的戰績也一樣。", "A bot, and the only one here that plays five in a row and little else. Meritalu counts threats rather than shape: the four that has to be answered, the open four that cannot be, and the stone that makes two threats at once. The name is an homage to Ando Meritee, four times world champion at renju and the first European to hold the title. Games against him are rated, and so is his own record."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "monkton": {
-      "strength": ["中國跳棋最強", "Strongest at Chinese Checkers"],
+      "strength": ["跳棋最強", "Strongest at Chinese checkers."],
       "blurb": ["競速類遊戲，幾乎只下競速類遊戲。Monkton 計算競速棋手會計算的東西——每顆棋子還剩幾步，是依照棋盤實際畫出的格點來計算，並為每顆棋子在對面營地留一格，先填滿營地的後方。他真正要爭取的是你落在後面的那顆棋子：你的最後一顆還沒進去，遊戲就還沒結束，他會讓你建立出漂亮的中盤，然後自己先完成。他也下哈爾馬棋，在擁擠、互相擋路就是遊戲重點的棋盤上，表現最好。", "The race games, and almost nothing else. Monkton counts what a race player counts — how many steps each piece has left, on the lattice the board is actually drawn on, with a square of the far camp set aside for every piece and the back of the camp filled first. What he is really playing for is the piece you leave behind: the game is not over until your last one is in, and he will let you build a pretty middlegame and finish first. He plays Halma too, and is at his best on the crowded boards where getting in each other's way is the game."],
-      "bio": ["一個電腦對手，也是這裡唯一下競速類遊戲的。Monkton 下哈爾馬棋和中國跳棋，並用競速棋手的方式來讀它們：每顆棋子還剩幾步，是依照棋盤實際畫出的格點來計算，並為每顆棋子在對面營地留一格，先填滿營地的後方再填前方。你落在後面的那顆棋子才是他要爭取的——你的最後一顆還沒進去，遊戲就還沒結束。他在星形棋盤和擁擠的哈爾馬棋盤上最強，因為在那裡互相擋路就是遊戲重點；在十六個角的大棋盤上，因為夠開闊，幾乎是單純的競速，他並不比最高等級的電腦對手更好。這個名字是向 George Howard Monks 致敬，他是波士頓的外科醫生，在 1880 年代發明了哈爾馬棋；中國跳棋是他的遊戲改成星形的版本，而這兩種遊戲都從來沒有可以用來命名玩家的冠軍。與他對戰的對局會計算積分，他自己的戰績也一樣。", "A bot, and the only one here that plays the race games. Monkton plays Halma and Chinese Checkers, and reads them the way a race player does: how many steps each piece has left, counted on the lattice the board is really drawn on, with a square of the far camp set aside for every piece and the back of the camp filled before the front. The piece you leave behind is the one he is playing for — the game is not over until your last one is in. He is at his strongest on the star and on the crowded Halma boards, where getting in each other's way is the game; on the big sixteen-point board, which is open enough to be nearly a straight race, he is no better than the top grades. The name is an homage to George Howard Monks, the Boston surgeon who devised Halma in the 1880s; Chinese Checkers is his game on a star, and neither has ever had a champion to name a player after. Games against him are rated, and so is his own record."],
+      "bio": ["一個電腦對手，也是這裡唯一下競速類遊戲的。Monkton 下哈爾馬棋和跳棋，並用競速棋手的方式來讀它們：每顆棋子還剩幾步，是依照棋盤實際畫出的格點來計算，並為每顆棋子在對面營地留一格，先填滿營地的後方再填前方。你落在後面的那顆棋子才是他要爭取的——你的最後一顆還沒進去，遊戲就還沒結束。他在星形棋盤和擁擠的哈爾馬棋盤上最強，因為在那裡互相擋路就是遊戲重點；在十六個角的大棋盤上，因為夠開闊，幾乎是單純的競速，他並不比最高等級的電腦對手更好。這個名字是向 George Howard Monks 致敬，他是波士頓的外科醫生，在 1880 年代發明了哈爾馬棋；跳棋是他的遊戲改成星形的版本，而這兩種遊戲都從來沒有可以用來命名玩家的冠軍。與他對戰的對局會計算積分，他自己的戰績也一樣。", "A bot, and the only one here that plays the race games. Monkton plays Halma and Chinese Checkers, and reads them the way a race player does: how many steps each piece has left, counted on the lattice the board is really drawn on, with a square of the far camp set aside for every piece and the back of the camp filled before the front. The piece you leave behind is the one he is playing for — the game is not over until your last one is in. He is at his strongest on the star and on the crowded Halma boards, where getting in each other's way is the game; on the big sixteen-point board, which is open enough to be nearly a straight race, he is no better than the top grades. The name is an homage to George Howard Monks, the Boston surgeon who devised Halma in the 1880s; Chinese Checkers is his game on a star, and neither has ever had a champion to name a player after. Games against him are rated, and so is his own record."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "tinsdale": {
-      "strength": ["跳棋與西洋跳棋最強", "Strongest at checkers and draughts"],
+      "strength": ["西洋跳棋類最強", "Strongest at draughts games."],
       "blurb": ["美式跳棋和五種西洋跳棋，其他什麼都不下。Tinsdale 計算西洋跳棋棋手會計算的東西——先看子力，一個王相當於兩個半的普通棋子，然後是他自己的底線，只要你還有可以升王的棋子，他就不會放棄底線，再來是棋盤中央。領先時，他會換子：五對四是一盤棋，二對一就不是了。落後時，他就不換。", "Checkers and the five draughts games, and nothing else. Tinsdale counts what a draughts player counts — material first, a king at two and a half men, then his own back row, which he will not give up while you still have a man to crown, and the middle of the board. Ahead, he trades: five against four is a game, two against one is not. Behind, he will not."],
       "bio": ["一個電腦對手，也是這裡唯一下跳棋與西洋跳棋的。Tinsdale 下美式跳棋，以及國際、巴西、加拿大、俄羅斯和 Pool 跳棋，並用西洋跳棋棋手的方式來讀它們：先看子力，然後是只要還有棋子可能升王就會守住的底線、棋盤中央，以及領先時換子的理由。這個名字是向 Marion Tinsley 致敬，他是跳棋世界冠軍，四十五年間只輸過七局，一般認為是史上下得最好的人。與他對戰的對局會計算積分，他自己的戰績也一樣。", "A bot, and the only one here that plays checkers and draughts. Tinsdale plays English checkers and the international, Brazilian, Canadian, Russian and pool games, and reads them as a draughts player does: material first, then the back row he keeps while there is a man that could crown, the middle of the board, and a reason to trade when he is ahead. The name is an homage to Marion Tinsley, world champion at checkers, who lost seven games in forty-five years and is generally reckoned the finest ever to play it. Games against him are rated, and so is his own record."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -93,13 +93,13 @@
     "hondo": {
       "strength": ["小棋盤圍棋最強", "Strongest at Go on the small boards"],
       "blurb": ["圍棋，其他什麼都不下。Hondō 看的是棋社棋手最先看的地方：每個空點是誰的地盤，取決於誰的棋子比較近，以及哪些棋塊氣不夠。你的棋塊一旦被叫吃，他就打算吃掉它；他的棋塊被叫吃，他就打算救它。", "Go, and nothing else. Hondō looks where a club player looks first: whose ground each empty point is, by whose stones are nearer, and which groups are short of breath. A group of yours in atari is one he means to take, and one of his is one he means to save."],
-      "bio": ["本堂秀策——一個電腦對手，也是這裡唯一只下圍棋的。Hondō 用棋社棋手的方式讀棋盤：每個空點是誰的地盤，取決於誰的棋子離它比較近，以及哪些棋塊的氣不夠——被叫吃的棋塊，會在其他任何事情之前，先被吃掉或被救起。這個名字是向 Hon'inbō Shūsaku 致敬，他在十九年的御城碁中不曾敗北，每個日本的圍棋學生都被教導要敬重他。與他對戰的對局會計算積分，他自己的戰績也一樣。", "本堂秀策 — a bot, and the only one here that plays Go and nothing else. Hondō reads the board as a club player does: whose ground each empty point is, by whose stones are nearer to it, and which groups are short of liberties — the one in atari is taken or saved before anything else is thought about. The name is an homage to Hon'inbō Shūsaku, unbeaten in nineteen years of castle games and the player every Japanese student of the game is taught to revere. Games against him are rated, and so is his own record."],
+      "bio": ["這裡專攻圍棋的電腦對手。Hondō 像棋社的棋手一樣看棋盤：先看每個空點離誰的棋子比較近、哪些棋塊的氣不夠，再做判斷。有棋塊被叫吃時，它會先吃子或救棋。名字是向本因坊秀策致敬，他在十九年的御城碁中未嘗敗績，是日本學棋的人景仰的棋手。和 Hondō 對局時，雙方都會計算積分。", "The computer opponent here that specializes in Go. Hondō reads the board like a club player: it judges by looking at whose stones are closest to each empty point and which groups are short of liberties. When a group is in atari it captures or saves the group first. The name honors Hon'inbō Shūsaku, who was undefeated in nineteen years of castle games and is admired by Japanese Go students. Both sides are rated in a game against Hondō."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wuyi": {
       "strength": ["六子棋最強", "Strongest at Connect6"],
       "blurb": ["六子棋，其他什麼都不下。Wuyi 計算六子棋棋手會計算的東西：不是雙方各有幾條線，而是要幾顆棋子才能把它們全部擋住。每回合只能下兩顆，所以同時有三個威脅，就是一盤贏棋——他從第一顆棋子就在朝三個威脅的方向建立。", "Connect6, and nothing else. Wuyi counts what a Connect6 player counts: not how many lines each side has, but how many stones it would take to block them all. Two a turn is all anybody has, so three threats at once is a won game — and he is building towards three from the first stone."],
-      "bio": ["吳一辰——一個電腦對手，也是這裡唯一只下六子棋的。Wuyi 用這個遊戲本身的理論來讀棋：一個威脅是還缺兩顆棋子的六子，一顆棋子就能擋住它，而一個回合是兩顆棋子——所以重點是要幾顆棋子才能擋住棋盤上的每個威脅，而三個就是勝利。這個名字是向 I-Chen Wu 致敬，他在 2003 年發明了六子棋，並主導了解開其開局的研究工作。與他對戰的對局會計算積分，他自己的戰績也一樣。", "吳一辰 — a bot, and the only one here that plays Connect6 and nothing else. Wuyi reads it as the game's own theory does: a threat is six with two stones missing, one stone blocks it, and a turn is two stones — so what matters is how many stones it would take to block every threat on the board, and three is a win. The name is an homage to I-Chen Wu, who invented Connect6 in 2003 and led the work that solved its openings. Games against him are rated, and so is his own record."],
+      "bio": ["這裡專攻六子棋的電腦對手。Wuyi 依六子棋的理論判斷局勢：一處威脅是離六連還差兩顆棋子的連線，對方只要下一顆棋子就能擋住。但每回合只能下兩顆，所以只要對方得下三顆才能擋住棋盤上的所有威脅，勝負就定了。名字是向吳毅成（I-Chen Wu）致敬，他在 2003 年發明六子棋，也主導了求解開局的研究。和 Wuyi 對局時，雙方都會計算積分。", "The computer opponent here that specializes in Connect6. Wuyi judges the position using Connect6 theory: a threat is a line two stones short of six, and the opponent can stop it with one stone. But only two stones can be played per turn, so if the opponent needs three stones to block every threat on the board, the game is decided. The name honors I-Chen Wu, who invented Connect6 in 2003 and led research into solving its opening. Both sides are rated in a game against Wuyi."],
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   }

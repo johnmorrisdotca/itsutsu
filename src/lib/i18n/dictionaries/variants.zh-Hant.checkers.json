@@ -8,7 +8,7 @@
         ["每一方各有十二個兵，擺滿自己那三排的深色格子。黑方先走。", "Each side has twelve men, filling the dark squares of its own three rows. Black moves first."],
         ["兵斜著向前走一格，走到空格。", "A man moves one square diagonally forward, onto an empty square."],
         ["吃子是跳過相鄰的敵方棋子，落在後面的空格，而且是強制的：只要你有任何棋子能吃，就必須吃子，不能只是一般移動。", "Capturing is a jump over an adjacent enemy piece into the empty square beyond, and it is forced: if any of your pieces can capture, you must play one of those captures rather than a step."],
-        ["一顆棋子吃完後，如果從落點還能再吃，就在同一步裡繼續跳。兵在途中升王時一定停在那裡——只有王才能繼續連吃，而且要到下一步才行。", "A piece that captures and can capture again from where it lands keeps jumping in the same move. A man crowned partway through always stops there — only a king may carry a chain on, and only on a later move."],
+        ["吃子後，如果同一顆棋子還能從落點再吃，就必須在同一手繼續跳。兵跳到對面底排升王時，這一手就結束，即使升王後還有得吃，也要等下一手才能走。", "After a capture, if the same piece can capture again from its landing square, it must keep jumping on the same move. A man that reaches the far rank and is crowned ends its move there. Even if it could capture as a king, it must wait until its next move."],
         ["走到對面最後一排的兵升為王，之後也可以向後走子和吃子，不只向前。", "A man reaching the far row is crowned a king, and may then move and capture backward as well as forward."],
         ["讓對方沒有任何能走的棋子就獲勝：不論是一顆都不剩，或是每一顆都被困住。", "The game is won by leaving the other side with no piece that can move: no pieces left, or every one shut in."]
       ],
@@ -17,7 +17,7 @@
     },
     "internationalDraughts": {
       "label": ["國際跳棋", "International Draughts"],
-      "tagline": ["10×10 棋盤上的跳棋：兵可以向後吃，王可以飛，而且必須吃到最多。", "Draughts on a 10×10 board: men take backward, kings fly, and you must take the most you can."],
+      "tagline": ["10×10 的西洋跳棋。兵可以向後吃子，王可以沿斜線長距離移動，而且有多種吃法時，必須選吃最多子的那一種。", "Draughts on a 10×10 board. Men can capture backward, kings can move long distances diagonally, and when there are several captures you must choose one taking the most pieces."],
       "origin": ["依歷史學家阿里．范德史圖普（Arie van der Stoep）的說法，荷蘭大約在 1550 年就在十乘十的棋盤上下這種棋，十七世紀晚期起每方有二十個兵。它的舊名「波蘭跳棋」，據說是因為荷蘭人習慣把任何新奇的點子都稱作波蘭的。FMJD 於 1947 年由法國、荷蘭、比利時和瑞士的聯盟創立，負責管理全球的比賽；這裡的規則是 FMJD 的正式規則（2018 年附錄 1，以及 2024 年的附錄）。", "Played on a ten-by-ten board in the Netherlands by about 1550, by the historian Arie van der Stoep's account, and with twenty men a side from the late seventeenth century. Its old name, Polish draughts, is said to follow a Dutch habit of calling any novel idea Polish. The FMJD, founded in 1947 by the French, Dutch, Belgian and Swiss federations, governs it worldwide; the rules here are the FMJD's official rules (Annex 1, 2018, and the Annexes of 2024)."],
       "rules": [
         ["每一方各有二十個兵，擺在自己那四排的深色格子上。白方先走。", "Each side has twenty men on the dark squares of its own four rows. White moves first."],
@@ -61,7 +61,7 @@
     "russianDraughts": {
       "label": ["俄羅斯跳棋", "Russian Draughts"],
       "tagline": ["8×8 的跳棋，王可以飛：兵可以向後吃，任何一種吃法都可以選，兵在吃子途中升王後會以王的身分繼續吃。", "Draughts on 8×8 with flying kings: men take backward, any capture may be chosen, and a man crowned mid-capture takes on as a king."],
-      "origin": ["俄羅斯在 1884 年首次印行正式規則，1894 年舉辦第一屆俄羅斯錦標賽；蘇聯錦標賽從 1924 年開始，世界錦標賽則從 1993 年起，由 FMJD 的 8×8 部門主辦。這裡的規則是俄羅斯跳棋聯盟（ФШР）的規則，包含和局規定，但有兩項無法計算而除外：單王佔據主幹道，以及裁判宣告明顯和局的局面。", "Official rules were first printed in Russia in 1884, and the first Russian championship was held in 1894; Soviet championships followed from 1924, and world championships from 1993, under the FMJD's section for the 8×8 game. The rules here are the Russian Draughts Federation's (ФШР), draws included, except the two that cannot be counted: a lone king holding the main road, and a position an arbiter calls clearly drawn."],
+      "origin": ["俄羅斯在 1884 年首次印行正式規則，1894 年舉辦第一屆俄羅斯錦標賽。蘇聯錦標賽自 1924 年舉辦，世界錦標賽則自 1993 年起由 FMJD 的 8×8 部門主辦。本站採用俄羅斯跳棋聯盟（ФШР）的規則，包含和局條件，但略過兩項無法自動判定的情況：孤王控制長對角線，以及須由裁判認定的明顯和局。", "Russia first printed official rules in 1884 and held its first championship in 1894. Soviet championships began in 1924 and world championships have been run by the FMJD 8×8 section since 1993. The site adopts the Russian Draughts Federation (ФШР) rules, including draws, except two situations it cannot adjudicate automatically: a lone king controlling the long diagonal and a plainly drawn position decided by an arbiter."],
       "rules": [
         ["每一方各有十二個兵，擺在自己那三排的深色格子上。白方先走。", "Each side has twelve men on the dark squares of its own three rows. White moves first."],
         ["兵斜著向前走一格，吃子是跳過相鄰的敵方棋子，落在後面的空格，可以向前也可以向後。", "A man steps one square diagonally forward, and captures by jumping an adjacent enemy piece into the empty square beyond it, forward or backward."],
@@ -69,7 +69,7 @@
         ["兵走到對面最後一排時立刻升王，即使是在吃子的途中，並以王的身分繼續吃子。王可以飛：沿著暢通的斜線移動任意距離，並吃掉任何距離上的一顆棋子，落在它後面任何空格——如果有能再吃的落點，就落在那裡繼續吃。", "A man that reaches the far row is crowned at once, even in the middle of a capture, and goes on capturing as a king. A king flies: it moves any distance along an open diagonal, and takes a piece at any distance, landing on any empty square beyond it — one from which it can take again, where there is one."],
         ["沒有任何能動的棋子的一方就輸了。以下情形是和局：同一個局面第三次出現，而且輪到同一方走；雙方各走十五步都只有王在動而且沒有吃子；三個或更多的王十五步內沒能吃掉一個孤王；或是雙方各有一個王的殘局，在棋盤上有兩三顆棋子時，雙方各走五步，有四五顆時各走三十步，有六七顆時各走六十步，都沒有變化——沒有吃子、沒有升王。", "A side with no piece that can move has lost. It is a draw when a position comes round a third time with the same side to move; after fifteen moves each in which only kings have moved and nothing was taken; when three or more kings have not taken a lone king within fifteen moves; or when an ending with a king on each side goes unchanged — nothing taken, nothing crowned — for five moves each with two or three pieces on the board, thirty with four or five, or sixty with six or seven."]
       ],
-      "board": ["8×8，只在深色格子上下——64 格中的 32 格。每方十二個兵擺滿前三排，長對角線（主幹道）從每位玩家的左手邊開始。", "8×8, played on the dark squares only — thirty-two of the sixty-four. Twelve men a side fill the first three rows, and the long diagonal, the main road, runs from each player's left."],
+      "board": ["8×8 棋盤，只走 64 格中的 32 個深色格。雙方各有十二個兵，擺滿靠自己一側的三排。長對角線從每位玩家左手邊最近的角落開始。", "An 8×8 board using only the 32 dark squares of 64. Each side has twelve men filling the three nearest ranks. The long diagonal starts at the nearest left corner for each player."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "poolCheckers": {

@@ -2,12 +2,12 @@
   "puzzles": {
     "tables": {
       "mahjong": {
-        "howTo": ["點一下可取牌，再點它的配對牌，或把一張拖到另一張上。連點兩下，會把可取牌和它可取的配對牌一起取走。", "Tap a free tile, then its match — or drag one onto the other. Double-tap takes a tile with its free match."],
+        "howTo": ["先點一張可取的牌，再點與它配對的牌，也可以把兩張牌拖到一起。連點兩下可取的牌，就會連同配對的牌一起取走。", "Tap an available tile and then its match, or drag one onto the other. Double-tap an available tile to remove it and its match."],
         "chosen": ["現在點它的配對牌：另一張相同的可取牌。", "Now its match: another free tile the same."],
         "blocked": ["那張牌不是可取牌：上面壓著東西，或兩側都被卡住。", "That tile is not free: something lies on it, or it is held on both sides."],
         "noMatch": ["這兩張不是一對。", "Those two do not match."],
         "stuck": ["沒有可取的牌對了。請重新洗牌，或按「復原」。", "No free pair is left. Shuffle the tiles, or Undo."],
-        "hopeless": ["再怎麼洗牌也釋放不出這些牌：按「復原」往回走。", "No shuffle can free these: Undo to go back."],
+        "hopeless": ["重新洗牌也找不到可以配對的牌。按「復原」退回前一步。", "Reshuffling cannot free any matches. Press Undo to go back one move."],
         "shuffled": ["已重新洗牌：剩下的牌被重新擺回它們原本的位置。", "Shuffled: the tiles left are laid again where they lay."],
         "freeOn": ["點亮可取牌", "Free tiles lit"],
         "freeOff": ["經典外觀", "Classic look"],
@@ -15,8 +15,8 @@
           "on": ["被擋住的牌會調暗，讓可取的牌更顯眼。", "Blocked tiles are dimmed, so the free ones stand out."],
           "off": ["每張牌看起來都一樣，就像在真正的牌桌上：要自己找出可取的牌。", "Every tile looks alike, as on a real table: find the free ones yourself."]
         },
-        "findOn": ["尋找", "Find"],
-        "findOff": ["不尋找", "No find"],
+        "findOn": ["顯示配對", "Show matches."],
+        "findOff": ["隱藏配對", "Hide matches."],
         "findBlurb": {
           "on": ["指向或選一張牌，它的配對牌就會亮起來：實線圈表示現在就能一起取走，虛線圈表示被卡住。", "Point at or choose a tile and its matches light up: a solid ring can be taken with it now, a dashed one is held."],
           "off": ["不顯示配對牌：要自己去找。", "Matches are not shown: look for them yourself."]
@@ -26,7 +26,7 @@
         "bonusSame": ["相同", "Identical"],
         "bonusBlurb": {
           "group": ["一般規則：任何花牌可以配任何花牌，任何季節牌可以配任何季節牌。", "The usual rule: any flower takes any flower and any season any season."],
-          "same": ["花牌和季節牌是成對的相同牌，只能配它的孿生牌。", "Flowers and seasons come in identical pairs, and match only their twin."]
+          "same": ["花牌和季節牌各有兩張相同的牌，只能用完全相同的兩張配對。", "Flowers and seasons each come in identical pairs. Only identical tiles can be matched."]
         },
         "tableLead": ["兩到四位玩家在同一個排列上輪流，每回合取一對；三元牌和風牌得分最高。", "Two to four take turns on one layout, a pair a turn; dragons and winds score most."]
       },
@@ -34,15 +34,15 @@
         "howTo": ["拖曳一張牌，或點一下牌再點它要去的位置。連點兩下一張牌，可以把它送回收牌堆。", "Drag a card, or tap it and then where it goes. Tap a card twice to send it home."],
         "picked": ["現在點它要去的位置，或再點它一下把它放回去。", "Now tap where it goes, or tap it again to put it back."],
         "cannot": ["那張牌不能放在那裡：牌組能移動的距離，取決於空格和空牌列的數量。", "That cannot go there: a run moves only as far as the free cells and empty columns allow."],
-        "stuck": ["沒有可走的步了：沒有任何一張牌能去任何地方。請按「復原」，或重新發牌。", "No move is left: no card can go anywhere. Undo, or deal again."],
+        "stuck": ["無牌可移。請按「復原」，或重新發牌。", "No moves left. Press Undo or redeal."],
         "finishing": ["剩下的牌都能送回收牌堆：它們正在回去。", "Every card left can go home: they are going."]
       },
       "spider": {
         "howTo": ["拖曳一張牌，或點一下牌再點它要放的那一列。連點兩下一張牌，可以把它移到最適合的位置。", "Drag a card, or tap it and then the column it goes on. Tap a card twice to move it where it fits best."],
         "picked": ["現在點它要放的那一列，或再點它一下把它放回去。", "Now tap the column it goes on, or tap it again to put it back."],
-        "cannot": ["那張牌不能放在那裡：牌要放在比它大一點的牌上，而且只有整串都是同一花色時，牌組才能移動。", "That cannot go there: a card goes on one a rank higher, and a run moves only if it is all one suit."],
+        "cannot": ["牌只能放到比它大一點的牌上，或放到空的直行。牌組必須整串同花色且依序排列，才能一起移動。", "A card can only be placed on a card one rank higher or in an empty column. A group of cards can move together only if it is in sequence and all of the same suit."],
         "cannotDeal": ["只要有一列是空的，牌堆就不能發牌。", "The stock cannot deal while a column is empty."],
-        "stuck": ["沒有可走的步了。請按「復原」，或重新發牌。", "No move is left. Undo, or deal again."],
+        "stuck": ["無牌可移。請按「復原」，或重新發牌。", "No moves left. Press Undo or redeal."],
         "finishing": ["所有牌都翻開了：剩下的正在依序排好。", "Every card is showing: the rest are being put in order."],
         "dealsLeft": {
           "by": 0,
@@ -57,7 +57,7 @@
         "howTo": ["拖曳一張牌，或點一下牌再點它要去的位置。連點兩下一張牌，可以把它送回收牌堆。", "Drag a card, or tap it and then where it goes. Tap a card twice to send it home."],
         "picked": ["現在點它要去的位置，或再點它一下把它放回去。", "Now tap where it goes, or tap it again to put it back."],
         "cannot": ["那張牌不能放在那裡。", "That card cannot go there."],
-        "stuck": ["沒有可走的步了：牌堆用完了，沒有任何一張牌能去任何地方。重新發牌就能繼續玩。", "No move is left: the stock is spent and no card can go anywhere. Deal again to play on."],
+        "stuck": ["牌堆已用完，也沒有牌可移。請重新發牌。", "The stock is exhausted and no cards can move. Redeal."],
         "finishing": ["所有牌都正面朝上了：剩下的正在送回收牌堆。", "Every card is face up: the rest are going home."],
         "passesLeft": {
           "by": 0,
@@ -72,12 +72,12 @@
       "solitaireOptions": {
         "deals": {
           "winnable": {
-            "label": ["可贏牌局", "Winnable deals"],
-            "says": ["每一副牌都已經被我們的解題程式贏過，所以一定能贏。", "Every deal has already been won by our solver, so it can be won."]
+            "label": ["有解牌局", "Solvable deals."],
+            "says": ["每局都由程式求解過，保證有解。", "Each deal has been solved by the program and is guaranteed solvable."]
           },
           "any": {
             "label": ["任意牌局", "Any deal"],
-            "says": ["洗牌後自然落下的樣子，就像真正的一副牌：有些牌局是贏不了的。", "The shuffle as it falls, as with a real deck: some deals cannot be won."]
+            "says": ["像用實體牌一樣隨機洗牌，有些牌局可能無解。", "The deck is shuffled at random as it would be with physical cards. Some deals may be unsolvable."]
           }
         },
         "scores": {

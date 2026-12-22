@@ -14,7 +14,7 @@
       },
       "kumimojiShots": {
         "build": {
-          "alt": ["Ein Handy, auf dem ein englisches Spiel läuft: BLADE waagerecht über den Holztisch und BEND abwärts von seinem B, mit W, B und B noch in der Hand, und Ziehen wartet, bis sie gelegt sind.", "A phone playing an English game: BLADE across the wooden table and BEND down from its B, with W, B and B left in the hand and Draw waiting until they are laid."],
+          "alt": ["Eine englische Partie auf dem Handy. BLADE liegt waagerecht, BEND geht vom gemeinsamen B nach unten. W, B und B sind noch auf der Hand. Erst wenn diese Plättchen liegen, ist „Ziehen“ möglich.", "An English game on a phone. BLADE lies horizontally and BEND goes down from the shared B. W, B and B are still in hand. Drawing is only possible once those tiles are placed."],
           "caption": ["Tippen Sie ein Plättchen an und dann ein Feld. Der Tisch wächst mit dem Kreuzworträtsel.", "Tap a tile, then a square. The table grows with the crossword."]
         },
         "japanese": {
@@ -22,8 +22,8 @@
           "caption": ["Auf Japanisch wird ein Plättchen in jeder Form gespielt, die in seiner Ecke steht. 五 ist ein Joker.", "In Japanese a tile plays as every form in its corner. 五 is wild."]
         },
         "help": {
-          "alt": ["AWAIT waagerecht und AUNT senkrecht auf dem Tisch, und Hilfe hat SOT vorn in die Hand gelegt, was die Zeile unter dem Tisch sagt.", "AWAIT across and AUNT down on the table, and Help has put SOT at the front of the hand, which the line under the table says."],
-          "caption": ["Hilfe buchstabiert ein Wort aus Ihrer Hand. Den Platz dafür zu finden, bleibt Ihre Sache.", "Help spells a word from your hand. Finding its place is still yours."]
+          "alt": ["AWAIT liegt waagerecht und AUNT senkrecht auf dem Tisch. Unten steht, dass die Hilfe SOT vorne auf der Ablage angeordnet hat.", "AWAIT lies horizontally and AUNT vertically on the table. The line below says that Help arranged SOT at the front of the rack."],
+          "caption": ["Die Hilfe ordnet Ihre Plättchen zu einem Wort. Wo es hinpasst, finden Sie selbst heraus.", "Help arranges your tiles into a word. You work out where it fits."]
         },
         "turn": {
           "alt": ["Das Kreuzworträtsel BLADE und BEND mit dem um ein Viertel gedrehten Tisch: BLADE läuft den Bildschirm hinunter und BEND von rechts nach links, jedes Plättchen aufrecht, mit den geöffneten Pfeilen unter Drehen, Pfeile und Einpassen.", "The BLADE and BEND crossword with the table turned a quarter: BLADE runs down the screen and BEND right to left, every tile upright, with the arrows open under Turn, Arrows and Fit."],
@@ -31,16 +31,16 @@
         },
         "wallpaper": {
           "alt": ["Eine Tapete aus zwölf fertigen Kreuzworträtseln, neun englischen und drei japanischen, jedes auf seinem eigenen Holzquadrat mit seinem Tag und seiner Plättchenzahl, unter einer Leiste mit dem Text Kumimoji · 12 Kreuzworträtsel.", "A wallpaper of twelve finished crosswords, nine English and three Japanese, each on its own square of wood with its day and its count of tiles, under a bar reading Kumimoji · 12 crosswords."],
-          "caption": ["Jedes Kreuzworträtsel, das Sie beenden, wird gespeichert, und Ihre Bilanz zeichnet sie als eine Tapete. Diese zwölf hat das Spiel selbst gelegt.", "Every crossword you finish is kept, and your record draws them as one wallpaper. These twelve are ones the game laid out itself."]
+          "caption": ["Ihre fertigen Kreuzworträtsel werden gespeichert. Aus Ihrer Bilanz können Sie ein Hintergrundbild mit allen fertigen Rätseln erstellen. Die zwölf Beispiele hat das Spiel selbst gelegt.", "Your completed crosswords are saved. You can make a wallpaper of all completed puzzles from your record. The game itself laid these twelve examples."]
         }
       },
       "kumimojiWallpaper": {
-        "openLabel": ["Tapete Ihrer Kreuzworträtsel", "Wallpaper of your crosswords"],
-        "heading": ["Kreuzworträtsel-Tapete", "Crossword wallpaper"],
-        "loading": ["Ihre fertigen Kreuzworträtsel werden geladen …", "Fetching your finished crosswords…"],
+        "openLabel": ["Kreuzworträtsel als Hintergrundbild", "Crosswords as wallpaper"],
+        "heading": ["Hintergrundbild Ihrer Kreuzworträtsel", "Wallpaper of your crosswords"],
+        "loading": ["Ihre fertigen Kreuzworträtsel werden geladen…", "Loading your completed crosswords…"],
         "failed": ["Ihre Kreuzworträtsel konnten gerade nicht geladen werden. Schließen Sie das Fenster und versuchen Sie es erneut.", "Your crosswords could not be fetched just now. Close this and try again."],
         "empty": ["Sie haben noch kein Kreuzworträtsel beendet. Jedes, das Sie beenden, wird gespeichert, und dieses Bild legt sie alle zusammen aus.", "You have not finished a crossword yet. Every one you finish is kept, and this picture lays them all out together."],
-        "emptyLink": ["Bauen Sie Ihr erstes →", "Build your first →"],
+        "emptyLink": ["Erstes Rätsel spielen →", "Play your first puzzle →"],
         "name": {
           "by": 1,
           "is": {

@@ -3,9 +3,9 @@
     "dropFour": {
       "label": ["四連落子", "Drop Four"],
       "tagline": ["棋子會落到所在直行的底部。連成四子就獲勝。", "Stones fall to the bottom of their column. Four in a row wins."],
-      "origin": ["我們對直立式四連棋的版本，棋盤下面是磁鐵，而不是框架。", "Our version of the upright four-in-a-row game, with a magnet under the board instead of a frame."],
+      "origin": ["這是我們自製的直立式四連棋玩法，改用棋盤下方的磁鐵來模擬落子，不用直立框架。", "Our own take on vertical four-in-a-row, using magnets below the board to simulate drops instead of an upright frame."],
       "rules": [
-        ["下在一條直行的任何位置，棋子都會滑到那一行最低的空點，就像棋盤是直立的、棋子帶有磁性。", "Play anywhere in a column and the stone slides to the lowest empty point in it, as if the board were upright and the stones magnetic."],
+        ["選一條直行落子，不論點在那一行的哪裡，棋子都會滑到最低的空位，就像棋盤直立或棋子被磁鐵吸住一樣。", "Choose a column. Wherever you tap in that column, the piece slides to the lowest open spot, as if the board stood upright or the piece were pulled by a magnet."],
         ["朝任何方向連成四子就獲勝。", "Four in a row, in any direction, wins."],
         ["棋盤下滿而沒有四連，是和局。", "A full board with no four is a draw."],
         ["任何一種顏色都可以先下。", "Either colour may open."]
@@ -30,7 +30,7 @@
       "tagline": ["有一格是死格：沒有棋子能落在上面，連線也不能穿過它。", "One square is dead: nothing can land on it or count through it."],
       "origin": ["我們對死格四連棋變體的版本。", "Our version of the dead-square four-in-a-row variant."],
       "rules": [
-        ["棋子會落到所在直行的底部。", "Stones fall to the bottom of their column."],
+        ["棋子會滑到該直行最底下的空位。", "The piece slides to the lowest open spot in its column."],
         ["有一格在遊戲開始時隨機選出，是一個洞。沒有任何棋子能停在上面，落下的棋子會掉過它，也沒有連線穿過它。", "One square, chosen at random when the game starts, is a hole. Nothing can rest on it, a falling stone drops past it, and no line runs through it."],
         ["連成四子就獲勝。", "Four in a row wins."]
       ],
@@ -42,8 +42,8 @@
       "tagline": ["熱點同時算作任一種顏色，洞則什麼都不算。", "A hotspot counts as either colour, and a hole counts as nothing."],
       "origin": ["我們對雙重麻煩四連棋變體的版本。", "Our version of the double-trouble four-in-a-row variant."],
       "rules": [
-        ["棋子會落到所在直行的底部。", "Stones fall to the bottom of their column."],
-        ["有一個隨機的格子是熱點：它是正在計算的那種顏色的棋子，所以它可以成為你的連線，也可以成為對手的連線的一部分。", "One random square is a hotspot: it is a stone of whichever colour is counting, so it can be part of your line or your opponent's."],
+        ["棋子會滑到該直行最底下的空位。", "The piece slides to the lowest open spot in its column."],
+        ["棋盤會隨機出現一個熱點，不論是你還是對手，都可以把熱點當成己方的一顆棋子來連線。", "The board has one random hot spot. Either player can count it as one of their own pieces when making a line."],
         ["有一個隨機的格子是洞，沒有任何棋子能落在上面。", "One random square is a hole that nothing can land on."],
         ["連成四子就獲勝，熱點也算在內。一顆棋子只算自己顏色的，所以落在對手連線缺口上的棋子，可以擋住那條線。", "Four in a row wins, the hotspot counting. A stone only ever counts for its own colour, so one dropped into the gap of your opponent's line blocks it."]
       ],
@@ -55,7 +55,7 @@
       "tagline": ["最底下一排填滿就會消失，所有棋子下降一排。", "A full bottom row vanishes and everything drops a row."],
       "origin": ["我們對清除整排四連棋變體的版本，借用了落下方塊遊戲的規則。", "Our version of the row-clearing four-in-a-row variant, borrowing the falling-block game's rule."],
       "rules": [
-        ["棋子會落到所在直行的底部。", "Stones fall to the bottom of their column."],
+        ["棋子會滑到該直行最底下的空位。", "The piece slides to the lowest open spot in its column."],
         ["最底下一排填滿時，它就會消失，上面的每顆棋子都下降一排。遊戲繼續進行。", "When the bottom row fills, it disappears and every stone above it drops one row. The game goes on."],
         ["連成四子就獲勝，填滿那一排的棋子所連成的四連，會在那一排被清除之前就獲勝。", "Four in a row wins, and a four made by the stone that fills the row wins before the row clears."]
       ],
@@ -67,7 +67,7 @@
       "tagline": ["連成四子就輸。要逼你的對手去連。", "Making four loses. Force your opponent into it."],
       "origin": ["我們對送子四連棋變體的版本。", "Our version of the giveaway four-in-a-row variant."],
       "rules": [
-        ["棋子會落到所在直行的底部。", "Stones fall to the bottom of their column."],
+        ["棋子會滑到該直行最底下的空位。", "The piece slides to the lowest open spot in its column."],
         ["連成四子的玩家就輸。", "A player who makes four in a row loses."],
         ["只要還有其他直行有空位，你就不能直接下在對手最後一顆棋子的正上方。", "You may not play directly on top of your opponent's last stone while any other column has room."],
         ["如果棋盤下滿而沒有四連，先下的玩家獲勝。", "If the board fills with no four, the player who opened wins."]
@@ -80,7 +80,7 @@
       "tagline": ["兩個格子相連：一條線進入其中一個，會從另一個出來。", "Two squares are joined: a line entering one comes out of the other."],
       "origin": ["我們對蟲洞四連棋變體的版本。", "Our version of the wormhole four-in-a-row variant."],
       "rules": [
-        ["棋子會落到所在直行的底部。", "Stones fall to the bottom of their column."],
+        ["棋子會滑到該直行最底下的空位。", "The piece slides to the lowest open spot in its column."],
         ["有兩個隨機的格子是蟲洞的兩個洞口。沒有任何棋子能落在上面，一條線碰到其中一個，就會從另一個洞口之後的格子繼續。洞口本身不算。", "Two random squares are the mouths of a wormhole. Nothing can land on them, and a line that runs into one continues from the square beyond the other. The mouths themselves do not count."],
         ["連成四子就獲勝，不論有沒有穿過蟲洞。", "Four in a row wins, through the wormhole or not."]
       ],

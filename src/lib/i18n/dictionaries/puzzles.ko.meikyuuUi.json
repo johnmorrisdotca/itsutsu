@@ -7,10 +7,10 @@
             "says": ["정사각형 칸이 열과 행으로 놓여 있어요.", "Square cells, in columns and rows."]
           },
           "hex": {
-            "says": ["육각형 칸이고, 칸마다 이웃이 여섯이에요. 한 행씩 걸러 어긋나 있어요.", "Hexagonal cells, six neighbours each, every other row shifted."]
+            "says": ["육각형 칸을 한 행씩 어긋나게 배열했어요. 안쪽 칸마다 육각형 여섯 개가 맞닿아요.", "Hexagonal cells are offset every other row. Each interior cell touches six hexagons."]
           },
           "triangle": {
-            "says": ["위와 아래를 번갈아 가리키는 삼각형 칸이고, 칸마다 이웃이 셋이에요.", "Triangular cells pointing up and down in turn, three neighbours each."]
+            "says": ["삼각형 칸은 위와 아래를 번갈아 향해요. 안쪽 칸은 세 변마다 이웃한 칸이 하나씩 있어요.", "Triangular cells point up and down alternately. Each interior cell has one neighbor along each of its three sides."]
           },
           "circle": {
             "says": ["가운데 칸을 둘러싼 고리 모양이고, 바깥 고리일수록 안쪽 고리보다 칸이 많아요.", "Rings round a middle cell, the outer rings with more cells than the inner."]
@@ -140,7 +140,7 @@
           },
           "colossal": {
             "label": ["거대", "Colossal"],
-            "says": ["칸이 약 4000개로 가장 어려워요. 4번 확대해야 칸 하나가 손가락 너비가 되니, 확대한 채로 이리저리 움직이며 하세요.", "About four thousand cells, the hardest there are: a cell is a finger wide only when you zoom in four times, so play it zoomed in and move about it."]
+            "says": ["칸이 약 4,000개로 가장 어려워요. 약 네 배로 확대하면 한 칸이 손가락 너비 정도가 돼요. 확대 상태에서 화면을 옮겨 가며 풀어 보세요.", "With about 4,000 cells, this is the hardest. Zoom to about four times the size for cells about a finger wide. Pan as you solve while zoomed in."]
           }
         },
         "turn": {
@@ -233,7 +233,7 @@
           "lessTall": ["← 더 작게, {0}부터", "← Smaller, from {0}"]
         },
         "copy": {
-          "levelsNote": ["레벨은 모두에게 같은 미로이고, 크기마다 쉬운 것부터 어려운 것 순으로 256개의 레벨이 있어요. 거대한 것은 각각 128개, 입체는 크기마다 64개예요. 아무거나 고를 수 있고, 시작을 누르면 아직 풀지 않은 첫 레벨을 해요. 레벨에는 힌트도 시계도 없어서, 거기서 낸 시간은 누구와도 비교할 수 있어요.", "A level is a maze, the same for everybody, and each size has 256 levels in order from easy to hard (128 for each colossal one, 64 for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "levelsNote": ["모두가 같은 미로를 풀어요. 크기별로 쉬운 것부터 어려운 것까지 256개 레벨이 있고, 거대 미로는 각각 128개, 입체 미로는 크기마다 64개예요. 원하는 레벨을 고르거나 ‘시작’을 눌러 아직 풀지 않은 첫 레벨을 열 수 있어요. 힌트나 시간 제한이 없어서 누구와든 기록을 비교할 수 있어요.", "Everyone solves the same mazes. There are 256 levels per size in order of difficulty, 128 for each colossal maze, and 64 per solid size. Choose any level or press Start to open the first unsolved one. There are no hints or time limit, so records are comparable."],
           "levelsLine": ["네 가지 크기(작게, 보통, 크게, 아주 크게) 각각에 256개 레벨, 휴대폰을 세워 들고 하는 세로로 긴 여섯 가지 크기 각각에 256개 레벨(크기마다 쉬운 것부터 어려운 것 순), 칸이 약 만 개인 거대한 두 가지에 각각 128개, 돌려 가며 하는 입체 열여덟 가지의 다섯 가지 크기 각각에 64개예요.", "256 levels in each of four sizes (small, medium, large, huge) and in each of six tall ones for a phone held upright, each size easy to hard, 128 in each of two colossal ones of about ten thousand cells, and 64 in each of five sizes of eighteen solids to turn."],
           "howTo": ["시작점을 누르고 끌어 보세요. 선은 복도를 따라가고, 되돌려 그리면 짧아져요. 통로를 막으려면 돌을 누르고 선 옆의 칸을 탭하거나, 손가락으로 그 칸을 누르고 있으세요.", "Press the start dot and drag. The line follows the corridors, and drawing back shortens it. To shut a passage, press Stone and tap a cell beside your line, or hold a finger on it."],
           "status": {

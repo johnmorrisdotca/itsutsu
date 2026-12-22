@@ -10,6 +10,6 @@
     "cubemethod.watching": { "text": "Regardez les mouvements un à un. Mettez en pause pour regarder de plus près, reculez puis avancez pour en revoir un, ou faites glisser la barre pour sauter. Tournez le cube vous-même pour continuer à la main à partir de là.", "back": "Watch the turns one at a time. Pause to look closer, step back and on to go over one again, or drag the bar to jump. Turn the cube yourself to carry on by hand from there.", "review": { "by": "agent", "on": "2026-12-15" } },
     "cubemethod.lessonEnd": { "text": "Terminé : cette étape est finie, et le cube est comme il doit être. Revoyez un mouvement, rejouez-la depuis le début, ou tournez le cube vous-même.", "back": "Done: that step is finished, and the cube is as it should be. Go back over any turn, replay it from the start, or turn the cube yourself.", "review": { "by": "agent", "on": "2026-12-15" } },
     "cubemethod.hideTurns": { "text": "Masquer les mouvements", "back": "Hide the turns", "review": { "by": "agent", "on": "2026-12-15" } },
-    "cubemethod.makeTurn": { "text": "Faire ce mouvement pour moi", "back": "Turn this one for me", "review": { "by": "agent", "on": "2026-12-15" } }
+    "cubemethod.makeTurn": { "text": "Faire ce mouvement", "back": "Make this move", "review": { "by": "agent", "on": "2026-12-15" } }
   }
 }

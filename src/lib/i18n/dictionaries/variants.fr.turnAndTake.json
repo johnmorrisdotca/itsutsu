@@ -2,11 +2,11 @@
   "variants": {
     "reversi": {
       "label": ["Reversi", "Reversi"],
-      "tagline": ["Encadrez une suite de disques de l’autre couleur et elle se retourne. Le plus grand nombre de disques à la fin gagne.", "Bracket a run of the other colour and it turns. Most discs at the end wins."],
+      "tagline": ["Encadrez une rangée de disques adverses pour les retourner. À la fin, le camp qui a le plus de disques gagne.", "Bracket a line of opposing discs to flip them. At the end, the side with the most discs wins."],
       "origin": ["Le jeu de retournement tel que le monde le joue aujourd’hui : le centre fixe, la passe forcée, le décompte. Le Japon a fixé les règles en 1973.", "The flipping game as the world plays it now: the fixed centre, the forced pass, the count. Japan set the rules down in 1973."],
       "rules": [
         ["Le centre commence avec deux disques de chaque couleur sur les diagonales.", "The centre starts with two discs of each colour on the diagonals."],
-        ["Un disque ne se pose que là où il encadre un ou plusieurs disques de l’autre couleur dans une suite en ligne droite, avec l’un des vôtres à l’autre bout. Chaque suite encadrée se retourne.", "A disc goes only where it brackets one or more of the other colour in a straight run, with one of your own at the far end. Every bracketed run turns."],
+        ["Vous devez poser votre disque à une extrémité d’une rangée continue de disques adverses, avec un de vos disques déjà en place à l’autre extrémité. Retournez toutes les rangées encadrées par ce coup.", "You must place your disc at one end of an unbroken line of opposing discs, with one of your discs already at the other end. Flip every line bracketed by this move."],
         ["Une couleur qui n’a aucun coup passe; le tour reste à l’autre couleur jusqu’à ce que les deux soient bloquées.", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
         ["Quand aucune des deux ne peut jouer, on compte les disques. Le plus grand nombre gagne; l’égalité est une partie nulle.", "When neither can move, the discs are counted. More wins; equal is a draw."]
       ],
@@ -15,7 +15,7 @@
     },
     "classicReversi": {
       "label": ["Reversi classique", "Classic Reversi"],
-      "tagline": ["La règle des années 1880 : les joueurs posent eux-mêmes les quatre premiers disques. Tout jeu de retournement d’ici peut être installé de l’une ou l’autre façon.", "The 1880s rule: the players lay the first four discs themselves. Any flipping game here can be set up either way."],
+      "tagline": ["Comme dans les années 1880, les joueurs posent eux-mêmes les quatre premiers disques. Vous pouvez choisir cette disposition de départ ou la position fixe dans tous nos jeux de retournement.", "As in the 1880s, players place the first four discs themselves. You can choose this opening setup or the fixed position in all our flipping games."],
       "origin": ["Le jeu de salon anglais d’avant l’ouverture fixe : les quatre disques du centre étaient posés par les joueurs, à tour de rôle, de sorte que deux ouvertures étaient possibles.", "The English parlour game before the fixed opening: the centre four were placed by the players, in turn, so two openings were possible."],
       "rules": [
         ["Le plateau commence vide. Les quatre premiers disques sont posés dans les quatre cases du centre, un par tour, sans rien retourner.", "The board starts empty. The first four discs are laid in the centre four squares, one a turn, without turning anything."],
@@ -55,7 +55,7 @@
     },
     "grandReversi": {
       "label": ["Grand Reversi", "Grand Reversi"],
-      "tagline": ["Le jeu de retournement sur un plateau de 10×10 : une partie plus longue, avec plus de milieu à se disputer avant que quiconque n’atteigne un bord.", "The flipping game on a 10×10 board: a longer game, with more middle to fight over before anyone reaches an edge."],
+      "tagline": ["Sur un plateau de 10 × 10, la partie dure plus longtemps et la bataille pour le centre occupe davantage de coups avant d’atteindre les bords.", "On a 10 × 10 board, the game lasts longer and the struggle for the centre takes more moves before reaching the edges."],
       "origin": ["Le grand plateau que les sites de jeu par correspondance gardaient à côté du plateau habituel — ItsYourTurn l’appelait Flipversi 10×10. Les mêmes règles, trente-six cases de plus, et des coins plus éloignés de tout.", "The big board the play-by-mail sites kept beside the usual one — ItsYourTurn called it Flipversi 10×10. The same rules, thirty-six more squares, and the corners farther from everything."],
       "rules": [
         ["Le centre commence avec deux disques de chaque couleur sur les diagonales, comme sur le petit plateau.", "The centre starts with two discs of each colour on the diagonals, as on the small board."],
@@ -68,12 +68,12 @@
     },
     "honeycomb": {
       "label": ["Nid d’abeilles", "Honeycomb"],
-      "tagline": ["Le Reversi sur un hexagone d’hexagones : six façons d’encadrer une suite, six coins qui ne se retournent jamais.", "Reversi on a hexagon of hexagons: six ways to bracket a run, six corners that never turn."],
+      "tagline": ["Le Reversi sur un plateau hexagonal : encadrez les disques dans six directions. Les six coins ne peuvent jamais être retournés.", "Reversi on a hexagonal board: bracket discs in six directions. The six corners can never be flipped."],
       "origin": ["Le jeu de retournement transporté sur le réseau hexagonal, comme l’ont fait les sites de jeu par correspondance sous le nom d’Hexversi. Chaque case en touche six autres au lieu de huit, le centre est scellé, et les six disques qui l’entourent sont le point de départ du jeu. Notre propre plateau, dessiné comme un nid d’abeilles plutôt que comme une grille grise.", "The flipping game moved onto the hexagon lattice, as the play-by-mail sites did under the name Hexversi. Every cell touches six others instead of eight, the centre is sealed, and the six discs round it are where the game begins. Our own board, drawn as a honeycomb rather than a grey grid."],
       "rules": [
         ["La case centrale est scellée. Les six cases qui l’entourent commencent avec trois disques de chaque couleur, en alternance autour de l’anneau.", "The centre cell is sealed. The six cells round it start with three discs of each colour, alternating round the ring."],
-        ["Un disque ne se pose que là où il encadre un ou plusieurs disques de l’autre couleur dans une suite en ligne droite selon l’une des six directions du réseau, avec l’un des vôtres à l’autre bout. Chaque suite encadrée se retourne.", "A disc goes only where it brackets one or more of the other colour in a straight run along one of the six lattice directions, with one of your own at the far end. Every bracketed run turns."],
-        ["Une couleur qui n’a aucun coup passe; le tour reste à l’autre couleur jusqu’à ce que les deux soient bloquées.", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
+        ["Vous devez poser votre disque à l’extrémité d’une rangée continue de disques adverses, avec un de vos disques déjà en place à l’autre extrémité. Retournez toutes les rangées encadrées dans les six directions du plateau.", "You must place your disc at the end of an unbroken line of opposing discs, with one of your discs already at the other end. Flip all lines bracketed in the board’s six directions."],
+        ["Si vous n’avez aucun coup permis, passez. L’autre camp rejoue tant qu’il a un coup possible.", "If you have no legal move, pass. The other side plays again as long as it has a legal move."],
         ["Quand aucune des deux ne peut jouer, on compte les disques. Le plus grand nombre gagne; l’égalité est une partie nulle.", "When neither can move, the discs are counted. More wins; equal is a draw."]
       ],
       "board": ["Quatre hexagones, tous avec le centre scellé : 91 cases à six par côté, qui est le plateau sur lequel se joue l’Hexversi; 37 à quatre pour une partie rapide; 61 à cinq; et 127 à sept, qui dure environ une fois et demie plus longtemps que le 91. Les six coins ne peuvent plus être retournés une fois pris, ce qui fait l’essentiel de la stratégie, comme sur le plateau carré.", "Four hexagons, all with the centre sealed: 91 cells at six a side, which is the board Hexversi is played on; 37 at four for a quick game; 61 at five; and 127 at seven, which runs about half as long again as the 91. The six corners cannot be turned once taken, which is most of the strategy, as on the square."],
@@ -85,22 +85,22 @@
       "origin": ["Le jeu de capture japonais, et l’ancêtre des jeux de capture en boîte vendus en Occident.", "The Japanese capture game, and the ancestor of the boxed capture games sold in the West."],
       "rules": [
         ["Les joueurs posent tour à tour une pierre.", "Players take turns placing one stone."],
-        ["Encadrez exactement deux pierres adverses alignées, avec une de vos pierres à chaque bout, et la paire est capturée et retirée. Seule la pierre qui ferme le piège capture — entrer dans une position encadrée est sans danger.", "Flank exactly two enemy stones in a line, with your own stone at each end, and the pair is captured and removed. Only the stone that closes the trap captures — moving into a flanked position is safe."],
+        ["Posez une pierre pour encadrer exactement deux pierres adverses, avec une de vos pierres à chaque bout. Retirez alors les deux pierres. Une paire posée entre deux pierres adverses n’est pas capturée sur ce coup.", "Place a stone to bracket exactly two opposing stones, with one of your stones at either end. Then remove both stones. A pair placed between two opposing stones is not captured on that move."],
         ["Cinq pierres alignées ou plus gagnent. Capturer cinq paires fait aussi gagner.", "Five or more in a row wins. Capturing five pairs also wins."],
-        ["Les points capturés sont de nouveau libres, de sorte qu’une ligne brisée peut être rebâtie et qu’un cinq peut être empêché en en retirant d’abord une pierre.", "Captured points are open again, so a broken line can be rebuilt and a five can be prevented by taking a stone out of it first."]
+        ["Les intersections libérées par une capture redeviennent jouables. Vous pouvez y rebâtir une ligne brisée, ou empêcher un alignement de cinq en capturant d’abord une de ses pierres.", "Intersections freed by a capture can be played again. You can rebuild a broken line there, or prevent a five by capturing one of its stones first."]
       ],
-      "board": ["Traditionnellement sur un plateau de Go de 19×19. Associez-le à l’ouverture Pro pour la forme de tournoi.", "Traditionally a 19×19 Go board. Pair it with the Pro opening for the tournament form."],
+      "board": ["Le jeu se joue traditionnellement sur un plateau de go de 19 × 19. Choisissez l’ouverture Pro pour jouer selon la formule de tournoi.", "The game is traditionally played on a 19 × 19 go board. Choose the Pro opening for tournament play."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "sannuki": {
       "label": ["Sannuki-renju", "Sannuki-renju"],
       "tagline": ["Le jeu de capture où un encadrement prend une paire ou un triplet. Quinze pierres capturées gagnent.", "The capture game where a flank takes a pair or a triple. Fifteen stones win."],
-      "origin": ["Notre nom pour la forme à trois retraits du jeu de capture, jouée en Occident comme variante de tournoi depuis les années 1980.", "Our name for the three-removal form of the capture game, played in the West as a tournament variant since the 1980s."],
+      "origin": ["Notre nom pour la variante qui permet de capturer des trios aussi bien que des paires, jouée en tournoi en Occident depuis les années 1980.", "Our name for the variant that lets players capture triplets as well as pairs, played in Western tournaments since the 1980s."],
       "rules": [
         ["Les joueurs posent tour à tour une pierre.", "Players take turns placing one stone."],
         ["Encadrez exactement deux ou exactement trois pierres adverses alignées, avec une de vos pierres à chaque bout, et elles sont capturées. Seule la pierre qui ferme l’encadrement capture.", "Flank exactly two or exactly three enemy stones in a line, with your own stone at each end, and they are captured. Only the closing stone captures."],
         ["Cinq pierres alignées ou plus gagnent. Capturer quinze pierres fait aussi gagner.", "Five or more in a row wins. Capturing fifteen stones also wins."],
-        ["Un quatre peut être brisé en capturant une de ses pierres, et un point capturé est de nouveau libre.", "A four can be broken by capturing out of it, and a captured point is open again."]
+        ["Une capture peut briser un alignement de quatre. Les intersections occupées par les pierres retirées redeviennent libres.", "A capture can break a line of four. The intersections occupied by the removed stones are free again."]
       ],
       "board": ["19×19 traditionnellement; 15×15 pour une partie plus courte.", "19×19 traditionally; 15×15 for a shorter game."],
       "review": { "by": "agent", "on": "2026-12-15" }

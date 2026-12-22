@@ -2,7 +2,7 @@
   "phrases": {
     "inbox.title": { "text": "Posteingang", "back": "Inbox", "review": { "by": "agent", "on": "2026-12-15" } },
     "inbox.lead": { "text": "Was in Ihren Partien passiert ist, während Sie weg waren — dreißig Tage lang aufbewahrt.", "back": "What happened in your games while you were away — kept for thirty days.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "inbox.empty": { "text": "Noch nichts. Hier erscheint es, wenn eine Ihrer Partien endet, jemand Sie zu einer Partie oder einem Rennen herausfordert oder Ihre Anfrage beantwortet, sich jemand auf einen von Ihnen ausgeschriebenen Platz setzt, zu einem Zug eine Notiz kommt oder jemand Ihnen schreibt.", "back": "Nothing yet. When a game of yours ends, somebody asks you for a game or a race or answers yours, somebody sits at a seat you posted, a note comes with a move, or somebody writes to you, it is here.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "inbox.empty": { "text": "Ihr Posteingang ist leer. Hier erfahren Sie, wenn eine Partie endet, wenn jemand Sie zu einer Partie oder einem Rennen herausfordert oder auf Ihr Angebot antwortet, wenn ein freier Platz besetzt wird oder wenn Sie eine Nachricht oder Zugnotiz erhalten.", "back": "Your inbox is empty. Here you find out when a game ends, someone challenges you to a game or race or answers your offer, an open seat is taken, or you receive a message or note with a move.", "review": { "by": "agent", "on": "2026-12-15" } },
     "inbox.unread": { "text": "{count} neu in Ihrem Posteingang", "back": "{count} new in your inbox", "review": { "by": "agent", "on": "2026-12-15" } },
     "inbox.open": { "text": "Partie ansehen", "back": "See the game", "review": { "by": "agent", "on": "2026-12-15" } },
     "inbox.answer": { "text": "Beantworten", "back": "Answer it", "review": { "by": "agent", "on": "2026-12-15" } },
@@ -18,12 +18,12 @@
     "inbox.declined": { "text": "{who} hat Ihre Partie {game} abgelehnt.", "back": "{who} declined your game of {game}.", "review": { "by": "agent", "on": "2026-12-15" } },
     "inbox.withdrawn": { "text": "{who} hat die Partie {game} zurückgezogen.", "back": "{who} took back the game of {game}.", "review": { "by": "agent", "on": "2026-12-15" } },
     "inbox.seatTaken": { "text": "{who} hat den Platz eingenommen, den Sie bei {game} ausgeschrieben haben. Ihre Partie hat begonnen.", "back": "{who} took the seat you posted at {game}. Your game has begun.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "inbox.tableInvite": { "text": "{who} hat Ihnen einen Platz an einem Tisch mit mehreren Geräten gegeben, gespielt wird {game}.", "back": "{who} gave you a seat at a table on several devices, playing {game}.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "inbox.tableInvite": { "text": "{who} hat Sie zu einer Partie {game} an einem Online-Tisch eingeladen.", "back": "{who} invited you to a game of {game} at an online table.", "review": { "by": "agent", "on": "2026-12-15" } },
     "inbox.raceOffer": { "text": "{who} hat Sie zu einem Rennen bei {game} herausgefordert.", "back": "{who} asked you to race at {game}.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "inbox.tableWon": { "text": "Ihr Tisch {game} ist beendet — Sie haben gewonnen.", "back": "Your table of {game} is over — you won.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "inbox.tableShared": { "text": "Ihr Tisch {game} ist beendet — Sie haben den Sieg geteilt.", "back": "Your table of {game} is over — you shared the win.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "inbox.tableLost": { "text": "Ihr Tisch {game} ist beendet — jemand anderes hat gewonnen.", "back": "Your table of {game} is over — somebody else won.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "inbox.tableEnded": { "text": "Ihr Tisch {game} ist beendet — er wurde beendet, und niemand hat gewonnen.", "back": "Your table of {game} is over — it was ended, and nobody won.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "inbox.tableWon": { "text": "Die Partie {game} ist vorbei. Sie haben gewonnen.", "back": "The game of {game} is over. You won.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "inbox.tableShared": { "text": "Die Partie {game} ist vorbei. Sie haben sich den Sieg geteilt.", "back": "The game of {game} is over. You shared the win.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "inbox.tableLost": { "text": "Die Partie {game} ist vorbei. Jemand anderes hat gewonnen.", "back": "The game of {game} is over. Someone else won.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "inbox.tableEnded": { "text": "Die Partie {game} wurde ohne Sieger beendet.", "back": "The game of {game} ended without a winner.", "review": { "by": "agent", "on": "2026-12-15" } },
     "inbox.message": { "text": "{who} hat Ihnen eine Nachricht geschickt: „{text}“", "back": "{who} sent you a message: “{text}”", "review": { "by": "agent", "on": "2026-12-15" } },
     "inbox.note": { "text": "{who} hat Ihnen in Ihrer Partie {game} geschrieben: „{text}“", "back": "{who} wrote to you in your game of {game}: “{text}”", "review": { "by": "agent", "on": "2026-12-15" } }
   }

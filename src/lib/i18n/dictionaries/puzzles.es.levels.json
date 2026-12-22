@@ -4,11 +4,11 @@
       "levelDisplay": {
         "easy": {
             "label": ["Fácil", "Easy"],
-          "blurb": ["Cada paso se encuentra con solo mirar; no hay que probar nada.", "Every step can be found by looking; nothing has to be tried."]
+          "blurb": ["Puede deducir cada paso sin hacer pruebas.", "You can deduce each step without trying things out."]
         },
         "medium": {
             "label": ["Medio", "Medium"],
-          "blurb": ["Mirando se llega casi hasta el final; en algún punto hay que probar una cosa y ver qué pasa.", "Looking gets you most of the way; somewhere you have to try one thing and see."]
+          "blurb": ["Puede deducir casi todos los pasos. En algún momento tendrá que probar una opción y ver qué pasa.", "You can deduce almost every step. At some point you will have to try an option and see what happens."]
         },
         "hard": {
             "label": ["Difícil", "Hard"],
@@ -23,7 +23,7 @@
         "none": {
             "label": ["Sin reloj", "No clock"],
           "label": ["Sin reloj", "No clock"],
-          "blurb": ["El reloj cuenta hacia arriba y nunca se agota: tómese el tiempo que haga falta.", "The clock counts up and never runs out: take as long as it takes."]
+          "blurb": ["El reloj muestra el tiempo transcurrido. Puede tomarse todo el tiempo que necesite.", "The clock shows elapsed time. You can take all the time you need."]
         },
         "tortoise": {
             "label": ["Tortuga", "Tortoise"],
@@ -71,10 +71,10 @@
           "extra-hard": ["Una lista de palabras más amplia y seis intentos, la cantidad clásica.", "A wider list of words, and six guesses, the classic count."]
         },
         "gomojiKana": {
-          "easy": ["Una de las palabras más comunes, una palabra negra gratuita y siete intentos: ocho filas.", "One of the commonest words, a free black word and seven guesses: eight rows."],
-          "medium": ["Una lista de palabras más amplia, una palabra negra gratuita y seis intentos: siete filas.", "A wider list of words, a free black word and six guesses: seven rows."],
-          "hard": ["Una lista de palabras más amplia, seis intentos y ninguna palabra gratuita.", "A wider list of words, six guesses and no free word."],
-          "extra-hard": ["Una lista de palabras más amplia, seis intentos y ninguna palabra gratuita.", "A wider list of words, six guesses and no free word."]
+          "easy": ["Una de las palabras más comunes, una palabra negra que no cuenta como intento y siete intentos: ocho filas.", "One of the most common words, one black word that does not count as a guess, and seven guesses: eight rows."],
+          "medium": ["Una lista de palabras más amplia, una palabra negra que no cuenta como intento y seis intentos: siete filas.", "A wider word list, one black word that does not count as a guess, and six guesses: seven rows."],
+          "hard": ["Una lista de palabras más amplia y seis intentos, sin una palabra negra de ayuda.", "A wider word list and six guesses, with no black word as a hint."],
+          "extra-hard": ["Una lista de palabras más amplia y seis intentos, sin una palabra negra de ayuda.", "A wider word list and six guesses, with no black word as a hint."]
         },
         "gomojiPop": {
           "easy": ["Una palabra de la lista pop con su categoría a la vista y ocho intentos para encontrarla.", "A word from the pop list with its category shown, and eight guesses to find it in."],
@@ -346,13 +346,13 @@
       },
       "jiraiGridDisplay": {
         "square": {
-          "blurb": ["El recuento clásico: cada casilla cuenta las minas de las ocho casillas que la rodean, esquinas incluidas.", "The classic count: every square counts the mines in the eight squares round it, corners included."]
+          "blurb": ["Recuento clásico: cada casilla indica cuántas minas hay en las ocho casillas vecinas, incluidas las diagonales.", "Classic count: each square shows how many mines are in the eight neighboring squares, including diagonals."]
         },
         "orthogonal": {
-          "blurb": ["Cada casilla cuenta solo las cuatro contiguas: arriba, abajo, a la izquierda y a la derecha.", "Every square counts only the four beside it: above, below, left and right."]
+          "blurb": ["Cada casilla indica cuántas minas hay en las cuatro casillas que comparten un lado con ella: arriba, abajo, a la izquierda y a la derecha.", "Each square shows how many mines are in the four squares sharing a side with it: above, below, left and right."]
         },
         "hex": {
-          "blurb": ["Las casillas son hexágonos, y cada una cuenta los seis que la tocan.", "The squares are hexagons, and each counts the six that touch it."]
+          "blurb": ["Cada casilla hexagonal indica cuántas minas hay en las seis casillas que la rodean.", "Each hexagonal cell shows how many mines are in the six cells around it."]
         },
         "wrap": {
           "blurb": ["Los bordes se unen: el borde izquierdo enlaza con el derecho y el superior con el inferior, de modo que ninguna casilla queda en el borde.", "The edges join: the left edge meets the right and the top meets the bottom, so no square is on the edge."]

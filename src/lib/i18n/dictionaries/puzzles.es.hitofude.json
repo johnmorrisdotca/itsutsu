@@ -3,7 +3,7 @@
     "copy": {
       "hitofude": {
         "label": ["Hitofude", "Hitofude"],
-        "tagline": ["Dibuje una sola línea que pase por todas las casillas, pasando por los números en orden.", "Draw one line through every square, passing the numbers in order."],
+        "tagline": ["Dibuje una sola línea que recorra todas las casillas y pase por los números en orden.", "Draw one line that goes through all the squares and passes through the numbers in order."],
         "inspiredBy": ["el puzle de camino numerado de una sola línea", "the one-line number path puzzle"],
         "origin": ["Un recorrido que visita cada punto de un tablero exactamente una vez se llama camino hamiltoniano, por el matemático irlandés William Rowan Hamilton, que hizo un juego con uno en 1857. Dibujado sobre una cuadrícula con sus paradas numeradas, se ha convertido en un puzle del día muy querido. 一筆 significa una pincelada: la línea no se levanta nunca. Los tableros de aquí los crea nuestro propio código, uno nuevo con cada semilla.", "A route that visits every point of a board exactly once is called a Hamiltonian path, after the Irish mathematician William Rowan Hamilton, who made a game of one in 1857. Drawn through a grid with its stops numbered, it has become a favourite puzzle of the day. 一筆 means one stroke of the brush: the line is never lifted. The boards here are made by our own code, a new one from every seed."],
         "rules": [

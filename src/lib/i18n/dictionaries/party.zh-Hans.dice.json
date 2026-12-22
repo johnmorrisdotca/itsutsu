@@ -3,82 +3,82 @@
     "copy": {
       "pig": {
         "label": ["猪骰子", "Pig"],
-        "tagline": ["只要你敢，就一直掷一个骰子：每个点数都会加到你这一回合的分数上，而掷出1会让你全部归零。", "Throw one die as often as you dare: every number adds to your turn, and a 1 loses it all."],
-        "origin": ["一个比任何人能说出的都古老的胆量游戏。它由John Scarne于1945年在《斯卡恩论骰子》（Scarne on Dice）中首次印刷出版，此后一直是数学课堂的最爱，因为什么时候停手是一个真实的问题，有一个真实的答案。它不属于任何人。", "A game of nerve older than anybody can say. It was first described in print by John Scarne in Scarne on Dice, in 1945, and it has been a favourite of maths classes ever since, because when to stop is a real question with a real answer. Nobody owns it."],
+        "tagline": ["敢的话就继续掷！掷出2到6就给本回合加分，掷出1就丢掉本回合攒下的分。", "Keep rolling if you dare! Roll a 2 through 6 to add to this turn's points, or roll a 1 and lose the points saved up this turn."],
+        "origin": ["这是个由来已久的胆量游戏，最早起源已不可考。John Scarne 在1945年的《Scarne on Dice》中首次以文字记载了它。从那以后，它一直是数学课上的热门游戏，因为「什么时候该停手」是个能算出答案的问题。这个游戏不属于任何人。", "This is a long-standing game of nerve whose earliest origins cannot be traced. John Scarne first documented it in print in Scarne on Dice in 1945. It has been popular in math classes ever since because there is a calculable answer to when you should stop. Nobody owns the game."],
         "rules": [
           ["轮到你时，掷骰子。2到6的任何点数都会加到你这一回合的分数上，然后你选择：再掷一次，或者存分。", "On your turn, throw the die. Any number from 2 to 6 is added to your turn's points, and you choose: throw again, or bank."],
-          ["存分后，你这一回合的分数就永久记入你的得分，由下一位玩家来掷。", "Bank, and your turn's points go on your score for good, and the next player throws."],
-          ["掷出1，你的回合就结束，这一回合的分数全部作废。你之前存下的是安全的。", "Throw a 1, and your turn is over and its points are gone. What you banked earlier is safe."],
+          ["选择存分，就把本回合攒下的分记入总分，轮到下一位玩家掷骰子。", "Choose to bank to add the points accumulated this turn to your total, and the next player rolls."],
+          ["掷出1，回合立即结束，本回合的分数全部作废。之前存下的分数照样保留。", "Roll a 1 and your turn immediately ends, losing all points from that turn. Points banked earlier are kept."],
           ["最先靠存分达到目标分数的人立刻获胜。", "The first to bank their way to the score wins, at once."]
         ],
-        "board": ["50分是快局，100分是通常的游戏。两到八人可以玩，任何座位都可以是机器人。机器人会在达到20分时存分，这是古老的经验法则，除非有人快要获胜了。", "Fifty points is a quick game and a hundred the usual one. Two to eight can play, with a computer in any seat. The computer banks at twenty, the old rule of thumb, unless somebody is close to winning."],
+        "board": ["快局以50分为目标，普通对局以100分为目标。支持两到八人，任意位置都能交给机器人。按老经验，机器人一回合攒到20分就会存分，除非有人快赢了。", "The target is 50 points for a quick game or 100 for a regular game. Supports two to eight players, with bots in any seat. Following the old rule of thumb, bots bank once they accumulate 20 points in a turn, unless someone is close to winning."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "tenThousand": {
         "label": ["一万点", "Ten Thousand"],
-        "tagline": ["六个骰子：把得分的骰子放到一边，然后重掷剩下的，或者在某一次掷出无分之前存下这一回合。", "Six dice: set aside what scores, then throw the rest or bank the turn before a throw scores nothing."],
-        "origin": ["一种没有已知发明者、名字五花八门的民间游戏，哪里有人有六个普通骰子，就在哪里玩，这里以它一直玩到的分数命名。这个游戏不属于任何人。", "A folk game with no known inventor and a great many names, played with six ordinary dice wherever people have them, and named here for the score it has always been played to. Nobody owns the game."],
+        "tagline": ["用六颗骰子玩。先留下能得分的骰子，再决定重掷剩下的，还是趁没掷出零分先存分。", "Play with six dice. Set aside the scoring dice, then decide whether to roll the rest or bank your points before rolling a zero-scoring throw."],
+        "origin": ["这是个民间骰子游戏，各地叫法不一，也没人知道是谁发明的。有六颗普通骰子就能玩。本站用它一贯的目标分数给它命名。这个游戏不属于任何人。", "This is a folk dice game with different names in different places and no known inventor. You can play it with six ordinary dice. This site names it after its traditional target score. Nobody owns the game."],
         "rules": [
           ["轮到你时，掷全部六个骰子。你必须至少留下一个得分的骰子，然后要么重掷剩下的骰子，要么把这一回合已得的分数存下来。", "On your turn throw all six dice. You must set aside at least one die that scores, then either throw the dice left or bank the points your turn has made."],
-          ["一个1得100分，一个5得50分。三个1得1000分，其他数字的三个相同得该数字的一百倍。四个相同得1000分，五个得2000分，六个得3000分。1到6连成一串和三对得1500分，两组三个相同得2500分。", "A 1 scores 100 and a 5 scores 50. Three 1s score 1,000, and three of any other number score a hundred times it. Four of a kind score 1,000, five 2,000 and six 3,000. One to six in a row and three pairs score 1,500, and two sets of three score 2,500."],
+          ["单个1得100分，单个5得50分。三个1得1000分，其他点数掷出三个相同的，得该点数的100倍。四个、五个、六个同点数，分别得1000、2000、3000分。1到6的顺子或三对各得1500分，两组各三颗、组内点数相同的骰子得2500分。", "A single 1 scores 100 and a single 5 scores 50. Three 1s score 1,000, and three of any other number score 100 times that number. Four, five and six of one value score 1,000, 2,000 and 3,000 respectively. A one-to-six straight or three pairs each score 1,500, and two groups of three dice with matching values within each group score 2,500."],
           ["一次掷出没有任何得分的骰子就是爆骰：你的回合结束，这一回合的分数全部作废。只有同一次掷出的骰子才能一起得分。", "A throw with nothing that scores is a bust: your turn is over and its points are gone. Only dice from the same throw can score together."],
-          ["六个全部留下，就是全骰得分：再次掷全部六个，并继续往这一回合的分数里加。", "Set aside all six and you have hot dice: throw all six again, and keep adding to your turn."],
-          ["当有人靠存分达到目标分数时，其他每个人还有一个回合来超过他。总分最高的人获胜，总分相同的人共享胜利。", "When somebody banks their way to the score, everybody else has one more turn to pass them. The highest total wins, and level totals share it."]
+          ["六颗骰子全都留下后，可以把六颗一起重掷，继续给本回合加分。", "After setting aside all six dice, you can roll all six again and keep adding points to this turn."],
+          ["有人存分后达到目标分数，其他玩家各有最后一个回合，可以试着超过他。最终总分最高的人获胜，并列最高的玩家一同获胜。", "Once someone reaches the target by banking, each other player has one last turn to try to pass them. The highest final total wins, and players tied for highest win together."]
         ],
-        "board": ["一万是完整游戏；五千或两千是较短的。两到八人可以玩，任何座位都可以是机器人。没有上场的最低分数要求：任何一次存分都算数。", "Ten thousand is the full game; five thousand or two thousand are shorter. Two to eight can play, with a computer in any seat. There is no least score to get on the board: any bank counts."],
+        "board": ["标准对局以10000分为目标，短局可以选5000分或2000分。支持两到八人，任意位置都能交给机器人。首次存分没有分数门槛，存多少都算。", "The standard game has a target of 10,000, and shorter games can use 5,000 or 2,000. Supports two to eight players, with bots in any seat. There is no minimum for the first bank. Any number of points banked counts."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "liarsDice": {
         "label": ["吹牛骰子", "Liar's Dice"],
-        "tagline": ["每个人的骰子都是隐藏的。对所有骰盅下的点数叫点，或者喊上一次叫点是谎话。", "Everybody's dice are hidden. Bid on what is under all the cups, or call the last bid a lie."],
-        "origin": ["一种虚张声势的游戏，据说是南美洲的古老游戏，在那里叫dudo，意为“我怀疑”。它到底有多古老，没人能证明。凡是有骰子和骰盅的地方，酒吧里和船上都有人玩，它不属于任何人。", "A bluffing game told of as an old one from South America, where it is called dudo, \"I doubt\". How old it really is nobody can show. It has been played in bars and on ships wherever there were dice and cups, and no one owns it."],
+        "tagline": ["每个人的骰子都扣在骰盅里。猜桌上某个点数一共有几颗，或者质疑上一次叫点。", "Everyone's dice are hidden under cups. Bid how many dice on the table show a given number, or challenge the last bid."],
+        "origin": ["这是个靠虚张声势取胜的游戏，据说很早就在南美流传，当地叫 dudo，意思是「我怀疑」。究竟有多古老，谁也说不准。有骰子和骰盅的地方，从酒吧到船上，都有人玩。这个游戏不属于任何人。", "This is a bluffing game said to have been played in South America long ago, where it is called dudo, meaning I doubt. No one can say exactly how old it is. Anywhere with dice and cups, from bars to ships, people have played it. Nobody owns the game."],
         "rules": [
-          ["每个人秘密地掷自己的骰子，只看自己的。1是百搭：它可以算作任何点数，所以没人叫1。", "Everybody throws their dice in secret and looks only at their own. Ones are wild: they count as any number, so nobody bids on them."],
-          ["第一位玩家叫出，在所有人的骰子里，有多少个骰子显示某一个点数：“四个5”表示至少有四个骰子显示5或1。", "The first player bids how many dice, among everybody's, show one number: \"four 5s\" says at least four dice show a 5 or a 1."],
-          ["每位玩家依次叫得更高，要么是任何点数更多的骰子数，要么是更大点数的同样数量。或者喊上一次叫点是谎话。", "Each player in turn bids higher, with more dice of any number, or as many of a higher number. Or they call the last bid a lie."],
-          ["喊出后，每个骰盅都被揭开，骰子被清点。如果叫点不足，叫点的人输掉一个骰子；如果叫点成立，喊的人输一个。然后每个人重新掷，输的人先叫。", "On a call every cup is lifted and the dice are counted. If the bid falls short the bidder loses a die; if it stands the caller does. Then everybody throws again, and the loser opens."],
-          ["输掉最后一个骰子你就出局。最后一位还有骰子的玩家获胜。", "Lose your last die and you are out. The last player with dice wins."]
+          ["大家各自掷骰子，只看自己的点数。1是百搭，可以当成任意点数，叫点时不能叫1。", "Everyone rolls their own dice and only looks at their own results. Ones are wild and count as any number. Players cannot bid on ones."],
+          ["第一位玩家先叫点，猜所有人的骰子里，某个点数至少有几颗。比如叫「四个5」，就是猜至少有四颗骰子掷出了5或1。", "The first player bids how many dice among everyone's dice show a given number at minimum. Bidding four fives, for example, means guessing that at least four dice show a five or a one."],
+          ["轮到你时，可以提高叫点：要么增加骰子数量，点数任选；要么保持数量不变，改叫更大的点数。你也可以质疑上一位玩家的叫点。", "On your turn, raise the bid by bidding more dice of any face value, or the same number of dice at a higher face value. You can also challenge the previous bid."],
+          ["有人质疑时，所有人都揭开骰盅，数一数有多少颗骰子符合叫点。如果实际数量少于所叫的数量，叫点的人失去一颗骰子；否则，质疑的人失去一颗。然后所有人重掷，由刚才输的人先叫。", "When challenged, everyone reveals their dice and counts the matches. If the actual count is below the bid, the bidder loses a die. Otherwise the challenger loses a die. Then everyone rerolls and the loser bids first."],
+          ["失去最后一颗骰子就出局。最后还有骰子的玩家获胜。", "Lose your last die and you are out. The last player with dice wins."]
         ],
-        "board": ["每人五个骰子是通常的游戏，三个是快局。两到八人可以玩，三人或更多最好，机器人可以坐在任何座位上：它只看自己的骰子和桌上有多少个，别的什么都不看。", "Five dice each is the usual game and three a quick one. Two to eight can play, three or more is best, and a computer can take any seat: it reads its own dice and how many are on the table, and nothing else."],
+        "board": ["通常每人用五颗骰子，快局用三颗。支持两到八人，三人以上最好玩。任意位置都能交给机器人，机器人只看自己的点数和全桌的骰子总数。", "Each player usually has five dice, or three in a quick game. Supports two to eight players, and is best with at least three. A bot can take any seat and only sees its own rolls and the total number of dice on the table."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "sayu": {
         "label": ["Sayu", "Sayu"],
-        "tagline": ["掷骰子，把你的筹码传给左边、右边或扔进奖池，直到只剩一位玩家手里还有筹码。", "Throw and pass your counters left, right or into the pot, until one player alone still holds any."],
-        "origin": ["一种适合整桌人玩的游戏，属于骰子把筹码从一只手传到另一只手、没人做任何决定的古老游戏家族。这里的名字是我们自己的，来自日语左右（sayū），意为“左与右”。筹码只是筹码：它们只存在于一局游戏之内，在外面一文不值。", "A game for a whole table, of the old family in which the dice pass counters from hand to hand and nobody decides anything. Its name here is our own, from the Japanese 左右, sayū, \"left and right\". The counters are only counters: they exist inside one game and are worth nothing outside it."],
+        "tagline": ["掷骰子，按点数把筹码传给左右邻座或放进奖池，直到只剩一位玩家还有筹码。", "Roll and follow the results to pass counters to the players on your left or right or put them in the pot, until only one player has any counters left."],
+        "origin": ["这是个适合一桌人玩的老式骰子游戏。筹码怎么传，全由骰子决定。本站的名字取自日语「左右」（sayū）。筹码只在当局有效，离开游戏就没有价值。", "This is an old-style dice game for a whole table. The dice decide how the counters are passed. The site's name comes from the Japanese 左右 (sayū), left and right. Counters count only in the current game and have no value outside it."],
         "rules": [
           ["每个人从相同数量的筹码开始。轮到你时，你手里每有一个筹码就掷一个骰子，最多三个骰子。", "Everybody starts with the same number of counters. On your turn throw one die for each counter you hold, three dice at most."],
-          ["每个骰子送出一个筹码：1送给你左边的玩家，2送给你右边的玩家，3扔进奖池。4、5或6留在你手里。", "Each die sends a counter on: a 1 to the player on your left, a 2 to the player on your right, a 3 into the pot. A 4, 5 or 6 stays with you."],
-          ["手里没有筹码就不用掷，但你并没有出局：邻座还可能传给你一个。", "Hold no counters and you do not throw, but you are not out: a neighbour may yet pass you one."],
-          ["当只有一位玩家手里还有筹码时，这位玩家获胜，奖池也归其所有。", "When only one player still holds counters, they win, and the pot with them."]
+          ["每颗骰子对应一枚筹码。掷出1，给左边的玩家；掷出2，给右边的玩家；掷出3，放进奖池；掷出4、5或6，自己留着。", "Each die corresponds to one counter. Roll 1 and give it to the player on your left, 2 to the player on your right, or 3 into the pot. On a 4, 5 or 6, keep it."],
+          ["手里没筹码就跳过回合。你还没出局，邻座仍有可能传筹码给你。", "If you have no counters, skip your turn. You are still in the game, and a neighbor may pass you a counter."],
+          ["当只剩一位玩家还有筹码，这位玩家就获胜，并拿走奖池里的筹码。", "When only one player has counters left, that player wins and takes the counters in the pot."]
         ],
-        "board": ["每人三个筹码是通常的游戏；两个是快局，五个要玩一阵。两到八人可以玩，人多时最好玩。没有什么需要决定的，所以任何人都可以玩，不论年龄，机器人也可以坐在任何座位上。", "Three counters each is the usual game; two is quick, and five takes a while. Two to eight can play, and it is at its best with a crowd. There is nothing to decide, so anybody can play, whatever their age, and a computer can take any seat."],
+        "board": ["每人三个筹码是标准玩法，两个玩得快，五个会玩得久一些。支持两到八人，人多更好玩。一切由骰子决定，各个年龄的玩家都能玩，也可以让机器人补位。", "Three counters each is standard, two is quick, and five takes longer. Supports two to eight, and is more fun with more players. The dice decide everything, so players of any age can play and bots can fill seats."],
         "review": { "by": "agent", "on": "2026-12-15" }
       }
     },
     "tables": {
       "tableWords": {
         "pig": {
-          "turn": ["顶部的一行说明轮到谁了，以及这一回合到目前为止得了多少分。按“掷骰子”或点按托盘来掷骰子；按“存分”来保留这一回合的分数。桌上列出每个人的得分，以及轮到的玩家冒着风险的分数。", "The line at the top says whose turn it is and what the turn has made so far. Press Roll, or tap the tray, to throw the die; press Bank to keep the turn's points. The table lists everybody's score, and what the player to move has at risk."],
-          "house": ["骰子由游戏用新的随机种子掷出，每一次掷骰都随游戏保存，所以重新加载页面不会掷出新的结果。机器人可以坐在任何座位上，并在浏览器里一次一小下地玩，让桌上的人能看到。在你打开之前，骰子的声音保持关闭。", "The die is thrown by the game from a fresh random seed, and every throw is kept with the game, so a reloaded page throws nothing new. A computer can take any seat and plays in the browser, a moment at a time so the table can watch. The sound of the dice stays off until you turn it on."]
+          "turn": ["顶部显示轮到谁和本回合已攒下的分数。点「掷骰子」或托盘就能掷，点「存分」就能保留本回合的分数。桌上显示每位玩家的总分，以及当前玩家还没存下、可能丢掉的分数。", "The top shows whose turn it is and the points accumulated that turn. Tap Roll or the tray to roll, and tap Bank to keep the turn's points. The table shows each player's total and the current player's unbanked points that could be lost."],
+          "house": ["游戏用新的随机种子掷骰子，每次的结果都会随对局保存，刷新页面也不会改变。机器人可以坐任意位置，在浏览器里一步一步地玩，方便大家看清。骰子音效默认关闭，可以手动打开。", "The game uses a fresh random seed to roll. Each result is saved with the game and stays the same on reload. Bots can take any seat and play step by step in the browser so everyone can follow. Dice sounds are off by default and can be turned on manually."]
         },
         "tenThousand": {
-          "turn": ["顶部的一行说明轮到谁了，以及这一回合到目前为止得了多少分。按“掷骰子”或点按托盘来掷。点按你想留下的骰子，托盘下面的按钮会说明它们得多少分；按“留下”，然后按“掷骰子”重掷剩下的，或按“存分”保留这一回合。不得分的骰子不能和得分的骰子一起选。", "The line at the top says whose turn it is and what the turn has made so far. Press Roll, or tap the tray, to throw. Tap the dice you want to set aside, and the press under the tray says what they score; press Set aside, then Roll to throw what is left or Bank to keep the turn. Dice that score nothing cannot be chosen together with ones that do."],
-          "house": ["骰子由游戏用新的随机种子掷出，每一次掷骰都随游戏保存，所以重新加载页面不会掷出新的结果。机器人可以坐在任何座位上，并在浏览器里一次一小下地玩，让桌上的人能看到。在你打开之前，骰子的声音保持关闭。", "The dice are thrown by the game from a fresh random seed, and every throw is kept with the game, so a reloaded page throws nothing new. A computer can take any seat and plays in the browser, a moment at a time so the table can watch. The sound of the dice stays off until you turn it on."],
+          "turn": ["顶部显示轮到谁和本回合已攒下的分数。点「掷骰子」或托盘来掷骰子，再点你想留下的骰子，托盘下方的按钮会显示它们值多少分。点「留下」后，可以点「掷骰子」重掷剩下的，也可以点「存分」保留本回合的分数。不能把不得分的骰子混在得分骰子里一起选。", "The top shows whose turn it is and the points accumulated that turn. Tap Roll or the tray to roll, then tap the dice you want to keep. The button below the tray shows what they score. After tapping Set aside, tap Roll to reroll the rest or Bank to keep the turn's points. You cannot mix nonscoring dice in with scoring dice when selecting."],
+          "house": ["游戏用新的随机种子掷骰子，每次的结果都会随对局保存，刷新页面也不会改变。机器人可以坐任意位置，在浏览器里一步一步地玩，方便大家看清。骰子音效默认关闭，可以手动打开。", "The game uses a fresh random seed to roll. Each result is saved with the game and stays the same on reload. Bots can take any seat and play step by step in the browser so everyone can follow. Dice sounds are off by default and can be turned on manually."],
           "more": [
-            ["没有上场的最低分数要求，一回合中后来掷出的第二组三个相同也没有额外加分：只有同一次掷出的骰子才能一起得分。", "There is no least score to get on the board, and nothing extra for a second set of three thrown later in the turn: only dice from the same throw score together."]
+            ["首次存分没有分数门槛。同一回合里分两次掷出两组三同号，也没有额外加分，因为只有同一次掷出的骰子才能组合计分。", "There is no minimum for the first bank. Nor is there a bonus for rolling two triples on separate throws in the same turn, because only dice from the same throw can be combined for scoring."]
           ]
         },
         "liarsDice": {
-          "turn": ["你的骰子显示在桌上叫点的下方，别人的看不到。选择数量和点数，然后按“叫点”，或者按“吹牛！”来喊上一次叫点。两个人共用一台设备时，桌面会盖住骰子，并说明该把设备传给谁，只有那位玩家表示是自己时才会显示。喊出之后，每个人的骰子都会显示到下一次叫点为止。", "Your dice are shown under the table's bid, and nobody else's. Choose how many and which number and press Bid, or press Liar! to call the last bid. Between two people at one device the table covers the dice and names who to pass it to, and shows them only once that player says it is them. After a call everybody's dice are shown until the next one."],
-          "house": ["每一次掷骰都由游戏用新的随机种子生成并随游戏保存，所以重新加载页面不会掷出新的结果，并且在显示任何骰子之前会询问是谁拿着设备。机器人可以坐在任何座位上，并在浏览器里根据自己的骰子和桌上的骰子数来玩。", "Every throw is drawn by the game from a fresh random seed and kept with it, so a reloaded page throws nothing new, and asks who is holding the device before it shows any dice. A computer can take any seat, and plays in the browser from its own dice and how many are on the table."],
+          "turn": ["桌面叫点下方只显示你自己的骰子。选好数量和点数后点「叫点」，或点「吹牛！」质疑上一次叫点。两人共用设备时，游戏会先盖住骰子，并提示把设备交给谁。对方确认身份后，才会显示对方的骰子。有人质疑后，所有骰子都会公开，直到下一次叫点。", "Only your own dice appear below the table's bid. Choose a quantity and a face value and tap Bid, or tap Liar! to challenge the last bid. When two players share a device, the game first covers the dice and says whom to pass the device to. Their dice are shown only after they confirm their identity. After a challenge, all dice are revealed until the next bid."],
+          "house": ["游戏每次都用新的随机种子掷骰子，并保存结果，刷新页面也不会改变。显示骰子之前，游戏会先确认设备在谁手里。机器人可以坐任意位置，在浏览器里根据自己的点数和全桌的骰子总数叫点。", "The game uses a fresh random seed for each roll and saves the result, so reloading does not change it. Before showing any dice the game checks who has the device. A bot can take any seat and bids in the browser based on its own dice and the total number on the table."],
           "more": [
-            ["1是百搭，不能叫。叫点的数量最多只能是桌上剩下的骰子数，不能更多，喊出后输的人先叫下一轮，如果那是那位玩家的最后一个骰子，则由下一位玩家先叫。", "Ones are wild and cannot be bid on. A bid may be as many dice as are left on the table and no more, and the loser of a call opens the next round, or the next player round if that was their last die."]
+            ["1是百搭，不能叫1。叫点的数量不能超过桌上剩余的骰子总数。质疑分出胜负后，输的一方先叫下一轮。如果输掉了最后一颗骰子，就由下一位还在场的玩家先叫。", "Ones are wild and cannot be bid on. A bid cannot exceed the total number of dice left on the table. After a challenge is resolved, the loser opens the next round. If they lost their last die, the next remaining player opens."]
           ]
         },
         "sayu": {
-          "turn": ["顶部的一行说明轮到谁了。按“掷骰子”或点按托盘，为你的每个筹码掷一个骰子，最多三个。每个骰子下面说明它的筹码去了哪里，桌上列出每个人的筹码和奖池。没有筹码的玩家会被跳过，直到有人传给这位玩家一个。", "The line at the top says whose turn it is. Press Roll, or tap the tray, to throw a die for each of your counters, three at most. Under each die it says where its counter went, and the table lists everybody's counters and the pot. A player with no counters is passed over until somebody hands them one."],
-          "house": ["骰子由游戏用新的随机种子掷出，每一次掷骰都随游戏保存，所以重新加载页面不会掷出新的结果。筹码只存在于这一局游戏之内：每个人开始时都一样，没有任何东西可以购买、带走，或换成XP、IP或星星。", "The dice are thrown by the game from a fresh random seed, and every throw is kept with the game, so a reloaded page throws nothing new. Counters exist inside this one game: everybody starts level, and nothing is bought, carried over or swapped for XP, IP or stars."]
+          "turn": ["顶部显示轮到谁。点「掷骰子」或托盘，每有一枚筹码就掷一颗骰子，最多三颗。每颗骰子下方会显示相应筹码的去向，桌上也会列出每位玩家和奖池各有多少筹码。没有筹码的玩家会跳过回合，直到有人传筹码给他们。", "The top shows whose turn it is. Tap Roll or the tray. Roll a die for each counter, up to three. Each die shows where its counter went, and the table lists the counters held by each player and in the pot. Players without counters skip their turns until someone passes them one."],
+          "house": ["游戏用新的随机种子掷骰子，每次的结果都会随对局保存，刷新页面也不会改变。筹码只在当局有效。每个人的起始筹码一样多，筹码不能购买、带入下一局，也不能换成 XP、IP 或星星。", "The game uses a fresh random seed to roll. Each result is saved with the game and stays the same on reload. Counters are valid only in the current game. Everyone starts with the same number. Counters cannot be bought, carried into another game or exchanged for XP, IP or stars."]
         }
       }
     }

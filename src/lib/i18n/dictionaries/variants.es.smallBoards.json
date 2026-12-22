@@ -2,38 +2,38 @@
   "variants": {
     "nineMensMorris": {
       "label": ["Molino", "Nine Men's Morris"],
-      "tagline": ["Coloque nueve fichas y luego muévalas por las líneas. Tres en una línea capturan una de su oponente.", "Lay nine men, then move them along the lines. Three in a line take one of your opponent's."],
-      "origin": ["Uno de los juegos de tablero más antiguos que aún se juegan. Los monjes tallaron tableros para él en los asientos de los claustros de catedrales inglesas como Norwich, Canterbury y la abadía de Westminster, y el Libro de los juegos de Alfonso X lo describió en 1283.", "One of the oldest board games still played. Monks cut boards for it into the cloister seats of English cathedrals such as Norwich, Canterbury and Westminster Abbey, and Alfonso X's Book of Games described it in 1283."],
+      "tagline": ["Coloque nueve fichas y luego muévalas por las líneas. Tres en una línea capturan una de su rival.", "Lay nine men, then move them along the lines. Three in a line take one of your opponent's."],
+      "origin": ["Uno de los juegos de tablero más antiguos que aún se juegan. Los monjes tallaron tableros para él en los lugares de los claustros de catedrales inglesas como Norwich, Canterbury y la abadía de Westminster, y el Libro de los juegos de Alfonso X lo describió en 1283.", "One of the oldest board games still played. Monks cut boards for it into the cloister seats of English cathedrals such as Norwich, Canterbury and Westminster Abbey, and Alfonso X's Book of Games described it in 1283."],
       "rules": [
         ["Cada jugador tiene nueve fichas. Primero se colocan, una por turno, en cualquier punto vacío.", "Each player has nine men. First they are laid, one a turn, on any empty point."],
-        ["Tres de sus fichas en una misma línea dibujada forman un molino. Hacer uno le permite retirar del tablero una ficha de su oponente: cualquiera que no esté en un molino, salvo que todas lo estén.", "Three of your men along one drawn line make a mill. Making one lets you take a man of your opponent's off the board: any that is not in a mill, unless all of them are."],
+        ["Tres de sus fichas en una misma línea dibujada forman un molino. Hacer uno le permite retirar del tablero una ficha de su rival: cualquiera que no esté en un molino, salvo que todas lo estén.", "Three of your men along one drawn line make a mill. Making one lets you take a man of your opponent's off the board: any that is not in a mill, unless all of them are."],
         ["Una vez colocadas las nueve, cada turno mueve una de sus fichas por una línea hasta el punto vacío contiguo. Elija una ficha y luego el punto al que va.", "Once all nine are laid, a turn moves one of your men along a line to the empty point next to it. Pick a man, then the point it goes to."],
         ["Con solo tres fichas, las suyas vuelan: una jugada puede ir a cualquier punto vacío.", "Down to three men, yours fly: a move can go to any empty point."],
-        ["Gana cuando su oponente se queda con dos fichas, o sin jugada posible. Cincuenta jugadas cada uno sin colocar ni capturar ninguna ficha son tablas, conteo que es de este sitio y no de una regla antigua.", "You win when your opponent is down to two men, or has no move to make. Fifty moves each with no man laid or taken is a draw, which is this site's count and not an old rule."]
+        ["Gana cuando su rival se queda con dos fichas, o sin jugada posible. Cincuenta jugadas cada uno sin colocar ni capturar ninguna ficha son tablas, conteo que es de este sitio y no de una regla antigua.", "You win when your opponent is down to two men, or has no move to make. Fifty moves each with no man laid or taken is a draw, which is this site's count and not an old rule."]
       ],
       "board": ["Una esquina tiene dos vecinos y la mitad del lado del cuadrado central tiene cuatro. Coloque donde aún tenga espacio para moverse.", "A corner has two neighbours and the middle of the middle square's side has four. Lay where you will still have room to move."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "tictactoe": {
-      "label": ["Tres en raya", "Tic-tac-toe"],
+      "label": ["Tres en línea", "three in a row"],
       "tagline": ["Tres en línea en un tablero de 3×3.", "Three in a row on a 3×3 board."],
       "origin": ["El que todo el mundo conoce.", "The one everybody knows."],
       "rules": [
         ["Los jugadores se turnan para colocar una piedra.", "Players take turns placing one stone."],
         ["Tres en línea, en cualquier dirección, ganan.", "Three in a row, in any direction, wins."],
-        ["Con juego correcto siempre son tablas, que es toda la lección del juego.", "With sound play it is always a draw, which is the whole lesson of the game."]
+        ["Si ambos juegan bien, siempre hay empate. Esa es la lección del juego.", "If both play well, there is always a tie. That is the lesson of the game."]
       ],
       "board": ["3×3.", "3×3."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wildTicTacToe": {
-      "label": ["Tres en raya loco", "Wild Tic-tac-toe"],
+      "label": ["Tres en línea libre", "Free three in a row"],
       "tagline": ["Coloque cualquiera de las dos marcas. Tres en línea de cualquiera de ellas ganan para quien las haga.", "Place either mark. Three in a row of either wins for whoever makes it."],
-      "origin": ["La forma loca tradicional del tres en raya.", "The traditional wild form of tic-tac-toe."],
+      "origin": ["La variante tradicional del tres en línea en la que puede jugar con cualquiera de los dos símbolos.", "The traditional variant of three in a row in which you can play either symbol."],
       "rules": [
         ["En cada turno se coloca una piedra de cualquiera de los dos colores.", "Each turn you place one stone of either colour."],
         ["Quien complete tres en línea, de cualquiera de los dos colores, gana.", "Whoever completes three in a row, of either colour, wins."],
-        ["Un tablero lleno sin ningún tres son tablas.", "A full board with no three is a draw."]
+        ["Si el tablero se llena sin tres en línea, hay empate.", "If the board fills without three in a row, there is a tie."]
       ],
       "board": ["3×3.", "3×3."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -41,7 +41,7 @@
     "notakto": {
       "label": ["Notakto", "Notakto"],
       "tagline": ["Solo piedras negras. Quien haga tres en línea pierde.", "Only black stones. Whoever makes three in a row loses."],
-      "origin": ["La forma tradicional a perder del tres en raya con solo X, en un solo tablero.", "The traditional all-X misère form of tic-tac-toe, on one board."],
+      "origin": ["La variante tradicional de tres en línea en la que solo se usan X, en un solo tablero, y pierde quien haga la línea.", "The traditional variant of three in a row where only Xs are used, on a single board, and whoever makes the line loses."],
       "rules": [
         ["Todas las piedras son negras, las coloque quien las coloque.", "Every stone is black, whoever places it."],
         ["Quien complete tres en línea pierde.", "A player who completes three in a row loses."],

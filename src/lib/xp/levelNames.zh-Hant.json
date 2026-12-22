@@ -3,15 +3,15 @@
     {
       "level": 1,
       "name": "投幣",
-      "note": "每一場街機遊玩都從這兩個字開始，一次一枚 25 分硬幣。",
-      "back": "Insert Coin. The two words every arcade run began with, one quarter at a time.",
+      "note": "每場街機遊戲都從這兩個字開始，一次投一枚 25 美分的硬幣。",
+      "back": "Insert Coin. Every arcade game began with those two characters, one quarter at a time.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 2,
       "name": "按下開始",
-      "note": "任何遊戲給你的第一個指示，也是你服從的第一個指示。",
-      "back": "Press Start. The first instruction any game ever gave you, and the first one you obeyed.",
+      "note": "遊戲給你的第一個指令，也是你動手照做的第一件事。",
+      "back": "Press Start. The first instruction a game gave you, and the first one you followed.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -52,8 +52,8 @@
     {
       "level": 8,
       "name": "Donkey Kong",
-      "note": "Nintendo，1981 年：Miyamoto 的第一個遊戲，以及後來長大成 Mario 的木匠。",
-      "back": "Donkey Kong. Nintendo, 1981: Miyamoto's first game, and the carpenter who grew up to be Mario.",
+      "note": "Nintendo，1981 年：宮本茂的第一款遊戲，裡面的木匠後來成了 Mario。",
+      "back": "Donkey Kong. Nintendo, 1981: Shigeru Miyamoto's first game, and the carpenter in it later became Mario.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -73,8 +73,8 @@
     {
       "level": 11,
       "name": "井字遊戲",
-      "note": "九格中連成三個：每個人學的第一個遊戲，也是人人學到的第一個無法獲勝的遊戲。",
-      "back": "Tic-Tac-Toe. Three in a row on nine squares: the first game anyone learns, and the first one anyone learns cannot be won.",
+      "note": "九格連成三個。許多人最早學會的遊戲之一，也是最早讓人明白雙方都下得好就會和局的遊戲。",
+      "back": "Tic-Tac-Toe. Make three in a row on nine squares. One of the first games many people learn, and one of the first to show them that good play by both sides ends in a draw.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -101,8 +101,8 @@
     {
       "level": 15,
       "name": "Connect Four",
-      "note": "Milton Bradley，1974 年：由重力負責放子的四連線，1988 年被破解，卻仍然像從來沒被破解過一樣被人玩著。",
-      "back": "Connect Four. Milton Bradley, 1974: four in a row with gravity doing the placing, solved in 1988 and played as if it never was.",
+      "note": "Milton Bradley，1974 年：讓棋子順著重力落下，連成四子。1988 年已有必勝解法，大家照樣玩得起勁。",
+      "back": "Connect Four. Milton Bradley, 1974: let the pieces drop with gravity to make four in a row. A winning solution was found in 1988, and people keep playing just as keenly.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -115,8 +115,8 @@
     {
       "level": 17,
       "name": "Uno",
-      "note": "Merle Robbins，1971 年：一位俄亥俄州理髮師的四色牌組，以及你在出最後一張牌前一定要說的那個字，否則要抽兩張。",
-      "back": "Uno. Merle Robbins, 1971: an Ohio barber's deck of four colours, and the one word you must say before your last card or draw two.",
+      "note": "Merle Robbins，1971 年：俄亥俄州一位理髮師設計的四色牌組。出到只剩一張牌時，記得喊 Uno，不然就得抽兩張。",
+      "back": "Uno. Merle Robbins, 1971: a four-color deck by an Ohio barber. When you play down to one card, remember to call Uno or you have to draw two.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -234,8 +234,8 @@
     {
       "level": 34,
       "name": "棄兵開局",
-      "note": "西洋棋：在開局中放棄一個兵，換取比兵更好的東西；此後每個計畫都借用的字眼。",
-      "back": "Pawn Gambit Opening",
+      "note": "西洋棋開局時主動犧牲一個兵，換取其他優勢。後來各種策略也借用這個詞。",
+      "back": "Gambit. Voluntarily sacrifice a pawn in the chess opening for another advantage. The word was later borrowed for other kinds of strategy.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -381,8 +381,8 @@
     {
       "level": 55,
       "name": "T-Spin",
-      "note": "Tetris 最難得來的一招：把 T 轉進一個它絕不可能落進去的縫隙，雙行消除的得分比 Tetris 還高。",
-      "back": "T-Spin. Tetris's hardest-earned move: twist the T into a slot it could never have fallen into, and a double scores more than a Tetris.",
+      "note": "Tetris 的高難度技巧：把 T 形方塊旋進無法直接落下的縫隙。以這種方式消除兩行，比一次消四行還高分。",
+      "back": "T-Spin. An advanced Tetris move: rotate the T piece into a gap it cannot drop into directly. Clearing two lines this way scores more than a four-line clear.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -409,8 +409,8 @@
     {
       "level": 59,
       "name": "連珠",
-      "note": "黑方被綁住雙手的五子棋：沒有雙三、沒有長連。這個遊戲的比賽形式，日本，1899 年。",
-      "back": "Renju. Gomoku with black's hands tied: no double threes, no overlines. The tournament form of the game, Japan, 1899.",
+      "note": "五子棋的日本競技玩法，1899 年定名。黑方有三三、四四和長連等禁手。",
+      "back": "Renju. The Japanese competitive form of Gomoku, named in 1899. Black is restricted by double-three, double-four and overline rules.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -430,8 +430,8 @@
     {
       "level": 62,
       "name": "加倍骰",
-      "note": "雙陸棋，紐約，1920 年代：一顆標著 2 到 64 的骰子，以及花一個回合提議把賭注加倍，對方必須接受或認輸。",
-      "back": "Doubling Cube. Backgammon, New York, the 1920s: a die marked 2 to 64, and a turn spent offering to double the stakes, which the other side must take or concede.",
+      "note": "雙陸棋，1920 年代的紐約：一顆標示 2 到 64 的骰子。在自己回合擲骰前可以提議加倍，對方可以接受或放棄這一局。",
+      "back": "Doubling Cube. Backgammon, New York in the 1920s: a die marked 2 through 64. Before rolling on your turn, offer to double. The opponent can accept or drop the game.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -507,8 +507,8 @@
     {
       "level": 73,
       "name": "速通",
-      "note": "Any%、無 glitch 或 100%：同一個遊戲，在製作者以為所需時間的一小部分內完成。",
-      "back": "Speedrun. Any%, glitchless or 100%: the same game, finished in a fraction of the time its makers thought it took.",
+      "note": "Any%、無漏洞或 100%：同一款遊戲，用遠比設計者預期更短的時間通關。",
+      "back": "Speedrun. Any%, glitchless or 100%: finish the same game in far less time than the designers expected.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -528,8 +528,8 @@
     {
       "level": 76,
       "name": "本因坊",
-      "note": "圍棋最古老的頭銜，1612 年由 Sansa 首次獲得，此後每年都有人爭奪：任何遊戲中歷時最久的錦標賽。",
-      "back": "Honinbo. Go's oldest title, held first by Sansa in 1612 and fought for every year since: the longest-running championship in any game.",
+      "note": "圍棋最古老的頭銜。日海（本因坊算砂）於 1612 年首獲本因坊之名，現代以年度頭銜賽延續。",
+      "back": "Hon'inbō. Go's oldest title. Nikkai (Hon'inbō Sansa) first received the Hon'inbō title in 1612, and a modern annual title tournament carries it on.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -549,8 +549,8 @@
     {
       "level": 79,
       "name": "三倍單字得分",
-      "note": "Scrabble，Alfred Butts，1938 年：棋盤邊緣八個紅色格子，把一個單字橫跨其中兩格，價值是原來的九倍。",
-      "back": "Triple Word Score. Scrabble, Alfred Butts, 1938: eight red squares around the rim, and a word stretched across two of them for nine times its worth.",
+      "note": "Scrabble，Alfred Butts，1938 年：棋盤邊緣有八個紅格。一次讓一個單字跨過其中兩格，分數就是原本的九倍。",
+      "back": "Triple Word Score. Scrabble, Alfred Butts, 1938: there are eight red squares along the edges. Cover two of them with one word and it scores nine times its base value.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -570,8 +570,8 @@
     {
       "level": 82,
       "name": "Zugzwang",
-      "note": "西洋棋用語，指每一步都讓局面更糟的局面，而唯一的致勝著法，就是不必走棋。",
-      "back": "Zugzwang. Chess's word for a position where every move makes things worse, and the only winning move would be not to have to.",
+      "note": "西洋棋用語。輪到自己走棋，但不論怎麼走都會讓局勢更糟。如果可以不走，反而能保住局面。",
+      "back": "Zugzwang. A chess term. It is your turn, but every available move worsens your position. If you could pass, you could preserve the position.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -605,8 +605,8 @@
     {
       "level": 87,
       "name": "不朽之局",
-      "note": "Anderssen 對 Kieseritzky，倫敦 1851 年：送出一個皇后、兩個城堡和一個主教，還有一個至今仍掛在牆上的將死。",
-      "back": "Immortal Game. Anderssen v Kieseritzky, London 1851: a queen, two rooks and a bishop given away, and a mate still on the wall.",
+      "note": "Anderssen 對 Kieseritzky，倫敦，1851 年：棄后一枚、棄車兩枚、棄象一枚，最後的將死至今仍有人掛圖欣賞。",
+      "back": "Immortal Game. Anderssen versus Kieseritzky, London, 1851: a queen, two rooks and a bishop sacrificed, with a final checkmate still displayed on walls today.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -633,15 +633,15 @@
     {
       "level": 91,
       "name": "射月",
-      "note": "傷心小棧：拿下每一張紅心和黑桃皇后，這些本該讓你輸掉的墩，並把全部 26 分都給其他所有人。",
-      "back": "Shoot the Moon. Hearts: take every heart and the queen of spades, the tricks that should sink you, and hand all 26 points to everybody else.",
+      "note": "紅心大戰：吃下所有紅心和黑桃 Q，把原本會罰在自己頭上的 26 分，全部加到其他每位玩家身上。",
+      "back": "Shoot the Moon. Hearts: take every heart and the queen of spades, and add all 26 penalty points to each other player instead.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 92,
       "name": "將死",
-      "note": "國王無路可走，無話可說：最古老的致勝用語。",
-      "back": "Checkmate. The king has nowhere to go, and there is nothing left to say: the oldest winning word there is.",
+      "note": "王被將軍，而且沒有合法走法能解除將軍。棋局到此分出勝負。",
+      "back": "Checkmate. The king is in check and no legal move can get it out of check. The game is decided.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -653,9 +653,9 @@
     },
     {
       "level": 94,
-      "name": "Tengen",
+      "name": "天元",
       "note": "天元（意為「天之源」）：圍棋盤的中心點，最大膽的第一手，也是自 1976 年以來爭奪的頭銜。",
-      "back": "Tengen (天元, 'source of heaven'): the centre point of the Go board, the boldest first move there is, and a title fought for since 1976.",
+      "back": "Tengen. The center point of a Go board, literally the source of heaven, the boldest first move and a title contested since 1976.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -689,15 +689,15 @@
     {
       "level": 99,
       "name": "同花大順",
-      "note": "撲克牌中無法擊敗的牌型：同花色的 10 到 A，每 649,740 手五張牌大約發出一次。",
-      "back": "Royal Flush. Poker's unbeatable hand: ten to ace in one suit, dealt about once in every 649,740 five-card hands.",
+      "note": "五張牌的撲克牌型中最高的一種，同花色從 10 排到 A。平均每 649,740 手五張牌出現一次。",
+      "back": "Royal Flush. The highest five-card poker hand: ten through ace of the same suit. Appears on average once in 649,740 five-card hands.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 100,
       "name": "神之一手",
-      "note": "「神之一手」（Kami no itte）：圍棋棋手追逐了一千年的那一步完美之著，也是 Sai 留在人間的原因。",
-      "back": "Divine Move. Kami no itte: the one perfect move Go players have chased for a thousand years, and the reason Sai stayed on Earth.",
+      "note": "神之一手（Kami no itte），圍棋棋手追尋千年的完美一手，也是佐為留在人間的原因。",
+      "back": "The Divine Move. Kami no itte, the perfect move that Go players have sought for a thousand years, and the reason Sai stayed among the living.",
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   ]

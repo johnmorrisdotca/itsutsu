@@ -33,8 +33,8 @@
       "rules": [
         ["黑方先下。黑方要剛好五子才獲勝；白方五子或更多都獲勝。", "Black opens. Black wins with exactly five; white wins with five or more."],
         ["黑方不能下一顆同時形成兩個活三（三三）、兩個四（四四），或六子以上連線（長連）的棋子。這些點會標在棋盤上，不能下。", "Black may not play a stone that makes two open threes at once (三三), two fours at once (四四), or six or more in a row (長連). Those points are marked on the board and cannot be played."],
-        ["和禁手形狀同一刻連成的五子，仍然是黑方獲勝。", "A five made at the same moment as a forbidden shape still wins for black."],
-        ["只有當能把它變成活四的那個點本身是被允許的，三才算數。引擎會預先判讀這一點，所以標記是準確的。", "A three only counts if the point that would turn it into an open four is itself allowed. The engine reads that ahead, so the marks are exact."],
+        ["黑方一手剛好連成五子時，即使同時形成三三或四四，也以五連獲勝。", "If Black makes exactly five on a move, that five wins even if the move also makes a double three or double four."],
+        ["三子必須能再下一手合法的棋，接成兩端都能成五的活四，才算活三。引擎會先檢查這點，再標出禁手。", "A three counts as open only if a legal move can extend it to an open four that can make five at either end. The engine checks this before marking forbidden moves."],
         ["白方沒有任何限制。", "White has no restrictions of any kind."]
       ],
       "board": ["15×15。選擇 RIF 開局，可玩帶有換色的經典受限開局。", "15×15. Choose the RIF opening to play the classic restricted start with a colour swap."],
@@ -74,7 +74,7 @@
         ["黑方先下一顆單子。之後每位玩家每回合下兩顆棋子。", "Black opens with a single stone. From then on each player places two stones per turn."],
         ["連成六子或更多就獲勝。", "Six or more in a row wins."],
         ["沒有任何禁止的事，也沒有換色：每回合下兩顆棋子，就是用來平衡先手優勢的。", "Nothing is forbidden and there is no swap: placing two stones a turn is what balances the first move."],
-        ["兩端都開放的四連已經無法阻止，所以威脅比五子棋來得更快。", "A line of four with both ends open is already unstoppable, so threats arrive faster than in gomoku."]
+        ["四連兩端都空時，下一回合有機會補成六連，但對手也有兩顆棋子可以封堵。要形成擋不住的攻勢，就得同時做出對方用兩顆棋子擋不完的威脅。", "Four in a row with open ends can be extended to six next turn, but the opponent also has two stones to block. To create an unstoppable attack, make simultaneous threats that cannot all be blocked with two stones."]
       ],
       "board": ["19×19 是標準棋盤。15×15 的對局較短。", "19×19 is the standard board. 15×15 gives a shorter game."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -89,7 +89,7 @@
         ["如果棋盤下滿而沒有五連，先下的玩家獲勝。", "If the board fills with no five, the player who opened wins."],
         ["你每下一顆棋子，之後就少一個安全的點。這個遊戲就是在數這些點。", "Every stone you place is one fewer safe point later. The game is about counting them."]
       ],
-      "board": ["9×9 很尖銳；15×15 是漫長而緩慢的擠壓。", "9×9 is sharp; 15×15 is a long, slow squeeze."],
+      "board": ["9×9 很快就會用完安全落點。15×15 的棋局則較慢，要一步步逼對手就範。", "Safe spots run out quickly on 9×9. A 15×15 game is slower and you have to pressure your opponent step by step."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "hexFive": {

@@ -4,7 +4,7 @@
     "casual.levels.other": { "text": "{count} 關", "back": "{count} levels", "review": { "by": "agent", "on": "2026-12-15" } },
     "casual.stories.one": { "text": "{count} 個故事", "back": "{count} story", "review": { "by": "agent", "on": "2026-12-15" } },
     "casual.stories.other": { "text": "{count} 個故事", "back": "{count} stories", "review": { "by": "agent", "on": "2026-12-15" } },
-    "casual.offered": { "text": "可單人遊玩的 {levels}。", "back": "{levels} to play alone.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "casual.offered": { "text": "單人遊玩，共 {levels}。", "back": "Single-player, with {levels}.", "review": { "by": "agent", "on": "2026-12-15" } },
     "casual.boardLine": { "text": "{levels}。{board}", "back": "{levels}. {board}", "review": { "by": "agent", "on": "2026-12-15" } },
     "casual.line": { "text": "{levels}，單人遊玩，不計積分，進度存在你的瀏覽器裡。", "back": "{levels} to play alone; unrated, kept in your browser.", "review": { "by": "agent", "on": "2026-12-15" } },
     "casual.source": { "text": "在 {site}：單人遊玩，不計積分，也不會獲得點數", "back": "On {site}: played alone, unrated, and worth no points", "review": { "by": "agent", "on": "2026-12-15" } },

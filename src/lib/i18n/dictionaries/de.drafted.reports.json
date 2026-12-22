@@ -7,7 +7,7 @@
     "reports.paused": { "text": "Das Melden ist kurz pausiert. Bitte versuchen Sie es etwas später noch einmal.", "back": "Reporting is paused for a moment. Please try again a little later.", "review": { "by": "agent", "on": "2026-12-15" } },
     "reports.sent": { "text": "Danke. Es ist bei uns angekommen, zusammen mit der Seite, auf der Sie waren.", "back": "Thank you. It has reached us, with the page you were on.", "review": { "by": "agent", "on": "2026-12-15" } },
     "reports.question": { "text": "Was ist passiert?", "back": "What happened?", "review": { "by": "agent", "on": "2026-12-15" } },
-    "reports.placeholder": { "text": "Der Zug, den ich gemacht habe, landete auf dem falschen Punkt, auf einem Handy, nachdem ich auf „Rückgängig“ getippt hatte.", "back": "The move I made went on the wrong point, on a phone, after I pressed Undo.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "reports.placeholder": { "text": "Auf dem Handy ist mein Stein auf dem falschen Schnittpunkt gelandet, nachdem ich auf „Rückgängig“ getippt hatte.", "back": "On the phone my stone landed on the wrong intersection after I tapped Undo.", "review": { "by": "agent", "on": "2026-12-15" } },
     "reports.removeShot": { "text": "Screenshot entfernen", "back": "Remove the screenshot", "review": { "by": "agent", "on": "2026-12-15" } },
     "reports.addShot": { "text": "Screenshot hinzufügen", "back": "Add a screenshot", "review": { "by": "agent", "on": "2026-12-15" } },
     "reports.pasteShot": { "text": "oder einen in das Feld einfügen", "back": "or paste one into the box", "review": { "by": "agent", "on": "2026-12-15" } },

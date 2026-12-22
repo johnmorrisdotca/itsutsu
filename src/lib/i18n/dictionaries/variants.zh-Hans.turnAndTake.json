@@ -3,7 +3,7 @@
     "reversi": {
       "label": ["黑白棋", "Reversi"],
       "tagline": ["夹住一排对方颜色的棋子，它们就会翻转。终局时棋子多的一方获胜。", "Bracket a run of the other colour and it turns. Most discs at the end wins."],
-      "origin": ["如今世界各地所玩的翻转游戏：固定的中心、强制停着、数子。日本于1973年制定了规则。", "The flipping game as the world plays it now: the fixed centre, the forced pass, the count. Japan set the rules down in 1973."],
+      "origin": ["这是如今世界各地通行的翻转棋规则：开局在中央按固定方式摆子，无棋可走时跳过回合，终局数子。规则于1973年在日本制定。", "These are the disc-flipping rules used worldwide today: a fixed starting formation in the center, passing when you have no move, and counting discs at the end. The rules were adopted in Japan in 1973."],
       "rules": [
         ["开局时，中心的对角线上各有两枚每种颜色的棋子。", "The centre starts with two discs of each colour on the diagonals."],
         ["棋子只能下在这样的位置：沿直线夹住对方颜色的一个或多个棋子，且另一端有你自己的棋子。每一排被夹住的棋子都会翻转。", "A disc goes only where it brackets one or more of the other colour in a straight run, with one of your own at the far end. Every bracketed run turns."],
@@ -60,7 +60,7 @@
       "rules": [
         ["开局时，中心的对角线上各有两枚每种颜色的棋子，和小棋盘一样。", "The centre starts with two discs of each colour on the diagonals, as on the small board."],
         ["棋子只能下在这样的位置：沿直线夹住对方颜色的一个或多个棋子，且另一端有你自己的棋子。每一排被夹住的棋子都会翻转。", "A disc goes only where it brackets one or more of the other colour in a straight run, with one of your own at the far end. Every bracketed run turns."],
-        ["无处可下的一方停着；轮次仍在另一方，直到双方都无子可下。", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
+        ["无棋可下就跳过回合，由对方继续下，直到双方都无棋可下。", "Pass if you have no legal move. The other player continues until neither side can move."],
         ["双方都无法移动时，数棋子。多者获胜；相等为和棋。", "When neither can move, the discs are counted. More wins; equal is a draw."]
       ],
       "board": ["只有10×10。下的棋子是九十六枚，而不是六十枚，边缘离中心远了两格，所以在任何一方碰到边缘之前，开局阶段会很长。", "10×10, and only that. Ninety-six discs go down instead of sixty, and the edges are two squares farther from the centre, so the opening runs long before either side touches one."],

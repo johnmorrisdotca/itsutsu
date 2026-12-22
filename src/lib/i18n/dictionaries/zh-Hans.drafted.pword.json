@@ -164,7 +164,7 @@
     "pword.daily.archive.fastestFinds": { "text": "{day}：最快找出的人", "back": "{day}: the fastest finds", "review": { "by": "agent", "on": "2026-12-15" } },
     "pword.daily.day.today": { "text": "今天，{day}", "back": "Today, {day}", "review": { "by": "agent", "on": "2026-12-15" } },
     "pword.daily.day.lead": { "text": "这一天的单词，以及找出每个单词最快的人——当天或之后。", "back": "The words of this day, and the fastest to find each — on the day or since.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "pword.daily.day.leadToday": { "text": "今天的单词在明天之前都保持隐藏。用时已经在竞争了。", "back": "Today's words stay hidden until tomorrow. The times are already racing.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "pword.daily.day.leadToday": { "text": "今天的答案要等到明天才会揭晓。现在就可以比用时。", "back": "Today's answers will be revealed tomorrow. You can already compete on time.", "review": { "by": "agent", "on": "2026-12-15" } },
     "pword.daily.day.before": { "text": "← 前一天", "back": "← The day before", "review": { "by": "agent", "on": "2026-12-15" } },
     "pword.daily.day.after": { "text": "后一天 →", "back": "The day after →", "review": { "by": "agent", "on": "2026-12-15" } },
     "pword.daily.day.every": { "text": "所有过去的日子", "back": "Every past day", "review": { "by": "agent", "on": "2026-12-15" } },

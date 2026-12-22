@@ -4,25 +4,25 @@
       "levelDisplay": {
         "easy": {
             "label": ["Facile", "Easy"],
-          "blurb": ["Chaque étape se trouve en regardant; rien n’est à essayer.", "Every step can be found by looking; nothing has to be tried."]
+          "blurb": ["Chaque étape se déduit des indices, sans tâtonner.", "Every step can be deduced from the clues, without trial and error."]
         },
         "medium": {
             "label": ["Moyen", "Medium"],
-          "blurb": ["En regardant, on fait presque tout le chemin; à un endroit, il faut essayer une chose pour voir.", "Looking gets you most of the way; somewhere you have to try one thing and see."]
+          "blurb": ["Vous pouvez déduire presque toutes les étapes. À un moment, il faut tester une possibilité.", "You can deduce almost every step. At one point you have to test a possibility."]
         },
         "hard": {
             "label": ["Difficile", "Hard"],
-          "blurb": ["Plus d’un endroit où il faut essayer quelque chose pour voir.", "More than one place where you have to try something and see."]
+          "blurb": ["Vous devez tester des possibilités à plusieurs étapes.", "You must test possibilities at several steps."]
         },
         "extra-hard": {
             "label": ["Très difficile", "Extra hard"],
-          "blurb": ["Le plus d’endroits où il faut essayer quelque chose pour voir.", "The most places where you have to try something and see."]
+          "blurb": ["C’est le niveau qui demande le plus d’essais.", "This difficulty requires the most trial and error."]
         }
       },
       "clockDisplay": {
         "none": {
-          "label": ["Sans minuterie", "No clock"],
-          "blurb": ["La minuterie avance sans jamais s’épuiser : prenez tout le temps qu’il faut.", "The clock moves forward and never runs out: take as long as it takes."]
+          "label": ["Sans limite de temps", "No time limit"],
+          "blurb": ["Le chrono mesure le temps écoulé. Prenez tout le temps qu’il vous faut.", "The timer measures elapsed time. Take all the time you need."]
         },
         "tortoise": {
           "label": ["Tortue", "Tortoise"],
@@ -140,9 +140,9 @@
           "extra-hard": ["Une case sur quatre est une mine : plus dense que le plateau expert du jeu classique, et sans jamais avoir à deviner.", "One square in four is a mine: thicker than the expert board of the classic game, and still never a guess."]
         },
         "koushi": {
-          "easy": ["Résoluble en 8 échanges, avec 13 échanges permis, et les mots les plus courants.", "Solvable in 8 swaps, with 13 to do it in, and the commonest words."],
-          "medium": ["Résoluble en 10 échanges, avec 15 échanges permis, et les mots les plus courants.", "Solvable in 10 swaps, with 15 to do it in, and the commonest words."],
-          "hard": ["Résoluble en 12 échanges, avec 17 échanges permis, et une liste de mots plus large.", "Solvable in 12 swaps, with 17 to do it in, and a wider list of words."]
+          "easy": ["Solution en 8 échanges, avec une limite de 13 échanges et les mots les plus courants.", "Solvable in 8 swaps, with a limit of 13 swaps and the most common words."],
+          "medium": ["Solution en 10 échanges, avec une limite de 15 échanges et les mots les plus courants.", "Solvable in 10 swaps, with a limit of 15 swaps and the most common words."],
+          "hard": ["Solution en 12 échanges, avec une limite de 17 échanges et un vocabulaire plus étendu.", "Solvable in 12 swaps, with a limit of 17 swaps and a broader vocabulary."]
         }
       },
       "cardSizes": {
@@ -328,11 +328,11 @@
       "checkAllowance": {
         "by": 0,
         "is": {
-          "1": ["Un seul usage de Vérifier ou de Montrer, alors dépensez-le bien. Une fois épuisés, ils disparaissent; le casse-tête continue.", "One Check or Show, so spend it well. Running out takes them away; the puzzle goes on."],
-          "3": ["Trois usages de Vérifier ou de Montrer en tout. Une fois épuisés, ils disparaissent; le casse-tête continue.", "Three Checks or Shows between them. Running out takes them away; the puzzle goes on."],
+          "1": ["Vous pouvez utiliser Vérifier ou Montrer une seule fois. Après, poursuivez le casse-tête sans ces boutons.", "You can use Check or Show once. After that, continue the puzzle without those buttons."],
+          "3": ["Vous pouvez utiliser Vérifier et Montrer trois fois en tout. Après, poursuivez le casse-tête sans ces boutons.", "You can use Check and Show three times in total. After that, continue the puzzle without those buttons."],
           "null": ["Vérifier et Montrer aussi souvent que vous voulez : Vérifier indique combien de cases sont erronées, Montrer indique lesquelles.", "Check and Show as often as you like: Check says how many cells are wrong, Show marks which."]
         },
-        "other": ["{0} usages de Vérifier ou de Montrer en tout. Une fois épuisés, ils disparaissent; le casse-tête continue.", "{0} Checks or Shows between them. Running out takes them away; the puzzle goes on."]
+        "other": ["Nombre d’utilisations de Vérifier ou de Montrer : {0}. Après, poursuivez le casse-tête sans ces boutons.", "Number of uses of Check or Show: {0}. After that, continue the puzzle without those buttons."]
       },
       "jiraiLevelBlurbs": {
         "easy": ["Environ une case sur huit est une mine.", "About one square in eight is a mine."],
@@ -345,10 +345,10 @@
           "blurb": ["Le décompte classique : chaque case compte les mines dans les huit cases qui l’entourent, coins compris.", "The classic count: every square counts the mines in the eight squares round it, corners included."]
         },
         "orthogonal": {
-          "blurb": ["Chaque case ne compte que les quatre cases voisines : au-dessus, en dessous, à gauche et à droite.", "Every square counts only the four beside it: above, below, left and right."]
+          "blurb": ["Chaque case indique le nombre de mines parmi ses quatre voisines : au-dessus, en dessous, à gauche et à droite.", "Each square shows the number of mines among its four neighbours: above, below, to the left and to the right."]
         },
         "hex": {
-          "blurb": ["Les cases sont des hexagones, et chacune compte les six qui la touchent.", "The squares are hexagons, and each counts the six that touch it."]
+          "blurb": ["Les cases sont hexagonales. Chacune indique le nombre de mines parmi les six cases voisines.", "The cells are hexagonal. Each shows the number of mines among its six neighbours."]
         },
         "wrap": {
           "blurb": ["Les bords se rejoignent : le bord gauche rejoint le bord droit et le haut rejoint le bas, si bien qu’aucune case n’est sur le bord.", "The edges join: the left edge meets the right and the top meets the bottom, so no square is on the edge."]

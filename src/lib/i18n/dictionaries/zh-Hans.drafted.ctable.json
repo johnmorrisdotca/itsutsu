@@ -62,7 +62,7 @@
     "ctable.euchre.note": { "text": "赢{took}墩；搭档合计{together}墩", "back": "took {took}; the pair {together}", "review": { "by": "agent", "on": "2026-12-15" } },
     "ctable.euchre.noteMaking": { "text": "赢{took}墩；搭档合计{together}墩，叫定了将牌", "back": "took {took}; the pair {together}, making trumps", "review": { "by": "agent", "on": "2026-12-15" } },
     "ctable.euchre.scoreWords": { "text": "搭档得分，对面的人是搭档", "back": "Partnership points, the player across is the partner", "review": { "by": "agent", "on": "2026-12-15" } },
-    "ctable.gin.drawn": { "text": "上一手牌为平局：牌堆摸完了，也没有人胜出", "back": "The last hand was drawn: the stock ran down with nobody out", "review": { "by": "agent", "on": "2026-12-15" } },
+    "ctable.gin.drawn": { "text": "上一局和牌：牌堆快抽完了，双方都没出完手牌。", "back": "The last hand was drawn: the stock ran low and neither player went out.", "review": { "by": "agent", "on": "2026-12-15" } },
     "ctable.gin.went": { "text": "{name}凑成Gin，得{points}分", "back": "{name} went gin for {points}", "review": { "by": "agent", "on": "2026-12-15" } },
     "ctable.gin.undercut": { "text": "{name}敲牌却被反超：{winner}得{points}分", "back": "{name} knocked and was undercut: {winner} took {points}", "review": { "by": "agent", "on": "2026-12-15" } },
     "ctable.gin.knocked": { "text": "{name}敲牌，得{points}分", "back": "{name} knocked and took {points}", "review": { "by": "agent", "on": "2026-12-15" } },
@@ -195,7 +195,7 @@
     "ctable.stackUp.stockTop": { "text": "个人牌堆：{n}", "back": "Stock: {n}", "review": { "by": "agent", "on": "2026-12-15" } },
     "ctable.stackUp.wild": { "text": "百搭", "back": "Wild", "review": { "by": "agent", "on": "2026-12-15" } },
     "ctable.stackUp.emptied": { "text": "{name}打完了个人牌堆的最后一张牌。", "back": "{name} played the last card of their stock.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "ctable.stackUp.stuck": { "text": "没有人能走：个人牌堆剩牌最少者获胜。", "back": "Nobody could move: the fewest stock cards left wins.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "ctable.stackUp.stuckDraw": { "text": "没有人能走，且双方个人牌堆的剩牌数相同：平局。", "back": "Nobody could move, and the stock piles are level: a draw.", "review": { "by": "agent", "on": "2026-12-15" } }
+    "ctable.stackUp.stuck": { "text": "无人能继续出牌：储备牌最少的玩家获胜。", "back": "Nobody can play another card. The player with the fewest stock cards wins.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "ctable.stackUp.stuckDraw": { "text": "无人能继续出牌，双方剩余的储备牌一样多，本局打平。", "back": "Nobody can play another card and both players have the same number of stock cards left. The game is drawn.", "review": { "by": "agent", "on": "2026-12-15" } }
   }
 }

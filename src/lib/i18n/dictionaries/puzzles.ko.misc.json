@@ -23,7 +23,7 @@
         },
         "help": {
           "alt": ["탁자 위에 AWAIT가 가로로, AUNT가 세로로 놓여 있고, 도움말이 손 패 맨 앞에 SOT를 놓았어요. 탁자 아래의 줄에 그렇게 적혀 있어요.", "AWAIT across and AUNT down on the table, and Help has put SOT at the front of the hand, which the line under the table says."],
-          "caption": ["도움말은 손 패로 만들 수 있는 낱말을 알려 줘요. 놓을 자리를 찾는 것은 여전히 내 몫이에요.", "Help spells a word from your hand. Finding its place is still yours."]
+          "caption": ["도움말은 현재 패로 만들 수 있는 낱말을 알려 줘요. 놓을 자리는 직접 찾아보세요.", "Help shows a word you can make from your current hand. Find where to place it yourself."]
         },
         "turn": {
           "alt": ["탁자를 4분의 1바퀴 돌린 BLADE와 BEND 크로스워드: BLADE는 화면 위에서 아래로, BEND는 오른쪽에서 왼쪽으로 이어지고, 타일은 모두 바로 서 있어요. 돌리기, 화살표, 맞추기 아래의 화살표가 열려 있어요.", "The BLADE and BEND crossword with the table turned a quarter: BLADE runs down the screen and BEND right to left, every tile upright, with the arrows open under Turn, Arrows and Fit."],

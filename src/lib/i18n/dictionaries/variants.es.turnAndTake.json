@@ -8,7 +8,7 @@
         ["El centro empieza con dos fichas de cada color en las diagonales.", "The centre starts with two discs of each colour on the diagonals."],
         ["Una ficha solo puede ir donde encierre una o más del otro color en una línea recta, con una propia en el extremo opuesto. Toda línea encerrada se voltea.", "A disc goes only where it brackets one or more of the other colour in a straight run, with one of your own at the far end. Every bracketed run turns."],
         ["Un color sin jugada posible pasa; el turno sigue con el otro color hasta que ambos estén bloqueados.", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
-        ["Cuando ninguno puede mover, se cuentan las fichas. Gana quien tenga más; con igual número, tablas.", "When neither can move, the discs are counted. More wins; equal is a draw."]
+        ["Cuando nadie pueda jugar, cuente las fichas. Gana quien tenga más. Si tienen la misma cantidad, hay empate.", "When nobody can play, count the discs. Whoever has more wins. If they have the same number, there is a tie."]
       ],
       "board": ["8×8. Las esquinas no se pueden voltear una vez tomadas, y en eso consiste gran parte de la estrategia.", "8×8. The corners cannot be turned once taken, which is most of the strategy."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -21,7 +21,7 @@
         ["El tablero empieza vacío. Las cuatro primeras fichas se colocan en las cuatro casillas centrales, una por turno, sin voltear nada.", "The board starts empty. The first four discs are laid in the centre four squares, one a turn, without turning anything."],
         ["A partir de la quinta ficha, una ficha solo puede ir donde encierre una línea del otro color, que se voltea.", "From the fifth disc on, a disc goes only where it brackets a run of the other colour, which turns."],
         ["Un color sin jugada posible pasa.", "A colour with nowhere to go passes."],
-        ["Cuando ninguno puede mover, se cuentan las fichas. Gana quien tenga más; con igual número, tablas.", "When neither can move, the discs are counted. More wins; equal is a draw."]
+        ["Cuando nadie pueda jugar, cuente las fichas. Gana quien tenga más. Si tienen la misma cantidad, hay empate.", "When nobody can play, count the discs. Whoever has more wins. If they have the same number, there is a tie."]
       ],
       "board": ["8×8. Colocar usted mismo el centro permite la apertura paralela que la regla fija descarta.", "8×8. Laying the centre yourself allows the parallel opening the fixed rule rules out."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -34,7 +34,7 @@
         ["El centro empieza con dos fichas de cada color en las diagonales.", "The centre starts with two discs of each colour on the diagonals."],
         ["Una ficha solo puede ir donde encierre una línea del otro color, que se voltea. No se puede rechazar una jugada disponible.", "A disc goes only where it brackets a run of the other colour, which turns. You may not decline a move that is available."],
         ["Un color sin jugada posible pasa.", "A colour with nowhere to go passes."],
-        ["Cuando ninguno puede mover, se cuentan las fichas. Gana quien tenga menos; con igual número, tablas.", "When neither can move, the discs are counted. Fewer wins; equal is a draw."]
+        ["Cuando nadie pueda jugar, cuente las fichas. Gana quien tenga menos. Si tienen la misma cantidad, hay empate.", "When nobody can play, count the discs. Whoever has fewer wins. If they have the same number, there is a tie."]
       ],
       "board": ["8×8. Dar fichas al otro bando es todo el juego; una esquina es una desventaja.", "8×8. Giving the other side discs is the whole game; a corner is a liability."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -47,7 +47,7 @@
         ["El centro empieza con dos fichas de cada color en las diagonales.", "The centre starts with two discs of each colour on the diagonals."],
         ["Una ficha solo puede ir donde encierre una línea del otro color, que se voltea.", "A disc goes only where it brackets a run of the other colour, which turns."],
         ["Un color sin jugada posible pasa.", "A colour with nowhere to go passes."],
-        ["Cuando ninguno puede mover, se cuentan las fichas. Gana quien tenga más; con igual número, tablas.", "When neither can move, the discs are counted. More wins; equal is a draw."],
+        ["Cuando nadie pueda jugar, cuente las fichas. Gana quien tenga más. Si tienen la misma cantidad, hay empate.", "When nobody can play, count the discs. Whoever has more wins. If they have the same number, there is a tie."],
         ["Si el tablero se queda pequeño, ambos jugadores pueden acordar ampliarlo: la posición pasa al centro del tamaño siguiente y la partida continúa.", "If the board feels small, both players may agree to grow it: the position moves to the centre of the next size up and play goes on."]
       ],
       "board": ["4×4, 6×6 u 8×8, y los tableros más pequeños pueden crecer.", "4×4, 6×6 or 8×8, and the smaller boards can grow."],
@@ -61,7 +61,7 @@
         ["El centro empieza con dos fichas de cada color en las diagonales, como en el tablero pequeño.", "The centre starts with two discs of each colour on the diagonals, as on the small board."],
         ["Una ficha solo puede ir donde encierre una o más del otro color en una línea recta, con una propia en el extremo opuesto. Toda línea encerrada se voltea.", "A disc goes only where it brackets one or more of the other colour in a straight run, with one of your own at the far end. Every bracketed run turns."],
         ["Un color sin jugada posible pasa; el turno sigue con el otro color hasta que ambos estén bloqueados.", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
-        ["Cuando ninguno puede mover, se cuentan las fichas. Gana quien tenga más; con igual número, tablas.", "When neither can move, the discs are counted. More wins; equal is a draw."]
+        ["Cuando nadie pueda jugar, cuente las fichas. Gana quien tenga más. Si tienen la misma cantidad, hay empate.", "When nobody can play, count the discs. Whoever has more wins. If they have the same number, there is a tie."]
       ],
       "board": ["10×10, y solo ese. Se colocan noventa y seis fichas en vez de sesenta, y los bordes están dos casillas más lejos del centro, así que la apertura se alarga mucho antes de que alguno de los bandos toque uno.", "10×10, and only that. Ninety-six discs go down instead of sixty, and the edges are two squares farther from the centre, so the opening runs long before either side touches one."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -74,7 +74,7 @@
         ["La celda central está sellada. Las seis celdas que la rodean empiezan con tres fichas de cada color, alternadas alrededor del anillo.", "The centre cell is sealed. The six cells round it start with three discs of each colour, alternating round the ring."],
         ["Una ficha solo puede ir donde encierre una o más del otro color en una línea recta siguiendo una de las seis direcciones de la retícula, con una propia en el extremo opuesto. Toda línea encerrada se voltea.", "A disc goes only where it brackets one or more of the other colour in a straight run along one of the six lattice directions, with one of your own at the far end. Every bracketed run turns."],
         ["Un color sin jugada posible pasa; el turno sigue con el otro color hasta que ambos estén bloqueados.", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
-        ["Cuando ninguno puede mover, se cuentan las fichas. Gana quien tenga más; con igual número, tablas.", "When neither can move, the discs are counted. More wins; equal is a draw."]
+        ["Cuando nadie pueda jugar, cuente las fichas. Gana quien tenga más. Si tienen la misma cantidad, hay empate.", "When nobody can play, count the discs. Whoever has more wins. If they have the same number, there is a tie."]
       ],
       "board": ["Cuatro hexágonos, todos con el centro sellado: 91 celdas con seis por lado, que es el tablero en el que se juega Hexversi; 37 con cuatro para una partida rápida; 61 con cinco; y 127 con siete, que dura aproximadamente la mitad más que el de 91. Las seis esquinas no se pueden voltear una vez tomadas, y en eso consiste gran parte de la estrategia, igual que en el tablero cuadrado.", "Four hexagons, all with the centre sealed: 91 cells at six a side, which is the board Hexversi is played on; 37 at four for a quick game; 61 at five; and 127 at seven, which runs about half as long again as the 91. The six corners cannot be turned once taken, which is most of the strategy, as on the square."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -86,7 +86,7 @@
       "rules": [
         ["Los jugadores se turnan para colocar una piedra.", "Players take turns placing one stone."],
         ["Flanquee exactamente dos piedras enemigas en línea, con una piedra suya en cada extremo, y el par se captura y se retira. Solo captura la piedra que cierra la trampa: entrar en una posición flanqueada es seguro.", "Flank exactly two enemy stones in a line, with your own stone at each end, and the pair is captured and removed. Only the stone that closes the trap captures — moving into a flanked position is safe."],
-        ["Cinco o más en línea ganan. Capturar cinco pares también gana.", "Five or more in a row wins. Capturing five pairs also wins."],
+        ["Gana quien alinee al menos cinco piedras o capture cinco pares.", "Whoever lines up at least five stones or captures five pairs wins."],
         ["Los puntos capturados vuelven a quedar libres, así que una línea rota puede reconstruirse y un cinco puede evitarse retirando antes una piedra de él.", "Captured points are open again, so a broken line can be rebuilt and a five can be prevented by taking a stone out of it first."]
       ],
       "board": ["Tradicionalmente, un tablero de go de 19×19. Combínelo con la apertura Pro para la forma de torneo.", "Traditionally a 19×19 go board. Pair it with the Pro opening for the tournament form."],
@@ -94,12 +94,12 @@
     },
     "sannuki": {
       "label": ["Sannuki-renju", "Sannuki-renju"],
-      "tagline": ["El juego de captura en el que un flanqueo captura un par o un trío. Ganan quince piedras.", "The capture game where a flank takes a pair or a triple. Fifteen stones win."],
+      "tagline": ["Puede flanquear pares o tríos de piedras para capturarlos. Capturar quince piedras da la victoria.", "You can bracket pairs or groups of three stones to capture them. Capturing fifteen stones wins."],
       "origin": ["Nuestro nombre para la forma de captura de tres, jugada en Occidente como variante de torneo desde la década de 1980.", "Our name for the three-removal form of the capture game, played in the West as a tournament variant since the 1980s."],
       "rules": [
         ["Los jugadores se turnan para colocar una piedra.", "Players take turns placing one stone."],
         ["Flanquee exactamente dos o exactamente tres piedras enemigas en línea, con una piedra suya en cada extremo, y se capturan. Solo captura la piedra que cierra.", "Flank exactly two or exactly three enemy stones in a line, with your own stone at each end, and they are captured. Only the closing stone captures."],
-        ["Cinco o más en línea ganan. Capturar quince piedras también gana.", "Five or more in a row wins. Capturing fifteen stones also wins."],
+        ["Gana quien alinee al menos cinco piedras o capture quince.", "Whoever lines up at least five stones or captures fifteen wins."],
         ["Un cuatro puede romperse capturando una piedra de él, y un punto capturado vuelve a quedar libre.", "A four can be broken by capturing out of it, and a captured point is open again."]
       ],
       "board": ["19×19 tradicionalmente; 15×15 para una partida más corta.", "19×19 traditionally; 15×15 for a shorter game."],

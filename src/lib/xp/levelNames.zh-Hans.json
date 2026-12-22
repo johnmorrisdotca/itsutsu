@@ -367,8 +367,8 @@
     {
       "level": 53,
       "name": "吃过路兵",
-      "note": "国际象棋最奇怪的规则：兵吃掉一个它从没落过的格子上的棋子，也是每个初学者都发誓是编出来的那条。",
-      "back": "En Passant. Chess's strangest rule: a pawn captured on a square it never landed on, and the one every beginner swears was made up.",
+      "note": "国际象棋最奇怪的规则：对方的兵从起始格一次走两格，恰好经过你的兵能吃到的格子，你可以立刻走到那个经过的格子，把对方的兵吃掉。初学者常觉得这条规则是现编的。",
+      "back": "En Passant. Chess's strangest rule: when the opposing pawn advances two squares from its starting square and crosses a square your pawn could capture on, your pawn may immediately move to that crossed square and capture it. Beginners often think the rule was made up on the spot.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -430,8 +430,8 @@
     {
       "level": 62,
       "name": "加倍骰",
-      "note": "双陆棋，纽约，1920年代：一个标着2到64的骰子，以及花一个回合提出把赌注加倍，对方必须接受或认输。",
-      "back": "Doubling Cube. Backgammon, New York, the 1920s: a die marked 2 to 64, and a turn spent offering to double the stakes, which the other side must take or concede.",
+      "note": "双陆棋，20世纪20年代的纽约：骰面标着2到64。轮到你时，可以在掷骰前提议加倍，对方要么接受，要么按原来的倍数认输。",
+      "back": "Doubling Cube. Backgammon, New York in the 1920s: a cube marked from 2 to 64. On your turn, you may offer to double before rolling. The opponent either accepts or resigns at the previous multiplier.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -569,9 +569,9 @@
     },
     {
       "level": 82,
-      "name": "困毙",
-      "note": "国际象棋中的术语，指每走一步都会让局面更糟的局面，而唯一的取胜走法就是不必走。",
-      "back": "Zugzwang. Chess's word for a position where every move makes things worse, and the only winning move would be not to have to.",
+      "name": "逼着",
+      "note": "国际象棋里被迫走出坏棋的局面：如果可以不走，反倒有机会赢。",
+      "back": "Zugzwang. In chess, a position in which being forced to move is harmful. If you could leave the board as it is, you might win.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -632,9 +632,9 @@
     },
     {
       "level": 91,
-      "name": "全收",
-      "note": "红心大战：拿下每一张红心和黑桃Q，也就是本该让你输掉的那些墩，再把全部26分交给其他所有人。",
-      "back": "Shoot the Moon. Hearts: take every heart and the queen of spades, the tricks that should sink you, and hand all 26 points to everybody else.",
+      "name": "打月亮",
+      "note": "红心大战：把所有红桃和黑桃Q都吃下来，把原本会害你输掉的26分全转给其他玩家，每人各记26分。",
+      "back": "Shoot the Moon. In Hearts, take all the hearts and the queen of spades, the tricks that should make you lose, then give all 26 points to each of the other players.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {

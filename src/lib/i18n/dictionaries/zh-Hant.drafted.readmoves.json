@@ -2,7 +2,7 @@
   "phrases": {
     "readmoves.unreadable": { "text": "無法讀取「{text}」。", "back": "Could not read \"{text}\".", "review": { "by": "agent", "on": "2026-12-15" } },
     "readmoves.pass": { "text": "那份清單裡有虛手，這個棋盤目前還無法處理。", "back": "That list has a pass in it, which this board cannot take yet.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "readmoves.nothing": { "text": "那裡面讀不到任何棋步。試試像 H8 K10 J9 這樣的清單，或 SGF 對局。", "back": "Could not read any moves in that. Try a list like H8 K10 J9, or an SGF game.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "readmoves.nothing": { "text": "讀不到棋步。請試著貼上 H8 K10 J9 這類棋步清單，或貼上 SGF 棋譜。", "back": "No moves could be read. Try pasting a move list like H8 K10 J9 or an SGF game record.", "review": { "by": "agent", "on": "2026-12-15" } },
     "readmoves.offBoard": { "text": "「{word}」不是 {size}×{size} 棋盤上的點。", "back": "\"{word}\" is not a point on a {size}×{size} board.", "review": { "by": "agent", "on": "2026-12-15" } }
   }
 }

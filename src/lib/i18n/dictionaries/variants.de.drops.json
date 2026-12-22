@@ -2,7 +2,7 @@
   "variants": {
     "dropFour": {
       "label": ["Fall-Vier", "Drop Four"],
-      "tagline": ["Steine fallen auf den Boden ihrer Spalte. Vier in einer Reihe gewinnen.", "Stones fall to the bottom of their column. Four in a row wins."],
+      "tagline": ["Steine fallen auf den untersten freien Platz in ihrer Spalte. Wer vier in eine Reihe bringt, gewinnt.", "Stones fall into the lowest available position in their column. Whoever makes four in a row wins."],
       "origin": ["Unsere Version des aufrecht stehenden Vier-in-einer-Reihe-Spiels, mit einem Magneten unter dem Brett statt eines Rahmens.", "Our version of the upright four-in-a-row game, with a magnet under the board instead of a frame."],
       "rules": [
         ["Spielen Sie irgendwo in eine Spalte, und der Stein rutscht auf den untersten freien Punkt darin, als stünde das Brett aufrecht und die Steine wären magnetisch.", "Play anywhere in a column and the stone slides to the lowest empty point in it, as if the board were upright and the stones magnetic."],
@@ -64,7 +64,7 @@
     },
     "giveawayDrop": {
       "label": ["Verschenk-Fall", "Giveaway Drop"],
-      "tagline": ["Eine Vier zu bilden verliert. Zwingen Sie Ihr Gegenüber dazu.", "Making four loses. Force your opponent into it."],
+      "tagline": ["Wer vier in eine Reihe bringt, verliert. Zwingen Sie Ihr Gegenüber dazu.", "Whoever makes four in a row loses. Force your opponent to do so."],
       "origin": ["Unsere Version der Verschenk-Variante des Vier-in-einer-Reihe-Spiels.", "Our version of the giveaway four-in-a-row variant."],
       "rules": [
         ["Steine fallen auf den Boden ihrer Spalte.", "Stones fall to the bottom of their column."],

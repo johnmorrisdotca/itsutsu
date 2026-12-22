@@ -5,7 +5,7 @@
         "howTo": ["Touchez une île, puis une autre alignée avec elle : une fois pour un pont, deux fois pour deux, trois fois pour effacer. Ou faites glisser de l’une à l’autre.", "Tap an island, then one in line with it: once for a bridge, twice for two, three times to clear. Or drag between them."],
         "chosen": ["Touchez maintenant une île alignée avec elle, à l’horizontale ou à la verticale.", "Now tap an island in line with it, horizontally or vertically."],
         "crossing": ["Ce pont croiserait un autre pont. Enlevez d’abord l’autre.", "That bridge would cross another. Take the other one away first."],
-        "allNumbers": ["Chaque île a son compte de ponts, mais ce n’est pas encore la solution : sont-elles toutes reliées en un seul groupe?", "Every island has its count of bridges, but it is not the answer yet: are they all joined into one group?"]
+        "allNumbers": ["Chaque île a le bon nombre de ponts. Vérifiez maintenant qu’elles forment toutes un seul réseau.", "Each island has the right number of bridges. Now check that they form a single network."]
       },
       "bridgesCells": {
         ".": ["effacée", "cleared"],
@@ -26,7 +26,7 @@
       "pictureCells": {
         ".": ["effacée", "cleared"],
         "#": ["noircie", "shaded"],
-        "x": ["marquée vide", "marked empty"]
+        "x": ["marquée comme vide", "marked as empty"]
       },
       "pencil": {
         "shikaku": {

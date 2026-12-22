@@ -732,7 +732,7 @@
         }
       },
       "cube": {
-        "label": ["Un cubo de {0}×{0}. Arrastre una pegatina para girar su capa, o arrastre alrededor del cubo para mirarlo.", "A {0}×{0} cube. Drag a sticker to turn its layer, or drag around the cube to look at it."],
+        "label": ["Cubo de {0}×{0}. Arrastre un adhesivo para girar su capa. Arrastre fuera del cubo para cambiar el ángulo de visión.", "A {0}×{0} cube. Drag a sticker to turn its layer. Drag outside the cube to change the viewing angle."],
         "inspecting": ["Échele un vistazo: el reloj arranca en {0} o con su primer giro.", "Look it over: the clock starts in {0} or with your first turn."],
         "howTo": ["Arrastre una pegatina para girar su capa; arrastre alrededor del cubo para mirar. La rueda sobre una pegatina gira su fila, Ctrl+rueda su columna, Mayús+rueda su cara. Teclas: R L U D F B, Mayús para la parte trasera, M E S, x y z, un dígito antes para una capa interior.", "Drag a sticker to turn its layer; drag around the cube to look. Wheel over a sticker turns its row, Ctrl+wheel its column, Shift+wheel its face. Keys: R L U D F B, Shift for back, M E S, x y z, a digit first for an inner layer."],
         "solving": ["Gírelo hasta que cada cara sea de un solo color.", "Turn it until every face is one colour."],
@@ -794,7 +794,7 @@
           "says": ["Un anillo en una celda es un punto de paso: la línea de su color debe pasar por él, y ninguna otra.", "A ring on a cell is a waypoint: the line of its colour must pass through it, and no other line may."]
         },
         "wrap": {
-          "label": ["Envoltura", "Wrap"],
+          "label": ["Bordes que se unen", "Edges that connect"],
           "says": ["Los bordes se unen: una línea que sale por un lado vuelve a entrar por el otro. Arrastre fuera de un borde hasta su copia atenuada y siga desde el extremo de la línea en el lado opuesto.", "The edges join: a line leaving one side comes back in on the other. Drag off an edge onto its faded copy, then carry on from the line's end on the far side."]
         },
         "portals": {

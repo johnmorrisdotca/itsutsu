@@ -37,7 +37,7 @@
         "inspiredBy": ["畫迴路的紙筆謎題", "the loop-drawing pencil puzzle"],
         "origin": ["由日本出版社 Nikoli 發展出來的迴路謎題，在其他地方有許多不同的名稱。輪（wa）在日文裡是環或圈的意思。這裡的謎題由我們的開源套件 Kazu 製作，每一題都只有一個答案。", "A loop puzzle developed by the Japanese publisher Nikoli and found elsewhere under many different names. 輪 (wa) means a ring or circle in Japanese. The puzzles here are made by Kazu, our open-source package, and every puzzle has only one answer."],
         "rules": [
-          ["沿著格線，把圓點連起來，畫出一條單一的封閉迴路。它不能自己交叉，也不能分岔。", "Draw a single closed loop along the lines of the grid, joining the dots. It never crosses itself or branches."],
+          ["沿著格線把圓點連起來，畫出一條封閉迴路。迴路不能交叉或分岔。", "Connect the dots along the grid lines to make one closed loop. The loop cannot cross or branch."],
           ["格子裡的數字表示迴路沿著該格四條邊中的幾條。沒有數字的格子，可以有任意數量。", "A number in a cell says how many of that cell's four sides the loop runs along. A cell with no number can have any."],
           ["點一下兩個圓點之間的線就畫上，再點一下就拿掉。", "Tap a line between two dots to draw it, and again to take it out."],
           ["每個謎題都只有一個答案。計時從你的第一條線開始，到迴路正確時停止。「檢查」會告訴你有幾條線是錯的，但不會告訴你是哪幾條。", "Every puzzle has exactly one answer. The clock starts on your first line and stops when the loop is right. Check tells you how many lines are wrong, never which."],
@@ -62,7 +62,7 @@
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "crossSums": {
-        "label": ["交叉和", "Cross Sums"],
+        "label": ["數字填字", "Cross-sums puzzle."],
         "tagline": ["用 1 到 9 填滿白色格子，讓每一段的總和都等於它的線索，而且數字不重複。", "Fill the white cells with 1 to 9 so every run adds up to its clue and never repeats a digit."],
         "inspiredBy": ["數字加總的填字謎題", "the crossword of sums"],
         "origin": ["由加總組成的填字謎題。為戴爾雜誌（Dell Magazines）工作的加拿大人 Jacob E. Funk 在 1966 年以 Cross Sums 之名發明了它，後來在日本大受歡迎，最廣為人知的名稱也是從那裡傳回來的。合計（gōkei）在日文裡是總和的意思。這裡的謎題由我們的開源套件 Kazu 製作，每一題都只有一個答案。", "A crossword made of sums. Jacob E. Funk, a Canadian working for Dell Magazines, invented it in 1966 under the name Cross Sums, and it became very popular in Japan, from where its best-known name came back. 合計 (gōkei) means a total in Japanese. The puzzles here are made by Kazu, our open-source package, and every puzzle has only one answer."],
@@ -72,7 +72,7 @@
           ["同一段裡，同一個數字不能出現兩次。", "Within one run, no digit may appear twice."],
           ["點一下白色格子，再點一個數字。", "Tap a white cell, then a digit."],
           ["每個謎題都只有一個答案。計時從你的第一個數字開始，到每一段都正確時停止。「檢查」會告訴你有幾個格子是錯的，但不會告訴你是哪幾個。", "Every puzzle has exactly one answer. The clock starts on your first digit and stops when every run is right. Check tells you how many cells are wrong, never which."],
-          ["交叉和在其他地方也叫做 Kakuro、Kakkuro 和 Cross-sums。", "Cross Sums is known elsewhere as Kakuro, Kakkuro and Cross-sums."]
+          ["數字填字也叫做 Kakuro、Kakkuro 和 Cross-sums。", "The cross-sums puzzle is also called Kakuro, Kakkuro and Cross-sums."]
         ],
         "board": ["8×8 是常見的大小，包含放總和的那一列和那一行。6×6 很快；10×10 和 12×12 比較久，最長的段有九格，最適合在平板或電腦上玩，因為格子夠大，好點選。", "8×8 is the usual size, counting the row and column of sums. 6×6 is quick; 10×10 and 12×12 are longer, with runs of up to nine cells, and best on a tablet or a computer, where the cells are big enough to tap."],
         "review": { "by": "agent", "on": "2026-12-15" }
@@ -95,14 +95,14 @@
       },
       "jirai": {
         "label": ["Jirai", "Jirai"],
-        "tagline": ["不用猜任何一步，就翻開每個安全的格子：每個棋盤的發牌方式都讓光靠數字就夠用，形狀有正方形、六角形、愛心或星形。", "Uncover every safe square without a single guess: each board is dealt so that its numbers alone are enough, on squares, hexagons, a heart or a star."],
-        "inspiredBy": ["以踩地雷之名販售的找地雷謎題", "the mine-finding puzzle sold as Minesweeper"],
+        "tagline": ["翻開所有安全格，不用猜。每個棋盤都能只靠數字推理解開，有正方形、六角形、愛心和星形可選。", "Reveal every safe cell without guessing. Each board can be solved using the numbers alone, and comes in square, hexagon, heart and star shapes."],
+        "inspiredBy": ["Minesweeper，俗稱踩地雷的找地雷謎題", "Minesweeper, the mine-finding puzzle commonly known in Taiwan as “stepping on mines.”"],
         "origin": ["由被蓋住的格子組成的格子盤，地雷藏在其中，要靠數字翻開，數字表示一個格子周圍有幾個鄰格是地雷。它的起源有爭議，但在 1990 年代隨著 Microsoft Windows 附贈的遊戲，幾乎傳到了每個人手上。地雷（jirai）在日文裡是地雷的意思。這裡的棋盤由我們的開源套件 Jirai 發出，它會證明每一個棋盤都能只靠線索完成，所以永遠不需要猜。", "A grid of covered squares with mines hidden among them, uncovered with the help of numbers that say how many neighbouring squares of a square are mines. Its origin is disputed, but in the 1990s it reached nearly everyone as a game that came with Microsoft Windows. 地雷 (jirai) means a land mine in Japanese. The boards here are dealt by Jirai, our open-source package, which proves that every one can be completed from its clues alone, so guessing is never needed."],
         "rules": [
           ["翻開每一個沒有地雷的格子。翻開的格子會顯示它的鄰格有幾個是地雷；空白的格子表示沒有，周圍的格子會自動翻開。", "Uncover every square that has no mine. An uncovered square shows how many of its neighbours are mines; a blank one has none, and the squares round it uncover themselves."],
           ["鄰格取決於你選的棋盤：周圍的八格、旁邊的四格、與它相接的六個六角形，或者在環繞式棋盤上，跨過邊緣的格子，因為邊緣是相連的。", "Neighbours depend on the board you choose: the eight squares round one, the four beside it, the six hexagons that touch it, or, on a wraparound board, the squares across the edge, because the edges join."],
-          ["點一下格子就翻開它。打開「旗標」、按住格子不放，或對格子按右鍵，就能在你確定是地雷的格子上插旗，再做一次就拿掉旗子。點一下已插滿旗子的已翻開數字，就會翻開它周圍其餘的格子。", "Tap a square to uncover it. Turn on Flag, press and hold a square, or right-click it, to flag a square you know is a mine, and again to take the flag off. Tap an uncovered number that has all its flags to uncover the rest of the squares round it."],
-          ["你永遠不必猜。棋盤中間已經幫你翻開，而且每個棋盤的發牌方式都讓數字至少總能證明一個格子是安全的或是地雷。", "You never have to guess. The middle of the board is uncovered for you, and every board is dealt so that the numbers always prove at least one square safe or mined."],
+          ["點一下格子就能翻開。長按、按右鍵，或開啟「旗標」後點一下格子，都可以插旗，再做一次就移除旗子。如果某個已翻開的數字旁邊，旗子數量已經等於它的數字，點一下該數字就會翻開其餘相鄰格。", "Tap a cell to reveal it. Long-press, right-click or turn on Flag and tap to place a flag. Repeat to remove a flag. If the number of nearby flags already matches a revealed number, tap that number to reveal the remaining neighbors."],
+          ["不用猜。棋盤中央一開始就已翻開，而且每張棋盤在求解過程中，都能靠數字至少判斷出一格是安全格或地雷。", "No guessing is needed. The center is revealed in advance, and for every board the numbers let you deduce at least one safe cell or one mine at each step of the solution."],
           ["你翻到的地雷會直接在原處插旗，並算作一次失誤，代價和一次「提示」一樣；它不會結束謎題。", "A mine you uncover is flagged where it lies and counted as a mistake, which costs what a Hint does; it does not end the puzzle."],
           ["每個棋盤都有自己的地雷：計時從你的第一步開始，到最後一個安全格子被翻開時停止。「檢查」會告訴你有幾面旗子是錯的，還有幾個安全格子沒翻開，但不會告訴你是哪幾個。「顯示」會標出錯誤的旗子。「提示」會翻開一個數字能證明安全的格子。", "Every board has its own mines: the clock starts on your first move and stops when the last safe square is uncovered. Check says how many flags are wrong and how many safe squares are left, never which. Show marks the wrong flags. Hint uncovers a square the numbers prove safe."]
         ],

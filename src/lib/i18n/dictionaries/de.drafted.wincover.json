@@ -10,7 +10,7 @@
     "wincover.you": { "text": "Sie", "back": "You", "review": { "by": "agent", "on": "2026-12-15" } },
     "wincover.afterTime": { "text": " in {time}", "back": " in {time}", "review": { "by": "agent", "on": "2026-12-15" } },
     "wincover.afterTimeMoves": { "text": " in {time} ({moves})", "back": " in {time} ({moves})", "review": { "by": "agent", "on": "2026-12-15" } },
-    "wincover.againSamePlayers": { "text": "Noch einmal mit denselben Spielenden", "back": "Once more with the same players", "review": { "by": "agent", "on": "2026-12-15" } },
+    "wincover.againSamePlayers": { "text": "Gleiche Runde, gleiche Besetzung", "back": "Another round, same players", "review": { "by": "agent", "on": "2026-12-15" } },
     "wincover.playAgain": { "text": "Noch einmal spielen", "back": "Play again", "review": { "by": "agent", "on": "2026-12-15" } },
     "wincover.computer": { "text": "Der Bot", "back": "The computer", "review": { "by": "agent", "on": "2026-12-15" } }
   }

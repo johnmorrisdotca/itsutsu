@@ -6,7 +6,7 @@
     "wincover.youWin": { "text": "Usted gana", "back": "You win", "review": { "by": "agent", "on": "2026-12-15" } },
     "wincover.wins": { "text": "{who} gana", "back": "{who} wins", "review": { "by": "agent", "on": "2026-12-15" } },
     "wincover.shareWin": { "text": "{who} comparten la victoria", "back": "{who} share the win", "review": { "by": "agent", "on": "2026-12-15" } },
-    "wincover.draw": { "text": "Tablas", "back": "Draw", "review": { "by": "agent", "on": "2026-12-15" } },
+    "wincover.draw": { "text": "Empate", "back": "Tie", "review": { "by": "agent", "on": "2026-12-15" } },
     "wincover.you": { "text": "Usted", "back": "You", "review": { "by": "agent", "on": "2026-12-15" } },
     "wincover.afterTime": { "text": " en {time}", "back": " in {time}", "review": { "by": "agent", "on": "2026-12-15" } },
     "wincover.afterTimeMoves": { "text": " en {time}, en {moves}", "back": " in {time}, in {moves}", "review": { "by": "agent", "on": "2026-12-15" } },

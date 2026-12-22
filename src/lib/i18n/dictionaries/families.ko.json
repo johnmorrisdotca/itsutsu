@@ -1,11 +1,11 @@
 {
   "families": {
     "five-in-a-row": {
-      "blurb": ["고전과 그 토너먼트 형식들이에요. 오목부터 시작하세요. 나머지는 규칙을 더 조인 거예요.", "The classic and its tournament forms. Start with Gomoku; the rest tighten the rules."],
+      "blurb": ["고전 오목과 대회용 변형을 모았어요. 오목부터 시작해 보세요. 나머지는 더 까다로운 규칙으로 둬요.", "Classic Gomoku and its tournament variants. Start with Gomoku. The others have stricter rules."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "drops": {
-      "blurb": ["돌이 자기 열의 맨 아래로 떨어져요. 빠르고, 휴대폰에서 하기 좋아요.", "Stones fall to the bottom of their column. Quick, and good on a phone."],
+      "blurb": ["돌을 넣으면 그 열의 빈칸 중 가장 아래로 떨어져요. 한 판이 빠르고 휴대폰으로도 하기 좋아요.", "A stone drops into the lowest empty cell of its column. Games are quick and play well on a phone."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "flips": {
@@ -17,7 +17,7 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "checkers": {
-      "blurb": ["줄도 대기열도 돌로 가득 찬 판도 없어요. 상대 말을 뛰어넘어 없애거나, 둘 수 있는 수가 하나도 없게 되세요.", "No lines, no queue, no board full of stones. Jump the other side's pieces off, or be left with no move at all."],
+      "blurb": ["줄을 잇거나, 대기열을 살피거나, 판을 가득 채울 필요가 없어요. 상대 말을 뛰어넘어 잡거나 상대가 더는 움직일 수 없게 하면 이겨요.", "There are no lines to make, queues to mind, or boards to fill. Win by jumping and capturing opposing pieces or leaving your opponent with no moves."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "territory": {
@@ -79,7 +79,7 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "chineseCheckers/party": {
-      "why": ["한 기기로 같이 하기, 최대 6명까지: 기기 하나로 2명, 3명, 4명 또는 6명이 하고, 각자 말 열 개를 별 너머로 달리게 해요.", "Pass and play for up to six: two, three, four or six players round one device, each racing ten pieces across the star."],
+      "why": ["기기 하나로 최대 6명이 함께할 수 있어요. 2명, 3명, 4명 또는 6명이 각자 말 열 개를 별의 맞은편 꼭짓점까지 옮겨요.", "Up to six can play together on one device. With two, three, four or six players, each moves their ten pieces to the opposite point of the star."],
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   }

@@ -23,22 +23,22 @@
         "none": {
             "label": ["시계 없음", "No clock"],
           "label": ["시계 없음", "No clock"],
-          "blurb": ["시계는 위로 올라가기만 하고 끝나지 않아요. 얼마든지 천천히 하세요.", "The clock counts up and never runs out: take as long as it takes."]
+          "blurb": ["걸린 시간을 재요. 제한 시간이 없어서 원하는 만큼 천천히 풀 수 있어요.", "The clock counts elapsed time. There is no time limit, so solve at your own pace."]
         },
         "tortoise": {
             "label": ["거북이", "Tortoise"],
           "label": ["거북이", "Tortoise"],
-          "blurb": ["5분에서 거꾸로 세어요. 시간이 다 되면 풀지 못한 채 끝나고, 그때 상태 그대로 저장돼요.", "Five minutes, counting down. Out of time ends it unsolved, and it is kept as it stood."]
+          "blurb": ["제한 시간은 5분이에요. 시간이 다 되면 그때까지 푼 상태로 저장돼요.", "The time limit is five minutes. When it expires, progress up to that point is saved."]
         },
         "fox": {
             "label": ["여우", "Fox"],
           "label": ["여우", "Fox"],
-          "blurb": ["3분에서 거꾸로 세어요. 시간이 다 되면 풀지 못한 채 끝나고, 그때 상태 그대로 저장돼요.", "Three minutes, counting down. Out of time ends it unsolved, and it is kept as it stood."]
+          "blurb": ["제한 시간은 3분이에요. 시간이 다 되면 그때까지 푼 상태로 저장돼요.", "The time limit is three minutes. When it expires, progress up to that point is saved."]
         },
         "rabbit": {
             "label": ["토끼", "Rabbit"],
           "label": ["토끼", "Rabbit"],
-          "blurb": ["1분에서 거꾸로 세어요. 시간이 다 되면 풀지 못한 채 끝나고, 그때 상태 그대로 저장돼요.", "One minute, counting down. Out of time ends it unsolved, and it is kept as it stood."]
+          "blurb": ["제한 시간은 1분이에요. 시간이 다 되면 그때까지 푼 상태로 저장돼요.", "The time limit is one minute. When it expires, progress up to that point is saved."]
         }
       },
       "levelBlurbs": {
@@ -117,7 +117,7 @@
           "hard": ["스톡을 한 번만 넘겨요. 넘긴 카드는 모두 한 번씩만 볼 수 있어요.", "Once through the stock: every card turned is seen once."]
         },
         "freecell": {
-          "medium": ["처음부터 모든 카드가 앞면이에요. 프리 셀이 적을수록 판이 더 어려워져요.", "Every card is face up from the start: fewer free cells make the deal harder."]
+          "medium": ["처음부터 모든 카드가 앞면이에요. 카드를 임시로 둘 수 있는 빈 셀이 적을수록 더 어려워요.", "All cards start face up. Fewer free cells for temporarily holding cards make the game harder."]
         },
         "spider": {
           "medium": ["무늬가 많을수록 게임이 어려워져요. 카드 묶음은 모두 같은 무늬일 때만 통째로 옮길 수 있어요.", "More suits make the game harder: a run moves as a whole only while it is all one suit."]
@@ -140,8 +140,8 @@
         "jirai": {
           "easy": ["여덟 칸 중 한 칸쯤이 지뢰예요.", "About one square in eight is a mine."],
           "medium": ["여섯 칸 중 한 칸쯤이 지뢰예요.", "About one square in six is a mine."],
-          "hard": ["다섯 칸 중 한 칸쯤이 지뢰예요. 클래식 지뢰찾기의 고급 판에 가까워요.", "About one square in five is a mine: closer to the expert board of the classic game."],
-          "extra-hard": ["네 칸 중 한 칸이 지뢰예요. 클래식 지뢰찾기의 고급 판보다 빽빽하지만 찍을 필요는 여전히 없어요.", "One square in four is a mine: thicker than the expert board of the classic game, and still never a guess."]
+          "hard": ["다섯 칸 중 한 칸쯤이 지뢰예요. 일반 지뢰 찾기의 고급 판과 비슷해요.", "About one in five squares is a mine. It is similar to an advanced board in standard Minesweeper."],
+          "extra-hard": ["네 칸 중 한 칸이 지뢰예요. 일반 지뢰 찾기의 고급 판보다 지뢰가 많지만, 찍지 않고 풀 수 있어요.", "One in four squares is a mine. This is denser than an advanced board in standard Minesweeper, but you can solve it without guessing."]
         },
         "koushi": {
           "easy": ["8번 교환으로 풀 수 있고 13번까지 쓸 수 있어요. 가장 흔한 낱말이 나와요.", "Solvable in 8 swaps, with 13 to do it in, and the commonest words."],
@@ -307,8 +307,8 @@
           "word": ["{0}장 뽑기", "draw {0}"]
         },
         "freecell": {
-          "legend": ["프리 셀", "Free cells"],
-          "heading": ["프리 셀", "Free cells"],
+          "legend": ["빈 셀", "Free cells"],
+          "heading": ["빈 셀", "Free cells"],
           "word": {
             "by": 0,
             "is": {
@@ -341,15 +341,15 @@
       "jiraiLevelBlurbs": {
         "easy": ["여덟 칸 중 한 칸쯤이 지뢰예요.", "About one square in eight is a mine."],
         "medium": ["여섯 칸 중 한 칸쯤이 지뢰예요.", "About one square in six is a mine."],
-        "hard": ["다섯 칸 중 한 칸쯤이 지뢰예요. 클래식 지뢰찾기의 고급 판에 가까워요.", "About one square in five is a mine: closer to the expert board of the classic game."],
-        "extra-hard": ["네 칸 중 한 칸이 지뢰예요. 클래식 지뢰찾기의 고급 판보다 빽빽하지만 찍을 필요는 여전히 없어요.", "One square in four is a mine: thicker than the expert board of the classic game, and still never a guess."]
+        "hard": ["다섯 칸 중 한 칸쯤이 지뢰예요. 일반 지뢰 찾기의 고급 판과 비슷해요.", "About one in five squares is a mine. It is similar to an advanced board in standard Minesweeper."],
+        "extra-hard": ["네 칸 중 한 칸이 지뢰예요. 일반 지뢰 찾기의 고급 판보다 지뢰가 많지만, 찍지 않고 풀 수 있어요.", "One in four squares is a mine. This is denser than an advanced board in standard Minesweeper, but you can solve it without guessing."]
       },
       "jiraiGridDisplay": {
         "square": {
-          "blurb": ["기본 세기예요. 모든 칸이 모서리까지 포함해 둘러싼 여덟 칸의 지뢰 수를 세요.", "The classic count: every square counts the mines in the eight squares round it, corners included."]
+          "blurb": ["기본 방식이에요. 각 칸에서 변이나 모서리가 닿는 주변 칸, 최대 여덟 곳의 지뢰를 세어요.", "The standard method. Each cell counts mines in up to eight surrounding cells that touch its edges or corners."]
         },
         "orthogonal": {
-          "blurb": ["모든 칸이 바로 옆의 네 칸, 즉 위, 아래, 왼쪽, 오른쪽의 지뢰만 세요.", "Every square counts only the four beside it: above, below, left and right."]
+          "blurb": ["각 칸은 바로 위, 아래, 왼쪽, 오른쪽에 있는 칸의 지뢰만 세어요.", "Each cell counts mines only in the cells immediately above, below, left, and right."]
         },
         "hex": {
           "blurb": ["칸이 육각형이고, 각 칸이 맞닿은 여섯 칸을 세요.", "The squares are hexagons, and each counts the six that touch it."]

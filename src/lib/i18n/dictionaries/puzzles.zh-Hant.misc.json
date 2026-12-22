@@ -40,7 +40,7 @@
         "loading": ["正在取得你完成的填字…", "Fetching your finished crosswords…"],
         "failed": ["目前無法取得你的填字。請關閉這個視窗再試一次。", "Your crosswords could not be fetched just now. Close this and try again."],
         "empty": ["你還沒有完成任何一個填字。你完成的每一個都會被保存，這張圖會把它們全部排在一起。", "You have not finished a crossword yet. Every one you finish is kept, and this picture lays them all out together."],
-        "emptyLink": ["建立你的第一個 →", "Build your first →"],
+        "emptyLink": ["開始拼第一個填字 →", "Start building your first crossword →"],
         "name": {
           "by": 1,
           "is": {

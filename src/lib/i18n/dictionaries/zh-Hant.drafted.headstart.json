@@ -2,9 +2,9 @@
   "phrases": {
     "headstart.stonesDescription": { "text": "開局前先在星位擺上棋子。之後由另一種顏色先走，貼目為半點。", "back": "Stones set on the star points before the first move. The other colour then moves first, and komi is half a point.", "review": { "by": "agent", "on": "2026-12-15" } },
     "headstart.cornersDescription": { "text": "開局前，這種顏色的棋子先放在角落，任何東西都無法翻動它們。", "back": "Discs of this colour on the corners before the first move, which nothing can ever turn.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "headstart.menDescription": { "text": "開局前從對方底排拿掉的棋子：讓一個兵的讓子，就像棋社過去給的那樣。", "back": "Men taken off the other side's back row before the first move: odds of a man, as the clubs gave them.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "headstart.menDescription": { "text": "開局前先從較強玩家的底排拿掉棋子。讓一個兵是棋社早期常見的讓子方式。", "back": "Before play, take pieces from the stronger player's back rank. Giving odds of one man used to be common in clubs.", "review": { "by": "agent", "on": "2026-12-15" } },
     "headstart.fromGo": { "text": "圍棋", "back": "Go", "review": { "by": "agent", "on": "2026-12-15" } },
-    "headstart.fromOthello": { "text": "奧賽羅", "back": "Othello", "review": { "by": "agent", "on": "2026-12-15" } },
+    "headstart.fromOthello": { "text": "Othello", "back": "Othello", "review": { "by": "agent", "on": "2026-12-15" } },
     "headstart.fromDraughts": { "text": "西洋跳棋", "back": "Draughts", "review": { "by": "agent", "on": "2026-12-15" } },
     "headstart.stones.one": { "text": "1 顆讓子", "back": "1 handicap stone", "review": { "by": "agent", "on": "2026-12-15" } },
     "headstart.stones.other": { "text": "{count} 顆讓子", "back": "{count} handicap stones", "review": { "by": "agent", "on": "2026-12-15" } },
@@ -12,8 +12,8 @@
     "headstart.corners.other": { "text": "{count} 個角落", "back": "{count} corners", "review": { "by": "agent", "on": "2026-12-15" } },
     "headstart.men.one": { "text": "讓對方少一個兵", "back": "a man off the other side", "review": { "by": "agent", "on": "2026-12-15" } },
     "headstart.men.other": { "text": "讓對方少 {count} 個兵", "back": "{count} men off the other side", "review": { "by": "agent", "on": "2026-12-15" } },
-    "headstart.freeTurn.one": { "text": "1 個免費回合", "back": "1 free turn", "review": { "by": "agent", "on": "2026-12-15" } },
-    "headstart.freeTurn.other": { "text": "{count} 個免費回合", "back": "{count} free turns", "review": { "by": "agent", "on": "2026-12-15" } },
+    "headstart.freeTurn.one": { "text": "讓先 1 回合", "back": "One handicap turn.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "headstart.freeTurn.other": { "text": "讓先 {count} 回合", "back": "{count} handicap turns.", "review": { "by": "agent", "on": "2026-12-15" } },
     "headstart.described": { "text": "{colour}的先機：{parts}", "back": "{colour} head start: {parts}", "review": { "by": "agent", "on": "2026-12-15" } }
   }
 }

@@ -3,15 +3,15 @@
     "tables": {
       "partyScreen": {
         "title": ["Gerät weitergeben", "Pass the device on"],
-        "resume": ["Die Partie mit weitergegebenem Gerät fortsetzen", "Continue the pass-and-play game"],
+        "resume": ["Gespeicherte Partie fortsetzen", "Continue saved game"],
         "howMany": ["Wie viele spielen mit?", "How many are playing?"],
         "names": ["Namen, wenn Sie möchten", "Names, if you like"],
         "start": ["Start", "Start"],
-        "again": ["Nochmal spielen, gleicher Tisch", "Play again, same table"],
+        "again": ["Gleiche Besetzung, neue Partie", "Same players, new game"],
         "pick": ["Tippen Sie auf einen Ihrer Steine und dann auf das Ziel. Ein Sprung kann sich fortsetzen: Tippen Sie auf das Feld, auf dem der letzte Sprung landet.", "Tap one of your pieces, then where it should go. A jump can chain: tap where the last jump lands."],
         "stuck": ["Niemand kann ziehen. Die Partie ist beendet, ohne dass jemand gewonnen hat.", "Nobody can move. The game is over with no winner."],
         "kept": ["In diesem Browser gespeichert: Gehen Sie weg und kommen Sie zurück, dann ist es noch da.", "Kept in this browser: leave and come back, and it is here."],
-        "card": ["Weitergabe-Spiel auf diesem Gerät", "Pass-the-device game on this device"],
+        "card": ["Partie an diesem Gerät", "Game on this device"],
         "idleDetail": ["Seit ein paar Minuten hat sich an diesem Tisch nichts bewegt. Hier gibt es keine Uhr; das Spiel wartet einfach.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
         "idleKept": ["Dieses Spiel wird in diesem Browser gespeichert. Es ist noch da, wenn Sie zurückkommen.", "This game is kept in this browser. It will be here when you come back."]
       },
@@ -123,12 +123,12 @@
         "cannot": ["Mir fällt keins ein", "I can't name one"],
         "problems": {
           "letters": ["Bitte nur die Buchstaben des Spiels.", "Only the game's letters, please."],
-          "short": ["Ein Wort mit {0} oder mehr Buchstaben.", "A word of {0} letters or more."],
+          "short": ["Geben Sie ein Wort mit mindestens {0} Buchstaben ein.", "Enter a word with at least {0} letters."],
           "missing": ["Das Wort muss {0} enthalten, die Buchstaben zusammenhängend und in dieser Reihenfolge.", "The word must contain {0}, the letters together and in this order."],
           "unknown": ["{0} steht nicht in der Wortliste der Seite. Versuchen Sie ein anderes oder geben Sie die Runde auf.", "{0} is not in the site's word list. Try another, or give up the round."]
         },
         "lost": {
-          "spelled": ["{0} hat {1} vollendet, ein Wort, und bekommt einen Buchstaben.", "{0} finished {1}, a word, and takes a letter."],
+          "spelled": ["{0} hat das Wort {1} vervollständigt und bekommt einen Buchstaben.", "{0} completed the word {1} and gets a letter."],
           "named": ["{0} hat {1} genannt, also bekommt {2} einen Buchstaben.", "{0} named {1}, so {2} takes a letter."],
           "caught": ["{0} konnte kein Wort nennen und bekommt einen Buchstaben.", "{0} could not name a word, and takes a letter."],
           "example": {
@@ -143,7 +143,7 @@
         "isOut": ["{0} ist ausgeschieden.", "{0} is out."],
         "turn": [" ist am Zug", " is to move"],
         "answering": [" muss ein Wort nennen", " must name a word"],
-        "wins": ["{0} gewinnt: als letzte Person übrig.", "{0} wins: the last player left."],
+        "wins": ["{0} bleibt als letzte Person übrig und gewinnt.", "{0} is the last remaining player and wins."],
         "rounds": {
           "by": 0,
           "is": {
@@ -167,14 +167,14 @@
         "rules": ["Welche Regeln?", "Which rules?"],
         "names": ["Namen, wenn Sie möchten", "Names, if you like"],
         "ruleLine": {
-          "kalah": ["Säen Sie in Ihr Kalaha. Landet der letzte Samen im Kalaha: noch einmal säen. Landet er in einer leeren Mulde: gegenüber erbeuten.", "Sow into your store. Last seed home: sow again. Last in an empty pit: capture across."],
-          "oware": ["Die Kalahas nehmen nur erbeutete Samen auf. Ergibt sich auf der Seite der anderen eine 2 oder 3: Nehmen Sie sie. 25 gewinnen.", "Stores keep captures only. Make 2 or 3 on their side: take them. 25 wins."]
+          "kalah": ["Säen Sie auch in Ihren eigenen Speicher. Landet der letzte Samen dort, ziehen Sie noch einmal. Landet er in einer leeren eigenen Mulde, nehmen Sie ihn und die Samen gegenüber, sofern dort Samen liegen.", "Sow into your own store as well. If the last seed lands there, take another turn. If it lands in an empty pit on your side, capture it and the seeds opposite, provided there are seeds there."],
+          "oware": ["In den Speicher kommen nur geschlagene Samen. Sind in der letzten gegnerischen Mulde nach dem Säen zwei oder drei Samen, nehmen Sie diese und gehen rückwärts weiter, solange auch die jeweils vorherige Mulde zwei oder drei enthält. 25 Samen reichen zum Sieg.", "Only captured seeds go into the store. If the last opposing pit contains two or three seeds after sowing, capture them and go backwards while each preceding pit also holds two or three. 25 seeds are enough to win."]
         },
         "tap": ["Tippen Sie auf eine Ihrer Mulden, in Ihrer Farbe umrandet, um ihre Samen zu säen.", "Tap one of your pits, ringed in your colour, to sow its seeds."],
         "feed": ["{0} hat keine Samen: Sie müssen in deren Reihe säen, wenn Sie können.", "{0} has no seeds: you must sow into their row if you can."],
         "again": ["Noch ein Zug: Der letzte Samen von {0} ist in das eigene Kalaha gefallen.", "Another turn: {0}'s last seed fell in their store."],
         "captured": ["{0} hat {1} erbeutet.", "{0} captured {1}."],
-        "grandSlam": ["Grand Slam: Es würde alle Samen von {1} nehmen, also nimmt {0} keine.", "Grand slam: it would take all {1}'s seeds, so {0} takes none."],
+        "grandSlam": ["Grand Slam: Der Zug von {0} würde alle Samen von {1} schlagen. Deshalb bleiben sie liegen.", "Grand Slam: {0}’s move would capture all of {1}’s seeds. That is why they stay where they are."],
         "seeds": {
           "by": 0,
           "is": {
@@ -206,7 +206,7 @@
         "set": ["Welches Set?", "Which set?"],
         "setLine": {
           "9": ["55 Steine, 10 Runden. Schneller, mit weniger Augen.", "55 tiles, 10 rounds. Quicker, with fewer pips."],
-          "12": ["91 Steine, 13 Runden. Das Set, mit dem das Spiel verkauft wird.", "91 tiles, 13 rounds. The set the game is sold with."],
+          "12": ["91 Steine, 13 Runden. Der Standardsatz.", "91 dominoes, 13 rounds. The standard set."],
           "15": ["136 Steine, 16 Runden. Ein langer Abend.", "136 tiles, 16 rounds. A long evening."]
         },
         "howMany": ["Wie viele spielen mit?", "How many are playing?"],
@@ -220,17 +220,17 @@
           "short": ["Kurzes Spiel", "A short game"]
         },
         "lengthLine": {
-          "full": ["Eine für jedes Doppel, vom höchsten bis zum leeren.", "One for every double, the highest down to blank."],
-          "short": ["Halb so viele, ab dem höchsten Doppel.", "Half as many, from the highest double."]
+          "full": ["Eine Runde pro Doppelstein, vom höchsten bis zum Doppel-Blank.", "One round per double, from highest to double blank."],
+          "short": ["Halb so viele Runden, beginnend mit dem höchsten Doppelstein.", "Half as many rounds, starting with the highest double."]
         },
         "doublesLabel": ["Doppel", "Doubles"],
         "doubles": {
-          "one": ["Eines nach dem anderen", "One at a time"],
+          "one": ["Einzeln", "One at a time"],
           "chain": ["Verkettet", "Chained"]
         },
         "doublesLine": {
-          "one": ["Ein Doppel vor allem anderen bedecken.", "Cover a double before anything else."],
-          "chain": ["Weitere Doppel anlegen, dann zuerst das letzte bedecken.", "Lay more doubles, then cover the last first."]
+          "one": ["Den Doppelstein zuerst abdecken.", "Cover the double first."],
+          "chain": ["Weitere Doppelsteine anlegen, dann den letzten zuerst abdecken.", "Play more doubles, then cover the last one first."]
         },
         "mexicanLabel": ["Mexican Train", "Mexican Train"],
         "mexican": {
@@ -241,7 +241,7 @@
           "any": ["Alle dürfen jederzeit daran anlegen.", "Anybody may lay on it at any time."],
           "ownFirst": ["Erst, wenn Ihre eigene Strecke begonnen hat.", "Only once your own train has begun."]
         },
-        "hub": ["Mitte", "Hub"],
+        "hub": ["Mitteleuropa", "Central Europe"],
         "mexicanTrain": ["Mexican Train", "Mexican Train"],
         "boneyard": ["{0} zum Ziehen", "{0} to draw"],
         "round": ["Runde {0} von {1}", "Round {0} of {1}"],
@@ -255,34 +255,34 @@
         },
         "more": ["+{0}", "+{0}"],
         "pass": ["Gerät an {0} weitergeben", "Pass the device to {0}"],
-        "passNote": ["Die Steine sind verdeckt, bis die Person sagt, dass sie es ist.", "Their tiles are hidden until they say it is them."],
+        "passNote": ["Die Steine bleiben verdeckt, bis die nächste Person bestätigt, dass sie das Gerät hat.", "The dominoes stay hidden until the next player confirms they have the device."],
         "iAm": ["Ich bin {0}", "I’m {0}"],
         "hide": ["Meine Steine verbergen", "Hide my tiles"],
         "yourTiles": ["Steine von {0}", "{0}’s tiles"],
-        "tap": ["Ziehen Sie einen Stein auf eine hervorgehobene Strecke oder tippen Sie ihn und dann die Strecke an. Tippen Sie zweimal auf einen Stein, um ihn dort anzulegen, wo er allein passt.", "Drag a tile onto a lit train, or tap it and then the train. Tap a tile twice to lay it where it alone fits."],
+        "tap": ["Ziehen Sie einen Stein auf eine markierte Strecke oder tippen Sie erst auf den Stein und dann auf die Strecke. Passt der Stein nur an einer Stelle, können Sie ihn per Doppeltippen direkt anlegen.", "Drag a domino onto a marked train or tap the domino and then the train. If it fits in only one place, double-tap it to play it directly."],
         "pick": ["{0} gewählt: Tippen Sie auf eine hervorgehobene Strecke, um ihn anzulegen.", "{0} chosen: tap a lit train to lay it."],
         "nowhere": ["Dieser Stein passt jetzt nirgends.", "That tile goes nowhere now."],
         "draw": ["Stein ziehen", "Draw a tile"],
-        "passTurn": ["Passen: Markierung raus", "Pass: marker out"],
+        "passTurn": ["Passen und Marker setzen", "Pass and set marker"],
         "mustDraw": ["Nichts anzulegen: Ziehen Sie einen Stein.", "Nothing to lay: draw a tile."],
         "mustPass": {
           "by": 0,
           "is": {
-            "true": ["Der gezogene Stein passt nicht: Passen Sie, und Ihre Markierung geht raus.", "The tile drawn will not go: pass, and your marker goes out."],
-            "false": ["Nichts anzulegen und nichts zu ziehen: Passen Sie, und Ihre Markierung geht raus.", "Nothing to lay and nothing to draw: pass, and your marker goes out."]
+            "true": ["Der gezogene Stein passt nicht. Passen Sie und setzen Sie den Marker.", "The domino you drew does not fit. Pass and set the marker."],
+            "false": ["Sie können weder anlegen noch ziehen. Passen Sie und setzen Sie den Marker.", "You can neither play a domino nor draw one. Pass and set the marker."]
           },
-          "other": ["Der gezogene Stein passt nicht: Passen Sie, und Ihre Markierung geht raus.", "The tile drawn will not go: pass, and your marker goes out."]
+          "other": ["Der gezogene Stein passt nicht. Passen Sie und setzen Sie den Marker.", "The domino you drew does not fit. Pass and set the marker."]
         },
         "cover": ["Das Doppel {0} auf {1} muss zuerst bedeckt werden.", "The double {0} on {1} must be covered first."],
         "thinking": ["{0} denkt nach…", "{0} is thinking…"],
         "turn": ["{0} ist am Zug", "{0} to play"],
         "laid": ["{0} hat {1} an {2} angelegt.", "{0} laid {1} on {2}."],
         "drew": ["{0} hat einen Stein gezogen.", "{0} drew a tile."],
-        "passed": ["{0} hat gepasst und die Markierung herausgesetzt.", "{0} passed, and put their marker out."],
+        "passed": ["{0} hat gepasst und den Marker gesetzt.", "{0} passed and set the marker."],
         "roundOver": ["Runde {0} ist vorbei", "Round {0} is over"],
-        "wentOut": ["{0} ist fertig.", "{0} went out."],
+        "wentOut": ["{0} hat den letzten Stein angelegt.", "{0} played their last domino."],
         "blocked": ["Niemand konnte einen Stein anlegen, und es gab nichts mehr zu ziehen.", "Nobody could lay a tile and there was nothing left to draw."],
-        "nextRound": ["Nächste Runde austeilen", "Deal the next round"],
+        "nextRound": ["Nächste Runde starten", "Start next round"],
         "scores": ["Punktestand", "Scores"],
         "pips": {
           "by": 0,
@@ -317,14 +317,14 @@
         "size": ["Brett", "Board"],
         "start": ["Start", "Start"],
         "pass": ["Passen", "Pass"],
-        "resign": ["Aufgeben", "Resign"],
+        "resign": ["Ablehnen", "Decline"],
         "confirmResign": ["Für {0} aufgeben? Das andere Team gewinnt.", "Resign for {0}? The other team wins."],
         "resignYes": ["Ja, aufgeben", "Yes, resign"],
-        "again": ["Nochmal spielen, gleiche Teams", "Play again, same teams"],
-        "noTalking": ["Wer im selben Team spielt, spielt abwechselnd und darf nicht sprechen.", "Partners play in turn and may not talk."],
+        "again": ["Erneut mit denselben Teams", "Play again with the same teams"],
+        "noTalking": ["Teammitglieder wechseln sich ab und dürfen sich während der Partie nicht absprechen.", "Teammates take turns and may not consult during the game."],
         "passed": ["{0} hat gepasst. Ein weiteres Passen beendet jetzt die Partie, und das Brett wird gezählt.", "{0} passed. Another pass now ends the game, and the board is counted."],
-        "counted": ["Zweimal hintereinander gepasst: Das Brett wird gezählt, Steine und umschlossenes Gebiet.", "Two passes in a row: the board is counted, stones and walled-in ground."],
-        "kept": ["In diesem Browser gespeichert: Gehen Sie weg und kommen Sie zurück, dann ist es noch da.", "Kept in this browser: leave and come back, and it is here."],
+        "counted": ["Beide Seiten haben nacheinander gepasst. Jetzt zählen Steine und umschlossenes Gebiet.", "Both sides passed consecutively. Now the stones and enclosed territory are counted."],
+        "kept": ["Die Partie bleibt in diesem Browser gespeichert, bis Sie weiterspielen.", "The game stays saved in this browser until you resume."],
         "idleDetail": ["Seit ein paar Minuten hat sich nichts bewegt. Pair Go hat keine Uhr, also geht nichts verloren.", "Nothing has moved for a couple of minutes. Pair Go has no clock, so nothing is lost."],
         "away": ["Die Pair-Go-Partie wird in diesem Browser gespeichert; kehren Sie zu ihr zurück, wann immer der Tisch bereit ist.", "The Pair Go game is kept in this browser; come back to it whenever the table is ready."],
         "card": ["Pair Go auf diesem Gerät", "Pair Go on this device"],
@@ -334,7 +334,7 @@
         "title": ["Block-Fünf zu viert", "Block Five for four"],
         "offer": ["Gerät weitergeben: 4 Spielende an diesem Gerät", "Pass the device on: 4 players on this device"],
         "resume": ["Block-Fünf-Partie zu viert fortsetzen", "Continue the Block Five game for four"],
-        "lead": ["Ein anderes Spiel als Block-Fünf für zwei: vier Personen an einem Handy oder Tablet, jede mit einer Ecke, und jede legt ihre eigenen einundzwanzig Formen aus ein bis fünf Quadraten. Jedes neue Teil muss eines Ihrer eigenen an einer Ecke berühren und niemals an einer Seite. Wenn niemand mehr ein Teil legen kann, gewinnt, wer die meisten Quadrate bedeckt. Machen Sie Ihren Zug und geben Sie das Gerät dann weiter – oder wählen Sie „Mehrere Geräte“, dann spielen alle auf ihrem eigenen. Hier gibt es keine Wertung.", "A different game from Block Five for two: four people round one phone or tablet, a corner each, each laying their own twenty-one shapes of one to five squares. Every new piece must touch one of your own at a corner and never along a side. When nobody can lay another piece, the most squares covered wins. Take your turn, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
+        "lead": ["Block-Fünf zu viert hat eigene Regeln. Jede Person beginnt in einer Ecke und hat 21 Teile aus je ein bis fünf Quadraten. Nach dem ersten Zug muss jedes neue Teil ein eigenes Teil an einer Ecke berühren. Seitenkontakt mit eigenen Teilen ist verboten. Kann niemand mehr legen, gewinnt, wer die meisten Felder bedeckt hat. Reichen Sie das Handy oder Tablet nach jedem Zug weiter. Mit „Mehrere Geräte“ spielen alle am eigenen Gerät. Die Partie ist ungewertet.", "Block-Fünf for four has its own rules. Each player starts in a corner and has 21 pieces of one to five squares each. After the first turn every new piece must touch one of their pieces at a corner. Sharing an edge with one’s own pieces is forbidden. When nobody can play, whoever covers the most squares wins. Pass the phone or tablet after each turn. With “Multiple devices,” everyone plays on their own device. The game is unrated."],
         "names": ["Die vier Spielenden, jeweils eine Ecke", "The four players, a corner each"],
         "start": ["Start", "Start"],
         "preview": ["Alle beginnen in der Ecke ihrer Farbe.", "Each player starts from the corner in their colour."],
@@ -348,10 +348,10 @@
           "taken": ["Ein Teil davon würde ein bereits belegtes Feld bedecken.", "Part of it would cover a square already taken."],
           "sideTouch": ["Es würde eines Ihrer eigenen Teile an einer Seite berühren.", "It would touch one of your own pieces along a side."],
           "firstCorner": ["Ihr erstes Teil muss Ihr eigenes Eckfeld bedecken.", "Your first piece must cover your own corner square."],
-          "noCorner": ["Es muss eines Ihrer eigenen Teile Ecke an Ecke berühren.", "It must touch one of your own pieces corner to corner."]
+          "noCorner": ["Das Teil muss ein eigenes Teil mit einer Ecke berühren.", "The piece must touch one of your own pieces at a corner."]
         },
         "out": ["Ausgeschieden", "Out"],
-        "sittingOut": ["Setzt für den Rest der Partie aus, weil kein Teil mehr passt: {0}.", "Passing for the rest of the game, with no piece that fits: {0}."],
+        "sittingOut": ["Kann kein Teil mehr legen und setzt bis zum Ende aus: {0}.", "Cannot play any more pieces and sits out until the end: {0}."],
         "squares": {
           "by": 0,
           "is": {
@@ -363,18 +363,18 @@
         "won": ["{0} gewinnt, mit {1} bedeckten Quadraten.", "{0} wins, with {1} squares covered."],
         "shared": ["{0} teilen sich den Sieg, mit je {1} Quadraten.", "{0} share the win, with {1} squares each."],
         "ended": ["Niemand kann ein weiteres Teil legen: Die Partie ist beendet, und die Quadrate werden gezählt.", "Nobody can lay another piece: the game is over, and the squares are counted."],
-        "again": ["Nochmal spielen, gleicher Tisch", "Play again, same table"],
-        "kept": ["In diesem Browser gespeichert: Gehen Sie weg und kommen Sie zurück, dann ist es noch da.", "Kept in this browser: leave and come back, and it is here."],
+        "again": ["Neue Runde mit denselben Personen", "New round with the same players"],
+        "kept": ["Die Partie bleibt in diesem Browser gespeichert, bis Sie weiterspielen.", "The game stays saved in this browser until you resume."],
         "idleDetail": ["Seit ein paar Minuten wurde an diesem Tisch nichts gelegt. Hier gibt es keine Uhr; das Spiel wartet einfach.", "Nothing has been laid at this table for a couple of minutes. There is no clock here; the game simply waits."],
         "idleKept": ["Dieses Spiel wird in diesem Browser gespeichert. Es ist noch da, wenn Sie zurückkommen.", "This game is kept in this browser. It will be here when you come back."],
-        "card": ["Weitergabe-Spiel auf diesem Gerät", "Pass-the-device game on this device"],
+        "card": ["Partie an diesem Gerät", "Game on this device"],
         "about": ["Über Block-Fünf, seine Regeln und sein gewertetes Spiel für zwei", "About Block Five, its rules and its rated game for two"]
       },
       "kept": {
         "title": ["Aus Ihrem Verlauf", "From your history"],
         "going": ["Läuft noch. Machen Sie auf diesem Gerät dort weiter, wo Sie aufgehört haben.", "Still going. Carry on with it on this device, where you left it."],
         "over": ["Beendet. Öffnen Sie sie auf diesem Gerät, um den Tisch so zu sehen, wie er endete.", "Finished. Open it on this device to see the table as it ended."],
-        "left": ["Vor dem Ende beiseitegelegt. Öffnen Sie sie auf diesem Gerät, um dort weiterzumachen, wo sie aufgehört hat.", "Put away before it ended. Open it on this device to carry on from where it stopped."],
+        "left": ["Die Partie wurde vorzeitig verlassen. Öffnen Sie sie auf diesem Gerät, um dort weiterzuspielen, wo Sie aufgehört haben.", "The game was left before it ended. Open it on this device to continue where you left off."],
         "carryOn": ["Hier weitermachen", "Carry on here"],
         "look": ["Beendete Partie öffnen", "Open the finished game"],
         "opening": ["Wird geöffnet…", "Opening…"],
@@ -385,7 +385,7 @@
         "theirs": {
           "title": ["Aus dem Verlauf einer Person", "From a player's history"],
           "whose": ["Gespeichert im Verlauf von", "Kept in the history of"],
-          "lead": ["Auf deren Gerät gespielt und in deren Verlauf gespeichert. Wer wo saß und wie es endete.", "Played on their device and kept in their history. Who sat where, and how it ended."],
+          "lead": ["Die Partie wurde auf dem Gerät dieser Person gespielt und in ihrem Verlauf gespeichert. Hier sehen Sie die Platzverteilung und das Ergebnis.", "The game was played on this person’s device and saved in their history. Here you can see the seat assignments and the outcome."],
           "back": ["Partien dieser Person", "Their games"]
         }
       },
@@ -397,7 +397,7 @@
         "computer": ["Bot", "Computer"],
         "onePerson": ["Jeder Tisch braucht einen Menschen: Mindestens ein Platz gehört Ihnen.", "Every table needs a person: at least one seat is yours."],
         "start": ["Start", "Start"],
-        "kept": ["In diesem Browser gespeichert: Gehen Sie weg und kommen Sie zurück, dann ist es noch da.", "Kept in this browser: leave and come back, and it is here."],
+        "kept": ["Die Partie bleibt in diesem Browser gespeichert, bis Sie weiterspielen.", "The game stays saved in this browser until you resume."],
         "passTo": ["Gerät an {0} weitergeben", "Pass the device to {0}"],
         "passNote": ["Die Karten werden erst gezeigt, wenn die Person das Gerät hat.", "Nobody's cards are shown until they have it."],
         "ready": ["Ich bin {0}: Karten anzeigen", "I am {0}: show my cards"],
@@ -406,7 +406,7 @@
         "thinking": ["{0} denkt nach…", "{0} is thinking…"],
         "over": ["Spiel beendet", "Game over"],
         "won": ["{0} hat gewonnen.", "{0} won."],
-        "again": ["Nochmal spielen, gleicher Tisch", "Play again, same table"],
+        "again": ["Neue Runde mit denselben Personen", "New round with the same players"],
         "keepTurning": ["Weiter aufdecken", "Keep turning"],
         "stopTurning": ["Aufdecken stoppen", "Stop turning"],
         "soundOn": ["Kartengeräusch an", "Card sound on"],
@@ -444,7 +444,7 @@
           },
           "other": ["Bot: {0}", "Computer: {0}"]
         },
-        "buddyLabel": ["Befreundet: {0}", "Buddy: {0}"],
+        "buddyLabel": ["Freundesliste: {0}", "Friends list: {0}"],
         "keptNote": {
           "by": 0,
           "is": {
@@ -459,7 +459,7 @@
         "tenkaLead": ["Tenka für zwei bis sechs Personen an einem Handy oder Tablet: Erobern Sie die Welt Gebiet für Gebiet und geben Sie das Gerät dann weiter – oder wählen Sie „Mehrere Geräte“, dann spielen alle auf ihrem eigenen. Hier gibt es keine Wertung.", "Tenka for two to six people round one phone or tablet: take the world a territory at a time, then pass it on — or choose Several devices, and each plays on their own. Nothing here is rated."],
         "trainLead": ["Mexican Train für zwei bis acht Personen an einem Handy oder Tablet, mit einem Bot auf jedem gewünschten Platz. Die Hände sind geheim: Der Tisch deckt Ihre zwischen den Zügen ab. Oder wählen Sie „Mehrere Geräte“, dann spielen alle auf ihrem eigenen und sehen nur die eigenen Steine. Hier gibt es keine Wertung.", "Mexican Train for two to eight round one phone or tablet, with a computer in any seat you like. Hands are secret: the table covers yours between turns. Or choose Several devices, and each plays on their own, seeing only their own tiles. Nothing here is rated."],
         "title": ["Online-Tisch", "Online table"],
-        "lead": ["Alle auf dem eigenen Gerät. Nur der Platz, der am Zug ist, kann ziehen; alle anderen sehen den Zug eintreffen.", "Each player on their own device. Only the seat whose turn it is can move; everybody else sees it arrive."],
+        "lead": ["Alle spielen auf ihrem eigenen Gerät. Wer am Zug ist, kann spielen. Die anderen sehen den Zug, sobald er gespielt wurde.", "Everyone plays on their own device. Whoever is up can play. The others see the move as soon as it is played."],
         "seatsHeading": ["Spielende", "Players"],
         "yours": ["(Sie)", "(you)"],
         "openSeat": ["Freier Platz", "Open seat"],
@@ -499,7 +499,7 @@
         "myFinishedHint": ["Die neuesten zwanzig Partytische, an denen Sie saßen.", "The newest twenty party tables you sat at."],
         "myYourMove": ["Ihr Zug", "Your move"],
         "myTheirMove": ["Zug von {0}", "{0}’s move"],
-        "myOpen": ["Wartet auf den freien Platz", "Waiting for the open seat"],
+        "myOpen": ["Ein Platz ist noch frei", "A seat is still open"],
         "myNone": ["Keine Online-Tische.", "No online tables."],
         "myNoneFinished": ["Noch keine beendeten Tische.", "No tables finished yet."],
         "myFind": ["Partyspiel finden", "Find a party game"],

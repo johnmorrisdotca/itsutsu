@@ -25,7 +25,7 @@
           ["여섯 개를 모두 따로 두면 핫 다이스예요. 여섯 개를 다시 모두 던지고, 이번 차례에 계속 더해 가요.", "Set aside all six and you have hot dice: throw all six again, and keep adding to your turn."],
           ["누군가 확정을 거듭해서 목표 점수에 이르면, 다른 모든 사람에게 그를 앞지를 기회가 한 번씩 더 있어요. 합계가 가장 높은 사람이 승리하고, 합계가 같으면 함께 승리해요.", "When somebody banks their way to the score, everybody else has one more turn to pass them. The highest total wins, and level totals share it."]
         ],
-        "board": ["1만이 완전한 게임이에요. 5천이나 2천은 더 짧아요. 2~8명이 할 수 있고, 어느 자리든 컴퓨터가 앉을 수 있어요. 판에 올라가려면 필요한 최소 점수가 없어요. 어떤 확정이든 인정돼요.", "Ten thousand is the full game; five thousand or two thousand are shorter. Two to eight can play, with a computer in any seat. There is no least score to get on the board: any bank counts."],
+        "board": ["기본은 10,000점까지예요. 5,000점이나 2,000점을 고르면 더 빨리 끝나요. 2~8명이 할 수 있고 컴퓨터로 어느 자리든 채울 수 있어요. 첫 점수를 등록하는 데 필요한 최소 점수는 없어요. 확정한 점수는 모두 반영돼요.", "The standard game goes to 10,000 points. Choose 5,000 or 2,000 for a shorter game. Two to eight can play and a computer can fill any seat. There is no minimum to get on the scoreboard. Every banked score counts."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "liarsDice": {
@@ -66,7 +66,7 @@
           "turn": ["맨 위의 줄에 누구의 차례인지와 이번 차례에 지금까지 만든 점수가 나와요. 굴리기를 누르거나 트레이를 탭해서 던져요. 따로 둘 주사위를 탭하면 트레이 아래의 버튼에 점수가 나와요. 따로 두기를 누른 다음, 굴리기로 남은 것을 던지거나 확정으로 이번 차례를 지켜요. 점수가 나지 않는 주사위는 점수가 나는 주사위와 함께 고를 수 없어요.", "The line at the top says whose turn it is and what the turn has made so far. Press Roll, or tap the tray, to throw. Tap the dice you want to set aside, and the press under the tray says what they score; press Set aside, then Roll to throw what is left or Bank to keep the turn. Dice that score nothing cannot be chosen together with ones that do."],
           "house": ["주사위는 게임이 새 무작위 시드로 던지고, 모든 던지기는 게임과 함께 저장돼서 페이지를 다시 불러와도 새로 던지지 않아요. 어느 자리든 컴퓨터가 앉을 수 있고, 테이블이 볼 수 있도록 브라우저에서 잠시씩 두어 가며 해요. 주사위 소리는 켤 때까지 꺼져 있어요.", "The dice are thrown by the game from a fresh random seed, and every throw is kept with the game, so a reloaded page throws nothing new. A computer can take any seat and plays in the browser, a moment at a time so the table can watch. The sound of the dice stays off until you turn it on."],
           "more": [
-            ["판에 올라가려면 필요한 최소 점수가 없고, 한 차례 도중에 나중에 던진 두 번째 세 개짜리에 대한 추가 점수도 없어요. 같은 던지기에서 나온 주사위끼리만 함께 점수가 돼요.", "There is no least score to get on the board, and nothing extra for a second set of three thrown later in the turn: only dice from the same throw score together."]
+            ["점수판에 오르는 데 필요한 최소 점수는 없어요. 같은 차례에 주사위 세 개가 같은 눈으로 또 나오더라도, 서로 다른 굴림의 주사위를 합쳐 추가 점수를 받지는 않아요.", "There is no minimum score to get onto the scoreboard. If another triple appears on a later roll of the same turn, dice from separate rolls do not combine for a scoring bonus."]
           ]
         },
         "liarsDice": {

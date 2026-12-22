@@ -1,6 +1,6 @@
 {
   "phrases": {
-    "cubemethod.speedLabel": { "text": "Wie schnell", "back": "How fast", "review": { "by": "agent", "on": "2026-12-15" } },
+    "cubemethod.speedLabel": { "text": "Tempo", "back": "Speed", "review": { "by": "agent", "on": "2026-12-15" } },
     "cubemethod.speedSlow": { "text": "Langsam", "back": "Slow", "review": { "by": "agent", "on": "2026-12-15" } },
     "cubemethod.speedNormal": { "text": "Normal", "back": "Normal", "review": { "by": "agent", "on": "2026-12-15" } },
     "cubemethod.speedFast": { "text": "Schnell", "back": "Fast", "review": { "by": "agent", "on": "2026-12-15" } },

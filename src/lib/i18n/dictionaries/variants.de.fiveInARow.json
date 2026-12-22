@@ -21,14 +21,14 @@
         ["Die Seiten setzen abwechselnd einen Stein.", "Players take turns placing one stone."],
         ["Genau fünf in einer Reihe gewinnen. Eine Überlänge (長連) von sechs oder mehr ist kein Sieg — das Spiel geht einfach weiter.", "Exactly five in a row wins. An overline (長連) of six or more is not a win — play simply continues."],
         ["Schwarz eröffnet immer.", "Black always opens."],
-        ["Sonst ist nichts verboten: Eine Doppeldrei oder eine Doppelvier ist für beide Seiten erlaubt.", "Nothing else is forbidden: a double three or a double four is legal for both sides."]
+        ["Beide Seiten dürfen Doppeldreier und Doppelvierer bilden.", "Both sides may make double threes and double fours."]
       ],
       "board": ["15×15 ist die Turniergröße.", "15×15 is the tournament size."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "renju": {
       "label": ["Renju", "Renju"],
-      "tagline": ["Schwarz darf keine Doppeldrei, keine Doppelvier und keine Überlänge bilden. Weiß darf es.", "Black may not make a double three, a double four or an overline. White may."],
+      "tagline": ["Schwarz darf keine Doppeldreier, Doppelvierer oder Überlängen bilden. Weiß darf alle drei.", "Black may not make double threes, double fours or overlines. White may make all three."],
       "origin": ["Das japanische Turnierspiel, festgelegt vom Internationalen Renju-Verband.", "The Japanese tournament game, codified by the Renju International Federation."],
       "rules": [
         ["Schwarz eröffnet. Schwarz gewinnt mit genau fünf; Weiß gewinnt mit fünf oder mehr.", "Black opens. Black wins with exactly five; white wins with five or more."],
@@ -42,7 +42,7 @@
     },
     "omok": {
       "label": ["Omok", "Omok"],
-      "tagline": ["Die Doppeldrei ist für beide Seiten verboten. Überlängen gewinnen.", "The double three is forbidden for both sides. Overlines win."],
+      "tagline": ["Doppeldreier sind für beide Seiten verboten. Überlängen zählen als Sieg.", "Double threes are forbidden for both sides. Overlines count as wins."],
       "origin": ["Das koreanische Spiel, gespielt auf einem 15×15- oder 19×19-Brett.", "The Korean game, played on a 15×15 or 19×19 board."],
       "rules": [
         ["Die Seiten setzen abwechselnd einen Stein. Schwarz eröffnet.", "Players take turns placing one stone. Black opens."],
@@ -74,7 +74,7 @@
         ["Schwarz eröffnet mit einem einzelnen Stein. Danach setzt jede Seite zwei Steine pro Zug.", "Black opens with a single stone. From then on each player places two stones per turn."],
         ["Sechs oder mehr in einer Reihe gewinnen.", "Six or more in a row wins."],
         ["Nichts ist verboten, und es gibt keinen Tausch: Zwei Steine pro Zug zu setzen gleicht den ersten Zug aus.", "Nothing is forbidden and there is no swap: placing two stones a turn is what balances the first move."],
-        ["Eine Reihe aus vier mit zwei offenen Enden ist schon nicht mehr aufzuhalten, daher kommen Drohungen schneller als bei Gomoku.", "A line of four with both ends open is already unstoppable, so threats arrive faster than in gomoku."]
+        ["Eine Reihe aus vier Steinen mit zwei offenen Enden bindet beide gegnerischen Steine. Kommt eine weitere unabhängige Drohung hinzu, lässt sich der Sieg nicht mehr abwehren.", "A row of four stones with two open ends requires both opposing stones to block. Add another independent threat and the win can no longer be stopped."]
       ],
       "board": ["19×19 ist das Standardbrett. 15×15 ergibt eine kürzere Partie.", "19×19 is the standard board. 15×15 gives a shorter game."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -99,7 +99,7 @@
       "rules": [
         ["Das Brett ist ein Sechseck aus sechseckigen Feldern; ein Stein sitzt dort, wo sich die Linien kreuzen, und jeder Punkt berührt sechs andere, wie beim Brett von Hex. In der Mitte ist nichts gesperrt — der erste Stein der Partie darf dorthin.", "The board is a hexagon of hexagon cells; a stone sits where the lines cross, and each point touches six others, as Hex's own board does. Nothing is sealed at the centre — the first stone of the game may go there."],
         ["Die Seiten setzen abwechselnd einen Stein auf einen freien Punkt.", "Players take turns placing one stone on an empty point."],
-        ["Eine Reihe verläuft nur entlang dreier der sechs Nachbarrichtungen — der eigenen Achsen des Gitters. Die anderen beiden Richtungen, die ein quadratisches Brett als Diagonalen lesen würde, sind hier keine Reihen.", "A line only runs along three of the six neighbour directions — the lattice's own axes. The other two directions a square board would read as diagonals are not lines here."],
+        ["Eine durchgehende Reihe kann entlang jeder der drei Gitterachsen verlaufen, jeweils in beide Richtungen. Die übrigen Diagonalen eines quadratischen Bretts gibt es hier nicht.", "An unbroken line can run along any of the grid’s three axes, in either direction. The other diagonals of a square board do not exist here."],
         ["Fünf oder mehr Steine einer Farbe in einer ununterbrochenen Reihe entlang einer dieser drei Achsen gewinnen.", "Five or more stones of one colour in an unbroken line along one of those three axes wins."],
         ["Schwarz hat den Vorteil des ersten Steins, deshalb wird die Tauschvariante angeboten: Weiß darf den Eröffnungszug von Schwarz als eigenen übernehmen, statt darauf zu antworten.", "Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it."]
       ],

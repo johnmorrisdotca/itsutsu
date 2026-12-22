@@ -24,7 +24,7 @@
     "ending.doorKeep": { "text": "保留", "back": "Keep it", "review": { "by": "agent", "on": "2026-12-15" } },
     "ending.resignFiled": { "text": "认输吗？对方获胜，并记入战绩。", "back": "Resign this game? The other side wins and it is filed in the record.", "review": { "by": "agent", "on": "2026-12-15" } },
     "ending.cancel": { "text": "取消", "back": "Cancel", "review": { "by": "agent", "on": "2026-12-15" } },
-    "ending.cancelAsk": { "text": "取消这局吗？还没有下过，所以没有人获胜，等级分也不会变动。", "back": "Call off this game? Nothing has been played, so nobody wins and no rating moves.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "ending.cancelAsk": { "text": "要取消这局吗？双方都还没走棋，取消后不判胜负，也不影响等级分。", "back": "Cancel this game? Neither side has moved. Cancelling records no result and does not change ratings.", "review": { "by": "agent", "on": "2026-12-15" } },
     "ending.couldNotDo": { "text": "现在无法完成这个操作。", "back": "That could not be done just now.", "review": { "by": "agent", "on": "2026-12-15" } },
     "ending.leaveIt": { "text": "不，保持原样", "back": "No, leave it", "review": { "by": "agent", "on": "2026-12-15" } },
     "ending.star": { "text": "给这局加星标", "back": "Star this game", "review": { "by": "agent", "on": "2026-12-15" } },

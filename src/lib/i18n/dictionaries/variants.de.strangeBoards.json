@@ -61,14 +61,14 @@
         ["In jedem Zug müssen Sie das nächste Domino der Warteschlange legen: zwei Steine nebeneinander, Schwarz-Schwarz, Weiß-Weiß, Schwarz-Weiß oder Weiß-Schwarz. Drehen Sie es, wie Sie möchten.", "Each turn you must lay the next domino in the queue: two stones side by side, black-black, white-white, black-white or white-black. Turn it any way you like."],
         ["Beide Seiten ziehen aus derselben Warteschlange, sodass Ihr fünftes Teil auch das fünfte Teil der Gegenseite ist. Die nächsten drei werden beiden gezeigt.", "Both players draw from the same queue, so your fifth piece is your opponent's fifth piece. The next three are shown to both."],
         ["Fünf in einer Reihe gewinnt für ihre Farbe, egal wer die Steine gelegt hat. Ein Domino, das beide Farben zugleich vollendet, ist ein Remis.", "Five in a row wins for its colour, whoever laid the stones. A domino that completes both colours at once is a draw."],
-        ["Passt kein Domino irgendwohin, wird der Zug ausgelassen; zweimal hintereinander beendet die Partie als Remis.", "If no domino fits anywhere, the turn passes; two passes in a row end the game as a draw."]
+        ["Passt kein Domino, muss die Seite am Zug passen. Passen beide Seiten nacheinander, endet die Partie remis.", "If no domino fits, the side to move must pass. If both sides pass consecutively, the game ends in a draw."]
       ],
       "board": ["Standardmäßig 15×15; 13×13 für eine schärfere Partie, 19×19 für eine lange.", "15×15 by default; 13×13 for a sharper game, 19×19 for a long one."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "blockFive": {
       "label": ["Block-Fünf", "Block Five"],
-      "tagline": ["Gomoku mit fallenden Blöcken: je vier Steine, zwei von jeder Farbe.", "Gomoku with falling-block pieces: four stones each, two of each colour."],
+      "tagline": ["Gomoku mit Formen aus je vier Feldern und zwei Steinen jeder Farbe.", "Gomoku with four-square shapes and two stones of each colour."],
       "origin": ["Unser eigenes Spiel. Die sieben Vier-Felder-Formen, zu zwei und zwei gefärbt, in einer Warteschlange, die beide Seiten teilen.", "Our own game. The seven four-square shapes, coloured two and two, in a queue both players share."],
       "rules": [
         ["In jedem Zug legen Sie das nächste Teil der Warteschlange: eine der sieben Vier-Felder-Formen mit zwei schwarzen und zwei weißen Steinen. Drehen oder spiegeln Sie es, wie Sie möchten.", "Each turn you lay the next piece in the queue: one of the seven four-square shapes, holding two black and two white stones. Rotate or flip it as you like."],
@@ -81,7 +81,7 @@
     },
     "twistFive": {
       "label": ["Dreh-Fünf", "Twist Five"],
-      "tagline": ["Setzen Sie einen Stein, dann drehen Sie ein Viertel des Bretts. Fünf gewinnt.", "Place a stone, then turn one quarter of the board. Five wins."],
+      "tagline": ["Setzen Sie einen Stein und drehen Sie einen Quadranten. Wer fünf in eine Reihe bringt, gewinnt.", "Place a stone and rotate one quadrant. Whoever makes five in a row wins."],
       "origin": ["Unsere Version des Spiels mit der Quadrantendrehung, auf vier 3×3-Quadranten.", "Our version of the quadrant-rotation game, on four 3×3 quadrants."],
       "rules": [
         ["Ein Zug besteht aus zwei Teilen: Setzen Sie einen Stein beliebig, dann drehen Sie einen der vier 3×3-Quadranten um eine Vierteldrehung, in eine der beiden Richtungen.", "A move is two parts: place a stone anywhere, then turn any one of the four 3×3 quadrants a quarter, either way."],
@@ -99,7 +99,7 @@
       "rules": [
         ["Setzen Sie einen Stein, dann drehen Sie einen der vier 2×2-Quadranten um eine Vierteldrehung.", "Place a stone, then turn any one of the four 2×2 quadrants a quarter."],
         ["Vier in einer Reihe, irgendwo und in jeder Farbe, gewinnt nach der Drehung.", "Four in a row, anywhere and for either colour, wins after the turn."],
-        ["Vier für beide zugleich ist ein Remis, ebenso ein volles Brett.", "Four for both at once is a draw, and so is a full board."]
+        ["Bilden beide Seiten gleichzeitig eine Viererreihe, endet die Partie remis. Dasselbe gilt für ein volles Brett ohne Viererreihe.", "If both sides form a line of four at the same time, the game ends in a draw. The same applies to a full board without a line of four."]
       ],
       "board": ["4×4. Schnell und überraschend scharf.", "4×4. Fast and surprisingly sharp."],
       "review": { "by": "agent", "on": "2026-12-15" }

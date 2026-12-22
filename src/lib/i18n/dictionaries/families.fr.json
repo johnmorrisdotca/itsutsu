@@ -1,15 +1,15 @@
 {
   "families": {
     "five-in-a-row": {
-      "blurb": ["Le classique et ses formes de tournoi. Commencez par le Gomoku; les autres resserrent les règles.", "The classic and its tournament forms. Start with Gomoku; the rest tighten the rules."],
+      "blurb": ["Le classique et ses variantes de tournoi. Commencez par le gomoku; les variantes ajoutent des restrictions.", "The classic and its tournament variants. Start with Gomoku; the variants add restrictions."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "drops": {
-      "blurb": ["Les pierres tombent au bas de leur colonne. Rapide, et agréable sur un téléphone.", "Stones fall to the bottom of their column. Quick, and good on a phone."],
+      "blurb": ["Les pièces tombent au bas de leur colonne. Des parties rapides, qui se jouent bien sur un téléphone.", "The pieces fall to the bottom of their column. Quick games that play well on a phone."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "flips": {
-      "blurb": ["Rien n’est à vous avant la fin. Encadrez une suite de l’autre couleur et elle se retourne, ou retirez une paire du plateau.", "Nothing is yours until the end. Bracket a run of the other colour and it turns, or take a pair off the board."],
+      "blurb": ["Rien n’est à vous avant la fin. Encadrez une rangée de pièces adverses pour les retourner, ou retirez une paire du plateau.", "Nothing is yours until the end. Bracket a line of opposing pieces to flip them, or remove a pair from the board."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "strange-boards": {
@@ -17,15 +17,15 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "checkers": {
-      "blurb": ["Pas de lignes, pas de file, pas de plateau plein de pierres. Faites sauter les pièces de l’autre camp, ou ne leur laissez aucun coup.", "No lines, no queue, no board full of stones. Jump the other side's pieces off, or leave them no move at all."],
+      "blurb": ["Ni alignements, ni file de pièces, ni plateau rempli de pierres. Sautez par-dessus les pièces adverses pour les prendre, ou bloquez tous les coups de votre adversaire.", "No alignments, no queue of pieces, no board full of stones. Jump over opposing pieces to capture them, or block all your opponent’s moves."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "territory": {
-      "blurb": ["Aucune ligne à former. On gagne par la position où l’on se trouve à la fin : entourer une plus grande partie du plateau que l’autre camp, réunir vos pions ou vos deux bords, atteindre le côté opposé en premier, ou ne laisser à l’autre camp nulle part où aller.", "No lines to make. Win by where you stand when it ends: surround more of the board than the other side, join your own men or your two edges, reach the far side first, or leave the other side nowhere to go."],
+      "blurb": ["Aucun alignement à former. Selon le jeu, gagnez en entourant plus de territoire que votre adversaire, en réunissant vos pions, en reliant vos deux bords, en atteignant le côté opposé en premier ou en bloquant tous les déplacements adverses.", "No lines to make. Depending on the game, win by surrounding more territory than your opponent, joining your pawns, connecting your two edges, reaching the opposite side first or blocking all the opponent’s moves."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "small-boards": {
-      "blurb": ["Des jeux qu’on peut lire jusqu’au bout, des jeux où l’astuce est de savoir ce qu’il ne faut pas faire, et le Moulin, où l’on pose, déplace et prend des pions.", "Games you can read to the end, games where the trick is what you must not do, and Nine Men's Morris, where men are laid, moved and taken."],
+      "blurb": ["Des jeux où l’on peut prévoir la partie jusqu’au dernier coup, des jeux où tout dépend de ce qu’il faut éviter, et le jeu du moulin, où l’on pose, déplace et prend des pions.", "Games where you can foresee play to the last move, games where everything depends on what to avoid, and Nine Men’s Morris, where you place, move and capture pawns."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "numbers": {
@@ -41,23 +41,23 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "cards": {
-      "blurb": ["Des jeux avec un jeu de cartes dessiné par nous : Solitaire, FreeCell et Araignée pour une personne, et les jeux de cartes en famille autour d’un seul appareil, avec un ordinateur à chaque place vide.", "Games with a deck of cards, drawn by us: Solitaire, FreeCell and Spider for one, and the family card games round one device, with a computer in any empty seat."],
+      "blurb": ["Nous avons dessiné les cartes de ces jeux : solitaire, FreeCell et Spider en solo, ou jeux de cartes en famille sur un seul appareil. L’ordinateur occupe les places libres.", "We drew the cards for these games: solitaire, FreeCell and Spider for one, or family card games on a single device. The computer fills the empty seats."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "table-cards": {
-      "blurb": ["Des jeux de cartes pour une table, joués une carte à la fois avec un ordinateur à chaque place vide : ne prenez aucun cœur, annoncez les levées que vous prendrez, marquez vos points jusqu’à 121 au cribbage, retournez vos cartes à la bataille, ou associez la couleur ou le nombre pour être le premier à vider votre main à Hitotsu.", "Card games for a table, played a card at a time with a computer in any empty seat: take none of the hearts, bid the tricks you will take, peg your way to 121 at cribbage, turn your cards over at War, or match the colour or the number to be first out of cards at Hitotsu."],
+      "blurb": ["Jouez une carte à la fois autour de la table. L’ordinateur occupe les places libres. Évitez de ramasser des cœurs, annoncez combien de levées vous comptez faire, soyez la première personne à atteindre 121 points au cribbage, retournez vos cartes à la bataille ou jouez une carte de même couleur ou de même valeur pour être la première personne à vider votre main à Hitotsu.", "Play one card at a time around the table. The computer fills the empty seats. Avoid taking hearts, bid how many tricks you expect to take, be the first person to reach 121 points in cribbage, turn over your cards in War, or play a card of the same colour or rank to be the first person to empty your hand in Hitotsu."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "tables": {
-      "blurb": ["Le backgammon et les jeux qui se jouent sur son plateau : faites la course pour ramener quinze pions à la maison et frappez les pions isolés de l’autre camp, avec le videau pour un match. Quatre pions à l’arrière, tous sur une seule flèche, trois chacun, hors de la barre, joué pour perdre, ou le jeu romain à trois dés.", "Backgammon and the games played on its board: race fifteen checkers home and hit the other side's blots, with the doubling cube for a match. Four checkers back, all on one point (arrow), three each, off the bar, played to lose, or the Roman game with three dice."],
+      "blurb": ["Le backgammon et les jeux qui se jouent sur le même plateau. Ramenez vos quinze pions dans votre jan intérieur pour les sortir, et frappez les pions isolés de l’autre camp. En match, jouez avec le videau. Les variantes commencent avec quatre pions à l’arrière, tous les pions sur une même flèche ou trois pions par camp. D’autres vous font partir de la barre, jouer pour perdre ou lancer trois dés comme dans le jeu romain.", "Backgammon and games played on the same board. Bring your fifteen checkers into your home board to bear them off, and hit the other side’s blots. In a match, play with the doubling cube. Variants start with four checkers back, all checkers on one point, or three checkers a side. Others have you start from the bar, play to lose or roll three dice as in the Roman game."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dice": {
-      "blurb": ["Des jeux que les dés décident : lancez, gardez ceux que vous voulez et marquez ce qu’ils forment, tentez votre chance, enchérissez sur ce qui se cache sous le gobelet de chacun, faites circuler des jetons autour de la table, ou faites la course pour ramener vos pions à la maison selon ce que montrent les dés.", "Games the dice decide: roll, hold the ones you want and score what they make, press your luck, bid on what is under everybody's cup, pass counters round the table, or race your pawns home by what they show."],
+      "blurb": ["Le hasard est au bout des dés. Lancez-les, gardez ceux que vous voulez et marquez les points de votre combinaison. Selon le jeu, tentez votre chance, misez sur les dés cachés sous les gobelets, faites circuler les jetons autour de la table ou ramenez vos pions à destination avant les autres en suivant le résultat des dés.", "Chance lies in the dice. Roll them, keep the ones you want and score your combination. Depending on the game, push your luck, bid on the dice hidden under the cups, pass counters around the table or get your pawns home before the others as the dice dictate."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "party": {
-      "blurb": ["Des jeux pour un groupe autour d’un téléphone ou d’une tablette. Jouez votre tour, puis passez l’appareil : semez des graines, conquérez le monde, posez des dominos, ou cachez votre armée au joueur d’à côté.", "Games for a group round one phone or tablet. Take your turn, then pass it on: sow seeds, conquer the world, lay dominoes, or hide your army from the player beside you."],
+      "blurb": ["Des jeux pour un groupe autour d’un téléphone ou d’une tablette. À votre tour, semez des graines, conquérez le monde, posez des dominos ou cachez votre armée à la personne à côté de vous. Passez ensuite l’appareil.", "Games for a group around a phone or tablet. On your turn, sow seeds, conquer the world, lay dominoes or hide your army from the person beside you. Then pass the device."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "word-games": {
@@ -65,7 +65,7 @@
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "karakuri": {
-      "blurb": ["De petits jeux pour un doigt, une minute ou deux par niveau. Faites glisser un bloc pour le sortir, séparez les couleurs en les versant, dévissez les plaques, tirez les épingles dans le bon ordre, coupez la bonne corde, dessinez un abri, étirez un bras autour des chevilles, ou choisissez le bon outil pour la tâche. Jeu en solo, jamais coté, sans inscription.", "Small games for a finger, a minute or two a level. Slide a block out, pour the colours apart, unscrew the plates, pull the pins in the right order, cut the right rope, draw a shelter, stretch an arm round the pegs, or choose the right tool for the job. Played alone, never rated, nothing to sign up for."],
+      "blurb": ["De petits jeux qui se jouent d’un doigt, à raison d’une minute ou deux par niveau. Faites glisser un bloc vers la sortie, transvidez les liquides pour séparer les couleurs, dévissez les plaques, retirez les goupilles dans le bon ordre, coupez la bonne corde, dessinez un abri, étirez un bras autour des chevilles ou choisissez l’outil qu’il vous faut. En solo, sans cote ni inscription.", "Small games you can play with one finger, a minute or two per level. Slide a block to the exit, pour liquids to separate the colours, unscrew the plates, pull the pins in the right order, cut the right rope, draw a shelter, stretch an arm around the pegs or choose the tool you need. Solo, without ratings or registration."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "houseki": {
@@ -75,11 +75,11 @@
   },
   "alsoListed": {
     "chineseCheckers/checkers": {
-      "why": ["Aux dames par le nom seulement : rien n’est pris et rien n’est couronné — vous faites la course avec vos dix pièces jusqu’à la pointe opposée de l’étoile.", "Checkers by name only: nothing is taken and nothing is crowned — you are racing your ten pieces to the far point of the star."],
+      "why": ["Les dames chinoises n’ont que le nom en commun avec les dames. Vous ne prenez aucune pièce et aucun pion ne devient une dame : le but est d’amener vos dix pièces à la pointe opposée de l’étoile avant les autres.", "Chinese checkers shares only its name with checkers. You take no pieces and no man becomes a king: the aim is to get your ten pieces to the opposite point of the star before the others."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "chineseCheckers/party": {
-      "why": ["Passer l’appareil, jusqu’à six : deux, trois, quatre ou six joueurs autour d’un seul appareil, chacun faisant la course avec dix pièces à travers l’étoile.", "Pass the device, up to six: two, three, four or six players round one device, each racing ten pieces across the star."],
+      "why": ["À deux, trois, quatre ou six, passez-vous le même appareil. Chaque personne essaie d’amener ses dix pièces de l’autre côté de l’étoile avant les autres.", "With two, three, four or six players, pass the same device around. Each person tries to get their ten pieces across the star before the others."],
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   }

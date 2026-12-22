@@ -26,7 +26,7 @@
       "pictureCells": {
         ".": ["비어 있음", "cleared"],
         "#": ["칠함", "shaded"],
-        "x": ["빈 칸으로 표시함", "marked empty"]
+        "x": ["빈칸으로 표시함", "Marked empty"]
       },
       "pencil": {
         "shikaku": {

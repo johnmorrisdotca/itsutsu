@@ -3,36 +3,36 @@
     {
       "level": 1,
       "name": "동전 넣기",
-      "note": "모든 아케이드 플레이가 시작되던 두 마디, 한 번에 25센트씩.",
-      "back": "Insert Coin. The two words every arcade run began with, one quarter at a time.",
+      "note": "동전 한 닢씩, 25센트를 넣어야 오락실의 한 판이 시작됐어요.",
+      "back": "Insert Coin. An arcade run began by putting in one 25-cent coin at a time.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 2,
       "name": "시작 누르기",
-      "note": "게임이 처음으로 건넨 지시이자, 처음으로 따른 지시.",
-      "back": "Press Start. The first instruction any game ever gave you, and the first one you obeyed.",
+      "note": "게임이 처음으로 건네고, 플레이어가 처음으로 따르는 지시예요.",
+      "back": "Press Start. The first instruction the game gives and the first the player follows.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 3,
       "name": "Pong",
-      "note": "Atari, 1972: 패들 두 개, 공 하나, 그리고 뒤이어 생긴 산업 전체.",
-      "back": "Pong. Atari, 1972: two paddles, one ball, and the whole industry that followed.",
+      "note": "Atari가 1972년에 내놓았어요. 패들 두 개와 공 하나에서 게임 산업이 시작됐어요.",
+      "back": "Pong. Atari launched it in 1972. Two paddles and one ball started a game industry.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 4,
       "name": "조이스틱",
-      "note": "8방향과 맨 위의 빨간 공, 한 세대가 게임을 쥐던 방식.",
-      "back": "Joystick. Eight directions and a red ball on top, the way a generation held a game.",
+      "note": "여덟 방향으로 움직이는 막대와 꼭대기의 빨간 공을 한 세대가 손에 쥐었어요.",
+      "back": "Joystick. A generation held a stick that moved in eight directions with a red ball on top.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 5,
       "name": "Space Invaders",
-      "note": "Taito, 1978: 최고 점수를 저장한 첫 게임이자, 한 나라를 줄 세운 첫 게임.",
-      "back": "Space Invaders. Taito, 1978: the first game to save a high score, and the first to make a nation queue.",
+      "note": "Taito가 1978년에 내놓았어요. 최고 점수를 저장한 첫 게임으로, 한 나라의 플레이어들을 줄 세웠어요.",
+      "back": "Space Invaders. Taito launched it in 1978. It was the first game to save high scores and brought a nation of players to line up.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -45,15 +45,15 @@
     {
       "level": 7,
       "name": "Pac-Man",
-      "note": "Namco, 1980: 노란 동그라미 하나, 유령 네 마리, 그리고 게임계에서 가장 유명한 얼굴.",
-      "back": "Pac-Man. Namco, 1980: a yellow circle, four ghosts, and the most recognised face in games.",
+      "note": "Namco가 1980년에 내놓았어요. 노란 동그라미 하나와 유령 네 마리로 시작해, 게임에서 가장 알아보기 쉬운 얼굴이 됐어요.",
+      "back": "Pac-Man. Namco launched it in 1980. It began with one yellow circle and four ghosts and became the most recognizable face in games.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 8,
       "name": "Donkey Kong",
-      "note": "Nintendo, 1981: Miyamoto의 첫 게임이자, 자라서 Mario가 된 목수.",
-      "back": "Donkey Kong. Nintendo, 1981: Miyamoto's first game, and the carpenter who grew up to be Mario.",
+      "note": "Nintendo가 1981년에 내놓은 Miyamoto의 첫 게임이에요. 여기서 목수로 등장한 캐릭터는 나중에 Mario가 됐어요.",
+      "back": "Donkey Kong. Miyamoto’s first game, released by Nintendo in 1981. The character who appeared as a carpenter here later became Mario.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -100,9 +100,9 @@
     },
     {
       "level": 15,
-      "name": "커넥트 포",
-      "note": "Milton Bradley, 1974: 중력이 돌을 놓아 주는 4목으로, 1988년에 풀렸지만 풀리지 않은 듯 계속 플레이돼요.",
-      "back": "Connect Four. Milton Bradley, 1974: four in a row with gravity doing the placing, solved in 1988 and played as if it never was.",
+      "name": "Connect Four",
+      "note": "Milton Bradley가 1974년에 내놓았어요. 중력으로 돌을 떨어뜨려 네 개를 이어요. 1988년에 해법이 밝혀졌지만 지금도 모르는 것처럼 즐겨요.",
+      "back": "Connect Four. Milton Bradley released it in 1974. Gravity places the pieces in this four-in-a-row game. It was solved in 1988 and people still play it as if it had not been.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -129,8 +129,8 @@
     {
       "level": 19,
       "name": "Game Boy",
-      "note": "1989: 네 가지 녹색 음영, AA 건전지 두 개로 30시간, 그리고 상자 안의 Tetris.",
-      "back": "Game Boy. 1989: four shades of green, thirty hours on two AAs, and Tetris in the box.",
+      "note": "1989년에 나온 휴대용 게임기예요. 네 가지 농도의 녹색 화면과 AA 건전지 네 개를 썼어요. 상자에는 Tetris가 들어 있었어요.",
+      "back": "Game Boy. A handheld released in 1989. It used a screen with four shades of green and four AA batteries. Tetris was in the box.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -255,8 +255,8 @@
     {
       "level": 37,
       "name": "정석",
-      "note": "바둑에서 이미 정해진 귀 수순으로, 외운 뒤에 속담대로 잊어버려요.",
-      "back": "Joseki. Go's settled corner sequences, learned by heart and then, the proverb says, forgotten.",
+      "note": "바둑에서 귀를 두는 대표 수순이에요. ‘정석을 배우고 나면 잊어라’라는 말이 있어요.",
+      "back": "Joseki. Standard sequences played in the corners in Go. There is a saying to forget them after learning them.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -318,8 +318,8 @@
     {
       "level": 46,
       "name": "StarCraft",
-      "note": "Blizzard, 1998: 세 종족, 그 뒤로 아무도 맞추지 못한 균형, 그리고 대한민국이 TV에 올린 게임.",
-      "back": "StarCraft. Blizzard, 1998: three races, a balance nobody has matched since, and a game South Korea put on television.",
+      "note": "Blizzard가 1998년에 내놓았어요. 세 종족의 균형이 오랫동안 회자됐고, 한국에서는 TV로 경기를 중계했어요.",
+      "back": "StarCraft. Blizzard released it in 1998. The balance among its three races was talked about for years, and matches were broadcast on television in South Korea.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -367,8 +367,8 @@
     {
       "level": 53,
       "name": "앙파상",
-      "note": "체스의 가장 이상한 규칙: 폰이 내려앉은 적 없는 칸에서 잡히는 것, 그리고 초보자라면 누구나 지어낸 거라고 맹세하는 규칙.",
-      "back": "En Passant. Chess's strangest rule: a pawn captured on a square it never landed on, and the one every beginner swears was made up.",
+      "note": "상대 폰이 첫 이동에서 두 칸 전진해 내 폰 옆에 서면, 바로 다음 수에 그 폰이 한 칸만 전진한 것처럼 잡을 수 있어요. 처음 배우면 지어낸 규칙처럼 들려요.",
+      "back": "En passant. If an opposing pawn advances two squares on its first move and lands beside yours, on your next turn you can capture it as though it had advanced only one square. To a beginner the rule sounds made up.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -409,8 +409,8 @@
     {
       "level": 59,
       "name": "렌주",
-      "note": "흑의 손을 묶은 오목: 3-3도, 장목도 없어요. 일본, 1899년의 대회 규칙 형태예요.",
-      "back": "Renju. Gomoku with black's hands tied: no double threes, no overlines. The tournament form of the game, Japan, 1899.",
+      "note": "흑에게 삼삼, 사사, 장목을 제한한 오목 종목이에요. 1899년 일본에서 렌주라는 이름이 붙었어요.",
+      "back": "Renju. A competitive form of Gomoku that restricts Black’s double threes, double fours, and overlines. It was named Renju in Japan in 1899.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -430,8 +430,8 @@
     {
       "level": 62,
       "name": "더블링 큐브",
-      "note": "백개먼, 뉴욕, 1920년대: 2부터 64까지 적힌 주사위, 그리고 판돈을 두 배로 하자고 제안하는 데 쓰는 차례로, 상대는 받아들이거나 포기해야 해요.",
-      "back": "Doubling Cube. Backgammon, New York, the 1920s: a die marked 2 to 64, and a turn spent offering to double the stakes, which the other side must take or concede.",
+      "note": "1920년대 뉴욕에서 백개먼에 쓰기 시작했어요. 2부터 64까지 표시된 큐브로 대국 점수를 두 배로 올리자고 제안해요. 상대가 받아들이면 계속 두고, 거절하면 현재 배수로 패배해요.",
+      "back": "Doubling Cube. It came into use in backgammon in 1920s New York. A cube marked from 2 to 64 offers to double the value of a game. The opponent accepts and plays on or declines and loses at the current multiplier.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -527,9 +527,9 @@
     },
     {
       "level": 76,
-      "name": "Honinbo",
-      "note": "바둑에서 가장 오래된 타이틀로, 1612년 Sansa가 처음 차지한 뒤 해마다 다퉈 왔어요. 모든 게임을 통틀어 가장 오래 이어진 선수권이에요.",
-      "back": "Honinbo. Go's oldest title, held first by Sansa in 1612 and fought for every year since: the longest-running championship in any game.",
+      "name": "혼인보",
+      "note": "Sansa가 이끌던 바둑 가문의 이름을 딴 타이틀이에요. 지금의 혼인보 타이틀전은 1941년에 시작됐어요.",
+      "back": "Hon’inbō. The title is named for the Go house led by Sansa. The modern title tournament started in 1941.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -541,9 +541,9 @@
     },
     {
       "level": 78,
-      "name": "Ryuo",
-      "note": "용왕: 쇼기에서 승급한 룩이고, 여덟 개 왕관 중 하나가 이 이름을 따서 지어졌어요.",
-      "back": "Ryuo. Dragon King: shogi's promoted rook, and the title one of its eight crowns is named for.",
+      "name": "용왕",
+      "note": "쇼기에서 비차가 승급하면 용왕이라고 해요. 쇼기의 8대 타이틀 중 하나도 여기서 이름을 땄어요.",
+      "back": "Ryuo (Dragon King). In shogi, a promoted rook is called a Dragon King. One of the game’s eight titles is named for it.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -570,8 +570,8 @@
     {
       "level": 82,
       "name": "추크츠방",
-      "note": "체스에서 모든 수가 상황을 악화시키는 형세를 뜻하는 말이에요. 이기는 유일한 수는 수를 두지 않는 것일 텐데 그럴 수가 없어요.",
-      "back": "Zugzwang. Chess's word for a position where every move makes things worse, and the only winning move would be not to have to.",
+      "note": "어느 수를 두어도 형세가 나빠져서 차례를 넘길 수만 있다면 더 유리한 상태를 뜻해요.",
+      "back": "Zugzwang. A position where any move worsens your position, so passing would be more advantageous if it were allowed.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -632,9 +632,9 @@
     },
     {
       "level": 91,
-      "name": "슈팅 더 문",
-      "note": "하트: 하트 전부와 스페이드 퀸, 즉 나를 가라앉혀야 할 트릭을 모두 가져가서 26점을 전부 다른 플레이어에게 넘겨요.",
-      "back": "Shoot the Moon. Hearts: take every heart and the queen of spades, the tricks that should sink you, and hand all 26 points to everybody else.",
+      "name": "슛 더 문",
+      "note": "하트에서 하트 카드 전부와 스페이드 퀸을 가져가면 상대마다 벌점 26점을 줘요.",
+      "back": "Shoot the Moon. In Hearts, take every heart and the queen of spades to give all 26 penalty points to each other player.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -653,9 +653,9 @@
     },
     {
       "level": 94,
-      "name": "Tengen",
-      "note": "하늘의 시작: 바둑판의 중앙 점이고, 가장 대담한 첫 수이며, 1976년부터 다퉈 온 타이틀이에요.",
-      "back": "Tengen. The origin of heaven: the centre point of the Go board, the boldest first move there is, and a title fought for since 1976.",
+      "name": "천원",
+      "note": "하늘의 한가운데라는 뜻이에요. 바둑판의 중앙 교차점이고, 첫 수로 두기에는 대담한 자리예요. 1976년부터 열린 타이틀전의 이름이기도 해요.",
+      "back": "Tengen, the center of heaven. It is the center point of a Go board, a bold opening move, and the name of a title tournament that began in 1976.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -668,8 +668,8 @@
     {
       "level": 96,
       "name": "37수",
-      "note": "AlphaGo 대 Lee Sedol, 2국, 2016: 어떤 사람도 두지 않을 만 분의 일 확률의 수이고, 기계가 창의적이라고 불린 순간이에요.",
-      "back": "Move 37. AlphaGo v Lee Sedol, game two, 2016: a move no human would play, at one-in-ten-thousand odds, and the moment a machine was called creative.",
+      "note": "2016년 AlphaGo 대 이세돌 제2국에 나온 수예요. 사람이 둘 확률을 만 분의 일로 본 수를 기계가 두자 사람들은 창의적이라고 했어요.",
+      "back": "Move 37. A move in game two of AlphaGo versus Lee Sedol in 2016. People called it creative when a machine made a move it rated at one in ten thousand for a human to play.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {

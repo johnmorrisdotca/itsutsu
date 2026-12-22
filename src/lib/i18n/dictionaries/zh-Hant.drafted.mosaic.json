@@ -26,6 +26,6 @@
     "mosaic.inPlay": { "text": "進行中", "back": "In play", "review": { "by": "agent", "on": "2026-12-15" } },
     "mosaic.wallpaperDrawing": { "text": "正在繪製棋盤⋯⋯", "back": "Drawing the board…", "review": { "by": "agent", "on": "2026-12-15" } },
     "mosaic.wallpaperFailed": { "text": "這個瀏覽器無法繪製棋盤。", "back": "The board could not be drawn in this browser.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "mosaic.wallpaperAlt": { "text": "{name} 的完成棋盤，做成桌布", "back": "The finished board of {name}, as a wallpaper", "review": { "by": "agent", "on": "2026-12-15" } }
+    "mosaic.wallpaperAlt": { "text": "{name} 的終局棋盤桌布", "back": "Wallpaper of {name}'s finished boards.", "review": { "by": "agent", "on": "2026-12-15" } }
   }
 }

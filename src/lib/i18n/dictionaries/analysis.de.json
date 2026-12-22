@@ -7,7 +7,7 @@
     },
     "winning": {
       "label": ["Sie können den Sieg erzwingen", "You can force the win"],
-      "detail": ["Hier gibt es eine Linie, die die Gegenseite nicht aufhalten kann. Sehen Sie sie?", "There is a line here the other side cannot stop. Do you see it?"],
+      "detail": ["Es gibt hier eine Zugfolge, die Ihr Gegenüber nicht abwehren kann. Sehen Sie sie?", "There is a sequence of moves here that your opponent cannot stop. Do you see it?"],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "ahead": {
@@ -17,7 +17,7 @@
     },
     "even": {
       "label": ["Ausgeglichen", "Even"],
-      "detail": ["Noch nichts Erzwungenes auf dem Brett.", "Nothing forced on the board yet."],
+      "detail": ["Noch kann keine Seite etwas erzwingen.", "Neither side can force anything yet."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "danger": {
@@ -32,7 +32,7 @@
     },
     "lost": {
       "label": ["Die Partie ist verloren", "The game is lost"],
-      "detail": ["Die Gegenseite hat einen Sieg, den Sie nicht mehr aufhalten können, falls sie ihn findet.", "The other side has a win you can no longer stop, if they find it."],
+      "detail": ["Ihr Gegenüber kann den Sieg erzwingen, wenn es die richtige Zugfolge findet.", "Your opponent can force a win if they find the right sequence of moves."],
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   },

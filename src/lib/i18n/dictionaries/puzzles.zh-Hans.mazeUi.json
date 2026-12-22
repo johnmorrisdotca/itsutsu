@@ -27,7 +27,7 @@
           },
           "turn": {
             "label": ["整块转动", "Block turns"],
-            "blurb": ["有些由四个管块组成的方块被圈了起来：点按一下，四个一起转四分之一圈，每个转到下一个位置。这是管网，所以每个管块都必须输水。", "Some squares of four pieces are ringed: a tap turns all four together a quarter, each moving round to the next place as it turns. A network, so every piece must carry water."]
+            "blurb": ["有些管块四个一组，用边框圈在一起。点一下，整组就转90度，每块都转到相邻的位置。所有管块都必须通水。", "Some pipe tiles are outlined in groups of four. Tap once to rotate the whole group 90 degrees, moving each tile to the next position. Water must reach every pipe tile."]
           }
         },
         "twists": {

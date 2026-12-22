@@ -60,7 +60,7 @@
       "rules": [
         ["Los jugadores se turnan para colocar una piedra. Las negras abren.", "Players take turns placing one stone. Black opens."],
         ["Gana exactamente cinco en línea. Una línea de más de cinco, no.", "Exactly five in a row wins. An overline does not."],
-        ["Un cinco con una piedra del oponente en ambos extremos no gana (chặn hai đầu). El borde del tablero no cuenta como bloqueo.", "A five with an opponent's stone at both ends does not win (chặn hai đầu). The edge of the board is not a block."],
+        ["Un cinco no gana si hay una piedra rival en cada extremo (chặn hai đầu). El borde del tablero no cuenta como bloqueo.", "A five does not win if there is an opposing stone at each end (chặn hai đầu). The edge of the board does not count as a block."],
         ["Ninguna figura está prohibida para ninguno de los dos bandos.", "No shape is forbidden for either side."]
       ],
       "board": ["Cualquier tamaño; cuanto más grande es el tablero, más espacio para bloquear.", "Any size; the larger the board, the more room to block."],
@@ -81,7 +81,7 @@
     },
     "misereFive": {
       "label": ["Cinco a perder", "Misère Five"],
-      "tagline": ["Cinco en línea hacen perder. Haga que su oponente lo complete.", "Five in a row loses. Make your opponent complete it."],
+      "tagline": ["Cinco en línea hacen perder. Haga que su rival lo complete.", "Five in a row loses. Make your opponent complete it."],
       "origin": ["La forma tradicional a perder del Gomoku.", "The traditional losing form of gomoku."],
       "rules": [
         ["Los jugadores se turnan para colocar una piedra. Cualquiera de los dos colores puede abrir.", "Players take turns placing one stone. Either colour may open."],

@@ -9,14 +9,14 @@
           ["À votre tour, lancez le dé. Tout numéro de 2 à 6 s’ajoute aux points de votre tour, et vous choisissez : relancer, ou encaisser.", "On your turn, throw the die. Any number from 2 to 6 is added to your turn's points, and you choose: throw again, or bank."],
           ["Encaissez, et les points de votre tour s’ajoutent pour de bon à votre score, et le joueur suivant lance.", "Bank, and your turn's points go on your score for good, and the next player throws."],
           ["Lancez un 1, et votre tour est terminé et ses points sont perdus. Ce que vous aviez encaissé plus tôt est à l’abri.", "Throw a 1, and your turn is over and its points are gone. What you banked earlier is safe."],
-          ["Le premier à encaisser jusqu’au score gagne, aussitôt.", "The first to bank their way to the score wins, at once."]
+          ["La première personne à atteindre le pointage cible en encaissant des points gagne sur-le-champ.", "The first person to reach the target by banking points wins immediately."]
         ],
         "board": ["Cinquante points, c’est une partie rapide et cent la partie habituelle. De deux à huit peuvent jouer, avec un ordinateur à n’importe quelle place. L’ordinateur encaisse à vingt, la vieille règle empirique, sauf si quelqu’un est près de gagner.", "Fifty points is a quick game and a hundred the usual one. Two to eight can play, with a computer in any seat. The computer banks at twenty, the old rule of thumb, unless somebody is close to winning."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "tenThousand": {
         "label": ["Dix mille", "Ten Thousand"],
-        "tagline": ["Six dés : mettez de côté ce qui marque, puis relancez le reste ou encaissez le tour avant qu’un lancer ne marque rien.", "Six dice: set aside what scores, then throw the rest or bank the turn before a throw scores nothing."],
+        "tagline": ["Lancez six dés. Gardez ceux qui rapportent des points, puis relancez les autres ou encaissez vos points avant de faire un lancer sans valeur.", "Roll six dice. Keep those that score, then reroll the others or bank your points before a roll scores nothing."],
         "origin": ["Un jeu populaire sans inventeur connu et avec un grand nombre de noms, joué avec six dés ordinaires partout où l’on en a, et nommé ici d’après le score auquel il s’est toujours joué. Personne ne détient les droits du jeu.", "A folk game with no known inventor and a great many names, played with six ordinary dice wherever people have them, and named here for the score it has always been played to. Nobody owns the game."],
         "rules": [
           ["À votre tour, lancez les six dés. Vous devez mettre de côté au moins un dé qui marque, puis relancer les dés restants ou encaisser les points que votre tour a faits.", "On your turn throw all six dice. You must set aside at least one die that scores, then either throw the dice left or bank the points your turn has made."],
@@ -48,7 +48,7 @@
         "origin": ["Un jeu pour toute une table, de la vieille famille où les dés font passer des jetons de main en main et où personne ne décide rien. Son nom ici est le nôtre, tiré du japonais 左右, sayū, « gauche et droite ». Les jetons ne sont que des jetons : ils n’existent qu’à l’intérieur d’une partie et ne valent rien en dehors.", "A game for a whole table, of the old family in which the dice pass counters from hand to hand and nobody decides anything. Its name here is our own, from the Japanese 左右, sayū, \"left and right\". The counters are only counters: they exist inside one game and are worth nothing outside it."],
         "rules": [
           ["Chacun commence avec le même nombre de jetons. À votre tour, lancez un dé pour chaque jeton que vous détenez, trois dés au plus.", "Everybody starts with the same number of counters. On your turn throw one die for each counter you hold, three dice at most."],
-          ["Chaque dé envoie un jeton plus loin : un 1 au joueur à votre gauche, un 2 au joueur à votre droite, un 3 dans la cagnotte. Un 4, un 5 ou un 6 reste avec vous.", "Each die sends a counter on: a 1 to the player on your left, a 2 to the player on your right, a 3 into the pot. A 4, 5 or 6 stays with you."],
+          ["Pour chaque dé qui donne 1, passez un jeton à gauche. Pour un 2, passez-le à droite. Pour un 3, mettez-le dans la cagnotte. Sur un 4, un 5 ou un 6, gardez le jeton.", "For each die showing 1, pass a token left. For a 2, pass it right. For a 3, put it in the pot. On a 4, 5 or 6, keep the token."],
           ["Sans jetons, vous ne lancez pas, mais vous n’êtes pas éliminé : un voisin peut encore vous en passer un.", "Hold no counters and you do not throw, but you are not out: a neighbour may yet pass you one."],
           ["Quand un seul joueur détient encore des jetons, il gagne, et la cagnotte avec.", "When only one player still holds counters, they win, and the pot with them."]
         ],
