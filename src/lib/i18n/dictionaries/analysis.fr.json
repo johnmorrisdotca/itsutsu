@@ -1,44 +1,44 @@
 {
   "outlooks": {
     "won": {
-      "label": ["Won", "Won"],
-      "detail": ["Five in a row. The game is over.", "Five in a row. The game is over."],
-      "ask": "Awaiting translation."
+      "label": ["Victoire", "Victory"],
+      "detail": ["Cinq pierres alignées. La partie est terminée.", "Five stones lined up. The game has ended."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winning": {
-      "label": ["You can force a win", "You can force a win"],
-      "detail": ["There is a line here the other side cannot stop. Do you see it?", "There is a line here the other side cannot stop. Do you see it?"],
-      "ask": "Awaiting translation."
+      "label": ["Vous pouvez forcer la victoire", "You can force the victory"],
+      "detail": ["Vous avez une suite de coups que votre adversaire ne peut pas contrer. La voyez-vous?", "You have a sequence of moves your opponent cannot counter. Do you see it?"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "ahead": {
-      "label": ["You have the initiative", "You have the initiative"],
-      "detail": ["Your threats are the ones being answered. Keep them coming.", "Your threats are the ones being answered. Keep them coming."],
-      "ask": "Awaiting translation."
+      "label": ["Vous menez le jeu", "You are dictating play"],
+      "detail": ["Votre adversaire doit répondre à vos menaces. Continuez d’en créer.", "Your opponent has to answer your threats. Keep creating them."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "even": {
-      "label": ["Even", "Even"],
-      "detail": ["Nothing forced on the board yet.", "Nothing forced on the board yet."],
-      "ask": "Awaiting translation."
+      "label": ["Position équilibrée", "Balanced position"],
+      "detail": ["Pour le moment, aucun coup n’est forcé.", "For now, no move is forced."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "danger": {
-      "label": ["You must answer this", "You must answer this"],
-      "detail": ["There is a threat on the board. Deal with it or it becomes a five.", "There is a threat on the board. Deal with it or it becomes a five."],
-      "ask": "Awaiting translation."
+      "label": ["Vous devez parer la menace", "You must ward off the threat"],
+      "detail": ["Si vous ne parez pas cette menace, votre adversaire alignera cinq pierres.", "If you do not ward off this threat, your opponent will line up five stones."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "critical": {
-      "label": ["One move from losing", "One move from losing"],
-      "detail": ["Block now, in exactly the right place, or the next stone settles it.", "Block now, in exactly the right place, or the next stone settles it."],
-      "ask": "Awaiting translation."
+      "label": ["À un coup de la défaite", "One move away from defeat"],
+      "detail": ["Il faut bloquer maintenant, au bon endroit. Sinon, la prochaine pierre décidera de la partie.", "You must block now, in the right spot. Otherwise the next stone will decide the game."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "lost": {
-      "label": ["This is lost", "This is lost"],
-      "detail": ["Your opponent has a win you can no longer stop, if they find it.", "Your opponent has a win you can no longer stop, if they find it."],
-      "ask": "Awaiting translation."
+      "label": ["Position perdante", "Losing position"],
+      "detail": ["Si votre adversaire trouve la suite gagnante, vous ne pourrez plus l’arrêter.", "If your opponent finds the winning sequence, you will no longer be able to stop it."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "fatalMove": {
-    "label": ["Losing move", "Losing move"],
-    "detail": ["This move handed the game away. It was still playable before it.", "This move handed the game away. It was still playable before it."],
-    "ask": "Awaiting translation."
+    "label": ["Coup perdant", "Move that loses"],
+    "detail": ["Ce coup vous a coûté la partie. Juste avant, vous aviez encore vos chances.", "This move cost you the game. Just before it, you still had a chance."],
+    "review": { "by": "agent", "on": "2026-12-15" }
   }
 }

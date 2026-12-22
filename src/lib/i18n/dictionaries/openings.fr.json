@@ -1,152 +1,152 @@
 {
   "openings": {
     "free": {
-      "label": "Free",
-      "tagline": ["Anywhere, in any order.", "Anywhere, in any order."],
+      "label": "Libre",
+      "tagline": ["N’importe où, dans n’importe quel ordre.", "Anywhere, in any order."],
       "rules": [
-        ["No restriction on where the first stones go.", "No restriction on where the first stones go."]
+        ["Aucune restriction sur l’endroit où vont les premières pierres.", "No restriction on where the first stones go."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "pro": {
       "label": "Pro",
-      "tagline": ["Black's second stone must leave the central 5×5.", "Black's second stone must leave the central 5×5."],
+      "tagline": ["La deuxième pierre de Noir doit sortir du 5×5 central.", "Black's second stone must leave the central 5×5."],
       "rules": [
-        ["Black opens at tengen, the centre point.", "Black opens at tengen, the centre point."],
-        ["White's first stone may go anywhere.", "White's first stone may go anywhere."],
-        ["Black's second stone, move three, must land outside the central 5×5 square.", "Black's second stone, move three, must land outside the central 5×5 square."],
-        ["After that the game is unrestricted. This is also the tournament rule in the capture game.", "After that the game is unrestricted. This is also the tournament rule in the capture game."]
+        ["Noir ouvre au tengen, le point central.", "Black opens at tengen, the centre point."],
+        ["La première pierre de Blanc peut aller n’importe où.", "White's first stone may go anywhere."],
+        ["La deuxième pierre de Noir, le troisième coup, doit se poser en dehors du carré central de 5×5.", "Black's second stone, move three, must land outside the central 5×5 square."],
+        ["Après cela, la partie est sans restriction. C’est aussi la règle de tournoi du jeu de capture.", "After that the game is unrestricted. This is also the tournament rule in the capture game."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longPro": {
       "label": "Long Pro",
-      "tagline": ["Black's second stone must leave the central 7×7.", "Black's second stone must leave the central 7×7."],
+      "tagline": ["La deuxième pierre de Noir doit sortir du 7×7 central.", "Black's second stone must leave the central 7×7."],
       "rules": [
-        ["Black opens at tengen.", "Black opens at tengen."],
-        ["White's first stone may go anywhere.", "White's first stone may go anywhere."],
-        ["Black's second stone, move three, must land outside the central 7×7 square.", "Black's second stone, move three, must land outside the central 7×7 square."],
-        ["A stiffer handicap than Pro for the first player.", "A stiffer handicap than Pro for the first player."]
+        ["Noir ouvre au tengen.", "Black opens at tengen."],
+        ["La première pierre de Blanc peut aller n’importe où.", "White's first stone may go anywhere."],
+        ["La deuxième pierre de Noir, le troisième coup, doit se poser en dehors du carré central de 7×7.", "Black's second stone, move three, must land outside the central 7×7 square."],
+        ["Un handicap plus lourd que Pro pour le premier joueur.", "A stiffer handicap than Pro for the first player."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "swap": {
       "label": "Swap",
-      "tagline": ["One player sets three stones, the other picks a colour.", "One player sets three stones, the other picks a colour."],
+      "tagline": ["Un joueur place trois pierres, l’autre choisit une couleur.", "One player sets three stones, the other picks a colour."],
       "rules": [
-        ["Player 1 places three stones: black, white, black, anywhere on the board.", "Player 1 places three stones: black, white, black, anywhere on the board."],
-        ["Player 2 looks at the position and chooses to play black or white.", "Player 2 looks at the position and chooses to play black or white."],
-        ["White moves next, whoever holds it. The chooser's clock runs while they decide.", "White moves next, whoever holds it. The chooser's clock runs while they decide."]
+        ["Le joueur 1 place trois pierres : noire, blanche, noire, n’importe où sur le plateau.", "Player 1 places three stones: black, white, black, anywhere on the board."],
+        ["Le joueur 2 regarde la position et choisit de jouer Noir ou Blanc.", "Player 2 looks at the position and chooses to play black or white."],
+        ["Blanc joue ensuite, peu importe qui le tient. La minuterie de celui qui choisit tourne pendant qu’il décide.", "White moves next, whoever holds it. The chooser's clock runs while they decide."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "swap2": {
       "label": "Swap2",
-      "tagline": ["As Swap, but the chooser may add two stones and hand the choice back.", "As Swap, but the chooser may add two stones and hand the choice back."],
+      "tagline": ["Comme Swap, mais celui qui choisit peut ajouter deux pierres et renvoyer le choix à l’autre.", "As Swap, but the chooser may add two stones and hand the choice back."],
       "rules": [
-        ["Player 1 places three stones: black, white, black.", "Player 1 places three stones: black, white, black."],
-        ["Player 2 chooses: play black, play white, or add two more stones — white then black — and let Player 1 choose the colour instead.", "Player 2 chooses: play black, play white, or add two more stones — white then black — and let Player 1 choose the colour instead."],
-        ["White moves next once colours are settled.", "White moves next once colours are settled."],
-        ["The opening used at the Gomoku World Championship, because a fair three-stone position is hard to set.", "The opening used at the Gomoku World Championship, because a fair three-stone position is hard to set."]
+        ["Le joueur 1 place trois pierres : noire, blanche, noire.", "Player 1 places three stones: black, white, black."],
+        ["Le joueur 2 choisit : jouer Noir, jouer Blanc, ou ajouter deux pierres de plus — blanche puis noire — et laisser plutôt le joueur 1 choisir la couleur.", "Player 2 chooses: play black, play white, or add two more stones — white then black — and let Player 1 choose the colour instead."],
+        ["Blanc joue ensuite, une fois les couleurs réglées.", "White moves next once colours are settled."],
+        ["L’ouverture utilisée au Championnat du monde de gomoku, parce qu’il est difficile d’établir une position équitable à trois pierres.", "The opening used at the Gomoku World Championship, because a fair three-stone position is hard to set."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "rif": {
       "label": "RIF",
-      "tagline": ["The classic renju opening: centre, 3×3, 5×5, then white may swap.", "The classic renju opening: centre, 3×3, 5×5, then white may swap."],
+      "tagline": ["L’ouverture classique du renju : centre, 3×3, 5×5, puis Blanc peut échanger.", "The classic renju opening: centre, 3×3, 5×5, then white may swap."],
       "rules": [
-        ["Black opens at tengen.", "Black opens at tengen."],
-        ["White's first stone must touch it, inside the central 3×3.", "White's first stone must touch it, inside the central 3×3."],
-        ["Black's second stone must land inside the central 5×5.", "Black's second stone must land inside the central 5×5."],
-        ["White then chooses to keep white or take black. The full tournament rule also has black offer two fifth moves for white to reject one; that step is not enforced here.", "White then chooses to keep white or take black. The full tournament rule also has black offer two fifth moves for white to reject one; that step is not enforced here."]
+        ["Noir ouvre au tengen.", "Black opens at tengen."],
+        ["La première pierre de Blanc doit la toucher, à l’intérieur du 3×3 central.", "White's first stone must touch it, inside the central 3×3."],
+        ["La deuxième pierre de Noir doit se poser à l’intérieur du 5×5 central.", "Black's second stone must land inside the central 5×5."],
+        ["Blanc choisit alors de garder Blanc ou de prendre Noir. La règle complète de tournoi veut aussi que Noir propose deux cinquièmes coups pour que Blanc en rejette un; cette étape n’est pas appliquée ici.", "White then chooses to keep white or take black. The full tournament rule also has black offer two fifth moves for white to reject one; that step is not enforced here."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "sakata": {
       "label": "Sakata",
-      "tagline": ["The RIF start and swap; then the fifth stone stays inside the 7×7.", "The RIF start and swap; then the fifth stone stays inside the 7×7."],
+      "tagline": ["Le départ RIF et l’échange; puis la cinquième pierre reste à l’intérieur du 7×7.", "The RIF start and swap; then the fifth stone stays inside the 7×7."],
       "rules": [
-        ["Black opens at tengen, white's first stone touches it inside the 3×3, and black's second lands inside the 5×5.", "Black opens at tengen, white's first stone touches it inside the 3×3, and black's second lands inside the 5×5."],
-        ["White then chooses to keep white or take black.", "White then chooses to keep white or take black."],
-        ["White's second stone, move four, may go anywhere.", "White's second stone, move four, may go anywhere."],
-        ["Black's third stone, move five, must land inside the central 7×7. There is one fifth move, not a choice of them, which is what sets Sakata apart from the RIF rule.", "Black's third stone, move five, must land inside the central 7×7. There is one fifth move, not a choice of them, which is what sets Sakata apart from the RIF rule."]
+        ["Noir ouvre au tengen, la première pierre de Blanc le touche à l’intérieur du 3×3, et la deuxième de Noir se pose à l’intérieur du 5×5.", "Black opens at tengen, white's first stone touches it inside the 3×3, and black's second lands inside the 5×5."],
+        ["Blanc choisit alors de garder Blanc ou de prendre Noir.", "White then chooses to keep white or take black."],
+        ["La deuxième pierre de Blanc, le quatrième coup, peut aller n’importe où.", "White's second stone, move four, may go anywhere."],
+        ["La troisième pierre de Noir, le cinquième coup, doit se poser à l’intérieur du 7×7 central. Il y a un seul cinquième coup, et non un choix entre plusieurs, ce qui distingue Sakata de la règle RIF.", "Black's third stone, move five, must land inside the central 7×7. There is one fifth move, not a choice of them, which is what sets Sakata apart from the RIF rule."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "tarannikov": {
       "label": "Tarannikov",
-      "tagline": ["Five nested squares, and a chance to swap after each of the first five stones.", "Five nested squares, and a chance to swap after each of the first five stones."],
+      "tagline": ["Cinq carrés emboîtés, et une chance d’échanger après chacune des cinq premières pierres.", "Five nested squares, and a chance to swap after each of the first five stones."],
       "rules": [
-        ["The first stone goes on tengen; the second inside the 3×3, the third inside the 5×5, the fourth inside the 7×7 and the fifth inside the 9×9.", "The first stone goes on tengen; the second inside the 3×3, the third inside the 5×5, the fourth inside the 7×7 and the fifth inside the 9×9."],
-        ["After each of those five stones, the player who did not lay it may swap colours or keep their own.", "After each of those five stones, the player who did not lay it may swap colours or keep their own."],
-        ["Colours alternate as usual throughout; only the seats holding them change.", "Colours alternate as usual throughout; only the seats holding them change."],
-        ["From the sixth stone the game is unrestricted. Because the swap comes so often, an unbalanced stone at any point simply hands its colour away.", "From the sixth stone the game is unrestricted. Because the swap comes so often, an unbalanced stone at any point simply hands its colour away."]
+        ["La première pierre va sur le tengen; la deuxième à l’intérieur du 3×3, la troisième à l’intérieur du 5×5, la quatrième à l’intérieur du 7×7 et la cinquième à l’intérieur du 9×9.", "The first stone goes on tengen; the second inside the 3×3, the third inside the 5×5, the fourth inside the 7×7 and the fifth inside the 9×9."],
+        ["Après chacune de ces cinq pierres, le joueur qui ne l’a pas posée peut échanger les couleurs ou garder la sienne.", "After each of those five stones, the player who did not lay it may swap colours or keep their own."],
+        ["Les couleurs alternent comme d’habitude tout du long; seules les places qui les tiennent changent.", "Colours alternate as usual throughout; only the seats holding them change."],
+        ["À partir de la sixième pierre, la partie est sans restriction. Comme l’échange revient si souvent, une pierre déséquilibrée, à n’importe quel moment, cède simplement sa couleur à l’autre.", "From the sixth stone the game is unrestricted. Because the swap comes so often, an unbalanced stone at any point simply hands its colour away."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "handicaps": {
     "doubleThree": {
-      "description": ["May not make two open threes with one stone.", "May not make two open threes with one stone."],
+      "description": ["Ne peut pas former deux trois ouverts avec une seule pierre.", "May not make two open threes with one stone."],
       "from": ["Renju, Omok", "Renju, Omok"],
-      "label": ["No double three", "No double three"],
-      "ask": "Awaiting translation."
+      "label": ["Pas de double trois", "No double three"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "doubleFour": {
-      "description": ["May not make two fours with one stone.", "May not make two fours with one stone."],
+      "description": ["Ne peut pas former deux quatre avec une seule pierre.", "May not make two fours with one stone."],
       "from": ["Renju", "Renju"],
-      "label": ["No double four", "No double four"],
-      "ask": "Awaiting translation."
+      "label": ["Pas de double quatre", "No double four"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "overline": {
-      "description": ["May not make six or more in a row at all, and six never wins.", "May not make six or more in a row at all, and six never wins."],
+      "description": ["Ne peut jamais faire six alignés ou plus, et six ne gagnent jamais.", "May not make six or more in a row at all, and six never wins."],
       "from": ["Renju", "Renju"],
-      "label": ["No overline", "No overline"],
-      "ask": "Awaiting translation."
+      "label": ["Pas de surligne", "No overline"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "exactLine": {
-      "description": ["An overline does not win; the line must be exactly the length.", "An overline does not win; the line must be exactly the length."],
-      "from": ["Tournament Gomoku, Renju", "Tournament Gomoku, Renju"],
-      "label": ["Exactly five", "Exactly five"],
-      "ask": "Awaiting translation."
+      "description": ["Une surligne ne gagne pas; la ligne doit avoir exactement la longueur voulue.", "An overline does not win; the line must be exactly the length."],
+      "from": ["Gomoku de tournoi, Renju", "Tournament Gomoku, Renju"],
+      "label": ["Exactement cinq", "Exactly five"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "openLine": {
-      "description": ["A line shut in at both ends by the opponent does not win.", "A line shut in at both ends by the opponent does not win."],
+      "description": ["Une ligne enfermée aux deux bouts par l’adversaire ne gagne pas.", "A line shut in at both ends by the opponent does not win."],
       "from": ["Caro", "Caro"],
-      "label": ["Open line only", "Open line only"],
-      "ask": "Awaiting translation."
+      "label": ["Ligne ouverte seulement", "Open line only"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longerLine": {
-      "description": ["Needs one more stone in a row than the opponent.", "Needs one more stone in a row than the opponent."],
-      "from": ["A traditional gomoku handicap", "A traditional gomoku handicap"],
-      "label": ["One more in a row", "One more in a row"],
-      "ask": "Awaiting translation."
+      "description": ["Demande une pierre de plus alignée que l’adversaire.", "Needs one more stone in a row than the opponent."],
+      "from": ["Un handicap traditionnel du gomoku", "A traditional gomoku handicap"],
+      "label": ["Une de plus alignée", "One more in a row"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "singleStone": {
-      "description": ["Places one stone a turn where the game gives two.", "Places one stone a turn where the game gives two."],
+      "description": ["Pose une pierre par tour là où le jeu en donne deux.", "Places one stone a turn where the game gives two."],
       "from": ["Connect6", "Connect6"],
-      "label": ["One stone a turn", "One stone a turn"],
-      "ask": "Awaiting translation."
+      "label": ["Une pierre par tour", "One stone a turn"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "noCaptures": {
-      "description": ["Flanking a pair takes nothing.", "Flanking a pair takes nothing."],
+      "description": ["Encadrer une paire ne prend rien.", "Flanking a pair takes nothing."],
       "from": ["Ninuki-renju", "Ninuki-renju"],
-      "label": ["No captures", "No captures"],
-      "ask": "Awaiting translation."
+      "label": ["Aucune capture", "No captures"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "secondStone": {
     "0": {
-      "label": ["Anywhere", "Anywhere"],
-      "ask": "Awaiting translation."
+      "label": ["N’importe où", "Anywhere"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "2": {
-      "label": ["Outside the central 5×5", "Outside the central 5×5"],
-      "ask": "Awaiting translation."
+      "label": ["Hors du 5×5 central", "Outside the central 5×5"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "3": {
-      "label": ["Outside the central 7×7", "Outside the central 7×7"],
-      "ask": "Awaiting translation."
+      "label": ["Hors du 7×7 central", "Outside the central 7×7"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }
