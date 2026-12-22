@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
+import { withWords } from "@/components/i18n/PageWords";
 import { Page } from "@/components/layout/Page";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SetUpGame } from "@/components/live/SetUpGame";
@@ -47,7 +48,7 @@ export async function generateMetadata({ params }: PageProps<"/games/[slug]/new"
  * says which. Both keep the game in the path, which is where this site puts
  * identity, and everything else they already know arrives in the query.
  */
-export default async function SetUpPage({ params, searchParams }: PageProps<"/games/[slug]/new">) {
+async function SetUpPage({ params, searchParams }: PageProps<"/games/[slug]/new">) {
   const [{ slug }, asked] = await Promise.all([params, searchParams]);
   // A casual game has one choice, its level, kept in the browser: nothing to read on the server.
   const casual = casualKindFor(slug);
@@ -107,3 +108,5 @@ export default async function SetUpPage({ params, searchParams }: PageProps<"/ga
     </Page>
   );
 }
+
+export default withWords("games/[slug]/new", SetUpPage);

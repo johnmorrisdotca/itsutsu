@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withWords } from "@/components/i18n/PageWords";
 import { gameNameFor } from "@/lib/catalogue/gameKeys";
 import Link from "@/components/ui/Link";
 import { notFound } from "next/navigation";
@@ -70,7 +71,7 @@ export async function generateMetadata({ params }: PageProps<"/games/[slug]/begi
  * identity in the path. That is not in tension with /games/new offering the game
  * as a choice: there it is a question, and here it is the subject.
  */
-export default async function DoorstepPage({ params, searchParams }: PageProps<"/games/[slug]/begin">) {
+async function DoorstepPage({ params, searchParams }: PageProps<"/games/[slug]/begin">) {
   const [{ slug }, asked] = await Promise.all([params, searchParams]);
   const variant = variantFor(slug);
   if (variant === null) notFound();
@@ -253,3 +254,5 @@ export default async function DoorstepPage({ params, searchParams }: PageProps<"
     </Page>
   );
 }
+
+export default withWords("games/[slug]/begin", DoorstepPage);

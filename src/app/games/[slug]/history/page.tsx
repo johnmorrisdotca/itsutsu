@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
+import { withWords } from "@/components/i18n/PageWords";
 import { puzzleFor, variantFor } from "@/lib/gomoku/slugs";
 import { puzzleForAddress } from "@/lib/catalogue/settingAddress";
 import { gameCopyOf } from "@/lib/catalogue/gameKeys";
@@ -26,7 +27,7 @@ export async function generateMetadata({ params }: PageProps<"/games/[slug]/hist
  * kind, by anybody. For a puzzle, every solve of it by anybody — the same
  * facet of the same address, answered by `PuzzleRecordPage`.
  */
-export default async function GameRecordPage({ params, searchParams }: PageProps<"/games/[slug]/history">) {
+async function GameRecordPage({ params, searchParams }: PageProps<"/games/[slug]/history">) {
   const { slug } = await params;
   const query = await searchParams;
   const puzzle = puzzleForAddress(slug, query);
@@ -35,3 +36,5 @@ export default async function GameRecordPage({ params, searchParams }: PageProps
   if (variant === null) notFound();
   return <RecordPage variant={variant} params={await searchParams} />;
 }
+
+export default withWords("games/[slug]/history", GameRecordPage);

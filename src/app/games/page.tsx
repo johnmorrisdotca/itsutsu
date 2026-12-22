@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { withWords } from "@/components/i18n/PageWords";
 import { TAB_FROM_PATH } from "@/lib/ui/tabs";
 
 import { InstallHint } from "@/components/app/InstallHint";
@@ -46,7 +47,7 @@ export const dynamic = "force-dynamic";
  * members have posted are on My games (`OpenSeatsSection`). What is left is a
  * heading, one line, the door to New game, and the families straight away.
  */
-export default async function GamesPage({ searchParams }: PageProps<"/games">) {
+async function GamesPage({ searchParams }: PageProps<"/games">) {
   const asked = await searchParams;
   // How the catalogue is laid out: a tab, so a path (/games/cards, /games/list). Anything else is not found.
   const view = readCatalogueView(asked[TAB_FROM_PATH]);
@@ -94,3 +95,5 @@ export default async function GamesPage({ searchParams }: PageProps<"/games">) {
   </Page>
   );
 }
+
+export default withWords("games", GamesPage);

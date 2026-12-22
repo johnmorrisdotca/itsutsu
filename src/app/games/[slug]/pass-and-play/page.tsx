@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withWords } from "@/components/i18n/PageWords";
 import { OpenSourceCredit } from "@/components/games/OpenSourceCredit";
 import { notFound } from "next/navigation";
 
@@ -67,7 +68,7 @@ function headingOf(game: string, title: string, say: Speaker): string {
  * reader's buddies and band for the set-up's seat choosers
  * (docs/plans/party-online/README.md).
  */
-export default async function PassAndPlayPage({ params }: PageProps<"/games/[slug]/pass-and-play">) {
+async function PassAndPlayPage({ params }: PageProps<"/games/[slug]/pass-and-play">) {
   const found = tableAt((await params).slug);
   if (found === null) notFound();
   const { key, table } = found;
@@ -104,3 +105,5 @@ export default async function PassAndPlayPage({ params }: PageProps<"/games/[slu
     </Page>
   );
 }
+
+export default withWords("games/[slug]/pass-and-play", PassAndPlayPage);

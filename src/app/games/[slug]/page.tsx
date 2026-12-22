@@ -1,3 +1,4 @@
+import { withWords } from "@/components/i18n/PageWords";
 import { RealGamesMosaic } from "@/components/games/RealGamesMosaic";
 import { GAME_PICTURE_BOX, GAME_SIDE_COLUMN } from "@/components/games/games.constants";
 import type { Metadata } from "next";
@@ -91,7 +92,7 @@ export function generateStaticParams() {
  * a running site can answer: it killed the build on /rules/drop-four once and
  * nothing deployed at all.
  */
-export default async function GamePage({ params }: PageProps<"/games/[slug]">) {
+async function GamePage({ params }: PageProps<"/games/[slug]">) {
   const { slug } = await params;
   // The family of the casual games has no game at home that its page could be under, so its page is answered here (`CasualFamilyPage`).
   if (slug === CASUAL_FAMILY_KEY) return <CasualFamilyPage />;
@@ -390,3 +391,5 @@ function PartyTableOffer({ variant }: { variant: RuleVariant }) {
   const { Offer } = table;
   return <Offer href={passAndPlayPath(variant)} />;
 }
+
+export default withWords("games/[slug]", GamePage);

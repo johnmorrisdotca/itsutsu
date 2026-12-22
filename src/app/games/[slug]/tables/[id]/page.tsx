@@ -1,5 +1,6 @@
 import { notFound, redirect } from "next/navigation";
 
+import { withWords } from "@/components/i18n/PageWords";
 import { DEFAULT_APPEARANCE } from "@/components/board/Board.constants";
 import { BoardScaled } from "@/components/board/BoardScaled";
 import { GameTrailNav } from "@/components/games/GameTrail";
@@ -47,7 +48,7 @@ function seatNotice(said: string | string[] | undefined, reason: string | string
  * board and poll settings — and handed to the page, which starts from it.
  * See docs/plans/party-online/README.md.
  */
-export default async function TablePage({ params, searchParams }: PageProps<"/games/[slug]/tables/[id]">) {
+async function TablePage({ params, searchParams }: PageProps<"/games/[slug]/tables/[id]">) {
   const { slug, id } = await params;
   const asked = await searchParams;
   const key = partyKindFor(slug) ?? variantFor(slug) ?? puzzleFor(slug);
@@ -105,3 +106,5 @@ export default async function TablePage({ params, searchParams }: PageProps<"/ga
     </Page>
   );
 }
+
+export default withWords("games/[slug]/tables/[id]", TablePage);

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withWords } from "@/components/i18n/PageWords";
 import Link from "@/components/ui/Link";
 import { notFound } from "next/navigation";
 
@@ -43,7 +44,7 @@ export function generateStaticParams() {
  * on a build machine and on a running site. A row is added when a picture is
  * made; until then the table says, truthfully, that there is none.
  */
-export default async function BackgroundPage({ params }: PageProps<"/games/[slug]/background">) {
+async function BackgroundPage({ params }: PageProps<"/games/[slug]/background">) {
   const variant = gameKeyFor((await params).slug);
   if (variant === null) notFound();
   const say = await currentSpeaker();
@@ -83,3 +84,5 @@ export default async function BackgroundPage({ params }: PageProps<"/games/[slug
   </Page>
   );
 }
+
+export default withWords("games/[slug]/background", BackgroundPage);

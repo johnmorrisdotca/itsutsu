@@ -25,7 +25,7 @@ import { TestModeBanner } from "@/components/layout/TestModeBanner";
 import { OfflineKeeper } from "@/components/offline/OfflineKeeper";
 import { currentLocale, currentSpeaker } from "@/lib/i18n/currentLocale";
 import { SITE_NAME } from "@/lib/i18n/siteName";
-import { jaText } from "@/lib/i18n/jaText";
+import { pageWords } from "@/lib/i18n/pageWords";
 import { LOCALES } from "@/lib/i18n/i18n.constants";
 
 const geistSans = Geist({
@@ -137,7 +137,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         <TestModeBanner />
         {/* The offline keeper, started on every page, and the line that says so when there is no connection. */}
         <OfflineKeeper />
-        <JaLocale locale={locale} text={locale === "en" ? undefined : jaText(locale)}>
+        <JaLocale locale={locale} text={locale === "en" ? undefined : pageWords(locale)}>
           {children}
         </JaLocale>
       </body>

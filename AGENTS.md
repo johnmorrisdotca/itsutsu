@@ -652,12 +652,21 @@ overrides any default your harness gives you:
   the generated file by hand).
 - **Code reads the words through `jaText()`** (`src/lib/i18n/jaText.ts`) and
   never imports an authored file or a generated one: a server build reads them
-  itself, and a browser is handed them as a prop of `JaLocale` only when the
-  reader's language is Japanese, so no `back` reaches any browser or page
-  function (`jaText.coverage.test.ts` holds both halves). `next.config.ts`'s
+  itself, and a browser is handed only the ones its page can ask for, so no
+  `back` reaches any browser or page function (`jaText.coverage.test.ts` holds both halves). `next.config.ts`'s
   `turbopack.resolveAlias` for `jaText.server` keeps the words out of a browser
   build. A new table of Japanese copy beside data adds its text to
   `jaText.types.ts` and `jaText.build.ts` in the same change.
+- **A browser is sent only the words its page needs.** The root layout hands
+  `JaLocale` what every page asks for; a folder of `app` adds its own with
+  `<PageWords section="…">` in a layout, and a page under `games/`, whose pages
+  ask for very different words, with `export default withWords("…", Page)`.
+  The list (`pageWords.generated.json.br`) is made from the imports under each
+  "use client" module by `pnpm i18n:text`; `pageWords.coverage.test.ts` fails
+  when it is behind, when a page can ask for a word nothing sends it, or when a
+  page's phrases pass 60 KB compressed. A phrase key that reaches the browser
+  only as a value (a server's refusal code) is named in `HANDED_IN`
+  (`pageWords.build.ts`).
 - **The root layout draws `JaLocale` for every language** and never a different
   component for another: a different component at the same place makes React
   rebuild the whole page when the language is chosen.

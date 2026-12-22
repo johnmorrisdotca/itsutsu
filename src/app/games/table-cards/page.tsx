@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
+import { withWords } from "@/components/i18n/PageWords";
 import { FamilyMark } from "@/components/games/FamilyMark";
 import { FamilyShelf } from "@/components/games/FamilyShelf";
 import { GameTrail } from "@/components/games/GameTrail";
@@ -31,7 +32,7 @@ export async function generateMetadata(): Promise<Metadata> {
  * in the catalogue's space, as Party games' is (`/games/party`), which the
  * gate already opens to anybody: it names games and nobody who plays them.
  */
-export default async function TableCardsPage() {
+async function TableCardsPage() {
   const say = await currentSpeaker();
   const locale = say.locale;
   if (TABLE_CARDS === undefined) notFound();
@@ -62,3 +63,5 @@ export default async function TableCardsPage() {
     </Page>
   );
 }
+
+export default withWords("games/table-cards", TableCardsPage);

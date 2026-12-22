@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import { withWords } from "@/components/i18n/PageWords";
 import { Page } from "@/components/layout/Page";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SetUpGame } from "@/components/live/SetUpGame";
@@ -46,7 +47,7 @@ export async function generateMetadata(): Promise<Metadata> {
  * but I want to try that variant". Sending a rematch to the address that names
  * a game would have settled the one field he wanted open.
  */
-export default async function SetUpAnyGamePage({ searchParams }: PageProps<"/games/new">) {
+async function SetUpAnyGamePage({ searchParams }: PageProps<"/games/new">) {
   const [asked, reader] = await Promise.all([searchParams, currentReader()]);
   const [defaults, opponents, seats, appearance, preferences] = await Promise.all([
     // Kept on the account, by member id; a session with no member opens at the site's own.
@@ -94,3 +95,5 @@ export default async function SetUpAnyGamePage({ searchParams }: PageProps<"/gam
     </Page>
   );
 }
+
+export default withWords("games/new", SetUpAnyGamePage);

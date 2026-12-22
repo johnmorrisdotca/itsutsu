@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 
+import { withWords } from "@/components/i18n/PageWords";
 import { GameName } from "@/components/games/GameName";
 import { GameThumb } from "@/components/games/GameThumb";
 import { GameTrailNav } from "@/components/games/GameTrail";
@@ -48,7 +49,7 @@ export const dynamic = "force-dynamic";
  * stands for them, who sat where and who won, with the way back to their
  * page. Not offered to the reader's device — it is not the reader's game.
  */
-export default async function KeptGamePage({ params }: PageProps<"/games/[slug]/kept/[id]">) {
+async function KeptGamePage({ params }: PageProps<"/games/[slug]/kept/[id]">) {
   const { slug, id } = await params;
   const MY_GAMES_COPY = myGamesCopy(await currentSpeaker());
   const key: GameKey | null = partyKindFor(slug) ?? variantFor(slug);
@@ -122,3 +123,5 @@ export default async function KeptGamePage({ params }: PageProps<"/games/[slug]/
     </Page>
   );
 }
+
+export default withWords("games/[slug]/kept/[id]", KeptGamePage);

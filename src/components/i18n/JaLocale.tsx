@@ -3,8 +3,8 @@
 import { focusManager, QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { useState, type ReactNode } from "react";
 
-import { registerJaText } from "@/lib/i18n/jaRegistry";
 import type { Locale } from "@/lib/i18n/i18n.types";
+import { takeWords } from "@/lib/i18n/jaText";
 import type { JaText } from "@/lib/i18n/jaText.types";
 
 import { LocaleProvider } from "./LocaleProvider";
@@ -33,9 +33,10 @@ if (typeof window !== "undefined") {
  * THE ROOT OF EVERY PAGE, WHATEVER THE READER'S LANGUAGE, AND THE ONLY WAY A
  * BROWSER IS GIVEN THE JAPANESE.
  *
- * The root layout draws this for every reader, and for a reader of Japanese
- * hands it the words (`text`: the sentences alone, never their
- * back-translations) as a prop; for anybody else `text` is left out. It is the
+ * The root layout draws this for every reader, and for a reader of another
+ * language than English hands it the words every page needs (`text`: the
+ * sentences alone, never their back-translations) as a prop; each top folder
+ * of `app` adds its own with `PageWords`; for anybody else `text` is left out. It is the
  * same component for every language ON PURPOSE. The first version drew
  * `JaLocale` for Japanese and `LocaleProvider` for the rest, and React treats a
  * different component at the same place as a different thing: choosing a
@@ -55,7 +56,8 @@ if (typeof window !== "undefined") {
  * (`entryJSFiles`). Nothing a browser can reach imports the words
  * (`jaText.coverage.test.ts`), which is what makes an English reader's download
  * free of them. The price is the words riding in the page of a reader of
- * Japanese, about 46 KB compressed, where an English reader pays nothing.
+ * another language, where an English reader pays nothing;
+ * `pageWords.coverage.test.ts` holds each part of the site under a limit.
  */
 export function JaLocale({ locale, text, children }: { locale: Locale; text?: JaText; children: ReactNode }) {
   const [queryClient] = useState(
@@ -71,7 +73,7 @@ export function JaLocale({ locale, text, children }: { locale: Locale; text?: Ja
       },
     }),
   );
-  if (locale !== "en" && text !== undefined) registerJaText(text, locale);
+  if (locale !== "en" && text !== undefined) takeWords(text, locale);
   return (
     <QueryClientProvider client={queryClient}>
       <LocaleProvider locale={locale}>{children}</LocaleProvider>

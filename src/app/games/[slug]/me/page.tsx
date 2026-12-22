@@ -1,3 +1,4 @@
+import { withWords } from "@/components/i18n/PageWords";
 import { variantName } from "@/lib/gomoku/variantCopy";
 import type { Metadata } from "next";
 import Link from "@/components/ui/Link";
@@ -47,7 +48,7 @@ export async function generateMetadata({ params }: PageProps<"/games/[slug]/me">
  * never played this" about somebody the page simply failed to identify. So it
  * says which of the two happened and offers the way out.
  */
-export default async function MyGamesOfPage({ params, searchParams }: PageProps<"/games/[slug]/me">) {
+async function MyGamesOfPage({ params, searchParams }: PageProps<"/games/[slug]/me">) {
   const { slug } = await params;
   // A puzzle's own page is your solves and races of it: see `PuzzleMePage`. A Gomoji's are one language's.
   const puzzle = puzzleForAddress(slug, await searchParams);
@@ -106,3 +107,5 @@ export default async function MyGamesOfPage({ params, searchParams }: PageProps<
     />
   );
 }
+
+export default withWords("games/[slug]/me", MyGamesOfPage);

@@ -1,4 +1,5 @@
 import GamesPage from "../page";
+import { withWords } from "@/components/i18n/PageWords";
 import { withTabFromPath } from "@/lib/ui/tabs";
 
 /*
@@ -9,6 +10,8 @@ import { withTabFromPath } from "@/lib/ui/tabs";
 export { generateMetadata } from "../page";
 export const dynamic = "force-dynamic";
 
-export default async function GamesTab({ searchParams }: PageProps<"/games/cards">) {
+async function GamesTab({ searchParams }: PageProps<"/games/cards">) {
   return GamesPage({ params: Promise.resolve({}), searchParams: withTabFromPath("cards", searchParams) } as PageProps<"/games">);
 }
+
+export default withWords("games/cards", GamesTab);

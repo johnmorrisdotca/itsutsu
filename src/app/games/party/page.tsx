@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
+import { withWords } from "@/components/i18n/PageWords";
 import { FamilyMark } from "@/components/games/FamilyMark";
 import { FamilyShelf } from "@/components/games/FamilyShelf";
 import { GameTrail } from "@/components/games/GameTrail";
@@ -39,7 +40,7 @@ export async function generateMetadata(): Promise<Metadata> {
  * Pure, like every family page: a table in `families.ts`, the same for
  * everybody, prerendered.
  */
-export default async function PartyGamesPage() {
+async function PartyGamesPage() {
   const say = await currentSpeaker();
   const locale = say.locale;
   if (PARTY === undefined) notFound();
@@ -70,3 +71,5 @@ export default async function PartyGamesPage() {
     </Page>
   );
 }
+
+export default withWords("games/party", PartyGamesPage);

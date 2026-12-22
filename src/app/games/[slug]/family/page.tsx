@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withWords } from "@/components/i18n/PageWords";
 import Link from "@/components/ui/Link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
@@ -47,7 +48,7 @@ export function generateStaticParams() {
  * Pure: `GAME_FAMILIES` is a table, the same for everybody, so the whole page
  * prerenders and nothing here reads the database.
  */
-export default async function GameFamilyPage({ params }: PageProps<"/games/[slug]/family">) {
+async function GameFamilyPage({ params }: PageProps<"/games/[slug]/family">) {
   const variant = gameKeyFor((await params).slug);
   /*
    * Not for a party game: its family, Party games, has a page of its own at
@@ -117,3 +118,5 @@ export default async function GameFamilyPage({ params }: PageProps<"/games/[slug
   </Page>
   );
 }
+
+export default withWords("games/[slug]/family", GameFamilyPage);

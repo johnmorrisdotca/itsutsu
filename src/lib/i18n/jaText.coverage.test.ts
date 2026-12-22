@@ -284,7 +284,7 @@ describe("where the back-translations can be reached from", () => {
     expect(importers, "only the server's loader imports the Japanese").toEqual([SWAPPED_FOR_A_BROWSER]);
     expect(files.get(LAYOUT)?.reaches).toContain(WHERE_A_BROWSER_IS_GIVEN_JAPANESE);
     const layout = readFileSync(resolve(ROOT, LAYOUT), "utf8");
-    expect(layout).toMatch(/<JaLocale locale=\{locale\} text=\{locale === "en" \? undefined : jaText\(locale\)\}>/);
+    expect(layout).toMatch(/<JaLocale locale=\{locale\} text=\{locale === "en" \? undefined : pageWords\(locale\)\}>/);
     // One component for every language: a different one at the same place is a different thing to React, and
     // choosing a language would rebuild the whole page, shutting the account menu that was used to choose it.
     expect(layout, "the layout must not draw a second provider for another language").not.toMatch(/<LocaleProvider\b/);

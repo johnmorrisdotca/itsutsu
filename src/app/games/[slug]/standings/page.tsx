@@ -1,3 +1,4 @@
+import { withWords } from "@/components/i18n/PageWords";
 import Link from "@/components/ui/Link";
 import { notFound } from "next/navigation";
 
@@ -48,7 +49,7 @@ const LEADERS = 50;
  * now, one segment under the game's own address, and the panel on the game's
  * front door leads here for the whole of it.
  */
-export default async function GameChampionsPage({ params, searchParams }: PageProps<"/games/[slug]/standings">) {
+async function GameChampionsPage({ params, searchParams }: PageProps<"/games/[slug]/standings">) {
   const { slug } = await params;
   // A puzzle's standings are its fastest solves, not a ladder: see `PuzzleStandingsPage`. A Gomoji's are one language's.
   const puzzle = puzzleForAddress(slug, await searchParams);
@@ -223,3 +224,5 @@ export default async function GameChampionsPage({ params, searchParams }: PagePr
     </Page>
   );
 }
+
+export default withWords("games/[slug]/standings", GameChampionsPage);

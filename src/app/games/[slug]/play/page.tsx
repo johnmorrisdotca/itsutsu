@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withWords } from "@/components/i18n/PageWords";
 import { OpenSourceCredit } from "@/components/games/OpenSourceCredit";
 import { appearanceFor, gameDefaultsFor } from "@/lib/auth/members";
 import { preferencesFor } from "@/lib/preferences/memberPreferences";
@@ -46,7 +47,7 @@ export async function generateMetadata({ params }: PageProps<"/games/[slug]/play
  * reader wanted one or to find out what it was. The game's address is the
  * game; this is one of the things you can do with it.
  */
-export default async function PlayPage({ params, searchParams }: PageProps<"/games/[slug]/play">) {
+async function PlayPage({ params, searchParams }: PageProps<"/games/[slug]/play">) {
   const { slug } = await params;
   // A puzzle's solve: the size, level and seed in the query, the grid made in the browser.
   const query = await searchParams;
@@ -140,3 +141,5 @@ export default async function PlayPage({ params, searchParams }: PageProps<"/gam
   </Page>
   );
 }
+
+export default withWords("games/[slug]/play", PlayPage);

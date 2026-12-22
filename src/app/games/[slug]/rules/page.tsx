@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withWords } from "@/components/i18n/PageWords";
 import { OpenSourceCredit } from "@/components/games/OpenSourceCredit";
 import { GAME_SIDE_COLUMN } from "@/components/games/games.constants";
 import Link from "@/components/ui/Link";
@@ -85,7 +86,7 @@ function Part({ heading, lines }: { heading: Paired; lines: string[] }) {
  * all. The panels that need a database are on the game's front door, each
  * behind its own `connection()`.
  */
-export default async function RulesPage({ params }: PageProps<"/games/[slug]/rules">) {
+async function RulesPage({ params }: PageProps<"/games/[slug]/rules">) {
   const { slug } = await params;
   /*
    * A puzzle's rules in the game's template: Object, Board, Play, House,
@@ -307,3 +308,5 @@ export default async function RulesPage({ params }: PageProps<"/games/[slug]/rul
   </Page>
   );
 }
+
+export default withWords("games/[slug]/rules", RulesPage);

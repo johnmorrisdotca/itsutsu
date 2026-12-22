@@ -1,0 +1,4 @@
+/** The phrase keys and the tables of copy (`variants`, `puzzles.tables.look`) a part of the site needs in the browser. */
+export type WordsNeeded = { phrases: readonly string[]; copy: readonly string[] };
+
+export type PageWordsManifest = { base: WordsNeeded; sections: Readonly<Record<string, WordsNeeded>> };

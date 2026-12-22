@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
+import { withWords } from "@/components/i18n/PageWords";
 import { DailyDayPage } from "@/components/puzzles/DailyDayPage";
 import { puzzleFor } from "@/lib/gomoku/slugs";
 import { puzzleForAddress } from "@/lib/catalogue/settingAddress";
@@ -27,7 +28,7 @@ export async function generateMetadata({ params }: PageProps<"/games/[slug]/dail
  * something that is not a date answers 404: a day to come has no page, so no
  * address can be tried to see whether tomorrow's word is out.
  */
-export default async function DailyDayRoute({ params, searchParams }: PageProps<"/games/[slug]/daily/[day]">) {
+async function DailyDayRoute({ params, searchParams }: PageProps<"/games/[slug]/daily/[day]">) {
   const { slug, day } = await params;
   const kind = puzzleForAddress(slug, await searchParams);
   if (kind === null || dailyLanguageOf(kind) === null) notFound();
@@ -36,3 +37,5 @@ export default async function DailyDayRoute({ params, searchParams }: PageProps<
   await loadDailyPoolsFromModule(kind);
   return <DailyDayPage kind={kind} day={day} today={today} />;
 }
+
+export default withWords("games/[slug]/daily/[day]", DailyDayRoute);

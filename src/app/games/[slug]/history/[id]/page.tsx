@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
+import { withWords } from "@/components/i18n/PageWords";
 import { PuzzleSolvePage } from "@/components/puzzles/PuzzleSolvePage";
 import { puzzleFor } from "@/lib/gomoku/slugs";
 import { puzzleForAddress } from "@/lib/catalogue/settingAddress";
@@ -22,9 +23,11 @@ export async function generateMetadata({ params }: PageProps<"/games/[slug]/hist
  * match lives at /games/<slug>/match/<id>, so for a game this address is
  * nothing.
  */
-export default async function SolveOfRecordPage({ params, searchParams }: PageProps<"/games/[slug]/history/[id]">) {
+async function SolveOfRecordPage({ params, searchParams }: PageProps<"/games/[slug]/history/[id]">) {
   const { slug, id } = await params;
   const puzzle = puzzleForAddress(slug, await searchParams);
   if (puzzle === null) notFound();
   return <PuzzleSolvePage kind={puzzle} solveId={id} whose="anyone" />;
 }
+
+export default withWords("games/[slug]/history/[id]", SolveOfRecordPage);
