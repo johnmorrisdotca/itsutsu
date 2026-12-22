@@ -1,11 +1,11 @@
 # Eleven more languages, as vint.ee offers them
 
-John, 2026-09-24: vint.ee offers Belarusian, Chinese, Estonian, English, French,
+The owner, 2026-09-24: vint.ee offers Belarusian, Chinese, Estonian, English, French,
 Italian, Japanese, Mongolian, Russian, Spanish, Swedish, Turkish and
 Vietnamese. "I think we should aim to support all these languages too."
 
 Row: `plan-the-eleven-more-languages-vint-ee-offers-from-russian-and-estonian-to-vietn`.
-**Waits on `docs/plans/en-ja-everywhere/` (John, 2026-10-06): every word on
+**Waits on `docs/plans/en-ja-everywhere/` (the owner, 2026-10-06): every word on
 Itsutsu and UmaKuma in English and Japanese first, then the next language.**
 That plan makes a new language a full translation instead of a frame, and its
 ENJA-15 skill is how each language below is added. For Japanese, the reader
@@ -30,7 +30,7 @@ the plan's starting point as it was written.
   holds about 170 phrases: navigation, the account menu, the footer, the
   filter bars, the catalogue, the record's buttons, the rivalry scoreboard and
   the XP notice. Every game's name is already paired with its kanji.
-- **Japanese has two halves.** `ja.site.constants.ts` is John's own kanji,
+- **Japanese has two halves.** `ja.site.constants.ts` is the owner's own kanji,
   already published (14). `ja.drafted.constants.ts` is machine-written, each
   phrase with an English back-translation (157). `docs/japanese-review.md` is
   generated from them for a reader to check. `japanese.coverage.test.ts` fails
@@ -105,9 +105,9 @@ for the footer it becomes a paragraph.
 - `negotiate` (`locale.ts`) already reads `Accept-Language`, so a first-time
   reader in Tallinn arrives in Estonian once it is offered, with nothing new.
 
-## Decisions for John before the first build
+## Decisions for the owner before the first build
 
-- **Chinese: both, Simplified first. Decided by John, 2026-09-25 ("Ok").**
+- **Chinese: both, Simplified first. Decided by the owner, 2026-09-25 ("Ok").**
   The big international game sites offer both as two entries (Lichess lists
   中文 and 繁體中文; Chess.com 中文(简体) and 中文(繁體)); Wikipedia keeps one
   text and converts it for display. So Chinese is two languages in the picker:
@@ -120,7 +120,7 @@ for the footer it becomes a paragraph.
 - **The kanji beside every heading.** For every new language it is shown as it
   is for English, paired and read as a picture. For Chinese it is Japanese
   orthography, which is why `kanjiReadsAsOwn` is false for `zh` already. The
-  pairing stays, and needs no decision unless John wants it hidden in Chinese.
+  pairing stays, and needs no decision unless the owner wants it hidden in Chinese.
 - **How much of the body to translate.** The frame alone (the dictionary) is
   about 170 phrases a language. The rules of forty-odd games, About and the set-up
   screen are many thousands of words together. Recommendation: the frame for

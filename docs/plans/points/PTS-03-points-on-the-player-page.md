@@ -28,5 +28,5 @@ all-time and this month boards, each a link to that board at their row.
 ## Not
 
 - Not a points column in every table of players. XP is the rule there
-  (AGENTS.md). Points are on their own board and the player's page, unless John
+  (AGENTS.md). Points are on their own board and the player's page, unless the owner
   asks for more.

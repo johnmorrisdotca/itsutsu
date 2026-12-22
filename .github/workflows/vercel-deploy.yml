@@ -7,7 +7,7 @@ on:
     # NOTHING TO DEPLOY IN PROSE. A push whose every file is Markdown or under
     # docs/ changes no page, so it starts no checks, no browser suite and no
     # deploy: about eighteen runner-minutes and a Vercel deployment saved each
-    # time. Itsutsu used 20,813 Actions minutes in September 2026, and John
+    # time. Itsutsu used 20,813 Actions minutes in September 2026, and the owner
     # asked every project to cut them (see AGENTS.md, "Fewer Pushes").
     # CHANGELOG.md is the one Markdown file the site reads at runtime (/releases,
     # /backlog, /admin), so it is put back in last. It always travels with
@@ -29,7 +29,7 @@ jobs:
   # the unit tests, the audit and the build one after another — 5.3 minutes,
   # five of them `quality:check` in a line. None of them needs another's output,
   # so each is a job of its own on its own runner and the slowest sets the pace.
-  # John, 2026-09-22: "we should have goal to have the fastest deploy times
+  # the owner, 2026-09-22: "we should have goal to have the fastest deploy times
   # possible with means shards and testing and making sure things happen in
   # parallel." See AGENTS.md, "Deploys Are Fast By Design".
   #
@@ -41,7 +41,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
-      # MEASURED 2026-09-25 (John: "what takes a deployment so long???"): the
+      # MEASURED 2026-09-25 (the owner: "what takes a deployment so long???"): the
       # run took 10.7 minutes and the deploy waited on one unit-test job of 8.7.
       # So the unit tests are three legs of a third each (vitest --shard), and
       # lint, types and audit, a minute each, share one leg to pay for them:
@@ -130,7 +130,7 @@ jobs:
       SUMILABU_SETTINGS_DEV_TOKEN: ${{ secrets.SUMILABU_SETTINGS_DEV_TOKEN }}
 
   deploy:
-    # THE BROWSER GATE IS ON. John, 2026-09-22, asked whether a deploy should
+    # THE BROWSER GATE IS ON. The owner, 2026-09-22, asked whether a deploy should
     # wait for the browser suite: "Yes, gate deploys on it." A push now takes
     # about eighteen minutes to reach the site instead of six, and a red suite
     # stops it — which it would have done twice that day, for two specs left
@@ -251,7 +251,7 @@ jobs:
       # counted against the account's Functions Storage and Deployment Storage,
       # and this project deploys on every push to main, so the old ones piled up
       # until the Hobby account was at 144 GB of a 10 GB allowance (2026-09-15).
-      # John: "we don't need to keep deployments!!", and then "really you should
+      # the owner: "we don't need to keep deployments!!", and then "really you should
       # be keeping 1 previous backup, no?" — so the release before the live one
       # stays, as an instant rollback, and nothing older.
       #

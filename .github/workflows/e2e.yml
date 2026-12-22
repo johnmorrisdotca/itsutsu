@@ -32,7 +32,7 @@ jobs:
     # ONE worker for a reason that still holds: every spec shares one database
     # and parallel workers corrupt each other's fixtures (playwright.config.ts
     # sets `workers: 1`, and says why). On a cold runner that was about fifty
-    # minutes a run, and John, waiting on one: "can we not increase the speed
+    # minutes a run, and the owner, waiting on one: "can we not increase the speed
     # of these tests?"
     #
     # Sharding is the answer that changes nothing about that rule. Each shard
@@ -64,7 +64,7 @@ jobs:
     # push was sixteen minutes from the site, and the slowest shard was
     # fourteen of them; everything else in a shard — the database container,
     # the browser download — was about a minute. So the time was in the tests,
-    # and splitting the tests further is what shortens it. John, asking what
+    # and splitting the tests further is what shortens it. The owner, asking what
     # more shards would cost: "I want the best performance and most smartest
     # way to do this." In money, nothing; the one limit is GitHub's twenty
     # concurrent jobs on a free account, which eight shards, the build job and

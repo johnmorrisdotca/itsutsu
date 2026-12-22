@@ -11,7 +11,7 @@ UmaKuma asks an age band at sign-up and records a parent's or guardian's
 consent for a member under 13 (its `Account.ageBand`, `ParentalConsent`,
 `ParentConsentForm.tsx`, `parentalConsentServer.ts` on `origin/main`); its
 privacy page then has a Children section that says exactly what is recorded.
-John, 2026-09-24: "if this means we need to get the age of a user like UK
+The owner, 2026-09-24: "if this means we need to get the age of a user like UK
 does, then these are also tickets that need to be done, for the Profile page
 data collection of age."
 
@@ -136,7 +136,7 @@ or to have the account removed. Move the date at the top.
 2. Tell the merge point (itsutsu-c7 on 2026-09-24) that the branch carries a
    migration, so it goes in a push with no other migration and after the
    Vercel cap is known to be clear.
-3. After deploy, John sets the band on the existing family accounts from
+3. After deploy, the owner sets the band on the existing family accounts from
    Admin; nothing does it for him.
 
 ## What not to do

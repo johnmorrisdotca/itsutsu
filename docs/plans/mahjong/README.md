@@ -9,7 +9,7 @@ site keeps only `src/lib/puzzles/mahjong/generate.ts`, which writes a deal as
 one of its puzzles. Every deal and table game made before the move is held
 exactly by the package's tests.
 
-John, 2026-09-29, HIGH: "MahJong game where you match up piles of those
+The owner, 2026-09-29, HIGH: "MahJong game where you match up piles of those
 CHIPS things... forget what they are called. this can be family style as
 well. up to X players. you decide. japnese style chips if it makes sense.
 otherwise chinese is OK."

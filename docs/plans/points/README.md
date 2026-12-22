@@ -1,12 +1,12 @@
 # IP, Itsutsu Points: one score for ability, beside XP for experience
 
-John, 2026-09-25: "we need a site-wide scoring system like that puzzlemaddness..."
+The owner, 2026-09-25: "we need a site-wide scoring system like that puzzlemaddness..."
 
 Row: `site-wide-points-one-score-for-everything-played-with-all-time-and-monthly-board`.
 
 ## XP and IP are two different things, on purpose
 
-John, 2026-09-25: "XP and Points or (IP - Itsutsu Points) should be different
+The owner, 2026-09-25: "XP and Points or (IP - Itsutsu Points) should be different
 enough to justify… there has to be a reason for people want to collect
 either/both. XP is site wide experience and maturity, like in D&D etc... and IP
 aka Points is only about games. Pure ability." And: "Yes, ALL games count
@@ -22,7 +22,7 @@ towards IP", the puzzles included.
 
 Nothing in IP pays for turning up. Anything that does belongs to XP.
 
-**Every game has an IP leaderboard.** John, 2026-09-25: "EVERY game in every
+**Every game has an IP leaderboard.** The owner, 2026-09-25: "EVERY game in every
 family is also going to have a Leaderboard. So IP matters." Three levels, each
 all time and this month, as each puzzle's points board is today:
 
@@ -81,14 +81,14 @@ A Gomoji takes two minutes and a Sudoku ten, so a site total that simply adds
 the boards would be a word-game board. Numbers players would rank below anyone
 who plays a few words a day.
 
-## Recommendation (for John to approve or change)
+## Recommendation (for the owner to approve or change)
 
 1. **One site score = the sum of each puzzle's solves, priced on the puzzle
    ladder, plus game points.** *Superseded by PTS-05: a solve is priced by its
    kind, size and level, from 50 to 150 (200 for the families of 256 levels),
    rather than by a weight on its own points.* The puzzle's own board keeps its
    own points, unchanged.
-2. **Games: a maximum per game, and each result a share of it** (John: "a
+2. **Games: a maximum per game, and each result a share of it** (the owner: "a
    table of maximum weights per game… and then we work back what someone
    scores"). The maximum is 100 for Gomoku on 15×15, from 10 for tic-tac-toe
    to 150 for the biggest boards (it was 200 for Go on 19×19, until 150 became the ceiling, PTS-05). A win pays 100% of it, a draw 50% each, a loss
@@ -107,8 +107,8 @@ who plays a few words a day.
 
 | Ticket | Plan | Needs |
 |---|---|---|
-| PTS-01 Site points for puzzles, and the /points page | `PTS-01-site-points-page.md` | John's yes on the weights |
-| PTS-02 Points for games | `PTS-02-game-points.md` | John's yes on the prices; **a migration**, a Neon branch and a dump first |
+| PTS-01 Site points for puzzles, and the /points page | `PTS-01-site-points-page.md` | The owner's yes on the weights |
+| PTS-02 Points for games | `PTS-02-game-points.md` | The owner's yes on the prices; **a migration**, a Neon branch and a dump first |
 | PTS-03 A player's points on their page | `PTS-03-points-on-the-player-page.md` | PTS-01 |
 | PTS-04 An IP board on every game's page, and every family's | this README, "Every game has an IP leaderboard" | PTS-02 |
 | PTS-05 The puzzle ladder, every puzzle priced on one scale | `PTS-05-puzzle-ladder.md` | PTS-01 |
@@ -116,7 +116,7 @@ who plays a few words a day.
 ## What not to do
 
 - Do not reprice a puzzle's own board to make the site total work: that board
-  is PuzzleMadness's rule and John asked for it as it is. Weight it on the way
+  is PuzzleMadness's rule and the owner asked for it as it is. Weight it on the way
   into the site total instead.
 - Do not merge points into XP, or pay XP for points: two numbers that mean
   different things.

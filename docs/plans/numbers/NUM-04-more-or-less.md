@@ -5,7 +5,7 @@ NUM-02 on `main`.
 
 ## Why
 
-John: "If there is another number type of game we can add like Sudoku, that
+The owner: "If there is another number type of game we can add like Sudoku, that
 would be great." The family has room for eight, and a second number puzzle
 makes Numbers a shelf rather than a single card.
 

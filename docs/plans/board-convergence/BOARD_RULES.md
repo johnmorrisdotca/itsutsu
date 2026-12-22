@@ -404,7 +404,7 @@ export function draftProblems(draft: { title: string; detail: string; askedBy: s
 }
 ```
 
-## Decisions John can veto
+## Decisions the owner can veto
 
 - `done` is terminal. Itsutsu loses its `done -> inProgress` move. The
   alternative was UmaKuma gaining a way to unship, which would let the release
@@ -421,7 +421,7 @@ export function draftProblems(draft: { title: string; detail: string; askedBy: s
   to another project's ticket would have to be read, checked and shown with
   a token that is not that project's. A cross-project reference stays a
   short id written in a ticket's detail or a note.
-- A `done` row takes notes (invariant 16). John agreed 2026-11-08: a note
+- A `done` row takes notes (invariant 16). The owner agreed 2026-11-08: a note
   adds without rewriting the release record. The alternative was refusing
   notes on `done` as words are, which would leave a shipped ticket no place
   for what is learned after the release.

@@ -21,7 +21,7 @@ already says a label is one language on one line, through `OneName`.
 
 ## And one word for bots
 
-John, 2026-10-06: the bots are コンピュータ in Japanese, everywhere. 機械 (the
+The owner, 2026-10-06: the bots are コンピュータ in Japanese, everywhere. 機械 (the
 Players tab, `WhoFilter`, `memberKind.ts`, the mark beside a bot's name and
 rating in `PlayerFigures`, `recordTrailing`, `MyRecord`, `OpenGamesBoard`, the
 standings page) and 棋士 (About's chapter and `about.engine.tsx`) change to it.

@@ -20,7 +20,7 @@ checked, solved, hinted and drawn on 1.0.0 and 1.2.0 and compared, and none diff
 `kazu.test.ts` still pins them. Six of the twelve are on the site, with Jirai, in a family
 of their own, **Pencil puzzles** (key `pencil`): **Shikaku**, **Akari**, **Loop** (known elsewhere as Slitherlink), **Hitori**,
 **Cross Sums** (Kakuro) and **Regions** (Fillomino). Plain names for coined ones, and ordinary Japanese
-words stay (John, 2026-10-05: "it's weird that we can't have a game called Shikaku? that is a basic Japanese
+words stay (the owner, 2026-10-05: "it's weird that we can't have a game called Shikaku? that is a basic Japanese
 word"); each of the three coined says what it is known as elsewhere on its rules page, and nowhere else.
 A puzzle here is a `PuzzleKind` (`src/lib/puzzles/pencil/`), never a row in
 `VARIANT_SPECS`, and follows `docs/plans/numbers/README.md`.
@@ -70,7 +70,7 @@ one character a square, kept runs, steps, Check, Show, Hint, the clock.
 
 ## Akari, Loop and Hitori
 
-They were held back on 1.2.0 (John, 2026-10-05: "ship four now"), because that Kazu's generators for them were small
+They were held back on 1.2.0 (the owner, 2026-10-05: "ship four now"), because that Kazu's generators for them were small
 families of layouts: an Akari 7×7 always had ten white squares, a Slitherlink clued every cell and mostly with 0, a Hitori
 shaded three or four squares. 1.3.0 makes them from scratch at four levels, and they came back the same day. Their
 names: **Akari** 明かり (slug `akari`), **Loop** 輪 (Slitherlink elsewhere, kind key and slug `loop`) and **Hitori** 一人

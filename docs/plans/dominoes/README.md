@@ -1,7 +1,7 @@
 # Dominoes: a family, opened with Mexican Train
 
 **Status: built 2026-09-29 on branch `dominoes`** (board row
-`mexican-train-dominoes-a-family-game`, HIGH). John, 2026-09-29: "Mexican
+`mexican-train-dominoes-a-family-game`, HIGH). The owner, 2026-09-29: "Mexican
 Train DOminos family game. Options you can decide."
 
 Mexican Train for two to eight round one phone or tablet, with a computer in
@@ -87,7 +87,7 @@ and four players), `PARTY_RULES`, `PARTY_SLUGS` (`mexican-train`), and in
 
 Dominoes ドミノ was a family of its own (key `dominoes`, 2026-09-29) with a page
 at `/games/dominoes`. On 2026-10-01 it became part of **Tiles** 牌
-(`GAME_FAMILIES`, key `tiles`) with Mahjong Solitaire and the cube, on John's
+(`GAME_FAMILIES`, key `tiles`) with Mahjong Solitaire and the cube, on the owner's
 word ("Adjust: mahjong and Dominoes stuff... as Tiles games"), and the same
 day Tiles was dissolved and Mexican Train went to Party games. The key
 `dominoes` is `FAMILY_ABSORBED` into `party`; no ledger row can hold it, since

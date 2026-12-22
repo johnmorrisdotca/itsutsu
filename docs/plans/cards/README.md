@@ -1,6 +1,6 @@
 # Cards: a deck for the site, and Solitaire first
 
-John, 2026-09-29: "Let's create 3 new types of game (card, mahjong, dominos)",
+The owner, 2026-09-29: "Let's create 3 new types of game (card, mahjong, dominos)",
 and of the cards, first: "Solitair classic game with several recommended Options
 of your choice, and in the same style as many games we already have. We might
 not be on a board game anymore, but on a regular desk ... unless it can still
@@ -103,7 +103,7 @@ The solver finds wins and never judges losses. It skips some legal moves (a run 
 
 ## The table
 
-- **The table is a `BoardFrame`,** square like every board on the site, in the reader's own wood. John asked for "a regular desk… unless it can still work on a board", and a board of wood is a desk.
+- **The table is a `BoardFrame`,** square like every board on the site, in the reader's own wood. The owner asked for "a regular desk… unless it can still work on a board", and a board of wood is a desk.
 - **Everything is laid out in hundredths of the table's width** (`cqw`), so a phone and a desk put the same cards in the same places.
 - **A long column squeezes to fit.** Face-down cards shrink to a sliver first, then face-up cards to the strip that still shows a rank.
 - **Eight squares down was tried first,** and at 390 pixels it left a third of the phone's screen as bare wood.

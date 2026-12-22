@@ -11,7 +11,7 @@ moved after the file was written; say so in the board row and follow the code.
 
 ## Rebalanced to a 999,999 top, 2026-09-13
 
-The ladder below is the second one. The first topped out at 68,155 XP, and John
+The ladder below is the second one. The first topped out at 68,155 XP, and the owner
 read it and said so:
 
 > "Also the increments are way too generous. Need to get harder after 10, 20 etc"
@@ -37,12 +37,12 @@ What changed, each argued in its own section below:
   each price and the reason for it.
 - **Beating somebody better than you pays more**, in three capped bands, and
   never over a newcomer. See "Beating somebody better than you".
-- **A first win at a game pays 10**, John's number, and **a family won pays 300**,
+- **A first win at a game pays 10**, the owner's number, and **a family won pays 300**,
   the balance he left to us, never for a family of one game.
 - **Nothing can take XP away**, and that is now a gated rule rather than a fact
   nobody checked. See "Nothing can take XP away".
 - **History is not repriced.** Rows already in the ledger keep what they paid and
-  everybody's level drops, which John chose. See "What a rebalance does to rows
+  everybody's level drops, which the owner chose. See "What a rebalance does to rows
   already paid" before anybody writes an `UPDATE`.
 
 ## What UmaKuma does, and what of it survives the trip
@@ -60,7 +60,7 @@ copying and the parts worth leaving are not obvious, so they are listed.
   unrated hot-seat game pays XP and a lost game still pays for being finished.
 - **A stored curve, not a formula in code.** `xpCurve.ts` holds the ninety-nine
   costs of climbing as a table so the economy can be retuned by editing numbers. Every
-  cost ends in a 0 or a 5, which is John's rule there and reads as a number
+  cost ends in a 0 or a 5, which is the owner's rule there and reads as a number
   somebody chose rather than one a machine produced.
 - **The names are held apart from the costs.** `xpRanks.ts` reads a data file
   and `xpCurve.ts` holds the numbers, so retuning the economy renames nobody
@@ -70,7 +70,7 @@ copying and the parts worth leaving are not obvious, so they are listed.
 - **An award must never be able to fail the thing that earned it.**
   `awardXpQuietly` logs and swallows. A move that ends a game is a finished
   game whether or not its bookkeeping landed.
-- **A zero must be explained.** UmaKuma shipped a day where John played four
+- **A zero must be explained.** UmaKuma shipped a day where the owner played four
   games, earned ten XP, and had no way to tell a rule from a bug. Where an
   allowance silences an award, the surface says so — see `GameResultXp.tsx`.
 - **Itemised, not totalled.** A request that pays for three things returns
@@ -153,7 +153,7 @@ award cannot be farmed.
 `gameFinished` 25, `gameWon` 50, `wonVsPerson` 25. The day's allowance is six of
 them. Everything below is priced against that.
 
-**How the rebalance priced it**, three rules John's brief set and one this site
+**How the rebalance priced it**, three rules the owner's brief set and one this site
 adds:
 
 1. **The routine stays small and steady.** The finish, the win, the visit and
@@ -165,7 +165,7 @@ adds:
    five grades is fifty; beating somebody 300 points above you is seven and a
    half. These went up ten to twenty times.
 3. **The one-off firsts are ceilings, not a treadmill.** They cannot repeat, so
-   they can be generous; a first win at a game is John's 10, and a family won is
+   they can be generous; a first win at a game is the owner's 10, and a family won is
    300, twice a family met.
 4. **Anything that can be manufactured stays modest, however hard it sounds.** A
    win streak counts every finished game, an empty seat's included, so three in a
@@ -181,7 +181,7 @@ adds:
 | `dayStreak30` | 750 | 100 | day key | — | |
 | `dayStreak100` | 3,000 | 300 | day key | — | |
 | `dayStreak365` | 15,000 | 1,000 | day key | — | A year without missing a day: the largest single award on the site, because no afternoon can buy it. **Paid when a run reaches exactly 365**, so once per unbroken run — the first design said it repeats, and the code (`dayStreakMilestoneFor`) pays at 365 and not at 730. The code wins. |
-| `weekendGame` | 25 | 5 | ISO week | — | John asked for it. Once a weekend, not once a game. |
+| `weekendGame` | 25 | 5 | ISO week | — | The owner asked for it. Once a weekend, not once a game. |
 | `backFromAway` | 100 | 25 | `awayUntil` date | — | Coming back is the moment a site either keeps somebody or does not. |
 
 ### Playing
@@ -195,8 +195,8 @@ adds:
 | `wonVsBuddy` | 40 | 15 | game id | 6/day | On top again. Beating a friend is the point of a family site. |
 | `upsetWin` | 100 | new | game id | 3/day | On top, for an established opponent rated at least 100 above you: doubles the won game. |
 | `bigUpsetWin` | 250 | new | game id | 2/day | Instead, at 200 above. |
-| `giantKilled` | 750 | new | game id | 1/day | Instead, at 300 above **and** an opponent rated 1,700 or more — John's "high rank". See "Beating somebody better than you". |
-| `revengeWin` | 150 | 30 | `<opponentId>:<variant>` | — | John's "winning after losing to a friend". Once per rivalry per game. |
+| `giantKilled` | 750 | new | game id | 1/day | Instead, at 300 above **and** an opponent rated 1,700 or more — the owner's "high rank". See "Beating somebody better than you". |
+| `revengeWin` | 150 | 30 | `<opponentId>:<variant>` | — | The owner's "winning after losing to a friend". Once per rivalry per game. |
 | `longGame` | 25 | 10 | game id | 6/day | Past `XP_LONG_GAME_MOVES` (60). |
 | `comeback` | 150 | 30 | game id | — | Priced and **not paid** — see "What must not be guessed". |
 | `winStreak3` | 75 | 25 | game id | — | Modest on purpose: see rule 4 above. |
@@ -211,13 +211,13 @@ most of them have barely been played. XP is the site's tour guide.
 | Type | Points | Was | Subject | Cap | Why this many |
 |---|---|---|---|---|---|
 | `firstOfVariant` | 50 | 25 | variant key | — | 39 × 50 = 1,950. Twice a finish for trying one new thing. |
-| `firstWinAtVariant` | 10 | 20 | variant key | — | 39 × 10 = 390. **John's "five or 10", and 10 rather than 5**: at 5 a first win at a game you had never beaten would pay half of simply looking in for the day, and it fires at most thirty-nine times in a life, so the dearer of his two is still a small ceiling. |
+| `firstWinAtVariant` | 10 | 20 | variant key | — | 39 × 10 = 390. **The owner's "five or 10", and 10 rather than 5**: at 5 a first win at a game you had never beaten would pay half of simply looking in for the day, and it fires at most thirty-nine times in a life, so the dearer of his two is still a small ceiling. |
 | `firstOfFamily` | 150 | 50 | family key | — | 11 × 150 = 1,650. A family is a bigger step than a sibling variant. |
-| `everyVariantWonInFamily` | 300 | new | family key | — | 8 × 300 = 2,400. Twice `firstOfFamily`: winning every game in a family is far harder than playing one of it, so it has to pay plainly more — the 20 first priced, John's "double" a first win, left the harder feat paying less. **Not paid for a family of one game** (Hex, Checkers, Go): that is no completion, its one win is already paid by `firstWinAtVariant` and `firstOfFamily`, and 300 more would make one win worth about 510 XP. `familyToWin` decides, live and in the replay. |
+| `everyVariantWonInFamily` | 300 | new | family key | — | 8 × 300 = 2,400. Twice `firstOfFamily`: winning every game in a family is far harder than playing one of it, so it has to pay plainly more — the 20 first priced, the owner's "double" a first win, left the harder feat paying less. **Not paid for a family of one game** (Hex, Checkers, Go): that is no completion, its one win is already paid by `firstWinAtVariant` and `firstOfFamily`, and 300 more would make one win worth about 510 XP. `familyToWin` decides, live and in the replay. |
 | `everyFamilyPlayed` | 2,000 | 200 | `""` | — | All eleven. |
 | `everyVariantPlayed` | 5,000 | 500 | `""` | — | All thirty-nine. Level 1 to level 13 on its own. |
 
-**A family won was left to us, and it is 300.** John: "winning a while famly? i
+**A family won was left to us, and it is 300.** The owner: "winning a while famly? i
 dunno, look at balance and determine". The first draft paid 20, his "double" a
 first win, which made winning every game in a family pay less than playing one
 game of it (150). At 300 it is twice a family met and plainly the bigger feat,
@@ -311,7 +311,7 @@ leaderboard is where it would be visible.
 
 ## Beating somebody better than you
 
-John: *"If you beat someone better than you with a high rank you earn more XP.
+The owner: *"If you beat someone better than you with a high rank you earn more XP.
 You can never lose XP of course."* The rule is `src/lib/xp/xpUpset.ts`, pure and
 tested beside its source; `xpGame.ts` adds its answer to a win over a person.
 
@@ -391,7 +391,7 @@ ratings, it answers nothing, and `XP_BACKFILL_COVERAGE` marks all three bands
 
 ## Nothing can take XP away
 
-John's second sentence is now a rule of the system, gated in two places because
+The owner's second sentence is now a rule of the system, gated in two places because
 either half could be broken by an innocent edit and nothing else would notice:
 
 - **No price in the catalogue is at or below zero.** `xp.coverage.test.ts`. A
@@ -424,10 +424,10 @@ same change to `Member.xp` in the same transaction is exactly the disagreement
 the backfill refuses to write on top of, and one with it is history rewritten.
 
 **The decision taken: history is not repriced.** Production's ledger held 71
-rows when this was decided, all from the backfill at the old amounts (John
+rows when this was decided, all from the backfill at the old amounts (the owner
 1,335, Hanachan 200, Chibi 25, Kyokosan 25). They keep what they paid, nothing
 is cleared, and the backfill is not re-run. Everybody's level drops on the new
-curve — John's own 1,335 XP was level 12 and is now level 7 — and he chose
+curve — the owner's own 1,335 XP was level 12 and is now level 7 — and he chose
 that, in his words: *"rebalance history? if necessary sure, otherwise I can drop
 a level I don't mind. ITS is new so ok for all to be low if that's what the case
 is."*
@@ -469,7 +469,7 @@ ninety-nine rows, one per level-up, and their plain sum is the total to level 10
 Total to reach Level 100 — the top, and the last rung: **999,999 XP.** There is no
 Level 101.
 
-**Exactly 999,999, and how.** John: "you need 999,999 to get to the top level".
+**Exactly 999,999, and how.** The owner: "you need 999,999 to get to the top level".
 Every other cost ends in 0 or 5 — the generator's rounding, which reads as a
 number somebody chose — so the rounded table lands on 999,995, and **Level 100's
 own rung takes the last four**: it costs 61,404, the one cost that does not end
@@ -478,7 +478,7 @@ where they disagree the last rung gives way. `xpCurve.test.ts` asserts
 `xpForLevel(100)` is 999,999, `xpLevelFor(999_999)` is 100 and
 `xpLevelFor(999_998)` is 99.
 
-**Three parts, and each boundary is a step John named.**
+**Three parts, and each boundary is a step the owner named.**
 
 - **Reaching levels 2-10 is a flat ramp** — 50, 100, up to 450. 2,250 XP in all,
   0.23% of the ladder: twenty-two won games. Quick and legible, because a ladder
@@ -527,7 +527,7 @@ reaching that level, `xpForLevel` — and not the price of that one rung, which 
 | 75 | 237,045 | 33,945 | 2,370 | 1,185 | about four years | about seventeen years | eleven months |
 | **100 — the top** | **999,999** | 68,155 | 10,000 | 5,000 | **about nineteen years** | about seventy-seven years | **about four years** |
 
-### The trade, which John asked to see
+### The trade, which the owner asked to see
 
 He asked which of 10,000,000, 9,999,999 and 999,999 is easier. **999,999 is — by
 a factor of ten — and it still makes level 100 a lifetime's standing at these
@@ -545,7 +545,7 @@ prices.** That is stated rather than hidden. Four decisions fall out of the tabl
    years; nobody would ever stand at level 100.
 
 **If level 100 should be reachable by a committed member in about five years**,
-there are two honest levers, and they are John's call:
+there are two honest levers, and they are the owner's call:
 
 - **Lower the top, keep the prices.** A ladder of about 333,000 puts level 100 at
   roughly six committed years and about sixteen months at the allowance. One number
@@ -597,7 +597,7 @@ progress bar needs no loop and a badge needs no second call.
 
 ## Toast delivery: the seam
 
-John asked for UmaKuma's toasts — dropping in from the top, saying what was
+The owner asked for UmaKuma's toasts — dropping in from the top, saying what was
 earned, going away on their own. The visual is XP-07's. **This section is the
 seam: what an awarder writes so a toast can appear, without polling.**
 
@@ -1055,7 +1055,7 @@ click under it. A member's XP belongs on their page, not behind a link. And an
 empty table is data: a member with no XP yet gets the headings, the shape, and
 "be the first" as a link — `/join` for a stranger, worded as an invitation.
 
-## What was asked for, in John's words
+## What was asked for, in the owner's words
 
 Kept verbatim because the catalogue above is an interpretation of it, and the
 next person to read this should be able to check the interpretation rather than
@@ -1091,5 +1091,5 @@ family, the computer grades and the specialists, the courtesy awards on
 
 **100 levels, not 64.** The names file is specified at exactly one hundred rows,
 and nothing about the arithmetic made 64 the easier answer. The first ladder
-reached level 100 at three committed years; the rebalanced one, at John's
-999,999, reaches it at about nineteen — see "The trade, which John asked to see".
+reached level 100 at three committed years; the rebalanced one, at the owner's
+999,999, reaches it at about nineteen — see "The trade, which the owner asked to see".

@@ -3,7 +3,7 @@
 **Status: first commit landed as 0.495.0 (2026-10-02); Resign at the hot-seat tables is the second; a live game's front door and the practice board's Resign are the third.** Board row:
 `every-game-in-progress-offers-the-same-controls-continue-new-game-and-resign-in`.
 
-John, 2026-10-02, looking at Tenka's front door (a lone "Continue →") and its
+The owner, 2026-10-02, looking at Tenka's front door (a lone "Continue →") and its
 table (a small "New game" in a corner): "Where is the option to start a new
 game, rather than Continue/Resume? Where is the quit game or lose button, aka
 Resign? The New Game button is probably it, but not obvious. We have to be
@@ -59,7 +59,7 @@ Continue or its own New game question, and Resume stays the word for a clock.
 - The patience games and the cube used to give up on one press with no
   question. They ask now.
 - The puzzle set-up's "Resume" is Continue, and it is a note of its own above
-  the set-up (`SetUpKept`), never one of the Start presses. John, 2026-10-06,
+  the set-up (`SetUpKept`), never one of the Start presses. The owner, 2026-10-06,
   after choosing a 2×2 at the Cube's set-up and pressing the Continue first in
   the column: "it starts with a 3x3 game. It's confusing to offer a continue
   when I think I was setting up a new game." So it says "You have one in
@@ -71,7 +71,7 @@ Continue or its own New game question, and Resume stays the word for a clock.
 
 ## Resign at a table round one device (second commit)
 
-John, 2026-10-02: "add Resign to the hot-seat (pass-and-play, kept-in-browser)
+The owner, 2026-10-02: "add Resign to the hot-seat (pass-and-play, kept-in-browser)
 party and card tables." The rule, the same for every one of them
 (`src/lib/party/resign.ts`; the row is `TableEnding`):
 
@@ -180,13 +180,13 @@ the turn line was and the win cover reads it as any ending.
    there, listed in My games, and a Continue from the front door opens the
    server's copy. Closing it needs a route that files a hot-seat match as
    finished by a resignation without scoring it; that is a server action and
-   John's to decide.
+   the owner's to decide.
 2. **My games cannot be narrowed to one game's going games**, so the front door's
    "N other games" line leads to the whole list. A `?game=` narrowing on Going
    (as Completed has) would let the number lead to exactly the set it counted.
 3. **Give up for the word and number puzzles**: they have New game, which keeps
    the run in My games; a Give up that shows the answer needs a record for an
-   unsolved grid, which is scoring and is John's to decide.
+   unsolved grid, which is scoring and is the owner's to decide.
 4. **Tables on several devices** (`OnlineTable`): Leave the table and End the
    table have their own words and question and different effects (a seat
    opens; the table ends for everybody). They want the same row, with Resign

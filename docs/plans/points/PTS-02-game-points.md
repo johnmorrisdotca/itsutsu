@@ -1,6 +1,6 @@
 # PTS-02 Points for games
 
-**Needs John's yes on the prices, and a migration: take a Neon branch and a
+**Needs the owner's yes on the prices, and a migration: take a Neon branch and a
 dump to the DiskStation first (AGENTS.md, "Back It Up Before You Migrate It").**
 
 ## What it is
@@ -11,7 +11,7 @@ game earned in XP and rating.
 
 ## How a game is priced: its maximum, and a share of it for each result
 
-John, 2026-09-25: "a table of maximum weights per game… and then we work back
+The owner, 2026-09-25: "a table of maximum weights per game… and then we work back
 what someone scores for a victory or a loss or a complex result".
 
 **Every game has a maximum**, the most one game of it can pay: 100 times its
@@ -33,7 +33,7 @@ outcome, the reason and, where the rules keep one, the score).
 | Drawn, for any reason | 50% each | |
 | Abandoned, cancelled, or an offer never accepted | 0% | 0% |
 
-Two guards on top, John's "use your experience to guide me" answered with
+Two guards on top, the owner's "use your experience to guide me" answered with
 the first draft he asked for:
 
 - **The opponent's strength, in a rated game.** The win is multiplied by
@@ -65,7 +65,7 @@ Computers / Everyone keeps them apart. The shares are one table,
 `RESULT_SHARES` in `src/lib/points/gamePoints.ts`, and the maximums are
 `GAME_POINTS_MAX`, built from the weights below.
 
-## The weights (proposed 2026-09-25, for John to approve)
+## The weights (proposed 2026-09-25, for the owner to approve)
 
 The weight measures how much a game asks: how long it runs and how deep it is.
 Gomoku on 15×15 is 1.0, and a game's maximum is 100 times its weight. A game's weight is at its default board; where a game
@@ -156,7 +156,7 @@ that ends.
 ## Acceptance
 
 - Every game finished after the deploy has both columns set.
-- The backfill leaves no finished game null. Run on production only with John's
+- The backfill leaves no finished game null. Run on production only with the owner's
   word, after a branch and a dump.
 
 ## Not

@@ -1,6 +1,6 @@
 # PTS-01 Site points for puzzles, and the /points page
 
-**Needs John's yes on the weights below before it is built.**
+**Needs the owner's yes on the weights below before it is built.**
 
 ## What it is
 

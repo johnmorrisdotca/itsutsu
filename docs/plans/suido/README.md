@@ -69,7 +69,7 @@ exactly one answer, and the check is still O(cells): the board as played is the 
 
 ## The big-pieces levels and the guide to every piece (2026-10-06, package 1.5.0)
 
-John: "Could we try to make 64 levels, from difficulty 1 through 100 with big pieces integrated?", "why are all the different pieces types not in the documentation?", and "probably should be mixed 1x1 and 2x2 pieces right?". The package made a big piece hold one, two or three separate pipes (699 shapes in 32 families) and a second set of sixty-four levels where every level is a mix of 1×1 and 2×2 pieces, scored 1 to 100 across every size, with more big pieces and trickier ones as the levels climb (`docs/LEVELS.md` and `docs/PIECES.md` in the package).
+The owner: "Could we try to make 64 levels, from difficulty 1 through 100 with big pieces integrated?", "why are all the different pieces types not in the documentation?", and "probably should be mixed 1x1 and 2x2 pieces right?". The package made a big piece hold one, two or three separate pipes (699 shapes in 32 families) and a second set of sixty-four levels where every level is a mix of 1×1 and 2×2 pieces, scored 1 to 100 across every size, with more big pieces and trickier ones as the levels climb (`docs/LEVELS.md` and `docs/PIECES.md` in the package).
 
 | Decision | What | Where |
 | --- | --- | --- |

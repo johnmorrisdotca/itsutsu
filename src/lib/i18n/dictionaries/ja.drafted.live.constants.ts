@@ -1138,7 +1138,7 @@ export const JA_DRAFTED_LIVE: Partial<Record<PhraseKey, DraftedPhrase>> = {
     text: "4つの合言葉で着席する",
     back: "Sit in with my four words",
     review: AGENT_READ,
-    ask: "The \"four words\" a member chooses to sit in as themselves are 合言葉 here. The account pages that set them must use the same word; John to confirm 合言葉 is the one he wants.",
+    ask: "The \"four words\" a member chooses to sit in as themselves are 合言葉 here. The account pages that set them must use the same word; the owner to confirm 合言葉 is the one he wants.",
   },
   "live.sitAsHelp": {
     text: "自分の名前を探し、4つの合言葉をタップしてください。入力は不要です。席はこの端末で自分のものになり、アカウントに合言葉がまだない場合は、これが合言葉になります。",

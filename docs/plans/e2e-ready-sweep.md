@@ -279,7 +279,7 @@ entry in `AGENTS.md`'s "A Spec Should Bring Its Own World" wearing a new hat.
 
 Both play a MOVE as the operator and then assert something about the board they
 moved on. A move is followed a moment later by being carried to the next game
-that is waiting — `useAdvanceToNextGame`, which exists because John asked for
+that is waiting — `useAdvanceToNextGame`, which exists because the owner asked for
 it — and the operator's stored session on this machine has twenty-one games
 waiting on a move. The nav in one failure's page snapshot says "Play 21" in so
 many words. `turn-board`'s failure then reads `"A3, Black stone" [disabled]`

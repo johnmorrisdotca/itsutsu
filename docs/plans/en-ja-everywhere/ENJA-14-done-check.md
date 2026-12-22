@@ -12,4 +12,4 @@ Kind: chore. Priority normal. Needs ENJA-01 to ENJA-13.
 
 ## Done when
 
-All of the above, and John has been told in plain English what a Japanese reader now sees.
+All of the above, and the owner has been told in plain English what a Japanese reader now sees.

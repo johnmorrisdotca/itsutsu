@@ -9,7 +9,7 @@ A recorded age band that changes nothing is a form. UmaKuma's rule of thumb
 is asymmetry: a child is seen only by the buddies the child added, and a
 stranger sees a name and a level. Itsutsu is smaller and already keeps every
 member behind the invite, so the list below is short, and each line is for
-John to confirm or cut before it is built (the board row says so).
+the owner to confirm or cut before it is built (the board row says so).
 
 ## The rules, proposed
 

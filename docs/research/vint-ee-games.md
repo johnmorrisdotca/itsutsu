@@ -1,6 +1,6 @@
 # The board games vint.ee has and Itsutsu lacks
 
-John, 2026-09-24: note the board games vint.ee has that Itsutsu does not, for a
+The owner, 2026-09-24: note the board games vint.ee has that Itsutsu does not, for a
 later look. Card games are out: "we don't need card games at the moment".
 
 Row: `the-board-games-vint-ee-has-and-itsutsu-lacks-for-a-later-look`. This page

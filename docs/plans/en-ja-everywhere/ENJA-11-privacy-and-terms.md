@@ -18,7 +18,7 @@ says which version governs.
 
 ## Done when
 
-Both pages read in Japanese, the governing line is there, and the person-review list is on the sheet. John decides when a person has read it.
+Both pages read in Japanese, the governing line is there, and the person-review list is on the sheet. The owner decides when a person has read it.
 
 ## Built (2026-10-06)
 
@@ -27,7 +27,7 @@ Both pages read in Japanese, the governing line is there, and the person-review 
   `ja.drafted.terms.constants.ts`). `privacy.constants.ts` and `terms.constants.ts` keep the order of the page, each
   section's anchor and the kanji beside its heading, and the date. The English is the text the coverage tests read.
 - Every Japanese phrase is stamped as read by the reviewer agent and carries an `ask`, so the review sheet lists all of
-  them for a native reader, children's and consent sentences under their own question. A person's sign-off is John's to
+  them for a native reader, children's and consent sentences under their own question. A person's sign-off is the owner's to
   decide and is not recorded: `legalJapanese.coverage.test.ts` refuses a phrase that is neither read by a person nor
   waiting for one.
 - The Japanese pages open with a line that says the English version governs (`GoverningNote`, drawn for every reader

@@ -5,7 +5,7 @@ feature, HIGH. About row: `about-sites-worth-knowing-add-puzzlemadness`.
 
 ## Why
 
-John, 2026-09-24, on PuzzleMadness (puzzlemadness.co.uk): "I want
+The owner, 2026-09-24, on PuzzleMadness (puzzlemadness.co.uk): "I want
 leaderboards, which we have... but these are so prominent and easy to read…
 Find out how they score these."
 
@@ -47,10 +47,10 @@ for one puzzle.
 - **Every total links to the solves behind it** (Nothing Is A Dead End), and
   a stranger sees the shut state, as the ladders do.
 - **Cost**: read at request time, never polled. Summing every solve on every
-  view is the per-request recompute John's rules forbid, so each solve stores
+  view is the per-request recompute the owner's rules forbid, so each solve stores
   its points when it is kept (a `points` column, a migration with a Neon
   branch first), and the board is one grouped query over an index.
-- **Open for John**: whether points should also reward the level or the
+- **Open for the owner**: whether points should also reward the level or the
   clock. Theirs rewards neither directly, and the boards still read well.
 
 ## For About (the cloud agent's row)

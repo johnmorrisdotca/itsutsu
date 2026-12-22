@@ -5,7 +5,7 @@ feature, HIGH. Needs NUM-01 on `main`. The timed head-to-head is NUM-05.
 
 ## Why
 
-John wants a puzzle category, opening with Sudoku, that costs the server
+The owner wants a puzzle category, opening with Sudoku, that costs the server
 nothing. Sudoku is Nikoli's trademark in Japan, so the site's name for it is
 the puzzle's original one, Number Place ナンプレ, with Sudoku named as what it
 is our version of.

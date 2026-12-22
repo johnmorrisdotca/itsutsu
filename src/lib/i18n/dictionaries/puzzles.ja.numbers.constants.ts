@@ -50,7 +50,7 @@ export const PUZZLE_COPY_JA_NUMBERS = {
       "9×9 with 3×3 blocks is the puzzle everybody knows. 4×4 with 2×2 blocks is over in a minute, so it is the one to hand a child; 6×6, with blocks two cells tall and three wide, sits in between. The 16×16 Giant has 4×4 blocks and runs A to G after 9; it suits a tablet or a computer, where the cells are big enough to press. The 25×25 Colossus has 5×5 blocks and the letters run to P; on a phone you zoom in and move about. An easy one is still solved by looking alone.",
     ],
     review: AGENT_READ,
-    ask: "The English origin says Nikoli named it Sudoku. The Japanese says only that Nikoli brought it to Japan, because 数独 is Nikoli's trademark (TERMS.md): is that the wording John wants?",
+    ask: "The English origin says Nikoli named it Sudoku. The Japanese says only that Nikoli brought it to Japan, because 数独 is Nikoli's trademark (TERMS.md): is that the wording the owner wants?",
   },
   hiddenStones: {
     tagline: [

@@ -42,7 +42,7 @@ footer and the stop link's page) is English for everyone, though
   wrote to them. The subject is both too, joined with a slash, and the two halves of the body are separated by a line
   of `- - -`. The inviter's own language is the one they are using the site in when they press the button
   (`currentSpeaker` in `app/api/invites/mine/route.ts`). This replaces "English, unless the inviter chooses
-  otherwise": nobody is asked, because the inviter chose by how they read the site. John may prefer English alone,
+  otherwise": nobody is asked, because the inviter chose by how they read the site. The owner may prefer English alone,
   or a choice beside the Email button; it is one line in `inviteMail.ts` either way.
 - **The stop page reads the member's saved language before the browser's own** (a language chosen on that page a moment
   ago still wins). The frame around it (header, footer, picker) follows the browser, as every page does; only the

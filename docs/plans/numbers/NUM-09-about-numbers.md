@@ -6,7 +6,7 @@ puzzle builders.
 
 ## Why
 
-John, 2026-09-24, with three puzzles joining Numbers: "we need to add more
+The owner, 2026-09-24, with three puzzles joining Numbers: "we need to add more
 articles in our About page as well. And update counts in our articles. And
 make sure our images are correct."
 

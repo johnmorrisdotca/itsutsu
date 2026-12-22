@@ -6,7 +6,7 @@ the Numbers family.
 
 ## Why
 
-John: "merge Races + Territory to mix Go, Halma, etc.. find a good merged
+The owner: "merge Races + Territory to mix Go, Halma, etc.. find a good merged
 name, if possible. Could still be territory or Races & territory, you can
 decide, since we have max 8 items per family [and eight families]."
 

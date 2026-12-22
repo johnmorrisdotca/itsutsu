@@ -2,7 +2,7 @@
 
 **Status (2026-10-01): built on branch `sugoroku-site`. Not rated; no migration.**
 
-John's late father, Chibi, played thousands of games of backgammon and its
+The owner's late father, Chibi, played thousands of games of backgammon and its
 variants on two play-by-mail sites, and his kept record is on the Honors roll
 (`legacyPlayers.data.ts`). Every backgammon name in it said there was no game
 here. They are played by Sugoroku (`@johnmorrisdotca/sugoroku`, 1.0.0), the
@@ -23,7 +23,7 @@ name was read and from which pages (checked 2026-10-01).
    points, `recordResult`, ladders, IP and XP that read `RuleVariant`. A match
    is several games with a cube and dice, none of which those rows hold. Doing
    it is a plan of its own (a migration at least: a record column or a
-   second move table, ladder rows per variant) and needs John's word, a Neon
+   second move table, ladder rows per variant) and needs the owner's word, a Neon
    branch and a DS1 dump. Until then a table is never recorded, as every party
    table is, and a program earns nothing from it (XP is a fact about a
    recorded game).
