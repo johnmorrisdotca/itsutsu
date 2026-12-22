@@ -72,8 +72,8 @@ importers:
         specifier: 3.4.0
         version: 3.4.0
       '@johnmorrisdotca/narabe':
-        specifier: 1.5.0
-        version: 1.5.0(react@19.2.8)
+        specifier: 1.5.1
+        version: 1.5.1(react@19.2.8)
       '@johnmorrisdotca/sugoroku':
         specifier: 1.2.1
         version: 1.2.1
@@ -592,8 +592,8 @@ packages:
     resolution: {integrity: sha512-xqsMNr6qSBXB4dwiepilUkEt+jp4CmNFtE/1UDcqW9gzSw4Q/nLkm+1hWfiNKraXOBAqqx7U+I2DwToV9rZmzg==}
     engines: {node: '>=22'}
 
-  '@johnmorrisdotca/narabe@1.5.0':
-    resolution: {integrity: sha512-IulZGLbiBkXzNNpDJXmRZMV2EefLz5hzuoln+p4/qGd2hl5dQ9FFbBewsrTEHKUTuVPXBExeAgNANLoAkTEpYw==}
+  '@johnmorrisdotca/narabe@1.5.1':
+    resolution: {integrity: sha512-wLPj8Tl0FkE1FWK5R8E21VeIE2Z9snYbIWs3fZKynNvR+hDtvVif0VDyTOQDVepFpZlMa3pPfkZQIlVAGfmrFQ==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -3320,7 +3320,7 @@ snapshots:
 
   '@johnmorrisdotca/meikyuu@3.4.0': {}
 
-  '@johnmorrisdotca/narabe@1.5.0(react@19.2.8)':
+  '@johnmorrisdotca/narabe@1.5.1(react@19.2.8)':
     optionalDependencies:
       react: 19.2.8
 
