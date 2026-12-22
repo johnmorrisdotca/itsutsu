@@ -44,7 +44,7 @@ export function HeadStartChips({
   const unit = say.say(kind === "gomojiKana" ? "pword.headStart.kana" : "pword.headStart.letters");
   return (
     <>
-      <div className="grid grid-cols-3 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={HEAD_START_DISPLAY.label} data-testid="puzzle-head-start">
+      <div className="grid grid-cols-3 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say.pairName(HEAD_START_DISPLAY.label, HEAD_START_DISPLAY.kanji).text} data-testid="puzzle-head-start">
         {[false, true].map((each) => (
           <button
             key={String(each)}

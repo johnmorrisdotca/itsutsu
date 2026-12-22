@@ -54,8 +54,8 @@ export function CompletedFilters({ choices, family, game }: { choices: Choices; 
         <p className="flex flex-wrap items-center gap-2 text-xs" data-testid="completed-narrowed">
           <span className="text-muted">{copy.showing}</span>
           {family !== null ? (
-            <Link href={completedHref({ game: game?.slug ?? null })} className="rounded-full border border-rule px-2.5 py-1 font-medium" data-testid="completed-narrowed-family" aria-label={copy.takeOff(family.title)}>
-              {family.title} ×
+            <Link href={completedHref({ game: game?.slug ?? null })} className="rounded-full border border-rule px-2.5 py-1 font-medium" data-testid="completed-narrowed-family" aria-label={copy.takeOff(say.pairName(family.title, "").text)}>
+              {say.pairName(family.title, "").text} ×
             </Link>
           ) : null}
           {game !== null ? (

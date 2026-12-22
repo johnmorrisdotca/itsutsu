@@ -251,7 +251,7 @@ export function MeikyuuSetUp({
                       data-testid={`meikyuu-step-${each}`}
                       data-chosen={each === step ? "true" : "false"}
                     >
-                      {words.step[each].label}
+                      {say.pairName(words.step[each].label, "").text}
                     </button>
                   ))}
                 </div>

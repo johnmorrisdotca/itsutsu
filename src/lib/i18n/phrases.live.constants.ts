@@ -255,7 +255,7 @@ export const PHRASES_LIVE = {
   "live.sitAsPickOther": "{who} — tap to pick somebody else",
   "live.sitAsEmpty": "Empty",
   "live.sitAsTakeBack": "Tap to take this word back out",
-  "live.sitAsPrefix": "Tap a letter to start the {ordinal} word.",
+  "live.sitAsPrefix": "Tap a letter to start {ordinal} word.",
   "live.sitAsStarting": "Starting with \"{prefix}\"",
   "live.sitAsNothing": "Nothing starts that way. Start the word over.",
   "live.sitAsBack": "Back a letter",

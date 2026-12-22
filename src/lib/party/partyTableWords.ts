@@ -94,7 +94,7 @@ export const PARTY_TABLE_WORDS: Record<PartyKind, { turn: string; house: string;
     house:
       "Your ranks are on the screen only on your own turn, and the other side's never: after a move the phone is covered again and names who to pass it to. A fight tells both players only what was taken (on Capture Flag, both ranks, as its rules say), and at the end of a game every piece is shown. Every piece carries its rank in letters as well as its colour. The game is kept in this browser as the two arrangements and the moves, so closing the tab does not lose it, and the board is covered again whenever the page is opened. Choose Several devices at the set-up and each player plays on their own phone or computer: the server keeps both arrangements and sends each player only their own ranks, never the other side's.",
     more: [
-      "Gunjin Shogi and Luzhanqi Mini mark their headquarters and camps on the board, and Capture Flag shades its lakes. There is no draw offer: a game ends by a flag, by a side with no move, or by resigning.",
+      "Gunjin Shogi and Luzhanqi Mini mark their headquarters and camps on the board, and Capture Flag shades its lakes. A game ends by a flag, by a side with no move, by resigning, or by a draw that both sides agree to.",
       "There is no computer player: the package has none, so both seats are people. Hidden Hasami, the package's fifth game, is not offered here.",
     ],
   },

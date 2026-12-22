@@ -128,7 +128,7 @@ export const PHRASES_LEARN = {
   "learn.small.squareB": "In the placing phase, spread out enough to threaten both a line and a square. In the sliding phase, every move both leaves a point and takes one: look at what the piece you move stops guarding.",
   "learn.small.squareC": "The game is a draw with perfect play. Wins come from the opponent guarding the line and forgetting the square, or the other way round.",
   "learn.small.tttH": "Tic-tac-toe",
-  "learn.small.tttA": "The centre is the strongest first move, and a corner is the strongest reply. An edge as the first move loses to correct play.",
+  "learn.small.tttA": "The centre is the strongest first move, and a corner is the strongest reply. An edge is the weakest first move, though it still draws with correct play.",
   "learn.small.tttB": "The only winning idea is the fork: a move that makes two lines of two at once. Every drawing strategy is a list of forks to prevent.",
   "learn.small.tttC": "It is always a draw between players who know that. That is the lesson, and the reason the bigger boards exist.",
   "learn.small.wildH": "Wild tic-tac-toe",

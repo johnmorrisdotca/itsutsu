@@ -181,7 +181,7 @@ export const PHRASES_XP = {
   "xp.level.youLink": "level {level}, {name} →",
   "xp.level.nobody": "Nobody is standing on level {level} yet.",
   "xp.level.nobodyNarrowed": "None of {who} is standing on level {level} yet.",
-  "xp.level.more": "The first {count} of them, highest first. The {leaderboard} ranks everybody.",
+  "xp.level.more": "The first {count} of them, highest first. Everybody is ranked on {leaderboard}.",
   "xp.level.inviteGuest": "{join} and be the first to stand here.",
   "xp.level.inviteMember": "{play} and be the first to stand here.",
   "xp.promotions.title": "Recent level-ups",

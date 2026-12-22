@@ -467,7 +467,7 @@ export const PHRASES_ABOUT = {
   "about.people.linkShort": "A link or QR code for an empty seat, to hand to whoever should sit in it.",
   "about.people.language": "Language",
   "about.people.languageWhere": "The menu under your name",
-  "about.people.languageShort": "English or Japanese, kept on your account so it follows you to every device.",
+  "about.people.languageShort": "Your language, kept on your account so it follows you to every device.",
   "about.people.where": "Where to find the things that happen between players. None of them costs anything.",
   "about.people.a": "Most games here are slow. You make a move, and your opponent answers when they get to it. When you send a move, the next game waiting on you opens by itself, oldest first. A note can go with a move: pick an emoji, write a line beside Send, and it arrives with the move. Nothing is bound to another person until they agree to it. An offered game, a rematch or a fork waits in their list with Accept and Decline.",
   "about.people.b": "The table above says where each of these lives. The <in /players>players</in> page lists everyone, sortable by every column, and the bots are listed with everybody else. The <in /xp>XP board</in> ranks everyone by experience, and can count people, computers or both.",

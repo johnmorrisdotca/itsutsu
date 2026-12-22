@@ -2,6 +2,7 @@
 
 import { useSearchParams } from "next/navigation";
 
+import { useSpeaker } from "@/components/i18n/LocaleProvider";
 import type { LanguageOption } from "@/lib/i18n/i18n.types";
 import { useSitePathname } from "@/lib/stranger/useSitePathname";
 
@@ -77,6 +78,7 @@ export function LanguagePicker({
 }) {
   const pathname = useSitePathname();
   const params = useSearchParams();
+  const say = useSpeaker();
 
   if (options.length < 2) return null;
 
@@ -119,7 +121,7 @@ export function LanguagePicker({
             }
             hrefLang={option.tag}
             lang={option.tag}
-            title={option.english}
+            title={say.pairName(option.english, "").text}
             data-testid="language-option"
             data-locale={option.locale}
             data-current="false"

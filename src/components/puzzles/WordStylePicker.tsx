@@ -36,7 +36,7 @@ export function WordStylePicker({ styles = WORD_STYLE_LIST }: { styles?: readonl
             }`}
             data-testid={`word-style-${each}`}
           >
-            {WORD_STYLE_DISPLAY[each].label}
+            {say.pairName(WORD_STYLE_DISPLAY[each].label, "").text}
           </button>
         );
       })}

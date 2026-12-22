@@ -132,7 +132,7 @@ function sizeText(kind: PuzzleKind, size: number, say: Speaker): string {
   if (cards !== undefined) return cards.word(size);
   if (spec.layouts === true) {
     const named = PUZZLE_SIZE_NAMES[kind][size];
-    return say.say("puzzle.rules.layoutSize", { name: named === undefined ? String(size) : say.locale === "ja" ? named.kanji : named.label, count: String(layoutFor(size)?.slots.length ?? 0) });
+    return say.say("puzzle.rules.layoutSize", { name: named === undefined ? String(size) : say.pairName(named.label, named.kanji).text, count: String(layoutFor(size)?.slots.length ?? 0) });
   }
   return spec.tiles === true ? say.say("puzzle.rules.tilesInHand", { count: String(size) }) : `${size}×${size}`;
 }

@@ -24,7 +24,7 @@ export function SolveCountdown({ clock, elapsedMs }: { clock: Exclude<PuzzleCloc
   const seconds = countdownSeconds(left);
   const say = useSpeaker();
   const shown = clockDisplay(say.locale)[clock];
-  const name = say.locale === "ja" ? shown.kanji : shown.label;
+  const name = say.pairName(shown.label, shown.kanji).text;
   return (
     <>
       <span className="font-mincho text-base text-muted" title={name} aria-hidden="true" data-testid="puzzle-clock-animal">

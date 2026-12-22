@@ -71,7 +71,7 @@ export function WordSettingChips({ kind, onKind }: { kind: PuzzleKind; onKind: (
               ) : (
                 <>
                   {shown.label}
-                  {shown.english === shown.label ? null : <span className="opacity-70">{shown.english}</span>}
+                  {shown.english === shown.label ? null : <span className="opacity-70">{say.pairName(shown.english, "").text}</span>}
                 </>
               )}
             </button>

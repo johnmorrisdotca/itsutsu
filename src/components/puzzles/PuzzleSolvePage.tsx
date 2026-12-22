@@ -162,7 +162,7 @@ export async function PuzzleSolvePage({ kind, solveId, whose }: { kind: PuzzleKi
   // "Draw 1", "7 tiles", "9×9": the size in the words its set-up chooses it by, capitalised as a value in a list is.
   const sizeShown = capitalised(sizeWordIn(solve.size, kind, say));
   const sizeLabel = puzzleSizeLabel(kind, say);
-  const timedName = say.locale === "ja" ? timed.kanji : timed.label;
+  const timedName = say.pairName(timed.label, timed.kanji).text;
   const finished = solve.finishedAt.toISOString();
   /*
    * THE FACTS IN PLAIN WORDS (John, 2026-09-29: "The box that talks about how
@@ -291,7 +291,7 @@ export async function PuzzleSolvePage({ kind, solveId, whose }: { kind: PuzzleKi
             </Link>
           )}
           <Link href={puzzleRecordHref(kind, { size: solve.size, level: solve.level as PuzzleLevel, clock: isPuzzleClock(solve.clock) ? solve.clock : null, words: words ? wordCount : null, sort: PUZZLE_RECORD_SORTS.fastest })} className="underline underline-offset-2" data-testid="solve-fastest-here">
-            {say.say("pset.solve.fastestSame", { size: say.locale === "ja" ? sizeLabel : (FASTEST_SAME[sizeLabel] ?? sizeLabel.toLowerCase()) })}
+            {say.say("pset.solve.fastestSame", { size: say.locale === "ja" || say.locale === "de" ? sizeLabel : (FASTEST_SAME[sizeLabel] ?? sizeLabel.toLowerCase()) })}
             {timed.ms === null ? "" : say.say("pset.solve.onClock", { clock: timedName })}
             {words && wordCount !== 1 ? say.say("pset.solve.inMode", { mode: say.pairName(modeShown.label, modeShown.kanji).text }) : ""}
           </Link>

@@ -120,7 +120,7 @@ function ToPlay({ session }: { session: GameSession }) {
         {text}
         {say.pairsWithKanji ? (
           <span className="ml-2 text-sm font-normal text-muted">
-            {label} {kanji}
+            {say.pairName(label, kanji).text} {kanji}
           </span>
         ) : null}
         {/* Two people at one screen, or one against the computer: whose turn passed, by colour. */}

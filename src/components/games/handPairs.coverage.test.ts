@@ -78,7 +78,6 @@ const EXCEPTIONS: Record<string, { count: number; why: string }> = {
   "src/components/puzzles/KumimojiTileFace.tsx": { count: 1, why: "A tile's face: the glyph is the picture" },
   "src/components/puzzles/MahjongTableSeats.tsx": { count: 2, why: "A wind or a seat drawn as the tile's own glyph, with its name in the title beside it" },
   "src/components/puzzles/MahjongTileFace.tsx": { count: 1, why: "The font stack for a tile's face, not a span" },
-  "src/components/puzzles/SolveCountdown.tsx": { count: 1, why: GLYPH },
   "src/components/reports/AdminReports.tsx": { count: 1, why: OPERATOR },
 };
 

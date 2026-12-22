@@ -5,7 +5,7 @@ import { joinedIn, listIn, listPiecesIn, numberIn, pluralFormIn, sentenceIn, sen
 import { LOCALES, PHRASES, type PhraseKey } from "./i18n.constants";
 import { fill } from "./fill";
 import type { Locale, Paired, Vars } from "./i18n.types";
-import { dictionaryFor } from "./jaText";
+import { dictionaryFor, jaText } from "./jaText";
 
 /**
  * Saying something in the reader's language, and the LOCALE + JP rule.
@@ -97,6 +97,7 @@ export type Speaker = {
 export function speaker(locale: Locale): Speaker {
   const spec = LOCALES[locale];
   const dictionary = dictionaryFor(locale);
+  const labels = locale === "en" ? undefined : jaText(locale).labels;
 
   /**
    * LOCALE + JP, in one place.
@@ -130,14 +131,14 @@ export function speaker(locale: Locale): Speaker {
      * A name has no catalogue entry, so there is nothing to look up — but
      * the site already carries its Japanese, in the `kanji` beside it. For a
      * Japanese reader that kanji *is* the translation, so it is promoted to
-     * being the name and the tail goes. For everyone else the English name
-     * stands, because a name is not something this site invents a Spanish
-     * for, and a Chinese reader is not handed Japanese orthography and told
-     * it is theirs.
+     * being the name and the tail goes. For everyone else an ordinary word
+     * is read from the label table and a name, which is not in it, stands in
+     * English: a name is not something this site invents a Spanish for, and a
+     * Chinese reader is not handed Japanese orthography and told it is theirs.
      */
     pairName(english, kanji) {
       if (spec.kanjiReadsAsOwn && kanji !== "") return { text: kanji, kanji: null };
-      return { text: english, kanji: tail(kanji) };
+      return { text: labels?.[english] ?? english, kanji: tail(kanji) };
     },
     form: (key, count) => `${key}.${pluralFormIn(locale, count)}` as PhraseKey,
     count(key, count, vars) {

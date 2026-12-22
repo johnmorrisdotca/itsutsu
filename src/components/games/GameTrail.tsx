@@ -44,6 +44,7 @@ export function GameTrail({
   const say = useSpeaker();
   const all: TrailStep[] = [game, ...steps];
   const Tag = as;
+  const named = (label: TrailStep["label"]) => (typeof label === "string" ? say.pairName(label, "").text : label);
   return (
     <Tag data-testid="game-trail">
       <Link href="/games" className={STEP} data-testid={rootTestId}>
@@ -54,10 +55,10 @@ export function GameTrail({
           {" / "}
           {step.href !== undefined && i < all.length - 1 ? (
             <Link href={step.href} className={STEP} data-testid={step.testId}>
-              {step.label}
+              {named(step.label)}
             </Link>
           ) : (
-            <span data-testid={step.testId}>{step.label}</span>
+            <span data-testid={step.testId}>{named(step.label)}</span>
           )}
         </Fragment>
       ))}

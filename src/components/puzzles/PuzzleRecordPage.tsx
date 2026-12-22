@@ -174,7 +174,7 @@ function chipsOf(kind: PuzzleKind, asked: PuzzleRecordAsked, whose: string | nul
 /** A clock as a chip says it: "Rabbit 兎, one minute", or "No clock". */
 function clockWords(clock: PuzzleClock, say: Speaker): string {
   const shown = clockDisplay(say.locale)[clock];
-  if (shown.ms === null) return say.locale === "ja" ? "時計なし" : shown.label;
+  if (shown.ms === null) return say.locale === "ja" ? "時計なし" : say.pairName(shown.label, shown.kanji).text;
   return `${pairedText(say, shown.label, shown.kanji)} ${shown.time}`;
 }
 

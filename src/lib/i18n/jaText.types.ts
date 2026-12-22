@@ -47,6 +47,8 @@ export type JaAwardText = { label?: string; blurb: string; sentence: string };
 
 /** The Japanese that sits beside data: games, openings, computer players, families, levels and awards. */
 export type JaCopyText = {
+  /** A name the catalogue does not hold, by its English, for a language that cannot read the kanji beside it. */
+  labels?: Readonly<Record<string, string>>;
   origins?: Readonly<Record<string, string>>;
   variants: Record<RuleVariant, JaVariantText>;
   openings: Record<OpeningRule, JaOpeningText>;

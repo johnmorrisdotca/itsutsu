@@ -33,7 +33,7 @@ export function draftedText(locale: DraftLocale) {
     }
   }
 
-  const { phrases, levels, awards, importedVolumes, attribution, families, alsoListed, secondStone, ...copy } = fields;
+  const { phrases, levels, awards, importedVolumes, attribution, families, alsoListed, secondStone, labels, ...copy } = fields;
   const stripBack = ({ back, ...row }: Fields) => {
     if (typeof back !== "string" || !back.trim()) throw new Error("Missing English back-translation");
     return row;
@@ -57,6 +57,6 @@ export function draftedText(locale: DraftLocale) {
   return {
     drafted,
     phrases: Object.fromEntries(Object.entries(drafted).map(([key, row]) => [key, row.text])) as Dictionary,
-    copy: textOf(domain) as JaCopyText,
+    copy: { ...(textOf(domain) as JaCopyText), labels: rows(labels ?? {}, (row) => stripBack(row).text) as Record<string, string> },
   };
 }

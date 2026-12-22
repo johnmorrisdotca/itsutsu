@@ -20,7 +20,7 @@ export const HITOTSU_DISPLAY: VariantCopy = {
   tagline: "Match the colour or the number, skip, reverse and make the next player draw — and call \"Hitotsu!\" when you are down to one card.",
   inspiredBy: "UNO",
   origin:
-    "Our own game of the colour-card shedding family that grew out of Crazy Eights: a deck of four colours with numbers and action cards, first published in the United States in 1971 and sold ever since under a name that is its owner's trademark. The play belongs to nobody; the name is ours — 一つ, \"one\" in Japanese, the word called as a player goes down to their last card — and so is the deck, each colour marked with one of the five elements: fire, earth, wood and water.",
+    "Our own game of the colour-card shedding family that grew out of Crazy Eights: a deck of four colours with numbers and action cards, first published in the United States in 1971 and sold ever since under a name that is its owner's trademark. The play belongs to nobody; the name is ours — 一つ, \"one\" in Japanese, the word called as a player goes down to their last card — and so is the deck, each colour marked with an element: fire, earth, wood and water.",
   country: "US",
   wikipedia: "Uno (card game)",
   rules: [

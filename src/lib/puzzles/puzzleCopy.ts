@@ -1,4 +1,5 @@
 import { inspiredByIn } from "../gomoku/inspiredBy";
+import { speaker } from "../i18n/i18n";
 import { overlay, pickLine } from "../i18n/copyTable";
 import type { Locale } from "../i18n/i18n.types";
 import { jaText } from "../i18n/jaText";
@@ -46,6 +47,11 @@ export function puzzleName(kind: PuzzleKind, locale: Locale): string {
   return locale === "ja" ? copy.kanji : copy.label;
 }
 
+const nameIn = (display: { label: string; kanji: string }, locale: Locale): string => speaker(locale).pairName(display.label, display.kanji).text;
+
+/** A name set inside a sentence: lower case where the language has case, except German, which keeps a noun's capital. */
+const midSentence = (name: string, locale: Locale): string => (locale === "de" ? name : name.toLowerCase());
+
 /** `PUZZLE_LEVEL_DISPLAY` in the reader's language: the level's blurb is read in Japanese, its name is the kanji. */
 export function levelDisplay(locale: Locale): typeof PUZZLE_LEVEL_DISPLAY {
   return puzzleTable(PUZZLE_LEVEL_DISPLAY, "levelDisplay", locale);
@@ -54,7 +60,7 @@ export function levelDisplay(locale: Locale): typeof PUZZLE_LEVEL_DISPLAY {
 /** A level's name in a sentence: "easy", or 初級. */
 export function levelName(level: PuzzleLevel, locale: Locale): string {
   const display = levelDisplay(locale)[level];
-  return locale === "ja" ? display.kanji : display.label.toLowerCase();
+  return midSentence(nameIn(display, locale), locale);
 }
 
 /** `PUZZLE_CLOCK_DISPLAY` in the reader's language. */
@@ -64,8 +70,7 @@ export function clockDisplay(locale: Locale): typeof PUZZLE_CLOCK_DISPLAY {
 
 /** A countdown's name in a sentence: "Tortoise", or 亀. */
 export function clockName(clock: PuzzleClock, locale: Locale): string {
-  const display = clockDisplay(locale)[clock];
-  return locale === "ja" ? display.kanji : display.label;
+  return nameIn(clockDisplay(locale)[clock], locale);
 }
 
 /** `checkAllowanceWords` in the reader's language. */
@@ -95,14 +100,13 @@ export function jiraiGridDisplay(locale: Locale): typeof JIRAI_GRID_DISPLAY {
 
 /** A level's name as a label or a heading: "Easy", or 初級. */
 export function levelLabel(level: PuzzleLevel, locale: Locale): string {
-  const display = levelDisplay(locale)[level];
-  return locale === "ja" ? display.kanji : display.label;
+  return nameIn(levelDisplay(locale)[level], locale);
 }
 
 /** A level's name, or what an unknown one was called, for a kept row. */
 export function levelLabelOf(level: string, locale: Locale): string {
   const display = levelDisplay(locale)[level as PuzzleLevel];
-  return display === undefined ? level : locale === "ja" ? display.kanji : display.label;
+  return display === undefined ? level : nameIn(display, locale);
 }
 
 /** `WORD_STYLE_DISPLAY` in the reader's language: how a Gomoji's grid can be drawn, and what each does. */
@@ -113,7 +117,7 @@ export function wordStyleDisplay(locale: Locale): typeof WORD_STYLE_DISPLAY {
 /** A level's name inside a sentence, lower case where the language has case: "easy", or 初級; what a kept row called it, when this site does not know it. */
 export function levelNameOf(level: string, locale: Locale): string {
   const display = levelDisplay(locale)[level as PuzzleLevel];
-  return display === undefined ? level : locale === "ja" ? display.kanji : display.label.toLowerCase();
+  return display === undefined ? level : midSentence(nameIn(display, locale), locale);
 }
 
 /** `KUMIMOJI_SHOTS` in the reader's language: the pictures of Kumimoji being played, what each shows and what to notice. */

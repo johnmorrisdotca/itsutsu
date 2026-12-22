@@ -1,6 +1,6 @@
 import { listedGameOf } from "@/lib/catalogue/gameSettings";
 import { GameThumb } from "@/components/games/GameThumb";
-import { useLocale } from "@/components/i18n/LocaleProvider";
+import { useLocale, useSpeaker } from "@/components/i18n/LocaleProvider";
 import { OneName } from "@/components/i18n/OneName";
 import { gameCopyFor, isPuzzleKind } from "@/lib/catalogue/gameKeys";
 import { familyBlurb } from "@/lib/gomoku/familyCopy";
@@ -38,12 +38,13 @@ export function PuzzleShelf({
   disabled: boolean;
 }) {
   const locale = useLocale();
+  const say = useSpeaker();
   return (
     <>
       <span className="min-h-[3lh] text-xs leading-snug text-muted md:max-lg:min-h-0" data-testid="set-up-family-blurb">
         {familyBlurb(family, locale)}
       </span>
-      <div className={PICK_TILE_GRID} role="radiogroup" aria-label={family.title}>
+      <div className={PICK_TILE_GRID} role="radiogroup" aria-label={say.pairName(family.title, "").text}>
         {/* The puzzles alone: a party game on the same shelf (Cards' family games) is set up at its own table, from its own page. */}
         {family.games.filter(isPuzzleKind).map((kind) => {
           const copy = gameCopyFor(kind);

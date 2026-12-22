@@ -22,7 +22,7 @@ export const solitaireOptions = (locale: Locale): typeof SOLITAIRE_OPTIONS => pu
 /** A seat's wind as a sentence says it: "east", or 東 for a Japanese reader. */
 export function windIn(say: Speaker, at: number): string {
   const wind = SEAT_WINDS[at]!;
-  return say.locale === "ja" ? wind.kanji : wind.label.toLowerCase();
+  return say.locale === "de" ? say.pairName(wind.label, wind.kanji).text : say.pairName(wind.label, wind.kanji).text.toLowerCase();
 }
 
 /** A seat's wind as a name: "East", or 東. */

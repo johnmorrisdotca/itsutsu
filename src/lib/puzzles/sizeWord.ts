@@ -25,7 +25,7 @@ export function sizeWordIn(size: number, kind: PuzzleKind | undefined, say: Spea
   // A Mahjong size is a layout, called by its name; its width in tiles is only the number on its picture.
   if (kind === "mahjong") {
     const named = PUZZLE_SIZE_NAMES.mahjong[size];
-    return named === undefined ? say.say("puzzle.size.across", { count: String(size) }) : say.locale === "ja" ? named.kanji : named.label;
+    return named === undefined ? say.say("puzzle.size.across", { count: String(size) }) : say.pairName(named.label, named.kanji).text;
   }
   // A Suido's long boards are a width and a height in one number (`suido/sizes.ts`): 507 is 5×7.
   if (kind === "suido") return suidoSizeWord(size);
