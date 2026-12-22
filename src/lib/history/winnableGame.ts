@@ -6,7 +6,7 @@ import type { Said } from "@/lib/api/refusal.types";
 /**
  * Whether a game could be won at all, asked before it is written.
  *
- * John, after his winning move did nothing: "Should there not be checks when a
+ * The owner, after his winning move did nothing: "Should there not be checks when a
  * game starts about this sort of thing? seems buggy." He is right, and the
  * check belongs here rather than in each route. A rematch stored a
  * three-by-three board that needed FIVE in a row — unwinnable, and nothing

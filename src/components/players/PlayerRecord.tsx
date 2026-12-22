@@ -49,7 +49,7 @@ export { playedScopeNote } from "./recordScopeWords";
  * A page may add a column of its own on either side; what it may not do is
  * spell these ones differently.
  *
- * Every one of these numbers is a way into the games it counted — John's rule,
+ * Every one of these numbers is a way into the games it counted — the owner's rule,
  * stated twice: "if you see a W/L/T record, each number you see should be
  * clickable". Doing it here rather than in each table is the whole reason this
  * module was worth writing: one change, and the directory, the ladder, the
@@ -270,7 +270,7 @@ export function RecordLine({
  *
  * The linked twin of `recordText`, which returns a string and therefore
  * cannot be clicked — that string under "Won · Lost · Drawn" at the top of
- * every player's page is exactly what John was pointing at. The words stay
+ * every player's page is exactly what the owner was pointing at. The words stay
  * identical, so nothing about the page reads differently; the numbers in them
  * now go somewhere.
  */

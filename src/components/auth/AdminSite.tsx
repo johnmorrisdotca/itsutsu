@@ -182,7 +182,7 @@ export function AdminSite({ modes = null }: { /** Server-rendered rows for the M
       ) : null}
 
       {/*
-        ONE PANEL, GROUPED, A LINE A CONTROL. John, 2026-09-25: "We need vertical
+        ONE PANEL, GROUPED, A LINE A CONTROL. The owner, 2026-09-25: "We need vertical
         and more condensed control panel type of look", after WazaDB's settings.
         The settings come from the registry, each in the group its copy names;
         the modes group holds the shutter, and Test mode joins it.

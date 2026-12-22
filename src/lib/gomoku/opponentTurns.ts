@@ -191,7 +191,7 @@ function goTurns(state: GameState, limit: number): BotTurn[] {
    * and because it changes the count by nothing it tied with passing and was
    * chosen half the time — so a won game went on until the board was nearly
    * full, which to somebody new to Go reads as the board running out rather
-   * than the game being over (John, 2026-09-23). With those points gone, a
+   * than the game being over (the owner, 2026-09-23). With those points gone, a
    * player with nothing useful left has only the pass.
    */
   const own = walledIn(state.board as Cell[], state.settings.size, state.toPlay);

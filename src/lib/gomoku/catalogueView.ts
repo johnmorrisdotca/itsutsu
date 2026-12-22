@@ -4,7 +4,7 @@
  *
  * /games is every game there is. Families, cards and a plain list are three
  * ways of looking at that one collection, not three collections — so they live
- * in the query, `/games/list`, under John's standing rule for addresses:
+ * in the query, `/games/list`, under the owner's standing rule for addresses:
  * identity in the path, filters in the query. It was two pages before this,
  * /games and /games/all, which made "the plain list" a different resource from
  * "the games" and gave the site two indexes to keep in step.

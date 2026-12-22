@@ -48,7 +48,7 @@ function pageHref(who: DirectoryWho, scope: RecordScope, older: string | null): 
 /**
  * RECENT PROMOTIONS 昇級 — who went up a level lately, newest first.
  *
- * John, looking at /xp and a level's page: "BUG: Where is the recent promotions
+ * The owner, looking at /xp and a level's page: "BUG: Where is the recent promotions
  * page?" A level-up was a toast and nothing more, so nobody but the member ever
  * saw one. This is the ladder's news: who, from which rung to which, and when.
  *

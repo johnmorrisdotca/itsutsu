@@ -40,7 +40,7 @@ import { sayRefusal } from "@/lib/api/refusalText";
  * AND AN EMPTY LEDGER IS DATA
  * ─────────────────────────────────────────────────────────────────────────
  *
- * John's rule, verbatim: *"empty tables are fine! show the table. Show nothing
+ * The owner's rule, verbatim: *"empty tables are fine! show the table. Show nothing
  * has been played yet… and that's a change to have a link saying - be the first
  * to play!"* So a member with no awards gets the headings, their level-1
  * standing, and a line saying where XP comes from with the way to go and earn

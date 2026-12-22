@@ -41,7 +41,7 @@ export const PREFERENCE_SPECS = {
    * shipped on a cookie because there was nowhere honest for it to go.
    *
    * ITS TWO SWITCHES WERE KEPT BESIDE IT, as `playersSettled` and
-   * `playersActive`, until John's list opened empty at 0.187.3 — "no player
+   * `playersActive`, until the owner's list opened empty at 0.187.3 — "no player
    * standings" — on switches pressed some earlier visit. They are questions
    * asked on the day and are carried by the address alone now; see
    * `rememberedFilter.ts`. Removed from the registry rather than left declared
@@ -69,7 +69,7 @@ export const PREFERENCE_SPECS = {
 
   /*
    * The language the site speaks to this member, wherever they sign in.
-   * John: "I think language is another cross device thing."
+   * The owner: "I think language is another cross device thing."
    *
    * THE OPTIONS ARE THE LANGUAGES THE SITE CAN SPEAK, not the ones it knows
    * the name of. `OFFERED_LOCALES` is the list with a dictionary behind it,
@@ -139,7 +139,7 @@ export const PREFERENCE_SPECS = {
    * everybody and said so: "the opt-out belongs on the account's own
    * preferences, which are being built separately, so the choice has nowhere
    * to be stored yet". Here is the somewhere, and the row widens the question
-   * from whether to move on into where to — which is what John was pointing
+   * from whether to move on into where to — which is what the owner was pointing
    * at with GoldToken's two extra destinations beside Save.
    *
    * Carrying on to the next waiting game stays the default, because it is the
@@ -151,7 +151,7 @@ export const PREFERENCE_SPECS = {
   /*
    * The same question as `moveConfirm`, asked only of games against a program.
    *
-   * John, 2026-09-22, playing the computer: "some users might want a real time
+   * The owner, 2026-09-22, playing the computer: "some users might want a real time
    * experience." Preview earns its place against a person — a game played over
    * days, where a misclick is final and the person opposite waits a day for the
    * next chance. Against the computer the answer comes back in a second and a
@@ -186,7 +186,7 @@ export const PREFERENCE_SPECS = {
 
   /*
    * How a game's record writes its moves: ours, one a line, or two a line as
-   * ItsYourTurn and GoldToken print them. See `moveFormats.ts`. John,
+   * ItsYourTurn and GoldToken print them. See `moveFormats.ts`. The owner,
    * 2026-09-25: "a tertiary button that offers to display in all the known
    * formats we support. and save to memory."
    */
@@ -194,14 +194,14 @@ export const PREFERENCE_SPECS = {
 
   /*
    * How a Gomoji grid is drawn: Reversi discs, Gomoku stones or letter
-   * tiles. See `wordStyles.ts`. Reversi until chosen otherwise, the look John
+   * tiles. See `wordStyles.ts`. Reversi until chosen otherwise, the look the owner
    * settled on before asking for the choice.
    */
   wordStyle: { options: WORD_STYLE_LIST, fallback: WORD_STYLES.reversi },
 
   /*
    * The colours a Meikyuu board wears: the wood round it, the paper under the
-   * maze, and the maze's own ink. John, 2026-10-02: "allow the user to change
+   * maze, and the maze's own ink. The owner, 2026-10-02: "allow the user to change
    * the colour for the border… the background colour and even the colour of the
    * maze… smart with colours that work together." Three rows, so a ready-made
    * set is three choices and a player's own mix is the same three. Every
@@ -215,7 +215,7 @@ export const PREFERENCE_SPECS = {
 
   /*
    * How Tsunagi's marbles tell their pairs apart: by colour, or by a number on
-   * a plain stone. John, 2026-09-26: "allowing the user to play by connecting
+   * a plain stone. The owner, 2026-09-26: "allowing the user to play by connecting
    * numbers or by connecting colors. All depends on what they prefer." The
    * level is the same either way. Colours until chosen otherwise.
    */
@@ -223,7 +223,7 @@ export const PREFERENCE_SPECS = {
 
   /*
    * Whether every cell a Tsunagi line runs through holds a marble of its
-   * colour, or the line alone. John, 2026-09-26: "Tsunagi still looks like the
+   * colour, or the line alone. The owner, 2026-09-26: "Tsunagi still looks like the
    * other games" — so a finished board is a full board of marbles joined by
    * their lines. Marbles until turned off; the level is the same either way.
    */
@@ -231,7 +231,7 @@ export const PREFERENCE_SPECS = {
 
   /*
    * How a Tsunagi level with explosions is played: as made, softened (a boom
-   * in place of a blast, and half as often), or with none. John's row, filed
+   * in place of a blast, and half as often), or with none. The owner's row, filed
    * from the explosions work: "a set-up option to soften or switch them off".
    * A solve eased either way is kept as helped (`solveHelp.ts`): solved, no
    * points, off the fastest tables — and with them off, it opens no block.
@@ -240,14 +240,14 @@ export const PREFERENCE_SPECS = {
 
   /*
    * Whether a Tsunagi level offers Cheat, which draws one unfinished line.
-   * John, 2026-09-26: offered only when "Allow cheating" was chosen before the
+   * The owner, 2026-09-26: offered only when "Allow cheating" was chosen before the
    * game started; "Then maybe that is OK". A solve that used it is kept as
    * helped (`solveHelp.ts`). Off until chosen.
    */
   tsunagiCheats: { options: ["off", "allowed"] as const, fallback: "off" },
 
   /*
-   * Whether a finished game's list of moves is open or folded. John,
+   * Whether a finished game's list of moves is open or folded. The owner,
    * 2026-09-25: "Moves might be collapsed or hidden naturally as some people
    * might not want it." Open until somebody folds it; folded once, it stays
    * folded on the next finished game, which is what "people might not want
@@ -257,7 +257,7 @@ export const PREFERENCE_SPECS = {
 
   /*
    * Whether the OPERATOR sees the site's 1000 simulated test members in every
-   * list, board and count that reads `Member` rows. John, 2026-09-25: "In
+   * list, board and count that reads `Member` rows. The owner, 2026-09-25: "In
    * test mode, all the Test Users are available in all my scoreboards, etc.
    * And this can also be seen in production... if I have my internal Test
    * Mode turned on." Off for everybody until an admin turns it on, and even
@@ -272,7 +272,7 @@ export const PREFERENCE_SPECS = {
 
   /*
    * Which families this member keeps open on the Families tab of /games, one
-   * row a family. John, 2026-09-26: "Allow toggled families to have Memory and
+   * row a family. The owner, 2026-09-26: "Allow toggled families to have Memory and
    * preserve on reload." See `familyFolds.ts` for why a key a family rather
    * than one list.
    */

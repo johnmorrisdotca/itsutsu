@@ -12,7 +12,7 @@ import { bestSolvesSql } from "./ladderSql";
 /**
  * THE IP LEADERBOARDS: who has won the most Itsutsu Points, all time or since a
  * moment (the start of this month), at one game, across one family, or across
- * the whole site. John, 2026-09-25: "EVERY game in every family is also going
+ * the whole site. The owner, 2026-09-25: "EVERY game in every family is also going
  * to have a Leaderboard. So IP matters."
  *
  * ONE QUERY A BOARD, over prices already stored: a game's IP on its row

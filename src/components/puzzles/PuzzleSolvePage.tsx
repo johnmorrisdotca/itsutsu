@@ -79,14 +79,14 @@ function isTodayUtc(at: Date, now = new Date()): boolean {
 /**
  * ONE FINISHED PUZZLE: the grid as it ended (`FinishedPuzzle`), and how it
  * went — who, when, what size and level, how long, what it scored, and the
- * checks and hints it took. John, 2026-09-25: "Drilldown into solved puzzles
+ * checks and hints it took. The owner, 2026-09-25: "Drilldown into solved puzzles
  * doesn't work. Sudoku I couldn't see a game." Every row that lists a solve
  * leads here.
  *
  * TWO ADDRESSES, ONE PAGE. `mine` is /games/<slug>/me/<id>, the reader's own
  * place for their own solve, and answers anybody else, or nobody signed in,
  * with no such puzzle. `anyone` is /games/<slug>/history/<id>, where every
- * time on a board of solves leads (John, 2026-09-26: "No way to view played
+ * time on a board of solves leads (the owner, 2026-09-26: "No way to view played
  * games"): any member's solve, to any member, behind the invite as a game's
  * record is (`src/proxy.ts`). A child's solve is shown as a child's games
  * are: to members, never to a stranger.
@@ -107,7 +107,7 @@ export async function PuzzleSolvePage({ kind, solveId, whose }: { kind: PuzzleKi
    * Somebody else's answer to a board the reader may still play is kept back. A
    * day's puzzle opens the next day; a fixed level (Tsunagi's) is the same board
    * for good, so it stays kept back until the reader has solved that level
-   * themselves (John, 2026-09-26: "How is this a solved puzzle?").
+   * themselves (the owner, 2026-09-26: "How is this a solved puzzle?").
    */
   // A Suido solve is of a LEVEL when its board is one of its size's levels (named by its hash): the same board for good, like a Tsunagi level.
   const suidoBySize = kind === "suido" && isSuidoLevelSize(found.size) ? suidoLevelOfBoard(found.size, found.givens) : null;
@@ -163,7 +163,7 @@ export async function PuzzleSolvePage({ kind, solveId, whose }: { kind: PuzzleKi
   const timedName = say.locale === "ja" ? timed.kanji : timed.label;
   const finished = solve.finishedAt.toISOString();
   /*
-   * THE FACTS IN PLAIN WORDS (John, 2026-09-29: "The box that talks about how
+   * THE FACTS IN PLAIN WORDS (the owner, 2026-09-29: "The box that talks about how
    * it ended... that english is also weird?"): Result, the size by its own
    * name, the level, and a date a person reads rather than 2026-09-29.
    */

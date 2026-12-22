@@ -34,7 +34,7 @@ const SETTING_NOTES: Record<`${WordLanguage}:${WordList}`, PhraseKey | null> = {
 
 
 /**
- * A WORD GAME'S LANGUAGE AND WORD LIST, chosen on its set-up. John,
+ * A WORD GAME'S LANGUAGE AND WORD LIST, chosen on its set-up. The owner,
  * 2026-09-28: "just have 1 and allow language selection" — one Gomoji, and
  * which language and which list are settings of it (`gameSettings.ts`).
  * Choosing one is choosing the kind the puzzle is played and kept as

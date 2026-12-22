@@ -5,7 +5,7 @@ import { POP_ANSWERS, POP_CATEGORIES } from "@johnmorrisdotca/kotoba/pop-answers
  * POP GOMOJI'S WORDS: the answers, each with the category the puzzle shows as
  * its clue, and what may be guessed.
  *
- * John, 2026-09-26: a pop-culture Gomoji, "each word with its category shown
+ * The owner, 2026-09-26: a pop-culture Gomoji, "each word with its category shown
  * as the clue… guesses accepted from the dictionary lists and the corpus,
  * lengths 3-7". The answers are a person's list (`scripts/pop-corpus.txt`,
  * written into `words.pop.data.ts`); a guess is any of them, or any word of

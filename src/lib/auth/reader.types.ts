@@ -14,7 +14,7 @@ export type Reader = {
    * THIS is what "signed in" means on every page: it is what lets somebody post
    * a seat, sit down at one, and press Begin, and it is what the masthead's
    * "Sign out" has always been answering. It used to be read off the address,
-   * which is null for everybody John invites, so they were shown the stranger's
+   * which is null for everybody the owner invites, so they were shown the stranger's
    * page one line below a button offering to sign them out.
    */
   signedIn: boolean;

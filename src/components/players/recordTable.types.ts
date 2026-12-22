@@ -46,7 +46,7 @@ export type RecordColumns = {
    * What each person has earned on the site.
    *
    * ON BY DEFAULT, like `rating` and unlike `rank`, `tier` and `joined` — and it
-   * was off by default until John asked why some tables showed it and others
+   * was off by default until the owner asked why some tables showed it and others
    * did not: *"Make sure all STATS tables actually show the userXP in them
    * too… This means everywhere in the site. why are some pages now showing
    * it???"* A switch that is off unless somebody remembers it is exactly how
@@ -57,12 +57,12 @@ export type RecordColumns = {
    * `xpColumn.coverage.test.ts` holds every `xp: false` to that.
    *
    * The tables of programs keep the column: every cell is a dash, and that is
-   * the answer John gave for a program — "–", never 0 and never "Lv 1" — on a
+   * the answer the owner gave for a program — "–", never 0 and never "Lv 1" — on a
    * table that otherwise reads exactly like the members list.
    */
   xp?: boolean;
   /**
-   * IP, directly after XP. John, 2026-09-26: "Entire Site, tables where we show
+   * IP, directly after XP. The owner, 2026-09-26: "Entire Site, tables where we show
    * XP should probably also show IP." On wherever XP is, by the same default
    * and for the same reason; off with `ip: false` only where XP is off, since
    * the rows are games or sites and not people. `ipColumn.coverage.test.ts`
@@ -145,7 +145,7 @@ export type RecordTableRow = {
    * head of `RecordTable.tsx` says why.
    *
    * A PROGRAM HAS ONE LIKE ANYONE: it earns from its games under the same
-   * rules as a person and stands where its total puts it — John's "i still
+   * rules as a person and stands where its total puts it — the owner's "i still
    * don't see Levels for all equally and bots don't have XP".
    */
   level?: number | null;

@@ -5,7 +5,7 @@
  *                                           `pnpm screenshots:games`
  *   public/art/games/thumbs/<variant>.jpg    140×140, cut from it here
  *
- * John, on /play: "it's all just text. very ugly and hard to scan. no
+ * The owner, on /play: "it's all just text. very ugly and hard to scan. no
  * icons or images." The boards exist — one per game, required by the New Game
  * Gate — and were simply not used in any list. A list cannot use the full
  * ones: forty boards at fifty kilobytes each is two megabytes to draw forty
@@ -21,7 +21,7 @@
  * 140 pixels because every list draws them at the site's regular picture size,
  * 70 CSS pixels, and a phone shows two device pixels for each: 140 is crisp at
  * 70 on a retina screen. It was 96, for lists that drew them at 40–48, until
- * John asked for one regular size everywhere (2026-09-15). No list draws a
+ * the owner asked for one regular size everywhere (2026-09-15). No list draws a
  * thumbnail at the large size — the doorstep's large pictures are drawn, not
  * cut — so 140 is the most any screen asks of these files. A whole board
  * scaled down reads as a KIND of board — green cells, a star, a hex grid —

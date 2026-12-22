@@ -25,7 +25,7 @@ export const FUTAGO_KEY_LETTER = "relative z-10 rounded bg-ivory/85 px-1 leading
 /**
  * A FUTAGO'S KEY, SPLIT DOWN THE MIDDLE (`futago.ts`): its left half coloured
  * with what the first board's guesses have said of the letter, its right half
- * with the second board's, as Dordle splits its keys. John's ticket,
+ * with the second board's, as Dordle splits its keys. The owner's ticket,
  * 2026-09-26: "each keyboard key is split into two halves showing each
  * board's colour." Drawn under the letter, filling the key, and taking no
  * room, so a split keyboard is exactly as big as a plain one.

@@ -9,7 +9,7 @@ import type { GroupWords, OpponentGroupKind, RatedTile, SeatMarkKind } from "./p
 /**
  * The look of the pickers on the set-up screen.
  *
- * John, looking at /games/new: "however UGLY dropdown… we should show all the
+ * The owner, looking at /games/new: "however UGLY dropdown… we should show all the
  * families of board images with text… for the board sizes, make it more
  * visual! Big blocks lined up with the numbers."
  *
@@ -63,7 +63,7 @@ export const PICK_CARD = `${PICK_BASE} ${PICK_RESTING} ${PICK_CHOSEN}`;
 /**
  * THE ONE TILE: a family, a game and a board size are all this box.
  *
- * John, 2026-09-24, with the set-up screen jumping as he clicked: "The Board
+ * The owner, 2026-09-24, with the set-up screen jumping as he clicked: "The Board
  * size boxes should all have same height and even same width. Game boxes should
  * also be consistent… redesigned to be as wide as the Family boxes… where we
  * have the icon and the Text below on one line." Three shapes had grown up
@@ -129,7 +129,7 @@ export const PICK_WORD_CHIP =
 export const FAMILY_ROW = "flex flex-col gap-3 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:items-start lg:gap-6";
 
 /*
- * SYMMETRY. John, looking at the first version of that row: "Have better
+ * SYMMETRY. The owner, looking at the first version of that row: "Have better
  * symmetry. LHS center and RHS". The families sat against the left edge, the
  * board and its sizes were centred in whatever was left, and the right of the
  * panel was empty. Now the row is three columns, the two outer ones equal: the
@@ -158,7 +158,7 @@ export const PICK_CHIP_SHUT =
 /**
  * The games of the open family, in the columns the families are in.
  *
- * THE ROWS ARE THE LARGEST FAMILY'S, ON EVERY FAMILY. John, 2026-09-24: "Note
+ * THE ROWS ARE THE LARGEST FAMILY'S, ON EVERY FAMILY. The owner, 2026-09-24: "Note
  * how the games in the family shift up and down based on the content above
  * and the Boards… We cannot have the heights change in Mobile or Desktop."
  * This reverses the decision before it — rows sized to what was in them —
@@ -171,7 +171,7 @@ export const PICK_CHIP_SHUT =
  *
  * Three across below 390px (three rows of the eight), four across from 390px
  * (two rows, the width the board sizes already use: a Mahjong or Cube shelf of
- * two games had stood in a 496px panel, John 2026-10-01: "Large space not
+ * two games had stood in a 496px panel, the owner 2026-10-01: "Large space not
  * necessary for games"), four across from 640px (two rows), eight across from
  * a laptop (one). `MOST_GAMES_ON_A_SHELF` is the
  * eight, and `picker.test.ts` fails when a family grows past it.
@@ -193,7 +193,7 @@ export const PICK_GAMES_PANEL = "min-h-[31rem] min-[390px]:min-h-[24rem] sm:min-
 /**
  * The boards a game is played on, side by side rather than stacked.
  *
- * FOUR PLACES, WHATEVER THE GAME HAS. John, 2026-09-24: "We need to plan for 4
+ * FOUR PLACES, WHATEVER THE GAME HAS. The owner, 2026-09-24: "We need to plan for 4
  * boards with predictable height." The columns are four whether a game has one
  * board or four, so a lone board is one tile in the first place rather than a
  * block stretched across the row, and a row of sizes is one row high.
@@ -209,7 +209,7 @@ export const PICK_BLOCKS =
 /**
  * THE BOARD AND THE BOARDS IT COULD BE, SIDE BY SIDE FROM A TABLET UP.
  *
- * John, 2026-09-22, with Halma 16×16 open on a laptop: "rightnow we have extra
+ * The owner, 2026-09-22, with Halma 16×16 open on a laptop: "rightnow we have extra
  * height since we have Board size row... that row could just be a side panel
  * next to the large Board… and it's also better since you can see the board
  * and sizes side by side, rather than like now, where the board sizes are
@@ -231,7 +231,7 @@ export const PICK_BLOCKS =
  * about 600px and that screen's panel gives 670, so the width where it fits is
  * the width where it is offered. This page is used on an iPad — two of the
  * measurements in this file were taken for one — and holding the change back
- * to 1024 would have left the screen John was describing out of it.
+ * to 1024 would have left the screen the owner was describing out of it.
  *
  * One column below that width, in the same order: the games, then the board,
  * then its sizes.
@@ -287,7 +287,7 @@ export const SET_UP_OPTIONS_AND_PLAY = "grid grid-cols-1 gap-4 md:grid-cols-[min
 
 /**
  * THE SET-UP SCREEN'S PLAY COLUMN, TOP ALIGNED — never centred, never left to
- * drift to the bottom. John, 2026-09-25, on Gomoji Mot's two big buttons
+ * drift to the bottom. The owner, 2026-09-25, on Gomoji Mot's two big buttons
  * sitting centred at the right, low beside Options: "probably best to always
  * TOP ALIGN TOP RIGHT the PLAY buttons. So they are not near the bottom." It
  * starts level with the board choice on a desk, in the taller of the two
@@ -313,7 +313,7 @@ export const PICK_TILES = "grid grid-cols-1 gap-2 md:grid-cols-3";
 /**
  * THE ANSWERED ROWS, SIDE BY SIDE FROM A TABLET UP.
  *
- * John, 2026-09-22, with the set-up screen open on a laptop: "seems like WHo
+ * The owner, 2026-09-22, with the set-up screen open on a laptop: "seems like WHo
  * You Play 3 rows can just be 1 row with 3 columns. or at least condensed to
  * the 1 row and can open up when clicking things that have more room needed.
  * like a 2nd row for changing the Player (human) or Bot (bot). Same with Rules
@@ -324,7 +324,7 @@ export const PICK_TILES = "grid grid-cols-1 gap-2 md:grid-cols-3";
  * line of text in a band of empty paper, three times over.
  *
  * EACH ANSWER KEEPS ITS COLUMN, OPEN OR SHUT. The first version made an open
- * fold span the row, and the answers beside it closed up — John opened the
+ * fold span the row, and the answers beside it closed up — the owner opened the
  * handicap and watched it jump to a line of its own: "Should keep that
  * column!!! … I HATE the UI moving unnecessarily". Now every button stays where
  * it is and an open answer's choices appear on a line under the row. How is in
@@ -463,10 +463,10 @@ export const RATED_TILES: readonly RatedTile[] = [
  * THE BOARD'S PICTURE in every board block is the big numbered mark at the
  * regular size, and on the doorstep — the last page before a game — the same
  * mark at the large size, twice it. Both numbers used to live here, 70 and 112,
- * and the 70 is the one John picked for every picture on the site: see
+ * and the 70 is the one the owner picked for every picture on the site: see
  * `PICTURE_PX` in the games constants, where large is written as twice regular.
  *
- * John, with the Checkers doorstep in front of him: "Checkers page, and all
+ * The owner, with the Checkers doorstep in front of him: "Checkers page, and all
  * pages like it, should use the Board Icon... since this is the last page
  * before the game... perhaps we use new larger icons?" NO SECOND SET OF ICONS,
  * because there is no set: `BoardSizeMark` draws the lattice from the number

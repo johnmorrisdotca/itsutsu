@@ -22,7 +22,7 @@ import type { LiveGameCache } from "./sharedGame.types";
  *
  *  - every `POLL_MS` (fifteen seconds) while somebody is looking at it, and
  *    every `POLL_FAST_MS` (three) while the player it is waiting on is on the
- *    site — John's one exception, see `POLL_FAST_MS`;
+ *    site — the owner's one exception, see `POLL_FAST_MS`;
  *  - never from a hidden tab — focus brings it up to date when shown;
  *  - not at all once `IDLE_STOP_MS` pass with nothing happening, on the board
  *    or from the reader, until a press, a key, focus or the tab being shown
@@ -32,7 +32,7 @@ import type { LiveGameCache } from "./sharedGame.types";
  *
  * It was every two and a half seconds in front and every thirty behind, for an
  * hour after the last move: about 1,400 function calls an hour from one board
- * left open. John, 2026-09-15: "we have to stop doing things like that that
+ * left open. The owner, 2026-09-15: "we have to stop doing things like that that
  * will eat up CPU time." Then, 2026-09-26, playing a friend phone to phone:
  * "Waiting 15 seconds is too long." The numbers live in `live.constants.ts`
  * with their reasons, the choice between them is `pollInterval`, and

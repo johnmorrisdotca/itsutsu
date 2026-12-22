@@ -61,7 +61,7 @@ import type { ImportedVolumeType } from "../xp/xpAwardCopy.constants";
  * THE TEXT OF THE JAPANESE, TAKEN OUT OF THE FILES IT IS AUTHORED IN.
  *
  * Every sentence of Japanese is written beside its back-translation, its review
- * stamp and its open questions, so that John can see what he would publish and
+ * stamp and its open questions, so that the owner can see what he would publish and
  * a reviewer can mark what they have read. A browser needs none of that, and a
  * page's function does not either, so this reads the authored files and keeps
  * the sentences: `pnpm i18n:text` writes the result into the one generated
@@ -73,7 +73,7 @@ import type { ImportedVolumeType } from "../xp/xpAwardCopy.constants";
  * again, and the same test fails for that.
  */
 
-/** A phrase's Japanese, in catalogue order: John's own kanji where the site already said it, the drafted text otherwise. */
+/** A phrase's Japanese, in catalogue order: the owner's own kanji where the site already said it, the drafted text otherwise. */
 export function buildPhraseText(): JaPhraseText {
   const text: Record<string, string> = {};
   for (const key of PHRASE_KEYS) {

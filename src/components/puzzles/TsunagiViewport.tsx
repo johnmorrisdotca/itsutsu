@@ -58,7 +58,7 @@ export type PinFrame = { left: number; top: number; side: number; width: number;
 export type Pinned = { inset: number; render: (frame: PinFrame) => ReactNode };
 
 /**
- * A BIG TSUNAGI BOARD, LOOKED AT THROUGH A BOX. John, 2026-09-26: boards bigger
+ * A BIG TSUNAGI BOARD, LOOKED AT THROUGH A BOX. The owner, 2026-09-26: boards bigger
  * than a phone comfortably shows, "never page scrolling while dragging: use the
  * zoom and pan pad and Fit that Kumimoji has, and nudge the view when a line is
  * dragged near its edge." From `TSUNAGI_ZOOM_FROM` up, the board is drawn up to

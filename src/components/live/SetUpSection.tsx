@@ -11,7 +11,7 @@ import type { SetUpSectionProps } from "./setUp.types";
  * ONE GROUP OF CHOICES ON THE SET-UP SCREEN, under a heading that says what it
  * is: who you play, the rules, a handicap.
  *
- * John, finding the opponent and every rule behind a grey line and a small ›:
+ * The owner, finding the opponent and every rule behind a grey line and a small ›:
  * "Why can't I choose someone in this Halma page? … where are the options to
  * change other settings? … so very hard to see..." They were all there, folded.
  * So a long form is made readable the ordinary way — a heading over each group
@@ -20,7 +20,7 @@ import type { SetUpSectionProps } from "./setUp.types";
  * A GROUP IS STILL A HEADING; A SETTLED CHOICE IS A ROW SAYING WHAT IT IS.
  * `SetUpFold` folds the choices that already have an answer — the opening, the
  * opponent, the ratings, the handicap — down to one row that prints the answer
- * and the way to change it (John again, 2026-09-18, on a screen he had mostly
+ * and the way to change it (the owner again, 2026-09-18, on a screen he had mostly
  * already settled). That is not what this comment was written against: the fold
  * it was written against said nothing at all about what it was hiding. This
  * component is still what heads a group of them, and folds nothing itself.

@@ -6,7 +6,7 @@ import { SECTION_TITLE } from "@/components/ui/ui.constants";
 import { partyScreenWords } from "./partyWords";
 
 /**
- * HOW MANY ARE PLAYING — one component for every table's set-up. John,
+ * HOW MANY ARE PLAYING — one component for every table's set-up. The owner,
  * 2026-09-29: "our Options should be using reusable modules for a lot of
  * thing, like Difficulty, Board type, Marble colour". Three tables drew this
  * row by hand, each its own copy of the same buttons; this is that row, once:

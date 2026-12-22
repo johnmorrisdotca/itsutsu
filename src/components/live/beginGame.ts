@@ -15,7 +15,7 @@ import { refusalOr } from "@/lib/api/refusalText";
  *
  * It lived inside `Doorstep.tsx`, which was the only screen that could begin a
  * game: the set-up screen carried the draft to /games/<game>/begin and that
- * page made it. John, 2026-09-21: "our game signup and starting process seems
+ * page made it. The owner, 2026-09-21: "our game signup and starting process seems
  * to have one too many screens… too much repeat info on the multi-screens."
  * The doorstep and the set-up screen were stating the same rules a press
  * apart, so the set-up screen states them and begins the game itself.

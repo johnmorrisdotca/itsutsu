@@ -152,7 +152,7 @@ export const PUZZLE_STONE_PRINTED = "bg-rule/40 disabled:hover:bg-rule/40";
  * THE ROOM A PUZZLE'S STONE IS DRAWN IN. The stone itself is the game boards'
  * own (`StoneMark`: the shading, the shadow, the reader's stone set), which
  * fills most of whatever holds it; this holds it a little inside the cell, so
- * a region's heavier edge and a Show ring still show round it. John,
+ * a region's heavier edge and a Show ring still show round it. The owner,
  * 2026-09-26: "make sure you're using actual stones from things like our Tic
  * Tac Toe or Reversi or Gomoku... the ones in Hidden Stones are just black
  * circles."
@@ -195,7 +195,7 @@ export const WORD_TILE_TYPED = "surface-light border-ink-soft bg-white text-ink"
 /*
  * The `dark:` colours are chosen for a reader who cannot tell green from grey
  * or orange from yellow, and `wordTileColours.coverage.test.ts` holds them to
- * it. John's ticket, 2026-11-02: the dark theme's moss, ochre, kana yellow and
+ * it. The owner's ticket, 2026-11-02: the dark theme's moss, ochre, kana yellow and
  * muted grey came out as green against grey 10 to 19 apart and orange against
  * yellow 9 to 18 apart (CIE Lab distance, Machado's simulation of protanopia,
  * deuteranopia and tritanopia), where the light theme's are 31 or more. Hue is
@@ -218,16 +218,16 @@ export const WORD_KEY =
 /**
  * THE GRID'S WIDTH: the column's, on a phone as on a desk, like every board.
  * It was capped on phones (17rem, 13.5rem for kana) so Enter stayed on one
- * screen; John, 2026-09-25, on an iPhone: "the board looks bad. Should fill
+ * screen; the owner, 2026-09-25, on an iPhone: "the board looks bad. Should fill
  * screen too like the other boards." The board comes first; the keys sit
  * under it and the page scrolls to them. Its letters are never selectable
- * (John, 2026-09-26: "board letters should never be selectable"), nor are the
+ * (the owner, 2026-09-26: "board letters should never be selectable"), nor are the
  * keys under it: a drag or a double-click there is play, not text to copy.
  */
 export const WORD_GRID_BOX = "w-full select-none";
 
 /**
- * A LETTER'S SIZE IS ITS SQUARE'S. John, 2026-09-28, with a two-word game on
+ * A LETTER'S SIZE IS ITS SQUARE'S. The owner, 2026-09-28, with a two-word game on
  * his iPhone: "the letters are too big or squares are too small" — the letters
  * were a fixed 20 pixels, and a Futago's squares had come down to fifteen. So
  * a letter or kana is drawn at `WORD_LETTER_OF_SQUARE` of its square's side,
@@ -266,7 +266,7 @@ export const WORD_STONE_LOOK: Record<"typed" | "hit" | "near" | "kin" | "miss", 
 };
 /*
  * THE PLACE WAITING FOR A LETTER on the row being typed (`typingRow.ts`).
- * John, 2026-09-25: "keep it VERY SUBTLE because in Wordle it looks like this
+ * The owner, 2026-09-25: "keep it VERY SUBTLE because in Wordle it looks like this
  * is not something they do." A faint ring, and nothing that moves: an empty
  * place shows where its stone or tile would go, a chosen letter a thin ring.
  */
@@ -282,7 +282,7 @@ export const WORD_KEY_MARK_STONES: Record<"hit" | "near" | "kin" | "miss", strin
 
 /**
  * A key whose letter is in the row being typed, over whatever colour the key
- * already has. John, 2026-09-25: "White letters that are being entered should
+ * already has. The owner, 2026-09-25: "White letters that are being entered should
  * be indicated in the keyboard as well… so the user can visually see if they
  * are choosing new characters." A ring with a gap of the page between, so it
  * reads on a green, a grey or a black key alike.
@@ -307,7 +307,7 @@ export type TsunagiMarks = "colours" | "numbers";
 /**
  * Marbles fills every cell a line runs through with a marble of the pair's
  * colour, so a finished board is a board of marbles joined by their lines;
- * Lines draws the line alone. John, 2026-09-26: "Tsunagi still looks like the
+ * Lines draws the line alone. The owner, 2026-09-26: "Tsunagi still looks like the
  * other games." Marbles until turned off.
  */
 export type TsunagiFill = "marbles" | "lines";
@@ -327,7 +327,7 @@ export function tsunagiBoardLook(theme: BoardThemeTokens): TsunagiBoardLook {
 }
 
 /**
- * The largest a marble's number is written, as a share of the board's width: John, 2026-09-28, wanted a 16 on a 12×12
+ * The largest a marble's number is written, as a share of the board's width: the owner, 2026-09-28, wanted a 16 on a 12×12
  * board to sit inside its marble as a 3 does on a 4×4, and a small board's big marble keeps its number at an ordinary
  * size rather than a poster's.
  */
@@ -383,7 +383,7 @@ export const KOUSHI_MARK_SPENT = "inline-block size-5 rounded-full border-2 bord
 /*
  * THE ROW UNDER A TSUNAGI BOARD (`TsunagiLevelChips`): the level's measured
  * difficulty and a chip for each challenge it has, each with the one line a
- * hover or a tap shows. John, 2026-09-26: "just like we have settings to
+ * hover or a tap shows. The owner, 2026-09-26: "just like we have settings to
  * choose colour, we would have indicators that this level is more difficult
  * because a certain difficulty is turned on."
  */

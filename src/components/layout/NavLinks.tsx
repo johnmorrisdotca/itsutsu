@@ -23,13 +23,13 @@ export const NAV = [
    * and grew a section every time somebody played — so everything under the
    * queue sank a little further every week.
    *
-   * John's call on the wording, and it is the better one: Play already means
+   * The owner's call on the wording, and it is the better one: Play already means
    * going to play your games, so it points at them. Games is the catalogue,
    * which is what the word says. Neither needed a new phrase.
    *
    * And there is no kanji in the bar at all now. Play carried 遊ぶ while Rules,
    * Learn, Players and About beside it carried nothing — which read as
-   * deliberate while Play stood alone and as an oddity next to Games. John,
+   * deliberate while Play stood alone and as an oddity next to Games. The owner,
    * asked about the one other survivor: "fine drop them all now." So the
    * navigation reads in one language.
    *
@@ -38,7 +38,7 @@ export const NAV = [
    * site's own voice and stays.
    */
   /*
-   * "MY GAMES", WHICH IS WHAT THE PAGE IS CALLED. John, 2026-09-24: "Play, New
+   * "MY GAMES", WHICH IS WHAT THE PAGE IS CALLED. The owner, 2026-09-24: "Play, New
    * Game and Games is confusing... we have 3 different tabs to play games...
    * I don't know what is what." They are ItsYourTurn's and GoldToken's three:
    * My Games, Start a Game and the list of games. The tab said Play and the page
@@ -120,7 +120,7 @@ export function NavLinks() {
     <>
       {/*
         THE TABS IN A BOX OF THEIR OWN ON A PHONE, SO NEW GAME CAN STAND BESIDE
-        THEM. John, 2026-09-28, at a phone header where the button had a row
+        THEM. The owner, 2026-09-28, at a phone header where the button had a row
         to itself: "The New Game button is still alone". Below `sm` the tabs
         take what the button leaves and wrap inside that, so on the narrowest
         phones they go to two short lines with the button beside both, never
@@ -154,7 +154,7 @@ export function NavLinks() {
             >
               {/*
                 No kanji here any more. Play was the last entry carrying one and
-                John asked for it to go, so the branch that drew them went with
+                the owner asked for it to go, so the branch that drew them went with
                 it rather than sitting unused and untyped — every remaining entry
                 is one word, Admin included.
 
@@ -172,7 +172,7 @@ export function NavLinks() {
         })}
       </span>
       {/*
-        NEW GAME IS A BUTTON, NOT A TAB. John, 2026-09-24: "New Game should be
+        NEW GAME IS A BUTTON, NOT A TAB. The owner, 2026-09-24: "New Game should be
         prominent, since its a good page." A tab among tabs read as a third
         place to play; a button reads as the one thing to do. Every other way
         in — a game's Play, a player's Play, the empty My games — lands on the

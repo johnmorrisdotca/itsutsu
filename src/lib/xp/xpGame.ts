@@ -175,7 +175,7 @@ export function gameAwards(game: FinishedGame, side: PlayedSideFacts): XpAward[]
     awards.push({ type: XP_EVENTS.longGame, subject: game.id });
   }
 
-  /* John asked for the weekend. Once a weekend and not once a game, which is
+  /* The owner asked for the weekend. Once a weekend and not once a game, which is
      what the ISO week as the subject says — otherwise it would be a second
      `gameFinished` with a calendar in front of it.
 
@@ -220,7 +220,7 @@ export const XP_GRADES_TO_BEAT = BOT_TIER_LIST.length;
  *
  * NOT `rematch.ts`'s `opponentOf`, which answers a different question — "who
  * would a rematch be against" — and answers the asker's own id for a game
- * somebody played against themselves. John has played himself; that game is a
+ * somebody played against themselves. The owner has played himself; that game is a
  * win over nobody, and the against-a-person awards must stay out of it.
  */
 export function otherSeat(

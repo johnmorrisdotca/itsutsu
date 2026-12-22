@@ -9,7 +9,7 @@ import type { BoardThemeTokens } from "@/components/board/board.types";
  * A PUZZLE'S GRID ON A BOARD: the wood, the frame and the rim every game's
  * board has (`BoardFrame`), with the grid inside it on white paper.
  *
- * John, 2026-09-24: "the inside of the board could be white because it's a
+ * The owner, 2026-09-24: "the inside of the board could be white because it's a
  * place where people write. But the rest of the board should look like the
  * rest of the boards." Then, 2026-09-25, finding no row numbers or column
  * letters on Gomoji's board beside a real Gomoku board's: "Do this for all

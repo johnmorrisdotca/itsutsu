@@ -19,7 +19,7 @@
  *   node scripts/xp-imported-prod.mjs                     what production would be paid
  *   XP_IMPORTED_RUN=1 node scripts/xp-imported-prod.mjs   pay it
  *
- * BEFORE THE SECOND: John's word, and a Neon branch. The migration that adds
+ * BEFORE THE SECOND: the owner's word, and a Neon branch. The migration that adds
  * `xpImported` and `xpEverywhere` must already be deployed, and AGENTS.md's
  * "Back It Up Before You Migrate It" applies to this write as it does to the
  * backfill's:

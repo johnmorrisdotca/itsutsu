@@ -1,5 +1,5 @@
 /**
- * THE COLOURS A MEIKYUU BOARD MAY WEAR. John, 2026-10-02: "allow the user to
+ * THE COLOURS A MEIKYUU BOARD MAY WEAR. The owner, 2026-10-02: "allow the user to
  * change the colour for the border of the app or basically for the board they
  * are playing in, the background colour and even the colour of the maze. We
  * have to be smart with colours that work together and not make something that

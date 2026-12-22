@@ -10,7 +10,7 @@ export type MovesShown = "open" | "folded";
 
 /**
  * A FINISHED GAME'S MOVES, FOLDED AWAY FOR A READER WHO DOES NOT WANT THEM.
- * John, 2026-09-25: "Moves might be collapsed or hidden naturally as some
+ * The owner, 2026-09-25: "Moves might be collapsed or hidden naturally as some
  * people might not want it." The heading stays, with the count and show or
  * hide beside it, as the live record folds (`MoveHistory`); the choice is kept
  * on the account (`movesShown`), so a reader who folded it once finds it

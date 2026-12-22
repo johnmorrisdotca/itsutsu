@@ -18,7 +18,7 @@ export const REPLAY_BUTTONS = {
 } as const satisfies Record<string, PhraseKey>;
 
 /**
- * What the four stepping buttons DRAW. John, 2026-09-25: "Scrubber should
+ * What the four stepping buttons DRAW. The owner, 2026-09-25: "Scrubber should
  * always be only 1 line. meaning we might use < and > arrows just for the back
  * and forward, keeping Play as text." Start Back Play Forward End in words
  * wrapped to two lines in a game's side column; arrows for the four and Play

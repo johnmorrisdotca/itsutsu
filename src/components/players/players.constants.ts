@@ -15,7 +15,7 @@ import type { PhraseKey } from "@/lib/i18n/i18n.constants";
  * Why an XP cell is a dash, by the kind of row it is on.
  *
  * One dash, one reason, and the hover says it. There used to be two — the
- * other was "a program does not earn experience" — until John settled that a
+ * other was "a program does not earn experience" — until the owner settled that a
  * program earns from its games and stands where its total puts it, like
  * anyone. What is left is a rating row keyed by a name nobody has claimed,
  * which only a table keyed by a folded name — the site ladder, a game's

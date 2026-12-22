@@ -22,7 +22,7 @@ export const RIVALRY_STREAK_WORTH_NAMING = 3;
  *
  * Shorter, and a pair who play once a season would be told they have not
  * played in "3 months" every time they sit down, which is a gap in nothing but
- * the calendar. Longer, and the line John asked for — "haven't played in 2
+ * the calendar. Longer, and the line the owner asked for — "haven't played in 2
  * years" — would only ever fire for years, and half a year away from somebody
  * is already worth mentioning before a game.
  */

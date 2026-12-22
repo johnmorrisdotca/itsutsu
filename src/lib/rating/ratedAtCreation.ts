@@ -41,7 +41,7 @@ import { hasHandicap } from "@/lib/gomoku/rules/handicap";
  * could make another.
  *
  * **A handicap, for the same reason.** A game with a handicap on either colour
- * moves nobody's rating (`handicapRefusal`; John: "Fine don't"), so storing it
+ * moves nobody's rating (`handicapRefusal`; the owner: "Fine don't"), so storing it
  * rated would be the same claim that cannot come true — and it would put the
  * game in every "rated games" list a ladder's count links to, a count it is not
  * in. Asked through `hasHandicap`, so a head start is stored the same way the

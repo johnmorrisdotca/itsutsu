@@ -18,7 +18,7 @@ const CANDIDATE =
   "flex min-h-20 w-full items-center justify-center rounded-2xl border-2 border-rule-strong bg-ivory px-3 text-2xl font-semibold tracking-wide text-ink transition-colors outline-none select-none hover:border-moss hover:bg-moss-soft/60 focus-visible:ring-4 focus-visible:ring-moss focus-visible:ring-offset-2 focus-visible:ring-offset-paper active:bg-moss-soft disabled:cursor-wait disabled:opacity-40 sm:min-h-24 sm:text-3xl";
 
 /*
- * The refresh, as an icon beside the offer — John's own suggestion, in place
+ * The refresh, as an icon beside the offer — the owner's own suggestion, in place
  * of the "Show me four more" text link that sat under it. Round, so it reads
  * as a control rather than a fifth word, and labelled for a screen reader
  * because an icon has no words of its own. Rerolling is unlimited by design

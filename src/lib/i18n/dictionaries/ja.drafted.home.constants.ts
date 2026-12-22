@@ -3,7 +3,7 @@ import type { DraftedPhrase, Review } from "./ja.drafted.constants";
 
 /**
  * Japanese for the home.* phrases (ENJA-10): the front page and the beta invitation. Joined into `JA_DRAFTED`.
- * The computer players are コンピュータ (John, 2026-10-06). Every row has been read by the reviewer agent.
+ * The computer players are コンピュータ (the owner, 2026-10-06). Every row has been read by the reviewer agent.
  */
 const AGENT_READ: Review = { by: "agent", on: "2026-10-06" };
 const r = (text: string, back: string): DraftedPhrase => ({ text, back, review: AGENT_READ });

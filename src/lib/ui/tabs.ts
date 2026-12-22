@@ -3,7 +3,7 @@
  *
  * A page that gathers several distinct sections shows one at a time, and each
  * section is a page of its own: so its tab is a PATH segment, never a query.
- * John, 2026-09-26: "Should we be using paths or query strings?… Yes sweep to
+ * The owner, 2026-09-26: "Should we be using paths or query strings?… Yes sweep to
  * make Paths. No backwards compatibility needed." — his standing rule, identity
  * in the path and filters in the query. /admin/settings, /me/profile,
  * /players/bots, /players/<name>/goldtoken. What narrows one list (who, show,
@@ -33,7 +33,7 @@ export type Tab = {
   /**
    * How many things are behind the tab, drawn as a badge, where that is worth
    * knowing before opening it: My games' Going, Completed, Pass and play and
-   * Puzzles (John, 2026-09-25: "the counts are too subtle").
+   * Puzzles (the owner, 2026-09-25: "the counts are too subtle").
    */
   count?: number;
   /**

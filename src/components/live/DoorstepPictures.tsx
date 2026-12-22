@@ -13,7 +13,7 @@ import { openingsOffered } from "./rulesDraft";
 /**
  * THE BOARD THE SET-UP CHOSE, AS A PICTURE, on the last page before a game.
  *
- * John, looking at the Checkers doorstep — a paragraph and a table, no
+ * The owner, looking at the Checkers doorstep — a paragraph and a table, no
  * picture at all: "Checkers page, and all pages like it, should use the Board
  * Icon... since this is the last page before the game... perhaps we use new
  * larger icons? if so we need to always create a larger set of icons with
@@ -22,11 +22,11 @@ import { openingsOffered } from "./rulesDraft";
  * So the board block the reader just pressed comes with them, larger: the big
  * numbered mark and the board's name under it. The same component the block
  * draws, at the large picture size rather than a copy — exactly twice the
- * block's regular one, which John asked for "for symmetry" — so the picture
+ * block's regular one, which the owner asked for "for symmetry" — so the picture
  * that was chosen and the picture that is confirmed cannot come apart. Its
  * name is one language on one line, like every label under a picture.
  *
- * AND NO SIZE LINE, for the rule the set-up screen already keeps. John: "I
+ * AND NO SIZE LINE, for the rule the set-up screen already keeps. The owner: "I
  * don't want the 9x9 size under every board... i want consistency. Like
  * checkers, just the big number now. easier to read". The number is in the
  * picture; `words="none"` names it "13 by 13 board" for anybody who cannot see

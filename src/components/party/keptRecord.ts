@@ -6,7 +6,7 @@ import { createKeptOutbox } from "@/lib/party/kept/keptOutbox";
 
 /**
  * A GAME ON ONE DEVICE, FILED IN ITS PLAYER'S HISTORY — the browser's half of
- * `keptTables.ts`. John, 2026-09-30: "Should contain all games ever… Even
+ * `keptTables.ts`. The owner, 2026-09-30: "Should contain all games ever… Even
  * those that aren't completed or just passed around", and "Sometimes the games
  * are played off-line".
  *

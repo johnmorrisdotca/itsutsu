@@ -290,7 +290,7 @@ export async function fetchChampions(testMode: TestModeReader = HIDES_TEST_MEMBE
   const champions = championsOf(rows.map((row) => toStanding(row)));
   /*
    * The champions' XP, in one read over the forty-odd leaders' member ids — a
-   * champion is a person with a rating on a stats table, and John asked for XP
+   * champion is a person with a rating on a stats table, and the owner asked for XP
    * after the rating on every one of those. Null stays null for a name with no
    * member behind it; `xpShown` answers null for a program.
    */

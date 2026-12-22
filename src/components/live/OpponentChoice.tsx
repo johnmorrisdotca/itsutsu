@@ -48,7 +48,7 @@ import { measuredLine } from "./measuredLine";
  * and may not be here now, and a chooser that silently dropped them would
  * answer "Play" with a posted seat for anyone. See `opponentGroups`.
  *
- * It is a choice rather than a fixed line of text on purpose. John's reason for
+ * It is a choice rather than a fixed line of text on purpose. The owner's reason for
  * wanting this screen in front of every way in was that it is the place where
  * things can still be changed; a heading that says who this is against and a
  * control that will not let you change your mind is half a screen.
@@ -87,7 +87,7 @@ export function OpponentChoice({
     /*
      * ONE ROW OF ANSWERS FROM A TABLET UP — the posted seat, then each list,
      * side by side, and whichever list is open as a band under them. See
-     * `ANSWER_ROW`: John asked for "1 row with 3 columns… and can open up when
+     * `ANSWER_ROW`: the owner asked for "1 row with 3 columns… and can open up when
      * clicking things that have more room needed".
      */
     <fieldset className={`min-w-0 ${ANSWER_ROW_OPPONENT}`} style={answerColumns(answers)} data-testid="set-up-with">
@@ -116,7 +116,7 @@ export function OpponentChoice({
            * the Games page until somebody takes it" — is said again, in full,
            * in the seating sentence over the button, which now states the whole
            * game. Two lines a screen apart saying one thing is the repetition
-           * John named on 2026-09-21, and this tile is the one that can afford
+           * the owner named on 2026-09-21, and this tile is the one that can afford
            * to lose it: the sentence below is the statement, this is the choice.
            */
           line={say("setup.anyoneMeans")}
@@ -145,7 +145,7 @@ export function OpponentChoice({
            * — where "post the seat for anyone" is chosen and drawn, first,
            * above the lists — counted as unanswered and every run opened:
            * thirteen full-width tiles of people and programs on a screen whose
-           * question was already answered. John, 2026-09-21: "one viewport
+           * question was already answered. The owner, 2026-09-21: "one viewport
            * should be all the info, when collapsed… I don't like the user
            * scrolling to the bottom a lot to have to click next or play."
            *
@@ -160,7 +160,7 @@ export function OpponentChoice({
           /*
            * THE PEOPLE YOU KNOW ARE OPEN WHILE NOBODY HAS BEEN CHOSEN.
            *
-           * John, 2026-09-21, after a count of the clicks: "If you know the
+           * The owner, 2026-09-21, after a count of the clicks: "If you know the
            * person that saves you time and tells you something. no game or
            * process should take 3 screens/clicks." Folding every run took the
            * screen from four phone-fulls to under two, and it also made
@@ -312,7 +312,7 @@ function Run({
   );
 
   /*
-   * A RUN HOLDING THE CHOSEN OPPONENT FOLDS DOWN TO THEM — John, 2026-09-18:
+   * A RUN HOLDING THE CHOSEN OPPONENT FOLDS DOWN TO THEM — the owner, 2026-09-18:
    * "Same goes for The computer. Keep it closed to Guoshou and only change if I
    * click to expand it." Written about the run rather than about the computers,
    * because it is the same fact either way: this list is answered, that one is
@@ -320,7 +320,7 @@ function Run({
    *
    * WHETHER ANYBODY IS CHOSEN DECIDES HOW THIS OPENS, AND NOTHING AFTER THAT.
    *
-   * A run arrives folded when the screen already has an opponent — John's
+   * A run arrives folded when the screen already has an opponent — the owner's
    * rematch, a challenge, a Play pressed on somebody's page — and open when
    * nobody is chosen, because then every list is a question and a question is
    * not folded away behind a summary of nothing.

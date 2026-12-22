@@ -10,7 +10,7 @@ import type { PencilKind } from "./pencil.types";
  * share of it. Akari, Loop and Hitori were held back until Kazu 1.3.0 made them as
  * hard as they should be, and came back with extra hard (2026-10-05).
  *
- * NAMES. John, 2026-10-05: ordinary Japanese words stay ("it's weird that we can't
+ * NAMES. The owner, 2026-10-05: ordinary Japanese words stay ("it's weird that we can't
  * have a game called Shikaku? that is a basic Japanese word"), and a coined name
  * becomes plain English: Kakuro is Cross Sums and Fillomino is Regions, each saying
  * on its rules page, and nowhere else, what it is known as elsewhere. The Japanese

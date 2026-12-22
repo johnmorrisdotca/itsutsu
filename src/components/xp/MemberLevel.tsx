@@ -23,7 +23,7 @@ import type { MemberLevelProps } from "./xp.types";
  *
  * The level and the total together, for a page ABOUT a person rather than a
  * list of them. It was a small badge on the line that names the person, and
- * John, looking at that page, asked for more: *"View Person should always show
+ * the owner, looking at that page, asked for more: *"View Person should always show
  * this prominent info as well... looks like we should be displaying a better
  * header with the Name of the person, Stats/Record and XP + XP level Name."*
  * So it is a block of its own now, under the record and beside nothing: the
@@ -54,7 +54,7 @@ import type { MemberLevelProps } from "./xp.types";
  *    either: that would be a claim about somebody made out of a missing read.
  *  - **`0` — asked, and there is nothing earned.** `levelShown` answers **1**,
  *    and this draws "Lv 1 · Insert Coin", a total of 0 and the fifty to go.
- *    John settled it — "Everyone is level 1 if 0xp." — and he is right: level
+ *    The owner settled it — "Everyone is level 1 if 0xp." — and he is right: level
  *    1 is named Insert Coin because it is where a person starts, so hiding it
  *    tells somebody who has just arrived that the ladder does not include them.
  *  - **Anything else — a standing, shown.**
@@ -65,7 +65,7 @@ import type { MemberLevelProps } from "./xp.types";
  * here rather than the raw curve so the rung and the total cannot disagree.
  *
  * A program's page draws this block like anyone's. It used to draw none, on a
- * reading of "Everyone is level 1 if 0xp." as "everyone who is a person"; John
+ * reading of "Everyone is level 1 if 0xp." as "everyone who is a person"; the owner
  * has since said the opposite — "i still don't see Levels for all equally and
  * bots don't have XP" — and a program earns from its games and stands where
  * its total puts it.
@@ -134,7 +134,7 @@ export function MemberLevel({ xp, imported = null, testId = "member-level" }: Me
             {/* Written the way every count on the site is written — see `countText`. */}
             {countText(xp, say.locale)}
           </Link>
-          {/* John's "justification that they have put in their time or mileage on other sites". */}
+          {/* The owner's "justification that they have put in their time or mileage on other sites". */}
           {imported === null ? null : <ImportedXpNote note={importedNoteText(say, imported)} testId={`${testId}-imported`} />}
         </dd>
       </div>

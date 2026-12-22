@@ -16,7 +16,7 @@ export { boardPatchLook };
 const PATCH_ORDER: readonly Felt[] = ["wood", ...FELT_LIST.filter((each) => each !== "wood")];
 
 /**
- * THE COLOUR OF A REVERSI BOARD, CHOSEN BY LOOKING. John, 2026-09-25: "a very
+ * THE COLOUR OF A REVERSI BOARD, CHOSEN BY LOOKING. The owner, 2026-09-25: "a very
  * subtle colour picker. like one component or element with just some colour
  * patches that you click on to change. on game creation and even mid-game is
  * OK."
@@ -28,13 +28,13 @@ const PATCH_ORDER: readonly Felt[] = ["wood", ...FELT_LIST.filter((each) => each
  * other board. One component, on every set-up screen and beside every board
  * that offers a colour, so they cannot drift apart.
  *
- * GOLD FIRST. John, 2026-09-26, at Kumimoji's picker reading green, blue, red,
+ * GOLD FIRST. The owner, 2026-09-26, at Kumimoji's picker reading green, blue, red,
  * black, gold: "the default gold board should come first, not last." The order
  * is set here, where the patches are drawn, rather than in `FELT_LIST`, which
  * the pictures of every game are fingerprinted against and says only which
  * felts there are.
  *
- * SQUARE, BECAUSE IT IS A BOARD. John, 2026-09-25, at the first row of round
+ * SQUARE, BECAUSE IT IS A BOARD. The owner, 2026-09-25, at the first row of round
  * patches: "When presenting a set of Board Colours to pick... don't use
  * Circles... use square or tiles that we see, to simulate the Reversi board...
  * Reserve the use of Circles for Marble colours." Each patch is four squares

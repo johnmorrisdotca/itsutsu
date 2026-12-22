@@ -106,7 +106,7 @@ export type TierSpec = {
    */
   defence?: number;
   /**
-   * A player whose style CHANGES during the game — John: "one that is totally
+   * A player whose style CHANGES during the game — the owner: "one that is totally
    * randomly strong... each move we don't know if they will do a string of
    * attacks or defense".
    *

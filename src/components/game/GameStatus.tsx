@@ -367,7 +367,7 @@ export function GameStatus({ session }: { session: GameSession }) {
     /*
       ROOM FOR TWO NOTES WHETHER OR NOT THEY ARE THERE. The outlook and a
       fatal-move note come and go as the record is stepped through, and every
-      time they did the record and its scrubber moved under the pointer. John,
+      time they did the record and its scrubber moved under the pointer. The owner,
       2026-09-25: "Using the scrubber sucks when the content above the scrubber
       changes height." The panel keeps the height two notes take.
     */

@@ -5,7 +5,7 @@ import type { DiceTableKind } from "./diceTable.constants";
 /**
  * THE PLAIN DICE GAMES' OWN WORDS, in the shape every game's are.
  *
- * Nothing is at stake in any of them: John, 2026-09-29, of a pot of counters,
+ * Nothing is at stake in any of them: the owner, 2026-09-29, of a pot of counters,
  * "is that bad?", and the answer the board row holds them to. Counters, points
  * and dice exist inside one game, start level, and are never bought, carried over
  * or swapped for XP, IP or stars.

@@ -20,14 +20,14 @@ import { currentTestModeReader } from "@/lib/testMode/testMode";
 /**
  * Where everybody stands at one game, in the side column of that game's page.
  *
- * Four of the seven things John asked a game's page to do, and they are four
+ * Four of the seven things the owner asked a game's page to do, and they are four
  * because he listed them separately rather than because they are four
  * questions: who is best at it, where everybody stands, where the reader
  * stands, and whether any of these people would give them a game. Each is the
  * same ladder read from a different seat, so they are one panel.
  *
  * A SIDE-VIEW, NOT THE TABLE. This began as the whole standings table in the
- * middle of the page, then as that table crammed into a 288px column, and John
+ * middle of the page, then as that table crammed into a 288px column, and the owner
  * named the mistake in both: "it should be a side-view so not the real view you
  * see in a full page obviously... less columns". So this is rank, player,
  * rating, twenty-five deep, and `/games/<slug>/standings` holds the records,
@@ -35,7 +35,7 @@ import { currentTestModeReader } from "@/lib/testMode/testMode";
  * of them. A sidebar leaderboard is a well-worn shape; the job here was to use
  * it rather than re-derive it.
  *
- * AND IT DRAWS ITS TABLE EVEN WHEN NOBODY HAS PLAYED. That is John's rule and
+ * AND IT DRAWS ITS TABLE EVEN WHEN NOBODY HAS PLAYED. That is the owner's rule and
  * it is the opposite of what this panel used to do — it printed a sentence of
  * apology where the headings should have been. "empty tables are fine! show
  * the table. Show nothing has been played yet... and that's a change to have a
@@ -70,7 +70,7 @@ export async function GameLadder({ variant, title }: { variant: string; title: s
    *
    * It is the SESSION that decides, and that distinction is a person. Asking
    * `currentEmail()` here turned away everybody who joined with an invite code
-   * and never signed in with Google — which is how everybody John invites gets
+   * and never signed in with Google — which is how everybody the owner invites gets
    * in. Read first, so an anonymous request costs no query at all.
    */
   const session = await currentSession();

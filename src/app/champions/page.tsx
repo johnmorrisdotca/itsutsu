@@ -62,7 +62,7 @@ function ChampionRow({ variant, champion, say }: { variant: string; champion: Va
             {/*
               The champion's level beside their name and their XP after the
               rating, exactly as every table of people draws them: a champion
-              is a person on a stats table, and John asked for XP on all of
+              is a person on a stats table, and the owner asked for XP on all of
               those. The level goes through `levelShown` from the total
               `fetchChampions` read — null for a name with nobody behind it.
             */}
@@ -123,7 +123,7 @@ function ChampionRow({ variant, champion, say }: { variant: string; champion: Va
  */
 export default async function ChampionsPage({ searchParams }: PageProps<"/champions">) {
   /*
-   * TWO READINGS OF ONE TABLE, the simple one first. John, 2026-09-24, on
+   * TWO READINGS OF ONE TABLE, the simple one first. The owner, 2026-09-24, on
    * vint.ee's leaders page: "it's simple to read. I don't know if we have a
    * page that is as simple to read. but I like that." The simple view is that
    * page: one line a game, its leader and their rating (and XP, which every
@@ -138,7 +138,7 @@ export default async function ChampionsPage({ searchParams }: PageProps<"/champi
       <SiteHeader />
       {/*
         A TAB OF PLAYERS, drawn as one: the same heading and strip as /players,
-        with Champions open. John, 2026-09-25: "Champions is a direct descendant
+        with Champions open. The owner, 2026-09-25: "Champions is a direct descendant
         of [Players]… yet there is no tab or link to view the Champs".
       */}
       <PageTitle title={say.say("nav.players")} kanji="対局者" />
@@ -175,7 +175,7 @@ export default async function ChampionsPage({ searchParams }: PageProps<"/champi
                 <th className="py-1 pr-3">{say.say("players.colGame")}</th>
                 <th className="py-1 pr-3">{say.say("players.colChampion")}</th>
                 <th className="py-1 pr-3">{say.say("players.colRating")}</th>
-                {/* Directly after Rating, where John put it on every stats table. */}
+                {/* Directly after Rating, where the owner put it on every stats table. */}
                 <th className="py-1 pr-3" title={say.say("points.board.xpTitle", { site: SITE_NAME })}>
                   {say.say("players.colXp")}
                 </th>

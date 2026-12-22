@@ -338,7 +338,7 @@ function GridLines({ cols, tall, size, rows, left, top, style, theme }: { cols: 
 /**
  * THE PLAY AREA'S OWN DARK BORDER, in every style — Reversi's squares, Tiles'
  * letters on the board's own colour, Gomoku's crossings — as heavy as the
- * outer line of a real board of that style. John, 2026-09-25, first about the
+ * outer line of a real board of that style. The owner, 2026-09-25, first about the
  * Gomoku style beside a real Gomoku board, then: "Add the Border for the
  * Reversi mode as well", with Tiles' own white box given up for the board's
  * plain colour in the same finding — so the border is what marks the play

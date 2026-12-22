@@ -11,7 +11,7 @@ import { xpLevelFor } from "./xpCurve";
  * fortnight.
  *
  * ─────────────────────────────────────────────────────────────────────────
- * NOUGHT IS LEVEL ONE. JOHN SAID SO, AND THIS REVERSES WHAT WAS HERE
+ * NOUGHT IS LEVEL ONE. THE OWNER SAID SO, AND THIS REVERSES WHAT WAS HERE
  * ─────────────────────────────────────────────────────────────────────────
  *
  * This module used to answer `null` for a member with no XP, on the argument
@@ -40,7 +40,7 @@ import { xpLevelFor } from "./xpCurve";
  *
  * This module used to answer `null` for a member with an engine name, and
  * `awardXp` refused to pay one, so every computer player read "–" on every
- * table and its page drew no standing at all. That was a reading of John's
+ * table and its page drew no standing at all. That was a reading of the owner's
  * "Everyone is level 1 if 0xp." as "everyone who is a person", and he has
  * since said the opposite, looking at the live site:
  *

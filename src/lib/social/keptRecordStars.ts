@@ -13,7 +13,7 @@ export type KeptRecordStar = { memberId: string; isBuddy: boolean };
 /**
  * THE STAR BESIDE EACH NAME ON THE HONORS ROLL, keyed by the record's slug.
  *
- * John, 2026-10-01, on that roll: "have no way to add some members... ALL
+ * The owner, 2026-10-01, on that roll: "have no way to add some members... ALL
  * members should be addable." Chibi and Kyokosan are member rows marked as kept
  * records, and the buddy list took only people, so neither could be kept. A
  * reader with no account is offered nothing, as everywhere a star is offered.

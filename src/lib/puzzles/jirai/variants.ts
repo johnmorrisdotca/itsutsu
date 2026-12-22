@@ -1,7 +1,7 @@
 import { freshSeed, JIRAI_SEED_BLOCK, type Random } from "../random";
 
 /**
- * THE WAYS TO PLAY JIRAI, SAID BY THE SEED. John, 2026-09-28: "just have 1 and
+ * THE WAYS TO PLAY JIRAI, SAID BY THE SEED. The owner, 2026-09-28: "just have 1 and
  * allow language selection" — a variant of a game's rules that is the same game
  * is a setting on its set-up, never a card of its own. Jirai (Minesweeper)
  * counts mines round a square under four sets of neighbours, on a rectangle or a

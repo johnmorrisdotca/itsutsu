@@ -18,7 +18,7 @@ import type { PARTY_BLOCKS_COPY } from "@/components/party/partyBlocks.constants
  * The words used here, so every table reads alike (docs/plans/en-ja-everywhere/TERMS.md):
  * a table is 卓, a seat 席, a turn 手番 or 番, a person at a table is named by their name
  * or 人, never プレイヤー; the computer is コンピュータ; "pass and play" is 回し遊び, and
- * 回し打ち where it is the name of the tab or the page (John's kanji).
+ * 回し打ち where it is the name of the tab or the page (the owner's kanji).
  */
 
 /** The line every pass-and-play table says before its own: take your turn, pass it on, or play on several devices. */

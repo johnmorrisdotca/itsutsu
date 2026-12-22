@@ -8,7 +8,7 @@ import type { BotTurn } from "@/lib/gomoku/opponent.types";
 /**
  * WHAT A BEGINNER AT GO NEEDS TOLD, read off the position.
  *
- * John, 2026-09-23, his first game of Go: he was winning at move 102 — his big
+ * The owner, 2026-09-23, his first game of Go: he was winning at move 102 — his big
  * group had two eyes, and the computer had passed twice — and then played into
  * one of his own eyes, and the computer took the whole group with the next
  * stone and the game with it. Nothing on the page had said the game could end,
@@ -74,7 +74,7 @@ function neighbours(point: Point, size: number): Point[] {
  * The danger in a stone the player is about to place, read before it is sent.
  *
  * - `fillsOwnEye`: every point around it is the player's own stone. That is an
- *   eye — the empty point a group lives by — and filling it is how John's
+ *   eye — the empty point a group lives by — and filling it is how the owner's
  *   winning group died.
  * - `selfAtari`: once it is down, the group it joins has one liberty left, so
  *   the other side takes it with the next stone. A capture the stone makes is

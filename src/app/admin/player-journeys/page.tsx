@@ -18,7 +18,7 @@ export const metadata = { title: "Player journeys", robots: { index: false, foll
  * A PROJECTION, FOR FUN: 1000 SIMULATED PLAYERS, A YEAR OF PLAY, AND WHAT
  * THEIR XP AND IP LOOK LIKE AT THE END OF IT.
  *
- * John, 2026-09-25: "an Artifact that explains and projects a site full of
+ * The owner, 2026-09-25: "an Artifact that explains and projects a site full of
  * 1000 users, and their XP vs IP journey... make this an Admin endpoint that I
  * can hit for purely fun and informational purposes." Admin only, the same
  * `notFound()` pattern as `/admin`, so a stranger gets a 404 rather than a

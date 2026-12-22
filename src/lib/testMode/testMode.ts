@@ -10,7 +10,7 @@ import { prisma } from "@/lib/prisma";
 /**
  * TEST MODE: THE ONE RULE.
  *
- * John, 2026-09-25: "in Test mode, all the Test Users are available in all my
+ * The owner, 2026-09-25: "in Test mode, all the Test Users are available in all my
  * scoreboards, etc. And this can also be seen in production... so we do all
  * the calculations and test runs locally and can push the stats to
  * Production to be viewed in prod if I have my internal Test Mode turned
@@ -25,7 +25,7 @@ import { prisma } from "@/lib/prisma";
  *    banned member or a kept record is handled today.
  * 2. **Only the OPERATOR'S OWN Test Mode switch changes what THE OPERATOR
  *    sees.** It is "my scoreboards", not everybody's: turning it on never
- *    shows a test member to an ordinary member, whatever John is looking at
+ *    shows a test member to an ordinary member, whatever the owner is looking at
  *    in another tab.
  * 3. **It works the same in production as it does locally**, because it is a
  *    stored preference on the operator's own row, not an environment flag

@@ -8,7 +8,7 @@ import type { Promotion, PromotionBatch, PromotionsCursor } from "./promotions.t
 /**
  * WHO WENT UP A LEVEL, DERIVED FROM THE LEDGER AND STORED NOWHERE.
  *
- * John, looking at /xp and a level's page: "BUG: Where is the recent promotions
+ * The owner, looking at /xp and a level's page: "BUG: Where is the recent promotions
  * page?" There was none, and nothing recorded a level-up to build one from — the
  * toast is a courtesy that is replaced by the next award, and a level is read
  * from `Member.xp` rather than kept beside it (`xpCurve.ts` says why: a stored
@@ -74,7 +74,7 @@ import type { Promotion, PromotionBatch, PromotionsCursor } from "./promotions.t
  *
  * Marked rather than left out. Leaving it out would give Everywhere a badge on
  * one rung and a list of promotions that never reaches it, on the one view whose
- * claim is that it counts that credit — and John asked for the credit to be shown
+ * claim is that it counts that credit — and the owner asked for the credit to be shown
  * "with a justification", not hidden. It is the backfill's rule above applied to
  * the other kind of payment that is not play on the day it is dated.
  *

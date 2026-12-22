@@ -16,7 +16,7 @@ export async function generateMetadata() {
 export const dynamic = "force-dynamic";
 
 /**
- * THE INBOX (John, 2026-09-16, after ItsYourTurn's): what happened in your
+ * THE INBOX (the owner, 2026-09-16, after ItsYourTurn's): what happened in your
  * games while you were away, in one place. Opening it marks everything read
  * and clears what is past thirty days — see `openInbox`.
  */

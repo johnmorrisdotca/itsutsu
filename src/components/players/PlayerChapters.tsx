@@ -141,7 +141,7 @@ export async function PlayerChapters({
                 person for a game is asking.
 
                 And it leads to the setup screen rather than into a game, which
-                is the whole of this change and the very button John was looking
+                is the whole of this change and the very button the owner was looking
                 at when he asked for it a third time.
               */}
               {member === undefined || member === null ? null : (

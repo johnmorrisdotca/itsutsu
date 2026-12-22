@@ -35,7 +35,7 @@ const COLUMNS = 8;
 
 /**
  * THE WAITING ROOM: every seat somebody has posted, across every game, in one
- * table — John, pointing at ItsYourTurn's: "We don't have a specific waiting room
+ * table — the owner, pointing at ItsYourTurn's: "We don't have a specific waiting room
  * do we?" A waiting room is "let me choose my opponent", so every row is a real
  * person: the game and its rules, the time limit in words, the player with their
  * level, rating, XP and country, and a Sit down that states the seat's game

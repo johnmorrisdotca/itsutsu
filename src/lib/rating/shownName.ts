@@ -6,7 +6,7 @@ import { playerKey } from "./playerKey";
  * The name this site PRINTS for somebody, which is not always the name it
  * knows them by.
  *
- * John's twelve-year-old daughter signed up and the site put her full name on
+ * The owner's twelve-year-old daughter signed up and the site put her full name on
  * the board, in the record, and in every list on it. His words: "We shouldn't
  * show her full name. Just her first name I think."
  *
@@ -17,7 +17,7 @@ import { playerKey } from "./playerKey";
  *
  * BE CLEAR ABOUT WHAT THIS DOES NOT DO. The full name is still in the address
  * of a player's page, and still in the record of a game they played. Anybody
- * who wants it can read it. John raised addressing people by id instead, and
+ * who wants it can read it. The owner raised addressing people by id instead, and
  * said in the same breath that it needed deciding rather than assuming —
  * every player address here is a name and the ratings are keyed by one, so
  * that is a change to make on purpose and not as a side effect of this. Until
@@ -31,7 +31,7 @@ import { playerKey } from "./playerKey";
  * uses for the same reason, and it protects the part that identifies somebody:
  * the surname is what turns a first name into a person you can look up.
  *
- * If John wants the first name bare, it is the one line below and nothing else
+ * If the owner wants the first name bare, it is the one line below and nothing else
  * changes — every caller and every test asks this function rather than
  * spelling the rule out.
  *

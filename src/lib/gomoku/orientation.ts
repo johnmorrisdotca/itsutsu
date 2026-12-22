@@ -7,7 +7,7 @@ import type { GameSettings, Stone } from "./gomoku.types";
  * Every board game a person has played puts their own men nearest them. This
  * site drew every board the same way round for everybody, so in the games
  * that set pieces out before the first move, one of the two players was
- * always looking at it from behind. John found it in Halma, where the camps
+ * always looking at it from behind. The owner found it in Halma, where the camps
  * are corners and being in the far one is obvious the moment the board
  * appears.
  *

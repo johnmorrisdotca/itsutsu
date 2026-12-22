@@ -6,7 +6,7 @@ import { pendingMove, type PendingMove } from "./pendingMove";
 /**
  * MOVING A PLACED STONE ONE POINT AT A TIME, BEFORE IT IS SENT.
  *
- * John, 2026-09-21: "in mobile, the buttons are small, targets are hard to
+ * The owner, 2026-09-21: "in mobile, the buttons are small, targets are hard to
  * hit." A 19×19 go board on a 390-pixel phone gives cells 17.6 pixels across,
  * against the 44 a finger wants, and no amount of layout changes that: the
  * board is already the width of the screen and nineteen into 390 is what it

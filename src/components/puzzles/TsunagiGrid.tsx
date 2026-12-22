@@ -32,7 +32,7 @@ function Piece({ piece }: { piece: TsunagiPiece }) {
  * THE TSUNAGI BOARD: Tsunagi's own drawing (`tsunagiDrawing`, the package's, the same one its demo and embed show)
  * laid on the wood every board has here (`PuzzleBoard`), in the player's board colour. Marbles, beads, lines, the wash
  * under a line, walls, bridges with the line going down lost under the deck, waypoints, portals, the ghosts of a board
- * that wraps and a hexagon's cells are all drawn there, and never here: John, 2026-10-01, "bridges for Tsunagi don't
+ * that wraps and a hexagon's cells are all drawn there, and never here: the owner, 2026-10-01, "bridges for Tsunagi don't
  * look like the ones in Itsutsu... are bridges rendered differently per consumer?" The site brings the wood, its
  * coordinates, its colours for that wood (`tsunagiBoardLook`) and the words.
  *

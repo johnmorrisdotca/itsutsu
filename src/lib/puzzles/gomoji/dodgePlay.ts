@@ -12,7 +12,7 @@ import { decodeDodgeGivens, isDodgeGivens } from "./dodgeSeed";
  * dodges among and the colours it answers in.
  *
  * The lettered Gomojis dodge among their level's answers, coloured as a
- * Gomoji is (`markGuess`); the kana one among its, coloured by John's kana
+ * Gomoji is (`markGuess`); the kana one among its, coloured by the owner's kana
  * rules with their arrows (`markKanaGuess`) — its lists loaded first, as for
  * any kana puzzle (`preparePuzzle`). What a dodger's givens are is in
  * `dodgeSeed.ts`, which carries no word list.

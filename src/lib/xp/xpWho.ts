@@ -6,7 +6,7 @@ import { DIRECTORY_WHO, DIRECTORY_WHO_LIST, type DirectoryWho } from "@/lib/rati
 /**
  * WHO THE XP BOARD IS ABOUT: people, the computer players, or everyone.
  *
- * The programs stand on the ladder like anyone now, and John's answer to a
+ * The programs stand on the ladder like anyone now, and the owner's answer to a
  * board that mixes the two was "filters are the way to go". This is the same
  * three-way choice the players page offers — the same words, the same chips,
  * the same values — and it is carried the same way: in the query, never the

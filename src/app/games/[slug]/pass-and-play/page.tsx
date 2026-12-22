@@ -50,7 +50,7 @@ function headingOf(game: string, title: string, say: Speaker): string {
  * A GAME FOR THE WHOLE TABLE, ON ONE DEVICE, at /games/<slug>/pass-and-play.
  *
  * Chinese Checkers for two, three, four or six, passed round one phone or
- * tablet (John, 2026-09-28), Pair Go: Go for two teams of two, taking
+ * tablet (the owner, 2026-09-28), Pair Go: Go for two teams of two, taking
  * turns, Halma for four racing corner to corner, and Block Five for four
  * laying shapes out from their corners. Beside `/play`, the practice board for two: this is its own address
  * because it is its own game — more players than the two seats a board has —

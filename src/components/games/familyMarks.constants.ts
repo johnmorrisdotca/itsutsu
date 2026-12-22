@@ -265,7 +265,7 @@ export const FAMILY_MARKS: Record<string, Mark> = {
   /*
    * WORD GAMES (2026-10-01): WORDS in Gomoji's coloured tiles, a guess part
    * way to found. It was the game's own name, GOMOJI on a six-square board
-   * (John, 2026-09-25), until the shelf took in Kumimoji, Koushi and Superghost.
+   * (the owner, 2026-09-25), until the shelf took in Kumimoji, Koushi and Superghost.
    */
   "Word games": {
     n: 5,

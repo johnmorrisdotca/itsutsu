@@ -43,7 +43,7 @@ const sharp = createRequire(require.resolve("next/package.json"))("sharp");
 /**
  * One folder per style, the same filename in each.
  *
- * John keeps every style side by side under the same filenames — `src-photo`,
+ * The owner keeps every style side by side under the same filenames — `src-photo`,
  * `src-oil`, `src-enamel` — so choosing the site's look is choosing a folder,
  * and the styles not chosen stay on disk rather than being regenerated if the
  * decision is revisited. `BOT_ART=src-oil pnpm art:faces` cuts another set over

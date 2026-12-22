@@ -15,7 +15,7 @@ import type { GamePanelProps } from "./game.types";
  * without it, a board that quietly refuses stones looks broken rather than
  * read only. At the latest position it says that, with the way back there but
  * switched off. It used to appear only while reviewing, so the board jumped
- * down a banner's height at the first step back and up again at the end. John,
+ * down a banner's height at the first step back and up again at the end. The owner,
  * 2026-09-25: "I HATE MOVING OBJECTS in the page… probably should just keep the
  * banner at all times."
  */

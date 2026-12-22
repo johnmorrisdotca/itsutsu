@@ -18,7 +18,7 @@ const IDLE: AskForInviteState = { kind: "idle" };
  * Folded under one line, because most people reaching /join have a code or a
  * Google account and should not have to read past a form to use it. Opened, it
  * asks three things — an address to answer, a name, a sentence — and sends
- * them to John (`askForInvite`). A native disclosure, so it opens before any
+ * them to the owner (`askForInvite`). A native disclosure, so it opens before any
  * script has run and whether or not one ever does.
  *
  * `stamp` is when the page drew this form, signed; it is how a person is told

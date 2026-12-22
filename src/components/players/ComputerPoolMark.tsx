@@ -5,7 +5,7 @@ import type { Speaker } from "@/lib/i18n/i18n";
  * word for them in the reader's own language, with the reason on hover.
  *
  * One component for it because five places drew it and each had its own copy
- * of the class and the word. John, 2026-10-06: the computer players are
+ * of the class and the word. The owner, 2026-10-06: the computer players are
  * コンピュータ in Japanese, everywhere. The word is one phrase
  * (`players.botsMark`), so the mark reads "Bots" or "コンピュータ" and never a
  * second script beside it. It is small and may wrap, because a narrow table

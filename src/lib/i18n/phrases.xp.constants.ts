@@ -19,7 +19,7 @@ export const PHRASES_XP = {
 
   /*
    * A person's standing on their own page — the level and the total, under
-   * their record. John: "View Person should always show this prominent info…
+   * their record. The owner: "View Person should always show this prominent info…
    * the Name of the person, Stats/Record and XP + XP level Name." The words a
    * table heading already says in English ("XP", "Level") are said here in the
    * reader's language, since this is a sentence about somebody and not a column.
@@ -31,7 +31,7 @@ export const PHRASES_XP = {
 
   /*
    * Experience credited for another site's record, and which total a board is
-   * counting. John: "we will show filters, that show worldwide XP with a
+   * counting. The owner: "we will show filters, that show worldwide XP with a
    * justification that they have put in their time or mileage on other sites)
    * and the Itsutsu only XP as well". `{games}` is drawn as a count that says it
    * was counted elsewhere; `{sites}` is a list the speaker joins (`Speaker.list`: "a, b and c", "a、b、c").

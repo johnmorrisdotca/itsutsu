@@ -11,7 +11,7 @@ import { REPLAY_BUTTONS, REPLAY_GLYPHS, REPLAY_STEP_MS } from "./replay.constant
  * FIRST, BACK, PLAY, FORWARD, LAST: the buttons under a scrubber, on one line
  * always — arrows for the four that step, Play in words (`REPLAY_GLYPHS`).
  *
- * John, 2026-09-24: "we might want a first and last and autoplay, if it can be
+ * The owner, 2026-09-24: "we might want a first and last and autoplay, if it can be
  * done elegantly." A finished game's replay had four of them and no Play; a
  * board on one screen had only the scrubber. Both draw this row now, so the two
  * cannot drift apart.

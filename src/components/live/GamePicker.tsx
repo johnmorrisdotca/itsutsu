@@ -39,7 +39,7 @@ const STEPS: Record<string, number> = { ArrowRight: 1, ArrowLeft: -1, ArrowDown:
 /**
  * Choosing the game, as two rows rather than a dropdown.
  *
- * John asked for the dropdown to go — "we should show all the families of
+ * The owner asked for the dropdown to go — "we should show all the families of
  * board images with text… much better than a dropdown" — and then, when the
  * room it would take was put to him, decided the shape himself: "list out the
  * families with icons… and clicking on a family changes the row below it with
@@ -51,13 +51,13 @@ const STEPS: Record<string, number> = { ArrowRight: 1, ArrowLeft: -1, ArrowDown:
  *             It never scrolls and never collapses, because seeing the whole
  *             of the choice is the point of it. Eleven of them wrapped onto a
  *             second line at a desk; eight fit on one since the merge of
- *             2026-09-22, which is what John was after in asking for "less
+ *             2026-09-22, which is what the owner was after in asking for "less
  *             categories".
  *   Row two   the games of the open family, each with the board it is
  *             actually played on, its name and what it is.
  *
  * Thirty-nine games as thirty-nine tiles would be the long scrolling page
- * John has asked more than once not to be given. Two rows is a screenful, and
+ * the owner has asked more than once not to be given. Two rows is a screenful, and
  * it reaches any game in two actions — one, when the family is already open,
  * which it is on arrival because the open family is the chosen game's own.
  * The dropdown took two. Nothing here is slower than what it replaces.
@@ -105,7 +105,7 @@ export function GamePicker({
    * Drawn straight under the row of families, above the games of the open one:
    * the board and its sizes, on the set-up screen.
    *
-   * THERE BECAUSE THE FAMILY ROW NEVER CHANGES HEIGHT AND THE GAMES DO. John,
+   * THERE BECAUSE THE FAMILY ROW NEVER CHANGES HEIGHT AND THE GAMES DO. The owner,
    * 2026-09-22: "put the board below the first row. The first row is always one
    * row. Putting it below the 2nd row causes it to shift up and down, and the
    * 2nd row has more than 1 row. which then possibly shifts the board out of
@@ -210,13 +210,13 @@ export function GamePicker({
         From a laptop the heading is drawn over the families' own column instead
         (below), so it sits on the line the board's "Board" heading sits on. As
         the fieldset's legend it was above the whole row, and the sizes' heading,
-        which is inside the row, stood a line lower. John, 2026-09-24: "RHS Board
+        which is inside the row, stood a line lower. The owner, 2026-09-24: "RHS Board
         column starts lower than the LHS Game. That needs to be fixed."
       */}
       <legend className="mb-0.5 text-sm text-ink-soft lg:sr-only">{label}</legend>
 
       {/*
-        ROW ONE, AND ON A DESK IT IS THE BOARD'S ROW TOO. John, 2026-09-22:
+        ROW ONE, AND ON A DESK IT IS THE BOARD'S ROW TOO. The owner, 2026-09-22:
         "In Desktop, the Top row can actually be the LHS of the board, in 2
         columns… LHS is 2 columns of the Game, MIDDLE is the board, and RHS is
         the Size boards. this can all be FIRST ROW now. since it won't change
@@ -266,7 +266,7 @@ export function GamePicker({
               {/*
                 One language, one line, under the mark. The kanji used to
                 follow the name from a laptop up, and "Pieces and twists" took
-                two lines in its tile; John asked for the label under an icon
+                two lines in its tile; the owner asked for the label under an icon
                 to be English on one row. For a Japanese reader `OneName` gives
                 the kanji as the whole label, so this never hides their only
                 copy of the name.
@@ -294,7 +294,7 @@ export function GamePicker({
       {/*
         ROW TWO, AND IT HANGS OFF ROW ONE RATHER THAN SITTING UNDER IT.
 
-        John: "The top row group should have some space of differentiation
+        The owner: "The top row group should have some space of differentiation
         between the games below row." Eleven chips wrap to two lines, so the
         games were a third line of boxes at the same rhythm and the eye read
         three rows of one thing. The rule down the left and the indent say
@@ -320,7 +320,7 @@ export function GamePicker({
         data-testid="set-up-family-games"
       >
         {/*
-          WHAT THIS FAMILY IS. John: "Also would be good to see descriptions
+          WHAT THIS FAMILY IS. The owner: "Also would be good to see descriptions
           for these categories of games." The line is the one `SET_UP_FAMILIES`
           already carries and /games already prints, so there is no second
           copy of it to drift — and it doubles as the label that makes the
@@ -362,7 +362,7 @@ export function GamePicker({
               {/*
                 THE BOARD AND ITS NAME UNDER IT, as a family's tile has them —
                 the same box, so the games of a family are a row of the same
-                things as the families above them. John, 2026-09-24: "redesigned
+                things as the families above them. The owner, 2026-09-24: "redesigned
                 to be as wide as the Family boxes… where we have the icon and the
                 Text below". The name has two lines' room and never makes its
                 tile taller; `title` carries it whole should one ever need more.

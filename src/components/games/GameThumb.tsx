@@ -9,7 +9,7 @@ import { pictureOf } from "./gamePicture";
  * The small board beside a game's name, in a list of games — THE ONE WAY a
  * game's picture is drawn.
  *
- * John, on /play: "it's all just text. very ugly and hard to scan. no icons or
+ * The owner, on /play: "it's all just text. very ugly and hard to scan. no icons or
  * images…" — and again on /games and a player's page: "Looks like we aren't
  * showing the icons for all the variant games in a family!… Strange how we
  * don't see icons in the Player pages, etc... that's a BUG too." Every game has
@@ -28,7 +28,7 @@ import { pictureOf } from "./gamePicture";
  * AT ONE OF THE SITE'S THREE SIZES, never a class of its own: `size` is
  * "small" in a table, a ledger or a row of a list, "regular" on a card or a
  * tile (`PICTURE_PX`). It used to be named by where it sat — 48px on a card, 40
- * in a row, 24 in a table, 20 in a tag — then John asked for one regular size
+ * in a row, 24 in a table, 20 in a tag — then the owner asked for one regular size
  * everywhere, and then: "Tables keep small pictures". `className` is for
  * placing it — a margin, an alignment — and `gamePictures.coverage.test.ts`
  * refuses a size class there.

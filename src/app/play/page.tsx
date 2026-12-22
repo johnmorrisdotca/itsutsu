@@ -41,7 +41,7 @@ export const dynamic = "force-dynamic";
  *
  * They used to be halfway down the lobby, under the sentence that starts a
  * game and the board of open seats and the room — a page that did four jobs
- * and grew a section every time somebody played. John, with several games on
+ * and grew a section every time somebody played. The owner, with several games on
  * the go: "IYT does this — you play your move, then the next game opens up.
  * We do not. Not very good discoverability. Just that icon up top."
  *
@@ -59,7 +59,7 @@ export const dynamic = "force-dynamic";
  * Not a third control on top of those: the bar is on every page, and a page with
  * its own duplicate of a bar row is a page with two answers to one question.
  *
- * AT /play, WHICH WAS /my-games. John: "why is it called My-games? really
+ * AT /play, WHICH WAS /my-games. The owner: "why is it called My-games? really
  * hate that dash... why not just /play?" The stronger reason than the dash
  * is that the navigation already said Play and pointed here, so the label
  * and the address disagreed, and the label was the one that was right: on
@@ -90,7 +90,7 @@ export default async function MyGamesPage({ searchParams }: PageProps<"/play">) 
         title={say.say("nav.play")}
         kanji="対局"
         /*
-          John, 2026-09-24: the two links beside this heading were "probably
+          The owner, 2026-09-24: the two links beside this heading were "probably
           noise". All the games went: the header's Games is the same place. The
           inbox stays only when something in it is unread, because this is the
           one page that counts it (the count is kept off every other page for

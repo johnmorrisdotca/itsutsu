@@ -23,7 +23,7 @@ export async function generateMetadata() {
 export const dynamic = "force-dynamic";
 
 /**
- * THE FEED (John, 2026-09-25, after Duolingo's): a stream of what the reader
+ * THE FEED (the owner, 2026-09-25, after Duolingo's): a stream of what the reader
  * and the people they keep have been doing — games begun and finished,
  * experience earned, levels reached, puzzles solved — and, on its second tab,
  * the games finished lately between players it is safe to show everybody.

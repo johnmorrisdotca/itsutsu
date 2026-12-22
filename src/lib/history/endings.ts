@@ -11,7 +11,7 @@ import { NOT_A_REFUSED_OFFER } from "./offers";
 import { ENDINGS_MOST, ENDINGS_OUTCOMES, type EndingsOutcome } from "./endings.constants";
 
 /**
- * A PLAYER'S END POSITIONS, as the moves that reach them. John, 2026-09-23: a
+ * A PLAYER'S END POSITIONS, as the moves that reach them. The owner, 2026-09-23: a
  * Reversi champion "would love to have a mosaic of all their end games where
  * they win (or lose)… download all from the client side."
  *
@@ -19,7 +19,7 @@ import { ENDINGS_MOST, ENDINGS_OUTCOMES, type EndingsOutcome } from "./endings.c
  * button: the player's finished games of one game, newest first, with their
  * moves. No picture is made here and none is kept — the browser replays each
  * game to its last position and draws the mosaic itself, with the same
- * renderer as a single game's (`lib/record/mosaic.ts`). John asked whether the
+ * renderer as a single game's (`lib/record/mosaic.ts`). The owner asked whether the
  * images would have to be stored; they do not, because the moves already are.
  */
 export async function fetchEndings(memberId: string, variant: string, outcome: EndingsOutcome): Promise<GameDetail[]> {

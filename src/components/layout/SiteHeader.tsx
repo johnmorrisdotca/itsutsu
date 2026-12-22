@@ -110,7 +110,7 @@ async function Account({ className }: { className: string }) {
 /**
  * THE BAR, AND WHERE THE ACCOUNT SITS IN IT.
  *
- * John, 2026-09-28, at a phone header four rows deep: "In mobile, the User
+ * The owner, 2026-09-28, at a phone header four rows deep: "In mobile, the User
  * Name dropdown should flow to the top right of the page, rather than below
  * the first row." So below `sm` the wrapper is `contents`: the sections and
  * the account become the masthead's own items, the account is ordered onto
@@ -164,7 +164,7 @@ export async function SiteHeader({
           </p>
           <Bar hero />
         </header>
-        {/* No member line under the hero: John, 2026-09-24, "don't bother showing it in the Home page". */}
+        {/* No member line under the hero: the owner, 2026-09-24, "don't bother showing it in the Home page". */}
         <XpFlashToasts heldBy={xpHeldBy} />
       </>
     );
@@ -175,14 +175,14 @@ export async function SiteHeader({
       {/*
         The masthead and the member line under it, as one block, so the line is
         the same distance from the rule on every page. Apart, the page's own gap
-        came between them, and that gap is not the same on every page (John,
+        came between them, and that gap is not the same on every page (the owner,
         2026-09-24: "some pages there is more space between the bar and the
         subheader").
       */}
       <div className="flex flex-col gap-2.5">
         <header data-chrome className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-b border-rule pb-5 sm:items-end sm:gap-y-4">
           {/*
-            The Beta mark on the wordmark's own row, beside it — John: "should be
+            The Beta mark on the wordmark's own row, beside it — the owner: "should be
             same row inline". It widens the masthead's first row by the pill, so
             where the bar was already a tight fit it wraps a line sooner; the
             header spec measures that it never lands on the bar.

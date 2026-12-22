@@ -87,7 +87,7 @@ export function useSolve(
   /*
    * A RUN OPENED WHERE IT WAS LEFT is running the moment it opens, with its
    * time so far carried in. It used to open covered and paused, waiting for a
-   * Resume; John, 2026-09-25, having pressed Continue in My games: "why is the
+   * Resume; the owner, 2026-09-25, having pressed Continue in My games: "why is the
    * Game paused??? The fact we just clicked to enter the game should mean it's
    * Resumed, no?" Continue is the resume. This page is only ever drawn in the
    * browser (`PuzzlePlayClient`, `ssr: false`), so reading the clock here
@@ -101,7 +101,7 @@ export function useSolve(
   const [now, setNow] = useState(0);
   const [done, setDone] = useState<Done | null>(null);
   /*
-   * PAUSE. John, 2026-09-24: "Also a Game Pause, since I notice there is a
+   * PAUSE. The owner, 2026-09-24: "Also a Game Pause, since I notice there is a
    * clock." The time paused so far, and when the pause now running began (null
    * while solving). A pause stops the clock AND covers the grid (`SolvePaused`),
    * so it cannot be spent looking for free. Not in a race: a race's clock is the

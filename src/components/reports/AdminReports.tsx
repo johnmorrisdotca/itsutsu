@@ -22,7 +22,7 @@ async function readReports(): Promise<Read> {
 
 /**
  * What members have reported, newest first — the operator's half of "Report a
- * problem" (John, 2026-09-23: "And an equivalent Admin page to see them?").
+ * problem" (the owner, 2026-09-23: "And an equivalent Admin page to see them?").
  *
  * Read from Sumilabu on each visit to the tab and on no other request. Each
  * report says what was written, on which page, at which version and by whom

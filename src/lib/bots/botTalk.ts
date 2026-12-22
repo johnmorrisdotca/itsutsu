@@ -10,7 +10,7 @@ import { botInSeat } from "./bots";
 /**
  * The computer players' manners.
  *
- * John played a game of draughts against Dan, said hello and thank you with
+ * The owner played a game of draughts against Dan, said hello and thank you with
  * the buttons that sit under every board, and Dan said nothing — not at the
  * start and not at the end. They are meant to be players in
  * their own right: they hold a seat, they carry a rating, they have a page.
@@ -68,7 +68,7 @@ async function say(
    * everything else: the record groups what was said by the move it was said
    * at, so "Good game, thank you" filed itself under BEFORE THE FIRST STONE
    * and the reader saw a computer thanking them for a game that had not
-   * started. John spotted it on his own game — the bot's goodbye sat above
+   * started. The owner spotted it on his own game — the bot's goodbye sat above
    * move 42 while his own, at move 56, sat where it belonged.
    */
   at: number | null,

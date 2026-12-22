@@ -50,14 +50,14 @@ import { XP_EVENT_SPECS, XP_RESULT_MILESTONES, XP_YEAR_AWARDS, wholeYearsBetween
 /**
  * WHO EARNS IMPORTED EXPERIENCE. ONE FUNCTION, AND THE RULE IS WRITTEN HERE.
  *
- * John, 2026-09-14: "if you are verified... all people on the site right now
+ * The owner, 2026-09-14: "if you are verified... all people on the site right now
  * are verified."
  *
  * There is no verification anywhere in this code — no column, no flag, no claim
  * flow. What there is, is curation: every kept record is transcribed by hand
  * into `legacyPlayers.data.ts`, from the source site's own pages, and reaches
  * the site only through a reviewed commit. That review IS the verification this
- * site has, so every record in the file is eligible, which is what John said is
+ * site has, so every record in the file is eligible, which is what the owner said is
  * true today. If a real verification step is ever added, this is the one place
  * it is asked.
  *
@@ -271,7 +271,7 @@ export function planImportedPay(claims: readonly ImportedClaim[], held: readonly
 
 /**
  * A site as a sentence names it: "ItsYourTurn.com" reads as "ItsYourTurn".
- * John's own words for them, and the domain adds nothing a reader needs.
+ * The owner's own words for them, and the domain adds nothing a reader needs.
  */
 export function siteShortName(site: string): string {
   return site.replace(/\.com$/i, "");

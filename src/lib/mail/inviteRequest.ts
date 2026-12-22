@@ -15,7 +15,7 @@ export { inviteRequestMail };
  *
  * Reading is open and playing needs an invitation, and until now the only
  * person who could not start was somebody who arrived knowing nobody: /join
- * offered "I have an invite" and no way to ask. John, 2026-09-22: "Request an
+ * offered "I have an invite" and no way to ask. The owner, 2026-09-22: "Request an
  * invite sends me an email using the email service." So it does — to
  * `CONTACT_ADDRESS`, which forwards to him, with Reply-To set to the visitor
  * so answering is pressing Reply.

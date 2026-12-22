@@ -114,7 +114,7 @@ export const WAY_UP_COPY = {
 } as const;
 
 /**
- * Finishing a size, in place of locks (John, 2026-10-02: "I like the small levels being all playable I think but encouraging
+ * Finishing a size, in place of locks (the owner, 2026-10-02: "I like the small levels being all playable I think but encouraging
  * people to finish them all"): every level is open, a size shows how many of its levels are solved, and a size that is whole
  * is marked and cheered, in a line and never a window.
  */
@@ -142,7 +142,7 @@ export const MOVE_COPY = {
 
 /**
  * STONES, in the plain English of the glossary (`docs/plans/plain-english/GLOSSARY.md`): one word for the marble, "Stone", and "Stones left" for how many more
- * may be laid. John, who asked for them: "a helper to let you know that a given path is exhausted/useless/dead end... it has to be a carefully placed item that
+ * may be laid. The owner, who asked for them: "a helper to let you know that a given path is exhausted/useless/dead end... it has to be a carefully placed item that
  * you must lay adjacent to your existing path." So the words say where one goes (beside the line), and that it is a helper and not a pen.
  */
 export const STONE_COPY = {

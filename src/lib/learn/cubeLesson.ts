@@ -40,7 +40,7 @@ export function lessonTurnsTo(lesson: CubeLesson, position: number): CubeMove[] 
  * The paces a lesson plays at. `gap` is how long a turn is stood on before the
  * next is made, and `turn` how long a quarter turn takes to show (Kyuubu's
  * `turnMs`), so a half turn takes longer and a whole move can be followed.
- * Normal is about one move a second, as John asked.
+ * Normal is about one move a second, as the owner asked.
  */
 export const LESSON_SPEEDS = {
   slow: { gap: 1800, turn: 650 },

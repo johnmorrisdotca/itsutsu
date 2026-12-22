@@ -20,7 +20,7 @@
  * `surface-light`. A letter tile, a puzzle's white writing paper and a tile
  * of a fixed pale colour stay pale at night, so the ink written on them must
  * stay dark — and `text-ink` alone turned ivory, which on a white tile is
- * nothing at all (John, 2026-09-28, of Kumimoji in dark mode: "The tiles
+ * nothing at all (the owner, 2026-09-28, of Kumimoji in dark mode: "The tiles
  * seem to be all clear! BUG: MAJOR"). The class re-declares this block's
  * values on the surface, and the dark block below is written for `:root`
  * alone, so everything drawn on the surface — its letter, its rim, a chosen
@@ -245,7 +245,7 @@ body {
 /*
  * WHAT A DRAG OR A SELECT ALL MAY PICK UP, AND WHAT IT MAY NOT.
  *
- * John, 2026-09-28, with Kumimoji's play page painted blue by a drag — the
+ * The owner, 2026-09-28, with Kumimoji's play page painted blue by a drag — the
  * tray's heading, "37 in the bag", the board-style chips, Draw, Trade and the
  * letters on the tiles all selected as text: "Buttons and labels should
  * usually not be selectable - there are times when stuff should be
@@ -465,7 +465,7 @@ html[data-bare="true"] [data-strippable] [data-bare-keep] {
 /*
  * And the board, centred and as big as the screen allows: the whole of it in
  * view without scrolling, with room above for whose turn it is and below for
- * the move being made. John: "just the board means the board should be
+ * the move being made. The owner: "just the board means the board should be
  * centered and almost all you see."
  */
 html[data-bare="true"] [data-strippable] [data-bare-board] {
@@ -474,7 +474,7 @@ html[data-bare="true"] [data-strippable] [data-bare-board] {
 }
 
 /*
- * AND IT IS A MODAL. John, 2026-09-25, on a finished game read as just the
+ * AND IT IS A MODAL. The owner, 2026-09-25, on a finished game read as just the
  * board: "a board that is still very busy… We don't need the header and
  * applause and chat… Maybe a nice simple scrubber with controls at the bottom
  * in this modal mode. and ESC key should take us out. Should look like we're
@@ -525,7 +525,7 @@ html[data-bare="true"] [data-strippable] [data-scale-stack][data-bare-board] {
  * A PLAY IS ONE COLUMN IN THE MODAL. A party table lays its side matter beside
  * the board on a desk, Superghost its players beside the word; just the board
  * hides that side matter, and the column it stood in was left as a dead half
- * of the modal. John, 2026-09-29: "notice in Modal mode it also doesn't even
+ * of the modal. The owner, 2026-09-29: "notice in Modal mode it also doesn't even
  * make sense to have the empty space." So whatever holds the board's column
  * (`data-bare-board`) is one column there, and the modal is as wide as its
  * board.
@@ -608,7 +608,7 @@ html[data-bare="true"] [data-strippable] [data-testid="review-banner"][data-revi
 /*
  * The room above is the header line and the window's padding; below it, a
  * finished puzzle's scrubber and its note. 11rem left none for them, so a
- * square board on a desk ran past the window's foot — John, 2026-09-29, on a
+ * square board on a desk ran past the window's foot — the owner, 2026-09-29, on a
  * finished Solitaire: "is so big we see scrollbars in desktop". The window
  * is as narrow as the board it holds, as a played game's review is.
  */
@@ -628,7 +628,7 @@ html[data-bare="true"] [data-strippable] [data-testid="review-banner"][data-revi
 }
 
 /*
- * A PLAYED GAME'S REVIEW, OPENED ON ITS OWN, IS THE MINIMUM. John, 2026-09-26,
+ * A PLAYED GAME'S REVIEW, OPENED ON ITS OWN, IS THE MINIMUM. The owner, 2026-09-26,
  * on a phone: "The full screen view should not have so much stuff on it. We
  * don't need the move list below, just the scrubber is OK. Remember, it's a
  * minimum view. It should also be centered." So in the window: the header
@@ -672,7 +672,7 @@ html[data-bare="true"] [data-strippable] [data-board-scale-chooser] {
 }
 
 /*
- * NOTHING IN THE MODAL SCROLLS ON A DESK. John, 2026-09-29, on a board opened
+ * NOTHING IN THE MODAL SCROLLS ON A DESK. The owner, 2026-09-29, on a board opened
  * on its own: "is so big we see scrollbars in desktop. It should probably be
  * slightly less." Under a board sat a puzzle's keys and scrubber, the practice
  * board's whose turn and its presses, Block Five's tray, a Mexican Train hand
@@ -861,7 +861,7 @@ html[data-bare="true"] [data-strippable] [data-board-column] {
 }
 
 /*
- * A BOARD AT LARGE OR FULL (`BoardScale`). John, 2026-09-28: "Desktop should
+ * A BOARD AT LARGE OR FULL (`BoardScale`). The owner, 2026-09-28: "Desktop should
  * get the offer to have multiple sizes... giving the user more real estate.
  * and hopefully make the boxes bigger too."
  *
@@ -1149,7 +1149,7 @@ html[data-bare="true"] [data-strippable] [data-board-column] {
 
 /*
  * A TABLE ROW'S OWN BUTTONS (Play, ★, ⋯) FLOAT OVER ITS RIGHT END, AND COME UP
- * WHEN THE ROW IS HOVERED OR TAPPED. John, 2026-09-29, on /players: "We should
+ * WHEN THE ROW IS HOVERED OR TAPPED. The owner, 2026-09-29, on /players: "We should
  * only show these buttons on Hover… and it should float over the space, not
  * take up the space/column" — and then, of a phone: "touch should bring up the
  * options". The actions cell (`recordTrailing.tsx`) is no wider than nothing on

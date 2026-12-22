@@ -21,7 +21,7 @@ import { currentTestModeReader } from "@/lib/testMode/testMode";
  * table the members list, the computer players, a member's own record and
  * every per-game ladder use. This page used to put the rating second and the
  * counts after it; the members list put the counts first and the rating
- * seventh. Both were reasonable and the pair of them was the thing John was
+ * seventh. Both were reasonable and the pair of them was the thing the owner was
  * looking at.
  *
  * WHICH FIVE OF THE TEN HEADINGS SORT is `LADDER_SORT_SPEC`'s decision, and it

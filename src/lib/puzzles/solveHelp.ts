@@ -4,7 +4,7 @@ import { DEFAULT_LOCALE, type PhraseKey } from "../i18n/i18n.constants";
 /**
  * HOW A SOLVE WAS HELPED, and what that costs it. One column on the solve
  * (`PuzzleSolve.helped`), read the same way by everything that counts, scores
- * or ranks solves. John, 2026-09-26, of a Cheat button that draws one line:
+ * or ranks solves. The owner, 2026-09-26, of a Cheat button that draws one line:
  * "Then maybe that is OK" — a helped solve is still a solve; it simply is not
  * the same achievement as one made unaided.
  *

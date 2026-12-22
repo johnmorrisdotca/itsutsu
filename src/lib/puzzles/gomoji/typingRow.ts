@@ -1,6 +1,6 @@
 /**
  * THE ROW BEING TYPED, before Enter: a place for each letter and the one that
- * is waiting. John, 2026-09-25: "click a letter and replace with keyboard
+ * is waiting. The owner, 2026-09-25: "click a letter and replace with keyboard
  * selection if they haven't submitted yet… select the letter and delete keys
  * can clear it… spacebars would clear it too… the concept of focus, so that
  * we know we're on the first letter, or on the 3rd letter".

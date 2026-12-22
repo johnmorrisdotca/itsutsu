@@ -14,7 +14,7 @@ import { PlayedMoves } from "@/components/history/PlayedMoves";
  *
  * No scrubber here — this board is live and shows the position as it stands —
  * so the list is a record rather than a way to move about. It was missing
- * entirely: a match showed a board and a move count, and John asked twice
+ * entirely: a match showed a board and a move count, and the owner asked twice
  * where the moves had gone. Lifted out of `SharedGame.tsx` at the file-size
  * gate.
  */

@@ -140,7 +140,7 @@ export function openingDay(added: Readonly<Record<string, string>>): string | nu
 }
 
 /**
- * THE GAMES THAT ARRIVED, ONE LINE A DAY. John, 2026-09-26: "one message per
+ * THE GAMES THAT ARRIVED, ONE LINE A DAY. The owner, 2026-09-26: "one message per
  * day for games... so sometimes we announce multi games per day in one
  * message."
  *

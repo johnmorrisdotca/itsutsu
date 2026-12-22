@@ -20,7 +20,7 @@ import { join } from "node:path";
  * It happened the day it was written about. AGENTS.md already says "when a
  * merge brings in a file that something else is DERIVED from, re-run the
  * derivation rather than reading the diff", with `pnpm art:thumbs` as the
- * example; the star was refitted, the pictures were not re-taken, and John saw
+ * example; the star was refitted, the pictures were not re-taken, and the owner saw
  * the old board on the games page: "You didn't update all the boards that were
  * adjusted? Chinese Checkers preview board looks bad."
  *

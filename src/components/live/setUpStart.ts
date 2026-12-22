@@ -13,7 +13,7 @@ import type { SetUpAgain, SetUpFork, SetUpOpponent } from "./setUp.types";
  * A REMATCH IS ONLY A REMATCH WHILE IT IS UNCHANGED. The creation route takes
  * everything about a rematch from the game being repeated and nothing from the
  * request, deliberately: "anything the caller could send instead would be a way
- * of it quietly not being one." That is right, and it is also exactly what John
+ * of it quietly not being one." That is right, and it is also exactly what the owner
  * asked to be able to do — "I want to definitely play Bob at Reversi, but I want
  * to try that variant, and change some rules."
  *

@@ -26,7 +26,7 @@ import {
  * badge asks for used to bring back EVERY game the member had ever sat in.
  * 0.169.3 put the member's retention window into the query, which fixed it for
  * everybody who has chosen a window — and left the DEFAULT, "keep finished games
- * for ever", reading the lot, because there is no date to bound it with. John's
+ * for ever", reading the lot, because there is no date to bound it with. The owner's
  * own account holds 571 finished games on the development database.
  *
  * So the finished group pages, and nothing else here does. See `myGames.ts` for

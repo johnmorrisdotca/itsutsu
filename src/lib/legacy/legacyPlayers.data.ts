@@ -231,7 +231,7 @@ export const LEGACY_PLAYERS: LegacyPlayer[] = [
     kind: "elsewhere",
     /*
      * Staged for removal at the site owner's request, 2026-09-09. He found
-     * two John Morris pages on his own site and asked for one of them gone.
+     * two pages for the owner on his own site and asked for one of them gone.
      *
      * Folded rather than deleted, deliberately and for now: this row is 127
      * lines of hand-transcribed record from ItsYourTurn and GoldToken, 2001
@@ -402,7 +402,7 @@ export function findLinkedLegacies(liveKey: string): LegacyPlayer[] {
  *
  * There are two ways, and a list that knows only one of them tells half the
  * truth. An "elsewhere" record is the earlier chapter of somebody who is here
- * now, and points at them by `linkedKey` — that is John. A "remembered" or
+ * now, and points at them by `linkedKey` — that is the owner. A "remembered" or
  * "honorary" record IS the person: it carries their name itself, and the
  * member row beside it exists so that the site can list them at all — that is
  * Chibi and Kyokosan.

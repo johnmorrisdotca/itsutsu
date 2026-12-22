@@ -15,7 +15,7 @@ export const BUTTON_BASE =
  * A CONTROL A CHILD TAPS ON AN IPAD, which the ordinary button is not.
  *
  * `BUTTON_BASE` is a mouse-sized control: 1.5 units of vertical padding on
- * 14px text comes out around thirty pixels tall. John has said twice that the
+ * 14px text comes out around thirty pixels tall. The owner has said twice that the
  * buttons on the four-words screens are too small, and that screen is the one
  * his twelve-year-old uses — dozens of taps to find four words and her own
  * name, on glass, with a fingertip. Forty-eight pixels is the size a fingertip
@@ -33,7 +33,7 @@ export const BUTTON_TAP =
 /*
  * THE ONE ACTION A SCREEN EXISTS FOR, on a phone.
  *
- * John, 2026-09-21, walking the way into a game: "in mobile, the buttons are
+ * The owner, 2026-09-21, walking the way into a game: "in mobile, the buttons are
  * small, targets are hard to hit. probably full width buttons make more sense
  * in many of the mobile situations." Begin and Continue are the press the
  * whole screen is asking for, and on a 390-pixel phone they were a
@@ -73,7 +73,7 @@ export const PLAY_SURFACE = "play-surface";
 export const SELECTABLE = "select-text";
 
 /*
- * ROOM THAT DOES NOT DEPEND ON THE LANGUAGE. John, on a game's goal panel and
+ * ROOM THAT DOES NOT DEPEND ON THE LANGUAGE. The owner, on a game's goal panel and
  * controls moving when English became Japanese: the words change width, the
  * board and the presses must not. The set-up screen's `PICK_TILE` is the model,
  * and `e2e/language-steady.spec.ts` is what holds it.
@@ -101,7 +101,7 @@ export const BUTTON_STRONG =
 
 /*
  * THE BIG PLAY BUTTON: under a game's picture (`PlayButton`) and the two on a
- * puzzle's set-up, one size everywhere (John, 2026-09-25: "if we make changes
+ * puzzle's set-up, one size everywhere (the owner, 2026-09-25: "if we make changes
  * in one place, change it everywhere"). The whole class rather than
  * `BUTTON_BASE` plus sizes, because the base's own padding, text size and
  * `sm:min-h-0` would win by stylesheet order and shrink it back at a desk.
@@ -118,7 +118,7 @@ export const PLAY_BUTTON =
 /*
  * FORTY-FOUR PIXELS ON A PHONE, AND NOT A PIXEL MORE AT A DESK.
  *
- * John, 2026-09-21: "in mobile, the buttons are small, targets are hard to
+ * The owner, 2026-09-21: "in mobile, the buttons are small, targets are hard to
  * hit." Measured at 390×844 before this: every button on the site stood 30
  * pixels, every select 30, every text box 34 — and /players carried
  * forty-nine of those buttons in its table rows, which is where somebody
@@ -161,7 +161,7 @@ export const PANEL_LINK_CLASS = `${PANEL_CLASS} transition-colors hover:border-r
 /*
  * A CARD IS A TARGET, NOT A LABEL WITH A TARGET IN IT.
  *
- * John, on the family cards: "Mousing over a game should show us a button to
+ * The owner, on the family cards: "Mousing over a game should show us a button to
  * click… right now we're forced to click the name." A bordered box with a
  * name, a kanji and a tagline reads as one object, and an object that only
  * answers on a few words of text is a card that looks like a target and is
@@ -226,7 +226,7 @@ export const STRETCHED_ROW = "group/card stretched-row";
 export const CARD_ARROW_CLASS = "card-arrow";
 
 /*
- * ONE PAGE SHAPE, ONE HEADING SCALE. John, 2026-09-24, with /players, /about,
+ * ONE PAGE SHAPE, ONE HEADING SCALE. The owner, 2026-09-24, with /players, /about,
  * /, /play and /games side by side: "each page has a different page... some
  * pages are in a box, others are not. Some headers are different sizes for
  * pages next to each other. This is HIGHLY INCONSISTENT." Measured that day,
@@ -312,7 +312,7 @@ export const ASKING = {
 /**
  * THE BOX A WIDE TABLE SITS IN, so the TABLE scrolls and the PAGE does not.
  *
- * John, 2026-09-21: "Make sure these boards, etc fit on a mobile device." The
+ * The owner, 2026-09-21: "Make sure these boards, etc fit on a mobile device." The
  * boards did, once the honeycomb was clipped; the tables did not. A table of
  * records has six or seven columns that cannot be narrowed below their words,
  * and on a 390-pixel phone /champions came out 570 pixels wide — the whole

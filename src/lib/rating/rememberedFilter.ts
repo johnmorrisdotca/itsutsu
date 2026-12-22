@@ -13,7 +13,7 @@ import { NO_FILTER, readDirectoryFilter, type DirectoryFilter, type DirectoryWho
  * WHO IS KEPT. THE TWO SWITCHES ARE NOT.
  * ─────────────────────────────────────────────────────────────────────────
  *
- * All three answers were kept until 0.187.3, when John opened /players signed
+ * All three answers were kept until 0.187.3, when the owner opened /players signed
  * in as himself and read "0 of 11 listed" over empty headings: "no player
  * standings". "Settled ratings" and "Seen lately" had been pressed on some
  * earlier visit and a bare address reopened both. Nothing on the page was

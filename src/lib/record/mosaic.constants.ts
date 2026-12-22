@@ -23,7 +23,7 @@ export type MosaicPick = (typeof MOSAIC_PICKS)[keyof typeof MOSAIC_PICKS];
 export const MOSAIC_MOST_TILES = 120;
 
 /**
- * The two shapes a picture is made in. John, 2026-09-25: "we should have a
+ * The two shapes a picture is made in. The owner, 2026-09-25: "we should have a
  * mobile vertical view and a horizontal desktop view... two shapes... a 1080P
  * shape and a vertical iPhone popular format shape." Fixed sizes rather than
  * the reader's own screen, so a picture made on one device is the same picture

@@ -55,7 +55,7 @@ export async function legacyInviteMemberId(token: string): Promise<string> {
 /**
  * The member a redeemed invite code makes: an account with no address.
  *
- * WHAT JOHN CHOSE — "give them a full account". Redeeming a code used to let a
+ * WHAT THE OWNER CHOSE — "give them a full account". Redeeming a code used to let a
  * browser in and nothing more, so everybody he invited could post a seat and sit
  * at one, and could not challenge anybody, play a computer player, keep a buddy,
  * ignore anybody, leave a mark or keep a board. Now the code makes a member, and

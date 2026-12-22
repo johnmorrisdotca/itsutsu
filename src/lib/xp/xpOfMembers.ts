@@ -8,7 +8,7 @@ import { xpForBadge, type XpTotals } from "./xpScope";
 /**
  * THE XP TOTAL FOR A PAGE OF RATING ROWS, IN ONE READ.
  *
- * John's rule for the stats tables was that every one of them shows XP, and it
+ * The owner's rule for the stats tables was that every one of them shows XP, and it
  * came with a "why": *"why are some pages now showing it???"* The tables that
  * did not were the ones built from RATING rows — the site ladder is `Player`
  * rows and a game's standings are `PlayerVariantRating` rows, both keyed by the

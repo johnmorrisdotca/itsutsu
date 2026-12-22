@@ -54,7 +54,7 @@ export async function POST(request: Request, ctx: RouteContext<"/api/games/[id]/
      *
      * That last one was missing, and it was the whole bug. A member who was
      * challenged into a game never opens a seat LINK, so they never get a seat
-     * cookie — and this button sends no token. John's twelve-year-old daughter
+     * cookie — and this button sends no token. The owner's twelve-year-old daughter
      * pressed Resign, confirmed it, and nothing happened: the server answered
      * 403 and the page said nothing. She could move, because the board is
      * handed its token; she could not leave.

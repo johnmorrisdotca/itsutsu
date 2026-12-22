@@ -27,7 +27,7 @@ import { weave } from "@/lib/i18n/weave";
  * THE SAME TABLE AS EVERY OTHER RECORD ON THE SITE, which is what changed
  * here. This was a list of bordered cards reading "9 played · 0W 9L 0D · 0.0%
  * · 1466" — the same five facts as the ladder beside it, in a line of text
- * instead of columns, with no headings at all. John: "Computer Players is
+ * instead of columns, with no headings at all. The owner: "Computer Players is
  * where it's really messed up ... not consistent." A reader comparing Kyu with
  * Dan had to read two sentences and take them apart; now they read down a
  * column, exactly as they do everywhere else.
@@ -148,7 +148,7 @@ export async function ComputerPlayers({ entries }: { entries: DirectoryEntry[] }
        * program stands where its total puts it, Level 1 at nought like anyone:
        * this table used to draw a dash and no badge for every program, on a
        * reading of "Everyone is level 1 if 0xp." as "everyone who is a person",
-       * and John has since said the opposite — "i still don't see Levels for
+       * and the owner has since said the opposite — "i still don't see Levels for
        * all equally and bots don't have XP". A program earns from its games
        * under the same rules as a person, and the split of what only a person
        * can earn is XP_PEOPLE_ONLY, stated in the catalogue.

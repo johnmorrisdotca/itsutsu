@@ -5,7 +5,7 @@ import type { Asking } from "@/components/ui/ui.types";
  * Holding the advance while a question is on the screen.
  *
  * `useAdvanceToNextGame` carries a player to their next waiting game the moment
- * a move ends their turn — John asked for it: "you play your move, then the
+ * a move ends their turn — the owner asked for it: "you play your move, then the
  * next game opens up". It happens a moment AFTER the move, because it is a
  * POST, a redraw and then a read of the queue, which on a CI trace was about
  * three hundred milliseconds. Somebody who plays a stone and reaches straight

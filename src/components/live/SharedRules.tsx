@@ -23,7 +23,7 @@ import { describeHeadStart } from "@/lib/gomoku/headStartWords";
 /**
  * THE RULES BESIDE A BOARD: A STATEMENT, FOLDED SMALL.
  *
- * John, in the same breath as asking for the doorstep: "We do not want to see
+ * The owner, in the same breath as asking for the doorstep: "We do not want to see
  * that Game board with all the settings on the side… the board means we're
  * playing!!!!"
  *

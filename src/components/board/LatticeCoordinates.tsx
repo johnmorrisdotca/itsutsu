@@ -7,7 +7,7 @@ import { borderTiles } from "./latticeBorder";
  * THE COORDINATES OF A LATTICE BOARD, ON ITS BORDER TILES, IN THE SAME TYPE AS
  * EVERY OTHER BOARD'S.
  *
- * John, 2026-09-22: "my point about the font and colour and size stands where
+ * The owner, 2026-09-22: "my point about the font and colour and size stands where
  * it should be the same small size that you see on the edge of any of the
  * regular boards and this makes it subtle and doesn't stand out."
  *
@@ -25,7 +25,7 @@ import { borderTiles } from "./latticeBorder";
  *
  * AND NEVER TALLER THAN THE ROW IT SITS ON. 0.65rem is 10.4px; on Hex at 19
  * the rows are 8.8px apart on a phone-sized board, so the labels ran into each
- * other. John, 2026-09-22: "19x19 hex board is so small the text is too big".
+ * other. The owner, 2026-09-22: "19x19 hex board is so small the text is too big".
  *
  * The ceiling is the row spacing, not a smaller fixed size, because the board
  * is responsive: the same label sits on an 8.8px row at 330px wide and a

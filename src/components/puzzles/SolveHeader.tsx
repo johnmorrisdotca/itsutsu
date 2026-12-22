@@ -88,7 +88,7 @@ export function SolveHeader({
       {help}
       </div>
       {/*
-        THE CLOCK ON THE LEFT, PAUSE ON THE RIGHT, and Pause always there. John,
+        THE CLOCK ON THE LEFT, PAUSE ON THE RIGHT, and Pause always there. The owner,
         2026-09-25: "Pause button and clock should swap, since button has fixed
         size, and time doesn't." The button is one width for both words and is
         drawn from the start, switched off until the clock runs, so nothing

@@ -13,7 +13,7 @@ import type { DrawReason, GameResultFacts, ResultReason, ResultScore } from "./g
 /**
  * HOW A FINISHED GAME CAME OUT, AND WHY, as facts rather than words.
  *
- * John, looking at a finished Mini Reversi board with nothing on it saying who
+ * The owner, looking at a finished Mini Reversi board with nothing on it saying who
  * won: "the board sometimes it's not that obvious... like if there were no more
  * moves and you won". So the result card says it, and this decides what it says.
  *

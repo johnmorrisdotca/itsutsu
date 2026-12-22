@@ -5,7 +5,7 @@ import { RECORD_SCOPES, RECORD_SCOPE_LIST, type RecordScope } from "@/lib/rating
 /**
  * HOW MUCH EXPERIENCE A TOTAL COUNTS: EVERYWHERE, OR ITSUTSU ONLY.
  *
- * John, 2026-09-14: people imported from other sites "should get that XP! but of
+ * The owner, 2026-09-14: people imported from other sites "should get that XP! but of
  * course, we will show filters, that show worldwide XP with a justification that
  * they have put in their time or mileage on other sites) and the Itsutsu only XP
  * as well".
@@ -63,7 +63,7 @@ export function xpTotalIn(member: XpTotals, scope: RecordScope): number {
  * EVERYWHERE, because the players page counts a record everywhere by default and
  * a badge that ignored another site's credit would contradict the record beside
  * it. The XP board and the rungs, which exist to rank by experience, offer the
- * choice. FLAGGED FOR JOHN: changing this to Itsutsu only is this one line.
+ * choice. FLAGGED FOR THE OWNER: changing this to Itsutsu only is this one line.
  */
 export const XP_BADGE_SCOPE: RecordScope = RECORD_SCOPES.everywhere;
 

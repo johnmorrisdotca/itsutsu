@@ -23,7 +23,7 @@ import { BOT_NAME_COUNTRIES } from "@/lib/bots/botNames";
  * badged as robots, among the people — and they are a different kind of row to
  * an operator: there is nothing to shut, no name to take off, nobody to write
  * to. What an operator wants of one is whether it is being played and whether
- * it is winning, which is four facts the members list does not carry. John:
+ * it is winning, which is four facts the members list does not carry. The owner:
  * "A Bots tab is good to split up Members from Bots."
  *
  * THE KEPT RECORDS ARE NOT HERE, and that is a decision rather than an
@@ -31,7 +31,7 @@ import { BOT_NAME_COUNTRIES } from "@/lib/bots/botNames";
  * the operator is the person most likely to go looking. They are PEOPLE whose
  * record from before this site is kept: the controls on the Members list are
  * the ones you point at a person, two rows do not make a tab, and the badge
- * already tells them apart. The split John asked for is people from programs.
+ * already tells them apart. The split the owner asked for is people from programs.
  *
  * SERVER-RENDERED, AND ONLY WHEN THE TAB IS OPEN. A tab here is an address
  * (`/admin/bots`), so nothing on this page is fetched while the operator
@@ -159,7 +159,7 @@ export async function AdminBots() {
        * program stands where its total puts it, Level 1 at nought like anyone:
        * this table used to draw a dash and no badge for every program, on a
        * reading of "Everyone is level 1 if 0xp." as "everyone who is a person",
-       * and John has since said the opposite — "i still don't see Levels for
+       * and the owner has since said the opposite — "i still don't see Levels for
        * all equally and bots don't have XP". A program earns from its games
        * under the same rules as a person, and the split of what only a person
        * can earn is XP_PEOPLE_ONLY, stated in the catalogue.

@@ -20,7 +20,7 @@ import { fetchHereNow } from "@/lib/social/presence";
  * your own play — ItsYourTurn's Waiting Games, next to its My Games.
  *
  * It was the top of /games, under a one-line form that set a game up a second
- * way. John, 2026-09-24: "in Games there is a Post a Seat button which seems
+ * way. The owner, 2026-09-24: "in Games there is a Post a Seat button which seems
  * to do a lot of what New Game does… Games page has a FULL page of text before
  * you get down to the different families." New game is where a game is set up,
  * and /games is the library.

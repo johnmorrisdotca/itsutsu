@@ -102,7 +102,7 @@ export function applyRulesChange(current: RulesDraft, next: Partial<RulesDraft>)
    * at 8×8 to Gomoku left the size at 8: the header read "Gomoku 五目並べ ·
    * 8×8 Eight", the row showed 9, 13, 15 and 19, and NOT ONE of them had a
    * tick on it. A screen with no answer marked anywhere is the same fault
-   * John reported one layer down — the parts disagreeing about which game
+   * the owner reported one layer down — the parts disagreeing about which game
    * this is — and it was reachable before a family click could change the
    * game, just harder to walk into.
    *

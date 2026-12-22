@@ -41,7 +41,7 @@ import { awardCreatedGame, createdGameKind } from "@/lib/xp/xpSocial";
  *    one is an offer rather than a binding, whether the board is one screen,
  *    and what the game this one came out of carries.
  *  - `liveAsPlayed.ts` — the game as it will ACTUALLY be played, which is not
- *    always the one the request named. John's unwinnable board lives here.
+ *    always the one the request named. The owner's unwinnable board lives here.
  *  - `liveResponse.ts` — what the caller is told, including which seat keys the
  *    answer may hold, which is a security decision and not a formatting one.
  *

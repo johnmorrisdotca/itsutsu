@@ -106,7 +106,7 @@ export async function appendMove(
    * holds, the person running the page holds too. The real containment is
    * already in this codebase — `hasBotSeat` puts every game with a computer in
    * it into the computer POOL, so a rating won this way cannot touch where
-   * anybody stands among people. John, asked directly: "how the heck can a
+   * anybody stands among people. The owner, asked directly: "how the heck can a
    * regular person change the bot on their computer?? they cannot. that's a
    * hacker. we don't care about that."
    *

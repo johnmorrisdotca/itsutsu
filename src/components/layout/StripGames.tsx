@@ -33,7 +33,7 @@ export function StripGames({ memberId }: { memberId: string }) {
         TWO FACTS, EACH TRUE OF ONE THING: what is waiting on this reader, and
         how much they have going. It used to say only the first, so ten games on
         the other side read "Nothing waiting" — true, and read as "no games".
-        John: "seems like that would be 10 games waiting or in the queue".
+        The owner: "seems like that would be 10 games waiting or in the queue".
       */}
       {data === undefined ? null : going + moves + offers === 0 ? (
         <Link href="/play" className={ITEM} data-testid="strip-waiting">
@@ -70,7 +70,7 @@ export function StripGames({ memberId }: { memberId: string }) {
 }
 
 /**
- * THE READER'S IP, BESIDE THEIR XP. John, 2026-09-26: "We are showing XP in
+ * THE READER'S IP, BESIDE THEIR XP. The owner, 2026-09-26: "We are showing XP in
  * the header, but not showing IP." XP is taking part and IP is winning, so the
  * strip shows both, the same size, and IP leads to the board that ranks it.
  *

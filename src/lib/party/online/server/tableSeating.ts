@@ -28,7 +28,7 @@ export const SEATING_REFUSALS: Record<SeatingRefusal, RefusalPart> = {
  *  - neither is ignoring the other (`isIgnoring`);
  *  - each may reach the other (`mayReachMember`) — so a member under 13 sits
  *    only with people on their own buddy list, whichever of them arrives
- *    first. The stricter reading of `childRules.ts`, John 2026-09-24.
+ *    first. The stricter reading of `childRules.ts`, the owner 2026-09-24.
  *
  * At most six seats, so at most twenty small reads, and only when somebody is
  * seated — at Start, and when a link is opened — never on a poll.

@@ -10,7 +10,7 @@ import { SECTION_TITLE } from "@/components/ui/ui.constants";
 /**
  * THIS IS A PRACTICE BOARD, SAID ON THE BOARD ITSELF.
  *
- * John, 2026-09-21: "you need to know it's a practice, not a real match."
+ * The owner, 2026-09-21: "you need to know it's a practice, not a real match."
  *
  * The danger is exactly that it looks right. It is the same board, the same
  * stones and the same rules as a match — that is what makes it worth

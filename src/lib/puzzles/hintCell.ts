@@ -1,6 +1,6 @@
 /**
  * WHERE A HINT GOES: the cell a person could most nearly work out for
- * themselves. John, 2026-09-25: Hint is a real hint now — a correct cell — and
+ * themselves. The owner, 2026-09-25: Hint is a real hint now — a correct cell — and
  * Show is what marks the wrong ones.
  *
  * Of the cells not yet right (empty, or holding the wrong thing), the one with

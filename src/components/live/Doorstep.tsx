@@ -20,7 +20,7 @@ import type { RulesDraft } from "./rulesDraft";
 /**
  * THE DOORSTEP. The page between the set-up screen's Continue and the board.
  *
- * John, having asked for it more times than anybody should have to: "I still DO
+ * The owner, having asked for it more times than anybody should have to: "I still DO
  * NOT, after asking many times, see a secondary page, after pressing Start the
  * game… we go straight to the game rather than the Doorstep screen which
  * confirms settings. We do not want to see that Game board with all the settings
@@ -187,7 +187,7 @@ export function Doorstep({
 
       {/*
         THE BOARD THAT WAS CHOSEN, AS THE PICTURE THAT CHOSE IT — the big
-        numbered mark from the set-up block, larger, and its name. John: "since
+        numbered mark from the set-up block, larger, and its name. The owner: "since
         this is the last page before the game... perhaps we use new larger
         icons?" A picture, not a control: nothing on it can be pressed.
       */}

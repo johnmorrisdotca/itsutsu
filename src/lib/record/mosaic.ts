@@ -13,14 +13,14 @@ import { centredBaseline } from "@/lib/ui/svgText";
 
 /**
  * A GAME AS ONE PICTURE: every position it passed through, laid out in order
- * as tiles on one full-screen image. John, 2026-09-23: "a screenshot of every
+ * as tiles on one full-screen image. The owner, 2026-09-23: "a screenshot of every
  * move that was made until the end… the more moves there are the smaller the
  * tiles would become."
  *
  * PURE, AND THAT IS THE POINT. It takes positions and returns an SVG as a
  * string — no DOM, no canvas, no request — so the same code draws a player's
  * game in their own browser (`GameMosaic`, which turns the SVG into a PNG to
- * download) and a champion's game on John's machine for the offline gallery.
+ * download) and a champion's game on the owner's machine for the offline gallery.
  * Nothing about it ever runs on the site's servers.
  */
 
@@ -90,7 +90,7 @@ export function framesOf(timeline: readonly GameState[]): MosaicFrame[] {
  * - `ending`: the last ones, counted back from the end — the part of a long
  *   game where it was decided.
  * - `opening`: the first ones, from the empty board on — how the game was
- *   set up (John, 2026-09-26: "maybe we want to see opening moves").
+ *   set up (the owner, 2026-09-26: "maybe we want to see opening moves").
  */
 export function pickFrames<T>(frames: readonly T[], pick: MosaicPick, most: number): T[] {
   if (frames.length <= most || pick === MOSAIC_PICKS.every) return [...frames];
@@ -125,7 +125,7 @@ export function mosaicLayout(count: number, width: number, height: number): { co
 const FULL_GRID_SIDE = 0.85;
 
 /**
- * A FULL GRID, ENDING ON ITS LAST TILE. John, 2026-09-25: "can we not end the
+ * A FULL GRID, ENDING ON ITS LAST TILE. The owner, 2026-09-25: "can we not end the
  * screenshot at the final bottom right frame?" — a last row half empty read as
  * a picture that stopped. So `shown` is always `columns × rows`, at most
  * `count`, and the last position lands in the bottom right corner.
@@ -277,13 +277,13 @@ function wrapped(parts: readonly string[], wide: number, most: number): string[]
 }
 
 /**
- * THE BAR ACROSS THE TOP. John, 2026-09-25: "add a nice bar at the top of the
+ * THE BAR ACROSS THE TOP. The owner, 2026-09-25: "add a nice bar at the top of the
  * image with the title... ITSUTSU GAME VIEWER: and then the title... and a
  * date perhaps, and any other references or info. if we have a title there,
  * then we don't need the title in the bottom right." So the brand and the
  * game's name on one line, and under it everything else a caller knows —
  * the date, the event, the result, the source — on one or two lines. The
- * brand is the logo, not words typed in a font (John, 2026-09-26: "should be
+ * brand is the logo, not words typed in a font (the owner, 2026-09-26: "should be
  * using my Logo"): the kit's wordmark down the bar's left, the rest beside it.
  */
 export function titleBarSvg(title: MosaicTitle, width: number, height: number): string {

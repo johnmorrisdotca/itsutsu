@@ -12,7 +12,7 @@ import {
  * Which of somebody's playing the figures above are counting: ONE BOX,
  * "Include worldwide", ticked by default. Ticked counts the credit for games
  * played on other sites (the `everywhere` scope); unticked counts this site
- * only (`here`). John, 2026-09-26, on /players: "Bad design - we have tabs
+ * only (`here`). The owner, 2026-09-26, on /players: "Bad design - we have tabs
  * below tabs... seems like Everywhere / Itsutsu Only under Everyone should
  * just be a checkbox filter called 'Include Worldwide'." It was two tabs, which
  * read as a second choice of view under the first; it is a switch over the

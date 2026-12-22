@@ -22,7 +22,7 @@ import { ZONE_FROM, zoneSourceFrom, zoneStanding } from "@/lib/auth/zoneGuess";
  *
  * So all three states say themselves, and the two that are not the member's own
  * answer carry the one press that fixes them. **That is what makes a wrong guess
- * harmless**: Canada's guess is Toronto and John is in Vancouver, so the first
+ * harmless**: Canada's guess is Toronto and the owner is in Vancouver, so the first
  * person to read this will be reading the case it gets wrong.
  *
  * Whether it is a guess is READ from where the zone came from, which the member's

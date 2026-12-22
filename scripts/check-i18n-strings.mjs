@@ -2,7 +2,7 @@
 /**
  * ENGLISH TYPED OUTSIDE THE PHRASE TABLE.
  *
- * John, 2026-10-06: "we should make sure all apps are EN/JP support." Every
+ * The owner, 2026-10-06: "we should make sure all apps are EN/JP support." Every
  * word a member reads has to come from `PHRASES` (`src/lib/i18n/`) through a
  * `Speaker`, or from a table of copy per language that sits beside the data it
  * describes. This is what keeps that true: a new sentence typed straight into
@@ -253,7 +253,7 @@ export const ALLOWED_FILES = new Map([
   ["src/lib/party/gunjin/gunjin.copy.ts", "the English half of Gunjin's copy (name, tagline, origin, rules, board advice); the Japanese is party.ja.games.constants.ts, read through partyCopy.ts and held by partyCopyJa.coverage.test.ts"],
   ["src/lib/party/gunjin/gunjinFlag.ts", "the two seat names ('Ann', 'Ben') of the game the browser specs set up by hand (`flagWithinReach`), never drawn as the site's words"],
   ["src/lib/party/hitotsu/hitotsu.copy.ts", "the English half of Hitotsu's copy (name, tagline, origin, rules, board advice); the Japanese is party.ja.games.constants.ts, read through partyCopy.ts and held by partyCopyJa.coverage.test.ts"],
-  ["src/lib/party/mancala/mancala.constants.ts", "the names of Mancala's two rule sets, Kalah and Oware, which a reader of Japanese is shown in the same letters as the rules page writes them (a decision John is asked to review: katakana for both)"],
+  ["src/lib/party/mancala/mancala.constants.ts", "the names of Mancala's two rule sets, Kalah and Oware, which a reader of Japanese is shown in the same letters as the rules page writes them (a decision the owner is asked to review: katakana for both)"],
   ["src/lib/party/party.constants.ts", "the English half of the party games' copy (name, tagline, origin, rules, board advice) for Dots and Boxes, Superghost, Mancala, Tenka, Mexican Train, Yacht, Pachisi, Dice War and the race games; the Japanese is party.ja.games.constants.ts, read through partyCopy.ts and held by partyCopyJa.coverage.test.ts"],
   ["src/lib/party/partyTableWords.ts", "the English half of what every party game says of its table on its rules page (how a turn is made, the house rules, what the table has settled); the Japanese is party.ja.tableWords*.constants.ts, laid over it by partyRulesPage and held by partyCopyTables.coverage.test.ts"],
   ["src/lib/party/sugoroku/sugoroku.constants.ts", "the English half of the backgammon games' strength names and lines (`SUGOROKU_STRENGTH_NAMES`, `SUGOROKU_STRENGTH_LINES`); the Japanese is the `sugorokuStrengthNames` and `sugorokuStrengthLines` overlays in party.ja.tables.constants.ts, held by partyCopyTables.coverage.test.ts"],

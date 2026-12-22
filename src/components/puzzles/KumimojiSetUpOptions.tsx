@@ -20,7 +20,7 @@ const LENGTH_WORDS: Record<KumimojiLength, PhraseKey> = { short: "pkumi.length.s
  * Each is a row of chips, as every choice on the set-up screen is, and each
  * writes into the address the set-up already builds (`puzzleQuery`).
  *
- * PLAYERS, one to eight (John, 2026-09-28: "pass and play with up to eight
+ * PLAYERS, one to eight (the owner, 2026-09-28: "pass and play with up to eight
  * players… we have to have the number of players as an option"). One is the
  * solo game, as it always was. More pass one device round (`KumimojiParty`),
  * and a bag must deal every hand and a round of draws (`partyFits`): a length
@@ -157,7 +157,7 @@ export function KumimojiSetUpOptions({
         ))}
       </div>
       {/*
-        DIAGONALS, chosen here or not at all (John, 2026-09-28: "we could
+        DIAGONALS, chosen here or not at all (the owner, 2026-09-28: "we could
         allow people to play diagonally… An option at startup is the right
         choice"): every diagonal run of three or more tiles must be a word
         too (`judgeGrid`). Off by default, and part of the game, as the
@@ -180,7 +180,7 @@ export function KumimojiSetUpOptions({
         ))}
       </div>
       {/*
-        HELP, chosen here or not at all (John, 2026-09-28: "can only be
+        HELP, chosen here or not at all (the owner, 2026-09-28: "can only be
         turned on as an option before you start the game"): the puzzles'
         own hints switch, which a Kumimoji spends on arranging the hand
         into a word (`help.ts`).

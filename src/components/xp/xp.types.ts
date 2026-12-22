@@ -100,7 +100,7 @@ export type LevelNameProps = {
  * `xp` is optional because the absence and a nought are different facts —
  * `MemberLevel`'s own comment sets out all three answers and why one of them
  * draws nothing. A lookup that did not select the column hands `undefined`, and
- * that must not become a `0` on the way here: since John settled that nought is
+ * that must not become a `0` on the way here: since the owner settled that nought is
  * level 1, a defaulted `0` would print a real standing for somebody nobody
  * asked about.
  */

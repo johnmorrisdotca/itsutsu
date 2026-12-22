@@ -34,7 +34,7 @@ export const dynamic = "force-dynamic";
  * text — and they are three VIEWS now, chosen in the query, because how a list
  * is laid out is a filter and not an identity.
  *
- * AND IT IS ONLY THE LIBRARY. John, 2026-09-24: "Play, New Game and Games is
+ * AND IT IS ONLY THE LIBRARY. The owner, 2026-09-24: "Play, New Game and Games is
  * confusing... we have 3 different tabs to play games"; "in Games there is a
  * Post a Seat button which seems to do a lot of what New Game does… Games page
  * has a FULL page of text before you get down to the different families."

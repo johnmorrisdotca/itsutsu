@@ -5,7 +5,7 @@ import { useEffect, useRef, type ReactNode } from "react";
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
 
 /**
- * A WALLPAPER AT THE SIZE OF THE SCREEN. John, 2026-10-02, on a solved Meikyuu
+ * A WALLPAPER AT THE SIZE OF THE SCREEN. The owner, 2026-10-02, on a solved Meikyuu
  * level's wallpaper window: "They should be able to see full screen the game
  * they played because it's a pretty image." The window beside it holds the
  * picture small, with its choices; this is the picture itself, edge to edge on

@@ -3,7 +3,7 @@ import type { PhraseKey } from "../i18n.constants";
 /**
  * Japanese the site already spoke.
  *
- * Every phrase here is a word that is **already on the site**, in John's own
+ * Every phrase here is a word that is **already on the site**, in the owner's own
  * voice, published and read long before any of this existed — the kanji
  * beside a heading, lifted verbatim to become the heading itself for a reader
  * of that script. None of it was translated by anybody. Nothing in this file

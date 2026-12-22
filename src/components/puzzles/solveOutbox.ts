@@ -4,7 +4,7 @@ import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { createKeptOutbox } from "@/lib/party/kept/keptOutbox";
 
 /**
- * A PUZZLE FINISHED WITH NO CONNECTION, handed in once there is one. John,
+ * A PUZZLE FINISHED WITH NO CONNECTION, handed in once there is one. The owner,
  * 2026-09-30: "some limited navigating off line including games creation and
  * completion."
  *

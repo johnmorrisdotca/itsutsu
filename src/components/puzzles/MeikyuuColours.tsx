@@ -69,7 +69,7 @@ function Row<T extends string>({ title, name, list, chosen, onChoose, paint }: {
  * wherever one is drawn (the set-up's preview, the play screen, a finished level and a
  * finished solve's page), and a window with the choices.
  *
- * John, 2026-10-02: "allow the user to change the colour for the border… the background
+ * The owner, 2026-10-02: "allow the user to change the colour for the border… the background
  * colour and even the colour of the maze. We have to be smart with colours that work
  * together and not make something that makes it very hard to see the thing, but it allows
  * kids and people to decorate their design even before and after playing."

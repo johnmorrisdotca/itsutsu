@@ -1,7 +1,7 @@
 /**
  * HOW BIG A BOARD IS DRAWN ON A WIDE SCREEN: Regular, Large or Full.
  *
- * John, 2026-09-28, with a 16×16 Number Place in a narrow column in the middle
+ * The owner, 2026-09-28, with a 16×16 Number Place in a narrow column in the middle
  * of a wide screen: "Desktop should get the offer to have multiple sizes...
  * like regular and full or large.. giving the user more real estate. and
  * hopefully make the boxes bigger too." Then, the same day: "Desktop sizing
@@ -20,7 +20,7 @@
  * Both bigger sizes are worked out from the window in the browser
  * (`boardScaleFit.ts`); what is kept is only which of the three was chosen.
  *
- * A WIDE BOARD HAS THE SAME THREE, LAID OUT WIDE. John, 2026-09-29, at
+ * A WIDE BOARD HAS THE SAME THREE, LAID OUT WIDE. The owner, 2026-09-29, at
  * Tenka on a desk: "some games on desktop should have full width/height
  * option. where once play starts the map/board can be wider/bigger… the game
  * has to be drawn up differently." A board wider than it is tall declares
@@ -56,7 +56,7 @@ export const BOARD_SCALE_LIST = [BOARD_SCALES.regular, BOARD_SCALES.large, BOARD
 export type BoardScale = (typeof BOARD_SCALE_LIST)[number];
 
 /**
- * KINDS OF SCREEN, EACH WITH A CHOICE OF ITS OWN. John: "must have memory when
+ * KINDS OF SCREEN, EACH WITH A CHOICE OF ITS OWN. The owner: "must have memory when
  * on similar devices" — so a laptop and a big monitor each keep their own
  * size, and every screen of the same kind on the account shares it.
  *
@@ -70,7 +70,7 @@ export type BoardScale = (typeof BOARD_SCALE_LIST)[number];
  * - desk, 1440–1919: a 15–16-inch laptop at 1440–1728, and a 24-inch
  *   monitor's browser not quite full screen;
  * - wide, 1920 and over: a full-HD or larger monitor with the browser open
- *   wide, where a Regular board is the narrow column John was looking at.
+ *   wide, where a Regular board is the narrow column the owner was looking at.
  *
  * Below 1024 there is no kind: a phone's or a tablet's board already fills
  * its screen, so nothing is offered and nothing is applied there.

@@ -6,7 +6,7 @@ import { BUTTON_BASE, BUTTON_QUIET, ROOM_FOR_A_WORD } from "@/components/ui/ui.c
 import type { Hinting } from "./useHints";
 
 /**
- * The Hint press, at the other end of the row from Check and Show (John:
+ * The Hint press, at the other end of the row from Check and Show (the owner:
  * "LHS Check, Show, RHS Hint"). A hint puts one right cell in (`cellHint`).
  * Always drawn; when hints were not chosen it is disabled and says where they
  * are chosen. When they were, it says how many are used from the start, as

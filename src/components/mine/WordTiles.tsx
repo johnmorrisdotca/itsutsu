@@ -10,7 +10,7 @@ import type { WordTilesProps } from "./words.types";
 /*
  * THE FOUR BOXES ARE THE HERO OF THE TAB, built like the screen a site shows
  * you a six-digit code on: big boxes, big type, the four of them filling the
- * width. John, with the old screen in front of him: "these are just regular
+ * width. The owner, with the old screen in front of him: "these are just regular
  * site boxes that look like buttons. It has to be prominent buttons like you
  * see in a website that is showing you a 6-digit password ... Big font."
  *

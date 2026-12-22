@@ -78,7 +78,7 @@ export function boardGamesOf(family: GameFamily): RuleVariant[] {
 /**
  * THE MOST GAMES ONE SHELF SHOWS, its own and its guests together.
  *
- * John, 2026-09-22: "I want to have MAX 8 items per family". A shelf longer
+ * The owner, 2026-09-22: "I want to have MAX 8 items per family". A shelf longer
  * than that is a third line of games on the set-up screen, and a list rather
  * than a choice. A game added to a full family, or a guest listed on one, fails
  * `variants.coverage.test.ts` — so the question "what could be merged or taken
@@ -89,7 +89,7 @@ export const FAMILY_MOST_GAMES = 8;
 /**
  * THE FAMILIES THAT WERE FOLDED INTO OTHERS, and the one they went to.
  *
- * Three shelves became one each on 2026-09-22, on John's reading of the set-up
+ * Three shelves became one each on 2026-09-22, on the owner's reading of the set-up
  * screen: "Less categories… merge Pieces/Twists with Strange Boards as one
  * family… Territory/Connections (for Go and Hex) could be same family as
  * well… Flips and Captures are kind of the same concept."
@@ -106,7 +106,7 @@ export const FAMILY_MOST_GAMES = 8;
  * (a family page is `/games/<slug>/family`, keyed by the GAME), so nothing a
  * reader could have bookmarked breaks. Only the ledger remembers these. (The
  * one exception, `/games/dominoes`, a family page of its own for two days, was
- * left to 404 on John's no-redirects rule; see the Tiles row in
+ * left to 404 on the owner's no-redirects rule; see the Tiles row in
  * `families.data.ts`.)
  *
  * Nothing is removed from here once it is in it. A key retired today has rows
@@ -121,7 +121,7 @@ export const FAMILY_ABSORBED: Record<string, string> = {
   races: "territory",
   /* 2026-10-01: the three shelves of games played with tiles, one game each
      (Mahjong 2026-09-29, Dominoes the same day, Cubes 2026-09-30), became Tiles,
-     and Tiles was dissolved the same day (John's regroup): Mahjong Solitaire and
+     and Tiles was dissolved the same day (the owner's regroup): Mahjong Solitaire and
      the cube went to Logic puzzles, Mexican Train to Party games. Kept as one step
      each, never tiles-then-logic. Dominoes holds a party game that is never
      recorded, so only Mahjong's, Cubes' and Tiles' keys can be in the ledger. */

@@ -4,7 +4,7 @@ import type { VariantCopy } from "../../gomoku/variants.constants";
 import type { SugorokuKind } from "./sugoroku.constants";
 
 /**
- * THE BACKGAMMON GAMES, 2026-10-01. John's late father played thousands of
+ * THE BACKGAMMON GAMES, 2026-10-01. The owner's late father played thousands of
  * games of them on two play-by-mail sites, and his kept record is on this site
  * (the Honors roll): every backgammon name in it said there was no game here.
  * They are played by Sugoroku (`@johnmorrisdotca/sugoroku`), the package made

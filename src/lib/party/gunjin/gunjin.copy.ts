@@ -2,7 +2,7 @@
 import type { VariantCopy } from "../../gomoku/variants.constants";
 
 /**
- * GUNJIN 軍人, hidden-rank military board games for two, 2026-10-05. John:
+ * GUNJIN 軍人, hidden-rank military board games for two, 2026-10-05. The owner:
  * "The Stratego games should be pass and play, right? unless with a computer."
  *
  * The games are old and nobody's: the Japanese army chess it is named for, the

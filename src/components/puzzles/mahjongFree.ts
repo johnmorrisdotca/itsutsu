@@ -55,7 +55,7 @@ export const writeMahjongFree = free.write;
 
 /**
  * FIND: pointing at or choosing a tile lights every tile that matches it.
- * John, 2026-10-01: "Add Find mode... when on, anything you highlight/select
+ * The owner, 2026-10-01: "Add Find mode... when on, anything you highlight/select
  * will help find and highlight (in a slightly different colour right?) the
  * matching pair, if valid." Off unless turned on, since it gives away what
  * the game asks a player to look for.

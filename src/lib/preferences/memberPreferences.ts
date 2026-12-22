@@ -16,7 +16,7 @@ import type { PreferencePatch, Preferences } from "./preferences.types";
  * them for a store whose whole contents fit in a sentence. And the column is
  * read by riding the signed-in member's row — the read every server-rendered
  * page already makes to say who is here, kept for the rest of the request — so a
- * page that asks for a preference pays nothing it was not paying. John's rule,
+ * page that asks for a preference pays nothing it was not paying. The owner's rule,
  * now a rule rather than a preference: nothing here adds a query to a page that
  * did not have one.
  *

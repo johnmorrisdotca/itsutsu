@@ -53,7 +53,7 @@ export const TABLE_SQUARE = "absolute flex items-center justify-center outline-n
 
 /**
  * THE BOARD UNDER THE TILES, ruled to the edge of the box at every pan and
- * zoom. John, 2026-09-26, on a table zoomed out past the tiles: "we want the
+ * zoom. The owner, 2026-09-26, on a table zoomed out past the tiles: "we want the
  * board to grow… we shouldn't see the white part in the background." So the
  * board's colour is the whole box, and its lines are one layer over it,
  * repeated a tile apart and moved with the view (`tableRuling`).
@@ -87,7 +87,7 @@ export const PARTY_TRAY_ROOM = "pb-64 sm:pb-0";
 /**
  * THE PASS LAYER between two turns: a graded, see-through band over the
  * lower part of the table being looked at, carrying who to pass to and their
- * press. John, 2026-09-28: "we don't actually have to block out the user's
+ * press. The owner, 2026-09-28: "we don't actually have to block out the user's
  * board. We would just put it in the background, probably slightly opaque,
  * graded… but it's still visible." Nothing in the game is secret; it marks
  * that the device has changed hands.

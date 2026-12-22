@@ -8,7 +8,7 @@ export { GO_BOARD_RIM } from "./Board.constants";
  * A board drawn on the LINES gets one for nothing. Its outermost rule runs
  * half a cell in from the edge, so wood shows all the way round it, and that
  * margin is what makes a go board read as a board with a frame rather than a
- * crop of one. It is the thing John pointed at: "Go board has a nice border
+ * crop of one. It is the thing the owner pointed at: "Go board has a nice border
  * around it".
  *
  * A board drawn in the SQUARES has none. The squares tile the whole surface

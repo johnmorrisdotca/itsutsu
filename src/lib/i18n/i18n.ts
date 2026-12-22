@@ -100,7 +100,7 @@ export function speaker(locale: Locale): Speaker {
    * LOCALE + JP, in one place.
    *
    * The kanji beside a heading is there to set two scripts against each
-   * other; John's rule is that it is the English half that switches and the
+   * other; the owner's rule is that it is the English half that switches and the
    * kanji that stays. That rule has an edge its own statement does not
    * mention, and it is not an exception so much as the rule read out loud:
    * when the reader's language is already written in that script, there is

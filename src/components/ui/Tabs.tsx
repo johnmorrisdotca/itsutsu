@@ -41,7 +41,7 @@ function TabName({ shown }: { shown: Paired }) {
  *
  * ON A PHONE THE STRIP WRAPS, so every tab is in view. It used to scroll
  * sideways, which hid the last tabs past the edge with nothing saying they
- * were there — John, 2026-09-25, at My games on a phone with Pass and play cut
+ * were there — the owner, 2026-09-25, at My games on a phone with Pass and play cut
  * in half and Puzzles gone: "you didn't think of MOBILE!!!" From the small
  * breakpoint up it is one row, as before.
  *

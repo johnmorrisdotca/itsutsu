@@ -22,7 +22,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * turn. The word list is loaded in this browser and judges the move here —
  * whether a letter finished a word, whether a word named is one — and that
  * verdict goes with the move: the server takes this browser's word for words
- * and checks the rest (`onlineWordGames.ts`, John 2026-09-29).
+ * and checks the rest (`onlineWordGames.ts`, the owner 2026-09-29).
  */
 export function GhostOnline({ game, canMove, onMove }: OnlineBoardProps<GhostGame, GhostTableMove>) {
   const say = useSpeaker();

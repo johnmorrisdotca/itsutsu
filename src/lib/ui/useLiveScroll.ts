@@ -15,7 +15,7 @@ import type { PagedEnvelope } from "@/lib/api/paging.types";
  * rather than built on the enhancement with a fallback bolted under it.
  *
  * NOTHING HERE RUNS ON A TIMER. A fetch happens when a reader scrolls near the
- * end of what they have, and at no other moment. John's objection to interval
+ * end of what they have, and at no other moment. The owner's objection to interval
  * polling is about what it costs — a page that asks every few seconds asks
  * whether anybody is reading it or not, on every open tab, for ever — and an
  * `IntersectionObserver` is the version of this that costs one request per page

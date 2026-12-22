@@ -40,7 +40,7 @@ export function generateStaticParams() {
  * Reached from the game rather than from an index of families, which is why it
  * is addressed under the game: "the family Renju is in" is a question about
  * Renju. A reader arrives at it having decided this particular game is not the
- * one — John's last errand, and the one that used to have nowhere at all to go
+ * one — the owner's last errand, and the one that used to have nowhere at all to go
  * — so what it owes them is the neighbours, in full, with enough of each to
  * choose by.
  *
@@ -98,7 +98,7 @@ export default async function GameFamilyPage({ params }: PageProps<"/games/[slug
 
       {/*
         THE FAMILY'S IP BOARD: who has won the most across all its games, this
-        month and all time. John, 2026-09-25: "EVERY game in every family is also
+        month and all time. The owner, 2026-09-25: "EVERY game in every family is also
         going to have a Leaderboard. So IP matters." The family's home games only,
         the way its counts and its XP are read (AGENTS.md, a family is a game's
         one HOME).

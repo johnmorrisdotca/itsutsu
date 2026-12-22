@@ -10,7 +10,7 @@ import "server-only";
  *
  * That is stated so plainly because this project has now been bitten twice by
  * the other thing. The record bug fixed in 0.132.0 orphaned five games and a
- * rating — John's daughter's — because a person's record was found by their
+ * rating — the owner's daughter's — because a person's record was found by their
  * NAME and she renamed herself. A member who sets a phrase keeps the same id,
  * the same games and the same ladder standing, because there is nothing in here
  * that could move any of them. If a future change finds itself creating a
@@ -56,7 +56,7 @@ export type SetPhraseOutcome =
  * module can be asked and cannot always answer.
  *
  * The seat picks by id. The list a person taps carries it (`seatPick.ts`), which
- * is what stops a claim ever having to guess which "John Morris" was meant.
+ * is what stops a claim ever having to guess which of two members of one name was meant.
  */
 export type PhraseClaimant = { memberId: string } | { name: string };
 
@@ -220,7 +220,7 @@ export async function phraseStatus(memberId: string): Promise<PhraseStatus | nul
  * is shaped the way it is. `Member.name` carries no unique constraint — only
  * `email` does — so "the member called X" is a question the database may not be
  * able to answer. A `findFirst` here answered it anyway, with whichever row came
- * back first, and that row is arbitrary: two members who both go by "John
+ * back first, and that row is arbitrary: two members who both go by "the owner
  * Morris" and the words of either one would have signed somebody in as the
  * other. There are no duplicate names on production today, so nothing was
  * broken; the development database has a pair, so nothing was preventing it
@@ -232,7 +232,7 @@ export async function phraseStatus(memberId: string): Promise<PhraseStatus | nul
  * enough to know there is more than one without reading the table.
  *
  * This guard is permanent, not a stopgap for a constraint that never came.
- * John decided the handle question by dissolving it: a person PICKS their name
+ * The owner decided the handle question by dissolving it: a person PICKS their name
  * from a list, and the pick carries the member id, so the seat never turns a
  * string into an account at all — see `claimantRow`. A display name stays
  * advice about how you appear, never an identifier, and two members may share
@@ -300,7 +300,7 @@ export type SeatPhraseOutcome =
  * Four words given at a seat: checked against the account if it has words, and
  * BOUND to it if it has none.
  *
- * THIS IS THE POINT OF THE FEATURE AND IT WAS THE HALF THAT WAS MISSING. John:
+ * THIS IS THE POINT OF THE FEATURE AND IT WAS THE HALF THAT WAS MISSING. The owner:
  * "We don't sign in. She is signed in. We are providing the words to be
  * associated with my account. That's the point." What shipped could only ever
  * verify words that already existed, which meant they had to be set from a
@@ -309,7 +309,7 @@ export type SeatPhraseOutcome =
  * stuck, which is exactly the case it was built for.
  *
  * So an account with no words yet takes the four it is given. **First words
- * win**, and the risk of that is one John has weighed and accepted in terms
+ * win**, and the risk of that is one the owner has weighed and accepted in terms
  * worth keeping: "the risk is low. all games are logged. you can claim a Lost
  * user as we can know when a user is lost... or the opponent can vouch for
  * them." The exposure is bounded by design — it can only ever happen ONCE per

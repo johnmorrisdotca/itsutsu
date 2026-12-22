@@ -15,7 +15,7 @@ export const WALLPAPER_BOARD = "[data-wallpaper-board]";
 
 /**
  * A FINISHED GAME'S BOARD AS A WALLPAPER, for every game that is not a board
- * game — a puzzle, a party table, a card game. John, 2026-09-29, on a finished
+ * game — a puzzle, a party table, a card game. The owner, 2026-09-29, on a finished
  * Solitaire: "where is the option to see the Desktop / Mobile image of the
  * game?"
  *

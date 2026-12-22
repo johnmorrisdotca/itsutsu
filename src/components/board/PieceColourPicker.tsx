@@ -3,7 +3,7 @@
 import { PIECE_COLOURS, PIECE_COLOUR_LIST, pieceFace, type PieceColour } from "@/lib/pieces/pieceColours";
 
 /**
- * THE COLOUR OF ONE PLAYER'S PIECES, CHOSEN BY LOOKING. John, 2026-09-29:
+ * THE COLOUR OF ONE PLAYER'S PIECES, CHOSEN BY LOOKING. The owner, 2026-09-29:
  * "just like we have the board colour selection we can have the marble
  * selection… we just do colours, nice colours, and no patterns." And, of the
  * board's picker: "Reserve the use of Circles for Marble colours."

@@ -7,7 +7,7 @@ import type { Point } from "@/lib/gomoku/gomoku.types";
  * HOW A RECORD'S MOVES ARE WRITTEN FOR READING, in the formats this site
  * already reads when a list is pasted (`readMoves.ts`).
  *
- * John, 2026-09-25: "currently we display in our format, 1 F5 / 2 G7 etc…
+ * The owner, 2026-09-25: "currently we display in our format, 1 F5 / 2 G7 etc…
  * IYT is 1. f6 g7 / 2. g6 h6… We should have a tertiary button that offers to
  * display in all the known formats we support, and save to memory. Call our
  * format name, then use generic format names for the others like IYT and GT if

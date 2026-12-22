@@ -110,7 +110,7 @@ export function HiddenStonesGrid({
 }
 
 /**
- * LINES, FROM EVERY STONE TO THE EDGE. John, 2026-09-26: "When toggled on, we
+ * LINES, FROM EVERY STONE TO THE EDGE. The owner, 2026-09-26: "When toggled on, we
  * show lasers (or lines) from each stone in all 4 directions, thus revealing
  * all the places where contact with other tiles will be made." Each line
  * starts just outside its own stone, so the stone stays whole; where it runs

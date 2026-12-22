@@ -8,7 +8,7 @@ import type { WaitingRoomSays } from "./waitingRoom.types";
 
 /**
  * THE WAITING ROOM: every seat somebody has posted, across every game, as one
- * table — the thing John pointed at on ItsYourTurn: "We don't have a specific
+ * table — the thing the owner pointed at on ItsYourTurn: "We don't have a specific
  * waiting room do we?" A waiting room is "let me choose my opponent", so each
  * row is a real person with their rating, level and country, the game with its
  * rules one press away, and a way to sit down at exactly that seat.

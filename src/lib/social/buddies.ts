@@ -22,7 +22,7 @@ export type BuddyEntry = {
   city: string;
   country: string;
   /**
-   * A person with an account (`listable`). The list keeps anybody — John,
+   * A person with an account (`listable`). The list keeps anybody — the owner,
    * 2026-10-01: "ALL members should be addable" — but only a person can be
    * offered a seat at a table or a race, or be written to.
    */
@@ -86,7 +86,7 @@ export async function fetchBuddies(ownerId: string, now = new Date()): Promise<B
  *
  * ANY MEMBER, a computer player and a kept record too. It took only a person
  * (`listable`), so Chibi's page and every program's offered no star at all;
- * John, 2026-10-01: "have no way to add some members... ALL members should be
+ * the owner, 2026-10-01: "have no way to add some members... ALL members should be
  * addable." A buddy is somebody you want to find again, which is as true of a
  * program you play every day and of a parent's kept record. What only a person
  * can be offered — a seat, a race, a letter — still asks `listable` of the

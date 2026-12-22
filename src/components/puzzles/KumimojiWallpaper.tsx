@@ -18,7 +18,7 @@ import { KUMIMOJI_WALLPAPER_MOST } from "@/lib/puzzles/kumimoji/wallpaper.consta
 import type { WallpaperCrossword, WallpaperFetch } from "@/lib/puzzles/kumimoji/wallpaper.types";
 
 /**
- * EVERY CROSSWORD YOU HAVE BUILT, AS ONE WALLPAPER. John, 2026-09-28: "every
+ * EVERY CROSSWORD YOU HAVE BUILT, AS ONE WALLPAPER. The owner, 2026-09-28: "every
  * single game you play is saved and so you can have a history of all the nice
  * cool maps that you made… a wallpaper of all the cool games you've played,
  * similar to the other games where you have wallpapers."

@@ -4,7 +4,7 @@
  * A fork replays a position that could have gone differently — by definition
  * an earlier one. At the final move there is nothing to replay differently,
  * and beside "Play again" it reads as a second rematch button, which is the
- * mix-up John named twice: "People think it's a rematch button." So it only
+ * mix-up the owner named twice: "People think it's a rematch button." So it only
  * appears once a reader has scrubbed back at least one move.
  *
  * And it is only for somebody who played the game. A spectator forking a

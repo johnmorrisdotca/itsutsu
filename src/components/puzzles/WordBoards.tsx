@@ -23,7 +23,7 @@ import type { LookAt } from "./useGuessLook";
  *
  * A Futago used to draw two whole boards side by side, each eight or more
  * squares wide for a five-letter word, so on a phone its squares were fifteen
- * pixels and its letters spilled out of them. John, 2026-09-28: "our [two-word
+ * pixels and its letters spilled out of them. The owner, 2026-09-28: "our [two-word
  * Gomoji] is bad. So small. It's hard to see". On one board of the words'
  * own width its squares are twice the size, and both words are in view.
  *

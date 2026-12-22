@@ -200,7 +200,7 @@ export function GameReplay({
   /*
    * Move numbers on the stones: the reader's own board setting, and a press
    * here changes that setting, kept on the account the way the practice
-   * board keeps it (`useSavedAppearance`). John, 2026-09-25: "Show move numbers
+   * board keeps it (`useSavedAppearance`). The owner, 2026-09-25: "Show move numbers
    * needs memory, we lose it on refresh." It started off on every page, whatever
    * the reader had chosen.
    */
@@ -280,7 +280,7 @@ export function GameReplay({
         {/*
           Read as just the board, the side column goes and this comes instead:
           the move it is at and the one-line scrubber, under the board, the same
-          width. John: "Maybe a nice simple scrubber with controls at the bottom
+          width. The owner: "Maybe a nice simple scrubber with controls at the bottom
           in this modal mode." Drawn only in that mode (`data-bare-only`), and
           moved through the same `setIndex` as the one in the column.
         */}
@@ -338,7 +338,7 @@ export function GameReplay({
 
         {/*
           The record itself, which this page did not have. A scrubber says
-          WHERE you are and the list says WHAT was played — John asked twice
+          WHERE you are and the list says WHAT was played — the owner asked twice
           where the moves had gone, and the answer was that only a practice
           game ever showed them.
 

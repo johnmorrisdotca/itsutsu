@@ -10,7 +10,7 @@ import type { PartyRaceState, PartyStatus } from "./partyRace.types";
 /**
  * WHAT EVERY RACE TABLE ON ONE DEVICE SHARES, whichever race is on it.
  *
- * Chinese Checkers came first (John, 2026-09-28), and Halma for four followed
+ * Chinese Checkers came first (the owner, 2026-09-28), and Halma for four followed
  * it the same day. Their boards differ and so do their seats, but a table of
  * friends racing for the far camp round one device is the same thing in both:
  * players named or numbered, a turn that goes round and passes over anybody

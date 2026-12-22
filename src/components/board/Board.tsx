@@ -65,7 +65,7 @@ function markByIndex(
  * The rhombus is the whole array, so it takes the array's fit. The other two
  * are shapes cut OUT of an array — a hexagon in a (2R+1) square, a hexagram in
  * a (4R+1) one — and fitting the array would leave either of them floating in
- * a frame of cells nobody draws. John, on the honeycomb: "Why is there such a
+ * a frame of cells nobody draws. The owner, on the honeycomb: "Why is there such a
  * border around 13x13? If that's the largest, it shoud fill the page."
  *
  * The star was the same fault twice as bad — 51% of its board's width and 58%
@@ -229,7 +229,7 @@ export function Board({
         * THE WOOD IS MARKED ALL THE WAY ACROSS on a lattice board, under
         * whatever the game draws: the star's holes, the honeycomb's
         * cells, Hex's lines. Two kinds of board on this site and no more —
-        * the go-style square and this — which is what John asked for.
+        * the go-style square and this — which is what the owner asked for.
         */}
       {hexSkew ? (
         <LatticeGround size={size} theme={theme} fit={latticeFitFor(shape, size)} />
@@ -295,7 +295,7 @@ export function Board({
                 A camp is tinted on the CELL: a square on a square board,
                 and on the lattice the hexagon tile itself (`BoardLines`),
                 because a square painted over a hexagon spills onto its
-                neighbours — the "painting issue" John saw on the star.
+                neighbours — the "painting issue" the owner saw on the star.
               */
               camp={spec.camps ? campOf(size, point) : null}
               isKing={spec.checkers ? kings.has(index) : false}

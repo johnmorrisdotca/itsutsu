@@ -26,7 +26,7 @@ export const ME_TABS: Tab[] = [
   /*
    * The four words, on a tab of their own. They sat at the very bottom of the
    * Profile, under the city and the time zone and the days off — a credential
-   * among things other people see about you, and John called it ugly. 合言葉
+   * among things other people see about you, and the owner called it ugly. 合言葉
    * (aikotoba) is a watchword: the words by which somebody else's device
    * recognises you as you, which is exactly what these are for. Third, and
    * not last, so it is still on screen where the strip scrolls on a phone.

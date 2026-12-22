@@ -251,7 +251,7 @@ export async function renameMember(
    *
    * `Player` and `PlayerVariantRating` each keep a `name` for display, so a
    * ladder can be drawn without reading the member table. Renaming updated
-   * neither. John's twelve-year-old was told that changing her display name
+   * neither. The owner's twelve-year-old was told that changing her display name
    * was the remedy for her full name being public; she changed it, and every
    * ladder on the site went on printing the old one. The advice was right and
    * the code did not keep it.

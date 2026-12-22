@@ -4,7 +4,7 @@ import type { RatingPool } from "@/lib/rating/pools";
  * What the games index says about each game and each family, decided without
  * a database.
  *
- * John, looking at /games: "we see there are 2 captures games in this
+ * The owner, looking at /games: "we see there are 2 captures games in this
  * family... but don't see links to the leaderboards or extended stats. The Top
  * Winner of these leaderboards." Every figure the index prints is chosen here,
  * by value, so the choice can be tested with ties, empty games and programs in

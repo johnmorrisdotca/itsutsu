@@ -19,7 +19,7 @@ import { useCardCatchesUp, useResultCard } from "./useResultCard";
 /**
  * THE RESULT, OVER THE BOARD IT WAS PLAYED ON.
  *
- * John, with a finished Mini Reversi board in front of him and nothing on it
+ * The owner, with a finished Mini Reversi board in front of him and nothing on it
  * saying who had won: "the board sometimes it's not that obvious... like if there
  * were no more moves and you won... actually an overlay or banner or modal over
  * the game might be nice... where they just click OK or some game play options
@@ -102,7 +102,7 @@ export function ResultCard({ gameId, facts, names, headStart, xp, settling, rati
                 : ` · ${say.say(xp.level.reached ? "result.levelUp" : "result.nextLevel", { name: xp.level.name })}`}
             </p>
           ) : null}
-          {/* What the game did to both ratings at this game, +7 / −7 (John, 2026-09-25: "that 1600 thingy like +10, -10"). */}
+          {/* What the game did to both ratings at this game, +7 / −7 (the owner, 2026-09-25: "that 1600 thingy like +10, -10"). */}
           {rating !== null ? (
             <p className="font-mono text-xs font-semibold tabular-nums" data-testid="result-card-rating" data-mine={rating.mine}>
               {say.say("result.rating", { mine: signed(rating.mine), theirs: signed(rating.theirs) })}

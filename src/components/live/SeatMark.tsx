@@ -10,7 +10,7 @@ import type { SeatMarkProps } from "./picker.types";
  *
  * At one of the site's three picture sizes, like every other picture on the
  * set-up page. It was 36px, beside a 70px board block, a 56px family tile and a
- * 40px game chip — the several sizes John asked to become one.
+ * 40px game chip — the several sizes the owner asked to become one.
  *
  * Decorative: the tile's own words say who it is.
  */

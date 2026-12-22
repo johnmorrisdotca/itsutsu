@@ -128,14 +128,14 @@ export function StandingsTable({
  * The same ladder as a SIDE-VIEW: rank, player, rating, and nothing else.
  *
  * Not the full table squeezed into a narrow column — a reduced form of it,
- * which is how a leaderboard beside a page works everywhere and what John
+ * which is how a leaderboard beside a page works everywhere and what the owner
  * asked for when the first attempt reached for a wider column instead:
  * "it should be a side-view so not the real view you see in a full page
  * obviously... less columns". The record columns, the tier and whatever else
  * belongs to the whole ladder live at /games/<game>/standings, where there is
  * room to read them.
  *
- * THE EMPTY TABLE IS THE POINT, not the case to look past. John: "empty tables
+ * THE EMPTY TABLE IS THE POINT, not the case to look past. The owner: "empty tables
  * are fine! show the table. Show nothing has been played yet... and that's a
  * change to have a link saying - be the first to play!" So the headings are
  * drawn whether or not there is a row under them — a reader learns the shape
@@ -170,7 +170,7 @@ export function LadderSideView({
         there is room to read them. It shares the table and heading classes so
         the two look like one family, which is all it should share — a
         side-view that grew the shared columns would be the full table in a
-        narrow space, which is what John asked it not to be.
+        narrow space, which is what the owner asked it not to be.
       */}
       {/* Three columns and still a table: a long player name is enough to push a phone sideways. */}
       <div className={TABLE_SCROLL}>

@@ -5,7 +5,7 @@ import type { MyGameGroup } from "./myGames";
 /**
  * MY GAMES, AS TABS.
  *
- * John, 2026-09-25, at /play with every group stacked down one page: "Lately
+ * The owner, 2026-09-25, at /play with every group stacked down one page: "Lately
  * Finished table is horrible idea. to place it above games that are still
  * going. in IYT, it's just a link to see 'View Recently Completed games' at
  * the bottom of the page… we can use Tabs and have a Completed games tab" —
@@ -15,7 +15,7 @@ import type { MyGameGroup } from "./myGames";
  * So views of one page. Going is the plain address, because it is what the
  * page is for.
  *
- * AND HISTORY, EVERY GAME IN ONE LIST. John, 2026-09-30, finding his card
+ * AND HISTORY, EVERY GAME IN ONE LIST. The owner, 2026-09-30, finding his card
  * games nowhere: "Should contain all games ever. Card. Maps. Reversi. All
  * games. Even those that aren't completed or just passed around." The other
  * tabs sort games by what they wait on; this one is everything the member has
@@ -23,7 +23,7 @@ import type { MyGameGroup } from "./myGames";
  * looked at (`everyGame.ts`).
  *
  * THREE, NOT FOUR. There was a Puzzles tab, and a finished puzzle was then in
- * two places at once. John, 2026-09-26: "All completed should be in ONE tab,
+ * two places at once. The owner, 2026-09-26: "All completed should be in ONE tab,
  * and perhaps differentiated in there... maybe 2 columns Left and Right for
  * games and puzzles... but not two areas." So a puzzle left part way is under
  * Going and a finished one under Completed, each beside the games.

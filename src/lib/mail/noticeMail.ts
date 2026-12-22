@@ -21,7 +21,7 @@ import { MAIL_KINDS } from "./mailStop";
  * built from its variant's slug (`gamePath` in `slugs.ts`), which is not in the
  * event. A link assembled out of what is to hand would be a guess at an
  * address, and a wrong one 404s from inside an email nobody can correct. Your
- * games is where a turn is found anyway: John's rule for this site is that
+ * games is where a turn is found anyway: the owner's rule for this site is that
  * nobody should ever have to hunt for whose move it is.
  *
  * A GAME-OVER NOTICE SAYS THE GAME, when it could be read (`GameOverSummary`):

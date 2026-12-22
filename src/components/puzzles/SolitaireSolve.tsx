@@ -32,7 +32,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  *
  * Every face-up card can be dragged, and the cards on it go with it; or tapped,
  * and then the place it should go tapped; a second tap on a card sends it home
- * (John, 2026-09-29: "the cards are all draggable, etc."). The stock turns with
+ * (the owner, 2026-09-29: "the cards are all draggable, etc."). The stock turns with
  * a tap. Undo takes a move back. Once every card on the columns is face up the
  * game brings the rest home by itself (`useKlondikeGame`).
  *

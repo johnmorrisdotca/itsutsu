@@ -41,7 +41,7 @@ export function importedSitesFor(name: string): string[] {
  * whose record already reaches back to that site. Two refusals, both saying why:
  *
  * - **A name more than one member answers to.** The development database holds
- *   two John Morris rows, and a record paid to both would be one man's games
+ *   two rows under the owner's name, and a record paid to both would be one man's games
  *   paid twice; paid to one, a guess. Neither is paid, and the dry run names it.
  * - **The wrong kind of row.** A "remembered" or "honorary" record IS the person
  *   and belongs on the kept-record row made for them; an "elsewhere" record is

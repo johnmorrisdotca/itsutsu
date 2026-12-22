@@ -109,7 +109,7 @@ function directoryRow(
         {/*
           No picture before the name. It was drawn on this tab alone, and only
           for members who had signed in with one, so the names did not line up
-          with each other or with any other tab. John: "no point in showing the
+          with each other or with any other tab. The owner: "no point in showing the
           icon before the name, as you don't do it anywhere else in the entire
           Players section tabs. so be consistent."
         */}
@@ -137,7 +137,7 @@ function directoryRow(
         {/*
           New for two weeks, as a mark on the name rather than a word in the
           Joined column: the word made that column 138 pixels for a date that
-          needs 75, and the table had to fit the site's one width. John: "New
+          needs 75, and the table had to fit the site's one width. The owner: "New
           can go next to a name or be an icon on the name."
         */}
         {entry.isNew ? (
@@ -184,7 +184,7 @@ function directoryRow(
      * since the badge, so the column costs no read at all.
      *
      * `levelShown` and `xpShown` decide together, and anyone with nought is
-     * Level 1 with a total of 0: John's "Everyone is level 1 if 0xp." — and
+     * Level 1 with a total of 0: the owner's "Everyone is level 1 if 0xp." — and
      * everyone includes the programs, since he said so looking at a list that
      * dashed them: "i still don't see Levels for all equally and bots don't
      * have XP". Said once in `levelShown.ts` rather than here.

@@ -7,7 +7,7 @@ import type { BoardMark } from "./board.types";
 /**
  * GO, MARKED ON THE BOARD FOR SOMEBODY LEARNING IT.
  *
- * John, 2026-09-23, his first game of Go: "I had no idea where I could go…
+ * The owner, 2026-09-23, his first game of Go: "I had no idea where I could go…
  * It didn't identify the places I could go." In Go nearly every empty point is
  * a legal move, so the useful mark is the exception: a cross on the points the
  * rules forbid right now (a stone with no liberty that takes nothing, or the

@@ -31,7 +31,7 @@ import type { CreationAsked } from "./liveRequest";
  * to the schema's default of freestyle, whose `winLength` is null, and the line
  * length then fell all the way through to five. That made a rematched game of
  * noughts and crosses UNWINNABLE: three in a row on a three-by-three board,
- * needing five in a row to win. John found it playing his daughter — he put his
+ * needing five in a row to win. The owner found it playing his daughter — he put his
  * winning move down and nothing happened, because on that board nothing ever
  * could. `playedAs` is the fix: ask the MERGED game what it is, not the request.
  *

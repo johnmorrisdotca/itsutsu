@@ -88,7 +88,7 @@ export function useKumimojiDesk({
     if (chosen?.from === "hand") return move((now) => (there === undefined ? placeFromHand(now, chosen.at, square) : swapWithHand(now, chosen.at, square)));
     if (chosen?.from === "table") {
       if (chosen.square === square) {
-        // A double tap: John, 2026-09-28, "if you double click on a tile I think that would just shoot it back to your collection".
+        // A double tap: the owner, 2026-09-28, "if you double click on a tile I think that would just shoot it back to your collection".
         const twice = lastTap.current?.square === square && performance.now() - lastTap.current.at < DOUBLE_TAP_MS;
         lastTap.current = null;
         return twice ? move((now) => liftToHand(now, square)) : setChosen(null);

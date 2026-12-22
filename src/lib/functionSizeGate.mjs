@@ -4,7 +4,7 @@
  * Two limits on every server function Vercel will run: a ceiling no function
  * may pass (`FUNCTION_SIZE_LIMIT_MB`), and a creep no function may make - more
  * than `FUNCTION_GROWTH_ALLOWED` over the size recorded for it in the baseline.
- * John, 2026-09-23, on UmaKuma's: "no more than 20% sounds reasonable." The
+ * The owner, 2026-09-23, on UmaKuma's: "no more than 20% sounds reasonable." The
  * same rule, ported here the same day. The ceiling stops a
  * disaster; it does not stop a function drifting from 90 MB to 115 without
  * anybody looking, and every megabyte of that counts against the Functions

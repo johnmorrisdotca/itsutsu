@@ -21,7 +21,7 @@
  * Written in the register of the two sites this one is a tribute to, whose
  * policies are compared in `docs/plans/privacy/README.md`: short, plain, and
  * addressed to a person deciding whether to trust the site with their address,
- * or their child's. The English is the text John approved and the one the test
+ * or their child's. The English is the text the owner approved and the one the test
  * reads; the headings carry their kanji the way every heading here does.
  *
  * The one figure that is not typed here is how long a words-only account
@@ -33,7 +33,7 @@
  * back-translation, in `ja.drafted.privacy.constants.ts` in Japanese; this file
  * keeps the order of the page, each section's anchor and the kanji beside its
  * heading, which do not change with the reader. The English is still the text
- * John approved and the one the test reads, and the Japanese page says so at its
+ * the owner approved and the one the test reads, and the Japanese page says so at its
  * head: the English version governs. A sentence here is changed in the phrase
  * file, its Japanese in the same change, and the date below moves.
  */

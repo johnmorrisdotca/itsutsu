@@ -41,7 +41,7 @@ export function megabytes(bytes: number): string {
 }
 
 /**
- * KEEP EVERY GAME OFFLINE, like a region saved in a maps app. John,
+ * KEEP EVERY GAME OFFLINE, like a region saved in a maps app. The owner,
  * 2026-09-30: "it helps to allow a user to save offline stuff, like Google
  * Maps did… Curious if that's useful for our itsutsu too. Or if it's
  * automatic." Both: a game is kept on this device the first time it is opened,

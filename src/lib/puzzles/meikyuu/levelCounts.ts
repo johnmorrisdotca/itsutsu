@@ -11,7 +11,7 @@ import { isMeikyuuColossal, isMeikyuuSize, isMeikyuuSolid, MEIKYUU_COLOSSAL_SIZE
  * The package (2.0.0 on) has 1,024 maze levels, 256 to a size (`MEIKYUU_LEVELS_PER_SIZE`), and
  * 1,536 tall ones in six sizes of 256 (`levels/tall`):
  * a size is sixteen pages of sixteen, and its levels run from easy to hard in the order the
- * package gives, by the score it puts on how hard a maze is to play. John, 2026-10-02: "make
+ * package gives, by the score it puts on how hard a maze is to play. The owner, 2026-10-02: "make
  * the numbers of puzzles more normal numbers... things like 132 or 256". The first release
  * had 217, 231, 285 and 267 by `sizeOf`; where each of those went is the package's
  * `levels/legacy` list, which no page here reads (see `meikyuuRecords.ts` for what a solve of

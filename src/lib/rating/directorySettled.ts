@@ -21,7 +21,7 @@ import { playerKey } from "./playerKey";
  * learned to show the other pool. It left out every computer player, whose
  * settled rating the list prints, and every person who has only played them.
  * On a site where nobody has twenty games against another person yet that is
- * everybody, which is how John's list read "0 of 11 listed". The precedence
+ * everybody, which is how the owner's list read "0 of 11 listed". The precedence
  * is checked against `tierShown` at every boundary by `directorySettled.test.ts`.
  */
 export const SETTLED_AS_SHOWN: Prisma.PlayerWhereInput = {

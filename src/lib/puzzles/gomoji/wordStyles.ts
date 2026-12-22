@@ -2,7 +2,7 @@
  * HOW A GOMOJI GRID IS DRAWN, chosen by the player and kept on the account
  * (`wordStyle` in the preferences registry).
  *
- * John, 2026-09-25: "SHOULDNT our WORD Drop game use Gomoku pebbles with the
+ * The owner, 2026-09-25: "SHOULDNT our WORD Drop game use Gomoku pebbles with the
  * LETTERS INSIDE? doesn't that make it unique?", then "The Othello Tiles seem
  * appropriate. also then the board should look like Othello board.", then
  * "allow user to choose 3 styles. Othello, Gomoku, Tiles".
@@ -12,7 +12,7 @@
  *  - GOMOKU: a stone on each crossing, the lines running between them.
  *  - TILES: a square letter tile in each cell, as the game was first drawn.
  *
- * Named Reversi, as this site names the game, not Othello, a trademark (John,
+ * Named Reversi, as this site names the game, not Othello, a trademark (the owner,
  * 2026-09-25: "can we really say Othello??? Otherwise call it what we do on
  * the site, which is Reversi"). A member who chose the old key reads the
  * fallback, which is the same style.

@@ -4,7 +4,7 @@ import type { PuzzleKind, PuzzleLevel } from "@/lib/puzzles/puzzles.types";
  * THE PUZZLE LADDER: what one solve is worth in IP before help is taken off.
  * Every puzzle is priced on one scale, 50 for the smallest and easiest offering
  * of a kind, up to 150 for its biggest and hardest (200 for the three families
- * of 256 fixed levels). John, 2026-10-05: puzzle points "on one ladder", so a
+ * of 256 fixed levels). The owner, 2026-10-05: puzzle points "on one ladder", so a
  * Number Place and a Gomoji and a maze are worth what they ask, not what each
  * one's own scoring happens to print.
  *

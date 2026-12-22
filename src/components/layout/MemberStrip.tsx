@@ -11,7 +11,7 @@ import { StripGames, StripIp } from "./StripGames";
 /**
  * A MEMBER'S OWN FIGURES, ON ONE LINE UNDER THE MASTHEAD, EACH A LINK.
  *
- * John, 2026-09-24, beside UmaKuma's sub-header: "we should take advantage of
+ * The owner, 2026-09-24, beside UmaKuma's sub-header: "we should take advantage of
  * the area below the header and put a row of small data that can be used to
  * quick link to games, etc. and all the items should be links to other
  * places." What is waiting on them, their rated record, their level and their

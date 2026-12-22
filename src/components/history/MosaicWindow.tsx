@@ -18,7 +18,7 @@ const MOSAIC_EXPAND_ICON =
 
 /**
  * THE WINDOW A WALLPAPER OPENS IN: a quiet press on the page, and a <dialog>
- * headed with the logo, what the picture is, and whose it is. John,
+ * headed with the logo, what the picture is, and whose it is. The owner,
  * 2026-09-23: "images should be collapsed, or not be too obvious and when
  * clicked on, a modal would show the entire thing" — and 2026-09-26: "Have a
  * title for this Modal. also the Itsutsu branding".
@@ -30,7 +30,7 @@ const MOSAIC_EXPAND_ICON =
  * fetches what it draws then and only then.
  *
  * `thumb`: a small picture to open it from instead of the quiet link — the
- * famous games' cards, where John asked for the pictures in a window, each
+ * famous games' cards, where the owner asked for the pictures in a window, each
  * small one carrying an expand icon (2026-09-25). Esc closes it, as every
  * <dialog> opened with `showModal` does, and so does Close.
  */

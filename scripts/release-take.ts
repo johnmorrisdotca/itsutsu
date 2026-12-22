@@ -18,7 +18,7 @@
  * with proper nouns keeping their capitals:
  * `0.173.5 — the member filter refuses, two dates move, and a gate holds the line`,
  * `0.173.1 — Play apart renders the shared rules panel instead of copying it`.
- * The title takes it exactly as written: lower-casing would mangle Hex, John,
+ * The title takes it exactly as written: lower-casing would mangle Hex, the owner,
  * XP or `release:take`, which the tool cannot tell from an ordinary first word.
  * The changelog bullet capitalises the first letter instead, but only when the
  * first word is plain lower-case letters, so `/releases` keeps its capitalised
@@ -210,7 +210,7 @@ export function planRelease(input: PlanInput): PlanResult {
   /*
    * ONE FEATURE, ONE VERSION — so a minor takes exactly one `--summary`.
    *
-   * John, 2026-09-21, reading 0.221.0: "Why does v0.221.0 have more than 1
+   * The owner, 2026-09-21, reading 0.221.0: "Why does v0.221.0 have more than 1
    * feature to it? Did you miss the basic rule where each feature is a version
    * increase? Look at all the other releases." That release carried five: a
    * new game, the set-up screen, the move flow, the About page and the way a

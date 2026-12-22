@@ -12,7 +12,7 @@ import { BoardMasthead } from "./BoardMasthead";
 import type { BoardStory } from "./board.types";
 
 /**
- * ANY BOARD, OPENED ON ITS OWN. John, 2026-09-25, on /famous with one game's
+ * ANY BOARD, OPENED ON ITS OWN. The owner, 2026-09-25, on /famous with one game's
  * board, scrubber and moves open among a page of cards: "we should be able to
  * mouse over the Container holding the Board, Scrubber, controls and there
  * should be a small button that allows us to Make only that Board/Controls a

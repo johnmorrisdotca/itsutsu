@@ -9,7 +9,7 @@ import { xpDayKey, type DayKey } from "./xpDay";
 /**
  * WHAT A ROW ON THE XP BOARD GAINED, AND HOW FAR IT TRAILS THE ROW ABOVE.
  *
- * John, 2026-09-14: "XP tables aren't useful if they don't tell us how much you
+ * The owner, 2026-09-14: "XP tables aren't useful if they don't tell us how much you
  * went up each day... and how far you are behind the next person." Three
  * columns on `/xp`: Today, 7 days, and Behind next. This is their arithmetic,
  * pure and database-free; `xpBoardGains.ts` is the read.
@@ -38,7 +38,7 @@ import { xpDayKey, type DayKey } from "./xpDay";
  * ─────────────────────────────────────────────────────────────────────────
  *
  * Under BOTH scopes. The Everywhere total still includes another site's credit,
- * and ranks by it; the two gain columns do not. John's question was how much
+ * and ranks by it; the two gain columns do not. The owner's question was how much
  * somebody went up by playing, and imported credit is paid in one go on the day
  * a kept record is imported — the pay that landed on 2026-09-14 would have shown
  * Chibi +1,008,863 in Today and then in 7 days for a week, for no game played.

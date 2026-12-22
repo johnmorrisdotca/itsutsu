@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: PageProps<"/games/[slug]/begi
  * THE DOORSTEP, at /games/<game>/begin — what is about to be played, before
  * anything is written.
  *
- * John, after asking several times: "we go straight to the game rather than the
+ * The owner, after asking several times: "we go straight to the game rather than the
  * Doorstep screen which confirms settings… show the settings before the board,
  * as the board means we're playing!!!!"
  *
@@ -244,7 +244,7 @@ export default async function DoorstepPage({ params, searchParams }: PageProps<"
           question /games asks of its lobby. A reader who joined by invite code
           holds a session and no address, and is exactly who the waiting room's
           Sit down brings here: asked by address, Begin was disabled for everybody
-          John invites. The routes behind it still decide who may do what.
+          the owner invites. The routes behind it still decide who may do what.
         */
         signedIn={(await currentReader()).signedIn}
         problem={problem}

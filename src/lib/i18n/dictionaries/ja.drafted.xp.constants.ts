@@ -17,7 +17,7 @@ const AGENT_READ_2026_11_02: Review = { by: "agent", on: "2026-11-02" };
 export const JA_DRAFTED_XP: Partial<Record<PhraseKey, DraftedPhrase>> = {
   /*
    * The XP pages and the IP page (ENJA-09). 経験値 is the word for experience points, as in the toast's phrases in `ja.drafted.constants.ts`;
-   * IP stays as letters (TERMS.md); the bots are コンピュータ (John, 2026-10-06). A heading that has a kanji
+   * IP stays as letters (TERMS.md); the bots are コンピュータ (the owner, 2026-10-06). A heading that has a kanji
    * beside it shows that kanji alone to a reader of Japanese, so for those the text here is only what a
    * page title or a screen reader says.
    */

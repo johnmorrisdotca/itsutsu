@@ -32,7 +32,7 @@ export const RATING_REFUSALS = {
   /**
    * A HANDICAP ON EITHER COLOUR. A game with one was rated like any other, so
    * both players' ratings moved over a game one of them had agreed to play on
-   * harder rules. John, asked whether it should: "Fine don't".
+   * harder rules. The owner, asked whether it should: "Fine don't".
    *
    * Not "friendly" either, for the reason hot seat is not: nobody chose it, and
    * no choice can undo it while the handicap stands. Produced by

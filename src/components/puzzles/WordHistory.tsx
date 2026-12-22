@@ -28,7 +28,7 @@ import { guessesTaken, guessesText } from "@/lib/puzzles/gomoji/guessesTaken";
 /**
  * EVERY GOMOJI WORD A MEMBER HAS PLAYED, newest first: the word, whether it
  * was found and on which guess, what it scored, and the guesses themselves as
- * small stones in their colours. John, 2026-09-25: "shouldn't we show the
+ * small stones in their colours. The owner, 2026-09-25: "shouldn't we show the
  * history of guesses/words that the user has ever played? with score?"
  *
  * A word not found is here too, with what it scored for the letters it found.

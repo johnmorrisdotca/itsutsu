@@ -49,7 +49,7 @@ export const WIN_COVER_MARK = {
 
 /**
  * THE WIN'S TWO BEATS: the winning move lands and the board flashes, once,
- * then the cover comes up. John, 2026-09-29, on a Tsunagi solved with only a
+ * then the cover comes up. The owner, 2026-09-29, on a Tsunagi solved with only a
  * line under the board to say so: "once the last (winning / completion) move
  * is played, we should 'flash' the screen or something, to indicate the win."
  *

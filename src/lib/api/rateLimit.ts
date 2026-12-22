@@ -231,7 +231,7 @@ export const RATE_LIMITS = {
    * address: a person who mistyped their email twice still gets through, and a
    * script gets nowhere.
    *
-   * NOT `strict`, because it bounds a COST — email, and John's inbox — rather
+   * NOT `strict`, because it bounds a COST — email, and the owner's inbox — rather
    * than a guess: nothing is learned by asking again. So it takes the suite's
    * relief like the other cost limits, and in production, where relief is
    * refused, it is three. The caps behind it in the mail counter

@@ -60,7 +60,7 @@ export function setUpBegin({
   random: boolean;
 }): { begin: BeginAction; sitting: string } {
   /*
-   * WHAT THE BUTTON WILL DO, worked out here — which is the change John asked
+   * WHAT THE BUTTON WILL DO, worked out here — which is the change the owner asked
    * for on 2026-09-21: "our game signup and starting process seems to have one
    * too many screens… too much repeat info on the multi-screens."
    *
@@ -77,7 +77,7 @@ export function setUpBegin({
    * the reader just chose (`matchSeat` compares the whole of the game), and the
    * button already says who is sitting there; the doorstep after it printed
    * the same rules and the same name a third time. Three presses, on the two
-   * routes whose rules a reader never gets to choose — John: "no game or
+   * routes whose rules a reader never gets to choose — the owner: "no game or
    * process should take 3 screens/clicks". So Begin sits down, and if the seat
    * has gone in the meantime it makes the game it would have made instead,
    * and says so.

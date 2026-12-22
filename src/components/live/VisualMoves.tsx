@@ -15,7 +15,7 @@ import { MOSAIC_COPY } from "@/lib/record/mosaic.constants";
 /**
  * THE MOVE LIST AS PICTURES: every position of a game still being played, from
  * the first stone to the one just played, in a window opened from beside the
- * move list — John: "a view of the board that is a Modal. not part of the
+ * move list — the owner: "a view of the board that is a Modal. not part of the
  * page." Drawn when the window opens, from the moves the board already holds,
  * so it is always the game as it stands and the server is asked for nothing.
  * Not kept in the browser's storage: it would only be a second record that

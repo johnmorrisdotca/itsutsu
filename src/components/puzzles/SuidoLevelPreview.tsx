@@ -83,7 +83,7 @@ export function SuidoLevelPreview({
      * A SOLVED LEVEL IS DRAWN AS IT WAS SOLVED: the answer's own layout, every
      * piece turned into place. The drawing turns pieces from `layout` and reads
      * `masks` for the water, so handing it the dealt layout with the answer's
-     * masks drew the scrambled pieces all wet (John, 2026-10-01: "this one is
+     * masks drew the scrambled pieces all wet (the owner, 2026-10-01: "this one is
      * completely scrambled up again").
      */
     const answer = solved ? decodeLayout(levelAnswer(row) ?? "") : null;

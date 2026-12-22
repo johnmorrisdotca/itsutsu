@@ -36,7 +36,7 @@ export const MANCALA_ONLINE: OnlineRules<MancalaGame, number> = fromPartyRules(
 /**
  * A MOVE AT SUPERGHOST: the move, and the browser's word on the one thing the
  * word list decides about it — whether the letter finished a word, or the
- * word named in answer is one. John, 2026-09-29, for Kumimoji and every word
+ * word named in answer is one. The owner, 2026-09-29, for Kumimoji and every word
  * game after it: "browser checks to save $$$". So the server plays it with a
  * judge that answers what the browser said (the same `recordedJudge` shape a
  * kept game is read back with), and never loads a list; everything else —

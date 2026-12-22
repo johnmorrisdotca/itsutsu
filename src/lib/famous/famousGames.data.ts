@@ -7,7 +7,7 @@ import type { FamousGame } from "./famous.types";
  * in each family's own notation: Othello squares ("f5"), SGF points for Go
  * ("pd", "--" for a pass). Credits are in `FAMOUS_SOURCES`.
  *
- * ONLY FROM SOURCES THAT SAY THE GAMES MAY BE USED. John, 2026-09-23: "If it's
+ * ONLY FROM SOURCES THAT SAY THE GAMES MAY BE USED. The owner, 2026-09-23: "If it's
  * risky to show their moves without credit or permission, then let's not do it
  * for now." The Othello world championships from the WTHOR database were here
  * for a day and were taken out: free to download, but nothing in its terms

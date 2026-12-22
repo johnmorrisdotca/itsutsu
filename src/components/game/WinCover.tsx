@@ -16,7 +16,7 @@ import { markOfOutcome } from "./resultMarks";
 /**
  * THE COVER OVER A FINISHED BOARD, the moment it is won.
  *
- * John, 2026-09-29, looking at a won Solitaire whose only sign of the win was
+ * The owner, 2026-09-29, looking at a won Solitaire whose only sign of the win was
  * a panel beside the board: "If you win the game, there should be a Modal like
  * we see in Pause or whatever, that indicates you win." And: "Should apply to
  * most games."

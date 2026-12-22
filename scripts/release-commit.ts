@@ -31,7 +31,7 @@
  */
 
 /**
- * NO TRAILER. John, 2026-09-17: "No co-authoring or AI ever." — no
+ * NO TRAILER. The owner, 2026-09-17: "No co-authoring or AI ever." — no
  * `Co-Authored-By:` line on any commit, and he named scripted commits inside
  * release chains in the same breath. This constant used to hold an assistant's
  * name, so the one commit a session never writes by hand was the one that kept
@@ -106,7 +106,7 @@ export function releaseCommitMessage(version: string, summaries: readonly string
   // The summary continues the dash, so the convention is lower case with proper
   // nouns keeping their capitals: `0.173.3 — the Paired gate sees every name, and
   // the six number faults`. It goes in exactly as written. Changing case here
-  // would mangle Hex, John, XP or an identifier, which this cannot tell from an
+  // would mangle Hex, the owner, XP or an identifier, which this cannot tell from an
   // ordinary first word. The CHANGELOG.md bullet made from the same line is
   // capitalised instead: see `changelogBullet` in release-take.ts.
   const subject = lines.length === 0 ? version : `${version} — ${lines[0]!.replace(/\.$/, "")}`;

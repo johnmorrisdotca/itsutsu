@@ -8,7 +8,7 @@ export type Dictionary = Record<PhraseKey, string>;
 /**
  * What the site can say, and in what.
  *
- * English and Japanese, and John's reason for that pair is the cheapest one
+ * English and Japanese, and the owner's reason for that pair is the cheapest one
  * available: Japanese is the language this site was already half speaking.
  * Every game's name is in the `kanji` field beside its English one and has
  * been all along, so thirty-nine names arrived translated; and because

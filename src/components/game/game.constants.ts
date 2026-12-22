@@ -316,7 +316,7 @@ function ordinal(say: Speaker, n: number): string {
 /**
  * THE WORDS A PRACTICE BOARD USES ABOUT ITSELF.
  *
- * John, 2026-09-21: "you need to know it's a practice, not a real match." The
+ * The owner, 2026-09-21: "you need to know it's a practice, not a real match." The
  * board at /games/<slug>/play is the same board a match is played on, which is
  * the point and the danger — it has no opponent, no clock, no rating and no
  * record, and somebody who has pasted another site's game into it is looking

@@ -3,7 +3,7 @@ import type { JourneyRole } from "./journeys.types";
 /**
  * THE ROLES A PROJECTED SITE OF 1000 PLAYERS IS MADE OF.
  *
- * John, 2026-09-25: "an Artifact that explains and projects a site full of
+ * The owner, 2026-09-25: "an Artifact that explains and projects a site full of
  * 1000 users, and their XP vs IP journey. You would have people of all
  * abilities. The elite, the occasional player, the daily gamer, the full
  * participant, the only board games, the only Gomoku, the only word games,

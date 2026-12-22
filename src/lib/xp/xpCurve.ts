@@ -9,7 +9,7 @@
  * somebody rated well above you is worth more XP, which is the one place the
  * rating is READ (`xpUpset.ts`), and nothing ever writes one from the other.
  *
- * **The top is exactly 999,999 XP, and Level 100 is the last rung.** John: "you
+ * **The top is exactly 999,999 XP, and Level 100 is the last rung.** The owner: "you
  * need 999,999 to get to the top level". Every other cost ends in 0 or 5, which
  * reads as a number somebody chose — but that is this generator's rounding, not
  * his rule, and where the two disagree his number wins. So rounding lands the
@@ -39,7 +39,7 @@
  * - a ladder that got *easier* at the moment it was supposed to start biting.
  *
  * **What it takes, at the prices in `xp.constants.ts`** — the working, and the
- * trade John was asked to see, is in `docs/plans/xp/XP_DESIGN.md`:
+ * trade the owner was asked to see, is in `docs/plans/xp/XP_DESIGN.md`:
  *
  * - A won game against a person pays 100 and the day's allowance is six games,
  *   so the fastest honest climb is about 222,000 XP a year. Level 100 is four

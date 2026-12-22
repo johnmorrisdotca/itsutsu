@@ -4,7 +4,7 @@ import { DEFAULT_LOCALE, type PhraseKey } from "@/lib/i18n/i18n.constants";
 /**
  * THE LINE AT THE HEAD OF A TRANSLATED LEGAL PAGE: the English version governs.
  *
- * Privacy and Terms are legal text, and John's own order is that a translation is offered for reference while
+ * Privacy and Terms are legal text, and the owner's own order is that a translation is offered for reference while
  * English is what the site is held to (ENJA-11). It is drawn for every reader whose language is not the one the
  * page was written in, and for an English reader never, since the page they are reading is the one that governs.
  */

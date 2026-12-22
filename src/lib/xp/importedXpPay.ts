@@ -26,7 +26,7 @@ import { xpDayKey } from "./xpDay";
  * "ON IMPORT WE WILL CALCULATE AND ASSIGN XP"
  * ─────────────────────────────────────────────────────────────────────────
  *
- * John's words, and this is where they are kept. A kept record is imported by a
+ * The owner's words, and this is where they are kept. A kept record is imported by a
  * commit to `legacyPlayers.data.ts` (and, for a person with no account, a
  * migration making their kept-record row). There is no import at run time to
  * hook, so the import's last step is running this — `payImportedXpForEveryone`,

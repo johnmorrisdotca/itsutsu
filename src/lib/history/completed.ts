@@ -5,7 +5,7 @@ import type { HistoryEntry } from "./everyGame.types";
 import type { MyGame } from "./myGames.types";
 
 /**
- * THE COMPLETED TAB IS ONE LIST. John, 2026-09-30: "Complete games page should
+ * THE COMPLETED TAB IS ONE LIST. The owner, 2026-09-30: "Complete games page should
  * list everything together. Right now it's grouped so need to go down low to
  * see some stuff. We don't want things buried." It was the finished games,
  * then the finished tables under them, with the puzzles in a column beside

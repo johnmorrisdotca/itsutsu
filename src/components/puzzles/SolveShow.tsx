@@ -7,7 +7,7 @@ import type { Checking } from "./solveShared";
 
 /**
  * SHOW, beside Check: the cells that are wrong, marked on the grid until each
- * is changed. John, 2026-09-25: "Keeping simple, should be CHECK and SHOW… so
+ * is changed. The owner, 2026-09-25: "Keeping simple, should be CHECK and SHOW… so
  * LHS Check, Show, RHS Hint." It answers Check's question more fully, so it is
  * paid for from the same allowance: with three checks, three presses of either.
  */

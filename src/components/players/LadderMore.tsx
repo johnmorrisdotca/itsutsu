@@ -55,7 +55,7 @@ function ladderRow(player: LadderEntry): RecordTableRow {
 
       This table declined the column for two releases — a `Player` row is a
       NAME's standing and XP lives on `Member`, so the figure cost a read the
-      table did not make and could sit beside two names after a rename. John
+      table did not make and could sit beside two names after a rename. The owner
       settled it when he asked for XP on every stats table: the read is one
       bounded query, and one person's total beside each of their two names is
       the truth about that person twice. `xpOfMembers.ts` has the argument.

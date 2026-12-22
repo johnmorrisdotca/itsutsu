@@ -90,7 +90,7 @@ export type GameHistoryQuery = {
   member: string | null;
   /**
    * The OTHER member of a pair, by id: `?member=<A>&against=<B>` is the games
-   * between A and B and nobody else — John's rivalry, as a list.
+   * between A and B and nobody else — the owner's rivalry, as a list.
    *
    * It needs `member`. "Games against B" with nobody named on the other side
    * is just B's games, and that already has an address; without a member it is

@@ -16,7 +16,7 @@ export type MoveConfirm = (typeof MOVE_CONFIRM_LIST)[number];
  * Where a player lands after a move that ended their turn.
  *
  * `nextWaiting` is the default and has been the behaviour since the advance
- * shipped: John, playing a dozen games at once, "players should NEVER have to
+ * shipped: the owner, playing a dozen games at once, "players should NEVER have to
  * hunt for the game that is waiting for a move... unless they choose an option
  * in the settings." This is that option, and the other three are the
  * destinations the elder sites put beside Save — GoldToken's board offers

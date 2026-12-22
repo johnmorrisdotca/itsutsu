@@ -9,7 +9,7 @@ import { BUTTON_BASE, BUTTON_QUIET } from "@/components/ui/ui.constants";
  * THE RUN THE READER ALREADY HAS, noted APART from a puzzle's set-up, and
  * naming itself.
  *
- * John, 2026-10-06, on a phone, at the Cube's set-up: "I set up the game as a
+ * The owner, 2026-10-06, on a phone, at the Cube's set-up: "I set up the game as a
  * 2 x 2, go down and then say continue. And it starts with a 3x3 game. It's
  * confusing to offer a continue when I think I was setting up a new game." The
  * Continue was the first of three equal black presses under the choices, and it

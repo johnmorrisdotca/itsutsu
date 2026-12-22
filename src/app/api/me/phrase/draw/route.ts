@@ -66,7 +66,7 @@ export async function POST(request: Request) {
      * The operator is the one exception, and it is a separate route rather than
      * a flag here: `/api/admin/members/[id]/phrase/draw` names the member in
      * its path and proves `currentAdmin()`. This comment used to say a parent
-     * setting a child's words was ruled out by name; John asked for exactly
+     * setting a child's words was ruled out by name; the owner asked for exactly
      * that, for his daughter's account at the kitchen table, and the answer was
      * a door with the operator's own lock on it — not a loosening of this one.
      */

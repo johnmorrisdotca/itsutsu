@@ -10,7 +10,7 @@ import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG } from "@/components/ui/ui.con
  * OFFERING SOMEBODY A GAME — WHICH MEANS GOING TO SETTLE ONE, NOT STARTING ONE.
  *
  * This used to POST a game and land you on the board. That is the exact thing
- * John has now asked to be rid of three times: "The Play button for user takes
+ * the owner has now asked to be rid of three times: "The Play button for user takes
  * us right to a game which is Gomoku and you have to change the game, otherwise
  * you're playing Gomoku with an accidental click (or just clicking around). I
  * keep telling you we need to take the user to the Game settings page, the page
@@ -38,7 +38,7 @@ import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG } from "@/components/ui/ui.con
  *
  * ITS WORD IS "PLAY", AND ONLY THAT. The same link was "Challenge" on the
  * members list, "Ask for a game" on a player's page and "Play" beside a
- * computer. John, 2026-09-24: "does Challenge and Play mean the same thing???
+ * computer. The owner, 2026-09-24: "does Challenge and Play mean the same thing???
  * If so, why use 2 different words. Play is shorter." So a caller offering a
  * game passes no label; one that carries more than the opponent — a rematch, a
  * fork — says so, and still starts with Play. `playWord.coverage.test.ts` holds
@@ -73,7 +73,7 @@ export function ChallengeButton({
    *
    * It goes to the setup screen at /games/new rather than the one that names a
    * game, so the game itself is still a field. That is deliberate and it is
-   * John's: "Perhaps you want to switch over to a variant — you need this page
+   * the owner's: "Perhaps you want to switch over to a variant — you need this page
    * so that you can say, I want to definitely play Bob at Reversi, but I want to
    * try that variant, and change some rules."
    */

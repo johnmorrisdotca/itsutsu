@@ -1,7 +1,7 @@
 /**
  * THE ONE WIDTH EVERY PAGE IS, AND THERE IS NO OTHER.
  *
- * John, 2026-09-24: "We can't have pages be one width on one page, and then
+ * The owner, 2026-09-24: "We can't have pages be one width on one page, and then
  * change width in other pages. It needs to be consistent." There used to be
  * three: standard for most pages, wide for the players list, famous games and
  * a board, and wider still for a live board on a big screen. A reader moving

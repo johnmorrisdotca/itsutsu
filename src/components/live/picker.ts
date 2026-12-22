@@ -33,7 +33,7 @@ export type Family = (typeof GAME_FAMILIES)[number];
 export const SET_UP_FAMILIES: Family[] = GAME_FAMILIES.filter((family) => boardGamesOf(family).length > 0);
 
 /**
- * THE FAMILIES OF PUZZLES, still on the row. John, 2026-09-24, on this screen
+ * THE FAMILIES OF PUZZLES, still on the row. The owner, 2026-09-24, on this screen
  * with Numbers missing: "where tf is numbers games???" A family nobody can see
  * where games are started is a family nobody finds. It opens on its puzzles
  * as links to their own set-up (`PuzzleShelf`), never as choices this screen
@@ -48,7 +48,7 @@ export const ROW_FAMILIES: Family[] = [...SET_UP_FAMILIES, ...PUZZLE_SHELVES];
  * Which family the picker's second row is showing: the one holding the game
  * that is chosen, and nothing else.
  *
- * IT USED TO TAKE A SECOND ARGUMENT, and that argument was the bug John
+ * IT USED TO TAKE A SECOND ARGUMENT, and that argument was the bug the owner
  * found. The row of families was a BROWSE — clicking one opened its games
  * and left the chosen game alone — so the screen could hold two answers to
  * "which game is this" at once. He was on Hex at 13×13, clicked Drops, and

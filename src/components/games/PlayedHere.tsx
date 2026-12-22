@@ -27,7 +27,7 @@ import { closedToReader } from "@/lib/social/childReach";
  * The games people have actually played of one game, beside its rules.
  *
  * A rules page had a staged screenshot in its sidebar and a line of prose, and
- * the real games were a small text link below four blocks of rules. John,
+ * the real games were a small text link below four blocks of rules. The owner,
  * standing on that page: "where are the played games????" There were four of
  * them, finished and filed, one click away and invisible.
  *
@@ -50,7 +50,7 @@ import { closedToReader } from "@/lib/social/childReach";
  * shipped — it put real members' names, their games and links to their pages
  * on a page anybody who guessed the address could read.
  *
- * Which is the same concern John spent a night on from the other side. He
+ * Which is the same concern the owner spent a night on from the other side. He
  * asked for his twelve-year-old's surname off the site's lists, and this was
  * handing it to strangers in a link: the page showed "Hanako M." and the href
  * beside it read /players/hanako-morris.
@@ -92,7 +92,7 @@ export async function PlayedHere({ variant, title }: { variant: string; title: s
    *
    * It lives HERE rather than on the ladder beside it, and that is a decision.
    * The ladder is a side-view now — rank, player, rating, in a 288px column,
-   * because John asked for one in those words — and a column of actions does
+   * because the owner asked for one in those words — and a column of actions does
    * not belong in it. This panel is in the wide column and is literally the
    * people who played this game, which is what the criterion names. Both asks
    * are kept rather than one traded against the other.
@@ -128,7 +128,7 @@ export async function PlayedHere({ variant, title }: { variant: string; title: s
   const tagOf = (id: string | null | undefined) => (id ? tags.get(id) : undefined);
   /*
    * NOT HIDDEN WHEN EMPTY. This used to `return null` here, which is the thing
-   * John objected to: "empty tables are fine! show the table. Show nothing has
+   * the owner objected to: "empty tables are fine! show the table. Show nothing has
    * been played yet... and that's a change to have a link saying - be the first
    * to play!" A reader learns the shape of what the site keeps, and a game
    * nobody has played becomes an invitation instead of a silence. See Show The

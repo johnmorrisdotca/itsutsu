@@ -14,7 +14,7 @@ import { useSitePathname } from "@/lib/stranger/useSitePathname";
  * reading; the proxy remembers the answer and sends you back to the same
  * address without it, so nothing ends up carrying `?lang=` around.
  *
- * PLAIN ANCHORS, NOT `next/link`, AND THAT IS THE WHOLE BUG. John, on 0.126.0
+ * PLAIN ANCHORS, NOT `next/link`, AND THAT IS THE WHOLE BUG. The owner, on 0.126.0
  * in production: "BUG: Can't change back to ENG from JP."
  *
  * What happens with a `Link` is this. The click is a client-side navigation;
@@ -30,7 +30,7 @@ import { useSitePathname } from "@/lib/stranger/useSitePathname";
  * cached yet and the site is suddenly Japanese. Choosing English back appears
  * to do nothing at all, because by then the cache is full of Japanese. The
  * language cookie is httpOnly and lasts a year, so the only escape was
- * clearing site data — and the person most trapped by it was John, who does
+ * clearing site data — and the person most trapped by it was the owner, who does
  * not read Japanese.
  *
  * A language is a property of the whole document, not of one route transition,

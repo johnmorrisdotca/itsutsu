@@ -25,7 +25,7 @@ import { useSitePathname } from "@/lib/stranger/useSitePathname";
 const MENU_WIDTH_PX = 256;
 const MENU_EDGE_PX = 16;
 
-// `py-1.5` for the desk, where `TAP_HEIGHT` gives no height and the items sat touching (John, 2026-09-24: "compressed").
+// `py-1.5` for the desk, where `TAP_HEIGHT` gives no height and the items sat touching (the owner, 2026-09-24: "compressed").
 const ITEM = `flex items-center rounded-lg px-2 py-1.5 text-ink-soft hover:bg-rule/40 hover:text-ink ${TAP_HEIGHT}`;
 const DIVIDER = "my-1.5 border-t border-rule";
 
@@ -33,7 +33,7 @@ const DIVIDER = "my-1.5 border-t border-rule";
  * Who is signed in, in the header — one control that opens everything about
  * the reader's own account.
  *
- * John, 2026-09-23: "The Profile (John Morris) Inbox and SIgnout can all be one
+ * The owner, 2026-09-23: "The Profile (name) Inbox and SIgnout can all be one
  * menu item. Where you click on the Name to get a menu … that way the header is
  * always the same regardless of role." So the bar holds the sections of the
  * site and then this, and nothing else: the Admin link that used to sit in the
@@ -155,7 +155,7 @@ export function AccountMenu({
    * cache and redraws every server-rendered word in the new language, this
    * panel included, since `languages` arrives as a prop. The panel is client
    * state keyed to the path, and the path has not changed, so it is still
-   * open when the words come back. John, 2026-09-24: "Clicking on the
+   * open when the words come back. The owner, 2026-09-24: "Clicking on the
    * languages in the menu should NOT close the menu."
    *
    * The refresh is the part that matters, and `LanguagePicker.tsx` says why:

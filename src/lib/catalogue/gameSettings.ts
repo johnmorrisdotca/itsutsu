@@ -4,7 +4,7 @@ import type { GameSetting, WordLanguage, WordList } from "./gameSettings.types";
 
 /**
  * A LANGUAGE OR A WORD LIST IS A SETTING OF A GAME, NEVER A GAME OF ITS OWN.
- * John, 2026-09-28, at five Gomoji cards on one shelf — English, Kana, French,
+ * The owner, 2026-09-28, at five Gomoji cards on one shelf — English, Kana, French,
  * German and Pop: "just have 1 and allow language selection", then "this is
  * the correct way we should handle our language variants or corpus variants."
  *

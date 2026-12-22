@@ -112,7 +112,7 @@ export function passAndPlayPath(variant: string): string {
 /**
  * WHERE A SETTING OF A GAME LIVES: under its game, with the setting in the
  * query. A Gomoji in French is played at /games/gomoji/play?language=french,
- * never at an address of its own (John, 2026-09-28: "just have 1 and allow
+ * never at an address of its own (the owner, 2026-09-28: "just have 1 and allow
  * language selection"). The game's own pages — its front door, rules, family
  * and art — are one for every setting; the pages that are about one setting's
  * puzzles — a board, a set-up, a record, a table of the fastest, a member's

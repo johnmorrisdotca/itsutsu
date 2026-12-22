@@ -13,7 +13,7 @@ import { PHRASE_LENGTH } from "@/lib/phrase/phrase";
  * What moving is FOR is the person. Four words arranged into an order you
  * find memorable is most of how you remember them — "yo-yo zebra" is a
  * picture, "zebra yo-yo" is two words — and sliding a word into place is
- * simply satisfying, which matters on a screen a child uses. John asked for
+ * simply satisfying, which matters on a screen a child uses. The owner asked for
  * it twice. Do not remove the feature as pointless on the grounds that the
  * order does not matter: it does not matter to the hash, and it matters to
  * her.

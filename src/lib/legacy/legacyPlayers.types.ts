@@ -61,8 +61,8 @@ export type LegacyKind = "remembered" | "honorary" | "elsewhere";
  * One person's record at one site.
  *
  * A person is one person, so they are one row here however many sites they
- * played on: Chibi is on ItsYourTurn and on GoldToken, and John is Incognito
- * on one and John Morris on the other. Two rows cross-referencing each other
+ * played on: Chibi is on ItsYourTurn and on GoldToken, and the owner is Incognito
+ * on one and under his full name on the other. Two rows cross-referencing each other
  * would be two pages a visitor could land on for the same man, which is what
  * this shape exists to stop.
  *

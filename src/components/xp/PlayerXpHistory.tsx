@@ -19,7 +19,7 @@ import type { AwardWhose, PlayerXpHistoryProps } from "./xp.types";
 /**
  * HOW A PLAYER'S XP WAS EARNED, ON THEIR OWN PAGE.
  *
- * John, 2026-09-14: "I am on my profile page and there is NO indication how I
+ * The owner, 2026-09-14: "I am on my profile page and there is NO indication how I
  * got my XP. where is the XP history!!!!!" The standing at the top of a player's
  * page says the total and the level; this is the evidence under it — every
  * award, newest first, in runs of days with the day's whole total, and beside

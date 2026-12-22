@@ -14,7 +14,7 @@ const KNOWN_COUNT =
 /**
  * WHAT A LETTER KEY SAYS: its letter, and — when the guesses so far prove the
  * word holds it twice or more (`knownCounts`) — how many, as a small
- * superscript on the letter's top right. John, 2026-09-26, on a solved PRIOR:
+ * superscript on the letter's top right. The owner, 2026-09-26, on a solved PRIOR:
  * "A Keyboard where a Letter was used twice should show the (2) count
  * superscript badge on the Letter R."
  *

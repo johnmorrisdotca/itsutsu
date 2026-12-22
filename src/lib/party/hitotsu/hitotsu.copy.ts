@@ -2,7 +2,7 @@
 import type { VariantCopy } from "../../gomoku/variants.constants";
 
 /**
- * HITOTSU 一つ, 2026-09-30. John: "we should build Uno and party Uno versions.
+ * HITOTSU 一つ, 2026-09-30. The owner: "we should build Uno and party Uno versions.
  * Build out some of the most popular variants of Uno to add to the base one."
  *
  * The boxed game he named is a trademark, and its deck's look is its owner's;

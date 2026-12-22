@@ -6,7 +6,7 @@ import type { XpHistoryDay, XpLedgerRow } from "./xpHistory.types";
 /**
  * A PLAYER'S XP HISTORY, BY DAY — THE PURE HALF.
  *
- * John, 2026-09-14, on his own player page: "there is NO indication how I got my
+ * The owner, 2026-09-14, on his own player page: "there is NO indication how I got my
  * XP. where is the XP history!!!!!" The ledger was already readable — `/me`'s XP
  * tab has drawn it since XP-09 — but only to its owner, one award per line, with
  * nothing saying how a day went or where the total stood. This is what turns a

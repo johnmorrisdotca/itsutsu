@@ -138,7 +138,7 @@ export function describeRules(rules: RulesLike, say: Speaker): string {
    * row is not snapped retrospectively, and rows written before anything
    * snapped on the way in still carry impossible numbers — a Halma game
    * stored at 9 while sixteen columns are drawn in front of it, which is
-   * exactly what John found. Saying the row's number would be describing a
+   * exactly what the owner found. Saying the row's number would be describing a
    * board nobody can see.
    *
    * Games written since have their size settled on the way in, so for those

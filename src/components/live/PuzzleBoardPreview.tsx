@@ -75,7 +75,7 @@ const PAPER = "#ffffff";
  * screen's preview for a puzzle, as `BoardPreview` is for a game.
  *
  * It was a thumbnail — a screenshot of one 9×9, in a box of its own size,
- * that changed with nothing. John, 2026-09-24, beside Mini Reversi's wooden
+ * that changed with nothing. The owner, 2026-09-24, beside Mini Reversi's wooden
  * board redrawing at every size: "Each image is supposed to change based on
  * size and type… the inside of the board could be white because it's a place
  * where people write. But the rest of the board should look like the rest of
@@ -95,7 +95,7 @@ const PAPER = "#ffffff";
  *
  * A Gomoji is written on the board itself, not on paper, so its preview is its
  * own board with nothing typed (`GomojiGrid`), and the board's colour is chosen
- * on the patches under it, as a Reversi's is. John, 2026-09-25, at a Gomoji
+ * on the patches under it, as a Reversi's is. The owner, 2026-09-25, at a Gomoji
  * set-up with sizes and options and no board: "Show the Preview Board too.
  * And the Board colour options."
  */

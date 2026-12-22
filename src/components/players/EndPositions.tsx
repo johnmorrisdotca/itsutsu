@@ -28,7 +28,7 @@ function commonSize(games: readonly GameDetail[]): number {
 }
 
 /**
- * A PLAYER'S GAMES OF ONE KIND, EACH AS IT ENDED, on one picture. John,
+ * A PLAYER'S GAMES OF ONE KIND, EACH AS IT ENDED, on one picture. The owner,
  * 2026-09-23: "a mosaic of all their end games where they win (or lose)… download
  * all from the client side and it wouldn't be too intensive."
  *

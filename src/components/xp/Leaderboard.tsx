@@ -26,7 +26,7 @@ import { TABLE_SCROLL } from "@/components/ui/ui.constants";
  *
  * `RecordTable` owns every table of RECORDS on this site and it should: the
  * ladder, the members list, the computer players and every per-game standing
- * draw the same ten columns in the same order, and John asked for that
+ * draw the same ten columns in the same order, and the owner asked for that
  * consistency by name. It does not fit here, and the reason is its own argument
  * rather than a preference.
  *
@@ -191,7 +191,7 @@ export type LeaderboardProps = {
   gains: ReadonlyMap<string, XpGain>;
   /**
    * Each row's IP, all time, by member id (`ipTotalsOf`): what they have won,
-   * beside what they have taken part in. John, 2026-09-26: "We show people
+   * beside what they have taken part in. The owner, 2026-09-26: "We show people
    * earning their XP but no mention of IP anywhere". Absent is none won.
    */
   ip: ReadonlyMap<string, number>;

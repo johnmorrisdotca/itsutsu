@@ -69,7 +69,7 @@ const readOnly = true;
 
 /**
  * A FINISHED PUZZLE, REPLAYED AS IT WAS SOLVED, in a box that opens on its own
- * (`BoardFocus`). John, 2026-09-25: "Drilldown into solved puzzles doesn't
+ * (`BoardFocus`). The owner, 2026-09-25: "Drilldown into solved puzzles doesn't
  * work. Sudoku I couldn't see a game." — and 2026-09-26, on a past solve:
  * "viewing past game shows no scrubber and doesn't have the option to View As
  * a Modal."
@@ -229,7 +229,7 @@ export function FinishedPuzzle({
   /*
    * A Tsunagi board drawn as Tsunagi draws it, never as paper: its marbles, and its
    * lines where the answer is shown; the marbles alone where it is kept back.
-   * It had no branch here, so a solve's page drew an empty white square (John,
+   * It had no branch here, so a solve's page drew an empty white square (the owner,
    * 2026-09-26: "How is this a solved puzzle?").
    */
   if (kind === "tsunagi") {
