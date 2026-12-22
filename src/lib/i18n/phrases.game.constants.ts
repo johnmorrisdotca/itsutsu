@@ -159,7 +159,7 @@ export const PHRASES_GAME = {
   "game.rulesLocked": "The rules are fixed while a game is on. Start a new game to change them.",
   "game.centreDiscs": "Centre discs placed",
   "game.centreDiscsHint": "Two of each colour start in the centre, as in Othello. Off, and the players lay the first four themselves, as in the 1880s game.",
-  "game.noDrawLimitCannotDraw": "This game cannot end in a draw: a full board always joins one player's two sides. There is no length to set.",
+  "game.noDrawLimitCannotDraw": "This game cannot end in a draw: one side always wins. There is no length to set.",
   "game.noDrawLimitTooSmall": "This board is too small to need a length. A game of this size is over well before any share of the board has been played.",
   "game.noReading": "No reading in a game where stones move after they are placed.",
   // Are you still there?

@@ -314,7 +314,7 @@ export const PHRASES_PARTY = {
   "party.dice.pointsTo": "{points} points",
   "party.dice.scoresTo": "Banked, first to {points}",
   "party.dice.turnPoints": "{name}: {points} this turn",
-  "party.dice.pig.first": "Throw as often as you dare. A 1 loses the turn. First to {points} wins.",
+  "party.dice.pig.first": "Throw as often as you dare. A 1 loses the turn's points. First to {points} wins.",
   "party.dice.pig.rolled": "{name} threw a {die}: {points} this turn.",
   "party.dice.pig.bust": "{name} threw a 1 and lost {points}.",
   "party.dice.ten.first": "Throw six dice, set aside what scores, and bank before a throw scores nothing. First to {points} starts the last round.",

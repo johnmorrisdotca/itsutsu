@@ -90,7 +90,7 @@ export const PHRASES_PUZZLE = {
   "puzzle.rules.proofDeal": "Every deal can be won: the browser that deals it has already played it out to the last card, and deals none it has not.",
   "puzzle.rules.proofWinnable": "Every winnable deal can be won: the browser that deals it has already played it out to the last card, and a deal is only called winnable once it has. Any deal is the shuffle as it falls, and some of those cannot be won.",
   "puzzle.rules.proofCube": "Every scramble can be solved: it is made by turning a solved cube, so turning back the way it came always solves it, and any other way to every face one colour counts as well.",
-  "puzzle.rules.proofLayout": "Every deal can be cleared: the browser that deals it lays the tiles out pair by pair in reverse first, so the order it laid them in clears it, and any other order that clears it counts as well.",
+  "puzzle.rules.proofLayout": "Every deal can be cleared: the browser that deals it first works out an order for taking the pairs off, so that order clears it, and any other order that clears it counts as well.",
   "puzzle.rules.proofTiles": "Every bag can be finished: the browser that deals it lays its tiles out as one crossword first, and any other crossword of the same tiles counts as well.",
   "puzzle.rules.proofKuniate": "The country comes from the puzzle's number, so one address always asks for the same country, and the day's is the same for everybody.",
   "puzzle.rules.proofGrid": "Every puzzle has exactly one answer. The browser that makes it checks that before you see it, so there is never a grid with two answers or none.",

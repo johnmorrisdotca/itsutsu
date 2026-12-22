@@ -230,7 +230,7 @@ export const RULE_VARIANT_DISPLAY: Record<RuleVariant, VariantCopy> = {
       "Black opens with a single stone. From then on each player places two stones per turn.",
       "Six or more in a row wins.",
       "Nothing is forbidden and there is no swap: placing two stones a turn is what balances the first move.",
-      "A line of four with both ends open is already unstoppable, so threats arrive faster than in gomoku.",
+      "A line of four with both ends open takes both of your opponent's stones to block, so threats arrive faster than in gomoku.",
     ],
     board: "19×19 is the standard board. 15×15 gives a shorter game.",
   },
@@ -345,7 +345,7 @@ export const RULE_VARIANT_DISPLAY: Record<RuleVariant, VariantCopy> = {
       "The left edge joins the right, so a line may run off one side and continue on the other.",
       "Four in a row wins.",
     ],
-    board: "7×7 or 9×9.",
+    board: "7×7, 9×9 or 10×10.",
   },
   holeDrop: {
     label: "Hole Drop",
@@ -358,7 +358,7 @@ export const RULE_VARIANT_DISPLAY: Record<RuleVariant, VariantCopy> = {
       "One square, chosen at random when the game starts, is a hole. Nothing can rest on it, a falling stone drops past it, and no line runs through it.",
       "Four in a row wins.",
     ],
-    board: "7×7 or 9×9. The hole is never on the bottom row.",
+    board: "7×7, 9×9 or 10×10. The hole is never on the bottom row.",
   },
   hotDrop: {
     label: "Hot Drop",
@@ -372,7 +372,7 @@ export const RULE_VARIANT_DISPLAY: Record<RuleVariant, VariantCopy> = {
       "One random square is a hole that nothing can land on.",
       "Four in a row wins, the hotspot counting. A stone only ever counts for its own colour, so one dropped into the gap of your opponent's line blocks it.",
     ],
-    board: "7×7 or 9×9.",
+    board: "7×7, 9×9 or 10×10.",
   },
   clearDrop: {
     label: "Clear Drop",
@@ -385,7 +385,7 @@ export const RULE_VARIANT_DISPLAY: Record<RuleVariant, VariantCopy> = {
       "When the bottom row fills, it disappears and every stone above it drops one row. The game goes on.",
       "Four in a row wins, and a four made by the stone that fills the row wins before the row clears.",
     ],
-    board: "7×7 or 9×9.",
+    board: "7×7, 9×9 or 10×10.",
   },
   giveawayDrop: {
     label: "Giveaway Drop",
@@ -399,7 +399,7 @@ export const RULE_VARIANT_DISPLAY: Record<RuleVariant, VariantCopy> = {
       "You may not play directly on top of your opponent's last stone while any other column has room.",
       "If the board fills with no four, the player who opened wins.",
     ],
-    board: "7×7 or 9×9.",
+    board: "7×7, 9×9 or 10×10.",
   },
   wormDrop: {
     label: "Wormhole Drop",
@@ -425,7 +425,7 @@ export const RULE_VARIANT_DISPLAY: Record<RuleVariant, VariantCopy> = {
       "Four in a row wins.",
       "The board fills from the outside in, so the centre is the last ground to take.",
     ],
-    board: "7×7 or 9×9.",
+    board: "7×7, 9×9 or 10×10.",
   },
   twistFive: {
     label: "Twist Five",
@@ -566,7 +566,7 @@ export const RULE_VARIANT_DISPLAY: Record<RuleVariant, VariantCopy> = {
     rules: [
       "The centre starts with two discs of each colour on the diagonals.",
       "A disc goes only where it brackets one or more of the other colour in a straight run, with one of your own at the far end. Every bracketed run turns.",
-      "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck.",
+      "A colour with nowhere to go passes, and the other colour plays again. When both are stuck the game is over.",
       "When neither can move, the discs are counted. More wins; equal is a draw.",
     ],
     board: "8×8. The corners cannot be turned once taken, which is most of the strategy.",
@@ -622,10 +622,10 @@ export const RULE_VARIANT_DISPLAY: Record<RuleVariant, VariantCopy> = {
     rules: [
       "The centre starts with two discs of each colour on the diagonals, as on the small board.",
       "A disc goes only where it brackets one or more of the other colour in a straight run, with one of your own at the far end. Every bracketed run turns.",
-      "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck.",
+      "A colour with nowhere to go passes, and the other colour plays again. When both are stuck the game is over.",
       "When neither can move, the discs are counted. More wins; equal is a draw.",
     ],
-    board: "10×10, and only that. Ninety-six discs go down instead of sixty, and the edges are two squares farther from the centre, so the opening runs long before either side touches one.",
+    board: "10×10, and only that. Ninety-six discs go down instead of sixty, and the edges are one square farther from the centre, so the opening runs long before either side touches one.",
   },
   honeycomb: {
     label: "Honeycomb",
@@ -637,7 +637,7 @@ export const RULE_VARIANT_DISPLAY: Record<RuleVariant, VariantCopy> = {
     rules: [
       "The centre cell is sealed. The six cells round it start with three discs of each colour, alternating round the ring.",
       "A disc goes only where it brackets one or more of the other colour in a straight run along one of the six lattice directions, with one of your own at the far end. Every bracketed run turns.",
-      "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck.",
+      "A colour with nowhere to go passes, and the other colour plays again. When both are stuck the game is over.",
       "When neither can move, the discs are counted. More wins; equal is a draw.",
     ],
     board: "Four hexagons, all with the centre sealed: 91 cells at six a side, which is the board Hexversi is played on; 37 at four for a quick game; 61 at five; and 127 at seven, which runs about half as long again as the 91. The six corners cannot be turned once taken, which is most of the strategy, as on the square.",
@@ -683,7 +683,7 @@ export const RULE_VARIANT_DISPLAY: Record<RuleVariant, VariantCopy> = {
     rules: [
       "The board is a hexagon of hexagon cells; a stone sits where the lines cross, and each point touches six others, as Hex's own board does. Nothing is sealed at the centre — the first stone of the game may go there.",
       "Players take turns placing one stone on an empty point.",
-      "A line only runs along three of the six neighbour directions — the lattice's own axes. The other two directions a square board would read as diagonals are not lines here.",
+      "A line only runs along the lattice's own three axes, one for each opposite pair of the six neighbour directions. The other diagonal a square board would have is not a line here.",
       "Five or more stones of one colour in an unbroken line along one of those three axes wins.",
       "Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it.",
     ],
@@ -818,7 +818,7 @@ export const RULE_VARIANT_DISPLAY: Record<RuleVariant, VariantCopy> = {
       "Nothing is ever captured. A piece jumped over stays exactly where it is.",
       "The first side to fill the point directly opposite its own wins.",
     ],
-    board: "The standard 121-hole star board, ten pieces a side, playing point to point straight across it. The full board seats up to six; this site plays the two-player form, the two points furthest apart.",
+    board: "The standard 121-hole star board, ten pieces a side, playing point to point straight across it. The full board seats up to six; this game is the two-player form, the two points furthest apart.",
   },
   go: {
     label: "Go",
@@ -831,7 +831,7 @@ export const RULE_VARIANT_DISPLAY: Record<RuleVariant, VariantCopy> = {
     rules: [
       "Players take turns placing one stone on any empty intersection. Black always opens. Stones never move once placed.",
       "A stone touches its orthogonal neighbours only, not the diagonals. A connected group of one colour shares its liberties — the empty points touching any stone in it — and a group with none left is captured, every stone of it, at once.",
-      "You may not play a stone that would leave your own group with no liberties, unless doing so captures an enemy group and so gives it one. A move that would exactly retake the single stone a capture just lifted is forbidden for one turn — the ko rule — so a capture cannot be instantly undone.",
+      "You may not play a stone that would leave your own group with no liberties, unless doing so captures an enemy group and so gives it one. When a capture lifts a single stone, playing straight back onto its point is forbidden for one turn — the ko rule — so a capture cannot be instantly undone.",
       "Either side may pass instead of playing. Two passes in a row end the game.",
       "The board is then counted: every stone left on it, plus every empty point surrounded by one colour alone, is a point for that colour. White receives a fixed 6.5-point bonus, komi, for playing second. Higher total wins; the half point means it is never a tie.",
     ],

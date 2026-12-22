@@ -178,7 +178,7 @@ export const SHAPE_COPY = {
 export const MEIKYUU_COPY = {
   /** The set-up's note under the levels' options: what a level is. */
   levelsNote:
-    `A level is a maze, the same for everybody, and each size has ${MEIKYUU_LEVELS_A_SIZE} levels in order from easy to hard (${MEIKYUU_COLOSSAL_LEVELS_A_SIZE} for each colossal one, ${MEIKYUU_SOLID_LEVELS_A_SIZE} for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with.`,
+    `A level is a maze, the same for everybody, and each size has ${MEIKYUU_LEVELS_A_SIZE} levels in order from easy to hard (${MEIKYUU_COLOSSAL_LEVELS_A_SIZE} for each colossal one, ${MEIKYUU_SOLID_LEVELS_A_SIZE} for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock to run out, so a time on it is one anybody can be compared with.`,
   /** The front door's line for the levels: how many there are of each size, read from the sizes and never typed. */
   levelsLine: `${MEIKYUU_LEVELS_A_SIZE} levels in each of four sizes (${MEIKYUU_SIZE_WORDS.join(", ")}) and in each of six tall ones for a phone held upright, each size easy to hard, ${MEIKYUU_COLOSSAL_LEVELS_A_SIZE} in each of two colossal ones of about ten thousand cells, and ${MEIKYUU_SOLID_LEVELS_A_SIZE} in each of five sizes of eighteen solids to turn.`,
   /** The line under the board before the first stroke. */

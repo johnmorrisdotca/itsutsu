@@ -9,7 +9,7 @@ export const PHRASES_PWORD = {
   "pword.headStart.dodge": "A word that dodges hides nothing yet, so there is nothing to turn black before the first guess.",
   "pword.headStart.backwards": "Played backwards, a head start would only take letters away, so there is none.",
   "pword.headStart.notEasy": "A head start is for easy: choose Easy to have one.",
-  "pword.headStart.chosen": "{count} {unit} not in {which} start black: a free guess that uses no row. It costs {points} points.",
+  "pword.headStart.chosen": "{count} {unit} not in {which} start black: a guess that uses no row. It costs {points} points.",
   "pword.headStart.letters": "letters",
   "pword.headStart.kana": "kana",
   "pword.headStart.whichFour": "any of the four words",

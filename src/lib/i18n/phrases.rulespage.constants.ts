@@ -58,7 +58,7 @@ export const PHRASES_RULESPAGE = {
   "rulespage.play.millsEnd": "Fifty moves each with no man laid or taken is a draw: that count is this site's, not an old rule.",
   "rulespage.object.starFill":
     "Be the first to fill the point of the star directly opposite yours with your own pieces. Nothing is captured and no line counts for anything.",
-  "rulespage.object.starBlock": "A side that keeps pieces at home to block still loses once every other cell of the far point is taken.",
+  "rulespage.object.starBlock": "A side that keeps pieces at home to block still loses once every other cell of its point is taken.",
   "rulespage.object.flipsFewer": "Finish with fewer discs than the other colour. Everything turns as usual; the object is upside down.",
   "rulespage.object.flipsMore": "Finish with more discs than the other colour.",
   "rulespage.object.flipsEnd": "The game ends when neither colour has a legal move — usually a full board. Equal counts are a draw.",
@@ -150,7 +150,7 @@ export const PHRASES_RULESPAGE = {
   "rulespage.play.goCapture":
     "A stone touches its four orthogonal neighbours, not the diagonals. Play a stone that leaves an adjacent enemy group with no liberty left anywhere and the whole group comes off the board at once.",
   "rulespage.play.goKo":
-    "You may not play into your own group's last liberty unless the same move captures an enemy group and so opens one. You may not immediately retake the single stone a capture just lifted — the ko rule — though playing anywhere else first, even a pass, clears it.",
+    "You may not play into your own group's last liberty unless the same move captures an enemy group and so opens one. If a capture lifts a single stone of yours, you may not play straight back onto its point — the ko rule — though playing anywhere else first, even a pass, clears it.",
   "rulespage.play.goPass":
     "Either side may pass instead of playing. Two passes in a row end the game and it is counted: every stone on the board plus every empty point surrounded by one colour alone, with a fixed 6.5-point bonus for white.",
   "rulespage.play.pieces":

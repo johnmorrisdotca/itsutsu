@@ -28,7 +28,7 @@ export function tobiishiMarks(size: number): number {
 export const TOBIISHI_COPY = {
   /** The set-up's note under the levels' options: what a level is. */
   levelsNote:
-    "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with.",
+    "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock to run out, so a time on it is one anybody can be compared with.",
   /** The front door's line for the levels: how many there are of each length, read from the sizes and never typed. */
   levelsLine: `${TOBIISHI_SIZES.map((size) => `${TOBIISHI_LEVELS_A_SIZE} of ${tobiishiJumpsWord(size)}`).join(", ")}: nine boards, three goal holes each.`,
   /** The line under the board before the first jump. */

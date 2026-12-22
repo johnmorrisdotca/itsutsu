@@ -102,7 +102,7 @@ export const SUIDO_COPY = {
   levelsLine: "Also fixed levels at each of 16 sizes, easy to hard: 256 at each from 5×5 to 14×14 and the long boards 5×7, 6×10 and 8×14, and 64 at each of the huge 20×20, 28×28 and 20×50.",
   /** Said on the disabled Hint press of a level, which has none to choose. */
   levelsNoHint: "A level has no hint, so a time on it is one anybody can be compared with",
-  levelsNoHelp: "A level has no hint and no clock, so a time on it is one anybody can be compared with.",
+  levelsNoHelp: "A level has no hint and no clock to run out, so a time on it is one anybody can be compared with.",
   howTo: "Tap a piece to turn it a quarter. The water runs from the pump along every pipe that joins, and drips out of any open end.",
   turn: "Turn",
   /** The line under the board: how far the water has got, and how many open ends still leak. */

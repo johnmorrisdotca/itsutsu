@@ -23,7 +23,7 @@ export const PHRASES_LIVE = {
   "live.previewDealt": "This game scatters its board, so the one you play will be different.",
   // Playing a particular opponent
   "live.against": "Against {who}",
-  "live.againstHint": "{who} is who you are playing. Choose the game and the rules, and the game is in their list the moment you start it — there is nothing for them to accept.",
+  "live.againstHint": "{who} is who you are playing. Choose the game and the rules, and the game is in their list the moment you start it. A person has to accept before it begins; a computer simply plays.",
   "live.again": "Play {who} again",
   "live.againHint": "The same board, the same rules and the same clock as last time against {who}, with the colours swapped — you take {colour}. Everything below is already filled in, so this is a confirmation; change anything you would rather play differently.",
   "live.againChanged": "You have changed something, so this starts a new game against the same player rather than a repeat of the last one. The colours are drawn the ordinary way: you open.",

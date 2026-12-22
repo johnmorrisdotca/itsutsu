@@ -229,7 +229,7 @@ export const PARTY_DISPLAY: Record<PartyKind, VariantCopy> = {
       "A game is played to a score, 5, 10 (the usual game), 25 or 50 points: the first player to reach it wins. Or it is played for a number of rounds, 10, 20 or 50: the most points when they are up wins, and players level on the most share the win.",
     ],
     board:
-      "The more dice each player rolls, the more their totals gather round the middle, so a tie for the highest is rarer; one die with few sides makes war common. The set-up shows the exact odds of every throw for the table you choose. Nothing is hidden, so there is no hand to pass: anybody at the table presses Roll.",
+      "The more dice each player rolls, the more totals there are to land on, so a tie for the highest is rarer; one die with few sides makes war common. The set-up shows the exact odds of every throw for the table you choose. Nothing is hidden, so there is no hand to pass: anybody at the table presses Roll.",
   },
   // The backgammon games' copy, kept beside their rules (`sugoroku.copy.ts`).
   ...SUGOROKU_DISPLAY,

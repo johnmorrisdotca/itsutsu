@@ -31,7 +31,7 @@ export const HACHINOSU_DISPLAY: VariantCopy = {
   tagline: "Make words from seven letters, always using the one in the middle.",
   inspiredBy: "the seven-letter hive of words",
   origin:
-    "Seven letters in a ring round one more is a word puzzle the newspapers made a habit of. 蜂の巣 means a beehive. The hives here are made by our own code from Kotoba, our open-source word lists, which are built from real dictionaries of each language.",
+    "Six letters in a ring round one more is a word puzzle the newspapers made a habit of. 蜂の巣 means a beehive. The hives here are made by our own code from Kotoba, our open-source word lists, which are built from real dictionaries of each language.",
   rules: [
     "Make words of four letters or more from the seven in the hive. Every word must use the centre letter, and a letter can be used as often as you like.",
     "A four-letter word is worth 1 point. A longer one is worth a point for each of its letters.",

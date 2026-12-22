@@ -43,7 +43,7 @@ export const PHRASES_POINTS = {
   "points.max.game": "Game",
   "points.max.most": "Most, by board",
   "points.puzzle.title": "What a puzzle pays",
-  "points.puzzle.intro": "Every puzzle is priced on one scale: {least} for the smallest and easiest, up to {most} for the biggest and hardest. A bigger board or a harder level pays more, and the price is the same for every player. Meikyuu, Suido and Tsunagi have 256 levels in each size (128 in each of Meikyuu's two colossal ones, and 64 on Suido's three huge boards), from easiest to hardest, and the later a level comes the more it pays, up to {top}.",
+  "points.puzzle.intro": "Every puzzle is priced on one scale: {least} for the smallest and easiest, up to {most} for the biggest and hardest. A bigger board or a harder level pays more, and the price is the same for every player. Meikyuu, Suido and Tsunagi have up to 256 levels in each size, from easiest to hardest, and the later a level comes the more it pays, up to {top}.",
   "points.puzzle.hints": "Each Check or Hint takes some of the price off, in proportion to the points it cost the puzzle's own score.",
   "points.puzzle.words": "A word puzzle, Kumimoji and Koushi pay half the price for finishing and half for how well it went. A word that ran out of guesses pays only for what it found.",
   "points.puzzle.best": "Your best solve of each puzzle counts once.",

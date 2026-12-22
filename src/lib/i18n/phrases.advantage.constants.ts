@@ -19,7 +19,7 @@ export const PHRASES_ADVANTAGE = {
   "advantage.unreadableTurning": "A quarter of the board turns after every stone. Nothing counted about this position survives the next move intact, so any reading of it would be out of date before it was shown.",
   "advantage.unreadableQueued": "Pieces here cover several points at once, and what you may play next is whatever the queue hands you. A reading of lines assumes single stones placed freely, and neither is true here.",
   "advantage.unreadableConnection": "The whole position is one question — whether a chain reaches side to side — and it is not a question a count of stones can answer. One stone can join two groups and settle a board that looked even.",
-  "advantage.unreadableSquare": "The win is a square rather than a line, and both sides keep the same four pieces from first move to last. There is nothing to count that is not equal, and no line to read.",
+  "advantage.unreadableSquare": "The win is four in a line or in a square, made by pieces that keep moving, and both sides have the same four. There is nothing to count that is not equal, and no line that stays put to be read.",
   "advantage.unreadableAsymmetric": "The two players do not want the same thing here: one is trying to make a line, the other to prevent every line. There is no single quantity both sides can be ahead on.",
   "advantage.unreadableShared": "The stones do not belong to a colour in this game, so there is no black position and no white one to weigh against each other — only the shape both players are building together.",
   // The threats reading, in words

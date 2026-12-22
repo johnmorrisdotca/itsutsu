@@ -8,7 +8,7 @@
 export const PHRASES_REPORTS = {
   "reports.open": "Report a problem",
   "reports.title": "Report a problem",
-  "reports.intro": "Tell us what went wrong and what you were doing. With it we keep the page you were on, the version, the date and a screenshot if you add one, and nothing else.",
+  "reports.intro": "Tell us what went wrong and what you were doing. With it we keep the page you were on, the version, the date, your name on this site if you are signed in, and a screenshot if you add one.",
   "reports.checking": "One moment…",
   "reports.paused": "Reporting is paused for a moment. Please try again a little later.",
   "reports.sent": "Thank you. It has reached us, with the page you were on.",
