@@ -3,549 +3,549 @@
     "tables": {
       "hitotsuHouse": {
         "stacking": {
-          "legend": ["Stacking draw cards", "Stacking draw cards"],
+          "legend": ["加牌叠加", "Stacking draw cards"],
           "names": {
-            "off": ["Off", "Off"],
-            "same": ["Same card", "Same card"],
-            "any": ["Any draw card", "Any draw card"]
+            "off": ["关闭", "Off"],
+            "same": ["同牌叠加", "Same card"],
+            "any": ["任意加牌", "Any draw card"]
           },
           "lines": {
-            "off": ["A draw card is taken at once.", "A draw card is taken at once."],
-            "same": ["+2 on +2, +4 on +4: the next takes the total.", "+2 on +2, +4 on +4: the next takes the total."],
-            "any": ["Progressive: any draw card on any.", "Progressive: any draw card on any."]
+            "off": ["加牌要立即摸。", "A draw card is taken at once."],
+            "same": ["+2叠+2，+4叠+4：下一位摸总数。", "+2 on +2, +4 on +4: the next takes the total."],
+            "any": ["累进：任意加牌可叠在任意加牌上。", "Progressive: any draw card on any."]
           }
         },
         "jumpIn": {
-          "legend": ["Jump-in", "Jump-in"],
-          "on": ["Play an identical card out of turn.", "Play an identical card out of turn."],
-          "off": ["Nobody plays out of turn.", "Nobody plays out of turn."],
-          "people": ["Played with one person and computers.", "Played with one person and computers."]
+          "legend": ["插牌", "Jump-in"],
+          "on": ["可以不按顺序打出一张完全相同的牌。", "Play an identical card out of turn."],
+          "off": ["不能不按顺序出牌。", "Nobody plays out of turn."],
+          "people": ["一个真人和机器人对战时使用。", "Played with one person and computers."]
         },
         "sevenZero": {
-          "legend": ["Sevens and zeros", "Sevens and zeros"],
-          "on": ["A 7 swaps hands; a 0 passes every hand on.", "A 7 swaps hands; a 0 passes every hand on."],
-          "off": ["Sevens and zeros are plain numbers.", "Sevens and zeros are plain numbers."]
+          "legend": ["七和零", "Sevens and zeros"],
+          "on": ["打出7交换手牌；打出0让所有人的手牌依次传给下一位。", "A 7 swaps hands; a 0 passes every hand on."],
+          "off": ["七和零只是普通数字牌。", "Sevens and zeros are plain numbers."]
         },
         "drawToMatch": {
-          "legend": ["Drawing", "Drawing"],
-          "on": ["Draw until a card goes.", "Draw until a card goes."],
-          "off": ["Draw one card.", "Draw one card."]
+          "legend": ["摸牌", "Drawing"],
+          "on": ["一直摸到有牌可出为止。", "Draw until a card goes."],
+          "off": ["只摸一张牌。", "Draw one card."]
         },
         "wildFour": {
-          "legend": ["Wild Draw Four", "Wild Draw Four"],
+          "legend": ["万能+4", "Wild Draw Four"],
           "names": {
-            "challenge": ["May be challenged", "May be challenged"],
-            "strict": ["No bluffing", "No bluffing"]
+            "challenge": ["可质疑", "May be challenged"],
+            "strict": ["禁止诈出", "No bluffing"]
           },
           "lines": {
-            "challenge": ["Play it any time; the next player may challenge.", "Play it any time; the next player may challenge."],
-            "strict": ["Only with nothing of the colour; no challenge.", "Only with nothing of the colour; no challenge."]
+            "challenge": ["随时可以打出；下一位玩家可以质疑。", "Play it any time; the next player may challenge."],
+            "strict": ["只有手里没有该颜色的牌时才能打出；不能质疑。", "Only with nothing of the colour; no challenge."]
           }
         }
       },
       "hitotsu": {
-        "lead": ["Hitotsu for two to eight round one phone or tablet, with a computer in any seat — or choose Several devices, and each plays on their own. Match the colour or the number, and call Hitotsu! with one card left. Nothing here is rated.", "Hitotsu for two to eight round one phone or tablet, with a computer in any seat — or choose Several devices, and each plays on their own. Match the colour or the number, and call Hitotsu! with one card left. Nothing here is rated."],
-        "mode": ["Which game?", "Which game?"],
-        "classic": ["Classic", "Classic"],
-        "classicLine": ["Seven cards each, to 500, the published rules.", "Seven cards each, to 500, the published rules."],
-        "party": ["Party", "Party"],
-        "partyLine": ["Five cards each, one hand, and the party rules on.", "Five cards each, one hand, and the party rules on."],
-        "howMany": ["How many are playing?", "How many are playing?"],
-        "length": ["How long", "How long"],
-        "oneHand": ["One hand", "One hand"],
-        "to": ["To {0}", "To {0}"],
-        "seats": ["Who sits where", "Who sits where"],
-        "house": ["House rules", "House rules"],
-        "on": ["On", "On"],
-        "off": ["Off", "Off"],
-        "start": ["Start", "Start"],
-        "computer": ["Computer", "Computer"],
-        "onePerson": ["Every table needs a person: at least one seat is yours.", "Every table needs a person: at least one seat is yours."],
-        "kept": ["Kept in this browser: leave and come back, and it is here.", "Kept in this browser: leave and come back, and it is here."],
-        "yourHand": ["Your hand", "Your hand"],
-        "handOf": ["{0}'s hand", "{0}'s hand"],
-        "passTo": ["Pass the device to {0}", "Pass the device to {0}"],
-        "passNote": ["Nobody's cards are shown until they have it.", "Nobody's cards are shown until they have it."],
-        "ready": ["I am {0}: show my cards", "I am {0}: show my cards"],
-        "thinking": ["{0} is thinking…", "{0} is thinking…"],
-        "toPlay": ["{0} to play", "{0} to play"],
-        "follow": ["{0} to follow", "{0} to follow"],
+        "lead": ["Hitotsu适合两到八人围着一部手机或平板玩，任何座位都可以由机器人坐——也可以选择“多台设备”，各玩各的。出同颜色或同数字的牌，只剩一张牌时要喊“Hitotsu！”。这里不计等级分。", "Hitotsu for two to eight round one phone or tablet, with a computer in any seat — or choose Several devices, and each plays on their own. Match the colour or the number, and call Hitotsu! with one card left. Nothing here is rated."],
+        "mode": ["玩哪种？", "Which game?"],
+        "classic": ["经典", "Classic"],
+        "classicLine": ["每人七张牌，先到500分获胜，按正式规则。", "Seven cards each, to 500, the published rules."],
+        "party": ["派对", "Party"],
+        "partyLine": ["每人五张牌，只玩一手，并启用派对规则。", "Five cards each, one hand, and the party rules on."],
+        "howMany": ["几个人玩？", "How many are playing?"],
+        "length": ["时长", "How long"],
+        "oneHand": ["一手牌", "One hand"],
+        "to": ["到{0}分", "To {0}"],
+        "seats": ["谁坐哪里", "Who sits where"],
+        "house": ["自定规则", "House rules"],
+        "on": ["开", "On"],
+        "off": ["关", "Off"],
+        "start": ["开始", "Start"],
+        "computer": ["机器人", "Computer"],
+        "onePerson": ["每桌至少要有一个真人：至少一个座位是你的。", "Every table needs a person: at least one seat is yours."],
+        "kept": ["保存在这个浏览器中：离开后再回来，牌局还在。", "Kept in this browser: leave and come back, and it is here."],
+        "yourHand": ["你的手牌", "Your hand"],
+        "handOf": ["{0}的手牌", "{0}'s hand"],
+        "passTo": ["把设备交给{0}", "Pass the device to {0}"],
+        "passNote": ["在对方拿到设备前，不会显示任何人的牌。", "Nobody's cards are shown until they have it."],
+        "ready": ["我是{0}：显示我的牌", "I am {0}: show my cards"],
+        "thinking": ["{0}正在思考……", "{0} is thinking…"],
+        "toPlay": ["轮到{0}出牌", "{0} to play"],
+        "follow": ["{0}需要跟牌", "{0} to follow"],
         "round": {
           "by": 0,
           "is": {
-            "true": ["Play goes to the left ↻", "Play goes to the left ↻"],
-            "false": ["Play goes to the right ↺", "Play goes to the right ↺"]
+            "true": ["向左出牌↻", "Play goes to the left ↻"],
+            "false": ["向右出牌↺", "Play goes to the right ↺"]
           },
-          "other": ["Play goes to the left ↻", "Play goes to the left ↻"]
+          "other": ["向左出牌↻", "Play goes to the left ↻"]
         },
-        "facing": ["{0} faces +{1}: stack a draw card, or take them.", "{0} faces +{1}: stack a draw card, or take them."],
-        "challengeOpen": ["{0}: take the four, or challenge {1}'s Wild Draw Four.", "{0}: take the four, or challenge {1}'s Wild Draw Four."],
-        "drew": ["{0} drew: play the card drawn if it goes, or keep it.", "{0} drew: play the card drawn if it goes, or keep it."],
+        "facing": ["{0}面对+{1}：叠上一张加牌，或者摸牌。", "{0} faces +{1}: stack a draw card, or take them."],
+        "challengeOpen": ["{0}：摸四张，或者质疑{1}打出的万能+4。", "{0}: take the four, or challenge {1}'s Wild Draw Four."],
+        "drew": ["{0}摸了一张牌：能出就打出这张牌，否则留下。", "{0} drew: play the card drawn if it goes, or keep it."],
         "stock": {
           "by": 0,
           "is": {
-            "0": ["No stock", "No stock"]
+            "0": ["牌堆已空", "No stock"]
           },
-          "other": ["{0} to draw", "{0} to draw"]
+          "other": ["{0}张待摸", "{0} to draw"]
         },
-        "play": ["Play", "Play"],
-        "playWhy": ["Choose a card that matches the colour or the number.", "Choose a card that matches the colour or the number."],
-        "notThat": ["That card does not go on this one.", "That card does not go on this one."],
-        "draw": ["Draw", "Draw"],
-        "keep": ["Keep it", "Keep it"],
-        "pass": ["Pass", "Pass"],
-        "take": ["Take {0}", "Take {0}"],
-        "challenge": ["Challenge", "Challenge"],
-        "call": ["Hitotsu!", "Hitotsu!"],
-        "called": ["Hitotsu! called", "Hitotsu! called"],
-        "callHelp": ["Call it before your second-last card goes down, or take two.", "Call it before your second-last card goes down, or take two."],
-        "jumpIn": ["Jump in", "Jump in"],
-        "callColour": ["Call {0}", "Call {0}"],
-        "swapWith": ["Swap with {0}", "Swap with {0}"],
+        "play": ["出牌", "Play"],
+        "playWhy": ["请选一张与颜色或数字相同的牌。", "Choose a card that matches the colour or the number."],
+        "notThat": ["这张牌不能出在这张牌上。", "That card does not go on this one."],
+        "draw": ["摸牌", "Draw"],
+        "keep": ["留下", "Keep it"],
+        "pass": ["跳过", "Pass"],
+        "take": ["摸{0}张", "Take {0}"],
+        "challenge": ["质疑", "Challenge"],
+        "call": ["Hitotsu！", "Hitotsu!"],
+        "called": ["已喊Hitotsu！", "Hitotsu! called"],
+        "callHelp": ["要在打出倒数第二张牌之前喊，否则罚摸两张。", "Call it before your second-last card goes down, or take two."],
+        "jumpIn": ["插牌", "Jump in"],
+        "callColour": ["选择{0}色", "Call {0}"],
+        "swapWith": ["与{0}交换", "Swap with {0}"],
         "cards": {
           "by": 0,
           "is": {
-            "1": ["1 card", "1 card"]
+            "1": ["1张牌", "1 card"]
           },
-          "other": ["{0} cards", "{0} cards"]
+          "other": ["{0}张牌", "{0} cards"]
         },
-        "one": ["Hitotsu!", "Hitotsu!"],
-        "over": ["Game over", "Game over"],
-        "won": ["{0} won.", "{0} won."],
-        "again": ["Play again, same table", "Play again, same table"],
-        "scores": ["Scores", "Scores"],
-        "scoreWords": ["Points, first to the total wins", "Points, first to the total wins"],
-        "handWords": ["One hand: first out wins", "One hand: first out wins"],
-        "about": ["About Hitotsu, its rules and its family", "About Hitotsu, its rules and its family"],
-        "playButton": ["Play →", "Play →"],
-        "card": ["Cards on this device", "Cards on this device"],
-        "idleDetail": ["Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
-        "idleKept": ["This game is kept in this browser. It will be here when you come back.", "This game is kept in this browser. It will be here when you come back."]
+        "one": ["Hitotsu！", "Hitotsu!"],
+        "over": ["游戏结束", "Game over"],
+        "won": ["{0}获胜。", "{0} won."],
+        "again": ["再来一局，原班人马", "Play again, same table"],
+        "scores": ["得分", "Scores"],
+        "scoreWords": ["按得分计，先达到总分者获胜", "Points, first to the total wins"],
+        "handWords": ["一手牌：先出完者获胜", "One hand: first out wins"],
+        "about": ["关于Hitotsu、它的规则和所属系列", "About Hitotsu, its rules and the series it belongs to"],
+        "playButton": ["开始→", "Play →"],
+        "card": ["本设备上的牌局", "Cards on this device"],
+        "idleDetail": ["这一桌已有几分钟没有动静。这里没有棋钟，游戏会一直等待。", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
+        "idleKept": ["这局游戏保存在这个浏览器中，你回来时它还在。", "This game is kept in this browser. It will be here when you come back."]
       },
       "yacht": {
-        "lead": ["Yacht for one to eight round one phone or tablet, with a computer in any seat you like: five dice, three rolls, a sheet of thirteen boxes. Nothing here is rated or kept anywhere but this browser.", "Yacht for one to eight round one phone or tablet, with a computer in any seat you like: five dice, three rolls, a sheet of thirteen boxes. Nothing here is rated or kept anywhere but this browser."],
-        "play": ["Play Yacht", "Play Yacht"],
-        "howMany": ["How many are playing?", "How many are playing?"],
-        "alone": ["Alone: fill the sheet and beat your best.", "Alone: fill the sheet and beat your best."],
-        "seats": ["Who is at the table", "Who is at the table"],
-        "computer": ["Computer", "Computer"],
-        "computerHelp": ["A computer plays this seat, in this browser.", "A computer plays this seat, in this browser."],
-        "roll": ["Roll", "Roll"],
-        "rollFirst": ["Roll the dice", "Roll the dice"],
+        "lead": ["Yacht（快艇骰子）适合一到八人围着一部手机或平板玩，任何座位都可以由机器人坐：五个骰子，三次掷骰，一张有十三个格子的计分表。这里不计等级分，数据也只保存在这个浏览器中。", "Yacht for one to eight round one phone or tablet, with a computer in any seat you like: five dice, three rolls, a sheet of thirteen boxes. Nothing here is rated or kept anywhere but this browser."],
+        "play": ["玩快艇骰子", "Play Yacht"],
+        "howMany": ["几个人玩？", "How many are playing?"],
+        "alone": ["单人：填满计分表，打破你的最高分。", "Alone: fill the sheet and beat your best."],
+        "seats": ["谁在桌边", "Who is at the table"],
+        "computer": ["机器人", "Computer"],
+        "computerHelp": ["这个座位由机器人在这个浏览器中代玩。", "A computer plays this seat, in this browser."],
+        "roll": ["掷骰子", "Roll"],
+        "rollFirst": ["掷骰子", "Roll the dice"],
         "rollsLeft": {
           "by": 0,
           "is": {
-            "1": ["1 roll left", "1 roll left"]
+            "1": ["还剩1次掷骰", "1 roll left"]
           },
-          "other": ["{0} rolls left", "{0} rolls left"]
+          "other": ["还剩{0}次掷骰", "{0} rolls left"]
         },
-        "noRolls": ["No rolls left: choose a box", "No rolls left: choose a box"],
-        "tapToHold": ["Tap a die to hold it; tap a box to score.", "Tap a die to hold it; tap a box to score."],
-        "tapTray": ["Tap the tray or press Roll to throw.", "Tap the tray or press Roll to throw."],
-        "held": ["Held", "Held"],
+        "noRolls": ["没有掷骰次数了：请选一个格子", "No rolls left: choose a box"],
+        "tapToHold": ["点按骰子可保留；点按格子可计分。", "Tap a die to hold it; tap a box to score."],
+        "tapTray": ["点按骰盘或按“掷骰子”来掷骰。", "Tap the tray or press Roll to throw."],
+        "held": ["已保留", "Held"],
         "turn": {
           "by": 1,
           "is": {
-            "0": ["{0} to roll", "{0} to roll"]
+            "0": ["轮到{0}掷骰子", "{0} to roll"]
           },
-          "other": ["{0}: roll {1} of 3", "{0}: roll {1} of 3"]
+          "other": ["{0}：第{1}次掷骰，共3次", "{0}: roll {1} of 3"]
         },
-        "thinking": ["{0} is rolling…", "{0} is rolling…"],
-        "wrote": ["{0} scored {1} for {2}.", "{0} scored {1} for {2}."],
-        "sheet": ["Score sheet", "Score sheet"],
-        "box": ["Box", "Box"],
-        "upper": ["Upper total", "Upper total"],
-        "bonus": ["Bonus (63 or more)", "Bonus (63 or more)"],
-        "total": ["Total", "Total"],
-        "highestWins": ["Highest total wins.", "Highest total wins."],
-        "wins": ["{0} wins!", "{0} wins!"],
-        "share": ["{0} share the win.", "{0} share the win."],
-        "aloneScored": ["Your sheet is full: {0} points.", "Your sheet is full: {0} points."],
-        "sound": ["Sound", "Sound"],
-        "soundOn": ["Dice sound on", "Dice sound on"],
-        "soundOff": ["Dice sound off", "Dice sound off"],
-        "about": ["About Yacht and its rules", "About Yacht and its rules"]
+        "thinking": ["{0}正在掷骰子……", "{0} is rolling…"],
+        "wrote": ["{0}在“{2}”记了{1}分。", "{0} scored {1} for {2}."],
+        "sheet": ["计分表", "Score sheet"],
+        "box": ["格子", "Box"],
+        "upper": ["上区小计", "Upper total"],
+        "bonus": ["奖励（63分及以上）", "Bonus (63 or more)"],
+        "total": ["总分", "Total"],
+        "highestWins": ["总分最高者获胜。", "Highest total wins."],
+        "wins": ["{0}获胜！", "{0} wins!"],
+        "share": ["{0}并列获胜。", "{0} share the win."],
+        "aloneScored": ["你的计分表已填满：{0}分。", "Your sheet is full: {0} points."],
+        "sound": ["声音", "Sound"],
+        "soundOn": ["骰子声音已开启", "Dice sound on"],
+        "soundOff": ["骰子声音已关闭", "Dice sound off"],
+        "about": ["关于快艇骰子及其规则", "About Yacht and its rules"]
       },
       "yachtBoxes": {
         "ones": {
-          "name": ["Ones", "Ones"],
-          "hint": ["every 1", "every 1"]
+          "name": ["一点", "Ones"],
+          "hint": ["每个1", "every 1"]
         },
         "twos": {
-          "name": ["Twos", "Twos"],
-          "hint": ["every 2", "every 2"]
+          "name": ["二点", "Twos"],
+          "hint": ["每个2", "every 2"]
         },
         "threes": {
-          "name": ["Threes", "Threes"],
-          "hint": ["every 3", "every 3"]
+          "name": ["三点", "Threes"],
+          "hint": ["每个3", "every 3"]
         },
         "fours": {
-          "name": ["Fours", "Fours"],
-          "hint": ["every 4", "every 4"]
+          "name": ["四点", "Fours"],
+          "hint": ["每个4", "every 4"]
         },
         "fives": {
-          "name": ["Fives", "Fives"],
-          "hint": ["every 5", "every 5"]
+          "name": ["五点", "Fives"],
+          "hint": ["每个5", "every 5"]
         },
         "sixes": {
-          "name": ["Sixes", "Sixes"],
-          "hint": ["every 6", "every 6"]
+          "name": ["六点", "Sixes"],
+          "hint": ["每个6", "every 6"]
         },
         "threeKind": {
-          "name": ["Three of a kind", "Three of a kind"],
-          "hint": ["all dice", "all dice"]
+          "name": ["三条", "Three of a kind"],
+          "hint": ["所有骰子", "all dice"]
         },
         "fourKind": {
-          "name": ["Four of a kind", "Four of a kind"],
-          "hint": ["all dice", "all dice"]
+          "name": ["四条", "Four of a kind"],
+          "hint": ["所有骰子", "all dice"]
         },
         "fullHouse": {
-          "name": ["Full house", "Full house"]
+          "name": ["葫芦", "Full house"]
         },
         "smallStraight": {
-          "name": ["Small straight", "Small straight"],
-          "hint": ["4 in a row: 30", "4 in a row: 30"]
+          "name": ["小顺子", "Small straight"],
+          "hint": ["4连：30分", "4 in a row: 30"]
         },
         "largeStraight": {
-          "name": ["Large straight", "Large straight"],
-          "hint": ["5 in a row: 40", "5 in a row: 40"]
+          "name": ["大顺子", "Large straight"],
+          "hint": ["5连：40分", "5 in a row: 40"]
         },
         "yacht": {
-          "name": ["Yacht", "Yacht"],
-          "hint": ["5 alike: 50", "5 alike: 50"]
+          "name": ["快艇", "Yacht"],
+          "hint": ["5个相同：50分", "5 alike: 50"]
         },
         "chance": {
-          "name": ["Chance", "Chance"],
-          "hint": ["all dice", "all dice"]
+          "name": ["机会", "Chance"],
+          "hint": ["所有骰子", "all dice"]
         }
       },
       "sugoroku": {
-        "lead": ["{0} for two round one phone or tablet, against the computer at four strengths, or on two devices, each on their own. The dice are thrown for you. Nothing here is rated.", "{0} for two round one phone or tablet, against the computer at four strengths, or on two devices, each on their own. The dice are thrown for you. Nothing here is rated."],
-        "play": ["Play", "Play"],
-        "card": ["Tables on this device", "Tables on this device"],
-        "matchLength": ["How long", "How long"],
-        "seats": ["Who plays", "Who plays"],
-        "youAre": ["Player", "Player"],
-        "person": ["Person", "Person"],
-        "computer": ["Computer", "Computer"],
-        "strength": ["Strength", "Strength"],
-        "start": ["Start", "Start"],
-        "startOnline": ["Start the table", "Start the table"],
-        "onePerson": ["Every table needs a person: at least one seat is yours.", "Every table needs a person: at least one seat is yours."],
-        "white": ["White", "White"],
-        "black": ["Black", "Black"],
-        "roll": ["Roll the dice", "Roll the dice"],
-        "rolling": ["Waiting…", "Waiting…"],
-        "done": ["Done", "Done"],
-        "undo": ["Undo", "Undo"],
-        "double": ["Double", "Double"],
-        "take": ["Take", "Take"],
-        "drop": ["Drop", "Drop"],
-        "noMove": ["No legal move: press Done.", "No legal move: press Done."],
-        "chooseChecker": ["Tap a checker to move it, then the point it goes to.", "Tap a checker to move it, then the point it goes to."],
+        "lead": ["{0}适合两人围着一部手机或平板玩，可以对战四种强度的机器人，也可以用两台设备各玩各的。骰子由系统替你掷。这里不计等级分。", "{0} for two round one phone or tablet, against the computer at four strengths, or on two devices, each on their own. The dice are thrown for you. Nothing here is rated."],
+        "play": ["开始", "Play"],
+        "card": ["本设备上的牌桌", "Tables on this device"],
+        "matchLength": ["时长", "How long"],
+        "seats": ["谁来玩", "Who plays"],
+        "youAre": ["玩家", "Player"],
+        "person": ["真人", "Person"],
+        "computer": ["机器人", "Computer"],
+        "strength": ["强度", "Strength"],
+        "start": ["开始", "Start"],
+        "startOnline": ["开始牌局", "Start the table"],
+        "onePerson": ["每桌至少要有一个真人：至少一个座位是你的。", "Every table needs a person: at least one seat is yours."],
+        "white": ["白", "White"],
+        "black": ["黑", "Black"],
+        "roll": ["掷骰子", "Roll the dice"],
+        "rolling": ["等待中……", "Waiting…"],
+        "done": ["完成", "Done"],
+        "undo": ["撤销", "Undo"],
+        "double": ["加倍", "Double"],
+        "take": ["接受", "Take"],
+        "drop": ["放弃", "Drop"],
+        "noMove": ["没有合法走法：请点“完成”。", "No legal move: press Done."],
+        "chooseChecker": ["点按一枚棋子，再点按它要去的点位。", "Tap a checker to move it, then the point it goes to."],
         "moreToPlay": {
           "by": 0,
           "is": {
-            "1": ["One die left to play.", "One die left to play."]
+            "1": ["还剩1个骰子点数没走。", "One die left to play."]
           },
-          "other": ["{0} dice left to play.", "{0} dice left to play."]
+          "other": ["还剩{0}个骰子点数没走。", "{0} dice left to play."]
         },
-        "thinking": ["{0} is thinking…", "{0} is thinking…"],
-        "over": ["Match over", "Match over"],
-        "gameOver": ["Game over", "Game over"],
-        "again": ["Play again, same table", "Play again, same table"],
-        "kept": ["Kept in this browser: leave and come back, and it is here.", "Kept in this browser: leave and come back, and it is here."],
-        "about": ["About this game, its rules and its family", "About this game, its rules and its family"],
-        "soundOn": ["Dice sound on", "Dice sound on"],
-        "soundOff": ["Dice sound off", "Dice sound off"],
-        "idleDetail": ["Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
-        "idleKept": ["This game is kept in this browser. It will be here when you come back.", "This game is kept in this browser. It will be here when you come back."],
-        "boardLabel": ["The {0} board", "The {0} board"]
+        "thinking": ["{0}正在思考……", "{0} is thinking…"],
+        "over": ["比赛结束", "Match over"],
+        "gameOver": ["游戏结束", "Game over"],
+        "again": ["再来一局，原班人马", "Play again, same table"],
+        "kept": ["保存在这个浏览器中：离开后再回来，牌局还在。", "Kept in this browser: leave and come back, and it is here."],
+        "about": ["关于这个游戏、它的规则和所属系列", "About this game, its rules and the series it belongs to"],
+        "soundOn": ["骰子声音已开启", "Dice sound on"],
+        "soundOff": ["骰子声音已关闭", "Dice sound off"],
+        "idleDetail": ["这一桌已有几分钟没有动静。这里没有棋钟，游戏会一直等待。", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
+        "idleKept": ["这局游戏保存在这个浏览器中，你回来时它还在。", "This game is kept in this browser. It will be here when you come back."],
+        "boardLabel": ["{0}棋盘", "The {0} board"]
       },
       "sugorokuStrengthNames": {
-        "random": ["Beginner", "Beginner"],
-        "greedy": ["Casual", "Casual"],
-        "careful": ["Careful", "Careful"],
-        "strong": ["Strong", "Strong"]
+        "random": ["新手", "Beginner"],
+        "greedy": ["休闲", "Casual"],
+        "careful": ["谨慎", "Careful"],
+        "strong": ["强", "Strong"]
       },
       "sugorokuStrengthLines": {
-        "random": ["Plays any legal move, never doubles, and takes every double.", "Plays any legal move, never doubles, and takes every double."],
-        "greedy": ["Plays the move that leaves the best position, with no look ahead.", "Plays the move that leaves the best position, with no look ahead."],
-        "careful": ["Looks one turn ahead at its best four plays, and doubles and takes sensibly.", "Looks one turn ahead at its best four plays, and doubles and takes sensibly."],
-        "strong": ["Looks one turn ahead at its best ten plays, and doubles and takes sensibly.", "Looks one turn ahead at its best ten plays, and doubles and takes sensibly."]
+        "random": ["随便走合法的一步，从不加倍，对方加倍则必定接受。", "Plays any legal move, never doubles, and takes every double."],
+        "greedy": ["走能让局面最好的一步，不向前看。", "Plays the move that leaves the best position, with no look ahead."],
+        "careful": ["向前看一个回合，从最好的四种走法中选择，并合理地加倍和接受加倍。", "Looks one turn ahead at its best four plays, and doubles and takes sensibly."],
+        "strong": ["向前看一个回合，从最好的十种走法中选择，并合理地加倍和接受加倍。", "Looks one turn ahead at its best ten plays, and doubles and takes sensibly."]
       },
       "diceWar": {
-        "lead": ["Dice War for two to eight round one phone or tablet, with a computer in any seat you like: everybody rolls, the highest total scores, and a tie is war. Nothing here is rated or kept anywhere but this browser.", "Dice War for two to eight round one phone or tablet, with a computer in any seat you like: everybody rolls, the highest total scores, and a tie is war. Nothing here is rated or kept anywhere but this browser."],
-        "play": ["Play Dice War", "Play Dice War"],
-        "howMany": ["How many are playing?", "How many are playing?"],
-        "seats": ["Who sits where", "Who sits where"],
-        "person": ["Person", "Person"],
-        "computer": ["Computer", "Computer"],
-        "computerHelp": ["A computer rolls for this seat, in this browser.", "A computer rolls for this seat, in this browser."],
-        "dice": ["Dice each", "Dice each"],
-        "diceHelp": ["Each player rolls this many dice, added up.", "Each player rolls this many dice, added up."],
-        "sides": ["Sides on each die", "Sides on each die"],
-        "goal": ["Play to", "Play to"],
-        "points": ["{0} points", "{0} points"],
-        "rounds": ["{0} rounds", "{0} rounds"],
-        "odds": ["Each throw: {0} somebody wins outright, {1} it is war.", "Each throw: {0} somebody wins outright, {1} it is war."],
-        "onePerson": ["Every table needs a person: at least one seat is yours.", "Every table needs a person: at least one seat is yours."],
-        "start": ["Start", "Start"],
-        "roll": ["Roll", "Roll"],
-        "rollDice": ["Roll the dice", "Roll the dice"],
-        "rolling": ["Rolling…", "Rolling…"],
-        "yourTurn": ["Press Roll.", "Press Roll."],
-        "thinking": ["The computers roll next.", "The computers roll next."],
-        "war": ["War", "War"],
+        "lead": ["骰子战争适合两到八人围着一部手机或平板玩，任何座位都可以由机器人坐：每个人都掷骰子，总点数最高的人得分，点数相同就进入战争。这里不计等级分，数据也只保存在这个浏览器中。", "Dice War for two to eight round one phone or tablet, with a computer in any seat you like: everybody rolls, the highest total scores, and a tie is war. Nothing here is rated or kept anywhere but this browser."],
+        "play": ["玩骰子战争", "Play Dice War"],
+        "howMany": ["几个人玩？", "How many are playing?"],
+        "seats": ["谁坐哪里", "Who sits where"],
+        "person": ["真人", "Person"],
+        "computer": ["机器人", "Computer"],
+        "computerHelp": ["这个座位由机器人在这个浏览器中代掷。", "A computer rolls for this seat, in this browser."],
+        "dice": ["每人骰子数", "Dice each"],
+        "diceHelp": ["每位玩家掷这么多个骰子，点数相加。", "Each player rolls this many dice, added up."],
+        "sides": ["每个骰子的面数", "Sides on each die"],
+        "goal": ["目标", "Play to"],
+        "points": ["{0}分", "{0} points"],
+        "rounds": ["{0}轮", "{0} rounds"],
+        "odds": ["每次掷骰：{0}的概率有人直接获胜，{1}的概率进入战争。", "Each throw: {0} somebody wins outright, {1} it is war."],
+        "onePerson": ["每桌至少要有一个真人：至少一个座位是你的。", "Every table needs a person: at least one seat is yours."],
+        "start": ["开始", "Start"],
+        "roll": ["掷骰子", "Roll"],
+        "rollDice": ["掷骰子", "Roll the dice"],
+        "rolling": ["掷骰中……", "Rolling…"],
+        "yourTurn": ["请点“掷骰子”。", "Press Roll."],
+        "thinking": ["接下来由机器人掷骰。", "The computers roll next."],
+        "war": ["战争", "War"],
         "stake": {
           "by": 0,
           "is": {
-            "1": ["1 point at stake", "1 point at stake"]
+            "1": ["赌注1分", "1 point at stake"]
           },
-          "other": ["{0} points at stake", "{0} points at stake"]
+          "other": ["赌注{0}分", "{0} points at stake"]
         },
-        "scoreHeading": ["Points", "Points"],
-        "total": ["total {0}", "total {0}"],
-        "notIn": ["not in this war", "not in this war"],
-        "over": ["Game over", "Game over"],
-        "won": ["{0} won.", "{0} won."],
-        "again": ["Play again, same table", "Play again, same table"],
-        "soundOn": ["Dice sound on", "Dice sound on"],
-        "soundOff": ["Dice sound off", "Dice sound off"],
-        "kept": ["Kept in this browser: leave and come back, and it is here.", "Kept in this browser: leave and come back, and it is here."],
-        "card": ["Dice on this device", "Dice on this device"],
-        "about": ["About Dice War, its rules and its family", "About Dice War, its rules and its family"],
-        "idleDetail": ["Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
-        "idleKept": ["This game is kept in this browser. It will be here when you come back.", "This game is kept in this browser. It will be here when you come back."]
+        "scoreHeading": ["得分", "Points"],
+        "total": ["总计{0}", "total {0}"],
+        "notIn": ["未参与本次战争", "not in this war"],
+        "over": ["游戏结束", "Game over"],
+        "won": ["{0}获胜。", "{0} won."],
+        "again": ["再来一局，原班人马", "Play again, same table"],
+        "soundOn": ["骰子声音已开启", "Dice sound on"],
+        "soundOff": ["骰子声音已关闭", "Dice sound off"],
+        "kept": ["保存在这个浏览器中：离开后再回来，牌局还在。", "Kept in this browser: leave and come back, and it is here."],
+        "card": ["本设备上的骰子游戏", "Dice on this device"],
+        "about": ["关于骰子战争、它的规则和所属系列", "About Dice War, its rules and the series it belongs to"],
+        "idleDetail": ["这一桌已有几分钟没有动静。这里没有棋钟，游戏会一直等待。", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
+        "idleKept": ["这局游戏保存在这个浏览器中，你回来时它还在。", "This game is kept in this browser. It will be here when you come back."]
       },
       "pachisi": {
-        "lead": ["Pachisi for two to four round one phone or tablet, with a computer in any seat you like: race your four pawns round the cross and home, sending your opponents back as you go. Nothing here is rated or kept anywhere but this browser.", "Pachisi for two to four round one phone or tablet, with a computer in any seat you like: race your four pawns round the cross and home, sending your opponents back as you go. Nothing here is rated or kept anywhere but this browser."],
-        "play": ["Play Pachisi", "Play Pachisi"],
-        "howMany": ["How many are playing?", "How many are playing?"],
-        "seats": ["Who is at the table", "Who is at the table"],
-        "computer": ["Computer", "Computer"],
-        "computerHelp": ["A computer plays this seat, in this browser.", "A computer plays this seat, in this browser."],
-        "roll": ["Roll the dice", "Roll the dice"],
-        "toRoll": ["{0} to roll", "{0} to roll"],
-        "toMove": ["{0} to move", "{0} to move"],
-        "thinking": ["{0} is playing…", "{0} is playing…"],
-        "choose": ["Choose a number, then tap a ringed pawn to move it that far.", "Choose a number, then tap a ringed pawn to move it that far."],
-        "both": ["{0}: both dice", "{0}: both dice"],
-        "bonus": ["{0} bonus", "{0} bonus"],
-        "noMove": ["Nothing could move.", "Nothing could move."],
-        "moved": ["{0} moved a pawn {1}.", "{0} moved a pawn {1}."],
-        "entered": ["{0} brought a pawn out of the nest.", "{0} brought a pawn out of the nest."],
-        "took": [" {0}'s pawn goes back to the nest, and 20 to move.", " {0}'s pawn goes back to the nest, and 20 to move."],
-        "home": [" A pawn home, and 10 to move.", " A pawn home, and 10 to move."],
-        "thirdDouble": ["{0} threw a third double: their leading pawn goes back to the nest.", "{0} threw a third double: their leading pawn goes back to the nest."],
-        "home4": ["{0} of 4 home", "{0} of 4 home"],
-        "about": ["About Pachisi and its rules", "About Pachisi and its rules"]
+        "lead": ["帕奇西适合两到四人围着一部手机或平板玩，任何座位都可以由机器人坐：带着你的四枚棋子绕十字形棋盘跑一圈回到终点，沿途把对手的棋子送回起点。这里不计等级分，数据也只保存在这个浏览器中。", "Pachisi for two to four round one phone or tablet, with a computer in any seat you like: race your four pawns round the cross and home, sending your opponents back as you go. Nothing here is rated or kept anywhere but this browser."],
+        "play": ["玩帕奇西", "Play Pachisi"],
+        "howMany": ["几个人玩？", "How many are playing?"],
+        "seats": ["谁在桌边", "Who is at the table"],
+        "computer": ["机器人", "Computer"],
+        "computerHelp": ["这个座位由机器人在这个浏览器中代玩。", "A computer plays this seat, in this browser."],
+        "roll": ["掷骰子", "Roll the dice"],
+        "toRoll": ["轮到{0}掷骰子", "{0} to roll"],
+        "toMove": ["轮到{0}走棋", "{0} to move"],
+        "thinking": ["{0}正在走棋……", "{0} is playing…"],
+        "choose": ["选一个数字，再点按带圆圈的棋子，让它走这么多步。", "Choose a number, then tap a ringed pawn to move it that far."],
+        "both": ["{0}：两个骰子都用", "{0}: both dice"],
+        "bonus": ["奖励{0}", "{0} bonus"],
+        "noMove": ["没有能走的棋子。", "Nothing could move."],
+        "moved": ["{0}把一枚棋子走了{1}。", "{0} moved a pawn {1}."],
+        "entered": ["{0}把一枚棋子从大本营放了出来。", "{0} brought a pawn out of the nest."],
+        "took": ["{0}的棋子被送回大本营，另有20步可走。", " {0}'s pawn goes back to the nest, and 20 to move."],
+        "home": ["有一枚棋子回家了，另有10步可走。", " A pawn home, and 10 to move."],
+        "thirdDouble": ["{0}第三次掷出相同点数：排在最前的棋子回到大本营。", "{0} threw a third double: their leading pawn goes back to the nest."],
+        "home4": ["{0}/4已到家", "{0} of 4 home"],
+        "about": ["关于帕奇西及其规则", "About Pachisi and its rules"]
       },
       "gunjinSides": [
         {
-          "label": ["Red", "Red"]
+          "label": ["红", "Red"]
         },
         {
-          "label": ["Blue", "Blue"]
+          "label": ["蓝", "Blue"]
         }
       ],
       "gunjinPlacing": {
-        "luzhanqi-mini": ["The flag goes on a headquarters (a marked square on your back row), mines on your back row, and bombs not on your front row.", "The flag goes on a headquarters (a marked square on your back row), mines on your back row, and bombs not on your front row."],
-        "gunjin-shogi": ["A mine may not stand on D or F of your front row.", "A mine may not stand on D or F of your front row."]
+        "luzhanqi-mini": ["军旗要放在大本营（后排上有标记的格子），地雷放在后排，炸弹不能放在前排。", "The flag goes on a headquarters (a marked square on your back row), mines on your back row, and bombs not on your front row."],
+        "gunjin-shogi": ["地雷不能放在前排的D格或F格。", "A mine may not stand on D or F of your front row."]
       },
       "gunjinBoards": {
         "56": {
-          "note": ["14 pieces, camps and headquarters", "14 pieces, camps and headquarters"]
+          "note": ["14枚棋子，行营和大本营", "14 pieces, camps and headquarters"]
         },
         "72": {
-          "note": ["21 pieces, a spy and a flag that can march", "21 pieces, a spy and a flag that can march"]
+          "note": ["21枚棋子，有间谍，军旗可以行走", "21 pieces, a spy and a flag that can march"]
         },
         "81": {
-          "note": ["31 pieces, aircraft, tanks and mines", "31 pieces, aircraft, tanks and mines"]
+          "note": ["31枚棋子，有飞机、坦克和地雷", "31 pieces, aircraft, tanks and mines"]
         },
         "100": {
-          "note": ["40 pieces, lakes, bombs and scouts", "40 pieces, lakes, bombs and scouts"]
+          "note": ["40枚棋子，有湖泊、炸弹和侦察兵", "40 pieces, lakes, bombs and scouts"]
         }
       },
       "gunjin": {
-        "lead": ["Gunjin for two, round one phone or tablet: armies of hidden pieces, where you know your own ranks and never theirs. The phone is covered between turns, so nobody sees what they should not. Nothing here is rated.", "Gunjin for two, round one phone or tablet: armies of hidden pieces, where you know your own ranks and never theirs. The phone is covered between turns, so nobody sees what they should not. Nothing here is rated."],
-        "which": ["Which game?", "Which game?"],
-        "seats": ["Who plays", "Who plays"],
-        "red": ["Red, at the near side, arranges and moves first", "Red, at the near side, arranges and moves first"],
-        "blue": ["Blue, at the far side", "Blue, at the far side"],
-        "start": ["Start", "Start"],
-        "play": ["Play →", "Play →"],
-        "kept": ["Kept in this browser: leave and come back, and it is here.", "Kept in this browser: leave and come back, and it is here."],
-        "card": ["Gunjin on this device", "Gunjin on this device"],
-        "about": ["About Gunjin, its boards and its rules", "About Gunjin, its boards and its rules"],
-        "arrange": ["{0}: arrange your pieces", "{0}: arrange your pieces"],
-        "arrangeNote": ["Only you should be looking. Everyone else look away.", "Only you should be looking. Everyone else look away."],
-        "arrangeHelp": ["Press Shuffle for a layout. Tap one of your pieces, then another piece or an empty square on your side to swap or move it. Press Finish setup when you are happy.", "Press Shuffle for a layout. Tap one of your pieces, then another piece or an empty square on your side to swap or move it. Press Finish setup when you are happy."],
-        "shuffle": ["Shuffle", "Shuffle"],
-        "finish": ["Finish setup", "Finish setup"],
-        "invalid": ["That arrangement does not meet this game's rules.", "That arrangement does not meet this game's rules."],
-        "yourPieces": ["Your pieces", "Your pieces"],
-        "turn": ["{0} to move", "{0} to move"],
-        "passSetUp": ["{0} is next to arrange their pieces.", "{0} is next to arrange their pieces."],
-        "passPlay": ["{0} is next to move.", "{0} is next to move."],
-        "passStart": ["Nothing of the board is shown until they press that it is them.", "Nothing of the board is shown until they press that it is them."],
-        "passFirst": ["{0}: start arranging my pieces", "{0}: start arranging my pieces"],
-        "passFirstNote": ["Pieces are arranged in secret, one player at a time.", "Pieces are arranged in secret, one player at a time."],
-        "newsFirst": ["Both sides have arranged their pieces. Red moves first.", "Both sides have arranged their pieces. Red moves first."],
-        "pickPiece": ["Choose one of your pieces.", "Choose one of your pieces."],
-        "pickTarget": ["{0}: choose a lit square, or another piece.", "{0}: choose a lit square, or another piece."],
-        "noMoves": ["That piece cannot move.", "That piece cannot move."],
-        "arranging": ["arranging", "arranging"],
+        "lead": ["军棋适合两人围着一部手机或平板玩：双方的棋子都是暗置的，你只知道自己棋子的等级，永远不知道对方的。每回合之间手机屏幕会被遮住，所以没有人会看到不该看的内容。这里不计等级分。", "Gunjin for two, round one phone or tablet: armies of hidden pieces, where you know your own ranks and never theirs. The phone is covered between turns, so nobody sees what they should not. Nothing here is rated."],
+        "which": ["玩哪种？", "Which game?"],
+        "seats": ["谁来玩", "Who plays"],
+        "red": ["红方，在近侧，先布阵、先走棋", "Red, at the near side, arranges and moves first"],
+        "blue": ["蓝方，在远侧", "Blue, at the far side"],
+        "start": ["开始", "Start"],
+        "play": ["开始→", "Play →"],
+        "kept": ["保存在这个浏览器中：离开后再回来，牌局还在。", "Kept in this browser: leave and come back, and it is here."],
+        "card": ["本设备上的军棋", "Gunjin on this device"],
+        "about": ["关于军棋、它的棋盘和规则", "About Gunjin, its boards and its rules"],
+        "arrange": ["{0}：请布置你的棋子", "{0}: arrange your pieces"],
+        "arrangeNote": ["只有你一个人可以看。其他人请把视线移开。", "Only you should be looking. Everyone else look away."],
+        "arrangeHelp": ["点“随机排列”可得到一种布阵。点按你的一枚棋子，再点按另一枚棋子或你这一侧的空格，即可交换或移动。满意后点“完成布阵”。", "Press Shuffle for a layout. Tap one of your pieces, then another piece or an empty square on your side to swap or move it. Press Finish setup when you are happy."],
+        "shuffle": ["随机排列", "Shuffle"],
+        "finish": ["完成布阵", "Finish setup"],
+        "invalid": ["这种布阵不符合这个游戏的规则。", "That arrangement does not meet this game's rules."],
+        "yourPieces": ["你的棋子", "Your pieces"],
+        "turn": ["轮到{0}走棋", "{0} to move"],
+        "passSetUp": ["接下来由{0}布置棋子。", "{0} is next to arrange their pieces."],
+        "passPlay": ["接下来由{0}走棋。", "{0} is next to move."],
+        "passStart": ["在对方点按确认是自己之前，棋盘上的内容一概不显示。", "Nothing of the board is shown until they press that it is them."],
+        "passFirst": ["{0}：开始布置我的棋子", "{0}: start arranging my pieces"],
+        "passFirstNote": ["棋子是秘密布置的，一次一位玩家。", "Pieces are arranged in secret, one player at a time."],
+        "newsFirst": ["双方都布置好了棋子。红方先走。", "Both sides have arranged their pieces. Red moves first."],
+        "pickPiece": ["请选择你的一枚棋子。", "Choose one of your pieces."],
+        "pickTarget": ["{0}：请选一个亮起的格子，或另一枚棋子。", "{0}: choose a lit square, or another piece."],
+        "noMoves": ["这枚棋子不能走。", "That piece cannot move."],
+        "arranging": ["布阵中", "arranging"],
         "piecesLeft": {
           "by": 0,
           "is": {
-            "1": ["1 piece left", "1 piece left"]
+            "1": ["剩1枚棋子", "1 piece left"]
           },
-          "other": ["{0} pieces left", "{0} pieces left"]
+          "other": ["剩{0}枚棋子", "{0} pieces left"]
         },
-        "waitingToArrange": ["{0} is arranging their pieces. Yours are placed and hidden; the board opens when they have finished.", "{0} is arranging their pieces. Yours are placed and hidden; the board opens when they have finished."],
-        "watching": ["Waiting for the other player. The board is only to look at until it is your turn.", "Waiting for the other player. The board is only to look at until it is your turn."],
-        "lastMove": ["Recent moves", "Recent moves"],
-        "noMovesYet": ["No moves yet.", "No moves yet."],
-        "gameOver": ["Game over", "Game over"],
+        "waitingToArrange": ["{0}正在布置棋子。你的棋子已放好并隐藏；等对方布置完，棋盘才会打开。", "{0} is arranging their pieces. Yours are placed and hidden; the board opens when they have finished."],
+        "watching": ["正在等待另一位玩家。轮到你之前，棋盘只能看，不能操作。", "Waiting for the other player. The board is only to look at until it is your turn."],
+        "lastMove": ["最近的走法", "Recent moves"],
+        "noMovesYet": ["还没有走棋。", "No moves yet."],
+        "gameOver": ["游戏结束", "Game over"],
         "drawn": {
           "by": 0,
           "is": {
-            "null": ["Drawn.", "Drawn."]
+            "null": ["和棋。", "Drawn."]
           },
-          "other": ["Drawn: {0}.", "Drawn: {0}."]
+          "other": ["和棋：{0}。", "Drawn: {0}."]
         },
-        "offerDraw": ["Offer a draw", "Offer a draw"],
-        "offerDrawAsk": ["Offer {1} a draw for {0}? The game ends level if they accept; if they decline, play goes on.", "Offer {1} a draw for {0}? The game ends level if they accept; if they decline, play goes on."],
-        "offerDrawYes": ["Offer a draw", "Offer a draw"],
-        "drawOffered": ["{0} has offered a draw.", "{0} has offered a draw."],
-        "drawAsk": ["{0} offers a draw. Accept it and the game ends level; decline it, or just move, and play goes on.", "{0} offers a draw. Accept it and the game ends level; decline it, or just move, and play goes on."],
-        "drawAccept": ["Accept the draw", "Accept the draw"],
-        "drawDecline": ["Decline", "Decline"],
-        "drawWaiting": ["You offered {0} a draw. It waits for their answer; a move of theirs declines it.", "You offered {0} a draw. It waits for their answer; a move of theirs declines it."],
+        "offerDraw": ["提和", "Offer a draw"],
+        "offerDrawAsk": ["替{0}向{1}提和？如果对方接受，对局以和棋结束；如果对方拒绝，对局继续。", "Offer {1} a draw for {0}? The game ends level if they accept; if they decline, play goes on."],
+        "offerDrawYes": ["提和", "Offer a draw"],
+        "drawOffered": ["{0}提出了和棋。", "{0} has offered a draw."],
+        "drawAsk": ["{0}提出和棋。接受则对局以和棋结束；拒绝，或者直接走棋，对局继续。", "{0} offers a draw. Accept it and the game ends level; decline it, or just move, and play goes on."],
+        "drawAccept": ["接受和棋", "Accept the draw"],
+        "drawDecline": ["拒绝", "Decline"],
+        "drawWaiting": ["你向{0}提出了和棋。正在等待对方回答；对方走一步棋即视为拒绝。", "You offered {0} a draw. It waits for their answer; a move of theirs declines it."],
         "wins": {
           "by": 1,
           "is": {
-            "null": ["{0} wins.", "{0} wins."]
+            "null": ["{0}获胜。", "{0} wins."]
           },
-          "other": ["{0} wins: {1}.", "{0} wins: {1}."]
+          "other": ["{0}获胜：{1}。", "{0} wins: {1}."]
         },
-        "finalNote": ["Every piece is shown now the game is over.", "Every piece is shown now the game is over."],
-        "again": ["Play again, same table", "Play again, same table"],
-        "boardLabel": ["The {0} board", "The {0} board"],
-        "hiddenBoard": ["The board is covered while the phone is passed.", "The board is covered while the phone is passed."],
-        "chosen": ["{0} chosen", "{0} chosen"],
-        "opponent": ["Opponent piece", "Opponent piece"],
-        "empty": ["empty", "empty"],
-        "lake": ["lake, nothing can enter", "lake, nothing can enter"],
-        "cell": ["{0}, {1}", "{0}, {1}"],
-        "idleDetail": ["Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits.", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
-        "idleKept": ["This game is kept in this browser. It will be here when you come back.", "This game is kept in this browser. It will be here when you come back."]
+        "finalNote": ["对局已结束，所有棋子现已公开。", "Every piece is shown now the game is over."],
+        "again": ["再来一局，原班人马", "Play again, same table"],
+        "boardLabel": ["{0}棋盘", "The {0} board"],
+        "hiddenBoard": ["传递手机时，棋盘会被遮住。", "The board is covered while the phone is passed."],
+        "chosen": ["已选择{0}", "{0} chosen"],
+        "opponent": ["对方棋子", "Opponent piece"],
+        "empty": ["空格", "empty"],
+        "lake": ["湖泊，无法进入", "lake, nothing can enter"],
+        "cell": ["{0}，{1}", "{0}, {1}"],
+        "idleDetail": ["这一桌已有几分钟没有动静。这里没有棋钟，游戏会一直等待。", "Nothing has moved at this table for a couple of minutes. There is no clock here; the game simply waits."],
+        "idleKept": ["这局游戏保存在这个浏览器中，你回来时它还在。", "This game is kept in this browser. It will be here when you come back."]
       },
       "tenkaNeutral": {
-        "label": ["Neutral", "Neutral"]
+        "label": ["中立", "Neutral"]
       },
       "tenkaRegions": {
-        "northAmerica": ["N. America", "N. America"],
-        "southAmerica": ["S. America", "S. America"],
-        "europe": ["Europe", "Europe"],
-        "africa": ["Africa", "Africa"],
-        "asia": ["Asia", "Asia"],
-        "australia": ["Australia", "Australia"],
-        "britishIsles": ["Britain", "Britain"],
-        "scandinavia": ["Nordic", "Nordic"],
-        "iberia": ["Iberia", "Iberia"],
-        "maghreb": ["Maghreb", "Maghreb"],
-        "france": ["France", "France"],
-        "germany": ["Germany", "Germany"],
-        "centralEurope": ["Central", "Central"],
-        "italy": ["Italy", "Italy"],
-        "balkans": ["Balkans", "Balkans"],
-        "baltic": ["Baltic", "Baltic"],
-        "easternEurope": ["East", "East"]
+        "northAmerica": ["北美", "N. America"],
+        "southAmerica": ["南美", "S. America"],
+        "europe": ["欧洲", "Europe"],
+        "africa": ["非洲", "Africa"],
+        "asia": ["亚洲", "Asia"],
+        "australia": ["澳大利亚", "Australia"],
+        "britishIsles": ["不列颠", "Britain"],
+        "scandinavia": ["北欧", "Nordic"],
+        "iberia": ["伊比利亚", "Iberia"],
+        "maghreb": ["马格里布", "Maghreb"],
+        "france": ["法国", "France"],
+        "germany": ["德国", "Germany"],
+        "centralEurope": ["中欧", "Central"],
+        "italy": ["意大利", "Italy"],
+        "balkans": ["巴尔干", "Balkans"],
+        "baltic": ["波罗的海", "Baltic"],
+        "easternEurope": ["东欧", "East"]
       },
       "tenka": {
-        "lead": ["Tenka for two to six people round one phone or tablet: take the world a territory at a time, then pass it on. Nothing here is rated or kept anywhere but this browser.", "Tenka for two to six people round one phone or tablet: take the world a territory at a time, then pass it on. Nothing here is rated or kept anywhere but this browser."],
-        "length": ["How long?", "How long?"],
-        "mapChoice": ["Map", "Map"],
+        "lead": ["Tenka适合两到六人围着一部手机或平板玩：一块领地一块领地地占领世界，然后把设备传给下一位。这里不计等级分，数据也只保存在这个浏览器中。", "Tenka for two to six people round one phone or tablet: take the world a territory at a time, then pass it on. Nothing here is rated or kept anywhere but this browser."],
+        "length": ["时长", "How long?"],
+        "mapChoice": ["地图", "Map"],
         "mapWords": {
           "by": 0,
           "is": {
-            "europe": ["Europe", "Europe"]
+            "europe": ["欧洲", "Europe"]
           },
-          "other": ["The world", "The world"]
+          "other": ["世界", "The world"]
         },
-        "placing": ["Starting armies", "Starting armies"],
-        "placingAuto": ["Placed for you", "Placed for you"],
-        "placingHand": ["Place them in turn", "Place them in turn"],
-        "placingNote": ["Placed for you starts at once; in turn, everybody places one army at a time round the table.", "Placed for you starts at once; in turn, everybody places one army at a time round the table."],
-        "play": ["Play →", "Play →"],
-        "about": ["About Tenka and its rules", "About Tenka and its rules"],
-        "oldSave": ["The Tenka game kept on this device was played on a map that has since changed, so it cannot be continued. Start a new game below.", "The Tenka game kept on this device was played on a map that has since changed, so it cannot be continued. Start a new game below."],
+        "placing": ["初始军队", "Starting armies"],
+        "placingAuto": ["自动部署", "Placed for you"],
+        "placingHand": ["轮流部署", "Place them in turn"],
+        "placingNote": ["自动部署会立即开始；轮流部署时，所有人围桌依次每次部署一支军队。", "Placed for you starts at once; in turn, everybody places one army at a time round the table."],
+        "play": ["开始→", "Play →"],
+        "about": ["关于Tenka及其规则", "About Tenka and its rules"],
+        "oldSave": ["这台设备上保存的Tenka游戏使用的地图后来已经改变，所以无法继续。请在下方开始新游戏。", "The Tenka game kept on this device was played on a map that has since changed, so it cannot be continued. Start a new game below."],
         "steps": [
-          ["Place", "Place"],
-          ["Attack", "Attack"],
-          ["Fortify", "Fortify"],
-          ["End turn", "End turn"]
+          ["部署", "Place"],
+          ["进攻", "Attack"],
+          ["调兵", "Fortify"],
+          ["结束回合", "End turn"]
         ],
-        "passTo": ["Pass to {0}", "Pass to {0}"],
-        "ready": ["I'm {0}: start my turn", "I'm {0}: start my turn"],
+        "passTo": ["把设备交给{0}", "Pass to {0}"],
+        "ready": ["我是{0}：开始我的回合", "I'm {0}: start my turn"],
         "place": {
           "by": 0,
           "is": {
-            "1": ["1 army to place: tap your territories.", "1 army to place: tap your territories."]
+            "1": ["有1支军队待部署：点按你的领地。", "1 army to place: tap your territories."]
           },
-          "other": ["{0} armies to place: tap your territories.", "{0} armies to place: tap your territories."]
+          "other": ["有{0}支军队待部署：点按你的领地。", "{0} armies to place: tap your territories."]
         },
-        "setUp": ["Set-up: place one army on a territory of yours ({0} left).", "Set-up: place one army on a territory of yours ({0} left)."],
-        "placeAll": ["All {0} on {1}", "All {0} on {1}"],
-        "mustTrade": ["Five cards or more: trade a set before placing.", "Five cards or more: trade a set before placing."],
-        "attackHint": ["Tap one of your territories with two armies or more, then a neighbour to attack.", "Tap one of your territories with two armies or more, then a neighbour to attack."],
-        "attackTarget": ["{0} attacks {1}", "{0} attacks {1}"],
-        "roll": ["Roll {0}", "Roll {0}"],
-        "blitz": ["Roll until decided", "Roll until decided"],
-        "doneAttacking": ["Done attacking", "Done attacking"],
-        "occupy": ["{0} is yours. How many armies move in?", "{0} is yours. How many armies move in?"],
-        "moveIn": ["Move {0} in", "Move {0} in"],
-        "fortifyHint": ["Move armies once between two of your territories joined by your own land, or end your turn.", "Move armies once between two of your territories joined by your own land, or end your turn."],
-        "fortifyPair": ["From {0} to {1}", "From {0} to {1}"],
-        "fortify": ["Move {0}", "Move {0}"],
-        "endTurn": ["End turn", "End turn"],
+        "setUp": ["布局阶段：在你的一块领地上部署一支军队（还剩{0}支）。", "Set-up: place one army on a territory of yours ({0} left)."],
+        "placeAll": ["全部{0}支放到{1}", "All {0} on {1}"],
+        "mustTrade": ["手牌达到五张或以上：部署前必须先兑换一组。", "Five cards or more: trade a set before placing."],
+        "attackHint": ["点按你的一块有两支或更多军队的领地，再点按相邻领地进行进攻。", "Tap one of your territories with two armies or more, then a neighbour to attack."],
+        "attackTarget": ["{0}进攻{1}", "{0} attacks {1}"],
+        "roll": ["掷{0}", "Roll {0}"],
+        "blitz": ["一直掷到分出胜负", "Roll until decided"],
+        "doneAttacking": ["结束进攻", "Done attacking"],
+        "occupy": ["{0}已归你所有。派多少支军队进驻？", "{0} is yours. How many armies move in?"],
+        "moveIn": ["派{0}支进驻", "Move {0} in"],
+        "fortifyHint": ["在由你自己的土地相连的两块领地之间调动军队一次，或者结束你的回合。", "Move armies once between two of your territories joined by your own land, or end your turn."],
+        "fortifyPair": ["从{0}到{1}", "From {0} to {1}"],
+        "fortify": ["调动{0}支", "Move {0}"],
+        "endTurn": ["结束回合", "End turn"],
         "armies": {
           "by": 0,
           "is": {
-            "1": ["1 army", "1 army"]
+            "1": ["1支军队", "1 army"]
           },
-          "other": ["{0} armies", "{0} armies"]
+          "other": ["{0}支军队", "{0} armies"]
         },
         "territories": {
           "by": 0,
           "is": {
-            "1": ["1 territory", "1 territory"]
+            "1": ["1块领地", "1 territory"]
           },
-          "other": ["{0} territories", "{0} territories"]
+          "other": ["{0}块领地", "{0} territories"]
         },
         "cards": {
           "by": 0,
           "is": {
-            "1": ["1 card", "1 card"]
+            "1": ["1张牌", "1 card"]
           },
-          "other": ["{0} cards", "{0} cards"]
+          "other": ["{0}张牌", "{0} cards"]
         },
-        "hand": ["Your cards", "Your cards"],
-        "noCards": ["No cards yet: take a territory this turn to earn one.", "No cards yet: take a territory this turn to earn one."],
-        "trade": ["Trade for {0}", "Trade for {0}"],
-        "out": ["out", "out"],
+        "hand": ["你的牌", "Your cards"],
+        "noCards": ["还没有牌：本回合占领一块领地即可获得一张。", "No cards yet: take a territory this turn to earn one."],
+        "trade": ["兑换{0}支军队", "Trade for {0}"],
+        "out": ["出局", "out"],
         "mapOf": {
           "by": 0,
           "is": {
-            "europe": ["Map of Europe", "Map of Europe"]
+            "europe": ["欧洲地图", "Map of Europe"]
           },
-          "other": ["Map of the world", "Map of the world"]
+          "other": ["世界地图", "Map of the world"]
         },
-        "fit": ["Move and zoom the map", "Move and zoom the map"],
-        "regions": ["Look at", "Look at"],
-        "world": ["World", "World"],
+        "fit": ["移动和缩放地图", "Move and zoom the map"],
+        "regions": ["查看", "Look at"],
+        "world": ["世界", "World"],
         "wrapTo": {
           "by": 1,
           "is": {
@@ -554,85 +554,85 @@
           },
           "other": ["{0} →", "{0} →"]
         },
-        "wrapNote": ["{0}, across the Bering Strait", "{0}, across the Bering Strait"]
+        "wrapNote": ["{0}，穿过白令海峡", "{0}, across the Bering Strait"]
       },
       "casual": {
-        "card": ["Casual game", "Casual game"],
-        "never": ["Unrated, worth no points, kept only in this browser.", "Unrated, worth no points, kept only in this browser."],
-        "setUpTitle": ["Choose a level", "Choose a level"],
+        "card": ["休闲游戏", "Casual game"],
+        "never": ["不计等级分，不得积分，只保存在这个浏览器中。", "Unrated, worth no points, kept only in this browser."],
+        "setUpTitle": ["选择关卡", "Choose a level"],
         "start": {
           "by": 1,
           "is": {
-            "true": ["Start story {0} →", "Start story {0} →"],
-            "false": ["Start level {0} →", "Start level {0} →"]
+            "true": ["开始第{0}个故事→", "Start story {0} →"],
+            "false": ["开始第{0}关→", "Start level {0} →"]
           },
-          "other": ["Start story {0} →", "Start story {0} →"]
+          "other": ["开始第{0}个故事→", "Start story {0} →"]
         },
         "levelWord": {
           "by": 0,
           "is": {
-            "true": ["Story", "Story"],
-            "false": ["Level", "Level"]
+            "true": ["故事", "Story"],
+            "false": ["关卡", "Level"]
           },
-          "other": ["Story", "Story"]
+          "other": ["故事", "Story"]
         },
-        "won": ["Won", "Won"],
-        "going": ["In progress", "In progress"],
-        "fresh": ["Not yet played", "Not yet played"],
+        "won": ["已通关", "Won"],
+        "going": ["进行中", "In progress"],
+        "fresh": ["未玩过", "Not yet played"],
         "wonOf": {
           "by": 2,
           "is": {
-            "true": ["{0} of {1} stories won", "{0} of {1} stories won"],
-            "false": ["{0} of {1} levels won", "{0} of {1} levels won"]
+            "true": ["已通关{0}/{1}个故事", "{0} of {1} stories won"],
+            "false": ["已通关{0}/{1}关", "{0} of {1} levels won"]
           },
-          "other": ["{0} of {1} stories won", "{0} of {1} stories won"]
+          "other": ["已通关{0}/{1}个故事", "{0} of {1} stories won"]
         },
-        "resume": ["Continue →", "Continue →"],
+        "resume": ["继续→", "Continue →"],
         "continueLevel": {
           "by": 1,
           "is": {
-            "true": ["Continue story {0} →", "Continue story {0} →"],
-            "false": ["Continue level {0} →", "Continue level {0} →"]
+            "true": ["继续第{0}个故事→", "Continue story {0} →"],
+            "false": ["继续第{0}关→", "Continue level {0} →"]
           },
-          "other": ["Continue story {0} →", "Continue story {0} →"]
+          "other": ["继续第{0}个故事→", "Continue story {0} →"]
         },
-        "about": ["About this game", "About this game"],
+        "about": ["关于这个游戏", "About this game"],
         "wonTitle": {
           "by": 1,
           "is": {
-            "true": ["Story {0} won", "Story {0} won"],
-            "false": ["Level {0} won", "Level {0} won"]
+            "true": ["第{0}个故事通关", "Story {0} won"],
+            "false": ["第{0}关通关", "Level {0} won"]
           },
-          "other": ["Story {0} won", "Story {0} won"]
+          "other": ["第{0}个故事通关", "Story {0} won"]
         },
-        "lostTitle": ["Not this time", "Not this time"],
-        "gaveUpTitle": ["You gave up", "You gave up"],
+        "lostTitle": ["这次没成功", "Not this time"],
+        "gaveUpTitle": ["你放弃了", "You gave up"],
         "gaveUpText": {
           "by": 1,
           "is": {
-            "true": ["Story {0} is left unsolved. It stays open to try again.", "Story {0} is left unsolved. It stays open to try again."],
-            "false": ["Level {0} is left unsolved. It stays open to try again.", "Level {0} is left unsolved. It stays open to try again."]
+            "true": ["第{0}个故事尚未解开，可以随时再来挑战。", "Story {0} is left unsolved. It stays open to try again."],
+            "false": ["第{0}关尚未通过，可以随时再来挑战。", "Level {0} is left unsolved. It stays open to try again."]
           },
-          "other": ["Story {0} is left unsolved. It stays open to try again.", "Story {0} is left unsolved. It stays open to try again."]
+          "other": ["第{0}个故事尚未解开，可以随时再来挑战。", "Story {0} is left unsolved. It stays open to try again."]
         },
-        "next": ["Next level →", "Next level →"],
-        "nextStory": ["Next story →", "Next story →"],
-        "again": ["Try again", "Try again"],
-        "playAgain": ["Play again", "Play again"],
-        "idleDetail": ["Nothing has moved for a couple of minutes. There is no clock here; the level simply waits.", "Nothing has moved for a couple of minutes. There is no clock here; the level simply waits."],
-        "idleKept": ["Your levels won are kept in this browser. This one will be here when you come back.", "Your levels won are kept in this browser. This one will be here when you come back."],
-        "allDone": ["Every level is won. Play any of them again, or choose another game.", "Every level is won. Play any of them again, or choose another game."],
-        "levels": ["Choose a level", "Choose a level"],
-        "restart": ["Restart", "Restart"],
-        "restartKeeps": ["Starts this level again.", "Starts this level again."],
-        "rulesLink": ["Rules", "Rules"],
-        "idle": ["Loading the game…", "Loading the game…"],
-        "board": ["{0}, level {1}", "{0}, level {1}"]
+        "next": ["下一关→", "Next level →"],
+        "nextStory": ["下一个故事→", "Next story →"],
+        "again": ["重试", "Try again"],
+        "playAgain": ["再玩一次", "Play again"],
+        "idleDetail": ["已有几分钟没有动静。这里没有棋钟，关卡会一直等待。", "Nothing has moved for a couple of minutes. There is no clock here; the level simply waits."],
+        "idleKept": ["你已通关的关卡保存在这个浏览器中。这一关你回来时还在。", "Your levels won are kept in this browser. This one will be here when you come back."],
+        "allDone": ["所有关卡都已通关。可以重玩其中任何一关，或者选择别的游戏。", "Every level is won. Play any of them again, or choose another game."],
+        "levels": ["选择关卡", "Choose a level"],
+        "restart": ["重新开始", "Restart"],
+        "restartKeeps": ["从头开始这一关。", "Starts this level again."],
+        "rulesLink": ["规则", "Rules"],
+        "idle": ["正在加载游戏……", "Loading the game…"],
+        "board": ["{0}，第{1}关", "{0}, level {1}"]
       },
       "cardBacks": {
-        "classic-red": ["Classic red", "Classic red"],
-        "classic-blue": ["Classic blue", "Classic blue"],
-        "ink-dots": ["Ink dots", "Ink dots"]
+        "classic-red": ["经典红", "Classic red"],
+        "classic-blue": ["经典蓝", "Classic blue"],
+        "ink-dots": ["墨点", "Ink dots"]
       }
     }
   }

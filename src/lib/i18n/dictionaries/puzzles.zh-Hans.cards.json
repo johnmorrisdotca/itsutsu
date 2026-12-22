@@ -2,96 +2,96 @@
   "puzzles": {
     "tables": {
       "mahjong": {
-        "howTo": ["Tap a free tile, then its match — or drag one onto the other. Double-tap takes a tile with its free match.", "Tap a free tile, then its match — or drag one onto the other. Double-tap takes a tile with its free match."],
-        "chosen": ["Now its match: another free tile the same.", "Now its match: another free tile the same."],
-        "blocked": ["That tile is not free: something lies on it, or it is held on both sides.", "That tile is not free: something lies on it, or it is held on both sides."],
-        "noMatch": ["Those two do not match.", "Those two do not match."],
-        "stuck": ["No free pair is left. Shuffle the tiles, or Undo.", "No free pair is left. Shuffle the tiles, or Undo."],
-        "hopeless": ["No shuffle can free these: Undo to go back.", "No shuffle can free these: Undo to go back."],
-        "shuffled": ["Shuffled: the tiles left are laid again where they lay.", "Shuffled: the tiles left are laid again where they lay."],
-        "freeOn": ["Free tiles lit", "Free tiles lit"],
-        "freeOff": ["Classic look", "Classic look"],
+        "howTo": ["点按一张自由牌，再点按与它匹配的牌——或者把一张拖到另一张上。双击会把一张牌连同它自由的匹配牌一起取走。", "Tap a free tile, then its match — or drag one onto the other. Double-tap takes a tile with its free match."],
+        "chosen": ["现在点按与它匹配的牌：另一张相同的自由牌。", "Now its match: another free tile the same."],
+        "blocked": ["这张牌不是自由的：上面压着东西，或者左右两侧都被挡住。", "That tile is not free: something lies on it, or it is held on both sides."],
+        "noMatch": ["这两张不匹配。", "Those two do not match."],
+        "stuck": ["没有自由的一对了。请洗牌，或撤销。", "No free pair is left. Shuffle the tiles, or Undo."],
+        "hopeless": ["任何洗牌都无法放出这些牌：请撤销返回。", "No shuffle can free these: Undo to go back."],
+        "shuffled": ["已洗牌：剩下的牌重新放回它们原来占的位置。", "Shuffled: the tiles left are laid again where they lay."],
+        "freeOn": ["点亮自由牌", "Free tiles lit"],
+        "freeOff": ["经典外观", "Classic look"],
         "freeBlurb": {
-          "on": ["Blocked tiles are dimmed, so the free ones stand out.", "Blocked tiles are dimmed, so the free ones stand out."],
-          "off": ["Every tile looks alike, as on a real table: find the free ones yourself.", "Every tile looks alike, as on a real table: find the free ones yourself."]
+          "on": ["被挡住的牌会变暗，让自由牌更醒目。", "Blocked tiles are dimmed, so the free ones stand out."],
+          "off": ["每张牌看起来都一样，就像真正的牌桌：自己去找自由的牌。", "Every tile looks alike, as on a real table: find the free ones yourself."]
         },
-        "findOn": ["Find", "Find"],
-        "findOff": ["No find", "No find"],
+        "findOn": ["查找", "Find"],
+        "findOff": ["不查找", "No find"],
         "findBlurb": {
-          "on": ["Point at or choose a tile and its matches light up: a solid ring can be taken with it now, a dashed one is held.", "Point at or choose a tile and its matches light up: a solid ring can be taken with it now, a dashed one is held."],
-          "off": ["Matches are not shown: look for them yourself.", "Matches are not shown: look for them yourself."]
+          "on": ["指向或选中一张牌，它的匹配牌就会亮起：实线圈表示现在就能和它一起取走，虚线圈表示被挡住。", "Point at or choose a tile and its matches light up: a solid ring can be taken with it now, a dashed one is held."],
+          "off": ["不显示匹配：自己去找。", "Matches are not shown: look for them yourself."]
         },
-        "noFreeMatch": ["No free tile matches that one: here is another pair.", "No free tile matches that one: here is another pair."],
-        "bonusGroup": ["Any flower, any season", "Any flower, any season"],
-        "bonusSame": ["Identical", "Identical"],
+        "noFreeMatch": ["没有自由的牌能和它匹配：这里是另一对。", "No free tile matches that one: here is another pair."],
+        "bonusGroup": ["任意花牌，任意季节牌", "Any flower, any season"],
+        "bonusSame": ["相同", "Identical"],
         "bonusBlurb": {
-          "group": ["The usual rule: any flower takes any flower and any season any season.", "The usual rule: any flower takes any flower and any season any season."],
-          "same": ["Flowers and seasons come in identical pairs, and match only their twin.", "Flowers and seasons come in identical pairs, and match only their twin."]
+          "group": ["通常规则：任意一张花牌可配任意一张花牌，任意一张季节牌可配任意一张季节牌。", "The usual rule: any flower takes any flower and any season any season."],
+          "same": ["花牌和季节牌成对出现，只能和自己的另一张匹配。", "Flowers and seasons come in identical pairs, and match only their twin."]
         },
-        "tableLead": ["Two to four take turns on one layout, a pair a turn; dragons and winds score most.", "Two to four take turns on one layout, a pair a turn; dragons and winds score most."]
+        "tableLead": ["两到四人轮流玩同一个布局，每回合取一对；箭牌和风牌得分最高。", "Two to four take turns on one layout, a pair a turn; dragons and winds score most."]
       },
       "freeCell": {
-        "howTo": ["Drag a card, or tap it and then where it goes. Tap a card twice to send it home.", "Drag a card, or tap it and then where it goes. Tap a card twice to send it home."],
-        "picked": ["Now tap where it goes, or tap it again to put it back.", "Now tap where it goes, or tap it again to put it back."],
-        "cannot": ["That cannot go there: a run moves only as far as the free cells and empty columns allow.", "That cannot go there: a run moves only as far as the free cells and empty columns allow."],
-        "stuck": ["No move is left: no card can go anywhere. Undo, or deal again.", "No move is left: no card can go anywhere. Undo, or deal again."],
-        "finishing": ["Every card left can go home: they are going.", "Every card left can go home: they are going."]
+        "howTo": ["拖动一张牌，或点按它再点按要去的地方。连续点按两次一张牌，可把它送回收牌堆。", "Drag a card, or tap it and then where it goes. Tap a card twice to send it home."],
+        "picked": ["现在点按它要去的地方，或再点按一次把它放回。", "Now tap where it goes, or tap it again to put it back."],
+        "cannot": ["不能放到那里：序列能移动多远，取决于空当和空列的数量。", "That cannot go there: a run moves only as far as the free cells and empty columns allow."],
+        "stuck": ["没有可走的步了：没有牌能去任何地方。请撤销，或重新发牌。", "No move is left: no card can go anywhere. Undo, or deal again."],
+        "finishing": ["剩下的牌都能归位了：它们正在归位。", "Every card left can go home: they are going."]
       },
       "spider": {
-        "howTo": ["Drag a card, or tap it and then the column it goes on. Tap a card twice to move it where it fits best.", "Drag a card, or tap it and then the column it goes on. Tap a card twice to move it where it fits best."],
-        "picked": ["Now tap the column it goes on, or tap it again to put it back.", "Now tap the column it goes on, or tap it again to put it back."],
-        "cannot": ["That cannot go there: a card goes on one a rank higher, and a run moves only if it is all one suit.", "That cannot go there: a card goes on one a rank higher, and a run moves only if it is all one suit."],
-        "cannotDeal": ["The stock cannot deal while a column is empty.", "The stock cannot deal while a column is empty."],
-        "stuck": ["No move is left. Undo, or deal again.", "No move is left. Undo, or deal again."],
-        "finishing": ["Every card is showing: the rest are being put in order.", "Every card is showing: the rest are being put in order."],
+        "howTo": ["拖动一张牌，或点按它再点按要去的那一列。连续点按两次一张牌，可把它移到最合适的地方。", "Drag a card, or tap it and then the column it goes on. Tap a card twice to move it where it fits best."],
+        "picked": ["现在点按它要去的那一列，或再点按一次把它放回。", "Now tap the column it goes on, or tap it again to put it back."],
+        "cannot": ["不能放到那里：一张牌只能放在比它大一点的牌上，而且只有序列全部同花色时才能整体移动。", "That cannot go there: a card goes on one a rank higher, and a run moves only if it is all one suit."],
+        "cannotDeal": ["有空列时，牌堆不能发牌。", "The stock cannot deal while a column is empty."],
+        "stuck": ["没有可走的步了。请撤销，或重新发牌。", "No move is left. Undo, or deal again."],
+        "finishing": ["所有牌都亮出来了：其余的正在整理。", "Every card is showing: the rest are being put in order."],
         "dealsLeft": {
           "by": 0,
           "is": {
-            "0": ["The stock is dealt.", "The stock is dealt."],
-            "1": ["1 deal left in the stock.", "1 deal left in the stock."]
+            "0": ["牌堆已发完。", "The stock is dealt."],
+            "1": ["牌堆还剩1次发牌。", "1 deal left in the stock."]
           },
-          "other": ["{0} deals left in the stock.", "{0} deals left in the stock."]
+          "other": ["牌堆还剩{0}次发牌。", "{0} deals left in the stock."]
         }
       },
       "solitaire": {
-        "howTo": ["Drag a card, or tap it and then where it goes. Tap a card twice to send it home.", "Drag a card, or tap it and then where it goes. Tap a card twice to send it home."],
-        "picked": ["Now tap where it goes, or tap it again to put it back.", "Now tap where it goes, or tap it again to put it back."],
-        "cannot": ["That card cannot go there.", "That card cannot go there."],
-        "stuck": ["No move is left: the stock is spent and no card can go anywhere. Deal again to play on.", "No move is left: the stock is spent and no card can go anywhere. Deal again to play on."],
-        "finishing": ["Every card is face up: the rest are going home.", "Every card is face up: the rest are going home."],
+        "howTo": ["拖动一张牌，或点按它再点按要去的地方。连续点按两次一张牌，可把它送回收牌堆。", "Drag a card, or tap it and then where it goes. Tap a card twice to send it home."],
+        "picked": ["现在点按它要去的地方，或再点按一次把它放回。", "Now tap where it goes, or tap it again to put it back."],
+        "cannot": ["这张牌不能放到那里。", "That card cannot go there."],
+        "stuck": ["没有可走的步了：牌堆已用完，没有牌能去任何地方。重新发牌继续玩。", "No move is left: the stock is spent and no card can go anywhere. Deal again to play on."],
+        "finishing": ["所有牌都正面朝上：其余的正在归位。", "Every card is face up: the rest are going home."],
         "passesLeft": {
           "by": 0,
           "is": {
-            "0": ["Last time through the stock.", "Last time through the stock."],
-            "1": ["1 more time through the stock after this.", "1 more time through the stock after this."],
-            "Infinity": ["Turn the stock as often as you like.", "Turn the stock as often as you like."]
+            "0": ["这是最后一次翻牌堆。", "Last time through the stock."],
+            "1": ["这次之后牌堆还能再翻1遍。", "1 more time through the stock after this."],
+            "Infinity": ["牌堆想翻几遍都行。", "Turn the stock as often as you like."]
           },
-          "other": ["{0} more times through the stock after this.", "{0} more times through the stock after this."]
+          "other": ["这次之后牌堆还能再翻{0}遍。", "{0} more times through the stock after this."]
         }
       },
       "solitaireOptions": {
         "deals": {
           "winnable": {
-            "label": ["Winnable deals", "Winnable deals"],
-            "says": ["Every deal has already been won by our solver, so it can be won.", "Every deal has already been won by our solver, so it can be won."]
+            "label": ["可赢牌局", "Winnable deals"],
+            "says": ["每副牌都已被我们的求解器赢过，所以一定能赢。", "Every deal has already been won by our solver, so it can be won."]
           },
           "any": {
-            "label": ["Any deal", "Any deal"],
-            "says": ["The shuffle as it falls, as with a real deck: some deals cannot be won.", "The shuffle as it falls, as with a real deck: some deals cannot be won."]
+            "label": ["任意牌局", "Any deal"],
+            "says": ["洗牌后自然落下的样子，和真正的牌一样：有些牌局赢不了。", "The shuffle as it falls, as with a real deck: some deals cannot be won."]
           }
         },
         "scores": {
           "none": {
-            "label": ["No score", "No score"],
-            "says": ["Just the clock and the count of moves.", "Just the clock and the count of moves."]
+            "label": ["不计分", "No score"],
+            "says": ["只有计时和步数。", "Just the clock and the count of moves."]
           },
           "standard": {
-            "label": ["Standard", "Standard"],
-            "says": ["10 a card home, 5 from the waste to a column and for a card turned over; a bonus for speed.", "10 a card home, 5 from the waste to a column and for a card turned over; a bonus for speed."]
+            "label": ["标准", "Standard"],
+            "says": ["每张牌归位10分，从废牌堆放到一列和翻开一张牌各5分；速度另有奖励。", "10 a card home, 5 from the waste to a column and for a card turned over; a bonus for speed."]
           },
           "vegas": {
-            "label": ["Vegas", "Vegas"],
-            "says": ["52 down for the deck and 5 back for every card home: points only, never money.", "52 down for the deck and 5 back for every card home: points only, never money."]
+            "label": ["拉斯维加斯", "Vegas"],
+            "says": ["整副牌先扣52分，每张牌归位拿回5分：只有分数，绝不涉及金钱。", "52 down for the deck and 5 back for every card home: points only, never money."]
           }
         }
       }

@@ -1,98 +1,98 @@
 {
   "variants": {
     "breakthrough": {
-      "label": ["Breakthrough", "Breakthrough"],
-      "tagline": ["Two rows of men each. Step forward, take on the diagonal, and be first to the far side.", "Two rows of men each. Step forward, take on the diagonal, and be first to the far side."],
-      "origin": ["Dan Troyka's game of 2000, which won the 8×8 Game Design Competition the following year. It has a chess board and no chess in it: one kind of man and one rule for moving it.", "Dan Troyka's game of 2000, which won the 8×8 Game Design Competition the following year. It has a chess board and no chess in it: one kind of man and one rule for moving it."],
+      "label": ["突破棋", "Breakthrough"],
+      "tagline": ["各有两行棋子。向前走，斜着吃子，率先抵达对方一侧。", "Two rows of men each. Step forward, take on the diagonal, and be first to the far side."],
+      "origin": ["Dan Troyka于2000年设计的游戏，次年赢得8×8游戏设计大赛。它用的是国际象棋棋盘，里面却没有国际象棋：只有一种棋子，和一条走法规则。", "Dan Troyka's game of 2000, which won the 8×8 Game Design Competition the following year. It has a chess board and no chess in it: one kind of man and one rule for moving it."],
       "rules": [
-        ["Each player has two rows of men. Black moves first, up the board.", "Each player has two rows of men. Black moves first, up the board."],
-        ["A man steps one square forward, straight or on a diagonal, to an empty square.", "A man steps one square forward, straight or on a diagonal, to an empty square."],
-        ["It takes only on the diagonal: step onto an enemy man diagonally ahead, and it is gone. A man straight ahead blocks the way.", "It takes only on the diagonal: step onto an enemy man diagonally ahead, and it is gone. A man straight ahead blocks the way."],
-        ["The first man to reach the far row wins. So does taking the other side's last man. A man only ever goes forward, so a game cannot be drawn.", "The first man to reach the far row wins. So does taking the other side's last man. A man only ever goes forward, so a game cannot be drawn."]
+        ["每位玩家有两行棋子。黑方先走，沿棋盘向上。", "Each player has two rows of men. Black moves first, up the board."],
+        ["棋子向前走一格，可以直走，也可以斜走，走到空格上。", "A man steps one square forward, straight or on a diagonal, to an empty square."],
+        ["只能沿斜线吃子：走到斜前方的敌方棋子上，它就被吃掉了。正前方的敌方棋子会挡住去路。", "It takes only on the diagonal: step onto an enemy man diagonally ahead, and it is gone. A man straight ahead blocks the way."],
+        ["第一个抵达对方底线的棋子获胜。吃掉对方的最后一颗棋子也获胜。棋子只会向前走，所以不会和棋。", "The first man to reach the far row wins. So does taking the other side's last man. A man only ever goes forward, so a game cannot be drawn."]
       ],
-      "board": ["8×8. Keep men on your back row as long as you can: a man that has left it never comes back to guard it.", "8×8. Keep men on your back row as long as you can: a man that has left it never comes back to guard it."],
-      "ask": "Awaiting translation."
+      "board": ["8×8。尽可能让棋子留在自己的底线：离开底线的棋子再也回不来守卫了。", "8×8. Keep men on your back row as long as you can: a man that has left it never comes back to guard it."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "linesOfAction": {
-      "label": ["Lines of Action", "Lines of Action"],
-      "tagline": ["A man moves as far as there are men on its line. Join all of yours to win.", "A man moves as far as there are men on its line. Join all of yours to win."],
-      "origin": ["Claude Soucie invented it, and Sid Sackson's book A Gamut of Games published it in 1969. It has been a favourite of game-playing programs since. The rule that decides how far a man moves changes every time anything moves or is taken.", "Claude Soucie invented it, and Sid Sackson's book A Gamut of Games published it in 1969. It has been a favourite of game-playing programs since. The rule that decides how far a man moves changes every time anything moves or is taken."],
+      "label": ["行动线棋", "Lines of Action"],
+      "tagline": ["棋子能走多远，取决于它所在线上有多少棋子。把你所有的棋子连成一组即可获胜。", "A man moves as far as there are men on its line. Join all of yours to win."],
+      "origin": ["由Claude Soucie发明，Sid Sackson的书A Gamut of Games于1969年出版了它。此后它一直深受下棋程序的喜爱。决定棋子能走多远的规则，每当有棋子移动或被吃时就会改变。", "Claude Soucie invented it, and Sid Sackson's book A Gamut of Games published it in 1969. It has been a favourite of game-playing programs since. The rule that decides how far a man moves changes every time anything moves or is taken."],
       "rules": [
-        ["Each player has twelve men on two opposite edges. Black moves first.", "Each player has twelve men on two opposite edges. Black moves first."],
-        ["A man moves along a row, a column or a diagonal, exactly as many squares as there are men of either colour on that line.", "A man moves along a row, a column or a diagonal, exactly as many squares as there are men of either colour on that line."],
-        ["It may jump its own men but never the other side's, and it takes an enemy man by landing on it.", "It may jump its own men but never the other side's, and it takes an enemy man by landing on it."],
-        ["Win by joining all your men into one group, touching along sides or corners. A move that joins both sides wins for the one who moved.", "Win by joining all your men into one group, touching along sides or corners. A move that joins both sides wins for the one who moved."],
-        ["A hundred moves each with nothing taken is a draw, which is this site's count and not the published rule.", "A hundred moves each with nothing taken is a draw, which is this site's count and not the published rule."]
+        ["每位玩家有十二枚棋子，在两条相对的边上。黑方先走。", "Each player has twelve men on two opposite edges. Black moves first."],
+        ["棋子沿行、列或斜线移动，走的格数恰好等于该线上双方棋子的总数。", "A man moves along a row, a column or a diagonal, exactly as many squares as there are men of either colour on that line."],
+        ["它可以越过己方棋子，但不能越过对方棋子，落在敌方棋子所在的格子上即吃掉它。", "It may jump its own men but never the other side's, and it takes an enemy man by landing on it."],
+        ["把你所有的棋子连成一组，棋子之间沿边或沿角相接，即可获胜。一步棋如果同时连通了双方，则走这步的一方获胜。", "Win by joining all your men into one group, touching along sides or corners. A move that joins both sides wins for the one who moved."],
+        ["双方各走一百步仍未吃子，则为和棋，这是本站设定的步数，不是公布的规则。", "A hundred moves each with nothing taken is a draw, which is this site's count and not the published rule."]
       ],
-      "board": ["8×8. Take with care: the fewer men the other side has, the fewer it has to join.", "8×8. Take with care: the fewer men the other side has, the fewer it has to join."],
-      "ask": "Awaiting translation."
+      "board": ["8×8。吃子要小心：对方的棋子越少，需要连通的就越少。", "8×8. Take with care: the fewer men the other side has, the fewer it has to join."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "amazons": {
-      "label": ["Amazons", "Amazons"],
-      "tagline": ["Move a queen, then shoot an arrow. The side left with no move loses.", "Move a queen, then shoot an arrow. The side left with no move loses."],
-      "origin": ["Walter Zamkauskas of Argentina made it in 1988. There is no taking and no luck: the board fills up with arrows until somebody has nowhere left to go, and much of the game is fencing off a room of your own.", "Walter Zamkauskas of Argentina made it in 1988. There is no taking and no luck: the board fills up with arrows until somebody has nowhere left to go, and much of the game is fencing off a room of your own."],
+      "label": ["亚马逊棋", "Amazons"],
+      "tagline": ["移动一个皇后，然后射出一支箭。无棋可走的一方判负。", "Move a queen, then shoot an arrow. The side left with no move loses."],
+      "origin": ["阿根廷的Walter Zamkauskas于1988年创造。没有吃子，也没有运气：棋盘上会被箭填满，直到有人无处可去，棋局的大部分就是为自己围出一块属于自己的空间。", "Walter Zamkauskas of Argentina made it in 1988. There is no taking and no luck: the board fills up with arrows until somebody has nowhere left to go, and much of the game is fencing off a room of your own."],
       "rules": [
-        ["Each player has four queens. White moves first.", "Each player has four queens. White moves first."],
-        ["A turn is two things: move one of your queens any distance along a row, column or diagonal, over nothing, and then shoot an arrow from where it landed, the same way.", "A turn is two things: move one of your queens any distance along a row, column or diagonal, over nothing, and then shoot an arrow from where it landed, the same way."],
-        ["An arrow's square is gone for good. Nothing can stop on it or cross it. A queen may shoot back the way it came.", "An arrow's square is gone for good. Nothing can stop on it or cross it. A queen may shoot back the way it came."],
-        ["A player who cannot move and shoot on their turn has lost. There are no draws.", "A player who cannot move and shoot on their turn has lost. There are no draws."]
+        ["每位玩家有四个皇后。白方先走。", "Each player has four queens. White moves first."],
+        ["一个回合包含两件事：把你的一个皇后沿行、列或斜线移动任意距离，中间不能越过任何东西，然后从它落下的位置以同样的方式射出一支箭。", "A turn is two things: move one of your queens any distance along a row, column or diagonal, over nothing, and then shoot an arrow from where it landed, the same way."],
+        ["箭所在的格子从此作废。任何棋子都不能停在上面或越过它。皇后可以朝来的方向射回去。", "An arrow's square is gone for good. Nothing can stop on it or cross it. A queen may shoot back the way it came."],
+        ["轮到你时无法移动并射箭的一方判负。没有和棋。", "A player who cannot move and shoot on their turn has lost. There are no draws."]
       ],
-      "board": ["10×10. Early on, stand where your queens reach the most squares; later, fence off a room only they can get to, and count it.", "10×10. Early on, stand where your queens reach the most squares; later, fence off a room only they can get to, and count it."],
-      "ask": "Awaiting translation."
+      "board": ["10×10。开局阶段，站到你的皇后能到达最多格子的位置；之后，围出只有你的皇后能进入的一块空间，并数清它的大小。", "10×10. Early on, stand where your queens reach the most squares; later, fence off a room only they can get to, and count it."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "go": {
-      "label": ["Go", "Go"],
-      "tagline": ["Surround more of the board than the other colour. Capture by taking a group's last liberty.", "Surround more of the board than the other colour. Capture by taking a group's last liberty."],
-      "origin": ["The oldest game still played in its original form: from China, at least 2,500 years old, and the subject of the earliest written game rules anywhere. It reached Japan by the 7th century, where the name most of the world knows it by — Go, short for igo — comes from.", "The oldest game still played in its original form: from China, at least 2,500 years old, and the subject of the earliest written game rules anywhere. It reached Japan by the 7th century, where the name most of the world knows it by — Go, short for igo — comes from."],
+      "label": ["围棋", "Go"],
+      "tagline": ["围住比另一种颜色更多的棋盘。夺去一块棋的最后一口气，就能提子。", "Surround more of the board than the other colour. Capture by taking a group's last liberty."],
+      "origin": ["至今仍以原貌流传的最古老的游戏：来自中国，至少有2500年历史，也是世界上最早有书面规则的游戏。它在7世纪前就传到了日本，世界上大多数人熟知的名字——Go，是日语igo的简称——就来自那里。", "The oldest game still played in its original form: from China, at least 2,500 years old, and the subject of the earliest written game rules anywhere. It reached Japan by the 7th century, where the name most of the world knows it by — Go, short for igo — comes from."],
       "rules": [
-        ["Players take turns placing one stone on any empty intersection. Black always opens. Stones never move once placed.", "Players take turns placing one stone on any empty intersection. Black always opens. Stones never move once placed."],
-        ["A stone touches its orthogonal neighbours only, not the diagonals. A connected group of one colour shares its liberties — the empty points touching any stone in it — and a group with none left is captured, every stone of it, at once.", "A stone touches its orthogonal neighbours only, not the diagonals. A connected group of one colour shares its liberties — the empty points touching any stone in it — and a group with none left is captured, every stone of it, at once."],
-        ["You may not play a stone that would leave your own group with no liberties, unless doing so captures an enemy group and so gives it one. A move that would exactly retake the single stone a capture just lifted is forbidden for one turn — the ko rule — so a capture cannot be instantly undone.", "You may not play a stone that would leave your own group with no liberties, unless doing so captures an enemy group and so gives it one. A move that would exactly retake the single stone a capture just lifted is forbidden for one turn — the ko rule — so a capture cannot be instantly undone."],
-        ["Either side may pass instead of playing. Two passes in a row end the game.", "Either side may pass instead of playing. Two passes in a row end the game."],
-        ["The board is then counted: every stone left on it, plus every empty point surrounded by one colour alone, is a point for that colour. White receives a fixed 6.5-point bonus, komi, for playing second. Higher total wins; the half point means it is never a tie.", "The board is then counted: every stone left on it, plus every empty point surrounded by one colour alone, is a point for that colour. White receives a fixed 6.5-point bonus, komi, for playing second. Higher total wins; the half point means it is never a tie."]
+        ["玩家轮流在任意空的交叉点上放一颗棋子。黑方总是先下。棋子落下后不会移动。", "Players take turns placing one stone on any empty intersection. Black always opens. Stones never move once placed."],
+        ["一颗棋子只与上下左右的邻点相接，斜角不算。同一种颜色相连的一块棋共享它们的气——与其中任何一颗棋子相接的空点——一块棋没有气了，就整块被提走，每一颗棋子同时拿掉。", "A stone touches its orthogonal neighbours only, not the diagonals. A connected group of one colour shares its liberties — the empty points touching any stone in it — and a group with none left is captured, every stone of it, at once."],
+        ["不能下一颗会让自己的棋块没有气的子，除非这一手同时吃掉敌方的一块棋，从而为自己空出一口气。一手恰好回提刚被吃掉的那一颗子的棋，在一个回合内是禁止的——这是打劫规则——所以吃子不能被立刻抵消。", "You may not play a stone that would leave your own group with no liberties, unless doing so captures an enemy group and so gives it one. A move that would exactly retake the single stone a capture just lifted is forbidden for one turn — the ko rule — so a capture cannot be instantly undone."],
+        ["任何一方都可以停着而不落子。连续两次停着，游戏结束。", "Either side may pass instead of playing. Two passes in a row end the game."],
+        ["然后数棋盘：留在棋盘上的每颗棋子，加上只被一种颜色围住的每个空点，都为该颜色得一分。白方因后手而获得固定的6.5点补偿，称为贴目。总分高者获胜；半点意味着永远不会出现和棋。", "The board is then counted: every stone left on it, plus every empty point surrounded by one colour alone, is a point for that colour. White receives a fixed 6.5-point bonus, komi, for playing second. Higher total wins; the half point means it is never a tie."]
       ],
-      "board": ["19×19 is the full game; 13×13 and 9×9 play much faster and are the usual way to learn. Star points mark the traditional handicap spots.", "19×19 is the full game; 13×13 and 9×9 play much faster and are the usual way to learn. Star points mark the traditional handicap spots."],
-      "ask": "Awaiting translation."
+      "board": ["19×19是完整的棋盘；13×13和9×9下得快得多，通常用来学习。星位标出传统的让子位置。", "19×19 is the full game; 13×13 and 9×9 play much faster and are the usual way to learn. Star points mark the traditional handicap spots."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "hex": {
-      "label": ["Hex", "Hex"],
-      "tagline": ["Join your own two sides of the board with an unbroken chain. A draw is impossible.", "Join your own two sides of the board with an unbroken chain. A draw is impossible."],
-      "origin": ["Found twice: by Piet Hein in Copenhagen in 1942, and again by John Nash at Princeton in 1948, who is said to have proved that the first player wins with perfect play without anyone finding out how. The proof that it cannot end in a draw is the same argument.", "Found twice: by Piet Hein in Copenhagen in 1942, and again by John Nash at Princeton in 1948, who is said to have proved that the first player wins with perfect play without anyone finding out how. The proof that it cannot end in a draw is the same argument."],
+      "label": ["六贯棋", "Hex"],
+      "tagline": ["用不间断的链连接棋盘上属于你的两条边。不可能和棋。", "Join your own two sides of the board with an unbroken chain. A draw is impossible."],
+      "origin": ["被发现了两次：1942年由哥本哈根的Piet Hein，1948年又由普林斯顿的John Nash；据说Nash证明了先手在完美下法下必胜，却没有人知道具体怎么赢。不可能和棋的证明用的是同一个论证。", "Found twice: by Piet Hein in Copenhagen in 1942, and again by John Nash at Princeton in 1948, who is said to have proved that the first player wins with perfect play without anyone finding out how. The proof that it cannot end in a draw is the same argument."],
       "rules": [
-        ["The board is a rhombus ruled as a triangular lattice; a stone sits where the lines cross, and each point touches six others. Black owns the top and bottom sides, White the left and right.", "The board is a rhombus ruled as a triangular lattice; a stone sits where the lines cross, and each point touches six others. Black owns the top and bottom sides, White the left and right."],
-        ["Players take turns placing one stone on any empty point. Nothing ever moves, and nothing is ever taken.", "Players take turns placing one stone on any empty point. Nothing ever moves, and nothing is ever taken."],
-        ["The first to join their own two sides with an unbroken chain of their stones wins.", "The first to join their own two sides with an unbroken chain of their stones wins."],
-        ["A full board always has exactly one winner, so there are no draws: the two chains cannot both cross, and they cannot both fail.", "A full board always has exactly one winner, so there are no draws: the two chains cannot both cross, and they cannot both fail."],
-        ["Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it.", "Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it."]
+        ["棋盘是画成三角形格线的菱形；棋子放在线的交叉处，每个点与另外六个点相邻。黑方占上下两边，白方占左右两边。", "The board is a rhombus ruled as a triangular lattice; a stone sits where the lines cross, and each point touches six others. Black owns the top and bottom sides, White the left and right."],
+        ["玩家轮流在任意空点上放一颗棋子。棋子不会移动，也不会被吃。", "Players take turns placing one stone on any empty point. Nothing ever moves, and nothing is ever taken."],
+        ["率先用自己的棋子连成不间断的链，连通属于自己的两条边者获胜。", "The first to join their own two sides with an unbroken chain of their stones wins."],
+        ["棋盘下满时必有且只有一个赢家，所以没有和棋：两条链不可能同时贯通，也不可能同时失败。", "A full board always has exactly one winner, so there are no draws: the two chains cannot both cross, and they cannot both fail."],
+        ["黑方有先下一子的优势，所以提供交换开局：白方可以把黑方的开局一手当作自己的，而不是去应对它。", "Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it."]
       ],
-      "board": ["11×11 is the usual size, and the one the world championship uses; 13×13 and 19×19 are played too. The corners belong to both of their sides.", "11×11 is the usual size, and the one the world championship uses; 13×13 and 19×19 are played too. The corners belong to both of their sides."],
-      "ask": "Awaiting translation."
+      "board": ["11×11是通常的大小，也是世界锦标赛使用的大小；也下13×13和19×19。角属于它所在的两条边。", "11×11 is the usual size, and the one the world championship uses; 13×13 and 19×19 are played too. The corners belong to both of their sides."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "halma": {
-      "label": ["Halma", "Halma"],
-      "tagline": ["A race across the board: step, or jump chains over any piece, and fill the far corner first.", "A race across the board: step, or jump chains over any piece, and fill the far corner first."],
-      "origin": ["Invented in Boston in 1883 by George Howard Monks, a surgeon, and named from the Greek for a jump. The play-by-mail sites kept it beside the line games; the family played it on ItsYourTurn.", "Invented in Boston in 1883 by George Howard Monks, a surgeon, and named from the Greek for a jump. The play-by-mail sites kept it beside the line games; the family played it on ItsYourTurn."],
+      "label": ["哈尔马棋", "Halma"],
+      "tagline": ["穿越棋盘的竞赛：走一步，或越过任意棋子连续跳，率先占满对面的角。", "A race across the board: step, or jump chains over any piece, and fill the far corner first."],
+      "origin": ["1883年由外科医生George Howard Monks在波士顿发明，名字来自希腊语中“跳”的意思。邮寄对弈网站把它和连线类游戏放在一起；一家人曾在ItsYourTurn上玩它。", "Invented in Boston in 1883 by George Howard Monks, a surgeon, and named from the Greek for a jump. The play-by-mail sites kept it beside the line games; the family played it on ItsYourTurn."],
       "rules": [
-        ["Each side starts with its pieces filling a camp in one corner: nineteen on the 16×16 board, thirteen on 10×10, ten on 8×8.", "Each side starts with its pieces filling a camp in one corner: nineteen on the 16×16 board, thirteen on 10×10, ten on 8×8."],
-        ["A move is one piece, either a step to a neighbouring empty square in any direction, or a jump over an adjacent piece of either colour into the empty square beyond. A jump may go on jumping in the same move as long as there is a piece to cross.", "A move is one piece, either a step to a neighbouring empty square in any direction, or a jump over an adjacent piece of either colour into the empty square beyond. A jump may go on jumping in the same move as long as there is a piece to cross."],
-        ["Nothing is ever captured. A piece jumped over stays where it is.", "Nothing is ever captured. A piece jumped over stays where it is."],
-        ["The first side to fill the far camp wins. A side that stays at home to block loses anyway once every other square in the camp is taken.", "The first side to fill the far camp wins. A side that stays at home to block loses anyway once every other square in the camp is taken."]
+        ["每方开局时棋子填满一个角上的营地：16×16棋盘上19枚，10×10上13枚，8×8上10枚。", "Each side starts with its pieces filling a camp in one corner: nineteen on the 16×16 board, thirteen on 10×10, ten on 8×8."],
+        ["一步棋走一枚棋子，或者向任意方向走到相邻的空格，或者越过相邻的一枚棋子（不论颜色），落到后面的空格。只要还有棋子可越，一跳之后可以在同一步里接着跳。", "A move is one piece, either a step to a neighbouring empty square in any direction, or a jump over an adjacent piece of either colour into the empty square beyond. A jump may go on jumping in the same move as long as there is a piece to cross."],
+        ["不会吃子。被跳过的棋子仍留在原处。", "Nothing is ever captured. A piece jumped over stays where it is."],
+        ["率先占满对面营地的一方获胜。留在家里挡路的一方，只要营地里其余的格子都被占满，仍然算输。", "The first side to fill the far camp wins. A side that stays at home to block loses anyway once every other square in the camp is taken."]
       ],
-      "board": ["16×16 is Halma as published, with nineteen pieces a side; 10×10 and 8×8 are the quick boards, with thirteen and ten. Played in the squares, like Reversi.", "16×16 is Halma as published, with nineteen pieces a side; 10×10 and 8×8 are the quick boards, with thirteen and ten. Played in the squares, like Reversi."],
-      "ask": "Awaiting translation."
+      "board": ["16×16是出版时的哈尔马棋，每方19枚棋子；10×10和8×8是快棋盘，分别是13枚和10枚。在方格里下，就像黑白棋。", "16×16 is Halma as published, with nineteen pieces a side; 10×10 and 8×8 are the quick boards, with thirteen and ten. Played in the squares, like Reversi."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "chineseCheckers": {
-      "label": ["Chinese Checkers", "Chinese Checkers"],
-      "tagline": ["Fill the point of the star directly opposite yours, one step or jump-chain at a time.", "Fill the point of the star directly opposite yours, one step or jump-chain at a time."],
-      "origin": ["Invented in Germany in 1892 as Stern-Halma — \"star Halma\" — a six-pointed board built for the American game Halma, itself only nine years old. An American toy company sold it from 1928 under the name it is known by now, Chinese Checkers, though the game has no connection to China at all: the name was chosen to sound exotic to buyers.", "Invented in Germany in 1892 as Stern-Halma — \"star Halma\" — a six-pointed board built for the American game Halma, itself only nine years old. An American toy company sold it from 1928 under the name it is known by now, Chinese Checkers, though the game has no connection to China at all: the name was chosen to sound exotic to buyers."],
+      "label": ["中国跳棋", "Chinese Checkers"],
+      "tagline": ["一步一步地走或连续跳，占满与你正对的星角。", "Fill the point of the star directly opposite yours, one step or jump-chain at a time."],
+      "origin": ["1892年在德国发明，名为Stern-Halma——“星形哈尔马”——一块六个角的棋盘，是为美国游戏哈尔马设计的，而哈尔马当时才九岁。1928年起，一家美国玩具公司以现在通行的名字——Chinese Checkers（中国跳棋）——销售它，尽管这个游戏与中国毫无关系：取这个名字是为了让买家觉得有异国情调。", "Invented in Germany in 1892 as Stern-Halma — \"star Halma\" — a six-pointed board built for the American game Halma, itself only nine years old. An American toy company sold it from 1928 under the name it is known by now, Chinese Checkers, though the game has no connection to China at all: the name was chosen to sound exotic to buyers."],
       "rules": [
-        ["Each side has ten pieces, filling one point of the star at the start: black at the top, white at the bottom.", "Each side has ten pieces, filling one point of the star at the start: black at the top, white at the bottom."],
-        ["A move is one piece: a step to a neighbouring empty cell, or a jump over an adjacent piece of either colour into the empty cell straight beyond it. A jump may go on jumping in the same move, turning corners, as long as each jump crosses a piece.", "A move is one piece: a step to a neighbouring empty cell, or a jump over an adjacent piece of either colour into the empty cell straight beyond it. A jump may go on jumping in the same move, turning corners, as long as each jump crosses a piece."],
-        ["Nothing is ever captured. A piece jumped over stays exactly where it is.", "Nothing is ever captured. A piece jumped over stays exactly where it is."],
-        ["The first side to fill the point directly opposite its own wins.", "The first side to fill the point directly opposite its own wins."]
+        ["每方有十枚棋子，开局时填满星形的一个角：黑方在上，白方在下。", "Each side has ten pieces, filling one point of the star at the start: black at the top, white at the bottom."],
+        ["一步棋走一枚棋子：走到相邻的空格，或越过相邻的一枚棋子（不论颜色），落到正后方的空格。只要每一跳都越过一枚棋子，一跳之后可以在同一步里接着跳，可以转弯。", "A move is one piece: a step to a neighbouring empty cell, or a jump over an adjacent piece of either colour into the empty cell straight beyond it. A jump may go on jumping in the same move, turning corners, as long as each jump crosses a piece."],
+        ["不会吃子。被跳过的棋子仍留在原处。", "Nothing is ever captured. A piece jumped over stays exactly where it is."],
+        ["率先占满与自己正对的角的一方获胜。", "The first side to fill the point directly opposite its own wins."]
       ],
-      "board": ["The standard 121-hole star board, ten pieces a side, playing point to point straight across it. The full board seats up to six; this site plays the two-player form, the two points furthest apart.", "The standard 121-hole star board, ten pieces a side, playing point to point straight across it. The full board seats up to six; this site plays the two-player form, the two points furthest apart."],
-      "ask": "Awaiting translation."
+      "board": ["标准的121孔星形棋盘，每方十枚棋子，从一角直接跳到对面的角。完整的棋盘最多可坐六人；本站玩的是两人形式，即相距最远的两个角。", "The standard 121-hole star board, ten pieces a side, playing point to point straight across it. The full board seats up to six; this site plays the two-player form, the two points furthest apart."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

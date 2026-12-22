@@ -1,86 +1,86 @@
 {
   "families": {
     "five-in-a-row": {
-      "blurb": ["The classic and its tournament forms. Start with Gomoku; the rest tighten the rules.", "The classic and its tournament forms. Start with Gomoku; the rest tighten the rules."],
-      "ask": "Awaiting translation."
+      "blurb": ["经典及其比赛形式。从五子棋开始；其余的都是收紧规则。", "The classic and its tournament forms. Start with Gomoku; the rest tighten the rules."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "drops": {
-      "blurb": ["Stones fall to the bottom of their column. Quick, and good on a phone.", "Stones fall to the bottom of their column. Quick, and good on a phone."],
-      "ask": "Awaiting translation."
+      "blurb": ["棋子会落到所在列的底部。节奏快，适合在手机上玩。", "Stones fall to the bottom of their column. Quick, and good on a phone."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "flips": {
-      "blurb": ["Nothing is yours until the end. Bracket a run of the other colour and it turns, or take a pair off the board.", "Nothing is yours until the end. Bracket a run of the other colour and it turns, or take a pair off the board."],
-      "ask": "Awaiting translation."
+      "blurb": ["到终局之前，没有什么是你的。夹住一排对方颜色的棋子，它们就会翻转，或者把一对棋子从棋盘上吃掉。", "Nothing is yours until the end. Bracket a run of the other colour and it turns, or take a pair off the board."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "strange-boards": {
-      "blurb": ["Boards that do not behave: edges that join, rocks in the way from the start or falling part way through, pieces laid from a queue, and quarters that turn.", "Boards that do not behave: edges that join, rocks in the way from the start or falling part way through, pieces laid from a queue, and quarters that turn."],
-      "ask": "Awaiting translation."
+      "blurb": ["不守规矩的棋盘：相连的边，从一开始就挡路或下到一半落下的岩石，从队列中摆放的棋块，以及可以旋转的象限。", "Boards that do not behave: edges that join, rocks in the way from the start or falling part way through, pieces laid from a queue, and quarters that turn."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "checkers": {
-      "blurb": ["No lines, no queue, no board full of stones. Jump the other side's pieces off, or be left with no move at all.", "No lines, no queue, no board full of stones. Jump the other side's pieces off, or be left with no move at all."],
-      "ask": "Awaiting translation."
+      "blurb": ["没有连线，没有队列，棋盘上也没有满满的棋子。把对方的棋子跳吃下棋盘，否则就会无棋可走。", "No lines, no queue, no board full of stones. Jump the other side's pieces off, or be left with no move at all."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "territory": {
-      "blurb": ["No lines to make. Win by where you stand when it ends: surround more of the board than the other side, join your own men or your two edges, reach the far side first, or leave the other side nowhere to go.", "No lines to make. Win by where you stand when it ends: surround more of the board than the other side, join your own men or your two edges, reach the far side first, or leave the other side nowhere to go."],
-      "ask": "Awaiting translation."
+      "blurb": ["没有线要连。看终局时你站在哪里取胜：围住比对方更多的棋盘，把你自己的棋子或你的两条边连起来，率先到达对面，或让对方无路可走。", "No lines to make. Win by where you stand when it ends: surround more of the board than the other side, join your own men or your two edges, reach the far side first, or leave the other side nowhere to go."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "small-boards": {
-      "blurb": ["Games you can read to the end, games where the trick is what you must not do, and Nine Men's Morris, where men are laid, moved and taken.", "Games you can read to the end, games where the trick is what you must not do, and Nine Men's Morris, where men are laid, moved and taken."],
-      "ask": "Awaiting translation."
+      "blurb": ["能一直算到底的游戏，诀窍在于不能做什么的游戏，还有九子棋——棋子被布下、移动和吃掉。", "Games you can read to the end, games where the trick is what you must not do, and Nine Men's Morris, where men are laid, moved and taken."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "numbers": {
-      "blurb": ["Puzzles for one: a grid or a board, a few givens, and an answer to work out. Solve it on your own, against the clock.", "Puzzles for one: a grid or a board, a few givens, and an answer to work out. Solve it on your own, against the clock."],
-      "ask": "Awaiting translation."
+      "blurb": ["一个人玩的谜题：一个网格或一块棋盘，几个已知数，和一个要推算的答案。独自解开它，和时间赛跑。", "Puzzles for one: a grid or a board, a few givens, and an answer to work out. Solve it on your own, against the clock."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "logic": {
-      "blurb": ["Puzzles for one to reason out: bridges, pipes, pictures, stones, marbles, mahjong tiles and a cube to turn.", "Puzzles for one to reason out: bridges, pipes, pictures, stones, marbles, mahjong tiles and a cube to turn."],
-      "ask": "Awaiting translation."
+      "blurb": ["一个人推理的谜题：桥、管道、图画、石头、弹珠、麻将牌，和一个可以转动的魔方。", "Puzzles for one to reason out: bridges, pipes, pictures, stones, marbles, mahjong tiles and a cube to turn."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "pencil": {
-      "blurb": ["Puzzles for one to work out with a pencil: cut a grid into rectangles, light every square, draw one loop, shade the repeats, add up the runs, number the regions, clear the mines and draw one line through every square.", "Puzzles for one to work out with a pencil: cut a grid into rectangles, light every square, draw one loop, shade the repeats, add up the runs, number the regions, clear the mines and draw one line through every square."],
-      "ask": "Awaiting translation."
+      "blurb": ["一个人用铅笔解的谜题：把网格切成矩形，点亮每个格子，画出一条回路，涂黑重复的数字，把各段加起来，给各区域编号，清除地雷，并画一条穿过每个格子的线。", "Puzzles for one to work out with a pencil: cut a grid into rectangles, light every square, draw one loop, shade the repeats, add up the runs, number the regions, clear the mines and draw one line through every square."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "cards": {
-      "blurb": ["Games with a deck of cards, drawn by us: Solitaire, FreeCell and Spider for one, and the family card games round one device, with a computer in any empty seat.", "Games with a deck of cards, drawn by us: Solitaire, FreeCell and Spider for one, and the family card games round one device, with a computer in any empty seat."],
-      "ask": "Awaiting translation."
+      "blurb": ["用一副牌玩的游戏，由我们绘制：一个人玩的纸牌接龙、空当接龙和蜘蛛纸牌，以及围着一台设备玩的家庭纸牌游戏，任何空座位都有机器人代打。", "Games with a deck of cards, drawn by us: Solitaire, FreeCell and Spider for one, and the family card games round one device, with a computer in any empty seat."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "table-cards": {
-      "blurb": ["Card games for a table, played a card at a time with a computer in any empty seat: take none of the hearts, bid the tricks you will take, peg your way to 121 at cribbage, turn your cards over at War, or match the colour or the number to be first out of cards at Hitotsu.", "Card games for a table, played a card at a time with a computer in any empty seat: take none of the hearts, bid the tricks you will take, peg your way to 121 at cribbage, turn your cards over at War, or match the colour or the number to be first out of cards at Hitotsu."],
-      "ask": "Awaiting translation."
+      "blurb": ["桌上的纸牌游戏，一次出一张牌，任何空座位都有机器人代打：一张红桃都不拿，叫出你要赢的墩数，在克里比奇中一路计分到121，在战争中翻开你的牌，或在Hitotsu中让颜色或数字相配，率先出完牌。", "Card games for a table, played a card at a time with a computer in any empty seat: take none of the hearts, bid the tricks you will take, peg your way to 121 at cribbage, turn your cards over at War, or match the colour or the number to be first out of cards at Hitotsu."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "tables": {
-      "blurb": ["Backgammon and the games played on its board: race fifteen checkers home and hit the other side's blots, with the doubling cube for a match. Four checkers back, all on one point, three each, off the bar, played to lose, or the Roman game with three dice.", "Backgammon and the games played on its board: race fifteen checkers home and hit the other side's blots, with the doubling cube for a match. Four checkers back, all on one point, three each, off the bar, played to lose, or the Roman game with three dice."],
-      "ask": "Awaiting translation."
+      "blurb": ["双陆棋及其棋盘上玩的游戏：把十五颗棋子跑回家，击中对方的孤子，比赛中还有加倍骰。四颗棋子在后，全部在一个点位上，各三颗，从中央栏出发，输了才赢，或者用三颗骰子玩的罗马游戏。", "Backgammon and the games played on its board: race fifteen checkers home and hit the other side's blots, with the doubling cube for a match. Four checkers back, all on one point, three each, off the bar, played to lose, or the Roman game with three dice."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dice": {
-      "blurb": ["Games the dice decide: roll, hold the ones you want and score what they make, press your luck, bid on what is under everybody's cup, pass counters round the table, or race your pawns home by what they show.", "Games the dice decide: roll, hold the ones you want and score what they make, press your luck, bid on what is under everybody's cup, pass counters round the table, or race your pawns home by what they show."],
-      "ask": "Awaiting translation."
+      "blurb": ["由骰子决定的游戏：掷骰，保留你想要的点数并按它们组成的牌型计分，冒险碰运气，对每个人杯子底下的骰子叫价，把筹码在桌边传递，或者按骰子显示的点数让你的棋子赛跑回家。", "Games the dice decide: roll, hold the ones you want and score what they make, press your luck, bid on what is under everybody's cup, pass counters round the table, or race your pawns home by what they show."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "party": {
-      "blurb": ["Games for a group round one phone or tablet. Take your turn, then pass it on: sow seeds, conquer the world, lay dominoes, or hide your army from the player beside you.", "Games for a group round one phone or tablet. Take your turn, then pass it on: sow seeds, conquer the world, lay dominoes, or hide your army from the player beside you."],
-      "ask": "Awaiting translation."
+      "blurb": ["围着一部手机或平板玩的小组游戏。轮到你就行动，然后传给下一位：播种子，征服世界，摆多米诺，或把你的军队藏起来不让旁边的玩家看见。", "Games for a group round one phone or tablet. Take your turn, then pass it on: sow seeds, conquer the world, lay dominoes, or hide your army from the player beside you."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "word-games": {
-      "blurb": ["Games made of letters: a hidden word to find in six guesses, in English, French, German or kana, a crossword to build from your own tiles, six words to swap into a lattice, a word to add letters to without finishing it, a country to name from its shape, flag or capital, and seven letters in a hive to make words from.", "Games made of letters: a hidden word to find in six guesses, in English, French, German or kana, a crossword to build from your own tiles, six words to swap into a lattice, a word to add letters to without finishing it, a country to name from its shape, flag or capital, and seven letters in a hive to make words from."],
-      "ask": "Awaiting translation."
+      "blurb": ["由字母组成的游戏：用六次猜测找出一个隐藏的单词，可以用英语、法语、德语或假名；用你自己的字母块拼出填字游戏；把六个单词交换进一个格阵；给一个单词添字母却不能把它拼完；根据形状、旗帜或首都说出一个国家；以及用蜂巢里的七个字母组词。", "Games made of letters: a hidden word to find in six guesses, in English, French, German or kana, a crossword to build from your own tiles, six words to swap into a lattice, a word to add letters to without finishing it, a country to name from its shape, flag or capital, and seven letters in a hive to make words from."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "karakuri": {
-      "blurb": ["Small games for a finger, a minute or two a level. Slide a block out, pour the colours apart, unscrew the plates, pull the pins in the right order, cut the right rope, draw a shelter, stretch an arm round the pegs, or choose the right tool for the job. Played alone, never rated, nothing to sign up for.", "Small games for a finger, a minute or two a level. Slide a block out, pour the colours apart, unscrew the plates, pull the pins in the right order, cut the right rope, draw a shelter, stretch an arm round the pegs, or choose the right tool for the job. Played alone, never rated, nothing to sign up for."],
-      "ask": "Awaiting translation."
+      "blurb": ["给手指玩的小游戏，每关一两分钟。把木块滑出来，把颜色倒开，拧下板子，按正确顺序拔掉销钉，剪断正确的绳子，画一个避难所，把手臂伸长绕过桩子，或为任务选对工具。独自游玩，从不计分，无需注册。", "Small games for a finger, a minute or two a level. Slide a block out, pour the colours apart, unscrew the plates, pull the pins in the right order, cut the right rope, draw a shelter, stretch an arm round the pegs, or choose the right tool for the job. Played alone, never rated, nothing to sign up for."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "houseki": {
-      "blurb": ["Gem and stone puzzles for one, a level at a time. Cycle a falling column of three, turn a pair into chains, take groups of stones, swap neighbours, set a magnetic block down on a floor that pulls, or lay three shapes on a board and clear full lines. Fifty or more graded levels in each, with lessons and a Daily, played alone. A level won earns points.", "Gem and stone puzzles for one, a level at a time. Cycle a falling column of three, turn a pair into chains, take groups of stones, swap neighbours, set a magnetic block down on a floor that pulls, or lay three shapes on a board and clear full lines. Fifty or more graded levels in each, with lessons and a Daily, played alone. A level won earns points."],
-      "ask": "Awaiting translation."
+      "blurb": ["一次一关、一个人玩的宝石和石头谜题。旋转一列下落的三颗，把一对变成连锁，拿走成组的石头，交换相邻的，把一块磁性方块放到有吸力的地板上，或把三种形状摆在棋盘上消除满行。每种都有五十关以上的分级关卡，附带教学和每日挑战，独自游玩。通过一关会得到积分。", "Gem and stone puzzles for one, a level at a time. Cycle a falling column of three, turn a pair into chains, take groups of stones, swap neighbours, set a magnetic block down on a floor that pulls, or lay three shapes on a board and clear full lines. Fifty or more graded levels in each, with lessons and a Daily, played alone. A level won earns points."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "alsoListed": {
     "chineseCheckers/checkers": {
-      "why": ["Checkers by name only: nothing is taken and nothing is crowned — you are racing your ten pieces to the far point of the star.", "Checkers by name only: nothing is taken and nothing is crowned — you are racing your ten pieces to the far point of the star."],
-      "ask": "Awaiting translation."
+      "why": ["只在名字上是跳棋：没有吃子，没有升王——你要把你的十枚棋子赛跑到星形的对面角。", "Checkers by name only: nothing is taken and nothing is crowned — you are racing your ten pieces to the far point of the star."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "chineseCheckers/party": {
-      "why": ["Pass and play for up to six: two, three, four or six players round one device, each racing ten pieces across the star.", "Pass and play for up to six: two, three, four or six players round one device, each racing ten pieces across the star."],
-      "ask": "Awaiting translation."
+      "why": ["同屏对战，最多六人：两人、三人、四人或六人围着一台设备，每人把十枚棋子赛跑穿过星形棋盘。", "Pass and play for up to six: two, three, four or six players round one device, each racing ten pieces across the star."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

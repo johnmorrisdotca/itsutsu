@@ -1,8 +1,8 @@
 {
   "phrases": {
-    "readmoves.unreadable": { "text": "Could not read \"{text}\".", "back": "Could not read \"{text}\".", "ask": "Awaiting translation." },
-    "readmoves.pass": { "text": "That list has a pass in it, which this board cannot take yet.", "back": "That list has a pass in it, which this board cannot take yet.", "ask": "Awaiting translation." },
-    "readmoves.nothing": { "text": "Could not read any moves in that. Try a list like H8 K10 J9, or an SGF game.", "back": "Could not read any moves in that. Try a list like H8 K10 J9, or an SGF game.", "ask": "Awaiting translation." },
-    "readmoves.offBoard": { "text": "\"{word}\" is not a point on a {size}×{size} board.", "back": "\"{word}\" is not a point on a {size}×{size} board.", "ask": "Awaiting translation." }
+    "readmoves.unreadable": { "text": "无法读取“{text}”。", "back": "Could not read \"{text}\".", "review": { "by": "agent", "on": "2026-12-15" } },
+    "readmoves.pass": { "text": "这个列表中有停着，这块棋盘暂时还不能接受。", "back": "That list has a pass in it, which this board cannot take yet.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "readmoves.nothing": { "text": "无法从中读出任何着法。请试试像H8 K10 J9这样的列表，或SGF棋谱。", "back": "Could not read any moves in that. Try a list like H8 K10 J9, or an SGF game.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "readmoves.offBoard": { "text": "“{word}”不是{size}×{size}棋盘上的点。", "back": "\"{word}\" is not a point on a {size}×{size} board.", "review": { "by": "agent", "on": "2026-12-15" } }
   }
 }

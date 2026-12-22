@@ -2,109 +2,109 @@
   "puzzles": {
     "copy": {
       "numberPlace": {
-        "label": ["Sudoku", "Sudoku"],
-        "tagline": ["Fill the grid so every row, column and box holds each number once. One person, one answer.", "Fill the grid so every row, column and box holds each number once. One person, one answer."],
-        "origin": ["Howard Garns's Number Place, printed by Dell in 1979; Nikoli took it to Japan in 1984 and named it Sudoku, and from there it went round the world.", "Howard Garns's Number Place, printed by Dell in 1979; Nikoli took it to Japan in 1984 and named it Sudoku, and from there it went round the world."],
+        "label": ["数独", "Sudoku"],
+        "tagline": ["填满网格，使每一行、每一列和每一宫都恰好包含每个数字一次。一个人，一个解。", "Fill the grid so every row, column and box holds each number once. One person, one answer."],
+        "origin": ["Howard Garns的Number Place，1979年由Dell刊登；Nikoli于1984年把它带到日本，取名Sudoku，随后传遍全世界。", "Howard Garns's Number Place, printed by Dell in 1979; Nikoli took it to Japan in 1984 and named it Sudoku, and from there it went round the world."],
         "rules": [
-          ["Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once.", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
-          ["The numbers already printed are the givens. They stay where they are, and every puzzle here has exactly one answer that fits them.", "The numbers already printed are the givens. They stay where they are, and every puzzle here has exactly one answer that fits them."],
-          ["The 16×16 Giant has sixteen symbols: 1 to 9, then A to G for 10 to 16. The 25×25 Colossus has twenty-five: A to P for 10 to 25. Type the letter, or press its key.", "The 16×16 Giant has sixteen symbols: 1 to 9, then A to G for 10 to 16. The 25×25 Colossus has twenty-five: A to P for 10 to 25. Type the letter, or press its key."],
-          ["There is no guessing at the easy level: every cell can be found by reasoning from what is already there. Medium and hard ask you to try something and see.", "There is no guessing at the easy level: every cell can be found by reasoning from what is already there. Medium and hard ask you to try something and see."],
-          ["The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+          ["在每个空格里填入一个从1到网格边长的数字，使每一行、每一列和每一宫都恰好包含每个数字一次。", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
+          ["已经印出的数字是给定数字。它们保持原位，而且这里的每个谜题都恰好只有一个符合它们的解。", "The numbers already printed are the givens. They stay where they are, and every puzzle here has exactly one answer that fits them."],
+          ["16×16的巨型有十六个符号：1到9，然后用A到G表示10到16。25×25的巨无霸有二十五个：用A到P表示10到25。输入字母，或按它的键。", "The 16×16 Giant has sixteen symbols: 1 to 9, then A to G for 10 to 16. The 25×25 Colossus has twenty-five: A to P for 10 to 25. Type the letter, or press its key."],
+          ["简单难度不用猜：每个格子都能从已有的数字推理出来。中等和困难则要求你试一试看。", "There is no guessing at the easy level: every cell can be found by reasoning from what is already there. Medium and hard ask you to try something and see."],
+          ["计时从你的第一次填写开始，到最后一个格子正确时停止。“检查”会告诉你有几个格子不对，但不会告诉你是哪几个。", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
         ],
-        "board": ["9×9 with 3×3 boxes is the puzzle everybody knows. 4×4 with 2×2 boxes is over in a minute and is the one to give a child; 6×6 with boxes two rows tall and three wide sits between. 16×16, the Giant, has boxes four by four and the letters A to G after 9; it is best on a tablet or a computer, where its cells are big enough to tap. 25×25, the Colossus, has boxes five by five and runs on to the letter P; on a phone you zoom in and move about it, and an easy one is still found by looking alone.", "9×9 with 3×3 boxes is the puzzle everybody knows. 4×4 with 2×2 boxes is over in a minute and is the one to give a child; 6×6 with boxes two rows tall and three wide sits between. 16×16, the Giant, has boxes four by four and the letters A to G after 9; it is best on a tablet or a computer, where its cells are big enough to tap. 25×25, the Colossus, has boxes five by five and runs on to the letter P; on a phone you zoom in and move about it, and an easy one is still found by looking alone."],
-        "ask": "Awaiting translation."
+        "board": ["带3×3宫的9×9是人人都知道的那种谜题。带2×2宫的4×4一分钟就能做完，适合给孩子玩；6×6的宫高两行、宽三列，介于两者之间。16×16的巨型，宫是四乘四，9之后用字母A到G；最好在平板或电脑上玩，那里的格子大到点得准。25×25的巨无霸，宫是五乘五，一直用到字母P；在手机上要放大并来回移动，而简单难度的题仍然只靠观察就能解出。", "9×9 with 3×3 boxes is the puzzle everybody knows. 4×4 with 2×2 boxes is over in a minute and is the one to give a child; 6×6 with boxes two rows tall and three wide sits between. 16×16, the Giant, has boxes four by four and the letters A to G after 9; it is best on a tablet or a computer, where its cells are big enough to tap. 25×25, the Colossus, has boxes five by five and runs on to the letter P; on a phone you zoom in and move about it, and an easy one is still found by looking alone."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "hiddenStones": {
-        "label": ["Hidden Stones", "Hidden Stones"],
-        "tagline": ["One black stone hides in every row, every column and every region, and no two touch.", "One black stone hides in every row, every column and every region, and no two touch."],
-        "origin": ["The one-star form of Hans Eendebak's Star Battle (2003), which a daily version made a habit in 2024.", "The one-star form of Hans Eendebak's Star Battle (2003), which a daily version made a habit in 2024."],
+        "label": ["隐藏的石头", "Hidden Stones"],
+        "tagline": ["每一行、每一列和每个区域里都藏着一颗黑石头，任何两颗都不相邻。", "One black stone hides in every row, every column and every region, and no two touch."],
+        "origin": ["Hans Eendebak的Star Battle（2003年）的一星版本，2024年的一个每日版本让人们养成了每天玩的习惯。", "The one-star form of Hans Eendebak's Star Battle (2003), which a daily version made a habit in 2024."],
         "rules": [
-          ["Place a black stone in every row, every column and every region, one each.", "Place a black stone in every row, every column and every region, one each."],
-          ["No two stones may touch, not even at a corner.", "No two stones may touch, not even at a corner."],
-          ["Every puzzle has exactly one answer. Tap a cell once for a stone, again for a cross to mark a cell you have ruled out, and again to clear it; the puzzle is done when every row's stone is right.", "Every puzzle has exactly one answer. Tap a cell once for a stone, again for a cross to mark a cell you have ruled out, and again to clear it; the puzzle is done when every row's stone is right."],
-          ["Easy puzzles yield to looking alone; hard ones ask you to try a stone somewhere and see.", "Easy puzzles yield to looking alone; hard ones ask you to try a stone somewhere and see."]
+          ["在每一行、每一列和每个区域里各放一颗黑石头。", "Place a black stone in every row, every column and every region, one each."],
+          ["任何两颗石头都不能相邻，连角上相碰也不行。", "No two stones may touch, not even at a corner."],
+          ["每个谜题都恰好有一个解。点按一个格子放石头，再点按一次画叉，标记你已排除的格子，再点按一次清除；每一行的石头都正确时，谜题就完成了。", "Every puzzle has exactly one answer. Tap a cell once for a stone, again for a cross to mark a cell you have ruled out, and again to clear it; the puzzle is done when every row's stone is right."],
+          ["简单的谜题只靠观察就能解开；困难的则要求你在某处试放一颗石头看看。", "Easy puzzles yield to looking alone; hard ones ask you to try a stone somewhere and see."]
         ],
-        "board": ["7×7 is the everyday size. 4×4 is a first puzzle, easy only; 12×12 is an evening.", "7×7 is the everyday size. 4×4 is a first puzzle, easy only; 12×12 is an evening."],
-        "ask": "Awaiting translation."
+        "board": ["7×7是日常尺寸。4×4是第一个谜题，只有简单难度；12×12要花上整整一晚。", "7×7 is the everyday size. 4×4 is a first puzzle, easy only; 12×12 is an evening."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "moreOrLess": {
         "label": ["Futoshiki", "Futoshiki"],
-        "tagline": ["Fill the square so every row and column holds each number once, and every more-than mark is true.", "Fill the square so every row and column holds each number once, and every more-than mark is true."],
-        "origin": ["Our version of Futoshiki 不等式, Tamaki Seimiya's puzzle of 2001, which Nikoli published.", "Our version of Futoshiki 不等式, Tamaki Seimiya's puzzle of 2001, which Nikoli published."],
+        "tagline": ["填满方阵，使每一行和每一列都恰好包含每个数字一次，并且每个大于号都成立。", "Fill the square so every row and column holds each number once, and every more-than mark is true."],
+        "origin": ["我们版本的Futoshiki 不等式，Tamaki Seimiya于2001年发明的谜题，由Nikoli出版。", "Our version of Futoshiki 不等式, Tamaki Seimiya's puzzle of 2001, which Nikoli published."],
         "rules": [
-          ["Fill every cell with a number from 1 up to the side of the square, so that each row and each column holds every number exactly once.", "Fill every cell with a number from 1 up to the side of the square, so that each row and each column holds every number exactly once."],
-          ["A mark between two cells says which is the bigger: the open end faces the larger number, the point the smaller.", "A mark between two cells says which is the bigger: the open end faces the larger number, the point the smaller."],
-          ["Every puzzle has exactly one answer, and every mark and given is needed to reach it.", "Every puzzle has exactly one answer, and every mark and given is needed to reach it."]
+          ["在每个格子里填入一个从1到方阵边长的数字，使每一行和每一列都恰好包含每个数字一次。", "Fill every cell with a number from 1 up to the side of the square, so that each row and each column holds every number exactly once."],
+          ["两个格子之间的符号说明哪个更大：开口的一端朝向较大的数，尖角指向较小的数。", "A mark between two cells says which is the bigger: the open end faces the larger number, the point the smaller."],
+          ["每个谜题都恰好有一个解，而且每个符号和给定数字都是求出它所必需的。", "Every puzzle has exactly one answer, and every mark and given is needed to reach it."]
         ],
-        "board": ["5×5 is the usual size. 4×4 is quick; 7×7 is the long one.", "5×5 is the usual size. 4×4 is quick; 7×7 is the long one."],
-        "ask": "Awaiting translation."
+        "board": ["5×5是常用尺寸。4×4很快；7×7是最长的。", "5×5 is the usual size. 4×4 is quick; 7×7 is the long one."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "jigsaw": {
-        "label": ["Jigsaw Sudoku", "Jigsaw Sudoku"],
-        "tagline": ["Sudoku with the boxes cut into irregular regions: every row, column and region holds each number once.", "Sudoku with the boxes cut into irregular regions: every row, column and region holds each number once."],
-        "origin": ["Sudoku with its boxes traded for irregular shapes, printed under names such as Nonomino and Jigsaw Sudoku. Without boxes it is not tied to sides that divide evenly, so it comes at five and seven as well.", "Sudoku with its boxes traded for irregular shapes, printed under names such as Nonomino and Jigsaw Sudoku. Without boxes it is not tied to sides that divide evenly, so it comes at five and seven as well."],
+        "label": ["异形数独", "Jigsaw Sudoku"],
+        "tagline": ["把宫换成不规则区域的数独：每一行、每一列和每个区域都恰好包含每个数字一次。", "Sudoku with the boxes cut into irregular regions: every row, column and region holds each number once."],
+        "origin": ["把宫换成不规则形状的数独，以Nonomino和Jigsaw Sudoku等名称刊印。没有宫，就不受能整除的边长限制，所以也有五乘五和七乘七。", "Sudoku with its boxes traded for irregular shapes, printed under names such as Nonomino and Jigsaw Sudoku. Without boxes it is not tied to sides that divide evenly, so it comes at five and seven as well."],
         "rules": [
-          ["Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each outlined region holds every number exactly once.", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each outlined region holds every number exactly once."],
-          ["The regions are drawn in heavier lines, and each has as many cells as the grid is wide, in a shape of its own.", "The regions are drawn in heavier lines, and each has as many cells as the grid is wide, in a shape of its own."],
-          ["Every puzzle has exactly one answer. Easy yields to reasoning alone; medium and hard ask you to try something and see.", "Every puzzle has exactly one answer. Easy yields to reasoning alone; medium and hard ask you to try something and see."],
-          ["The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+          ["在每个空格里填入一个从1到网格边长的数字，使每一行、每一列和每个有轮廓的区域都恰好包含每个数字一次。", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each outlined region holds every number exactly once."],
+          ["区域用较粗的线画出，每个区域的格子数等于网格的宽度，各有自己的形状。", "The regions are drawn in heavier lines, and each has as many cells as the grid is wide, in a shape of its own."],
+          ["每个谜题都恰好有一个解。简单难度只靠推理就能解开；中等和困难则要求你试一试看。", "Every puzzle has exactly one answer. Easy yields to reasoning alone; medium and hard ask you to try something and see."],
+          ["计时从你的第一次填写开始，到最后一个格子正确时停止。“检查”会告诉你有几个格子不对，但不会告诉你是哪几个。", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
         ],
-        "board": ["7×7 is the usual size. 5×5 is quick; 9×9 is the classic grid with the boxes cut up.", "7×7 is the usual size. 5×5 is quick; 9×9 is the classic grid with the boxes cut up."],
-        "ask": "Awaiting translation."
+        "board": ["7×7是常用尺寸。5×5很快；9×9是把宫切碎了的经典网格。", "7×7 is the usual size. 5×5 is quick; 9×9 is the classic grid with the boxes cut up."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "diagonal": {
-        "label": ["Diagonal Sudoku", "Diagonal Sudoku"],
-        "tagline": ["Sudoku where the two long diagonals must hold each number once too.", "Sudoku where the two long diagonals must hold each number once too."],
-        "origin": ["The most common extra rule laid on Sudoku: the two diagonals count as groups as well. Newspapers print it as Sudoku X, The Daily Mail at six by six.", "The most common extra rule laid on Sudoku: the two diagonals count as groups as well. Newspapers print it as Sudoku X, The Daily Mail at six by six."],
+        "label": ["对角线数独", "Diagonal Sudoku"],
+        "tagline": ["两条长对角线也必须各自恰好包含每个数字一次的数独。", "Sudoku where the two long diagonals must hold each number once too."],
+        "origin": ["加在数独上最常见的额外规则：两条对角线也算作组。报纸把它印作Sudoku X，The Daily Mail印的是6×6的。", "The most common extra rule laid on Sudoku: the two diagonals count as groups as well. Newspapers print it as Sudoku X, The Daily Mail at six by six."],
         "rules": [
-          ["Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once.", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
-          ["The two long diagonals, shaded corner to corner, must each hold every number exactly once as well.", "The two long diagonals, shaded corner to corner, must each hold every number exactly once as well."],
-          ["Every puzzle has exactly one answer, and the diagonals are part of reaching it: fewer numbers are printed than a plain grid would need.", "Every puzzle has exactly one answer, and the diagonals are part of reaching it: fewer numbers are printed than a plain grid would need."],
-          ["The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+          ["在每个空格里填入一个从1到网格边长的数字，使每一行、每一列和每一宫都恰好包含每个数字一次。", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
+          ["两条长对角线，从角到角涂了底色，也必须各自恰好包含每个数字一次。", "The two long diagonals, shaded corner to corner, must each hold every number exactly once as well."],
+          ["每个谜题都恰好有一个解，对角线是求解的一部分：印出的数字比普通网格所需的少。", "Every puzzle has exactly one answer, and the diagonals are part of reaching it: fewer numbers are printed than a plain grid would need."],
+          ["计时从你的第一次填写开始，到最后一个格子正确时停止。“检查”会告诉你有几个格子不对，但不会告诉你是哪几个。", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
         ],
-        "board": ["9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one.", "9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one."],
-        "ask": "Awaiting translation."
+        "board": ["9×9是常用尺寸；6×6的宫高两行、宽三列，是短的那种。", "9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "sumCages": {
-        "label": ["Killer Sudoku", "Killer Sudoku"],
-        "tagline": ["Sudoku with no numbers printed: dashed cages each give the sum of the numbers inside them.", "Sudoku with no numbers printed: dashed cages each give the sum of the numbers inside them."],
-        "origin": ["Played in Japan in the 1990s as sum number place, and made famous as Killer Sudoku by The Times in 2005, which printed it daily beside the plain grid.", "Played in Japan in the 1990s as sum number place, and made famous as Killer Sudoku by The Times in 2005, which printed it daily beside the plain grid."],
+        "label": ["杀手数独", "Killer Sudoku"],
+        "tagline": ["不印任何数字的数独：虚线框各自给出框内数字之和。", "Sudoku with no numbers printed: dashed cages each give the sum of the numbers inside them."],
+        "origin": ["1990年代在日本以和数独（sum number place）之名流行，2005年The Times将它以杀手数独（Killer Sudoku）之名推向大众，每天与普通网格并排刊印。", "Played in Japan in the 1990s as sum number place, and made famous as Killer Sudoku by The Times in 2005, which printed it daily beside the plain grid."],
         "rules": [
-          ["Fill every cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once.", "Fill every cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
-          ["The dashed outlines are cages. The small number in a cage's corner is the sum of the numbers inside it, and no number appears twice in one cage.", "The dashed outlines are cages. The small number in a cage's corner is the sum of the numbers inside it, and no number appears twice in one cage."],
-          ["Almost nothing is printed: the sums are the clues. Every puzzle has exactly one answer, and the harder levels have fewer, bigger cages.", "Almost nothing is printed: the sums are the clues. Every puzzle has exactly one answer, and the harder levels have fewer, bigger cages."],
-          ["The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+          ["在每个格子里填入一个从1到网格边长的数字，使每一行、每一列和每一宫都恰好包含每个数字一次。", "Fill every cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
+          ["虚线轮廓是框。框角上的小数字是框内数字之和，同一个框里不会出现两个相同的数字。", "The dashed outlines are cages. The small number in a cage's corner is the sum of the numbers inside it, and no number appears twice in one cage."],
+          ["几乎什么都不印：线索就是这些和。每个谜题都恰好有一个解，越难的难度，框越少、越大。", "Almost nothing is printed: the sums are the clues. Every puzzle has exactly one answer, and the harder levels have fewer, bigger cages."],
+          ["计时从你的第一次填写开始，到最后一个格子正确时停止。“检查”会告诉你有几个格子不对，但不会告诉你是哪几个。", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
         ],
-        "board": ["9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one.", "9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one."],
-        "ask": "Awaiting translation."
+        "board": ["9×9是常用尺寸；6×6的宫高两行、宽三列，是短的那种。", "9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "towers": {
-        "label": ["Skyscrapers", "Skyscrapers"],
-        "tagline": ["Every number is a tower's height. The clues around the edge say how many towers you can see from there.", "Every number is a tower's height. The clues around the edge say how many towers you can see from there."],
-        "origin": ["A Japanese logic puzzle known in English as Skyscrapers, set at the first World Puzzle Championship in 1992; Simon Tatham's puzzle collection calls it Towers.", "A Japanese logic puzzle known in English as Skyscrapers, set at the first World Puzzle Championship in 1992; Simon Tatham's puzzle collection calls it Towers."],
+        "label": ["摩天楼", "Skyscrapers"],
+        "tagline": ["每个数字是一座塔的高度。边缘的提示说明从那里能看到几座塔。", "Every number is a tower's height. The clues around the edge say how many towers you can see from there."],
+        "origin": ["一种日本逻辑谜题，英语中称为Skyscrapers，出现在1992年第一届世界谜题锦标赛上；Simon Tatham的谜题合集把它叫作Towers。", "A Japanese logic puzzle known in English as Skyscrapers, set at the first World Puzzle Championship in 1992; Simon Tatham's puzzle collection calls it Towers."],
         "rules": [
-          ["Fill every cell with a tower from 1 up to the side of the square, so that each row and each column holds every height exactly once.", "Fill every cell with a tower from 1 up to the side of the square, so that each row and each column holds every height exactly once."],
-          ["A number outside the square says how many towers can be seen looking in from there. A taller tower hides every shorter one behind it.", "A number outside the square says how many towers can be seen looking in from there. A taller tower hides every shorter one behind it."],
-          ["So a 1 means the tallest tower stands right beside the clue, and a clue as big as the square means the towers climb one step at a time.", "So a 1 means the tallest tower stands right beside the clue, and a clue as big as the square means the towers climb one step at a time."],
-          ["Every puzzle has exactly one answer. The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "Every puzzle has exactly one answer. The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+          ["在每个格子里放一座高度从1到方阵边长的塔，使每一行和每一列都恰好包含每种高度一次。", "Fill every cell with a tower from 1 up to the side of the square, so that each row and each column holds every height exactly once."],
+          ["方阵外面的数字说明从那里往里看能看到几座塔。较高的塔会挡住它后面所有较矮的塔。", "A number outside the square says how many towers can be seen looking in from there. A taller tower hides every shorter one behind it."],
+          ["所以1表示最高的塔就紧挨着提示，而与方阵一样大的提示则表示塔一级一级往上升。", "So a 1 means the tallest tower stands right beside the clue, and a clue as big as the square means the towers climb one step at a time."],
+          ["每个谜题都恰好有一个解。计时从你的第一次填写开始，到最后一个格子正确时停止。“检查”会告诉你有几个格子不对，但不会告诉你是哪几个。", "Every puzzle has exactly one answer. The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
         ],
-        "board": ["5×5 is the usual size. 4×4 is quick; 7×7 is the long one.", "5×5 is the usual size. 4×4 is quick; 7×7 is the long one."],
-        "ask": "Awaiting translation."
+        "board": ["5×5是常用尺寸。4×4很快；7×7是最长的。", "5×5 is the usual size. 4×4 is quick; 7×7 is the long one."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "blackAndWhite": {
-        "label": ["Black and White", "Black and White"],
-        "tagline": ["Fill the grid with black and white stones: half of each in every row and column, and never three alike in a line.", "Fill the grid with black and white stones: half of each in every row and column, and never three alike in a line."],
-        "origin": ["The binary puzzle made around 2009 by Adolfo Zanellati and, separately, by Peter De Schepper and Frank Coussement, printed as Takuzu and Binairo. LinkedIn plays a form of it daily as Tango, with suns and moons.", "The binary puzzle made around 2009 by Adolfo Zanellati and, separately, by Peter De Schepper and Frank Coussement, printed as Takuzu and Binairo. LinkedIn plays a form of it daily as Tango, with suns and moons."],
+        "label": ["黑白", "Black and White"],
+        "tagline": ["用黑石头和白石头填满网格：每行每列黑白各占一半，任何一条线上都不会有三个相同的。", "Fill the grid with black and white stones: half of each in every row and column, and never three alike in a line."],
+        "origin": ["二进制谜题，大约2009年由Adolfo Zanellati制作，Peter De Schepper和Frank Coussement也各自独立做出，刊印时叫Takuzu和Binairo。LinkedIn每天推出它的一个变体，叫Tango，用太阳和月亮。", "The binary puzzle made around 2009 by Adolfo Zanellati and, separately, by Peter De Schepper and Frank Coussement, printed as Takuzu and Binairo. LinkedIn puts out a form of it daily as Tango, with suns and moons."],
         "rules": [
-          ["Fill every empty cell with a black stone or a white one.", "Fill every empty cell with a black stone or a white one."],
-          ["Every row and every column holds as many black stones as white ones.", "Every row and every column holds as many black stones as white ones."],
-          ["Never three stones of one colour side by side in a line, across or down. Here three in a row is the one thing you may not make.", "Never three stones of one colour side by side in a line, across or down. Here three in a row is the one thing you may not make."],
-          ["No two rows are the same, and no two columns are the same.", "No two rows are the same, and no two columns are the same."],
-          ["Tap a cell once for black, again for white, again to clear it. The printed stones stay where they are, and every puzzle has exactly one answer.", "Tap a cell once for black, again for white, again to clear it. The printed stones stay where they are, and every puzzle has exactly one answer."]
+          ["在每个空格里放一颗黑石头或白石头。", "Fill every empty cell with a black stone or a white one."],
+          ["每一行和每一列的黑石头与白石头一样多。", "Every row and every column holds as many black stones as white ones."],
+          ["任何一条线上，横向或竖向，都不能有三颗同色石头并排。在这里，唯一不能做出的就是三连。", "Never three stones of one colour side by side in a line, across or down. Here three in a row is the only thing you may not make."],
+          ["任何两行都不相同，任何两列也都不相同。", "No two rows are the same, and no two columns are the same."],
+          ["点按一个格子一次放黑，再点按放白，再点按清除。印好的石头保持原位，每个谜题都恰好有一个解。", "Tap a cell once for black, again for white, again to clear it. The printed stones stay where they are, and every puzzle has exactly one answer."]
         ],
-        "board": ["8×8 is the usual size. 6×6 is quick; 12×12 is an evening.", "8×8 is the usual size. 6×6 is quick; 12×12 is an evening."],
-        "ask": "Awaiting translation."
+        "board": ["8×8是常用尺寸。6×6很快；12×12要花上整整一晚。", "8×8 is the usual size. 6×6 is quick; 12×12 is an evening."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       }
     }
   }

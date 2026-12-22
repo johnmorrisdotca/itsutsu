@@ -3,17 +3,17 @@
     "copy": {
       "hachinosu": {
         "label": ["Hachinosu", "Hachinosu"],
-        "tagline": ["Make words from seven letters, always using the one in the middle.", "Make words from seven letters, always using the one in the middle."],
-        "inspiredBy": ["the seven-letter hive of words", "the seven-letter hive of words"],
-        "origin": ["Seven letters in a ring round one more is a word puzzle the newspapers made a habit of. 蜂の巣 means a beehive. The hives here are made by our own code from Kotoba, our open-source word lists, which are built from real dictionaries of each language.", "Seven letters in a ring round one more is a word puzzle the newspapers made a habit of. 蜂の巣 means a beehive. The hives here are made by our own code from Kotoba, our open-source word lists, which are built from real dictionaries of each language."],
+        "tagline": ["用七个字母拼词，始终用上中间那个。", "Make words from seven letters, always using the one in the middle."],
+        "inspiredBy": ["七个字母的词蜂巢", "the seven-letter hive of words"],
+        "origin": ["七个字母围成一圈，中间再放一个，这是报纸每天刊登的文字谜题。蜂の巣，意为‘蜂巢’。这里的蜂巢由我们自己的代码用Kotoba生成，Kotoba是我们的开源词表，由各语言的真实词典建成。", "Seven letters in a ring round one more is a word puzzle the newspapers print every day. 蜂の巣 means a beehive. The hives here are made by our own code from Kotoba, our open-source word lists, which are built from real dictionaries of each language."],
         "rules": [
-          ["Make words of four letters or more from the seven in the hive. Every word must use the centre letter, and a letter can be used as often as you like.", "Make words of four letters or more from the seven in the hive. Every word must use the centre letter, and a letter can be used as often as you like."],
-          ["A four-letter word is worth 1 point. A longer one is worth a point for each of its letters.", "A four-letter word is worth 1 point. A longer one is worth a point for each of its letters."],
-          ["Reach the goal to finish the hive. The common words alone can always reach it, and any other word on the list counts too.", "Reach the goal to finish the hive. The common words alone can always reach it, and any other word on the list counts too."],
-          ["Today's puzzle is the same hive for everybody in each language. Any other is a new hive from its number.", "Today's puzzle is the same hive for everybody in each language. Any other is a new hive from its number."]
+          ["用蜂巢里的七个字母拼出四个字母或更长的词。每个词都必须用上中间的字母，同一个字母想用几次都行。", "Make words of four letters or more from the seven in the hive. Every word must use the centre letter, and a letter can be used as often as you like."],
+          ["四个字母的词值1分。更长的词，每个字母值一分。", "A four-letter word is worth 1 point. A longer one is worth a point for each of its letters."],
+          ["达到目标分数就完成了蜂巢。仅靠常用词总能达到它，词表里的其他词也同样计分。", "Reach the goal to finish the hive. The common words alone can always reach it, and any other word on the list counts too."],
+          ["今天的谜题对每种语言的所有人都是同一个蜂巢。其他的则按编号对应一个新蜂巢。", "Today's puzzle is the same hive for everybody in each language. Any other is a new hive from its number."]
         ],
-        "board": ["Choose English, French or German; accents and umlauts are left off. Easy asks for about a third of what the hive's common words are worth, medium nearly half, and hard three fifths.", "Choose English, French or German; accents and umlauts are left off. Easy asks for about a third of what the hive's common words are worth, medium nearly half, and hard three fifths."],
-        "ask": "Awaiting translation."
+        "board": ["可选英语、法语或德语；重音符号和变音符号会去掉。简单难度要求拿到蜂巢常用词总分值的约三分之一，中等接近一半，困难则是五分之三。", "Choose English, French or German; accents and umlauts are left off. Easy asks for about a third of what the hive's common words are worth, medium nearly half, and hard three fifths."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       }
     }
   }

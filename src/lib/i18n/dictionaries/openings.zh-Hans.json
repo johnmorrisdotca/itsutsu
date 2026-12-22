@@ -1,152 +1,152 @@
 {
   "openings": {
     "free": {
-      "label": "Free",
-      "tagline": ["Anywhere, in any order.", "Anywhere, in any order."],
+      "label": "自由",
+      "tagline": ["任何位置，任何顺序。", "Anywhere, in any order."],
       "rules": [
-        ["No restriction on where the first stones go.", "No restriction on where the first stones go."]
+        ["对前几颗棋子的位置没有限制。", "No restriction on where the first stones go."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "pro": {
       "label": "Pro",
-      "tagline": ["Black's second stone must leave the central 5×5.", "Black's second stone must leave the central 5×5."],
+      "tagline": ["黑方的第二颗棋子必须离开中央5×5。", "Black's second stone must leave the central 5×5."],
       "rules": [
-        ["Black opens at tengen, the centre point.", "Black opens at tengen, the centre point."],
-        ["White's first stone may go anywhere.", "White's first stone may go anywhere."],
-        ["Black's second stone, move three, must land outside the central 5×5 square.", "Black's second stone, move three, must land outside the central 5×5 square."],
-        ["After that the game is unrestricted. This is also the tournament rule in the capture game.", "After that the game is unrestricted. This is also the tournament rule in the capture game."]
+        ["黑方在tengen，即中心点开局。", "Black opens at tengen, the centre point."],
+        ["白方的第一颗棋子可以下在任何位置。", "White's first stone may go anywhere."],
+        ["黑方的第二颗棋子，即第三手，必须落在中央5×5方块之外。", "Black's second stone, move three, must land outside the central 5×5 square."],
+        ["此后对局不再受限。这也是吃子游戏中的比赛规则。", "After that the game is unrestricted. This is also the tournament rule in the capture game."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longPro": {
       "label": "Long Pro",
-      "tagline": ["Black's second stone must leave the central 7×7.", "Black's second stone must leave the central 7×7."],
+      "tagline": ["黑方的第二颗棋子必须离开中央7×7。", "Black's second stone must leave the central 7×7."],
       "rules": [
-        ["Black opens at tengen.", "Black opens at tengen."],
-        ["White's first stone may go anywhere.", "White's first stone may go anywhere."],
-        ["Black's second stone, move three, must land outside the central 7×7 square.", "Black's second stone, move three, must land outside the central 7×7 square."],
-        ["A stiffer handicap than Pro for the first player.", "A stiffer handicap than Pro for the first player."]
+        ["黑方在tengen开局。", "Black opens at tengen."],
+        ["白方的第一颗棋子可以下在任何位置。", "White's first stone may go anywhere."],
+        ["黑方的第二颗棋子，即第三手，必须落在中央7×7方块之外。", "Black's second stone, move three, must land outside the central 7×7 square."],
+        ["对先手来说，比Pro更严格的让子。", "A stiffer handicap than Pro for the first player."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "swap": {
-      "label": "Swap",
-      "tagline": ["One player sets three stones, the other picks a colour.", "One player sets three stones, the other picks a colour."],
+      "label": "交换",
+      "tagline": ["一方摆三颗棋子，另一方选颜色。", "One player sets three stones, the other picks a colour."],
       "rules": [
-        ["Player 1 places three stones: black, white, black, anywhere on the board.", "Player 1 places three stones: black, white, black, anywhere on the board."],
-        ["Player 2 looks at the position and chooses to play black or white.", "Player 2 looks at the position and chooses to play black or white."],
-        ["White moves next, whoever holds it. The chooser's clock runs while they decide.", "White moves next, whoever holds it. The chooser's clock runs while they decide."]
+        ["玩家1在棋盘上任意位置摆三颗棋子：黑、白、黑。", "Player 1 places three stones: black, white, black, anywhere on the board."],
+        ["玩家2看过局面后，选择执黑或执白。", "Player 2 looks at the position and chooses to play black or white."],
+        ["无论谁执白，下一步都由白方走。选择方的棋钟在其思考时运行。", "White moves next, whoever holds it. The chooser's clock runs while they decide."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "swap2": {
       "label": "Swap2",
-      "tagline": ["As Swap, but the chooser may add two stones and hand the choice back.", "As Swap, but the chooser may add two stones and hand the choice back."],
+      "tagline": ["与交换相同，但选择方可以再加两颗棋子，把选择权交还。", "As Swap, but the chooser may add two stones and hand the choice back."],
       "rules": [
-        ["Player 1 places three stones: black, white, black.", "Player 1 places three stones: black, white, black."],
-        ["Player 2 chooses: play black, play white, or add two more stones — white then black — and let Player 1 choose the colour instead.", "Player 2 chooses: play black, play white, or add two more stones — white then black — and let Player 1 choose the colour instead."],
-        ["White moves next once colours are settled.", "White moves next once colours are settled."],
-        ["The opening used at the Gomoku World Championship, because a fair three-stone position is hard to set.", "The opening used at the Gomoku World Championship, because a fair three-stone position is hard to set."]
+        ["玩家1摆三颗棋子：黑、白、黑。", "Player 1 places three stones: black, white, black."],
+        ["玩家2选择：执黑、执白，或再加两颗棋子——先白后黑——并让玩家1来选颜色。", "Player 2 chooses: play black, play white, or add two more stones — white then black — and let Player 1 choose the colour instead."],
+        ["颜色确定后，下一步由白方走。", "White moves next once colours are settled."],
+        ["五子棋世界锦标赛所用的开局，因为很难摆出一个公平的三子局面。", "The opening used at the Gomoku World Championship, because a fair three-stone position is hard to set."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "rif": {
       "label": "RIF",
-      "tagline": ["The classic renju opening: centre, 3×3, 5×5, then white may swap.", "The classic renju opening: centre, 3×3, 5×5, then white may swap."],
+      "tagline": ["经典连珠开局：中心、3×3、5×5，然后白方可以交换。", "The classic renju opening: centre, 3×3, 5×5, then white may swap."],
       "rules": [
-        ["Black opens at tengen.", "Black opens at tengen."],
-        ["White's first stone must touch it, inside the central 3×3.", "White's first stone must touch it, inside the central 3×3."],
-        ["Black's second stone must land inside the central 5×5.", "Black's second stone must land inside the central 5×5."],
-        ["White then chooses to keep white or take black. The full tournament rule also has black offer two fifth moves for white to reject one; that step is not enforced here.", "White then chooses to keep white or take black. The full tournament rule also has black offer two fifth moves for white to reject one; that step is not enforced here."]
+        ["黑方在tengen开局。", "Black opens at tengen."],
+        ["白方的第一颗棋子必须与它相邻，在中央3×3之内。", "White's first stone must touch it, inside the central 3×3."],
+        ["黑方的第二颗棋子必须落在中央5×5之内。", "Black's second stone must land inside the central 5×5."],
+        ["然后白方选择继续执白，还是改执黑。完整的比赛规则还要求黑方提出两个第五手，由白方否决其一；这里没有强制执行这一步。", "White then chooses to keep white or take black. The full tournament rule also has black offer two fifth moves for white to reject one; that step is not enforced here."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "sakata": {
       "label": "Sakata",
-      "tagline": ["The RIF start and swap; then the fifth stone stays inside the 7×7.", "The RIF start and swap; then the fifth stone stays inside the 7×7."],
+      "tagline": ["RIF的开局和交换；然后第五颗棋子留在7×7之内。", "The RIF start and swap; then the fifth stone stays inside the 7×7."],
       "rules": [
-        ["Black opens at tengen, white's first stone touches it inside the 3×3, and black's second lands inside the 5×5.", "Black opens at tengen, white's first stone touches it inside the 3×3, and black's second lands inside the 5×5."],
-        ["White then chooses to keep white or take black.", "White then chooses to keep white or take black."],
-        ["White's second stone, move four, may go anywhere.", "White's second stone, move four, may go anywhere."],
-        ["Black's third stone, move five, must land inside the central 7×7. There is one fifth move, not a choice of them, which is what sets Sakata apart from the RIF rule.", "Black's third stone, move five, must land inside the central 7×7. There is one fifth move, not a choice of them, which is what sets Sakata apart from the RIF rule."]
+        ["黑方在tengen开局，白方的第一颗棋子在3×3之内与它相邻，黑方的第二颗落在5×5之内。", "Black opens at tengen, white's first stone touches it inside the 3×3, and black's second lands inside the 5×5."],
+        ["然后白方选择继续执白，还是改执黑。", "White then chooses to keep white or take black."],
+        ["白方的第二颗棋子，即第四手，可以下在任何位置。", "White's second stone, move four, may go anywhere."],
+        ["黑方的第三颗棋子，即第五手，必须落在中央7×7之内。只有一个第五手，而不是可选的几个，这正是Sakata与RIF规则的区别。", "Black's third stone, move five, must land inside the central 7×7. There is one fifth move, not a choice of them, which is what sets Sakata apart from the RIF rule."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "tarannikov": {
       "label": "Tarannikov",
-      "tagline": ["Five nested squares, and a chance to swap after each of the first five stones.", "Five nested squares, and a chance to swap after each of the first five stones."],
+      "tagline": ["五个嵌套的方块，前五颗棋子之后每次都有机会交换。", "Five nested squares, and a chance to swap after each of the first five stones."],
       "rules": [
-        ["The first stone goes on tengen; the second inside the 3×3, the third inside the 5×5, the fourth inside the 7×7 and the fifth inside the 9×9.", "The first stone goes on tengen; the second inside the 3×3, the third inside the 5×5, the fourth inside the 7×7 and the fifth inside the 9×9."],
-        ["After each of those five stones, the player who did not lay it may swap colours or keep their own.", "After each of those five stones, the player who did not lay it may swap colours or keep their own."],
-        ["Colours alternate as usual throughout; only the seats holding them change.", "Colours alternate as usual throughout; only the seats holding them change."],
-        ["From the sixth stone the game is unrestricted. Because the swap comes so often, an unbalanced stone at any point simply hands its colour away.", "From the sixth stone the game is unrestricted. Because the swap comes so often, an unbalanced stone at any point simply hands its colour away."]
+        ["第一颗棋子下在tengen；第二颗在3×3之内，第三颗在5×5之内，第四颗在7×7之内，第五颗在9×9之内。", "The first stone goes on tengen; the second inside the 3×3, the third inside the 5×5, the fourth inside the 7×7 and the fifth inside the 9×9."],
+        ["这五颗棋子中每一颗之后，没有下这颗棋子的玩家可以交换颜色，也可以保留自己的颜色。", "After each of those five stones, the player who did not lay it may swap colours or keep their own."],
+        ["颜色始终照常交替；变的只是执有它们的座位。", "Colours alternate as usual throughout; only the seats holding them change."],
+        ["从第六颗棋子起，对局不再受限。因为交换如此频繁，任何一步不平衡的棋子都等于把自己的颜色拱手让人。", "From the sixth stone the game is unrestricted. Because the swap comes so often, an unbalanced stone at any point simply hands its colour away."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "handicaps": {
     "doubleThree": {
-      "description": ["May not make two open threes with one stone.", "May not make two open threes with one stone."],
-      "from": ["Renju, Omok", "Renju, Omok"],
-      "label": ["No double three", "No double three"],
-      "ask": "Awaiting translation."
+      "description": ["不能用一颗棋子形成两个活三。", "May not make two open threes with one stone."],
+      "from": ["连珠、Omok", "Renju, Omok"],
+      "label": ["禁双三", "No double three"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "doubleFour": {
-      "description": ["May not make two fours with one stone.", "May not make two fours with one stone."],
-      "from": ["Renju", "Renju"],
-      "label": ["No double four", "No double four"],
-      "ask": "Awaiting translation."
+      "description": ["不能用一颗棋子形成两个四。", "May not make two fours with one stone."],
+      "from": ["连珠", "Renju"],
+      "label": ["禁双四", "No double four"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "overline": {
-      "description": ["May not make six or more in a row at all, and six never wins.", "May not make six or more in a row at all, and six never wins."],
-      "from": ["Renju", "Renju"],
-      "label": ["No overline", "No overline"],
-      "ask": "Awaiting translation."
+      "description": ["完全不能形成六子或更多连成一线，六连也不算获胜。", "May not make six or more in a row at all, and six never wins."],
+      "from": ["连珠", "Renju"],
+      "label": ["禁长连", "No overline"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "exactLine": {
-      "description": ["An overline does not win; the line must be exactly the length.", "An overline does not win; the line must be exactly the length."],
-      "from": ["Tournament Gomoku, Renju", "Tournament Gomoku, Renju"],
-      "label": ["Exactly five", "Exactly five"],
-      "ask": "Awaiting translation."
+      "description": ["长连不算获胜；这条线必须恰好是规定的长度。", "An overline does not win; the line must be exactly the length."],
+      "from": ["比赛规则五子棋、连珠", "Tournament Gomoku, Renju"],
+      "label": ["恰好五子", "Exactly five"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "openLine": {
-      "description": ["A line shut in at both ends by the opponent does not win.", "A line shut in at both ends by the opponent does not win."],
+      "description": ["两端都被对手堵住的线不算获胜。", "A line shut in at both ends by the opponent does not win."],
       "from": ["Caro", "Caro"],
-      "label": ["Open line only", "Open line only"],
-      "ask": "Awaiting translation."
+      "label": ["仅限开放的线", "Open line only"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longerLine": {
-      "description": ["Needs one more stone in a row than the opponent.", "Needs one more stone in a row than the opponent."],
-      "from": ["A traditional gomoku handicap", "A traditional gomoku handicap"],
-      "label": ["One more in a row", "One more in a row"],
-      "ask": "Awaiting translation."
+      "description": ["需要比对手多连一子。", "Needs one more stone in a row than the opponent."],
+      "from": ["一种传统的五子棋让子", "A traditional gomoku handicap"],
+      "label": ["多连一子", "One more in a row"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "singleStone": {
-      "description": ["Places one stone a turn where the game gives two.", "Places one stone a turn where the game gives two."],
-      "from": ["Connect6", "Connect6"],
-      "label": ["One stone a turn", "One stone a turn"],
-      "ask": "Awaiting translation."
+      "description": ["游戏规定每回合下两颗时，每回合只下一颗。", "Places one stone a turn where the game gives two."],
+      "from": ["六子棋", "Connect6"],
+      "label": ["每回合一颗棋子", "One stone a turn"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "noCaptures": {
-      "description": ["Flanking a pair takes nothing.", "Flanking a pair takes nothing."],
-      "from": ["Ninuki-renju", "Ninuki-renju"],
-      "label": ["No captures", "No captures"],
-      "ask": "Awaiting translation."
+      "description": ["夹住一对也吃不到任何东西。", "Flanking a pair takes nothing."],
+      "from": ["Ninuki连珠", "Ninuki-renju"],
+      "label": ["不能吃子", "No captures"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "secondStone": {
     "0": {
-      "label": ["Anywhere", "Anywhere"],
-      "ask": "Awaiting translation."
+      "label": ["任意位置", "Anywhere"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "2": {
-      "label": ["Outside the central 5×5", "Outside the central 5×5"],
-      "ask": "Awaiting translation."
+      "label": ["中央5×5之外", "Outside the central 5×5"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "3": {
-      "label": ["Outside the central 7×7", "Outside the central 7×7"],
-      "ask": "Awaiting translation."
+      "label": ["中央7×7之外", "Outside the central 7×7"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

@@ -3,17 +3,17 @@
     "copy": {
       "kuniate": {
         "label": ["Kuniate", "Kuniate"],
-        "tagline": ["Name the hidden country from its outline, its flag or its capital, in six guesses.", "Name the hidden country from its outline, its flag or its capital, in six guesses."],
-        "inspiredBy": ["the guess-the-country puzzle of the day", "the guess-the-country puzzle of the day"],
-        "origin": ["Telling a country by its shape is as old as the school atlas, and a puzzle of the day has lately made it a habit. 国当て means guessing the country. The outlines here are drawn from Natural Earth, a public-domain atlas, and the flags and capitals come from our own open-source packages, Chizu, Hata and Kuni.", "Telling a country by its shape is as old as the school atlas, and a puzzle of the day has lately made it a habit. 国当て means guessing the country. The outlines here are drawn from Natural Earth, a public-domain atlas, and the flags and capitals come from our own open-source packages, Chizu, Hata and Kuni."],
+        "tagline": ["根据轮廓、国旗或首都，在六次猜测内说出藏起来的国家。", "Name the hidden country from its outline, its flag or its capital, in six guesses."],
+        "inspiredBy": ["每日猜国家谜题", "the guess-the-country puzzle of the day"],
+        "origin": ["凭形状认出一个国家，和学校的地图册一样古老，最近一个每日谜题又让人们养成了每天玩的习惯。国当て意为“猜国家”。这里的轮廓取自公共领域地图集Natural Earth，国旗和首都来自我们自己的开源程序包Chizu、Hata和Kuni。", "Telling a country by its shape is as old as the school atlas, and a puzzle of the day has lately made it a habit. 国当て means guessing the country. The outlines here are drawn from Natural Earth, a public-domain atlas, and the flags and capitals come from our own open-source packages, Chizu, Hata and Kuni."],
         "rules": [
-          ["A country is hidden. You are shown its outline, its flag or the name of its capital, whichever you chose.", "A country is hidden. You are shown its outline, its flag or the name of its capital, whichever you chose."],
-          ["You have six guesses. Start typing a name and choose it from the list: every country and territory is on it, in the language you read.", "You have six guesses. Start typing a name and choose it from the list: every country and territory is on it, in the language you read."],
-          ["After a wrong guess you are told how far that place is from the answer and which way to go from it.", "After a wrong guess you are told how far that place is from the answer and which way to go from it."],
-          ["Today's puzzle is the same for everybody, a different country for each way of asking. Any other is a new country from its number.", "Today's puzzle is the same for everybody, a different country for each way of asking. Any other is a new country from its number."]
+          ["一个国家被藏起来了。你会看到它的轮廓、国旗或首都的名字，看你选了哪一种。", "A country is hidden. You are shown its outline, its flag or the name of its capital, whichever you chose."],
+          ["你有六次猜测机会。开始输入名字，再从列表里选：每个国家和地区都在上面，用的是你阅读的语言。", "You have six guesses. Start typing a name and choose it from the list: every country and territory is on it, in the language you read."],
+          ["猜错之后，会告诉你那个地方离答案有多远，以及从那里出发该往哪个方向走。", "After a wrong guess you are told how far that place is from the answer and which way to go from it."],
+          ["今天的谜题对所有人都一样，每种提问方式对应不同的国家。其他的则按编号对应一个新国家。", "Today's puzzle is the same for everybody, a different country for each way of asking. Any other is a new country from its number."]
         ],
-        "board": ["Outline shows the country's shape and nothing else. Flag shows its flag. Capital names its capital city. Easy asks for the best-known countries, medium for more, and hard for any of the world's 195.", "Outline shows the country's shape and nothing else. Flag shows its flag. Capital names its capital city. Easy asks for the best-known countries, medium for more, and hard for any of the world's 195."],
-        "ask": "Awaiting translation."
+        "board": ["“轮廓”只显示国家的形状，别的什么也没有。“国旗”显示它的国旗。“首都”给出它的首都名称。简单难度问最知名的国家，中等问更多的国家，困难则可能是世界上195个国家中的任何一个。", "Outline shows the country's shape and nothing else. Flag shows its flag. Capital names its capital city. Easy asks for the best-known countries, medium for more, and hard for any of the world's 195."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       }
     }
   }

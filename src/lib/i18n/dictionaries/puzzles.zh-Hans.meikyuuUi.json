@@ -4,257 +4,257 @@
       "meikyuu": {
         "shape": {
           "square": {
-            "says": ["Square cells, in columns and rows.", "Square cells, in columns and rows."]
+            "says": ["方形格子，按列和行排列。", "Square cells, in columns and rows."]
           },
           "hex": {
-            "says": ["Hexagonal cells, six neighbours each, every other row shifted.", "Hexagonal cells, six neighbours each, every other row shifted."]
+            "says": ["六边形格子，每个有六个邻格，隔行错开。", "Hexagonal cells, six neighbours each, every other row shifted."]
           },
           "triangle": {
-            "says": ["Triangular cells pointing up and down in turn, three neighbours each.", "Triangular cells pointing up and down in turn, three neighbours each."]
+            "says": ["三角形格子，朝上朝下交替，每个有三个邻格。", "Triangular cells pointing up and down in turn, three neighbours each."]
           },
           "circle": {
-            "says": ["Rings round a middle cell, the outer rings with more cells than the inner.", "Rings round a middle cell, the outer rings with more cells than the inner."]
+            "says": ["围绕中心格的一圈圈环，外圈的格子比内圈多。", "Rings round a middle cell, the outer rings with more cells than the inner."]
           },
           "heart": {
-            "says": ["Square cells inside the outline of a heart.", "Square cells inside the outline of a heart."]
+            "says": ["心形轮廓内的方形格子。", "Square cells inside the outline of a heart."]
           },
           "leaf": {
-            "says": ["Square cells inside the outline of a leaf.", "Square cells inside the outline of a leaf."]
+            "says": ["叶形轮廓内的方形格子。", "Square cells inside the outline of a leaf."]
           },
           "star": {
-            "says": ["Square cells inside the outline of a star.", "Square cells inside the outline of a star."]
+            "says": ["星形轮廓内的方形格子。", "Square cells inside the outline of a star."]
           },
           "ring": {
-            "says": ["Square cells in a ring, round a hole in the middle.", "Square cells in a ring, round a hole in the middle."]
+            "says": ["环形排列的方形格子，中间有一个洞。", "Square cells in a ring, round a hole in the middle."]
           },
           "diamond": {
-            "says": ["Square cells inside a diamond.", "Square cells inside a diamond."]
+            "says": ["菱形内的方形格子。", "Square cells inside a diamond."]
           },
           "cross": {
-            "says": ["Square cells in the shape of a cross.", "Square cells in the shape of a cross."]
+            "says": ["十字形的方形格子。", "Square cells in the shape of a cross."]
           },
           "moon": {
-            "says": ["Square cells in the shape of a crescent moon.", "Square cells in the shape of a crescent moon."]
+            "says": ["弯月形的方形格子。", "Square cells in the shape of a crescent moon."]
           },
           "hexagon": {
-            "says": ["Hexagonal cells, in the shape of one big hexagon.", "Hexagonal cells, in the shape of one big hexagon."]
+            "says": ["六边形格子，组成一个大六边形。", "Hexagonal cells, in the shape of one big hexagon."]
           },
           "pyramid": {
-            "says": ["Triangular cells, in the shape of one big triangle.", "Triangular cells, in the shape of one big triangle."]
+            "says": ["三角形格子，组成一个大三角形。", "Triangular cells, in the shape of one big triangle."]
           }
         },
         "way": {
           "enter-leave": {
-            "label": ["In and out", "In and out"],
-            "says": ["In at one door in the outer wall, out at another, the two as far apart as the maze allows.", "In at one door in the outer wall, out at another, the two as far apart as the maze allows."]
+            "label": ["进与出", "In and out"],
+            "says": ["从外墙上的一个门进，从另一个门出，两个门相距迷宫所允许的最远。", "In at one door in the outer wall, out at another, the two as far apart as the maze allows."]
           },
           "to-goal": {
-            "label": ["Find the goal", "Find the goal"],
-            "says": ["From a cell inside the maze to a dot hidden deep in it.", "From a cell inside the maze to a dot hidden deep in it."]
+            "label": ["找到终点", "Find the goal"],
+            "says": ["从迷宫内的一个格子，走到藏在深处的一个点。", "From a cell inside the maze to a dot hidden deep in it."]
           },
           "centre-out": {
-            "label": ["Out from the middle", "Out from the middle"],
-            "says": ["From the middle of the shape out through a door in the outer wall.", "From the middle of the shape out through a door in the outer wall."]
+            "label": ["从中间出去", "Out from the middle"],
+            "says": ["从形状的中间出发，穿过外墙上的一个门出去。", "From the middle of the shape out through a door in the outer wall."]
           },
           "keys": {
-            "label": ["Keys", "Keys"],
-            "says": ["From inside, picking up every key on the way to a door in the outer wall. A key is at the end of a branch, so each costs a detour. It is picked up by passing over it, and stays picked up when you draw back.", "From inside, picking up every key on the way to a door in the outer wall. A key is at the end of a branch, so each costs a detour. It is picked up by passing over it, and stays picked up when you draw back."]
+            "label": ["钥匙", "Keys"],
+            "says": ["从里面出发，沿途拾取每一把钥匙，走到外墙上的一个门。钥匙在分支的末端，所以每把都要绕一段路。经过它就会拾起，你往回退时它仍然是已拾起的。", "From inside, picking up every key on the way to a door in the outer wall. A key is at the end of a branch, so each costs a detour. It is picked up by passing over it, and stays picked up when you draw back."]
           }
         },
         "solid": {
           "cube": {
-            "says": ["A d6: six square faces, each cut into squares, joined across every edge: four ways out of every cell.", "A d6: six square faces, each cut into squares, joined across every edge: four ways out of every cell."]
+            "says": ["d6：六个方形的面，每个面切成方格，各条边相连：每个格子有四个出口。", "A d6: six square faces, each cut into squares, joined across every edge: four ways out of every cell."]
           },
           "sphere": {
-            "says": ["A globe cut into hexagons, like a football, with twelve pentagons for corners: six ways out of a cell, five at a corner.", "A globe cut into hexagons, like a football, with twelve pentagons for corners: six ways out of a cell, five at a corner."]
+            "says": ["切成六边形的球体，像足球，十二个五边形作为角：每个格子有六个出口，角上的有五个。", "A globe cut into hexagons, like a football, with twelve pentagons for corners: six ways out of a cell, five at a corner."]
           },
           "octahedron": {
-            "says": ["A d8: eight triangular faces, each cut into small triangles: three ways out of every cell.", "A d8: eight triangular faces, each cut into small triangles: three ways out of every cell."]
+            "says": ["d8：八个三角形的面，每个面切成小三角形：每个格子有三个出口。", "A d8: eight triangular faces, each cut into small triangles: three ways out of every cell."]
           },
           "icosahedron": {
-            "says": ["A d20: twenty triangular faces, each cut into small triangles: three ways out of every cell.", "A d20: twenty triangular faces, each cut into small triangles: three ways out of every cell."]
+            "says": ["d20：二十个三角形的面，每个面切成小三角形：每个格子有三个出口。", "A d20: twenty triangular faces, each cut into small triangles: three ways out of every cell."]
           },
           "tetrahedron": {
-            "says": ["A d4: four triangular faces, each cut into small triangles: three ways out of every cell.", "A d4: four triangular faces, each cut into small triangles: three ways out of every cell."]
+            "says": ["d4：四个三角形的面，每个面切成小三角形：每个格子有三个出口。", "A d4: four triangular faces, each cut into small triangles: three ways out of every cell."]
           },
           "prism": {
-            "says": ["A d3, the long die that rolls on its three sides: two triangles and three long rectangles, cut into squares and triangles.", "A d3, the long die that rolls on its three sides: two triangles and three long rectangles, cut into squares and triangles."]
+            "says": ["d3，一种在三个侧面上滚动的长骰子：两个三角形和三个长长方形，切成方格和三角形。", "A d3, the long die that rolls on its three sides: two triangles and three long rectangles, cut into squares and triangles."]
           },
           "trapezohedron": {
-            "says": ["A d10: ten kites, each cut into small squares: four ways out of every cell.", "A d10: ten kites, each cut into small squares: four ways out of every cell."]
+            "says": ["d10：十个风筝形，每个切成小方格：每个格子有四个出口。", "A d10: ten kites, each cut into small squares: four ways out of every cell."]
           },
           "dodecahedron": {
-            "says": ["A d12: twelve pentagons, each cut into five squares: four ways out of every cell.", "A d12: twelve pentagons, each cut into five squares: four ways out of every cell."]
+            "says": ["d12：十二个五边形，每个切成五个方格：每个格子有四个出口。", "A d12: twelve pentagons, each cut into five squares: four ways out of every cell."]
           },
           "rhombic-dodecahedron": {
-            "says": ["The other d12: twelve diamonds, each cut into small squares: four ways out of every cell.", "The other d12: twelve diamonds, each cut into small squares: four ways out of every cell."]
+            "says": ["另一种d12：十二个菱形，每个切成小方格：每个格子有四个出口。", "The other d12: twelve diamonds, each cut into small squares: four ways out of every cell."]
           },
           "bipyramid": {
-            "says": ["A d16: sixteen triangles round two points, each cut into small triangles: three ways out of every cell.", "A d16: sixteen triangles round two points, each cut into small triangles: three ways out of every cell."]
+            "says": ["d16：围绕两个点的十六个三角形，每个切成小三角形：每个格子有三个出口。", "A d16: sixteen triangles round two points, each cut into small triangles: three ways out of every cell."]
           },
           "icositetrahedron": {
-            "says": ["A d24: twenty-four kites, each cut into small squares: four ways out of every cell.", "A d24: twenty-four kites, each cut into small squares: four ways out of every cell."]
+            "says": ["d24：二十四个风筝形，每个切成小方格：每个格子有四个出口。", "A d24: twenty-four kites, each cut into small squares: four ways out of every cell."]
           },
           "triacontahedron": {
-            "says": ["A d30: thirty diamonds, each cut into small squares: four ways out of every cell.", "A d30: thirty diamonds, each cut into small squares: four ways out of every cell."]
+            "says": ["d30：三十个菱形，每个切成小方格：每个格子有四个出口。", "A d30: thirty diamonds, each cut into small squares: four ways out of every cell."]
           },
           "box": {
-            "says": ["A brick, three by two by one: its six faces cut into squares, joined across every edge.", "A brick, three by two by one: its six faces cut into squares, joined across every edge."]
+            "says": ["一块砖，三乘二乘一：它的六个面切成方格，各条边相连。", "A brick, three by two by one: its six faces cut into squares, joined across every edge."]
           },
           "cross": {
-            "says": ["A plus sign in three dimensions: seven cubes, a cube on every face of the middle one. An arm can hide the part behind it, so the solid turns to a cell it hides.", "A plus sign in three dimensions: seven cubes, a cube on every face of the middle one. An arm can hide the part behind it, so the solid turns to a cell it hides."]
+            "says": ["三维的加号：七个立方体，中间那个的每个面上各有一个立方体。一条臂可能挡住它后面的部分，所以立体会转向被它挡住的格子。", "A plus sign in three dimensions: seven cubes, a cube on every face of the middle one. An arm can hide the part behind it, so the solid turns to a cell it hides."]
           },
           "ring": {
-            "says": ["Eight cubes in a square round a hole. The far side shows through the hole, so the solid turns to a cell the near side hides.", "Eight cubes in a square round a hole. The far side shows through the hole, so the solid turns to a cell the near side hides."]
+            "says": ["八个立方体围成一个方形，中间有个洞。远处的一面会从洞里透出来，所以立体会转向被近处一面挡住的格子。", "Eight cubes in a square round a hole. The far side shows through the hole, so the solid turns to a cell the near side hides."]
           },
           "torus": {
-            "says": ["A doughnut: a tube bent into a ring, cut into squares all the way round both ways. The far side shows through the hole.", "A doughnut: a tube bent into a ring, cut into squares all the way round both ways. The far side shows through the hole."]
+            "says": ["甜甜圈：一根弯成环的管子，两个方向都切成方格，绕一整圈。远处的一面会从洞里透出来。", "A doughnut: a tube bent into a ring, cut into squares all the way round both ways. The far side shows through the hole."]
           },
           "star": {
-            "says": ["A five-pointed star, tips up, a little thick: its two faces and the rim round them are one surface. Turn it to its back or its rim to follow your line.", "A five-pointed star, tips up, a little thick: its two faces and the rim round them are one surface. Turn it to its back or its rim to follow your line."]
+            "says": ["五角星，尖朝上，有一点厚度：它的两个面和围着它们的边缘是同一个表面。把它转到背面或边缘，来跟随你的线。", "A five-pointed star, tips up, a little thick: its two faces and the rim round them are one surface. Turn it to its back or its rim to follow your line."]
           },
           "heart": {
-            "says": ["A rounded heart with a cleft at the top, cut into small triangles: three ways out of every cell.", "A rounded heart with a cleft at the top, cut into small triangles: three ways out of every cell."]
+            "says": ["带有顶部凹口的圆润心形，切成小三角形：每个格子有三个出口。", "A rounded heart with a cleft at the top, cut into small triangles: three ways out of every cell."]
           }
         },
         "surface": {
-          "label": ["Over the surface", "Over the surface"],
-          "says": ["From a cell on one side of the solid to a dot far across it, over the whole surface. Turn the solid to follow your line: it turns by itself when the line reaches the edge of the side you can see.", "From a cell on one side of the solid to a dot far across it, over the whole surface. Turn the solid to follow your line: it turns by itself when the line reaches the edge of the side you can see."]
+          "label": ["在表面上", "Over the surface"],
+          "says": ["从立体一侧的一个格子，走到远处的一个点，经过整个表面。转动立体来跟随你的线：当线到达你能看到的那一面的边缘时，它会自己转动。", "From a cell on one side of the solid to a dot far across it, over the whole surface. Turn the solid to follow your line: it turns by itself when the line reaches the edge of the side you can see."]
         },
         "step": {
           "small": {
-            "label": ["Small", "Small"],
-            "says": ["About a hundred cells: the quick ones.", "About a hundred cells: the quick ones."]
+            "label": ["小", "Small"],
+            "says": ["大约一百个格子：快的那种。", "About a hundred cells: the quick ones."]
           },
           "medium": {
-            "label": ["Medium", "Medium"],
-            "says": ["About three hundred cells.", "About three hundred cells."]
+            "label": ["中", "Medium"],
+            "says": ["大约三百个格子。", "About three hundred cells."]
           },
           "large": {
-            "label": ["Large", "Large"],
-            "says": ["About six hundred and fifty cells: they take a while, and want the solid turned again and again.", "About six hundred and fifty cells: they take a while, and want the solid turned again and again."]
+            "label": ["大", "Large"],
+            "says": ["大约六百五十个格子：要花一些时间，需要一次次转动立体。", "About six hundred and fifty cells: they take a while, and want the solid turned again and again."]
           },
           "huge": {
-            "label": ["Huge", "Huge"],
-            "says": ["About thirteen hundred cells: zoom in, and turn the solid often.", "About thirteen hundred cells: zoom in, and turn the solid often."]
+            "label": ["巨大", "Huge"],
+            "says": ["大约一千三百个格子：放大查看，并经常转动立体。", "About thirteen hundred cells: zoom in, and turn the solid often."]
           },
           "colossal": {
-            "label": ["Colossal", "Colossal"],
-            "says": ["About four thousand cells, the hardest there are: a cell is a finger wide only when you zoom in four times, so play it zoomed in and move about it.", "About four thousand cells, the hardest there are: a cell is a finger wide only when you zoom in four times, so play it zoomed in and move about it."]
+            "label": ["超巨", "Colossal"],
+            "says": ["大约四千个格子，是最难的：要放大四次，一个格子才有一根手指那么宽，所以放大着玩，并在其中移动。", "About four thousand cells, the hardest there are: a cell is a finger wide only when you zoom in four times, so play it zoomed in and move about it."]
           }
         },
         "turn": {
-          "legend": ["Turn the solid", "Turn the solid"],
-          "left": ["Turn left", "Turn left"],
-          "right": ["Turn right", "Turn right"],
-          "up": ["Turn up", "Turn up"],
-          "down": ["Turn down", "Turn down"],
-          "faceMe": ["Face me", "Face me"],
-          "faceMeSays": ["Turn the solid so that the end of your line faces you. With no line yet it is the start.", "Turn the solid so that the end of your line faces you. With no line yet it is the start."],
-          "only": ["Turn only", "Turn only"],
-          "onlySays": ["While it is on, a finger turns the solid wherever it drags and draws nothing. Press it again to draw. Dragging away from the end of your line turns the solid anyway.", "While it is on, a finger turns the solid wherever it drags and draws nothing. Press it again to draw. Dragging away from the end of your line turns the solid anyway."],
-          "howTo": ["Press the green start and drag along the passages. Drag away from your line, or press the arrows, to turn the solid; it turns by itself when your line reaches the edge of the side you can see. Face me brings the end of the line to the front.", "Press the green start and drag along the passages. Drag away from your line, or press the arrows, to turn the solid; it turns by itself when your line reaches the edge of the side you can see. Face me brings the end of the line to the front."]
+          "legend": ["转动立体", "Turn the solid"],
+          "left": ["向左转", "Turn left"],
+          "right": ["向右转", "Turn right"],
+          "up": ["向上转", "Turn up"],
+          "down": ["向下转", "Turn down"],
+          "faceMe": ["转向我", "Face me"],
+          "faceMeSays": ["转动立体，让你的线的末端朝向你。还没有线时，就是起点。", "Turn the solid so that the end of your line faces you. With no line yet it is the start."],
+          "only": ["只转动", "Turn only"],
+          "onlySays": ["开启后，手指拖到哪里立体就转到哪里，不画任何东西。再按一次就恢复画线。从你的线的末端向外拖时，立体照样会转动。", "While it is on, a finger turns the solid wherever it drags and draws nothing. Press it again to draw. Dragging away from the end of your line turns the solid anyway."],
+          "howTo": ["按住绿色的起点，沿通道拖动。从你的线向外拖，或按箭头，来转动立体；当线到达你能看到的那一面的边缘时，它会自己转动。“转向我”会把线的末端带到正面。", "Press the green start and drag along the passages. Drag away from your line, or press the arrows, to turn the solid; it turns by itself when your line reaches the edge of the side you can see. Face me brings the end of the line to the front."]
         },
         "chips": {
           "difficulty": {
-            "label": ["Difficulty", "Difficulty"],
-            "says": ["How hard this level is to play, on a scale of 0 to 100: how long the way through is, how many forks it has, how often heading straight for the goal goes wrong, how far the wrong turns go, and how much of the map the way crosses. A way that stays in one corner counts for less.", "How hard this level is to play, on a scale of 0 to 100: how long the way through is, how many forks it has, how often heading straight for the goal goes wrong, how far the wrong turns go, and how much of the map the way crosses. A way that stays in one corner counts for less."]
+            "label": ["难度", "Difficulty"],
+            "says": ["这一关玩起来有多难，范围0到100：通过的路有多长，有多少岔路，直奔终点出错的频率，走错的拐弯能走多远，以及这条路穿过地图的多少部分。只待在一个角落里的路分数较低。", "How hard this level is to play, on a scale of 0 to 100: how long the way through is, how many forks it has, how often heading straight for the goal goes wrong, how far the wrong turns go, and how much of the map the way crosses. A way that stays in one corner counts for less."]
           }
         },
         "wayUp": {
-          "legend": ["Tall mazes, which way up", "Tall mazes, which way up"],
+          "legend": ["高迷宫，哪一边朝上", "Tall mazes, which way up"],
           "auto": {
-            "label": ["Auto", "Auto"],
-            "says": ["Upright on a phone held upright, and lying on its side where the screen is wide enough for it to be bigger that way.", "Upright on a phone held upright, and lying on its side where the screen is wide enough for it to be bigger that way."]
+            "label": ["自动", "Auto"],
+            "says": ["手机竖着拿时竖放，屏幕够宽、横着更大时则横放。", "Upright on a phone held upright, and lying on its side where the screen is wide enough for it to be bigger that way."]
           },
           "portrait": {
-            "label": ["Upright", "Upright"],
-            "says": ["Always stood up, two columns to three rows, as the maze was made.", "Always stood up, two columns to three rows, as the maze was made."]
+            "label": ["竖放", "Upright"],
+            "says": ["始终竖着立起，两列三行，和迷宫制作时一样。", "Always stood up, two columns to three rows, as the maze was made."]
           },
           "landscape": {
-            "label": ["Lying down", "Lying down"],
-            "says": ["Always on its side, a quarter turn, which fits a wide screen. The line you draw is the same line either way up.", "Always on its side, a quarter turn, which fits a wide screen. The line you draw is the same line either way up."]
+            "label": ["横放", "Lying down"],
+            "says": ["始终侧过来，转四分之一圈，适合宽屏幕。无论哪边朝上，你画的线都是同一条线。", "Always on its side, a quarter turn, which fits a wide screen. The line you draw is the same line either way up."]
           }
         },
         "progress": {
-          "legend": ["Solved", "Solved"],
-          "of": ["{0} of {1}", "{0} of {1}"],
-          "whole": ["All solved", "All solved"],
-          "cheer": ["Every {0} level is solved: all {1}. Well done!", "Every {0} level is solved: all {1}. Well done!"],
-          "last": ["That was the last one: all {1} {0} levels are solved. Well done!", "That was the last one: all {1} {0} levels are solved. Well done!"],
-          "yours": ["Your progress", "Your progress"]
+          "legend": ["已解出", "Solved"],
+          "of": ["{0}/{1}", "{0} of {1}"],
+          "whole": ["全部解出", "All solved"],
+          "cheer": ["每个{0}关卡都解出了：全部{1}个。太棒了！", "Every {0} level is solved: all {1}. Well done!"],
+          "last": ["这是最后一个：全部{1}个{0}关卡都解出了。太棒了！", "That was the last one: all {1} {0} levels are solved. Well done!"],
+          "yours": ["你的进度", "Your progress"]
         },
         "move": {
-          "press": ["Move", "Move"],
-          "says": ["While it is on, a finger drags the view of a zoomed maze and draws nothing. Press it again to draw.", "While it is on, a finger drags the view of a zoomed maze and draws nothing. Press it again to draw."],
+          "press": ["移动", "Move"],
+          "says": ["开启后，手指拖动的是放大后迷宫的视图，不画任何东西。再按一次就恢复画线。", "While it is on, a finger drags the view of a zoomed maze and draws nothing. Press it again to draw."],
           "edge": {
-            "label": ["Slide the view when the line reaches the edge", "Slide the view when the line reaches the edge"],
-            "says": ["On a zoomed maze, a line drawn to the edge of the board moves the view along with it, gently. Switch it off to move the view yourself, with Move or two fingers.", "On a zoomed maze, a line drawn to the edge of the board moves the view along with it, gently. Switch it off to move the view yourself, with Move or two fingers."]
+            "label": ["线到达边缘时滑动视图", "Slide the view when the line reaches the edge"],
+            "says": ["在放大的迷宫中，把线画到棋盘边缘时，视图会轻轻地跟着移动。关闭后可以自己移动视图，用“移动”或两根手指。", "On a zoomed maze, a line drawn to the edge of the board moves the view along with it, gently. Switch it off to move the view yourself, with Move or two fingers."]
           }
         },
         "stone": {
-          "press": ["Stone", "Stone"],
-          "says": ["Lay a stone: with it on, tap a cell beside your line to shut that passage, and the line cannot go in. Tap a stone to take it up. Press again to draw. A stone goes at most two cells along the passages from your line.", "Lay a stone: with it on, tap a cell beside your line to shut that passage, and the line cannot go in. Tap a stone to take it up. Press again to draw. A stone goes at most two cells along the passages from your line."],
-          "how": ["Stone mode. Tap a cell beside your line, up to two cells along the passages from it, to lay a stone the line cannot enter. Tap a stone to take it up.", "Stone mode. Tap a cell beside your line, up to two cells along the passages from it, to lay a stone the line cannot enter. Tap a stone to take it up."],
-          "other": ["You can also hold a finger on a cell beside your line for half a second to lay a stone, or hold Shift and press an arrow key at the end of your line.", "You can also hold a finger on a cell beside your line for half a second to lay a stone, or hold Shift and press an arrow key at the end of your line."],
-          "left": ["Stones left: {0}", "Stones left: {0}"],
-          "laid": ["Stones laid: {0}", "Stones laid: {0}"],
-          "legend": ["Stones", "Stones"],
+          "press": ["石子", "Stone"],
+          "says": ["放置石子：开启后，点按你的线旁边的一个格子来封住那条通道，线就无法进入。点按石子可以拿起它。再按一次就恢复画线。石子最多放在沿通道离你的线两格远的位置。", "Lay a stone: with it on, tap a cell beside your line to shut that passage, and the line cannot go in. Tap a stone to take it up. Press again to draw. A stone goes at most two cells along the passages from your line."],
+          "how": ["石子模式。点按你的线旁边的格子，沿通道最多两格远，放下一颗线无法进入的石子。点按石子可以拿起它。", "Stone mode. Tap a cell beside your line, up to two cells along the passages from it, to lay a stone the line cannot enter. Tap a stone to take it up."],
+          "other": ["你也可以在你的线旁边的格子上按住手指半秒来放置石子，或在你的线末端按住Shift再按方向键。", "You can also hold a finger on a cell beside your line for half a second to lay a stone, or hold Shift and press an arrow key at the end of your line."],
+          "left": ["剩余石子：{0}", "Stones left: {0}"],
+          "laid": ["已放石子：{0}", "Stones laid: {0}"],
+          "legend": ["石子", "Stones"],
           "limited": {
-            "label": ["A few", "A few"],
-            "says": ["A few stones at once, more for a bigger maze: 4 for a small one, 9 for a huge one, 13 for a colossal one. Take one up and you have it back.", "A few stones at once, more for a bigger maze: 4 for a small one, 9 for a huge one, 13 for a colossal one. Take one up and you have it back."]
+            "label": ["少量", "A few"],
+            "says": ["同时只能放少量石子，迷宫越大越多：小的4颗，巨大的9颗，超巨的13颗。拿起一颗，它就还给你了。", "A few stones at once, more for a bigger maze: 4 for a small one, 9 for a huge one, 13 for a colossal one. Take one up and you have it back."]
           },
           "unlimited": {
-            "label": ["As many as I like", "As many as I like"],
-            "says": ["No limit on how many stones lie at once. They still go only beside your line.", "No limit on how many stones lie at once. They still go only beside your line."]
+            "label": ["想放多少放多少", "As many as I like"],
+            "says": ["对同时放多少颗石子没有限制。它们仍然只能放在你的线旁边。", "No limit on how many stones lie at once. They still go only beside your line."]
           },
-          "note": ["A stone is only for you: it is never part of your answer, and it is kept with your game, so it is still there when you come back.", "A stone is only for you: it is never part of your answer, and it is kept with your game, so it is still there when you come back."]
+          "note": ["石子只属于你：它从不是你的答案的一部分，并且会和你的游戏一起保存，所以你回来时它还在。", "A stone is only for you: it is never part of your answer, and it is kept with your game, so it is still there when you come back."]
         },
         "shapeCopy": {
-          "legend": ["Shape", "Shape"],
+          "legend": ["形状", "Shape"],
           "square": {
-            "label": ["Square", "Square"],
-            "says": ["Mazes in a square box: four sizes, from small to huge.", "Mazes in a square box: four sizes, from small to huge."]
+            "label": ["方形", "Square"],
+            "says": ["方形框里的迷宫：四种大小，从小到巨大。", "Mazes in a square box: four sizes, from small to huge."]
           },
           "tall": {
-            "label": ["Tall", "Tall"],
-            "says": ["Mazes in a tall box, two columns to three rows, made to be played on a phone held upright. They lie on their side on a wide screen.", "Mazes in a tall box, two columns to three rows, made to be played on a phone held upright. They lie on their side on a wide screen."]
+            "label": ["高", "Tall"],
+            "says": ["高框里的迷宫，两列三行，专为竖着拿手机玩而做。在宽屏幕上它们横放。", "Mazes in a tall box, two columns to three rows, made to be played on a phone held upright. They lie on their side on a wide screen."]
           },
           "colossal": {
-            "label": ["Colossal", "Colossal"],
-            "says": ["The biggest mazes there are, about ten thousand cells: one in a square box and one in a tall one. Zoom in, and move about it.", "The biggest mazes there are, about ten thousand cells: one in a square box and one in a tall one. Zoom in, and move about it."]
+            "label": ["超巨", "Colossal"],
+            "says": ["最大的迷宫，约一万个格子：一个在方形框里，一个在高框里。放大查看，并在其中移动。", "The biggest mazes there are, about ten thousand cells: one in a square box and one in a tall one. Zoom in, and move about it."]
           },
           "solid": {
             "label": ["3D", "3D"],
-            "says": ["Mazes over the whole surface of a solid: a die (a d3 to a d30) or a shape (a globe, a box, a cross, a ring, a torus, a star or a heart). Turn it to follow your line round.", "Mazes over the whole surface of a solid: a die (a d3 to a d30) or a shape (a globe, a box, a cross, a ring, a torus, a star or a heart). Turn it to follow your line round."]
+            "says": ["整个立体表面上的迷宫：一个骰子（d3到d30）或一种形状（球、盒子、十字、环、圆环面、星形或心形）。转动它来跟随你的线绕行。", "Mazes over the whole surface of a solid: a die (a d3 to a d30) or a shape (a globe, a box, a cross, a ring, a torus, a star or a heart). Turn it to follow your line round."]
           },
-          "stepLegend": ["Size of the solid", "Size of the solid"],
-          "moreTall": ["Bigger, to {0} →", "Bigger, to {0} →"],
-          "lessTall": ["← Smaller, from {0}", "← Smaller, from {0}"]
+          "stepLegend": ["立体的大小", "Size of the solid"],
+          "moreTall": ["更大，到{0} →", "Bigger, to {0} →"],
+          "lessTall": ["← 更小，从{0}", "← Smaller, from {0}"]
         },
         "copy": {
-          "levelsNote": ["A level is a maze, the same for everybody, and each size has 256 levels in order from easy to hard (128 for each colossal one, 64 for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with.", "A level is a maze, the same for everybody, and each size has 256 levels in order from easy to hard (128 for each colossal one, 64 for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
-          "levelsLine": ["256 levels in each of four sizes (small, medium, large, huge) and in each of six tall ones for a phone held upright, each size easy to hard, 128 in each of two colossal ones of about ten thousand cells, and 64 in each of five sizes of eighteen solids to turn.", "256 levels in each of four sizes (small, medium, large, huge) and in each of six tall ones for a phone held upright, each size easy to hard, 128 in each of two colossal ones of about ten thousand cells, and 64 in each of five sizes of eighteen solids to turn."],
-          "howTo": ["Press the start dot and drag. The line follows the corridors, and drawing back shortens it. To shut a passage, press Stone and tap a cell beside your line, or hold a finger on it.", "Press the start dot and drag. The line follows the corridors, and drawing back shortens it. To shut a passage, press Stone and tap a cell beside your line, or hold a finger on it."],
+          "levelsNote": ["一关就是一个迷宫，对每个人都一样，每种大小有256关，从易到难依次排列（每种超巨有128关，立体每种大小有64关）。可以任选一关：“开始”会玩你还没解出的第一关。一关没有提示也没有计时，所以上面的用时可以和任何人比较。", "A level is a maze, the same for everybody, and each size has 256 levels in order from easy to hard (128 for each colossal one, 64 for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "levelsLine": ["四种大小（小、中、大、巨大）各有256关，竖着拿手机玩的六种高迷宫也各有256关，每种大小都从易到难；两种约一万个格子的超巨迷宫各有128关；十八种要转动的立体，五种大小各有64关。", "256 levels in each of four sizes (small, medium, large, huge) and in each of six tall ones for a phone held upright, each size easy to hard, 128 in each of two colossal ones of about ten thousand cells, and 64 in each of five sizes of eighteen solids to turn."],
+          "howTo": ["按住起点，然后拖动。线沿着走廊走，往回拖会把它缩短。要封住一条通道，按“石子”，再点按你的线旁边的格子，或在上面按住手指。", "Press the start dot and drag. The line follows the corridors, and drawing back shortens it. To shut a passage, press Stone and tap a cell beside your line, or hold a finger on it."],
           "status": {
             "by": 0,
             "is": {
               "1": {
                 "by": 2,
                 "is": {
-                  "0": ["1 cell drawn.", "1 cell drawn."],
-                  "1": ["1 cell drawn. {1} of 1 key picked up.", "1 cell drawn. {1} of 1 key picked up."]
+                  "0": ["已画1格。", "1 cell drawn."],
+                  "1": ["已画1格。已拾起{1}/1把钥匙。", "1 cell drawn. {1} of 1 key picked up."]
                 },
-                "other": ["1 cell drawn. {1} of {2} keys picked up.", "1 cell drawn. {1} of {2} keys picked up."]
+                "other": ["已画1格。已拾起{1}/{2}把钥匙。", "1 cell drawn. {1} of {2} keys picked up."]
               }
             },
             "other": {
               "by": 2,
               "is": {
-                "0": ["{0} cells drawn.", "{0} cells drawn."],
-                "1": ["{0} cells drawn. {1} of 1 key picked up.", "{0} cells drawn. {1} of 1 key picked up."]
+                "0": ["已画{0}格。", "{0} cells drawn."],
+                "1": ["已画{0}格。已拾起{1}/1把钥匙。", "{0} cells drawn. {1} of 1 key picked up."]
               },
-              "other": ["{0} cells drawn. {1} of {2} keys picked up.", "{0} cells drawn. {1} of {2} keys picked up."]
+              "other": ["已画{0}格。已拾起{1}/{2}把钥匙。", "{0} cells drawn. {1} of {2} keys picked up."]
             }
           }
         }

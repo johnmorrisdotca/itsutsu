@@ -1,8 +1,8 @@
 {
   "phrases": {
-    "clock.noneDescription": { "text": "Take as long as you like.", "back": "Take as long as you like.", "ask": "Awaiting translation." },
-    "clock.blitzDescription": { "text": "3 minutes, then three 10-second periods.", "back": "3 minutes, then three 10-second periods.", "ask": "Awaiting translation." },
-    "clock.rapidDescription": { "text": "10 minutes, then three 30-second periods.", "back": "10 minutes, then three 30-second periods.", "ask": "Awaiting translation." },
-    "clock.classicalDescription": { "text": "30 minutes, then five 1-minute periods.", "back": "30 minutes, then five 1-minute periods.", "ask": "Awaiting translation." }
+    "clock.noneDescription": { "text": "想用多久都行。", "back": "Take as long as you like.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "clock.blitzDescription": { "text": "3分钟，之后是三个10秒的读秒时段。", "back": "3 minutes, then three 10-second periods.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "clock.rapidDescription": { "text": "10分钟，之后是三个30秒的读秒时段。", "back": "10 minutes, then three 30-second periods.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "clock.classicalDescription": { "text": "30分钟，之后是五个1分钟的读秒时段。", "back": "30 minutes, then five 1-minute periods.", "review": { "by": "agent", "on": "2026-12-15" } }
   }
 }
