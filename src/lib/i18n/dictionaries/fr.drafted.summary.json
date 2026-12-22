@@ -23,6 +23,6 @@
     "summary.againstPlayer": { "text": "Contre {player}", "back": "Against {player}", "review": { "by": "agent", "on": "2026-12-15" } },
     "summary.againstHandOver": { "text": "Contre la personne à qui vous cédez la place", "back": "Against whoever you hand the seat to", "review": { "by": "agent", "on": "2026-12-15" } },
     "summary.computerNamed": { "text": "{name} (un ordinateur)", "back": "{name} (a computer)", "review": { "by": "agent", "on": "2026-12-15" } },
-    "summary.postForAnyone": { "text": "Afficher la place pour tout le monde", "back": "Post the seat for anyone", "review": { "by": "agent", "on": "2026-12-15" } }
+    "summary.postForAnyone": { "text": "Ouvrir la place à tous", "back": "Open the seat to everyone", "review": { "by": "agent", "on": "2026-12-15" } }
   }
 }
