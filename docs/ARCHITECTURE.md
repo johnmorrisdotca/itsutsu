@@ -78,7 +78,7 @@ Three services beyond the database:
 | `src/lib/phrase/` | The four-word credential: picking, hashing, checking |
 | `src/lib/social/` | Buddies, ignores, who is here, countries, days off |
 | `src/lib/legacy/` | Records kept from sites people played on before this one |
-| `src/lib/i18n/` | The phrase catalogue and the Japanese dictionaries |
+| `src/lib/i18n/` | The phrase catalogue and one set of dictionaries for each language |
 | `src/lib/mail/`, `src/lib/notify/` | Email: the one sender, its caps, and the events that send |
 | `src/lib/sumilabu/`, `src/lib/site/`, `src/lib/backlog/` | The board and settings on Sumilabu, and the board's rules |
 | `src/lib/api/` | Shared route plumbing: JSON replies, paging, rate limits |
@@ -254,13 +254,16 @@ messages to its host. The README has the parameters and a snippet.
 
 The site speaks English and Japanese. Every member-facing string is a phrase
 key in one catalogue (`src/lib/i18n/`), read on the server through
-`currentLocale()` and on the client through the locale provider. Japanese is
+`currentLocale()` and on the client through the locale provider, which is sent
+only the words its page can ask for (`pageWords.ts`). Japanese is
 kept in two dictionaries by provenance: `ja.site.constants.ts` for words the
 owner has already published, and `ja.drafted.constants.ts` for machine drafts
 no Japanese reader has checked. `japanese.coverage.test.ts` refuses a key in
 both or neither, and `docs/japanese-review.md` is generated from the two for
-review. Other locales (`es`, `zh`, `de`) are named but have no dictionary, so
-they are not offered.
+review. Six more languages (Simplified and Traditional Chinese, German, French,
+Spanish and Korean) are worded and held to the same coverage tests, but are not
+offered: `WAITING_LOCALES` in `copyLocale.ts` names them, and taking one out of
+that list offers it.
 
 ## Cost as a design constraint
 

@@ -21,7 +21,7 @@ export const PHRASES_PRIVACY = {
 
   "privacy.short.h": "The short version",
   "privacy.short.paraA": "{site} keeps what it needs to run a games site: who you are when you sign in, the games you play and how they went, what you choose to tell other players about yourself, and the messages you send them. It does not sell any of it, show you advertising, or follow you around other sites.",
-  "privacy.short.paraB": "Reading is open and playing needs an invite. A stranger can read the games and their rules, the About and Learn pages, the thanks page and this one, and sees nothing about any member except the names on the thanks page. Your name, your record and your standing are shown only to people who are signed in.",
+  "privacy.short.paraB": "Reading is open and playing needs an invite. A stranger can read the games and their rules, the About and Learn pages, the thanks page and this one, and sees nothing about any member. Your name, your record and your standing are shown only to people who are signed in.",
   "privacy.what.h": "What we keep",
   "privacy.what.paraA": "An account here signs in one of two ways, and we keep only what each needs:",
   "privacy.what.pointA": "How you sign in. With Google, we receive your email address, your name and your picture; we keep the address to recognise you next time, and the name and picture as the start of a profile you can change. With four words instead, we keep the words only as a hash, the way a password is kept: they cannot be read back, and nobody at the site can tell you what they were. {wordsAccount}",

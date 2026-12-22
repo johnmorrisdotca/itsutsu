@@ -22,6 +22,10 @@ Itsutsu goes through `PHRASES` (6,093 phrases when counted on 2026-11-02) or a J
 tables' and packages' words), so a new language is a full translation of all of it, not a frame. The figures below are
 the plan's starting point as it was written.
 
+**Updated 2026-12-23: six languages are worded and wait to be offered** (Simplified and Traditional Chinese, German,
+French, Spanish, Korean). They are kept complete by the coverage tests and switched off by `WAITING_LOCALES` in
+`src/lib/i18n/copyLocale.ts`; a language leaves that list once a reader has signed it off.
+
 - **Two languages are spoken: English and Japanese.** `LOCALES` in
   `src/lib/i18n/i18n.constants.ts` also declares Spanish, Chinese and German
   with no dictionary, so no picker offers them (`OFFERED_LOCALES` in
