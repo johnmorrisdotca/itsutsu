@@ -1,0 +1,264 @@
+{
+  "puzzles": {
+    "tables": {
+      "meikyuu": {
+        "shape": {
+          "square": {
+            "says": ["Square cells, in columns and rows.", "Square cells, in columns and rows."]
+          },
+          "hex": {
+            "says": ["Hexagonal cells, six neighbours each, every other row shifted.", "Hexagonal cells, six neighbours each, every other row shifted."]
+          },
+          "triangle": {
+            "says": ["Triangular cells pointing up and down in turn, three neighbours each.", "Triangular cells pointing up and down in turn, three neighbours each."]
+          },
+          "circle": {
+            "says": ["Rings round a middle cell, the outer rings with more cells than the inner.", "Rings round a middle cell, the outer rings with more cells than the inner."]
+          },
+          "heart": {
+            "says": ["Square cells inside the outline of a heart.", "Square cells inside the outline of a heart."]
+          },
+          "leaf": {
+            "says": ["Square cells inside the outline of a leaf.", "Square cells inside the outline of a leaf."]
+          },
+          "star": {
+            "says": ["Square cells inside the outline of a star.", "Square cells inside the outline of a star."]
+          },
+          "ring": {
+            "says": ["Square cells in a ring, round a hole in the middle.", "Square cells in a ring, round a hole in the middle."]
+          },
+          "diamond": {
+            "says": ["Square cells inside a diamond.", "Square cells inside a diamond."]
+          },
+          "cross": {
+            "says": ["Square cells in the shape of a cross.", "Square cells in the shape of a cross."]
+          },
+          "moon": {
+            "says": ["Square cells in the shape of a crescent moon.", "Square cells in the shape of a crescent moon."]
+          },
+          "hexagon": {
+            "says": ["Hexagonal cells, in the shape of one big hexagon.", "Hexagonal cells, in the shape of one big hexagon."]
+          },
+          "pyramid": {
+            "says": ["Triangular cells, in the shape of one big triangle.", "Triangular cells, in the shape of one big triangle."]
+          }
+        },
+        "way": {
+          "enter-leave": {
+            "label": ["In and out", "In and out"],
+            "says": ["In at one door in the outer wall, out at another, the two as far apart as the maze allows.", "In at one door in the outer wall, out at another, the two as far apart as the maze allows."]
+          },
+          "to-goal": {
+            "label": ["Find the goal", "Find the goal"],
+            "says": ["From a cell inside the maze to a dot hidden deep in it.", "From a cell inside the maze to a dot hidden deep in it."]
+          },
+          "centre-out": {
+            "label": ["Out from the middle", "Out from the middle"],
+            "says": ["From the middle of the shape out through a door in the outer wall.", "From the middle of the shape out through a door in the outer wall."]
+          },
+          "keys": {
+            "label": ["Keys", "Keys"],
+            "says": ["From inside, picking up every key on the way to a door in the outer wall. A key is at the end of a branch, so each costs a detour. It is picked up by passing over it, and stays picked up when you draw back.", "From inside, picking up every key on the way to a door in the outer wall. A key is at the end of a branch, so each costs a detour. It is picked up by passing over it, and stays picked up when you draw back."]
+          }
+        },
+        "solid": {
+          "cube": {
+            "says": ["A d6: six square faces, each cut into squares, joined across every edge: four ways out of every cell.", "A d6: six square faces, each cut into squares, joined across every edge: four ways out of every cell."]
+          },
+          "sphere": {
+            "says": ["A globe cut into hexagons, like a football, with twelve pentagons for corners: six ways out of a cell, five at a corner.", "A globe cut into hexagons, like a football, with twelve pentagons for corners: six ways out of a cell, five at a corner."]
+          },
+          "octahedron": {
+            "says": ["A d8: eight triangular faces, each cut into small triangles: three ways out of every cell.", "A d8: eight triangular faces, each cut into small triangles: three ways out of every cell."]
+          },
+          "icosahedron": {
+            "says": ["A d20: twenty triangular faces, each cut into small triangles: three ways out of every cell.", "A d20: twenty triangular faces, each cut into small triangles: three ways out of every cell."]
+          },
+          "tetrahedron": {
+            "says": ["A d4: four triangular faces, each cut into small triangles: three ways out of every cell.", "A d4: four triangular faces, each cut into small triangles: three ways out of every cell."]
+          },
+          "prism": {
+            "says": ["A d3, the long die that rolls on its three sides: two triangles and three long rectangles, cut into squares and triangles.", "A d3, the long die that rolls on its three sides: two triangles and three long rectangles, cut into squares and triangles."]
+          },
+          "trapezohedron": {
+            "says": ["A d10: ten kites, each cut into small squares: four ways out of every cell.", "A d10: ten kites, each cut into small squares: four ways out of every cell."]
+          },
+          "dodecahedron": {
+            "says": ["A d12: twelve pentagons, each cut into five squares: four ways out of every cell.", "A d12: twelve pentagons, each cut into five squares: four ways out of every cell."]
+          },
+          "rhombic-dodecahedron": {
+            "says": ["The other d12: twelve diamonds, each cut into small squares: four ways out of every cell.", "The other d12: twelve diamonds, each cut into small squares: four ways out of every cell."]
+          },
+          "bipyramid": {
+            "says": ["A d16: sixteen triangles round two points, each cut into small triangles: three ways out of every cell.", "A d16: sixteen triangles round two points, each cut into small triangles: three ways out of every cell."]
+          },
+          "icositetrahedron": {
+            "says": ["A d24: twenty-four kites, each cut into small squares: four ways out of every cell.", "A d24: twenty-four kites, each cut into small squares: four ways out of every cell."]
+          },
+          "triacontahedron": {
+            "says": ["A d30: thirty diamonds, each cut into small squares: four ways out of every cell.", "A d30: thirty diamonds, each cut into small squares: four ways out of every cell."]
+          },
+          "box": {
+            "says": ["A brick, three by two by one: its six faces cut into squares, joined across every edge.", "A brick, three by two by one: its six faces cut into squares, joined across every edge."]
+          },
+          "cross": {
+            "says": ["A plus sign in three dimensions: seven cubes, a cube on every face of the middle one. An arm can hide the part behind it, so the solid turns to a cell it hides.", "A plus sign in three dimensions: seven cubes, a cube on every face of the middle one. An arm can hide the part behind it, so the solid turns to a cell it hides."]
+          },
+          "ring": {
+            "says": ["Eight cubes in a square round a hole. The far side shows through the hole, so the solid turns to a cell the near side hides.", "Eight cubes in a square round a hole. The far side shows through the hole, so the solid turns to a cell the near side hides."]
+          },
+          "torus": {
+            "says": ["A doughnut: a tube bent into a ring, cut into squares all the way round both ways. The far side shows through the hole.", "A doughnut: a tube bent into a ring, cut into squares all the way round both ways. The far side shows through the hole."]
+          },
+          "star": {
+            "says": ["A five-pointed star, tips up, a little thick: its two faces and the rim round them are one surface. Turn it to its back or its rim to follow your line.", "A five-pointed star, tips up, a little thick: its two faces and the rim round them are one surface. Turn it to its back or its rim to follow your line."]
+          },
+          "heart": {
+            "says": ["A rounded heart with a cleft at the top, cut into small triangles: three ways out of every cell.", "A rounded heart with a cleft at the top, cut into small triangles: three ways out of every cell."]
+          }
+        },
+        "surface": {
+          "label": ["Over the surface", "Over the surface"],
+          "says": ["From a cell on one side of the solid to a dot far across it, over the whole surface. Turn the solid to follow your line: it turns by itself when the line reaches the edge of the side you can see.", "From a cell on one side of the solid to a dot far across it, over the whole surface. Turn the solid to follow your line: it turns by itself when the line reaches the edge of the side you can see."]
+        },
+        "step": {
+          "small": {
+            "label": ["Small", "Small"],
+            "says": ["About a hundred cells: the quick ones.", "About a hundred cells: the quick ones."]
+          },
+          "medium": {
+            "label": ["Medium", "Medium"],
+            "says": ["About three hundred cells.", "About three hundred cells."]
+          },
+          "large": {
+            "label": ["Large", "Large"],
+            "says": ["About six hundred and fifty cells: they take a while, and want the solid turned again and again.", "About six hundred and fifty cells: they take a while, and want the solid turned again and again."]
+          },
+          "huge": {
+            "label": ["Huge", "Huge"],
+            "says": ["About thirteen hundred cells: zoom in, and turn the solid often.", "About thirteen hundred cells: zoom in, and turn the solid often."]
+          },
+          "colossal": {
+            "label": ["Colossal", "Colossal"],
+            "says": ["About four thousand cells, the hardest there are: a cell is a finger wide only when you zoom in four times, so play it zoomed in and move about it.", "About four thousand cells, the hardest there are: a cell is a finger wide only when you zoom in four times, so play it zoomed in and move about it."]
+          }
+        },
+        "turn": {
+          "legend": ["Turn the solid", "Turn the solid"],
+          "left": ["Turn left", "Turn left"],
+          "right": ["Turn right", "Turn right"],
+          "up": ["Turn up", "Turn up"],
+          "down": ["Turn down", "Turn down"],
+          "faceMe": ["Face me", "Face me"],
+          "faceMeSays": ["Turn the solid so that the end of your line faces you. With no line yet it is the start.", "Turn the solid so that the end of your line faces you. With no line yet it is the start."],
+          "only": ["Turn only", "Turn only"],
+          "onlySays": ["While it is on, a finger turns the solid wherever it drags and draws nothing. Press it again to draw. Dragging away from the end of your line turns the solid anyway.", "While it is on, a finger turns the solid wherever it drags and draws nothing. Press it again to draw. Dragging away from the end of your line turns the solid anyway."],
+          "howTo": ["Press the green start and drag along the passages. Drag away from your line, or press the arrows, to turn the solid; it turns by itself when your line reaches the edge of the side you can see. Face me brings the end of the line to the front.", "Press the green start and drag along the passages. Drag away from your line, or press the arrows, to turn the solid; it turns by itself when your line reaches the edge of the side you can see. Face me brings the end of the line to the front."]
+        },
+        "chips": {
+          "difficulty": {
+            "label": ["Difficulty", "Difficulty"],
+            "says": ["How hard this level is to play, on a scale of 0 to 100: how long the way through is, how many forks it has, how often heading straight for the goal goes wrong, how far the wrong turns go, and how much of the map the way crosses. A way that stays in one corner counts for less.", "How hard this level is to play, on a scale of 0 to 100: how long the way through is, how many forks it has, how often heading straight for the goal goes wrong, how far the wrong turns go, and how much of the map the way crosses. A way that stays in one corner counts for less."]
+          }
+        },
+        "wayUp": {
+          "legend": ["Tall mazes, which way up", "Tall mazes, which way up"],
+          "auto": {
+            "label": ["Auto", "Auto"],
+            "says": ["Upright on a phone held upright, and lying on its side where the screen is wide enough for it to be bigger that way.", "Upright on a phone held upright, and lying on its side where the screen is wide enough for it to be bigger that way."]
+          },
+          "portrait": {
+            "label": ["Upright", "Upright"],
+            "says": ["Always stood up, two columns to three rows, as the maze was made.", "Always stood up, two columns to three rows, as the maze was made."]
+          },
+          "landscape": {
+            "label": ["Lying down", "Lying down"],
+            "says": ["Always on its side, a quarter turn, which fits a wide screen. The line you draw is the same line either way up.", "Always on its side, a quarter turn, which fits a wide screen. The line you draw is the same line either way up."]
+          }
+        },
+        "progress": {
+          "legend": ["Solved", "Solved"],
+          "of": ["{0} of {1}", "{0} of {1}"],
+          "whole": ["All solved", "All solved"],
+          "cheer": ["Every {0} level is solved: all {1}. Well done!", "Every {0} level is solved: all {1}. Well done!"],
+          "last": ["That was the last one: all {1} {0} levels are solved. Well done!", "That was the last one: all {1} {0} levels are solved. Well done!"],
+          "yours": ["Your progress", "Your progress"]
+        },
+        "move": {
+          "press": ["Move", "Move"],
+          "says": ["While it is on, a finger drags the view of a zoomed maze and draws nothing. Press it again to draw.", "While it is on, a finger drags the view of a zoomed maze and draws nothing. Press it again to draw."],
+          "edge": {
+            "label": ["Slide the view when the line reaches the edge", "Slide the view when the line reaches the edge"],
+            "says": ["On a zoomed maze, a line drawn to the edge of the board moves the view along with it, gently. Switch it off to move the view yourself, with Move or two fingers.", "On a zoomed maze, a line drawn to the edge of the board moves the view along with it, gently. Switch it off to move the view yourself, with Move or two fingers."]
+          }
+        },
+        "stone": {
+          "press": ["Stone", "Stone"],
+          "says": ["Lay a stone: with it on, tap a cell beside your line to shut that passage, and the line cannot go in. Tap a stone to take it up. Press again to draw. A stone goes at most two cells along the passages from your line.", "Lay a stone: with it on, tap a cell beside your line to shut that passage, and the line cannot go in. Tap a stone to take it up. Press again to draw. A stone goes at most two cells along the passages from your line."],
+          "how": ["Stone mode. Tap a cell beside your line, up to two cells along the passages from it, to lay a stone the line cannot enter. Tap a stone to take it up.", "Stone mode. Tap a cell beside your line, up to two cells along the passages from it, to lay a stone the line cannot enter. Tap a stone to take it up."],
+          "other": ["You can also hold a finger on a cell beside your line for half a second to lay a stone, or hold Shift and press an arrow key at the end of your line.", "You can also hold a finger on a cell beside your line for half a second to lay a stone, or hold Shift and press an arrow key at the end of your line."],
+          "left": ["Stones left: {0}", "Stones left: {0}"],
+          "laid": ["Stones laid: {0}", "Stones laid: {0}"],
+          "legend": ["Stones", "Stones"],
+          "limited": {
+            "label": ["A few", "A few"],
+            "says": ["A few stones at once, more for a bigger maze: 4 for a small one, 9 for a huge one, 13 for a colossal one. Take one up and you have it back.", "A few stones at once, more for a bigger maze: 4 for a small one, 9 for a huge one, 13 for a colossal one. Take one up and you have it back."]
+          },
+          "unlimited": {
+            "label": ["As many as I like", "As many as I like"],
+            "says": ["No limit on how many stones lie at once. They still go only beside your line.", "No limit on how many stones lie at once. They still go only beside your line."]
+          },
+          "note": ["A stone is only for you: it is never part of your answer, and it is kept with your game, so it is still there when you come back.", "A stone is only for you: it is never part of your answer, and it is kept with your game, so it is still there when you come back."]
+        },
+        "shapeCopy": {
+          "legend": ["Shape", "Shape"],
+          "square": {
+            "label": ["Square", "Square"],
+            "says": ["Mazes in a square box: four sizes, from small to huge.", "Mazes in a square box: four sizes, from small to huge."]
+          },
+          "tall": {
+            "label": ["Tall", "Tall"],
+            "says": ["Mazes in a tall box, two columns to three rows, made to be played on a phone held upright. They lie on their side on a wide screen.", "Mazes in a tall box, two columns to three rows, made to be played on a phone held upright. They lie on their side on a wide screen."]
+          },
+          "colossal": {
+            "label": ["Colossal", "Colossal"],
+            "says": ["The biggest mazes there are, about ten thousand cells: one in a square box and one in a tall one. Zoom in, and move about it.", "The biggest mazes there are, about ten thousand cells: one in a square box and one in a tall one. Zoom in, and move about it."]
+          },
+          "solid": {
+            "label": ["3D", "3D"],
+            "says": ["Mazes over the whole surface of a solid: a die (a d3 to a d30) or a shape (a globe, a box, a cross, a ring, a torus, a star or a heart). Turn it to follow your line round.", "Mazes over the whole surface of a solid: a die (a d3 to a d30) or a shape (a globe, a box, a cross, a ring, a torus, a star or a heart). Turn it to follow your line round."]
+          },
+          "stepLegend": ["Size of the solid", "Size of the solid"],
+          "moreTall": ["Bigger, to {0} →", "Bigger, to {0} →"],
+          "lessTall": ["← Smaller, from {0}", "← Smaller, from {0}"]
+        },
+        "copy": {
+          "levelsNote": ["A level is a maze, the same for everybody, and each size has 256 levels in order from easy to hard (128 for each colossal one, 64 for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with.", "A level is a maze, the same for everybody, and each size has 256 levels in order from easy to hard (128 for each colossal one, 64 for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "levelsLine": ["256 levels in each of four sizes (small, medium, large, huge) and in each of six tall ones for a phone held upright, each size easy to hard, 128 in each of two colossal ones of about ten thousand cells, and 64 in each of five sizes of eighteen solids to turn.", "256 levels in each of four sizes (small, medium, large, huge) and in each of six tall ones for a phone held upright, each size easy to hard, 128 in each of two colossal ones of about ten thousand cells, and 64 in each of five sizes of eighteen solids to turn."],
+          "howTo": ["Press the start dot and drag. The line follows the corridors, and drawing back shortens it. To shut a passage, press Stone and tap a cell beside your line, or hold a finger on it.", "Press the start dot and drag. The line follows the corridors, and drawing back shortens it. To shut a passage, press Stone and tap a cell beside your line, or hold a finger on it."],
+          "status": {
+            "by": 0,
+            "is": {
+              "1": {
+                "by": 2,
+                "is": {
+                  "0": ["1 cell drawn.", "1 cell drawn."],
+                  "1": ["1 cell drawn. {1} of 1 key picked up.", "1 cell drawn. {1} of 1 key picked up."]
+                },
+                "other": ["1 cell drawn. {1} of {2} keys picked up.", "1 cell drawn. {1} of {2} keys picked up."]
+              }
+            },
+            "other": {
+              "by": 2,
+              "is": {
+                "0": ["{0} cells drawn.", "{0} cells drawn."],
+                "1": ["{0} cells drawn. {1} of 1 key picked up.", "{0} cells drawn. {1} of 1 key picked up."]
+              },
+              "other": ["{0} cells drawn. {1} of {2} keys picked up.", "{0} cells drawn. {1} of {2} keys picked up."]
+            }
+          }
+        }
+      }
+    }
+  }
+}

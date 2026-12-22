@@ -62,7 +62,7 @@ export function TobiishiLevelPicker({
         if (ref === null) return "";
         const pack = tobiishiPackOf(ref.pack).title;
         const goal = tobiishiGoalOf(ref).names;
-        return `${say.pairName(pack.en, pack.ja).text}${say.locale === "ja" ? "、" : ", "}${say.pairName(goal.en, goal.ja).text}`;
+        return `${say.pairName(pack.en, pack.ja).text}${!say.spacesBetweenWords ? "、" : ", "}${say.pairName(goal.en, goal.ja).text}`;
       }}
       solvedMark={(level) => (
         <span className="inline-flex size-6 items-center justify-center rounded-full bg-moss text-[0.7rem] font-semibold text-paper tabular-nums" data-testid="tobiishi-level-mark">

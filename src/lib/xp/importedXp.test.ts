@@ -1,3 +1,4 @@
+import { OFFERED_LOCALES } from "@/lib/i18n/dictionaries";
 import { describe, expect, it } from "vitest";
 
 import { LEGACY_PLAYERS, findLegacyPlayer } from "@/lib/legacy/legacyPlayers.data";
@@ -229,7 +230,7 @@ describe("the settings table", () => {
 
   it("gives every imported type something to say, and every twin a real Itsutsu award", () => {
     for (const type of IMPORTED_XP_TYPES) {
-      for (const language of ["en", "ja"] as const) {
+      for (const language of OFFERED_LOCALES) {
         expect(importedXpCopy(type, language).label.length, `${type} ${language}`).toBeGreaterThan(1);
         expect(importedXpCopy(type, language).blurb.length, `${type} ${language}`).toBeGreaterThan(10);
       }

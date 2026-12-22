@@ -42,7 +42,7 @@ import type { LocalTimeProps } from "./ui.types";
 export function LocalTime({ at, style = "dateTime" }: LocalTimeProps) {
   const hydrated = useHydrated();
   const locale = useLocale();
-  const text = hydrated ? readerWhen(at, style, LOCALES[locale].tag) : stableWhen(at, style);
+  const text = hydrated ? readerWhen(at, style, LOCALES[locale].formatTag) : stableWhen(at, style);
   if (text === null) return null;
   return <time dateTime={at}>{text}</time>;
 }

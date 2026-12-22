@@ -137,7 +137,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         <TestModeBanner />
         {/* The offline keeper, started on every page, and the line that says so when there is no connection. */}
         <OfflineKeeper />
-        <JaLocale locale={locale} text={locale === "ja" ? jaText() : undefined}>
+        <JaLocale locale={locale} text={locale === "en" ? undefined : jaText(locale)}>
           {children}
         </JaLocale>
       </body>

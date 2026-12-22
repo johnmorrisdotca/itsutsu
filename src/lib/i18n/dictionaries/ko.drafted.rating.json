@@ -1,0 +1,25 @@
+{
+  "phrases": {
+    "rating.tierUnratedNote": { "text": "Fewer than four rated games.", "back": "Fewer than four rated games.", "ask": "Awaiting translation." },
+    "rating.tierProvisionalNote": { "text": "Still finding its level; moves quickly.", "back": "Still finding its level; moves quickly.", "ask": "Awaiting translation." },
+    "rating.tierEstablishedNote": { "text": "Twenty rated games or more.", "back": "Twenty rated games or more.", "ask": "Awaiting translation." },
+    "rating.streakWon": { "text": "{count} won in a row.", "back": "{count} won in a row.", "ask": "Awaiting translation." },
+    "rating.streakLost": { "text": "{count} lost in a row.", "back": "{count} lost in a row.", "ask": "Awaiting translation." },
+    "rating.streakDrawn": { "text": "{count} drawn in a row.", "back": "{count} drawn in a row.", "ask": "Awaiting translation." },
+    "rating.refusedWord": { "text": "Will not count", "back": "Will not count", "ask": "Awaiting translation." },
+    "rating.willNotCount": { "text": "This game will not count", "back": "This game will not count", "ask": "Awaiting translation." },
+    "rating.didNotCount": { "text": "This game did not count", "back": "This game did not count", "ask": "Awaiting translation." },
+    "rating.refusalUnnamed": { "text": "A seat here has no name on it, so there is nobody for the result to belong to. A name on both seats is what makes a game count.", "back": "A seat here has no name on it, so there is nobody for the result to belong to. A name on both seats is what makes a game count.", "ask": "Awaiting translation." },
+    "rating.refusalUnnamedShort": { "text": "Will not count — a seat has no name", "back": "Will not count — a seat has no name", "ask": "Awaiting translation." },
+    "rating.refusalOnePlayer": { "text": "Both seats are the same player. A rating says how two people compare, and there is only one person here — so the game is filed and replayed like any other, but no rating moves.", "back": "Both seats are the same player. A rating says how two people compare, and there is only one person here — so the game is filed and replayed like any other, but no rating moves.", "ask": "Awaiting translation." },
+    "rating.refusalOnePlayerShort": { "text": "Will not count — one player", "back": "Will not count — one player", "ask": "Awaiting translation." },
+    "rating.refusalKeptRecord": { "text": "One of these names belongs to a record kept from before this site, which nobody plays under here. The game is filed, but the ladder is left alone.", "back": "One of these names belongs to a record kept from before this site, which nobody plays under here. The game is filed, but the ladder is left alone.", "ask": "Awaiting translation." },
+    "rating.refusalKeptRecordShort": { "text": "Will not count — a kept record", "back": "Will not count — a kept record", "ask": "Awaiting translation." },
+    "rating.refusalHotSeat": { "text": "Both seats were played from one screen, so there is no way to tell the two of you apart from a login. A rating is an exchange between two separate players, and hot-seat play cannot give the site one — however the two names read.", "back": "Both seats were played from one screen, so there is no way to tell the two of you apart from a login. A rating is an exchange between two separate players, and hot-seat play cannot give the site one — however the two names read.", "ask": "Awaiting translation." },
+    "rating.refusalHotSeatShort": { "text": "Will not count — one screen", "back": "Will not count — one screen", "ask": "Awaiting translation." },
+    "rating.refusalHandicap": { "text": "One side took a handicap, so the two of you are not playing by the same rules. A rating is an exchange between two players on equal terms, and a handicap game cannot give the site one — so it is filed and replayed like any other, but no rating moves.", "back": "One side took a handicap, so the two of you are not playing by the same rules. A rating is an exchange between two players on equal terms, and a handicap game cannot give the site one — so it is filed and replayed like any other, but no rating moves.", "ask": "Awaiting translation." },
+    "rating.refusalHandicapShort": { "text": "Will not count — a handicap", "back": "Will not count — a handicap", "ask": "Awaiting translation." },
+    "rating.refusalHeadStart": { "text": "One side has a head start, so the two of you are not playing on equal terms. A rating is an exchange between two players on equal terms, and a head-start game cannot give the site one — so it is filed and replayed like any other, but no rating moves.", "back": "One side has a head start, so the two of you are not playing on equal terms. A rating is an exchange between two players on equal terms, and a head-start game cannot give the site one — so it is filed and replayed like any other, but no rating moves.", "ask": "Awaiting translation." },
+    "rating.refusalHeadStartShort": { "text": "Will not count — a head start", "back": "Will not count — a head start", "ask": "Awaiting translation." }
+  }
+}

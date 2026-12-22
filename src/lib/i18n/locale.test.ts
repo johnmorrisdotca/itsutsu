@@ -1,17 +1,10 @@
 import { describe, expect, it } from "vitest";
 
 import { isLocale, negotiate, readLocale, resolveLocale } from "./locale";
-import { DEFAULT_LOCALE } from "./i18n.constants";
+import { DEFAULT_LOCALE, LOCALE_LIST } from "./i18n.constants";
 import type { Locale } from "./i18n.types";
 
-/**
- * What the site speaks. The same pair it ships with — English and Japanese —
- * written out here rather than imported, because these are tests of the rules
- * for choosing a language and not of which languages there happen to be. A
- * locale named in `LOCALES` and not in this list (`de`, `zh`, `es`) is a
- * language the site knows the name of and cannot speak, which is exactly the
- * case several of these need.
- */
+/** A restricted offer exercises the fallback rules independently of the live picker. */
 const OFFERED: readonly Locale[] = ["en", "ja"];
 
 describe("naming a locale", () => {
@@ -29,6 +22,14 @@ describe("naming a locale", () => {
 });
 
 describe("what the browser asked for", () => {
+  it.each([
+    ["zh", "zh-Hans"], ["zh-CN", "zh-Hans"], ["zh-Hans-SG", "zh-Hans"],
+    ["zh-tW", "zh-Hant"], ["zh-Hans-HK", "zh-Hant"], ["zh-MO", "zh-Hant"], ["ZH-hAnT", "zh-Hant"],
+    ["de-DE", "de"], ["fr-CA", "fr"], ["es-ES", "es"], ["ko-KR", "ko"],
+  ])("matches %s to %s", (tag, expected) => {
+    expect(negotiate(tag, LOCALE_LIST)).toBe(expected);
+  });
+
   it("takes the language a browser names first", () => {
     expect(negotiate("ja,en;q=0.8", OFFERED)).toBe("ja");
   });

@@ -115,7 +115,10 @@ export function importedXpCopy(type: ImportedXpType, locale: Locale = "en"): Imp
   if (twin === undefined) {
     const volume = type as ImportedVolumeType;
     const kanji = VOLUME_KANJI[volume];
-    if (copyLocale(locale) === "ja") return { label: kanji, kanji, blurb: jaText().importedVolumes[volume].blurb };
+    if (locale !== "en") {
+      const row = jaText(locale).importedVolumes[volume];
+      return { label: row.label ?? kanji, kanji, blurb: row.blurb };
+    }
     const words = IMPORTED_VOLUME_COPY.en[volume];
     return { label: words.label, kanji, blurb: words.blurb };
   }

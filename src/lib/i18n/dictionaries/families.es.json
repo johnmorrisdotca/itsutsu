@@ -1,0 +1,86 @@
+{
+  "families": {
+    "five-in-a-row": {
+      "blurb": ["The classic and its tournament forms. Start with Gomoku; the rest tighten the rules.", "The classic and its tournament forms. Start with Gomoku; the rest tighten the rules."],
+      "ask": "Awaiting translation."
+    },
+    "drops": {
+      "blurb": ["Stones fall to the bottom of their column. Quick, and good on a phone.", "Stones fall to the bottom of their column. Quick, and good on a phone."],
+      "ask": "Awaiting translation."
+    },
+    "flips": {
+      "blurb": ["Nothing is yours until the end. Bracket a run of the other colour and it turns, or take a pair off the board.", "Nothing is yours until the end. Bracket a run of the other colour and it turns, or take a pair off the board."],
+      "ask": "Awaiting translation."
+    },
+    "strange-boards": {
+      "blurb": ["Boards that do not behave: edges that join, rocks in the way from the start or falling part way through, pieces laid from a queue, and quarters that turn.", "Boards that do not behave: edges that join, rocks in the way from the start or falling part way through, pieces laid from a queue, and quarters that turn."],
+      "ask": "Awaiting translation."
+    },
+    "checkers": {
+      "blurb": ["No lines, no queue, no board full of stones. Jump the other side's pieces off, or be left with no move at all.", "No lines, no queue, no board full of stones. Jump the other side's pieces off, or be left with no move at all."],
+      "ask": "Awaiting translation."
+    },
+    "territory": {
+      "blurb": ["No lines to make. Win by where you stand when it ends: surround more of the board than the other side, join your own men or your two edges, reach the far side first, or leave the other side nowhere to go.", "No lines to make. Win by where you stand when it ends: surround more of the board than the other side, join your own men or your two edges, reach the far side first, or leave the other side nowhere to go."],
+      "ask": "Awaiting translation."
+    },
+    "small-boards": {
+      "blurb": ["Games you can read to the end, games where the trick is what you must not do, and Nine Men's Morris, where men are laid, moved and taken.", "Games you can read to the end, games where the trick is what you must not do, and Nine Men's Morris, where men are laid, moved and taken."],
+      "ask": "Awaiting translation."
+    },
+    "numbers": {
+      "blurb": ["Puzzles for one: a grid or a board, a few givens, and an answer to work out. Solve it on your own, against the clock.", "Puzzles for one: a grid or a board, a few givens, and an answer to work out. Solve it on your own, against the clock."],
+      "ask": "Awaiting translation."
+    },
+    "logic": {
+      "blurb": ["Puzzles for one to reason out: bridges, pipes, pictures, stones, marbles, mahjong tiles and a cube to turn.", "Puzzles for one to reason out: bridges, pipes, pictures, stones, marbles, mahjong tiles and a cube to turn."],
+      "ask": "Awaiting translation."
+    },
+    "pencil": {
+      "blurb": ["Puzzles for one to work out with a pencil: cut a grid into rectangles, light every square, draw one loop, shade the repeats, add up the runs, number the regions, clear the mines and draw one line through every square.", "Puzzles for one to work out with a pencil: cut a grid into rectangles, light every square, draw one loop, shade the repeats, add up the runs, number the regions, clear the mines and draw one line through every square."],
+      "ask": "Awaiting translation."
+    },
+    "cards": {
+      "blurb": ["Games with a deck of cards, drawn by us: Solitaire, FreeCell and Spider for one, and the family card games round one device, with a computer in any empty seat.", "Games with a deck of cards, drawn by us: Solitaire, FreeCell and Spider for one, and the family card games round one device, with a computer in any empty seat."],
+      "ask": "Awaiting translation."
+    },
+    "table-cards": {
+      "blurb": ["Card games for a table, played a card at a time with a computer in any empty seat: take none of the hearts, bid the tricks you will take, peg your way to 121 at cribbage, turn your cards over at War, or match the colour or the number to be first out of cards at Hitotsu.", "Card games for a table, played a card at a time with a computer in any empty seat: take none of the hearts, bid the tricks you will take, peg your way to 121 at cribbage, turn your cards over at War, or match the colour or the number to be first out of cards at Hitotsu."],
+      "ask": "Awaiting translation."
+    },
+    "tables": {
+      "blurb": ["Backgammon and the games played on its board: race fifteen checkers home and hit the other side's blots, with the doubling cube for a match. Four checkers back, all on one point, three each, off the bar, played to lose, or the Roman game with three dice.", "Backgammon and the games played on its board: race fifteen checkers home and hit the other side's blots, with the doubling cube for a match. Four checkers back, all on one point, three each, off the bar, played to lose, or the Roman game with three dice."],
+      "ask": "Awaiting translation."
+    },
+    "dice": {
+      "blurb": ["Games the dice decide: roll, hold the ones you want and score what they make, press your luck, bid on what is under everybody's cup, pass counters round the table, or race your pawns home by what they show.", "Games the dice decide: roll, hold the ones you want and score what they make, press your luck, bid on what is under everybody's cup, pass counters round the table, or race your pawns home by what they show."],
+      "ask": "Awaiting translation."
+    },
+    "party": {
+      "blurb": ["Games for a group round one phone or tablet. Take your turn, then pass it on: sow seeds, conquer the world, lay dominoes, or hide your army from the player beside you.", "Games for a group round one phone or tablet. Take your turn, then pass it on: sow seeds, conquer the world, lay dominoes, or hide your army from the player beside you."],
+      "ask": "Awaiting translation."
+    },
+    "word-games": {
+      "blurb": ["Games made of letters: a hidden word to find in six guesses, in English, French, German or kana, a crossword to build from your own tiles, six words to swap into a lattice, a word to add letters to without finishing it, a country to name from its shape, flag or capital, and seven letters in a hive to make words from.", "Games made of letters: a hidden word to find in six guesses, in English, French, German or kana, a crossword to build from your own tiles, six words to swap into a lattice, a word to add letters to without finishing it, a country to name from its shape, flag or capital, and seven letters in a hive to make words from."],
+      "ask": "Awaiting translation."
+    },
+    "karakuri": {
+      "blurb": ["Small games for a finger, a minute or two a level. Slide a block out, pour the colours apart, unscrew the plates, pull the pins in the right order, cut the right rope, draw a shelter, stretch an arm round the pegs, or choose the right tool for the job. Played alone, never rated, nothing to sign up for.", "Small games for a finger, a minute or two a level. Slide a block out, pour the colours apart, unscrew the plates, pull the pins in the right order, cut the right rope, draw a shelter, stretch an arm round the pegs, or choose the right tool for the job. Played alone, never rated, nothing to sign up for."],
+      "ask": "Awaiting translation."
+    },
+    "houseki": {
+      "blurb": ["Gem and stone puzzles for one, a level at a time. Cycle a falling column of three, turn a pair into chains, take groups of stones, swap neighbours, set a magnetic block down on a floor that pulls, or lay three shapes on a board and clear full lines. Fifty or more graded levels in each, with lessons and a Daily, played alone. A level won earns points.", "Gem and stone puzzles for one, a level at a time. Cycle a falling column of three, turn a pair into chains, take groups of stones, swap neighbours, set a magnetic block down on a floor that pulls, or lay three shapes on a board and clear full lines. Fifty or more graded levels in each, with lessons and a Daily, played alone. A level won earns points."],
+      "ask": "Awaiting translation."
+    }
+  },
+  "alsoListed": {
+    "chineseCheckers/checkers": {
+      "why": ["Checkers by name only: nothing is taken and nothing is crowned — you are racing your ten pieces to the far point of the star.", "Checkers by name only: nothing is taken and nothing is crowned — you are racing your ten pieces to the far point of the star."],
+      "ask": "Awaiting translation."
+    },
+    "chineseCheckers/party": {
+      "why": ["Pass and play for up to six: two, three, four or six players round one device, each racing ten pieces across the star.", "Pass and play for up to six: two, three, four or six players round one device, each racing ten pieces across the star."],
+      "ask": "Awaiting translation."
+    }
+  }
+}

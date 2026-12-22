@@ -1,0 +1,31 @@
+{
+  "phrases": {
+    "reports.open": { "text": "Report a problem", "back": "Report a problem", "ask": "Awaiting translation." },
+    "reports.title": { "text": "Report a problem", "back": "Report a problem", "ask": "Awaiting translation." },
+    "reports.intro": { "text": "Tell us what went wrong and what you were doing. With it we keep the page you were on, the version, the date and a screenshot if you add one, and nothing else.", "back": "Tell us what went wrong and what you were doing. With it we keep the page you were on, the version, the date and a screenshot if you add one, and nothing else.", "ask": "Awaiting translation." },
+    "reports.checking": { "text": "One moment…", "back": "One moment…", "ask": "Awaiting translation." },
+    "reports.paused": { "text": "Reporting is paused for a moment. Please try again a little later.", "back": "Reporting is paused for a moment. Please try again a little later.", "ask": "Awaiting translation." },
+    "reports.sent": { "text": "Thank you. It has reached us, with the page you were on.", "back": "Thank you. It has reached us, with the page you were on.", "ask": "Awaiting translation." },
+    "reports.question": { "text": "What happened?", "back": "What happened?", "ask": "Awaiting translation." },
+    "reports.placeholder": { "text": "The move I made went on the wrong point, on a phone, after I pressed Undo.", "back": "The move I made went on the wrong point, on a phone, after I pressed Undo.", "ask": "Awaiting translation." },
+    "reports.removeShot": { "text": "Remove the screenshot", "back": "Remove the screenshot", "ask": "Awaiting translation." },
+    "reports.addShot": { "text": "Add a screenshot", "back": "Add a screenshot", "ask": "Awaiting translation." },
+    "reports.pasteShot": { "text": "or paste one into the box", "back": "or paste one into the box", "ask": "Awaiting translation." },
+    "reports.shotAlt": { "text": "The screenshot that will go with the report", "back": "The screenshot that will go with the report", "ask": "Awaiting translation." },
+    "reports.carriesPage": { "text": "Page", "back": "Page", "ask": "Awaiting translation." },
+    "reports.carriesVersion": { "text": "Version", "back": "Version", "ask": "Awaiting translation." },
+    "reports.carriesShot": { "text": "Screenshot", "back": "Screenshot", "ask": "Awaiting translation." },
+    "reports.carriesDate": { "text": "Date", "back": "Date", "ask": "Awaiting translation." },
+    "reports.close": { "text": "Close", "back": "Close", "ask": "Awaiting translation." },
+    "reports.sending": { "text": "Sending…", "back": "Sending…", "ask": "Awaiting translation." },
+    "reports.send": { "text": "Send it", "back": "Send it", "ask": "Awaiting translation." },
+    "reports.rateLimited": { "text": "That is a lot of reports at once. Try again in {minutes} minutes; your words are still here.", "back": "That is a lot of reports at once. Try again in {minutes} minutes; your words are still here.", "ask": "Awaiting translation." },
+    "reports.failed": { "text": "Could not send it just now. Your words are still here; try again in a moment.", "back": "Could not send it just now. Your words are still here; try again in a moment.", "ask": "Awaiting translation." },
+    "reports.shotNotPicture": { "text": "That is not a picture. A screenshot is a PNG, JPEG or WebP.", "back": "That is not a picture. A screenshot is a PNG, JPEG or WebP.", "ask": "Awaiting translation." },
+    "reports.shotTooLarge": { "text": "That picture is too large to send. Try a smaller part of the screen.", "back": "That picture is too large to send. Try a smaller part of the screen.", "ask": "Awaiting translation." },
+    "reports.tooShort": { "text": "Say a little more about what went wrong.", "back": "Say a little more about what went wrong.", "ask": "Awaiting translation." },
+    "reports.tooLong": { "text": "Keep it under {max} characters.", "back": "Keep it under {max} characters.", "ask": "Awaiting translation." },
+    "reports.shotUnsendable": { "text": "That picture could not be sent. Try a smaller one, or send the report without it.", "back": "That picture could not be sent. Try a smaller one, or send the report without it.", "ask": "Awaiting translation." },
+    "reports.noReporter": { "text": "This browser could not be told apart; reload and try again.", "back": "This browser could not be told apart; reload and try again.", "ask": "Awaiting translation." }
+  }
+}

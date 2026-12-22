@@ -42,6 +42,8 @@ export type Speaker = {
   locale: Locale;
   /** BCP 47, for the document's `lang` attribute. */
   tag: string;
+  formatTag: string;
+  spacesBetweenWords: boolean;
   /**
    * Whether a kanji shown beside a word is a second script to this reader, or
    * simply their own writing said twice.
@@ -117,6 +119,8 @@ export function speaker(locale: Locale): Speaker {
   return {
     locale,
     tag: spec.tag,
+    formatTag: spec.formatTag,
+    spacesBetweenWords: spec.script !== "han",
     pairsWithKanji: spec.script !== "han",
     say: (key, vars) => fill(dictionary[key] ?? PHRASES[key], vars),
     pair(key, kanji, vars) {

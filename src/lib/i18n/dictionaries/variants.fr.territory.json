@@ -1,0 +1,98 @@
+{
+  "variants": {
+    "breakthrough": {
+      "label": ["Breakthrough", "Breakthrough"],
+      "tagline": ["Two rows of men each. Step forward, take on the diagonal, and be first to the far side.", "Two rows of men each. Step forward, take on the diagonal, and be first to the far side."],
+      "origin": ["Dan Troyka's game of 2000, which won the 8×8 Game Design Competition the following year. It has a chess board and no chess in it: one kind of man and one rule for moving it.", "Dan Troyka's game of 2000, which won the 8×8 Game Design Competition the following year. It has a chess board and no chess in it: one kind of man and one rule for moving it."],
+      "rules": [
+        ["Each player has two rows of men. Black moves first, up the board.", "Each player has two rows of men. Black moves first, up the board."],
+        ["A man steps one square forward, straight or on a diagonal, to an empty square.", "A man steps one square forward, straight or on a diagonal, to an empty square."],
+        ["It takes only on the diagonal: step onto an enemy man diagonally ahead, and it is gone. A man straight ahead blocks the way.", "It takes only on the diagonal: step onto an enemy man diagonally ahead, and it is gone. A man straight ahead blocks the way."],
+        ["The first man to reach the far row wins. So does taking the other side's last man. A man only ever goes forward, so a game cannot be drawn.", "The first man to reach the far row wins. So does taking the other side's last man. A man only ever goes forward, so a game cannot be drawn."]
+      ],
+      "board": ["8×8. Keep men on your back row as long as you can: a man that has left it never comes back to guard it.", "8×8. Keep men on your back row as long as you can: a man that has left it never comes back to guard it."],
+      "ask": "Awaiting translation."
+    },
+    "linesOfAction": {
+      "label": ["Lines of Action", "Lines of Action"],
+      "tagline": ["A man moves as far as there are men on its line. Join all of yours to win.", "A man moves as far as there are men on its line. Join all of yours to win."],
+      "origin": ["Claude Soucie invented it, and Sid Sackson's book A Gamut of Games published it in 1969. It has been a favourite of game-playing programs since. The rule that decides how far a man moves changes every time anything moves or is taken.", "Claude Soucie invented it, and Sid Sackson's book A Gamut of Games published it in 1969. It has been a favourite of game-playing programs since. The rule that decides how far a man moves changes every time anything moves or is taken."],
+      "rules": [
+        ["Each player has twelve men on two opposite edges. Black moves first.", "Each player has twelve men on two opposite edges. Black moves first."],
+        ["A man moves along a row, a column or a diagonal, exactly as many squares as there are men of either colour on that line.", "A man moves along a row, a column or a diagonal, exactly as many squares as there are men of either colour on that line."],
+        ["It may jump its own men but never the other side's, and it takes an enemy man by landing on it.", "It may jump its own men but never the other side's, and it takes an enemy man by landing on it."],
+        ["Win by joining all your men into one group, touching along sides or corners. A move that joins both sides wins for the one who moved.", "Win by joining all your men into one group, touching along sides or corners. A move that joins both sides wins for the one who moved."],
+        ["A hundred moves each with nothing taken is a draw, which is this site's count and not the published rule.", "A hundred moves each with nothing taken is a draw, which is this site's count and not the published rule."]
+      ],
+      "board": ["8×8. Take with care: the fewer men the other side has, the fewer it has to join.", "8×8. Take with care: the fewer men the other side has, the fewer it has to join."],
+      "ask": "Awaiting translation."
+    },
+    "amazons": {
+      "label": ["Amazons", "Amazons"],
+      "tagline": ["Move a queen, then shoot an arrow. The side left with no move loses.", "Move a queen, then shoot an arrow. The side left with no move loses."],
+      "origin": ["Walter Zamkauskas of Argentina made it in 1988. There is no taking and no luck: the board fills up with arrows until somebody has nowhere left to go, and much of the game is fencing off a room of your own.", "Walter Zamkauskas of Argentina made it in 1988. There is no taking and no luck: the board fills up with arrows until somebody has nowhere left to go, and much of the game is fencing off a room of your own."],
+      "rules": [
+        ["Each player has four queens. White moves first.", "Each player has four queens. White moves first."],
+        ["A turn is two things: move one of your queens any distance along a row, column or diagonal, over nothing, and then shoot an arrow from where it landed, the same way.", "A turn is two things: move one of your queens any distance along a row, column or diagonal, over nothing, and then shoot an arrow from where it landed, the same way."],
+        ["An arrow's square is gone for good. Nothing can stop on it or cross it. A queen may shoot back the way it came.", "An arrow's square is gone for good. Nothing can stop on it or cross it. A queen may shoot back the way it came."],
+        ["A player who cannot move and shoot on their turn has lost. There are no draws.", "A player who cannot move and shoot on their turn has lost. There are no draws."]
+      ],
+      "board": ["10×10. Early on, stand where your queens reach the most squares; later, fence off a room only they can get to, and count it.", "10×10. Early on, stand where your queens reach the most squares; later, fence off a room only they can get to, and count it."],
+      "ask": "Awaiting translation."
+    },
+    "go": {
+      "label": ["Go", "Go"],
+      "tagline": ["Surround more of the board than the other colour. Capture by taking a group's last liberty.", "Surround more of the board than the other colour. Capture by taking a group's last liberty."],
+      "origin": ["The oldest game still played in its original form: from China, at least 2,500 years old, and the subject of the earliest written game rules anywhere. It reached Japan by the 7th century, where the name most of the world knows it by — Go, short for igo — comes from.", "The oldest game still played in its original form: from China, at least 2,500 years old, and the subject of the earliest written game rules anywhere. It reached Japan by the 7th century, where the name most of the world knows it by — Go, short for igo — comes from."],
+      "rules": [
+        ["Players take turns placing one stone on any empty intersection. Black always opens. Stones never move once placed.", "Players take turns placing one stone on any empty intersection. Black always opens. Stones never move once placed."],
+        ["A stone touches its orthogonal neighbours only, not the diagonals. A connected group of one colour shares its liberties — the empty points touching any stone in it — and a group with none left is captured, every stone of it, at once.", "A stone touches its orthogonal neighbours only, not the diagonals. A connected group of one colour shares its liberties — the empty points touching any stone in it — and a group with none left is captured, every stone of it, at once."],
+        ["You may not play a stone that would leave your own group with no liberties, unless doing so captures an enemy group and so gives it one. A move that would exactly retake the single stone a capture just lifted is forbidden for one turn — the ko rule — so a capture cannot be instantly undone.", "You may not play a stone that would leave your own group with no liberties, unless doing so captures an enemy group and so gives it one. A move that would exactly retake the single stone a capture just lifted is forbidden for one turn — the ko rule — so a capture cannot be instantly undone."],
+        ["Either side may pass instead of playing. Two passes in a row end the game.", "Either side may pass instead of playing. Two passes in a row end the game."],
+        ["The board is then counted: every stone left on it, plus every empty point surrounded by one colour alone, is a point for that colour. White receives a fixed 6.5-point bonus, komi, for playing second. Higher total wins; the half point means it is never a tie.", "The board is then counted: every stone left on it, plus every empty point surrounded by one colour alone, is a point for that colour. White receives a fixed 6.5-point bonus, komi, for playing second. Higher total wins; the half point means it is never a tie."]
+      ],
+      "board": ["19×19 is the full game; 13×13 and 9×9 play much faster and are the usual way to learn. Star points mark the traditional handicap spots.", "19×19 is the full game; 13×13 and 9×9 play much faster and are the usual way to learn. Star points mark the traditional handicap spots."],
+      "ask": "Awaiting translation."
+    },
+    "hex": {
+      "label": ["Hex", "Hex"],
+      "tagline": ["Join your own two sides of the board with an unbroken chain. A draw is impossible.", "Join your own two sides of the board with an unbroken chain. A draw is impossible."],
+      "origin": ["Found twice: by Piet Hein in Copenhagen in 1942, and again by John Nash at Princeton in 1948, who is said to have proved that the first player wins with perfect play without anyone finding out how. The proof that it cannot end in a draw is the same argument.", "Found twice: by Piet Hein in Copenhagen in 1942, and again by John Nash at Princeton in 1948, who is said to have proved that the first player wins with perfect play without anyone finding out how. The proof that it cannot end in a draw is the same argument."],
+      "rules": [
+        ["The board is a rhombus ruled as a triangular lattice; a stone sits where the lines cross, and each point touches six others. Black owns the top and bottom sides, White the left and right.", "The board is a rhombus ruled as a triangular lattice; a stone sits where the lines cross, and each point touches six others. Black owns the top and bottom sides, White the left and right."],
+        ["Players take turns placing one stone on any empty point. Nothing ever moves, and nothing is ever taken.", "Players take turns placing one stone on any empty point. Nothing ever moves, and nothing is ever taken."],
+        ["The first to join their own two sides with an unbroken chain of their stones wins.", "The first to join their own two sides with an unbroken chain of their stones wins."],
+        ["A full board always has exactly one winner, so there are no draws: the two chains cannot both cross, and they cannot both fail.", "A full board always has exactly one winner, so there are no draws: the two chains cannot both cross, and they cannot both fail."],
+        ["Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it.", "Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it."]
+      ],
+      "board": ["11×11 is the usual size, and the one the world championship uses; 13×13 and 19×19 are played too. The corners belong to both of their sides.", "11×11 is the usual size, and the one the world championship uses; 13×13 and 19×19 are played too. The corners belong to both of their sides."],
+      "ask": "Awaiting translation."
+    },
+    "halma": {
+      "label": ["Halma", "Halma"],
+      "tagline": ["A race across the board: step, or jump chains over any piece, and fill the far corner first.", "A race across the board: step, or jump chains over any piece, and fill the far corner first."],
+      "origin": ["Invented in Boston in 1883 by George Howard Monks, a surgeon, and named from the Greek for a jump. The play-by-mail sites kept it beside the line games; the family played it on ItsYourTurn.", "Invented in Boston in 1883 by George Howard Monks, a surgeon, and named from the Greek for a jump. The play-by-mail sites kept it beside the line games; the family played it on ItsYourTurn."],
+      "rules": [
+        ["Each side starts with its pieces filling a camp in one corner: nineteen on the 16×16 board, thirteen on 10×10, ten on 8×8.", "Each side starts with its pieces filling a camp in one corner: nineteen on the 16×16 board, thirteen on 10×10, ten on 8×8."],
+        ["A move is one piece, either a step to a neighbouring empty square in any direction, or a jump over an adjacent piece of either colour into the empty square beyond. A jump may go on jumping in the same move as long as there is a piece to cross.", "A move is one piece, either a step to a neighbouring empty square in any direction, or a jump over an adjacent piece of either colour into the empty square beyond. A jump may go on jumping in the same move as long as there is a piece to cross."],
+        ["Nothing is ever captured. A piece jumped over stays where it is.", "Nothing is ever captured. A piece jumped over stays where it is."],
+        ["The first side to fill the far camp wins. A side that stays at home to block loses anyway once every other square in the camp is taken.", "The first side to fill the far camp wins. A side that stays at home to block loses anyway once every other square in the camp is taken."]
+      ],
+      "board": ["16×16 is Halma as published, with nineteen pieces a side; 10×10 and 8×8 are the quick boards, with thirteen and ten. Played in the squares, like Reversi.", "16×16 is Halma as published, with nineteen pieces a side; 10×10 and 8×8 are the quick boards, with thirteen and ten. Played in the squares, like Reversi."],
+      "ask": "Awaiting translation."
+    },
+    "chineseCheckers": {
+      "label": ["Chinese Checkers", "Chinese Checkers"],
+      "tagline": ["Fill the point of the star directly opposite yours, one step or jump-chain at a time.", "Fill the point of the star directly opposite yours, one step or jump-chain at a time."],
+      "origin": ["Invented in Germany in 1892 as Stern-Halma — \"star Halma\" — a six-pointed board built for the American game Halma, itself only nine years old. An American toy company sold it from 1928 under the name it is known by now, Chinese Checkers, though the game has no connection to China at all: the name was chosen to sound exotic to buyers.", "Invented in Germany in 1892 as Stern-Halma — \"star Halma\" — a six-pointed board built for the American game Halma, itself only nine years old. An American toy company sold it from 1928 under the name it is known by now, Chinese Checkers, though the game has no connection to China at all: the name was chosen to sound exotic to buyers."],
+      "rules": [
+        ["Each side has ten pieces, filling one point of the star at the start: black at the top, white at the bottom.", "Each side has ten pieces, filling one point of the star at the start: black at the top, white at the bottom."],
+        ["A move is one piece: a step to a neighbouring empty cell, or a jump over an adjacent piece of either colour into the empty cell straight beyond it. A jump may go on jumping in the same move, turning corners, as long as each jump crosses a piece.", "A move is one piece: a step to a neighbouring empty cell, or a jump over an adjacent piece of either colour into the empty cell straight beyond it. A jump may go on jumping in the same move, turning corners, as long as each jump crosses a piece."],
+        ["Nothing is ever captured. A piece jumped over stays exactly where it is.", "Nothing is ever captured. A piece jumped over stays exactly where it is."],
+        ["The first side to fill the point directly opposite its own wins.", "The first side to fill the point directly opposite its own wins."]
+      ],
+      "board": ["The standard 121-hole star board, ten pieces a side, playing point to point straight across it. The full board seats up to six; this site plays the two-player form, the two points furthest apart.", "The standard 121-hole star board, ten pieces a side, playing point to point straight across it. The full board seats up to six; this site plays the two-player form, the two points furthest apart."],
+      "ask": "Awaiting translation."
+    }
+  }
+}

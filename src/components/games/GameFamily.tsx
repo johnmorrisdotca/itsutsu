@@ -63,7 +63,7 @@ export async function GameFamily({ variant }: { variant: GameKey }) {
         <FamilyMark family={family.title} size="regular" />
         <span className="flex min-w-0 flex-col">
           <span className="flex items-baseline gap-2 text-sm font-semibold">
-            {say.pairsWithKanji ? family.title : family.kanji}
+            {say.pairName(family.title, family.kanji).text}
             {say.pairsWithKanji ? <span className="font-mincho text-xs font-normal opacity-70">{family.kanji}</span> : null}
           </span>
           <span className="text-xs text-muted">{familyBlurb(family, say.locale)}</span>
@@ -88,7 +88,7 @@ export async function GameFamily({ variant }: { variant: GameKey }) {
             shelves: say.listPieces(
               shelves.map((shelf) => (
                 <Link key={shelf.key} href={familyPagePath(shelf)} className="underline underline-offset-2" data-testid="game-family-shelf">
-                  {say.pairsWithKanji ? shelf.title : shelf.kanji}
+                  {say.pairName(shelf.title, shelf.kanji).text}
                 </Link>
               )),
             ),

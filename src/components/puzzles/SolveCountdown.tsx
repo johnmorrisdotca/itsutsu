@@ -3,7 +3,7 @@
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
 import { clockText } from "@/lib/puzzles/clockText";
 import { countdownSaying, countdownSeconds, isUrgent, timeLeftMs } from "@/lib/puzzles/puzzleClock";
-import { PUZZLE_CLOCK_DISPLAY } from "@/lib/puzzles/puzzles.constants";
+import { clockDisplay } from "@/lib/puzzles/puzzleCopy";
 import type { PuzzleClock } from "@/lib/puzzles/puzzles.types";
 
 import { PUZZLE_CLOCK, PUZZLE_COUNTDOWN, PUZZLE_COUNTDOWN_URGENT } from "./puzzles.constants";
@@ -22,8 +22,8 @@ export function SolveCountdown({ clock, elapsedMs }: { clock: Exclude<PuzzleCloc
   const left = timeLeftMs(clock, elapsedMs) ?? 0;
   const urgent = isUrgent(left);
   const seconds = countdownSeconds(left);
-  const shown = PUZZLE_CLOCK_DISPLAY[clock];
   const say = useSpeaker();
+  const shown = clockDisplay(say.locale)[clock];
   const name = say.locale === "ja" ? shown.kanji : shown.label;
   return (
     <>

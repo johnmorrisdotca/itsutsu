@@ -167,7 +167,7 @@ function pointsNote(kind: PuzzleKind, say: Speaker): string {
   if (kind === "solitaire" || kind === "freecell") return say.say("pset.points.cardsFull", { cell, total: String(POINTS_A_CELL * 52) });
   if (kind === "spider") return say.say("pset.points.spider", { cell, total: String(POINTS_A_CELL * 104) });
   if (kind === "mahjong") return say.say("pset.points.mahjong", { cell, help });
-  if (kind === "tobiishi") return say.say("pset.points.tobiishi", { cell, sizes: TOBIISHI_SIZES.map((size) => POINTS_A_CELL * size).join(say.locale === "ja" ? "、" : ", ") });
+  if (kind === "tobiishi") return say.say("pset.points.tobiishi", { cell, sizes: TOBIISHI_SIZES.map((size) => POINTS_A_CELL * size).join(!say.spacesBetweenWords ? "、" : ", ") });
   if (kind === "suido") return say.say("pset.points.suido", { cell, help });
   if (kind === "bridges") return say.say("pset.points.bridges", { cell, help });
   if (kind === "pictureLogic") return say.say("pset.points.pictureLogic", { cell, help });

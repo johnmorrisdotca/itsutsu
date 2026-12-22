@@ -54,7 +54,7 @@ export async function PuzzleRacePage({ kind, id }: { kind: PuzzleKind; id: strin
   const read = readRace(race);
   const copy = puzzleCopy(kind, say.locale);
   const level = race.level as PuzzleLevel;
-  const dot = say.locale === "ja" ? "・" : " · ";
+  const dot = !say.spacesBetweenWords ? "・" : " · ";
   const kumimojiParts =
     kind === "kumimoji"
       ? [

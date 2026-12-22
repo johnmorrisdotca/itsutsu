@@ -1,4 +1,3 @@
-import { copyLocale } from "@/lib/i18n/copyLocale";
 import { speaker } from "@/lib/i18n/i18n";
 import type { Locale } from "@/lib/i18n/i18n.types";
 import { jaText } from "@/lib/i18n/jaText";
@@ -74,9 +73,9 @@ export function levelNameRow(level: number, locale: Locale = "en"): LevelName | 
   if (!Number.isInteger(level) || level < 1 || level > XP_LEVELS) return null;
   const english = LEVEL_NAMES[level - 1];
   if (english === undefined) return null;
-  if (copyLocale(locale) === "en") return english;
+  if (locale === "en") return english;
   /* The Japanese row is the same level; the kanji stays as it is, since it is the same word. */
-  const japanese = jaText().levels[level - 1];
+  const japanese = jaText(locale).levels[level - 1];
   return japanese === undefined ? english : { level, name: japanese.name, ...(english.kanji === undefined ? {} : { kanji: english.kanji }), note: japanese.note };
 }
 

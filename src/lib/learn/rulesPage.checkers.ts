@@ -19,7 +19,7 @@ import type { Speaker } from "@/lib/i18n/i18n";
  */
 function either(say: Speaker, items: string[], long = false): string {
   if (items.length === 1) return items[0] as string;
-  const head = items.slice(0, -1).join(say.locale === "ja" ? "、" : ", ");
+  const head = items.slice(0, -1).join(!say.spacesBetweenWords ? "、" : ", ");
   return say.say(long ? "rulespage.list.orEither" : "rulespage.list.or", { head, last: items[items.length - 1] as string });
 }
 

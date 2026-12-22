@@ -6,7 +6,7 @@ import type { RuleVariant } from "./gomoku.types";
 import { inspiredByIn } from "./inspiredBy";
 import { RULE_VARIANT_DISPLAY, type VariantCopy } from "./variants.constants";
 
-const IN_JAPANESE = new Map<RuleVariant, VariantCopy>();
+const localized = new WeakMap<object, VariantCopy>();
 
 /**
  * A game's copy in the reader's language.
@@ -20,12 +20,12 @@ const IN_JAPANESE = new Map<RuleVariant, VariantCopy>();
  */
 export function variantCopy(variant: RuleVariant, locale: Locale): VariantCopy {
   const english = RULE_VARIANT_DISPLAY[variant];
-  if (locale !== "ja") return english;
-  const made = IN_JAPANESE.get(variant);
+  if (locale === "en") return english;
+  const ja = jaText(locale).variants[variant];
+  const made = localized.get(ja);
   if (made !== undefined) return made;
-  const ja = jaText().variants[variant];
-  const copy: VariantCopy = { ...english, tagline: ja.tagline, origin: ja.origin, rules: ja.rules, board: ja.board, inspiredBy: inspiredByIn(english.inspiredBy, locale) };
-  IN_JAPANESE.set(variant, copy);
+  const copy: VariantCopy = { ...english, label: ja.label ?? english.label, tagline: ja.tagline, origin: ja.origin, rules: ja.rules, board: ja.board, inspiredBy: inspiredByIn(english.inspiredBy, locale) };
+  localized.set(ja, copy);
   return copy;
 }
 
@@ -37,5 +37,5 @@ export function variantCopy(variant: RuleVariant, locale: Locale): VariantCopy {
  */
 export function variantName(variant: string, say: Speaker): string {
   const copy = RULE_VARIANT_DISPLAY[variant as RuleVariant];
-  return copy === undefined ? variant : say.pairName(copy.label, copy.kanji).text;
+  return copy === undefined ? variant : say.pairName(variantCopy(variant as RuleVariant, say.locale).label, copy.kanji).text;
 }

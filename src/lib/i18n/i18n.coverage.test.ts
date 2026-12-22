@@ -38,7 +38,7 @@ describe("every language the site names", () => {
   });
 
   it.each(LOCALE_LIST)("%s says which script it is written in", (locale) => {
-    expect(["latin", "han"]).toContain(LOCALES[locale].script);
+    expect(["latin", "han", "hangul"]).toContain(LOCALES[locale].script);
   });
 
   /*
@@ -68,14 +68,16 @@ describe("a language is offered only when it can be spoken", () => {
    * A picker entry that does nothing is worse than no picker entry: it is a
    * promise the site cannot keep, and it looks identical to one it can.
    */
-  it("keeps a language it only knows the name of out of the picker", () => {
-    const named = LOCALE_LIST.filter((locale) => !speaks(locale));
-    for (const locale of named) expect(OFFERED_LOCALES).not.toContain(locale);
+  it("offers all eight registered languages", () => {
+    expect(OFFERED_LOCALES).toEqual(LOCALE_LIST);
   });
 
   it("gives the picker everything it needs to draw a language", () => {
     const options = languageOptions();
-    expect(options.map((one) => one.locale)).toEqual([...OFFERED_LOCALES]);
+    expect(options.map((one) => [one.locale, one.endonym])).toEqual([
+      ["en", "English"], ["ja", "日本語"], ["zh-Hans", "简体中文"], ["zh-Hant", "繁體中文"],
+      ["de", "Deutsch"], ["fr", "Français"], ["es", "Español"], ["ko", "한국어"],
+    ]);
     for (const option of options) {
       expect(option.endonym.trim()).not.toBe("");
       expect(option.english.trim()).not.toBe("");

@@ -1,0 +1,111 @@
+{
+  "puzzles": {
+    "copy": {
+      "numberPlace": {
+        "label": ["Sudoku", "Sudoku"],
+        "tagline": ["Fill the grid so every row, column and box holds each number once. One person, one answer.", "Fill the grid so every row, column and box holds each number once. One person, one answer."],
+        "origin": ["Howard Garns's Number Place, printed by Dell in 1979; Nikoli took it to Japan in 1984 and named it Sudoku, and from there it went round the world.", "Howard Garns's Number Place, printed by Dell in 1979; Nikoli took it to Japan in 1984 and named it Sudoku, and from there it went round the world."],
+        "rules": [
+          ["Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once.", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
+          ["The numbers already printed are the givens. They stay where they are, and every puzzle here has exactly one answer that fits them.", "The numbers already printed are the givens. They stay where they are, and every puzzle here has exactly one answer that fits them."],
+          ["The 16×16 Giant has sixteen symbols: 1 to 9, then A to G for 10 to 16. The 25×25 Colossus has twenty-five: A to P for 10 to 25. Type the letter, or press its key.", "The 16×16 Giant has sixteen symbols: 1 to 9, then A to G for 10 to 16. The 25×25 Colossus has twenty-five: A to P for 10 to 25. Type the letter, or press its key."],
+          ["There is no guessing at the easy level: every cell can be found by reasoning from what is already there. Medium and hard ask you to try something and see.", "There is no guessing at the easy level: every cell can be found by reasoning from what is already there. Medium and hard ask you to try something and see."],
+          ["The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+        ],
+        "board": ["9×9 with 3×3 boxes is the puzzle everybody knows. 4×4 with 2×2 boxes is over in a minute and is the one to give a child; 6×6 with boxes two rows tall and three wide sits between. 16×16, the Giant, has boxes four by four and the letters A to G after 9; it is best on a tablet or a computer, where its cells are big enough to tap. 25×25, the Colossus, has boxes five by five and runs on to the letter P; on a phone you zoom in and move about it, and an easy one is still found by looking alone.", "9×9 with 3×3 boxes is the puzzle everybody knows. 4×4 with 2×2 boxes is over in a minute and is the one to give a child; 6×6 with boxes two rows tall and three wide sits between. 16×16, the Giant, has boxes four by four and the letters A to G after 9; it is best on a tablet or a computer, where its cells are big enough to tap. 25×25, the Colossus, has boxes five by five and runs on to the letter P; on a phone you zoom in and move about it, and an easy one is still found by looking alone."],
+        "ask": "Awaiting translation."
+      },
+      "hiddenStones": {
+        "label": ["Hidden Stones", "Hidden Stones"],
+        "tagline": ["One black stone hides in every row, every column and every region, and no two touch.", "One black stone hides in every row, every column and every region, and no two touch."],
+        "origin": ["The one-star form of Hans Eendebak's Star Battle (2003), which a daily version made a habit in 2024.", "The one-star form of Hans Eendebak's Star Battle (2003), which a daily version made a habit in 2024."],
+        "rules": [
+          ["Place a black stone in every row, every column and every region, one each.", "Place a black stone in every row, every column and every region, one each."],
+          ["No two stones may touch, not even at a corner.", "No two stones may touch, not even at a corner."],
+          ["Every puzzle has exactly one answer. Tap a cell once for a stone, again for a cross to mark a cell you have ruled out, and again to clear it; the puzzle is done when every row's stone is right.", "Every puzzle has exactly one answer. Tap a cell once for a stone, again for a cross to mark a cell you have ruled out, and again to clear it; the puzzle is done when every row's stone is right."],
+          ["Easy puzzles yield to looking alone; hard ones ask you to try a stone somewhere and see.", "Easy puzzles yield to looking alone; hard ones ask you to try a stone somewhere and see."]
+        ],
+        "board": ["7×7 is the everyday size. 4×4 is a first puzzle, easy only; 12×12 is an evening.", "7×7 is the everyday size. 4×4 is a first puzzle, easy only; 12×12 is an evening."],
+        "ask": "Awaiting translation."
+      },
+      "moreOrLess": {
+        "label": ["Futoshiki", "Futoshiki"],
+        "tagline": ["Fill the square so every row and column holds each number once, and every more-than mark is true.", "Fill the square so every row and column holds each number once, and every more-than mark is true."],
+        "origin": ["Our version of Futoshiki 不等式, Tamaki Seimiya's puzzle of 2001, which Nikoli published.", "Our version of Futoshiki 不等式, Tamaki Seimiya's puzzle of 2001, which Nikoli published."],
+        "rules": [
+          ["Fill every cell with a number from 1 up to the side of the square, so that each row and each column holds every number exactly once.", "Fill every cell with a number from 1 up to the side of the square, so that each row and each column holds every number exactly once."],
+          ["A mark between two cells says which is the bigger: the open end faces the larger number, the point the smaller.", "A mark between two cells says which is the bigger: the open end faces the larger number, the point the smaller."],
+          ["Every puzzle has exactly one answer, and every mark and given is needed to reach it.", "Every puzzle has exactly one answer, and every mark and given is needed to reach it."]
+        ],
+        "board": ["5×5 is the usual size. 4×4 is quick; 7×7 is the long one.", "5×5 is the usual size. 4×4 is quick; 7×7 is the long one."],
+        "ask": "Awaiting translation."
+      },
+      "jigsaw": {
+        "label": ["Jigsaw Sudoku", "Jigsaw Sudoku"],
+        "tagline": ["Sudoku with the boxes cut into irregular regions: every row, column and region holds each number once.", "Sudoku with the boxes cut into irregular regions: every row, column and region holds each number once."],
+        "origin": ["Sudoku with its boxes traded for irregular shapes, printed under names such as Nonomino and Jigsaw Sudoku. Without boxes it is not tied to sides that divide evenly, so it comes at five and seven as well.", "Sudoku with its boxes traded for irregular shapes, printed under names such as Nonomino and Jigsaw Sudoku. Without boxes it is not tied to sides that divide evenly, so it comes at five and seven as well."],
+        "rules": [
+          ["Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each outlined region holds every number exactly once.", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each outlined region holds every number exactly once."],
+          ["The regions are drawn in heavier lines, and each has as many cells as the grid is wide, in a shape of its own.", "The regions are drawn in heavier lines, and each has as many cells as the grid is wide, in a shape of its own."],
+          ["Every puzzle has exactly one answer. Easy yields to reasoning alone; medium and hard ask you to try something and see.", "Every puzzle has exactly one answer. Easy yields to reasoning alone; medium and hard ask you to try something and see."],
+          ["The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+        ],
+        "board": ["7×7 is the usual size. 5×5 is quick; 9×9 is the classic grid with the boxes cut up.", "7×7 is the usual size. 5×5 is quick; 9×9 is the classic grid with the boxes cut up."],
+        "ask": "Awaiting translation."
+      },
+      "diagonal": {
+        "label": ["Diagonal Sudoku", "Diagonal Sudoku"],
+        "tagline": ["Sudoku where the two long diagonals must hold each number once too.", "Sudoku where the two long diagonals must hold each number once too."],
+        "origin": ["The most common extra rule laid on Sudoku: the two diagonals count as groups as well. Newspapers print it as Sudoku X, The Daily Mail at six by six.", "The most common extra rule laid on Sudoku: the two diagonals count as groups as well. Newspapers print it as Sudoku X, The Daily Mail at six by six."],
+        "rules": [
+          ["Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once.", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
+          ["The two long diagonals, shaded corner to corner, must each hold every number exactly once as well.", "The two long diagonals, shaded corner to corner, must each hold every number exactly once as well."],
+          ["Every puzzle has exactly one answer, and the diagonals are part of reaching it: fewer numbers are printed than a plain grid would need.", "Every puzzle has exactly one answer, and the diagonals are part of reaching it: fewer numbers are printed than a plain grid would need."],
+          ["The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+        ],
+        "board": ["9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one.", "9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one."],
+        "ask": "Awaiting translation."
+      },
+      "sumCages": {
+        "label": ["Killer Sudoku", "Killer Sudoku"],
+        "tagline": ["Sudoku with no numbers printed: dashed cages each give the sum of the numbers inside them.", "Sudoku with no numbers printed: dashed cages each give the sum of the numbers inside them."],
+        "origin": ["Played in Japan in the 1990s as sum number place, and made famous as Killer Sudoku by The Times in 2005, which printed it daily beside the plain grid.", "Played in Japan in the 1990s as sum number place, and made famous as Killer Sudoku by The Times in 2005, which printed it daily beside the plain grid."],
+        "rules": [
+          ["Fill every cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once.", "Fill every cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
+          ["The dashed outlines are cages. The small number in a cage's corner is the sum of the numbers inside it, and no number appears twice in one cage.", "The dashed outlines are cages. The small number in a cage's corner is the sum of the numbers inside it, and no number appears twice in one cage."],
+          ["Almost nothing is printed: the sums are the clues. Every puzzle has exactly one answer, and the harder levels have fewer, bigger cages.", "Almost nothing is printed: the sums are the clues. Every puzzle has exactly one answer, and the harder levels have fewer, bigger cages."],
+          ["The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+        ],
+        "board": ["9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one.", "9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one."],
+        "ask": "Awaiting translation."
+      },
+      "towers": {
+        "label": ["Skyscrapers", "Skyscrapers"],
+        "tagline": ["Every number is a tower's height. The clues around the edge say how many towers you can see from there.", "Every number is a tower's height. The clues around the edge say how many towers you can see from there."],
+        "origin": ["A Japanese logic puzzle known in English as Skyscrapers, set at the first World Puzzle Championship in 1992; Simon Tatham's puzzle collection calls it Towers.", "A Japanese logic puzzle known in English as Skyscrapers, set at the first World Puzzle Championship in 1992; Simon Tatham's puzzle collection calls it Towers."],
+        "rules": [
+          ["Fill every cell with a tower from 1 up to the side of the square, so that each row and each column holds every height exactly once.", "Fill every cell with a tower from 1 up to the side of the square, so that each row and each column holds every height exactly once."],
+          ["A number outside the square says how many towers can be seen looking in from there. A taller tower hides every shorter one behind it.", "A number outside the square says how many towers can be seen looking in from there. A taller tower hides every shorter one behind it."],
+          ["So a 1 means the tallest tower stands right beside the clue, and a clue as big as the square means the towers climb one step at a time.", "So a 1 means the tallest tower stands right beside the clue, and a clue as big as the square means the towers climb one step at a time."],
+          ["Every puzzle has exactly one answer. The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "Every puzzle has exactly one answer. The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+        ],
+        "board": ["5×5 is the usual size. 4×4 is quick; 7×7 is the long one.", "5×5 is the usual size. 4×4 is quick; 7×7 is the long one."],
+        "ask": "Awaiting translation."
+      },
+      "blackAndWhite": {
+        "label": ["Black and White", "Black and White"],
+        "tagline": ["Fill the grid with black and white stones: half of each in every row and column, and never three alike in a line.", "Fill the grid with black and white stones: half of each in every row and column, and never three alike in a line."],
+        "origin": ["The binary puzzle made around 2009 by Adolfo Zanellati and, separately, by Peter De Schepper and Frank Coussement, printed as Takuzu and Binairo. LinkedIn plays a form of it daily as Tango, with suns and moons.", "The binary puzzle made around 2009 by Adolfo Zanellati and, separately, by Peter De Schepper and Frank Coussement, printed as Takuzu and Binairo. LinkedIn plays a form of it daily as Tango, with suns and moons."],
+        "rules": [
+          ["Fill every empty cell with a black stone or a white one.", "Fill every empty cell with a black stone or a white one."],
+          ["Every row and every column holds as many black stones as white ones.", "Every row and every column holds as many black stones as white ones."],
+          ["Never three stones of one colour side by side in a line, across or down. Here three in a row is the one thing you may not make.", "Never three stones of one colour side by side in a line, across or down. Here three in a row is the one thing you may not make."],
+          ["No two rows are the same, and no two columns are the same.", "No two rows are the same, and no two columns are the same."],
+          ["Tap a cell once for black, again for white, again to clear it. The printed stones stay where they are, and every puzzle has exactly one answer.", "Tap a cell once for black, again for white, again to clear it. The printed stones stay where they are, and every puzzle has exactly one answer."]
+        ],
+        "board": ["8×8 is the usual size. 6×6 is quick; 12×12 is an evening.", "8×8 is the usual size. 6×6 is quick; 12×12 is an evening."],
+        "ask": "Awaiting translation."
+      }
+    }
+  }
+}

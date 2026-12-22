@@ -13,6 +13,7 @@
  */
 
 import { DEFAULT_LOCALE } from "../i18n/i18n.constants";
+import { jaText } from "../i18n/jaText";
 import type { Locale } from "../i18n/i18n.types";
 
 /** The countries any of these games actually come from. ISO 3166-1 alpha-2. */
@@ -80,7 +81,9 @@ export type Origin = { code: CountryCode; country: string; flag: string };
 
 export function originFor(code: CountryCode | undefined, locale: Locale = DEFAULT_LOCALE): Origin | null {
   if (code === undefined) return null;
-  return { code, country: (locale === "ja" ? COUNTRY_NAMES_JA : COUNTRY_NAMES)[code], flag: flagFor(code) };
+  const names = locale === "en" ? COUNTRY_NAMES : locale === "ja" ? COUNTRY_NAMES_JA : jaText(locale).origins;
+  const country = names?.[code] ?? COUNTRY_NAMES[code];
+  return { code, country, flag: flagFor(code) };
 }
 
 /**

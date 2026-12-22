@@ -140,7 +140,7 @@ function Families({
               <FamilyMark family={family.title} size="regular" />
               <span className="flex min-w-0 flex-col gap-0.5">
                 <span className="flex items-baseline gap-2 font-semibold">
-                  {say.pairsWithKanji ? family.title : family.kanji}
+                  {say.pairName(family.title, family.kanji).text}
                   {say.pairsWithKanji ? <span className="font-mincho text-xs font-normal opacity-70">{family.kanji}</span> : null}
                   {/*
                     The family's own games. A guest from another family is

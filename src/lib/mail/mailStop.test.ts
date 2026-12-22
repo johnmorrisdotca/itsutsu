@@ -1,3 +1,4 @@
+import { OFFERED_LOCALES } from "@/lib/i18n/dictionaries";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { signEmbedToken } from "@/lib/auth/embedToken";
@@ -101,7 +102,7 @@ describe("the rows a member chooses from", () => {
     const { speaker } = await import("@/lib/i18n/i18n");
     for (const kind of STOP_KIND_LIST) {
       const row = kinds[kind];
-      for (const locale of ["en", "ja"] as const) {
+      for (const locale of OFFERED_LOCALES) {
         expect(speaker(locale).say(row.words).trim().length, `${kind} is missing words in ${locale}`).toBeGreaterThan(0);
       }
       expect(PREFERENCE_SPECS).toHaveProperty([row.preference]);

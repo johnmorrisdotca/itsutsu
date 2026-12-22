@@ -74,7 +74,7 @@ export function allCountries(locale: Locale = "en"): MemberCountry[] {
   if (kept !== undefined) return kept;
   const built = COUNTRY_CODES.map((code) => ({ code, name: countryNameIn(code, locale), flag: flagOf(code) }))
     // By name rather than by code, because the list is read as names.
-    .sort((a, b) => a.name.localeCompare(b.name, locale === "ja" ? "ja" : "en"));
+    .sort((a, b) => a.name.localeCompare(b.name, locale));
   sorted.set(locale, built);
   return built;
 }

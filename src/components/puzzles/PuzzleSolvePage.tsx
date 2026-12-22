@@ -1,3 +1,4 @@
+import { pairedText } from "@/lib/gomoku/seatWords";
 import Link from "@/components/ui/Link";
 import { solveHelpWords } from "@/lib/puzzles/solveHelp";
 import { currentSpeaker } from "@/lib/i18n/currentLocale";
@@ -18,8 +19,8 @@ import { preferencesFor } from "@/lib/preferences/memberPreferences";
 import { clockText } from "@/lib/puzzles/clockText";
 import { guessesTaken, guessesText } from "@/lib/puzzles/gomoji/guessesTaken";
 import { hadHeadStart, hintsWords } from "@/lib/puzzles/gomoji/headStart";
-import { PUZZLE_CLOCK_DISPLAY, PUZZLE_SPECS } from "@/lib/puzzles/puzzles.constants";
-import { levelLabelOf, levelNameOf, puzzleCopy, puzzleName } from "@/lib/puzzles/puzzleCopy";
+import { PUZZLE_SPECS } from "@/lib/puzzles/puzzles.constants";
+import { clockDisplay, levelLabelOf, levelNameOf, puzzleCopy, puzzleName } from "@/lib/puzzles/puzzleCopy";
 import { sizeWordIn } from "@/lib/puzzles/sizeWord";
 import { commaOf, stopOf, withNote } from "@/lib/puzzles/puzzleText";
 import type { PuzzleClock, PuzzleKind, PuzzleLevel } from "@/lib/puzzles/puzzles.types";
@@ -52,7 +53,7 @@ import { GameTrail } from "@/components/games/GameTrail";
 
 /** A word puzzle's hidden word, a Futago's two (`futago.ts`) or a Yotsugo's four (`yotsugo.ts`), in the case it is played in — a dodger's where it stood at the end (`wordOfPlay`). */
 function wordOf(kind: PuzzleKind, givens: string, size: number, level: string, answer: string | null, say: Speaker): string {
-  const named = (mode: { label: string; kanji: string }) => (say.pairsWithKanji ? `${mode.label} ${mode.kanji}` : mode.kanji);
+  const named = (mode: { label: string; kanji: string }) => (pairedText(say, mode.label, mode.kanji));
   const asWord = (word: string, mode: string) => withNote(say, word, mode);
   if (isDodgeGivens(givens)) {
     const word = wordOfPlay(kind, size, level as PuzzleLevel, givens, answer === null ? [] : (guessesOf(kind, size, answer) ?? []));
@@ -143,7 +144,8 @@ export async function PuzzleSolvePage({ kind, solveId, whose }: { kind: PuzzleKi
       ? { words: say.say("pset.solve.caught"), mark: "failure" }
       : puzzleOutcome(kind, solve.solved, solve.clock !== "none", taken, say);
   const outcome = ended.words;
-  const timed = PUZZLE_CLOCK_DISPLAY[solve.clock as PuzzleClock] ?? PUZZLE_CLOCK_DISPLAY.none;
+  const clocks = clockDisplay(say.locale);
+  const timed = clocks[solve.clock as PuzzleClock] ?? clocks.none;
   const checksTaken = solve.checksUsed ? say.count("puzzle.count.check", solve.checksUsed) : null;
   const helped = [
     checksTaken === null ? null : solve.checksAllowed === null ? checksTaken : say.say("pset.solve.checksOf", { checks: checksTaken, allowed: String(solve.checksAllowed) }),
@@ -183,7 +185,7 @@ export async function PuzzleSolvePage({ kind, solveId, whose }: { kind: PuzzleKi
     { label: sizeLabel, value: sizeShown, testId: "solve-puzzle" },
     { label: say.say("pset.solve.level"), value: levelLabel, testId: "solve-level" },
     { label: say.say("pset.solve.time"), value: clockText(solve.elapsedMs), testId: "solve-time" },
-    ...(timed.ms === null ? [] : [{ label: say.say("pset.solve.countdown"), value: `${say.pairsWithKanji ? `${timed.label} ${timed.kanji}` : timed.kanji}${commaOf(say)}${timed.time}`, testId: "solve-clock" }]),
+    ...(timed.ms === null ? [] : [{ label: say.say("pset.solve.countdown"), value: `${pairedText(say, timed.label, timed.kanji)}${commaOf(say)}${timed.time}`, testId: "solve-clock" }]),
     // A word's guesses, out of the level's allowance: the other half of how it went.
     ...(taken === null ? [] : [{ label: say.say(taken.unit === "swaps" ? "pset.col.swaps" : taken.unit === "moves" ? "pset.col.moves" : "pset.col.guesses"), value: `${guessesText(taken)}`, testId: "solve-guesses" }]),
     { label: say.say("pset.solve.points"), value: String(solve.points), testId: "solve-points" },

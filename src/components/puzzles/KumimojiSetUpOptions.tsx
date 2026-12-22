@@ -100,7 +100,7 @@ export function KumimojiSetUpOptions({
               tooSmall.length === 0 ? "" : say.count("pkumi.opts.tooSmall", tooSmall.length, { what: say.list(tooSmall.map((each) => say.say(LENGTH_WORDS[each]))), players: String(players) }),
             ]
               .filter((part) => part !== "")
-              .join(say.locale === "ja" ? "" : " ")}
+              .join(!say.spacesBetweenWords ? "" : " ")}
       </p>
       <div className="grid grid-cols-2 gap-1.5 pt-1" role="radiogroup" aria-label={say.say("pkumi.opts.languageAria")} data-testid="kumimoji-language">
         {(["english", "japanese"] as const).map((each) => (

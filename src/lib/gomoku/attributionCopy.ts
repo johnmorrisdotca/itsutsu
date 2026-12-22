@@ -1,6 +1,6 @@
 import type { Locale } from "../i18n/i18n.types";
 import { jaText } from "../i18n/jaText";
-import { PUZZLE_DISPLAY } from "../puzzles/puzzles.constants";
+import { puzzleName } from "../puzzles/puzzleCopy";
 import type { PuzzleKind } from "../puzzles/puzzles.types";
 
 import { RULES_ATTRIBUTION } from "./openings.constants";
@@ -14,6 +14,6 @@ export const PUZZLE_NAME_MARK = /\{puzzle\.(\w+)\}/g;
  * `kanji`, read from the puzzle's table.
  */
 export function rulesAttribution(locale: Locale): readonly string[] {
-  if (locale !== "ja") return RULES_ATTRIBUTION;
-  return jaText().attribution.map((paragraph) => paragraph.replace(PUZZLE_NAME_MARK, (_, kind: PuzzleKind) => PUZZLE_DISPLAY[kind].kanji));
+  if (locale === "en") return RULES_ATTRIBUTION;
+  return jaText(locale).attribution.map((paragraph) => paragraph.replace(PUZZLE_NAME_MARK, (_, kind: PuzzleKind) => puzzleName(kind, locale)));
 }

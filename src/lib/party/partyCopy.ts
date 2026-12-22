@@ -21,11 +21,11 @@ import type { PartyKind } from "./party.types";
  */
 export function partyCopy(kind: PartyKind, locale: Locale): VariantCopy {
   const english = PARTY_DISPLAY[kind];
-  return locale === "ja" ? overlay(english, jaText().party.copy[kind] as never) : english;
+  return locale !== "en" ? overlay(english, jaText(locale).party.copy[kind] as never) : english;
 }
 
 /** A casual game's the same way. */
 export function casualCopy(kind: CasualKind, locale: Locale): VariantCopy {
   const english = CASUAL_DISPLAY[kind];
-  return locale === "ja" ? overlay(english, jaText().party.copy[kind] as never) : english;
+  return locale !== "en" ? overlay(english, jaText(locale).party.copy[kind] as never) : english;
 }

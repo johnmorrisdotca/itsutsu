@@ -43,7 +43,7 @@ export async function generateMetadata({ params }: PageProps<"/games/[slug]/pass
 /** "Chinese Checkers, pass and play"; "Pair Go" and "Block Five for four", which name their game already. */
 function headingOf(game: string, title: string, say: Speaker): string {
   if (title.includes(game)) return title;
-  return say.locale === "ja" ? say.say("party.passPlayTitle", { game }) : `${game}, ${title.toLowerCase()}`;
+  return say.locale !== "en" ? say.say("party.passPlayTitle", { game }) : `${game}, ${title.toLowerCase()}`;
 }
 
 /**
@@ -87,7 +87,7 @@ export default async function PassAndPlayPage({ params }: PageProps<"/games/[slu
       <div data-chrome data-quiet-in-play>
         <PageTitle
           title={headingOf(gameNameFor(key, say), words.title, say)}
-          kanji={say.locale === "ja" ? "" : words.kanji}
+          kanji={say.pairsWithKanji ? words.kanji : ""}
           lead={words.lead}
         />
       </div>

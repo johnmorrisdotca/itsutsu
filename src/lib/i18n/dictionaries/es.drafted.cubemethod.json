@@ -1,0 +1,15 @@
+{
+  "phrases": {
+    "cubemethod.speedLabel": { "text": "How fast", "back": "How fast", "ask": "Awaiting translation." },
+    "cubemethod.speedSlow": { "text": "Slow", "back": "Slow", "ask": "Awaiting translation." },
+    "cubemethod.speedNormal": { "text": "Normal", "back": "Normal", "ask": "Awaiting translation." },
+    "cubemethod.speedFast": { "text": "Fast", "back": "Fast", "ask": "Awaiting translation." },
+    "cubemethod.replayStep": { "text": "Replay the step", "back": "Replay the step", "ask": "Awaiting translation." },
+    "cubemethod.begins": { "text": "The step begins here", "back": "The step begins here", "ask": "Awaiting translation." },
+    "cubemethod.turnsLabel": { "text": "The turns of this step", "back": "The turns of this step", "ask": "Awaiting translation." },
+    "cubemethod.watching": { "text": "Watch the turns one at a time. Pause to look closer, step back and on to go over one again, or drag the bar to jump. Turn the cube yourself to carry on by hand from there.", "back": "Watch the turns one at a time. Pause to look closer, step back and on to go over one again, or drag the bar to jump. Turn the cube yourself to carry on by hand from there.", "ask": "Awaiting translation." },
+    "cubemethod.lessonEnd": { "text": "Done: that step is finished, and the cube is as it should be. Go back over any turn, replay it from the start, or turn the cube yourself.", "back": "Done: that step is finished, and the cube is as it should be. Go back over any turn, replay it from the start, or turn the cube yourself.", "ask": "Awaiting translation." },
+    "cubemethod.hideTurns": { "text": "Hide the turns", "back": "Hide the turns", "ask": "Awaiting translation." },
+    "cubemethod.makeTurn": { "text": "Turn this one for me", "back": "Turn this one for me", "ask": "Awaiting translation." }
+  }
+}

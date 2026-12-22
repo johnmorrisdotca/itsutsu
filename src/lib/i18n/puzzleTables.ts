@@ -13,5 +13,5 @@ import type { JaPuzzleText } from "./jaText.types";
  * coverage tests, which lay the authored overlay and this one over the same table.
  */
 export function puzzleTable<T>(english: T, name: keyof JaPuzzleText["tables"], locale: Locale): T {
-  return locale === "ja" ? overlay(english, jaText().puzzles.tables[name] as never) : english;
+  return locale !== "en" ? overlay(english, jaText(locale).puzzles.tables[name] as never) : english;
 }

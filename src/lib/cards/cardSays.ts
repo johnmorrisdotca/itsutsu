@@ -24,7 +24,7 @@ export function suitSays(say: Speaker, suit: Suit): string {
  * English is the package's own name for it (`cardName`), unchanged.
  */
 export function cardSays(say: Speaker, card: Card): string {
-  if (say.locale !== "ja") return cardName(card);
+  if (say.locale === "en") return cardName(card);
   const face = FACES_SAID[card.rank];
   return say.say("pcard.card.name", { rank: face === undefined ? String(card.rank) : say.say(face), suit: suitSays(say, card.suit) });
 }

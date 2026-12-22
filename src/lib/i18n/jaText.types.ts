@@ -37,16 +37,17 @@ import type { PhraseKey } from "./i18n.constants";
 /** A phrase's Japanese, by key. A key with no Japanese is absent and reads in English. */
 export type JaPhraseText = Readonly<Partial<Record<PhraseKey, string>>>;
 
-export type JaVariantText = { tagline: string; origin: string; rules: readonly string[]; board: string };
+export type JaVariantText = { label?: string; tagline: string; origin: string; rules: readonly string[]; board: string };
 export type JaOpeningText = { label: string; tagline: string; rules: readonly string[] };
-export type JaHandicapText = { description: string; from: string };
+export type JaHandicapText = { label?: string; description: string; from: string };
 export type JaBotText = { strength: string; blurb: string; bio: string };
 export type JaLevelText = { name: string; note: string };
 export type JaOutlookText = { label: string; detail: string };
-export type JaAwardText = { blurb: string; sentence: string };
+export type JaAwardText = { label?: string; blurb: string; sentence: string };
 
 /** The Japanese that sits beside data: games, openings, computer players, families, levels and awards. */
 export type JaCopyText = {
+  origins?: Readonly<Record<string, string>>;
   variants: Record<RuleVariant, JaVariantText>;
   openings: Record<OpeningRule, JaOpeningText>;
   handicaps: Record<HandicapRule, JaHandicapText>;
@@ -69,7 +70,7 @@ export type JaCopyText = {
   /** The hundred level names, level 1 first. */
   levels: readonly JaLevelText[];
   awards: Record<XpEventType, JaAwardText>;
-  importedVolumes: Record<ImportedVolumeType, { blurb: string }>;
+  importedVolumes: Record<ImportedVolumeType, { label?: string; blurb: string }>;
   /** Every puzzle's words: its copy and the tables of its screens. */
   puzzles: JaPuzzleText;
   /** Every party, card and casual game's words: its copy and the tables of its screens. */

@@ -25,20 +25,17 @@ import { resolveLocale } from "./locale";
  */
 describe("what the registry will keep", () => {
   it("offers every language the site can actually speak, and nothing else", () => {
-    // Not the languages it knows the NAME of: `zh` and `de` are declared in
-    // LOCALES with no dictionary, and a picker entry that changed nothing
-    // would be a value in range that means "nothing".
     expect(PREFERENCE_SPECS[LANGUAGE_PREFERENCE].options).toEqual(OFFERED_LOCALES);
     expect(OFFERED_LOCALES).toContain(DEFAULT_LOCALE);
   });
 
-  it("keeps a language the site speaks", () => {
-    const kept = acceptPreferences({ language: "ja" });
+  it.each(OFFERED_LOCALES)("keeps the %s language preference", (language) => {
+    const kept = acceptPreferences({ language });
     expect(kept.ok).toBe(true);
-    expect(kept.ok && kept.patch.language).toBe("ja");
+    expect(kept.ok && kept.patch.language).toBe(language);
   });
 
-  it("refuses a language the site has a name for and cannot speak, by name", () => {
+  it("requires a script for a saved Chinese preference", () => {
     const kept = acceptPreferences({ language: "zh" });
     expect(kept.ok).toBe(false);
     expect(kept.ok === false && kept.problem).toContain("language");
@@ -88,8 +85,7 @@ describe("reading a member's language", () => {
   });
 
   it("says null for a language this version no longer speaks, and keeps the rest", () => {
-    // Spanish was offered for an afternoon and taken out again.
-    const stored = { language: "es", xpWho: "computers" };
+    const stored = { language: "zh", xpWho: "computers" };
     expect(languageFrom(stored)).toBeNull();
     expect(preferencesFrom(stored).xpWho).toBe("computers");
   });

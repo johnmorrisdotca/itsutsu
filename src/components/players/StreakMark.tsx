@@ -66,7 +66,7 @@ export function StreakMark({
       data-streak={streak === null ? "" : streak.kind}
     >
       {/* "W3" for a reader of English; "3連勝" for a reader of Japanese, whose word for a run carries the count first. */}
-      {say.pairsWithKanji || streak === null || streak.count <= 0 ? streakText(streak) : `${streak.count}${STREAK_DISPLAY[streak.kind].kanji}`}
+      {say.locale !== "ja" || streak === null || streak.count <= 0 ? streakText(streak) : `${streak.count}${STREAK_DISPLAY[streak.kind].kanji}`}
     </span>
   );
 }

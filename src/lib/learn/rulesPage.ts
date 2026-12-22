@@ -22,7 +22,7 @@ import type { GameKey } from "@/lib/catalogue/gameKeys";
 
 /** The separator a list of three or more is joined with in the reader's language. */
 function separator(say: Speaker): string {
-  return say.locale === "ja" ? "、" : ", ";
+  return !say.spacesBetweenWords ? "、" : ", ";
 }
 
 /** "a, b, c" — a list inside a sentence, joined the way the reader's language joins one. */

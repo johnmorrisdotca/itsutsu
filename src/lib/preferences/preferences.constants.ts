@@ -75,9 +75,7 @@ export const PREFERENCE_SPECS = {
    * the name of. `OFFERED_LOCALES` is the list with a dictionary behind it,
    * and `i18n.types.ts` already gives the reason in as many words: offering
    * one the site cannot say anything in would be "a value in range that means
-   * 'nothing'". So `{ language: "zh" }` is refused by name at `/api/me` today
-   * and accepted the day somebody writes that dictionary, with nothing here
-   * to remember to change.
+   * 'nothing'". The picker and the account accept the same language codes.
    *
    * THE FALLBACK IS NOT AN ANSWER ABOUT THE MEMBER, and this is the one row
    * of the registry where that distinction bites. `DEFAULT_LOCALE` is what a

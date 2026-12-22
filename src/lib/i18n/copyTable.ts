@@ -1,4 +1,5 @@
 import { jaText, type JaCases, type JaLine, type JaNode, type JaTextCases, type JaTextNode } from "./copyJa.types";
+import type { TextLocale } from "./copyLocale";
 import type { Locale } from "./i18n.types";
 
 /**
@@ -116,8 +117,8 @@ export function overlay<T>(english: T, ja: JaOverlay<T> | JaTextOverlay<T> | und
 }
 
 /** The English table for an English reader, the overlaid one for a Japanese one. */
-export function tableIn<T>(english: T, ja: () => JaOverlay<T> | JaTextOverlay<T>, locale: Locale): T {
-  return locale === "ja" ? overlay(english, ja()) : english;
+export function tableIn<T>(english: T, translated: (locale: TextLocale) => JaOverlay<T> | JaTextOverlay<T>, locale: Locale): T {
+  return locale === "en" ? english : overlay(english, translated(locale));
 }
 
 /** One Japanese line of a table, with where it sits: `a.b[2].c`, and `a.c{0}` for the line a function says when its argument reads 0. */

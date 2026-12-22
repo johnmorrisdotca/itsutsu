@@ -1344,3 +1344,8 @@ html[data-bare="true"] [data-mk-slot] {
     width: min(100%, calc((100dvh - 10rem) * 1.4586 + 24rem + 1.5rem + 2rem));
   }
 }
+
+html:lang(ko) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
