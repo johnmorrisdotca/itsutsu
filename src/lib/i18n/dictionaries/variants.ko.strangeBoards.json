@@ -1,108 +1,108 @@
 {
   "variants": {
     "toroidalFive": {
-      "label": ["Toroidal Five", "Toroidal Five"],
-      "tagline": ["Five in a row on a board with no edges: every side joins its opposite.", "Five in a row on a board with no edges: every side joins its opposite."],
-      "origin": ["Our own game. Gomoku wrapped onto a torus, so the board has a middle everywhere and a corner nowhere.", "Our own game. Gomoku wrapped onto a torus, so the board has a middle everywhere and a corner nowhere."],
+      "label": ["토러스 오목", "Toroidal Five"],
+      "tagline": ["가장자리가 없는 판에서 다섯 개를 한 줄로 이으세요. 모든 변이 반대쪽 변과 이어져 있어요.", "Five in a row on a board with no edges: every side joins its opposite."],
+      "origin": ["우리만의 게임이에요. 오목을 토러스에 감싼 것이라서, 판은 어디나 한가운데이고 모서리는 어디에도 없어요.", "Our own game. Gomoku wrapped onto a torus, so the board has a middle everywhere and a corner nowhere."],
       "rules": [
-        ["Five in a row wins, as in freestyle.", "Five in a row wins, as in freestyle."],
-        ["The left and right edges join, and so do the top and bottom: a line running off one side continues from the other.", "The left and right edges join, and so do the top and bottom: a line running off one side continues from the other."],
-        ["Every intersection is therefore a centre intersection. There are no corners to hide in and no edge to shut a line against.", "Every intersection is therefore a centre intersection. There are no corners to hide in and no edge to shut a line against."],
-        ["A line still has to be five distinct stones — a run cannot wrap the whole way round and meet itself.", "A line still has to be five distinct stones — a run cannot wrap the whole way round and meet itself."]
+        ["자유 오목처럼 다섯 개를 한 줄로 이으면 이겨요.", "Five in a row wins, as in freestyle."],
+        ["왼쪽과 오른쪽 가장자리가 이어지고, 위쪽과 아래쪽도 마찬가지예요. 한쪽 끝을 넘어간 줄은 반대쪽에서 이어져요.", "The left and right edges join, and so do the top and bottom: a line running off one side continues from the other."],
+        ["그래서 모든 교차점이 중앙 교차점이에요. 숨을 모서리도 없고, 줄을 막아 줄 가장자리도 없어요.", "Every intersection is therefore a centre intersection. There are no corners to hide in and no edge to shut a line against."],
+        ["줄은 여전히 서로 다른 돌 다섯 개여야 해요. 한 줄이 한 바퀴를 모두 돌아 자기 자신과 만날 수는 없어요.", "A line still has to be five distinct stones — a run cannot wrap the whole way round and meet itself."]
       ],
-      "board": ["15×15 by default. A smaller board makes the wrapping easier to see.", "15×15 by default. A smaller board makes the wrapping easier to see."],
-      "ask": "Awaiting translation."
+      "board": ["기본은 15×15예요. 더 작은 판에서는 감싸이는 모습이 더 잘 보여요.", "15×15 by default. A smaller board makes the wrapping easier to see."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "obstacleFive": {
-      "label": ["Obstacle Five", "Obstacle Five"],
-      "tagline": ["Five in a row across a board scattered with dead squares and hotspots.", "Five in a row across a board scattered with dead squares and hotspots."],
-      "origin": ["Our own game. The dead squares and hotspots of the drop family, on a board where stones stay where they are put.", "Our own game. The dead squares and hotspots of the drop family, on a board where stones stay where they are put."],
+      "label": ["장애물 오목", "Obstacle Five"],
+      "tagline": ["죽은 칸과 핫스팟이 흩어져 있는 판에서 다섯 개를 한 줄로 이으세요.", "Five in a row across a board scattered with dead squares and hotspots."],
+      "origin": ["우리만의 게임이에요. 드롭 계열의 죽은 칸과 핫스팟을, 놓은 돌이 그 자리에 그대로 있는 판에 가져왔어요.", "Our own game. The dead squares and hotspots of the drop family, on a board where stones stay where they are put."],
       "rules": [
-        ["Five in a row wins.", "Five in a row wins."],
-        ["Six squares are dead: no stone may be played there, and no line runs through them.", "Six squares are dead: no stone may be played there, and no line runs through them."],
-        ["Two squares are hotspots, which count as a stone of either colour. A line may run through one.", "Two squares are hotspots, which count as a stone of either colour. A line may run through one."],
-        ["Because a hotspot serves both sides, the same one can sit in a line of each colour. A stone only ever counts for its own colour, so one played in the gap of the other colour's line blocks it.", "Because a hotspot serves both sides, the same one can sit in a line of each colour. A stone only ever counts for its own colour, so one played in the gap of the other colour's line blocks it."],
-        ["The squares are drawn from the game's seed, so both players see the same board and a replay lands them in the same places.", "The squares are drawn from the game's seed, so both players see the same board and a replay lands them in the same places."]
+        ["다섯 개를 한 줄로 이으면 이겨요.", "Five in a row wins."],
+        ["여섯 칸은 죽은 칸이에요. 그곳에는 돌을 놓을 수 없고, 어떤 줄도 지나가지 않아요.", "Six squares are dead: no stone may be played there, and no line runs through them."],
+        ["두 칸은 핫스팟이고, 어느 색의 돌로든 세어져요. 줄은 핫스팟을 지나갈 수 있어요.", "Two squares are hotspots, which count as a stone of either colour. A line may run through one."],
+        ["핫스팟은 양쪽 모두에게 쓰이기 때문에, 같은 핫스팟이 두 색의 줄에 모두 들어갈 수 있어요. 돌은 언제나 자기 색으로만 세어지므로, 다른 색 줄의 빈틈에 놓은 돌은 그 줄을 막아요.", "Because a hotspot serves both sides, the same one can sit in a line of each colour. A stone only ever counts for its own colour, so one played in the gap of the other colour's line blocks it."],
+        ["칸들은 게임의 시드에서 정해지므로, 두 플레이어가 같은 판을 보고, 다시 보기에서도 같은 자리에 나타나요.", "The squares are drawn from the game's seed, so both players see the same board and a replay lands them in the same places."]
       ],
-      "board": ["15×15 by default; the same eight squares are scattered whatever the size.", "15×15 by default; the same eight squares are scattered whatever the size."],
-      "ask": "Awaiting translation."
+      "board": ["기본은 15×15예요. 크기가 달라도 같은 여덟 칸이 흩어져 있어요.", "15×15 by default; the same eight squares are scattered whatever the size."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "scatteredRocks": {
-      "label": ["Scattered Rocks", "Scattered Rocks"],
-      "tagline": ["Five in a row around twelve rocks and two hotspots, all there from the first move.", "Five in a row around twelve rocks and two hotspots, all there from the first move."],
-      "origin": ["Our own game, not a version of a published one. Obstacle Five's rocks and hotspots, twice as many rocks and anywhere on the board, chosen because two equal bots split sixty games 34 to 24 on it where plain five in a row went 60 to 0 to black.", "Our own game, not a version of a published one. Obstacle Five's rocks and hotspots, twice as many rocks and anywhere on the board, chosen because two equal bots split sixty games 34 to 24 on it where plain five in a row went 60 to 0 to black."],
+      "label": ["흩어진 바위", "Scattered Rocks"],
+      "tagline": ["바위 열두 개와 핫스팟 두 개 사이에서 다섯 개를 한 줄로 이으세요. 모두 첫 수부터 놓여 있어요.", "Five in a row around twelve rocks and two hotspots, all there from the first move."],
+      "origin": ["우리만의 게임이고, 이미 발표된 게임의 변형이 아니에요. 장애물 오목의 바위와 핫스팟을, 바위는 두 배로 늘려 판 어디에나 두었어요. 같은 실력의 봇 둘이 이 판에서 60대국을 34 대 24로 나눠 가졌는데, 평범한 오목에서는 흑이 60 대 0으로 이겼기 때문에 골랐어요.", "Our own game, not a version of a published one. Obstacle Five's rocks and hotspots, twice as many rocks and anywhere on the board, chosen because two equal bots split sixty games 34 to 24 on it where plain five in a row went 60 to 0 to black."],
       "rules": [
-        ["Five in a row wins.", "Five in a row wins."],
-        ["Twelve points are rocks: no stone may be played there, and no line runs through one.", "Twelve points are rocks: no stone may be played there, and no line runs through one."],
-        ["Two points are hotspots, which count as a stone of either colour: a line of either colour may run through one, so the same hotspot can serve both players at once.", "Two points are hotspots, which count as a stone of either colour: a line of either colour may run through one, so the same hotspot can serve both players at once."],
-        ["The rocks and hotspots are laid from the game's seed anywhere but the centre point, so both players see the same board and a replay puts them in the same places.", "The rocks and hotspots are laid from the game's seed anywhere but the centre point, so both players see the same board and a replay puts them in the same places."]
+        ["다섯 개를 한 줄로 이으면 이겨요.", "Five in a row wins."],
+        ["열두 점은 바위예요. 그곳에는 돌을 놓을 수 없고, 어떤 줄도 지나가지 않아요.", "Twelve points are rocks: no stone may be played there, and no line runs through one."],
+        ["두 점은 핫스팟이고, 어느 색의 돌로든 세어져요. 어느 색의 줄이든 핫스팟을 지나갈 수 있어서, 같은 핫스팟이 두 플레이어에게 동시에 쓰일 수 있어요.", "Two points are hotspots, which count as a stone of either colour: a line of either colour may run through one, so the same hotspot can serve both players at once."],
+        ["바위와 핫스팟은 게임의 시드에 따라 중앙 점을 뺀 아무 곳에나 놓여요. 그래서 두 플레이어가 같은 판을 보고, 다시 보기에서도 같은 자리에 나타나요.", "The rocks and hotspots are laid from the game's seed anywhere but the centre point, so both players see the same board and a replay puts them in the same places."]
       ],
-      "board": ["15×15 only: the board the rocks were tried on. Look at where the rocks cut the long lines before placing the first stone.", "15×15 only: the board the rocks were tried on. Look at where the rocks cut the long lines before placing the first stone."],
-      "ask": "Awaiting translation."
+      "board": ["15×15만 있어요. 바위를 시험해 본 판이에요. 첫 돌을 놓기 전에, 바위가 긴 줄을 어디서 끊는지 살펴보세요.", "15×15 only: the board the rocks were tried on. Look at where the rocks cut the long lines before placing the first stone."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "rockfall": {
-      "label": ["Rockfall", "Rockfall"],
-      "tagline": ["Five in a row on an open board, until twenty rocks and two hotspots fall after the eighth stone.", "Five in a row on an open board, until twenty rocks and two hotspots fall after the eighth stone."],
-      "origin": ["Our own game, not a version of a published one. Chosen from the same playtest as Scattered Rocks: over sixty games between two equal bots it went 23 to 21 with sixteen drawn, the closest to even of every board tried.", "Our own game, not a version of a published one. Chosen from the same playtest as Scattered Rocks: over sixty games between two equal bots it went 23 to 21 with sixteen drawn, the closest to even of every board tried."],
+      "label": ["낙석", "Rockfall"],
+      "tagline": ["탁 트인 판에서 다섯 개를 한 줄로 이으세요. 여덟 번째 돌이 놓이면 바위 스무 개와 핫스팟 두 개가 떨어져요.", "Five in a row on an open board, until twenty rocks and two hotspots fall after the eighth stone."],
+      "origin": ["우리만의 게임이고, 이미 발표된 게임의 변형이 아니에요. 흩어진 바위와 같은 시험 대국에서 골랐어요. 같은 실력의 봇 둘이 60대국을 두었을 때 23 대 21에 무승부 16번으로, 시험해 본 모든 판 중에서 가장 비슷하게 맞았어요.", "Our own game, not a version of a published one. Chosen from the same playtest as Scattered Rocks: over sixty games between two equal bots it went 23 to 21 with sixteen drawn, the closest to even of every board tried."],
       "rules": [
-        ["Five in a row wins, and the board starts empty.", "Five in a row wins, and the board starts empty."],
-        ["When the eighth stone has been played, twenty rocks and two hotspots fall onto the board, laid from the game's seed.", "When the eighth stone has been played, twenty rocks and two hotspots fall onto the board, laid from the game's seed."],
-        ["A rock or hotspot that falls on a stone is lost: the stone stays. A hotspot that would finish a five by itself is lost too, so the fall never decides a game.", "A rock or hotspot that falls on a stone is lost: the stone stays. A hotspot that would finish a five by itself is lost too, so the fall never decides a game."],
-        ["A rock is a point no stone may be played on and no line runs through. A hotspot counts as a stone of either colour, so a line of either colour may run through it.", "A rock is a point no stone may be played on and no line runs through. A hotspot counts as a stone of either colour, so a line of either colour may run through it."]
+        ["다섯 개를 한 줄로 이으면 이겨요. 판은 빈 채로 시작해요.", "Five in a row wins, and the board starts empty."],
+        ["여덟 번째 돌이 놓이면, 바위 스무 개와 핫스팟 두 개가 게임의 시드에 따라 판 위에 떨어져요.", "When the eighth stone has been played, twenty rocks and two hotspots fall onto the board, laid from the game's seed."],
+        ["돌 위에 떨어진 바위나 핫스팟은 사라지고, 돌은 그대로 남아요. 혼자서 5개를 완성하게 되는 핫스팟도 사라져요. 그래서 떨어지는 것이 승부를 정하는 일은 없어요.", "A rock or hotspot that falls on a stone is lost: the stone stays. A hotspot that would finish a five by itself is lost too, so the fall never decides a game."],
+        ["바위는 돌을 놓을 수 없고 어떤 줄도 지나가지 않는 점이에요. 핫스팟은 어느 색의 돌로든 세어져서, 어느 색의 줄이든 지나갈 수 있어요.", "A rock is a point no stone may be played on and no line runs through. A hotspot counts as a stone of either colour, so a line of either colour may run through it."]
       ],
-      "board": ["15×15 only: the board the rocks were tried on. A line built early may be cut by the fall, so the first eight stones are about room as much as shape.", "15×15 only: the board the rocks were tried on. A line built early may be cut by the fall, so the first eight stones are about room as much as shape."],
-      "ask": "Awaiting translation."
+      "board": ["15×15만 있어요. 바위를 시험해 본 판이에요. 일찍 만든 줄은 떨어지는 바위에 끊길 수 있어서, 처음 여덟 개의 돌은 모양만큼 공간도 생각해야 해요.", "15×15 only: the board the rocks were tried on. A line built early may be cut by the fall, so the first eight stones are about room as much as shape."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dominoFive": {
-      "label": ["Domino Five", "Domino Five"],
-      "tagline": ["Gomoku with dominoes: every piece is two stones, and not always yours.", "Gomoku with dominoes: every piece is two stones, and not always yours."],
-      "origin": ["Our own game. Both players draw the same random run of dominoes and can see what is coming.", "Our own game. Both players draw the same random run of dominoes and can see what is coming."],
+      "label": ["도미노 오목", "Domino Five"],
+      "tagline": ["도미노로 하는 오목이에요. 조각마다 돌이 두 개이고, 늘 내 색인 것은 아니에요.", "Gomoku with dominoes: every piece is two stones, and not always yours."],
+      "origin": ["우리만의 게임이에요. 두 플레이어가 같은 무작위 순서로 도미노를 뽑고, 다음에 올 것을 볼 수 있어요.", "Our own game. Both players draw the same random run of dominoes and can see what is coming."],
       "rules": [
-        ["Each turn you must lay the next domino in the queue: two stones side by side, black-black, white-white, black-white or white-black. Turn it any way you like.", "Each turn you must lay the next domino in the queue: two stones side by side, black-black, white-white, black-white or white-black. Turn it any way you like."],
-        ["Both players draw from the same queue, so your fifth piece is your opponent's fifth piece. The next three are shown to both.", "Both players draw from the same queue, so your fifth piece is your opponent's fifth piece. The next three are shown to both."],
-        ["Five in a row wins for its colour, whoever laid the stones. A domino that completes both colours at once is a draw.", "Five in a row wins for its colour, whoever laid the stones. A domino that completes both colours at once is a draw."],
-        ["If no domino fits anywhere, the turn passes; two passes in a row end the game as a draw.", "If no domino fits anywhere, the turn passes; two passes in a row end the game as a draw."]
+        ["차례마다 대기열의 다음 도미노를 놓아야 해요. 돌 두 개가 나란히 붙어 있고, 흑흑, 백백, 흑백, 백흑 중 하나예요. 마음대로 돌려도 돼요.", "Each turn you must lay the next domino in the queue: two stones side by side, black-black, white-white, black-white or white-black. Turn it any way you like."],
+        ["두 플레이어가 같은 대기열에서 뽑으므로, 내 다섯 번째 조각이 상대의 다섯 번째 조각이에요. 다음 세 개는 양쪽에게 보여요.", "Both players draw from the same queue, so your fifth piece is your opponent's fifth piece. The next three are shown to both."],
+        ["다섯 개가 한 줄로 이어지면, 누가 놓았든 그 색이 이겨요. 두 색이 동시에 완성되는 도미노는 무승부예요.", "Five in a row wins for its colour, whoever laid the stones. A domino that completes both colours at once is a draw."],
+        ["어디에도 들어가는 도미노가 없으면 차례가 넘어가요. 연달아 두 번 넘어가면 무승부로 대국이 끝나요.", "If no domino fits anywhere, the turn passes; two passes in a row end the game as a draw."]
       ],
-      "board": ["15×15 by default; 13×13 for a sharper game, 19×19 for a long one.", "15×15 by default; 13×13 for a sharper game, 19×19 for a long one."],
-      "ask": "Awaiting translation."
+      "board": ["기본은 15×15이고, 더 날카로운 게임은 13×13, 긴 게임은 19×19예요.", "15×15 by default; 13×13 for a sharper game, 19×19 for a long one."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "blockFive": {
-      "label": ["Block Five", "Block Five"],
-      "tagline": ["Gomoku with falling-block pieces: four stones each, two of each colour.", "Gomoku with falling-block pieces: four stones each, two of each colour."],
-      "origin": ["Our own game. The seven four-square shapes, coloured two and two, in a queue both players share.", "Our own game. The seven four-square shapes, coloured two and two, in a queue both players share."],
+      "label": ["블록 오목", "Block Five"],
+      "tagline": ["떨어지는 블록 조각으로 하는 오목이에요. 조각마다 돌 네 개, 두 색이 두 개씩이에요.", "Gomoku with falling-block pieces: four stones each, two of each colour."],
+      "origin": ["우리만의 게임이에요. 네 칸짜리 일곱 가지 모양에 두 색을 둘씩 칠하고, 두 플레이어가 함께 쓰는 대기열에 넣었어요.", "Our own game. The seven four-square shapes, coloured two and two, in a queue both players share."],
       "rules": [
-        ["Each turn you lay the next piece in the queue: one of the seven four-square shapes, holding two black and two white stones. Rotate or flip it as you like.", "Each turn you lay the next piece in the queue: one of the seven four-square shapes, holding two black and two white stones. Rotate or flip it as you like."],
-        ["Both players draw from the same queue, and the next three pieces are shown to both, as in a two-player falling-block match.", "Both players draw from the same queue, and the next three pieces are shown to both, as in a two-player falling-block match."],
-        ["Instead of a piece you may lay a single stone of your own colour to fill a gap. Each player has six singles for the whole game.", "Instead of a piece you may lay a single stone of your own colour to fill a gap. Each player has six singles for the whole game."],
-        ["Five in a row wins for its colour, whoever laid it. Both colours at once is a draw. If nothing fits and no singles remain, the turn passes; two passes in a row is a draw.", "Five in a row wins for its colour, whoever laid it. Both colours at once is a draw. If nothing fits and no singles remain, the turn passes; two passes in a row is a draw."]
+        ["차례마다 대기열의 다음 조각을 놓아요. 네 칸짜리 일곱 가지 모양 중 하나이고, 흑돌 2개와 백돌 2개가 들어 있어요. 마음대로 돌리거나 뒤집어도 돼요.", "Each turn you lay the next piece in the queue: one of the seven four-square shapes, holding two black and two white stones. Rotate or flip it as you like."],
+        ["두 플레이어가 같은 대기열에서 뽑고, 다음 세 조각은 양쪽에게 보여요. 2인 떨어지는 블록 대전처럼요.", "Both players draw from the same queue, and the next three pieces are shown to both, as in a two-player falling-block match."],
+        ["조각 대신, 빈틈을 메우려고 내 색 돌 하나를 놓을 수도 있어요. 한 대국에서 플레이어마다 낱개 돌이 6개예요.", "Instead of a piece you may lay a single stone of your own colour to fill a gap. Each player has six singles for the whole game."],
+        ["다섯 개가 한 줄로 이어지면, 누가 놓았든 그 색이 이겨요. 두 색이 동시에 완성되면 무승부예요. 들어갈 곳이 없고 낱개 돌도 남지 않았으면 차례가 넘어가고, 연달아 두 번 넘어가면 무승부예요.", "Five in a row wins for its colour, whoever laid it. Both colours at once is a draw. If nothing fits and no singles remain, the turn passes; two passes in a row is a draw."]
       ],
-      "board": ["15×15 by default; 19×19 gives the shapes room.", "15×15 by default; 19×19 gives the shapes room."],
-      "ask": "Awaiting translation."
+      "board": ["기본은 15×15이고, 19×19는 조각에 여유를 줘요.", "15×15 by default; 19×19 gives the shapes room."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "twistFive": {
-      "label": ["Twist Five", "Twist Five"],
-      "tagline": ["Place a stone, then turn one quarter of the board. Five wins.", "Place a stone, then turn one quarter of the board. Five wins."],
-      "origin": ["Our version of the quadrant-rotation game, on four 3×3 quadrants.", "Our version of the quadrant-rotation game, on four 3×3 quadrants."],
+      "label": ["트위스트 오목", "Twist Five"],
+      "tagline": ["돌을 놓은 다음, 판의 4분의 1을 돌리세요. 다섯 개를 이으면 이겨요.", "Place a stone, then turn one quarter of the board. Five wins."],
+      "origin": ["사분면 회전 게임의 우리 버전으로, 3×3 사분면 네 개로 해요.", "Our version of the quadrant-rotation game, on four 3×3 quadrants."],
       "rules": [
-        ["A move is two parts: place a stone anywhere, then turn any one of the four 3×3 quadrants a quarter, either way.", "A move is two parts: place a stone anywhere, then turn any one of the four 3×3 quadrants a quarter, either way."],
-        ["Five in a row, anywhere on the board and for either colour, ends the game after the turn. Five made by placing alone wins at once.", "Five in a row, anywhere on the board and for either colour, ends the game after the turn. Five made by placing alone wins at once."],
-        ["If the turn makes five for both colours, the game is a draw.", "If the turn makes five for both colours, the game is a draw."],
-        ["A full board with no five, after its last turn, is a draw.", "A full board with no five, after its last turn, is a draw."]
+        ["한 수는 두 부분이에요. 돌을 아무 곳에나 놓은 다음, 3×3 사분면 네 개 중 하나를 골라 어느 방향으로든 4분의 1바퀴 돌려요.", "A move is two parts: place a stone anywhere, then turn any one of the four 3×3 quadrants a quarter, either way."],
+        ["판 어디에서든 어느 색이든 다섯 개가 한 줄로 이어지면, 차례가 끝난 뒤 대국이 끝나요. 돌을 놓는 것만으로 만든 다섯 개는 바로 이겨요.", "Five in a row, anywhere on the board and for either colour, ends the game after the turn. Five made by placing alone wins at once."],
+        ["그 차례로 두 색 모두 다섯 개가 만들어지면 무승부예요.", "If the turn makes five for both colours, the game is a draw."],
+        ["마지막 차례까지 마친 뒤 다섯 개 없이 판이 가득 차면 무승부예요.", "A full board with no five, after its last turn, is a draw."]
       ],
-      "board": ["6×6, divided into four quadrants.", "6×6, divided into four quadrants."],
-      "ask": "Awaiting translation."
+      "board": ["6×6이고, 사분면 네 개로 나뉘어 있어요.", "6×6, divided into four quadrants."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "twistFour": {
-      "label": ["Twist Four", "Twist Four"],
-      "tagline": ["The small twist game: four 2×2 quadrants, four in a row.", "The small twist game: four 2×2 quadrants, four in a row."],
-      "origin": ["Our own smaller board for the rotation mechanic.", "Our own smaller board for the rotation mechanic."],
+      "label": ["트위스트 포", "Twist Four"],
+      "tagline": ["작은 트위스트 게임이에요. 2×2 사분면 네 개, 네 개를 한 줄로 이으세요.", "The small twist game: four 2×2 quadrants, four in a row."],
+      "origin": ["회전 방식을 위한 우리만의 더 작은 판이에요.", "Our own smaller board for the rotation mechanic."],
       "rules": [
-        ["Place a stone, then turn any one of the four 2×2 quadrants a quarter.", "Place a stone, then turn any one of the four 2×2 quadrants a quarter."],
-        ["Four in a row, anywhere and for either colour, wins after the turn.", "Four in a row, anywhere and for either colour, wins after the turn."],
-        ["Four for both at once is a draw, and so is a full board.", "Four for both at once is a draw, and so is a full board."]
+        ["돌을 놓은 다음, 2×2 사분면 네 개 중 하나를 골라 4분의 1바퀴 돌려요.", "Place a stone, then turn any one of the four 2×2 quadrants a quarter."],
+        ["판 어디에서든 어느 색이든 네 개가 한 줄로 이어지면, 차례가 끝난 뒤 이겨요.", "Four in a row, anywhere and for either colour, wins after the turn."],
+        ["두 색 모두 동시에 네 개가 만들어지면 무승부이고, 판이 가득 찬 경우도 무승부예요.", "Four for both at once is a draw, and so is a full board."]
       ],
-      "board": ["4×4. Fast and surprisingly sharp.", "4×4. Fast and surprisingly sharp."],
-      "ask": "Awaiting translation."
+      "board": ["4×4. 빠르고 뜻밖에 날카로워요.", "4×4. Fast and surprisingly sharp."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

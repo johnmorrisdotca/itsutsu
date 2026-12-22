@@ -3,17 +3,17 @@
     "copy": {
       "hachinosu": {
         "label": ["Hachinosu", "Hachinosu"],
-        "tagline": ["Make words from seven letters, always using the one in the middle.", "Make words from seven letters, always using the one in the middle."],
-        "inspiredBy": ["the seven-letter hive of words", "the seven-letter hive of words"],
-        "origin": ["Seven letters in a ring round one more is a word puzzle the newspapers made a habit of. 蜂の巣 means a beehive. The hives here are made by our own code from Kotoba, our open-source word lists, which are built from real dictionaries of each language.", "Seven letters in a ring round one more is a word puzzle the newspapers made a habit of. 蜂の巣 means a beehive. The hives here are made by our own code from Kotoba, our open-source word lists, which are built from real dictionaries of each language."],
+        "tagline": ["글자 일곱 개로 낱말을 만들되, 가운데 글자를 항상 사용하세요.", "Make words from seven letters, always using the one in the middle."],
+        "inspiredBy": ["일곱 글자 벌집 낱말 퍼즐", "the seven-letter hive of words"],
+        "origin": ["한가운데 글자 하나를 일곱 글자가 둘러싼 이 낱말 퍼즐은 신문에서 습관처럼 즐기던 퍼즐이에요. 蜂の巣는 벌집이라는 뜻이에요. 여기 나오는 벌집은 우리 코드가 오픈 소스 낱말 목록인 Kotoba로 만들어요. Kotoba는 언어별 실제 사전을 바탕으로 만들어졌어요.", "Seven letters in a ring round one more is a word puzzle the newspapers made a habit of. 蜂の巣 means a beehive. The hives here are made by our own code from Kotoba, our open-source word lists, which are built from real dictionaries of each language."],
         "rules": [
-          ["Make words of four letters or more from the seven in the hive. Every word must use the centre letter, and a letter can be used as often as you like.", "Make words of four letters or more from the seven in the hive. Every word must use the centre letter, and a letter can be used as often as you like."],
-          ["A four-letter word is worth 1 point. A longer one is worth a point for each of its letters.", "A four-letter word is worth 1 point. A longer one is worth a point for each of its letters."],
-          ["Reach the goal to finish the hive. The common words alone can always reach it, and any other word on the list counts too.", "Reach the goal to finish the hive. The common words alone can always reach it, and any other word on the list counts too."],
-          ["Today's puzzle is the same hive for everybody in each language. Any other is a new hive from its number.", "Today's puzzle is the same hive for everybody in each language. Any other is a new hive from its number."]
+          ["벌집의 일곱 글자로 네 글자 이상의 낱말을 만드세요. 모든 낱말에는 가운데 글자가 들어가야 하고, 글자는 몇 번이든 쓸 수 있어요.", "Make words of four letters or more from the seven in the hive. Every word must use the centre letter, and a letter can be used as often as you like."],
+          ["네 글자 낱말은 1점이에요. 더 긴 낱말은 글자 수만큼 점수를 받아요.", "A four-letter word is worth 1 point. A longer one is worth a point for each of its letters."],
+          ["목표에 도달하면 벌집이 끝나요. 흔한 낱말만으로도 항상 목표에 도달할 수 있고, 목록에 있는 다른 낱말도 모두 점수로 인정돼요.", "Reach the goal to finish the hive. The common words alone can always reach it, and any other word on the list counts too."],
+          ["오늘의 퍼즐은 언어마다 모든 사람이 같은 벌집이에요. 그 밖의 퍼즐은 번호에 따라 새로운 벌집이 나와요.", "Today's puzzle is the same hive for everybody in each language. Any other is a new hive from its number."]
         ],
-        "board": ["Choose English, French or German; accents and umlauts are left off. Easy asks for about a third of what the hive's common words are worth, medium nearly half, and hard three fifths.", "Choose English, French or German; accents and umlauts are left off. Easy asks for about a third of what the hive's common words are worth, medium nearly half, and hard three fifths."],
-        "ask": "Awaiting translation."
+        "board": ["영어, 프랑스어, 독일어 중에서 고르세요. 악센트와 움라우트는 빼요. 쉬움은 벌집의 흔한 낱말 점수 합의 약 3분의 1, 보통은 거의 절반, 어려움은 5분의 3을 목표로 해요.", "Choose English, French or German; accents and umlauts are left off. Easy asks for about a third of what the hive's common words are worth, medium nearly half, and hard three fifths."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       }
     }
   }

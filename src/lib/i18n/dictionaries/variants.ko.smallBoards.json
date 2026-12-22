@@ -1,93 +1,93 @@
 {
   "variants": {
     "nineMensMorris": {
-      "label": ["Nine Men's Morris", "Nine Men's Morris"],
-      "tagline": ["Lay nine men, then move them along the lines. Three in a line take one of your opponent's.", "Lay nine men, then move them along the lines. Three in a line take one of your opponent's."],
-      "origin": ["One of the oldest board games still played. Monks cut boards for it into the cloister seats of English cathedrals such as Norwich, Canterbury and Westminster Abbey, and Alfonso X's Book of Games described it in 1283.", "One of the oldest board games still played. Monks cut boards for it into the cloister seats of English cathedrals such as Norwich, Canterbury and Westminster Abbey, and Alfonso X's Book of Games described it in 1283."],
+      "label": ["나인 멘스 모리스", "Nine Men's Morris"],
+      "tagline": ["말 아홉 개를 놓은 다음, 선을 따라 움직이세요. 한 선에 세 개가 놓이면 상대의 말 하나를 가져와요.", "Lay nine men, then move them along the lines. Three in a line take one of your opponent's."],
+      "origin": ["지금도 하는 가장 오래된 보드게임 중 하나예요. 수도사들이 노리치, 캔터베리, 웨스트민스터 사원 같은 영국 대성당의 회랑 의자에 이 게임의 판을 새겼고, Alfonso X의 『게임의 서』(Book of Games)가 1283년에 이 게임을 설명했어요.", "One of the oldest board games still played. Monks cut boards for it into the cloister seats of English cathedrals such as Norwich, Canterbury and Westminster Abbey, and Alfonso X's Book of Games described it in 1283."],
       "rules": [
-        ["Each player has nine men. First they are laid, one a turn, on any empty point.", "Each player has nine men. First they are laid, one a turn, on any empty point."],
-        ["Three of your men along one drawn line make a mill. Making one lets you take a man of your opponent's off the board: any that is not in a mill, unless all of them are.", "Three of your men along one drawn line make a mill. Making one lets you take a man of your opponent's off the board: any that is not in a mill, unless all of them are."],
-        ["Once all nine are laid, a turn moves one of your men along a line to the empty point next to it. Pick a man, then the point it goes to.", "Once all nine are laid, a turn moves one of your men along a line to the empty point next to it. Pick a man, then the point it goes to."],
-        ["Down to three men, yours fly: a move can go to any empty point.", "Down to three men, yours fly: a move can go to any empty point."],
-        ["You win when your opponent is down to two men, or has no move to make. Fifty moves each with no man laid or taken is a draw, which is this site's count and not an old rule.", "You win when your opponent is down to two men, or has no move to make. Fifty moves each with no man laid or taken is a draw, which is this site's count and not an old rule."]
+        ["각 플레이어는 말이 아홉 개예요. 먼저 한 차례에 하나씩 아무 빈 점에 놓아요.", "Each player has nine men. First they are laid, one a turn, on any empty point."],
+        ["그려진 한 선 위에 내 말 세 개가 놓이면 밀이 돼요. 밀을 만들면 상대의 말 하나를 판에서 가져올 수 있어요. 밀에 속하지 않은 말이면 아무거나 되고, 전부 밀에 속해 있으면 그중 아무거나 돼요.", "Three of your men along one drawn line make a mill. Making one lets you take a man of your opponent's off the board: any that is not in a mill, unless all of them are."],
+        ["아홉 개를 모두 놓은 뒤에는, 한 차례에 말 하나를 선을 따라 옆의 빈 점으로 옮겨요. 말을 고른 다음, 갈 점을 고르세요.", "Once all nine are laid, a turn moves one of your men along a line to the empty point next to it. Pick a man, then the point it goes to."],
+        ["말이 세 개만 남으면 내 말은 날아다녀요. 아무 빈 점으로나 옮길 수 있어요.", "Down to three men, yours fly: a move can go to any empty point."],
+        ["상대의 말이 두 개로 줄거나 둘 수 있는 수가 없으면 이겨요. 말을 놓거나 잡는 일 없이 양쪽이 각각 50수씩 지나면 무승부예요. 이 횟수는 이 사이트의 기준이고, 옛 규칙에는 없어요.", "You win when your opponent is down to two men, or has no move to make. Fifty moves each with no man laid or taken is a draw, which is this site's count and not an old rule."]
       ],
-      "board": ["A corner has two neighbours and the middle of the middle square's side has four. Lay where you will still have room to move.", "A corner has two neighbours and the middle of the middle square's side has four. Lay where you will still have room to move."],
-      "ask": "Awaiting translation."
+      "board": ["모서리는 이웃이 둘이고, 가운데 정사각형 변의 한가운데는 이웃이 넷이에요. 움직일 여유가 남아 있는 곳에 놓으세요.", "A corner has two neighbours and the middle of the middle square's side has four. Lay where you will still have room to move."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "tictactoe": {
-      "label": ["Tic-tac-toe", "Tic-tac-toe"],
-      "tagline": ["Three in a row on a 3×3 board.", "Three in a row on a 3×3 board."],
-      "origin": ["The one everybody knows.", "The one everybody knows."],
+      "label": ["틱택토", "Tic-tac-toe"],
+      "tagline": ["3×3 판에서 세 개를 한 줄로 이으세요.", "Three in a row on a 3×3 board."],
+      "origin": ["누구나 아는 바로 그 게임이에요.", "The one everybody knows."],
       "rules": [
-        ["Players take turns placing one stone.", "Players take turns placing one stone."],
-        ["Three in a row, in any direction, wins.", "Three in a row, in any direction, wins."],
-        ["With sound play it is always a draw, which is the whole lesson of the game.", "With sound play it is always a draw, which is the whole lesson of the game."]
+        ["플레이어는 차례대로 돌을 하나씩 놓아요.", "Players take turns placing one stone."],
+        ["어느 방향이든 세 개가 한 줄로 이어지면 이겨요.", "Three in a row, in any direction, wins."],
+        ["제대로 두면 언제나 무승부예요. 그것이 이 게임이 가르쳐 주는 전부예요.", "With sound play it is always a draw, which is the whole lesson of the game."]
       ],
       "board": ["3×3.", "3×3."],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wildTicTacToe": {
-      "label": ["Wild Tic-tac-toe", "Wild Tic-tac-toe"],
-      "tagline": ["Place either mark. Three in a row of either wins for whoever makes it.", "Place either mark. Three in a row of either wins for whoever makes it."],
-      "origin": ["The traditional wild form of tic-tac-toe.", "The traditional wild form of tic-tac-toe."],
+      "label": ["와일드 틱택토", "Wild Tic-tac-toe"],
+      "tagline": ["어느 표시든 놓을 수 있어요. 어느 쪽이든 세 개가 한 줄로 이어지면, 그것을 만든 사람이 이겨요.", "Place either mark. Three in a row of either wins for whoever makes it."],
+      "origin": ["틱택토의 전통적인 와일드 형식이에요.", "The traditional wild form of tic-tac-toe."],
       "rules": [
-        ["Each turn you place one stone of either colour.", "Each turn you place one stone of either colour."],
-        ["Whoever completes three in a row, of either colour, wins.", "Whoever completes three in a row, of either colour, wins."],
-        ["A full board with no three is a draw.", "A full board with no three is a draw."]
+        ["차례마다 어느 색이든 돌 하나를 놓아요.", "Each turn you place one stone of either colour."],
+        ["어느 색이든 세 개가 한 줄로 이어지게 만든 사람이 이겨요.", "Whoever completes three in a row, of either colour, wins."],
+        ["세 개 없이 판이 가득 차면 무승부예요.", "A full board with no three is a draw."]
       ],
       "board": ["3×3.", "3×3."],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "notakto": {
-      "label": ["Notakto", "Notakto"],
-      "tagline": ["Only black stones. Whoever makes three in a row loses.", "Only black stones. Whoever makes three in a row loses."],
-      "origin": ["The traditional all-X misère form of tic-tac-toe, on one board.", "The traditional all-X misère form of tic-tac-toe, on one board."],
+      "label": ["노타크토", "Notakto"],
+      "tagline": ["흑돌만 있어요. 세 개를 한 줄로 만든 사람이 져요.", "Only black stones. Whoever makes three in a row loses."],
+      "origin": ["틱택토의 전통적인 모두 X 미제르 형식으로, 판 하나에서 해요.", "The traditional all-X misère form of tic-tac-toe, on one board."],
       "rules": [
-        ["Every stone is black, whoever places it.", "Every stone is black, whoever places it."],
-        ["A player who completes three in a row loses.", "A player who completes three in a row loses."],
-        ["The full game is played across several boards at once; this is the single-board form.", "The full game is played across several boards at once; this is the single-board form."]
+        ["누가 놓든 모든 돌은 검은색이에요.", "Every stone is black, whoever places it."],
+        ["세 개를 한 줄로 완성한 플레이어가 져요.", "A player who completes three in a row loses."],
+        ["정식 게임은 여러 판에서 동시에 하고, 이것은 판 하나로 하는 형식이에요.", "The full game is played across several boards at once; this is the single-board form."]
       ],
       "board": ["3×3.", "3×3."],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "trapThree": {
-      "label": ["Trap Three", "Trap Three"],
-      "tagline": ["Four in a row wins. Three in a row loses.", "Four in a row wins. Three in a row loses."],
-      "origin": ["Our version of the four-wins-three-loses game on a square board.", "Our version of the four-wins-three-loses game on a square board."],
+      "label": ["트랩 쓰리", "Trap Three"],
+      "tagline": ["네 개를 한 줄로 이으면 이기고, 세 개를 한 줄로 이으면 져요.", "Four in a row wins. Three in a row loses."],
+      "origin": ["정사각형 판에서 하는, 넷이면 이기고 셋이면 지는 게임의 우리 버전이에요.", "Our version of the four-wins-three-loses game on a square board."],
       "rules": [
-        ["Players take turns placing one stone. Either colour may open.", "Players take turns placing one stone. Either colour may open."],
-        ["Four in a row, in any direction, wins.", "Four in a row, in any direction, wins."],
-        ["Making exactly three of your own in a row loses on the spot, unless the same stone makes four.", "Making exactly three of your own in a row loses on the spot, unless the same stone makes four."],
-        ["The board is small, so every stone narrows what you can safely play next.", "The board is small, so every stone narrows what you can safely play next."]
+        ["플레이어는 차례대로 돌을 하나씩 놓아요. 어느 색이든 먼저 시작할 수 있어요.", "Players take turns placing one stone. Either colour may open."],
+        ["어느 방향이든 네 개가 한 줄로 이어지면 이겨요.", "Four in a row, in any direction, wins."],
+        ["자기 돌을 정확히 세 개 한 줄로 만들면 그 자리에서 져요. 같은 돌로 네 개가 만들어지면 지지 않아요.", "Making exactly three of your own in a row loses on the spot, unless the same stone makes four."],
+        ["판이 작아서, 돌을 놓을 때마다 다음에 안전하게 둘 수 있는 곳이 줄어들어요.", "The board is small, so every stone narrows what you can safely play next."]
       ],
       "board": ["5×5.", "5×5."],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "squareFour": {
-      "label": ["Square Four", "Square Four"],
-      "tagline": ["Four pieces each. Line them up, or make a square.", "Four pieces each. Line them up, or make a square."],
-      "origin": ["Our version of the place-then-slide game with a square as a second way to win.", "Our version of the place-then-slide game with a square as a second way to win."],
+      "label": ["스퀘어 포", "Square Four"],
+      "tagline": ["각자 말 네 개. 한 줄로 이으거나, 정사각형을 만드세요.", "Four pieces each. Line them up, or make a square."],
+      "origin": ["놓은 다음 이동하는 게임에, 정사각형이라는 두 번째 승리 방법을 더한 우리 버전이에요.", "Our version of the place-then-slide game with a square as a second way to win."],
       "rules": [
-        ["Each player has four pieces. First they are placed, one a turn; then a turn moves one of your pieces one step to an adjacent empty point, in any direction.", "Each player has four pieces. First they are placed, one a turn; then a turn moves one of your pieces one step to an adjacent empty point, in any direction."],
-        ["Four in a row, in any direction, wins. So does four of your pieces in a 2×2 square.", "Four in a row, in any direction, wins. So does four of your pieces in a 2×2 square."],
-        ["Both ways to win count during the placing phase as well.", "Both ways to win count during the placing phase as well."],
-        ["Pick a piece to move, then the point it goes to.", "Pick a piece to move, then the point it goes to."]
+        ["각 플레이어는 말이 네 개예요. 먼저 한 차례에 하나씩 놓고, 그다음에는 한 차례에 내 말 하나를 어느 방향으로든 이웃한 빈 점으로 한 칸 옮겨요.", "Each player has four pieces. First they are placed, one a turn; then a turn moves one of your pieces one step to an adjacent empty point, in any direction."],
+        ["어느 방향이든 네 개가 한 줄로 이어지면 이겨요. 내 말 네 개가 2×2 정사각형을 이루어도 이겨요.", "Four in a row, in any direction, wins. So does four of your pieces in a 2×2 square."],
+        ["두 가지 승리 방법 모두 말을 놓는 단계에서도 인정돼요.", "Both ways to win count during the placing phase as well."],
+        ["옮길 말을 고른 다음, 갈 점을 고르세요.", "Pick a piece to move, then the point it goes to."]
       ],
       "board": ["5×5.", "5×5."],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "makerBreaker": {
-      "label": ["Maker and Breaker", "Maker and Breaker"],
-      "tagline": ["Both players place either colour. One wants a five, the other wants none.", "Both players place either colour. One wants a five, the other wants none."],
-      "origin": ["Our name for the classic order-versus-chaos game published in 1981, which mathematicians call a maker-breaker game.", "Our name for the classic order-versus-chaos game published in 1981, which mathematicians call a maker-breaker game."],
+      "label": ["메이커와 브레이커", "Maker and Breaker"],
+      "tagline": ["두 플레이어 모두 어느 색이든 놓아요. 한 사람은 다섯 개를 원하고, 다른 사람은 하나도 원하지 않아요.", "Both players place either colour. One wants a five, the other wants none."],
+      "origin": ["1981년에 발표된 고전 질서 대 혼돈 게임을 우리가 부르는 이름이에요. 수학자들은 이것을 메이커-브레이커 게임이라고 불러요.", "Our name for the classic order-versus-chaos game published in 1981, which mathematicians call a maker-breaker game."],
       "rules": [
-        ["The first player is the Maker and wants five in a row of either colour, anywhere. The second is the Breaker and wants the board to fill with no five.", "The first player is the Maker and wants five in a row of either colour, anywhere. The second is the Breaker and wants the board to fill with no five."],
-        ["Each turn you place one stone of whichever colour you like.", "Each turn you place one stone of whichever colour you like."],
-        ["A five of either colour, whoever placed the last stone of it, is a win for the Maker.", "A five of either colour, whoever placed the last stone of it, is a win for the Maker."],
-        ["A full board with no five is a win for the Breaker.", "A full board with no five is a win for the Breaker."]
+        ["선수가 메이커로, 판 어디에서든 어느 색이든 다섯 개가 한 줄로 이어지길 원해요. 후수는 브레이커로, 다섯 개 없이 판이 가득 차길 원해요.", "The first player is the Maker and wants five in a row of either colour, anywhere. The second is the Breaker and wants the board to fill with no five."],
+        ["차례마다 원하는 색의 돌 하나를 놓아요.", "Each turn you place one stone of whichever colour you like."],
+        ["어느 색이든 다섯 개가 이어지면, 그 마지막 돌을 누가 놓았든 메이커의 승리예요.", "A five of either colour, whoever placed the last stone of it, is a win for the Maker."],
+        ["다섯 개 없이 판이 가득 차면 브레이커의 승리예요.", "A full board with no five is a win for the Breaker."]
       ],
       "board": ["6×6.", "6×6."],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

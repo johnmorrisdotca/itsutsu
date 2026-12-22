@@ -1,19 +1,19 @@
 {
   "phrases": {
-    "headstart.stonesDescription": { "text": "Stones set on the star points before the first move. The other colour then moves first, and komi is half a point.", "back": "Stones set on the star points before the first move. The other colour then moves first, and komi is half a point.", "ask": "Awaiting translation." },
-    "headstart.cornersDescription": { "text": "Discs of this colour on the corners before the first move, which nothing can ever turn.", "back": "Discs of this colour on the corners before the first move, which nothing can ever turn.", "ask": "Awaiting translation." },
-    "headstart.menDescription": { "text": "Men taken off the other side's back row before the first move: odds of a man, as the clubs gave them.", "back": "Men taken off the other side's back row before the first move: odds of a man, as the clubs gave them.", "ask": "Awaiting translation." },
-    "headstart.fromGo": { "text": "Go", "back": "Go", "ask": "Awaiting translation." },
-    "headstart.fromOthello": { "text": "Othello", "back": "Othello", "ask": "Awaiting translation." },
-    "headstart.fromDraughts": { "text": "Draughts", "back": "Draughts", "ask": "Awaiting translation." },
-    "headstart.stones.one": { "text": "1 handicap stone", "back": "1 handicap stone", "ask": "Awaiting translation." },
-    "headstart.stones.other": { "text": "{count} handicap stones", "back": "{count} handicap stones", "ask": "Awaiting translation." },
-    "headstart.corners.one": { "text": "1 corner", "back": "1 corner", "ask": "Awaiting translation." },
-    "headstart.corners.other": { "text": "{count} corners", "back": "{count} corners", "ask": "Awaiting translation." },
-    "headstart.men.one": { "text": "a man off the other side", "back": "a man off the other side", "ask": "Awaiting translation." },
-    "headstart.men.other": { "text": "{count} men off the other side", "back": "{count} men off the other side", "ask": "Awaiting translation." },
-    "headstart.freeTurn.one": { "text": "1 free turn", "back": "1 free turn", "ask": "Awaiting translation." },
-    "headstart.freeTurn.other": { "text": "{count} free turns", "back": "{count} free turns", "ask": "Awaiting translation." },
-    "headstart.described": { "text": "{colour} head start: {parts}", "back": "{colour} head start: {parts}", "ask": "Awaiting translation." }
+    "headstart.stonesDescription": { "text": "첫 수 전에 화점에 놓는 돌이에요. 그다음 다른 색이 먼저 두고, 덤은 0.5점이에요.", "back": "Stones set on the star points before the first move. The other colour then moves first, and komi is half a point.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "headstart.cornersDescription": { "text": "첫 수 전에 모서리에 놓는 이 색의 돌이에요. 어떤 것도 이 돌을 뒤집을 수 없어요.", "back": "Discs of this colour on the corners before the first move, which nothing can ever turn.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "headstart.menDescription": { "text": "첫 수 전에 상대편 맨 뒤 행에서 치우는 말이에요. 클럽에서 하던 것처럼 말 하나를 접어 주는 핸디캡이에요.", "back": "Men taken off the other side's back row before the first move: odds of a man, as the clubs gave them.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "headstart.fromGo": { "text": "바둑", "back": "Go", "review": { "by": "agent", "on": "2026-12-15" } },
+    "headstart.fromOthello": { "text": "오델로", "back": "Othello", "review": { "by": "agent", "on": "2026-12-15" } },
+    "headstart.fromDraughts": { "text": "체커", "back": "Draughts", "review": { "by": "agent", "on": "2026-12-15" } },
+    "headstart.stones.one": { "text": "접바둑 돌 1개", "back": "1 handicap stone", "review": { "by": "agent", "on": "2026-12-15" } },
+    "headstart.stones.other": { "text": "접바둑 돌 {count}개", "back": "{count} handicap stones", "review": { "by": "agent", "on": "2026-12-15" } },
+    "headstart.corners.one": { "text": "모서리 1개", "back": "1 corner", "review": { "by": "agent", "on": "2026-12-15" } },
+    "headstart.corners.other": { "text": "모서리 {count}개", "back": "{count} corners", "review": { "by": "agent", "on": "2026-12-15" } },
+    "headstart.men.one": { "text": "상대편 말 1개 제거", "back": "a man off the other side", "review": { "by": "agent", "on": "2026-12-15" } },
+    "headstart.men.other": { "text": "상대편 말 {count}개 제거", "back": "{count} men off the other side", "review": { "by": "agent", "on": "2026-12-15" } },
+    "headstart.freeTurn.one": { "text": "자유 차례 1번", "back": "1 free turn", "review": { "by": "agent", "on": "2026-12-15" } },
+    "headstart.freeTurn.other": { "text": "자유 차례 {count}번", "back": "{count} free turns", "review": { "by": "agent", "on": "2026-12-15" } },
+    "headstart.described": { "text": "{colour} 선행 이점: {parts}", "back": "{colour} head start: {parts}", "review": { "by": "agent", "on": "2026-12-15" } }
   }
 }

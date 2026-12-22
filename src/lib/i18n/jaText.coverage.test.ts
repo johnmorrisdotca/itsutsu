@@ -52,7 +52,7 @@ const ROOT = resolve(__dirname, "../../..");
 const TEXT_FILE = "src/lib/i18n/jaText.generated.json.br";
 
 // Remove a language once its drafts have been translated and reviewed.
-const NOT_YET_TRANSLATED: readonly DraftLocale[] = ["zh-Hans", "zh-Hant", "ko"];
+const NOT_YET_TRANSLATED: readonly DraftLocale[] = ["zh-Hans", "zh-Hant"];
 
 // Functions may need different case branches in each language (for example, one box or two boxes).
 function missingCopy(reference: unknown, actual: unknown, path = "copy"): string[] {

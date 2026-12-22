@@ -3,17 +3,17 @@
     "copy": {
       "kuniate": {
         "label": ["Kuniate", "Kuniate"],
-        "tagline": ["Name the hidden country from its outline, its flag or its capital, in six guesses.", "Name the hidden country from its outline, its flag or its capital, in six guesses."],
-        "inspiredBy": ["the guess-the-country puzzle of the day", "the guess-the-country puzzle of the day"],
-        "origin": ["Telling a country by its shape is as old as the school atlas, and a puzzle of the day has lately made it a habit. 国当て means guessing the country. The outlines here are drawn from Natural Earth, a public-domain atlas, and the flags and capitals come from our own open-source packages, Chizu, Hata and Kuni.", "Telling a country by its shape is as old as the school atlas, and a puzzle of the day has lately made it a habit. 国当て means guessing the country. The outlines here are drawn from Natural Earth, a public-domain atlas, and the flags and capitals come from our own open-source packages, Chizu, Hata and Kuni."],
+        "tagline": ["윤곽, 국기, 수도를 보고 숨은 나라를 여섯 번 안에 맞혀 보세요.", "Name the hidden country from its outline, its flag or its capital, in six guesses."],
+        "inspiredBy": ["매일 나오는 나라 맞히기 퍼즐", "the guess-the-country puzzle of the day"],
+        "origin": ["모양을 보고 나라를 알아맞히는 것은 학교 지도책만큼이나 오래된 놀이인데, 요즘엔 매일 나오는 퍼즐 덕분에 하나의 습관이 되었어요. 国当て는 나라 맞히기라는 뜻이에요. 여기 나오는 윤곽은 퍼블릭 도메인 지도인 Natural Earth에서 가져왔고, 국기와 수도는 우리의 오픈 소스 패키지인 Chizu, Hata, Kuni에서 가져왔어요.", "Telling a country by its shape is as old as the school atlas, and a puzzle of the day has lately made it a habit. 国当て means guessing the country. The outlines here are drawn from Natural Earth, a public-domain atlas, and the flags and capitals come from our own open-source packages, Chizu, Hata and Kuni."],
         "rules": [
-          ["A country is hidden. You are shown its outline, its flag or the name of its capital, whichever you chose.", "A country is hidden. You are shown its outline, its flag or the name of its capital, whichever you chose."],
-          ["You have six guesses. Start typing a name and choose it from the list: every country and territory is on it, in the language you read.", "You have six guesses. Start typing a name and choose it from the list: every country and territory is on it, in the language you read."],
-          ["After a wrong guess you are told how far that place is from the answer and which way to go from it.", "After a wrong guess you are told how far that place is from the answer and which way to go from it."],
-          ["Today's puzzle is the same for everybody, a different country for each way of asking. Any other is a new country from its number.", "Today's puzzle is the same for everybody, a different country for each way of asking. Any other is a new country from its number."]
+          ["나라 하나가 숨어 있어요. 고른 방식에 따라 그 나라의 윤곽, 국기, 또는 수도 이름이 보여요.", "A country is hidden. You are shown its outline, its flag or the name of its capital, whichever you chose."],
+          ["기회는 여섯 번이에요. 이름을 입력하기 시작해서 목록에서 고르세요. 모든 나라와 영토가 목록에 있고, 읽는 언어로 표시돼요.", "You have six guesses. Start typing a name and choose it from the list: every country and territory is on it, in the language you read."],
+          ["틀리게 고르면 그 장소가 정답에서 얼마나 떨어져 있는지, 그곳에서 어느 방향으로 가야 하는지 알려 줘요.", "After a wrong guess you are told how far that place is from the answer and which way to go from it."],
+          ["오늘의 퍼즐은 모든 사람이 같고, 묻는 방식마다 다른 나라가 나와요. 그 밖의 퍼즐은 번호에 따라 새로운 나라가 나와요.", "Today's puzzle is the same for everybody, a different country for each way of asking. Any other is a new country from its number."]
         ],
-        "board": ["Outline shows the country's shape and nothing else. Flag shows its flag. Capital names its capital city. Easy asks for the best-known countries, medium for more, and hard for any of the world's 195.", "Outline shows the country's shape and nothing else. Flag shows its flag. Capital names its capital city. Easy asks for the best-known countries, medium for more, and hard for any of the world's 195."],
-        "ask": "Awaiting translation."
+        "board": ["윤곽은 나라의 모양만 보여 주고, 국기는 국기를, 수도는 수도 이름을 보여 줘요. 쉬움은 가장 잘 알려진 나라들, 보통은 더 많은 나라, 어려움은 세계의 195개국 모두에서 나와요.", "Outline shows the country's shape and nothing else. Flag shows its flag. Capital names its capital city. Easy asks for the best-known countries, medium for more, and hard for any of the world's 195."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       }
     }
   }

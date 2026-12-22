@@ -1,7 +1,7 @@
 {
   "phrases": {
-    "handicapoffer.already": { "text": "Already a rule of {game} for {colour}.", "back": "Already a rule of {game} for {colour}.", "ask": "Awaiting translation." },
-    "handicapoffer.twoStones": { "text": "Only in a game that places two stones a turn.", "back": "Only in a game that places two stones a turn.", "ask": "Awaiting translation." },
-    "handicapoffer.captures": { "text": "Only in a game with captures.", "back": "Only in a game with captures.", "ask": "Awaiting translation." }
+    "handicapoffer.already": { "text": "{game}에서 이미 {colour}에게 적용되는 규칙이에요.", "back": "Already a rule of {game} for {colour}.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "handicapoffer.twoStones": { "text": "한 차례에 돌 두 개를 놓는 게임에서만 가능해요.", "back": "Only in a game that places two stones a turn.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "handicapoffer.captures": { "text": "잡기가 있는 게임에서만 가능해요.", "back": "Only in a game with captures.", "review": { "by": "agent", "on": "2026-12-15" } }
   }
 }

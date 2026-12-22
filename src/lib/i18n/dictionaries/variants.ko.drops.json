@@ -1,103 +1,103 @@
 {
   "variants": {
     "dropFour": {
-      "label": ["Drop Four", "Drop Four"],
-      "tagline": ["Stones fall to the bottom of their column. Four in a row wins.", "Stones fall to the bottom of their column. Four in a row wins."],
-      "origin": ["Our version of the upright four-in-a-row game, with a magnet under the board instead of a frame.", "Our version of the upright four-in-a-row game, with a magnet under the board instead of a frame."],
+      "label": ["드롭 포", "Drop Four"],
+      "tagline": ["돌은 자기 열의 맨 아래로 떨어져요. 네 개를 한 줄로 이으면 이겨요.", "Stones fall to the bottom of their column. Four in a row wins."],
+      "origin": ["세워 놓고 하는 네 줄 잇기 게임의 우리 버전으로, 틀 대신 판 밑에 자석이 있어요.", "Our version of the upright four-in-a-row game, with a magnet under the board instead of a frame."],
       "rules": [
-        ["Play anywhere in a column and the stone slides to the lowest empty point in it, as if the board were upright and the stones magnetic.", "Play anywhere in a column and the stone slides to the lowest empty point in it, as if the board were upright and the stones magnetic."],
-        ["Four in a row, in any direction, wins.", "Four in a row, in any direction, wins."],
-        ["A full board with no four is a draw.", "A full board with no four is a draw."],
-        ["Either colour may open.", "Either colour may open."]
+        ["열의 어디에 놓든 돌은 그 열에서 가장 아래의 빈 점으로 미끄러져요. 판이 세워져 있고 돌이 자석인 것처럼요.", "Play anywhere in a column and the stone slides to the lowest empty point in it, as if the board were upright and the stones magnetic."],
+        ["어느 방향이든 네 개가 한 줄로 이어지면 이겨요.", "Four in a row, in any direction, wins."],
+        ["네 개 없이 판이 가득 차면 무승부예요.", "A full board with no four is a draw."],
+        ["어느 색이든 먼저 시작할 수 있어요.", "Either colour may open."]
       ],
-      "board": ["7×7 is the classic feel. 9×9 gives a longer game.", "7×7 is the classic feel. 9×9 gives a longer game."],
-      "ask": "Awaiting translation."
+      "board": ["7×7이 전통적인 느낌이에요. 9×9는 더 긴 게임이 돼요.", "7×7 is the classic feel. 9×9 gives a longer game."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "ringDrop": {
-      "label": ["Ring Drop", "Ring Drop"],
-      "tagline": ["Drop Four on a cylinder: the left and right edges join.", "Drop Four on a cylinder: the left and right edges join."],
-      "origin": ["Our version of the cylindrical four-in-a-row variant.", "Our version of the cylindrical four-in-a-row variant."],
+      "label": ["링 드롭", "Ring Drop"],
+      "tagline": ["원통에서 하는 드롭 포예요. 왼쪽과 오른쪽 가장자리가 이어져요.", "Drop Four on a cylinder: the left and right edges join."],
+      "origin": ["원통형 네 줄 잇기 변형의 우리 버전이에요.", "Our version of the cylindrical four-in-a-row variant."],
       "rules": [
-        ["Stones fall to the bottom of their column, as in Drop Four.", "Stones fall to the bottom of their column, as in Drop Four."],
-        ["The left edge joins the right, so a line may run off one side and continue on the other.", "The left edge joins the right, so a line may run off one side and continue on the other."],
-        ["Four in a row wins.", "Four in a row wins."]
+        ["드롭 포처럼 돌은 자기 열의 맨 아래로 떨어져요.", "Stones fall to the bottom of their column, as in Drop Four."],
+        ["왼쪽 가장자리가 오른쪽과 이어져 있어서, 줄이 한쪽 끝을 넘어 반대쪽에서 이어질 수 있어요.", "The left edge joins the right, so a line may run off one side and continue on the other."],
+        ["네 개를 한 줄로 이으면 이겨요.", "Four in a row wins."]
       ],
-      "board": ["7×7 or 9×9.", "7×7 or 9×9."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 또는 9×9.", "7×7 or 9×9."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "holeDrop": {
-      "label": ["Hole Drop", "Hole Drop"],
-      "tagline": ["One square is dead: nothing can land on it or count through it.", "One square is dead: nothing can land on it or count through it."],
-      "origin": ["Our version of the dead-square four-in-a-row variant.", "Our version of the dead-square four-in-a-row variant."],
+      "label": ["홀 드롭", "Hole Drop"],
+      "tagline": ["한 칸은 죽은 칸이에요. 아무것도 그 위에 놓일 수 없고, 그 칸을 지나서 세어지지도 않아요.", "One square is dead: nothing can land on it or count through it."],
+      "origin": ["죽은 칸이 있는 네 줄 잇기 변형의 우리 버전이에요.", "Our version of the dead-square four-in-a-row variant."],
       "rules": [
-        ["Stones fall to the bottom of their column.", "Stones fall to the bottom of their column."],
-        ["One square, chosen at random when the game starts, is a hole. Nothing can rest on it, a falling stone drops past it, and no line runs through it.", "One square, chosen at random when the game starts, is a hole. Nothing can rest on it, a falling stone drops past it, and no line runs through it."],
-        ["Four in a row wins.", "Four in a row wins."]
+        ["돌은 자기 열의 맨 아래로 떨어져요.", "Stones fall to the bottom of their column."],
+        ["게임을 시작할 때 무작위로 고른 칸 하나가 구멍이에요. 그 위에는 아무것도 머물 수 없고, 떨어지는 돌은 그 칸을 지나쳐 내려가고, 어떤 줄도 그 칸을 지나가지 않아요.", "One square, chosen at random when the game starts, is a hole. Nothing can rest on it, a falling stone drops past it, and no line runs through it."],
+        ["네 개를 한 줄로 이으면 이겨요.", "Four in a row wins."]
       ],
-      "board": ["7×7 or 9×9. The hole is never on the bottom row.", "7×7 or 9×9. The hole is never on the bottom row."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 또는 9×9. 구멍은 맨 아래 행에 있지 않아요.", "7×7 or 9×9. The hole is never on the bottom row."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "hotDrop": {
-      "label": ["Hot Drop", "Hot Drop"],
-      "tagline": ["A hotspot counts as either colour, and a hole counts as nothing.", "A hotspot counts as either colour, and a hole counts as nothing."],
-      "origin": ["Our version of the double-trouble four-in-a-row variant.", "Our version of the double-trouble four-in-a-row variant."],
+      "label": ["핫 드롭", "Hot Drop"],
+      "tagline": ["핫스팟은 어느 색으로든 세어지고, 구멍은 아무것으로도 세어지지 않아요.", "A hotspot counts as either colour, and a hole counts as nothing."],
+      "origin": ["이중 골칫거리 네 줄 잇기 변형의 우리 버전이에요.", "Our version of the double-trouble four-in-a-row variant."],
       "rules": [
-        ["Stones fall to the bottom of their column.", "Stones fall to the bottom of their column."],
-        ["One random square is a hotspot: it is a stone of whichever colour is counting, so it can be part of your line or your opponent's.", "One random square is a hotspot: it is a stone of whichever colour is counting, so it can be part of your line or your opponent's."],
-        ["One random square is a hole that nothing can land on.", "One random square is a hole that nothing can land on."],
-        ["Four in a row wins, the hotspot counting. A stone only ever counts for its own colour, so one dropped into the gap of your opponent's line blocks it.", "Four in a row wins, the hotspot counting. A stone only ever counts for its own colour, so one dropped into the gap of your opponent's line blocks it."]
+        ["돌은 자기 열의 맨 아래로 떨어져요.", "Stones fall to the bottom of their column."],
+        ["무작위 칸 하나가 핫스팟이에요. 세는 쪽 색의 돌이 되기 때문에, 내 줄의 일부도 상대 줄의 일부도 될 수 있어요.", "One random square is a hotspot: it is a stone of whichever colour is counting, so it can be part of your line or your opponent's."],
+        ["무작위 칸 하나는 아무것도 놓일 수 없는 구멍이에요.", "One random square is a hole that nothing can land on."],
+        ["핫스팟을 포함해 네 개를 한 줄로 이으면 이겨요. 돌은 언제나 자기 색으로만 세어지므로, 상대 줄의 빈틈에 떨어뜨린 돌은 그 줄을 막아요.", "Four in a row wins, the hotspot counting. A stone only ever counts for its own colour, so one dropped into the gap of your opponent's line blocks it."]
       ],
-      "board": ["7×7 or 9×9.", "7×7 or 9×9."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 또는 9×9.", "7×7 or 9×9."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "clearDrop": {
-      "label": ["Clear Drop", "Clear Drop"],
-      "tagline": ["A full bottom row vanishes and everything drops a row.", "A full bottom row vanishes and everything drops a row."],
-      "origin": ["Our version of the row-clearing four-in-a-row variant, borrowing the falling-block game's rule.", "Our version of the row-clearing four-in-a-row variant, borrowing the falling-block game's rule."],
+      "label": ["클리어 드롭", "Clear Drop"],
+      "tagline": ["맨 아래 행이 가득 차면 사라지고 모든 것이 한 행씩 내려와요.", "A full bottom row vanishes and everything drops a row."],
+      "origin": ["떨어지는 블록 게임의 규칙을 빌려 온, 행을 지우는 네 줄 잇기 변형의 우리 버전이에요.", "Our version of the row-clearing four-in-a-row variant, borrowing the falling-block game's rule."],
       "rules": [
-        ["Stones fall to the bottom of their column.", "Stones fall to the bottom of their column."],
-        ["When the bottom row fills, it disappears and every stone above it drops one row. The game goes on.", "When the bottom row fills, it disappears and every stone above it drops one row. The game goes on."],
-        ["Four in a row wins, and a four made by the stone that fills the row wins before the row clears.", "Four in a row wins, and a four made by the stone that fills the row wins before the row clears."]
+        ["돌은 자기 열의 맨 아래로 떨어져요.", "Stones fall to the bottom of their column."],
+        ["맨 아래 행이 가득 차면 그 행이 사라지고 그 위의 모든 돌이 한 행씩 내려와요. 게임은 계속돼요.", "When the bottom row fills, it disappears and every stone above it drops one row. The game goes on."],
+        ["네 개를 한 줄로 이으면 이기고, 행을 채우는 돌로 네 개가 만들어지면 행이 지워지기 전에 이겨요.", "Four in a row wins, and a four made by the stone that fills the row wins before the row clears."]
       ],
-      "board": ["7×7 or 9×9.", "7×7 or 9×9."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 또는 9×9.", "7×7 or 9×9."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "giveawayDrop": {
-      "label": ["Giveaway Drop", "Giveaway Drop"],
-      "tagline": ["Making four loses. Force your opponent into it.", "Making four loses. Force your opponent into it."],
-      "origin": ["Our version of the giveaway four-in-a-row variant.", "Our version of the giveaway four-in-a-row variant."],
+      "label": ["기브어웨이 드롭", "Giveaway Drop"],
+      "tagline": ["네 개를 만들면 져요. 상대가 그렇게 되도록 몰아가세요.", "Making four loses. Force your opponent into it."],
+      "origin": ["기브어웨이 네 줄 잇기 변형의 우리 버전이에요.", "Our version of the giveaway four-in-a-row variant."],
       "rules": [
-        ["Stones fall to the bottom of their column.", "Stones fall to the bottom of their column."],
-        ["A player who makes four in a row loses.", "A player who makes four in a row loses."],
-        ["You may not play directly on top of your opponent's last stone while any other column has room.", "You may not play directly on top of your opponent's last stone while any other column has room."],
-        ["If the board fills with no four, the player who opened wins.", "If the board fills with no four, the player who opened wins."]
+        ["돌은 자기 열의 맨 아래로 떨어져요.", "Stones fall to the bottom of their column."],
+        ["네 개를 한 줄로 만든 플레이어가 져요.", "A player who makes four in a row loses."],
+        ["다른 열에 자리가 남아 있는 동안에는 상대가 마지막으로 놓은 돌 바로 위에 둘 수 없어요.", "You may not play directly on top of your opponent's last stone while any other column has room."],
+        ["네 개 없이 판이 가득 차면, 먼저 시작한 플레이어가 이겨요.", "If the board fills with no four, the player who opened wins."]
       ],
-      "board": ["7×7 or 9×9.", "7×7 or 9×9."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 또는 9×9.", "7×7 or 9×9."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wormDrop": {
-      "label": ["Wormhole Drop", "Wormhole Drop"],
-      "tagline": ["Two squares are joined: a line entering one comes out of the other.", "Two squares are joined: a line entering one comes out of the other."],
-      "origin": ["Our version of the wormhole four-in-a-row variant.", "Our version of the wormhole four-in-a-row variant."],
+      "label": ["웜홀 드롭", "Wormhole Drop"],
+      "tagline": ["두 칸이 이어져 있어요. 한 칸으로 들어간 줄은 다른 칸에서 나와요.", "Two squares are joined: a line entering one comes out of the other."],
+      "origin": ["웜홀 네 줄 잇기 변형의 우리 버전이에요.", "Our version of the wormhole four-in-a-row variant."],
       "rules": [
-        ["Stones fall to the bottom of their column.", "Stones fall to the bottom of their column."],
-        ["Two random squares are the mouths of a wormhole. Nothing can land on them, and a line that runs into one continues from the square beyond the other. The mouths themselves do not count.", "Two random squares are the mouths of a wormhole. Nothing can land on them, and a line that runs into one continues from the square beyond the other. The mouths themselves do not count."],
-        ["Four in a row wins, through the wormhole or not.", "Four in a row wins, through the wormhole or not."]
+        ["돌은 자기 열의 맨 아래로 떨어져요.", "Stones fall to the bottom of their column."],
+        ["무작위 칸 두 개가 웜홀의 입구예요. 입구에는 돌을 놓을 수 없고, 입구에 닿은 줄은 다른 입구 너머의 칸에서 이어져요. 입구 자체는 세어지지 않아요.", "Two random squares are the mouths of a wormhole. Nothing can land on them, and a line that runs into one continues from the square beyond the other. The mouths themselves do not count."],
+        ["웜홀을 지나든 아니든 네 개를 한 줄로 이으면 이겨요.", "Four in a row wins, through the wormhole or not."]
       ],
-      "board": ["7×7, 9×9 or 10×10.", "7×7, 9×9 or 10×10."],
-      "ask": "Awaiting translation."
+      "board": ["7×7, 9×9 또는 10×10.", "7×7, 9×9 or 10×10."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "edgeDrop": {
-      "label": ["Edge Drop", "Edge Drop"],
-      "tagline": ["Gravity from all four edges: a stone must rest on something.", "Gravity from all four edges: a stone must rest on something."],
-      "origin": ["Our version of the four-edge gravity variant.", "Our version of the four-edge gravity variant."],
+      "label": ["엣지 드롭", "Edge Drop"],
+      "tagline": ["네 가장자리 모두에서 중력이 작용해요. 돌은 무언가에 기대 있어야 해요.", "Gravity from all four edges: a stone must rest on something."],
+      "origin": ["네 가장자리 중력 변형의 우리 버전이에요.", "Our version of the four-edge gravity variant."],
       "rules": [
-        ["A stone may be placed on any edge of the board, or beside a stone that is already there — above, below, left or right. Nothing floats.", "A stone may be placed on any edge of the board, or beside a stone that is already there — above, below, left or right. Nothing floats."],
-        ["Four in a row wins.", "Four in a row wins."],
-        ["The board fills from the outside in, so the centre is the last ground to take.", "The board fills from the outside in, so the centre is the last ground to take."]
+        ["돌은 판의 어느 가장자리에든, 또는 이미 놓인 돌의 옆(위, 아래, 왼쪽, 오른쪽)에 놓을 수 있어요. 공중에 뜨는 돌은 없어요.", "A stone may be placed on any edge of the board, or beside a stone that is already there — above, below, left or right. Nothing floats."],
+        ["네 개를 한 줄로 이으면 이겨요.", "Four in a row wins."],
+        ["판은 바깥에서 안쪽으로 채워지므로, 중앙이 마지막으로 차지하는 땅이에요.", "The board fills from the outside in, so the centre is the last ground to take."]
       ],
-      "board": ["7×7 or 9×9.", "7×7 or 9×9."],
-      "ask": "Awaiting translation."
+      "board": ["7×7 또는 9×9.", "7×7 or 9×9."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

@@ -4,257 +4,257 @@
       "meikyuu": {
         "shape": {
           "square": {
-            "says": ["Square cells, in columns and rows.", "Square cells, in columns and rows."]
+            "says": ["정사각형 칸이 열과 행으로 놓여 있어요.", "Square cells, in columns and rows."]
           },
           "hex": {
-            "says": ["Hexagonal cells, six neighbours each, every other row shifted.", "Hexagonal cells, six neighbours each, every other row shifted."]
+            "says": ["육각형 칸이고, 칸마다 이웃이 여섯이에요. 한 행씩 걸러 어긋나 있어요.", "Hexagonal cells, six neighbours each, every other row shifted."]
           },
           "triangle": {
-            "says": ["Triangular cells pointing up and down in turn, three neighbours each.", "Triangular cells pointing up and down in turn, three neighbours each."]
+            "says": ["위와 아래를 번갈아 가리키는 삼각형 칸이고, 칸마다 이웃이 셋이에요.", "Triangular cells pointing up and down in turn, three neighbours each."]
           },
           "circle": {
-            "says": ["Rings round a middle cell, the outer rings with more cells than the inner.", "Rings round a middle cell, the outer rings with more cells than the inner."]
+            "says": ["가운데 칸을 둘러싼 고리 모양이고, 바깥 고리일수록 안쪽 고리보다 칸이 많아요.", "Rings round a middle cell, the outer rings with more cells than the inner."]
           },
           "heart": {
-            "says": ["Square cells inside the outline of a heart.", "Square cells inside the outline of a heart."]
+            "says": ["하트 윤곽 안의 정사각형 칸이에요.", "Square cells inside the outline of a heart."]
           },
           "leaf": {
-            "says": ["Square cells inside the outline of a leaf.", "Square cells inside the outline of a leaf."]
+            "says": ["나뭇잎 윤곽 안의 정사각형 칸이에요.", "Square cells inside the outline of a leaf."]
           },
           "star": {
-            "says": ["Square cells inside the outline of a star.", "Square cells inside the outline of a star."]
+            "says": ["별 윤곽 안의 정사각형 칸이에요.", "Square cells inside the outline of a star."]
           },
           "ring": {
-            "says": ["Square cells in a ring, round a hole in the middle.", "Square cells in a ring, round a hole in the middle."]
+            "says": ["가운데에 구멍이 있는 고리 모양으로 놓인 정사각형 칸이에요.", "Square cells in a ring, round a hole in the middle."]
           },
           "diamond": {
-            "says": ["Square cells inside a diamond.", "Square cells inside a diamond."]
+            "says": ["마름모 안의 정사각형 칸이에요.", "Square cells inside a diamond."]
           },
           "cross": {
-            "says": ["Square cells in the shape of a cross.", "Square cells in the shape of a cross."]
+            "says": ["십자 모양으로 놓인 정사각형 칸이에요.", "Square cells in the shape of a cross."]
           },
           "moon": {
-            "says": ["Square cells in the shape of a crescent moon.", "Square cells in the shape of a crescent moon."]
+            "says": ["초승달 모양으로 놓인 정사각형 칸이에요.", "Square cells in the shape of a crescent moon."]
           },
           "hexagon": {
-            "says": ["Hexagonal cells, in the shape of one big hexagon.", "Hexagonal cells, in the shape of one big hexagon."]
+            "says": ["커다란 육각형 하나의 모양으로 놓인 육각형 칸이에요.", "Hexagonal cells, in the shape of one big hexagon."]
           },
           "pyramid": {
-            "says": ["Triangular cells, in the shape of one big triangle.", "Triangular cells, in the shape of one big triangle."]
+            "says": ["커다란 삼각형 하나의 모양으로 놓인 삼각형 칸이에요.", "Triangular cells, in the shape of one big triangle."]
           }
         },
         "way": {
           "enter-leave": {
-            "label": ["In and out", "In and out"],
-            "says": ["In at one door in the outer wall, out at another, the two as far apart as the maze allows.", "In at one door in the outer wall, out at another, the two as far apart as the maze allows."]
+            "label": ["들어가서 나오기", "In and out"],
+            "says": ["바깥 벽의 한 문으로 들어가서 다른 문으로 나와요. 두 문은 미로가 허용하는 한 가장 멀리 떨어져 있어요.", "In at one door in the outer wall, out at another, the two as far apart as the maze allows."]
           },
           "to-goal": {
-            "label": ["Find the goal", "Find the goal"],
-            "says": ["From a cell inside the maze to a dot hidden deep in it.", "From a cell inside the maze to a dot hidden deep in it."]
+            "label": ["목표 찾기", "Find the goal"],
+            "says": ["미로 안의 한 칸에서 깊숙이 숨은 점까지 가요.", "From a cell inside the maze to a dot hidden deep in it."]
           },
           "centre-out": {
-            "label": ["Out from the middle", "Out from the middle"],
-            "says": ["From the middle of the shape out through a door in the outer wall.", "From the middle of the shape out through a door in the outer wall."]
+            "label": ["가운데에서 나오기", "Out from the middle"],
+            "says": ["모양의 가운데에서 출발해 바깥 벽의 문으로 나가요.", "From the middle of the shape out through a door in the outer wall."]
           },
           "keys": {
-            "label": ["Keys", "Keys"],
-            "says": ["From inside, picking up every key on the way to a door in the outer wall. A key is at the end of a branch, so each costs a detour. It is picked up by passing over it, and stays picked up when you draw back.", "From inside, picking up every key on the way to a door in the outer wall. A key is at the end of a branch, so each costs a detour. It is picked up by passing over it, and stays picked up when you draw back."]
+            "label": ["열쇠", "Keys"],
+            "says": ["안에서 출발해 가는 길에 열쇠를 모두 줍고 바깥 벽의 문으로 가요. 열쇠는 갈림길의 끝에 있어서, 하나를 얻을 때마다 돌아가야 해요. 열쇠는 그 위를 지나가면 주워지고, 선을 되돌려도 주운 채로 있어요.", "From inside, picking up every key on the way to a door in the outer wall. A key is at the end of a branch, so each costs a detour. It is picked up by passing over it, and stays picked up when you draw back."]
           }
         },
         "solid": {
           "cube": {
-            "says": ["A d6: six square faces, each cut into squares, joined across every edge: four ways out of every cell.", "A d6: six square faces, each cut into squares, joined across every edge: four ways out of every cell."]
+            "says": ["d6이에요. 정사각형 면 여섯 개를 각각 정사각형 칸으로 나누고, 모든 모서리에서 이어 붙였어요. 모든 칸에서 나가는 길이 네 갈래예요.", "A d6: six square faces, each cut into squares, joined across every edge: four ways out of every cell."]
           },
           "sphere": {
-            "says": ["A globe cut into hexagons, like a football, with twelve pentagons for corners: six ways out of a cell, five at a corner.", "A globe cut into hexagons, like a football, with twelve pentagons for corners: six ways out of a cell, five at a corner."]
+            "says": ["축구공처럼 육각형으로 나눈 구이고, 모서리에는 오각형 열두 개가 있어요. 칸에서 나가는 길은 여섯 갈래, 모서리에서는 다섯 갈래예요.", "A globe cut into hexagons, like a football, with twelve pentagons for corners: six ways out of a cell, five at a corner."]
           },
           "octahedron": {
-            "says": ["A d8: eight triangular faces, each cut into small triangles: three ways out of every cell.", "A d8: eight triangular faces, each cut into small triangles: three ways out of every cell."]
+            "says": ["d8이에요. 삼각형 면 여덟 개를 각각 작은 삼각형으로 나눴어요. 모든 칸에서 나가는 길이 세 갈래예요.", "A d8: eight triangular faces, each cut into small triangles: three ways out of every cell."]
           },
           "icosahedron": {
-            "says": ["A d20: twenty triangular faces, each cut into small triangles: three ways out of every cell.", "A d20: twenty triangular faces, each cut into small triangles: three ways out of every cell."]
+            "says": ["d20이에요. 삼각형 면 스무 개를 각각 작은 삼각형으로 나눴어요. 모든 칸에서 나가는 길이 세 갈래예요.", "A d20: twenty triangular faces, each cut into small triangles: three ways out of every cell."]
           },
           "tetrahedron": {
-            "says": ["A d4: four triangular faces, each cut into small triangles: three ways out of every cell.", "A d4: four triangular faces, each cut into small triangles: three ways out of every cell."]
+            "says": ["d4예요. 삼각형 면 네 개를 각각 작은 삼각형으로 나눴어요. 모든 칸에서 나가는 길이 세 갈래예요.", "A d4: four triangular faces, each cut into small triangles: three ways out of every cell."]
           },
           "prism": {
-            "says": ["A d3, the long die that rolls on its three sides: two triangles and three long rectangles, cut into squares and triangles.", "A d3, the long die that rolls on its three sides: two triangles and three long rectangles, cut into squares and triangles."]
+            "says": ["d3이에요. 세 옆면으로 구르는 긴 주사위로, 삼각형 두 개와 긴 직사각형 세 개를 정사각형과 삼각형으로 나눴어요.", "A d3, the long die that rolls on its three sides: two triangles and three long rectangles, cut into squares and triangles."]
           },
           "trapezohedron": {
-            "says": ["A d10: ten kites, each cut into small squares: four ways out of every cell.", "A d10: ten kites, each cut into small squares: four ways out of every cell."]
+            "says": ["d10이에요. 연 모양 열 개를 각각 작은 정사각형으로 나눴어요. 모든 칸에서 나가는 길이 네 갈래예요.", "A d10: ten kites, each cut into small squares: four ways out of every cell."]
           },
           "dodecahedron": {
-            "says": ["A d12: twelve pentagons, each cut into five squares: four ways out of every cell.", "A d12: twelve pentagons, each cut into five squares: four ways out of every cell."]
+            "says": ["d12예요. 오각형 열두 개를 각각 정사각형 다섯 개로 나눴어요. 모든 칸에서 나가는 길이 네 갈래예요.", "A d12: twelve pentagons, each cut into five squares: four ways out of every cell."]
           },
           "rhombic-dodecahedron": {
-            "says": ["The other d12: twelve diamonds, each cut into small squares: four ways out of every cell.", "The other d12: twelve diamonds, each cut into small squares: four ways out of every cell."]
+            "says": ["또 다른 d12예요. 마름모 열두 개를 각각 작은 정사각형으로 나눴어요. 모든 칸에서 나가는 길이 네 갈래예요.", "The other d12: twelve diamonds, each cut into small squares: four ways out of every cell."]
           },
           "bipyramid": {
-            "says": ["A d16: sixteen triangles round two points, each cut into small triangles: three ways out of every cell.", "A d16: sixteen triangles round two points, each cut into small triangles: three ways out of every cell."]
+            "says": ["d16이에요. 두 점을 둘러싼 삼각형 열여섯 개를 각각 작은 삼각형으로 나눴어요. 모든 칸에서 나가는 길이 세 갈래예요.", "A d16: sixteen triangles round two points, each cut into small triangles: three ways out of every cell."]
           },
           "icositetrahedron": {
-            "says": ["A d24: twenty-four kites, each cut into small squares: four ways out of every cell.", "A d24: twenty-four kites, each cut into small squares: four ways out of every cell."]
+            "says": ["d24예요. 연 모양 스물네 개를 각각 작은 정사각형으로 나눴어요. 모든 칸에서 나가는 길이 네 갈래예요.", "A d24: twenty-four kites, each cut into small squares: four ways out of every cell."]
           },
           "triacontahedron": {
-            "says": ["A d30: thirty diamonds, each cut into small squares: four ways out of every cell.", "A d30: thirty diamonds, each cut into small squares: four ways out of every cell."]
+            "says": ["d30이에요. 마름모 서른 개를 각각 작은 정사각형으로 나눴어요. 모든 칸에서 나가는 길이 네 갈래예요.", "A d30: thirty diamonds, each cut into small squares: four ways out of every cell."]
           },
           "box": {
-            "says": ["A brick, three by two by one: its six faces cut into squares, joined across every edge.", "A brick, three by two by one: its six faces cut into squares, joined across every edge."]
+            "says": ["벽돌이에요. 가로세로높이가 3×2×1이고, 여섯 면을 정사각형 칸으로 나누어 모든 모서리에서 이어 붙였어요.", "A brick, three by two by one: its six faces cut into squares, joined across every edge."]
           },
           "cross": {
-            "says": ["A plus sign in three dimensions: seven cubes, a cube on every face of the middle one. An arm can hide the part behind it, so the solid turns to a cell it hides.", "A plus sign in three dimensions: seven cubes, a cube on every face of the middle one. An arm can hide the part behind it, so the solid turns to a cell it hides."]
+            "says": ["3차원의 더하기 기호예요. 정육면체 일곱 개로, 가운데 정육면체의 모든 면에 하나씩 붙어 있어요. 팔이 뒤쪽을 가릴 수 있어서, 입체는 가려진 칸으로 돌아가요.", "A plus sign in three dimensions: seven cubes, a cube on every face of the middle one. An arm can hide the part behind it, so the solid turns to a cell it hides."]
           },
           "ring": {
-            "says": ["Eight cubes in a square round a hole. The far side shows through the hole, so the solid turns to a cell the near side hides.", "Eight cubes in a square round a hole. The far side shows through the hole, so the solid turns to a cell the near side hides."]
+            "says": ["구멍을 둘러싼 정사각형 모양으로 놓인 정육면체 여덟 개예요. 구멍으로 먼 쪽이 보이므로, 입체는 가까운 쪽이 가린 칸으로 돌아가요.", "Eight cubes in a square round a hole. The far side shows through the hole, so the solid turns to a cell the near side hides."]
           },
           "torus": {
-            "says": ["A doughnut: a tube bent into a ring, cut into squares all the way round both ways. The far side shows through the hole.", "A doughnut: a tube bent into a ring, cut into squares all the way round both ways. The far side shows through the hole."]
+            "says": ["도넛이에요. 관을 고리로 구부려 양쪽 방향으로 한 바퀴 모두 정사각형 칸으로 나눴어요. 구멍으로 먼 쪽이 보여요.", "A doughnut: a tube bent into a ring, cut into squares all the way round both ways. The far side shows through the hole."]
           },
           "star": {
-            "says": ["A five-pointed star, tips up, a little thick: its two faces and the rim round them are one surface. Turn it to its back or its rim to follow your line.", "A five-pointed star, tips up, a little thick: its two faces and the rim round them are one surface. Turn it to its back or its rim to follow your line."]
+            "says": ["꼭짓점이 위를 향한 다섯 꼭짓점 별로, 약간 두툼해요. 두 면과 그 둘레의 테두리가 하나의 표면이에요. 선을 따라가려면 뒷면이나 테두리로 돌리세요.", "A five-pointed star, tips up, a little thick: its two faces and the rim round them are one surface. Turn it to its back or its rim to follow your line."]
           },
           "heart": {
-            "says": ["A rounded heart with a cleft at the top, cut into small triangles: three ways out of every cell.", "A rounded heart with a cleft at the top, cut into small triangles: three ways out of every cell."]
+            "says": ["위쪽이 갈라진 둥근 하트로, 작은 삼각형으로 나눴어요. 모든 칸에서 나가는 길이 세 갈래예요.", "A rounded heart with a cleft at the top, cut into small triangles: three ways out of every cell."]
           }
         },
         "surface": {
-          "label": ["Over the surface", "Over the surface"],
-          "says": ["From a cell on one side of the solid to a dot far across it, over the whole surface. Turn the solid to follow your line: it turns by itself when the line reaches the edge of the side you can see.", "From a cell on one side of the solid to a dot far across it, over the whole surface. Turn the solid to follow your line: it turns by itself when the line reaches the edge of the side you can see."]
+          "label": ["표면 따라가기", "Over the surface"],
+          "says": ["입체의 한쪽 면에 있는 칸에서 표면 전체를 지나 멀리 있는 점까지 가요. 선을 따라가려면 입체를 돌리세요. 선이 보이는 면의 가장자리에 닿으면 저절로 돌아가요.", "From a cell on one side of the solid to a dot far across it, over the whole surface. Turn the solid to follow your line: it turns by itself when the line reaches the edge of the side you can see."]
         },
         "step": {
           "small": {
-            "label": ["Small", "Small"],
-            "says": ["About a hundred cells: the quick ones.", "About a hundred cells: the quick ones."]
+            "label": ["작게", "Small"],
+            "says": ["칸이 약 100개예요. 빨리 끝나는 것들이에요.", "About a hundred cells: the quick ones."]
           },
           "medium": {
-            "label": ["Medium", "Medium"],
-            "says": ["About three hundred cells.", "About three hundred cells."]
+            "label": ["보통", "Medium"],
+            "says": ["칸이 약 300개예요.", "About three hundred cells."]
           },
           "large": {
-            "label": ["Large", "Large"],
-            "says": ["About six hundred and fifty cells: they take a while, and want the solid turned again and again.", "About six hundred and fifty cells: they take a while, and want the solid turned again and again."]
+            "label": ["크게", "Large"],
+            "says": ["칸이 약 650개예요. 시간이 걸리고, 입체를 계속 돌려야 해요.", "About six hundred and fifty cells: they take a while, and want the solid turned again and again."]
           },
           "huge": {
-            "label": ["Huge", "Huge"],
-            "says": ["About thirteen hundred cells: zoom in, and turn the solid often.", "About thirteen hundred cells: zoom in, and turn the solid often."]
+            "label": ["아주 크게", "Huge"],
+            "says": ["칸이 약 1300개예요. 확대해서, 입체를 자주 돌리세요.", "About thirteen hundred cells: zoom in, and turn the solid often."]
           },
           "colossal": {
-            "label": ["Colossal", "Colossal"],
-            "says": ["About four thousand cells, the hardest there are: a cell is a finger wide only when you zoom in four times, so play it zoomed in and move about it.", "About four thousand cells, the hardest there are: a cell is a finger wide only when you zoom in four times, so play it zoomed in and move about it."]
+            "label": ["거대", "Colossal"],
+            "says": ["칸이 약 4000개로 가장 어려워요. 4번 확대해야 칸 하나가 손가락 너비가 되니, 확대한 채로 이리저리 움직이며 하세요.", "About four thousand cells, the hardest there are: a cell is a finger wide only when you zoom in four times, so play it zoomed in and move about it."]
           }
         },
         "turn": {
-          "legend": ["Turn the solid", "Turn the solid"],
-          "left": ["Turn left", "Turn left"],
-          "right": ["Turn right", "Turn right"],
-          "up": ["Turn up", "Turn up"],
-          "down": ["Turn down", "Turn down"],
-          "faceMe": ["Face me", "Face me"],
-          "faceMeSays": ["Turn the solid so that the end of your line faces you. With no line yet it is the start.", "Turn the solid so that the end of your line faces you. With no line yet it is the start."],
-          "only": ["Turn only", "Turn only"],
-          "onlySays": ["While it is on, a finger turns the solid wherever it drags and draws nothing. Press it again to draw. Dragging away from the end of your line turns the solid anyway.", "While it is on, a finger turns the solid wherever it drags and draws nothing. Press it again to draw. Dragging away from the end of your line turns the solid anyway."],
-          "howTo": ["Press the green start and drag along the passages. Drag away from your line, or press the arrows, to turn the solid; it turns by itself when your line reaches the edge of the side you can see. Face me brings the end of the line to the front.", "Press the green start and drag along the passages. Drag away from your line, or press the arrows, to turn the solid; it turns by itself when your line reaches the edge of the side you can see. Face me brings the end of the line to the front."]
+          "legend": ["입체 돌리기", "Turn the solid"],
+          "left": ["왼쪽으로 돌리기", "Turn left"],
+          "right": ["오른쪽으로 돌리기", "Turn right"],
+          "up": ["위로 돌리기", "Turn up"],
+          "down": ["아래로 돌리기", "Turn down"],
+          "faceMe": ["내 쪽으로", "Toward me"],
+          "faceMeSays": ["선의 끝이 나를 향하도록 입체를 돌려요. 아직 선이 없으면 시작점이 향해요.", "Turn the solid so that the end of your line faces you. With no line yet it is the start."],
+          "only": ["돌리기만", "Turn only"],
+          "onlySays": ["켜 두면 손가락으로 끌어 주는 대로 입체가 돌아가고 아무것도 그려지지 않아요. 그리려면 다시 누르세요. 선의 끝에서 멀어지는 쪽으로 끌면 이때도 입체가 돌아가요.", "While it is on, a finger turns the solid wherever it drags and draws nothing. Press it again to draw. Dragging away from the end of your line turns the solid anyway."],
+          "howTo": ["초록색 시작점을 누르고 길을 따라 끌어 보세요. 선에서 멀어지는 쪽으로 끌거나 화살표를 누르면 입체가 돌아가고, 선이 보이는 면의 가장자리에 닿으면 저절로 돌아가요. ‘내 쪽으로’ 버튼을 누르면 선의 끝이 앞으로 와요.", "Press the green start and drag along the passages. Drag away from your line, or press the arrows, to turn the solid; it turns by itself when your line reaches the edge of the side you can see. The ‘Toward me’ button brings the end of the line to the front."]
         },
         "chips": {
           "difficulty": {
-            "label": ["Difficulty", "Difficulty"],
-            "says": ["How hard this level is to play, on a scale of 0 to 100: how long the way through is, how many forks it has, how often heading straight for the goal goes wrong, how far the wrong turns go, and how much of the map the way crosses. A way that stays in one corner counts for less.", "How hard this level is to play, on a scale of 0 to 100: how long the way through is, how many forks it has, how often heading straight for the goal goes wrong, how far the wrong turns go, and how much of the map the way crosses. A way that stays in one corner counts for less."]
+            "label": ["난이도", "Difficulty"],
+            "says": ["이 레벨을 풀기가 얼마나 어려운지를 0에서 100까지로 나타내요. 길이 얼마나 긴지, 갈림길이 몇 개인지, 목표를 향해 곧장 가면 얼마나 자주 틀리는지, 잘못 든 길이 얼마나 멀리 이어지는지, 길이 지도의 얼마만큼을 지나가는지를 봐요. 한쪽 모서리에만 머무는 길은 점수가 낮아요.", "How hard this level is to play, on a scale of 0 to 100: how long the way through is, how many forks it has, how often heading straight for the goal goes wrong, how far the wrong turns go, and how much of the map the way crosses. A way that stays in one corner counts for less."]
           }
         },
         "wayUp": {
-          "legend": ["Tall mazes, which way up", "Tall mazes, which way up"],
+          "legend": ["긴 미로의 방향", "Tall mazes, which way up"],
           "auto": {
-            "label": ["Auto", "Auto"],
-            "says": ["Upright on a phone held upright, and lying on its side where the screen is wide enough for it to be bigger that way.", "Upright on a phone held upright, and lying on its side where the screen is wide enough for it to be bigger that way."]
+            "label": ["자동", "Auto"],
+            "says": ["휴대폰을 세워 들면 세워서, 화면이 넓어서 옆으로 눕히면 더 크게 보일 때는 눕혀서 보여 줘요.", "Upright on a phone held upright, and lying on its side where the screen is wide enough for it to be bigger that way."]
           },
           "portrait": {
-            "label": ["Upright", "Upright"],
-            "says": ["Always stood up, two columns to three rows, as the maze was made.", "Always stood up, two columns to three rows, as the maze was made."]
+            "label": ["세로", "Upright"],
+            "says": ["항상 세워서, 미로를 만든 대로 두 열 세 행으로 보여 줘요.", "Always stood up, two columns to three rows, as the maze was made."]
           },
           "landscape": {
-            "label": ["Lying down", "Lying down"],
-            "says": ["Always on its side, a quarter turn, which fits a wide screen. The line you draw is the same line either way up.", "Always on its side, a quarter turn, which fits a wide screen. The line you draw is the same line either way up."]
+            "label": ["가로", "Lying down"],
+            "says": ["항상 옆으로 4분의 1바퀴 눕혀서 보여 줘요. 넓은 화면에 잘 맞아요. 어느 방향이든 그리는 선은 같아요.", "Always on its side, a quarter turn, which fits a wide screen. The line you draw is the same line either way up."]
           }
         },
         "progress": {
-          "legend": ["Solved", "Solved"],
-          "of": ["{0} of {1}", "{0} of {1}"],
-          "whole": ["All solved", "All solved"],
-          "cheer": ["Every {0} level is solved: all {1}. Well done!", "Every {0} level is solved: all {1}. Well done!"],
-          "last": ["That was the last one: all {1} {0} levels are solved. Well done!", "That was the last one: all {1} {0} levels are solved. Well done!"],
-          "yours": ["Your progress", "Your progress"]
+          "legend": ["푼 레벨", "Solved"],
+          "of": ["{1}개 중 {0}개", "{0} of {1}"],
+          "whole": ["모두 풀었어요", "All solved"],
+          "cheer": ["{0} 레벨을 모두 풀었어요: {1}개 전부예요. 잘했어요!", "Every {0} level is solved: all {1}. Well done!"],
+          "last": ["마지막 레벨이었어요. {0} 레벨 {1}개를 모두 풀었어요. 잘했어요!", "That was the last one: all {1} {0} levels are solved. Well done!"],
+          "yours": ["내 진행 상황", "Your progress"]
         },
         "move": {
-          "press": ["Move", "Move"],
-          "says": ["While it is on, a finger drags the view of a zoomed maze and draws nothing. Press it again to draw.", "While it is on, a finger drags the view of a zoomed maze and draws nothing. Press it again to draw."],
+          "press": ["이동", "Move"],
+          "says": ["켜 두면 손가락으로 끌어 주는 대로 확대한 미로의 화면이 움직이고 아무것도 그려지지 않아요. 그리려면 다시 누르세요.", "While it is on, a finger drags the view of a zoomed maze and draws nothing. Press it again to draw."],
           "edge": {
-            "label": ["Slide the view when the line reaches the edge", "Slide the view when the line reaches the edge"],
-            "says": ["On a zoomed maze, a line drawn to the edge of the board moves the view along with it, gently. Switch it off to move the view yourself, with Move or two fingers.", "On a zoomed maze, a line drawn to the edge of the board moves the view along with it, gently. Switch it off to move the view yourself, with Move or two fingers."]
+            "label": ["선이 가장자리에 닿으면 화면 밀기", "Slide the view when the line reaches the edge"],
+            "says": ["확대한 미로에서 판의 가장자리까지 선을 그리면 화면이 선을 따라 부드럽게 움직여요. 끄면 이동 버튼이나 손가락 두 개로 직접 화면을 움직일 수 있어요.", "On a zoomed maze, a line drawn to the edge of the board moves the view along with it, gently. Switch it off to move the view yourself, with Move or two fingers."]
           }
         },
         "stone": {
-          "press": ["Stone", "Stone"],
-          "says": ["Lay a stone: with it on, tap a cell beside your line to shut that passage, and the line cannot go in. Tap a stone to take it up. Press again to draw. A stone goes at most two cells along the passages from your line.", "Lay a stone: with it on, tap a cell beside your line to shut that passage, and the line cannot go in. Tap a stone to take it up. Press again to draw. A stone goes at most two cells along the passages from your line."],
-          "how": ["Stone mode. Tap a cell beside your line, up to two cells along the passages from it, to lay a stone the line cannot enter. Tap a stone to take it up.", "Stone mode. Tap a cell beside your line, up to two cells along the passages from it, to lay a stone the line cannot enter. Tap a stone to take it up."],
-          "other": ["You can also hold a finger on a cell beside your line for half a second to lay a stone, or hold Shift and press an arrow key at the end of your line.", "You can also hold a finger on a cell beside your line for half a second to lay a stone, or hold Shift and press an arrow key at the end of your line."],
-          "left": ["Stones left: {0}", "Stones left: {0}"],
-          "laid": ["Stones laid: {0}", "Stones laid: {0}"],
-          "legend": ["Stones", "Stones"],
+          "press": ["돌", "Stone"],
+          "says": ["돌을 놓아요. 켜 두고 선 옆의 칸을 탭하면 그 통로가 막혀서 선이 들어갈 수 없어요. 돌을 탭하면 집어 올려요. 그리려면 다시 누르세요. 돌은 선에서 통로를 따라 최대 두 칸까지만 놓을 수 있어요.", "Lay a stone: with it on, tap a cell beside your line to shut that passage, and the line cannot go in. Tap a stone to take it up. Press again to draw. A stone goes at most two cells along the passages from your line."],
+          "how": ["돌 모드예요. 선 옆의 칸, 선에서 통로를 따라 두 칸 이내의 칸을 탭하면 선이 들어갈 수 없는 돌을 놓아요. 돌을 탭하면 집어 올려요.", "Stone mode. Tap a cell beside your line, up to two cells along the passages from it, to lay a stone the line cannot enter. Tap a stone to take it up."],
+          "other": ["선 옆의 칸을 0.5초 동안 손가락으로 누르고 있어도 돌을 놓을 수 있고, 선의 끝에서 Shift를 누른 채 화살표 키를 눌러도 돼요.", "You can also hold a finger on a cell beside your line for half a second to lay a stone, or hold Shift and press an arrow key at the end of your line."],
+          "left": ["남은 돌: {0}", "Stones left: {0}"],
+          "laid": ["놓은 돌: {0}", "Stones laid: {0}"],
+          "legend": ["돌", "Stones"],
           "limited": {
-            "label": ["A few", "A few"],
-            "says": ["A few stones at once, more for a bigger maze: 4 for a small one, 9 for a huge one, 13 for a colossal one. Take one up and you have it back.", "A few stones at once, more for a bigger maze: 4 for a small one, 9 for a huge one, 13 for a colossal one. Take one up and you have it back."]
+            "label": ["몇 개만", "A few"],
+            "says": ["한 번에 몇 개만 놓을 수 있고, 미로가 클수록 더 많아요. 작은 미로는 4개, 아주 큰 미로는 9개, 거대한 미로는 13개예요. 하나를 집어 올리면 돌려받아요.", "A few stones at once, more for a bigger maze: 4 for a small one, 9 for a huge one, 13 for a colossal one. Take one up and you have it back."]
           },
           "unlimited": {
-            "label": ["As many as I like", "As many as I like"],
-            "says": ["No limit on how many stones lie at once. They still go only beside your line.", "No limit on how many stones lie at once. They still go only beside your line."]
+            "label": ["원하는 만큼", "As many as I like"],
+            "says": ["한 번에 놓을 수 있는 돌의 수에 제한이 없어요. 그래도 선 옆에만 놓을 수 있어요.", "No limit on how many stones lie at once. They still go only beside your line."]
           },
-          "note": ["A stone is only for you: it is never part of your answer, and it is kept with your game, so it is still there when you come back.", "A stone is only for you: it is never part of your answer, and it is kept with your game, so it is still there when you come back."]
+          "note": ["돌은 나만을 위한 것이에요. 답의 일부가 되지 않고, 게임과 함께 저장되어서 돌아왔을 때도 그대로 있어요.", "A stone is only for you: it is never part of your answer, and it is kept with your game, so it is still there when you come back."]
         },
         "shapeCopy": {
-          "legend": ["Shape", "Shape"],
+          "legend": ["모양", "Shape"],
           "square": {
-            "label": ["Square", "Square"],
-            "says": ["Mazes in a square box: four sizes, from small to huge.", "Mazes in a square box: four sizes, from small to huge."]
+            "label": ["정사각형", "Square"],
+            "says": ["정사각형 상자 안의 미로예요. 작은 것부터 아주 큰 것까지 네 가지 크기가 있어요.", "Mazes in a square box: four sizes, from small to huge."]
           },
           "tall": {
-            "label": ["Tall", "Tall"],
-            "says": ["Mazes in a tall box, two columns to three rows, made to be played on a phone held upright. They lie on their side on a wide screen.", "Mazes in a tall box, two columns to three rows, made to be played on a phone held upright. They lie on their side on a wide screen."]
+            "label": ["세로로 긴", "Tall"],
+            "says": ["세로로 긴 상자 안의 미로로, 두 열 세 행이에요. 휴대폰을 세워 들고 하도록 만들었어요. 넓은 화면에서는 옆으로 눕혀요.", "Mazes in a tall box, two columns to three rows, made to be played on a phone held upright. They lie on their side on a wide screen."]
           },
           "colossal": {
-            "label": ["Colossal", "Colossal"],
-            "says": ["The biggest mazes there are, about ten thousand cells: one in a square box and one in a tall one. Zoom in, and move about it.", "The biggest mazes there are, about ten thousand cells: one in a square box and one in a tall one. Zoom in, and move about it."]
+            "label": ["거대", "Colossal"],
+            "says": ["가장 큰 미로로, 칸이 약 만 개예요. 정사각형 상자 하나와 세로로 긴 상자 하나가 있어요. 확대해서 이리저리 움직이며 하세요.", "The biggest mazes there are, about ten thousand cells: one in a square box and one in a tall one. Zoom in, and move about it."]
           },
           "solid": {
             "label": ["3D", "3D"],
-            "says": ["Mazes over the whole surface of a solid: a die (a d3 to a d30) or a shape (a globe, a box, a cross, a ring, a torus, a star or a heart). Turn it to follow your line round.", "Mazes over the whole surface of a solid: a die (a d3 to a d30) or a shape (a globe, a box, a cross, a ring, a torus, a star or a heart). Turn it to follow your line round."]
+            "says": ["입체의 표면 전체에 만든 미로예요. 주사위(d3에서 d30까지)나 도형(구, 상자, 십자, 고리, 토러스, 별, 하트)이 있어요. 선을 따라가려면 돌리세요.", "Mazes over the whole surface of a solid: a die (a d3 to a d30) or a shape (a globe, a box, a cross, a ring, a torus, a star or a heart). Turn it to follow your line round."]
           },
-          "stepLegend": ["Size of the solid", "Size of the solid"],
-          "moreTall": ["Bigger, to {0} →", "Bigger, to {0} →"],
-          "lessTall": ["← Smaller, from {0}", "← Smaller, from {0}"]
+          "stepLegend": ["입체의 크기", "Size of the solid"],
+          "moreTall": ["더 크게, {0}까지 →", "Bigger, to {0} →"],
+          "lessTall": ["← 더 작게, {0}부터", "← Smaller, from {0}"]
         },
         "copy": {
-          "levelsNote": ["A level is a maze, the same for everybody, and each size has 256 levels in order from easy to hard (128 for each colossal one, 64 for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with.", "A level is a maze, the same for everybody, and each size has 256 levels in order from easy to hard (128 for each colossal one, 64 for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
-          "levelsLine": ["256 levels in each of four sizes (small, medium, large, huge) and in each of six tall ones for a phone held upright, each size easy to hard, 128 in each of two colossal ones of about ten thousand cells, and 64 in each of five sizes of eighteen solids to turn.", "256 levels in each of four sizes (small, medium, large, huge) and in each of six tall ones for a phone held upright, each size easy to hard, 128 in each of two colossal ones of about ten thousand cells, and 64 in each of five sizes of eighteen solids to turn."],
-          "howTo": ["Press the start dot and drag. The line follows the corridors, and drawing back shortens it. To shut a passage, press Stone and tap a cell beside your line, or hold a finger on it.", "Press the start dot and drag. The line follows the corridors, and drawing back shortens it. To shut a passage, press Stone and tap a cell beside your line, or hold a finger on it."],
+          "levelsNote": ["레벨은 모두에게 같은 미로이고, 크기마다 쉬운 것부터 어려운 것 순으로 256개의 레벨이 있어요. 거대한 것은 각각 128개, 입체는 크기마다 64개예요. 아무거나 고를 수 있고, 시작을 누르면 아직 풀지 않은 첫 레벨을 해요. 레벨에는 힌트도 시계도 없어서, 거기서 낸 시간은 누구와도 비교할 수 있어요.", "A level is a maze, the same for everybody, and each size has 256 levels in order from easy to hard (128 for each colossal one, 64 for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "levelsLine": ["네 가지 크기(작게, 보통, 크게, 아주 크게) 각각에 256개 레벨, 휴대폰을 세워 들고 하는 세로로 긴 여섯 가지 크기 각각에 256개 레벨(크기마다 쉬운 것부터 어려운 것 순), 칸이 약 만 개인 거대한 두 가지에 각각 128개, 돌려 가며 하는 입체 열여덟 가지의 다섯 가지 크기 각각에 64개예요.", "256 levels in each of four sizes (small, medium, large, huge) and in each of six tall ones for a phone held upright, each size easy to hard, 128 in each of two colossal ones of about ten thousand cells, and 64 in each of five sizes of eighteen solids to turn."],
+          "howTo": ["시작점을 누르고 끌어 보세요. 선은 복도를 따라가고, 되돌려 그리면 짧아져요. 통로를 막으려면 돌을 누르고 선 옆의 칸을 탭하거나, 손가락으로 그 칸을 누르고 있으세요.", "Press the start dot and drag. The line follows the corridors, and drawing back shortens it. To shut a passage, press Stone and tap a cell beside your line, or hold a finger on it."],
           "status": {
             "by": 0,
             "is": {
               "1": {
                 "by": 2,
                 "is": {
-                  "0": ["1 cell drawn.", "1 cell drawn."],
-                  "1": ["1 cell drawn. {1} of 1 key picked up.", "1 cell drawn. {1} of 1 key picked up."]
+                  "0": ["1칸을 그렸어요.", "1 cell drawn."],
+                  "1": ["1칸을 그렸어요. 열쇠 1개 중 {1}개를 주웠어요.", "1 cell drawn. {1} of 1 key picked up."]
                 },
-                "other": ["1 cell drawn. {1} of {2} keys picked up.", "1 cell drawn. {1} of {2} keys picked up."]
+                "other": ["1칸을 그렸어요. 열쇠 {2}개 중 {1}개를 주웠어요.", "1 cell drawn. {1} of {2} keys picked up."]
               }
             },
             "other": {
               "by": 2,
               "is": {
-                "0": ["{0} cells drawn.", "{0} cells drawn."],
-                "1": ["{0} cells drawn. {1} of 1 key picked up.", "{0} cells drawn. {1} of 1 key picked up."]
+                "0": ["{0}칸을 그렸어요.", "{0} cells drawn."],
+                "1": ["{0}칸을 그렸어요. 열쇠 1개 중 {1}개를 주웠어요.", "{0} cells drawn. {1} of 1 key picked up."]
               },
-              "other": ["{0} cells drawn. {1} of {2} keys picked up.", "{0} cells drawn. {1} of {2} keys picked up."]
+              "other": ["{0}칸을 그렸어요. 열쇠 {2}개 중 {1}개를 주웠어요.", "{0} cells drawn. {1} of {2} keys picked up."]
             }
           }
         }

@@ -2,109 +2,109 @@
   "puzzles": {
     "copy": {
       "numberPlace": {
-        "label": ["Sudoku", "Sudoku"],
-        "tagline": ["Fill the grid so every row, column and box holds each number once. One person, one answer.", "Fill the grid so every row, column and box holds each number once. One person, one answer."],
-        "origin": ["Howard Garns's Number Place, printed by Dell in 1979; Nikoli took it to Japan in 1984 and named it Sudoku, and from there it went round the world.", "Howard Garns's Number Place, printed by Dell in 1979; Nikoli took it to Japan in 1984 and named it Sudoku, and from there it went round the world."],
+        "label": ["스도쿠", "Sudoku"],
+        "tagline": ["모든 행, 열, 박스에 각 숫자가 한 번씩 들어가도록 격자를 채우세요. 한 사람, 하나의 정답.", "Fill the grid so every row, column and box holds each number once. One person, one answer."],
+        "origin": ["1979년 Dell이 실은 Howard Garns의 Number Place예요. 1984년 Nikoli가 일본에 들여와 스도쿠라는 이름을 붙였고, 거기서 전 세계로 퍼졌어요.", "Howard Garns's Number Place, printed by Dell in 1979; Nikoli took it to Japan in 1984 and named it Sudoku, and from there it went round the world."],
         "rules": [
-          ["Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once.", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
-          ["The numbers already printed are the givens. They stay where they are, and every puzzle here has exactly one answer that fits them.", "The numbers already printed are the givens. They stay where they are, and every puzzle here has exactly one answer that fits them."],
-          ["The 16×16 Giant has sixteen symbols: 1 to 9, then A to G for 10 to 16. The 25×25 Colossus has twenty-five: A to P for 10 to 25. Type the letter, or press its key.", "The 16×16 Giant has sixteen symbols: 1 to 9, then A to G for 10 to 16. The 25×25 Colossus has twenty-five: A to P for 10 to 25. Type the letter, or press its key."],
-          ["There is no guessing at the easy level: every cell can be found by reasoning from what is already there. Medium and hard ask you to try something and see.", "There is no guessing at the easy level: every cell can be found by reasoning from what is already there. Medium and hard ask you to try something and see."],
-          ["The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+          ["모든 빈 칸에 1부터 격자 한 변의 길이까지의 숫자를 채우세요. 모든 행, 열, 박스에 각 숫자가 정확히 한 번씩 들어가야 해요.", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
+          ["처음부터 적혀 있는 숫자가 주어진 숫자예요. 그 자리는 바뀌지 않으며, 여기 있는 모든 퍼즐은 그 숫자에 맞는 정답이 정확히 하나예요.", "The numbers already printed are the givens. They stay where they are, and every puzzle here has exactly one answer that fits them."],
+          ["16×16 자이언트는 기호가 열여섯 개예요. 1부터 9까지, 그다음 10부터 16까지는 A부터 G예요. 25×25 콜로서스는 스물다섯 개이고, 10부터 25까지는 A부터 P예요. 글자를 입력하거나 해당 키를 누르세요.", "The 16×16 Giant has sixteen symbols: 1 to 9, then A to G for 10 to 16. The 25×25 Colossus has twenty-five: A to P for 10 to 25. Type the letter, or press its key."],
+          ["쉬움 레벨에서는 추측할 필요가 없어요. 이미 있는 숫자로 추리하면 모든 칸을 찾을 수 있어요. 보통과 어려움에서는 일단 넣어 보고 확인해야 해요.", "There is no guessing at the easy level: every cell can be found by reasoning from what is already there. Medium and hard ask you to try something and see."],
+          ["시계는 첫 입력에 시작해서 마지막 칸이 맞으면 멈춰요. 확인은 틀린 칸이 몇 개인지만 알려 주고, 어느 칸인지는 알려 주지 않아요.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
         ],
-        "board": ["9×9 with 3×3 boxes is the puzzle everybody knows. 4×4 with 2×2 boxes is over in a minute and is the one to give a child; 6×6 with boxes two rows tall and three wide sits between. 16×16, the Giant, has boxes four by four and the letters A to G after 9; it is best on a tablet or a computer, where its cells are big enough to tap. 25×25, the Colossus, has boxes five by five and runs on to the letter P; on a phone you zoom in and move about it, and an easy one is still found by looking alone.", "9×9 with 3×3 boxes is the puzzle everybody knows. 4×4 with 2×2 boxes is over in a minute and is the one to give a child; 6×6 with boxes two rows tall and three wide sits between. 16×16, the Giant, has boxes four by four and the letters A to G after 9; it is best on a tablet or a computer, where its cells are big enough to tap. 25×25, the Colossus, has boxes five by five and runs on to the letter P; on a phone you zoom in and move about it, and an easy one is still found by looking alone."],
-        "ask": "Awaiting translation."
+        "board": ["3×3 박스가 있는 9×9는 누구나 아는 퍼즐이에요. 2×2 박스가 있는 4×4는 1분이면 끝나서 아이에게 주기에 좋아요. 박스가 두 행 높이에 세 열 너비인 6×6은 그 중간쯤이에요. 16×16 자이언트는 박스가 4×4이고 9 다음에 A부터 G까지의 글자를 써요. 칸이 탭하기 충분히 큰 태블릿이나 컴퓨터에서 하는 게 가장 좋아요. 25×25 콜로서스는 박스가 5×5이고 글자 P까지 이어져요. 휴대폰에서는 확대해서 이리저리 옮겨 가며 풀어야 하고, 쉬운 퍼즐은 눈으로 보기만 해도 풀 수 있어요.", "9×9 with 3×3 boxes is the puzzle everybody knows. 4×4 with 2×2 boxes is over in a minute and is the one to give a child; 6×6 with boxes two rows tall and three wide sits between. 16×16, the Giant, has boxes four by four and the letters A to G after 9; it is best on a tablet or a computer, where its cells are big enough to tap. 25×25, the Colossus, has boxes five by five and runs on to the letter P; on a phone you zoom in and move about it, and an easy one is still found by looking alone."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "hiddenStones": {
-        "label": ["Hidden Stones", "Hidden Stones"],
-        "tagline": ["One black stone hides in every row, every column and every region, and no two touch.", "One black stone hides in every row, every column and every region, and no two touch."],
-        "origin": ["The one-star form of Hans Eendebak's Star Battle (2003), which a daily version made a habit in 2024.", "The one-star form of Hans Eendebak's Star Battle (2003), which a daily version made a habit in 2024."],
+        "label": ["숨은 돌", "Hidden Stones"],
+        "tagline": ["모든 행, 모든 열, 모든 영역에 흑돌이 하나씩 숨어 있고, 어떤 두 돌도 서로 닿지 않아요.", "One black stone hides in every row, every column and every region, and no two touch."],
+        "origin": ["Hans Eendebak의 Star Battle(2003)의 별 하나짜리 형태로, 2024년에 매일 나오는 버전 덕분에 인기를 얻었어요.", "The one-star form of Hans Eendebak's Star Battle (2003), which a daily version made a habit in 2024."],
         "rules": [
-          ["Place a black stone in every row, every column and every region, one each.", "Place a black stone in every row, every column and every region, one each."],
-          ["No two stones may touch, not even at a corner.", "No two stones may touch, not even at a corner."],
-          ["Every puzzle has exactly one answer. Tap a cell once for a stone, again for a cross to mark a cell you have ruled out, and again to clear it; the puzzle is done when every row's stone is right.", "Every puzzle has exactly one answer. Tap a cell once for a stone, again for a cross to mark a cell you have ruled out, and again to clear it; the puzzle is done when every row's stone is right."],
-          ["Easy puzzles yield to looking alone; hard ones ask you to try a stone somewhere and see.", "Easy puzzles yield to looking alone; hard ones ask you to try a stone somewhere and see."]
+          ["모든 행, 모든 열, 모든 영역에 흑돌을 하나씩 놓으세요.", "Place a black stone in every row, every column and every region, one each."],
+          ["어떤 두 돌도 닿으면 안 돼요. 모서리끼리 닿는 것도 안 돼요.", "No two stones may touch, not even at a corner."],
+          ["모든 퍼즐에는 정답이 정확히 하나 있어요. 칸을 한 번 탭하면 돌, 다시 탭하면 X 표시로 돌이 없다고 판단한 칸을 표시하고, 또 탭하면 지워져요. 모든 행의 돌이 맞으면 퍼즐이 끝나요.", "Every puzzle has exactly one answer. Tap a cell once for a stone, again for a cross to mark a cell you have ruled out, and again to clear it; the puzzle is done when every row's stone is right."],
+          ["쉬운 퍼즐은 눈으로 보기만 해도 풀려요. 어려운 퍼즐은 어딘가에 돌을 놓아 보고 확인해야 해요.", "Easy puzzles yield to looking alone; hard ones ask you to try a stone somewhere and see."]
         ],
-        "board": ["7×7 is the everyday size. 4×4 is a first puzzle, easy only; 12×12 is an evening.", "7×7 is the everyday size. 4×4 is a first puzzle, easy only; 12×12 is an evening."],
-        "ask": "Awaiting translation."
+        "board": ["7×7이 일반적인 크기예요. 4×4는 처음 하는 퍼즐로 쉬움만 있고, 12×12는 저녁 내내 걸려요.", "7×7 is the everyday size. 4×4 is a first puzzle, easy only; 12×12 is an evening."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "moreOrLess": {
-        "label": ["Futoshiki", "Futoshiki"],
-        "tagline": ["Fill the square so every row and column holds each number once, and every more-than mark is true.", "Fill the square so every row and column holds each number once, and every more-than mark is true."],
-        "origin": ["Our version of Futoshiki 不等式, Tamaki Seimiya's puzzle of 2001, which Nikoli published.", "Our version of Futoshiki 不等式, Tamaki Seimiya's puzzle of 2001, which Nikoli published."],
+        "label": ["후토시키", "Futoshiki"],
+        "tagline": ["모든 행과 열에 각 숫자가 한 번씩 들어가고 모든 부등호가 맞도록 사각형을 채우세요.", "Fill the square so every row and column holds each number once, and every more-than mark is true."],
+        "origin": ["Tamaki Seimiya가 2001년에 만들고 Nikoli가 실은 후토시키 不等式 퍼즐의 우리 버전이에요.", "Our version of Futoshiki 不等式, Tamaki Seimiya's puzzle of 2001, which Nikoli published."],
         "rules": [
-          ["Fill every cell with a number from 1 up to the side of the square, so that each row and each column holds every number exactly once.", "Fill every cell with a number from 1 up to the side of the square, so that each row and each column holds every number exactly once."],
-          ["A mark between two cells says which is the bigger: the open end faces the larger number, the point the smaller.", "A mark between two cells says which is the bigger: the open end faces the larger number, the point the smaller."],
-          ["Every puzzle has exactly one answer, and every mark and given is needed to reach it.", "Every puzzle has exactly one answer, and every mark and given is needed to reach it."]
+          ["모든 칸에 1부터 사각형 한 변의 길이까지의 숫자를 채우세요. 모든 행과 열에 각 숫자가 정확히 한 번씩 들어가야 해요.", "Fill every cell with a number from 1 up to the side of the square, so that each row and each column holds every number exactly once."],
+          ["두 칸 사이의 표시는 어느 쪽이 더 큰지 알려 줘요. 벌어진 쪽이 큰 숫자를, 뾰족한 쪽이 작은 숫자를 향해요.", "A mark between two cells says which is the bigger: the open end faces the larger number, the point the smaller."],
+          ["모든 퍼즐에는 정답이 정확히 하나 있고, 정답에 이르려면 모든 표시와 주어진 숫자가 필요해요.", "Every puzzle has exactly one answer, and every mark and given is needed to reach it."]
         ],
-        "board": ["5×5 is the usual size. 4×4 is quick; 7×7 is the long one.", "5×5 is the usual size. 4×4 is quick; 7×7 is the long one."],
-        "ask": "Awaiting translation."
+        "board": ["5×5가 일반적인 크기예요. 4×4는 빠르게 끝나고, 7×7은 오래 걸려요.", "5×5 is the usual size. 4×4 is quick; 7×7 is the long one."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "jigsaw": {
-        "label": ["Jigsaw Sudoku", "Jigsaw Sudoku"],
-        "tagline": ["Sudoku with the boxes cut into irregular regions: every row, column and region holds each number once.", "Sudoku with the boxes cut into irregular regions: every row, column and region holds each number once."],
-        "origin": ["Sudoku with its boxes traded for irregular shapes, printed under names such as Nonomino and Jigsaw Sudoku. Without boxes it is not tied to sides that divide evenly, so it comes at five and seven as well.", "Sudoku with its boxes traded for irregular shapes, printed under names such as Nonomino and Jigsaw Sudoku. Without boxes it is not tied to sides that divide evenly, so it comes at five and seven as well."],
+        "label": ["지그소 스도쿠", "Jigsaw Sudoku"],
+        "tagline": ["박스를 불규칙한 영역으로 나눈 스도쿠예요. 모든 행, 열, 영역에 각 숫자가 한 번씩 들어가요.", "Sudoku with the boxes cut into irregular regions: every row, column and region holds each number once."],
+        "origin": ["박스 대신 불규칙한 모양을 쓰는 스도쿠로, 노노미노와 지그소 스도쿠 같은 이름으로 실려 왔어요. 박스가 없어서 한 변이 딱 나누어떨어지지 않아도 되므로 5×5와 7×7도 있어요.", "Sudoku with its boxes traded for irregular shapes, printed under names such as Nonomino and Jigsaw Sudoku. Without boxes it is not tied to sides that divide evenly, so it comes at five and seven as well."],
         "rules": [
-          ["Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each outlined region holds every number exactly once.", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each outlined region holds every number exactly once."],
-          ["The regions are drawn in heavier lines, and each has as many cells as the grid is wide, in a shape of its own.", "The regions are drawn in heavier lines, and each has as many cells as the grid is wide, in a shape of its own."],
-          ["Every puzzle has exactly one answer. Easy yields to reasoning alone; medium and hard ask you to try something and see.", "Every puzzle has exactly one answer. Easy yields to reasoning alone; medium and hard ask you to try something and see."],
-          ["The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+          ["모든 빈 칸에 1부터 격자 한 변의 길이까지의 숫자를 채우세요. 모든 행, 열, 테두리로 구분된 영역에 각 숫자가 정확히 한 번씩 들어가야 해요.", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each outlined region holds every number exactly once."],
+          ["영역은 굵은 선으로 그려져 있고, 각 영역은 격자의 너비만큼의 칸으로 이루어져 있으며 저마다 모양이 달라요.", "The regions are drawn in heavier lines, and each has as many cells as the grid is wide, in a shape of its own."],
+          ["모든 퍼즐에는 정답이 정확히 하나 있어요. 쉬움은 추리만으로 풀려요. 보통과 어려움에서는 일단 넣어 보고 확인해야 해요.", "Every puzzle has exactly one answer. Easy yields to reasoning alone; medium and hard ask you to try something and see."],
+          ["시계는 첫 입력에 시작해서 마지막 칸이 맞으면 멈춰요. 확인은 틀린 칸이 몇 개인지만 알려 주고, 어느 칸인지는 알려 주지 않아요.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
         ],
-        "board": ["7×7 is the usual size. 5×5 is quick; 9×9 is the classic grid with the boxes cut up.", "7×7 is the usual size. 5×5 is quick; 9×9 is the classic grid with the boxes cut up."],
-        "ask": "Awaiting translation."
+        "board": ["7×7이 일반적인 크기예요. 5×5는 빠르게 끝나고, 9×9는 박스를 잘게 나눈 고전적인 격자예요.", "7×7 is the usual size. 5×5 is quick; 9×9 is the classic grid with the boxes cut up."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "diagonal": {
-        "label": ["Diagonal Sudoku", "Diagonal Sudoku"],
-        "tagline": ["Sudoku where the two long diagonals must hold each number once too.", "Sudoku where the two long diagonals must hold each number once too."],
-        "origin": ["The most common extra rule laid on Sudoku: the two diagonals count as groups as well. Newspapers print it as Sudoku X, The Daily Mail at six by six.", "The most common extra rule laid on Sudoku: the two diagonals count as groups as well. Newspapers print it as Sudoku X, The Daily Mail at six by six."],
+        "label": ["대각선 스도쿠", "Diagonal Sudoku"],
+        "tagline": ["두 긴 대각선에도 각 숫자가 한 번씩 들어가야 하는 스도쿠예요.", "Sudoku where the two long diagonals must hold each number once too."],
+        "origin": ["스도쿠에 덧붙이는 가장 흔한 추가 규칙으로, 두 대각선도 하나의 묶음으로 세요. 신문에서는 Sudoku X라는 이름으로 싣고, The Daily Mail은 6×6으로 실어요.", "The most common extra rule laid on Sudoku: the two diagonals count as groups as well. Newspapers print it as Sudoku X, The Daily Mail at six by six."],
         "rules": [
-          ["Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once.", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
-          ["The two long diagonals, shaded corner to corner, must each hold every number exactly once as well.", "The two long diagonals, shaded corner to corner, must each hold every number exactly once as well."],
-          ["Every puzzle has exactly one answer, and the diagonals are part of reaching it: fewer numbers are printed than a plain grid would need.", "Every puzzle has exactly one answer, and the diagonals are part of reaching it: fewer numbers are printed than a plain grid would need."],
-          ["The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+          ["모든 빈 칸에 1부터 격자 한 변의 길이까지의 숫자를 채우세요. 모든 행, 열, 박스에 각 숫자가 정확히 한 번씩 들어가야 해요.", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
+          ["모서리에서 모서리까지 색칠된 두 긴 대각선에도 각 숫자가 정확히 한 번씩 들어가야 해요.", "The two long diagonals, shaded corner to corner, must each hold every number exactly once as well."],
+          ["모든 퍼즐에는 정답이 정확히 하나 있고, 대각선도 정답을 찾는 데 쓰여요. 그래서 일반 격자에 필요한 것보다 적은 숫자가 적혀 있어요.", "Every puzzle has exactly one answer, and the diagonals are part of reaching it: fewer numbers are printed than a plain grid would need."],
+          ["시계는 첫 입력에 시작해서 마지막 칸이 맞으면 멈춰요. 확인은 틀린 칸이 몇 개인지만 알려 주고, 어느 칸인지는 알려 주지 않아요.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
         ],
-        "board": ["9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one.", "9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one."],
-        "ask": "Awaiting translation."
+        "board": ["9×9가 일반적인 크기예요. 박스가 두 행 높이에 세 열 너비인 6×6은 짧게 끝나요.", "9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "sumCages": {
-        "label": ["Killer Sudoku", "Killer Sudoku"],
-        "tagline": ["Sudoku with no numbers printed: dashed cages each give the sum of the numbers inside them.", "Sudoku with no numbers printed: dashed cages each give the sum of the numbers inside them."],
-        "origin": ["Played in Japan in the 1990s as sum number place, and made famous as Killer Sudoku by The Times in 2005, which printed it daily beside the plain grid.", "Played in Japan in the 1990s as sum number place, and made famous as Killer Sudoku by The Times in 2005, which printed it daily beside the plain grid."],
+        "label": ["킬러 스도쿠", "Killer Sudoku"],
+        "tagline": ["숫자가 하나도 적혀 있지 않은 스도쿠예요. 점선 케이지마다 그 안에 있는 숫자들의 합이 적혀 있어요.", "Sudoku with no numbers printed: dashed cages each give the sum of the numbers inside them."],
+        "origin": ["1990년대 일본에서 합 넘버 플레이스라는 이름으로 즐겼고, 2005년 The Times가 일반 격자 옆에 매일 실으면서 킬러 스도쿠라는 이름으로 유명해졌어요.", "Played in Japan in the 1990s as sum number place, and made famous as Killer Sudoku by The Times in 2005, which printed it daily beside the plain grid."],
         "rules": [
-          ["Fill every cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once.", "Fill every cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
-          ["The dashed outlines are cages. The small number in a cage's corner is the sum of the numbers inside it, and no number appears twice in one cage.", "The dashed outlines are cages. The small number in a cage's corner is the sum of the numbers inside it, and no number appears twice in one cage."],
-          ["Almost nothing is printed: the sums are the clues. Every puzzle has exactly one answer, and the harder levels have fewer, bigger cages.", "Almost nothing is printed: the sums are the clues. Every puzzle has exactly one answer, and the harder levels have fewer, bigger cages."],
-          ["The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+          ["모든 칸에 1부터 격자 한 변의 길이까지의 숫자를 채우세요. 모든 행, 열, 박스에 각 숫자가 정확히 한 번씩 들어가야 해요.", "Fill every cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
+          ["점선 테두리는 케이지예요. 케이지 모서리의 작은 숫자는 그 안에 있는 숫자들의 합이고, 한 케이지에 같은 숫자가 두 번 나오면 안 돼요.", "The dashed outlines are cages. The small number in a cage's corner is the sum of the numbers inside it, and no number appears twice in one cage."],
+          ["거의 아무것도 적혀 있지 않아요. 합이 단서예요. 모든 퍼즐에는 정답이 정확히 하나 있고, 어려운 레벨일수록 케이지가 적고 커요.", "Almost nothing is printed: the sums are the clues. Every puzzle has exactly one answer, and the harder levels have fewer, bigger cages."],
+          ["시계는 첫 입력에 시작해서 마지막 칸이 맞으면 멈춰요. 확인은 틀린 칸이 몇 개인지만 알려 주고, 어느 칸인지는 알려 주지 않아요.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
         ],
-        "board": ["9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one.", "9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one."],
-        "ask": "Awaiting translation."
+        "board": ["9×9가 일반적인 크기예요. 박스가 두 행 높이에 세 열 너비인 6×6은 짧게 끝나요.", "9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "towers": {
-        "label": ["Skyscrapers", "Skyscrapers"],
-        "tagline": ["Every number is a tower's height. The clues around the edge say how many towers you can see from there.", "Every number is a tower's height. The clues around the edge say how many towers you can see from there."],
-        "origin": ["A Japanese logic puzzle known in English as Skyscrapers, set at the first World Puzzle Championship in 1992; Simon Tatham's puzzle collection calls it Towers.", "A Japanese logic puzzle known in English as Skyscrapers, set at the first World Puzzle Championship in 1992; Simon Tatham's puzzle collection calls it Towers."],
+        "label": ["스카이스크레이퍼", "Skyscrapers"],
+        "tagline": ["모든 숫자는 탑의 높이예요. 가장자리의 단서는 그 자리에서 탑이 몇 개 보이는지 알려 줘요.", "Every number is a tower's height. The clues around the edge say how many towers you can see from there."],
+        "origin": ["영어로 Skyscrapers라 불리는 일본의 논리 퍼즐로, 1992년 제1회 세계 퍼즐 선수권 대회에 출제되었어요. Simon Tatham의 퍼즐 모음에서는 Towers라고 불러요.", "A Japanese logic puzzle known in English as Skyscrapers, set at the first World Puzzle Championship in 1992; Simon Tatham's puzzle collection calls it Towers."],
         "rules": [
-          ["Fill every cell with a tower from 1 up to the side of the square, so that each row and each column holds every height exactly once.", "Fill every cell with a tower from 1 up to the side of the square, so that each row and each column holds every height exactly once."],
-          ["A number outside the square says how many towers can be seen looking in from there. A taller tower hides every shorter one behind it.", "A number outside the square says how many towers can be seen looking in from there. A taller tower hides every shorter one behind it."],
-          ["So a 1 means the tallest tower stands right beside the clue, and a clue as big as the square means the towers climb one step at a time.", "So a 1 means the tallest tower stands right beside the clue, and a clue as big as the square means the towers climb one step at a time."],
-          ["Every puzzle has exactly one answer. The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "Every puzzle has exactly one answer. The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+          ["모든 칸에 1부터 사각형 한 변의 길이까지의 높이를 가진 탑을 채우세요. 모든 행과 열에 각 높이가 정확히 한 번씩 들어가야 해요.", "Fill every cell with a tower from 1 up to the side of the square, so that each row and each column holds every height exactly once."],
+          ["사각형 바깥의 숫자는 그 자리에서 안쪽을 볼 때 탑이 몇 개 보이는지 알려 줘요. 더 높은 탑은 그 뒤에 있는 더 낮은 탑을 모두 가려요.", "A number outside the square says how many towers can be seen looking in from there. A taller tower hides every shorter one behind it."],
+          ["그래서 1은 가장 높은 탑이 단서 바로 옆에 서 있다는 뜻이고, 사각형의 한 변만큼 큰 단서는 탑이 한 단계씩 높아진다는 뜻이에요.", "So a 1 means the tallest tower stands right beside the clue, and a clue as big as the square means the towers climb one step at a time."],
+          ["모든 퍼즐에는 정답이 정확히 하나 있어요. 시계는 첫 입력에 시작해서 마지막 칸이 맞으면 멈춰요. 확인은 틀린 칸이 몇 개인지만 알려 주고, 어느 칸인지는 알려 주지 않아요.", "Every puzzle has exactly one answer. The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
         ],
-        "board": ["5×5 is the usual size. 4×4 is quick; 7×7 is the long one.", "5×5 is the usual size. 4×4 is quick; 7×7 is the long one."],
-        "ask": "Awaiting translation."
+        "board": ["5×5가 일반적인 크기예요. 4×4는 빠르게 끝나고, 7×7은 오래 걸려요.", "5×5 is the usual size. 4×4 is quick; 7×7 is the long one."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "blackAndWhite": {
-        "label": ["Black and White", "Black and White"],
-        "tagline": ["Fill the grid with black and white stones: half of each in every row and column, and never three alike in a line.", "Fill the grid with black and white stones: half of each in every row and column, and never three alike in a line."],
-        "origin": ["The binary puzzle made around 2009 by Adolfo Zanellati and, separately, by Peter De Schepper and Frank Coussement, printed as Takuzu and Binairo. LinkedIn plays a form of it daily as Tango, with suns and moons.", "The binary puzzle made around 2009 by Adolfo Zanellati and, separately, by Peter De Schepper and Frank Coussement, printed as Takuzu and Binairo. LinkedIn plays a form of it daily as Tango, with suns and moons."],
+        "label": ["흑과 백", "Black and White"],
+        "tagline": ["격자를 흑돌과 백돌로 채우세요. 모든 행과 열에 각각 절반씩 넣고, 한 줄에 같은 돌을 세 개 연달아 놓으면 안 돼요.", "Fill the grid with black and white stones: half of each in every row and column, and never three alike in a line."],
+        "origin": ["2009년경 Adolfo Zanellati가, 그리고 따로 Peter De Schepper와 Frank Coussement가 만든 이진 퍼즐로, Takuzu와 Binairo라는 이름으로 실려 왔어요. LinkedIn은 해와 달로 된 Tango라는 이름으로 이 퍼즐의 한 형태를 매일 내보내요.", "The binary puzzle made around 2009 by Adolfo Zanellati and, separately, by Peter De Schepper and Frank Coussement, printed as Takuzu and Binairo. LinkedIn plays a form of it daily as Tango, with suns and moons."],
         "rules": [
-          ["Fill every empty cell with a black stone or a white one.", "Fill every empty cell with a black stone or a white one."],
-          ["Every row and every column holds as many black stones as white ones.", "Every row and every column holds as many black stones as white ones."],
-          ["Never three stones of one colour side by side in a line, across or down. Here three in a row is the one thing you may not make.", "Never three stones of one colour side by side in a line, across or down. Here three in a row is the one thing you may not make."],
-          ["No two rows are the same, and no two columns are the same.", "No two rows are the same, and no two columns are the same."],
-          ["Tap a cell once for black, again for white, again to clear it. The printed stones stay where they are, and every puzzle has exactly one answer.", "Tap a cell once for black, again for white, again to clear it. The printed stones stay where they are, and every puzzle has exactly one answer."]
+          ["모든 빈 칸을 흑돌이나 백돌로 채우세요.", "Fill every empty cell with a black stone or a white one."],
+          ["모든 행과 모든 열에 흑돌과 백돌이 같은 수만큼 들어가요.", "Every row and every column holds as many black stones as white ones."],
+          ["가로든 세로든 한 줄에 같은 색 돌을 세 개 나란히 놓으면 안 돼요. 여기서는 세 개 연속이 유일하게 만들면 안 되는 모양이에요.", "Never three stones of one colour side by side in a line, across or down. Here three in a row is the one thing you may not make."],
+          ["같은 행이 두 개 있으면 안 되고, 같은 열이 두 개 있어도 안 돼요.", "No two rows are the same, and no two columns are the same."],
+          ["칸을 한 번 탭하면 흑, 다시 탭하면 백, 또 탭하면 지워져요. 처음부터 놓인 돌은 그 자리에 그대로 있고, 모든 퍼즐에는 정답이 정확히 하나 있어요.", "Tap a cell once for black, again for white, again to clear it. The printed stones stay where they are, and every puzzle has exactly one answer."]
         ],
-        "board": ["8×8 is the usual size. 6×6 is quick; 12×12 is an evening.", "8×8 is the usual size. 6×6 is quick; 12×12 is an evening."],
-        "ask": "Awaiting translation."
+        "board": ["8×8이 일반적인 크기예요. 6×6은 빠르게 끝나고, 12×12는 저녁 내내 걸려요.", "8×8 is the usual size. 6×6 is quick; 12×12 is an evening."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       }
     }
   }

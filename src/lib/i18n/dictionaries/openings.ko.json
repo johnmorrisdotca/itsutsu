@@ -1,152 +1,152 @@
 {
   "openings": {
     "free": {
-      "label": "Free",
-      "tagline": ["Anywhere, in any order.", "Anywhere, in any order."],
+      "label": "자유",
+      "tagline": ["어디든, 어떤 순서든.", "Anywhere, in any order."],
       "rules": [
-        ["No restriction on where the first stones go.", "No restriction on where the first stones go."]
+        ["첫 돌들을 어디에 놓을지에 제한이 없어요.", "No restriction on where the first stones go."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "pro": {
-      "label": "Pro",
-      "tagline": ["Black's second stone must leave the central 5×5.", "Black's second stone must leave the central 5×5."],
+      "label": "프로",
+      "tagline": ["흑의 두 번째 돌은 중앙 5×5 밖에 놓아야 해요.", "Black's second stone must leave the central 5×5."],
       "rules": [
-        ["Black opens at tengen, the centre point.", "Black opens at tengen, the centre point."],
-        ["White's first stone may go anywhere.", "White's first stone may go anywhere."],
-        ["Black's second stone, move three, must land outside the central 5×5 square.", "Black's second stone, move three, must land outside the central 5×5 square."],
-        ["After that the game is unrestricted. This is also the tournament rule in the capture game.", "After that the game is unrestricted. This is also the tournament rule in the capture game."]
+        ["흑은 중앙점인 tengen에서 시작해요.", "Black opens at tengen, the centre point."],
+        ["백의 첫 돌은 어디에든 놓을 수 있어요.", "White's first stone may go anywhere."],
+        ["흑의 두 번째 돌, 즉 세 번째 수는 중앙 5×5 정사각형 밖에 놓아야 해요.", "Black's second stone, move three, must land outside the central 5×5 square."],
+        ["그 뒤로는 제한이 없어요. 잡기 게임의 토너먼트 규칙도 이거예요.", "After that the game is unrestricted. This is also the tournament rule in the capture game."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longPro": {
-      "label": "Long Pro",
-      "tagline": ["Black's second stone must leave the central 7×7.", "Black's second stone must leave the central 7×7."],
+      "label": "롱 프로",
+      "tagline": ["흑의 두 번째 돌은 중앙 7×7 밖에 놓아야 해요.", "Black's second stone must leave the central 7×7."],
       "rules": [
-        ["Black opens at tengen.", "Black opens at tengen."],
-        ["White's first stone may go anywhere.", "White's first stone may go anywhere."],
-        ["Black's second stone, move three, must land outside the central 7×7 square.", "Black's second stone, move three, must land outside the central 7×7 square."],
-        ["A stiffer handicap than Pro for the first player.", "A stiffer handicap than Pro for the first player."]
+        ["흑은 tengen에서 시작해요.", "Black opens at tengen."],
+        ["백의 첫 돌은 어디에든 놓을 수 있어요.", "White's first stone may go anywhere."],
+        ["흑의 두 번째 돌, 즉 세 번째 수는 중앙 7×7 정사각형 밖에 놓아야 해요.", "Black's second stone, move three, must land outside the central 7×7 square."],
+        ["선수에게는 프로보다 더 엄격한 핸디캡이에요.", "A stiffer handicap than Pro for the first player."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "swap": {
-      "label": "Swap",
-      "tagline": ["One player sets three stones, the other picks a colour.", "One player sets three stones, the other picks a colour."],
+      "label": "스왑",
+      "tagline": ["한 플레이어가 돌 세 개를 놓고, 다른 플레이어가 색을 골라요.", "One player sets three stones, the other picks a colour."],
       "rules": [
-        ["Player 1 places three stones: black, white, black, anywhere on the board.", "Player 1 places three stones: black, white, black, anywhere on the board."],
-        ["Player 2 looks at the position and chooses to play black or white.", "Player 2 looks at the position and chooses to play black or white."],
-        ["White moves next, whoever holds it. The chooser's clock runs while they decide.", "White moves next, whoever holds it. The chooser's clock runs while they decide."]
+        ["플레이어 1이 돌 세 개를 판 어디에든 흑, 백, 흑 순서로 놓아요.", "Player 1 places three stones: black, white, black, anywhere on the board."],
+        ["플레이어 2가 국면을 보고 흑을 할지 백을 할지 골라요.", "Player 2 looks at the position and chooses to play black or white."],
+        ["다음 수는 누가 백을 갖든 백이 둬요. 고르는 사람의 시계는 고르는 동안 가요.", "White moves next, whoever holds it. The chooser's clock runs while they decide."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "swap2": {
-      "label": "Swap2",
-      "tagline": ["As Swap, but the chooser may add two stones and hand the choice back.", "As Swap, but the chooser may add two stones and hand the choice back."],
+      "label": "스왑2",
+      "tagline": ["스왑과 같지만, 고르는 사람이 돌 두 개를 더 놓고 선택을 돌려줄 수 있어요.", "As Swap, but the chooser may add two stones and hand the choice back."],
       "rules": [
-        ["Player 1 places three stones: black, white, black.", "Player 1 places three stones: black, white, black."],
-        ["Player 2 chooses: play black, play white, or add two more stones — white then black — and let Player 1 choose the colour instead.", "Player 2 chooses: play black, play white, or add two more stones — white then black — and let Player 1 choose the colour instead."],
-        ["White moves next once colours are settled.", "White moves next once colours are settled."],
-        ["The opening used at the Gomoku World Championship, because a fair three-stone position is hard to set.", "The opening used at the Gomoku World Championship, because a fair three-stone position is hard to set."]
+        ["플레이어 1이 돌 세 개를 흑, 백, 흑 순서로 놓아요.", "Player 1 places three stones: black, white, black."],
+        ["플레이어 2가 고르는 것은 흑으로 두기, 백으로 두기, 또는 돌 두 개(백, 그다음 흑)를 더 놓고 대신 플레이어 1이 색을 고르게 하기예요.", "Player 2 chooses: play black, play white, or add two more stones — white then black — and let Player 1 choose the colour instead."],
+        ["색이 정해지면 다음 수는 백이 둬요.", "White moves next once colours are settled."],
+        ["공정한 세 돌 국면을 정하기 어렵기 때문에 오목 세계 선수권에서 쓰는 오프닝이에요.", "The opening used at the Gomoku World Championship, because a fair three-stone position is hard to set."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "rif": {
       "label": "RIF",
-      "tagline": ["The classic renju opening: centre, 3×3, 5×5, then white may swap.", "The classic renju opening: centre, 3×3, 5×5, then white may swap."],
+      "tagline": ["고전적인 렌주 오프닝이에요. 중앙, 3×3, 5×5 순서이고, 그다음 백이 스왑할 수 있어요.", "The classic renju opening: centre, 3×3, 5×5, then white may swap."],
       "rules": [
-        ["Black opens at tengen.", "Black opens at tengen."],
-        ["White's first stone must touch it, inside the central 3×3.", "White's first stone must touch it, inside the central 3×3."],
-        ["Black's second stone must land inside the central 5×5.", "Black's second stone must land inside the central 5×5."],
-        ["White then chooses to keep white or take black. The full tournament rule also has black offer two fifth moves for white to reject one; that step is not enforced here.", "White then chooses to keep white or take black. The full tournament rule also has black offer two fifth moves for white to reject one; that step is not enforced here."]
+        ["흑은 tengen에서 시작해요.", "Black opens at tengen."],
+        ["백의 첫 돌은 그 돌에 맞닿게, 중앙 3×3 안에 놓아야 해요.", "White's first stone must touch it, inside the central 3×3."],
+        ["흑의 두 번째 돌은 중앙 5×5 안에 놓아야 해요.", "Black's second stone must land inside the central 5×5."],
+        ["그다음 백은 백을 유지할지 흑을 가져올지 골라요. 전체 토너먼트 규칙에는 흑이 다섯 번째 수 두 가지를 제시하고 백이 그중 하나를 거부하는 단계도 있어요. 그 단계는 여기서 적용하지 않아요.", "White then chooses to keep white or take black. The full tournament rule also has black offer two fifth moves for white to reject one; that step is not enforced here."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "sakata": {
       "label": "Sakata",
-      "tagline": ["The RIF start and swap; then the fifth stone stays inside the 7×7.", "The RIF start and swap; then the fifth stone stays inside the 7×7."],
+      "tagline": ["RIF의 시작과 스왑은 같고, 그다음 다섯 번째 돌은 7×7 안에 있어야 해요.", "The RIF start and swap; then the fifth stone stays inside the 7×7."],
       "rules": [
-        ["Black opens at tengen, white's first stone touches it inside the 3×3, and black's second lands inside the 5×5.", "Black opens at tengen, white's first stone touches it inside the 3×3, and black's second lands inside the 5×5."],
-        ["White then chooses to keep white or take black.", "White then chooses to keep white or take black."],
-        ["White's second stone, move four, may go anywhere.", "White's second stone, move four, may go anywhere."],
-        ["Black's third stone, move five, must land inside the central 7×7. There is one fifth move, not a choice of them, which is what sets Sakata apart from the RIF rule.", "Black's third stone, move five, must land inside the central 7×7. There is one fifth move, not a choice of them, which is what sets Sakata apart from the RIF rule."]
+        ["흑은 tengen에서 시작하고, 백의 첫 돌은 3×3 안에서 그 돌에 맞닿고, 흑의 두 번째 돌은 5×5 안에 놓여요.", "Black opens at tengen, white's first stone touches it inside the 3×3, and black's second lands inside the 5×5."],
+        ["그다음 백은 백을 유지할지 흑을 가져올지 골라요.", "White then chooses to keep white or take black."],
+        ["백의 두 번째 돌, 즉 네 번째 수는 어디에든 놓을 수 있어요.", "White's second stone, move four, may go anywhere."],
+        ["흑의 세 번째 돌, 즉 다섯 번째 수는 중앙 7×7 안에 놓아야 해요. 다섯 번째 수는 하나뿐이고 여러 개 중에서 고르는 것이 아니에요. 이것이 Sakata를 RIF 규칙과 구별해 줘요.", "Black's third stone, move five, must land inside the central 7×7. There is one fifth move, not a choice of them, which is what sets Sakata apart from the RIF rule."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "tarannikov": {
       "label": "Tarannikov",
-      "tagline": ["Five nested squares, and a chance to swap after each of the first five stones.", "Five nested squares, and a chance to swap after each of the first five stones."],
+      "tagline": ["중첩된 정사각형 다섯 개, 그리고 처음 다섯 돌 뒤마다 스왑할 기회가 있어요.", "Five nested squares, and a chance to swap after each of the first five stones."],
       "rules": [
-        ["The first stone goes on tengen; the second inside the 3×3, the third inside the 5×5, the fourth inside the 7×7 and the fifth inside the 9×9.", "The first stone goes on tengen; the second inside the 3×3, the third inside the 5×5, the fourth inside the 7×7 and the fifth inside the 9×9."],
-        ["After each of those five stones, the player who did not lay it may swap colours or keep their own.", "After each of those five stones, the player who did not lay it may swap colours or keep their own."],
-        ["Colours alternate as usual throughout; only the seats holding them change.", "Colours alternate as usual throughout; only the seats holding them change."],
-        ["From the sixth stone the game is unrestricted. Because the swap comes so often, an unbalanced stone at any point simply hands its colour away.", "From the sixth stone the game is unrestricted. Because the swap comes so often, an unbalanced stone at any point simply hands its colour away."]
+        ["첫 돌은 tengen에, 두 번째는 3×3 안에, 세 번째는 5×5 안에, 네 번째는 7×7 안에, 다섯 번째는 9×9 안에 놓아요.", "The first stone goes on tengen; the second inside the 3×3, the third inside the 5×5, the fourth inside the 7×7 and the fifth inside the 9×9."],
+        ["그 다섯 돌 각각을 놓은 뒤, 그 돌을 놓지 않은 플레이어가 색을 바꾸거나 자기 색을 유지할 수 있어요.", "After each of those five stones, the player who did not lay it may swap colours or keep their own."],
+        ["색은 내내 평소처럼 번갈아 두고, 바뀌는 것은 그 색을 가진 자리뿐이에요.", "Colours alternate as usual throughout; only the seats holding them change."],
+        ["여섯 번째 돌부터는 제한이 없어요. 스왑이 그렇게 자주 있기 때문에, 균형이 맞지 않는 돌은 어느 시점에서든 그냥 그 색을 내주는 셈이에요.", "From the sixth stone the game is unrestricted. Because the swap comes so often, an unbalanced stone at any point simply hands its colour away."]
       ],
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "handicaps": {
     "doubleThree": {
-      "description": ["May not make two open threes with one stone.", "May not make two open threes with one stone."],
-      "from": ["Renju, Omok", "Renju, Omok"],
-      "label": ["No double three", "No double three"],
-      "ask": "Awaiting translation."
+      "description": ["돌 하나로 열린 3을 두 개 만들 수 없어요.", "May not make two open threes with one stone."],
+      "from": ["렌주, 한국식 오목", "Renju, Omok"],
+      "label": ["삼삼 금지", "No double three"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "doubleFour": {
-      "description": ["May not make two fours with one stone.", "May not make two fours with one stone."],
-      "from": ["Renju", "Renju"],
-      "label": ["No double four", "No double four"],
-      "ask": "Awaiting translation."
+      "description": ["돌 하나로 4를 두 개 만들 수 없어요.", "May not make two fours with one stone."],
+      "from": ["렌주", "Renju"],
+      "label": ["사사 금지", "No double four"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "overline": {
-      "description": ["May not make six or more in a row at all, and six never wins.", "May not make six or more in a row at all, and six never wins."],
-      "from": ["Renju", "Renju"],
-      "label": ["No overline", "No overline"],
-      "ask": "Awaiting translation."
+      "description": ["여섯 개 이상을 한 줄로 만들 수 없고, 여섯 개는 절대 이기지 못해요.", "May not make six or more in a row at all, and six never wins."],
+      "from": ["렌주", "Renju"],
+      "label": ["장목 금지", "No overline"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "exactLine": {
-      "description": ["An overline does not win; the line must be exactly the length.", "An overline does not win; the line must be exactly the length."],
-      "from": ["Tournament Gomoku, Renju", "Tournament Gomoku, Renju"],
-      "label": ["Exactly five", "Exactly five"],
-      "ask": "Awaiting translation."
+      "description": ["장목은 이기지 못해요. 줄은 정확히 그 길이여야 해요.", "An overline does not win; the line must be exactly the length."],
+      "from": ["토너먼트 오목, 렌주", "Tournament Gomoku, Renju"],
+      "label": ["정확히 5개", "Exactly five"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "openLine": {
-      "description": ["A line shut in at both ends by the opponent does not win.", "A line shut in at both ends by the opponent does not win."],
+      "description": ["양끝이 상대에게 막힌 줄은 이기지 못해요.", "A line shut in at both ends by the opponent does not win."],
       "from": ["Caro", "Caro"],
-      "label": ["Open line only", "Open line only"],
-      "ask": "Awaiting translation."
+      "label": ["열린 줄만", "Open line only"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longerLine": {
-      "description": ["Needs one more stone in a row than the opponent.", "Needs one more stone in a row than the opponent."],
-      "from": ["A traditional gomoku handicap", "A traditional gomoku handicap"],
-      "label": ["One more in a row", "One more in a row"],
-      "ask": "Awaiting translation."
+      "description": ["상대보다 한 줄에 돌이 하나 더 필요해요.", "Needs one more stone in a row than the opponent."],
+      "from": ["전통적인 오목 핸디캡", "A traditional gomoku handicap"],
+      "label": ["한 줄에 하나 더", "One more in a row"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "singleStone": {
-      "description": ["Places one stone a turn where the game gives two.", "Places one stone a turn where the game gives two."],
-      "from": ["Connect6", "Connect6"],
-      "label": ["One stone a turn", "One stone a turn"],
-      "ask": "Awaiting translation."
+      "description": ["게임에서 두 개씩 놓는 곳에서도 한 차례에 돌 하나만 놓아요.", "Places one stone a turn where the game gives two."],
+      "from": ["커넥트6", "Connect6"],
+      "label": ["한 차례에 돌 하나", "One stone a turn"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "noCaptures": {
-      "description": ["Flanking a pair takes nothing.", "Flanking a pair takes nothing."],
+      "description": ["한 쌍을 끼워도 아무것도 따내지 못해요.", "Flanking a pair takes nothing."],
       "from": ["Ninuki-renju", "Ninuki-renju"],
-      "label": ["No captures", "No captures"],
-      "ask": "Awaiting translation."
+      "label": ["따내기 없음", "No captures"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "secondStone": {
     "0": {
-      "label": ["Anywhere", "Anywhere"],
-      "ask": "Awaiting translation."
+      "label": ["어디든", "Anywhere"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "2": {
-      "label": ["Outside the central 5×5", "Outside the central 5×5"],
-      "ask": "Awaiting translation."
+      "label": ["중앙 5×5 밖", "Outside the central 5×5"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "3": {
-      "label": ["Outside the central 7×7", "Outside the central 7×7"],
-      "ask": "Awaiting translation."
+      "label": ["중앙 7×7 밖", "Outside the central 7×7"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

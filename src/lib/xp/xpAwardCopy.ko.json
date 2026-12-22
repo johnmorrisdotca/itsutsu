@@ -1,541 +1,541 @@
 {
   "awards": {
     "joined": {
-      "label": "Joined",
-      "blurb": "For being here at all. Once, ever.",
-      "sentence": "Welcome to Itsutsu.",
+      "label": "가입",
+      "blurb": "여기에 와 준 것만으로 받아요. 평생 한 번만이에요.",
+      "sentence": "Itsutsu에 오신 것을 환영해요.",
       "back": "Joined. For being here at all. Once, ever.. Welcome to Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dailyVisit": {
-      "label": "A new day",
-      "blurb": "For looking in, once a day.",
-      "sentence": "Good to see you again.",
+      "label": "새로운 하루",
+      "blurb": "하루에 한 번 들러 준 것에 대한 보상이에요.",
+      "sentence": "다시 만나서 반가워요.",
       "back": "A new day. For looking in, once a day.. Good to see you again.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dayStreak7": {
-      "label": "Seven days running",
-      "blurb": "For a week of days without missing one.",
-      "sentence": "Seven days in a row.",
+      "label": "7일 연속",
+      "blurb": "하루도 빼먹지 않고 일주일을 채운 것에 대한 보상이에요.",
+      "sentence": "7일 연속이에요.",
       "back": "Seven days running. For a week of days without missing one.. Seven days in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dayStreak30": {
-      "label": "Thirty days running",
-      "blurb": "For a month of days without missing one.",
-      "sentence": "Thirty days in a row.",
+      "label": "30일 연속",
+      "blurb": "하루도 빼먹지 않고 한 달을 채운 것에 대한 보상이에요.",
+      "sentence": "30일 연속이에요.",
       "back": "Thirty days running. For a month of days without missing one.. Thirty days in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dayStreak100": {
-      "label": "A hundred days running",
-      "blurb": "For a hundred days without missing one.",
-      "sentence": "A hundred days in a row.",
+      "label": "100일 연속",
+      "blurb": "하루도 빼먹지 않고 100일을 채운 것에 대한 보상이에요.",
+      "sentence": "100일 연속이에요.",
       "back": "A hundred days running. For a hundred days without missing one.. A hundred days in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dayStreak365": {
-      "label": "A year running",
-      "blurb": "For a whole year without missing a day. It repeats, so it is worth repeating for.",
-      "sentence": "A year without missing a day.",
+      "label": "1년 연속",
+      "blurb": "하루도 빼먹지 않고 1년을 채운 것에 대한 보상이에요. 반복해서 받을 수 있으니 계속할 만해요.",
+      "sentence": "하루도 빠짐없이 1년이에요.",
       "back": "A year running. For a whole year without missing a day. It repeats, so it is worth repeating for.. A year without missing a day.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "weekendGame": {
-      "label": "Weekend game",
-      "blurb": "For finishing a game at the weekend. Once a weekend.",
-      "sentence": "A game at the weekend.",
+      "label": "주말 게임",
+      "blurb": "주말에 게임을 끝낸 것에 대한 보상이에요. 주말마다 한 번이에요.",
+      "sentence": "주말에 한 게임이에요.",
       "back": "Weekend game. For finishing a game at the weekend. Once a weekend.. A game at the weekend.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "backFromAway": {
-      "label": "Back from away",
-      "blurb": "For coming back after time away.",
-      "sentence": "Welcome back.",
+      "label": "자리 비움 후 복귀",
+      "blurb": "쉬었다가 돌아온 것에 대한 보상이에요.",
+      "sentence": "돌아온 것을 환영해요.",
       "back": "Back from away. For coming back after time away.. Welcome back.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearHere": {
-      "label": "A year on Itsutsu",
-      "blurb": "For every year since you joined, with a hundred games played here.",
-      "sentence": "Another year on Itsutsu.",
+      "label": "Itsutsu에서 1년",
+      "blurb": "가입한 뒤 매년, 여기서 100게임을 플레이한 것에 대한 보상이에요.",
+      "sentence": "Itsutsu에서 또 한 해예요.",
       "back": "A year on Itsutsu. For every year since you joined, with a hundred games played here.. Another year on Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearsHere5": {
-      "label": "Five years on Itsutsu",
-      "blurb": "For five years since you joined, with a hundred games played here. Once.",
-      "sentence": "Five years on Itsutsu.",
+      "label": "Itsutsu에서 5년",
+      "blurb": "가입한 지 5년이 되고 여기서 100게임을 플레이한 것에 대한 보상이에요. 한 번만이에요.",
+      "sentence": "Itsutsu에서 5년이에요.",
       "back": "Five years on Itsutsu. For five years since you joined, with a hundred games played here. Once.. Five years on Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearsHere10": {
-      "label": "Ten years on Itsutsu",
-      "blurb": "For ten years since you joined, with a hundred games played here. Once.",
-      "sentence": "Ten years on Itsutsu.",
+      "label": "Itsutsu에서 10년",
+      "blurb": "가입한 지 10년이 되고 여기서 100게임을 플레이한 것에 대한 보상이에요. 한 번만이에요.",
+      "sentence": "Itsutsu에서 10년이에요.",
       "back": "Ten years on Itsutsu. For ten years since you joined, with a hundred games played here. Once.. Ten years on Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstGameEver": {
-      "label": "Your first game",
-      "blurb": "For finishing your very first game here.",
-      "sentence": "Your first game on Itsutsu.",
+      "label": "첫 게임",
+      "blurb": "여기서 첫 게임을 끝낸 것에 대한 보상이에요.",
+      "sentence": "Itsutsu에서의 첫 게임이에요.",
       "back": "Your first game. For finishing your very first game here.. Your first game on Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "gameFinished": {
-      "label": "Game finished",
-      "blurb": "For seeing a game through, won or lost.",
-      "sentence": "A game seen through.",
+      "label": "게임 완료",
+      "blurb": "이기든 지든 게임을 끝까지 한 것에 대한 보상이에요.",
+      "sentence": "끝까지 한 게임이에요.",
       "back": "Game finished. For seeing a game through, won or lost.. A game seen through.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "gameWon": {
-      "label": "Game won",
-      "blurb": "For winning one, on top of what finishing it paid.",
-      "sentence": "A game won.",
+      "label": "게임 승리",
+      "blurb": "한 판을 이긴 것에 대한 보상으로, 끝낸 것에 대한 보상에 더해져요.",
+      "sentence": "이긴 게임이에요.",
       "back": "Game won. For winning one, on top of what finishing it paid.. A game won.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wonVsPerson": {
-      "label": "Won against a person",
-      "blurb": "On top of the win, for beating somebody rather than something.",
-      "sentence": "Beat a real person.",
+      "label": "사람을 이김",
+      "blurb": "승리에 더해, 무언가가 아니라 누군가를 이긴 것에 대한 보상이에요.",
+      "sentence": "진짜 사람을 이겼어요.",
       "back": "Won against a person. On top of the win, for beating somebody rather than something.. Beat a real person.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wonVsBuddy": {
-      "label": "Won against a buddy",
-      "blurb": "On top again, for beating somebody on your buddy list.",
-      "sentence": "Beat one of your buddies.",
+      "label": "친구를 이김",
+      "blurb": "거기에 더해, 친구 목록에 있는 사람을 이긴 것에 대한 보상이에요.",
+      "sentence": "친구 중 한 명을 이겼어요.",
       "back": "Won against a buddy. On top again, for beating somebody on your buddy list.. Beat one of your buddies.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "revengeWin": {
-      "label": "Turned it around",
-      "blurb": "For beating somebody at a game they had beaten you at. Once per rivalry.",
-      "sentence": "You turned that one around.",
+      "label": "판을 뒤집음",
+      "blurb": "예전에 나를 이긴 사람을 그 게임에서 이긴 것에 대한 보상이에요. 라이벌 관계마다 한 번이에요.",
+      "sentence": "그 게임을 뒤집었어요.",
       "back": "Turned it around. For beating somebody at a game they had beaten you at. Once per rivalry.. You turned that one around.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longGame": {
-      "label": "A long game",
-      "blurb": "For a game that went the distance.",
-      "sentence": "That one went the distance.",
+      "label": "긴 게임",
+      "blurb": "끝까지 간 게임에 대한 보상이에요.",
+      "sentence": "끝까지 간 게임이었어요.",
       "back": "A long game. For a game that went the distance.. That one went the distance.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "comeback": {
-      "label": "A comeback",
-      "blurb": "For winning a game you were losing.",
-      "sentence": "Won from behind.",
+      "label": "역전승",
+      "blurb": "지고 있던 게임을 이긴 것에 대한 보상이에요.",
+      "sentence": "뒤에서 따라잡아 이겼어요.",
       "back": "A comeback. For winning a game you were losing.. Won from behind.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winStreak3": {
-      "label": "Three in a row",
-      "blurb": "For three wins without a loss between them.",
-      "sentence": "Three wins in a row.",
+      "label": "3연승",
+      "blurb": "중간에 패배 없이 세 번 이긴 것에 대한 보상이에요.",
+      "sentence": "3연승이에요.",
       "back": "Three in a row. For three wins without a loss between them.. Three wins in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winStreak5": {
-      "label": "Five in a row",
-      "blurb": "For five wins without a loss between them.",
-      "sentence": "Five wins in a row.",
+      "label": "5연승",
+      "blurb": "중간에 패배 없이 다섯 번 이긴 것에 대한 보상이에요.",
+      "sentence": "5연승이에요.",
       "back": "Five in a row. For five wins without a loss between them.. Five wins in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winStreak10": {
-      "label": "Ten in a row",
-      "blurb": "For ten wins without a loss between them.",
-      "sentence": "Ten wins in a row.",
+      "label": "10연승",
+      "blurb": "중간에 패배 없이 열 번 이긴 것에 대한 보상이에요.",
+      "sentence": "10연승이에요.",
       "back": "Ten in a row. For ten wins without a loss between them.. Ten wins in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "upsetWin": {
-      "label": "An upset",
-      "blurb": "On top of the win, for beating an established player rated at least a hundred above you.",
-      "sentence": "You beat somebody better than you.",
+      "label": "이변",
+      "blurb": "승리에 더해, 나보다 레이팅이 100 이상 높은 확정 레이팅 플레이어를 이긴 것에 대한 보상이에요.",
+      "sentence": "나보다 잘하는 사람을 이겼어요.",
       "back": "An upset. On top of the win, for beating an established player rated at least a hundred above you.. You beat somebody better than you.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "bigUpsetWin": {
-      "label": "A big upset",
-      "blurb": "On top of the win, for beating an established player rated at least two hundred above you.",
-      "sentence": "You beat somebody far better than you.",
+      "label": "큰 이변",
+      "blurb": "승리에 더해, 나보다 레이팅이 200 이상 높은 확정 레이팅 플레이어를 이긴 것에 대한 보상이에요.",
+      "sentence": "나보다 훨씬 잘하는 사람을 이겼어요.",
       "back": "A big upset. On top of the win, for beating an established player rated at least two hundred above you.. You beat somebody far better than you.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "giantKilled": {
-      "label": "A giant killed",
-      "blurb": "On top of the win, for beating a highly ranked player rated at least three hundred above you.",
-      "sentence": "You beat one of the best players here.",
+      "label": "거인 사냥",
+      "blurb": "승리에 더해, 나보다 레이팅이 300 이상 높은 상위 플레이어를 이긴 것에 대한 보상이에요.",
+      "sentence": "여기서 손꼽히는 플레이어를 이겼어요.",
       "back": "A giant killed. On top of the win, for beating a highly ranked player rated at least three hundred above you.. You beat one of the best players here.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstOfVariant": {
-      "label": "A game you had not played",
-      "blurb": "For your first game of a game. There are {games} of them.",
-      "sentence": "A game you had never played.",
+      "label": "해 보지 않은 게임",
+      "blurb": "한 게임의 첫 대국에 대한 보상이에요. 모두 {games}개가 있어요.",
+      "sentence": "해 보지 않았던 게임이에요.",
       "back": "A game you had not played. For your first game of a game. There are {games} of them.. A game you had never played.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstWinAtVariant": {
-      "label": "First win at a game",
-      "blurb": "For your first win at one of the {games}.",
-      "sentence": "Your first win at this one.",
+      "label": "한 게임에서의 첫 승",
+      "blurb": "{games}개 중 하나에서 첫 승을 한 것에 대한 보상이에요.",
+      "sentence": "이 게임에서의 첫 승이에요.",
       "back": "First win at a game. For your first win at one of the {games}.. Your first win at this one.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstOfFamily": {
-      "label": "A family you had not met",
-      "blurb": "For your first game from one of the {families} families.",
-      "sentence": "A whole family you had not met.",
+      "label": "만나지 못한 계열",
+      "blurb": "{families}개 계열 중 하나에서 첫 게임을 한 것에 대한 보상이에요.",
+      "sentence": "만나지 못했던 계열을 통째로 만났어요.",
       "back": "A family you had not met. For your first game from one of the {families} families.. A whole family you had not met.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyFamilyPlayed": {
-      "label": "Every family played",
-      "blurb": "For playing a game from all {families} families.",
-      "sentence": "All {families} families played.",
+      "label": "모든 계열 플레이",
+      "blurb": "{families}개 계열 모두에서 게임을 한 것에 대한 보상이에요.",
+      "sentence": "{families}개 계열을 모두 해 봤어요.",
       "back": "Every family played. For playing a game from all {families} families.. All {families} families played.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyVariantPlayed": {
-      "label": "Every game played",
-      "blurb": "For playing all {games} games on the site.",
-      "sentence": "All {games} games played.",
+      "label": "모든 게임 플레이",
+      "blurb": "사이트의 {games}개 게임을 모두 해 본 것에 대한 보상이에요.",
+      "sentence": "{games}개 게임을 모두 해 봤어요.",
       "back": "Every game played. For playing all {games} games on the site.. All {games} games played.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyVariantWonInFamily": {
-      "label": "A family won",
-      "blurb": "For winning at every game in a family of more than one game. Paid on the win that completes it.",
-      "sentence": "You have won at every game in this family.",
+      "label": "계열 정복",
+      "blurb": "게임이 둘 이상인 계열의 모든 게임에서 이긴 것에 대한 보상이에요. 그것을 완성하는 승리에서 지급돼요.",
+      "sentence": "이 계열의 모든 게임에서 이겼어요.",
       "back": "A family won. For winning at every game in a family of more than one game. Paid on the win that completes it.. You have won at every game in this family.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "puzzleSolved": {
-      "label": "Puzzle solved",
-      "blurb": "For solving a puzzle right through, checked by the site. The same puzzle pays once.",
-      "sentence": "A puzzle solved.",
+      "label": "퍼즐 해결",
+      "blurb": "사이트가 확인한, 퍼즐을 끝까지 푼 것에 대한 보상이에요. 같은 퍼즐은 한 번만 지급돼요.",
+      "sentence": "퍼즐을 풀었어요.",
       "back": "Puzzle solved. For solving a puzzle right through, checked by the site. The same puzzle pays once.. A puzzle solved.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "puzzleEnded": {
-      "label": "Puzzle played out",
-      "blurb": "For playing a puzzle to its end without solving it: a word to its last guess, or any puzzle until its clock runs out. The same puzzle pays once.",
-      "sentence": "A puzzle played to the end.",
+      "label": "퍼즐을 끝까지 함",
+      "blurb": "풀지는 못했어도 끝까지 한 퍼즐에 대한 보상이에요. 단어 퍼즐은 마지막 추측까지, 다른 퍼즐은 시간이 다 될 때까지예요. 같은 퍼즐은 한 번만 지급돼요.",
+      "sentence": "끝까지 한 퍼즐이에요.",
       "back": "Puzzle played out. For playing a puzzle to its end without solving it: a word to its last guess, or any puzzle until its clock runs out. The same puzzle pays once.. A puzzle played to the end.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "raceWon": {
-      "label": "Race won",
-      "blurb": "For the faster correct solve when two people race one puzzle.",
-      "sentence": "You won the race.",
+      "label": "경주 승리",
+      "blurb": "두 사람이 한 퍼즐로 경주할 때 정답을 더 빨리 푼 것에 대한 보상이에요.",
+      "sentence": "경주에서 이겼어요.",
       "back": "Race won. For the faster correct solve when two people race one puzzle.. You won the race.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins10": {
-      "label": "Ten wins at a game",
-      "blurb": "For your tenth win at one of the games. Once per game.",
-      "sentence": "Ten wins at this game.",
+      "label": "한 게임에서 10승",
+      "blurb": "게임 중 하나에서 10번째 승리를 거둔 것에 대한 보상이에요. 게임마다 한 번이에요.",
+      "sentence": "이 게임에서 10승이에요.",
       "back": "Ten wins at a game. For your tenth win at one of the games. Once per game.. Ten wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins100": {
-      "label": "A hundred wins at a game",
-      "blurb": "For your hundredth win at one of the games. Once per game.",
-      "sentence": "A hundred wins at this game.",
+      "label": "한 게임에서 100승",
+      "blurb": "게임 중 하나에서 100번째 승리를 거둔 것에 대한 보상이에요. 게임마다 한 번이에요.",
+      "sentence": "이 게임에서 100승이에요.",
       "back": "A hundred wins at a game. For your hundredth win at one of the games. Once per game.. A hundred wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins250": {
-      "label": "Two hundred and fifty wins",
-      "blurb": "For two hundred and fifty wins at one of the games. Once per game.",
-      "sentence": "Two hundred and fifty wins at this game.",
+      "label": "250승",
+      "blurb": "게임 중 하나에서 250승을 거둔 것에 대한 보상이에요. 게임마다 한 번이에요.",
+      "sentence": "이 게임에서 250승이에요.",
       "back": "Two hundred and fifty wins. For two hundred and fifty wins at one of the games. Once per game.. Two hundred and fifty wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins500": {
-      "label": "Five hundred wins at a game",
-      "blurb": "For five hundred wins at one of the games. Once per game.",
-      "sentence": "Five hundred wins at this game.",
+      "label": "한 게임에서 500승",
+      "blurb": "게임 중 하나에서 500승을 거둔 것에 대한 보상이에요. 게임마다 한 번이에요.",
+      "sentence": "이 게임에서 500승이에요.",
       "back": "Five hundred wins at a game. For five hundred wins at one of the games. Once per game.. Five hundred wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins1000": {
-      "label": "A thousand wins at a game",
-      "blurb": "For a thousand wins at one of the games. Once per game.",
-      "sentence": "A thousand wins at this game.",
+      "label": "한 게임에서 1,000승",
+      "blurb": "게임 중 하나에서 1,000승을 거둔 것에 대한 보상이에요. 게임마다 한 번이에요.",
+      "sentence": "이 게임에서 1,000승이에요.",
       "back": "A thousand wins at a game. For a thousand wins at one of the games. Once per game.. A thousand wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses10": {
-      "label": "Good Sport",
-      "blurb": "For ten losses at one game. Somebody needed a game worth winning.",
-      "sentence": "Ten losses at this game. A good sport.",
+      "label": "멋진 스포츠맨",
+      "blurb": "한 게임에서 10번 진 것에 대한 보상이에요. 누군가는 이길 만한 게임이 필요했으니까요.",
+      "sentence": "이 게임에서 10패예요. 멋진 스포츠맨이에요.",
       "back": "Good Sport. For ten losses at one game. Somebody needed a game worth winning.. Ten losses at this game. A good sport.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses50": {
-      "label": "Sparring Partner",
-      "blurb": "For fifty losses at one game. Everybody gets better against you.",
-      "sentence": "Fifty losses at this game. A sparring partner.",
+      "label": "스파링 파트너",
+      "blurb": "한 게임에서 50번 진 것에 대한 보상이에요. 모두가 나를 상대로 실력이 늘어요.",
+      "sentence": "이 게임에서 50패예요. 스파링 파트너예요.",
       "back": "Sparring Partner. For fifty losses at one game. Everybody gets better against you.. Fifty losses at this game. A sparring partner.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses100": {
-      "label": "Stepping Stone",
-      "blurb": "For a hundred losses at one game. Winners climbed on you, and thank you.",
-      "sentence": "A hundred losses at this game. A stepping stone.",
+      "label": "디딤돌",
+      "blurb": "한 게임에서 100번 진 것에 대한 보상이에요. 승자들이 나를 딛고 올라갔고, 고마워요.",
+      "sentence": "이 게임에서 100패예요. 디딤돌이에요.",
       "back": "Stepping Stone. For a hundred losses at one game. Winners climbed on you, and thank you.. A hundred losses at this game. A stepping stone.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses250": {
-      "label": "Worthy Opponent",
-      "blurb": "For two hundred and fifty losses at one game, and still sitting down to play.",
-      "sentence": "Two hundred and fifty losses at this game. A worthy opponent.",
+      "label": "훌륭한 상대",
+      "blurb": "한 게임에서 250번 지고도 계속 자리에 앉아 둔 것에 대한 보상이에요.",
+      "sentence": "이 게임에서 250패예요. 훌륭한 상대예요.",
       "back": "Worthy Opponent. For two hundred and fifty losses at one game, and still sitting down to play.. Two hundred and fifty losses at this game. A worthy opponent.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses500": {
-      "label": "Never Gives Up",
-      "blurb": "For five hundred losses at one game. Nobody could make you stop.",
-      "sentence": "Five hundred losses at this game. You never give up.",
+      "label": "포기를 모르는 사람",
+      "blurb": "한 게임에서 500번 진 것에 대한 보상이에요. 아무도 나를 멈추게 할 수 없었어요.",
+      "sentence": "이 게임에서 500패예요. 절대 포기하지 않아요.",
       "back": "Never Gives Up. For five hundred losses at one game. Nobody could make you stop.. Five hundred losses at this game. You never give up.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses1000": {
-      "label": "Legend of Grit",
-      "blurb": "For a thousand losses at one game. A legend of grit.",
-      "sentence": "A thousand losses at this game. A legend of grit.",
+      "label": "끈기의 전설",
+      "blurb": "한 게임에서 1,000번 진 것에 대한 보상이에요. 끈기의 전설이에요.",
+      "sentence": "이 게임에서 1,000패예요. 끈기의 전설이에요.",
       "back": "Legend of Grit. For a thousand losses at one game. A legend of grit.. A thousand losses at this game. A legend of grit.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "draws10": {
-      "label": "Stalemate Artist",
-      "blurb": "For ten drawn games at one game. Nobody got past you, and you got past nobody.",
-      "sentence": "Ten draws at this game. A stalemate artist.",
+      "label": "무승부의 달인",
+      "blurb": "한 게임에서 10번 비긴 것에 대한 보상이에요. 아무도 나를 넘지 못했고, 나도 아무도 넘지 못했어요.",
+      "sentence": "이 게임에서 10무예요. 무승부의 달인이에요.",
       "back": "Stalemate Artist. For ten drawn games at one game. Nobody got past you, and you got past nobody.. Ten draws at this game. A stalemate artist.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouse": {
-      "label": "Full House",
-      "blurb": "For your first full board: twenty games at once, every one of them answered by an opponent.",
-      "sentence": "A full house. Twenty games on the go.",
+      "label": "풀 하우스",
+      "blurb": "처음으로 판을 가득 채운 것에 대한 보상이에요. 동시에 진행하는 20게임 모두에서 상대가 응답했어요.",
+      "sentence": "풀 하우스예요. 20게임이 진행 중이에요.",
       "back": "Full House. For your first full board: twenty games at once, every one of them answered by an opponent.. A full house. Twenty games on the go.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "cleanSweepFirst": {
-      "label": "First Clean Sweep",
-      "blurb": "On top of the day's Clean Sweep, for the first day you kept a full board moving. Once.",
-      "sentence": "Your first clean sweep.",
+      "label": "첫 클린 스윕",
+      "blurb": "그날의 클린 스윕에 더해, 판을 가득 채운 채 계속 움직인 첫날에 대한 보상이에요. 한 번만이에요.",
+      "sentence": "첫 클린 스윕이에요.",
       "back": "First Clean Sweep. On top of the day's Clean Sweep, for the first day you kept a full board moving. Once.. Your first clean sweep.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "cleanSweep": {
-      "label": "Clean Sweep",
-      "blurb": "For a day at a full board with nothing left waiting on your move, and moves made that day.",
-      "sentence": "A clean sweep: nothing left waiting on you.",
+      "label": "클린 스윕",
+      "blurb": "판이 가득 찬 하루에 내 수를 기다리는 게임이 하나도 없고, 그날 수도 둔 것에 대한 보상이에요.",
+      "sentence": "클린 스윕이에요. 내 수를 기다리는 게임이 하나도 없어요.",
       "back": "Clean Sweep. For a day at a full board with nothing left waiting on your move, and moves made that day.. A clean sweep: nothing left waiting on you.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo7": {
-      "label": "Full House Combo ×7",
-      "blurb": "For seven clean sweeps in a row: a full board, kept moving, every day for a week.",
-      "sentence": "Seven days of full houses, kept moving.",
+      "label": "풀 하우스 콤보 ×7",
+      "blurb": "클린 스윕 7번 연속에 대한 보상이에요. 판을 가득 채우고 계속 움직인 일주일이에요.",
+      "sentence": "풀 하우스를 유지한 7일이에요.",
       "back": "Full House Combo ×7. For seven clean sweeps in a row: a full board, kept moving, every day for a week.. Seven days of full houses, kept moving.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo15": {
-      "label": "Full House Combo ×15",
-      "blurb": "For fifteen clean sweeps in a row: a full board, kept moving, every day.",
-      "sentence": "Fifteen days of full houses, kept moving.",
+      "label": "풀 하우스 콤보 ×15",
+      "blurb": "클린 스윕 15번 연속에 대한 보상이에요. 판을 가득 채우고 매일 계속 움직였어요.",
+      "sentence": "풀 하우스를 유지한 15일이에요.",
       "back": "Full House Combo ×15. For fifteen clean sweeps in a row: a full board, kept moving, every day.. Fifteen days of full houses, kept moving.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo30": {
-      "label": "Full House Combo ×30",
-      "blurb": "For thirty clean sweeps in a row: a month at a full board, kept moving.",
-      "sentence": "Thirty days of full houses, kept moving.",
+      "label": "풀 하우스 콤보 ×30",
+      "blurb": "클린 스윕 30번 연속에 대한 보상이에요. 판을 가득 채우고 계속 움직인 한 달이에요.",
+      "sentence": "풀 하우스를 유지한 30일이에요.",
       "back": "Full House Combo ×30. For thirty clean sweeps in a row: a month at a full board, kept moving.. Thirty days of full houses, kept moving.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo60": {
-      "label": "Full House Combo ×60",
-      "blurb": "For sixty clean sweeps in a row: two months at a full board, kept moving.",
-      "sentence": "Sixty days of full houses, kept moving.",
+      "label": "풀 하우스 콤보 ×60",
+      "blurb": "클린 스윕 60번 연속에 대한 보상이에요. 판을 가득 채우고 계속 움직인 두 달이에요.",
+      "sentence": "풀 하우스를 유지한 60일이에요.",
       "back": "Full House Combo ×60. For sixty clean sweeps in a row: two months at a full board, kept moving.. Sixty days of full houses, kept moving.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo120": {
-      "label": "Full House Combo ×120",
-      "blurb": "For a hundred and twenty clean sweeps in a row: four months at a full board.",
-      "sentence": "A hundred and twenty days of full houses.",
+      "label": "풀 하우스 콤보 ×120",
+      "blurb": "클린 스윕 120번 연속에 대한 보상이에요. 판을 가득 채운 넉 달이에요.",
+      "sentence": "풀 하우스 120일이에요.",
       "back": "Full House Combo ×120. For a hundred and twenty clean sweeps in a row: four months at a full board.. A hundred and twenty days of full houses.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo250": {
-      "label": "Full House Combo ×250",
-      "blurb": "For two hundred and fifty clean sweeps in a row at a full board.",
-      "sentence": "Two hundred and fifty days of full houses.",
+      "label": "풀 하우스 콤보 ×250",
+      "blurb": "판을 가득 채운 채 클린 스윕 250번 연속에 대한 보상이에요.",
+      "sentence": "풀 하우스 250일이에요.",
       "back": "Full House Combo ×250. For two hundred and fifty clean sweeps in a row at a full board.. Two hundred and fifty days of full houses.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo500": {
-      "label": "Full House Combo ×500",
-      "blurb": "For five hundred clean sweeps in a row at a full board.",
-      "sentence": "Five hundred days of full houses.",
+      "label": "풀 하우스 콤보 ×500",
+      "blurb": "판을 가득 채운 채 클린 스윕 500번 연속에 대한 보상이에요.",
+      "sentence": "풀 하우스 500일이에요.",
       "back": "Full House Combo ×500. For five hundred clean sweeps in a row at a full board.. Five hundred days of full houses.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo1000": {
-      "label": "Full House Combo ×1000",
-      "blurb": "For a thousand clean sweeps in a row at a full board. Nobody gets here by accident.",
-      "sentence": "A thousand days of full houses.",
+      "label": "풀 하우스 콤보 ×1000",
+      "blurb": "판을 가득 채운 채 클린 스윕 1,000번 연속에 대한 보상이에요. 우연히 여기까지 오는 사람은 없어요.",
+      "sentence": "풀 하우스 1,000일이에요.",
       "back": "Full House Combo ×1000. For a thousand clean sweeps in a row at a full board. Nobody gets here by accident.. A thousand days of full houses.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "gradeBeaten": {
-      "label": "A grade beaten",
-      "blurb": "For your first win against one of the five computer grades.",
-      "sentence": "A computer grade beaten.",
+      "label": "물리친 등급",
+      "blurb": "봇 등급 다섯 가지 중 하나를 처음 이긴 것에 대한 보상이에요.",
+      "sentence": "봇 등급 하나를 이겼어요.",
       "back": "A grade beaten. For your first win against one of the five computer grades.. A computer grade beaten.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyGradeBeaten": {
-      "label": "Every grade beaten",
-      "blurb": "For beating all five computer grades. The hardest ordinary goal here.",
-      "sentence": "All five grades beaten.",
+      "label": "모든 등급 격파",
+      "blurb": "봇 등급 다섯 가지를 모두 이긴 것에 대한 보상이에요. 여기서 가장 어려운 일반 목표예요.",
+      "sentence": "5개 등급을 모두 이겼어요.",
       "back": "Every grade beaten. For beating all five computer grades. The hardest ordinary goal here.. All five grades beaten.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "specialistBeaten": {
-      "label": "A specialist beaten",
-      "blurb": "For beating one of the two specialists at their own game.",
-      "sentence": "A specialist beaten at their own game.",
+      "label": "전문가 격파",
+      "blurb": "두 전문 봇 중 하나를 그 봇의 게임에서 이긴 것에 대한 보상이에요.",
+      "sentence": "전문가를 그 전문 분야에서 이겼어요.",
       "back": "A specialist beaten. For beating one of the two specialists at their own game.. A specialist beaten at their own game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstBuddy": {
-      "label": "Your first buddy",
-      "blurb": "For adding somebody to your buddy list for the first time.",
-      "sentence": "Your first buddy.",
+      "label": "첫 친구",
+      "blurb": "처음으로 친구 목록에 누군가를 추가한 것에 대한 보상이에요.",
+      "sentence": "첫 친구예요.",
       "back": "Your first buddy. For adding somebody to your buddy list for the first time.. Your first buddy.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "buddyAdded": {
-      "label": "A buddy added",
-      "blurb": "For adding somebody to your buddy list.",
-      "sentence": "A buddy added.",
+      "label": "친구 추가",
+      "blurb": "친구 목록에 누군가를 추가한 것에 대한 보상이에요.",
+      "sentence": "친구를 추가했어요.",
       "back": "A buddy added. For adding somebody to your buddy list.. A buddy added.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "challengeSent": {
-      "label": "Game offered",
-      "blurb": "For offering somebody a game.",
-      "sentence": "Game offered.",
+      "label": "게임 신청",
+      "blurb": "누군가에게 게임을 신청한 것에 대한 보상이에요.",
+      "sentence": "게임을 신청했어요.",
       "back": "Game offered. For offering somebody a game.. Game offered.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "challengeAnswered": {
-      "label": "Offer answered",
-      "blurb": "For answering somebody's offer of a game with a move.",
-      "sentence": "Offer answered.",
+      "label": "신청에 응답",
+      "blurb": "누군가의 게임 신청에 수로 답한 것에 대한 보상이에요.",
+      "sentence": "신청에 응답했어요.",
       "back": "Offer answered. For answering somebody's offer of a game with a move.. Offer answered.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "rematchPlayed": {
-      "label": "A rematch",
-      "blurb": "For taking a rematch. A game worth playing twice.",
-      "sentence": "A rematch.",
+      "label": "재대결",
+      "blurb": "재대결을 한 것에 대한 보상이에요. 두 번 둘 만한 게임이에요.",
+      "sentence": "재대결이에요.",
       "back": "A rematch. For taking a rematch. A game worth playing twice.. A rematch.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "forkPlayed": {
-      "label": "A fork",
-      "blurb": "For playing a position on from the middle of a finished game.",
-      "sentence": "A position played on.",
+      "label": "갈림길",
+      "blurb": "끝난 게임의 중간 형세에서 이어서 둔 것에 대한 보상이에요.",
+      "sentence": "이어서 둔 형세예요.",
       "back": "A fork. For playing a position on from the middle of a finished game.. A position played on.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "timeGiven": {
-      "label": "Time given",
-      "blurb": "For giving your opponent more time when they needed it.",
-      "sentence": "That was sporting.",
+      "label": "시간 선물",
+      "blurb": "상대가 필요로 할 때 시간을 더 준 것에 대한 보상이에요.",
+      "sentence": "멋진 매너였어요.",
       "back": "Time given. For giving your opponent more time when they needed it.. That was sporting.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "applauseGiven": {
-      "label": "Applause given",
-      "blurb": "For applauding a game somebody played.",
-      "sentence": "Applause given.",
+      "label": "박수",
+      "blurb": "누군가가 둔 게임에 박수를 보낸 것에 대한 보상이에요.",
+      "sentence": "박수를 보냈어요.",
       "back": "Applause given. For applauding a game somebody played.. Applause given.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "nameSet": {
-      "label": "A name set",
-      "blurb": "For choosing what you are called here.",
-      "sentence": "Your name is set.",
+      "label": "이름 설정",
+      "blurb": "여기서 불릴 이름을 정한 것에 대한 보상이에요.",
+      "sentence": "이름을 정했어요.",
       "back": "A name set. For choosing what you are called here.. Your name is set.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "countrySet": {
-      "label": "A country set",
-      "blurb": "For saying where you are playing from.",
-      "sentence": "Your country is set.",
+      "label": "국가 설정",
+      "blurb": "어디에서 플레이하는지 알려 준 것에 대한 보상이에요.",
+      "sentence": "국가를 정했어요.",
       "back": "A country set. For saying where you are playing from.. Your country is set.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "bioSet": {
-      "label": "Something about you",
-      "blurb": "For writing a line about yourself on your page.",
-      "sentence": "Your page says something about you.",
+      "label": "나에 대한 한마디",
+      "blurb": "내 페이지에 나에 대한 한 줄을 쓴 것에 대한 보상이에요.",
+      "sentence": "내 페이지에 나에 대한 내용이 있어요.",
       "back": "Something about you. For writing a line about yourself on your page.. Your page says something about you.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wordsSet": {
-      "label": "Four words set",
-      "blurb": "For setting the four words that let you take a seat on any device.",
-      "sentence": "Your four words are set.",
+      "label": "단어 네 개 설정",
+      "blurb": "어느 기기에서든 자리에 앉을 수 있게 해 주는 단어 네 개를 정한 것에 대한 보상이에요.",
+      "sentence": "단어 네 개를 정했어요.",
       "back": "Four words set. For setting the four words that let you take a seat on any device.. Your four words are set.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "seatClaimedElsewhere": {
-      "label": "A seat on another device",
-      "blurb": "For taking your seat on somebody else's screen with your four words.",
-      "sentence": "You took your seat on another device.",
+      "label": "다른 기기의 자리",
+      "blurb": "다른 사람의 화면에서 단어 네 개로 내 자리에 앉은 것에 대한 보상이에요.",
+      "sentence": "다른 기기에서 내 자리에 앉았어요.",
       "back": "A seat on another device. For taking your seat on somebody else's screen with your four words.. You took your seat on another device.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "importedVolumes": {
     "importedGames": {
-      "label": "Games played elsewhere",
-      "blurb": "Credit for games finished on another site, from the record kept of them here.",
+      "label": "다른 곳에서 한 게임",
+      "blurb": "다른 사이트에서 끝낸 게임에 대한 점수로, 여기에 보관된 기록을 바탕으로 해요.",
       "back": "Games played elsewhere. Credit for games finished on another site, from the record kept of them here.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "importedWins": {
-      "label": "Games won elsewhere",
-      "blurb": "Credit for games won on another site, on top of finishing them.",
+      "label": "다른 곳에서 이긴 게임",
+      "blurb": "다른 사이트에서 이긴 게임에 대한 점수로, 끝낸 것에 대한 점수에 더해져요.",
       "back": "Games won elsewhere. Credit for games won on another site, on top of finishing them.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "importedTournamentGames": {
-      "label": "Tournament games elsewhere",
-      "blurb": "Credit for tournament games finished on another site, worth more than ordinary play.",
+      "label": "다른 곳의 토너먼트 게임",
+      "blurb": "다른 사이트에서 끝낸 토너먼트 게임에 대한 점수로, 일반 플레이보다 더 높아요.",
       "back": "Tournament games elsewhere. Credit for tournament games finished on another site, worth more than ordinary play.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "importedTournamentWins": {
-      "label": "Tournament wins elsewhere",
-      "blurb": "Credit for tournament games won on another site.",
+      "label": "다른 곳의 토너먼트 승리",
+      "blurb": "다른 사이트에서 이긴 토너먼트 게임에 대한 점수예요.",
       "back": "Tournament wins elsewhere. Credit for tournament games won on another site.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

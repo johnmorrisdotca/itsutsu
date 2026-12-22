@@ -1,86 +1,86 @@
 {
   "families": {
     "five-in-a-row": {
-      "blurb": ["The classic and its tournament forms. Start with Gomoku; the rest tighten the rules.", "The classic and its tournament forms. Start with Gomoku; the rest tighten the rules."],
-      "ask": "Awaiting translation."
+      "blurb": ["고전과 그 토너먼트 형식들이에요. 오목부터 시작하세요. 나머지는 규칙을 더 조인 거예요.", "The classic and its tournament forms. Start with Gomoku; the rest tighten the rules."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "drops": {
-      "blurb": ["Stones fall to the bottom of their column. Quick, and good on a phone.", "Stones fall to the bottom of their column. Quick, and good on a phone."],
-      "ask": "Awaiting translation."
+      "blurb": ["돌이 자기 열의 맨 아래로 떨어져요. 빠르고, 휴대폰에서 하기 좋아요.", "Stones fall to the bottom of their column. Quick, and good on a phone."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "flips": {
-      "blurb": ["Nothing is yours until the end. Bracket a run of the other colour and it turns, or take a pair off the board.", "Nothing is yours until the end. Bracket a run of the other colour and it turns, or take a pair off the board."],
-      "ask": "Awaiting translation."
+      "blurb": ["끝나기 전까지는 아무것도 내 것이 아니에요. 다른 색의 줄을 끼우면 뒤집히고, 또는 한 쌍을 판에서 따내요.", "Nothing is yours until the end. Bracket a run of the other colour and it turns, or take a pair off the board."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "strange-boards": {
-      "blurb": ["Boards that do not behave: edges that join, rocks in the way from the start or falling part way through, pieces laid from a queue, and quarters that turn.", "Boards that do not behave: edges that join, rocks in the way from the start or falling part way through, pieces laid from a queue, and quarters that turn."],
-      "ask": "Awaiting translation."
+      "blurb": ["판이 말을 안 들어요. 이어지는 가장자리, 처음부터 길을 막거나 도중에 떨어지는 바위, 대기열에서 놓는 조각, 돌아가는 사분면까지.", "Boards that do not behave: edges that join, rocks in the way from the start or falling part way through, pieces laid from a queue, and quarters that turn."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "checkers": {
-      "blurb": ["No lines, no queue, no board full of stones. Jump the other side's pieces off, or be left with no move at all.", "No lines, no queue, no board full of stones. Jump the other side's pieces off, or be left with no move at all."],
-      "ask": "Awaiting translation."
+      "blurb": ["줄도 대기열도 돌로 가득 찬 판도 없어요. 상대 말을 뛰어넘어 없애거나, 둘 수 있는 수가 하나도 없게 되세요.", "No lines, no queue, no board full of stones. Jump the other side's pieces off, or be left with no move at all."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "territory": {
-      "blurb": ["No lines to make. Win by where you stand when it ends: surround more of the board than the other side, join your own men or your two edges, reach the far side first, or leave the other side nowhere to go.", "No lines to make. Win by where you stand when it ends: surround more of the board than the other side, join your own men or your two edges, reach the far side first, or leave the other side nowhere to go."],
-      "ask": "Awaiting translation."
+      "blurb": ["만들 줄이 없어요. 끝났을 때 서 있는 위치로 이겨요. 상대보다 판을 더 많이 둘러싸거나, 내 말이나 내 두 가장자리를 잇거나, 맞은편에 먼저 닿거나, 상대가 갈 곳을 없애 보세요.", "No lines to make. Win by where you stand when it ends: surround more of the board than the other side, join your own men or your two edges, reach the far side first, or leave the other side nowhere to go."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "small-boards": {
-      "blurb": ["Games you can read to the end, games where the trick is what you must not do, and Nine Men's Morris, where men are laid, moved and taken.", "Games you can read to the end, games where the trick is what you must not do, and Nine Men's Morris, where men are laid, moved and taken."],
-      "ask": "Awaiting translation."
+      "blurb": ["끝까지 읽어 낼 수 있는 게임, 하지 말아야 할 것이 요령인 게임, 그리고 말을 놓고, 움직이고, 가져오는 나인 멘스 모리스예요.", "Games you can read to the end, games where the trick is what you must not do, and Nine Men's Morris, where men are laid, moved and taken."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "numbers": {
-      "blurb": ["Puzzles for one: a grid or a board, a few givens, and an answer to work out. Solve it on your own, against the clock.", "Puzzles for one: a grid or a board, a few givens, and an answer to work out. Solve it on your own, against the clock."],
-      "ask": "Awaiting translation."
+      "blurb": ["혼자 하는 퍼즐이에요. 격자나 판, 몇 개의 주어진 숫자, 그리고 풀어야 할 답이 있어요. 혼자서, 시계와 겨루며 풀어요.", "Puzzles for one: a grid or a board, a few givens, and an answer to work out. Solve it on your own, against the clock."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "logic": {
-      "blurb": ["Puzzles for one to reason out: bridges, pipes, pictures, stones, marbles, mahjong tiles and a cube to turn.", "Puzzles for one to reason out: bridges, pipes, pictures, stones, marbles, mahjong tiles and a cube to turn."],
-      "ask": "Awaiting translation."
+      "blurb": ["혼자서 논리로 풀어 가는 퍼즐이에요. 다리 잇기, 파이프, 그림, 돌, 구슬, 마작 타일, 돌려야 하는 큐브가 있어요.", "Puzzles for one to reason out: bridges, pipes, pictures, stones, marbles, mahjong tiles and a cube to turn."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "pencil": {
-      "blurb": ["Puzzles for one to work out with a pencil: cut a grid into rectangles, light every square, draw one loop, shade the repeats, add up the runs, number the regions, clear the mines and draw one line through every square.", "Puzzles for one to work out with a pencil: cut a grid into rectangles, light every square, draw one loop, shade the repeats, add up the runs, number the regions, clear the mines and draw one line through every square."],
-      "ask": "Awaiting translation."
+      "blurb": ["연필로 풀어 가는 혼자 하는 퍼즐이에요. 격자를 직사각형으로 나누고, 모든 칸을 밝히고, 하나의 고리를 그리고, 반복되는 것을 칠하고, 줄의 합을 맞추고, 영역에 번호를 매기고, 지뢰를 치우고, 모든 칸을 지나는 선 하나를 그려요.", "Puzzles for one to work out with a pencil: cut a grid into rectangles, light every square, draw one loop, shade the repeats, add up the runs, number the regions, clear the mines and draw one line through every square."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "cards": {
-      "blurb": ["Games with a deck of cards, drawn by us: Solitaire, FreeCell and Spider for one, and the family card games round one device, with a computer in any empty seat.", "Games with a deck of cards, drawn by us: Solitaire, FreeCell and Spider for one, and the family card games round one device, with a computer in any empty seat."],
-      "ask": "Awaiting translation."
+      "blurb": ["카드 한 벌로 하는 게임으로, 우리가 직접 그렸어요. 혼자 하는 솔리테어, 프리셀, 스파이더와, 기기 하나를 돌려 가며 하는 가족 카드 게임이 있고, 빈 자리에는 컴퓨터가 앉아요.", "Games with a deck of cards, drawn by us: Solitaire, FreeCell and Spider for one, and the family card games round one device, with a computer in any empty seat."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "table-cards": {
-      "blurb": ["Card games for a table, played a card at a time with a computer in any empty seat: take none of the hearts, bid the tricks you will take, peg your way to 121 at cribbage, turn your cards over at War, or match the colour or the number to be first out of cards at Hitotsu.", "Card games for a table, played a card at a time with a computer in any empty seat: take none of the hearts, bid the tricks you will take, peg your way to 121 at cribbage, turn your cards over at War, or match the colour or the number to be first out of cards at Hitotsu."],
-      "ask": "Awaiting translation."
+      "blurb": ["테이블에서 하는 카드 게임으로, 한 번에 카드 한 장씩 내고 빈 자리에는 컴퓨터가 앉아요. 하트는 하나도 가져가지 않기, 가져갈 트릭 수를 비드하기, 크리비지에서 121점까지 페그로 나아가기, 전쟁에서 카드 뒤집기, 또는 Hitotsu에서 색이나 숫자를 맞춰 가장 먼저 카드를 다 내기를 해요.", "Card games for a table, played a card at a time with a computer in any empty seat: take none of the hearts, bid the tricks you will take, peg your way to 121 at cribbage, turn your cards over at War, or match the colour or the number to be first out of cards at Hitotsu."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "tables": {
-      "blurb": ["Backgammon and the games played on its board: race fifteen checkers home and hit the other side's blots, with the doubling cube for a match. Four checkers back, all on one point, three each, off the bar, played to lose, or the Roman game with three dice.", "Backgammon and the games played on its board: race fifteen checkers home and hit the other side's blots, with the doubling cube for a match. Four checkers back, all on one point, three each, off the bar, played to lose, or the Roman game with three dice."],
-      "ask": "Awaiting translation."
+      "blurb": ["백개먼과 그 판에서 하는 게임들이에요. 말 열다섯 개를 집으로 먼저 보내고, 상대의 블롯을 때리고, 매치에서는 더블링 큐브를 써요. 말 네 개를 뒤에 두고, 모두 한 포인트에 모아 두고, 각자 세 개씩 두고, 바에서 시작하고, 지기 위해 두고, 또는 주사위 세 개로 하는 로마 게임이 있어요.", "Backgammon and the games played on its board: race fifteen checkers home and hit the other side's blots, with the doubling cube for a match. Four checkers back, all on one point, three each, off the bar, played to lose, or the Roman game with three dice."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dice": {
-      "blurb": ["Games the dice decide: roll, hold the ones you want and score what they make, press your luck, bid on what is under everybody's cup, pass counters round the table, or race your pawns home by what they show.", "Games the dice decide: roll, hold the ones you want and score what they make, press your luck, bid on what is under everybody's cup, pass counters round the table, or race your pawns home by what they show."],
-      "ask": "Awaiting translation."
+      "blurb": ["주사위가 결정하는 게임이에요. 굴리고, 원하는 것을 남겨 두고, 나온 것으로 점수를 내고, 운을 시험하고, 모두의 컵 아래에 있는 것에 비드하고, 칩을 테이블 둘레로 넘기고, 또는 나온 눈대로 말을 집으로 먼저 보내요.", "Games the dice decide: roll, hold the ones you want and score what they make, press your luck, bid on what is under everybody's cup, pass counters round the table, or race your pawns home by what they show."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "party": {
-      "blurb": ["Games for a group round one phone or tablet. Take your turn, then pass it on: sow seeds, conquer the world, lay dominoes, or hide your army from the player beside you.", "Games for a group round one phone or tablet. Take your turn, then pass it on: sow seeds, conquer the world, lay dominoes, or hide your army from the player beside you."],
-      "ask": "Awaiting translation."
+      "blurb": ["휴대폰이나 태블릿 하나를 둘러싸고 하는 모임용 게임이에요. 자기 차례를 하고 넘겨요. 씨앗을 뿌리고, 세계를 정복하고, 도미노를 놓고, 또는 옆 사람에게서 내 군대를 숨겨요.", "Games for a group round one phone or tablet. Take your turn, then pass it on: sow seeds, conquer the world, lay dominoes, or hide your army from the player beside you."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "word-games": {
-      "blurb": ["Games made of letters: a hidden word to find in six guesses, in English, French, German or kana, a crossword to build from your own tiles, six words to swap into a lattice, a word to add letters to without finishing it, a country to name from its shape, flag or capital, and seven letters in a hive to make words from.", "Games made of letters: a hidden word to find in six guesses, in English, French, German or kana, a crossword to build from your own tiles, six words to swap into a lattice, a word to add letters to without finishing it, a country to name from its shape, flag or capital, and seven letters in a hive to make words from."],
-      "ask": "Awaiting translation."
+      "blurb": ["글자로 만든 게임이에요. 영어, 프랑스어, 독일어 또는 가나로 여섯 번 안에 찾는 숨은 단어, 내 타일로 짜는 십자말풀이, 격자에 바꿔 넣는 여섯 단어, 끝내지 않고 글자를 더해 가는 단어, 모양이나 국기나 수도로 맞히는 나라, 벌집 속 일곱 글자로 만드는 단어가 있어요.", "Games made of letters: a hidden word to find in six guesses, in English, French, German or kana, a crossword to build from your own tiles, six words to swap into a lattice, a word to add letters to without finishing it, a country to name from its shape, flag or capital, and seven letters in a hive to make words from."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "karakuri": {
-      "blurb": ["Small games for a finger, a minute or two a level. Slide a block out, pour the colours apart, unscrew the plates, pull the pins in the right order, cut the right rope, draw a shelter, stretch an arm round the pegs, or choose the right tool for the job. Played alone, never rated, nothing to sign up for.", "Small games for a finger, a minute or two a level. Slide a block out, pour the colours apart, unscrew the plates, pull the pins in the right order, cut the right rope, draw a shelter, stretch an arm round the pegs, or choose the right tool for the job. Played alone, never rated, nothing to sign up for."],
-      "ask": "Awaiting translation."
+      "blurb": ["손가락 하나로 하는 작은 게임으로, 한 레벨에 1~2분이에요. 블록을 밀어 빼고, 색을 따로 붓고, 판을 풀어 빼고, 핀을 올바른 순서로 뽑고, 알맞은 밧줄을 자르고, 대피소를 그리고, 말뚝을 돌아 팔을 뻗고, 일에 맞는 도구를 골라요. 혼자 하고, 레이팅은 없고, 가입할 필요도 없어요.", "Small games for a finger, a minute or two a level. Slide a block out, pour the colours apart, unscrew the plates, pull the pins in the right order, cut the right rope, draw a shelter, stretch an arm round the pegs, or choose the right tool for the job. Played alone, never rated, nothing to sign up for."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "houseki": {
-      "blurb": ["Gem and stone puzzles for one, a level at a time. Cycle a falling column of three, turn a pair into chains, take groups of stones, swap neighbours, set a magnetic block down on a floor that pulls, or lay three shapes on a board and clear full lines. Fifty or more graded levels in each, with lessons and a Daily, played alone. A level won earns points.", "Gem and stone puzzles for one, a level at a time. Cycle a falling column of three, turn a pair into chains, take groups of stones, swap neighbours, set a magnetic block down on a floor that pulls, or lay three shapes on a board and clear full lines. Fifty or more graded levels in each, with lessons and a Daily, played alone. A level won earns points."],
-      "ask": "Awaiting translation."
+      "blurb": ["혼자 하는 보석과 돌 퍼즐로, 한 번에 한 레벨씩이에요. 떨어지는 세 개짜리 기둥을 돌리고, 한 쌍을 사슬로 바꾸고, 돌 무리를 가져오고, 이웃을 맞바꾸고, 끌어당기는 바닥에 자석 블록을 내려놓고, 판에 도형 세 개를 놓아 가득 찬 줄을 지워요. 각각 50개 이상의 등급별 레벨, 연습 과정과 오늘의 퍼즐이 있고, 혼자 해요. 이긴 레벨은 점수를 줘요.", "Gem and stone puzzles for one, a level at a time. Cycle a falling column of three, turn a pair into chains, take groups of stones, swap neighbours, set a magnetic block down on a floor that pulls, or lay three shapes on a board and clear full lines. Fifty or more graded levels in each, with lessons and a Daily, played alone. A level won earns points."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "alsoListed": {
     "chineseCheckers/checkers": {
-      "why": ["Checkers by name only: nothing is taken and nothing is crowned — you are racing your ten pieces to the far point of the star.", "Checkers by name only: nothing is taken and nothing is crowned — you are racing your ten pieces to the far point of the star."],
-      "ask": "Awaiting translation."
+      "why": ["이름만 체커예요. 잡는 것도 킹이 되는 것도 없고, 말 열 개를 별의 맞은편 꼭짓점까지 달리게 하는 게임이에요.", "Checkers by name only: nothing is taken and nothing is crowned — you are racing your ten pieces to the far point of the star."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "chineseCheckers/party": {
-      "why": ["Pass and play for up to six: two, three, four or six players round one device, each racing ten pieces across the star.", "Pass and play for up to six: two, three, four or six players round one device, each racing ten pieces across the star."],
-      "ask": "Awaiting translation."
+      "why": ["한 기기로 같이 하기, 최대 6명까지: 기기 하나로 2명, 3명, 4명 또는 6명이 하고, 각자 말 열 개를 별 너머로 달리게 해요.", "Pass and play for up to six: two, three, four or six players round one device, each racing ten pieces across the star."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }
