@@ -1,108 +1,108 @@
 {
   "variants": {
     "toroidalFive": {
-      "label": ["Toroidal Five", "Toroidal Five"],
-      "tagline": ["Five in a row on a board with no edges: every side joins its opposite.", "Five in a row on a board with no edges: every side joins its opposite."],
-      "origin": ["Our own game. Gomoku wrapped onto a torus, so the board has a middle everywhere and a corner nowhere.", "Our own game. Gomoku wrapped onto a torus, so the board has a middle everywhere and a corner nowhere."],
+      "label": ["Torus-Fünf", "Toroidal Five"],
+      "tagline": ["Fünf in einer Reihe auf einem Brett ohne Ränder: Jede Seite ist mit der gegenüberliegenden verbunden.", "Five in a row on a board with no edges: every side joins its opposite."],
+      "origin": ["Unser eigenes Spiel. Gomoku auf einen Torus gewickelt, sodass das Brett überall eine Mitte und nirgends eine Ecke hat.", "Our own game. Gomoku wrapped onto a torus, so the board has a middle everywhere and a corner nowhere."],
       "rules": [
-        ["Five in a row wins, as in freestyle.", "Five in a row wins, as in freestyle."],
-        ["The left and right edges join, and so do the top and bottom: a line running off one side continues from the other.", "The left and right edges join, and so do the top and bottom: a line running off one side continues from the other."],
-        ["Every intersection is therefore a centre intersection. There are no corners to hide in and no edge to shut a line against.", "Every intersection is therefore a centre intersection. There are no corners to hide in and no edge to shut a line against."],
-        ["A line still has to be five distinct stones — a run cannot wrap the whole way round and meet itself.", "A line still has to be five distinct stones — a run cannot wrap the whole way round and meet itself."]
+        ["Fünf in einer Reihe gewinnt, wie im Freien Gomoku.", "Five in a row wins, as in freestyle."],
+        ["Der linke und der rechte Rand sind verbunden, ebenso der obere und der untere: Eine Reihe, die an einer Seite hinausläuft, setzt sich auf der anderen fort.", "The left and right edges join, and so do the top and bottom: a line running off one side continues from the other."],
+        ["Jeder Schnittpunkt ist deshalb ein Mittelpunkt. Es gibt keine Ecken zum Verstecken und keinen Rand, an dem sich eine Reihe abriegeln ließe.", "Every intersection is therefore a centre intersection. There are no corners to hide in and no edge to shut a line against."],
+        ["Eine Reihe muss trotzdem aus fünf verschiedenen Steinen bestehen — eine Reihe kann nicht ganz herumlaufen und sich selbst treffen.", "A line still has to be five distinct stones — a run cannot wrap the whole way round and meet itself."]
       ],
-      "board": ["15×15 by default. A smaller board makes the wrapping easier to see.", "15×15 by default. A smaller board makes the wrapping easier to see."],
-      "ask": "Awaiting translation."
+      "board": ["Standardmäßig 15×15. Auf einem kleineren Brett ist das Umlaufen leichter zu sehen.", "15×15 by default. A smaller board makes the wrapping easier to see."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "obstacleFive": {
-      "label": ["Obstacle Five", "Obstacle Five"],
-      "tagline": ["Five in a row across a board scattered with dead squares and hotspots.", "Five in a row across a board scattered with dead squares and hotspots."],
-      "origin": ["Our own game. The dead squares and hotspots of the drop family, on a board where stones stay where they are put.", "Our own game. The dead squares and hotspots of the drop family, on a board where stones stay where they are put."],
+      "label": ["Hindernis-Fünf", "Obstacle Five"],
+      "tagline": ["Fünf in einer Reihe auf einem Brett, das mit gesperrten Feldern und Hotspots übersät ist.", "Five in a row across a board scattered with dead squares and hotspots."],
+      "origin": ["Unser eigenes Spiel. Die gesperrten Felder und Hotspots der Fall-Familie, auf einem Brett, auf dem Steine dort bleiben, wo man sie hinsetzt.", "Our own game. The dead squares and hotspots of the drop family, on a board where stones stay where they are put."],
       "rules": [
-        ["Five in a row wins.", "Five in a row wins."],
-        ["Six squares are dead: no stone may be played there, and no line runs through them.", "Six squares are dead: no stone may be played there, and no line runs through them."],
-        ["Two squares are hotspots, which count as a stone of either colour. A line may run through one.", "Two squares are hotspots, which count as a stone of either colour. A line may run through one."],
-        ["Because a hotspot serves both sides, the same one can sit in a line of each colour. A stone only ever counts for its own colour, so one played in the gap of the other colour's line blocks it.", "Because a hotspot serves both sides, the same one can sit in a line of each colour. A stone only ever counts for its own colour, so one played in the gap of the other colour's line blocks it."],
-        ["The squares are drawn from the game's seed, so both players see the same board and a replay lands them in the same places.", "The squares are drawn from the game's seed, so both players see the same board and a replay lands them in the same places."]
+        ["Fünf in einer Reihe gewinnt.", "Five in a row wins."],
+        ["Sechs Felder sind gesperrt: Dort darf kein Stein gespielt werden, und keine Reihe läuft hindurch.", "Six squares are dead: no stone may be played there, and no line runs through them."],
+        ["Zwei Felder sind Hotspots, die als Stein beider Farben zählen. Eine Reihe darf durch einen verlaufen.", "Two squares are hotspots, which count as a stone of either colour. A line may run through one."],
+        ["Weil ein Hotspot beiden Seiten dient, kann derselbe in einer Reihe jeder Farbe liegen. Ein Stein zählt immer nur für seine eigene Farbe, sodass einer, der in die Lücke der Reihe der anderen Farbe gesetzt wird, sie blockiert.", "Because a hotspot serves both sides, the same one can sit in a line of each colour. A stone only ever counts for its own colour, so one played in the gap of the other colour's line blocks it."],
+        ["Die Felder werden aus dem Startwert der Partie bestimmt, sodass beide Seiten dasselbe Brett sehen und eine Wiederholung sie an dieselben Stellen führt.", "The squares are drawn from the game's seed, so both players see the same board and a replay lands them in the same places."]
       ],
-      "board": ["15×15 by default; the same eight squares are scattered whatever the size.", "15×15 by default; the same eight squares are scattered whatever the size."],
-      "ask": "Awaiting translation."
+      "board": ["Standardmäßig 15×15; dieselben acht Felder werden bei jeder Größe verteilt.", "15×15 by default; the same eight squares are scattered whatever the size."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "scatteredRocks": {
-      "label": ["Scattered Rocks", "Scattered Rocks"],
-      "tagline": ["Five in a row around twelve rocks and two hotspots, all there from the first move.", "Five in a row around twelve rocks and two hotspots, all there from the first move."],
-      "origin": ["Our own game, not a version of a published one. Obstacle Five's rocks and hotspots, twice as many rocks and anywhere on the board, chosen because two equal bots split sixty games 34 to 24 on it where plain five in a row went 60 to 0 to black.", "Our own game, not a version of a published one. Obstacle Five's rocks and hotspots, twice as many rocks and anywhere on the board, chosen because two equal bots split sixty games 34 to 24 on it where plain five in a row went 60 to 0 to black."],
+      "label": ["Verstreute Felsen", "Scattered Rocks"],
+      "tagline": ["Fünf in einer Reihe rund um zwölf Felsen und zwei Hotspots, die vom ersten Zug an da sind.", "Five in a row around twelve rocks and two hotspots, all there from the first move."],
+      "origin": ["Unser eigenes Spiel, keine Version eines veröffentlichten Spiels. Die Felsen und Hotspots von Hindernis-Fünf, doppelt so viele Felsen und überall auf dem Brett, gewählt, weil zwei gleich starke Bots darauf sechzig Partien 34 zu 24 aufteilten, während einfaches Fünf in einer Reihe 60 zu 0 für Schwarz ausging.", "Our own game, not a version of a published game. Obstacle Five's rocks and hotspots, twice as many rocks and anywhere on the board, chosen because two equal bots split sixty games 34 to 24 on it where plain five in a row went 60 to 0 to black."],
       "rules": [
-        ["Five in a row wins.", "Five in a row wins."],
-        ["Twelve points are rocks: no stone may be played there, and no line runs through one.", "Twelve points are rocks: no stone may be played there, and no line runs through one."],
-        ["Two points are hotspots, which count as a stone of either colour: a line of either colour may run through one, so the same hotspot can serve both players at once.", "Two points are hotspots, which count as a stone of either colour: a line of either colour may run through one, so the same hotspot can serve both players at once."],
-        ["The rocks and hotspots are laid from the game's seed anywhere but the centre point, so both players see the same board and a replay puts them in the same places.", "The rocks and hotspots are laid from the game's seed anywhere but the centre point, so both players see the same board and a replay puts them in the same places."]
+        ["Fünf in einer Reihe gewinnt.", "Five in a row wins."],
+        ["Zwölf Punkte sind Felsen: Dort darf kein Stein gespielt werden, und keine Reihe läuft hindurch.", "Twelve points are rocks: no stone may be played there, and no line runs through one."],
+        ["Zwei Punkte sind Hotspots, die als Stein beider Farben zählen: Eine Reihe jeder Farbe darf durch einen verlaufen, sodass derselbe Hotspot beiden Seiten zugleich dienen kann.", "Two points are hotspots, which count as a stone of either colour: a line of either colour may run through one, so the same hotspot can serve both players at once."],
+        ["Die Felsen und Hotspots werden aus dem Startwert der Partie überall außer auf dem Mittelpunkt gelegt, sodass beide Seiten dasselbe Brett sehen und eine Wiederholung sie an dieselben Stellen setzt.", "The rocks and hotspots are laid from the game's seed anywhere but the centre point, so both players see the same board and a replay puts them in the same places."]
       ],
-      "board": ["15×15 only: the board the rocks were tried on. Look at where the rocks cut the long lines before placing the first stone.", "15×15 only: the board the rocks were tried on. Look at where the rocks cut the long lines before placing the first stone."],
-      "ask": "Awaiting translation."
+      "board": ["Nur 15×15: das Brett, auf dem die Felsen erprobt wurden. Sehen Sie sich an, wo die Felsen die langen Reihen durchschneiden, bevor Sie den ersten Stein setzen.", "15×15 only: the board the rocks were tried on. Look at where the rocks cut the long lines before placing the first stone."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "rockfall": {
-      "label": ["Rockfall", "Rockfall"],
-      "tagline": ["Five in a row on an open board, until twenty rocks and two hotspots fall after the eighth stone.", "Five in a row on an open board, until twenty rocks and two hotspots fall after the eighth stone."],
-      "origin": ["Our own game, not a version of a published one. Chosen from the same playtest as Scattered Rocks: over sixty games between two equal bots it went 23 to 21 with sixteen drawn, the closest to even of every board tried.", "Our own game, not a version of a published one. Chosen from the same playtest as Scattered Rocks: over sixty games between two equal bots it went 23 to 21 with sixteen drawn, the closest to even of every board tried."],
+      "label": ["Steinschlag", "Rockfall"],
+      "tagline": ["Fünf in einer Reihe auf einem offenen Brett, bis nach dem achten Stein zwanzig Felsen und zwei Hotspots fallen.", "Five in a row on an open board, until twenty rocks and two hotspots fall after the eighth stone."],
+      "origin": ["Unser eigenes Spiel, keine Version eines veröffentlichten Spiels. Gewählt aus demselben Testspiel wie Verstreute Felsen: Über sechzig Partien zwischen zwei gleich starken Bots ging es 23 zu 21 aus, bei sechzehn Remis, das ausgeglichenste Ergebnis aller erprobten Bretter.", "Our own game, not a version of a published game. Chosen from the same playtest as Scattered Rocks: over sixty games between two equal bots it went 23 to 21 with sixteen drawn, the closest to even of every board tried."],
       "rules": [
-        ["Five in a row wins, and the board starts empty.", "Five in a row wins, and the board starts empty."],
-        ["When the eighth stone has been played, twenty rocks and two hotspots fall onto the board, laid from the game's seed.", "When the eighth stone has been played, twenty rocks and two hotspots fall onto the board, laid from the game's seed."],
-        ["A rock or hotspot that falls on a stone is lost: the stone stays. A hotspot that would finish a five by itself is lost too, so the fall never decides a game.", "A rock or hotspot that falls on a stone is lost: the stone stays. A hotspot that would finish a five by itself is lost too, so the fall never decides a game."],
-        ["A rock is a point no stone may be played on and no line runs through. A hotspot counts as a stone of either colour, so a line of either colour may run through it.", "A rock is a point no stone may be played on and no line runs through. A hotspot counts as a stone of either colour, so a line of either colour may run through it."]
+        ["Fünf in einer Reihe gewinnt, und das Brett beginnt leer.", "Five in a row wins, and the board starts empty."],
+        ["Sobald der achte Stein gespielt wurde, fallen zwanzig Felsen und zwei Hotspots auf das Brett, bestimmt aus dem Startwert der Partie.", "When the eighth stone has been played, twenty rocks and two hotspots fall onto the board, laid from the game's seed."],
+        ["Ein Fels oder Hotspot, der auf einen Stein fällt, geht verloren: Der Stein bleibt. Ein Hotspot, der allein eine Fünf vollenden würde, geht ebenfalls verloren, sodass der Fall nie eine Partie entscheidet.", "A rock or hotspot that falls on a stone is lost: the stone stays. A hotspot that would finish a five by itself is lost too, so the fall never decides a game."],
+        ["Ein Fels ist ein Punkt, auf dem kein Stein gespielt werden darf und durch den keine Reihe läuft. Ein Hotspot zählt als Stein beider Farben, sodass eine Reihe jeder Farbe durch ihn verlaufen darf.", "A rock is a point no stone may be played on and no line runs through. A hotspot counts as a stone of either colour, so a line of either colour may run through it."]
       ],
-      "board": ["15×15 only: the board the rocks were tried on. A line built early may be cut by the fall, so the first eight stones are about room as much as shape.", "15×15 only: the board the rocks were tried on. A line built early may be cut by the fall, so the first eight stones are about room as much as shape."],
-      "ask": "Awaiting translation."
+      "board": ["Nur 15×15: das Brett, auf dem die Felsen erprobt wurden. Eine früh gebaute Reihe kann durch den Fall durchschnitten werden, daher geht es bei den ersten acht Steinen ebenso um Platz wie um Form.", "15×15 only: the board the rocks were tried on. A line built early may be cut by the fall, so the first eight stones are about room as much as shape."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dominoFive": {
-      "label": ["Domino Five", "Domino Five"],
-      "tagline": ["Gomoku with dominoes: every piece is two stones, and not always yours.", "Gomoku with dominoes: every piece is two stones, and not always yours."],
-      "origin": ["Our own game. Both players draw the same random run of dominoes and can see what is coming.", "Our own game. Both players draw the same random run of dominoes and can see what is coming."],
+      "label": ["Domino-Fünf", "Domino Five"],
+      "tagline": ["Gomoku mit Dominos: Jedes Teil besteht aus zwei Steinen, und nicht immer sind es Ihre.", "Gomoku with dominoes: every piece is two stones, and not always yours."],
+      "origin": ["Unser eigenes Spiel. Beide Seiten ziehen dieselbe zufällige Folge von Dominos und sehen, was kommt.", "Our own game. Both players draw the same random run of dominoes and can see what is coming."],
       "rules": [
-        ["Each turn you must lay the next domino in the queue: two stones side by side, black-black, white-white, black-white or white-black. Turn it any way you like.", "Each turn you must lay the next domino in the queue: two stones side by side, black-black, white-white, black-white or white-black. Turn it any way you like."],
-        ["Both players draw from the same queue, so your fifth piece is your opponent's fifth piece. The next three are shown to both.", "Both players draw from the same queue, so your fifth piece is your opponent's fifth piece. The next three are shown to both."],
-        ["Five in a row wins for its colour, whoever laid the stones. A domino that completes both colours at once is a draw.", "Five in a row wins for its colour, whoever laid the stones. A domino that completes both colours at once is a draw."],
-        ["If no domino fits anywhere, the turn passes; two passes in a row end the game as a draw.", "If no domino fits anywhere, the turn passes; two passes in a row end the game as a draw."]
+        ["In jedem Zug müssen Sie das nächste Domino der Warteschlange legen: zwei Steine nebeneinander, Schwarz-Schwarz, Weiß-Weiß, Schwarz-Weiß oder Weiß-Schwarz. Drehen Sie es, wie Sie möchten.", "Each turn you must lay the next domino in the queue: two stones side by side, black-black, white-white, black-white or white-black. Turn it any way you like."],
+        ["Beide Seiten ziehen aus derselben Warteschlange, sodass Ihr fünftes Teil auch das fünfte Teil der Gegenseite ist. Die nächsten drei werden beiden gezeigt.", "Both players draw from the same queue, so your fifth piece is your opponent's fifth piece. The next three are shown to both."],
+        ["Fünf in einer Reihe gewinnt für ihre Farbe, egal wer die Steine gelegt hat. Ein Domino, das beide Farben zugleich vollendet, ist ein Remis.", "Five in a row wins for its colour, whoever laid the stones. A domino that completes both colours at once is a draw."],
+        ["Passt kein Domino irgendwohin, wird der Zug ausgelassen; zweimal hintereinander beendet die Partie als Remis.", "If no domino fits anywhere, the turn passes; two passes in a row end the game as a draw."]
       ],
-      "board": ["15×15 by default; 13×13 for a sharper game, 19×19 for a long one.", "15×15 by default; 13×13 for a sharper game, 19×19 for a long one."],
-      "ask": "Awaiting translation."
+      "board": ["Standardmäßig 15×15; 13×13 für eine schärfere Partie, 19×19 für eine lange.", "15×15 by default; 13×13 for a sharper game, 19×19 for a long one."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "blockFive": {
-      "label": ["Block Five", "Block Five"],
-      "tagline": ["Gomoku with falling-block pieces: four stones each, two of each colour.", "Gomoku with falling-block pieces: four stones each, two of each colour."],
-      "origin": ["Our own game. The seven four-square shapes, coloured two and two, in a queue both players share.", "Our own game. The seven four-square shapes, coloured two and two, in a queue both players share."],
+      "label": ["Block-Fünf", "Block Five"],
+      "tagline": ["Gomoku mit fallenden Blöcken: je vier Steine, zwei von jeder Farbe.", "Gomoku with falling-block pieces: four stones each, two of each colour."],
+      "origin": ["Unser eigenes Spiel. Die sieben Vier-Felder-Formen, zu zwei und zwei gefärbt, in einer Warteschlange, die beide Seiten teilen.", "Our own game. The seven four-square shapes, coloured two and two, in a queue both players share."],
       "rules": [
-        ["Each turn you lay the next piece in the queue: one of the seven four-square shapes, holding two black and two white stones. Rotate or flip it as you like.", "Each turn you lay the next piece in the queue: one of the seven four-square shapes, holding two black and two white stones. Rotate or flip it as you like."],
-        ["Both players draw from the same queue, and the next three pieces are shown to both, as in a two-player falling-block match.", "Both players draw from the same queue, and the next three pieces are shown to both, as in a two-player falling-block match."],
-        ["Instead of a piece you may lay a single stone of your own colour to fill a gap. Each player has six singles for the whole game.", "Instead of a piece you may lay a single stone of your own colour to fill a gap. Each player has six singles for the whole game."],
-        ["Five in a row wins for its colour, whoever laid it. Both colours at once is a draw. If nothing fits and no singles remain, the turn passes; two passes in a row is a draw.", "Five in a row wins for its colour, whoever laid it. Both colours at once is a draw. If nothing fits and no singles remain, the turn passes; two passes in a row is a draw."]
+        ["In jedem Zug legen Sie das nächste Teil der Warteschlange: eine der sieben Vier-Felder-Formen mit zwei schwarzen und zwei weißen Steinen. Drehen oder spiegeln Sie es, wie Sie möchten.", "Each turn you lay the next piece in the queue: one of the seven four-square shapes, holding two black and two white stones. Rotate or flip it as you like."],
+        ["Beide Seiten ziehen aus derselben Warteschlange, und die nächsten drei Teile werden beiden gezeigt, wie in einem Duell mit fallenden Blöcken.", "Both players draw from the same queue, and the next three pieces are shown to both, as in a two-player falling-block match."],
+        ["Statt eines Teils dürfen Sie einen einzelnen Stein Ihrer eigenen Farbe legen, um eine Lücke zu füllen. Jede Seite hat sechs Einzelsteine für die ganze Partie.", "Instead of a piece you may lay a single stone of your own colour to fill a gap. Each player has six singles for the whole game."],
+        ["Fünf in einer Reihe gewinnt für ihre Farbe, egal wer sie gelegt hat. Beide Farben zugleich sind ein Remis. Passt nichts und sind keine Einzelsteine mehr übrig, wird der Zug ausgelassen; zweimal hintereinander ist ein Remis.", "Five in a row wins for its colour, whoever laid it. Both colours at once is a draw. If nothing fits and no singles remain, the turn passes; two passes in a row is a draw."]
       ],
-      "board": ["15×15 by default; 19×19 gives the shapes room.", "15×15 by default; 19×19 gives the shapes room."],
-      "ask": "Awaiting translation."
+      "board": ["Standardmäßig 15×15; 19×19 gibt den Formen Platz.", "15×15 by default; 19×19 gives the shapes room."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "twistFive": {
-      "label": ["Twist Five", "Twist Five"],
-      "tagline": ["Place a stone, then turn one quarter of the board. Five wins.", "Place a stone, then turn one quarter of the board. Five wins."],
-      "origin": ["Our version of the quadrant-rotation game, on four 3×3 quadrants.", "Our version of the quadrant-rotation game, on four 3×3 quadrants."],
+      "label": ["Dreh-Fünf", "Twist Five"],
+      "tagline": ["Setzen Sie einen Stein, dann drehen Sie ein Viertel des Bretts. Fünf gewinnt.", "Place a stone, then turn one quarter of the board. Five wins."],
+      "origin": ["Unsere Version des Spiels mit der Quadrantendrehung, auf vier 3×3-Quadranten.", "Our version of the quadrant-rotation game, on four 3×3 quadrants."],
       "rules": [
-        ["A move is two parts: place a stone anywhere, then turn any one of the four 3×3 quadrants a quarter, either way.", "A move is two parts: place a stone anywhere, then turn any one of the four 3×3 quadrants a quarter, either way."],
-        ["Five in a row, anywhere on the board and for either colour, ends the game after the turn. Five made by placing alone wins at once.", "Five in a row, anywhere on the board and for either colour, ends the game after the turn. Five made by placing alone wins at once."],
-        ["If the turn makes five for both colours, the game is a draw.", "If the turn makes five for both colours, the game is a draw."],
-        ["A full board with no five, after its last turn, is a draw.", "A full board with no five, after its last turn, is a draw."]
+        ["Ein Zug besteht aus zwei Teilen: Setzen Sie einen Stein beliebig, dann drehen Sie einen der vier 3×3-Quadranten um eine Vierteldrehung, in eine der beiden Richtungen.", "A move is two parts: place a stone anywhere, then turn any one of the four 3×3 quadrants a quarter, either way."],
+        ["Fünf in einer Reihe, irgendwo auf dem Brett und in jeder Farbe, beendet die Partie nach der Drehung. Eine Fünf, die allein durch das Setzen entsteht, gewinnt sofort.", "Five in a row, anywhere on the board and for either colour, ends the game after the turn. Five made by placing alone wins at once."],
+        ["Entsteht durch die Drehung eine Fünf für beide Farben, ist die Partie ein Remis.", "If the turn makes five for both colours, the game is a draw."],
+        ["Ein volles Brett ohne Fünf ist nach dem letzten Zug ein Remis.", "A full board with no five, after its last turn, is a draw."]
       ],
-      "board": ["6×6, divided into four quadrants.", "6×6, divided into four quadrants."],
-      "ask": "Awaiting translation."
+      "board": ["6×6, in vier Quadranten geteilt.", "6×6, divided into four quadrants."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "twistFour": {
-      "label": ["Twist Four", "Twist Four"],
-      "tagline": ["The small twist game: four 2×2 quadrants, four in a row.", "The small twist game: four 2×2 quadrants, four in a row."],
-      "origin": ["Our own smaller board for the rotation mechanic.", "Our own smaller board for the rotation mechanic."],
+      "label": ["Dreh-Vier", "Twist Four"],
+      "tagline": ["Das kleine Drehspiel: vier 2×2-Quadranten, vier in einer Reihe.", "The small twist game: four 2×2 quadrants, four in a row."],
+      "origin": ["Unser eigenes kleineres Brett für den Drehmechanismus.", "Our own smaller board for the rotation mechanic."],
       "rules": [
-        ["Place a stone, then turn any one of the four 2×2 quadrants a quarter.", "Place a stone, then turn any one of the four 2×2 quadrants a quarter."],
-        ["Four in a row, anywhere and for either colour, wins after the turn.", "Four in a row, anywhere and for either colour, wins after the turn."],
-        ["Four for both at once is a draw, and so is a full board.", "Four for both at once is a draw, and so is a full board."]
+        ["Setzen Sie einen Stein, dann drehen Sie einen der vier 2×2-Quadranten um eine Vierteldrehung.", "Place a stone, then turn any one of the four 2×2 quadrants a quarter."],
+        ["Vier in einer Reihe, irgendwo und in jeder Farbe, gewinnt nach der Drehung.", "Four in a row, anywhere and for either colour, wins after the turn."],
+        ["Vier für beide zugleich ist ein Remis, ebenso ein volles Brett.", "Four for both at once is a draw, and so is a full board."]
       ],
-      "board": ["4×4. Fast and surprisingly sharp.", "4×4. Fast and surprisingly sharp."],
-      "ask": "Awaiting translation."
+      "board": ["4×4. Schnell und überraschend scharf.", "4×4. Fast and surprisingly sharp."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

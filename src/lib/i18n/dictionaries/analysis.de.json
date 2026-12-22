@@ -1,44 +1,44 @@
 {
   "outlooks": {
     "won": {
-      "label": ["Won", "Won"],
-      "detail": ["Five in a row. The game is over.", "Five in a row. The game is over."],
-      "ask": "Awaiting translation."
+      "label": ["Gewonnen", "Won"],
+      "detail": ["Fünf in einer Reihe. Die Partie ist vorbei.", "Five in a row. The game is over."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winning": {
-      "label": ["You can force a win", "You can force a win"],
-      "detail": ["There is a line here the other side cannot stop. Do you see it?", "There is a line here the other side cannot stop. Do you see it?"],
-      "ask": "Awaiting translation."
+      "label": ["Sie können den Sieg erzwingen", "You can force the win"],
+      "detail": ["Hier gibt es eine Linie, die die Gegenseite nicht aufhalten kann. Sehen Sie sie?", "There is a line here the other side cannot stop. Do you see it?"],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "ahead": {
-      "label": ["You have the initiative", "You have the initiative"],
-      "detail": ["Your threats are the ones being answered. Keep them coming.", "Your threats are the ones being answered. Keep them coming."],
-      "ask": "Awaiting translation."
+      "label": ["Sie haben die Initiative", "You have the initiative"],
+      "detail": ["Die Gegenseite muss auf Ihre Drohungen antworten. Bleiben Sie dran.", "The other side has to answer your threats. Keep at it."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "even": {
-      "label": ["Even", "Even"],
-      "detail": ["Nothing forced on the board yet.", "Nothing forced on the board yet."],
-      "ask": "Awaiting translation."
+      "label": ["Ausgeglichen", "Even"],
+      "detail": ["Noch nichts Erzwungenes auf dem Brett.", "Nothing forced on the board yet."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "danger": {
-      "label": ["You must answer this", "You must answer this"],
-      "detail": ["There is a threat on the board. Deal with it or it becomes a five.", "There is a threat on the board. Deal with it or it becomes a five."],
-      "ask": "Awaiting translation."
+      "label": ["Sie müssen darauf antworten", "You must answer this"],
+      "detail": ["Auf dem Brett liegt eine Drohung. Wehren Sie sie ab, sonst entsteht eine Fünferreihe.", "There is a threat on the board. Ward it off or a row of five appears."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "critical": {
-      "label": ["One move from losing", "One move from losing"],
-      "detail": ["Block now, in exactly the right place, or the next stone settles it.", "Block now, in exactly the right place, or the next stone settles it."],
-      "ask": "Awaiting translation."
+      "label": ["Nur noch ein Zug bis zur Niederlage", "Only one more move until the loss"],
+      "detail": ["Blockieren Sie jetzt, genau an der richtigen Stelle, sonst entscheidet der nächste Stein die Partie.", "Block now, in exactly the right place, or the next stone settles it."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "lost": {
-      "label": ["This is lost", "This is lost"],
-      "detail": ["Your opponent has a win you can no longer stop, if they find it.", "Your opponent has a win you can no longer stop, if they find it."],
-      "ask": "Awaiting translation."
+      "label": ["Die Partie ist verloren", "The game is lost"],
+      "detail": ["Die Gegenseite hat einen Sieg, den Sie nicht mehr aufhalten können, falls sie ihn findet.", "The other side has a win you can no longer stop, if they find it."],
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "fatalMove": {
-    "label": ["Losing move", "Losing move"],
-    "detail": ["This move handed the game away. It was still playable before it.", "This move handed the game away. It was still playable before it."],
-    "ask": "Awaiting translation."
+    "label": ["Verlierender Zug", "Losing move"],
+    "detail": ["Mit diesem Zug ging die Partie verloren. Davor war sie noch zu halten.", "With this move the game was lost. Before it, it could still be held."],
+    "review": { "by": "agent", "on": "2026-12-15" }
   }
 }

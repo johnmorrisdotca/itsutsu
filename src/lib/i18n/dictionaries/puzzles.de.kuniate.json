@@ -3,17 +3,17 @@
     "copy": {
       "kuniate": {
         "label": ["Kuniate", "Kuniate"],
-        "tagline": ["Name the hidden country from its outline, its flag or its capital, in six guesses.", "Name the hidden country from its outline, its flag or its capital, in six guesses."],
-        "inspiredBy": ["the guess-the-country puzzle of the day", "the guess-the-country puzzle of the day"],
-        "origin": ["Telling a country by its shape is as old as the school atlas, and a puzzle of the day has lately made it a habit. 国当て means guessing the country. The outlines here are drawn from Natural Earth, a public-domain atlas, and the flags and capitals come from our own open-source packages, Chizu, Hata and Kuni.", "Telling a country by its shape is as old as the school atlas, and a puzzle of the day has lately made it a habit. 国当て means guessing the country. The outlines here are drawn from Natural Earth, a public-domain atlas, and the flags and capitals come from our own open-source packages, Chizu, Hata and Kuni."],
+        "tagline": ["Nennen Sie das versteckte Land anhand seines Umrisses, seiner Flagge oder seiner Hauptstadt, in sechs Versuchen.", "Name the hidden country from its outline, its flag or its capital, in six guesses."],
+        "inspiredBy": ["das Rate-das-Land-Rätsel des Tages", "the guess-the-country puzzle of the day"],
+        "origin": ["Ein Land an seiner Form zu erkennen, ist so alt wie der Schulatlas, und ein Tagesrätsel hat es in letzter Zeit zur Gewohnheit gemacht. 国当て bedeutet, das Land zu erraten. Die Umrisse hier sind nach Natural Earth gezeichnet, einem gemeinfreien Atlas, und die Flaggen und Hauptstädte stammen aus unseren eigenen Open-Source-Paketen Chizu, Hata und Kuni.", "Telling a country by its shape is as old as the school atlas, and a puzzle of the day has lately made it a habit. 国当て means guessing the country. The outlines here are drawn from Natural Earth, a public-domain atlas, and the flags and capitals come from our own open-source packages, Chizu, Hata and Kuni."],
         "rules": [
-          ["A country is hidden. You are shown its outline, its flag or the name of its capital, whichever you chose.", "A country is hidden. You are shown its outline, its flag or the name of its capital, whichever you chose."],
-          ["You have six guesses. Start typing a name and choose it from the list: every country and territory is on it, in the language you read.", "You have six guesses. Start typing a name and choose it from the list: every country and territory is on it, in the language you read."],
-          ["After a wrong guess you are told how far that place is from the answer and which way to go from it.", "After a wrong guess you are told how far that place is from the answer and which way to go from it."],
-          ["Today's puzzle is the same for everybody, a different country for each way of asking. Any other is a new country from its number.", "Today's puzzle is the same for everybody, a different country for each way of asking. Any other is a new country from its number."]
+          ["Ein Land ist versteckt. Sie sehen seinen Umriss, seine Flagge oder den Namen seiner Hauptstadt, je nachdem, was Sie gewählt haben.", "A country is hidden. You are shown its outline, its flag or the name of its capital, whichever you chose."],
+          ["Sie haben sechs Versuche. Beginnen Sie, einen Namen zu tippen, und wählen Sie ihn aus der Liste: Jedes Land und jedes Gebiet steht darauf, in der Sprache, die Sie lesen.", "You have six guesses. Start typing a name and choose it from the list: every country and territory is on it, in the language you read."],
+          ["Nach einem falschen Versuch erfahren Sie, wie weit dieser Ort von der Lösung entfernt ist und in welche Richtung man von dort gehen muss.", "After a wrong guess you are told how far that place is from the answer and which way to go from it."],
+          ["Das heutige Rätsel ist für alle dasselbe, ein anderes Land für jede Art zu fragen. Jedes andere ist ein neues Land aus seiner Nummer.", "Today's puzzle is the same for everybody, a different country for each way of asking. Any other is a new country from its number."]
         ],
-        "board": ["Outline shows the country's shape and nothing else. Flag shows its flag. Capital names its capital city. Easy asks for the best-known countries, medium for more, and hard for any of the world's 195.", "Outline shows the country's shape and nothing else. Flag shows its flag. Capital names its capital city. Easy asks for the best-known countries, medium for more, and hard for any of the world's 195."],
-        "ask": "Awaiting translation."
+        "board": ["Umriss zeigt die Form des Landes und sonst nichts. Flagge zeigt seine Flagge. Hauptstadt nennt seine Hauptstadt. Leicht fragt nach den bekanntesten Ländern, Mittel nach mehr und Schwer nach jedem der 195 Länder der Welt.", "Outline shows the country's shape and nothing else. Flag shows its flag. Capital names its capital city. Easy asks for the best-known countries, medium for more, and hard for any of the world's 195."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       }
     }
   }

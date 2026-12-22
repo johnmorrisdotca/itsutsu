@@ -246,7 +246,7 @@ export function meikyuuSizeOfWord(word: MeikyuuSizeWord): number {
 /** What a page says of a size: "Small", "Tall 6×9" for a tall one, "Colossal" and "Colossal tall 64×96" for the two colossal ones, "Medium cube" for a solid's. */
 export function meikyuuSizeLabel(size: number, say: Speaker = speaker(DEFAULT_LOCALE)): string {
   const solid = meikyuuSolidOf(size);
-  if (solid !== null) return say.say("puzzle.size.solid", { step: say.say(STEP_WORDS[solid.step]), solid: say.say(SOLID_WORDS[solid.kind]).toLowerCase() });
+  if (solid !== null) return say.say("puzzle.size.solid", { step: say.say(STEP_WORDS[solid.step]), solid: say.locale === "de" ? say.say(SOLID_WORDS[solid.kind]) : say.say(SOLID_WORDS[solid.kind]).toLowerCase() });
   if (size === MEIKYUU_COLOSSAL_SIZE) return say.say("puzzle.size.colossal");
   if (size === MEIKYUU_COLOSSAL_TALL_SIZE) return say.say("puzzle.size.colossalTall", { width: String(MEIKYUU_COLOSSAL_TALL_SHAPE[0]), height: String(MEIKYUU_COLOSSAL_TALL_SHAPE[1]) });
   const tall = meikyuuTallShape(size);
@@ -257,6 +257,6 @@ export function meikyuuSizeLabel(size: number, say: Speaker = speaker(DEFAULT_LO
 
 /** A size said inside a sentence, with its noun: "small size", "tall 6×9 size", "the medium cube". */
 export function meikyuuSizeInWords(size: number, say: Speaker = speaker(DEFAULT_LOCALE)): string {
-  const label = meikyuuSizeLabel(size, say).toLowerCase();
+  const label = say.locale === "de" ? meikyuuSizeLabel(size, say) : meikyuuSizeLabel(size, say).toLowerCase();
   return say.say(isMeikyuuSolid(size) ? "puzzle.size.inWordsSolid" : "puzzle.size.inWords", { size: label });
 }

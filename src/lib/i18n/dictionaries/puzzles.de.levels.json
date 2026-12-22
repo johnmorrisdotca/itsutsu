@@ -3,359 +3,359 @@
     "tables": {
       "levelDisplay": {
         "easy": {
-            "label": ["Easy", "Easy"],
-          "blurb": ["Every step can be found by looking; nothing has to be tried.", "Every step can be found by looking; nothing has to be tried."]
+            "label": ["Leicht", "Easy"],
+          "blurb": ["Jeder Schritt lässt sich durch Hinschauen finden; nichts muss ausprobiert werden.", "Every step can be found by looking; nothing has to be tried."]
         },
         "medium": {
-            "label": ["Medium", "Medium"],
-          "blurb": ["Looking gets you most of the way; somewhere you have to try one thing and see.", "Looking gets you most of the way; somewhere you have to try one thing and see."]
+            "label": ["Mittel", "Medium"],
+          "blurb": ["Mit Hinschauen kommen Sie meist weit; an einer Stelle müssen Sie etwas ausprobieren und sehen, was passiert.", "Looking gets you most of the way; somewhere you have to try one thing and see."]
         },
         "hard": {
-            "label": ["Hard", "Hard"],
-          "blurb": ["More than one place where you have to try something and see.", "More than one place where you have to try something and see."]
+            "label": ["Schwer", "Hard"],
+          "blurb": ["An mehr als einer Stelle müssen Sie etwas ausprobieren und sehen, was passiert.", "More than one place where you have to try something and see."]
         },
         "extra-hard": {
-            "label": ["Extra hard", "Extra hard"],
-          "blurb": ["The most places where you have to try something and see.", "The most places where you have to try something and see."]
+            "label": ["Sehr schwer", "Extra hard"],
+          "blurb": ["An den meisten Stellen müssen Sie etwas ausprobieren und sehen, was passiert.", "The most places where you have to try something and see."]
         }
       },
       "clockDisplay": {
         "none": {
-            "label": ["No clock", "No clock"],
-          "label": ["No clock", "No clock"],
-          "blurb": ["The clock counts up and never runs out: take as long as it takes.", "The clock counts up and never runs out: take as long as it takes."]
+            "label": ["Ohne Uhr", "No clock"],
+          "label": ["Ohne Uhr", "No clock"],
+          "blurb": ["Die Uhr zählt aufwärts und läuft nie ab: Nehmen Sie sich so viel Zeit, wie Sie brauchen.", "The clock counts up and never runs out: take as long as it takes."]
         },
         "tortoise": {
-            "label": ["Tortoise", "Tortoise"],
-          "label": ["Tortoise", "Tortoise"],
-          "blurb": ["Five minutes, counting down. Out of time ends it unsolved, and it is kept as it stood.", "Five minutes, counting down. Out of time ends it unsolved, and it is kept as it stood."]
+            "label": ["Schildkröte", "Tortoise"],
+          "label": ["Schildkröte", "Tortoise"],
+          "blurb": ["Fünf Minuten, abwärts gezählt. Läuft die Zeit ab, endet das Rätsel ungelöst und bleibt im aktuellen Stand gespeichert.", "Five minutes, counting down. Out of time ends it unsolved, and it is kept as it stood."]
         },
         "fox": {
-            "label": ["Fox", "Fox"],
-          "label": ["Fox", "Fox"],
-          "blurb": ["Three minutes, counting down. Out of time ends it unsolved, and it is kept as it stood.", "Three minutes, counting down. Out of time ends it unsolved, and it is kept as it stood."]
+            "label": ["Fuchs", "Fox"],
+          "label": ["Fuchs", "Fox"],
+          "blurb": ["Drei Minuten, abwärts gezählt. Läuft die Zeit ab, endet das Rätsel ungelöst und bleibt im aktuellen Stand gespeichert.", "Three minutes, counting down. Out of time ends it unsolved, and it is kept as it stood."]
         },
         "rabbit": {
-            "label": ["Rabbit", "Rabbit"],
-          "label": ["Rabbit", "Rabbit"],
-          "blurb": ["One minute, counting down. Out of time ends it unsolved, and it is kept as it stood.", "One minute, counting down. Out of time ends it unsolved, and it is kept as it stood."]
+            "label": ["Kaninchen", "Rabbit"],
+          "label": ["Kaninchen", "Rabbit"],
+          "blurb": ["Eine Minute, abwärts gezählt. Läuft die Zeit ab, endet das Rätsel ungelöst und bleibt im aktuellen Stand gespeichert.", "One minute, counting down. Out of time ends it unsolved, and it is kept as it stood."]
         }
       },
       "levelBlurbs": {
         "hachinosu": {
-          "easy": ["A smaller hive, finished at about a third of its points.", "A smaller hive, finished at about a third of its points."],
-          "medium": ["Finished at nearly half of its points.", "Finished at nearly half of its points."],
-          "hard": ["A bigger hive, finished at three fifths of its points.", "A bigger hive, finished at three fifths of its points."]
+          "easy": ["Ein kleinerer Bienenstock, beendet bei etwa einem Drittel seiner Punkte.", "A smaller hive, finished at about a third of its points."],
+          "medium": ["Beendet bei knapp der Hälfte seiner Punkte.", "Finished at nearly half of its points."],
+          "hard": ["Ein größerer Bienenstock, beendet bei drei Fünfteln seiner Punkte.", "A bigger hive, finished at three fifths of its points."]
         },
         "kuniate": {
-          "easy": ["The best-known countries: the biggest, and Europe's.", "The best-known countries: the biggest, and Europe's."],
-          "medium": ["The hundred or so most people have heard of.", "The hundred or so most people have heard of."],
-          "hard": ["Any of the world's 195 countries.", "Any of the world's 195 countries."]
+          "easy": ["Die bekanntesten Länder: die größten und die europäischen.", "The best-known countries: the biggest, and the European ones."],
+          "medium": ["Etwa hundert Länder, von denen die meisten Menschen schon gehört haben.", "About a hundred countries most people have heard of."],
+          "hard": ["Jedes der 195 Länder der Welt.", "Any of the world's 195 countries."]
         },
         "gomoji": {
-          "easy": ["One of the commonest words, and eight guesses to find it in.", "One of the commonest words, and eight guesses to find it in."],
-          "medium": ["A wider list of words, and seven guesses.", "A wider list of words, and seven guesses."],
-          "hard": ["A wider list of words, and six guesses, the classic count.", "A wider list of words, and six guesses, the classic count."],
-          "extra-hard": ["A wider list of words, and six guesses, the classic count.", "A wider list of words, and six guesses, the classic count."]
+          "easy": ["Eines der häufigsten Wörter, und acht Versuche, es zu finden.", "One of the commonest words, and eight guesses to find it in."],
+          "medium": ["Eine breitere Wortliste und sieben Versuche.", "A wider list of words, and seven guesses."],
+          "hard": ["Eine breitere Wortliste und sechs Versuche, die klassische Anzahl.", "A wider list of words, and six guesses, the classic count."],
+          "extra-hard": ["Eine breitere Wortliste und sechs Versuche, die klassische Anzahl.", "A wider list of words, and six guesses, the classic count."]
         },
         "gomojiMot": {
-          "easy": ["One of the commonest words, and eight guesses to find it in.", "One of the commonest words, and eight guesses to find it in."],
-          "medium": ["A wider list of words, and seven guesses.", "A wider list of words, and seven guesses."],
-          "hard": ["A wider list of words, and six guesses, the classic count.", "A wider list of words, and six guesses, the classic count."],
-          "extra-hard": ["A wider list of words, and six guesses, the classic count.", "A wider list of words, and six guesses, the classic count."]
+          "easy": ["Eines der häufigsten Wörter, und acht Versuche, es zu finden.", "One of the commonest words, and eight guesses to find it in."],
+          "medium": ["Eine breitere Wortliste und sieben Versuche.", "A wider list of words, and seven guesses."],
+          "hard": ["Eine breitere Wortliste und sechs Versuche, die klassische Anzahl.", "A wider list of words, and six guesses, the classic count."],
+          "extra-hard": ["Eine breitere Wortliste und sechs Versuche, die klassische Anzahl.", "A wider list of words, and six guesses, the classic count."]
         },
         "gomojiWort": {
-          "easy": ["One of the commonest words, and eight guesses to find it in.", "One of the commonest words, and eight guesses to find it in."],
-          "medium": ["A wider list of words, and seven guesses.", "A wider list of words, and seven guesses."],
-          "hard": ["A wider list of words, and six guesses, the classic count.", "A wider list of words, and six guesses, the classic count."],
-          "extra-hard": ["A wider list of words, and six guesses, the classic count.", "A wider list of words, and six guesses, the classic count."]
+          "easy": ["Eines der häufigsten Wörter, und acht Versuche, es zu finden.", "One of the commonest words, and eight guesses to find it in."],
+          "medium": ["Eine breitere Wortliste und sieben Versuche.", "A wider list of words, and seven guesses."],
+          "hard": ["Eine breitere Wortliste und sechs Versuche, die klassische Anzahl.", "A wider list of words, and six guesses, the classic count."],
+          "extra-hard": ["Eine breitere Wortliste und sechs Versuche, die klassische Anzahl.", "A wider list of words, and six guesses, the classic count."]
         },
         "gomojiKana": {
-          "easy": ["One of the commonest words, a free black word and seven guesses: eight rows.", "One of the commonest words, a free black word and seven guesses: eight rows."],
-          "medium": ["A wider list of words, a free black word and six guesses: seven rows.", "A wider list of words, a free black word and six guesses: seven rows."],
-          "hard": ["A wider list of words, six guesses and no free word.", "A wider list of words, six guesses and no free word."],
-          "extra-hard": ["A wider list of words, six guesses and no free word.", "A wider list of words, six guesses and no free word."]
+          "easy": ["Eines der häufigsten Wörter, ein geschenktes schwarzes Wort und sieben Versuche: acht Zeilen.", "One of the commonest words, a free black word and seven guesses: eight rows."],
+          "medium": ["Eine breitere Wortliste, ein geschenktes schwarzes Wort und sechs Versuche: sieben Zeilen.", "A wider list of words, a free black word and six guesses: seven rows."],
+          "hard": ["Eine breitere Wortliste, sechs Versuche und kein geschenktes Wort.", "A wider list of words, six guesses and no free word."],
+          "extra-hard": ["Eine breitere Wortliste, sechs Versuche und kein geschenktes Wort.", "A wider list of words, six guesses and no free word."]
         },
         "gomojiPop": {
-          "easy": ["A word from the pop list with its category shown, and eight guesses to find it in.", "A word from the pop list with its category shown, and eight guesses to find it in."],
-          "medium": ["The same list and clue, and seven guesses.", "The same list and clue, and seven guesses."],
-          "hard": ["The same list and clue, and six guesses, the classic count.", "The same list and clue, and six guesses, the classic count."]
+          "easy": ["Ein Wort aus der Pop-Liste mit angezeigter Kategorie, und acht Versuche, es zu finden.", "A word from the pop list with its category shown, and eight guesses to find it in."],
+          "medium": ["Dieselbe Liste und derselbe Hinweis, und sieben Versuche.", "The same list and clue, and seven guesses."],
+          "hard": ["Dieselbe Liste und derselbe Hinweis, und sechs Versuche, die klassische Anzahl.", "The same list and clue, and six guesses, the classic count."]
         },
         "tsunagi": {
-          "easy": ["The first third of a size's levels: every line can be found by looking.", "The first third of a size's levels: every line can be found by looking."],
-          "medium": ["The middle third: longer lines, and somewhere one has to be tried.", "The middle third: longer lines, and somewhere one has to be tried."],
-          "hard": ["The last third: winding lines, and more than one place to try something and see.", "The last third: winding lines, and more than one place to try something and see."]
+          "easy": ["Das erste Drittel der Level einer Größe: Jede Linie lässt sich durch Hinschauen finden.", "The first third of a size's levels: every line can be found by looking."],
+          "medium": ["Das mittlere Drittel: längere Linien, und an einer Stelle muss etwas ausprobiert werden.", "The middle third: longer lines, and somewhere one has to be tried."],
+          "hard": ["Das letzte Drittel: gewundene Linien und mehr als eine Stelle, an der man etwas ausprobieren und sehen muss.", "The last third: winding lines, and more than one place to try something and see."]
         },
         "kumimoji": {
-          "easy": ["The most wild tiles: 8 in a Short game from the Classic hand.", "The most wild tiles: 8 in a Short game from the Classic hand."],
-          "medium": ["Half as many wild tiles: 4 in a Short game from the Classic hand.", "Half as many wild tiles: 4 in a Short game from the Classic hand."],
-          "hard": ["No wild tiles: every tile is the letter or kana printed on it.", "No wild tiles: every tile is the letter or kana printed on it."]
+          "easy": ["Die meisten Joker-Plättchen: 8 in einer kurzen Partie mit der klassischen Hand.", "The most wild tiles: 8 in a Short game from the Classic hand."],
+          "medium": ["Halb so viele Joker-Plättchen: 4 in einer kurzen Partie mit der klassischen Hand.", "Half as many wild tiles: 4 in a Short game from the Classic hand."],
+          "hard": ["Keine Joker-Plättchen: Jedes Plättchen ist der Buchstabe oder das Kana, das darauf steht.", "No wild tiles: every tile is the letter or kana printed on it."]
         },
         "cube": {
-          "easy": ["A few turns from solved: 4 on the 3×3, enough to take back by looking.", "A few turns from solved: 4 on the 3×3, enough to take back by looking."],
-          "medium": ["9 turns on the 3×3: too many to take back by looking, so it has to be solved.", "9 turns on the 3×3: too many to take back by looking, so it has to be solved."],
-          "hard": ["A full scramble, as long as a competition's: 25 turns on the 3×3.", "A full scramble, as long as a competition's: 25 turns on the 3×3."]
+          "easy": ["Nur wenige Drehungen von der Lösung entfernt: 4 beim 3×3, so wenige, dass man sie durch Hinschauen zurückdrehen kann.", "A few turns from solved: 4 on the 3×3, enough to take back by looking."],
+          "medium": ["9 Drehungen beim 3×3: zu viele, um sie durch Hinschauen zurückzudrehen, also muss der Würfel gelöst werden.", "9 turns on the 3×3: too many to take back by looking, so it has to be solved."],
+          "hard": ["Eine vollständige Verdrehung wie im Wettkampf: 25 Drehungen beim 3×3.", "A full scramble as in a competition: 25 turns on the 3×3."]
         },
         "meikyuu": {
-          "easy": ["The first third of a size's levels: short ways through, but every one has wrong turns to avoid, and they end quickly.", "The first third of a size's levels: short ways through, but every one has wrong turns to avoid, and they end quickly."],
-          "medium": ["The middle third: longer ways, and branches that lead a long way before they stop.", "The middle third: longer ways, and branches that lead a long way before they stop."],
-          "hard": ["The last third: the longest ways and the most forks, and in the biggest mazes much more to look at.", "The last third: the longest ways and the most forks, and in the biggest mazes much more to look at."]
+          "easy": ["Das erste Drittel der Level einer Größe: kurze Wege, aber jeder hat Abzweigungen, die man meiden muss, und sie enden schnell.", "The first third of a size's levels: short ways through, but every one has wrong turns to avoid, and they end quickly."],
+          "medium": ["Das mittlere Drittel: längere Wege und Abzweigungen, die lange weiterführen, bevor sie enden.", "The middle third: longer ways, and branches that lead a long way before they stop."],
+          "hard": ["Das letzte Drittel: die längsten Wege und die meisten Gabelungen, und in den größten Labyrinthen viel mehr zu überblicken.", "The last third: the longest ways and the most forks, and in the biggest mazes much more to look at."]
         },
         "tobiishi": {
-          "easy": ["Three jumps to the goal: four pegs, and one way in the right order, among a few wrong ones.", "Three jumps to the goal: four pegs, and one way in the right order, among a few wrong ones."],
-          "medium": ["Six jumps to the goal: seven pegs, with more ways to get stuck before the last one.", "Six jumps to the goal: seven pegs, with more ways to get stuck before the last one."],
-          "hard": ["Nine jumps to the goal: ten pegs, and the right order has to be found before you start taking pegs.", "Nine jumps to the goal: ten pegs, and the right order has to be found before you start taking pegs."]
+          "easy": ["Drei Sprünge bis zum Ziel: vier Pflöcke und ein Weg in der richtigen Reihenfolge, unter ein paar falschen.", "Three jumps to the goal: four pegs, and one way in the right order, among a few wrong ones."],
+          "medium": ["Sechs Sprünge bis zum Ziel: sieben Pflöcke, mit mehr Möglichkeiten, vor dem letzten Sprung festzustecken.", "Six jumps to the goal: seven pegs, with more ways to get stuck before the last one."],
+          "hard": ["Neun Sprünge bis zum Ziel: zehn Pflöcke, und die richtige Reihenfolge muss gefunden werden, bevor Sie anfangen, Pflöcke zu nehmen.", "Nine jumps to the goal: ten pegs, and the right order has to be found before you start taking pegs."]
         },
         "suido": {
-          "easy": ["Among the plainer boards of its size: most pieces can be settled by looking at what is beside them.", "Among the plainer boards of its size: most pieces can be settled by looking at what is beside them."],
-          "medium": ["A middling board of its size: some places can only be settled by working out what the pieces around them need.", "A middling board of its size: some places can only be settled by working out what the pieces around them need."],
-          "hard": ["Among the harder boards of its size: much stays open until you work it through, and somewhere you may have to try a turn and see.", "Among the harder boards of its size: much stays open until you work it through, and somewhere you may have to try a turn and see."]
+          "easy": ["Eines der einfacheren Bretter seiner Größe: Die meisten Teile lassen sich festlegen, indem man auf ihre Nachbarn schaut.", "One of the simpler boards of its size: most pieces can be settled by looking at what is beside them."],
+          "medium": ["Ein mittleres Brett seiner Größe: Manche Stellen lassen sich nur festlegen, indem man ausrechnet, was die Teile ringsum brauchen.", "A middling board of its size: some places can only be settled by working out what the pieces around them need."],
+          "hard": ["Eines der schwereren Bretter seiner Größe: Vieles bleibt offen, bis man es durchdacht hat, und an einer Stelle müssen Sie vielleicht eine Drehung ausprobieren und sehen.", "One of the harder boards of its size: much stays open until you work it through, and somewhere you may have to try a turn and see."]
         },
         "solitaire": {
-          "easy": ["Through the stock as many times as you like.", "Through the stock as many times as you like."],
-          "medium": ["Three times through the stock, and no more.", "Three times through the stock, and no more."],
-          "hard": ["Once through the stock: every card turned is seen once.", "Once through the stock: every card turned is seen once."]
+          "easy": ["Beliebig oft durch den Talon.", "Through the stock as often as you like."],
+          "medium": ["Dreimal durch den Talon, nicht öfter.", "Three times through the stock, and no more."],
+          "hard": ["Einmal durch den Talon: Jede aufgedeckte Karte sieht man nur einmal.", "Once through the stock: every card turned is seen once."]
         },
         "freecell": {
-          "medium": ["Every card is face up from the start: fewer free cells make the deal harder.", "Every card is face up from the start: fewer free cells make the deal harder."]
+          "medium": ["Alle Karten liegen von Anfang an offen: Je weniger freie Zellen, desto schwerer das Blatt.", "Every card is face up from the start: fewer free cells make the deal harder."]
         },
         "spider": {
-          "medium": ["More suits make the game harder: a run moves as a whole only while it is all one suit.", "More suits make the game harder: a run moves as a whole only while it is all one suit."]
+          "medium": ["Mehr Farben machen das Spiel schwerer: Eine Reihe bewegt sich nur dann als Ganzes, wenn sie ganz von einer Farbe ist.", "More suits make the game harder: a run moves as a whole only while it is all one suit."]
         },
         "bridges": {
-          "easy": ["Counting alone: every island against what the islands in line with it can still give.", "Counting alone: every island against what the islands in line with it can still give."],
-          "medium": ["Counting, and the joining rule: no group of islands may close itself off from the rest.", "Counting, and the joining rule: no group of islands may close itself off from the rest."],
-          "hard": ["Somewhere counting and joining both run out, and a bridge has to be tried and seen.", "Somewhere counting and joining both run out, and a bridge has to be tried and seen."]
+          "easy": ["Nur Zählen: jede Insel im Abgleich mit dem, was die Inseln in ihrer Reihe noch beisteuern können.", "Counting alone: every island checked against what the islands in line with it can still contribute."],
+          "medium": ["Zählen und die Verbindungsregel: Keine Inselgruppe darf sich vom Rest abschließen.", "Counting, and the joining rule: no group of islands may close itself off from the rest."],
+          "hard": ["Irgendwo reichen Zählen und Verbinden nicht mehr, und eine Brücke muss ausprobiert werden.", "Somewhere counting and joining both run out, and a bridge has to be tried and seen."]
         },
         "pictureLogic": {
-          "easy": ["The ends alone: slide each line's runs to one side and the other, and shade where they overlap.", "The ends alone: slide each line's runs to one side and the other, and shade where they overlap."],
-          "medium": ["Somewhere the ends run out, and a whole line has to be read against what its crossing lines have settled.", "Somewhere the ends run out, and a whole line has to be read against what its crossing lines have settled."],
-          "hard": ["Somewhere even whole lines run out, and a square has to be tried and followed until a clue breaks.", "Somewhere even whole lines run out, and a square has to be tried and followed until a clue breaks."]
+          "easy": ["Nur die Enden: Schieben Sie die Blöcke jeder Zeile erst an die eine, dann an die andere Seite und färben Sie, wo sie sich überlappen.", "The ends alone: slide each line's runs to one side and the other, and shade where they overlap."],
+          "medium": ["Irgendwo reichen die Enden nicht mehr, und eine ganze Zeile muss mit dem abgeglichen werden, was die kreuzenden Zeilen festgelegt haben.", "Somewhere the ends run out, and a whole line has to be read against what its crossing lines have settled."],
+          "hard": ["Irgendwo reichen auch ganze Zeilen nicht mehr, und ein Feld muss ausprobiert und verfolgt werden, bis ein Hinweis nicht mehr stimmt.", "Somewhere even whole lines run out, and a square has to be tried and followed until a clue breaks."]
         },
         "mahjong": {
-          "easy": ["The most forgiving of five deals: a pair taken carelessly seldom leaves you stuck.", "The most forgiving of five deals: a pair taken carelessly seldom leaves you stuck."],
-          "medium": ["A middling deal: now and then a pair taken too soon closes off another.", "A middling deal: now and then a pair taken too soon closes off another."],
-          "hard": ["The least forgiving of five deals: take the wrong pair early and you will need Undo or Shuffle.", "The least forgiving of five deals: take the wrong pair early and you will need Undo or Shuffle."]
+          "easy": ["Das nachsichtigste von fünf Blättern: Ein unbedacht genommenes Paar lässt Sie selten festsitzen.", "The most forgiving of five deals: a pair taken carelessly seldom leaves you stuck."],
+          "medium": ["Ein mittleres Blatt: Hin und wieder verbaut ein zu früh genommenes Paar ein anderes.", "A middling deal: now and then a pair taken too soon closes off another."],
+          "hard": ["Das unnachsichtigste von fünf Blättern: Wer früh das falsche Paar nimmt, braucht Rückgängig oder Mischen.", "The least forgiving of five deals: take the wrong pair early and you will need Undo or Shuffle."]
         },
         "jirai": {
-          "easy": ["About one square in eight is a mine.", "About one square in eight is a mine."],
-          "medium": ["About one square in six is a mine.", "About one square in six is a mine."],
-          "hard": ["About one square in five is a mine: closer to the expert board of the classic game.", "About one square in five is a mine: closer to the expert board of the classic game."],
-          "extra-hard": ["One square in four is a mine: thicker than the expert board of the classic game, and still never a guess.", "One square in four is a mine: thicker than the expert board of the classic game, and still never a guess."]
+          "easy": ["Etwa jedes achte Feld ist eine Mine.", "About one square in eight is a mine."],
+          "medium": ["Etwa jedes sechste Feld ist eine Mine.", "About one square in six is a mine."],
+          "hard": ["Etwa jedes fünfte Feld ist eine Mine: näher am Expertenbrett des klassischen Spiels.", "About one square in five is a mine: closer to the expert board of the classic game."],
+          "extra-hard": ["Jedes vierte Feld ist eine Mine: dichter als das Expertenbrett des klassischen Spiels, und trotzdem ohne Raten lösbar.", "One square in four is a mine: denser than the expert board of the classic game, and still solvable without guessing."]
         },
         "koushi": {
-          "easy": ["Solvable in 8 swaps, with 13 to do it in, and the commonest words.", "Solvable in 8 swaps, with 13 to do it in, and the commonest words."],
-          "medium": ["Solvable in 10 swaps, with 15 to do it in, and the commonest words.", "Solvable in 10 swaps, with 15 to do it in, and the commonest words."],
-          "hard": ["Solvable in 12 swaps, with 17 to do it in, and a wider list of words.", "Solvable in 12 swaps, with 17 to do it in, and a wider list of words."]
+          "easy": ["Lösbar mit 8 Vertauschungen, bei 13 erlaubten, und die häufigsten Wörter.", "Solvable in 8 swaps, with 13 to do it in, and the commonest words."],
+          "medium": ["Lösbar mit 10 Vertauschungen, bei 15 erlaubten, und die häufigsten Wörter.", "Solvable in 10 swaps, with 15 to do it in, and the commonest words."],
+          "hard": ["Lösbar mit 12 Vertauschungen, bei 17 erlaubten, und eine breitere Wortliste.", "Solvable in 12 swaps, with 17 to do it in, and a wider list of words."]
         }
       },
       "cardSizes": {
         "hachinosu": {
-          "legend": ["Language", "Language"],
-          "heading": ["Languages", "Languages"],
+          "legend": ["Sprache", "Language"],
+          "heading": ["Sprachen", "Languages"],
           "word": {
             "by": 0,
             "is": {
-              "1": ["English", "English"],
-              "2": ["French", "French"],
-              "3": ["German", "German"]
+              "1": ["Englisch", "English"],
+              "2": ["Französisch", "French"],
+              "3": ["Deutsch", "German"]
             },
             "other": ["{0}", "{0}"]
           }
         },
         "kuniate": {
-          "legend": ["Clue", "Clue"],
-          "heading": ["Clues", "Clues"],
+          "legend": ["Hinweis", "Clue"],
+          "heading": ["Hinweise", "Clues"],
           "word": {
             "by": 0,
             "is": {
-              "1": ["Outline", "Outline"],
-              "2": ["Flag", "Flag"],
-              "3": ["Capital", "Capital"]
+              "1": ["Umriss", "Outline"],
+              "2": ["Flagge", "Flag"],
+              "3": ["Hauptstadt", "Capital"]
             },
             "other": ["{0}", "{0}"]
           }
         },
         "tobiishi": {
-          "legend": ["Length", "Length"],
-          "heading": ["Lengths", "Lengths"],
+          "legend": ["Länge", "Length"],
+          "heading": ["Längen", "Lengths"],
           "word": {
             "by": 0,
             "is": {
-              "3": ["Short", "Short"],
-              "6": ["Medium", "Medium"],
-              "9": ["Long", "Long"]
+              "3": ["Kurz", "Short"],
+              "6": ["Mittel", "Medium"],
+              "9": ["Lang", "Long"]
             },
             "other": ["{0}", "{0}"]
           }
         },
         "meikyuu": {
-          "legend": ["Size", "Size"],
-          "heading": ["Sizes", "Sizes"],
+          "legend": ["Größe", "Size"],
+          "heading": ["Größen", "Sizes"],
           "word": {
             "by": 0,
             "is": {
-              "1": ["Small", "Small"],
-              "2": ["Medium", "Medium"],
-              "3": ["Large", "Large"],
-              "4": ["Huge", "Huge"],
-              "5": ["Colossal", "Colossal"],
-              "609": ["Tall 6×9", "Tall 6×9"],
-              "812": ["Tall 8×12", "Tall 8×12"],
-              "1015": ["Tall 10×15", "Tall 10×15"],
-              "1218": ["Tall 12×18", "Tall 12×18"],
-              "1624": ["Tall 16×24", "Tall 16×24"],
-              "2030": ["Tall 20×30", "Tall 20×30"],
-              "6496": ["Colossal tall 64×96", "Colossal tall 64×96"],
-              "7001": ["Small cube", "Small cube"],
-              "7002": ["Medium cube", "Medium cube"],
-              "7003": ["Large cube", "Large cube"],
-              "7004": ["Huge cube", "Huge cube"],
-              "7005": ["Colossal cube", "Colossal cube"],
-              "7011": ["Small sphere", "Small sphere"],
-              "7012": ["Medium sphere", "Medium sphere"],
-              "7013": ["Large sphere", "Large sphere"],
-              "7014": ["Huge sphere", "Huge sphere"],
-              "7015": ["Colossal sphere", "Colossal sphere"],
-              "7021": ["Small octahedron", "Small octahedron"],
-              "7022": ["Medium octahedron", "Medium octahedron"],
-              "7023": ["Large octahedron", "Large octahedron"],
-              "7024": ["Huge octahedron", "Huge octahedron"],
-              "7025": ["Colossal octahedron", "Colossal octahedron"],
-              "7031": ["Small icosahedron", "Small icosahedron"],
-              "7032": ["Medium icosahedron", "Medium icosahedron"],
-              "7033": ["Large icosahedron", "Large icosahedron"],
-              "7034": ["Huge icosahedron", "Huge icosahedron"],
-              "7035": ["Colossal icosahedron", "Colossal icosahedron"],
-              "7041": ["Small tetrahedron", "Small tetrahedron"],
-              "7042": ["Medium tetrahedron", "Medium tetrahedron"],
-              "7043": ["Large tetrahedron", "Large tetrahedron"],
-              "7044": ["Huge tetrahedron", "Huge tetrahedron"],
-              "7045": ["Colossal tetrahedron", "Colossal tetrahedron"],
-              "7051": ["Small triangular prism", "Small triangular prism"],
-              "7052": ["Medium triangular prism", "Medium triangular prism"],
-              "7053": ["Large triangular prism", "Large triangular prism"],
-              "7054": ["Huge triangular prism", "Huge triangular prism"],
-              "7055": ["Colossal triangular prism", "Colossal triangular prism"],
-              "7061": ["Small trapezohedron", "Small trapezohedron"],
-              "7062": ["Medium trapezohedron", "Medium trapezohedron"],
-              "7063": ["Large trapezohedron", "Large trapezohedron"],
-              "7064": ["Huge trapezohedron", "Huge trapezohedron"],
-              "7065": ["Colossal trapezohedron", "Colossal trapezohedron"],
-              "7071": ["Small dodecahedron", "Small dodecahedron"],
-              "7072": ["Medium dodecahedron", "Medium dodecahedron"],
-              "7073": ["Large dodecahedron", "Large dodecahedron"],
-              "7074": ["Huge dodecahedron", "Huge dodecahedron"],
-              "7075": ["Colossal dodecahedron", "Colossal dodecahedron"],
-              "7081": ["Small rhombic dodecahedron", "Small rhombic dodecahedron"],
-              "7082": ["Medium rhombic dodecahedron", "Medium rhombic dodecahedron"],
-              "7083": ["Large rhombic dodecahedron", "Large rhombic dodecahedron"],
-              "7084": ["Huge rhombic dodecahedron", "Huge rhombic dodecahedron"],
-              "7085": ["Colossal rhombic dodecahedron", "Colossal rhombic dodecahedron"],
-              "7091": ["Small bipyramid", "Small bipyramid"],
-              "7092": ["Medium bipyramid", "Medium bipyramid"],
-              "7093": ["Large bipyramid", "Large bipyramid"],
-              "7094": ["Huge bipyramid", "Huge bipyramid"],
-              "7095": ["Colossal bipyramid", "Colossal bipyramid"],
-              "7101": ["Small icositetrahedron", "Small icositetrahedron"],
-              "7102": ["Medium icositetrahedron", "Medium icositetrahedron"],
-              "7103": ["Large icositetrahedron", "Large icositetrahedron"],
-              "7104": ["Huge icositetrahedron", "Huge icositetrahedron"],
-              "7105": ["Colossal icositetrahedron", "Colossal icositetrahedron"],
-              "7111": ["Small triacontahedron", "Small triacontahedron"],
-              "7112": ["Medium triacontahedron", "Medium triacontahedron"],
-              "7113": ["Large triacontahedron", "Large triacontahedron"],
-              "7114": ["Huge triacontahedron", "Huge triacontahedron"],
-              "7115": ["Colossal triacontahedron", "Colossal triacontahedron"],
-              "7121": ["Small box", "Small box"],
-              "7122": ["Medium box", "Medium box"],
-              "7123": ["Large box", "Large box"],
-              "7124": ["Huge box", "Huge box"],
-              "7125": ["Colossal box", "Colossal box"],
-              "7131": ["Small cross", "Small cross"],
-              "7132": ["Medium cross", "Medium cross"],
-              "7133": ["Large cross", "Large cross"],
-              "7134": ["Huge cross", "Huge cross"],
-              "7135": ["Colossal cross", "Colossal cross"],
-              "7141": ["Small ring", "Small ring"],
-              "7142": ["Medium ring", "Medium ring"],
-              "7143": ["Large ring", "Large ring"],
-              "7144": ["Huge ring", "Huge ring"],
-              "7145": ["Colossal ring", "Colossal ring"],
-              "7151": ["Small torus", "Small torus"],
-              "7152": ["Medium torus", "Medium torus"],
-              "7153": ["Large torus", "Large torus"],
-              "7154": ["Huge torus", "Huge torus"],
-              "7155": ["Colossal torus", "Colossal torus"],
-              "7161": ["Small star", "Small star"],
-              "7162": ["Medium star", "Medium star"],
-              "7163": ["Large star", "Large star"],
-              "7164": ["Huge star", "Huge star"],
-              "7165": ["Colossal star", "Colossal star"],
-              "7171": ["Small heart", "Small heart"],
-              "7172": ["Medium heart", "Medium heart"],
-              "7173": ["Large heart", "Large heart"],
-              "7174": ["Huge heart", "Huge heart"],
-              "7175": ["Colossal heart", "Colossal heart"]
+              "1": ["Klein", "Small"],
+              "2": ["Mittel", "Medium"],
+              "3": ["Groß", "Large"],
+              "4": ["Riesig", "Huge"],
+              "5": ["Kolossal", "Colossal"],
+              "609": ["Hoch 6×9", "Tall 6×9"],
+              "812": ["Hoch 8×12", "Tall 8×12"],
+              "1015": ["Hoch 10×15", "Tall 10×15"],
+              "1218": ["Hoch 12×18", "Tall 12×18"],
+              "1624": ["Hoch 16×24", "Tall 16×24"],
+              "2030": ["Hoch 20×30", "Tall 20×30"],
+              "6496": ["Kolossal hoch 64×96", "Colossal tall 64×96"],
+              "7001": ["Würfel · Klein", "Small cube"],
+              "7002": ["Würfel · Mittel", "Medium cube"],
+              "7003": ["Würfel · Groß", "Large cube"],
+              "7004": ["Würfel · Riesig", "Huge cube"],
+              "7005": ["Würfel · Kolossal", "Colossal cube"],
+              "7011": ["Kugel · Klein", "Small sphere"],
+              "7012": ["Kugel · Mittel", "Medium sphere"],
+              "7013": ["Kugel · Groß", "Large sphere"],
+              "7014": ["Kugel · Riesig", "Huge sphere"],
+              "7015": ["Kugel · Kolossal", "Colossal sphere"],
+              "7021": ["Oktaeder · Klein", "Small octahedron"],
+              "7022": ["Oktaeder · Mittel", "Medium octahedron"],
+              "7023": ["Oktaeder · Groß", "Large octahedron"],
+              "7024": ["Oktaeder · Riesig", "Huge octahedron"],
+              "7025": ["Oktaeder · Kolossal", "Colossal octahedron"],
+              "7031": ["Ikosaeder · Klein", "Small icosahedron"],
+              "7032": ["Ikosaeder · Mittel", "Medium icosahedron"],
+              "7033": ["Ikosaeder · Groß", "Large icosahedron"],
+              "7034": ["Ikosaeder · Riesig", "Huge icosahedron"],
+              "7035": ["Ikosaeder · Kolossal", "Colossal icosahedron"],
+              "7041": ["Tetraeder · Klein", "Small tetrahedron"],
+              "7042": ["Tetraeder · Mittel", "Medium tetrahedron"],
+              "7043": ["Tetraeder · Groß", "Large tetrahedron"],
+              "7044": ["Tetraeder · Riesig", "Huge tetrahedron"],
+              "7045": ["Tetraeder · Kolossal", "Colossal tetrahedron"],
+              "7051": ["Dreiecksprisma · Klein", "Small triangular prism"],
+              "7052": ["Dreiecksprisma · Mittel", "Medium triangular prism"],
+              "7053": ["Dreiecksprisma · Groß", "Large triangular prism"],
+              "7054": ["Dreiecksprisma · Riesig", "Huge triangular prism"],
+              "7055": ["Dreiecksprisma · Kolossal", "Colossal triangular prism"],
+              "7061": ["Trapezoeder · Klein", "Small trapezohedron"],
+              "7062": ["Trapezoeder · Mittel", "Medium trapezohedron"],
+              "7063": ["Trapezoeder · Groß", "Large trapezohedron"],
+              "7064": ["Trapezoeder · Riesig", "Huge trapezohedron"],
+              "7065": ["Trapezoeder · Kolossal", "Colossal trapezohedron"],
+              "7071": ["Dodekaeder · Klein", "Small dodecahedron"],
+              "7072": ["Dodekaeder · Mittel", "Medium dodecahedron"],
+              "7073": ["Dodekaeder · Groß", "Large dodecahedron"],
+              "7074": ["Dodekaeder · Riesig", "Huge dodecahedron"],
+              "7075": ["Dodekaeder · Kolossal", "Colossal dodecahedron"],
+              "7081": ["Rhombendodekaeder · Klein", "Small rhombic dodecahedron"],
+              "7082": ["Rhombendodekaeder · Mittel", "Medium rhombic dodecahedron"],
+              "7083": ["Rhombendodekaeder · Groß", "Large rhombic dodecahedron"],
+              "7084": ["Rhombendodekaeder · Riesig", "Huge rhombic dodecahedron"],
+              "7085": ["Rhombendodekaeder · Kolossal", "Colossal rhombic dodecahedron"],
+              "7091": ["Bipyramide · Klein", "Small bipyramid"],
+              "7092": ["Bipyramide · Mittel", "Medium bipyramid"],
+              "7093": ["Bipyramide · Groß", "Large bipyramid"],
+              "7094": ["Bipyramide · Riesig", "Huge bipyramid"],
+              "7095": ["Bipyramide · Kolossal", "Colossal bipyramid"],
+              "7101": ["Ikositetraeder · Klein", "Small icositetrahedron"],
+              "7102": ["Ikositetraeder · Mittel", "Medium icositetrahedron"],
+              "7103": ["Ikositetraeder · Groß", "Large icositetrahedron"],
+              "7104": ["Ikositetraeder · Riesig", "Huge icositetrahedron"],
+              "7105": ["Ikositetraeder · Kolossal", "Colossal icositetrahedron"],
+              "7111": ["Triakontaeder · Klein", "Small triacontahedron"],
+              "7112": ["Triakontaeder · Mittel", "Medium triacontahedron"],
+              "7113": ["Triakontaeder · Groß", "Large triacontahedron"],
+              "7114": ["Triakontaeder · Riesig", "Huge triacontahedron"],
+              "7115": ["Triakontaeder · Kolossal", "Colossal triacontahedron"],
+              "7121": ["Quader · Klein", "Small box"],
+              "7122": ["Quader · Mittel", "Medium box"],
+              "7123": ["Quader · Groß", "Large box"],
+              "7124": ["Quader · Riesig", "Huge box"],
+              "7125": ["Quader · Kolossal", "Colossal box"],
+              "7131": ["Kreuz · Klein", "Small cross"],
+              "7132": ["Kreuz · Mittel", "Medium cross"],
+              "7133": ["Kreuz · Groß", "Large cross"],
+              "7134": ["Kreuz · Riesig", "Huge cross"],
+              "7135": ["Kreuz · Kolossal", "Colossal cross"],
+              "7141": ["Ring · Klein", "Small ring"],
+              "7142": ["Ring · Mittel", "Medium ring"],
+              "7143": ["Ring · Groß", "Large ring"],
+              "7144": ["Ring · Riesig", "Huge ring"],
+              "7145": ["Ring · Kolossal", "Colossal ring"],
+              "7151": ["Torus · Klein", "Small torus"],
+              "7152": ["Torus · Mittel", "Medium torus"],
+              "7153": ["Torus · Groß", "Large torus"],
+              "7154": ["Torus · Riesig", "Huge torus"],
+              "7155": ["Torus · Kolossal", "Colossal torus"],
+              "7161": ["Stern · Klein", "Small star"],
+              "7162": ["Stern · Mittel", "Medium star"],
+              "7163": ["Stern · Groß", "Large star"],
+              "7164": ["Stern · Riesig", "Huge star"],
+              "7165": ["Stern · Kolossal", "Colossal star"],
+              "7171": ["Herz · Klein", "Small heart"],
+              "7172": ["Herz · Mittel", "Medium heart"],
+              "7173": ["Herz · Groß", "Large heart"],
+              "7174": ["Herz · Riesig", "Huge heart"],
+              "7175": ["Herz · Kolossal", "Colossal heart"]
             },
             "other": ["{0}", "{0}"]
           }
         },
         "solitaire": {
-          "legend": ["Draw", "Draw"],
-          "heading": ["Draws", "Draws"],
-          "word": ["draw {0}", "draw {0}"]
+          "legend": ["Ziehen", "Draw"],
+          "heading": ["Ziehen", "Draws"],
+          "word": ["{0} ziehen", "draw {0}"]
         },
         "freecell": {
-          "legend": ["Free cells", "Free cells"],
-          "heading": ["Free cells", "Free cells"],
+          "legend": ["Freie Zellen", "Free cells"],
+          "heading": ["Freie Zellen", "Free cells"],
           "word": {
             "by": 0,
             "is": {
-              "1": ["1 cell", "1 cell"]
+              "1": ["1 Zelle", "1 cell"]
             },
-            "other": ["{0} cells", "{0} cells"]
+            "other": ["{0} Zellen", "{0} cells"]
           }
         },
         "spider": {
-          "legend": ["Suits", "Suits"],
-          "heading": ["Suits", "Suits"],
+          "legend": ["Farben", "Suits"],
+          "heading": ["Farben", "Suits"],
           "word": {
             "by": 0,
             "is": {
-              "1": ["1 suit", "1 suit"]
+              "1": ["1 Farbe", "1 suit"]
             },
-            "other": ["{0} suits", "{0} suits"]
+            "other": ["{0} Farben", "{0} suits"]
           }
         }
       },
       "checkAllowance": {
         "by": 0,
         "is": {
-          "1": ["One Check or Show, so spend it well. Running out takes them away; the puzzle goes on.", "One Check or Show, so spend it well. Running out takes them away; the puzzle goes on."],
-          "3": ["Three Checks or Shows between them. Running out takes them away; the puzzle goes on.", "Three Checks or Shows between them. Running out takes them away; the puzzle goes on."],
-          "null": ["Check and Show as often as you like: Check says how many cells are wrong, Show marks which.", "Check and Show as often as you like: Check says how many cells are wrong, Show marks which."]
+          "1": ["Einmal Prüfen oder Zeigen, also setzen Sie es mit Bedacht ein. Ist es aufgebraucht, sind beide weg; das Rätsel geht weiter.", "One Check or Show, so spend it well. Running out takes them away; the puzzle goes on."],
+          "3": ["Dreimal Prüfen oder Zeigen zusammen. Sind sie aufgebraucht, sind beide weg; das Rätsel geht weiter.", "Three Checks or Shows between them. Running out takes them away; the puzzle goes on."],
+          "null": ["Prüfen und Zeigen, so oft Sie möchten: Prüfen sagt, wie viele Zellen falsch sind, Zeigen markiert, welche.", "Check and Show as often as you like: Check says how many cells are wrong, Show marks which."]
         },
-        "other": ["{0} Checks or Shows between them. Running out takes them away; the puzzle goes on.", "{0} Checks or Shows between them. Running out takes them away; the puzzle goes on."]
+        "other": ["{0} Mal Prüfen oder Zeigen zusammen. Sind sie aufgebraucht, sind beide weg; das Rätsel geht weiter.", "{0} Checks or Shows between them. Running out takes them away; the puzzle goes on."]
       },
       "jiraiLevelBlurbs": {
-        "easy": ["About one square in eight is a mine.", "About one square in eight is a mine."],
-        "medium": ["About one square in six is a mine.", "About one square in six is a mine."],
-        "hard": ["About one square in five is a mine: closer to the expert board of the classic game.", "About one square in five is a mine: closer to the expert board of the classic game."],
-        "extra-hard": ["One square in four is a mine: thicker than the expert board of the classic game, and still never a guess.", "One square in four is a mine: thicker than the expert board of the classic game, and still never a guess."]
+        "easy": ["Etwa jedes achte Feld ist eine Mine.", "About one square in eight is a mine."],
+        "medium": ["Etwa jedes sechste Feld ist eine Mine.", "About one square in six is a mine."],
+        "hard": ["Etwa jedes fünfte Feld ist eine Mine: näher am Expertenbrett des klassischen Spiels.", "About one square in five is a mine: closer to the expert board of the classic game."],
+        "extra-hard": ["Jedes vierte Feld ist eine Mine: dichter als das Expertenbrett des klassischen Spiels, und trotzdem ohne Raten lösbar.", "One square in four is a mine: denser than the expert board of the classic game, and still solvable without guessing."]
       },
       "jiraiGridDisplay": {
         "square": {
-          "blurb": ["The classic count: every square counts the mines in the eight squares round it, corners included.", "The classic count: every square counts the mines in the eight squares round it, corners included."]
+          "blurb": ["Die klassische Zählung: Jedes Feld zählt die Minen in den acht Feldern ringsum, Ecken eingeschlossen.", "The classic count: every square counts the mines in the eight squares round it, corners included."]
         },
         "orthogonal": {
-          "blurb": ["Every square counts only the four beside it: above, below, left and right.", "Every square counts only the four beside it: above, below, left and right."]
+          "blurb": ["Jedes Feld zählt nur die vier daneben: oben, unten, links und rechts.", "Every square counts only the four beside it: above, below, left and right."]
         },
         "hex": {
-          "blurb": ["The squares are hexagons, and each counts the six that touch it.", "The squares are hexagons, and each counts the six that touch it."]
+          "blurb": ["Die Felder sind Sechsecke, und jedes zählt die sechs, die es berühren.", "The squares are hexagons, and each counts the six that touch it."]
         },
         "wrap": {
-          "blurb": ["The edges join: the left edge meets the right and the top meets the bottom, so no square is on the edge.", "The edges join: the left edge meets the right and the top meets the bottom, so no square is on the edge."]
+          "blurb": ["Die Ränder sind verbunden: Der linke Rand trifft auf den rechten und der obere auf den unteren, sodass kein Feld am Rand liegt.", "The edges join: the left edge meets the right and the top meets the bottom, so no square is on the edge."]
         }
       }
     }

@@ -1,541 +1,541 @@
 {
   "awards": {
     "joined": {
-      "label": "Joined",
-      "blurb": "For being here at all. Once, ever.",
-      "sentence": "Welcome to Itsutsu.",
+      "label": "Beigetreten",
+      "blurb": "Fürs Dabeisein überhaupt. Nur einmal.",
+      "sentence": "Willkommen bei Itsutsu.",
       "back": "Joined. For being here at all. Once, ever.. Welcome to Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dailyVisit": {
-      "label": "A new day",
-      "blurb": "For looking in, once a day.",
-      "sentence": "Good to see you again.",
+      "label": "Ein neuer Tag",
+      "blurb": "Fürs Vorbeischauen, einmal am Tag.",
+      "sentence": "Schön, Sie wiederzusehen.",
       "back": "A new day. For looking in, once a day.. Good to see you again.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dayStreak7": {
-      "label": "Seven days running",
-      "blurb": "For a week of days without missing one.",
-      "sentence": "Seven days in a row.",
+      "label": "Sieben Tage in Folge",
+      "blurb": "Für eine Woche ohne einen verpassten Tag.",
+      "sentence": "Sieben Tage hintereinander.",
       "back": "Seven days running. For a week of days without missing one.. Seven days in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dayStreak30": {
-      "label": "Thirty days running",
-      "blurb": "For a month of days without missing one.",
-      "sentence": "Thirty days in a row.",
+      "label": "Dreißig Tage in Folge",
+      "blurb": "Für einen Monat ohne einen verpassten Tag.",
+      "sentence": "Dreißig Tage hintereinander.",
       "back": "Thirty days running. For a month of days without missing one.. Thirty days in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dayStreak100": {
-      "label": "A hundred days running",
-      "blurb": "For a hundred days without missing one.",
-      "sentence": "A hundred days in a row.",
+      "label": "Hundert Tage in Folge",
+      "blurb": "Für hundert Tage ohne einen verpassten Tag.",
+      "sentence": "Hundert Tage hintereinander.",
       "back": "A hundred days running. For a hundred days without missing one.. A hundred days in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "dayStreak365": {
-      "label": "A year running",
-      "blurb": "For a whole year without missing a day. It repeats, so it is worth repeating for.",
-      "sentence": "A year without missing a day.",
+      "label": "Ein Jahr in Folge",
+      "blurb": "Für ein ganzes Jahr ohne einen verpassten Tag. Es wiederholt sich, also lohnt sich auch die Wiederholung.",
+      "sentence": "Ein Jahr ohne einen verpassten Tag.",
       "back": "A year running. For a whole year without missing a day. It repeats, so it is worth repeating for.. A year without missing a day.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "weekendGame": {
-      "label": "Weekend game",
-      "blurb": "For finishing a game at the weekend. Once a weekend.",
-      "sentence": "A game at the weekend.",
+      "label": "Wochenendpartie",
+      "blurb": "Fürs Beenden einer Partie am Wochenende. Einmal pro Wochenende.",
+      "sentence": "Eine Partie am Wochenende.",
       "back": "Weekend game. For finishing a game at the weekend. Once a weekend.. A game at the weekend.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "backFromAway": {
-      "label": "Back from away",
-      "blurb": "For coming back after time away.",
-      "sentence": "Welcome back.",
+      "label": "Wieder da",
+      "blurb": "Fürs Zurückkommen nach einer Auszeit.",
+      "sentence": "Willkommen zurück.",
       "back": "Back from away. For coming back after time away.. Welcome back.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearHere": {
-      "label": "A year on Itsutsu",
-      "blurb": "For every year since you joined, with a hundred games played here.",
-      "sentence": "Another year on Itsutsu.",
+      "label": "Ein Jahr auf Itsutsu",
+      "blurb": "Für jedes Jahr, seit Sie sich registriert haben, mit hundert hier gespielten Partien.",
+      "sentence": "Noch ein Jahr auf Itsutsu.",
       "back": "A year on Itsutsu. For every year since you joined, with a hundred games played here.. Another year on Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearsHere5": {
-      "label": "Five years on Itsutsu",
-      "blurb": "For five years since you joined, with a hundred games played here. Once.",
-      "sentence": "Five years on Itsutsu.",
+      "label": "Fünf Jahre auf Itsutsu",
+      "blurb": "Für fünf Jahre, seit Sie sich registriert haben, mit hundert hier gespielten Partien. Einmalig.",
+      "sentence": "Fünf Jahre auf Itsutsu.",
       "back": "Five years on Itsutsu. For five years since you joined, with a hundred games played here. Once.. Five years on Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "yearsHere10": {
-      "label": "Ten years on Itsutsu",
-      "blurb": "For ten years since you joined, with a hundred games played here. Once.",
-      "sentence": "Ten years on Itsutsu.",
+      "label": "Zehn Jahre auf Itsutsu",
+      "blurb": "Für zehn Jahre, seit Sie sich registriert haben, mit hundert hier gespielten Partien. Einmalig.",
+      "sentence": "Zehn Jahre auf Itsutsu.",
       "back": "Ten years on Itsutsu. For ten years since you joined, with a hundred games played here. Once.. Ten years on Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstGameEver": {
-      "label": "Your first game",
-      "blurb": "For finishing your very first game here.",
-      "sentence": "Your first game on Itsutsu.",
+      "label": "Ihre erste Partie",
+      "blurb": "Fürs Beenden Ihrer allerersten Partie hier.",
+      "sentence": "Ihre erste Partie auf Itsutsu.",
       "back": "Your first game. For finishing your very first game here.. Your first game on Itsutsu.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "gameFinished": {
-      "label": "Game finished",
-      "blurb": "For seeing a game through, won or lost.",
-      "sentence": "A game seen through.",
+      "label": "Partie beendet",
+      "blurb": "Fürs Zu-Ende-Spielen einer Partie, gewonnen oder verloren.",
+      "sentence": "Eine Partie zu Ende gespielt.",
       "back": "Game finished. For seeing a game through, won or lost.. A game seen through.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "gameWon": {
-      "label": "Game won",
-      "blurb": "For winning one, on top of what finishing it paid.",
-      "sentence": "A game won.",
+      "label": "Partie gewonnen",
+      "blurb": "Fürs Gewinnen einer Partie, zusätzlich zu dem, was das Beenden gebracht hat.",
+      "sentence": "Eine Partie gewonnen.",
       "back": "Game won. For winning one, on top of what finishing it paid.. A game won.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wonVsPerson": {
-      "label": "Won against a person",
-      "blurb": "On top of the win, for beating somebody rather than something.",
-      "sentence": "Beat a real person.",
+      "label": "Gegen eine Person gewonnen",
+      "blurb": "Zusätzlich zum Sieg dafür, jemanden statt etwas besiegt zu haben.",
+      "sentence": "Eine echte Person besiegt.",
       "back": "Won against a person. On top of the win, for beating somebody rather than something.. Beat a real person.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wonVsBuddy": {
-      "label": "Won against a buddy",
-      "blurb": "On top again, for beating somebody on your buddy list.",
-      "sentence": "Beat one of your buddies.",
+      "label": "Gegen einen Freund gewonnen",
+      "blurb": "Noch einmal obendrauf dafür, jemanden auf Ihrer Freundesliste besiegt zu haben.",
+      "sentence": "Einen Ihrer Freunde besiegt.",
       "back": "Won against a buddy. On top again, for beating somebody on your buddy list.. Beat one of your buddies.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "revengeWin": {
-      "label": "Turned it around",
-      "blurb": "For beating somebody at a game they had beaten you at. Once per rivalry.",
-      "sentence": "You turned that one around.",
+      "label": "Das Blatt gewendet",
+      "blurb": "Dafür, jemanden in einem Spiel zu besiegen, in dem die Person Sie besiegt hatte. Einmal pro Rivalität.",
+      "sentence": "Das haben Sie gewendet.",
       "back": "Turned it around. For beating somebody at a game they had beaten you at. Once per rivalry.. You turned that one around.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longGame": {
-      "label": "A long game",
-      "blurb": "For a game that went the distance.",
-      "sentence": "That one went the distance.",
+      "label": "Eine lange Partie",
+      "blurb": "Für eine Partie, die bis zum Ende ging.",
+      "sentence": "Die ging bis zum Ende.",
       "back": "A long game. For a game that went the distance.. That one went the distance.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "comeback": {
-      "label": "A comeback",
-      "blurb": "For winning a game you were losing.",
-      "sentence": "Won from behind.",
+      "label": "Ein Comeback",
+      "blurb": "Fürs Gewinnen einer Partie, in der Sie zurücklagen.",
+      "sentence": "Von hinten gewonnen.",
       "back": "A comeback. For winning a game you were losing.. Won from behind.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winStreak3": {
-      "label": "Three in a row",
-      "blurb": "For three wins without a loss between them.",
-      "sentence": "Three wins in a row.",
+      "label": "Drei in Folge",
+      "blurb": "Für drei Siege ohne eine Niederlage dazwischen.",
+      "sentence": "Drei Siege in Folge.",
       "back": "Three in a row. For three wins without a loss between them.. Three wins in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winStreak5": {
-      "label": "Five in a row",
-      "blurb": "For five wins without a loss between them.",
-      "sentence": "Five wins in a row.",
+      "label": "Fünf in Folge",
+      "blurb": "Für fünf Siege ohne eine Niederlage dazwischen.",
+      "sentence": "Fünf Siege in Folge.",
       "back": "Five in a row. For five wins without a loss between them.. Five wins in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "winStreak10": {
-      "label": "Ten in a row",
-      "blurb": "For ten wins without a loss between them.",
-      "sentence": "Ten wins in a row.",
+      "label": "Zehn in Folge",
+      "blurb": "Für zehn Siege ohne eine Niederlage dazwischen.",
+      "sentence": "Zehn Siege in Folge.",
       "back": "Ten in a row. For ten wins without a loss between them.. Ten wins in a row.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "upsetWin": {
-      "label": "An upset",
-      "blurb": "On top of the win, for beating an established player rated at least a hundred above you.",
-      "sentence": "You beat somebody better than you.",
+      "label": "Eine Überraschung",
+      "blurb": "Zusätzlich zum Sieg dafür, eine etablierte Person besiegt zu haben, deren Wertung mindestens hundert über Ihrer lag.",
+      "sentence": "Sie haben jemand Besseren besiegt.",
       "back": "An upset. On top of the win, for beating an established player rated at least a hundred above you.. You beat somebody better than you.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "bigUpsetWin": {
-      "label": "A big upset",
-      "blurb": "On top of the win, for beating an established player rated at least two hundred above you.",
-      "sentence": "You beat somebody far better than you.",
+      "label": "Eine große Überraschung",
+      "blurb": "Zusätzlich zum Sieg dafür, eine etablierte Person besiegt zu haben, deren Wertung mindestens zweihundert über Ihrer lag.",
+      "sentence": "Sie haben jemand weit Besseren besiegt.",
       "back": "A big upset. On top of the win, for beating an established player rated at least two hundred above you.. You beat somebody far better than you.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "giantKilled": {
-      "label": "A giant killed",
-      "blurb": "On top of the win, for beating a highly ranked player rated at least three hundred above you.",
-      "sentence": "You beat one of the best players here.",
-      "back": "A giant killed. On top of the win, for beating a highly ranked player rated at least three hundred above you.. You beat one of the best players here.",
-      "ask": "Awaiting translation."
+      "label": "Ein Riese bezwungen",
+      "blurb": "Zusätzlich zum Sieg dafür, eine hoch platzierte Person besiegt zu haben, deren Wertung mindestens dreihundert über Ihrer lag.",
+      "sentence": "Sie haben eine der Besten hier besiegt.",
+      "back": "A giant defeated. On top of the win, for beating a highly ranked player rated at least three hundred above you.. You beat one of the best players here.",
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstOfVariant": {
-      "label": "A game you had not played",
-      "blurb": "For your first game of a game. There are {games} of them.",
-      "sentence": "A game you had never played.",
+      "label": "Ein Spiel, das Sie nicht gespielt hatten",
+      "blurb": "Für Ihre erste Partie eines Spiels. Es gibt {games} davon.",
+      "sentence": "Ein Spiel, das Sie noch nie gespielt hatten.",
       "back": "A game you had not played. For your first game of a game. There are {games} of them.. A game you had never played.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstWinAtVariant": {
-      "label": "First win at a game",
-      "blurb": "For your first win at one of the {games}.",
-      "sentence": "Your first win at this one.",
+      "label": "Erster Sieg bei einem Spiel",
+      "blurb": "Für Ihren ersten Sieg bei einem der {games}.",
+      "sentence": "Ihr erster Sieg bei diesem.",
       "back": "First win at a game. For your first win at one of the {games}.. Your first win at this one.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstOfFamily": {
-      "label": "A family you had not met",
-      "blurb": "For your first game from one of the {families} families.",
-      "sentence": "A whole family you had not met.",
+      "label": "Eine Familie, die Sie nicht kannten",
+      "blurb": "Für Ihre erste Partie aus einer der {families} Familien.",
+      "sentence": "Eine ganze Familie, die Sie nicht kannten.",
       "back": "A family you had not met. For your first game from one of the {families} families.. A whole family you had not met.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyFamilyPlayed": {
-      "label": "Every family played",
-      "blurb": "For playing a game from all {families} families.",
-      "sentence": "All {families} families played.",
+      "label": "Jede Familie gespielt",
+      "blurb": "Dafür, ein Spiel aus allen {families} Familien gespielt zu haben.",
+      "sentence": "Alle {families} Familien gespielt.",
       "back": "Every family played. For playing a game from all {families} families.. All {families} families played.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyVariantPlayed": {
-      "label": "Every game played",
-      "blurb": "For playing all {games} games on the site.",
-      "sentence": "All {games} games played.",
+      "label": "Jedes Spiel gespielt",
+      "blurb": "Dafür, alle {games} Spiele der Seite gespielt zu haben.",
+      "sentence": "Alle {games} Spiele gespielt.",
       "back": "Every game played. For playing all {games} games on the site.. All {games} games played.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyVariantWonInFamily": {
-      "label": "A family won",
-      "blurb": "For winning at every game in a family of more than one game. Paid on the win that completes it.",
-      "sentence": "You have won at every game in this family.",
+      "label": "Eine Familie gewonnen",
+      "blurb": "Fürs Gewinnen bei jedem Spiel einer Familie mit mehr als einem Spiel. Wird beim Sieg ausgezahlt, der sie vervollständigt.",
+      "sentence": "Sie haben bei jedem Spiel dieser Familie gewonnen.",
       "back": "A family won. For winning at every game in a family of more than one game. Paid on the win that completes it.. You have won at every game in this family.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "puzzleSolved": {
-      "label": "Puzzle solved",
-      "blurb": "For solving a puzzle right through, checked by the site. The same puzzle pays once.",
-      "sentence": "A puzzle solved.",
+      "label": "Rätsel gelöst",
+      "blurb": "Fürs vollständige Lösen eines Rätsels, von der Seite geprüft. Dasselbe Rätsel bringt nur einmal etwas.",
+      "sentence": "Ein Rätsel gelöst.",
       "back": "Puzzle solved. For solving a puzzle right through, checked by the site. The same puzzle pays once.. A puzzle solved.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "puzzleEnded": {
-      "label": "Puzzle played out",
-      "blurb": "For playing a puzzle to its end without solving it: a word to its last guess, or any puzzle until its clock runs out. The same puzzle pays once.",
-      "sentence": "A puzzle played to the end.",
+      "label": "Rätsel zu Ende gespielt",
+      "blurb": "Dafür, ein Rätsel bis zum Ende zu spielen, ohne es zu lösen: ein Wort bis zum letzten Versuch oder jedes Rätsel, bis seine Uhr abläuft. Dasselbe Rätsel bringt nur einmal etwas.",
+      "sentence": "Ein Rätsel bis zum Ende gespielt.",
       "back": "Puzzle played out. For playing a puzzle to its end without solving it: a word to its last guess, or any puzzle until its clock runs out. The same puzzle pays once.. A puzzle played to the end.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "raceWon": {
-      "label": "Race won",
-      "blurb": "For the faster correct solve when two people race one puzzle.",
-      "sentence": "You won the race.",
+      "label": "Rennen gewonnen",
+      "blurb": "Für die schnellere richtige Lösung, wenn zwei Personen um ein Rätsel wetteifern.",
+      "sentence": "Sie haben das Rennen gewonnen.",
       "back": "Race won. For the faster correct solve when two people race one puzzle.. You won the race.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins10": {
-      "label": "Ten wins at a game",
-      "blurb": "For your tenth win at one of the games. Once per game.",
-      "sentence": "Ten wins at this game.",
+      "label": "Zehn Siege bei einem Spiel",
+      "blurb": "Für Ihren zehnten Sieg bei einem der Spiele. Einmal pro Spiel.",
+      "sentence": "Zehn Siege bei diesem Spiel.",
       "back": "Ten wins at a game. For your tenth win at one of the games. Once per game.. Ten wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins100": {
-      "label": "A hundred wins at a game",
-      "blurb": "For your hundredth win at one of the games. Once per game.",
-      "sentence": "A hundred wins at this game.",
+      "label": "Hundert Siege bei einem Spiel",
+      "blurb": "Für Ihren hundertsten Sieg bei einem der Spiele. Einmal pro Spiel.",
+      "sentence": "Hundert Siege bei diesem Spiel.",
       "back": "A hundred wins at a game. For your hundredth win at one of the games. Once per game.. A hundred wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins250": {
-      "label": "Two hundred and fifty wins",
-      "blurb": "For two hundred and fifty wins at one of the games. Once per game.",
-      "sentence": "Two hundred and fifty wins at this game.",
+      "label": "Zweihundertfünfzig Siege",
+      "blurb": "Für zweihundertfünfzig Siege bei einem der Spiele. Einmal pro Spiel.",
+      "sentence": "Zweihundertfünfzig Siege bei diesem Spiel.",
       "back": "Two hundred and fifty wins. For two hundred and fifty wins at one of the games. Once per game.. Two hundred and fifty wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins500": {
-      "label": "Five hundred wins at a game",
-      "blurb": "For five hundred wins at one of the games. Once per game.",
-      "sentence": "Five hundred wins at this game.",
+      "label": "Fünfhundert Siege bei einem Spiel",
+      "blurb": "Für fünfhundert Siege bei einem der Spiele. Einmal pro Spiel.",
+      "sentence": "Fünfhundert Siege bei diesem Spiel.",
       "back": "Five hundred wins at a game. For five hundred wins at one of the games. Once per game.. Five hundred wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wins1000": {
-      "label": "A thousand wins at a game",
-      "blurb": "For a thousand wins at one of the games. Once per game.",
-      "sentence": "A thousand wins at this game.",
+      "label": "Tausend Siege bei einem Spiel",
+      "blurb": "Für tausend Siege bei einem der Spiele. Einmal pro Spiel.",
+      "sentence": "Tausend Siege bei diesem Spiel.",
       "back": "A thousand wins at a game. For a thousand wins at one of the games. Once per game.. A thousand wins at this game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses10": {
-      "label": "Good Sport",
-      "blurb": "For ten losses at one game. Somebody needed a game worth winning.",
-      "sentence": "Ten losses at this game. A good sport.",
+      "label": "Sportsgeist",
+      "blurb": "Für zehn Niederlagen bei einem Spiel. Jemand brauchte eine Partie, die es wert war, gewonnen zu werden.",
+      "sentence": "Zehn Niederlagen bei diesem Spiel. Sportsgeist bewiesen.",
       "back": "Good Sport. For ten losses at one game. Somebody needed a game worth winning.. Ten losses at this game. A good sport.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses50": {
-      "label": "Sparring Partner",
-      "blurb": "For fifty losses at one game. Everybody gets better against you.",
-      "sentence": "Fifty losses at this game. A sparring partner.",
+      "label": "Sparringspartner",
+      "blurb": "Für fünfzig Niederlagen bei einem Spiel. Alle werden gegen Sie besser.",
+      "sentence": "Fünfzig Niederlagen bei diesem Spiel. Ein Sparringspartner.",
       "back": "Sparring Partner. For fifty losses at one game. Everybody gets better against you.. Fifty losses at this game. A sparring partner.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses100": {
-      "label": "Stepping Stone",
-      "blurb": "For a hundred losses at one game. Winners climbed on you, and thank you.",
-      "sentence": "A hundred losses at this game. A stepping stone.",
+      "label": "Sprungbrett",
+      "blurb": "Für hundert Niederlagen bei einem Spiel. Gewinnende sind auf Ihnen hochgeklettert und danken Ihnen.",
+      "sentence": "Hundert Niederlagen bei diesem Spiel. Ein Sprungbrett.",
       "back": "Stepping Stone. For a hundred losses at one game. Winners climbed on you, and thank you.. A hundred losses at this game. A stepping stone.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses250": {
-      "label": "Worthy Opponent",
-      "blurb": "For two hundred and fifty losses at one game, and still sitting down to play.",
-      "sentence": "Two hundred and fifty losses at this game. A worthy opponent.",
+      "label": "Würdige Gegenseite",
+      "blurb": "Für zweihundertfünfzig Niederlagen bei einem Spiel und dass Sie sich trotzdem noch zum Spielen hinsetzen.",
+      "sentence": "Zweihundertfünfzig Niederlagen bei diesem Spiel. Eine würdige Gegenseite.",
       "back": "Worthy Opponent. For two hundred and fifty losses at one game, and still sitting down to play.. Two hundred and fifty losses at this game. A worthy opponent.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses500": {
-      "label": "Never Gives Up",
-      "blurb": "For five hundred losses at one game. Nobody could make you stop.",
-      "sentence": "Five hundred losses at this game. You never give up.",
+      "label": "Gibt nie auf",
+      "blurb": "Für fünfhundert Niederlagen bei einem Spiel. Niemand konnte Sie zum Aufhören bringen.",
+      "sentence": "Fünfhundert Niederlagen bei diesem Spiel. Sie geben nie auf.",
       "back": "Never Gives Up. For five hundred losses at one game. Nobody could make you stop.. Five hundred losses at this game. You never give up.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "losses1000": {
-      "label": "Legend of Grit",
-      "blurb": "For a thousand losses at one game. A legend of grit.",
-      "sentence": "A thousand losses at this game. A legend of grit.",
+      "label": "Legende der Zähigkeit",
+      "blurb": "Für tausend Niederlagen bei einem Spiel. Eine Legende der Zähigkeit.",
+      "sentence": "Tausend Niederlagen bei diesem Spiel. Eine Legende der Zähigkeit.",
       "back": "Legend of Grit. For a thousand losses at one game. A legend of grit.. A thousand losses at this game. A legend of grit.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "draws10": {
-      "label": "Stalemate Artist",
-      "blurb": "For ten drawn games at one game. Nobody got past you, and you got past nobody.",
-      "sentence": "Ten draws at this game. A stalemate artist.",
+      "label": "Remiskunst",
+      "blurb": "Für zehn Remis bei einem Spiel. Niemand kam an Ihnen vorbei, und Sie kamen an niemandem vorbei.",
+      "sentence": "Zehn Remis bei diesem Spiel. Remiskunst.",
       "back": "Stalemate Artist. For ten drawn games at one game. Nobody got past you, and you got past nobody.. Ten draws at this game. A stalemate artist.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouse": {
-      "label": "Full House",
-      "blurb": "For your first full board: twenty games at once, every one of them answered by an opponent.",
-      "sentence": "A full house. Twenty games on the go.",
+      "label": "Volles Haus",
+      "blurb": "Für Ihr erstes volles Brett: zwanzig Partien gleichzeitig, in jeder hat die Gegenseite geantwortet.",
+      "sentence": "Ein volles Haus. Zwanzig Partien laufen.",
       "back": "Full House. For your first full board: twenty games at once, every one of them answered by an opponent.. A full house. Twenty games on the go.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "cleanSweepFirst": {
-      "label": "First Clean Sweep",
-      "blurb": "On top of the day's Clean Sweep, for the first day you kept a full board moving. Once.",
-      "sentence": "Your first clean sweep.",
+      "label": "Erstes Klarschiff",
+      "blurb": "Zusätzlich zum Klarschiff des Tages für den ersten Tag, an dem Sie ein volles Brett am Laufen hielten. Einmalig.",
+      "sentence": "Ihr erstes Klarschiff.",
       "back": "First Clean Sweep. On top of the day's Clean Sweep, for the first day you kept a full board moving. Once.. Your first clean sweep.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "cleanSweep": {
-      "label": "Clean Sweep",
-      "blurb": "For a day at a full board with nothing left waiting on your move, and moves made that day.",
-      "sentence": "A clean sweep: nothing left waiting on you.",
+      "label": "Klarschiff",
+      "blurb": "Für einen Tag bei vollem Brett, an dem nichts mehr auf Ihren Zug wartet, und Züge, die an diesem Tag gemacht wurden.",
+      "sentence": "Klarschiff: Nichts wartet mehr auf Sie.",
       "back": "Clean Sweep. For a day at a full board with nothing left waiting on your move, and moves made that day.. A clean sweep: nothing left waiting on you.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo7": {
-      "label": "Full House Combo ×7",
-      "blurb": "For seven clean sweeps in a row: a full board, kept moving, every day for a week.",
-      "sentence": "Seven days of full houses, kept moving.",
+      "label": "Volles-Haus-Serie ×7",
+      "blurb": "Für sieben Klarschiffe in Folge: ein volles Brett, am Laufen gehalten, jeden Tag eine Woche lang.",
+      "sentence": "Sieben Tage volles Haus, am Laufen gehalten.",
       "back": "Full House Combo ×7. For seven clean sweeps in a row: a full board, kept moving, every day for a week.. Seven days of full houses, kept moving.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo15": {
-      "label": "Full House Combo ×15",
-      "blurb": "For fifteen clean sweeps in a row: a full board, kept moving, every day.",
-      "sentence": "Fifteen days of full houses, kept moving.",
+      "label": "Volles-Haus-Serie ×15",
+      "blurb": "Für fünfzehn Klarschiffe in Folge: ein volles Brett, jeden Tag am Laufen gehalten.",
+      "sentence": "Fünfzehn Tage volles Haus, am Laufen gehalten.",
       "back": "Full House Combo ×15. For fifteen clean sweeps in a row: a full board, kept moving, every day.. Fifteen days of full houses, kept moving.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo30": {
-      "label": "Full House Combo ×30",
-      "blurb": "For thirty clean sweeps in a row: a month at a full board, kept moving.",
-      "sentence": "Thirty days of full houses, kept moving.",
+      "label": "Volles-Haus-Serie ×30",
+      "blurb": "Für dreißig Klarschiffe in Folge: ein Monat bei vollem Brett, am Laufen gehalten.",
+      "sentence": "Dreißig Tage volles Haus, am Laufen gehalten.",
       "back": "Full House Combo ×30. For thirty clean sweeps in a row: a month at a full board, kept moving.. Thirty days of full houses, kept moving.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo60": {
-      "label": "Full House Combo ×60",
-      "blurb": "For sixty clean sweeps in a row: two months at a full board, kept moving.",
-      "sentence": "Sixty days of full houses, kept moving.",
+      "label": "Volles-Haus-Serie ×60",
+      "blurb": "Für sechzig Klarschiffe in Folge: zwei Monate bei vollem Brett, am Laufen gehalten.",
+      "sentence": "Sechzig Tage volles Haus, am Laufen gehalten.",
       "back": "Full House Combo ×60. For sixty clean sweeps in a row: two months at a full board, kept moving.. Sixty days of full houses, kept moving.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo120": {
-      "label": "Full House Combo ×120",
-      "blurb": "For a hundred and twenty clean sweeps in a row: four months at a full board.",
-      "sentence": "A hundred and twenty days of full houses.",
+      "label": "Volles-Haus-Serie ×120",
+      "blurb": "Für hundertzwanzig Klarschiffe in Folge: vier Monate bei vollem Brett.",
+      "sentence": "Hundertzwanzig Tage volles Haus.",
       "back": "Full House Combo ×120. For a hundred and twenty clean sweeps in a row: four months at a full board.. A hundred and twenty days of full houses.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo250": {
-      "label": "Full House Combo ×250",
-      "blurb": "For two hundred and fifty clean sweeps in a row at a full board.",
-      "sentence": "Two hundred and fifty days of full houses.",
+      "label": "Volles-Haus-Serie ×250",
+      "blurb": "Für zweihundertfünfzig Klarschiffe in Folge bei vollem Brett.",
+      "sentence": "Zweihundertfünfzig Tage volles Haus.",
       "back": "Full House Combo ×250. For two hundred and fifty clean sweeps in a row at a full board.. Two hundred and fifty days of full houses.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo500": {
-      "label": "Full House Combo ×500",
-      "blurb": "For five hundred clean sweeps in a row at a full board.",
-      "sentence": "Five hundred days of full houses.",
+      "label": "Volles-Haus-Serie ×500",
+      "blurb": "Für fünfhundert Klarschiffe in Folge bei vollem Brett.",
+      "sentence": "Fünfhundert Tage volles Haus.",
       "back": "Full House Combo ×500. For five hundred clean sweeps in a row at a full board.. Five hundred days of full houses.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo1000": {
-      "label": "Full House Combo ×1000",
-      "blurb": "For a thousand clean sweeps in a row at a full board. Nobody gets here by accident.",
-      "sentence": "A thousand days of full houses.",
+      "label": "Volles-Haus-Serie ×1000",
+      "blurb": "Für tausend Klarschiffe in Folge bei vollem Brett. Das schafft niemand aus Versehen.",
+      "sentence": "Tausend Tage volles Haus.",
       "back": "Full House Combo ×1000. For a thousand clean sweeps in a row at a full board. Nobody gets here by accident.. A thousand days of full houses.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "gradeBeaten": {
-      "label": "A grade beaten",
-      "blurb": "For your first win against one of the five computer grades.",
-      "sentence": "A computer grade beaten.",
+      "label": "Eine Stufe geschlagen",
+      "blurb": "Für Ihren ersten Sieg gegen eine der fünf Bot-Stufen.",
+      "sentence": "Eine Bot-Stufe geschlagen.",
       "back": "A grade beaten. For your first win against one of the five computer grades.. A computer grade beaten.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "everyGradeBeaten": {
-      "label": "Every grade beaten",
-      "blurb": "For beating all five computer grades. The hardest ordinary goal here.",
-      "sentence": "All five grades beaten.",
+      "label": "Jede Stufe geschlagen",
+      "blurb": "Dafür, alle fünf Bot-Stufen geschlagen zu haben. Das schwerste gewöhnliche Ziel hier.",
+      "sentence": "Alle fünf Stufen geschlagen.",
       "back": "Every grade beaten. For beating all five computer grades. The hardest ordinary goal here.. All five grades beaten.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "specialistBeaten": {
-      "label": "A specialist beaten",
-      "blurb": "For beating one of the two specialists at their own game.",
-      "sentence": "A specialist beaten at their own game.",
+      "label": "Einen Spezialisten geschlagen",
+      "blurb": "Dafür, einen der beiden Spezialisten in seinem eigenen Spiel geschlagen zu haben.",
+      "sentence": "Einen Spezialisten in seinem eigenen Spiel geschlagen.",
       "back": "A specialist beaten. For beating one of the two specialists at their own game.. A specialist beaten at their own game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "firstBuddy": {
-      "label": "Your first buddy",
-      "blurb": "For adding somebody to your buddy list for the first time.",
-      "sentence": "Your first buddy.",
+      "label": "Ihr erster Freund",
+      "blurb": "Dafür, zum ersten Mal jemanden zu Ihrer Freundesliste hinzuzufügen.",
+      "sentence": "Ihr erster Freund.",
       "back": "Your first buddy. For adding somebody to your buddy list for the first time.. Your first buddy.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "buddyAdded": {
-      "label": "A buddy added",
-      "blurb": "For adding somebody to your buddy list.",
-      "sentence": "A buddy added.",
+      "label": "Ein Freund hinzugefügt",
+      "blurb": "Dafür, jemanden zu Ihrer Freundesliste hinzuzufügen.",
+      "sentence": "Ein Freund hinzugefügt.",
       "back": "A buddy added. For adding somebody to your buddy list.. A buddy added.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "challengeSent": {
-      "label": "Game offered",
-      "blurb": "For offering somebody a game.",
-      "sentence": "Game offered.",
+      "label": "Partie angeboten",
+      "blurb": "Dafür, jemandem eine Partie anzubieten.",
+      "sentence": "Partie angeboten.",
       "back": "Game offered. For offering somebody a game.. Game offered.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "challengeAnswered": {
-      "label": "Offer answered",
-      "blurb": "For answering somebody's offer of a game with a move.",
-      "sentence": "Offer answered.",
+      "label": "Angebot beantwortet",
+      "blurb": "Dafür, das Partieangebot von jemandem mit einem Zug zu beantworten.",
+      "sentence": "Angebot beantwortet.",
       "back": "Offer answered. For answering somebody's offer of a game with a move.. Offer answered.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "rematchPlayed": {
-      "label": "A rematch",
-      "blurb": "For taking a rematch. A game worth playing twice.",
-      "sentence": "A rematch.",
+      "label": "Eine Revanche",
+      "blurb": "Fürs Annehmen einer Revanche. Eine Partie, die es wert ist, zweimal gespielt zu werden.",
+      "sentence": "Eine Revanche.",
       "back": "A rematch. For taking a rematch. A game worth playing twice.. A rematch.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "forkPlayed": {
-      "label": "A fork",
-      "blurb": "For playing a position on from the middle of a finished game.",
-      "sentence": "A position played on.",
+      "label": "Eine Abzweigung",
+      "blurb": "Dafür, eine Stellung aus der Mitte einer beendeten Partie weiterzuspielen.",
+      "sentence": "Eine Stellung weitergespielt.",
       "back": "A fork. For playing a position on from the middle of a finished game.. A position played on.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "timeGiven": {
-      "label": "Time given",
-      "blurb": "For giving your opponent more time when they needed it.",
-      "sentence": "That was sporting.",
+      "label": "Zeit geschenkt",
+      "blurb": "Dafür, der Gegenseite mehr Zeit zu geben, wenn sie diese brauchte.",
+      "sentence": "Das war sportlich.",
       "back": "Time given. For giving your opponent more time when they needed it.. That was sporting.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "applauseGiven": {
-      "label": "Applause given",
-      "blurb": "For applauding a game somebody played.",
-      "sentence": "Applause given.",
+      "label": "Applaus gegeben",
+      "blurb": "Dafür, einer gespielten Partie zu applaudieren.",
+      "sentence": "Applaus gegeben.",
       "back": "Applause given. For applauding a game somebody played.. Applause given.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "nameSet": {
-      "label": "A name set",
-      "blurb": "For choosing what you are called here.",
-      "sentence": "Your name is set.",
+      "label": "Ein Name festgelegt",
+      "blurb": "Dafür, zu wählen, wie Sie hier heißen.",
+      "sentence": "Ihr Name ist festgelegt.",
       "back": "A name set. For choosing what you are called here.. Your name is set.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "countrySet": {
-      "label": "A country set",
-      "blurb": "For saying where you are playing from.",
-      "sentence": "Your country is set.",
+      "label": "Ein Land festgelegt",
+      "blurb": "Dafür, zu sagen, von wo aus Sie spielen.",
+      "sentence": "Ihr Land ist festgelegt.",
       "back": "A country set. For saying where you are playing from.. Your country is set.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "bioSet": {
-      "label": "Something about you",
-      "blurb": "For writing a line about yourself on your page.",
-      "sentence": "Your page says something about you.",
+      "label": "Etwas über Sie",
+      "blurb": "Dafür, eine Zeile über sich auf Ihrer Seite zu schreiben.",
+      "sentence": "Ihre Seite sagt etwas über Sie.",
       "back": "Something about you. For writing a line about yourself on your page.. Your page says something about you.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wordsSet": {
-      "label": "Four words set",
-      "blurb": "For setting the four words that let you take a seat on any device.",
-      "sentence": "Your four words are set.",
+      "label": "Vier Wörter festgelegt",
+      "blurb": "Dafür, die vier Wörter festzulegen, mit denen Sie auf jedem Gerät Platz nehmen können.",
+      "sentence": "Ihre vier Wörter sind festgelegt.",
       "back": "Four words set. For setting the four words that let you take a seat on any device.. Your four words are set.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "seatClaimedElsewhere": {
-      "label": "A seat on another device",
-      "blurb": "For taking your seat on somebody else's screen with your four words.",
-      "sentence": "You took your seat on another device.",
+      "label": "Ein Platz auf einem anderen Gerät",
+      "blurb": "Dafür, mit Ihren vier Wörtern auf dem Bildschirm einer anderen Person Platz zu nehmen.",
+      "sentence": "Sie haben auf einem anderen Gerät Platz genommen.",
       "back": "A seat on another device. For taking your seat on somebody else's screen with your four words.. You took your seat on another device.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   },
   "importedVolumes": {
     "importedGames": {
-      "label": "Games played elsewhere",
-      "blurb": "Credit for games finished on another site, from the record kept of them here.",
+      "label": "Anderswo gespielte Partien",
+      "blurb": "Anrechnung für auf einer anderen Seite beendete Partien, aus dem hier geführten Nachweis darüber.",
       "back": "Games played elsewhere. Credit for games finished on another site, from the record kept of them here.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "importedWins": {
-      "label": "Games won elsewhere",
-      "blurb": "Credit for games won on another site, on top of finishing them.",
+      "label": "Anderswo gewonnene Partien",
+      "blurb": "Anrechnung für auf einer anderen Seite gewonnene Partien, zusätzlich zum Beenden.",
       "back": "Games won elsewhere. Credit for games won on another site, on top of finishing them.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "importedTournamentGames": {
-      "label": "Tournament games elsewhere",
-      "blurb": "Credit for tournament games finished on another site, worth more than ordinary play.",
+      "label": "Turnierpartien anderswo",
+      "blurb": "Anrechnung für auf einer anderen Seite beendete Turnierpartien, mehr wert als gewöhnliches Spiel.",
       "back": "Tournament games elsewhere. Credit for tournament games finished on another site, worth more than ordinary play.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     "importedTournamentWins": {
-      "label": "Tournament wins elsewhere",
-      "blurb": "Credit for tournament games won on another site.",
+      "label": "Turniersiege anderswo",
+      "blurb": "Anrechnung für auf einer anderen Seite gewonnene Turnierpartien.",
       "back": "Tournament wins elsewhere. Credit for tournament games won on another site.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   }
 }

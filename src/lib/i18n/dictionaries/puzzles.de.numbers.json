@@ -3,108 +3,108 @@
     "copy": {
       "numberPlace": {
         "label": ["Sudoku", "Sudoku"],
-        "tagline": ["Fill the grid so every row, column and box holds each number once. One person, one answer.", "Fill the grid so every row, column and box holds each number once. One person, one answer."],
-        "origin": ["Howard Garns's Number Place, printed by Dell in 1979; Nikoli took it to Japan in 1984 and named it Sudoku, and from there it went round the world.", "Howard Garns's Number Place, printed by Dell in 1979; Nikoli took it to Japan in 1984 and named it Sudoku, and from there it went round the world."],
+        "tagline": ["Füllen Sie das Gitter so, dass jede Zeile, Spalte und jeder Block jede Zahl einmal enthält. Eine Person, eine Lösung.", "Fill the grid so every row, column and box holds each number once. One person, one answer."],
+        "origin": ["Howard Garns’ Number Place, 1979 von Dell gedruckt; Nikoli brachte es 1984 nach Japan und nannte es Sudoku, und von dort ging es um die Welt.", "Howard Garns's Number Place, printed by Dell in 1979; Nikoli took it to Japan in 1984 and named it Sudoku, and from there it went round the world."],
         "rules": [
-          ["Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once.", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
-          ["The numbers already printed are the givens. They stay where they are, and every puzzle here has exactly one answer that fits them.", "The numbers already printed are the givens. They stay where they are, and every puzzle here has exactly one answer that fits them."],
-          ["The 16×16 Giant has sixteen symbols: 1 to 9, then A to G for 10 to 16. The 25×25 Colossus has twenty-five: A to P for 10 to 25. Type the letter, or press its key.", "The 16×16 Giant has sixteen symbols: 1 to 9, then A to G for 10 to 16. The 25×25 Colossus has twenty-five: A to P for 10 to 25. Type the letter, or press its key."],
-          ["There is no guessing at the easy level: every cell can be found by reasoning from what is already there. Medium and hard ask you to try something and see.", "There is no guessing at the easy level: every cell can be found by reasoning from what is already there. Medium and hard ask you to try something and see."],
-          ["The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+          ["Füllen Sie jede leere Zelle mit einer Zahl von 1 bis zur Seitenlänge des Gitters, sodass jede Zeile, jede Spalte und jeder Block jede Zahl genau einmal enthält.", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
+          ["Die bereits gedruckten Zahlen sind die Vorgaben. Sie bleiben, wo sie sind, und jedes Rätsel hier hat genau eine Lösung, die zu ihnen passt.", "The numbers already printed are the givens. They stay where they are, and every puzzle here has exactly one answer that fits them."],
+          ["Der 16×16-Riese hat sechzehn Symbole: 1 bis 9, dann A bis G für 10 bis 16. Der 25×25-Koloss hat fünfundzwanzig: A bis P für 10 bis 25. Geben Sie den Buchstaben ein oder drücken Sie seine Taste.", "The 16×16 Giant has sixteen symbols: 1 to 9, then A to G for 10 to 16. The 25×25 Colossus has twenty-five: A to P for 10 to 25. Type the letter, or press its key."],
+          ["Auf der leichten Stufe wird nicht geraten: Jede Zelle lässt sich durch Überlegen aus dem finden, was schon da ist. Mittel und Schwer verlangen, etwas auszuprobieren und zu sehen.", "There is no guessing at the easy level: every cell can be found by reasoning from what is already there. Medium and hard ask you to try something and see."],
+          ["Die Uhr startet mit Ihrer ersten Eingabe und hält an, wenn die letzte Zelle stimmt. Prüfen sagt Ihnen, wie viele Zellen falsch sind, nie welche.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
         ],
-        "board": ["9×9 with 3×3 boxes is the puzzle everybody knows. 4×4 with 2×2 boxes is over in a minute and is the one to give a child; 6×6 with boxes two rows tall and three wide sits between. 16×16, the Giant, has boxes four by four and the letters A to G after 9; it is best on a tablet or a computer, where its cells are big enough to tap. 25×25, the Colossus, has boxes five by five and runs on to the letter P; on a phone you zoom in and move about it, and an easy one is still found by looking alone.", "9×9 with 3×3 boxes is the puzzle everybody knows. 4×4 with 2×2 boxes is over in a minute and is the one to give a child; 6×6 with boxes two rows tall and three wide sits between. 16×16, the Giant, has boxes four by four and the letters A to G after 9; it is best on a tablet or a computer, where its cells are big enough to tap. 25×25, the Colossus, has boxes five by five and runs on to the letter P; on a phone you zoom in and move about it, and an easy one is still found by looking alone."],
-        "ask": "Awaiting translation."
+        "board": ["9×9 mit 3×3-Blöcken ist das Rätsel, das jeder kennt. 4×4 mit 2×2-Blöcken ist in einer Minute vorbei und das richtige für ein Kind; 6×6 mit Blöcken, die zwei Zeilen hoch und drei breit sind, liegt dazwischen. 16×16, der Riese, hat Blöcke von vier mal vier und die Buchstaben A bis G nach der 9; er ist am besten auf einem Tablet oder Computer, wo seine Zellen groß genug zum Antippen sind. 25×25, der Koloss, hat Blöcke von fünf mal fünf und reicht bis zum Buchstaben P; auf einem Handy zoomen Sie hinein und bewegen sich darin, und ein leichtes wird trotzdem allein durch Hinschauen gefunden.", "9×9 with 3×3 boxes is the puzzle everybody knows. 4×4 with 2×2 boxes is over in a minute and is the one to give a child; 6×6 with boxes two rows tall and three wide sits between. 16×16, the Giant, has boxes four by four and the letters A to G after 9; it is best on a tablet or a computer, where its cells are big enough to tap. 25×25, the Colossus, has boxes five by five and runs on to the letter P; on a phone you zoom in and move about it, and an easy one is still found by looking alone."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "hiddenStones": {
-        "label": ["Hidden Stones", "Hidden Stones"],
-        "tagline": ["One black stone hides in every row, every column and every region, and no two touch.", "One black stone hides in every row, every column and every region, and no two touch."],
-        "origin": ["The one-star form of Hans Eendebak's Star Battle (2003), which a daily version made a habit in 2024.", "The one-star form of Hans Eendebak's Star Battle (2003), which a daily version made a habit in 2024."],
+        "label": ["Versteckte Steine", "Hidden Stones"],
+        "tagline": ["In jeder Zeile, jeder Spalte und jeder Region versteckt sich ein schwarzer Stein, und keine zwei berühren sich.", "One black stone hides in every row, every column and every region, and no two touch."],
+        "origin": ["Die Ein-Stern-Form von Hans Eendebaks Star Battle (2003), die eine tägliche Version 2024 zur Gewohnheit machte.", "The one-star form of Hans Eendebak's Star Battle (2003), which a daily version made a habit in 2024."],
         "rules": [
-          ["Place a black stone in every row, every column and every region, one each.", "Place a black stone in every row, every column and every region, one each."],
-          ["No two stones may touch, not even at a corner.", "No two stones may touch, not even at a corner."],
-          ["Every puzzle has exactly one answer. Tap a cell once for a stone, again for a cross to mark a cell you have ruled out, and again to clear it; the puzzle is done when every row's stone is right.", "Every puzzle has exactly one answer. Tap a cell once for a stone, again for a cross to mark a cell you have ruled out, and again to clear it; the puzzle is done when every row's stone is right."],
-          ["Easy puzzles yield to looking alone; hard ones ask you to try a stone somewhere and see.", "Easy puzzles yield to looking alone; hard ones ask you to try a stone somewhere and see."]
+          ["Setzen Sie in jede Zeile, jede Spalte und jede Region einen schwarzen Stein, je einen.", "Place a black stone in every row, every column and every region, one each."],
+          ["Keine zwei Steine dürfen sich berühren, auch nicht an einer Ecke.", "No two stones may touch, not even at a corner."],
+          ["Jedes Rätsel hat genau eine Lösung. Tippen Sie eine Zelle einmal für einen Stein an, noch einmal für ein Kreuz, um eine ausgeschlossene Zelle zu markieren, und noch einmal, um sie zu löschen; das Rätsel ist fertig, wenn der Stein jeder Zeile stimmt.", "Every puzzle has exactly one answer. Tap a cell once for a stone, again for a cross to mark a cell you have ruled out, and again to clear it; the puzzle is done when every row's stone is right."],
+          ["Leichte Rätsel lösen sich durch bloßes Hinschauen; bei schweren müssen Sie irgendwo einen Stein ausprobieren und sehen.", "Easy puzzles yield to looking alone; hard ones ask you to try a stone somewhere and see."]
         ],
-        "board": ["7×7 is the everyday size. 4×4 is a first puzzle, easy only; 12×12 is an evening.", "7×7 is the everyday size. 4×4 is a first puzzle, easy only; 12×12 is an evening."],
-        "ask": "Awaiting translation."
+        "board": ["7×7 ist die Alltagsgröße. 4×4 ist ein erstes Rätsel, nur leicht; 12×12 ist ein Abend.", "7×7 is the everyday size. 4×4 is a first puzzle, easy only; 12×12 is an evening."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "moreOrLess": {
         "label": ["Futoshiki", "Futoshiki"],
-        "tagline": ["Fill the square so every row and column holds each number once, and every more-than mark is true.", "Fill the square so every row and column holds each number once, and every more-than mark is true."],
-        "origin": ["Our version of Futoshiki 不等式, Tamaki Seimiya's puzzle of 2001, which Nikoli published.", "Our version of Futoshiki 不等式, Tamaki Seimiya's puzzle of 2001, which Nikoli published."],
+        "tagline": ["Füllen Sie das Quadrat so, dass jede Zeile und Spalte jede Zahl einmal enthält und jedes Größer-als-Zeichen stimmt.", "Fill the square so every row and column holds each number once, and every more-than mark is true."],
+        "origin": ["Unsere Version von Futoshiki 不等式, Tamaki Seimiyas Rätsel von 2001, das Nikoli veröffentlichte.", "Our version of Futoshiki 不等式, Tamaki Seimiya's puzzle of 2001, which Nikoli published."],
         "rules": [
-          ["Fill every cell with a number from 1 up to the side of the square, so that each row and each column holds every number exactly once.", "Fill every cell with a number from 1 up to the side of the square, so that each row and each column holds every number exactly once."],
-          ["A mark between two cells says which is the bigger: the open end faces the larger number, the point the smaller.", "A mark between two cells says which is the bigger: the open end faces the larger number, the point the smaller."],
-          ["Every puzzle has exactly one answer, and every mark and given is needed to reach it.", "Every puzzle has exactly one answer, and every mark and given is needed to reach it."]
+          ["Füllen Sie jede Zelle mit einer Zahl von 1 bis zur Seitenlänge des Quadrats, sodass jede Zeile und jede Spalte jede Zahl genau einmal enthält.", "Fill every cell with a number from 1 up to the side of the square, so that each row and each column holds every number exactly once."],
+          ["Ein Zeichen zwischen zwei Zellen sagt, welche größer ist: Das offene Ende zeigt zur größeren Zahl, die Spitze zur kleineren.", "A mark between two cells says which is the bigger: the open end faces the larger number, the point the smaller."],
+          ["Jedes Rätsel hat genau eine Lösung, und jedes Zeichen und jede Vorgabe wird gebraucht, um sie zu erreichen.", "Every puzzle has exactly one answer, and every mark and given is needed to reach it."]
         ],
-        "board": ["5×5 is the usual size. 4×4 is quick; 7×7 is the long one.", "5×5 is the usual size. 4×4 is quick; 7×7 is the long one."],
-        "ask": "Awaiting translation."
+        "board": ["5×5 ist die übliche Größe. 4×4 geht schnell; 7×7 ist die lange.", "5×5 is the usual size. 4×4 is quick; 7×7 is the long one."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "jigsaw": {
-        "label": ["Jigsaw Sudoku", "Jigsaw Sudoku"],
-        "tagline": ["Sudoku with the boxes cut into irregular regions: every row, column and region holds each number once.", "Sudoku with the boxes cut into irregular regions: every row, column and region holds each number once."],
-        "origin": ["Sudoku with its boxes traded for irregular shapes, printed under names such as Nonomino and Jigsaw Sudoku. Without boxes it is not tied to sides that divide evenly, so it comes at five and seven as well.", "Sudoku with its boxes traded for irregular shapes, printed under names such as Nonomino and Jigsaw Sudoku. Without boxes it is not tied to sides that divide evenly, so it comes at five and seven as well."],
+        "label": ["Jigsaw-Sudoku", "Jigsaw Sudoku"],
+        "tagline": ["Sudoku, bei dem die Blöcke in unregelmäßige Regionen geschnitten sind: Jede Zeile, Spalte und Region enthält jede Zahl einmal.", "Sudoku with the boxes cut into irregular regions: every row, column and region holds each number once."],
+        "origin": ["Sudoku, dessen Blöcke gegen unregelmäßige Formen getauscht sind, gedruckt unter Namen wie Nonomino und Jigsaw Sudoku. Ohne Blöcke ist es nicht an Seitenlängen gebunden, die sich gleichmäßig teilen lassen, daher gibt es auch Größen mit fünf und sieben.", "Sudoku with its boxes traded for irregular shapes, printed under names such as Nonomino and Jigsaw Sudoku. Without boxes it is not tied to sides that divide evenly, so it comes at five and seven as well."],
         "rules": [
-          ["Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each outlined region holds every number exactly once.", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each outlined region holds every number exactly once."],
-          ["The regions are drawn in heavier lines, and each has as many cells as the grid is wide, in a shape of its own.", "The regions are drawn in heavier lines, and each has as many cells as the grid is wide, in a shape of its own."],
-          ["Every puzzle has exactly one answer. Easy yields to reasoning alone; medium and hard ask you to try something and see.", "Every puzzle has exactly one answer. Easy yields to reasoning alone; medium and hard ask you to try something and see."],
-          ["The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+          ["Füllen Sie jede leere Zelle mit einer Zahl von 1 bis zur Seitenlänge des Gitters, sodass jede Zeile, jede Spalte und jede umrandete Region jede Zahl genau einmal enthält.", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each outlined region holds every number exactly once."],
+          ["Die Regionen sind mit dickeren Linien gezeichnet, und jede hat so viele Zellen, wie das Gitter breit ist, in einer eigenen Form.", "The regions are drawn in heavier lines, and each has as many cells as the grid is wide, in a shape of its own."],
+          ["Jedes Rätsel hat genau eine Lösung. Leicht lässt sich allein durch Überlegen lösen; Mittel und Schwer verlangen, etwas auszuprobieren und zu sehen.", "Every puzzle has exactly one answer. Easy yields to reasoning alone; medium and hard ask you to try something and see."],
+          ["Die Uhr startet mit Ihrer ersten Eingabe und hält an, wenn die letzte Zelle stimmt. Prüfen sagt Ihnen, wie viele Zellen falsch sind, nie welche.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
         ],
-        "board": ["7×7 is the usual size. 5×5 is quick; 9×9 is the classic grid with the boxes cut up.", "7×7 is the usual size. 5×5 is quick; 9×9 is the classic grid with the boxes cut up."],
-        "ask": "Awaiting translation."
+        "board": ["7×7 ist die übliche Größe. 5×5 geht schnell; 9×9 ist das klassische Gitter mit zerschnittenen Blöcken.", "7×7 is the usual size. 5×5 is quick; 9×9 is the classic grid with the boxes cut up."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "diagonal": {
-        "label": ["Diagonal Sudoku", "Diagonal Sudoku"],
-        "tagline": ["Sudoku where the two long diagonals must hold each number once too.", "Sudoku where the two long diagonals must hold each number once too."],
-        "origin": ["The most common extra rule laid on Sudoku: the two diagonals count as groups as well. Newspapers print it as Sudoku X, The Daily Mail at six by six.", "The most common extra rule laid on Sudoku: the two diagonals count as groups as well. Newspapers print it as Sudoku X, The Daily Mail at six by six."],
+        "label": ["Diagonal-Sudoku", "Diagonal Sudoku"],
+        "tagline": ["Sudoku, bei dem auch die beiden langen Diagonalen jede Zahl einmal enthalten müssen.", "Sudoku where the two long diagonals must hold each number once too."],
+        "origin": ["Die häufigste Zusatzregel für Sudoku: Die beiden Diagonalen zählen ebenfalls als Gruppen. Zeitungen drucken es als Sudoku X, The Daily Mail als 6×6.", "The most common extra rule laid on Sudoku: the two diagonals count as groups as well. Newspapers print it as Sudoku X, The Daily Mail at six by six."],
         "rules": [
-          ["Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once.", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
-          ["The two long diagonals, shaded corner to corner, must each hold every number exactly once as well.", "The two long diagonals, shaded corner to corner, must each hold every number exactly once as well."],
-          ["Every puzzle has exactly one answer, and the diagonals are part of reaching it: fewer numbers are printed than a plain grid would need.", "Every puzzle has exactly one answer, and the diagonals are part of reaching it: fewer numbers are printed than a plain grid would need."],
-          ["The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+          ["Füllen Sie jede leere Zelle mit einer Zahl von 1 bis zur Seitenlänge des Gitters, sodass jede Zeile, jede Spalte und jeder Block jede Zahl genau einmal enthält.", "Fill every empty cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
+          ["Die beiden langen Diagonalen, von Ecke zu Ecke schattiert, müssen jeweils ebenfalls jede Zahl genau einmal enthalten.", "The two long diagonals, shaded corner to corner, must each hold every number exactly once as well."],
+          ["Jedes Rätsel hat genau eine Lösung, und die Diagonalen tragen dazu bei: Es sind weniger Zahlen gedruckt, als ein gewöhnliches Gitter bräuchte.", "Every puzzle has exactly one answer, and the diagonals are part of reaching it: fewer numbers are printed than a plain grid would need."],
+          ["Die Uhr startet mit Ihrer ersten Eingabe und hält an, wenn die letzte Zelle stimmt. Prüfen sagt Ihnen, wie viele Zellen falsch sind, nie welche.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
         ],
-        "board": ["9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one.", "9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one."],
-        "ask": "Awaiting translation."
+        "board": ["9×9 ist die übliche Größe; 6×6, mit Blöcken, die zwei Zeilen hoch und drei breit sind, ist die kurze.", "9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "sumCages": {
-        "label": ["Killer Sudoku", "Killer Sudoku"],
-        "tagline": ["Sudoku with no numbers printed: dashed cages each give the sum of the numbers inside them.", "Sudoku with no numbers printed: dashed cages each give the sum of the numbers inside them."],
-        "origin": ["Played in Japan in the 1990s as sum number place, and made famous as Killer Sudoku by The Times in 2005, which printed it daily beside the plain grid.", "Played in Japan in the 1990s as sum number place, and made famous as Killer Sudoku by The Times in 2005, which printed it daily beside the plain grid."],
+        "label": ["Killer-Sudoku", "Killer Sudoku"],
+        "tagline": ["Sudoku ohne gedruckte Zahlen: Gestrichelte Käfige geben jeweils die Summe der Zahlen darin an.", "Sudoku with no numbers printed: dashed cages each give the sum of the numbers inside them."],
+        "origin": ["In den 1990er Jahren in Japan als Summen-Number-Place gespielt und 2005 von The Times als Killer Sudoku berühmt gemacht, die es täglich neben dem gewöhnlichen Gitter druckte.", "Played in Japan in the 1990s as sum number place, and made famous as Killer Sudoku by The Times in 2005, which printed it daily beside the plain grid."],
         "rules": [
-          ["Fill every cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once.", "Fill every cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
-          ["The dashed outlines are cages. The small number in a cage's corner is the sum of the numbers inside it, and no number appears twice in one cage.", "The dashed outlines are cages. The small number in a cage's corner is the sum of the numbers inside it, and no number appears twice in one cage."],
-          ["Almost nothing is printed: the sums are the clues. Every puzzle has exactly one answer, and the harder levels have fewer, bigger cages.", "Almost nothing is printed: the sums are the clues. Every puzzle has exactly one answer, and the harder levels have fewer, bigger cages."],
-          ["The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+          ["Füllen Sie jede Zelle mit einer Zahl von 1 bis zur Seitenlänge des Gitters, sodass jede Zeile, jede Spalte und jeder Block jede Zahl genau einmal enthält.", "Fill every cell with a number from 1 up to the side of the grid, so that each row, each column and each box holds every number exactly once."],
+          ["Die gestrichelten Umrandungen sind Käfige. Die kleine Zahl in der Ecke eines Käfigs ist die Summe der Zahlen darin, und keine Zahl kommt in einem Käfig zweimal vor.", "The dashed outlines are cages. The small number in a cage's corner is the sum of the numbers inside it, and no number appears twice in one cage."],
+          ["Fast nichts ist gedruckt: Die Summen sind die Hinweise. Jedes Rätsel hat genau eine Lösung, und die schwereren Level haben weniger, größere Käfige.", "Almost nothing is printed: the sums are the clues. Every puzzle has exactly one answer, and the harder levels have fewer, bigger cages."],
+          ["Die Uhr startet mit Ihrer ersten Eingabe und hält an, wenn die letzte Zelle stimmt. Prüfen sagt Ihnen, wie viele Zellen falsch sind, nie welche.", "The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
         ],
-        "board": ["9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one.", "9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one."],
-        "ask": "Awaiting translation."
+        "board": ["9×9 ist die übliche Größe; 6×6, mit Blöcken, die zwei Zeilen hoch und drei breit sind, ist die kurze.", "9×9 is the usual size; 6×6, with boxes two rows tall and three wide, is the short one."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "towers": {
-        "label": ["Skyscrapers", "Skyscrapers"],
-        "tagline": ["Every number is a tower's height. The clues around the edge say how many towers you can see from there.", "Every number is a tower's height. The clues around the edge say how many towers you can see from there."],
-        "origin": ["A Japanese logic puzzle known in English as Skyscrapers, set at the first World Puzzle Championship in 1992; Simon Tatham's puzzle collection calls it Towers.", "A Japanese logic puzzle known in English as Skyscrapers, set at the first World Puzzle Championship in 1992; Simon Tatham's puzzle collection calls it Towers."],
+        "label": ["Wolkenkratzer", "Skyscrapers"],
+        "tagline": ["Jede Zahl ist die Höhe eines Turms. Die Hinweise am Rand sagen, wie viele Türme man von dort aus sieht.", "Every number is a tower's height. The clues around the edge say how many towers you can see from there."],
+        "origin": ["Ein japanisches Logikrätsel, im Englischen als Skyscrapers bekannt, gestellt bei der ersten Puzzle-Weltmeisterschaft 1992; Simon Tathams Rätselsammlung nennt es Towers.", "A Japanese logic puzzle known in English as Skyscrapers, set at the first World Puzzle Championship in 1992; Simon Tatham's puzzle collection calls it Towers."],
         "rules": [
-          ["Fill every cell with a tower from 1 up to the side of the square, so that each row and each column holds every height exactly once.", "Fill every cell with a tower from 1 up to the side of the square, so that each row and each column holds every height exactly once."],
-          ["A number outside the square says how many towers can be seen looking in from there. A taller tower hides every shorter one behind it.", "A number outside the square says how many towers can be seen looking in from there. A taller tower hides every shorter one behind it."],
-          ["So a 1 means the tallest tower stands right beside the clue, and a clue as big as the square means the towers climb one step at a time.", "So a 1 means the tallest tower stands right beside the clue, and a clue as big as the square means the towers climb one step at a time."],
-          ["Every puzzle has exactly one answer. The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which.", "Every puzzle has exactly one answer. The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
+          ["Füllen Sie jede Zelle mit einem Turm von 1 bis zur Seitenlänge des Quadrats, sodass jede Zeile und jede Spalte jede Höhe genau einmal enthält.", "Fill every cell with a tower from 1 up to the side of the square, so that each row and each column holds every height exactly once."],
+          ["Eine Zahl außerhalb des Quadrats sagt, wie viele Türme man sieht, wenn man von dort hineinschaut. Ein höherer Turm verdeckt jeden niedrigeren dahinter.", "A number outside the square says how many towers can be seen looking in from there. A taller tower hides every shorter one behind it."],
+          ["Eine 1 bedeutet also, dass der höchste Turm direkt neben dem Hinweis steht, und ein Hinweis so groß wie das Quadrat bedeutet, dass die Türme Stufe für Stufe ansteigen.", "So a 1 means the tallest tower stands right beside the clue, and a clue as big as the square means the towers climb one step at a time."],
+          ["Jedes Rätsel hat genau eine Lösung. Die Uhr startet mit Ihrer ersten Eingabe und hält an, wenn die letzte Zelle stimmt. Prüfen sagt Ihnen, wie viele Zellen falsch sind, nie welche.", "Every puzzle has exactly one answer. The clock starts on your first entry and stops when the last cell is right. Check tells you how many cells are wrong, never which."]
         ],
-        "board": ["5×5 is the usual size. 4×4 is quick; 7×7 is the long one.", "5×5 is the usual size. 4×4 is quick; 7×7 is the long one."],
-        "ask": "Awaiting translation."
+        "board": ["5×5 ist die übliche Größe. 4×4 geht schnell; 7×7 ist die lange.", "5×5 is the usual size. 4×4 is quick; 7×7 is the long one."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       },
       "blackAndWhite": {
-        "label": ["Black and White", "Black and White"],
-        "tagline": ["Fill the grid with black and white stones: half of each in every row and column, and never three alike in a line.", "Fill the grid with black and white stones: half of each in every row and column, and never three alike in a line."],
-        "origin": ["The binary puzzle made around 2009 by Adolfo Zanellati and, separately, by Peter De Schepper and Frank Coussement, printed as Takuzu and Binairo. LinkedIn plays a form of it daily as Tango, with suns and moons.", "The binary puzzle made around 2009 by Adolfo Zanellati and, separately, by Peter De Schepper and Frank Coussement, printed as Takuzu and Binairo. LinkedIn plays a form of it daily as Tango, with suns and moons."],
+        "label": ["Schwarz und Weiß", "Black and White"],
+        "tagline": ["Füllen Sie das Gitter mit schwarzen und weißen Steinen: in jeder Zeile und Spalte je zur Hälfte, und nie drei gleiche in einer Linie.", "Fill the grid with black and white stones: half of each in every row and column, and never three alike in a line."],
+        "origin": ["Das Binärrätsel, das um 2009 von Adolfo Zanellati und, unabhängig davon, von Peter De Schepper und Frank Coussement geschaffen und als Takuzu und Binairo gedruckt wurde. LinkedIn spielt täglich eine Form davon als Tango, mit Sonnen und Monden.", "The binary puzzle made around 2009 by Adolfo Zanellati and, separately, by Peter De Schepper and Frank Coussement, printed as Takuzu and Binairo. LinkedIn plays a form of it daily as Tango, with suns and moons."],
         "rules": [
-          ["Fill every empty cell with a black stone or a white one.", "Fill every empty cell with a black stone or a white one."],
-          ["Every row and every column holds as many black stones as white ones.", "Every row and every column holds as many black stones as white ones."],
-          ["Never three stones of one colour side by side in a line, across or down. Here three in a row is the one thing you may not make.", "Never three stones of one colour side by side in a line, across or down. Here three in a row is the one thing you may not make."],
-          ["No two rows are the same, and no two columns are the same.", "No two rows are the same, and no two columns are the same."],
-          ["Tap a cell once for black, again for white, again to clear it. The printed stones stay where they are, and every puzzle has exactly one answer.", "Tap a cell once for black, again for white, again to clear it. The printed stones stay where they are, and every puzzle has exactly one answer."]
+          ["Füllen Sie jede leere Zelle mit einem schwarzen oder einem weißen Stein.", "Fill every empty cell with a black stone or a white one."],
+          ["Jede Zeile und jede Spalte enthält ebenso viele schwarze wie weiße Steine.", "Every row and every column holds as many black stones as white ones."],
+          ["Nie drei Steine einer Farbe nebeneinander in einer Linie, waagerecht oder senkrecht. Hier ist drei in einer Reihe das Einzige, was Sie nicht bilden dürfen.", "Never three stones of one colour side by side in a line, across or down. Here three in a row is the one thing you may not make."],
+          ["Keine zwei Zeilen sind gleich, und keine zwei Spalten sind gleich.", "No two rows are the same, and no two columns are the same."],
+          ["Tippen Sie eine Zelle einmal für Schwarz an, noch einmal für Weiß, noch einmal zum Löschen. Die gedruckten Steine bleiben, wo sie sind, und jedes Rätsel hat genau eine Lösung.", "Tap a cell once for black, again for white, again to clear it. The printed stones stay where they are, and every puzzle has exactly one answer."]
         ],
-        "board": ["8×8 is the usual size. 6×6 is quick; 12×12 is an evening.", "8×8 is the usual size. 6×6 is quick; 12×12 is an evening."],
-        "ask": "Awaiting translation."
+        "board": ["8×8 ist die übliche Größe. 6×6 geht schnell; 12×12 ist ein Abend.", "8×8 is the usual size. 6×6 is quick; 12×12 is an evening."],
+        "review": { "by": "agent", "on": "2026-12-15" }
       }
     }
   }

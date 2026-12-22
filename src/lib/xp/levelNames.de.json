@@ -2,703 +2,703 @@
   "levels": [
     {
       "level": 1,
-      "name": "Insert Coin",
-      "note": "The two words every arcade run began with, one quarter at a time.",
+      "name": "Münze einwerfen",
+      "note": "Die zwei Wörter, mit denen jede Arcade-Runde begann, ein Vierteldollar nach dem anderen.",
       "back": "Insert Coin. The two words every arcade run began with, one quarter at a time.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 2,
-      "name": "Press Start",
-      "note": "The first instruction any game ever gave you, and the first one you obeyed.",
+      "name": "Start drücken",
+      "note": "Die erste Anweisung, die ein Spiel je gegeben hat, und die erste, die man befolgt hat.",
       "back": "Press Start. The first instruction any game ever gave you, and the first one you obeyed.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 3,
       "name": "Pong",
-      "note": "Atari, 1972: two paddles, one ball, and the whole industry that followed.",
+      "note": "Atari, 1972: zwei Schläger, ein Ball und die ganze Branche, die darauf folgte.",
       "back": "Pong. Atari, 1972: two paddles, one ball, and the whole industry that followed.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 4,
       "name": "Joystick",
-      "note": "Eight directions and a red ball on top, the way a generation held a game.",
+      "note": "Acht Richtungen und ein roter Ball obendrauf, so hielt eine Generation ein Spiel.",
       "back": "Joystick. Eight directions and a red ball on top, the way a generation held a game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 5,
       "name": "Space Invaders",
-      "note": "Taito, 1978: the first game to save a high score, and the first to make a nation queue.",
+      "note": "Taito, 1978: das erste Spiel, das einen Highscore speicherte, und das erste, das eine ganze Nation zum Schlangestehen brachte.",
       "back": "Space Invaders. Taito, 1978: the first game to save a high score, and the first to make a nation queue.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 6,
       "name": "Atari 2600",
-      "note": "The woodgrain box of 1977 that brought the arcade into the living room.",
+      "note": "Die Box in Holzoptik von 1977, die die Spielhalle ins Wohnzimmer brachte.",
       "back": "Atari 2600. The woodgrain box of 1977 that brought the arcade into the living room.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 7,
       "name": "Pac-Man",
-      "note": "Namco, 1980: a yellow circle, four ghosts, and the most recognised face in games.",
+      "note": "Namco, 1980: ein gelber Kreis, vier Geister und das bekannteste Gesicht der Spielewelt.",
       "back": "Pac-Man. Namco, 1980: a yellow circle, four ghosts, and the most recognised face in games.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 8,
       "name": "Donkey Kong",
-      "note": "Nintendo, 1981: Miyamoto's first game, and the carpenter who grew up to be Mario.",
+      "note": "Nintendo, 1981: Miyamotos erstes Spiel und der Zimmermann, der zu Mario heranwuchs.",
       "back": "Donkey Kong. Nintendo, 1981: Miyamoto's first game, and the carpenter who grew up to be Mario.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 9,
       "name": "1-Up",
-      "note": "One more life, and a sound every player can still hear in their head.",
+      "note": "Ein Leben mehr und ein Klang, den jede spielende Person noch im Kopf hören kann.",
       "back": "1-Up. One more life, and a sound every player can still hear in their head.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 10,
-      "name": "Player One",
-      "note": "The first slot on every cabinet and every couch: the one the game was built for.",
+      "name": "Spieler 1",
+      "note": "Der erste Platz an jedem Automaten und jedem Sofa: der, für den das Spiel gebaut wurde.",
       "back": "Player One. The first slot on every cabinet and every couch: the one the game was built for.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 11,
       "name": "Tic-Tac-Toe",
-      "note": "Three in a row on nine squares: the first game anyone learns, and the first one anyone learns cannot be won.",
+      "note": "Drei in einer Reihe auf neun Feldern: das erste Spiel, das jeder lernt, und das erste, von dem jeder lernt, dass man es nicht gewinnen kann.",
       "back": "Tic-Tac-Toe. Three in a row on nine squares: the first game anyone learns, and the first one anyone learns cannot be won.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 12,
       "name": "ColecoVision",
-      "note": "Coleco, 1982: Donkey Kong in the box, and an expansion module that played the rival Atari's cartridges too.",
+      "note": "Coleco, 1982: Donkey Kong in der Packung und ein Erweiterungsmodul, das auch die Module des konkurrierenden Atari spielte.",
       "back": "ColecoVision. Coleco, 1982: Donkey Kong in the box, and an expansion module that played the rival Atari's cartridges too.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 13,
       "name": "NES",
-      "note": "Nintendo Entertainment System, 1985: the box that brought games back from the dead.",
+      "note": "Nintendo Entertainment System, 1985: die Box, die Spiele von den Toten zurückholte.",
       "back": "NES. Nintendo Entertainment System, 1985: the box that brought games back from the dead.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 14,
-      "name": "World 1-1",
-      "note": "Super Mario Bros., 1985: the level that taught the whole world to play without a word of instruction.",
+      "name": "Welt 1-1",
+      "note": "Super Mario Bros., 1985: das Level, das der ganzen Welt beibrachte, ohne ein Wort Anleitung zu spielen.",
       "back": "World 1-1. Super Mario Bros., 1985: the level that taught the whole world to play without a word of instruction.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 15,
-      "name": "Connect Four",
-      "note": "Milton Bradley, 1974: four in a row with gravity doing the placing, solved in 1988 and played as if it never was.",
-      "back": "Connect Four. Milton Bradley, 1974: four in a row with gravity doing the placing, solved in 1988 and played as if it never was.",
-      "ask": "Awaiting translation."
+      "name": "Vier gewinnt",
+      "note": "Milton Bradley, 1974: vier in einer Reihe, wobei die Schwerkraft das Setzen übernimmt, 1988 gelöst und gespielt, als wäre es nie gelöst worden.",
+      "back": "Four Wins. Milton Bradley, 1974: four in a row with gravity doing the placing, solved in 1988 and played as if it never was.",
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 16,
       "name": "The Legend of Zelda",
-      "note": "1986: a golden cartridge, a battery to save your game, and 'it's dangerous to go alone'.",
+      "note": "1986: ein goldenes Modul, eine Batterie zum Speichern des Spielstands und „Es ist gefährlich, allein zu gehen“.",
       "back": "The Legend of Zelda. 1986: a golden cartridge, a battery to save your game, and 'it's dangerous to go alone'.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 17,
       "name": "Uno",
-      "note": "Merle Robbins, 1971: an Ohio barber's deck of four colours, and the one word you must say before your last card or draw two.",
+      "note": "Merle Robbins, 1971: das Kartenspiel eines Friseurs aus Ohio in vier Farben und das eine Wort, das man vor der letzten Karte sagen muss, sonst zieht man zwei.",
       "back": "Uno. Merle Robbins, 1971: an Ohio barber's deck of four colours, and the one word you must say before your last card or draw two.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 18,
-      "name": "King Me",
-      "note": "Checkers: reach the far row, get a second piece stacked on top, and move backwards for the first time in your life.",
-      "back": "King Me. Checkers: reach the far row, get a second piece stacked on top, and move backwards for the first time in your life.",
-      "ask": "Awaiting translation."
+      "name": "Zur Dame werden",
+      "note": "Amerikanische Dame: Erreicht man die hinterste Reihe, wird ein zweiter Stein obenauf gestapelt, und man zieht zum ersten Mal im Leben rückwärts.",
+      "back": "Become a Queen. American Checkers: reach the far row, get a second piece stacked on top, and move backwards for the first time in your life.",
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 19,
       "name": "Game Boy",
-      "note": "1989: four shades of green, thirty hours on two AAs, and Tetris in the box.",
+      "note": "1989: vier Grüntöne, dreißig Stunden mit zwei AA-Batterien und Tetris in der Packung.",
       "back": "Game Boy. 1989: four shades of green, thirty hours on two AAs, and Tetris in the box.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 20,
       "name": "Tetris",
-      "note": "Alexey Pajitnov, 1984: seven shapes, one rule, and the one game everybody on Earth has played.",
+      "note": "Alexey Pajitnov, 1984: sieben Formen, eine Regel und das eine Spiel, das jeder Mensch auf der Erde gespielt hat.",
       "back": "Tetris. Alexey Pajitnov, 1984: seven shapes, one rule, and the one game everybody on Earth has played.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 21,
       "name": "Sega Genesis",
-      "note": "1989: Sega's 16-bit answer to Nintendo, 'blast processing', and the first console war worth the name.",
+      "note": "1989: Segas 16-Bit-Antwort auf Nintendo, „Blast Processing“ und der erste Konsolenkrieg, der den Namen verdient.",
       "back": "Sega Genesis. 1989: Sega's 16-bit answer to Nintendo, 'blast processing', and the first console war worth the name.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 22,
       "name": "Sonic the Hedgehog",
-      "note": "1991: a blue hedgehog with attitude, built to run faster than a plumber could ever jump.",
+      "note": "1991: ein blauer Igel mit Attitüde, gebaut, um schneller zu rennen, als ein Klempner je springen könnte.",
       "back": "Sonic the Hedgehog. 1991: a blue hedgehog with attitude, built to run faster than a plumber could ever jump.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 23,
       "name": "Gomoku",
-      "note": "Five in a row on a Go board, played in Japan for centuries with stones borrowed from a harder game; this site is named for it.",
+      "note": "Fünf in einer Reihe auf einem Go-Brett, in Japan seit Jahrhunderten mit Steinen aus einem schwereren Spiel gespielt; diese Seite ist danach benannt.",
       "back": "Gomoku. Five in a row on a Go board, played in Japan for centuries with stones borrowed from a harder game; this site is named for it.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 24,
       "name": "TurboGrafx-16",
-      "note": "NEC, 1989: Japan's PC Engine renamed for America, an 8-bit processor behind the 16 in its name, and games on cards the size of a credit card.",
+      "note": "NEC, 1989: Japans PC Engine, für Amerika umbenannt, ein 8-Bit-Prozessor hinter der 16 im Namen und Spiele auf Karten in der Größe einer Kreditkarte.",
       "back": "TurboGrafx-16. NEC, 1989: Japan's PC Engine renamed for America, an 8-bit processor behind the 16 in its name, and games on cards the size of a credit card.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 25,
       "name": "Super Nintendo",
-      "note": "1991: Mode 7, a pad with four coloured buttons, and the library still argued to be the best there ever was.",
+      "note": "1991: Mode 7, ein Controller mit vier farbigen Tasten und die Spielebibliothek, von der noch immer behauptet wird, sie sei die beste, die es je gab.",
       "back": "Super Nintendo. 1991: Mode 7, a pad with four coloured buttons, and the library still argued to be the best there ever was.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 26,
       "name": "Hadouken",
-      "note": "Street Fighter II, 1991: quarter-circle forward and punch, the first special move every gamer learned to throw.",
+      "note": "Street Fighter II, 1991: Viertelkreis nach vorn und Schlag, der erste Spezialzug, den jeder Gamer zu werfen lernte.",
       "back": "Hadouken. Street Fighter II, 1991: quarter-circle forward and punch, the first special move every gamer learned to throw.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 27,
-      "name": "You Sunk My Battleship",
-      "note": "Milton Bradley, 1967: two plastic grids, a peg for every hit and miss, and the cry from the TV advert every losing admiral has copied since.",
-      "back": "You Sunk My Battleship. Milton Bradley, 1967: two plastic grids, a peg for every hit and miss, and the cry from the TV advert every losing admiral has copied since.",
-      "ask": "Awaiting translation."
+      "name": "Schiff versenkt",
+      "note": "Milton Bradley, 1967: zwei Plastikgitter, ein Steckstift für jeden Treffer und Fehlschuss und der Ausruf aus der Fernsehwerbung, den seither jeder unterlegene Admiral nachgemacht hat.",
+      "back": "Ship Sunk. Milton Bradley, 1967: two plastic grids, a peg for every hit and miss, and the cry from the TV advert every losing admiral has copied since.",
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 28,
       "name": "Othello",
-      "note": "Goro Hasegawa, 1973: a minute to learn, a lifetime to master, and a corner that decides everything.",
+      "note": "Goro Hasegawa, 1973: eine Minute zum Lernen, ein Leben zum Meistern und eine Ecke, die alles entscheidet.",
       "back": "Othello. Goro Hasegawa, 1973: a minute to learn, a lifetime to master, and a corner that decides everything.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 29,
       "name": "Super Metroid",
-      "note": "1994: the map, the mood, and the animals you could go back to save; for many, the best game on the system.",
+      "note": "1994: die Karte, die Stimmung und die Tiere, zu denen man zurückgehen konnte, um sie zu retten; für viele das beste Spiel auf dem System.",
       "back": "Super Metroid. 1994: the map, the mood, and the animals you could go back to save; for many, the best game on the system.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 30,
       "name": "Neo Geo",
-      "note": "SNK, 1990: the arcade board sold as a home console, at a price only the richest kid on the street could pay.",
+      "note": "SNK, 1990: die Arcade-Platine als Heimkonsole verkauft, zu einem Preis, den nur das reichste Kind der Straße zahlen konnte.",
       "back": "Neo Geo. SNK, 1990: the arcade board sold as a home console, at a price only the richest kid on the street could pay.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 31,
       "name": "Chrono Trigger",
-      "note": "Square, 1995: the dream team, thirteen endings, and the RPG people still name when asked for the best.",
+      "note": "Square, 1995: das Dreamteam, dreizehn Enden und das Rollenspiel, das Leute noch immer nennen, wenn man nach dem besten fragt.",
       "back": "Chrono Trigger. Square, 1995: the dream team, thirteen endings, and the RPG people still name when asked for the best.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 32,
       "name": "Doom",
-      "note": "id Software, 1993: shareware, a shotgun, and the first game your office network was secretly for.",
+      "note": "id Software, 1993: Shareware, eine Schrotflinte und das erste Spiel, wofür das Büronetzwerk heimlich da war.",
       "back": "Doom. id Software, 1993: shareware, a shotgun, and the first game your office network was secretly for.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 33,
       "name": "PlayStation",
-      "note": "Sony, 1994: a CD, a grey box, and the moment games moved out of the kids' bedroom.",
+      "note": "Sony, 1994: eine CD, eine graue Box und der Moment, in dem Spiele aus dem Kinderzimmer auszogen.",
       "back": "PlayStation. Sony, 1994: a CD, a grey box, and the moment games moved out of the kids' bedroom.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 34,
       "name": "Gambit",
-      "note": "Chess: give up a pawn in the opening for something better than a pawn, and the word every plan since has borrowed.",
+      "note": "Schach: einen Bauern in der Eröffnung für etwas Besseres als einen Bauern opfern, und das Wort, das sich seither jeder Plan geliehen hat.",
       "back": "Gambit. Chess: give up a pawn in the opening for something better than a pawn, and the word every plan since has borrowed.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 35,
       "name": "Nintendo 64",
-      "note": "1996: a three-pronged pad, four controller ports, and the analog stick every console since has copied.",
+      "note": "1996: ein dreizackiger Controller, vier Controller-Anschlüsse und der Analogstick, den seither jede Konsole kopiert hat.",
       "back": "Nintendo 64. 1996: a three-pronged pad, four controller ports, and the analog stick every console since has copied.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 36,
       "name": "Super Mario 64",
-      "note": "1996: the first time a stick moved a man through a real, round, three-dimensional world.",
+      "note": "1996: das erste Mal, dass ein Stick eine Figur durch eine echte, runde, dreidimensionale Welt bewegte.",
       "back": "Super Mario 64. 1996: the first time a stick moved a man through a real, round, three-dimensional world.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 37,
       "name": "Joseki",
-      "note": "Go's settled corner sequences, learned by heart and then, the proverb says, forgotten.",
+      "note": "Gos feststehende Eckfolgen, auswendig gelernt und dann, so sagt das Sprichwort, vergessen.",
       "back": "Joseki. Go's settled corner sequences, learned by heart and then, the proverb says, forgotten.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 38,
       "name": "Intellivision",
-      "note": "Mattel, 1979: a 16-bit processor years early, a card overlay on the keypad for every game, and George Plimpton on TV holding it up against the Atari.",
+      "note": "Mattel, 1979: ein 16-Bit-Prozessor Jahre zu früh, eine Kartenschablone auf dem Tastenfeld für jedes Spiel und George Plimpton im Fernsehen, der es dem Atari gegenüberstellte.",
       "back": "Intellivision. Mattel, 1979: a 16-bit processor years early, a card overlay on the keypad for every game, and George Plimpton on TV holding it up against the Atari.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 39,
       "name": "GoldenEye 007",
-      "note": "Rare, 1997: four players, one screen, and a house rule about not picking Oddjob.",
+      "note": "Rare, 1997: vier Spielende, ein Bildschirm und eine Hausregel, Oddjob nicht zu wählen.",
       "back": "GoldenEye 007. Rare, 1997: four players, one screen, and a house rule about not picking Oddjob.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 40,
       "name": "Final Fantasy VII",
-      "note": "Square, 1997: three discs, a Buster Sword, and the death nobody was ready for.",
+      "note": "Square, 1997: drei Discs, ein Buster-Schwert und der Tod, auf den niemand vorbereitet war.",
       "back": "Final Fantasy VII. Square, 1997: three discs, a Buster Sword, and the death nobody was ready for.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 41,
-      "name": "Pokémon Red",
-      "note": "Game Freak, 1996: a hundred and fifty-one of them, a link cable, and the playground trade that started a world.",
+      "name": "Pokémon Rote Edition",
+      "note": "Game Freak, 1996: einhunderteinundfünfzig davon, ein Link-Kabel und der Tausch auf dem Schulhof, der eine Welt in Gang setzte.",
       "back": "Pokémon Red. Game Freak, 1996: a hundred and fifty-one of them, a link cable, and the playground trade that started a world.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 42,
       "name": "Dreamcast",
-      "note": "Sega, 1999: 9/9/99, a modem in the box, and the last console Sega ever made, ahead of its time to the end.",
+      "note": "Sega, 1999: 9/9/99, ein Modem in der Packung und die letzte Konsole, die Sega je baute, bis zum Schluss ihrer Zeit voraus.",
       "back": "Dreamcast. Sega, 1999: 9/9/99, a modem in the box, and the last console Sega ever made, ahead of its time to the end.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 43,
       "name": "Metal Gear Solid",
-      "note": "Konami, 1998: a cardboard box, a codec call, and a boss who read your memory card.",
+      "note": "Konami, 1998: ein Pappkarton, ein Codec-Anruf und ein Boss, der die Memory Card las.",
       "back": "Metal Gear Solid. Konami, 1998: a cardboard box, a codec call, and a boss who read your memory card.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 44,
       "name": "Half-Life",
-      "note": "Valve, 1998: a crowbar, a tram ride, and a story told without ever taking the controls away from you.",
+      "note": "Valve, 1998: ein Brecheisen, eine Fahrt in der Bahn und eine Geschichte, die erzählt wird, ohne einem je die Steuerung zu nehmen.",
       "back": "Half-Life. Valve, 1998: a crowbar, a tram ride, and a story told without ever taking the controls away from you.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 45,
-      "name": "Solitaire",
-      "note": "Windows 3.0, 1990: an intern's card game shipped to teach the world to drag with a mouse, and the cascade of bouncing cards when you won.",
+      "name": "Solitär",
+      "note": "Windows 3.0, 1990: das Kartenspiel eines Praktikanten, ausgeliefert, um der Welt das Ziehen mit der Maus beizubringen, und der Schwall springender Karten, wenn man gewann.",
       "back": "Solitaire. Windows 3.0, 1990: an intern's card game shipped to teach the world to drag with a mouse, and the cascade of bouncing cards when you won.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 46,
       "name": "StarCraft",
-      "note": "Blizzard, 1998: three races, a balance nobody has matched since, and a game South Korea put on television.",
+      "note": "Blizzard, 1998: drei Völker, eine Balance, die seither niemand erreicht hat, und ein Spiel, das Südkorea ins Fernsehen brachte.",
       "back": "StarCraft. Blizzard, 1998: three races, a balance nobody has matched since, and a game South Korea put on television.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 47,
-      "name": "Elo Rating",
-      "note": "Arpad Elo, 1960: the number that says how good you are, invented for chess and now behind every ladder, this one included.",
+      "name": "Elo-Wertung",
+      "note": "Arpad Elo, 1960: die Zahl, die sagt, wie gut man ist, erfunden für Schach und heute hinter jeder Rangliste, auch dieser.",
       "back": "Elo Rating. Arpad Elo, 1960: the number that says how good you are, invented for chess and now behind every ladder, this one included.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 48,
-      "name": "Boss Fight",
-      "note": "The music changes, the health bar fills the screen, and everything you learned is about to be tested.",
+      "name": "Bosskampf",
+      "note": "Die Musik wechselt, die Lebensleiste füllt den Bildschirm, und alles, was man gelernt hat, wird gleich geprüft.",
       "back": "Boss Fight. The music changes, the health bar fills the screen, and everything you learned is about to be tested.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 49,
       "name": "Pente",
-      "note": "Gary Gabrel, 1977: five in a row or five pairs captured, invented in a pizza parlour in Oklahoma and played here still.",
+      "note": "Gary Gabrel, 1977: fünf in einer Reihe oder fünf geschlagene Paare, erfunden in einer Pizzeria in Oklahoma und hier noch immer gespielt.",
       "back": "Pente. Gary Gabrel, 1977: five in a row or five pairs captured, invented in a pizza parlour in Oklahoma and played here still.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 50,
       "name": "PlayStation 2",
-      "note": "Sony, 2000: a DVD player that happened to play games, and 155 million sold, more than any console before or since.",
+      "note": "Sony, 2000: ein DVD-Player, der zufällig auch Spiele spielte, und 155 Millionen verkauft, mehr als jede Konsole davor oder danach.",
       "back": "PlayStation 2. Sony, 2000: a DVD player that happened to play games, and 155 million sold, more than any console before or since.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 51,
       "name": "Fuseki",
-      "note": "Go's opening: stones laid out for a game decided a hundred moves later; the Japanese use the word for any groundwork.",
-      "back": "Fuseki. Go's opening: stones laid out for a game decided a hundred moves later; the Japanese use the word for any groundwork.",
-      "ask": "Awaiting translation."
+      "note": "Gos Eröffnung: Steine, die für eine Partie gelegt werden, die hundert Züge später entschieden wird; in Japan wird das Wort für jede Vorarbeit benutzt.",
+      "back": "Fuseki. Go's opening: stones laid out for a game decided a hundred moves later; in Japan the word is used for any groundwork.",
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 52,
       "name": "GameCube",
-      "note": "2001: a purple lunchbox with a handle, tiny discs, and a controller so good Smash players still refuse to give it up.",
+      "note": "2001: eine lila Brotdose mit Griff, winzige Discs und ein Controller, so gut, dass Smash-Spielende ihn noch immer nicht hergeben.",
       "back": "GameCube. 2001: a purple lunchbox with a handle, tiny discs, and a controller so good Smash players still refuse to give it up.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 53,
       "name": "En Passant",
-      "note": "Chess's strangest rule: a pawn captured on a square it never landed on, and the one every beginner swears was made up.",
+      "note": "Die seltsamste Regel im Schach: ein Bauer, der auf einem Feld geschlagen wird, auf dem er nie landete, und die Regel, von der jeder Anfänger schwört, sie sei erfunden.",
       "back": "En Passant. Chess's strangest rule: a pawn captured on a square it never landed on, and the one every beginner swears was made up.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 54,
       "name": "Halo",
-      "note": "Bungie, 2001: Master Chief, a ring world, and the game that sold the first Xbox.",
+      "note": "Bungie, 2001: Master Chief, eine Ringwelt und das Spiel, das die erste Xbox verkaufte.",
       "back": "Halo. Bungie, 2001: Master Chief, a ring world, and the game that sold the first Xbox.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 55,
       "name": "T-Spin",
-      "note": "Tetris's hardest-earned move: twist the T into a slot it could never have fallen into, and a double scores more than a Tetris.",
+      "note": "Der am schwersten verdiente Zug in Tetris: den T-Stein in eine Lücke drehen, in die er nie hätte fallen können, und ein Double bringt mehr Punkte als ein Tetris.",
       "back": "T-Spin. Tetris's hardest-earned move: twist the T into a slot it could never have fallen into, and a double scores more than a Tetris.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 56,
       "name": "World of Warcraft",
-      "note": "Blizzard, 2004: twelve million subscribers, a raid on Tuesday night, and Leeroy Jenkins.",
+      "note": "Blizzard, 2004: zwölf Millionen Abonnenten, ein Raid am Dienstagabend und Leeroy Jenkins.",
       "back": "World of Warcraft. Blizzard, 2004: twelve million subscribers, a raid on Tuesday night, and Leeroy Jenkins.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 57,
       "name": "Nintendo DS",
-      "note": "2004: two screens, a stylus, and 154 million sold, a touchscreen three years before the iPhone.",
+      "note": "2004: zwei Bildschirme, ein Stylus und 154 Millionen verkauft, ein Touchscreen drei Jahre vor dem iPhone.",
       "back": "Nintendo DS. 2004: two screens, a stylus, and 154 million sold, a touchscreen three years before the iPhone.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 58,
       "name": "Shadow of the Colossus",
-      "note": "Team Ico, 2005: sixteen giants, an empty world, and the game people name when someone says games can't be art.",
+      "note": "Team Ico, 2005: sechzehn Riesen, eine leere Welt und das Spiel, das man nennt, wenn jemand sagt, Spiele könnten keine Kunst sein.",
       "back": "Shadow of the Colossus. Team Ico, 2005: sixteen giants, an empty world, and the game people name when someone says games can't be art.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 59,
       "name": "Renju",
-      "note": "Gomoku with black's hands tied: no double threes, no overlines. The tournament form of the game, Japan, 1899.",
+      "note": "Gomoku mit gefesselten Händen für Schwarz: keine Drei-Drei, keine Überlängen. Die Turnierform des Spiels, Japan, 1899.",
       "back": "Renju. Gomoku with black's hands tied: no double threes, no overlines. The tournament form of the game, Japan, 1899.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 60,
       "name": "Wii",
-      "note": "Nintendo, 2006: a remote instead of a pad, Wii Sports in the box, and grandparents bowling in the living room.",
+      "note": "Nintendo, 2006: eine Fernbedienung statt eines Controllers, Wii Sports in der Packung und Großeltern beim Bowling im Wohnzimmer.",
       "back": "Wii. Nintendo, 2006: a remote instead of a pad, Wii Sports in the box, and grandparents bowling in the living room.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 61,
       "name": "Portal",
-      "note": "Valve, 2007: a gun that made two holes, a computer that made promises about cake, and a song over the credits.",
+      "note": "Valve, 2007: eine Waffe, die zwei Löcher machte, ein Computer, der Versprechen über Kuchen machte, und ein Lied über dem Abspann.",
       "back": "Portal. Valve, 2007: a gun that made two holes, a computer that made promises about cake, and a song over the credits.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 62,
-      "name": "Doubling Cube",
-      "note": "Backgammon, New York, the 1920s: a die marked 2 to 64, and a turn spent offering to double the stakes, which the other side must take or concede.",
+      "name": "Doppelwürfel",
+      "note": "Backgammon, New York, 1920er Jahre: ein Würfel mit den Zahlen 2 bis 64 und ein Zug, der dafür aufgewendet wird, die Einsätze zu verdoppeln, was die andere Seite annehmen oder aufgeben muss.",
       "back": "Doubling Cube. Backgammon, New York, the 1920s: a die marked 2 to 64, and a turn spent offering to double the stakes, which the other side must take or concede.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 63,
       "name": "Ko",
-      "note": "Go's rule against repeating the board: the fight you can only win by threatening something bigger somewhere else.",
+      "note": "Gos Regel gegen die Wiederholung der Stellung auf dem Brett: der Kampf, den man nur gewinnen kann, indem man anderswo etwas Größeres bedroht.",
       "back": "Ko. Go's rule against repeating the board: the fight you can only win by threatening something bigger somewhere else.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 64,
       "name": "Minecraft",
-      "note": "Mojang, 2011: a block of dirt, a creeper at the door, and 300 million sold, the best-selling game there has ever been.",
+      "note": "Mojang, 2011: ein Block Erde, ein Creeper vor der Tür und 300 Millionen verkauft, das meistverkaufte Spiel aller Zeiten.",
       "back": "Minecraft. Mojang, 2011: a block of dirt, a creeper at the door, and 300 million sold, the best-selling game there has ever been.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 65,
       "name": "Skyrim",
-      "note": "Bethesda, 2011: 'Fus Ro Dah', a dragon on the road, and an arrow to the knee.",
+      "note": "Bethesda, 2011: „Fus Ro Dah“, ein Drache auf der Straße und ein Pfeil im Knie.",
       "back": "Skyrim. Bethesda, 2011: 'Fus Ro Dah', a dragon on the road, and an arrow to the knee.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 66,
       "name": "Dark Souls",
-      "note": "FromSoftware, 2011: 'YOU DIED', a bonfire, and the hardest game that was ever fair. Praise the sun.",
+      "note": "FromSoftware, 2011: „YOU DIED“, ein Leuchtfeuer und das schwerste Spiel, das je fair war. Lobet die Sonne.",
       "back": "Dark Souls. FromSoftware, 2011: 'YOU DIED', a bonfire, and the hardest game that was ever fair. Praise the sun.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 67,
       "name": "Tesuji",
-      "note": "Go's word for the skilful move: the one that makes a position work, and the one a stronger player finds without looking.",
+      "note": "Gos Wort für den geschickten Zug: den, der eine Stellung funktionieren lässt, und den, den eine stärkere Person findet, ohne hinzusehen.",
       "back": "Tesuji. Go's word for the skilful move: the one that makes a position work, and the one a stronger player finds without looking.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 68,
       "name": "The Last of Us",
-      "note": "Naughty Dog, 2013: a giraffe, a lie at the end, and the story that made the whole medium grow up.",
+      "note": "Naughty Dog, 2013: eine Giraffe, eine Lüge am Ende und die Geschichte, die das ganze Medium erwachsen werden ließ.",
       "back": "The Last of Us. Naughty Dog, 2013: a giraffe, a lie at the end, and the story that made the whole medium grow up.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 69,
       "name": "Grand Theft Auto V",
-      "note": "Rockstar, 2013: Los Santos, three leads, and the second-best-selling game ever, still selling a decade on.",
+      "note": "Rockstar, 2013: Los Santos, drei Hauptfiguren und das zweitmeistverkaufte Spiel aller Zeiten, das sich ein Jahrzehnt später noch immer verkauft.",
       "back": "Grand Theft Auto V. Rockstar, 2013: Los Santos, three leads, and the second-best-selling game ever, still selling a decade on.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 70,
       "name": "The Witcher 3",
-      "note": "CD Projekt, 2015: Geralt, Gwent, and side quests better than most games' main ones.",
+      "note": "CD Projekt, 2015: Geralt, Gwent und Nebenaufträge, besser als die Hauptaufträge der meisten Spiele.",
       "back": "The Witcher 3. CD Projekt, 2015: Geralt, Gwent, and side quests better than most games' main ones.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 71,
       "name": "Nintendo Switch",
-      "note": "2017: a console you lift off the dock and carry out the door, and a Joy-Con click nobody tires of.",
+      "note": "2017: eine Konsole, die man von der Dockingstation hebt und zur Tür hinaus mitnimmt, und ein Joy-Con-Klick, den niemand leid wird.",
       "back": "Nintendo Switch. 2017: a console you lift off the dock and carry out the door, and a Joy-Con click nobody tires of.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 72,
       "name": "New Game+",
-      "note": "Chrono Trigger's own words: finish the game, keep everything, and start again stronger than the world expects.",
+      "note": "Die eigenen Worte von Chrono Trigger: das Spiel beenden, alles behalten und stärker von vorn beginnen, als die Welt es erwartet.",
       "back": "New Game+. Chrono Trigger's own words: finish the game, keep everything, and start again stronger than the world expects.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 73,
       "name": "Speedrun",
-      "note": "Any%, glitchless or 100%: the same game, finished in a fraction of the time its makers thought it took.",
+      "note": "Any%, glitchless oder 100%: dasselbe Spiel, beendet in einem Bruchteil der Zeit, die seine Macher dafür veranschlagt hatten.",
       "back": "Speedrun. Any%, glitchless or 100%: the same game, finished in a fraction of the time its makers thought it took.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 74,
       "name": "PlayStation 5",
-      "note": "Sony, 2020: a DualSense that pushes back on your fingers, and the console nobody could find in a shop for a year.",
+      "note": "Sony, 2020: ein DualSense, der gegen die Finger drückt, und die Konsole, die ein Jahr lang niemand in einem Laden finden konnte.",
       "back": "PlayStation 5. Sony, 2020: a DualSense that pushes back on your fingers, and the console nobody could find in a shop for a year.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 75,
-      "name": "Platinum Trophy",
-      "note": "Every trophy in the game, one platinum to show for it, and a reason to look at your own profile twice.",
+      "name": "Platin-Trophäe",
+      "note": "Jede Trophäe im Spiel, eine Platin dafür als Beleg und ein Grund, das eigene Profil zweimal anzuschauen.",
       "back": "Platinum Trophy. Every trophy in the game, one platinum to show for it, and a reason to look at your own profile twice.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 76,
       "name": "Honinbo",
-      "note": "Go's oldest title, held first by Sansa in 1612 and fought for every year since: the longest-running championship in any game.",
+      "note": "Der älteste Titel im Go, erstmals 1612 von Sansa gehalten und seither jedes Jahr umkämpft: die am längsten laufende Meisterschaft in irgendeinem Spiel.",
       "back": "Honinbo. Go's oldest title, held first by Sansa in 1612 and fought for every year since: the longest-running championship in any game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 77,
       "name": "Combo Breaker",
-      "note": "Killer Instinct, 1994: 'C-C-C-COMBO BREAKER', and the two words shouted at every interruption since.",
+      "note": "Killer Instinct, 1994: „C-C-C-COMBO BREAKER“ und die zwei Wörter, die seither bei jeder Unterbrechung gerufen werden.",
       "back": "Combo Breaker. Killer Instinct, 1994: 'C-C-C-COMBO BREAKER', and the two words shouted at every interruption since.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 78,
       "name": "Ryuo",
-      "note": "Dragon King: shogi's promoted rook, and the title one of its eight crowns is named for.",
+      "note": "Drachenkönig: der beförderte Turm im Shogi und der Titel, nach dem eine seiner acht Kronen benannt ist.",
       "back": "Ryuo. Dragon King: shogi's promoted rook, and the title one of its eight crowns is named for.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 79,
-      "name": "Triple Word Score",
-      "note": "Scrabble, Alfred Butts, 1938: eight red squares around the rim, and a word stretched across two of them for nine times its worth.",
+      "name": "Dreifacher Wortwert",
+      "note": "Scrabble, Alfred Butts, 1938: acht rote Felder am Rand und ein Wort, das über zwei davon gestreckt wird, für das Neunfache seines Werts.",
       "back": "Triple Word Score. Scrabble, Alfred Butts, 1938: eight red squares around the rim, and a word stretched across two of them for nine times its worth.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 80,
       "name": "Breath of the Wild",
-      "note": "Nintendo, 2017: a plateau, a paraglider, and a whole kingdom that let you go anywhere you could see.",
+      "note": "Nintendo, 2017: ein Plateau, ein Gleitschirm und ein ganzes Königreich, das einen überallhin gehen ließ, wohin man sehen konnte.",
       "back": "Breath of the Wild. Nintendo, 2017: a plateau, a paraglider, and a whole kingdom that let you go anywhere you could see.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 81,
       "name": "Elden Ring",
-      "note": "FromSoftware, 2022: the Lands Between, a horse called Torrent, and the Souls formula set loose in an open world.",
+      "note": "FromSoftware, 2022: die Zwischenlande, ein Pferd namens Torrent und die Souls-Formel, losgelassen in einer offenen Welt.",
       "back": "Elden Ring. FromSoftware, 2022: the Lands Between, a horse called Torrent, and the Souls formula set loose in an open world.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 82,
       "name": "Zugzwang",
-      "note": "Chess's word for a position where every move makes things worse, and the only winning move would be not to have to.",
+      "note": "Das Schachwort für eine Stellung, in der jeder Zug alles verschlechtert und der einzige Gewinnzug wäre, nicht ziehen zu müssen.",
       "back": "Zugzwang. Chess's word for a position where every move makes things worse, and the only winning move would be not to have to.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 83,
-      "name": "No-Hit Run",
-      "note": "A whole game, boss to boss, without taking a single point of damage; one slip and it is back to the start.",
+      "name": "Run ohne Treffer",
+      "note": "Ein ganzes Spiel, von Boss zu Boss, ohne einen einzigen Schadenspunkt zu nehmen; ein Fehler, und es geht zurück zum Anfang.",
       "back": "No-Hit Run. A whole game, boss to boss, without taking a single point of damage; one slip and it is back to the start.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 84,
       "name": "Deep Blue",
-      "note": "IBM, 1997: the first machine to beat a world chess champion in a match, and Kasparov's face when it did.",
+      "note": "IBM, 1997: die erste Maschine, die einen Schachweltmeister in einem Wettkampf schlug, und Kasparows Gesicht dabei.",
       "back": "Deep Blue. IBM, 1997: the first machine to beat a world chess champion in a match, and Kasparov's face when it did.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 85,
       "name": "Evo Moment 37",
-      "note": "2004: Daigo parries all fifteen hits of Chun-Li's super on one pixel of health, and a room stands up screaming.",
+      "note": "2004: Daigo pariert alle fünfzehn Treffer von Chun-Lis Super mit einem Pixel Leben, und ein Saal steht schreiend auf.",
       "back": "Evo Moment 37. 2004: Daigo parries all fifteen hits of Chun-Li's super on one pixel of health, and a room stands up screaming.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 86,
       "name": "Kill Screen",
-      "note": "Pac-Man level 256: the board falls apart, because nobody at Namco believed anyone would ever get this far.",
+      "note": "Pac-Man Level 256: Das Brett zerfällt, weil bei Namco niemand glaubte, dass jemand je so weit kommen würde.",
       "back": "Kill Screen. Pac-Man level 256: the board falls apart, because nobody at Namco believed anyone would ever get this far.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 87,
-      "name": "Immortal Game",
-      "note": "Anderssen v Kieseritzky, London 1851: a queen, two rooks and a bishop given away, and a mate still on the wall.",
+      "name": "Unsterbliche Partie",
+      "note": "Anderssen gegen Kieseritzky, London 1851: eine Dame, zwei Türme und ein Läufer verschenkt, und ein Matt, das noch heute an der Wand hängt.",
       "back": "Immortal Game. Anderssen v Kieseritzky, London 1851: a queen, two rooks and a bishop given away, and a mate still on the wall.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 88,
-      "name": "Grand Master",
-      "note": "Chess's highest title since 1950, and the grade Tetris: The Grand Master keeps for players who can place invisible blocks.",
+      "name": "Großmeister",
+      "note": "Der höchste Titel im Schach seit 1950 und der Rang, den Tetris: The Grand Master für Spielende aufhebt, die unsichtbare Blöcke setzen können.",
       "back": "Grand Master. Chess's highest title since 1950, and the grade Tetris: The Grand Master keeps for players who can place invisible blocks.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 89,
       "name": "Frame Perfect",
-      "note": "An input on the one frame in sixty that works: the difference between a good player and the best one alive.",
-      "back": "Frame Perfect. An input on the one frame in sixty that works: the difference between a good player and the best one alive.",
-      "ask": "Awaiting translation."
+      "note": "Eine Eingabe auf dem einen Bild von sechzig, das funktioniert: der Unterschied zwischen guten Spielenden und den besten der Welt.",
+      "back": "Frame Perfect. An input on the one frame in sixty that works: the difference between good players and the very best in the world.",
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 90,
       "name": "Ocarina of Time",
-      "note": "Nintendo, 1998: Z-targeting, the Temple of Time, and the highest score any critic has ever given a game.",
+      "note": "Nintendo, 1998: Z-Targeting, der Zeittempel und die höchste Wertung, die je ein Kritiker einem Spiel gegeben hat.",
       "back": "Ocarina of Time. Nintendo, 1998: Z-targeting, the Temple of Time, and the highest score any critic has ever given a game.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 91,
       "name": "Shoot the Moon",
-      "note": "Hearts: take every heart and the queen of spades, the tricks that should sink you, and hand all 26 points to everybody else.",
+      "note": "Hearts: alle Herzen und die Pikdame nehmen, die Stiche, die einen eigentlich versenken sollten, und alle 26 Punkte an alle anderen verteilen.",
       "back": "Shoot the Moon. Hearts: take every heart and the queen of spades, the tricks that should sink you, and hand all 26 points to everybody else.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 92,
-      "name": "Checkmate",
-      "note": "The king has nowhere to go, and there is nothing left to say: the oldest winning word there is.",
+      "name": "Schachmatt",
+      "note": "Der König kann nirgends hin, und es bleibt nichts mehr zu sagen: das älteste Gewinnwort, das es gibt.",
       "back": "Checkmate. The king has nowhere to go, and there is nothing left to say: the oldest winning word there is.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 93,
       "name": "Konami Code",
-      "note": "Up, up, down, down, left, right, left, right, B, A: thirty lives in Contra, and the most famous secret ever typed.",
+      "note": "Hoch, hoch, runter, runter, links, rechts, links, rechts, B, A: dreißig Leben in Contra und das berühmteste Geheimnis, das je getippt wurde.",
       "back": "Konami Code. Up, up, down, down, left, right, left, right, B, A: thirty lives in Contra, and the most famous secret ever typed.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 94,
       "name": "Tengen",
-      "note": "The origin of heaven: the centre point of the Go board, the boldest first move there is, and a title fought for since 1976.",
+      "note": "Der Ursprung des Himmels: der Mittelpunkt des Go-Bretts, der kühnste erste Zug, den es gibt, und ein Titel, um den seit 1976 gekämpft wird.",
       "back": "Tengen. The origin of heaven: the centre point of the Go board, the boldest first move there is, and a title fought for since 1976.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 95,
-      "name": "Final Boss",
-      "note": "The last one, the one every other fight was practice for; the name for whoever everyone else has to beat.",
+      "name": "Endgegner",
+      "note": "Der letzte, der, für den jeder andere Kampf Übung war; der Name für den, den alle anderen besiegen müssen.",
       "back": "Final Boss. The last one, the one every other fight was practice for; the name for whoever everyone else has to beat.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 96,
-      "name": "Move 37",
-      "note": "AlphaGo v Lee Sedol, game two, 2016: a move no human would play, at one-in-ten-thousand odds, and the moment a machine was called creative.",
+      "name": "Zug 37",
+      "note": "AlphaGo gegen Lee Sedol, Partie zwei, 2016: ein Zug, den kein Mensch spielen würde, bei Chancen von eins zu zehntausend, und der Moment, in dem eine Maschine kreativ genannt wurde.",
       "back": "Move 37. AlphaGo v Lee Sedol, game two, 2016: a move no human would play, at one-in-ten-thousand odds, and the moment a machine was called creative.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 97,
-      "name": "High Score",
-      "note": "Three initials at the top of the cabinet, and everything the arcade was ever for.",
+      "name": "Highscore",
+      "note": "Drei Initialen oben am Automaten und alles, wofür die Spielhalle je da war.",
       "back": "High Score. Three initials at the top of the cabinet, and everything the arcade was ever for.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 98,
       "name": "Mahjong",
-      "note": "China, the 1800s: 144 tiles, four players, the clatter of building the wall, and a craze that reached America and Japan in the 1920s.",
+      "note": "China, 1800er Jahre: 144 Steine, vier Spielende, das Klappern beim Bau der Mauer und ein Fieber, das in den 1920ern Amerika und Japan erreichte.",
       "back": "Mahjong. China, the 1800s: 144 tiles, four players, the clatter of building the wall, and a craze that reached America and Japan in the 1920s.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 99,
       "name": "Royal Flush",
-      "note": "Poker's unbeatable hand: ten to ace in one suit, dealt about once in every 649,740 five-card hands.",
+      "note": "Pokers unschlagbare Hand: Zehn bis Ass in einer Farbe, ausgeteilt etwa einmal in 649.740 Fünf-Karten-Händen.",
       "back": "Royal Flush. Poker's unbeatable hand: ten to ace in one suit, dealt about once in every 649,740 five-card hands.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
       "level": 100,
-      "name": "Divine Move",
-      "note": "Kami no itte: the one perfect move Go players have chased for a thousand years, and the reason Sai stayed on Earth.",
+      "name": "Göttlicher Zug",
+      "note": "Kami no itte: der eine perfekte Zug, dem Go-Spielende seit tausend Jahren nachjagen, und der Grund, warum Sai auf der Erde blieb.",
       "back": "Divine Move. Kami no itte: the one perfect move Go players have chased for a thousand years, and the reason Sai stayed on Earth.",
-      "ask": "Awaiting translation."
+      "review": { "by": "agent", "on": "2026-12-15" }
     }
   ]
 }

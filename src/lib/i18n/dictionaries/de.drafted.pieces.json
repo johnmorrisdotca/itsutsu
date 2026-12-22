@@ -1,10 +1,10 @@
 {
   "phrases": {
-    "pieces.refusal.free": { "text": "{colour} is free.", "back": "{colour} is free.", "ask": "Awaiting translation." },
-    "pieces.seat.same": { "text": "The other side already plays in that colour.", "back": "The other side already plays in that colour.", "ask": "Awaiting translation." },
-    "pieces.seat.alike": { "text": "That colour is too like the other side's pieces to tell apart.", "back": "That colour is too like the other side's pieces to tell apart.", "ask": "Awaiting translation." },
-    "pieces.table.same": { "text": "Another player at the table has that colour.", "back": "Another player at the table has that colour.", "ask": "Awaiting translation." },
-    "pieces.table.letter": { "text": "Another player's marble carries that colour's letter.", "back": "Another player's marble carries that colour's letter.", "ask": "Awaiting translation." },
-    "pieces.table.alike": { "text": "That colour is too like another player's marbles to tell apart.", "back": "That colour is too like another player's marbles to tell apart.", "ask": "Awaiting translation." }
+    "pieces.refusal.free": { "text": "{colour} ist frei.", "back": "{colour} is free.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "pieces.seat.same": { "text": "Die Gegenseite spielt bereits in dieser Farbe.", "back": "The other side already plays in that colour.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "pieces.seat.alike": { "text": "Diese Farbe sieht der Farbe der gegnerischen Steine zu ähnlich, um sie auseinanderzuhalten.", "back": "That colour looks too like the other side's pieces to tell them apart.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "pieces.table.same": { "text": "Jemand anderes am Tisch hat diese Farbe.", "back": "Another player at the table has that colour.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "pieces.table.letter": { "text": "Die Murmel einer anderen Person trägt den Buchstaben dieser Farbe.", "back": "Another player's marble carries that colour's letter.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "pieces.table.alike": { "text": "Diese Farbe ist den Murmeln einer anderen Person zu ähnlich, um sie auseinanderzuhalten.", "back": "That colour is too like another player's marbles to tell them apart.", "review": { "by": "agent", "on": "2026-12-15" } }
   }
 }
