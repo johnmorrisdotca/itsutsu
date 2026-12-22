@@ -10,6 +10,12 @@ The site calls itself **Beta** whatever the number says: real accounts and persi
 
 **0.221.0 through 0.225.0 all carry the same date, and that is not an error.** They went out together, in one deploy, as a single 0.221.0 with five lines under it — the release this rule was written from. They were split into a release each afterwards, dated the day they actually shipped, which is the one thing about them that was never in doubt. The rows those five closed on the board are stamped 0.221.0, the number they were shipped at; nothing rewrites a closed row, and a stamp that says where the work landed is still true.
 
+## 0.562.5 — 2026-12-22 18:56 UTC
+- Every page sends far fewer words to the browser, so the home and game pages arrive sooner
+- fifty-eight rules, histories and hints that said something untrue about a game now say how it really plays
+- In Go, a single stone may take back a larger group at once, and only a true ko makes you wait
+- The tools that build the site have their latest security fixes
+
 ## 0.562.4 — 2026-12-22 16:58 UTC
 - The games and dictionaries run on their newest packages
 - Kuniate can ask Oman by its flag, and draws Somalia and Cyprus whole
