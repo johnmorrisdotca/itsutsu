@@ -1,0 +1,1328 @@
+{
+  "labels": {
+    "Story": {
+      "text": "Histoire",
+      "back": "History"
+    },
+    "Start": {
+      "text": "Débuter",
+      "back": "Get started"
+    },
+    "Playing": {
+      "text": "Parties",
+      "back": "Matches"
+    },
+    "Games": {
+      "text": "Jeux",
+      "back": "Games"
+    },
+    "Origins": {
+      "text": "Origines",
+      "back": "Origins"
+    },
+    "Japan": {
+      "text": "Japon",
+      "back": "Japan"
+    },
+    "Numbers": {
+      "text": "Chiffres",
+      "back": "Figures"
+    },
+    "Bots": {
+      "text": "Robots",
+      "back": "Robots"
+    },
+    "Record": {
+      "text": "Bilan",
+      "back": "Record"
+    },
+    "XP": {
+      "text": "XP",
+      "back": "XP",
+      "note": "The site uses XP as its abbreviation for experience points."
+    },
+    "Profile": {
+      "text": "Profil",
+      "back": "Profile"
+    },
+    "Words": {
+      "text": "Mots",
+      "back": "Words"
+    },
+    "Settings": {
+      "text": "Paramètres",
+      "back": "Settings"
+    },
+    "People": {
+      "text": "Personnes",
+      "back": "People"
+    },
+    "Members": {
+      "text": "Membres",
+      "back": "Members"
+    },
+    "Buddies": {
+      "text": "Amis",
+      "back": "Friends"
+    },
+    "Ladder": {
+      "text": "Classement",
+      "back": "Ranking"
+    },
+    "Champs": {
+      "text": "Champions",
+      "back": "Champions"
+    },
+    "Honors": {
+      "text": "Hommages",
+      "back": "Tributes"
+    },
+    "Three in a row": {
+      "text": "Trois en ligne",
+      "back": "Three in a line"
+    },
+    "Four in a row": {
+      "text": "Quatre en ligne",
+      "back": "Four in a line"
+    },
+    "Five in a row": {
+      "text": "Cinq en ligne",
+      "back": "Five in a line"
+    },
+    "Six in a row": {
+      "text": "Six en ligne",
+      "back": "Six in a line"
+    },
+    "Flips": {
+      "text": "Retournements",
+      "back": "Flips"
+    },
+    "Puzzles": {
+      "text": "Casse-tête",
+      "back": "Puzzles"
+    },
+    "Party games": {
+      "text": "Jeux de groupe",
+      "back": "Group games"
+    },
+    "Casual games": {
+      "text": "Jeux de détente",
+      "back": "Games for relaxing"
+    },
+    "Gem puzzles": {
+      "text": "Casse-tête de gemmes",
+      "back": "Gem puzzles"
+    },
+    "You won": {
+      "text": "Vous avez gagné",
+      "back": "You have won"
+    },
+    "You lost": {
+      "text": "Vous avez perdu",
+      "back": "You have lost"
+    },
+    "Draw": {
+      "text": "Partie nulle",
+      "back": "Drawn game"
+    },
+    "From your history": {
+      "text": "De votre historique",
+      "back": "From your history"
+    },
+    "Online table": {
+      "text": "Table en ligne",
+      "back": "Online table"
+    },
+    "The open seat": {
+      "text": "La place libre",
+      "back": "The free seat"
+    },
+    "Everyone": {
+      "text": "Tout le monde",
+      "back": "Everybody"
+    },
+    "Square": {
+      "text": "Carré",
+      "back": "Square"
+    },
+    "Hex": {
+      "text": "Cases hex.",
+      "back": "Hexagonal cells"
+    },
+    "Triangle": {
+      "text": "Triangle",
+      "back": "Triangle",
+      "note": "The geometric term has the same spelling in French."
+    },
+    "Circle": {
+      "text": "Cercle",
+      "back": "Circle"
+    },
+    "Heart": {
+      "text": "Cœur",
+      "back": "Heart"
+    },
+    "Leaf": {
+      "text": "Feuille",
+      "back": "Leaf"
+    },
+    "Star": {
+      "text": "Étoile",
+      "back": "Star"
+    },
+    "Ring": {
+      "text": "Anneau",
+      "back": "Ring"
+    },
+    "Diamond": {
+      "text": "Losange",
+      "back": "Rhombus"
+    },
+    "Cross": {
+      "text": "Croix",
+      "back": "Cross"
+    },
+    "Moon": {
+      "text": "Lune",
+      "back": "Moon"
+    },
+    "Hexagon": {
+      "text": "Hexagone",
+      "back": "Hexagon"
+    },
+    "Pyramid": {
+      "text": "Pyramide",
+      "back": "Pyramid"
+    },
+    "In and out": {
+      "text": "Entrer et sortir",
+      "back": "Enter and exit"
+    },
+    "Find the goal": {
+      "text": "Trouver l’arrivée",
+      "back": "Find the finish"
+    },
+    "Out from the middle": {
+      "text": "Sortir du milieu",
+      "back": "Exit from the middle"
+    },
+    "Keys": {
+      "text": "Clés",
+      "back": "Keys"
+    },
+    "Cube": {
+      "text": "Cube",
+      "back": "Cube",
+      "note": "The geometric term has the same spelling in French."
+    },
+    "Sphere": {
+      "text": "Sphère",
+      "back": "Sphere"
+    },
+    "Octahedron": {
+      "text": "Octaèdre",
+      "back": "Octahedron"
+    },
+    "Icosahedron": {
+      "text": "Icosaèdre",
+      "back": "Icosahedron"
+    },
+    "Tetrahedron": {
+      "text": "Tétraèdre",
+      "back": "Tetrahedron"
+    },
+    "Triangular prism": {
+      "text": "Prisme triangulaire",
+      "back": "Triangular prism"
+    },
+    "Trapezohedron": {
+      "text": "Trapézoèdre",
+      "back": "Trapezohedron"
+    },
+    "Dodecahedron": {
+      "text": "Dodécaèdre",
+      "back": "Dodecahedron"
+    },
+    "Rhombic dodecahedron": {
+      "text": "Dodécaèdre rhombique",
+      "back": "Rhombic dodecahedron"
+    },
+    "Bipyramid": {
+      "text": "Bipyramide",
+      "back": "Bipyramid"
+    },
+    "Icositetrahedron": {
+      "text": "Icositétraèdre",
+      "back": "Icositetrahedron"
+    },
+    "Triacontahedron": {
+      "text": "Triacontaèdre",
+      "back": "Triacontahedron"
+    },
+    "Box": {
+      "text": "Boîte",
+      "back": "Box"
+    },
+    "Torus": {
+      "text": "Tore",
+      "back": "Torus"
+    },
+    "Over the surface": {
+      "text": "Sur la surface",
+      "back": "On the surface"
+    },
+    "Tall": {
+      "text": "Haut",
+      "back": "Tall"
+    },
+    "Colossal": {
+      "text": "Colossal",
+      "back": "Colossal",
+      "note": "The French size adjective has the same spelling."
+    },
+    "3D": {
+      "text": "3D",
+      "back": "3D",
+      "note": "Standard notation for three dimensions."
+    },
+    "Walls": {
+      "text": "Murs",
+      "back": "Walls"
+    },
+    "Waypoints": {
+      "text": "Points de passage",
+      "back": "Passage points"
+    },
+    "Wrap": {
+      "text": "Bords reliés",
+      "back": "Connected edges"
+    },
+    "Portals": {
+      "text": "Portails",
+      "back": "Portals"
+    },
+    "Explosions": {
+      "text": "Explosions",
+      "back": "Explosions",
+      "note": "The French plural has the same spelling."
+    },
+    "Stroke limit": {
+      "text": "Limite de tracés",
+      "back": "Limit on strokes"
+    },
+    "Few lines": {
+      "text": "Peu de lignes",
+      "back": "Few lines"
+    },
+    "Block's test": {
+      "text": "Épreuve du bloc",
+      "back": "Block challenge"
+    },
+    "Winnable deals": {
+      "text": "Donnes gagnables",
+      "back": "Winnable deals"
+    },
+    "Any deal": {
+      "text": "Toute donne",
+      "back": "Any deal"
+    },
+    "No score": {
+      "text": "Sans pointage",
+      "back": "Without scoring"
+    },
+    "Standard": {
+      "text": "Standard",
+      "back": "Standard",
+      "note": "The established scoring option has the same spelling in French."
+    },
+    "Drains": {
+      "text": "Drains",
+      "back": "Drains",
+      "note": "The existing Canadian French Suido guide uses drain for the outlet."
+    },
+    "Network": {
+      "text": "Réseau",
+      "back": "Network"
+    },
+    "Inlet to outlet": {
+      "text": "Entrée → sortie",
+      "back": "Inlet → outlet"
+    },
+    "Single pieces": {
+      "text": "Pièces d’une case",
+      "back": "One-cell pieces"
+    },
+    "Big pieces": {
+      "text": "Grosses pièces",
+      "back": "Big pieces"
+    },
+    "Block turns": {
+      "text": "Rotation par bloc",
+      "back": "Rotation by block"
+    },
+    "Pumps": {
+      "text": "Pompes",
+      "back": "Pumps"
+    },
+    "Locked pieces": {
+      "text": "Pièces verrouillées",
+      "back": "Locked pieces"
+    },
+    "Edges join": {
+      "text": "Bords reliés",
+      "back": "Connected edges"
+    },
+    "Levels": {
+      "text": "Niveaux",
+      "back": "Levels"
+    },
+    "Make a board": {
+      "text": "Créer un plateau",
+      "back": "Create a board"
+    },
+    "Classic": {
+      "text": "Classique",
+      "back": "Classic"
+    },
+    "Clockwise": {
+      "text": "Sens horaire",
+      "back": "Clockwise direction"
+    },
+    "Anticlockwise": {
+      "text": "Sens antihoraire",
+      "back": "Counterclockwise direction"
+    },
+    "Everyday": {
+      "text": "Mots courants",
+      "back": "Common words"
+    },
+    "Pop culture": {
+      "text": "Culture pop",
+      "back": "Pop culture"
+    },
+    "Learning": {
+      "text": "Apprendre",
+      "back": "Learn"
+    },
+    "Famous": {
+      "text": "Parties célèbres",
+      "back": "Famous games"
+    },
+    "Dice": {
+      "text": "Dés",
+      "back": "Dice"
+    },
+    "No clock": {
+      "text": "Sans minuterie",
+      "back": "Without a timer"
+    },
+    "Blitz": {
+      "text": "Blitz",
+      "back": "Blitz",
+      "note": "The game-clock format is also called blitz in French."
+    },
+    "Rapid": {
+      "text": "Rapide",
+      "back": "Fast"
+    },
+    "Classical": {
+      "text": "Classique",
+      "back": "Classical"
+    },
+    "Discs on the board": {
+      "text": "Pions sur le plateau",
+      "back": "Discs on the board"
+    },
+    "Pieces home": {
+      "text": "Pièces arrivées",
+      "back": "Pieces that have arrived"
+    },
+    "Score": {
+      "text": "Score",
+      "back": "Score",
+      "note": "The existing French interface uses score for this tally."
+    },
+    "Pieces left": {
+      "text": "Pièces restantes",
+      "back": "Remaining pieces"
+    },
+    "Even": {
+      "text": "À égalité",
+      "back": "Tied"
+    },
+    "Already decided": {
+      "text": "Issue déjà tranchée",
+      "back": "Outcome already decided"
+    },
+    "Won": {
+      "text": "Victoire",
+      "back": "Victory"
+    },
+    "You can force a win": {
+      "text": "Vous pouvez forcer la victoire",
+      "back": "You can force victory"
+    },
+    "You have the initiative": {
+      "text": "Vous avez l’initiative",
+      "back": "You have the initiative"
+    },
+    "You must answer this": {
+      "text": "Vous devez parer la menace",
+      "back": "You must ward off the threat"
+    },
+    "One move from losing": {
+      "text": "À un coup de la défaite",
+      "back": "One move away from defeat"
+    },
+    "This is lost": {
+      "text": "Position perdante",
+      "back": "Losing position"
+    },
+    "Losing move": {
+      "text": "Coup perdant",
+      "back": "Move that loses"
+    },
+    "Five": {
+      "text": "Cinq",
+      "back": "Five"
+    },
+    "Open four": {
+      "text": "Quatre ouvert",
+      "back": "Open four"
+    },
+    "Double threat": {
+      "text": "Double menace",
+      "back": "Twofold threat"
+    },
+    "Four": {
+      "text": "Quatre",
+      "back": "Four"
+    },
+    "Open three": {
+      "text": "Trois ouvert",
+      "back": "Open three"
+    },
+    "Completes five": {
+      "text": "Aligne cinq pierres",
+      "back": "Lines up five stones"
+    },
+    "Must block": {
+      "text": "Il faut bloquer",
+      "back": "Blocking is necessary"
+    },
+    "Makes an open four": {
+      "text": "Forme un quatre ouvert",
+      "back": "Forms an open four"
+    },
+    "Stops an open four": {
+      "text": "Bloque un quatre ouvert",
+      "back": "Blocks an open four"
+    },
+    "Two threats at once": {
+      "text": "Deux menaces à la fois",
+      "back": "Two threats at once"
+    },
+    "Breaks the double threat": {
+      "text": "Pare la double menace",
+      "back": "Wards off the double threat"
+    },
+    "Forcing four": {
+      "text": "Quatre à bloquer",
+      "back": "Four that must be blocked"
+    },
+    "Builds an open three": {
+      "text": "Forme un trois ouvert",
+      "back": "Forms an open three"
+    },
+    "Blocks the three": {
+      "text": "Bloque le trois",
+      "back": "Blocks the three"
+    },
+    "Best shape": {
+      "text": "Meilleure forme",
+      "back": "Best shape"
+    },
+    "Opening point": {
+      "text": "Point d’ouverture",
+      "back": "Opening point"
+    },
+    "Families": {
+      "text": "Familles",
+      "back": "Families"
+    },
+    "Cards": {
+      "text": "Cartes",
+      "back": "Cards"
+    },
+    "List": {
+      "text": "Liste",
+      "back": "List"
+    },
+    "Drops": {
+      "text": "Jeux de chute",
+      "back": "Drop games"
+    },
+    "Turn and take": {
+      "text": "Retourner et prendre",
+      "back": "Flip and take"
+    },
+    "Strange boards": {
+      "text": "Plateaux insolites",
+      "back": "Unusual boards"
+    },
+    "Checkers": {
+      "text": "Dames",
+      "back": "Draughts"
+    },
+    "Territory and races": {
+      "text": "Territoires et courses",
+      "back": "Territories and races"
+    },
+    "Small boards": {
+      "text": "Petits plateaux",
+      "back": "Small boards"
+    },
+    "Logic puzzles": {
+      "text": "Casse-tête logiques",
+      "back": "Logic puzzles"
+    },
+    "Pencil puzzles": {
+      "text": "Casse-tête au crayon",
+      "back": "Pencil puzzles"
+    },
+    "Table cards": {
+      "text": "Cartes à table",
+      "back": "Cards at the table"
+    },
+    "Tables": {
+      "text": "Jeux de tables",
+      "back": "Games in the tables family"
+    },
+    "Word games": {
+      "text": "Jeux de mots",
+      "back": "Word games"
+    },
+    "Black": {
+      "text": "Noir",
+      "back": "Black"
+    },
+    "White": {
+      "text": "Blanc",
+      "back": "White"
+    },
+    "Black opens": {
+      "text": "Noir commence",
+      "back": "Black starts"
+    },
+    "White opens": {
+      "text": "Blanc commence",
+      "back": "White starts"
+    },
+    "Random": {
+      "text": "Au hasard",
+      "back": "At random"
+    },
+    "Open board": {
+      "text": "Plateau ouvert",
+      "back": "Open board"
+    },
+    "Star blocks": {
+      "text": "Étoiles bloquées",
+      "back": "Blocked star points"
+    },
+    "Three": {
+      "text": "Trois",
+      "back": "Three"
+    },
+    "Six": {
+      "text": "Six",
+      "back": "Six",
+      "note": "The number is spelled the same in French."
+    },
+    "Seven": {
+      "text": "Sept",
+      "back": "Seven"
+    },
+    "Eight": {
+      "text": "Huit",
+      "back": "Eight"
+    },
+    "Ten": {
+      "text": "Dix",
+      "back": "Ten"
+    },
+    "Eleven": {
+      "text": "Onze",
+      "back": "Eleven"
+    },
+    "Twelve": {
+      "text": "Douze",
+      "back": "Twelve"
+    },
+    "Sixteen": {
+      "text": "Seize",
+      "back": "Sixteen"
+    },
+    "Seventeen": {
+      "text": "Dix-sept",
+      "back": "Seventeen"
+    },
+    "Mini": {
+      "text": "Mini",
+      "back": "Mini",
+      "note": "The size label is also used in French."
+    },
+    "Medium": {
+      "text": "Moyen",
+      "back": "Medium"
+    },
+    "Go board": {
+      "text": "Plateau de go",
+      "back": "Go board"
+    },
+    "Play it out": {
+      "text": "Jusqu’au bout",
+      "back": "To the end"
+    },
+    "Half the board": {
+      "text": "Demi-plateau",
+      "back": "Half board"
+    },
+    "Three quarters": {
+      "text": "Trois quarts",
+      "back": "Three quarters"
+    },
+    "Head start": {
+      "text": "Avance",
+      "back": "Head start"
+    },
+    "Handicap stones": {
+      "text": "Pierres de handicap",
+      "back": "Handicap stones"
+    },
+    "Corners": {
+      "text": "Coins",
+      "back": "Corners"
+    },
+    "Men off": {
+      "text": "Pions retirés",
+      "back": "Removed men"
+    },
+    "Free": {
+      "text": "Libre",
+      "back": "Unrestricted"
+    },
+    "double three": {
+      "text": "Double trois",
+      "back": "Double three"
+    },
+    "double four": {
+      "text": "Double quatre",
+      "back": "Double four"
+    },
+    "overline": {
+      "text": "Surligne",
+      "back": "Overline"
+    },
+    "No double three": {
+      "text": "Pas de double trois",
+      "back": "No double three"
+    },
+    "No double four": {
+      "text": "Pas de double quatre",
+      "back": "No double four"
+    },
+    "No overline": {
+      "text": "Pas de surligne",
+      "back": "No overline"
+    },
+    "Exactly five": {
+      "text": "Exactement cinq",
+      "back": "Exactly five"
+    },
+    "Open line only": {
+      "text": "Ligne ouverte seulement",
+      "back": "Open line only"
+    },
+    "One more in a row": {
+      "text": "Une de plus alignée",
+      "back": "One more lined up"
+    },
+    "One stone a turn": {
+      "text": "Une pierre par tour",
+      "back": "One stone per turn"
+    },
+    "No captures": {
+      "text": "Aucune capture",
+      "back": "No captures"
+    },
+    "Lost": {
+      "text": "Perdue",
+      "back": "Lost game"
+    },
+    "Drawn": {
+      "text": "Nulle",
+      "back": "Drawn game"
+    },
+    "Won, lost or drawn": {
+      "text": "Gagnée, perdue ou nulle",
+      "back": "Won, lost or drawn game"
+    },
+    "Played well": {
+      "text": "Bien jouée",
+      "back": "Well-played game"
+    },
+    "Played badly": {
+      "text": "Mal jouée",
+      "back": "Poorly played game"
+    },
+    "Black won": {
+      "text": "Victoire des noirs",
+      "back": "Victory for black"
+    },
+    "White won": {
+      "text": "Victoire des blancs",
+      "back": "Victory for white"
+    },
+    "Unfinished": {
+      "text": "Inachevée",
+      "back": "Unfinished game"
+    },
+    "For ever": {
+      "text": "Pour toujours",
+      "back": "Forever"
+    },
+    "A week": {
+      "text": "Une semaine",
+      "back": "One week"
+    },
+    "A fortnight": {
+      "text": "Deux semaines",
+      "back": "Two weeks"
+    },
+    "A month": {
+      "text": "Un mois",
+      "back": "One month"
+    },
+    "Three months": {
+      "text": "Trois mois",
+      "back": "Three months"
+    },
+    "Deep Red": {
+      "text": "Rouge profond",
+      "back": "Deep red"
+    },
+    "Vermilion": {
+      "text": "Vermillon",
+      "back": "Vermilion"
+    },
+    "Amber": {
+      "text": "Ambre",
+      "back": "Amber"
+    },
+    "Green": {
+      "text": "Vert",
+      "back": "Green"
+    },
+    "Teal": {
+      "text": "Bleu-vert",
+      "back": "Blue-green"
+    },
+    "Blue": {
+      "text": "Bleu",
+      "back": "Blue"
+    },
+    "Plum": {
+      "text": "Prune",
+      "back": "Plum"
+    },
+    "Ink Black": {
+      "text": "Noir d’encre",
+      "back": "Ink black"
+    },
+    "Shell White": {
+      "text": "Blanc coquille",
+      "back": "Shell white"
+    },
+    "French": {
+      "text": "Français",
+      "back": "French"
+    },
+    "German": {
+      "text": "Allemand",
+      "back": "German"
+    },
+    "Quick": {
+      "text": "Rapide",
+      "back": "Quick"
+    },
+    "Long": {
+      "text": "Long",
+      "back": "Long",
+      "note": "The existing French size label has the same spelling."
+    },
+    "Longest": {
+      "text": "Le plus long",
+      "back": "The longest"
+    },
+    "Huge": {
+      "text": "Énorme",
+      "back": "Enormous"
+    },
+    "Eight neighbours": {
+      "text": "8 voisines",
+      "back": "8 neighbouring cells"
+    },
+    "Four neighbours": {
+      "text": "4 voisines",
+      "back": "4 neighbouring cells"
+    },
+    "Hexagons": {
+      "text": "Hexagones",
+      "back": "Hexagons"
+    },
+    "Wraparound": {
+      "text": "Bords reliés",
+      "back": "Connected edges"
+    },
+    "Rectangle": {
+      "text": "Rectangle",
+      "back": "Rectangle",
+      "note": "The geometric term has the same spelling in French."
+    },
+    "Crossword wallpaper": {
+      "text": "Fond d’écran de mots croisés",
+      "back": "Crossword wallpaper"
+    },
+    "Outline": {
+      "text": "Contour",
+      "back": "Outline"
+    },
+    "Flag": {
+      "text": "Drapeau",
+      "back": "Flag"
+    },
+    "Capital": {
+      "text": "Capitale",
+      "back": "Capital city"
+    },
+    "Wood": {
+      "text": "Bois",
+      "back": "Wood"
+    },
+    "Dark wood": {
+      "text": "Bois foncé",
+      "back": "Dark wood"
+    },
+    "Red": {
+      "text": "Rouge",
+      "back": "Red"
+    },
+    "Pink": {
+      "text": "Rose",
+      "back": "Pink"
+    },
+    "Purple": {
+      "text": "Violet",
+      "back": "Purple"
+    },
+    "Orange": {
+      "text": "Orange",
+      "back": "Orange",
+      "note": "The French colour name has the same spelling."
+    },
+    "Yellow": {
+      "text": "Jaune",
+      "back": "Yellow"
+    },
+    "Silver": {
+      "text": "Argent",
+      "back": "Silver"
+    },
+    "Paper": {
+      "text": "Papier",
+      "back": "Paper"
+    },
+    "Butter": {
+      "text": "Beurre",
+      "back": "Butter"
+    },
+    "Peach": {
+      "text": "Pêche",
+      "back": "Peach"
+    },
+    "Blush": {
+      "text": "Rose poudré",
+      "back": "Powder pink"
+    },
+    "Lavender": {
+      "text": "Lavande",
+      "back": "Lavender"
+    },
+    "Sky": {
+      "text": "Ciel",
+      "back": "Sky"
+    },
+    "Mint": {
+      "text": "Menthe",
+      "back": "Mint"
+    },
+    "Slate": {
+      "text": "Ardoise",
+      "back": "Slate"
+    },
+    "Forest": {
+      "text": "Forêt",
+      "back": "Forest"
+    },
+    "Midnight": {
+      "text": "Minuit",
+      "back": "Midnight"
+    },
+    "Ink": {
+      "text": "Encre",
+      "back": "Ink"
+    },
+    "Navy": {
+      "text": "Bleu marine",
+      "back": "Navy blue"
+    },
+    "Ocean": {
+      "text": "Océan",
+      "back": "Ocean"
+    },
+    "Brick": {
+      "text": "Brique",
+      "back": "Brick"
+    },
+    "Berry": {
+      "text": "Baie",
+      "back": "Berry"
+    },
+    "Bright": {
+      "text": "Vif",
+      "back": "Vivid"
+    },
+    "Mono": {
+      "text": "Mono",
+      "back": "Mono",
+      "note": "The French swatch uses the same shortened form of monochrome."
+    },
+    "Sun": {
+      "text": "Soleil",
+      "back": "Sun"
+    },
+    "Wood and paper": {
+      "text": "Bois et papier",
+      "back": "Wood and paper"
+    },
+    "Candy": {
+      "text": "Bonbon",
+      "back": "Candy"
+    },
+    "Sunset": {
+      "text": "Coucher de soleil",
+      "back": "Sunset"
+    },
+    "Loop": {
+      "text": "Loop",
+      "back": "Loop",
+      "note": "Retained as the puzzle’s display name, as specified in the source note."
+    },
+    "Cross Sums": {
+      "text": "Cross Sums",
+      "back": "Cross Sums",
+      "note": "Retained as the puzzle’s display name, as specified in the source note."
+    },
+    "Regions": {
+      "text": "Regions",
+      "back": "Regions",
+      "note": "Retained as the puzzle’s display name, as specified in the source note."
+    },
+    "Easy": {
+      "text": "Facile",
+      "back": "Easy"
+    },
+    "Hard": {
+      "text": "Difficile",
+      "back": "Difficult"
+    },
+    "Extra hard": {
+      "text": "Très difficile",
+      "back": "Very difficult"
+    },
+    "No limit": {
+      "text": "Sans limite",
+      "back": "Without a limit"
+    },
+    "One": {
+      "text": "Une fois",
+      "back": "Once"
+    },
+    "Tortoise": {
+      "text": "Tortue",
+      "back": "Tortoise"
+    },
+    "Fox": {
+      "text": "Renard",
+      "back": "Fox"
+    },
+    "Rabbit": {
+      "text": "Lapin",
+      "back": "Rabbit"
+    },
+    "Short": {
+      "text": "Court",
+      "back": "Short"
+    },
+    "Giant": {
+      "text": "Géant",
+      "back": "Giant"
+    },
+    "Colossus": {
+      "text": "Colosse",
+      "back": "Colossus"
+    },
+    "Beginner": {
+      "text": "Débutant",
+      "back": "Beginner"
+    },
+    "Longer": {
+      "text": "Plus long",
+      "back": "Longer"
+    },
+    "Evening": {
+      "text": "Soirée",
+      "back": "Evening"
+    },
+    "Four letters": {
+      "text": "4 lettres",
+      "back": "4 letters"
+    },
+    "Five letters": {
+      "text": "5 lettres",
+      "back": "5 letters"
+    },
+    "Six letters": {
+      "text": "6 lettres",
+      "back": "6 letters"
+    },
+    "Three letters": {
+      "text": "3 lettres",
+      "back": "3 letters"
+    },
+    "Seven letters": {
+      "text": "7 lettres",
+      "back": "7 letters"
+    },
+    "Three kana": {
+      "text": "3 kana",
+      "back": "3 kana"
+    },
+    "Four kana": {
+      "text": "4 kana",
+      "back": "4 kana"
+    },
+    "Five kana": {
+      "text": "5 kana",
+      "back": "5 kana"
+    },
+    "First": {
+      "text": "Premier",
+      "back": "First"
+    },
+    "Big": {
+      "text": "Grand",
+      "back": "Large"
+    },
+    "Bigger": {
+      "text": "Plus grand",
+      "back": "Larger"
+    },
+    "Vast": {
+      "text": "Vaste",
+      "back": "Vast"
+    },
+    "Biggest": {
+      "text": "Le plus grand",
+      "back": "The largest"
+    },
+    "Enormous": {
+      "text": "Énorme",
+      "back": "Enormous"
+    },
+    "Immense": {
+      "text": "Immense",
+      "back": "Immense",
+      "note": "The French adjective has the same spelling."
+    },
+    "Tiny": {
+      "text": "Minuscule",
+      "back": "Tiny"
+    },
+    "Six words": {
+      "text": "6 mots",
+      "back": "6 words"
+    },
+    "Draw 1": {
+      "text": "Piocher 1 carte",
+      "back": "Draw 1 card"
+    },
+    "Draw 3": {
+      "text": "Piocher 3 cartes",
+      "back": "Draw 3 cards"
+    },
+    "2 cells": {
+      "text": "2 cases",
+      "back": "2 cells"
+    },
+    "3 cells": {
+      "text": "3 cases",
+      "back": "3 cells"
+    },
+    "4 cells": {
+      "text": "4 cases",
+      "back": "4 cells"
+    },
+    "1 suit": {
+      "text": "1 couleur",
+      "back": "1 suit"
+    },
+    "2 suits": {
+      "text": "2 couleurs",
+      "back": "2 suits"
+    },
+    "4 suits": {
+      "text": "4 couleurs",
+      "back": "4 suits"
+    },
+    "Castle": {
+      "text": "Château",
+      "back": "Castle"
+    },
+    "Turtle": {
+      "text": "Tortue",
+      "back": "Turtle"
+    },
+    "Wall": {
+      "text": "Muraille",
+      "back": "Rampart"
+    },
+    "Palace": {
+      "text": "Palais",
+      "back": "Palace"
+    },
+    "Short pipe": {
+      "text": "Tuyau court",
+      "back": "Short pipe"
+    },
+    "Pipe": {
+      "text": "Tuyau",
+      "back": "Pipe"
+    },
+    "Long pipe": {
+      "text": "Tuyau long",
+      "back": "Long pipe"
+    },
+    "Vaster": {
+      "text": "Plus vaste",
+      "back": "Vaster"
+    },
+    "Longest pipe": {
+      "text": "Tuyau le plus long",
+      "back": "Longest pipe"
+    },
+    "Small": {
+      "text": "Petit",
+      "back": "Small"
+    },
+    "Large": {
+      "text": "Grand",
+      "back": "Large"
+    },
+    "Colossal tall": {
+      "text": "Haut colossal",
+      "back": "Tall and colossal"
+    },
+    "Little": {
+      "text": "Petit format",
+      "back": "Small format"
+    },
+    "Middle": {
+      "text": "Format moyen",
+      "back": "Medium format"
+    },
+    "Unrated": {
+      "text": "Sans cote",
+      "back": "Without a rating"
+    },
+    "Provisional": {
+      "text": "Provisoire",
+      "back": "Provisional"
+    },
+    "Established": {
+      "text": "Établie",
+      "back": "Established"
+    },
+    "Against people": {
+      "text": "Contre des personnes",
+      "back": "Against people"
+    },
+    "Against bots": {
+      "text": "Contre des robots",
+      "back": "Against robots"
+    },
+    "Overall": {
+      "text": "Cote générale",
+      "back": "Overall rating"
+    },
+    "East": {
+      "text": "Est",
+      "back": "East"
+    },
+    "South": {
+      "text": "Sud",
+      "back": "South"
+    },
+    "West": {
+      "text": "Ouest",
+      "back": "West"
+    },
+    "North": {
+      "text": "Nord",
+      "back": "North"
+    },
+    "Japanese": {
+      "text": "Japonais",
+      "back": "Japanese"
+    },
+    "English": {
+      "text": "Anglais",
+      "back": "English"
+    },
+    "Spanish": {
+      "text": "Espagnol",
+      "back": "Spanish"
+    },
+    "Korean": {
+      "text": "Coréen",
+      "back": "Korean"
+    },
+    "Chinese (Simplified)": {
+      "text": "Chinois simplifié",
+      "back": "Simplified Chinese"
+    },
+    "Chinese (Traditional)": {
+      "text": "Chinois traditionnel",
+      "back": "Traditional Chinese"
+    },
+    "Japanese kana": {
+      "text": "Kana japonais",
+      "back": "Japanese kana"
+    },
+    "Tiles": {
+      "text": "Tuiles",
+      "back": "Tiles"
+    }
+  }
+}

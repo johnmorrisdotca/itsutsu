@@ -134,7 +134,7 @@
     "xp.level.youLink": { "text": "第{level}级，{name} →", "back": "level {level}, {name} →", "review": { "by": "agent", "on": "2026-12-15" } },
     "xp.level.nobody": { "text": "还没有人站在第{level}级。", "back": "Nobody is standing on level {level} yet.", "review": { "by": "agent", "on": "2026-12-15" } },
     "xp.level.nobodyNarrowed": { "text": "{who}都还没有站在第{level}级。", "back": "None of {who} is standing on level {level} yet.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "xp.level.more": { "text": "其中的前{count}位，等级高的在前。{leaderboard}列出所有人的排名。", "back": "The first {count} of them, highest first. The {leaderboard} ranks everybody.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "xp.level.more": { "text": "这里只列出前{count}位，经验值高的在前。所有人的名次都可以在{leaderboard}上查看。", "back": "Only the first {count} people are listed here, with higher experience points first. Everyone's position can be viewed on {leaderboard}.", "review": { "by": "agent", "on": "2026-12-15" } },
     "xp.level.inviteGuest": { "text": "{join}，成为第一个站在这里的人。", "back": "{join} and be the first to stand here.", "review": { "by": "agent", "on": "2026-12-15" } },
     "xp.level.inviteMember": { "text": "{play}，成为第一个站在这里的人。", "back": "{play} and be the first to stand here.", "review": { "by": "agent", "on": "2026-12-15" } },
     "xp.promotions.title": { "text": "最近升级", "back": "Recent level-ups", "review": { "by": "agent", "on": "2026-12-15" } },

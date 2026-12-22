@@ -187,8 +187,8 @@ export const PARTY_TABLE_WORDS_JA_GAMES = {
     ],
     more: [
       [
-        "軍人将棋と陸戦棋ミニは、盤に、司令部と安全地帯が示され、キャプチャー・フラッグは、湖に色が付きます。引き分けの申し込みはありません。ゲームは、旗、動かせる駒のない側、投了で終わります。",
-        "Gunjin Shogi and Luzhanqi Mini mark their headquarters and camps on the board, and Capture Flag shades its lakes. There is no draw offer: a game ends with a flag, a side with no move, or a resignation.",
+        "軍人将棋と陸戦棋ミニでは盤に司令部と安全地帯が示され、キャプチャー・フラッグでは湖に色が付きます。旗で勝負が決まったとき、片方に動かせる駒がなくなったとき、片方が投了したとき、または双方が引き分けに同意したときに、ゲームは終わります。",
+        "In Gunjin Shogi and Luzhanqi Mini, headquarters and safe zones are shown on the board, while in Capture Flag, the lakes are coloured. The game ends when the flag decides the result, one side has no piece it can move, one side resigns, or both sides agree to a draw.",
       ],
       [
         "コンピュータはいません。パッケージに入っていないので、どちらの席も人です。パッケージの5つ目のゲーム、隠し挟み将棋は、ここにはありません。",

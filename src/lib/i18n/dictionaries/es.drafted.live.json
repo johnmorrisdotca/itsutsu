@@ -226,7 +226,7 @@
     "live.sitAsPickOther": { "text": "{who}: toque para elegir a otra persona", "back": "{who} — tap to pick somebody else", "review": { "by": "agent", "on": "2026-12-15" } },
     "live.sitAsEmpty": { "text": "Vacío", "back": "Empty", "review": { "by": "agent", "on": "2026-12-15" } },
     "live.sitAsTakeBack": { "text": "Toque para quitar esta palabra", "back": "Tap to take this word back out", "review": { "by": "agent", "on": "2026-12-15" } },
-    "live.sitAsPrefix": { "text": "Toque una letra para empezar {ordinal} palabra.", "back": "Tap a letter to start the {ordinal} word.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "live.sitAsPrefix": { "text": "Toque una letra para empezar {ordinal} palabra.", "back": "Touch a letter to begin {ordinal} word.", "review": { "by": "agent", "on": "2026-12-15" } },
     "live.sitAsStarting": { "text": "Empieza por “{prefix}”", "back": "Starting with \"{prefix}\"", "review": { "by": "agent", "on": "2026-12-15" } },
     "live.sitAsNothing": { "text": "Ninguna palabra empieza así. Empiece la palabra de nuevo.", "back": "Nothing starts that way. Start the word over.", "review": { "by": "agent", "on": "2026-12-15" } },
     "live.sitAsBack": { "text": "Borrar una letra", "back": "Back a letter", "review": { "by": "agent", "on": "2026-12-15" } },

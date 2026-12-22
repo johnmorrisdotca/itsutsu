@@ -294,8 +294,8 @@ export const PARTY_COPY_JA_GAMES = {
       "Match the colour or the number. Use skip and reverse, make the next person draw, and say \"Hitotsu!\" when you are down to one card.",
     ],
     origin: [
-      "クレイジーエイトから生まれた、色札を出し切る仲間の、このサイト独自のゲームです。4色に数字札とアクション札があるこの種のゲームは、1971年にアメリカで初めて発売され、以来、所有者の商標である名前で売られてきました。遊び方は誰のものでもありません。名前はこのサイトのもので、日本語で「1」を意味する「一つ」は、最後の1枚になったときに言う言葉です。札の絵柄もこのサイト独自で、色ごとに五行のうちの1つ、火・土・木・水が付いています。",
-      "Our own game in the family of colour-card shedding games that grew out of Crazy Eights. A deck of four colours with numbers and action cards was first published in the United States in 1971 and has been sold ever since under a name that is its owner's trademark. The way of playing belongs to nobody. The name is this site's own, 一つ, meaning \"one\" in Japanese, the word called when a player is down to their last card, and so is the deck's design, with each colour marked by one of the five elements: fire, earth, wood and water.",
+      "クレイジーエイトから生まれた、色札を出し切る仲間の、このサイト独自のゲームです。4色に数字札とアクション札があるこの種のゲームは、1971年にアメリカで初めて発売され、以来、所有者の商標である名前で売られてきました。遊び方は誰のものでもありません。名前はこのサイトのもので、日本語で「1」を意味する「一つ」は、最後の1枚になったときに言う言葉です。札の絵柄もこのサイト独自で、色ごとに火・土・木・水のどれかの印が付いています。",
+      "This site’s own game in the family of games about playing out coloured cards, which grew out of Crazy Eights. This kind of game, with number cards and action cards in four colours, was first released in the United States in 1971 and has been sold ever since under a name that is its owner’s trademark. The way of playing belongs to nobody. The name is this site’s own, and 一つ, meaning ‘one’ in Japanese, is the word said when you are down to your last card. The card designs are also this site’s own, and each colour has a mark for one of fire, earth, wood and water.",
     ],
     rules: [
       [

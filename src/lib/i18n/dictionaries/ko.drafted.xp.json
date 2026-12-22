@@ -134,7 +134,7 @@
     "xp.level.youLink": { "text": "레벨 {level}, {name} →", "back": "level {level}, {name} →", "review": { "by": "agent", "on": "2026-12-15" } },
     "xp.level.nobody": { "text": "아직 레벨 {level}에 서 있는 사람이 없어요.", "back": "Nobody is standing on level {level} yet.", "review": { "by": "agent", "on": "2026-12-15" } },
     "xp.level.nobodyNarrowed": { "text": "{who} 중 아직 레벨 {level}에 서 있는 사람이 없어요.", "back": "None of {who} is standing on level {level} yet.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "xp.level.more": { "text": "그중 처음 {count}명이 높은 순으로 나와요. 모두의 순위는 {leaderboard}에서 볼 수 있어요.", "back": "The first {count} of them, highest first. The {leaderboard} ranks everybody.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "xp.level.more": { "text": "그중 처음 {count}명이 높은 순으로 나와요. {leaderboard}에는 모두의 순위가 올라 있어요.", "back": "The first {count} of them are shown in order from highest down. Everyone’s rank is posted on {leaderboard}.", "review": { "by": "agent", "on": "2026-12-15" } },
     "xp.level.inviteGuest": { "text": "{join}, 그리고 가장 먼저 여기에 서 보세요.", "back": "{join} and be the first to stand here.", "review": { "by": "agent", "on": "2026-12-15" } },
     "xp.level.inviteMember": { "text": "{play}, 그리고 가장 먼저 여기에 서 보세요.", "back": "{play} and be the first to stand here.", "review": { "by": "agent", "on": "2026-12-15" } },
     "xp.promotions.title": { "text": "최근 레벨 업", "back": "Recent level-ups", "review": { "by": "agent", "on": "2026-12-15" } },

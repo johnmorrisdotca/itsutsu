@@ -134,7 +134,7 @@
     "xp.level.youLink": { "text": "nivel {level}, {name} →", "back": "level {level}, {name} →", "review": { "by": "agent", "on": "2026-12-15" } },
     "xp.level.nobody": { "text": "Todavía nadie está en el nivel {level}.", "back": "Nobody is standing on level {level} yet.", "review": { "by": "agent", "on": "2026-12-15" } },
     "xp.level.nobodyNarrowed": { "text": "Nadie entre {who} está todavía en el nivel {level}.", "back": "None of {who} is standing on level {level} yet.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "xp.level.more": { "text": "Los primeros {count} de ellos, de mayor a menor. Para ver a todos, consulte {leaderboard}.", "back": "The first {count} of them, highest first. To see everybody, consult {leaderboard}.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "xp.level.more": { "text": "La lista se limita a {count}, de mayor a menor. Todos tienen un puesto en {leaderboard}.", "back": "The list is limited to {count}, from highest to lowest. Everyone has a place on {leaderboard}.", "review": { "by": "agent", "on": "2026-12-15" } },
     "xp.level.inviteGuest": { "text": "{join} y sea la primera persona en llegar aquí.", "back": "{join} and be the first to stand here.", "review": { "by": "agent", "on": "2026-12-15" } },
     "xp.level.inviteMember": { "text": "{play} y sea la primera persona en llegar aquí.", "back": "{play} and be the first to stand here.", "review": { "by": "agent", "on": "2026-12-15" } },
     "xp.promotions.title": { "text": "Subidas de nivel recientes", "back": "Recent level-ups", "review": { "by": "agent", "on": "2026-12-15" } },

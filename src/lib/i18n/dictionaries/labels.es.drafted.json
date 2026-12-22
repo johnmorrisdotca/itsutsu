@@ -1,0 +1,1318 @@
+{
+  "labels": {
+    "Story": {
+      "text": "Historia",
+      "back": "History"
+    },
+    "Start": {
+      "text": "Inicio",
+      "back": "Beginning"
+    },
+    "Playing": {
+      "text": "Jugar",
+      "back": "To play"
+    },
+    "Games": {
+      "text": "Juegos",
+      "back": "Games"
+    },
+    "Origins": {
+      "text": "Orígenes",
+      "back": "Origins"
+    },
+    "Japan": {
+      "text": "Japón",
+      "back": "Japan"
+    },
+    "Numbers": {
+      "text": "Números",
+      "back": "Numbers"
+    },
+    "Bots": {
+      "text": "Bots",
+      "back": "Bots",
+      "note": "Established term in the site's Spanish interface."
+    },
+    "Record": {
+      "text": "Historial",
+      "back": "History"
+    },
+    "XP": {
+      "text": "XP",
+      "back": "XP",
+      "note": "The site uses this abbreviation for experience points in Spanish."
+    },
+    "Profile": {
+      "text": "Perfil",
+      "back": "Profile"
+    },
+    "Words": {
+      "text": "Palabras",
+      "back": "Words"
+    },
+    "Settings": {
+      "text": "Configuración",
+      "back": "Settings"
+    },
+    "People": {
+      "text": "Personas",
+      "back": "People"
+    },
+    "Members": {
+      "text": "Miembros",
+      "back": "Members"
+    },
+    "Buddies": {
+      "text": "Amigos",
+      "back": "Friends"
+    },
+    "Ladder": {
+      "text": "Clasificación",
+      "back": "Ranking"
+    },
+    "Champs": {
+      "text": "Campeones",
+      "back": "Champions"
+    },
+    "Honors": {
+      "text": "Homenajes",
+      "back": "Tributes"
+    },
+    "Three in a row": {
+      "text": "Tres en línea",
+      "back": "Three in a line"
+    },
+    "Four in a row": {
+      "text": "Cuatro en línea",
+      "back": "Four in a line"
+    },
+    "Five in a row": {
+      "text": "Cinco en línea",
+      "back": "Five in a line"
+    },
+    "Six in a row": {
+      "text": "Seis en línea",
+      "back": "Six in a line"
+    },
+    "Flips": {
+      "text": "Volteos",
+      "back": "Flips"
+    },
+    "Puzzles": {
+      "text": "Puzles",
+      "back": "Puzzles"
+    },
+    "Party games": {
+      "text": "Juegos de grupo",
+      "back": "Group games"
+    },
+    "Casual games": {
+      "text": "Juegos casuales",
+      "back": "Casual games"
+    },
+    "Gem puzzles": {
+      "text": "Puzles de gemas",
+      "back": "Gem puzzles"
+    },
+    "You won": {
+      "text": "Usted ganó",
+      "back": "You won (formal)"
+    },
+    "You lost": {
+      "text": "Usted perdió",
+      "back": "You lost (formal)"
+    },
+    "Draw": {
+      "text": "Empate",
+      "back": "Tie"
+    },
+    "From your history": {
+      "text": "De su historial",
+      "back": "From your history (formal)"
+    },
+    "Online table": {
+      "text": "Mesa en línea",
+      "back": "Online table"
+    },
+    "The open seat": {
+      "text": "El lugar libre",
+      "back": "The vacant spot"
+    },
+    "Everyone": {
+      "text": "Todos",
+      "back": "All"
+    },
+    "Square": {
+      "text": "Cuadrado",
+      "back": "Square"
+    },
+    "Hex": {
+      "text": "Hexagonal",
+      "back": "Hexagonal"
+    },
+    "Triangle": {
+      "text": "Triángulo",
+      "back": "Triangle"
+    },
+    "Circle": {
+      "text": "Círculo",
+      "back": "Circle"
+    },
+    "Heart": {
+      "text": "Corazón",
+      "back": "Heart"
+    },
+    "Leaf": {
+      "text": "Hoja",
+      "back": "Leaf"
+    },
+    "Star": {
+      "text": "Estrella",
+      "back": "Star"
+    },
+    "Ring": {
+      "text": "Anillo",
+      "back": "Ring"
+    },
+    "Diamond": {
+      "text": "Rombo",
+      "back": "Rhombus"
+    },
+    "Cross": {
+      "text": "Cruz",
+      "back": "Cross"
+    },
+    "Moon": {
+      "text": "Luna",
+      "back": "Moon"
+    },
+    "Hexagon": {
+      "text": "Hexágono",
+      "back": "Hexagon"
+    },
+    "Pyramid": {
+      "text": "Pirámide",
+      "back": "Pyramid"
+    },
+    "In and out": {
+      "text": "Entrar y salir",
+      "back": "Enter and leave"
+    },
+    "Find the goal": {
+      "text": "Hallar la meta",
+      "back": "Find the goal"
+    },
+    "Out from the middle": {
+      "text": "Salir desde el centro",
+      "back": "Exit starting from the center"
+    },
+    "Keys": {
+      "text": "Llaves",
+      "back": "Keys"
+    },
+    "Cube": {
+      "text": "Cubo",
+      "back": "Cube"
+    },
+    "Sphere": {
+      "text": "Esfera",
+      "back": "Sphere"
+    },
+    "Octahedron": {
+      "text": "Octaedro",
+      "back": "Octahedron"
+    },
+    "Icosahedron": {
+      "text": "Icosaedro",
+      "back": "Icosahedron"
+    },
+    "Tetrahedron": {
+      "text": "Tetraedro",
+      "back": "Tetrahedron"
+    },
+    "Triangular prism": {
+      "text": "Prisma triangular",
+      "back": "Triangular prism"
+    },
+    "Trapezohedron": {
+      "text": "Trapezoedro",
+      "back": "Trapezohedron"
+    },
+    "Dodecahedron": {
+      "text": "Dodecaedro",
+      "back": "Dodecahedron"
+    },
+    "Rhombic dodecahedron": {
+      "text": "Dodecaedro rómbico",
+      "back": "Rhombic dodecahedron"
+    },
+    "Bipyramid": {
+      "text": "Bipirámide",
+      "back": "Bipyramid"
+    },
+    "Icositetrahedron": {
+      "text": "Icositetraedro",
+      "back": "Icositetrahedron"
+    },
+    "Triacontahedron": {
+      "text": "Triacontaedro",
+      "back": "Triacontahedron"
+    },
+    "Box": {
+      "text": "Caja",
+      "back": "Box"
+    },
+    "Torus": {
+      "text": "Toro",
+      "back": "Torus"
+    },
+    "Over the surface": {
+      "text": "Por la superficie",
+      "back": "Across the surface"
+    },
+    "Tall": {
+      "text": "Alto",
+      "back": "Tall"
+    },
+    "Colossal": {
+      "text": "Colosal",
+      "back": "Colossal"
+    },
+    "3D": {
+      "text": "3D",
+      "back": "3D",
+      "note": "Standard notation for three dimensions."
+    },
+    "Walls": {
+      "text": "Muros",
+      "back": "Walls"
+    },
+    "Waypoints": {
+      "text": "Puntos de paso",
+      "back": "Pass-through points"
+    },
+    "Wrap": {
+      "text": "Envolvente",
+      "back": "Wraparound"
+    },
+    "Portals": {
+      "text": "Portales",
+      "back": "Portals"
+    },
+    "Explosions": {
+      "text": "Explosiones",
+      "back": "Explosions"
+    },
+    "Stroke limit": {
+      "text": "Límite de trazos",
+      "back": "Stroke limit"
+    },
+    "Few lines": {
+      "text": "Pocas líneas",
+      "back": "Few lines"
+    },
+    "Block's test": {
+      "text": "Prueba del bloque",
+      "back": "Test of the block"
+    },
+    "Winnable deals": {
+      "text": "Repartos ganables",
+      "back": "Deals that can be won"
+    },
+    "Any deal": {
+      "text": "Cualquier reparto",
+      "back": "Any deal"
+    },
+    "No score": {
+      "text": "Sin puntuación",
+      "back": "Without scoring"
+    },
+    "Standard": {
+      "text": "Estándar",
+      "back": "Standard"
+    },
+    "Drains": {
+      "text": "Desagües",
+      "back": "Drains"
+    },
+    "Network": {
+      "text": "Red",
+      "back": "Network"
+    },
+    "Inlet to outlet": {
+      "text": "De entrada a salida",
+      "back": "From inlet to outlet"
+    },
+    "Single pieces": {
+      "text": "Piezas sueltas",
+      "back": "Separate pieces"
+    },
+    "Big pieces": {
+      "text": "Piezas grandes",
+      "back": "Large pieces"
+    },
+    "Block turns": {
+      "text": "Bloques que giran",
+      "back": "Blocks that rotate"
+    },
+    "Pumps": {
+      "text": "Bombas",
+      "back": "Pumps"
+    },
+    "Locked pieces": {
+      "text": "Piezas bloqueadas",
+      "back": "Locked pieces"
+    },
+    "Edges join": {
+      "text": "Bordes unidos",
+      "back": "Joined edges"
+    },
+    "Levels": {
+      "text": "Niveles",
+      "back": "Levels"
+    },
+    "Make a board": {
+      "text": "Crear tablero",
+      "back": "Create a board"
+    },
+    "Classic": {
+      "text": "Clásico",
+      "back": "Classic"
+    },
+    "Clockwise": {
+      "text": "Horario",
+      "back": "Clockwise"
+    },
+    "Anticlockwise": {
+      "text": "Antihorario",
+      "back": "Counterclockwise"
+    },
+    "Everyday": {
+      "text": "Cotidiano",
+      "back": "Everyday"
+    },
+    "Pop culture": {
+      "text": "Cultura pop",
+      "back": "Pop culture"
+    },
+    "Learning": {
+      "text": "Aprender",
+      "back": "To learn"
+    },
+    "Famous": {
+      "text": "Famosas",
+      "back": "Famous (games)"
+    },
+    "Dice": {
+      "text": "Dados",
+      "back": "Dice"
+    },
+    "No clock": {
+      "text": "Sin reloj",
+      "back": "Without a clock"
+    },
+    "Blitz": {
+      "text": "Blitz",
+      "back": "Blitz",
+      "note": "Established name for this time control in Spanish."
+    },
+    "Rapid": {
+      "text": "Rápido",
+      "back": "Fast"
+    },
+    "Classical": {
+      "text": "Clásico",
+      "back": "Classic"
+    },
+    "Discs on the board": {
+      "text": "Fichas en el tablero",
+      "back": "Discs on the board"
+    },
+    "Pieces home": {
+      "text": "Piezas en la meta",
+      "back": "Pieces at the finish"
+    },
+    "Score": {
+      "text": "Puntuación",
+      "back": "Score"
+    },
+    "Pieces left": {
+      "text": "Piezas restantes",
+      "back": "Remaining pieces"
+    },
+    "Even": {
+      "text": "Igualada",
+      "back": "Even (position)"
+    },
+    "Already decided": {
+      "text": "Ya está decidida",
+      "back": "Already decided (game)"
+    },
+    "Won": {
+      "text": "Ganada",
+      "back": "Won (game)"
+    },
+    "You can force a win": {
+      "text": "Puede forzar la victoria",
+      "back": "You can force victory (formal)"
+    },
+    "You have the initiative": {
+      "text": "Tiene la iniciativa",
+      "back": "You have the initiative (formal)"
+    },
+    "You must answer this": {
+      "text": "Debe responder a esto",
+      "back": "You must respond to this (formal)"
+    },
+    "One move from losing": {
+      "text": "A una jugada de perder",
+      "back": "One move away from losing"
+    },
+    "This is lost": {
+      "text": "Esto está perdido",
+      "back": "This is lost"
+    },
+    "Losing move": {
+      "text": "Jugada perdedora",
+      "back": "Losing move"
+    },
+    "Five": {
+      "text": "Cinco",
+      "back": "Five"
+    },
+    "Open four": {
+      "text": "Cuatro abierto",
+      "back": "Open four"
+    },
+    "Double threat": {
+      "text": "Amenaza doble",
+      "back": "Double threat"
+    },
+    "Four": {
+      "text": "Cuatro",
+      "back": "Four"
+    },
+    "Open three": {
+      "text": "Tres abierto",
+      "back": "Open three"
+    },
+    "Completes five": {
+      "text": "Completa un cinco",
+      "back": "Completes a five"
+    },
+    "Must block": {
+      "text": "Hay que bloquear",
+      "back": "Blocking is necessary"
+    },
+    "Makes an open four": {
+      "text": "Forma un cuatro abierto",
+      "back": "Forms an open four"
+    },
+    "Stops an open four": {
+      "text": "Bloquea un cuatro abierto",
+      "back": "Blocks an open four"
+    },
+    "Two threats at once": {
+      "text": "Dos amenazas a la vez",
+      "back": "Two threats at the same time"
+    },
+    "Breaks the double threat": {
+      "text": "Neutraliza la amenaza doble",
+      "back": "Neutralizes the double threat"
+    },
+    "Forcing four": {
+      "text": "Cuatro que obliga",
+      "back": "Four that forces a reply"
+    },
+    "Builds an open three": {
+      "text": "Forma un tres abierto",
+      "back": "Forms an open three"
+    },
+    "Blocks the three": {
+      "text": "Bloquea el tres",
+      "back": "Blocks the three"
+    },
+    "Best shape": {
+      "text": "Mejor forma",
+      "back": "Best shape"
+    },
+    "Opening point": {
+      "text": "Punto de apertura",
+      "back": "Opening point"
+    },
+    "Families": {
+      "text": "Familias",
+      "back": "Families"
+    },
+    "Cards": {
+      "text": "Tarjetas",
+      "back": "Cards"
+    },
+    "List": {
+      "text": "Lista",
+      "back": "List"
+    },
+    "Drops": {
+      "text": "Caídas",
+      "back": "Drops"
+    },
+    "Turn and take": {
+      "text": "Volteos y capturas",
+      "back": "Flips and captures"
+    },
+    "Strange boards": {
+      "text": "Tableros raros",
+      "back": "Unusual boards"
+    },
+    "Checkers": {
+      "text": "Damas",
+      "back": "Draughts"
+    },
+    "Territory and races": {
+      "text": "Territorio y carreras",
+      "back": "Territory and races"
+    },
+    "Small boards": {
+      "text": "Tableros pequeños",
+      "back": "Small boards"
+    },
+    "Logic puzzles": {
+      "text": "Puzles de lógica",
+      "back": "Logic puzzles"
+    },
+    "Pencil puzzles": {
+      "text": "Puzles de lápiz",
+      "back": "Pencil puzzles"
+    },
+    "Table cards": {
+      "text": "Cartas de mesa",
+      "back": "Table card games"
+    },
+    "Tables": {
+      "text": "Juegos de tablas",
+      "back": "Games of the tables family"
+    },
+    "Word games": {
+      "text": "Juegos de palabras",
+      "back": "Word games"
+    },
+    "Black": {
+      "text": "Negro",
+      "back": "Black"
+    },
+    "White": {
+      "text": "Blanco",
+      "back": "White"
+    },
+    "Black opens": {
+      "text": "Abren las negras",
+      "back": "Black opens"
+    },
+    "White opens": {
+      "text": "Abren las blancas",
+      "back": "White opens"
+    },
+    "Random": {
+      "text": "Al azar",
+      "back": "At random"
+    },
+    "Open board": {
+      "text": "Tablero abierto",
+      "back": "Open board"
+    },
+    "Star blocks": {
+      "text": "Puntos estrella tapados",
+      "back": "Covered star points"
+    },
+    "Three": {
+      "text": "Tres",
+      "back": "Three"
+    },
+    "Six": {
+      "text": "Seis",
+      "back": "Six"
+    },
+    "Seven": {
+      "text": "Siete",
+      "back": "Seven"
+    },
+    "Eight": {
+      "text": "Ocho",
+      "back": "Eight"
+    },
+    "Ten": {
+      "text": "Diez",
+      "back": "Ten"
+    },
+    "Eleven": {
+      "text": "Once",
+      "back": "Eleven"
+    },
+    "Twelve": {
+      "text": "Doce",
+      "back": "Twelve"
+    },
+    "Sixteen": {
+      "text": "Dieciséis",
+      "back": "Sixteen"
+    },
+    "Seventeen": {
+      "text": "Diecisiete",
+      "back": "Seventeen"
+    },
+    "Mini": {
+      "text": "Mini",
+      "back": "Mini",
+      "note": "The short size label is also standard in Spanish."
+    },
+    "Medium": {
+      "text": "Mediano",
+      "back": "Medium-sized"
+    },
+    "Go board": {
+      "text": "Tablero de Go",
+      "back": "Go board"
+    },
+    "Play it out": {
+      "text": "Hasta el final",
+      "back": "Until the end"
+    },
+    "Half the board": {
+      "text": "Medio tablero",
+      "back": "Half a board"
+    },
+    "Three quarters": {
+      "text": "Tres cuartos",
+      "back": "Three quarters"
+    },
+    "Head start": {
+      "text": "Ventaja inicial",
+      "back": "Initial advantage"
+    },
+    "Handicap stones": {
+      "text": "Piedras de hándicap",
+      "back": "Handicap stones"
+    },
+    "Corners": {
+      "text": "Esquinas",
+      "back": "Corners"
+    },
+    "Men off": {
+      "text": "Peones retirados",
+      "back": "Removed pawns"
+    },
+    "Free": {
+      "text": "Libre",
+      "back": "Unrestricted"
+    },
+    "double three": {
+      "text": "doble tres",
+      "back": "double three"
+    },
+    "double four": {
+      "text": "doble cuatro",
+      "back": "double four"
+    },
+    "overline": {
+      "text": "línea larga",
+      "back": "long line"
+    },
+    "No double three": {
+      "text": "Sin doble tres",
+      "back": "Without double three"
+    },
+    "No double four": {
+      "text": "Sin doble cuatro",
+      "back": "Without double four"
+    },
+    "No overline": {
+      "text": "Sin línea larga",
+      "back": "Without long lines"
+    },
+    "Exactly five": {
+      "text": "Cinco exactas",
+      "back": "Exactly five (stones)"
+    },
+    "Open line only": {
+      "text": "Solo línea abierta",
+      "back": "Only an open line"
+    },
+    "One more in a row": {
+      "text": "Una más en línea",
+      "back": "One more in a line"
+    },
+    "One stone a turn": {
+      "text": "Una piedra por turno",
+      "back": "One stone per turn"
+    },
+    "No captures": {
+      "text": "Sin capturas",
+      "back": "Without captures"
+    },
+    "Lost": {
+      "text": "Perdida",
+      "back": "Lost (game)"
+    },
+    "Drawn": {
+      "text": "Empatada",
+      "back": "Tied (game)"
+    },
+    "Won, lost or drawn": {
+      "text": "Ganadas, perdidas o empatadas",
+      "back": "Won, lost or tied (games)"
+    },
+    "Played well": {
+      "text": "Jugué bien",
+      "back": "I played well"
+    },
+    "Played badly": {
+      "text": "Jugué mal",
+      "back": "I played badly"
+    },
+    "Black won": {
+      "text": "Ganaron las negras",
+      "back": "Black won"
+    },
+    "White won": {
+      "text": "Ganaron las blancas",
+      "back": "White won"
+    },
+    "Unfinished": {
+      "text": "Sin terminar",
+      "back": "Unfinished"
+    },
+    "For ever": {
+      "text": "Para siempre",
+      "back": "Forever"
+    },
+    "A week": {
+      "text": "Una semana",
+      "back": "One week"
+    },
+    "A fortnight": {
+      "text": "Dos semanas",
+      "back": "Two weeks"
+    },
+    "A month": {
+      "text": "Un mes",
+      "back": "One month"
+    },
+    "Three months": {
+      "text": "Tres meses",
+      "back": "Three months"
+    },
+    "Deep Red": {
+      "text": "Rojo intenso",
+      "back": "Deep red"
+    },
+    "Vermilion": {
+      "text": "Bermellón",
+      "back": "Vermilion"
+    },
+    "Amber": {
+      "text": "Ámbar",
+      "back": "Amber"
+    },
+    "Green": {
+      "text": "Verde",
+      "back": "Green"
+    },
+    "Teal": {
+      "text": "Verde azulado",
+      "back": "Bluish green"
+    },
+    "Blue": {
+      "text": "Azul",
+      "back": "Blue"
+    },
+    "Plum": {
+      "text": "Ciruela",
+      "back": "Plum"
+    },
+    "Ink Black": {
+      "text": "Negro tinta",
+      "back": "Ink black"
+    },
+    "Shell White": {
+      "text": "Blanco concha",
+      "back": "Shell white"
+    },
+    "French": {
+      "text": "Francés",
+      "back": "French"
+    },
+    "German": {
+      "text": "Alemán",
+      "back": "German"
+    },
+    "Quick": {
+      "text": "Rápido",
+      "back": "Quick"
+    },
+    "Long": {
+      "text": "Largo",
+      "back": "Long"
+    },
+    "Longest": {
+      "text": "El más largo",
+      "back": "The longest"
+    },
+    "Huge": {
+      "text": "Enorme",
+      "back": "Huge"
+    },
+    "Eight neighbours": {
+      "text": "8 vecinas",
+      "back": "8 neighbors (cells)"
+    },
+    "Four neighbours": {
+      "text": "4 vecinas",
+      "back": "4 neighbors (cells)"
+    },
+    "Hexagons": {
+      "text": "Hexágonos",
+      "back": "Hexagons"
+    },
+    "Wraparound": {
+      "text": "Bordes unidos",
+      "back": "Joined edges"
+    },
+    "Rectangle": {
+      "text": "Rectángulo",
+      "back": "Rectangle"
+    },
+    "Crossword wallpaper": {
+      "text": "Fondo de crucigrama",
+      "back": "Crossword background"
+    },
+    "Outline": {
+      "text": "Silueta",
+      "back": "Silhouette"
+    },
+    "Flag": {
+      "text": "Bandera",
+      "back": "Flag"
+    },
+    "Capital": {
+      "text": "Capital",
+      "back": "Capital city",
+      "note": "The standard Spanish word for a capital city has the same spelling."
+    },
+    "Wood": {
+      "text": "Madera",
+      "back": "Wood"
+    },
+    "Dark wood": {
+      "text": "Madera oscura",
+      "back": "Dark wood"
+    },
+    "Red": {
+      "text": "Rojo",
+      "back": "Red"
+    },
+    "Pink": {
+      "text": "Rosa",
+      "back": "Pink"
+    },
+    "Purple": {
+      "text": "Morado",
+      "back": "Purple"
+    },
+    "Orange": {
+      "text": "Naranja",
+      "back": "Orange"
+    },
+    "Yellow": {
+      "text": "Amarillo",
+      "back": "Yellow"
+    },
+    "Silver": {
+      "text": "Plateado",
+      "back": "Silver-colored"
+    },
+    "Paper": {
+      "text": "Papel",
+      "back": "Paper"
+    },
+    "Butter": {
+      "text": "Mantequilla",
+      "back": "Butter"
+    },
+    "Peach": {
+      "text": "Durazno",
+      "back": "Peach"
+    },
+    "Blush": {
+      "text": "Rosa pálido",
+      "back": "Pale pink"
+    },
+    "Lavender": {
+      "text": "Lavanda",
+      "back": "Lavender"
+    },
+    "Sky": {
+      "text": "Cielo",
+      "back": "Sky"
+    },
+    "Mint": {
+      "text": "Menta",
+      "back": "Mint"
+    },
+    "Slate": {
+      "text": "Pizarra",
+      "back": "Slate"
+    },
+    "Forest": {
+      "text": "Bosque",
+      "back": "Forest"
+    },
+    "Midnight": {
+      "text": "Medianoche",
+      "back": "Midnight"
+    },
+    "Ink": {
+      "text": "Tinta",
+      "back": "Ink"
+    },
+    "Navy": {
+      "text": "Azul marino",
+      "back": "Navy blue"
+    },
+    "Ocean": {
+      "text": "Océano",
+      "back": "Ocean"
+    },
+    "Brick": {
+      "text": "Ladrillo",
+      "back": "Brick"
+    },
+    "Berry": {
+      "text": "Baya",
+      "back": "Berry"
+    },
+    "Bright": {
+      "text": "Vivo",
+      "back": "Vivid"
+    },
+    "Mono": {
+      "text": "Monocromo",
+      "back": "Monochrome"
+    },
+    "Sun": {
+      "text": "Sol",
+      "back": "Sun"
+    },
+    "Wood and paper": {
+      "text": "Madera y papel",
+      "back": "Wood and paper"
+    },
+    "Candy": {
+      "text": "Caramelo",
+      "back": "Candy"
+    },
+    "Sunset": {
+      "text": "Atardecer",
+      "back": "Sunset"
+    },
+    "Loop": {
+      "text": "Loop",
+      "back": "Loop",
+      "note": "Kept as the puzzle name following the source item's naming instruction."
+    },
+    "Cross Sums": {
+      "text": "Cross Sums",
+      "back": "Cross Sums",
+      "note": "Kept as the puzzle name following the source item's naming instruction."
+    },
+    "Regions": {
+      "text": "Regions",
+      "back": "Regions",
+      "note": "Kept as the puzzle name following the source item's naming instruction."
+    },
+    "Easy": {
+      "text": "Fácil",
+      "back": "Easy"
+    },
+    "Hard": {
+      "text": "Difícil",
+      "back": "Hard"
+    },
+    "Extra hard": {
+      "text": "Muy difícil",
+      "back": "Very hard"
+    },
+    "No limit": {
+      "text": "Sin límite",
+      "back": "Without a limit"
+    },
+    "One": {
+      "text": "Una vez",
+      "back": "Once"
+    },
+    "Tortoise": {
+      "text": "Tortuga",
+      "back": "Tortoise"
+    },
+    "Fox": {
+      "text": "Zorro",
+      "back": "Fox"
+    },
+    "Rabbit": {
+      "text": "Conejo",
+      "back": "Rabbit"
+    },
+    "Short": {
+      "text": "Corto",
+      "back": "Short"
+    },
+    "Giant": {
+      "text": "Gigante",
+      "back": "Giant"
+    },
+    "Colossus": {
+      "text": "Coloso",
+      "back": "Colossus"
+    },
+    "Beginner": {
+      "text": "Principiante",
+      "back": "Beginner"
+    },
+    "Longer": {
+      "text": "Más largo",
+      "back": "Longer"
+    },
+    "Evening": {
+      "text": "Noche",
+      "back": "Night"
+    },
+    "Four letters": {
+      "text": "4 letras",
+      "back": "4 letters"
+    },
+    "Five letters": {
+      "text": "5 letras",
+      "back": "5 letters"
+    },
+    "Six letters": {
+      "text": "6 letras",
+      "back": "6 letters"
+    },
+    "Three letters": {
+      "text": "3 letras",
+      "back": "3 letters"
+    },
+    "Seven letters": {
+      "text": "7 letras",
+      "back": "7 letters"
+    },
+    "Three kana": {
+      "text": "3 kana",
+      "back": "3 kana"
+    },
+    "Four kana": {
+      "text": "4 kana",
+      "back": "4 kana"
+    },
+    "Five kana": {
+      "text": "5 kana",
+      "back": "5 kana"
+    },
+    "First": {
+      "text": "Primero",
+      "back": "First"
+    },
+    "Big": {
+      "text": "Grande",
+      "back": "Big"
+    },
+    "Bigger": {
+      "text": "Más grande",
+      "back": "Bigger"
+    },
+    "Vast": {
+      "text": "Vasto",
+      "back": "Vast"
+    },
+    "Biggest": {
+      "text": "El más grande",
+      "back": "The biggest"
+    },
+    "Enormous": {
+      "text": "Enorme",
+      "back": "Enormous"
+    },
+    "Immense": {
+      "text": "Inmenso",
+      "back": "Immense"
+    },
+    "Tiny": {
+      "text": "Diminuto",
+      "back": "Tiny"
+    },
+    "Six words": {
+      "text": "6 palabras",
+      "back": "6 words"
+    },
+    "Draw 1": {
+      "text": "Robar 1",
+      "back": "Draw 1"
+    },
+    "Draw 3": {
+      "text": "Robar 3",
+      "back": "Draw 3"
+    },
+    "2 cells": {
+      "text": "2 casillas",
+      "back": "2 cells"
+    },
+    "3 cells": {
+      "text": "3 casillas",
+      "back": "3 cells"
+    },
+    "4 cells": {
+      "text": "4 casillas",
+      "back": "4 cells"
+    },
+    "1 suit": {
+      "text": "1 palo",
+      "back": "1 suit"
+    },
+    "2 suits": {
+      "text": "2 palos",
+      "back": "2 suits"
+    },
+    "4 suits": {
+      "text": "4 palos",
+      "back": "4 suits"
+    },
+    "Castle": {
+      "text": "Castillo",
+      "back": "Castle"
+    },
+    "Turtle": {
+      "text": "Tortuga",
+      "back": "Turtle"
+    },
+    "Wall": {
+      "text": "Muralla",
+      "back": "Rampart"
+    },
+    "Palace": {
+      "text": "Palacio",
+      "back": "Palace"
+    },
+    "Short pipe": {
+      "text": "Tubo corto",
+      "back": "Short pipe"
+    },
+    "Pipe": {
+      "text": "Tubo",
+      "back": "Pipe"
+    },
+    "Long pipe": {
+      "text": "Tubo largo",
+      "back": "Long pipe"
+    },
+    "Vaster": {
+      "text": "Más vasto",
+      "back": "Vaster"
+    },
+    "Longest pipe": {
+      "text": "El tubo más largo",
+      "back": "The longest pipe"
+    },
+    "Small": {
+      "text": "Pequeño",
+      "back": "Small"
+    },
+    "Large": {
+      "text": "Grande",
+      "back": "Large"
+    },
+    "Colossal tall": {
+      "text": "Colosal alto",
+      "back": "Colossal, tall"
+    },
+    "Little": {
+      "text": "Chico",
+      "back": "Little"
+    },
+    "Middle": {
+      "text": "Mediano",
+      "back": "Medium-sized"
+    },
+    "Unrated": {
+      "text": "Sin valoración",
+      "back": "Without a rating"
+    },
+    "Provisional": {
+      "text": "Provisional",
+      "back": "Provisional",
+      "note": "The standard Spanish rating term has the same spelling."
+    },
+    "Established": {
+      "text": "Consolidada",
+      "back": "Established (rating)"
+    },
+    "Against people": {
+      "text": "Contra personas",
+      "back": "Against people"
+    },
+    "Against bots": {
+      "text": "Contra bots",
+      "back": "Against bots"
+    },
+    "Overall": {
+      "text": "General",
+      "back": "Overall"
+    },
+    "East": {
+      "text": "Este",
+      "back": "East"
+    },
+    "South": {
+      "text": "Sur",
+      "back": "South"
+    },
+    "West": {
+      "text": "Oeste",
+      "back": "West"
+    },
+    "North": {
+      "text": "Norte",
+      "back": "North"
+    },
+    "Japanese": {
+      "text": "Japonés",
+      "back": "Japanese"
+    },
+    "English": {
+      "text": "Inglés",
+      "back": "English"
+    },
+    "Spanish": {
+      "text": "Español",
+      "back": "Spanish"
+    },
+    "Korean": {
+      "text": "Coreano",
+      "back": "Korean"
+    },
+    "Chinese (Simplified)": {
+      "text": "Chino simplificado",
+      "back": "Simplified Chinese"
+    },
+    "Chinese (Traditional)": {
+      "text": "Chino tradicional",
+      "back": "Traditional Chinese"
+    },
+    "Japanese kana": {
+      "text": "Kana japonés",
+      "back": "Japanese kana"
+    },
+    "Tiles": {
+      "text": "Fichas",
+      "back": "Tiles"
+    }
+  }
+}

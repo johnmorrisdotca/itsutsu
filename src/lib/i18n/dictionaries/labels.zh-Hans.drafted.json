@@ -1,0 +1,1309 @@
+{
+  "labels": {
+    "Story": {
+      "text": "缘起",
+      "back": "How it began"
+    },
+    "Start": {
+      "text": "入门",
+      "back": "Getting started"
+    },
+    "Playing": {
+      "text": "对局",
+      "back": "Playing a match"
+    },
+    "Games": {
+      "text": "游戏",
+      "back": "Games"
+    },
+    "Origins": {
+      "text": "源流",
+      "back": "Origins and development"
+    },
+    "Japan": {
+      "text": "日本",
+      "back": "Japan"
+    },
+    "Numbers": {
+      "text": "数据",
+      "back": "Figures"
+    },
+    "Bots": {
+      "text": "机器人",
+      "back": "Robots"
+    },
+    "Record": {
+      "text": "战绩",
+      "back": "Match record"
+    },
+    "XP": {
+      "text": "经验值",
+      "back": "Experience points"
+    },
+    "Profile": {
+      "text": "个人资料",
+      "back": "Personal details"
+    },
+    "Words": {
+      "text": "四个词",
+      "back": "Four words"
+    },
+    "Settings": {
+      "text": "设置",
+      "back": "Settings"
+    },
+    "People": {
+      "text": "玩家",
+      "back": "Players"
+    },
+    "Members": {
+      "text": "成员",
+      "back": "Members"
+    },
+    "Buddies": {
+      "text": "好友",
+      "back": "Friends"
+    },
+    "Ladder": {
+      "text": "排行榜",
+      "back": "Ranking board"
+    },
+    "Champs": {
+      "text": "冠军榜",
+      "back": "Champions board"
+    },
+    "Honors": {
+      "text": "致敬",
+      "back": "Tribute"
+    },
+    "Three in a row": {
+      "text": "三子连线",
+      "back": "Three pieces in a line"
+    },
+    "Four in a row": {
+      "text": "四子连线",
+      "back": "Four pieces in a line"
+    },
+    "Five in a row": {
+      "text": "五子连线",
+      "back": "Five pieces in a line"
+    },
+    "Six in a row": {
+      "text": "六子连线",
+      "back": "Six pieces in a line"
+    },
+    "Flips": {
+      "text": "翻子",
+      "back": "Piece flipping"
+    },
+    "Puzzles": {
+      "text": "谜题",
+      "back": "Puzzles"
+    },
+    "Party games": {
+      "text": "聚会游戏",
+      "back": "Gathering games"
+    },
+    "Casual games": {
+      "text": "休闲游戏",
+      "back": "Leisure games"
+    },
+    "Gem puzzles": {
+      "text": "宝石谜题",
+      "back": "Gem puzzles"
+    },
+    "You won": {
+      "text": "你赢了",
+      "back": "You have won"
+    },
+    "You lost": {
+      "text": "你输了",
+      "back": "You have lost"
+    },
+    "Draw": {
+      "text": "和棋",
+      "back": "Tied game"
+    },
+    "From your history": {
+      "text": "来自你的历史记录",
+      "back": "From your history records"
+    },
+    "Online table": {
+      "text": "在线牌桌",
+      "back": "Online card table"
+    },
+    "The open seat": {
+      "text": "空座",
+      "back": "Empty seat"
+    },
+    "Everyone": {
+      "text": "所有人",
+      "back": "All people"
+    },
+    "Square": {
+      "text": "方格",
+      "back": "Square cells"
+    },
+    "Hex": {
+      "text": "六角格",
+      "back": "Hexagonal cells"
+    },
+    "Triangle": {
+      "text": "三角形",
+      "back": "Triangle"
+    },
+    "Circle": {
+      "text": "圆形",
+      "back": "Circular shape"
+    },
+    "Heart": {
+      "text": "心形",
+      "back": "Heart shape"
+    },
+    "Leaf": {
+      "text": "叶形",
+      "back": "Leaf shape"
+    },
+    "Star": {
+      "text": "星形",
+      "back": "Star shape"
+    },
+    "Ring": {
+      "text": "环形",
+      "back": "Ring shape"
+    },
+    "Diamond": {
+      "text": "菱形",
+      "back": "Rhombus"
+    },
+    "Cross": {
+      "text": "十字形",
+      "back": "Cross shape"
+    },
+    "Moon": {
+      "text": "月牙形",
+      "back": "Crescent shape"
+    },
+    "Hexagon": {
+      "text": "六边形",
+      "back": "Six-sided shape"
+    },
+    "Pyramid": {
+      "text": "金字塔形",
+      "back": "Pyramid shape"
+    },
+    "In and out": {
+      "text": "进出迷宫",
+      "back": "Enter and exit the maze"
+    },
+    "Find the goal": {
+      "text": "寻找终点",
+      "back": "Look for the destination"
+    },
+    "Out from the middle": {
+      "text": "从中心出去",
+      "back": "Exit from the center"
+    },
+    "Keys": {
+      "text": "钥匙",
+      "back": "Keys"
+    },
+    "Cube": {
+      "text": "立方体",
+      "back": "Cube"
+    },
+    "Sphere": {
+      "text": "球体",
+      "back": "Spherical solid"
+    },
+    "Octahedron": {
+      "text": "八面体",
+      "back": "Eight-faced solid"
+    },
+    "Icosahedron": {
+      "text": "二十面体",
+      "back": "Twenty-faced solid"
+    },
+    "Tetrahedron": {
+      "text": "四面体",
+      "back": "Four-faced solid"
+    },
+    "Triangular prism": {
+      "text": "三棱柱",
+      "back": "Three-edged prism"
+    },
+    "Trapezohedron": {
+      "text": "偏方面体",
+      "back": "Trapezohedron"
+    },
+    "Dodecahedron": {
+      "text": "十二面体",
+      "back": "Twelve-faced solid"
+    },
+    "Rhombic dodecahedron": {
+      "text": "菱形十二面体",
+      "back": "Twelve-faced solid with rhombus faces"
+    },
+    "Bipyramid": {
+      "text": "双锥体",
+      "back": "Double pyramid"
+    },
+    "Icositetrahedron": {
+      "text": "二十四面体",
+      "back": "Twenty-four-faced solid"
+    },
+    "Triacontahedron": {
+      "text": "三十面体",
+      "back": "Thirty-faced solid"
+    },
+    "Box": {
+      "text": "长方体",
+      "back": "Rectangular solid"
+    },
+    "Torus": {
+      "text": "圆环面",
+      "back": "Circular ring surface"
+    },
+    "Over the surface": {
+      "text": "沿表面走",
+      "back": "Travel along the surface"
+    },
+    "Tall": {
+      "text": "竖长",
+      "back": "Vertically elongated"
+    },
+    "Colossal": {
+      "text": "巨大",
+      "back": "Gigantic"
+    },
+    "3D": {
+      "text": "3D",
+      "back": "Three-dimensional",
+      "note": "Keep the familiar compact notation for three dimensions."
+    },
+    "Walls": {
+      "text": "墙",
+      "back": "Walls"
+    },
+    "Waypoints": {
+      "text": "途经点",
+      "back": "Points to pass through"
+    },
+    "Wrap": {
+      "text": "边缘相连",
+      "back": "Edges connect"
+    },
+    "Portals": {
+      "text": "传送门",
+      "back": "Teleport gates"
+    },
+    "Explosions": {
+      "text": "爆炸",
+      "back": "Explosions"
+    },
+    "Stroke limit": {
+      "text": "笔数限制",
+      "back": "Limit on the number of strokes"
+    },
+    "Few lines": {
+      "text": "少量连线",
+      "back": "Only a few connecting lines"
+    },
+    "Block's test": {
+      "text": "本组测试",
+      "back": "This group's test"
+    },
+    "Winnable deals": {
+      "text": "有解牌局",
+      "back": "Deals with a solution"
+    },
+    "Any deal": {
+      "text": "随机发牌",
+      "back": "Random deal"
+    },
+    "No score": {
+      "text": "不计分",
+      "back": "No scoring"
+    },
+    "Standard": {
+      "text": "标准",
+      "back": "Standard"
+    },
+    "Drains": {
+      "text": "排水口",
+      "back": "Drain outlets"
+    },
+    "Network": {
+      "text": "管网",
+      "back": "Pipe network"
+    },
+    "Inlet to outlet": {
+      "text": "进水口到出水口",
+      "back": "From the water inlet to the water outlet"
+    },
+    "Single pieces": {
+      "text": "单格管块",
+      "back": "Single-cell pipe pieces"
+    },
+    "Big pieces": {
+      "text": "大管块",
+      "back": "Large pipe pieces"
+    },
+    "Block turns": {
+      "text": "整块旋转",
+      "back": "Rotate the whole block"
+    },
+    "Pumps": {
+      "text": "水泵",
+      "back": "Water pumps"
+    },
+    "Locked pieces": {
+      "text": "锁定管块",
+      "back": "Locked pipe pieces"
+    },
+    "Edges join": {
+      "text": "边缘相连",
+      "back": "Edges connect"
+    },
+    "Levels": {
+      "text": "关卡",
+      "back": "Stages"
+    },
+    "Make a board": {
+      "text": "生成棋盘",
+      "back": "Generate a game board"
+    },
+    "Classic": {
+      "text": "经典",
+      "back": "Classic"
+    },
+    "Clockwise": {
+      "text": "顺时针",
+      "back": "With the clock hands"
+    },
+    "Anticlockwise": {
+      "text": "逆时针",
+      "back": "Against the clock hands"
+    },
+    "Everyday": {
+      "text": "日常",
+      "back": "Everyday life"
+    },
+    "Pop culture": {
+      "text": "流行文化",
+      "back": "Popular culture"
+    },
+    "Learning": {
+      "text": "学习",
+      "back": "Learning"
+    },
+    "Famous": {
+      "text": "名局",
+      "back": "Famous games"
+    },
+    "Dice": {
+      "text": "骰子",
+      "back": "Dice"
+    },
+    "No clock": {
+      "text": "无棋钟",
+      "back": "Without a game clock"
+    },
+    "Blitz": {
+      "text": "超快棋",
+      "back": "Very fast play"
+    },
+    "Rapid": {
+      "text": "快棋",
+      "back": "Fast play"
+    },
+    "Classical": {
+      "text": "慢棋",
+      "back": "Slow play"
+    },
+    "Discs on the board": {
+      "text": "盘上棋子数",
+      "back": "Number of pieces on the board"
+    },
+    "Pieces home": {
+      "text": "已到营地",
+      "back": "Already at the camp"
+    },
+    "Score": {
+      "text": "得分",
+      "back": "Points scored"
+    },
+    "Pieces left": {
+      "text": "剩余棋子",
+      "back": "Remaining pieces"
+    },
+    "Even": {
+      "text": "均势",
+      "back": "Even position"
+    },
+    "Already decided": {
+      "text": "胜负已定",
+      "back": "The outcome is settled"
+    },
+    "Won": {
+      "text": "已胜",
+      "back": "Victory secured"
+    },
+    "You can force a win": {
+      "text": "有必胜着法",
+      "back": "A forced win is available"
+    },
+    "You have the initiative": {
+      "text": "你占主动",
+      "back": "You hold the initiative"
+    },
+    "You must answer this": {
+      "text": "必须应对",
+      "back": "Must respond"
+    },
+    "One move from losing": {
+      "text": "再一步就输",
+      "back": "One more move and you lose"
+    },
+    "This is lost": {
+      "text": "败局已定",
+      "back": "The loss is settled"
+    },
+    "Losing move": {
+      "text": "败着",
+      "back": "Move that loses"
+    },
+    "Five": {
+      "text": "五连",
+      "back": "Five in a line"
+    },
+    "Open four": {
+      "text": "活四",
+      "back": "Live four"
+    },
+    "Double threat": {
+      "text": "双重威胁",
+      "back": "Twofold threat"
+    },
+    "Four": {
+      "text": "四",
+      "back": "Four"
+    },
+    "Open three": {
+      "text": "活三",
+      "back": "Live three"
+    },
+    "Completes five": {
+      "text": "连成五子",
+      "back": "Makes a line of five pieces"
+    },
+    "Must block": {
+      "text": "必须挡住",
+      "back": "Must stop it"
+    },
+    "Makes an open four": {
+      "text": "形成活四",
+      "back": "Forms a live four"
+    },
+    "Stops an open four": {
+      "text": "挡住活四",
+      "back": "Blocks a live four"
+    },
+    "Two threats at once": {
+      "text": "一手双威胁",
+      "back": "Two threats in one move"
+    },
+    "Breaks the double threat": {
+      "text": "化解双重威胁",
+      "back": "Neutralizes the twofold threat"
+    },
+    "Forcing four": {
+      "text": "冲四",
+      "back": "Forcing four with one winning point"
+    },
+    "Builds an open three": {
+      "text": "形成活三",
+      "back": "Forms a live three"
+    },
+    "Blocks the three": {
+      "text": "挡住三连",
+      "back": "Stops the line of three"
+    },
+    "Best shape": {
+      "text": "最佳棋形",
+      "back": "Best arrangement of pieces"
+    },
+    "Opening point": {
+      "text": "开局落点",
+      "back": "Opening placement point"
+    },
+    "Families": {
+      "text": "系列",
+      "back": "Series"
+    },
+    "Cards": {
+      "text": "卡片",
+      "back": "Cards"
+    },
+    "List": {
+      "text": "列表",
+      "back": "List"
+    },
+    "Drops": {
+      "text": "下落棋",
+      "back": "Falling-piece games"
+    },
+    "Turn and take": {
+      "text": "翻子与吃子",
+      "back": "Flipping and taking pieces"
+    },
+    "Strange boards": {
+      "text": "奇特棋盘",
+      "back": "Unusual boards"
+    },
+    "Checkers": {
+      "text": "跳棋",
+      "back": "Jumping chess"
+    },
+    "Territory and races": {
+      "text": "争地与竞速",
+      "back": "Territory contests and races"
+    },
+    "Small boards": {
+      "text": "小棋盘",
+      "back": "Small game boards"
+    },
+    "Logic puzzles": {
+      "text": "逻辑谜题",
+      "back": "Logic puzzles"
+    },
+    "Pencil puzzles": {
+      "text": "纸笔谜题",
+      "back": "Paper-and-pencil puzzles"
+    },
+    "Table cards": {
+      "text": "同桌纸牌",
+      "back": "Card games played at the same table"
+    },
+    "Tables": {
+      "text": "双陆棋",
+      "back": "Backgammon"
+    },
+    "Word games": {
+      "text": "文字游戏",
+      "back": "Word games"
+    },
+    "Black": {
+      "text": "黑",
+      "back": "Black"
+    },
+    "White": {
+      "text": "白",
+      "back": "White"
+    },
+    "Black opens": {
+      "text": "黑先",
+      "back": "Black goes first"
+    },
+    "White opens": {
+      "text": "白先",
+      "back": "White goes first"
+    },
+    "Random": {
+      "text": "随机",
+      "back": "At random"
+    },
+    "Open board": {
+      "text": "无障碍棋盘",
+      "back": "Board without obstacles"
+    },
+    "Star blocks": {
+      "text": "封住星位",
+      "back": "Block the star points"
+    },
+    "Three": {
+      "text": "三路",
+      "back": "Three lines"
+    },
+    "Six": {
+      "text": "六路",
+      "back": "Six lines"
+    },
+    "Seven": {
+      "text": "七路",
+      "back": "Seven lines"
+    },
+    "Eight": {
+      "text": "八路",
+      "back": "Eight lines"
+    },
+    "Ten": {
+      "text": "十路",
+      "back": "Ten lines"
+    },
+    "Eleven": {
+      "text": "十一路",
+      "back": "Eleven lines"
+    },
+    "Twelve": {
+      "text": "十二路",
+      "back": "Twelve lines"
+    },
+    "Sixteen": {
+      "text": "十六路",
+      "back": "Sixteen lines"
+    },
+    "Seventeen": {
+      "text": "十七路",
+      "back": "Seventeen lines"
+    },
+    "Mini": {
+      "text": "迷你",
+      "back": "Mini"
+    },
+    "Medium": {
+      "text": "中等",
+      "back": "Medium grade"
+    },
+    "Go board": {
+      "text": "围棋盘",
+      "back": "Go board"
+    },
+    "Play it out": {
+      "text": "下到底",
+      "back": "Play to the end"
+    },
+    "Half the board": {
+      "text": "半盘",
+      "back": "Half the board"
+    },
+    "Three quarters": {
+      "text": "四分之三",
+      "back": "Three parts out of four"
+    },
+    "Head start": {
+      "text": "起步优势",
+      "back": "Starting advantage"
+    },
+    "Handicap stones": {
+      "text": "让子",
+      "back": "Handicap stones"
+    },
+    "Corners": {
+      "text": "角位",
+      "back": "Corner positions"
+    },
+    "Men off": {
+      "text": "减子",
+      "back": "Remove pieces"
+    },
+    "Free": {
+      "text": "自由",
+      "back": "Unrestricted"
+    },
+    "double three": {
+      "text": "双三",
+      "back": "Double three"
+    },
+    "double four": {
+      "text": "双四",
+      "back": "Double four"
+    },
+    "overline": {
+      "text": "长连",
+      "back": "Overlong line"
+    },
+    "No double three": {
+      "text": "禁双三",
+      "back": "Double threes forbidden"
+    },
+    "No double four": {
+      "text": "禁双四",
+      "back": "Double fours forbidden"
+    },
+    "No overline": {
+      "text": "禁长连",
+      "back": "Overlong lines forbidden"
+    },
+    "Exactly five": {
+      "text": "恰好五子",
+      "back": "Exactly five stones"
+    },
+    "Open line only": {
+      "text": "至少一端开放",
+      "back": "At least one end open"
+    },
+    "One more in a row": {
+      "text": "多连一子",
+      "back": "Connect one extra stone"
+    },
+    "One stone a turn": {
+      "text": "一手一子",
+      "back": "One move, one stone"
+    },
+    "No captures": {
+      "text": "不能吃子",
+      "back": "Pieces cannot be taken"
+    },
+    "Lost": {
+      "text": "负",
+      "back": "Loss"
+    },
+    "Drawn": {
+      "text": "和棋",
+      "back": "Tied game"
+    },
+    "Won, lost or drawn": {
+      "text": "胜负或和棋",
+      "back": "Win or loss, or a draw"
+    },
+    "Played well": {
+      "text": "发挥好",
+      "back": "Performed well"
+    },
+    "Played badly": {
+      "text": "发挥差",
+      "back": "Played poorly"
+    },
+    "Black won": {
+      "text": "黑方胜",
+      "back": "Victory for Black"
+    },
+    "White won": {
+      "text": "白方胜",
+      "back": "Victory for White"
+    },
+    "Unfinished": {
+      "text": "未结束",
+      "back": "Still unfinished"
+    },
+    "For ever": {
+      "text": "永久",
+      "back": "Permanently"
+    },
+    "A week": {
+      "text": "一周",
+      "back": "One week"
+    },
+    "A fortnight": {
+      "text": "两周",
+      "back": "Two weeks"
+    },
+    "A month": {
+      "text": "一个月",
+      "back": "One month"
+    },
+    "Three months": {
+      "text": "三个月",
+      "back": "Three months"
+    },
+    "Deep Red": {
+      "text": "深红",
+      "back": "Dark red"
+    },
+    "Vermilion": {
+      "text": "朱红",
+      "back": "Cinnabar red"
+    },
+    "Amber": {
+      "text": "琥珀色",
+      "back": "Amber color"
+    },
+    "Green": {
+      "text": "绿色",
+      "back": "Green color"
+    },
+    "Teal": {
+      "text": "蓝绿色",
+      "back": "Blue-green color"
+    },
+    "Blue": {
+      "text": "蓝色",
+      "back": "Blue color"
+    },
+    "Plum": {
+      "text": "梅紫",
+      "back": "Plum purple"
+    },
+    "Ink Black": {
+      "text": "墨黑",
+      "back": "Ink black"
+    },
+    "Shell White": {
+      "text": "贝壳白",
+      "back": "Seashell white"
+    },
+    "French": {
+      "text": "法语",
+      "back": "French language"
+    },
+    "German": {
+      "text": "德语",
+      "back": "German language"
+    },
+    "Quick": {
+      "text": "速解",
+      "back": "Quick solve"
+    },
+    "Long": {
+      "text": "长",
+      "back": "Long"
+    },
+    "Longest": {
+      "text": "最长",
+      "back": "Longest"
+    },
+    "Huge": {
+      "text": "特大",
+      "back": "Extra large"
+    },
+    "Eight neighbours": {
+      "text": "八邻格",
+      "back": "Eight adjoining cells"
+    },
+    "Four neighbours": {
+      "text": "四邻格",
+      "back": "Four adjoining cells"
+    },
+    "Hexagons": {
+      "text": "六角格",
+      "back": "Hexagonal cells"
+    },
+    "Wraparound": {
+      "text": "边缘相连",
+      "back": "Edges connect"
+    },
+    "Rectangle": {
+      "text": "长方形",
+      "back": "Rectangular shape"
+    },
+    "Crossword wallpaper": {
+      "text": "填字壁纸",
+      "back": "Fill-in crossword wallpaper"
+    },
+    "Outline": {
+      "text": "轮廓",
+      "back": "Contour"
+    },
+    "Flag": {
+      "text": "国旗",
+      "back": "National flag"
+    },
+    "Capital": {
+      "text": "首都",
+      "back": "Capital city"
+    },
+    "Wood": {
+      "text": "木色",
+      "back": "Wood color"
+    },
+    "Dark wood": {
+      "text": "深木色",
+      "back": "Dark wood color"
+    },
+    "Red": {
+      "text": "红色",
+      "back": "Red color"
+    },
+    "Pink": {
+      "text": "粉色",
+      "back": "Pink color"
+    },
+    "Purple": {
+      "text": "紫色",
+      "back": "Purple color"
+    },
+    "Orange": {
+      "text": "橙色",
+      "back": "Orange color"
+    },
+    "Yellow": {
+      "text": "黄色",
+      "back": "Yellow color"
+    },
+    "Silver": {
+      "text": "银色",
+      "back": "Silver color"
+    },
+    "Paper": {
+      "text": "纸色",
+      "back": "Paper color"
+    },
+    "Butter": {
+      "text": "奶油黄",
+      "back": "Butter yellow"
+    },
+    "Peach": {
+      "text": "蜜桃色",
+      "back": "Peach color"
+    },
+    "Blush": {
+      "text": "淡粉",
+      "back": "Pale pink"
+    },
+    "Lavender": {
+      "text": "薰衣草紫",
+      "back": "Lavender purple"
+    },
+    "Sky": {
+      "text": "天蓝",
+      "back": "Sky blue"
+    },
+    "Mint": {
+      "text": "薄荷绿",
+      "back": "Mint green"
+    },
+    "Slate": {
+      "text": "石板灰",
+      "back": "Slate gray"
+    },
+    "Forest": {
+      "text": "森林绿",
+      "back": "Forest green"
+    },
+    "Midnight": {
+      "text": "午夜蓝",
+      "back": "Midnight blue"
+    },
+    "Ink": {
+      "text": "墨色",
+      "back": "Ink color"
+    },
+    "Navy": {
+      "text": "海军蓝",
+      "back": "Navy blue"
+    },
+    "Ocean": {
+      "text": "海蓝",
+      "back": "Sea blue"
+    },
+    "Brick": {
+      "text": "砖红",
+      "back": "Brick red"
+    },
+    "Berry": {
+      "text": "莓果色",
+      "back": "Berry color"
+    },
+    "Bright": {
+      "text": "鲜亮",
+      "back": "Vivid and bright"
+    },
+    "Mono": {
+      "text": "单色",
+      "back": "Single color"
+    },
+    "Sun": {
+      "text": "阳光",
+      "back": "Sunshine"
+    },
+    "Wood and paper": {
+      "text": "木与纸",
+      "back": "Wood and paper"
+    },
+    "Candy": {
+      "text": "糖果色",
+      "back": "Candy colors"
+    },
+    "Sunset": {
+      "text": "晚霞",
+      "back": "Evening glow"
+    },
+    "Loop": {
+      "text": "回路",
+      "back": "Closed circuit"
+    },
+    "Cross Sums": {
+      "text": "交叉求和",
+      "back": "Crosswise summing"
+    },
+    "Regions": {
+      "text": "区域",
+      "back": "Regions"
+    },
+    "Easy": {
+      "text": "简单",
+      "back": "Simple"
+    },
+    "Hard": {
+      "text": "困难",
+      "back": "Difficult"
+    },
+    "Extra hard": {
+      "text": "极难",
+      "back": "Extremely difficult"
+    },
+    "No limit": {
+      "text": "不限",
+      "back": "Unlimited"
+    },
+    "One": {
+      "text": "一次",
+      "back": "One use"
+    },
+    "Tortoise": {
+      "text": "陆龟",
+      "back": "Land turtle"
+    },
+    "Fox": {
+      "text": "狐狸",
+      "back": "Fox"
+    },
+    "Rabbit": {
+      "text": "兔子",
+      "back": "Rabbit"
+    },
+    "Short": {
+      "text": "短",
+      "back": "Short"
+    },
+    "Giant": {
+      "text": "巨型",
+      "back": "Giant size"
+    },
+    "Colossus": {
+      "text": "超巨型",
+      "back": "Extra-giant size"
+    },
+    "Beginner": {
+      "text": "入门",
+      "back": "Getting started"
+    },
+    "Longer": {
+      "text": "较长",
+      "back": "Somewhat longer"
+    },
+    "Evening": {
+      "text": "长夜",
+      "back": "Long night"
+    },
+    "Four letters": {
+      "text": "4个字母",
+      "back": "Four letters"
+    },
+    "Five letters": {
+      "text": "5个字母",
+      "back": "Five letters"
+    },
+    "Six letters": {
+      "text": "6个字母",
+      "back": "Six letters"
+    },
+    "Three letters": {
+      "text": "3个字母",
+      "back": "Three letters"
+    },
+    "Seven letters": {
+      "text": "7个字母",
+      "back": "Seven letters"
+    },
+    "Three kana": {
+      "text": "3个假名",
+      "back": "Three kana characters"
+    },
+    "Four kana": {
+      "text": "4个假名",
+      "back": "Four kana characters"
+    },
+    "Five kana": {
+      "text": "5个假名",
+      "back": "Five kana characters"
+    },
+    "First": {
+      "text": "初试",
+      "back": "First try"
+    },
+    "Big": {
+      "text": "大",
+      "back": "Large"
+    },
+    "Bigger": {
+      "text": "加大",
+      "back": "Larger size"
+    },
+    "Vast": {
+      "text": "广阔",
+      "back": "Expansive"
+    },
+    "Biggest": {
+      "text": "极大",
+      "back": "Extremely large"
+    },
+    "Enormous": {
+      "text": "超巨型",
+      "back": "Extra-giant size"
+    },
+    "Immense": {
+      "text": "极巨型",
+      "back": "Extremely giant size"
+    },
+    "Tiny": {
+      "text": "极小",
+      "back": "Extremely small"
+    },
+    "Six words": {
+      "text": "6个单词",
+      "back": "Six words"
+    },
+    "Draw 1": {
+      "text": "翻1张",
+      "back": "Turn over 1 card"
+    },
+    "Draw 3": {
+      "text": "翻3张",
+      "back": "Turn over 3 cards"
+    },
+    "2 cells": {
+      "text": "2格",
+      "back": "2 squares"
+    },
+    "3 cells": {
+      "text": "3格",
+      "back": "3 squares"
+    },
+    "4 cells": {
+      "text": "4格",
+      "back": "4 squares"
+    },
+    "1 suit": {
+      "text": "1种花色",
+      "back": "1 card suit"
+    },
+    "2 suits": {
+      "text": "2种花色",
+      "back": "2 card suits"
+    },
+    "4 suits": {
+      "text": "4种花色",
+      "back": "4 card suits"
+    },
+    "Castle": {
+      "text": "城堡",
+      "back": "Castle"
+    },
+    "Turtle": {
+      "text": "龟形",
+      "back": "Turtle shape"
+    },
+    "Wall": {
+      "text": "长城",
+      "back": "Great Wall"
+    },
+    "Palace": {
+      "text": "宫殿",
+      "back": "Palace"
+    },
+    "Short pipe": {
+      "text": "短管",
+      "back": "Short tube"
+    },
+    "Pipe": {
+      "text": "管道",
+      "back": "Pipeline"
+    },
+    "Long pipe": {
+      "text": "长管",
+      "back": "Long tube"
+    },
+    "Vaster": {
+      "text": "更广阔",
+      "back": "More expansive"
+    },
+    "Longest pipe": {
+      "text": "最长管",
+      "back": "Longest tube"
+    },
+    "Small": {
+      "text": "小",
+      "back": "Small"
+    },
+    "Large": {
+      "text": "大",
+      "back": "Large"
+    },
+    "Colossal tall": {
+      "text": "巨大竖版",
+      "back": "Gigantic vertical version"
+    },
+    "Little": {
+      "text": "小型",
+      "back": "Small size"
+    },
+    "Middle": {
+      "text": "中型",
+      "back": "Medium size"
+    },
+    "Unrated": {
+      "text": "未评级",
+      "back": "No rating yet"
+    },
+    "Provisional": {
+      "text": "暂定",
+      "back": "Tentative"
+    },
+    "Established": {
+      "text": "稳定",
+      "back": "Stable"
+    },
+    "Against people": {
+      "text": "对战真人",
+      "back": "Play against real people"
+    },
+    "Against bots": {
+      "text": "对战机器人",
+      "back": "Play against robots"
+    },
+    "Overall": {
+      "text": "综合",
+      "back": "Combined"
+    },
+    "East": {
+      "text": "东",
+      "back": "East"
+    },
+    "South": {
+      "text": "南",
+      "back": "South"
+    },
+    "West": {
+      "text": "西",
+      "back": "West"
+    },
+    "North": {
+      "text": "北",
+      "back": "North"
+    },
+    "Japanese": {
+      "text": "日语",
+      "back": "Japanese language"
+    },
+    "English": {
+      "text": "英语",
+      "back": "English language"
+    },
+    "Spanish": {
+      "text": "西班牙语",
+      "back": "Spanish language"
+    },
+    "Korean": {
+      "text": "韩语",
+      "back": "Korean language"
+    },
+    "Chinese (Simplified)": {
+      "text": "简体中文",
+      "back": "Simplified Chinese"
+    },
+    "Chinese (Traditional)": {
+      "text": "繁体中文",
+      "back": "Traditional Chinese"
+    },
+    "Japanese kana": {
+      "text": "日语假名",
+      "back": "Kana of Japanese"
+    },
+    "Tiles": {
+      "text": "字块",
+      "back": "Letter tiles"
+    }
+  }
+}

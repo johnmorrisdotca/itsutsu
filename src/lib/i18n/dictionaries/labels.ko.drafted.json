@@ -1,0 +1,1310 @@
+{
+  "labels": {
+    "Story": {
+      "text": "이야기",
+      "back": "Tale"
+    },
+    "Start": {
+      "text": "입문",
+      "back": "Introduction for beginners"
+    },
+    "Playing": {
+      "text": "대국",
+      "back": "Playing a match"
+    },
+    "Games": {
+      "text": "게임",
+      "back": "Games"
+    },
+    "Origins": {
+      "text": "유래",
+      "back": "Where it came from"
+    },
+    "Japan": {
+      "text": "일본",
+      "back": "Japan"
+    },
+    "Numbers": {
+      "text": "수치",
+      "back": "Figures"
+    },
+    "Bots": {
+      "text": "봇",
+      "back": "Bots"
+    },
+    "Record": {
+      "text": "전적",
+      "back": "Match record"
+    },
+    "XP": {
+      "text": "XP",
+      "back": "XP",
+      "note": "The site uses XP as the abbreviation for experience points."
+    },
+    "Profile": {
+      "text": "프로필",
+      "back": "Profile"
+    },
+    "Words": {
+      "text": "내 단어",
+      "back": "My words"
+    },
+    "Settings": {
+      "text": "설정",
+      "back": "Preferences"
+    },
+    "People": {
+      "text": "사람들",
+      "back": "People"
+    },
+    "Members": {
+      "text": "회원",
+      "back": "Members"
+    },
+    "Buddies": {
+      "text": "친구",
+      "back": "Friends"
+    },
+    "Ladder": {
+      "text": "순위표",
+      "back": "Ranking table"
+    },
+    "Champs": {
+      "text": "챔피언",
+      "back": "Champions"
+    },
+    "Honors": {
+      "text": "명예·추모",
+      "back": "Honor and remembrance"
+    },
+    "Three in a row": {
+      "text": "3목",
+      "back": "Three stones in a line"
+    },
+    "Four in a row": {
+      "text": "4목",
+      "back": "Four stones in a line"
+    },
+    "Five in a row": {
+      "text": "오목",
+      "back": "Five stones in a line"
+    },
+    "Six in a row": {
+      "text": "6목",
+      "back": "Six stones in a line"
+    },
+    "Flips": {
+      "text": "뒤집기",
+      "back": "Flipping"
+    },
+    "Puzzles": {
+      "text": "퍼즐",
+      "back": "Puzzles"
+    },
+    "Party games": {
+      "text": "파티 게임",
+      "back": "Party games"
+    },
+    "Casual games": {
+      "text": "가벼운 게임",
+      "back": "Light games"
+    },
+    "Gem puzzles": {
+      "text": "보석 퍼즐",
+      "back": "Jewel puzzles"
+    },
+    "You won": {
+      "text": "이겼어요",
+      "back": "Won (polite)"
+    },
+    "You lost": {
+      "text": "졌어요",
+      "back": "Lost (polite)"
+    },
+    "Draw": {
+      "text": "무승부",
+      "back": "Tie"
+    },
+    "From your history": {
+      "text": "내 기록에서",
+      "back": "From my record"
+    },
+    "Online table": {
+      "text": "온라인 테이블",
+      "back": "Online table"
+    },
+    "The open seat": {
+      "text": "빈자리",
+      "back": "Empty seat"
+    },
+    "Everyone": {
+      "text": "모두",
+      "back": "All"
+    },
+    "Square": {
+      "text": "정사각형",
+      "back": "Square"
+    },
+    "Hex": {
+      "text": "육각",
+      "back": "Six-sided"
+    },
+    "Triangle": {
+      "text": "삼각형",
+      "back": "Three-sided shape"
+    },
+    "Circle": {
+      "text": "원",
+      "back": "Circle"
+    },
+    "Heart": {
+      "text": "하트",
+      "back": "Heart"
+    },
+    "Leaf": {
+      "text": "잎",
+      "back": "Leaf"
+    },
+    "Star": {
+      "text": "별",
+      "back": "Star"
+    },
+    "Ring": {
+      "text": "고리",
+      "back": "Ring"
+    },
+    "Diamond": {
+      "text": "마름모",
+      "back": "Rhombus"
+    },
+    "Cross": {
+      "text": "십자",
+      "back": "Cross shape"
+    },
+    "Moon": {
+      "text": "달",
+      "back": "Moon"
+    },
+    "Hexagon": {
+      "text": "육각형",
+      "back": "Six-sided shape"
+    },
+    "Pyramid": {
+      "text": "피라미드",
+      "back": "Pyramid"
+    },
+    "In and out": {
+      "text": "입구와 출구",
+      "back": "Entrance and exit"
+    },
+    "Find the goal": {
+      "text": "목표 찾기",
+      "back": "Find the target"
+    },
+    "Out from the middle": {
+      "text": "중앙에서 탈출",
+      "back": "Escape from the center"
+    },
+    "Keys": {
+      "text": "열쇠",
+      "back": "Keys"
+    },
+    "Cube": {
+      "text": "정육면체",
+      "back": "Regular hexahedron"
+    },
+    "Sphere": {
+      "text": "구",
+      "back": "Sphere"
+    },
+    "Octahedron": {
+      "text": "정팔면체",
+      "back": "Regular eight-faced solid"
+    },
+    "Icosahedron": {
+      "text": "정이십면체",
+      "back": "Regular twenty-faced solid"
+    },
+    "Tetrahedron": {
+      "text": "정사면체",
+      "back": "Regular four-faced solid"
+    },
+    "Triangular prism": {
+      "text": "삼각기둥",
+      "back": "Triangular column"
+    },
+    "Trapezohedron": {
+      "text": "트라페조헤드론",
+      "back": "Trapezohedron"
+    },
+    "Dodecahedron": {
+      "text": "정십이면체",
+      "back": "Regular twelve-faced solid"
+    },
+    "Rhombic dodecahedron": {
+      "text": "마름모십이면체",
+      "back": "Twelve-faced solid with rhombus faces"
+    },
+    "Bipyramid": {
+      "text": "쌍뿔",
+      "back": "Double pyramid"
+    },
+    "Icositetrahedron": {
+      "text": "이십사면체",
+      "back": "Twenty-four-faced solid"
+    },
+    "Triacontahedron": {
+      "text": "삼십면체",
+      "back": "Thirty-faced solid"
+    },
+    "Box": {
+      "text": "직육면체",
+      "back": "Rectangular solid"
+    },
+    "Torus": {
+      "text": "토러스",
+      "back": "Torus"
+    },
+    "Over the surface": {
+      "text": "표면 따라",
+      "back": "Along the surface"
+    },
+    "Tall": {
+      "text": "세로형",
+      "back": "Vertical format"
+    },
+    "Colossal": {
+      "text": "거대",
+      "back": "Huge"
+    },
+    "3D": {
+      "text": "3D",
+      "back": "Three-dimensional",
+      "note": "3D is the usual compact notation in Korean interfaces."
+    },
+    "Walls": {
+      "text": "벽",
+      "back": "Walls"
+    },
+    "Waypoints": {
+      "text": "경유점",
+      "back": "Points to pass through"
+    },
+    "Wrap": {
+      "text": "가장자리 연결",
+      "back": "Edge connection"
+    },
+    "Portals": {
+      "text": "포털",
+      "back": "Portals"
+    },
+    "Explosions": {
+      "text": "폭발",
+      "back": "Blasts"
+    },
+    "Stroke limit": {
+      "text": "획수 제한",
+      "back": "Stroke-count limit"
+    },
+    "Few lines": {
+      "text": "선 적게",
+      "back": "Fewer lines"
+    },
+    "Block's test": {
+      "text": "블록 시험",
+      "back": "Test for the block"
+    },
+    "Winnable deals": {
+      "text": "풀 수 있는 판",
+      "back": "Solvable boards"
+    },
+    "Any deal": {
+      "text": "아무 판",
+      "back": "Any board"
+    },
+    "No score": {
+      "text": "점수 없음",
+      "back": "Without scoring"
+    },
+    "Standard": {
+      "text": "표준",
+      "back": "Standard"
+    },
+    "Drains": {
+      "text": "배수구",
+      "back": "Drain openings"
+    },
+    "Network": {
+      "text": "배관망",
+      "back": "Pipe network"
+    },
+    "Inlet to outlet": {
+      "text": "입구에서 출구로",
+      "back": "From the entrance to the exit"
+    },
+    "Single pieces": {
+      "text": "한 칸 조각",
+      "back": "One-cell pieces"
+    },
+    "Big pieces": {
+      "text": "큰 조각",
+      "back": "Large pieces"
+    },
+    "Block turns": {
+      "text": "블록 회전",
+      "back": "Block rotation"
+    },
+    "Pumps": {
+      "text": "펌프",
+      "back": "Pumps"
+    },
+    "Locked pieces": {
+      "text": "잠긴 조각",
+      "back": "Locked pieces"
+    },
+    "Edges join": {
+      "text": "가장자리 연결",
+      "back": "Edge connection"
+    },
+    "Levels": {
+      "text": "레벨",
+      "back": "Levels"
+    },
+    "Make a board": {
+      "text": "판 만들기",
+      "back": "Create a board"
+    },
+    "Classic": {
+      "text": "클래식",
+      "back": "Classic"
+    },
+    "Clockwise": {
+      "text": "시계 방향",
+      "back": "In the direction of the clock hands"
+    },
+    "Anticlockwise": {
+      "text": "반시계 방향",
+      "back": "Opposite to the direction of the clock hands"
+    },
+    "Everyday": {
+      "text": "일상",
+      "back": "Daily life"
+    },
+    "Pop culture": {
+      "text": "대중문화",
+      "back": "Popular culture"
+    },
+    "Learning": {
+      "text": "배우기",
+      "back": "Learn"
+    },
+    "Famous": {
+      "text": "명국",
+      "back": "Renowned matches"
+    },
+    "Dice": {
+      "text": "주사위",
+      "back": "Dice"
+    },
+    "No clock": {
+      "text": "시계 없음",
+      "back": "Without a clock"
+    },
+    "Blitz": {
+      "text": "초속기",
+      "back": "Ultra-fast play"
+    },
+    "Rapid": {
+      "text": "속기",
+      "back": "Fast play"
+    },
+    "Classical": {
+      "text": "장고",
+      "back": "Long thinking time"
+    },
+    "Discs on the board": {
+      "text": "판 위의 돌",
+      "back": "Stones on the board"
+    },
+    "Pieces home": {
+      "text": "도착한 말",
+      "back": "Pieces that have arrived"
+    },
+    "Score": {
+      "text": "점수",
+      "back": "Points"
+    },
+    "Pieces left": {
+      "text": "남은 말",
+      "back": "Remaining pieces"
+    },
+    "Even": {
+      "text": "팽팽함",
+      "back": "Neck and neck"
+    },
+    "Already decided": {
+      "text": "결과 확정",
+      "back": "Outcome settled"
+    },
+    "Won": {
+      "text": "승리",
+      "back": "Victory"
+    },
+    "You can force a win": {
+      "text": "필승 수순",
+      "back": "Guaranteed winning sequence"
+    },
+    "You have the initiative": {
+      "text": "주도권 확보",
+      "back": "Initiative secured"
+    },
+    "You must answer this": {
+      "text": "응수 필수",
+      "back": "Reply required"
+    },
+    "One move from losing": {
+      "text": "한 수 놓치면 패배",
+      "back": "Miss one move and lose"
+    },
+    "This is lost": {
+      "text": "패배 불가피",
+      "back": "Defeat unavoidable"
+    },
+    "Losing move": {
+      "text": "패착",
+      "back": "Move that causes defeat"
+    },
+    "Five": {
+      "text": "5목",
+      "back": "Five stones in a line"
+    },
+    "Open four": {
+      "text": "열린 4",
+      "back": "Open four"
+    },
+    "Double threat": {
+      "text": "이중 위협",
+      "back": "Twofold threat"
+    },
+    "Four": {
+      "text": "4",
+      "back": "Four"
+    },
+    "Open three": {
+      "text": "열린 3",
+      "back": "Open three"
+    },
+    "Completes five": {
+      "text": "5목 완성",
+      "back": "Completes a line of five"
+    },
+    "Must block": {
+      "text": "꼭 막기",
+      "back": "Be sure to block"
+    },
+    "Makes an open four": {
+      "text": "열린 4 만들기",
+      "back": "Make an open four"
+    },
+    "Stops an open four": {
+      "text": "열린 4 막기",
+      "back": "Block an open four"
+    },
+    "Two threats at once": {
+      "text": "위협 둘을 동시에",
+      "back": "Two threats simultaneously"
+    },
+    "Breaks the double threat": {
+      "text": "이중 위협 막기",
+      "back": "Block the twofold threat"
+    },
+    "Forcing four": {
+      "text": "응수를 강제하는 4",
+      "back": "Four that forces a reply"
+    },
+    "Builds an open three": {
+      "text": "열린 3 만들기",
+      "back": "Make an open three"
+    },
+    "Blocks the three": {
+      "text": "3 막기",
+      "back": "Block the three"
+    },
+    "Best shape": {
+      "text": "최선의 모양",
+      "back": "Optimal shape"
+    },
+    "Opening point": {
+      "text": "포석 자리",
+      "back": "Opening placement point"
+    },
+    "Families": {
+      "text": "계열",
+      "back": "Families"
+    },
+    "Cards": {
+      "text": "카드",
+      "back": "Cards"
+    },
+    "List": {
+      "text": "목록",
+      "back": "List"
+    },
+    "Drops": {
+      "text": "떨어뜨리기",
+      "back": "Dropping"
+    },
+    "Turn and take": {
+      "text": "뒤집기와 따내기",
+      "back": "Flipping and capturing"
+    },
+    "Strange boards": {
+      "text": "특이한 판",
+      "back": "Unusual boards"
+    },
+    "Checkers": {
+      "text": "체커",
+      "back": "Checkers"
+    },
+    "Territory and races": {
+      "text": "영역과 경주",
+      "back": "Territory and racing"
+    },
+    "Small boards": {
+      "text": "작은 판",
+      "back": "Small boards"
+    },
+    "Logic puzzles": {
+      "text": "논리 퍼즐",
+      "back": "Logic puzzles"
+    },
+    "Pencil puzzles": {
+      "text": "연필 퍼즐",
+      "back": "Pencil puzzles"
+    },
+    "Table cards": {
+      "text": "테이블 카드 게임",
+      "back": "Card games at the table"
+    },
+    "Tables": {
+      "text": "백개먼 계열",
+      "back": "Backgammon family"
+    },
+    "Word games": {
+      "text": "단어 게임",
+      "back": "Word games"
+    },
+    "Black": {
+      "text": "흑",
+      "back": "Black side"
+    },
+    "White": {
+      "text": "백",
+      "back": "White side"
+    },
+    "Black opens": {
+      "text": "흑 선공",
+      "back": "Black plays first"
+    },
+    "White opens": {
+      "text": "백 선공",
+      "back": "White plays first"
+    },
+    "Random": {
+      "text": "무작위",
+      "back": "Random selection"
+    },
+    "Open board": {
+      "text": "빈 판",
+      "back": "Empty board"
+    },
+    "Star blocks": {
+      "text": "화점 막기",
+      "back": "Block the star points"
+    },
+    "Three": {
+      "text": "3줄",
+      "back": "3 lines"
+    },
+    "Six": {
+      "text": "6줄",
+      "back": "6 lines"
+    },
+    "Seven": {
+      "text": "7줄",
+      "back": "7 lines"
+    },
+    "Eight": {
+      "text": "8줄",
+      "back": "8 lines"
+    },
+    "Ten": {
+      "text": "10줄",
+      "back": "10 lines"
+    },
+    "Eleven": {
+      "text": "11줄",
+      "back": "11 lines"
+    },
+    "Twelve": {
+      "text": "12줄",
+      "back": "12 lines"
+    },
+    "Sixteen": {
+      "text": "16줄",
+      "back": "16 lines"
+    },
+    "Seventeen": {
+      "text": "17줄",
+      "back": "17 lines"
+    },
+    "Mini": {
+      "text": "미니",
+      "back": "Mini"
+    },
+    "Medium": {
+      "text": "중간",
+      "back": "Medium-sized"
+    },
+    "Go board": {
+      "text": "바둑판",
+      "back": "Baduk board"
+    },
+    "Play it out": {
+      "text": "끝까지 두기",
+      "back": "Play to the end"
+    },
+    "Half the board": {
+      "text": "판의 절반",
+      "back": "Half of the board"
+    },
+    "Three quarters": {
+      "text": "4분의 3",
+      "back": "Three fourths"
+    },
+    "Head start": {
+      "text": "선행 이점",
+      "back": "Starting advantage"
+    },
+    "Handicap stones": {
+      "text": "접바둑 돌",
+      "back": "Stones for handicap Go"
+    },
+    "Corners": {
+      "text": "모서리",
+      "back": "Corners"
+    },
+    "Men off": {
+      "text": "말 제거",
+      "back": "Piece removal"
+    },
+    "Free": {
+      "text": "자유",
+      "back": "Free play"
+    },
+    "double three": {
+      "text": "삼삼",
+      "back": "Three-three"
+    },
+    "double four": {
+      "text": "사사",
+      "back": "Four-four"
+    },
+    "overline": {
+      "text": "장목",
+      "back": "Overlong line"
+    },
+    "No double three": {
+      "text": "삼삼 금지",
+      "back": "Three-three forbidden"
+    },
+    "No double four": {
+      "text": "사사 금지",
+      "back": "Four-four forbidden"
+    },
+    "No overline": {
+      "text": "장목 금지",
+      "back": "Overlong lines forbidden"
+    },
+    "Exactly five": {
+      "text": "정확히 5개",
+      "back": "Exactly five stones"
+    },
+    "Open line only": {
+      "text": "열린 줄만",
+      "back": "Only an open line"
+    },
+    "One more in a row": {
+      "text": "한 줄에 하나 더",
+      "back": "One more in one line"
+    },
+    "One stone a turn": {
+      "text": "한 차례에 돌 하나",
+      "back": "One stone per turn"
+    },
+    "No captures": {
+      "text": "따내기 없음",
+      "back": "Without capturing"
+    },
+    "Lost": {
+      "text": "패배",
+      "back": "Defeat"
+    },
+    "Drawn": {
+      "text": "무승부",
+      "back": "Tie"
+    },
+    "Won, lost or drawn": {
+      "text": "승·패·무",
+      "back": "Win, loss, tie"
+    },
+    "Played well": {
+      "text": "잘 둔 대국",
+      "back": "Games played well"
+    },
+    "Played badly": {
+      "text": "못 둔 대국",
+      "back": "Games played poorly"
+    },
+    "Black won": {
+      "text": "흑 승리",
+      "back": "Black victory"
+    },
+    "White won": {
+      "text": "백 승리",
+      "back": "White victory"
+    },
+    "Unfinished": {
+      "text": "미완료",
+      "back": "Incomplete"
+    },
+    "For ever": {
+      "text": "영구",
+      "back": "Permanent"
+    },
+    "A week": {
+      "text": "1주",
+      "back": "One week"
+    },
+    "A fortnight": {
+      "text": "2주",
+      "back": "Two weeks"
+    },
+    "A month": {
+      "text": "1개월",
+      "back": "One month"
+    },
+    "Three months": {
+      "text": "3개월",
+      "back": "Three months"
+    },
+    "Deep Red": {
+      "text": "진홍",
+      "back": "Crimson"
+    },
+    "Vermilion": {
+      "text": "주홍",
+      "back": "Orange-red"
+    },
+    "Amber": {
+      "text": "호박색",
+      "back": "Amber color"
+    },
+    "Green": {
+      "text": "초록",
+      "back": "Green"
+    },
+    "Teal": {
+      "text": "청록",
+      "back": "Blue-green"
+    },
+    "Blue": {
+      "text": "파랑",
+      "back": "Blue"
+    },
+    "Plum": {
+      "text": "자두색",
+      "back": "Plum color"
+    },
+    "Ink Black": {
+      "text": "먹빛 검정",
+      "back": "Ink-colored black"
+    },
+    "Shell White": {
+      "text": "조개빛 흰색",
+      "back": "Shell-colored white"
+    },
+    "French": {
+      "text": "프랑스어",
+      "back": "French language"
+    },
+    "German": {
+      "text": "독일어",
+      "back": "German language"
+    },
+    "Quick": {
+      "text": "빠르게",
+      "back": "Quickly"
+    },
+    "Long": {
+      "text": "길게",
+      "back": "At a long length"
+    },
+    "Longest": {
+      "text": "가장 길게",
+      "back": "At the greatest length"
+    },
+    "Huge": {
+      "text": "아주 크게",
+      "back": "Very large"
+    },
+    "Eight neighbours": {
+      "text": "이웃 8칸",
+      "back": "8 adjacent cells"
+    },
+    "Four neighbours": {
+      "text": "이웃 4칸",
+      "back": "4 adjacent cells"
+    },
+    "Hexagons": {
+      "text": "육각형 칸",
+      "back": "Hexagonal cells"
+    },
+    "Wraparound": {
+      "text": "가장자리 연결",
+      "back": "Edge connection"
+    },
+    "Rectangle": {
+      "text": "직사각형",
+      "back": "Rectangle"
+    },
+    "Crossword wallpaper": {
+      "text": "십자말풀이 배경화면",
+      "back": "Crossword puzzle wallpaper"
+    },
+    "Outline": {
+      "text": "윤곽",
+      "back": "Silhouette"
+    },
+    "Flag": {
+      "text": "국기",
+      "back": "National flag"
+    },
+    "Capital": {
+      "text": "수도",
+      "back": "Capital city"
+    },
+    "Wood": {
+      "text": "나무",
+      "back": "Wood"
+    },
+    "Dark wood": {
+      "text": "짙은 나무색",
+      "back": "Dark wood color"
+    },
+    "Red": {
+      "text": "빨강",
+      "back": "Red"
+    },
+    "Pink": {
+      "text": "분홍",
+      "back": "Pink"
+    },
+    "Purple": {
+      "text": "보라",
+      "back": "Purple"
+    },
+    "Orange": {
+      "text": "주황",
+      "back": "Orange"
+    },
+    "Yellow": {
+      "text": "노랑",
+      "back": "Yellow"
+    },
+    "Silver": {
+      "text": "은색",
+      "back": "Silver color"
+    },
+    "Paper": {
+      "text": "종이",
+      "back": "Paper"
+    },
+    "Butter": {
+      "text": "버터색",
+      "back": "Butter color"
+    },
+    "Peach": {
+      "text": "복숭아색",
+      "back": "Peach color"
+    },
+    "Blush": {
+      "text": "연분홍",
+      "back": "Pale pink"
+    },
+    "Lavender": {
+      "text": "라벤더색",
+      "back": "Lavender color"
+    },
+    "Sky": {
+      "text": "하늘색",
+      "back": "Sky blue"
+    },
+    "Mint": {
+      "text": "민트색",
+      "back": "Mint color"
+    },
+    "Slate": {
+      "text": "슬레이트색",
+      "back": "Slate color"
+    },
+    "Forest": {
+      "text": "숲빛",
+      "back": "Forest hue"
+    },
+    "Midnight": {
+      "text": "한밤",
+      "back": "Middle of the night"
+    },
+    "Ink": {
+      "text": "먹색",
+      "back": "Ink color"
+    },
+    "Navy": {
+      "text": "남색",
+      "back": "Navy blue"
+    },
+    "Ocean": {
+      "text": "바다색",
+      "back": "Sea color"
+    },
+    "Brick": {
+      "text": "벽돌색",
+      "back": "Brick color"
+    },
+    "Berry": {
+      "text": "베리색",
+      "back": "Berry color"
+    },
+    "Bright": {
+      "text": "밝은색",
+      "back": "Bright colors"
+    },
+    "Mono": {
+      "text": "회색조",
+      "back": "Grayscale"
+    },
+    "Sun": {
+      "text": "태양",
+      "back": "The sun"
+    },
+    "Wood and paper": {
+      "text": "나무와 종이",
+      "back": "Wood and paper"
+    },
+    "Candy": {
+      "text": "사탕",
+      "back": "Candy"
+    },
+    "Sunset": {
+      "text": "노을",
+      "back": "Sunset glow"
+    },
+    "Loop": {
+      "text": "루프",
+      "back": "Loop"
+    },
+    "Cross Sums": {
+      "text": "크로스 섬",
+      "back": "Cross Sums"
+    },
+    "Regions": {
+      "text": "영역",
+      "back": "Regions"
+    },
+    "Easy": {
+      "text": "쉬움",
+      "back": "Easy"
+    },
+    "Hard": {
+      "text": "어려움",
+      "back": "Difficult"
+    },
+    "Extra hard": {
+      "text": "매우 어려움",
+      "back": "Very difficult"
+    },
+    "No limit": {
+      "text": "제한 없음",
+      "back": "Unlimited"
+    },
+    "One": {
+      "text": "1회",
+      "back": "One time"
+    },
+    "Tortoise": {
+      "text": "육지거북",
+      "back": "Land turtle"
+    },
+    "Fox": {
+      "text": "여우",
+      "back": "Fox"
+    },
+    "Rabbit": {
+      "text": "토끼",
+      "back": "Rabbit"
+    },
+    "Short": {
+      "text": "짧게",
+      "back": "At a short length"
+    },
+    "Giant": {
+      "text": "거대형",
+      "back": "Giant size"
+    },
+    "Colossus": {
+      "text": "초거대",
+      "back": "Extra huge"
+    },
+    "Beginner": {
+      "text": "입문",
+      "back": "Introductory level"
+    },
+    "Longer": {
+      "text": "더 길게",
+      "back": "For longer"
+    },
+    "Evening": {
+      "text": "저녁",
+      "back": "Evening"
+    },
+    "Four letters": {
+      "text": "4글자",
+      "back": "4 characters"
+    },
+    "Five letters": {
+      "text": "5글자",
+      "back": "5 characters"
+    },
+    "Six letters": {
+      "text": "6글자",
+      "back": "6 characters"
+    },
+    "Three letters": {
+      "text": "3글자",
+      "back": "3 characters"
+    },
+    "Seven letters": {
+      "text": "7글자",
+      "back": "7 characters"
+    },
+    "Three kana": {
+      "text": "가나 3개",
+      "back": "3 kana characters"
+    },
+    "Four kana": {
+      "text": "가나 4개",
+      "back": "4 kana characters"
+    },
+    "Five kana": {
+      "text": "가나 5개",
+      "back": "5 kana characters"
+    },
+    "First": {
+      "text": "첫 단계",
+      "back": "First stage"
+    },
+    "Big": {
+      "text": "대형",
+      "back": "Large size"
+    },
+    "Bigger": {
+      "text": "특대형",
+      "back": "Extra-large size"
+    },
+    "Vast": {
+      "text": "넓게",
+      "back": "Spacious"
+    },
+    "Biggest": {
+      "text": "최대형",
+      "back": "Largest size"
+    },
+    "Enormous": {
+      "text": "초대형",
+      "back": "Ultra-large size"
+    },
+    "Immense": {
+      "text": "아주 넓게",
+      "back": "Very spacious"
+    },
+    "Tiny": {
+      "text": "초소형",
+      "back": "Extra-small size"
+    },
+    "Six words": {
+      "text": "단어 6개",
+      "back": "6 words"
+    },
+    "Draw 1": {
+      "text": "1장 뽑기",
+      "back": "Draw one card"
+    },
+    "Draw 3": {
+      "text": "3장 뽑기",
+      "back": "Draw three cards"
+    },
+    "2 cells": {
+      "text": "2칸",
+      "back": "Two squares"
+    },
+    "3 cells": {
+      "text": "3칸",
+      "back": "Three squares"
+    },
+    "4 cells": {
+      "text": "4칸",
+      "back": "Four squares"
+    },
+    "1 suit": {
+      "text": "무늬 1종",
+      "back": "One kind of card symbol"
+    },
+    "2 suits": {
+      "text": "무늬 2종",
+      "back": "Two kinds of card symbols"
+    },
+    "4 suits": {
+      "text": "무늬 4종",
+      "back": "Four kinds of card symbols"
+    },
+    "Castle": {
+      "text": "성",
+      "back": "Castle"
+    },
+    "Turtle": {
+      "text": "거북",
+      "back": "Turtle"
+    },
+    "Wall": {
+      "text": "성벽",
+      "back": "Castle wall"
+    },
+    "Palace": {
+      "text": "궁전",
+      "back": "Palace"
+    },
+    "Short pipe": {
+      "text": "짧은 파이프",
+      "back": "Short pipe"
+    },
+    "Pipe": {
+      "text": "파이프",
+      "back": "Pipe"
+    },
+    "Long pipe": {
+      "text": "긴 파이프",
+      "back": "Long pipe"
+    },
+    "Vaster": {
+      "text": "더 넓게",
+      "back": "More spacious"
+    },
+    "Longest pipe": {
+      "text": "가장 긴 파이프",
+      "back": "The longest pipe"
+    },
+    "Small": {
+      "text": "작게",
+      "back": "In a small size"
+    },
+    "Large": {
+      "text": "크게",
+      "back": "In a large size"
+    },
+    "Colossal tall": {
+      "text": "거대 세로형",
+      "back": "Huge vertical format"
+    },
+    "Little": {
+      "text": "소형",
+      "back": "Small size"
+    },
+    "Middle": {
+      "text": "중형",
+      "back": "Medium size"
+    },
+    "Unrated": {
+      "text": "레이팅 없음",
+      "back": "No rating"
+    },
+    "Provisional": {
+      "text": "잠정",
+      "back": "Tentative"
+    },
+    "Established": {
+      "text": "확정",
+      "back": "Confirmed"
+    },
+    "Against people": {
+      "text": "사람과 대결",
+      "back": "Play against people"
+    },
+    "Against bots": {
+      "text": "봇과 대결",
+      "back": "Play against bots"
+    },
+    "Overall": {
+      "text": "종합",
+      "back": "Combined"
+    },
+    "East": {
+      "text": "동",
+      "back": "East wind"
+    },
+    "South": {
+      "text": "남",
+      "back": "South wind"
+    },
+    "West": {
+      "text": "서",
+      "back": "West wind"
+    },
+    "North": {
+      "text": "북",
+      "back": "North wind"
+    },
+    "Japanese": {
+      "text": "일본어",
+      "back": "Japanese language"
+    },
+    "English": {
+      "text": "영어",
+      "back": "English language"
+    },
+    "Spanish": {
+      "text": "스페인어",
+      "back": "Spanish language"
+    },
+    "Korean": {
+      "text": "한국어",
+      "back": "Korean language"
+    },
+    "Chinese (Simplified)": {
+      "text": "중국어 간체",
+      "back": "Chinese in simplified characters"
+    },
+    "Chinese (Traditional)": {
+      "text": "중국어 번체",
+      "back": "Chinese in traditional characters"
+    },
+    "Japanese kana": {
+      "text": "일본어 가나",
+      "back": "Japanese kana script"
+    },
+    "Tiles": {
+      "text": "타일",
+      "back": "Tiles"
+    }
+  }
+}

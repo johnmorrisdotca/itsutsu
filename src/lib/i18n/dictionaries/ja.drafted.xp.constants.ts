@@ -692,8 +692,8 @@ export const JA_DRAFTED_XP: Partial<Record<PhraseKey, DraftedPhrase>> = {
     review: READ,
   },
   "xp.level.more": {
-    text: "上位{count}人まで、経験値の高い順に表示しています。全員の順位は{leaderboard}で見られます。",
-    back: "Showing up to the first {count} people, highest experience first. Everybody's ranking can be seen on {leaderboard}.",
+    text: "上位{count}人を、経験値の高い順に表示しています。{leaderboard}には全員の順位が載っています。",
+    back: "The top {count} people are shown, highest experience first. Everyone’s rank is listed on {leaderboard}.",
     review: READ,
   },
   "xp.level.inviteGuest": {

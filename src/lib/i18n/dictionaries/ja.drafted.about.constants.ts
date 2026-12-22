@@ -1729,8 +1729,8 @@ export const JA_DRAFTED_ABOUT: Partial<Record<PhraseKey, DraftedPhrase>> = {
     "The menu under my name",
   ),
   "about.people.languageShort": r(
-    "英語か日本語で、アカウントに保存されるので、どの端末でも引き継がれます。",
-    "English or Japanese, kept on my account so that it follows me to every device.",
+    "選んだ言語はアカウントに保存されるので、どの端末でも引き継がれます。",
+    "The language you chose is saved to your account, so it carries over to every device.",
   ),
   "about.people.where": r(
     "対局者どうしの間で起きることの、見つけ方です。どれも無料です。",

@@ -445,8 +445,8 @@ export const JA_DRAFTED_LEARN: Partial<Record<PhraseKey, DraftedPhrase>> = {
     "Tic-tac-toe",
   ),
   "learn.small.tttA": r(
-    "最初の手は中央が最強で、それに対する最強の返しは角です。最初の手を辺に打つと、正しく打たれて負けます。",
-    "The centre is the strongest first move, and a corner is the strongest reply. An edge as the first move loses to correct play.",
+    "最初の手は中央が最強で、それに対する最強の返しは角です。最初の手を辺に打つのがいちばん弱いですが、両方が正しく打てば引き分けになります。",
+    "The centre is the strongest first move, and a corner is the strongest reply to it. Playing the first move on an edge is weakest, but if both sides play correctly, it ends in a draw.",
   ),
   "learn.small.tttB": r(
     "勝つための考え方はひとつ、フォークです。2つの並びを同時に2つにする手のことです。引き分けにする戦略は、すべて、防ぐべきフォークの一覧です。",

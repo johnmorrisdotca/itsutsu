@@ -226,7 +226,7 @@
     "live.sitAsPickOther": { "text": "{who}——点按以选另一个人", "back": "{who} — tap to pick somebody else", "review": { "by": "agent", "on": "2026-12-15" } },
     "live.sitAsEmpty": { "text": "空", "back": "Empty", "review": { "by": "agent", "on": "2026-12-15" } },
     "live.sitAsTakeBack": { "text": "点按以取回这个词", "back": "Tap to take this word back out", "review": { "by": "agent", "on": "2026-12-15" } },
-    "live.sitAsPrefix": { "text": "点按一个字母来开始{ordinal}词。", "back": "Tap a letter to start the {ordinal} word.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "live.sitAsPrefix": { "text": "点一个字母，开始选{ordinal}词。", "back": "Tap one letter to start choosing the {ordinal} word.", "review": { "by": "agent", "on": "2026-12-15" } },
     "live.sitAsStarting": { "text": "以“{prefix}”开头", "back": "Starting with \"{prefix}\"", "review": { "by": "agent", "on": "2026-12-15" } },
     "live.sitAsNothing": { "text": "没有以这个开头的词。请重新开始这个词。", "back": "Nothing starts that way. Start the word over.", "review": { "by": "agent", "on": "2026-12-15" } },
     "live.sitAsBack": { "text": "退回一个字母", "back": "Back a letter", "review": { "by": "agent", "on": "2026-12-15" } },
