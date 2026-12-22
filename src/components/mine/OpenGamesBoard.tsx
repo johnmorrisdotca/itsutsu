@@ -7,8 +7,7 @@ import { CELL, HEAD, ROW_CLASS, TABLE_CLASS, TABLE_HEAD_CLASS } from "@/componen
 import { IpCell, XpCell, ipHeadTitle } from "@/components/players/recordTrailing";
 import { BUTTON_BASE, BUTTON_STRONG, PANEL_CLASS, SECTION_TITLE, TABLE_SCROLL } from "@/components/ui/ui.constants";
 import { LevelName } from "@/components/xp/LevelName";
-import { STONE_DISPLAY } from "@/lib/gomoku/gomoku.constants";
-import { seatName } from "@/lib/gomoku/seatWords";
+import { seatName, stoneName } from "@/lib/gomoku/seatWords";
 import { currentSpeaker } from "@/lib/i18n/currentLocale";
 import type { Speaker } from "@/lib/i18n/i18n";
 import { weave } from "@/lib/i18n/weave";
@@ -198,7 +197,7 @@ function SeatRow({ game, standing, say }: { game: GameSummary; standing: PosterS
           <LevelName level={standing.level} compact className="ml-2 text-muted" testId="open-game-level" />
         ) : null}
         <span className="block text-xs text-muted">
-          {copy.youPlay(say.pairName(STONE_DISPLAY[game.openSeat === "black" ? "black" : "white"].label, STONE_DISPLAY[game.openSeat === "black" ? "black" : "white"].kanji).text)}
+          {copy.youPlay(stoneName(say, game.openSeat === "black" ? "black" : "white"))}
         </span>
       </td>
       <td className={CELL} data-testid="open-game-rating">

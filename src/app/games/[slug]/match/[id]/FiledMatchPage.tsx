@@ -17,7 +17,7 @@ import { LocalTime } from "@/components/ui/LocalTime";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { PlayerName } from "@/components/players/PlayerName";
 import { STONE_DISPLAY } from "@/lib/gomoku/gomoku.constants";
-import { pairedText, seatName } from "@/lib/gomoku/seatWords";
+import { pairedText, seatName, stoneName } from "@/lib/gomoku/seatWords";
 import { variantName } from "@/lib/gomoku/variantCopy";
 import { currentSpeaker } from "@/lib/i18n/currentLocale";
 import type { Speaker } from "@/lib/i18n/i18n";
@@ -388,7 +388,7 @@ function FiledMatch({
             {againIn !== null ? (
               <ChallengeButton
                 rematch={game.id}
-                label={say.say("gamepages.playAgainAs", { colour: pairedText(say, STONE_DISPLAY[againIn].label, STONE_DISPLAY[againIn].kanji) })}
+                label={say.say("gamepages.playAgainAs", { colour: pairedText(say, stoneName(say, againIn), STONE_DISPLAY[againIn].kanji) })}
                 strong
               />
             ) : null}

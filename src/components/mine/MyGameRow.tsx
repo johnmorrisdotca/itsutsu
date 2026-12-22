@@ -4,7 +4,7 @@ import Link from "@/components/ui/Link";
 import { RowMenu } from "@/components/ui/RowMenu";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG, RAISED_LINK, STRETCHED_HOST } from "@/components/ui/ui.constants";
 import { STONES, STONE_DISPLAY } from "@/lib/gomoku/gomoku.constants";
-import { seatName } from "@/lib/gomoku/seatWords";
+import { seatName, stoneName } from "@/lib/gomoku/seatWords";
 import { currentSpeaker } from "@/lib/i18n/currentLocale";
 import type { Speaker } from "@/lib/i18n/i18n";
 import { matchPath } from "@/lib/gomoku/slugs";
@@ -53,7 +53,7 @@ function tagOf(tags: ReadonlyMap<string, NameTag>, memberId: string | null): Nam
 /** "3 days ago", the way a list of games reads it, and a list of puzzles solved. */
 /** A colour as the reader's language says it, with the kanji beside it for a reader of English: "Black 黒", "黒". */
 function colourWords(seat: "black" | "white", say: Speaker): string {
-  const shown = say.pairName(STONE_DISPLAY[seat].label, STONE_DISPLAY[seat].kanji);
+  const shown = say.pairName(stoneName(say, seat), STONE_DISPLAY[seat].kanji);
   return shown.kanji === null ? shown.text : `${shown.text} ${shown.kanji}`;
 }
 

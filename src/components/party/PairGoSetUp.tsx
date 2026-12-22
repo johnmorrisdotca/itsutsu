@@ -84,7 +84,7 @@ export function PairGoSetUp({ appearance, onStart, ready, online }: PairGoSetUpP
             <div key={stone} className="flex min-w-0 flex-col gap-1.5" data-testid="pairgo-team" data-stone={stone}>
               <p className="flex items-center gap-2 text-sm font-semibold">
                 <PairStone stone={stone} appearance={appearance} />
-                <Paired en={STONE_DISPLAY[stone].label} kanji={STONE_DISPLAY[stone].kanji} kanjiClassName="font-normal" />
+                <Paired en={stoneName(say, stone)} kanji={STONE_DISPLAY[stone].kanji} kanjiClassName="font-normal" />
               </p>
               {PAIR_SEATS.filter((seat) => seat.stone === stone).map(({ place }) => {
                 const seat = pairPlayer(NO_NAMES, stone, place, STONES.black, say);

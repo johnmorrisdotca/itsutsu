@@ -9,6 +9,7 @@ import {
   UNREADABLE_DISPLAY,
 } from "@/lib/gomoku/advantage.constants";
 import { STONE_DISPLAY, STONES } from "@/lib/gomoku/gomoku.constants";
+import { stoneName } from "@/lib/gomoku/seatWords";
 import { SectionTitle } from "@/components/ui/Controls";
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
 import { gameCopy } from "./game.constants";
@@ -44,9 +45,10 @@ export function AdvantagePanel({ session }: { session: GameSession }) {
 
 /** The name of a colour, as this game's seat labels have it. */
 function SideName({ stone }: { stone: Stone }) {
+  const say = useSpeaker();
   return (
     <span>
-      <Paired en={STONE_DISPLAY[stone].label} kanji={STONE_DISPLAY[stone].kanji} kanjiClassName="text-muted" />
+      <Paired en={stoneName(say, stone)} kanji={STONE_DISPLAY[stone].kanji} kanjiClassName="text-muted" />
     </span>
   );
 }

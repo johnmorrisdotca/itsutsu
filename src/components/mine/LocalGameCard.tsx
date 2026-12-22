@@ -6,7 +6,7 @@ import { useState } from "react";
 
 import { loadSnapshot, type GameSnapshot } from "@/components/game/gameStorage";
 
-import { STONE_DISPLAY } from "@/lib/gomoku/gomoku.constants";
+import { stoneName } from "@/lib/gomoku/seatWords";
 import { playPath } from "@/lib/gomoku/slugs";
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
 import { weave } from "@/lib/i18n/weave";
@@ -41,7 +41,7 @@ export function LocalGameCard() {
         {weave(say.say("mine.cardLocal", {
           board: boardWords(snapshot.settings.variant, snapshot.settings.size, say),
           moves: say.count("count.move", snapshot.moves.length),
-          who: say.pairName(STONE_DISPLAY[toPlay].label, STONE_DISPLAY[toPlay].kanji).text,
+          who: stoneName(say, toPlay),
         }), { game: <GameName variant={snapshot.settings.variant} /> })}
       </span>
     </GoingCard>

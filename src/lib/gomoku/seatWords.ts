@@ -12,8 +12,9 @@ import type { Seat, Stone } from "./gomoku.types";
  * nobody gave a name to. Apart from `gomoku.constants.ts`, which only names.
  */
 
-/** "Black" or "黒". Lower-cased where a sentence wants it ("black"), which a kanji does not change. */
+/** "Black", "黒" or "Noir". Lower-cased where a sentence wants it ("black"), which a kanji does not change. */
 export function stoneName(say: Speaker, stone: Stone): string {
+  if (say.locale !== "en" && say.locale !== "ja") return say.say(stone === "black" ? "rulespage.stone.black" : "rulespage.stone.white");
   const { label, kanji } = STONE_DISPLAY[stone];
   return say.pairName(label, kanji).text;
 }
