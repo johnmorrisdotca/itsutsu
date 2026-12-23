@@ -66,8 +66,8 @@ importers:
         specifier: 1.23.0
         version: 1.23.0
       '@johnmorrisdotca/kyuubu':
-        specifier: 1.16.0
-        version: 1.16.0(react@19.2.8)
+        specifier: 1.16.2
+        version: 1.16.2(react@19.2.8)
       '@johnmorrisdotca/meikyuu':
         specifier: 3.5.0
         version: 3.5.0
@@ -597,8 +597,8 @@ packages:
     resolution: {integrity: sha512-LIVCHHW4L8sUrZTSLY1XTSxNV/RR0XTk2y31s+NiTxA83MIbDNjmTckls2zjHgX4/+4CeJNeY+OgYISkDjRjNA==}
     engines: {node: '>=24'}
 
-  '@johnmorrisdotca/kyuubu@1.16.0':
-    resolution: {integrity: sha512-4CLjcbJJTlWcetuKhhIgmlNu0xJGBaBzYuk8anlKSv72zaWILDvSktENEt26yhBJV/VqKmWMjcM/uLy+awb7xA==}
+  '@johnmorrisdotca/kyuubu@1.16.2':
+    resolution: {integrity: sha512-NRKQBAsLhO0GNJvQQpeWDoOIsEFHS/rSGqfu4OmSBL9JmASNlbH6M+HCiydHi+VdMJc+F+d44XGkcD+rZZS1xg==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -3370,7 +3370,7 @@ snapshots:
 
   '@johnmorrisdotca/kuni@1.23.0': {}
 
-  '@johnmorrisdotca/kyuubu@1.16.0(react@19.2.8)':
+  '@johnmorrisdotca/kyuubu@1.16.2(react@19.2.8)':
     optionalDependencies:
       react: 19.2.8
 
