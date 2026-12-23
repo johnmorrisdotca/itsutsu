@@ -421,7 +421,7 @@ export const TIER_SPECS: Record<BotTier, TierSpec> = {
    * She swings between exactly the two weights the other characters sit at —
    * Rafa's 0.3 and Ingrid's 2.4 — holding each for six turns. So a game against
    * her has a shape: she hounds you for a while, then goes quiet and answers
-   * everything, then comes back. The owner: "each move we don't know if they will do
+   * everything, then comes back. John: "each move we don't know if they will do
    * a string of attacks or defense".
    *
    * Runs and not a coin flip, and taken from the MOVE NUMBER rather than a die.
@@ -447,7 +447,7 @@ export const TIER_SPECS: Record<BotTier, TierSpec> = {
   /*
    * Mina Park: Razryad's strength, and defensive because she cannot yet plan.
    *
-   * The owner, on why a defensive player is often a beginner rather than a
+   * John, on why a defensive player is often a beginner rather than a
    * strategist: "sometimes kids are like that... very defensive because they
    * are reacting and not planning". So her style is not a preference she chose
    * — it is what is left when there is no plan. Razryad's knobs answer what is
@@ -470,7 +470,7 @@ export const TIER_SPECS: Record<BotTier, TierSpec> = {
   /*
    * Kenji Arakawa and Li Wenjing: the best attack and the best defence.
    *
-   * The owner asked for "bots that are super good at defending the best defense...
+   * John asked for "bots that are super good at defending the best defense...
    * and ones that are the most offensive best attack", and these are those —
    * Meijin's knobs and 国手's, pointed.
    *
