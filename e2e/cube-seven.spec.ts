@@ -1,6 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 
 import { countsAsMove, decodeCubeMoves, moveNotation } from "@johnmorrisdotca/kyuubu";
+import { CUBE_ZOOM } from "../src/components/puzzles/cube.constants";
 import { PUZZLE_SLUGS } from "../src/lib/gomoku/slugs";
 import { generatePuzzle } from "../src/lib/puzzles/generate";
 import { freshPuzzleSeed, ready } from "./support";
@@ -120,6 +121,8 @@ test.describe("the Cube at 6×6 and 7×7", () => {
     await page.goto(`${AT}/play?size=7&level=medium&seed=${freshPuzzleSeed()}`);
     await ready(page, "puzzle-play");
     await expect(page.getByTestId("cube-move-count")).toHaveText("0 moves");
+    // The page shows the scramble turning first, and a sticker measured on a layer in motion is not where it comes to rest.
+    await settledCube(page);
     // The front's centre sticker: slots run U R F D L B, forty-nine to a face, so the front starts at 98 and its centre is 98 + 24.
     const sticker = page.locator('[data-kyuubu] [data-slot="122"]');
     const box = (await sticker.boundingBox())!;
@@ -147,6 +150,8 @@ test.describe("the Cube at 6×6 and 7×7", () => {
     test("a 7×7 fits the screen, zooms in on its stickers and back, and a finger's drag turns a layer", async ({ page }) => {
       await page.goto(`${AT}/play?size=7&level=medium&seed=${freshPuzzleSeed()}`);
       await ready(page, "puzzle-play");
+      // Measured at rest: a sticker still turning in the scramble is wider, and a finger put where it was can land on the seam between two layers, which turns both.
+      await settledCube(page);
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
       const cube = (await page.getByTestId("cube").boundingBox())!;
       expect(cube.width).toBeGreaterThan(250);
@@ -158,6 +163,7 @@ test.describe("the Cube at 6×6 and 7×7", () => {
       await page.getByTestId("cube-zoom-in").click();
       await page.getByTestId("cube-zoom-in").click();
       await page.getByTestId("cube-zoom-in").click();
+      await expect(page.getByTestId("cube-zoomed")).toHaveAttribute("data-zoom", String(CUBE_ZOOM.max));
       await expect.poll(widthOf).toBeGreaterThan(first * 1.5);
       const near = (await page.locator('[data-kyuubu] [data-slot="122"]').boundingBox())!;
       expect(near.width).toBeGreaterThan(small.width * 1.5);
