@@ -96,11 +96,11 @@ describe("appliedNarrowings", () => {
    * id, never their name, the same rule playerPath enforces everywhere else.
    */
   it("gives a non-removable player chip a link to the player's own page, by id", () => {
-    const player = { name: "Hanako Morris", memberId: "member-id-1", removable: false };
+    const player = { name: "Sakura Sample", memberId: "member-id-1", removable: false };
     const [chip] = appliedNarrowings({ ...NONE, player });
     expect(chip).toMatchObject({
       key: "player",
-      label: "Hanako M.'s games",
+      label: "Sakura S.'s games",
       href: "/players/member-id-1",
     });
   });
@@ -166,9 +166,9 @@ describe("appliedNarrowings", () => {
    * found it — a filter a reader is invited to take off and cannot.
    */
   it("clears member, not player, when the player arrived by id", () => {
-    const byId = { name: "Hanako Morris", memberId: "m-1", removable: true, via: "member" as const };
+    const byId = { name: "Sakura Sample", memberId: "m-1", removable: true, via: "member" as const };
     expect(appliedNarrowings({ ...NONE, player: byId })).toMatchObject([
-      { key: "player", label: "Hanako M.'s games", clears: "member" },
+      { key: "player", label: "Sakura S.'s games", clears: "member" },
     ]);
     const byName = { name: "Alice", memberId: null, removable: true };
     expect(appliedNarrowings({ ...NONE, player: byName })[0].clears).toBeUndefined();
@@ -176,13 +176,13 @@ describe("appliedNarrowings", () => {
 
   /*
    * THE CHIP PRINTS A NAME THE WAY EVERY LIST DOES. The rows under it read
-   * "Hanako M." by the 0.133.0 rule, so a chip reading "Hanako Morris's games"
+   * "Sakura S." by the 0.133.0 rule, so a chip reading "Sakura Sample's games"
    * put the whole name on display in the one place the page says who it is
    * about. It asks `shownName`, so a program keeps its whole name here too.
    */
   it("labels a player by first name and initial, as every list shows them", () => {
-    const person = { name: "Hanako Morris", memberId: "m-1", removable: true };
-    expect(appliedNarrowings({ ...NONE, player: person })[0].label).toBe("Hanako M.'s games");
+    const person = { name: "Sakura Sample", memberId: "m-1", removable: true };
+    expect(appliedNarrowings({ ...NONE, player: person })[0].label).toBe("Sakura S.'s games");
     const single = { name: "Alice", memberId: null, removable: true };
     expect(appliedNarrowings({ ...NONE, player: single })[0].label).toBe("Alice's games");
   });
@@ -195,14 +195,14 @@ describe("appliedNarrowings", () => {
    */
   it("says a pair the query applied, and takes it off with the player", () => {
     const player = {
-      name: "Hanako Morris",
+      name: "Sakura Sample",
       memberId: "id-1",
       removable: true,
       via: "member" as const,
       against: { name: "Dan", memberId: "id-2" },
     };
     expect(appliedNarrowings({ ...NONE, player, outcome: "won" })).toMatchObject([
-      { key: "player", label: "Hanako M.'s games", clears: "member", alsoClears: ["against"] },
+      { key: "player", label: "Sakura S.'s games", clears: "member", alsoClears: ["against"] },
       { key: "against", label: "against Dan", phrase: { key: "rivalry.against", vars: { name: "Dan" } } },
       { key: "outcome", label: "Won" },
     ]);

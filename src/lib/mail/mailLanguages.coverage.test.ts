@@ -33,7 +33,7 @@ import { noticeMail } from "./noticeMail";
  */
 
 
-const NAMES = ["Itsutsu", "Hanako", "Kuro", "Kenji", "Tanaka", "Morris", "ID", "retired-game", "Cờ ca-rô"];
+const NAMES = ["Itsutsu", "Sakura", "Kuro", "Kenji", "Tanaka", "Sample", "ID", "retired-game", "Cờ ca-rô"];
 const STOP = "https://itsutsu.com/stop/t0k3n";
 const DAY = 24 * 60 * 60 * 1000;
 const start = new Date("2026-09-21T10:00:00Z");
@@ -42,7 +42,7 @@ const base: GameOverSummary = {
   gameId: "k3m9-p2qx",
   variant: "reversi",
   facts: { outcome: "decided", winner: "black", reason: "count", score: { kind: "discs", black: 38, white: 26 } },
-  names: { black: "Hanako Morris", white: "Kuro Tanaka" },
+  names: { black: "Sakura Sample", white: "Kuro Tanaka" },
   moveCount: 60,
   startedAt: start,
   endedAt: new Date(start.getTime() + 2 * DAY),
@@ -157,10 +157,10 @@ describe("a notice in each language", () => {
     expect(won.text).toContain("レーティングが12上がりました。");
     expect(won.text).toContain("60手、2日間かかって終わりました。");
     const lost = noticeMail(over("white"), "a@example.test", base, STOP, say);
-    expect(lost.subject).toBe("リバーシの対局はHanako M.さんの勝ちでした");
+    expect(lost.subject).toBe("リバーシの対局はSakura S.さんの勝ちでした");
     expect(lost.text).toContain("レーティングが12下がりました。");
     const draw = noticeMail(over("white", null), "a@example.test", { ...base, facts: { outcome: "decided", winner: null, reason: "boardFull", score: null }, ratingChange: null }, STOP, say);
-    expect(draw.subject).toBe("リバーシの対局はHanako M.さんとの引き分けでした");
+    expect(draw.subject).toBe("リバーシの対局はSakura S.さんとの引き分けでした");
     // A colour is nobody's name and takes no polite ending.
     const nameless = noticeMail(over("black"), "a@example.test", { ...base, names: { black: "", white: "" } }, STOP, say);
     expect(nameless.subject).toBe("リバーシで白に勝ちました");

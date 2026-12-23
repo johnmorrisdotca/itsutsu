@@ -167,8 +167,8 @@ test.describe("the pages that stay open", () => {
      *
      * It was the same concern the owner had raised from the other side. He asked for
      * his twelve-year-old's surname off the site's lists, and this handed it to
-     * strangers in a link: the page read "Hanako M." and the href beside it
-     * read /players/hanako-morris.
+     * strangers in a link: the page read "Sakura S." and the href beside it
+     * read /players/sakura-sample.
      *
      * Checked against the MARKUP rather than the rendered text, because that is
      * where the address lived. A signed-out reader must not be able to read a

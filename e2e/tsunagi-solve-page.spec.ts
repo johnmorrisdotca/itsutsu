@@ -10,7 +10,7 @@ import { ready } from "./support";
 /**
  * A Tsunagi solve's own page draws Tsunagi's board.
  *
- * The owner, 2026-09-26, on Hanachan's solve: "How is this a solved puzzle? buggy?"
+ * The owner, 2026-09-26, on another member's solve: "How is this a solved puzzle? buggy?"
  * The page had no Tsunagi branch and drew a blank white square, and it said the
  * answer was kept back "until tomorrow", which is not true of a level: a level
  * is the same board for good. Now somebody else's answer to a level the reader

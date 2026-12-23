@@ -25,18 +25,18 @@ describe("recordAddress", () => {
   it("puts an implied player into the query and never into the page's own address", () => {
     const { query, flat } = recordAddress(
       { size: "9", page: "2" },
-      { impliedPlayer: { name: "Hanako Morris", memberId: "abc123" } },
+      { impliedPlayer: { name: "Sakura Sample", memberId: "abc123" } },
     );
-    expect(query.player).toBe("Hanako Morris");
+    expect(query.player).toBe("Sakura Sample");
     expect(flat.player).toBeUndefined();
     // And nothing else about the implied filter leaked in under another key.
     expect(flat).toEqual({ size: "9", page: "2" });
-    expect(Object.values(flat)).not.toContain("Hanako Morris");
+    expect(Object.values(flat)).not.toContain("Sakura Sample");
   });
 
   it("still folds an implied player in when the reader's own params are empty", () => {
-    const { query, flat } = recordAddress({}, { impliedPlayer: { name: "Hanako Morris", memberId: null } });
-    expect(query).toEqual({ player: "Hanako Morris" });
+    const { query, flat } = recordAddress({}, { impliedPlayer: { name: "Sakura Sample", memberId: null } });
+    expect(query).toEqual({ player: "Sakura Sample" });
     expect(flat).toEqual({});
   });
 

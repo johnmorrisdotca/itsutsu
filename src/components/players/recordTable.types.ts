@@ -204,7 +204,7 @@ export type RecordOf = {
    *
    * The name still decides which games are counted, because a record hangs off a
    * folded name; the id decides how the link ASKS for them, so that a page
-   * showing "Hanako M." is not also publishing "Hanako Morris" in the href of
+   * showing "Sakura S." is not also publishing "Sakura Sample" in the href of
    * every number on it. `gamesHref` says why at length. A row with no member
    * behind it — a kept record, a name typed in at one screen — leaves it out and
    * the name is the address, because the name is all it has.

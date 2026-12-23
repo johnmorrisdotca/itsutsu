@@ -23,7 +23,7 @@ export async function lookUpPlayer(slug: string) {
    * AN ID FIRST, A NAME AFTER. Every link to a person now builds
    * `/players/<id>` — see `playerPath` — because a link built from the name
    * put a member's whole surname in the markup of every page that named them,
-   * under a screen that was carefully showing only "Hanako M.".
+   * under a screen that was carefully showing only "Sakura S.".
    *
    * The name reading stays underneath and is not a fallback in the apologetic
    * sense: a kept record from another site, or a name typed into a game at one

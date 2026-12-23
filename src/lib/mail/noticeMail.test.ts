@@ -15,7 +15,7 @@ const reversi: GameOverSummary = {
   gameId: "k3m9-p2qx",
   variant: "reversi",
   facts: { outcome: "decided", winner: "black", reason: "count", score: { kind: "discs", black: 38, white: 26 } },
-  names: { black: "Hanako Morris", white: "Kuro Tanaka" },
+  names: { black: "Sakura Sample", white: "Kuro Tanaka" },
   moveCount: 60,
   startedAt: start,
   endedAt: new Date(start.getTime() + 2 * DAY),
@@ -40,16 +40,16 @@ describe("the email a finished game sends", () => {
 
   it("tells the other seat the same game from their side", () => {
     const { subject, text } = gameOverWords(reversi, "white");
-    expect(subject).toBe("Hanako M. won your game of Reversi");
-    expect(text).toContain("You lost your game of Reversi to Hanako M.");
-    expect(text).toContain("Hanako M. had more discs at the end.");
+    expect(subject).toBe("Sakura S. won your game of Reversi");
+    expect(text).toContain("You lost your game of Reversi to Sakura S.");
+    expect(text).toContain("Sakura S. had more discs at the end.");
     expect(text).toContain("Your rating went down 12.");
   });
 
   it("says a draw is a draw, with the board's own reason and no rating line where nothing moved", () => {
     const drawn: GameOverSummary = { ...reversi, facts: { outcome: "decided", winner: null, reason: "boardFull", score: null }, ratingChange: null };
     const { subject, text } = gameOverWords(drawn, "white");
-    expect(subject).toBe("Your game of Reversi with Hanako M. was a draw");
+    expect(subject).toBe("Your game of Reversi with Sakura S. was a draw");
     expect(text).toContain("The board filled with nobody winning.");
     expect(text).not.toContain("rating");
     expect(text).not.toContain("Discs");
@@ -63,15 +63,15 @@ describe("the email a finished game sends", () => {
   });
 
   it("carries the footer and the way to the reader's games, like every notice", () => {
-    const mail = noticeMail(over("black"), "hanako@example.test", reversi, STOP);
-    expect(mail.to).toBe("hanako@example.test");
+    const mail = noticeMail(over("black"), "sakura@example.test", reversi, STOP);
+    expect(mail.to).toBe("sakura@example.test");
     expect(mail.subject).toBe("You won at Reversi against Kuro T.");
     expect(mail.text).toContain("Your games:\nhttps://itsutsu.com/play");
     expect(mail.text).toContain("hello@itsutsu.com");
   });
 
   it("says how to stop getting it, naming the kind it is, in every notice", () => {
-    const over_ = noticeMail(over("black"), "hanako@example.test", reversi, STOP);
+    const over_ = noticeMail(over("black"), "sakura@example.test", reversi, STOP);
     expect(over_.text).toContain("To stop emails telling you a game of yours has finished, or any email from Itsutsu:\nhttps://itsutsu.com/stop/t0k3n");
     const turn = noticeMail({ kind: "your-turn", gameId: "g", stone: "white", memberId: "m" }, "kuro@example.test", null, STOP);
     expect(turn.text).toContain("To stop emails telling you it is your turn, or any email from Itsutsu:\nhttps://itsutsu.com/stop/t0k3n");
@@ -89,7 +89,7 @@ describe("the email a finished game sends", () => {
   });
 
   it("names a seat nobody named by its colour, never with a blank", () => {
-    const { subject } = gameOverWords({ ...reversi, names: { black: "Hanako Morris", white: "" } }, "black");
+    const { subject } = gameOverWords({ ...reversi, names: { black: "Sakura Sample", white: "" } }, "black");
     expect(subject).toBe("You won at Reversi against White");
   });
 });

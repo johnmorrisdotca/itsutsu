@@ -15,7 +15,7 @@ type FeedLine<K extends FeedKind> = {
   at: string;
   /** Who the line is about. */
   who: FeedPerson;
-  /** Whether that is the reader, which chooses "You beat…" over "Hanako beat…". */
+  /** Whether that is the reader, which chooses "You beat…" over "Sakura beat…". */
   you: boolean;
 };
 

@@ -51,20 +51,20 @@ function calls(source: string): string[] {
  * that one person — or a list whose marks come from elsewhere.
  */
 const UNMARKED: Record<string, { count: number; why: string }> = {
-  "src/app/games/[slug]/match/[id]/FiledMatchPage.tsx": { count: 2, why: "the game's title, 'Hanako vs Kuro': a heading" },
-  "src/app/messages/[memberId]/page.tsx": { count: 1, why: "'Messages with Hanako': a sentence heading the thread" },
+  "src/app/games/[slug]/match/[id]/FiledMatchPage.tsx": { count: 2, why: "the game's title, 'Sakura vs Kuro': a heading" },
+  "src/app/messages/[memberId]/page.tsx": { count: 1, why: "'Messages with Sakura': a sentence heading the thread" },
   "src/components/history/RivalryBoard.tsx": { count: 1, why: "the rivalry's two names as its headline, each with its level drawn large beside it" },
   "src/components/puzzles/PuzzleSolvePage.tsx": { count: 2, why: "whose solve this is, in the page's heading and its caption" },
   "src/components/puzzles/PuzzleRacePage.tsx": { count: 1, why: "a race's two seats, each named as the heading of its card" },
-  "src/components/feed/FeedLine.tsx": { count: 1, why: "a feed line is a sentence: 'Hanako won 70 IP'" },
-  "src/components/feed/FeedNewsLine.tsx": { count: 1, why: "a news line is a sentence: 'Hanako leads Reversi'" },
-  "src/components/inbox/InboxList.tsx": { count: 1, why: "an inbox item is a sentence: 'Hanako challenged you to Reversi'" },
-  "src/components/xp/AwardAbout.tsx": { count: 1, why: "what an award was for, in a sentence: 'beat Hanako'" },
-  "src/components/games/GameStats.tsx": { count: 1, why: "one word of a game card's figure line: 'most wins: Hanako'" },
-  "src/components/auth/AdminOperatorLog.tsx": { count: 1, why: "the operator's log, a sentence a line: 'shut Hanako'" },
+  "src/components/feed/FeedLine.tsx": { count: 1, why: "a feed line is a sentence: 'Sakura won 70 IP'" },
+  "src/components/feed/FeedNewsLine.tsx": { count: 1, why: "a news line is a sentence: 'Sakura leads Reversi'" },
+  "src/components/inbox/InboxList.tsx": { count: 1, why: "an inbox item is a sentence: 'Sakura challenged you to Reversi'" },
+  "src/components/xp/AwardAbout.tsx": { count: 1, why: "what an award was for, in a sentence: 'beat Sakura'" },
+  "src/components/games/GameStats.tsx": { count: 1, why: "one word of a game card's figure line: 'most wins: Sakura'" },
+  "src/components/auth/AdminOperatorLog.tsx": { count: 1, why: "the operator's log, a sentence a line: 'shut Sakura'" },
   "src/components/auth/AdminMembers.tsx": {
     count: 1,
-    why: "the operator's own list: whole names for telling two Hanakos apart, with the kind badge; a table for administering, not for reading who plays",
+    why: "the operator's own list: whole names for telling two Sakuras apart, with the kind badge; a table for administering, not for reading who plays",
   },
   "src/components/about/MeasuredGrades.tsx": {
     count: 1,

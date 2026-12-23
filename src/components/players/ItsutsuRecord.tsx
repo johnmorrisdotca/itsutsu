@@ -43,7 +43,7 @@ export async function ItsutsuRecord({
   /**
    * Their id, which is what every link here CARRIES — the name decides which
    * games are counted, the id is how the address asks for them. A page showing
-   * "Hanako M." must not publish "Hanako Morris" in the href of every number on
+   * "Sakura S." must not publish "Sakura Sample" in the href of every number on
    * it; see `gamesHref`.
    */
   memberId?: string | null;

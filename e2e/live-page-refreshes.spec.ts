@@ -91,7 +91,7 @@ test.describe("a live page's own hand-backs keep the document", () => {
   test("sitting down at the free seat of a board reached from /play", async ({ browser, baseURL }) => {
     const stamp = Date.now().toString(36);
     // The first word carries the stamp: the list prints a first name and an initial.
-    const her = { email: `sitdown-her-${stamp}@example.test`, name: `Sitdown${stamp} Morris` };
+    const her = { email: `sitdown-her-${stamp}@example.test`, name: `Sitdown${stamp} Sample` };
     const john = { email: `sitdown-john-${stamp}@example.test`, name: `Table${stamp} John` };
 
     const herContext = await memberContext(browser, baseURL!, her);

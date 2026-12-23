@@ -19,7 +19,7 @@ const HER_ID = "h4n4k0jdxxxxxxxx";
 
 type Claimant = { memberId: string } | { name: string };
 type Claim = { ok: true; memberId: string; name: string; bound: boolean } | { ok: false };
-const CLAIMED = { ok: true, memberId: HER_ID, name: "Hanako Morris", bound: false } as const;
+const CLAIMED = { ok: true, memberId: HER_ID, name: "Sakura Sample", bound: false } as const;
 const verifyPhraseFor = vi.fn<(who: Claimant, words: readonly string[]) => Promise<Claim>>(async () => CLAIMED);
 
 const seatStandIn = vi.fn<(...args: unknown[]) => Promise<Record<string, unknown>>>(async () => ({
@@ -147,14 +147,14 @@ describe("POST /api/games/[id]/sit-as", () => {
    * wording everything else uses.
    */
   it("refuses a body that says a name instead of a member, without going near the words", async () => {
-    const response = await sitAs({ name: "Hanako Morris", words: WORDS });
+    const response = await sitAs({ name: "Sakura Sample", words: WORDS });
     expect(response.status).toBe(401);
     expect(verifyPhraseFor).not.toHaveBeenCalled();
     expect(seatStandIn).not.toHaveBeenCalled();
   });
 
   it("refuses anything that is not a member id, whatever it looks like", async () => {
-    for (const memberId of ["Hanako M.", "no", "UPPER1234567890x", "two--hyphens", "-leading"]) {
+    for (const memberId of ["Sakura S.", "no", "UPPER1234567890x", "two--hyphens", "-leading"]) {
       expect((await sitAs({ memberId, words: WORDS })).status, memberId).toBe(401);
     }
     expect(verifyPhraseFor).not.toHaveBeenCalled();
@@ -181,7 +181,7 @@ describe("POST /api/games/[id]/sit-as", () => {
     const [gameId, memberId, name] = seatStandIn.mock.calls[0] ?? [];
     expect(gameId).toBe("k3m9-p2qx");
     expect(memberId).toBe(HER_ID);
-    expect(name).toBe("Hanako Morris");
+    expect(name).toBe("Sakura Sample");
   });
 
   /*
@@ -191,7 +191,7 @@ describe("POST /api/games/[id]/sit-as", () => {
    */
   it("says who sat down by their shown name, never the full one", async () => {
     const said = (await (await sitAs({ memberId: HER_ID, words: WORDS })).json()) as { name?: string };
-    expect(said.name).toBe("Hanako M.");
+    expect(said.name).toBe("Sakura S.");
   });
 
   it("never says the words back, in the answer or in a cookie", async () => {

@@ -16,8 +16,8 @@ describe("readerFrom", () => {
   });
 
   it("gives a Google member the address folded, the id, and an account", () => {
-    const reader = readerFrom({ kind: "player", email: " Hanako@Example.Test ", code: "tea-house", exp: LATER }, "m1");
-    expect(reader).toEqual({ signedIn: true, email: "hanako@example.test", memberId: "m1", hasAccount: true });
+    const reader = readerFrom({ kind: "player", email: " Sakura@Example.Test ", code: "tea-house", exp: LATER }, "m1");
+    expect(reader).toEqual({ signedIn: true, email: "sakura@example.test", memberId: "m1", hasAccount: true });
   });
 
   it("gives a session with an address and no member row no account", () => {

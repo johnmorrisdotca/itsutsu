@@ -127,8 +127,8 @@ describe("sortHref", () => {
   if (isRefusal(current)) throw new Error(current.error);
 
   it("keeps every other parameter, so the same rows are sorted", () => {
-    const href = sortHref("/history", at("sort=played:desc&player=Hanachan&pool=people"), current, SPEC.columns[1]);
-    expect(href).toContain("player=Hanachan");
+    const href = sortHref("/history", at("sort=played:desc&player=Sakuchan&pool=people"), current, SPEC.columns[1]);
+    expect(href).toContain("player=Sakuchan");
     expect(href).toContain("pool=people");
     expect(href).toContain("sort=moves%3Adesc");
   });

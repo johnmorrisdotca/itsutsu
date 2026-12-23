@@ -84,9 +84,9 @@ describe("who a notice is written to", () => {
 
   it("leaves out a member who stopped that kind, and only that kind", async () => {
     const { memberAddresses } = await import("./sendNotice");
-    rows.set("m-1", { email: "hanako@example.test", emailNotify: true, preferences: { "mail.yourTurn": "on", "mail.gameOver": "off" }, lastSeenAt: AWAY });
+    rows.set("m-1", { email: "sakura@example.test", emailNotify: true, preferences: { "mail.yourTurn": "on", "mail.gameOver": "off" }, lastSeenAt: AWAY });
     expect(await memberAddresses.addressOf("m-1", "game-over")).toBeNull();
-    expect(await memberAddresses.addressOf("m-1", "your-turn")).toBe("hanako@example.test");
+    expect(await memberAddresses.addressOf("m-1", "your-turn")).toBe("sakura@example.test");
   });
 
   it("leaves out a member who stopped all of it, whatever each kind says", async () => {

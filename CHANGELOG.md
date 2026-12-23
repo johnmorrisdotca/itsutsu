@@ -2475,7 +2475,7 @@ The site calls itself **Beta** whatever the number says: real accounts and persi
 - A game's rules page shows the games people have actually played of it, with the count leading to all of them and each game to its own replay
 
 ## 0.121.0
-- A member is shown by their first name and an initial — Hanako M. — on every board, list, ladder and picker. The link still leads to them, the computer players keep their whole names, and the operator's own list still shows who is who
+- A member is shown by their first name and an initial — Sakura S. — on every board, list, ladder and picker. The link still leads to them, the computer players keep their whole names, and the operator's own list still shows who is who
 
 ## 0.120.0
 - A game you are playing, and a game already filed, both show the moves that got them there — click one on a filed game to jump straight to that position

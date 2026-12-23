@@ -110,7 +110,7 @@ const OPERATOR = { memberId: "op1dxxxxxxxxxxxx", email: "operator@example.test" 
 
 function member(overrides: Row & { id: string }): Row {
   return {
-    name: "Hanako",
+    name: "Sakura",
     email: `${overrides.id}@example.test`,
     botTier: null,
     unclaimableBecause: null,
@@ -144,10 +144,10 @@ function game(overrides: Row & { id: string }): Row {
 const rating = (overrides: Row = {}): Row => ({ key: "little hana", name: RECORD, memberId: null, ...overrides });
 const standing = (variant: string, overrides: Row = {}): Row => ({ key: "little hana", variant, name: RECORD, memberId: null, ...overrides });
 
-const HANAKO = "hanako0000xxxxxx";
+const SAKURA = "sakura0000xxxxxx";
 
 beforeEach(() => {
-  members = [member({ id: HANAKO })];
+  members = [member({ id: SAKURA })];
   players = [];
   standings = [];
   games = [];
@@ -158,7 +158,7 @@ beforeEach(() => {
 
 describe("what a claim refuses", () => {
   it("refuses a blank name without asking the database", async () => {
-    expect(await previewClaim("   ", HANAKO)).toEqual({ ok: false, reason: "no-name" });
+    expect(await previewClaim("   ", SAKURA)).toEqual({ ok: false, reason: "no-name" });
     expect(asked.memberLookups).toBe(0);
   });
 
@@ -174,26 +174,26 @@ describe("what a claim refuses", () => {
    */
   for (const reason of Object.values(UNCLAIMABLE_REASONS)) {
     it(`attaches nothing to a member marked ${reason}`, async () => {
-      members = [member({ id: HANAKO, unclaimableBecause: reason })];
+      members = [member({ id: SAKURA, unclaimableBecause: reason })];
       players = [rating()];
-      expect(await previewClaim(RECORD, HANAKO)).toEqual({ ok: false, reason: "member-unclaimable" });
+      expect(await previewClaim(RECORD, SAKURA)).toEqual({ ok: false, reason: "member-unclaimable" });
     });
   }
 
   it("attaches nothing to a computer player, marked or not", async () => {
-    members = [member({ id: HANAKO, botTier: "dan" })];
+    members = [member({ id: SAKURA, botTier: "dan" })];
     players = [rating()];
-    expect(await previewClaim(RECORD, HANAKO)).toEqual({ ok: false, reason: "member-unclaimable" });
+    expect(await previewClaim(RECORD, SAKURA)).toEqual({ ok: false, reason: "member-unclaimable" });
   });
 
   it("refuses a member with no name, since a claimed rating is shown under it", async () => {
-    members = [member({ id: HANAKO, name: "  " })];
+    members = [member({ id: SAKURA, name: "  " })];
     players = [rating()];
-    expect(await previewClaim(RECORD, HANAKO)).toEqual({ ok: false, reason: "member-nameless" });
+    expect(await previewClaim(RECORD, SAKURA)).toEqual({ ok: false, reason: "member-nameless" });
   });
 
   it("never claims a name kept for a remembered or honorary player", async () => {
-    expect(await previewClaim("Chibi", HANAKO)).toEqual({ ok: false, reason: "record-unclaimable" });
+    expect(await previewClaim("Chibi", SAKURA)).toEqual({ ok: false, reason: "record-unclaimable" });
   });
 
   for (const [marked, row] of [
@@ -205,70 +205,70 @@ describe("what a claim refuses", () => {
       members.push(member({ id: "namesakexxxxxxxx", name: RECORD, ...row }));
       players = [rating()];
       games = [game({ id: "g1" })];
-      expect(await previewClaim(RECORD, HANAKO)).toEqual({ ok: false, reason: "record-unclaimable" });
+      expect(await previewClaim(RECORD, SAKURA)).toEqual({ ok: false, reason: "record-unclaimable" });
     });
   }
 
   it("refuses a name another member goes by, however it is spaced or cased", async () => {
     members.push(member({ id: "otherxxxxxxxxxxx", name: "little   HANA" }));
     players = [rating()];
-    expect(await previewClaim(RECORD, HANAKO)).toEqual({ ok: false, reason: "name-held" });
+    expect(await previewClaim(RECORD, SAKURA)).toEqual({ ok: false, reason: "name-held" });
   });
 
   it("refuses a record whose rating already belongs to somebody", async () => {
     players = [rating({ memberId: "otherxxxxxxxxxxx" })];
-    expect(await previewClaim(RECORD, HANAKO)).toEqual({ ok: false, reason: "already-claimed" });
+    expect(await previewClaim(RECORD, SAKURA)).toEqual({ ok: false, reason: "already-claimed" });
   });
 
   it("refuses a record with a per-game standing that already belongs to somebody", async () => {
     players = [rating()];
     standings = [standing("renju", { memberId: "otherxxxxxxxxxxx" })];
-    expect(await previewClaim(RECORD, HANAKO)).toEqual({ ok: false, reason: "already-claimed" });
+    expect(await previewClaim(RECORD, SAKURA)).toEqual({ ok: false, reason: "already-claimed" });
   });
 
   it("refuses a record with a seat under the name that already carries somebody's id", async () => {
     games = [game({ id: "g1" }), game({ id: "g2", whiteName: RECORD, blackName: "Rival", whiteMemberId: "otherxxxxxxxxxxx" })];
-    expect(await previewClaim(RECORD, HANAKO)).toEqual({ ok: false, reason: "already-claimed" });
+    expect(await previewClaim(RECORD, SAKURA)).toEqual({ ok: false, reason: "already-claimed" });
   });
 
   it("refuses a name with nothing under it", async () => {
-    expect(await previewClaim(RECORD, HANAKO)).toEqual({ ok: false, reason: "nothing-to-claim" });
+    expect(await previewClaim(RECORD, SAKURA)).toEqual({ ok: false, reason: "nothing-to-claim" });
   });
 
   it("refuses when everything under the name is this member's already", async () => {
-    players = [rating({ memberId: HANAKO })];
-    games = [game({ id: "g1", blackMemberId: HANAKO })];
-    expect(await previewClaim(RECORD, HANAKO)).toEqual({ ok: false, reason: "nothing-to-claim" });
+    players = [rating({ memberId: SAKURA })];
+    games = [game({ id: "g1", blackMemberId: SAKURA })];
+    expect(await previewClaim(RECORD, SAKURA)).toEqual({ ok: false, reason: "nothing-to-claim" });
   });
 
   it("refuses a second rating for a member who already has one", async () => {
-    players = [rating(), { key: "hanako", name: "Hanako", memberId: HANAKO }];
-    expect(await previewClaim(RECORD, HANAKO)).toEqual({ ok: false, reason: "has-standing" });
+    players = [rating(), { key: "sakura", name: "Sakura", memberId: SAKURA }];
+    expect(await previewClaim(RECORD, SAKURA)).toEqual({ ok: false, reason: "has-standing" });
   });
 
   it("refuses a second standing at a game the member already stands at", async () => {
-    standings = [standing("renju"), { key: "hanako", variant: "renju", name: "Hanako", memberId: HANAKO }];
-    expect(await previewClaim(RECORD, HANAKO)).toEqual({ ok: false, reason: "has-standing" });
+    standings = [standing("renju"), { key: "sakura", variant: "renju", name: "Sakura", memberId: SAKURA }];
+    expect(await previewClaim(RECORD, SAKURA)).toEqual({ ok: false, reason: "has-standing" });
   });
 });
 
 describe("what a claim would move", () => {
   it("takes a standing at a game the member has none at, beside one they do", async () => {
-    standings = [standing("renju"), { key: "hanako", variant: "freestyle", name: "Hanako", memberId: HANAKO }];
-    expect(await previewClaim(RECORD, HANAKO)).toMatchObject({ ok: true, plan: { rating: false, standings: 1 } });
+    standings = [standing("renju"), { key: "sakura", variant: "freestyle", name: "Sakura", memberId: SAKURA }];
+    expect(await previewClaim(RECORD, SAKURA)).toMatchObject({ ok: true, plan: { rating: false, standings: 1 } });
   });
 
   it("goes to a member who goes by the name themselves", async () => {
-    members = [member({ id: HANAKO, name: "Little Hana" })];
+    members = [member({ id: SAKURA, name: "Little Hana" })];
     players = [rating()];
-    expect(await previewClaim(RECORD, HANAKO)).toMatchObject({ ok: true, member: { id: HANAKO, name: "Little Hana" } });
+    expect(await previewClaim(RECORD, SAKURA)).toMatchObject({ ok: true, member: { id: SAKURA, name: "Little Hana" } });
   });
 
   it("counts the games under the name that are already the member's, and binds only the rest", async () => {
-    games = [game({ id: "g1" }), game({ id: "g2", blackMemberId: HANAKO })];
-    expect(await previewClaim(RECORD, HANAKO)).toEqual({
+    games = [game({ id: "g1" }), game({ id: "g2", blackMemberId: SAKURA })];
+    expect(await previewClaim(RECORD, SAKURA)).toEqual({
       ok: true,
-      member: { id: HANAKO, name: "Hanako" },
+      member: { id: SAKURA, name: "Sakura" },
       plan: { games: 2, seats: 1, rating: false, standings: 0 },
     });
   });
@@ -276,7 +276,7 @@ describe("what a claim would move", () => {
   it("writes nothing when it only looks", async () => {
     players = [rating()];
     games = [game({ id: "g1" })];
-    await previewClaim(RECORD, HANAKO);
+    await previewClaim(RECORD, SAKURA);
     expect(players[0].memberId).toBeNull();
     expect(games[0].blackMemberId).toBeNull();
     expect(actions).toEqual([]);
@@ -290,7 +290,7 @@ describe("the claim", () => {
     players = [rating()];
     standings = [standing("freestyle"), standing("renju")];
     games = [
-      game({ id: "own", blackName: "Hanako", blackMemberId: HANAKO, winner: "black", lastMoveAt: at(1) }),
+      game({ id: "own", blackName: "Sakura", blackMemberId: SAKURA, winner: "black", lastMoveAt: at(1) }),
       game({ id: "won", winner: "black", lastMoveAt: at(2) }),
       game({ id: "lost", blackName: "Rival", whiteName: "LITTLE HANA", winner: "black", lastMoveAt: at(3) }),
       game({ id: "abandoned", result: "abandoned", winner: null, lastMoveAt: at(4) }),
@@ -302,24 +302,24 @@ describe("the claim", () => {
 
   it("moves the rating, the standings and the open seats, and counts the member's figures again", async () => {
     world();
-    const outcome = await claimRecord({ name: RECORD, memberId: HANAKO, by: OPERATOR });
+    const outcome = await claimRecord({ name: RECORD, memberId: SAKURA, by: OPERATOR });
     expect(outcome).toEqual({
       ok: true,
-      member: { id: HANAKO, name: "Hanako" },
+      member: { id: SAKURA, name: "Sakura" },
       plan: { games: 3, seats: 3, rating: true, standings: 2 },
     });
 
     // Theirs, and shown under their name, as a rename shows them.
-    expect(players).toEqual([rating({ memberId: HANAKO, name: "Hanako" })]);
+    expect(players).toEqual([rating({ memberId: SAKURA, name: "Sakura" })]);
     expect(standings.map((one) => [one.variant, one.memberId, one.name])).toEqual([
-      ["freestyle", HANAKO, "Hanako"],
-      ["renju", HANAKO, "Hanako"],
+      ["freestyle", SAKURA, "Sakura"],
+      ["renju", SAKURA, "Sakura"],
     ]);
 
     const seat = (id: string) => games.find((one) => one.id === id);
-    expect(seat("won")?.blackMemberId).toBe(HANAKO);
-    expect(seat("lost")?.whiteMemberId).toBe(HANAKO);
-    expect(seat("abandoned")?.blackMemberId).toBe(HANAKO);
+    expect(seat("won")?.blackMemberId).toBe(SAKURA);
+    expect(seat("lost")?.whiteMemberId).toBe(SAKURA);
+    expect(seat("abandoned")?.blackMemberId).toBe(SAKURA);
     // Still in play, refused, or somebody else's: none of these is the record's.
     expect(seat("active")?.blackMemberId).toBeNull();
     expect(seat("refused")?.blackMemberId).toBeNull();
@@ -333,13 +333,13 @@ describe("the claim", () => {
 
   it("keeps the act in the operator log, in counts and never the name", async () => {
     world();
-    await claimRecord({ name: RECORD, memberId: HANAKO, by: OPERATOR });
+    await claimRecord({ name: RECORD, memberId: SAKURA, by: OPERATOR });
     expect(actions).toHaveLength(1);
     expect(actions[0]).toMatchObject({
       actorMemberId: OPERATOR.memberId,
       actorEmail: OPERATOR.email,
       action: "recordClaimed",
-      subjectId: HANAKO,
+      subjectId: SAKURA,
       detail: "attached a record: 3 finished games, 3 seats bound, a rating, 2 per-game standings",
     });
     expect(JSON.stringify(actions[0]).toLowerCase()).not.toContain("little hana");
@@ -348,7 +348,7 @@ describe("the claim", () => {
   it("changes nothing and keeps nothing when it refuses", async () => {
     world();
     members.push(member({ id: "otherxxxxxxxxxxx", name: RECORD }));
-    expect(await claimRecord({ name: RECORD, memberId: HANAKO, by: OPERATOR })).toEqual({ ok: false, reason: "name-held" });
+    expect(await claimRecord({ name: RECORD, memberId: SAKURA, by: OPERATOR })).toEqual({ ok: false, reason: "name-held" });
     expect(players[0].memberId).toBeNull();
     expect(games.every((one) => one.blackMemberId === null || one.id === "own")).toBe(true);
     expect(members[0].played).toBe(0);
@@ -358,14 +358,14 @@ describe("the claim", () => {
   it("answers already-claimed and keeps no log row when a concurrent write took part of the record first", async () => {
     world();
     overtake.table = () => players;
-    expect(await claimRecord({ name: RECORD, memberId: HANAKO, by: OPERATOR })).toEqual({ ok: false, reason: "already-claimed" });
+    expect(await claimRecord({ name: RECORD, memberId: SAKURA, by: OPERATOR })).toEqual({ ok: false, reason: "already-claimed" });
     expect(actions).toEqual([]);
   });
 
   it("cannot be made twice", async () => {
     world();
-    await claimRecord({ name: RECORD, memberId: HANAKO, by: OPERATOR });
-    expect(await claimRecord({ name: RECORD, memberId: HANAKO, by: OPERATOR })).toEqual({ ok: false, reason: "nothing-to-claim" });
+    await claimRecord({ name: RECORD, memberId: SAKURA, by: OPERATOR });
+    expect(await claimRecord({ name: RECORD, memberId: SAKURA, by: OPERATOR })).toEqual({ ok: false, reason: "nothing-to-claim" });
     expect(actions).toHaveLength(1);
   });
 });

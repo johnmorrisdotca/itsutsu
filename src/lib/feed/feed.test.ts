@@ -205,7 +205,7 @@ describe("the order of the feed", () => {
 });
 
 describe("IP won, told a day at a time", () => {
-  const people = new Map([["m1", { memberId: "m1", name: "Hanako" }]]);
+  const people = new Map([["m1", { memberId: "m1", name: "Sakura" }]]);
 
   it("sums a day's games and puzzles into one line, dated by the last of them, and leaves out a day of nothing", () => {
     const lines = ipEntries(

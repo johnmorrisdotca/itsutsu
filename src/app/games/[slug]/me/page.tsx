@@ -93,7 +93,7 @@ async function MyGamesOfPage({ params, searchParams }: PageProps<"/games/[slug]/
    * `impliedPlayer` carries the filter to the query WITHOUT putting it in
    * `params` — `params` is what `RecordPage` turns into this page's own
    * address (and the Pager's, for page 2 onward), and a member's whole name
-   * has no business there: this site shows only "Hanako M." elsewhere and
+   * has no business there: this site shows only "Sakura S." elsewhere and
    * links to a person by id, never by name (see `playerPath`). Read as
    * `params` alone, this page's own address never carries who "me" is at all.
    */

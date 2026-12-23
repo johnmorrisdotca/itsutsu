@@ -53,12 +53,12 @@ beforeEach(() => {
 describe("seatPickList", () => {
   it("offers the members who could actually sit down", async () => {
     rows = [
-      member({ id: "hanakojdxxxxxxxx", name: "Hanako Morris" }),
+      member({ id: "sakurajdxxxxxxxx", name: "Sakura Sample" }),
       member({ id: "j0hnjdxxxxxxxxxx", name: "John Morris" }),
     ];
 
     expect(await seatPickList()).toEqual([
-      { id: "hanakojdxxxxxxxx", shown: "Hanako M." },
+      { id: "sakurajdxxxxxxxx", shown: "Sakura S." },
       { id: "j0hnjdxxxxxxxxxx", shown: "John M." },
     ]);
   });
@@ -82,23 +82,23 @@ describe("seatPickList", () => {
   });
 
   it("prints a first name and an initial, never a full name", async () => {
-    rows = [member({ id: "hanakojdxxxxxxxx", name: "Hanako Morris" })];
+    rows = [member({ id: "sakurajdxxxxxxxx", name: "Sakura Sample" })];
 
     const list = await seatPickList();
 
-    expect(list[0]?.shown).toBe("Hanako M.");
-    expect(JSON.stringify(list), "a surname reached the browser").not.toContain("Morris");
+    expect(list[0]?.shown).toBe("Sakura S.");
+    expect(JSON.stringify(list), "a surname reached the browser").not.toContain("Sample");
   });
 
   it("leaves out a banned member, a kept record and a computer player", async () => {
     rows = [
-      member({ id: "hanakojdxxxxxxxx", name: "Hanako Morris" }),
+      member({ id: "sakurajdxxxxxxxx", name: "Sakura Sample" }),
       member({ id: "banned0xxxxxxxxx", name: "Gone Away", bannedAt: new Date() }),
       member({ id: "kept000xxxxxxxxx", name: "Kept Record", unclaimableBecause: "kept-record" }),
       member({ id: "program0xxxxxxxx", name: "Hidemasa Tamenoki", botTier: "shodan" }),
     ];
 
-    expect((await seatPickList()).map((one) => one.id)).toEqual(["hanakojdxxxxxxxx"]);
+    expect((await seatPickList()).map((one) => one.id)).toEqual(["sakurajdxxxxxxxx"]);
   });
 
   /*
@@ -117,10 +117,10 @@ describe("seatPickList", () => {
     rows = [
       member({ id: "blank00xxxxxxxxx", name: "" }),
       member({ id: "spaces0xxxxxxxxx", name: "   " }),
-      member({ id: "hanakojdxxxxxxxx", name: "Hanako Morris" }),
+      member({ id: "sakurajdxxxxxxxx", name: "Sakura Sample" }),
     ];
 
-    expect((await seatPickList()).map((one) => one.id)).toEqual(["hanakojdxxxxxxxx"]);
+    expect((await seatPickList()).map((one) => one.id)).toEqual(["sakurajdxxxxxxxx"]);
   });
 
   /*
@@ -132,11 +132,11 @@ describe("seatPickList", () => {
   it("is in the order a person reads it in", async () => {
     rows = [
       member({ id: "sorajdxxxxxxxxxx", name: "Sora Tanaka" }),
-      member({ id: "hanakojdxxxxxxxx", name: "Hanako Morris" }),
+      member({ id: "sakurajdxxxxxxxx", name: "Sakura Sample" }),
       member({ id: "kayajdxxxxxxxxxx", name: "Kaya Ito" }),
     ];
 
-    expect((await seatPickList()).map((one) => one.shown)).toEqual(["Hanako M.", "Kaya I.", "Sora T."]);
+    expect((await seatPickList()).map((one) => one.shown)).toEqual(["Sakura S.", "Kaya I.", "Sora T."]);
   });
 
   it("is an empty list, not a refusal, when nobody can sit down", async () => {

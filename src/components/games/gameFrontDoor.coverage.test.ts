@@ -120,7 +120,7 @@ describe("the ladder does not break the build it sits in", () => {
      * a ladder is members' names, their ratings and their records, which is
      * the site's data rather than its documentation.
      *
-     * `PlayerName` prints "Hanako M." and links to /players/hanako-morris, so
+     * `PlayerName` prints "Sakura S." and links to /players/sakura-sample, so
      * the whole name is still in the markup: a ladder drawn for a stranger
      * would publish a surname. So the panel asks who is reading, and names
      * nobody to a reader with no session.

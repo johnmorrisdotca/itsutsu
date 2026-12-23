@@ -32,7 +32,7 @@ function recordOf(variant: RuleVariant, size: number, opener: Stone, slides: { f
     drawLimit: "none",
     status: "won",
     result,
-    blackName: "Hanako",
+    blackName: "Sakura",
     whiteName: "Taro",
     moveTimeMs: null,
     moves,
@@ -62,7 +62,7 @@ describe("PDN, the draughts family's file", () => {
       ]),
     );
     expect(text).toContain('[GameType "21"]');
-    expect(text).toContain('[Black "Hanako"]');
+    expect(text).toContain('[Black "Sakura"]');
     expect(text).toContain('[White "Taro"]');
     expect(text).toContain('[Date "2026.09.25"]');
     expect(text).toContain('[Result "0-1"]');
@@ -112,6 +112,6 @@ describe("PDN, the draughts family's file", () => {
     expect(pdnOffered("chineseCheckers")).toBe(false);
     expect(pdnOffered("freestyle")).toBe(false);
     expect(writePdn(recordOf("freestyle" as RuleVariant, 15, "black", []), null).kind).toBe("refused");
-    expect(pdnFileName({ variant: "checkers", blackName: "Hanako", whiteName: "Taro" }, "2026-09-25")).toBe("checkers-Hanako-vs-Taro-2026-09-25.pdn");
+    expect(pdnFileName({ variant: "checkers", blackName: "Sakura", whiteName: "Taro" }, "2026-09-25")).toBe("checkers-Sakura-vs-Taro-2026-09-25.pdn");
   });
 });

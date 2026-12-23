@@ -13,7 +13,7 @@ import { SITE_NEWS } from "./siteNews.constants";
  * same rule for the same reason.
  *
  * "You" and a name are two sentences rather than one with the subject filled
- * in, because a language does not conjugate "you" and "Hanako" alike.
+ * in, because a language does not conjugate "you" and "Sakura" alike.
  */
 export function entryPhrase(entry: FeedEntry): PhraseKey {
   const you = entry.you;

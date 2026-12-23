@@ -176,7 +176,7 @@ describe("the paths that stay open", () => {
    * A game's record and its ladder are READING, and by the rule above they
    * belong open. They were shut for a concrete reason rather than a cautious
    * one: both print members' names through `PlayerName`, which showed
-   * "Hanako M." while the href under it read /players/hanako-morris. The whole
+   * "Sakura S." while the href under it read /players/sakura-sample. The whole
    * name was in the markup, which is the leak that was fixed in production by
    * taking members off open pages in the first place.
    *

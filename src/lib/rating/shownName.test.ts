@@ -6,7 +6,7 @@ import { shownName } from "./shownName";
 describe("the name the site prints", () => {
   it("shows a person by their first name and an initial", () => {
     // The case this exists for: a twelve-year-old's full name was on the board.
-    expect(shownName("Hanako Morris")).toBe("Hanako M.");
+    expect(shownName("Sakura Sample")).toBe("Sakura S.");
   });
 
   it("tells two people with one first name apart", () => {
@@ -22,7 +22,7 @@ describe("the name the site prints", () => {
   it("gives away the initial and not the name", () => {
     // The surname is the part that turns a first name into somebody you can
     // look up. An initial tells two people apart without doing that.
-    expect(shownName("Hanako Morris")).not.toContain("Morris");
+    expect(shownName("Sakura Sample")).not.toContain("Sample");
   });
 
   it("leaves a single name alone, having nothing to shorten", () => {
@@ -51,7 +51,7 @@ describe("the name the site prints", () => {
   });
 
   it("does not care how a name was capitalised or spaced", () => {
-    expect(shownName("  hanako   morris  ")).toBe("hanako M.");
+    expect(shownName("  sakura   sample  ")).toBe("sakura M.");
   });
 
   it("says nothing about a name that is nothing", () => {

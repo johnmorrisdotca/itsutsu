@@ -82,14 +82,14 @@ describe("the row an act becomes", () => {
     const data = operatorActionData({
       actor: OPERATOR,
       action: OPERATOR_ACTIONS.wordsSet,
-      subjectId: " hanakoxxxxxxxxx ",
+      subjectId: " sakuraxxxxxxxxx ",
       detail: "replaced words set on 2026-03-03T10:00:00.000Z",
     });
     expect(data).toEqual({
       actorMemberId: OPERATOR.memberId,
       actorEmail: OPERATOR.email,
       action: "wordsSet",
-      subjectId: "hanakoxxxxxxxxx",
+      subjectId: "sakuraxxxxxxxxx",
       detail: "replaced words set on 2026-03-03T10:00:00.000Z",
     });
     expect(Object.keys(data).sort()).toEqual(["action", "actorEmail", "actorMemberId", "detail", "subjectId"]);
@@ -100,9 +100,9 @@ describe("the row an act becomes", () => {
   });
 
   it("is written once when recorded on its own", async () => {
-    await recordOperatorAction({ actor: OPERATOR, action: OPERATOR_ACTIONS.wordsPickOpened, subjectId: "hanakoxxxxxxxxx" });
+    await recordOperatorAction({ actor: OPERATOR, action: OPERATOR_ACTIONS.wordsPickOpened, subjectId: "sakuraxxxxxxxxx" });
     expect(created).toEqual([
-      { actorMemberId: OPERATOR.memberId, actorEmail: OPERATOR.email, action: "wordsPickOpened", subjectId: "hanakoxxxxxxxxx", detail: "" },
+      { actorMemberId: OPERATOR.memberId, actorEmail: OPERATOR.email, action: "wordsPickOpened", subjectId: "sakuraxxxxxxxxx", detail: "" },
     ]);
   });
 });
@@ -113,12 +113,12 @@ describe("the list the Admin tab reads", () => {
       { id: "a", at: new Date("2026-09-15T10:00:00Z"), actorMemberId: null, actorEmail: "operator@example.test", action: "shut", subjectId: "m1", detail: "" },
       { id: "b", at: new Date("2026-09-15T11:00:00Z"), actorMemberId: null, actorEmail: "operator@example.test", action: "restore", subjectId: "m1", detail: "" },
     ];
-    memberRows = [{ id: "m1", name: "Hanako M." }];
+    memberRows = [{ id: "m1", name: "Sakura S." }];
     const listed = await listOperatorActions(10);
     expect(findManyArgs[0]).toMatchObject({ orderBy: [{ at: "desc" }, { id: "desc" }], take: 10 });
     expect(listed.map((act) => [act.action, act.subjectName])).toEqual([
-      ["restore", "Hanako M."],
-      ["shut", "Hanako M."],
+      ["restore", "Sakura S."],
+      ["shut", "Sakura S."],
     ]);
   });
 

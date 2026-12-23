@@ -183,26 +183,26 @@ describe("buildGameWhere", () => {
    * These are the cases the whole exercise is about. A game stores the names as
    * they were played, so a filter matching only the name lost every game somebody
    * played before renaming. Measured on production: her record counts five games
-   * and `/history?player=Hanachan` answered with none of them, because every one
-   * of the five is stored under "Hanako Morris". A count whose link opens an empty
+   * and `/history?player=<her new name>` answered with none of them, because every one
+   * of the five is stored under her old name. A count whose link opens an empty
    * page is the same fault as a count with no link at all, wearing a link.
    */
   describe("a player named in the address", () => {
     const HER = "964k9atpbhzja6d9";
 
     it("finds the games of whoever holds the name, whatever the seat was called", () => {
-      const where = buildGameWhere(parse("?player=Hanachan")!, { computers: [], named: [HER] });
+      const where = buildGameWhere(parse("?player=Sakuchan")!, { computers: [], named: [HER] });
       expect(where.AND).toContainEqual({
         OR: [
           {
             OR: [
-              { blackName: { equals: "Hanachan", mode: "insensitive" } },
+              { blackName: { equals: "Sakuchan", mode: "insensitive" } },
               { blackMemberId: { in: [HER] } },
             ],
           },
           {
             OR: [
-              { whiteName: { equals: "Hanachan", mode: "insensitive" } },
+              { whiteName: { equals: "Sakuchan", mode: "insensitive" } },
               { whiteMemberId: { in: [HER] } },
             ],
           },
@@ -258,7 +258,7 @@ describe("buildGameWhere", () => {
      * "her three wins" and "her games" disagreed about which games were hers.
      */
     it("reads an outcome from the same seats the player filter found", () => {
-      const where = buildGameWhere(parse("?player=Hanachan&outcome=won")!, {
+      const where = buildGameWhere(parse("?player=Sakuchan&outcome=won")!, {
         computers: [],
         named: [HER],
       });
@@ -268,7 +268,7 @@ describe("buildGameWhere", () => {
             AND: [
               {
                 OR: [
-                  { blackName: { equals: "Hanachan", mode: "insensitive" } },
+                  { blackName: { equals: "Sakuchan", mode: "insensitive" } },
                   { blackMemberId: { in: [HER] } },
                 ],
               },
@@ -279,7 +279,7 @@ describe("buildGameWhere", () => {
             AND: [
               {
                 OR: [
-                  { whiteName: { equals: "Hanachan", mode: "insensitive" } },
+                  { whiteName: { equals: "Sakuchan", mode: "insensitive" } },
                   { whiteMemberId: { in: [HER] } },
                 ],
               },
@@ -528,7 +528,7 @@ describe("buildGameOrderBy", () => {
  */
 describe("the member filter", () => {
   it("reads ?member= and trims it", () => {
-    expect(parse("?member=%20cm-hanako%20").member).toBe("cm-hanako");
+    expect(parse("?member=%20cm-sakura%20").member).toBe("cm-sakura");
   });
 
   it("is null when absent or blank, so nothing is narrowed by it", () => {
@@ -541,8 +541,8 @@ describe("the member filter", () => {
   });
 
   it("does not narrow by itself — a name is what the record counts by", () => {
-    const where = buildGameWhere(parse("?member=cm-hanako"));
-    expect(JSON.stringify(where)).not.toContain("cm-hanako");
+    const where = buildGameWhere(parse("?member=cm-sakura"));
+    expect(JSON.stringify(where)).not.toContain("cm-sakura");
   });
 });
 

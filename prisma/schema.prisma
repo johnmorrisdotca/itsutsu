@@ -644,7 +644,7 @@ model Member {
   /// member id and never by name — production carries a decided game between
   /// "Meijin" and "Hidemasa Tamenoki" with both seats' ids null, and a name
   /// fallback would pull it into a total it was never bound to. `Player.key`
-  /// is a FOLDED NAME (Hanachan's row is still keyed `hanako morris`) and a
+  /// is a FOLDED NAME (a renamed member's row is still keyed by her old name) and a
   /// Player row only exists once a RATED game has been recorded, so most of a
   /// member's friendly games could reach no row at all. A member-keyed fact
   /// belongs on the member.

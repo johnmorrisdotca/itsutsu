@@ -65,8 +65,8 @@ test.describe("the operator sets a member's four words", () => {
     const stamp = Date.now().toString(36);
     // The stamp is in the FIRST word: the site prints a first name and an
     // initial, so a stamp in the surname would leave this looking for
-    // "Hanako M." among every member of this database.
-    const her = { email: `adminwords-${stamp}@example.test`, name: `Words${stamp} Morris` };
+    // "Sakura S." among every member of this database.
+    const her = { email: `adminwords-${stamp}@example.test`, name: `Words${stamp} Sample` };
     await seedMember(her);
 
     try {
@@ -134,7 +134,7 @@ test.describe("the operator sets a member's four words", () => {
 
   test("asks before replacing words a member already has, and leaves them alone if told to", async ({ page }) => {
     const stamp = Date.now().toString(36);
-    const her = { email: `adminreplace-${stamp}@example.test`, name: `Replace${stamp} Morris` };
+    const her = { email: `adminreplace-${stamp}@example.test`, name: `Replace${stamp} Sample` };
     await seedMember(her);
 
     try {

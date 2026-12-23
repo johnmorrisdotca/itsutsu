@@ -44,13 +44,13 @@ export function gamesHref(options: {
    * publicly must be the name the site means to show, in the links as well as
    * in the text" — `playerPath` was fixed then, and this function, the other
    * one that puts a person in a URL, went on writing `?player=<whole name>`.
-   * So a member's page showed "Hanako M." and every count under it carried
-   * /history?player=Hanako%20Morris in the markup: her surname on a page a
+   * So a member's page showed "Sakura S." and every count under it carried
+   * /history?player=Sakura%20Sample in the markup: her surname on a page a
    * stranger may read, put there by the very links that exist to keep a
    * promise.
    *
-   * Not a shortened name instead, for the reason `playerPath` gives: "Hanako
-   * Morris" and "Hanako Mori" both shorten to "Hanako M.", so an address built
+   * Not a shortened name instead, for the reason `playerPath` gives: "Sakura
+   * Sample" and "Sakura Sato" both shorten to "Sakura S.", so an address built
    * from the shown name is an address that can mean two people.
    *
    * The SET IS THE SAME EITHER WAY, which is what makes this a safe swap rather

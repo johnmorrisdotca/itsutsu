@@ -13,7 +13,7 @@ import { isPuzzleClock } from "./puzzleClock";
  * game's /history. The puzzle is in the path, because it is identity; who
  * solved it, at which size and level, in which month and in which order are
  * filters, and live in the query (the site's address rules). A member is named
- * by id, never by name, for `gamesHref`'s reason: the screen says "Hanako M.",
+ * by id, never by name, for `gamesHref`'s reason: the screen says "Sakura S.",
  * and an address is not the place for the rest of it.
  *
  * Pure, so a link and the page that answers it read one definition.

@@ -301,7 +301,7 @@ function fileWord(name: string): string {
   return name.replace(/[\\/:*?"<>|\p{Cc}]/gu, "").trim().replace(/\s+/g, "-");
 }
 
-/** `renju-Hanako-vs-Taro-2026-09-10.sgf`: the game, the players, the day. A part nobody has is left out. */
+/** `renju-Sakura-vs-Taro-2026-09-10.sgf`: the game, the players, the day. A part nobody has is left out. */
 export function sgfFileName(game: Pick<SgfSource, "variant" | "blackName" | "whiteName">, playedOn: string | null): string {
   const black = fileWord(game.blackName);
   const white = fileWord(game.whiteName);

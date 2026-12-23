@@ -104,8 +104,8 @@ describe("whose seat it was", () => {
     };
   }
 
-  const HANAKO = { shown: "Hanachan", as: "Hanako Morris", id: "m-hanako" };
-  const NOW = { shown: "Hanachan", as: "Hanachan", id: "m-hanako" };
+  const SAKURA = { shown: "Sakuchan", as: "Sakura Sample", id: "m-sakura" };
+  const NOW = { shown: "Sakuchan", as: "Sakuchan", id: "m-sakura" };
   const REN = { shown: "Ren", as: "Ren", id: "m-ren" };
 
   it("follows a member through a rename, by id", () => {
@@ -122,11 +122,11 @@ describe("whose seat it was", () => {
     const games = [
       played(NOW, REN, "black"),
       played(NOW, REN, "black"),
-      played(HANAKO, REN, "black"),
-      played(HANAKO, REN, "black"),
-      played(HANAKO, REN, "white"),
+      played(SAKURA, REN, "black"),
+      played(SAKURA, REN, "black"),
+      played(SAKURA, REN, "white"),
     ];
-    expect(streakIn(games, { memberId: "m-hanako", name: "Hanako Morris" })).toEqual({
+    expect(streakIn(games, { memberId: "m-sakura", name: "Sakura Sample" })).toEqual({
       kind: "win",
       count: 4,
     });
@@ -137,20 +137,20 @@ describe("whose seat it was", () => {
      * reads as a run of TWO. Not an error, not nought — a plausible number,
      * which is the dangerous kind.
      */
-    expect(streakIn(games, { name: "Hanako Morris" })).toEqual({ kind: "win", count: 2 });
+    expect(streakIn(games, { name: "Sakura Sample" })).toEqual({ kind: "win", count: 2 });
   });
 
   it("follows the rename by name too, for a caller with no id to offer", () => {
     // The post-game note runs in the browser, and a client is never told its
     // own member id. It matches on the name, and must match BOTH spellings.
-    const games = [played(NOW, REN, "black"), played(HANAKO, REN, "black")];
-    expect(winStreak(games, "Hanachan")).toBe(2);
+    const games = [played(NOW, REN, "black"), played(SAKURA, REN, "black")];
+    expect(winStreak(games, "Sakuchan")).toBe(2);
   });
 
   it("reads the run from the seat the id names, not the one the name does", () => {
     // Two seats, one spelling, and the id says which is theirs.
-    const games = [played({ ...REN, shown: "Ren" }, { ...HANAKO, shown: "Ren" }, "white")];
-    expect(streakIn(games, { memberId: "m-hanako", name: "Ren" })).toEqual({ kind: "win", count: 1 });
+    const games = [played({ ...REN, shown: "Ren" }, { ...SAKURA, shown: "Ren" }, "white")];
+    expect(streakIn(games, { memberId: "m-sakura", name: "Ren" })).toEqual({ kind: "win", count: 1 });
     expect(streakIn(games, { memberId: "m-ren", name: "Ren" })).toEqual({ kind: "loss", count: 1 });
   });
 });

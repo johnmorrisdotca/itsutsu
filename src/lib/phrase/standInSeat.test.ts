@@ -62,7 +62,7 @@ vi.mock("@/lib/history/activeGames", () => ({
 const { seatStandIn } = await import("./standInSeat");
 
 const JOHN = "j0hnjdxxxxxxxxxx";
-const HANAKO = "h4n4k0jdxxxxxxxx";
+const SAKURA = "h4n4k0jdxxxxxxxx";
 
 /** John has black and white is still waiting for somebody. */
 function boardWithFreeWhite(overrides: Partial<Game> = {}): Game {
@@ -103,7 +103,7 @@ beforeEach(() => {
 
 describe("seatStandIn", () => {
   it("seats her in the free seat and hands back that seat's own token", async () => {
-    const outcome = await seatStandIn("k3m9-p2qx", HANAKO, "Hanako M.");
+    const outcome = await seatStandIn("k3m9-p2qx", SAKURA, "Sakura S.");
     expect(outcome).toEqual({
       ok: true,
       seat: "white",
@@ -113,8 +113,8 @@ describe("seatStandIn", () => {
   });
 
   it("binds the seat to HER member id", async () => {
-    await seatStandIn("k3m9-p2qx", HANAKO, "Hanako M.");
-    expect(game?.whiteMemberId).toBe(HANAKO);
+    await seatStandIn("k3m9-p2qx", SAKURA, "Sakura S.");
+    expect(game?.whiteMemberId).toBe(SAKURA);
   });
 
   it("TAKES the seat — a posted seat stops being posted, or the game never starts", async () => {
@@ -127,13 +127,13 @@ describe("seatStandIn", () => {
      * leaves the seat open is not a claim.
      */
     if (game !== null) game.openSeat = "white";
-    await seatStandIn("k3m9-p2qx", HANAKO, "Hanako M.");
+    await seatStandIn("k3m9-p2qx", SAKURA, "Sakura S.");
     expect(game?.openSeat, "the seat was bound but still reads as open").toBeNull();
     expect(updates.some((update) => "openSeat" in update && update.openSeat === null), "openSeat was not part of the claim's own write").toBe(true);
   });
 
   it("leaves the other seat, and the whole of the other player, alone", async () => {
-    await seatStandIn("k3m9-p2qx", HANAKO, "Hanako M.");
+    await seatStandIn("k3m9-p2qx", SAKURA, "Sakura S.");
     expect(game?.blackMemberId).toBe(JOHN);
     expect(game?.blackName).toBe("John");
     for (const update of updates) {
@@ -152,17 +152,17 @@ describe("seatStandIn", () => {
    */
   it("puts her name on the seat even when a placeholder was there", async () => {
     game = boardWithFreeWhite({ whiteName: "Player 2" });
-    await seatStandIn("k3m9-p2qx", HANAKO, "Hanako M.");
-    expect(game?.whiteName).toBe("Hanako M.");
+    await seatStandIn("k3m9-p2qx", SAKURA, "Sakura S.");
+    expect(game?.whiteName).toBe("Sakura S.");
   });
 
   it("stamps the seat as taken, so its link stops being shown", async () => {
-    await seatStandIn("k3m9-p2qx", HANAKO, "Hanako M.");
+    await seatStandIn("k3m9-p2qx", SAKURA, "Sakura S.");
     expect(game?.whiteClaimedAt).toBeInstanceOf(Date);
   });
 
   it("keeps the two tokens different — a shared token is hot seat and is never rated", async () => {
-    await seatStandIn("k3m9-p2qx", HANAKO, "Hanako M.");
+    await seatStandIn("k3m9-p2qx", SAKURA, "Sakura S.");
     expect(game?.blackToken).not.toBe(game?.whiteToken);
     for (const update of updates) {
       expect(Object.keys(update)).not.toContain("blackToken");
@@ -171,24 +171,24 @@ describe("seatStandIn", () => {
   });
 
   it("never touches whether the game counts", async () => {
-    await seatStandIn("k3m9-p2qx", HANAKO, "Hanako M.");
+    await seatStandIn("k3m9-p2qx", SAKURA, "Sakura S.");
     for (const update of updates) expect(Object.keys(update)).not.toContain("rated");
   });
 
   it("takes the posted seat when one is posted", async () => {
     game = boardWithFreeWhite({ openSeat: "white" });
-    const outcome = await seatStandIn("k3m9-p2qx", HANAKO, "Hanako M.");
+    const outcome = await seatStandIn("k3m9-p2qx", SAKURA, "Sakura S.");
     expect(outcome.ok && outcome.seat).toBe("white");
   });
 
   it("refuses a game that is not there", async () => {
     game = null;
-    expect(await seatStandIn("nope", HANAKO, "Hanako M.")).toEqual({ ok: false, reason: "no-game" });
+    expect(await seatStandIn("nope", SAKURA, "Sakura S.")).toEqual({ ok: false, reason: "no-game" });
   });
 
   it("refuses when both seats are already somebody's", async () => {
     game = boardWithFreeWhite({ whiteMemberId: "somebodyelsexxxx", whiteClaimedAt: new Date() });
-    expect(await seatStandIn("k3m9-p2qx", HANAKO, "Hanako M.")).toEqual({
+    expect(await seatStandIn("k3m9-p2qx", SAKURA, "Sakura S.")).toEqual({
       ok: false,
       reason: "no-free-seat",
     });
@@ -196,15 +196,15 @@ describe("seatStandIn", () => {
 
   it("refuses once a stone is down — a seat is not taken over mid-game", async () => {
     game = boardWithFreeWhite({ moveCount: 3 });
-    expect(await seatStandIn("k3m9-p2qx", HANAKO, "Hanako M.")).toEqual({
+    expect(await seatStandIn("k3m9-p2qx", SAKURA, "Sakura S.")).toEqual({
       ok: false,
       reason: "no-free-seat",
     });
   });
 
   it("refuses when she already holds a seat at this board", async () => {
-    game = boardWithFreeWhite({ blackMemberId: HANAKO });
-    expect(await seatStandIn("k3m9-p2qx", HANAKO, "Hanako M.")).toEqual({
+    game = boardWithFreeWhite({ blackMemberId: SAKURA });
+    expect(await seatStandIn("k3m9-p2qx", SAKURA, "Sakura S.")).toEqual({
       ok: false,
       reason: "already-seated",
     });
@@ -212,7 +212,7 @@ describe("seatStandIn", () => {
 
   it("asks which seat when both are free, rather than choosing for her", async () => {
     game = boardWithFreeWhite({ blackMemberId: null, blackClaimedAt: null });
-    expect(await seatStandIn("k3m9-p2qx", HANAKO, "Hanako M.")).toEqual({
+    expect(await seatStandIn("k3m9-p2qx", SAKURA, "Sakura S.")).toEqual({
       ok: false,
       reason: "which-seat",
     });
@@ -220,13 +220,13 @@ describe("seatStandIn", () => {
 
   it("takes the seat she names when both are free", async () => {
     game = boardWithFreeWhite({ blackMemberId: null, blackClaimedAt: null });
-    const outcome = await seatStandIn("k3m9-p2qx", HANAKO, "Hanako M.", "black");
+    const outcome = await seatStandIn("k3m9-p2qx", SAKURA, "Sakura S.", "black");
     expect(outcome.ok && outcome.seat).toBe("black");
-    expect(game?.blackMemberId).toBe(HANAKO);
+    expect(game?.blackMemberId).toBe(SAKURA);
   });
 
   it("refuses a named seat that is not free, rather than quietly taking the other", async () => {
-    const outcome = await seatStandIn("k3m9-p2qx", HANAKO, "Hanako M.", "black");
+    const outcome = await seatStandIn("k3m9-p2qx", SAKURA, "Sakura S.", "black");
     expect(outcome).toEqual({ ok: false, reason: "no-free-seat" });
     expect(game?.whiteMemberId).toBeNull();
   });
@@ -238,8 +238,8 @@ describe("seatStandIn", () => {
    * is nothing left to refuse.
    */
   it("refuses a stand-in who is already at the active-game limit, and writes nothing", async () => {
-    overLimit.mockResolvedValue({ memberId: HANAKO, count: 20, limit: 20 });
-    const outcome = await seatStandIn("k3m9-p2qx", HANAKO, "Hanako M.");
+    overLimit.mockResolvedValue({ memberId: SAKURA, count: 20, limit: 20 });
+    const outcome = await seatStandIn("k3m9-p2qx", SAKURA, "Sakura S.");
     expect(outcome.ok).toBe(false);
     expect(outcome.ok === false && outcome.reason).toBe("over-limit");
     expect(updates).toEqual([]);
@@ -247,13 +247,13 @@ describe("seatStandIn", () => {
   });
 
   it("says how many games, so the refusal is not a bare no", async () => {
-    overLimit.mockResolvedValue({ memberId: HANAKO, count: 20, limit: 20 });
-    const outcome = await seatStandIn("k3m9-p2qx", HANAKO, "Hanako M.");
+    overLimit.mockResolvedValue({ memberId: SAKURA, count: 20, limit: 20 });
+    const outcome = await seatStandIn("k3m9-p2qx", SAKURA, "Sakura S.");
     expect(outcome.ok === false && outcome.said).toMatch(/20/);
   });
 
   it("refuses a blank name rather than seating somebody called nothing", async () => {
-    expect(await seatStandIn("k3m9-p2qx", HANAKO, "   ")).toEqual({ ok: false, reason: "no-name" });
+    expect(await seatStandIn("k3m9-p2qx", SAKURA, "   ")).toEqual({ ok: false, reason: "no-name" });
     expect(updates).toEqual([]);
   });
 
@@ -276,7 +276,7 @@ describe("seatStandIn", () => {
    */
   it("refuses an offered seat, even to somebody whose four words are right", async () => {
     game = boardWithFreeWhite({ offeredAt: new Date("2026-09-12T10:00:00Z") });
-    const outcome = await seatStandIn("k3m9-p2qx", HANAKO, "Hanako M.");
+    const outcome = await seatStandIn("k3m9-p2qx", SAKURA, "Sakura S.");
     expect(outcome.ok).toBe(false);
     expect(outcome.ok === false && outcome.reason).toBe("no-free-seat");
     expect(updates).toEqual([]);
@@ -285,7 +285,7 @@ describe("seatStandIn", () => {
 
   it("refuses the offered seat even when it is asked for by name", async () => {
     game = boardWithFreeWhite({ offeredAt: new Date("2026-09-12T10:00:00Z") });
-    const outcome = await seatStandIn("k3m9-p2qx", HANAKO, "Hanako M.", "white");
+    const outcome = await seatStandIn("k3m9-p2qx", SAKURA, "Sakura S.", "white");
     expect(outcome.ok).toBe(false);
     expect(updates).toEqual([]);
   });

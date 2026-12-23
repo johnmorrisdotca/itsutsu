@@ -11,7 +11,7 @@ import { playerKey } from "./playerKey";
  * show her full name. Just her first name I think."
  *
  * So a person is shown by their first name and the initial of the rest:
- * "Hanako M." Everything underneath is untouched — the ratings are keyed by the full name, the record stores the
+ * "Sakura S." Everything underneath is untouched — the ratings are keyed by the full name, the record stores the
  * names the game was played under, and a link still goes to the same page.
  * This is about what is on the screen.
  *

@@ -32,8 +32,8 @@ const row = (key: string, memberId: string | null, updatedAt = new Date("2026-09
 
 describe("which rating row is the poster's", () => {
   it("finds a member by id, even after they renamed away from the name the row was earned under", () => {
-    const rows = [row("hanako-morris", "m-hanako"), row("somebody", "m-other")];
-    expect(posterRow({ name: "Hanachan", memberId: "m-hanako" }, rows)?.key).toBe("hanako-morris");
+    const rows = [row("sakura-sample", "m-sakura"), row("somebody", "m-other")];
+    expect(posterRow({ name: "Sakuchan", memberId: "m-sakura" }, rows)?.key).toBe("sakura-sample");
   });
 
   it("finds a name typed at one screen by its folded name, where nobody is behind it", () => {

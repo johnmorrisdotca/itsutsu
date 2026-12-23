@@ -17,8 +17,8 @@ export function playerSlug(name: string): string {
  * it. **The id is the point of this function.**
  *
  * A link used to be built from the name, and that quietly defeated the whole
- * of `shownName`. The screen printed "Hanako M." and the href underneath it
- * read /players/hanako-morris, so a twelve-year-old's surname sat in the
+ * of `shownName`. The screen printed "Sakura S." and the href underneath it
+ * read /players/sakura-sample, so a twelve-year-old's surname sat in the
  * markup of every page that named her — including pages a stranger may read.
  * The owner, on the same day he asked for first names only: "links can still be
  * full name but maybe links to people might need to be the guids?"
@@ -28,7 +28,7 @@ export function playerSlug(name: string): string {
  * well as in the text.**
  *
  * NOT A SHORTENED NAME IN THE ADDRESS, which was the cheaper idea and is
- * wrong: "Hanako Morris" and "Hanako Mori" both shorten to "Hanako M.", so an
+ * wrong: "Sakura Sample" and "Sakura Sato" both shorten to "Sakura S.", so an
  * address built from the shown name is an address that can mean two people.
  * An opaque id says nothing and collides with nobody.
  *

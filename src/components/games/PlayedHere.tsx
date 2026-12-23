@@ -52,8 +52,8 @@ import { closedToReader } from "@/lib/social/childReach";
  *
  * Which is the same concern the owner spent a night on from the other side. He
  * asked for his twelve-year-old's surname off the site's lists, and this was
- * handing it to strangers in a link: the page showed "Hanako M." and the href
- * beside it read /players/hanako-morris.
+ * handing it to strangers in a link: the page showed "Sakura S." and the href
+ * beside it read /players/sakura-sample.
  *
  * Signed in, the panel is what it was. Signed out, the rules are still the
  * rules — which is what an open page was always for.

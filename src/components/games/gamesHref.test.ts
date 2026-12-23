@@ -8,27 +8,27 @@ import { gamesHref } from "./GameCount";
  * "A name shown publicly must be the name the site means to show, in the links
  * as well as in the text." `playerPath` has carried a member's id since then;
  * `gamesHref` — the other function that puts a person in a URL — went on writing
- * `?player=<whole name>` behind every count, so a page reading "Hanako M." carried
+ * `?player=<whole name>` behind every count, so a page reading "Sakura S." carried
  * her surname in the href of every number on it.
  */
 describe("gamesHref", () => {
   it("carries a member's id rather than their name when it has one", () => {
-    const href = gamesHref({ player: "Hanako Morris", memberId: "cm-hanako", outcome: "won" });
-    expect(href).toBe("/history?member=cm-hanako&outcome=won");
-    expect(href).not.toContain("Hanako");
-    expect(href).not.toContain("Morris");
+    const href = gamesHref({ player: "Sakura Sample", memberId: "cm-sakura", outcome: "won" });
+    expect(href).toBe("/history?member=cm-sakura&outcome=won");
+    expect(href).not.toContain("Sakura");
+    expect(href).not.toContain("Sample");
   });
 
   it("keeps the rest of what was counted beside the id", () => {
     expect(
       gamesHref({
         variant: "freestyle",
-        player: "Hanako Morris",
-        memberId: "cm-hanako",
+        player: "Sakura Sample",
+        memberId: "cm-sakura",
         pool: "people",
         rated: "yes",
       }),
-    ).toBe("/games/gomoku/history?member=cm-hanako&pool=people&rated=yes");
+    ).toBe("/games/gomoku/history?member=cm-sakura&pool=people&rated=yes");
   });
 
   /*

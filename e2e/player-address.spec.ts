@@ -12,8 +12,8 @@ import { countText } from "../src/lib/rating/figures";
  * maybe links to people might need to be the guids?"
  *
  * WHAT THIS IS ACTUALLY GUARDING. `shownName` shipped at 0.121.0 and prints
- * "Hanako M." wherever a member is named — and the href under it read
- * /players/hanako-morris, so the surname she had taken down sat in the markup
+ * "Sakura S." wherever a member is named — and the href under it read
+ * /players/sakura-sample, so the surname she had taken down sat in the markup
  * of every page that named her. Shortening a name on screen does nothing while
  * the address under it is whole, and the two live in different lines of one
  * component, so they drift apart in silence.
@@ -27,10 +27,10 @@ test.describe("a member's address", () => {
   test("does not carry their surname, on any page that names them", async ({ page }) => {
     const stamp = Date.now();
     const surname = `Sasaki${stamp}`;
-    await seedMember({ email: `addr-${stamp}@example.test`, name: `Hanako ${surname}` });
+    await seedMember({ email: `addr-${stamp}@example.test`, name: `Sakura ${surname}` });
 
     await page.goto("/players");
-    const link = page.getByTestId("directory-name").filter({ hasText: "Hanako" }).first();
+    const link = page.getByTestId("directory-name").filter({ hasText: "Sakura" }).first();
     await expect(link).toBeVisible();
 
     const href = (await link.getAttribute("href")) ?? "";

@@ -15,6 +15,6 @@ describe("a member who has not chosen a name", () => {
   });
 
   it("leaves every other name as it is, even one that begins with the word", () => {
-    for (const name of ["Hanako M.", "Guestimate", "Guest Star", "Kenji"]) expect(inReadersLanguage(name, speaker("ja"))).toBe(name);
+    for (const name of ["Sakura S.", "Guestimate", "Guest Star", "Kenji"]) expect(inReadersLanguage(name, speaker("ja"))).toBe(name);
   });
 });

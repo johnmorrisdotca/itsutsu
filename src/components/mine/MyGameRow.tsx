@@ -121,7 +121,7 @@ export async function Row({
       /*
          An offer TO you is shaded like your move, because it is the same
          thing: something waiting on you. An offer you SENT is not, and a
-         declined one is not — a green row over "Hanachan declined" would read
+         declined one is not — a green row over "Sakuchan declined" would read
          as good news.
       */
       className={`${STRETCHED_HOST} flex flex-wrap items-center gap-x-3 gap-y-1 rounded-lg border px-3 py-2 text-sm ${

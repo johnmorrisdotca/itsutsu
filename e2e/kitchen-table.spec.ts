@@ -21,7 +21,7 @@ import { shownName } from "../src/lib/rating/shownName";
  *
  * The names are stamped in the FIRST word on purpose. The site prints a first
  * name and an initial, so a stamp in the surname would leave two specs both
- * looking for "Hanako M." in a list that holds every member of this database —
+ * looking for "Sakura S." in a list that holds every member of this database —
  * which is the litter rule in AGENTS.md: a spec must not assert anything about a
  * row it did not create.
  */
@@ -87,7 +87,7 @@ test.describe("four words are how you get back to your games", () => {
     const stamp = Date.now().toString(36);
     // An account that already exists, exactly like any real member's row —
     // step one asks for a phrase on one of THOSE, never a fresh signup.
-    const her = { email: `hanako-${stamp}@example.test`, name: `Hanako${stamp} Morris` };
+    const her = { email: `sakura-${stamp}@example.test`, name: `Sakura${stamp} Sample` };
     const john = { email: `kitchen-john-${stamp}@example.test`, name: `Kitchen${stamp} John` };
 
     // STEP 1 — her own account gains a phrase, from her own session.
@@ -178,7 +178,7 @@ test.describe("four words are how you get back to your games", () => {
 
   test("refuses a seat to the wrong four words, and leaves it free", async ({ browser, baseURL }) => {
     const stamp = Date.now().toString(36);
-    const her = { email: `wrong-hanako-${stamp}@example.test`, name: `WrongHanako${stamp} Morris` };
+    const her = { email: `wrong-sakura-${stamp}@example.test`, name: `WrongSakura${stamp} Sample` };
     const john = { email: `wrong-john-${stamp}@example.test`, name: `WrongJohn${stamp} Smith` };
 
     const herContext = await memberContext(browser, baseURL!, her);

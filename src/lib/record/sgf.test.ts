@@ -36,7 +36,7 @@ function game(overrides: Partial<SgfSource>): SgfSource {
     drawLimit: "none",
     status: "finished",
     result: "black",
-    blackName: "Hanako",
+    blackName: "Sakura",
     whiteName: "Taro",
     moveTimeMs: null,
     moves: [],
@@ -103,7 +103,7 @@ describe("a Renju game", () => {
 
   it("is the file checked by hand", () => {
     expect(text(renju)).toBe(
-      "(;FF[4]GM[4]CA[UTF-8]SZ[15]PB[Hanako]PW[Taro]DT[2026-09-10]RE[B+]RU[Renju]" +
+      "(;FF[4]GM[4]CA[UTF-8]SZ[15]PB[Sakura]PW[Taro]DT[2026-09-10]RE[B+]RU[Renju]" +
         "GC[Opening: RIF. The classic renju opening: centre, 3×3, 5×5, then white may swap.]\n" +
         ";B[hh];W[ig];B[ii];W[gg];B[gi];W[hi];B[hg])\n",
     );
@@ -304,10 +304,10 @@ describe("what the file says about the people and the day", () => {
   });
 
   it("names the file after the game, the players and the day", () => {
-    expect(sgfFileName(game({}), "2026-09-10")).toBe("renju-Hanako-vs-Taro-2026-09-10.sgf");
+    expect(sgfFileName(game({}), "2026-09-10")).toBe("renju-Sakura-vs-Taro-2026-09-10.sgf");
     expect(sgfFileName(game({ variant: "freestyle", blackName: "Mei Ling", whiteName: "a/b:c" }), "2026-09-10")).toBe(
       "gomoku-Mei-Ling-vs-abc-2026-09-10.sgf",
     );
-    expect(sgfFileName(game({ variant: "go", whiteName: "" }), null)).toBe("go-Hanako.sgf");
+    expect(sgfFileName(game({ variant: "go", whiteName: "" }), null)).toBe("go-Sakura.sgf");
   });
 });

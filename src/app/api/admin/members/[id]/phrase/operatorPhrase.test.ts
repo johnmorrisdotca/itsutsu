@@ -63,15 +63,15 @@ describe("phraseTarget", () => {
   });
 
   it("is null for a blank id without asking the database", async () => {
-    rows = [member({ id: "hanako" })];
+    rows = [member({ id: "sakura" })];
     expect(await phraseTarget("   ")).toBeNull();
   });
 
   it("says a plain account may hold words, and that it has none yet", async () => {
-    rows = [member({ id: "hanako", name: "Hanako" })];
-    expect(await phraseTarget("hanako")).toEqual({
-      id: "hanako",
-      name: "Hanako",
+    rows = [member({ id: "sakura", name: "Sakura" })];
+    expect(await phraseTarget("sakura")).toEqual({
+      id: "sakura",
+      name: "Sakura",
       email: "somebody@example.com",
       mayHavePhrase: true,
       set: false,
@@ -81,8 +81,8 @@ describe("phraseTarget", () => {
 
   it("reports the date words were set, and never the hash", async () => {
     const when = new Date("2026-03-03T10:00:00.000Z");
-    rows = [member({ id: "hanako", phraseHash: "scrypt$whatever", phraseSetAt: when })];
-    const target = await phraseTarget("hanako");
+    rows = [member({ id: "sakura", phraseHash: "scrypt$whatever", phraseSetAt: when })];
+    const target = await phraseTarget("sakura");
     expect(target?.set).toBe(true);
     expect(target?.setAt).toEqual(when);
     expect(JSON.stringify(target), "a hash reached the operator's screen").not.toContain("scrypt");
@@ -95,8 +95,8 @@ describe("phraseTarget", () => {
    * would be asked to confirm replacing something that is not there.
    */
   it("counts an empty hash as no phrase", async () => {
-    rows = [member({ id: "hanako", phraseHash: "" })];
-    expect((await phraseTarget("hanako"))?.set).toBe(false);
+    rows = [member({ id: "sakura", phraseHash: "" })];
+    expect((await phraseTarget("sakura"))?.set).toBe(false);
   });
 });
 
@@ -126,9 +126,9 @@ describe("a row that is nobody's account", () => {
 describe("replacing four words somebody is already using", () => {
   it("refuses without the confirm, and hands back the date so the question can be asked", async () => {
     const when = new Date("2026-03-03T10:00:00.000Z");
-    rows = [member({ id: "hanako", phraseHash: "scrypt$whatever", phraseSetAt: when })];
+    rows = [member({ id: "sakura", phraseHash: "scrypt$whatever", phraseSetAt: when })];
 
-    const outcome = await setPhraseAsOperator("hanako", FOUR, { replacing: false, by: OPERATOR });
+    const outcome = await setPhraseAsOperator("sakura", FOUR, { replacing: false, by: OPERATOR });
 
     expect(outcome.ok).toBe(false);
     if (outcome.ok) return;
@@ -138,15 +138,15 @@ describe("replacing four words somebody is already using", () => {
   });
 
   it("writes once the operator has said to, and says that it replaced them", async () => {
-    rows = [member({ id: "hanako", phraseHash: "scrypt$whatever", phraseSetAt: new Date() })];
+    rows = [member({ id: "sakura", phraseHash: "scrypt$whatever", phraseSetAt: new Date() })];
 
-    const outcome = await setPhraseAsOperator("hanako", FOUR, { replacing: true, by: OPERATOR });
+    const outcome = await setPhraseAsOperator("sakura", FOUR, { replacing: true, by: OPERATOR });
 
     expect(outcome).toEqual({ ok: true, replaced: true, target: expect.anything() });
     expect(setPhrase).toHaveBeenCalledWith(
-      "hanako",
+      "sakura",
       FOUR,
-      expect.objectContaining({ actor: OPERATOR, action: "wordsSet", subjectId: "hanako" }),
+      expect.objectContaining({ actor: OPERATOR, action: "wordsSet", subjectId: "sakura" }),
     );
     // The operator log's row says whether words were replaced and when — never which words.
     expect(JSON.stringify((setPhrase.mock.calls.at(-1) as unknown[] | undefined)?.[2])).not.toMatch(/acid|mango|yo-yo|zebra/);
@@ -158,16 +158,16 @@ describe("replacing four words somebody is already using", () => {
    * on other rows, which is how a confirm stops being read.
    */
   it("asks nothing on an account with no words, whatever the flag says", async () => {
-    rows = [member({ id: "hanako" })];
-    expect(await setPhraseAsOperator("hanako", FOUR, { replacing: false, by: OPERATOR })).toEqual({
+    rows = [member({ id: "sakura" })];
+    expect(await setPhraseAsOperator("sakura", FOUR, { replacing: false, by: OPERATOR })).toEqual({
       ok: true,
       replaced: false,
       target: expect.anything(),
     });
     expect(setPhrase).toHaveBeenCalledWith(
-      "hanako",
+      "sakura",
       FOUR,
-      expect.objectContaining({ actor: OPERATOR, action: "wordsSet", subjectId: "hanako" }),
+      expect.objectContaining({ actor: OPERATOR, action: "wordsSet", subjectId: "sakura" }),
     );
     // The operator log's row says whether words were replaced and when — never which words.
     expect(JSON.stringify((setPhrase.mock.calls.at(-1) as unknown[] | undefined)?.[2])).not.toMatch(/acid|mango|yo-yo|zebra/);
@@ -176,9 +176,9 @@ describe("replacing four words somebody is already using", () => {
 
 describe("what the store says still decides", () => {
   it("passes on a refusal about the words themselves rather than reporting success", async () => {
-    rows = [member({ id: "hanako" })];
+    rows = [member({ id: "sakura" })];
     setPhrase.mockResolvedValue({ ok: false, reason: "not-a-phrase" });
-    const outcome = await setPhraseAsOperator("hanako", ["acid"], { replacing: false, by: OPERATOR });
+    const outcome = await setPhraseAsOperator("sakura", ["acid"], { replacing: false, by: OPERATOR });
     expect(outcome.ok).toBe(false);
     expect(outcome.ok ? null : outcome.reason).toBe("not-a-phrase");
   });
@@ -189,9 +189,9 @@ describe("what the store says still decides", () => {
    * words", which would be a lie about which thing went wrong.
    */
   it("keeps no-member as no-member when the row goes between the read and the write", async () => {
-    rows = [member({ id: "hanako" })];
+    rows = [member({ id: "sakura" })];
     setPhrase.mockResolvedValue({ ok: false, reason: "no-member" });
-    const outcome = await setPhraseAsOperator("hanako", FOUR, { replacing: false, by: OPERATOR });
+    const outcome = await setPhraseAsOperator("sakura", FOUR, { replacing: false, by: OPERATOR });
     expect(outcome).toEqual({ ok: false, reason: "no-member" });
   });
 });

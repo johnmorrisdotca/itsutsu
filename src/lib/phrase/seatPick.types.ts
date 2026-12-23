@@ -23,7 +23,7 @@ export type SeatPickMember = {
    * What the screen prints: `shownName`, so a first name and an initial.
    *
    * The full name is never sent to the browser for this. The owner had the site
-   * changed to print "Hanako M." rather than a twelve-year-old's full name, and
+   * changed to print "Sakura S." rather than a twelve-year-old's full name, and
    * a list of everybody would be the largest place on the site to undo that.
    */
   shown: string;

@@ -5,8 +5,8 @@ import { STONES } from "@/lib/gomoku/gomoku.constants";
 /**
  * The name a seat is SHOWN under, and the name it was PLAYED under.
  *
- * The case this exists for is on production and has a name. The owner's daughter
- * renamed from "Hanako Morris" to "Hanachan" on this site's own advice, because
+ * The case this exists for is on production. A young member renamed from her
+ * full name to a nickname on this site's own advice, because
  * her full name was public. Five of her finished games still store the old name,
  * her newest store the new, and nothing told a reader they were one child. So the
  * first thing below is that a rename reaches backwards onto every screen — and
@@ -32,12 +32,12 @@ const { NO_CURRENT_NAMES, currentNamesFor, seatName } = await import("./currentN
 const { toSummary } = await import("./gameHistory");
 
 /** Her member id, and the two names it has answered to. */
-const HANAKO = "964k9atpbhzja6d9";
-const WAS = "Hanako Morris";
-const NOW = "Hanachan";
+const SAKURA = "964k9atpbhzja6d9";
+const WAS = "Sakura Sample";
+const NOW = "Sakuchan";
 
 beforeEach(() => {
-  members = [{ id: HANAKO, name: NOW }];
+  members = [{ id: SAKURA, name: NOW }];
   memberFindMany.mockClear();
 });
 
@@ -76,7 +76,7 @@ function row(over: Record<string, unknown> = {}): never {
     offeredAt: null,
     declinedAt: null,
     withdrawnAt: null,
-    blackMemberId: HANAKO,
+    blackMemberId: SAKURA,
     whiteMemberId: null,
     result: "black",
     winner: STONES.black,
@@ -88,7 +88,7 @@ function row(over: Record<string, unknown> = {}): never {
 
 describe("seatName", () => {
   it("shows the member's current name for a game played under an older one", async () => {
-    expect(seatName(WAS, HANAKO, await currentNamesFor([row()]))).toBe(NOW);
+    expect(seatName(WAS, SAKURA, await currentNamesFor([row()]))).toBe(NOW);
   });
 
   /*
@@ -101,7 +101,7 @@ describe("seatName", () => {
   });
 
   it("keeps the stored name for a member it was told nothing about", () => {
-    expect(seatName(WAS, "someoneelsexxxxx", new Map([[HANAKO, NOW]]))).toBe(WAS);
+    expect(seatName(WAS, "someoneelsexxxxx", new Map([[SAKURA, NOW]]))).toBe(WAS);
   });
 
   /*
@@ -109,17 +109,17 @@ describe("seatName", () => {
    * nothing — so it must not blank a seat that has a name on it.
    */
   it("keeps the stored name when the member's own name is blank", async () => {
-    members = [{ id: HANAKO, name: "   " }];
-    expect(seatName(WAS, HANAKO, await currentNamesFor([row()]))).toBe(WAS);
+    members = [{ id: SAKURA, name: "   " }];
+    expect(seatName(WAS, SAKURA, await currentNamesFor([row()]))).toBe(WAS);
   });
 });
 
 describe("currentNamesFor", () => {
   it("reads both seats, not only the first", async () => {
     const other = "j0hnjdxxxxxxxxxx";
-    members = [{ id: HANAKO, name: NOW }, { id: other, name: "John" }];
+    members = [{ id: SAKURA, name: NOW }, { id: other, name: "John" }];
     const names = await currentNamesFor([row({ whiteMemberId: other, whiteName: "John Morris" })]);
-    expect(names.get(HANAKO)).toBe(NOW);
+    expect(names.get(SAKURA)).toBe(NOW);
     expect(names.get(other)).toBe("John");
   });
 

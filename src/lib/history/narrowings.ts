@@ -127,8 +127,8 @@ export function appliedNarrowings(input: {
           key: "player",
           /*
            * THE NAME AS EVERY LIST PRINTS IT, not as the record keeps it. A row
-           * reads "Hanako M." by the 0.133.0 rule, and the chip over the same
-           * record used to read "Hanako Morris's games" — the one place on the
+           * reads "Sakura S." by the 0.133.0 rule, and the chip over the same
+           * record used to read "Sakura Sample's games" — the one place on the
            * page that put the whole name on display. `shownName` is the rule,
            * so the chip asks it rather than spelling it out a second time; the
            * full name still narrows the query, which is not what is shown.

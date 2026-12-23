@@ -209,7 +209,7 @@ const OPEN_EXACTLY = [
  *  - `/history` and `/standings` — AND THIS ONE IS A GAP RATHER THAN A
  *    DECISION. They are reading, they belong open by the rule above, and they
  *    cannot go open yet: both print members' names through `PlayerName`, which
- *    SHOWS "Hanako M." and links to /players/hanako-morris. The whole name is
+ *    SHOWS "Sakura S." and links to /players/sakura-sample. The whole name is
  *    in the markup. That is the leak that was fixed in production by taking
  *    members off open pages, and `shownName` says in as many words that the
  *    address half is a decision still to be made. Opening these would put a

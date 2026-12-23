@@ -88,7 +88,7 @@ function ActRow({ act }: { act: OperatorActionEntry }) {
         ) : (
           /*
             In full, as the operator's own members list prints it: telling two
-            Hanakos apart is the point of an operator's page. A blank name falls
+            Sakuras apart is the point of an operator's page. A blank name falls
             back to the id, so the row still says whom the act was done to.
           */
           <PlayerName name={act.subjectName} memberId={act.subjectId} fallback={act.subjectId} whole />

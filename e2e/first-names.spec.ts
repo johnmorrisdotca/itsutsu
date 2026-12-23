@@ -47,7 +47,7 @@ test.describe("the name the site prints", () => {
   });
 
   test("but the operator still sees who somebody is", async ({ page }) => {
-    // Administering members means telling two Hanakos apart, and a page only
+    // Administering members means telling two Sakuras apart, and a page only
     // the operator can open is not a page a name is on display on.
     // The members are behind their own tab, so the address says so — asking
     // for /admin and counting what is on it was a skip that read as "no such

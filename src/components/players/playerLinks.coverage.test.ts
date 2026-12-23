@@ -10,8 +10,8 @@ import { describe, expect, it } from "vitest";
  * maybe links to people might need to be the guids?"
  *
  * WHY A GATE AND NOT A HABIT. `shownName` shipped at 0.121.0 and prints
- * "Hanako M." wherever a member is named. It was defeated the same day by the
- * href underneath it, which read /players/hanako-morris — the whole surname,
+ * "Sakura S." wherever a member is named. It was defeated the same day by the
+ * href underneath it, which read /players/sakura-sample — the whole surname,
  * in the markup, on pages a stranger may read. Shortening a name on screen
  * does nothing while the address under it is whole, and the two live in
  * different lines of the same component, so they drift apart silently.

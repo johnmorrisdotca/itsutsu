@@ -11,12 +11,12 @@ import { ownedRow } from "./ownedRow";
  * because each puts the row that should win SECOND.
  */
 describe("ownedRow", () => {
-  const older = { key: "hanachan", name: "Hanako", updatedAt: new Date("2026-08-01T10:00:00Z") };
-  const newer = { key: "hanako", name: "Hanako", updatedAt: new Date("2026-09-10T10:00:00Z") };
+  const older = { key: "sakuchan", name: "Sakura", updatedAt: new Date("2026-08-01T10:00:00Z") };
+  const newer = { key: "sakura", name: "Sakura", updatedAt: new Date("2026-09-10T10:00:00Z") };
 
   it("takes the row keyed by the member's current name, wherever it sits", () => {
-    expect(ownedRow([older, newer], "Hanako")).toBe(newer);
-    expect(ownedRow([newer, older], "  HANACHAN ")).toBe(older);
+    expect(ownedRow([older, newer], "Sakura")).toBe(newer);
+    expect(ownedRow([newer, older], "  SAKUCHAN ")).toBe(older);
   });
 
   it("otherwise takes the row touched most recently — the name last played under", () => {
@@ -32,6 +32,6 @@ describe("ownedRow", () => {
   });
 
   it("answers null when the member owns no row", () => {
-    expect(ownedRow([], "Hanako")).toBeNull();
+    expect(ownedRow([], "Sakura")).toBeNull();
   });
 });

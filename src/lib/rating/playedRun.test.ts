@@ -466,7 +466,7 @@ describe("what recording one costs", () => {
  * game.
  */
 describe("the games the ladder counts, which are the only ones an upset is paid on", () => {
-  const counted = { rated: true, hotSeat: false, handicap: NO_HANDICAP, headStart: NO_HEAD_START, blackName: "Hanako", whiteName: "Taro" };
+  const counted = { rated: true, hotSeat: false, handicap: NO_HANDICAP, headStart: NO_HEAD_START, blackName: "Sakura", whiteName: "Taro" };
 
   it("does not count a game with a handicap on either colour", () => {
     // The owner, asked whether a handicap game should move both players' ratings: "Fine don't".
@@ -485,7 +485,7 @@ describe("the games the ladder counts, which are the only ones an upset is paid 
     // `rated` is asked here as well.
     expect(countsOnLadder({ ...counted, rated: false })).toBe(false);
     expect(countsOnLadder({ ...counted, hotSeat: true })).toBe(false);
-    expect(countsOnLadder({ ...counted, whiteName: "Hanako" })).toBe(false);
+    expect(countsOnLadder({ ...counted, whiteName: "Sakura" })).toBe(false);
     expect(countsOnLadder({ ...counted, blackName: "" })).toBe(false);
   });
 });

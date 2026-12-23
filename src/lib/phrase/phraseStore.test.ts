@@ -76,13 +76,13 @@ vi.mock("@/lib/prisma", () => ({
 
 const { claimOrVerifyPhraseFor, clearPhrase, phraseStatus, setPhrase, verifyPhraseFor } = await import("./phraseStore");
 
-/** Hanako: an account that already exists and has already played. */
-const HANAKO = "h4n4k0jdxxxxxxxx";
+/** Sakura: an account that already exists and has already played. */
+const SAKURA = "h4n4k0jdxxxxxxxx";
 const WORDS = ["acid", "zebra", "mango", "flock"];
 
 beforeEach(() => {
   rows = [
-    member({ id: HANAKO, name: "Hanako M.", email: null }),
+    member({ id: SAKURA, name: "Sakura S.", email: null }),
     member({ id: "j0hnjdxxxxxxxxxx", name: "John", email: "john@spxis.com" }),
   ];
   writes = [];
@@ -91,44 +91,44 @@ beforeEach(() => {
 
 describe("setPhrase", () => {
   it("sets a phrase on an account that already exists", async () => {
-    expect(await setPhrase(HANAKO, WORDS)).toEqual({ ok: true });
+    expect(await setPhrase(SAKURA, WORDS)).toEqual({ ok: true });
     expect(rows[0].phraseHash).not.toBeNull();
     expect(rows[0].phraseSetAt).toBeInstanceOf(Date);
   });
 
   it("finds the member BY ID, never by name or address", async () => {
-    await setPhrase(HANAKO, WORDS);
+    await setPhrase(SAKURA, WORDS);
     expect(writes).toHaveLength(1);
-    expect(writes[0].where).toEqual({ id: HANAKO });
+    expect(writes[0].where).toEqual({ id: SAKURA });
   });
 
   it("writes the two phrase columns and nothing else", async () => {
-    await setPhrase(HANAKO, WORDS);
+    await setPhrase(SAKURA, WORDS);
     expect(Object.keys(writes[0].data).sort()).toEqual(["phraseHash", "phraseSetAt"]);
   });
 
   it("never creates a member", async () => {
-    await setPhrase(HANAKO, WORDS);
+    await setPhrase(SAKURA, WORDS);
     expect(create).not.toHaveBeenCalled();
   });
 
   it("leaves the id, the name and the address exactly as they were", async () => {
     const before = { ...rows[0] };
-    await setPhrase(HANAKO, WORDS);
+    await setPhrase(SAKURA, WORDS);
     expect(rows[0].id).toBe(before.id);
     expect(rows[0].name).toBe(before.name);
     expect(rows[0].email).toBe(before.email);
   });
 
   it("stores a hash and not the words", async () => {
-    await setPhrase(HANAKO, WORDS);
+    await setPhrase(SAKURA, WORDS);
     const stored = rows[0].phraseHash ?? "";
     for (const word of WORDS) expect(stored).not.toContain(word);
   });
 
   it("refuses words that are not a phrase, and writes nothing", async () => {
-    expect(await setPhrase(HANAKO, ["acid", "zebra"])).toEqual({ ok: false, reason: "not-a-phrase" });
-    expect(await setPhrase(HANAKO, ["acid", "zebra", "mango", "xyzzy"])).toEqual({
+    expect(await setPhrase(SAKURA, ["acid", "zebra"])).toEqual({ ok: false, reason: "not-a-phrase" });
+    expect(await setPhrase(SAKURA, ["acid", "zebra", "mango", "xyzzy"])).toEqual({
       ok: false,
       reason: "not-a-phrase",
     });
@@ -142,20 +142,20 @@ describe("setPhrase", () => {
   });
 
   it("rerolls: setting a second phrase replaces the first and keeps the row", async () => {
-    await setPhrase(HANAKO, WORDS);
+    await setPhrase(SAKURA, WORDS);
     const first = rows[0].phraseHash;
-    expect(await setPhrase(HANAKO, ["acorn", "brick", "cloud", "dress"])).toEqual({ ok: true });
+    expect(await setPhrase(SAKURA, ["acorn", "brick", "cloud", "dress"])).toEqual({ ok: true });
     expect(rows[0].phraseHash).not.toBe(first);
-    expect(rows[0].id).toBe(HANAKO);
-    expect(await verifyPhraseFor("Hanako M.", WORDS)).toBeNull();
-    expect(await verifyPhraseFor("Hanako M.", ["acorn", "brick", "cloud", "dress"])).toBe(HANAKO);
+    expect(rows[0].id).toBe(SAKURA);
+    expect(await verifyPhraseFor("Sakura S.", WORDS)).toBeNull();
+    expect(await verifyPhraseFor("Sakura S.", ["acorn", "brick", "cloud", "dress"])).toBe(SAKURA);
   });
 });
 
 describe("verifyPhraseFor", () => {
   it("names the member whose phrase it is", async () => {
-    await setPhrase(HANAKO, WORDS);
-    expect(await verifyPhraseFor("Hanako M.", WORDS)).toBe(HANAKO);
+    await setPhrase(SAKURA, WORDS);
+    expect(await verifyPhraseFor("Sakura S.", WORDS)).toBe(SAKURA);
   });
 
   /*
@@ -163,19 +163,19 @@ describe("verifyPhraseFor", () => {
    * order, entered in another, and it is her.
    */
   it("accepts the same four words in any order", async () => {
-    await setPhrase(HANAKO, WORDS);
-    expect(await verifyPhraseFor("Hanako M.", ["flock", "mango", "zebra", "acid"])).toBe(HANAKO);
+    await setPhrase(SAKURA, WORDS);
+    expect(await verifyPhraseFor("Sakura S.", ["flock", "mango", "zebra", "acid"])).toBe(SAKURA);
   });
 
   it("accepts the name however it was capitalised", async () => {
-    await setPhrase(HANAKO, WORDS);
-    expect(await verifyPhraseFor("hanako m.", WORDS)).toBe(HANAKO);
-    expect(await verifyPhraseFor("  Hanako M.  ", WORDS)).toBe(HANAKO);
+    await setPhrase(SAKURA, WORDS);
+    expect(await verifyPhraseFor("sakura s.", WORDS)).toBe(SAKURA);
+    expect(await verifyPhraseFor("  Sakura S.  ", WORDS)).toBe(SAKURA);
   });
 
   it("refuses the wrong words", async () => {
-    await setPhrase(HANAKO, WORDS);
-    expect(await verifyPhraseFor("Hanako M.", ["acid", "zebra", "mango", "acorn"])).toBeNull();
+    await setPhrase(SAKURA, WORDS);
+    expect(await verifyPhraseFor("Sakura S.", ["acid", "zebra", "mango", "acorn"])).toBeNull();
   });
 
   it("refuses a member who has not set a phrase", async () => {
@@ -187,21 +187,21 @@ describe("verifyPhraseFor", () => {
   });
 
   it("refuses a banned member, whatever they type", async () => {
-    await setPhrase(HANAKO, WORDS);
+    await setPhrase(SAKURA, WORDS);
     rows[0].bannedAt = new Date();
-    expect(await verifyPhraseFor("Hanako M.", WORDS)).toBeNull();
+    expect(await verifyPhraseFor("Sakura S.", WORDS)).toBeNull();
   });
 
   it("refuses a row that may never be claimed by a login — a kept record or a seed", async () => {
-    await setPhrase(HANAKO, WORDS);
+    await setPhrase(SAKURA, WORDS);
     rows[0].unclaimableBecause = "kept-record";
-    expect(await verifyPhraseFor("Hanako M.", WORDS)).toBeNull();
+    expect(await verifyPhraseFor("Sakura S.", WORDS)).toBeNull();
   });
 
   it("refuses a computer player", async () => {
-    await setPhrase(HANAKO, WORDS);
+    await setPhrase(SAKURA, WORDS);
     rows[0].botTier = "shodan";
-    expect(await verifyPhraseFor("Hanako M.", WORDS)).toBeNull();
+    expect(await verifyPhraseFor("Sakura S.", WORDS)).toBeNull();
   });
 
   it("refuses a blank name without going near the database", async () => {
@@ -210,9 +210,9 @@ describe("verifyPhraseFor", () => {
   });
 
   it("refuses words that are not a phrase at all", async () => {
-    await setPhrase(HANAKO, WORDS);
-    expect(await verifyPhraseFor("Hanako M.", ["acid"])).toBeNull();
-    expect(await verifyPhraseFor("Hanako M.", [])).toBeNull();
+    await setPhrase(SAKURA, WORDS);
+    expect(await verifyPhraseFor("Sakura S.", ["acid"])).toBeNull();
+    expect(await verifyPhraseFor("Sakura S.", [])).toBeNull();
   });
 
   /*
@@ -259,8 +259,8 @@ describe("verifyPhraseFor", () => {
 
     /* Refusing an ambiguous name must not have broken the unambiguous one. */
     it("still signs in a name only one member goes by", async () => {
-      await setPhrase(HANAKO, WORDS);
-      expect(await verifyPhraseFor("Hanako M.", WORDS)).toBe(HANAKO);
+      await setPhrase(SAKURA, WORDS);
+      expect(await verifyPhraseFor("Sakura S.", WORDS)).toBe(SAKURA);
     });
 
     /*
@@ -278,8 +278,8 @@ describe("verifyPhraseFor", () => {
 
 describe("phraseStatus", () => {
   it("says a phrase is set and when, and never what it is", async () => {
-    await setPhrase(HANAKO, WORDS);
-    const status = await phraseStatus(HANAKO);
+    await setPhrase(SAKURA, WORDS);
+    const status = await phraseStatus(SAKURA);
     expect(status).not.toBeNull();
     expect(status?.set).toBe(true);
     expect(status?.setAt).toBeInstanceOf(Date);
@@ -288,17 +288,17 @@ describe("phraseStatus", () => {
   });
 
   it("says plainly when there is none", async () => {
-    const status = await phraseStatus(HANAKO);
+    const status = await phraseStatus(SAKURA);
     expect(status?.set).toBe(false);
     expect(status?.setAt).toBeNull();
   });
 
   it("says whether the phrase could be removed — an account keeps one way in", async () => {
-    await setPhrase(HANAKO, WORDS);
-    // Hanako has no address, so her words are the only way in.
-    expect((await phraseStatus(HANAKO))?.mayRemovePhrase).toBe(false);
-    rows[0].email = "hanako@example.com";
-    expect((await phraseStatus(HANAKO))?.mayRemovePhrase).toBe(true);
+    await setPhrase(SAKURA, WORDS);
+    // Sakura has no address, so her words are the only way in.
+    expect((await phraseStatus(SAKURA))?.mayRemovePhrase).toBe(false);
+    rows[0].email = "sakura@example.com";
+    expect((await phraseStatus(SAKURA))?.mayRemovePhrase).toBe(true);
   });
 
   it("is null for a member who is not there, rather than a hopeful default", async () => {
@@ -308,31 +308,31 @@ describe("phraseStatus", () => {
 
 describe("clearPhrase", () => {
   it("refuses to remove the only way into an account", async () => {
-    await setPhrase(HANAKO, WORDS);
-    expect(await clearPhrase(HANAKO)).toEqual({ ok: false, reason: "last-credential" });
+    await setPhrase(SAKURA, WORDS);
+    expect(await clearPhrase(SAKURA)).toEqual({ ok: false, reason: "last-credential" });
     expect(rows[0].phraseHash).not.toBeNull();
   });
 
   it("removes it when an address is still there", async () => {
-    rows[0].email = "hanako@example.com";
-    await setPhrase(HANAKO, WORDS);
-    expect(await clearPhrase(HANAKO)).toEqual({ ok: true });
+    rows[0].email = "sakura@example.com";
+    await setPhrase(SAKURA, WORDS);
+    expect(await clearPhrase(SAKURA)).toEqual({ ok: true });
     expect(rows[0].phraseHash).toBeNull();
     expect(rows[0].phraseSetAt).toBeNull();
   });
 
   it("refuses when there is no phrase to remove", async () => {
-    rows[0].email = "hanako@example.com";
-    expect(await clearPhrase(HANAKO)).toEqual({ ok: false, reason: "last-credential" });
+    rows[0].email = "sakura@example.com";
+    expect(await clearPhrase(SAKURA)).toEqual({ ok: false, reason: "last-credential" });
   });
 
   it("clears by id, and touches only the two columns", async () => {
-    rows[0].email = "hanako@example.com";
-    await setPhrase(HANAKO, WORDS);
+    rows[0].email = "sakura@example.com";
+    await setPhrase(SAKURA, WORDS);
     writes = [];
-    await clearPhrase(HANAKO);
+    await clearPhrase(SAKURA);
     expect(writes).toHaveLength(1);
-    expect(writes[0].where).toEqual({ id: HANAKO });
+    expect(writes[0].where).toEqual({ id: SAKURA });
     expect(Object.keys(writes[0].data).sort()).toEqual(["phraseHash", "phraseSetAt"]);
   });
 
@@ -354,34 +354,34 @@ describe("four words given at a seat", () => {
    * exercised at the bottom, where what is being tested is its refusal.
    */
   it("binds the words to an account that has none, and says it did", async () => {
-    rows = [member({ id: HANAKO, name: "Hanako M." })];
+    rows = [member({ id: SAKURA, name: "Sakura S." })];
 
-    const claim = await claimOrVerifyPhraseFor({ memberId: HANAKO }, WORDS);
+    const claim = await claimOrVerifyPhraseFor({ memberId: SAKURA }, WORDS);
 
     expect(claim.ok).toBe(true);
     if (!claim.ok) return;
-    expect(claim.memberId).toBe(HANAKO);
+    expect(claim.memberId).toBe(SAKURA);
     expect(claim.bound, "the screen has to be able to say these are your words now").toBe(true);
     expect(rows[0].phraseHash, "the words were not written").not.toBeNull();
   });
 
   it("hands back the name ON THE ROW, which is what the seat is stamped with", async () => {
-    rows = [member({ id: HANAKO, name: "Hanako M." })];
+    rows = [member({ id: SAKURA, name: "Sakura S." })];
 
-    const claim = await claimOrVerifyPhraseFor({ memberId: HANAKO }, WORDS);
+    const claim = await claimOrVerifyPhraseFor({ memberId: SAKURA }, WORDS);
 
     expect(claim.ok).toBe(true);
     if (!claim.ok) return;
     // The rating is filed against the seat's name, so it must be the member's
     // own and not a spelling that arrived with the request.
-    expect(claim.name).toBe("Hanako M.");
+    expect(claim.name).toBe("Sakura S.");
   });
 
   it("lets those same words back in afterwards, which is what makes them a login", async () => {
-    rows = [member({ id: HANAKO, name: "Hanako M." })];
-    await claimOrVerifyPhraseFor({ memberId: HANAKO }, WORDS);
+    rows = [member({ id: SAKURA, name: "Sakura S." })];
+    await claimOrVerifyPhraseFor({ memberId: SAKURA }, WORDS);
 
-    const again = await claimOrVerifyPhraseFor({ memberId: HANAKO }, WORDS);
+    const again = await claimOrVerifyPhraseFor({ memberId: SAKURA }, WORDS);
 
     expect(again.ok).toBe(true);
     if (!again.ok) return;
@@ -389,10 +389,10 @@ describe("four words given at a seat", () => {
   });
 
   it("refuses different words once an account has some — first words win, and only once", async () => {
-    rows = [member({ id: HANAKO, name: "Hanako M." })];
-    await claimOrVerifyPhraseFor({ memberId: HANAKO }, WORDS);
+    rows = [member({ id: SAKURA, name: "Sakura S." })];
+    await claimOrVerifyPhraseFor({ memberId: SAKURA }, WORDS);
 
-    const other = await claimOrVerifyPhraseFor({ memberId: HANAKO }, ["stove", "punch", "vivid", "cargo"]);
+    const other = await claimOrVerifyPhraseFor({ memberId: SAKURA }, ["stove", "punch", "vivid", "cargo"]);
 
     expect(other.ok, "an account with words is not up for grabs").toBe(false);
   });
@@ -427,7 +427,7 @@ describe("four words given at a seat", () => {
   });
 
   it("says nothing different for a member id nobody here holds", async () => {
-    rows = [member({ id: HANAKO, name: "Hanako M." })];
+    rows = [member({ id: SAKURA, name: "Sakura S." })];
 
     expect((await claimOrVerifyPhraseFor({ memberId: "nobodyatallxxxxx" }, WORDS)).ok).toBe(false);
     expect((await claimOrVerifyPhraseFor({ memberId: "" }, WORDS)).ok).toBe(false);
@@ -470,9 +470,9 @@ describe("four words given at a seat", () => {
     });
 
     it("still answers a name that means exactly one person", async () => {
-      rows = [member({ id: HANAKO, name: "Hanako M." })];
+      rows = [member({ id: SAKURA, name: "Sakura S." })];
 
-      const claim = await claimOrVerifyPhraseFor({ name: "hanako m." }, WORDS);
+      const claim = await claimOrVerifyPhraseFor({ name: "sakura s." }, WORDS);
 
       expect(claim.ok, "an unambiguous name is still answerable").toBe(true);
     });
@@ -516,13 +516,13 @@ describe("four words given at a seat", () => {
 
     /* And refusing the ambiguous case has not stopped the ordinary one working. */
     it("still binds words for a name only one member goes by", async () => {
-      rows.push(member({ id: HANAKO, name: "Hanako M." }));
+      rows.push(member({ id: SAKURA, name: "Sakura S." }));
 
-      const claim = await claimOrVerifyPhraseFor({ name: "Hanako M." }, WORDS);
+      const claim = await claimOrVerifyPhraseFor({ name: "Sakura S." }, WORDS);
 
       expect(claim.ok).toBe(true);
       if (!claim.ok) return;
-      expect(claim.memberId).toBe(HANAKO);
+      expect(claim.memberId).toBe(SAKURA);
       expect(claim.bound).toBe(true);
     });
   });

@@ -425,7 +425,7 @@ the backfill refuses to write on top of, and one with it is history rewritten.
 
 **The decision taken: history is not repriced.** Production's ledger held 71
 rows when this was decided, all from the backfill at the old amounts (the owner
-1,335, Hanachan 200, Chibi 25, Kyokosan 25). They keep what they paid, nothing
+1,335, a member 200, Chibi 25, Kyokosan 25). They keep what they paid, nothing
 is cleared, and the backfill is not re-run. Everybody's level drops on the new
 curve — the owner's own 1,335 XP was level 12 and is now level 7 — and he chose
 that, in his words: *"rebalance history? if necessary sure, otherwise I can drop

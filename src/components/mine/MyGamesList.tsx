@@ -108,7 +108,7 @@ const SHOWN: Record<MyGameGroup, number> = {
   /*
    * And every offer you have SENT, for a reason the others do not share: this
    * group holds the declines, and a decline is the one thing on this page
-   * somebody has to be told. Capping it could hide "Hanachan declined" behind
+   * somebody has to be told. Capping it could hide "Sakuchan declined" behind
    * five offers made since, which is the only way this feature can fail
    * silently.
    */

@@ -74,7 +74,7 @@ export type GameHistoryQuery = {
    * putting anybody's name in an address.
    *
    * The 0.133.0 rule is that a URL carries a member's id and never a typed
-   * name: the screen shows "Hanako M." and an address built from the name put a
+   * name: the screen shows "Sakura S." and an address built from the name put a
    * twelve-year-old's surname in the markup of every page that counted her
    * games. `playerPath` was fixed then; `gamesHref` — the OTHER builder that
    * puts a person in a URL — went on writing `?player=<whole name>` behind

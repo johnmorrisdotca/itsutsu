@@ -139,14 +139,14 @@ describe("the members with a settled rating", () => {
      * rows in that table have no member bound to them at all.
      *
      * AND THE FOLDING IS WHY IT IS DONE IN MEMORY. This row was earned as
-     * "Hanako   Morris" and is keyed `hanako morris`, because `playerKey`
+     * "Sakura   Sample" and is keyed `sakura sample`, because `playerKey`
      * collapses runs of whitespace as well as case. The first version of this
      * function narrowed with `name IN (…) mode: insensitive` and MISSED her —
      * silently, dropping a member out of a filter that should list her. This
      * case is written with the awkward spacing on purpose.
      */
-    rating("hanako morris", "Hanako   Morris", null, 60);
-    members.push({ id: "m-hana", name: "Hanako Morris" });
+    rating("sakura sample", "Sakura   Sample", null, 60);
+    members.push({ id: "m-hana", name: "Sakura Sample" });
     expect(await membersWithSettledRatings()).toEqual(["m-hana"]);
   });
 

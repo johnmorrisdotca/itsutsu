@@ -55,10 +55,10 @@ describe("resolveMember", () => {
   });
 
   it("turns a known id into the name its record is counted under", async () => {
-    member = { name: "Hanako" };
-    players = [{ key: "hanako", name: "Hanako", updatedAt: new Date("2026-09-01") }];
-    const resolved = await resolveMember(query("?member=cm-hanako&outcome=won"));
-    expect(resolved).toMatchObject({ unknown: false, query: { member: null, player: "Hanako", outcome: "won" } });
+    member = { name: "Sakura" };
+    players = [{ key: "sakura", name: "Sakura", updatedAt: new Date("2026-09-01") }];
+    const resolved = await resolveMember(query("?member=cm-sakura&outcome=won"));
+    expect(resolved).toMatchObject({ unknown: false, query: { member: null, player: "Sakura", outcome: "won" } });
   });
 
   /*
@@ -132,11 +132,11 @@ describe("resolveMember with a pair", () => {
  */
 describe("nameForMember with two rows", () => {
   it("resolves the row keyed by the member's current name, not whichever came first", async () => {
-    member = { name: "Hanako Mori" };
+    member = { name: "Sakura Sato" };
     players = [
-      { key: "hanachan", name: "Hanachan", updatedAt: new Date("2026-09-10") },
-      { key: "hanako mori", name: "Hanako Mori", updatedAt: new Date("2026-08-01") },
+      { key: "sakuchan", name: "Sakuchan", updatedAt: new Date("2026-09-10") },
+      { key: "sakura mori", name: "Sakura Sato", updatedAt: new Date("2026-08-01") },
     ];
-    expect(await nameForMember("cm-hanako")).toBe("Hanako Mori");
+    expect(await nameForMember("cm-sakura")).toBe("Sakura Sato");
   });
 });

@@ -56,13 +56,13 @@ describe("GET /api/games?member=", () => {
   });
 
   it("still narrows by a known id, to the name that member's record is counted under", async () => {
-    member = { name: "Hanako Morris" };
-    players = [{ key: "hanako morris", name: "Hanako Morris", updatedAt: new Date("2026-09-01") }];
-    const response = await get("?member=cm-hanako&outcome=won");
+    member = { name: "Sakura Sample" };
+    players = [{ key: "sakura sample", name: "Sakura Sample", updatedAt: new Date("2026-09-01") }];
+    const response = await get("?member=cm-sakura&outcome=won");
     expect(response.status).toBe(200);
     expect(fetchGameHistoryPage).toHaveBeenCalledTimes(1);
     expect(fetchGameHistoryPage.mock.calls[0]?.[0]).toMatchObject({
-      player: "Hanako Morris",
+      player: "Sakura Sample",
       member: null,
       outcome: "won",
     });

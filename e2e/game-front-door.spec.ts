@@ -176,8 +176,8 @@ test.describe("a game's page answers the whole errand", () => {
  * members' names, their ratings and their records, which is the site's data
  * rather than its documentation.
  *
- * It matters more than it reads. `PlayerName` prints "Hanako M." and links to
- * /players/hanako-morris, so a member drawn for a stranger publishes a surname
+ * It matters more than it reads. `PlayerName` prints "Sakura S." and links to
+ * /players/sakura-sample, so a member drawn for a stranger publishes a surname
  * in the markup even when the screen shows an initial. That is the bug that
  * was fixed in production by taking members off open pages, and opening the
  * front door must not undo it.

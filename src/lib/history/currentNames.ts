@@ -8,8 +8,8 @@ import { prisma } from "@/lib/prisma";
  * A game stores the two names as they stood when it was played, and that is
  * right: the row is a record of something that happened, and a rating is earned
  * under the name it was earned under. But it means a rename never reaches
- * backwards. The owner's daughter renamed from "Hanako Morris" to "Hanachan" — on
- * this site's own advice, because her full name was public — and her older games
+ * backwards. A young member renamed from her full name to a nickname — on this
+ * site's own advice, because her full name was public — and her older games
  * went on naming her the old way while her newest named her the new. Two names
  * for one child, on one board, with no way for a reader to know they were the
  * same person. Five of her games on production read that way today.

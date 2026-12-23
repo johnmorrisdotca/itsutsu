@@ -23,7 +23,7 @@ import type { GameOutcome, GamePair } from "./gameHistory.types";
  * somebody played before renaming. `fetchPlayerRecord` learned that already and
  * counts a person's games by member id OR folded name; this filter did not, so
  * the two had different ideas of whose games those were. On production today her
- * record counts five games and `/history?player=Hanachan` answers with none of
+ * record counts five games and `/history?player=<her new name>` answers with none of
  * them — the number right, the link it promised empty, which is the fault a count
  * that cannot be opened always is.
  *

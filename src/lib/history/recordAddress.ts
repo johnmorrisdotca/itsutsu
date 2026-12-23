@@ -27,7 +27,7 @@ export type RecordAddress = {
    * database still needs a name to filter by, and never into `flat`, for the
    * same reason `playerPath` never builds a link from a name when it has an
    * id instead: an address is a more permanent, more sharable thing than a
-   * screen, and this site does not put a full name where "Hanako M." is shown
+   * screen, and this site does not put a full name where "Sakura S." is shown
    * everywhere else.
    */
   flat: Record<string, string>;

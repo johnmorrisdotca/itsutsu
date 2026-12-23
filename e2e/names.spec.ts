@@ -30,7 +30,7 @@ const under = namesPlayedUnder();
 async function mentionsAllLink(page: Page, name: string): Promise<number> {
   /*
    * Found by what is PRINTED and required to lead to who they ARE. That gap
-   * is the whole of the first-names change: a list shows "Hanako M." and the
+   * is the whole of the first-names change: a list shows "Sakura S." and the
    * link under it still goes to the page for the whole name. Looking for the
    * full name in the text would find nothing, and looking for the short name
    * in the address would pass while the link was broken.
@@ -40,7 +40,7 @@ async function mentionsAllLink(page: Page, name: string): Promise<number> {
    * `/players/<slug of the name>` exactly, and that assertion aged out the day
    * a person's link started being built from their opaque id — which was done
    * for this test's own reason, one step further on. A name in the address was
-   * how "Hanako M." on screen kept a whole surname in the markup underneath.
+   * how "Sakura S." on screen kept a whole surname in the markup underneath.
    *
    * So the rule is unchanged and the check follows it rather than a format:
    * every printed name sits in a link to a person. WHICH person is proved by

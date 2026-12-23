@@ -107,7 +107,7 @@ export function SitAsPanel({
       method: "POST",
       headers: { "Content-Type": "application/json" },
       /*
-       * THE ID, NOT THE NAME. The list printed "Hanako M." and may print it for
+       * THE ID, NOT THE NAME. The list printed "Sakura S." and may print it for
        * two different people; what goes over the wire is the row it meant.
        */
       body: JSON.stringify({

@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 /**
  * The Players page, and the zeros the owner actually saw.
  *
- * "Why does Hanachan has 0 games played???" — 0.129.1. She had seven games and
+ * "Why does [a member] has 0 games played???" — 0.129.1. She had seven games and
  * a rating of 1519, and the directory printed nought beside her name.
  *
  * `toDirectory` asked for each member's record under `playerKey(member.name)`,
@@ -109,8 +109,8 @@ beforeEach(() => {
 
 describe("the directory, for a member who has renamed", () => {
   it("finds the record their old name earned", async () => {
-    members = [member(HER, "Hanachan")];
-    players = [record("hanako morris", HER, "Hanako Morris")];
+    members = [member(HER, "Sakuchan")];
+    players = [record("sakura sample", HER, "Sakura Sample")];
 
     const [entry] = await fetchDirectory(10);
 
@@ -122,12 +122,12 @@ describe("the directory, for a member who has renamed", () => {
   it("shows them under the name they go by now", async () => {
     // The record is hers; the name on the page is the one she chose. She
     // renamed BECAUSE this site said that was how to take her surname down.
-    members = [member(HER, "Hanachan")];
-    players = [record("hanako morris", HER, "Hanako Morris")];
+    members = [member(HER, "Sakuchan")];
+    players = [record("sakura sample", HER, "Sakura Sample")];
 
     const [entry] = await fetchDirectory(10);
 
-    expect(entry.name).toBe("Hanachan");
+    expect(entry.name).toBe("Sakuchan");
   });
 });
 
@@ -152,10 +152,10 @@ describe("the directory, for everybody else", () => {
      * has just taken, the one bound to them by id is theirs and the other is
      * not — reading the name first would hand them a stranger's rating.
      */
-    members = [member(HER, "Hanachan")];
+    members = [member(HER, "Sakuchan")];
     players = [
-      { ...record("hanako morris", HER, "Hanako Morris"), rating: 1519 },
-      { ...record("hanachan", "somebody-else", "Hanachan"), rating: 1234 },
+      { ...record("sakura sample", HER, "Sakura Sample"), rating: 1519 },
+      { ...record("sakuchan", "somebody-else", "Sakuchan"), rating: 1234 },
     ];
 
     const [entry] = await fetchDirectory(10);

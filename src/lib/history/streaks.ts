@@ -11,8 +11,8 @@ import type { GameSummary } from "./gameHistory.types";
  *
  * BY MEMBER ID FIRST, AND THAT IS THE FIX. It matched on the folded name
  * alone, and 0.147.0 made that the last name-keyed thing left in the display
- * path. A name is not an identity here: the owner's daughter renamed from "Hanako
- * Morris" to "Hanachan" on this site's own advice, and a run counted by name
+ * path. A name is not an identity here: a member renamed from her full
+ * name to a nickname on this site's own advice, and a run counted by name
  * SPLITS at the rename — five wins before it and three after read as a run of
  * three, which is a quieter wrong answer than nought would have been.
  *

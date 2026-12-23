@@ -19,8 +19,8 @@ type Target = { id: string; name: string; email: string | null; mayHavePhrase: b
 const currentAdmin = vi.fn<() => Promise<{ email?: string } | null>>(async () => ({ email: "op@example.com" }));
 const phraseTarget = vi.fn<(id: string) => Promise<Target | null>>(async (id) => ({
   id,
-  name: "Hanako",
-  email: "hanako@example.com",
+  name: "Sakura",
+  email: "sakura@example.com",
   mayHavePhrase: true,
   set: false,
   setAt: null,
@@ -57,7 +57,7 @@ vi.mock("@/lib/phrase/pickTicket", () => ({
 
 const { POST } = await import("./route");
 
-function post(body: unknown, id = "hanako") {
+function post(body: unknown, id = "sakura") {
   return POST(
     new Request(`https://itsutsu.com/api/admin/members/${id}/phrase/draw`, {
       method: "POST",
@@ -72,8 +72,8 @@ beforeEach(() => {
   currentAdmin.mockReset().mockResolvedValue({ email: "op@example.com" });
   phraseTarget.mockReset().mockImplementation(async (id) => ({
     id,
-    name: "Hanako",
-    email: "hanako@example.com",
+    name: "Sakura",
+    email: "sakura@example.com",
     mayHavePhrase: true,
     set: false,
     setAt: null,
@@ -96,13 +96,13 @@ describe("only the operator may draw for somebody else", () => {
 
 describe("the pick belongs to the member in the path", () => {
   it("starts a fresh pick tied to that member", async () => {
-    await post({}, "hanako");
-    expect(freshTicket).toHaveBeenCalledWith("hanako");
+    await post({}, "sakura");
+    expect(freshTicket).toHaveBeenCalledWith("sakura");
   });
 
   it("reads a ticket back against that member, not against the operator", async () => {
-    await post({ ticket: "a-signed-ticket" }, "hanako");
-    expect(readTicket).toHaveBeenCalledWith("a-signed-ticket", "hanako");
+    await post({ ticket: "a-signed-ticket" }, "sakura");
+    expect(readTicket).toHaveBeenCalledWith("a-signed-ticket", "sakura");
   });
 
   it("answers 409 to a ticket signed for a different member", async () => {
@@ -113,9 +113,9 @@ describe("the pick belongs to the member in the path", () => {
   it("says who the pick is for, with the words state as of now", async () => {
     const when = new Date("2026-03-03T10:00:00.000Z");
     phraseTarget.mockResolvedValue({
-      id: "hanako",
-      name: "Hanako",
-      email: "hanako@example.com",
+      id: "sakura",
+      name: "Sakura",
+      email: "sakura@example.com",
       mayHavePhrase: true,
       set: true,
       setAt: when,
@@ -126,7 +126,7 @@ describe("the pick belongs to the member in the path", () => {
      * against the server's answer rather than a members list that may be
      * minutes old.
      */
-    expect(payload.member).toEqual({ id: "hanako", name: "Hanako", set: true, setAt: when.toISOString() });
+    expect(payload.member).toEqual({ id: "sakura", name: "Sakura", set: true, setAt: when.toISOString() });
   });
 });
 
@@ -162,7 +162,7 @@ describe("what is recorded", () => {
     expect(logOperatorAction).toHaveBeenCalledTimes(1);
     const [who, what] = logOperatorAction.mock.calls[0];
     expect(who).toBe("op@example.com");
-    expect(what).toContain("hanako");
+    expect(what).toContain("sakura");
     expect(what).not.toContain("acid");
   });
 
@@ -172,7 +172,7 @@ describe("what is recorded", () => {
     expect(recordOperatorAction).toHaveBeenCalledWith({
       actor: { memberId: null, email: "op@example.com" },
       action: "wordsPickOpened",
-      subjectId: "hanako",
+      subjectId: "sakura",
     });
     expect(JSON.stringify(recordOperatorAction.mock.calls[0][0])).not.toContain("acid");
   });
@@ -192,8 +192,8 @@ describe("one instruction at a time", () => {
 
   it("refuses a body that is not JSON", async () => {
     const response = await POST(
-      new Request("https://itsutsu.com/api/admin/members/hanako/phrase/draw", { method: "POST", body: "{" }),
-      { params: Promise.resolve({ id: "hanako" }) },
+      new Request("https://itsutsu.com/api/admin/members/sakura/phrase/draw", { method: "POST", body: "{" }),
+      { params: Promise.resolve({ id: "sakura" }) },
     );
     expect(response.status).toBe(400);
   });

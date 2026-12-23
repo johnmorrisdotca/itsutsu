@@ -25,7 +25,7 @@ export type PlayerProfile = {
    *
    * Carried so that a link to this person can be built from their ID rather
    * than from their name. A link built from the name put a member's whole
-   * surname in the markup under a screen showing only "Hanako M." — see
+   * surname in the markup under a screen showing only "Sakura S." — see
    * `playerPath`.
    */
   memberId: string | null;

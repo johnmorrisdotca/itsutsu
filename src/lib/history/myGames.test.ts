@@ -384,14 +384,14 @@ describe("what it costs to draw", () => {
         blackMemberId: MEMBER,
       }),
     );
-    members = [{ id: MEMBER, name: "Hanachan" }];
+    members = [{ id: MEMBER, name: "Sakuchan" }];
 
     const groups = await queueOf(new Map(), MEMBER);
     expect(groups.yourMove).toHaveLength(20);
     expect(memberFindMany).toHaveBeenCalledTimes(1);
     // And it is the current name that comes out, on every one of them.
     expect(groups.yourMove.map((mine) => mine.game.blackName)).toEqual(
-      Array.from({ length: 20 }, () => "Hanachan"),
+      Array.from({ length: 20 }, () => "Sakuchan"),
     );
   });
 

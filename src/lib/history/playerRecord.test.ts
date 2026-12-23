@@ -3,12 +3,12 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 /**
  * A record follows the person, not the spelling.
  *
- * The owner, looking at the Players page on 0.129.1: "Why does Hanachan has 0 games
+ * The owner, looking at the Players page on 0.129.1: "Why does [a member] has 0 games
  * played???" She had seven. Nothing was lost and no migration was needed — the
  * question was wrong.
  *
  * A game stores the names as they were PLAYED, so every one of hers says
- * "Hanako Morris". She renamed to "Hanachan", the page asked for a record
+ * her full name. She renamed to a nickname, the page asked for a record
  * under the new name, and found none. It was a half-finished migration: the
  * `memberId` column landed in 0.73.0 and 0.75.0 and is populated, and the
  * lookups never followed it.
@@ -62,7 +62,7 @@ function asBlack(id: string, won: boolean, memberId: string | null = HER): Row {
   return {
     id,
     variant: "freestyle",
-    blackName: "Hanako Morris",
+    blackName: "Sakura Sample",
     whiteName: "John Morris",
     blackMemberId: memberId,
     whiteMemberId: "john",
@@ -82,7 +82,7 @@ describe("a member who has renamed", () => {
     stored = [asBlack("a", true), asBlack("b", false)];
 
     // No member id: exactly what the page used to ask, and the answer the owner saw.
-    const record = await fetchPlayerRecord("Hanachan");
+    const record = await fetchPlayerRecord("Sakuchan");
 
     expect(record.games, "this is the reported bug, kept as the thing being fixed").toBe(0);
   });
@@ -90,7 +90,7 @@ describe("a member who has renamed", () => {
   it("keeps every game once the question is asked about the person", async () => {
     stored = [asBlack("a", true), asBlack("b", false), asBlack("c", false)];
 
-    const record = await fetchPlayerRecord("Hanachan", HER);
+    const record = await fetchPlayerRecord("Sakuchan", HER);
 
     expect(record.games).toBe(3);
   });
@@ -104,7 +104,7 @@ describe("a member who has renamed", () => {
      */
     stored = [asBlack("a", true), asBlack("b", true), asBlack("c", false)];
 
-    const record = await fetchPlayerRecord("Hanachan", HER);
+    const record = await fetchPlayerRecord("Sakuchan", HER);
 
     expect(record.wins).toBe(2);
     expect(record.losses).toBe(1);
@@ -114,9 +114,9 @@ describe("a member who has renamed", () => {
   it("counts a game once even though its id and its name both match", async () => {
     // Asking for either finds both; a game must not be counted twice for
     // answering on two columns.
-    stored = [{ ...asBlack("a", true), blackName: "Hanachan" }];
+    stored = [{ ...asBlack("a", true), blackName: "Sakuchan" }];
 
-    const record = await fetchPlayerRecord("Hanachan", HER);
+    const record = await fetchPlayerRecord("Sakuchan", HER);
 
     expect(record.games).toBe(1);
   });
@@ -129,7 +129,7 @@ describe("a member who has renamed", () => {
      */
     stored = [asBlack("old", true, null), asBlack("new", true)];
 
-    const record = await fetchPlayerRecord("Hanako Morris", HER);
+    const record = await fetchPlayerRecord("Sakura Sample", HER);
 
     expect(record.games).toBe(2);
   });

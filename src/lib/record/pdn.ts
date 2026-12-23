@@ -170,7 +170,7 @@ export function writePdn(game: SgfSource, playedOn: string | null): PdnWritten {
   return { kind: "written", text: `${tags.join("\n")}\n\n${lines.join("\n")}\n` };
 }
 
-/** `checkers-Hanako-vs-Taro-2026-09-10.pdn`, in the SGF file's own shape. */
+/** `checkers-Sakura-vs-Taro-2026-09-10.pdn`, in the SGF file's own shape. */
 export function pdnFileName(game: Pick<SgfSource, "variant" | "blackName" | "whiteName">, playedOn: string | null): string {
   const word = (text: string) => text.replace(/[\\/:*?"<>|\p{Cc}]/gu, "").trim().replace(/\s+/g, "-");
   const black = word(game.blackName);

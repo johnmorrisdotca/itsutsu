@@ -161,8 +161,8 @@ export function streakFrom(results: readonly StreakOutcome[]): Streak | null {
  * decides which table it lives on. The other three sit on `Player`, whose
  * primary key is a folded name; this one has to answer for exactly the set
  * `fetchPlayedTallies` counts, and that function matches by member id and
- * nothing else. A folded name cannot answer a member's question — Hanachan's
- * rating row is still keyed `hanako morris` — so `played` is kept on `Member`,
+ * nothing else. A folded name cannot answer a member's question — a renamed
+ * member's rating row is still keyed by her old name — so `played` is kept on `Member`,
  * where the id is the key.
  */
 export type StreakScope = GamePoolFilter | "played";

@@ -93,7 +93,7 @@ export async function membersWithSettledRatings(): Promise<string[]> {
    * FOLDED IN MEMORY, AND THE DATABASE NARROWS NOTHING — which is not laziness,
    * it is the only way round that is correct. `playerKey` does more than
    * lower-case: it collapses runs of whitespace, so the rating row earned as
-   * "Hanako   Morris" is keyed `hanako morris`. A case-insensitive `name IN
+   * "Sakura   Sample" is keyed `sakura sample`. A case-insensitive `name IN
    * (…)` against the raw names therefore MISSES it, silently, and the member
    * drops out of a filter that should list her. A test written before this code
    * was believed caught exactly that.

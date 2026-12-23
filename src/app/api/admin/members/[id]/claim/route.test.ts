@@ -17,11 +17,11 @@ const PLAN = { games: 3, seats: 3, rating: true, standings: 2 };
 const currentAdmin = vi.fn<() => Promise<{ email?: string } | null>>(async () => ({ email: "op@example.com" }));
 const previewClaim = vi.fn<(name: string, memberId: string) => Promise<ClaimOutcome>>(async (_name, memberId) => ({
   ok: true,
-  member: { id: memberId, name: "Hanako" },
+  member: { id: memberId, name: "Sakura" },
   plan: PLAN,
 }));
 const claimRecord = vi.fn<(input: { name: string; memberId: string; by: unknown }) => Promise<ClaimOutcome>>(
-  async ({ memberId }) => ({ ok: true, member: { id: memberId, name: "Hanako" }, plan: PLAN }),
+  async ({ memberId }) => ({ ok: true, member: { id: memberId, name: "Sakura" }, plan: PLAN }),
 );
 const logOperatorAction = vi.fn<(who: string | null | undefined, what: string) => void>(() => undefined);
 
@@ -41,7 +41,7 @@ vi.mock("@/lib/auth/operatorLog", () => ({
 
 const { POST } = await import("./route");
 
-function post(body: unknown, id = "hanako0000xxxxxx") {
+function post(body: unknown, id = "sakura0000xxxxxx") {
   return POST(
     new Request(`https://itsutsu.com/api/admin/members/${id}/claim`, {
       method: "POST",
@@ -75,8 +75,8 @@ describe("POST /api/admin/members/[id]/claim", () => {
   it("looks, and writes nothing, when it is not told to attach", async () => {
     const response = await post({ name: `  ${NAME} ` });
     expect(response.status).toBe(200);
-    expect(await response.json()).toEqual({ member: { id: "hanako0000xxxxxx", name: "Hanako" }, plan: PLAN });
-    expect(previewClaim).toHaveBeenCalledWith(NAME, "hanako0000xxxxxx");
+    expect(await response.json()).toEqual({ member: { id: "sakura0000xxxxxx", name: "Sakura" }, plan: PLAN });
+    expect(previewClaim).toHaveBeenCalledWith(NAME, "sakura0000xxxxxx");
     expect(claimRecord).not.toHaveBeenCalled();
   });
 

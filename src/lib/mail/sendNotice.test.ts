@@ -27,7 +27,7 @@ const summary: GameOverSummary = {
   gameId: "g1",
   variant: "freestyle",
   facts: { outcome: "decided", winner: "black", reason: "line", score: null },
-  names: { black: "Hanako Morris", white: "Kuro Tanaka" },
+  names: { black: "Sakura Sample", white: "Kuro Tanaka" },
   moveCount: 31,
   startedAt: new Date("2026-09-21T10:00:00Z"),
   endedAt: new Date("2026-09-21T10:20:00Z"),
@@ -150,7 +150,7 @@ describe("sending a game notice", () => {
     };
     const asked: string[] = [];
 
-    const outcome = await sendNotice(gameOver, { transport, counter: { reserve: async () => null }, addresses: book("hanako@example.test"), games: games(asked) });
+    const outcome = await sendNotice(gameOver, { transport, counter: { reserve: async () => null }, addresses: book("sakura@example.test"), games: games(asked) });
 
     expect(outcome).toEqual({ sent: true, id: "sent-2" });
     expect(asked).toEqual(["g1"]);
@@ -173,7 +173,7 @@ describe("sending a game notice", () => {
     const { sendNotice } = await import("./sendNotice");
     const run = async (language: "ja" | "en" | null) => {
       const sent: OutgoingMail[] = [];
-      const addresses: AddressBook = { ...book("hanako@example.test"), languageOf: async () => language };
+      const addresses: AddressBook = { ...book("sakura@example.test"), languageOf: async () => language };
       await sendNotice(gameOver, {
         transport: async (mail) => (sent.push(mail), { ok: true as const, id: "x" }),
         counter: { reserve: async () => null },

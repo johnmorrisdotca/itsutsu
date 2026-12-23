@@ -64,7 +64,7 @@ export function PlayerName({
    * Their opaque id, which is what the link is built from when there is one.
    *
    * WITHOUT IT THIS COMPONENT DEFEATS ITSELF. The screen shows `shownName` —
-   * "Hanako M." — and the href used to carry the whole name, so the surname
+   * "Sakura S." — and the href used to carry the whole name, so the surname
    * a twelve-year-old had taken down sat in the markup of every page that
    * named her. Shortening a name on screen does nothing while the address
    * under it is whole.
@@ -85,7 +85,7 @@ export function PlayerName({
    * Print the name in full.
    *
    * For the operator's own list and nowhere else. Administering members means
-   * telling two Hanakos apart, and a page only the operator can open is not
+   * telling two Sakuras apart, and a page only the operator can open is not
    * where a name is on display.
    */
   whole?: boolean;

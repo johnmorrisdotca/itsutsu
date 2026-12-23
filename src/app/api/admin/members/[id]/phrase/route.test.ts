@@ -62,7 +62,7 @@ vi.mock("@/lib/phrase/pickTicket", () => ({
 
 const { PUT } = await import("./route");
 
-function put(body: unknown, id = "hanako") {
+function put(body: unknown, id = "sakura") {
   return PUT(
     new Request(`https://itsutsu.com/api/admin/members/${id}/phrase`, {
       method: "PUT",
@@ -112,27 +112,27 @@ describe("only the operator gets in", () => {
 
 describe("the ticket belongs to the member in the path", () => {
   it("reads it against that member and not against the operator", async () => {
-    await put(GOOD, "hanako");
-    expect(readTicket).toHaveBeenCalledWith("a-signed-ticket", "hanako");
+    await put(GOOD, "sakura");
+    expect(readTicket).toHaveBeenCalledWith("a-signed-ticket", "sakura");
   });
 
   it("answers 409 to a ticket that was signed for somebody else", async () => {
     readTicket.mockResolvedValue(null);
-    const response = await put(GOOD, "hanako");
+    const response = await put(GOOD, "sakura");
     expect(response.status).toBe(409);
     expect(setPhraseAsOperator).not.toHaveBeenCalled();
   });
 
   it("refuses a pick that is not finished rather than hashing three words", async () => {
-    readTicket.mockResolvedValue({ member: "hanako", slots: ["acid", "mango", "yo-yo", null] });
-    const response = await put(GOOD, "hanako");
+    readTicket.mockResolvedValue({ member: "sakura", slots: ["acid", "mango", "yo-yo", null] });
+    const response = await put(GOOD, "sakura");
     expect(response.status).toBe(422);
     expect(setPhraseAsOperator).not.toHaveBeenCalled();
   });
 
   it("sends the store the words the ticket held, never anything off the body", async () => {
-    await put({ ...GOOD, words: ["hack", "hack", "hack", "hack"] }, "hanako");
-    expect(setPhraseAsOperator).toHaveBeenCalledWith("hanako", [...FOUR], { replacing: false, by: BY });
+    await put({ ...GOOD, words: ["hack", "hack", "hack", "hack"] }, "sakura");
+    expect(setPhraseAsOperator).toHaveBeenCalledWith("sakura", [...FOUR], { replacing: false, by: BY });
   });
 });
 
@@ -150,8 +150,8 @@ describe("the words have to have been written down", () => {
 
   it("refuses a body that is not JSON at all", async () => {
     const response = await PUT(
-      new Request("https://itsutsu.com/api/admin/members/hanako/phrase", { method: "PUT", body: "{" }),
-      { params: Promise.resolve({ id: "hanako" }) },
+      new Request("https://itsutsu.com/api/admin/members/sakura/phrase", { method: "PUT", body: "{" }),
+      { params: Promise.resolve({ id: "sakura" }) },
     );
     expect(response.status).toBe(400);
   });
@@ -163,7 +163,7 @@ describe("replacing words somebody already has", () => {
     setPhraseAsOperator.mockResolvedValue({
       ok: false,
       reason: "needs-confirm",
-      target: { id: "hanako", setAt: when },
+      target: { id: "sakura", setAt: when },
     });
 
     const response = await put(GOOD);
@@ -180,7 +180,7 @@ describe("replacing words somebody already has", () => {
 
   it("passes the confirm on when the operator has given it", async () => {
     await put({ ...GOOD, replacing: true });
-    expect(setPhraseAsOperator).toHaveBeenCalledWith("hanako", [...FOUR], { replacing: true, by: BY });
+    expect(setPhraseAsOperator).toHaveBeenCalledWith("sakura", [...FOUR], { replacing: true, by: BY });
   });
 
   it("does not accept replacing: false as an answer to the question", async () => {
@@ -222,7 +222,7 @@ describe("what is said afterwards", () => {
     expect(logOperatorAction).toHaveBeenCalledTimes(1);
     const [who, what] = logOperatorAction.mock.calls[0];
     expect(who).toBe("op@example.com");
-    expect(what).toContain("hanako");
+    expect(what).toContain("sakura");
     expect(what).toContain("set");
     for (const word of FOUR) {
       expect(what, "a word of the phrase reached a log line").not.toContain(word);
@@ -231,7 +231,7 @@ describe("what is said afterwards", () => {
 
   it("says REPLACED in the line when it replaced somebody's words, with the date they were set", async () => {
     const when = new Date("2026-03-03T10:00:00.000Z");
-    setPhraseAsOperator.mockResolvedValue({ ok: true, replaced: true, target: { id: "hanako", setAt: when } });
+    setPhraseAsOperator.mockResolvedValue({ ok: true, replaced: true, target: { id: "sakura", setAt: when } });
     await put({ ...GOOD, replacing: true });
     const [, what] = logOperatorAction.mock.calls[0];
     expect(what).toContain("REPLACED");
@@ -242,7 +242,7 @@ describe("what is said afterwards", () => {
     setPhraseAsOperator.mockResolvedValue({
       ok: false,
       reason: "needs-confirm",
-      target: { id: "hanako", setAt: new Date() },
+      target: { id: "sakura", setAt: new Date() },
     });
     await put(GOOD);
     expect(logOperatorAction).not.toHaveBeenCalled();

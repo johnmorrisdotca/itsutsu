@@ -10,7 +10,7 @@ import type { RefusalPart } from "@/lib/api/refusal.types";
  * The name a member's record is counted under, for a `?member=<id>` filter.
  *
  * Every count behind `GameCount` used to put the member's WHOLE NAME in the
- * address — `/history?player=Hanako%20Morris` under a row reading "Hanako M." —
+ * address — `/history?player=Sakura%20Sample` under a row reading "Sakura S." —
  * which is the rule 0.133.0 wrote for `playerPath` and nobody carried across to
  * the other builder that puts a person in a URL. `membersNamed` in
  * `gameHistory.ts` admits the shortcoming: "a link that could not be ambiguous
