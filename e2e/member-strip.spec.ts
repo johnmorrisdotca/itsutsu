@@ -63,6 +63,21 @@ test.describe("the member's line under the masthead", () => {
     await expect(page.getByTestId("member-strip")).toHaveCount(0);
   });
 
+  test("keeps its height on a phone before its counts arrive, so the page under it never moves", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto("/games");
+    await expect(page.getByTestId("strip-record")).toBeVisible();
+    await expect(page.getByTestId("strip-ip")).toBeVisible();
+    const heights = await page.getByTestId("member-strip").evaluate((strip) => {
+      const filled = strip.getBoundingClientRect().height;
+      // The strip as it is first painted: the counts, the record and the IP are not there yet.
+      strip.querySelector('[data-testid="strip-games"]')!.replaceChildren();
+      strip.querySelector('[data-testid="strip-ip"]')!.remove();
+      return { filled, empty: strip.getBoundingClientRect().height };
+    });
+    expect(heights.empty).toBeCloseTo(heights.filled, 0);
+  });
+
   test("is not drawn for a visitor with no invite", async ({ browser }) => {
     const stranger = await browser.newContext({ storageState: { cookies: [], origins: [] } });
     const page = await stranger.newPage();

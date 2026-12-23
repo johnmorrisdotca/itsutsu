@@ -28,7 +28,8 @@ export function StripGames({ memberId }: { memberId: string }) {
   const going = data?.going ?? 0;
   const record = data?.record ?? null;
   return (
-    <span className="flex flex-wrap items-baseline gap-x-4 gap-y-1" data-testid="strip-games" {...readyMark(hydrated)}>
+    // Below `sm` this half has a line of its own, kept from the first paint: the counts arrive a moment after the page, and would push it down a line.
+    <span className="flex min-h-[1lh] basis-full flex-wrap items-baseline justify-end gap-x-4 gap-y-1 sm:basis-auto" data-testid="strip-games" {...readyMark(hydrated)}>
       {/*
         TWO FACTS, EACH TRUE OF ONE THING: what is waiting on this reader, and
         how much they have going. It used to say only the first, so ten games on
