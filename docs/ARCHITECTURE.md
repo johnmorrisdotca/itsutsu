@@ -45,8 +45,8 @@ Three services beyond the database:
 - **Sumilabu** is a companion service (`api.sumilabu.com`) shared with the
   owner's other sites, UmaKuma among them. It holds the features board behind
   `/backlog` and `pnpm task`, and the site settings (who may sign up, the
-  join page's notice, how often a live board asks). The clients are `src/lib/sumilabu/boardClient.ts`
-  and `src/lib/site/siteStore.ts`. Everything reaches the development project
+  join page's notice, how often a live board asks). The clients are the `@johnmorrisdotca/sumilabu-client`
+  package (the board) and `src/lib/site/siteStore.ts`. Everything reaches the development project
   (`itsutsu-dev`) unless it is told otherwise by name.
 - **Resend** sends email, in production only and only with `RESEND_API_KEY`
   set: a request for an invite from `/join`, and a member's invitation to a

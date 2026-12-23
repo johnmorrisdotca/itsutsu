@@ -1,6 +1,5 @@
+import type { Ticket } from "@johnmorrisdotca/sumilabu-client";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-
-import type { BoardTicketView } from "@/lib/sumilabu/boardClient.types";
 
 import type { StatusFilter } from "./backlog.types";
 import { addItem, changeItem, readBoard } from "./backlogStore";
@@ -29,7 +28,7 @@ function answers(...queue: Answer[]) {
 }
 
 const BASE = "https://api.example.test/api/v1/projects/itsutsu-dev";
-const view = (over: Partial<BoardTicketView> = {}): BoardTicketView => ({
+const view = (over: Partial<Ticket> = {}): Partial<Ticket> => ({
   id: "cmf1",
   projectKey: "itsutsu-dev",
   key: "keyboard-shortcut-for-the-scrubber",
@@ -102,11 +101,11 @@ describe("reading the board", () => {
 
   it("says the board could not be read, rather than handing the page an empty one", async () => {
     answers(new TypeError("fetch failed"));
-    expect(await readBoard()).toMatchObject({ ok: false, problem: expect.stringMatching(/did not answer/) });
+    expect(await readBoard()).toMatchObject({ ok: false, problem: expect.stringMatching(/could not be reached/) });
     answers({ status: 401, body: { ok: false, error: "unauthorized" } });
     const refused = await readBoard();
     expect(refused.ok).toBe(false);
-    expect(!refused.ok && refused.problem).toMatch(/SUMILABU_BOARD_DEV_TOKEN/);
+    expect(!refused.ok && refused.problem).toMatch(/refused the board key of itsutsu-dev/);
     expect(!refused.ok && refused.problem).not.toMatch(/secret/);
   });
 
@@ -136,6 +135,17 @@ describe("filing a request", () => {
       askedBy: null,
     });
     expect((calls[0]!.init.headers as Record<string, string>)["x-board-actor"]).toBe("operator@example.test");
+  });
+
+  it("takes a numbered neighbour when the key is taken", async () => {
+    const taken = { status: 409, body: { ok: false, error: "key_taken" } };
+    answers(taken, taken, { status: 201, body: { ok: true, ticket: view() } });
+    expect(await addItem({ title: "Keyboard shortcut for the scrubber", detail: "", kind: "feature", askedBy: "" }, "op")).toEqual({ ok: true });
+    expect(calls.map((call) => JSON.parse(call.init.body as string).key)).toEqual([
+      "keyboard-shortcut-for-the-scrubber",
+      "keyboard-shortcut-for-the-scrubber-2",
+      "keyboard-shortcut-for-the-scrubber-3",
+    ]);
   });
 
   it("puts an unreachable board in the sentence beside the button", async () => {

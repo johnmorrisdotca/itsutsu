@@ -24,7 +24,7 @@ need them to follow the step. A test fails if the two copies differ, or if a
 
 **How to use it.** Do the steps in order and skip none. Replace every word in
 `<angle brackets>`: `<branch>` is a short kebab-case name for your work
-(`its-dice-sound`); `<key>` is the board row's key, copied exactly from `pnpm
+(`its-dice-sound`); `<key>` is the board row's short id (`ITSUTSU-12`), copied exactly from `pnpm
 task:prod`; `$SCRATCH` is a folder outside the repository for your temporary
 files (`SCRATCH=/tmp/its-<branch>; mkdir -p $SCRATCH`, or the scratchpad your
 tool gives you). Each command you run starts a fresh shell, so put `WEB_PORT=…`
@@ -56,7 +56,7 @@ pnpm task:prod claim <key> --by "<your name>"
 ```
 
 `--kind` is `feature`, `fix` or `chore`. The first command lists the board: if
-a row already covers the work, use its key and skip `add`. Run `grade` only if
+a row already covers the work, use its id and skip `add`. Run `grade` only if
 the owner said how urgent it is. If a command says a token is missing, STOP and tell
 the owner; never paste or print a token. Never close or edit a row any other way:
 `release:take:prod --done <key>` (step 6) is the only door to `done`.
@@ -1287,9 +1287,10 @@ that raised it is over.
   how a board is filtered and ordered. It returns new items and never writes to the one
   it was given.
 - **The rows live on Sumilabu**, the one board every site shares, under Itsutsu's
-  project. `src/lib/sumilabu/boardClient.ts` is the thin client every caller uses
-  (`pnpm task`, `pnpm release:take --done`, and the page through `backlogStore.ts` and
-  its Server Functions, `backlog.actions.ts`), and the service enforces the contract,
+  project. Every caller uses the `@johnmorrisdotca/sumilabu-client` package
+  (`pnpm task` is its command; `pnpm release:take --done` and the page, through
+  `backlogStore.ts` and its Server Functions in `backlog.actions.ts`, import it, with
+  Itsutsu's words for a row in `src/lib/sumilabu/boardTickets.ts`), and the service enforces the contract,
   `docs/plans/board-convergence/BOARD_RULES.md`: the caps, the table of moves, the lease
   and the claim condition. There is no `BacklogItem` table.
 - **A status move is checked, not trusted.** The row's select is built from `movesFrom`,
@@ -1318,7 +1319,8 @@ import. Never write rows any other way.
 
 **Which board you reach is the safety property.** Every Sumilabu caller here works on
 `itsutsu-dev` unless it is told otherwise (`sumilabuTarget`, and the Sumilabu block of
-`.env.example`), the way `bots:play` stays on your own database. `pnpm task:prod` is the
+`.env.example`; the two `task` scripts name their board in `package.json`, and also read
+a board key this Mac has saved), the way `bots:play` stays on your own database. `pnpm task:prod` is the
 live board, and a checkout's `.env` holds only the dev tokens, so nothing run from one
 can reach it; the command that can is typed by name.
 
@@ -1326,26 +1328,27 @@ can reach it; the command that can is typed by name.
 pnpm task                              what is open and who holds it, on itsutsu-dev
 pnpm task:prod <command> …             the same commands, on the live board
 pnpm task add "<title>" [--detail "…"] [--kind feature|fix|chore] [--by "<who>"]
-pnpm task claim <key> --by "<who>"     open -> inProgress; a lapsed hold is freed, then taken
-pnpm task release <key> --by "<who>"   inProgress -> open
-pnpm task drop <key> --by "<who>"      -> dropped
-pnpm task reopen <key> --by "<who>"    dropped -> open
-pnpm task grade <key> --priority high|normal|low|none --effort small|medium|large|none
-pnpm task edit <key> [--title "…"] [--detail "…"] --by "<who>"   not on a done row
-pnpm task note <key> "<text>" --by "<who>"   a note, on any row, done included; `notes <key>` reads them
-pnpm task history <key>                the revisions of a row's title and detail
-pnpm task link <key> --parent <key|none> --by "<who>"
-pnpm task link <key> --related <key> [--remove] --by "<who>"
+pnpm task claim <id> --by "<who>"      open -> inProgress; a lapsed hold is freed, then taken
+pnpm task release <id> --by "<who>"    inProgress -> open
+pnpm task drop <id> --by "<who>"       -> dropped
+pnpm task reopen <id> --by "<who>"     dropped -> open
+pnpm task grade <id> --priority high|normal|low|none --effort small|medium|large|none
+pnpm task edit <id> [--title "…"] [--detail "…"] --by "<who>"   not on a done row
+pnpm task note <id> "<text>" --by "<who>"   a note, on any row, done included; `notes <id>` reads them
+pnpm task history <id>                 the revisions of a row's title and detail
+pnpm task link <id> --parent <id|none> --by "<who>"
+pnpm task link <id> --related <id> [--remove] --by "<who>"
 ```
 
-A key resolves through Sumilabu's `GET tickets?key=`, and every write addresses the id.
+`<id>` is the short id (`ITSUTSU-12`), the whole id or the key; `pnpm task --help`
+lists every command.
 `stamp` is retired: Sumilabu writes a stamp only when the release tool ships a row.
 
 In progress is a claim with a six-hour lease (board convergence ITS-01), not
 only a status: `claim` on a row somebody else holds is refused with their
 name, and cannot be taken over inside the lease. A hold nobody has renewed
 past six hours is free again (`claim` puts it back to open and takes it, both
-under the claim condition), and `pnpm task`'s list prints it as STALE.
+under the claim condition), and `pnpm task`'s list prints it as `stale hold: <who>`.
 
 ### Work Starts With A Ticket
 
@@ -1361,7 +1364,7 @@ for the development board; see the Board Gate for the rest of the commands):
 
 ```sh
 pnpm task:prod add "<title>" --kind feature|fix|chore --detail "<detail>" --by "<who>"
-pnpm task:prod grade <key> --priority high|normal|low --effort small|medium|large
+pnpm task:prod grade <id> --priority high|normal|low --effort small|medium|large
 ```
 
 - **The title** is at most 120 characters (longer is refused) and says what a
@@ -1373,9 +1376,9 @@ pnpm task:prod grade <key> --priority high|normal|low --effort small|medium|larg
 - **One row per deliverable.** Two things that ship as two versions are two rows.
 - **Grade it** when the owner says how urgent it is; leave it ungraded rather
   than guess.
-- **The key** is the title's slug, cut short. Copy it exactly from
-  `pnpm task:prod`; a typed guess closes nothing and the failure is quiet. Put
-  the key in the prompt of any agent that works the row and in the commit body.
+- **Cite a row by its short id** (`ITSUTSU-12`), copied exactly from
+  `pnpm task:prod`; a typed guess closes nothing. Put the id in the prompt of
+  any agent that works the row and in the commit body.
 - **Never close a row by hand.** `pnpm release:take:prod --done <key>` closes it
   at the release that ships it; with `--done` and nothing else it closes at the
   release commit HEAD is, so a row can be closed after the fact from a checkout

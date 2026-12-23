@@ -14,7 +14,7 @@ import type { SumilabuTarget } from "./sumilabuProject.types.ts";
  * Only the site's server calls this. The browser reaches it through the
  * Server Functions in `reports.actions.ts` and never holds a token.
  *
- * Plain `fetch` and imports that name their files, as `boardClient.ts` is.
+ * Plain `fetch` and imports that name their files, as `boardTickets.ts` is.
  */
 
 export class ReportsUnreachable extends Error {}

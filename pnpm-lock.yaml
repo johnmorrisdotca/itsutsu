@@ -80,6 +80,9 @@ importers:
       '@johnmorrisdotca/suido':
         specifier: 1.9.0
         version: 1.9.0
+      '@johnmorrisdotca/sumilabu-client':
+        specifier: 1.1.2
+        version: 1.1.2
       '@johnmorrisdotca/tane':
         specifier: 1.4.0
         version: 1.4.0(react@19.2.8)
@@ -625,6 +628,11 @@ packages:
   '@johnmorrisdotca/suido@1.9.0':
     resolution: {integrity: sha512-pGOF39Lt7zxd1ab+dkIbaU4DSOfTZVnlpYT2gx9zfCbcL1Wq0un9mWAnVa4oyGH0UBXE5O9nMS+sP3ufodP+oQ==}
     engines: {node: '>=22'}
+
+  '@johnmorrisdotca/sumilabu-client@1.1.2':
+    resolution: {integrity: sha512-J2sG2i1e0pTzQZ00+gcq2L3gViNEnVSFeKmMwP99352FP3YFrgKRRvXzL0AemvYO5TeMNcoSYjLivRA2Kdrj+Q==}
+    engines: {node: '>=22'}
+    hasBin: true
 
   '@johnmorrisdotca/tane@1.4.0':
     resolution: {integrity: sha512-r5N/18x+AnvEYiDZQDEFGlWPIH4fvNJZzu3WxDr01ApKDcOSiZzPSwMxBSuxwMhoP55ss/J3bH3Lns7ZOihwzg==}
@@ -3375,6 +3383,8 @@ snapshots:
   '@johnmorrisdotca/sugoroku@1.2.1': {}
 
   '@johnmorrisdotca/suido@1.9.0': {}
+
+  '@johnmorrisdotca/sumilabu-client@1.1.2': {}
 
   '@johnmorrisdotca/tane@1.4.0(react@19.2.8)':
     optionalDependencies:

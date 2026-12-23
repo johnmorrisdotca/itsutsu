@@ -54,7 +54,7 @@ need them to follow the step. A test fails if the two copies differ, or if a
 
 **How to use it.** Do the steps in order and skip none. Replace every word in
 `<angle brackets>`: `<branch>` is a short kebab-case name for your work
-(`its-dice-sound`); `<key>` is the board row's key, copied exactly from `pnpm
+(`its-dice-sound`); `<key>` is the board row's short id (`ITSUTSU-12`), copied exactly from `pnpm
 task:prod`; `$SCRATCH` is a folder outside the repository for your temporary
 files (`SCRATCH=/tmp/its-<branch>; mkdir -p $SCRATCH`, or the scratchpad your
 tool gives you). Each command you run starts a fresh shell, so put `WEB_PORT=…`
@@ -86,7 +86,7 @@ pnpm task:prod claim <key> --by "<your name>"
 ```
 
 `--kind` is `feature`, `fix` or `chore`. The first command lists the board: if
-a row already covers the work, use its key and skip `add`. Run `grade` only if
+a row already covers the work, use its id and skip `add`. Run `grade` only if
 the owner said how urgent it is. If a command says a token is missing, STOP and tell
 the owner; never paste or print a token. Never close or edit a row any other way:
 `release:take:prod --done <key>` (step 6) is the only door to `done`.

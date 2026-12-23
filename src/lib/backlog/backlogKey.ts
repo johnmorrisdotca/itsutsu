@@ -9,10 +9,8 @@ import { KEY_MAX } from "./backlog.constants.ts";
  * Latin letters at all — a request typed in Japanese — still needs a key, so
  * one is made from the moment it arrived rather than refusing the request.
  *
- * Its own module, beside `backlog.ts` rather than inside it, because `pnpm task`
- * runs under Node's own type stripping, which resolves only imports that name
- * their file. What it makes is always a slug Sumilabu's board accepts:
- * lower-case letters and digits joined by single hyphens.
+ * What it makes is always a slug Sumilabu's board accepts: lower-case letters
+ * and digits joined by single hyphens.
  */
 
 const KEBAB = /[^a-z0-9]+/g;

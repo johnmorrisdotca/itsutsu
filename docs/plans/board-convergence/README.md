@@ -2,7 +2,7 @@
 
 > **Moved to Sumilabu (0.x, 2026-09).** This plan is history now. The board it
 > describes lives on Sumilabu's shared board under Itsutsu's project, reached
-> through `src/lib/sumilabu/boardClient.ts`, and `BOARD_RULES.md` here is
+> through `@johnmorrisdotca/sumilabu-client`, and `BOARD_RULES.md` here is
 > Sumilabu's own copy. For anybody working from the tickets below:
 >
 > - **Retired:** the board token (`BOARD_TOKEN`) and its exception in

@@ -19,7 +19,7 @@ import { skipWhenSumilabuRefusesTheToken } from "./sumilabuTestToken";
  * directly — a forbidden move refused, a body naming nothing, a stamp on a
  * row that is not done — went with those routes. The page writes through
  * Server Functions now, and the rules they asked are Sumilabu's to refuse;
- * `backlogStore.test.ts` and `boardClient.test.ts` pin what the page is told.
+ * `backlogStore.test.ts` and `boardTickets.test.ts` pin what the page is told.
  * A spec that cannot reach a rule except by an address no reader uses would
  * be the kind of test this repository warns about.
  *

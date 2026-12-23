@@ -23,8 +23,9 @@ import type { SumilabuProjectKey, SumilabuScope, SumilabuTarget } from "./sumila
  * `.env` is meant to be — and it is why adding UmaKuma here hands nothing out:
  * a checkout without UmaKuma's tokens is refused by name at the last step.
  *
- * Plain module, no `server-only`: the site's server code, `pnpm task` and the
- * one-off scripts all decide the same way, from the same place.
+ * Plain module, no `server-only`: the site's server code, `release:take` and the
+ * one-off scripts all decide the same way, from the same place. `pnpm task` is
+ * the package's own command, and names its board in package.json.
  */
 
 export const SUMILABU_PROJECTS = {

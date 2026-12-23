@@ -38,11 +38,6 @@ import { keyFromTitle } from "./backlogKey";
  * page, the API route and the tests all get the same answers.
  */
 
-/**
- * `keyFromTitle` lives in `backlogKey.ts`, beside this module rather than in
- * it, because `pnpm task` runs under Node's own type stripping and needs to
- * import it from a file with no extensionless imports of its own.
- */
 export { keyFromTitle } from "./backlogKey";
 
 export function isBacklogStatus(value: unknown): value is BacklogStatus {

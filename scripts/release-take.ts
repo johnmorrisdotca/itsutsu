@@ -48,8 +48,8 @@
  * followed and the version was left behind.
  *
  * Its imports from `src/` name their files and pull in no `server-only`,
- * because Node runs this by stripping types: the board client and the project
- * it talks to, beside its sibling `release-commit.ts`, and
+ * because Node runs this by stripping types: the board's refusals in words and
+ * the project it talks to, beside its sibling `release-commit.ts`, and
  * `node:child_process`/`node:fs` for git and the two files.
  * Everything is computed first and nothing is written until all of it can
  * be — a release that refuses halfway must leave the tree exactly as it
@@ -57,6 +57,8 @@
  */
 import { execFileSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
+
+import { createBoard, ticketProblems, type Board } from "@johnmorrisdotca/sumilabu-client";
 
 import {
   commitRelease,
@@ -69,7 +71,7 @@ import {
   type ReleaseIo,
   type ReleaseOut,
 } from "./release-commit.ts";
-import { shipTicket, ticketByKey } from "../src/lib/sumilabu/boardClient.ts";
+import { refusalWords } from "../src/lib/sumilabu/boardTickets.ts";
 import { SUMILABU_PROJECTS, sumilabuTarget, targetLine } from "../src/lib/sumilabu/sumilabuProject.ts";
 import type { SumilabuTarget } from "../src/lib/sumilabu/sumilabuProject.types.ts";
 
@@ -473,17 +475,18 @@ function showRemote(path: string): string | null {
   }
 }
 
-/** Ships one row on the board, found by its key. False on any refusal, having said why. */
-async function closeRow(target: SumilabuTarget, key: string, version: string, releasedAt: string, actor: string): Promise<boolean> {
-  const item = await ticketByKey(target, key);
+/** Ships one row on the board, found by its short id, whole id or key. False on any refusal, having said why. */
+async function closeRow(board: Board, target: SumilabuTarget, key: string, version: string, releasedAt: string, actor: string): Promise<boolean> {
+  // The board refuses a lookup by anything that is not shaped like a key, so a missing short id is not asked twice.
+  const item = (await board.get(key)) ?? (ticketProblems({ key }).length === 0 ? await board.getByKey(key) : null);
   if (item === null) {
     const hint = target.projectKey === SUMILABU_PROJECTS.dev ? " The live board's rows are closed by pnpm release:take:prod." : "";
     console.error(`${key}: no such row on ${targetLine(target)}.${hint}`);
     return false;
   }
-  const shipped = await shipTicket(target, item.id, { version, releasedAt }, actor);
+  const shipped = await board.ship(item.id, { version, releasedAt: new Date(releasedAt) }, actor);
   if (!shipped.ok) {
-    console.error(`${key}: ${shipped.problems.join(" ")}`);
+    console.error(`${key}: ${refusalWords(shipped)}`);
     return false;
   }
   console.log(`${key} marked done in ${version} on ${targetLine(target)}.`);
@@ -501,10 +504,12 @@ function mergeInProgress(): boolean {
 }
 
 /** Closes every row on the board at one version. False when any was not closed, having said why. */
-async function closeRows(keys: readonly string[], version: string, releasedAt: string): Promise<boolean> {
+export async function closeRows(keys: readonly string[], version: string, releasedAt: string): Promise<boolean> {
   let target: SumilabuTarget;
+  let board: Board;
   try {
     target = sumilabuTarget("board");
+    board = createBoard({ project: target.projectKey, token: target.token, url: target.url });
   } catch (error) {
     console.error(`${(error as Error).message} The rows named with --done were not closed.`);
     return false;
@@ -514,7 +519,7 @@ async function closeRows(keys: readonly string[], version: string, releasedAt: s
   let allClosed = true;
   for (const key of keys) {
     try {
-      if (!(await closeRow(target, key, version, releasedAt, actor))) allClosed = false;
+      if (!(await closeRow(board, target, key, version, releasedAt, actor))) allClosed = false;
     } catch (error) {
       console.error(`${key}: ${(error as Error).message}`);
       allClosed = false;

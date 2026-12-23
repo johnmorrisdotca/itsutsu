@@ -183,6 +183,7 @@ const GAME_PACKAGES_A_PAGE_PRINTS: ReadonlyMap<string, string> = new Map<string,
  */
 const GAME_PACKAGES_THE_SERVER_RUNS: ReadonlyMap<string, string> = new Map<string, string>([
   ["@johnmorrisdotca/narabe", "The rules engine: the server replays and settles every board game through it."],
+  ["@johnmorrisdotca/sumilabu-client", "Not a game: the board client, which /backlog and Admin read the board with on the server."],
 ]);
 
 /** Whether a package import is written down: by its own name, or as a module of a package the server runs whole. */

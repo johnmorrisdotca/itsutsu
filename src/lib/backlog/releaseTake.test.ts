@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 
 // scripts/ is deliberately outside src/ — see that file's own header — so
 // this reaches it by relative path rather than the @/ alias, which only
@@ -7,6 +7,7 @@ import { describe, expect, it } from "vitest";
 import { RELEASE_CO_AUTHOR, releaseCommitMessage } from "../../../scripts/release-commit.ts";
 import {
   changelogBullet,
+  closeRows,
   compareVersions,
   higherVersion,
   isRetryRun,
@@ -492,5 +493,52 @@ describe("retryDone", () => {
     const { io, out, lines } = fakeRetry(RELEASE_REPO, false);
     expect(await retryDone(io, out, ["a-row"])).toBe(false);
     expect(lines.at(-1)).toBe(`log ${retryAdvice("0.151.0", ["a-row"])}`);
+  });
+});
+
+describe("closing rows on the board", () => {
+  afterEach(() => {
+    vi.unstubAllGlobals();
+    vi.unstubAllEnvs();
+    vi.restoreAllMocks();
+  });
+
+  function board() {
+    const ticket = { id: "cmf1", key: "a-row", title: "A row", status: "done" };
+    const calls: string[] = [];
+    vi.stubEnv("SUMILABU_BOARD_URL", "https://api.example.test");
+    vi.stubEnv("SUMILABU_BOARD_DEV_TOKEN", "dev-board-secret");
+    vi.stubEnv("SUMILABU_PROJECT_KEY", "");
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async (url: string, init: RequestInit) => {
+        const path = url.slice(url.indexOf("/tickets"));
+        calls.push(`${init.method ?? "GET"} ${path}`);
+        const found = init.method === "POST" || path === "/tickets/ITSUTSU-DEV-12" || path === "/tickets?key=a-row";
+        return new Response(JSON.stringify(found ? { ok: true, ticket } : { ok: false, error: "missing" }), { status: found ? 200 : 404 });
+      }),
+    );
+    vi.spyOn(console, "log").mockImplementation(() => {});
+    vi.spyOn(console, "error").mockImplementation(() => {});
+    return calls;
+  }
+
+  const close = (key: string) => closeRows([key], "0.151.0", "2026-09-14T01:11:12.000Z");
+
+  it("takes a short id, and asks by key only when the id names nothing", async () => {
+    const calls = board();
+    expect(await close("ITSUTSU-DEV-12")).toBe(true);
+    expect(calls).toEqual(["GET /tickets/ITSUTSU-DEV-12", "POST /tickets/cmf1/ship"]);
+
+    calls.length = 0;
+    expect(await close("a-row")).toBe(true);
+    expect(calls).toEqual(["GET /tickets/a-row", "GET /tickets?key=a-row", "POST /tickets/cmf1/ship"]);
+  });
+
+  it("says a short id nobody holds is no such row, and ships nothing", async () => {
+    const calls = board();
+    expect(await close("ITSUTSU-99")).toBe(false);
+    expect(calls).toEqual(["GET /tickets/ITSUTSU-99"]);
+    expect(console.error).toHaveBeenCalledWith(expect.stringMatching(/no such row.*release:take:prod/));
   });
 });

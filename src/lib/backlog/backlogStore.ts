@@ -1,11 +1,13 @@
 import "server-only";
 
-import { addTicket, listTickets, patchTicket, ticketById } from "@/lib/sumilabu/boardClient";
-import type { BoardChange, BoardMoveTarget } from "@/lib/sumilabu/boardClient.types";
+import { createBoard, type TicketChange, type TicketMoveTarget } from "@johnmorrisdotca/sumilabu-client";
+
+import { itemFromTicket, refusalWords } from "@/lib/sumilabu/boardTickets";
 import { sumilabuTarget } from "@/lib/sumilabu/sumilabuProject";
 
 import { changeProblems, draftProblems, moveProblems, normalizeDraft } from "./backlog";
 import { BACKLOG_STATUSES, BOARD_SCOPES } from "./backlog.constants";
+import { neighbourKey } from "./backlogKey";
 import type { BacklogChange, BacklogDraft, BoardActionOutcome, BoardRead, BoardScope } from "./backlog.types";
 import { boardQuery } from "./boardScope";
 
@@ -13,7 +15,7 @@ import { boardQuery } from "./boardScope";
  * The half of the board that talks to where it is kept, which is Sumilabu.
  *
  * The page's reads and its two writes come through here; `pnpm task` and
- * `release:take` use `boardClient.ts` directly. The rules asked here are the
+ * `release:take` ask the same board for themselves. The rules asked here are the
  * pure ones in `backlog.ts`, asked before a call so the operator hears a
  * refusal in the board's own words without a round trip, and Sumilabu asks its
  * own again — the service is the lock, this is the courtesy.
@@ -30,6 +32,9 @@ import { boardQuery } from "./boardScope";
 function why(error: unknown): string {
   return error instanceof Error ? error.message : String(error);
 }
+
+/** How many numbered neighbours a taken key is tried with before an add gives up. */
+const KEY_ATTEMPTS = 99;
 
 /** What arrived from a browser, as text: a Server Function's arguments are whatever was sent. */
 function text(value: unknown): string {
@@ -48,7 +53,10 @@ function text(value: unknown): string {
  */
 export async function readBoard(scope: BoardScope = BOARD_SCOPES.unfinished): Promise<BoardRead> {
   try {
-    return { ok: true, scope, items: await listTickets(sumilabuTarget("board"), boardQuery(scope)) };
+    const target = sumilabuTarget("board");
+    const board = createBoard({ project: target.projectKey, token: target.token, url: target.url });
+    const { unfinished, statuses } = boardQuery(scope);
+    return { ok: true, scope, items: (await board.list({ unfinished, status: statuses })).map(itemFromTicket) };
   } catch (error) {
     console.error(`The board could not be read: ${why(error)}`);
     return { ok: false, problem: why(error) };
@@ -61,8 +69,19 @@ export async function addItem(input: BacklogDraft, actor: string): Promise<Board
   const problems = draftProblems(draft);
   if (problems.length > 0) return { ok: false, problem: problems[0]! };
   try {
-    const added = await addTicket(sumilabuTarget("board"), normalizeDraft(draft), actor);
-    return added.ok ? { ok: true } : { ok: false, problem: added.problems[0]! };
+    const target = sumilabuTarget("board");
+    const board = createBoard({ project: target.projectKey, token: target.token, url: target.url });
+    const { key, title, detail, kind, askedBy } = normalizeDraft(draft);
+    // Two people can ask for the same thing on the same day, so a taken key gets a numbered neighbour.
+    for (let attempt = 1; attempt <= KEY_ATTEMPTS; attempt += 1) {
+      const added = await board.create(
+        { key: attempt === 1 ? key : neighbourKey(key, attempt), title, detail: detail || null, kind, askedBy: askedBy || null },
+        actor,
+      );
+      if (added.ok) return { ok: true };
+      if (added.reason !== "keyTaken") return { ok: false, problem: refusalWords(added) };
+    }
+    return { ok: false, problem: `Every key from ${key} to ${neighbourKey(key, KEY_ATTEMPTS)} is taken.` };
   } catch (error) {
     console.error(`A request could not be filed: ${why(error)}`);
     return { ok: false, problem: `The board could not be reached: ${why(error)}` };
@@ -87,20 +106,22 @@ export async function changeItem(id: string, change: BacklogChange, actor: strin
   }
   try {
     const target = sumilabuTarget("board");
-    const item = await ticketById(target, id);
-    if (item === null) return { ok: false, problem: "No such row on the board." };
+    const board = createBoard({ project: target.projectKey, token: target.token, url: target.url });
+    const ticket = await board.get(id);
+    if (ticket === null) return { ok: false, problem: "No such row on the board." };
+    const item = itemFromTicket(ticket);
     const refused = change.status === undefined ? [] : moveProblems(item.status, change.status);
     if (refused.length > 0) return { ok: false, problem: refused[0]! };
 
-    const body: BoardChange = {
-      ...(change.status === undefined ? {} : { status: change.status as BoardMoveTarget }),
+    const body: TicketChange = {
+      ...(change.status === undefined ? {} : { status: change.status as TicketMoveTarget }),
       ...(change.title === undefined ? {} : { title: text(change.title) }),
       ...(change.detail === undefined ? {} : { detail: text(change.detail) }),
       ...(change.priority === undefined ? {} : { priority: change.priority }),
       ...(change.effort === undefined ? {} : { effort: change.effort }),
     };
-    const changed = await patchTicket(target, id, body, actor);
-    return changed.ok ? { ok: true } : { ok: false, problem: changed.problems[0]! };
+    const changed = await board.update(id, body, actor);
+    return changed.ok ? { ok: true } : { ok: false, problem: refusalWords(changed) };
   } catch (error) {
     console.error(`A row could not be changed: ${why(error)}`);
     return { ok: false, problem: `The board could not be reached: ${why(error)}` };
