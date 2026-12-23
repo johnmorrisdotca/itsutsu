@@ -7,4 +7,4 @@
  *
  *   pnpm screenshots:houseki
  */
-export const HOUSEKI_ART_FINGERPRINT = "386b6e6900d1da95";
+export const HOUSEKI_ART_FINGERPRINT = "8301b765f01779d1";
