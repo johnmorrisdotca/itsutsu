@@ -421,16 +421,18 @@ production data or a migration, say so first.
   against production by hand. Before the push that carries a migration, and
   before ANY read or write of production data, the owner says yes in this
   conversation, and you say what you are about to run and against which
-  database. A relayed "the owner said yes" is not a yes. Then, with `$DIR` a folder
-  outside the repository:
+  database. A relayed "the owner said yes" is not a yes. Then:
 
   ```sh
   neonctl branches create --project-id calm-boat-93104880 --org-id org-old-wave-97887412 --name before-<what>-<yyyy-mm-dd>
   neonctl branches list --project-id calm-boat-93104880 --org-id org-old-wave-97887412
   URL=$(neonctl connection-string main --project-id calm-boat-93104880 --org-id org-old-wave-97887412)
-  docker run --rm -v "$DIR":/out postgres:18-alpine pg_dump "$URL" -Fc --no-owner --no-privileges -f /out/itsutsu-<yyyymmdd>-<hhmmss>.dump
-  cd /Users/john/Projects/umakuma && NAS_BACKUP_DIR=/volume2/docker/staging/itsutsu/backups pnpm db:backup:archive "$DIR"
+  DATABASE_URL="$URL" bash ~/Projects/handoffs/save-rows.sh itsutsu <what> '"<Table>"|<columns>|<condition>'
   ```
+
+  The last line saves only the rows and columns the change touches, one quoted
+  part a table; a migration that only adds a table or a column skips it. Never
+  a full dump without the owner's yes for that one time.
 
   Delete the oldest `before-*` branch (`neonctl branches delete <name>` with the
   same two ids) so about three remain. `$URL` is used in that one command and
@@ -1475,7 +1477,7 @@ history retention is **six hours** since the org moved to Neon's Free plan on
 
 - **Point-in-time recovery: yes, but only for six hours.** Neon can restore or
   branch from any moment in the last six hours. A mistake noticed the next
-  morning is past the window, which is why the branch and the dump below come
+  morning is past the window, which is why the branch and the saved rows below come
   first.
 - **A few `before-*` branches, and only a few.** A branch taken before a change
   outlives the window. The Free plan allows 10 branches a project and bills
@@ -1486,10 +1488,11 @@ history retention is **six hours** since the org moved to Neon's Free plan on
   going?" The Free plan also pauses a project that uses its 100 compute-hours
   in a month, so nothing may wake the database on a timer (the owner's global "Money
   watch").
-- **Full dumps on the DiskStation, kept indefinitely.** A branch lives inside the
-  project it protects, on the plan it is billed to. A dump on DS1 outlives both,
-  costs nothing to keep, and is the copy that lasts — which is why the branches
-  can be few.
+- **No full dumps since 2026-12-24.** Until then each change also sent a dump of
+  the whole database to the DiskStation. A dump is read out uncompressed and
+  counts against the plan's monthly transfer, and another site of the owner's
+  went down twice when that ran out. The owner: "don't do full backups as that
+  wastes our limits... back up strategically". The dumps already on DS1 stay.
 - **`main` is unprotected**, so nothing at the Neon end refuses a destructive
   operation on it.
 
@@ -1499,20 +1502,17 @@ history retention is **six hours** since the org moved to Neon's Free plan on
    way back if the change goes wrong today:
    `neonctl branches create --project-id calm-boat-93104880 --org-id org-old-wave-97887412 --name before-<what>-<yyyy-mm-dd>`
 2. **Delete the oldest `before-*`, so about three remain.** A branch nobody will
-   restore from is clutter against the Free plan's ten, and the dump below is
-   what covers the long run. `neonctl branches list` with the same two ids shows them
+   restore from is clutter against the Free plan's ten, and the saved rows below
+   are what covers the long run. `neonctl branches list` with the same two ids shows them
    and when each was made.
-3. **Take a full dump to the DiskStation.** Production is Postgres 18 and
-   Homebrew's `pg_dump` is 17, which refuses to dump a newer server, so the 18
-   client runs in a container. `$URL` comes from
+3. **Save only the rows and columns the change touches.** The script reads and
+   never writes, counts and checksums the copy it made, and writes the
+   `restore.sql` that puts the rows back. `$URL` comes from
    `neonctl connection-string main` with the same ids, and goes into this one
    command and nowhere else:
-   `docker run --rm -v "$DIR":/out postgres:18-alpine pg_dump "$URL" -Fc --no-owner --no-privileges -f /out/itsutsu-YYYYMMDD-HHMMSS.dump`
-4. **Archive it with UmaKuma's script.** It copies the dump to DS1 over ssh,
-   proves it arrived by SHA-256 on DS1 rather than by the copy's exit code, never
-   overwrites a file already there, and deletes the local copy only once the
-   checksum matches; nothing prunes the folder on DS1:
-   `cd /Users/john/Projects/umakuma && NAS_BACKUP_DIR=/volume2/docker/staging/itsutsu/backups pnpm db:backup:archive "$DIR"`
+   `DATABASE_URL="$URL" bash ~/Projects/handoffs/save-rows.sh itsutsu <what> '"<Table>"|<columns>|<condition>'`
+4. **A migration that only adds a table or a column needs no copy of rows.** The
+   branch is enough, and the old structure is in `prisma/migrations/`.
 5. **Say what you are about to run, and to which database, before running it.**
    Verify which one you are actually connected to by counting rows — an
    inline `DATABASE_URL` is silently overridden by `.env`, which has caught

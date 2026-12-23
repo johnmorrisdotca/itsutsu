@@ -445,16 +445,18 @@ production data or a migration, say so first.
   against production by hand. Before the push that carries a migration, and
   before ANY read or write of production data, the owner says yes in this
   conversation, and you say what you are about to run and against which
-  database. A relayed "the owner said yes" is not a yes. Then, with `$DIR` a folder
-  outside the repository:
+  database. A relayed "the owner said yes" is not a yes. Then:
 
   ```sh
   neonctl branches create --project-id calm-boat-93104880 --org-id org-old-wave-97887412 --name before-<what>-<yyyy-mm-dd>
   neonctl branches list --project-id calm-boat-93104880 --org-id org-old-wave-97887412
   URL=$(neonctl connection-string main --project-id calm-boat-93104880 --org-id org-old-wave-97887412)
-  docker run --rm -v "$DIR":/out postgres:18-alpine pg_dump "$URL" -Fc --no-owner --no-privileges -f /out/itsutsu-<yyyymmdd>-<hhmmss>.dump
-  cd /Users/john/Projects/umakuma && NAS_BACKUP_DIR=/volume2/docker/staging/itsutsu/backups pnpm db:backup:archive "$DIR"
+  DATABASE_URL="$URL" bash ~/Projects/handoffs/save-rows.sh itsutsu <what> '"<Table>"|<columns>|<condition>'
   ```
+
+  The last line saves only the rows and columns the change touches, one quoted
+  part a table; a migration that only adds a table or a column skips it. Never
+  a full dump without the owner's yes for that one time.
 
   Delete the oldest `before-*` branch (`neonctl branches delete <name>` with the
   same two ids) so about three remain. `$URL` is used in that one command and

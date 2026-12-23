@@ -415,16 +415,18 @@ production data or a migration, say so first.
   against production by hand. Before the push that carries a migration, and
   before ANY read or write of production data, the owner says yes in this
   conversation, and you say what you are about to run and against which
-  database. A relayed "the owner said yes" is not a yes. Then, with `$DIR` a folder
-  outside the repository:
+  database. A relayed "the owner said yes" is not a yes. Then:
 
   ```sh
   neonctl branches create --project-id calm-boat-93104880 --org-id org-old-wave-97887412 --name before-<what>-<yyyy-mm-dd>
   neonctl branches list --project-id calm-boat-93104880 --org-id org-old-wave-97887412
   URL=$(neonctl connection-string main --project-id calm-boat-93104880 --org-id org-old-wave-97887412)
-  docker run --rm -v "$DIR":/out postgres:18-alpine pg_dump "$URL" -Fc --no-owner --no-privileges -f /out/itsutsu-<yyyymmdd>-<hhmmss>.dump
-  cd /Users/john/Projects/umakuma && NAS_BACKUP_DIR=/volume2/docker/staging/itsutsu/backups pnpm db:backup:archive "$DIR"
+  DATABASE_URL="$URL" bash ~/Projects/handoffs/save-rows.sh itsutsu <what> '"<Table>"|<columns>|<condition>'
   ```
+
+  The last line saves only the rows and columns the change touches, one quoted
+  part a table; a migration that only adds a table or a column skips it. Never
+  a full dump without the owner's yes for that one time.
 
   Delete the oldest `before-*` branch (`neonctl branches delete <name>` with the
   same two ids) so about three remain. `$URL` is used in that one command and
@@ -1236,26 +1238,24 @@ if the numbers matter to a decision). Its `main` branch is **not protected**,
 so nothing at the Neon end refuses a destructive operation. Point-in-time
 recovery reaches back **six hours** only. The plan allows 10 branches a
 project, so keep about three `before-*`; it pauses a project that uses its 100
-compute-hours in a month, so nothing may wake the database on a timer. Full
-dumps on the DiskStation (DS1) are kept indefinitely and are the copy that
-lasts.
+compute-hours in a month, so nothing may wake the database on a timer. A full
+dump reads the whole database against the plan's monthly transfer, so none is
+taken without the owner's yes for that one time.
 
 **Before any migration or data write against production:**
 
 1. **Take a branch first** (`neonctl branches create … --name
-   before-<what>-<yyyy-mm-dd>`; the commands for steps 1 to 4 are in the
-   checklist's step 9).
+   before-<what>-<yyyy-mm-dd>`; the commands for steps 1 to 3 are in the
+   checklist's step 9). It is copied inside Neon and transfers nothing.
 2. **Delete the oldest `before-*`, so about three remain.** `neonctl branches
    list` with the same two ids shows them and when each was made.
-3. **Take a full dump to the DiskStation.** Production is Postgres 18 and
-   Homebrew's `pg_dump` is 17, which refuses a newer server, so the 18 client
-   runs in a container (`postgres:18-alpine`). `$URL` comes from
+3. **Save only the rows and columns the change touches** with
+   `save-rows.sh`. It reads and never writes, checks the copy it made, and
+   writes the `restore.sql` that puts the rows back. `$URL` comes from
    `neonctl connection-string main` with the same ids, and goes into that one
    command and nowhere else.
-4. **Archive it with UmaKuma's script** (`pnpm db:backup:archive "$DIR"` there,
-   with `NAS_BACKUP_DIR=/volume2/docker/staging/itsutsu/backups`): it copies to
-   DS1 over ssh, proves arrival by SHA-256, never overwrites, and deletes the
-   local copy only once the checksum matches; nothing prunes the folder on DS1.
+4. **A migration that only adds a table or a column needs no copy of rows:**
+   the branch is enough, and the old structure is in `prisma/migrations/`.
 5. **Say what you are about to run, and to which database, before running it.**
    Verify which one you are actually connected to by counting rows: an inline
    `DATABASE_URL` is silently overridden by `.env`.

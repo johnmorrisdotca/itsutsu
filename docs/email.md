@@ -58,7 +58,7 @@ cap goes over it.
   so an error can make the site stop sooner but never later.
 - **Migration:** `prisma/migrations/20260915180000_email_send_counts`. It is
   additive: one new table, and no existing row or column touched. Before it
-  reaches production it needs, as AGENTS.md says, a Neon branch, a DS1 dump,
+  reaches production it needs, as AGENTS.md says, a Neon branch, the touched rows saved,
   and the owner's word.
 
 ### What language an email is in (ENJA-12)
@@ -173,7 +173,7 @@ own caps are half of them. Free allows three domains; itsutsu.com is the second.
    key back onto a laptop. AGENTS.md records the evening that behaviour once cost
    two people, when it read as a permissions problem instead.
 5. **Land the migration** `20260915180000_email_send_counts`: Neon branch
-   first, DS1 dump, the owner's word. **Redeploy.** A new environment variable reaches
+   first, the touched rows saved, the owner's word. **Redeploy.** A new environment variable reaches
    the site only on the next deployment.
 6. **Try it once:** Me → People → Invite a friend → Email an invitation, to an
    address of the owner's own. The email should come from noreply@itsutsu.com, and

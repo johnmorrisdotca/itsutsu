@@ -52,8 +52,8 @@ migrate deploy` before the new code goes live.
   schema. Add columns with defaults, keep old enum values readable, and remove
   things in a later release once nothing reads them. The old `BacklogStatus` carried
   three retired values for exactly this reason.
-- **Back up production first.** Take a Neon branch and a dump to the
-  DiskStation before any migration or data write. `AGENTS.md`, "Back It Up
+- **Back up production first.** Take a Neon branch and save
+  the rows the change touches before any migration or data write. `AGENTS.md`, "Back It Up
   Before You Migrate It", has the commands.
 - **If `prisma migrate dev` offers to reset a shared database, say no.** It
   usually means a migration is on a branch that has not merged yet.

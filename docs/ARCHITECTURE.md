@@ -350,7 +350,7 @@ behind a bot challenge that answers a plain `curl` with 429. `ci.yml` runs the
 same checks on pull requests only.
 
 Before any migration or data write against production, take a Neon branch and
-a dump to the DiskStation first. `AGENTS.md`, "Back It Up Before You Migrate
+save the rows the change touches first. `AGENTS.md`, "Back It Up Before You Migrate
 It", has the commands.
 
 ## Security at a glance
