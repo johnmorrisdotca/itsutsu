@@ -22,7 +22,7 @@
         ["Der linke Rand ist mit dem rechten verbunden, sodass eine Reihe an einer Seite hinausläuft und auf der anderen weitergeht.", "The left edge joins the right, so a line may run off one side and continue on the other."],
         ["Vier in einer Reihe gewinnen.", "Four in a row wins."]
       ],
-      "board": ["7×7 oder 9×9.", "7×7 or 9×9."],
+      "board": ["7×7, 9×9 oder 10×10.", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "holeDrop": {
@@ -34,7 +34,7 @@
         ["Ein Feld, das beim Start der Partie zufällig gewählt wird, ist ein Loch. Nichts kann darauf liegen bleiben, ein fallender Stein fällt daran vorbei, und keine Reihe läuft hindurch.", "One square, chosen at random when the game starts, is a hole. Nothing can rest on it, a falling stone drops past it, and no line runs through it."],
         ["Vier in einer Reihe gewinnen.", "Four in a row wins."]
       ],
-      "board": ["7×7 oder 9×9. Das Loch liegt nie in der untersten Reihe.", "7×7 or 9×9. The hole is never on the bottom row."],
+      "board": ["7×7, 9×9 oder 10×10. Das Loch liegt nie in der untersten Reihe.", "7×7, 9×9 or 10×10. The hole is never on the bottom row."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "hotDrop": {
@@ -47,7 +47,7 @@
         ["Ein zufälliges Feld ist ein Loch, auf dem nichts landen kann.", "One random square is a hole that nothing can land on."],
         ["Vier in einer Reihe gewinnen, wobei der Hotspot mitzählt. Ein Stein zählt immer nur für seine eigene Farbe, sodass einer, der in die Lücke der Reihe Ihres Gegenübers fällt, sie blockiert.", "Four in a row wins, the hotspot counting. A stone only ever counts for its own colour, so one dropped into the gap of your opponent's line blocks it."]
       ],
-      "board": ["7×7 oder 9×9.", "7×7 or 9×9."],
+      "board": ["7×7, 9×9 oder 10×10.", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "clearDrop": {
@@ -59,7 +59,7 @@
         ["Füllt sich die unterste Reihe, verschwindet sie, und jeder Stein darüber rutscht eine Reihe nach unten. Das Spiel geht weiter.", "When the bottom row fills, it disappears and every stone above it drops one row. The game goes on."],
         ["Vier in einer Reihe gewinnen, und eine Vier, die der Stein bildet, der die Reihe füllt, gewinnt, bevor die Reihe geräumt wird.", "Four in a row wins, and a four made by the stone that fills the row wins before the row clears."]
       ],
-      "board": ["7×7 oder 9×9.", "7×7 or 9×9."],
+      "board": ["7×7, 9×9 oder 10×10.", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "giveawayDrop": {
@@ -72,7 +72,7 @@
         ["Sie dürfen nicht direkt auf den letzten Stein Ihres Gegenübers spielen, solange eine andere Spalte noch Platz hat.", "You may not play directly on top of your opponent's last stone while any other column has room."],
         ["Füllt sich das Brett ohne Vier, gewinnt die Seite, die eröffnet hat.", "If the board fills with no four, the player who opened wins."]
       ],
-      "board": ["7×7 oder 9×9.", "7×7 or 9×9."],
+      "board": ["7×7, 9×9 oder 10×10.", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wormDrop": {
@@ -96,7 +96,7 @@
         ["Vier in einer Reihe gewinnen.", "Four in a row wins."],
         ["Das Brett füllt sich von außen nach innen, sodass die Mitte der letzte Boden ist, den man einnimmt.", "The board fills from the outside in, so the centre is the last ground to take."]
       ],
-      "board": ["7×7 oder 9×9.", "7×7 or 9×9."],
+      "board": ["7×7, 9×9 oder 10×10.", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   }

@@ -12,7 +12,7 @@
           "lines": {
             "off": ["Pigez les cartes tout de suite.", "Draw the cards right away."],
             "same": ["+2 sur +2, +4 sur +4 : le joueur suivant pioche le total.", "+2 on +2, +4 on +4: the next takes the total."],
-            "any": ["Progressif : n’importe quelle carte de pioche sur une autre.", "Progressive: any draw card on any."]
+            "any": ["Progressif : aussi +4 sur +2, et +2 sur +4 dans la couleur demandée.", "Progressive: also +4 on +2, and +2 on +4 in the colour called."]
           }
         },
         "jumpIn": {

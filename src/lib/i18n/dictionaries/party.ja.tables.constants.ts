@@ -43,7 +43,7 @@ export const HITOTSU_HOUSE_COPY_JA = {
     lines: {
       off: ["ドロー札は、すぐに引きます。", "A draw card is taken at once."],
       same: ["+2に+2、+4に+4。次の人が合計を引きます。", "+2 on +2, +4 on +4: the next person takes the total."],
-      any: ["積み重ね式：どのドロー札にも、どのドロー札でも出せます。", "Progressive: any draw card on any."],
+      any: ["積み重ね式：+2の上に+4も出せます。+4の上には、宣言された色の+2も出せます。", "Stacking up: +4 can also be played on +2. On +4, a +2 of the colour called can be played too."],
     },
   },
   jumpIn: {
@@ -115,7 +115,7 @@ export const HITOTSU_COPY_JA = {
   drew: ["{0}が引きました。引いた札が出せるなら出し、出さなければ持っておきます。", "{0} drew: play the card drawn if it goes, or keep it."],
   stock: { by: 0, is: { "0": ["山札なし", "No stock"] }, other: ["山札{0}枚", "{0} to draw"] },
   play: ["出す", "Play"],
-  playWhy: ["色か数字が合う札を選んでください。", "Choose a card that matches the colour or the number."],
+  playWhy: ["色か数字か記号が合う札、またはワイルドを選んでください。", "Choose a card that matches the colour, the number or the symbol, or a wild."],
   notThat: ["その札は、これには出せません。", "That card does not go on this one."],
   draw: ["引く", "Draw"],
   keep: ["持っておく", "Keep it"],

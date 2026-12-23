@@ -99,7 +99,7 @@
       "rules": [
         ["판은 육각형 칸으로 이루어진 육각형이고, 돌은 선이 만나는 곳에 놓아요. 한 점은 헥스의 판처럼 여섯 점과 맞닿아요. 가운데는 막혀 있지 않아요. 게임의 첫 돌을 거기에 놓아도 돼요.", "The board is a hexagon of hexagon cells; a stone sits where the lines cross, and each point touches six others, as Hex's own board does. Nothing is sealed at the centre — the first stone of the game may go there."],
         ["플레이어는 차례대로 빈 점에 돌을 하나씩 놓아요.", "Players take turns placing one stone on an empty point."],
-        ["줄은 여섯 이웃 방향 중 세 방향, 즉 격자 자체의 축을 따라서만 이어져요. 정사각형 판이라면 대각선으로 읽을 나머지 두 방향은 여기서는 줄이 아니에요.", "A line only runs along three of the six neighbour directions — the lattice's own axes. The other two directions a square board would read as diagonals are not lines here."],
+        ["줄은 격자 자체의 세 축을 따라서만 이어져요. 여섯 이웃 방향을 서로 마주 보는 둘씩 묶으면 세 축이 돼요. 정사각형 판에 있을 나머지 대각선 하나는 여기서는 줄이 아니에요.", "A line only runs along the lattice's own three axes. Pairing the six neighbour directions two by two with their opposites gives the three axes. The one other diagonal a square board would have is not a line here."],
         ["이 세 축 중 하나를 따라 끊김 없이 한 줄로 이어진 같은 색 돌 다섯 개 이상이면 이겨요.", "Five or more stones of one colour in an unbroken line along one of those three axes wins."],
         ["흑은 첫 돌을 놓는 이점이 있어서, 스왑 오프닝이 제공돼요. 백은 흑의 첫 수에 응수하는 대신 그 수를 자기 것으로 가져올 수 있어요.", "Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it."]
       ],

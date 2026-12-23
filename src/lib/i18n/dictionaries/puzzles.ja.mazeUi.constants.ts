@@ -122,7 +122,7 @@ export const SUIDO_WORDS_JA = {
       "Also fixed levels at each of 16 sizes, easy to hard: 256 at each from 5×5 to 14×14 and the long boards 5×7, 6×10 and 8×14, and 64 at each of the huge 20×20, 28×28 and 20×50.",
     ],
     levelsNoHint: ["レベルにはヒントがないので、そのタイムは、誰とでも比べられます", "A level has no hint, so a time on it is one anybody can be compared with"],
-    levelsNoHelp: ["レベルにはヒントも時計の制限もないので、そのタイムは、誰とでも比べられます。", "A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+    levelsNoHelp: ["レベルにはヒントも時計の制限もないので、そのタイムは、誰とでも比べられます。", "A level has no hint and no clock to run out, so a time on it is one anybody can be compared with."],
     howTo: ["駒をタップすると、4分の1回転します。水はポンプから、つながっているすべての管を流れ、開いた端からしたたり落ちます。", "Tap a piece to turn it a quarter. The water runs from the pump along every pipe that joins, and drips out of any open end."],
     turn: ["回す", "Turn"],
     status: {
@@ -173,7 +173,7 @@ export const TOBIISHI_WORDS_JA = {
   copy: {
     levelsNote: [
       "レベルは、数個の駒とゴールの穴がある盤で、全員が同じです。長さを選んでから、その中のレベルを選びます。「スタート」を押すと、まだ解いていない最初の1問が始まります。レベルにはヒントも時計の制限もないので、そのタイムは、誰とでも比べられます。",
-      "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with.",
+      "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock to run out, so a time on it is one anybody can be compared with.",
     ],
     howTo: [
       "駒をタップし、その駒が飛び込む空の穴をタップします。ドラッグして動かしてもかまいません。最後の駒1個を、ゴールに残します。",

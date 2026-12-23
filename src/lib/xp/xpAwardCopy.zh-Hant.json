@@ -114,9 +114,9 @@
     },
     "revengeWin": {
       "label": "扭轉局勢",
-      "blurb": "因為在對方曾擊敗你的遊戲中擊敗了他。每個對手只有一次。",
+      "blurb": "因為在對方曾擊敗你的遊戲中擊敗了他。每個對手在每款遊戲只有一次。",
       "sentence": "你在同一款遊戲扳回一勝。",
-      "back": "Turned it around. For beating someone at a game in which they previously beat you. Once per rivalry. You won one back in the same game.",
+      "back": "Turned it around. For beating someone at a game in which they previously beat you. Once per rivalry at each game. You won one back in the same game.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longGame": {
@@ -338,9 +338,9 @@
     },
     "cleanSweep": {
       "label": "一掃而空",
-      "blurb": "對局數一整天都維持在上限，當天也下過棋，而且沒有任何對局在等你下。",
-      "sentence": "一掃而空：沒有任何對局在等你。",
-      "back": "Clean Sweep. A day spent with a full board, having made moves and with no games left waiting for your move. A clean sweep: nothing left waiting on you.",
+      "blurb": "對局數一整天都維持在上限，當天也下過棋，而且沒有任何對局等你下超過一天。",
+      "sentence": "一掃而空：沒有讓任何對局久等。",
+      "back": "Clean Sweep. A day spent with a full board, having made moves and with no game waiting on your move for more than a day. A clean sweep: no game was kept waiting long.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo7": {

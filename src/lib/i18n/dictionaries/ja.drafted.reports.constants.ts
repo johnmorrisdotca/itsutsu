@@ -12,9 +12,9 @@ export const JA_DRAFTED_REPORTS: Partial<Record<PhraseKey, DraftedPhrase>> = {
   "reports.open": r("不具合を報告", "Report a problem"),
   "reports.title": r("不具合の報告", "Report of a problem"),
   "reports.intro": { ...r(
-    "何がうまくいかなかったか、そのとき何をしていたかを教えてください。一緒に、開いていたページ、バージョン、日付、画面の写真（追加した場合）だけを保存し、ほかは保存しません。",
-    "Please tell us what did not work and what you were doing at the time. Together with it we save only the page you had open, the version, the date and a screenshot (if you add one), and nothing else.",
-  ), ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
+    "何がうまくいかなかったか、そのとき何をしていたかを教えてください。一緒に、開いていたページ、バージョン、日付、このサイトでのお名前（サインインしている場合）、画面の写真（追加した場合）を保存します。",
+    "Please tell us what did not work and what you were doing at the time. Together with it we save the page you had open, the version, the date, your name on this site (if you are signed in) and a screenshot (if you add one).",
+  ), review: { by: "agent", on: "2026-12-23" } },
   "reports.checking": r("少々お待ちください…", "One moment, please…"),
   "reports.paused": r(
     "ただいま報告の受け付けを一時停止しています。しばらくしてからもう一度お試しください。",

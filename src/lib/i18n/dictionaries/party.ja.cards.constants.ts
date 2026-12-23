@@ -41,8 +41,8 @@ export const PARTY_COPY_JA_CARDS = {
         "The two of clubs leads the first trick. Follow suit if you can, and if you cannot, play anything. The highest card of the suit led takes the trick and starts the next. Aces are high.",
       ],
       [
-        "取ったハートは1枚ごとに1点、スペードのクイーンは13点の失点です。最初のトリックには、点になる札は出せません。ハートは、ほかのスートの上に一度出されるまで、最初の札としては出せません。",
-        "Each heart taken costs a point, and the queen of spades thirteen. No points may be played to the first trick. Hearts may not be led until one has been played on another suit.",
+        "取ったハートは1枚ごとに1点、スペードのクイーンは13点の失点です。最初のトリックには、点になる札は出せません。ハートは、ほかのスートの上に一度出されるまで、最初の札としては出せません。ほかに出せる札がないときは、どちらも出せます。",
+        "Each heart taken costs a point, and the queen of spades thirteen. No points may be played to the first trick. Hearts may not be led until one has been played on another suit. When you have no other card to play, both are allowed.",
       ],
       [
         "1回の配りで26点をすべて取ると、ムーンシュートです。自分は0点で、ほかの全員に26点が入ります。",
@@ -209,8 +209,8 @@ export const PARTY_COPY_JA_CARDS = {
   },
   spades: {
     tagline: [
-      "自分とパートナーが取るトリックの数をビッドし、その数だけ取りましょう。切り札はいつもスペードです。",
-      "Bid the number of tricks you and your partner will take, then take that many. Spades are always trumps.",
+      "自分とパートナーが取るトリックの数をビッドし、その数以上を取りましょう。切り札はいつもスペードです。",
+      "Bid the number of tricks you and your partner will take, then take at least that many. Spades are always trumps.",
     ],
     origin: [
       "1930年代のアメリカで生まれた、パートナーを組むトリックテイキングゲームで、ブリッジやホイストよりも簡単な親戚です。切り札は常にスペードで、各自が自分のビッドをします。第二次世界大戦中に軍隊で広まり、以来、北米でいちばん遊ばれているカードゲームの1つです。誰のものでもありません。",
@@ -349,8 +349,8 @@ export const PARTY_COPY_JA_CARDS = {
         "The pegging: starting with the dealer's opponent, lay one card at a time in turn, calling the running count, which may not pass thirty-one. Fifteen scores two, thirty-one two, a pair two, three alike six, four alike twelve, and a run of three or more, in any order, a point a card.",
       ],
       [
-        "31を超えずに出せないときは、「ゴー」と言い、相手が出せるあいだ続けて出します。最後に札を出した人が、ゴーとして1点を得て、合計は0から数え直します。最後の1枚で、1点を得ます。",
-        "If you cannot play without passing thirty-one, you say go, and the other person plays on for as long as they can. Whoever laid the last card scores one for the go, and the count starts again from nought. The very last card scores one.",
+        "31を超えずに出せないときは、「ゴー」と言い、相手が出せるあいだ続けて出します。最後に札を出した人が、ゴーとして1点を得ます。ただし、その札で31ちょうどになったときは、31の2点だけです。合計は0から数え直します。いちばん最後の1枚も、同じように1点です。",
+        "If you cannot play without passing thirty-one, you say go, and the other person plays on for as long as they can. Whoever laid the last card scores one for the go. But if that card made exactly thirty-one, it is only the two points for thirty-one. The count starts again from nought. The very last card is one point in the same way.",
       ],
       [
         "ショー：4枚の手札に、スターターを加えて、合計が15になる札の組ごとに2点、ペアごとに2点、ランは1枚につき1点、手札の4枚が同じスートなら4点（スターターも同じなら5点）、スターターと同じスートのジャックで1点を得ます。クリブは配る人のもので、フラッシュは、5枚すべてが同じスートのときだけ得点になります。",

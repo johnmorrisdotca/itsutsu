@@ -7,7 +7,7 @@
       "rules": [
         ["Le centre commence avec deux disques de chaque couleur sur les diagonales.", "The centre starts with two discs of each colour on the diagonals."],
         ["Vous devez poser votre disque à une extrémité d’une rangée continue de disques adverses, avec un de vos disques déjà en place à l’autre extrémité. Retournez toutes les rangées encadrées par ce coup.", "You must place your disc at one end of an unbroken line of opposing discs, with one of your discs already at the other end. Flip every line bracketed by this move."],
-        ["Une couleur qui n’a aucun coup passe; le tour reste à l’autre couleur jusqu’à ce que les deux soient bloquées.", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
+        ["Une couleur qui n’a aucun coup passe, et l’autre couleur rejoue. Quand les deux sont bloquées, la partie est terminée.", "A colour with nowhere to go passes, and the other colour plays again. When both are stuck the game is over."],
         ["Quand aucune des deux ne peut jouer, on compte les disques. Le plus grand nombre gagne; l’égalité est une partie nulle.", "When neither can move, the discs are counted. More wins; equal is a draw."]
       ],
       "board": ["8×8. Les coins ne peuvent plus être retournés une fois pris, ce qui fait l’essentiel de la stratégie.", "8×8. The corners cannot be turned once taken, which is most of the strategy."],
@@ -60,10 +60,10 @@
       "rules": [
         ["Le centre commence avec deux disques de chaque couleur sur les diagonales, comme sur le petit plateau.", "The centre starts with two discs of each colour on the diagonals, as on the small board."],
         ["Un disque ne se pose que là où il encadre un ou plusieurs disques de l’autre couleur dans une suite en ligne droite, avec l’un des vôtres à l’autre bout. Chaque suite encadrée se retourne.", "A disc goes only where it brackets one or more of the other colour in a straight run, with one of your own at the far end. Every bracketed run turns."],
-        ["Une couleur qui n’a aucun coup passe; le tour reste à l’autre couleur jusqu’à ce que les deux soient bloquées.", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
+        ["Une couleur qui n’a aucun coup passe, et l’autre couleur rejoue. Quand les deux sont bloquées, la partie est terminée.", "A colour with nowhere to go passes, and the other colour plays again. When both are stuck the game is over."],
         ["Quand aucune des deux ne peut jouer, on compte les disques. Le plus grand nombre gagne; l’égalité est une partie nulle.", "When neither can move, the discs are counted. More wins; equal is a draw."]
       ],
-      "board": ["10×10, et rien d’autre. Quatre-vingt-seize disques se posent au lieu de soixante, et les bords sont deux cases plus loin du centre, de sorte que l’ouverture dure longtemps avant que l’un ou l’autre camp en touche un.", "10×10, and only that. Ninety-six discs go down instead of sixty, and the edges are two squares farther from the centre, so the opening runs long before either side touches one."],
+      "board": ["10×10, et rien d’autre. Quatre-vingt-seize disques se posent au lieu de soixante, et les bords sont une case plus loin du centre, de sorte que l’ouverture dure longtemps avant que l’un ou l’autre camp en touche un.", "10×10, and only that. Ninety-six discs go down instead of sixty, and the edges are one square farther from the centre, so the opening runs long before either side touches one."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "honeycomb": {
@@ -73,7 +73,7 @@
       "rules": [
         ["La case centrale est scellée. Les six cases qui l’entourent commencent avec trois disques de chaque couleur, en alternance autour de l’anneau.", "The centre cell is sealed. The six cells round it start with three discs of each colour, alternating round the ring."],
         ["Vous devez poser votre disque à l’extrémité d’une rangée continue de disques adverses, avec un de vos disques déjà en place à l’autre extrémité. Retournez toutes les rangées encadrées dans les six directions du plateau.", "You must place your disc at the end of an unbroken line of opposing discs, with one of your discs already at the other end. Flip all lines bracketed in the board’s six directions."],
-        ["Si vous n’avez aucun coup permis, passez. L’autre camp rejoue tant qu’il a un coup possible.", "If you have no legal move, pass. The other side plays again as long as it has a legal move."],
+        ["Si vous n’avez aucun coup permis, passez, et l’autre camp rejoue. Quand les deux camps sont bloqués, la partie est terminée.", "If you have no legal move, pass, and the other side plays again. When both sides are stuck, the game is over."],
         ["Quand aucune des deux ne peut jouer, on compte les disques. Le plus grand nombre gagne; l’égalité est une partie nulle.", "When neither can move, the discs are counted. More wins; equal is a draw."]
       ],
       "board": ["Quatre hexagones, tous avec le centre scellé : 91 cases à six par côté, qui est le plateau sur lequel se joue l’Hexversi; 37 à quatre pour une partie rapide; 61 à cinq; et 127 à sept, qui dure environ une fois et demie plus longtemps que le 91. Les six coins ne peuvent plus être retournés une fois pris, ce qui fait l’essentiel de la stratégie, comme sur le plateau carré.", "Four hexagons, all with the centre sealed: 91 cells at six a side, which is the board Hexversi is played on; 37 at four for a quick game; 61 at five; and 127 at seven, which runs about half as long again as the 91. The six corners cannot be turned once taken, which is most of the strategy, as on the square."],

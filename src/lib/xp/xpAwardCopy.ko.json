@@ -114,9 +114,9 @@
     },
     "revengeWin": {
       "label": "판을 뒤집음",
-      "blurb": "전에 같은 게임에서 나를 이긴 상대를 이기면 받아요. 라이벌마다 한 번 받을 수 있어요.",
+      "blurb": "전에 같은 게임에서 나를 이긴 상대를 이기면 받아요. 라이벌마다 게임별로 한 번씩 받을 수 있어요.",
       "sentence": "그 게임을 뒤집었어요.",
-      "back": "Earned when you beat an opponent who previously beat you at the same game. Once per rival.",
+      "back": "Earned when you beat an opponent who previously beat you at the same game. Once per rival for each game.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longGame": {
@@ -338,9 +338,9 @@
     },
     "cleanSweep": {
       "label": "클린 스윕",
-      "blurb": "동시에 진행 중인 게임이 한도까지 차 있는 날에 수를 한 번 이상 두고, 내 차례인 게임을 모두 처리하면 받아요.",
-      "sentence": "클린 스윕이에요. 내 수를 기다리는 게임이 하나도 없어요.",
-      "back": "Earned on a day when your concurrent games are at the limit, you play at least one move, and you clear all games waiting on your turn.",
+      "blurb": "동시에 진행 중인 게임이 한도까지 차 있는 날에 수를 한 번 이상 두고, 하루 넘게 내 수를 기다린 게임이 없으면 받아요.",
+      "sentence": "클린 스윕이에요. 오래 기다리게 한 게임이 하나도 없어요.",
+      "back": "Earned on a day when your concurrent games are at the limit, you play at least one move, and no game has waited more than a day for your move. A clean sweep. Not one game was kept waiting long.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo7": {

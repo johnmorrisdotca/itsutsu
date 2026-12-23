@@ -22,7 +22,7 @@
         ["왼쪽 가장자리가 오른쪽과 이어져 있어서, 줄이 한쪽 끝을 넘어 반대쪽에서 이어질 수 있어요.", "The left edge joins the right, so a line may run off one side and continue on the other."],
         ["네 개를 한 줄로 이으면 이겨요.", "Four in a row wins."]
       ],
-      "board": ["7×7 또는 9×9.", "7×7 or 9×9."],
+      "board": ["7×7, 9×9 또는 10×10.", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "holeDrop": {
@@ -34,7 +34,7 @@
         ["게임을 시작할 때 무작위로 고른 칸 하나가 구멍이에요. 그 위에는 아무것도 머물 수 없고, 떨어지는 돌은 그 칸을 지나쳐 내려가고, 어떤 줄도 그 칸을 지나가지 않아요.", "One square, chosen at random when the game starts, is a hole. Nothing can rest on it, a falling stone drops past it, and no line runs through it."],
         ["네 개를 한 줄로 이으면 이겨요.", "Four in a row wins."]
       ],
-      "board": ["7×7 또는 9×9. 구멍은 맨 아래 행에 있지 않아요.", "7×7 or 9×9. The hole is never on the bottom row."],
+      "board": ["7×7, 9×9 또는 10×10. 구멍은 맨 아래 행에 있지 않아요.", "7×7, 9×9 or 10×10. The hole is never on the bottom row."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "hotDrop": {
@@ -47,7 +47,7 @@
         ["무작위 칸 하나는 아무것도 놓일 수 없는 구멍이에요.", "One random square is a hole that nothing can land on."],
         ["핫스팟을 포함해 네 개를 한 줄로 이으면 이겨요. 돌은 언제나 자기 색으로만 세어지므로, 상대 줄의 빈틈에 떨어뜨린 돌은 그 줄을 막아요.", "Four in a row wins, the hotspot counting. A stone only ever counts for its own colour, so one dropped into the gap of your opponent's line blocks it."]
       ],
-      "board": ["7×7 또는 9×9.", "7×7 or 9×9."],
+      "board": ["7×7, 9×9 또는 10×10.", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "clearDrop": {
@@ -59,7 +59,7 @@
         ["맨 아래 행이 가득 차면 그 행이 사라지고 그 위의 모든 돌이 한 행씩 내려와요. 게임은 계속돼요.", "When the bottom row fills, it disappears and every stone above it drops one row. The game goes on."],
         ["네 개를 한 줄로 이으면 이기고, 행을 채우는 돌로 네 개가 만들어지면 행이 지워지기 전에 이겨요.", "Four in a row wins, and a four made by the stone that fills the row wins before the row clears."]
       ],
-      "board": ["7×7 또는 9×9.", "7×7 or 9×9."],
+      "board": ["7×7, 9×9 또는 10×10.", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "giveawayDrop": {
@@ -72,7 +72,7 @@
         ["다른 열에 자리가 남아 있는 동안에는 상대가 마지막으로 놓은 돌 바로 위에 둘 수 없어요.", "You may not play directly on top of your opponent's last stone while any other column has room."],
         ["네 개 없이 판이 가득 차면, 먼저 시작한 플레이어가 이겨요.", "If the board fills with no four, the player who opened wins."]
       ],
-      "board": ["7×7 또는 9×9.", "7×7 or 9×9."],
+      "board": ["7×7, 9×9 또는 10×10.", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wormDrop": {
@@ -96,7 +96,7 @@
         ["네 개를 한 줄로 이으면 이겨요.", "Four in a row wins."],
         ["판은 바깥에서 안쪽으로 채워지므로, 중앙이 마지막으로 차지하는 땅이에요.", "The board fills from the outside in, so the centre is the last ground to take."]
       ],
-      "board": ["7×7 또는 9×9.", "7×7 or 9×9."],
+      "board": ["7×7, 9×9 또는 10×10.", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   }

@@ -9,7 +9,7 @@
           ["三到四位玩家。整副牌全部發完，每人十三張；三人玩時，先拿掉方塊 2，每人拿十七張。", "Three or four players. The whole pack is dealt out, thirteen each; with three, the two of diamonds is taken out first and each holds seventeen."],
           ["每一輪開始出牌前，每位玩家要傳出三張牌：先傳給左邊，再傳給右邊，再傳給對面，再來是不傳，如此循環（三人玩時：左、右、不傳）。", "Before each deal's play, each player passes three cards: to the left, then to the right, then across, then keeping them, round and round (with three at the table: left, right, keep)."],
           ["第一墩由拿到梅花 2 的人先出這張牌。其他人有同花色就必須跟牌，沒有才可以出其他花色。同花色中點數最大的人吃下這一墩，並先出下一墩。A 最大。", "The holder of the two of clubs leads the first trick with that card. Everyone else must follow suit if they can and may play another suit only if they cannot. The highest card of the suit led takes the trick and leads the next. Aces are high."],
-          ["每吃到一張紅心就算你被罰一分，黑桃 Q 是十三分。第一墩不能出有分數的牌；在有人把紅心墊在別的花色上之前，也不能先出紅心。", "Every heart taken is a point against you, and the queen of spades is thirteen. No points may be played to the first trick, and hearts may not be led until one has been thrown on another suit."],
+          ["每吃到一張紅心就算你被罰一分，黑桃 Q 是十三分。第一墩不能出有分數的牌；在有人把紅心墊在別的花色上之前，也不能先出紅心。手上沒有別的牌可出時，這兩項限制都不適用。", "Every heart taken is a point against you, and the queen of spades is thirteen. No points may be played to the first trick, and hearts may not be led until one has been thrown on another suit. When you have no other card to play, neither limit applies."],
           ["如果在一輪中拿下全部二十六分，就算射月成功：你得 0 分，其他每位玩家各得二十六分。", "Take all twenty-six points in one deal and you shoot the moon: you score nothing, and every other player twenty-six."],
           ["有人達到或超過目標分數時，總分最低的人獲勝。短局是 50 分，一般是 100 分。", "When someone reaches or exceeds the target score, the lowest total wins. The target is 50 points for a short game and 100 for a standard game."]
         ],
@@ -74,7 +74,7 @@
       },
       "spades": {
         "label": ["黑桃", "Spades."],
-        "tagline": ["叫出你和搭檔會贏得的墩數，然後正好贏得那麼多墩——黑桃永遠是王牌。", "Bid the tricks you and your partner will take, then take exactly that many — spades are always trumps."],
+        "tagline": ["叫出你和搭檔會贏得的墩數，然後至少贏得那麼多墩——黑桃永遠是王牌。", "Bid the tricks you and your partner will take, then take at least that many — spades are always trumps."],
         "origin": ["一種搭檔吃墩遊戲，1930 年代起源於美國，是橋牌和惠斯特的簡化版本，黑桃永遠是王牌，每位玩家各自叫牌。它在第二次世界大戰期間經由軍隊流傳開來，此後一直是北美最常玩的紙牌遊戲之一。這個遊戲沒有人擁有。", "A partnership trick-taking game from the United States of the 1930s, a simpler cousin of Bridge and Whist in which spades are always trumps and each player bids for themselves. It spread through the armed forces in the Second World War and has been one of the most played card games in North America ever since. Nobody owns it."],
         "rules": [
           ["四位玩家分成兩組搭檔，搭檔坐在彼此對面。整副牌全部發完，每人十三張，每一輪發牌的人往下一個座位移動。", "Four players in two partnerships, partners sitting across from each other. The whole pack is dealt, thirteen each, and the deal moves one seat round each time."],
@@ -124,7 +124,7 @@
         "rules": [
           ["兩人各拿六張牌，各選兩張蓋著放進底牌堆（crib）。底牌堆歸發牌者。切牌後翻開一張當起始牌；如果翻到 J，發牌者得兩分，這叫 his heels。", "Deal six cards to each player. Each puts two cards face down into the crib, which belongs to the dealer. Cut the deck and turn up a starter. If it is a jack, the dealer scores two, called his heels."],
           ["記分出牌：從非發牌者開始，輪流每次出一張牌，並喊出目前的總點數，總點數不能超過三十一。湊成十五得兩分，湊成三十一得兩分；一對得兩分，三張相同得六分，四張相同得十二分；三張以上的順子，不論順序，每張牌得一分。", "The pegging: from the dealer's other hand, lay a card at a time in turn, calling the running count, which may not pass thirty-one. Fifteen scores two and thirty-one two; a pair two, three alike six and four alike twelve; a run of three or more, in any order, a point a card."],
-          ["如果你無法在不超過三十一的情況下出牌，就說 go，另一位玩家只要還能出牌就繼續出。最後出牌的人因為 go 得一分，然後總點數從零重新開始。整輪最後一張出的牌得一分。", "If you cannot play without passing thirty-one, you say go and the other player plays on while they can. Whoever laid the last card scores one for the go, and the count starts again from nought. The last card of all scores one."],
+          ["如果你無法在不超過三十一的情況下出牌，就說 go，另一位玩家只要還能出牌就繼續出。最後出牌的人因為 go 得一分；如果那張牌正好湊成三十一，就只得三十一的兩分。然後總點數從零重新開始。整輪最後一張出的牌也用同樣的方式得一分。", "If you cannot play without passing thirty-one, you say go and the other player plays on while they can. Whoever laid the last card scores one for the go, unless it made thirty-one, which scores its two alone, and the count starts again from nought. The last card of all scores one in the same way."],
           ["亮牌計分：每手四張牌連同起始牌，每組加起來是十五的牌得兩分，每一對得兩分，每個順子每張牌得一分，手牌中有四張同花色得四分（連同起始牌是五張則得五分），與起始牌同花色的 J 得一分，稱為 his nobs。crib 屬於發牌者，只有在五張牌都同花色時才算同花得分。", "The show: each hand of four, with the starter, scores two for every set of cards adding up to fifteen, two for every pair, a point a card for every run, four for four of a suit in the hand (five with the starter), and one for the jack of the starter's suit, his nobs. The crib is the dealer's, and scores a flush only when all five are one suit."],
           ["非發牌者先亮牌，然後是發牌者，再來是發牌者的 crib，然後換人發牌。第一個達到遊戲總分 121 或 61 的人，一達到就獲勝，即使是在亮牌計分的中途。", "The other player shows first, then the dealer, then the dealer's crib, and the deal passes. The first to the game's total, 121 or 61, wins the moment they reach it, even partway through the show."]
         ],

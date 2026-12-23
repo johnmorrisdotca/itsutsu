@@ -128,7 +128,7 @@
           ["然后每个人为下一轮掷骰子。", "Then everybody rolls for the next round."],
           ["可以按目标分数玩，选5、10、25或50分，通常选10分，先达到目标的玩家获胜。也可以打满10、20或50轮，到最后得分最高的玩家获胜，并列最高的玩家一同获胜。", "Play to a target of 5, 10, 25 or 50 points, usually 10. The first to the target wins. Or play 10, 20 or 50 rounds. The highest score at the end wins, and players tied for highest win together."]
         ],
-        "board": ["每人掷的骰子越多，总点数越集中在中间，最高分并列就越少见。只掷一颗面数较少的骰子时，就常常会开战。设置界面会按你选的玩法显示各种掷骰结果的准确概率。游戏没有隐藏信息，无须交接设备来保密，在场的人都可以点「掷骰子」。", "The more dice each player rolls, the more totals cluster around the middle and the less likely a tie for highest. Rolling just one die with few sides leads to frequent wars. Settings shows the exact probabilities of roll outcomes for the chosen setup. Nothing is hidden, so there is no need to pass the device for privacy, and anyone at the table can tap Roll."],
+        "board": ["每人掷的骰子越多，可能出现的总点数就越多，最高分并列也就越少见。只掷一颗面数较少的骰子时，就常常会开战。设置界面会按你选的玩法显示各种掷骰结果的准确概率。游戏没有隐藏信息，无须交接设备来保密，在场的人都可以点「掷骰子」。", "The more dice each player rolls, the more totals can come up and the less likely a tie for highest. Rolling just one die with few sides leads to frequent wars. Settings shows the exact probabilities of roll outcomes for the chosen setup. Nothing is hidden, so there is no need to pass the device for privacy, and anyone at the table can tap Roll."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "gunjin": {

@@ -14,7 +14,7 @@ export const HITOTSU_HOUSE_COPY = {
     lines: {
       off: "A draw card is taken at once.",
       same: "+2 on +2, +4 on +4: the next takes the total.",
-      any: "Progressive: any draw card on any.",
+      any: "Progressive: also +4 on +2, and +2 on +4 in the colour called.",
     } as Record<HitotsuOptions["stacking"], string>,
   },
   jumpIn: { legend: "Jump-in", on: "Play an identical card out of turn.", off: "Nobody plays out of turn.", people: "Played with one person and computers." },
@@ -63,7 +63,7 @@ export const HITOTSU_COPY = {
   drew: (name: string) => `${name} drew: play the card drawn if it goes, or keep it.`,
   stock: (count: number) => (count === 0 ? "No stock" : `${count} to draw`),
   play: "Play",
-  playWhy: "Choose a card that matches the colour or the number.",
+  playWhy: "Choose a card that matches the colour, the number or the symbol, or a wild.",
   notThat: "That card does not go on this one.",
   draw: "Draw",
   keep: "Keep it",

@@ -758,10 +758,9 @@ export const JA_DRAFTED_GAME: Partial<Record<PhraseKey, DraftedPhrase>> = {
     review: AGENT_READ,
   },
   "game.noDrawLimitCannotDraw": {
-    text: "このゲームは引き分けになりません。盤が埋まれば、必ずどちらかの2辺がつながります。手数は設定できません。",
-    back: "This game cannot end in a draw, because a full board always joins one player's two sides. There is no number of moves to set.",
-    review: AGENT_READ,
-    ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again.",
+    text: "このゲームは引き分けになりません。必ずどちらかが勝ちます。手数は設定できません。",
+    back: "This game does not end in a draw. One side always wins. The number of moves cannot be set.",
+    review: { by: "agent", on: "2026-12-23" },
   },
   "game.noDrawLimitTooSmall": {
     text: "この盤は小さいので、手数の設定は不要です。この大きさでは、盤のどの割合も埋まる前に、勝負がつきます。",

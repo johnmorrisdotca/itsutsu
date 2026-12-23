@@ -150,7 +150,7 @@ export const HANDICAP_RULE_DISPLAY: Record<
   },
   openLine: {
     label: "Open line only",
-    kanji: "両端開放",
+    kanji: "両止め勝ちなし",
     description: "A line shut in at both ends by the opponent does not win.",
     from: "Caro",
   },

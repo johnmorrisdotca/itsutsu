@@ -200,7 +200,7 @@ export const MANCALA_COPY_JA = {
   ruleLine: {
     kalah: [
       "自分のストアに種を入れます。最後の種がストアに入ったら、もう一度まきます。最後が自分の空の穴なら、向かいを取ります。",
-      "Sow into your store. If the last seed lands home, sow again. If the last lands in an empty pit, capture across.",
+      "Sow into your store. If the last seed lands home, sow again. If the last lands in an empty pit of your own, capture across.",
     ],
     oware: [
       "ストアには取った種だけがたまります。相手の穴が2個か3個になったら取ります。25個で勝ちです。",

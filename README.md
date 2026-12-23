@@ -1278,7 +1278,7 @@ toggle is a restriction some variant already imposes on a colour:
 | No double four 四四禁 | Renju |
 | No overline 長連禁 (six never wins, and may not be made) | Renju |
 | Exactly five 五連限定 | Tournament Gomoku, Renju |
-| Open line only 両端開放 | Caro |
+| Open line only 両止め勝ちなし | Caro |
 | One more in a row 六連 | A traditional gomoku handicap |
 | One stone a turn 一手一子 | Connect6 |
 | No captures 取り無し | Ninuki-renju |

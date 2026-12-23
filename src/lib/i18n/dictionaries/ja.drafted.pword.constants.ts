@@ -187,10 +187,9 @@ export const JA_DRAFTED_PWORD: Partial<Record<PhraseKey, DraftedPhrase>> = {
     review: AGENT_READ,
   },
   "pword.headStart.chosen": {
-    text: "{which}入っていない{unit}が{count}個、最初から黒になります。行を使わない無料の予想ですが、{points}点かかります。",
-    back: "{count} {unit} not in {which} start black: a free guess that uses no row. It costs {points} points.",
-    review: AGENT_READ_2026_11_02,
-    ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again.",
+    text: "{which}入っていない{unit}が{count}個、最初から黒になります。行は使いませんが、{points}点かかります。",
+    back: "{count} {unit} not in {which} are black from the start. It uses no row, but it costs {points} points.",
+    review: { by: "agent", on: "2026-12-23" },
   },
   "pword.headStart.letters": {
     text: "文字",

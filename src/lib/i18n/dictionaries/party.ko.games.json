@@ -128,7 +128,7 @@
           ["그다음 모두 다음 라운드를 위해 굴려요.", "Then everybody rolls for the next round."],
           ["게임은 점수까지 해요. 5점, 10점(보통 게임), 25점, 50점이고, 먼저 이르는 사람이 승리해요. 아니면 라운드 수만큼 해요. 10, 20, 50라운드이고, 라운드가 다 되었을 때 점수가 가장 많은 사람이 승리하고, 가장 많은 점수가 같으면 함께 승리해요.", "A game is played to a score, 5, 10 (the usual game), 25 or 50 points: the first player to reach it wins. Or it is played for a number of rounds, 10, 20 or 50: the most points when they are up wins, and players level on the most share the win."]
         ],
-        "board": ["각자 굴리는 주사위가 많을수록 합계가 가운데로 모여서 가장 높은 합계가 같을 일이 드물어요. 면이 적은 주사위 하나는 전쟁이 잦아요. 설정 화면에서 고른 테이블에서 각 던지기의 정확한 확률을 보여 줘요. 숨기는 것이 없어서 넘길 손도 없어요. 테이블에 있는 누구든 굴리기를 누르면 돼요.", "The more dice each player rolls, the more their totals gather round the middle, so a tie for the highest is rarer; one die with few sides makes war common. The set-up shows the exact odds of every throw for the table you choose. Nothing is hidden, so there is no hand to pass: anybody at the table presses Roll."],
+        "board": ["각자 굴리는 주사위가 많을수록 나올 수 있는 합계가 많아져서 가장 높은 합계가 같을 일이 드물어요. 면이 적은 주사위 하나는 전쟁이 잦아요. 설정 화면에서 고른 테이블에서 각 던지기의 정확한 확률을 보여 줘요. 숨기는 것이 없어서 넘길 손도 없어요. 테이블에 있는 누구든 굴리기를 누르면 돼요.", "The more dice each player rolls, the more totals there are to land on, so a tie for the highest is rarer; one die with few sides makes war common. The set-up shows the exact odds of every throw for the table you choose. Nothing is hidden, so there is no hand to pass: anybody at the table presses Roll."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "gunjin": {

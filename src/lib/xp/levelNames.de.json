@@ -129,8 +129,8 @@
     {
       "level": 19,
       "name": "Game Boy",
-      "note": "1989: vier Grüntöne, dreißig Stunden mit zwei AA-Batterien und Tetris in der Packung.",
-      "back": "Game Boy. 1989: four shades of green, thirty hours on two AAs, and Tetris in the box.",
+      "note": "1989: vier Grüntöne, dreißig Stunden mit vier AA-Batterien und Tetris in der Packung.",
+      "back": "Game Boy. 1989: four shades of green, thirty hours on four AAs, and Tetris in the box.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -528,8 +528,8 @@
     {
       "level": 76,
       "name": "Honinbo",
-      "note": "Der älteste Titel im Go, erstmals 1612 von Sansa gehalten und seither jedes Jahr umkämpft: die am längsten laufende Meisterschaft in irgendeinem Spiel.",
-      "back": "Honinbo. Go's oldest title, held first by Sansa in 1612 and fought for every year since: the longest-running championship in any game.",
+      "note": "Der älteste Titel im Go, erstmals 1612 von Sansa gehalten, drei Jahrhunderte lang in seinem Haus weitergegeben und seit 1941 als Meisterschaft umkämpft.",
+      "back": "Honinbo. Go's oldest title, held first by Sansa in 1612, handed down in his house for three centuries, and fought for as a championship since 1941.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {

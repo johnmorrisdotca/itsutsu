@@ -167,7 +167,7 @@
         "rules": ["哪种规则？", "Which rules?"],
         "names": ["名字（可选）", "Names, if you like"],
         "ruleLine": {
-          "kalah": ["把种子播入你的仓。最后一颗落入仓中：再播一次。最后一颗落在空坑里：吃掉对面的种子。", "Sow into your store. Last seed home: sow again. Last in an empty pit: capture across."],
+          "kalah": ["把种子播入你的仓。最后一颗落入仓中：再播一次。最后一颗落在自己的空坑里：吃掉对面的种子。", "Sow into your store. Last seed home: sow again. Last in your own empty pit: capture across."],
           "oware": ["仓只用来存放吃掉的种子。使对方一侧的坑里恰好有2或3颗：全部吃掉。先到25颗者获胜。", "Stores keep captures only. Make 2 or 3 on their side: take them. 25 wins."]
         },
         "tap": ["点按你这一侧带有你的颜色圆圈的坑，播出其中的种子。", "Tap a pit on your side that has a circle in your colour, to sow its seeds."],

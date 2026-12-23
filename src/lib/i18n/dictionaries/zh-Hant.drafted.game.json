@@ -148,7 +148,7 @@
     "game.rulesLocked": { "text": "對局進行中規則固定。要更改，請開始新的一局。", "back": "The rules are fixed while a game is on. Start a new game to change them.", "review": { "by": "agent", "on": "2026-12-15" } },
     "game.centreDiscs": { "text": "中心棋子已放置", "back": "Centre discs placed", "review": { "by": "agent", "on": "2026-12-15" } },
     "game.centreDiscsHint": { "text": "每種顏色各有兩顆棋子一開始就放在中心，就像 Othello 那樣。關閉的話，則由玩家自己下前四顆，就像 1880 年代的玩法。", "back": "Two of each colour start in the centre, as in Othello. Off, and the players lay the first four themselves, as in the 1880s game.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "game.noDrawLimitCannotDraw": { "text": "這款遊戲不會和局：棋盤下滿時，一定會有一方的兩側連通。所以沒有可設定的長度。", "back": "This game cannot end in a draw: a full board always joins one player's two sides. There is no length to set.", "review": { "by": "agent", "on": "2026-12-15" }, "ask": "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
+    "game.noDrawLimitCannotDraw": { "text": "這款遊戲不會和局：一定有一方獲勝。所以沒有可設定的長度。", "back": "This game cannot end in a draw: one side always wins. There is no length to set.", "review": { "by": "agent", "on": "2026-12-23" } },
     "game.noDrawLimitTooSmall": { "text": "這個棋盤很小，不用另訂步數上限。這種大小的棋盤通常很快就能分出勝負。", "back": "This board is small, so it needs no separate move cap. Games on this size usually end quickly.", "review": { "by": "agent", "on": "2026-12-15" } },
     "game.noReading": { "text": "棋子落下後還會移動的遊戲，沒有形勢判讀。", "back": "No reading in a game where stones move after they are placed.", "review": { "by": "agent", "on": "2026-12-15" } },
     "game.idle": { "text": "你還在嗎？", "back": "Are you still there?", "review": { "by": "agent", "on": "2026-12-15" } },

@@ -47,7 +47,7 @@
       "rules": [
         ["玩家轮流在任意空的交叉点上放一颗棋子。黑方总是先下。棋子落下后不会移动。", "Players take turns placing one stone on any empty intersection. Black always opens. Stones never move once placed."],
         ["一颗棋子只与上下左右的邻点相接，斜角不算。同一种颜色相连的一块棋共享它们的气——与其中任何一颗棋子相接的空点——一块棋没有气了，就整块被提走，每一颗棋子同时拿掉。", "A stone touches its orthogonal neighbours only, not the diagonals. A connected group of one colour shares its liberties — the empty points touching any stone in it — and a group with none left is captured, every stone of it, at once."],
-        ["不能下一颗会让自己的棋块没有气的子，除非这一手同时吃掉敌方的一块棋，从而为自己空出一口气。一手恰好回提刚被吃掉的那一颗子的棋，在一个回合内是禁止的——这是打劫规则——所以吃子不能被立刻抵消。", "You may not play a stone that would leave your own group with no liberties, unless doing so captures an enemy group and so gives it one. A move that would exactly retake the single stone a capture just lifted is forbidden for one turn — the ko rule — so a capture cannot be instantly undone."],
+        ["不能下一颗会让自己的棋块没有气的子，除非这一手同时吃掉敌方的一块棋，从而为自己空出一口气。只有一颗子被吃掉时，一个回合内不能马上下回那个位置——这是打劫规则——所以吃子不能被立刻抵消。", "You may not play a stone that would leave your own group with no liberties, unless doing so captures an enemy group and so gives it one. When a capture lifts a single stone, playing straight back onto its point is forbidden for one turn — the ko rule — so a capture cannot be instantly undone."],
         ["任何一方都可以停着而不落子。连续两次停着，游戏结束。", "Either side may pass instead of playing. Two passes in a row end the game."],
         ["然后数棋盘：留在棋盘上的每颗棋子，加上只被一种颜色围住的每个空点，都为该颜色得一分。白方因后手而获得固定的6.5点补偿，称为贴目。总分高者获胜；半点意味着永远不会出现和棋。", "The board is then counted: every stone left on it, plus every empty point surrounded by one colour alone, is a point for that colour. White receives a fixed 6.5-point bonus, komi, for playing second. Higher total wins; the half point means it is never a tie."]
       ],
@@ -91,7 +91,7 @@
         ["不会吃子。被跳过的棋子仍留在原处。", "Nothing is ever captured. A piece jumped over stays exactly where it is."],
         ["率先占满与自己正对的角的一方获胜。", "The first side to fill the point directly opposite its own wins."]
       ],
-      "board": ["标准的121孔星形棋盘，每方十枚棋子，从一角直接跳到对面的角。完整的棋盘最多可坐六人；本站玩的是两人形式，即相距最远的两个角。", "The standard 121-hole star board, ten pieces a side, playing point to point straight across it. The full board seats up to six; this site plays the two-player form, the two points furthest apart."],
+      "board": ["标准的121孔星形棋盘，每方十枚棋子，从一角直接跳到对面的角。完整的棋盘最多可坐六人；这个游戏是两人形式，即相距最远的两个角。", "The standard 121-hole star board, ten pieces a side, playing point to point straight across it. The full board seats up to six; this game is the two-player form, the two points furthest apart."],
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   }

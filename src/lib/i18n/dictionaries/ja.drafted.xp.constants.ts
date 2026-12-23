@@ -187,16 +187,14 @@ export const JA_DRAFTED_XP: Partial<Record<PhraseKey, DraftedPhrase>> = {
     review: READ,
   },
   "xp.about.matchGoneYours": {
-    text: "この対局はもう保存されていません。終了した対局は、自分で決めた日数だけ保存されます。",
-    back: "This game is no longer kept. Finished games are kept for the number of days you decided.",
-    review: READ,
-    ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again.",
+    text: "この対局は、もうこのサイトにありません。",
+    back: "This game is no longer on this site.",
+    review: { by: "agent", on: "2026-12-23" },
   },
   "xp.about.matchGoneTheirs": {
-    text: "この対局はもう保存されていません。終了した対局は、本人が決めた日数だけ保存されます。",
-    back: "This game is no longer kept. Finished games are kept for the number of days the person decided.",
-    review: READ,
-    ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again.",
+    text: "この対局は、もうこのサイトにありません。",
+    back: "This game is no longer on this site.",
+    review: { by: "agent", on: "2026-12-23" },
   },
   "xp.about.thatMatch": {
     text: "その対局",
@@ -944,10 +942,9 @@ export const JA_DRAFTED_XP: Partial<Record<PhraseKey, DraftedPhrase>> = {
     review: READ,
   },
   "points.puzzle.intro": {
-    text: "どのパズルも1つの尺度で値付けされ、いちばん小さくやさしいものが{least}、いちばん大きく難しいものが{most}です。盤が大きいほど、レベルが難しいほど多くなり、値段はどの対局者でも同じです。迷宮、水道、繋ぎには各サイズに256レベルがあり（迷宮の特大2サイズは各128、水道の巨大3サイズは各64）、やさしい順に並んでいて、後のレベルほど多くなり、最大で{top}です。",
-    back: "Every puzzle is priced on one scale: the smallest and easiest is {least}, and the biggest and hardest is {most}. A bigger board or a harder level pays more, and the price is the same for every player. Meikyuu, Suido and Tsunagi have 256 levels in each size (128 each in Meikyuu's two extra-large sizes, 64 each in Suido's three huge sizes), ordered from easiest, and the later the level the more it pays, up to {top}.",
-    review: READ,
-    ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again.",
+    text: "どのパズルも1つの尺度で値付けされ、いちばん小さくやさしいものが{least}、いちばん大きく難しいものが{most}です。盤が大きいほど、レベルが難しいほど多くなり、値段はどの対局者でも同じです。迷宮、水道、繋ぎには各サイズに最大256レベルがあり、やさしい順に並んでいて、後のレベルほど多くなり、最大で{top}です。",
+    back: "Every puzzle is priced on one scale: the smallest and easiest is {least}, and the biggest and hardest is {most}. A bigger board or a harder level pays more, and the price is the same for every player. Meikyuu, Suido and Tsunagi have up to 256 levels in each size, ordered from easiest, and the later the level the more it pays, up to {top}.",
+    review: { by: "agent", on: "2026-12-23" },
   },
   "points.puzzle.hints": {
     text: "チェックやヒントを使うたびに、そのパズル自身の得点から引かれた分に応じて、値段が下がります。",

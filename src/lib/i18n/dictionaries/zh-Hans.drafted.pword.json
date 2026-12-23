@@ -34,7 +34,7 @@
     "pword.headStart.dodge": { "text": "会躲闪的单词还没有藏任何东西，所以在第一次猜测之前没有什么可以变黑的。", "back": "A word that dodges hides nothing yet, so there is nothing to turn black before the first guess.", "review": { "by": "agent", "on": "2026-12-15" } },
     "pword.headStart.backwards": { "text": "倒着玩时，起步优势只会拿走字母，所以没有起步优势。", "back": "Played backwards, a head start would only take letters away, so there is none.", "review": { "by": "agent", "on": "2026-12-15" } },
     "pword.headStart.notEasy": { "text": "起步优势只适用于简单难度：选择“简单”才会有。", "back": "A head start is for easy: choose Easy to have one.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "pword.headStart.chosen": { "text": "{count}个{unit}不在{which}中，一开始就是黑色：这是一次不占用行的免费猜测。代价是{points}分。", "back": "{count} {unit} not in {which} start black: a free guess that uses no row. It costs {points} points.", "review": { "by": "agent", "on": "2026-12-15" }, "ask": "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
+    "pword.headStart.chosen": { "text": "{count}个{unit}不在{which}中，一开始就是黑色：这是一次不占用行的猜测。代价是{points}分。", "back": "{count} {unit} not in {which} start black: a guess that uses no row. It costs {points} points.", "review": { "by": "agent", "on": "2026-12-23" } },
     "pword.headStart.letters": { "text": "字母", "back": "letters", "review": { "by": "agent", "on": "2026-12-15" } },
     "pword.headStart.kana": { "text": "假名", "back": "kana", "review": { "by": "agent", "on": "2026-12-15" } },
     "pword.headStart.whichFour": { "text": "四个单词", "back": "any of the four words", "review": { "by": "agent", "on": "2026-12-15" } },

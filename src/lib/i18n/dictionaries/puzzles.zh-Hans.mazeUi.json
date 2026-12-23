@@ -103,7 +103,7 @@
           "levelsNote": ["每种尺寸都有固定的关卡，14×14及以下是256关，特大棋盘是64关，从易到难，每关都恰好有一个解。关卡可能带有变化：多个水泵、锁定的管块、墙、相连的边缘，或者从入口到出口的单一路径。每组16关，上一组解开后才会开启。", "Every size has fixed levels, 256 of them up to 14×14 and 64 on the huge boards, easy to hard, and each has exactly one answer. A level can come with a twist: several pumps, locked pieces, walls, edges that join, or a single path from an inlet to an outlet. A block of 16 levels opens when the one before it is solved."],
           "levelsLine": ["另有固定关卡，16种尺寸各有，从易到难：从5×5到14×14以及长棋盘5×7、6×10和8×14，每种256关；特大的20×20、28×28和20×50，每种64关。", "Also fixed levels at each of 16 sizes, easy to hard: 256 at each from 5×5 to 14×14 and the long boards 5×7, 6×10 and 8×14, and 64 at each of the huge 20×20, 28×28 and 20×50."],
           "levelsNoHint": ["关卡没有提示，所以在上面的用时可以与任何人比较", "A level has no hint, so a time on it is one anybody can be compared with"],
-          "levelsNoHelp": ["关卡没有提示也没有计时，所以在上面的用时可以与任何人比较。", "A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "levelsNoHelp": ["关卡没有提示，也不限时，所以在上面的用时可以与任何人比较。", "A level has no hint and no clock to run out, so a time on it is one anybody can be compared with."],
           "howTo": ["点按一个管块，把它转四分之一圈。水从水泵出发，沿着每一段相连的管子流，从任何开口的端头滴出去。", "Tap a piece to turn it a quarter. The water runs from the pump along every pipe that joins, and drips out of any open end."],
           "turn": ["转动", "Turn"],
           "status": {
@@ -705,7 +705,7 @@
           }
         },
         "copy": {
-          "levelsNote": ["一个关卡就是一块棋盘，上面有几个棋子和一个终点孔，对所有人都一样。选一个长度，再选其中任何一关：“开始”会玩你还没解开的第一关。关卡没有提示也没有计时，所以在上面的用时可以与任何人比较。", "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "levelsNote": ["一个关卡就是一块棋盘，上面有几个棋子和一个终点孔，对所有人都一样。选一个长度，再选其中任何一关：“开始”会玩你还没解开的第一关。关卡没有提示，也不限时，所以在上面的用时可以与任何人比较。", "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock to run out, so a time on it is one anybody can be compared with."],
           "howTo": ["点按一个棋子，再点按它要跳到的空孔，或把它拖过去。最后只留一个棋子，在终点里。", "Tap a peg, then the empty hole it should jump to, or drag it there. Leave one peg, in the goal."],
           "status": {
             "by": 0,

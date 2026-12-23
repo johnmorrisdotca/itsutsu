@@ -9,7 +9,7 @@
           ["三到四名玩家。整副牌全部发完，每人十三张；三人游戏时，先拿掉方块2，每人持十七张。", "Three or four players. The whole pack is dealt out, thirteen each; with three, the two of diamonds is taken out first and each holds seventeen."],
           ["每局开打前，依次按左传、右传、对传、不传的顺序循环。需要传牌时，每人传出三张。三人局按左传、右传、不传的顺序循环。", "Before each deal, cycle through passing left, right and across, then no pass. When passing, each player passes three cards. With three players, cycle through left, right and no pass."],
           ["拿到梅花2的玩家用这张牌首出第一墩。有首出花色就必须跟牌，没有才可以出任意牌。首出花色中最大的牌赢墩，由这位玩家首出下一墩。A最大。", "The player holding the two of clubs leads it to the first trick. Follow the led suit if you can, otherwise play any card. The highest card in the led suit wins the trick and that player leads next. Aces are high."],
-          ["每拿到一张红桃记一分，拿到黑桃Q记十三分。第一墩不能出任何计分牌。有人在首出其他花色的一墩中垫过红桃后，才能首出红桃。", "Each heart taken scores one point and the queen of spades scores thirteen. No scoring cards may be played in the first trick. Hearts cannot be led until someone discards a heart on a trick led in another suit."],
+          ["每拿到一张红桃记一分，拿到黑桃Q记十三分。第一墩不能出任何计分牌。有人在首出其他花色的一墩中垫过红桃后，才能首出红桃。手里没有别的牌可出时，这两条限制都不适用。", "Each heart taken scores one point and the queen of spades scores thirteen. No scoring cards may be played in the first trick. Hearts cannot be led until someone discards a heart on a trick led in another suit. When you have no other card to play, neither limit applies."],
           ["一局拿到全部二十六分，就是「打月亮」：你得零分，其他玩家各得二十六分。", "Take all twenty-six points in one deal to shoot the moon: you score zero, and everyone else scores twenty-six."],
           ["有人达到目标分数时，得分最低的人获胜。快局的目标是50分，标准局是100分。", "When someone reaches the target, the lowest score wins. The target is 50 points for a quick game or 100 for a standard game."]
         ],
@@ -74,7 +74,7 @@
       },
       "spades": {
         "label": ["黑桃牌", "Spades"],
-        "tagline": ["叫出你和搭档预计赢的墩数，再争取刚好赢这么多墩。黑桃永远是将牌。", "Bid how many tricks you and your partner expect to win, then try to win exactly that many. Spades are always trumps."],
+        "tagline": ["叫出你和搭档预计赢的墩数，再争取至少赢这么多墩。黑桃永远是将牌。", "Bid how many tricks you and your partner expect to win, then try to win at least that many. Spades are always trumps."],
         "origin": ["这是一种双人搭档的赢墩游戏，20世纪30年代起源于美国，玩法和桥牌、惠斯特相近，但更简单。黑桃永远是将牌，每人单独叫牌。第二次世界大战期间，它随军队传开，至今仍是北美最流行的纸牌游戏之一。这款游戏不归任何人所有。", "A partnership trick-taking game that originated in the United States in the 1930s. It resembles Bridge and Whist but is simpler. Spades are always trumps and each player bids separately. It spread through the armed forces during World War II and remains one of North America’s most popular card games. Nobody owns it."],
         "rules": [
           ["四人分成两队，搭档相对而坐。整副牌发完，每人十三张。每局结束后，发牌人换到下一个座位。", "Four players form two teams and partners sit opposite. Deal the whole pack, thirteen cards each. After each deal, the deal moves to the next seat."],
@@ -124,7 +124,7 @@
         "rules": [
           ["两人各发六张牌。每人扣下两张，合成发牌人的底牌。切牌后，翻开切出的第一张作起始牌。如果翻出J，发牌人得2分，这叫「脚跟」。", "Deal six cards to each of two players. Each puts two face down into the dealer’s crib. Cut the deck and turn over the first card from the cut as the starter. If it is a jack, the dealer scores two, called heels."],
           ["出牌计分：发牌人的对手先出，两人轮流每次出一张，并报出累计点数，不能超过31。凑到15点或31点得2分。连续出的牌点数相同，两张得2分，三张得6分，四张得12分。连续打出的三张或更多牌能组成顺子时，每张得1分，出牌顺序不限。", "Scoring during play: the non-dealer starts. Players alternate laying one card and calling the running count, which cannot exceed 31. Making 15 or 31 scores two. For consecutive cards of the same rank, two score two, three score six, and four score twelve. Three or more consecutively played cards that form a run score one point per card regardless of play order."],
-          ["如果手里的牌都无法在不超过31点的情况下打出，就说「过」。对方只要还能出，就继续出牌。最后出牌的人得1分，然后从0重新累计。所有手牌出完时，最后一张牌也得1分。", "If none of your cards can be played without going over 31, say go. Your opponent keeps playing as long as possible. The last person to play scores one point, then the count resets to zero. The final card of the hand also scores one point."],
+          ["如果手里的牌都无法在不超过31点的情况下打出，就说「过」。对方只要还能出，就继续出牌。最后出牌的人得1分；如果那张牌正好凑成31点，就只得31点的2分。然后从0重新累计。所有手牌出完时，最后一张牌也按同样的方式得1分。", "If none of your cards can be played without going over 31, say go. Your opponent keeps playing as long as possible. The last person to play scores one point; if that card made exactly 31, it scores only the two points for 31. Then the count resets to zero. The final card of the hand also scores one point in the same way."],
           ["亮牌计分：四张手牌加上起始牌一起算。每组加起来正好15点的牌得2分，每个对子得2分，每个顺子按每张1分计。四张手牌同花得4分，起始牌也同花则得5分。手里有与起始牌同花色的J，另得1分，这叫「鼻子」。底牌归发牌人，只有五张全同花才计同花分。", "Scoring the show: count the four hand cards with the starter. Each combination adding to 15 and each pair score two. Each run scores one per card. Four suited cards in the hand score four, or five if the starter matches too. A jack in hand matching the starter’s suit scores one more, called nobs. The crib belongs to the dealer and only scores a flush if all five cards match suit."],
           ["先由另一位玩家亮牌，然后是发牌人，再是发牌人的底牌，然后换发牌人。最先达到本场总分121分或61分的人，一达到就获胜，即使是在亮牌的中途。", "The other player shows first, then the dealer, then the dealer's crib, and the deal passes. The first to the game's total, 121 or 61, wins the moment they reach it, even partway through the show."]
         ],

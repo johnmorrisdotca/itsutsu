@@ -128,7 +128,7 @@
           ["然後所有人再為下一輪擲骰子。", "Then everybody rolls for the next round."],
           ["遊戲可以玩到某個分數，5、10（一般的玩法）、25 或 50 分：第一個達到的人獲勝。也可以玩固定的輪數，10、20 或 50 輪：輪數用完時，分數最多的人獲勝，並列最多的玩家共同獲勝。", "A game is played to a score, 5, 10 (the usual game), 25 or 50 points: the first player to reach it wins. Or it is played for a number of rounds, 10, 20 or 50: the most points when they are up wins, and players level on the most share the win."]
         ],
-        "board": ["每人擲的骰子越多，總點數越常落在中間，並列第一的情況也越少。只擲一顆面數少的骰子，就很容易開戰。設定畫面會依你選的玩法顯示每種擲骰結果的確切機率。骰子都看得到，所以不用把裝置交給下一位玩家，桌上任何人都可以按「擲骰」。", "The more dice each player rolls, the more often totals fall in the middle and the less often players tie for first. Rolling just one die with few sides often starts a war. Setup shows the exact odds of each roll outcome for your settings. The dice are visible, so there is no need to pass the device. Anyone at the table can press Roll."],
+        "board": ["每人擲的骰子越多，可能出現的總點數就越多，並列第一的情況也越少。只擲一顆面數少的骰子，就很容易開戰。設定畫面會依你選的玩法顯示每種擲骰結果的確切機率。骰子都看得到，所以不用把裝置交給下一位玩家，桌上任何人都可以按「擲骰」。", "The more dice each player rolls, the more totals can come up and the less often players tie for first. Rolling just one die with few sides often starts a war. Setup shows the exact odds of each roll outcome for your settings. The dice are visible, so there is no need to pass the device. Anyone at the table can press Roll."],
         "review": { "by": "agent", "on": "2026-12-15" }
       },
       "gunjin": {

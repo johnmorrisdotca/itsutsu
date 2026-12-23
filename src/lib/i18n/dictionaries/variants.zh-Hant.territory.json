@@ -47,7 +47,7 @@
       "rules": [
         ["玩家輪流在任何空的交叉點下一顆棋子。黑方永遠先下。棋子一旦下好就不會移動。", "Players take turns placing one stone on any empty intersection. Black always opens. Stones never move once placed."],
         ["一顆棋子只與上下左右四個鄰點相接，不含斜角。同一種顏色相連的一群棋子共用它們的氣——也就是與群中任何一顆棋子相鄰的空點——沒有氣的一群，整群的每一顆棋子都會立刻被提走。", "A stone touches its orthogonal neighbours only, not the diagonals. A connected group of one colour shares its liberties — the empty points touching any stone in it — and a group with none left is captured, every stone of it, at once."],
-        ["不能把自己的棋下到沒氣，除非落子時同時提掉對方的棋，使自己的棋有氣。打劫時不能立刻回提、讓棋盤回到上一手之前的局面，得先在別處下一手。", "You cannot leave your own group without liberties unless the move captures opposing stones and gives your group a liberty. Under ko, you cannot immediately recapture and restore the position from before the last move. First play a move elsewhere."],
+        ["不能把自己的棋下到沒氣，除非落子時同時提掉對方的棋，使自己的棋有氣。只有一顆子被提掉時，不能立刻下回那個位置，得先在別處下一手，這就是打劫規則。", "You cannot leave your own group without liberties unless the move captures opposing stones and gives your group a liberty. When only one stone has been captured, you cannot play straight back on that spot; first play a move elsewhere. This is the ko rule."],
         ["任何一方都可以虛手而不下子。連續兩次虛手，遊戲結束。", "Either side may pass instead of playing. Two passes in a row end the game."],
         ["終局採面積計分。棋盤上留下的己方棋子各算一點，只由己方圍住的空點也各算一點。白方後下，固定加 6.5 點，稱為貼目。總分高的一方獲勝。因為貼目有半點，總分不會相同。", "The game uses area scoring. Each of your stones remaining on the board counts one point, as does each empty point surrounded only by your side. White gets a fixed 6.5 points for going second, called komi. The higher total wins. Because komi includes a half point, the totals cannot tie."]
       ],
@@ -91,7 +91,7 @@
         ["不會吃子。被跳過的棋子仍留在原地。", "Nothing is ever captured. A piece jumped over stays exactly where it is."],
         ["第一個填滿自己正對面星角的一方獲勝。", "The first side to fill the point directly opposite its own wins."]
       ],
-      "board": ["標準的 121 洞星形棋盤，每方十顆棋子，點對點直接橫越棋盤。完整的棋盤最多可坐六人；本站玩的是雙人形式，也就是相距最遠的兩個角。", "The standard 121-hole star board, ten pieces a side, playing point to point straight across it. The full board seats up to six; this site plays the two-player form, the two points furthest apart."],
+      "board": ["標準的 121 洞星形棋盤，每方十顆棋子，點對點直接橫越棋盤。完整的棋盤最多可坐六人；這個遊戲是雙人形式，也就是相距最遠的兩個角。", "The standard 121-hole star board, ten pieces a side, playing point to point straight across it. The full board seats up to six; this game is the two-player form, the two points furthest apart."],
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   }

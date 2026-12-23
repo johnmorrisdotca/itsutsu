@@ -99,7 +99,7 @@
       "rules": [
         ["棋盤是由六角形格子組成的六邊形；棋子下在線的交叉處，每個點與六個點相鄰，和六角棋自己的棋盤一樣。中心沒有封閉——遊戲的第一顆棋子可以下在那裡。", "The board is a hexagon of hexagon cells; a stone sits where the lines cross, and each point touches six others, as Hex's own board does. Nothing is sealed at the centre — the first stone of the game may go there."],
         ["玩家輪流在空點下一顆棋子。", "Players take turns placing one stone on an empty point."],
-        ["連線只沿六個鄰接方向中的三個延伸——也就是格線本身的軸向。方形棋盤會當成斜線來讀的另外兩個方向，在這裡不算連線。", "A line only runs along three of the six neighbour directions — the lattice's own axes. The other two directions a square board would read as diagonals are not lines here."],
+        ["連線只沿格線本身的三條軸延伸：六個鄰接方向兩兩相對，每一對就是一條軸。方形棋盤會有的另一條斜線，在這裡不算連線。", "A line only runs along the lattice's own three axes: the six neighbour directions face each other in pairs, and each pair is one axis. The other diagonal a square board would have does not count as a line here."],
         ["同一種顏色的五顆或更多棋子，沿著這三個軸向之一連成不中斷的一條線就獲勝。", "Five or more stones of one colour in an unbroken line along one of those three axes wins."],
         ["黑方有先下第一顆棋子的優勢，所以提供交換開局：白方可以把黑方的第一步當成自己的，而不是回應它。", "Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it."]
       ],

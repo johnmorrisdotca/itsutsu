@@ -34,7 +34,7 @@
     "pword.headStart.dodge": { "text": "會閃躲的單字還沒藏起任何東西，所以在第一次猜測之前，沒有任何東西可以變成黑色。", "back": "A word that dodges hides nothing yet, so there is nothing to turn black before the first guess.", "review": { "by": "agent", "on": "2026-12-15" } },
     "pword.headStart.backwards": { "text": "反向玩時，起步提示只會拿走字母，所以不提供。", "back": "Played backwards, a head start would only take letters away, so there is none.", "review": { "by": "agent", "on": "2026-12-15" } },
     "pword.headStart.notEasy": { "text": "起步提示只適用於簡單等級：選擇「簡單」才能使用。", "back": "A head start is for easy: choose Easy to have one.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "pword.headStart.chosen": { "text": "開局會把不在{which}裡的 {count} 個{unit}標成黑色。不會用掉猜測次數，但會扣 {points} 分。", "back": "At the start, {count} {unit} absent from {which} are marked black. This does not use a guess, and costs {points} points.", "review": { "by": "agent", "on": "2026-12-15" }, "ask": "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
+    "pword.headStart.chosen": { "text": "開局會把不在{which}裡的 {count} 個{unit}標成黑色。不會用掉猜測次數，但會扣 {points} 分。", "back": "At the start, {count} {unit} absent from {which} are marked black. This does not use a guess, and costs {points} points.", "review": { "by": "agent", "on": "2026-12-23" } },
     "pword.headStart.letters": { "text": "字母", "back": "letters", "review": { "by": "agent", "on": "2026-12-15" } },
     "pword.headStart.kana": { "text": "假名", "back": "kana", "review": { "by": "agent", "on": "2026-12-15" } },
     "pword.headStart.whichFour": { "text": "這四個單字", "back": "the four words", "review": { "by": "agent", "on": "2026-12-15" } },

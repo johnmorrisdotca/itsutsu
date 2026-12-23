@@ -705,7 +705,7 @@
           }
         },
         "copy": {
-          "levelsNote": ["레벨은 말뚝 몇 개와 목표 구멍이 있는 판이고 모든 사람에게 같아요. 길이를 고른 다음 그 안의 레벨을 고르세요. 시작은 아직 풀지 않은 첫 레벨을 해요. 레벨에는 힌트도 시계도 없으므로 그 기록은 누구와도 비교할 수 있어요.", "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "levelsNote": ["레벨은 말뚝 몇 개와 목표 구멍이 있는 판이고 모든 사람에게 같아요. 길이를 고른 다음 그 안의 레벨을 고르세요. 시작은 아직 풀지 않은 첫 레벨을 해요. 레벨에는 힌트도 시간 제한도 없으므로 그 기록은 누구와도 비교할 수 있어요.", "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock to run out, so a time on it is one anybody can be compared with."],
           "howTo": ["말뚝을 탭한 다음 뛰어갈 빈 구멍을 탭하거나, 말뚝을 그곳으로 드래그하세요. 목표 구멍에 말뚝 하나만 남기면 돼요.", "Tap a peg and the empty hole it will jump to, or drag the peg there. Leave only one peg in the target hole."],
           "status": {
             "by": 0,

@@ -28,8 +28,8 @@ export const VARIANT_COPY_JA_TURN_AND_TAKE = {
         "You can place a disc only where it brackets one or more discs of the other colour in a straight run, with one of your own at the far end. Every bracketed disc turns over.",
       ],
       [
-        "打てる場所がない色はパスをして、もう一方の色が続けて打ちます。両方とも打てなくなるまでこれを繰り返します。",
-        "A colour with nowhere to play passes, and the other colour plays again. This repeats until both are unable to play.",
+        "打てる場所がない色はパスをして、もう一方の色が続けて打ちます。両方とも打てなくなったら、対局は終わりです。",
+        "A colour with nowhere to play passes, and the other colour plays again. When neither can play, the game is over.",
       ],
       [
         "どちらも打てなくなったら、石の数を数えます。多い方が勝ちで、同数なら引き分けです。",
@@ -155,8 +155,8 @@ export const VARIANT_COPY_JA_TURN_AND_TAKE = {
         "You can place a disc only where it brackets one or more discs of the other colour in a straight run, with one of your own at the far end. Every bracketed disc turns over.",
       ],
       [
-        "打てる場所がない色はパスをして、もう一方の色が続けて打ちます。両方とも打てなくなるまでこれを繰り返します。",
-        "A colour with nowhere to play passes, and the other colour plays again. This repeats until both are unable to play.",
+        "打てる場所がない色はパスをして、もう一方の色が続けて打ちます。両方とも打てなくなったら、対局は終わりです。",
+        "A colour with nowhere to play passes, and the other colour plays again. When neither can play, the game is over.",
       ],
       [
         "どちらも打てなくなったら、石の数を数えます。多い方が勝ちで、同数なら引き分けです。",
@@ -164,8 +164,8 @@ export const VARIANT_COPY_JA_TURN_AND_TAKE = {
       ],
     ],
     board: [
-      "10×10のみです。置く石は60個ではなく96個で、端は中央から2マス遠いので、どちらかが端に触れるまで序盤が長く続きます。",
-      "10×10 only. 96 discs go on the board instead of 60, and the edges are two squares farther from the centre, so the opening lasts a long time before either side touches an edge.",
+      "10×10のみです。置く石は60個ではなく96個で、端は8×8より中央から1マス遠いので、どちらかが端に触れるまで序盤が長く続きます。",
+      "10×10 only. 96 discs go on the board instead of 60, and the edges are one square farther from the centre than on 8×8, so the opening lasts a long time before either side touches an edge.",
     ],
     review: AGENT_READ_2026_10_06,
   },
@@ -188,8 +188,8 @@ export const VARIANT_COPY_JA_TURN_AND_TAKE = {
         "You can place a disc only where it brackets one or more discs of the other colour in a straight run along one of the six lattice directions, with one of your own at the far end. Every bracketed disc turns over.",
       ],
       [
-        "打てる場所がない色はパスをして、もう一方の色が続けて打ちます。両方とも打てなくなるまでこれを繰り返します。",
-        "A colour with nowhere to play passes, and the other colour plays again. This repeats until both are unable to play.",
+        "打てる場所がない色はパスをして、もう一方の色が続けて打ちます。両方とも打てなくなったら、対局は終わりです。",
+        "A colour with nowhere to play passes, and the other colour plays again. When neither can play, the game is over.",
       ],
       [
         "どちらも打てなくなったら、石の数を数えます。多い方が勝ちで、同数なら引き分けです。",

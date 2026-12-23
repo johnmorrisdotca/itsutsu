@@ -85,12 +85,12 @@ as text, `PartyTable.game`).
 
 Classic is the published game: seven cards, 500 points, one card drawn, no
 stacking, a Wild Draw Four that may be challenged. The set-up's **Party** mode
-is five cards, one hand, stacking any draw card on any, jump-in and sevens and
+is five cards, one hand, progressive stacking, jump-in and sevens and
 zeros on. Every house rule can be changed either way:
 
 | Rule | Classic | Party | What it does |
 | --- | --- | --- | --- |
-| Stacking | off | any | `same`: +2 on +2, +4 on +4; `any` (progressive draw): any draw card on any; the next player takes the total |
+| Stacking | off | any | `same`: +2 on +2, +4 on +4; `any` (progressive draw): also +4 on +2, and +2 on +4 in the colour called; the next player takes the total |
 | Jump-in | off | on | a card identical to the top one played out of turn |
 | Sevens and zeros | off | on | a 7 swaps hands with a chosen player; a 0 passes every hand on |
 | Drawing | one card | one card | or draw until a card goes |

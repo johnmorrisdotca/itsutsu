@@ -46,7 +46,7 @@ export const VARIANT_COPY_JA_DROPS = {
       ],
       ["4つ並べば勝ちです。", "Four in a row wins."],
     ],
-    board: ["7×7か9×9です。", "7×7 or 9×9."],
+    board: ["7×7、9×9、10×10のいずれかです。", "One of 7×7, 9×9 or 10×10."],
     review: AGENT_READ_2026_10_06,
   },
   holeDrop: {
@@ -61,8 +61,8 @@ export const VARIANT_COPY_JA_DROPS = {
       ["4つ並べば勝ちです。", "Four in a row wins."],
     ],
     board: [
-      "7×7か9×9です。穴がいちばん下の段になることはありません。",
-      "7×7 or 9×9. The hole is never on the bottom row.",
+      "7×7、9×9、10×10のいずれかです。穴がいちばん下の段になることはありません。",
+      "One of 7×7, 9×9 or 10×10. The hole is never on the bottom row.",
     ],
     review: AGENT_READ_2026_10_06,
   },
@@ -87,7 +87,7 @@ export const VARIANT_COPY_JA_DROPS = {
         "Counting the hotspot too, four in a row wins. A stone counts only as its own colour, so a stone dropped into a gap in your opponent's line blocks that line.",
       ],
     ],
-    board: ["7×7か9×9です。", "7×7 or 9×9."],
+    board: ["7×7、9×9、10×10のいずれかです。", "One of 7×7, 9×9 or 10×10."],
     review: AGENT_READ_2026_10_06,
   },
   clearDrop: {
@@ -110,7 +110,7 @@ export const VARIANT_COPY_JA_DROPS = {
         "Four in a row wins. If the stone that fills the row makes four in a row, it wins before the row disappears.",
       ],
     ],
-    board: ["7×7か9×9です。", "7×7 or 9×9."],
+    board: ["7×7、9×9、10×10のいずれかです。", "One of 7×7, 9×9 or 10×10."],
     review: AGENT_READ_2026_10_06,
   },
   giveawayDrop: {
@@ -128,7 +128,7 @@ export const VARIANT_COPY_JA_DROPS = {
         "If the board fills without four in a row, the player who played first wins.",
       ],
     ],
-    board: ["7×7か9×9です。", "7×7 or 9×9."],
+    board: ["7×7、9×9、10×10のいずれかです。", "One of 7×7, 9×9 or 10×10."],
     review: AGENT_READ_2026_10_06,
   },
   wormDrop: {
@@ -168,7 +168,7 @@ export const VARIANT_COPY_JA_DROPS = {
         "The board fills from the outside in, so the centre is the last place to be taken.",
       ],
     ],
-    board: ["7×7か9×9です。", "7×7 or 9×9."],
+    board: ["7×7、9×9、10×10のいずれかです。", "One of 7×7, 9×9 or 10×10."],
     review: AGENT_READ_2026_10_06,
   },
 } satisfies Partial<Record<RuleVariant, VariantCopyJa>>;

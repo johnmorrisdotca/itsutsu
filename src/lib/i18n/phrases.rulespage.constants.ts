@@ -170,7 +170,7 @@ export const PHRASES_RULESPAGE = {
     "Flanking exactly two enemy stones in a line, with your stone at each end, captures the pair. Only the closing stone captures; moving into a flanked position is safe.",
   "rulespage.play.lineClear": "When the bottom row is full it disappears and every stone above drops one row.",
   "rulespage.play.misereDrop": "You may not play directly on top of the opponent's last stone while any other column has room.",
-  "rulespage.play.misereFull": "A full board is a win for the player who opened.",
+  "rulespage.play.misereFull": "A full board with no line is a win for the player who opened.",
   "rulespage.play.makerFull": "A full board with no line is the Breaker's win.",
   "rulespage.play.drawQuadrant": "A full board with no line, after its last turn, is a draw; a line for both colours at once is a draw.",
   "rulespage.play.drawFull": "A full board with no line is a draw.",

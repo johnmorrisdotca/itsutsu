@@ -361,8 +361,8 @@ export const PARTY_COPY_JA_GAMES = {
       ],
     ],
     board: [
-      "振るサイコロが多いほど、合計は中央に集まるので、最高が並ぶことは少なくなります。面の少ないサイコロ1個だと、戦争がよく起きます。選んだ卓について、出目ごとの正確な確率を、設定画面で見られます。隠すものはなく、回す手札もないので、卓の誰かが「振る」を押します。",
-      "The more dice each person rolls, the more their totals gather round the middle, so a tie for the highest is rarer, while one die with few sides makes war common. The set-up shows the exact odds of every throw for the table you choose. Nothing is hidden and there is no hand to pass, so anybody at the table presses Roll.",
+      "振るサイコロが多いほど、出る合計の種類が増えるので、最高が並ぶことは少なくなります。面の少ないサイコロ1個だと、戦争がよく起きます。選んだ卓について、出目ごとの正確な確率を、設定画面で見られます。隠すものはなく、回す手札もないので、卓の誰かが「振る」を押します。",
+      "The more dice each person rolls, the more kinds of total can come up, so a tie for the highest is rarer, while one die with few sides makes war common. The set-up shows the exact odds of every throw for the table you choose. Nothing is hidden and there is no hand to pass, so anybody at the table presses Roll.",
     ],
     review: AGENT_READ,
   },

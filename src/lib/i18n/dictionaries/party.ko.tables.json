@@ -12,7 +12,7 @@
           "lines": {
             "off": ["드로 카드는 바로 받아요.", "A draw card is taken at once."],
             "same": ["+2 위에 +2, +4 위에 +4: 다음 사람이 합계를 받아요.", "+2 on +2, +4 on +4: the next takes the total."],
-            "any": ["누적: 어떤 드로 카드 위에든 어떤 드로 카드.", "Progressive: any draw card on any."]
+            "any": ["누적: +2 위에 +4도, 부른 색의 +2라면 +4 위에도 낼 수 있어요.", "Progressive: +4 on +2 as well, and a +2 of the colour called on +4 too."]
           }
         },
         "jumpIn": {
@@ -89,7 +89,7 @@
           "other": ["뽑을 카드 {0}장", "{0} to draw"]
         },
         "play": ["카드 내기", "Play"],
-        "playWhy": ["색이나 숫자가 맞는 카드를 고르세요.", "Choose a card that matches the colour or the number."],
+        "playWhy": ["색, 숫자, 기호 중 하나가 맞는 카드나 와일드 카드를 고르세요.", "Choose a card that matches the colour, the number or the symbol, or a wild."],
         "notThat": ["그 카드는 이 카드 위에 낼 수 없어요.", "That card does not go on this one."],
         "draw": ["뽑기", "Draw"],
         "keep": ["패에 넣기", "Keep in hand"],

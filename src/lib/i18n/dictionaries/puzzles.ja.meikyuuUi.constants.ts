@@ -197,7 +197,7 @@ export const MEIKYUU_WORDS_JA = {
   copy: {
     levelsNote: [
       `レベルは1つの迷路で、全員が同じです。どのサイズにも、やさしい順に${MEIKYUU_LEVELS_A_SIZE}問あります（超巨大は各${MEIKYUU_COLOSSAL_LEVELS_A_SIZE}問、立体は各サイズ${MEIKYUU_SOLID_LEVELS_A_SIZE}問）。どれでも選べます。「スタート」を押すと、まだ解いていない最初の1問が始まります。レベルにはヒントも時計の制限もないので、誰とでもタイムを比べられます。`,
-      `A level is a maze, the same for everybody, and each size has ${MEIKYUU_LEVELS_A_SIZE} levels in order from easy to hard (${MEIKYUU_COLOSSAL_LEVELS_A_SIZE} for each colossal one, ${MEIKYUU_SOLID_LEVELS_A_SIZE} for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with.`,
+      `A level is a maze, the same for everybody, and each size has ${MEIKYUU_LEVELS_A_SIZE} levels in order from easy to hard (${MEIKYUU_COLOSSAL_LEVELS_A_SIZE} for each colossal one, ${MEIKYUU_SOLID_LEVELS_A_SIZE} for each size of a solid). Pick any of them: Start plays the first one you have not solved. A level has no hint and no clock to run out, so a time on it is one anybody can be compared with.`,
     ],
     levelsLine: [
       `4つのサイズ（${MEIKYUU_SIZE_WORDS.map((word) => JA_SIZE_WORDS[word] ?? word).join("、")}）と、スマートフォンを縦に持つための6つの縦長のサイズに、各${MEIKYUU_LEVELS_A_SIZE}問のレベルがあり、サイズごとにやさしい順に並びます。約1万マスの超巨大な2つに各${MEIKYUU_COLOSSAL_LEVELS_A_SIZE}問、回して遊ぶ18の立体の5つのサイズに各${MEIKYUU_SOLID_LEVELS_A_SIZE}問あります。`,

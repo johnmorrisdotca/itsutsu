@@ -114,9 +114,9 @@
     },
     "revengeWin": {
       "label": "Renversement",
-      "blurb": "Pour avoir battu quelqu’un à un jeu où cette personne vous avait battu. Une fois par rivalité.",
+      "blurb": "Pour avoir battu quelqu’un à un jeu où cette personne vous avait battu. Une fois par rivalité à chaque jeu.",
       "sentence": "Vous avez pris votre revanche.",
-      "back": "You got your revenge.",
+      "back": "For having beaten someone at a game at which that person had beaten you. Once per rivalry at each game. You got your revenge.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longGame": {
@@ -338,9 +338,9 @@
     },
     "cleanSweep": {
       "label": "À jour dans vos parties",
-      "blurb": "Pour une journée où vous avez joué avec vingt parties en cours, sans laisser de coup en attente.",
-      "sentence": "Vous êtes à jour dans vos parties. Aucun coup en attente.",
-      "back": "You are caught up on your games. No move is waiting.",
+      "blurb": "Pour une journée où vous avez joué avec vingt parties en cours, sans qu’aucune attende votre coup depuis plus d’un jour.",
+      "sentence": "Vous êtes à jour dans vos parties. Vous n’avez fait attendre personne.",
+      "back": "For a day on which you played with twenty games in progress, with none waiting on your move for more than a day. You are caught up on your games. You kept nobody waiting.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo7": {

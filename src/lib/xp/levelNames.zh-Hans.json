@@ -129,8 +129,8 @@
     {
       "level": 19,
       "name": "Game Boy",
-      "note": "1989年：四种绿色，两节五号电池能玩三十小时，机器里还带着Tetris。",
-      "back": "Game Boy. 1989: four shades of green, thirty hours on two AAs, and Tetris in the box.",
+      "note": "1989年：四种绿色，四节五号电池能玩三十小时，机器里还带着Tetris。",
+      "back": "Game Boy. 1989: four shades of green, thirty hours on four AAs, and Tetris in the box.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -409,8 +409,8 @@
     {
       "level": 59,
       "name": "连珠",
-      "note": "把黑方双手绑住的五子棋：没有双三，没有长连。这个游戏的比赛形式，日本，1899年。",
-      "back": "Renju. Gomoku with black's hands tied: no double threes, no overlines. The tournament form of the game, Japan, 1899.",
+      "note": "把黑方双手绑住的五子棋：没有双三，没有双四，没有长连。这个游戏的比赛形式，日本，1899年。",
+      "back": "Renju. Gomoku with black's hands tied: no double threes, no double fours, no overlines. The tournament form of the game, Japan, 1899.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -528,8 +528,8 @@
     {
       "level": 76,
       "name": "本因坊",
-      "note": "围棋最古老的头衔，1612年由算砂首次获得，此后每年都有争夺：任何游戏中持续时间最长的锦标赛。",
-      "back": "Honinbo. Go's oldest title, held first by Sansa in 1612 and fought for every year since: the longest-running championship in any game.",
+      "note": "围棋最古老的头衔，1612年由算砂首次获得，在本因坊家传承了三个世纪，自1941年起以锦标赛的形式争夺。",
+      "back": "Honinbo. Go's oldest title, first won by Sansa in 1612, handed down in the Honinbo house for three centuries, and fought for as a championship since 1941.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {

@@ -114,9 +114,9 @@
     },
     "revengeWin": {
       "label": "Das Blatt gewendet",
-      "blurb": "Dafür, jemanden in einem Spiel zu besiegen, in dem die Person Sie besiegt hatte. Einmal pro Rivalität.",
+      "blurb": "Dafür, jemanden in einem Spiel zu besiegen, in dem die Person Sie besiegt hatte. Einmal pro Rivalität in jedem Spiel.",
       "sentence": "Diesmal haben Sie das Blatt gewendet.",
-      "back": "This time you turned things around.",
+      "back": "For beating someone at a game in which that person had beaten you. Once per rivalry in each game. This time you turned things around.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longGame": {
@@ -338,9 +338,9 @@
     },
     "cleanSweep": {
       "label": "Klarschiff",
-      "blurb": "Für einen Tag mit vollem Haus, an dem Sie gezogen haben und am Ende in keiner Partie mehr am Zug sind.",
-      "sentence": "Klarschiff: Nichts wartet mehr auf Sie.",
-      "back": "For a day with a full house, when you have made moves and no game is still waiting for your turn at the end.",
+      "blurb": "Für einen Tag mit vollem Haus, an dem Sie gezogen haben und keine Partie länger als einen Tag auf Ihren Zug gewartet hat.",
+      "sentence": "Klarschiff: Niemand musste lange auf Sie warten.",
+      "back": "For a day with a full house on which you made moves and no game had waited more than a day for your move. Clean sweep: nobody had to wait long for you.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo7": {

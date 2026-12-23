@@ -27,7 +27,7 @@ export const CARD_GAME_DISPLAY: Record<CardGameKind, VariantCopy> = {
       "Three or four players. The whole pack is dealt out, thirteen each; with three, the two of diamonds is taken out first and each holds seventeen.",
       "Before each deal's play, each player passes three cards: to the left, then to the right, then across, then keeping them, round and round (with three at the table: left, right, keep).",
       "The two of clubs leads the first trick. Follow suit if you can; if you cannot, play anything. The highest card of the suit led takes the trick and leads the next. Aces are high.",
-      "Every heart taken is a point against you, and the queen of spades is thirteen. No points may be played to the first trick, and hearts may not be led until one has been thrown on another suit.",
+      "Every heart taken is a point against you, and the queen of spades is thirteen. No points may be played to the first trick, and hearts may not be led until one has been thrown on another suit, unless you hold nothing else.",
       "Take all twenty-six points in one deal and you shoot the moon: you score nothing, and every other player twenty-six.",
       "When somebody reaches the game's total — 50 for a short game, 100 for the usual one — the lowest score wins.",
     ],

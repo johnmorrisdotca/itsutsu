@@ -150,8 +150,8 @@ export const VARIANT_COPY_JA_FIVE_IN_A_ROW = {
         "There are no forbidden moves and no swap. Placing two stones per move balances the first player's advantage.",
       ],
       [
-        "両端が開いた四は、もう止められません。そのため五目並べより早く、脅しが現れます。",
-        "A four open at both ends can no longer be stopped. So threats appear faster than in gomoku.",
+        "両端が開いた四を止めるには、相手は石を2つとも使います。そのため五目並べより早く、脅しが現れます。",
+        "To stop a four open at both ends, the opponent uses both stones. So threats appear faster than in gomoku.",
       ],
     ],
     board: [
@@ -203,8 +203,8 @@ export const VARIANT_COPY_JA_FIVE_IN_A_ROW = {
       ],
       ["交互に、空いている点へ石を1つずつ置きます。", "Taking turns, you place one stone on an empty point."],
       [
-        "列として数えるのは、隣り合う6方向のうち、格子の軸である3方向だけです。正方形の盤なら斜めとして読む残りの2方向は、ここでは列になりません。",
-        "Only three of the six neighbouring directions, the axes of the lattice, count as lines. The other two directions that a square board would read as diagonals are not lines here.",
+        "列として数えるのは、格子の3本の軸に沿った並びだけです。隣り合う6方向は、向かい合うもの2つで1本の軸になります。正方形の盤ならあるはずのもう1本の斜めは、ここでは列になりません。",
+        "Only lines along the three axes of the lattice count. Of the six neighbouring directions, each two that face each other make one axis. The other diagonal, which a square board would have, is not a line here.",
       ],
       [
         "同じ色の石が、この3つの軸のどれかに沿って途切れなく5つ以上並べば勝ちです。",

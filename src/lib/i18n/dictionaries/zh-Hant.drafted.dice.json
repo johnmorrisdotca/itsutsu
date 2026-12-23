@@ -23,7 +23,7 @@
     "party.dice.pointsTo": { "text": "{points} 分", "back": "{points} points", "review": { "by": "agent", "on": "2026-12-15" } },
     "party.dice.scoresTo": { "text": "已存入，先到 {points} 分獲勝", "back": "Banked, first to {points}", "review": { "by": "agent", "on": "2026-12-15" } },
     "party.dice.turnPoints": { "text": "{name}：本回合 {points}", "back": "{name}: {points} this turn", "review": { "by": "agent", "on": "2026-12-15" } },
-    "party.dice.pig.first": { "text": "想擲幾次就擲幾次，不過擲出 1 會失去這回合。先到 {points} 分獲勝。", "back": "Throw as often as you dare. A 1 loses the turn. First to {points} wins.", "review": { "by": "agent", "on": "2026-12-15" }, "ask": "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
+    "party.dice.pig.first": { "text": "想擲幾次就擲幾次，不過擲出 1 就會失去這回合的得分。先到 {points} 分獲勝。", "back": "Throw as often as you dare. A 1 loses the turn's points. First to {points} wins.", "review": { "by": "agent", "on": "2026-12-23" } },
     "party.dice.pig.rolled": { "text": "{name} 擲出 {die}：本回合 {points}。", "back": "{name} threw a {die}: {points} this turn.", "review": { "by": "agent", "on": "2026-12-15" } },
     "party.dice.pig.bust": { "text": "{name} 擲出 1，失去了 {points}。", "back": "{name} threw a 1 and lost {points}.", "review": { "by": "agent", "on": "2026-12-15" } },
     "party.dice.ten.first": { "text": "擲六顆骰子，把有得分的先放一旁，並在某次擲出完全不得分之前存入。先到 {points} 分的人會開啟最後一輪。", "back": "Throw six dice, set aside what scores, and bank before a throw scores nothing. First to {points} starts the last round.", "review": { "by": "agent", "on": "2026-12-15" } },

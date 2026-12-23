@@ -22,7 +22,7 @@
         ["左邊與右邊相連，所以一條線可以從一側穿出去，再從另一側接續。", "The left edge joins the right, so a line may run off one side and continue on the other."],
         ["連成四子就獲勝。", "Four in a row wins."]
       ],
-      "board": ["7×7 或 9×9。", "7×7 or 9×9."],
+      "board": ["7×7、9×9 或 10×10。", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "holeDrop": {
@@ -34,7 +34,7 @@
         ["有一格在遊戲開始時隨機選出，是一個洞。沒有任何棋子能停在上面，落下的棋子會掉過它，也沒有連線穿過它。", "One square, chosen at random when the game starts, is a hole. Nothing can rest on it, a falling stone drops past it, and no line runs through it."],
         ["連成四子就獲勝。", "Four in a row wins."]
       ],
-      "board": ["7×7 或 9×9。洞永遠不會出現在最底排。", "7×7 or 9×9. The hole is never on the bottom row."],
+      "board": ["7×7、9×9 或 10×10。洞永遠不會出現在最底排。", "7×7, 9×9 or 10×10. The hole is never on the bottom row."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "hotDrop": {
@@ -47,7 +47,7 @@
         ["有一個隨機的格子是洞，沒有任何棋子能落在上面。", "One random square is a hole that nothing can land on."],
         ["連成四子就獲勝，熱點也算在內。一顆棋子只算自己顏色的，所以落在對手連線缺口上的棋子，可以擋住那條線。", "Four in a row wins, the hotspot counting. A stone only ever counts for its own colour, so one dropped into the gap of your opponent's line blocks it."]
       ],
-      "board": ["7×7 或 9×9。", "7×7 or 9×9."],
+      "board": ["7×7、9×9 或 10×10。", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "clearDrop": {
@@ -59,7 +59,7 @@
         ["最底下一排填滿時，它就會消失，上面的每顆棋子都下降一排。遊戲繼續進行。", "When the bottom row fills, it disappears and every stone above it drops one row. The game goes on."],
         ["連成四子就獲勝，填滿那一排的棋子所連成的四連，會在那一排被清除之前就獲勝。", "Four in a row wins, and a four made by the stone that fills the row wins before the row clears."]
       ],
-      "board": ["7×7 或 9×9。", "7×7 or 9×9."],
+      "board": ["7×7、9×9 或 10×10。", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "giveawayDrop": {
@@ -72,7 +72,7 @@
         ["只要還有其他直行有空位，你就不能直接下在對手最後一顆棋子的正上方。", "You may not play directly on top of your opponent's last stone while any other column has room."],
         ["如果棋盤下滿而沒有四連，先下的玩家獲勝。", "If the board fills with no four, the player who opened wins."]
       ],
-      "board": ["7×7 或 9×9。", "7×7 or 9×9."],
+      "board": ["7×7、9×9 或 10×10。", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wormDrop": {
@@ -96,7 +96,7 @@
         ["連成四子就獲勝。", "Four in a row wins."],
         ["棋盤從外往內填滿，所以中心是最後才能佔到的地方。", "The board fills from the outside in, so the centre is the last ground to take."]
       ],
-      "board": ["7×7 或 9×9。", "7×7 or 9×9."],
+      "board": ["7×7、9×9 或 10×10。", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   }

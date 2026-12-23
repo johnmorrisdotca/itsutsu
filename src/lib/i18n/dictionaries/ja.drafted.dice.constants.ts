@@ -32,7 +32,7 @@ export const JA_DRAFTED_DICE: Partial<Record<PhraseKey, DraftedPhrase>> = {
   "party.dice.pointsTo": r("{points}点", "{points} points"),
   "party.dice.scoresTo": r("確定した点（目標{points}点）", "Points locked in (target {points} points)"),
   "party.dice.turnPoints": r("{name}：この番で{points}点", "{name}: {points} points this turn"),
-  "party.dice.pig.first": { ...r("好きなだけ振れますが、1が出るとその番の点は消えます。確定して最初に{points}点に届いた人の勝ちです。", "You can roll as much as you like, but when a 1 comes up that turn's points vanish. The first to reach {points} by locking in wins."), ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
+  "party.dice.pig.first": { ...r("好きなだけ振れますが、1が出るとその番の点は消えます。確定して最初に{points}点に届いた人の勝ちです。", "You can roll as much as you like, but when a 1 comes up that turn's points vanish. The first to reach {points} by locking in wins."), review: { by: "agent", on: "2026-12-23" } },
   "party.dice.pig.rolled": r("{name}が{die}を出しました：この番で{points}点。", "{name} rolled a {die}: {points} points this turn."),
   "party.dice.pig.bust": r("{name}が1を出し、{points}点を失いました。", "{name} rolled a 1 and lost {points} points."),
   "party.dice.ten.first": r("サイコロ6個を振り、点になるものを取り分け、何も点にならない出目になる前に確定します。誰かが最初に{points}点に届くと、最終ラウンドです。", "Roll six dice, set aside what scores, and lock in before a roll comes up with nothing that scores. When somebody first reaches {points} it is the last round."),

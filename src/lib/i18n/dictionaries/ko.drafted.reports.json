@@ -2,7 +2,7 @@
   "phrases": {
     "reports.open": { "text": "문제 신고", "back": "Report a problem", "review": { "by": "agent", "on": "2026-12-15" } },
     "reports.title": { "text": "문제 신고", "back": "Report a problem", "review": { "by": "agent", "on": "2026-12-15" } },
-    "reports.intro": { "text": "무엇이 잘못됐는지, 그리고 무엇을 하고 있었는지 알려 주세요. 신고와 함께 보고 있던 페이지, 버전, 날짜, 그리고 첨부하셨다면 스크린샷만 보관하며, 그 밖의 정보는 보관하지 않아요.", "back": "Tell us what went wrong and what you were doing. With it we keep the page you were on, the version, the date and a screenshot if you add one, and nothing else.", "review": { "by": "agent", "on": "2026-12-15" }, "ask": "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again." },
+    "reports.intro": { "text": "무엇이 잘못됐는지, 그리고 무엇을 하고 있었는지 알려 주세요. 신고와 함께 보고 있던 페이지, 버전, 날짜, 로그인하셨다면 이 사이트에서 쓰는 이름, 그리고 첨부하셨다면 스크린샷을 보관해요.", "back": "Tell us what went wrong and what you were doing. With it we keep the page you were on, the version, the date, your name on this site if you are signed in, and a screenshot if you add one.", "review": { "by": "agent", "on": "2026-12-23" } },
     "reports.checking": { "text": "잠시만요…", "back": "One moment…", "review": { "by": "agent", "on": "2026-12-15" } },
     "reports.paused": { "text": "신고 접수가 잠시 중단되었어요. 조금 뒤에 다시 시도해 주세요.", "back": "Reporting is paused for a moment. Please try again a little later.", "review": { "by": "agent", "on": "2026-12-15" } },
     "reports.sent": { "text": "고마워요. 보고 있던 페이지와 함께 신고가 접수됐어요.", "back": "Thank you. Your report was received with the page you were viewing.", "review": { "by": "agent", "on": "2026-12-15" } },

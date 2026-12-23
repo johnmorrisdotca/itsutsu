@@ -14,8 +14,8 @@ const AGENT_READ_2026_11_02: CopyReview = { by: "agent", on: "2026-11-02" };
 
 /** A lettered Gomoji's Head start, in its rules (`headStart.ts`); the kana one says it in kana. */
 const HEAD_START: JaLine = [
-  "「先手」は、初級で選べます。最初の予想の前に、単語の文字数と同じ数のキーを黒にします。黒にするのは、単語に入っていない文字です。行を使わない無料の予想ですが、50点を払います。",
-  "Head start, a choice at easy, turns as many keys black as the word has letters before the first guess, none of them letters in the word. It is a free guess that takes no row, at a cost of 50 points.",
+  "「先手」は、初級で選べます。最初の予想の前に、単語の文字数と同じ数のキーを黒にします。黒にするのは、単語に入っていない文字です。行は使いませんが、50点かかります。",
+  "Head start, a choice at easy, turns as many keys black as the word has letters before the first guess, none of them letters in the word. It takes no row, but it costs 50 points.",
 ];
 
 const FIVE_LETTERS: JaLine = [
@@ -96,8 +96,8 @@ export const PUZZLE_COPY_JA_WORDS = {
         "Type with the kana keys, or in romaji on your own keyboard (ka, kya, tsu; a doubled consonant for っ, nn for ん, - for ー). Strict, a choice at any level, keeps you honest: every kana found must be used again, and a green one goes in its place.",
       ],
       [
-        "「先手」は、初級で選べます。最初の予想の前に、単語の長さと同じ数のかなキーを黒にします。黒にするのは、単語にも、すべて黒になる無料の単語にも入っていないかなです。行を使わない無料の予想ですが、50点を払います。",
-        "Head start, a choice at easy, turns as many kana keys black as the word is long before the first guess, none of them in the word or in the free word that comes out all black. It is a free guess that takes no row, at a cost of 50 points.",
+        "「先手」は、初級で選べます。最初の予想の前に、単語の長さと同じ数のかなキーを黒にします。黒にするのは、単語にも、すべて黒になる無料の単語にも入っていないかなです。行は使いませんが、50点かかります。",
+        "Head start, a choice at easy, turns as many kana keys black as the word is long before the first guess, none of them in the word or in the free word that comes out all black. It takes no row, but it costs 50 points.",
       ],
     ],
     board: [

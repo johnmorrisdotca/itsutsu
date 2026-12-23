@@ -74,7 +74,7 @@
         ["黑方先下一颗棋子。此后每位玩家每回合下两颗棋子。", "Black opens with a single stone. From then on each player places two stones per turn."],
         ["六子或更多连成一线获胜。", "Six or more in a row wins."],
         ["没有禁手，也没有交换：每回合下两颗棋子，正是用来平衡先手的。", "Nothing is forbidden and there is no swap: placing two stones a turn is what balances the first move."],
-        ["两端都开放的四连已经无法阻止，所以威胁比在五子棋里来得更快。", "A line of four with both ends open is already unstoppable, so threats arrive faster than in gomoku."]
+        ["两端都开放的四连，对手要用上两颗棋子才能挡住，所以威胁比在五子棋里来得更快。", "A line of four with both ends open takes both of the opponent's stones to block, so threats arrive faster than in gomoku."]
       ],
       "board": ["19×19是标准棋盘。15×15的对局更短。", "19×19 is the standard board. 15×15 gives a shorter game."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -99,7 +99,7 @@
       "rules": [
         ["棋盘是由六边形格子组成的大六边形；棋子放在线的交叉处，每个点与另外六个点相邻，和六贯棋自己的棋盘一样。中心没有封死——本局的第一颗棋子可以下在那里。", "The board is a hexagon of hexagon cells; a stone sits where the lines cross, and each point touches six others, as Hex's own board does. Nothing is sealed at the centre — the first stone of the game may go there."],
         ["玩家轮流在空点上放一颗棋子。", "Players take turns placing one stone on an empty point."],
-        ["一条线只沿六个邻接方向中的三个延伸——格阵自己的轴线。方形棋盘会当作对角线来读的另外两个方向，在这里不算连线。", "A line only runs along three of the six neighbour directions — the lattice's own axes. The other two directions a square board would read as diagonals are not lines here."],
+        ["连线只沿格阵自己的三条轴线延伸：六个邻接方向两两相对，每一对是一条轴线。方形棋盘会有的另一条对角线，在这里不算连线。", "A line only runs along the lattice's own three axes: the six neighbour directions face each other in pairs, and each pair is one axis. The other diagonal a square board would have does not count as a line here."],
         ["同一种颜色的五颗或更多棋子沿这三条轴线之一连成不间断的一线，即获胜。", "Five or more stones of one colour in an unbroken line along one of those three axes wins."],
         ["黑方有先下一子的优势，所以提供交换开局：白方可以把黑方的开局一手当作自己的，而不是去应对它。", "Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it."]
       ],

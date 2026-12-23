@@ -319,9 +319,9 @@ export const XP_AWARD_COPY_JA: Record<XpEventType, AwardWordsJa> = {
     review: READ,
   },
   cleanSweep: {
-    blurb: "満卓の状態で、自分の手番待ちが1つも残らず、その日に手を指したときにもらえます。",
-    sentence: "一掃です。自分の手番待ちはありません。",
-    back: "You get it on a day at a full table with nothing left waiting on your move, and moves made that day. || A clean sweep. Nothing is waiting on you.",
+    blurb: "満卓の状態で、自分の番のまま1日より長く待たせた対局がなく、その日に手を指したときにもらえます。",
+    sentence: "一掃です。待たせている対局はありません。",
+    back: "You get it on a day at a full table when no game was kept waiting on your move for more than a day, and you made moves that day. || A clean sweep. No game is being kept waiting.",
     review: READ,
   },
   fullHouseCombo7: {

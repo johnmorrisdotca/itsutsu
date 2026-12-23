@@ -22,7 +22,7 @@
         ["El borde izquierdo se une con el derecho, así que una línea puede salir por un lado y continuar por el otro.", "The left edge joins the right, so a line may run off one side and continue on the other."],
         ["Cuatro en línea ganan.", "Four in a row wins."]
       ],
-      "board": ["7×7 o 9×9.", "7×7 or 9×9."],
+      "board": ["7×7, 9×9 o 10×10.", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "holeDrop": {
@@ -34,7 +34,7 @@
         ["Una casilla, elegida al azar al empezar la partida, es un agujero. Nada puede quedarse en él, una piedra que cae lo atraviesa y ninguna línea pasa por él.", "One square, chosen at random when the game starts, is a hole. Nothing can rest on it, a falling stone drops past it, and no line runs through it."],
         ["Cuatro en línea ganan.", "Four in a row wins."]
       ],
-      "board": ["7×7 o 9×9. El agujero nunca está en la fila inferior.", "7×7 or 9×9. The hole is never on the bottom row."],
+      "board": ["7×7, 9×9 o 10×10. El agujero nunca está en la fila inferior.", "7×7, 9×9 or 10×10. The hole is never on the bottom row."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "hotDrop": {
@@ -47,7 +47,7 @@
         ["Una casilla al azar es un agujero en el que nada puede caer.", "One random square is a hole that nothing can land on."],
         ["Cuatro en línea ganan, contando la casilla ardiente. Una piedra solo cuenta para su propio color, así que la que cae en el hueco de la línea de su rival la bloquea.", "Four in a row wins, the hotspot counting. A stone only ever counts for its own colour, so one dropped into the gap of your opponent's line blocks it."]
       ],
-      "board": ["7×7 o 9×9.", "7×7 or 9×9."],
+      "board": ["7×7, 9×9 o 10×10.", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "clearDrop": {
@@ -59,7 +59,7 @@
         ["Cuando la fila inferior se llena, desaparece y todas las piedras de encima bajan una fila. La partida continúa.", "When the bottom row fills, it disappears and every stone above it drops one row. The game goes on."],
         ["Cuatro en línea ganan, y un cuatro hecho por la piedra que llena la fila gana antes de que la fila se borre.", "Four in a row wins, and a four made by the stone that fills the row wins before the row clears."]
       ],
-      "board": ["7×7 o 9×9.", "7×7 or 9×9."],
+      "board": ["7×7, 9×9 o 10×10.", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "giveawayDrop": {
@@ -72,7 +72,7 @@
         ["No se puede jugar justo encima de la última piedra del rival mientras otra columna tenga espacio.", "You may not play directly on top of your opponent's last stone while any other column has room."],
         ["Si el tablero se llena sin ningún cuatro, gana quien abrió.", "If the board fills with no four, the player who opened wins."]
       ],
-      "board": ["7×7 o 9×9.", "7×7 or 9×9."],
+      "board": ["7×7, 9×9 o 10×10.", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "wormDrop": {
@@ -96,7 +96,7 @@
         ["Cuatro en línea ganan.", "Four in a row wins."],
         ["El tablero se llena de fuera hacia dentro, así que el centro es el último terreno que se toma.", "The board fills from the outside in, so the centre is the last ground to take."]
       ],
-      "board": ["7×7 o 9×9.", "7×7 or 9×9."],
+      "board": ["7×7, 9×9 o 10×10.", "7×7, 9×9 or 10×10."],
       "review": { "by": "agent", "on": "2026-12-15" }
     }
   }

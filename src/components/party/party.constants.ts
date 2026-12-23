@@ -169,7 +169,7 @@ export const MANCALA_COPY = {
   rules: "Which rules?",
   names: "Names, if you like",
   /** Each rule set in a line, on its set-up tile. */
-  ruleLine: { kalah: "Sow into your store. Last seed home: sow again. Last in an empty pit: capture across.", oware: "Stores keep captures only. Make 2 or 3 on their side: take them. 25 wins." },
+  ruleLine: { kalah: "Sow into your store. Last seed home: sow again. Last in your own empty pit: capture across.", oware: "Stores keep captures only. Make 2 or 3 on their side: take them. 25 wins." },
   tap: "Tap one of your pits, ringed in your colour, to sow its seeds.",
   feed: (hungry: string) => `${hungry} has no seeds: you must sow into their row if you can.`,
   again: (name: string) => `Another turn: ${name}'s last seed fell in their store.`,

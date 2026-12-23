@@ -79,8 +79,8 @@ export const PUZZLE_COPY_JA_MAZES = {
         "It is solved the moment the water reaches what its kind asks and nothing runs out. Every level and every board has exactly one answer, and the clock starts on your first turn.",
       ],
       [
-        "レベルの横にある「盤を作る」は、選んだサイズとレベルで新しい盤を作ります。そこで選ぶと、ヒントは、ポンプにいちばん近い駒から、答えの向きに1つ回し、ヒント1回分の点がかかります。レベルにヒントも時計の制限もありません。",
-        "Make a board, beside the levels, makes a new one at a size and a level you choose, and Hint, if chosen there, turns one piece to face the way the answer has it, starting nearest the pump, and costs a hint. A level has no hint and no clock.",
+        "レベルの横にある「盤を作る」は、選んだサイズとレベルで新しい盤を作ります。そこでヒントを選んでおくと、ヒントは、ポンプに近いほうから順に、駒を1つ、答えと同じ向きにします。ヒント1回分の点がかかります。レベルには、ヒントも時計の制限もありません。",
+        "Make a board, beside the levels, makes a new board at the size and level you choose. If Hint is chosen there, a hint sets one piece to face the same way as the answer, working from those nearest the pump. It costs one hint of points. A level has no hint and no clock limit.",
       ],
     ],
     board: [
@@ -131,7 +131,7 @@ export const PUZZLE_COPY_JA_MAZES = {
       ],
       [
         `決まったレベル：${thousands(MEIKYUU_LEVELS_TOTAL)}問あり、全員が同じです。4つのサイズが各${MEIKYUU_LEVELS_A_SIZE}問、6つの縦長のサイズが各${MEIKYUU_LEVELS_A_SIZE}問、2つの巨大なサイズが各${MEIKYUU_COLOSSAL_LEVELS_A_SIZE}問、18の立体の5つのサイズが各${MEIKYUU_SOLID_LEVELS_A_SIZE}問です。どのサイズも、前より易しいレベルがないよう、やさしい順から難しい順に並んでいます。レベルにはヒントも時計の制限もないので、誰とでもタイムを比べられます。`,
-        `Fixed levels: ${thousands(MEIKYUU_LEVELS_TOTAL)} of them, the same for everybody: ${MEIKYUU_LEVELS_A_SIZE} in each of four sizes, ${MEIKYUU_LEVELS_A_SIZE} in each of six tall ones, and ${MEIKYUU_COLOSSAL_LEVELS_A_SIZE} in each of two colossal ones, and ${MEIKYUU_SOLID_LEVELS_A_SIZE} in each of five sizes of eighteen solids, each size ordered from easy to hard so that no level is easier than the one before. A level has no hint and no clock, so a time on it is one anybody can be compared with.`,
+        `Fixed levels: ${thousands(MEIKYUU_LEVELS_TOTAL)} of them, the same for everybody: ${MEIKYUU_LEVELS_A_SIZE} in each of four sizes, ${MEIKYUU_LEVELS_A_SIZE} in each of six tall ones, and ${MEIKYUU_COLOSSAL_LEVELS_A_SIZE} in each of two colossal ones, and ${MEIKYUU_SOLID_LEVELS_A_SIZE} in each of five sizes of eighteen solids, each size ordered from easy to hard so that no level is easier than the one before. A level has no hint and no clock to run out, so a time on it is one anybody can be compared with.`,
       ],
       [
         "時計は最初の1本で動き出し、鍵をすべて拾って線がゴールに届いた瞬間に、そのレベルは完成です。",

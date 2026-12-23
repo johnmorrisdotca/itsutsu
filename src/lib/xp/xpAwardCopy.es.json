@@ -114,9 +114,9 @@
     },
     "revengeWin": {
       "label": "Le dio la vuelta",
-      "blurb": "Por vencer a alguien en un juego en el que esa persona le había vencido. Una vez por rivalidad.",
+      "blurb": "Por vencer a alguien en un juego en el que esa persona le había vencido. Una vez por rivalidad en cada juego.",
       "sentence": "Esta vez ganó usted.",
-      "back": "Turned it around. For beating someone at a game they had beaten you at. Once per rivalry. This time you won.",
+      "back": "Turned it around. For beating someone at a game they had beaten you at. Once per rivalry at each game. This time you won.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "longGame": {
@@ -338,9 +338,9 @@
     },
     "cleanSweep": {
       "label": "Barrida limpia",
-      "blurb": "Por hacer jugadas durante el día y dejar al día las veinte partidas de un tablero lleno.",
-      "sentence": "Una barrida limpia: no queda nada esperándole.",
-      "back": "Clean Sweep. For making moves that day and getting all twenty games on a full board up to date. A clean sweep: nothing left waiting for you.",
+      "blurb": "Por hacer jugadas en un día con el tablero lleno, sin ninguna partida que lleve más de un día esperando su jugada.",
+      "sentence": "Una barrida limpia: no ha hecho esperar a nadie.",
+      "back": "Clean Sweep. For making moves on a day with a full board, with no game that has been waiting on your move for more than a day. A clean sweep: you have kept nobody waiting.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     "fullHouseCombo7": {

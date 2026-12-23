@@ -705,7 +705,7 @@
           }
         },
         "copy": {
-          "levelsNote": ["Ein Level ist ein Brett mit ein paar Pflöcken darauf und einem Ziel-Loch, für alle dasselbe. Wählen Sie eine Länge, dann ein beliebiges Level davon: Start spielt das erste, das Sie noch nicht gelöst haben. Ein Level hat keinen Tipp und keine Uhr, daher ist eine Zeit darauf eine, mit der sich jeder vergleichen lässt.", "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock, so a time on it is one anybody can be compared with."],
+          "levelsNote": ["Ein Level ist ein Brett mit ein paar Pflöcken darauf und einem Ziel-Loch, für alle dasselbe. Wählen Sie eine Länge, dann ein beliebiges Level davon: Start spielt das erste, das Sie noch nicht gelöst haben. Ein Level hat keinen Tipp und keine ablaufende Uhr, daher ist eine Zeit darauf eine, mit der sich jeder vergleichen lässt.", "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock to run out, so a time on it is one anybody can be compared with."],
           "howTo": ["Tippen Sie einen Stift an und dann das freie Zielloch für den Sprung. Sie können den Stift auch dorthin ziehen. Am Schluss muss ein Stift im markierten Zielloch übrig sein.", "Tap a peg and then the empty destination hole for the jump. You can also drag the peg there. At the end one peg must remain in the marked goal hole."],
           "status": {
             "by": 0,

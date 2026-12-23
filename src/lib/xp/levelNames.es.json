@@ -129,8 +129,8 @@
     {
       "level": 19,
       "name": "Game Boy",
-      "note": "1989: cuatro tonos de verde, treinta horas con dos pilas AA y Tetris en la caja.",
-      "back": "Game Boy. 1989: four shades of green, thirty hours on two AAs, and Tetris in the box.",
+      "note": "1989: cuatro tonos de verde, treinta horas con cuatro pilas AA y Tetris en la caja.",
+      "back": "Game Boy. 1989: four shades of green, thirty hours on four AAs, and Tetris in the box.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -409,8 +409,8 @@
     {
       "level": 59,
       "name": "Renju",
-      "note": "Gomoku con las manos de negro atadas: sin doble tres, sin líneas largas. La forma de torneo del juego, Japón, 1899.",
-      "back": "Renju. Gomoku with black's hands tied: no double threes, no overlines. The tournament form of the game, Japan, 1899.",
+      "note": "Gomoku con las manos de negro atadas: sin doble tres, sin doble cuatro, sin líneas largas. La forma de torneo del juego, Japón, 1899.",
+      "back": "Renju. Gomoku with black's hands tied: no double threes, no double fours, no overlines. The tournament form of the game, Japan, 1899.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -430,8 +430,8 @@
     {
       "level": 62,
       "name": "Cubo de doblaje",
-      "note": "Backgammon, Nueva York, años 1920: un dado marcado de 2 a 64, y un turno dedicado a ofrecer doblar la apuesta, que el otro bando debe aceptar o rendirse.",
-      "back": "Doubling Cube. Backgammon, New York, the 1920s: a die marked 2 to 64, and a turn spent offering to double the stakes, which the other side must take or resign.",
+      "note": "Backgammon, Nueva York, años 1920: un dado marcado de 2 a 64, y una oferta de doblar la apuesta antes de tirar: el otro bando debe aceptarla o rendirse.",
+      "back": "Doubling Cube. Backgammon, New York, the 1920s: a die marked 2 to 64, and an offer to double the stakes before rolling: the other side must take it or resign.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {
@@ -528,8 +528,8 @@
     {
       "level": 76,
       "name": "Honinbo",
-      "note": "El título más antiguo del Go, ostentado por primera vez por Sansa en 1612 y disputado cada año desde entonces: el campeonato más longevo de cualquier juego.",
-      "back": "Honinbo. Go's oldest title, held first by Sansa in 1612 and fought for every year since: the longest-running championship in any game.",
+      "note": "El título más antiguo del Go, ostentado por primera vez por Sansa en 1612, transmitido en la casa Honinbo durante tres siglos y disputado como campeonato desde 1941.",
+      "back": "Honinbo. Go's oldest title, held first by Sansa in 1612, handed down in the Honinbo house for three centuries, and fought for as a championship since 1941.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {

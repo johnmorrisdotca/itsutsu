@@ -167,7 +167,7 @@
         "rules": ["¿Qué reglas?", "Which rules?"],
         "names": ["Nombres, si lo desea", "Names, if you like"],
         "ruleLine": {
-          "kalah": ["Siembre en su almacén. Si la última semilla cae en él, siembre otra vez. Si la última cae en un hoyo vacío, capture del lado opuesto.", "Sow into your store. Last seed home: sow again. Last in an empty pit: capture across."],
+          "kalah": ["Siembre en su almacén. Si la última semilla cae en él, siembre otra vez. Si la última cae en un hoyo vacío suyo, capture del lado opuesto.", "Sow into your store. Last seed home: sow again. Last in your own empty pit: capture across."],
           "oware": ["Los almacenes solo guardan capturas. Si una siembra deja 2 o 3 semillas en un hoyo del lado rival, se las lleva. Con 25 se gana.", "Stores keep captures only. If a sowing leaves 2 or 3 seeds in a pit on the rival's side, take them. 25 wins."]
         },
         "tap": ["Toque uno de sus hoyos, rodeado con su color, para sembrar sus semillas.", "Tap one of your pits, ringed in your colour, to sow its seeds."],

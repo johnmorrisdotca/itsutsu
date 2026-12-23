@@ -60,7 +60,7 @@
       "rules": [
         ["中心一開始在對角線上各有兩顆黑棋和兩顆白棋，和小棋盤一樣。", "The centre starts with two discs of each colour on the diagonals, as on the small board."],
         ["棋子只能下在這樣的位置：沿直線夾住一顆或多顆另一種顏色的棋子，且另一端有你自己的棋子。每一排被夾住的棋子都會翻面。", "A disc goes only where it brackets one or more of the other colour in a straight run, with one of your own at the far end. Every bracketed run turns."],
-        ["沒有地方可下的一方虛手；輪次留給另一方，直到雙方都無法下子。", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
+        ["沒有地方可下的一方虛手，由另一方繼續下。雙方都無法下子時，對局結束。", "A colour with nowhere to go passes, and the other colour plays again. When both are stuck the game is over."],
         ["當雙方都無法下子時，就數棋子。多的獲勝；相同就是和局。", "When neither can move, the discs are counted. More wins; equal is a draw."]
       ],
       "board": ["只有 10×10。扣掉開局的四顆棋子，還能下 96 顆，一般棋盤則是 60 顆。從棋盤中央跨過的整段距離多了兩格，因此開局要多下幾手才會碰到邊緣。", "10×10 only. Beyond the four starting discs, there are 96 placements instead of 60 on the regular board. The span across the center is two squares wider, so it takes more opening moves to reach an edge."],
@@ -73,7 +73,7 @@
       "rules": [
         ["中心格是封閉的。周圍六格一開始有黑白各三顆棋子，沿著圈交替排列。", "The centre cell is sealed. The six cells round it start with three discs of each colour, alternating round the ring."],
         ["棋子只能下在這樣的位置：沿著六個格線方向之一，夾住一顆或多顆另一種顏色的連續棋子，且另一端有你自己的棋子。每一排被夾住的棋子都會翻面。", "A disc goes only where it brackets one or more of the other colour in a straight run along one of the six lattice directions, with one of your own at the far end. Every bracketed run turns."],
-        ["沒有地方可下的一方虛手；輪次留給另一方，直到雙方都無法下子。", "A colour with nowhere to go passes; the turn stays with the other colour until both are stuck."],
+        ["沒有地方可下的一方虛手，由另一方繼續下。雙方都無法下子時，對局結束。", "A colour with nowhere to go passes, and the other colour plays again. When both are stuck the game is over."],
         ["當雙方都無法下子時，就數棋子。多的獲勝；相同就是和局。", "When neither can move, the discs are counted. More wins; equal is a draw."]
       ],
       "board": ["四種六邊形，中心都是封閉的：每邊六格共 91 格，是 Hexversi 使用的棋盤；每邊四格共 37 格，適合快速對局；每邊五格共 61 格；每邊七格共 127 格，比 91 格的長大約一半。六個角落一旦佔到就無法被翻，這是大部分的策略，和方形棋盤一樣。", "Four hexagons, all with the centre sealed: 91 cells at six a side, which is the board Hexversi is played on; 37 at four for a quick game; 61 at five; and 127 at seven, which runs about half as long again as the 91. The six corners cannot be turned once taken, which is most of the strategy, as on the square."],

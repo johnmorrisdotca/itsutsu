@@ -12,7 +12,7 @@
           "lines": {
             "off": ["加牌要立即摸。", "A draw card is taken at once."],
             "same": ["+2叠+2，+4叠+4：下一位摸总数。", "+2 on +2, +4 on +4: the next takes the total."],
-            "any": ["累进：任意加牌可叠在任意加牌上。", "Progressive: any draw card on any."]
+            "any": ["累进：+4也可叠在+2上，所叫颜色的+2也可叠在+4上。", "Progressive: also +4 on +2, and +2 on +4 in the colour called."]
           }
         },
         "jumpIn": {
@@ -89,7 +89,7 @@
           "other": ["{0}张待摸", "{0} to draw"]
         },
         "play": ["出牌", "Play"],
-        "playWhy": ["请选一张与颜色或数字相同的牌。", "Choose a card that matches the colour or the number."],
+        "playWhy": ["请选一张颜色、数字或符号相同的牌，或者万能牌。", "Choose a card that matches the colour, the number or the symbol, or a wild."],
         "notThat": ["这张牌不能出在这张牌上。", "That card does not go on this one."],
         "draw": ["摸牌", "Draw"],
         "keep": ["留下", "Keep it"],

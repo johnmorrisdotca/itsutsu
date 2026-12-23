@@ -206,10 +206,9 @@ export const JA_DRAFTED_RULESPAGE: Partial<Record<PhraseKey, DraftedPhrase>> = {
     review: AGENT_READ,
   },
   "rulespage.object.starBlock": {
-    text: "駒を自陣に残してふさいでも、向かい側の頂点のほかのマスがすべて埋まった時点で負けです。",
-    back: "Even if a side keeps pieces at home to block, it loses the moment every other cell of the far point has been filled.",
-    review: AGENT_READ,
-    ask: "The English was corrected on 2026-12-22 and this translation still says the earlier sentence: translate it again.",
+    text: "駒を自陣に残してふさいでも、その自陣のほかのマスがすべて埋まった時点で負けです。",
+    back: "Even if a side keeps pieces in its own camp to block, it loses the moment every other cell of that camp is filled.",
+    review: { by: "agent", on: "2026-12-23" },
   },
   "rulespage.object.flipsFewer": {
     text: "終局時に、相手の色より石が少なければ勝ちです。石は通常どおりひっくり返しますが、目的は逆さまです。",
@@ -532,8 +531,8 @@ export const JA_DRAFTED_RULESPAGE: Partial<Record<PhraseKey, DraftedPhrase>> = {
     review: AGENT_READ,
   },
   "rulespage.play.goKo": {
-    text: "自分の一団の最後の呼吸点に打つことはできません。ただし、その手が相手の一団を取って、新しい呼吸点ができる場合は打てます。取られたばかりの石1つをすぐに取り返すこともできません。これがコウの規則です。ほかの場所に1手打てば、パスでも、その制限はなくなります。",
-    back: "You cannot play on your own group's last liberty, unless that same move captures an enemy group and so creates a new liberty. You also cannot immediately retake the single stone that was just captured. This is the ko rule. Once a move has been played elsewhere, even a pass, the restriction is gone.",
+    text: "自分の一団の最後の呼吸点に打つことはできません。ただし、その手が相手の一団を取って、新しい呼吸点ができる場合は打てます。自分の石が1つだけ取られたとき、その場所にすぐ打ち返すこともできません。これがコウの規則です。ほかの場所に1手打てば、パスでも、その制限はなくなります。",
+    back: "You cannot play on your own group's last liberty, unless that same move captures an enemy group and so creates a new liberty. When just one of your stones has been captured, you also cannot play straight back on its spot. This is the ko rule. Once a move has been played elsewhere, even a pass, the restriction is gone.",
     review: AGENT_READ,
   },
   "rulespage.play.goPass": {
@@ -602,8 +601,8 @@ export const JA_DRAFTED_RULESPAGE: Partial<Record<PhraseKey, DraftedPhrase>> = {
     review: AGENT_READ,
   },
   "rulespage.play.misereFull": {
-    text: "盤が埋まったら、先に打った方の勝ちです。",
-    back: "If the board fills up, the player who played first wins.",
+    text: "列ができないまま盤が埋まれば、先に打った方の勝ちです。",
+    back: "If the board fills up with no line made, the player who played first wins.",
     review: AGENT_READ,
   },
   "rulespage.play.makerFull": {

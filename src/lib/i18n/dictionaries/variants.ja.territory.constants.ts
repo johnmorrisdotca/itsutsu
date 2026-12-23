@@ -67,8 +67,8 @@ export const VARIANT_COPY_JA_TERRITORY = {
         "A stone touches only its four neighbours up, down, left and right, not the diagonals. A connected group of stones of one colour shares its liberties. A liberty is an empty point touching any stone in the group, and a group with none left has all its stones captured at once.",
       ],
       [
-        "自分の一団から呼吸点をなくす石は打てません。ただし、その石が相手の一団を取って、呼吸点ができる場合は打てます。取られたばかりの石1つをちょうど取り返す手は、1手のあいだ禁じられます。これがコウの規則で、取りはすぐには元に戻せません。",
-        "You cannot play a stone that removes every liberty of your own group, unless that stone captures an enemy group and so creates a liberty. A move that would retake exactly the single stone just captured is forbidden for one move. This is the ko rule, and it means a capture cannot be undone straight away.",
+        "自分の一団から呼吸点をなくす石は打てません。ただし、その石が相手の一団を取って、呼吸点ができる場合は打てます。石が1つだけ取られたとき、その場所にすぐ打ち返す手は、1手のあいだ禁じられます。これがコウの規則で、取りはすぐには元に戻せません。",
+        "You cannot play a stone that removes every liberty of your own group, unless that stone captures an enemy group and so creates a liberty. When just one stone has been captured, playing straight back on its spot is forbidden for one move. This is the ko rule, and it means a capture cannot be undone straight away.",
       ],
       [
         "打つ代わりにパスもできます。続けて2回パスが出ると終局です。",
@@ -183,8 +183,8 @@ export const VARIANT_COPY_JA_TERRITORY = {
       ],
     ],
     board: [
-      "標準の121穴の星形の盤で、各自10個の駒を使い、頂点から盤をまっすぐ横切って向かい側の頂点を目指します。盤全体では最大6人で遊べますが、このサイトでは2人用で、いちばん離れた2つの頂点を使います。",
-      "The standard star-shaped board with 121 holes, with ten pieces each, going straight across the board from one point to the opposite point. The full board can seat up to six, but this site plays the two-player form, using the two points that are farthest apart.",
+      "標準の121穴の星形の盤で、各自10個の駒を使い、頂点から盤をまっすぐ横切って向かい側の頂点を目指します。盤全体では最大6人で遊べますが、このゲームは2人用で、いちばん離れた2つの頂点を使います。",
+      "The standard star-shaped board with 121 holes, with ten pieces each, going straight across the board from one point to the opposite point. The full board can seat up to six, but this game is the two-player form, using the two points that are farthest apart.",
     ],
     review: AGENT_READ_2026_10_06,
   },

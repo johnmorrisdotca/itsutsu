@@ -129,8 +129,8 @@
     {
       "level": 19,
       "name": "Game Boy",
-      "note": "1989 年：四種綠色、兩顆 AA 電池撐三十小時，盒子裡還有 Tetris。",
-      "back": "Game Boy. 1989: four shades of green, thirty hours on two AAs, and Tetris in the box.",
+      "note": "1989 年：四種綠色、四顆 AA 電池撐三十小時，盒子裡還有 Tetris。",
+      "back": "Game Boy. 1989: four shades of green, thirty hours on four AAs, and Tetris in the box.",
       "review": { "by": "agent", "on": "2026-12-15" }
     },
     {

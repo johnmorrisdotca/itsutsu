@@ -74,7 +74,7 @@
         ["Las negras abren con una sola piedra. A partir de entonces cada jugador coloca dos piedras por turno.", "Black opens with a single stone. From then on each player places two stones per turn."],
         ["Seis o más en línea ganan.", "Six or more in a row wins."],
         ["Nada está prohibido y no hay intercambio: colocar dos piedras por turno es lo que equilibra la primera jugada.", "Nothing is forbidden and there is no swap: placing two stones a turn is what balances the first move."],
-        ["Una línea de cuatro con ambos extremos abiertos ya es imparable, así que las amenazas llegan más rápido que en el Gomoku.", "A line of four with both ends open is already unstoppable, so threats arrive faster than in gomoku."]
+        ["Una línea de cuatro con ambos extremos abiertos obliga a su rival a gastar sus dos piedras para bloquearla, así que las amenazas llegan más rápido que en el Gomoku.", "A line of four with both ends open makes your opponent spend both stones to block it, so threats arrive faster than in gomoku."]
       ],
       "board": ["19×19 es el tablero estándar. 15×15 da una partida más corta.", "19×19 is the standard board. 15×15 gives a shorter game."],
       "review": { "by": "agent", "on": "2026-12-15" }
@@ -99,7 +99,7 @@
       "rules": [
         ["El tablero es un hexágono de celdas hexagonales; una piedra se sitúa donde se cruzan las líneas, y cada punto toca otros seis, como el propio tablero de Hex. Nada está sellado en el centro: la primera piedra de la partida puede ir allí.", "The board is a hexagon of hexagon cells; a stone sits where the lines cross, and each point touches six others, as Hex's own board does. Nothing is sealed at the centre — the first stone of the game may go there."],
         ["Los jugadores se turnan para colocar una piedra en un punto vacío.", "Players take turns placing one stone on an empty point."],
-        ["Una línea solo sigue tres de las seis direcciones vecinas: los ejes propios de la retícula. Las otras dos direcciones que un tablero cuadrado leería como diagonales no son líneas aquí.", "A line only runs along three of the six neighbour directions — the lattice's own axes. The other two directions a square board would read as diagonals are not lines here."],
+        ["Una línea solo sigue los tres ejes propios de la retícula, uno por cada par opuesto de las seis direcciones vecinas. La otra diagonal que tendría un tablero cuadrado no es una línea aquí.", "A line only runs along the lattice's own three axes, one for each opposite pair of the six neighbour directions. The other diagonal a square board would have is not a line here."],
         ["Cinco o más piedras de un color en una línea continua a lo largo de uno de esos tres ejes ganan.", "Five or more stones of one colour in an unbroken line along one of those three axes wins."],
         ["Las negras tienen la ventaja de la primera piedra, así que se ofrece la apertura de intercambio: las blancas pueden tomar la primera jugada de las negras como propia en lugar de responderla.", "Black has the advantage of the first stone, so the swap opening is offered: White may take Black's opening move as their own instead of answering it."]
       ],

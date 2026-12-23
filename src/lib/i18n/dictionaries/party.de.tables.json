@@ -12,7 +12,7 @@
           "lines": {
             "off": ["Die nächste Person zieht die angegebene Anzahl sofort.", "The next person immediately draws the stated number."],
             "same": ["+2 auf +2, +4 auf +4: Die nächste Person nimmt die Summe.", "+2 on +2, +4 on +4: the next takes the total."],
-            "any": ["Progressiv: jede Ziehkarte auf jede.", "Progressive: any draw card on any."]
+            "any": ["Progressiv: auch +4 auf +2 und +2 in der angesagten Farbe auf +4.", "Progressive: also +4 on +2, and +2 in the colour called on +4."]
           }
         },
         "jumpIn": {
