@@ -33,7 +33,7 @@
  *
  * To measure locally without pulling the project's secrets, give `vercel build`
  * its settings by hand in `.vercel/project.json` - `{"projectId":"local",
- * "orgId":"local","settings":{"framework":"nextjs","nodeVersion":"24.x"}}` -
+ * "orgId":"local","settings":{"framework":"nextjs","nodeVersion":"26.x"}}` -
  * then run `vercel build --yes`. A Mac's build came within 0.3 MB of the CI
  * runner's on every function, since Prisma ships only the Linux engine.
  */

@@ -503,7 +503,7 @@ production data or a migration, say so first.
 
 ## Getting started
 
-You need Node.js 24 (`.nvmrc`), pnpm 10 (never npm or yarn) and Docker for the
+You need Node.js 26 (`.nvmrc`), pnpm 10 (never npm or yarn) and Docker for the
 local database.
 
 ```bash

@@ -1486,7 +1486,7 @@ account shares, and each kept deployment carries a copy.
   down.
 - **A deliberate change in size is recorded in the same commit**, with
   `pnpm functions:size --record` after a local `vercel build` (give it
-  `.vercel/project.json` of `{"projectId":"local","orgId":"local","settings":{"framework":"nextjs","nodeVersion":"24.x","installCommand":"true"}}`;
+  `.vercel/project.json` of `{"projectId":"local","orgId":"local","settings":{"framework":"nextjs","nodeVersion":"26.x","installCommand":"true"}}`;
   `pnpm dlx vercel@latest build --yes`).
 - **Only the engine the site runs on.** Prisma's library engine on Vercel is
   `rhel-openssl-3.0.x`. `next.config.ts` includes that one file, never the
@@ -1652,7 +1652,7 @@ difficulty is information; do not satisfy the report instead of hearing it.
 ## Stack
 
 - Next.js 16 (App Router), React 19, TypeScript 5, Tailwind v4.
-- Node 24.x, **pnpm** (never npm/yarn).
+- Node 26.x, **pnpm** (never npm/yarn).
 - Vitest for unit tests.
 
 ## Local Ports: 6700–6799
