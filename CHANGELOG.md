@@ -10,6 +10,9 @@ The site calls itself **Beta** whatever the number says: real accounts and persi
 
 **0.221.0 through 0.225.0 all carry the same date, and that is not an error.** They went out together, in one deploy, as a single 0.221.0 with five lines under it — the release this rule was written from. They were split into a release each afterwards, dated the day they actually shipped, which is the one thing about them that was never in doubt. The rows those five closed on the board are stamped 0.221.0, the number they were shipped at; nothing rewrites a closed row, and a stamp that says where the work landed is still true.
 
+## 0.562.13 — 2026-12-23 10:34 UTC
+- The features board and the release tools read their tickets through a shared package; every page reads and plays as before
+
 ## 0.562.12 — 2026-12-23 08:48 UTC
 - The examples in the site's own notes and tests use a made-up name; every page reads and plays as before
 
