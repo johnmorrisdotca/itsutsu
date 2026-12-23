@@ -300,6 +300,10 @@ body {
       [role="slider"],
       [role="timer"],
       label,
+      select,
+      input[type="range"],
+      input[type="checkbox"],
+      input[type="radio"],
       .play-surface
     ) {
     -webkit-user-select: none;
