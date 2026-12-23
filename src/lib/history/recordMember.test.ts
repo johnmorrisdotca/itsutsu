@@ -135,7 +135,7 @@ describe("nameForMember with two rows", () => {
     member = { name: "Sakura Sato" };
     players = [
       { key: "sakuchan", name: "Sakuchan", updatedAt: new Date("2026-09-10") },
-      { key: "sakura mori", name: "Sakura Sato", updatedAt: new Date("2026-08-01") },
+      { key: "sakura sato", name: "Sakura Sato", updatedAt: new Date("2026-08-01") },
     ];
     expect(await nameForMember("cm-sakura")).toBe("Sakura Sato");
   });

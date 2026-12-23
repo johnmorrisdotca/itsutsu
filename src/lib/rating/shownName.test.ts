@@ -51,7 +51,7 @@ describe("the name the site prints", () => {
   });
 
   it("does not care how a name was capitalised or spaced", () => {
-    expect(shownName("  sakura   sample  ")).toBe("sakura M.");
+    expect(shownName("  sakura   sample  ")).toBe("sakura S.");
   });
 
   it("says nothing about a name that is nothing", () => {

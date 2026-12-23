@@ -58,8 +58,8 @@ describe("seatPickList", () => {
     ];
 
     expect(await seatPickList()).toEqual([
-      { id: "sakurajdxxxxxxxx", shown: "Sakura S." },
       { id: "j0hnjdxxxxxxxxxx", shown: "John M." },
+      { id: "sakurajdxxxxxxxx", shown: "Sakura S." },
     ]);
   });
 
@@ -136,7 +136,7 @@ describe("seatPickList", () => {
       member({ id: "kayajdxxxxxxxxxx", name: "Kaya Ito" }),
     ];
 
-    expect((await seatPickList()).map((one) => one.shown)).toEqual(["Sakura S.", "Kaya I.", "Sora T."]);
+    expect((await seatPickList()).map((one) => one.shown)).toEqual(["Kaya I.", "Sakura S.", "Sora T."]);
   });
 
   it("is an empty list, not a refusal, when nobody can sit down", async () => {
