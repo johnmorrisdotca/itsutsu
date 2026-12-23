@@ -17,7 +17,7 @@ import type { PuzzleKind } from "@/lib/puzzles/puzzles.types";
 import { DailyArchiveTable } from "./DailyArchiveTable";
 
 /**
- * /games/<slug>/daily: every past day's words, a week at a time. John,
+ * /games/<slug>/daily: every past day's words, a week at a time. The owner,
  * 2026-09-26: "we should publish the daily words in a page. Have a nice
  * presentation, per week or month... searchable maybe?"
  *

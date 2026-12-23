@@ -10,7 +10,7 @@ import { gameRatingRefusal } from "./rateable";
  * nowhere else. Each of the four once wrote its own `!isHotSeat(row) &&
  * row.rated` in front of the writer — four copies of a rule, and not one of
  * them could see a handicap, so a handicap game moved both players' ratings
- * (John: "Fine don't"). They ask this now, `standings.coverage.test.ts` fails
+ * (the owner: "Fine don't"). They ask this now, `standings.coverage.test.ts` fails
  * any call to the writer that does not, and this asks `gameRatingRefusal`, so
  * the pages and the writers cannot drift.
  *

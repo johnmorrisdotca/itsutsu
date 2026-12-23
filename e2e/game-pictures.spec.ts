@@ -12,7 +12,7 @@ import { removeGames } from "./tidy";
 /**
  * A game named in a list shows its picture, and a family's icon is one size.
  *
- * John, 2026-09-14: "Looks like we aren't showing the icons for all the variant
+ * The owner, 2026-09-14: "Looks like we aren't showing the icons for all the variant
  * games in a family! Why is this when we do it in the other page. The size for
  * the Top Level Family size is better to be larger too, and should be
  * consistent between some pages. Strange how we don't see icons in the Player
@@ -26,7 +26,7 @@ import { removeGames } from "./tidy";
  */
 
 /**
- * The site's two picture sizes, as the browser draws them. John, 2026-09-15:
+ * The site's two picture sizes, as the browser draws them. The owner, 2026-09-15:
  * "from multiple icon sizes to exactly two, regular and large" — regular the
  * set-up page's board tile, large "exactly DOUBLE the regular size, for
  * symmetry". `PICTURE_PX` holds them; they are written out here so this
@@ -34,7 +34,7 @@ import { removeGames } from "./tidy";
  */
 const REGULAR_PX = 70;
 const LARGE_PX = REGULAR_PX * 2;
-/** And for a table, a ledger or a row of a list — John: "Tables keep small pictures". */
+/** And for a table, a ledger or a row of a list — the owner: "Tables keep small pictures". */
 const SMALL_PX = REGULAR_PX / 2;
 
 /** Scrolled to, because the boards load lazily, and then asked whether the browser drew it. */
@@ -102,7 +102,7 @@ test.describe("the games index", () => {
     await ready(page, "set-up-game");
 
     const tabs = page.getByTestId("set-up-family");
-    // Every family, the ones with a game two people can play first and then the puzzles (0.285.2: John wanted Numbers on this screen too).
+    // Every family, the ones with a game two people can play first and then the puzzles (0.285.2: the owner wanted Numbers on this screen too).
     const offered = [
       ...GAME_FAMILIES.filter((family) => boardGamesOf(family).length > 0),
       // Less a shelf kept off this screen (`notOnSetUp`: the Other family, 2026-09-25).

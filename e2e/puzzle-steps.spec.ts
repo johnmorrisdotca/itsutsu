@@ -8,7 +8,7 @@ import { freshPuzzleSeed, ready } from "./support";
 /**
  * A PUZZLE'S SCRUBBER, UNDER ITS BOARD.
  *
- * John, 2026-09-25: "the scrubber can probably go directly below the board…
+ * The owner, 2026-09-25: "the scrubber can probably go directly below the board…
  * full board width. controls below it. Hidden move list that can reveal when
  * opened." And the clock and Pause change places, so the button stays put.
  */
@@ -65,7 +65,7 @@ test("each entry is a step to go back to, looked at but not written on, and noth
 });
 
 /*
- * PICKED UP AGAIN, THE STEPS ARE STILL THERE. John, 2026-09-25: "the Black and
+ * PICKED UP AGAIN, THE STEPS ARE STILL THERE. The owner, 2026-09-25: "the Black and
  * White scrollbar didn't work at all even though there were moves made." It
  * was a kept puzzle: the run carried the grid and not its steps, so Continue
  * opened it with one step and nothing to scrub. Played, paused, left by the

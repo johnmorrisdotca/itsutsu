@@ -61,7 +61,7 @@ function Medallion({ x, y, width }: { x: number; y: number; width: number }) {
 /**
  * THE BACK OF EVERY CARD: the Itsutsu mark, tiled.
  *
- * John, 2026-09-29: "backs of the cards are probably styliized to have the
+ * The owner, 2026-09-29: "backs of the cards are probably styliized to have the
  * itsutsu logos in a tiled beautiful pattern." The tile is the logo's own five
  * stones — dark, light, light, light, dark — laid in rows like brickwork, each
  * row half a motif and half a stone along from the last, so the stones pack

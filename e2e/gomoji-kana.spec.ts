@@ -15,7 +15,7 @@ test.beforeAll(loadEveryWordList);
 
 /**
  * Gomoji in kana (docs/plans/other/WORD-04-kana.md): a word of kana found
- * in six guesses, coloured by John's rules — green, orange, yellow for the
+ * in six guesses, coloured by the owner's rules — green, orange, yellow for the
  * column, grey, and an arrow for the wrong size or mark — after a free first
  * word that is grey everywhere, on easy and medium. Typed on the kana keys, as
  * a phone is used, or in romaji on the desk; JMdict is credited on the page.
@@ -31,7 +31,7 @@ test.beforeAll(prepareEveryPuzzle);
 test.describe("the kana word puzzle", () => {
   test("its old front door leads to the one Gomoji, which names it among its languages and word lists", async ({ page }) => {
     await page.goto(AT);
-    // One Gomoji now: its old address is a setting of it (John, 2026-09-28: "just have 1 and allow language selection").
+    // One Gomoji now: its old address is a setting of it (the owner, 2026-09-28: "just have 1 and allow language selection").
     await expect(page).toHaveURL(/\/games\/gomoji\?language=japanese$/);
     await expect(page.getByTestId("game-front-door").getByRole("heading", { level: 1 })).toHaveText(/^Gomoji/);
     await expect(page.getByTestId("inspired-by")).toContainText("Wordle");
@@ -68,7 +68,7 @@ test.describe("the kana word puzzle", () => {
       else await expect(row.nth(at)).toHaveAttribute("data-arrow", arrow);
     }
 
-    // Each key shows the best colour its kana has had on the board, yellow included (John: "the yellow CHI should
+    // Each key shows the best colour its kana has had on the board, yellow included (the owner: "the yellow CHI should
     // also be yellow in the keyboard"), green over orange over yellow over grey.
     const rank = { hit: 4, near: 3, kin: 2, miss: 1 } as const;
     const best = new Map<string, keyof typeof rank>();
@@ -103,7 +103,7 @@ test.describe("the kana word puzzle", () => {
   });
 
   test("the clock starts at the first kana typed on the keys, not at the first guess sent", async ({ page }) => {
-    // John, on an iPhone mid-word: "clock doesn't start on iPhone with keyboard use."
+    // The owner, on an iPhone mid-word: "clock doesn't start on iPhone with keyboard use."
     await page.goto(`${PLAY}&size=4&level=easy&seed=${freshPuzzleSeed()}`);
     await ready(page, "puzzle-play");
     await expect(page.getByTestId("puzzle-pause")).toBeDisabled();
@@ -133,7 +133,7 @@ test.describe("the kana word puzzle", () => {
     test.use({ viewport: { width: 390, height: HIGH }, hasTouch: true, isMobile: true });
 
     test("the kana typed stay on the screen with the keys, and the page moves once, not per key", async ({ page }) => {
-      // John, on an iPhone at five kana: "Why don't we see the chars we type?"
+      // The owner, on an iPhone at five kana: "Why don't we see the chars we type?"
       await page.goto(`${PLAY}&size=5&level=easy&seed=${freshPuzzleSeed()}`);
       await ready(page, "puzzle-play");
       const row = page.locator('[data-testid="word-tile"][data-row="1"]');
@@ -165,7 +165,7 @@ test.describe("the kana word puzzle", () => {
     });
 
     test("小 and ゛゜ say what they will make of the last kana, and are dimmed when nothing", async ({ page }) => {
-      // John: "no way to enter ga vs Ka and po and little Tsu".
+      // The owner: "no way to enter ga vs Ka and po and little Tsu".
       await page.goto(`${PLAY}&size=4&level=medium&seed=${freshPuzzleSeed()}`);
       await ready(page, "puzzle-play");
       const small = page.getByTestId("kana-key-small");
@@ -252,11 +252,11 @@ test.describe("the kana word puzzle", () => {
     }
     await expect(page.getByTestId("word-out")).toBeVisible();
     await expect(page.getByTestId("word-was")).toHaveText(puzzle.solution);
-    // The answer is the biggest thing in that part of the screen: a card of tiles, a kana each (John, 2026-11-02).
+    // The answer is the biggest thing in that part of the screen: a card of tiles, a kana each (the owner, 2026-11-02).
     const card = page.getByTestId("word-out-card");
     await expect(card).toBeInViewport();
     expect(await page.getByTestId("word-was-word").locator("span").first().evaluate((tile) => parseFloat(getComputedStyle(tile).fontSize))).toBeGreaterThanOrEqual(24);
-    // The line says how many guesses there were (John, 2026-09-26: "Text is missing numbers").
+    // The line says how many guesses there were (the owner, 2026-09-26: "Text is missing numbers").
     await expect(card).toContainText(/Out of \d+ guesses/);
     await expect(page.getByTestId("word-score")).toHaveAttribute("data-total", String(kanaScore(puzzle.solution, wrong, KANA_ROWS, 0).total));
     // Replayed with its keyboard: all six guesses, and at the start nothing guessed yet (hard has no free word).

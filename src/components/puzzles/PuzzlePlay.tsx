@@ -115,7 +115,7 @@ export function PuzzlePlay({ drawnFor, ...drawn }: PuzzlePlayProps) {
  * own — a grid of numbers, a grid of stones, a grid of black and white — sharing the clock, the
  * handing-in and the card at the end (`solveShared.tsx`). Nothing polls,
  * nothing is timed on a server, and a stranger's solve costs the site
- * nothing at all (John: "should cost me nothing, no server calculations").
+ * nothing at all (the owner: "should cost me nothing, no server calculations").
  *
  * LOADED WITH `ssr: false` (`PuzzlePlayClient`), and that is what keeps the
  * promise: this component generates in render, and a server render of it

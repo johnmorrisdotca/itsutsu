@@ -11,7 +11,7 @@ const tidyAway = gamesMade();
 
 /**
  * "ARE YOU STILL THERE?" ON A PUZZLE AND ON A LIVE GAME, not only the practice
- * board (`idle-leave.spec.ts`). John, 2026-09-24: "All games should have
+ * board (`idle-leave.spec.ts`). The owner, 2026-09-24: "All games should have
  * that... why do we have games that don't have it????"
  *
  * Two minutes of nothing is what triggers it, so the clock is driven rather

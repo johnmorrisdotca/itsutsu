@@ -7,7 +7,7 @@ import { JA_COPY_TABLES } from "./japaneseCopyTables";
 /**
  * The review sheet, built from the dictionaries themselves.
  *
- * John does not read Japanese. That makes a page he can hand to somebody who
+ * The owner does not read Japanese. That makes a page he can hand to somebody who
  * does the difference between publishing text he has checked and publishing
  * text he has been told about — so the page has to be the text that actually
  * ships, not a copy of it somebody kept up to date. Building it from the same
@@ -77,7 +77,7 @@ export function reviewState(row: DraftedPhrase): ReviewState {
 
 /**
  * Whether a person still has something to do with this phrase: a decision only
- * John can make (an `ask` on a phrase nobody has read) or a native read the
+ * the owner can make (an `ask` on a phrase nobody has read) or a native read the
  * reviewer recommended (an `ask` on a phrase the agent passed). A person's own
  * read ends it, whatever the note says.
  */
@@ -288,7 +288,7 @@ export function japaneseReview(): string {
   lines.push(
     `## 3. Already on the site — nothing to check (${alreadyRows.length})`,
     "",
-    "These are **John's own words**, published on the English site as the kanji",
+    "These are **the owner's own words**, published on the English site as the kanji",
     'beside a heading. Nothing was translated: the kanji that sat next to "Rules"',
     "becomes the heading itself for a Japanese reader, because for that reader the",
     "English half was the redundant one. Listed for completeness, not for review.",

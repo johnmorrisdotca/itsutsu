@@ -7,7 +7,7 @@ import { gameCopyReview } from "./gameCopyReview";
 
 /**
  * The review sheet for the words of games, openings, computer players and
- * families (`docs/japanese-review-games.md`): what John hands a reader of
+ * families (`docs/japanese-review-games.md`): what the owner hands a reader of
  * Japanese, and so it has to be the text that ships. Regenerate with
  * `WRITE_JAPANESE_REVIEW=1 pnpm vitest run src/lib/i18n`, as the phrase table's
  * sheet is.

@@ -127,7 +127,7 @@ async function RulesPage({ params }: PageProps<"/games/[slug]/rules">) {
       <SiteHeader />
       {/*
         The side column stands level with the title from a laptop, as on the
-        game's own page (John, 2026-09-24: "flush next to header"), rather than
+        game's own page (the owner, 2026-09-24: "flush next to header"), rather than
         starting under it.
       */}
       <div className="flex flex-col gap-6 lg:flex-row lg:items-start">

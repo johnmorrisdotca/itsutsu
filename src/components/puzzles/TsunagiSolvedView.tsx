@@ -18,7 +18,7 @@ import type { TsunagiFill, TsunagiMarks } from "./puzzles.constants";
 
 /**
  * A LEVEL ALREADY SOLVED, OPENED AGAIN: its board as it was solved, not a
- * fresh one. John, 2026-09-26: "opening a level already completed should show
+ * fresh one. The owner, 2026-09-26: "opening a level already completed should show
  * that game, solved, not a fresh board. Only a Restart press starts it
  * again." The lines are the level's answer drawn back (`linesOfAnswer`) — a
  * level has one answer, so it is the board the player finished — with their

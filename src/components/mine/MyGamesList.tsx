@@ -199,7 +199,7 @@ export async function MyGamesList({
   /*
    * THE TAB, decided before the read, because the Completed tab IS the finished
    * list: it opens as the paged list, twenty a page with arrows, rather than
-   * five and a "Show all" (John, 2026-09-25: "Why do we show 6… and where is the
+   * five and a "Show all" (the owner, 2026-09-25: "Why do we show 6… and where is the
    * pagination?"). Counts are drawn on the tabs after the read.
    */
   const view = myGamesView(MY_GAMES_VIEWS.map((key) => ({ key, label: key })), viewAsked, showAll);
@@ -392,7 +392,7 @@ export async function MyGamesList({
           <>
             {panel("offered")}
             {/*
-              YOUR MOVE ON THE LEFT, THEIR MOVE ON THE RIGHT. John, 2026-09-25:
+              YOUR MOVE ON THE LEFT, THEIR MOVE ON THE RIGHT. The owner, 2026-09-25:
               "just do OUR MOVE on LHS, and their Move on RHS. Easier to keep
               track of… make sure we don't show too much wide data otherwise
               might mess up mobile. which will probably be top down anyway."
@@ -407,16 +407,16 @@ export async function MyGamesList({
           </>
         )
       ) : null}
-      {/* The puzzles left part way, under Going with the games (John: "not two areas"). */}
+      {/* The puzzles left part way, under Going with the games (the owner: "not two areas"). */}
       {view === "going" && runs.length + races.length > 0 ? <MyPuzzleRuns runs={runs} races={races} /> : null}
       {/* A puzzle left a moment ago may still be on its way to the list above: ask once more when it lands. */}
       {view === "going" ? <KeptRunsSettle /> : null}
       {/* The party tables on several devices, a panel of their own: a table's turn goes round several people. */}
       {view === "going" && tables !== null ? <MyTables tables={tables.going} finished={false} tags={tables.tags} /> : null}
       {view === "going" ? openSeats : null}
-      {/* The starred games first, on the first page: John, "favourite your game, it moves to the top". */}
+      {/* The starred games first, on the first page: the owner, "favourite your game, it moves to the top". */}
       {/*
-        ONE LIST OF EVERYTHING FINISHED. John, 2026-09-30: "Complete games page
+        ONE LIST OF EVERYTHING FINISHED. The owner, 2026-09-30: "Complete games page
         should list everything together. Right now it's grouped so need to go
         down low to see some stuff. We don't want things buried." Games, tables,
         games round one screen and puzzles are rows of one list, newest first

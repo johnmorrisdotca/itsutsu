@@ -3,7 +3,7 @@ import { expect, test, type Page } from "@playwright/test";
 /**
  * The turn guide, clicked through as a player would.
  *
- * John, on a Checkers board with a capture on offer: "there's no indicator that
+ * The owner, on a Checkers board with a capture on offer: "there's no indicator that
  * my leading black should jump… the others are non-selectable and even greyed
  * out/dimmer ever so slightly." And on Othello: "when there's only 1 possible
  * move, or two, we might as well highlight the moves and dim the ones that

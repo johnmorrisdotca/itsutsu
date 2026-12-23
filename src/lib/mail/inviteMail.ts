@@ -37,7 +37,7 @@ function oneLine(value: string): string {
  * known about them is who wrote to them. So it is English, which every reader of this site can be asked to read,
  * unless the INVITER reads another language (`locale`, the language they are using the site in): then the email is
  * both, English first and theirs under it, so the friend gets the words their friend would have written and the
- * ones the site can be sure of. The subject is both too, joined with a slash. This is John's to change: it is a
+ * ones the site can be sure of. The subject is both too, joined with a slash. This is the owner's to change: it is a
  * decision for review, recorded in `docs/plans/en-ja-everywhere/ENJA-12-emails.md`.
  */
 export function inviteMail(input: { to: string; inviterName: string; joinUrl: string; days: number; locale?: Locale }): OutgoingMail {

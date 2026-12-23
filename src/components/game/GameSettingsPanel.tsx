@@ -85,7 +85,7 @@ export function GameSettingsPanel({ session, actions }: GamePanelProps) {
    * third place the same fact appears — and it pays a control's height to say
    * what a clause says, while promising an interaction it will not honour.
    *
-   * John's call, made on purpose rather than slipped in under a refactor:
+   * The owner's call, made on purpose rather than slipped in under a refactor:
    * the test that pinned the old behaviour was rewritten with it.
    */
   const settled = [

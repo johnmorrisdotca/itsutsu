@@ -8,7 +8,7 @@ import { BUTTON_BASE, BUTTON_LEAD, BUTTON_TAP, PLAY_BUTTON, PLAY_SURFACE, SELECT
 /**
  * A DRAG OR A SELECT ALL NEVER PICKS UP A CONTROL OR A PLAY SURFACE AS TEXT.
  *
- * John, 2026-09-28, with Kumimoji's tray, chips, buttons and tiles painted
+ * The owner, 2026-09-28, with Kumimoji's tray, chips, buttons and tiles painted
  * blue by a drag: "Buttons and labels should usually not be selectable…
  * when these are play elements or buttons, they should not. FIX. MAJOR."
  *

@@ -32,7 +32,7 @@ const inviteSchema = z.object({
  * see who let whom in.
  *
  * ANY MEMBER, and a member who came in with an invite code is one — somebody
- * John let in can bring a friend the same way they were brought. `createdBy`
+ * the owner let in can bring a friend the same way they were brought. `createdBy`
  * says who: the address where there is one, as it always has, and `member:<id>`
  * where there is not, which reads as what it is rather than passing an id off as
  * an address.

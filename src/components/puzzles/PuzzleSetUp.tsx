@@ -147,7 +147,7 @@ export function PuzzleSetUp({
   // Jirai's way to play is in the address until a seed says it, as Suido's kind of board is.
   const jiraiWay = kind === "jirai" ? jirai.variant : undefined;
   /*
-   * WHAT IS CHOSEN IS IN THE ADDRESS, so a reload opens on it. John,
+   * WHAT IS CHOSEN IS IN THE ADDRESS, so a reload opens on it. The owner,
    * 2026-09-26: "selected Board Size is not preserved on reload" — the choice
    * lived only in this component, and a reload began again at the default.
    * The address already said what a set-up opens on (`puzzleAsked`); now each
@@ -211,7 +211,7 @@ export function PuzzleSetUp({
         THE BOARD AND ITS SIZES SIDE BY SIDE, as a game's set-up draws them
         (`GameAndBoardChooser`): the live preview at the size and level chosen,
         and, where the puzzle is drawn on the board itself, its colours under
-        it. John, 2026-09-25: "we aren't showing the Preview Board. Show the
+        it. The owner, 2026-09-25: "we aren't showing the Preview Board. Show the
         Preview Board too. And the Board colour options."
       */}
       {sized === undefined ? (
@@ -220,7 +220,7 @@ export function PuzzleSetUp({
 
       {/*
         THE PUZZLE'S OWN SETTINGS, UNDER A HEADING, BELOW THE CHOICE OF PUZZLE —
-        where a game's opponent and rules are. John, 2026-09-24: "Numbers
+        where a game's opponent and rules are. The owner, 2026-09-24: "Numbers
         introduced Difficulty which takes up space that the others didn't.
         Probably should just go with the rest of customization / settings later
         below." What each size is for goes here too: it was a paragraph under
@@ -228,7 +228,7 @@ export function PuzzleSetUp({
       */}
       {/*
         OPTIONS ON THE LEFT, THE TWO PLAY BUTTONS BIG ON THE RIGHT, from a
-        tablet up; one column on a phone, the buttons under the options. John,
+        tablet up; one column on a phone, the buttons under the options. The owner,
         2026-09-25: "we have the 3 rows of options... and 2 rows of Play
         buttons... and the RHS is empty. LHS could be options... and RHS could
         be LARGER play buttons." Then, the same day, finding the buttons
@@ -278,7 +278,7 @@ export function PuzzleSetUp({
           {levelBlurbIn(kind, level, say.locale)}
         </p>
         {/*
-          ONE WORD OR TWO: a Gomoji's Futago (`futago.ts`). John, 2026-09-26:
+          ONE WORD OR TWO: a Gomoji's Futago (`futago.ts`). The owner, 2026-09-26:
           "a Gomoji mode with two hidden words at once… Use our own name."
         */}
         {spec.wordGrid === undefined ? null : <FutagoChips kind={kind} size={size} level={level} chosen={words} onChoose={(chosen) => { setWords(chosen); if (chosen > 1) setWay("find"); }} />}
@@ -290,7 +290,7 @@ export function PuzzleSetUp({
         */}
         {spec.wordGrid === undefined ? null : <PlayWayChips kind={kind} size={size} level={level} offered={offersDodge(kind)} chosen={played} onChoose={(chosen) => { setWay(chosen); if (chosen !== "find") setWords(1); }} />}
         {/*
-          STRICT, a choice at every level. John, 2026-09-25: "have an option
+          STRICT, a choice at every level. The owner, 2026-09-25: "have an option
           strict mode for Hard where you have to play the Green items on the same
           location like you have now. right now there are no real options for the
           game." It was hard itself until then; now hard is the count of guesses.
@@ -318,7 +318,7 @@ export function PuzzleSetUp({
           </p>
         ) : null}
         {/*
-          HEAD START, easy only (`headStart.ts`). John, 2026-09-26: "add another
+          HEAD START, easy only (`headStart.ts`). The owner, 2026-09-26: "add another
           game option for easy mode… a random N chars based on word size, will
           already be eliminated for you on the keyboard." Drawn at every level so
           the screen never changes height when the level does; at medium and
@@ -329,7 +329,7 @@ export function PuzzleSetUp({
         ) : null}
         {/*
           HOW THE GRID IS DRAWN, chosen here as well as under the keyboard.
-          John, 2026-09-26: "where is the Reversi / Gomoku / Tiles options in
+          The owner, 2026-09-26: "where is the Reversi / Gomoku / Tiles options in
           our Options (it's only currently in the actual Play page)?" The same
           choice as the play page's (`useWordStyle`): it redraws the preview at
           once and is kept on the account, so the game opens the way it was set.
@@ -385,7 +385,7 @@ export function PuzzleSetUp({
         </div>
         )}
         {/*
-          HINT, chosen here or not at all. John, 2026-09-24: "when a user wants a
+          HINT, chosen here or not at all. The owner, 2026-09-24: "when a user wants a
           HINT button they can add as an option for these games... and when
           pressed, we highlight what's wrong." Off by default; the button is
           always on the puzzle, disabled with its reason when it was not chosen.
@@ -411,7 +411,7 @@ export function PuzzleSetUp({
       </SetUpSection>
 
       {/*
-        TWO BIG BUTTONS, AND NOTHING TO READ. John, 2026-09-25, at the two
+        TWO BIG BUTTONS, AND NOTHING TO READ. The owner, 2026-09-25, at the two
         buttons this had — "Solve a 10×10…" and, under a heading of its own
         with a paragraph, "Race a friend at 10×10": "Confused: are both these
         buttons just a Play button?… should be Play Alone and Play a Friend…

@@ -5,7 +5,7 @@ import { playAt, ready } from "./support";
 /**
  * NOTHING ON THE GAME PAGE MOVES WHILE THE RECORD IS STEPPED THROUGH.
  *
- * John, 2026-09-25: "Using the scrubber sucks when the content above the
+ * The owner, 2026-09-25: "Using the scrubber sucks when the content above the
  * scrubber changes height… Same with the board. We have the title above the
  * board sometimes and sometimes not… I HATE MOVING OBJECTS in the page." The
  * banner over the board is drawn at every position, and the status panel keeps

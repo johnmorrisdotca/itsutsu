@@ -11,7 +11,7 @@ import { loadEveryWordList } from "./wordLists";
 /**
  * A COUNTDOWN ON A PUZZLE: Tortoise, Fox or Rabbit, chosen on its set-up.
  *
- * John, 2026-09-26: "a TURTLE mode, RABBIT mode and some other animal in
+ * The owner, 2026-09-26: "a TURTLE mode, RABBIT mode and some other animal in
  * between... fast one being like 1 minute counter." This chooses the Rabbit by
  * pressing its chip, starts, and watches the minute run down — the clock IS the
  * subject, so the page's clock is driven (`page.clock`), and only once the page

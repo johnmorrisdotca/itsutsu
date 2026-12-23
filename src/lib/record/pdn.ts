@@ -7,7 +7,7 @@ import type { SgfSource } from "./sgf.types";
 
 /**
  * A FINISHED DRAUGHTS GAME AS A .pdn FILE — Portable Draughts Notation, what
- * SGF is for go and PGN for chess. John, 2026-09-24, reading a vint.ee
+ * SGF is for go and PGN for chess. The owner, 2026-09-24, reading a vint.ee
  * replay: "I found out how they do their moves: for your info. do we use this
  * system?" SGF has no number for the draughts family (`sgf.ts` refuses it), so
  * until now a checkers game could not be taken away at all.

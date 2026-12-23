@@ -103,7 +103,7 @@ describe("who plays from the table", () => {
     /*
      * The restraint is the point, not an oversight. Razryad's weakness is a
      * player who did not see the win; handing it the answer and having it look
-     * away is a different thing, and John has not asked for it. If this ever
+     * away is a different thing, and the owner has not asked for it. If this ever
      * goes to zero, the ladder below the top has been flattened.
      */
     const { asked, threw } = threwAway(RULE_VARIANTS.notakto, BOT_TIERS.razryad, 60);

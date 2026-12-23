@@ -4,7 +4,7 @@
  * the column is a string, and this map is what keeps it honest, as
  * `XP_EVENTS` does for the ledger.
  *
- * John, 2026-09-26: "announce when a game has its first player, or someone
+ * The owner, 2026-09-26: "announce when a game has its first player, or someone
  * beats the others and gets first place, or a hard bot gets beaten, a first
  * loss, a first win, etc... for all users. Best time, new records being broken
  * on the site. Buddies are people you know, but everyone allows you to learn

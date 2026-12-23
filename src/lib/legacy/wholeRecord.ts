@@ -11,7 +11,7 @@ import type { LegacyPlayer } from "./legacyPlayers.types";
  *
  * Games and wins add up. RATINGS DO NOT, and that is the whole of what makes
  * this honest rather than impressive. GoldToken's own averaged about 1689
- * across every game John played there, on a scale that is not this site's
+ * across every game the owner played there, on a scale that is not this site's
  * Elo and was never converted to it. Adding two such numbers, or averaging
  * them, would invent a figure that describes nothing — so the combined
  * headline carries games, the record and a win rate, and says in words why it

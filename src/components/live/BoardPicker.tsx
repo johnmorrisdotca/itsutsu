@@ -9,7 +9,7 @@ import { PickMark } from "./PickMark";
 import { PICK_BLOCKS, PICK_BLOCKS_ASIDE, PICK_BOARD_ASIDE, PICK_CARD, PICK_TILE, PICK_TILE_NAME } from "./picker.constants";
 
 /**
- * The board, as big blocks in a row. John: "for the board sizes, make it more
+ * The board, as big blocks in a row. The owner: "for the board sizes, make it more
  * visual! Big blocks lined up with the numbers."
  *
  * THE BLOCK DRAWS THE BOARD, not only its number. A 9×9 and a 19×19 in
@@ -23,7 +23,7 @@ import { PICK_BLOCKS, PICK_BLOCKS_ASIDE, PICK_BOARD_ASIDE, PICK_CARD, PICK_TILE,
  * drawn, and it carries the size as a big numeral in every block.
  *
  * The blocks sit in a row of four places — there are at most four of them —
- * because a stack of four is a list and John asked for a row.
+ * because a stack of four is a list and the owner asked for a row.
  *
  * `beside` is the one exception, and it is not a second design: from a tablet
  * up, where the preview of the board stands next to them, the same blocks go
@@ -70,7 +70,7 @@ export function BoardPicker({
    * is about to play on it and hiding it told them nothing.
    *
    * It used to be drawn with no pointer and no check mark, on the argument
-   * that a radio group of one is inert and should look it. John, with
+   * that a radio group of one is inert and should look it. The owner, with
    * Checkers' single 8×8 beside Go's checked 19×19, read that as a board
    * nobody had chosen: "if there is only one board, it should be checked...
    * like boards with > 1 game type." He is right: the chosen style and the
@@ -106,7 +106,7 @@ export function BoardPicker({
                * games' box, in a grid of four places — one board or four. A lone
                * board used to be a fixed 160px block and a board among several
                * a share of the row, so the same screen drew sizes at three
-               * widths. John, 2026-09-24: "The Board size boxes should all have
+               * widths. The owner, 2026-09-24: "The Board size boxes should all have
                * same height and even same width."
                */
               className={`${PICK_CARD} ${PICK_TILE} cursor-pointer`}
@@ -133,7 +133,7 @@ export function BoardPicker({
 
                 It was two drawings. A lone board got the big numbered mark
                 and its name; a board among several got a smaller mark, a
-                "13×13" line and its name. John saw the two side by side and
+                "13×13" line and its name. The owner saw the two side by side and
                 asked why the size sat under the icon in some places and not
                 others; the first answer put the line under every block, and
                 he came back: "Remember I don't want the 9x9 size under every
@@ -149,7 +149,7 @@ export function BoardPicker({
 
                 The regular picture size, so every block is the same height by
                 construction and the Start button does not move from one game
-                to the next. This block's 70px is the size John chose for every
+                to the next. This block's 70px is the size the owner chose for every
                 picture on the site.
               */}
               <BoardSizeMark side={size} size="regular" words="none" numeral={numerals?.[size]} />
@@ -169,7 +169,7 @@ export function BoardPicker({
               {/*
                 THE CHECK, ALONE OR AMONG SEVERAL. It used to be dropped from a
                 lone block, on the argument that a tick on the only thing in
-                the row marks it out from nothing — and John, with Checkers'
+                the row marks it out from nothing — and the owner, with Checkers'
                 one 8×8 beside Go's checked 19×19, read exactly that: a sole
                 board that looked unchosen. "if there is only one board, it
                 should be checked... like boards with > 1 game type." A sole

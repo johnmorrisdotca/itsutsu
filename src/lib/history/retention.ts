@@ -53,7 +53,7 @@ export function staysInMyList(since: string, keepDays: number, now: Date): boole
  * ever sat in, replayed the ones that could not answer for themselves, sorted
  * the lot, and then threw away everything outside the window — on `/play`, on
  * every `/api/games/mine` the badge asks for, and on every advance to the next
- * game. One member on a development database holds 559 of them and John's own
+ * game. One member on a development database holds 559 of them and the owner's own
  * account will hold 559 eventually; work that grows with how much somebody has
  * played, on a page they open every day, is the cost this site rules out.
  *
@@ -125,7 +125,7 @@ export function staysInMyList(since: string, keepDays: number, now: Date): boole
  *
  * At `keepDays === 0` there is no bound to put in, so a member keeping
  * everything still read every finished game they had ever played — the default,
- * and John's own setting. That is fixed one layer along rather than here: the
+ * and the owner's own setting. That is fixed one layer along rather than here: the
  * queue's read is now TWO reads and the finished group takes one page (see
  * `myFinished.ts`). This function is unchanged by it and is asked exactly the
  * same question; at `keepDays === 0` it still answers null, and the PAGE is

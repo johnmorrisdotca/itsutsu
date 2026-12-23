@@ -205,7 +205,7 @@ export function Toggle({
  * Nineteen panels across the site use this, which is why it is the single
  * most valuable place on the site to know the reader's language: a Japanese
  * reader gets nineteen headings in Japanese from one change, and every one of
- * them is a word John already wrote. The kanji beside the English *is* the
+ * them is a word the owner already wrote. The kanji beside the English *is* the
  * Japanese, so there is no translation here and nothing to review.
  *
  * English is untouched, deliberately: the kanji stays beside it, because the

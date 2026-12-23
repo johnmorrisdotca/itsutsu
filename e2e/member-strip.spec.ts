@@ -6,7 +6,7 @@ import { ready } from "./support";
 /**
  * THE LINE UNDER THE MASTHEAD: a member's own figures, each a link.
  *
- * John, 2026-09-24: "put a row of small data that can be used to quick link to
+ * The owner, 2026-09-24: "put a row of small data that can be used to quick link to
  * games, etc. and all the items should be links to other places." Every case
  * follows a link as a reader would, and the record's numbers are checked to
  * lead to exactly the rated games they count: that member, rated, that
@@ -47,7 +47,7 @@ test.describe("the member's line under the masthead", () => {
   });
 
   test("sits the same distance under the header on every page, and not under the home page's hero", async ({ page }) => {
-    // John, 2026-09-24: "some pages there is more space between the bar and the subheader", and none on the home page.
+    // The owner, 2026-09-24: "some pages there is more space between the bar and the subheader", and none on the home page.
     const gaps: Record<string, number> = {};
     for (const path of ["/games", "/players", "/about", "/play", "/xp"]) {
       await page.goto(path);

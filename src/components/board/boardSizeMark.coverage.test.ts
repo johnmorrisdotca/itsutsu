@@ -9,7 +9,7 @@ import { ALL_BOARD_SIZES, BOARD_SIZE_DISPLAY } from "@/lib/gomoku/gomoku.constan
 /**
  * EVERY BOARD BLOCK IS THE BIG NUMBER, AND NO SIZE LINE UNDER IT.
  *
- * John first asked "why do we show the size below icons in some places and
+ * The owner first asked "why do we show the size below icons in some places and
  * not others????" — Checkers' lone block was a big numbered board and its
  * name, Domino Five's blocks were a smaller board, "13×13" and a name. The
  * first answer put the "13×13" line under every block. He came back:
@@ -32,7 +32,7 @@ import { ALL_BOARD_SIZES, BOARD_SIZE_DISPLAY } from "@/lib/gomoku/gomoku.constan
  * - the last page before a game — the doorstep, at /games/<game>/begin, for
  *   every game and every way in — draws the chosen board the same way, at the
  *   large size, exactly twice the block's: the mark, then the name, no size
- *   line. John: "Checkers page, and
+ *   line. The owner: "Checkers page, and
  *   all pages like it, should use the Board Icon... since this is the last
  *   page before the game... perhaps we use new larger icons?" It is held to
  *   the rule here rather than excused from it;
@@ -41,7 +41,7 @@ import { ALL_BOARD_SIZES, BOARD_SIZE_DISPLAY } from "@/lib/gomoku/gomoku.constan
 
 /**
  * Files that draw a board-size mark AND print the size in text beside it,
- * each with its reason. Empty today, and John has said what he wants instead;
+ * each with its reason. Empty today, and the owner has said what he wants instead;
  * a line belongs here only for a place where the picture cannot carry the
  * number, and then that caller passes `words="beside"` so the size is still
  * heard once.
@@ -198,7 +198,7 @@ describe("every board has a name to print under its number", () => {
  * Everything above held the callers of `BoardSizeMark` to the rule, and so
  * could not see a size drawn by something else. The puzzles (0.285.0) shipped
  * one: a `PuzzleSizeMark` of their own, a hand-drawn grid with "4×4" printed
- * under it. John, 2026-09-24: "Why does those size boards look different than
+ * under it. The owner, 2026-09-24: "Why does those size boards look different than
  * every other single size board we have ever created." So the rule is held on
  * the drawing as well: `BoardSizeMark` is the one component whose name ends in
  * SizeMark and the one that marks itself a size picture, and a set of size

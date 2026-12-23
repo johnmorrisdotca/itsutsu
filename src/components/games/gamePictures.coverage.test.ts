@@ -12,7 +12,7 @@ import { code, insideControl, namesPrinted } from "./sourceScan";
 /**
  * A game named in a list shows its picture, and every picture is one of three sizes.
  *
- * John, 2026-09-14, on /games and a player's page: "Looks like we aren't showing
+ * The owner, 2026-09-14, on /games and a player's page: "Looks like we aren't showing
  * the icons for all the variant games in a family! Why is this when we do it in
  * the other page. The size for the Top Level Family size is better to be larger
  * too, and should be consistent between some pages. Strange how we don't see
@@ -34,7 +34,7 @@ import { code, insideControl, namesPrinted } from "./sourceScan";
  *  - any picture — a game's, a family's, a board's, an opening's, an
  *    opponent's stone, a rated tile's icon — is drawn at a size that is not
  *    "small", "regular" or "large", or small stops being exactly half of
- *    regular, or large exactly twice it. John, 2026-09-15: from multiple icon
+ *    regular, or large exactly twice it. The owner, 2026-09-15: from multiple icon
  *    sizes to exactly two, the large one "exactly DOUBLE the regular size, for
  *    symmetry" — and then "Tables keep small pictures";
  *  - a surface draws a picture at a size other than the one its file is
@@ -251,7 +251,7 @@ function sourcesUnder(dir: string): { path: string; source: string }[] {
 /**
  * WHICH SIZE EACH SURFACE DRAWS, by file and by the component drawn in it.
  *
- * John, 2026-09-15, of tables whose rows had grown to hold a regular picture:
+ * The owner, 2026-09-15, of tables whose rows had grown to hold a regular picture:
  * "Tables keep small pictures". So:
  *
  *  - SMALL for a table, a ledger or a row in a list — a picture beside text in
@@ -407,7 +407,7 @@ describe("three picture sizes: small at half of regular, and large at twice it",
 
   it("keeps the three in one place, small and large written from regular", () => {
     expect(Object.keys(PICTURE_PX).sort()).toEqual(["large", "regular", "small"]);
-    expect(PICTURE_PX.regular, "the set-up page's board tile, the size John chose").toBe(70);
+    expect(PICTURE_PX.regular, "the set-up page's board tile, the size the owner chose").toBe(70);
     expect(PICTURE_PX.small, "exactly half, for a table or a row").toBe(PICTURE_PX.regular / 2);
     expect(PICTURE_PX.large, "exactly double, for symmetry").toBe(PICTURE_PX.regular * 2);
     const constants = code(readFileSync("src/components/games/games.constants.ts", "utf8"));

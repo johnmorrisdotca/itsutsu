@@ -19,7 +19,7 @@ const EDGE = { black: "#22231f", white: "#fffef9" } as const;
 /**
  * HEX'S BORDER, AS A RING OF TILES ROUND THE RHOMBUS.
  *
- * John, 2026-09-22: "I have a better idea than drawing those lines. You would
+ * The owner, 2026-09-22: "I have a better idea than drawing those lines. You would
  * actually just fill out an entire row of hexagons, dark or light and that
  * would simulate the same thing and actually eliminate those issues." The
  * bands were rectangles along the rhombus's edges, painted over the tiles,
@@ -30,7 +30,7 @@ const EDGE = { black: "#22231f", white: "#fffef9" } as const;
  *
  * NO CORNER TILES. A real board splits each corner between the two colours,
  * because its two edges have to meet somewhere — but nothing here is in play
- * on the border at all, and John, looking at the four split tiles: "They are
+ * on the border at all, and the owner, looking at the four split tiles: "They are
  * never in play... those are really not needed." The rows are the board's
  * width, the columns its height, and the corners stay faint ground.
  */
@@ -82,7 +82,7 @@ function RhombusBorder({ size }: { size: number }) {
  * cell on every hexagon board came out a regular hexagon put through a further
  * skew of about five degrees: vertices at 31°, 95° and 151° rather than 30°,
  * 90° and 150°, and three different edge lengths where a hexagon has one.
- * John, 2026-09-22: "HEXAGONS are slightly tilted in all our hex using
+ * The owner, 2026-09-22: "HEXAGONS are slightly tilted in all our hex using
  * boards!" It shipped because nothing had ever looked at the SHAPE —
  * `hexagonFit.test.ts` checks where the lattice sits in its frame and how much
  * of it fills the wood, both of which were right. `latticeCells.test.ts` now
@@ -160,7 +160,7 @@ export function BoardLines({
   if (lattice !== null) {
     const { shape, board, transform } = lattice;
     /*
-     * ONE DRAWING FOR ALL THREE LATTICE BOARDS, since 2026-09-22. John, with
+     * ONE DRAWING FOR ALL THREE LATTICE BOARDS, since 2026-09-22. The owner, with
      * the three side by side: "All three boards have ideally the same shape or
      * movements yet they all look kind of different… can the rhombus look
      * slightly different to look more like the centre image?" The centre
@@ -200,7 +200,7 @@ export function BoardLines({
            * The star's two camps, tinted on the tile. It used to be a square
            * painted over the cell by `Intersection`, which on a hexagon spills
            * onto the six neighbours: pale parallelograms lying across the
-           * tiles, which John rightly called a painting issue.
+           * tiles, which the owner rightly called a painting issue.
            */
           const camp = shape === "star" ? starCampOf(HEXAGRAM_RADIUS, point) : null;
           const points = hexagonPoints(point.col + 0.5, point.row + 0.5);

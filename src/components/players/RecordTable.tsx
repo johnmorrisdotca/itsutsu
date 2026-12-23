@@ -35,7 +35,7 @@ import { TABLE_SCROLL } from "@/components/ui/ui.constants";
  * for itself was everything AROUND them: five pages put the same five facts in
  * four column orders, spelled the counts two ways — `W L D` on three of them
  * and `Won · Lost · Drawn` on a fourth — and one of them was not a table at
- * all but a list of cards. John, who owns the site:
+ * all but a list of cards. The owner, who owns the site:
  *
  *   "Stats tables have to look the same… the Players page has another table…
  *    they have to render stats the same. needs to be consistent. Make sure we
@@ -81,7 +81,7 @@ import { TABLE_SCROLL } from "@/components/ui/ui.constants";
  *   ordering that is the same sentence on every page — and it is what settles
  *   the disagreement, since the ladder had rating second and the members list
  *   had it seventh.
- * - **XP DIRECTLY AFTER RATING**, because John put it there — "display
+ * - **XP DIRECTLY AFTER RATING**, because the owner put it there — "display
  *   directly after the Played column... never mind after the Rating column for
  *   now" — and because it is the site's other conclusion. Everything to the
  *   left of the rating is what happened at the board and the rating is what the
@@ -104,7 +104,7 @@ import { TABLE_SCROLL } from "@/components/ui/ui.constants";
  * THE LEVEL IS A MARK IN THE SUBJECT CELL; THE XP TOTAL IS A COLUMN
  * ─────────────────────────────────────────────────────────────────────────
  *
- * John asked for both by name — *"I love our leaderboard that have your win loss
+ * The owner asked for both by name — *"I love our leaderboard that have your win loss
  * tie record should also show your experience points and site level"* — and they
  * are drawn in two different places, which is the decision this section is here
  * to argue rather than an inconsistency.
@@ -122,7 +122,7 @@ import { TABLE_SCROLL } from "@/components/ui/ui.constants";
  * read down the page, ordered by, and indexed for it (`Member_xp_idx`, pressed
  * through `SortableHead` like every other sortable heading here). A total hidden
  * inside the subject cell could not be sorted by at all, which is the half of
- * John's sentence that a badge alone does not answer — he called this a
+ * the owner's sentence that a badge alone does not answer — he called this a
  * leaderboard, and a leaderboard is a thing you order.
  *
  * ─────────────────────────────────────────────────────────────────────────
@@ -131,7 +131,7 @@ import { TABLE_SCROLL } from "@/components/ui/ui.constants";
  *
  * The members list fits `/players` EXACTLY — 1,118 pixels of table in 1,118 of
  * box at both 1280 and 1216 — and an over-subscribed table cuts "Challenge" off
- * the right-hand end, which is the fault 0.164.2 fixed and the one John had
+ * the right-hand end, which is the fault 0.164.2 fixed and the one the owner had
  * already complained about. So the column was measured before it was added,
  * rather than after.
  *
@@ -197,7 +197,7 @@ import { TABLE_SCROLL } from "@/components/ui/ui.constants";
  *   breakdown, and a per-site total — since nobody is on the row to have
  *   earned anything. On by default everywhere else, and
  *   `xpColumn.coverage.test.ts` holds every `xp: false` to a written reason:
- *   this column was added to one table and not the rest, and John asked why.
+ *   this column was added to one table and not the rest, and the owner asked why.
  *
  * ─────────────────────────────────────────────────────────────────────────
  * EVERY ROW IS THE SAME HEIGHT, AND IT TAKES BOTH OF THESE
@@ -255,7 +255,7 @@ import { TABLE_SCROLL } from "@/components/ui/ui.constants";
  *    seventh heading is not a column and neither is a sort.
  *
  *    AND BACK TO THE ONE WIDTH, 2026-09-24. Every page is `PAGE_WIDTH` now
- *    (John: "I want consistency"), so /players is not wide any more and the box
+ *    (the owner: "I want consistency"), so /players is not wide any more and the box
  *    is 990 at 1440. The table was made to fit it rather than the page to fit
  *    the table: Joined is a date only, the avatar left the name (no other tab
  *    drew one), New is a mark beside the name, a program's badge is BOT, and
@@ -313,7 +313,7 @@ export function RecordTable({
   /**
    * What no rows MEANS here, under the headings.
    *
-   * AN EMPTY TABLE IS DATA, and this is the half that gets got wrong. John:
+   * AN EMPTY TABLE IS DATA, and this is the half that gets got wrong. The owner:
    * "empty tables are fine! show the table. Show nothing has been played
    * yet… and that's a change to have a link saying - be the first to play!"
    * So the headings are always drawn and this fills one row beneath them —

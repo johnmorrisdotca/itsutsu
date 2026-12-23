@@ -32,7 +32,7 @@ describe("how the catalogue is laid out is a filter, not an address", () => {
   });
 
   it("a view this page does not have is not found, and the old ?view= query is ignored", () => {
-    // Tabs are paths now (John, 2026-09-26: "No backwards compatibility needed").
+    // Tabs are paths now (the owner, 2026-09-26: "No backwards compatibility needed").
     expect(readCatalogueView("gallery")).toBeNull();
     expect(readCatalogueView(CATALOGUE_VIEW_DEFAULT)).toBeNull();
     expect(readCatalogueView(undefined)).toBe(CATALOGUE_VIEW_DEFAULT);

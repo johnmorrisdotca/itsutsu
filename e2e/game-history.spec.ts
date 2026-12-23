@@ -5,7 +5,7 @@ import { KEPT_OUTBOX_KEY } from "../src/lib/party/kept/keptOutbox";
 import { ready } from "./support";
 
 /**
- * EVERY GAME IN THE HISTORY, THE ONES PLAYED ON ONE SCREEN INCLUDED. John,
+ * EVERY GAME IN THE HISTORY, THE ONES PLAYED ON ONE SCREEN INCLUDED. The owner,
  * 2026-09-30: card games "don't seem to show up in my history with the other
  * games like Othello", "Should contain all games ever… Even those that aren't
  * completed or just passed around", "we should be allowed to view, resume",

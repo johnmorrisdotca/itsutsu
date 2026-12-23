@@ -9,7 +9,7 @@ import type { MyGame } from "./myGames.types";
 import { QUEUE_SELECT } from "./myGamesRows";
 
 /**
- * A MEMBER'S STARRED GAMES. John, 2026-09-25: "ability to favourite your game,
+ * A MEMBER'S STARRED GAMES. The owner, 2026-09-25: "ability to favourite your game,
  * it moves to the top".
  *
  * A star is on a finished game the member sat in, and the Completed tab lists

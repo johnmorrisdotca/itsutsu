@@ -10,7 +10,7 @@ const tidyAway = gamesMade();
 /**
  * GIVING THE OTHER PLAYER A START, BEFORE THE GAME EXISTS.
  *
- * John, in the same breath as asking for this screen in front of every way into
+ * The owner, in the same breath as asking for this screen in front of every way into
  * a game: "Or you're playing someone who's not very strong — you want to, in the
  * settings page, give yourself a handicap to help them out."
  *
@@ -77,7 +77,7 @@ test.describe("a handicap is chosen where the rest of the rules are", () => {
     await expect(chosenOpponent(page)).toHaveAttribute("data-opponent", `m:${theirId}`);
 
     // The stronger player takes on the rules of a harder game. Black is the
-    // challenger's own seat, which is the case John described.
+    // challenger's own seat, which is the case the owner described.
     await page.getByTestId("set-up-handicap-stone").selectOption("black");
     await page
       .getByRole("checkbox", { name: /No double three/i })

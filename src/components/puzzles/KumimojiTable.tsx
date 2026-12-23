@@ -34,7 +34,7 @@ export function tableTheme(appearance: Appearance): BoardThemeTokens {
 }
 
 /**
- * WHICH BOARD THE TABLE IS. John, 2026-09-26: the table was "a Gomoku board of
+ * WHICH BOARD THE TABLE IS. The owner, 2026-09-26: the table was "a Gomoku board of
  * dots"; he wants "the Reversi board (squares) as the default, with Gomoku a
  * choice, as Gomoji offers board styles". So it reads the same choice Gomoji's
  * grid does (`useWordStyle`, kept on the account): Gomoku rules lines through
@@ -70,7 +70,7 @@ function padStep(tile: number, width: number, height: number): number {
 const PICTURE_LEAST = 6;
 
 /**
- * THE TABLE A KUMIMOJI IS BUILT ON: no board, no edge, no coordinates. John,
+ * THE TABLE A KUMIMOJI IS BUILT ON: no board, no edge, no coordinates. The owner,
  * 2026-09-26: "there is no board in the real world game." What is drawn is the
  * tiles' own extent and two empty squares all round (`tableArea`), on the
  * player's board colour, and it fits itself to the screen as the grid grows
@@ -395,7 +395,7 @@ export function KumimojiTable({
       )}
       {readOnly ? null : (
         /*
-         * FIT AND THE PAD (`ViewPad`, shared with Tsunagi's big boards). John,
+         * FIT AND THE PAD (`ViewPad`, shared with Tsunagi's big boards). The owner,
          * 2026-09-26: "the mouse wheel zooms the table nicely, but there are no
          * controls on the page". A press is a gesture like any other, so the
          * view is the player's own until Fit.

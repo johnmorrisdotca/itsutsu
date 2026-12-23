@@ -28,7 +28,7 @@ test.describe("hex", () => {
 
   /*
    * A RHOMBUS OF HEXAGON CELLS, since 2026-09-22 — and that reverses a
-   * decision of John's, which is why it is written here. The board was a
+   * decision of the owner's, which is why it is written here. The board was a
    * triangular lattice of lines with the stones on the crossings, from a
    * wooden board he photographed: "lines, not honeycomb cells". Then, with
    * the three lattice boards side by side, he asked why boards with the same
@@ -62,7 +62,7 @@ test.describe("hex", () => {
       /*
        * And the border is a ring of tiles: eleven black across the top and
        * bottom, eleven white down each side, no corners — with the letters in
-       * the top row and the numbers in the left column, where John asked for
+       * the top row and the numbers in the left column, where the owner asked for
        * them, and no strips outside the board saying them again.
        */
       await expect(page.locator('svg[data-lattice="rhombus"] [data-edge="black"]')).toHaveCount(22);

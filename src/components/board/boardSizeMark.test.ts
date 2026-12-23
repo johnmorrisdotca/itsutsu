@@ -24,7 +24,7 @@ import { boardSizeMarkVoice, boardSizeNumeralPx } from "./boardSizeVoice";
  * attributes on the element, and the text inside it.
  *
  * THE NUMBER IS THE POINT OF THIS FILE. The mark had two forms, plain and
- * numbered, and the picker drew one of each — which is what John saw: "I
+ * numbered, and the picker drew one of each — which is what the owner saw: "I
  * thought I already asked for the 9x9, 15x15 etc board images to also have a
  * set with the Number directly centered in the board… I see it's done for some
  * options but not consistently for all." So the tests below are over EVERY
@@ -136,7 +136,7 @@ describe("boardSizeNumeralPx", () => {
 /**
  * ONE DRAWING OF THE BOARD-SIZE MARK, EVERYWHERE.
  *
- * The inconsistency John reported was not a component drawing the wrong thing;
+ * The inconsistency the owner reported was not a component drawing the wrong thing;
  * it was two ways of drawing the same thing and a caller picking between them.
  * Deleting the second form fixes today's picker, and this is what keeps a
  * third from arriving: a file that draws a little board of its own out of the

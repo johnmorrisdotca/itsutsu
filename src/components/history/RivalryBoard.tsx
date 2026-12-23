@@ -16,7 +16,7 @@ import { SECTION_TITLE } from "@/components/ui/ui.constants";
 /**
  * THE VERSUS SCREEN.
  *
- * John: "a big score to show this too. Above the List History of games. make
+ * The owner: "a big score to show this too. Above the List History of games. make
  * the site look more gaming oriented." So this is a scoreboard and not a table
  * row: two corners in the two colours the site already owns — moss for the
  * reader's side, shu for the other — meeting on a slant, a VS badge between two

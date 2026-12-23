@@ -7,7 +7,7 @@ import { gameKeyFor, slugFor } from "@/lib/gomoku/slugs";
 import { viewHref } from "./myGamesViews";
 
 /**
- * THE COMPLETED TAB NARROWED TO ONE GAME OR ONE FAMILY. John, 2026-09-30,
+ * THE COMPLETED TAB NARROWED TO ONE GAME OR ONE FAMILY. The owner, 2026-09-30,
  * right after asking for one list: "Allow filters. For the game type /
  * family". The list stays one list; these narrow it, and the choice is in
  * the address (`?family=<key>`, `?game=<slug>`) so it can be linked, reloaded

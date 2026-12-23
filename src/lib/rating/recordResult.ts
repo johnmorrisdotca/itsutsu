@@ -160,7 +160,7 @@ export async function recordResult(
   pool: RatingPool,
   /**
    * The game, so the change each seat's rating at it made is kept on its row
-   * (`Game.blackRatingChange`), in the same transaction as the ratings. John,
+   * (`Game.blackRatingChange`), in the same transaction as the ratings. The owner,
    * 2026-09-25: completed games should show "the scoring… that 1600 thingy
    * like +10, -10". Null leaves the row alone, for a caller with no game.
    */

@@ -20,7 +20,7 @@ import { GameTrail } from "@/components/games/GameTrail";
  * from all of them — a form with the rules in it. Without this, a rematch, a
  * fork, a challenge and a fresh game are indistinguishable until you read the
  * fields and work out what they add up to, which is the opposite of the
- * confirmation John asked for.
+ * confirmation the owner asked for.
  *
  * Shared by both setup pages rather than written twice, because they are one
  * screen with one difference — whether the game is still a choice — and a

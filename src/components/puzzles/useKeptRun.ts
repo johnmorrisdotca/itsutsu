@@ -25,11 +25,11 @@ export function whenKeptRunLands(): Promise<void> | null {
 /**
  * KEEPING AN UNFINISHED PUZZLE, from the page it is being solved on.
  *
- * John, 2026-09-24: "I started Numbers game, paused it, then clicked away...
+ * The owner, 2026-09-24: "I started Numbers game, paused it, then clicked away...
  * why is it not showing up in my current games list?" A run is sent to
  * `/api/puzzles/runs` when it is paused, and when its page is left by any of
  * the three ways a page is left: the tab hidden or closed (`visibilitychange`,
- * `pagehide`) and a link followed inside the site — the one John took —
+ * `pagehide`) and a link followed inside the site — the one the owner took —
  * which is caught as the link is pressed, and again as the page unmounts. Never on a timer and never while it is
  * being solved, and the same state twice is sent once.
  *

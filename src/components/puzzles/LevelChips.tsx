@@ -22,7 +22,7 @@ export type LevelChipsCopy = {
 /**
  * ONE ROW UNDER A LEVEL, FOR ANY GAME THAT HAS FIXED LEVELS: how hard it
  * measured, where it sits in its block's lesson, and a chip for each twist it
- * has. John, 2026-09-26, of Tsunagi: "at the bottom of every map, show the
+ * has. The owner, 2026-09-26, of Tsunagi: "at the bottom of every map, show the
  * obstacles or difficulty level in one row… so the user can see that the level
  * they are on has certain challenges." Drawn like the settings chips beside it,
  * but read-only: the difficulty as five marks, "New: Walls" at a 15th level

@@ -52,7 +52,7 @@ export type NewsGame = {
  *
  * Not a game against yourself at one screen — that is how a new game gets
  * tried out before anybody else has seen it, and "played for the first time"
- * would then be a sentence about John testing his own work. Not two programs
+ * would then be a sentence about the owner testing his own work. Not two programs
  * either: a ladder-filling batch is not anybody playing. `siteNewsWrite.ts`
  * asks the database the same question about every earlier game, so the first
  * game that passes this is the one announced, and a practice game before it
@@ -84,7 +84,7 @@ export type NewsSide = {
  *
  * People only. A program's first win was years of bot series ago and is
  * nobody's news. And never a game against yourself, which is practice: the
- * tally counts it (John has played himself), so a first win made that way is
+ * tally counts it (the owner has played himself), so a first win made that way is
  * simply not told, rather than told as though somebody had been beaten.
  */
 export function firstResultNews(game: NewsGame, side: NewsSide): SiteNewsRow | null {

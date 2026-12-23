@@ -1,6 +1,6 @@
 # Every word in English and Japanese, before any third language
 
-John, 2026-10-06: "we should make sure all apps are EN/JP support and then add
+The owner, 2026-10-06: "we should make sure all apps are EN/JP support and then add
 the next ones once we're ready for it." Then: "focus only in Itsutsu and
 Umakuma for now. the others can go later, if you correctly document the
 process or work needed."
@@ -17,14 +17,14 @@ LANG-00 is the add-language skill here (ENJA-15) plus the picker work.
 
 ## How Japanese is verified
 
-John does not read Japanese, and both sites publish Japanese under his name.
+The owner does not read Japanese, and both sites publish Japanese under his name.
 Until now the rule was "an entry leaves the drafted file only when a Japanese
 reader has read it". No reader was found, so nothing left it: 179 drafted
 phrases on Itsutsu and 4,886 on UmaKuma, all unread.
 
-John, 2026-10-06: "you have a japanese expert language agent that handles the
+The owner, 2026-10-06: "you have a japanese expert language agent that handles the
 verificatio for me." That agent is `japanese-reviewer`
-(`~/.claude/agents/japanese-reviewer.md` on John's Mac). It checks the following for every string:
+(`~/.claude/agents/japanese-reviewer.md` on the owner's Mac). It checks the following for every string:
 
 - grammar and natural phrasing
 - the right level of politeness for a button compared with a sentence
@@ -35,7 +35,7 @@ verificatio for me." That agent is `japanese-reviewer`
 - what each kanji name actually means
 
 It reports in English, with a literal back-translation, a verdict and a proposed
-wording for each string, so John can see what would ship.
+wording for each string, so the owner can see what would ship.
 
 What changes in the code:
 
@@ -57,7 +57,7 @@ What changes in the code:
 | | Today |
 |---|---|
 | Mechanism | `PHRASES` in `src/lib/i18n/i18n.constants.ts`, a `Speaker` (`say`, `pair`, `pairName`), `useSpeaker()` on the client |
-| Phrases | **193**: 14 of John's own words (`ja.site.constants.ts`), 179 machine-drafted (`ja.drafted.constants.ts`, each with `back`) |
+| Phrases | **193**: 14 of the owner's own words (`ja.site.constants.ts`), 179 machine-drafted (`ja.drafted.constants.ts`, each with `back`) |
 | Locales | en and ja offered; es, zh and de declared with no dictionary |
 | Chosen by | just-chosen cookie, then the account, then the `lang` cookie, then `Accept-Language`, then en. The address never changes |
 | Gates | every phrase answered, placeholders kept, every key rendered somewhere, the Japanese halves kept apart, the review sheet current, the plain-English glossary |
@@ -164,7 +164,7 @@ UmaKuma, so none of it is theory.
 
 ## Other apps, later
 
-Not started, by John's word. Each row says where the app stands and what its
+Not started, by the owner's word. Each row says where the app stands and what its
 first ticket would be. A survey that is older than a month should be re-read
 before starting.
 
@@ -176,7 +176,7 @@ before starting.
 | Onibako | Vite dashboard, no mechanism, about 265 inline items, English email alerts | Small to medium | Only if wanted: it is a one-operator tool |
 | Sumilabu dashboard | 7 components, no mechanism; `en-US` formatting in `ics.ts`, `board/rules.ts`, `reports/image.ts` | Small | Low value (operator tool). Make its formatting locale-neutral at most |
 | rest-in-pieces | 2-component playground | Small | Optional |
-| Yukikuma | Expo prototype, superseded by UmaKuma | None | Deleted from the Mac on 2026-10-06 (John: "not used. it's the old Umakuma"); its history stays at github.com/spxis/yukikuma. No ticket |
+| Yukikuma | Expo prototype, superseded by UmaKuma | None | Deleted from the Mac on 2026-10-06 (the owner: "not used. it's the old Umakuma"); its history stays at github.com/spxis/yukikuma. No ticket |
 | address-plus, toudai, ayatori | A library, a script and machine set-up: no UI | None | No ticket |
 
 ### The packages (`@johnmorrisdotca/…`)

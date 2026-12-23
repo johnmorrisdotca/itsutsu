@@ -5,7 +5,7 @@ import { chooseGame, openChoice, openMoreSettings, openSetUpPage } from "./suppo
 /**
  * ONE CHOICE IS STILL CHOSEN.
  *
- * John, with screenshots of the set-up screen: "BUG: Checkers, if there is
+ * The owner, with screenshots of the set-up screen: "BUG: Checkers, if there is
  * only one board, it should be checked... like boards with > 1 game type."
  * Checkers' single 8×8 block had no check mark beside Go's checked 19×19, and
  * the same shape had just shipped for a sole opening: Reversi's one opening
@@ -33,7 +33,7 @@ function sizeTiles(page: Page): Locator {
 
 /**
  * A board tile is the big number and the board's name, and no size line —
- * the sole one as much as one among several. John: "Remember I don't want the
+ * the sole one as much as one among several. The owner: "Remember I don't want the
  * 9x9 size under every board... i want consistency. Like checkers, just the
  * big number now. easier to read"
  */

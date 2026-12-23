@@ -21,7 +21,7 @@ const tidyAway = gamesMade();
 /**
  * THE SET-UP SCREEN SHOWS WHO YOU PLAY AND EVERY RULE, AND ITS BUTTON CONTINUES.
  *
- * John, on Halma: "BUG! Why can't I choose someone in this Halma page? We're not
+ * The owner, on Halma: "BUG! Why can't I choose someone in this Halma page? We're not
  * given a chance to say ANYONE … Or say from Buddies list, or a Bot, a random Bot
  * or whatever other options the site has. … where are the options to change
  * other settings? … it's not Start the Game... button should be 'Continue'".
@@ -139,7 +139,7 @@ test.describe("who you play and every rule are on the set-up screen", () => {
        * the whole game settled here.
        *
        * WHAT "IN PLAIN SIGHT" MEANS HAS CHANGED, AND IT IS STILL A CHECK.
-       * Every group used to be open, and John, 2026-09-21: "ideally, one
+       * Every group used to be open, and the owner, 2026-09-21: "ideally, one
        * viewport/screen should be all the info, when collapsed. i dont like
        * the user scrolling to the bottom a lot to have to click next or play."
        * So a group that already has an answer arrives shut with the ANSWER ON

@@ -79,7 +79,7 @@ export const BOARD_THEMES = {
 } as const satisfies Record<string, BoardThemeTokens>;
 
 /**
- * THE FELT A REVERSI BOARD IS COVERED IN. John, 2026-09-25: "All Reversi
+ * THE FELT A REVERSI BOARD IS COVERED IN. The owner, 2026-09-25: "All Reversi
  * boards: Introduce a beautiful colour patch row, where you can choose from all
  * the known variant colours of green, blue, red". A Reversi board is not wood:
  * it is a flat of cloth ruled in black, green on the classic set and the
@@ -177,7 +177,7 @@ export const STONE_SETS = {
 } as const satisfies Record<string, StoneSetTokens>;
 
 /**
- * The three views, in John's words. The traditional view draws each game the
+ * The three views, in the owner's words. The traditional view draws each game the
  * way that game is drawn — the default, and what an account that never chose
  * gets. The Itsutsu view puts every game on the crossings of a go board, the
  * house style; the squares view is its mirror. `auto` is the stored key for
@@ -201,7 +201,7 @@ export const DEFAULT_APPEARANCE: Appearance = {
  * The size every board's coordinates are drawn at, and the ceiling the lattice
  * boards cap it with.
  *
- * 0.65rem is the size the square boards' strips have always used, and John
+ * 0.65rem is the size the square boards' strips have always used, and the owner
  * asked for the lattice boards to match it so the labels stay subtle. The
  * ceiling is for the one board where that size does not fit: Hex at 19 puts
  * its rows 8.8px apart on a phone-sized board, and a 0.65rem label is 10.4px
@@ -227,7 +227,7 @@ export const STAR_RADIUS = 0.11;
  *
  * Drawn as a lattice of LINES with the stones on the crossings, the way a
  * wooden Hex board is ruled and a go board is: three families of parallel
- * lines at 0°, 60° and 120°. Not honeycomb cells — John's decision when the
+ * lines at 0°, 60° and 120°. Not honeycomb cells — the owner's decision when the
  * row was filed. The rows and the slanted columns are the ordinary rules a
  * board on the lines already gets, sheared; the third family is the one
  * BoardLines adds for the rhombus.
@@ -268,7 +268,7 @@ export const GO_BOARD_RIM = (0.5 - EDGE_LINE_WIDTH / 2) / GO_SIDE;
  * rhombus, with the four corners of the square array sealed off and hidden.
  * Fitting the rhombus to the box therefore left a hexagon filling two thirds
  * of the width and four sevenths of the height, floating in its own frame —
- * John, 2026-09-21, looking at the thirteen board: "Why is there such a border
+ * the owner, 2026-09-21, looking at the thirteen board: "Why is there such a border
  * around 13x13? If that's the largest, it shoud fill the page".
  *
  * So the fit is given the shape's own span rather than the array's. `from` and
@@ -332,7 +332,7 @@ const LATTICE_TOP = (1 - HEX_LATTICE.height / HEX_LATTICE.width) / 2;
 /**
  * WHERE HEX'S BOARD SITS: the rhombus AND the ring of border tiles round it.
  *
- * John, 2026-09-22, on the black and white edges that were drawn as bands
+ * The owner, 2026-09-22, on the black and white edges that were drawn as bands
  * along the rhombus: "I have a better idea than drawing those lines. You
  * would actually just fill out an entire row of hexagons, dark or light and
  * that would simulate the same thing and actually eliminate those issues."
@@ -481,7 +481,7 @@ export const BOARD_ASPECTS: Record<BoardAspect, string> = {
  * The frame is a box-shadow SPREAD, so it is drawn OUTSIDE the board's box and
  * the strips sit in the space it spreads into. A strip padded by its own few
  * pixels therefore had none of them left: the labels came right up against the
- * wood, and on the thirteen board they touched it. John, 2026-09-22: "All
+ * wood, and on the thirteen board they touched it. The owner, 2026-09-22: "All
  * boards with the A/1 numbers on the side need 1 or 2 pixels of
  * margin/padding between the numbers as they can be touching."
  *
@@ -490,7 +490,7 @@ export const BOARD_ASPECTS: Record<BoardAspect, string> = {
  * added up, because the two move for different reasons.
  *
  * One pixel, not two: at two the letters along the top read as floating away
- * from the board. John, 2026-09-22: "regarding the top labels, they are too
+ * from the board. The owner, 2026-09-22: "regarding the top labels, they are too
  * far away and can come down a pixel or two."
  */
 export const COORDINATE_GAP = `calc(${BOARD_FRAME} + 1px)`;
@@ -520,7 +520,7 @@ export const MARK_STYLE: Record<
  * THE TURN GUIDE — see turnGuide.ts.
  *
  * How few legal moves a turn has before the board marks them and dims the
- * rest. John's own number: "when there's only 1 possible move, or two". Named,
+ * rest. The owner's own number: "when there's only 1 possible move, or two". Named,
  * so that nobody has to find a 2 in a component to change it.
  */
 export const FEW_LEGAL_MOVES = 2;

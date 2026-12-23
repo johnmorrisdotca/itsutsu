@@ -5,7 +5,7 @@ import { countText } from "@/lib/rating/figures";
 /**
  * THE JUSTIFICATION BESIDE A TOTAL THAT INCLUDES ANOTHER SITE'S CREDIT.
  *
- * John: "we will show filters, that show worldwide XP with a justification that
+ * The owner: "we will show filters, that show worldwide XP with a justification that
  * they have put in their time or mileage on other sites". So wherever a total
  * counts imported experience, a line under it says how much, for how many games,
  * and where — "Includes 1,008,863 XP for 14,606 games played on ItsYourTurn and

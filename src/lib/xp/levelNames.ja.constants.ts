@@ -23,7 +23,7 @@ import type { Review } from "@/lib/i18n/dictionaries/ja.drafted.constants";
  * where it is the Japanese machine being named).
  *
  * `back` is what the Japanese literally says, the name and then the note, in
- * English, so John can see what would ship. These have been read by the
+ * English, so the owner can see what would ship. These have been read by the
  * reviewer agent, not by a person who reads Japanese.
  *
  * Allowed past the English gate only because there is no English in it: the

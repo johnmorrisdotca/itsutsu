@@ -15,7 +15,7 @@ const OPERATOR = suiteOperator().email;
 /**
  * What kind of member somebody is, and what may be done about them.
  *
- * Two things John reported together, and they belong together: the operator's
+ * Two things the owner reported together, and they belong together: the operator's
  * own row could not say it was the operator, and the one control it offered
  * that made no sense — shutting yourself — answered 200 and did nothing.
  */

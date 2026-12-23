@@ -9,7 +9,7 @@ import { gamesMade } from "./tidy";
  * EVERY BOARD, REGULAR, LARGE OR FULL, ON A WIDE SCREEN — AND REMEMBERED FOR
  * EACH KIND OF SCREEN.
  *
- * John, 2026-09-28, with a 16×16 Number Place in a narrow column on a wide
+ * The owner, 2026-09-28, with a 16×16 Number Place in a narrow column on a wide
  * screen: "Desktop should get the offer to have multiple sizes... like regular
  * and full or large.. giving the user more real estate. and hopefully make the
  * boxes bigger too." Then: "Desktop sizing must be offered for ALL games" and

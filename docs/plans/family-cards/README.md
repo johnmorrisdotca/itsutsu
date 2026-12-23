@@ -1,6 +1,6 @@
 # The family card games: Hearts, Big Two, President, Go Fish, Crazy Eights
 
-John, 2026-09-29, HIGH: "top 5 family card games, like Hearts, Big 2,
+The owner, 2026-09-29, HIGH: "top 5 family card games, like Hearts, Big 2,
 President/AKA A-hole, Go Fish? You can suggest the most popular other games
 that I'm missing." The deck they are played with, and Solitaire beside them in
 the Cards family, are `docs/plans/cards/README.md`.
@@ -55,11 +55,11 @@ Beside it, the table's felt is chosen on the square patches every board offers (
 | Tenka | Toranpu's back and the Tenka package's territory card, through `TenkaDressed.tsx` (0.499.0) | yes |
 
 The faces were left alone on purpose. One component draws every card on the
-site (`PlayingCard`), its faces are the Itsutsu deck John chose (kanji courts,
+site (`PlayingCard`), its faces are the Itsutsu deck the owner chose (kanji courts,
 the brand's five stones on the ace of spades, "drawn by us"), and the back
 already offers Toranpu's three. Swapping the faces to Toranpu's English or
 plain design would change fourteen tables and the pictures taken of them in one
-move, which is a decision about the brand's deck and not a refactor. If John
+move, which is a decision about the brand's deck and not a refactor. If the owner
 wants Toranpu's faces they belong beside the back choice, as a deck choice
 (`CardBackPicker`'s row), loaded in the browser only like the rest.
 
@@ -131,7 +131,7 @@ How each plays:
 10. The table is 8 across by 4 down, and on a desk it keeps to a hand's width (`max-w-2xl`).
 11. A double tap plays the card only where it has one obvious move. An eight waits for its suit to be called, and a Go Fish card waits for a player unless only one can be asked.
 
-## For John: the next most popular family card games
+## For the owner: the next most popular family card games
 
 - **Spades**: Hearts' partnership cousin, four players in two teams bidding tricks. The most-played card game online in North America after Solitaire and Hearts.
 - **Gin Rummy**: the classic two-player game of sets and runs.
@@ -152,7 +152,7 @@ Spades is the first of the next five, built as the plan above recommended: Heart
 - **Length**: to 200, 300 or 500 points (500 the usual game). A partnership that sinks to minus the total loses, which also means a game of random bids always ends. Level at the end, another deal.
 - **The computer** bids what its hand is worth (aces, guarded kings, long spades, voids beside three or four spades), nil only on a hand of nothing and never beside a partner's nil. Measured over 300 deals of four computers: the table bids 11.6 tricks on average and makes its contract 92% of the time.
 
-**The Tricks family** トリック (renamed **Table cards** 場札, `/games/table-cards`, on 2026-10-01, when Hitotsu joined it and Colour cards went; `tricks` is `FAMILY_ABSORBED` into `table-cards`). A shelf holds eight games (`FAMILY_MOST_GAMES`). Cards had six; FreeCell and Spider, and Gin Rummy, Euchre, Cribbage and Oh Hell after Spades, would have made thirteen. Hearts and Spades moved to a new family, Tricks, at `/games/tricks`, off the set-up screen as Dominoes is. Cards keeps Solitaire (its award untouched) and the shedding games. Euchre, Oh Hell and Cribbage are to join Tricks; Gin Rummy joins Cards. John was asked on the thread; this is the recommended option, taken while the answer is awaited.
+**The Tricks family** トリック (renamed **Table cards** 場札, `/games/table-cards`, on 2026-10-01, when Hitotsu joined it and Colour cards went; `tricks` is `FAMILY_ABSORBED` into `table-cards`). A shelf holds eight games (`FAMILY_MOST_GAMES`). Cards had six; FreeCell and Spider, and Gin Rummy, Euchre, Cribbage and Oh Hell after Spades, would have made thirteen. Hearts and Spades moved to a new family, Tricks, at `/games/tricks`, off the set-up screen as Dominoes is. Cards keeps Solitaire (its award untouched) and the shedding games. Euchre, Oh Hell and Cribbage are to join Tricks; Gin Rummy joins Cards. The owner was asked on the thread; this is the recommended option, taken while the answer is awaited.
 
 ## Gin Rummy (2026-09-30)
 
@@ -178,7 +178,7 @@ Four players in two partnerships with the twenty-four cards from nine to ace (`s
 
 ## Cribbage (2026-09-30)
 
-The two-player game (`src/lib/cardGames/cribbage/`, `cribbageAdapter.tsx`), shelved in Tricks: it is not a trick-taking game, but it is played a card at a time round the table, and Cards was full at eight. Worth John's look when he reviews the shelves.
+The two-player game (`src/lib/cardGames/cribbage/`, `cribbageAdapter.tsx`), shelved in Tricks: it is not a trick-taking game, but it is played a card at a time round the table, and Cards was full at eight. Worth the owner's look when he reviews the shelves.
 
 - **A hand**: six each, two laid to the dealer's crib (the other player first), the starter cut (a jack is two to the dealer), then the pegging and the show. Seat one deals the first hand, and the deal alternates.
 - **The pegging** scores fifteen, thirty-one, pairs (2, 6, 12) and runs in any order. A go is not a press: when neither player can lay a card, whoever played last scores one and the count starts again, and the last card of all scores one. The table writes the count and what the last card scored.

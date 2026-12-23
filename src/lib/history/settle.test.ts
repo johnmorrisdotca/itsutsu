@@ -56,7 +56,7 @@ describe("settleFromRecord", () => {
  * The page around the board, when a game ends while somebody is looking at it.
  *
  * `MatchPage` picks the live board or the filed record from the status, ONCE,
- * on the server. John lost a game to a computer player and was left on the live
+ * on the server. The owner lost a game to a computer player and was left on the live
  * page for ever: the result banner was right — that is `settleFromRecord`
  * above, doing its job — and there was no rematch, no heading naming the two
  * players, and a composer for a game nobody could speak into again.

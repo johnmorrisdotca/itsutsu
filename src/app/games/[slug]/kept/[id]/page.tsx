@@ -35,7 +35,7 @@ export const dynamic = "force-dynamic";
 
 /**
  * A GAME PLAYED ON ONE DEVICE, OPENED FROM THE HISTORY, at
- * /games/<slug>/kept/<id>. John, 2026-09-30: "We should be allowed to view,
+ * /games/<slug>/kept/<id>. The owner, 2026-09-30: "We should be allowed to view,
  * resume; etc. so not only it's a history but a way to look at and review."
  *
  * The site keeps the game written out whole (`keptTables.ts`), so this page

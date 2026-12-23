@@ -148,7 +148,7 @@ pays XP (`awardXp`). The other ending paths call the same three.
 
 The other device finds out by polling. `useLiveGame` asks every fifteen seconds
 while the board is visible, and every three while the player it is waiting on
-has been seen on the site in the last two minutes (John, 2026-09-26: "Waiting
+has been seen on the site in the last two minutes (the owner, 2026-09-26: "Waiting
 15 seconds is too long", then "Ok 3"). Both are defaults the operator can
 change on Admin's site panel, and a board reads them when its page loads
 (`src/lib/site/liveBoardIntervals.ts`). It stops when the tab is hidden, and

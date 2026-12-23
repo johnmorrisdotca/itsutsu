@@ -8,7 +8,7 @@ const kept = (id: string, name: string): ImportedCandidate => ({ id, name, botTi
 const live = (id: string, name: string): ImportedCandidate => ({ id, name, botTier: null, unclaimableBecause: null });
 
 describe("which member a kept record pays", () => {
-  it("pays Chibi and Kyokosan on their kept-record rows, and John on his live account", () => {
+  it("pays Chibi and Kyokosan on their kept-record rows, and the owner on his live account", () => {
     const { recipients, refused } = recipientsOf([
       kept("chjb", "Chibi"),
       kept("kyqk", "Kyokosan"),

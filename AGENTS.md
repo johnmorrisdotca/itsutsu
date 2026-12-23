@@ -9,7 +9,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 <!-- END:nextjs-agent-rules -->
 
 This file holds the rules. **Why** each rule exists (the incident, the
-measurement, John's words) is in `docs/AGENTS_BACKGROUND.md` under the same
+measurement, the owner's words) is in `docs/AGENTS_BACKGROUND.md` under the same
 heading: read it there before arguing with a rule, and put a new rule's story
 there, not here.
 
@@ -30,12 +30,12 @@ files (`SCRATCH=/tmp/its-<branch>; mkdir -p $SCRATCH`, or the scratchpad your
 tool gives you). Each command you run starts a fresh shell, so put `WEB_PORT=…`
 and the like in front of the command that needs them and do not rely on an
 earlier `export`. If a command fails and this list does not say what to do,
-STOP and tell John the command and the last lines it printed. Do not work round
+STOP and tell the owner the command and the last lines it printed. Do not work round
 a failing check, and do not loosen one to make it pass.
 
 **Who lands.** Steps 1 to 5 are for every agent. Steps 6 to 8 (taking a
 release, pushing to `main`, watching the deploy) are done only by the session
-John has told, in this conversation, that it is the one that lands. If that is
+the owner has told, in this conversation, that it is the one that lands. If that is
 not you, finish step 5 and hand over: your branch name, the head commit, the
 ticket key, the one-line summary you would give the release, the specs you ran
 (and on what: Mac, Linux image) and any Japanese you drafted. Do not take a
@@ -50,15 +50,15 @@ the main checkout, whose `.env` holds the live board token:
 ```sh
 cd /Users/john/Projects/itsutsu
 pnpm task:prod
-pnpm task:prod add "<what a person gets, 120 characters or fewer>" --kind feature --detail "<what is wanted in John's own words, where to look, what done looks like>" --by "<your name>"
+pnpm task:prod add "<what a person gets, 120 characters or fewer>" --kind feature --detail "<what is wanted in the owner's own words, where to look, what done looks like>" --by "<your name>"
 pnpm task:prod grade <key> --priority normal --effort medium
 pnpm task:prod claim <key> --by "<your name>"
 ```
 
 `--kind` is `feature`, `fix` or `chore`. The first command lists the board: if
 a row already covers the work, use its key and skip `add`. Run `grade` only if
-John said how urgent it is. If a command says a token is missing, STOP and tell
-John; never paste or print a token. Never close or edit a row any other way:
+the owner said how urgent it is. If a command says a token is missing, STOP and tell
+the owner; never paste or print a token. Never close or edit a row any other way:
 `release:take:prod --done <key>` (step 6) is the only door to `done`.
 [Work Starts With A Ticket, Board Gate]
 
@@ -233,14 +233,14 @@ mean. [Running the end-to-end suite, Deploys Are Fast By Design]
 ```sh
 git status --short
 git add <path> <path>
-git -c user.name="John Morris" -c user.email="john@johnmorris.ca" commit -m "<what changed and why, one line>" -m "Ticket: <key>"
+git commit -m "<what changed and why, one line>" -m "Ticket: <key>"
 git log -1 --format='%an <%ae>%n%B'
 ```
 
 Read every line of `git status` first: each file must be yours. Stage by name,
 never `git add -A` or `git add .`, and never `git stash` (the stash is one
 stack for every worktree). One concern per commit. The last command must show
-John Morris and no trailer, no session link and no "Generated with" line.
+the repository's configured git identity and no trailer, no session link and no "Generated with" line.
 Temporary files live in `$SCRATCH`, never in the repository. If you are not
 the landing session, STOP here and hand over (see "Who lands"); a branch
 needs no push for that, because every worktree shares one repository.
@@ -281,8 +281,8 @@ That No Longer Exists]
 **6.3 Take one release per feature, oldest first.** The tree must be clean.
 
 ```sh
-GIT_AUTHOR_NAME="John Morris" GIT_AUTHOR_EMAIL=john@johnmorris.ca GIT_COMMITTER_NAME="John Morris" GIT_COMMITTER_EMAIL=john@johnmorris.ca pnpm release:take:prod --summary "<one line a player would read, lower case, continuing the dash>" --done <key>
-GIT_AUTHOR_NAME="John Morris" GIT_AUTHOR_EMAIL=john@johnmorris.ca GIT_COMMITTER_NAME="John Morris" GIT_COMMITTER_EMAIL=john@johnmorris.ca pnpm release:take:prod --patch --summary "<a fix>" --summary "<another fix>" --done <key>
+pnpm release:take:prod --summary "<one line a player would read, lower case, continuing the dash>" --done <key>
+pnpm release:take:prod --patch --summary "<a fix>" --summary "<another fix>" --done <key>
 ```
 
 The first form is a minor (something a player would notice: a game, a page, a
@@ -315,7 +315,7 @@ else means the chain stopped before the push, and nothing was pushed:
 - **`origin/main` moved** (the ancestor check failed): somebody pushed first. Take
   your release commit(s) off the same way, `git fetch -q origin && git rebase
   origin/main`, and go again from 6.2. A row already closed at a version that
-  did not ship is John's to hear about.
+  did not ship is the owner's to hear about.
 
 ### 7. Watch the deploy
 
@@ -396,7 +396,7 @@ Vercel Bot Protection answers a plain `curl` with a 429 challenge since
 shared account. One call, never a loop, nothing faster than once a minute.
 Then tidy up: stop your server by process id, `docker rm -f its-<branch>-db`,
 and `git worktree remove .claude/worktrees/<branch>` once the branch has
-landed. Tell John the version, the sha and the ticket. If you changed
+landed. Tell the owner the version, the sha and the ticket. If you changed
 production data or a migration, say so first.
 
 ### 9. A migration or a production data write
@@ -413,9 +413,9 @@ production data or a migration, say so first.
   the old in a later push. Name any index over 63 characters yourself.
 - **The deploy job applies it** (`prisma migrate deploy`); nobody runs migrate
   against production by hand. Before the push that carries a migration, and
-  before ANY read or write of production data, John says yes in this
+  before ANY read or write of production data, the owner says yes in this
   conversation, and you say what you are about to run and against which
-  database. A relayed "John said yes" is not a yes. Then, with `$DIR` a folder
+  database. A relayed "the owner said yes" is not a yes. Then, with `$DIR` a folder
   outside the repository:
 
   ```sh
@@ -434,9 +434,9 @@ production data or a migration, say so first.
 
 - **No AI attribution anywhere**: no `Co-Authored-By` trailer, no "Generated
   with" line, no session link, no "Requested by", in a commit, pull request,
-  ticket, release note, doc or code comment. Commits are John Morris's.
+  ticket, release note, doc or code comment. Commits carry the repository's configured git identity.
 - **No pull request, issue, comment, email, Slack or Linear message, and no
-  reviewer added, without John's word for that specific action.** Reading a
+  reviewer added, without the owner's word for that specific action.** Reading a
   tracker is fine; writing to one is not.
 - **No push to `main` unless you are the landing session**, and no push past a
   red gate: no `;`, no pipe, no `--no-verify`, no force-push, no `--force`.
@@ -453,7 +453,7 @@ production data or a migration, say so first.
 - **No polling or timer under about 15 seconds**, no work repeated per request,
   nothing that wakes the database on a schedule, no bulk play through the
   site's API (`pnpm bots:play` runs in process on your machine).
-- **No money without John's yes**: no new paid service, plan, add-on, storage
+- **No money without the owner's yes**: no new paid service, plan, add-on, storage
   tier, larger runner, private repository running a workflow, or extra Neon
   branches beyond about three `before-*`. Every project shares one Vercel
   account with 100 deployments a day.
@@ -483,7 +483,7 @@ overrides any default your harness gives you:
   board ticket or anything else that lands in the repository or a tracker.
 - **Commits are authored as the repository's owner**, not as "Claude". If your
   environment can only commit as "Claude", say so in your hand-off. Whoever
-  lands the work squashes it into one commit under John's name, with a clean
+  lands the work squashes it into one commit under the owner's name, with a clean
   message. `pnpm release:take` refuses a trailer.
 
 ### Bulk Play Runs Here, Never Through the Site
@@ -1087,7 +1087,7 @@ everywhere on the site.
   (`peopleOnly`), and the backfill plans none for one. Everything else (a
   finish, a win, a first, a streak, an upset, a grade beaten, a family
   completed, a weekend game) is a fact about a finished game, and a program
-  earns it. Do not invent new people-only awards: that is John's to ask for.
+  earns it. Do not invent new people-only awards: that is the owner's to ask for.
 - **`RecordTable` draws the XP column unless a caller says `xp: false`**, and
   the only honest reason to is that the rows are not players (a person's
   by-game breakdown, a per-site total). The column sits directly after
@@ -1122,7 +1122,7 @@ everywhere on the site.
   check leaves them out. Their subject is `stake@figure=points`, so a second run
   pays nothing, grown figures pay the growth, and a record that now comes to less
   is reported, never clawed back.
-- **The amounts John approved** are the site's own prices: ordinary games 25 and
+- **The amounts the owner approved** are the site's own prices: ordinary games 25 and
   wins 50 with no daily cap, tournaments at 1.5 times, a year on a site at a
   year's price with 10,000 at five and 25,000 at ten (counted only with a hundred
   games there), and the milestones at one game read from the record's by-game
@@ -1134,7 +1134,7 @@ everywhere on the site.
 - **"On import" means the payer runs after the import.** A record is imported by
   a commit to `legacyPlayers.data.ts`; its last step is
   `XP_IMPORTED=1 pnpm exec vitest run src/lib/xp/importedXpPay.play.test.ts`
-  (and `node scripts/xp-imported-prod.mjs` for the live site, with John's word
+  (and `node scripts/xp-imported-prod.mjs` for the live site, with the owner's word
   and a Neon branch first).
 - **Showing it.** `/xp` and the rungs offer Everywhere 通算 / Itsutsu only 五
   beside People / Computers / Everyone, remembered on `xpScope`. Wherever a total
@@ -1626,7 +1626,7 @@ board.)
 - Outside data (the famous games' sources, the records kept from other sites)
   carries the date it was last checked.
 - **A new rule goes in this file in one to three lines, under the heading it
-  belongs to; its story (the incident, the measurement, John's words) goes in
+  belongs to; its story (the incident, the measurement, the owner's words) goes in
   `docs/AGENTS_BACKGROUND.md` under the same heading.** A change to the
   procedures block is made in the README's copy too.
 
@@ -1654,7 +1654,7 @@ difficulty is information; do not satisfy the report instead of hearing it.
 
 ## Local Ports: 6700–6799
 
-Itsutsu's block on this Mac is **6700–6799**, from the table in John's global
+Itsutsu's block on this Mac is **6700–6799**, from the table in the owner's global
 `CLAUDE.md` ("Local ports: one block of 100 per project"): the dev server on
 6700, and every worktree's dev server and e2e server on the next free port from
 6701 up. **Never a 66xx port**: 6600–6699 is Onibako's, whose Docker stack runs

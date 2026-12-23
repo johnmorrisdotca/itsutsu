@@ -3,7 +3,7 @@ import type { DraftedPhrase, Review } from "./ja.drafted.constants";
 
 /**
  * Japanese for the mine.* phrases (ENJA-10). Joined into `JA_DRAFTED`.
- * 合言葉 is the one word for the four words a member sets, and for the three the site gives (John, 2026-10-06). The computer players are コンピュータ.
+ * 合言葉 is the one word for the four words a member sets, and for the three the site gives (the owner, 2026-10-06). The computer players are コンピュータ.
  * Every row has been read by the reviewer agent (`review`): the standards are `japanese-reviewer.md`, the terms `TERMS.md`.
  */
 const AGENT_READ: Review = { by: "agent", on: "2026-10-06" };

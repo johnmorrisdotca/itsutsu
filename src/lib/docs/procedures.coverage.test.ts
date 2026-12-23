@@ -3,11 +3,11 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
 /*
- * John, 2026-10-02: someone who reads only AGENTS.md, or only the README, must
+ * The owner, 2026-10-02: someone who reads only AGENTS.md, or only the README, must
  * still learn the procedures that live in the other. So both open with the same
  * checklist between these markers, and this test fails when they differ.
  *
- * John, 2026-10-07: "make sure the documentation and agents files are updated
+ * The owner, 2026-10-07: "make sure the documentation and agents files are updated
  * so even the dumbest of AI agents knows how to make changes and deploy." The
  * checklist is commands, and a command that does not exist is worse than none,
  * so the second half of this file reads the block for what it names and checks
@@ -45,7 +45,7 @@ describe("the procedures block", () => {
       "quality:check",
       "E2E_SERVER=start",
       "PW_TEST_CONNECT_WS_ENDPOINT",
-      "git -c user.name=\"John Morris\"",
+      "git commit -m",
       "preflight:prod",
       "release:take:prod",
       "git merge-base --is-ancestor origin/main HEAD",

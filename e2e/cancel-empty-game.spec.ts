@@ -19,7 +19,7 @@ let games = 0;
 /**
  * Calling off a game nothing has happened in.
  *
- * John found the wrong word: a game with no moves offered "Resign" as its only
+ * The owner found the wrong word: a game with no moves offered "Resign" as its only
  * action, and resigning means giving up something under way. Nothing was.
  *
  * The word is the small half. The substance is that it must cost nobody

@@ -37,7 +37,7 @@ export async function SimpleChampions({ champions }: { champions: ReadonlyMap<st
             <th className="py-1 pr-3">{say.say("players.colGame")}</th>
             <th className="py-1 pr-3">{say.say("players.colLeader")}</th>
             <th className="py-1 pr-3">{say.say("players.colRating")}</th>
-            {/* Directly after Rating, where John put it on every stats table. */}
+            {/* Directly after Rating, where the owner put it on every stats table. */}
             <th className="py-1 pr-3" title={say.say("points.board.xpTitle", { site: SITE_NAME })}>
               {say.say("players.colXp")}
             </th>

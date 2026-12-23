@@ -11,7 +11,7 @@ import { MosaicMaker } from "./MosaicMaker";
 import { MosaicWindow } from "./MosaicWindow";
 
 /**
- * A GAME'S PICTURE OF EVERY POSITION, IN A WINDOW OF ITS OWN. John,
+ * A GAME'S PICTURE OF EVERY POSITION, IN A WINDOW OF ITS OWN. The owner,
  * 2026-09-23: "images should be collapsed, or not be too obvious and when
  * clicked on, a modal would show the entire thing. I don't want it to over
  * shine the board… a view of the board that is a Modal. not part of the page."

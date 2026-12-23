@@ -23,7 +23,7 @@ import type { FamilyStatsLineProps, GameStatsStripProps } from "./games.types";
 /**
  * WHAT HAS BEEN PLAYED OF A GAME, UNDER ITS NAME, IN EVERY VIEW OF /games.
  *
- * John, on the index: "we see there are 2 captures games in this family... but
+ * The owner, on the index: "we see there are 2 captures games in this family... but
  * don't see links to the leaderboards or extended stats. The Top Winner of
  * these leaderboards... Could say 'TOP PLAYER: SO AND SO with 12-0 record' -
  * something interesting."
@@ -39,7 +39,7 @@ import type { FamilyStatsLineProps, GameStatsStripProps } from "./games.types";
  * in — the board for a member, the door for a stranger, worded for the
  * stranger — and NOTHING ELSE. A top-player chip reading "no rated games" and
  * a standings link under "nobody has played this" are three ways of saying one
- * thing, and on thirty-odd unplayed games they were the clutter John's rule
+ * thing, and on thirty-odd unplayed games they were the clutter the owner's rule
  * about empty tables is not asking for. A game that HAS been played with no
  * rated game among them keeps the chip, because there it says something the
  * count beside it does not. See Show The Data, Not The Way To It in AGENTS.md.
@@ -123,7 +123,7 @@ export function GameStatsStrip({ stats, signedIn, compact = false, standings = t
         
         A game that has been played showed its figures and its standings and no
         way to play it: the only route was the game's own page and then Play
-        there, which is three presses to a board with Begin. John, 2026-09-21:
+        there, which is three presses to a board with Begin. The owner, 2026-09-21:
         "no game or process should take 3 screens/clicks." An unplayed game has
         carried this since it was written — "be the first to play" is the same
         link — and there was never a reason the played ones should not.

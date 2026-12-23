@@ -36,7 +36,7 @@ import { useTsunagiCheats, useTsunagiExplosions, useTsunagiFill, useTsunagiMarks
 /**
  * SETTING UP TSUNAGI, at /games/tsunagi/new: a size, then its board of levels.
  *
- * John, 2026-09-26: "there's a page with a grid of all the available levels
+ * The owner, 2026-09-26: "there's a page with a grid of all the available levels
  * that you've passed and all the available levels that you still have to do".
  * The board of levels stands where every set-up screen's preview stands, with
  * the size tiles beside it; a level on it is a link to play it, and Start
@@ -155,7 +155,7 @@ function TsunagiSetUpFor({
   return (
     <section className="flex flex-col gap-5" data-testid="puzzle-set-up" data-kind="tsunagi" data-set={set} {...readyMark(hydrated)}>
       {/*
-        THE PREVIEW AND THE LEVEL PICKER, THE SIZES BESIDE THEM OR UNDER THEM. John, 2026-09-26: at
+        THE PREVIEW AND THE LEVEL PICKER, THE SIZES BESIDE THEM OR UNDER THEM. The owner, 2026-09-26: at
         narrower desk widths the tiles ran off the right edge, "Bigger boards"
         cut in half. The row wraps, so where the two do not fit side by side
         the sizes go under the board, and their column never gives up width

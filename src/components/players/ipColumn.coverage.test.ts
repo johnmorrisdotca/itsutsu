@@ -6,7 +6,7 @@ import { describe, expect, it } from "vitest";
 /**
  * EVERY TABLE THAT SHOWS XP SHOWS IP BESIDE IT, AND THIS KEEPS IT THAT WAY.
  *
- * John, 2026-09-26: "Entire Site, tables where we show XP should probably also
+ * The owner, 2026-09-26: "Entire Site, tables where we show XP should probably also
  * show IP. requires a sweep of site." XP is taking part and IP is winning, so a
  * table of people carries both, IP directly after XP. The XP column was added
  * to one table and not the rest three times before `xpColumn.coverage.test.ts`

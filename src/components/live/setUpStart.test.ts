@@ -79,7 +79,7 @@ describe("what pressing Start asks for", () => {
 
   /*
    * And the moment something IS changed it stops claiming to be one. This is
-   * John's case: "I want to definitely play Bob at Reversi, but I want to try
+   * the owner's case: "I want to definitely play Bob at Reversi, but I want to try
    * that variant, and change some rules." Asking for a rematch and a different
    * variant in one request would be a way of quietly not being a rematch, which
    * the route is right to refuse; so it asks for what it actually is.
@@ -103,7 +103,7 @@ describe("what pressing Start asks for", () => {
    * The line length is the reason `carry` exists. A freestyle game agreed at
    * three in a row is a real game somebody played, and a changed rematch of one
    * that came back needing five would be unwinnable on the board it was played
-   * on — the shape of bug John found in a rematched game of noughts and crosses.
+   * on — the shape of bug the owner found in a rematched game of noughts and crosses.
    */
   it("carries what the form has no row for, when it is no longer a plain rematch", () => {
     const { body } = creationFor({

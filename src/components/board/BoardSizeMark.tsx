@@ -26,7 +26,7 @@ import { boardSizeMarkVoice, boardSizeNumeralPx } from "./boardSizeVoice";
  * on it rather than a second board-size mark — `boardSizeMark.test.ts` lists
  * it as the one file that may, with the reason.
  *
- * John asked for the number in the picture — "if you don't have the size below
+ * The owner asked for the number in the picture — "if you don't have the size below
  * it in text it is incorporated directly in the image" — and it shipped as a
  * `form` prop: numbered where a board stood alone, plain among several. That
  * is what he came back to: "I thought I already asked for the 9x9, 15x15 etc
@@ -49,7 +49,7 @@ import { boardSizeMarkVoice, boardSizeNumeralPx } from "./boardSizeVoice";
  *
  * `side` is the board; `size` is the picture, one of the site's three — regular
  * in the set-up block, large on the doorstep, twice it. The block's 70px is the
- * size John chose for every picture on the site.
+ * size the owner chose for every picture on the site.
  */
 export function BoardSizeMark({ side, size, words, className = "", numeral }: BoardSizeMarkProps) {
   const say = useSpeaker();

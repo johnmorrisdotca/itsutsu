@@ -159,7 +159,7 @@ test.describe("the zone a member's days are counted in", () => {
 
   test("replaces a guess from the country with what the device measures", async ({ browser, baseURL }) => {
     /*
-     * John's own case, end to end. His country is Canada, Canada's guess is
+     * The owner's own case, end to end. His country is Canada, Canada's guess is
      * Toronto, and he is in Vancouver. A measurement beats an inference, so the
      * guess must give way to his browser the first time he opens a page.
      */

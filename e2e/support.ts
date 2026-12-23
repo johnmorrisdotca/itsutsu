@@ -290,7 +290,7 @@ export async function startAndBegin(page: Page) {
  * Opens the rules beside a board, which are folded.
  *
  * The panel is one line plus a disclosure now. It was a form for a game nobody
- * had answered and a column of nine labelled rows for everybody else, and John's
+ * had answered and a column of nine labelled rows for everybody else, and the owner's
  * word for that was "that Game board with all the settings on the side" — the
  * rules are agreed on the doorstep before the game is written, so the board says
  * what they are and does not lay them all out.

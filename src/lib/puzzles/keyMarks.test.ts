@@ -30,7 +30,7 @@ describe("how many of a letter the word is known to hold", () => {
     );
 
   it("gives PRIOR, solved, two R's", () => {
-    // John's word, 2026-09-26: two R's, both green once it is found.
+    // The owner's word, 2026-09-26: two R's, both green once it is found.
     const known = marked(["slate", "proud", "prior"], "prior");
     expect(known.get("r")).toBe(2);
     expect(known.get("p")).toBe(1);

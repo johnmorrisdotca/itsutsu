@@ -7,7 +7,7 @@ import { ready } from "./support";
 /**
  * CHINESE CHECKERS FOR A TABLE, PASSED ROUND ONE DEVICE, AND THE PARTY SHELF.
  *
- * John, 2026-09-28: "the Chinese checkers is a game for six people I believe
+ * The owner, 2026-09-28: "the Chinese checkers is a game for six people I believe
  * and we should also allow people to play that in a pass and play sort of
  * way", and "That's probably a new category, party games".
  *

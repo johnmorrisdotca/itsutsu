@@ -3,7 +3,7 @@ import type { MemberCountryCode } from "./countries.constants";
 /**
  * ONE REPRESENTATIVE TIME ZONE PER COUNTRY, FOR GUESSING WHEN A MEMBER'S DAY ENDS.
  *
- * John: "For timezones assign on signup etc. if a country is assigned choose
+ * The owner: "For timezones assign on signup etc. if a country is assigned choose
  * the best guess."
  *
  * The reason it exists: `Member.timeZone` is `@default("")` and almost nobody
@@ -28,7 +28,7 @@ import type { MemberCountryCode } from "./countries.constants";
  * The 31 marked `// several` ARE guesses: the most populous zone of a country
  * that has more than one. **Canada is the one this gets wrong for the person who
  * found the bug.** It has twenty-three zones, the guess is `America/Toronto`
- * because Ontario holds the most people, and John is in Vancouver — three hours
+ * because Ontario holds the most people, and the owner is in Vancouver — three hours
  * out. That is the shape of the worst case: a member in a large country away
  * from its biggest city gets a day boundary wrong by a few hours until their
  * browser or their own hand corrects it. Which is exactly why a guessed zone is

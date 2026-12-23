@@ -71,7 +71,7 @@ export function isRateable(blackName: string, whiteName: string): boolean {
  * false` onto every finished row this refuses, and until a handicap was refused
  * a rating (`handicapRefusal`), a finished handicap game DID move both players'
  * ratings. Refusing it here would have the next audit rewrite rows whose rated
- * flag was true when it was written — and John's instruction for this change
+ * flag was true when it was written — and the owner's instruction for this change
  * was to touch no existing production row. The two refusals here are the ones
  * the write path has always applied, which is what makes the audit's
  * corrections true.

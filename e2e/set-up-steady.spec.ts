@@ -5,7 +5,7 @@ import { openSetUpPage } from "./support";
 /**
  * THE SET-UP SCREEN DOES NOT MOVE WHEN SOMETHING ON IT IS CHOSEN.
  *
- * John, 2026-09-24, on /games/new: "We cannot have the heights change in Mobile
+ * The owner, 2026-09-24, on /games/new: "We cannot have the heights change in Mobile
  * or Desktop. Note how the games in the family shift up and down based on the
  * content above and the Boards." Measured that day, a phone gave the chooser
  * twenty-one different heights across its families, games and boards, and a
@@ -17,7 +17,7 @@ import { openSetUpPage } from "./support";
  * desk's — and asks two things after every press: the chooser ends where it
  * ended before, and every tile on the screen (family, game, board size) is the
  * one box. It does not ask for a height in pixels: a number here would be a
- * copy of the stylesheet, and what John asked for is that it does not CHANGE.
+ * copy of the stylesheet, and what the owner asked for is that it does not CHANGE.
  */
 
 /** Where the chooser ends, and the sizes of every tile on it. */

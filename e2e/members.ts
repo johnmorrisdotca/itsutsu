@@ -167,9 +167,9 @@ export async function removeMember(email: string): Promise<void> {
  * WHY A SPEC NEEDS THIS AT ALL. Since the players filter moved off its cookie
  * and onto the account, a case that visits `/players?who=people` writes that
  * narrowing onto whoever is signed in, and the suite is signed in as the
- * operator — which on a developer's machine is a REAL account, John's own. A
+ * operator — which on a developer's machine is a REAL account, the owner's own. A
  * cookie was thrown away with the browser context; an account is not, so the
- * file was red on its own second run and John's players page was left narrowed
+ * file was red on its own second run and the owner's players page was left narrowed
  * by a test run.
  *
  * READ, NOT RESOLVED, and that is why it is not `PATCH /api/me` twice. The

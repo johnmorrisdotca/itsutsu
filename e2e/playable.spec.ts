@@ -8,7 +8,7 @@ const tidyAway = gamesMade();
 /**
  * Games that can actually be won, resigned and finished.
  *
- * John's words after playing his daughter: "Seems like you need some
+ * The owner's words after playing his daughter: "Seems like you need some
  * playability tests." He was right, and two bugs got through for want of
  * them — both of which look like the site ignoring you.
  *
@@ -118,7 +118,7 @@ test.describe("a game can be played to its end", () => {
 
   test("a game nobody could win is refused rather than written", async ({ request }) => {
     /*
-     * John's question after the bug: "Should there not be checks when a game
+     * The owner's question after the bug: "Should there not be checks when a game
      * starts about this sort of thing?" This is that check, asked of the
      * door rather than of the function — a game that cannot be won is
      * refused with a reason, not written and discovered six moves later.

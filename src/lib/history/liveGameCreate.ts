@@ -66,7 +66,7 @@ export async function createLiveGame(
    * The choke point, on purpose: every path that makes a game comes through
    * here, so one check covers the lobby, a challenge, a rematch, a fork, the
    * bot batch, and whatever is written next. A rematch once stored a
-   * three-by-three board needing five in a row and nothing objected — John
+   * three-by-three board needing five in a row and nothing objected — the owner
    * played six moves before finding that his winning move did nothing.
    *
    * Against the size that will actually be STORED rather than the one asked

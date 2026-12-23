@@ -3,7 +3,7 @@ import type { DraftedPhrase, Review } from "./ja.drafted.constants";
 
 /**
  * Japanese for the auth.* phrases (ENJA-10): the join page, asking for an invite, the stop-emails page and the thank-you
- * page. Joined into `JA_DRAFTED`. The invitation words are 合言葉 throughout (John, 2026-10-06). Every row has been read by the reviewer agent.
+ * page. Joined into `JA_DRAFTED`. The invitation words are 合言葉 throughout (the owner, 2026-10-06). Every row has been read by the reviewer agent.
  */
 const AGENT_READ: Review = { by: "agent", on: "2026-10-06" };
 const r = (text: string, back: string): DraftedPhrase => ({ text, back, review: AGENT_READ });

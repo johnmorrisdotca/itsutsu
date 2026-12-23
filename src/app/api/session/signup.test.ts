@@ -100,7 +100,7 @@ describe("a stranger arriving with Google and no code", () => {
   });
 
   /*
-   * The whole of what John asked for: "allow the site to open up to be
+   * The whole of what the owner asked for: "allow the site to open up to be
    * self-registered without an invite code".
    */
   it("becomes a member when the door is open, with no code at all", async () => {
@@ -158,7 +158,7 @@ describe("a stranger arriving with a code", () => {
   /*
    * A browser redeeming a code with no Google identity behind it USED to make no
    * member row — a pass for this browser and nothing more — and so it was let in
-   * under every mode, closed included. John chose to give those players a full
+   * under every mode, closed included. The owner chose to give those players a full
    * account, so the code makes a member now: an account with no address.
    *
    * Which makes it the same question the Google branch above asks, and it gets

@@ -32,7 +32,7 @@ export type PencilView = {
  *
  * Kazu's drawing wears its own custom properties (`--kz-paper` and the rest) and
  * falls back to a light paper without them, which is the paper every puzzle's
- * grid is here, in both themes (John, 2026-09-24: "the inside of the board could
+ * grid is here, in both themes (the owner, 2026-09-24: "the inside of the board could
  * be white because it's a place where people write").
  */
 export function pencilSvg(kind: PencilKind, size: number, givens: string, code: string, view: PencilView = {}): string | null {

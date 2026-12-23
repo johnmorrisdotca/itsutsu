@@ -4,7 +4,7 @@ import { countScope } from "./support";
 /**
  * How much of each record the members list is counting.
  *
- * The table had started answering with everybody's lifetime figures — John
+ * The table had started answering with everybody's lifetime figures — the owner
  * Morris at 1,949, Chibi at 14,606 — which is the right answer and was the
  * only one on offer. A reader who wanted "what has happened HERE" had no way
  * to ask, while the page one click away, a player's own, had offered exactly

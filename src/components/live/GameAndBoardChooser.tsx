@@ -26,7 +26,7 @@ import type { PuzzleKind } from "@/lib/puzzles/puzzles.types";
  * AND THE PICTURE OF THE BOARD SITS BETWEEN THE TWO ANSWERS, where the screen
  * that chooses hands one down. The set-up screen drew it above everything, and
  * the sizes a screen below, so choosing a board meant scrolling away from the
- * board. John, 2026-09-22: "you can see the board and sizes side by side,
+ * board. The owner, 2026-09-22: "you can see the board and sizes side by side,
  * rather than like now, where the board sizes are lower and almost off screen…
  * I also think the Game list might be top row with the Board below it."
  *
@@ -144,7 +144,7 @@ export function GameAndBoardChooser({
       */}
       {/*
         ALWAYS ON THE SCREEN THAT CHOOSES, EVEN WHEN THERE IS NOTHING TO
-        CHOOSE. John: "And the Reversi games don't even have a board size…
+        CHOOSE. The owner: "And the Reversi games don't even have a board size…
         they should! It should show the board size (default) being used."
 
         Every Reversi variant has exactly one board — 8×8, or 6×6 for Mini and

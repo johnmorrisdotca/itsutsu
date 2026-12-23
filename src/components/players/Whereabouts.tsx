@@ -6,7 +6,7 @@ import { localTimeIn } from "@/lib/social/presence";
  *
  * The profile form told members that "city, country and the time where you
  * are show beside your name on the players page". None of the three did. The
- * country was the half John noticed; the city and the clock were stored and
+ * country was the half the owner noticed; the city and the clock were stored and
  * read by nothing at all except a buddy list, which most people never see.
  *
  * The clock is the one that earns its place on a turn-based site. A game here

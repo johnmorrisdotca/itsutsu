@@ -1002,7 +1002,7 @@ describe("what the read costs before anything is sorted", () => {
   /*
    * THE CASE THE BOUND COULD NOT HELP, AND WHAT NOW BOUNDS IT.
    *
-   * Keeping for ever is the DEFAULT, so it is most members and it is John's own
+   * Keeping for ever is the DEFAULT, so it is most members and it is the owner's own
    * setting: there is no date to bound the read with, and the read used to be
    * the whole history again. This case asserted exactly that, as an honest
    * report of a gap. The gap is closed by the PAGE instead of a date, so what it

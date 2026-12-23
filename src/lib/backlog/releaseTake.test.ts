@@ -208,7 +208,7 @@ describe("planRelease", () => {
   /*
    * ONE FEATURE, ONE VERSION. 0.221.0 shipped a new game, a rewritten set-up
    * screen, a move flow, an About page and a board-naming change under one
-   * number, and John asked why. The rule was never written down, so nothing
+   * number, and the owner asked why. The rule was never written down, so nothing
    * stopped it; this is where it is stopped now.
    */
   it("refuses a minor carrying more than one feature", () => {

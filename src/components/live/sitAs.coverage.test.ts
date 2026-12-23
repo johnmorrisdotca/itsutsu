@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 
 /**
  * The two properties of the seat panel that a person cannot see in a diff, both
- * of which John has asked for in his own words, and neither of which any other
+ * of which the owner has asked for in his own words, and neither of which any other
  * test in this project can guard.
  *
  * It reads the source, the way `gameLinks.coverage.test.ts` and
@@ -21,7 +21,7 @@ describe("nothing on the seat panel is typed", () => {
   /*
    * "let them find their name. Once they find their name, the four words will
    * match up with them. And everyone doesn't have to type anything when finding
-   * their name." — John, settling how somebody says who they are here.
+   * their name." — the owner, settling how somebody says who they are here.
    *
    * The panel had exactly one text box, for the name, and removing it is the
    * whole of that answer. It is also what closes a hole nobody had noticed: this
@@ -60,7 +60,7 @@ describe("nothing on the seat panel is typed", () => {
 
 describe("every control on it is a fingertip target", () => {
   /*
-   * John has said twice that the buttons on this feature are too small, and this
+   * The owner has said twice that the buttons on this feature are too small, and this
    * is the screen his daughter uses: dozens of taps, on glass, to find four words
    * and her own name. `BUTTON_BASE` is the mouse-sized control — about thirty
    * pixels tall — and `BUTTON_TAP` is the forty-eight-pixel one. This screen uses

@@ -27,7 +27,7 @@
  * LOCAL ONLY, BY NAME, NEVER A FLAG — matching `bots:play` / `bots:play:prod`'s
  * own reasoning in AGENTS.md. There is no `:prod` variant in this file: one
  * would be a SEPARATE script, needing a Neon branch and a dump first, run
- * only by John on his own word, exactly as `bots:play:prod` and the imported-
+ * only by the owner on his own word, exactly as `bots:play:prod` and the imported-
  * XP payer's production runner already are. This file only ever reaches
  * whatever `DATABASE_URL` already points at, and prints the host before
  * writing a single move.

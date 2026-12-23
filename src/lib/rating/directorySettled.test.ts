@@ -198,7 +198,7 @@ describe("the members with a settled rating", () => {
  * so a program with twenty-nine games, whose settled rating the list prints
  * beside its name, was left out of "Settled ratings", and so was every person
  * who has only played the programs. On a site where nobody has twenty games
- * against another person yet, that is everybody: John's "0 of 11 listed".
+ * against another person yet, that is everybody: the owner's "0 of 11 listed".
  */
 describe("the members whose SHOWN rating has settled", () => {
   it("lists a computer player whose rating against the programs has settled", async () => {

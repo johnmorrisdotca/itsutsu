@@ -8,7 +8,7 @@ import { code } from "@/components/games/sourceScan";
 /**
  * ONE WAY TO DRAW A PERSON'S NAME: `PlayerName`.
  *
- * John, 2026-09-25, at an XP board that named programs with no BOT mark while
+ * The owner, 2026-09-25, at an XP board that named programs with no BOT mark while
  * the players page marked them, and Meijin unmarked on My games: "if it's a
  * bot, it NEEDS the bot tag after the name. seems like you're not using
  * Components to display a name. All names should be code reuse… the name

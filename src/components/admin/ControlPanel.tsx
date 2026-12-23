@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 
 /**
  * THE ADMIN'S CONTROL PANEL, as a set of parts: one framed panel, groups under
- * small headings, and one compact row per control. John, 2026-09-25, of Admin
+ * small headings, and one compact row per control. The owner, 2026-09-25, of Admin
  * → The site: "We need vertical and more condensed control panel type of
  * look", after WazaDB's own settings, which set each control as one line —
  * its name on the left, its switch on the right — under a small uppercase

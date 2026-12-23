@@ -1,6 +1,6 @@
 # Test Mode: 1000 simulated members, hidden everywhere but the operator's own switch
 
-John, 2026-09-25, on the player-journeys projection (`docs/plans/points/README.md`'s
+The owner, 2026-09-25, on the player-journeys projection (`docs/plans/points/README.md`'s
 neighbour): "seed these 1000 users, so that we can actually have them play, as a new
 type, regular human, bot and then some other type that can't be seen by the general
 public, and doesn't cost me anything but a little bit of db space, and the rest is
@@ -30,7 +30,7 @@ gap is a decision to review rather than an oversight.
 
 ## No schema change: Test is a kind, like Seeded and Kept record
 
-John, 2026-09-25, when the first draft added a `Member.isTest` column and a
+The owner, 2026-09-25, when the first draft added a `Member.isTest` column and a
 migration: "why introduce a new column and database change, rather than just
 adding a Type". What kind of row a member is already lives in
 `unclaimableBecause` (`seed`, `kept-record`, `computer`) and `botTier`, and
@@ -41,7 +41,7 @@ step, and badges itself wherever a kind is drawn.
 
 The column went live first, in 0.351.0 (migration
 `20260926022200_test_mode_member_flag`), before the change of mind reached it.
-John: "Obviously remove isTest if it's not needed." It comes out in two pushes,
+The owner: "Obviously remove isTest if it's not needed." It comes out in two pushes,
 because the deploy applies migrations before the new build is live and the
 build before it still selects the column: first the schema and the code stop
 naming it, then, once that is live, `20260926100000_drop_test_mode_member_flag`
@@ -183,7 +183,7 @@ already chosen, by one name, or only members with no `unclaimableBecause` — ea
 reason is written in the coverage test's `EXCEPTIONS`.
 
 - `src/lib/social/childReach.ts` — who a child member may reach. Deliberately
-  UNTOUCHED until reviewed with John rather than converted reflexively: this is a
+  UNTOUCHED until reviewed with the owner rather than converted reflexively: this is a
   safety rule (`children-default-to-stricter`, per standing instruction), and
   changing what a child's reachability query returns is his call, not a
   refactor's side effect.
@@ -288,7 +288,7 @@ warning, so forgetting something can only ever leave a run on the tester's own
 database. `TEST_SEASON_RUN=1 pnpm exec vitest run
 src/lib/sim/testSeason.play.test.ts` plays locally; a `:prod` variant is a
 separate pnpm script, needs a Neon branch and a dump first (AGENTS.md, "Back It
-Up Before You Migrate It"), and is run only by John, on his word, the same
+Up Before You Migrate It"), and is run only by the owner, on his word, the same
 restriction `bots:play:prod` and the imported-XP payer's production runner
 already carry.
 
@@ -314,7 +314,7 @@ matters:
   hundred times, and AGENTS.md's own figure for that ("Twenty games is about
   eight hundred small inserts") puts 2000 games at the same order of magnitude —
   tens of thousands of small rows, the cheapest kind of write Postgres does, and
-  on `itsutsu_sim` alone, never production, without John's separate word.
+  on `itsutsu_sim` alone, never production, without the owner's separate word.
 
 ## Running it, and what was actually run here
 
@@ -347,6 +347,6 @@ against seeded test members the same way.
 
 **Before running the seeding step anywhere but `itsutsu_sim`**: every surface
 above is converted except the operator's own Admin lists and `childReach.ts`,
-which waits on John. Those conversions have not yet been checked against seeded
+which waits on the owner. Those conversions have not yet been checked against seeded
 test members in a browser the way `/xp` was, so check them on a database nobody
 else reads before anyone reaches for `TEST_MEMBERS_RUN=1` anywhere shared.

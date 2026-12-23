@@ -5,7 +5,7 @@ import { ready } from "./support";
 /**
  * THE PLAY COLUMN STARTS AT THE TOP, NOT CENTRED LOW BESIDE THE OPTIONS.
  *
- * John, 2026-09-25, on Gomoji Mot's set-up screen: "probably best to always
+ * The owner, 2026-09-25, on Gomoji Mot's set-up screen: "probably best to always
  * TOP ALIGN TOP RIGHT the PLAY buttons. So they are not near the bottom." The
  * fix lives in the shared layout both a puzzle's own set-up screen and a
  * puzzle chosen from a game's set-up screen use (`SET_UP_PLAY_COLUMN` in

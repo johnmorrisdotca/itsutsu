@@ -58,7 +58,7 @@ export default async function LearnIndexPage() {
               data-card-link=""
               className={`${PANEL_CLASS} ${STRETCHED_CARD} flex h-full items-center justify-between gap-3`}
             >
-              {/* The game the guide is first about, drawn as its card on /games draws it (John: "doesn't have the matching image in the block"). */}
+              {/* The game the guide is first about, drawn as its card on /games draws it (the owner: "doesn't have the matching image in the block"). */}
               <GameThumb variant={guide.variants[0]} size="regular" />
               <span className="flex min-w-0 flex-1 flex-col gap-2">
                 <span className="flex items-baseline gap-2 font-semibold">

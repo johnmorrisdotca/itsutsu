@@ -6,7 +6,7 @@ import type { Point } from "@/lib/gomoku/gomoku.types";
 /**
  * A MOVES LIST SOMEBODY PASTED IN, READ BACK INTO POINTS.
  *
- * John, 2026-09-21: "you can paste a moves list to view that game and browse
+ * The owner, 2026-09-21: "you can paste a moves list to view that game and browse
  * around. accept several published formats on that game. be flexible for badly
  * formatted moves."
  *
@@ -200,7 +200,7 @@ function readSgf(text: string, size: number, say: Speaker): MovesRead {
 }
 
 /**
- * ANOTHER SITE'S LIST, READ BY THAT SITE'S OWN RULES. John, 2026-09-23, with a
+ * ANOTHER SITE'S LIST, READ BY THAT SITE'S OWN RULES. The owner, 2026-09-23, with a
  * game open on each: bring a game over from ItsYourTurn or GoldToken to look
  * at here. The site cannot fetch them — ItsYourTurn's games need its login and
  * GoldToken's robots.txt closes its game pages — so the player copies the move

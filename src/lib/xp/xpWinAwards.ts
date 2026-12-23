@@ -33,7 +33,7 @@ export function winAwards(
     if (opponent.buddy === true) awards.push({ type: XP_EVENTS.wonVsBuddy, subject: game.id });
 
     /* ── BEATING SOMEBODY BETTER THAN YOU ───────────────────────────────
-       John's rule. One band or none, from both ratings as they stood; keyed
+       The owner's rule. One band or none, from both ratings as they stood; keyed
        on the game, so one game pays one band. It is only ever ADDED: a win
        over somebody weaker pays every award above and nothing less. After
        the finish, because it rides the day's allowance like the rest. */
@@ -49,7 +49,7 @@ export function winAwards(
     awards.push({ type: XP_EVENTS.firstWinAtVariant, subject: variant });
 
     /* ── THE TURN-AROUND ───────────────────────────────────────────────────
-       John's "winning after losing to a friend". Once per rivalry per game —
+       The owner's "winning after losing to a friend". Once per rivalry per game —
        `<opponentId>:<variant>` — so it is the turn-around that pays and not
        every win after it. Against a person only: a computer grade is beaten
        rather than avenged, and `gradeBeaten` is what pays for that. */

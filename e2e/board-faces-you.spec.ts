@@ -9,19 +9,19 @@ const tidyAway = gamesMade();
 /**
  * The board is drawn from your side of it.
  *
- * John opened Halma and said it felt backwards, and it was: his camp was the
+ * The owner opened Halma and said it felt backwards, and it was: his camp was the
  * far corner. Every board was drawn the same way round for everybody, so in
  * any game that sets men out before the first move one of the two players was
  * always looking at it from behind.
  *
  * This measures where the men actually land on the screen rather than asking
  * the rule what it thinks, because the rule and the drawing are two different
- * pieces of code and it is the drawing John was complaining about.
+ * pieces of code and it is the drawing the owner was complaining about.
  */
 test.describe("a board that sets men out", () => {
   /*
    * IN A LIVE GAME. The practice board used to be turned for the opener too,
-   * which is where John's Halma complaint was made — and then, with three
+   * which is where the owner's Halma complaint was made — and then, with three
    * boards side by side, he found A1 top-right on one and bottom-left on the
    * next and asked for one standard. A practice board has nobody sitting at
    * it, so it is drawn the way a chess or go diagram is; a live game faces

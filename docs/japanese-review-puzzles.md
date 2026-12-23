@@ -8,14 +8,14 @@ Each row is one Japanese line, what it literally says in English, and who has re
 
 ## Open for a person
 
-- **puzzle numberPlace**: The English origin says Nikoli named it Sudoku. The Japanese says only that Nikoli brought it to Japan, because 数独 is Nikoli's trademark (TERMS.md): is that the wording John wants?
+- **puzzle numberPlace**: The English origin says Nikoli named it Sudoku. The Japanese says only that Nikoli brought it to Japan, because 数独 is Nikoli's trademark (TERMS.md): is that the wording the owner wants?
 - **puzzle suido**: The new rules paragraph about the Big pieces levels (rules[8]) and the description of the Big pieces set chip on the set-up (Suido screen: sets.big.says) were written for the 64 levels with big pieces and read by the agent only: a native read is wanted, mainly on 設定画面で選びます, 定番 for Classic (as in Tsunagi) and 大きな駒 as the one term for big pieces (the kanji beside the English name is now 大きな駒 too).
-- **puzzle shikaku**: The English origin names the publisher's own Japanese title for this puzzle. The Japanese leaves it out, because it is a trademark (TERMS.md); is that how John wants it?
-- **puzzle akari**: The English origin names the publisher's own Japanese title for this puzzle. The Japanese leaves it out, because it is a trademark (TERMS.md); is that how John wants it?
-- **puzzle loop**: The English origin and last rule name other places' titles for this puzzle. The Japanese keeps the names the English gives in Latin letters and adds no Japanese brand name (TERMS.md): is that how John wants it?
-- **puzzle hitori**: The English origin names the publisher's own Japanese title for this puzzle. The Japanese leaves it out, because it is a trademark (TERMS.md); is that how John wants it?
-- **puzzle crossSums**: The English origin and last rule name other places' titles for this puzzle. The Japanese keeps the names the English gives in Latin letters and adds no Japanese brand name (TERMS.md): is that how John wants it?
-- **puzzle regions**: The English origin and last rule name other places' titles for this puzzle. The Japanese keeps the names the English gives in Latin letters and adds no Japanese brand name (TERMS.md): is that how John wants it?
+- **puzzle shikaku**: The English origin names the publisher's own Japanese title for this puzzle. The Japanese leaves it out, because it is a trademark (TERMS.md); is that how the owner wants it?
+- **puzzle akari**: The English origin names the publisher's own Japanese title for this puzzle. The Japanese leaves it out, because it is a trademark (TERMS.md); is that how the owner wants it?
+- **puzzle loop**: The English origin and last rule name other places' titles for this puzzle. The Japanese keeps the names the English gives in Latin letters and adds no Japanese brand name (TERMS.md): is that how the owner wants it?
+- **puzzle hitori**: The English origin names the publisher's own Japanese title for this puzzle. The Japanese leaves it out, because it is a trademark (TERMS.md); is that how the owner wants it?
+- **puzzle crossSums**: The English origin and last rule name other places' titles for this puzzle. The Japanese keeps the names the English gives in Latin letters and adds no Japanese brand name (TERMS.md): is that how the owner wants it?
+- **puzzle regions**: The English origin and last rule name other places' titles for this puzzle. The Japanese keeps the names the English gives in Latin letters and adds no Japanese brand name (TERMS.md): is that how the owner wants it?
 
 ## Every line
 

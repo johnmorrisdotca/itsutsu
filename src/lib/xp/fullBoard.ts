@@ -13,7 +13,7 @@ import type { BoardDay, BoardGame, BoardStone } from "./fullBoard.types";
 /**
  * A FULL BOARD, KEPT MOVING — DECIDED WITHOUT A DATABASE OR A CLOCK.
  *
- * John: "awards for playing 20 games at a time first time. award for clearing
+ * The owner: "awards for playing 20 games at a time first time. award for clearing
  * out your 20 games in 1 day (since they're moving games along) having 20 games
  * for 1 week straight and making moves every day 15 day award. 30 day award 60
  * 120 250 500 1000 if a user is clearing out all possible games in a day when
@@ -32,12 +32,12 @@ import type { BoardDay, BoardGame, BoardStone } from "./fullBoard.types";
  * opponent — not yourself, and not an empty seat — has made at least one move.
  * A game counts from that opponent's first move until it ends. So a pile of
  * posted seats nobody took is not a full board, nor is a hot-seat game or one
- * against yourself; a computer opponent counts (John: "probably full"). "At any
+ * against yourself; a computer opponent counts (the owner: "probably full"). "At any
  * moment of the day" means a game finishing normally does not break a day, as
  * long as the board was full at some point in it.
  *
  * **KEPT UP** is judged on the member's own turns only, which is the fairness
- * John asked for: at the day's end, no game had been waiting on this member's
+ * the owner asked for: at the day's end, no game had been waiting on this member's
  * move for more than twenty-four hours. A slow opponent can never cost anybody
  * anything, because a game waiting on THEM is not looked at. And resigning or
  * abandoning a game is not a way to clear one: a game that ended during the day

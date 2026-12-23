@@ -62,7 +62,7 @@ this plan was written the same day that door was landing.
 # BOARD_TOKEN="replace_me"
 ```
 
-John adds the real value to `.env` and to Vercel (`vercel env add BOARD_TOKEN production`
+The owner adds the real value to `.env` and to Vercel (`vercel env add BOARD_TOKEN production`
 works with the `VERCEL_TOKEN` in `.env`; say in your reply whether you did
 this or need him to).
 

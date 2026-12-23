@@ -30,7 +30,7 @@ const TILE_MARKS: Partial<Record<PuzzleKind, Readonly<Record<number, string>>>> 
  * from: `BoardPicker`, with the big number in the board's own lattice
  * (`BoardSizeMark`), the chosen mark, and a name for what the size is for.
  *
- * John, 2026-09-24, on these tiles as they first shipped — a picture of their
+ * The owner, 2026-09-24, on these tiles as they first shipped — a picture of their
  * own with "4×4" printed under it: "Why does those size boards look different
  * than every other single size board we have ever created." They were drawn by
  * a second component the puzzles brought with them; `boardSizeMark.coverage`

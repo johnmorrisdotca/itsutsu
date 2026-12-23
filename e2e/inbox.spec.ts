@@ -5,7 +5,7 @@ import { gamesMade, namesPlayedUnder } from "./tidy";
 import { ready, readyHere } from "./support";
 
 /**
- * THE INBOX: what happened while you were away (John, 2026-09-16, after
+ * THE INBOX: what happened while you were away (the owner, 2026-09-16, after
  * ItsYourTurn's). Two members nobody else has met; the things that happen to
  * them are done through the doors a player uses — a challenge asked, declined
  * by clicking on /play, a game resigned, a note sent with a word in it — and

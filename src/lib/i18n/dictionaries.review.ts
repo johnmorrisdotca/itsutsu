@@ -14,7 +14,7 @@ import type { Locale } from "./i18n.types";
  *
  * They are two files rather than one because they carry different risk, and
  * the difference is invisible once they are joined: `JA_ALREADY_SAID` is
- * John's own kanji, already published on the site, and `JA_DRAFTED` is text a
+ * the owner's own kanji, already published on the site, and `JA_DRAFTED` is text a
  * machine wrote that no Japanese reader has seen. Joining them here rather
  * than writing one file is what keeps that line drawn where anybody can find
  * it — and `japanese.coverage.test.ts` refuses a key claimed by both halves,

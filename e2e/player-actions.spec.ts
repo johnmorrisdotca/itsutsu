@@ -42,7 +42,7 @@ test.describe("the actions on a player's page", () => {
 
   test("offers a computer player a game and the star, never an ignore", async ({ page }) => {
     // Playing one is the reason it is listed, and every member can be kept as a
-    // buddy (John, 2026-10-01: "ALL members should be addable"). Ignoring a
+    // buddy (the owner, 2026-10-01: "ALL members should be addable"). Ignoring a
     // program is not a thing anybody means.
     await page.goto("/players/kyu");
     const actions = page.getByTestId("player-actions");

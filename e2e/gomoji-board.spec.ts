@@ -5,7 +5,7 @@ import { joinQuery, playPath, PUZZLE_SLUGS } from "../src/lib/gomoku/slugs";
 import { freshPuzzleSeed, ready } from "./support";
 
 /**
- * TWO THINGS JOHN ASKED FOR ON A GOMOJI BOARD, 2026-09-25, BESIDE A REAL
+ * TWO THINGS THE OWNER ASKED FOR ON A GOMOJI BOARD, 2026-09-25, BESIDE A REAL
  * GOMOKU BOARD: the same board colour picker Reversi and Gomoku boards have,
  * and, in the Gomoku style, the dark star-point dots and the dark play-area
  * border those boards draw. See `GomojiGrid.tsx`.
@@ -15,7 +15,7 @@ test("a Gomoji board offers the board colour picker, and its Gomoku style marks 
   await page.goto(`/games/${PUZZLE_SLUGS.gomoji}/play?size=5&level=easy&seed=${seed}`);
   await ready(page, "puzzle-play");
 
-  // Neither the board's letters nor the keys can be selected as text (John, 2026-09-26).
+  // Neither the board's letters nor the keys can be selected as text (the owner, 2026-09-26).
   await expect(page.getByTestId("puzzle-grid")).toHaveCSS("user-select", "none");
   await expect(page.getByTestId("word-keyboard")).toHaveCSS("user-select", "none");
 
@@ -53,7 +53,7 @@ test("a Gomoji board offers the board colour picker, and its Gomoku style marks 
 });
 
 /**
- * AND BOTH ARE CHOSEN AT SET-UP. John, 2026-09-26: "Why is the preview board
+ * AND BOTH ARE CHOSEN AT SET-UP. The owner, 2026-09-26: "Why is the preview board
  * not red??? where is the Reversi / Gomoku / Tiles options in our Options…?
  * also board isn't red when playing either." The colour and the style picked
  * on the set-up screen draw the preview at once and open the game in them.
@@ -85,7 +85,7 @@ test("the colour and the style chosen at set-up draw the preview and open the ga
 });
 
 /**
- * THE BORDER SURROUNDS THE PLAY AREA IN EVERY STYLE. John, 2026-09-26,
+ * THE BORDER SURROUNDS THE PLAY AREA IN EVERY STYLE. The owner, 2026-09-26,
  * CRITICAL, on Gomoji Kana in Tiles: the border started at the board's left
  * edge and cut through the tiles, because the tiles stand centred and the
  * border did not. Measured on the page, not read off the numbers that drew it.

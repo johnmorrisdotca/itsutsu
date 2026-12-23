@@ -9,7 +9,7 @@ import { gamesMade, namesPlayedUnder } from "./tidy";
 /**
  * TWO PEOPLE AT TWO PHONES, AND THE MOVE ARRIVING QUICKLY.
  *
- * John, 2026-09-26, playing a friend phone to phone: "Waiting 15 seconds is too
+ * The owner, 2026-09-26, playing a friend phone to phone: "Waiting 15 seconds is too
  * long." So a board asks every three seconds while the player it waits on has
  * been on the site in the last two minutes, and every fifteen otherwise
  * (`POLL_FAST_MS`, `PRESENT_WITHIN_MS`). The choice between them is held by

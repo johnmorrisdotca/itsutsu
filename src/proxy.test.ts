@@ -104,7 +104,7 @@ describe("the paths that stay open", () => {
       "/games/hex/rules",
       "/games/hex/family",
       "/games/hex/background",
-      // The beta testers, thanked in public: John, 2026-09-24.
+      // The beta testers, thanked in public: the owner, 2026-09-24.
       "/thanks",
       // What the site keeps and who sees it, for the reader with no invite yet.
       "/privacy",
@@ -137,7 +137,7 @@ describe("the paths that stay open", () => {
   /*
    * The feed names members — the reader's buddies, and the adults whose games
    * finished lately — so it is behind the gate with the players and the
-   * ladders: John, 2026-09-22, a visitor with no invite sees games, never people.
+   * ladders: the owner, 2026-09-22, a visitor with no invite sees games, never people.
    */
   it("holds the feed shut", () => {
     for (const path of ["/feed"]) {

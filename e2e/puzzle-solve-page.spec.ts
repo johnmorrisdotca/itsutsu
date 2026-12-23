@@ -11,7 +11,7 @@ import { loadEveryWordList } from "./wordLists";
 test.beforeAll(loadEveryWordList);
 
 /**
- * A FINISHED PUZZLE OPENS AS IT ENDED. John, 2026-09-25: "Drilldown into
+ * A FINISHED PUZZLE OPENS AS IT ENDED. The owner, 2026-09-25: "Drilldown into
  * solved puzzles doesn't work. Sudoku I couldn't see a game." A row on the
  * Puzzles tab led to the list it was in; now it opens the puzzle itself, its
  * grid as it was finished and how it went — and only for its solver.
@@ -71,7 +71,7 @@ test("a word not found opens from Your words with its guesses on the grid", asyn
 });
 
 /*
- * John, 2026-09-25: "The Gomoji leaderboards do not mention how many guesses a
+ * The owner, 2026-09-25: "The Gomoji leaderboards do not mention how many guesses a
  * time took... show a time but also the number (like 3/6 guesses, 4/7)." A word
  * found on its second guess at hard, five letters, reads 2/6 wherever its time
  * is shown: the member's own list, the solve's page, and the fastest board's

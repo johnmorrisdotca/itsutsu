@@ -140,12 +140,12 @@ export async function Row({
         row's link is stretched under the card and the names sit above it —
         the same construction the record table uses, because a link inside a
         link is not a thing a browser will render. The button at the far end
-        says so in words — Your move, or Open: John's "you play your move, then
+        says so in words — Your move, or Open: the owner's "you play your move, then
         the next game opens up" starts with seeing which rows are doors.
       */}
       <Link href={href} data-card-link="" className="absolute inset-0 rounded-lg" aria-label={say.say("mine.rowAria", { black, white })} />
       {/*
-        The board, so the queue can be scanned rather than read. John: "it's
+        The board, so the queue can be scanned rather than read. The owner: "it's
         all just text. very ugly and hard to scan." A Reversi board and a
         Gomoku board are different at a glance and the words were not. Under
         the row's link, in flow, so it is part of the target and not a stop.
@@ -159,7 +159,7 @@ export async function Row({
       <span className="flex min-w-0 flex-1 basis-48 flex-col gap-0.5">
         {/*
           A PASS-AND-PLAY GAME LEADS WITH THE GAME, not "Player 1 vs Player 2":
-          both seats are whoever is at this screen (John, 2026-09-25: "It's
+          both seats are whoever is at this screen (the owner, 2026-09-25: "It's
           also weird saying Player 1 vs Player 2… then why is it even there").
         */}
         {named ? (
@@ -228,18 +228,18 @@ export async function Row({
       </span>
       {/*
         THE CONTROLS KEEP TOGETHER, at the row's far end: on a phone they drop
-        under the words as one line rather than squeezing the words (John,
+        under the words as one line rather than squeezing the words (the owner,
         2026-09-25: "you didn't think of MOBILE!!!"). Never wider than the card.
       */}
       <span className="ml-auto flex max-w-full min-w-0 shrink-0 items-center gap-2" data-width-reason="the row's own controls, at the end of the line; max-w-full only keeps a question opened here (Resign) inside the card on a phone">
         {/*
-          WHAT THE GAME EARNED, on a finished game's row: John, 2026-09-25, "For
+          WHAT THE GAME EARNED, on a finished game's row: the owner, 2026-09-25, "For
           all completed games… show the XP Earned… these tables will be much more
           interesting." Large enough to read at a glance, like a score.
         */}
         {/*
           AND WHAT IT DID TO THE READER'S RATING AT THIS GAME, "+12" or "−8",
-          where the game moved one (John, 2026-09-25: "the Scoring System earned,
+          where the game moved one (the owner, 2026-09-25: "the Scoring System earned,
           that 1600 thingy like +10, -10"). Nothing where it moved none.
         */}
         {group === "finished" && (seat === STONES.black ? game.blackRatingChange : game.whiteRatingChange) !== null ? (
@@ -299,7 +299,7 @@ export async function Row({
         </Link>
         {/*
           RESIGN IS NEVER ONE PRESS FROM THE LIST: it is in the row's "⋯", and
-          still asks (`ConfirmButton`, whose question wraps inside the menu). John,
+          still asks (`ConfirmButton`, whose question wraps inside the menu). The owner,
           2026-09-26: "That is a bad experience… Resignation and any other button
           should be in a Settings menu." Calling off an empty board is offered even
           where resigning is not: a host who says nobody may walk away means a

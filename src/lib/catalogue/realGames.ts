@@ -9,7 +9,7 @@ import { NOT_A_REFUSED_OFFER } from "@/lib/history/offers";
 import { prisma } from "@/lib/prisma";
 
 /**
- * A GAME'S OWN ART, made of its real games (John, 2026-09-10): "like a visual
+ * A GAME'S OWN ART, made of its real games (the owner, 2026-09-10): "like a visual
  * tab for that game." The final positions of the last few games of it that
  * were played out, as a mosaic on its page — the record made visible, and it
  * changes as the game is played.

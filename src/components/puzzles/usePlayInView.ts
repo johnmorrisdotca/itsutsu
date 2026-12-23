@@ -7,7 +7,7 @@ const MARGIN = 8;
 
 /**
  * THE ROW BEING TYPED AND THE KEYS BOTH ON THE SCREEN WHILE A WORD IS TYPED.
- * John, 2026-09-25, on an iPhone, the board at full width and the keys under
+ * The owner, 2026-09-25, on an iPhone, the board at full width and the keys under
  * it: "Why don't we see the chars we type?" — the row being typed had gone
  * above the top while the keys filled the view.
  *

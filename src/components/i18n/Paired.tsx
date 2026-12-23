@@ -19,7 +19,7 @@ import { useSpeaker } from "./LocaleProvider";
  *                              kanji IS the word and the English beside it
  *                              would be the same thing said twice.
  *
- * The Japanese costs nothing and carries no risk: it is the kanji John
+ * The Japanese costs nothing and carries no risk: it is the kanji the owner
  * already wrote, already on the site, already read. Nothing here is
  * translated and nothing here needs a Japanese reader to check it.
  */

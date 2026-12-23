@@ -22,12 +22,12 @@ export async function generateMetadata() {
 /**
  * THANK YOU, TO THE PEOPLE TESTING THE SITE.
  *
- * John, 2026-09-24: testers give their time to a site that charges nothing,
+ * The owner, 2026-09-24: testers give their time to a site that charges nothing,
  * and they should find a place that credits them, written so they feel it was
  * worth it. By the name they play under, and only because they asked to be
  * named: see `BETA_TESTERS`.
  *
- * OPEN TO EVERYBODY. John, 2026-09-24: "Yes, all Thanks pages should be
+ * OPEN TO EVERYBODY. The owner, 2026-09-24: "Yes, all Thanks pages should be
  * public." A thank-you only members can read thanks nobody in public, and
  * every name here was put here by its owner asking, so this is the one open
  * page that names members. It is still careful about how: the player pages
@@ -90,7 +90,7 @@ export default async function ThanksPage() {
       {/*
         The page's second job, said as fully as the front page says it: the Beta
         badge on every page leads here, so this is where a curious visitor lands.
-        John, 2026-09-24: "so the page isn't just about thanks but about getting
+        The owner, 2026-09-24: "so the page isn't just about thanks but about getting
         more beta testers."
       */}
       <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="thanks-join" id="join">

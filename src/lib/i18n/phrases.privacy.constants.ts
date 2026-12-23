@@ -8,7 +8,7 @@
  * figure is never typed into a sentence.
  *
  * Legal text and text about children and consent: the Japanese is read by the reviewer agent and is also listed on
- * the review sheet for a native reader, which John decides when a person has read.
+ * the review sheet for a native reader, which the owner decides when a person has read.
  *
  * One area of the phrase catalogue, joined into `PHRASES` by `i18n.constants.ts`.
  */

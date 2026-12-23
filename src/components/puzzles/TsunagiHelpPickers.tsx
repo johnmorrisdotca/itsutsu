@@ -21,7 +21,7 @@ const CHEATS: readonly { choice: TsunagiCheatsChoice; label: PhraseKey; kanji: s
 
 /**
  * HELP, CHOSEN BEFORE A LEVEL IS STARTED: how a level's explosions are played,
- * and whether Cheat is offered. John's rows: "a set-up option to soften or
+ * and whether Cheat is offered. The owner's rows: "a set-up option to soften or
  * switch them off", and Cheat "offered only when 'Allow cheating' was chosen
  * before the game started". Each says, beside it, what a solve made with it
  * costs (`solveHelp.ts`), so nobody finds out from a solve with no points.

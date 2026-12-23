@@ -9,7 +9,7 @@ import { CASUAL_SLUGS, GAME_SLUGS, HOUSEKI_SLUGS, PARTY_SLUGS, PUZZLE_SLUGS } fr
 /**
  * EVERY PLAY IS IN THE SURVEY THAT HOLDS JUST THE BOARD TO A DESK'S WINDOW.
  *
- * John, 2026-09-29: "is so big we see scrollbars in desktop. It should
+ * The owner, 2026-09-29: "is so big we see scrollbars in desktop. It should
  * probably be slightly less." `e2e/bare-board.spec.ts` opens every play as
  * just the board at 1280×800 and 1920×1080 and fails when the modal scrolls or
  * leaves an empty column. A survey is only as good as its list, and a new

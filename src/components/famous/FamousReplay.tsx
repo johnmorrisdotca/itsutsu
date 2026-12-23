@@ -20,7 +20,7 @@ import { BoardFocus } from "@/components/board/BoardFocus";
 /**
  * A FAMOUS GAME, STEPPED THROUGH: the board at any move, the scrubber a
  * finished game has (`ReplayScrubber`) and the list of moves (`PlayedMoves`),
- * each move a place to go. John, 2026-09-25: the famous games showed pictures
+ * each move a place to go. The owner, 2026-09-25: the famous games showed pictures
  * and no moves; he asked for the record and the scrubber the practice pages
  * use, and for no second one to be built.
  *

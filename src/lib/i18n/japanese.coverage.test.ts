@@ -70,7 +70,7 @@ describe("the two kinds of Japanese stay apart", () => {
     const both = PHRASE_KEYS.filter(
       (key) => JA_DRAFTED[key] !== undefined && JA_ALREADY_SAID[key] !== undefined,
     );
-    expect(both, "a phrase cannot be both John's own word and a machine's").toEqual([]);
+    expect(both, "a phrase cannot be both the owner's own word and a machine's").toEqual([]);
   });
 
   it("leaves no phrase without Japanese at all", () => {
@@ -156,7 +156,7 @@ describe("Japanese a machine wrote", () => {
     }
   });
 
-  /* John, 2026-10-06 (TERMS.md): the computer is コンピュータ, one word, in every phrase. */
+  /* The owner, 2026-10-06 (TERMS.md): the computer is コンピュータ, one word, in every phrase. */
   it("says a computer as コンピュータ, never コンピューター", () => {
     for (const key of drafted) expect(JA_DRAFTED[key]?.text ?? "", key).not.toMatch(/コンピューター/);
   });
@@ -173,7 +173,7 @@ describe("who has read the Japanese a machine wrote", () => {
    * WHEN THIS FAILS for a phrase you just added: run `japanese-reviewer` over
    * it, apply its fixes, and stamp the entry with `review: { by: "agent", on }`
    * (today's date). If the reviewer cannot decide, leave `review` out and give
-   * the entry an `ask` that tells John what he has to choose.
+   * the entry an `ask` that tells the owner what he has to choose.
    */
   it("leaves no phrase drafted without a question to answer", () => {
     const unaccounted = drafted.filter((key) => {
@@ -193,7 +193,7 @@ describe("who has read the Japanese a machine wrote", () => {
     }
   });
 
-  it("never stamps a phrase that is still a question for John", () => {
+  it("never stamps a phrase that is still a question for the owner", () => {
     /*
      * An `ask` with no `review` is an open decision; the same phrase read by
      * the agent carries an `ask` only to recommend a native read. What is not
@@ -316,7 +316,7 @@ describe("the review sheet somebody is handed", () => {
 
   /*
    * The Review column, and the lines a person has to act on first. The sheet is
-   * the only thing John can hand a reader, so what is unread, who read what,
+   * the only thing the owner can hand a reader, so what is unread, who read what,
    * and what waits for a decision have to be on it and at the top of it.
    */
   it("shows who read each phrase, and lists what waits for a person first", () => {

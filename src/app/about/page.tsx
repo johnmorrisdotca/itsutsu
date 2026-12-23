@@ -22,7 +22,7 @@ export async function generateMetadata() {
  *
  * IT USED TO BE ONE PAGE OF ELEVEN SECTIONS, 28,589 pixels tall on a phone —
  * thirty-four screens — so the computer players and the elder sites were
- * written for readers who would never scroll that far. John's standing rule is
+ * written for readers who would never scroll that far. The owner's standing rule is
  * tabs rather than a long page, and this was the page that most needed it.
  *
  * The open chapter is in the address (a path: /about/<chapter>, `tabs.ts`), so it can be linked to and

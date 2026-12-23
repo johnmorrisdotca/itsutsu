@@ -112,7 +112,7 @@ function GuideRow({ example, name, children }: { example: ReactNode; name?: stri
 
 /**
  * THE COLOUR GUIDE of the word games, a labelled button on the game itself and
- * the page it opens. John, 2026-11-02, after losing a kana game: "there should
+ * the page it opens. The owner, 2026-11-02, after losing a kana game: "there should
  * be instructions that any age person can click to bring up to see what the
  * meanings are of the 4 colours on the board and the keyboard… the up and down
  * arrows… a better design is needed for this."

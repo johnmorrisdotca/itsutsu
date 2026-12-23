@@ -1,5 +1,5 @@
 /**
- * THE WORDMARK ON THE PICTURE'S BAR. John, 2026-09-26, on the game as one
+ * THE WORDMARK ON THE PICTURE'S BAR. The owner, 2026-09-26, on the game as one
  * picture: "Itsutsu Game Viewer branding should be using my Logo, not some
  * random font and text." The picture is one SVG string, drawn with no request
  * and rasterised in the browser, so the logo is carried inside it rather than

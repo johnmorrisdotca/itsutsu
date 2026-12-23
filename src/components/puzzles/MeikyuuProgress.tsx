@@ -20,7 +20,7 @@ export function progressName(size: number, label: (size: number) => string, say:
 
 /**
  * HOW MANY LEVELS OF EACH SIZE ARE SOLVED, one row a size: its name, a bar, "12 of 256", and a mark when it is whole
- * (`completion.ts`, John, 2026-10-02: "encouraging people to finish them all"). Nothing is locked; this is what there is to
+ * (`completion.ts`, the owner, 2026-10-02: "encouraging people to finish them all"). Nothing is locked; this is what there is to
  * finish. The rows keep their places whatever is solved, so choosing a size or solving a level moves nothing, and the bar is
  * drawn at the share done with the figures beside it for anybody who cannot see the bar. `holds` is how many rows' room to keep.
  */

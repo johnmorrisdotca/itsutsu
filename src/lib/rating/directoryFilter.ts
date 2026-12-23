@@ -51,7 +51,7 @@ export type DirectoryFilter = {
  * whole difficulty is that nobody is about. A default that hides the one thing
  * a quiet evening needs is not a neutral default.
  *
- * John's call. `DIRECTORY_WHO_LIST` is ordered to match, so the bar reads as
+ * The owner's call. `DIRECTORY_WHO_LIST` is ordered to match, so the bar reads as
  * what it now is: everybody, then the two narrowings.
  */
 export const NO_FILTER: DirectoryFilter = {

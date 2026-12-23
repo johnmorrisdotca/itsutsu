@@ -12,7 +12,7 @@ import { BetaAsk } from "./BetaAsk";
 /**
  * THE BETA, SAID PLAINLY, WITH THE TWO WAYS IN.
  *
- * John, 2026-09-24: both sites are in beta, charge nothing, are invite only,
+ * The owner, 2026-09-24: both sites are in beta, charge nothing, are invite only,
  * and need people to test them — and a visitor should be able to find how to
  * ask for an invite and how to help from the front page. The only way to ask
  * was a folded line at the foot of /join, a page a stranger reaches only by

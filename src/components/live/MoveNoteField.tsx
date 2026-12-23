@@ -14,7 +14,7 @@ export type MoveNote = { emoji: ReactionEmoji; text: string | null };
 /**
  * A NOTE WITH THE MOVE, offered at the moment of moving.
  *
- * John, 2026-09-16: ItsYourTurn puts a message box on the move screen, "right
+ * The owner, 2026-09-16: ItsYourTurn puts a message box on the move screen, "right
  * where you are already deciding"; ours were further down the page, under the
  * board, where nobody looks while they are choosing a move. So the move bar
  * offers one, shut until asked for so the bar stays small on a phone, and it

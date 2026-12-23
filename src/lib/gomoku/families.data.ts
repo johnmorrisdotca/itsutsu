@@ -50,7 +50,7 @@ export const GAME_FAMILIES: GameFamily[] = [
   {
     key: "flips",
     /*
-     * FLIPS AND CAPTURES, WHICH WERE TWO SHELVES. John, 2026-09-22: "Flips and
+     * FLIPS AND CAPTURES, WHICH WERE TWO SHELVES. The owner, 2026-09-22: "Flips and
      * Captures are kind of the same concept - so same family might be best."
      * They are: in both, a stone you have already played stops being yours
      * because of what the other side does next — bracketed and turned in
@@ -87,14 +87,14 @@ export const GAME_FAMILIES: GameFamily[] = [
     /*
      * The blurb says "a board that does not behave" rather than "five in a
      * row on a board that does not behave", because the shelf stopped being
-     * about five in a row. John, 2026-09-22: "shouldn't Strange boards also
+     * about five in a row. The owner, 2026-09-22: "shouldn't Strange boards also
      * include all Hex boards, Rhombus? even possibly chinese checkers." A
      * reader opening this shelf wants the boards that do not look like a
      * board, and the three on the hexagon lattice are the strangest here —
      * they were reachable only through the family each one is scored by,
      * which is not how anybody looks for them.
      *
-     * AND THE QUEUE AND TWIST GAMES CAME HERE TOO. John, 2026-09-22: "We can
+     * AND THE QUEUE AND TWIST GAMES CAME HERE TOO. The owner, 2026-09-22: "We can
      * probably merge Pieces/Twists with Strange Boards as one family." They
      * belong: a board you may only fill two squares of at a time, and a board
      * that rotates a quarter of itself after every stone, are boards that do
@@ -121,7 +121,7 @@ export const GAME_FAMILIES: GameFamily[] = [
   {
     key: "territory",
     /*
-     * GO AND HEX, WHICH WERE A SHELF EACH HOLDING ONE GAME. John, 2026-09-22:
+     * GO AND HEX, WHICH WERE A SHELF EACH HOLDING ONE GAME. The owner, 2026-09-22:
      * "Territory/Connections (for Go and Hex) could be same family as well."
      * Both ask the same question and neither asks for a line: put stones down
      * and never move them, and win by what you have CLAIMED when nobody can
@@ -132,7 +132,7 @@ export const GAME_FAMILIES: GameFamily[] = [
      * `territory` keeps the key. Neither old key has a single row on the live
      * ledger, so this one was free either way.
      *
-     * AND THE RACES CAME HERE TOO. John, 2026-09-24, making room for an eighth
+     * AND THE RACES CAME HERE TOO. The owner, 2026-09-24, making room for an eighth
      * family of number puzzles under the cap of eight: "merge Races +
      * Territory to mix Go, Halma, etc.. find a good merged name, if possible.
      * Could still be territory or Races & territory, you can decide." What
@@ -166,7 +166,7 @@ export const GAME_FAMILIES: GameFamily[] = [
   {
     key: "numbers",
     /*
-     * THE PUZZLES. John, 2026-09-24: "adding a new category to the site.
+     * THE PUZZLES. The owner, 2026-09-24: "adding a new category to the site.
      * Numbers... for introducing Sudoku." One person, one grid, one answer:
      * nothing here is a game between two colours, and the engine plays
      * none of it. Each is a `PuzzleKind` (`src/lib/puzzles/`), catalogued
@@ -185,7 +185,7 @@ export const GAME_FAMILIES: GameFamily[] = [
     blurb: "Puzzles for one: a grid or a board, a few givens, and an answer to work out. Solve it on your own, against the clock.",
     /*
      * TOBIISHI 飛び石 (2026-10-05) is the eighth, and the shelf is full. Peg solitaire is a puzzle for one with a
-     * board you take pegs from, which is what John asked for on Small boards (shown there as a guest,
+     * board you take pegs from, which is what the owner asked for on Small boards (shown there as a guest,
      * `ALSO_LISTED_IN`): a puzzle's home must be a family of puzzles (`puzzles.coverage.test.ts`: a puzzle's
      * ladder and record would show a blank on a board game's shelf), and this one and Logic puzzles are the two
      * with room or near it. Logic puzzles is full at eight, so it is here, and the next puzzle needs a shelf.
@@ -195,7 +195,7 @@ export const GAME_FAMILIES: GameFamily[] = [
   {
     key: "logic",
     /*
-     * LOGIC PUZZLES. John, 2026-09-28: "I think more games is nice." Numbers
+     * LOGIC PUZZLES. The owner, 2026-09-28: "I think more games is nice." Numbers
      * held its eight, the most a shelf shows, so the grid puzzles that are not
      * a Number Place — islands and bridges first, then a picture to uncover
      * from its row and column counts, walls of sea around numbered islands,
@@ -208,15 +208,15 @@ export const GAME_FAMILIES: GameFamily[] = [
      * university course; 理詰め is the word for how a person actually solves
      * one of these, and it sits beside 落とし and 変盤 as an everyday word.
      *
-     * NOTHING MOVED IN, until John moved one. Hidden Stones and Black and
+     * NOTHING MOVED IN, until the owner moved one. Hidden Stones and Black and
      * White would sit here as well as they sit in Numbers — neither has a
      * digit in it — and Tsunagi, our Numberlink, is a logic puzzle living in
      * Other. Each stayed where it was: a first solve of each had already paid
      * `firstOfFamily` under its family's key, and moving one makes that
      * family's award a thing a newcomer earns from a different set of games
-     * than everybody before. That was said, and left to John.
+     * than everybody before. That was said, and left to the owner.
      *
-     * Both moved here on 2026-10-01. John: "Hidden Stones isn't really a
+     * Both moved here on 2026-10-01. The owner: "Hidden Stones isn't really a
      * numbers game. doesn't make sense there", then "black and white is a
      * logic puzzle i guess". One is a stone in every row, column and region,
      * the other half of each colour in every line; neither has a number in
@@ -233,7 +233,7 @@ export const GAME_FAMILIES: GameFamily[] = [
      * levels (2026-10-01) are numbered boards the same for everybody, as
      * Tsunagi's are, beside the boards it makes.
      *
-     * Tsunagi, Mahjong Solitaire and the cube joined it on 2026-10-01 (John,
+     * Tsunagi, Mahjong Solitaire and the cube joined it on 2026-10-01 (the owner,
      * the regroup that dissolved Tiles and Other): Tsunagi, our Numberlink,
      * is the logic puzzle that lived in Other, as the note above said it was;
      * Mahjong Solitaire is a reasoning game of free pairs and the cube a
@@ -249,7 +249,7 @@ export const GAME_FAMILIES: GameFamily[] = [
   {
     key: "pencil",
     /*
-     * PENCIL PUZZLES 鉛筆. John, 2026-10-05: "Pencil puzzles", the name of a new
+     * PENCIL PUZZLES 鉛筆. The owner, 2026-10-05: "Pencil puzzles", the name of a new
      * shelf for the grid puzzles of Kazu (`@johnmorrisdotca/kazu`): draw the
      * rectangles, place the bulbs, draw one loop, shade the repeats, add up the runs,
      * number the regions, and clear the mines of Jirai (`@johnmorrisdotca/jirai`).
@@ -277,7 +277,7 @@ export const GAME_FAMILIES: GameFamily[] = [
   {
     key: "cards",
     /*
-     * CARDS. John, 2026-09-29: "Let's create 3 new types of game (card,
+     * CARDS. The owner, 2026-09-29: "Let's create 3 new types of game (card,
      * mahjong, dominos)", and first of the cards "Solitair classic game". The
      * shelf for games played with the one deck the site draws
      * (`src/lib/cards/`, `src/components/cards/`): Solitaire first, a patience
@@ -308,7 +308,7 @@ export const GAME_FAMILIES: GameFamily[] = [
   {
     key: "table-cards",
     /*
-     * TABLE CARDS 場札. John, 2026-10-01, of two shelves on /games, Tricks and
+     * TABLE CARDS 場札. The owner, 2026-10-01, of two shelves on /games, Tricks and
      * Colour cards: "Uno type and Tricks games should be combined. I don't
      * like the Colour Cards category." One shelf for the card games a table
      * plays a card at a time, round one device with a computer in any empty
@@ -349,7 +349,7 @@ export const GAME_FAMILIES: GameFamily[] = [
   {
     key: "tables",
     /*
-     * TABLES 双六. Backgammon and its relatives (2026-10-01). John's late father
+     * TABLES 双六. Backgammon and its relatives (2026-10-01). The owner's late father
      * played thousands of games of them on two play-by-mail sites, and his kept
      * record on the Honors roll named every one of them as a game not played
      * here. They are played by Sugoroku (`@johnmorrisdotca/sugoroku`), the open-source
@@ -382,11 +382,11 @@ export const GAME_FAMILIES: GameFamily[] = [
   {
     key: "dice",
     /*
-     * DICE 賽子. John, 2026-09-30: "Did we create a dice rolling game [where]
+     * DICE 賽子. The owner, 2026-09-30: "Did we create a dice rolling game [where]
      * you just roll a dice and have fun that way?", and 2026-09-29: "several
      * misc. dice rolling games". A family for the games played with dice alone.
      *
-     * It was a shelf of its own until 2026-10-01, when John folded its three
+     * It was a shelf of its own until 2026-10-01, when the owner folded its three
      * games into Party games. It came back on 2026-10-31 with Pig, Ten Thousand, Liar's
      * Dice and Sayu, because the board row asks for a Dice family and seven dice
      * games cannot sit on a shelf of eight beside Party games' own four: the
@@ -408,7 +408,7 @@ export const GAME_FAMILIES: GameFamily[] = [
   {
     key: "party",
     /*
-     * PARTY GAMES. John, 2026-09-28, of Kumimoji's pass and play for up to
+     * PARTY GAMES. The owner, 2026-09-28, of Kumimoji's pass and play for up to
      * eight: "That's probably a new category, party games, and then the
      * Chinese checkers is a game for six people I believe and we should also
      * allow people to play that in a pass and play sort of way."
@@ -443,7 +443,7 @@ export const GAME_FAMILIES: GameFamily[] = [
      *
      * THE DICE GAMES JOINED IT, 2026-10-01. Dice (賽子, 2026-09-30) had been a
      * shelf of its own for Yacht, Pachisi and Dice War, all party games played
-     * round one device and never recorded. John: fold Dice into Party games.
+     * round one device and never recorded. The owner: fold Dice into Party games.
      * They were at home here until 2026-10-31, when four more dice games gave
      * them a shelf of their own again (see `dice` above).
      *
@@ -459,7 +459,7 @@ export const GAME_FAMILIES: GameFamily[] = [
      * Oware for two; and Tenka, world conquest for two to six.
      */
     /*
-     * 2026-10-01 (John): Dots and Boxes went to Small boards, Superghost to
+     * 2026-10-01 (the owner): Dots and Boxes went to Small boards, Superghost to
      * Word games, and Mexican Train came in from the dissolved Tiles family.
      */
     games: ["mancala", "tenka", "mexicanTrain", "gunjin"],
@@ -469,9 +469,9 @@ export const GAME_FAMILIES: GameFamily[] = [
   {
     key: "word-games",
     /*
-     * WORD GAMES 言葉遊び. Other (2026-09-25, John: "a special OTHER category"
+     * WORD GAMES 言葉遊び. Other (2026-09-25, the owner: "a special OTHER category"
      * for a word puzzle of our own) became Solo games the same day as Dice
-     * joined Party games, and on 2026-10-01 Word games, when John regrouped:
+     * joined Party games, and on 2026-10-01 Word games, when the owner regrouped:
      * Tsunagi went to Logic puzzles, and what is left is the games made of
      * letters. Gomoji, Kumimoji (a crossword of your own tiles, alone or up
      * to eight round one device), Koushi (words swapped into a lattice) and
@@ -487,7 +487,7 @@ export const GAME_FAMILIES: GameFamily[] = [
     title: "Word games",
     kanji: "言葉遊び",
     blurb: "Games made of letters: a hidden word to find in six guesses, in English, French, German or kana, a crossword to build from your own tiles, six words to swap into a lattice, a word to add letters to without finishing it, a country to name from its shape, flag or capital, and seven letters in a hive to make words from.",
-    /* One Gomoji: its languages and word lists are settings of it, chosen on its set-up (`gameSettings.ts`, John, 2026-09-28). */
+    /* One Gomoji: its languages and word lists are settings of it, chosen on its set-up (`gameSettings.ts`, the owner, 2026-09-28). */
     /* On the set-up screen since 2026-09-30: its puzzles each draw their own preview there (`PuzzleBoardPreview`). */
     /* Kuniate (2026-10-30): one card, with its outline, flag and capital chosen on its set-up. Letters are how it is answered: a name typed, in six guesses, as a Gomoji's word is. */
     games: ["gomoji", "kumimoji", "koushi", "superghost", "kuniate", "hachinosu"],

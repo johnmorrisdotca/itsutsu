@@ -15,7 +15,7 @@ const tidyAway = gamesMade();
  * A game posted for anyone to take was showing "White must move by … ·
  * overdue" beside "Waiting for White", with a live button to claim the turn
  * — against a White who did not exist yet. The nonsense on screen was the
- * half John saw; the half worth testing is that the claim could actually
+ * half the owner saw; the half worth testing is that the claim could actually
  * succeed and file a result against an empty chair.
  */
 test.describe("a game still waiting for somebody to sit down", () => {

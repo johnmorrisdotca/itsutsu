@@ -182,7 +182,7 @@ const GAME_FOR_SET_UP = {
  * The screen opens as a CONFIRMATION: every rule is the one that game was
  * played under, the opponent is the one who played it, and the colour is the
  * other one — a rematch swaps, because black moves first and in a
- * five-in-a-row that is worth measuring. Nothing is locked. John's whole
+ * five-in-a-row that is worth measuring. Nothing is locked. The owner's whole
  * reason for wanting this screen in front of a rematch was "I want to
  * definitely play Bob at Reversi, but I want to try that variant, and change
  * some rules", and a screen that would not let him is a screen that failed at
@@ -404,7 +404,7 @@ function draftOf(origin: {
  * freestyle game agreed at three in a row is a real game somebody played, and
  * a rematch of it that changed the clock would otherwise have come back needing
  * five — unwinnable on the board it was played on, which is exactly the shape
- * of bug John found in a rematched game of noughts and crosses. The seed comes
+ * of bug the owner found in a rematched game of noughts and crosses. The seed comes
  * too, so a variant that scatters obstacles scatters them the same way, and a
  * rematch on a different board would not be a rematch.
  */

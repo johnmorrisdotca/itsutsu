@@ -1,6 +1,6 @@
 # Email at itsutsu.com
 
-How the site receives and sends email, what it costs (nothing), and what John
+How the site receives and sends email, what it costs (nothing), and what the owner
 has to do to switch sending on. Written 2026-09-15 for the board rows
 `email-the-site-can-send-and-receive` and
 `say-that-we-will-bring-your-record-over`.
@@ -12,7 +12,7 @@ MX records are Namecheap's `eforward1`–`eforward5.registrar-servers.com`, and
 its SPF record includes `spf.efwd.registrar-servers.com`.
 
 - **hello@itsutsu.com** is the one public address. Namecheap forwards it to
-  John's own mailbox. The About page names it as a `mailto:` link, open to
+  the owner's own mailbox. The About page names it as a `mailto:` link, open to
   signed-out readers.
 - There is no inbound code: no webhook, no mailbox password, and nothing on the
   site reads mail.
@@ -21,7 +21,7 @@ its SPF record includes `spf.efwd.registrar-servers.com`.
 
 Resend's **Free plan**, as read from resend.com/pricing on **2026-09-15**:
 **3,000 emails a month, 100 a day, 3 domains, no card.** Anything beyond that
-needs a paid Resend plan, and the site must never need one. John: "I do not
+needs a paid Resend plan, and the site must never need one. The owner: "I do not
 want ANY things that will cost the site extra money."
 
 So the site's own caps sit well under the plan (`src/lib/mail/mail.constants.ts`,
@@ -29,7 +29,7 @@ each with its reason beside it):
 
 | Cap | Site | Resend Free | Why that number |
 | --- | --- | --- | --- |
-| Whole site, per UTC day | **50** | 100 | Half. The plan is per Resend *account*, which may send for another of John's domains. And if Resend's day doesn't start at midnight UTC, fifty on each side of its boundary still comes to a hundred. |
+| Whole site, per UTC day | **50** | 100 | Half. The plan is per Resend *account*, which may send for another of the owner's domains. And if Resend's day doesn't start at midnight UTC, fifty on each side of its boundary still comes to a hundred. |
 | Whole site, per UTC month | **1,000** | 3,000 | A third. Two of our months overlapping one of Resend's still stay under it, with room left for other domains. |
 | One member, per UTC day | **5** | — | Nobody inviting friends by hand needs more, and one person must not use up everybody's day. |
 | Invite requests, whole site, per UTC day | **5** | — | A form any visitor can reach is one a script can fill. Counted BEFORE the site's day, so a flood can take at most five of its fifty — and a hundred and fifty of its month. |
@@ -59,7 +59,7 @@ cap goes over it.
 - **Migration:** `prisma/migrations/20260915180000_email_send_counts`. It is
   additive: one new table, and no existing row or column touched. Before it
   reaches production it needs, as AGENTS.md says, a Neon branch, a DS1 dump,
-  and John's word.
+  and the owner's word.
 
 ### What language an email is in (ENJA-12)
 
@@ -85,7 +85,7 @@ beside a literal back-translation), so it reads in the language its reader saved
   *Me → People → Invite a friend*: one click sends one email to one address
   they typed, with a fresh one-use join link; the address isn't stored or
   logged. And a visitor's **"No invite? Ask for one"** on `/join` (0.249.0):
-  one email to `hello@itsutsu.com` with Reply-To set to the visitor, so John
+  one email to `hello@itsutsu.com` with Reply-To set to the visitor, so the owner
   answers by pressing Reply. It has its own caps (above), a hidden field and a
   signed three-second stamp that tell a script from a person without asking
   the person anything, and it is offered only while sign-up is invite-only.
@@ -145,14 +145,14 @@ one-use join link; rewriting that link to run through a tracking domain makes a
 note from a friend look like spam, needs a fifth DNS record, and tells us
 nothing we do not learn when the person joins.
 
-## John's steps, in order
+## The owner's steps, in order
 
 **Steps 1 to 3 were done on 2026-09-16.** The account is the existing `spxis`
 one, which already sends for wazadb.com — so the Free plan's **3,000 a month and
 100 a day are shared between the two sites**, which is exactly why this site's
 own caps are half of them. Free allows three domains; itsutsu.com is the second.
 
-1. ~~Create the Resend account~~ — done. The `spxis` account, john@spxis.com.
+1. ~~Create the Resend account~~ — done. The `spxis` account, the owner's address.
 2. ~~Add the domain~~ — done. Region us-east-1, return path `send`, tracking
    subdomain empty, click tracking off.
 3. ~~Add the DNS records~~ — done, and verified against live DNS: all four
@@ -173,8 +173,8 @@ own caps are half of them. Free allows three domains; itsutsu.com is the second.
    key back onto a laptop. AGENTS.md records the evening that behaviour once cost
    two people, when it read as a permissions problem instead.
 5. **Land the migration** `20260915180000_email_send_counts`: Neon branch
-   first, DS1 dump, John's word. **Redeploy.** A new environment variable reaches
+   first, DS1 dump, the owner's word. **Redeploy.** A new environment variable reaches
    the site only on the next deployment.
 6. **Try it once:** Me → People → Invite a friend → Email an invitation, to an
-   address of John's own. The email should come from noreply@itsutsu.com, and
+   address of the owner's own. The email should come from noreply@itsutsu.com, and
    replying to it should reach hello@itsutsu.com.

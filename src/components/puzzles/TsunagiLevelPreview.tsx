@@ -17,7 +17,7 @@ import type { TsunagiFill, TsunagiMarks } from "./puzzles.constants";
 import { TsunagiGrid } from "./TsunagiGrid";
 
 /**
- * THE CHOSEN LEVEL'S OWN BOARD, in the set-up's preview box. John, 2026-09-26:
+ * THE CHOSEN LEVEL'S OWN BOARD, in the set-up's preview box. The owner, 2026-09-26:
  * "the board should be a preview that changes with each choice: the chosen
  * level's board drawn in the preview box" — the rule every set-up keeps, that a
  * preview is always a live one (`PuzzleBoardPreview`, `BoardPreview`), in the

@@ -6,7 +6,7 @@ import { describe, expect, it } from "vitest";
 import { puzzleCopyReview } from "./puzzleCopyReview";
 
 /**
- * The review sheet for the words of puzzles (`docs/japanese-review-puzzles.md`): what John hands a reader of
+ * The review sheet for the words of puzzles (`docs/japanese-review-puzzles.md`): what the owner hands a reader of
  * Japanese, and so it has to be the text that ships. Regenerate with
  * `WRITE_JAPANESE_REVIEW=1 pnpm vitest run src/lib/i18n`, as the phrase table's
  * sheet is.

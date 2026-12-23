@@ -13,7 +13,7 @@ import { SELECTABLE } from "@/components/ui/ui.constants";
 /**
  * The moves of a game, in order — the 棋譜 itself.
  *
- * John asked for this twice: "WHERE ARE THE GAMES PLAYED WHEN VIEWING A GAME???
+ * The owner asked for this twice: "WHERE ARE THE GAMES PLAYED WHEN VIEWING A GAME???
  * where is the game history???" A practice game against yourself has listed its
  * moves all along, and the two places a REAL game is read — a match being
  * played, and a finished one — showed a board and a count and nothing else. The

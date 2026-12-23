@@ -14,7 +14,7 @@ import { ready, watchForCrashes } from "./support";
  * The profile form has told members for a long time that "city, country and
  * the time where you are show beside your name on the players page". The
  * country showed nowhere at all — it was written, stored, and never read.
- * John found it by setting his own to Canada and his mother's to Japan and
+ * The owner found it by setting his own to Canada and his mother's to Japan and
  * seeing neither.
  */
 test.describe("where somebody is", () => {
@@ -152,7 +152,7 @@ test.describe("where somebody is", () => {
 
   test("gives every computer player their flag as well", async ({ page }) => {
     /*
-     * John asked for this: they are players in their own right, so they get
+     * The owner asked for this: they are players in their own right, so they get
      * what every other player gets.
      *
      * Read from the ladder rather than written down. This test said three

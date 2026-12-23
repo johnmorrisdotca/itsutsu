@@ -20,7 +20,7 @@ import type { Speaker } from "@/lib/i18n/i18n";
  * desk the pass-and-play turn is (`KumimojiPartyTurn`), what they lay and lift
  * staying on this device until Draw, Done or Resign sends it to the table;
  * otherwise every player's table and hand, face up — all hands are visible,
- * John's word (2026-09-29) — as the pass screen's All tables shows them.
+ * the owner's word (2026-09-29) — as the pass screen's All tables shows them.
  *
  * The words are checked here, in this browser, with the word list loaded
  * here; the server takes this page's word for them and checks only that the

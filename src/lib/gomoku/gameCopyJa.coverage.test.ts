@@ -60,7 +60,7 @@ describe("the computer players speak Japanese", () => {
     expect(ja.native).toBe(english.native);
     expect(botProfile(tier, "en")).toBe(english);
     for (const text of [ja.strength, ja.blurb, botBio(tier, BOT_MEMBERS[tier].bio, "ja")]) {
-      // John, 2026-10-06: コンピュータ, never 機械, 棋士 or コンピューター.
+      // The owner, 2026-10-06: コンピュータ, never 機械, 棋士 or コンピューター.
       expect(text).not.toMatch(/機械|棋士|コンピューター/);
     }
     expect(botBio(tier, BOT_MEMBERS[tier].bio, "en")).toBe(BOT_MEMBERS[tier].bio);

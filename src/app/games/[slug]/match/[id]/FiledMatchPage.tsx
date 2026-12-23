@@ -318,7 +318,7 @@ function FiledMatch({
       {/*
         JUST THE BOARD leaves the board and its scrubber and nothing else: the
         title, the match, the head to head, the verdicts, the applause and the
-        conversation are all furniture around it (globals.css). John: "We don't
+        conversation are all furniture around it (globals.css). The owner: "We don't
         need the header and applause and chat probably."
       */}
       {/* Just the board's header: what this is and where it was played (`BoardMasthead`), drawn only in that mode. */}
@@ -378,7 +378,7 @@ function FiledMatch({
               clock and rules and reading as a confirmation — one press accepts
               it. The colour on the label is still the colour it will be, said
               here and said again there. The reason for the extra screen is
-              John's, and it is the whole point of it: "Perhaps you want to switch
+              the owner's, and it is the whole point of it: "Perhaps you want to switch
               over to a variant — you need this page so that you can say, I want
               to definitely play Bob at Reversi, but I want to try that variant,
               and change some rules." A rematch that could only be accepted

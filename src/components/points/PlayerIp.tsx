@@ -10,7 +10,7 @@ import { IpFigure } from "./IpFigure";
 /**
  * A PLAYER'S IP ON THEIR PAGE, beside their level and XP: the total they have
  * won, and where it puts them on the site's board, all time and this month,
- * each place a link to that board. John, 2026-09-25: "XP is site wide
+ * each place a link to that board. The owner, 2026-09-25: "XP is site wide
  * experience… IP aka Points is only about games. Pure ability" — so the page
  * that says how long somebody has been here also says how well they play.
  *

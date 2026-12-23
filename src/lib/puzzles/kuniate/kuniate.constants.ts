@@ -4,7 +4,7 @@ import type { PuzzleSpec } from "../puzzles.types";
 /*
  * KUNIATE'S SHARE OF THE PUZZLES' TABLES. One game with one card: an outline, a flag and
  * a capital are the three ways of asking, chosen on the set-up as a size is, so a day's
- * question and a table of fastest times stay apart underneath (John, 2026-09-28: "this is
+ * question and a table of fastest times stay apart underneath (the owner, 2026-09-28: "this is
  * the correct way we should handle our language variants or corpus variants."). The name
  * and the look are the site's own; the shapes, flags and names are its open-source packages'.
  */

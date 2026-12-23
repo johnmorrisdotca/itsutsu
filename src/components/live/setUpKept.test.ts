@@ -22,7 +22,7 @@ import type { KeptBase } from "./setUp.types";
 /**
  * THE SET-UP SCREEN'S ADDRESS, BOTH WAYS.
  *
- * John: "We need Memory when viewing Gaming pages... a refresh loses the Checkers
+ * The owner: "We need Memory when viewing Gaming pages... a refresh loses the Checkers
  * selections..." The screen now writes every choice into its address and starts
  * from it. The property that rests on is the round trip: the choices written and
  * read back are the choices made. A choice left out of the address is one that

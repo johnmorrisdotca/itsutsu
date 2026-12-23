@@ -146,7 +146,7 @@ export const XP_EVENT_SPECS: Record<XpEventType, XpEventSpec> = {
     points: 100,
     kanji: "帰還",
   },
-  /* A year of membership, and the milestones at five and ten. John approved
+  /* A year of membership, and the milestones at five and ten. The owner approved
      them, 2026-09-14, as the same awards a kept record earns for its years on
      another site: "every year on a site gives you something like 1000? with a 5
      year membership bonus 10000? and a 10 year membership 25000?" — applied to
@@ -225,7 +225,7 @@ export const XP_EVENT_SPECS: Record<XpEventType, XpEventSpec> = {
   },
 
   /* ── Beating somebody better than you ───────────────────────────────────
-     John's rule. One of the three, never two, chosen by `xpUpset.ts` from both
+     The owner's rule. One of the three, never two, chosen by `xpUpset.ts` from both
      ratings as they stood going into the game — the gap, and for the top band
      the opponent's own standing too. Priced as bands rather than worked out from
      the gap, so the most a win can add is the top price. Capped and riding the
@@ -254,7 +254,7 @@ export const XP_EVENT_SPECS: Record<XpEventType, XpEventSpec> = {
   /* ── The tour ───────────────────────────────────────────────────────────
      Every game and every family, most of them barely played. A first
      of anything is cheap and the SETS are dear: every game played is 5,000, a
-     family won is 300, and a single first win is John's 10. The six came to
+     family won is 300, and a single first win is the owner's 10. The six came to
      13,390 XP of the 23,440 available once-only — 2.3% of the ladder, a
      ceiling rather than a treadmill — and to 13,990 of 24,040 once the five
      draughts games joined Checkers, which the climb table in XP_DESIGN.md has
@@ -280,10 +280,10 @@ export const XP_EVENT_SPECS: Record<XpEventType, XpEventSpec> = {
     points: 5000,
     kanji: "全種",
   },
-  /* A family won is 300 — twice `firstOfFamily` — and the balance John left to us
+  /* A family won is 300 — twice `firstOfFamily` — and the balance the owner left to us
      ("winning a while famly? i dunno, look at balance and determine"). Winning
      every game in a family is far harder than playing one game of it, so the 20
-     it first paid, John's "double" a first win, left the harder feat paying less
+     it first paid, the owner's "double" a first win, left the harder feat paying less
      than the easier one; twice a family met makes it plainly the bigger
      achievement. NOT paid for a family of one game (Hex, Go): that is
      no completion, its one win is already paid by `firstWinAtVariant` and
@@ -309,7 +309,7 @@ export const XP_EVENT_SPECS: Record<XpEventType, XpEventSpec> = {
     kanji: "解決",
     cap: 6,
   },
-  /* A word played out to its last guess without being found. John,
+  /* A word played out to its last guess without being found. The owner,
      2026-09-25: "losing the game should give you 0 points... and you probably
      get at least 1 XP or something." A fifth of `puzzleSolved`, so trying is
      worth something and finding is worth far more; keyed on the grid like the
@@ -329,14 +329,14 @@ export const XP_EVENT_SPECS: Record<XpEventType, XpEventSpec> = {
   },
 
   /* ── Milestones at one game ─────────────────────────────────────────────
-     John, 2026-09-14: "we can also give awards for EACH variant, like 10 WINS,
+     The owner, 2026-09-14: "we can also give awards for EACH variant, like 10 WINS,
      100 WINS, 250 wins, 500 wins, 1000 wins - having them also be really
      rewarding. also we should be nice to people with losses maybe. like 100
      losses bonus or something funny. not as much points but something to show
      appreciation for helping out the winners lol". Keyed on the game, once per
      game per member, uncapped because each can happen only once. A fact about
      finished games, so the programs earn them too. The amounts are the
-     controller's proposal, AWAITING JOHN'S YES. */
+     controller's proposal, AWAITING THE OWNER'S YES. */
 
   wins10: {
     points: 250,
@@ -388,7 +388,7 @@ export const XP_EVENT_SPECS: Record<XpEventType, XpEventSpec> = {
   },
 
   /* ── A full board, kept moving ──────────────────────────────────────────
-     John, 2026-09-14: "awards for playing 20 games at a time first time. award
+     The owner, 2026-09-14: "awards for playing 20 games at a time first time. award
      for clearing out your 20 games in 1 day (since they're moving games along)
      having 20 games for 1 week straight and making moves every day 15 day award.
      30 day award 60 120 250 500 1000 if a user is clearing out all possible games
@@ -575,7 +575,7 @@ export const XP_LONG_GAME_MOVES = 60;
 /**
  * WHAT ONLY A PERSON CAN EARN.
  *
- * John, settling how the computer players stand on the ladder: they earn from
+ * The owner, settling how the computer players stand on the ladder: they earn from
  * their games like anyone, and "people will have to earn XP through other
  * means which the Robots don't do." So the split is stated rather than left to
  * fall out of what a program happens never to trigger: every award here is
@@ -586,7 +586,7 @@ export const XP_LONG_GAME_MOVES = 60;
  * backfill plans none of them for one. Everything not here is a fact about a
  * finished game, and a program earns it under the same rules as a person.
  *
- * Not a place to invent new people-only awards: that is John's to ask for.
+ * Not a place to invent new people-only awards: that is the owner's to ask for.
  * `xp.coverage.test.ts` holds every type to one side of this line or the
  * other, so a new award has to be sorted the day it is priced.
  */
@@ -634,12 +634,12 @@ export const XP_FULL_BOARD_TYPES: readonly XpEventType[] = [
 ];
 
 /**
- * WHETHER THE FULL-BOARD AWARDS ARE FOR PEOPLE ONLY. JOHN'S TO DECIDE, AND
+ * WHETHER THE FULL-BOARD AWARDS ARE FOR PEOPLE ONLY. THE OWNER'S TO DECIDE, AND
  * DECIDED HERE IN ONE LINE.
  *
  * Asked of him on 2026-09-14 and not yet answered. Until he does, they are what
  * every other award about games is — a fact about play that a program earns
- * too — since AGENTS.md says a people-only award is John's to ask for, not ours
+ * too — since AGENTS.md says a people-only award is the owner's to ask for, not ours
  * to add. A program can hold a full board: the active-game limit does not apply
  * to one. `xp.coverage.test.ts` checks both answers.
  */
@@ -673,7 +673,7 @@ export const XP_WIN_STREAK_MILESTONES: readonly { wins: number; type: XpEventTyp
  * The same three awards pay a member's anniversaries here and a kept record's
  * years on another site, so the amounts are the `yearHere`, `yearsHere5` and
  * `yearsHere10` rows above and nothing restates them. `needGames` is the
- * fairness guard John approved: years somewhere count only with at least a
+ * fairness guard the owner approved: years somewhere count only with at least a
  * hundred games played there, so joining and leaving pays nothing.
  */
 export const XP_YEAR_AWARDS = {

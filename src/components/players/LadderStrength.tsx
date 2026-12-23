@@ -13,7 +13,7 @@ import type { Speaker } from "@/lib/i18n/i18n";
  *
  * A grade's name is one claim about more than forty games, and it cannot know
  * how it plays any of them, because until this table nothing ever asked.
- * John's framing, and it is the better half of the finding: a program that is
+ * The owner's framing, and it is the better half of the finding: a program that is
  * genuinely stronger at five in a row than at Reversi is an ordinary fact
  * about a player. What misleads is a single label implying the same strength
  * everywhere.

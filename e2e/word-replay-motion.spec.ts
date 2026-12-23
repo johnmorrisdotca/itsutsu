@@ -9,7 +9,7 @@ import { loadEveryWordList } from "./wordLists";
 test.beforeAll(loadEveryWordList);
 
 /**
- * A FINISHED WORD'S REPLAY LETS EACH STEP'S LETTERS ARRIVE. John, 2026-10-02:
+ * A FINISHED WORD'S REPLAY LETS EACH STEP'S LETTERS ARRIVE. The owner, 2026-10-02:
  * when a step reveals a word, "quickly animate each of the N letters… quite
  * fast", and "going forwards vs backwards would reverse the animations too".
  *

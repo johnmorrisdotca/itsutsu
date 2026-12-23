@@ -8,7 +8,7 @@ import { countryFrom, countryNameIn } from "@/lib/social/countries";
  *
  * The profile form has told members for a long time that their country shows
  * on the players page. It did not show anywhere at all: the field was written
- * and stored and then never read. John found it by setting his own to Canada
+ * and stored and then never read. The owner found it by setting his own to Canada
  * and his mother's to Japan and seeing neither.
  *
  * The flag is the whole point — it is read at a glance, in any language, and

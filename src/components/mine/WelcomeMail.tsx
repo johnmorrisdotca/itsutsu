@@ -9,7 +9,7 @@ import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 import { MailChoices } from "./MailChoices";
 
 /**
- * THE EMAIL CHOICE, ASKED AS SOMEBODY JOINS. John, 2026-09-16: "options to NOT
+ * THE EMAIL CHOICE, ASKED AS SOMEBODY JOINS. The owner, 2026-09-16: "options to NOT
  * receive email too. on signup and in profile". The welcome asks one question
  * — a name — so this sits under it rather than in its way, already set to the
  * defaults, and each switch is kept the moment it is pressed: one write a

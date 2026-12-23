@@ -1,7 +1,7 @@
 /**
  * STONES, AS THE SITE OFFERS THEM. The package's board (2.1) can lay a marble on a passage beside the line that the line
  * may not enter: a helper for the big mazes, for shutting a passage found to lead nowhere, never a pen (it goes only within two
- * cells of the line, and only so many at once). John, who asked for it: "I chose marbles as I didn't want people to start painting
+ * cells of the line, and only so many at once). The owner, who asked for it: "I chose marbles as I didn't want people to start painting
  * the map and just placing anywhere... it has to be a carefully placed item that you must lay adjacent to your existing path."
  *
  * The site offers it on every maze, limited by default (the package's few for the size: 4 for a small maze to 13 for a colossal

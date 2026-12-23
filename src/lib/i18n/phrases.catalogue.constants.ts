@@ -6,7 +6,7 @@
  */
 export const PHRASES_CATALOGUE = {
   /*
-   * The figures under every game and family on /games — John: "making these
+   * The figures under every game and family on /games — the owner: "making these
    * pages a little more statistically interesting". A count of games says one
    * and many as two phrases, because a language that makes the difference
    * needs both and one that does not (Japanese) answers both the same.

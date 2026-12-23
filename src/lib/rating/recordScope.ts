@@ -5,7 +5,7 @@
  * had a life of playing, and a page that leads with the twenty is telling the
  * smaller truth first. So the headline answers EVERYWHERE by default, and
  * narrowing to this site is the thing somebody asks for — the reverse of how
- * it was, and John's call.
+ * it was, and the owner's call.
  *
  * Two scopes and no more, deliberately. Per-site figures already exist and are
  * better served than a filter could serve them: there is a tab for each site,

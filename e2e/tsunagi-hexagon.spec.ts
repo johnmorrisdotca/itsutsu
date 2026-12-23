@@ -7,7 +7,7 @@ import { TSUNAGI_7 } from "@johnmorrisdotca/tsunagi/levels-7";
 import { ready } from "./support";
 
 /**
- * TSUNAGI ON A HEXAGON, played by dragging. John, 2026-09-26: Tsunagi on a
+ * TSUNAGI ON A HEXAGON, played by dragging. The owner, 2026-09-26: Tsunagi on a
  * honeycomb, Hexversi's hex lattice, lines running between six neighbours. The
  * spec draws the answer through the centres of the hexagons as the page shows
  * them — along the slants too — and finishes the level; at a phone's width it

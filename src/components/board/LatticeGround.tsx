@@ -5,7 +5,7 @@ import { HEX_LATTICE, LINE_WIDTH, type LatticeFit } from "./Board.constants";
 /**
  * THE WOOD UNDER A LATTICE BOARD, MARKED ALL THE WAY ACROSS.
  *
- * John, 2026-09-22, on the Chinese Checkers board: "it looks like a totally
+ * The owner, 2026-09-22, on the Chinese Checkers board: "it looks like a totally
  * different style than the other hexagonal or other designs… I feel like it
  * should look like a regular board with a star pattern in it… I would prefer
  * to see a board that has some sort of dots or markings on the entire board
@@ -39,7 +39,7 @@ import { HEX_LATTICE, LINE_WIDTH, type LatticeFit } from "./Board.constants";
  *
  * ONE MARKING, THE CELL'S OUTLINE, because the three boards are drawn one
  * way now — see the lattice branch of `BoardLines`. A first draft gave the
- * star and the rhombus dots and the honeycomb cells, and John, with the three
+ * star and the rhombus dots and the honeycomb cells, and the owner, with the three
  * side by side, asked why boards with the same moves looked so different.
  */
 

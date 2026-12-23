@@ -15,7 +15,7 @@ import { loadEveryWordList } from "./wordLists";
 test.beforeAll(loadEveryWordList);
 
 /**
- * GOMOJI'S HEAD START (src/lib/puzzles/gomoji/headStart.ts). John, 2026-09-26:
+ * GOMOJI'S HEAD START (src/lib/puzzles/gomoji/headStart.ts). The owner, 2026-09-26:
  * "add another game option for easy mode… a random N chars based on word size,
  * will already be eliminated for you on the keyboard. Like a free word guess
  * without taking up size on the board."

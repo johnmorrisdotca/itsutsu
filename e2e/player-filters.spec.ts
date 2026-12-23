@@ -319,7 +319,7 @@ test.describe("what the page remembers", () => {
 
   test("does not remember the two switches, only who", async () => {
     /*
-     * REVERSED AT JOHN'S "no player standings": "Settled ratings" and "Seen
+     * REVERSED AT THE OWNER'S "no player standings": "Settled ratings" and "Seen
      * lately" were kept on his account from an earlier visit and opened his
      * list empty. They are questions asked on the day and either can empty a
      * small list, so a bare address opens with them off. The click-driven

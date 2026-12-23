@@ -28,7 +28,7 @@ import { XP_SCOPE_COLUMN, XP_SCOPE_DEFAULT, xpRangeWhere, xpTotalIn } from "./xp
  *
  * THE COMPUTER PLAYERS ARE ON A RUNG LIKE ANYONE. This query used to keep
  * `botTier: null`, so that the first rung was not a page about seven programs
- * at nought. John reversed that — "i still don't see Levels for all equally and
+ * at nought. The owner reversed that — "i still don't see Levels for all equally and
  * bots don't have XP" — and a program now earns from its games and stands where
  * its total puts it, Level 1 at nought like a person. Narrowing a rung to people
  * or to programs, or to Itsutsu only, is the page's filter to offer, not this

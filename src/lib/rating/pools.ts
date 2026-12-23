@@ -86,7 +86,7 @@ export const EMPTY_STANDING: PoolStanding = {
  * played the computer read as their computer rating rather than as an average
  * with 1600 mixed into it. It was good work and nothing ever called it.
  *
- * John's ruling is the ladder rating alone. The pools are separate precisely
+ * The owner's ruling is the ladder rating alone. The pools are separate precisely
  * so that beating a program does not move where somebody stands among people,
  * and averaging them puts back what the split was for: a person could climb
  * the visible number by playing nothing but Meijin. What a list shows is

@@ -17,13 +17,13 @@ import type { RulesDraft } from "./rulesDraft";
  * LONGER DOES BEFORE CHANGING IT BACK.
  * ──────────────────────────────────────────────────────────────────────────
  *
- * John asked for the doorstep four times. Each earlier answer improved the
+ * The owner asked for the doorstep four times. Each earlier answer improved the
  * screen where a game is CHOSEN and left the press that starts it going
  * straight to a board — "settle the rules before the game exists" reads as one
  * screen and is two — so this gate pinned the press to `Doorstep.tsx`.
  *
  * What it pinned was the LOCATION rather than the promise, and the location
- * turned out to cost a screen. John, 2026-09-21: "our game signup and starting
+ * turned out to cost a screen. The owner, 2026-09-21: "our game signup and starting
  * process seems to have one too many screens… too much repeat info on the
  * multi-screens… ideally, one viewport/screen should be all the info, when
  * collapsed." The two screens were stating the same rules a press apart: the
@@ -169,7 +169,7 @@ describe("a game is stated before it is written", () => {
      * The failure this catches is the quiet one: a doorstep that grows a select
      * is a second setup screen, and the reason there are two pages is that
      * choosing and confirming are different acts. A page that does both is the
-     * page John has been given three times.
+     * page the owner has been given three times.
      */
     const doorstep = FILES.find(({ path }) => path.endsWith("live/Doorstep.tsx"));
     expect(doorstep, "Doorstep.tsx has moved").toBeDefined();

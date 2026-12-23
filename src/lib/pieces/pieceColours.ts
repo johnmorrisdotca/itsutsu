@@ -4,7 +4,7 @@ import { blend, distance, shade } from "./colourMath";
 /**
  * THE COLOURS A PLAYER MAY GIVE THEIR OWN PIECES.
  *
- * John, 2026-09-29: "just like other sites, we should allow the changing of
+ * The owner, 2026-09-29: "just like other sites, we should allow the changing of
  * colors after start of game… allow people to select their Marble colour when
  * they lay their first move, or at Options setup… unlike IYT, we just do
  * colours, nice colours, and no patterns for now. I like Deep Red, Blue,

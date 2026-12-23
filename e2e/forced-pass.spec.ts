@@ -3,7 +3,7 @@ import { expect, test, type Page } from "@playwright/test";
 /**
  * A turn with no move in it passes itself, and the board says so.
  *
- * John, on Othello: "when you CANNOT make a move... probably don't need to wait
+ * The owner, on Othello: "when you CANNOT make a move... probably don't need to wait
  * for the player to skip. we skip for him I presume." The sequence below is a
  * real game from the opening, checked against the engine before it was written
  * here: White's eighth move, C8, leaves Black with no disc to turn anywhere,

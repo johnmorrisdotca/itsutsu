@@ -14,7 +14,7 @@ import { goingAt } from "@/lib/history/goingAt";
  * in progress stays where it is (`GameInProgressOffer`, the same for every
  * game, as a puzzle's door has it).
  *
- * John, 2026-10-02: every game with one in progress offers Continue and New
+ * The owner, 2026-10-02: every game with one in progress offers Continue and New
  * game, not a lone Play. A game between members is kept on the server and
  * waits in My games, so New game is a plain link to the set-up screen, and the
  * others the member has at this game are named in a quiet line that leads to

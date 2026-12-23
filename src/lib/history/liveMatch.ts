@@ -13,7 +13,7 @@ import type { RefusalCode } from "@/lib/api/refusal.types";
  * one game is only fair if the colours are decided fairly; several at once,
  * with each player taking each colour equally often, cancels the advantage
  * over the match instead. GoldToken offers No / Two-game / Four-game /
- * Six-game, ItsYourTurn the same, and John played on both for years.
+ * Six-game, ItsYourTurn the same, and the owner played on both for years.
  *
  * Every game in a match is an ordinary game in every way but its making: it is
  * rated on its own, resigned on its own and timed out on its own. The two

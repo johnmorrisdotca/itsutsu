@@ -88,7 +88,7 @@ function RatingCell({ rating, say }: { rating: ShownRating | null; say: Speaker 
 /**
  * WHAT THIS MEMBER HAS EARNED, LEADING TO THE BOARD THAT RANKS IT.
  *
- * John asked for this by name: *"I love our leaderboard that have your win loss
+ * The owner asked for this by name: *"I love our leaderboard that have your win loss
  * tie record should also show your experience points and site level."* The LEVEL
  * was already here — a compact badge in the subject cell, beside the name, since
  * 0.166.0 — and the TOTAL is this column. Two halves of one standing, and they
@@ -125,7 +125,7 @@ function RatingCell({ rating, say }: { rating: ShownRating | null; say: Speaker 
  * ─────────────────────────────────────────────────────────────────────────
  *
  * A person who has earned nothing prints `0`, and it links like any other total:
- * John settled that nought is level 1, and a `0` in a column of tabular figures
+ * the owner settled that nought is level 1, and a `0` in a column of tabular figures
  * is a fact about them where an em dash would read as "not known" — which is
  * what a dash means in the rating and streak cells of the very same row.
  *
@@ -140,7 +140,7 @@ function RatingCell({ rating, say }: { rating: ShownRating | null; say: Speaker 
  * one is an answer.
  *
  * THE TABLES OF PROGRAMS KEEP THE COLUMN, DASHES AND ALL. They switched it off
- * for a while on the argument that a column of dashes says nothing — and John
+ * for a while on the argument that a column of dashes says nothing — and the owner
  * answered that argument when he asked for XP on every stats table and said
  * what a program's cell should read: "–", never 0 and never "Lv 1". A dash says
  * nothing is there, where a 0 would claim a fact; and a table of programs that
@@ -170,7 +170,7 @@ export function XpCell({ say, xp, blankBecause }: { say: Speaker; xp: number | n
 }
 
 /**
- * WHAT THIS MEMBER HAS WON, BESIDE WHAT THEY HAVE EARNED. John, 2026-09-26:
+ * WHAT THIS MEMBER HAS WON, BESIDE WHAT THEY HAVE EARNED. The owner, 2026-09-26:
  * "Entire Site, tables where we show XP should probably also show IP." XP is
  * taking part and IP is winning, so every table of people carries both, IP
  * directly after XP.
@@ -247,7 +247,7 @@ export function trailingHeadings({
       ) : null}
       {columns.xp !== false ? (
         /*
-         * DIRECTLY AFTER RATING, which is where John put it: "display directly
+         * DIRECTLY AFTER RATING, which is where the owner put it: "display directly
          * after the Played column... never mind after the Rating column for
          * now." It sat after Tier for two releases; the head of `RecordTable.tsx`
          * has the order and the argument.
@@ -315,7 +315,7 @@ export function trailingHeadings({
  * solid, so the column matches the panel and what slides beneath does not show
  * through it.
  *
- * AND THEY TAKE NO COLUMN AT ALL. John, 2026-09-29, on /players: "The play
+ * AND THEY TAKE NO COLUMN AT ALL. The owner, 2026-09-29, on /players: "The play
  * and stars don't fit well in the RHS column. We should only show these
  * buttons on Hover… and it should float over the space, not take up the
  * space/column", and of a phone, "touch should bring up the options". The

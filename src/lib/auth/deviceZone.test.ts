@@ -20,7 +20,7 @@ describe("whether a device's zone is worth a write", () => {
   });
 
   it("replaces a guess the device disagrees with: a measurement beats an inference", () => {
-    // John's own case. Canada guesses Toronto; he is in Vancouver.
+    // The owner's own case. Canada guesses Toronto; he is in Vancouver.
     expect(zoneWorthRecording("America/Vancouver", "America/Toronto")).toBe("America/Vancouver");
   });
 

@@ -9,10 +9,10 @@ import { unwinnableBecause } from "./winnableGame";
  *
  * The bug this is for: a rematch stored three-by-three noughts and crosses
  * needing FIVE in a row. It accepted moves, it never ended, and nothing
- * objected until John played six of them.
+ * objected until the owner played six of them.
  */
 describe("a game has to be winnable to be written", () => {
-  it("refuses the game John was given", () => {
+  it("refuses the game the owner was given", () => {
     // The exact row that was on production, in the words of the bug.
     expect(unwinnableBecause({ variant: "tictactoe", size: 3, winLength: 5 })?.error).toContain("3 in a row");
   });

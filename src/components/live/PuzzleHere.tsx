@@ -22,7 +22,7 @@ import { SET_UP_SUMMARY } from "./picker.constants";
  * (`PuzzleBoardPreview`), and its size, level and Solve where the opponent,
  * the rules and Begin would be.
  *
- * John, 2026-09-24, with Numbers open on this screen: "There's an error
+ * The owner, 2026-09-24, with Numbers open on this screen: "There's an error
  * because we don't have a Preview board for the new games." The tile had
  * opened its puzzles as links and left the rest of the screen describing the
  * last board game, with no picture at all. A puzzle has no seats, clock or

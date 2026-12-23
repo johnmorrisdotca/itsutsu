@@ -159,7 +159,7 @@ describe("verifyPhraseFor", () => {
   });
 
   /*
-   * The property John asked for, at the level that decides a seat: set in one
+   * The property the owner asked for, at the level that decides a seat: set in one
    * order, entered in another, and it is her.
    */
   it("accepts the same four words in any order", async () => {
@@ -220,7 +220,7 @@ describe("verifyPhraseFor", () => {
    * asks for two rows.
    *
    * `Member.name` has no unique constraint — only `email` has one — so two
-   * people may both go by "John Morris", and the development database has
+   * people may both go by the same name, and the development database has
    * exactly that pair today. The old lookup was a `findFirst`, which answers
    * "which of these two?" with whichever row the database happened to hand back:
    * her own words would have signed her in as him about half the time.
@@ -343,7 +343,7 @@ describe("clearPhrase", () => {
 
 describe("four words given at a seat", () => {
   /*
-   * The half that was missing, and the whole point of the feature. John: "We
+   * The half that was missing, and the whole point of the feature. The owner: "We
    * don't sign in. She is signed in. We are providing the words to be
    * associated with my account. That's the point." Verification alone could
    * only serve somebody who had already set words from a device signed in as
@@ -482,7 +482,7 @@ describe("four words given at a seat", () => {
    * AN AMBIGUOUS NAME MATTERS MORE HERE THAN IT DOES FOR A SIGN-IN, because this
    * does not only read the row it picks — it WRITES a password onto it, once and
    * for ever. `Member.name` has no unique constraint and the development database
-   * holds two "John Morris" today.
+   * holds two members of one name today.
    *
    * Get it wrong and there is no retry: the words become the other person's
    * password, the person they were meant for still has none and can never bind

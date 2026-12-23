@@ -5,7 +5,7 @@ import type { MailRefusal } from "./mail.types";
 /**
  * EMAIL THE SITE SENDS, and the numbers that keep it free.
  *
- * John, 2026-09-15: "I do not want ANY things that will cost the site extra
+ * The owner, 2026-09-15: "I do not want ANY things that will cost the site extra
  * money". Sending goes through Resend's Free plan, and every cap below sits
  * under that plan's limits, so neither a bug nor a flood of clicks can move the
  * site onto a paid one. See docs/email.md.
@@ -28,7 +28,7 @@ export const MAIL_CAPS = {
    * Emails the whole site may send in one UTC day: HALF of Resend's 100.
    *
    * Half, not all, for two reasons read on 2026-09-15. Resend's plan is per
-   * ACCOUNT, and the same account may send for another of John's domains (the
+   * ACCOUNT, and the same account may send for another of the owner's domains (the
    * plan allows three). And nothing says Resend's day starts at midnight UTC:
    * if its day straddles two of ours, fifty on each side is still a hundred,
    * never more.
@@ -63,7 +63,7 @@ export const MAIL_CAPS = {
 /** The address the site sends from. Nothing is received there; replies go to `CONTACT_ADDRESS`. */
 export const MAIL_FROM = "Itsutsu <noreply@itsutsu.com>";
 
-/** The one public address, forwarded by Namecheap to John's own mailbox. Receiving needs no code. */
+/** The one public address, forwarded by Namecheap to the owner's own mailbox. Receiving needs no code. */
 export const CONTACT_ADDRESS = "hello@itsutsu.com";
 
 /**

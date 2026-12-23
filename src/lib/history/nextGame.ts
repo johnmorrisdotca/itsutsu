@@ -11,7 +11,7 @@
  * happened is the interesting one. A queue of games waiting on YOU is not
  * history; it is a debt, and the one that has been waiting longest is the one
  * somebody is most likely to be wondering about. The elder correspondence
- * sites all worked this way, and John plays several games at once.
+ * sites all worked this way, and the owner plays several games at once.
  */
 import { GAME_STATUS } from "@/lib/gomoku/gomoku.constants";
 import type { GameStatus, Stone } from "@/lib/gomoku/gomoku.types";
@@ -36,7 +36,7 @@ export function nextWaiting<T extends Waiting & { game: { id: string; variant?: 
   yourMove: readonly T[],
   exclude?: string,
   /**
-   * The same game only, Pente to Pente — John's "next SIMILAR game", which is
+   * The same game only, Pente to Pente — the owner's "next SIMILAR game", which is
    * what makes a session of twelve boards bearable: one set of rules in your
    * head at a time. Undefined asks for the next waiting game of any kind.
    */
@@ -87,7 +87,7 @@ export function carriesOnwardFrom(
 /**
  * Whether this player is moved on at all, rather than left where they are.
  *
- * John asked for the advance to be the default and to be refusable: "players
+ * The owner asked for the advance to be the default and to be refusable: "players
  * should NEVER have to hunt for the game that is waiting for a move... unless
  * they choose an option in the settings."
  *

@@ -31,7 +31,7 @@ const NOTHING = () => undefined;
 const NONE: ReadonlyMap<string, number> = new Map();
 
 /**
- * A FINISHED GOMOJI, REPLAYED GUESS BY GUESS. John, 2026-09-25: "I want the
+ * A FINISHED GOMOJI, REPLAYED GUESS BY GUESS. The owner, 2026-09-25: "I want the
  * ability to see the keyboard even after the game. we should also have the
  * History Scrubber here so we can replay the words chosen, with the keyboard
  * visible."

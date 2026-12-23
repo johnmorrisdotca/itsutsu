@@ -14,7 +14,7 @@ import { gamesMade } from "./tidy";
 /**
  * THE LAST PAGE BEFORE A GAME SHOWS THE BOARD THE SET-UP CHOSE, LARGER.
  *
- * John, with the Checkers doorstep in front of him — a paragraph and a table,
+ * The owner, with the Checkers doorstep in front of him — a paragraph and a table,
  * no picture: "Checkers page, and all pages like it, should use the Board
  * Icon... since this is the last page before the game... perhaps we use new
  * larger icons? if so we need to always create a larger set of icons with
@@ -68,7 +68,7 @@ async function blockMarkWidth(page: Page, size: number): Promise<number> {
 /**
  * The doorstep's board: the chosen size as the big number in the picture, the
  * name under it in one language, exactly twice the block it was chosen from —
- * John: "exactly DOUBLE the regular size, for symmetry" — and no "13×13" beside it.
+ * the owner: "exactly DOUBLE the regular size, for symmetry" — and no "13×13" beside it.
  */
 async function expectChosenBoard(page: Page, size: number, name: string, blockWidth: number): Promise<Locator> {
   const figure = page.getByTestId("doorstep-board");

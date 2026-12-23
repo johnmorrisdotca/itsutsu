@@ -40,7 +40,7 @@
  * its own. Read read-only from production on 2026-09-11: fourteen rows are
  * stamped rated that no rating ever moved — eight active, six finished. Twelve
  * of them are hot-seat. The other two are not, and one of those is a FINISHED
- * `John Morris` versus `John Morris` with two different seat tokens, which only
+ * one name versus the same name, with two different seat tokens, which only
  * `ratingRefusal`'s one-player check catches. The write path was fixed for new
  * games in 0.145.2; these rows remain. So every test the write side applies is
  * asked here, from the same modules, and the reconciliation below is what
@@ -216,7 +216,7 @@ describe("backfilling the streak columns", () => {
       const byPlayer = new Map<string, Rebuild>();
       /*
        * The per-game rebuilds keep their two halves on the VALUE rather than
-       * joined into the key. A folded name has spaces in it — "john morris" —
+       * joined into the key. A folded name has spaces in it — "first last" —
        * so a composite key would have to be taken apart again on a separator a
        * name cannot contain, and there is not one.
        */

@@ -14,7 +14,7 @@ import { loadEveryWordList } from "./wordLists";
 test.beforeAll(loadEveryWordList);
 
 /**
- * A FINISHED PUZZLE IS WATCHED AGAIN, NOT JUST LOOKED AT. John, 2026-09-26:
+ * A FINISHED PUZZLE IS WATCHED AGAIN, NOT JUST LOOKED AT. The owner, 2026-09-26:
  * "viewing past game shows no scrubber and doesn't have the option to View As
  * a Modal", "this game doesn't even look solved and it was in completed
  * games", and on Gomoji's standings "more tabular… the points they got… I
@@ -99,7 +99,7 @@ test("a grid solved before its answer was kept shows it solved, worked out from 
     select: { id: true },
   });
   try {
-    // Opened as John opened his: from the list of his own solves.
+    // Opened as the owner opened his: from the list of his own solves.
     await page.goto(`/games/${PUZZLE_SLUGS.numberPlace}/me`);
     await page.locator(`[data-testid="puzzle-own-solve-time"][data-solve="${old.id}"]`).click();
     await expect(page).toHaveURL(new RegExp(`/me/${old.id}$`));

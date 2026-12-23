@@ -16,7 +16,7 @@ export async function generateMetadata() {
 /**
  * THE DICE ROLLER, a tab of Games like Learning and Famous.
  *
- * John, 2026-09-30: "a really cool random number generator for dice… choose
+ * The owner, 2026-09-30: "a really cool random number generator for dice… choose
  * one through five dice… tap the screen to roll and give you information and
  * stats and roll history… used by people that play dungeons and dragons and
  * other games of chance… an open source project… then we will just use that

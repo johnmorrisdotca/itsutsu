@@ -40,7 +40,7 @@ export function FamilyBody({ family, stats, signedIn, say }: { family: Catalogue
 /**
  * One game on a family's shelf, at home there or a guest from its own family.
  *
- * THE WHOLE CARD IS THE WAY INTO THE GAME. John, looking at this box:
+ * THE WHOLE CARD IS THE WAY INTO THE GAME. The owner, looking at this box:
  * "Mousing over a game should show us a button to click… right now we're
  * forced to click the name." The box read as one object and answered on two
  * words of it.
@@ -80,7 +80,7 @@ function FamilyGameCard({
     >
       {/*
         The game's board, the way /games/new's picker and every list of games
-        draws it. John: "Looks like we aren't showing the icons for all the
+        draws it. The owner: "Looks like we aren't showing the icons for all the
         variant games in a family!" In flow under the stretched name, so a tap
         on it opens the card.
       */}

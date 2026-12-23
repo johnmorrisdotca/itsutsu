@@ -24,7 +24,7 @@ const tidyAway = gamesMade();
  *
  * Both used to create a game on the press and land on its board, which was
  * defensible for a rematch — it is the same game again, so there is nothing to
- * ask — right up until John said what he actually wanted from it:
+ * ask — right up until the owner said what he actually wanted from it:
  *
  *   "If you choose to rematch someone for a game, then in that screen you're
  *   just confirming the rules, etc... since player and game are chosen. Perhaps
@@ -141,7 +141,7 @@ test.describe("playing a finished game again", () => {
     // And the colour, which changes, is said before anybody agrees to it.
     await expect(page.getByTestId("set-up-again")).toContainText("White");
     /*
-     * THE FIELD JOHN ASKED FOR. A rematch that locked the game because its
+     * THE FIELD THE OWNER ASKED FOR. A rematch that locked the game because its
      * address named one would have failed at the one thing he wanted this screen
      * for.
      */
@@ -188,7 +188,7 @@ test.describe("playing a finished game again", () => {
     /*
      * And the line length, which this form has no row for. A freestyle game
      * agreed at three in a row that came back needing five would be unwinnable
-     * on the board it was played on — the shape of bug John found in a rematched
+     * on the board it was played on — the shape of bug the owner found in a rematched
      * game of noughts and crosses.
      */
     expect(next.winLength, "and the line length nobody was asked about").toBe(3);
@@ -201,7 +201,7 @@ test.describe("playing a finished game again", () => {
 
   test("or the variant is changed, which was impossible before", async ({ browser, baseURL }) => {
     /*
-     * John's own example, driven: play the same person, at a different game.
+     * The owner's own example, driven: play the same person, at a different game.
      * Until now the only route to it was to abandon the rematch, go to the setup
      * screen from somewhere else, and fill the opponent in again from memory.
      */

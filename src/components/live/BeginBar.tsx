@@ -19,7 +19,7 @@ import { doorstepCopy, setUpCopy, signInToPlay, startPress } from "./live.consta
  *
  * Lifted out of `SetUpGame.tsx` when that file passed the File Size Gate, and
  * a responsibility rather than an offcut: everything above it is CHOOSING and
- * everything here is the act. It is also the part John's 2026-09-21 note was
+ * everything here is the act. It is also the part the owner's 2026-09-21 note was
  * about — "in mobile, the buttons are small, targets are hard to hit.
  * probably full width buttons make more sense" — so the button is `lead`,
  * which is fingertip-sized and fills the column on a phone.
@@ -138,7 +138,7 @@ export function BeginBar({
         </div>
       ) : null}
       {/*
-        YOUR PIECES' COLOUR: John, 2026-09-29, "allow people to select their
+        YOUR PIECES' COLOUR: the owner, 2026-09-29, "allow people to select their
         Marble colour when they lay their first move, or at Options setup".
         Optional — the first circle is the game's own stones — and changeable
         on the board at the first move or any time after.
@@ -175,7 +175,7 @@ export function BeginBar({
       <div className="flex sm:w-72">
         {/*
           The button says what it does: it continues, to the page that states
-          the game. John: "it's not Start the Game... button should be
+          the game. The owner: "it's not Start the Game... button should be
           'Continue'". Where somebody is already waiting at exactly this game it
           says whose seat it continues to, because that is a different act.
         */}

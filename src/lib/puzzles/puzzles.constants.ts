@@ -30,7 +30,7 @@ import type { OrdinaryLevel, PuzzleClock, PuzzleKind, PuzzleLevel, PuzzleSpec } 
  * template they already have — one template, read once, is the reason the
  * shape was kept rather than a puzzle getting a page of its own.
  *
- * NAMES A PLAYER ALREADY KNOWS. John, 2026-09-24, of "Number Place", "More or
+ * NAMES A PLAYER ALREADY KNOWS. The owner, 2026-09-24, of "Number Place", "More or
  * Less" and the rest: "those names need work… wth is number place? sudoku?",
  * and then "do best guesses for names. I can change later." So a puzzle goes
  * by the English name people search for — Sudoku, Killer Sudoku, Futoshiki,
@@ -151,7 +151,7 @@ export const PUZZLE_LEVEL_DISPLAY: Record<PuzzleLevel, { label: string; kanji: s
 };
 
 /**
- * HOW MANY TIMES CHECK MAY BE PRESSED: no limit, three, or one. John,
+ * HOW MANY TIMES CHECK MAY BE PRESSED: no limit, three, or one. The owner,
  * 2026-09-24: "We should have difficulty or game ending rules where, should
  * they choose this level, they only get 3 CHECKS, or 1 CHECK... or unlimited
  * CHECKS. That should be an option."
@@ -179,7 +179,7 @@ export function isCheckAllowance(value: unknown): value is number | null {
 }
 
 /**
- * THE COUNTDOWNS, slowest first, as the set-up offers them. John, 2026-09-26,
+ * THE COUNTDOWNS, slowest first, as the set-up offers them. The owner, 2026-09-26,
  * reading about Speed Wordle: "we could have a TURTLE mode, RABBIT mode and
  * some other animal in between... fast one being like 1 minute counter.
  * turtle being 5 minutes". Called Tortoise here, as the fable has it. `ms` is
@@ -205,7 +205,7 @@ export function offersClock(kind: PuzzleKind): boolean {
 /**
  * Hidden Stones is made at eight sides and offered at four — Beginner, Standard,
  * Long and Longest — because the set-up screen keeps room for four boards and
- * no more (see `offered`). John, 2026-09-26: "is it possible to add a 12x12
+ * no more (see `offered`). The owner, 2026-09-26: "is it possible to add a 12x12
  * game? and a beginner 4x4 game?" The two new ones took the ends, and 9×9
  * stayed between the everyday 7×7 and the 12×12 as the step up; 5×5, 6×6,
  * 8×8 and 10×10 stay in `sizes` for anything already made at them. A 4×4 is
@@ -539,7 +539,7 @@ export const PUZZLE_SPECS: Record<PuzzleKind, PuzzleSpec> = {
 /** Whether a puzzle is drawn on the board itself in the player's board colour, rather than on white paper. */
 /**
  * EVERY BOARD A PUZZLE'S SET-UP OFFERS: its tiles, or, for a puzzle whose
- * tiles are a shelf, every size the shelves turn to. John, 2026-09-26: Tsunagi's
+ * tiles are a shelf, every size the shelves turn to. The owner, 2026-09-26: Tsunagi's
  * front door said "4×4, 5×5, 6×6, 7×7" while its set-up offered 8×8 and 9×9
  * behind "Bigger boards". The front door, the rules page and the set-up read
  * this one list, and `sizesOffered.test.ts` holds them to it.
@@ -1373,7 +1373,7 @@ export const PUZZLE_DISPLAY: Record<PuzzleKind, VariantCopy> = {
       "1 suit plays both decks as eight sets of spades, and is the gentle game; 2 suits is spades and hearts; 4 suits is the full two decks, and hard. Every deal is one our solver has already won, so every one can be won.",
   },
   /*
-   * MAHJONG SOLITAIRE, the tile-matching patience game (John, 2026-09-29:
+   * MAHJONG SOLITAIRE, the tile-matching patience game (the owner, 2026-09-29:
    * "MahJong game where you match up piles of those CHIPS things"). The name
    * is the generic one it is searched for by; the names it is sold under
    * belong to their owners and are not used here. The set is the Japanese

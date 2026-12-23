@@ -137,7 +137,7 @@ async function GamePage({ params }: PageProps<"/games/[slug]">) {
       <SiteHeader />
 
       {/*
-        THE BOXES ON THE RIGHT START BESIDE THE HEADER. John, 2026-09-24, with a
+        THE BOXES ON THE RIGHT START BESIDE THE HEADER. The owner, 2026-09-24, with a
         game's page open: "move the RHS info area boxes higher. it's buried down
         the page (below the header), but it's important good data so should be
         flush next to header. This will give better balance." So the header is
@@ -148,7 +148,7 @@ async function GamePage({ params }: PageProps<"/games/[slug]">) {
       <div className="flex flex-col gap-6 lg:flex-row lg:items-start">
         <div className="flex min-w-0 flex-1 flex-col gap-6">
           {/*
-            THE TRAIL, AS ON EVERY PAGE UNDER A GAME. John, 2026-09-25: "We don't
+            THE TRAIL, AS ON EVERY PAGE UNDER A GAME. The owner, 2026-09-25: "We don't
             show crumbs for the root game page, but show crumbs once drilled
             down. Just show the crumbs for all." Its rules, set-up and board say
             Games / name / …; this is the first step of that trail.
@@ -275,7 +275,7 @@ async function GamePage({ params }: PageProps<"/games/[slug]">) {
             reader stands, and the way on to the whole of it at
             /games/<slug>/standings.
 
-            IN THE SIDE COLUMN, which is the ticket John raised about it — it
+            IN THE SIDE COLUMN, which is the ticket the owner raised about it — it
             sat under the rules and the record, below the fold, on the one page
             whose job is to answer an errand without a click. A leaderboard
             belongs beside the page, in the reduced form a side column can
@@ -288,7 +288,7 @@ async function GamePage({ params }: PageProps<"/games/[slug]">) {
 
           {/*
             AND WHO HAS WON THE MOST HERE: this game's IP board, all time, this
-            month and this week, one under another in this column. John, 2026-09-25: "EVERY game in every family is also going
+            month and this week, one under another in this column. The owner, 2026-09-25: "EVERY game in every family is also going
             to have a Leaderboard. So IP matters." The ladder is who is best; this
             is who has won most, and the two need not agree.
           */}

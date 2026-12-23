@@ -7,7 +7,7 @@ import { gamePath } from "../src/lib/gomoku/slugs";
 /**
  * An imported record names our games as links, and only our games.
  *
- * John, with a screenshot of his ItsYourTurn REGULAR GAMES table where
+ * The owner, with a screenshot of his ItsYourTurn REGULAR GAMES table where
  * Anti-Checkers, Backgammon, Checkers, Crowded Checkers and Halma 10x10 were
  * all italic and unlinked: "why does our site not have links for
  * Anti-Checkers, Checkers, Halma 10x10, crowded, etc?" Checkers and Halma had

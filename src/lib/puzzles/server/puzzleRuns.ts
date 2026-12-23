@@ -7,7 +7,7 @@ import type { KumimojiLanguage, KumimojiLength } from "../kumimoji/kumimoji.type
 
 /**
  * The puzzles somebody has going: started on their own, not finished, kept
- * when they paused or left the page. John, 2026-09-24: "I started Numbers
+ * when they paused or left the page. The owner, 2026-09-24: "I started Numbers
  * game, paused it, then clicked away... why is it not showing up in my current
  * games list?" A puzzle lived only in its tab until then.
  *

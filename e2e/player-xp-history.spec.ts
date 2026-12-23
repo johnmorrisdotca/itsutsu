@@ -9,7 +9,7 @@ import { standingData } from "./xpStanding";
 /**
  * HOW A PLAYER'S XP WAS EARNED, READ ON THEIR PAGE.
  *
- * John, 2026-09-14: "I am on my profile page and there is NO indication how I
+ * The owner, 2026-09-14: "I am on my profile page and there is NO indication how I
  * got my XP. where is the XP history!!!!!"
  *
  * The spec brings its own world: a member who has earned things, a finished

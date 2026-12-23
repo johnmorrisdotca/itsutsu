@@ -5,7 +5,7 @@ describes which code, when a change must touch a doc, what is checked by
 machine, and what a person or an agent reviews on a schedule. The same plan,
 with its own map, is in UmaKuma at `docs/DOCS_UPKEEP.md`.
 
-**Status: adopted, 2026-09-24.** John's decisions are recorded at the end.
+**Status: adopted, 2026-09-24.** The owner's decisions are recorded at the end.
 The checks listed below are still to be built.
 
 ## Why this exists
@@ -40,7 +40,7 @@ review on a schedule to catch what slipped.
 
 ## Standing conventions
 
-- **No attributions, anywhere.** John, 2026-09-24: no mention of Claude, AI or
+- **No attributions, anywhere.** The owner, 2026-09-24: no mention of Claude, AI or
   any assistant in commits, pull request titles or bodies, code, docs or site
   copy. That means no `Co-Authored-By` trailers, no "Generated with" footers
   and no session links. The scheduled review checks its own pull request for
@@ -82,7 +82,7 @@ The README is Itsutsu's main technical doc, so it is mapped by section.
 | `docs/CORE_CONCEPTS.md` | anyone new to the code | `src/lib/gomoku/**`, `src/lib/puzzles/**`, `src/lib/party/**`, `src/lib/catalogue/gameKeys.ts`, `src/lib/catalogue/gameSettings.ts`, `src/lib/rating/**`, `src/lib/bots/**`, `src/lib/xp/**`, `src/lib/auth/**` |
 | `docs/DATA_MODEL.md` | engineers | `prisma/schema.prisma` and `prisma/migrations/**`, every time |
 | `docs/email.md` | the operator | `src/lib/mail/**` |
-| `docs/brand/*` | anyone writing copy or art | a brand decision by John; nothing in the code |
+| `docs/brand/*` | anyone writing copy or art | a brand decision by the owner; nothing in the code |
 | `docs/plans/dominoes/README.md` | agents, engineers | `src/lib/party/mexicanTrain/**`, `src/lib/party/online/onlineTrain.ts`, `src/components/party/online/TrainOnline.tsx`, `src/components/party/Train*.tsx`, `src/components/party/train*.ts`, `src/components/party/DominoFace.tsx`, `src/lib/gomoku/families.ts` (`FAMILY_ABSORBED`, Party games) |
 | `docs/plans/hitotsu/README.md` | agents, engineers | the `@johnmorrisdotca/hitotsu` line in `package.json`, `src/lib/party/hitotsu/**`, `src/components/party/hitotsu/**`, `src/lib/party/online/onlineHitotsu.ts`, `src/components/party/online/HitotsuOnline.tsx`, `src/app/api/tables/route.ts` (the size bound), `src/lib/gomoku/families.data.ts` (Table cards), `src/app/games/table-cards/page.tsx` |
 | `docs/plans/sugoroku/README.md` | agents, engineers | the `@johnmorrisdotca/sugoroku` line in `package.json`, `src/lib/party/sugoroku/**`, `src/components/party/sugoroku/**`, `src/lib/party/online/onlineSugoroku.ts`, `src/components/party/online/SugorokuOnline.tsx`, `src/lib/legacy/gameAliases.ts` (the backgammon names), `src/lib/gomoku/families.data.ts` (Tables) |
@@ -102,9 +102,9 @@ The README is Itsutsu's main technical doc, so it is mapped by section.
 | `docs/plans/plain-english/GLOSSARY.md` | agents, anyone writing a label | any button, tab, heading, table header or page title in `src/app/**`, `src/components/**` or `src/lib/i18n/i18n.constants.ts`: a new label uses the word the glossary already chose, and a changed one gets its row; `src/lib/i18n/plainEnglish.coverage.test.ts` reads its "Was" columns |
 | `README.md` and `AGENTS.md`, the "Making a change and shipping it" procedures block (between the `procedures` markers) | every agent and engineer | any change to a procedure: the ticket rule, the release chain, the push cadence, the gates, ports, migrations, package releases, and any change to `package.json` scripts, `scripts/preflight.mjs`, `scripts/release-take.ts`, `scripts/tasks.ts` or `.github/workflows/**` (the commands in it must stay real); `src/lib/docs/procedures.coverage.test.ts` fails if the two copies differ or if a `pnpm` script it names does not exist |
 | `docs/plans/*` | agents | the tickets the plan covers; a plan is finished when its tickets are done, then it is kept as history |
-| `docs/research/*` | John, agents | the site it describes; each page carries the date it was read, and is re-read before a game or language it names is built |
+| `docs/research/*` | The owner, agents | the site it describes; each page carries the date it was read, and is re-read before a game or language it names is built |
 | `AGENTS.md` | agents | a rule changes; the agent that changes the rule changes the file |
-| `docs/AGENTS_BACKGROUND.md` | agents | a rule is added to `AGENTS.md` or changed there: its story (the incident, the measurement, John's words) goes here under the same heading, and only the rule goes in `AGENTS.md` |
+| `docs/AGENTS_BACKGROUND.md` | agents | a rule is added to `AGENTS.md` or changed there: its story (the incident, the measurement, the owner's words) goes here under the same heading, and only the rule goes in `AGENTS.md` |
 | `AGENTS.md`, "Function Size" | agents | `src/lib/functionSizeGate.mjs`, `scripts/check-function-sizes.mjs`, `scripts/function-sizes.baseline.json`, `src/lib/pageFunction.coverage.test.ts`, `src/lib/pageFunctionGraph.ts`, `next.config.ts` (the tracing lists) |
 | `AGENTS.md`, "Nothing Moves When The Language Does" | agents | `e2e/language-steady.spec.ts`, `e2e/playSurvey.ts`, the `ROOM_FOR_*` constants in `src/components/ui/ui.constants.ts` |
 | `AGENTS.md`, "Playing Offline" | agents | `public/sw.js`, `src/lib/offline/`, `src/components/offline/`, `playwright.config.ts` (`serviceWorkers`) |
@@ -152,7 +152,7 @@ One step before `pnpm release:take`, for every release:
    or the home page should say so. That is a judgement, not a rule. The
    About page's Playing here chapter is where a feature used during a game
    belongs; the move slider and the picture of every position shipped on
-   2026-09-23 and were on no page until John asked where they were.
+   2026-09-23 and were on no page until the owner asked where they were.
 5. If the release renames or removes something a doc might name (a route, a
    status, a script, a family), grep `README.md` and `docs/` for the old name.
 
@@ -220,7 +220,7 @@ request runs no Actions minutes, because prose-only pull requests skip CI here.
 ## Outside data
 
 Some of what the site shows was copied from somewhere else, and that somewhere
-can change or vanish. John, 2026-09-24: outside data is re-checked on a
+can change or vanish. The owner, 2026-09-24: outside data is re-checked on a
 schedule, and each source shows the date it was last checked, so anybody can
 see how fresh or stale it is.
 
@@ -248,7 +248,7 @@ quietly rewritten.
 | Kind A and B pages | whoever ships the code; the tests enforce it |
 | Kind C docs mapped to code | whoever ships the code that triggers the row |
 | The scheduled review and this file | the UmaKuma Documentation project |
-| `docs/brand/*` | John |
+| `docs/brand/*` | The owner |
 
 The release session ("ITS: Agent") ships every release, so in practice it
 follows the checklist. Documentation threads in the project open draft pull
@@ -260,7 +260,7 @@ requests and hand them to that session. They never push to `main`.
 
 ## Decisions
 
-John, 2026-09-24:
+The owner, 2026-09-24:
 
 1. The re-read step is a rule in `AGENTS.md`: adopted.
 2. Checks 1, 2, 3 and 5 are to be built as failing tests, and check 4 as an

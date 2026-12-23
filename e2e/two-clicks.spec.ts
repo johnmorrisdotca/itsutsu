@@ -10,7 +10,7 @@ const tidyAway = gamesMade();
 /**
  * NO WAY INTO A GAME TAKES MORE THAN TWO PRESSES.
  *
- * John, 2026-09-21, after being handed a measured count of every route: "3
+ * The owner, 2026-09-21, after being handed a measured count of every route: "3
  * clicks is too much, should be 2. If you know the person that saves you time
  * and tells you something. no game or process should take 3 screens/clicks."
  *

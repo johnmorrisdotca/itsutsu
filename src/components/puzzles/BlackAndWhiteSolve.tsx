@@ -132,7 +132,7 @@ export function BlackAndWhiteSolve({
       <PuzzleSteps steps={history.steps} viewing={history.viewing} go={history.go} size={size} say={(value) => say.say(value === BLACK ? "pgrid.step.black" : value === WHITE ? "pgrid.step.white" : "pgrid.step.cleared")} />
       {done === null ? (
         <div className="flex flex-col gap-2">
-          {/* Check and Show at one end of the row, Hint at the other (John: "LHS Check, Show, RHS Hint"). */}
+          {/* Check and Show at one end of the row, Hint at the other (the owner: "LHS Check, Show, RHS Hint"). */}
           <div className="flex flex-wrap items-center gap-3">
             <SolveCheck checking={checking} onCheck={check} disabled={startedAt === null || pausing.paused} />
             <SolveShow checking={checking} onShow={show} disabled={startedAt === null || pausing.paused} />

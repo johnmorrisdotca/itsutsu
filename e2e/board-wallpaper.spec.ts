@@ -13,7 +13,7 @@ import { PUZZLE_DISPLAY } from "../src/lib/puzzles/puzzles.constants";
 import { freshPuzzleSeed, ready } from "./support";
 
 /**
- * EVERY GAME'S WALLPAPER, NOT ONLY A BOARD GAME'S. John, 2026-09-29, on a
+ * EVERY GAME'S WALLPAPER, NOT ONLY A BOARD GAME'S. The owner, 2026-09-29, on a
  * finished Solitaire: "where is the option to see the Desktop / Mobile image
  * of the game?"
  *

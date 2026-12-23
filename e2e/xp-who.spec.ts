@@ -7,7 +7,7 @@ import { removeXpMembers, seedProgram, seedXpMember, type SeededXpMember } from 
 /**
  * PEOPLE, COMPUTERS, EVERYONE — ON THE XP BOARD AND ON A RUNG.
  *
- * The programs stand on the ladder like anyone now, and John's answer to a
+ * The programs stand on the ladder like anyone now, and the owner's answer to a
  * board that mixes the two: "filters are the way to go." The chips are the
  * players page's own, and every case here CLICKS them, the way a reader does;
  * nothing sets the address by hand except an arrival, which is how a known

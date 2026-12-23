@@ -72,7 +72,7 @@ export default async function Home() {
           })}
         </p>
         {/*
-          THREE NUMBERS, the way Pente.org prints them (John, 2026-09-16) —
+          THREE NUMBERS, the way Pente.org prints them (the owner, 2026-09-16) —
           said as what they are: an early release, by invitation, so a small
           count reads as a place not open yet rather than one people left.
           People only, and the games number links to exactly those games; see
@@ -102,7 +102,7 @@ export default async function Home() {
         {/*
           ONLY WHAT THE HEADER DOES NOT ALREADY OFFER. The hero carried Play,
           New game and Games, the same three places as the header right above
-          it; John, 2026-09-29: "Home page seems to have redundant buttons?",
+          it; the owner, 2026-09-29: "Home page seems to have redundant buttons?",
           then "remove dedenant. redesign it slightly yes." What is left is what
           only this page leads to: the door for somebody outside, the guides,
           and a member's own feed. The games themselves are the families just

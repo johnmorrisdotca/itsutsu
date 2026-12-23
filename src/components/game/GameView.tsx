@@ -255,7 +255,7 @@ export function GameView({
                  * NOBODY SITS AT A PRACTICE BOARD, so it is drawn the standard
                  * way — A1 at the bottom left, as a chess or go diagram is —
                  * rather than turned for the opener. It used to be turned, from
-                 * John's Halma complaint that his camp was the far corner; then,
+                 * the owner's Halma complaint that his camp was the far corner; then,
                  * with three boards side by side, he found A1 top-right on one and
                  * bottom-left on the next and asked for one standard. A LIVE game
                  * still faces its player (`SharedGame`), which is the chess

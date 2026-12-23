@@ -6,7 +6,7 @@ import { describe, expect, it } from "vitest";
 /**
  * EVERY LIST DRAWS A PLAYER'S NAME THE SAME WAY: NAME, FLAG, BADGE, LEVEL.
  *
- * John, 2026-09-26: "Inconsistent Player Names: Buddies has totally different
+ * The owner, 2026-09-26: "Inconsistent Player Names: Buddies has totally different
  * name formatting. Larger font and no flags etc... Ladder also is weird since
  * it doesn't have Flag. fix this issue." The members list drew a name with its
  * flag, kind badge and level; the ladder drew it bare, Buddies drew it larger

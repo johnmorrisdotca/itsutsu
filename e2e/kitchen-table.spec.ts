@@ -8,14 +8,14 @@ import { WORDLIST } from "../src/lib/phrase/wordlist.constants";
 import { shownName } from "../src/lib/rating/shownName";
 
 /**
- * The kitchen table: one iPad, John signed in, and his daughter taking the
+ * The kitchen table: one iPad, the owner signed in, and his daughter taking the
  * free seat AS HERSELF so the game counts for her, by finding her own name in a
  * list and tapping four words.
  *
  * Two screens, driven the way a reader drives them rather than by calling the
  * API directly, per AGENTS.md's "A Test That Does What A User Would Not Do" —
  * and NEITHER SCREEN HAS A TEXT BOX AT ALL now, so these specs type nothing
- * anywhere. That is asserted rather than assumed below: John's whole answer to
+ * anywhere. That is asserted rather than assumed below: the owner's whole answer to
  * which account a name means was "everyone doesn't have to type anything", and a
  * text box creeping back would be the feature quietly losing its point.
  *
@@ -108,7 +108,7 @@ test.describe("four words are how you get back to your games", () => {
     await expect(herPage.getByTestId("phrase-status")).toContainText("Four words are set");
     await herContext.close();
 
-    // STEP 2 — the kitchen table. John is signed in here and holds the black
+    // STEP 2 — the kitchen table. The owner is signed in here and holds the black
     // seat from creating the game; white is still waiting for somebody.
     const johnContext = await memberContext(browser, baseURL!, john);
     const started = await johnContext.request.post("/api/games/live", {
@@ -163,7 +163,7 @@ test.describe("four words are how you get back to your games", () => {
      * true from anybody's screen, whoever they are.
      *
      * Second, and this is the sharper claim: THIS tab is now bound to her seat.
-     * `resolveSeat` prefers the seat cookie this claim just set over John's own
+     * `resolveSeat` prefers the seat cookie this claim just set over the owner's own
      * signed-in account, exactly the way it prefers a scanned seat link over
      * the account that scanned it — so reloading this same tab now shows the
      * board from HER side, and the opponent on screen has flipped to him. If

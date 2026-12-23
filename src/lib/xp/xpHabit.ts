@@ -90,7 +90,7 @@ export function dayStreakAward(run: number, today: DayKey): XpAward | null {
  * the whole of their second year is paid for it on their return. The day keys
  * are the member's own, like every other rule about days.
  *
- * NOTHING WITHOUT A HUNDRED GAMES here, which is the guard John approved for
+ * NOTHING WITHOUT A HUNDRED GAMES here, which is the guard the owner approved for
  * years anywhere: joining and leaving pays nothing. The count is taken on the
  * day of the visit, so an anniversary reached short of a hundred games is not
  * paid when the hundredth comes later — the year counted only if the games were

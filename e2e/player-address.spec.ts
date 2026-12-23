@@ -8,7 +8,7 @@ import { countText } from "../src/lib/rating/figures";
 /**
  * A link to a person carries their id, not their name.
  *
- * John, on his twelve-year-old daughter: "links can still be full name but
+ * The owner, on his twelve-year-old daughter: "links can still be full name but
  * maybe links to people might need to be the guids?"
  *
  * WHAT THIS IS ACTUALLY GUARDING. `shownName` shipped at 0.121.0 and prints
@@ -67,7 +67,7 @@ test.describe("a member's address", () => {
   test("still answers to a name for somebody with no account behind it", async ({ page }) => {
     /*
      * The fallback, and it is not a leftover: a record kept from another site
-     * has no member to be addressed by, so the name IS its address. John's own
+     * has no member to be addressed by, so the name IS its address. The owner's own
      * kept records are reached this way and must go on working.
      */
     await page.goto("/players/john-morris");
@@ -81,7 +81,7 @@ test.describe("a member's address", () => {
    *
    * Both directions. This used to assert that somebody with no XP got NO badge,
    * on the argument that "Level 1 · Insert Coin" on a stranger who has never
-   * played is a badge about a default. John reversed it — "Everyone is level 1
+   * played is a badge about a default. The owner reversed it — "Everyone is level 1
    * if 0xp." — because level 1 is where a person starts, and hiding it tells a
    * new member the ladder does not include them. So the second case below visits
    * somebody with nought and asserts the rung and the 0, which is the only test

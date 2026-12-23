@@ -3,7 +3,7 @@ import type { DraftedPhrase, Review } from "./ja.drafted.constants";
 
 /**
  * Japanese for the players.* phrases (ENJA-10). Joined into `JA_DRAFTED`.
- * The computer players are コンピュータ (John, 2026-10-06); a win, loss and draw are 勝, 敗 and 分 in a table and 勝ち, 負け and 引き分け in a sentence.
+ * The computer players are コンピュータ (the owner, 2026-10-06); a win, loss and draw are 勝, 敗 and 分 in a table and 勝ち, 負け and 引き分け in a sentence.
  * Every row has been read by the reviewer agent (`review`): the standards are `japanese-reviewer.md`, the terms `TERMS.md`.
  */
 const AGENT_READ: Review = { by: "agent", on: "2026-10-06" };

@@ -10,7 +10,7 @@ import { gamesMade } from "./tidy";
 
 /**
  * A finished checkers game downloads as a .pdn file from its replay, and its
- * record writes the capture with a colon. John, 2026-09-24, from a vint.ee
+ * record writes the capture with a colon. The owner, 2026-09-24, from a vint.ee
  * replay: "I found out how they do their moves: for your info. do we use this
  * system?"
  *

@@ -5,7 +5,7 @@ import type { WordGrid } from "./futago";
 /**
  * YOTSUGO 四つ子, "quadruplets": a Gomoji with four hidden words at once, the
  * next step from Futago 双子, "twins" (`futago.ts`), whose machinery it is.
- * John, 2026-09-26: "Is it possible to make [a four-word mode] — do we have
+ * The owner, 2026-09-26: "Is it possible to make [a four-word mode] — do we have
  * enough screen real estate with our single board concept?"
  *
  * Every guess is written on all four quarters until a quarter's word is

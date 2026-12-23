@@ -1,7 +1,7 @@
 /**
  * Writes `src/lib/catalogue/gameAdded.data.ts`: the day each game arrived here.
  *
- * John, 2026-09-26: "Everyone feed should post a message when a new game is
+ * The owner, 2026-09-26: "Everyone feed should post a message when a new game is
  * introduced to the site. We can make it so that one message per day for
  * games... so sometimes we announce multi games per day in one message."
  *

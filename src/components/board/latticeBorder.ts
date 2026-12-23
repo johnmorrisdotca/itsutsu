@@ -6,7 +6,7 @@ import type { LatticeShape } from "./Board.constants";
 /**
  * WHERE A LATTICE BOARD'S COORDINATES GO: in the ring of tiles round its shape.
  *
- * John, 2026-09-22: "we should be adding the numbers or letters that we find
+ * The owner, 2026-09-22: "we should be adding the numbers or letters that we find
  * at the edge of the board, also centred nicely into these hexagonal borders
  * so that it's easy to identify" — and then, of the honeycomb: "one side of
  * the edges will have numbers like one through six and then the other side
@@ -25,7 +25,7 @@ import type { LatticeShape } from "./Board.constants";
  * first columns start, so one tile would have to say both. The row wins, and
  * a column whose top tile is taken is lettered at its bottom only. That is
  * what puts the numbers 11 to 6 up one left edge and 5 to 1 down the other,
- * and the letters along the top and bottom: John's observation, derived
+ * and the letters along the top and bottom: the owner's observation, derived
  * rather than drawn by hand, so it comes out right on every size.
  */
 export type BorderTile = {

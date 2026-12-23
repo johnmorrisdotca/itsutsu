@@ -3,7 +3,7 @@ import "server-only";
 /**
  * The names a person may tap at a seat.
  *
- * NOBODY TYPES ANYTHING. John, on how somebody claims their own seat at the
+ * NOBODY TYPES ANYTHING. The owner, on how somebody claims their own seat at the
  * kitchen table: "let them find their name. Once they find their name, the four
  * words will match up with them. And everyone doesn't have to type anything when
  * finding their name."

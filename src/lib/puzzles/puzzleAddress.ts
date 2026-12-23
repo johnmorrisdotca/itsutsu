@@ -44,7 +44,7 @@ export type PuzzleAsked = {
   hints?: boolean;
   /**
    * Gomoji's Strict: every letter found must be played again, a green one in
-   * its place. A set-up choice at any level (John, 2026-09-25: "have an option
+   * its place. A set-up choice at any level (the owner, 2026-09-25: "have an option
    * strict mode… right now there are no real options for the game"); false,
    * and left out of the address, by default.
    */

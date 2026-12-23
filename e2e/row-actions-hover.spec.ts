@@ -6,7 +6,7 @@ function plainCell(row: Locator): Locator {
 }
 
 /**
- * A TABLE ROW'S BUTTONS FLOAT OVER ITS END, AND ONLY ON HOVER. John,
+ * A TABLE ROW'S BUTTONS FLOAT OVER ITS END, AND ONLY ON HOVER. The owner,
  * 2026-09-29, on /players at a desk: "The play and stars don't fit well in the
  * RHS column. We should only show these buttons on Hover… and it should float
  * over the space, not take up the space/column." The actions column had held

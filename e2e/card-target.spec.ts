@@ -9,7 +9,7 @@ import { RULE_VARIANT_DISPLAY } from "../src/lib/gomoku/variants.constants";
  * A game's card is the way into the game — the whole card, not the two words
  * of its name.
  *
- * John, on the family cards: "Mousing over a game should show us a button to
+ * The owner, on the family cards: "Mousing over a game should show us a button to
  * click… right now we're forced to click the name." The bordered box read as
  * one object and answered on two words of it. The name is now stretched over
  * the card and a round chevron says so; see STRETCHED_CARD in

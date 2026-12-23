@@ -6,7 +6,7 @@
  * table games — board, card and tile — share the one ladder, about one rung in
  * three from the table, because this is a board-game site and that culture
  * runs as deep as the arcade's. Consoles mostly climb in release order; the
- * exception is Intellivision (1979) at 38, among the 3D machines, where John
+ * exception is Intellivision (1979) at 38, among the 3D machines, where the owner
  * placed it when it replaced a cartridge rung. Numbered series are spaced well
  * apart, and the round numbers are the ones somebody would screenshot. Every
  * name is a real reference a player would know; the `note` says why, in one

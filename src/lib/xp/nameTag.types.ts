@@ -2,7 +2,7 @@ import type { MemberKind } from "@/lib/auth/memberKind";
 
 /**
  * What a name is drawn with beside it (`PlayerName`): the flag, the kind
- * badge and the level. John, 2026-09-26: "Inconsistent Player Names: Buddies
+ * badge and the level. The owner, 2026-09-26: "Inconsistent Player Names: Buddies
  * has totally different name formatting… Ladder also is weird since it doesn't
  * have Flag." One set of marks, read for a whole page at once (`nameTagsOf`).
  *

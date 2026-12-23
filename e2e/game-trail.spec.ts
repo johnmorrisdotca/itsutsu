@@ -4,7 +4,7 @@ import { type MadeRows, measuredRoutes, removeRouteRows, seedRouteRows } from ".
 import { gamesMade, namesPlayedUnder } from "./tidy";
 
 /**
- * EVERY PAGE UNDER A GAME OPENS ITS TRAIL WITH GAMES. John, 2026-09-25: a
+ * EVERY PAGE UNDER A GAME OPENS ITS TRAIL WITH GAMES. The owner, 2026-09-25: a
  * game's page read "Games / Gomoji Mot", its set-up "Gomoji Mot / Set up" and
  * its board "Gomoji Mot / Set up / Play" — the way back to the catalogue lost
  * one step down. `gameTrail.coverage.test.ts` holds the source to it; this

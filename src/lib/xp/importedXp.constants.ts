@@ -11,9 +11,9 @@ import type { XpEventType } from "./xp.types";
 import type { ImportedClassKind, ImportedXpRules, ImportedXpType } from "./importedXp.types";
 
 /**
- * WHAT IMPORTED EXPERIENCE IS WORTH — APPROVED BY JOHN, 2026-09-14.
+ * WHAT IMPORTED EXPERIENCE IS WORTH — APPROVED BY THE OWNER, 2026-09-14.
  *
- * John, on the XP board: "people that are imported from other sites should get
+ * The owner, on the XP board: "people that are imported from other sites should get
  * that XP! ... another reason to use ITS site since we give you credit for other
  * experience." On the amounts: "if we don't have tournament points, add
  * categories for that... they are worth more points perhaps... and every year on
@@ -23,11 +23,11 @@ import type { ImportedClassKind, ImportedXpRules, ImportedXpType } from "./impor
  * or 2x" — 1.5 is enough, so 1.5 is the setting.
  *
  * APPROVED is the amounts. Paying them on production is a separate word from
- * John, and nothing here does it.
+ * the owner, and nothing here does it.
  *
  * Every price is a row of `XP_EVENT_SPECS`, the site's one table of prices; what
  * is here is only what is peculiar to importing. `IMPORTED_XP_CANDIDATES` keeps
- * the settings John chose between, so a change of mind is a one-line change to
+ * the settings the owner chose between, so a change of mind is a one-line change to
  * `IMPORTED_XP_SETTING`, and re-running the payer pays only what the new one adds
  * — it can never take back what an earlier one paid. The per-person figures for
  * every row are printed by `importedXpOptions.play.test.ts`.
@@ -153,7 +153,7 @@ const SITE_GAME = XP_EVENT_SPECS.gameFinished.points;
 const SITE_WIN = XP_EVENT_SPECS.gameWon.points;
 
 /**
- * THE SETTINGS JOHN CHOSE BETWEEN, AND THE ONE HE CHOSE.
+ * THE SETTINGS THE OWNER CHOSE BETWEEN, AND THE ONE HE CHOSE.
  *
  * - `approved`: ordinary games at the site's rates with no daily cap, tournaments
  *   at 1.5 times, years on a site, and the milestones at one game.
@@ -172,7 +172,7 @@ export const IMPORTED_XP_CANDIDATES = {
 
 export type ImportedXpCandidate = keyof typeof IMPORTED_XP_CANDIDATES;
 
-/** The setting in force: John's, approved 2026-09-14. */
+/** The setting in force: the owner's, approved 2026-09-14. */
 export const IMPORTED_XP_SETTING: ImportedXpCandidate = "approved";
 
 export const IMPORTED_XP_RULES: ImportedXpRules = IMPORTED_XP_CANDIDATES[IMPORTED_XP_SETTING];

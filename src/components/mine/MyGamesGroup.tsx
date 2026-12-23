@@ -17,7 +17,7 @@ import { Row } from "./MyGameRow";
  * ways to the rest. Split out of `MyGamesList.tsx` when /play became tabs, which
  * is the queue and the tabs; this is one list inside them.
  *
- * THE COUNT IS BIG. John, 2026-09-25: "the counts are too subtle. Their Move 3
+ * THE COUNT IS BIG. The owner, 2026-09-25: "the counts are too subtle. Their Move 3
  * is too subtle. we should probably see a larger (3) somewhere… either a badge
  * or larger number." So it is the largest thing in the heading.
  */
@@ -97,7 +97,7 @@ export async function Group({
         and the one worth protecting. A group inside its cap has no rest to show,
         is not the opened one, and has no record to point at — so this row is not
         drawn, and the panel is exactly the panel it was before any of this
-        existed. An empty flex row would be a gap under every group on John's
+        existed. An empty flex row would be a gap under every group on the owner's
         daily page, added by a feature that had nothing to say there.
       */}
       {bucket.hidden > 0 || open ? (

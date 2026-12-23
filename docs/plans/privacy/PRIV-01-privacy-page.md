@@ -7,7 +7,7 @@ tickets change it knowingly.
 
 ## Why
 
-John, 2026-09-24: UmaKuma has `umakuma.com/privacy` and Itsutsu has nothing.
+The owner, 2026-09-24: UmaKuma has `umakuma.com/privacy` and Itsutsu has nothing.
 `itsutsu.com/privacy` sent a stranger to `/join`, so the one person who most
 needs the page (somebody deciding whether to ask for an invite, or a parent
 deciding whether a child may) could not read it. ItsYourTurn and GoldToken,

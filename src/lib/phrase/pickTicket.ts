@@ -154,7 +154,7 @@ export async function sealTicket(state: PickState): Promise<string | null> {
  * own id, so the ticket and the caller are the same person there.
  *
  * The OPERATOR now can, and that is a reversal of what this comment used to
- * say. Setting a child's words at the kitchen table is what John asked for, so
+ * say. Setting a child's words at the kitchen table is what the owner asked for, so
  * `/api/admin/members/[id]/phrase` passes the id in its path and
  * proves `currentAdmin()` instead of a member session. Nothing about this check
  * changed to allow it: the ticket is still bound to exactly one member, and who

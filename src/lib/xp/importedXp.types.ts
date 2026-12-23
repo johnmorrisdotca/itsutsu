@@ -3,7 +3,7 @@
  * another site, from the records kept of them in `legacyPlayers.data.ts`.
  *
  * Kept apart from `xp.types.ts` on purpose, and the separation is the rule
- * rather than tidiness. John, 2026-09-14: people imported from other sites
+ * rather than tidiness. The owner, 2026-09-14: people imported from other sites
  * "should get that XP! but of course, we will show filters, that show
  * worldwide XP ... and the Itsutsu only XP as well". So there are two totals,
  * and nothing may be able to confuse an award from one with an award from the
@@ -28,7 +28,7 @@ export type ImportedXpType =
   | "importedGames"
   /** Games won in an ordinary class, on top of finishing them. */
   | "importedWins"
-  /** Tournament games finished, which John asked to be worth more. */
+  /** Tournament games finished, which the owner asked to be worth more. */
   | "importedTournamentGames"
   /** Tournament games won. */
   | "importedTournamentWins"
@@ -56,7 +56,7 @@ export type ImportedXpType =
 /**
  * How a source site's class of games is priced.
  *
- * Two kinds and no more: John's proposal separates tournaments from everything
+ * Two kinds and no more: the owner's proposal separates tournaments from everything
  * else, and a site's Regular, Friendly and Ladder games are all ordinary play at
  * the site's own rates. A class name nothing recognises is neither — see
  * `classKindOf`, which answers null for it rather than guessing.
@@ -139,7 +139,7 @@ export const IMPORTED_SKIP_REASONS = {
   alreadyPaid: "already-paid",
   /**
    * The record now comes to LESS than was paid — a figure corrected downwards,
-   * or a cheaper setting. XP is never taken back (John: "You can never lose XP
+   * or a cheaper setting. XP is never taken back (the owner: "You can never lose XP
    * of course."), so nothing is written and the dry run says why.
    */
   neverTakenBack: "never-taken-back",

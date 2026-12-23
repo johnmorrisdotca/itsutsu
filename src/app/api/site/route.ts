@@ -83,7 +83,7 @@ export async function PUT(request: Request) {
      */
     const accepted = acceptSiteSetting(key, value === undefined ? null : value);
     if (!accepted.ok) return operatorRefusal(422, accepted.problem);
-    // Game emails cannot be switched on where email cannot be sent at all (John, 2026-09-26): off is always allowed.
+    // Game emails cannot be switched on where email cannot be sent at all (the owner, 2026-09-26): off is always allowed.
     const emailLocked = accepted.key === "gameEmails" && accepted.value === "on" ? gameEmailsUnavailable() : null;
     if (emailLocked !== null) return operatorRefusal(422, emailLocked);
 

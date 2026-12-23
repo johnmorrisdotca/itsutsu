@@ -15,7 +15,7 @@ import { removeGames } from "./tidy";
 /**
  * The games index says what has been played of every game, and who is best at it.
  *
- * John, on /games: "we see there are 2 captures games in this family... but
+ * The owner, on /games: "we see there are 2 captures games in this family... but
  * don't see links to the leaderboards or extended stats. The Top Winner of
  * these leaderboards... Could say 'TOP PLAYER: SO AND SO with 12-0 record'."
  *

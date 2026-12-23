@@ -10,7 +10,7 @@ import { gamesMade, namesPlayedUnder } from "./tidy";
 /**
  * EVERY PAGE IS ONE WIDTH, AND ITS TEXT RUNS THAT WIDTH.
  *
- * John, 2026-09-24: "We can't have pages be one width on one page, and then
+ * The owner, 2026-09-24: "We can't have pages be one width on one page, and then
  * change width in other pages. It needs to be consistent." He had watched the
  * header jump sideways between the games list and the players list for
  * months, and text stop at half the page on the games list and the XP page,

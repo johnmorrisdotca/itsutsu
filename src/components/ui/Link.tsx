@@ -10,7 +10,7 @@ import type { ComponentProps } from "react";
  * ever open. The header and footer alone are about twenty links, so every
  * page view on the live site paid for about twenty requests whether or not
  * anybody clicked (found 2026-09-26 when the browser suite moved to the
- * production build and counted them). John's rule: no server work nobody
+ * production build and counted them). The owner's rule: no server work nobody
  * asked for. A click still navigates on the client; it asks the server then,
  * once, for the page that was chosen.
  *

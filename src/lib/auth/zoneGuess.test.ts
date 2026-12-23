@@ -54,7 +54,7 @@ describe("the guess from a country", () => {
     /*
      * Written down as a case rather than only as a comment. Canada has
      * twenty-three zones, the guess is Ontario's because Ontario holds the most
-     * people, and John is three hours west of it. A test that quietly expected
+     * people, and the owner is three hours west of it. A test that quietly expected
      * "America/Vancouver" here would be asserting a table that does not exist.
      */
     expect(zoneForCountry("Canada")).toBe("America/Toronto");

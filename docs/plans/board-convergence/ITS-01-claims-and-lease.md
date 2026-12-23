@@ -28,7 +28,7 @@ condition so the database decides who wins. This ticket brings that here.
    `/Users/john/Projects/umakuma-worktrees/offlist`. You are porting them.
 4. `pnpm local:db:up && pnpm db:deploy`, then `pnpm test:unit` green before
    you change anything.
-5. Move this row to In progress on `/backlog` with your name, or ask John to.
+5. Move this row to In progress on `/backlog` with your name, or ask the owner to.
    (ITS-02 gives agents a CLI for this; until then the board is the
    operator's.)
 

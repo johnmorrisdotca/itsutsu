@@ -22,7 +22,7 @@ const NONE = "none";
 /**
  * A HANDICAP, SETTLED BEFORE THE GAME EXISTS.
  *
- * John's words, and the one thing this screen had no answer for: "you're
+ * The owner's words, and the one thing this screen had no answer for: "you're
  * playing someone who's not very strong — you want to, in the settings page,
  * give yourself a handicap to help them out." The engine has had handicaps
  * since early on — `rulesFor` in `rules/handicap.ts` lays one over the

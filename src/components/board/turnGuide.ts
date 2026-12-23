@@ -10,7 +10,7 @@ import type { SquareGuide, TurnGuide } from "./board.types";
  * What the board shows a player about their own turn, or null when it shows
  * nothing.
  *
- * John, on a Checkers board with a capture on offer: "there's no indicator that
+ * The owner, on a Checkers board with a capture on offer: "there's no indicator that
  * my leading black should jump… for a forced play, the others are
  * non-selectable and even greyed out/dimmer ever so slightly." And then, on
  * Othello: "when there's only 1 possible move, or two, we might as well

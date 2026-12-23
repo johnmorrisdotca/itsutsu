@@ -9,7 +9,7 @@ import { gamesMade } from "./tidy";
 const tidyAway = gamesMade();
 
 /**
- * PLAY FROM MOVE N, FOLLOWED ALL THE WAY. John, 2026-09-25: "Play from Move 5
+ * PLAY FROM MOVE N, FOLLOWED ALL THE WAY. The owner, 2026-09-25: "Play from Move 5
  * button - not sure what it does - might not work well - needs some more
  * testing and might be Advanced Options perhaps at the bottom?"
  *

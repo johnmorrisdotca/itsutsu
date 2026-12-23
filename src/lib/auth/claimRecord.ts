@@ -31,14 +31,14 @@ import type { OperatorActor } from "./operatorLog.types";
  * column — "a name nobody has claimed".
  *
  * WHAT IT IS NOT. The two kept records from other sites — Chibi and Kyokosan —
- * are member rows marked `unclaimableBecause: "kept-record"`, and John's rule
+ * are member rows marked `unclaimableBecause: "kept-record"`, and the owner's rule
  * (2026-09-09) is that such a row can never be claimed, by anybody, by any
  * route. Their names are reserved, so nothing is ever recorded under them.
  * A guest who came in with an invite code is already a member (0.203.0), and
  * keeps that same id when they add an address or four words; joining two
  * member accounts is a merge, which this does not do.
  *
- * THE RULE JOHN DECIDED, AND WHERE IT IS KEPT:
+ * THE RULE THE OWNER DECIDED, AND WHERE IT IS KEPT:
  *
  * - **Knowing an id is never enough.** A claim is made by the operator, whose
  *   session the route checks; nothing a member can send reaches this.

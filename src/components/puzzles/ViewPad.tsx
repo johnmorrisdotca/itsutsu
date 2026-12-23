@@ -27,14 +27,14 @@ export type PadKey = "in" | "out" | "up" | "down" | "left" | "right";
 /**
  * FIT AND THE PAD: the one way a board too big to press comfortably is zoomed
  * and moved by buttons, in the corner of the box it looks into. Made for
- * Kumimoji's table (John, 2026-09-26: "the mouse wheel zooms the table nicely,
+ * Kumimoji's table (the owner, 2026-09-26: "the mouse wheel zooms the table nicely,
  * but there are no controls on the page") and shared with Tsunagi's big boards,
  * so there is one pad on the site, not two that drift. Buttons, so a finger and
  * a keyboard both reach them. Fit shows the whole again; `fitted` says whether
  * it is showing now. `testId` names the game: `<testId>-fit`, `<testId>-pad`,
  * `<testId>-pad-in` and so on.
  *
- * THE ARROWS ARE OUT OF SIGHT until asked for. John, 2026-09-28: a phone is
+ * THE ARROWS ARE OUT OF SIGHT until asked for. The owner, 2026-09-28: a phone is
  * dragged and pinched and a desk has a mouse and a wheel, so the pad is "really
  * minimal use case" and should be "out of sight by default". Arrows, beside
  * Fit, shows and hides it, and this browser remembers which (`ARROWS_KEPT`).
@@ -44,7 +44,7 @@ export type PadKey = "in" | "out" | "up" | "down" | "left" | "right";
  * edge and a pad over it would cover cells a line has to be drawn through.
  *
  * TURN, in the corner beside them where a board can be turned (`onTurn`,
- * Kumimoji's table: John, 2026-09-28, turning the table with every tile kept
+ * Kumimoji's table: the owner, 2026-09-28, turning the table with every tile kept
  * upright). It is a way of looking, like Fit and the arrows, so it sits with
  * them, over table already given to them, and nothing under the box moves.
  */

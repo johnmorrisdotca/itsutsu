@@ -87,7 +87,7 @@ export function KanaKeyboard({
   const key = `${WORD_KEY} min-h-8 px-0 text-sm normal-case sm:min-h-11 sm:text-base`;
   /*
    * What 小 and ゛゜ would make of the last kana, shown on the keys themselves.
-   * John, 2026-09-25, on an iPhone: "no way to enter ga vs Ka and po and
+   * The owner, 2026-09-25, on an iPhone: "no way to enter ga vs Ka and po and
    * little Tsu" — the keys were there, labelled 小 and ゛゜, and read as
    * nothing. After か the ゛゜ key reads が; after は, ば and then ぱ; after
    * つ the 小 key reads っ. Nothing to make, it is dimmed.

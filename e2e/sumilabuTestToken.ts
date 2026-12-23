@@ -3,7 +3,7 @@ import { test } from "@playwright/test";
 /**
  * STEPS ASIDE WHEN SUMILABU REFUSES THE SUITE'S OWN TOKEN.
  *
- * John, 2026-10-30, at a site twenty-three days behind main with critical holes
+ * The owner, 2026-10-30, at a site twenty-three days behind main with critical holes
  * in its framework: "I want to always have new versions deployed." The board's
  * specs need `itsutsu-dev` on Sumilabu, a service with its own settings. When
  * Sumilabu stopped taking that project's token, nine specs failed on a page

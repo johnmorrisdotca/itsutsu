@@ -1,7 +1,7 @@
 /**
  * Refuses to push a commit that credits an AI.
  *
- * John, 2026-09-17: "No co-authoring or AI ever." Every commit that reaches
+ * The owner, 2026-09-17: "No co-authoring or AI ever." Every commit that reaches
  * main is authored by a person and carries no AI co-author trailer, no
  * session link and no "Generated with" line. His own rule lives on his
  * machine, where a cloud agent never reads it, and on 2026-09-24 two docs pull
@@ -47,7 +47,7 @@ const offenders = log
   });
 
 if (offenders.length > 0) {
-  console.error(`${offenders.length} commit(s) in ${range} credit an AI, which John's rule forbids (AGENTS.md, "No AI Attribution"):`);
+  console.error(`${offenders.length} commit(s) in ${range} credit an AI, which the owner's rule forbids (AGENTS.md, "No AI Attribution"):`);
   for (const line of offenders) console.error(`  ${line}`);
   console.error("Land the work as one clean commit under a person's name: `git merge --squash <branch>`, then commit with a message of your own.");
   process.exit(1);

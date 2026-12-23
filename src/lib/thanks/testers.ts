@@ -3,7 +3,7 @@ import type { Speaker } from "@/lib/i18n/i18n";
 /**
  * THE PEOPLE HELPING TEST ITSUTSU, THANKED BY NAME.
  *
- * John, 2026-09-24: both sites are in beta and are being tested by people who
+ * The owner, 2026-09-24: both sites are in beta and are being tested by people who
  * give their time for nothing, and they should see a place where that is
  * credited, "so that they see an area where I will be giving them credit".
  *

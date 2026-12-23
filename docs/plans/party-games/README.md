@@ -6,7 +6,7 @@ Mancala (Kalah and Oware), the third, the same day on `party-mancala`; and
 Tenka 天下, world conquest for two to six, the fourth, on `party-tenka` (see
 "Tenka" below).**
 
-John is filling the Party games 団欒 shelf: games a group plays round one
+The owner is filling the Party games 団欒 shelf: games a group plays round one
 phone or tablet. Until now that shelf held only guests — Chinese Checkers for
 six, Pair Go, Halma for four, Kumimoji for eight — each the pass-and-play MODE
 of a game that already had a home and a rated game for two. Dots and Boxes is
@@ -72,7 +72,7 @@ scopes now ask it directly.
 - **Kept and found again**: the table keeps the game in this browser after
   every move, and its row in `PARTY_KIND_TABLES` names the card that waits on
   My games > Pass and play while one is going.
-- **In the history** (2026-09-30, John: "Should contain all games ever… Even
+- **In the history** (2026-09-30, the owner: "Should contain all games ever… Even
   those that aren't completed or just passed around"): the store is given a
   `KeptRecordRules` (`keptRules.ts`) and files the game with the site when it
   starts, ends or is put away, and when its page is left — through the
@@ -133,7 +133,7 @@ names `DotsBoard` among the surfaces a person plays on.
 
 ## The regroup of 2026-10-01
 
-John regrouped the shelves into fourteen families of four to eight games. Party
+The owner regrouped the shelves into fourteen families of four to eight games. Party
 games lost Dots and Boxes (to Small boards, a small board at heart) and
 Superghost (to Word games), and gained Mexican Train from the dissolved Tiles
 family: it holds Mancala, Tenka, Yacht, Pachisi, Dice War and Mexican Train at
@@ -168,7 +168,7 @@ until a challenge nobody can answer, so every round ends and every game does.
 
 ## Tenka 天下: a game of chance on a map
 
-John, 2026-09-28, asking for the classic world-conquest game by the name of
+The owner, 2026-09-28, asking for the classic world-conquest game by the name of
 its best-known boxed version: "Pass and play first… it should work just like
 the real [one], but if there are copyright issues, we change obviously the
 Name, the map can just use the modern map and be more Modern". The rules of a
@@ -259,7 +259,7 @@ anywhere here. Tenka is from 天下取り, tenka-tori, "taking the realm".
 
 ## Yacht 五つ賽: the first dice game, and the Dice shelf
 
-John, 2026-09-30: "Did we create a dice rolling game [where] you just roll a
+The owner, 2026-09-30: "Did we create a dice rolling game [where] you just roll a
 dice and have fun that way?" None existed; Tenka's battle dice were the only
 dice on the site. Yacht is the dice game everybody knows, under the name it
 was printed with before a company boxed it (that boxed name appears nowhere).
@@ -288,7 +288,7 @@ was printed with before a company boxed it (that boxed name appears nowhere).
   not one the site draws. Tap a die to hold it; tap the tray or Roll to
   throw. The dice's sound is made in the browser and is off until turned on
   (`diceSound.ts`); Korokoro's own die sound is never asked for.
-- **The Dice family was folded into Party games on 2026-10-01** (John). It had
+- **The Dice family was folded into Party games on 2026-10-01** (the owner). It had
   been a shelf of its own (`key: "dice"`, `/games/dice`, mark `Dice`) because
   Party games then showed eight; Yacht, Pachisi and Dice War are now at home
   in Party games, seven with Dots and Boxes, Superghost, Mancala and Tenka.
@@ -307,7 +307,7 @@ one.
 
 ## Pachisi 二十五: the race game of the cross and circle
 
-John, relayed 2026-09-30: "I think Parcheesi was another one from the past."
+The owner, relayed 2026-09-30: "I think Parcheesi was another one from the past."
 It is here under its own old name, Pachisi (key and address `pachisi`): the
 boxed Western game's name is its owner's, as Tenka's and Yacht's are.
 
@@ -371,7 +371,7 @@ now use `PartyDie` (`src/components/party/PartyDie.tsx`), a six-sided
 
 ## Dice War 賽合戦: the simplest dice game
 
-John, 2026-10-01: "Dice game: war? Or higher number? Something super simple
+The owner, 2026-10-01: "Dice game: war? Or higher number? Something super simple
 with just rolling dice and keeping score." Everybody rolls, the highest total
 scores a point, and a tie for the highest is war.
 
@@ -419,7 +419,7 @@ scores a point, and a tie for the highest is war.
 ## The plain dice tables: Pig, Ten Thousand, Liar's Dice, Sayu (2026-10-31)
 
 Board row `dice-games-a-dice-family-to-roll-against-the-computer-or-friends-with-nothing-of`.
-John, 2026-09-29: "several misc. dice rolling games… a bare bones basic one, and
+The owner, 2026-09-29: "several misc. dice rolling games… a bare bones basic one, and
 then some of the commercial clones." With Yacht, Dice War and Pachisi they make
 the **Dice** family again (`key: "dice"`, `/games/dice`, its mark `Dice`), seven
 games on a shelf of eight, out of `FAMILY_ABSORBED`, and in no award's count, since
@@ -489,7 +489,7 @@ computer beyond what its sums allow; one die at Pig rather than two.
 
 ## Mancala: two rule sets as two boards
 
-Mancala (board row mancala-kalah-oware-pass-and-play; John, 2026-09-28: "I
+Mancala (board row mancala-kalah-oware-pass-and-play; the owner, 2026-09-28: "I
 think more games is nice") is the third party game, for two passing one
 device. It offers the two best-known sowing games, and was added as rows,
 not a second mechanism:
@@ -578,7 +578,7 @@ not a second mechanism:
 
 ## Gunjin 軍人: hidden-rank games for two (2026-10-05)
 
-John, 2026-10-05: "The Stratego games should be pass and play, right? unless with a computer." Ticket
+The owner, 2026-10-05: "The Stratego games should be pass and play, right? unless with a computer." Ticket
 `gunjin-hidden-piece-military-chess-on-the-site-pass-and-play-against-the-compute`. The games are the
 open-source Gunjin package's (`@johnmorrisdotca/gunjin`, MIT; github.com/johnmorrisdotca/gunjin), a
 party game (`PartyKind` `gunjin`) at home in Party games, which it fills: six home games and Chinese

@@ -5,10 +5,10 @@ Kind: feature, HIGH.
 
 ## Why
 
-John, 2026-09-25: our own Wordle, on our board design, 5 letters × 6 guesses
+The owner, 2026-09-25: our own Wordle, on our board design, 5 letters × 6 guesses
 and a 4-letter version, in several languages "and allow some configurations",
 in "a special OTHER category" on the games list, cards and families, kept off
-the set-up screen for now to ship sooner. Name: John's, "WordDrop".
+the set-up screen for now to ship sooner. Name: the owner's, "WordDrop".
 
 ## What was built (English)
 
@@ -41,7 +41,7 @@ the set-up screen for now to ship sooner. Name: John's, "WordDrop".
   the help.
 - **History** (0.329.0): every word played, found or not, with its guesses and
   score, on WordDrop's own page (`WordHistory`).
-- **Name**: WordDrop ワードドロップ, John's. "Wordle" is a trademark of The New
+- **Name**: WordDrop ワードドロップ, the owner's. "Wordle" is a trademark of The New
   York Times Company, named only in the attribution.
 - **Other family** (`key: "other"`, その他; renamed **Solo games** and then **Word games** 言葉遊び on
   2026-10-01, with the key `word-games`; `other` is `FAMILY_ABSORBED`), with `notOnSetUp` saying why it is

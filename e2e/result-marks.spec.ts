@@ -8,7 +8,7 @@ import { suiteOperator } from "./operator";
 import { freshPuzzleSeed, ready } from "./support";
 
 /**
- * HOW A GAME ENDED, SAID PLAINLY AND MARKED. John, 2026-09-29, at a finished
+ * HOW A GAME ENDED, SAID PLAINLY AND MARKED. The owner, 2026-09-29, at a finished
  * Solitaire's page: "The box that talks about how it ended... that english is
  * also weird?", "let's show a checkmark for success/win/ an appropriate icon
  * for loss/fail/quit", and "bug: text wrapping for large numbers. Move 123 of

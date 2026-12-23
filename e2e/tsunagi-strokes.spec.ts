@@ -9,7 +9,7 @@ import { ready } from "./support";
 /**
  * HARDER WITHOUT NEW RULES, played by dragging: a stroke limit, where every
  * lift that changed the board spends one, and a sparse board of few, long
- * lines. John, 2026-09-26. The spec solves a limited level inside its limit,
+ * lines. The owner, 2026-09-26. The spec solves a limited level inside its limit,
  * runs out on its partner and is let back in only by Restart, and solves a
  * sparse board.
  */

@@ -6,7 +6,7 @@ import { decodeCells } from "../src/lib/puzzles/puzzleCode";
 import { freshPuzzleSeed, ready } from "./support";
 
 /**
- * COMPLETED, NARROWED TO A GAME OR A FAMILY. John, 2026-09-30: "Complete games
+ * COMPLETED, NARROWED TO A GAME OR A FAMILY. The owner, 2026-09-30: "Complete games
  * page should list everything together", then "Allow filters. For the game
  * type / family". This solves a Sudoku, narrows Completed to Sudoku by its
  * control, finds only Sudoku rows and the narrowing said in a chip, reloads

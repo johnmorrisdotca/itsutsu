@@ -24,11 +24,11 @@ import { IpFigure } from "./IpFigure";
 /**
  * AN IP LEADERBOARD: who has won the most Itsutsu Points here, all time, this
  * month and this week — three tables side by side where the board has the
- * page's width, one under another in a side column and on a phone. John,
+ * page's width, one under another in a side column and on a phone. The owner,
  * 2026-09-26: "For leaderboards, show ALL TIME and Weekly and Monthly boards…
  * Could be 3 columns in Desktop and responsive in Mobile." The week and the
  * month both start in UTC (`startOfWeek`, `startOfMonth`), so everybody reads
- * one board. John, 2026-09-25: "EVERY game in every family is also going to have
+ * one board. The owner, 2026-09-25: "EVERY game in every family is also going to have
  * a Leaderboard. So IP matters." IP is results only, and XP is taking part, so
  * each row shows both: a reader sees at once that they are two different
  * things. The same board serves a game, a family and the whole site

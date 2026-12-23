@@ -6,7 +6,7 @@ import { describe, expect, it } from "vitest";
 /**
  * A link to a person is built from their id, not from their name.
  *
- * John, on his twelve-year-old daughter: "links can still be full name but
+ * The owner, on his twelve-year-old daughter: "links can still be full name but
  * maybe links to people might need to be the guids?"
  *
  * WHY A GATE AND NOT A HABIT. `shownName` shipped at 0.121.0 and prints

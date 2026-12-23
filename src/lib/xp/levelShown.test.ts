@@ -7,7 +7,7 @@ import { XP_LEVELS, xpForLevel, xpLevelFor } from "./xpCurve";
  * THE RULE THAT DECIDES WHETHER A STANDING GOES BESIDE A NAME, AND WHAT IT IS.
  *
  * Every case here used to be about the SILENCE, because nought answered null.
- * John reversed that — "Everyone is level 1 if 0xp." — so the cases below are
+ * The owner reversed that — "Everyone is level 1 if 0xp." — so the cases below are
  * about the two things now left to get wrong: a program wearing a rung it can
  * never climb, and nonsense being floored to a plausible level.
  *
@@ -30,10 +30,10 @@ describe("the standing worth printing beside a name", () => {
     expect(xpShown({ xp: 0 })).toBe(0);
   });
 
-  it("puts a program where its total puts it, like anyone — John: bots have XP", () => {
+  it("puts a program where its total puts it, like anyone — the owner: bots have XP", () => {
     /*
      * This used to answer null for a member with an engine name, and `awardXp`
-     * refused to pay one. John, on the live site: "i still don't see Levels
+     * refused to pay one. The owner, on the live site: "i still don't see Levels
      * for all equally and bots don't have XP". A program earns from its games
      * and stands on the same ladder; there is no second question here about
      * WHO, so the type no longer carries an engine name at all.

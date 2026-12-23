@@ -24,7 +24,7 @@ import { SolvePoints } from "./SolvePoints";
 /**
  * A PUZZLE'S LEADERBOARDS, ALL TIME AND THIS MONTH, PLAIN AND FIRST.
  *
- * John, 2026-09-24, on PuzzleMadness: "I want leaderboards, which we have...
+ * The owner, 2026-09-24, on PuzzleMadness: "I want leaderboards, which we have...
  * but these are so prominent and easy to read… Find out how they score these."
  * Their shape: two boards on every puzzle's page, ten rows of rank, player and
  * one number, and a way on to the whole board. Their score is ours too

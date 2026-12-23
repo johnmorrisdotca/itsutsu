@@ -6,7 +6,7 @@ The site calls itself **Beta** whatever the number says: real accounts and persi
 
 **`pnpm release:take` takes the number.** A heading it writes reads `## <version> — <date> <time> UTC`, the UTC day and minute it was taken, immediately before the push that carries it out — so the date is the day the release actually shipped, not an estimate. The dated headings written before the minute was added (0.450.0) had theirs copied from their release commits; 0.222.0 to 0.225.0 have no commit of their own and keep the day alone. Every heading above without one is a release that took its number by hand, before this tool existed; 151 of them, and they stay undated on purpose. A date cannot be worked out for them after the fact — nothing recorded when they went out — and a guessed one would be worse than the honest gap it would paper over. Whoever lands a commit still bumps `package.json`, but the version itself is now claimed by the tool refusing a number already taken, not by an announcement between sessions.
 
-**One feature, one version.** John, 2026-09-21: "each feature is a version increase". A number is what a reader points at — "the one where Honeycomb arrived" — and a release carrying five things is a number that names none of them. `pnpm release:take` refuses a minor with more than one `--summary` for that reason; a **patch** may still carry several, because a pile of small fixes is one release by nature and nobody points at the version a typo went out in. Several releases still land in ONE push: the push is the deployment, the number is not, so this costs no build.
+**One feature, one version.** The owner, 2026-09-21: "each feature is a version increase". A number is what a reader points at — "the one where Honeycomb arrived" — and a release carrying five things is a number that names none of them. `pnpm release:take` refuses a minor with more than one `--summary` for that reason; a **patch** may still carry several, because a pile of small fixes is one release by nature and nobody points at the version a typo went out in. Several releases still land in ONE push: the push is the deployment, the number is not, so this costs no build.
 
 **0.221.0 through 0.225.0 all carry the same date, and that is not an error.** They went out together, in one deploy, as a single 0.221.0 with five lines under it — the release this rule was written from. They were split into a release each afterwards, dated the day they actually shipped, which is the one thing about them that was never in doubt. The rows those five closed on the board are stamped 0.221.0, the number they were shipped at; nothing rewrites a closed row, and a stamp that says where the work landed is still true.
 
@@ -1438,7 +1438,7 @@ The site calls itself **Beta** whatever the number says: real accounts and persi
 - A feed of what you and your buddies have been playing, and a page of finished games from everyone, one line each.
 
 ## 0.307.1 — 2026-09-25 04:00 UTC
-- The local development server moves to port 6700, out of the range another of John's projects uses.
+- The local development server moves to port 6700, out of the range another of the owner's projects uses.
 
 ## 0.307.0 — 2026-09-25 04:00 UTC
 - Three clear places: My games for the games you have going, New game as the button that starts one, and Games as the library of every game.
@@ -2613,10 +2613,10 @@ The site calls itself **Beta** whatever the number says: real accounts and persi
 - A game's seats hold the member's opaque id rather than their address
 
 ## 0.73.0
-- Ratings hang off a member's opaque id, and the kept records are members like anybody else, with ids built from the words John chose
+- Ratings hang off a member's opaque id, and the kept records are members like anybody else, with ids built from the words the owner chose
 
 ## 0.72.0
-- One person is one kept record: Chibi's two site records and John's two become one page each, with a section per site
+- One person is one kept record: Chibi's two site records and the owner's two become one page each, with a section per site
 
 ## 0.71.0
 - Nothing destructive happens on one click: resigning, claiming a missed turn, shutting an account, taking a name off and revoking an invite all ask first, in the site's own words
@@ -2737,7 +2737,7 @@ The site calls itself **Beta** whatever the number says: real accounts and persi
 
 ## 0.43.0
 - After a game, say privately how you think you played: thumbs up or down, and a tally of your own reads on your profile.
-- John's GoldToken record too, and a member can now carry more than one kept record
+- The owner's GoldToken record too, and a member can now carry more than one kept record
 
 ## 0.42.0
 - Auto-match: name a game and a pace and be paired with the next member who wants the same. The Play page lays out the four ways to start a game.

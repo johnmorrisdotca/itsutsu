@@ -45,7 +45,7 @@ export function DirectoryFilters({
   total: number;
   /**
    * "Include worldwide", when the list has a kept record for it to change: a
-   * third box beside these two, never a row of its own under them (John,
+   * third box beside these two, never a row of its own under them (the owner,
    * 2026-09-26: "we have tabs below tabs").
    */
   worldwide?: ReactNode;

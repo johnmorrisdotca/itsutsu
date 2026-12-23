@@ -9,7 +9,7 @@ import { puzzleQuery } from "../puzzles/puzzleAddress";
 
 /**
  * EVERY GAME, KEPT FOR OFFLINE AT ONCE: the addresses "Keep every game
- * offline" hands the keeper (`KeepAllOffline`). John, 2026-09-30, of Google
+ * offline" hands the keeper (`KeepAllOffline`). The owner, 2026-09-30, of Google
  * Maps' saved regions: "Curious if that's useful for our itsutsu too. Or if
  * it's automatic." Both: a game is kept the first time it is opened, and this
  * keeps the rest in one go, before a flight.

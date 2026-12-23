@@ -142,7 +142,7 @@ function refuseUnconfigured(pathname: string): NextResponse {
 
 
 /**
- * READING IS OPEN, PLAYING IS GATED — John's rule, in his words: "strangers
+ * READING IS OPEN, PLAYING IS GATED — the owner's rule, in his words: "strangers
  * should be able to browse the site, the games, the rules etc... see some
  * stuff... they need to register to play."
  *
@@ -166,7 +166,7 @@ const OPEN_EXACTLY = [
    */
   "/games",
   /*
-   * /thanks — the beta testers, thanked by the name they play under. John,
+   * /thanks — the beta testers, thanked by the name they play under. The owner,
    * 2026-09-24: "Yes, all Thanks pages should be public." It is the one open
    * page that names members, and on purpose: nobody is on it who did not ask
    * to be, and a thank-you only a member can read thanks nobody in public.
@@ -175,7 +175,7 @@ const OPEN_EXACTLY = [
    */
   "/thanks",
   /*
-   * /privacy — what the site keeps and who sees it. John, 2026-09-24: "this
+   * /privacy — what the site keeps and who sees it. The owner, 2026-09-24: "this
    * is absolutely mandatory." Open because the reader who needs it most is
    * the one with no invite yet: somebody deciding whether to ask for one, or
    * whether a child may. It names no member and reads no row; every sentence
@@ -218,7 +218,7 @@ const OPEN_EXACTLY = [
  *    below and nothing else needs to change.
  *
  * `/daily` is open too, and only `/daily` itself: a word puzzle's past days
- * and each day's words (John, 2026-09-26: "publish the daily words in a
+ * and each day's words (the owner, 2026-09-26: "publish the daily words in a
  * page"). Dates and words are what the game IS — made in this repository,
  * naming nobody — and the page stops at yesterday, so nothing open says what
  * today's word is. `/daily/<day>` stays shut: it lists who found each word

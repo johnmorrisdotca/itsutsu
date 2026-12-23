@@ -5,7 +5,7 @@
  * It was `pnpm quality:check && pnpm security:check && pnpm build`: lint, the
  * file size gate, types, the unit tests, the audit and the build, one after
  * another, about six minutes before every push. None of them waits on another's
- * answer, so they run at once here and the slowest sets the pace. John,
+ * answer, so they run at once here and the slowest sets the pace. The owner,
  * 2026-09-22: "we should have goal to have the fastest deploy times possible …
  * making sure things happen in parallel." See AGENTS.md, "Deploys Are Fast By
  * Design".

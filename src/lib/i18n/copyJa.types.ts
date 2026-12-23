@@ -8,7 +8,7 @@ import type { Review } from "./dictionaries/ja.drafted.constants";
  *
  * Every sentence carries `back`, what the Japanese literally says read back
  * into English, for the same reason the phrase table's drafted file does:
- * John does not read Japanese and both sites publish it under his name.
+ * the owner does not read Japanese and both sites publish it under his name.
  * A line is a tuple, `["日本語", "literal English"]`, so a table of two
  * hundred rule bullets stays one line a bullet.
  */

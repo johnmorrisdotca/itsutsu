@@ -6,7 +6,7 @@ import { HEX_LATTICE } from "./Board.constants";
 /**
  * A HEXAGON CELL IS A HEXAGON ON THE SCREEN.
  *
- * John, 2026-09-22: "HEXAGONS are slightly tilted in all our hex using
+ * The owner, 2026-09-22: "HEXAGONS are slightly tilted in all our hex using
  * boards!" They were, on every one of them — the star, the honeycomb,
  * Hexversi, Hex — and had been since the cells were drawn, because the
  * polygon undoes the lattice's shear by hand and undid it with the wrong y.

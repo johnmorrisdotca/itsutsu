@@ -14,7 +14,7 @@ import type { OpeningPickerProps } from "./picker.types";
 import { openingsOffered } from "./rulesDraft";
 
 /**
- * The opening, as tiles rather than a dropdown — the same ask John made of the
+ * The opening, as tiles rather than a dropdown — the same ask the owner made of the
  * game and the board: "UGLY dropdown… much better than a dropdown."
  *
  * Each tile is the rule drawn small (`OpeningMark`), its name and the one line
@@ -43,7 +43,7 @@ export function OpeningPicker({ value, variant, size, onChange, disabled = false
    * ONE OPENING IS A CHOSEN OPENING, drawn as one. A game with a single
    * opening — Reversi, Halma — was shown as a plain card with no radio and no
    * check, a fact rather than a picker of one. That is the sole-board fault
-   * John reported on Checkers ("if there is only one board, it should be
+   * the owner reported on Checkers ("if there is only one board, it should be
    * checked... like boards with > 1 game type") wearing an opening: beside a
    * game whose chosen opening carries the check, the lone card read as
    * unchosen. So a sole opening is the same tile as a chosen opening among

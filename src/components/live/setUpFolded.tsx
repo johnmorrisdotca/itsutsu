@@ -18,7 +18,7 @@ import { recapWords } from "./setUpWords";
  * recap of the whole screen — the same calls, the same rendering — moved onto
  * the rows they describe.
  *
- * That is the repetition John named on 2026-09-21: "don't repeat info too
+ * That is the repetition the owner named on 2026-09-21: "don't repeat info too
  * much". The screen was printing "Free opening · Resigning allowed · No clock
  * · Rated" in a line at the bottom while every one of those controls stood
  * open six inches above it, and then the doorstep said it a third time. Said

@@ -14,7 +14,7 @@ import type { OnlineRules } from "./online.types";
  * KUMIMOJI'S PASS AND PLAY ON SEVERAL DEVICES: each player's hand and table on
  * their own device, the bag shared.
  *
- * JOHN'S TWO DECISIONS, 2026-09-29: "yes, all hands visible and browser
+ * THE OWNER'S TWO DECISIONS, 2026-09-29: "yes, all hands visible and browser
  * checks to save $$$." So every seat is sent the whole game, as on one device,
  * and the words are the browser's word: the server never loads a dictionary.
  * What it checks, because it costs nothing: the move's shape, whose turn it

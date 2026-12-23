@@ -8,7 +8,7 @@ import { ready } from "./support";
 /**
  * THE NUMBERS FAMILY IS ON THE SET-UP SCREEN, AND THE SCREEN TURNS TO IT.
  *
- * John, 2026-09-24, on /games/new with seven family tiles and no Numbers:
+ * The owner, 2026-09-24, on /games/new with seven family tiles and no Numbers:
  * "where tf is numbers games??? I didn't see them". The first answer opened
  * the puzzles as links and left the rest of the screen on the last board game,
  * with no picture: "There's an error because we don't have a Preview board for
@@ -42,7 +42,7 @@ test("the set-up screen turns to a puzzle chosen from Numbers, and back to the g
   /*
    * THE PREVIEW IS A LIVE BOARD, like a game's: this puzzle, at the size
    * chosen, in the same box — so choosing Numbers moves nothing on the page.
-   * John: "Each image is supposed to change based on size and type."
+   * The owner: "Each image is supposed to change based on size and type."
    */
   const preview = page.getByTestId("set-up-puzzle-preview");
   await expect(preview).toHaveAttribute("data-kind", first!);

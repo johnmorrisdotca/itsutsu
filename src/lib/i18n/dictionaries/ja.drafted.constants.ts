@@ -78,7 +78,7 @@ import { JA_DRAFTED_CHROME } from "./ja.drafted.chrome.constants";
  * and the gate refuses a phrase that is drafted and has no open question.
  *
  * `ask` is a plain-English note for whoever reads the sheet next: a decision
- * only John can make (an entry with no `review`), or a native read the agent
+ * only the owner can make (an entry with no `review`), or a native read the agent
  * recommends for high-stakes text, about children, consent, brands, legal or
  * payments (an entry reviewed by the agent). Such entries are listed first on
  * the sheet, and `ask` goes once a person has read it.
@@ -114,7 +114,7 @@ const JA_DRAFTED_BASE: Partial<Record<PhraseKey, DraftedPhrase>> = {
   },
 
   /*
-   * 遊ぶ is John's own word — it is the kanji that sat beside Play in the
+   * 遊ぶ is the owner's own word — it is the kanji that sat beside Play in the
    * navigation bar. It is here rather than in `ja.site.constants` because
    * 0.124.0 took the kanji out of that bar and the front door, and those were
    * the only two places it was ever shown. Every mention of it left in this
@@ -299,7 +299,7 @@ const JA_DRAFTED_BASE: Partial<Record<PhraseKey, DraftedPhrase>> = {
    * The four opponent headings keep the kanji their dropdown's groups already
    * showed — 指名, 在室, 知人, 対コンピュータ — beside the English, but they are
    * on this side of the line for the reason 昇級 is: a session wrote them, not
-   * John, so being on the site already is not the same as having been read.
+   * the owner, so being on the site already is not the same as having been read.
    * A Japanese reader sees only the one word, and 在室 ("in the room") is not
    * how a site says who is online, so that heading reads オンライン中 and the
    * kanji stays beside the English. 対局者 is not used for "Opponent" because
@@ -393,7 +393,7 @@ const JA_DRAFTED_BASE: Partial<Record<PhraseKey, DraftedPhrase>> = {
    * The XP toast: the notice that drops in from the top of the page when
    * points land. 昇級 is the kanji the toast has shown beside "Level up"
    * since 0.158.4 and still shows there as the heading's mark; it is on this
-   * side of the line because a session wrote it, not John. 経験値 is the
+   * side of the line because a session wrote it, not the owner. 経験値 is the
    * word Japanese games use for experience points; the letters "XP" would
    * be a name only an English reader knows.
    */

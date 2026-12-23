@@ -45,7 +45,7 @@ import { countsOnLadder } from "./countsOnLadder";
  *   total it was never bound to — 60 where the count says 59.
  * - **A game against yourself is one game, counted from the black seat.** Both
  *   seats carry the one id, and a naive pass over the seats counts it twice.
- *   John has played himself; that game is why his record reads 14 played.
+ *   The owner has played himself; that game is why his record reads 14 played.
  *
  * Nothing here tests `rated`, `isHotSeat` or `isRateable`. None of those is
  * part of what PLAYED counts, and adding one would narrow this set away from

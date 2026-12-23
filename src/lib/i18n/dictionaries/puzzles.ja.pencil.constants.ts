@@ -17,7 +17,7 @@ const BY_KAZU: [string, string] = [
   "The puzzles here are made by Kazu, our open-source package, each with exactly one answer.",
 ];
 const ASK_TITLES =
-  "The English origin names the publisher's own Japanese title for this puzzle. The Japanese leaves it out, because it is a trademark (TERMS.md); is that how John wants it?";
+  "The English origin names the publisher's own Japanese title for this puzzle. The Japanese leaves it out, because it is a trademark (TERMS.md); is that how the owner wants it?";
 
 export const PUZZLE_COPY_JA_PENCIL = {
   shikaku: {
@@ -129,7 +129,7 @@ export const PUZZLE_COPY_JA_PENCIL = {
       "7×7 is the usual size. 5×5 is quick and 10×10 is longer. At every size there are four levels, from easy, with most numbers printed, to extra hard, with as few as the one answer allows.",
     ],
     review: AGENT_READ,
-    ask: "The English origin and last rule name other places' titles for this puzzle. The Japanese keeps the names the English gives in Latin letters and adds no Japanese brand name (TERMS.md): is that how John wants it?",
+    ask: "The English origin and last rule name other places' titles for this puzzle. The Japanese keeps the names the English gives in Latin letters and adds no Japanese brand name (TERMS.md): is that how the owner wants it?",
   },
   hitori: {
     tagline: [
@@ -196,7 +196,7 @@ export const PUZZLE_COPY_JA_PENCIL = {
       "8×8 is the usual size, counting the row and column of sums. 6×6 is quick; 10×10 and 12×12 are longer, with runs of up to nine cells, and best on a tablet or a computer, where the cells are big enough to tap.",
     ],
     review: AGENT_READ,
-    ask: "The English origin and last rule name other places' titles for this puzzle. The Japanese keeps the names the English gives in Latin letters and adds no Japanese brand name (TERMS.md): is that how John wants it?",
+    ask: "The English origin and last rule name other places' titles for this puzzle. The Japanese keeps the names the English gives in Latin letters and adds no Japanese brand name (TERMS.md): is that how the owner wants it?",
   },
   regions: {
     tagline: [
@@ -236,7 +236,7 @@ export const PUZZLE_COPY_JA_PENCIL = {
       "8×8 is the usual size. 6×6 is quick; 10×10 and 12×12 are longer. At every size there are four levels, from easy, with most numbers printed, to extra hard, with as few as the one answer allows.",
     ],
     review: AGENT_READ,
-    ask: "The English origin and last rule name other places' titles for this puzzle. The Japanese keeps the names the English gives in Latin letters and adds no Japanese brand name (TERMS.md): is that how John wants it?",
+    ask: "The English origin and last rule name other places' titles for this puzzle. The Japanese keeps the names the English gives in Latin letters and adds no Japanese brand name (TERMS.md): is that how the owner wants it?",
   },
   jirai: {
     tagline: [

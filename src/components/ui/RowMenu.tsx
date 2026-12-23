@@ -7,7 +7,7 @@ import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 
 /**
  * A ROW'S LESSER ACTIONS, BEHIND ONE SMALL "⋯" BUTTON. The players list keeps
- * buddy and ignore here (`RowMore`), and My games keeps Resign here (John,
+ * buddy and ignore here (`RowMore`), and My games keeps Resign here (the owner,
  * 2026-09-26: "Resignation and any other button should be in a Settings
  * menu"), so a row's plain-sight button is what the reader came for and the
  * rest are a press away.

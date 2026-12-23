@@ -13,7 +13,7 @@ import type { AlsoListing } from "./families.types";
 /**
  * THE OTHER SHELVES A GAME IS FOUND ON, declared by the game.
  *
- * John, 2026-09-15: Small boards held Tic-tac-toe, a three-in-a-row, and had no
+ * The owner, 2026-09-15: Small boards held Tic-tac-toe, a three-in-a-row, and had no
  * small Reversi, though one would belong there just as much. A family is a way
  * of finding a game, not a filing cabinet — so a game may be listed on another
  * family's shelf, for discovery, under three rules:
@@ -57,7 +57,7 @@ export const ALSO_LISTED_IN: Partial<Record<GameKey, readonly AlsoListing[]>> = 
    */
   /*
    * THE BOARDS DRAWN ON HEXAGONS were listed here on Strange boards from
-   * 2026-09-22 (John: "shouldn't Strange boards also include all Hex boards,
+   * 2026-09-22 (the owner: "shouldn't Strange boards also include all Hex boards,
    * Rhombus?"), each keeping its home — Hex under Territory and races,
    * Hexversi under Turn and take. They came off on 2026-09-26 to make room
    * under the eight-game cap for the two rock games, Scattered Rocks and
@@ -77,7 +77,7 @@ export const ALSO_LISTED_IN: Partial<Record<GameKey, readonly AlsoListing[]>> = 
   chineseCheckers: [
     /*
      * NOT ON STRANGE BOARDS ANY MORE, though its star is the strangest board
-     * here. John, 2026-09-22: "I want to have MAX 8 items per family... so
+     * here. The owner, 2026-09-22: "I want to have MAX 8 items per family... so
      * strange boards has 9 items. what could be merged or taken out? Chinese
      * checkers?" It was the one game on three shelves — its home in Races
      * (Territory and races since 2026-09-24), and shown under Checkers for
@@ -88,7 +88,7 @@ export const ALSO_LISTED_IN: Partial<Record<GameKey, readonly AlsoListing[]>> = 
      * BY THE NAME, not by the rules. Nothing is captured in Chinese Checkers
      * and no piece is crowned, so it is not a game of draughts and its home
      * is with the races. But it is called Chinese Checkers, and the shelf marked
-     * Checkers is the first place anybody looking for it will open. John,
+     * Checkers is the first place anybody looking for it will open. The owner,
      * 2026-09-22: "Checkers board should have Chinese checkers as well, since
      * the name." A shelf is for finding a game, and the name is how people
      * find this one.

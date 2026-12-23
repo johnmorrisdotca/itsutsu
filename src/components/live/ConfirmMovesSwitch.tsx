@@ -6,7 +6,7 @@ import { MOVE_CONFIRM, type MoveConfirm } from "@/lib/preferences/turnFlow";
 /**
  * WHETHER A MOVE AGAINST THE COMPUTER WAITS FOR SUBMIT, SWITCHED ON THE BOARD.
  *
- * John, 2026-09-22, playing a computer: "if they are confident and don't want
+ * The owner, 2026-09-22, playing a computer: "if they are confident and don't want
  * the security of submitting a move and instead wanted it automatically
  * submitted on click then they should be allowed to go back to that model …
  * some users might want a real time experience."

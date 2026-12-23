@@ -169,7 +169,7 @@ export function MoveHistory({ session, actions }: GamePanelProps) {
         </details>
       )}
       {/*
-        THE SCRUBBER, from the empty board to the last move. John, on a game
+        THE SCRUBBER, from the empty board to the last move. The owner, on a game
         played on one screen: "Where is the scrubber to move from 1 to last
         move, for looking at a Match?" The record above steps a move at a time;
         this sweeps. It goes through the same door as clicking a move, so the

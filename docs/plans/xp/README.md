@@ -5,7 +5,7 @@ person does here, a hundred named levels, toasts when something is earned, a
 leaderboard, and a member's own XP on their own page.
 
 Modelled on UmaKuma's system (the `umakuma` repository, `src/lib/xp/`), which
-John asked for by name. `XP_DESIGN.md` is the contract — the event catalogue
+the owner asked for by name. `XP_DESIGN.md` is the contract — the event catalogue
 with its points and the reasoning for each, the curve, the schema, the toast
 seam, and the interface the hundred names must meet. **Read it in full before
 starting any ticket.** If it and the code disagree, the code moved after the
@@ -58,4 +58,4 @@ Gate in `AGENTS.md`), one per ticket, with `Plan: docs/plans/xp/…` as the firs
 words of every detail so the plan is found from the row. Write each row's key
 into the table above once it exists.
 
-Asked by John, 2026-09-12, verbatim in `XP_DESIGN.md`'s opening section.
+Asked by the owner, 2026-09-12, verbatim in `XP_DESIGN.md`'s opening section.

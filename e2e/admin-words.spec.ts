@@ -10,7 +10,7 @@ import { PHRASE_LENGTH } from "../src/lib/phrase/phrase";
  * does: the Members tab, the Words link on a row, the modal, four candidates
  * tapped, Save. Not by calling the route — per AGENTS.md's "A Test That Does
  * What A User Would Not Do", a spec that posted a ticket would have tested the
- * ticket and left the one thing John asked for undriven.
+ * ticket and left the one thing the owner asked for undriven.
  *
  * IT PROVES THE WRITE THREE WAYS, because each says something the others do
  * not: the member's ROW carries a hash and a date (so it went through
@@ -25,7 +25,7 @@ import { PHRASE_LENGTH } from "../src/lib/phrase/phrase";
  *
  * ITS OWN WORLD, DELETED AFTER. Every row here is stamped and seeded by this
  * file and removed at the end: the real rows that carry four words are members
- * of this site, and John's own is on the shared development database. A spec
+ * of this site, and the owner's own is on the shared development database. A spec
  * that set a phrase on somebody's real account would be locking a person out
  * of their games to make an assertion.
  */

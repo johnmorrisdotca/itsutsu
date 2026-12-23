@@ -31,7 +31,7 @@ const OPERATOR_EMAIL = suiteOperator().email;
  * The ladder for games against the computer players, per game.
  *
  * Per game because that is the only honest grain: a program that reads Reversi
- * well is not thereby good at Halma, and John's ruling was to do what the elder
+ * well is not thereby good at Halma, and the owner's ruling was to do what the elder
  * sites do and keep one ladder per game.
  *
  * The figures below are shaped like what production actually measured, and
@@ -272,7 +272,7 @@ test.describe("the ladder against the computer players", () => {
 
   test("makes the champions page's game count a way into those games", async ({ page }) => {
     /*
-     * The standing rule, which John has now raised three times: a count of
+     * The standing rule, which the owner has now raised three times: a count of
      * games leads to those games. The champions table was printing the one
      * number on the page that is literally a pile of games as plain text.
      *
@@ -307,7 +307,7 @@ test.describe("the ladder against the computer players", () => {
      * CLOSING A GAP I MADE. Filtering the per-game table to standings actually
      * earned took a computer-only player from one FALSE line to no line at
      * all, which is a page going silent about somebody who plays here every
-     * day. John's ruling is the same as for their overall figure: show it, and
+     * day. The owner's ruling is the same as for their overall figure: show it, and
      * mark it コンピュータ.
      *
      * The mark is what stops two lines for one game reading as the same game
@@ -411,7 +411,7 @@ test.describe("the ladder against the computer players", () => {
     /*
      * THIS TEST USED TO ASSERT THE OPPOSITE, and its reason was that "a
      * heading over an empty table reads as a broken page rather than as an
-     * answer". John overruled exactly that: "empty tables are fine! show the
+     * answer". The owner overruled exactly that: "empty tables are fine! show the
      * table. Show nothing has been played yet... and that's a change to have
      * a link saying - be the first to play!"
      *

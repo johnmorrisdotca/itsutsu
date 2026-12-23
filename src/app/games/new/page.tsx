@@ -28,7 +28,7 @@ export async function generateMetadata(): Promise<Metadata> {
  * was missing. Everything else was already here: /games/<game>/new settles a
  * game somebody has already picked, and settles it properly. But there was no
  * way to say "I want a game" without first saying which — so the way in from
- * the lobby stayed a sentence with a dropdown in it, and John's word for that
+ * the lobby stayed a sentence with a dropdown in it, and the owner's word for that
  * was very bad design.
  *
  * The two screens are one screen. This is it with the game still to choose;
@@ -43,7 +43,7 @@ export async function generateMetadata(): Promise<Metadata> {
  * AND IT IS WHERE A REMATCH LANDS, which is why the game being a choice here
  * matters beyond the lobby. A rematch knows the game, the board, the clock and
  * the opponent — but the game is a DEFAULT rather than an identity, because the
- * thing John asked for by name was "I want to definitely play Bob at Reversi,
+ * thing the owner asked for by name was "I want to definitely play Bob at Reversi,
  * but I want to try that variant". Sending a rematch to the address that names
  * a game would have settled the one field he wanted open.
  */

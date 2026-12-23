@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 
 /**
  * QUIET WHILE PLAYING, HELD. See `PlayingNow` for what stays and what goes
- * while a game is played, and why (John, 2026-09-30: "minimal distractions …
+ * while a game is played, and why (the owner, 2026-09-30: "minimal distractions …
  * For all games").
  *
  * Read from the source, like the other layout gates: the promise is "every

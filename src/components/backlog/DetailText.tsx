@@ -5,7 +5,7 @@ import { useState } from "react";
 /**
  * A request's detail, shown short until somebody wants the whole of it.
  *
- * John, reading the board: "where is the simple ticket about showing only part
+ * The owner, reading the board: "where is the simple ticket about showing only part
  * of the text and click to expand???" There was no ticket — he had asked and
  * it had lived in a chat window — but the need is plain the moment you open
  * the page. A detail here is a summary of a conversation nobody else was in,

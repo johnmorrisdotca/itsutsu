@@ -26,7 +26,7 @@ describe("the shape of the curve", () => {
     // Ninety-nine rungs: reaching level 2, then 3, and so on up to level 100.
     // Level 1 is free and there is no level 101, so a hundredth entry would be
     // the price of a rung that does not exist — and it did exist once, and an
-    // honest sum of the table read a wrong level for John because of it.
+    // honest sum of the table read a wrong level for the owner because of it.
     const sum = XP_LEVEL_COST.reduce((total, cost) => total + cost, 0);
     expect(XP_LEVEL_COST).toHaveLength(XP_LEVELS - 1);
     expect(sum).toBe(999_999);
@@ -45,10 +45,10 @@ describe("the shape of the curve", () => {
   });
 
   it("prices every level in a number somebody chose", () => {
-    // John's rule from UmaKuma: a cost ending in 0 or 5 reads as a decision,
+    // The owner's rule from UmaKuma: a cost ending in 0 or 5 reads as a decision,
     // where 1,447 reads as a machine's arithmetic.
     // All but one: Level 100's own rung takes the four that make the top exactly
-    // 999,999, which is John's number and outranks the rounding. See the header.
+    // 999,999, which is the owner's number and outranks the rounding. See the header.
     const top = XP_LEVELS - 2;
     XP_LEVEL_COST.forEach((cost, index) => {
       if (index !== top) expect(cost % 5, `the rung into level ${index + 2}`).toBe(0);
@@ -57,7 +57,7 @@ describe("the shape of the curve", () => {
   });
 
   it("gets harder after 10, and again after 20, in steps a player can feel", () => {
-    // John: "need to get harder after 10, 20 etc". `XP_LEVEL_COST[level - 2]`
+    // The owner: "need to get harder after 10, 20 etc". `XP_LEVEL_COST[level - 2]`
     // is the price of reaching `level`, so [8] is level 10, [9] level 11, [18]
     // level 20 and [19] level 21. Setting the parts independently is how UmaKuma
     // once produced a level 10 costing 250 followed by a level 11 costing 83.
@@ -86,7 +86,7 @@ describe("the shape of the curve", () => {
   });
 
   it("reaches Level 100 at exactly 999,999 XP, and Level 100 is the last rung", () => {
-    // John: "you need 999,999 to get to the top level". `XP_LEVEL_COST` holds the
+    // The owner: "you need 999,999 to get to the top level". `XP_LEVEL_COST` holds the
     // price of EACH rung; `xpForLevel` is the running total, and it is the running
     // total that must be his number. If this moves, the climb table in
     // XP_DESIGN.md is no longer true and has to be recomputed.

@@ -72,7 +72,7 @@ function changeLast(row: TypingRow, change: (kana: string) => string): TypingRow
 
 /**
  * Solving Gomoji in kana (docs/plans/other/WORD-04-kana.md): Gomoji's
- * grid, styles and keys, with John's colours — green, orange, yellow for the
+ * grid, styles and keys, with the owner's colours — green, orange, yellow for the
  * column, grey — and an arrow on a kana right but for its size or mark.
  *
  * Kana come from the gojūon keys under the grid, with 小 and ゛゜ to change the
@@ -196,7 +196,7 @@ export function GomojiKanaSolve({
    * The first kana typed starts the clock, on the keys under the board as on
    * a desk's keyboard. It started at the first guess sent, so on a phone a
    * player typing their first word watched 0:00 and a Pause they could not
-   * press — John, 2026-09-25: "clock doesn't start on iPhone with keyboard use."
+   * press — the owner, 2026-09-25: "clock doesn't start on iPhone with keyboard use."
    */
   const kana = useCallback(
     (typed: string) => {

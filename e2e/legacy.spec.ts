@@ -6,14 +6,14 @@ import { RULE_VARIANTS } from "../src/lib/gomoku/gomoku.constants";
 import { gamePath } from "../src/lib/gomoku/slugs";
 
 /**
- * The rule John set: if a page lists a game, it links to that game. A legacy
+ * The rule the owner set: if a page lists a game, it links to that game. A legacy
  * record names games from another site, so this is where the rule is easiest
  * to break by accident — it checks the actual rendered page, not just that
  * the alias table has an entry.
  */
 test.describe("a legacy record's games link to what they are", () => {
   /*
-   * John is a member here, so these run against the page he actually has.
+   * The owner is a member here, so these run against the page he actually has.
    *
    * They used to depend on his NOT being one: with no member row, his own
    * address fell through to the kept record's page, which opens on the record
@@ -27,7 +27,7 @@ test.describe("a legacy record's games link to what they are", () => {
   });
 
   test("an aliased game name is a link; an unmapped one is plain text", async ({ page }) => {
-    // One page per person: John's ItsYourTurn chapter, where he played as
+    // One page per person: the owner's ItsYourTurn chapter, where he played as
     // Incognito, is a tab of his own page rather than a second address.
     // ItsYourTurn is his page's first tab, so it is the bare address (`tabs.ts`).
     await page.goto("/players/john-morris");
@@ -126,7 +126,7 @@ test.describe("a legacy record's games link to what they are", () => {
   });
 
   test("shows both of a person's handles when they differ", async ({ page }) => {
-    // John was Incognito on one site and John Morris on the other.
+    // The owner was Incognito on one site and under his full name on the other.
     await page.goto("/players/john-morris");
     const said = page.getByTestId("legacy-elsewhere");
     await expect(said).toContainText("Incognito");
@@ -141,7 +141,7 @@ test.describe("a legacy record's games link to what they are", () => {
     await seedMember({ email: "john-morris-live@example.test", name: "John Morris" });
     /*
      * The first place anybody looks for somebody's history is that person's
-     * own page. John's ItsYourTurn and GoldToken chapters existed at their
+     * own page. The owner's ItsYourTurn and GoldToken chapters existed at their
      * own address and appeared nowhere he would look, because nothing had
      * ever set the link between the kept record and the live account.
      */

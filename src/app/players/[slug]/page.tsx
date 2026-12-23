@@ -216,7 +216,7 @@ export default async function PlayerPage({ params, searchParams }: PageProps<"/p
       ? [ITSUTSU_TAB, ...elsewhere]
       : [...elsewhere, ITSUTSU_TAB];
   /*
-   * AND HOW THEIR XP WAS EARNED, last. John: "there is NO indication how I got
+   * AND HOW THEIR XP WAS EARNED, last. The owner: "there is NO indication how I got
    * my XP". A tab rather than another panel down a long page, and only where a
    * member row exists to have earned anything — a person's or a program's.
    */
@@ -249,7 +249,7 @@ export default async function PlayerPage({ params, searchParams }: PageProps<"/p
     <Page>
       <SiteHeader />
       {/*
-        THE NAME, THE RECORD AND THE STANDING, in that order — John's order for
+        THE NAME, THE RECORD AND THE STANDING, in that order — the owner's order for
         this header. The name is the page's title, drawn as every page's title
         is (see `PAGE_TITLE`), on the paper above the panel that holds the
         record; the whole block carries `player-profile`, which is what the
@@ -370,11 +370,11 @@ export default async function PlayerPage({ params, searchParams }: PageProps<"/p
         />
         {/*
           THEIR STANDING, UNDER THE RECORD AND AS PROMINENT AS IT. The name,
-          then the record, then the level and the XP — John's order for this
+          then the record, then the level and the XP — the owner's order for this
           header. It was a badge on the name's line; it is a block now, and
           `MemberLevel` holds the one argument about when there is nothing to
           draw: `undefined` is a kept record with no member row and is not a
-          nought. A program's page draws it like anyone's — John: "i still
+          nought. A program's page draws it like anyone's — the owner: "i still
           don't see Levels for all equally and bots don't have XP".
         */}
         {/*

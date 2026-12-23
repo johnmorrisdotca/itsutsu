@@ -6,7 +6,7 @@
  *   XP_IMPORTED=1 pnpm exec vitest run src/lib/xp/importedXpPay.play.test.ts --disable-console-intercept
  *   XP_IMPORTED=1 XP_IMPORTED_RUN=1 pnpm exec vitest run src/lib/xp/importedXpPay.play.test.ts --disable-console-intercept
  *   node scripts/xp-imported-prod.mjs          (production, report only)
- *   XP_IMPORTED_RUN=1 node scripts/xp-imported-prod.mjs   (production — John's word first, and a Neon branch)
+ *   XP_IMPORTED_RUN=1 node scripts/xp-imported-prod.mjs   (production — the owner's word first, and a Neon branch)
  *
  * It prints the host and the row counts before it plans anything, because
  * production and a development database are not close in size and one line

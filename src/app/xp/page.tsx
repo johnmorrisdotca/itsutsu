@@ -88,7 +88,7 @@ export default async function XpPage({ searchParams }: PageProps<"/xp">) {
   const from = startsAt(asked.from);
 
   /*
-   * HOW MUCH THE BOARD COUNTS, and WHO IT IS ABOUT. John, on the first: "we will
+   * HOW MUCH THE BOARD COUNTS, and WHO IT IS ABOUT. The owner, on the first: "we will
    * show filters, that show worldwide XP with a justification that they have put
    * in their time or mileage on other sites) and the Itsutsu only XP as well".
    * On the second: "filters are the way to go". Both in the query, both
@@ -114,7 +114,7 @@ export default async function XpPage({ searchParams }: PageProps<"/xp">) {
   const reader = await currentTestModeReader();
   const [board, viewer] = await Promise.all([fetchXpBoardPage({ ...paging, who, scope, reader }), viewerXp()]);
   /*
-   * WHAT EACH ROW GAINED, AND HOW FAR IT TRAILS THE ONE ABOVE. John: "XP tables
+   * WHAT EACH ROW GAINED, AND HOW FAR IT TRAILS THE ONE ABOVE. The owner: "XP tables
    * aren't useful if they don't tell us how much you went up each day... and how
    * far you are behind the next person." One ledger read for the whole page, and
    * past page one one primary-key read for the row above — see `xpBoardGains.ts`.

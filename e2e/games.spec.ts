@@ -136,7 +136,7 @@ test.describe("the small games", () => {
      * appeared, paying a control's height to say what a clause says and
      * promising an interaction it would not honour.
      *
-     * Changed on John's ruling, and this test rewritten with it on purpose
+     * Changed on the owner's ruling, and this test rewritten with it on purpose
      * rather than loosened to let the change through. What is asserted is the
      * same guarantee it always made — NOTHING IS HIDDEN — asked of the
      * sentence instead of the select.

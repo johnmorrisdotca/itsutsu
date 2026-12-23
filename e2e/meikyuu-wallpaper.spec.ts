@@ -8,7 +8,7 @@ import { ready } from "./support";
 /**
  * A SOLVED MEIKYUU LEVEL'S WALLPAPER, and the full-screen view of it.
  *
- * John, 2026-10-02, with a screenshot of the window on an iPhone: the maze was
+ * The owner, 2026-10-02, with a screenshot of the window on an iPhone: the maze was
  * drawn tiny in the top-left corner of a large cream panel, "kind of silly. They
  * should be able to see full screen the game they played because it's a pretty
  * image." The cause was the picture's own scaling in Safari's engine

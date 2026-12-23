@@ -162,7 +162,7 @@ test.describe("a move is shown before it is sent", () => {
   /**
    * AND SEND IS ON THE SCREEN, WITHOUT SCROLLING FOR IT.
    *
-   * John: "i dont like the user scrolling to the bottom a lot to have to click
+   * The owner: "i dont like the user scrolling to the bottom a lot to have to click
    * next or play." On a 390×844 phone a 19×19 go board ends at 724 pixels and
    * Submit used to begin at 816 — sixteen past the fold, which is near enough
    * to look like it fits and far enough that it does not.
@@ -211,7 +211,7 @@ test.describe("a move is shown before it is sent", () => {
 
 /*
  * AGAINST THE COMPUTER, THE PLAYER MAY HAVE THE STONE GO DOWN ON THE TOUCH.
- * John, 2026-09-22: "some users might want a real time experience." Switched on
+ * The owner, 2026-09-22: "some users might want a real time experience." Switched on
  * the board, kept on the account, and taken back the same way.
  */
 test.describe("against the computer, confirming is a switch on the board", () => {

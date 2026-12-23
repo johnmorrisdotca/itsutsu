@@ -90,7 +90,7 @@ test.describe("the game record", () => {
   });
 
   /*
-   * John, 2026-09-25: "Player Search Names input is 2nd row... should all be
+   * The owner, 2026-09-25: "Player Search Names input is 2nd row... should all be
    * ONE row." On a wide screen the search box and every select beside it share
    * one line: the box used to sit under its own label, a line below the rest.
    */

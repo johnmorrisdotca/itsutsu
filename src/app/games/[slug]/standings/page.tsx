@@ -141,7 +141,7 @@ async function GameChampionsPage({ params, searchParams }: PageProps<"/games/[sl
         </p>
         {/*
           THE TABLE IS DRAWN EITHER WAY. It used to be replaced by a sentence
-          when nobody had a standing, which is the thing John objected to:
+          when nobody had a standing, which is the thing the owner objected to:
           "empty tables are fine! show the table. Show nothing has been played
           yet... and that's a change to have a link saying - be the first to
           play!" See Show The Data, Not The Way To It in AGENTS.md.

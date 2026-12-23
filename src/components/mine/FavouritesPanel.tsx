@@ -7,7 +7,7 @@ import { myGamesCopy } from "./mine.copy";
 import { Row } from "./MyGameRow";
 
 /**
- * THE STARRED GAMES, FIRST ON THE COMPLETED TAB. John, 2026-09-25: "ability to
+ * THE STARRED GAMES, FIRST ON THE COMPLETED TAB. The owner, 2026-09-25: "ability to
  * favourite your game, it moves to the top". The rows are the finished list's
  * own (`Row`), each with its star lit, newest star first (`favouriteGamesOf`).
  * Drawn empty too, saying how a game gets here: an empty table is data.

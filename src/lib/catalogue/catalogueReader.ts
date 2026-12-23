@@ -4,7 +4,7 @@ import type { CatalogueStats, GameStats, TopPlayerShown } from "./catalogue.type
  * WHAT A READER WITH NO SESSION IS SHOWN OF THE CATALOGUE'S FIGURES — THE ONE
  * PLACE IT IS DECIDED.
  *
- * John's rule for strangers is "browse the site, the games, the rules etc...
+ * The owner's rule for strangers is "browse the site, the games, the rules etc...
  * see some stuff", and his rule for the open pages is that they name nobody:
  * he took his twelve-year-old's surname off every list, and
  * `e2e/gate.spec.ts` ("and show nothing anybody wrote, which is what open

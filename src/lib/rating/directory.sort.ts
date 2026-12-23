@@ -136,7 +136,7 @@ export const DIRECTORY_SORT_SPEC: SortSpec<DirectorySortField> = {
     },
     {
       /*
-       * WHAT THEY HAVE EARNED, which John asked to see on this table by name:
+       * WHAT THEY HAVE EARNED, which the owner asked to see on this table by name:
        * "should also show your experience points and site level". A column on
        * `Member` with its own index, `Member_xp_idx` — the same index the XP
        * leaderboard's own default order runs on, so this sort costs the database

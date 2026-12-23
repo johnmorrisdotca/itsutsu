@@ -24,14 +24,14 @@ import { myGamesCopy } from "./mine.copy";
 /**
  * THE PUZZLES A MEMBER HAS GOING, beside their games.
  *
- * John, 2026-09-24: "I started Numbers game, paused it, then clicked away...
+ * The owner, 2026-09-24: "I started Numbers game, paused it, then clicked away...
  * why is it not showing up in my current games list?" A puzzle is kept when it
  * is paused or its page is left (`useKeptRun`), and this is where it waits:
  * the puzzle, its size and level, the time so far, and the way back to the
  * very grid, opened where it was left.
  *
  * In the panel every group of games has (`GroupHeading`, the game rows' card),
- * since John, 2026-09-25, found the tab in a plain box of its own. The runs are
+ * since the owner, 2026-09-25, found the tab in a plain box of its own. The runs are
  * read once by `MyGamesList`, which also counts them on the tab. An empty panel
  * keeps its heading and says so, with the way to a puzzle.
  */

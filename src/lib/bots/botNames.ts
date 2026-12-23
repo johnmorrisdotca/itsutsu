@@ -3,7 +3,7 @@
  * and nothing else.
  *
  * `PlayerName` draws a BOT badge and a flag beside every program's name, on
- * every page (John, 2026-09-25: "if it's a bot, it NEEDS the bot tag after the
+ * every page (the owner, 2026-09-25: "if it's a bot, it NEEDS the bot tag after the
  * name… All names should be code reuse"). It runs in the browser too, and the
  * full table in `bots.constants.ts` brings the engine's expert lists with it,
  * so this is the few bytes a name needs. `botNames.test.ts` holds it equal to

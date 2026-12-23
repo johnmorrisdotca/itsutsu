@@ -67,13 +67,13 @@ import type { SetUpParam } from "./setUp.types";
  *    tab. They are named and selected; the game and the rules are the choice.
  *  - THE OPPONENT, THE GAME AND THE RULES — a rematch. Everything is filled in
  *    and the screen reads as a confirmation: one press accepts it, and every
- *    field is still a field. That is John's "I want to definitely play Bob at
+ *    field is still a field. That is the owner's "I want to definitely play Bob at
  *    Reversi, but I want to try that variant, and change some rules."
  *  - AND A POSITION — a fork. The board, the game and the opening come with the
  *    position and are not offered, because a Reversi position is not a Halma
  *    one; the clock and whether it counts are this game's own.
  *
- * EVERY CHOICE IS ON THE SCREEN, under a heading, and none of it folds. John,
+ * EVERY CHOICE IS ON THE SCREEN, under a heading, and none of it folds. The owner,
  * with the opponent and every rule behind one grey line: "Why can't I choose
  * someone in this Halma page? … so very hard to see..." — see `RulesForm`'s
  * `sections`. And every choice is in the address, so a reload, Back and a copied
@@ -153,7 +153,7 @@ export function SetUpGame({
 }) {
   const say = useSpeaker();
   /*
-   * EVERY CHOICE STARTS FROM THE ADDRESS AND IS WRITTEN BACK TO IT. John: "We
+   * EVERY CHOICE STARTS FROM THE ADDRESS AND IS WRITTEN BACK TO IT. The owner: "We
    * need Memory when viewing Gaming pages... a refresh loses the Checkers
    * selections". Read here rather than taken from props, because a Back into
    * this screen is answered from the router's cache, which holds the props of
@@ -342,7 +342,7 @@ export function SetUpGame({
 
   return (
     <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="set-up-game" {...readyMark(ready)}>
-      {/* No heading of its own: the page's "New game" is right above it (John, 2026-09-25: "we repeat 'Set up the Game' twice"). */}
+      {/* No heading of its own: the page's "New game" is right above it (the owner, 2026-09-25: "we repeat 'Set up the Game' twice"). */}
       <SetUpNotices
         problem={problem}
         again={again}
@@ -385,7 +385,7 @@ export function SetUpGame({
         It used to sit here, above everything, because IYT has shown a sample
         board on its new-game screen since 1998 and this site showed only a name
         and a small mark. That put the picture first and the sizes a screen
-        below it, so choosing a board meant scrolling away from the board. John,
+        below it, so choosing a board meant scrolling away from the board. The owner,
         2026-09-22: "you can see the board and sizes side by side, rather than
         like now, where the board sizes are lower and almost off screen… I also
         think the Game list might be top row with the Board below it."
@@ -428,7 +428,7 @@ export function SetUpGame({
                 />
               ) : null,
             /*
-              A HANDICAP: John, "you're playing someone who's not very strong —
+              A HANDICAP: the owner, "you're playing someone who's not very strong —
               you want to, in the settings page, give yourself a handicap to help
               them out." Not on a fork, whose position was played under whatever
               handicap its game had. The head start for the weaker player — free
@@ -459,7 +459,7 @@ export function SetUpGame({
            * words that used to sit over the Continue button as a recap — the
            * same call, the same rendering — moved onto the rows they describe.
            *
-           * That is the repetition John named on 2026-09-21: "don't repeat
+           * That is the repetition the owner named on 2026-09-21: "don't repeat
            * info too much". The screen was saying "Free opening · Resigning
            * allowed · No clock · Rated" in a line at the bottom while every
            * one of those controls stood open six inches above it, and then

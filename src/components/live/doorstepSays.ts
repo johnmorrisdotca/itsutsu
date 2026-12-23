@@ -24,7 +24,7 @@ import type { Speaker } from "@/lib/i18n/i18n";
 /**
  * WHAT THE DOORSTEP SAYS, IN SENTENCES.
  *
- * John: "show the settings before the board, as the board means we're
+ * The owner: "show the settings before the board, as the board means we're
  * playing!!!!" — and the page that does it has to READ like a confirmation
  * rather than like a second form. A form is a list of controls; a confirmation
  * is a paragraph somebody can take in at a glance and either accept or go back

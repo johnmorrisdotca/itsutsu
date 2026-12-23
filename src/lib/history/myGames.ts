@@ -148,7 +148,7 @@ export async function fetchMyGames(
    * The window above bounded this read for everybody who has CHOSEN a window. It
    * could not bound the DEFAULT — "keep finished games for ever" — because there
    * is no date to bound it with, so a member who has never touched the setting
-   * still read every game they had ever sat in. That is 571 rows on John's own
+   * still read every game they had ever sat in. That is 571 rows on the owner's own
    * account, on the page he opens daily and on every `/api/games/mine` the badge
    * asks for, replayed where they could not answer for themselves and resolved
    * to current names. The page shows five of them.
@@ -271,7 +271,7 @@ export async function fetchMyGames(
            * at all. It stays with the offerer's other offers, saying which of
            * them was declined and which withdrawn, and it leaves the list on
            * the same window that drops a finished game (below). That is the
-           * "told once and then gone" John's queue needs, with no second
+           * "told once and then gone" the owner's queue needs, with no second
            * mechanism to mark a thing as seen.
            *
            * The offeree never reaches here: their side of a refused offer has

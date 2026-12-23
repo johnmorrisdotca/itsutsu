@@ -97,7 +97,7 @@ export function breaksHardRule(guesses: readonly string[], hidden: string, next:
 
 /**
  * For each place, the letter an earlier guess already found there (green), or
- * "" where none has. John, 2026-09-26: "if a letter is known green, placing
+ * "" where none has. The owner, 2026-09-26: "if a letter is known green, placing
  * that letter in the same column should start off green… since it's gonna be
  * green anyway." What the board already told the player, never a peek at the
  * hidden word: it reads only the guesses made and their marks.

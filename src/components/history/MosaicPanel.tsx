@@ -21,7 +21,7 @@ const SHOWN_MOST_PX = 1600;
  * the download — asking the site for nothing.
  *
  * TWO WAYS OF BEING THERE. `auto` draws the picture by itself, at the size it
- * is shown, the moment it mounts and again whenever `redraw` changes — John,
+ * is shown, the moment it mounts and again whenever `redraw` changes — the owner,
  * 2026-09-23: "can't we already have it made every move… After I refresh, I
  * lost the image… so that they can always see it?" A refresh redraws it from
  * what the page already holds, so there is nothing to lose and nothing to
@@ -173,7 +173,7 @@ export function MosaicPanel({
     <div className="flex flex-col gap-3">
       {/*
         The picture first, in the middle of the window, and what to change about
-        it underneath — John, 2026-09-26: "Move the image to the middle of the
+        it underneath — the owner, 2026-09-26: "Move the image to the middle of the
         Modal. Move the landscape, portrait and download buttons below the image."
       */}
       {shown !== null ? (

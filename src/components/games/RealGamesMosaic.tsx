@@ -15,7 +15,7 @@ import { currentSpeaker } from "@/lib/i18n/currentLocale";
 
 /**
  * THE GAME, MADE OF ITS OWN GAMES: the final positions of the last dozen played
- * out here, on the game's own page (John, 2026-09-10: "like a visual tab for
+ * out here, on the game's own page (the owner, 2026-09-10: "like a visual tab for
  * that game... would be really cool"). Each leads to the game it is.
  *
  * A member's panel, like the ladder beside it: a game's page is open to anybody,

@@ -126,7 +126,7 @@ describe("a row that may never be claimed", () => {
 /**
  * Building an id out of real characters.
  *
- * John wanted the curated ids made from words that mean something — chibi,
+ * The owner wanted the curated ids made from words that mean something — chibi,
  * jack, kyokosan, japan, and a few years — rather than drawn at random. The
  * alphabet forbids 0, 1, i, l and o, and those names land on exactly those,
  * so each banned character is swapped for the one it is banned for looking

@@ -6,7 +6,7 @@ import type { XpEventType } from "./xp.types";
 /**
  * Beating somebody better than you, and what it adds.
  *
- * John's rule, in his words: *"If you beat someone better than you with a high
+ * The owner's rule, in his words: *"If you beat someone better than you with a high
  * rank you earn more XP. You can never lose XP of course."* This is the whole of
  * it, pure, handed the two ratings as they stood and answering which award — if
  * any — the win adds on top of what winning already paid.
@@ -46,7 +46,7 @@ import type { XpEventType } from "./xp.types";
  *   the guard against farming, and it is the load-bearing one. A newcomer sits
  *   at the starting 1600 whatever their strength, so "beat somebody rated above
  *   you" over a provisional opponent is "beat somebody new" — which is the exact
- *   opposite of what John asked to reward.
+ *   opposite of what the owner asked to reward.
  * - **The WINNER must be rated at all** (four rated games or more). Not
  *   established: a winner cannot farm by being new, so holding them to twenty
  *   games would only delay the award for the members the early levels are for.

@@ -106,7 +106,7 @@ describe("the rules are reachable without a Rules link", () => {
 describe("the learning shelf is reachable without a Learn link", () => {
   it("/games offers it, prominently, as one of its tabs", () => {
     /*
-     * The condition John set for taking Learn out of the bar: it is offered
+     * The condition the owner set for taking Learn out of the bar: it is offered
      * from /games rather than merely mentioned somewhere. A guide is wanted at
      * the moment somebody has met a game, and that is this page.
      *
@@ -114,7 +114,7 @@ describe("the learning shelf is reachable without a Learn link", () => {
      * be a word buried in a paragraph — which is the thing a prominent offer is
      * not.
      */
-    // Since 2026-09-25 a tab of /games (John: "move the Learning Shelf button to another Tab"), not a panel under the list.
+    // Since 2026-09-25 a tab of /games (the owner: "move the Learning Shelf button to another Tab"), not a panel under the list.
     expect(read("src/lib/catalogue/gamesTabs.ts"), "a tab in the games page's strip, leading to the shelf").toMatch(
       /key: "learn"[^}]*href: "\/learn"/,
     );

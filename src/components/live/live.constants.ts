@@ -17,10 +17,10 @@ import type { PhraseKey } from "../../lib/i18n/i18n.constants";
  * Every ask is a function call on a paid account. With the numbers these
  * replaced — every 2.5 seconds in front, every 30 behind, for an hour after the
  * last move — one board left open made 1,440 asks an hour while looked at and
- * 120 while hidden, counted by `e2e/live-poll-cadence.spec.ts`. John,
+ * 120 while hidden, counted by `e2e/live-poll-cadence.spec.ts`. The owner,
  * 2026-09-15: "we have to stop doing things like that that will eat up CPU
  * time." Since 2026-09-26 there are two cadences rather than one — see
- * `POLL_FAST_MS`, which is John's own narrow exception.
+ * `POLL_FAST_MS`, which is the owner's own narrow exception.
  */
 
 /**
@@ -40,7 +40,7 @@ export const POLL_MS = 15_000;
  * How often a board asks while the player it is waiting on is on the site —
  * the one exception to "no polling faster than about fifteen seconds".
  *
- * John, 2026-09-26, playing a friend phone to phone: "Waiting 15 seconds is too
+ * The owner, 2026-09-26, playing a friend phone to phone: "Waiting 15 seconds is too
  * long." Then, having seen what a faster board costs: "don't you know if
  * they've accessed the site within the past minute or two? That tells you they
  * are active." So the fast cadence is for exactly that case and nothing wider:
@@ -50,7 +50,7 @@ export const POLL_MS = 15_000;
  * on average; a board waiting on somebody who is not here asks at `POLL_MS`,
  * as before.
  *
- * THREE SECONDS, John's number: offered five, and shown that three is about a
+ * THREE SECONDS, the owner's number: offered five, and shown that three is about a
  * second and a half's wait on average for about 1,200 asks an hour from a board
  * that waits the whole hour, he said "Ok 3". Every ask is still a paid function
  * call, though almost all of them answer 304 — one small read. A board asks
@@ -62,7 +62,7 @@ export const POLL_MS = 15_000;
  * Above `POLL_RELIEF_FLOOR_MS`, so the suite's relief can only bring it down
  * to the floor, as `pollCadence.test.ts` holds.
  *
- * A DEFAULT, like `POLL_MS`: John again, the same day, "Can we make that an
+ * A DEFAULT, like `POLL_MS`: the owner again, the same day, "Can we make that an
  * admin site level config tweak? So have a default that admin can change
  * live?" The operator sets both on the site panel (`livePollFast`, 2 to 15
  * seconds, and `livePollOrdinary`, 15 to 60, in `site.constants.ts`); a board
@@ -75,7 +75,7 @@ export const POLL_FAST_MS = 3_000;
  * How recently a seat's member must have been seen for their opponent's board
  * to count them as here — see `POLL_FAST_MS`.
  *
- * TWO MINUTES, from John's "within the past minute or two". "Seen" is
+ * TWO MINUTES, from the owner's "within the past minute or two". "Seen" is
  * `Member.lastSeenAt`, stamped at most once a minute (`TOUCH_EVERY_MS` in
  * `memberRow.ts`) by any page they load and by their own board's asks — so
  * somebody sitting on a board asking every fifteen seconds is stamped every
@@ -247,12 +247,12 @@ export const setUpCopy = (say: Speaker) => {
    * THE BUTTON AT THE BOTTOM, named for what it does — and what it does has
    * changed twice.
    *
-   * It used to write a game and land on a board, and John: "it's not Start the
+   * It used to write a game and land on a board, and the owner: "it's not Start the
    * Game... button should be 'Continue the Game' or 'Continue' or 'Game Setup'
    * - something smart." So it became Continue, to a page that stated the game
    * and began it on a press of its own.
    *
-   * That page was saying what this one had just said. John, 2026-09-21: "our
+   * That page was saying what this one had just said. The owner, 2026-09-21: "our
    * game signup and starting process seems to have one too many screens… too
    * much repeat info on the multi-screens." This screen states the game now —
    * every rule on its own folded row, the seating in a sentence over the
@@ -459,7 +459,7 @@ export const doorstepCopy = (say: Speaker) => {
  *
  * Both end by saying it can happen again: a decline is not the end of anything,
  * and "ask again whenever you like" is the difference between a refusal and a
- * rebuff. John: "no penalties for refusing."
+ * rebuff. The owner: "no penalties for refusing."
  */
 /** The panel beside a game that is one of a match; see `MatchPanel`. */
 export const matchPanelCopy = (say: Speaker) => ({
@@ -607,10 +607,10 @@ export const moveNoteCopy = (say: Speaker) => ({
 /**
  * The box a set-up preview is drawn in: the board of a game (`BoardPreview`)
  * and the grid of a puzzle (`PuzzleBoardPreview`) alike, so choosing Numbers
- * after a board game leaves the page where it was. John, 2026-09-24: "The
+ * after a board game leaves the page where it was. The owner, 2026-09-24: "The
  * effect of having the same size and look is that when the user clicks at
  * anything the board and page doesn't shift and move up." Full width on a
- * phone (John, 2026-09-26: "Board Sizes shouldn't be small on Mobile! … Why
+ * phone (the owner, 2026-09-26: "Board Sizes shouldn't be small on Mobile! … Why
  * aren't we using full width in mobile?"), capped beside the sizes from sm up.
  */
 export const SET_UP_PREVIEW_BOX = "pointer-events-none w-full sm:max-w-[22rem]";
@@ -628,7 +628,7 @@ export const SET_UP_PREVIEW_BOX = "pointer-events-none w-full sm:max-w-[22rem]";
 export const SET_UP_PREVIEW_CAPTION = "min-h-[calc(3lh+0.5rem)] text-center text-xs text-muted";
 
 /**
- * THE TWO WORDS THAT START ANYTHING, AND WHICH PRESS SAYS WHICH. John,
+ * THE TWO WORDS THAT START ANYTHING, AND WHICH PRESS SAYS WHICH. The owner,
  * 2026-09-25, at a game's set-up saying Begin 開始 and a puzzle's saying Play
  * alone, at two sizes: "I told you to only use one set of terms… one is
  * actually a button to go to the Settings / Configure and the other is to

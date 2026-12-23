@@ -106,7 +106,7 @@ function RowLabels({ size, theme, flipped, inset, lattice, shape }: LabelStripPr
  *
  * It was the outside of `Board`. The puzzles' preview on the set-up screen
  * drew a picture of its own instead — a thumbnail in a box of a different
- * size — and John, 2026-09-24: "the board should be the same colour at least
+ * size — and the owner, 2026-09-24: "the board should be the same colour at least
  * for the background… the inside of the board could be white because it's a
  * place where people write. But the rest of the board should look like the
  * rest of the boards", and "The effect of having the same size and look is
@@ -166,7 +166,7 @@ export function BoardFrame({
   /*
    * A LATTICE BOARD'S COORDINATES ARE ON ITS BORDER TILES (`LatticeCoordinates`),
    * so it gets no strips and no gutter for them: the letters and numbers are
-   * on the board, where John asked for them. The square boards keep theirs.
+   * on the board, where the owner asked for them. The square boards keep theirs.
    */
   const stripsOutside = coordinates && !lattice;
   const gutter = stripsOutside ? LABEL_GUTTER : "0px";
@@ -177,7 +177,7 @@ export function BoardFrame({
        * drawn OUTSIDE the board's box, and the grid reserved nothing for it on
        * those two sides — the labels' gutter sat on the left and above, and on
        * a 390-pixel phone the frame's right edge ended two pixels from the
-       * glass while the left had twenty-six. John: "all these boards have
+       * glass while the left had twenty-six. The owner: "all these boards have
        * proper padding on the left, but seemed to overflow and do not have the
        * correct padding on the right". The padding is the frame's own width,
        * so the board keeps every pixel the labels leave it and the frame stays
@@ -216,7 +216,7 @@ export function BoardFrame({
            * EVERY BOARD IS A SQUARE OF WOOD IN A FRAME, since 2026-09-22 — the
            * rhombus included. Hex's paper used to be cut to the rhombus, so
            * it was the one board on the site with no frame and no wood around
-           * its shape; John: "that other strange board that looks like a
+           * its shape; the owner: "that other strange board that looks like a
            * diamond shape that also is weird." It is a square board now with
            * the rhombus drawn on it, the way the star and the honeycomb are,
            * over the same faint lattice — see `LatticeGround`.

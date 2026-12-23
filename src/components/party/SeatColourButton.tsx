@@ -13,7 +13,7 @@ import { marbleLabel } from "./partyWords";
 import { usePartyMarbles, usePartyTable } from "./partyMarbles";
 
 /**
- * A PLACE'S MARBLE ON A TABLE'S SET-UP, PRESSED TO CHOOSE ITS COLOUR. John,
+ * A PLACE'S MARBLE ON A TABLE'S SET-UP, PRESSED TO CHOOSE ITS COLOUR. The owner,
  * 2026-09-29: "allow people to select their Marble colour… at Options setup".
  *
  * The marble beside each name is the button, so the set-up gains no row and

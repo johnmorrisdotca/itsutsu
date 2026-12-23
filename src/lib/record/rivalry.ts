@@ -20,7 +20,7 @@ import type {
 /**
  * TWO PEOPLE'S RECORD AGAINST EACH OTHER, AND THE ONE THING WORTH SAYING ABOUT IT.
  *
- * John, looking at two games of Ninuki-renju between himself and Dan: "It would
+ * The owner, looking at two games of Ninuki-renju between himself and Dan: "It would
  * be good to see Rivalry stats... before and after a game... like 'You and Dan
  * have never played this before' or 'haven't played in 2 years...' or 'You've
  * lost to Dan 3 times in a row...' or 'You guys are tied 4-4'."
@@ -129,7 +129,7 @@ function daysBetween(earlier: Date, later: Date): number {
  *
  *  1. **Never played at all** → `never`. The strongest fact there is, so it
  *     beats "never played this game", which would also be true.
- *  2. **Played, but never this game** → `neverGame`. John's "never played this
+ *  2. **Played, but never this game** → `neverGame`. The owner's "never played this
  *     before". Only when a game was asked about.
  *  3. **A long gap** — at least `RIVALRY_LONG_GAP_DAYS` (180) since their last
  *     game of ANY kind → `gap`, in whole years once it is 365 days, otherwise

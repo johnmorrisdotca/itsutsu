@@ -6,7 +6,7 @@ import { removeXpMembers, seedXpMember, type SeededXpMember } from "./xpMembers"
 /**
  * THE MEMBERS LIST SHOWS WHAT EACH PERSON HAS EARNED, AND SORTS BY IT.
  *
- * John, by name: "I love our leaderboard that have your win loss tie record
+ * The owner, by name: "I love our leaderboard that have your win loss tie record
  * should also show your experience points and site level." The level is the
  * badge beside a name; the total is the XP column. This drives both the way a
  * reader does — reads the row, presses the heading, follows the number — and
@@ -18,7 +18,7 @@ import { removeXpMembers, seedXpMember, type SeededXpMember } from "./xpMembers"
  *
  * Two members, written straight to `Member.xp` rather than driven through the
  * award path: one standing on a high rung, and one with NOTHING. The second is
- * the case the rule changed for — John: "Everyone is level 1 if 0xp." — and a
+ * the case the rule changed for — the owner: "Everyone is level 1 if 0xp." — and a
  * development database whose members all happen to sit at nought would show that
  * answer on every row without this spec ever having made one. Seeded, so the
  * zero is a row this spec created and can name.

@@ -10,7 +10,7 @@ import { memberContext, removeMember } from "./members";
 import { ready } from "./support";
 
 /**
- * GETTING ABOUT A BIG MAZE WITH A FINGER. John, 2026-10-02: "the ability for mobile users to easily navigate from the top of
+ * GETTING ABOUT A BIG MAZE WITH A FINGER. The owner, 2026-10-02: "the ability for mobile users to easily navigate from the top of
  * the map to a bottom... allow users to zoom out enough that they can see the body easily on the left and right hand sides."
  *
  * Held here, on a phone with a real touch (CDP touch events, not the mouse): the biggest tall maze drawn from its start to

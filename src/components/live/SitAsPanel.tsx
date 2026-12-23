@@ -20,11 +20,11 @@ const ORDINAL: readonly PhraseKey[] = ["live.wordFirst", "live.wordSecond", "liv
 
 /**
  * The other seat, taken with four words instead of a link — the kitchen
- * table. John is signed in on the iPad; his daughter FINDS HER NAME and taps
+ * table. The owner is signed in on the iPad; his daughter FINDS HER NAME and taps
  * her four words, and takes the free seat AS HERSELF, so the game counts for her.
  *
  * NOTHING IS TYPED ANYWHERE ON THIS SCREEN. It used to have one text box, for
- * the name, and John's answer to the whole question of which account a name
+ * the name, and the owner's answer to the whole question of which account a name
  * means removed it: "let them find their name. Once they find their name, the
  * four words will match up with them. And everyone doesn't have to type anything
  * when finding their name." So step one is a list of names to tap, and what a tap
@@ -173,7 +173,7 @@ export function SitAsPanel({
         /*
          * STEP ONE, AND ON ITS OWN. Everybody who could sit down, in order, as
          * buttons big enough for a fingertip. A wrong tap costs one attempt —
-         * John: "If we pick the wrong user, obviously it's not going to work" —
+         * the owner: "If we pick the wrong user, obviously it's not going to work" —
          * so there is nothing printed beside a name to tell two of them apart.
          */
         <ul className="flex flex-wrap gap-2" data-testid="sit-as-members">

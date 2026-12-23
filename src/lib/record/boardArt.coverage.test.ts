@@ -15,7 +15,7 @@ import { BOARD_ART_FILES, readBoardArtFingerprint } from "./boardArtFingerprint"
  *
  * It happened the day this was written. The Chinese Checkers star was refitted
  * from half its board to the whole of it, forty-five pictures of the old board
- * stayed where they were, and John found it on the games page: "You didn't
+ * stayed where they were, and the owner found it on the games page: "You didn't
  * update all the boards that were adjusted? Chinese Checkers preview board
  * looks bad." AGENTS.md already had the rule — re-run the derivation rather
  * than reading the diff — and a rule with no gate is a rule kept until it is

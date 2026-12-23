@@ -17,7 +17,7 @@ import { refusalText } from "@/lib/api/refusalText";
  * READING AGAIN IS ON PURPOSE AND NEVER ON A TIMER. The other seat's state
  * is words the server wrote; the page reads them when this browser comes
  * back to the tab (`visibilitychange`) or when Refresh is pressed, and once
- * more when a finish is handed in. Nothing polls (John: "no server
+ * more when a finish is handed in. Nothing polls (the owner: "no server
  * calculations"), and a race left open in a tab costs the site nothing.
  */
 export function RaceControls({

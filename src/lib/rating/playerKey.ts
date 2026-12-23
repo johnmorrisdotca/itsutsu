@@ -6,7 +6,7 @@ export function playerKey(name: string): string {
 /**
  * A player's place in an address: the folded name with its spaces as
  * hyphens, so /players/john-morris reads like every other address here
- * rather than /players/John%20Morris. Shared by server and client.
+ * rather than /players/First%20Last. Shared by server and client.
  */
 export function playerSlug(name: string): string {
   return playerKey(name).replace(/\s+/g, "-");
@@ -20,7 +20,7 @@ export function playerSlug(name: string): string {
  * of `shownName`. The screen printed "Hanako M." and the href underneath it
  * read /players/hanako-morris, so a twelve-year-old's surname sat in the
  * markup of every page that named her — including pages a stranger may read.
- * John, on the same day he asked for first names only: "links can still be
+ * The owner, on the same day he asked for first names only: "links can still be
  * full name but maybe links to people might need to be the guids?"
  *
  * The rule it enforces, in the words of the ticket that settled it: **a name

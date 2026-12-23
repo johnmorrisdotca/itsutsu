@@ -184,12 +184,12 @@ import { showsPresence } from "@/lib/social/childRules";
  * own ordered read — that is the whole point of it — and then needs exactly this
  * to turn what it read into rows. A second copy of the member-first-name-after
  * lookup below is the last thing this file needs; it is the one that printed the
- * zeros John saw.
+ * zeros the owner saw.
  */
 export async function toDirectory(members: MemberRow[]): Promise<DirectoryEntry[]> {
   /*
    * FOUND BY THE MEMBER, WITH THE NAME AS THE FALLBACK — and this is the
-   * function that printed the zeros John saw.
+   * function that printed the zeros the owner saw.
    *
    * The directory asked for each member's record under `playerKey(member.name)`,
    * their name TODAY. A rating is keyed by the name it was EARNED under, and

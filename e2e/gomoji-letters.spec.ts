@@ -17,7 +17,7 @@ test.beforeAll(prepareEveryPuzzle);
 /**
  * EVERY LETTER INSIDE ITS SQUARE, AND THE SQUARES BIG ENOUGH TO READ.
  *
- * John, 2026-09-28, with a two-word game on his iPhone: "our [two-word
+ * The owner, 2026-09-28, with a two-word game on his iPhone: "our [two-word
  * Gomoji] is bad. So small. It's hard to see and the letters are too big or
  * squares are too small." The two words sat on two whole boards side by side,
  * fifteen-pixel squares, and a fixed twenty-pixel letter spilled out of each.

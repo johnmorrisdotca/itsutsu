@@ -15,7 +15,7 @@ const KIND_WORDS: Record<StopKind, { label: PhraseKey; hint: PhraseKey }> = {
 /**
  * WHAT A MEMBER HEARS ABOUT BY EMAIL: one switch for all of it, and a row a
  * kind under it with a plain sentence saying what it sends and when
- * (`MAIL_KINDS`). John, 2026-09-16: "options to NOT receive email too. on
+ * (`MAIL_KINDS`). The owner, 2026-09-16: "options to NOT receive email too. on
  * signup and in profile" — so the same rows are in Settings and in the
  * welcome, and each email's footer stops its own kind without signing in.
  *

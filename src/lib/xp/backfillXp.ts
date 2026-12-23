@@ -158,7 +158,7 @@ export function planBackfill(input: BackfillInput): BackfillPlan {
       const member = members.get(side.memberId);
       /* No row answers to that id: `awardXp` pays nobody, so the plan must not
          claim it would. A program's row is a member like anyone's, and is paid
-         under the same rules — John: "bots don't have XP". */
+         under the same rules — the owner: "bots don't have XP". */
       if (member === undefined) continue;
       batches.push(...playedBy({ game, side, member, state, members, buddies, beaten }));
     }
@@ -173,7 +173,7 @@ export function planBackfill(input: BackfillInput): BackfillPlan {
      the walk above. A kept record whose row was made after the games it holds
      therefore has its `joined` land after them, which is what the row says. */
   const joined = input.members.flatMap((member) => {
-    /* Joining is an act a program never performed — John: "people will have to
+    /* Joining is an act a program never performed — the owner: "people will have to
        earn XP through other means which the Robots don't do" — so `joined` is
        people-only (XP_PEOPLE_ONLY) and the plan claims none for one. */
     if (member.botTier !== null && !earnableByProgram(XP_EVENTS.joined)) return [];

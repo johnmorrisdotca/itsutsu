@@ -107,7 +107,7 @@ export function seatIsFree(
      * seat is never stamped, and a challenged person is named before they
      * arrive. Read only by the stamp, both of those seats said "still waiting
      * for somebody" — so a game against a computer printed a QR code for the
-     * computer's chair (John, with a screenshot, 2026-09-18), and a challenge
+     * computer's chair (the owner, with a screenshot, 2026-09-18), and a challenge
      * printed the OTHER PERSON'S seat key on the challenger's own board, which
      * is the credential for resigning as them.
      *
@@ -153,7 +153,7 @@ export function seatIsFree(
  * *themselves* is a game played from two devices, and that is deliberate and
  * wanted — `resolveSeat` says so in as many words, and the hot seat games
  * depend on it. A seat *posted on the noticeboard* is an invitation to
- * anybody, and answering your own is a different act: John did it without
+ * anybody, and answering your own is a different act: the owner did it without
  * meaning to, played both colours, and the game sat there asking for an
  * opponent the whole time. Somebody could have sat down into it.
  *

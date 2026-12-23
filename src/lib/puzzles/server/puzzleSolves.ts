@@ -240,7 +240,7 @@ export const OWN_WORDS_SHOWN = 50;
 
 /**
  * A member's Gomoji words, newest first, the found and the not found alike —
- * the history John asked for: "the history of guesses/words that the user has
+ * the history the owner asked for: "the history of guesses/words that the user has
  * ever played? with score?" One indexed query, and how many there are in all.
  */
 export async function ownWordsOf(

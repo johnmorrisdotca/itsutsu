@@ -86,7 +86,7 @@ const nextConfig: NextConfig = {
    * module formats, plus the engine for whichever machine did the build
    * (darwin on a Mac, debian on the CI runner). That was 101 MB of every
    * function, all 104 to 127 MB of them, against Vercel's 250 MB limit and the
-   * account-wide Functions Storage every project shares. John's rule for every
+   * account-wide Functions Storage every project shares. The owner's rule for every
    * site on the account: include only the runtime's engine. The patterns are
    * UmaKuma's, which made the same cut in 1.547.0.
    *

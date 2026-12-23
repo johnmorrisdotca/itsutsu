@@ -116,7 +116,7 @@ test.describe("the first puzzle", () => {
   });
 
   /*
-   * John, 2026-09-24: "allow the user to click through the 1, 2, 3, 4, 5, X, 1,
+   * The owner, 2026-09-24: "allow the user to click through the 1, 2, 3, 4, 5, X, 1,
    * 2, 3.... so they can just keep tapping". The first tap chooses the cell and
    * writes nothing; every tap after it steps the cell on, and past the largest
    * number it empties. A given does not step.
@@ -170,7 +170,7 @@ test.describe("the first puzzle", () => {
   });
 
   /*
-   * John, 2026-09-24: "Also a Game Pause, since I notice there is a clock." A
+   * The owner, 2026-09-24: "Also a Game Pause, since I notice there is a clock." A
    * pause stops the clock and covers the grid, so it cannot be spent looking;
    * Resume uncovers it and the clock goes on from where it stopped.
    */

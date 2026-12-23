@@ -83,7 +83,7 @@ test.describe("champions", () => {
   });
 
   /*
-   * John, 2026-09-24, on vint.ee's leaders page: "it's simple to read… I like
+   * The owner, 2026-09-24, on vint.ee's leaders page: "it's simple to read… I like
    * that. and a drilldown page is simple too." Simple is what /champions opens
    * on — Game, Leader, Rating and XP — and the full table is one press away and
    * back again.

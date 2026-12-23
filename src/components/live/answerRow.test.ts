@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { answerColumns, answerPlace, answerRowFoot } from "./answerRow";
 
 /*
- * John, 2026-09-22: "Handicap, when clicked moves to 2nd row! Should keep that
+ * The owner, 2026-09-22: "Handicap, when clicked moves to 2nd row! Should keep that
  * column!!!" The whole promise is that a button's place does not depend on
  * whether anything is open — which is a property of these numbers alone.
  */

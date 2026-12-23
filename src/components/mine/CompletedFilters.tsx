@@ -15,7 +15,7 @@ import { myGamesCopy } from "./mine.copy";
 type Choices = { families: { key: string; title: string }[]; games: { slug: string; label: string }[] };
 
 /**
- * THE COMPLETED TAB'S FILTERS: a family and a game, John's "Allow filters. For
+ * THE COMPLETED TAB'S FILTERS: a family and a game, the owner's "Allow filters. For
  * the game type / family" (2026-09-30). Each writes the address rather than
  * local state (`completedFilter.ts`), so a narrowed list can be linked and
  * reloaded, and each choice in force is said in a chip that takes it off.

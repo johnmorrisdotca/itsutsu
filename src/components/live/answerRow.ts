@@ -3,7 +3,7 @@ import type { CSSProperties } from "react";
 /**
  * WHERE EACH ANSWER SITS IN A ROW OF ANSWERS, AND WHERE ITS CHOICES OPEN.
  *
- * John, 2026-09-22, having opened the handicap and watched it jump to a line of
+ * The owner, 2026-09-22, having opened the handicap and watched it jump to a line of
  * its own: "Handicap, when clicked moves to 2nd row! Should keep that column!!!
  * same with Rules... I HATE the UI moving unnecessarily... keep the columns."
  *

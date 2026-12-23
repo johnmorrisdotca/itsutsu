@@ -2,7 +2,7 @@
 
 Board row: `plain-english-across-the-site-every-button-label-and-title-reads-as-a-native-spe`.
 
-John, 2026-09-29: "fix all the weird English we use... 'The object 目的' —
+The owner, 2026-09-29: "fix all the weird English we use... 'The object 目的' —
 that's just Objective, 'Played here 棋譜' is probably 'Game History'. Who is
 best at it 名人 == Leaderboard??? ... Re-evaluate entire site English for
 buttons and labels and titles."
@@ -25,7 +25,7 @@ something uses the word already chosen for it.
   means something else, and every such change is marked in the "Kanji" column.
 - **Addresses, test ids, database values and enum names do not change.** A
   rename of an address is listed at the end as a recommendation only.
-- Play leads to set-up, Start begins a game (John, 2026-09-25). Unchanged.
+- Play leads to set-up, Start begins a game (the owner, 2026-09-25). Unchanged.
 
 ## One word for one thing
 
@@ -86,14 +86,14 @@ something uses the word already chosen for it.
 
 | Now | Was | Kanji | Where | Why |
 |---|---|---|---|---|
-| Objective | The object | 目的 (unchanged) | `app/games/[slug]/page.tsx`, `PuzzleFrontDoor.tsx`, `PartyFrontDoor.tsx` | John's example |
+| Objective | The object | 目的 (unchanged) | `app/games/[slug]/page.tsx`, `PuzzleFrontDoor.tsx`, `PartyFrontDoor.tsx` | The owner's example |
 | Objective | Object | 目的 (unchanged) | `i18n.constants.ts` `rules.object`, `RulesModal.tsx` | same word as the front door |
 | How to play | Play | 手順 (unchanged) | `i18n.constants.ts` `rules.play`, `RulesModal.tsx` | a rules section called "Play" reads as a button |
 | Full rules of {game} → | The whole rules of {game} → | 規則 (unchanged) | front door ×3 | plain |
 | Practice board | Try the board | 試し打ち (unchanged) | `app/games/[slug]/page.tsx`, `play/page.tsx` trail | the board's own panel already says "Practice board" |
-| Game history | Played here | 棋譜 (unchanged) | `PlayedHere.tsx` | John's example |
+| Game history | Played here | 棋譜 (unchanged) | `PlayedHere.tsx` | The owner's example |
 | Looking for a game | Anyone for a game | 対局募集 (unchanged) | `PlayedHere.tsx` | plain |
-| Leaderboard | Who is best at it | 番付 (was 名人) | `GameLadder.tsx` | John's example; 名人 is a title, not a ranking |
+| Leaderboard | Who is best at it | 番付 (was 名人) | `GameLadder.tsx` | The owner's example; 名人 is a title, not a ranking |
 | Full leaderboard → | The whole ladder → | — | `GameLadder.tsx` | one word for it |
 | More on this game | All of it | 一覧 (unchanged) | front door ×3 | "All of it" says nothing |
 | Rules · Game history · Your games · Leaderboard · Family · Background | Rules · Every game played here · Your own games of it · Standings · Its family · Background | 規則 · 棋譜 · 自分の棋譜 · 番付 (was 名人) · 同族 · 背景 | `app/games/[slug]/page.tsx` | the facet list, one word each |
@@ -151,7 +151,7 @@ something uses the word already chosen for it.
 
 | Now | Was | Kanji | Where | Why |
 |---|---|---|---|---|
-| Game history | Record | 棋譜 (unchanged) | `RecordPage.tsx` (title and trail), `app/history/page.tsx`, `games/[slug]/history/page.tsx`, `FiledMatchPage.tsx` trail | John's word for it, and "Record" is also W–L–D |
+| Game history | Record | 棋譜 (unchanged) | `RecordPage.tsx` (title and trail), `app/history/page.tsx`, `games/[slug]/history/page.tsx`, `FiledMatchPage.tsx` trail | The owner's word for it, and "Record" is also W–L–D |
 | {puzzle} · All solves | {puzzle} · Record | 棋譜 (unchanged) | `PuzzleRecordPage.tsx`, `PuzzleSolvePage.tsx` trail, `games/[slug]/history/page.tsx` | a puzzle's history is its solves, as its front door says |
 | Back to game history | Back to the record | — | `FiledMatchPage.tsx` | same |
 | Saved in game history. | Filed in the record. | — | `mine.constants.ts` | same |
@@ -197,7 +197,7 @@ something uses the word already chosen for it.
 | Your solves | Your own solves | — | `PuzzleFrontDoor.tsx` | same as the page it opens |
 | Leaderboard · All solves | Fastest · Record | — | `WordSettingsPanel.tsx` (the Gomoji language rows) | the pages they open are the Leaderboard and All solves |
 | First tap | What a tap does first | — | `puzzles.constants.ts` (Picture logic's pen chooser) | plain |
-| Standard | Usual | 定番 (kept) | `lib/puzzles/puzzles.constants.ts` (the middle board size on the set-up tiles of Hidden Stones, More or less, Jigsaw, Towers and others) | the ordinary size is "Standard"; John, 2026-09-29: "Standard OK" |
+| Standard | Usual | 定番 (kept) | `lib/puzzles/puzzles.constants.ts` (the middle board size on the set-up tiles of Hidden Stones, More or less, Jigsaw, Towers and others) | the ordinary size is "Standard"; the owner, 2026-09-29: "Standard OK" |
 | Sort: | Order: | — | `PuzzleRecordPage.tsx` | the usual word |
 | Normal | As made | 爆 (unchanged) | `TsunagiHelpPickers.tsx` | plain; "Softer" beside it reads fine and stays |
 | Portals · Classic | — (new, 2026-10-05) | 跳 · 定番 | `TsunagiMarksPicker.tsx`, `puzzles.constants.ts` (`TSUNAGI_CHIPS`) | a pair of linked rings in Tsunagi is a **Portal**, never a warp, teleporter or wormhole; the two sets of levels are Classic and Portals |
@@ -213,7 +213,7 @@ something uses the word already chosen for it.
 
 ## Ending a game and starting another
 
-John, 2026-10-02, at Tenka's front door and table: "Where is the option to start
+The owner, 2026-10-02, at Tenka's front door and table: "Where is the option to start
 a new game, rather than Continue/Resume? Where is the quit game or lose
 button, aka Resign?… We have to be consistent for all games where there is an
 ongoing game." One set of words, from `GAME_ENDING_COPY`
@@ -234,7 +234,7 @@ ongoing game." One set of words, from `GAME_ENDING_COPY`
 | Now | Was | Kanji | Where | Why |
 |---|---|---|---|---|
 | Meet the bots | Meet the programs | — | `home.constants.ts` | the site calls them bots |
-| Bots | Programs | コンピュータ (was 棋士, John 2026-10-06: one word for bots) | `about.chapters.ts`, `about.engine.tsx` | same |
+| Bots | Programs | コンピュータ (was 棋士, the owner 2026-10-06: one word for bots) | `about.chapters.ts`, `about.engine.tsx` | same |
 | How strong the bots are | The players that are not people | 棋力 (unchanged) | `about.bots.tsx` | plain; "The bots" was already a heading in the engine chapter |
 
 ## Admin (the operator only)
@@ -250,7 +250,7 @@ ongoing game." One set of words, from `GAME_ENDING_COPY`
 
 ## Results (how one game or puzzle ended)
 
-John, 2026-09-29: "let's show a checkmark for success/win/ an appropriate icon
+The owner, 2026-09-29: "let's show a checkmark for success/win/ an appropriate icon
 for loss/fail/quit any other icon for othe rste? incomlete/abanoned/something?"
 Every single result on the site carries one of three marks beside its words
 (`ResultMark`, decided by `resultMarks.ts` and `puzzleOutcome.ts`); a count of
@@ -315,7 +315,7 @@ package's own (`sizeOf`), not ours.
 | Label | Where | Word used, and why |
 |---|---|---|
 | Small · Medium · Large · Huge | the size tiles, the line over the board, My games | the package's four words for how many cells a maze has; the big number on the tile is only the size's place |
-| Start level 12 | the set-up | Start begins, as everywhere (John, 2026-09-25) |
+| Start level 12 | the set-up | Start begins, as everywhere (the owner, 2026-09-25) |
 | All levels | the end card, My games | the board of levels at that size; not "Back to the levels" |
 | Undo · Restart · Fit | under the board | the usual words; Restart clears the line, Fit shows the whole maze |
 | − · + | under the board | zoom out and in, named for a screen reader as "Zoom out" and "Zoom in" |
@@ -390,7 +390,7 @@ them (`points/ladder.ts`, `points/gamePoints.ts`).
 | Pencil puzzles 鉛筆 | the family's title | the plain word for the thing every one of them is solved with |
 | Extra hard 超級 | a level's chip (the fourth after Easy 初級, Medium 中級 and Hard 上級), the line over the board, My games, the fastest tables | the site's first fourth level (2026-10-05): sentence case and two words, "extra hard" in a line of facts ("8×8, extra hard"). Not "Expert", "Insane" or "Hardest"; its address and Kazu's and Jirai's own spelling is `extra-hard` |
 | Remove | under a Shikaku board | the usual word; a press then takes a rectangle off. Not "Erase" or "Clear" (a Gomoji's Clear is its row) |
-| Cross Sums · Regions | the games' names | plain English for Kakuro and Fillomino, and since Kazu 2.0.0 Kazu's own names too; each says "known elsewhere as ..." on its rules page and nowhere else. Shikaku stays: an ordinary Japanese word (John, 2026-10-05) |
+| Cross Sums · Regions | the games' names | plain English for Kakuro and Fillomino, and since Kazu 2.0.0 Kazu's own names too; each says "known elsewhere as ..." on its rules page and nowhere else. Shikaku stays: an ordinary Japanese word (the owner, 2026-10-05) |
 | rectangle · cell | what Check counts ("2 rectangles are wrong, 1 still to draw") | each puzzle's own noun, so a Shikaku never counts "cells" |
 | draw · fill | "still to ..." | the verb of the thing: a rectangle is drawn, a cell filled |
 | Akari · Loop · Hitori | the games' names | Akari and Hitori are the puzzles' own names; Loop is plain English for Slitherlink, and since Kazu 2.0.0 Kazu's own name, and says "known elsewhere as ..." on its rules page and nowhere else (`loop` is its address) |

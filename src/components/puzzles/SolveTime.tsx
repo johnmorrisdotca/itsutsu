@@ -8,8 +8,8 @@ import { clockText } from "@/lib/puzzles/clockText";
 
 /**
  * A PUZZLE'S TIME, LEADING TO THE SOLVE IT WAS. The twin of `GameCount` for a
- * puzzle: John, 2026-09-26, on a board of fastest times ("5x5 easy 2:41 John
- * M."): "No way to view played games". A time is one finished grid, so it opens
+ * puzzle: the owner, 2026-09-26, on a board of fastest times ("5x5 easy 2:41
+ * …"): "No way to view played games". A time is one finished grid, so it opens
  * that grid as it ended, with its replay (`PuzzleSolvePage`).
  *
  * `mine` leads to the reader's own place for it, under their solves; anybody

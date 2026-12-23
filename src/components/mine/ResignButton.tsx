@@ -14,7 +14,7 @@ import { refusalText } from "@/lib/api/refusalText";
 /**
  * Gives a game up — or calls it off, when there is nothing to give up.
  *
- * John found the wrong word: a game with no moves in it offered "Resign" as
+ * The owner found the wrong word: a game with no moves in it offered "Resign" as
  * its only action, and resigning means giving up something under way. Before
  * the first stone nothing is. So the same button says Cancel instead, and it
  * is a different door on the server rather than a flag on the same one:

@@ -26,7 +26,7 @@ import { RowMore } from "./RowMore";
  * never signed in — so there is nobody to challenge or to hear from, and it is
  * offered the star alone. A computer player is offered a game and the star;
  * ignoring a program is not a thing anybody means. Every member can be kept as a
- * buddy — John, 2026-10-01: "ALL members should be addable" — where the star had
+ * buddy — the owner, 2026-10-01: "ALL members should be addable" — where the star had
  * been for people only. And nobody is offered any of it about themselves.
  */
 export async function PlayerActions({

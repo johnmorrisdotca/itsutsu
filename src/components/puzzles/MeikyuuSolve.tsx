@@ -289,7 +289,7 @@ export function MeikyuuSolve({
           </div>
           <MeikyuuColours className="self-start" />
           {tall ? <MeikyuuWayUp className="self-start" /> : null}
-          {/* A size finished is cheered in a line, never a window (John, 2026-10-02: "encouraging people to finish them all"). */}
+          {/* A size finished is cheered in a line, never a window (the owner, 2026-10-02: "encouraging people to finish them all"). */}
           {lastOfSize && race === null && !done.outOfTime ? (
             <p className="text-sm font-semibold text-moss" data-testid="meikyuu-size-done" role="status">
               ★ {PROGRESS_COPY.last(meikyuuSizeLabel(size, say).toLowerCase(), count)}

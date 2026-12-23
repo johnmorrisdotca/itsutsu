@@ -193,7 +193,7 @@ export const sitesSection = (say: Speaker): AboutSection => ({
       the rules moved. A game's rules live at /games/<slug>/rules, and /games
       is not open — so naming them here would be the page telling a visitor
       they can read something the gate will turn them away from. Whether the
-      rules SHOULD stay publicly readable at their new address is John's to
+      rules SHOULD stay publicly readable at their new address is the owner's to
       decide; until then it says less rather than something untrue.
     */
     rich(say, "about.sites.e"),

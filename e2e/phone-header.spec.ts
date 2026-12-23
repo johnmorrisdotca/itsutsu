@@ -5,7 +5,7 @@ import { ready } from "./support";
 /**
  * ON A PHONE THE ACCOUNT SITS AT THE TOP RIGHT, AND NEW GAME IS NEVER ALONE.
  *
- * John, 2026-09-28, with a phone screenshot four rows deep — the logo, the
+ * The owner, 2026-09-28, with a phone screenshot four rows deep — the logo, the
  * tabs, New game with the account menu beside it, then the member line: "In
  * mobile, the User Name dropdown should flow to the top right of the page,
  * rather than below the first row. The New Game button is still alone but fix

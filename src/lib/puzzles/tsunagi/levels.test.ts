@@ -47,7 +47,7 @@ describe("each level, as a puzzle of the site", () => {
 
 describe("the button to the next level", () => {
   it("names the gap, and says the level after plainly when that is the gap", () => {
-    // John's screenshot: level 10 solved on its own, and "Level 11 →" offered.
+    // The owner's screenshot: level 10 solved on its own, and "Level 11 →" offered.
     expect(nextLevelLabel(10, 1)).toBe("Level 1, the first one you have not finished →");
     expect(nextLevelLabel(5, 3)).toBe("Level 3, the first one you have not finished →");
     expect(nextLevelLabel(3, 4)).toBe("Level 4 →");

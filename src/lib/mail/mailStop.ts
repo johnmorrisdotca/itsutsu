@@ -30,7 +30,7 @@ import type { Preferences } from "../preferences/preferences.types.ts";
  */
 
 /**
- * THE EMAILS A MEMBER CAN BE SENT, each a record rather than a switch. John,
+ * THE EMAILS A MEMBER CAN BE SENT, each a record rather than a switch. The owner,
  * 2026-09-16, pointing at GoldToken: a row per kind with a plain sentence
  * under it, and a default stated deliberately — the rare ones on, anything
  * chatty off. And the part worth taking from GoldToken's small print: a kind

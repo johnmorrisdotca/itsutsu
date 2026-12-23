@@ -5,7 +5,7 @@ NUM-07 and NUM-08 landed (they change the same files).
 
 ## Why
 
-John, 2026-09-24, looking at PuzzleMadness's daily 16×16 Giant Sudoku: "we
+The owner, 2026-09-24, looking at PuzzleMadness's daily 16×16 Giant Sudoku: "we
 should probably allow 16x16." It is a real and popular size: 4×4 boxes, and
 sixteen symbols, written there as 1–9 then A–G. The same site also offers
 12×12 (boxes three by four) and Samurai (five overlapping 9×9s); neither is

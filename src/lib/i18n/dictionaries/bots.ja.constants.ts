@@ -7,7 +7,7 @@ import type { BotTier } from "../../gomoku/opponent.types";
  * which the measured ladder's fingerprint hashes, so they are never edited
  * for a translation) and `BOT_MEMBERS[…].bio` (`bots.constants.ts`).
  *
- * John, 2026-10-06: the bots are コンピュータ in Japanese, never 機械 or 棋士
+ * The owner, 2026-10-06: the bots are コンピュータ in Japanese, never 機械 or 棋士
  * and never コンピューター. A player's NAME is not translated: the Latin name
  * and its `native` form (級, 名人, 国手, 李文静…) stay as the English rows have
  * them, and a sentence that names a player writes the given name as it is.

@@ -4,7 +4,7 @@ import "server-only";
  * Taking a seat as somebody else on a device where somebody else is signed in.
  *
  * THE KITCHEN TABLE, which is the whole reason this feature exists. One iPad,
- * John signed in on it, and his twelve-year-old taking the other seat AS
+ * the owner signed in on it, and his twelve-year-old taking the other seat AS
  * HERSELF — so the game is rated, is in her record, and moves her standing on
  * the ladder. She proves it is her with four words; this is what happens after
  * the words are right.
@@ -13,7 +13,7 @@ import "server-only";
  * seat — two people at one screen — shares a single token between both seats
  * and is NEVER rated: `liveGame.ts` skips `recordResult` for it, on purpose,
  * because a person playing themselves must not move a ladder. That is
- * deliberately consequence-free, and it is the thing John does not want. So
+ * deliberately consequence-free, and it is the thing the owner does not want. So
  * this leaves the two tokens exactly as they are and changes only whose seat
  * the free one is. The game stays a real game between two accounts.
  *
@@ -157,7 +157,7 @@ export async function seatStandIn(
      * is not taking the seat: `openSeat` is what the board reads to decide
      * whether the game has started, and while it still names a waiting colour
      * the page draws a board nobody can play on — "Posted and waiting for
-     * somebody", no players, no turn, no move. That is exactly what John met
+     * somebody", no players, no turn, no move. That is exactly what the owner met
      * at the kitchen table on 2026-09-12: Hanachan started Wild Tic-tac-toe,
      * he sat in with his four words, and "we can't even play a piece." The
      * seat-link claim clears it (openGames.ts); this path forgot to. Same

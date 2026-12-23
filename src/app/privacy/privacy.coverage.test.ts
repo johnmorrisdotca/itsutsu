@@ -25,7 +25,7 @@ import { privacySections } from "./privacy.sections";
  * It checks the claims that CAN be read from source. The ones that cannot —
  * that the operator does not read messages except when one is reported, that
  * host logs are read only to find a fault — are policy, stated as policy, and
- * listed for John in docs/plans/privacy/README.md.
+ * listed for the owner in docs/plans/privacy/README.md.
  *
  * What it reads, and what parts it:
  *  - every cookie constant under src/lib is described on the page;
@@ -241,7 +241,7 @@ describe("removal is described as the control it is", () => {
 });
 
 /*
- * WHAT CHANGES FOR A CHILD IS WRITTEN WHERE A PARENT READS IT (PRIV-03). John:
+ * WHAT CHANGES FOR A CHILD IS WRITTEN WHERE A PARENT READS IT (PRIV-03). The owner:
  * "as long as you document the restrictions". Each rule in childRules.ts has
  * its sentence in the Children section, and each sentence a rule behind it.
  */

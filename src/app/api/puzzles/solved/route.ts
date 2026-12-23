@@ -50,7 +50,7 @@ function stepsOfEnded(kind: (typeof PUZZLE_KIND_LIST)[number], size: number, log
  * A finished puzzle, handed in once.
  *
  * THE ONE THING THE SERVER DOES FOR A PUZZLE. Generation, the uniqueness
- * check, the rating and the timer all ran in the browser (John: "should cost
+ * check, the rating and the timer all ran in the browser (the owner: "should cost
  * me nothing, no server calculations"); what arrives here is a grid, and the
  * whole of the server's work is `checkSolution` — O(cells), no search — and
  * the ledger writes `awardXp` makes for a finished game. A member is paid
@@ -215,7 +215,7 @@ export async function POST(request: Request) {
       if (!ended.ok) return unprocessable("err.puzzle.notOver", undefined, { reason: reasonValue(ended) });
       /* Kept, not solved: it scores the letters it found (`wordScore`) on the
          points boards and waits in the member's own list, and nothing that
-         counts solves ever sees it. John, 2026-09-25: "0 points is only
+         counts solves ever sees it. The owner, 2026-09-25: "0 points is only
          possible for never hitting even one letter". */
       const solveId = await keepSolve({
         memberId,

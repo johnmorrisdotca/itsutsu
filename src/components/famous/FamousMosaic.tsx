@@ -12,7 +12,7 @@ import type { FamousGame } from "@/lib/famous/famous.types";
 import { MOSAIC_COPY } from "@/lib/record/mosaic.constants";
 
 /**
- * One famous game's picture of every position, in a window. John, 2026-09-25:
+ * One famous game's picture of every position, in a window. The owner, 2026-09-25:
  * the pictures were drawn inline under each card, and he had asked for
  * windows — a small picture with an expand icon, the picture full size on a
  * press, Close and Esc to come back. So the card's own small picture of the

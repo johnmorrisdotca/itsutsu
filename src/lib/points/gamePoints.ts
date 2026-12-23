@@ -3,7 +3,7 @@ import type { RuleVariant, Stone } from "@/lib/gomoku/gomoku.types";
 
 /**
  * WHAT A FINISHED GAME PAYS IN IP, ITSUTSU POINTS: the most one game of it can be
- * worth, and a share of that for each way a game ends. John, 2026-09-25: "a
+ * worth, and a share of that for each way a game ends. The owner, 2026-09-25: "a
  * table of maximum weights per game… and then we work back what someone scores
  * for a victory or a loss or a complex result" — and, of games having scored
  * nothing until now, "it's something we should've done from the beginning".
@@ -95,7 +95,7 @@ export const GAME_POINTS_WEIGHT: Record<RuleVariant, Weight> = {
 };
 
 /**
- * THE MOST ANY GAME'S BASE CAN BE, and the most any one result can pay. John,
+ * THE MOST ANY GAME'S BASE CAN BE, and the most any one result can pay. The owner,
  * 2026-10-05: puzzles and games are priced on one scale, so a Go win on 19×19
  * (200), Canadian checkers (160), Halma on 16×16 (160) and Hex on 19×19 (160)
  * come down to 150, the ceiling of an ordinary puzzle, and an upset over a much
@@ -120,7 +120,7 @@ function paid(value: number): number {
 
 /**
  * EACH RESULT AS A SHARE OF THE MAXIMUM, winner and loser. IP is ability and
- * nothing else — John, 2026-09-25: "XP is site wide experience and maturity,
+ * nothing else — the owner, 2026-09-25: "XP is site wide experience and maturity,
  * like in D&D… and IP aka Points is only about games. Pure ability" — so a loss
  * pays nothing for having taken part (that is XP's), and only a close score
  * earns the loser anything. A game given up early, or won on the clock, pays

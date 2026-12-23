@@ -5,7 +5,7 @@ import { ready } from "./support";
 /**
  * THE PRACTICE BOARD: ITS MOVES, A GAME PASTED INTO IT, AND WHAT IT SAYS IT IS.
  *
- * John, 2026-09-21: "Practice a board. you get to click around on any board
+ * The owner, 2026-09-21: "Practice a board. you get to click around on any board
  * through game and you get the moves list... you can paste a moves list to
  * view that game and browse around. accept several published formats on that
  * game. be flexible for badly formatted moves. Also you need to know it's a

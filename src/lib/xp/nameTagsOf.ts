@@ -12,7 +12,7 @@ export type { NameTag } from "./nameTag.types";
 /**
  * THE FLAG, BADGE AND LEVEL FOR EVERY NAME ON A PAGE, IN ONE READ.
  *
- * John, 2026-09-25: "we can't be inconsistent in pages, and have a flag in one
+ * The owner, 2026-09-25: "we can't be inconsistent in pages, and have a flag in one
  * list, but not in another." A list built from games or awards carries member
  * ids and names but not where anybody is, so it asks here once for the whole
  * page — one `IN` over the ids, a handful of columns — the way `xpByMemberId` fills the

@@ -7,7 +7,7 @@ import { gamesMade, namesPlayedUnder } from "./tidy";
 /**
  * After a move, on to the next game that is waiting.
  *
- * John, on playing several correspondence games at once: "IYT does this — you
+ * The owner, on playing several correspondence games at once: "IYT does this — you
  * play your move, then the next game opens up... We do not. Not very good
  * discoverability." The badge beside Play was the only signal, and a count
  * asks the reader to go looking.

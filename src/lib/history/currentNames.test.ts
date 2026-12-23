@@ -5,7 +5,7 @@ import { STONES } from "@/lib/gomoku/gomoku.constants";
 /**
  * The name a seat is SHOWN under, and the name it was PLAYED under.
  *
- * The case this exists for is on production and has a name. John's daughter
+ * The case this exists for is on production and has a name. The owner's daughter
  * renamed from "Hanako Morris" to "Hanachan" on this site's own advice, because
  * her full name was public. Five of her finished games still store the old name,
  * her newest store the new, and nothing told a reader they were one child. So the

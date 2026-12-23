@@ -5,7 +5,7 @@ HIGH. Needs NUM-02 on `main` (the puzzle library and the pages).
 
 ## Why
 
-John: "a variant of sudoku where you have to find the cat where there is a
+The owner: "a variant of sudoku where you have to find the cat where there is a
 cat in every group, and cats can never be next to each other and only 1 per
 group… but since this is an itsutsu site, no cats, should be something else
 like find the Black stone, and give it a nice name."

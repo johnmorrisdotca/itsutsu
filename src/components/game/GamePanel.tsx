@@ -76,7 +76,7 @@ export function GameSidebar({
       ) : null}
       {/*
         THE MOVES, THIRD, AND NOT LAST.
-        John asked for a practice board where "you get to click around on any
+        The owner asked for a practice board where "you get to click around on any
         board and you get the moves list". The list already existed — and sat
         at the bottom of a sidebar under the opponent, the controls, the
         shared-game panel and the settings, about 1,200 pixels down a desk

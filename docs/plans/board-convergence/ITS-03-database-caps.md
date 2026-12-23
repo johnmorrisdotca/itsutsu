@@ -55,9 +55,9 @@ For each offending row it writes the full detail to
 first 3,900 characters plus
 `"\n\n[Trimmed to fit the board. Full text: docs/plans/board-convergence/overflow/<key>.md]"`.
 A title or name over its cap is truncated and the original printed in the
-dry run for John to read. This is a direct table write, the one AGENTS.md
+dry run for the owner to read. This is a direct table write, the one AGENTS.md
 forbids, and it is sanctioned exactly once here because the API cannot save
-those rows at all. John says `--run`; nobody else does. Commit the overflow
+those rows at all. The owner says `--run`; nobody else does. Commit the overflow
 files with the migration.
 
 ## Production
@@ -79,5 +79,5 @@ The deploy applies the migration. Take the Neon branch first
 
 - Do not raise a cap to fit a row. Trim the row and keep its text in the
   repository.
-- Do not run the trim script without John's word, and never against
+- Do not run the trim script without the owner's word, and never against
   production from a worktree whose `.env` you have not read the host out of.

@@ -10,7 +10,7 @@ import { gamesMade, namesPlayedUnder } from "./tidy";
 /**
  * WHEN A GAME ENDS, A CARD OVER THE BOARD SAYS WHO WON AND WHY.
  *
- * John, with a finished Mini Reversi board in front of him and nothing on it
+ * The owner, with a finished Mini Reversi board in front of him and nothing on it
  * saying who had won: "actually an overlay or banner or modal over the game might
  * be nice... where they just click OK or some game play options like rematch
  * right there... and they can just close it to enjoy the win screen to screenshot

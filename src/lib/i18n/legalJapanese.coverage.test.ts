@@ -14,7 +14,7 @@ import { englishWordsIn } from "./leftoverEnglish";
 /*
  * PRIVACY AND TERMS IN JAPANESE (ENJA-11) ARE LEGAL TEXT, AND TEXT ABOUT CHILDREN.
  *
- * John cannot read Japanese and both pages are published under his name, so the reviewer agent's pass is required and
+ * The owner cannot read Japanese and both pages are published under his name, so the reviewer agent's pass is required and
  * is not enough: every phrase of both pages is stamped as the agent's and also carries an `ask`, which lists it on
  * the review sheet for a native reader until a person has signed it off. The English version governs, and the
  * Japanese page says so at its head. And the meaning is held as strict as the English: a figure in a sentence about

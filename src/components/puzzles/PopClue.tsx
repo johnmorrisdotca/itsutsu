@@ -4,7 +4,7 @@ import { popCategoryOf } from "@/lib/puzzles/gomoji/popWords";
 
 /**
  * POP GOMOJI'S CLUE: the category each hidden word comes from, above the
- * board from the first guess. John, 2026-09-26: "each word with its category
+ * board from the first guess. The owner, 2026-09-26: "each word with its category
  * shown as the clue". A Futago's two words show both, in order. A word with no
  * category — a day's word from a list since changed — shows nothing rather
  * than a wrong one.

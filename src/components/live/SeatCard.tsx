@@ -13,7 +13,7 @@ import type { Stone } from "@/lib/gomoku/gomoku.types";
  * (`InvitePanel`) and a puzzle race's other seat (`RaceControls`) draw this.
  * The race first drew a box of its own, a dashed border round the bare path,
  * the same day the puzzles' own size picture was found beside the site's
- * (John: "Why does those size boards look different than every other single
+ * (the owner: "Why does those size boards look different than every other single
  * size board we have ever created").
  *
  * `qr` is a data-URL PNG of `url`, made on the server. `message` is what the

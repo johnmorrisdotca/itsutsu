@@ -9,7 +9,7 @@ import type { TrailStep } from "./games.types";
 const STEP = "underline-offset-2 hover:underline";
 
 /**
- * THE TRAIL ABOVE EVERY PAGE UNDER A GAME: Games / the game / … John,
+ * THE TRAIL ABOVE EVERY PAGE UNDER A GAME: Games / the game / … The owner,
  * 2026-09-25, reading "Games / Gomoji Mot" on a game's page and then
  * "Gomoji Mot / Set up" and "Gomoji Mot / Set up / Play" under it: the root
  * was lost one step down. Each page wrote its own trail, and most began at the

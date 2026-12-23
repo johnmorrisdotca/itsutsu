@@ -10,7 +10,7 @@ import { removeXpMembers, seedProgram, seedXpMember, type SeededXpMember } from 
  * XP IS ON EVERY TABLE OF PEOPLE, SAID THE SAME WAY, AND A PERSON'S PAGE OPENS
  * WITH THEIR NAME, THEIR RECORD AND THEIR STANDING.
  *
- * John, 2026-09-14: "Make sure all STATS tables actually show the userXP in
+ * The owner, 2026-09-14: "Make sure all STATS tables actually show the userXP in
  * them too… after the Rating column… This means everywhere in the site. why are
  * some pages now showing it??? View Person should always show this prominent
  * info as well." `e2e/xp-column.spec.ts` drives the members list, which is the
@@ -28,7 +28,7 @@ import { removeXpMembers, seedProgram, seedXpMember, type SeededXpMember } from 
  * seven real ones are somebody else's rows, a development database may hold
  * none, and the claim about a program is that it stands on the ladder LIKE
  * ANYONE — its total in the cell and its rung beside its name, on every table
- * and on its own page. It read "–" for two releases; John, on the live site:
+ * and on its own page. It read "–" for two releases; the owner, on the live site:
  * "i still don't see Levels for all equally and bots don't have XP". So the
  * program is seeded on a known rung, as the person is, and read the same way.
  *
@@ -103,7 +103,7 @@ test.describe("XP on every stats table, and on a person's page", () => {
     await expect(bot, "the seeded program is not pinned to the first page").toHaveCount(1);
     await expect(mine.getByTestId("record-xp")).toHaveText(shown());
     await expect(mine.getByTestId("record-level")).toHaveAttribute("data-level", String(LEVEL));
-    // A program: its total and its rung, like anyone — John: "bots don't have XP" no longer.
+    // A program: its total and its rung, like anyone — the owner: "bots don't have XP" no longer.
     await expect(bot.getByTestId("record-xp")).toHaveText(botShown());
     await expect(bot.getByTestId("record-level")).toHaveAttribute("data-level", String(PROGRAM_LEVEL));
 

@@ -10,7 +10,7 @@ import { holderSeat, keptStatusOf } from "../keptReport";
 /*
  * A GAME PLAYED ON ONE DEVICE, FILED WITH THE SITE.
  *
- * John, 2026-09-30: "any games that I play that are card games or things like
+ * The owner, 2026-09-30: "any games that I play that are card games or things like
  * that they don't seem to show up in my history with the other games like
  * Othello", then "Should contain all games ever… Even those that aren't
  * completed or just passed around", "we should be allowed to view, resume",

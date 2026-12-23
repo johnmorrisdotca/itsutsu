@@ -5,7 +5,7 @@ import { useCallback, useState } from "react";
 /**
  * EVERY STATE A PUZZLE'S GRID HAS BEEN IN, TO STEP BACK THROUGH.
  *
- * John, 2026-09-25, at a puzzle with nothing to review: "we have no scrubber…
+ * The owner, 2026-09-25, at a puzzle with nothing to review: "we have no scrubber…
  * the scrubber can probably go directly below the board… full board width.
  * controls below it. Hidden move list that can reveal when opened."
  *

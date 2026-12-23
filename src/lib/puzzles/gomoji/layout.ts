@@ -7,13 +7,13 @@ import { YOTSUGO_MORE_GUESSES } from "./yotsugo";
  * ON IT — the one rule the solve screens, the server's checks, the scoring,
  * the replay and a finished puzzle's page all read, so none can disagree.
  *
- * THE ROWS, THE SAME AT EVERY LENGTH. John, 2026-09-28, looking at the set-up
+ * THE ROWS, THE SAME AT EVERY LENGTH. The owner, 2026-09-28, looking at the set-up
  * board at four, five and six letters: "The balance for these games is off.
  * Why is the five letter ones 9 rows and four and six letter one 8 rows… make
  * sure that the easiest ones to the hardest go from most rows to the least."
  * So one word has EASY 8, MEDIUM 7 and HARD 6 rows at every length, in every
  * language (`LEVEL_ROWS`). Before, four letters at hard had five: a short word
- * was thought easier to find. John, the same day: "yes short words aren't
+ * was thought easier to find. The owner, the same day: "yes short words aren't
  * really easier to find" — a short word reveals fewer letters a guess, and
  * many four-letter words differ from each other by one letter, so it needs its
  * guesses as much as any.
@@ -35,7 +35,7 @@ import { YOTSUGO_MORE_GUESSES } from "./yotsugo";
  * so an odd word is on a board a square wider than it is tall: nine across and
  * eight down for five letters. A board of two words (a Futago's, each of a
  * Yotsugo's two) is exactly their width, the two side by side with no wood to
- * either side, so their squares are as big as the phone allows (John,
+ * either side, so their squares are as big as the phone allows (the owner,
  * 2026-09-28, of the two boards a Futago used to draw side by side: "So
  * small. It's hard to see").
  */

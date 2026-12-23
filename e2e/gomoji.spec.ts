@@ -75,7 +75,7 @@ test.describe("the word puzzle", () => {
   test.describe("on a phone, where the letter keys show under the grid", () => {
     test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
     test("the clock starts at the first letter tapped, not at the first guess sent", async ({ page }) => {
-      // John, on an iPhone mid-word: "clock doesn't start on iPhone with keyboard use."
+      // The owner, on an iPhone mid-word: "clock doesn't start on iPhone with keyboard use."
       await page.goto(`${AT}/play?size=5&level=${LEVEL}&seed=${freshPuzzleSeed()}`);
       await ready(page, "puzzle-play");
       await expect(page.getByTestId("puzzle-pause")).toBeDisabled();
@@ -110,7 +110,7 @@ test.describe("the word puzzle", () => {
       await page.keyboard.type(puzzle.solution);
       await page.keyboard.press("Enter");
       await expect(page.getByTestId("puzzle-done")).toContainText("Solved");
-    // The game over, its board stays with its keyboard, and the scrubber replays it guess by guess (John: "the ability
+    // The game over, its board stays with its keyboard, and the scrubber replays it guess by guess (the owner: "the ability
     // to see the keyboard even after the game… replay the words chosen, with the keyboard visible").
     const replay = page.getByTestId("word-replay");
     await expect(replay).toHaveAttribute("data-last", "2");
@@ -167,7 +167,7 @@ test.describe("the word puzzle", () => {
   });
 
   /*
-   * John, 2026-09-26, on a solved PRIOR: "A Keyboard where a Letter was used
+   * The owner, 2026-09-26, on a solved PRIOR: "A Keyboard where a Letter was used
    * twice should show the (2) count superscript badge on the Letter R." Only
    * what the marks on the board prove: a guess whose two copies of a letter
    * are both green or yellow, and then the word itself.
@@ -263,7 +263,7 @@ test.describe("the word puzzle", () => {
   });
 
   test("a letter already found green is green again as it is typed in that place, and nowhere else", async ({ page }) => {
-    // John, 2026-09-26: "if a letter is known green, placing that letter in the same column should start off green".
+    // The owner, 2026-09-26: "if a letter is known green, placing that letter in the same column should start off green".
     const seed = freshPuzzleSeed();
     await page.goto(`${AT}/play?size=5&level=${LEVEL}&seed=${seed}`);
     await ready(page, "puzzle-play");
@@ -321,7 +321,7 @@ test.describe("the word puzzle", () => {
   });
 
   test("easy eight guesses, medium seven, hard six, at every length, on a board eight rows tall", async ({ page }) => {
-    // John, 2026-09-28: "make sure that the easiest ones to the hardest go from most rows to the least" — and the same at every length.
+    // The owner, 2026-09-28: "make sure that the easiest ones to the hardest go from most rows to the least" — and the same at every length.
     for (const size of [4, 5, 6]) {
       for (const [level, guesses] of [["easy", 8], ["medium", 7], ["hard", 6]] as const) {
         expect(guessesFor(KIND, size, level, 0)).toBe(guesses);
@@ -337,7 +337,7 @@ test.describe("the word puzzle", () => {
   });
 
   /*
-   * JOHN'S MUSTY, 2026-09-26: a five-letter word at medium, found on the
+   * THE OWNER'S MUSTY, 2026-09-26: a five-letter word at medium, found on the
    * seventh guess — the one medium gives beyond hard — answered "Not a grid of
    * that size." and was never kept. The solved route capped an answer at six
    * guesses of five letters. Played the way he played it, by typing.
@@ -497,14 +497,14 @@ test.describe("the word puzzle", () => {
       await page.keyboard.press("Enter");
     }
     await expect(page.getByTestId("word-out")).toBeVisible();
-    // The answer is the biggest thing in that part of the screen (John, 2026-11-02: "it should be obvious what the word was"):
+    // The answer is the biggest thing in that part of the screen (the owner, 2026-11-02: "it should be obvious what the word was"):
     // a card of tiles, a letter each, written in capitals, with a fingertip's height at least and the card in view.
     await expect(page.getByTestId("word-was")).toHaveText(puzzle.solution, { ignoreCase: true });
     const card = page.getByTestId("word-out-card");
     await expect(card).toBeInViewport();
     expect((await page.getByTestId("word-was-word").locator("span").first().boundingBox())!.height).toBeGreaterThanOrEqual(44);
     expect(await page.getByTestId("word-was-word").locator("span").first().evaluate((tile) => parseFloat(getComputedStyle(tile).fontSize))).toBeGreaterThanOrEqual(24);
-    // The line says how many guesses there were (John, 2026-09-26: "Text is missing numbers").
+    // The line says how many guesses there were (the owner, 2026-09-26: "Text is missing numbers").
     await expect(card).toContainText(/Out of \d+ guesses/);
     await expect(card).toContainText("The word was");
     // A word not found still scores the letters it found, and says where it is kept.

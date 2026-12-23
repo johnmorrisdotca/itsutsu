@@ -456,7 +456,7 @@ test.describe("Kumimoji", () => {
   });
 
   /*
-   * THE TABLE IS A BOARD TO ITS EDGES, AND THE PAD MOVES IT. John, 2026-09-26:
+   * THE TABLE IS A BOARD TO ITS EDGES, AND THE PAD MOVES IT. The owner, 2026-09-26:
    * the table was "a Gomoku board of dots" on a pale ground that showed when
    * it was panned or zoomed out; he wants the Reversi board by default, Gomoku
    * as a choice, the board filling the view at any pan or zoom, and buttons to
@@ -527,7 +527,7 @@ test.describe("Kumimoji", () => {
   });
 
   /*
-   * TURN THE TABLE, EVERY TILE UPRIGHT. John, 2026-09-28: "if you rotate the
+   * TURN THE TABLE, EVERY TILE UPRIGHT. The owner, 2026-09-28: "if you rotate the
    * board like flip it 180° for example then all the tiles will flip 180° to
    * right themselves directly just so that they're not backwards for you or
    * upside down." Driven by the press and the finger, measured on the screen.

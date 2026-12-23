@@ -14,7 +14,7 @@ const say = speaker("en");
 /**
  * The line above a board describes that board.
  *
- * John opened a game of Halma against Meijin and read "Halma ハルマ · 9×9
+ * The owner opened a game of Halma against Meijin and read "Halma ハルマ · 9×9
  * Mini" over a board sixteen columns wide. Both halves were doing what they
  * were told: the engine snaps a size the variant does not offer as it builds
  * the state, so the board was right, and the label was reading the number in
@@ -29,7 +29,7 @@ const plain = { obstacles: "none", opening: "free", handicap: NO_HANDICAP, headS
 
 describe("describeRules", () => {
   it("names the board a game is actually played on, not the number in the row", () => {
-    // The case John found: stored 9, drawn 16.
+    // The case the owner found: stored 9, drawn 16.
     const line = describeRules({ ...plain, variant: "halma", size: 9 }, say);
     expect(line, "the label repeated a size Halma does not have").toContain("16×16");
     expect(line).not.toContain("9×9");
@@ -50,7 +50,7 @@ describe("describeRules", () => {
     const line = describeRules({ ...plain, variant: "halma", size: 9 }, say);
     expect(line).toContain("Halma");
     // 16 is "Sixteen 十六路" in the size table; 9 is "Mini", which is what
-    // John saw and what made the two halves visibly disagree.
+    // the owner saw and what made the two halves visibly disagree.
     expect(line).toContain("Sixteen");
     expect(line).not.toContain("Mini");
   });

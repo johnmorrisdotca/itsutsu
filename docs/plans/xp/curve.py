@@ -13,7 +13,7 @@ RAMP = [50 * (n + 1) for n in range(9)]   # reach levels 2-10: 50, 100 ... 450. 
 STEP_AT_11 = 700                          # reach level 11: half as dear again as level 10. "Harder after 10."
 STEP_AT_21 = 1.25                         # reach level 21: a quarter dearer than level 20. "Harder after 20."
 SPREAD = 2.0                              # the compounding rate TRIPLES between level 12 and level 100
-TARGET = 999_999                          # xpForLevel(100). John: "you need 999,999 to get to the top level".
+TARGET = 999_999                          # xpForLevel(100). The owner: "you need 999,999 to get to the top level".
 
 # ── THE ONE SOLVED NUMBER: the starting rate, g0 ─────────────────────────────────
 def shape(g0):
@@ -64,7 +64,7 @@ while short > 0:
     if index >= 98: index = 10
 
 # Then LEVEL 100's OWN RUNG takes whatever is left below five, so the top is exactly
-# John's number. The rounding is this generator's convenience and his number is the
+# the owner's number. The rounding is this generator's convenience and his number is the
 # requirement; where they disagree, the last rung gives way. It is the one cost that
 # may not end in 0 or 5.
 TOP = 98                                  # XP_LEVEL_COST[98] is the price of reaching level 100

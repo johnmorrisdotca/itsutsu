@@ -5,7 +5,7 @@ import { MOVE_FORMATS, formatsFor, readMoves, siteOf } from "./readMoves";
 /**
  * The corpus is the point of this file.
  *
- * John: "be flexible for badly formatted moves." Every ugly case below is a
+ * The owner: "be flexible for badly formatted moves." Every ugly case below is a
  * shape a real list comes in — a forum post with move numbers, an email that
  * wrapped, a Japanese keyboard's full-width digits, a typist's letter O for a
  * zero, a result pasted along with the game. A reader that only handles the
@@ -127,7 +127,7 @@ describe("reading a pasted moves list", () => {
 });
 
 /*
- * ANOTHER SITE'S LIST, as John copied them on 2026-09-23 — an ItsYourTurn
+ * ANOTHER SITE'S LIST, as the owner copied them on 2026-09-23 — an ItsYourTurn
  * Go-Moku game on 13×13 and a GoldToken Go Moku game on 15×15.
  */
 describe("another site's move list", () => {

@@ -33,7 +33,7 @@ function faceUp(cards: readonly number[], showing: (at: number) => boolean): Pil
 
 /**
  * THE SOLITAIRE TABLE: a board like every board on the site (`BoardFrame`, in
- * the reader's own wood — John asked for "a regular desk… unless it can still
+ * the reader's own wood — the owner asked for "a regular desk… unless it can still
  * work on a board", and a board of wood is a desk), with the stock, the waste
  * and the four foundations along the top and the seven columns under them.
  *

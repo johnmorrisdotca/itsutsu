@@ -48,7 +48,7 @@ export function directoryActions(
       const name = shownName(entry.name);
       /*
        * A program is offered a game and the star, a kept record the star alone:
-       * every member can be kept as a buddy (John, 2026-10-01: "ALL members
+       * every member can be kept as a buddy (the owner, 2026-10-01: "ALL members
        * should be addable"), and only a person can be ignored.
        */
       if (!listable({ botTier: entry.botTier ?? null, unclaimableBecause: entry.unclaimableBecause })) {

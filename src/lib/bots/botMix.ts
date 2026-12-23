@@ -18,7 +18,7 @@ import type {
 /**
  * A mixed batch of computer games: who plays what, decided by a seed.
  *
- * John, on seeing that 28 of the 39 games had never once been played here:
+ * The owner, on seeing that 28 of the 39 games had never once been played here:
  * "we should get our general purpose bots to play all these games… it's OK to
  * play something a bot likes or was training for, but also some other bots
  * can play games they don't like. Just mix it up a bit. the undefeated bots

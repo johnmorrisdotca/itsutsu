@@ -116,7 +116,7 @@ test.describe("about", () => {
   /*
    * THE GRAPH, and the thing about it that is easy to get wrong.
    *
-   * John asked for graphs as well as paragraphs. Its first draft drew every
+   * The owner asked for graphs as well as paragraphs. Its first draft drew every
    * pairing in one list, so "Kyu over Razryad" appeared twice with nothing to
    * say which game each was — and its caption asserted the top two grades come
    * out level, which is true of the live move budget and is NOT what these

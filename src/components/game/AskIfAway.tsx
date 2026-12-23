@@ -9,7 +9,7 @@ import { useIdleWatch } from "./useIdleWatch";
  * site keeps. The same watch, timings and dialogue as the practice board
  * (`GameView`), which pauses its own clock on it and so calls the watch itself.
  *
- * John, 2026-09-24: "don't we have the ARE YOU THERE Modal that we have in
+ * The owner, 2026-09-24: "don't we have the ARE YOU THERE Modal that we have in
  * other games? All games should have that... why do we have games that don't
  * have it????" `idleWatch.coverage.test.ts` lists every surface a person plays
  * on and fails the build when one does not ask.

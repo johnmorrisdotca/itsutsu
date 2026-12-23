@@ -5,7 +5,7 @@ import { prisma } from "@/lib/prisma";
 /**
  * WHAT A MEMBER EARNED FROM EACH GAME ON A PAGE, IN ONE READ.
  *
- * John, 2026-09-25: "For all completed games, should we show the XP earned…
+ * The owner, 2026-09-25: "For all completed games, should we show the XP earned…
  * Then these tables will be much more interesting." Every award a finished game
  * pays is kept with the game's id as its subject (`xpGame.ts`: a finish, a win,
  * a long game, an upset…), so a page of games is one grouped sum over the

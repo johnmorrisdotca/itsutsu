@@ -9,7 +9,7 @@ import type { Tab } from "@/lib/ui/tabs";
  * thirty-four screens, so most of what this page says was written for readers
  * who would never reach it.
  *
- * John's standing rule is tabs rather than a long page for anything with
+ * The owner's standing rule is tabs rather than a long page for anything with
  * several sections, and Admin, /me and /players already follow it. This is the
  * page that most needed it and had it least.
  *
@@ -44,7 +44,7 @@ export type AboutChapter = (typeof ABOUT_CHAPTERS)[keyof typeof ABOUT_CHAPTERS];
  * The first is the bare address, so a link to /about is still a link to the
  * page's opening rather than to a query string.
  *
- * ONE WORD A TAB. John, 2026-09-26: "About page Tabs are too long and
+ * ONE WORD A TAB. The owner, 2026-09-26: "About page Tabs are too long and
  * scroll." With the chapters' full names the strip ran past the page's width
  * and scrolled sideways on a desktop. A tab is the way to a chapter, not its
  * title: each section's heading inside the page keeps its full name.

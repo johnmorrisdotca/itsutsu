@@ -91,7 +91,7 @@ test.describe("the token for a seat that is not yours", () => {
  * their seats read as free until the first stone landed.
  *
  * What that printed: a QR code for the computer's own chair, which is the bug
- * John reported with a screenshot; and, in a challenge, the other person's seat
+ * the owner reported with a screenshot; and, in a challenge, the other person's seat
  * key on the challenger's own board — the whole credential for resigning as
  * them, which is the harm this file was written about.
  *

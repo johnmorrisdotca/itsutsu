@@ -8,7 +8,7 @@ import { RATING_REFUSALS, type RatingRefusal } from "./rateable.constants";
  *
  * A game with a handicap on either colour was rated like any other, so both
  * players' ratings moved over a game one of them had agreed to play on harder
- * rules. John, asked whether it should: "Fine don't".
+ * rules. The owner, asked whether it should: "Fine don't".
  *
  * Asked of `hasHandicap` — the engine's own "is any handicap in force" — and
  * never of `handicap.stone` directly. A head-start handicap joins that function

@@ -3,7 +3,7 @@ import type { PuzzleSpec } from "../puzzles.types";
 
 /*
  * HACHINOSU'S SHARE OF THE PUZZLES' TABLES. One card: a language is a setting of a game, never a game of its own
- * (John, 2026-09-28), so English, French and German are the set-up's tiles and the puzzle's size. The name and the
+ * (the owner, 2026-09-28), so English, French and German are the set-up's tiles and the puzzle's size. The name and the
  * look are the site's own, and the words are Kotoba's real dictionaries (`@johnmorrisdotca/kotoba`).
  */
 

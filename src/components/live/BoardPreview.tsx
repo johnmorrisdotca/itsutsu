@@ -21,7 +21,7 @@ export type PreviewRules = { variant: string; size: number; obstacles: string };
  * The board this game would be played on, drawn before anybody agrees to play it.
  *
  * ItsYourTurn has shown a sample board on its new-game screen since 1998, and
- * John, looking at it: "they show the board before creating the game.. we do
+ * the owner, looking at it: "they show the board before creating the game.. we do
  * not". The set-up screen already names the game and draws its small mark, and
  * neither tells you what you are about to sit down at — and on this site that
  * is a bigger gap than on most, because forty-four games share one engine and
@@ -129,7 +129,7 @@ export function BoardPreview({
       {/*
         SMALLER ON A PHONE. At 22rem the preview is most of a 390-pixel screen
         on its own, and this page has a board, an opponent, the rules, a
-        handicap and a press to fit above the fold. John, 2026-09-21: "ideally,
+        handicap and a press to fit above the fold. The owner, 2026-09-21: "ideally,
         one viewport/screen should be all the info, when collapsed." It is
         still the real board, drawn from the real settings — just at a size
         that leaves room for the rest of the screen it is on.

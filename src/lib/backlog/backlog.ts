@@ -300,7 +300,7 @@ const BY_MOVED = (a: BacklogItem, b: BacklogItem) => b.movedAt.localeCompare(a.m
  */
 /**
  * Worth doing, and doable: down by how much it matters, then up by how much
- * work it is. The question John is actually asking the board — what could I
+ * work it is. The question the owner is actually asking the board — what could I
  * pick up now — is the top of this list.
  *
  * An ungraded row sorts last on both counts rather than in the middle. It has

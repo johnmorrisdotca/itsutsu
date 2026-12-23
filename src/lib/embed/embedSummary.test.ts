@@ -8,7 +8,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
  * For an ordinary game that is right — a player occupies exactly one seat —
  * but a game played against yourself has the same name on both seats, so that
  * one row satisfied both counts and was added in twice. On production this
- * read "played 15, won 11" for John Morris while every other page on the
+ * read "played 15, won 11" for the owner while every other page on the
  * site — all of which count by the games table directly, one row per game —
  * said 14 and 10.
  *

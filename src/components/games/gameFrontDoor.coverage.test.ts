@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 /**
  * A game's page is the front door, and this is what keeps it one.
  *
- * John, standing on the old /rules/connect-six, listed what a game's page owes
+ * The owner, standing on the old /rules/connect-six, listed what a game's page owes
  * a reader: the rules, who is best at it, the standings, his own record at it,
  * a way to challenge the people who played it, the games already played, and
  * a way to start one. "That should all be done through the Game page."
@@ -69,7 +69,7 @@ describe("a game's own page answers what was asked of it", () => {
      *
      * THE OFFER MOVED WITH THE TABLE, which is the part worth pinning. The
      * panel on a game's page is a SIDE-VIEW now — rank, player, rating, in a
-     * column 288px wide — because John said so in as many words: "it should be
+     * column 288px wide — because the owner said so in as many words: "it should be
      * a side-view so not the real view you see in a full page obviously... less
      * columns". A column of actions does not belong in that, so it lives on the
      * whole ladder, which the side-view links to.
@@ -115,7 +115,7 @@ describe("the ladder does not break the build it sits in", () => {
   it("shows nothing about people to a reader with no invite", () => {
     /*
      * A GAME'S PAGE IS OPEN WITHOUT AN INVITE, and that is exactly why this
-     * check matters more than it did. John's rule is that reading is open and
+     * check matters more than it did. The owner's rule is that reading is open and
      * playing is gated, so /games/<slug> is now reachable by anybody — while
      * a ladder is members' names, their ratings and their records, which is
      * the site's data rather than its documentation.
@@ -128,12 +128,12 @@ describe("the ladder does not break the build it sits in", () => {
      * IT ASKS FOR THE SESSION, NOT THE ADDRESS, and this check used to pin the
      * opposite — it required the literal line `if (mine === null) return null;`
      * where `mine` came from `currentEmail()`. That is null for a browser
-     * holding an INVITE, which is how everybody John invites gets in, so the
+     * holding an INVITE, which is how everybody the owner invites gets in, so the
      * panel was hidden from members while the test called it privacy. A test
      * that pins an implementation pins its bugs too; this one states the rule.
      *
      * What a stranger gets instead of the table is a sentence and the door.
-     * An empty table would be the dishonest version of John's empty-table rule:
+     * An empty table would be the dishonest version of the owner's empty-table rule:
      * it would say nobody has played this game, when people have.
      */
     const source = read(LADDER);

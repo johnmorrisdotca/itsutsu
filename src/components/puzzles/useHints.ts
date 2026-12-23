@@ -3,7 +3,7 @@
 import { useCallback, useState } from "react";
 
 /**
- * HINT, AND SHOW'S MARKS. John, 2026-09-25: "Keeping simple, should be CHECK
+ * HINT, AND SHOW'S MARKS. The owner, 2026-09-25: "Keeping simple, should be CHECK
  * and SHOW… so LHS Check, Show, RHS Hint."
  *
  * Check says how many cells are wrong and never which; Show marks which (what

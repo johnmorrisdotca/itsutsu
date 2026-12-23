@@ -75,13 +75,13 @@ describe("settingsAsPlayed — the position wins over the request", () => {
 });
 
 /**
- * JOHN'S UNWINNABLE BOARD, AND THE HALF OF IT THE FIRST FIX DID NOT REACH.
+ * THE OWNER'S UNWINNABLE BOARD, AND THE HALF OF IT THE FIRST FIX DID NOT REACH.
  *
  * A rematch sends its game's id and nothing else on purpose, so the request's
  * `variant` falls back to the schema's default of freestyle — whose spec says
  * null for the line length, because the length is a thing two players agree.
  * Read from the request, that is nothing at all, and the length fell through to
- * five: three in a row on a three-by-three board, needing five to win. John
+ * five: three in a row on a three-by-three board, needing five to win. The owner
  * found it playing his daughter — he put his winning move down and nothing
  * happened, because on that board nothing ever could.
  */

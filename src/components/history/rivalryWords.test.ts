@@ -32,7 +32,7 @@ const tally = (streak: RivalryTallyShown["streak"]): RivalryTallyShown => ({
 });
 
 describe("the line, to one of the two", () => {
-  it("says John's own examples in his words", () => {
+  it("says the owner's own examples in his words", () => {
     expect(lineWords(en, asJohn, { kind: "neverGame", variant: "ninuki" })).toBe(
       `You and Dan have never played ${RULE_VARIANT_DISPLAY.ninuki.label} before`,
     );

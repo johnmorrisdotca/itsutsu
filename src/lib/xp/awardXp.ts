@@ -124,11 +124,11 @@ async function payAwards({
   if (member === null) return refused(awards, XP_SKIP_REASONS.noSuchMember, 0);
 
   /* ── THE COMPUTER PLAYERS CLIMB LIKE ANYONE, FROM THEIR GAMES ───────────
-     This used to refuse a member with a `botTier` outright. John, looking at
+     This used to refuse a member with a `botTier` outright. The owner, looking at
      the live site: "i still don't see Levels for all equally and bots don't
      have XP". So a program is paid under the same rules as a person, from the
      same game-end writes — and held back from exactly the awards that are for
-     acts a program never performs, which John put the other way round:
+     acts a program never performs, which the owner put the other way round:
      "people will have to earn XP through other means which the Robots don't
      do." That list is XP_PEOPLE_ONLY, stated in the catalogue; a people-only
      award asked for a program is refused here with its reason, so nothing can

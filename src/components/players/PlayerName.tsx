@@ -32,12 +32,12 @@ import { CountryMark } from "./CountryMark";
  *    leaving it alone — the same line playerKey and memberIdForName already
  *    draw, where a name nobody holds an account under stays open.
  *
- * What it PRINTS is the first name; where it GOES is unchanged. John's
+ * What it PRINTS is the first name; where it GOES is unchanged. The owner's
  * daughter is twelve and her full name was on every list on the site. The
  * address still carries the whole name, and that is a separate decision he has
  * flagged and not yet made — see `shownName`.
  *
- * AND WHAT THEY ARE, BESIDE IT, THE SAME ON EVERY PAGE. John, 2026-09-25, at
+ * AND WHAT THEY ARE, BESIDE IT, THE SAME ON EVERY PAGE. The owner, 2026-09-25, at
  * an XP board naming programs with no mark while the players page marked them:
  * "if it's a bot, it NEEDS the bot tag after the name… All names should be
  * code reuse… the name shows the name, flag, role, etc… we can't be
@@ -101,7 +101,7 @@ export function PlayerName({
   kind?: MemberKind;
   /**
    * THE MARKS EVERY LIST DRAWS AFTER A NAME: flag, kind badge and level, read
-   * for the whole page at once (`nameTagsOf`). John, 2026-09-26: "Buddies has
+   * for the whole page at once (`nameTagsOf`). The owner, 2026-09-26: "Buddies has
    * totally different name formatting… Ladder also is weird since it doesn't
    * have Flag." A table that says the level in a column of its own passes the
    * tag `withoutLevel`. `nameMarks.coverage.test.ts` holds every list to it.

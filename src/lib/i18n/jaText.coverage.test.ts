@@ -33,7 +33,7 @@ import { IMPORTED_VOLUME_COPY_JA, XP_AWARD_COPY_JA } from "../xp/xpAwardCopy.ja.
  *
  * Each sentence of Japanese is authored beside what it literally says in
  * English (`back`), who read it (`review`) and what a person still has to
- * decide (`ask`), so John can see what he publishes without reading it. Those
+ * decide (`ask`), so the owner can see what he publishes without reading it. Those
  * strings used to travel with the sentences: `LocaleProvider` imported the whole
  * dictionary and every client component that drew a game's rules reached the
  * sibling tables, so every browser downloaded the Japanese, and the review notes

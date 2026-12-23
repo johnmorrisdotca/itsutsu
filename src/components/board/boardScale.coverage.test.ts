@@ -8,7 +8,7 @@ import { PUZZLE_CAGE_SUM, PUZZLE_MARK_RIGHT, PUZZLE_TOWER_CLUE, puzzleCellText }
 /**
  * EVERY BOARD A PERSON PLAYS ON OFFERS REGULAR, LARGE AND FULL.
  *
- * John, 2026-09-28: "Desktop sizing must be offered for ALL games (unless
+ * The owner, 2026-09-28: "Desktop sizing must be offered for ALL games (unless
  * there's an issue)." A size chooser added to one page and not the next is the
  * shape this site has met with every column and every link, so the rule is
  * held here, from the source, the way the dead-end and XP gates hold theirs:
@@ -149,7 +149,7 @@ describe("every board a person plays on offers Regular, Large and Full", () => {
 /**
  * EVERY BOARD A PERSON PLAYS ON OFFERS JUST THE BOARD, BESIDE ITS SIZE.
  *
- * John, 2026-09-28: "we also have the standing rule that all games should
+ * The owner, 2026-09-28: "we also have the standing rule that all games should
  * offer the standalone modal option/mode where it's in a modal with just bare
  * minimum stuff (like scrubber) and a few buttons." The switch is `BareBoard`,
  * drawn by the play itself beside the size chooser (`BoardScale`) on a page

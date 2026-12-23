@@ -15,7 +15,7 @@ import { PUZZLE_DISPLAY } from "../src/lib/puzzles/puzzles.constants";
 import { freshPuzzleSeed, playSequence, ready } from "./support";
 
 /**
- * THE WIN, OVER THE BOARD IT WAS WON ON. John, 2026-09-29, at a won Solitaire
+ * THE WIN, OVER THE BOARD IT WAS WON ON. The owner, 2026-09-29, at a won Solitaire
  * whose only sign of the win was a panel beside the board: "If you win the
  * game, there should be a Modal like we see in Pause or whatever, that
  * indicates you win." Then, at a solved Tsunagi: "we should 'flash' the

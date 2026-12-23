@@ -2,7 +2,7 @@
  * QUIET WHILE PLAYING: A GAME BEING PLAYED SAYS SO, AND THE SITE AROUND IT
  * STEPS BACK.
  *
- * John, 2026-09-30, at a phone whose board started halfway down the screen
+ * The owner, 2026-09-30, at a phone whose board started halfway down the screen
  * under the logo, the sections, New game and his figures: "we need to make a
  * decision where there are minimal distractions [while playing] a game. So a
  * lot of the header stuff should not be shown. For all games." So while a
@@ -12,8 +12,8 @@
  *   way out of the account — with My games and its your-turn count between
  *   them, on one row. My games stays because every game left half way waits
  *   there ("Anything a person plays is kept … and waits in My games",
- *   AGENTS.md), and it is how John leaves one: the specs that keep a game
- *   left half way leave it that way "as John did";
+ *   AGENTS.md), and it is how the owner leaves one: the specs that keep a game
+ *   left half way leave it that way "as the owner did";
  * - the trail over the game (`GameTrailNav`), the way back to the game and its
  *   set-up;
  * - Report a problem, in the footer, since play is where a problem is met;

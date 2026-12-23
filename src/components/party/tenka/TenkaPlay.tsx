@@ -49,7 +49,7 @@ const turnKey = (game: TenkaGame) => `${game.round}:${game.toPlay}`;
  * A GAME OF TENKA BEING PLAYED: the map with the turn over it, the phase bar
  * and the dice under it, and under those the hand and the table.
  *
- * A WIDE BOARD (`data-scale-wide`). John, 2026-09-29, at Tenka on a desk:
+ * A WIDE BOARD (`data-scale-wide`). The owner, 2026-09-29, at Tenka on a desk:
  * "some games on desktop should have full width/height option. where once
  * play starts the map/board can be wider/bigger." A map of the world is twice
  * as wide as it is tall, so a column beside it takes the width the map needs

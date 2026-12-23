@@ -31,7 +31,7 @@ import type { PuzzleKind } from "@/lib/puzzles/puzzles.types";
  * board it is about.
  *
  * `pictures` is the screen whose entire job is choosing — /games/new, where
- * John's word for the dropdown was UGLY and the games have forty board
+ * the owner's word for the dropdown was UGLY and the games have forty board
  * photographs between them that were going unused.
  */
 export const RULES_CHOOSERS = { select: "select", pictures: "pictures" } as const;
@@ -145,7 +145,7 @@ export function RulesForm({
    * after the board, then these rules, then a handicap.
    *
    * They used to fold behind one grey line, "The rest of the rules", to keep the
-   * Start button above an iPad's fold. John, on Halma: "Why can't I choose
+   * Start button above an iPad's fold. The owner, on Halma: "Why can't I choose
    * someone in this Halma page? … where are the options to change other
    * settings?" — and, having found them, "so very hard to see...". A button a
    * reader can reach is worth nothing if the choices above it cannot be seen, so
@@ -169,10 +169,10 @@ export function RulesForm({
    * thing that decides whether these groups are folded at all.
    *
    * WHY THE HANDICAP GROUP FOLDS NOW, HAVING DELIBERATELY NOT FOLDED BEFORE.
-   * It used to be open always, because John could not find it when everything
+   * It used to be open always, because the owner could not find it when everything
    * sat behind one grey line, and the note here said a fold over a fold would
    * hide it again. That reasoning was about a fold whose closed row said
-   * NOTHING. John, 2026-09-21, on the screen as a whole: "ideally, one
+   * NOTHING. The owner, 2026-09-21, on the screen as a whole: "ideally, one
    * viewport/screen should be all the info, when collapsed. i dont like the
    * user scrolling to the bottom a lot to have to click next or play." A row
    * reading "No head start · No handicap · CHANGE" is the group in plain
@@ -434,13 +434,13 @@ export function RulesForm({
         </>
       ) : (
         /*
-         * THE RULES AND THE HANDICAP, ONE ROW OF TWO. John, 2026-09-22: "Same
+         * THE RULES AND THE HANDICAP, ONE ROW OF TWO. The owner, 2026-09-22: "Same
          * with Rules and Handicap - can probably be 1 row with 2 columns." Each
          * is a folded answer — "Free opening · No clock · Rated", "No head
          * start, no handicap" — and at a desk each was a band of the whole
          * panel holding one line. Side by side from a tablet up, each keeping
          * its column when opened, with its choices on a line under both: see
-         * `answerRow.ts`. John: "Should keep that column!!!"
+         * `answerRow.ts`. The owner: "Should keep that column!!!"
          *
          * One rule above the pair rather than one above each, since they are
          * one row now; open as headings (`folded` undefined) they stack as

@@ -162,9 +162,9 @@ describe("every event type in the catalogue", () => {
 });
 
 describe("who may earn", () => {
-  it("pays a computer player a game award like anyone — John: bots have XP", async () => {
+  it("pays a computer player a game award like anyone — the owner: bots have XP", async () => {
     // This used to refuse a program outright, "so Meijin never tops the
-    // leaderboard". John, on the live site: "i still don't see Levels for all
+    // leaderboard". The owner, on the live site: "i still don't see Levels for all
     // equally and bots don't have XP". A program earns from its games.
     member("meijin", { botTier: "meijin" });
     const result = await awardXp({ memberId: "meijin", awards: [{ type: XP_EVENTS.gameWon, subject: "g1" }] });
@@ -547,7 +547,7 @@ describe("it never fails the thing that earned it", () => {
 
 describe("nothing can take XP away", () => {
   /*
-   * John: "You can never lose XP of course." A rule of the system now, and gated
+   * The owner: "You can never lose XP of course." A rule of the system now, and gated
    * rather than merely true. Two halves: no price in the catalogue is below one
    * (`xp.coverage.test.ts`), and the one write to `Member.xp` is an increment of
    * what was just paid. Either could be broken by an innocent edit — a penalty

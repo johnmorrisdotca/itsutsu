@@ -39,7 +39,7 @@ describe("remembering how somebody likes the players page narrowed", () => {
 
   it("opens with the kind of player last chosen, and never with a switch left on", () => {
     /*
-     * JOHN'S PAGE AT 0.187.3. "Settled ratings" and "Seen lately" had been
+     * THE OWNER'S PAGE AT 0.187.3. "Settled ratings" and "Seen lately" had been
      * pressed on some earlier visit, were kept on his account, and a bare
      * /players opened with both on: "0 of 11 listed" over empty headings, and
      * "no player standings". Either switch alone can empty the list on a site
@@ -49,7 +49,7 @@ describe("remembering how somebody likes the players page narrowed", () => {
   });
 
   it("does not reopen a switch an account kept before switches stopped being kept", () => {
-    // John's column as it stands on production, written by 0.187.3 and earlier.
+    // The owner's column as it stands on production, written by 0.187.3 and earlier.
     const stored = { playersWho: DIRECTORY_WHO.everyone, playersSettled: true, playersActive: true };
     expect(filterFor({}, preferencesFrom(stored))).toEqual(NO_FILTER);
   });

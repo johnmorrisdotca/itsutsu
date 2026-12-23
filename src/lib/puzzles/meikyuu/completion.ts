@@ -2,7 +2,7 @@ import { meikyuuLevelCount } from "./levelCounts";
 import { MEIKYUU_SOLID_STEPS, meikyuuSolidSize, type MeikyuuSolidKind } from "./sizes";
 
 /**
- * HOW FAR A PLAYER HAS COME THROUGH A SIZE, which is what Meikyuu offers in place of locks. John, 2026-10-02: "are any
+ * HOW FAR A PLAYER HAS COME THROUGH A SIZE, which is what Meikyuu offers in place of locks. The owner, 2026-10-02: "are any
  * levels locked? I like the small levels being all playable I think but encouraging people to finish them all." So every
  * level of every size is open, and what encourages finishing is seeing how many are done: "12 of 256 solved" for each
  * size, and a mark and a line of cheer when a size is whole.

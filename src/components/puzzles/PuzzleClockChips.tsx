@@ -10,7 +10,7 @@ import type { PuzzleClock, PuzzleKind } from "@/lib/puzzles/puzzles.types";
 /**
  * THE COUNTDOWN, chosen on a puzzle's set-up (`puzzleClock.ts`): no clock, or
  * a Tortoise, Fox or Rabbit counting down from five minutes, three or one.
- * John, 2026-09-26: "as an option it's good because then it can be used on ANY
+ * The owner, 2026-09-26: "as an option it's good because then it can be used on ANY
  * of the games we create."
  *
  * The same row on every puzzle, four chips and a line under them of one height,

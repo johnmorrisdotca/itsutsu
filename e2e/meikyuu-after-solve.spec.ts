@@ -6,7 +6,7 @@ import { memberContext, removeMember } from "./members";
 import { ready } from "./support";
 
 /**
- * A SOLVED BIG MAZE IS STILL A MAP. John, 2026-10-06, on an iPhone, Huge level 1 (the cross, 4,736 cells), solved in 7:20: "After
+ * A SOLVED BIG MAZE IS STILL A MAP. The owner, 2026-10-06, on an iPhone, Huge level 1 (the cross, 4,736 cells), solved in 7:20: "After
  * finishing a game, we only see the zoomed up map and not the full map at all. We are stuck with the view I've screenshotted. Can't
  * move the map or zoom etc. the full screen also doesn't show it. This is a bug. Full screen should be more useful."
  *

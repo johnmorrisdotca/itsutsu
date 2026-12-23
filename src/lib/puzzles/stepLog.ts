@@ -2,7 +2,7 @@ import { PUZZLE_LOGGED_CODE_LONGEST } from "./puzzles.constants";
 
 /**
  * THE STEPS OF A KEPT PUZZLE, written down so the scrubber has them when the
- * puzzle is picked up again. John, 2026-09-25: "the Black and White scrollbar
+ * puzzle is picked up again. The owner, 2026-09-25: "the Black and White scrollbar
  * didn't work at all even though there were moves made" — a kept run carried
  * only the grid as it was left, so a puzzle continued from My games opened
  * with one step and nothing to scrub.

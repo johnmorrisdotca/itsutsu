@@ -5,7 +5,7 @@ import { readyHere } from "./support";
 import { namesPlayedUnder, removeGame } from "./tidy";
 
 /**
- * A GAME'S REVIEW, OPENED ON ITS OWN, IS THE MINIMUM. John, 2026-09-26, with
+ * A GAME'S REVIEW, OPENED ON ITS OWN, IS THE MINIMUM. The owner, 2026-09-26, with
  * an iPhone screenshot of a tic-tac-toe game's review: "The full screen view
  * should not have so much stuff on it. We don't need the move list below, just
  * the scrubber is OK. Remember, it's a minimum view. It should also be

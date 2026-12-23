@@ -14,7 +14,7 @@ import { countScope } from "./support";
 /**
  * EVERYWHERE 通算 OR ITSUTSU ONLY 五 — ON THE XP BOARD AND ON A RUNG.
  *
- * John, 2026-09-14: people imported from other sites "should get that XP! but of
+ * The owner, 2026-09-14: people imported from other sites "should get that XP! but of
  * course, we will show filters, that show worldwide XP with a justification that
  * they have put in their time or mileage on other sites) and the Itsutsu only XP
  * as well".
@@ -22,7 +22,7 @@ import { countScope } from "./support";
  * IT BRINGS ITS OWN WORLD. A kept record whose whole total is credit imported
  * from another site, a person with the same kind of total earned here, and a
  * program — levels 97, 96 and 95, above anything a development database or CI
- * holds, so ranks are asserted as 1, 2 and 3 and not "somewhere". Never John's
+ * holds, so ranks are asserted as 1, 2 and 3 and not "somewhere". Never the owner's
  * row, never the operator's, and never Chibi's: every row asserted about is one
  * this file made.
  *

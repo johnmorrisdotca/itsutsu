@@ -28,7 +28,7 @@ import type { GameState } from "@/lib/gomoku/gomoku.types";
  * That hole used to be filled by the server — the read of a player's games
  * played the move on a paid function. It cost little and it cost SOMETHING, on
  * the one page a member opens daily, and the machine that ought to be doing the
- * work is the one reading the page. John: "why can't we do a check in the
+ * work is the one reading the page. The owner: "why can't we do a check in the
  * browser — if there was no move when the user comes back, to do the move
  * again?" So this is that check. The list has already worked out which games
  * are waiting (`unansweredBotTurns`, past its grace); this browser reads each

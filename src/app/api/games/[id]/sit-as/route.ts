@@ -20,7 +20,7 @@ const SEAT_COOKIE_DAYS = 30;
 /**
  * Taking a seat as somebody else, on a device somebody else is signed in on.
  *
- * THE KITCHEN TABLE. John is signed in on the iPad; his daughter taps her four
+ * THE KITCHEN TABLE. The owner is signed in on the iPad; his daughter taps her four
  * words and takes the other seat AS HERSELF, so the game is rated, is in her
  * record, and moves her standing. Two accounts, one tablet, and a game that
  * counts for both — which is the whole feature, and is what hot seat
@@ -31,7 +31,7 @@ const SEAT_COOKIE_DAYS = 30;
  * look up. Who you are is not a secret and costs nothing to say; the words are
  * what prove it.
  *
- * AND "WHO" IS AN ID, TAPPED OFF A LIST, NEVER A TYPED NAME. John: "let them find
+ * AND "WHO" IS AN ID, TAPPED OFF A LIST, NEVER A TYPED NAME. The owner: "let them find
  * their name. Once they find their name, the four words will match up with them.
  * And everyone doesn't have to type anything when finding their name." A tap
  * carries the member's own id, so this route never has to work out which account

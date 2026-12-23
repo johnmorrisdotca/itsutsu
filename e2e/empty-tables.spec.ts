@@ -9,7 +9,7 @@ import { PLAYER_STATE } from "./support";
  * the same mistake twice: a page deciding, on its own, that a reader should be
  * shown nothing.
  *
- * John, on the panels that hid themselves: "empty tables are fine! show the
+ * The owner, on the panels that hid themselves: "empty tables are fine! show the
  * table. Show nothing has been played yet... and that's a change to have a
  * link saying - be the first to play!" Thirty-nine of the games here have
  * barely been played, and a panel that vanishes turns each of them into a
@@ -32,7 +32,7 @@ test.describe("a game nobody has played yet", () => {
     // And it says what no rows means, rather than leaving a reader to guess.
     await expect(page.getByTestId("ladder-side-view-empty")).toContainText("Nobody holds a standing");
 
-    // The invitation, which is the change John asked for by name.
+    // The invitation, which is the change the owner asked for by name.
     const beFirst = page.getByTestId("ladder-be-first");
     await expect(beFirst).toBeVisible();
     await expect(beFirst).toHaveAttribute("href", "/games/misere-five/play");
@@ -80,7 +80,7 @@ test.describe("a reader who joined with an invite code", () => {
   // The regression this file was written around: an invite session has no
   // address, and /games read "no address" as "no session" and showed the
   // person who had just redeemed a code the page telling them to go and get
-  // one. Every person John invites arrives exactly this way.
+  // one. Every person the owner invites arrives exactly this way.
   test.use({ storageState: PLAYER_STATE });
 
   test("reaches the lobby rather than being told to go and get an invite", async ({ page }) => {

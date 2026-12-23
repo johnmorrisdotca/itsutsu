@@ -13,7 +13,7 @@ import { removeTables } from "./tables";
  * arrive by its own poll.
  *
  * Superghost's words are judged in the browser — the list is loaded there —
- * and the server takes that word for them (John, 2026-09-29); the spec plays
+ * and the server takes that word for them (the owner, 2026-09-29); the spec plays
  * a round to its end by a challenge and a concession, which needs no word.
  */
 

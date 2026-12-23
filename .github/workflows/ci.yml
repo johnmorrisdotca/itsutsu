@@ -18,7 +18,7 @@ on:
 # checks of each — thirty-one jobs against the account's cap of twenty running
 # at once. Half the deploy's shards sat queued for up to four and a half
 # minutes behind this workflow's copy, and push-to-live was 13.1 minutes with a
-# slowest shard of 6.5. John's goal is the fastest deploy there can be (AGENTS.md,
+# slowest shard of 6.5. The owner's goal is the fastest deploy there can be (AGENTS.md,
 # "Deploys Are Fast By Design"), and a second copy of the gate's own run bought
 # nothing the gate's run does not record.
 #

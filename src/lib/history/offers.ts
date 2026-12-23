@@ -1,7 +1,7 @@
 /**
  * A GAME PROPOSED TO A PERSON IS AN OFFER UNTIL THEY ACCEPT IT.
  *
- * John, about a game forked out of a position — "PLAY FROM MOVE 26" — where
+ * The owner, about a game forked out of a position — "PLAY FROM MOVE 26" — where
  * the other player is handed a board they never agreed to: "the opponent
  * should get the option to refuse the game… no penalties for refusing."
  *
@@ -206,7 +206,7 @@ export type OfferedSeats<T> = {
  * fork against a known person are one case there, and all three used to write
  * the other person's member id straight onto their seat. That is how somebody
  * came to be in a game they had never agreed to, on a board chosen by somebody
- * else, with their name on it if it was ever played out. John: "the opponent
+ * else, with their name on it if it was ever played out. The owner: "the opponent
  * should get the option to refuse the game… no penalties for refusing."
  *
  * So this LIFTS the other seat's member id off and puts it on the offer, and

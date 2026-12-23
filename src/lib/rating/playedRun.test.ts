@@ -23,7 +23,7 @@ import { extendStreak, streakFrom, type Streak, type StreakOutcome } from "./str
  *   - MEMBER ID ONLY. A decided game between "Meijin" and "Hidemasa Tamenoki"
  *     carries both seats' ids null, played before those member rows existed. A
  *     name fallback reads 60 games where the count says 59.
- *   - A GAME AGAINST YOURSELF IS ONE GAME, from the black seat. John has
+ *   - A GAME AGAINST YOURSELF IS ONE GAME, from the black seat. The owner has
  *     played himself; a naive pass over the seats gives him a win and a loss
  *     out of one game.
  */
@@ -469,7 +469,7 @@ describe("the games the ladder counts, which are the only ones an upset is paid 
   const counted = { rated: true, hotSeat: false, handicap: NO_HANDICAP, headStart: NO_HEAD_START, blackName: "Hanako", whiteName: "Taro" };
 
   it("does not count a game with a handicap on either colour", () => {
-    // John, asked whether a handicap game should move both players' ratings: "Fine don't".
+    // The owner, asked whether a handicap game should move both players' ratings: "Fine don't".
     expect(countsOnLadder({ ...counted, handicap: { ...NO_HANDICAP, stone: STONES.black, doubleThree: true } })).toBe(
       false,
     );
@@ -563,7 +563,7 @@ describe("the XP a decided game asks for", () => {
   });
 
   it("asks once for a game against yourself, from the black seat", async () => {
-    // John has played himself. Two calls would pay him for a win and for a loss
+    // The owner has played himself. Two calls would pay him for a win and for a loss
     // out of one game, and move his total twice for one row.
     member("solo");
 

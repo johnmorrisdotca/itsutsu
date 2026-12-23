@@ -39,7 +39,7 @@ function titleOf(game: GameDetail, variant: RuleVariant, say: Speaker): MosaicTi
 
 /**
  * A FINISHED GAME AS ONE PICTURE, made in the reader's browser and theirs to
- * keep. John, 2026-09-23: "don't do them on the server if possible… async so
+ * keep. The owner, 2026-09-23: "don't do them on the server if possible… async so
  * that it doesn't block the user."
  *
  * Nothing here asks the site for anything. The positions are the replay's own

@@ -8,7 +8,7 @@ import { PAGE_TITLE, SECTION_HEADING, SECTION_TITLE } from "@/components/ui/ui.c
 /**
  * ONE PAGE SHAPE, ONE HEADING SCALE.
  *
- * John, 2026-09-24, with five pages side by side: "each page has a different
+ * The owner, 2026-09-24, with five pages side by side: "each page has a different
  * page... some pages are in a box, others are not. Some headers are different
  * sizes for pages next to each other. This is HIGHLY INCONSISTENT." Measured
  * that day the page title was four sizes and two faces, and it sat inside a
@@ -36,7 +36,7 @@ const ROOTS = ["src/components", "src/app"];
 /** Where an h1 is written by hand, and why that one is not a page title. */
 const HAND_WRITTEN_H1: Record<string, string> = {
   "src/components/layout/Headings.tsx": "PageTitle itself: the one place the h1 is drawn",
-  "src/app/page.tsx": "the home page's hero, which is a hero rather than a title — John's one exception",
+  "src/app/page.tsx": "the home page's hero, which is a hero rather than a title — the owner's one exception",
   "src/app/not-found.tsx": "the 404, said in the brand's own voice with no page frame around it",
   "src/components/auth/JoinForm.tsx": "the doorstep a stranger sees: a centred card, no masthead and no frame",
 };
