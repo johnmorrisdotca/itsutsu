@@ -33,7 +33,7 @@ import { wouldBeOpen } from "@/proxy";
  * the ones that look like a count and are not.
  */
 
-const ABOUT = join(process.cwd(), "src", "app", "about");
+const ABOUT = join(process.cwd(), "src", "app", "(site)", "about");
 /** The sections in English; the same sections are built for every language. */
 const ABOUT_SECTIONS = aboutSections(speaker("en"));
 

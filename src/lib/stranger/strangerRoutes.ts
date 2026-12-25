@@ -1,4 +1,4 @@
-import { ABOUT_TABS } from "@/app/about/about.chapters";
+import { ABOUT_TABS } from "@/app/(site)/about/about.chapters";
 import { CASUAL_FAMILY_KEY } from "@/lib/casual/casual.constants";
 import { CASUAL_SLUGS, GAME_SLUGS, HOUSEKI_SLUGS, PARTY_SLUGS, PUZZLE_SLUGS } from "@/lib/gomoku/slugs.data";
 import { HOUSEKI_FAMILY_KEY } from "@/lib/houseki/houseki.constants";

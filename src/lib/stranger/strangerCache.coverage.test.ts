@@ -3,12 +3,12 @@ import { join } from "node:path";
 
 import { describe, expect, it } from "vitest";
 
-import { strangerPageFor } from "@/app/stranger/[[...path]]/strangerPages";
+import { strangerPageFor } from "@/app/(site)/stranger/[[...path]]/strangerPages";
 import { CASUAL_FAMILY_KEY } from "@/lib/casual/casual.constants";
 import { CASUAL_SLUGS, GAME_SLUGS, HOUSEKI_SLUGS, PARTY_SLUGS, PUZZLE_SLUGS } from "@/lib/gomoku/slugs.data";
 import { HOUSEKI_FAMILY_KEY } from "@/lib/houseki/houseki.constants";
 import { GUIDES } from "@/lib/learn/strategy";
-import { ABOUT_TABS } from "@/app/about/about.chapters";
+import { ABOUT_TABS } from "@/app/(site)/about/about.chapters";
 
 import { strangerRouteFor } from "./strangerRoutes";
 
@@ -44,7 +44,7 @@ function filesUnder(dir: string): string[] {
 }
 
 describe("the route that holds the copies", () => {
-  const route = read("src/app/stranger/[[...path]]/page.tsx");
+  const route = read("src/app/(site)/stranger/[[...path]]/page.tsx");
 
   it("is forced static, kept for an hour, and draws nothing while the site is built", () => {
     expect(route).toMatch(/export const dynamic = "force-static";/);
@@ -56,7 +56,7 @@ describe("the route that holds the copies", () => {
   });
 
   it("reads nothing of the request itself: a copy has none", () => {
-    for (const path of ["src/app/stranger/[[...path]]/page.tsx", "src/app/stranger/[[...path]]/strangerPages.tsx"]) {
+    for (const path of ["src/app/(site)/stranger/[[...path]]/page.tsx", "src/app/(site)/stranger/[[...path]]/strangerPages.tsx"]) {
       expect(read(path), `${path} reads the request, which a kept copy does not have`).not.toMatch(/\b(cookies|headers|connection)\(\)|\bsearchParams\s*[:=]\s*await/);
     }
   });

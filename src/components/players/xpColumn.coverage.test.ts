@@ -263,7 +263,7 @@ describe("a person's own page shows their standing where a stranger reads it", (
      * counts another site's credit) and is still undefined — never a nought —
      * when the lookup did not read both columns.
      */
-    const page = code(readFileSync("src/app/players/[slug]/page.tsx", "utf8"));
+    const page = code(readFileSync("src/app/(site)/players/[slug]/page.tsx", "utf8"));
     const figures = page.indexOf("<PlayerFigures");
     const standing = page.indexOf("<MemberLevel");
     expect(figures).toBeGreaterThan(-1);
@@ -278,7 +278,7 @@ describe("a person's own page shows their standing where a stranger reads it", (
      * the page passes the total and nothing that says what kind of member it
      * is — and `MemberLevel` takes nothing of the sort.
      */
-    const page = code(readFileSync("src/app/players/[slug]/page.tsx", "utf8"));
+    const page = code(readFileSync("src/app/(site)/players/[slug]/page.tsx", "utf8"));
     expect(page).not.toMatch(/<MemberLevel[^>]*botTier/);
     const block = code(readFileSync("src/components/xp/MemberLevel.tsx", "utf8"));
     expect(block).not.toContain("botTier");

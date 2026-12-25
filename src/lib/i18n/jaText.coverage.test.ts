@@ -194,7 +194,7 @@ const TEXT_SIDE = (path: string) => path === "src/lib/i18n/jaText.data.ts";
 
 const SWAPPED_FOR_A_BROWSER = "src/lib/i18n/jaText.server.ts";
 const WHERE_A_BROWSER_IS_GIVEN_JAPANESE = "src/components/i18n/JaLocale.tsx";
-const LAYOUT = "src/app/layout.tsx";
+const LAYOUT = "src/app/(site)/layout.tsx";
 
 /** What a browser is sent: everything a client component imports, less what the build leaves out of a browser. */
 function browserReach(): Map<string, string | null> {

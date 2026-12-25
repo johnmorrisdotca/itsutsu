@@ -205,7 +205,7 @@ describe("a table built from rating rows draws its level from the decided total"
  * has earned nothing, which is indistinguishable on screen from the truth.
  */
 describe("a person's public page shows their standing through MemberLevel", () => {
-  const PAGE = "src/app/players/[slug]/page.tsx";
+  const PAGE = "src/app/(site)/players/[slug]/page.tsx";
   const COMPONENT = "src/components/xp/MemberLevel.tsx";
 
   it("has both files to check, so a passing run means something", () => {

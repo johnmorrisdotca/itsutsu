@@ -17,6 +17,8 @@ import type { PageWordsManifest, WordsNeeded } from "./pageWords.types";
 
 const SOURCE = join(process.cwd(), "src");
 const APP = join(SOURCE, "app");
+/** The site's own root layout and every page under it. */
+const SITE = join(APP, "(site)");
 
 /** The whole catalogue and how it is read: following these would make every module need every word. */
 const NOT_FOLLOWED = /i18n\/(i18n\.constants|phrases\.[a-z]+\.constants|jaText|i18n)\.ts$/;
@@ -151,7 +153,7 @@ function sectionFiles(): Map<string, string[]> {
 
 /** The root layout's words, the home page's with them, then what each declared section needs on top. */
 export function buildPageWords(): PageWordsManifest {
-  const own = readdirSync(APP).filter((name) => DRAWN.test(name)).map((name) => join(APP, name));
+  const own = readdirSync(SITE).filter((name) => DRAWN.test(name)).map((name) => join(SITE, name));
   const base = needed(own);
   const less = (all: Set<string>, held: Set<string>) => PHRASE_KEYS.filter((key) => all.has(key) && !held.has(key));
   const words = (phrases: readonly string[], copy: Set<string>): WordsNeeded => ({ phrases, copy: [...copy].sort() });
@@ -165,13 +167,13 @@ export function buildPageWords(): PageWordsManifest {
 
 /** Every page but the home page's and the English tree's, with the sections drawn over it and what it can ask for. */
 export function pagesAndTheirWords(): { page: string; sections: string[]; phrases: string[]; copy: string[] }[] {
-  return files(APP, /^page\.tsx$/)
-    .map((path) => relative(APP, path))
+  return files(SITE, /^page\.tsx$/)
+    .map((path) => relative(SITE, path))
     .filter((page) => page !== "page.tsx" && !ENGLISH_ONLY.has(page.split("/")[0]!))
     .map((page) => {
       const layouts: string[] = [];
-      for (let dir = dirname(join(APP, page)); dir !== APP; dir = dirname(dir)) if (existsSync(join(dir, "layout.tsx"))) layouts.push(join(dir, "layout.tsx"));
-      const drawn = [join(APP, page), ...layouts];
+      for (let dir = dirname(join(SITE, page)); dir !== SITE; dir = dirname(dir)) if (existsSync(join(dir, "layout.tsx"))) layouts.push(join(dir, "layout.tsx"));
+      const drawn = [join(SITE, page), ...layouts];
       const need = needed(drawn);
       return { page, sections: drawn.map(declaredSection).filter((name) => name !== null), phrases: [...need.keys], copy: [...need.copy] };
     });

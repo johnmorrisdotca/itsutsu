@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono, Zen_Old_Mincho } from "next/font/google";
-import "./globals.css";
+import "../globals.css";
 
 import { JaLocale } from "@/components/i18n/JaLocale";
 import { APP_COLOURS } from "@/lib/app/app.constants";

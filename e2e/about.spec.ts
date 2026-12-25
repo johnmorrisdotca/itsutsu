@@ -227,7 +227,7 @@ test.describe("about", () => {
     test.use({ storageState: { cookies: [], origins: [] } });
 
     test("a signed-out reader sees the site in pictures, and every picture loads", async ({ page }) => {
-      const { SHOTS } = await import("../src/app/about/about.shots");
+      const { SHOTS } = await import("../src/app/(site)/about/about.shots");
       const response = await page.goto("/about/play");
       expect(response?.status()).toBe(200);
 

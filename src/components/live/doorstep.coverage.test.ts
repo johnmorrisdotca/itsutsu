@@ -48,7 +48,7 @@ import type { RulesDraft } from "./rulesDraft";
  * argued with.
  */
 
-const ROOTS = ["src/components/live", "src/components/mine", "src/app/games"];
+const ROOTS = ["src/components/live", "src/components/mine", "src/app/(site)/games"];
 
 function filesUnder(dir: string): string[] {
   const out: string[] = [];

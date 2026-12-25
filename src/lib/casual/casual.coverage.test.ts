@@ -106,7 +106,7 @@ describe("every casual game is finished, not just declared", () => {
     expect(familyPagePath(family!)).toBe(`/games/${family!.key}`);
     // Karakuri's page is answered by the game page's own route, not a folder of its own (`CasualFamilyPage`).
     expect(family!.key).toBe(CASUAL_FAMILY_KEY);
-    expect(read("src/app/games/[slug]/page.tsx")).toContain("<CasualFamilyPage />");
+    expect(read("src/app/(site)/games/[slug]/page.tsx")).toContain("<CasualFamilyPage />");
     expect(EVERY_GAME_KEY).toContain(kind);
     expect(RECORDED_GAME_KEYS, "a casual game is never one a record, a ladder, points or XP are kept for").not.toContain(kind);
     expect(isCasualKind(kind)).toBe(true);
@@ -117,12 +117,12 @@ describe("every casual game is finished, not just declared", () => {
     expect(slugFor(kind)).toBe(CASUAL_SLUGS[kind]);
     expect(slugFor(kind)).toBe(CASUAL_SPECS[kind].id);
     expect(gameKeyFor(CASUAL_SLUGS[kind])).toBe(kind);
-    expect(read("src/app/games/[slug]/page.tsx"), "the front door answers a casual game").toContain("<CasualFrontDoor");
-    expect(read("src/app/games/[slug]/rules/page.tsx"), "the rules page answers a casual game").toContain("casualRulesPage(");
-    expect(read("src/app/games/[slug]/new/page.tsx"), "the set-up answers a casual game").toContain("<CasualSetUpPage");
-    expect(read("src/app/games/[slug]/play/page.tsx"), "the play page answers a casual game").toContain("<CasualPlayPage");
+    expect(read("src/app/(site)/games/[slug]/page.tsx"), "the front door answers a casual game").toContain("<CasualFrontDoor");
+    expect(read("src/app/(site)/games/[slug]/rules/page.tsx"), "the rules page answers a casual game").toContain("casualRulesPage(");
+    expect(read("src/app/(site)/games/[slug]/new/page.tsx"), "the set-up answers a casual game").toContain("<CasualSetUpPage");
+    expect(read("src/app/(site)/games/[slug]/play/page.tsx"), "the play page answers a casual game").toContain("<CasualPlayPage");
     // And what is kept waits on My games' Pass and play tab.
-    expect(read("src/app/play/page.tsx"), "My games lists a casual game's progress").toContain("<CasualCards");
+    expect(read("src/app/(site)/play/page.tsx"), "My games lists a casual game's progress").toContain("<CasualCards");
   });
 
   it.each(CASUAL_KIND_LIST)("%s is kept for offline play, its set-up and every level", (kind) => {

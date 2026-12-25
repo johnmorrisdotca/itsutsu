@@ -87,9 +87,9 @@ export const PENDING_PATHS = [];
 /** Whole subtrees this gate never looks inside, each with why. */
 export const EXCLUDED_PATHS = [
   ["src/lib/i18n", "the phrase catalogue and the dictionaries are where the words are kept"],
-  ["src/app/admin", "the operator's own pages: English by decision, read by one person (UmaKuma keeps its admin the same way)"],
-  ["src/components/admin", "the operator's own pages, as src/app/admin"],
-  ["src/app/api/admin", "the operator's own routes, as src/app/admin"],
+  ["src/app/(site)/admin", "the operator's own pages: English by decision, read by one person (UmaKuma keeps its admin the same way)"],
+  ["src/components/admin", "the operator's own pages, as src/app/(site)/admin"],
+  ["src/app/api/admin", "the operator's own routes, as src/app/(site)/admin"],
   /*
    * ENJA-13: THE OPERATOR-ONLY ROUTES OUTSIDE `src/app/api/admin`, the written list the ticket asks for. Each answers
    * 404 to anybody but the operator (`currentAdmin`) and is called by the Admin page alone, so what it says goes to the
@@ -103,9 +103,9 @@ export const EXCLUDED_PATHS = [
   ["src/app/api/embed-tokens/route.ts", "minting an embed token from Admin: operator-only (`currentAdmin`), as src/app/api/admin"],
   ["src/lib/sumilabu", "clients of the Sumilabu board: the messages go to a developer's terminal and logs, never to a member"],
   ["src/lib/sim", "the simulated-journey report an operator reads after a run"],
-  ["src/app/backlog", "the features board is the operator's alone (the page is shut to members, `currentAdmin`)"],
-  ["src/components/backlog", "the features board, as src/app/backlog"],
-  ["src/lib/backlog", "the features board, as src/app/backlog"],
+  ["src/app/(site)/backlog", "the features board is the operator's alone (the page is shut to members, `currentAdmin`)"],
+  ["src/components/backlog", "the features board, as src/app/(site)/backlog"],
+  ["src/lib/backlog", "the features board, as src/app/(site)/backlog"],
   ["src/lib/auth/operatorLog.constants.ts", "the operator's own log of what the operator did"],
   ["src/lib/mail/inviteRequestOperatorMail.ts", "the email the operator receives when a visitor asks for an invite: it goes to one person, as Admin does, so it is English by decision (everything the visitor reads is a phrase)"],
   ["src/lib/auth/claimRecord.constants.ts", "refusals shown to the operator when claiming a kept record for a member"],
@@ -132,7 +132,7 @@ export const EXCLUDED_PATHS = [
  * words about a game, so they stay in scope.
  */
 export const EXCLUDED_NAMES = [
-  [/(?:^|\/)Admin[A-Z]\w*\.tsx$|(?:^|\/)admin\.constants\.ts$/, "the operator's own panels, wherever their files sit: English by decision, as src/app/admin"],
+  [/(?:^|\/)Admin[A-Z]\w*\.tsx$|(?:^|\/)admin\.constants\.ts$/, "the operator's own panels, wherever their files sit: English by decision, as src/app/(site)/admin"],
   [/\.data\.tsx?$/, "tables of boards, word lists, slugs, art stamps and records written by a machine or copied from a source: content, not the site's own sentences"],
 ];
 export const COPY_DATA_FILES = new Set(["src/lib/gomoku/families.data.ts", "src/lib/famous/famousGames.data.ts"]);
@@ -276,10 +276,10 @@ export const ALLOWED_FILES = new Map([
   ["src/lib/site/maintenance.ts", "the shutter page, served by the gate before anything can read the reader's language, which therefore says the same in English and in Japanese; and the refusal an API client is sent"],
   ["src/components/players/players.constants.ts", "Tailwind class lists the scanner reads as words; no sentence is in it (the table's own words are `players.*` phrases)"],
   ["src/components/players/WhoFilter.tsx", "the three kinds of player a list can be narrowed to, each an English label beside its own kanji (人, コンピュータ, 全員) that a Japanese reader is shown instead (Paired)"],
-  ["src/app/me/me.tabs.ts", "the My account page's tabs, each an English label beside its own kanji (戦績, 経験, 自己紹介, 合言葉, 設定, 人) that a Japanese reader is shown instead (Tabs)"],
-  ["src/app/about/about.chapters.ts", "the About page's tabs, each an English label beside its own kanji (由来, 入門, 対局, 種目, 来歴, 和, 番付, コンピュータ) that a Japanese reader is shown instead (Tabs)"],
-  ["src/app/about/about.names.constants.ts", "Romanised readings of Japanese words and the made-up players of an example ladder: names, the same whoever is reading, not sentences"],
-  ["src/app/players/players.tabs.ts", "the Players page's tabs, each an English label beside its own kanji (会員, 仲間, 番付, 名人, コンピュータ, 偲ぶ) that a Japanese reader is shown instead (Tabs)"],
+  ["src/app/(site)/me/me.tabs.ts", "the My account page's tabs, each an English label beside its own kanji (戦績, 経験, 自己紹介, 合言葉, 設定, 人) that a Japanese reader is shown instead (Tabs)"],
+  ["src/app/(site)/about/about.chapters.ts", "the About page's tabs, each an English label beside its own kanji (由来, 入門, 対局, 種目, 来歴, 和, 番付, コンピュータ) that a Japanese reader is shown instead (Tabs)"],
+  ["src/app/(site)/about/about.names.constants.ts", "Romanised readings of Japanese words and the made-up players of an example ladder: names, the same whoever is reading, not sentences"],
+  ["src/app/(site)/players/players.tabs.ts", "the Players page's tabs, each an English label beside its own kanji (会員, 仲間, 番付, 名人, コンピュータ, 偲ぶ) that a Japanese reader is shown instead (Tabs)"],
   ["src/lib/ui/keyNames.constants.ts", "the names `KeyboardEvent.key` reports for Enter, Delete and Space, compared and never drawn"],
 ]);
 

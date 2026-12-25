@@ -3,7 +3,7 @@
 import { useActionState, useId, useRef, useState } from "react";
 import { useMutation } from "@tanstack/react-query";
 
-import { askForInvite, issueInviteRequestStamp } from "@/app/join/askForInvite.actions";
+import { askForInvite, issueInviteRequestStamp } from "@/app/(site)/join/askForInvite.actions";
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import { BUTTON_BASE, BUTTON_STRONG, INPUT_CLASS, PANEL_CLASS, TONE_CLASS } from "@/components/ui/ui.constants";

@@ -61,7 +61,7 @@ describe("the toast host is mounted once", () => {
     // earns XP and then moves around the site with next/link would be shown
     // nothing until they reloaded. The masthead is mounted per PAGE, which is
     // what makes "the next page they open" true.
-    const layout = readFileSync("src/app/layout.tsx", "utf8");
+    const layout = readFileSync("src/app/(site)/layout.tsx", "utf8");
     expect(layout).not.toContain(HOST);
     expect(layout).not.toContain(WRAPPER);
   });

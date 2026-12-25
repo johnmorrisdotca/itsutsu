@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
-import { privacySections } from "@/app/privacy/privacy.sections";
-import { termsSections } from "@/app/terms/terms.sections";
+import { privacySections } from "@/app/(site)/privacy/privacy.sections";
+import { termsSections } from "@/app/(site)/terms/terms.sections";
 import { GoverningNote } from "@/components/layout/GoverningNote";
 import { PLAYER_SESSION_DAYS } from "@/lib/auth/session";
 

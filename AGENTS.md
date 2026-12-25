@@ -1192,7 +1192,7 @@ background, `/privacy`, `/terms`, `/thanks` and `/dice`. A request for one of
 them with no session cookie, no Google sign-in cookie, in English (the site's
 default), and with no query that changes the page, is rewritten by the gate to
 `/stranger/<the same address>`: one optional catch-all route
-(`src/app/stranger/[[...path]]`), `force-static`, `revalidate = 3600`, which
+(`src/app/(site)/stranger/[[...path]]`), `force-static`, `revalidate = 3600`, which
 draws the same page function the live route does (`strangerPages.tsx`) and
 keeps the result. The address in the reader's bar never changes. Inside it a
 cookie and a header read as empty, so `currentSession()` says nobody and

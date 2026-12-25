@@ -102,32 +102,32 @@ const NOT_A_LIST: Record<string, { line: string; why: string }[]> = {
   "src/components/history/RecordPage.tsx": [
     { line: "<GameName variant={variant} kanji />", why: "the title of one game's record" },
   ],
-  "src/app/games/[slug]/begin/page.tsx": [
+  "src/app/(site)/games/[slug]/begin/page.tsx": [
     {
       line: '<GameName variant={variant} kanji className="no-underline hover:underline" />',
       why: "the heading of one game's first page, which draws the chosen board itself",
     },
   ],
-  "src/app/games/[slug]/standings/page.tsx": [
+  "src/app/(site)/games/[slug]/standings/page.tsx": [
     {
       line: "{gameNameFor(game, say)}",
       why: 'a caption-size sentence under the ladder: "Also in Captures: Ninuki-renju, Sannuki-renju"',
     },
   ],
-  "src/app/games/[slug]/play/page.tsx": [
+  "src/app/(site)/games/[slug]/play/page.tsx": [
     { line: "{gameNameFor(game, say)}", why: 'the footer sentence "Also in Captures: …" under a board' },
     { line: "{gameNameFor(variant, say)}", why: "the footer sentence naming the game whose own board is the page, where a second picture of it would repeat the board above" },
   ],
-  "src/app/games/[slug]/match/[id]/FiledMatchPage.tsx": [
+  "src/app/(site)/games/[slug]/match/[id]/FiledMatchPage.tsx": [
     {
       line: "<GameName variant={game.variant} />",
       why: "a sentence of facts about one match, on the page that replays its board",
     },
   ],
-  "src/app/games/[slug]/match/[id]/RefusedOfferPage.tsx": [
+  "src/app/(site)/games/[slug]/match/[id]/RefusedOfferPage.tsx": [
     { line: "game: <GameName variant={game.variant} />,", why: "a sentence saying what was offered, the name woven into it" },
   ],
-  "src/app/games/[slug]/family/page.tsx": [
+  "src/app/(site)/games/[slug]/family/page.tsx": [
     { line: "{weave(say.say(\"gamepages.inThisFamily\", { count: say.count(\"count.gameKind\", family.games.length) }), { game: <GameName variant={variant} /> })}", why: 'a sentence: "7 games in this family, including Gomoku."' },
   ],
   "src/components/about/GradeLadderGraph.tsx": [
@@ -267,27 +267,27 @@ function sourcesUnder(dir: string): { path: string; source: string }[] {
  */
 const SURFACE_SIZES: Record<string, Partial<Record<(typeof PICTURES)[number], PictureSize>>> = {
   // Tables, ledgers and rows of a list.
-  "src/app/champions/page.tsx": { GameThumb: "small" },
+  "src/app/(site)/champions/page.tsx": { GameThumb: "small" },
   // The IP page's table of what each game pays: a table, so small.
-  "src/app/points/page.tsx": { GameThumb: "small" },
+  "src/app/(site)/points/page.tsx": { GameThumb: "small" },
   // The champions' simple view: a table, so small.
   "src/components/players/SimpleChampions.tsx": { GameThumb: "small" },
-  "src/app/learn/[slug]/page.tsx": { GameThumb: "small" },
+  "src/app/(site)/learn/[slug]/page.tsx": { GameThumb: "small" },
   // The cube's guide names its game in a tag under the title, as a strategy guide does.
-  "src/app/learn/cube/page.tsx": { GameThumb: "small" },
+  "src/app/(site)/learn/cube/page.tsx": { GameThumb: "small" },
   "src/components/games/GameListRows.tsx": { GameThumb: "small" },
   "src/components/history/HistoryTable.tsx": { GameThumb: "small" },
   "src/components/inbox/InboxList.tsx": { GameThumb: "small" },
   "src/components/feed/FeedLine.tsx": { GameThumb: "small" },
   "src/components/feed/FeedNewsLine.tsx": { GameThumb: "small" },
   // A card's line of facts about a famous game, the game named among them: a row of text, so small.
-  "src/app/famous/page.tsx": { GameThumb: "small" },
+  "src/app/(site)/famous/page.tsx": { GameThumb: "small" },
   "src/components/mine/MyPuzzleRuns.tsx": { GameThumb: "small" },
   "src/components/mine/MyPuzzleSolves.tsx": { GameThumb: "small" },
   // Every game of every kind, a row each on the History tab.
   "src/components/mine/MyHistory.tsx": { GameThumb: "small" },
   // One game from the history, named as a card is: the page is about that game.
-  "src/app/games/[slug]/kept/[id]/page.tsx": { GameThumb: "regular" },
+  "src/app/(site)/games/[slug]/kept/[id]/page.tsx": { GameThumb: "regular" },
   "src/components/mine/MyGameRow.tsx": { GameThumb: "small" },
   // A row per game of how this grade measured: a list, so a small picture.
   "src/components/players/LadderStrength.tsx": { GameThumb: "small" },
@@ -299,7 +299,7 @@ const SURFACE_SIZES: Record<string, Partial<Record<(typeof PICTURES)[number], Pi
   "src/components/players/LegacySource.tsx": { GameThumb: "small" },
   // The About page's family table: a row per family, so the family's own mark
   // at a table's size, like every other row of a list.
-  "src/app/about/about.games.tsx": { FamilyMark: "small" },
+  "src/app/(site)/about/about.games.tsx": { FamilyMark: "small" },
   // The About page's measured round robin: a column per game, in a table.
   "src/components/about/MeasuredGrades.tsx": { GameThumb: "small" },
   // The XP ledger, and the XP history tab on a player's page, which draws its rows through it.
@@ -308,15 +308,15 @@ const SURFACE_SIZES: Record<string, Partial<Record<(typeof PICTURES)[number], Pi
   "src/components/games/GameFamily.tsx": { GameThumb: "small", FamilyMark: "regular" },
 
   // Cards: /games, a family's page, the practice browser.
-  "src/app/games/[slug]/family/page.tsx": { FamilyMark: "regular" },
+  "src/app/(site)/games/[slug]/family/page.tsx": { FamilyMark: "regular" },
   // The shelf a family's page draws, one card a game — Party games' page draws it too, under its own mark.
   "src/components/games/FamilyShelf.tsx": { GameThumb: "regular" },
-  "src/app/games/party/page.tsx": { FamilyMark: "regular" },
+  "src/app/(site)/games/party/page.tsx": { FamilyMark: "regular" },
   // Karakuri's page, the same shelf under its own mark.
   "src/components/casual/CasualFamilyPage.tsx": { FamilyMark: "regular" },
-  "src/app/games/table-cards/page.tsx": { FamilyMark: "regular" },
-  "src/app/games/dice/page.tsx": { FamilyMark: "regular" },
-  "src/app/games/tables/page.tsx": { FamilyMark: "regular" },
+  "src/app/(site)/games/table-cards/page.tsx": { FamilyMark: "regular" },
+  "src/app/(site)/games/dice/page.tsx": { FamilyMark: "regular" },
+  "src/app/(site)/games/tables/page.tsx": { FamilyMark: "regular" },
   // The same tab's casual games, a row for each with a level won or in progress, kept in this browser: a row like the rest.
   // And the Houseki games kept the same way in this browser, a row each, and the family's page under its own mark.
   "src/components/houseki/HousekiFamilyPage.tsx": { FamilyMark: "regular" },
@@ -335,7 +335,7 @@ const SURFACE_SIZES: Record<string, Partial<Record<(typeof PICTURES)[number], Pi
   // The frame of every card on My games for something going: a small picture (a table, a game at one screen, a casual game, a Houseki level).
   "src/components/mine/GoingCard.tsx": { GameThumb: "small" },
   // The learning shelf: a card per guide, headed by the game it is first about, as the catalogue's cards are.
-  "src/app/learn/page.tsx": { GameThumb: "regular" },
+  "src/app/(site)/learn/page.tsx": { GameThumb: "regular" },
   "src/components/games/GameCards.tsx": { GameThumb: "regular" },
   // The front page's families: a card each, like the catalogue's.
   "src/components/home/HomeFamilies.tsx": { FamilyMark: "regular" },

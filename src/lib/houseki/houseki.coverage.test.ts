@@ -142,7 +142,7 @@ describe("every Houseki game is finished, not just declared", () => {
     expect(RECORDED_FAMILIES).not.toContain(family);
     expect(familyPagePath(family!)).toBe(`/games/${family!.key}`);
     expect(family!.key).toBe(HOUSEKI_FAMILY_KEY);
-    expect(read("src/app/games/[slug]/page.tsx")).toContain("<HousekiFamilyPage />");
+    expect(read("src/app/(site)/games/[slug]/page.tsx")).toContain("<HousekiFamilyPage />");
     expect(EVERY_GAME_KEY).toContain(kind);
     expect(RECORDED_GAME_KEYS, "a Houseki game is never one a record, a ladder of players or XP are kept for").not.toContain(kind);
     expect(isHousekiKind(kind)).toBe(true);
@@ -153,11 +153,11 @@ describe("every Houseki game is finished, not just declared", () => {
     expect(slugFor(kind)).toBe(HOUSEKI_SLUGS[kind]);
     expect(slugFor(kind)).toBe(HOUSEKI_SPECS[kind].id);
     expect(gameKeyFor(HOUSEKI_SLUGS[kind])).toBe(kind);
-    expect(read("src/app/games/[slug]/page.tsx"), "the front door answers a Houseki game").toContain("<HousekiFrontDoor");
-    expect(read("src/app/games/[slug]/rules/page.tsx"), "the rules page answers a Houseki game").toContain("housekiRulesPage(");
-    expect(read("src/app/games/[slug]/new/page.tsx"), "the set-up answers a Houseki game").toContain("<HousekiSetUpPage");
-    expect(read("src/app/games/[slug]/play/page.tsx"), "the play page answers a Houseki game").toContain("<HousekiPlayPage");
-    expect(read("src/app/play/page.tsx"), "My games lists a Houseki game's progress").toContain("<HousekiCards");
+    expect(read("src/app/(site)/games/[slug]/page.tsx"), "the front door answers a Houseki game").toContain("<HousekiFrontDoor");
+    expect(read("src/app/(site)/games/[slug]/rules/page.tsx"), "the rules page answers a Houseki game").toContain("housekiRulesPage(");
+    expect(read("src/app/(site)/games/[slug]/new/page.tsx"), "the set-up answers a Houseki game").toContain("<HousekiSetUpPage");
+    expect(read("src/app/(site)/games/[slug]/play/page.tsx"), "the play page answers a Houseki game").toContain("<HousekiPlayPage");
+    expect(read("src/app/(site)/play/page.tsx"), "My games lists a Houseki game's progress").toContain("<HousekiCards");
   });
 
   it.each(HOUSEKI_KIND_LIST)("%s is kept for offline play: its set-up, a level, a lesson, the Daily and a free game", (kind) => {

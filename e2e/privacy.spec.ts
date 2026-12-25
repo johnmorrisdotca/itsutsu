@@ -18,7 +18,7 @@ test.describe("privacy", () => {
 
   test("a stranger reads every section, and the contact address is a link", async ({ page }) => {
     // The English the page says, found where the page finds it (the outline names each phrase; Playwright resolves no "@/").
-    const { PRIVACY_OUTLINE } = await import("../src/app/privacy/privacy.constants");
+    const { PRIVACY_OUTLINE } = await import("../src/app/(site)/privacy/privacy.constants");
     const { PHRASES_PRIVACY } = await import("../src/lib/i18n/phrases.privacy.constants");
     const headings = PRIVACY_OUTLINE.map((section) => PHRASES_PRIVACY[section.heading as keyof typeof PHRASES_PRIVACY]);
     const response = await page.goto("/privacy");
@@ -60,7 +60,7 @@ test.describe("privacy", () => {
    * the English it falls back to. The line is not drawn for an English reader (the first case counts none).
    */
   test("a reader of Japanese is told at the head that the English version governs, and reads every section in Japanese", async ({ page }) => {
-    const { PRIVACY_OUTLINE } = await import("../src/app/privacy/privacy.constants");
+    const { PRIVACY_OUTLINE } = await import("../src/app/(site)/privacy/privacy.constants");
     const { JA_DRAFTED_PRIVACY } = await import("../src/lib/i18n/dictionaries/ja.drafted.privacy.constants");
     await page.goto("/privacy");
     await page.getByTestId("language-picker").locator('[data-locale="ja"]').click();

@@ -7,7 +7,7 @@ ratings work, the computer players, and experience points.
 
 It is written as explanation rather than as rules. The rules themselves live in
 `AGENTS.md`, and the public explanation for players lives on the About page
-(`src/app/about/`). Where this guide gives a number or a name, it was checked
+(`src/app/(site)/about/`). Where this guide gives a number or a name, it was checked
 against the code on 2026-09-24; the file that holds it is named so it can be
 checked again.
 

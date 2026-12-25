@@ -155,8 +155,8 @@ describe("the privacy page", () => {
     // Not typed into any sentence, in either language: the figure is a placeholder, and the page fills it.
     expect(PHRASES["privacy.wordsAccount"]).toContain("{days}");
     expect(PHRASES["privacy.wordsAccount"]).not.toMatch(/\d+ days/);
-    expect(read("src/app/privacy/privacy.sections.ts")).toContain("String(days)");
-    expect(read("src/app/privacy/page.tsx")).toContain("privacySections(say, PLAYER_SESSION_DAYS)");
+    expect(read("src/app/(site)/privacy/privacy.sections.ts")).toContain("String(days)");
+    expect(read("src/app/(site)/privacy/page.tsx")).toContain("privacySections(say, PLAYER_SESSION_DAYS)");
   });
 
   it("names the services that really handle the data, and no advertising or analytics has arrived", () => {
@@ -175,7 +175,7 @@ describe("the privacy page", () => {
     const trackers = /analytics|gtag|segment|posthog|sentry|mixpanel|hotjar|amplitude|plausible|fathom|speed-insights/i;
     expect(deps.filter((dep) => trackers.test(dep)), "a tracking package arrived; the page says there are none").toEqual([]);
     // The layout's one script is inline and ours; nothing is loaded from another host.
-    expect(read("src/app/layout.tsx")).not.toMatch(/<[Ss]cript\b[^>]*\bsrc=/);
+    expect(read("src/app/(site)/layout.tsx")).not.toMatch(/<[Ss]cript\b[^>]*\bsrc=/);
   });
 
   it("is open to strangers, invited to crawlers, and linked from the footer and the doorstep", () => {

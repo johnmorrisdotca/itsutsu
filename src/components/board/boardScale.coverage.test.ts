@@ -48,11 +48,11 @@ const PLAY_SURFACE = /<(GameViewClient|PuzzlePlayClient|SharedGame|OnlineTable)\
  * that draws a board, with the reason it is not a play.
  */
 const NOT_A_PLAY: Record<string, string> = {
-  "src/app/games/[slug]/match/[id]/FiledMatchPage.tsx":
+  "src/app/(site)/games/[slug]/match/[id]/FiledMatchPage.tsx":
     "a finished game's replay: read, not played, and its ⤢ opens the board on its own at the screen's size",
   "src/components/history/GameReplay.tsx": "the replay a finished game and a famous game are read in, as above",
-  "src/app/famous/page.tsx": "a page of famous games' replays, each opened on its own with ⤢",
-  "src/app/embed/page.tsx": "a board framed inside another site's page, whose frame decides its size",
+  "src/app/(site)/famous/page.tsx": "a page of famous games' replays, each opened on its own with ⤢",
+  "src/app/(site)/embed/page.tsx": "a board framed inside another site's page, whose frame decides its size",
   "src/components/puzzles/PuzzleSolvePage.tsx": "a finished puzzle's record: the grid as it was handed in, not played",
   "src/components/live/PuzzleBoardPreview.tsx":
     "the set-up screen's preview, in the one fixed box (SET_UP_PREVIEW_BOX) so nothing on that screen changes height",

@@ -24,10 +24,10 @@ import { describe, expect, it } from "vitest";
  * what went missing.
  */
 
-const GAME_PAGE = "src/app/games/[slug]/page.tsx";
+const GAME_PAGE = "src/app/(site)/games/[slug]/page.tsx";
 const LADDER = "src/components/games/GameLadder.tsx";
 const FAMILY = "src/components/games/GameFamily.tsx";
-const STANDINGS = "src/app/games/[slug]/standings/page.tsx";
+const STANDINGS = "src/app/(site)/games/[slug]/standings/page.tsx";
 const FOOTER = "src/components/layout/SiteFooter.tsx";
 
 const read = (path: string) => readFileSync(path, "utf8");

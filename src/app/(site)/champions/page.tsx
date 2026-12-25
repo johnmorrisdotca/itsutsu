@@ -6,7 +6,7 @@ import { GameCount } from "@/components/games/GameCount";
 import { GameThumb } from "@/components/games/GameThumb";
 import { PageTitle } from "@/components/layout/Headings";
 import { Tabs } from "@/components/ui/Tabs";
-import { PLAYERS_TABS } from "@/app/players/players.tabs";
+import { PLAYERS_TABS } from "@/app/(site)/players/players.tabs";
 import { Page } from "@/components/layout/Page";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { PlayerLink, TierMark } from "@/components/players/Standings";

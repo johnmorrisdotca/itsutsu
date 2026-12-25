@@ -29,35 +29,35 @@ import { code } from "./sourceScan";
  * decided when the page is made, not remembered afterwards.
  */
 
-const GAME_ROUTES = "src/app/games/[slug]";
+const GAME_ROUTES = "src/app/(site)/games/[slug]";
 
 /** A match in each of its states: the hot-seat board, the live one, filed, refused, and a puzzle's race. */
 const MATCH = [
-  "src/app/games/[slug]/match/[id]/MatchPage.tsx",
-  "src/app/games/[slug]/match/[id]/LiveMatch.tsx",
-  "src/app/games/[slug]/match/[id]/FiledMatchPage.tsx",
-  "src/app/games/[slug]/match/[id]/RefusedOfferPage.tsx",
+  "src/app/(site)/games/[slug]/match/[id]/MatchPage.tsx",
+  "src/app/(site)/games/[slug]/match/[id]/LiveMatch.tsx",
+  "src/app/(site)/games/[slug]/match/[id]/FiledMatchPage.tsx",
+  "src/app/(site)/games/[slug]/match/[id]/RefusedOfferPage.tsx",
   "src/components/puzzles/PuzzleRacePage.tsx",
 ] as const;
 
 /** Every file that draws a page under a game, by route: the page itself where it draws its own. */
 const TRAIL_DRAWN_BY: Record<string, readonly string[]> = {
-  "/games/[slug]": ["src/app/games/[slug]/page.tsx", "src/components/puzzles/PuzzleFrontDoor.tsx", "src/components/party/PartyFrontDoor.tsx", "src/components/casual/CasualFrontDoor.tsx", "src/components/casual/CasualFamilyPage.tsx", "src/components/houseki/HousekiFrontDoor.tsx", "src/components/houseki/HousekiFamilyPage.tsx"],
-  "/games/[slug]/rules": ["src/app/games/[slug]/rules/page.tsx"],
-  "/games/[slug]/family": ["src/app/games/[slug]/family/page.tsx", "src/components/houseki/HousekiFamilyPage.tsx"],
-  "/games/[slug]/background": ["src/app/games/[slug]/background/page.tsx"],
-  "/games/[slug]/standings": ["src/app/games/[slug]/standings/page.tsx", "src/components/puzzles/PuzzleStandingsPage.tsx"],
+  "/games/[slug]": ["src/app/(site)/games/[slug]/page.tsx", "src/components/puzzles/PuzzleFrontDoor.tsx", "src/components/party/PartyFrontDoor.tsx", "src/components/casual/CasualFrontDoor.tsx", "src/components/casual/CasualFamilyPage.tsx", "src/components/houseki/HousekiFrontDoor.tsx", "src/components/houseki/HousekiFamilyPage.tsx"],
+  "/games/[slug]/rules": ["src/app/(site)/games/[slug]/rules/page.tsx"],
+  "/games/[slug]/family": ["src/app/(site)/games/[slug]/family/page.tsx", "src/components/houseki/HousekiFamilyPage.tsx"],
+  "/games/[slug]/background": ["src/app/(site)/games/[slug]/background/page.tsx"],
+  "/games/[slug]/standings": ["src/app/(site)/games/[slug]/standings/page.tsx", "src/components/puzzles/PuzzleStandingsPage.tsx"],
   "/games/[slug]/daily": ["src/components/puzzles/DailyArchivePage.tsx"],
   "/games/[slug]/daily/[day]": ["src/components/puzzles/DailyDayPage.tsx"],
   "/games/[slug]/new": ["src/components/live/SetUpHeading.tsx", "src/components/puzzles/PuzzleSetUpPage.tsx", "src/components/casual/CasualSetUpPage.tsx", "src/components/houseki/HousekiSetUpPage.tsx"],
-  "/games/[slug]/begin": ["src/app/games/[slug]/begin/page.tsx"],
-  "/games/[slug]/play": ["src/app/games/[slug]/play/page.tsx", "src/components/puzzles/PuzzlePlayPage.tsx", "src/components/casual/CasualPlayPage.tsx", "src/components/houseki/HousekiPlayPage.tsx"],
-  "/games/[slug]/pass-and-play": ["src/app/games/[slug]/pass-and-play/page.tsx"],
-  "/games/[slug]/kept/[id]": ["src/app/games/[slug]/kept/[id]/page.tsx"],
-  "/games/[slug]/tables/[id]": ["src/app/games/[slug]/tables/[id]/page.tsx"],
+  "/games/[slug]/begin": ["src/app/(site)/games/[slug]/begin/page.tsx"],
+  "/games/[slug]/play": ["src/app/(site)/games/[slug]/play/page.tsx", "src/components/puzzles/PuzzlePlayPage.tsx", "src/components/casual/CasualPlayPage.tsx", "src/components/houseki/HousekiPlayPage.tsx"],
+  "/games/[slug]/pass-and-play": ["src/app/(site)/games/[slug]/pass-and-play/page.tsx"],
+  "/games/[slug]/kept/[id]": ["src/app/(site)/games/[slug]/kept/[id]/page.tsx"],
+  "/games/[slug]/tables/[id]": ["src/app/(site)/games/[slug]/tables/[id]/page.tsx"],
   "/games/[slug]/history": ["src/components/history/RecordPage.tsx", "src/components/puzzles/PuzzleRecordPage.tsx"],
   "/games/[slug]/history/[id]": ["src/components/puzzles/PuzzleSolvePage.tsx"],
-  "/games/[slug]/me": ["src/app/games/[slug]/me/page.tsx", "src/components/history/RecordPage.tsx", "src/components/puzzles/PuzzleMePage.tsx"],
+  "/games/[slug]/me": ["src/app/(site)/games/[slug]/me/page.tsx", "src/components/history/RecordPage.tsx", "src/components/puzzles/PuzzleMePage.tsx"],
   "/games/[slug]/me/[solveId]": ["src/components/puzzles/PuzzleSolvePage.tsx"],
   "/games/[slug]/match/[id]": MATCH,
   // One move of a match is the same page, in all its states.

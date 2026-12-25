@@ -106,7 +106,7 @@ const SIGNED_IN_EXCEPTIONS: { path: string; expression: string; reason: string }
     reason: "The helper itself: `SIGNED_OUT`, the reader with no session.",
   },
   {
-    path: "src/app/games/PublicCatalogue.tsx",
+    path: "src/app/(site)/games/PublicCatalogue.tsx",
     expression: "false",
     reason: "`PublicCatalogue`, which the lobby draws only after `currentReader` has found no session.",
   },
@@ -142,10 +142,10 @@ describe("signed in means holding a session", () => {
     const fromReader = given.filter((one) => /^reader\.signedIn$|^\(await currentReader\(\)\)\.signedIn$/.test(one.expression));
     const pages = new Set(fromReader.map((one) => one.path));
     for (const page of [
-      "src/app/games/page.tsx",
-      "src/app/games/new/page.tsx",
-      "src/app/games/[slug]/new/page.tsx",
-      "src/app/games/[slug]/begin/page.tsx",
+      "src/app/(site)/games/page.tsx",
+      "src/app/(site)/games/new/page.tsx",
+      "src/app/(site)/games/[slug]/new/page.tsx",
+      "src/app/(site)/games/[slug]/begin/page.tsx",
     ]) {
       expect(pages, `${page} should hand on reader.signedIn`).toContain(page);
     }
@@ -198,10 +198,10 @@ describe("what only an account can do is decided by the account", () => {
       SWITCHES.flatMap((name) => valuesGiven(name)).filter((one) => one.expression === "reader.hasAccount").map((one) => one.path),
     );
     for (const page of [
-      "src/app/players/[slug]/page.tsx",
-      "src/app/games/[slug]/standings/page.tsx",
+      "src/app/(site)/players/[slug]/page.tsx",
+      "src/app/(site)/games/[slug]/standings/page.tsx",
       "src/components/games/PlayedHere.tsx",
-      "src/app/games/[slug]/play/page.tsx",
+      "src/app/(site)/games/[slug]/play/page.tsx",
     ]) {
       expect(pages, `${page} should switch on reader.hasAccount`).toContain(page);
     }

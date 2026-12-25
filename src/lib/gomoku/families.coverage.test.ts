@@ -48,9 +48,9 @@ describe("a family no recorded game calls home", () => {
     for (const family of noRecord) {
       expect(familyPagePath(family)).toBe(`/games/${family.key}`);
       // A folder of its own, or the game page's route answering for it by name: Karakuri's and Houseki's are the latter, to spare the server function a route's manifests (`CasualFamilyPage`, `HousekiFamilyPage`).
-      const page = readFileSync("src/app/games/[slug]/page.tsx", "utf8");
+      const page = readFileSync("src/app/(site)/games/[slug]/page.tsx", "utf8");
       const answeredBySlug = (family.key === CASUAL_FAMILY_KEY && page.includes("<CasualFamilyPage />")) || (family.key === HOUSEKI_FAMILY_KEY && page.includes("<HousekiFamilyPage />"));
-      expect(existsSync(join("src/app/games", family.key, "page.tsx")) || answeredBySlug, `${family.title} has no page`).toBe(true);
+      expect(existsSync(join("src/app/(site)/games", family.key, "page.tsx")) || answeredBySlug, `${family.title} has no page`).toBe(true);
       expect(gameKeyFor(family.key), `${family.key} is also a game's address`).toBeNull();
     }
   });

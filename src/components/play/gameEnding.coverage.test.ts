@@ -134,7 +134,7 @@ describe("every door offers Continue and New game", () => {
 
   it("shows a live game's front door Continue where the member has a game going, for one small read", () => {
     // The door is mounted from the game's page in its own Suspense section, so the shell stays prerendered.
-    const page = code(read("src/app/games/[slug]/page.tsx"));
+    const page = code(read("src/app/(site)/games/[slug]/page.tsx"));
     expect(page, "the game's page mounts the door that knows the member's game").toMatch(/<Suspense[\s\S]{0,160}?<GamePlayOrContinue\b/);
     // Continue leads to the game going, New game to the set-up screen, which leaves that game in My games.
     const door = code(read("src/components/games/GamePlayOrContinue.tsx"));

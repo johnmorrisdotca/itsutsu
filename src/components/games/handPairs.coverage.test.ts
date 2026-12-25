@@ -53,14 +53,14 @@ const OPERATOR = "An operator's page: the owner reads it, and no member does (AL
 const BRAND_IN_PROSE = "The site's name in kanji, or a word the sentence is about, written inside a sentence: the sentence is the phrase, and it carries this word in both languages";
 
 const EXCEPTIONS: Record<string, { count: number; why: string }> = {
-  "src/app/about/about.bots.tsx": { count: 1, why: "A computer player's name beside its own Japanese name (`native`): two names of one player, which a translation does not touch (bots.ja.constants.ts)" },
-  "src/app/about/about.constants.tsx": { count: 1, why: BRAND_IN_PROSE },
-  "src/app/about/about.links.tsx": { count: 1, why: "The `<jp>` tag of the markup a phrase may carry: sets Japanese words that are the subject of a sentence in the mincho face" },
-  "src/app/about/about.words.tsx": { count: 1, why: "The glossary's first column: the Japanese word IS the thing being explained, and its reading and meaning are in the columns beside it" },
-  "src/app/dice/page.tsx": { count: 1, why: BRAND_IN_PROSE },
+  "src/app/(site)/about/about.bots.tsx": { count: 1, why: "A computer player's name beside its own Japanese name (`native`): two names of one player, which a translation does not touch (bots.ja.constants.ts)" },
+  "src/app/(site)/about/about.constants.tsx": { count: 1, why: BRAND_IN_PROSE },
+  "src/app/(site)/about/about.links.tsx": { count: 1, why: "The `<jp>` tag of the markup a phrase may carry: sets Japanese words that are the subject of a sentence in the mincho face" },
+  "src/app/(site)/about/about.words.tsx": { count: 1, why: "The glossary's first column: the Japanese word IS the thing being explained, and its reading and meaning are in the columns beside it" },
+  "src/app/(site)/dice/page.tsx": { count: 1, why: BRAND_IN_PROSE },
   "src/components/auth/JoinDoor.tsx": { count: 1, why: "The version in three notations (1.2.3 · roman · kanji numerals), a stamp and not a word with its translation" },
-  "src/app/layout.tsx": { count: 1, why: "The name of the font's CSS variable, not a span" },
-  "src/app/page.tsx": { count: 1, why: BRAND_IN_PROSE },
+  "src/app/(site)/layout.tsx": { count: 1, why: "The name of the font's CSS variable, not a span" },
+  "src/app/(site)/page.tsx": { count: 1, why: BRAND_IN_PROSE },
   "src/components/admin/ControlPanel.tsx": { count: 2, why: OPERATOR },
   "src/components/auth/JoinForm.tsx": { count: 1, why: "A heading that is Japanese alone for every reader (合言葉, 締切, ようこそ, 管理), with the plain sentence under it: there is no English half to switch" },
   "src/components/auth/MemberClaimModal.tsx": { count: 1, why: OPERATOR },

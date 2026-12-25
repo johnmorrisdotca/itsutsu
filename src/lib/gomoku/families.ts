@@ -56,7 +56,7 @@ export const RECORDED_FAMILIES: GameFamily[] = GAME_FAMILIES.filter(familyKeepsR
  * no recorded game — Party games, a shelf of guests and the party games at
  * home in it — has an address of its own at `/games/<key>`: an address the
  * gate already reads as the catalogue's, open to anybody, and a folder of its
- * own under `src/app/games` (`families.coverage.test.ts` holds every such
+ * own under `src/app/(site)/games` (`families.coverage.test.ts` holds every such
  * family to one). A party game's own `/family` is not answered: its family
  * already has this one.
  */

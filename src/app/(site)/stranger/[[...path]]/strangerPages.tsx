@@ -5,21 +5,21 @@ import { JoinDoor } from "@/components/auth/JoinDoor";
 import { strangerRouteFor } from "@/lib/stranger/strangerRoutes";
 import { withTabFromPath } from "@/lib/ui/tabs";
 
-import AboutPage, { generateMetadata as aboutMetadata } from "@/app/about/page";
-import DicePage, { generateMetadata as diceMetadata } from "@/app/dice/page";
-import GamesPage, { generateMetadata as gamesMetadata } from "@/app/games/page";
-import GamePage, { generateMetadata as gameMetadata } from "@/app/games/[slug]/page";
-import BackgroundPage, { generateMetadata as backgroundMetadata } from "@/app/games/[slug]/background/page";
-import GameFamilyPage, { generateMetadata as familyMetadata } from "@/app/games/[slug]/family/page";
-import RulesPage, { generateMetadata as rulesMetadata } from "@/app/games/[slug]/rules/page";
-import { generateMetadata as joinMetadata } from "@/app/join/page";
-import Home from "@/app/page";
-import CubeGuidePage, { generateMetadata as cubeMetadata } from "@/app/learn/cube/page";
-import GuidePage, { generateMetadata as guideMetadata } from "@/app/learn/[slug]/page";
-import LearnIndexPage, { generateMetadata as learnMetadata } from "@/app/learn/page";
-import PrivacyPage, { generateMetadata as privacyMetadata } from "@/app/privacy/page";
-import TermsPage, { generateMetadata as termsMetadata } from "@/app/terms/page";
-import ThanksPage, { generateMetadata as thanksMetadata } from "@/app/thanks/page";
+import AboutPage, { generateMetadata as aboutMetadata } from "@/app/(site)/about/page";
+import DicePage, { generateMetadata as diceMetadata } from "@/app/(site)/dice/page";
+import GamesPage, { generateMetadata as gamesMetadata } from "@/app/(site)/games/page";
+import GamePage, { generateMetadata as gameMetadata } from "@/app/(site)/games/[slug]/page";
+import BackgroundPage, { generateMetadata as backgroundMetadata } from "@/app/(site)/games/[slug]/background/page";
+import GameFamilyPage, { generateMetadata as familyMetadata } from "@/app/(site)/games/[slug]/family/page";
+import RulesPage, { generateMetadata as rulesMetadata } from "@/app/(site)/games/[slug]/rules/page";
+import { generateMetadata as joinMetadata } from "@/app/(site)/join/page";
+import Home from "@/app/(site)/page";
+import CubeGuidePage, { generateMetadata as cubeMetadata } from "@/app/(site)/learn/cube/page";
+import GuidePage, { generateMetadata as guideMetadata } from "@/app/(site)/learn/[slug]/page";
+import LearnIndexPage, { generateMetadata as learnMetadata } from "@/app/(site)/learn/page";
+import PrivacyPage, { generateMetadata as privacyMetadata } from "@/app/(site)/privacy/page";
+import TermsPage, { generateMetadata as termsMetadata } from "@/app/(site)/terms/page";
+import ThanksPage, { generateMetadata as thanksMetadata } from "@/app/(site)/thanks/page";
 
 /**
  * THE OPEN PAGES, DRAWN FOR NOBODY IN PARTICULAR.

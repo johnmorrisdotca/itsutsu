@@ -30,7 +30,7 @@ const MY_GAMES_COPY = myGamesCopy(speaker("en"));
 
 // The queue and its panels, read as one: the panel moved to its own file when /play became tabs.
 const LIST = ["MyGamesList.tsx", "MyGamesGroup.tsx"].map((file) => readFileSync(join(process.cwd(), "src/components/mine", file), "utf8")).join("\n");
-const PAGE = readFileSync(join(process.cwd(), "src/app/play/page.tsx"), "utf8");
+const PAGE = readFileSync(join(process.cwd(), "src/app/(site)/play/page.tsx"), "utf8");
 
 describe("opening a capped group", () => {
   /*

@@ -387,7 +387,7 @@ describe("planRetry", () => {
   });
 
   it("refuses a tree with uncommitted tracked changes", () => {
-    expect(planRetry({ ...RELEASE_HEAD, changes: ["src/app/page.tsx"] })).toMatchObject({ ok: false });
+    expect(planRetry({ ...RELEASE_HEAD, changes: ["src/app/(site)/page.tsx"] })).toMatchObject({ ok: false });
   });
 
   it("refuses when package.json at HEAD does not hold the version the subject names", () => {

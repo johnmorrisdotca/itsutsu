@@ -7,7 +7,7 @@ import { PHRASES } from "@/lib/i18n/i18n.constants";
 /**
  * The home page must not hardcode a count the code already knows.
  *
- * `src/app/page.tsx` said "Thirty of them" in plain prose. `GameList.tsx`, one
+ * `src/app/(site)/page.tsx` said "Thirty of them" in plain prose. `GameList.tsx`, one
  * click away at /games/list, computes the true count as
  * `{RULE_VARIANT_LIST.length} games in {GAME_FAMILIES.length} families` — 39
  * in 11, live. Two anonymous pages contradicting each other about the same
@@ -18,7 +18,7 @@ import { PHRASES } from "@/lib/i18n/i18n.constants";
  * rendering the page.
  */
 
-const SOURCE = readFileSync("src/app/page.tsx", "utf8");
+const SOURCE = readFileSync("src/app/(site)/page.tsx", "utf8");
 
 describe("the home page computes its own game count rather than writing it down", () => {
   it("has the page to check, so a passing run means something", () => {

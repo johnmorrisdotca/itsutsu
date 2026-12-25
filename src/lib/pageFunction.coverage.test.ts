@@ -386,7 +386,7 @@ describe("the pages' server function", () => {
    * eleven: 1.4 MB of the function. Nothing is drawn or run by the import.
    */
   it("has the root layout name what the header reads", () => {
-    const layout = files.get("src/app/layout.tsx");
+    const layout = files.get("src/app/(site)/layout.tsx");
     expect(layout?.reaches).toContain("src/lib/history/headerCounts.ts");
   });
 
@@ -397,7 +397,7 @@ describe("the pages' server function", () => {
    * marks): 0.7 MB of the function, measured 2026-10-05.
    */
   it("has the root layout name the header", () => {
-    const layout = files.get("src/app/layout.tsx");
+    const layout = files.get("src/app/(site)/layout.tsx");
     expect(layout?.reaches).toContain("src/components/layout/SiteHeader.tsx");
   });
 

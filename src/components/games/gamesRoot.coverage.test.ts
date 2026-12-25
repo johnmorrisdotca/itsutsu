@@ -24,9 +24,9 @@ import { describe, expect, it } from "vitest";
  * about what the source leads to rather than about pixels.
  */
 
-const GAMES_ROOT = "src/app/games/page.tsx";
+const GAMES_ROOT = "src/app/(site)/games/page.tsx";
 const CATALOGUE = "src/components/games/GameCatalogue.tsx";
-const GAME_PAGE = "src/app/games/[slug]/page.tsx";
+const GAME_PAGE = "src/app/(site)/games/[slug]/page.tsx";
 const NAV = "src/components/layout/NavLinks.tsx";
 const FOOTER = "src/components/layout/SiteFooter.tsx";
 const GAME_NAME = "src/components/games/GameName.tsx";
@@ -119,16 +119,16 @@ describe("the learning shelf is reachable without a Learn link", () => {
       /key: "learn"[^}]*href: "\/learn"/,
     );
     expect(read("src/components/games/GameCatalogue.tsx"), "and the games page draws that strip").toContain("<Tabs tabs={GAMES_TABS}");
-    expect(read("src/app/learn/page.tsx"), "which the shelf draws too, with itself open").toContain('active="learn"');
+    expect(read("src/app/(site)/learn/page.tsx"), "which the shelf draws too, with itself open").toContain('active="learn"');
   });
 
   it("the lessons keep their own addresses", () => {
     // Only the index's route into the site moved. /learn/<slug> is untouched,
     // and a game's rules page still names the guides that cover it.
-    expect(read("src/app/learn/[slug]/page.tsx"), "a lesson is still at /learn/<slug>").toContain(
+    expect(read("src/app/(site)/learn/[slug]/page.tsx"), "a lesson is still at /learn/<slug>").toContain(
       "PageProps<\"/learn/[slug]\">",
     );
-    expect(read("src/app/games/[slug]/rules/page.tsx"), "and a game's rules still name its guides").toContain(
+    expect(read("src/app/(site)/games/[slug]/rules/page.tsx"), "and a game's rules still name its guides").toContain(
       "/learn/${guide.slug}",
     );
   });

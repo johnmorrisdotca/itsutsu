@@ -1,4 +1,4 @@
-import { ABOUT_CHAPTERS } from "@/app/about/about.chapters";
+import { ABOUT_CHAPTERS } from "@/app/(site)/about/about.chapters";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 
 /**

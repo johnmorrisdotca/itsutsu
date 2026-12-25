@@ -4,7 +4,7 @@ import { showsTestMembers } from "@/lib/testMode/testMode";
  * SHOWN ON EVERY PAGE WHILE TEST MODE IS ON, so the operator can never forget
  * they are looking at a site with 1000 simulated members mixed into every
  * list — the owner: "so that I always know". In the root layout
- * (`src/app/layout.tsx`) rather than on any one page, which is the only way
+ * (`src/app/(site)/layout.tsx`) rather than on any one page, which is the only way
  * "every page" is actually true rather than a promise that drifts the day a
  * new page is added and nobody remembers this banner.
  *

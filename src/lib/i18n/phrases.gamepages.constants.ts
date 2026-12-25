@@ -1,5 +1,5 @@
 /**
- * gamepages.*: the chrome of the game pages at /games and under it, and of the lists and panels they draw (`src/app/games/`, `src/components/games/`).
+ * gamepages.*: the chrome of the game pages at /games and under it, and of the lists and panels they draw (`src/app/(site)/games/`, `src/components/games/`).
  *
  * One area of the phrase catalogue, joined into `PHRASES` by `i18n.constants.ts`.
  * A new area is a new `phrases.<area>.constants.ts` and one line there.

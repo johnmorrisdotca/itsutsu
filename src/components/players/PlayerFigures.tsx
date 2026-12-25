@@ -10,7 +10,7 @@ import type { ShownRating } from "./recordTable.types";
 /**
  * THE HEADLINE FIGURES OF A PERSON'S PAGE: rating, played, the record, the rate.
  *
- * Split out of `src/app/players/[slug]/page.tsx` when the standing block went
+ * Split out of `src/app/(site)/players/[slug]/page.tsx` when the standing block went
  * in under it and the page crossed the 500-line gate. The gate is there to
  * catch a file doing too many jobs, and this was one of them: the page decides
  * WHO it is about and WHICH games are being counted, and this draws the row of

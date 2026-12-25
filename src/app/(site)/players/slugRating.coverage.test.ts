@@ -19,7 +19,7 @@ import { describe, expect, it } from "vitest";
  * that went wrong, rather than rendering the page against a database.
  */
 
-const SOURCE = readFileSync("src/app/players/[slug]/page.tsx", "utf8");
+const SOURCE = readFileSync("src/app/(site)/players/[slug]/page.tsx", "utf8");
 
 describe("a player's own page never prints an unearned default rating", () => {
   it("has the page to check, so a passing run means something", () => {

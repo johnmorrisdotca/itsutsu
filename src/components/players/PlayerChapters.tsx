@@ -21,7 +21,7 @@ import type { PlayerChaptersProps } from "./playerPage.types";
  * EVERYTHING BELOW A PLAYER'S HEADER: the record added up across every site,
  * the tabs, and the chapter the tabs have open.
  *
- * Split out of `src/app/players/[slug]/page.tsx` when that page reached the
+ * Split out of `src/app/(site)/players/[slug]/page.tsx` when that page reached the
  * file-size gate. The header — the name, the record figures and the standing
  * under them — stays on the page, where `xpColumn.coverage.test.ts` and
  * `recordLevel.coverage.test.ts` read it; this is the part of the page that

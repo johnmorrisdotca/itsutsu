@@ -292,11 +292,11 @@ describe("every party game is finished, not just declared", () => {
     expect(slugFor(kind)).toBe(PARTY_SLUGS[kind]);
     expect(slugFor(kind)).toMatch(/^[a-z0-9-]+$/);
     expect(gameKeyFor(PARTY_SLUGS[kind])).toBe(kind);
-    expect(read("src/app/games/[slug]/page.tsx"), "the front door answers a party game").toContain("<PartyFrontDoor");
-    expect(read("src/app/games/[slug]/rules/page.tsx"), "the rules page answers a party game").toContain("partyRulesPage(");
-    expect(read("src/app/games/[slug]/pass-and-play/page.tsx"), "the table answers a party game").toContain("PARTY_KIND_TABLES[");
+    expect(read("src/app/(site)/games/[slug]/page.tsx"), "the front door answers a party game").toContain("<PartyFrontDoor");
+    expect(read("src/app/(site)/games/[slug]/rules/page.tsx"), "the rules page answers a party game").toContain("partyRulesPage(");
+    expect(read("src/app/(site)/games/[slug]/pass-and-play/page.tsx"), "the table answers a party game").toContain("PARTY_KIND_TABLES[");
     // And a game going waits on My games' Pass and play tab, through the card its table names.
-    expect(read("src/app/play/page.tsx"), "My games lists every party game's card").toContain("PARTY_KIND_TABLES[kind]");
+    expect(read("src/app/(site)/play/page.tsx"), "My games lists every party game's card").toContain("PARTY_KIND_TABLES[kind]");
   });
 
   it.each(PARTY_KIND_LIST)("%s is driven by at least one browser spec", (kind: PartyKind) => {

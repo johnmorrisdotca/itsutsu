@@ -13,7 +13,7 @@ test.describe("terms of play", () => {
   test.use({ storageState: { cookies: [], origins: [] } });
 
   test("a stranger reads every section, and the contact address is a link", async ({ page }) => {
-    const { TERMS_OUTLINE } = await import("../src/app/terms/terms.constants");
+    const { TERMS_OUTLINE } = await import("../src/app/(site)/terms/terms.constants");
     const { PHRASES_TERMS } = await import("../src/lib/i18n/phrases.terms.constants");
     const headings = TERMS_OUTLINE.map((section) => PHRASES_TERMS[section.heading as keyof typeof PHRASES_TERMS]);
     const response = await page.goto("/terms");
@@ -47,7 +47,7 @@ test.describe("terms of play", () => {
   });
 
   test("a reader of Japanese is told at the head that the English version governs, and reads every section in Japanese", async ({ page }) => {
-    const { TERMS_OUTLINE } = await import("../src/app/terms/terms.constants");
+    const { TERMS_OUTLINE } = await import("../src/app/(site)/terms/terms.constants");
     const { JA_DRAFTED_TERMS } = await import("../src/lib/i18n/dictionaries/ja.drafted.terms.constants");
     await page.goto("/terms");
     await page.getByTestId("language-picker").locator('[data-locale="ja"]').click();

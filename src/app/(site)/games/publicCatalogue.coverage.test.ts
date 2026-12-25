@@ -28,8 +28,8 @@ import { describe, expect, it } from "vitest";
  * The stranger's half lives in its own file beside the page, moved out whole
  * when the page reached the 500-line gate; the lobby's half is still the page.
  */
-const SOURCE = readFileSync("src/app/games/PublicCatalogue.tsx", "utf8");
-const LOBBY = readFileSync("src/app/games/page.tsx", "utf8");
+const SOURCE = readFileSync("src/app/(site)/games/PublicCatalogue.tsx", "utf8");
+const LOBBY = readFileSync("src/app/(site)/games/page.tsx", "utf8");
 /* Where the stranger's figures are read and shaped, and kept for an hour. */
 const KEPT = readFileSync("src/lib/catalogue/publicCatalogueStats.ts", "utf8");
 

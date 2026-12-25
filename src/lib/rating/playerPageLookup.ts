@@ -8,7 +8,7 @@ import { fetchPlayer } from "@/lib/rating/players";
 /**
  * WHO A PLAYER'S ADDRESS NAMES: the member, their rating row and their record.
  *
- * Split out of `src/app/players/[slug]/page.tsx` when that page reached the
+ * Split out of `src/app/(site)/players/[slug]/page.tsx` when that page reached the
  * file-size gate. Deciding who an address means is one job and drawing their
  * page is another; the page asks this and draws whatever it answers.
  */

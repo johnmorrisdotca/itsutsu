@@ -51,8 +51,8 @@ function calls(source: string): string[] {
  * that one person — or a list whose marks come from elsewhere.
  */
 const UNMARKED: Record<string, { count: number; why: string }> = {
-  "src/app/games/[slug]/match/[id]/FiledMatchPage.tsx": { count: 2, why: "the game's title, 'Sakura vs Kuro': a heading" },
-  "src/app/messages/[memberId]/page.tsx": { count: 1, why: "'Messages with Sakura': a sentence heading the thread" },
+  "src/app/(site)/games/[slug]/match/[id]/FiledMatchPage.tsx": { count: 2, why: "the game's title, 'Sakura vs Kuro': a heading" },
+  "src/app/(site)/messages/[memberId]/page.tsx": { count: 1, why: "'Messages with Sakura': a sentence heading the thread" },
   "src/components/history/RivalryBoard.tsx": { count: 1, why: "the rivalry's two names as its headline, each with its level drawn large beside it" },
   "src/components/puzzles/PuzzleSolvePage.tsx": { count: 2, why: "whose solve this is, in the page's heading and its caption" },
   "src/components/puzzles/PuzzleRacePage.tsx": { count: 1, why: "a race's two seats, each named as the heading of its card" },

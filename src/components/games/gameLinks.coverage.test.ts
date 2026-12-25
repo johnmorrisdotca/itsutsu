@@ -228,14 +228,14 @@ describe("a count of games is the way into those games", () => {
      * and both sentences link to /games, which is the whole catalogue —
      * every game the number counted, which is the promise this rule is about.
      */
-    "src/app/about/about.games.tsx": "counts rule sets, not matches",
-    "src/app/about/about.more.tsx": "counts rule sets, not matches",
+    "src/app/(site)/about/about.games.tsx": "counts rule sets, not matches",
+    "src/app/(site)/about/about.more.tsx": "counts rule sets, not matches",
     // Getting started and the catalogue's charts count games and families the
     // same way, and link to /games, the whole catalogue those counts were read from.
-    "src/app/about/about.start.tsx": "counts rule sets, not matches",
-    "src/app/about/about.charts.tsx": "counts rule sets, not matches",
+    "src/app/(site)/about/about.start.tsx": "counts rule sets, not matches",
+    "src/app/(site)/about/about.charts.tsx": "counts rule sets, not matches",
     // "a match of two, four or six games": the sizes a paired match may be set up at, read from MATCH_SIZES.
-    "src/app/about/about.play.tsx": "names the sizes a paired match allows, not games played",
+    "src/app/(site)/about/about.play.tsx": "names the sizes a paired match allows, not games played",
     /*
      * The measured round robin on the About page, for exactly the reason
      * `LadderStrength.tsx` below carries: those games were played in memory,
@@ -247,7 +247,7 @@ describe("a count of games is the way into those games", () => {
      * came from instead.
      */
     "src/components/about/MeasuredGrades.tsx": "played in memory, kept nowhere",
-    "src/app/about/about.bots.tsx": "played in memory, kept nowhere",
+    "src/app/(site)/about/about.bots.tsx": "played in memory, kept nowhere",
     // The graph beside that table, drawn from the same round robin.
     "src/components/about/GradeLadderGraph.tsx": "played in memory, kept nowhere",
     /*

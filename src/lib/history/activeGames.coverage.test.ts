@@ -106,7 +106,7 @@ describe("every door a member gets a board through asks the limit", () => {
     for (const door of [
       "src/app/api/games/live/route.ts",
       "src/app/api/games/[id]/sit/route.ts",
-      "src/app/games/[slug]/match/[id]/seat/[token]/route.ts",
+      "src/app/(site)/games/[slug]/match/[id]/seat/[token]/route.ts",
     ]) {
       const file = SEATING.find((entry) => entry.path === door);
       expect(file, `${door} has moved or stopped seating anybody — find where it went`).toBeDefined();

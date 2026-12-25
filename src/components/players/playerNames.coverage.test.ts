@@ -45,12 +45,12 @@ const ALLOWED: Record<string, Partial<Record<Piece, { times: number; why: string
     CountryMark: { times: 1, why: "the one component that draws a name" },
     MemberKindBadge: { times: 1, why: "the one component that draws a name" },
   },
-  "src/app/players/[slug]/page.tsx": {
+  "src/app/(site)/players/[slug]/page.tsx": {
     shownName: { times: 1, why: "the member's own page heading: the name is the title, not a link to itself" },
     CountryMark: { times: 1, why: "beside that heading, with the country in words" },
     MemberKindBadge: { times: 1, why: "beside that heading" },
   },
-  "src/app/games/[slug]/match/[id]/MatchPage.tsx": {
+  "src/app/(site)/games/[slug]/match/[id]/MatchPage.tsx": {
     shownName: { times: 1, why: "a name inside a sentence, where a badge would read as a typo" },
   },
   "src/components/live/SharedGameFooter.tsx": {

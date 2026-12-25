@@ -66,7 +66,7 @@ Three services beyond the database:
 | `src/proxy.ts` | The gate every request passes. Next 16's name for middleware |
 | `src/app/` | Pages, layouts and route handlers |
 | `src/app/api/` | The HTTP API, one `route.ts` per endpoint |
-| `src/app/games/[slug]/` | A game's own pages: its front door, rules, family, standings, a board, a match |
+| `src/app/(site)/games/[slug]/` | A game's own pages: its front door, rules, family, standings, a board, a match |
 | `src/components/` | UI by area: `board/`, `game/` (one screen), `live/` (shared games), `players/`, `xp/` and more |
 | `src/lib/gomoku/` | The engine, analysis, notation, replay, the computer players' search. Pure |
 | `@johnmorrisdotca/narabe` | Narabe, the engine, an open-source package in its own repository and a dependency at a released version: the rule modules it consults (lines, forbidden shapes, captures, flips, jumps, Go, Hex, openings, handicaps), the rules tables, and the simulator. `src/lib/gomoku/` re-exports it at the old paths |
@@ -237,7 +237,7 @@ The main endpoints:
 
 Some writes from the operator's pages use Server Functions rather than routes
 (the board, in `src/lib/backlog/backlog.actions.ts`, and asking for an invite,
-in `src/app/join/askForInvite.actions.ts`).
+in `src/app/(site)/join/askForInvite.actions.ts`).
 
 ## Embedding the board
 

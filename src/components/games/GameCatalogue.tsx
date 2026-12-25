@@ -21,7 +21,7 @@ import { speaker, type Speaker } from "@/lib/i18n/i18n";
 import type { Locale } from "@/lib/i18n/i18n.types";
 
 import { FamilyBody } from "@/components/games/FamilyBody";
-import { loadFamilyCards } from "@/app/games/familyCards.action";
+import { loadFamilyCards } from "@/app/(site)/games/familyCards.action";
 import { FamilyFold } from "@/components/games/FamilyFold";
 import { familyOpenAt, isFamilyFoldKey, type FamilyFoldKey, type KeptFolds } from "@/lib/catalogue/familyFolds";
 import type { CatalogueFamily, GameCard, GameCardKind } from "./games.types";

@@ -2,7 +2,7 @@
  * privacy.*: the Privacy page, sentence by sentence (ENJA-11).
  *
  * Every line is a claim the site has to keep, so each is held to the code it describes by
- * `src/app/privacy/privacy.coverage.test.ts`, which reads these English sentences. The section order, the ids and
+ * `src/app/(site)/privacy/privacy.coverage.test.ts`, which reads these English sentences. The section order, the ids and
  * the kanji beside each heading are `privacy.constants.ts`; the words are here. `{contact}` is the site's one
  * address, `{wordsAccount}` the sentence about a words-only account with the lifetime the cookie really has, so the
  * figure is never typed into a sentence.
