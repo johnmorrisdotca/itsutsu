@@ -629,13 +629,12 @@ of every such email that works without signing in, so the link carries a token
 of its own kind naming one member and one kind of email, checked by
 `verifyStopToken`, and the page and route re-check it and can do nothing but
 switch that member's email off or back on. Neither exception is shuttered for
-maintenance. The page reads the language of the member its token names, and a
-language asked for there (`?lang=`) is remembered like anywhere else, on the yes
-side of the decision (`rememberLanguage` wraps the `next()`); it decides nothing.
+maintenance. The page reads the language of the member its token names, or the
+one picked on it (`chooseLanguage`).
 
 **The open pages are answered from a kept copy, after the gate's yes.** A reader
 with no session who asks for one of the pages the gate opens is rewritten, by
-`strangerRewrite` inside `carryOn`, to a copy of that page drawn at most once an
+`answerOpenPage` inside `carryOn`, to a copy of that page drawn at most once an
 hour (`app/stranger/[[...path]]`); see "Open Pages Are Kept For Strangers" below.
 It wraps the `next()` a decision had already reached, reads no database, and can
 only ever send a request to a page it was already allowed to read.
@@ -1414,21 +1413,19 @@ as listed by `strangerRouteFor` (`src/lib/stranger/strangerRoutes.ts`): `/`,
 `/join`, `/about` and its chapters, `/learn` and its guides, `/games` and its
 cards and list views, `/games/<slug>` with its rules, family and background,
 `/privacy`, `/terms`, `/thanks` and `/dice`. A request for one of them with no
-session cookie, no Google sign-in cookie, in English (the site's default), and
-with no query that changes the page, is rewritten by the gate to
+session cookie, no Google sign-in cookie, and with no query that changes the
+page, is rewritten by the gate to
 `/stranger/<the same address>`: one optional catch-all route
-(`src/app/stranger/[[...path]]`), `force-static`, `revalidate = 3600`, which
+(`src/app/(site)/stranger/[[...path]]`), `force-static`, `revalidate = 3600`, which
 draws the same page function the live route does (`strangerPages.tsx`) and
 keeps the result. A visit costs no render and no query; the CDN serves it. The
 address in the reader's bar never changes.
 
 **Why `force-static` is the whole trick.** Inside a route drawn ahead of time a
-cookie and a header read as empty, so `currentSession()` says nobody and
-`currentLocale()` says English, which is exactly what the gate guarantees about
-a request it sends there. No page was made cacheable by editing it; the live
-pages are untouched and a member, the operator, a reader with a stale cookie, a
-reader of Japanese, and anybody on an address that reads its query are answered
-live as they always were.
+cookie and a header read as empty, so `currentSession()` says nobody, which is
+exactly what the gate guarantees about a request it sends there. No page was
+made cacheable by editing it; a member, the operator, a reader with a stale
+cookie, and anybody on an address that reads its query are answered live.
 
 **Rules for anyone touching this.**
 
@@ -1439,12 +1436,17 @@ live as they always were.
   and `JoinForm`'s `nextFromAddress` do. `strangerCache.coverage.test.ts` holds
   the route's shape; reading the page as a stranger with no session is the check
   for the rest.
-- **Only the language the copy is in is kept.** The root layout draws
-  `<html lang>` from the request, and a copy has none, so a reader of Japanese
-  is answered live and is always shown Japanese. A second kept language is a
-  second tree with its own root layout (`next/root-params`), not a flag.
+- **An open page has one address a language** (`src/lib/i18n/addresses.ts`):
+  English plain, the rest under `/<code>`, and the address alone decides, for a
+  stranger and a member. Before it, only English was kept and every other reader
+  cost a render per visit, and one address said two things to a search engine.
+  The pages live in `app/(site)`, with `app/in/[lang]` as a second root layout:
+  a copy has no request to read a language from, so its route says it
+  (`next/root-params`). A move inside the browser between pages in two languages
+  keeps the old root layout, so `AddressLanguage` reloads it.
 - **A new open page is added in three places or it stays live:** the gate's
-  list (`proxy.ts`), `strangerRouteFor`, and `strangerPageFor`. Only slugs the
+  list (`proxy.ts`), `strangerRouteFor`, and `strangerPageFor`, and in
+  `isOpenPage` or it has no address in another language. Only slugs the
   site has are kept, so an address that is no page cannot grow the store; a page
   that reads its query is `READS_QUERY` and kept only with none.
 - **Read the pathname with `useSitePathname`**, never `usePathname`: inside a

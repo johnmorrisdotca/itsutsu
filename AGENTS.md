@@ -552,12 +552,11 @@ overrides any default your harness gives you:
     (Canada's anti-spam law). The token names one member and one kind of
     email, is checked by `verifyStopToken`, and the page and route re-check it
     and can do nothing but switch that member's email off or back on. The page
-    reads the language of the member its token names, and a language asked for
-    there (`?lang=`) is remembered on the yes side of the decision
-    (`rememberLanguage` wraps the `next()`); it decides nothing.
+    reads the language of the member its token names, or the one picked on it
+    (`chooseLanguage`).
   - Neither exception is shuttered for maintenance.
 - **The open pages are answered from a kept copy, after the gate's yes**:
-  `strangerRewrite` inside `carryOn` rewrites a reader with no session to
+  `answerOpenPage` inside `carryOn` rewrites a reader with no session to
   `app/stranger/[[...path]]`. It wraps the `next()` a decision had already
   reached, reads no database, and can only send a request to a page it was
   already allowed to read. See "Open Pages Are Kept For Strangers".
@@ -1189,16 +1188,15 @@ read, as listed by `strangerRouteFor` (`src/lib/stranger/strangerRoutes.ts`):
 `/`, `/join`, `/about` and its chapters, `/learn` and its guides, `/games` and
 its cards and list views, `/games/<slug>` with its rules, family and
 background, `/privacy`, `/terms`, `/thanks` and `/dice`. A request for one of
-them with no session cookie, no Google sign-in cookie, in English (the site's
-default), and with no query that changes the page, is rewritten by the gate to
+them with no session cookie, no Google sign-in cookie, and with no query that
+changes the page, is rewritten by the gate to
 `/stranger/<the same address>`: one optional catch-all route
 (`src/app/(site)/stranger/[[...path]]`), `force-static`, `revalidate = 3600`, which
 draws the same page function the live route does (`strangerPages.tsx`) and
 keeps the result. The address in the reader's bar never changes. Inside it a
-cookie and a header read as empty, so `currentSession()` says nobody and
-`currentLocale()` says English. A member, the operator, a reader with a stale
-cookie, a reader of Japanese, and anybody on an address that reads its query
-are answered live.
+cookie and a header read as empty, so `currentSession()` says nobody. A
+member, the operator, a reader with a stale cookie, and anybody on an address
+that reads its query are answered live.
 
 - **A kept page never reads a request.** No `cookies()`, `headers()` or
   `searchParams` of its own in what `strangerPages.tsx` calls, and a thing that
@@ -1207,11 +1205,16 @@ are answered live.
   and `JoinForm`'s `nextFromAddress` do. `strangerCache.coverage.test.ts` holds
   the route's shape; reading the page as a stranger with no session is the check
   for the rest.
-- **Only the language the copy is in is kept.** A reader of Japanese is
-  answered live. A second kept language is a second tree with its own root
-  layout (`next/root-params`), not a flag.
+- **An open page has one address a language,** and the address alone decides
+  it: English plain, the rest under `/<code>` (`src/lib/i18n/addresses.ts`), no
+  cookie or browser header. The gate decides on the plain address. Their kept
+  copies are `app/in/[lang]`, a second root layout (`next/root-params`).
+- **A language comes from `OFFERED_LOCALES`,** so one added there gets its
+  addresses, kept copies and links at once; a waiting one has none. Link with
+  `components/ui/Link` or `useLocalePath`, never `next/link` or a bare `<a>`.
 - **A new open page is added in three places or it stays live:** the gate's
-  list (`proxy.ts`), `strangerRouteFor`, and `strangerPageFor`. Only slugs the
+  list (`proxy.ts`), `strangerRouteFor`, and `strangerPageFor`, and in
+  `isOpenPage` or it has no address in another language. Only slugs the
   site has are kept; a page that reads its query is `READS_QUERY` and kept only
   with none.
 - **Read the pathname with `useSitePathname`**, never `usePathname`: inside a

@@ -1527,7 +1527,8 @@ games: `/games`, every game's page, its rules, family and background, `/about`,
 needs a signed session cookie, enforced in `src/proxy.ts` before a route is
 reached, so a new endpoint is private by default rather than private only if
 someone remembers to guard it. A reader with no session is answered the open pages from a copy kept
-for an hour (`src/lib/stranger/`), so a crawler's visit costs no render. A visitor who knows nobody here can ask for an
+for an hour (`src/lib/stranger/`), so a crawler's visit costs no render. Each open page has an address for
+each language offered (English plain, Japanese under `/ja`), and the address alone decides its language. A visitor who knows nobody here can ask for an
 invite from `/join`; the request is emailed to the site's owner, behind caps
 of its own so a script cannot spend the site's email (`inviteRequest.ts`).
 
