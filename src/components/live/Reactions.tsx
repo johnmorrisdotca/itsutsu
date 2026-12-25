@@ -86,6 +86,7 @@ export function ReactionBar({
         disabled={disabled}
         onChange={(event) => setText(event.target.value)}
         onKeyDown={(event) => {
+          if (event.nativeEvent.isComposing || event.keyCode === 229) return;
           if (event.key === "Enter" && text.trim() !== "") send(REACTIONS[0].emoji);
         }}
         placeholder={say.say("live.reactPlaceholder")}
