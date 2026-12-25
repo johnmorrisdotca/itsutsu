@@ -6,6 +6,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
 import { BUTTON_BASE, BUTTON_QUIET, TAP_HEIGHT } from "@/components/ui/ui.constants";
 import { keepEveryGame, type KeepProgress } from "@/lib/offline/keepAll";
 import { offlineGameAddresses } from "@/lib/offline/offlineGames";
+import { useLocalePath } from "@/components/ui/Link";
 import { canKeep, forgetEverythingKept } from "@/lib/offline/offlineKeeper";
 
 /** What was kept the last time every game was, on this device. */
@@ -54,13 +55,14 @@ export function megabytes(bytes: number): string {
 export function KeepAllOffline() {
   const say = useSpeaker();
   const running = useKeeperRunning();
+  const localePath = useLocalePath();
   const [progress, setProgress] = useState<KeepProgress | null>(null);
   const [kept, setKept] = useState<Kept | null | undefined>(undefined);
   if (!running) return null;
   const shown = kept === undefined ? readKept() : kept;
 
   async function keepAll() {
-    const addresses = offlineGameAddresses();
+    const addresses = offlineGameAddresses().map(localePath);
     setProgress({ done: 0, total: addresses.length, bytes: 0 });
     const ended = await keepEveryGame(addresses, setProgress);
     const record: Kept = { bytes: ended.bytes, at: new Date().toISOString() };

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "@/components/ui/Link";
+import Link, { useLocalePath } from "@/components/ui/Link";
 import { useRouter } from "next/navigation";
 import { useQueryClient } from "@tanstack/react-query";
 import { signIn } from "next-auth/react";
@@ -71,6 +71,7 @@ export function JoinForm({
   notice?: string;
 }) {
   const router = useRouter();
+  const localePath = useLocalePath();
   const queryClient = useQueryClient();
   const say = useSpeaker();
   const hydrated = useHydrated();
@@ -137,7 +138,8 @@ export function JoinForm({
        */
       const landed = (await response.json().catch(() => null)) as { welcome?: boolean } | null;
       queryClient.clear();
-      router.replace(landed?.welcome === true ? `/me?welcome=1&next=${encodeURIComponent(next)}` : next);
+      const landing = localePath(next);
+      router.replace(landed?.welcome === true ? `/me?welcome=1&next=${encodeURIComponent(landing)}` : landing);
       router.refresh();
     } catch {
       setError(say.say("auth.join.unreachable"));
@@ -193,7 +195,7 @@ export function JoinForm({
           <button
             type="button"
             // NextAuth starts sign-in from a POST with its CSRF token; a plain link only bounces back here.
-            onClick={() => void signIn("google", { callbackUrl: `/api/session/google?next=${next}` })}
+            onClick={() => void signIn("google", { callbackUrl: `/api/session/google?next=${localePath(next)}` })}
             className={`${BUTTON_BASE} ${BUTTON_STRONG} w-full py-2`}
             data-testid="google-signin"
             data-next={next}

@@ -1,5 +1,6 @@
 import type { Speaker } from "@/lib/i18n/i18n";
 import { weave } from "@/lib/i18n/weave";
+import { addressFor } from "@/lib/i18n/addresses";
 import { GameName } from "@/components/games/GameName";
 import { BOT_MEMBERS } from "@/lib/bots/bots.constants";
 import { builtLadderFingerprint } from "@/lib/gomoku/ladderFingerprint.built";
@@ -158,7 +159,7 @@ export function GradeLadderGraph({ say }: { say: Speaker }) {
           return (
             <g key={game.variant}>
               {/* A game's name is the way to that game, in a chart as anywhere: an SVG link. */}
-              <a href={gamePath(game.variant)}>
+              <a href={addressFor(say.locale, gamePath(game.variant))}>
                 <text
                   x={4}
                   y={PAD.top + heading * ROW + 14}

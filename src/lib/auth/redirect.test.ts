@@ -21,6 +21,14 @@ describe("safeDestination", () => {
     },
   );
 
+  it.each(["/\t/evil.test", "/\n/evil.test", "/\r\\evil.test"])("refuses %j, which a browser reads as another host", (input) => {
+    expect(safeDestination(input)).toBe("/games");
+  });
+
+  it.each(["/ja//evil.test", "/ja/\\evil.test", "/ja/%2F%2Fevil.test", "/%2F%2Fevil.test", "/%5Cevil.test"])("leaves %j on this site", (input) => {
+    expect(new URL(safeDestination(input), "https://itsutsu.com").host).toBe("itsutsu.com");
+  });
+
   it("refuses an absolute URL", () => {
     for (const input of ["https://evil.test", "http://evil.test", "javascript:alert(1)"]) {
       expect(safeDestination(input)).toBe("/games");

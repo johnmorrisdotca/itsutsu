@@ -53,9 +53,10 @@ const PATIENCE_MS = 6000;
  * device are read from the device, so they are current offline too), the
  * games list in its views, a game's front door, its set-up, its practice board
  * or solve, and its pass-and-play table. And the dice roller, which rolls in
- * the browser and so needs nothing from the site once kept.
+ * the browser and so needs nothing from the site once kept. An open page in
+ * another language has its code in front, and is kept under that address.
  */
-const KEPT_PAGE = /^\/(play|dice|games(\/(cards|list|party|new))?|games\/[^/]+(\/(new|play|pass-and-play))?)?$/;
+const KEPT_PAGE = /^(\/(ja|zh-Hans|zh-Hant|de|fr|es|ko)(?=\/|$))?(\/(play|dice|games(\/(cards|list|party|new))?|games\/[^/]+(\/(new|play|pass-and-play))?)?)?$/;
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

@@ -9,6 +9,7 @@ import { gamePath } from "../gomoku/slugs";
 import { filesNamedIn } from "./keepAll";
 import { offlineGameAddresses } from "./offlineGames";
 import { KEEPER_SCRIPT, KEPT_FILES_CACHE, KEPT_PAGES_CACHE, KEPT_PICTURES_CACHE, OFFLINE_PAGE, keptGamesFrom } from "./offlineKeeper";
+import { DEFAULT_LOCALE, LOCALE_LIST } from "@/lib/i18n/i18n.constants";
 
 describe("keptGamesFrom", () => {
   it("names each game held by the address it is played at, the latest kept, with no seed", () => {
@@ -58,6 +59,15 @@ describe("the keeper and the pages agree", () => {
   it("answers with the offline page this module names, at the address this module registers", () => {
     expect(keeper).toContain(`const OFFLINE_PAGE = "${OFFLINE_PAGE}";`);
     expect(KEEPER_SCRIPT).toBe("/sw.js");
+  });
+
+  it("knows every language an open page can be addressed in, so those pages are kept too", () => {
+    const codes = LOCALE_LIST.filter((locale) => locale !== DEFAULT_LOCALE).join("|");
+    expect(keeper).toContain(`(${codes})`);
+    expect(offline).toContain(`(${codes})`);
+    const keptPage = new RegExp(/const KEPT_PAGE = \/(.*)\/;/.exec(keeper)![1]);
+    for (const path of ["/", "/ja", "/games", "/ja/games", "/zh-Hant/games/hex", "/ko/dice"]) expect(keptPage.test(path), path).toBe(true);
+    for (const path of ["/history", "/ja/history", "/jax/games", "/api/games"]) expect(keptPage.test(path), path).toBe(false);
   });
 
   it("never answers the site's API from what it kept", () => {

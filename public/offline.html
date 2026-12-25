@@ -47,6 +47,8 @@
     const PLAY = /^\/games\/[^/]+\/(play|pass-and-play)$/;
     const list = document.getElementById("kept-list");
     const seen = new Set();
+    const language = /^\/(ja|zh-Hans|zh-Hant|de|fr|es|ko)(?=\/|$)/.exec(location.pathname);
+    if (language) document.querySelector(".row a.button").href = language[0] + "/games";
     try {
       const cache = await caches.open("itsutsu-pages-v1");
       const keys = (await cache.keys()).reverse();

@@ -3,7 +3,7 @@
 import { ReadyOffline } from "@/components/offline/ReadyOffline";
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
-import Link from "@/components/ui/Link";
+import Link, { useLocalePath } from "@/components/ui/Link";
 
 import { gamePath } from "@/lib/gomoku/slugs";
 import { useRouter, useSearchParams } from "next/navigation";
@@ -58,6 +58,7 @@ export function GameCards({
 }) {
   const say = useSpeaker();
   const router = useRouter();
+  const localePath = useLocalePath();
   const pathname = useSitePathname();
   const params = useSearchParams();
   const chosen = (params.get("letter") ?? "").toUpperCase();
@@ -74,7 +75,7 @@ export function GameCards({
     if (value === "" || value === current) next.delete(key);
     else next.set(key, value);
     const search = next.toString();
-    router.replace(search === "" ? pathname : `${pathname}?${search}`);
+    router.replace(localePath(search === "" ? pathname : `${pathname}?${search}`));
   };
   const choose = (letter: string) => set("letter", letter, chosen);
   const chooseKind = (next: string) => set("kind", next, kind);
