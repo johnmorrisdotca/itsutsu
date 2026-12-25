@@ -1,0 +1,67 @@
+{
+  "chrome": {
+    "stage": "Beta",
+    "betaTitle": "{site} ist in der Beta. Fast täglich kommt Neues hinzu, und wir arbeiten noch an den Feinheiten. Hier danken wir allen, die beim Testen helfen.",
+    "homeLink": "{site} Startseite",
+    "tagline": "Fünf in einer Reihe und die Spiele, die daraus entstanden sind.",
+    "versionTitle": "Neuerungen in Version {version}",
+    "siteDescription": "{site}: Gomoku, Renju, Connect6 und verwandte Linien- und Rasterspiele. Spielen Sie zu zweit in einem Browser oder verbinden Sie zwei Geräte mit einem Code.",
+    "strip": {
+      "label": "Ihre Partien und Ihr Stand",
+      "noGames": "Keine laufenden Partien",
+      "yourMove": "Am Zug: {count}",
+      "going": "Laufend: {count}",
+      "recordTitle": "Gewertete Partien, gegen Menschen und Bots",
+      "won": "S",
+      "lost": "N",
+      "drawn": "R",
+      "level": "Stufe {level} · {name}"
+    },
+    "menu": {
+      "account": "Konto",
+      "inbox": "Posteingang",
+      "profile": "Profil",
+      "settings": "Einstellungen",
+      "whatsNew": "Was ist neu →"
+    },
+    "offline": {
+      "intro": "Eine Partie, die Sie öffnen, wird auf diesem Gerät gespeichert, damit sie offline spielbar ist. Oder speichern Sie jetzt alle, bevor Sie das Signal verlieren.",
+      "keepAll": "Jede Partie offline speichern",
+      "keeping": "Jede Partie wird auf diesem Gerät gespeichert: {done} von {total} Seiten, bisher {size}…",
+      "done": "Jede Partie ist auf diesem Gerät gespeichert ({size}), sodass jede ohne Verbindung spielbar ist.",
+      "again": "Erneut speichern",
+      "remove": "Entfernen",
+      "ready": "Offline spielbar",
+      "readyTitle": "Schon einmal auf diesem Gerät geöffnet, daher ohne Verbindung spielbar",
+      "notice": "Sie sind offline. In der {link} mit „Offline spielbar“ markierte Partien können Sie weiterhin spielen. Für Live-Partien, Wettläufe und Aufzeichnungen brauchen Sie eine Verbindung.",
+      "gamesList": "Spieleliste"
+    },
+    "notFound": {
+      "title": "Seite nicht gefunden",
+      "body": "Unter dieser Adresse gibt es keine Seite. Vielleicht war es ein Spiel, das es nicht gibt, oder ein Link, der nicht vollständig kopiert wurde.",
+      "home": "Startseite"
+    },
+    "embed": {
+      "played": "{quantity, plural, =1 {{count} Partie gespielt} other {{count} Partien gespielt}}",
+      "black": "Schwarz",
+      "white": "Weiß",
+      "draw": "Remis",
+      "versus": "gg.",
+      "over": "über {count} Partien"
+    },
+    "famous": {
+      "step": "Die {count} Züge durchgehen",
+      "moves": "Züge",
+      "hide": "Züge ausblenden",
+      "thisGame": "diese Partie",
+      "notPlayed": "Eine berühmte Partie, nicht auf {site} gespielt. Aufzeichnung:",
+      "round": "Runde {round}",
+      "mosaicAlt": "Jede Stellung von {black} gegen {white}, {event}",
+      "versus": "gegen",
+      "title": "Berühmte Partien",
+      "blurb": "Meisterschafts- und historische Partien, Zug für Zug nach den eigenen Regeln dieser Seite nachgespielt. Aus jeder lässt sich ein Bild jeder Stellung machen – in Ihrem Browser gezeichnet.",
+      "source": "Aufzeichnung:",
+      "sourceName": "Andries Brouwers Datenbank von Go-Partien, CWI (gemeinfrei)"
+    }
+  }
+}

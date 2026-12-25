@@ -1,0 +1,194 @@
+{
+  "terms.title": {
+    "of": "a0e89a21a40f",
+    "back": "Terms of play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.subtitle": {
+    "of": "1ae6ac5e91d8",
+    "back": "What you agree to while playing here, and what the site promises you.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.lastChanged": {
+    "of": "aa20d0ecfa3f",
+    "back": "Last changed {date}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.governing": {
+    "of": "d03d1adc2e3e",
+    "back": "The site also provides this page in your language for reference. If it differs from the English version, the English version governs.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.oneAccount.h": {
+    "of": "99c0c19d1648",
+    "back": "One account each",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.oneAccount.paraA": {
+    "of": "ce0f22e3419f",
+    "back": "Please use one account per person. Friends who want to play can get their own invite code. Sharing an account mixes two players' records and makes its rating reflect neither player's skill.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.oneAccount.paraB": {
+    "of": "bc13ef7cd413",
+    "back": "Two people on one screen is fine and is what a game on one screen is for. It is kept as a game at one screen, not on either person's ladder.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ownMoves.h": {
+    "of": "67433dea2566",
+    "back": "Make your own moves.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ownMoves.paraA": {
+    "of": "142ac6643977",
+    "back": "The site's own computer opponents play as programs and are rated among computer opponents. When playing a person, choose each move yourself. Having a program select your moves takes away your opponent's chance for a fair game against a person.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beKind.h": {
+    "of": "a048ef649803",
+    "back": "Be kind at the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beKind.paraA": {
+    "of": "53298f6b0761",
+    "back": "Reactions, notes on moves and messages are there so everyone can enjoy the game. Speak across a screen as you would across a board in person.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beKind.paraB": {
+    "of": "add1c38c0627",
+    "back": "If someone is unkind, select Block on their page. They will no longer be able to message you or invite you to a game. Report a Problem at the bottom of each page sends the report and the page you were on to the operator.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.shut.h": {
+    "of": "059f57be4599",
+    "back": "When an account is shut",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.shut.paraA": {
+    "of": "3eee0b2c5535",
+    "back": "The operator can close an account. It will stop working on the next visit, and the invite code used to join will also stop working. Finished games and ratings stay because other players took part in those games too.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.shut.paraB": {
+    "of": "dad20f750ce0",
+    "back": "Where the account has an address, the operator writes to it to say why. To ask about it, write to {contact}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ending.h": {
+    "of": "bbb6e366fcac",
+    "back": "Ending an account",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ending.paraA": {
+    "of": "c6c4c544be74",
+    "back": "You and the operator can end an account at any time. To remove your own account, go to your page and press Remove This Account under Profile. The operator can also remove it at your request or close it as described above. The privacy page explains which data is removed and which stays.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ending.paraB": {
+    "of": "7d6a59eb1d54",
+    "back": "A finished game is kept for both players: neither of them can delete it, and removing an account leaves the game with the other player, with the account taken off it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.abandoned.h": {
+    "of": "f26e7c4fd034",
+    "back": "A game somebody stops playing",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.abandoned.paraA": {
+    "of": "41ebeac8592e",
+    "back": "See the game settings beside the board. If there is a clock, the game's timeout rule applies. Without a clock, the game waits for the players to return. Either side can resign if the game was set up to allow it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beta.h": {
+    "of": "d98a4fd0e48b",
+    "back": "Free, and still being built",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beta.paraA": {
+    "of": "9fdeac70f5ac",
+    "back": "{site} is free and currently in beta. It changes most weeks and is sometimes down. We promise no particular service hours. Use Report a Problem to tell us when something goes wrong.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.changes.h": {
+    "of": "edcd52c998bd",
+    "back": "Changes to the terms.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.changes.paraA": {
+    "of": "2f6e61cc630e",
+    "back": "These terms change with the site, and are written in plain words like these; the date at the top moves when they do.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

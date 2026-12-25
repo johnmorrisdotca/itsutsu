@@ -1,0 +1,31 @@
+{
+  "mosaic": {
+    "heading": "Fondo de pantalla de la partida",
+    "openLabel": "Todas las posiciones",
+    "blurb": "Todas las posiciones de esta partida, en orden, en una sola imagen del tamaño de su pantalla. Se crea en su navegador; no se envía nada a ninguna parte.",
+    "make": "Crear la imagen",
+    "making": "Dibujando…",
+    "download": "Descargar",
+    "fullScreen": "Ver a pantalla completa",
+    "again": "Crearla de nuevo",
+    "pickLegend": "Hay más posiciones de las que caben en la imagen. Mostrar ({count} posiciones, {tiles} mosaicos):",
+    "pickOpening": "la apertura, contada desde la primera jugada",
+    "pickSpread": "toda la partida, saltando de forma uniforme",
+    "pickEnding": "el final, contado hacia atrás desde la última jugada",
+    "failed": "No se pudo dibujar la imagen en este navegador.",
+    "shapeLabel": "Forma",
+    "landscape": "Horizontal",
+    "landscapeNote": "1920×1080, una pantalla de escritorio o un televisor",
+    "portrait": "Vertical",
+    "portraitNote": "1170×2532, un iPhone",
+    "shownOf": "{shown} de {total} posiciones",
+    "vs": "{black} contra {white}",
+    "altGame": "Todas las posiciones de esta partida, {count}",
+    "altSoFar": "Todas las posiciones de esta partida hasta ahora, {count}",
+    "close": "Cerrar",
+    "inPlay": "En juego",
+    "wallpaperDrawing": "Dibujando el tablero…",
+    "wallpaperFailed": "No se pudo dibujar el tablero en este navegador.",
+    "wallpaperAlt": "El tablero terminado de {name}, como fondo de pantalla"
+  }
+}

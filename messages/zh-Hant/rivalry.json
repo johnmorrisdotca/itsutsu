@@ -1,0 +1,76 @@
+{
+  "rivalry": {
+    "title": "對戰紀錄",
+    "versus": "對",
+    "wins": "勝",
+    "draws": "和局",
+    "games": "對局",
+    "allGames": "所有遊戲",
+    "lastPlayed": "上次對局",
+    "notYet": "尚未對局",
+    "streak": "連勝連敗",
+    "against": "對上 {name}",
+    "unnamed": "一位玩家",
+    "streakWon": {
+      "one": "{name} 贏了上一局",
+      "other": "{name} 最近連贏 {count} 局"
+    },
+    "streakDrawn": {
+      "one": "上一局是和局",
+      "other": "最近 {count} 局都是和局"
+    },
+    "never": {
+      "you": "你和 {name} 從未交手過",
+      "named": "{one} 和 {other} 從未交手過"
+    },
+    "neverGame": {
+      "you": "你和 {name} 以前從未下過 {game}",
+      "named": "{one} 和 {other} 以前從未下過 {game}"
+    },
+    "gapMonths": {
+      "you": "你已經 {count} 個月沒和 {name} 對局了",
+      "named": "{one} 和 {other} 已經 {count} 個月沒有交手了"
+    },
+    "gapYear": {
+      "you": "你已經一年沒和 {name} 對局了",
+      "named": "{one} 和 {other} 已經一年沒有交手了"
+    },
+    "gapYears": {
+      "you": "你已經 {count} 年沒和 {name} 對局了",
+      "named": "{one} 和 {other} 已經 {count} 年沒有交手了"
+    },
+    "firstWin": {
+      "you": "你第一次贏過 {name}",
+      "named": "{winner} 第一次贏過 {loser}"
+    },
+    "firstLoss": {
+      "you": "{name} 第一次贏了你"
+    },
+    "beaten": {
+      "you": "你對 {name} 已經連勝 {count} 局",
+      "named": "{winner} 對 {loser} 已經連勝 {count} 局"
+    },
+    "lostTo": {
+      "you": "你對 {name} 已經連敗 {count} 局"
+    },
+    "drawnRun": {
+      "you": "你和 {name} 的最近 {count} 局都是和局",
+      "named": "{one} 和 {other} 的最近 {count} 局都是和局"
+    },
+    "allDrawn": {
+      "you": "你和 {name} 的每一局都是和局",
+      "named": "{one} 和 {other} 的每一局都是和局"
+    },
+    "tied": {
+      "you": "你和 {name} 目前 {score} 戰平",
+      "named": "{one} 和 {other} 目前 {score} 戰平"
+    },
+    "lead": {
+      "you": "你以 {score} 領先 {name}",
+      "named": "{leader} 以 {score} 領先 {trailer}"
+    },
+    "behind": {
+      "you": "{name} 以 {score} 領先你"
+    }
+  }
+}

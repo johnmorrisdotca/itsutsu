@@ -1,0 +1,1994 @@
+{
+  "countries.AD": {
+    "of": "8caf4a7a5168",
+    "back": "Andorra",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.AE": {
+    "of": "7e2ca13e645b",
+    "back": "United Arab Emirates",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.AF": {
+    "of": "8a81d8f8a3f2",
+    "back": "Afghanistan",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.AG": {
+    "of": "b0a7a606d062",
+    "back": "Antigua & Barbuda",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.AI": {
+    "of": "ced47d93cba0",
+    "back": "Anguilla",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.AL": {
+    "of": "4114b58e9059",
+    "back": "Albania",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.AM": {
+    "of": "3d178fad2b18",
+    "back": "Armenia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.AO": {
+    "of": "4d940a37abb1",
+    "back": "Angola",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.AQ": {
+    "of": "c89d90c1a647",
+    "back": "Antarctica",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.AR": {
+    "of": "37eb14e4da69",
+    "back": "Argentina",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.AS": {
+    "of": "8ace594dfac8",
+    "back": "American Samoa",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.AT": {
+    "of": "205ca5ebee14",
+    "back": "Austria",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.AU": {
+    "of": "0b1001a02c97",
+    "back": "Australia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.AW": {
+    "of": "6967d70b284b",
+    "back": "Aruba",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.AX": {
+    "of": "a301039827cf",
+    "back": "Åland Islands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.AZ": {
+    "of": "7138b06af4a7",
+    "back": "Azerbaijan",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BA": {
+    "of": "60c0c56261d3",
+    "back": "Bosnia & Herzegovina",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BB": {
+    "of": "63f3b1d4b44a",
+    "back": "Barbados",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BD": {
+    "of": "391c8b512df3",
+    "back": "Bangladesh",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BE": {
+    "of": "4f09d2e86c63",
+    "back": "Belgium",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BF": {
+    "of": "5ed2b5f95f43",
+    "back": "Burkina Faso",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BG": {
+    "of": "f04be90b4a9d",
+    "back": "Bulgaria",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BH": {
+    "of": "5cd557cba90d",
+    "back": "Bahrain",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BI": {
+    "of": "c286abec1924",
+    "back": "Burundi",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BJ": {
+    "of": "24d7155ba76f",
+    "back": "Benin",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BL": {
+    "of": "629dc01779a3",
+    "back": "St. Barthélemy",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BM": {
+    "of": "77e33468b0dd",
+    "back": "Bermuda",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BN": {
+    "of": "b4a767ab1a50",
+    "back": "Brunei",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BO": {
+    "of": "28687a191d65",
+    "back": "Bolivia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BQ": {
+    "of": "6b100c2804f8",
+    "back": "Caribbean Netherlands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BR": {
+    "of": "c733bdf60002",
+    "back": "Brazil",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BS": {
+    "of": "4fe967562af1",
+    "back": "Bahamas",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BT": {
+    "of": "ed52a3bc98f1",
+    "back": "Bhutan",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BV": {
+    "of": "00e72dd3fa70",
+    "back": "Bouvet Island",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BW": {
+    "of": "e19ad42e9cc7",
+    "back": "Botswana",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BY": {
+    "of": "04d4cc1fe9f0",
+    "back": "Belarus",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.BZ": {
+    "of": "056d04cd1d99",
+    "back": "Belize",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.CA": {
+    "of": "6930e3f7dd59",
+    "back": "Canada",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.CC": {
+    "of": "2c7cdd752bac",
+    "back": "Cocos (Keeling) Islands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.CD": {
+    "of": "84f11349eed3",
+    "back": "Congo - Kinshasa",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.CF": {
+    "of": "358625fb6c06",
+    "back": "Central African Republic",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.CG": {
+    "of": "a7cd84cfde72",
+    "back": "Congo - Brazzaville",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.CH": {
+    "of": "0344bcb449f5",
+    "back": "Switzerland",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.CI": {
+    "of": "e468ddff5359",
+    "back": "Côte d’Ivoire",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.CK": {
+    "of": "ef37888e05be",
+    "back": "Cook Islands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.CL": {
+    "of": "a2de65cab78c",
+    "back": "Chile",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.CM": {
+    "of": "16df56ebe21f",
+    "back": "Cameroon",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.CN": {
+    "of": "f0e9521611bb",
+    "back": "China",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.CO": {
+    "of": "4e0c49de814f",
+    "back": "Colombia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.CR": {
+    "of": "6937cf5586f2",
+    "back": "Costa Rica",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.CU": {
+    "of": "1d6711e3b498",
+    "back": "Cuba",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.CV": {
+    "of": "0ffd7619261e",
+    "back": "Cape Verde",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.CW": {
+    "of": "c8dd44a8b976",
+    "back": "Curaçao",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.CX": {
+    "of": "fdca8217c26a",
+    "back": "Christmas Island",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.CY": {
+    "of": "175db2ab6900",
+    "back": "Cyprus",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.CZ": {
+    "of": "572b2e8c04dd",
+    "back": "Czechia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.DE": {
+    "of": "0a7e404732db",
+    "back": "Germany",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.DJ": {
+    "of": "789f90d938da",
+    "back": "Djibouti",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.DK": {
+    "of": "81bb2b7732ce",
+    "back": "Denmark",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.DM": {
+    "of": "3a7c72f1155c",
+    "back": "Dominica",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.DO": {
+    "of": "e737b306bd5f",
+    "back": "Dominican Republic",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.DZ": {
+    "of": "81dffefe4996",
+    "back": "Algeria",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.EC": {
+    "of": "f288a9a34762",
+    "back": "Ecuador",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.EE": {
+    "of": "eeef603afe8c",
+    "back": "Estonia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.EG": {
+    "of": "75fb1f4a2a98",
+    "back": "Egypt",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.EH": {
+    "of": "5be687a9f032",
+    "back": "Western Sahara",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.ER": {
+    "of": "013ee89a9847",
+    "back": "Eritrea",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.ES": {
+    "of": "bde5cc5b7e1a",
+    "back": "Spain",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.ET": {
+    "of": "889be185c8b4",
+    "back": "Ethiopia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.FI": {
+    "of": "07e125b9356f",
+    "back": "Finland",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.FJ": {
+    "of": "a44e8738bc2b",
+    "back": "Fiji",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.FK": {
+    "of": "0f7efc92066d",
+    "back": "Falkland Islands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.FM": {
+    "of": "01b619a3e16a",
+    "back": "Micronesia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.FO": {
+    "of": "1e57266d3573",
+    "back": "Faroe Islands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.FR": {
+    "of": "81678972842d",
+    "back": "France",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.GA": {
+    "of": "f402fd544e78",
+    "back": "Gabon",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.GB": {
+    "of": "d055c3998f13",
+    "back": "United Kingdom",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.GD": {
+    "of": "7dfef90ed27f",
+    "back": "Grenada",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.GE": {
+    "of": "1db8fc1e1965",
+    "back": "Georgia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.GF": {
+    "of": "115b259af074",
+    "back": "French Guiana",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.GG": {
+    "of": "ac1e71459854",
+    "back": "Guernsey",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.GH": {
+    "of": "2dfc454b79eb",
+    "back": "Ghana",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.GI": {
+    "of": "b82f436b5696",
+    "back": "Gibraltar",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.GL": {
+    "of": "7aba1464a591",
+    "back": "Greenland",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.GM": {
+    "of": "c35a4034c590",
+    "back": "Gambia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.GN": {
+    "of": "c559e7279a06",
+    "back": "Guinea",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.GP": {
+    "of": "f6123c4209c3",
+    "back": "Guadeloupe",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.GQ": {
+    "of": "5cca36651ea6",
+    "back": "Equatorial Guinea",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.GR": {
+    "of": "fc2c8c312259",
+    "back": "Greece",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.GS": {
+    "of": "caa8348c2984",
+    "back": "South Georgia & South Sandwich Islands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.GT": {
+    "of": "f567f0069dcb",
+    "back": "Guatemala",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.GU": {
+    "of": "7c2c94cad99f",
+    "back": "Guam",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.GW": {
+    "of": "22f751fc2232",
+    "back": "Guinea-Bissau",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.GY": {
+    "of": "6309307109b1",
+    "back": "Guyana",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.HK": {
+    "of": "ce679b791a3b",
+    "back": "Hong Kong SAR China",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.HM": {
+    "of": "c103d2f3d504",
+    "back": "Heard & McDonald Islands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.HN": {
+    "of": "186d1989ccc3",
+    "back": "Honduras",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.HR": {
+    "of": "cc5dbc698d2a",
+    "back": "Croatia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.HT": {
+    "of": "db197399b986",
+    "back": "Haiti",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.HU": {
+    "of": "8bc42950fd15",
+    "back": "Hungary",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.ID": {
+    "of": "027121b0528b",
+    "back": "Indonesia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.IE": {
+    "of": "6f8eab9a2917",
+    "back": "Ireland",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.IL": {
+    "of": "294eb34fe0a1",
+    "back": "Israel",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.IM": {
+    "of": "975d28caf4df",
+    "back": "Isle of Man",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.IN": {
+    "of": "fd41ccf56290",
+    "back": "India",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.IO": {
+    "of": "61ad2d9f231a",
+    "back": "British Indian Ocean Territory",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.IQ": {
+    "of": "3635e474d230",
+    "back": "Iraq",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.IR": {
+    "of": "73f571f3c737",
+    "back": "Iran",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.IS": {
+    "of": "5343a979a176",
+    "back": "Iceland",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.IT": {
+    "of": "7d3566712e91",
+    "back": "Italy",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.JE": {
+    "of": "bb1dd945040b",
+    "back": "Jersey",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.JM": {
+    "of": "91de4cd92c77",
+    "back": "Jamaica",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.JO": {
+    "of": "6555d6ac21a8",
+    "back": "Jordan",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.JP": {
+    "of": "cf2abf0c5be3",
+    "back": "Japan",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.KE": {
+    "of": "0b51895bad13",
+    "back": "Kenya",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.KG": {
+    "of": "cd80d08f324e",
+    "back": "Kyrgyzstan",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.KH": {
+    "of": "e6ff6d750de0",
+    "back": "Cambodia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.KI": {
+    "of": "9d76d6055a77",
+    "back": "Kiribati",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.KM": {
+    "of": "50176fb7031d",
+    "back": "Comoros",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.KN": {
+    "of": "c394571690aa",
+    "back": "St. Kitts & Nevis",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.KP": {
+    "of": "8c2021079f63",
+    "back": "North Korea",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.KR": {
+    "of": "963cd7300454",
+    "back": "South Korea",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.KW": {
+    "of": "dc0966fcb90b",
+    "back": "Kuwait",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.KY": {
+    "of": "c296d354a595",
+    "back": "Cayman Islands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.KZ": {
+    "of": "25eb4860f7e3",
+    "back": "Kazakhstan",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.LA": {
+    "of": "e273aaab1f7d",
+    "back": "Laos",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.LB": {
+    "of": "e6ba04d42cb8",
+    "back": "Lebanon",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.LC": {
+    "of": "7333a1d56c14",
+    "back": "St. Lucia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.LI": {
+    "of": "c740a3639c7b",
+    "back": "Liechtenstein",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.LK": {
+    "of": "8773a04b5cab",
+    "back": "Sri Lanka",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.LR": {
+    "of": "f6cc551d9f10",
+    "back": "Liberia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.LS": {
+    "of": "d92b47fd7774",
+    "back": "Lesotho",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.LT": {
+    "of": "0b74e579a21e",
+    "back": "Lithuania",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.LU": {
+    "of": "166e1a99b3ed",
+    "back": "Luxembourg",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.LV": {
+    "of": "14e9224f0e0e",
+    "back": "Latvia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.LY": {
+    "of": "23b84041a217",
+    "back": "Libya",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MA": {
+    "of": "2966709e8e38",
+    "back": "Morocco",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MC": {
+    "of": "68ffe84ff21d",
+    "back": "Monaco",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MD": {
+    "of": "dbab2d9e33fd",
+    "back": "Moldova",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.ME": {
+    "of": "ccfbb930d4c4",
+    "back": "Montenegro",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MF": {
+    "of": "67ffb094321d",
+    "back": "St. Martin",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MG": {
+    "of": "8c89cc74954a",
+    "back": "Madagascar",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MH": {
+    "of": "acc3ccb14a9b",
+    "back": "Marshall Islands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MK": {
+    "of": "7018d055268d",
+    "back": "North Macedonia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.ML": {
+    "of": "980db690a987",
+    "back": "Mali",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MM": {
+    "of": "de19f7861f74",
+    "back": "Myanmar (Burma)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MN": {
+    "of": "76cd2947978b",
+    "back": "Mongolia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MO": {
+    "of": "5574d1dc3ec4",
+    "back": "Macao SAR China",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MP": {
+    "of": "2e44a85eee43",
+    "back": "Northern Mariana Islands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MQ": {
+    "of": "33ad3fc3f443",
+    "back": "Martinique",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MR": {
+    "of": "9d9575d0af63",
+    "back": "Mauritania",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MS": {
+    "of": "a318f25e8d5e",
+    "back": "Montserrat",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MT": {
+    "of": "52cb511f622c",
+    "back": "Malta",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MU": {
+    "of": "9e572858bd57",
+    "back": "Mauritius",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MV": {
+    "of": "4abd154dec6e",
+    "back": "Maldives",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MW": {
+    "of": "0447f507b262",
+    "back": "Malawi",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MX": {
+    "of": "f5b984831b2d",
+    "back": "Mexico",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MY": {
+    "of": "b3320aa9c094",
+    "back": "Malaysia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.MZ": {
+    "of": "6c2dca98a75a",
+    "back": "Mozambique",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.NA": {
+    "of": "167ff30079a6",
+    "back": "Namibia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.NC": {
+    "of": "cfedff6d57f7",
+    "back": "New Caledonia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.NE": {
+    "of": "ff9ae58150d9",
+    "back": "Niger",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.NF": {
+    "of": "1d79642214a7",
+    "back": "Norfolk Island",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.NG": {
+    "of": "f29d378e0e56",
+    "back": "Nigeria",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.NI": {
+    "of": "aa13aa94cede",
+    "back": "Nicaragua",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.NL": {
+    "of": "8e1849a68722",
+    "back": "Netherlands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.NO": {
+    "of": "3942b5dce9fd",
+    "back": "Norway",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.NP": {
+    "of": "5fde37fd6c46",
+    "back": "Nepal",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.NR": {
+    "of": "f7ff74760529",
+    "back": "Nauru",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.NU": {
+    "of": "ce1f8d77d30c",
+    "back": "Niue",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.NZ": {
+    "of": "14c7289f304b",
+    "back": "New Zealand",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.OM": {
+    "of": "e1b53e44d0e1",
+    "back": "Oman",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.PA": {
+    "of": "ef0870d46d62",
+    "back": "Panama",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.PE": {
+    "of": "260f152fa262",
+    "back": "Peru",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.PF": {
+    "of": "39fc7a5bc336",
+    "back": "French Polynesia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.PG": {
+    "of": "ed5b5be3ead7",
+    "back": "Papua New Guinea",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.PH": {
+    "of": "f1e3c16bbd63",
+    "back": "Philippines",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.PK": {
+    "of": "0ae6df4762bc",
+    "back": "Pakistan",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.PL": {
+    "of": "07d67d424576",
+    "back": "Poland",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.PM": {
+    "of": "c4f9cfc2b74a",
+    "back": "St. Pierre & Miquelon",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.PN": {
+    "of": "8e912f5a4dc4",
+    "back": "Pitcairn Islands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.PR": {
+    "of": "cb84c3af8ddf",
+    "back": "Puerto Rico",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.PS": {
+    "of": "91e4f39a566e",
+    "back": "Palestine",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.PT": {
+    "of": "44a06f03dbb0",
+    "back": "Portugal",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.PW": {
+    "of": "fe4266e73f4e",
+    "back": "Palau",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.PY": {
+    "of": "cefd0f353194",
+    "back": "Paraguay",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.QA": {
+    "of": "7f772898be06",
+    "back": "Qatar",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.RE": {
+    "of": "6699e543f4a3",
+    "back": "Réunion",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.RO": {
+    "of": "5b4868ec3760",
+    "back": "Romania",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.RS": {
+    "of": "4190894d3d44",
+    "back": "Serbia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.RU": {
+    "of": "d8fcbae05f79",
+    "back": "Russia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.RW": {
+    "of": "4ff4a08c1af3",
+    "back": "Rwanda",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SA": {
+    "of": "8fa333c1964a",
+    "back": "Saudi Arabia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SB": {
+    "of": "1b05336270ae",
+    "back": "Solomon Islands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SC": {
+    "of": "a3ee6f545b95",
+    "back": "Seychelles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SD": {
+    "of": "e4a69ce9ceac",
+    "back": "Sudan",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SE": {
+    "of": "af02be73f1a8",
+    "back": "Sweden",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SG": {
+    "of": "f98b2fc82a45",
+    "back": "Singapore",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SH": {
+    "of": "e302905dabcb",
+    "back": "St. Helena",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SI": {
+    "of": "4c2871d889f4",
+    "back": "Slovenia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SJ": {
+    "of": "38b0b8c1c813",
+    "back": "Svalbard & Jan Mayen",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SK": {
+    "of": "17b828f70a64",
+    "back": "Slovakia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SL": {
+    "of": "264e3c2f40ee",
+    "back": "Sierra Leone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SM": {
+    "of": "19cee833717b",
+    "back": "San Marino",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SN": {
+    "of": "7bd0ac48fc1e",
+    "back": "Senegal",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SO": {
+    "of": "b5a9948aa203",
+    "back": "Somalia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SR": {
+    "of": "1cc77076594f",
+    "back": "Suriname",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SS": {
+    "of": "357e72bde2a7",
+    "back": "South Sudan",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.ST": {
+    "of": "14a423cda6f2",
+    "back": "São Tomé & Príncipe",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SV": {
+    "of": "a1243eb2cebf",
+    "back": "El Salvador",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SX": {
+    "of": "ed2bfb1ff1d2",
+    "back": "Sint Maarten",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SY": {
+    "of": "54682147a4a3",
+    "back": "Syria",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.SZ": {
+    "of": "74cbdc1b8c09",
+    "back": "Eswatini",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.TC": {
+    "of": "3b21d51d6110",
+    "back": "Turks & Caicos Islands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.TD": {
+    "of": "eac8ccd16ecd",
+    "back": "Chad",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.TF": {
+    "of": "6ca8d917298a",
+    "back": "French Southern Territories",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.TG": {
+    "of": "e419d759457a",
+    "back": "Togo",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.TH": {
+    "of": "8f6ee8c64166",
+    "back": "Thailand",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.TJ": {
+    "of": "d04dace5799a",
+    "back": "Tajikistan",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.TK": {
+    "of": "bc8c983c864c",
+    "back": "Tokelau",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.TL": {
+    "of": "5db2f52e9556",
+    "back": "Timor-Leste",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.TM": {
+    "of": "8c1837c8bc40",
+    "back": "Turkmenistan",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.TN": {
+    "of": "078b41879841",
+    "back": "Tunisia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.TO": {
+    "of": "d0c02c8027f1",
+    "back": "Tonga",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.TR": {
+    "of": "f60603b48764",
+    "back": "Türkiye",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.TT": {
+    "of": "d5f233b06005",
+    "back": "Trinidad & Tobago",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.TV": {
+    "of": "d1d1a3e836d3",
+    "back": "Tuvalu",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.TW": {
+    "of": "c20756588291",
+    "back": "Taiwan",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.TZ": {
+    "of": "27268b2bbd04",
+    "back": "Tanzania",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.UA": {
+    "of": "2929408da741",
+    "back": "Ukraine",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.UG": {
+    "of": "d8453089638b",
+    "back": "Uganda",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.UM": {
+    "of": "ac441dfed118",
+    "back": "U.S. Outlying Islands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.US": {
+    "of": "58857e5318f3",
+    "back": "United States",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.UY": {
+    "of": "4ea9616b52cc",
+    "back": "Uruguay",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.UZ": {
+    "of": "3166fda4c71b",
+    "back": "Uzbekistan",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.VA": {
+    "of": "5fd4ff0feb91",
+    "back": "Vatican City",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.VC": {
+    "of": "41d293e469f6",
+    "back": "St. Vincent & Grenadines",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.VE": {
+    "of": "2a1a701b9b7a",
+    "back": "Venezuela",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.VG": {
+    "of": "7a9207c19e76",
+    "back": "British Virgin Islands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.VI": {
+    "of": "4324530d6b55",
+    "back": "U.S. Virgin Islands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.VN": {
+    "of": "193e6ef53d64",
+    "back": "Vietnam",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.VU": {
+    "of": "e57c1f5cee18",
+    "back": "Vanuatu",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.WF": {
+    "of": "d1d7636c64ca",
+    "back": "Wallis & Futuna",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.WS": {
+    "of": "ee176073cc7e",
+    "back": "Samoa",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.YE": {
+    "of": "426ce9114637",
+    "back": "Yemen",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.YT": {
+    "of": "e5669b4b481d",
+    "back": "Mayotte",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.ZA": {
+    "of": "54fc2b6c3b9b",
+    "back": "South Africa",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.ZM": {
+    "of": "1086024db56a",
+    "back": "Zambia",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "countries.ZW": {
+    "of": "9433ebcc3ce6",
+    "back": "Zimbabwe",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

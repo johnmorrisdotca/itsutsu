@@ -1,0 +1,15 @@
+{
+  "cubemethod": {
+    "speedLabel": "How fast",
+    "speedSlow": "Slow",
+    "speedNormal": "Normal",
+    "speedFast": "Fast",
+    "replayStep": "Replay the step",
+    "begins": "The step begins here",
+    "turnsLabel": "The turns of this step",
+    "watching": "Watch the turns one at a time. Pause to look closer, step back and on to go over one again, or drag the bar to jump. Turn the cube yourself to carry on by hand from there.",
+    "lessonEnd": "Done: that step is finished, and the cube is as it should be. Go back over any turn, replay it from the start, or turn the cube yourself.",
+    "hideTurns": "Hide the turns",
+    "makeTurn": "Turn this one for me"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "wincover": {
+    "seeBoard": "Voir le plateau",
+    "solved": "Résolu",
+    "won": "Gagné",
+    "youWin": "Vous gagnez",
+    "wins": "{who} gagne",
+    "shareWin": "{who} se partagent la victoire",
+    "draw": "Nulle",
+    "you": "Vous",
+    "afterTime": " en {time}",
+    "afterTimeMoves": " en {time}, en {moves}",
+    "againSamePlayers": "Rejouer, mêmes joueurs",
+    "playAgain": "Rejouer",
+    "computer": "L’ordinateur"
+  }
+}

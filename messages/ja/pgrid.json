@@ -1,0 +1,130 @@
+{
+  "pgrid": {
+    "hitofude": {
+      "label": "一筆の盤、{size}×{size}。{howTo}",
+      "howTo": "1からドラッグするか、線の端の隣のマスをタップします。戻るようにドラッグするか、線をタップすると、その先を取り消せます。",
+      "next": "次の数字は{number}です。",
+      "left": "{quantity, plural, other {残り{count}マスです。}}",
+      "tooSoon": "最後の数字に着きましたが、まだ埋まっていないマスがあります。線を戻して、先にそのマスを通りましょう。",
+      "step": "線が通った"
+    },
+    "check": {
+      "noneWrong": "いまのところ、まちがいはありません",
+      "okFilled": "すべて埋まっていて、正しいです。",
+      "okStones": "石はすべて正しいです。",
+      "okBridges": "橋はすべて引かれていて、正しいです。",
+      "okSquares": "マスはすべて塗られていて、正しいです。",
+      "okPlace": "すべて正しい位置にあります。",
+      "okJirai": "安全なマスは、すべて開きました。",
+      "wrongCell": "{quantity, plural, other {まちがっているマスが{count}個}}",
+      "wrongStone": "{quantity, plural, other {まちがっている石が{count}個}}",
+      "wrongBridge": "{quantity, plural, other {まちがっている橋が{count}本}}",
+      "wrongSquare": "{quantity, plural, other {まちがっているマスが{count}個}}",
+      "wrongRectangle": "{quantity, plural, other {まちがっている長方形が{count}個}}",
+      "wrongBulb": "{quantity, plural, other {まちがっている電球が{count}個}}",
+      "wrongLine": "{quantity, plural, other {まちがっている線が{count}本}}",
+      "wrongFlag": "{quantity, plural, other {まちがっている旗が{count}本}}",
+      "noFlagWrong": "まちがっている旗はありません",
+      "leftFill": "あと{count}マスを埋める必要があります",
+      "leftDraw": "あと{count}個を引く必要があります",
+      "leftShade": "あと{count}マスを塗る必要があります",
+      "leftPlace": "あと{count}個を置く必要があります",
+      "leftRows": "{quantity, plural, other {石のない行が{count}行}}",
+      "leftUncover": "{quantity, plural, other {開いていない安全なマスが、あと{count}個}}"
+    },
+    "num": {
+      "fullNotRight": "すべてのマスが埋まっていますが、まだ正しくありません。",
+      "tap": "マスをタップして、数字をタップします。",
+      "clear": "マスを消す"
+    },
+    "bw": {
+      "fullNotRight": "すべてのマスに石がありますが、まだ正しくありません。",
+      "tap": "タップで黒、もう1回で白、もう1回で消えます。"
+    },
+    "hs": {
+      "fullNotRight": "どの行にも石がありますが、まだ正しくありません。",
+      "tap": "タップで石、もう1回で×印、もう1回で消えます。"
+    },
+    "lines": {
+      "press": "線",
+      "says": "すべての石から、その行と列に沿って線を引きます。ヒント1回に数えられます。"
+    },
+    "step": {
+      "several": "複数のマス",
+      "at": "{row}行{column}列：{what}",
+      "hLine": "横線{row}、{column}列め",
+      "vLine": "{row}行め、縦線{column}",
+      "cleared": "消した",
+      "stone": "石を置いた",
+      "cross": "×印をつけた",
+      "black": "黒",
+      "white": "白",
+      "island": "島{count}",
+      "flag": "旗を立てた",
+      "covered": "伏せた",
+      "blank": "開いた（空白）",
+      "uncovered": "開いた（{count}）"
+    },
+    "pencil": {
+      "label": "{thing}のパズル、{size}×{size}。{howTo}",
+      "remove": "消す",
+      "removeSays": "長方形をタップすると、取り除かれます。"
+    },
+    "jirai": {
+      "neighbours": "となり",
+      "shape": "形",
+      "wrapOnly": "端がつながる盤は、四角形だけです",
+      "shapeLeast": "この形には、{size}×{size}以上の盤が必要です",
+      "flag": "旗",
+      "wrongFlag": "{where}：まちがった旗"
+    },
+    "note": {
+      "tobiishiFinished": "終わった状態：ゴールに駒が1つ残っています。跳んだ手順で、そうなりました。",
+      "tobiishiWorkedOut": "跳んだ手順が保存される前に解かれたものです。どのレベルにも答えがあるので、これは、そのレベルが作られたときの答えです。",
+      "tobiishiDealt": "跳んだ手順は非公開です。そのため、配られたままの盤を見せています。",
+      "meikyuuFinished": "終わった状態：スタートからゴールまで引かれた線です。",
+      "meikyuuWorkedOut": "線が保存される前に解かれたものです。ここの迷路は、どれも抜け道が1つなので、これがその道です。",
+      "meikyuuDealt": "線は非公開です。そのため、配られたままの迷路を見せています。",
+      "suidoFinished": "終わった状態：水がポンプから、届くべきすべての場所に流れ、どこからも漏れていません。",
+      "suidoUnsolved": "時計が切れて、解けないまま終わりました。これが、そのときの状態です。",
+      "suidoWorkedOut": "盤が保存される前に解かれたものです。ここの盤は、どれも答えが1つなので、これはパズルから導いたその答えです。",
+      "suidoDealt": "終わった盤は保存されていません。そのため、配られたままの盤を見せています。",
+      "replay": "スクラバーで見返せます。最初の状態から答えまでをたどれます。",
+      "finished": "手順は保存されていないので、終わったときの状態を見せています。たどる手順はありません。",
+      "workedOut": "盤が保存される前に解かれたものです。ここのパズルは、どれも答えが1つなので、これはパズルから導いたその答えです。",
+      "dealt": "終わった盤は保存されていません。そのため、配られたままのパズルを見せています。",
+      "unsolved": "時計が切れて、解けないまま終わりました。これが、そのときの状態で、スクラバーで、そこまでの経過をたどれます。"
+    },
+    "finished": {
+      "thisPuzzle": "このパズル",
+      "jirai": "この手順での、終わった地雷の盤",
+      "puzzle": "この手順での、終わったパズル"
+    },
+    "cell": {
+      "where": "{row}行{col}列",
+      "empty": "空欄",
+      "given": "最初からある数字",
+      "printed": "最初からある石",
+      "cage": "合計{sum}のケージ",
+      "blank": "空白",
+      "black": "黒",
+      "white": "白",
+      "region": "区画{region}",
+      "stone": "石",
+      "cross": "×印"
+    },
+    "bridges": {
+      "island": "{where}：島{count}、{bridges}",
+      "has": "{quantity, plural, other {橋{count}本}}",
+      "full": "橋が足りている",
+      "over": "橋が多すぎる"
+    },
+    "tower": {
+      "top": "{n}列目の上から",
+      "bottom": "{n}列目の下から",
+      "left": "{n}行目の左から",
+      "right": "{n}行目の右から",
+      "seen": "{side}見える塔の数："
+    }
+  }
+}

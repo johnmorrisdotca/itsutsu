@@ -1,0 +1,24 @@
+{
+  "site": {
+    "language": "言語"
+  },
+  "nav": {
+    "about": "五つについて",
+    "rules": "規則",
+    "record": "棋譜",
+    "players": "対局者",
+    "everyGame": "全種目",
+    "play": "対局中",
+    "newGame": "新規対局",
+    "games": "ゲーム",
+    "learn": "学び",
+    "admin": "管理",
+    "privacy": "プライバシー",
+    "terms": "利用規約",
+    "xp": "経験値"
+  },
+  "account": {
+    "signIn": "サインイン",
+    "signOut": "サインアウト"
+  }
+}

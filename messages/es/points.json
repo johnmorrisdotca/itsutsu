@@ -1,0 +1,84 @@
+{
+  "points": {
+    "title": "IP, Puntos de {site}",
+    "lead": "Ganados solo por resultados, en cada juego y cada puzle. La XP es por participar; los IP, por ganar.",
+    "everyGame": "todos los juegos",
+    "vs": {
+      "title": "XP e IP",
+      "xpHead": "XP, experiencia",
+      "ipHead": "IP, Puntos de {site}",
+      "means": "Qué significa",
+      "meansXp": "Cuánto tiempo y con qué amplitud ha formado parte del sitio",
+      "meansIp": "Lo bien que juega",
+      "earned": "Se gana por",
+      "earnedXp": "Todo: partidas terminadas, juegos nuevos probados, rachas, amigos, aplausos",
+      "earnedIp": "Resultados: victorias, empates, derrotas ajustadas y cada puzle resuelto",
+      "loss": "Una derrota",
+      "lossXp": "Aun así gana: usted participó",
+      "lossIp": "No gana nada, salvo que el marcador fuera reñido",
+      "shows": "Muestra",
+      "showsXp": "Su nivel y título, junto a su nombre",
+      "showsIp": "Dónde está usted en la clasificación de cada juego, de cada familia y en esta"
+    },
+    "pays": {
+      "title": "Lo que paga una partida",
+      "intro": "Cada juego tiene un máximo que puede pagar, abajo, y ninguno supera {most}. Un resultado gana una parte de él.",
+      "result": "Resultado",
+      "winner": "Ganador",
+      "loser": "Perdedor",
+      "won": "Ganada en el tablero",
+      "wonLoser": "hasta {share}, cuanto más ajustado el marcador, más",
+      "resignedFrom": "El otro bando se rindió, desde la jugada {move}",
+      "resignedBefore": "El otro bando se rindió antes de la jugada {move}",
+      "time": "Ganada por tiempo",
+      "drawn": "Empate",
+      "upset": "Vencer a un jugador más fuerte paga hasta {most} de la victoria, y vencer a uno mucho más débil solo {least}, según las dos valoraciones antes de la partida.",
+      "favoured": "Una ventaja inicial o un hándicap a favor de quien gana paga {share} de la victoria.",
+      "again": "Los mismos dos jugadores otra vez el mismo día: la segunda partida paga {second}, y cada una después de esa {later}.",
+      "rounded": "Cada resultado se redondea al {step} más cercano, y ningún resultado paga más de {most}, por grande que sea la sorpresa.",
+      "oneScreen": "Una partida en una sola pantalla, o en el tablero de práctica, no paga nada: nadie puede decir quién la jugó."
+    },
+    "max": {
+      "title": "Lo que paga cada juego como máximo",
+      "game": "Juego",
+      "most": "Máximo, por tablero"
+    },
+    "puzzle": {
+      "title": "Lo que paga un puzle",
+      "intro": "Cada puzle tiene precio en una sola escala: de {least} para el más pequeño y fácil hasta {most} para el más grande y difícil. Un tablero más grande o un nivel más difícil paga más, y el precio es el mismo para todos los jugadores. Meikyuu, Suido y Tsunagi tienen hasta 256 niveles en cada tamaño, del más fácil al más difícil, y cuanto más tarde llega un nivel más paga, hasta {top}.",
+      "hints": "Cada Comprobación o Pista descuenta una parte del precio, en proporción a los puntos que costó a la puntuación propia del puzle.",
+      "words": "Un puzle de palabras, Kumimoji y Koushi pagan la mitad del precio por terminar y la otra mitad por lo bien que fue. Una palabra que agotó los intentos paga solo por lo que encontró.",
+      "best": "Su mejor resolución de cada puzle cuenta una vez.",
+      "puzzle": "Puzle",
+      "pays": "Paga, del más pequeño al más grande",
+      "range": "De {least} a {most}"
+    },
+    "board": {
+      "title": "Clasificación de IP",
+      "shut": "Quién ha ganado más en {title} es la mitad jugadora de este sitio, y eso requiere una invitación.",
+      "haveInvite": "Tengo una invitación →",
+      "noInvite": "¿Sin invitación? Pida una",
+      "allTime": "Todo el tiempo",
+      "thisMonth": "Este mes",
+      "thisWeek": "Esta semana",
+      "explain": "IP, Puntos de {site}, se gana solo por resultados: una victoria paga lo máximo que vale el juego, un empate la mitad, y una derrota ajustada un poco; vencer a un jugador más fuerte paga más. La XP es por participar.",
+      "siteLink": "Todos los juegos juntos, y cómo se valora cada uno →",
+      "player": "Jugador",
+      "xpTitle": "Experiencia 経験 — lo que este miembro ha ganado en {site}",
+      "empty": "Todavía nadie en ella.",
+      "beFirst": "Ser la primera persona →",
+      "aMember": "Un miembro",
+      "guest": "Invitado"
+    },
+    "figure": {
+      "several": "Ganados en varios juegos y puzles: la clasificación propia de cada juego lleva a sus partidas",
+      "games": "Las partidas en que se ganaron estos IP"
+    },
+    "player": {
+      "none": "Todavía no hay ninguno: los IP son por resultados →",
+      "allTime": "todo el tiempo",
+      "thisMonth": "este mes",
+      "thisWeek": "esta semana"
+    }
+  }
+}

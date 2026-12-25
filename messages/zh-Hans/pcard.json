@@ -1,0 +1,75 @@
+{
+  "pcard": {
+    "replay": {
+      "dealt": "这副牌，按当时的发牌。",
+      "stepped": "用进度条逐步查看，从发牌到最后一张牌回到收牌区。",
+      "givenUp": "在这里放弃了：回看是怎么走到这一步的。"
+    },
+    "score": {
+      "vegas": "拉斯维加斯{score}",
+      "score": "得分{score}"
+    },
+    "dealsAria": "发牌",
+    "scoreAria": "得分",
+    "mj": {
+      "freeAria": "可取的牌",
+      "findAria": "查找",
+      "playersAria": "玩家",
+      "bonusAria": "花牌与季节牌",
+      "playerOne": "单人",
+      "playerTwo": "两人",
+      "playerThree": "三人",
+      "playerFour": "四人",
+      "alone": "单人对着时钟：清空整个牌阵。",
+      "party": "{quantity, plural, other {{who}在同一个牌阵上轮流，每回合取一对，传着同一台设备玩；箭牌和风牌得分最高，任何座位都可以是机器人。}}",
+      "shuffle": "洗牌",
+      "shuffleTitle": "洗牌用于没有可取的成对牌的时候",
+      "status": "{quantity, plural, other {剩{tiles}张牌，{count}对可取}}",
+      "turn": "轮到{name}取一对。",
+      "turnComputer": "轮到{name}取一对……",
+      "took": "{name}取走了{pair}，+{points}",
+      "again": "，再取一次",
+      "wins": "{name}获胜。",
+      "share": "{names}并列获胜。",
+      "endAsk": "为所有人结束吗？牌局不会被保存。",
+      "seatTitle": "{wind}位",
+      "computerPlays": "机器人担任{wind}位",
+      "seatNameAria": "{wind}位的名字",
+      "replacing": "开始会丢掉这个浏览器正在保存的多人牌局。",
+      "nobody": "至少要有一个座位是真人。",
+      "start": "开始",
+      "pointsAria": "分数",
+      "continueGame": "继续多人牌局",
+      "blocked": "被挡住",
+      "layoutAria": "{quantity, plural, other {麻将消除牌阵，剩{count}张牌}}"
+    },
+    "pile": {
+      "stock": "备用牌堆",
+      "stockCount": "{quantity, plural, other {备用牌堆：{count}张牌。每次翻{turn}张}}",
+      "waste": "废牌堆",
+      "foundation": "{suit}收牌堆",
+      "column": "第{n}列",
+      "freeCell": "空当{n}",
+      "faceDown": "一张背面朝上的牌",
+      "empty": "{pile}：空",
+      "stockDeals": "{quantity, plural, other {备用牌堆：还剩{count}次发牌。给每一列发一张牌}}",
+      "runNot": "序列{n}：尚未完成",
+      "runMade": "序列{n}：{suit}，已完成"
+    },
+    "card": {
+      "name": "{suit}{rank}"
+    },
+    "suit": {
+      "spades": "黑桃",
+      "hearts": "红桃",
+      "diamonds": "方块",
+      "clubs": "梅花"
+    },
+    "rank": {
+      "ace": "A",
+      "jack": "J",
+      "queen": "Q",
+      "king": "K"
+    }
+  }
+}

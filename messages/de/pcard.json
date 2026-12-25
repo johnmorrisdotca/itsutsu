@@ -1,0 +1,75 @@
+{
+  "pcard": {
+    "replay": {
+      "dealt": "Die Karten zu Beginn der Partie.",
+      "stepped": "Gehen Sie die Partie mit dem Regler durch, vom Austeilen bis zur letzten Karte auf dem Zielstapel.",
+      "givenUp": "An dieser Stelle wurde aufgegeben. Mit dem Regler können Sie die vorherigen Züge ansehen."
+    },
+    "score": {
+      "vegas": "Vegas {score}",
+      "score": "Punkte {score}"
+    },
+    "dealsAria": "Austeilrunden",
+    "scoreAria": "Punkte",
+    "mj": {
+      "freeAria": "Freie Steine",
+      "findAria": "Finden",
+      "playersAria": "Spielende",
+      "bonusAria": "Blumen und Jahreszeiten",
+      "playerOne": "Solitär",
+      "playerTwo": "Zwei",
+      "playerThree": "Drei",
+      "playerFour": "Vier",
+      "alone": "Allein, gegen die Uhr: Räumen Sie das ganze Layout ab.",
+      "party": "{quantity, plural, =1 {{who} wechseln sich an einem Layout ab, ein Paar pro Zug, ein Gerät wird weitergegeben; Drachen und Winde zählen am meisten, und jeder Platz kann ein Bot sein.} other {{who} wechseln sich an einem Layout ab, ein Paar pro Zug, ein Gerät wird weitergegeben; Drachen und Winde zählen am meisten, und jeder Platz kann ein Bot sein.}}",
+      "shuffle": "Mischen",
+      "shuffleTitle": "Mischen ist für den Fall, dass kein freies Paar mehr übrig ist",
+      "status": "{quantity, plural, =1 {{tiles} Steine übrig, {count} Paar frei} other {{tiles} Steine übrig, {count} Paare frei}}",
+      "turn": "{name} ist dran, ein Paar zu nehmen.",
+      "turnComputer": "{name} ist dran, ein Paar zu nehmen …",
+      "took": "{name} nahm {pair} +{points}",
+      "again": ", und ist noch einmal dran",
+      "wins": "{name} gewinnt.",
+      "share": "{names} teilen sich den Sieg.",
+      "endAsk": "Für alle beenden? Es wird nicht gespeichert.",
+      "seatTitle": "Platz {wind}",
+      "computerPlays": "Ein Bot spielt Platz {wind}",
+      "seatNameAria": "Name von Platz {wind}",
+      "replacing": "Wenn Sie neu starten, wird die gespeicherte Partie in diesem Browser verworfen.",
+      "nobody": "Besetzen Sie mindestens einen Platz mit einer Person.",
+      "start": "Start",
+      "pointsAria": "Punkte",
+      "continueGame": "Tischspiel fortsetzen",
+      "blocked": "gesperrt",
+      "layoutAria": "{quantity, plural, =1 {Mahjong-Layout, {count} Stein übrig} other {Mahjong-Layout, {count} Steine übrig}}"
+    },
+    "pile": {
+      "stock": "Der Talon",
+      "stockCount": "{quantity, plural, =1 {Der Talon: {count} Karte. Aufdecken: {turn}} other {Der Talon: {count} Karten. Aufdecken: {turn}}}",
+      "waste": "Die Ablage",
+      "foundation": "Zielstapel {suit}",
+      "column": "Spalte {n}",
+      "freeCell": "Freie Zelle {n}",
+      "faceDown": "eine verdeckte Karte",
+      "empty": "{pile}: leer",
+      "stockDeals": "{quantity, plural, =1 {Der Talon: {count} Austeilung übrig. Eine Karte auf jede Spalte austeilen} other {Der Talon: {count} Austeilungen übrig. Eine Karte auf jede Spalte austeilen}}",
+      "runNot": "Folge {n}: noch nicht gebildet",
+      "runMade": "Folge {n}: {suit}, gebildet"
+    },
+    "card": {
+      "name": "{suit}-{rank}"
+    },
+    "suit": {
+      "spades": "Pik",
+      "hearts": "Herz",
+      "diamonds": "Karo",
+      "clubs": "Kreuz"
+    },
+    "rank": {
+      "ace": "Ass",
+      "jack": "Bube",
+      "queen": "Dame",
+      "king": "König"
+    }
+  }
+}

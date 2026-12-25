@@ -1,0 +1,12 @@
+{
+  "filter": {
+    "narrowedTo": "필터",
+    "player": "플레이어",
+    "result": "결과",
+    "board": "판",
+    "rules": "규칙",
+    "sort": "정렬",
+    "any": "전체",
+    "searchNames": "이름 검색"
+  }
+}

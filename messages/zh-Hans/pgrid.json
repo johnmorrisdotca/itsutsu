@@ -1,0 +1,130 @@
+{
+  "pgrid": {
+    "hitofude": {
+      "label": "Hitofude棋盘，{size}乘{size}。{howTo}",
+      "howTo": "从1开始拖动，或点按线末端旁边的方格。往回拖，或点按这条线，可以收回它的一部分。",
+      "next": "下一个数字：{number}。",
+      "left": "{quantity, plural, other {还有{count}个方格要填。}}",
+      "tooSoon": "这是最后一个数字，但还有方格没填。请先把线收回，把它们走完。",
+      "step": "线走到了这里"
+    },
+    "check": {
+      "noneWrong": "目前没有错的",
+      "okFilled": "所有格子都已填好且正确。",
+      "okStones": "每块石头都正确。",
+      "okBridges": "每座桥都已画好且正确。",
+      "okSquares": "每个方格都已涂好且正确。",
+      "okPlace": "所有东西都在原位。",
+      "okJirai": "每个安全方格都已翻开。",
+      "wrongCell": "{quantity, plural, other {有{count}个格子不对}}",
+      "wrongStone": "{quantity, plural, other {有{count}颗石头不对}}",
+      "wrongBridge": "{quantity, plural, other {有{count}座桥不对}}",
+      "wrongSquare": "{quantity, plural, other {有{count}个方格不对}}",
+      "wrongRectangle": "{quantity, plural, other {有{count}个长方形不对}}",
+      "wrongBulb": "{quantity, plural, other {有{count}个灯泡不对}}",
+      "wrongLine": "{quantity, plural, other {有{count}条线不对}}",
+      "wrongFlag": "{quantity, plural, other {有{count}面旗不对}}",
+      "noFlagWrong": "没有错的旗",
+      "leftFill": "还要填{count}个",
+      "leftDraw": "还要画{count}个",
+      "leftShade": "还要涂{count}个",
+      "leftPlace": "还要放{count}个",
+      "leftRows": "{quantity, plural, other {有{count}行还没有一颗石头}}",
+      "leftUncover": "{quantity, plural, other {还有{count}个安全方格没翻开}}"
+    },
+    "num": {
+      "fullNotRight": "每个格子都填满了，但还不对。",
+      "tap": "点按一个格子，再点按一个数字。",
+      "clear": "清除格子"
+    },
+    "bw": {
+      "fullNotRight": "每个格子里都有石头，但还不对。",
+      "tap": "点按一次放黑，再点按放白，再点按清除。"
+    },
+    "hs": {
+      "fullNotRight": "每一行都有一颗石头，但还不对。",
+      "tap": "点按一次放石头，再点按画叉，再点按清除。"
+    },
+    "lines": {
+      "press": "画线",
+      "says": "从每颗石头沿它所在的行和列各画一条线。算一次提示。"
+    },
+    "step": {
+      "several": "好几个格子",
+      "at": "第{row}行，第{column}列：{what}",
+      "hLine": "第{row}条横线，第{column}列",
+      "vLine": "第{row}行，第{column}条竖线",
+      "cleared": "已清除",
+      "stone": "一颗石头",
+      "cross": "一个叉",
+      "black": "黑",
+      "white": "白",
+      "island": "数字{count}的岛",
+      "flag": "一面旗",
+      "covered": "未翻开",
+      "blank": "已翻开，空白",
+      "uncovered": "已翻开，{count}"
+    },
+    "pencil": {
+      "label": "{thing}谜题，{size}乘{size}。{howTo}",
+      "remove": "移除",
+      "removeSays": "点按一个长方形把它去掉。"
+    },
+    "jirai": {
+      "neighbours": "邻格",
+      "shape": "形状",
+      "wrapOnly": "相连的边缘只能用于长方形",
+      "shapeLeast": "形状需要至少{size}×{size}的棋盘",
+      "flag": "旗帜",
+      "wrongFlag": "{where}：一面错的旗"
+    },
+    "note": {
+      "tobiishiFinished": "结局：只剩一个棋子，在终点上，是用做过的那些跳完成的。",
+      "tobiishiWorkedOut": "在保存它的跳之前就已解出。每个关卡都有解，所以这就是它出题时用的那个解。",
+      "tobiishiDealt": "它的跳被留着没公开，所以这是最初的棋盘。",
+      "meikyuuFinished": "结局：从起点画到终点的线。",
+      "meikyuuWorkedOut": "在保存它的线之前就已解出。这里的每个迷宫都只有一条通路，所以这就是那条路。",
+      "meikyuuDealt": "它的线被留着没公开，所以这是最初的迷宫。",
+      "suidoFinished": "结局：水从泵流到所有该到的地方，没有任何泄漏。",
+      "suidoUnsolved": "它以未解出结束，是计时用完的时候：这是它当时的样子。",
+      "suidoWorkedOut": "在保存它的棋盘之前就已解出。这里的每块棋盘都只有一个解，所以这就是那个解，由谜题推算出来。",
+      "suidoDealt": "它完成的棋盘没有保存，所以这是最初的棋盘。",
+      "replay": "用滑块一步步往回看：从开始到答案。",
+      "finished": "它的步骤没有保存，所以只显示结局，没有可回看的步骤。",
+      "workedOut": "在保存它的网格之前就已解出。这里的每个谜题都只有一个解，所以这就是那个解，由谜题推算出来。",
+      "dealt": "它完成的网格没有保存，所以这是最初的谜题。",
+      "unsolved": "它以未解出结束，是计时用完的时候：这是它当时的样子，滑块可以回看它是怎么走到这一步的。"
+    },
+    "finished": {
+      "thisPuzzle": "这个谜题",
+      "jirai": "一块已完成的Jirai棋盘，停在这一步的样子",
+      "puzzle": "一个已完成的谜题，停在这一步的样子"
+    },
+    "cell": {
+      "where": "第{row}行，第{col}列",
+      "empty": "空",
+      "given": "给定",
+      "printed": "印出的",
+      "cage": "和为{sum}的框",
+      "blank": "空白",
+      "black": "黑",
+      "white": "白",
+      "region": "区域{region}",
+      "stone": "石头",
+      "cross": "叉"
+    },
+    "bridges": {
+      "island": "{where}：数字{count}的岛，{bridges}",
+      "has": "{quantity, plural, other {{count}座桥}}",
+      "full": "已满",
+      "over": "太多"
+    },
+    "tower": {
+      "top": "从第{n}列的上方",
+      "bottom": "从第{n}列的下方",
+      "left": "从第{n}行的左侧",
+      "right": "从第{n}行的右侧",
+      "seen": "{side}看到的塔数："
+    }
+  }
+}

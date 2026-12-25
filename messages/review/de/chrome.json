@@ -1,0 +1,418 @@
+{
+  "chrome.stage": {
+    "of": "703390318bd5",
+    "back": "Beta",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.betaTitle": {
+    "of": "6ab7224cacc9",
+    "back": "{site} is in beta. New things arrive almost daily, and we are still working on the details. Here we thank everyone who helps test.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.homeLink": {
+    "of": "be8dcf803812",
+    "back": "{site} home",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.tagline": {
+    "of": "e7cc952a4d1a",
+    "back": "Five in a row, and the games that grew from it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.versionTitle": {
+    "of": "5fa0d47a2455",
+    "back": "What is new in version {version}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.siteDescription": {
+    "of": "09447b4cf3d1",
+    "back": "{site}: Gomoku, Renju, Connect6 and related line and grid games. Play together in one browser or connect two devices with a code.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.strip.label": {
+    "of": "5fe9a73900e7",
+    "back": "Your games and standing",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.strip.noGames": {
+    "of": "adebbff37546",
+    "back": "No games in progress",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.strip.yourMove": {
+    "of": "e61a9b7e1d14",
+    "back": "Your turn: {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.strip.going": {
+    "of": "616278e1efc8",
+    "back": "Ongoing: {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.strip.recordTitle": {
+    "of": "ac1a76932d65",
+    "back": "Rated games, against people and bots",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.strip.won": {
+    "of": "8de0b3c47f11",
+    "back": "W",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.strip.lost": {
+    "of": "8ce86a6ae65d",
+    "back": "L",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.strip.drawn": {
+    "of": "8c2574892063",
+    "back": "D",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.strip.level": {
+    "of": "d93e54c9ae38",
+    "back": "Level {level} · {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.menu.account": {
+    "of": "df8525011f61",
+    "back": "Account",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.menu.inbox": {
+    "of": "683fca060d31",
+    "back": "Inbox",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.menu.profile": {
+    "of": "e267d343821f",
+    "back": "Profile",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.menu.settings": {
+    "of": "f5750a5d7231",
+    "back": "Settings",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.menu.whatsNew": {
+    "of": "ecfa685d798b",
+    "back": "What's new →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.offline.intro": {
+    "of": "0a44e230d623",
+    "back": "A game you open is kept on this device to play offline. Or keep them all now, before you lose the signal.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.offline.keepAll": {
+    "of": "5a03ee6a9a18",
+    "back": "Keep every game offline",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.offline.keeping": {
+    "of": "c8117e1c2efa",
+    "back": "Keeping every game on this device: {done} of {total} pages, {size} so far…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.offline.done": {
+    "of": "6dca92aa59c2",
+    "back": "Every game is kept on this device ({size}), so each one plays with no connection.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.offline.again": {
+    "of": "eca6bfc2e7ec",
+    "back": "Keep again",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.offline.remove": {
+    "of": "3828375a2d45",
+    "back": "Remove",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.offline.ready": {
+    "of": "bed5d8d25bca",
+    "back": "Playable offline",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.offline.readyTitle": {
+    "of": "1ef8985d1393",
+    "back": "Opened on this device before, so it plays with no connection",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.offline.notice": {
+    "of": "0eed25153e9b",
+    "back": "You are offline. You can still play games marked “Playable offline” in the game list. Live games, races and records need a connection.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.offline.gamesList": {
+    "of": "690911b38807",
+    "back": "games list",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.notFound.title": {
+    "of": "106d2f8924d1",
+    "back": "Page not found",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.notFound.body": {
+    "of": "f32e3c327c09",
+    "back": "There is no page at this address. It may have been a game that does not exist, or a link that was not copied whole.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.notFound.home": {
+    "of": "e04d24c52b3d",
+    "back": "Home",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.embed.played.one": {
+    "of": "73fde0ad322e",
+    "back": "{count} game played",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.embed.played.other": {
+    "of": "7ccf8a8c2e33",
+    "back": "{count} games played",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.embed.black": {
+    "of": "25e5d3fea1eb",
+    "back": "Black",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.embed.white": {
+    "of": "0afe9e60c478",
+    "back": "White",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.embed.draw": {
+    "of": "96ebece49595",
+    "back": "Draw",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.embed.versus": {
+    "of": "f8227024812f",
+    "back": "v",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.embed.over": {
+    "of": "22b08934d249",
+    "back": "over {count} games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.famous.step": {
+    "of": "ef5f482b3168",
+    "back": "Step through the {count} moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.famous.moves": {
+    "of": "f6eaf63953da",
+    "back": "Moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.famous.hide": {
+    "of": "6d771c0b0ea4",
+    "back": "Hide moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.famous.thisGame": {
+    "of": "ca41000a47ac",
+    "back": "this game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.famous.notPlayed": {
+    "of": "2844d3a38013",
+    "back": "A famous game, not played on {site}. Record:",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.famous.round": {
+    "of": "69041cdaa8f1",
+    "back": "round {round}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.famous.mosaicAlt": {
+    "of": "cef6f2ec4973",
+    "back": "Every position of {black} against {white}, {event}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.famous.versus": {
+    "of": "092e1885c957",
+    "back": "vs",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.famous.title": {
+    "of": "8e318a381c60",
+    "back": "Famous games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.famous.blurb": {
+    "of": "75e706e6f196",
+    "back": "Championship and historic games, replayed move by move through this site's own rules. Each one can be made into a picture of every position — drawn in your browser.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.famous.source": {
+    "of": "b4abe8d17786",
+    "back": "Record:",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chrome.famous.sourceName": {
+    "of": "0e6d8045b6d7",
+    "back": "Andries Brouwer's database of Go games, CWI (public domain)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "headstart.stonesDescription": {
+    "of": "e15e341d409e",
+    "back": "Stones set on the star points before the first move. The other colour then moves first, and komi is half a point.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.cornersDescription": {
+    "of": "467462d521b1",
+    "back": "Discs of this colour on the corners before the first move, which nothing can ever turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.menDescription": {
+    "of": "8143be816409",
+    "back": "Men taken off the other side's back row before the first move: odds of a man, as the clubs gave them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.fromGo": {
+    "of": "60c1eb391cfc",
+    "back": "Go",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.fromOthello": {
+    "of": "0106108501bc",
+    "back": "Othello",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.fromDraughts": {
+    "of": "0fde750cc96d",
+    "back": "Draughts",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.stones.one": {
+    "of": "a792e8ea9d2d",
+    "back": "1 handicap stone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "1颗让子"
+  },
+  "headstart.stones.other": {
+    "of": "31bc0b27c2a7",
+    "back": "{count} handicap stones",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.corners.one": {
+    "of": "d43da88800fe",
+    "back": "1 corner",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "1个角"
+  },
+  "headstart.corners.other": {
+    "of": "374229131255",
+    "back": "{count} corners",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.men.one": {
+    "of": "56bc4a9d5510",
+    "back": "a man off the other side",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "拿掉对方一枚棋子"
+  },
+  "headstart.men.other": {
+    "of": "324c4e2a197f",
+    "back": "{count} men off the other side",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.freeTurn.one": {
+    "of": "d041ec3f6274",
+    "back": "1 free turn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "1次自由回合"
+  },
+  "headstart.freeTurn.other": {
+    "of": "625ec1b2e455",
+    "back": "{count} free turns",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.described": {
+    "of": "cba2a49347ee",
+    "back": "{colour} head start: {parts}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

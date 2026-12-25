@@ -1,0 +1,76 @@
+{
+  "rivalry": {
+    "title": "상대 전적",
+    "versus": "대",
+    "wins": "승리",
+    "draws": "무승부",
+    "games": "대국",
+    "allGames": "모든 게임",
+    "lastPlayed": "마지막 대국",
+    "notYet": "아직 없음",
+    "streak": "연속 기록",
+    "against": "{name} 상대",
+    "unnamed": "회원",
+    "streakWon": {
+      "one": "{name} 님이 마지막 대국을 이겼어요",
+      "other": "{name} 님이 최근 {count}번을 모두 이겼어요"
+    },
+    "streakDrawn": {
+      "one": "마지막 대국은 무승부였어요",
+      "other": "최근 {count}번은 모두 무승부였어요"
+    },
+    "never": {
+      "you": "나와 {name} 님은 서로 대국한 적이 한 번도 없어요",
+      "named": "{one} 님과 {other} 님은 서로 대국한 적이 한 번도 없어요"
+    },
+    "neverGame": {
+      "you": "나와 {name} 님은 {game} 게임을 함께한 적이 한 번도 없어요",
+      "named": "{one} 님과 {other} 님은 {game} 게임을 함께한 적이 한 번도 없어요"
+    },
+    "gapMonths": {
+      "you": "나와 {name} 님은 {count}개월째 대국하지 않았어요",
+      "named": "{one} 님과 {other} 님은 {count}개월째 서로 대국하지 않았어요"
+    },
+    "gapYear": {
+      "you": "나와 {name} 님은 1년째 대국하지 않았어요",
+      "named": "{one} 님과 {other} 님은 1년째 서로 대국하지 않았어요"
+    },
+    "gapYears": {
+      "you": "나와 {name} 님은 {count}년째 대국하지 않았어요",
+      "named": "{one} 님과 {other} 님은 {count}년째 서로 대국하지 않았어요"
+    },
+    "firstWin": {
+      "you": "{name} 님을 상대로 거둔 나의 첫 승리",
+      "named": "{loser} 님을 상대로 거둔 {winner} 님의 첫 승리"
+    },
+    "firstLoss": {
+      "you": "{name} 님이 나를 상대로 거둔 첫 승리"
+    },
+    "beaten": {
+      "you": "{name} 님을 {count}번 연속으로 이겼어요",
+      "named": "{winner} 님이 {loser} 님을 {count}번 연속으로 이겼어요"
+    },
+    "lostTo": {
+      "you": "{name} 님에게 {count}번 연속으로 졌어요"
+    },
+    "drawnRun": {
+      "you": "{name} 님과의 최근 {count}번의 대국은 무승부였어요",
+      "named": "{one} 님과 {other} 님의 최근 {count}번의 대국은 무승부였어요"
+    },
+    "allDrawn": {
+      "you": "나와 {name} 님의 모든 대국이 무승부였어요",
+      "named": "{one} 님과 {other} 님의 모든 대국이 무승부였어요"
+    },
+    "tied": {
+      "you": "나와 {name} 님은 동점이에요 ({score})",
+      "named": "{one} 님과 {other} 님은 동점이에요 ({score})"
+    },
+    "lead": {
+      "you": "{name} 님보다 앞서고 있어요 ({score})",
+      "named": "{leader} 님이 {trailer} 님보다 앞서고 있어요 ({score})"
+    },
+    "behind": {
+      "you": "{name} 님이 앞서고 있어요 ({score})"
+    }
+  }
+}

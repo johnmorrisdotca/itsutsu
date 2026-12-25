@@ -1,0 +1,122 @@
+{
+  "gomoku.seatOne": {
+    "of": "83a13ce2a839",
+    "back": "Player 1",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "gomoku.seatTwo": {
+    "of": "3ddaaf9fa374",
+    "back": "Player 2",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "gomoku.playerNumber": {
+    "of": "8378dfb572c6",
+    "back": "Player {number}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "gomoku.obstacleNone": {
+    "of": "09585fc5a947",
+    "back": "Every intersection can be played.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "gomoku.obstacleHoshi": {
+    "of": "0cdda0cb558f",
+    "back": "The star points are blocked. Tengen, in the centre, stays open.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "gomoku.drawNone": {
+    "of": "19a54cf8271d",
+    "back": "There is no limit. It goes on until somebody wins or the board fills up.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "gomoku.drawHalf": {
+    "of": "db6506a9b2c9",
+    "back": "If half as many moves as the board has points have been played and nobody has won, it is a draw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "gomoku.drawThreeQuarters": {
+    "of": "0ed13bddb0f4",
+    "back": "If three quarters as many moves as the board has points have been played and nobody has won, it is a draw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "gomoku.cells": {
+    "of": "02490f100e52",
+    "back": "{count} cells",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "gomoku.hexagon": {
+    "of": "97142d71a0fc",
+    "back": "a hexagonal board of {count} cells",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "gomoku.hexagram": {
+    "of": "d043c1671b2f",
+    "back": "a six-pointed star board of {count} cells",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "gomoku.squareA": {
+    "of": "d043cc3de5e9",
+    "back": "a {size}×{size} board",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "gomoku.squareAn": {
+    "of": "d043cc3de5e9",
+    "back": "an {size}×{size} board",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "gomoku.shelfGuests": {
+    "of": "cefff50622b5",
+    "back": "{games} from other families",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "gomoku.shelfBoth": {
+    "of": "5ec5f310308b",
+    "back": "{games}, and {guests} games from other families",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

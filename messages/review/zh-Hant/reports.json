@@ -1,0 +1,218 @@
+{
+  "reports.open": {
+    "of": "4839b161ab62",
+    "back": "Report a problem",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.title": {
+    "of": "4839b161ab62",
+    "back": "Report a problem",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.intro": {
+    "of": "4828ba7b9538",
+    "back": "Tell us what went wrong and what you were doing. The report includes the page, site version, date and any screenshot you choose to attach. When signed in it also includes your site name. Reports from the same browser include the same random identifier.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "reports.checking": {
+    "of": "715d918c7ddd",
+    "back": "One moment…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.paused": {
+    "of": "d3987a18b914",
+    "back": "Reporting is paused for a moment. Please try again a little later.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.sent": {
+    "of": "7eaa74511d42",
+    "back": "Thank you. It has reached us, with the page you were on.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.question": {
+    "of": "385800fe9df6",
+    "back": "What happened?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.placeholder": {
+    "of": "1049cbe0d482",
+    "back": "The move I made went on the wrong point, on a phone, after I pressed Undo.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.removeShot": {
+    "of": "edfa2901dea0",
+    "back": "Remove the screenshot",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.addShot": {
+    "of": "ee071fdd38fd",
+    "back": "Add a screenshot",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.pasteShot": {
+    "of": "95a7f40f5ba1",
+    "back": "or paste one into the box",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.shotAlt": {
+    "of": "6f687663abac",
+    "back": "The screenshot that will go with the report",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.carriesPage": {
+    "of": "15143d6dd203",
+    "back": "Page",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.carriesVersion": {
+    "of": "5f76b2bf82dd",
+    "back": "Version",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.carriesShot": {
+    "of": "d5402a68e3d0",
+    "back": "Screenshot",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.carriesDate": {
+    "of": "70d0c1b33626",
+    "back": "Date",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.close": {
+    "of": "c7fdddf79eaa",
+    "back": "Close",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.sending": {
+    "of": "887709c75f17",
+    "back": "Sending…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.send": {
+    "of": "c56364893fdd",
+    "back": "Send it",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.rateLimited": {
+    "of": "0fb5b82bbd23",
+    "back": "That is a lot of reports at once. Try again in {minutes} minutes; your words are still here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.failed": {
+    "of": "5690acadff73",
+    "back": "Could not send it just now. Your words are still here; try again in a moment.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.shotNotPicture": {
+    "of": "f5b6d00a72ea",
+    "back": "That is not a picture. A screenshot is a PNG, JPEG or WebP.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.shotTooLarge": {
+    "of": "9bba4064fc5b",
+    "back": "That picture is too large to send. Try a smaller part of the screen.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.tooShort": {
+    "of": "1fc7a9e25d68",
+    "back": "Say a little more about what went wrong.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.tooLong": {
+    "of": "df51d991d4b9",
+    "back": "Keep it under {max} characters.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.shotUnsendable": {
+    "of": "e0291b17d13a",
+    "back": "That picture could not be sent. Try a smaller one, or send the report without it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.noReporter": {
+    "of": "4e13bc38d19f",
+    "back": "This browser could not be told apart; reload and try again.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

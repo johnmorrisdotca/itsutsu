@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "opening": "{opening} 오프닝",
+    "resignAllowed": "기권 가능",
+    "noResign": "기권 불가",
+    "handicap": "{colour} 핸디캡",
+    "handicapWith": "{colour} 핸디캡: {parts}",
+    "secondStone": "두 번째 돌 {where}",
+    "screen": "두 자리 모두 내 자리예요. 한 화면에서 두 사람이 이 기기로 번갈아 두어요.",
+    "openingDecidesPosted": "첫 돌들이 놓이면 {opening} 오프닝이 어느 쪽이 어느 색을 맡을지 정해요. 나머지 자리는 응해 줄 사람을 위해 올려 두어요.",
+    "openingDecidesAgainst": "상대: {against}. 첫 돌들이 놓이면 {opening} 오프닝이 어느 쪽이 어느 색을 맡을지 정해요.",
+    "lotPosted": "흑을 누가 맡을지는 게임을 만들 때 추첨으로 정해져요.",
+    "lotAgainst": "상대: {against}. 흑을 누가 맡을지는 시작을 누를 때 추첨으로 정해져요.",
+    "settledPosted": "나머지 자리는 응해 줄 사람을 위해 올려 두어요. 색은 게임을 만들 때 정해져요.",
+    "settledAgainst": "상대: {against}. 색은 게임을 만들 때 정해져요.",
+    "seatedPosted": "나는 {mine} 쪽이고 {order}. {theirs} 쪽 자리는 응해 줄 사람을 위해 게임 페이지에 올려 두어요.",
+    "seatedAgainst": "상대: {against}. 상대는 {theirs} 쪽이고, 나는 {mine} 쪽이며 {order}.",
+    "moveFirst": "먼저 둬요",
+    "moveSecond": "나중에 둬요",
+    "offerNote": "이것은 제안이에요. {them} 님이 수락하거나 거절할 수 있고, 거절해도 누구에게도 불이익이 없어요.",
+    "gameOn": "{name}: {board} 판.",
+    "gameOnBlocked": "{name}: {board} 판, 화점을 막은 상태예요.",
+    "againstPlayer": "상대: {player}",
+    "againstHandOver": "상대: 자리를 넘겨받는 사람",
+    "computerNamed": "{name} (봇)",
+    "postForAnyone": "누구나 앉을 수 있게 자리 올리기"
+  }
+}

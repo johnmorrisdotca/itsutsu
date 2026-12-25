@@ -1,0 +1,22 @@
+{
+  "messages": {
+    "title": "Messages",
+    "with": "Entre vous et {who}",
+    "placeholder": "Écrivez-lui…",
+    "send": "Envoyer",
+    "failed": "Impossible d’envoyer le message. Réessayez dans un instant.",
+    "empty": "Rien d’écrit pour l’instant. Dites bonjour : le message arrivera dans sa boîte de réception.",
+    "ignored": "Vous avez ignoré cette personne, alors rien de ce qu’elle écrit n’est affiché ici, et vous ne pouvez pas lui écrire tant que vous ne l’avez pas retirée de la liste.",
+    "you": "Vous",
+    "childClosed": "Cette personne a moins de 13 ans, alors seules celles qui figurent dans sa propre liste d’amis peuvent lui écrire. Si elle vous ajoute à sa liste d’amis, vous pourrez lui écrire ici.",
+    "nobody": "Il n’y a personne de ce nom à qui écrire ici.",
+    "refuseNoSuchMember": "Il n’y a personne de ce nom à qui écrire.",
+    "refuseNotAPerson": "Vous pouvez écrire aux autres joueurs, sauf aux adversaires informatiques.",
+    "refuseToYourself": "C’est vous.",
+    "refuseNotTaking": "Cette personne n’accepte pas de messages de votre part.",
+    "refuseYouIgnore": "Vous avez ignoré cette personne. Retirez-la de la liste pour lui écrire.",
+    "refuseChild": "Cette personne a moins de 13 ans, alors seules celles qui figurent dans sa propre liste d’amis peuvent lui écrire.",
+    "refuseEmpty": "Dites d’abord quelque chose.",
+    "refuseTooLong": "C’est trop long pour un message."
+  }
+}

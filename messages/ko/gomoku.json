@@ -1,0 +1,19 @@
+{
+  "gomoku": {
+    "seatOne": "플레이어 1",
+    "seatTwo": "플레이어 2",
+    "playerNumber": "플레이어 {number}",
+    "obstacleNone": "모든 교차점에 둘 수 있어요.",
+    "obstacleHoshi": "화점이 막혀 있어요. 중앙의 tengen은 열려 있어요.",
+    "drawNone": "제한이 없어요. 누군가 이기거나 판이 가득 차면 대국이 끝나요.",
+    "drawHalf": "판의 점 수의 절반만큼 수를 두었는데 아무도 이기지 못하면 무승부예요.",
+    "drawThreeQuarters": "판의 점 수의 4분의 3만큼 수를 두었는데 아무도 이기지 못하면 무승부예요.",
+    "cells": "{count}칸",
+    "hexagon": "{count}칸의 육각형",
+    "hexagram": "{count}칸의 육각별",
+    "squareA": "{size}×{size} 판",
+    "squareAn": "{size}×{size} 판",
+    "shelfGuests": "다른 계열의 {games}",
+    "shelfBoth": "{games}, 그리고 다른 계열의 {guests}"
+  }
+}

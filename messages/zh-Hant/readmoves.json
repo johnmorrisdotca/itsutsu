@@ -1,0 +1,8 @@
+{
+  "readmoves": {
+    "unreadable": "無法讀取「{text}」。",
+    "pass": "那份清單裡有虛手，這個棋盤目前還無法處理。",
+    "nothing": "讀不到棋步。請試著貼上 H8 K10 J9 這類棋步清單，或貼上 SGF 棋譜。",
+    "offBoard": "「{word}」不是 {size}×{size} 棋盤上的點。"
+  }
+}

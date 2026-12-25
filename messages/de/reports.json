@@ -1,0 +1,31 @@
+{
+  "reports": {
+    "open": "Problem melden",
+    "title": "Problem melden",
+    "intro": "Sagen Sie uns, was schiefgelaufen ist und was Sie gerade getan haben. Dazu speichern wir die Seite, auf der Sie waren, die Version, das Datum, Ihren Namen auf dieser Website, falls Sie angemeldet sind, und einen Screenshot, falls Sie einen hinzufügen.",
+    "checking": "Einen Moment…",
+    "paused": "Das Melden ist kurz pausiert. Bitte versuchen Sie es etwas später noch einmal.",
+    "sent": "Danke. Es ist bei uns angekommen, zusammen mit der Seite, auf der Sie waren.",
+    "question": "Was ist passiert?",
+    "placeholder": "Auf dem Handy ist mein Stein auf dem falschen Schnittpunkt gelandet, nachdem ich auf „Rückgängig“ getippt hatte.",
+    "removeShot": "Screenshot entfernen",
+    "addShot": "Screenshot hinzufügen",
+    "pasteShot": "oder einen in das Feld einfügen",
+    "shotAlt": "Der Screenshot, der mit der Meldung gesendet wird",
+    "carriesPage": "Seite",
+    "carriesVersion": "Version",
+    "carriesShot": "Screenshot",
+    "carriesDate": "Datum",
+    "close": "Schließen",
+    "sending": "Wird gesendet…",
+    "send": "Absenden",
+    "rateLimited": "Das sind viele Meldungen auf einmal. Versuchen Sie es in {minutes} Minuten erneut; Ihr Text ist noch da.",
+    "failed": "Konnte gerade nicht gesendet werden. Ihr Text ist noch da; versuchen Sie es gleich noch einmal.",
+    "shotNotPicture": "Das ist kein Bild. Ein Screenshot ist ein PNG, JPEG oder WebP.",
+    "shotTooLarge": "Dieses Bild ist zu groß zum Senden. Versuchen Sie einen kleineren Teil des Bildschirms.",
+    "tooShort": "Sagen Sie etwas mehr darüber, was schiefgelaufen ist.",
+    "tooLong": "Bitte höchstens {max} Zeichen.",
+    "shotUnsendable": "Dieses Bild konnte nicht gesendet werden. Versuchen Sie ein kleineres oder senden Sie die Meldung ohne Bild.",
+    "noReporter": "Dieser Browser konnte nicht erkannt werden; laden Sie neu und versuchen Sie es erneut."
+  }
+}

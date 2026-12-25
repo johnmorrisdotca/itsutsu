@@ -1,0 +1,84 @@
+{
+  "points": {
+    "title": "IP, Points {site}",
+    "lead": "Gagnés par les seuls résultats, dans chaque jeu et chaque casse-tête. L’XP récompense la participation; l’IP récompense la victoire.",
+    "everyGame": "chaque jeu",
+    "vs": {
+      "title": "XP et IP",
+      "xpHead": "XP, expérience",
+      "ipHead": "IP, Points {site}",
+      "means": "Ce que cela veut dire",
+      "meansXp": "Depuis combien de temps et à quel point vous faites partie du site",
+      "meansIp": "À quel point vous jouez bien",
+      "earned": "Gagnée par",
+      "earnedXp": "Tout : parties terminées, nouveaux jeux essayés, séries, amis, applaudissements",
+      "earnedIp": "Les résultats : victoires, parties nulles, défaites serrées et casse-tête résolus",
+      "loss": "Une défaite",
+      "lossXp": "Rapporte quand même : vous avez participé",
+      "lossIp": "Ne rapporte rien, sauf si le score était serré",
+      "shows": "Montre",
+      "showsXp": "Votre niveau et votre titre, à côté de votre nom",
+      "showsIp": "Où vous vous situez au classement de chaque jeu, de chaque famille, et à celui-ci"
+    },
+    "pays": {
+      "title": "Ce que rapporte une partie",
+      "intro": "Chaque jeu a un maximum qu’il peut rapporter, ci-dessous, et aucun ne dépasse {most}. Un résultat rapporte une part de ce maximum.",
+      "result": "Résultat",
+      "winner": "Gagnant",
+      "loser": "Perdant",
+      "won": "Gagné sur le plateau",
+      "wonLoser": "jusqu’à {share}, d’autant plus que le score est serré",
+      "resignedFrom": "L’autre camp a abandonné, à partir du coup {move}",
+      "resignedBefore": "L’autre camp a abandonné avant le coup {move}",
+      "time": "Gagné au temps",
+      "drawn": "Nulle",
+      "upset": "Battre un joueur plus fort rapporte jusqu’à {most} de la victoire, et battre un joueur beaucoup plus faible aussi peu que {least}, selon les deux cotes avant la partie.",
+      "favoured": "Une avance ou un handicap en faveur du gagnant rapporte {share} de la victoire.",
+      "again": "Les deux mêmes joueurs de nouveau le même jour : la deuxième partie rapporte {second}, et chacune de celles d’après {later}.",
+      "rounded": "Chaque résultat est arrondi au {step} le plus proche, et aucun résultat ne rapporte plus que {most}, si grande que soit la surprise.",
+      "oneScreen": "Une partie sur un seul écran, ou sur le plateau d’entraînement, ne rapporte rien : personne ne peut dire qui l’a jouée."
+    },
+    "max": {
+      "title": "Le maximum que rapporte chaque jeu",
+      "game": "Jeu",
+      "most": "Maximum, par plateau"
+    },
+    "puzzle": {
+      "title": "Ce que rapporte un casse-tête",
+      "intro": "Chaque casse-tête est tarifé sur une seule échelle : {least} pour le plus petit et le plus facile, jusqu’à {most} pour le plus grand et le plus difficile. Un plateau plus grand ou un niveau plus difficile rapporte plus, et le prix est le même pour tous les joueurs. Meikyuu, Suido et Tsunagi ont jusqu’à 256 niveaux dans chaque taille, du plus facile au plus difficile, et plus un niveau vient tard, plus il rapporte, jusqu’à {top}.",
+      "hints": "Chaque Vérification ou Indice retire une part du prix, en proportion des points qu’elle a coûtés au score propre du casse-tête.",
+      "words": "Un casse-tête de mots, Kumimoji et Koushi rapportent la moitié du prix pour l’avoir terminé et la moitié pour la qualité du résultat. Un mot qui a épuisé ses essais ne rapporte que pour ce qu’il a trouvé.",
+      "best": "Votre meilleure résolution de chaque casse-tête compte une seule fois.",
+      "puzzle": "Casse-tête",
+      "pays": "Rapporte, du plus petit au plus grand",
+      "range": "{least} à {most}"
+    },
+    "board": {
+      "title": "Classement IP",
+      "shut": "Qui a gagné le plus à {title} appartient à la moitié jouée du site, et celle-ci demande une invitation.",
+      "haveInvite": "J’ai une invitation →",
+      "noInvite": "Demander une invitation",
+      "allTime": "Depuis toujours",
+      "thisMonth": "Ce mois-ci",
+      "thisWeek": "Cette semaine",
+      "explain": "L’IP, Points {site}, est gagné par les seuls résultats : une victoire rapporte le maximum que vaut le jeu, une nulle la moitié, et une défaite serrée un peu; battre un joueur plus fort rapporte plus. L’XP récompense la participation.",
+      "siteLink": "Tous les jeux et les points qu’ils rapportent →",
+      "player": "Joueur",
+      "xpTitle": "Expérience 経験 : ce que ce membre a gagné sur {site}",
+      "empty": "Personne pour l’instant.",
+      "beFirst": "Soyez la première personne →",
+      "aMember": "Un membre",
+      "guest": "Invité"
+    },
+    "figure": {
+      "several": "Gagné dans plusieurs jeux et casse-tête : le classement de chaque jeu mène à ses parties",
+      "games": "Jeux qui ont rapporté ces IP"
+    },
+    "player": {
+      "none": "Aucun point pour l’instant. Les IP récompensent les résultats →",
+      "allTime": "depuis toujours",
+      "thisMonth": "ce mois-ci",
+      "thisWeek": "cette semaine"
+    }
+  }
+}

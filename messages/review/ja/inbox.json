@@ -1,0 +1,210 @@
+{
+  "inbox.title": {
+    "of": "467045a783ac",
+    "back": "Inbox",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.lead": {
+    "of": "c38d2ec22e21",
+    "back": "What happened in my games while I was away. It is kept for 30 days.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.empty": {
+    "of": "d8871f93447f",
+    "back": "There is nothing yet. When my game ends, when someone proposes a game or a race, when a reply to mine arrives, when someone sits at a seat I posted, when a note is attached to a move, or when a letter arrives from someone, it appears here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.unread": {
+    "of": "89079fb5c45d",
+    "back": "{count} new in the inbox",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.open": {
+    "of": "178afeb1b4d4",
+    "back": "See the game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.answer": {
+    "of": "b2ba579d482e",
+    "back": "Reply to it",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.reply": {
+    "of": "21ce2c9aa9b6",
+    "back": "Reply",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.somebody": {
+    "of": "4d212f9c677e",
+    "back": "Somebody",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.aGame": {
+    "of": "535523ceada7",
+    "back": "a game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.gameWon": {
+    "of": "169777aa63d9",
+    "back": "The game of {game} against {who} has ended. I won.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.gameLost": {
+    "of": "2df38c6b5608",
+    "back": "The game of {game} against {who} has ended. I lost.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.gameDrawn": {
+    "of": "c94a66a0aa69",
+    "back": "The game of {game} against {who} has ended. It was a draw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.offerAsked": {
+    "of": "3da604d4e880",
+    "back": "{who} proposed a game of {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.offerMatch": {
+    "of": "5b7fd5ce7c89",
+    "back": "{who} proposed a {count}-game match of {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.offerDetail": {
+    "of": "1b3899eb7d59",
+    "back": "{who} proposed a game of {game} ({detail}).",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.declined": {
+    "of": "c8561c444d3d",
+    "back": "{who} declined the proposal of a game of {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.withdrawn": {
+    "of": "c175cbbac5a5",
+    "back": "{who} withdrew the proposal of a game of {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.seatTaken": {
+    "of": "3f96dc258e15",
+    "back": "{who} sat at the seat I had posted for {game}. The game has begun.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.tableInvite": {
+    "of": "a57c5d0b0f3d",
+    "back": "{who} invited me to a seat at a table of {game} played on several devices.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.raceOffer": {
+    "of": "60313e7fd507",
+    "back": "{who} proposed a race at {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.tableWon": {
+    "of": "4aedd9d443a2",
+    "back": "The table of {game} has ended. I won.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.tableShared": {
+    "of": "5fa8fd4ef03c",
+    "back": "The table of {game} has ended. We shared the win.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.tableLost": {
+    "of": "35806e569d88",
+    "back": "The table of {game} has ended. Someone else won.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.tableEnded": {
+    "of": "890aced40d89",
+    "back": "The table of {game} was ended partway. There is no winner.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.message": {
+    "of": "8049eca8a150",
+    "back": "A message from {who}: \"{text}\"",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "inbox.note": {
+    "of": "83bda13916fd",
+    "back": "In the game of {game}, a note arrived from {who}: \"{text}\"",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

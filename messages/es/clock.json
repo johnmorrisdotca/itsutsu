@@ -1,0 +1,8 @@
+{
+  "clock": {
+    "noneDescription": "Tómese todo el tiempo que quiera.",
+    "blitzDescription": "3 minutos, y después tres periodos de 10 segundos.",
+    "rapidDescription": "10 minutos, y después tres periodos de 30 segundos.",
+    "classicalDescription": "30 minutos, y después cinco periodos de 1 minuto."
+  }
+}

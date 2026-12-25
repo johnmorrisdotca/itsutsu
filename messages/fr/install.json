@@ -1,0 +1,10 @@
+{
+  "install": {
+    "title": "Ajouter à l’écran d’accueil",
+    "lead": "Il s’ouvre comme une appli : plein écran, sans barre de navigateur, et votre session reste ouverte.",
+    "ios": "Touchez Partager (dans le menu ••• sur les iPhone plus récents), puis Sur l’écran d’accueil.",
+    "android": "Ouvrez le menu ⋮ du navigateur, puis Installer l’application ou Ajouter à l’écran d’accueil.",
+    "button": "Installer l’application",
+    "dismiss": "Pas maintenant"
+  }
+}

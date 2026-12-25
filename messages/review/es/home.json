@@ -1,0 +1,490 @@
+{
+  "home.hero": {
+    "of": "33eefcc66746",
+    "back": "Board games, puzzles and cards, played at your own pace.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.catalogue": {
+    "of": "8b23da516a9c",
+    "back": "{count} from five in a row to Reversi, go, Solitaire and Mahjong, puzzles for one, and party games round one phone. Play across the table or across the world, learn the shapes that win, and keep every game you finish.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.numbers": {
+    "of": "b17b48bb23f3",
+    "back": "{site} is in early release, by invitation only — so far {players}, {games} between people, and {here}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.hereNow": {
+    "of": "ec8b80304e8c",
+    "back": "{count} here now",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.numbersAsk": {
+    "of": "87a933167ed6",
+    "back": "Ask for an invite, or help test it",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.askInvite": {
+    "of": "7b2ce10bf7e7",
+    "back": "Ask for an invite",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.learnGames": {
+    "of": "573ca8b56d09",
+    "back": "Learn the games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.fiveTitle": {
+    "of": "72b51e7a960c",
+    "back": "Five in a row",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.fiveBody": {
+    "of": "435849ae9e1e",
+    "back": "Gomoku, Renju, Connect6 and the family of games that grew from a line of stones, beside Reversi, checkers and Go: {count} board games, each with its rules a click away.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.phonesTitle": {
+    "of": "a6fd786a253c",
+    "back": "Two phones, one board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.phonesBody": {
+    "of": "46b99155371c",
+    "back": "Start a game, hand the other seat over as a QR code, and take turns from wherever you are. No account, no app.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.keptTitle": {
+    "of": "5b85d9a6560d",
+    "back": "Every game kept",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.keptBody": {
+    "of": "18c11c5a387d",
+    "back": "A finished game is filed with its stones in order, and kept for good: no move history here goes missing after a few years. Replay it, send a friend the exact move you mean, and see how a player's rating moves.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.forkTitle": {
+    "of": "0234ac5101aa",
+    "back": "Fork any position",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.forkBody": {
+    "of": "7b9d88bdcfdc",
+    "back": "A close game deserves a second try. From any move of any game, start another game at exactly that position, against the same opponent, and play both.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.opponentsTitle": {
+    "of": "e511d053b823",
+    "back": "Always somebody to play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.opponentsBody": {
+    "of": "9d20668f9b4d",
+    "back": "Five graded bots, gentlest first, play every game here, and two specialists play only Reversi or only five in a row. Games against them are rated, and their records are kept like anybody's.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.ladderTitle": {
+    "of": "27d3326dcb1b",
+    "back": "A ladder for every game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.ladderBody": {
+    "of": "9f3778907b87",
+    "back": "Each game has its own rating and its own ladder, and games against the bots are scored apart, so beating a bot never moves where you stand among people.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.paceTitle": {
+    "of": "c6675b3b5678",
+    "back": "Your pace",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.paceBody": {
+    "of": "392fe181bff4",
+    "back": "Play with no clock and move when you can, a move a day if that suits you, or put a blitz, rapid or classical clock on it. Keep a dozen games going at once, the way the old turn-based sites did; the ones waiting on you come first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.learnTitle": {
+    "of": "dbd98817929d",
+    "back": "Learn the shapes",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.learn.one": {
+    "of": "6d371f4d836b",
+    "back": "A strategy guide on the threats, openings and endings that decide these games, each naming the games it applies to.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.learn.other": {
+    "of": "5291e52e235d",
+    "back": "{count} strategy guides on the threats, openings and endings that decide these games, each naming the games it applies to.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.families.title": {
+    "of": "eff29462c902",
+    "back": "{count} families of games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.families.lead": {
+    "of": "e5bdc198546a",
+    "back": "Five in a row is where it started; the other families are the games that grew up beside it, from Reversi and checkers to go and hex. Open one to see its games, their rules, and a picture of each board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.storyTitle": {
+    "of": "37672ae9d7a3",
+    "back": "Where this comes from",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.story.one": {
+    "of": "91882c241977",
+    "back": "For years the founder of this site and his parents played across two households on the great turn-based sites of the early web, ItsYourTurn and GoldToken (Othello with his father, and five in a row, Pente and Othello with his mother), sometimes hours a day, with dozens of games open at once, and with paid subscriptions to lift the daily cap on moves, because twenty was never going to last until lunch. Those sites understood that a game between people who love each other does not need to be fast; it needs to be kept. {site} is a continuation of that, and a tribute.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.story.two": {
+    "of": "b2bd638c437e",
+    "back": "The family is half Japanese, and the games came with the heritage. Five in a row has been played on go boards in Japan since the Heian period, a thousand years ago, and the name of this site is just the Japanese for the number — {kanji}, five stones.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.story.read": {
+    "of": "f8e9f20a11b3",
+    "back": "Read the whole story →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.door": {
+    "of": "a8c63a0870c7",
+    "back": "{site} {kanji} is by invitation. If you have a code, {enter}. If you do not, {ask}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.doorEnter": {
+    "of": "5239d9e7ada9",
+    "back": "come in",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.doorAsk": {
+    "of": "04d410de1179",
+    "back": "ask for one",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.beta.title": {
+    "of": "148ab881bed1",
+    "back": "In beta, free, and looking for testers",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.beta.lead": {
+    "of": "523c2d28b5e9",
+    "back": "{site} is a beta: the games are real and every finished one is kept, but pages still change from week to week and some things will break. It is free, with nothing to pay and nothing to buy, and it is by invitation while it is small.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.beta.nobody": {
+    "of": "bd454e8897be",
+    "back": "Everybody who helps test is thanked by name, under the name they play by, on {link}. We are grateful to every one of them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.beta.some.one": {
+    "of": "8b77654331e1",
+    "back": "One person is helping test {site} already, and each is thanked by name, under the name they play by, on {link}. We are grateful to every one of them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.beta.some.other": {
+    "of": "b5d6febf5943",
+    "back": "{count} people are helping test {site} already, and each is thanked by name, under the name they play by, on {link}. We are grateful to every one of them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.beta.thanksLink": {
+    "of": "4715b096435a",
+    "back": "our thank-you page",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.ask.lead": {
+    "of": "94c5f1c15f3b",
+    "back": "We need beta testers, and a tester needs no skill at any of these games. What helps most:",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.ask.play": {
+    "of": "6712cca39629",
+    "back": "Play a few games, against a person or one of the bots, on a phone as well as a computer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.ask.report": {
+    "of": "ef5ce1e6f16e",
+    "back": "Tell us where a rule looked wrong, a page was confusing, or a move did not go where you put it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.ask.say": {
+    "of": "59cd3c419fce",
+    "back": "Say which games you would like to see here next, and which ones you played on the older sites.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.ask.member": {
+    "of": "f865150148ab",
+    "back": "You are already in, which makes you a tester. Write to {mail} with anything you find, and hand the other seat of a game to a friend: two people on one board is the best test there is.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.ask.stranger": {
+    "of": "34422d6cde92",
+    "back": "To join, ask for an invite and say a line about yourself. If you would like to test, say so in the same note. Players from {sites} are especially welcome. You can also write to {mail}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.start.newTitle": {
+    "of": "e489b0127ed7",
+    "back": "Is this your first time playing?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.start.returningTitle": {
+    "of": "24be3b2d0bf2",
+    "back": "Played them before",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.start.browse": {
+    "of": "aa25451b77c5",
+    "back": "Browse the games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.start.browseLine": {
+    "of": "1505ea9f6adb",
+    "back": "{label} — every game with its rules, a picture of its board, and where it came from.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.start.guide": {
+    "of": "f1f47c6d44f4",
+    "back": "Read a guide",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.start.guideLine": {
+    "of": "d7170e4fbf62",
+    "back": "{label} — the shapes that win and the mistakes everybody makes once.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.start.story": {
+    "of": "2d054ef8e8d5",
+    "back": "Read the story",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.start.storyLine": {
+    "of": "6d37038bff91",
+    "back": "{label}: why the site exists and how it works.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.start.begin": {
+    "of": "664fd5129709",
+    "back": "Start a game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.start.beginLine": {
+    "of": "d15bd7c4e4e1",
+    "back": "{label}: pick the game, the board and the opponent, whether a person or a bot.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.start.roots": {
+    "of": "3eedf64f90e8",
+    "back": "Where the games came from",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.start.rootsLine": {
+    "of": "86165d9a409b",
+    "back": "{label} — a thousand years of five in a row, Othello, and the famous openings.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.start.bots": {
+    "of": "4974fffb0626",
+    "back": "Meet the bots",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.start.botsLine": {
+    "of": "f7e5fc398c20",
+    "back": "{label} — five graded bots and two specialists, and how they were measured.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.start.beginLineInvite": {
+    "of": "6edf03f62561",
+    "back": "{label}: pick the game, the board and the opponent, whether a person or a bot, once you have an invite.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "home.start.older": {
+    "of": "59d97a4b06fa",
+    "back": "Played for years on {first} or {second}? Write to {mail} with the site and the name you played under, and your record can be copied over, game by game, beside what you play here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

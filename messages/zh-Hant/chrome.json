@@ -1,0 +1,67 @@
+{
+  "chrome": {
+    "stage": "測試版",
+    "betaTitle": "{site} 還在測試階段：幾乎每天都有新東西上線，有些地方也還在打磨。幫忙測試的人，我們都在這裡致謝。",
+    "homeLink": "{site} 首頁",
+    "tagline": "連成五子，以及由此衍生的各種遊戲。",
+    "versionTitle": "版本 {version} — 已推出的內容",
+    "siteDescription": "{site}：五子棋、連珠、六子棋，以及各種連線與格子類遊戲。兩位玩家，一個瀏覽器——或是兩台裝置，只差一組代碼。",
+    "strip": {
+      "label": "你的對局與戰績",
+      "noGames": "沒有進行中的對局",
+      "yourMove": "{count} 局輪到你",
+      "going": "{count} 局進行中",
+      "recordTitle": "積分賽，對手包含真人與電腦",
+      "won": "勝",
+      "lost": "負",
+      "drawn": "和",
+      "level": "等級 {level} · {name}"
+    },
+    "menu": {
+      "account": "帳號",
+      "inbox": "收件匣",
+      "profile": "個人檔案",
+      "settings": "設定",
+      "whatsNew": "最新消息 →"
+    },
+    "offline": {
+      "intro": "你開啟過的遊戲會存在這台裝置上，離線也能玩。也可以趁還有訊號時，現在就全部存下來。",
+      "keepAll": "儲存所有遊戲供離線玩",
+      "keeping": "正在把所有遊戲存到這台裝置：已完成 {done} / {total} 頁，目前 {size}⋯⋯",
+      "done": "所有遊戲都已存在這台裝置上（{size}），沒有網路也都能玩。",
+      "again": "重新儲存",
+      "remove": "移除",
+      "ready": "可離線玩",
+      "readyTitle": "之前在這台裝置上開啟過，所以沒有網路也能玩",
+      "notice": "你目前離線。{link}上標示「可離線玩」的遊戲仍可在這裡玩；連線對戰、競賽與紀錄要等恢復連線後才能使用。",
+      "gamesList": "遊戲列表"
+    },
+    "notFound": {
+      "title": "找不到頁面",
+      "body": "這個網址沒有對應的頁面。可能是不存在的遊戲，也可能是連結沒有複製完整。",
+      "home": "首頁"
+    },
+    "embed": {
+      "played": "{quantity, plural, other {已玩 {count} 局}}",
+      "black": "黑方",
+      "white": "白方",
+      "draw": "和局",
+      "versus": "對",
+      "over": "共 {count} 局"
+    },
+    "famous": {
+      "step": "逐步查看這 {count} 步",
+      "moves": "棋步",
+      "hide": "隱藏棋步",
+      "thisGame": "這局",
+      "notPlayed": "這是一局名局，並非在 {site} 上下的。棋譜：",
+      "round": "第 {round} 輪",
+      "mosaicAlt": "{black} 對 {white} 的每一個局面，{event}",
+      "versus": "對",
+      "title": "名局",
+      "blurb": "冠軍賽與歷史名局，依本站自己的規則一步一步重現。每一局都能做成一張包含所有局面的圖片——在你的瀏覽器中繪製。",
+      "source": "棋譜：",
+      "sourceName": "Andries Brouwer 的圍棋對局資料庫，CWI（公有領域）"
+    }
+  }
+}

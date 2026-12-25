@@ -1,0 +1,194 @@
+{
+  "terms.title": {
+    "of": "df6700c4be0c",
+    "back": "Terms of use",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.subtitle": {
+    "of": "a44d1d3047dc",
+    "back": "What rules apply to play and what you can expect of the site.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.lastChanged": {
+    "of": "54c6cfd6476b",
+    "back": "Last changed {date}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.governing": {
+    "of": "2e3e1073eeb6",
+    "back": "This page is also offered in your language for reference. The English version is the one that governs, and where the two differ the English prevails.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.oneAccount.h": {
+    "of": "27fc8c39ae35",
+    "back": "One account each",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.oneAccount.paraA": {
+    "of": "f58eb13df1a5",
+    "back": "We ask each person to keep one account. A friend who wants to play gets an invite of their own; sharing a login makes one record out of two people and a rating that describes nobody.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.oneAccount.paraB": {
+    "of": "70b1b74cb337",
+    "back": "Two people on one screen is fine and is what a game on one screen is for. It is kept as a game at one screen, not on either person's ladder.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ownMoves.h": {
+    "of": "aa8296091ac8",
+    "back": "Play your own moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ownMoves.paraA": {
+    "of": "b775d077a095",
+    "back": "The site labels its bots and keeps a separate rating for games against them. If you play a human, choose your own moves. An engine takes away your opponent’s chance to play against you.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beKind.h": {
+    "of": "d8ba2538ef49",
+    "back": "Be kind at the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beKind.paraA": {
+    "of": "c5ad9836e88c",
+    "back": "Reactions, notes on a move and messages are for the game and the people in it. Say what you would say across a real board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beKind.paraB": {
+    "of": "e283085546a3",
+    "back": "If somebody is not, you do not have to put up with it. Ignore them from their page, and they can no longer send you a message or offer you a game. Report a problem, at the foot of every page, reaches the operator with the page you were on.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.shut.h": {
+    "of": "b704d478bc64",
+    "back": "When an account is shut",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.shut.paraA": {
+    "of": "11455dc21e9e",
+    "back": "The operator can shut an account. It stops working on its next visit, and the invite it came in with stops working too. Its finished games and its rating stay, because the other players played those games as well.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.shut.paraB": {
+    "of": "84523cfbd535",
+    "back": "Where the account has an address, the operator writes to it to say why. To ask about it, write to {contact}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ending.h": {
+    "of": "205096fdbbc3",
+    "back": "Delete account",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ending.paraA": {
+    "of": "dedf6d055379",
+    "back": "You can delete your account at any time. Open your profile and choose “Delete account.” The operator can delete the account on request or suspend it as described above. The privacy page explains which data is retained when an account is deleted.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ending.paraB": {
+    "of": "ff422dcafc5c",
+    "back": "Finished games are kept for both sides. Neither side can delete them. If one account is deleted, the game stays with the other player and the link to the deleted account is removed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.abandoned.h": {
+    "of": "92b2d9ab9c56",
+    "back": "A game somebody stops playing",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.abandoned.paraA": {
+    "of": "f4bdbecebc8a",
+    "back": "A game is settled by the rules it was set up with, which are shown beside the board. With a clock, the clock decides: running out of time costs what that game says it costs. With no clock, the game waits for its players; either of them can resign it, unless it was set up so that nobody may.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beta.h": {
+    "of": "97f76ceca1fe",
+    "back": "Free, and still being built",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beta.paraA": {
+    "of": "0b1cba723882",
+    "back": "{site} is free and in beta. It changes most weeks, it is sometimes down, and we promise no particular hours. When something is wrong, Report a problem is how we hear about it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.changes.h": {
+    "of": "6ff03256a3a3",
+    "back": "When these change",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.changes.paraA": {
+    "of": "866f5b45a93e",
+    "back": "When the terms change, we update this page and the date above. We also write the new version in plain language.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

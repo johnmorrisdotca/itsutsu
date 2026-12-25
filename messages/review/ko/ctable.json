@@ -1,0 +1,1586 @@
+{
+  "ctable.play": {
+    "of": "77a0c153a124",
+    "back": "Play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.pass": {
+    "of": "17242c9658e6",
+    "back": "Pass",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.draw": {
+    "of": "ff77ba7784db",
+    "back": "Draw",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.playCount": {
+    "of": "5b9d9ebe1c1c",
+    "back": "Play {count} cards",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.chooseCards": {
+    "of": "b79d9577ee1a",
+    "back": "Choose the cards to play.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.chooseCard": {
+    "of": "a69c8defcb93",
+    "back": "Choose a card to play.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.noBeat": {
+    "of": "e5125005ae37",
+    "back": "Those cards do not beat the play on the table.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.tookTrick": {
+    "of": "78b3b940942f",
+    "back": "{name} took the trick",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.toLead": {
+    "of": "8cc46d438fd0",
+    "back": "{name} to lead.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.toPlay": {
+    "of": "39db47540d47",
+    "back": "{name} to play.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.stock": {
+    "of": "a37f3e182981",
+    "back": "{count} in the stock",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.stockNone": {
+    "of": "d3ac251250d9",
+    "back": "No stock",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.dealerNote": {
+    "of": "bdd4241cbcee",
+    "back": "deals",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.toBidNote": {
+    "of": "b20bee50e7bb",
+    "back": "to bid",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.bidsLine": {
+    "of": "a1d900851493",
+    "back": "Bids: {bids}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.bidOf": {
+    "of": "04ab47875dd6",
+    "back": "{name} {bid}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.nil": {
+    "of": "7ece6e5b3af5",
+    "back": "nil",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.nilButton": {
+    "of": "7ece6e5b3af5",
+    "back": "Nil",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.bidTook": {
+    "of": "27d6585dd22b",
+    "back": "bid {bid}, took {took}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.pointsFirst": {
+    "of": "528fcf0434f6",
+    "back": "Points, first to the total wins",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.pointsMost": {
+    "of": "f7fd6c82ff17",
+    "back": "Points, most wins",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.faceDownCard": {
+    "of": "f133951d42ae",
+    "back": "card {n} of {total}, face down",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.chosenSuffix": {
+    "of": "f348cf01fdb4",
+    "back": ", chosen",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.hearts.passNowhere": {
+    "of": "3581b03c6147",
+    "back": "No passing (keep the cards dealt this time)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.hearts.passLeft": {
+    "of": "dc0103c11a2b",
+    "back": "to the left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.hearts.passRight": {
+    "of": "f594aa6a15b9",
+    "back": "to the right",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.hearts.passAcross": {
+    "of": "9af8d5855d31",
+    "back": "across",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.hearts.passing": {
+    "of": "48aaddfb7d77",
+    "back": "Passing three cards {where}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.hearts.passButton": {
+    "of": "43ec0fa7a196",
+    "back": "Pass three {where}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.hearts.passWhy": {
+    "of": "27dc8feba51e",
+    "back": "Choose three cards to pass ({count} chosen).",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.hearts.cannotPlay": {
+    "of": "6aa41c4f8492",
+    "back": "That card cannot be played now: follow the suit led if you can.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.hearts.passStatus": {
+    "of": "11b213f566dc",
+    "back": "{name}: choose three cards to pass {where}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.hearts.toLeadBroken": {
+    "of": "e1dbf8e4b713",
+    "back": "{name} to lead. Hearts are broken.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.hearts.toPlayBroken": {
+    "of": "7a144cef4672",
+    "back": "{name} to play. Hearts are broken.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.hearts.thisDeal": {
+    "of": "bea2aa9455ce",
+    "back": "{points} this deal",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.hearts.scoreWords": {
+    "of": "7adbe5245caa",
+    "back": "Points, fewest wins",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.spades.bidTitle": {
+    "of": "eee07afae1e8",
+    "back": "Bidding: how many tricks will each of you take?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.spades.cannotPlay": {
+    "of": "d4e9df846873",
+    "back": "That card cannot be played now: follow the suit led if you can, and lead a spade only once spades are broken.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.spades.bidStatus": {
+    "of": "012fc87cff05",
+    "back": "{name} to bid, partnered with {partner} across the table: how many tricks, or nil for none.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.spades.toLeadBroken": {
+    "of": "2f736212c374",
+    "back": "{name} to lead. Spades are broken.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.spades.toPlayBroken": {
+    "of": "a9d22a309c77",
+    "back": "{name} to play. Spades are broken.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.spades.pair": {
+    "of": "f1de875fa76c",
+    "back": " · Team total {together}/{contract}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.spades.bags.one": {
+    "of": "442276595f1e",
+    "back": "{count} bag",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "배그 {count}개"
+  },
+  "ctable.spades.bags.other": {
+    "of": "442276595f1e",
+    "back": "{count} bags",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.spades.scoreWords": {
+    "of": "8b047dadcd3e",
+    "back": "Partnership points, across the table",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.euchre.orderUpQuestion": {
+    "of": "5f2abea2a07d",
+    "back": "{name} deals. Order up the {card}, or pass?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.euchre.turnedDown": {
+    "of": "b72789543221",
+    "back": "The {card} was turned down: name another suit, or pass.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.euchre.trumpsBy": {
+    "of": "2328e9b9e045",
+    "back": "{suit}, made by {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.euchre.pickUp": {
+    "of": "be84cb218447",
+    "back": "Pick up the {card}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.euchre.orderUp": {
+    "of": "0101bf6e8bbb",
+    "back": "Order up the {card}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.euchre.call": {
+    "of": "32407d842a1a",
+    "back": "{sign} Call {suit}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.euchre.throw": {
+    "of": "a5808fd95afc",
+    "back": "Throw away",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.euchre.throwWhy": {
+    "of": "be2485608c13",
+    "back": "You picked up the turned card: choose one card to throw away.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.euchre.cannotPlay": {
+    "of": "fd781ed9ee3a",
+    "back": "Follow the suit led if you can: the left bower counts as a trump.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.euchre.who": {
+    "of": "2661c4e49a84",
+    "back": "{name}, partnered with {partner}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.euchre.orderStatus": {
+    "of": "1acfdef1ea89",
+    "back": "{who}: order up the {card} as trumps, or pass.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.euchre.mustName": {
+    "of": "b1aeb6022309",
+    "back": "{name} deals, and must name trumps.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.euchre.nameTrumps": {
+    "of": "677d3e317b62",
+    "back": "{who}: name trumps, or pass.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.euchre.pickedUp": {
+    "of": "1f19c39016a1",
+    "back": "{name} picked up the {card}: throw one card away.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.euchre.note": {
+    "of": "a98489842909",
+    "back": "took {took}; the pair {together}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.euchre.noteMaking": {
+    "of": "ef29e4875b79",
+    "back": "took {took}; the pair {together}, making trumps",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.euchre.scoreWords": {
+    "of": "8b047dadcd3e",
+    "back": "Partnership points, across the table",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.gin.drawn": {
+    "of": "39dcfb46bbea",
+    "back": "The last hand was drawn: the stock ran down with nobody out",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.gin.went": {
+    "of": "fb55d6460e68",
+    "back": "{name} went gin for {points}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.gin.undercut": {
+    "of": "97c1328f662d",
+    "back": "{name} knocked and was undercut: {winner} took {points}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.gin.knocked": {
+    "of": "8083b11f3967",
+    "back": "{name} knocked and took {points}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.gin.drawStock": {
+    "of": "4fa17e78b46e",
+    "back": "Draw from the stock",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.gin.take": {
+    "of": "be84cb218447",
+    "back": "Take the {card}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.gin.throw": {
+    "of": "a5808fd95afc",
+    "back": "Throw",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.gin.throwWhy": {
+    "of": "2cdd7878d139",
+    "back": "Choose a card to throw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.gin.noBack": {
+    "of": "e774b33f8fc1",
+    "back": "The card just taken from the pile cannot go straight back.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.gin.ginButton": {
+    "of": "fdd89fc9cd70",
+    "back": "Gin!",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.gin.knock": {
+    "of": "8af0dca3b81e",
+    "back": "Knock",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.gin.drawStatus": {
+    "of": "adca7f30d5e5",
+    "back": "{name} to draw: from the stock, or take the card on the pile.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.gin.throwStatus": {
+    "of": "d205d2850bf9",
+    "back": "{name} to throw a card, or knock with ten or less of deadwood.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.gin.deadwood": {
+    "of": "7acac7d7de29",
+    "back": "Your deadwood: {points}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.gin.took": {
+    "of": "8487c036c8e0",
+    "back": "took {cards}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.fish.drew": {
+    "of": "8b84c3c72735",
+    "back": "{name} drew a card.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.fish.book": {
+    "of": "53aeacd75b6e",
+    "back": "{name} laid down a book of {rank}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.fish.gotOne": {
+    "of": "87b7c9614674",
+    "back": "{name} asked {other} for {rank} and got one.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.fish.gotMany": {
+    "of": "470568b8149e",
+    "back": "{name} asked {other} for {rank} and got {count}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.fish.caught": {
+    "of": "69f6a34ef487",
+    "back": "{name} asked {other} for {rank}: go fish — and fished one up.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.fish.missed": {
+    "of": "6b475f9e1d50",
+    "back": "{name} asked {other} for {rank}: go fish.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.fish.emptyPond": {
+    "of": "091ab4dfa8bf",
+    "back": "{name} asked {other} for {rank}: go fish, but the pond is empty.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.fish.pondEmpty": {
+    "of": "2f05b1d115e7",
+    "back": "The pond is empty",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.fish.pond": {
+    "of": "11eae586760a",
+    "back": "{count} in the pond",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.fish.ask": {
+    "of": "ddb7f04af068",
+    "back": "Ask",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.fish.askFor": {
+    "of": "608a35c5500c",
+    "back": "Ask {name} for {rank}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.fish.askWhy": {
+    "of": "9fc1e60556d2",
+    "back": "Choose a card for its rank, then the player to ask.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.fish.askStatus": {
+    "of": "78ea2f43cb20",
+    "back": "{name} to ask: choose a card, then a player.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.fish.scoreWords": {
+    "of": "d749d0b740de",
+    "back": "Books, most wins",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.ohhell.trumps": {
+    "of": "6a13b64f0788",
+    "back": "{suit} are trumps",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.ohhell.bidTitle.one": {
+    "of": "0c0bbb65d874",
+    "back": "Each player was dealt {count} cards. How many tricks will you take?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "각자 카드 {count}장씩 받았어요. 트릭을 몇 번 가져갈까요?"
+  },
+  "ctable.ohhell.bidTitle.other": {
+    "of": "0c0bbb65d874",
+    "back": "Each player was dealt {count} cards. How many tricks will you take?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.ohhell.bidsLine.one": {
+    "of": "2d5680ac7346",
+    "back": "{count} card each. Bids: {bids}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "각자 카드 {count}장. 비드: {bids}"
+  },
+  "ctable.ohhell.bidsLine.other": {
+    "of": "2d5680ac7346",
+    "back": "{count} cards each. Bids: {bids}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.ohhell.dealerBids": {
+    "of": "6176450d5dcb",
+    "back": "{name} deals, and bids last: anything but {barred}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.ohhell.toBid": {
+    "of": "1e43a2beee3f",
+    "back": "It is {name}’s turn to bid. Choose how many tricks to take, from 0 to {cards}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.ohhell.cannotPlay": {
+    "of": "af6b6db10a62",
+    "back": "Follow the suit led if you can.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.show": {
+    "of": "5832b8109647",
+    "back": "The show: {pone} {a}, {dealer} {b}, and the crib {c}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.handOf": {
+    "of": "4ab436803e2c",
+    "back": "{name}'s hand",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.cribOf": {
+    "of": "64ab3d361c2b",
+    "back": "{name}'s crib",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.laying": {
+    "of": "e8719566ce0e",
+    "back": "Laying two cards each to {name}'s crib",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.starter": {
+    "of": "2b9beb209125",
+    "back": "The starter",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.count": {
+    "of": "14599bc0981e",
+    "back": "Count: {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.lay": {
+    "of": "dd44058f5d01",
+    "back": "Lay to the crib",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.layWhy": {
+    "of": "f961ea779226",
+    "back": "Choose two cards for {name}'s crib ({count} chosen).",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.pastThirtyOne": {
+    "of": "080ffd9c025c",
+    "back": "That card would take the count past thirty-one.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.layStatus": {
+    "of": "db5f37e60d03",
+    "back": "{name}: lay two cards to {dealer}'s crib.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.playStatus": {
+    "of": "551674806e54",
+    "back": "{name} to play: the count is {count}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.peg": {
+    "of": "ca343771f37f",
+    "back": "{name}: {why} for {points}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.whyFifteen": {
+    "of": "892634b6a0ed",
+    "back": "fifteen",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.whyThirtyOne": {
+    "of": "eb1e33e8a81b",
+    "back": "thirty-one",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.whyPair": {
+    "of": "3cf20d529e77",
+    "back": "a pair",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.whyThree": {
+    "of": "e6ff0306a0d0",
+    "back": "three alike",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.whyFour": {
+    "of": "2b844a79a86b",
+    "back": "four alike",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.whyRun": {
+    "of": "537e1b1db842",
+    "back": "a run of {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.whyHeels": {
+    "of": "fd150ee7c112",
+    "back": "his heels",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.whyLast": {
+    "of": "826337cf3f23",
+    "back": "last card",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.whyGo": {
+    "of": "ad025a70ef84",
+    "back": "go",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.fifteens": {
+    "of": "fe826c42e425",
+    "back": "fifteens {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.pairs": {
+    "of": "646cad105ff0",
+    "back": "pairs {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.runs": {
+    "of": "fe1be841d2ae",
+    "back": "runs {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.flush": {
+    "of": "2239b6f77955",
+    "back": "flush {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.nobs": {
+    "of": "85fb19c0f759",
+    "back": "nobs {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crib.nothing": {
+    "of": "72ea3d64ace5",
+    "back": "nothing",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crazy.called": {
+    "of": "3fbec4adf39f",
+    "back": "{sign} {suit} called",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crazy.call": {
+    "of": "32407d842a1a",
+    "back": "{sign} Call {suit}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crazy.chooseMatch": {
+    "of": "9118853aaade",
+    "back": "Choose a card that matches the suit or the rank.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crazy.noMatch": {
+    "of": "d00cb0f661e8",
+    "back": "That card does not match the suit or the rank.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crazy.drewStatus": {
+    "of": "8ab36ceeda7f",
+    "back": "{name} drew: play the card drawn if it matches, or pass.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.crazy.playStatus": {
+    "of": "4c2378f19235",
+    "back": "{name} to play: {sign} {suit}, or a card of the same rank, or an eight.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.climb.leadAny": {
+    "of": "b63aeebf2c80",
+    "back": "{name} leads: any play goes",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.climb.laidBy": {
+    "of": "67d3aebcd57b",
+    "back": "Laid by {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.climb.passed": {
+    "of": "1bef245458fc",
+    "back": "Passed: {names}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.climb.openingCard": {
+    "of": "d3ecedf73f1d",
+    "back": "{name} leads, and the play must include the {card}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.climb.leadBigTwo": {
+    "of": "c13beeb5923a",
+    "back": "{name} leads: any single, pair, three or five-card hand.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.climb.leadPresident": {
+    "of": "74aeb7a92f3f",
+    "back": "{name} leads: one card, or two, three or four of a rank.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.climb.beat": {
+    "of": "2f8cd1cfc1cc",
+    "back": "It is {name}’s turn to play a higher hand or pass.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.climb.deal": {
+    "of": "afddd916572b",
+    "back": "deal {n} of {total}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.climb.bigTwoScoreWords": {
+    "of": "5072fabcc1a3",
+    "back": "Penalty points, fewest wins",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.climb.give": {
+    "of": "fa8e53af0d3c",
+    "back": "Give {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.climb.giveWhy.one": {
+    "of": "a0567a876241",
+    "back": "Choose one card to give back.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "돌려줄 카드를 한 장 고르세요."
+  },
+  "ctable.climb.giveWhy.other": {
+    "of": "71554f1e16bc",
+    "back": "Choose {count} cards to give back.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.climb.giveStatus.one": {
+    "of": "cf72a8285331",
+    "back": "{name}: give a card of your choosing back to {to}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{name} 님: 원하는 카드 한 장을 {to} 님에게 돌려주세요."
+  },
+  "ctable.climb.giveStatus.other": {
+    "of": "e6bc4f7f3f71",
+    "back": "{name}: give {count} cards of your choosing back to {to}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.climb.titlePresident": {
+    "of": "d24e93bf93af",
+    "back": "President",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.climb.titleVice": {
+    "of": "5f4308d09750",
+    "back": "Vice-President",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.climb.titleCitizen": {
+    "of": "95ee67336fa5",
+    "back": "Citizen",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.climb.titleViceBeggar": {
+    "of": "51d64144fe19",
+    "back": "Second-lowest beggar",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.climb.titleBeggar": {
+    "of": "a9e973ff709d",
+    "back": "Beggar",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.war.begin": {
+    "of": "b7bbe3eb796c",
+    "back": "Turn the cards over to begin.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.war.turned": {
+    "of": "ab125fc512ce",
+    "back": "{a} turned {ca} and {b} turned {cb}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.war.turnedTakes": {
+    "of": "a3ecbfeb1b75",
+    "back": "{a} turned {ca} and {b} turned {cb}. {winner} takes both.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.war.tied": {
+    "of": "b4c981108abd",
+    "back": "Both turned {rank}: war!",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.war.takesAll": {
+    "of": "44232e8438d7",
+    "back": "{a} turned {ca} and {b} turned {cb}. {winner} takes all {count} cards.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.war.neither": {
+    "of": "4bbc4339053c",
+    "back": "Neither player could finish the war.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.war.holdsAll": {
+    "of": "dff377acf87c",
+    "back": "{name} holds every card.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.war.short": {
+    "of": "8d8562253563",
+    "back": "{loser} could not finish a war, so {winner} takes every card.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.war.drawnWar": {
+    "of": "e2db839e5eef",
+    "back": "Neither player could finish the war, and both had the same number of cards: a draw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.war.turnsDraw": {
+    "of": "08897ad8616c",
+    "back": "The turns have run out and both hold {count} cards: a draw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.war.turnsMore": {
+    "of": "1b26f2d45d51",
+    "back": "The turns have run out, and {name} holds more cards.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.war.turnButton": {
+    "of": "156a179f8388",
+    "back": "Turn the cards over",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.war.turnStatus": {
+    "of": "85e85acbe58b",
+    "back": "Turn {n} of {size}. Turn the cards over.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.war.cards.one": {
+    "of": "ca4f6e21051f",
+    "back": "{count} card",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "카드 {count}장"
+  },
+  "ctable.war.cards.other": {
+    "of": "ca4f6e21051f",
+    "back": "{count} cards",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.war.scoreWords": {
+    "of": "90c9df49b541",
+    "back": "Cards held, most wins",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.length.stock": {
+    "of": "61062c190ade",
+    "back": "{count} in each stock",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.stackUp.turnStatus": {
+    "of": "d733ac6ce778",
+    "back": "Lay cards on the piles, then discard one to end your turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.stackUp.playOn": {
+    "of": "d15f64616213",
+    "back": "Play on pile {pile}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.stackUp.discardOn": {
+    "of": "aad28fa92121",
+    "back": "Discard on pile {pile}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.stackUp.stockOn": {
+    "of": "81007d620394",
+    "back": "Stock {card} on pile {pile}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.stackUp.discardPlay": {
+    "of": "e3b6f750bfa8",
+    "back": "Discard {from} ({card}) on pile {pile}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.stackUp.pass": {
+    "of": "17242c9658e6",
+    "back": "Pass",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.stackUp.scoreWords": {
+    "of": "afdfcea108b3",
+    "back": "Stock cards left, fewest wins",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.stackUp.cards.one": {
+    "of": "ca4f6e21051f",
+    "back": "{count} card",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "카드 {count}장"
+  },
+  "ctable.stackUp.cards.other": {
+    "of": "ca4f6e21051f",
+    "back": "{count} cards",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.stackUp.pile": {
+    "of": "24f5ad8fa8c2",
+    "back": "Pile {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.stackUp.discards": {
+    "of": "a1a781fc8392",
+    "back": "Discard pile {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.stackUp.draw": {
+    "of": "199999c4577a",
+    "back": "Draw pile: {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.stackUp.stockTop": {
+    "of": "20839dd97376",
+    "back": "Stock: {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.stackUp.wild": {
+    "of": "e4aa2bc48804",
+    "back": "Wild",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.stackUp.emptied": {
+    "of": "bf43d70e2eaa",
+    "back": "{name} played the last card of their stock.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.stackUp.stuck": {
+    "of": "23e12017736b",
+    "back": "Nobody could move: the fewest stock cards left wins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.stackUp.stuckDraw": {
+    "of": "116072feaf96",
+    "back": "Nobody could move, and the stock piles are level: a draw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.length.to": {
+    "of": "db9bda6166f1",
+    "back": "To {size}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.length.deals.one": {
+    "of": "2b9d9f1e6fd8",
+    "back": "{count} deal",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "딜 {count}번"
+  },
+  "ctable.length.deals.other": {
+    "of": "2b9d9f1e6fd8",
+    "back": "{count} deals",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.length.rounds": {
+    "of": "188f82001950",
+    "back": "{count} rounds",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.length.oneDeal": {
+    "of": "ff6d2aef863f",
+    "back": "One deal",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.length.cribShort": {
+    "of": "fe6743be3d22",
+    "back": "To 61, once round",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.length.cribLong": {
+    "of": "d2a666f3437e",
+    "back": "To 121",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.length.ohHellShort": {
+    "of": "3046aca7ae69",
+    "back": "7 deals, up to seven cards",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.length.ohHellLong": {
+    "of": "4b74e2f76cc1",
+    "back": "13 deals, up and back down",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.length.turns": {
+    "of": "1f928c1a2714",
+    "back": "{count} turns",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.back.aria": {
+    "of": "0de86a0d0883",
+    "back": "Card back",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ctable.back.label": {
+    "of": "3a6fb80cd786",
+    "back": "{name} back",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

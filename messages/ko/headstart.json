@@ -1,0 +1,15 @@
+{
+  "headstart": {
+    "stonesDescription": "첫 수 전에 화점에 접바둑 돌을 놓아요. 그다음 백이 먼저 두고, 덤은 반집이에요.",
+    "cornersDescription": "첫 수 전에 모서리에 놓는 이 색의 돌이에요. 어떤 것도 이 돌을 뒤집을 수 없어요.",
+    "menDescription": "첫 수 전에 상대편 맨 뒤 행에서 치우는 말이에요. 클럽에서 하던 것처럼 말 하나를 접어 주는 핸디캡이에요.",
+    "fromGo": "바둑",
+    "fromOthello": "오델로",
+    "fromDraughts": "체커",
+    "stones": "{quantity, plural, other {접바둑 돌 {count}개}}",
+    "corners": "{quantity, plural, other {모서리 {count}개}}",
+    "men": "{quantity, plural, other {상대편 말 {count}개 제거}}",
+    "freeTurn": "{quantity, plural, other {추가 차례 {count}번}}",
+    "described": "{colour} 핸디캡 · {parts}"
+  }
+}

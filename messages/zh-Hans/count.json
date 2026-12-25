@@ -1,0 +1,13 @@
+{
+  "count": {
+    "gameKind": "{quantity, plural, other {{count}个游戏}}",
+    "gamePlayed": "{quantity, plural, other {{count}局}}",
+    "move": "{quantity, plural, other {{count}步}}",
+    "offer": "{quantity, plural, other {{count}个邀请}}",
+    "player": "{quantity, plural, other {{count}位玩家}}",
+    "puzzle": "{quantity, plural, other {{count}道谜题}}",
+    "step": "{quantity, plural, other {{count}步}}",
+    "level": "{quantity, plural, other {{count}个等级}}",
+    "pair": "{quantity, plural, other {{count}对}}"
+  }
+}

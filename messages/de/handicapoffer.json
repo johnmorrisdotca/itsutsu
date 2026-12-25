@@ -1,0 +1,7 @@
+{
+  "handicapoffer": {
+    "already": "Bereits eine Regel von {game} für {colour}.",
+    "twoStones": "Nur in einem Spiel, in dem pro Zug zwei Steine gesetzt werden.",
+    "captures": "Nur in Spielen mit Schlagregel."
+  }
+}

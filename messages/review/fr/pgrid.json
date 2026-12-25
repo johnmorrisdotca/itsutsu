@@ -1,0 +1,882 @@
+{
+  "pgrid.hitofude.label": {
+    "of": "f60f46e548d5",
+    "back": "Hitofude board, {size} by {size}. {howTo}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.hitofude.howTo": {
+    "of": "e49fccd29dda",
+    "back": "Drag from 1, or tap a square next to the end of the line. Drag back, or tap the line, to wipe out a part of it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.hitofude.next": {
+    "of": "5388603372f6",
+    "back": "Next number: {number}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.hitofude.left.one": {
+    "of": "629d0f87ebbb",
+    "back": "{count} square still to fill.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.hitofude.left.other": {
+    "of": "bec2c1173188",
+    "back": "{count} squares still to fill.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.hitofude.tooSoon": {
+    "of": "0154a3e1e847",
+    "back": "There are still squares to fill before you reach the last number. Retrace your path to visit those squares first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.hitofude.step": {
+    "of": "8ab2e571611f",
+    "back": "the line reached it",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.noneWrong": {
+    "of": "b990c3d6a6d6",
+    "back": "No errors so far",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.okFilled": {
+    "of": "7345dc7b9d00",
+    "back": "Everything is filled in correctly.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.okStones": {
+    "of": "cfd79186fed8",
+    "back": "Every stone is right.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.okBridges": {
+    "of": "d722142847ba",
+    "back": "Every bridge is drawn and right.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.okSquares": {
+    "of": "14a8d4f19b0d",
+    "back": "All the squares that need shading are correctly shaded.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.okPlace": {
+    "of": "59da1ab5bec5",
+    "back": "Everything is in place.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.okJirai": {
+    "of": "3c0f5fad0779",
+    "back": "Every safe square is uncovered.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.wrongCell.one": {
+    "of": "6cc663b3559b",
+    "back": "{count} cell is wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.wrongCell.other": {
+    "of": "c2678b098a32",
+    "back": "{count} cells are wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.wrongStone.one": {
+    "of": "d55a949e0842",
+    "back": "{count} stone is wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.wrongStone.other": {
+    "of": "c0405bcd3eba",
+    "back": "{count} stones are wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.wrongBridge.one": {
+    "of": "cf106aa2add3",
+    "back": "{count} bridge is wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.wrongBridge.other": {
+    "of": "450bbbf963d0",
+    "back": "{count} bridges are wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.wrongSquare.one": {
+    "of": "6cc663b3559b",
+    "back": "{count} square is wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.wrongSquare.other": {
+    "of": "c2678b098a32",
+    "back": "{count} squares are wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.wrongRectangle.one": {
+    "of": "4053d4029783",
+    "back": "{count} rectangle is wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.wrongRectangle.other": {
+    "of": "27e11d407b38",
+    "back": "{count} rectangles are wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.wrongBulb.one": {
+    "of": "791f4dcbbc0a",
+    "back": "{count} bulb is wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.wrongBulb.other": {
+    "of": "096efdc631c1",
+    "back": "{count} bulbs are wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.wrongLine.one": {
+    "of": "c3779d659e5d",
+    "back": "{count} line is wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.wrongLine.other": {
+    "of": "63f53753012a",
+    "back": "{count} lines are wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.wrongFlag.one": {
+    "of": "0859a1f8a654",
+    "back": "{count} flag is wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.wrongFlag.other": {
+    "of": "f3949a3f1535",
+    "back": "{count} flags are wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.noFlagWrong": {
+    "of": "d732b273f0b6",
+    "back": "No flag is wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.leftFill": {
+    "of": "d3956b961c4b",
+    "back": "{count} still to fill",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.leftDraw": {
+    "of": "1b7ceed04ec8",
+    "back": "{count} still to draw",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.leftShade": {
+    "of": "8c3f8986b8e3",
+    "back": "{count} still to shade",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.leftPlace": {
+    "of": "49e3cbe176be",
+    "back": "{count} still to place",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.leftRows.one": {
+    "of": "d440b3ecaf3d",
+    "back": "{count} row without one stone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.leftRows.other": {
+    "of": "ebb58fc8dd29",
+    "back": "{count} rows without one stone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.leftUncover.one": {
+    "of": "900fb110733b",
+    "back": "{count} safe square still to uncover",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.check.leftUncover.other": {
+    "of": "efeb51e18f6f",
+    "back": "{count} safe squares still to uncover",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.num.fullNotRight": {
+    "of": "19d7fe5defd5",
+    "back": "Every square is filled, but the solution is incorrect.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.num.tap": {
+    "of": "5477da2be065",
+    "back": "Tap a cell, then a number.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.num.clear": {
+    "of": "bea7ad57d997",
+    "back": "clear the cell",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.bw.fullNotRight": {
+    "of": "9fd56a33d9c6",
+    "back": "Every cell holds a stone, and it is not right yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.bw.tap": {
+    "of": "b31b742eee8b",
+    "back": "Tap once for a black stone, twice for a white one, and three times to clear the square.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.hs.fullNotRight": {
+    "of": "f2a5229c0e44",
+    "back": "A stone in every row, and it is not right yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.hs.tap": {
+    "of": "f19599f5f5ff",
+    "back": "Tap once for a stone, twice for a cross, and three times to clear the square.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.lines.press": {
+    "of": "d08e01417571",
+    "back": "Lines",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.lines.says": {
+    "of": "455cf53e0d5c",
+    "back": "A line from every stone along its row and column. Counts as one hint.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.step.several": {
+    "of": "80698629799b",
+    "back": "several cells",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.step.at": {
+    "of": "5c216906bfc5",
+    "back": "row {row}, column {column}: {what}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.step.hLine": {
+    "of": "7ad98cfaaa41",
+    "back": "horizontal line {row}, column {column}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.step.vLine": {
+    "of": "bef18a981b8e",
+    "back": "row {row}, vertical line {column}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.step.cleared": {
+    "of": "f67c849830cd",
+    "back": "cleared",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.step.stone": {
+    "of": "0502375b7744",
+    "back": "a stone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.step.cross": {
+    "of": "b27ef3b00e1b",
+    "back": "a cross",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.step.black": {
+    "of": "d6e77f472980",
+    "back": "black",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.step.white": {
+    "of": "446acc36bce9",
+    "back": "white",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.step.island": {
+    "of": "8500468255bd",
+    "back": "island {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.step.flag": {
+    "of": "1c739ca53052",
+    "back": "a flag",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.step.covered": {
+    "of": "7b10b20bdb28",
+    "back": "covered",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.step.blank": {
+    "of": "92d609c2797b",
+    "back": "uncovered, blank",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.step.uncovered": {
+    "of": "81786009ee05",
+    "back": "uncovered, {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.pencil.label": {
+    "of": "c8cd179df001",
+    "back": "{thing} puzzle, {size} by {size}. {howTo}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.pencil.remove": {
+    "of": "41e22ed93372",
+    "back": "Remove",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.pencil.removeSays": {
+    "of": "8c21274fd5ef",
+    "back": "Tap a rectangle to take it away.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.jirai.neighbours": {
+    "of": "6da59aed8244",
+    "back": "Neighbourhood",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.jirai.shape": {
+    "of": "bb7b7cb5b5bf",
+    "back": "Shape",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.jirai.wrapOnly": {
+    "of": "64432e659136",
+    "back": "Edges that join take a rectangle only",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.jirai.shapeLeast": {
+    "of": "73afea79c3a6",
+    "back": "A shape needs a board of at least {size}×{size}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.jirai.flag": {
+    "of": "b24cfbcd505d",
+    "back": "Flag",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.note.tobiishiFinished": {
+    "of": "4d29ad3e8c56",
+    "back": "How it ended: one peg left, in the goal, by the jumps that were made.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.note.tobiishiWorkedOut": {
+    "of": "a1668b028790",
+    "back": "Solved before its jumps were kept. Every level has an answer, so this is the one it was made from.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.note.tobiishiDealt": {
+    "of": "14c01eb879a3",
+    "back": "Its jumps are kept secret, so this is the board as it was dealt.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.note.meikyuuFinished": {
+    "of": "269de15c2277",
+    "back": "How it ended: the line drawn from the start to the goal.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.note.meikyuuWorkedOut": {
+    "of": "8a70efdaedbd",
+    "back": "Solved before its line was kept. Every maze of the site has one way through, so this is that way.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.note.meikyuuDealt": {
+    "of": "751e8a3609ee",
+    "back": "Its line is kept secret, so this is the maze as it was dealt.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.note.suidoFinished": {
+    "of": "c927f1e64100",
+    "back": "How it ended: the water runs from the pump to everything it should reach, and nothing leaks.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.note.suidoUnsolved": {
+    "of": "62ba730848d6",
+    "back": "It ended unsolved, when its clock ran out: this is where it stood.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.note.suidoWorkedOut": {
+    "of": "a8ff6f7477d9",
+    "back": "Solved before its board was kept. Every board of the site has one answer, so this is that answer, worked out from the puzzle.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.note.suidoDealt": {
+    "of": "6e53531049eb",
+    "back": "Its finished board was not kept, so this is the board as it was dealt.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.note.replay": {
+    "of": "c24052e20fc1",
+    "back": "Step back through it with the scrubber: from where it started to the answer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.note.finished": {
+    "of": "0fbf58ce8c36",
+    "back": "Its steps were not kept, so it shows how it ended, with nothing to step through.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.note.workedOut": {
+    "of": "7281713211af",
+    "back": "Solved before its grid was kept. Every puzzle of the site has one answer, so this is that answer, worked out from the puzzle.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.note.dealt": {
+    "of": "d53b54489936",
+    "back": "Its finished grid was not kept, so this is the puzzle as it was dealt.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.note.unsolved": {
+    "of": "71abd4eef42c",
+    "back": "It ended unsolved, when its clock ran out: this is where it stood, and the scrubber steps back through how it got there.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.finished.thisPuzzle": {
+    "of": "4e330bb5bd42",
+    "back": "this puzzle",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.finished.jirai": {
+    "of": "dcd1653cf37c",
+    "back": "A finished Jirai board, as it stood at this step",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.finished.puzzle": {
+    "of": "5ebc8f537c15",
+    "back": "A finished puzzle, as it stood at this step",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.cell.where": {
+    "of": "fa2307a4890c",
+    "back": "row {row}, column {col}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.cell.empty": {
+    "of": "8cd51be961ac",
+    "back": "empty",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.cell.given": {
+    "of": "16dacb280eb3",
+    "back": "given",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.cell.printed": {
+    "of": "3cae100ed9a2",
+    "back": "printed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.cell.cage": {
+    "of": "f3ec79849241",
+    "back": "a cage adding to {sum}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.cell.blank": {
+    "of": "8cd51be961ac",
+    "back": "blank",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.cell.black": {
+    "of": "d6e77f472980",
+    "back": "black",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.cell.white": {
+    "of": "446acc36bce9",
+    "back": "white",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.cell.region": {
+    "of": "0a6d9add2c61",
+    "back": "region {region}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.cell.stone": {
+    "of": "d5a5d66b94e8",
+    "back": "stone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.cell.cross": {
+    "of": "40f4a2fa6cb1",
+    "back": "cross",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.bridges.island": {
+    "of": "24323984ac0b",
+    "back": "{where}: island {count}, {bridges}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.bridges.has.one": {
+    "of": "954894c81191",
+    "back": "{count} bridge",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.bridges.has.other": {
+    "of": "7da9ecafb84c",
+    "back": "{count} bridges",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.bridges.full": {
+    "of": "ffab29f60020",
+    "back": "full",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.bridges.over": {
+    "of": "08761f0731d3",
+    "back": "too many bridges",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.jirai.wrongFlag": {
+    "of": "0db3de0217dc",
+    "back": "{where}: a flag that is wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.tower.top": {
+    "of": "3d775b6f5341",
+    "back": "from the top of column {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.tower.bottom": {
+    "of": "d3c07f57b218",
+    "back": "from the bottom of column {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.tower.left": {
+    "of": "e0ee6cc5ee7f",
+    "back": "from the left of row {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.tower.right": {
+    "of": "e2ab5d032242",
+    "back": "from the right of row {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pgrid.tower.seen": {
+    "of": "a2215ef2d61d",
+    "back": "Towers seen {side}: ",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

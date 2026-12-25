@@ -1,0 +1,17 @@
+{
+  "wincover": {
+    "seeBoard": "查看棋盤",
+    "solved": "已解開",
+    "won": "獲勝",
+    "youWin": "你贏了",
+    "wins": "{who} 獲勝",
+    "shareWin": "{who} 並列獲勝",
+    "draw": "和局",
+    "you": "你",
+    "afterTime": "，用時 {time}",
+    "afterTimeMoves": "，用時 {time}，共 {moves}",
+    "againSamePlayers": "原班人馬再玩一局",
+    "playAgain": "再來一局",
+    "computer": "電腦"
+  }
+}

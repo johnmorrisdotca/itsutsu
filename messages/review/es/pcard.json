@@ -1,0 +1,498 @@
+{
+  "pcard.replay.dealt": {
+    "of": "d102dec44a47",
+    "back": "The deal, as it was dealt.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.replay.stepped": {
+    "of": "eaa531e86dd9",
+    "back": "Step through it with the scrubber, from the deal to the last card home.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.replay.givenUp": {
+    "of": "de8012038200",
+    "back": "Given up here: step back through how it got there.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.score.vegas": {
+    "of": "a436eaa9fd3e",
+    "back": "Vegas {score}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.score.score": {
+    "of": "e2aa55618066",
+    "back": "Score {score}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.dealsAria": {
+    "of": "8217c99b0905",
+    "back": "Deals",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.scoreAria": {
+    "of": "f5f03ac15d19",
+    "back": "Score",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.freeAria": {
+    "of": "f6b5d1b0f963",
+    "back": "Free tiles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.findAria": {
+    "of": "5f55edf90089",
+    "back": "Find",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.playersAria": {
+    "of": "a9fa23dfd4b8",
+    "back": "Players",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.bonusAria": {
+    "of": "496dc3b400b3",
+    "back": "Flowers and seasons",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.playerOne": {
+    "of": "422c5e32d72f",
+    "back": "Solitaire",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.playerTwo": {
+    "of": "c5225e4e7ef1",
+    "back": "Two",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.playerThree": {
+    "of": "8c1fa99b2b1d",
+    "back": "Three",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.playerFour": {
+    "of": "5442773c9dd7",
+    "back": "Four",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.alone": {
+    "of": "633fbb3140d1",
+    "back": "Alone, against the clock: clear the whole layout.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.party.one": {
+    "of": "72cd25241e58",
+    "back": "{who} take turns on one layout, a pair a turn, passing one device round; dragons and winds score most, and any seat can be a computer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.party.other": {
+    "of": "72cd25241e58",
+    "back": "{who} take turns on one layout, a pair a turn, passing one device round; dragons and winds score most, and any seat can be a computer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.shuffle": {
+    "of": "7e5fe7579eea",
+    "back": "Shuffle",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.shuffleTitle": {
+    "of": "076043d1f7ad",
+    "back": "Shuffle is for when no free pair is left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.status.one": {
+    "of": "fa58d815f8a8",
+    "back": "{tiles} tiles left, {count} pair free",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.status.other": {
+    "of": "b3ad25d429bf",
+    "back": "{tiles} tiles left, {count} pairs free",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.turn": {
+    "of": "a3e5ed978b40",
+    "back": "{name} to take a pair.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.turnComputer": {
+    "of": "c8d16d82db09",
+    "back": "{name} to take a pair…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.took": {
+    "of": "4dcb259cb347",
+    "back": "{name} took {pair} +{points}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.again": {
+    "of": "a4482e3cdee4",
+    "back": ", and goes again",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.wins": {
+    "of": "b40c725dac19",
+    "back": "{name} wins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.share": {
+    "of": "00bdd2bfb51c",
+    "back": "{names} share the win.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.endAsk": {
+    "of": "16702917ec87",
+    "back": "End it for everybody? It is not kept.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.seatTitle": {
+    "of": "5805b9659171",
+    "back": "{wind} seat",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.computerPlays": {
+    "of": "aa744399cbe8",
+    "back": "A bot plays in the {wind} seat",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.seatNameAria": {
+    "of": "66f5e2c79f89",
+    "back": "The {wind} seat's name",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.replacing": {
+    "of": "9385c8c0835a",
+    "back": "Beginning forgets the table game this browser is keeping.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.nobody": {
+    "of": "76f0b81d4c75",
+    "back": "At least one seat is a person's.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.start": {
+    "of": "b39b9114ac90",
+    "back": "Start",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.pointsAria": {
+    "of": "55a18e3a79c7",
+    "back": "Points",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.continueGame": {
+    "of": "8ce719900d70",
+    "back": "Continue the table game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.stock": {
+    "of": "2ca49f95dc54",
+    "back": "The stock",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.stockCount.one": {
+    "of": "b3e3fc329943",
+    "back": "The stock: {count} card. Turn {turn}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.stockCount.other": {
+    "of": "b6d581d0387e",
+    "back": "The stock: {count} cards. Turn {turn}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.waste": {
+    "of": "6b807c10719d",
+    "back": "The waste",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.foundation": {
+    "of": "27bac2756cea",
+    "back": "The {suit} foundation",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.column": {
+    "of": "6cb23851785b",
+    "back": "Column {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.freeCell": {
+    "of": "52090d269cba",
+    "back": "Free cell {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.faceDown": {
+    "of": "6e0b9eb21d76",
+    "back": "a face-down card",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.empty": {
+    "of": "8989c23db2df",
+    "back": "{pile}: empty",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.stockDeals.one": {
+    "of": "6fabedcc8d96",
+    "back": "The stock: {count} deal left. Deal a card to every column",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.stockDeals.other": {
+    "of": "12bcd81237ba",
+    "back": "The stock: {count} deals left. Deal a card to every column",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.runNot": {
+    "of": "a28f86180e22",
+    "back": "Run {n}: not made yet",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.runMade": {
+    "of": "7b9be99bfb18",
+    "back": "Run {n}: the {suit}, made",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.card.name": {
+    "of": "61c2ae767fd5",
+    "back": "{rank} of {suit}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.suit.spades": {
+    "of": "fdc087bc69e0",
+    "back": "spades",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.suit.hearts": {
+    "of": "e30a46162458",
+    "back": "hearts",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.suit.diamonds": {
+    "of": "4996bff5b737",
+    "back": "diamonds",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.suit.clubs": {
+    "of": "4a2dfc02a251",
+    "back": "clubs",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.rank.ace": {
+    "of": "f4bf9f7fcbed",
+    "back": "ace",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.rank.jack": {
+    "of": "31b8c81b6ecf",
+    "back": "jack",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.rank.queen": {
+    "of": "fdc97875a4c7",
+    "back": "queen",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.rank.king": {
+    "of": "025155e9d6f3",
+    "back": "king",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.blocked": {
+    "of": "01ba3733a029",
+    "back": "blocked",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.layoutAria.one": {
+    "of": "773eec31098b",
+    "back": "Mahjong layout, {count} tile left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.layoutAria.other": {
+    "of": "22e00c085eda",
+    "back": "Mahjong layout, {count} tiles left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

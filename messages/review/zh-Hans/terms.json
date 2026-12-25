@@ -1,0 +1,194 @@
+{
+  "terms.title": {
+    "of": "c3bc331fbfb4",
+    "back": "Terms of play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.subtitle": {
+    "of": "1b23f4e603b5",
+    "back": "What we ask of everybody here, and what the site does in return.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.lastChanged": {
+    "of": "e2c90ba4c26d",
+    "back": "Last changed {date}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.governing": {
+    "of": "183d38791763",
+    "back": "This page provides a Chinese translation for your reference. If there is a discrepancy, the binding English version prevails.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.oneAccount.h": {
+    "of": "03f9ddc99912",
+    "back": "One account each",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.oneAccount.paraA": {
+    "of": "74b5cb251eb7",
+    "back": "Please use one account per person. Friends who want to play can request their own invite codes. If two people share an account, their records are mixed and the rating reflects neither person's ability.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.oneAccount.paraB": {
+    "of": "982da209b6e2",
+    "back": "Two people on one screen is fine and is what a game on one screen is for. It is kept as a game at one screen, not on either person's ladder.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ownMoves.h": {
+    "of": "9b827e7cbf88",
+    "back": "Play your own moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ownMoves.paraA": {
+    "of": "a498bb33c053",
+    "back": "The bots are the site's own, named as programs and rated among programs. We ask that a game against a person is played by the person: choosing moves with an engine of your own is not playing, and it takes something from the person across the board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beKind.h": {
+    "of": "e69109406175",
+    "back": "Be kind at the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beKind.paraA": {
+    "of": "10b1f643dd9e",
+    "back": "Reactions, notes on a move and messages are for the game and the people in it. Say what you would say across a real board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beKind.paraB": {
+    "of": "7501435b7867",
+    "back": "If someone's behavior makes you uncomfortable, open their profile and block them. Once blocked, they cannot message you or invite you to a game. Use Report a problem at the bottom of any page to send the details and the current page to the operator.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.shut.h": {
+    "of": "ab682d0bbc32",
+    "back": "When an account is shut",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.shut.paraA": {
+    "of": "03fb760a583f",
+    "back": "The operator can shut an account. It stops working on its next visit, and the invite it came in with stops working too. Its finished games and its rating stay, because the other players played those games as well.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.shut.paraB": {
+    "of": "c18a2010e084",
+    "back": "Where the account has an address, the operator writes to it to say why. To ask about it, write to {contact}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ending.h": {
+    "of": "62d22a96356b",
+    "back": "Ending an account",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ending.paraA": {
+    "of": "710b897bd9f8",
+    "back": "You can delete your account at any time. Open your page and select Remove this account under Profile. You may also ask the operator to delete it. The operator can close the account as described above. The privacy page lists what is deleted and what is retained.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ending.paraB": {
+    "of": "e4b3e24047ef",
+    "back": "A finished game is kept for both players: neither of them can delete it, and removing an account leaves the game with the other player, with the account taken off it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.abandoned.h": {
+    "of": "ef1a6b4e7c68",
+    "back": "A game somebody stops playing",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.abandoned.paraA": {
+    "of": "805596bfb6a9",
+    "back": "A game is settled by the rules it was set up with, which are shown beside the board. With a clock, the clock decides: running out of time costs what that game says it costs. With no clock, the game waits for its players; either of them can resign it, unless it was set up so that nobody may.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beta.h": {
+    "of": "5d905ca3b8c1",
+    "back": "Free, and still being built",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beta.paraA": {
+    "of": "450a7f3391da",
+    "back": "{site} is free and in beta. It changes most weeks, it is sometimes down, and we promise no particular hours. When something is wrong, Report a problem is how we hear about it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.changes.h": {
+    "of": "bfbf29fa6417",
+    "back": "When these change",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.changes.paraA": {
+    "of": "3be772d58974",
+    "back": "These terms change with the site, in plain words like these, and the date at the top moves when they do.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

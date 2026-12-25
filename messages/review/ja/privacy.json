@@ -1,0 +1,533 @@
+{
+  "privacy.title": {
+    "of": "fd55785d8031",
+    "back": "Privacy",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.subtitle": {
+    "of": "df345534964d",
+    "back": "We explain the information {site} keeps, who can see it, and how to have it deleted.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.lastChanged": {
+    "of": "2d1e10916983",
+    "back": "Last updated: {date}",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.governing": {
+    "of": "3770716152ed",
+    "back": "The Japanese version of this page is a reference translation. The English version is the official one, and where the two differ the English version takes precedence.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "The line that says the English version governs. The Japanese expert read it on 2026-11-02: 参考訳 and 優先 are how a Japanese site usually says it, and 正文 is an alternative a native reader may prefer. No person who reads Japanese has read it."
+  },
+  "privacy.wordsAccount": {
+    "of": "6fa6966c38e8",
+    "back": "An account that signs in with 合言葉 and has no Google email address can be used inside one browser for just {days} days unless you link it with Google. After that nobody can sign in to it, but its games stay on the site.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.short.h": {
+    "of": "e41f811e59e2",
+    "back": "Summary",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.short.paraA": {
+    "of": "97133c45756d",
+    "back": "What {site} keeps is only the information it needs to run a games site. The information that confirms who you are when you sign in, the games you played and their results, what you decided to tell other players about yourself, and the letters (messages) you sent to players. It does not sell any of this, show advertising, or track your behaviour on other sites.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.short.paraB": {
+    "of": "c1cdc834ffd5",
+    "back": "Anyone can read, and an invitation is needed to play. A visitor with no invitation can also read the games and their rules, the pages \"五つについて\", \"学び\" and \"感謝\", and this page, but sees no information about any member. Your name, record and standing are shown only to people who are signed in.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.what.h": {
+    "of": "e1aaba329f72",
+    "back": "Information we keep",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.what.paraA": {
+    "of": "a7c6674f6786",
+    "back": "There are two ways to sign in to an account, and we keep only the information each one needs.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.what.pointA": {
+    "of": "0a22cc8e8253",
+    "back": "How you sign in. With Google, we receive your email address, name and picture. We keep the address so we recognise you next time, and the name and picture as the first content of a profile you can change later. If you use a four-word 合言葉 instead, we keep not the 合言葉 itself but only a value converted, as a password is, into a form that cannot be turned back (a hash). So the original words cannot be read back, and nobody at the site can know what the words were. {wordsAccount}",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.what.pointB": {
+    "of": "ccba5ca48723",
+    "back": "How you joined. The invitation 合言葉 you used, when you joined, and when you last visited.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.what.pointC": {
+    "of": "96bfd725c227",
+    "back": "Your profile. All of it is optional, and you can change it on your own page. The name you play under, your city and country, your time zone, your self-introduction, the days you do not play and the periods you are away, your preference for how a board looks, your setting for how a new game starts, whether you are shown as online, and whether you receive email when it is your move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.what.pointD": {
+    "of": "811211c4676e",
+    "back": "Games. Every move of every game you played, the day and time the move was made, who sat in each seat, and the result. Rating, record, streaks, experience points and level are calculated from these games. The applause, reactions and notes attached to games are also kept. A finished game stays on the page dedicated to that game, and hiding it from your own list does not remove it from any other place.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.what.pointE": {
+    "of": "426d0ab34b72",
+    "back": "Puzzles. For each puzzle you finished, which puzzle it was, how long it took, and when you solved it. If you took part in a race, we also keep who the other person was and both times. The puzzle itself is made inside your browser, and nothing of one you are still solving is sent anywhere.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.what.pointF": {
+    "of": "8a7d9a36df69",
+    "back": "What you told other people. Letters (messages) you sent directly to members, and the buddy list and ignore list you make yourself.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.what.pointG": {
+    "of": "d74e5a3e28bd",
+    "back": "Age band. One of under 13, 13 to 17, or 18 and over, and nothing more detailed than that is kept. For a member under 13, we also keep a record of the person who consented to the account: the name a parent or guardian entered, whether they are the parent or a guardian, and the day and time they consented.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "About children and a parent's consent. The Japanese expert read it clause for clause against the English on 2026-11-02 and it is as strict in meaning as the English; no person who reads Japanese has read it, so a native read is still wanted."
+  },
+  "privacy.what.pointH": {
+    "of": "204408aff5eb",
+    "back": "Records from other sites. Records of a few players who were on ItsYourTurn and GoldToken, copied by hand from each site together with the date they were read. They are there so that the people this site pays its respects to are kept here. They contain the player's name, the site, the games and the results, and nothing more private than what was public on that site. If one of them is yours and you wish it changed or removed, please contact us.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.not.h": {
+    "of": "8ea277fedadc",
+    "back": "Information we do not keep",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.not.paraA": {
+    "of": "53a2c0b421fe",
+    "back": "We never ask for your address, phone number or payment card. There is nothing here that costs money.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.not.paraB": {
+    "of": "78ed46ef652b",
+    "back": "When you ask for an invitation on the join page, your name, email address and what you wrote reach us as one email, but the site saves none of that content. What it keeps is only a count, kept in a converted form from which the original value cannot be known, for telling too many requests from the same place from a person. When a member sends an invitation to a friend by email, the friend's email address is used only for that one email and is not kept.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.not.paraC": {
+    "of": "ac60c5f305f4",
+    "back": "The site keeps no record of the pages you viewed and does no analytics. The hosting company that hosts the site, as any does, keeps ordinary request logs (IP address, page, time) for a short period, and we read them only when looking for a fault.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.who.h": {
+    "of": "67c6e63960de",
+    "back": "Who can see it",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.who.paraA": {
+    "of": "783dba0a9b6a",
+    "back": "What a visitor with no invitation can see is the games and their rules, the pages \"五つについて\", \"学び\" and \"感謝\", and this page. No information about members reaches them. However, the \"感謝\" page carries the names of beta testers who asked to be thanked publicly.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.who.paraB": {
+    "of": "c476a996ad64",
+    "back": "Members can see your name and the level beside it, your record, your rating and standing, and the games you played. This is because every game on this site is a page any member can open, while it is being played and after it has ended, with the record of its moves and its reactions. If you entered them, they can also see your city, country, time zone and self-introduction, and if you allowed it, whether you are online now. Your email address is shown to nobody. It is not shown to your opponent, not on your own page, not anywhere.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.who.paraC": {
+    "of": "229836f5b5ae",
+    "back": "Members who have you as a buddy see, in their feed, the games you start and finish, the experience points you earn day by day, the levels you reach, and how many puzzles of each kind you solved in a day. A game you hid from your own list does not appear in their feed. What is shown on the \"全員\" tab of the feed is only finished games in which every player is a computer or has declared that they are 18 or over. So nothing about a member under 18, or a member who has not declared, is ever on it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "About children and a parent's consent. The Japanese expert read it clause for clause against the English on 2026-11-02 and it is as strict in meaning as the English; no person who reads Japanese has read it, so a native read is still wanted."
+  },
+  "privacy.who.paraD": {
+    "of": "23b7096f2b84",
+    "back": "The person you write to. A letter is shown only to the person you wrote to and to yourself. Nowhere on the site is there a function that shows it to anyone else, and the operator does not read letters except when one has been reported.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.who.paraE": {
+    "of": "77e90ad5efba",
+    "back": "Another site to which the operator has given a token. In an embedded view, a game or a player's summary is shown in read-only form, with only what a member would see. Nothing more is shown.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.who.paraF": {
+    "of": "e3b5cd4e95bf",
+    "back": "The operator who runs the site can see the email address, the invitation 合言葉, the day and time of the last visit, and reported problems. The operator can stop and restore an account, change a name, set a new 合言葉 for a member who has lost theirs (or open the choosing screen so the person can choose), tie a record kept under a name for which nobody had an account to the member who owns it, set a member's age band, record a parent's consent by hand for a family, and delete an account when asked. All of these operations are recorded together with who did it, to whom, when, and what was changed. The 合言葉 themselves and a parent's name are never recorded. Nobody at the site can sign in impersonating a member. There is no such entrance.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "About children and a parent's consent. The Japanese expert read it clause for clause against the English on 2026-11-02 and it is as strict in meaning as the English; no person who reads Japanese has read it, so a native read is still wanted."
+  },
+  "privacy.reports.h": {
+    "of": "a9fc72cf477f",
+    "back": "Reporting a problem",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.reports.paraA": {
+    "of": "4a112bcb8601",
+    "back": "Anyone can report a problem from the bottom of any page. What we keep is what was written, the page that was open when you reported (leaving out everything after the \"?\" in the URL, because that part can contain a private link), the version of the site, the date, a screenshot if you added one, and your name on this site if you are signed in. Reports are kept on the board \"Sumilabu\", on which the work of this site is planned, and are read by the people who fix things.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.cookies.h": {
+    "of": "9f488a4d521a",
+    "back": "Cookies",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.cookies.paraA": {
+    "of": "7432c591d503",
+    "back": "Cookies are used only to run the site. One that keeps you signed in, one that remembers your language, a short-lived one that records that you have just changed your language, and one for each game where you took a seat from a link without signing in (so that the browser holding the link can keep the seat). While you sign in with Google, the sign-in library sets short-lived cookies just for that step. There are no cookies for advertising or analytics, and no third party's at all.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.cookies.paraB": {
+    "of": "55bb92d19d35",
+    "back": "The browser also keeps some information for this site in its own storage area. These stay inside your device. A practice-board game you stopped partway, your own private notes on a game, which way round you turned a board, whether you chose \"盤だけ表示\", result cards you closed, and the choices you are partway through making on the new-game screen. Only one of these leaves your device. When you report a problem, the browser keeps a random ID for itself and sends it with each report, so that several reports from the same browser can be told apart from reports by many people. It is not your name, your address or your account. If you clear this site's data in your browser, all of these disappear.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.services.h": {
+    "of": "18e0421b835d",
+    "back": "Who else handles the information",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.services.paraA": {
+    "of": "7d9c7db5a9af",
+    "back": "There are several services that support the running of the site, and each handles only the information it needs.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.services.pointA": {
+    "of": "5f9dadffdd9c",
+    "back": "Google. Used for signing in, only when you choose it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.services.pointB": {
+    "of": "edaedb32431d",
+    "back": "Vercel, which hosts the site, and Neon, which stores the database. Both are in the United States.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.services.pointC": {
+    "of": "b4a935b3a7b3",
+    "back": "Resend, which delivers the few emails the site sends.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.services.pointD": {
+    "of": "6bad2c637df2",
+    "back": "Sumilabu, our own board. It keeps the reported problems.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.services.pointE": {
+    "of": "9638dac8b031",
+    "back": "No advertising network, analytics service or tracking pixel is used.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.email.h": {
+    "of": "e547903f3879",
+    "back": "Email",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.email.paraA": {
+    "of": "72333ba91c3c",
+    "back": "The site itself sends email only when something prompts it. An invitation a member sends to a friend, and notices about your own games (when a game has ended, or when it is your move) while game emails are switched on at the site, limited to the kinds you chose on your own page. Every email says how to stop receiving it without signing in. When you ask for an invitation or report a problem, the reply comes from a person, to the email address you entered. Your email address is never sold or given to others.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.children.h": {
+    "of": "1e0fb7bad2b3",
+    "back": "Children",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "About children and a parent's consent. The Japanese expert read it clause for clause against the English on 2026-11-02 and it is as strict in meaning as the English; no person who reads Japanese has read it, so a native read is still wanted."
+  },
+  "privacy.children.paraA": {
+    "of": "5c261cd99e4d",
+    "back": "Among the people who play here are children, who play together with their families. The site is built with that in mind. Information about members does not reach visitors with no invitation, members' pages cannot be opened without an invitation, and there is no advertising.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "About children and a parent's consent. The Japanese expert read it clause for clause against the English on 2026-11-02 and it is as strict in meaning as the English; no person who reads Japanese has read it, so a native read is still wanted."
+  },
+  "privacy.children.paraB": {
+    "of": "ef8c2a50d2c1",
+    "back": "When you join, before anything else, we ask your age band. It is one of under 13, 13 to 17, or 18 and over. We neither ask nor keep anything more detailed than that. For a member under 13 to keep an account here, the consent of a parent or guardian is needed. On the same page, the parent or guardian enters their name and answers whether they are a parent or a guardian. We keep that together with the date. Without consent, the account cannot continue. Members who joined before this question was started are asked the next time they open their own page. The operator can also record the answer by hand for a family.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "About children and a parent's consent. The Japanese expert read it clause for clause against the English on 2026-11-02 and it is as strict in meaning as the English; no person who reads Japanese has read it, so a native read is still wanted."
+  },
+  "privacy.children.paraC": {
+    "of": "977b40d3e189",
+    "back": "A parent or guardian can, from the child's page (Profile), check the information we keep about the child and delete the child's account. Or if you contact {contact}, the operator will do it on their behalf.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "About children and a parent's consent. The Japanese expert read it clause for clause against the English on 2026-11-02 and it is as strict in meaning as the English; no person who reads Japanese has read it, so a native read is still wanted."
+  },
+  "privacy.children.pointA": {
+    "of": "3c898bedf6c2",
+    "back": "A member under 13 keeps no city, country or self-introduction. What has already been written is erased when the age band is set, and nothing can be added afterwards. The member's local time is never shown to anyone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "About children and a parent's consent. The Japanese expert read it clause for clause against the English on 2026-11-02 and it is as strict in meaning as the English; no person who reads Japanese has read it, so a native read is still wanted."
+  },
+  "privacy.children.pointB": {
+    "of": "6e1e05581281",
+    "back": "Only people on the child's own buddy list, that is, people the child chose, can write a letter or offer a game. Everyone else is told the reason, and the entry box is not shown.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "About children and a parent's consent. The Japanese expert read it clause for clause against the English on 2026-11-02 and it is as strict in meaning as the English; no person who reads Japanese has read it, so a native read is still wanted."
+  },
+  "privacy.children.pointC": {
+    "of": "c69c063916c9",
+    "back": "A member under 13 is never shown as online, and the day and time of their last visit to the site is not shown either, whatever the setting.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "About children and a parent's consent. The Japanese expert read it clause for clause against the English on 2026-11-02 and it is as strict in meaning as the English; no person who reads Japanese has read it, so a native read is still wanted."
+  },
+  "privacy.children.pointD": {
+    "of": "97108cdd3357",
+    "back": "The site never sends email to a member under 13, and does not send an invitation by email on behalf of such a member.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "About children and a parent's consent. The Japanese expert read it clause for clause against the English on 2026-11-02 and it is as strict in meaning as the English; no person who reads Japanese has read it, so a native read is still wanted."
+  },
+  "privacy.children.pointE": {
+    "of": "e21ae3821bf5",
+    "back": "Otherwise a child plays just like anyone else. Games, record, rating, experience points and level are shown in the same way as everyone else's. A child's games are games too.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "About children and a parent's consent. The Japanese expert read it clause for clause against the English on 2026-11-02 and it is as strict in meaning as the English; no person who reads Japanese has read it, so a native read is still wanted."
+  },
+  "privacy.keeping.h": {
+    "of": "a0967950d331",
+    "back": "Keeping and deleting",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.keeping.paraA": {
+    "of": "787d5f52efe8",
+    "back": "We keep an account and the information in it for as long as the account exists. We keep finished games for as long as the site continues. A game belongs to both of the two people who played it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.keeping.paraB": {
+    "of": "54732f95f640",
+    "back": "To delete your account, open your own page, choose \"プロフィール\", and use \"アカウントを削除\" at the bottom. Or if you contact {contact}, the operator will delete it. Your profile, letters, lists, experience points and puzzle solve records are deleted. A game waiting for your move is ended first. So that nobody keeps waiting for a move that will never come, it is treated as resigned, and as called off if nobody has moved yet. An offer you made is withdrawn, and an offer you received is declined. Every game you played remains in the record, because each also belongs to the other player. However, the tie to your account is removed. You can choose yourself whether to leave your name on them or take your name off as well. The only game that stays as it is is one whose host set it so that nobody may resign and which has already begun. That game cannot be ended in this way, so only the tie to your account is removed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.keeping.paraC": {
+    "of": "bba85643214f",
+    "back": "The information we keep is listed, in plain words and counts, under \"保存している情報\" on the same \"プロフィール\" page. We keep no information that this page does not describe.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.changes.h": {
+    "of": "e9a5a2add0ca",
+    "back": "Revisions",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.changes.paraA": {
+    "of": "2fcebf11269a",
+    "back": "When the information the site keeps, or who can see it, changes, this page changes in the same update, and the date at the top is renewed. This page is checked against the code by a test, so the two cannot drift apart without anyone noticing.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "privacy.changes.paraB": {
+    "of": "c84387c05d64",
+    "back": "Please send questions to {contact}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the Privacy page). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  }
+}

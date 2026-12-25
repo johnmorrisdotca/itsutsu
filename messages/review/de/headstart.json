@@ -1,0 +1,122 @@
+{
+  "headstart.stonesDescription": {
+    "of": "2445b23b4b26",
+    "back": "Stones set on the star points before the first move. The other colour then moves first, and komi is half a point.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.cornersDescription": {
+    "of": "d104bcf79a5c",
+    "back": "Before the first move, stones of this colour are placed in the corners. These corner stones cannot be flipped.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.menDescription": {
+    "of": "5706dfcc9b5c",
+    "back": "Before the first move, pieces are taken from the opponent's back rank. This is also how handicap games were played in clubs.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.fromGo": {
+    "of": "6cc8519b9158",
+    "back": "Go",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.fromOthello": {
+    "of": "f5958436e3f7",
+    "back": "Othello",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.fromDraughts": {
+    "of": "f36142022c6c",
+    "back": "Draughts",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.stones.one": {
+    "of": "bd48ad46f9ea",
+    "back": "1 handicap stone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.stones.other": {
+    "of": "ef25e0572758",
+    "back": "{count} handicap stones",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.corners.one": {
+    "of": "545f8a53327d",
+    "back": "1 corner",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.corners.other": {
+    "of": "5eb029278c56",
+    "back": "{count} corners",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.men.one": {
+    "of": "e23d987f52cd",
+    "back": "a man off the other side",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.men.other": {
+    "of": "f4beb6a8e4dc",
+    "back": "{count} men off the other side",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.freeTurn.one": {
+    "of": "af32796d07f7",
+    "back": "1 free turn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.freeTurn.other": {
+    "of": "88ef57ae6fe2",
+    "back": "{count} free turns",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.described": {
+    "of": "1657046de76e",
+    "back": "{colour} head start: {parts}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

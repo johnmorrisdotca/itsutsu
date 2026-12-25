@@ -1,0 +1,34 @@
+{
+  "record.downloadSgf": {
+    "of": "bc58715728f0",
+    "back": "Download as SGF",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "record.downloadPdn": {
+    "of": "f38d026e4a30",
+    "back": "Download as PDN",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "record.finishedIn": {
+    "of": "fad1e3639eaf",
+    "back": "Finished in {when}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "record.weekOf": {
+    "of": "22f5e03b3a97",
+    "back": "the week of {date}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

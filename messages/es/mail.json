@@ -1,0 +1,68 @@
+{
+  "mail": {
+    "because": "Recibe este mensaje porque juega en {site}. ¿Preguntas? Escriba a {address}.",
+    "stopHow": "Para dejar de recibir {words}, o cualquier correo electrónico de {site}:",
+    "yourGames": "Sus partidas:",
+    "questions": "¿Preguntas? Escriba a {address}.",
+    "turn": {
+      "subject": "Es su turno en {site}",
+      "body": "Alguien ha movido y el tablero le está esperando."
+    },
+    "over": {
+      "subject": "Su partida en {site} ha terminado",
+      "draw": "Su partida ha terminado en empate.",
+      "won": "Su partida ha terminado y usted ganó.",
+      "lost": "Su partida ha terminado y usted perdió.",
+      "record": "El registro está en sus partidas:",
+      "subjectWon": "Ganó la partida de {game} contra {opponent}",
+      "subjectLost": "{opponent} ganó su partida de {game}",
+      "subjectDraw": "Su partida de {game} con {opponent} terminó en empate",
+      "headWon": "Ganó su partida de {game} contra {opponent}.",
+      "headLost": "Perdió su partida de {game} contra {opponent}.",
+      "headDraw": "Su partida de {game} con {opponent} terminó en empate.",
+      "ratingUp": "Su valoración subió {change}.",
+      "ratingDown": "Su valoración bajó {change}.",
+      "finalPosition": "La posición final:",
+      "playAgain": "Jugar otra vez:",
+      "person": "{name}"
+    },
+    "length": {
+      "moves": "Se necesitaron {moves}.",
+      "in": "Se necesitaron {moves} en {over}.",
+      "over": "Se necesitaron {moves} a lo largo de {over}.",
+      "underMinute": "menos de un minuto"
+    },
+    "minute": "{quantity, plural, =1 {{count} minuto} other {{count} minutos}}",
+    "hour": "{quantity, plural, =1 {{count} hora} other {{count} horas}}",
+    "day": "{quantity, plural, =1 {{count} día} other {{count} días}}",
+    "invite": {
+      "subject": "{who} le ha invitado a jugar en {site}",
+      "lead": "{who} le ha invitado a {site}, un sitio de juegos de mesa por turnos (cinco en línea, Othello, Pente y más) para jugar a su propio ritmo.",
+      "valid": "Su invitación deja entrar a una persona y es válida durante {days} días:",
+      "why": "Recibe este mensaje porque {who} escribió su dirección en {site} para enviárselo. {site} no ha guardado su dirección y no le volverá a escribir a menos que alguien le envíe otra invitación.",
+      "named": "{name}",
+      "aFriend": "Un amigo"
+    },
+    "refusal": {
+      "notProduction": "El correo electrónico no está activado aquí, así que no se envió nada.",
+      "noKey": "El correo electrónico todavía no está activado aquí, así que no se envió nada.",
+      "memberDayCap": "Ha enviado todos los correos electrónicos que una persona puede enviar en un día ({limit}), así que este no se envió. Inténtelo de nuevo mañana.",
+      "siteDayCap": "El sitio ha enviado hoy todos los correos electrónicos que se permite, así que este no se envió. Inténtelo de nuevo mañana.",
+      "requestRepeatCap": "Hoy ya se ha enviado una solicitud para esta dirección, o desde el lugar donde usted está. Espere una respuesta, por favor.",
+      "requestDayCap": "Hoy ya se han enviado todas las solicitudes de invitación. Escriba en su lugar a {address} e indique quién es usted.",
+      "siteMonthCap": "El sitio ha enviado este mes todos los correos electrónicos que se permite, así que este no se envió.",
+      "countUnavailable": "No se pudo enviar el correo electrónico en este momento, así que no se envió nada.",
+      "transportError": "No se pudo confirmar que el correo electrónico se enviara. Puede que no llegue.",
+      "noticesOff": "Los avisos sobre partidas todavía no están activados, así que no se envió nada.",
+      "noAddress": "No hay ninguna dirección a la que escribir, así que no se envió nada.",
+      "noStopLink": "No enviado: cada correo electrónico indica cómo dejar de recibirlo, y a este no se le pudo dar ese enlace.",
+      "toAChild": "No enviado: la dirección pertenece a un miembro menor de 13 años, y el sitio nunca envía correos electrónicos a menores."
+    },
+    "request": {
+      "badAddress": "Indique una dirección de correo electrónico a la que podamos responderle.",
+      "nameLong": "Mantenga su nombre por debajo de {limit} caracteres.",
+      "aboutLong": "Manténgalo por debajo de {limit} caracteres.",
+      "links": "No incluya enlaces: basta con una frase sobre quién es usted."
+    }
+  }
+}

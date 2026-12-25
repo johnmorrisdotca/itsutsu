@@ -1,0 +1,8 @@
+{
+  "record": {
+    "downloadSgf": "Télécharger en SGF",
+    "downloadPdn": "Télécharger en PDN",
+    "finishedIn": "Terminée : {when}",
+    "weekOf": "la semaine du {date}"
+  }
+}

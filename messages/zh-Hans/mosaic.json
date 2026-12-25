@@ -1,0 +1,31 @@
+{
+  "mosaic": {
+    "heading": "对局壁纸",
+    "openLabel": "每个局面",
+    "blurb": "这局游戏的每个局面，按顺序排在一张与屏幕一样大的图上。在你的浏览器中生成；不会向任何地方发送任何内容。",
+    "make": "生成图片",
+    "making": "正在绘制……",
+    "download": "下载",
+    "fullScreen": "全屏查看",
+    "again": "重新生成",
+    "pickLegend": "局面比图片能容纳的更多。显示（{count}个局面，{tiles}个格子）：",
+    "pickOpening": "开局，从第一步开始数",
+    "pickSpread": "整局，均匀跳着取",
+    "pickEnding": "结局，从最后一步往回数",
+    "failed": "无法在这个浏览器中绘制图片。",
+    "shapeLabel": "形状",
+    "landscape": "横向",
+    "landscapeNote": "1920×1080，桌面或电视",
+    "portrait": "竖向",
+    "portraitNote": "1170×2532，iPhone",
+    "shownOf": "{shown}/{total}个局面",
+    "vs": "{black}对{white}",
+    "altGame": "这局游戏的每个局面，{count}",
+    "altSoFar": "这局游戏到目前为止的每个局面，{count}",
+    "close": "关闭",
+    "inPlay": "进行中",
+    "wallpaperDrawing": "正在绘制棋盘……",
+    "wallpaperFailed": "无法在这个浏览器中绘制棋盘。",
+    "wallpaperAlt": "{name}的最终棋盘，壁纸形式"
+  }
+}

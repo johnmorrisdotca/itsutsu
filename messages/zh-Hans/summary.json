@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "opening": "{opening}开局",
+    "resignAllowed": "允许认输",
+    "noResign": "不能认输",
+    "handicap": "{colour}让子",
+    "handicapWith": "{colour}让子：{parts}",
+    "secondStone": "第二颗棋子{where}",
+    "screen": "两个座位都归你：两个人同屏，在这台设备上轮流。",
+    "openingDecidesPosted": "{opening}开局会在前几颗棋子落下后，决定谁执哪种颜色。另一个座位会发布出去，等人回应。",
+    "openingDecidesAgainst": "对战{against}。{opening}开局会在前几颗棋子落下后，决定谁执哪种颜色。",
+    "lotPosted": "谁执黑，在对局生成时抽签决定。",
+    "lotAgainst": "对战{against}。谁执黑，在你点“开始”时抽签决定。",
+    "settledPosted": "座位已发布出去，等人回应；颜色在对局生成时确定。",
+    "settledAgainst": "对战{against}。颜色在对局生成时确定。",
+    "seatedPosted": "你执{mine}，{order}。{theirs}座位已发布在对局页面上，等人回应。",
+    "seatedAgainst": "对战{against}，对方执{theirs}；你执{mine}，{order}。",
+    "moveFirst": "先走",
+    "moveSecond": "后走",
+    "offerNote": "这是对局邀请，{them}可以接受或拒绝。拒绝不会影响任何一方。",
+    "gameOn": "{name}，{board}。",
+    "gameOnBlocked": "{name}，{board}，星位被封锁。",
+    "againstPlayer": "对战{player}",
+    "againstHandOver": "对战你把座位交给的人",
+    "computerNamed": "{name}（机器人）",
+    "postForAnyone": "把座位发布给任何人"
+  }
+}

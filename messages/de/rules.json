@@ -1,0 +1,24 @@
+{
+  "rules": {
+    "object": "Ziel",
+    "board": "Brett",
+    "play": {
+      "title": "Spielablauf",
+      "button": "Spielen →"
+    },
+    "house": "Hausregeln",
+    "learn": "Lernen",
+    "inspired": {
+      "tetromino": "die sieben Tetromino-Formen",
+      "starBattle": "Star Battle (ein Stern)",
+      "anagramGrid": "die Anagramm-Gitter-Rennspiele",
+      "swapGrid": "das Wortgitter, in dem Buchstaben getauscht werden"
+    },
+    "inspiredBy": "Inspiriert von {name}. Der Name gehört dem jeweiligen Rechteinhaber; dies ist unsere eigene Version der Regeln.",
+    "alsoKnownAs": "Auch bekannt als {names}.",
+    "from": "Herkunft: {country}",
+    "imageAlt": "Eine laufende Partie {game}",
+    "everyGamePlayed": "Alle hier gespielten Partien {game}",
+    "wikipedia": "{game} auf Wikipedia lesen ↗"
+  }
+}

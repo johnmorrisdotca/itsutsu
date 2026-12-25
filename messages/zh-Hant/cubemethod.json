@@ -1,0 +1,15 @@
+{
+  "cubemethod": {
+    "speedLabel": "速度",
+    "speedSlow": "慢",
+    "speedNormal": "正常",
+    "speedFast": "快",
+    "replayStep": "回放這一步",
+    "begins": "這一步從這裡開始",
+    "turnsLabel": "這一步的轉動",
+    "watching": "一次看一個轉動。可以暫停仔細看，用上一步和下一步重看某個轉動，或拖曳進度條跳到想看的地方。也可以自己轉動方塊，從那裡接著手動繼續。",
+    "lessonEnd": "完成：這一步已經做完，方塊也到了該有的狀態。你可以回頭看任何一個轉動，從頭回放，或自己轉動方塊。",
+    "hideTurns": "隱藏轉動",
+    "makeTurn": "幫我轉這一步"
+  }
+}

@@ -1,0 +1,419 @@
+{
+  "chrome.stage": {
+    "of": "07158138a8e3",
+    "back": "Beta version",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.betaTitle": {
+    "of": "d4b37992d3b8",
+    "back": "{site} is a beta version. New things are added almost every day, and the rough parts are being fixed little by little. Thanks to the people helping with testing are posted here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.homeLink": {
+    "of": "13ad6688c7bb",
+    "back": "{site}'s home",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.tagline": {
+    "of": "8a3ed2e46528",
+    "back": "Gomoku, and the games that spread out from it",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.versionTitle": {
+    "of": "d236f9314edf",
+    "back": "Version {version}: the updates so far",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.siteDescription": {
+    "of": "4bf31724eef3",
+    "back": "{site}: gomoku, renju, Connect6 and the other games played on lines and squares. Two people on one browser, or on separate devices just by passing along a code.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.strip.label": {
+    "of": "9d6b7eaf2368",
+    "back": "My games and record",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.strip.noGames": {
+    "of": "e069161cb218",
+    "back": "No games in progress",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.strip.yourMove": {
+    "of": "4ce575ecd71d",
+    "back": "My move: {count} games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.strip.going": {
+    "of": "2be81165ef0e",
+    "back": "In progress: {count} games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.strip.recordTitle": {
+    "of": "9290affd6c05",
+    "back": "Record in rated games (against people and against computers)",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.strip.won": {
+    "of": "58f98c19fc9d",
+    "back": "wins",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.strip.lost": {
+    "of": "f283c347e112",
+    "back": "losses",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.strip.drawn": {
+    "of": "b6a993c256ef",
+    "back": "draws",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.strip.level": {
+    "of": "05d5dab86e7a",
+    "back": "Lv {level} · {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.menu.account": {
+    "of": "f74f2247c76c",
+    "back": "Account",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.menu.inbox": {
+    "of": "467045a783ac",
+    "back": "Inbox",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.menu.profile": {
+    "of": "d9251b856c47",
+    "back": "Profile",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.menu.settings": {
+    "of": "0d8619aae051",
+    "back": "Settings",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.menu.whatsNew": {
+    "of": "4185aded264a",
+    "back": "What's been updated →",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.offline.intro": {
+    "of": "64274a14367b",
+    "back": "A game you open is saved to this device so you can play it offline. Before the signal is lost, you can also save all the games together.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.offline.keepAll": {
+    "of": "365c9f8c298a",
+    "back": "Save every game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.offline.keeping": {
+    "of": "9aceb40cf461",
+    "back": "Saving every game on this device: {done} of {total} pages (so far {size})…",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.offline.done": {
+    "of": "4e190abb73a0",
+    "back": "Every game is saved on this device ({size}). Each one can be played without a connection.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.offline.again": {
+    "of": "18a2a03f4cab",
+    "back": "Save again",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.offline.remove": {
+    "of": "e9653dc3edcb",
+    "back": "Delete",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.offline.ready": {
+    "of": "2b77a0522916",
+    "back": "Offline OK",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.offline.readyTitle": {
+    "of": "2cd9a9c93d0f",
+    "back": "It was opened on this device before, so it can be played without a connection",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.offline.notice": {
+    "of": "f0e011e1a75d",
+    "back": "You are offline. Games marked \"Offline OK\" on the {link} can still be played here. Live games, races and records have to wait until the connection returns.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.offline.gamesList": {
+    "of": "ad1b7897f97d",
+    "back": "list of games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.notFound.title": {
+    "of": "edd79a58f52e",
+    "back": "The page cannot be found",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.notFound.body": {
+    "of": "9879bdb3e0ae",
+    "back": "There is no page at this address. It may be the page of a game that does not exist, or a link that was only copied partway.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.notFound.home": {
+    "of": "49339890223b",
+    "back": "Home",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.embed.played.one": {
+    "of": "85a2c3f89ed2",
+    "back": "Games played: {count} games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "対局数：{count}局"
+  },
+  "chrome.embed.played.other": {
+    "of": "85a2c3f89ed2",
+    "back": "Games played: {count} games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.embed.black": {
+    "of": "680105f7f1c8",
+    "back": "Black",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.embed.white": {
+    "of": "3366645622a7",
+    "back": "White",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.embed.draw": {
+    "of": "897bb04486a1",
+    "back": "Draw",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.embed.versus": {
+    "of": "1536131e7e51",
+    "back": "versus",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.embed.over": {
+    "of": "e469be55b85c",
+    "back": "out of {count} games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.famous.step": {
+    "of": "c762315a535a",
+    "back": "Look through the {count} moves in order",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.famous.moves": {
+    "of": "a7a63832b26b",
+    "back": "Move sequence",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.famous.hide": {
+    "of": "c37d7f88ee86",
+    "back": "Hide the move sequence",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.famous.thisGame": {
+    "of": "a3718de5cd31",
+    "back": "this game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.famous.notPlayed": {
+    "of": "9950b36b7032",
+    "back": "A famous game. It was not played on {site}. Source of the record:",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.famous.round": {
+    "of": "a6cb1cef92c7",
+    "back": "round {round}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.famous.mosaicAlt": {
+    "of": "3e127eac8a9b",
+    "back": "All positions of {black} versus {white}, {event}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.famous.versus": {
+    "of": "1536131e7e51",
+    "back": "versus",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.famous.title": {
+    "of": "b58f7aaf6a79",
+    "back": "Famous games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.famous.blurb": {
+    "of": "5ecc4619275c",
+    "back": "Championship and historic games are replayed one move at a time under this site's rules. Each can also be made into a single picture laying out every position, and the picture is drawn in your own browser.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.famous.source": {
+    "of": "cd2bcd097a52",
+    "back": "Source of the record:",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "chrome.famous.sourceName": {
+    "of": "3614f770e16b",
+    "back": "Mr Andries Brouwer's database of Go games (CWI, public domain)",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

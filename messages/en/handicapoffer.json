@@ -1,0 +1,7 @@
+{
+  "handicapoffer": {
+    "already": "Already a rule of {game} for {colour}.",
+    "twoStones": "Only in a game that places two stones a turn.",
+    "captures": "Only in a game with captures."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "casual": {
+    "levels": "{quantity, plural, =1 {{count} level} other {{count} levels}}",
+    "stories": "{quantity, plural, =1 {{count} story} other {{count} stories}}",
+    "offered": "{levels} to play alone.",
+    "boardLine": "{levels}. {board}",
+    "line": "{levels} to play alone; unrated, kept in your browser.",
+    "source": "On {site}: played alone, unrated, and worth no points",
+    "levelOf": "{word} {level} of {total}",
+    "cardGoing": "{word} {level} {going}",
+    "familyLine": "{count}, each played alone for a minute or two a level. Nothing here is rated or scored; the levels you win are kept in this browser.",
+    "house": {
+      "alone": "Played alone, with a finger or the mouse, and on a phone as on a desk. Nothing here is rated, and a level won earns no points and no experience.",
+      "kept": "Your progress, the levels you have won in each game and the one you were on, is kept only in the browser you play in. Clear the site's data and it starts again; it follows you to no other device.",
+      "physics": "The physics is the Karakuri package's own and runs in your browser at a fixed sixtieth of a second a step, with nothing random in it, so a level plays the same way every time and on every device.",
+      "solved": "Every level can be won: each was proved by a search, or by playing it out, before it was kept.",
+      "restart": "Restart begins the level again; Give up ends it unsolved; New game goes back to choose a level, and leaves the one you were on where it is."
+    }
+  }
+}

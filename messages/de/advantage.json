@@ -1,0 +1,20 @@
+{
+  "advantage": {
+    "discsNote": "Eine Zählung, keine Prognose. In Spielen, in denen Steine umgedreht werden, wechselt die Führung spät und oft — ein Brett, das nach Zug dreißig entschieden aussieht, ist es selten wirklich.",
+    "discsFewerNote": "Eine Zählung, keine Prognose. Hier ist die kleinere Zahl die bessere: Ziel ist es, am Ende weniger Steine zu haben als die Gegenseite.",
+    "homeNote": "Gezählt werden die Figuren, die das gegenüberliegende Lager erreicht haben. Die Zahl zeigt, wie viele schon angekommen sind. Wer zuerst fertig ist, bleibt offen: Eine Gruppe zurückliegender Figuren kann schneller vorankommen als dieselbe Zahl verstreuter Figuren.",
+    "homeFewerNote": "Gezählt werden die Figuren, die das gegenüberliegende Lager erreicht haben.",
+    "scoreNote": "Die Gebietswertung, wie das Brett gerade steht, Komi für Weiß eingerechnet. Sie zählt Steine und die leeren Gebiete, die nur eine Farbe berührt — daher weiß sie nicht, welche Gruppen tot sind, und ein Stein, der später geschlagen wird, zählt noch mit, bis es so weit ist. Früh in der Partie gehört der größte Teil des Bretts noch niemandem.",
+    "scoreFewerNote": "Die Gebietswertung, wie das Brett gerade steht, Komi für Weiß eingerechnet.",
+    "materialNote": "Eine einfache Zählung der Steine, die noch auf dem Brett sind, Damen eingeschlossen. Material ist hier der größte Teil des Spiels, aber ein Stein, der gleich zu einem Schlag gezwungen wird, zählt noch mit — die Zahl weiß nicht, was als Nächstes geschieht.",
+    "materialFewerNote": "Eine einfache Zählung der Steine, die noch auf dem Brett sind, Damen eingeschlossen.",
+    "unreadable": "Für dieses Spiel gibt es keine Einschätzung",
+    "unreadableTurning": "Nach jedem Stein dreht sich ein Viertel des Bretts. Nichts, was an dieser Stellung gezählt wird, übersteht den nächsten Zug unverändert, daher wäre jede Einschätzung veraltet, bevor sie angezeigt wird.",
+    "unreadableQueued": "Die Steine hier decken mehrere Punkte auf einmal ab, und was Sie als Nächstes setzen dürfen, bestimmt die Warteschlange. Eine Linienauswertung setzt einzelne, frei platzierte Steine voraus, und beides trifft hier nicht zu.",
+    "unreadableConnection": "Die ganze Stellung ist eine einzige Frage — ob eine Kette von Seite zu Seite reicht — und diese Frage kann eine Steinzählung nicht beantworten. Ein einziger Stein kann zwei Gruppen verbinden und ein Brett entscheiden, das ausgeglichen aussah.",
+    "unreadableSquare": "Es gewinnt, wer die eigenen vier Steine in eine Reihe oder zu einem Quadrat bringt, und die Steine bleiben in Bewegung. Beide Seiten haben gleich viele. Es gibt nichts zu zählen, was nicht gleich wäre, und keine Linie, die liegen bleibt und sich lesen ließe.",
+    "unreadableAsymmetric": "Die beiden Spielenden wollen hier nicht dasselbe: Eine Seite versucht, eine Linie zu bilden, die andere, jede Linie zu verhindern. Es gibt keine einzelne Größe, bei der beide Seiten vorn liegen könnten.",
+    "unreadableShared": "Die Steine gehören in diesem Spiel keiner Farbe an, daher gibt es keine schwarze und keine weiße Stellung, die man gegeneinander abwägen könnte — nur die Form, die beide gemeinsam bauen.",
+    "threatsNote": "Eine Einschätzung der Drohungen auf dem Brett, in Worten statt in Prozent — diese Website durchsucht die Stellung nicht, und eine Zahl würde das vortäuschen."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "gomoku": {
+    "seatOne": "玩家 1",
+    "seatTwo": "玩家 2",
+    "playerNumber": "玩家 {number}",
+    "obstacleNone": "每個交叉點都可以下。",
+    "obstacleHoshi": "星位不能落子，天元（中心點）仍可以下。",
+    "drawNone": "沒有限制。有人獲勝或棋盤下滿時，遊戲就結束。",
+    "drawHalf": "下了棋盤點數一半的步數仍沒有人獲勝，就是和局。",
+    "drawThreeQuarters": "下了棋盤點數四分之三的步數仍沒有人獲勝，就是和局。",
+    "cells": "{count} 格",
+    "hexagon": "{count} 格的六邊形",
+    "hexagram": "{count} 格的六角星形",
+    "squareA": "{size}×{size} 的棋盤",
+    "squareAn": "{size}×{size} 的棋盤",
+    "shelfGuests": "{games}，來自其他類別",
+    "shelfBoth": "{games}，另有 {guests} 來自其他類別"
+  }
+}

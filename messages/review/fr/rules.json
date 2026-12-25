@@ -1,0 +1,110 @@
+{
+  "rules.object": {
+    "of": "414176ccf0d6",
+    "where": "the Objective section of every rules page"
+  },
+  "rules.board": {
+    "of": "fa5172d8e857",
+    "where": "the Board section of every rules page"
+  },
+  "rules.play.title": {
+    "of": "3e9ad2ff6ad5",
+    "where": "the How to play section of every rules page"
+  },
+  "rules.house": {
+    "of": "273da4fcc05d",
+    "where": "the House rules section of every rules page"
+  },
+  "rules.learn": {
+    "of": "28abc275074d",
+    "where": "the Learn panel in a game's rules sidebar"
+  },
+  "rules.inspired.tetromino": {
+    "of": "994bc3ecd8e1",
+    "back": "the seven tetromino shapes",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rules.inspired.starBattle": {
+    "of": "a77e82011e36",
+    "back": "Star Battle (one star)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rules.inspired.anagramGrid": {
+    "of": "15f0f88b2050",
+    "back": "the anagram-grid race games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rules.inspired.swapGrid": {
+    "of": "7951243bba9e",
+    "back": "the swap-the-letters word grid",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rules.inspiredBy": {
+    "of": "28f52ae665f5",
+    "back": "Inspiration: {name}. The name belongs to its owner; this is our own version of the rules.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rules.alsoKnownAs": {
+    "of": "17a412180900",
+    "back": "Also called: {names}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rules.from": {
+    "of": "1720ede08d39",
+    "back": "From {country}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rules.imageAlt": {
+    "of": "cc2facb907df",
+    "back": "A game of {game} in progress",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rules.play.button": {
+    "of": "f225725379e9",
+    "back": "Play →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rules.everyGamePlayed": {
+    "of": "4aef3c2f858d",
+    "back": "Every game of {game} played here",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rules.wikipedia": {
+    "of": "1ed1dfab93ac",
+    "back": "Wikipedia: read more about {game} ↗",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

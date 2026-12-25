@@ -1,0 +1,31 @@
+{
+  "catalogue": {
+    "played": "{quantity, plural, other {已玩{count}局}}",
+    "nobodyYet": "还没有人玩过这个",
+    "beFirst": "成为第一个玩的人 →",
+    "beFirstStranger": "浏览免费——加入后即可成为第一个玩的人 →",
+    "topPlayer": "榜首玩家",
+    "poolPeople": "真人之间",
+    "poolComputer": "对阵机器人",
+    "topMeansPeople": "这个游戏排行榜上真人之间的榜首：会员之间计等级分的对局，等级分最高的在前。战绩为这个排行榜上的胜–负–和。",
+    "topMeansComputer": "真人中还没有人上榜，所以这里是对阵机器人排行榜的榜首——这是一个单独的排行榜，绝不会并入真人的排行榜。战绩为这个排行榜上的胜–负–和。",
+    "noStanding": "还没有计等级分的对局",
+    "joinToSeeWho": "加入后查看有哪些人 →",
+    "play": "开始游戏 →",
+    "standings": "排行榜 →",
+    "wonTitle": "他们在这个排行榜上赢下的计等级分对局",
+    "lostTitle": "他们在这个排行榜上输掉的计等级分对局",
+    "drawnTitle": "他们在这个排行榜上打平的计等级分对局",
+    "lastToday": "上次对局：今天",
+    "lastYesterday": "上次对局：昨天",
+    "lastDays": "上次对局：{count}天前",
+    "lastMonths": "上次对局：{count}个月前",
+    "lastYears": "上次对局：{count}年前",
+    "familyPlayed": "{quantity, plural, other {这个系列共玩了{count}局}}",
+    "familyTried": "{total}个中已在这里试玩{played}个",
+    "crownsHeld": "王冠最多",
+    "crownCount": "{count}/{total}",
+    "crownMeans": "王冠是某个游戏排行榜的榜首，以该游戏所显示的为准。这位玩家登顶的这个系列游戏比其他任何人都多。",
+    "crownsShared": "{count}位玩家并列拥有王冠"
+  }
+}

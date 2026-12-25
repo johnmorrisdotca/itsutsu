@@ -1,0 +1,34 @@
+{
+  "readmoves.unreadable": {
+    "of": "f6d797c8a70e",
+    "back": "Could not read \"{text}\".",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "readmoves.pass": {
+    "of": "e87bd53c4382",
+    "back": "That list has a pass in it, which this board cannot take yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "readmoves.nothing": {
+    "of": "f17cede13fa8",
+    "back": "No moves could be read. Try pasting a move list like H8 K10 J9 or an SGF game record.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "readmoves.offBoard": {
+    "of": "7404883399be",
+    "back": "\"{word}\" is not a point on a {size}×{size} board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

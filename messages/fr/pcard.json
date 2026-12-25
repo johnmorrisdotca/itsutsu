@@ -1,0 +1,75 @@
+{
+  "pcard": {
+    "replay": {
+      "dealt": "La donne, telle qu’elle a été distribuée.",
+      "stepped": "Parcourez-la avec le curseur, de la donne jusqu’à la dernière carte envoyée aux fondations.",
+      "givenUp": "Abandonnée ici : revenez en arrière pour voir comment on en est arrivé là."
+    },
+    "score": {
+      "vegas": "Vegas {score}",
+      "score": "Score {score}"
+    },
+    "dealsAria": "Donnes",
+    "scoreAria": "Pointage",
+    "mj": {
+      "freeAria": "Tuiles libres",
+      "findAria": "Trouver",
+      "playersAria": "Joueurs",
+      "bonusAria": "Fleurs et saisons",
+      "playerOne": "Solitaire",
+      "playerTwo": "Deux",
+      "playerThree": "Trois",
+      "playerFour": "Quatre",
+      "alone": "En solo, contre la montre : retirez toutes les tuiles.",
+      "party": "{quantity, plural, one {{who} jouent à tour de rôle sur une même disposition, une paire par tour, en se passant un appareil; les dragons et les vents rapportent le plus, et chaque place peut être tenue par un ordinateur.} other {{who} jouent à tour de rôle sur une même disposition, une paire par tour, en se passant un appareil; les dragons et les vents rapportent le plus, et chaque place peut être tenue par un ordinateur.}}",
+      "shuffle": "Mélanger",
+      "shuffleTitle": "Mélanger sert quand il ne reste aucune paire libre",
+      "status": "{quantity, plural, one {{tiles} tuiles restantes, {count} paire libre} other {{tiles} tuiles restantes, {count} paires libres}}",
+      "turn": "{name} doit prendre une paire.",
+      "turnComputer": "{name} doit prendre une paire…",
+      "took": "{name} a pris {pair} +{points}",
+      "again": ", et rejoue",
+      "wins": "{name} gagne.",
+      "share": "{names} se partagent la victoire.",
+      "endAsk": "La terminer pour tout le monde? Elle n’est pas conservée.",
+      "seatTitle": "Place {wind}",
+      "computerPlays": "Un ordinateur joue la place {wind}",
+      "seatNameAria": "Nom de la place {wind}",
+      "replacing": "Si vous commencez une partie, celle enregistrée dans ce navigateur sera effacée.",
+      "nobody": "Au moins une place est tenue par une personne.",
+      "start": "Commencer",
+      "pointsAria": "Points",
+      "continueGame": "Continuer la partie de table",
+      "blocked": "bloquée",
+      "layoutAria": "{quantity, plural, one {Disposition de mahjong, {count} tuile restante} other {Disposition de mahjong, {count} tuiles restantes}}"
+    },
+    "pile": {
+      "stock": "Le talon",
+      "stockCount": "{quantity, plural, one {Le talon : {count} carte. Tirage {turn}} other {Le talon : {count} cartes. Tirage {turn}}}",
+      "waste": "La défausse",
+      "foundation": "La fondation de {suit}",
+      "column": "Colonne {n}",
+      "freeCell": "Case libre {n}",
+      "faceDown": "une carte face cachée",
+      "empty": "{pile} : vide",
+      "stockDeals": "{quantity, plural, one {Le talon : {count} distribution restante. Distribuez une carte à chaque colonne} other {Le talon : {count} distributions restantes. Distribuez une carte à chaque colonne}}",
+      "runNot": "Suite {n} : pas encore faite",
+      "runMade": "Suite {n} : {suit}, faite"
+    },
+    "card": {
+      "name": "{rank} de {suit}"
+    },
+    "suit": {
+      "spades": "pique",
+      "hearts": "cœur",
+      "diamonds": "carreau",
+      "clubs": "trèfle"
+    },
+    "rank": {
+      "ace": "as",
+      "jack": "valet",
+      "queen": "dame",
+      "king": "roi"
+    }
+  }
+}

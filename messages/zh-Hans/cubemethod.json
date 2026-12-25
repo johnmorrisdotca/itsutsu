@@ -1,0 +1,15 @@
+{
+  "cubemethod": {
+    "speedLabel": "速度",
+    "speedSlow": "慢",
+    "speedNormal": "正常",
+    "speedFast": "快",
+    "replayStep": "重放这一步",
+    "begins": "这一步从这里开始",
+    "turnsLabel": "这一步的转动",
+    "watching": "一次看一个转动。暂停可以看得更仔细，后退和前进可以把某一步再过一遍，也可以拖动进度条跳转。你也可以自己转动魔方，从那里手动继续。",
+    "lessonEnd": "完成：这一步已经做完，魔方处于应有的状态。可以回头复习任何一个转动，从头重放，或者自己转动魔方。",
+    "hideTurns": "隐藏转动",
+    "makeTurn": "替我转这一步"
+  }
+}

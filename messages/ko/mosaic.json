@@ -1,0 +1,31 @@
+{
+  "mosaic": {
+    "heading": "게임 배경화면",
+    "openLabel": "모든 국면",
+    "blurb": "게임의 모든 형세를 순서대로 한 장에 담아 배경화면으로 만들어요. 이미지는 브라우저에서 만들며 어디에도 보내지 않아요.",
+    "make": "그림 만들기",
+    "making": "그리는 중…",
+    "download": "다운로드",
+    "fullScreen": "전체 화면으로 보기",
+    "again": "다시 만들기",
+    "pickLegend": "그림에 담을 수 있는 것보다 국면이 많아요. 보여 줄 부분 ({count}개 국면, {tiles}개 타일):",
+    "pickOpening": "초반, 첫 수부터 세어서",
+    "pickSpread": "게임 전체, 고르게 건너뛰며",
+    "pickEnding": "종반, 마지막 수부터 거꾸로 세어서",
+    "failed": "이 브라우저에서는 그림을 그릴 수 없어요.",
+    "shapeLabel": "모양",
+    "landscape": "가로",
+    "landscapeNote": "1920×1080, 데스크톱이나 TV용",
+    "portrait": "세로",
+    "portraitNote": "1170×2532, iPhone용",
+    "shownOf": "{total}개 중 {shown}개 국면",
+    "vs": "{black} 대 {white}",
+    "altGame": "이 게임의 모든 국면, {count}",
+    "altSoFar": "지금까지 이 게임의 모든 국면, {count}",
+    "close": "닫기",
+    "inPlay": "대국 중",
+    "wallpaperDrawing": "판을 그리는 중…",
+    "wallpaperFailed": "이 브라우저에서는 판을 그릴 수 없어요.",
+    "wallpaperAlt": "배경화면으로 만든 {name}의 완성된 판"
+  }
+}

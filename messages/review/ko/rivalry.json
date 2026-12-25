@@ -1,0 +1,322 @@
+{
+  "rivalry.title": {
+    "of": "eaa90d76369c",
+    "back": "Head to head",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.versus": {
+    "of": "364d448a22b1",
+    "back": "vs",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.wins": {
+    "of": "a951ee69c983",
+    "back": "Wins",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.draws": {
+    "of": "0c23801ad9dc",
+    "back": "Draws",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.games": {
+    "of": "506241b31cfd",
+    "back": "Games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.allGames": {
+    "of": "c583018d3e92",
+    "back": "All games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.lastPlayed": {
+    "of": "a9004240628d",
+    "back": "Last played",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.notYet": {
+    "of": "ea254b18045f",
+    "back": "Not yet",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.streak": {
+    "of": "a711a5e0e561",
+    "back": "Streak",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.against": {
+    "of": "6d54062a001b",
+    "back": "against {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.unnamed": {
+    "of": "e335b89934ea",
+    "back": "A member",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.streakWon.one": {
+    "of": "75ef68915e94",
+    "back": "{name} won the last game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.streakWon.other": {
+    "of": "683522c02db0",
+    "back": "{name} won all of the last {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.streakDrawn.one": {
+    "of": "a7f9520c1d3a",
+    "back": "The last game was a draw",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.streakDrawn.other": {
+    "of": "c3acd1d42f5d",
+    "back": "The last {count} were all draws",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.never.you": {
+    "of": "b0859c770bb1",
+    "back": "You and {name} have never played each other",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.never.named": {
+    "of": "ee9db2de54bd",
+    "back": "{one} and {other} have never played each other",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.neverGame.you": {
+    "of": "f5bd6d708fae",
+    "back": "You and {name} have never played {game} before",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.neverGame.named": {
+    "of": "28f3ed815191",
+    "back": "{one} and {other} have never played {game} before",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.gapMonths.you": {
+    "of": "6a14aaa5206a",
+    "back": "You and {name} have not played for {count} months",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.gapMonths.named": {
+    "of": "b283b458f856",
+    "back": "{one} and {other} haven't played each other in {count} months",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.gapYear.you": {
+    "of": "dad880bf564c",
+    "back": "You and {name} have not played for a year",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.gapYear.named": {
+    "of": "fb94a41e13fb",
+    "back": "{one} and {other} haven't played each other in a year",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.gapYears.you": {
+    "of": "415f3dcf9102",
+    "back": "You and {name} have not played for {count} years",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.gapYears.named": {
+    "of": "c788d3817773",
+    "back": "{one} and {other} haven't played each other in {count} years",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.firstWin.you": {
+    "of": "fdb33790d86d",
+    "back": "Your first win against {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.firstLoss.you": {
+    "of": "4c1a51f39f7d",
+    "back": "{name}'s first win against you",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.firstWin.named": {
+    "of": "be6d9fee241f",
+    "back": "{winner}'s first win against {loser}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.beaten.you": {
+    "of": "0ae4d2345559",
+    "back": "You've beaten {name} {count} times in a row",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.lostTo.you": {
+    "of": "8e72e99e2551",
+    "back": "You've lost to {name} {count} times in a row",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.beaten.named": {
+    "of": "13f4b5a42b88",
+    "back": "{winner} has beaten {loser} {count} times in a row",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.drawnRun.you": {
+    "of": "1313222ca43b",
+    "back": "Your last {count} games against {name} were draws",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.drawnRun.named": {
+    "of": "2487fc0e267b",
+    "back": "The last {count} games between {one} and {other} were draws",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.allDrawn.you": {
+    "of": "1a4324185ebb",
+    "back": "Every game between you and {name} has been a draw",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.allDrawn.named": {
+    "of": "ee3a7aefe0ac",
+    "back": "Every game between {one} and {other} has been a draw",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.tied.you": {
+    "of": "c66a7f281597",
+    "back": "You and {name} are tied ({score})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.tied.named": {
+    "of": "e6790b94753c",
+    "back": "{one} and {other} are tied ({score})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.lead.you": {
+    "of": "aa97780a81ee",
+    "back": "You are ahead of {name} ({score})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.behind.you": {
+    "of": "71c791b262a2",
+    "back": "{name} is ahead ({score})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rivalry.lead.named": {
+    "of": "a7201c10638f",
+    "back": "{leader} is ahead of {trailer} ({score})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

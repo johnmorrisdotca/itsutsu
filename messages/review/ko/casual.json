@@ -1,0 +1,132 @@
+{
+  "casual.levels.one": {
+    "of": "9474dbd40216",
+    "back": "{count} level",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "레벨 {count}개"
+  },
+  "casual.levels.other": {
+    "of": "9474dbd40216",
+    "back": "{count} levels",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.stories.one": {
+    "of": "ad00713b2150",
+    "back": "{count} story",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "이야기 {count}편"
+  },
+  "casual.stories.other": {
+    "of": "ad00713b2150",
+    "back": "{count} stories",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.offered": {
+    "of": "afc8176c8644",
+    "back": "{levels} to play alone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.boardLine": {
+    "of": "e7feb500e343",
+    "back": "{levels}. {board}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.line": {
+    "of": "f432a4c266a9",
+    "back": "{levels} to play alone. Unrated, kept in your browser.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.source": {
+    "of": "62864b119edd",
+    "back": "On the {site} site: played alone, no rating and no points",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.levelOf": {
+    "of": "eb95dd271004",
+    "back": "{word} {level} of {total}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.cardGoing": {
+    "of": "80338eb21c7f",
+    "back": "{word} {level} {going}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.familyLine": {
+    "of": "2273dab1a5cc",
+    "back": "All {count} are played alone. Each level takes about one or two minutes. They do not count toward ratings or scores, and completed levels are saved in this browser.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.house.alone": {
+    "of": "87c797917c94",
+    "back": "Played alone, with a finger or the mouse, and on a phone as on a desk. Nothing here is rated, and a level won earns no points and no experience.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.house.kept": {
+    "of": "a3fde8d29fba",
+    "back": "Your progress, the levels you have won in each game and the one you were on, is kept only in the browser you play in. Clear the site's data and it starts again; it is not carried to any other device.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.house.physics": {
+    "of": "4f2a2c8e767f",
+    "back": "The physics is the Karakuri package's own and runs in your browser at a fixed sixtieth of a second a step, with nothing random in it, so a level plays the same way every time and on every device.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.house.solved": {
+    "of": "af309bfd8d3a",
+    "back": "Every level can be won: each was confirmed solvable by a search, or by playing it out, before it was included.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.house.restart": {
+    "of": "b2b14692d21e",
+    "back": "Restart begins the level again; Give up ends it unsolved; New game goes back to choose a level, and leaves the one you were on where it is.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

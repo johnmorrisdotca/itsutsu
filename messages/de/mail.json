@@ -1,0 +1,68 @@
+{
+  "mail": {
+    "because": "Sie erhalten dies, weil Sie auf {site} spielen. Fragen? Schreiben Sie an {address}.",
+    "stopHow": "Hier können Sie {words} oder alle E-Mails von {site} abbestellen:",
+    "yourGames": "Ihre Partien:",
+    "questions": "Fragen? Schreiben Sie an {address}.",
+    "turn": {
+      "subject": "Sie sind auf {site} am Zug",
+      "body": "In einer Ihrer Partien sind Sie jetzt am Zug."
+    },
+    "over": {
+      "subject": "Ihre Partie auf {site} ist beendet",
+      "draw": "Ihre Partie ist remis ausgegangen.",
+      "won": "Ihre Partie ist beendet, und Sie haben gewonnen.",
+      "lost": "Ihre Partie ist beendet, und Sie haben verloren.",
+      "record": "Die Aufzeichnung finden Sie bei Ihren Partien:",
+      "subjectWon": "Sie haben bei {game} gegen {opponent} gewonnen",
+      "subjectLost": "{opponent} hat Ihre Partie ({game}) gewonnen",
+      "subjectDraw": "Ihre Partie ({game}) mit {opponent} endete remis",
+      "headWon": "Sie haben Ihre Partie ({game}) gegen {opponent} gewonnen.",
+      "headLost": "Sie haben Ihre Partie ({game}) gegen {opponent} verloren.",
+      "headDraw": "Ihre Partie ({game}) mit {opponent} endete remis.",
+      "ratingUp": "Ihre Wertung ist um {change} gestiegen.",
+      "ratingDown": "Ihre Wertung ist um {change} gesunken.",
+      "finalPosition": "Die Endstellung:",
+      "playAgain": "Erneut spielen:",
+      "person": "{name}"
+    },
+    "length": {
+      "moves": "Die Partie umfasste {moves}.",
+      "in": "Die Partie umfasste {moves}. Gesamtdauer: {over}.",
+      "over": "Die Partie umfasste {moves}. Gesamtdauer: {over}.",
+      "underMinute": "unter einer Minute"
+    },
+    "minute": "{quantity, plural, =1 {{count} Minute} other {{count} Minuten}}",
+    "hour": "{quantity, plural, =1 {{count} Stunde} other {{count} Stunden}}",
+    "day": "{quantity, plural, =1 {{count} Tag} other {{count} Tage}}",
+    "invite": {
+      "subject": "{who} hat Sie eingeladen, auf {site} zu spielen",
+      "lead": "{who} hat Sie zu {site} eingeladen. Dort können Sie in Ihrem Tempo Zug um Zug Brettspiele wie Fünf in einer Reihe, Othello oder Pente spielen.",
+      "valid": "Die Einladung gilt für eine Person und läuft nach {days} Tagen ab:",
+      "why": "Sie erhalten dies, weil {who} Ihre Adresse auf {site} eingegeben hat, um die Einladung zu senden. {site} hat Ihre Adresse nicht gespeichert und wird Ihnen nicht wieder schreiben, es sei denn, jemand sendet Ihnen eine weitere Einladung.",
+      "named": "{name}",
+      "aFriend": "Eine befreundete Person"
+    },
+    "refusal": {
+      "notProduction": "E-Mail ist hier nicht eingeschaltet, daher wurde nichts gesendet.",
+      "noKey": "E-Mail ist hier noch nicht eingeschaltet, daher wurde nichts gesendet.",
+      "memberDayCap": "Sie haben so viele E-Mails gesendet, wie eine Person pro Tag darf ({limit}), daher wurde diese nicht gesendet. Versuchen Sie es morgen erneut.",
+      "siteDayCap": "Das Tageslimit für E-Mails ist erreicht. Versuchen Sie es morgen erneut.",
+      "requestRepeatCap": "Eine Anfrage für diese Adresse oder von Ihrem Standort aus wurde heute bereits gesendet. Bitte warten Sie auf eine Antwort.",
+      "requestDayCap": "Das Tageslimit für Einladungsanfragen ist erreicht. Schreiben Sie an {address} und stellen Sie sich kurz vor.",
+      "siteMonthCap": "Das Monatslimit für E-Mails ist erreicht. Diese Nachricht wurde nicht gesendet.",
+      "countUnavailable": "Die E-Mail konnte gerade nicht gesendet werden.",
+      "transportError": "Es konnte nicht bestätigt werden, dass die E-Mail gesendet wurde. Sie kommt möglicherweise nicht an.",
+      "noticesOff": "Benachrichtigungen über Partien sind noch nicht eingeschaltet, daher wurde nichts gesendet.",
+      "noAddress": "Es fehlt eine E-Mail-Adresse. Die Nachricht wurde nicht gesendet.",
+      "noStopLink": "Nicht gesendet: Jede E-Mail sagt, wie man sie abbestellt, und für diese konnte kein solcher Link erstellt werden.",
+      "toAChild": "Nicht gesendet: Die Adresse gehört einem Mitglied unter 13, und die Seite schreibt Kindern nie E-Mails."
+    },
+    "request": {
+      "badAddress": "Bitte geben Sie eine E-Mail-Adresse an, unter der wir Ihnen antworten können.",
+      "nameLong": "Bitte verwenden Sie für Ihren Namen höchstens {limit} Zeichen.",
+      "aboutLong": "Bitte schreiben Sie höchstens {limit} Zeichen.",
+      "links": "Bitte lassen Sie Links weg – ein Satz darüber, wer Sie sind, genügt völlig."
+    }
+  }
+}

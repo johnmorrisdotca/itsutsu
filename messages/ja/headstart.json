@@ -1,0 +1,15 @@
+{
+  "headstart": {
+    "stonesDescription": "最初の手の前に、星の点に石を置きます。そのあとは相手の色が先に打ち、コミは0.5目です。",
+    "cornersDescription": "最初の手の前に、この色の石を隅に置きます。隅の石は、何をしても返りません。",
+    "menDescription": "最初の手の前に、相手の最後列の駒を取り除きます。昔のクラブで行われた、駒落ちのハンデです。",
+    "fromGo": "囲碁",
+    "fromOthello": "リバーシ",
+    "fromDraughts": "ドラフツ",
+    "stones": "{quantity, plural, other {置き石{count}個}}",
+    "corners": "{quantity, plural, other {隅{count}か所}}",
+    "men": "{quantity, plural, other {相手の駒を{count}つ外す}}",
+    "freeTurn": "{quantity, plural, other {先行{count}手}}",
+    "described": "{colour}に先行あり：{parts}"
+  }
+}

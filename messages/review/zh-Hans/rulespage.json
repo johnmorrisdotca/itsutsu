@@ -1,0 +1,1360 @@
+{
+  "rulespage.count.stone.one": {
+    "of": "fbe94ad96a9f",
+    "back": "{count} stone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}颗棋子"
+  },
+  "rulespage.count.stone.other": {
+    "of": "fbe94ad96a9f",
+    "back": "{count} stones",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.count.enemyStone.one": {
+    "of": "8a747179f464",
+    "back": "{count} enemy stone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}颗敌方棋子"
+  },
+  "rulespage.count.enemyStone.other": {
+    "of": "8a747179f464",
+    "back": "{count} enemy stones",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.count.piece.one": {
+    "of": "f2e9bf7cd552",
+    "back": "{count} piece",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}枚棋子"
+  },
+  "rulespage.count.piece.other": {
+    "of": "f2e9bf7cd552",
+    "back": "{count} pieces",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.count.point.one": {
+    "of": "6c35da9fe1e4",
+    "back": "{count} point",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}个点"
+  },
+  "rulespage.count.point.other": {
+    "of": "6c35da9fe1e4",
+    "back": "{count} points",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.count.rock.one": {
+    "of": "5fbaa07a9433",
+    "back": "{count} rock",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}块岩石"
+  },
+  "rulespage.count.rock.other": {
+    "of": "5fbaa07a9433",
+    "back": "{count} rocks",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.count.hotspot.one": {
+    "of": "022881923881",
+    "back": "{count} hotspot",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}个热点"
+  },
+  "rulespage.count.hotspot.other": {
+    "of": "022881923881",
+    "back": "{count} hotspots",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.list.and": {
+    "of": "a94a02efd27f",
+    "back": "{head} and {last}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.list.or": {
+    "of": "ed316fbcc1fe",
+    "back": "{head} or {last}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.list.orEither": {
+    "of": "ed316fbcc1fe",
+    "back": "{head} or {last}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.stone.black": {
+    "of": "972dca36f177",
+    "back": "Black",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.stone.white": {
+    "of": "f66ad7e35e3b",
+    "back": "White",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.pattern.doubleThree": {
+    "of": "61ba5c6d6f9f",
+    "back": "a double three (三三)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.pattern.doubleFour": {
+    "of": "d69f8e12980b",
+    "back": "a double four (四四)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.pattern.overline": {
+    "of": "18523d48f760",
+    "back": "an overline (長連)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.connectsJoin": {
+    "of": "6cd12d45ff3f",
+    "back": "Join your own two sides of the board with an unbroken chain of your stones: Black the top and bottom, White the left and right.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.connectsNoDraw": {
+    "of": "fecb4bae9430",
+    "back": "A full board always has exactly one winner, so a draw is impossible — that is a fact about the shape of the board, not a rule anybody wrote.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.campsFill": {
+    "of": "9b56e6da8886",
+    "back": "Be the first to fill the far corner camp with your pieces. Nothing is captured and no line counts for anything.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.campsBlock": {
+    "of": "f086e0b5f315",
+    "back": "A side that keeps pieces at home to block still loses once every other square of its camp is taken.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.breakthroughWin": {
+    "of": "8686b92f3757",
+    "back": "Be the first to get a man to the far row, or take the other side's last man.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.linesOfActionWin": {
+    "of": "e73cc48c1eee",
+    "back": "Join all your men into one group, touching along sides or corners.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.amazonsWin": {
+    "of": "2df2899c7c01",
+    "back": "Leave your opponent with no move to make. There is no taking: the board fills with arrows until somebody has nowhere to go.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.breakthrough": {
+    "of": "73c4405de663",
+    "back": "Each side's men fill its two nearest rows.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.linesOfAction": {
+    "of": "760106bd871d",
+    "back": "Twelve men each: black on the top and bottom edges, white on the left and right, with the corners empty.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.amazons": {
+    "of": "d4c6fd07baba",
+    "back": "Four queens each, set out the same way on either side.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.breakthroughStep": {
+    "of": "5e2dbf1dc8e8",
+    "back": "A man steps one square forward, straight or on a diagonal, to an empty square. Pick a man, then the square it goes to.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.breakthroughTake": {
+    "of": "6074681da56c",
+    "back": "It takes only on the diagonal, by stepping onto an enemy man. A man straight ahead blocks it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.breakthroughEnd": {
+    "of": "0f3ee14de063",
+    "back": "A man only ever goes forward, so a game always ends with a winner.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.linesOfActionMove": {
+    "of": "bca1c5c76dc1",
+    "back": "A man moves along a row, column or diagonal, exactly as many squares as there are men of either colour on that line.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.linesOfActionJump": {
+    "of": "83b03f166387",
+    "back": "It may jump its own men but never the other side's, and it takes an enemy man by landing on it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.linesOfActionEnd": {
+    "of": "cfcf3297358f",
+    "back": "A move that joins both sides wins for the one who moved. A hundred moves each with nothing taken is a draw: that count is this site's, not the published rule.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.amazonsMove": {
+    "of": "a76d2a0c3e4e",
+    "back": "A turn is two things. First move one of your queens any distance along a row, column or diagonal, over nothing.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.amazonsArrow": {
+    "of": "fddf59c1a435",
+    "back": "Then shoot an arrow from where it landed, the same way. The arrow's square is gone for good, and nothing can stop on it or cross it. A queen may shoot back the way it came.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.amazonsEnd": {
+    "of": "0eaa344327b9",
+    "back": "Passing and draws are unavailable. If you cannot complete a move and an arrow shot on your turn, you lose.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.millsWin": {
+    "of": "d3e38c65bf72",
+    "back": "Bring your opponent down to two pieces, or leave them with no move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.millsMill": {
+    "of": "e961d533d00b",
+    "back": "Three of your pieces in a row along one drawn line are called “three made”, and each time you make three, you may take one of your opponent's pieces off the board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.mills": {
+    "of": "c7506e12829f",
+    "back": "Three squares, one inside another, joined at the middle of each side: twenty-four points, and nine pieces for each player.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.millsLay": {
+    "of": "e63b4e167ed0",
+    "back": "First the pieces are laid, one a turn, on any empty point.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.millsTake": {
+    "of": "d596007e8b70",
+    "back": "After making three you may at once take one of the other side's pieces: any that is not in a made three, unless all of them are.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.millsMove": {
+    "of": "f3510efca375",
+    "back": "Once all nine pieces are laid, a turn moves one of your pieces along a line to the empty point next to it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.millsFly": {
+    "of": "661afd3e424d",
+    "back": "Down to three men, yours fly: a move can go to any empty point.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.millsEnd": {
+    "of": "7701030233c9",
+    "back": "Fifty moves each with no man laid or taken is a draw: that count is this site's, not an old rule.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.starFill": {
+    "of": "bd1f6170d148",
+    "back": "Be the first to fill the point of the star directly opposite yours with your own pieces. Nothing is captured and no line counts for anything.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.starBlock": {
+    "of": "5a3f7324c3e6",
+    "back": "A side that keeps pieces at home to block still loses once every other cell of its point is taken.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "rulespage.object.flipsFewer": {
+    "of": "18ff01ffb7d8",
+    "back": "Finish with fewer discs than the other colour. Everything turns as usual; the object is upside down.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.flipsMore": {
+    "of": "796970bfeb75",
+    "back": "Finish with more discs than the other colour.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.flipsEnd": {
+    "of": "a8a2d690660f",
+    "back": "The game ends when neither colour has a legal move — usually a full board. Equal counts are a draw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.checkersNoMove": {
+    "of": "c792f70adbc1",
+    "back": "Leave the other side with no piece that can move: jump theirs off the board until none is left, or shut in whatever remains.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.checkersNoLines": {
+    "of": "8e5857946d5d",
+    "back": "No lines and nothing placed after the start: every piece is down from the first move, and the whole game is in how they step and jump.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.goSurround": {
+    "of": "fcc319707935",
+    "back": "Surround more of the board than the other colour. Stones never move once placed, and no line ever wins anything.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.goCapture": {
+    "of": "e4d3c502cb8b",
+    "back": "A connected group of one colour with no empty point touching it anywhere is captured whole, off the board at once.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.makerBreaker": {
+    "of": "dd9948fbae3d",
+    "back": "Black is the Maker and wins if any {length} in a row of one colour appears, whoever placed it. White is the Breaker and wins if the board fills with no such line.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.misere": {
+    "of": "2677fe95be5d",
+    "back": "Avoid making {length} in a row: the player who makes it loses.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.loseLength": {
+    "of": "3470742f8897",
+    "back": "Make {length} in a row and win, without ever making exactly {lose}, which loses.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.line": {
+    "of": "7319ccf3655d",
+    "back": "Be the first to make a line: {rule}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.lineWhite": {
+    "of": "8f78eb997497",
+    "back": "For white, {rule}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.ruleExact": {
+    "of": "40cbf7024e9c",
+    "back": "exactly {length} in a row wins; a longer line does not",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.ruleExactOpen": {
+    "of": "54dd60dba4c3",
+    "back": "exactly {length} in a row wins, and not when an opponent's stone shuts it in at both ends",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.ruleAtLeast": {
+    "of": "fd2803549b75",
+    "back": "{length} or more in a row wins",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.capturesBoth": {
+    "of": "38b404a13469",
+    "back": "Capturing {stones} also wins, taken in pairs and triples.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.capturesPairs": {
+    "of": "fc69c84cd37b",
+    "back": "Capturing {stones} also wins, five pairs.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.anyColour": {
+    "of": "e2cc2bbf9140",
+    "back": "A line of either colour wins for the player who completed it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.object.square": {
+    "of": "5c398ffee8df",
+    "back": "Four of your pieces in a 2×2 square also wins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.sizeOne": {
+    "of": "d97f95de5f14",
+    "back": "A {size}×{size} board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.sizeMany": {
+    "of": "87c46b845f2f",
+    "back": "A square board of {sizes} lines; {opens}×{opens} by default.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.quadrants": {
+    "of": "e92e3425acbc",
+    "back": "It is divided into four {size}×{size} quadrants, each of which can be turned.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.rocksFall": {
+    "of": "974666cd17b2",
+    "back": "It starts empty. Once {after} have been played, {dead} and {hot} fall onto it, laid from the game's seed: a rock is a point nothing can land on and no line runs through, and a hotspot counts as either colour's stone. One that falls on a stone is lost, and so is a hotspot that would finish a line by itself.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.rocks": {
+    "of": "4952900f00cb",
+    "back": "{dead}, laid from the game's seed anywhere but the centre, are rocks: nothing can land there and no line runs through.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.hotspots": {
+    "of": "3982a12df20f",
+    "back": "{hot} more are hotspots, which count as either colour's stone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.deadOne": {
+    "of": "a7c003fe6381",
+    "back": "One square, chosen at random when the game starts, is dead: nothing can land there and no line runs through.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.deadMany": {
+    "of": "5a74b943f85d",
+    "back": "{count} squares, chosen at random when the game starts, are dead: nothing can land there and no line runs through.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.hotOne": {
+    "of": "2a2d85bf55e5",
+    "back": "One square, chosen at random, is a hotspot that counts as either colour's stone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.hotMany": {
+    "of": "b0480554286d",
+    "back": "{count} squares, chosen at random, are hotspots that count as either colour's stone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.wrapColumns": {
+    "of": "0532b75f5f76",
+    "back": "The left and right edges join, so a line may run off one side and onto the other.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.wrapBoth": {
+    "of": "e9c97357198b",
+    "back": "Every edge joins its opposite: left to right and top to bottom. A line running off any side continues from the far one, so the board has a middle everywhere and a corner nowhere.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.wormholes": {
+    "of": "f36f31acee91",
+    "back": "Two squares, chosen at random when the game starts, are the mouths of a wormhole. Nothing can land on a mouth, and a line that reaches one continues from the other in the same direction.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.pieces": {
+    "of": "d091f82c845c",
+    "back": "Each player has {pieces}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.connects": {
+    "of": "5a889bcbe44f",
+    "back": "A rhombus ruled as a triangular lattice, eleven points a side by default, with the stones on the crossings. Black owns the top and bottom edges, marked dark; White owns the left and right, marked pale. The two corners between a dark edge and a pale one belong to both.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.camps": {
+    "of": "bf7dab03d9cc",
+    "back": "Each side's pieces start filling a camp in one corner, black top-left and white bottom-right: nineteen on 16×16, thirteen on 10×10, ten on 8×8. The camps are shaded on the board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.hexFlips": {
+    "of": "5d56da50d755",
+    "back": "A hexagon of hexagons, {side} cells a side and {cells} in all, with the centre cell sealed and the six round it set at the start, three of each colour, no two alike side by side. Every cell touches six others, so a run may lie along any of six directions rather than eight.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.hexFlipsOthers": {
+    "of": "e094bb168c9e",
+    "back": "It is played on {boards} hexagons in all: this one, and {list}. The centre is sealed on every one of them, which leaves an even number of cells to fill whichever board is chosen.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.hexLines": {
+    "of": "401f59d5edc4",
+    "back": "A hexagon of hexagons, {side} cells a side and {cells} in all, with nothing sealed at the centre. Every cell touches six others, but a line may only run along three of the lattice's own axes.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.hexLinesOthers": {
+    "of": "8d4a075d3f62",
+    "back": "It is played on {boards} hexagons in all: this one, and {list}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.hexOther": {
+    "of": "33bf58433dbe",
+    "back": "{cells} cells at {side} a side",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.star": {
+    "of": "a3e7c48189eb",
+    "back": "A hexagram: a centre hexagon with six triangular points, 121 cells in all. Each side's ten pieces start filling one point, black at the top and white at the bottom, shaded on the board; the far point is the one to fill.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.go": {
+    "of": "60f19fde2dee",
+    "back": "Stones sit on the intersections of the lines, not in the squares between them, so the board has one more point on a side than it has squares. The star points mark the traditional handicap spots.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.queueDomino": {
+    "of": "0b8b0e040e62",
+    "back": "A shared queue of dominoes: two stones each, black-black, white-white, black-white or white-black, drawn at random from the game's seed. Both players draw the same run and see the next three.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.board.queueShapes": {
+    "of": "67f91903df3a",
+    "back": "A shared queue of the seven four-square shapes, each holding two black and two white stones, drawn at random from the game's seed. Both players draw the same run and see the next three.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.connectsTurn": {
+    "of": "58e259564930",
+    "back": "Players take turns placing one stone on any empty point. Nothing ever moves and nothing is ever taken.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.connectsLines": {
+    "of": "8d8cc1fb2fc1",
+    "back": "Three families of lines cross at every point, so each one touches six others: two along its row, two along its slanted column, and two along the board's short diagonal.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.connectsEnd": {
+    "of": "e0e27802fe9c",
+    "back": "The game ends the moment one colour's chain reaches from one of their sides to the other.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.campsStep": {
+    "of": "fe5c28e1be40",
+    "back": "A turn moves one piece. It may step to any neighbouring empty square, in any of the eight directions.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.campsJump": {
+    "of": "c1df0abf902d",
+    "back": "Or it may jump: over an adjacent piece of either colour, into the empty square straight beyond it. From there it may jump again, and again, turning corners as it likes, so long as each jump crosses a piece. A move may stop after any jump.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.jumpedStays": {
+    "of": "aefae0c7f061",
+    "back": "A piece jumped over is not taken; it stays where it is.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.campsEnd": {
+    "of": "f0f36e9f42c2",
+    "back": "The game ends the moment a move fills the far camp.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.starStep": {
+    "of": "e5ba235915f2",
+    "back": "A turn moves one piece. It may step to any neighbouring empty cell, in any of the six directions the board's own lattice touches.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.starJump": {
+    "of": "c1df0abf902d",
+    "back": "Or it may jump: over an adjacent piece of either colour, into the empty cell straight beyond it. From there it may jump again, and again, turning corners as it likes, so long as each jump crosses a piece. A move may stop after any jump.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.starEnd": {
+    "of": "6ddc1ff1c798",
+    "back": "The game ends the moment a move fills the point directly opposite yours.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.hexStart": {
+    "of": "072251417046",
+    "back": "The six cells round the sealed centre start with three discs of each colour, alternating round the ring.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.hexBracket": {
+    "of": "6248f9cbf515",
+    "back": "A disc goes only where it brackets one or more of the other colour in a straight run along one of the six lattice directions, with one of your own at the far end. Every bracketed run turns to your colour. The sealed centre closes nothing: a run that reaches it turns nothing.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.hexPass": {
+    "of": "2dc3c7eebc69",
+    "back": "A side with no legal move must pass, and the other side plays again. You may not pass if you have a legal move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.hexCount": {
+    "of": "42937adb9466",
+    "back": "When neither colour can move, the discs are counted.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.queueLay": {
+    "of": "35874b3a5840",
+    "back": "Each turn you lay the next piece in the queue, turned or flipped as you like, on empty points.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.queueSingles": {
+    "of": "fa9f86dbc1a6",
+    "back": "Instead of a piece you may lay a single stone of your own colour; each player has {count} for the game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.queueLines": {
+    "of": "6432c099726d",
+    "back": "A piece carries both colours, so it can finish a line for either side; the line's owner wins whoever laid it, and a line for each at once is a draw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.queuePass": {
+    "of": "3b1a5f50a93b",
+    "back": "If nothing fits, the turn passes; two passes in a row end the game as a draw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.goTurn": {
+    "of": "e07efe47867a",
+    "back": "Players take turns placing one stone on any empty intersection. Black opens; stones never move once played.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.goCapture": {
+    "of": "0a6df54c6e54",
+    "back": "A stone touches its four orthogonal neighbours, not the diagonals. Play a stone that leaves an adjacent enemy group with no liberty left anywhere and the whole group comes off the board at once.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.goKo": {
+    "of": "e5bdbbc64939",
+    "back": "You cannot play a move that leaves your group with no liberties unless that move captures opposing stones and creates a liberty. If your opponent captures only one of your stones, you cannot play straight back on that spot. This is the ko rule. Playing elsewhere or passing first lifts the restriction.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "rulespage.play.goPass": {
+    "of": "f7b767a03b40",
+    "back": "Either side may pass to end their turn. The game ends when both sides pass in succession. Each side scores its stones plus the empty intersections surrounded by that side alone. White receives an additional 6.5 points of komi.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.pieces": {
+    "of": "4695b05cc843",
+    "back": "Players first place their {pieces}, one a turn. Then a turn moves one of your pieces a single step to an adjacent empty point, in any direction.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.stonesMany": {
+    "of": "1f352a24b5be",
+    "back": "Black opens with {first}; after that each player places {per} a turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.stoneOne": {
+    "of": "02292dd5c98e",
+    "back": "Players take turns placing one stone on an empty point.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.singleColour": {
+    "of": "17c4ef53ac33",
+    "back": "Every stone is black, whoever places it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.anyColour": {
+    "of": "43abf1aa2579",
+    "back": "On your turn you choose which colour to place.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.drop": {
+    "of": "8fb4431b45d5",
+    "back": "A stone played anywhere in a column falls to the lowest empty point in it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.edge": {
+    "of": "cc048b946032",
+    "back": "A stone may only be placed on an edge of the board or directly beside a stone already there: above, below, left or right.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.quadrant": {
+    "of": "f7cf0dfba573",
+    "back": "After placing, turn any one quadrant a quarter, either way. The whole board is then read for lines, for both colours.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.capturesBoth": {
+    "of": "1b13b0f926ad",
+    "back": "Flanking exactly two or exactly three enemy stones in a line, with your stone at each end, captures them. Only the closing stone captures; moving into a flanked position is safe.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.capturesPair": {
+    "of": "3add3492a9e2",
+    "back": "Flanking exactly two enemy stones in a line, with your stone at each end, captures the pair. Only the closing stone captures; moving into a flanked position is safe.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.lineClear": {
+    "of": "f34170edc193",
+    "back": "When the bottom row is full it disappears and every stone above drops one row.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.misereDrop": {
+    "of": "62a362860a8b",
+    "back": "You may not play directly on top of the opponent's last stone while any other column has room.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.misereFull": {
+    "of": "94047d0faa72",
+    "back": "A full board with no line is a win for the player who opened.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "rulespage.play.makerFull": {
+    "of": "723a5a932f7c",
+    "back": "A full board with no line is the Breaker's win.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.drawQuadrant": {
+    "of": "a663d52d0662",
+    "back": "A full board with no line, after its last turn, is a draw; a line for both colours at once is a draw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.play.drawFull": {
+    "of": "b8724ad07682",
+    "back": "A full board with no line is a draw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.house.forbidden": {
+    "of": "c8572c936a59",
+    "back": "{stone} may not make {patterns}. Those points are marked on the board and cannot be played. A five wins even when the same stone would make a forbidden shape.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.house.chooseFirst": {
+    "of": "17144cfe7c54",
+    "back": "Either colour may open, or the first stone may be drawn by lot.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.house.alwaysOpens": {
+    "of": "48343378829d",
+    "back": "{stone} always opens.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.house.openings": {
+    "of": "228a75998ca7",
+    "back": "Openings on offer: {names}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.house.readingOn": {
+    "of": "f2afce7565e6",
+    "back": "The threat reading, hints and the chance-of-winning bar apply.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.house.readingOffFlips": {
+    "of": "0989e64af9db",
+    "back": "The threat reading, hints and the chance-of-winning bar are switched off: there are no lines to read here, only discs to count.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.house.readingOffRace": {
+    "of": "1c1c5e3cc0ed",
+    "back": "The threat reading, hints and the chance-of-winning bar are switched off: there are no lines here, only distance to cover.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.house.readingOffConnects": {
+    "of": "f50f5095ac66",
+    "back": "The threat reading, hints and the chance-of-winning bar are switched off: there are no lines here, only whether your two sides are joined.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.house.readingOffCheckers": {
+    "of": "402bf52a5e61",
+    "back": "The threat reading, hints and the chance-of-winning bar are switched off: there are no lines here, only pieces jumping.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.house.readingOffGo": {
+    "of": "f3f7e45d6be9",
+    "back": "The threat reading, hints and the chance-of-winning bar are switched off: there are no lines here, only groups, liberties and territory.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.house.readingOffMen": {
+    "of": "b7ee46663170",
+    "back": "The threat reading, hints and the chance-of-winning bar are switched off: there are no lines to read here, only men to move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.house.readingOffMoving": {
+    "of": "453492fa5a7b",
+    "back": "The threat reading, hints and the chance-of-winning bar are switched off: stones move after they are placed, so a line-by-line reading says nothing true.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.board": {
+    "of": "768ecc63a8ad",
+    "back": "Played on the dark squares only, {dark} of the {all}. Each side starts with {men} men filling its own {rows} rows.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.step": {
+    "of": "81fff279d045",
+    "back": "A turn moves one piece: a man steps one square diagonally forward, onto an empty square.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.forcedFree": {
+    "of": "8b5b49f3ce83",
+    "back": "Capturing is a jump over an adjacent enemy piece into the empty square beyond, and it is forced: if any of your pieces can capture, you must play a capture rather than a step, though you may choose which one.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.menBackward": {
+    "of": "50489e967db9",
+    "back": "A man captures by jumping an adjacent enemy piece into the empty square beyond it, forward or backward.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.menForward": {
+    "of": "12869a5340be",
+    "back": "A man captures by jumping an adjacent enemy piece into the empty square beyond it, forward only.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.choiceMost": {
+    "of": "8ada21ce49d3",
+    "back": "Captures are compulsory, and you must choose a move that captures the most pieces. Kings and ordinary pieces each count as one. If multiple captures tie for the most, choose any of them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.choiceFree": {
+    "of": "579106789bde",
+    "back": "Capturing is forced: if any of your pieces can capture, you must play a capture rather than a step, though you may choose which one — the longer or the shorter.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.crownStops": {
+    "of": "6c6bbc5d3c3e",
+    "back": "A piece that captures and can capture again from where it lands keeps jumping in the same move. A man crowned partway through always stops there — only a king may carry a chain on, and only on a later move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.crownPasses": {
+    "of": "13d271ca4a9a",
+    "back": "A piece that captures and can capture again keeps going in the same move, turning corners as it must. A man that crosses the far row partway through is not crowned: it carries on as a man, and is crowned only if the capture ends there.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.crownAtOnce": {
+    "of": "56f127721eaf",
+    "back": "A piece that captures and can capture again keeps going in the same move, turning corners as it must. A man that reaches the far row partway through is crowned at once, and carries on capturing as a king.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.afterCapture": {
+    "of": "a2520ad8ad31",
+    "back": "The pieces a capture takes come off the board only when it is over. Until then each still stands in the way: none may be jumped a second time, and nothing may pass through one.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.crownFlying": {
+    "of": "4e9943b14827",
+    "back": "A man whose move ends on the far row is crowned a king. A king flies: it moves any distance along an open diagonal, either way, and captures a piece at any distance, landing on any empty square beyond it — one from which it can capture again, where there is one.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.crownPlain": {
+    "of": "f420e76fa059",
+    "back": "A man reaching the far row is crowned a king, and may then step and capture backward as well as forward.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.gameEnd": {
+    "of": "3d0ed2805576",
+    "back": "The game ends the moment a colour has no piece that can move: none left, or every one shut in.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.kingOne": {
+    "of": "bf11d06782df",
+    "back": "a king",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.kingMany": {
+    "of": "3b7650b453fb",
+    "back": "{count} kings",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.manOne": {
+    "of": "157fc0abdb78",
+    "back": "a man",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.manMany": {
+    "of": "7f9d4e214c3c",
+    "back": "{count} men",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.tally": {
+    "of": "601da2895ddf",
+    "back": "{kings} and {men}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.against": {
+    "of": "e4d235d2fabf",
+    "back": "{one} against {other}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.kingsOrMore": {
+    "of": "55843713def9",
+    "back": "{count} or more kings against {against}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.drawIdle": {
+    "of": "a73a8224773e",
+    "back": "It is a draw once {moves} moves each have gone by in which only kings have moved and nothing has been taken.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.drawRepeat": {
+    "of": "8bb955435d89",
+    "back": "It is a draw when the same position comes round for the third time with the same side to move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.drawBalance": {
+    "of": "5334cb558627",
+    "back": "It is a draw when, in an ending of {pieces} pieces with a king on each side, {moves} moves each go by with nothing taken and no man crowned.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.drawCountFresh": {
+    "of": "034501122293",
+    "back": "It is a draw when {ending} is not won within {moves} more moves each, counted afresh whenever a piece is taken or crowned.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rulespage.checkers.drawCountOnce": {
+    "of": "b43059515305",
+    "back": "It is a draw when {ending} is not won within {moves} more moves each of that ending arising.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

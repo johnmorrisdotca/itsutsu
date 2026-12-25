@@ -1,0 +1,44 @@
+{
+  "terms": {
+    "title": "Nutzungsbedingungen",
+    "subtitle": "Welche Regeln für das Spielen gelten und was Sie von der Website erwarten können.",
+    "lastChanged": "Zuletzt geändert: {date}",
+    "governing": "Diese Seite wird zur Orientierung auch in Ihrer Sprache angeboten. Maßgeblich ist die englische Fassung; wo beide voneinander abweichen, gilt die englische.",
+    "oneAccount": {
+      "h": "Ein Konto pro Person",
+      "paraA": "Wir bitten jede Person, ein Konto zu führen. Wer mitspielen möchte, bekommt eine eigene Einladung; wer eine Anmeldung teilt, macht aus zwei Personen einen Eintrag und eine Wertung, die niemanden beschreibt.",
+      "paraB": "Zwei Personen an einem Bildschirm sind in Ordnung, und dafür ist eine Partie an einem Bildschirm da. Sie wird als Partie an einem Bildschirm geführt, nicht auf der Rangliste einer der beiden Personen."
+    },
+    "ownMoves": {
+      "h": "Spielen Sie Ihre eigenen Züge",
+      "paraA": "Die Website kennzeichnet ihre Bots und führt für Partien gegen sie eine eigene Wertung. Spielen Sie gegen einen Menschen, wählen Sie Ihre Züge selbst. Eine Engine nimmt Ihrem Gegenüber die Gelegenheit, gegen Sie zu spielen."
+    },
+    "beKind": {
+      "h": "Seien Sie freundlich am Brett",
+      "paraA": "Reaktionen, Anmerkungen zu einem Zug und Nachrichten sind für die Partie und die Personen darin da. Sagen Sie, was Sie auch an einem echten Brett sagen würden.",
+      "paraB": "Wenn jemand das nicht tut, müssen Sie es nicht hinnehmen. Ignorieren Sie die Person auf ihrer Seite, dann kann sie Ihnen keine Nachricht mehr schicken und Ihnen keine Partie mehr anbieten. „Problem melden“ am Ende jeder Seite erreicht den Betreiber zusammen mit der Seite, auf der Sie waren."
+    },
+    "shut": {
+      "h": "Wenn ein Konto gesperrt wird",
+      "paraA": "Der Betreiber kann ein Konto sperren. Es funktioniert beim nächsten Besuch nicht mehr, und auch die Einladung, mit der es hereinkam, funktioniert nicht mehr. Seine beendeten Partien und seine Wertung bleiben, weil die anderen Spielenden diese Partien ebenfalls gespielt haben.",
+      "paraB": "Hat das Konto eine E-Mail-Adresse, schreibt der Betreiber an sie, um den Grund zu nennen. Für Fragen dazu schreiben Sie an {contact}."
+    },
+    "ending": {
+      "h": "Konto löschen",
+      "paraA": "Sie können Ihr Konto jederzeit löschen. Öffnen Sie dazu Ihr Profil und wählen Sie „Konto löschen“. Der Betreiber kann das Konto auf Ihre Bitte hin löschen oder es wie oben beschrieben sperren. Unter „Datenschutz“ steht, welche Daten bei einer Löschung erhalten bleiben.",
+      "paraB": "Beendete Partien bleiben für beide Seiten erhalten. Keine Seite kann sie löschen. Wird eines der Konten gelöscht, bleibt die Partie bei der anderen Person erhalten und die Verknüpfung mit dem gelöschten Konto wird entfernt."
+    },
+    "abandoned": {
+      "h": "Eine Partie, die jemand nicht weiterspielt",
+      "paraA": "Eine Partie wird nach den Regeln entschieden, mit denen sie eingerichtet wurde und die neben dem Brett gezeigt werden. Mit Uhr entscheidet die Uhr: Die Zeit zu überschreiten kostet, was diese Partie dafür vorsieht. Ohne Uhr wartet die Partie auf ihre Spielenden; jede spielende Person kann sie aufgeben, außer sie wurde so eingerichtet, dass niemand dies darf."
+    },
+    "beta": {
+      "h": "Kostenlos und noch im Aufbau",
+      "paraA": "{site} ist kostenlos und in der Beta. Es ändert sich in den meisten Wochen, ist manchmal nicht erreichbar, und wir versprechen keine bestimmten Betriebszeiten. Wenn etwas nicht stimmt, erfahren wir es über „Problem melden“."
+    },
+    "changes": {
+      "h": "Wenn sich das ändert",
+      "paraA": "Wenn sich die Bedingungen ändern, aktualisieren wir diese Seite und das Datum oben. Auch die neue Fassung schreiben wir in einfacher Sprache."
+    }
+  }
+}

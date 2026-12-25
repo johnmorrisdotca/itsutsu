@@ -1,0 +1,15 @@
+{
+  "cubemethod": {
+    "speedLabel": "Vitesse",
+    "speedSlow": "Lent",
+    "speedNormal": "Normal",
+    "speedFast": "Rapide",
+    "replayStep": "Rejouer l’étape",
+    "begins": "L’étape commence ici",
+    "turnsLabel": "Les mouvements de cette étape",
+    "watching": "Regardez les mouvements un à un. Mettez en pause pour regarder de plus près, reculez puis avancez pour en revoir un, ou faites glisser la barre pour sauter. Tournez le cube vous-même pour continuer à la main à partir de là.",
+    "lessonEnd": "Terminé : cette étape est finie, et le cube est comme il doit être. Revoyez un mouvement, rejouez-la depuis le début, ou tournez le cube vous-même.",
+    "hideTurns": "Masquer les mouvements",
+    "makeTurn": "Faire ce mouvement"
+  }
+}

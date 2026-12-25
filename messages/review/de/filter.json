@@ -1,0 +1,58 @@
+{
+  "filter.narrowedTo": {
+    "of": "73e00af147a0",
+    "back": "Filtered by",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "filter.player": {
+    "of": "f430319dd8f0",
+    "back": "Player",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "filter.result": {
+    "of": "cd8e22cf7439",
+    "back": "Result",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "filter.board": {
+    "of": "84d27c6cc4c3",
+    "where": "the Board section of every rules page"
+  },
+  "filter.rules": {
+    "of": "582936c918d2",
+    "where": "the Rules field in the record's filter bar"
+  },
+  "filter.sort": {
+    "of": "61192695b881",
+    "back": "Sort",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "filter.any": {
+    "of": "d0c50fd56cbc",
+    "back": "Any",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "filter.searchNames": {
+    "of": "aed1a6257d8c",
+    "back": "Search names",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

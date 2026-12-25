@@ -1,0 +1,498 @@
+{
+  "boardlook.themeKaya": {
+    "of": "7ef88ac5d5a3",
+    "back": "Kaya",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.themeShinkaya": {
+    "of": "6848f7a90fd7",
+    "back": "Shin-kaya",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.themeWashi": {
+    "of": "d13c9afab600",
+    "back": "Washi",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.themeSumi": {
+    "of": "74bf9744d848",
+    "back": "Sumi",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.themeMatcha": {
+    "of": "ba980d06796a",
+    "back": "Matcha",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.feltGreen": {
+    "of": "ccd3bc7eac6c",
+    "back": "Green",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.feltBlue": {
+    "of": "573a30914f3e",
+    "back": "Blue",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.feltRed": {
+    "of": "31c2afaf8ba8",
+    "back": "Red",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.feltBlack": {
+    "of": "363e04e91a4c",
+    "back": "Black",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.feltPicker": {
+    "of": "fe072525b0c7",
+    "back": "Board colour",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.feltOwnAria": {
+    "of": "e60136cda887",
+    "back": "Your board, {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.feltOwnTitle": {
+    "of": "5b10221cd718",
+    "back": "Your board ({name})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.stonesClassic": {
+    "of": "9531e0da6557",
+    "back": "Slate & shell",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.stonesJade": {
+    "of": "6db6d3f108eb",
+    "back": "Jade & bone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.stonesSakura": {
+    "of": "138cd5aa6bfd",
+    "back": "Plum & blossom",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.stonesIndigo": {
+    "of": "1001e70c1529",
+    "back": "Indigo & rice",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.stonesNeon": {
+    "of": "b81f2a78054d",
+    "back": "Neon",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.gridAuto": {
+    "of": "e4191c20be4c",
+    "back": "Traditional view",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.gridAutoHint": {
+    "of": "44d80f117632",
+    "back": "Every game is drawn as it is played: on intersections for Gomoku and Go, inside squares for tic-tac-toe and Reversi.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.gridLines": {
+    "of": "4e93cab9bd53",
+    "back": "{site} view",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.gridLinesHint": {
+    "of": "688c551a625c",
+    "back": "Every game on the crossings, as on a go board — the house style, tic-tac-toe included.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.gridCells": {
+    "of": "e8206e5c441d",
+    "back": "View with squares",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.gridCellsHint": {
+    "of": "e956e6238590",
+    "back": "All games are played inside squares, as in chess, even Gomoku.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.sizeBy": {
+    "of": "f3cbe60da654",
+    "back": "{width} by {height} board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.solidStep": {
+    "of": "f5098a21e695",
+    "back": "{name}, size {step} of 5",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.focusThis": {
+    "of": "4419f7b227ad",
+    "back": "this board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.focusDialog": {
+    "of": "4fb9354519bf",
+    "back": "{board}, on its own",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.focusOpen": {
+    "of": "8aa2fda0e1c3",
+    "back": "Open {board} on its own",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.focusCloseAria": {
+    "of": "e4284dbaac72",
+    "back": "Close, back to the page",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.focusCloseTitle": {
+    "of": "1653103971d7",
+    "back": "Close (Esc)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.focusClose": {
+    "of": "711e5f2e198d",
+    "back": "Close",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.scaleGroup": {
+    "of": "78d7bed9704e",
+    "back": "Board size",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.scaleHeading": {
+    "of": "fa5172d8e857",
+    "back": "Board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.scaleRegular": {
+    "of": "a7248eeb45eb",
+    "back": "Regular",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.scaleRegularWhole": {
+    "of": "00cad74608a6",
+    "back": "Board at its usual size on the page",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.scaleLarge": {
+    "of": "464e1d466885",
+    "back": "Large",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.scaleLargeWhole": {
+    "of": "6cd3720e456d",
+    "back": "Large board, halfway to full screen",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.scaleFull": {
+    "of": "dee312b0129c",
+    "back": "Full screen",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.scaleFullWhole": {
+    "of": "3b62987b5d4e",
+    "back": "Full screen board, as large as the window allows",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.bareEnter": {
+    "of": "80a7cae586c7",
+    "back": "Board only",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.bareEnterTitle": {
+    "of": "dc9f2c8fcbe0",
+    "back": "Show only the board and the moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.bareClose": {
+    "of": "711e5f2e198d",
+    "back": "Close",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.bareCloseTitle": {
+    "of": "d2fbb515c4ae",
+    "back": "Close, and bring back the rest of the page (Esc)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.bareLabel": {
+    "of": "80a7cae586c7",
+    "back": "Board only",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.twistAnti": {
+    "of": "4daf661720eb",
+    "back": "Turn quadrant {quadrant} anticlockwise",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.twistClock": {
+    "of": "08db6ad9a0dd",
+    "back": "Turn quadrant {quadrant} clockwise",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.guideCapture": {
+    "of": "c1a5bd76ba4e",
+    "back": "You must capture.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.guideMost": {
+    "of": "931b3081c727",
+    "back": "You must take the most pieces.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.guideOnly.one": {
+    "of": "ddb1ed3df1ba",
+    "back": "Only one move: {moves}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.guideOnly.other": {
+    "of": "cb1e85627c83",
+    "back": "Only {count} moves: {moves}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.guidePieces.one": {
+    "of": "176550416d40",
+    "back": "The piece that may move: {moves}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.guidePieces.other": {
+    "of": "0129db3b8bd2",
+    "back": "The pieces that may move: {moves}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.squareBlocked": {
+    "of": "255c9e9620fe",
+    "back": "blocked",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.squareHot": {
+    "of": "2807471282bb",
+    "back": "hotspot",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.squareWorm": {
+    "of": "6e2dc9613b55",
+    "back": "wormhole",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.squareForbidden": {
+    "of": "b147320eeb0d",
+    "back": "forbidden",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.squareEmpty": {
+    "of": "8cd51be961ac",
+    "back": "empty",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.squareKing": {
+    "of": "6cea1e05af16",
+    "back": "king ({colour})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.squareStone": {
+    "of": "c68386fd36b5",
+    "back": "stone ({colour})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.squareLine": {
+    "of": "a65bc6d80134",
+    "back": "{point}, {what}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.playedOn": {
+    "of": "d483d1f0ca24",
+    "back": "Game played on {site} · {day}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.storyTitle": {
+    "of": "0a80bd24a350",
+    "back": "{black} vs {white} · {game}, {board}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

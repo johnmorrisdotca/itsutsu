@@ -1,0 +1,530 @@
+{
+  "points.title": {
+    "of": "1e398918bc10",
+    "back": "IP, {site} Points",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.lead": {
+    "of": "c99ee8325800",
+    "back": "Won by results alone, in every game and every puzzle. XP is for taking part; IP is for winning.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.everyGame": {
+    "of": "f3eaa9b4004d",
+    "back": "every game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.vs.title": {
+    "of": "c87121703827",
+    "back": "XP and IP",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.vs.xpHead": {
+    "of": "9b453747b2d9",
+    "back": "XP, experience",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.vs.ipHead": {
+    "of": "1e398918bc10",
+    "back": "IP, {site} Points",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.vs.means": {
+    "of": "54fd2dfb6881",
+    "back": "What it means",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.vs.meansXp": {
+    "of": "a3e07d363122",
+    "back": "How long and how widely you have been part of the site",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.vs.meansIp": {
+    "of": "393f2597a10d",
+    "back": "How well you play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.vs.earned": {
+    "of": "241002fd457f",
+    "back": "Earned by",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.vs.earnedXp": {
+    "of": "9ccb921d7c2f",
+    "back": "Everything: games finished, new games tried, streaks, buddies, applause",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.vs.earnedIp": {
+    "of": "853f1d089661",
+    "back": "Results: wins, draws, close losses and solved puzzles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.vs.loss": {
+    "of": "1c83396b8ac0",
+    "back": "A loss",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.vs.lossXp": {
+    "of": "d986a0336c95",
+    "back": "Still earns: you took part",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.vs.lossIp": {
+    "of": "63fe89453f2e",
+    "back": "Earns nothing, unless the score was close",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.vs.shows": {
+    "of": "b5a546f13daa",
+    "back": "Shows",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.vs.showsXp": {
+    "of": "0dda81b89faf",
+    "back": "Your level and title, beside your name",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.vs.showsIp": {
+    "of": "cf1b38c84020",
+    "back": "Where you stand on every game's board, every family's, and this one",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.pays.title": {
+    "of": "4fcb98df4e8c",
+    "back": "What a game pays",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.pays.intro": {
+    "of": "750b3e094f1d",
+    "back": "Every game has a most it can pay, below, and none is more than {most}. A result earns a share of it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.pays.result": {
+    "of": "f1ed9999c72b",
+    "back": "Result",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.pays.winner": {
+    "of": "d36ef15d73e5",
+    "back": "Winner",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.pays.loser": {
+    "of": "d2f6918199e2",
+    "back": "Loser",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.pays.won": {
+    "of": "0ff99bfde77a",
+    "back": "Won on the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.pays.wonLoser": {
+    "of": "9b3733caf029",
+    "back": "up to {share}, more the closer the score",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.pays.resignedFrom": {
+    "of": "f428259d6b31",
+    "back": "The other side resigned, from move {move}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.pays.resignedBefore": {
+    "of": "daae0d929108",
+    "back": "The other side resigned before move {move}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.pays.time": {
+    "of": "64cb3e22f186",
+    "back": "Won on time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.pays.drawn": {
+    "of": "370f67756c9c",
+    "back": "Drawn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.pays.upset": {
+    "of": "b7c713b73c80",
+    "back": "Beating a stronger player pays up to {most} of the win, and beating a much weaker one as little as {least}, by the two ratings before the game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.pays.favoured": {
+    "of": "c98936fcd7a9",
+    "back": "A head start or a handicap in the winner's favour pays {share} of the win.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.pays.again": {
+    "of": "4b64fb52486a",
+    "back": "The same two players again the same day: the second game pays {second}, and every one after that {later}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.pays.rounded": {
+    "of": "503b082d810c",
+    "back": "Every result is rounded to the nearest {step}, and no result pays more than {most}, however big the upset.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.pays.oneScreen": {
+    "of": "fdc1494a6439",
+    "back": "A game on one screen, or on the practice board, pays nothing: nobody can say who played it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.max.title": {
+    "of": "0baa9a3269c7",
+    "back": "The most each game pays",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.max.game": {
+    "of": "01f23a67656c",
+    "back": "Game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.max.most": {
+    "of": "73108897fdb7",
+    "back": "Most, by board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.puzzle.title": {
+    "of": "ec1f12555ff5",
+    "back": "What a puzzle pays",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.puzzle.intro": {
+    "of": "d023533f0d11",
+    "back": "Every puzzle is priced on one scale: {least} for the smallest and easiest, up to {most} for the biggest and hardest. A bigger board or a harder level pays more, and the price is the same for every player. Meikyuu, Suido and Tsunagi have up to 256 levels in each size, from easiest to hardest, and the later a level comes the more it pays, up to {top}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "points.puzzle.hints": {
+    "of": "d1c6b8ad27f5",
+    "back": "Each Check or Hint takes some of the price off, in proportion to the points it cost the puzzle's own score.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.puzzle.words": {
+    "of": "b323d2c2ef3f",
+    "back": "A word puzzle, Kumimoji and Koushi pay half the price for finishing and half for how well it went. A word that ran out of guesses pays only for what it found.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.puzzle.best": {
+    "of": "cd37121cb116",
+    "back": "Your best solve of each puzzle counts once.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.puzzle.puzzle": {
+    "of": "1b5993951f17",
+    "back": "Puzzle",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.puzzle.pays": {
+    "of": "3bbc40a5967f",
+    "back": "Pays, smallest to biggest",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.puzzle.range": {
+    "of": "6f0fd88bf984",
+    "back": "{least} to {most}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.board.title": {
+    "of": "6b5bdb1a97c0",
+    "back": "IP leaderboard",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.board.shut": {
+    "of": "41566f4b4f49",
+    "back": "Who has won the most at {title} is the playing half of this site, and that needs an invite.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.board.haveInvite": {
+    "of": "47194038339a",
+    "back": "I have an invite →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.board.noInvite": {
+    "of": "3fbe2fb341c2",
+    "back": "Request an invitation",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.board.allTime": {
+    "of": "27ca0e0b4fe6",
+    "back": "All time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.board.thisMonth": {
+    "of": "f1a1956befbf",
+    "back": "This month",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.board.thisWeek": {
+    "of": "44efef4c82ad",
+    "back": "This week",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.board.explain": {
+    "of": "9d42d3f99c3c",
+    "back": "IP, {site} Points, is won by results alone: a win pays the most the game is worth, a draw half, and a close loss a little; beating a stronger player pays more. XP is for taking part.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.board.siteLink": {
+    "of": "99290d246443",
+    "back": "All games and the points they award →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.board.player": {
+    "of": "b80431a4642a",
+    "back": "Player",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.board.xpTitle": {
+    "of": "dc8b6ae3b914",
+    "back": "Experience 経験 — what this member has earned on {site}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.board.empty": {
+    "of": "ec97ec3efd4d",
+    "back": "Nobody on it yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.board.beFirst": {
+    "of": "fcf978cebe3b",
+    "back": "Be the first person →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.board.aMember": {
+    "of": "e5def50b672d",
+    "back": "A member",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.board.guest": {
+    "of": "3140df2289bd",
+    "back": "Guest",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.figure.several": {
+    "of": "4e7f4a17ae63",
+    "back": "Won across several games and puzzles: each game's own board leads to its games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.figure.games": {
+    "of": "e5dc25563723",
+    "back": "Games that earned these IP",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.player.none": {
+    "of": "ba4dd3f479c4",
+    "back": "No points yet. IP rewards results →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.player.allTime": {
+    "of": "50d9fd1e1bd0",
+    "back": "all time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.player.thisMonth": {
+    "of": "b9a8c256d59e",
+    "back": "this month",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "points.player.thisWeek": {
+    "of": "8d20b2169be4",
+    "back": "this week",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

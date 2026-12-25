@@ -1,0 +1,17 @@
+{
+  "wincover": {
+    "seeBoard": "盤を見る",
+    "solved": "解決",
+    "won": "勝ち",
+    "youWin": "勝ちです",
+    "wins": "{who}の勝ち",
+    "shareWin": "{who}で勝ちを分け合いました",
+    "draw": "引き分け",
+    "you": "自分",
+    "afterTime": "（所要{time}）",
+    "afterTimeMoves": "（所要{time}、{moves}）",
+    "againSamePlayers": "同じ顔ぶれでもう一局",
+    "playAgain": "もう一局",
+    "computer": "コンピュータ"
+  }
+}

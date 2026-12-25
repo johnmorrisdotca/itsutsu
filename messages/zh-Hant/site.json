@@ -1,0 +1,24 @@
+{
+  "site": {
+    "language": "語言"
+  },
+  "nav": {
+    "about": "關於",
+    "rules": "規則",
+    "record": "對局紀錄",
+    "players": "玩家",
+    "everyGame": "所有遊戲",
+    "play": "我的對局",
+    "newGame": "新遊戲",
+    "games": "遊戲",
+    "learn": "學習",
+    "admin": "管理",
+    "privacy": "隱私權",
+    "terms": "遊玩條款",
+    "xp": "經驗值"
+  },
+  "account": {
+    "signIn": "登入",
+    "signOut": "登出"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "filter": {
+    "narrowedTo": "篩選條件",
+    "player": "玩家",
+    "result": "結果",
+    "board": "棋盤",
+    "rules": "規則",
+    "sort": "排序",
+    "any": "不限",
+    "searchNames": "搜尋名稱"
+  }
+}

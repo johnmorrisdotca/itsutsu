@@ -1,0 +1,2052 @@
+{
+  "live.pausedLine": {
+    "of": "d664ddb1d1c4",
+    "back": "Nothing has happened here for a while, so this board has stopped checking for moves.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.pausedCheck": {
+    "of": "a6c1e125e975",
+    "back": "Check now",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.pausedNextIn": {
+    "of": "003f0d277b68",
+    "back": "Checks for a move in {seconds}s",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.pausedChecking": {
+    "of": "8a219289d082",
+    "back": "Checking for a move…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.unreadOne": {
+    "of": "1849209a0dd1",
+    "back": "Part of this address is not something this game offers, so it was left at the usual setting: {names}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.unreadMany": {
+    "of": "5b4edf53cb11",
+    "back": "Part of this address is not something this game offers, so they were left at the usual setting: {names}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.previewIs": {
+    "of": "33acf8d8a803",
+    "back": "A preview of the {game} board. Nothing here is a move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.previewMahjong": {
+    "of": "113cf8583c7c",
+    "back": "A deal of this layout, for a look. Yours is dealt when you start.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.previewHive": {
+    "of": "97ffc502cc97",
+    "back": "An example of a hive. Yours will have other letters.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.previewClue": {
+    "of": "203b542f1201",
+    "back": "An example of this clue. Yours will be another country.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.previewPuzzle": {
+    "of": "7cfd7e2ce9a9",
+    "back": "A preview of the {puzzle} grid. Nothing is written yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.previewCards": {
+    "of": "5b2a847f586d",
+    "back": "A deal of {game}, the stock turned once. Nothing is played yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.previewDealt": {
+    "of": "5718f962bc81",
+    "back": "This game scatters its board, so the one you play will be different.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.against": {
+    "of": "690a4095eb5a",
+    "back": "Against {who}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.againstHint": {
+    "of": "932c4a0d79b5",
+    "back": "{who} is who you are playing. Choose the game and the rules, and the game appears in their list as soon as you start. If they are a real person, it begins once they accept; if a computer, it begins at once.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "live.again": {
+    "of": "53524f422565",
+    "back": "Play {who} again",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.againHint": {
+    "of": "d8be36f19884",
+    "back": "The same board, the same rules and the same clock as last time against {who}, with the colours swapped — you take {colour}. Everything below is already filled in, so this is a confirmation; change anything you would rather play differently.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.againChanged": {
+    "of": "20907a2299fc",
+    "back": "You have changed something, so this starts a new game against the same player rather than a repeat of the last one. The colours are drawn the ordinary way: you open.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.againElsewhere": {
+    "of": "3b0f612957cf",
+    "back": "You have chosen {chosen}, so this is a new game with these rules — not a rematch of your last game against {them}, and the colours are not swapped.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.againNobody": {
+    "of": "b3dc8bcfd49e",
+    "back": "You have chosen not to play {them} again, so this is a new game with these rules — not a rematch of your last game against {them}, and the colours are not swapped.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.fork": {
+    "of": "fa930d434913",
+    "back": "Play on from move {move}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.forkHint": {
+    "of": "79551789bdef",
+    "back": "A second game from the position after move {move}, against {who}. The game it comes from is left as it is. The board, the game and the opening come with the position and cannot change; the clock and whether it counts are this game's own.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.forkAlone": {
+    "of": "ef0ffd63f782",
+    "back": "Nobody held the other seat in the game this comes from, so this is a board at one screen: start it and hand the other seat out from there.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.headStartFor": {
+    "of": "040d4e4a2a64",
+    "back": "Head start for",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.headStartHint": {
+    "of": "6da2bb9eb623",
+    "back": "You can give the weaker side extra opening turns or use the game's own traditional head start where available. These games are unrated. Choose None for ordinary play.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.headStartNone": {
+    "of": "484d55613910",
+    "back": "None",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.freeTurns": {
+    "of": "f323a8cc8870",
+    "back": "Free turns",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.freeTurnsHint": {
+    "of": "3621bc4615d5",
+    "back": "{colour} plays this many turns at the very start before the other side answers. Each one is shown on the record as the other side's pass.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.handicapFor": {
+    "of": "0a060a696c09",
+    "back": "Harder rules for",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.handicapHint": {
+    "of": "f69ac9be920a",
+    "back": "One colour plays under extra restrictions and the other plays the plain game — how the elder sites let a stronger player give a weaker one a start. Leave it at none for an even game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.handicapOpen": {
+    "of": "cd390ecd930c",
+    "back": "{colour} plays under every restriction switched on below; the other colour plays the game as it comes. Switch on only what you mean — each one makes {lower}'s game harder.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.noHandicap": {
+    "of": "9511835a6e81",
+    "back": "No head start, no handicap — an even game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.notAtThisGame": {
+    "of": "41583835ecbd",
+    "back": "{who} does not play {game}, so this would post a seat for anyone instead. Change the game back, or pick somebody else.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.opponentFixed": {
+    "of": "828930a69ec4",
+    "back": "Asked for from their page. Change it here if you meant somebody else.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.startOver": {
+    "of": "0577600294f0",
+    "back": "Set a game up from scratch instead",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.startLeads": {
+    "of": "38d8b0a1b9e9",
+    "back": "Their seat is at exactly this game. Press, and you are sitting opposite them on the board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.beginHere": {
+    "of": "37427664b5d4",
+    "back": "Nothing is written until you press Start. The next thing you see is the board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.board": {
+    "of": "3bf4c0b12c93",
+    "back": "Go to game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.continueToSeat": {
+    "of": "295919f7d4ec",
+    "back": "Continue to sit down with {who}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.youPlay": {
+    "of": "4ce1b23872c1",
+    "back": "You play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.black": {
+    "of": "4a72d291b277",
+    "back": "Black, and move first",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.white": {
+    "of": "b76941f9ec85",
+    "back": "White, and move second",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.lot": {
+    "of": "75ca4f921437",
+    "back": "Random",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.gamesLabel": {
+    "of": "e552aaac11b5",
+    "back": "Games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.gamesOne": {
+    "of": "043473cc7b92",
+    "back": "One",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.gamesMany": {
+    "of": "916a8c2fdebf",
+    "back": "{count}, colours alternating",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.gamesSaid": {
+    "of": "d8a7c4ce1773",
+    "back": "A match of {count} games: you take each colour in turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sectionOpponent": {
+    "of": "4ea064c4d27d",
+    "back": "Opponent",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sectionRules": {
+    "of": "1123245d1bed",
+    "back": "Rules",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sectionHandicap": {
+    "of": "d3b3988ecaae",
+    "back": "Handicap",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.foldChange": {
+    "of": "6b01fce4dbea",
+    "back": "Change",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.foldDone": {
+    "of": "c0b3fbff51cc",
+    "back": "Done",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.foldAmong": {
+    "of": "135c978d4d57",
+    "back": "{count} to choose from",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.postedWhere": {
+    "of": "594e47958538",
+    "back": "It waits on the Games page until somebody takes it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.elsewhere": {
+    "of": "a8a8e96fc716",
+    "back": "Somebody not listed here? Find them on the {link} and press Play: they arrive here already chosen as your opponent.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.elsewhereLink": {
+    "of": "f8271ef6dd77",
+    "back": "Players page",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.settled": {
+    "of": "370f8c950eb9",
+    "back": "Agreed before this game was written. Nothing here can change them now.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.handicapMeans": {
+    "of": "1eba0d4c4b10",
+    "back": "The side giving the handicap plays with these additional restrictions. The other side plays by the ordinary rules.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.headStartMeans": {
+    "of": "d6971befc358",
+    "back": "The colour given a head start plays its free turns before the other side answers, with any traditional head start on the board from the first move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.signInToPlay": {
+    "of": "b9b13fc388b3",
+    "back": "Sign in to start a game against somebody.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.askNeedsAccount": {
+    "of": "51a77ca0ae1e",
+    "back": "Naming a member or a bot offers them a game, which needs an account — an invite code on its own does not make one. A seat for anyone, and two at one screen, work as you are.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.doorstepTitle": {
+    "of": "c1e032f6be9a",
+    "back": "Ready to start",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.doorstepNote": {
+    "of": "b2df00fd57d8",
+    "back": "This is what will be played. Nothing has been written yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sit": {
+    "of": "eec66fd5a3ed",
+    "back": "Sit down with {who}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.change": {
+    "of": "af33ed7b4cae",
+    "back": "Change settings",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.drawnFrom": {
+    "of": "f418239d8c53",
+    "back": "a bot drawn at random from {names} when you press Start",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.made": {
+    "of": "63308ac278df",
+    "back": "You have already begun this game. The button below opens its board rather than making a second one.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.another": {
+    "of": "79c1743caea1",
+    "back": "Start another like this one",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.refused": {
+    "of": "bc69ce6656ac",
+    "back": "That game could not be started.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.rematchOf": {
+    "of": "9c47479b6866",
+    "back": "A rematch of your last game against {them}, with the colours swapped.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.rematchChanged": {
+    "of": "183e5472de5b",
+    "back": "A new game against {them}, not a rematch: the rules differ from your last game, so the colours are not swapped.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.notRematch": {
+    "of": "13c449b70073",
+    "back": "A new game, not a rematch of your last game against {them}: you chose somebody else to play, so the colours are not swapped.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.seatGone": {
+    "of": "aa49ecbafb75",
+    "back": "Somebody else took that seat first. Press Start again for a game of your own instead.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.goneTaken": {
+    "of": "acf5d082874a",
+    "back": "Somebody else took that seat first, so this would be a new game of your own instead.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.goneFinished": {
+    "of": "feead7f8b2a5",
+    "back": "That game has finished, so there is no seat at it to take.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.goneMissing": {
+    "of": "364775868ef4",
+    "back": "That seat is no longer on the noticeboard, so this would be a new game of your own instead.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.goneOtherGame": {
+    "of": "ab832d6b4322",
+    "back": "That seat is at a different game from this one, so it is not the seat this page is about.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.goneOtherRules": {
+    "of": "a2e7ab9fdc02",
+    "back": "That seat's game is set up differently from the one chosen here, so this would be a new game of your own instead.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.matchTitle": {
+    "of": "7595b4b87e46",
+    "back": "Match",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.matchLead": {
+    "of": "c145567b505f",
+    "back": "One of {size} games between the same two players, the colours alternating.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.matchGame": {
+    "of": "e4fef7d17ded",
+    "back": "Game {index}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.matchYou": {
+    "of": "408363596344",
+    "back": "you play {colour}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.matchHere": {
+    "of": "9814365656c9",
+    "back": "this game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.matchOffered": {
+    "of": "151547da485e",
+    "back": "waiting for an answer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.matchPlaying": {
+    "of": "dc9591e56d50",
+    "back": "in play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.matchBlack": {
+    "of": "68b477da34b8",
+    "back": "Black won",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.matchWhite": {
+    "of": "f8eba41003ad",
+    "back": "White won",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.matchDrawn": {
+    "of": "acbeab5f911b",
+    "back": "drawn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.matchDeclined": {
+    "of": "f098218a3032",
+    "back": "declined",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.matchWithdrawn": {
+    "of": "0462a8aa7036",
+    "back": "withdrawn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.offerToMeTitle": {
+    "of": "f1f858128ecc",
+    "back": "This game is an offer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.offerToMeLead": {
+    "of": "1b89b4af59fb",
+    "back": "{who} has asked you for this game. The board and the rules below are what you would be playing — no move can be made by either of you until you accept. Declining ends it with no result, no rating and nothing on either record, and {who} can always ask again.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.offerFromMeTitle": {
+    "of": "1e3a33a4143a",
+    "back": "Your offer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.offerFromMeLead": {
+    "of": "50a9d74b42b7",
+    "back": "Waiting on {who}. No clock is running and neither of you can move until they accept. Withdrawing costs nobody anything — you can offer it again.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.thinking": {
+    "of": "30ac0fcfd31d",
+    "back": "Thinking…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.submit": {
+    "of": "62f069a62604",
+    "back": "Submit this move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.submitToNext": {
+    "of": "4046ce0582a1",
+    "back": "Submit, then the next game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.submitToSame": {
+    "of": "ab487a019aa8",
+    "back": "Submit, then the next {game}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.submitToMyGames": {
+    "of": "b9ebe866fab9",
+    "back": "Submit, then my games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.startMoveOver": {
+    "of": "63c8a3e91494",
+    "back": "Start this move over",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.placedAt": {
+    "of": "1cb352ccb95d",
+    "back": "Placed at {point}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.nudge": {
+    "of": "4c62fd383b6b",
+    "back": "Move it a point",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.nudgeUp": {
+    "of": "ebe3c6a0d152",
+    "back": "Up one point",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.nudgeDown": {
+    "of": "f37c859bf9be",
+    "back": "Down one point",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.nudgeLeft": {
+    "of": "ada96a18cb89",
+    "back": "Left one point",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.nudgeRight": {
+    "of": "c8c6e10a7ada",
+    "back": "Right one point",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.goHelpTitle": {
+    "of": "8d0364d56e89",
+    "back": "Go help",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.stones.one": {
+    "of": "fbe94ad96a9f",
+    "back": "{count} stone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}颗棋子"
+  },
+  "live.stones.other": {
+    "of": "fbe94ad96a9f",
+    "back": "{count} stones",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.goPassed": {
+    "of": "4fc2893d3192",
+    "back": "{them} passed. If you also pass, the game ends and counting begins. Pass when there is nothing worth playing. A stone played inside your own territory does not increase your score.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.goAtariMine": {
+    "of": "90155fa006ff",
+    "back": "Your group at {at} ({stones}) has one liberty left, at {liberty}. Give it room or it is taken.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.goAtariTheirs": {
+    "of": "6822ef8404bb",
+    "back": "{them}'s group at {at} ({stones}) has one liberty left: play {liberty} to take it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.goFillsOwnEye": {
+    "of": "052caa43ac26",
+    "back": "{placed} fills one of your own eyes — the empty points a group lives by. A group with two eyes can never be taken; with one, it can. Start over unless you mean it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.goSelfAtari": {
+    "of": "8b596bcdb7a9",
+    "back": "After {placed}, your group has one liberty left, and the other side takes it with the next stone. Start over unless you mean it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.goHowToWin": {
+    "of": "eac69d80750c",
+    "back": "In Go, the aim is to surround more territory. A group is taken off when all its liberties are filled. A group with two separate true eyes cannot be taken. When neither side has anything worth playing, they may pass consecutively to end the game. Add up each side's stones and surrounded empty intersections. White gets an extra 6.5 points for playing second.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.noteOpen": {
+    "of": "a493d173057c",
+    "back": "Add a note ✎",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.noteLabel": {
+    "of": "e10f854a1765",
+    "back": "A note with this move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.notePlaceholder": {
+    "of": "e02097547381",
+    "back": "Say something with the move (optional)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.noteClose": {
+    "of": "89f6feaf5958",
+    "back": "No note",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.start": {
+    "of": "d2bb025a2e51",
+    "back": "Start",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.startAlone": {
+    "of": "927345e62891",
+    "back": "Start alone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.startFriend": {
+    "of": "d13a6d28d18b",
+    "back": "Start with a friend",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.startResume": {
+    "of": "7c9691192f1b",
+    "back": "Continue",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.starting": {
+    "of": "f571e6cfb2be",
+    "back": "Starting…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.kept.one": {
+    "of": "2c242a460c01",
+    "back": "You have one in progress",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "你有一局正在进行"
+  },
+  "live.kept.other": {
+    "of": "451400d14f71",
+    "back": "You have {count} in progress",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.keptContinue": {
+    "of": "29e326c4ede4",
+    "back": "Continue your {run}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.keptNote": {
+    "of": "d35aa4925447",
+    "back": "Start, below, begins what is chosen on this screen. The one you have stays where it is.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.keptMyGames": {
+    "of": "6f46e6f6b53c",
+    "back": "All of them are in My games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.yourPieces": {
+    "of": "c1c399f692f8",
+    "back": "Your pieces",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.ownStones": {
+    "of": "c006be36a634",
+    "back": "The game's own stones",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.pieceColourLabel": {
+    "of": "37849f1220cf",
+    "back": "The colour of your pieces",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.seatColourFirst": {
+    "of": "eb9b28f93cf5",
+    "back": "choose a colour for your {colour} stones before your first move, or keep them as they are.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.seatColourChosen": {
+    "of": "6b196fe89518",
+    "back": "{name} for {colour}. Change it now or any time.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.seatColourLine": {
+    "of": "522520e79666",
+    "back": "Your pieces · {colour}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.seatColourLineNamed": {
+    "of": "0a2b0a887a0f",
+    "back": "Your pieces · {colour}, {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.seatColourUsual": {
+    "of": "a330e2b96943",
+    "back": "{colour} stones, as usual",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.seatColourPlaying": {
+    "of": "215c4e9905c0",
+    "back": "Your colour, playing {colour}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.seatColourFailed": {
+    "of": "69ded52150f6",
+    "back": "That colour could not be kept. Try again.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.inviteTitle": {
+    "of": "ee50f5516fdd",
+    "back": "Invite links",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.inviteBody": {
+    "of": "d568cd77c9eb",
+    "back": "Send a player their own link. Whoever opens it plays that colour, so it is only shown while the seat is still waiting for somebody — once they have sat down it is their credential, not an invitation.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.inviteMessage": {
+    "of": "ba06318606cd",
+    "back": "Your seat in our gomoku game ({colour}): {url}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.youMark": {
+    "of": "a0c7716669b5",
+    "back": "You",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.qrAlt": {
+    "of": "5909e550c595",
+    "back": "QR code for the {name} seat",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.seatLink": {
+    "of": "f25ee84a9af0",
+    "back": "{name} seat link",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.copied": {
+    "of": "8f6f8d979c98",
+    "back": "Copied",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.copyLink": {
+    "of": "8e86f9b1d54f",
+    "back": "Copy link",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.textIt": {
+    "of": "75632657d4f5",
+    "back": "Text it",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sharedTitle": {
+    "of": "7255246171d8",
+    "back": "Play on two devices",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.postSeatNote": {
+    "of": "ea0f031d9734",
+    "back": "Posting a seat: start the game and the other seat goes on the games page for whoever answers first. To change the game or the board first, use Set up, under the board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sharedHere": {
+    "of": "b42232bc876c",
+    "back": "The board here is a local game and stays in this browser. A shared game gets its own address and a QR code for each player, so you can take turns from two devices.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.startShared": {
+    "of": "0dee4fd33889",
+    "back": "Start a shared game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.startSharedFailed": {
+    "of": "02e5e722db0c",
+    "back": "Could not start a shared game. Try again.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.giveTimeHint": {
+    "of": "63784833d7b7",
+    "back": "Add time to the other side's clock for this move. Nobody has to win on the clock.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.giveTime": {
+    "of": "9cf412a8cb40",
+    "back": "Give more time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.timeBudgets": {
+    "of": "0b585056ab63",
+    "back": "Time left for the whole game · {black} {blackTime} · {white} {whiteTime}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.forfeitLine": {
+    "of": "2ef4bbf24b93",
+    "back": "{colour}: {note}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.timeCouldNotBeGiven": {
+    "of": "0ad042c6e553",
+    "back": "Time could not be given.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.couldNotClaim": {
+    "of": "ca23a5dffe2a",
+    "back": "That could not be claimed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.winsResign": {
+    "of": "fcc1da4497fb",
+    "back": "{colour} wins by resignation.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.winsOver": {
+    "of": "174024165c79",
+    "back": "{colour} wins. The game is over.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.winsDiscs": {
+    "of": "7566c4fa812d",
+    "back": "{colour} wins on discs, {black} to {white}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.winsCamp": {
+    "of": "f6a0a76cf55c",
+    "back": "{colour} wins: the far camp is full.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.winsConnection": {
+    "of": "504b7ef8a6ee",
+    "back": "{colour} wins: their two sides are joined.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.winsBlocked": {
+    "of": "c7955d03708a",
+    "back": "{colour} won: the other side has no move left.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.winsIn": {
+    "of": "25b7566ddd9b",
+    "back": "{colour} wins in {moves}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.finished": {
+    "of": "25ad0ca5314d",
+    "back": "Finished {when}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.offerToMeBold": {
+    "of": "adafa227dc95",
+    "back": "{who} has offered you this game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.offerToMeRest": {
+    "of": "46e73a8611c2",
+    "back": "Look at the board, then accept or decline. Declining costs you nothing — no result, no rating, and nothing on your record.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.offerFromMeBold": {
+    "of": "23c60b7e14d4",
+    "back": "Offered to {who}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.offerFromMeRest": {
+    "of": "6b3534b96ed4",
+    "back": "Nothing starts until they accept, and no clock is running. You can withdraw it at any time.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.awaitingBold": {
+    "of": "4d7b16a2a0c3",
+    "back": "Waiting for an opponent",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.awaitingRest": {
+    "of": "ba3bbded6bbb",
+    "back": "Your seat link is below — send it to somebody, or leave it on the board and you will be told when it is taken. You may play your first move now if you would rather.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.watching": {
+    "of": "62124eaf0877",
+    "back": "You are watching. {colour} to play.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.winsReduced": {
+    "of": "9001fb3d90dc",
+    "back": "{colour} wins: the other side is down to two men.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.winsReached": {
+    "of": "651b64723fca",
+    "back": "{colour} wins: a man reached the far row.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.winsJoined": {
+    "of": "8ac1e6d116c3",
+    "back": "{colour} wins: all their men are joined.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.yourMove": {
+    "of": "78443d9e3242",
+    "back": "Your move — you are {colour}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.waitingFor": {
+    "of": "5753ccfa1223",
+    "back": "Waiting for {colour}…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.mayNotPlay": {
+    "of": "cc1f2236ec03",
+    "back": "{colour} may not play the points marked ✕.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.ownView": {
+    "of": "cc735a091dca",
+    "back": "Your own view of this board. The other player's board does not move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.mute": {
+    "of": "f61107c00e16",
+    "back": "Mute this opponent's messages in this game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.playingAgainst": {
+    "of": "37d3f34f0a17",
+    "back": "You are playing {colour} against {name}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.playingAgainstFrom": {
+    "of": "d9bc55daa8fb",
+    "back": "You are playing {colour} against {name} from {country}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.awayUntil": {
+    "of": "fd4b60ed878f",
+    "back": "Away until {when}; their deadline is paused.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.moveCouldNotBePlayed": {
+    "of": "61d234df3b5b",
+    "back": "That move could not be played.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.reactSend": {
+    "of": "b8648f20fcb2",
+    "back": "Send {label}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.reactPlaceholder": {
+    "of": "1187f067b58e",
+    "back": "Say something with it…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.reactMessage": {
+    "of": "421064d42c17",
+    "back": "Message to send with an emoji",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.reactYou": {
+    "of": "a0c7716669b5",
+    "back": "You",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.reactMove": {
+    "of": "aa99f679e0dc",
+    "back": "move {move}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.reactLog": {
+    "of": "25008e78a5a2",
+    "back": "{colour}, move {move}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.nothingPlayed": {
+    "of": "d8c5fd8d07bb",
+    "back": "Nothing played yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.moves": {
+    "of": "f9c532238557",
+    "back": "Moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.puzzleForOne": {
+    "of": "1047c625837d",
+    "back": "a puzzle for one",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.confirmMoves": {
+    "of": "2e0d46cc935f",
+    "back": "Confirm each move before it is sent",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.moreRules": {
+    "of": "e70efbc157f0",
+    "back": "More rules",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.gameLabel": {
+    "of": "847c5f681ce9",
+    "back": "Game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.boardLabel": {
+    "of": "ad43f27ab0f2",
+    "back": "Board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.familiesLabel": {
+    "of": "342fea918c5e",
+    "back": "Families of games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.openingLabel": {
+    "of": "036d65598b3c",
+    "back": "Opening",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.ratingsLabel": {
+    "of": "227de0396034",
+    "back": "Ratings",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.clockPerMove": {
+    "of": "fc2d3e4fa5c5",
+    "back": "Time is per move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.clockWholeGame": {
+    "of": "280050f65bcc",
+    "back": "Time is for the whole game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.ratedAffects": {
+    "of": "1f80f255f280",
+    "back": "Game will affect ratings",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.ratedNot": {
+    "of": "de46905e8ee1",
+    "back": "Game will NOT affect ratings",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.statementNote": {
+    "of": "0d0b42000d84",
+    "back": "The first stone is down, so these are the rules the game is played under.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.allowed": {
+    "of": "ce7ef28b670a",
+    "back": "Allowed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.notAllowed": {
+    "of": "4a044484f863",
+    "back": "Not allowed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.countsTowards": {
+    "of": "2798cc159ea2",
+    "back": "Counts towards ratings",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.friendlyUnaffected": {
+    "of": "a4023eb2bb32",
+    "back": "Friendly — ratings unaffected",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sourceLine": {
+    "of": "172ab4654be7",
+    "back": "{description} From {from}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.newGame": {
+    "of": "2ba8dfe93682",
+    "back": "New game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.setUpLead": {
+    "of": "8f1fd8c4b6d8",
+    "back": "Everything the game will be played under, settled here before it exists. Nothing is started until you say so.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.setUp": {
+    "of": "6658e716e418",
+    "back": "Set up",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.howToPlay": {
+    "of": "082b252db9b1",
+    "back": "How to play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.allGames": {
+    "of": "8cc5bc07be95",
+    "back": "All games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sameOpponent": {
+    "of": "4aaed3bc3384",
+    "back": "the same opponent",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sitAsBound": {
+    "of": "c956a3360da1",
+    "back": "Those four words are yours now. They will let you play as yourself on any device — nobody has to sign out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sitAsIntro": {
+    "of": "a22c88329e63",
+    "back": "Not you signed in? Sit in here as yourself with four words — and if you have none yet, the four you pick become yours.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sitAsOpen": {
+    "of": "7b6589e88a2f",
+    "back": "Sit in with your four words",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sitAsHelp": {
+    "of": "da88fb7ea03b",
+    "back": "Find your name, then tap your four words — nothing to type. The seat becomes yours on this device, and if your account has no words yet these become them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sitAsNobody": {
+    "of": "b57fd6d4fe64",
+    "back": "Nobody here has an account that can take a seat this way yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sitAsPickOther": {
+    "of": "f75d111839c4",
+    "back": "{who} — tap to pick somebody else",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sitAsEmpty": {
+    "of": "2f8267a89ad5",
+    "back": "Empty",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sitAsTakeBack": {
+    "of": "a1cb94c31586",
+    "back": "Tap to take this word back out",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sitAsPrefix": {
+    "of": "4b17512cca3e",
+    "back": "Tap one letter to start choosing the {ordinal} word.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sitAsStarting": {
+    "of": "108a824ef472",
+    "back": "Starting with \"{prefix}\"",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sitAsNothing": {
+    "of": "253cacbc62fd",
+    "back": "Nothing starts that way. Start the word over.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sitAsBack": {
+    "of": "87f7dc8dc1c6",
+    "back": "Back a letter",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sitAsSubmit": {
+    "of": "30d4711445a2",
+    "back": "Sit down",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sitAsCancel": {
+    "of": "2cd0f3be8738",
+    "back": "Cancel",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.sitAsFailed": {
+    "of": "bd777c878b49",
+    "back": "Could not take that seat.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.wordFirst": {
+    "of": "a944aae49213",
+    "back": "the first",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.wordSecond": {
+    "of": "8ef6b96cd751",
+    "back": "the second",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.wordThird": {
+    "of": "0f99b28a4501",
+    "back": "the third",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.wordFourth": {
+    "of": "911930c0b794",
+    "back": "the fourth",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.wordNext": {
+    "of": "a898d7c3d78c",
+    "back": "the next",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.problemUnreachable": {
+    "of": "9aea9d9f4a34",
+    "back": "Whoever that link named cannot be reached for a game. Pick somebody below.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.problemNoGame": {
+    "of": "859e03624fad",
+    "back": "There is no such game to play again.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.problemStillPlaying": {
+    "of": "392f631d0001",
+    "back": "That game is still being played, so there is nothing to play again yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.problemNotYours": {
+    "of": "595ad46e1001",
+    "back": "You did not play that game, so there is no rematch of it to offer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.problemOpponentGone": {
+    "of": "c119bc7b319a",
+    "back": "Whoever you played that game against cannot be reached for another.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.problemStillAgainst": {
+    "of": "76a50d7a07b6",
+    "back": "Whoever that link named cannot be reached for a game, so this is still against {name}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.problemNoPosition": {
+    "of": "d3f737589906",
+    "back": "There is no such game to play on from.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.problemFewMoves": {
+    "of": "a7f2f30ab1ba",
+    "back": "That game has fewer moves than the position asked for.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.measured": {
+    "of": "dc17f514ad4a",
+    "back": "Measured here: level with {them} at this game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.measuredBeats": {
+    "of": "147a4c59549b",
+    "back": "Measured here: {winner} beats {loser} at this game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.openSeatLine": {
+    "of": "0627093c1a54",
+    "back": "The {colour} seat is posted on the games page for anyone to take.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.startedAt": {
+    "of": "076e3ab69914",
+    "back": "Started {when}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.finishedAt": {
+    "of": "25ad0ca5314d",
+    "back": "finished {when}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.them": {
+    "of": "10518f8f0abf",
+    "back": "them",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.swapNote": {
+    "of": "408363596344",
+    "back": "you take {colour}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.randomName": {
+    "of": "ad6eaa2f17b1",
+    "back": "A random bot",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.randomAgainst": {
+    "of": "8d180fbd3200",
+    "back": "Against a random bot",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "live.randomMeans": {
+    "of": "ebf00c2d9c5e",
+    "back": "One of the programs above, drawn once, when you press Start.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

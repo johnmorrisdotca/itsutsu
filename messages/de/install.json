@@ -1,0 +1,10 @@
+{
+  "install": {
+    "title": "Zum Startbildschirm hinzufügen",
+    "lead": "Es öffnet sich wie eine App: im Vollbild, ohne Browserleiste, und Sie bleiben angemeldet.",
+    "ios": "Tippen Sie auf „Teilen“ (bei neueren iPhones im •••-Menü) und dann auf „Zum Home-Bildschirm“.",
+    "android": "Öffnen Sie das ⋮-Menü des Browsers und wählen Sie „App installieren“ oder „Zum Startbildschirm hinzufügen“.",
+    "button": "App installieren",
+    "dismiss": "Nicht jetzt"
+  }
+}

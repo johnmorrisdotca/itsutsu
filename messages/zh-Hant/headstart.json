@@ -1,0 +1,15 @@
+{
+  "headstart": {
+    "stonesDescription": "開局前先在星位擺上棋子。之後由另一種顏色先走，貼目為半點。",
+    "cornersDescription": "開局前，這種顏色的棋子先放在角落，任何東西都無法翻動它們。",
+    "menDescription": "開局前先從較強玩家的底排拿掉棋子。讓一個兵是棋社早期常見的讓子方式。",
+    "fromGo": "圍棋",
+    "fromOthello": "Othello",
+    "fromDraughts": "西洋跳棋",
+    "stones": "{quantity, plural, other {{count} 顆讓子}}",
+    "corners": "{quantity, plural, other {{count} 個角落}}",
+    "men": "{quantity, plural, other {讓對方少 {count} 個兵}}",
+    "freeTurn": "{quantity, plural, other {讓先 {count} 回合}}",
+    "described": "{colour}的先機：{parts}"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "headstart.stonesDescription": {
+    "of": "28f84959a0bb",
+    "back": "Stones set on the star points before the first move. The other colour then moves first, and komi is half a point.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.cornersDescription": {
+    "of": "34d8629feec3",
+    "back": "Discs of this colour on the corners before the first move, which nothing can ever turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.menDescription": {
+    "of": "2cf60b261fb5",
+    "back": "Men taken off the other side's back row before the first move: odds of a man, as the clubs gave them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.fromGo": {
+    "of": "6cc8519b9158",
+    "back": "Go",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.fromOthello": {
+    "of": "f5958436e3f7",
+    "back": "Othello",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.fromDraughts": {
+    "of": "7cb1fff7188c",
+    "back": "Draughts",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.stones.one": {
+    "of": "30afff27ad02",
+    "back": "1 handicap stone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.stones.other": {
+    "of": "2b08bb16498a",
+    "back": "{count} handicap stones",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.corners.one": {
+    "of": "bedc2b46699b",
+    "back": "1 corner",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.corners.other": {
+    "of": "abfcb685e5fb",
+    "back": "{count} corners",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.men.one": {
+    "of": "42c9c6108fee",
+    "back": "a man off the other side",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.men.other": {
+    "of": "1577777b8248",
+    "back": "{count} men off the other side",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.freeTurn.one": {
+    "of": "1de40056c1de",
+    "back": "1 free turn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.freeTurn.other": {
+    "of": "ddc1cd46f130",
+    "back": "{count} free turns",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.described": {
+    "of": "7022867cd2e0",
+    "back": "{colour} head start: {parts}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

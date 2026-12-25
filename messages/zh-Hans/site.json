@@ -1,0 +1,24 @@
+{
+  "site": {
+    "language": "语言"
+  },
+  "nav": {
+    "about": "关于",
+    "rules": "规则",
+    "record": "对局历史",
+    "players": "玩家",
+    "everyGame": "所有游戏",
+    "play": "我的对局",
+    "newGame": "新对局",
+    "games": "游戏",
+    "learn": "学习",
+    "admin": "管理",
+    "privacy": "隐私",
+    "terms": "条款",
+    "xp": "XP"
+  },
+  "account": {
+    "signIn": "登录",
+    "signOut": "退出登录"
+  }
+}

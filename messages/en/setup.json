@@ -1,0 +1,19 @@
+{
+  "setup": {
+    "opening": "Opening",
+    "ratings": "Ratings",
+    "rated": "Rated",
+    "ratedMeans": "The result moves both players' ratings.",
+    "friendly": "Friendly",
+    "friendlyMeans": "Played for its own sake. No rating moves.",
+    "opponent": "Opponent",
+    "anyoneMeans": "Whoever comes along first takes the other seat.",
+    "askedFor": "Asked for",
+    "hereNow": "Online now",
+    "playersYouKnow": "Players you know",
+    "theComputer": "Bots",
+    "showAll": "Show all {count}",
+    "showFewer": "Show fewer",
+    "alsoUnder": "also under {family}"
+  }
+}

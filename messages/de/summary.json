@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "opening": "Eröffnung {opening}",
+    "resignAllowed": "Aufgeben erlaubt",
+    "noResign": "Kein Aufgeben",
+    "handicap": "Handicap für {colour}",
+    "handicapWith": "Handicap für {colour}: {parts}",
+    "secondStone": "zweiter Stein {where}",
+    "screen": "Beide Plätze gehören Ihnen: zwei Personen an einem Bildschirm, die sich an diesem Gerät abwechseln.",
+    "openingDecidesPosted": "Die Eröffnung {opening} entscheidet, wer welche Farbe spielt, sobald die ersten Steine liegen. Der andere Platz wird für alle ausgeschrieben, die antworten.",
+    "openingDecidesAgainst": "Gegen {against}. Die Eröffnung {opening} entscheidet, wer welche Farbe spielt, sobald die ersten Steine liegen.",
+    "lotPosted": "Wer Schwarz spielt, wird beim Anlegen der Partie ausgelost.",
+    "lotAgainst": "Gegen {against}. Wer Schwarz spielt, wird ausgelost, wenn Sie auf „Start“ tippen.",
+    "settledPosted": "Der Platz wird für alle ausgeschrieben, die antworten; die Farben werden beim Anlegen der Partie festgelegt.",
+    "settledAgainst": "Gegen {against}. Die Farben werden beim Anlegen der Partie festgelegt.",
+    "seatedPosted": "Sie sind {mine} und {order}. Der Platz für {theirs} wird unter „Meine Partien“ für alle ausgeschrieben, die antworten.",
+    "seatedAgainst": "Gegen {against} (spielt {theirs}); Sie sind {mine} und {order}.",
+    "moveFirst": "ziehen zuerst",
+    "moveSecond": "ziehen als Zweites",
+    "offerNote": "Dies ist ein Angebot: {them} kann es annehmen oder ablehnen, und Ablehnen kostet niemanden etwas.",
+    "gameOn": "{name} auf {board}.",
+    "gameOnBlocked": "{name} auf {board}, mit gesperrten Sternpunkten.",
+    "againstPlayer": "Gegen {player}",
+    "againstHandOver": "Gegen wen auch immer Sie den Platz übergeben",
+    "computerNamed": "{name} (ein Bot)",
+    "postForAnyone": "Platz für alle ausschreiben"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "home": {
+    "hero": "Brettspiele, Rätsel und Kartenspiele in Ihrem Tempo.",
+    "catalogue": "{count} von Fünf in einer Reihe bis Reversi, Go, Solitär und Mahjong, Rätsel für eine Person und Partyspiele an einem Handy. Spielen Sie über den Tisch hinweg oder rund um die Welt, lernen Sie die Muster, die gewinnen, und behalten Sie jede Partie, die Sie beenden.",
+    "numbers": "{site} befindet sich in einer frühen Version, nur auf Einladung – bisher {players}, {games} zwischen Menschen und {here}.",
+    "hereNow": "{count} gerade hier",
+    "numbersAsk": "Eine Einladung anfragen oder beim Testen helfen",
+    "askInvite": "Eine Einladung anfragen",
+    "learnGames": "Die Spiele kennenlernen",
+    "fiveTitle": "Fünf in einer Reihe",
+    "fiveBody": "Gomoku, Renju, Connect6 und die Familie der Spiele, die aus einer Reihe von Steinen entstand, neben Reversi, Dame und Go: {count} Brettspiele, jedes mit seinen Regeln einen Klick entfernt.",
+    "phonesTitle": "Zwei Handys, ein Brett",
+    "phonesBody": "Starten Sie eine Partie, geben Sie den anderen Platz als QR-Code weiter und ziehen Sie abwechselnd, wo auch immer Sie sind. Kein Konto, keine App.",
+    "keptTitle": "Ihre Partien bleiben gespeichert",
+    "keptBody": "Eine beendete Partie wird mit ihren Steinen der Reihe nach abgelegt und für immer aufbewahrt: Hier geht kein Zugverlauf nach ein paar Jahren verloren. Spielen Sie sie nach, senden Sie Freunden genau den Zug, den Sie meinen, und sehen Sie, wie sich die Wertung einer Person bewegt.",
+    "forkTitle": "Ab jeder Stellung neu spielen",
+    "forkBody": "Eine knappe Partie verdient einen zweiten Versuch. Starten Sie von jedem Zug jeder Partie eine weitere Partie genau ab dieser Stellung, gegen denselben Gegner, und spielen Sie beide.",
+    "opponentsTitle": "Immer jemand zum Spielen",
+    "opponentsBody": "Fünf abgestufte Bots, der sanfteste zuerst, spielen jedes Spiel hier, und zwei Spezialisten spielen nur Reversi oder nur Fünf in einer Reihe. Partien gegen sie werden gewertet, und ihre Bilanzen werden wie die aller anderen geführt.",
+    "ladderTitle": "Eine Rangliste für jedes Spiel",
+    "ladderBody": "Jedes Spiel hat seine eigene Wertung und seine eigene Rangliste, und Partien gegen Bots werden getrennt gezählt, sodass das Schlagen eines Bots nie verändert, wo Sie unter Menschen stehen.",
+    "paceTitle": "Ihr Tempo",
+    "paceBody": "Spielen Sie ohne Uhr und ziehen Sie, wann Sie können, auch gern nur einen Zug am Tag, oder stellen Sie eine Blitz-, Schnell- oder klassische Uhr ein. Halten Sie ein Dutzend Partien gleichzeitig am Laufen, wie es die alten rundenbasierten Seiten taten; die, die auf Sie warten, kommen zuerst.",
+    "learnTitle": "Die Muster lernen",
+    "learn": "{quantity, plural, =1 {Ein Strategieleitfaden zu den Drohungen, Eröffnungen und Endspielen, die diese Spiele entscheiden. Er nennt die Spiele, für die er gilt.} other {{count} Strategieleitfäden zu den Drohungen, Eröffnungen und Endspielen, die diese Spiele entscheiden, jeweils mit den Spielen, für die sie gelten.}}",
+    "families": {
+      "title": "{count} Spielfamilien",
+      "lead": "Fünf in einer Reihe ist, wo alles begann; die anderen Familien sind die Spiele, die daneben aufwuchsen, von Reversi und Dame bis Go und Hex. Öffnen Sie eine, um ihre Spiele, deren Regeln und ein Bild jedes Bretts zu sehen."
+    },
+    "storyTitle": "Wie alles begann",
+    "story": {
+      "one": "Jahrelang spielten der Gründer dieser Seite und seine Eltern über zwei Haushalte hinweg auf den großen rundenbasierten Seiten des frühen Webs, ItsYourTurn und GoldToken – Othello mit seinem Vater und Fünf in einer Reihe, Pente und Othello mit seiner Mutter –, manchmal stundenlang jeden Tag, Dutzende Partien gleichzeitig offen, und mit gekauften Mitgliedschaften, um die tägliche Obergrenze für Züge aufzuheben, weil zwanzig nie bis zum Mittagessen reichen würden. Diese Seiten verstanden, dass eine Partie zwischen Menschen, die einander lieben, nicht schnell sein muss; sie muss aufbewahrt werden. {site} ist eine Fortsetzung davon und eine Hommage daran.",
+      "two": "Die Familie ist halb japanisch, und die Spiele kamen mit dem Erbe. Fünf in einer Reihe wird seit der Heian-Zeit, vor tausend Jahren, auf Go-Brettern in Japan gespielt, und der Name dieser Seite ist einfach das japanische Wort für die Zahl – {kanji}, fünf Steine.",
+      "read": "Die ganze Geschichte lesen →"
+    },
+    "door": "{site} {kanji} ist nur auf Einladung. Wenn Sie einen Code haben, {enter}. Wenn nicht, {ask}.",
+    "doorEnter": "kommen Sie herein",
+    "doorAsk": "fragen Sie nach einem",
+    "beta": {
+      "title": "In der Beta, kostenlos und auf der Suche nach Testenden",
+      "lead": "{site} ist eine Beta: Die Spiele sind echt, und jede beendete Partie wird aufbewahrt, aber Seiten ändern sich noch von Woche zu Woche, und manches wird kaputtgehen. Die Nutzung ist kostenlos – nichts zu bezahlen, nichts zu kaufen –, und solange die Seite klein ist, geht es nur auf Einladung.",
+      "nobody": "Wir danken allen, die beim Testen helfen. Ihre Spielernamen stehen auf der Dankesseite: {link}.",
+      "some": "{quantity, plural, =1 {Eine Person hilft bereits beim Testen von {site}. Vielen Dank für die Hilfe. Den Spielernamen finden Sie hier: {link}.} other {{count} Personen helfen bereits beim Testen von {site}. Vielen Dank an alle. Ihre Spielernamen finden Sie hier: {link}.}}",
+      "thanksLink": "unsere Dankesseite"
+    },
+    "ask": {
+      "lead": "Wir suchen Beta-Testende, und dafür müssen Sie keines dieser Spiele gut spielen können. So helfen Sie am meisten:",
+      "play": "Spielen Sie ein paar Partien, gegen eine Person oder einen der Bots, auf einem Handy ebenso wie auf einem Computer.",
+      "report": "Sagen Sie uns, wo eine Regel falsch aussah, eine Seite verwirrend war oder ein Zug nicht dorthin ging, wo Sie ihn hingesetzt haben.",
+      "say": "Sagen Sie, welche Spiele Sie hier als Nächstes sehen möchten und welche Sie auf den älteren Seiten gespielt haben.",
+      "member": "Sie sind schon dabei und testen damit bereits. Schreiben Sie an {mail}, was Ihnen auffällt, und geben Sie den anderen Platz einer Partie an eine befreundete Person weiter: Zwei Personen an einem Brett sind der beste Test, den es gibt.",
+      "stranger": "Um beizutreten, fragen Sie eine Einladung an und sagen Sie einen Satz über sich. Wenn Sie testen möchten, sagen Sie es in derselben Nachricht. Spielende von {sites} sind besonders willkommen. Sie können auch an {mail} schreiben."
+    },
+    "start": {
+      "newTitle": "Neu bei diesen Spielen",
+      "returningTitle": "Schon einmal gespielt",
+      "browse": "Spiele durchstöbern",
+      "browseLine": "{label} — jedes Spiel mit seinen Regeln, einem Bild seines Bretts und seiner Herkunft.",
+      "guide": "Einen Leitfaden lesen",
+      "guideLine": "{label} — die Muster, die gewinnen, und die Fehler, die alle einmal machen.",
+      "story": "Die Geschichte lesen",
+      "storyLine": "{label} — warum die Seite existiert und wie sie zählt.",
+      "begin": "Eine Partie starten",
+      "beginLine": "{label} — Spiel, Brett und Gegner wählen: eine Person oder ein Bot.",
+      "roots": "Woher die Spiele kommen",
+      "rootsLine": "{label} — tausend Jahre Fünf in einer Reihe, Othello und die berühmten Eröffnungen.",
+      "bots": "Die Bots kennenlernen",
+      "botsLine": "{label} — fünf abgestufte Bots und zwei Spezialisten, und wie sie gemessen wurden.",
+      "beginLineInvite": "{label} — Spiel, Brett und Gegner wählen: eine Person oder ein Bot, sobald Sie eine Einladung haben.",
+      "older": "Jahrelang auf {first} oder {second} gespielt? Schreiben Sie an {mail} und nennen Sie die Website und Ihren dortigen Spielernamen. Wir können Ihre Bilanz Partie für Partie übernehmen und neben Ihrer Bilanz von hier anzeigen."
+    }
+  }
+}

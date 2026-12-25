@@ -1,0 +1,226 @@
+{
+  "puzzle": {
+    "clock": {
+      "timeUp": "Le temps est écoulé.",
+      "tenSeconds": "Dix secondes restantes.",
+      "minutesLeft": "{quantity, plural, one {Il reste une minute.} other {Temps restant : {count} min.}}",
+      "countdown": "Compte à rebours : {clock}"
+    },
+    "outcome": {
+      "won": "Gagné",
+      "found": "Trouvé",
+      "solved": "Résolu",
+      "outOfTime": "Temps écoulé",
+      "outOfSwaps": "Plus d’échanges",
+      "outOfGuesses": "Plus d’essais",
+      "givenUp": "Abandonné"
+    },
+    "sizeLabel": {
+      "draw": "Tirage",
+      "freeCells": "Cellules libres",
+      "suits": "Couleurs",
+      "layout": "Disposition",
+      "length": "Longueur",
+      "hand": "Main",
+      "lattice": "Réseau",
+      "size": "Taille"
+    },
+    "level": {
+      "number": "Niveau {number}",
+      "portal": "Niveau portail {number}",
+      "big": "Niveau à grosses pièces {number}",
+      "next": "Niveau {next} →",
+      "nextSkipping": "Niveau {next}, le premier que vous n’avez pas terminé →"
+    },
+    "key": {
+      "inWordTwice": "deux fois dans le mot",
+      "inWordTimes": "{count} fois dans le mot",
+      "inRow": "{count} dans la rangée"
+    },
+    "help": {
+      "headStart": "Avance",
+      "cheated": "La triche a tracé une ligne",
+      "explosionsSoft": "explosions atténuées",
+      "explosionsOff": "explosions désactivées",
+      "guided": "les étapes de la résolution ont été montrées",
+      "helped": "Avec de l’aide : {help}"
+    },
+    "count": {
+      "hint": "{quantity, plural, one {{count} indice} other {{count} indices}}",
+      "jump": "{quantity, plural, one {{count} saut} other {{count} sauts}}",
+      "letter": "{quantity, plural, one {{count} lettre} other {{count} lettres}}",
+      "kana": "{quantity, plural, one {{count} kana} other {{count} kana}}",
+      "tile": "{quantity, plural, one {{count} tuile} other {{count} tuiles}}",
+      "word": "{quantity, plural, one {{count} mot} other {{count} mots}}",
+      "point": "{quantity, plural, one {{count} point} other {{count} points}}",
+      "puzzle": "{quantity, plural, one {{count} casse-tête} other {{count} casse-tête}}",
+      "check": "{quantity, plural, one {{count} vérification} other {{count} vérifications}}"
+    },
+    "mode": {
+      "sakasa": {
+        "blurb": "Remplissez les {rows} rangées sans entrer le mot caché. Gardez les lettres vertes à leur place, réutilisez les lettres orange et évitez les lettres noires dès qu’elles s’affichent.",
+        "ruleLetter": "Sakasa 逆さ (à l’envers), un choix à tous les niveaux et notre version d’Antiwordle, retourne le casse-tête : un mot est caché comme toujours, mais le but est de ne jamais le taper. Remplissez chaque rangée sans lui et vous avez gagné; tapez-le et la partie est terminée. Chaque lettre que vous découvrez doit être réutilisée, un vert à sa place et un orange n’importe où, une lettre noire ne peut plus jamais être tapée, et aucun mot ne peut l’être deux fois, de sorte que chaque rangée se resserre autour du seul mot que vous évitez. Plus difficile, c’est plus long : facile demande autant de rangées qu’un Gomoji difficile ordinaire, difficile le plateau entier. Il n’y a pas d’avance, et en kana pas de mot noir offert. Chaque rangée franchie rapporte {row}, et les franchir toutes rapporte {through} de plus. Il y a un Sakasa du jour à chaque longueur, le même mot pour tout le monde.",
+        "ruleKana": "Sakasa 逆さ (à l’envers), un choix à tous les niveaux et notre version d’Antiwordle, retourne le casse-tête : un mot est caché comme toujours, mais le but est de ne jamais le taper. Remplissez chaque rangée sans lui et vous avez gagné; tapez-le et la partie est terminée. Chaque kana que vous découvrez doit être réutilisé, un vert à sa place et un orange n’importe où, un kana noir ne peut plus jamais être tapé, et aucun mot ne peut l’être deux fois, de sorte que chaque rangée se resserre autour du seul mot que vous évitez. Plus difficile, c’est plus long : facile demande autant de rangées qu’un Gomoji difficile ordinaire, difficile le plateau entier. Il n’y a pas d’avance, et en kana pas de mot noir offert. Chaque rangée franchie rapporte {row}, et les franchir toutes rapporte {through} de plus. Il y a un Sakasa du jour à chaque longueur, le même mot pour tout le monde."
+      },
+      "nige": {
+        "blurb": "Aucun mot n’est choisi au départ. À chaque essai, les couleurs laissent le plus de mots possibles. Vous gagnez quand votre essai est le seul mot qui reste. Nombre d’essais : {rows}.",
+        "ruleLetter": "Nige 逃げ (la fuite), un choix à tous les niveaux et notre version d’Absurdle, ne cache aucun mot : chaque essai reçoit les couleurs qui laissent le plus de mots encore possibles, sans jamais revenir sur une couleur déjà montrée, et le mot n’est trouvé que lorsque votre essai est l’unique mot restant. Il donne toutes les rangées du plateau à chaque niveau, la difficulté venant de la liste de mots du niveau; il n’y a pas d’avance, et en kana pas de mot noir offert. La ligne sous le plateau indique parmi combien de mots il doit encore se cacher, et quand les rangées sont épuisées, elle en nomme un. Il y a aussi un Nige du jour à chaque longueur, le même pour tout le monde, les lettres et les couleurs étant les mêmes que d’habitude.",
+        "ruleKana": "Nige 逃げ (la fuite), un choix à tous les niveaux et notre version d’Absurdle, ne cache aucun mot : chaque essai reçoit les couleurs qui laissent le plus de mots encore possibles, sans jamais revenir sur une couleur déjà montrée, et le mot n’est trouvé que lorsque votre essai est l’unique mot restant. Il donne toutes les rangées du plateau à chaque niveau, la difficulté venant de la liste de mots du niveau; il n’y a pas d’avance, et en kana pas de mot noir offert. La ligne sous le plateau indique parmi combien de mots il doit encore se cacher, et quand les rangées sont épuisées, elle en nomme un. Il y a aussi un Nige du jour à chaque longueur, le même pour tout le monde, les kana et les couleurs étant les mêmes que d’habitude."
+      },
+      "futago": {
+        "ruleLetter": "Futago 双子 (jumeaux), un choix à tous les niveaux, cache deux mots à la fois, côte à côte sur un même plateau : chaque essai va aux deux mots jusqu’à ce qu’un mot soit trouvé, chaque touche est divisée pour montrer les couleurs des deux plateaux, et il y a un essai de plus que pour un seul mot. Il y a aussi deux mots du jour à chaque longueur.",
+        "ruleKana": "Futago 双子 (jumeaux), un choix à tous les niveaux, cache deux mots en kana à la fois, côte à côte sur un même plateau, le mot noir offert étant noir pour les deux : chaque essai va aux deux mots jusqu’à ce qu’un mot soit trouvé, chaque touche de kana est divisée pour montrer les couleurs des deux plateaux, et il y a un essai de plus que pour un seul mot. Il y a aussi deux mots du jour à chaque longueur."
+      },
+      "yotsugo": {
+        "ruleLetter": "Yotsugo 四つ子 (quadruplés), un choix à tous les niveaux, cache quatre mots à la fois, dans les quatre quarts de deux plateaux : chaque essai va à chaque quart jusqu’à ce que son mot soit trouvé, chaque touche est divisée en quatre coins pour montrer la couleur de chaque quart, et il y a trois essais de plus que pour un seul mot — neuf en difficile à chaque longueur.",
+        "ruleKana": "Yotsugo 四つ子 (quadruplés), un choix à tous les niveaux, cache quatre mots en kana à la fois, dans les quatre quarts de deux plateaux, le mot noir offert étant noir pour les quatre : chaque essai va à chaque quart jusqu’à ce que son mot soit trouvé, chaque touche de kana est divisée en quatre coins pour montrer la couleur de chaque quart, et il y a trois essais de plus que pour un seul mot."
+      }
+    },
+    "size": {
+      "short": "Court",
+      "medium": "Moyen",
+      "long": "Long",
+      "small": "Petit",
+      "large": "Grand",
+      "huge": "Énorme",
+      "colossal": "Colossal",
+      "cube": "Cube",
+      "sphere": "Sphère",
+      "octahedron": "Octaèdre",
+      "icosahedron": "Icosaèdre",
+      "tetrahedron": "Tétraèdre",
+      "prism": "Prisme triangulaire",
+      "trapezohedron": "Trapézoèdre",
+      "dodecahedron": "Dodécaèdre",
+      "rhombicDodecahedron": "Dodécaèdre rhombique",
+      "bipyramid": "Bipyramide",
+      "icositetrahedron": "Icositétraèdre",
+      "triacontahedron": "Triacontaèdre",
+      "box": "Boîte",
+      "cross": "Croix",
+      "ring": "Anneau",
+      "torus": "Tore",
+      "star": "Étoile",
+      "heart": "Cœur",
+      "solid": "{step} ({solid})",
+      "colossalTall": "Haut colossal {width}×{height}",
+      "tall": "Haut {width}×{height}",
+      "inWords": "format {size}",
+      "inWordsSolid": "format {size}",
+      "across": "{count} de large"
+    },
+    "rules": {
+      "sizes": "Tailles",
+      "boardsYouMake": "Créer un plateau",
+      "proofSuido": "Chaque niveau et chaque plateau ont exactement une solution. Les niveaux ont été créés une seule fois, et le paquet dont ils proviennent les prouve de nouveau tous chaque fois qu’il est construit; un plateau que vous créez est vérifié de la même façon avant que vous le voyiez. Il n’y a donc jamais de plateau avec deux solutions ou aucune.",
+      "proofTobiishi": "Chaque niveau a au moins une solution : chacun a été créé en remontant depuis son but, un saut à la fois, et le paquet dont ils proviennent rejoue cette solution sur chaque niveau chaque fois qu’il est construit. Il n’y a donc jamais de niveau sans issue. Un niveau peut en avoir plus d’une, et n’importe laquelle le résout.",
+      "proofMeikyuu": "Chaque labyrinthe a exactement un chemin : les passages sont creusés de façon qu’il y ait un seul chemin entre deux endroits, et le paquet dont ils proviennent le prouve de nouveau pour chaque niveau chaque fois qu’il est construit. Il n’y a donc jamais de labyrinthe avec deux chemins, ou aucun.",
+      "proofLevels": "Chaque niveau a exactement une solution. Le solveur du site l’a prouvé quand les niveaux ont été créés, et le prouve de nouveau chaque fois que le site est construit, de sorte qu’il n’y a jamais de plateau avec deux solutions ou aucune.",
+      "proofDeal": "Chaque donne peut être gagnée : le navigateur qui la distribue l’a déjà jouée jusqu’à la dernière carte, et n’en distribue aucune qu’il n’a pas jouée.",
+      "proofWinnable": "Le navigateur vérifie chaque donne annoncée comme gagnable en la jouant jusqu’à la dernière carte. Si vous choisissez une donne quelconque, le jeu garde le mélange tel quel, même si la donne est impossible à gagner.",
+      "proofCube": "Chaque mélange peut être résolu : il est fait en tournant un cube résolu, de sorte que tourner en sens inverse le résout toujours, et toute autre façon d’obtenir une seule couleur sur chaque face compte aussi.",
+      "proofLayout": "Chaque donne peut être dégagée : le navigateur qui la distribue établit d’abord un ordre pour retirer les paires, et cet ordre la dégage. Tout autre ordre qui la dégage compte aussi.",
+      "proofTiles": "Chaque sac peut être terminé : le navigateur qui le distribue dispose d’abord ses tuiles en une seule grille de mots croisés, et toute autre grille de mots croisés faite des mêmes tuiles compte aussi.",
+      "proofKuniate": "Le pays vient du numéro du casse-tête, de sorte qu’une même adresse demande toujours le même pays, et celui du jour est le même pour tout le monde.",
+      "proofGrid": "Chaque casse-tête a exactement une solution. Le navigateur qui le crée le vérifie avant que vous le voyiez, de sorte qu’il n’y a jamais de grille avec deux solutions ou aucune.",
+      "levelsLine": "Niveaux : {list}.",
+      "madeLevelsLine": "Un plateau que vous créez, à un niveau : {list}.",
+      "aloneGame": "Une partie se joue en solo, dans votre propre navigateur : la donne est mélangée et chaque coup est vérifié là, et rien n’est envoyé nulle part avant que la dernière carte ait rejoint les fondations.",
+      "aloneSolve": "Résolvez le casse-tête en solo dans votre navigateur, en une seule séance. Aucune donnée n’est envoyée avant la fin.",
+      "paidCube": "Un cube résolu est vérifié par le site, mouvement par mouvement depuis le mélange, et un membre reçoit des XP pour cela, une fois par mélange.",
+      "paidCards": "Une partie gagnée est vérifiée par le site, coup par coup depuis la donne, et un membre reçoit des XP pour cela, une fois par donne.",
+      "paidGrid": "Un casse-tête terminé est vérifié par le site selon toutes les règles ci-dessus, et un membre reçoit des XP pour une grille exacte, une fois par grille.",
+      "keptSuido": "Pour les membres, un niveau ou un plateau en cours reste dans Mes parties, avec ses pièces et son chrono tels quels. Les niveaux résolus sont enregistrés dans votre compte ou dans ce navigateur si vous jouez sans compte.",
+      "keptLevels": "Pour les membres, un niveau en cours reste dans Mes parties, avec ses lignes et son chrono tels quels. Les niveaux résolus sont enregistrés dans votre compte ou dans ce navigateur si vous jouez sans compte.",
+      "keptPuzzle": "Un casse-tête laissé à moitié fait est conservé pour un membre et attend dans Mes parties, tel qu’il a été laissé, minuterie comprise. Sans compte, rien n’est conservé : la même adresse ramène le même casse-tête, et sa minuterie repart à zéro.",
+      "notRated": "Rien n’est coté, personne n’est battu et aucun classement ne compte une résolution. Un casse-tête est un jeu du catalogue et non une partie entre deux joueurs.",
+      "tilesInHand": "{count} tuiles en main",
+      "layoutSize": "{name} ({count} tuiles)",
+      "proofHachinosu": "Chaque ruche peut être terminée avec des mots courants : le navigateur qui la crée les compte d’abord, et fixe l’objectif d’après ce qu’ils valent."
+    },
+    "solve": {
+      "timeTaken": "durée",
+      "pause": "Pause",
+      "resume": "Reprendre",
+      "paused": "En pause",
+      "pausedWords": "Le chrono est en pause et la grille est masquée jusqu’à votre retour.",
+      "timeLeft": "temps restant avec le chrono {clock}",
+      "hint": "Indice",
+      "hintUsed": "Indice · utilisés : {count}",
+      "hintNoRace": "Pas d’indices dans une course",
+      "hintChosenAtSetUp": "Les indices se choisissent à la préparation du casse-tête",
+      "show": "Montrer",
+      "showSpent": "Vous n’avez plus de vérifications. Il en faut une pour afficher la solution.",
+      "showWords": "Marquer les cases erronées",
+      "check": "Vérifier",
+      "checkLeft": "Vérifier · restantes : {count}",
+      "noChecks": "Plus de vérifications",
+      "queued": "Vous êtes hors ligne; ceci est conservé sur cet appareil et remis à votre retour en ligne.",
+      "couldNotRecord": "Le site n’a pas pu enregistrer cette résolution.",
+      "couldNotReach": "Le site n’a pas pu être joint pour enregistrer cette résolution.",
+      "couldNotKeep": "Le site n’a pas pu le conserver."
+    },
+    "way": {
+      "gamePage": "Page du jeu {name}",
+      "family": "Famille"
+    },
+    "done": {
+      "inMoves": "{quantity, plural, one {, en {count} coup} other {, en {count} coups}}",
+      "givenUpTail": " après {time}{moves}.",
+      "wonTail": " en {time}{moves}.",
+      "outOfTimeTail": " : la minuterie {clock} est passée de {time} à zéro avant la résolution.",
+      "solvedTail": " en {time}{moves}{onClock}.",
+      "onClock": ", sur la minuterie {clock}",
+      "resultGivenUp": "Abandonné après {time}{moves}",
+      "resultWon": "Gagné en {time}{moves}",
+      "resultSolved": "Résolu en {time}",
+      "joinToBePaid": "Inscrivez-vous pour gagner des points d’expérience à votre prochaine résolution.",
+      "paid": "+{points} XP, pour {awards}.",
+      "alreadyPaid": "Déjà récompensé pour ce casse-tête, ou la limite du jour est atteinte — la résolution compte tout de même.",
+      "recording": "Enregistrement de votre résolution…",
+      "unsolvedGuest": "Il se termine sans être résolu. Celui d’un membre est conservé, et rapporte un peu pour avoir été joué jusqu’au bout.",
+      "unsolvedPaid": "Il se termine sans être résolu : +{points} XP pour l’avoir joué jusqu’au bout.",
+      "unsolved": "Il se termine sans être résolu.",
+      "unsolvedKeeping": "Il se termine sans être résolu. Conservation en cours…",
+      "keptBefore": "Conservé dans",
+      "keptLink": "Mes parties",
+      "keptAfter": "tel qu’il était, avec vos casse-tête terminés.",
+      "helpedCounts": "{says}. Il compte comme résolu, mais ne rapporte aucun point et ne figure pas au tableau des plus rapides.",
+      "helpedNoBlock": "{says}. Il compte comme résolu, mais ne rapporte aucun point et ne figure pas au tableau des plus rapides, et il n’ouvre pas le bloc suivant : résolvez-le avec ses explosions activées pour cela.",
+      "handedIn": "Résolution envoyée. Consultez votre progression dans la course ci-dessus.",
+      "dealAgain": "Redistribuer →",
+      "another": "Encore {name} →",
+      "changeDraw": "Changer le tirage ou les passages",
+      "changeLanguage": "Changer la langue ou le niveau",
+      "changeClue": "Changer l’indice ou le niveau",
+      "changeSize": "Changer la taille ou le niveau",
+      "seeHowFar": "Voir jusqu’où il est allé",
+      "seeGame": "Voir cette partie",
+      "replay": "Rejouer cette résolution"
+    },
+    "award": {
+      "puzzleSolved": "la résolution",
+      "puzzleEnded": "l’avoir joué jusqu’au bout",
+      "firstOfVariant": "votre première partie de ce casse-tête",
+      "firstOfFamily": "votre tout premier casse-tête",
+      "everyVariantPlayed": "tous les jeux du site joués",
+      "everyFamilyPlayed": "toutes les familles rencontrées",
+      "raceWon": "avoir gagné la course"
+    },
+    "press": {
+      "undo": "Annuler",
+      "restart": "Recommencer",
+      "cheat": "Tricher",
+      "fit": "Ajuster",
+      "playAgain": "Rejouer",
+      "solved": "Résolu.",
+      "solvedBest": "Résolu, meilleur temps {time}."
+    },
+    "replay": {
+      "back": "Un coup en arrière",
+      "move": "Coup",
+      "on": "Un coup en avant",
+      "deal": "La donne"
+    }
+  }
+}

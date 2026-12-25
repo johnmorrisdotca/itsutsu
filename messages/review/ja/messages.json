@@ -1,0 +1,146 @@
+{
+  "messages.title": {
+    "of": "417294942007",
+    "back": "Letters",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "messages.with": {
+    "of": "e0b34d196d44",
+    "back": "Exchange with {who}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "messages.placeholder": {
+    "of": "36a8c495e9c3",
+    "back": "Write a message…",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "messages.send": {
+    "of": "a6c1ceaf4bee",
+    "back": "Send",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "messages.failed": {
+    "of": "f82a474cbc7b",
+    "back": "It could not be sent. Please try again in a little while.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "messages.empty": {
+    "of": "ff63ca104142",
+    "back": "Nothing has been written yet. Let's say hello. It will reach their inbox.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "messages.ignored": {
+    "of": "9b6347e2eddc",
+    "back": "Because this person is on my ignore list, what they write is not shown here, and I cannot write to them until I remove them from it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "messages.you": {
+    "of": "a83b8bc2853a",
+    "back": "Me",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "messages.childClosed": {
+    "of": "aa96bede715f",
+    "back": "This player is under 13, so only people on their own buddy list can write to them. If they add you as a buddy, you will be able to write here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "messages.nobody": {
+    "of": "1e119d53a76b",
+    "back": "There is no one by that name here to write to.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "messages.refuseNoSuchMember": {
+    "of": "c1706d751c92",
+    "back": "There is no one by that name to write to.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "messages.refuseNotAPerson": {
+    "of": "19de56246f89",
+    "back": "Only people can be written to. Computers do not read.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "messages.refuseToYourself": {
+    "of": "db79e34e14a9",
+    "back": "That is yourself.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "messages.refuseNotTaking": {
+    "of": "1001d1aa4db1",
+    "back": "This person is not accepting messages from you.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "messages.refuseYouIgnore": {
+    "of": "0727f421181c",
+    "back": "You have put this person on your ignore list. Remove them from it to write.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "messages.refuseChild": {
+    "of": "61ad0ab7c73d",
+    "back": "This player is under 13, so only people on their own buddy list can write to them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "messages.refuseEmpty": {
+    "of": "299d25536250",
+    "back": "Please write something first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "messages.refuseTooLong": {
+    "of": "8f887d5c3449",
+    "back": "It is too long to be a message.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

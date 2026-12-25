@@ -1,0 +1,15 @@
+{
+  "headstart": {
+    "stonesDescription": "Des pierres posées sur les points étoiles avant le premier coup. L’autre couleur joue ensuite en premier, et le komi est d’un demi-point.",
+    "cornersDescription": "Des disques de cette couleur occupent les coins dès le départ. Ils ne peuvent jamais être retournés.",
+    "menDescription": "Des pions retirés de la rangée du fond de l’autre camp avant le premier coup : l’avantage d’un pion, comme les clubs le donnaient.",
+    "fromGo": "Go",
+    "fromOthello": "Othello",
+    "fromDraughts": "Dames",
+    "stones": "{quantity, plural, one {1 pierre de handicap} other {{count} pierres de handicap}}",
+    "corners": "{quantity, plural, one {1 coin} other {{count} coins}}",
+    "men": "{quantity, plural, one {un pion retiré à l’autre camp} other {{count} pions retirés à l’autre camp}}",
+    "freeTurn": "{quantity, plural, one {1 tour d’avance} other {Tours d’avance : {count}}}",
+    "described": "Avance pour {colour} : {parts}"
+  }
+}

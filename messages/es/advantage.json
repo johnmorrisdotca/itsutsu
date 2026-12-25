@@ -1,0 +1,20 @@
+{
+  "advantage": {
+    "discsNote": "Este recuento no predice el resultado. En los juegos en los que se voltean fichas, la ventaja cambia de lado con frecuencia, incluso al final de la partida. Una partida que parece decidida en la jugada treinta rara vez lo está.",
+    "discsFewerNote": "Este recuento no predice el resultado. Aquí conviene tener el número más bajo, porque el objetivo es terminar con menos fichas que su rival.",
+    "homeNote": "El recuento de las piezas que llegaron al campamento contrario indica cuánto avanzó cada bando, sin predecir quién llegará primero. Una fila de piezas rezagadas puede avanzar más rápido que un grupo que ya está disperso.",
+    "homeFewerNote": "Un recuento de las piezas que han llegado al campamento contrario.",
+    "scoreNote": "La puntuación por área en la posición actual incluye el komi de las blancas. Se cuentan las piedras y las zonas vacías que solo tocan piedras de un color. El cálculo no distingue los grupos muertos y sigue contando las piedras hasta que se capturan. Al principio, la mayor parte del tablero todavía no pertenece a ningún bando.",
+    "scoreFewerNote": "La puntuación por área en la posición actual, con el komi de las blancas incluido.",
+    "materialNote": "Se cuentan las piezas que quedan en el tablero, incluidas las damas. Aquí el material pesa mucho, pero el recuento incluye incluso las piezas que estarán obligadas a capturar y no anticipa la próxima jugada.",
+    "materialFewerNote": "Un simple recuento de las piezas que quedan en el tablero, damas incluidas.",
+    "unreadable": "Este análisis no sirve para este juego",
+    "unreadableTurning": "Cada vez que se coloca una piedra, gira una cuarta parte del tablero. La siguiente jugada altera cualquier recuento de la posición, así que el análisis quedaría desactualizado antes de aparecer.",
+    "unreadableQueued": "Aquí cada pieza cubre varias intersecciones y la fila de piezas disponibles determina cuál puede jugar después. Para analizar las líneas habría que poder colocar piedras de una en una y elegir libremente dónde ponerlas. Aquí no se puede hacer ninguna de las dos cosas.",
+    "unreadableConnection": "Lo que importa es si una cadena conecta los dos lados del tablero. Contar las piedras no basta para saberlo. Una sola piedra puede unir dos grupos y decidir una partida que parecía igualada.",
+    "unreadableSquare": "Para ganar hay que colocar las cuatro piezas propias en línea o en cuadrado, y las piezas no dejan de moverse. Los dos bandos tienen cuatro, así que el recuento siempre es igual, y ninguna línea se queda quieta para poder evaluarla.",
+    "unreadableAsymmetric": "Cada jugador tiene un objetivo distinto. Uno intenta formar una línea y el otro intenta impedirlo. No hay una medida común para saber quién va por delante.",
+    "unreadableShared": "Los dos jugadores comparten las piedras. No hay una posición de las negras y otra de las blancas que se puedan comparar. Solo importa la forma que construyen entre ambos.",
+    "threatsNote": "Las amenazas del tablero se describen con palabras. Un porcentaje daría a entender que el sitio evalúa posibles jugadas futuras, algo que no hace."
+  }
+}

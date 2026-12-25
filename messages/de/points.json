@@ -1,0 +1,84 @@
+{
+  "points": {
+    "title": "IP, {site}-Punkte",
+    "lead": "Allein durch Ergebnisse gewonnen, in jedem Spiel und jedem Rätsel. XP gibt es fürs Mitmachen; IP fürs Gewinnen.",
+    "everyGame": "allen Spielen",
+    "vs": {
+      "title": "XP und IP",
+      "xpHead": "XP, Erfahrung",
+      "ipHead": "IP, {site}-Punkte",
+      "means": "Was es bedeutet",
+      "meansXp": "Wie lange und wie umfassend Sie Teil der Seite sind",
+      "meansIp": "Wie gut Sie spielen",
+      "earned": "Verdient durch",
+      "earnedXp": "Alles: beendete Partien, neu ausprobierte Spiele, Serien, Freunde, Applaus",
+      "earnedIp": "Ergebnisse: Siege, Remis, knappe Niederlagen und jedes gelöste Rätsel",
+      "loss": "Eine Niederlage",
+      "lossXp": "Bringt trotzdem etwas: Sie haben mitgemacht",
+      "lossIp": "Bringt nichts, es sei denn, das Ergebnis war knapp",
+      "shows": "Zeigt",
+      "showsXp": "Ihre Stufe und Ihren Titel, neben Ihrem Namen",
+      "showsIp": "Wo Sie auf der Rangliste jedes Spiels, jeder Familie und dieser stehen"
+    },
+    "pays": {
+      "title": "Was eine Partie bringt",
+      "intro": "Für jedes Spiel steht unten die maximale Punktzahl. Die Obergrenze liegt bei {most}. Wie viele Punkte Sie erhalten, hängt vom Ergebnis ab.",
+      "result": "Ergebnis",
+      "winner": "Sieg",
+      "loser": "Niederlage",
+      "won": "Auf dem Brett gewonnen",
+      "wonLoser": "bis zu {share}, je knapper das Ergebnis, desto mehr",
+      "resignedFrom": "Die Gegenseite hat aufgegeben, ab Zug {move}",
+      "resignedBefore": "Die Gegenseite hat vor Zug {move} aufgegeben",
+      "time": "Auf Zeit gewonnen",
+      "drawn": "Remis",
+      "upset": "Eine stärkere Person zu schlagen bringt bis zu {most} des Siegs, und eine viel schwächere zu schlagen nur {least}, nach den beiden Wertungen vor der Partie.",
+      "favoured": "Hat die gewinnende Seite einen Vorsprung oder eine Vorgabe genutzt, erhält sie {share} der Punkte für einen Sieg.",
+      "again": "Dieselben zwei Spielenden am selben Tag noch einmal: Die zweite Partie bringt {second}, und jede weitere {later}.",
+      "rounded": "Jedes Ergebnis wird auf das nächste Vielfache von {step} gerundet, und kein Ergebnis bringt mehr als {most}, egal wie groß die Überraschung.",
+      "oneScreen": "Eine Partie an einem Bildschirm oder auf dem Übungsbrett bringt nichts: Niemand kann sagen, wer sie gespielt hat."
+    },
+    "max": {
+      "title": "Das Maximum jedes Spiels",
+      "game": "Spiel",
+      "most": "Maximum, nach Brett"
+    },
+    "puzzle": {
+      "title": "Was ein Rätsel bringt",
+      "intro": "Jedes Rätsel wird auf einer Skala bewertet: {least} für das kleinste und leichteste, bis zu {most} für das größte und schwerste. Ein größeres Brett oder ein schwereres Level bringt mehr, und der Preis ist für alle Spielenden gleich. Meikyuu, Suido und Tsunagi haben bis zu 256 Level in jeder Größe, vom leichtesten bis zum schwersten, und je später ein Level kommt, desto mehr bringt es, bis zu {top}.",
+      "hints": "Prüfungen und Tipps verringern die IP im selben Verhältnis, in dem sie die Punktzahl des Rätsels senken.",
+      "words": "Ein Worträtsel, Kumimoji und Koushi bringen die Hälfte des Preises fürs Beenden und die Hälfte dafür, wie gut es lief. Ein Wort, bei dem die Versuche ausgingen, bringt nur das, was gefunden wurde.",
+      "best": "Pro Rätsel zählt nur Ihre beste Lösung.",
+      "puzzle": "Rätsel",
+      "pays": "Bringt, vom kleinsten zum größten",
+      "range": "{least} bis {most}"
+    },
+    "board": {
+      "title": "IP-Rangliste",
+      "shut": "Die Rangliste für {title} ist für Mitglieder sichtbar. Zur Registrierung brauchen Sie eine Einladung.",
+      "haveInvite": "Ich habe eine Einladung →",
+      "noInvite": "Keine Einladung? Fragen Sie nach einer",
+      "allTime": "Insgesamt",
+      "thisMonth": "Dieser Monat",
+      "thisWeek": "Diese Woche",
+      "explain": "IP sind {site}-Punkte für Ergebnisse. Ein Sieg bringt den Höchstwert des Spiels, ein Remis die Hälfte und eine knappe Niederlage einen kleinen Anteil. Für einen Sieg gegen stärkere Gegner gibt es mehr. XP gibt es für die Teilnahme.",
+      "siteLink": "Alle Spiele zusammen, und wie jedes bewertet wird →",
+      "player": "Spieler",
+      "xpTitle": "Erfahrung 経験 – was dieses Mitglied auf {site} verdient hat",
+      "empty": "Noch niemand auf der Rangliste.",
+      "beFirst": "Seien Sie zuerst dabei →",
+      "aMember": "Ein Mitglied",
+      "guest": "Gast"
+    },
+    "figure": {
+      "several": "Über mehrere Spiele und Rätsel gewonnen: Die Rangliste jedes Spiels führt zu seinen Partien",
+      "games": "Die Spiele, in denen diese IP gewonnen wurden"
+    },
+    "player": {
+      "none": "Noch keine gewonnen: IP gibt es für Ergebnisse →",
+      "allTime": "insgesamt",
+      "thisMonth": "diesen Monat",
+      "thisWeek": "diese Woche"
+    }
+  }
+}

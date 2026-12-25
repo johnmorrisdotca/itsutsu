@@ -1,0 +1,8 @@
+{
+  "readmoves": {
+    "unreadable": "„{text}“ konnte nicht gelesen werden.",
+    "pass": "Die Liste enthält einen ausgesetzten Zug. Dieses Brett kann solche Züge noch nicht einlesen.",
+    "nothing": "In diesem Text waren keine Züge zu lesen. Versuchen Sie eine Liste wie H8 K10 J9 oder eine SGF-Partie.",
+    "offBoard": "„{word}“ ist kein Punkt auf einem {size}×{size}-Brett."
+  }
+}

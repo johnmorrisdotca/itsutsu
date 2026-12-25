@@ -1,0 +1,34 @@
+{
+  "clock.noneDescription": {
+    "of": "a1942f073014",
+    "back": "Take as long as you like.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "clock.blitzDescription": {
+    "of": "135135406751",
+    "back": "3 minutes, then three 10-second periods.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "clock.rapidDescription": {
+    "of": "ea30bc4b49e9",
+    "back": "10 minutes, then three 30-second periods.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "clock.classicalDescription": {
+    "of": "914877d4ec75",
+    "back": "30 minutes, then five 1-minute periods.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

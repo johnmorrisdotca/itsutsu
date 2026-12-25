@@ -1,0 +1,342 @@
+{
+  "err": {
+    "signIn": "請先登入。",
+    "badJson": "需要 JSON 內容。",
+    "invalid": "無效的請求。",
+    "notFound": "找不到。",
+    "wrong": "發生了一些問題。",
+    "tooMany": "請求次數過多",
+    "rateLimited": "已超過請求次數上限。請在 {seconds} 秒後再試。",
+    "unconfigured": "這個部署的設定不正確。",
+    "inviteNeeded": "使用本站需要邀請碼。",
+    "changeFailed": "無法變更。",
+    "sendFailed": "無法傳送。",
+    "paging": {
+      "invalid": "分頁參數無效。",
+      "noSort": "「{word}」不是 {of} 提供的排序方式。請試試其中之一：{sorts}。",
+      "noDirection": "「{word}」不是排序方向。請使用「asc」或「desc」。"
+    },
+    "game": {
+      "none": "沒有這個遊戲。",
+      "over": "這一局已經結束了。",
+      "finished": "這一局已結束。",
+      "notSeated": "你在這一局沒有座位。",
+      "wasNotSeated": "你在這一局沒有過座位。",
+      "wrongLink": "這個連結在這一局沒有對應的座位。",
+      "hasStones": "這一局已經下了棋子，請認輸，不要取消。",
+      "notDone": "無法完成。",
+      "callOffFailed": "無法取消這一局。",
+      "colourChoice": "請從色盤選一個顏色，或選無。",
+      "starSignIn": "登入後才能為對局加星號。",
+      "starFailed": "無法變更那個星號。",
+      "noneOfYours": "你沒有這個編號的對局。",
+      "hideChoice": "要隱藏，還是不要？",
+      "hideFinished": "只有已結束的對局才能隱藏。",
+      "resignFailed": "無法在這一局認輸。",
+      "noResign": "這一局設定為不允許任何人認輸。",
+      "loadFailed": "無法載入這一局。",
+      "deleteFailed": "無法刪除這一局。",
+      "movesLoadFailed": "無法載入棋步。",
+      "cannotPlay": "不能下在那個交叉點。",
+      "movedFirst": "有人先下了。請重新載入以同步。",
+      "notAccepted": "這個對局邀請還沒被接受。請先回覆邀請再下棋。",
+      "invalidMove": "無效的走法。",
+      "moveFailed": "無法下那一步。",
+      "takeBackFailed": "無法悔棋。",
+      "startFailed": "無法開始那一局。",
+      "notStarted": "那一局無法開始。",
+      "readMine": "無法讀取你的對局。",
+      "historyFailed": "無法載入對局紀錄。",
+      "recordInvalid": "無法記錄那一局。",
+      "recordFailed": "無法記錄那一局。",
+      "atLimit": "你同時進行的對局，已達到本站允許的上限。",
+      "notYours": "你沒有玩過那一局。",
+      "stillPlaying": "那一局仍在進行中。",
+      "signInAgain": "登入後才能再玩一局。",
+      "fewerMoves": "那一局的步數比較少。",
+      "lostOnTime": "那個局面下有一步因超時而輸了，所以只能用棋鐘繼續。",
+      "signInSomeone": "登入後才能和別人對局。",
+      "openingNotShared": "那一局使用了共享對局無法採用的開局，所以無法在這裡繼續或重玩。",
+      "limit": "你有 {count} 局正在進行，而這裡同時最多只能有 {limit} 局，請先結束或認輸一局，再接下別的。",
+      "notOurs": "本站沒有 {variant} 這個遊戲。",
+      "wrongLength": "{variant} 的獲勝目標是連成 {length} 子，但這局的紀錄寫成了 {asked} 子，因此屬於其他遊戲的規則。",
+      "wontFit": "{length} 子連線放不進 {size}×{size} 的棋盤，所以不可能有人獲勝。",
+      "notThatSize": "{variant} 不在 {size}×{size} 的棋盤上進行。可用的大小：{sizes}。"
+    },
+    "colourFailed": "無法變更那個顏色。",
+    "notYourTurn": "還沒輪到你。",
+    "offer": {
+      "acceptFailed": "無法接受對局邀請。",
+      "declineFailed": "無法拒絕對局邀請。",
+      "withdrawFailed": "無法收回那個邀請。",
+      "none": "沒有這個邀請。",
+      "answered": "那個邀請已經有人回應了。",
+      "own": "那是你自己的邀請，正在等別人回應。",
+      "noSeat": "那個邀請沒有可坐的位子。"
+    },
+    "reaction": {
+      "noMove": "那一步還沒有下。",
+      "invalid": "無效的反應。"
+    },
+    "applause": {
+      "signIn": "登入後才能留下標記。",
+      "notAMark": "那不是可用的標記之一。",
+      "onceFinished": "對局結束後才能鼓掌。",
+      "failed": "無法留下那個標記。"
+    },
+    "verdict": {
+      "choice": "讚、倒讚，或都不選。",
+      "waitOver": "請等到對局結束。",
+      "failed": "無法記錄。"
+    },
+    "settings": {
+      "started": "第一顆棋子已經落下，所以規則已固定。",
+      "settled": "已經有人坐上另一個位子，所以規則以雙方同意的為準。",
+      "differentGame": "這局的遊戲種類由網址決定，無法更改。請取消對局，再開一局你想玩的遊戲。",
+      "notApplied": "無法套用那些規則。",
+      "failed": "無法變更那些規則。",
+      "boardSize": "不是這個遊戲提供的棋盤大小。"
+    },
+    "sit": {
+      "words": "那四個單字和那個名稱不符。",
+      "failed": "無法入座。",
+      "handBackFailed": "無法把棋盤交還。",
+      "already": "你在這個棋盤上已經有座位了。",
+      "whichSeat": "兩個位子都空著，請說明你要坐哪一個。",
+      "needName": "座位必須有名稱。",
+      "taken": "那個位子已經有人坐了。",
+      "justTaken": "剛剛有別人坐上了那個位子。",
+      "postedOwn": "這個位子是你開的，正在等別人來坐。"
+    },
+    "clock": {
+      "none": "這一局沒有棋鐘。",
+      "ownMove": "輪到你下了，時間會給對方。",
+      "giveFailed": "無法給予時間。",
+      "notUp": "對方的時間還沒用完。",
+      "notTheirs": "現在輪到你，不是對方。",
+      "invalidClaim": "無效的申請。",
+      "claimFailed": "無法提出申請。"
+    },
+    "table": {
+      "none": "沒有這張牌桌。",
+      "noneOrNoSeat": "沒有這張牌桌，或你在那張牌桌上沒有座位。",
+      "over": "那張牌桌已經結束了。",
+      "signInPlay": "登入後才能玩。",
+      "signInSet": "登入後才能開牌桌。",
+      "endRefused": "可以在任何人行動前結束牌桌，或等同一位玩家行動滿一週後再結束。",
+      "endFailed": "無法結束那張牌桌。",
+      "leaveFailed": "無法離開那張牌桌。",
+      "moveShape": "請提供頁面目前顯示的步數、座位和要下的一步。",
+      "moveFailed": "無法走那一步。",
+      "readFailed": "無法讀取那張牌桌。",
+      "setShape": "一個遊戲、它的棋盤，以及它的座位。",
+      "seatKinds": "每個座位可以是你自己、好友、連結或電腦。",
+      "setFailed": "無法開那張牌桌。",
+      "keptShape": "一個遊戲、目前的局面，以及誰坐在哪裡。",
+      "notOneDevice": "那個遊戲在這裡不是在同一部裝置上玩的。",
+      "winnerAbsent": "獲勝者不在牌桌上。",
+      "retiredGoing": "這一局是用已經改動過的遊戲版本開始的，所以無法顯示或繼續進行。牌桌上的任何人都可以結束它，或離開。",
+      "retiredOver": "這一局是用已經改動過的遊戲版本開始的，所以無法顯示或繼續進行。誰坐在哪裡，以及如何結束，都顯示在這裡。",
+      "badCount": "這款遊戲不支援這個玩家人數。",
+      "seatOne": "座位 1 是你的。",
+      "oneSeat": "你只能坐一個位子。",
+      "noComputer": "那個遊戲沒有這樣的電腦對手。",
+      "childLink": "未滿 13 歲的會員，是用名字邀請好友，而不是用任何人都能開啟的連結。",
+      "oneBuddySeat": "每位好友只能坐一個位子。",
+      "notThatSize": "那個遊戲不提供那個大小。",
+      "askBuddies": "你可以邀請好友名單上的人。",
+      "movedOn": "牌桌已經進行到下一步了。",
+      "notAMove": "那不是這個遊戲中的走法。",
+      "notAllowed": "不允許那一步。",
+      "seatIgnored": "那張牌桌上有人不接受和你對局。",
+      "seatChild": "那張牌桌上有一位玩家未滿 13 歲，所以只有他自己好友名單上的人可以和他同桌。",
+      "capYou": "你已經在 {most} 張牌桌上了。請先結束一張。",
+      "capThem": "你邀請的某個人已經在 {most} 張牌桌上了。"
+    },
+    "buddy": {
+      "readFailed": "無法讀取好友名單。",
+      "which": "是哪一位會員？",
+      "addFailed": "無法加入那位好友。",
+      "removeFailed": "無法移除那位好友。"
+    },
+    "ignore": {
+      "readFailed": "無法讀取封鎖名單。",
+      "addFailed": "無法封鎖那位會員。"
+    },
+    "message": {
+      "signIn": "登入後才能寫訊息給別人。",
+      "shape": "訊息需要有收件對象和內容。"
+    },
+    "players": {
+      "invalid": "自動完成的參數無效。",
+      "failed": "無法載入玩家建議。"
+    },
+    "ladder": {
+      "failed": "無法載入排行榜。"
+    },
+    "member": {
+      "none": "沒有這位會員。",
+      "endingsGame": "是哪個遊戲？",
+      "endingsOutcome": "要看勝、負，還是全部？",
+      "endingsFailed": "無法讀取那些對局。",
+      "notTaking": "那位會員不接受你發出的對局邀請。",
+      "childBuddiesOnly": "這位玩家未滿 13 歲，所以只有他自己好友名單上的人可以邀他下一局。"
+    },
+    "name": {
+      "short": "至少兩個字元。",
+      "letters": "只能用文字、數字及單個空格。",
+      "wontDo": "不能使用那個名稱。",
+      "notFree": "那個名稱已被使用：這裡有人在用、它保留給被紀念的玩家，或已有紀錄掛在這個名稱下。",
+      "failed": "無法變更名稱。",
+      "remembered": "那個名稱保留給在這裡被紀念的玩家。"
+    },
+    "me": {
+      "keepLength": "不是本站提供的長度。",
+      "noAccount": "這個工作階段沒有對應的帳號。",
+      "timeZone": "不明的時區。",
+      "notDates": "這些不是日期。",
+      "awayAllowance": "一年只有 {days} 天可以離開，已用了 {used} 天。",
+      "awayRange": "結束日期必須晚於開始日期。"
+    },
+    "remove": {
+      "signIn": "登入後才能移除你的帳號。",
+      "shape": "請說明你的名字要不要留在舊對局上，並輸入確認文字。",
+      "notConfirmed": "輸入的內容和欄位要求的不符，所以沒有移除任何東西。",
+      "signInAgain": "請先再用 Google 登入一次，讓我們確認是你本人提出的。",
+      "failed": "無法完全移除你的帳號，可能只做到一半。請寫信給我們，我們會處理完成。"
+    },
+    "phrase": {
+      "keepOrDrop": "請保留一個單字或收回一個，不要同時進行。",
+      "notAPick": "選項無效。",
+      "expired": "那個選擇已過期。請重新開始，只要半分鐘。",
+      "noSecret": "本站無法設定詞組：沒有簽署金鑰。",
+      "drawFailed": "無法提供任何單字。",
+      "readFailed": "無法讀取。",
+      "writeDown": "請先把四個單字寫在某個地方，再勾選方框。",
+      "notFinished": "那不是完整的詞組。",
+      "expiredChoose": "那個選擇已過期。請重新選四個單字，只要半分鐘。",
+      "needFour": "那個詞組還不完整：需要四個單字。",
+      "notFromList": "那些不是清單中的四個單字。",
+      "setFailed": "無法設定那些單字。",
+      "removeFailed": "無法移除那些單字。",
+      "noAccountRead": "沒有可讀取的帳號。",
+      "noAccountSet": "沒有可設定詞組的帳號。",
+      "noAccountChange": "沒有可變更的帳號。",
+      "notAPhrase": "這不是詞組。",
+      "wrongCount": "詞組是四個單字；這個有 {count} 個。",
+      "notAWord": "其中有一個不是單字。",
+      "notOffered": "「{word}」不是提供的單字之一。"
+    },
+    "invite": {
+      "signIn": "登入後才能邀請別人。",
+      "notEmail": "這看起來不像電子郵件地址。",
+      "child": "未滿 13 歲的會員可以自己分享連結，但本站不會代他們以電子郵件寄送邀請。",
+      "createFailed": "無法建立邀請。"
+    },
+    "mail": {
+      "badForm": "需要表單。",
+      "nothingToStop": "這個連結無法取消訂閱。",
+      "choose": "可以停止接收這類郵件，或取消訂閱所有郵件。",
+      "failed": "無法記錄。請寫信到 {address}，我們會手動處理。",
+      "stopped": "已取消訂閱。"
+    },
+    "kept": {
+      "needAccount": "把對局保留在你的紀錄中需要帳號。",
+      "badId": "這不是已保留對局的編號。",
+      "otherGame": "那個編號屬於另一局。",
+      "failed": "無法保留那一局。"
+    },
+    "houseki": {
+      "notCounted": "只計算關卡或每日挑戰。",
+      "notAGame": "那不是一局遊戲。",
+      "noDaily": "這個遊戲沒有每日挑戰。",
+      "noLevel": "沒有這個關卡。",
+      "notThatLevel": "那不是該關卡的對局。",
+      "notWon": "那一局沒有獲勝。",
+      "notToday": "那不是今天的每日挑戰。",
+      "dailyNotFinished": "那個每日挑戰還沒有完成。",
+      "wouldNotReplay": "無法從開頭重新進行這一局。",
+      "needAccount": "把勝利計入積分需要帳號。",
+      "shape": "一局 Houseki、獲勝的內容，以及該局自己的存檔。",
+      "recordFailed": "無法記錄那場勝利。"
+    },
+    "session": {
+      "invalid": "無效的登入。",
+      "failed": "無法登入。",
+      "codeNotAccepted": "那組代碼未被接受。",
+      "cannotIssue": "這個部署無法建立登入工作階段。"
+    },
+    "embed": {
+      "invalidSummary": "摘要參數無效。",
+      "summaryFailed": "無法載入摘要。"
+    },
+    "race": {
+      "notIn": "你不在這場競速中。",
+      "answerShape": "以方格呈現的答案。",
+      "finishFailed": "無法記錄那次完成。",
+      "giveUpFailed": "無法放棄。",
+      "onlyHost": "只有競速的主持人可以提供另一個位子。",
+      "seatTaken": "另一個位子已經有人坐了。",
+      "toBuddy": "競速是向你的一位好友提出的。",
+      "needAccount": "競速需要帳號。",
+      "offerWho": "要把位子提供給哪位會員。",
+      "offerFailed": "無法提出那場競速。",
+      "startFailed": "無法開始。",
+      "shape": "一個謎題、它的大小、難度和種子、給定的數字，以及答案。",
+      "makeFailed": "無法建立那場競速。"
+    },
+    "puzzle": {
+      "notSeed": "這不是種子。",
+      "noLevel": "沒有 {level} 難度的 {kind}。",
+      "noAllowance": "沒有這種檢查次數。",
+      "keepNeedsAccount": "保留謎題需要帳號。",
+      "runShape": "一個謎題、它的大小、難度和種子，以及上面寫下的內容。",
+      "noKindAt": "沒有 {size} 的 {kind}。",
+      "notGridSize": "沒有這種大小的方格。",
+      "tooManyGuesses": "猜測次數超過了該謎題的上限。",
+      "keepFailed": "無法保留那個謎題。",
+      "solveNeedsAccount": "解題換取經驗值需要帳號。",
+      "solveShape": "一個謎題、它的大小和難度、給定的數字，以及答案。",
+      "notDeal": "不是該種子的發牌。",
+      "notCube": "不是該種子的方塊。",
+      "moreChecks": "檢查次數超過了允許的數量。",
+      "noClock": "沒有可以用完的計時：這個謎題沒有使用計時。",
+      "notHold": "不是該大小的謎題能容納的內容。",
+      "afterClock": "計時結束後才解開。",
+      "notOver": "尚未結束：{reason}。",
+      "notSolved": "尚未解開：{reason}。",
+      "noHelp": "這個謎題不提供協助。",
+      "noExplosions": "這一關沒有可以減輕的爆炸。",
+      "recordFailed": "無法記錄那個謎題。",
+      "tsunagiShape": "一個大小和一個等級。",
+      "noTsunagiLevel": "{size}×{size} 沒有第 {level} 關。",
+      "attemptNeedsAccount": "請登入後再將嘗試次數記入帳號。",
+      "attemptFailed": "無法計算那次嘗試。"
+    },
+    "query": {
+      "invalid": "這些清單篩選條件無效：{names}。",
+      "theQuery": "查詢",
+      "noMember": "沒有會員的編號是「{id}」，所以這些清單篩選條件無效：{param}。"
+    },
+    "record": {
+      "offBoard": "有一步落在棋盤之外。",
+      "winnerMismatch": "獲勝者必須與結果相符。",
+      "sharedPoint": "有兩步棋佔了同一個交叉點。"
+    },
+    "match": {
+      "posted": "{games} 局的對戰需要指定對手；開放的位子可能只有一局被人坐走，其餘幾局卻沒有人。",
+      "hotSeat": "{games} 局的對戰需要兩位玩家使用各自的裝置，不能同機輪流下。",
+      "fresh": "{games} 局的對戰會從頭開始；再來一局或分支則會沿用原本的顏色。",
+      "needNamed": "{games} 局的對戰需要指定對手。"
+    },
+    "credentials": {
+      "phraseLast": "你的四個單字是進入這個帳號的唯一途徑。請先加入一個備援電子郵件地址，才能移除它們。",
+      "emailLast": "那個地址是進入這個帳號的唯一途徑。請先設定四個單字，才能移除它。"
+    },
+    "notConfigured": {
+      "title": "尚未設定",
+      "heading": "這個部署尚未設定",
+      "body": "本站安全運作所需的某項東西遺失或有誤。如果你是營運者：請檢查環境設定，然後重新部署。"
+    }
+  }
+}

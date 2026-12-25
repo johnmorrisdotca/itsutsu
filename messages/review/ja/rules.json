@@ -1,0 +1,116 @@
+{
+  "rules.object": {
+    "of": "cfbeaa72b649",
+    "site": true,
+    "where": "the Objective section of every rules page"
+  },
+  "rules.board": {
+    "of": "c13b62d0138c",
+    "site": true,
+    "where": "the Board section of every rules page"
+  },
+  "rules.play.title": {
+    "of": "a7a63832b26b",
+    "site": true,
+    "where": "the How to play section of every rules page"
+  },
+  "rules.house": {
+    "of": "e31a7d78bd0d",
+    "site": true,
+    "where": "the House rules section of every rules page"
+  },
+  "rules.learn": {
+    "of": "271097de9610",
+    "site": true,
+    "where": "the Learn panel in a game's rules sidebar"
+  },
+  "rules.inspired.tetromino": {
+    "of": "341836875daf",
+    "back": "the seven tetrominoes",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "rules.inspired.starBattle": {
+    "of": "8019e2710e80",
+    "back": "Star Battle (the one-star form)",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "rules.inspired.anagramGrid": {
+    "of": "a567ff8542c3",
+    "back": "the race games of rearranging letter tiles to make a grid of words",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "rules.inspired.swapGrid": {
+    "of": "fade63df7923",
+    "back": "the grid puzzle of swapping letters to put words right",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "rules.inspiredBy": {
+    "of": "111d681b5793",
+    "back": "This is a version inspired by {name}. The name belongs to its rights holder; what is set down here is this site's own rules.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "ask": "A trademark notice (the name belongs to its owner): a native read is recommended."
+  },
+  "rules.alsoKnownAs": {
+    "of": "026ec6f379b6",
+    "back": "Its other names are {names}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rules.from": {
+    "of": "a6c5c7fd4f7f",
+    "back": "Originating from {country}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rules.imageAlt": {
+    "of": "01f8335c862c",
+    "back": "The board of a game of {game} in play.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rules.play.button": {
+    "of": "5cc40c431d38",
+    "back": "Play →",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rules.everyGamePlayed": {
+    "of": "3f1c0d6a9a68",
+    "back": "Every game of {game} played here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rules.wikipedia": {
+    "of": "e5028b68d4ed",
+    "back": "Read about {game} on Wikipedia ↗",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "clock": {
+    "noneDescription": "想花多久都可以。",
+    "blitzDescription": "3 分鐘，之後有 3 次 10 秒讀秒。",
+    "rapidDescription": "10 分鐘，之後有 3 次 30 秒讀秒。",
+    "classicalDescription": "30 分鐘，之後有 5 次 1 分鐘讀秒。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "inbox": {
+    "title": "收件匣",
+    "lead": "你不在時，這裡會顯示對局和訊息的新動態，保留 30 天。",
+    "empty": "目前沒有內容。當你的一局結束、有人邀你下一局或比賽、有人回應你的邀請、有人坐上你開的位子、走棋時附上了留言，或有人寫訊息給你時，都會顯示在這裡。",
+    "unread": "收件匣有 {count} 則新通知",
+    "open": "查看這局",
+    "answer": "回應",
+    "reply": "回覆",
+    "somebody": "有人",
+    "aGame": "一局遊戲",
+    "gameWon": "你和 {who} 的 {game} 對局結束了，你贏了。",
+    "gameLost": "你和 {who} 的 {game} 對局結束了，你輸了。",
+    "gameDrawn": "你和 {who} 的 {game} 對局結束了，結果是和局。",
+    "offerAsked": "{who} 邀你下一局 {game}。",
+    "offerMatch": "{who} 邀你玩 {game}，一共對戰 {count} 局。",
+    "offerDetail": "{who} 邀你下一局 {game}，{detail}。",
+    "declined": "{who} 拒絕了你的 {game} 對局邀請。",
+    "withdrawn": "{who} 收回了 {game} 的邀請。",
+    "seatTaken": "{who} 坐上了你在 {game} 開的位子，你的對局開始了。",
+    "tableInvite": "{who} 給了你一個多裝置牌桌的位子，玩的是 {game}。",
+    "raceOffer": "{who} 邀你競速玩 {game}。",
+    "tableWon": "你的 {game} 牌桌結束了，你贏了。",
+    "tableShared": "你的 {game} 牌桌結束了，你與他人並列獲勝。",
+    "tableLost": "你的 {game} 牌桌結束了，由別人獲勝。",
+    "tableEnded": "你的 {game} 牌桌被結束了，沒有人獲勝。",
+    "message": "{who} 傳了訊息給你：「{text}」",
+    "note": "{who} 在你們的 {game} 對局中留言給你：「{text}」"
+  }
+}

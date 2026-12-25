@@ -1,0 +1,17 @@
+{
+  "wincover": {
+    "seeBoard": "Ver el tablero",
+    "solved": "Resuelto",
+    "won": "Ganada",
+    "youWin": "Usted gana",
+    "wins": "{who} gana",
+    "shareWin": "{who} comparten la victoria",
+    "draw": "Empate",
+    "you": "Usted",
+    "afterTime": " en {time}",
+    "afterTimeMoves": " en {time}, en {moves}",
+    "againSamePlayers": "Jugar otra vez, mismos jugadores",
+    "playAgain": "Jugar otra vez",
+    "computer": "El bot"
+  }
+}

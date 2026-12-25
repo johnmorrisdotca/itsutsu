@@ -1,0 +1,162 @@
+{
+  "pages.gamesWith": {
+    "of": "1eb06a8a172d",
+    "back": "Games with",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.everyGame": {
+    "of": "b50a6852c40d",
+    "back": "every game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.diceTitle": {
+    "of": "6c9ae24c8965",
+    "back": "Dice roller",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.diceDescription": {
+    "of": "d027fc254f1b",
+    "back": "Tap to roll one to ten dice, d4 to d100, with a bonus, advantage or disadvantage: the total, the exact odds, your roll history and your stats.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.diceIntro": {
+    "of": "eec07949d914",
+    "back": "Korokoro {kanji}, the sound of dice tumbling: tap the felt to roll one to ten dice, from a d4 to a d100, and read the odds of what you threw. Your rolls stay on this device.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.diceAbout": {
+    "of": "9574f136f8c1",
+    "back": "Every roll comes from your device's cryptographic generator, so nobody, this site included, can predict or steer it; choose a seed under Randomness when a table wants to check a roll. Korokoro is open source under the MIT licence, on {github} and npm as {package}, for any site or game that wants dice.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.historyDescription": {
+    "of": "298e45f03ec8",
+    "back": "Every game played, with the stones in the order they were laid.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releasesTitle": {
+    "of": "89f01bead69b",
+    "back": "What's new",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releasesLead": {
+    "of": "9b2510c3bda3",
+    "back": "The changes, from newest to oldest, in a player’s words. Each change is in the same commit as the note describing it, so the log stays current. The version of the site you are using is marked.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releasesNote": {
+    "of": "ec3ce2204960",
+    "back": "Every game is on {link}, and how each is played is under the game itself.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releasesOnePage": {
+    "of": "120e2728aeff",
+    "back": "one page",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releasesUnreadable": {
+    "of": "de8906a01835",
+    "back": "The release history could not be read.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releases.one": {
+    "of": "1c96dea5503f",
+    "back": "{count} release",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releases.other": {
+    "of": "51bc430485ca",
+    "back": "{count} releases",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releasesOlder": {
+    "of": "9bb38accd3dc",
+    "back": "Older releases ({count})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.thisEdition": {
+    "of": "b9aea0f4006c",
+    "back": "This edition",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.running": {
+    "of": "7632a6f77f3a",
+    "back": "running {version}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.hideTime": {
+    "of": "91ad3de88432",
+    "back": "Hide the time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.showTime": {
+    "of": "f77d82e22b33",
+    "back": "Show the time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.released": {
+    "of": "f8fe6e3f1ea7",
+    "back": "Released {when}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

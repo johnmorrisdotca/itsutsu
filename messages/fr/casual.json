@@ -1,0 +1,20 @@
+{
+  "casual": {
+    "levels": "{quantity, plural, one {{count} niveau} other {{count} niveaux}}",
+    "stories": "{quantity, plural, one {{count} histoire} other {{count} histoires}}",
+    "offered": "{levels} en solo.",
+    "boardLine": "{levels}. {board}",
+    "line": "{levels} en solo, sans classement. Votre progression est enregistrée dans votre navigateur.",
+    "source": "Sur {site} : en solo, sans cote ni points",
+    "levelOf": "{word} {level} sur {total}",
+    "cardGoing": "{word} {level} {going}",
+    "familyLine": "{count}. Jouez en solo, à raison d’une minute ou deux par niveau. Aucune cote, aucun classement. Votre navigateur conserve les niveaux que vous avez réussis.",
+    "house": {
+      "alone": "Jouez en solo, du bout du doigt ou avec la souris, sur téléphone ou ordinateur. Il n’y a pas de classement. Réussir un niveau ne rapporte ni points ni expérience.",
+      "kept": "Votre progression est conservée dans le navigateur où vous jouez, avec les niveaux réussis et le niveau en cours dans chaque jeu. Elle ne vous suit pas d’un appareil à l’autre. Si vous effacez les données du site, vous repartez de zéro.",
+      "physics": "La physique est celle du module Karakuri et s’exécute dans votre navigateur par pas fixes d’un soixantième de seconde, sans rien d’aléatoire, de sorte qu’un niveau se joue de la même façon chaque fois et sur chaque appareil.",
+      "solved": "Tous les niveaux peuvent être réussis. Avant d’en retenir un, nous vérifions qu’il est possible de le terminer, par une recherche ou en y jouant jusqu’au bout.",
+      "restart": "Recommencer relance le niveau; Abandonner le termine sans le résoudre; Nouvelle partie revient au choix d’un niveau, et laisse celui où vous étiez tel quel."
+    }
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "puzzle": {
+    "clock": {
+      "timeUp": "Die Zeit ist abgelaufen.",
+      "tenSeconds": "Noch zehn Sekunden.",
+      "minutesLeft": "{quantity, plural, =1 {Noch eine Minute.} other {Noch {count} Minuten.}}",
+      "countdown": "Countdown {clock}"
+    },
+    "outcome": {
+      "won": "Gewonnen",
+      "found": "Gefunden",
+      "solved": "Gelöst",
+      "outOfTime": "Zeit abgelaufen",
+      "outOfSwaps": "Keine Tauschzüge mehr",
+      "outOfGuesses": "Keine Versuche mehr",
+      "givenUp": "Aufgegeben"
+    },
+    "sizeLabel": {
+      "draw": "Ziehen",
+      "freeCells": "Freie Zellen",
+      "suits": "Farben",
+      "layout": "Layout",
+      "length": "Länge",
+      "hand": "Hand",
+      "lattice": "Gitter",
+      "size": "Größe"
+    },
+    "level": {
+      "number": "Level {number}",
+      "portal": "Portal-Level {number}",
+      "big": "Level {number} mit großen Teilen",
+      "next": "Level {next} →",
+      "nextSkipping": "Weiter mit Level {next} →"
+    },
+    "key": {
+      "inWordTwice": "zweimal im Wort",
+      "inWordTimes": "{count}-mal im Wort",
+      "inRow": "{count} in der Zeile"
+    },
+    "help": {
+      "headStart": "Vorsprung",
+      "cheated": "Eine Linie wurde automatisch gezogen",
+      "explosionsSoft": "Explosionen abgeschwächt",
+      "explosionsOff": "Explosionen aus",
+      "guided": "die Schritte der Lösung wurden gezeigt",
+      "helped": "Mit Hilfe: {help}"
+    },
+    "count": {
+      "hint": "{quantity, plural, =1 {{count} Tipp} other {{count} Tipps}}",
+      "jump": "{quantity, plural, =1 {{count} Sprung} other {{count} Sprünge}}",
+      "letter": "{quantity, plural, =1 {{count} Buchstabe} other {{count} Buchstaben}}",
+      "kana": "{quantity, plural, =1 {{count} Kana} other {{count} Kana}}",
+      "tile": "{quantity, plural, =1 {{count} Plättchen} other {{count} Plättchen}}",
+      "word": "{quantity, plural, =1 {{count} Wort} other {{count} Wörter}}",
+      "point": "{quantity, plural, =1 {{count} Punkt} other {{count} Punkte}}",
+      "puzzle": "{quantity, plural, =1 {{count} Rätsel} other {{count} Rätsel}}",
+      "check": "{quantity, plural, =1 {{count} Prüfung} other {{count} Prüfungen}}"
+    },
+    "mode": {
+      "sakasa": {
+        "blurb": "Füllen Sie alle {rows} Zeilen, ohne das gesuchte Wort einzugeben. Grüne Buchstaben bleiben an ihrem Platz, orangefarbene müssen wieder vorkommen, und schwarze Buchstaben sind in den folgenden Versuchen tabu.",
+        "ruleLetter": "Sakasa 逆さ (verkehrt herum), auf jedem Level wählbar und unsere Version von Antiwordle, stellt das Rätsel auf den Kopf: Ein Wort ist wie immer versteckt, und das Ziel ist, es nie zu tippen. Füllen Sie alle Zeilen ohne dieses Wort, und Sie haben gewonnen; tippen Sie es, ist das Spiel vorbei. Jeder Buchstabe, den Sie aufdecken, muss erneut verwendet werden, ein grüner an seinem Platz und ein oranger irgendwo; ein schwarzer Buchstabe darf nie wieder getippt werden, und kein Wort darf zweimal vorkommen, sodass sich jede Zeile dem einen Wort nähert, das Sie vermeiden. Länger heißt schwerer: Leicht verlangt so viele Zeilen, wie ein gewöhnliches schweres Gomoji gibt, Schwer das ganze Brett. Es gibt keinen Vorsprung, und bei Kana kein geschenktes schwarzes Wort. Jede geschaffte Zeile bringt {row}, und alle zu schaffen noch {through} dazu. Es gibt in jeder Länge ein Sakasa des Tages, für alle dasselbe Wort.",
+        "ruleKana": "Sakasa 逆さ (verkehrt herum), auf jedem Level wählbar und unsere Version von Antiwordle, stellt das Rätsel auf den Kopf: Ein Wort ist wie immer versteckt, und das Ziel ist, es nie zu tippen. Füllen Sie alle Zeilen ohne dieses Wort, und Sie haben gewonnen; tippen Sie es, ist das Spiel vorbei. Jedes Kana, das Sie aufdecken, muss erneut verwendet werden, ein grünes an seinem Platz und ein oranges irgendwo; ein schwarzes Kana darf nie wieder getippt werden, und kein Wort darf zweimal vorkommen, sodass sich jede Zeile dem einen Wort nähert, das Sie vermeiden. Länger heißt schwerer: Leicht verlangt so viele Zeilen, wie ein gewöhnliches schweres Gomoji gibt, Schwer das ganze Brett. Es gibt keinen Vorsprung, und bei Kana kein geschenktes schwarzes Wort. Jede geschaffte Zeile bringt {row}, und alle zu schaffen noch {through} dazu. Es gibt in jeder Länge ein Sakasa des Tages, für alle dasselbe Wort."
+      },
+      "nige": {
+        "blurb": "Zu Beginn steht kein Wort fest. Die Farben lassen nach jedem Versuch möglichst viele Wörter offen. Sie gewinnen, wenn nur noch ein Wort möglich ist und Sie es eingeben. {rows} Versuche.",
+        "ruleLetter": "Nige 逃げ (auf der Flucht), auf jedem Level wählbar und unsere Version von Absurdle, versteckt gar kein Wort: Jeder Versuch wird mit den Farben beantwortet, bei denen die meisten Wörter noch möglich bleiben, ohne je eine bereits gezeigte Farbe zurückzunehmen, und das Wort ist erst gefunden, wenn Ihr Versuch das eine übrig gebliebene Wort ist. Es gibt auf jedem Level alle Zeilen des Bretts, wobei die Wortliste des Levels die Schwierigkeit bestimmt; es gibt keinen Vorsprung, und bei Kana kein geschenktes schwarzes Wort. Die Zeile unter dem Brett sagt, unter wie vielen Wörtern es sich noch verstecken muss, und wenn die Zeilen aufgebraucht sind, nennt sie eines davon. Es gibt in jeder Länge auch ein Nige des Tages, für alle dasselbe, mit denselben Buchstaben und Farben wie immer.",
+        "ruleKana": "Nige 逃げ (auf der Flucht), auf jedem Level wählbar und unsere Version von Absurdle, versteckt gar kein Wort: Jeder Versuch wird mit den Farben beantwortet, bei denen die meisten Wörter noch möglich bleiben, ohne je eine bereits gezeigte Farbe zurückzunehmen, und das Wort ist erst gefunden, wenn Ihr Versuch das eine übrig gebliebene Wort ist. Es gibt auf jedem Level alle Zeilen des Bretts, wobei die Wortliste des Levels die Schwierigkeit bestimmt; es gibt keinen Vorsprung, und bei Kana kein geschenktes schwarzes Wort. Die Zeile unter dem Brett sagt, unter wie vielen Wörtern es sich noch verstecken muss, und wenn die Zeilen aufgebraucht sind, nennt sie eines davon. Es gibt in jeder Länge auch ein Nige des Tages, für alle dasselbe, mit denselben Kana und Farben wie immer."
+      },
+      "futago": {
+        "ruleLetter": "Futago 双子 (Zwillinge) spielt sich auf jedem Level mit zwei versteckten Wörtern nebeneinander. Jeder Versuch gilt für alle Wörter, die Sie noch nicht gefunden haben. Die geteilten Tasten zeigen die Farben beider Wörter. Sie haben einen Versuch mehr als beim Spiel mit einem Wort. Für jede Wortlänge gibt es zwei Tageswörter.",
+        "ruleKana": "Futago 双子 (Zwillinge) spielt sich auf jedem Level mit zwei versteckten Kana-Wörtern nebeneinander. Beim vorgegebenen Startwort sind die Kana für beide Wörter schwarz. Jeder Versuch gilt für alle Wörter, die Sie noch nicht gefunden haben. Die geteilten Tasten zeigen die Farben beider Wörter. Sie haben einen Versuch mehr als beim Spiel mit einem Wort. Für jede Wortlänge gibt es zwei Tageswörter."
+      },
+      "yotsugo": {
+        "ruleLetter": "Yotsugo 四つ子 (Vierlinge), auf jedem Level wählbar, versteckt vier Wörter gleichzeitig, in den vier Vierteln zweier Bretter: Jeder Versuch geht an jedes Viertel, bis dessen Wort gefunden ist, jede Taste ist in vier Ecken geteilt und zeigt die Farbe jedes Viertels, und es gibt drei Versuche mehr als bei einem Wort — neun bei Schwer in jeder Länge.",
+        "ruleKana": "Yotsugo 四つ子 (Vierlinge), auf jedem Level wählbar, versteckt vier Kana-Wörter gleichzeitig, in den vier Vierteln zweier Bretter, das geschenkte schwarze Wort ist bei allen vieren schwarz: Jeder Versuch geht an jedes Viertel, bis dessen Wort gefunden ist, jede Kana-Taste ist in vier Ecken geteilt und zeigt die Farbe jedes Viertels, und es gibt drei Versuche mehr als bei einem Wort."
+      }
+    },
+    "size": {
+      "short": "Kurz",
+      "medium": "Mittel",
+      "long": "Lang",
+      "small": "Klein",
+      "large": "Groß",
+      "huge": "Riesig",
+      "colossal": "Kolossal",
+      "cube": "Würfel",
+      "sphere": "Kugel",
+      "octahedron": "Oktaeder",
+      "icosahedron": "Ikosaeder",
+      "tetrahedron": "Tetraeder",
+      "prism": "Dreiecksprisma",
+      "trapezohedron": "Trapezoeder",
+      "dodecahedron": "Dodekaeder",
+      "rhombicDodecahedron": "Rhombendodekaeder",
+      "bipyramid": "Bipyramide",
+      "icositetrahedron": "Ikositetraeder",
+      "triacontahedron": "Triakontaeder",
+      "box": "Quader",
+      "cross": "Kreuz",
+      "ring": "Ring",
+      "torus": "Torus",
+      "star": "Stern",
+      "heart": "Herz",
+      "solid": "{solid} · {step}",
+      "colossalTall": "Kolossal hoch {width}×{height}",
+      "tall": "Hoch {width}×{height}",
+      "inWords": "Größe {size}",
+      "inWordsSolid": "{size}",
+      "across": "{count} breit"
+    },
+    "rules": {
+      "sizes": "Größen",
+      "boardsYouMake": "Bretter, die Sie erstellen",
+      "proofSuido": "Jedes Level und jedes selbst erstellte Brett hat genau eine Lösung. Beim Erstellen prüft das Paket alle vorhandenen Level erneut. Neue Bretter werden geprüft, bevor sie angezeigt werden.",
+      "proofTobiishi": "Jedes Level hat mindestens eine Lösung. Es wurde vom Ziel aus Sprung für Sprung rückwärts aufgebaut. Bei jedem Erstellen des Pakets wird diese Lösung für jedes Level erneut durchgespielt. Mehrere Lösungen sind möglich und zählen gleichermaßen.",
+      "proofMeikyuu": "Jedes Labyrinth hat genau einen Weg hindurch: Die Gänge sind so gegraben, dass es zwischen zwei beliebigen Orten genau einen Pfad gibt, und das Paket, aus dem sie stammen, beweist es bei jedem Erstellen erneut für jedes Level. Es gibt also nie ein Labyrinth mit zwei Wegen oder ohne Weg.",
+      "proofLevels": "Jedes Level hat genau eine Lösung. Der Löser der Seite hat das bewiesen, als die Level erstellt wurden, und beweist es jedes Mal erneut, wenn die Seite erstellt wird, sodass es nie ein Brett mit zwei Lösungen oder ohne Lösung gibt.",
+      "proofDeal": "Jedes Blatt lässt sich gewinnen: Der Browser, der es austeilt, hat es bereits bis zur letzten Karte durchgespielt und teilt keines aus, das er nicht durchgespielt hat.",
+      "proofWinnable": "In der Einstellung „Lösbar“ erhalten Sie nur Blätter, die der Browser vorher erfolgreich bis zur letzten Karte durchgespielt hat. In der Einstellung „Beliebig“ verwendet das Spiel die zufällige Austeilung, auch wenn sie sich nicht lösen lässt.",
+      "proofCube": "Der Browser mischt einen gelösten Würfel mit erlaubten Drehungen. Drehen Sie in umgekehrter Reihenfolge zurück, ist er wieder gelöst. Jeder andere Weg zählt ebenfalls, wenn am Ende jede Seite einfarbig ist.",
+      "proofLayout": "Jedes Blatt lässt sich abräumen: Der Browser, der es austeilt, legt zuerst eine Reihenfolge fest, in der sich die Paare abnehmen lassen. Diese Reihenfolge räumt es ab, und jede andere Reihenfolge, die es abräumt, zählt ebenfalls.",
+      "proofTiles": "Jeder Beutel ist lösbar. Der Browser stellt zuerst ein Kreuzworträtsel zusammen und füllt den Beutel mit dessen Plättchen. Jede andere gültige Anordnung aus denselben Plättchen zählt ebenfalls.",
+      "proofKuniate": "Das Land ergibt sich aus der Nummer des Rätsels, sodass dieselbe Adresse immer nach demselben Land fragt und das Land des Tages für alle dasselbe ist.",
+      "proofGrid": "Jedes Rätsel hat genau eine Lösung. Der Browser, der es erstellt, prüft das, bevor Sie es sehen, sodass es nie ein Gitter mit zwei Lösungen oder ohne Lösung gibt.",
+      "levelsLine": "Level: {list}.",
+      "madeLevelsLine": "Ein Brett, das Sie erstellen, auf einem Level: {list}.",
+      "aloneGame": "Ein Spiel ist für eine Person, im eigenen Browser: Das Blatt wird dort gemischt und jeder Zug dort geprüft, und nichts wird irgendwohin gesendet, bis die letzte Karte im Ziel ist.",
+      "aloneSolve": "Das Lösen ist für eine Person, in einer Sitzung, im eigenen Browser: Nichts über ein Rätsel wird irgendwohin gesendet, bis es fertig ist.",
+      "paidCube": "Ein gelöster Würfel wird von der Seite geprüft, Drehung für Drehung ab der Verdrehung, und ein Mitglied erhält dafür XP, einmal pro Verdrehung.",
+      "paidCards": "Ein gewonnenes Spiel wird von der Seite geprüft, Zug für Zug ab dem Blatt, und ein Mitglied erhält dafür XP, einmal pro Blatt.",
+      "paidGrid": "Ein fertiges Rätsel wird von der Seite anhand aller obigen Regeln geprüft, und ein Mitglied erhält XP für ein richtiges Gitter, einmal pro Gitter.",
+      "keptSuido": "Ein halb gedrehtes Level oder Brett wird für Mitglieder gespeichert und wartet in „Meine Partien“, mit Teilen und Uhr so, wie sie waren. Die Level, die Sie gelöst haben, werden in Ihrem Konto gespeichert, ohne Konto in diesem Browser.",
+      "keptLevels": "Ein halb gezeichnetes Level wird für Mitglieder gespeichert und wartet in „Meine Partien“, mit Linien und Uhr so, wie sie waren. Die Level, die Sie gelöst haben, werden in Ihrem Konto gespeichert, ohne Konto in diesem Browser.",
+      "keptPuzzle": "Ein halb gelöstes Rätsel wird für Mitglieder gespeichert und wartet in „Meine Partien“, so wie es verlassen wurde, samt Uhr. Ohne Konto wird nichts gespeichert: Dieselbe Adresse bringt dasselbe Rätsel zurück, und seine Uhr beginnt von vorn.",
+      "notRated": "Nichts wird gewertet, niemand wird besiegt, und keine Rangliste zählt eine Lösung. Ein Rätsel ist ein Spiel im Katalog und keine Partie zwischen zwei Spielern.",
+      "tilesInHand": "{count} Plättchen in der Hand",
+      "layoutSize": "{name} ({count} Plättchen)",
+      "proofHachinosu": "Jeder Bienenstock lässt sich mit gebräuchlichen Wörtern beenden: Der Browser, der ihn erstellt, zählt sie zuerst und legt das Ziel nach ihrem Wert fest."
+    },
+    "solve": {
+      "timeTaken": "benötigte Zeit",
+      "pause": "Pause",
+      "resume": "Fortsetzen",
+      "paused": "Pausiert",
+      "pausedWords": "Die Uhr ist angehalten, und das Gitter bleibt verdeckt, bis Sie zurückkehren.",
+      "timeLeft": "Restzeit der Uhr „{clock}“",
+      "hint": "Tipp",
+      "hintUsed": "Tipp · {count} verwendet",
+      "hintNoRace": "Keine Tipps in einem Rennen",
+      "hintChosenAtSetUp": "Tipps werden beim Einrichten des Rätsels gewählt",
+      "show": "Zeigen",
+      "showSpent": "Keine Prüfungen mehr. „Zeigen“ kostet eine Prüfung.",
+      "showWords": "Falsche Felder markieren",
+      "check": "Prüfen",
+      "checkLeft": "Prüfen · {count} übrig",
+      "noChecks": "Keine Prüfungen mehr",
+      "queued": "Sie sind offline, daher wird dies auf diesem Gerät gespeichert und abgegeben, sobald Sie wieder online sind.",
+      "couldNotRecord": "Die Seite konnte diese Lösung nicht aufzeichnen.",
+      "couldNotReach": "Die Seite war nicht erreichbar, um diese Lösung aufzuzeichnen.",
+      "couldNotKeep": "Die Seite konnte es nicht speichern."
+    },
+    "way": {
+      "gamePage": "Seite von {name}",
+      "family": "Familie"
+    },
+    "done": {
+      "inMoves": "{quantity, plural, =1 {, in {count} Zug} other {, in {count} Zügen}}",
+      "givenUpTail": " nach {time}{moves}.",
+      "wonTail": " in {time}{moves}.",
+      "outOfTimeTail": ": Nach {time} war die Uhr „{clock}“ abgelaufen. Das Rätsel blieb ungelöst.",
+      "solvedTail": " in {time}{moves}{onClock}.",
+      "onClock": ", mit der Uhr „{clock}“",
+      "resultGivenUp": "Aufgegeben nach {time}{moves}",
+      "resultWon": "Gewonnen in {time}{moves}",
+      "resultSolved": "Gelöst in {time}",
+      "joinToBePaid": "Ein Mitglied erhält XP für eine Lösung. Registrieren Sie sich, dann zählt die nächste.",
+      "paid": "+{points} XP für {awards}.",
+      "alreadyPaid": "Für dieses Rätsel wurden bereits XP gutgeschrieben, oder das Tageslimit ist erreicht — die Lösung bleibt trotzdem bestehen.",
+      "recording": "Ihre Lösung wird aufgezeichnet …",
+      "unsolvedGuest": "Es endet ungelöst. Bei Mitgliedern bleibt es gespeichert, und das Zuendespielen wird ein wenig belohnt.",
+      "unsolvedPaid": "Es endet ungelöst: +{points} XP fürs Zuendespielen.",
+      "unsolved": "Es endet ungelöst.",
+      "unsolvedKeeping": "Es endet ungelöst. Wird gespeichert …",
+      "keptBefore": "Gespeichert in",
+      "keptLink": "Meine Partien",
+      "keptAfter": "so, wie es stand, zusammen mit Ihren fertigen Rätseln.",
+      "helpedCounts": "{says}. Es zählt als gelöst, bringt aber keine Punkte und steht nicht in der Tabelle der Schnellsten.",
+      "helpedNoBlock": "{says}. Es zählt als gelöst, bringt aber keine Punkte und steht nicht in der Tabelle der Schnellsten, und es öffnet nicht den nächsten Block: Lösen Sie es dafür mit eingeschalteten Explosionen.",
+      "handedIn": "Lösung abgegeben. Den aktuellen Stand sehen Sie oben beim Rennen.",
+      "dealAgain": "Neu austeilen →",
+      "another": "Noch einmal: {name} →",
+      "changeDraw": "Ziehen oder Durchgänge ändern",
+      "changeLanguage": "Sprache oder Level ändern",
+      "changeClue": "Hinweis oder Level ändern",
+      "changeSize": "Größe oder Level ändern",
+      "seeHowFar": "Spielstand ansehen",
+      "seeGame": "Dieses Spiel ansehen",
+      "replay": "Diese Lösung wiederholen"
+    },
+    "award": {
+      "puzzleSolved": "die Lösung",
+      "puzzleEnded": "das Zuendespielen",
+      "firstOfVariant": "Ihr erstes Rätsel dieser Art",
+      "firstOfFamily": "Ihr allererstes Rätsel",
+      "everyVariantPlayed": "jedes Spiel der Seite gespielt",
+      "everyFamilyPlayed": "jede Familie kennengelernt",
+      "raceWon": "den Sieg im Rennen"
+    },
+    "press": {
+      "undo": "Rückgängig",
+      "restart": "Neu starten",
+      "cheat": "Schummeln",
+      "fit": "Einpassen",
+      "playAgain": "Erneut spielen",
+      "solved": "Gelöst.",
+      "solvedBest": "Gelöst, Bestzeit {time}."
+    },
+    "replay": {
+      "back": "Einen Zug zurück",
+      "move": "Zug",
+      "on": "Einen Zug vor",
+      "deal": "Das Blatt"
+    }
+  }
+}

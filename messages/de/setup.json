@@ -1,0 +1,19 @@
+{
+  "setup": {
+    "opening": "Eröffnung",
+    "ratings": "Wertungen",
+    "rated": "Gewertet",
+    "ratedMeans": "Das Ergebnis verändert die Wertung beider Spielenden.",
+    "friendly": "Freundschaftlich",
+    "friendlyMeans": "Eine Freundschaftspartie ohne Wertung.",
+    "opponent": "Gegner",
+    "anyoneMeans": "Wer zuerst kommt, nimmt den anderen Platz.",
+    "askedFor": "Angefragt",
+    "hereNow": "Jetzt online",
+    "playersYouKnow": "Spielende, die Sie kennen",
+    "theComputer": "Bots",
+    "showAll": "Alle {count} anzeigen",
+    "showFewer": "Weniger anzeigen",
+    "alsoUnder": "auch unter {family}"
+  }
+}

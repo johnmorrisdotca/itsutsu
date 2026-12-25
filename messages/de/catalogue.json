@@ -1,0 +1,31 @@
+{
+  "catalogue": {
+    "played": "{quantity, plural, =1 {{count} Partie gespielt} other {{count} Partien gespielt}}",
+    "nobodyYet": "Noch hat niemand dieses Spiel gespielt",
+    "beFirst": "Spielen Sie die erste Partie →",
+    "beFirstStranger": "Lesen ist kostenlos. Registrieren Sie sich, um die erste Partie zu spielen →",
+    "topPlayer": "Spitzenspieler",
+    "poolPeople": "unter Menschen",
+    "poolComputer": "gegen Bots",
+    "topMeansPeople": "Die Spitze der Rangliste dieses Spiels unter Menschen: gewertete Partien zwischen Mitgliedern, beste Wertung zuerst. Die Bilanz lautet Siege–Niederlagen–Remis in dieser Rangliste.",
+    "topMeansComputer": "Unter Menschen hat noch niemand einen Platz, daher ist dies die Spitze der Rangliste gegen die Bots. Sie ist eine eigene Rangliste und wird nie zu der der Menschen hinzugezählt. Die Bilanz lautet Siege–Niederlagen–Remis in dieser Rangliste.",
+    "noStanding": "Noch keine gewerteten Partien",
+    "joinToSeeWho": "Registrieren, um es zu sehen →",
+    "play": "Spielen →",
+    "standings": "Rangliste →",
+    "wonTitle": "Siege in gewerteten Partien dieser Rangliste",
+    "lostTitle": "Niederlagen in gewerteten Partien dieser Rangliste",
+    "drawnTitle": "Remis in gewerteten Partien dieser Rangliste",
+    "lastToday": "Zuletzt heute gespielt",
+    "lastYesterday": "Zuletzt gestern gespielt",
+    "lastDays": "Zuletzt vor {count} Tagen gespielt",
+    "lastMonths": "Zuletzt vor {count} Monaten gespielt",
+    "lastYears": "Zuletzt vor {count} Jahren gespielt",
+    "familyPlayed": "{quantity, plural, =1 {{count} Partie in der Spielfamilie gespielt} other {{count} Partien in der Spielfamilie gespielt}}",
+    "familyTried": "{played} von {total} hier ausprobiert",
+    "crownsHeld": "Meiste Kronen",
+    "crownCount": "{count} von {total}",
+    "crownMeans": "Eine Krone ist die Spitze der Rangliste eines Spiels, so wie das Spiel sie zeigt. Diese Person steht in mehr Spielen dieser Familie an der Spitze als alle anderen.",
+    "crownsShared": "Kronen geteilt von {count} Spielenden"
+  }
+}

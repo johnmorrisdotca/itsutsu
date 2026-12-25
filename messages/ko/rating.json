@@ -1,0 +1,25 @@
+{
+  "rating": {
+    "tierUnratedNote": "레이팅 대국이 4판 미만이에요.",
+    "tierProvisionalNote": "잠정 레이팅은 한 판마다 변동 폭이 커요.",
+    "tierEstablishedNote": "레이팅 대국이 20판 이상이에요.",
+    "streakWon": "{count}연승.",
+    "streakLost": "{count}연패.",
+    "streakDrawn": "{count}연속 무승부.",
+    "refusedWord": "집계되지 않음",
+    "willNotCount": "이 게임은 집계되지 않아요",
+    "didNotCount": "이 게임은 집계되지 않았어요",
+    "refusalUnnamed": "자리 하나에 이름이 없어서 결과를 남길 사람이 없어요. 두 자리 모두에 이름이 있어야 게임이 집계돼요.",
+    "refusalUnnamedShort": "집계되지 않음 — 이름 없는 자리가 있어요",
+    "refusalOnePlayer": "두 자리가 같은 플레이어예요. 레이팅은 두 사람이 서로 어떻게 비교되는지를 말해 주는데 여기에는 한 사람뿐이므로, 게임은 다른 게임처럼 보관되고 다시 볼 수 있지만 레이팅은 움직이지 않아요.",
+    "refusalOnePlayerShort": "집계되지 않음 — 플레이어 한 명",
+    "refusalKeptRecord": "이 이름 중 하나는 이 사이트 이전부터 보관된 기록에 속하는데, 여기서는 그 이름으로 플레이하는 사람이 없어요. 게임은 보관되지만 순위표는 그대로 둬요.",
+    "refusalKeptRecordShort": "집계되지 않음 — 보관된 기록",
+    "refusalHotSeat": "기기 하나로 두 자리를 함께 쓴 게임이에요. 로그인으로 두 플레이어를 확인할 수 없으므로 레이팅에 반영되지 않아요.",
+    "refusalHotSeatShort": "집계되지 않음 — 한 화면",
+    "refusalHandicap": "한쪽이 핸디캡을 받아서 두 사람이 같은 규칙으로 두는 것이 아니에요. 레이팅은 대등한 조건의 두 플레이어 사이의 교환인데, 핸디캡 게임으로는 사이트가 그것을 얻을 수 없어요. 그래서 다른 게임처럼 보관되고 다시 볼 수 있지만 레이팅은 움직이지 않아요.",
+    "refusalHandicapShort": "집계되지 않음 — 핸디캡",
+    "refusalHeadStart": "한쪽이 시작 핸디캡을 받아 레이팅에는 반영되지 않아요. 대국은 평소처럼 기록에 남고 다시 볼 수 있어요.",
+    "refusalHeadStartShort": "레이팅 미반영 · 시작 핸디캡"
+  }
+}

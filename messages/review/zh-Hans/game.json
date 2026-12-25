@@ -1,0 +1,1845 @@
+{
+  "game.awarenessOff": {
+    "of": "3fd47edce45b",
+    "back": "Off",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.awarenessOffDescription": {
+    "of": "65ad0275e1f6",
+    "back": "Read the board yourself.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.awarenessOutlook": {
+    "of": "4367ce32da82",
+    "back": "Describe the position",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.awarenessOutlookDescription": {
+    "of": "b27378000f29",
+    "back": "You are told when you are winning or in trouble, never where.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.awarenessFull": {
+    "of": "c6e81800d09d",
+    "back": "Show threats",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.awarenessFullDescription": {
+    "of": "03c771772e30",
+    "back": "Threats that must be answered are marked on the board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.hintOff": {
+    "of": "c01b23cbbfbf",
+    "back": "No hints",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.hintOffDescription": {
+    "of": "9ca01a5c0672",
+    "back": "The engine stays quiet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.hintLimited": {
+    "of": "fb040e5c07b4",
+    "back": "Limited hints.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.hintLimitedDescription": {
+    "of": "c2b83dd3d266",
+    "back": "Spend them when you like, or give one to your opponent.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.hintUnlimited": {
+    "of": "650ffb562e7b",
+    "back": "Ask any time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.hintUnlimitedDescription": {
+    "of": "82be58e1b9a3",
+    "back": "The engine answers every time you ask.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.historyReview": {
+    "of": "3b5ec3533b0e",
+    "back": "Read only",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.historyReviewDescription": {
+    "of": "46d65788f6ef",
+    "back": "Step through the game without changing it. Return to the last move to play on.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.historyBranch": {
+    "of": "2bae0ae8b187",
+    "back": "Play from here",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.historyBranchDescription": {
+    "of": "22c2092d5266",
+    "back": "Play from an earlier position. Everything after it is discarded, and you are asked first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.undo": {
+    "of": "9f92c87caa3e",
+    "back": "Undo",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.redo": {
+    "of": "03717b6f1070",
+    "back": "Redo",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.newGame": {
+    "of": "2ba8dfe93682",
+    "back": "New game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.skip": {
+    "of": "73a47376a5ce",
+    "back": "Skip turn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.skipHint": {
+    "of": "ba596a764423",
+    "back": "Spends your turn on a far corner. It still costs you a stone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.passHint": {
+    "of": "2b2429dfaa25",
+    "back": "Passing ends your turn without placing a stone. The game ends when both players pass in succession.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.swap": {
+    "of": "215670aa9842",
+    "back": "Swap colours",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.swapHint": {
+    "of": "f81fb115bee5",
+    "back": "Hand over your colour and take your opponent's stones instead. It costs you this move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.hint": {
+    "of": "5eb7a1671f20",
+    "back": "Best move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.grant": {
+    "of": "016413d97e61",
+    "back": "Give a hint.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.grantHint": {
+    "of": "c10733d4558a",
+    "back": "Give one of your hints to your opponent.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.askHelp": {
+    "of": "b03f4e94b66d",
+    "back": "Ask for advice",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.askHelpHint": {
+    "of": "3aa7ef058104",
+    "back": "Your opponent marks the point they think you should play.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.helpWaiting": {
+    "of": "00992bbda4e1",
+    "back": "Mark the point you would play.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.cancelHelp": {
+    "of": "2cd0f3be8738",
+    "back": "Cancel",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.moveHistory": {
+    "of": "3540c2be09c8",
+    "back": "Move record.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.settings": {
+    "of": "df3d58c7d84b",
+    "back": "Settings",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.advanced": {
+    "of": "d6e61888b078",
+    "back": "Advanced",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.appearance": {
+    "of": "86a63f23a076",
+    "back": "Appearance",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.noHintsLeft": {
+    "of": "abde60eb270b",
+    "back": "No hints left.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.swapUnavailableDecided": {
+    "of": "b272f234ff2b",
+    "back": "The position is already decided, so colors can no longer be swapped.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.swapUnavailableSpent": {
+    "of": "99036b986a91",
+    "back": "You have used your swap.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.emptyRecord": {
+    "of": "4d6df98096a6",
+    "back": "No stones yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.clock": {
+    "of": "6332ef4b3da1",
+    "back": "Clock",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.byoyomi": {
+    "of": "8243a154d339",
+    "back": "Byoyomi",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.stats": {
+    "of": "9814365656c9",
+    "back": "This game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.advantage": {
+    "of": "df7808bca1c2",
+    "back": "Who is ahead",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.advantageHint": {
+    "of": "c2feb1bdf6e5",
+    "back": "How the game stands while it is on — read by threats where the game has them, counted where it has something countable, and left unsaid where it has neither.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.earlyWarning": {
+    "of": "9bf8eecd1b4c",
+    "back": "Warn early",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.earlyWarningHint": {
+    "of": "114533d976c8",
+    "back": "Warn each side before the other can build an open three, not just once one exists. Both players get it, so it stays fair — but it makes a game harder to win.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.building": {
+    "of": "be732e5a8c35",
+    "back": "Something is forming",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.buildingDetail": {
+    "of": "f908f9345501",
+    "back": "Your opponent can start an open three here next move. Nothing is forced yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.outOfTime": {
+    "of": "e512cf016f96",
+    "back": "out of time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.grow": {
+    "of": "a24367e69022",
+    "back": "Enlarge board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.shrink": {
+    "of": "f09c907c1bcb",
+    "back": "Shrink board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.resizeHint": {
+    "of": "15ca41fb8100",
+    "back": "Changes the board for both of you, so the other player has to agree. The stones keep their positions.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.resizeAgree": {
+    "of": "905819e2e3a0",
+    "back": "Agree",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.resizeDecline": {
+    "of": "34e166fcaf7c",
+    "back": "No thanks",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.shrinkBlocked": {
+    "of": "04a2af17b7e1",
+    "back": "The outer ring is in use, so the board cannot get smaller.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.reviewing": {
+    "of": "dea08f9a2b80",
+    "back": "Reviewing",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.reviewingDetail": {
+    "of": "666fd28b1f2e",
+    "back": "You are looking at an earlier position.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.atLatest": {
+    "of": "738cb90563d8",
+    "back": "Latest position",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.atLatestDetail": {
+    "of": "ce501df1e5c1",
+    "back": "Step back through the record to look at an earlier move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.returnToLatest": {
+    "of": "cc14c149c827",
+    "back": "Back to the game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.branchTitle": {
+    "of": "79163ba41421",
+    "back": "Play from here?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.branchConfirm": {
+    "of": "4c1f6c459b02",
+    "back": "Discard and play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.branchCancel": {
+    "of": "2cd0f3be8738",
+    "back": "Cancel",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.opening": {
+    "of": "036d65598b3c",
+    "back": "Opening",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.lineLength": {
+    "of": "fdc2e8ffaaa6",
+    "back": "Line",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.lineLengthHint": {
+    "of": "e14cf094a042",
+    "back": "Stones in a row needed to win.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.takeBlack": {
+    "of": "cdaabfd71752",
+    "back": "Take black",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.takeWhite": {
+    "of": "2aa7ea49511c",
+    "back": "Take white",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.extendOpening": {
+    "of": "912987da8893",
+    "back": "Add two stones",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.extendOpeningHint": {
+    "of": "da9b76ca0e82",
+    "back": "Lay one white and one black stone, then your opponent chooses the colour.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.chooseColour": {
+    "of": "1692671ba728",
+    "back": "{who}, choose a colour.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.chooseColourOrExtend": {
+    "of": "4de76bddfe02",
+    "back": "{who}, choose a colour, or add two stones.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.laysThree": {
+    "of": "2086227fc9b3",
+    "back": "{who} lays the first three stones: black, white, black.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.laysTwo": {
+    "of": "e4f95125e904",
+    "back": "{who} adds two stones: white, then black.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.opensAtTengen": {
+    "of": "ef9426d7dec8",
+    "back": "Black opens at tengen, the center of the board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.rifWhite": {
+    "of": "70db5c126478",
+    "back": "White’s first move must be next to tengen, in the central 3×3 area.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.rifBlack": {
+    "of": "2bcff76e9e66",
+    "back": "Black's second stone must land inside the central 5×5.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.sakataFifth": {
+    "of": "fed94c067f15",
+    "back": "Black's third stone, the fifth move, must land inside the central 7×7.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.nestedStone": {
+    "of": "f12ea3775b6d",
+    "back": "Stone {n} must land inside the central {side}×{side}; then the other side may swap.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.proBlack": {
+    "of": "de28d732cb66",
+    "back": "Black's second stone must land outside the central 5×5.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.longProBlack": {
+    "of": "2030fdadf69d",
+    "back": "Black's second stone must land outside the central 7×7.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.captures": {
+    "of": "6014746847c3",
+    "back": "Captures",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.capturesToWin": {
+    "of": "f75c75251649",
+    "back": "{stones} stones win",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.winsByCaptures": {
+    "of": "425b130024ac",
+    "back": "{who} wins by capturing {stones} stones",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.stoneOfTurn": {
+    "of": "4a41b0b40b9e",
+    "back": "Stone {placed} of {total} this turn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.forbiddenNote": {
+    "of": "765582cec02e",
+    "back": "{colour} may not play the points marked ✕: {shapes}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.browser": {
+    "of": "847c5f681ce9",
+    "back": "Games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.browserTitle": {
+    "of": "551e846a4ac6",
+    "back": "Choose a game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.browserIntro": {
+    "of": "1fc3fd9cd23b",
+    "back": "Every game here comes down, at bottom, to joining stones into a line. Pick the rules, then an opening if the variant offers one. Changing either starts a new game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.browserOpenings": {
+    "of": "036d65598b3c",
+    "back": "Openings",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.browserPlay": {
+    "of": "ec9214501c65",
+    "back": "Play {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.browserCurrent": {
+    "of": "0669de77ec60",
+    "back": "Playing now",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.browserUse": {
+    "of": "f86b49d3d5f9",
+    "back": "Use this opening",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.browserClose": {
+    "of": "3fd47edce45b",
+    "back": "Close",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.sharedOpeningNote": {
+    "of": "88d80e020e67",
+    "back": "Shared games start with the free opening.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.handicap": {
+    "of": "d3b3988ecaae",
+    "back": "Handicap",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.handicapHint": {
+    "of": "3bbe3aa19401",
+    "back": "One side plays under stricter rules and the other plays as usual. With a handicap enabled, the players cannot swap colors.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.handicapNone": {
+    "of": "484d55613910",
+    "back": "None",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.handicapFor": {
+    "of": "2a310cec5358",
+    "back": "{colour} plays with a handicap",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.secondStone": {
+    "of": "8b90a7fa7dce",
+    "back": "Second stone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.secondStoneHint": {
+    "of": "b0b764a8b216",
+    "back": "Where the side playing under the extra restrictions may place its second stone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.review": {
+    "of": "bc811c8bd599",
+    "back": "Review",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.reviewEmpty": {
+    "of": "287072f9a8fd",
+    "back": "Nothing to say yet. Finish the game and the review appears here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.reviewOtherRules": {
+    "of": "a8b646380096",
+    "back": "Under other rules",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.reviewForbidden": {
+    "of": "d3074d035059",
+    "back": "Move {move} by {colour} would not have been allowed in {variant}: {shape}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.reviewWouldNotWin": {
+    "of": "58681882c0f1",
+    "back": "{colour}'s winning line would not have counted in {variant}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.reviewEarlierWin": {
+    "of": "3aabd00ae293",
+    "back": "In {variant} {colour} would already have won the game at move {move}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.reviewCapture": {
+    "of": "c2526eea8ba1",
+    "back": "In {variant}, move {move} by {colour} would have captured a pair.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.reviewRecovered.one": {
+    "of": "ae69b4b567e9",
+    "back": "{who} made a losing move and still won. The other side had the win and let it go.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{who}走了一步败着，却依然获胜。对方本来能赢，却放过了。"
+  },
+  "game.reviewRecovered.other": {
+    "of": "774aaeb8a009",
+    "back": "{who} made {count} losing moves and still won. The other side had the win and let it go.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.reviewClean": {
+    "of": "af548d89db80",
+    "back": "{who} never gave the game away.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.reviewStreak": {
+    "of": "95743fdf341e",
+    "back": "{who}'s {ordinal} win in a row.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.reviewFirstWin": {
+    "of": "620c194b73b2",
+    "back": "{who}'s first recorded win.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.ordinalSt": {
+    "of": "51e8f92f46e3",
+    "back": "{n}st",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.ordinalNd": {
+    "of": "51e8f92f46e3",
+    "back": "{n}nd",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.ordinalRd": {
+    "of": "51e8f92f46e3",
+    "back": "{n}rd",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.ordinalTh": {
+    "of": "51e8f92f46e3",
+    "back": "{n}th",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.twistPrompt": {
+    "of": "8b31e908c041",
+    "back": "Turn a quadrant to finish your move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.pickPiece": {
+    "of": "5a02b02a10ef",
+    "back": "Pick one of your pieces to slide.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.placePiece": {
+    "of": "520a53a71b78",
+    "back": "Choose the point it slides to, or pick a different piece.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.pickMan": {
+    "of": "403286948e63",
+    "back": "Pick one of your men to move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.pickQueen": {
+    "of": "a3e583b81dc6",
+    "back": "Pick one of your queens to move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.placeMover": {
+    "of": "b90c4511cc2c",
+    "back": "Choose the square it goes to, or pick a different one.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.pickRacer": {
+    "of": "a387a2426101",
+    "back": "Pick one of your pieces to move: a step, or a chain of jumps.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.placeRacer": {
+    "of": "e618c7dfa385",
+    "back": "Choose where it lands, or pick a different piece.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.dropPrompt": {
+    "of": "055e01e18988",
+    "back": "Play anywhere in a column. The stone falls to the bottom.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.winsByTrap": {
+    "of": "a185efa7f057",
+    "back": "{who} wins. {loser} made three in a row.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.winsBySquare": {
+    "of": "13c97d4b3144",
+    "back": "{who} wins with a square",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.drawBothLines": {
+    "of": "a75970677493",
+    "back": "Draw. Both made a line at once.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.drawByLength": {
+    "of": "75a491658a93",
+    "back": "Draw. The game ran to the length it was given.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.drawByRepetition": {
+    "of": "d7f7d6f0ff0f",
+    "back": "Draw by repetition: the same position came round again, with the same side to move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.drawByEndgameCount": {
+    "of": "a186a438c802",
+    "back": "Draw. The ending was not won within the moves its rules allow.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.drawNoProgressRacing": {
+    "of": "7f57137d2431",
+    "back": "Draw by the no-progress rule: in {plies} moves, nobody got a piece any nearer home.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.drawNoProgressTaking": {
+    "of": "1a3f48ce64c2",
+    "back": "Draw by the {half}-move rule: {half} moves each with nothing taken and no man moved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.drawNoProgressMilling": {
+    "of": "578502ab5b00",
+    "back": "Draw by the fifty-move rule: {half} moves each with no man laid or taken.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.shootPrompt": {
+    "of": "b2b6f79365bf",
+    "back": "Now shoot an arrow: press a square your queen can reach along a line.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.winsByReached": {
+    "of": "74dc3fa01db5",
+    "back": "{who} won by reaching the far row.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.winsByJoined": {
+    "of": "c38053f92411",
+    "back": "{who} won by joining all their men.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.millPrompt": {
+    "of": "6281f09c64b7",
+    "back": "A mill. Take one of your opponent's men.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.winsByReduced": {
+    "of": "0c36d518e406",
+    "back": "{who} won: the other side is down to two men.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.drawNoProgressPlacing": {
+    "of": "4e8e3945e21e",
+    "back": "Draw by the sliding rule: {plies} moves since the last piece went down, and nobody won.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.drawNoMoves": {
+    "of": "afb26672911b",
+    "back": "Draw. Neither side had a move left.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.drawFull": {
+    "of": "1a60c027476a",
+    "back": "Draw. The board is full.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.fixedBy": {
+    "of": "b92a572442db",
+    "back": "Fixed by {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.penaltyStrict": {
+    "of": "fc7fbdadc432",
+    "back": "Loss of game, ignoring vacation days",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.rulesLocked": {
+    "of": "5f196dd47901",
+    "back": "The rules are fixed while a game is on. Start a new game to change them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.centreDiscs": {
+    "of": "d1f645264818",
+    "back": "Centre discs placed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.centreDiscsHint": {
+    "of": "85fc01ad3810",
+    "back": "Two of each colour start in the centre, as in Othello. Off, and the players lay the first four themselves, as in the 1880s game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.noDrawLimitCannotDraw": {
+    "of": "c5e27a00a0cd",
+    "back": "This game cannot end in a draw: one side always wins. There is no length to set.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "game.noDrawLimitTooSmall": {
+    "of": "9275fcd86928",
+    "back": "This board is too small to need a length. A game of this size is over well before any share of the board has been played.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.noReading": {
+    "of": "80e9056cfda6",
+    "back": "No reading in a game where stones move after they are placed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.idle": {
+    "of": "b94fe4a10ea9",
+    "back": "Are you still there?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.idleDetail": {
+    "of": "83228bc8f586",
+    "back": "Nothing has moved for a couple of minutes, so the clock is paused.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.idleConfirm": {
+    "of": "2527a9048e4b",
+    "back": "Still here",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.idleLeave": {
+    "of": "fbcebf2c8ac7",
+    "back": "I'm done for now",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.idleKept": {
+    "of": "b10a188f8fe7",
+    "back": "This game is kept. It will be here when you come back.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.idleLiveDetail": {
+    "of": "11c73db071a9",
+    "back": "Nothing has moved here for a couple of minutes. If this game has a clock, it is still running.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.idleLiveKept": {
+    "of": "b14f65892047",
+    "back": "This game is kept on the site. It will be here, as it stands, when you come back.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.idlePuzzleDetail": {
+    "of": "c4669df18a13",
+    "back": "Nothing has moved for a couple of minutes, so the clock is paused and the grid is covered.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.idleRaceDetail": {
+    "of": "8b07a01ef074",
+    "back": "Nothing has moved for a couple of minutes. A race's clock is the site's, and it is still running.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.idlePuzzleKept": {
+    "of": "8056edee11c1",
+    "back": "This puzzle is kept in your games. It will be here, as it stands, when you come back.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.idlePuzzleNotKept": {
+    "of": "57deae7b9375",
+    "back": "Without an account a puzzle lasts this page: leaving ends it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.idleRaceKept": {
+    "of": "6ece3fd11da0",
+    "back": "The race is kept on the site. Its link brings you back to it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.pass": {
+    "of": "73a47376a5ce",
+    "back": "Pass.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.forfeit": {
+    "of": "e512cf016f96",
+    "back": "Timed out",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.piece": {
+    "of": "630401b28e4b",
+    "back": "Piece in hand",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.nextPieces": {
+    "of": "a52d704cc3ac",
+    "back": "Coming next",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.rotatePiece": {
+    "of": "68eb90fa809e",
+    "back": "Rotate",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.flipPiece": {
+    "of": "3733e06a5224",
+    "back": "Flip",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.useSingle": {
+    "of": "a4a91ed47cf1",
+    "back": "Place a single",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.usePiece": {
+    "of": "0eebd9060210",
+    "back": "Place the piece",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.singlesLeft.one": {
+    "of": "b4dc00ec694f",
+    "back": "1 single left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "还剩1个单格"
+  },
+  "game.singlesLeft.other": {
+    "of": "0ae9e32c8c78",
+    "back": "{count} singles left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.noMoveLeft": {
+    "of": "645c25ffb2bd",
+    "back": "You have no legal move. Select Pass to let the other player continue.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.youHadNoMove": {
+    "of": "5ad218ff49ee",
+    "back": "You had no move, so your turn passed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.hadNoMoveToYou": {
+    "of": "a180cae68627",
+    "back": "{who} had no move, so the turn passed back to you.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.hadNoMove": {
+    "of": "ba4a12eb9634",
+    "back": "{who} has no legal move and passes this turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.headStartYours": {
+    "of": "8671d6fdd2ea",
+    "back": "Your head start: free turn {turn} of {of}, so it is your move again.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.headStartToYou": {
+    "of": "e441bab21443",
+    "back": "{who}'s head start: free turn {turn} of {of}, so your turn passed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.headStartWatched": {
+    "of": "35b59bf7022b",
+    "back": "{who}'s head start: free turn {turn} of {of}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.passTurn": {
+    "of": "73a47376a5ce",
+    "back": "Pass.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.piecePrompt": {
+    "of": "feecdcb1ece6",
+    "back": "Place the piece in hand: rotate or flip it, then click where its top-left corner goes.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.singlePrompt": {
+    "of": "504b6eccf461",
+    "back": "Lay one stone of your colour.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.notes": {
+    "of": "b778e307964f",
+    "back": "Notes",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.notesHint": {
+    "of": "6205a5e0b260",
+    "back": "Private. Kept in this browser and never sent to anyone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.notesPlaceholder": {
+    "of": "addb6fcef901",
+    "back": "What you are planning, what you noticed, what to try next time…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.placeAs": {
+    "of": "076609ad2123",
+    "back": "Place a stone as",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.makerBreakerRoles": {
+    "of": "fe5200e02b67",
+    "back": "{maker} is the Maker and wants a five of either colour; {breaker} is the Breaker and wants none.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.moveTime": {
+    "of": "7bb277f995a6",
+    "back": "Time per move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.moveTimeHint": {
+    "of": "55bcb6574534",
+    "back": "How long each player has for a move in a shared game. The clock starts when the other side moves.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.penalty": {
+    "of": "c7a924e5262f",
+    "back": "Running out of time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.penaltyTurn": {
+    "of": "12bca9d7f2c0",
+    "back": "Loses the turn. Three in a row lose the game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.penaltyGame": {
+    "of": "7ae8c44e8e89",
+    "back": "Loses the game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.penaltyTurnShort": {
+    "of": "3040e730198e",
+    "back": "Lose the turn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.penaltyGameShort": {
+    "of": "765a41dcd7d5",
+    "back": "Lose the game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.penaltyStrictShort": {
+    "of": "7ab0b6e5a413",
+    "back": "Lose the game, strictly",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.penaltyHint": {
+    "of": "65b5ba5b0c92",
+    "back": "In lenient mode, when your opponent times out, you can skip their turn or keep waiting. In strict mode, the player who times out immediately loses.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.allowResign": {
+    "of": "a9fad2ead636",
+    "back": "Allow resigning",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.allowResignHint": {
+    "of": "f5ba7792d145",
+    "back": "Either seat may give the game up. Off, and a game can only be won, drawn or timed out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.openSeat": {
+    "of": "45d38719dac6",
+    "back": "Open to anyone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.openSeatHint": {
+    "of": "07c58070bfbb",
+    "back": "Post the other seat on the games page. Whoever answers first sits down as White.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.mustMoveBy": {
+    "of": "0bae9faee266",
+    "back": "{name} must move by {when}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.nothingWaiting": {
+    "of": "fb07a01ed97b",
+    "back": "That was the last board waiting on you.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.yourGames": {
+    "of": "0a4b4c6f7c06",
+    "back": "Your games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.claimTurn": {
+    "of": "678068e92440",
+    "back": "Skip the opponent's turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.claimGame": {
+    "of": "dbd122df59d4",
+    "back": "Claim a win.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.claimHint": {
+    "of": "a2637916b38b",
+    "back": "Your opponent has timed out. You can make a claim or keep waiting and let them play the move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.claimTurnConfirm": {
+    "of": "5f7bab8c175d",
+    "back": "Skip the opponent's timed-out turn? If you confirm, it will be your turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.claimGameConfirm": {
+    "of": "f31217b49488",
+    "back": "Claim a win because your opponent timed out? Confirming ends the game and records a loss for them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.forfeitsNote": {
+    "of": "861d9ff1845e",
+    "back": "{count} turns have been lost to timeout, out of a limit of {limit}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.practiceLabel": {
+    "of": "e3e33f3ffbe7",
+    "back": "Practice board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.practiceLine": {
+    "of": "da5041a1042f",
+    "back": "Play both sides, take moves back, or paste a game in and walk through it. Nobody is sitting opposite, there is no clock, and nothing played here is rated — a board at one screen is kept as its own game, and a game you paste in is not kept at all.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.practiceReal": {
+    "of": "557119fbc7c5",
+    "back": "Start an actual game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.pasteLabel": {
+    "of": "be5e9cbb59b7",
+    "back": "Paste a game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.pasteButton": {
+    "of": "6c5818d2267c",
+    "back": "Load moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.pasteClear": {
+    "of": "bce2377283c2",
+    "back": "Clear",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.pastePlaceholder": {
+    "of": "29f199e0ea4c",
+    "back": "Paste a list of moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.pasteHint": {
+    "of": "7f53295e8793",
+    "back": "A list of moves, in most of the ways they are published — like {example}. Move numbers, line breaks and a result on the end are all fine.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.pasteNothing": {
+    "of": "8245e651339d",
+    "back": "Could not read any moves in that.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.pasteRead.one": {
+    "of": "f57e65b2d6f4",
+    "back": "Read 1 move as {format}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "按{format}读取了1步着法。"
+  },
+  "game.pasteRead.other": {
+    "of": "66bbe34b4c3b",
+    "back": "Read {count} moves as {format}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.pasteRefused": {
+    "of": "d7d49cd94a01",
+    "back": "Move {at} cannot be played in this game, so the board stops there.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.pasteFrom": {
+    "of": "9b6a4a82e39d",
+    "back": "From",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.pasteAnywhere": {
+    "of": "55cc191cd636",
+    "back": "Anywhere",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.pasteFromHint": {
+    "of": "b0c5eb565826",
+    "back": "On ItsYourTurn press 'show move list'; on GoldToken the moves are under Past Moves. Copy them and paste here — with this board set to the same size as the game first, since ItsYourTurn counts its rows from the bottom edge.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.formatCoordinates": {
+    "of": "354f8471df66",
+    "back": "coordinates",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.formatSquares": {
+    "of": "c1458e28766a",
+    "back": "Reversi squares",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.formatSgf": {
+    "of": "291e7b99ff74",
+    "back": "SGF",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.formatIyt": {
+    "of": "b7dca13e84b3",
+    "back": "an ItsYourTurn move list",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "game.formatGt": {
+    "of": "fe34768bba39",
+    "back": "a GoldToken move list",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

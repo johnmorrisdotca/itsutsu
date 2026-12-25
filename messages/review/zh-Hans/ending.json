@@ -1,0 +1,267 @@
+{
+  "ending.resign": {
+    "of": "5f03fecac809",
+    "back": "Resign",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.resignAsk": {
+    "of": "df55ba26b6b4",
+    "back": "Resign this game? The other side wins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.resignForTwo": {
+    "of": "a83637a6d000",
+    "back": "Resign this game for {name}? The other player wins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.resignForMany": {
+    "of": "d97428e6c604",
+    "back": "Resign this game for {name}? The table ends here, with nobody the winner.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.resigned": {
+    "of": "609bb976a2a9",
+    "back": "{name} resigned.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.resignedNobody": {
+    "of": "a9687a2ff1c3",
+    "back": "{name} resigned. The game ended where it stood, with nobody the winner.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.resignedWinners": {
+    "of": "d2ffeaf298ad",
+    "back": "{name} resigned. {winners} wins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.giveUp": {
+    "of": "e7f51b070eff",
+    "back": "Give up",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.giveUpAsk": {
+    "of": "b3d32dfbe49b",
+    "back": "Give up this game? It ends here, unsolved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.newGame": {
+    "of": "33c273264d87",
+    "back": "New game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.newGameAsk": {
+    "of": "7ea696331e9a",
+    "back": "Start a new game? The one in progress ends here and is not kept.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.newGameYes": {
+    "of": "04a2e51c8ffc",
+    "back": "Start a new game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.keepPlaying": {
+    "of": "748b5bd5d584",
+    "back": "Keep playing",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.newGameKeeps": {
+    "of": "2196419c9785",
+    "back": "Starts a new game. This one stays where it is, in My games.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.continue": {
+    "of": "b632fcd3ca64",
+    "back": "Continue →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.continueTo": {
+    "of": "9200b51196fa",
+    "back": "Continue {what} →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.doorEnds": {
+    "of": "2f9c72acc5dd",
+    "back": "New game ends the one in progress here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.doorKeeps": {
+    "of": "59272370cc43",
+    "back": "New game leaves the one in progress where it is.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.othersGoing.one": {
+    "of": "25bab6cbe2f6",
+    "back": "{others}{plus} other {game} game is going in My games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "“我的对局”中另有{others}{plus}局{game}正在进行"
+  },
+  "ending.othersGoing.other": {
+    "of": "25bab6cbe2f6",
+    "back": "{others}{plus} other {game} games are going in My games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.doorAsk": {
+    "of": "7ea696331e9a",
+    "back": "Start a new game? The one in progress ends here and is not kept.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.doorKeep": {
+    "of": "670ec25af841",
+    "back": "Keep it",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.resignFiled": {
+    "of": "e8c3ffe1b6c8",
+    "back": "Resign this game? The other side wins and it is filed in the record.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.cancel": {
+    "of": "2cd0f3be8738",
+    "back": "Cancel",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.cancelAsk": {
+    "of": "79c30d87ed40",
+    "back": "Cancel this game? Neither side has moved. Cancelling records no result and does not change ratings.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.couldNotDo": {
+    "of": "57aa2ddb3fbb",
+    "back": "That could not be done just now.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.leaveIt": {
+    "of": "c4b320d54ea4",
+    "back": "No, leave it",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.star": {
+    "of": "110846cfa2ff",
+    "back": "Star this game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.starWord": {
+    "of": "c3766b540139",
+    "back": "Star",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.starTitle": {
+    "of": "df35ba479f28",
+    "back": "Star it, to list it first in your finished games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.starred": {
+    "of": "ed12f60f1fb8",
+    "back": "Starred: take the star off",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.starredWord": {
+    "of": "0cd7bd093269",
+    "back": "Starred",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "ending.starredTitle": {
+    "of": "ce0342c92173",
+    "back": "Starred, listed first in your finished games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

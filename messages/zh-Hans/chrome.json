@@ -1,0 +1,67 @@
+{
+  "chrome": {
+    "stage": "测试版",
+    "betaTitle": "{site}处于测试阶段：几乎每天都有新东西上线，一些粗糙的地方仍在打磨。帮助测试的人会在这里得到感谢。",
+    "homeLink": "{site}首页",
+    "tagline": "五子棋，以及由它发展出来的游戏。",
+    "versionTitle": "版本{version}——已发布的内容",
+    "siteDescription": "{site}：五子棋、连珠、六子棋，以及线与格类游戏的整个系列。两位玩家，一个浏览器——或者两台设备，相隔一个代码。",
+    "strip": {
+      "label": "你的对局和排名",
+      "noGames": "没有进行中的对局",
+      "yourMove": "{count}局轮到你",
+      "going": "{count}局进行中",
+      "recordTitle": "等级分对局，对战真人和机器人",
+      "won": "胜",
+      "lost": "负",
+      "drawn": "和",
+      "level": "{level}级·{name}"
+    },
+    "menu": {
+      "account": "账号",
+      "inbox": "收件箱",
+      "profile": "个人资料",
+      "settings": "设置",
+      "whatsNew": "新动态→"
+    },
+    "offline": {
+      "intro": "你打开过的游戏会保存在这台设备上，以便离线玩。也可以趁还有信号，现在就把它们全部保存。",
+      "keepAll": "离线保存所有游戏",
+      "keeping": "正在把所有游戏保存到这台设备：已完成{done}/{total}页，目前{size}……",
+      "done": "所有游戏都已保存在这台设备上（{size}），所以每一个都可以在没有网络的情况下玩。",
+      "again": "重新保存",
+      "remove": "移除",
+      "ready": "可离线",
+      "readyTitle": "之前在这台设备上打开过，所以没有网络也能玩",
+      "notice": "你已离线。在{link}中标有“可离线”的游戏仍然可以在这里玩；实时对局、竞速和记录要等到恢复网络连接。",
+      "gamesList": "游戏列表"
+    },
+    "notFound": {
+      "title": "页面不存在",
+      "body": "这个地址没有对应的页面。可能是一个不存在的游戏，也可能是链接没有完整复制。",
+      "home": "首页"
+    },
+    "embed": {
+      "played": "{quantity, plural, other {已玩{count}局}}",
+      "black": "黑方",
+      "white": "白方",
+      "draw": "和棋",
+      "versus": "对",
+      "over": "共{count}局"
+    },
+    "famous": {
+      "step": "逐步查看这{count}步",
+      "moves": "着法",
+      "hide": "隐藏着法",
+      "thisGame": "这局游戏",
+      "notPlayed": "一局著名的对局，不是在{site}上下的。记录：",
+      "round": "第{round}轮",
+      "mosaicAlt": "{event}中{black}对{white}的每个局面",
+      "versus": "对",
+      "title": "著名对局",
+      "blurb": "锦标赛和历史上的对局，按本站自己的规则逐步重放。每一局都可以生成一张包含每个局面的图片——在你的浏览器中绘制。",
+      "source": "记录：",
+      "sourceName": "Andries Brouwer的围棋对局数据库，CWI（公有领域）"
+    }
+  }
+}

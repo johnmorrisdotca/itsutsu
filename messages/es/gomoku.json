@@ -1,0 +1,19 @@
+{
+  "gomoku": {
+    "seatOne": "Jugador 1",
+    "seatTwo": "Jugador 2",
+    "playerNumber": "Jugador {number}",
+    "obstacleNone": "Puede jugar en cualquier intersección.",
+    "obstacleHoshi": "Los puntos estrella están sellados. El tengen, en el centro, sigue abierto.",
+    "drawNone": "Sin límite. La partida termina cuando alguien gana o el tablero se llena.",
+    "drawHalf": "Tablas cuando se han jugado la mitad de jugadas que puntos tiene el tablero sin que nadie gane.",
+    "drawThreeQuarters": "Tablas cuando se han jugado tres cuartos de las jugadas que puntos tiene el tablero sin que nadie gane.",
+    "cells": "{count} celdas",
+    "hexagon": "un hexágono de {count} celdas",
+    "hexagram": "un hexagrama de {count} celdas",
+    "squareA": "un tablero de {size}×{size}",
+    "squareAn": "un tablero de {size}×{size}",
+    "shelfGuests": "{games} de otras familias",
+    "shelfBoth": "{games}, y {guests} de otras familias"
+  }
+}

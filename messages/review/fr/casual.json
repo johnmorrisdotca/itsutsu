@@ -1,0 +1,130 @@
+{
+  "casual.levels.one": {
+    "of": "ea9e3e4aed98",
+    "back": "{count} level",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.levels.other": {
+    "of": "5e21e86e8581",
+    "back": "{count} levels",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.stories.one": {
+    "of": "13dfcc4c9b96",
+    "back": "{count} story",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.stories.other": {
+    "of": "4d8dab2e1bd9",
+    "back": "{count} stories",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.offered": {
+    "of": "bdd2d3ba827a",
+    "back": "{levels} for solo play.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.boardLine": {
+    "of": "e7feb500e343",
+    "back": "{levels}. {board}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.line": {
+    "of": "5f70281e3cc9",
+    "back": "{levels} for solo play, without a leaderboard. Your progress is saved in your browser.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.source": {
+    "of": "ed5f5a9b156f",
+    "back": "On {site}: solo, without rating or points.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.levelOf": {
+    "of": "f696dc97c34b",
+    "back": "{word} {level} of {total}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.cardGoing": {
+    "of": "80338eb21c7f",
+    "back": "{word} {level} {going}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.familyLine": {
+    "of": "d57804f0db65",
+    "back": "{count}. Play solo, a minute or two per level. No rating, no leaderboard. Your browser saves the levels you have beaten.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.house.alone": {
+    "of": "09e535a7618b",
+    "back": "Play solo, with your fingertip or mouse, on a phone or computer. There is no leaderboard. Beating a level earns neither points nor experience.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.house.kept": {
+    "of": "9871ffa09ab7",
+    "back": "Your progress is saved in the browser you play in, including the completed levels and the current level in each game. It does not follow you from one device to another. If you clear the site data, you start from scratch.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.house.physics": {
+    "of": "cd9d253cec1f",
+    "back": "The physics is the Karakuri package's own and runs in your browser in fixed steps of a sixtieth of a second, with nothing random in it, so a level plays the same way every time and on every device.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.house.solved": {
+    "of": "1b37a016a3e9",
+    "back": "Every level can be beaten. Before keeping a level, we check that it can be completed, by searching for a solution or by playing it through.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "casual.house.restart": {
+    "of": "de17bf0f6a5a",
+    "back": "Restart begins the level again; Give up ends it unsolved; New game goes back to choose a level, and leaves the one you were on where it is.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

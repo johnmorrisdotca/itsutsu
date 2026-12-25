@@ -1,0 +1,15 @@
+{
+  "headstart": {
+    "stonesDescription": "Stones set on the star points before the first move. The other colour then moves first, and komi is half a point.",
+    "cornersDescription": "Discs of this colour on the corners before the first move, which nothing can ever turn.",
+    "menDescription": "Men taken off the other side's back row before the first move: odds of a man, as the clubs gave them.",
+    "fromGo": "Go",
+    "fromOthello": "Othello",
+    "fromDraughts": "Draughts",
+    "stones": "{quantity, plural, =1 {1 handicap stone} other {{count} handicap stones}}",
+    "corners": "{quantity, plural, =1 {1 corner} other {{count} corners}}",
+    "men": "{quantity, plural, =1 {a man off the other side} other {{count} men off the other side}}",
+    "freeTurn": "{quantity, plural, =1 {1 free turn} other {{count} free turns}}",
+    "described": "{colour} head start: {parts}"
+  }
+}

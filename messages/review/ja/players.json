@@ -1,0 +1,1828 @@
+{
+  "players.colPlayer": {
+    "of": "288054af6d19",
+    "back": "Player",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.colMember": {
+    "of": "75aa6fdc4848",
+    "back": "Member",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.colGame": {
+    "of": "fd2460833058",
+    "back": "Game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.colSite": {
+    "of": "27ffeb62f499",
+    "back": "Site",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.colLeader": {
+    "of": "adf5d434ee0b",
+    "back": "First place",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.colChampion": {
+    "of": "51b984249c92",
+    "back": "Champion",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.colPlayers": {
+    "of": "389485a87c70",
+    "back": "Number of people",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.colGames": {
+    "of": "996ee591303b",
+    "back": "Number of games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.colPlay": {
+    "of": "535523ceada7",
+    "back": "Game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.colPlayed": {
+    "of": "996ee591303b",
+    "back": "Number of games played",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.colWinRate": {
+    "of": "e1224ab1fa45",
+    "back": "Win rate",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.colStreak": {
+    "of": "dc39e9512505",
+    "back": "Streak",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.colRating": {
+    "of": "e26a8b0128bb",
+    "back": "Rating",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.colXp": {
+    "of": "6ab86fa3b08b",
+    "back": "Experience points",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.colTier": {
+    "of": "0231bd78c443",
+    "back": "Category",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.colJoined": {
+    "of": "041ef3e9eb87",
+    "back": "Joined",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.sortBy": {
+    "of": "f2218e17b287",
+    "back": "Sort by {label}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.sortedBy": {
+    "of": "3705a566f5d0",
+    "back": "{label}: sorted in {way} order. Pressing reverses it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.ascending": {
+    "of": "f760216f2a67",
+    "back": "ascending order",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.descending": {
+    "of": "85cf3de6d66f",
+    "back": "descending order",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.titlePlayed": {
+    "of": "c645d66ab0ad",
+    "back": "Every game counted here",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.titleWon": {
+    "of": "d510c94c849d",
+    "back": "The games won",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.titleLost": {
+    "of": "18622d490dc7",
+    "back": "The games lost",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.titleDrawn": {
+    "of": "c5450e8e702c",
+    "back": "The games drawn",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.noGamesYet": {
+    "of": "edbe7ed710e1",
+    "back": "No games yet",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.recordLine": {
+    "of": "932f8484469b",
+    "back": "{played} games · {won} wins {lost} losses {drawn} draws · win rate {rate} · {streak}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.figure": {
+    "of": "f694bb0fa25c",
+    "back": "{won} wins · {lost} losses · {drawn} draws",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.rated": {
+    "of": "e26a8b0128bb",
+    "back": "rating-",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.friendly": {
+    "of": "a07cf594656d",
+    "back": "friendly ",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.oneGame": {
+    "of": "e4d05e9d8a68",
+    "back": " (this game only)",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.againstBots": {
+    "of": "9c2c8059246a",
+    "back": "against-computer ",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.againstPeople": {
+    "of": "d8fe9e989b37",
+    "back": "against-person ",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.scopeWhat": {
+    "of": "ed02586cd339",
+    "back": "{pool}{rated}games{game}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.streakCounts": {
+    "of": "7622333af555",
+    "back": "It counts the {what} finished here, newest first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.streakCountsBy": {
+    "of": "bb38e9a1310e",
+    "back": "It counts {player}'s {what} finished here, newest first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.streakElsewhere": {
+    "of": "a32cf92ac9d8",
+    "back": "A streak is only ever counted from games played here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.playedCounts": {
+    "of": "5403d570fd45",
+    "back": "It counts the {what} finished here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.playedElsewhere": {
+    "of": "33fa4ea73d77",
+    "back": "Counted on another site. There are no games here to open.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.blankNoGames": {
+    "of": "bb8212175f3a",
+    "back": "There are no finished games yet, so there is no streak to show.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.blankNoRun": {
+    "of": "2a7b2137c1c1",
+    "back": "No streak is recorded for this row.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.unclaimedName": {
+    "of": "cf4857075c22",
+    "back": "A name that is nobody's yet. There is no member who has earned experience.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.xpLinkTitle": {
+    "of": "82993eca18d4",
+    "back": "Experience points earned on {site}, plus credit for games on other sites whose record is kept here. It opens the table that ranks everybody by it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.ipHeadTitle": {
+    "of": "8d285474fec7",
+    "back": "{site} Points: what this member has won. On the site-wide table, the site-wide amount; on a table for one game, that game's amount.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.botsPool": {
+    "of": "61ae5c1f157a",
+    "back": "A rating earned against computers. Computers are rated in a pool of their own.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.botsMark": {
+    "of": "5fe9c0fb811b",
+    "back": "Computers",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.chipEstablished": {
+    "of": "9c29dc0be734",
+    "back": "Established ratings",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.clauseEstablished": {
+    "of": "e518e718c5f2",
+    "back": "has an established rating",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.chipActive": {
+    "of": "655a2f10af83",
+    "back": "Recent activity",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.clauseActive": {
+    "of": "2aea1b575bf8",
+    "back": "has been seen within the past {days} days",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.remembered": {
+    "of": "31ad1a1616a0",
+    "back": "as you chose last time",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.dirLead": {
+    "of": "e0bc2c8efa4a",
+    "back": "Members are lined up by most recently seen, with the record their names have built up. Press a heading and it sorts by that column. The number beside a name is that person's level, and what led them to it is experience points. Please also see the {board} that ranks everyone by experience points. New members have a mark for two weeks. If you press the game button beside it, the game appears in the other person's list from the moment you start it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.dirBoard": {
+    "of": "9004b50db6db",
+    "back": "ranking table",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.dirNew": {
+    "of": "5e25a5438e87",
+    "back": "A newly joined member (within two weeks)",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.dirNewAria": {
+    "of": "12b19d3abd04",
+    "back": "new member",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.dirKeptMark": {
+    "of": "369dddc4075d",
+    "back": "It includes games from another site. They were copied down once and have not been updated since.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.dirScope": {
+    "of": "cc65a73afab7",
+    "back": "How much of these records to count",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.dirSortRefused": {
+    "of": "54fe8c9c2069",
+    "back": "The members list does not have that order, so it is arranged by who was seen last.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.dirKeptNote": {
+    "of": "0d9bd09c7cae",
+    "back": "{mark} It counts games from before {site}, on the sites written on that player's own page. {bold}. They were copied down by hand just once and are a record as of that day. Only what happens here is counted in real time. The rating and streak are always {site}'s alone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.dirNoUpdate": {
+    "of": "519c26808130",
+    "back": "These numbers are not updated",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.dirSortHere": {
+    "of": "c44ce4263c2b",
+    "back": "This order is by the number of games played here. A row with the mark is placed by its figure on {site}, not by the total shown.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.dirCount": {
+    "of": "3516eb1dac78",
+    "back": "Showing {shown} of {total} people",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.showNext": {
+    "of": "cafb2fd749cb",
+    "back": "Show the next {count} people",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.dirTop": {
+    "of": "a06c45a20215",
+    "back": "Back to the first page",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.dirOwnOrder": {
+    "of": "a497a2982869",
+    "back": "In order of most recently seen",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.filterLabel": {
+    "of": "5ac00929620c",
+    "back": "Conditions for leaving out",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.filterEstablishedTitle": {
+    "of": "0e081569d72b",
+    "back": "A rating is undecided for the first few games, and provisional until it settles.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.filterActiveTitle": {
+    "of": "9bf16836f44d",
+    "back": "People seen within the past {days} days. Computers are always included.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.listedAll": {
+    "of": "f0adaeac9394",
+    "back": "Showing {total} people",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.listedSome": {
+    "of": "3516eb1dac78",
+    "back": "Showing {shown} of {total} people",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.filteredBy": {
+    "of": "90b10e7b23fe",
+    "back": "Narrowed by",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.removeChip": {
+    "of": "8f14649cd0ec",
+    "back": "Remove {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.showEveryone": {
+    "of": "62be8183338d",
+    "back": "Show everyone",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.whoLabel": {
+    "of": "43d0c647cda8",
+    "back": "Which players to show",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.nobodyPerson": {
+    "of": "35eef29d8dfe",
+    "back": "There is no matching person yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.nobodyPersonWhere": {
+    "of": "5d2360e088e3",
+    "back": "There is not yet anyone who {clauses}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.nobodyComputer": {
+    "of": "c32f55cee73a",
+    "back": "There is no matching computer yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.nobodyComputerWhere": {
+    "of": "9a55dad78ac4",
+    "back": "There is not yet any computer that {clauses}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.nobodyAny": {
+    "of": "35eef29d8dfe",
+    "back": "There is no matching person yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.nobodyAnyWhere": {
+    "of": "5d2360e088e3",
+    "back": "There is not yet anyone who {clauses}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.hereLine": {
+    "of": "a9e2c0fceb19",
+    "back": "{now} in the last five minutes, {half} people in the last half hour.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.siteClock": {
+    "of": "3444e9d98051",
+    "back": "Site time: {time} UTC",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.hereMore": {
+    "of": "799671de8baf",
+    "back": "and {count} more people (last 30 minutes)",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.hereFewer": {
+    "of": "7c2158bc62a1",
+    "back": "show fewer",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.localThere": {
+    "of": "5a72b26974a3",
+    "back": "local time {time}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.buddyEmpty": {
+    "of": "de70b8eaee89",
+    "back": "There is no one yet. A buddy is someone you want to meet again. If you put a star on them on the {link} or on their own page, they line up here in order of most recently seen, with the games in progress and a game you can propose shown beside the name.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.membersList": {
+    "of": "2a108980c897",
+    "back": "members list",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.buddyCount.one": {
+    "of": "f0be4c3bd43d",
+    "back": "The people you play with, in order of most recently seen. {count} buddies.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "よく対局する人を最近見かけた順に並べています。仲間は{count}人です。"
+  },
+  "players.buddyCount.other": {
+    "of": "f0be4c3bd43d",
+    "back": "The people you play with, in order of most recently seen. {count} buddies.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.noGoing": {
+    "of": "e069161cb218",
+    "back": "no games in progress",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.goingYours": {
+    "of": "50cf8c63c646",
+    "back": "{going} games in progress ({yours} games on my move)",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.going": {
+    "of": "0ce0b9322981",
+    "back": "{going} games in progress",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.gamesTogether": {
+    "of": "29c5c868b29b",
+    "back": "record of games together",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.botsLead": {
+    "of": "62623b4ea3f1",
+    "back": "There are {graded} computers that play any game on this board, lined up from the gentlest to the strongest. They take a seat like anyone else, and the games count toward ratings. If you win, your rating goes up, and if you lose, it goes down. Computers have their own ratings from games against each other and against the people who play them. Because they are managed apart from the ranking table, a game against a computer never changes the ranking among people.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.botsLeadExperts": {
+    "of": "00ac5e880560",
+    "back": "There are {graded} computers that play any game on this board, lined up from the gentlest to the strongest. In addition there are {experts} specialist computers that each play only one game, and are the strongest here at that game. They take a seat like anyone else, and the games count toward ratings. If you win, your rating goes up, and if you lose, it goes down. Computers have their own ratings from games against each other and against the people who play them. Because they are managed apart from the ranking table, a game against a computer never changes the ranking among people.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.botsEmpty": {
+    "of": "600c8297d975",
+    "back": "No computers have been set up on this site yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.botsCaption": {
+    "of": "96877b6ac344",
+    "back": "Each computer also has its own page, just like anyone else. Press a name to see the games played. The list of everyone is the page for {link}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.playersLink": {
+    "of": "288054af6d19",
+    "back": "players",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.ladderLead": {
+    "of": "f591cbcf2cee",
+    "back": "Ratings are Elo, starting from 1600. The first few games are undecided, provisional until it settles, and established after 20 games. Press a heading to sort. There is also a ranking table for each game. Please see {link}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.champions": {
+    "of": "3f1972678f8a",
+    "back": "meijin (champions)",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.ladderSortRefused": {
+    "of": "bb1d90d9c785",
+    "back": "The ranking table does not have that order, so it is arranged by rating.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.ladderEmpty": {
+    "of": "0974645c1030",
+    "back": "Nobody has a rated game yet. A rated game is a game between two members. {link} and be the first on the ranking table.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.ladderFind": {
+    "of": "e87834000a29",
+    "back": "Find an opponent",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.ladderAll": {
+    "of": "5bf521d6bcbb",
+    "back": "All {total} people on the ranking table are shown.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.ladderLoading": {
+    "of": "d77fa3137bbd",
+    "back": "Showing {shown} of {total} people. Loading more…",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.ladderScroll": {
+    "of": "1a3efed2cac5",
+    "back": "Showing {shown} of {total} people. Scroll down and more will load.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.ladderCount": {
+    "of": "e9be92295f91",
+    "back": "{shown} of {total} people on the ranking table",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.ladderFailed": {
+    "of": "3c5ab1d755dd",
+    "back": "More could not be loaded just now. The link still works.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.ladderTop": {
+    "of": "db0f0ce8ca8d",
+    "back": "Back to the top of the ranking table",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.scopeLabel": {
+    "of": "9c89185adf60",
+    "back": "How much of this player's record to count",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.scopeOnTitle": {
+    "of": "c1967184abaa",
+    "back": "Every site played on is counted, this one included. If you uncheck it, it becomes this site only.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.scopeOffTitle": {
+    "of": "367d44900178",
+    "back": "Only this site is counted. If you check it, games on other sites are added.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.outcomeWon": {
+    "of": "23b967507640",
+    "back": "won",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.outcomeLost": {
+    "of": "316cdea7ad27",
+    "back": "lost",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.outcomeDrawn": {
+    "of": "897bb04486a1",
+    "back": "drawn",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.versus": {
+    "of": "1536131e7e51",
+    "back": "versus",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.anonymous": {
+    "of": "34a917cd44b0",
+    "back": "anonymous",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.somebody": {
+    "of": "4d212f9c677e",
+    "back": "somebody",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.colourBlack": {
+    "of": "680105f7f1c8",
+    "back": "black",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.colourWhite": {
+    "of": "3366645622a7",
+    "back": "white",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.wld": {
+    "of": "e1a6ae00e74c",
+    "back": "Won, lost, drawn",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.vsBots": {
+    "of": "5e77744a8f89",
+    "back": "Against computers",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.keptTitle": {
+    "of": "ec1f963e957e",
+    "back": "Saved games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.keptLine": {
+    "of": "6a84a9b27525",
+    "back": "{date} · {game} ({board}) · versus {opponent} · {colour}'s turn order · {result} · {source}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.keptStoryTitle": {
+    "of": "4336f4263203",
+    "back": "{date} · versus {opponent}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.keptStorySource": {
+    "of": "b37a3cd5748a",
+    "back": "A game played on {site}, kept here as a record",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.keptTailRemembered": {
+    "of": "501f24cebeae",
+    "back": "They never played on {site}. This record was not earned here but is kept.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.keptTailRememberedHere": {
+    "of": "4562910dbfb3",
+    "back": "This record was kept from before {site}. The same name has also played a real game here, so please see below.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.keptHereRemembered": {
+    "of": "bcaaafa56e47",
+    "back": "There are no games on {site}. This record was made elsewhere before this site existed, and is kept as it is without additions.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.keptTailHonorary": {
+    "of": "e6939ce705bf",
+    "back": "She never played on {site}. Her own record is kept here as an honorary member.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.keptTailHonoraryHere": {
+    "of": "187b7eeb966c",
+    "back": "Her own record is kept here as an honorary member of {site}. The same name has also played a real game here, so please see below.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.keptHereHonorary": {
+    "of": "d0560b8f855b",
+    "back": "There are no games on {site}. An honorary member has a record here without having played here. If she ever takes a seat, those games would appear here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.keptTailFallbackHere": {
+    "of": "d5ba5714b801",
+    "back": "Kept from before {site}. The same name has also played a real game here, so please see below.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.keptTailFallback": {
+    "of": "b83e4c4bdcd6",
+    "back": "A record from before {site}, kept alongside what they have since earned here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.playedAsLead": {
+    "of": "6847e05bf633",
+    "back": "Names played under:",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.alsoPlayedAsLead": {
+    "of": "2ea61c089701",
+    "back": "Other names played under:",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.playedAs": {
+    "of": "453cbd541ff4",
+    "back": "{handle} on {site}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.playedAsYears": {
+    "of": "0b489be699a9",
+    "back": "{handle} on {site} ({from} to {to})",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.alsoKept": {
+    "of": "fe54b939fbb7",
+    "back": ". A record from before {site}, in its own tab.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.rollLine": {
+    "of": "7f12cb495aa3",
+    "back": ": They have not played here, but {possessive} record on {sites} is kept.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.rollRemembered": {
+    "of": "30f6eba290df",
+    "back": "Remembering",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.rollHonorary": {
+    "of": "38014bed1d46",
+    "back": "Honorary members",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.legacyGame": {
+    "of": "fd2460833058",
+    "back": "Game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.legacyTotal": {
+    "of": "01fc1c55333c",
+    "back": "Total",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.legacyOpen": {
+    "of": "db8bf1df4ac7",
+    "back": "Look at {count} games one by one",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.legacyAgainst": {
+    "of": "9ac0c233f3fb",
+    "back": "Opponent:",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.legacyComments": {
+    "of": "6b9190f59aa3",
+    "back": "Comments",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.legacyBreakdown": {
+    "of": "070b10f793ef",
+    "back": "The breakdown goes only as far as what was recorded. The original site may hold more than what is copied here. The total above is the original site's own figure.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.legacyProfile": {
+    "of": "eda166405c0a",
+    "back": "Their profile on {site}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.legacyPlayedAs": {
+    "of": "4441a8b70f8b",
+    "back": "Played under the name {handle}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.legacyYears": {
+    "of": "dbaf99ae426c",
+    "back": " ({from} to {to})",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.legacyDaysOff": {
+    "of": "810b500bea5a",
+    "back": ". The days off are {days}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.legacyFigures": {
+    "of": "34ceda31ae94",
+    "back": "Every figure here is calculated from the record and none is stored, so it cannot disagree with the totals below. For the win rate, a draw counts as half a game won, the same as in the ratings on this site.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.titleFallback": {
+    "of": "288054af6d19",
+    "back": "Player",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.chaptersLabel": {
+    "of": "8afcba05186f",
+    "back": "Where this player's record was kept, and the history of how they earned experience points",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.seenEnough": {
+    "of": "e0f5925b05d1",
+    "back": "Would you like to play?",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.childClosed": {
+    "of": "084e64e84663",
+    "back": "Under 13: only the people on their own buddy list can propose a game to them or write them a letter.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.message": {
+    "of": "6a6f51869e3c",
+    "back": "Write a letter",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.xpHistory": {
+    "of": "d4acf02df21b",
+    "back": "The history of how this experience was earned",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.countingEverywhere": {
+    "of": "5590ed71bf3a",
+    "back": "All sites are counted ({count} of them), with the breakdown below. Ratings are {site}'s own; ratings earned on other sites are on a different scale, so they are not added.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.playingNow": {
+    "of": "e9ce9f871e35",
+    "back": "Playing now",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.versusLine": {
+    "of": "96b240a05c55",
+    "back": "{game} · versus {other}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.noGoingYet": {
+    "of": "403cc19c7212",
+    "back": "There are no games in progress.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.watch": {
+    "of": "7686a0c4d5dc",
+    "back": "watch",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.puzzlesTitle": {
+    "of": "bdc1bcd0b8eb",
+    "back": "Puzzles",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.noPuzzles": {
+    "of": "c797fb0825ac",
+    "back": "No puzzles have been finished here yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.puzzleSolves": {
+    "of": "00a0fc737100",
+    "back": "{count} problems finished →",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.allGamesYours": {
+    "of": "2b0f43039c26",
+    "back": "All my finished games →",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.allGamesTheirs": {
+    "of": "e755e959a45f",
+    "back": "All their finished games →",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.yourGamesTogether": {
+    "of": "d9af676e31a0",
+    "back": "All the games with me →",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.noGamesHere": {
+    "of": "2a2ac58ab1a4",
+    "back": "There are no finished games here yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.emptyNote": {
+    "of": "81dc6adc1abe",
+    "back": "There are no finished games yet. After the first game against another member ends, a rating appears.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.byGame": {
+    "of": "4f84e32a4fd7",
+    "back": "By game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.recentGames": {
+    "of": "3aa899ab033d",
+    "back": "Recent games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.replay": {
+    "of": "d25e1490afd4",
+    "back": "replay",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.giftsLine": {
+    "of": "b458b740d8c7",
+    "back": "About the clock: {text}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.giftsNone": {
+    "of": "cafb19c131dd",
+    "back": "there was never a need to give time",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.giftsGave.one": {
+    "of": "5aa7aafabf6d",
+    "back": "gave the opponent time in {count} games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "{count}局で相手に持ち時間を譲りました"
+  },
+  "players.giftsGave.other": {
+    "of": "5aa7aafabf6d",
+    "back": "gave the opponent time in {count} games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.giftsReceived": {
+    "of": "19b7fbc95a8c",
+    "back": "was given time in {count} games, and of those won {won} games and lost {lost} games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.moreFor": {
+    "of": "85e9cc4342b3",
+    "back": "More actions for {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.moreForBuddy": {
+    "of": "c02ebc88e43e",
+    "back": "More actions for {name} (buddy)",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.moreForIgnored": {
+    "of": "618818f4f3d6",
+    "back": "More actions for {name} (ignored)",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.moreForBoth": {
+    "of": "dc0052b7e83c",
+    "back": "More actions for {name} (buddy, ignored)",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.rowTitleBoth": {
+    "of": "d91dc2818168",
+    "back": "Make {name} a buddy, or ignore them",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.rowTitleBuddy": {
+    "of": "77eeccb6a201",
+    "back": "Make {name} a buddy",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.twoPools": {
+    "of": "b041f4ae6835",
+    "back": "The number of games and the record beside it count every finished game. Ratings are managed in two separate sets: {people} against people, and {bots} against computers. A game against a computer never moves the ranking among people, and a game against yourself counts toward neither.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.titleRatedPeople": {
+    "of": "5cc77c66b593",
+    "back": "Rated games against people",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.titleRatedBots": {
+    "of": "d6195354fc48",
+    "back": "Rated games against computers",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.localTime": {
+    "of": "d9f09c730730",
+    "back": "Local time {time}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.snapshotBold": {
+    "of": "0345e905556d",
+    "back": "This is not updated.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.snapshot": {
+    "of": "f6941c2d66c5",
+    "back": "{bold} The figures from other sites were copied down by hand just once, and are as of that day. They are not a real-time count, so games played there since are not included. Only what happens here is counted in real time. Bringing the rest up to date automatically is something we want to do but have not yet done.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.wholeTitle": {
+    "of": "c8f38f9ec8ab",
+    "back": "Overall",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.asHandle": {
+    "of": "48b9f303fd17",
+    "back": "as {handle}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.wholeStreakBlank": {
+    "of": "e7877e2daa1b",
+    "back": "These rows are the totals of one site, and a streak is about the order of games. Games on two sites are interleaved in time, so the row for each site does not form a streak.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.wholeEmpty": {
+    "of": "be98d54fd305",
+    "back": "Nothing has been recorded under this name anywhere yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.noCombined": {
+    "of": "09ab5dac2d83",
+    "back": "There is no combined rating, and there will not be one. Ratings from other sites differ in scale and in opponents, so adding or averaging them would produce a number that represents nothing. The number of games and wins can be added correctly, but ratings cannot.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.endsAlt": {
+    "of": "7f5922b36fb2",
+    "back": "How {games} ended",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.standingsEmpty": {
+    "of": "729f1a078827",
+    "back": "Nobody has a rated game of this yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.champEmpty": {
+    "of": "25c4cbceb0ba",
+    "back": "There are no rated games yet",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.champGamesTitle": {
+    "of": "a4405f3cae93",
+    "back": "The rated games this ranking table is made of",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.tabsLabel": {
+    "of": "d920353ece53",
+    "back": "Which kind of players to look at",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.champLead": {
+    "of": "3c370f4c03e8",
+    "back": "The player with the highest rating at each game right now. Ratings are separate for each game, and the {link} counts everything together.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.ladderWord": {
+    "of": "9004b50db6db",
+    "back": "ranking table",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.champViews": {
+    "of": "684945ebb05e",
+    "back": "How to read the champions table",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.viewFull": {
+    "of": "9652e7b5f699",
+    "back": "In full",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.viewSimple": {
+    "of": "f0ea80473af0",
+    "back": "Simple",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.buddiesNeedAccount": {
+    "of": "3fa53a0de22a",
+    "back": "A buddy is someone you want to meet again. Sign in and put a star on someone in the members list, and they line up here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.honorsLead": {
+    "of": "619e655f80f2",
+    "back": "These are players who never came here, and whose records from elsewhere are kept under their names. A kept record has no one on the other side of it. You cannot propose a game to them, and nothing can be fought for.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.strengthTitle": {
+    "of": "82d07e88c6b4",
+    "back": "Strength by game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.strengthLevel": {
+    "of": "8bf4ead6d74b",
+    "back": "even with {them} ({score})",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.strengthBeats": {
+    "of": "057bd6b39fcb",
+    "back": "{winner} wins more than {loser} ({score})",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.strengthNote": {
+    "of": "a9dddd7ef11e",
+    "back": "The games were actually played out here, {games} games per pairing with the sides alternating, under the same time budget a move gets in a real game. Measured on {on}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.kindOperator": {
+    "of": "c6be12134278",
+    "back": "Administrator",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.kindOperatorNote": {
+    "of": "7f5005c1e702",
+    "back": "Runs the site. Specified in the deployment settings, not in the members table.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.kindRobot": {
+    "of": "5fe9c0fb811b",
+    "back": "Computer",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.kindRobotNote": {
+    "of": "46dd5a89ce5e",
+    "back": "A program that plays, and is rated like anyone else.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.kindRemembered": {
+    "of": "30f6eba290df",
+    "back": "Remembering",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.kindRememberedNote": {
+    "of": "f2d7cf6f229c",
+    "back": "Their record is kept here, but the person is not here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.kindHonorary": {
+    "of": "88e38cb31284",
+    "back": "Honorary",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.kindHonoraryNote": {
+    "of": "c8f7f04593d0",
+    "back": "They never played here, and their own record is kept.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.kindKeptRecord": {
+    "of": "adbe9482553d",
+    "back": "Kept record",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.kindKeptRecordNote": {
+    "of": "6987dd27f7f6",
+    "back": "A record from before this site, with no account behind it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.kindSeed": {
+    "of": "eb4cbd69cb7b",
+    "back": "Initially registered",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.kindSeedNote": {
+    "of": "b4be4d211a59",
+    "back": "Registered when the site was prepared, not created by someone joining.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.kindTest": {
+    "of": "8a535a3f4dcd",
+    "back": "Test",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.kindTestNote": {
+    "of": "f530dd2eaf4e",
+    "back": "A simulated player made for testing, shown only to the administrator in Test mode.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.kindMember": {
+    "of": "75aa6fdc4848",
+    "back": "Member",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "players.kindMemberNote": {
+    "of": "f3b296eb4a3f",
+    "back": "An ordinary account.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

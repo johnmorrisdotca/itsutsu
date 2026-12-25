@@ -1,0 +1,13 @@
+{
+  "count": {
+    "gameKind": "{quantity, plural, other {게임 {count}개}}",
+    "gamePlayed": "{quantity, plural, other {{count}판}}",
+    "move": "{quantity, plural, other {{count}수}}",
+    "offer": "{quantity, plural, other {신청 {count}건}}",
+    "player": "{quantity, plural, other {{count}명}}",
+    "puzzle": "{quantity, plural, other {퍼즐 {count}개}}",
+    "step": "{quantity, plural, other {{count}단계}}",
+    "level": "{quantity, plural, other {{count}레벨}}",
+    "pair": "{quantity, plural, other {{count}쌍}}"
+  }
+}

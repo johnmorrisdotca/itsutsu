@@ -1,0 +1,8 @@
+{
+  "clock": {
+    "noneDescription": "好きなだけ考えられます。",
+    "blitzDescription": "持ち時間3分、そのあと10秒の秒読みが3回。",
+    "rapidDescription": "持ち時間10分、そのあと30秒の秒読みが3回。",
+    "classicalDescription": "持ち時間30分、そのあと1分の秒読みが5回。"
+  }
+}

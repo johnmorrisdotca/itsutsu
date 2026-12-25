@@ -1,0 +1,303 @@
+{
+  "pmaze": {
+    "blockBefore": "Der Block davor",
+    "blockAfter": "Der Block danach",
+    "blockLine": "Block {block} von {blocks} · Level {first}–{last}",
+    "ofCount": "von {count}",
+    "keptAccount": "Ihre gelösten Level werden in Ihrem Konto gespeichert.",
+    "keptBrowser": "Ihre gelösten Level werden in diesem Browser gespeichert. Registrieren Sie sich, dann werden sie in einem Konto gespeichert.",
+    "startLevel": "Level {level} starten",
+    "levelLocked": "Level {level} ist gesperrt",
+    "firstUnfinished": "Level {level} ist das erste, das Sie noch nicht geschafft haben.",
+    "playFirst": "Level {level} spielen, das erste, das Sie noch nicht geschafft haben",
+    "shut": "Level {level} bei {size} öffnet sich, wenn jedes Level in Block {block} (Level {first}–{last}) gelöst ist.",
+    "preview": {
+      "open": "Level {level} von {count} bei {size}: noch nicht gelöst.",
+      "solved": "Level {level} von {count} bei {size}: gelöst, Bestzeit {time}.",
+      "locked": "Level {level} von {count} bei {size}: gesperrt, bis jedes Level von Block {block} gelöst ist.",
+      "tobiishiOpen": "Level {level} von {count} bei {size}: {board}, {goal}. Noch nicht gelöst.",
+      "tobiishiSolved": "Level {level} von {count} bei {size}: {board}, {goal}. Gelöst, Bestzeit {time}."
+    },
+    "tally": "{what}: {done} von {count} gelöst.",
+    "tallyBlocks": "{what}: {done} von {count} gelöst. Sobald alle 16 Level eines Blocks gelöst sind, wird der nächste Block freigeschaltet.",
+    "smallerBoards": "← Kleinere Bretter, ab {size}",
+    "biggerBoards": "Größere Bretter, bis {size} →",
+    "zoomGroup": "Zoom",
+    "zoomIn": "Hineinzoomen",
+    "zoomOut": "Herauszoomen",
+    "zoomBoard": "Brett zoomen",
+    "wholeBoard": "Ganzes Brett",
+    "theLine": "Die Linie",
+    "theJumps": "Die Sprünge",
+    "howToPlay": "So spielt man",
+    "options": {
+      "legendSolid": "Körper",
+      "legendSize": "Größe",
+      "legendLength": "Länge",
+      "kindOfBoard": "Art des Bretts",
+      "pieces": "Teile"
+    },
+    "count": {
+      "cell": "{quantity, plural, =1 {{count} Zelle} other {{count} Zellen}}",
+      "peg": "{quantity, plural, =1 {{count} Stift} other {{count} Stifte}}"
+    },
+    "meikyuu": {
+      "shelfTall": "Hoch, für ein aufrecht gehaltenes Handy",
+      "shelfColossal": "Kolossal, etwa zehntausend Zellen: ein quadratischer Quader, dann ein hoher",
+      "shelfSolid": "Über einem Spielwürfel: alle fünf Größen von jedem zusammen",
+      "shelfShapes": "Über einer Form: alle fünf Größen von jeder zusammen",
+      "moreSolids": "Weitere Körper: {to} →",
+      "solidShelfOne": "d3 bis d8",
+      "solidShelfTwo": "d10 bis d16",
+      "solidShelfThree": "d20 bis d30",
+      "solidShelfFour": "Kugel, Quader, Kreuz, Ring",
+      "solidShelfFive": "Torus, Stern, Herz",
+      "colourSample": "Ein kleines Labyrinth in diesen Farben",
+      "cellsSays": "Wie viele Zellen das Labyrinth hat: Je mehr es sind, desto mehr gibt es zu sehen, und die größeren werden gezoomt.",
+      "score": "{says} Dieses bringt {score}."
+    },
+    "tobiishi": {
+      "boardSays": "Das Brett, auf dem dieses Level gespielt wird.",
+      "goalSays": "Das Zielloch für den letzten Stift ist mit einem gestrichelten Ring markiert.",
+      "pegsSays": "So viele Stifte liegen anfangs auf dem Brett. Pro Sprung wird ein Stift entfernt. Sie brauchen also einen Sprung weniger als Stifte, damit genau einer übrig bleibt.",
+      "peg": "Stift {x}, {y}",
+      "hole": "Leeres Loch {x}, {y}",
+      "goal": "Ziel",
+      "legal": "kann angesprungen werden",
+      "board": "Brett {name}"
+    },
+    "tsunagi": {
+      "withPortals": "{size}×{size} mit Portalen",
+      "attempt": "{quantity, plural, =1 {· {count} Versuch} other {· {count} Versuche}}",
+      "notJoined": "{quantity, plural, =1 {{count} Paar ist noch nicht verbunden: Seine Murmeln blinken.} other {{count} Paare sind noch nicht verbunden: Ihre Murmeln blinken.}}",
+      "allJoined": "{quantity, plural, =1 {Jedes Paar ist verbunden; {count} Zelle ist noch leer.} other {Jedes Paar ist verbunden; {count} Zellen sind noch leer.}}",
+      "joinedEmpty": "{quantity, plural, =1 {Jedes Paar verbunden; {count} Zelle ist noch leer.} other {Jedes Paar verbunden; {count} Zellen sind noch leer.}}",
+      "progress": "{joined} von {pairs} verbunden · {percent} % des Bretts",
+      "strokesLeft": "{quantity, plural, =1 {Noch {left} von {count} Strich.} other {Noch {left} von {count} Strichen.}}",
+      "outOfStrokes": "Keine Striche mehr. Starten Sie neu, um es erneut zu versuchen.",
+      "noteOff": "Die Explosionen sind ausgeschaltet. Die Lösung zählt, bringt aber keine Punkte und schaltet den nächsten Block nicht frei.",
+      "noteSoft": "Explosionen sind abgeschwächt, wie bei der Einrichtung gewählt: Eine Lösung zählt, bringt aber keine Punkte.",
+      "noteSoftCheat": "Explosionen sind abgeschwächt, wie bei der Einrichtung gewählt, und Schummeln wurde genutzt: Eine Lösung zählt, bringt aber keine Punkte.",
+      "noteCheat": "Schummeln wurde genutzt: Eine Lösung zählt, bringt aber keine Punkte.",
+      "boomNext": "Der nächste Strich löst eine Explosion aus.",
+      "boomIn": "{quantity, plural, =1 {Eine Explosion in {count} Strich.} other {Eine Explosion in {count} Strichen.}}",
+      "blast": "Knall! Eine Linie wurde gelöscht und die daneben auf die Hälfte zurückgeschnitten.",
+      "boom": "Bumm! Eine Linie wurde auf die Hälfte zurückgeschnitten.",
+      "howTo": "Drücken Sie auf eine Murmel und ziehen Sie sie zu ihrem Partner. Ziehen Sie zurück, um eine Linie zu verkürzen; tippen Sie eine Murmel an, um sie zu löschen.",
+      "cheatSays": "Zeichnet eine unfertige Linie. Eine Lösung, die dies genutzt hat, bringt keine Punkte.",
+      "solvedAlready": "Sie haben dieses Level gelöst. Dies ist Ihr fertiges Brett.",
+      "solvedAlreadyBest": "Dieses Level ist gelöst. Hier sehen Sie Ihr fertiges Brett. Ihre Bestzeit: {time}.",
+      "restartAgain": "Mit „Neu starten“ beginnen Sie mit einem leeren Brett.",
+      "restartAttempt": "Mit „Neu starten“ beginnen Sie Versuch {count} mit einem leeren Brett.",
+      "explosionsLegend": "Explosionen in passenden Leveln",
+      "explosionsAria": "Explosionen",
+      "cheatingAria": "Schummeln",
+      "explosions": {
+        "on": "Normal",
+        "soft": "Schwächer",
+        "off": "Aus"
+      },
+      "cheats": {
+        "off": "Kein Schummeln",
+        "allowed": "Schummeln erlauben"
+      },
+      "costSoft": "Ein Level, das mit abgeschwächten Explosionen gelöst wurde, zählt, bringt aber keine Punkte und steht nicht in der Tabelle der Schnellsten.",
+      "costOff": "Ein Level, das ohne Explosionen gelöst wurde, zählt, bringt aber keine Punkte und steht nicht in der Tabelle der Schnellsten; ohne Explosionen öffnet es nicht den nächsten Block.",
+      "costCheat": "Schummeln zeichnet eine unfertige Linie. Ein Level, das mit Schummeln gelöst wurde, zählt, bringt aber keine Punkte und steht nicht in der Tabelle der Schnellsten.",
+      "costSoftCheat": "Schummeln zeichnet eine unfertige Linie. Ein Level, das mit abgeschwächten Explosionen oder mit Schummeln gelöst wurde, zählt, bringt aber keine Punkte und steht nicht in der Tabelle der Schnellsten.",
+      "costOffCheat": "Schummeln zeichnet eine unfertige Linie. Ein Level, das ohne Explosionen oder mit Schummeln gelöst wurde, zählt, bringt aber keine Punkte und steht nicht in der Tabelle der Schnellsten; ohne Explosionen öffnet es nicht den nächsten Block.",
+      "marks": {
+        "colours": "Farben",
+        "numbers": "Zahlen"
+      },
+      "fill": {
+        "marbles": "Murmeln",
+        "lines": "Linien"
+      },
+      "set": {
+        "classic": "Klassisch",
+        "portals": "Portale"
+      },
+      "joinBy": "Paare erkennen an",
+      "fillWith": "Jede Linie füllen mit",
+      "levelsAria": "Level",
+      "moveZoom": "Brett verschieben und zoomen",
+      "sizePortals": "{size}×{size} Portale",
+      "cell": {
+        "marble": "Murmel {n}",
+        "line": "Linie {n}",
+        "blocked": "blockiert",
+        "bridge": "Brücke",
+        "empty": "leer",
+        "waypoint": "Wegpunkt für Linie {n}",
+        "portal": "Portal {mark}"
+      }
+    },
+    "pad": {
+      "up": "Ansicht nach oben verschieben",
+      "down": "Ansicht nach unten verschieben",
+      "left": "Ansicht nach links verschieben",
+      "right": "Ansicht nach rechts verschieben",
+      "hideArrows": "Pfeile ausblenden",
+      "showArrows": "Pfeile einblenden",
+      "arrows": "Pfeile",
+      "turn": "Drehen",
+      "turnAria": "Den Tisch um eine Vierteldrehung im Uhrzeigersinn drehen, jedes Plättchen bleibt aufrecht",
+      "turnTitle": "Den Tisch um eine Vierteldrehung im Uhrzeigersinn drehen",
+      "moveZoomTable": "Tisch verschieben und zoomen"
+    },
+    "chip": {
+      "marksOf": "{marks} von 5",
+      "new": "Neu: {things}"
+    },
+    "pick": {
+      "group": "Level {first} bis {last}",
+      "solvedAria": ", gelöst in {time}",
+      "lockedAria": ", gesperrt",
+      "nextAria": ", als Nächstes",
+      "teaches": ", lehrt {words}",
+      "test": ", der Test des Blocks",
+      "attempts": "{quantity, plural, =1 {, {count} Versuch} other {, {count} Versuche}}",
+      "bestTitle": ": Bestzeit {time}",
+      "lockedTitle": ": gesperrt",
+      "tagNew": "Neu",
+      "tagTest": "Test"
+    },
+    "suido": {
+      "board": "Suido-Brett, {width} mal {height}",
+      "bare": "{where}: freier Boden",
+      "end": "{where}: Endstück",
+      "straight": "{where}: gerades Stück",
+      "elbow": "{where}: Winkelstück",
+      "tee": "{where}: T-Stück",
+      "cross": "{where}: Kreuzstück",
+      "pump": "Pumpe",
+      "drain": "Abfluss",
+      "locked": "gesperrt",
+      "bigPart": "Teil eines größeren Rohrstücks, das sich nur als Ganzes drehen lässt",
+      "block": "dreht sich mit seinem Block",
+      "open": "offen nach {sides}",
+      "north": "Norden",
+      "east": "Osten",
+      "south": "Süden",
+      "west": "Westen"
+    },
+    "guide": {
+      "ground": {
+        "name": "Boden",
+        "text": "Freier Boden, nichts darauf. Nur Bretter, bei denen das Wasser nicht jedes Teil erreichen muss, haben ihn, und er wird nie gedreht."
+      },
+      "end": {
+        "name": "Endstück",
+        "text": "Eine Öffnung: ein Rohr, das aufhört. Es zeigt in eine von vier Richtungen. Wo immer das Wasser ein Ende erreicht, muss die Öffnung auf die Öffnung eines Nachbarteils treffen, sonst läuft das Wasser aus."
+      },
+      "straight": {
+        "name": "Gerade",
+        "text": "Zwei Öffnungen auf gegenüberliegenden Seiten. Tippen Sie darauf, um zwischen waagerecht und senkrecht zu wechseln."
+      },
+      "elbow": {
+        "name": "Winkel",
+        "text": "Zwei Öffnungen auf benachbarten Seiten bilden einen Winkel. Das Stück lässt sich in vier Richtungen drehen."
+      },
+      "tee": {
+        "name": "T-Stück",
+        "text": "Drei Öffnungen, ein Rohr, das sich verzweigt. Es zeigt in eine von vier Richtungen, und das Wasser teilt sich daran."
+      },
+      "cross": {
+        "name": "Kreuzung",
+        "text": "Vier Öffnungen verbinden alle vier Nachbarfelder. In jeder Drehung sieht das Kreuz gleich aus."
+      },
+      "pump": {
+        "name": "Pumpe",
+        "text": "Woher das Wasser kommt, gezeichnet als Tropfen in einer dunkelblauen Scheibe auf einem Teil. Eine Pumpe darf auf jedem Teil außer Boden sitzen und wird wie dieses gedreht. Ein Brett hat eine Pumpe oder mehrere, und jede Pumpe füllt ihre eigenen Rohre."
+      },
+      "drain": {
+        "name": "Abfluss",
+        "text": "Wo das Wasser enden muss, eine runde Schale auf einem Teil, die sich füllt, wenn das Wasser sie erreicht. Auf einem Brett mit Abflüssen muss das Wasser jeden Abfluss erreichen, und Teile, die es nicht braucht, dürfen trocken bleiben und in beliebiger Richtung liegen."
+      },
+      "pumpAndDrain": {
+        "name": "Pumpe zu Abfluss",
+        "text": "Eine Pumpe und ein Abfluss mit verbundenen Öffnungen: Das Wasser läuft von dem einen zum anderen und füllt beide. Das ist das ganze Spiel: Drehen Sie die Teile, bis jeder Abfluss erreicht ist und nichts leckt."
+      },
+      "locked": {
+        "name": "Gesperrtes Teil",
+        "text": "Ein Teil, das sich nicht drehen lässt, gekennzeichnet durch ein kleines Vorhängeschloss. Es bleibt, wie das Brett es vorgibt, ist also ein fester Punkt, von dem aus Sie arbeiten können."
+      },
+      "wall": {
+        "name": "Wand",
+        "text": "Ein dicker Balken auf der Kante zwischen zwei Zellen, den das Wasser nicht überqueren kann: Zwei Teile, die einander darüber gegenüberliegen, verbinden sich nicht."
+      },
+      "wrap": {
+        "name": "Verbundene Ränder",
+        "text": "Der gestrichelte rote Rand verbindet jeweils zwei gegenüberliegende Seiten. Ein Rohr, das an einer Seite hinausführt, kommt auf der gegenüberliegenden Seite wieder herein."
+      },
+      "bigSnake": {
+        "name": "Großes Teil: ein Rohr, eine Öffnung",
+        "text": "Ein Quadrat aus vier Zellen, das ein Teil ist, mit einem Rohr darin, das sich windet und aufhört: eine einzige Öffnung. Es dreht sich als Ganzes, jeweils ein Viertel."
+      },
+      "bigHairpin": {
+        "name": "Großes Teil: eine Haarnadel",
+        "text": "Ein Rohr, das hineingeht und gleich wieder hinausführt, sodass beide Öffnungen nebeneinander an einer Kante des Quadrats liegen."
+      },
+      "bigTwoStraights": {
+        "name": "Großes Teil: zwei Rohre nebeneinander",
+        "text": "Zwei Rohre, die aneinander vorbeilaufen und sich nie treffen, so nah sie auch sind: Das Wasser in einem erreicht das andere nie. Vier Öffnungen, zwei auf jeder von zwei gegenüberliegenden Seiten. Es zeigt in zwei Richtungen."
+      },
+      "bigTwoElbows": {
+        "name": "Großes Teil: eine Ecke in einer anderen",
+        "text": "Zwei Rohre, jedes eine Ecke, das eine biegt im anderen ab. Sie treffen sich nie. Vier Öffnungen, auf zwei Seiten, die sich treffen."
+      },
+      "bigThroughAndBranch": {
+        "name": "Großes Teil: ein Rohr durch, eines verzweigt",
+        "text": "Ein Rohr läuft gerade durch das Quadrat, während das andere zur Seite abzweigt. Sechs Öffnungen, zwei auf jeder von drei Seiten."
+      },
+      "bigHairpinOverStraight": {
+        "name": "Großes Teil: eine Haarnadel und ein gerades Rohr",
+        "text": "Ein U-förmiges Rohr mit beiden Öffnungen an einer Kante und ein gerades Rohr, das auf der gegenüberliegenden Seite des Quadrats verläuft. Sie treffen sich nie."
+      },
+      "bigBranchAndStraight": {
+        "name": "Großes Teil: ein verzweigtes und ein gerades Rohr",
+        "text": "Ein Rohr, das hereinkommt, sich verzweigt und bei dem ein Zweig im Quadrat endet, neben einem Rohr, das gerade hindurchläuft."
+      },
+      "bigTwoStubbedPipes": {
+        "name": "Großes Teil: zwei Rohre mit einem Stummel innen",
+        "text": "Zwei Rohre mit je zwei Öffnungen. Jedes ist ein T-Stück, dessen einer Zweig im Quadrat endet."
+      },
+      "bigThreePipes": {
+        "name": "Großes Teil: drei Rohre, je eine Öffnung",
+        "text": "Drei getrennte Rohre in einem Quadrat aus vier Zellen: zwei kurze Stummel und ein längeres, das hineingeht und innen endet. Keines ist mit einem anderen verbunden."
+      },
+      "bigThreePipesTwoOpenings": {
+        "name": "Großes Teil: drei Rohre, je zwei Öffnungen",
+        "text": "Drei getrennte Rohre mit je zwei Öffnungen: zwei einfache Ecken und ein Rohr mit einem Zweig, der im Quadrat endet."
+      },
+      "bigCrossingAndStub": {
+        "name": "Großes Teil: innen eine Kreuzung, und ein Stummel",
+        "text": "Ein Rohr mit sechs Öffnungen, ein Kreuz und T-Stücke, die im Quadrat verbunden sind, und daneben ein eigener Stummel."
+      },
+      "bigGrid": {
+        "name": "Großes Teil: ein Gitter aus Kreuzungen",
+        "text": "Ein Rohr mit acht Öffnungen, dem Höchstwert eines Quadrats: Jede Zelle ist ein T-Stück oder ein Kreuz, sodass das Wasser darin in jede Richtung geht."
+      },
+      "bigTwoTeePipes": {
+        "name": "Großes Teil: zwei Rohre aus T-Stücken",
+        "text": "Zwei Rohre mit je vier Öffnungen, jede Zelle ein T-Stück: insgesamt acht Öffnungen, und Wasser, das nie von einem Rohr ins andere gelangt."
+      },
+      "blockTurn": {
+        "name": "Drehbarer Block",
+        "text": "Vier gewöhnliche Teile, eine Ecke, ein Ende, eine Gerade und ein T-Stück, die sich nicht einzeln drehen lassen. Antippen dreht das ganze Quadrat um ein Viertel, und jedes Teil wandert beim Drehen auf den nächsten Platz, wie ein größeres Teil, das innen nicht verbunden ist."
+      },
+      "title": "Die Teile",
+      "lead": "Jedes Teil in Suido, gezeichnet genau so, wie es auf dem Brett aussieht. Antippen dreht ein gewöhnliches Teil um ein Viertel; ein großes Teil und ein Block drehen sich als ein Quadrat.",
+      "groupTurn": "Teile, die Sie drehen",
+      "groupWater": "Wo das Wasser beginnt und endet",
+      "groupTwist": "Was ein Brett hinzufügt",
+      "groupBlock": "Im Block drehbar",
+      "bigTitle": "Große Teile",
+      "bigLead": "Ein großes Teil füllt vier Felder und wird als ein Teil gedreht. Darin liegen ein, zwei oder drei getrennte Rohre: Wasser in einem erreicht ein anderes nie, so nah sie auch verlaufen. Dies sind einige der 699 Formen, die ein großes Teil haben kann.",
+      "familiesTitle": "Jede Familie großer Teile",
+      "familiesLead": "Eine Familie sind die großen Teile, deren Rohre dieselbe Anzahl an Öffnungen haben: 2+2 sind zwei Rohre mit je zwei Öffnungen, und 1+1+1 sind drei Rohre mit je einer Öffnung. Es gibt 32 Familien, und jedes Bild ist eine Form ihrer Familie, mit der Zahl ihrer Formen.",
+      "family": "{family} · {count}"
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "count.gameKind.one": {
+    "of": "e42ca5d9a89f",
+    "back": "{count} game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "{count}ゲーム"
+  },
+  "count.gameKind.other": {
+    "of": "e42ca5d9a89f",
+    "back": "{count} games.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "count.gamePlayed.one": {
+    "of": "4bc6ebe3af20",
+    "back": "{count} game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "{count}局"
+  },
+  "count.gamePlayed.other": {
+    "of": "4bc6ebe3af20",
+    "back": "{count} games.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "count.move.one": {
+    "of": "0d30cba90b06",
+    "back": "{count} move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "{count}手"
+  },
+  "count.move.other": {
+    "of": "0d30cba90b06",
+    "back": "{count} moves.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "count.offer.one": {
+    "of": "0c377374c187",
+    "back": "{count} request to play a game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "{count}件の対局申し込み"
+  },
+  "count.offer.other": {
+    "of": "0c377374c187",
+    "back": "{count} requests to play a game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "count.player.one": {
+    "of": "9e49cb9a9086",
+    "back": "{count} person.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "{count}人"
+  },
+  "count.player.other": {
+    "of": "9e49cb9a9086",
+    "back": "{count} people.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "count.puzzle.one": {
+    "of": "ea8a14d5b72b",
+    "back": "{count} puzzle.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "{count}問"
+  },
+  "count.puzzle.other": {
+    "of": "ea8a14d5b72b",
+    "back": "{count} puzzles.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "count.step.one": {
+    "of": "8058d404cbcd",
+    "back": "{count} step.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "{count}手順"
+  },
+  "count.step.other": {
+    "of": "8058d404cbcd",
+    "back": "{count} steps.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "count.level.one": {
+    "of": "63737d115d10",
+    "back": "{count} level.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "{count}レベル"
+  },
+  "count.level.other": {
+    "of": "63737d115d10",
+    "back": "{count} levels.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "count.pair.one": {
+    "of": "a4e8780b1de4",
+    "back": "{count} pair.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "{count}組"
+  },
+  "count.pair.other": {
+    "of": "a4e8780b1de4",
+    "back": "{count} pairs.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "feed": {
+    "title": "Feed",
+    "homeLink": "Your feed",
+    "lead": "What you and your buddies have been playing lately, newest first.",
+    "leadEveryone": "Games finished here lately, the games that are new, and the site's news: firsts, new leaders and best times. Only bots and members who have said they are 18 or over are named.",
+    "tabMine": "You and your buddies",
+    "tabEveryone": "Everyone",
+    "tabsLabel": "Whose activity to show",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "won": {
+      "you": "You beat {other} at {game}",
+      "named": "{who} beat {other} at {game}"
+    },
+    "lost": {
+      "you": "You lost to {other} at {game}",
+      "named": "{who} lost to {other} at {game}"
+    },
+    "drawn": {
+      "you": "You drew with {other} at {game}",
+      "named": "{who} drew with {other} at {game}"
+    },
+    "started": {
+      "you": "You started a game of {game} against {other}",
+      "named": "{who} started a game of {game} against {other}"
+    },
+    "waiting": {
+      "you": "You started a game of {game}, waiting for somebody to sit down",
+      "named": "{who} started a game of {game}, waiting for somebody to sit down"
+    },
+    "xp": {
+      "you": "You earned {xp}",
+      "named": "{who} earned {xp}"
+    },
+    "ip": {
+      "you": "You won {ip}",
+      "named": "{who} won {ip}"
+    },
+    "credited": {
+      "you": "You were credited {xp} for games played on other sites",
+      "named": "{who} was credited {xp} for games played on other sites"
+    },
+    "level": {
+      "you": "You reached level {level}, {name}",
+      "named": "{who} reached level {level}, {name}"
+    },
+    "puzzleOne": {
+      "you": "You solved a {game} puzzle",
+      "named": "{who} solved a {game} puzzle"
+    },
+    "puzzleMany": {
+      "you": "You solved {count} {game} puzzles",
+      "named": "{who} solved {count} {game} puzzles"
+    },
+    "news": {
+      "firstGameWon": "{game} was played here for the first time: {who} beat {other}",
+      "firstGameDrawn": "{game} was played here for the first time: {who} drew with {other}",
+      "firstGame": "{game} was played here for the first time",
+      "firstPlace": "{who} took first place at {game}",
+      "botBeaten": "{who} beat {other} at {game}, the first person here to",
+      "botBeatenNobody": "{other} was beaten at {game} for the first time",
+      "firstWin": "{who}'s first win here, at {game}",
+      "firstLoss": "{who}'s first loss here, at {game}",
+      "bestTime": "A new best time at {game} {board}: {who}, {time}",
+      "bestTimeNobody": "A new best time at {game} {board}: {time}"
+    },
+    "added": "New here: {games}",
+    "seeGame": "See the game",
+    "seeLadder": "See the ladder",
+    "seeFastest": "See the fastest times",
+    "seeSolves": "See their solves",
+    "somebody": "somebody",
+    "emptyMine": "Nothing here yet. When you or a buddy start or finish a game, earn XP, reach a level or solve a puzzle, it shows here, newest first.",
+    "emptyEveryone": "Nothing here yet: no games finished lately between players this tab may show, no new games and no news.",
+    "beFirst": "Be the first to play →",
+    "findBuddies": "Find buddies →"
+  }
+}

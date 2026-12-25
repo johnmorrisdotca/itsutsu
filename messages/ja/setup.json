@@ -1,0 +1,19 @@
+{
+  "setup": {
+    "opening": "開局ルール",
+    "ratings": "レーティング",
+    "rated": "レーティング対局",
+    "ratedMeans": "結果が双方のレーティングに反映されます。",
+    "friendly": "親善対局",
+    "friendlyMeans": "対局そのものを楽しむ一局です。レーティングは変動しません。",
+    "opponent": "対戦相手",
+    "anyoneMeans": "最初に来た人がもう一方の席に着きます。",
+    "askedFor": "指名",
+    "hereNow": "オンライン中",
+    "playersYouKnow": "知人",
+    "theComputer": "対コンピュータ",
+    "showAll": "全{count}人を表示",
+    "showFewer": "折りたたむ",
+    "alsoUnder": "{family}にも掲載"
+  }
+}

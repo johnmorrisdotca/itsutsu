@@ -1,0 +1,155 @@
+{
+  "count.gameKind.one": {
+    "of": "568845f5606f",
+    "back": "{count} game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}个游戏"
+  },
+  "count.gameKind.other": {
+    "of": "568845f5606f",
+    "back": "{count} games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.gamePlayed.one": {
+    "of": "4bc6ebe3af20",
+    "back": "{count} game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}局"
+  },
+  "count.gamePlayed.other": {
+    "of": "4bc6ebe3af20",
+    "back": "{count} games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.move.one": {
+    "of": "1b7322bddd6e",
+    "back": "{count} move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}步"
+  },
+  "count.move.other": {
+    "of": "1b7322bddd6e",
+    "back": "{count} moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.offer.one": {
+    "of": "4a0d4aa5b082",
+    "back": "{count} offer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}个邀请"
+  },
+  "count.offer.other": {
+    "of": "4a0d4aa5b082",
+    "back": "{count} offers",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.player.one": {
+    "of": "d38f40144815",
+    "back": "{count} player",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}位玩家"
+  },
+  "count.player.other": {
+    "of": "d38f40144815",
+    "back": "{count} players",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.puzzle.one": {
+    "of": "2e2eacccbaa8",
+    "back": "{count} puzzle",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}道谜题"
+  },
+  "count.puzzle.other": {
+    "of": "2e2eacccbaa8",
+    "back": "{count} puzzles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.step.one": {
+    "of": "1b7322bddd6e",
+    "back": "{count} step",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}步"
+  },
+  "count.step.other": {
+    "of": "1b7322bddd6e",
+    "back": "{count} steps",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.level.one": {
+    "of": "1ac019c6237e",
+    "back": "{count} level",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}个等级"
+  },
+  "count.level.other": {
+    "of": "1ac019c6237e",
+    "back": "{count} levels",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.pair.one": {
+    "of": "16ad16d00ef8",
+    "back": "{count} pair",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}对"
+  },
+  "count.pair.other": {
+    "of": "16ad16d00ef8",
+    "back": "{count} pairs",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

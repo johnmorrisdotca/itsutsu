@@ -1,0 +1,106 @@
+{
+  "wincover.seeBoard": {
+    "of": "fe2b4750f8e2",
+    "back": "See the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "wincover.solved": {
+    "of": "335595288033",
+    "back": "Solved",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "wincover.won": {
+    "of": "deec3e098fdd",
+    "back": "Won",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "wincover.youWin": {
+    "of": "3bec2c6f842b",
+    "back": "You win",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "wincover.wins": {
+    "of": "7fd8c26f1eb7",
+    "back": "{who} wins",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "wincover.shareWin": {
+    "of": "04d5849ff578",
+    "back": "{who} share the win",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "wincover.draw": {
+    "of": "b0932100b68b",
+    "back": "Draw",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "wincover.you": {
+    "of": "a0c7716669b5",
+    "back": "You",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "wincover.afterTime": {
+    "of": "75e6a5a28638",
+    "back": " in {time}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "wincover.afterTimeMoves": {
+    "of": "dff2d4822d05",
+    "back": " in {time}, in {moves}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "wincover.againSamePlayers": {
+    "of": "5fcd328996cb",
+    "back": "Play again with the same players.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "wincover.playAgain": {
+    "of": "8644d8102554",
+    "back": "Play again",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "wincover.computer": {
+    "of": "12c90ce598cb",
+    "back": "The computer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

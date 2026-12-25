@@ -1,0 +1,322 @@
+{
+  "rivalry.title": {
+    "of": "543f9dbac092",
+    "back": "Head-to-head record.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.versus": {
+    "of": "1536131e7e51",
+    "back": "Versus.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.wins": {
+    "of": "23b967507640",
+    "back": "Wins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.draws": {
+    "of": "897bb04486a1",
+    "back": "Draws.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.games": {
+    "of": "996ee591303b",
+    "back": "Number of games played.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.allGames": {
+    "of": "c8f38f9ec8ab",
+    "back": "All-time total.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.lastPlayed": {
+    "of": "90f9da99eede",
+    "back": "The last game (the same word the games index uses for \"last played\").",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.notYet": {
+    "of": "b61490facdfd",
+    "back": "None yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.streak": {
+    "of": "dc39e9512505",
+    "back": "Streak record — the run of results in a row.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.against": {
+    "of": "0a04e4a7264f",
+    "back": "Games against {name}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.unnamed": {
+    "of": "131a992caea7",
+    "back": "A (certain) player.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.streakWon.one": {
+    "of": "d5925bd0524e",
+    "back": "The most recent game was won by {name}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.streakWon.other": {
+    "of": "ceff8b59547c",
+    "back": "{name} is on {count} wins in a row.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.streakDrawn.one": {
+    "of": "c64cd01bc421",
+    "back": "The most recent game was a draw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.streakDrawn.other": {
+    "of": "259736145263",
+    "back": "{count} games in a row were draws.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.never.you": {
+    "of": "e4801e4c3119",
+    "back": "You have not yet ever played {name}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.never.named": {
+    "of": "6e86a3334981",
+    "back": "{one} and {other} have not yet ever played each other.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.neverGame.you": {
+    "of": "e1fa49cf9ac5",
+    "back": "You have not yet played {name} at {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.neverGame.named": {
+    "of": "003da8df20a4",
+    "back": "{one} and {other} have not yet played each other at {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.gapMonths.you": {
+    "of": "c58129bac5bc",
+    "back": "You have not played {name} for {count} months.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.gapMonths.named": {
+    "of": "3944c233588f",
+    "back": "{one} and {other} have not played each other for {count} months.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.gapYear.you": {
+    "of": "c0c7e2f797ec",
+    "back": "You have not played {name} for a year.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.gapYear.named": {
+    "of": "d53dc257e96b",
+    "back": "{one} and {other} have not played each other for a year.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.gapYears.you": {
+    "of": "cb5aeac38eab",
+    "back": "You have not played {name} for {count} years.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.gapYears.named": {
+    "of": "5b294ba13df0",
+    "back": "{one} and {other} have not played each other for {count} years.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.firstWin.you": {
+    "of": "567f021425e2",
+    "back": "First win against {name}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.firstLoss.you": {
+    "of": "87ed9b6084b2",
+    "back": "{name} wins against you for the first time.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.firstWin.named": {
+    "of": "a05c2ced0ab3",
+    "back": "{winner} wins against {loser} for the first time.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.beaten.you": {
+    "of": "6392d7b41c3f",
+    "back": "You are on {count} wins in a row against {name}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.lostTo.you": {
+    "of": "970e0670da24",
+    "back": "You are on {count} losses in a row to {name}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.beaten.named": {
+    "of": "639cbcb7b825",
+    "back": "{winner} is on {count} wins in a row against {loser}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.drawnRun.you": {
+    "of": "ed6717386802",
+    "back": "Your last {count} games with {name} were draws.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.drawnRun.named": {
+    "of": "b1543ce82ef6",
+    "back": "The last {count} games between {one} and {other} were draws.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.allDrawn.you": {
+    "of": "91c90b9978cd",
+    "back": "Every game with {name} has been a draw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.allDrawn.named": {
+    "of": "be070d53ca4f",
+    "back": "Every game between {one} and {other} has been a draw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.tied.you": {
+    "of": "db0368df7d5b",
+    "back": "Evenly matched with {name} at {score}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.tied.named": {
+    "of": "409f82d3b3ee",
+    "back": "{one} and {other} are evenly matched at {score}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.lead.you": {
+    "of": "a65f23e32231",
+    "back": "You lead {name} {score}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.behind.you": {
+    "of": "02903a7af882",
+    "back": "{name} leads you {score}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "rivalry.lead.named": {
+    "of": "a6cdcde8a673",
+    "back": "{leader} leads {trailer} {score}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

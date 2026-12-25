@@ -1,0 +1,22 @@
+{
+  "messages": {
+    "title": "Mensajes",
+    "with": "Entre usted y {who}",
+    "placeholder": "Escríbale…",
+    "send": "Enviar",
+    "failed": "No se envió. Inténtelo de nuevo en un momento.",
+    "empty": "Todavía no hay nada escrito. Salude: llegará a su bandeja de entrada.",
+    "ignored": "Usted ha ignorado a esta persona, así que lo que esa persona escriba no se muestra aquí, y usted no puede escribirle hasta que lo quite.",
+    "you": "Usted",
+    "childClosed": "Este jugador es menor de 13 años, así que solo las personas de su propia lista de amistades pueden escribirle. Si le añade a usted a su lista, podrá escribir aquí.",
+    "nobody": "No hay nadie con ese nombre a quien escribir.",
+    "refuseNoSuchMember": "No hay nadie con ese nombre a quien escribir.",
+    "refuseNotAPerson": "Solo se puede escribir a una persona: un bot no lee.",
+    "refuseToYourself": "Ese es usted.",
+    "refuseNotTaking": "Esta persona no acepta mensajes suyos.",
+    "refuseYouIgnore": "Usted ha ignorado a esta persona. Quite eso para escribirle.",
+    "refuseChild": "Este jugador es menor de 13 años. Solo las personas de su lista de amigos pueden escribirle.",
+    "refuseEmpty": "Diga algo primero.",
+    "refuseTooLong": "Eso es demasiado largo para un mensaje."
+  }
+}

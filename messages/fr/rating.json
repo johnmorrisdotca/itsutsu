@@ -1,0 +1,25 @@
+{
+  "rating": {
+    "tierUnratedNote": "Moins de quatre parties cotées.",
+    "tierProvisionalNote": "Cote provisoire, qui peut changer rapidement.",
+    "tierEstablishedNote": "Vingt parties cotées ou plus.",
+    "streakWon": "{count} victoires de suite.",
+    "streakLost": "{count} défaites de suite.",
+    "streakDrawn": "Parties nulles de suite : {count}.",
+    "refusedWord": "Ne comptera pas",
+    "willNotCount": "Cette partie ne comptera pas",
+    "didNotCount": "Cette partie n’a pas compté",
+    "refusalUnnamed": "Pour qu’une partie soit cotée, chaque place doit être occupée par un joueur nommé.",
+    "refusalUnnamedShort": "Sans cote : une place est anonyme",
+    "refusalOnePlayer": "Les deux places sont le même joueur. Une cote dit comment deux personnes se comparent, et il n’y a ici qu’une seule personne; la partie est donc enregistrée et rejouable comme n’importe quelle autre, mais aucune cote ne bouge.",
+    "refusalOnePlayerShort": "Sans cote : un seul joueur",
+    "refusalKeptRecord": "L’un de ces noms appartient à un bilan conservé d’avant ce site, sous lequel personne ne joue ici. La partie est enregistrée, mais le classement n’est pas touché.",
+    "refusalKeptRecordShort": "Sans cote : bilan importé",
+    "refusalHotSeat": "Les deux places ont été jouées depuis un seul écran, donc il n’y a aucun moyen de distinguer les deux joueurs à partir d’une seule connexion. Une cote est un échange entre deux joueurs distincts, et le jeu sur un seul écran ne peut pas en donner un au site, peu importe ce que disent les deux noms.",
+    "refusalHotSeatShort": "Sans cote : un seul écran",
+    "refusalHandicap": "Un camp a pris un handicap, donc vous ne jouez pas selon les mêmes règles. Une cote est un échange entre deux joueurs à armes égales, et une partie avec handicap ne peut pas en donner un au site; elle est donc enregistrée et rejouable comme n’importe quelle autre, mais aucune cote ne bouge.",
+    "refusalHandicapShort": "Sans cote : handicap",
+    "refusalHeadStart": "Un camp a une avance, donc vous ne jouez pas à armes égales. Une cote est un échange entre deux joueurs à armes égales, et une partie avec avance ne peut pas en donner un au site; elle est donc enregistrée et rejouable comme n’importe quelle autre, mais aucune cote ne bouge.",
+    "refusalHeadStartShort": "Sans cote : tours d’avance"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "filter": {
+    "narrowedTo": "絞り込み",
+    "player": "対局者",
+    "result": "結果",
+    "board": "盤",
+    "rules": "規則",
+    "sort": "並び順",
+    "any": "すべて",
+    "searchNames": "名前を検索"
+  }
+}

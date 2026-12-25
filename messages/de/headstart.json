@@ -1,0 +1,15 @@
+{
+  "headstart": {
+    "stonesDescription": "Steine, die vor dem ersten Zug auf die Sternpunkte gesetzt werden. Dann zieht die andere Farbe zuerst, und das Komi beträgt einen halben Punkt.",
+    "cornersDescription": "Vor dem ersten Zug werden Steine dieser Farbe in die Ecken gelegt. Diese Ecksteine können nicht umgedreht werden.",
+    "menDescription": "Vor dem ersten Zug werden Steine von der gegnerischen Grundreihe genommen. So wurde auch in Vereinen mit Vorgabe gespielt.",
+    "fromGo": "Go",
+    "fromOthello": "Othello",
+    "fromDraughts": "Dame",
+    "stones": "{quantity, plural, =1 {1 Vorgabestein} other {{count} Vorgabesteine}}",
+    "corners": "{quantity, plural, =1 {1 Ecke} other {{count} Ecken}}",
+    "men": "{quantity, plural, =1 {ein Stein der anderen Seite entfernt} other {{count} Steine der anderen Seite entfernt}}",
+    "freeTurn": "{quantity, plural, =1 {1 freier Zug} other {{count} freie Züge}}",
+    "described": "Vorsprung für {colour}: {parts}"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "filter": {
+    "narrowedTo": "Filtrado por",
+    "player": "Jugador",
+    "result": "Resultado",
+    "board": "Tablero",
+    "rules": "Reglas",
+    "sort": "Ordenar",
+    "any": "Cualquiera",
+    "searchNames": "Buscar nombres"
+  }
+}

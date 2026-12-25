@@ -1,0 +1,3162 @@
+{
+  "mine.play": {
+    "of": "58f8b16e5756",
+    "back": "Play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.myTitle": {
+    "of": "c63cc901135e",
+    "back": "Your games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.viewGoing": {
+    "of": "1fe6a7f6e8a2",
+    "back": "Ongoing",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.viewCompleted": {
+    "of": "38ee859a969e",
+    "back": "Completed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.viewPass": {
+    "of": "11c60385cfcd",
+    "back": "Pass and play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.viewHistory": {
+    "of": "5fd70311d1c0",
+    "back": "History",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.emptyYourMove": {
+    "of": "97b04ad3940e",
+    "back": "It is not your turn in any game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.emptyTheirMove": {
+    "of": "18584fdd7b77",
+    "back": "It is not your opponent’s turn in any game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.emptyCompleted": {
+    "of": "cfbe2be5b5a9",
+    "back": "Nothing finished yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.emptyPass": {
+    "of": "30f61069604c",
+    "back": "No games on this screen. The Practice board on any game's page starts one.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.emptyPuzzles": {
+    "of": "d24ca96f4ef0",
+    "back": "No puzzles in progress.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.groupOffered": {
+    "of": "c8444d51e989",
+    "back": "Offers to you",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.groupOfferedHint": {
+    "of": "2552a5458b53",
+    "back": "Somebody has asked you for a game. Accept it or decline — declining costs you nothing.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.groupYourMove": {
+    "of": "705af147e6bc",
+    "back": "Your move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.groupYourMoveHint": {
+    "of": "28688b633fb4",
+    "back": "Waiting on you.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.groupTheirMove": {
+    "of": "93b46a2a429f",
+    "back": "Their move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.groupTheirMoveHint": {
+    "of": "06a1a7ea437e",
+    "back": "Waiting on them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.groupOfferSent": {
+    "of": "8a21660cb722",
+    "back": "Your offers",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.groupOfferSentHint": {
+    "of": "03a3f5be1f15",
+    "back": "Games you have asked somebody for. Nothing starts until they accept, and you can withdraw one at any time.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.groupUnstarted": {
+    "of": "d859bf7d41f9",
+    "back": "Not started",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.groupUnstartedHint": {
+    "of": "3900d230ad11",
+    "back": "Nobody has moved in these games yet. Share the open seat through a link, offer it publicly, or make the first move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.groupHotSeat": {
+    "of": "11c60385cfcd",
+    "back": "Pass and play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.groupHotSeatHint": {
+    "of": "9d4ef30ede5f",
+    "back": "Two people taking turns on this screen. Never rated.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.groupFinished": {
+    "of": "38ee859a969e",
+    "back": "Completed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.groupFinishedHint": {
+    "of": "2cee76a53b9e",
+    "back": "Finished board games, card games, party games and puzzles. The newest come first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.favLabel": {
+    "of": "2dbc69bba671",
+    "back": "Starred",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.favHint": {
+    "of": "6ce805b42815",
+    "back": "Games you starred, kept here first however old they are.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.favEmpty": {
+    "of": "5c99e8b94f14",
+    "back": "Nothing starred yet. Press ☆ on a finished game to keep it here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.offerWaiting": {
+    "of": "f04609971b9c",
+    "back": "Waiting on your answer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.offerSent": {
+    "of": "4425b66239fd",
+    "back": "Offered to {who} — nothing starts until they accept.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.offerDeclined": {
+    "of": "3a52aeb4c3b5",
+    "back": "{who} declined. Nothing was played and nothing was rated.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.offerWithdrawn": {
+    "of": "da583e34fa49",
+    "back": "You withdrew this offer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.accept": {
+    "of": "3d9ac3f1c8e7",
+    "back": "Accept",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.decline": {
+    "of": "7be75ced7162",
+    "back": "Decline",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.withdraw": {
+    "of": "53b0832683e3",
+    "back": "Withdraw",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.declineFailed": {
+    "of": "70531e670a81",
+    "back": "Could not decline that game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.acceptFailed": {
+    "of": "688510c03214",
+    "back": "Could not accept that game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.withdrawFailed": {
+    "of": "58962adc7379",
+    "back": "Could not withdraw that offer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.stale": {
+    "of": "a1f573d674b8",
+    "back": "Stale",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.staleHint": {
+    "of": "f4b3c9c3dede",
+    "back": "No move has been played for more than {days} days. Play on or resign the game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.rowYourMove": {
+    "of": "951faca5e9d6",
+    "back": "Your move →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.rowOpen": {
+    "of": "ff9096c832b1",
+    "back": "Open →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.rowMoreTitle": {
+    "of": "801bf7820073",
+    "back": "Game menu",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.rowMore": {
+    "of": "e967d28e3e3d",
+    "back": "Options for {players}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.resign": {
+    "of": "a050ebd54f07",
+    "back": "Resign",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.cancel": {
+    "of": "f7ff1178af20",
+    "back": "Cancel",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.localGame": {
+    "of": "09d88a43d5b9",
+    "back": "Your game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.localParty": {
+    "of": "11c60385cfcd",
+    "back": "Pass and play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.historyLabel": {
+    "of": "e9bfdb6f4b36",
+    "back": "All your games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.historyHint": {
+    "of": "381237ad619f",
+    "back": "Everything you have played here, of every kind, newest first: games against people and bots, card and party games passed round one screen, tables on several devices, puzzles. Open one to carry on with it, or to look back at how it went.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.historyEmpty": {
+    "of": "d5d87a87c7d9",
+    "back": "Nothing played yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.historyFirst": {
+    "of": "818af2a5d854",
+    "back": "Start one",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.stateYourMove": {
+    "of": "705af147e6bc",
+    "back": "Your move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.stateTheirMove": {
+    "of": "93b46a2a429f",
+    "back": "Their move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.stateGoing": {
+    "of": "f85fd2bc5619",
+    "back": "In progress",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.stateWon": {
+    "of": "617df6e1a55e",
+    "back": "Won",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.stateLost": {
+    "of": "4b067d9bc37e",
+    "back": "Lost",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.stateDrawn": {
+    "of": "96ebece49595",
+    "back": "Drawn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.stateShared": {
+    "of": "075aa22f6c81",
+    "back": "Shared win",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.stateEnded": {
+    "of": "7ebb8b213fdf",
+    "back": "Ended",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.stateLeft": {
+    "of": "313a12cf37f1",
+    "back": "Left unfinished",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.stateSolved": {
+    "of": "6cf75b505d17",
+    "back": "Solved",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.stateUnsolved": {
+    "of": "9ed363abf451",
+    "back": "Not solved",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.openGoing": {
+    "of": "c4117d28b313",
+    "back": "Carry on",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.openOver": {
+    "of": "5d9f7da94bf6",
+    "back": "View game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.alone": {
+    "of": "ccf4d8dd2dca",
+    "back": "On one screen",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.computer": {
+    "of": "41e35ba1a1fd",
+    "back": "Bot",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.guest": {
+    "of": "43b2c321439b",
+    "back": "Player {seat}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.older": {
+    "of": "8793060ad68a",
+    "back": "Older games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.newest": {
+    "of": "a298fe3636d1",
+    "back": "Newest",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.theirsHint": {
+    "of": "c728ce5d91aa",
+    "back": "Everything they have played here, of every kind, newest first. Open one to watch it or to look back at how it went.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.theirsWaiting": {
+    "of": "3a2e9d270583",
+    "back": "Waiting on somebody else",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.theirsWatch": {
+    "of": "6ba1c2e33283",
+    "back": "Watch",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.puzzlesGoing": {
+    "of": "c894a06299ee",
+    "back": "Puzzles in progress",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.puzzlesGoingHint": {
+    "of": "f90e552ad37b",
+    "back": "Here you find puzzles in progress and open races. Select one to continue.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.raceOpen": {
+    "of": "0a5759f8d920",
+    "back": "Open the race",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.filterFamily": {
+    "of": "47324fe12daa",
+    "back": "Family",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.filterGame": {
+    "of": "684fe0017ea8",
+    "back": "Game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.filterEvery": {
+    "of": "3801a35c5182",
+    "back": "Every one",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.filterShowing": {
+    "of": "6d22420ac51d",
+    "back": "Showing only",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.filterEverything": {
+    "of": "0ef6ec226337",
+    "back": "everything",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.filterTakeOff": {
+    "of": "d45062f05460",
+    "back": "Show more than {what}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.openLabel": {
+    "of": "993ae440e1bc",
+    "back": "Open games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.openHint": {
+    "of": "75d5e9fe5205",
+    "back": "These games are open to everyone. Choose an open seat to join.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.openRules": {
+    "of": "582936c918d2",
+    "back": "Rules",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.openSit": {
+    "of": "64ae127c9933",
+    "back": "Sit down",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.openYouPlay": {
+    "of": "1a10565cc444",
+    "back": "You would play {colour}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.openNobody": {
+    "of": "f96cd0bcfaff",
+    "back": "Nobody is waiting for a game right now.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.openPost": {
+    "of": "2d7804b76756",
+    "back": "{link} and it waits here for whoever comes in next.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.openPostLink": {
+    "of": "838aef0585fc",
+    "back": "Post the first seat",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.sitWhite": {
+    "of": "297897a2a26c",
+    "back": "Play as White",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.sitTaken": {
+    "of": "14a982945c6e",
+    "back": "Somebody else just took that seat.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.continue": {
+    "of": "1e14bdf34c3b",
+    "back": "Continue",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.yourTurn.one": {
+    "of": "a6d662f6ea7a",
+    "back": "{count} game waiting on you",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.yourTurn.other": {
+    "of": "98e752350be1",
+    "back": "{count} games waiting on you",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.waitingOffers.one": {
+    "of": "863e98789496",
+    "back": "{count} offer to answer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.waitingOffers.other": {
+    "of": "039a83758c91",
+    "back": "{count} offers to answer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.showing": {
+    "of": "d3dd29a0b545",
+    "back": "· showing {shown}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.showAll": {
+    "of": "58379565f9cc",
+    "back": "Show all {total}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.showOlder": {
+    "of": "f7c3ea475a4d",
+    "back": "Older finished games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.showFewer": {
+    "of": "2f11e0e6d3c3",
+    "back": "Show fewer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.seatedLabel": {
+    "of": "fa4808e9e9ae",
+    "back": "Still being played, with you in a seat",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.seatedHint": {
+    "of": "793ad3913219",
+    "back": "Narrowed to the games the limit on games at once counts. Games offered to you, games held in this browser without your account, and finished games are left out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.seeRecord": {
+    "of": "bc2355b1f757",
+    "back": "See your record",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.paceLabel": {
+    "of": "214b5b846cf3",
+    "back": "Pace",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ratingLabel": {
+    "of": "001eb9afbaf7",
+    "back": "Their rating",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.penaltyLabel": {
+    "of": "759a6cc93971",
+    "back": "If a deadline is missed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.anyPace": {
+    "of": "37590a324ac6",
+    "back": "Any pace",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.anyRating": {
+    "of": "c0d5d0fa170e",
+    "back": "Any rating",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.anyPenalty": {
+    "of": "a59ded61d3ce",
+    "back": "All deadline rules",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ratingUnder": {
+    "of": "3097928546b8",
+    "back": "Under {split}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ratingOver": {
+    "of": "58d1bdc9294a",
+    "back": "{split} and up",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.unrated": {
+    "of": "09e22a2e8d54",
+    "back": "Unrated",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.unratedHint": {
+    "of": "f05836574dad",
+    "back": "Fewer than four rated games, in either pool.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.clearSeats": {
+    "of": "978fc36cdb0f",
+    "back": "Show every open seat",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.emptySeats": {
+    "of": "6f84fc2dc903",
+    "back": "Nobody is waiting at that pace, rating or penalty right now.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.hereLabel": {
+    "of": "5527e2053321",
+    "back": "Online now",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.hereMore": {
+    "of": "00b4b81d36fc",
+    "back": "and {count} more, seen lately",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.hereFewer": {
+    "of": "992e808ec6d9",
+    "back": "fewer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.hereNobody": {
+    "of": "e40f26a2ff7d",
+    "back": "Nobody else is here just now. A seat posted above waits for whoever comes in next.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.matchHint": {
+    "of": "7502f6cf0081",
+    "back": "{who} is asking for exactly this. You sit down together now; colours are drawn at random.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.saved": {
+    "of": "7f0867944b56",
+    "back": "Saved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.saveFailed": {
+    "of": "6eb46917fba4",
+    "back": "That could not be saved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.gdBoard": {
+    "of": "84d27c6cc4c3",
+    "back": "Board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.gdBoardNote": {
+    "of": "d8d58a53995b",
+    "back": "Games played on a board of their own — Hex, Halma, the small ones — keep theirs.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.gdClockOne": {
+    "of": "785b1f93735a",
+    "back": "Clock for games on one device",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.gdClockTwo": {
+    "of": "f7095a21cd4f",
+    "back": "Clock for games on two devices",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.gdNoClock": {
+    "of": "4fd06874ff8e",
+    "back": "No clock",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.gdLength": {
+    "of": "071f8e682b67",
+    "back": "Length",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.gdLengthNote": {
+    "of": "b512da7b1607",
+    "back": "Only on a board of nine by nine or larger, and never on a game that cannot be drawn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.gdRated": {
+    "of": "e5ffe26ddcca",
+    "back": "Games on two devices count towards ratings",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.gdRatedHint": {
+    "of": "9053e19bb278",
+    "back": "Off, and a shared game you start is friendly: the result is kept but no rating moves.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.gdUndo": {
+    "of": "6abe785151bd",
+    "back": "Allow taking moves back",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.gdUndoHint": {
+    "of": "2a75b48e50f6",
+    "back": "Switch off for a game where every stone is final.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.gdSkip": {
+    "of": "bc674face6ee",
+    "back": "Allow skipping a turn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.gdSwap": {
+    "of": "a4c77c4bf16c",
+    "back": "Allow swapping colours",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.gdResize": {
+    "of": "d5345638155d",
+    "back": "Allow resizing the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.gdSave": {
+    "of": "f6b2ff39f540",
+    "back": "Save",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.gdReset": {
+    "of": "8d3bbffdffcf",
+    "back": "Reset to defaults",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.gdNote": {
+    "of": "8ec61d344871",
+    "back": "These are where a new game starts, and nothing more. A game already under way keeps the settings it was begun with, because those are what both players agreed to — changing anything here will not reach it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.tfMove": {
+    "of": "fd4319334c0c",
+    "back": "Playing a move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.tfPreview": {
+    "of": "26d63a0f1c46",
+    "back": "Confirm the move before sending",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.tfStraight": {
+    "of": "5ab9b5094e00",
+    "back": "Play the move immediately on tap",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.tfMoveNote": {
+    "of": "ed833233fa4e",
+    "back": "A game here is played over days and its record is final, so a move cannot be taken back. Showing it first is what stops a misclick on a phone from being a move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.tfBot": {
+    "of": "fdab22dce7ab",
+    "back": "Playing a move against a bot",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.tfBotNote": {
+    "of": "03c09a769e61",
+    "back": "A bot answers in a second, so a game against one can be played as fast as you like. The same switch is on the board in those games.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.tfAfter": {
+    "of": "703d0ae9ca28",
+    "back": "After you submit",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.tfNext": {
+    "of": "52f104a6916d",
+    "back": "Go to the next game waiting on me",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.tfSame": {
+    "of": "3ffab5253e4c",
+    "back": "Go to the next game of the same kind",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.tfMyGames": {
+    "of": "df9c59377e8a",
+    "back": "Go back to my games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.tfStay": {
+    "of": "c3dda4dd20d3",
+    "back": "Stay on this board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.tfAfterNote": {
+    "of": "03af5975adde",
+    "back": "Choose where you go after a move. If you stay with the same game, you only need to focus on one set of rules.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.profileChild": {
+    "of": "0582544f06de",
+    "back": "You are under 13, so the site keeps no city, country or line about you: nothing here says where you are. Your time zone only sets your own clock, and nobody else sees it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.city": {
+    "of": "2279bd134de6",
+    "back": "City",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.optional": {
+    "of": "66c7a62c781a",
+    "back": "optional",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.country": {
+    "of": "b6baff9358dd",
+    "back": "Country",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.noCountry": {
+    "of": "d2ffdc918b56",
+    "back": "Prefer not to say",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.zone": {
+    "of": "00507b23a11b",
+    "back": "Time zone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.useDevice": {
+    "of": "d08624a22022",
+    "back": "use this device's",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.about": {
+    "of": "54ef3a266675",
+    "back": "About you",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.saveProfile": {
+    "of": "a883f67d55cb",
+    "back": "Save profile",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.profileNote": {
+    "of": "a65ce381c188",
+    "back": "Your country shows as a flag beside your name wherever the site lists players; your city and the time where you are show on your own page. Everything is optional, and your address is never shown.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.nameLabel": {
+    "of": "551d0a99f2cd",
+    "back": "Player name",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.nameSaveNext": {
+    "of": "65694c619713",
+    "back": "Save and continue",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.nameSave": {
+    "of": "f6b2ff39f540",
+    "back": "Save",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.nameHint": {
+    "of": "c7d7b8e45b80",
+    "back": "What other players see in their lists and on the Players page; your record is kept under it. Two to forty characters, and nobody else here may have it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.nameFailed": {
+    "of": "8e599d2f0255",
+    "back": "That name could not be saved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.awayTitle": {
+    "of": "71334bbb36d9",
+    "back": "Away",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.awayFrom": {
+    "of": "dc382cc8c183",
+    "back": "Away from",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.awayUntil": {
+    "of": "0d24f044bed8",
+    "back": "Away until",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.awayTo": {
+    "of": "96147cdbfd69",
+    "back": "to",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.awayClear": {
+    "of": "2f6be48d8af2",
+    "back": "clear",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.awayNote": {
+    "of": "af375bbb7f09",
+    "back": "While you are away, deadlines in your games wait, except in games set up to ignore vacation days. Three days a year, whole days.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.daysOffTitle": {
+    "of": "5973088233ff",
+    "back": "Days I do not play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.daysOffNote": {
+    "of": "292f0050d6ae",
+    "back": "In games with vacation rules, these weekdays do not count toward deadlines or against your annual allowance. You can choose up to six weekdays so that at least one playing day remains.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.sendsChild": {
+    "of": "754ed2cf58ec",
+    "back": "You are under 13, so nobody is shown when you are here, and the site never sends you an email.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.showOnline": {
+    "of": "45fbfaadb2c9",
+    "back": "Show when I'm online",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.showOnlineHint": {
+    "of": "a53c386888ea",
+    "back": "Listed on the players page while you are on the site. Off, and nobody sees you come and go.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.keepFinished": {
+    "of": "96b9558afab0",
+    "back": "Keep finished games in my list for",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.keepNote": {
+    "of": "6830a52c11a1",
+    "back": "Your games remain available in the game history and at their own addresses. This setting determines how long finished games stay on your list.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.saveSettings": {
+    "of": "337972dc6f1d",
+    "back": "Save settings",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.mailAll": {
+    "of": "9ca508e0a441",
+    "back": "Email from {site}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.mailAllHint": {
+    "of": "9c36ce932b43",
+    "back": "If you turn this off, you no longer receive email from the site, regardless of the settings below.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.mailYourTurn": {
+    "of": "f2d01a90c301",
+    "back": "When it is my move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.mailYourTurnHint": {
+    "of": "b0a2669ee239",
+    "back": "Never while you are on the site: only when a game is waiting and you are away.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.mailGameOver": {
+    "of": "4102cd0f6760",
+    "back": "When a game of mine finishes",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.mailGameOverHint": {
+    "of": "f990b9b89b5b",
+    "back": "Who won and why, how long it took, and a link to play again.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.mailNotYet": {
+    "of": "5f5f9f7dfb0b",
+    "back": "Emails about games are not switched on yet; these choices are kept for when they are.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.mailStop": {
+    "of": "13184880a39e",
+    "back": "Every email says how to stop getting it, without signing in.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.welcomeMail": {
+    "of": "8b173e8a6e87",
+    "back": "And what should we email you about? Change it any time in Settings.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.inviteTitle": {
+    "of": "0d33f83861cf",
+    "back": "Invite a friend",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.inviteLead": {
+    "of": "b3c9151ea83b",
+    "back": "A link that lets one person in, good for a month. Send it any way you like; once they are in, press Play beside them on the players page.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.inviteLeadEmail": {
+    "of": "52cff4a62ae7",
+    "back": "A link that lets one person in, good for a month. Send it any way you like, or have the site email it to them; once they are in, press Play beside them on the players page.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.inviteCreate": {
+    "of": "011c06b375f3",
+    "back": "Create an invite link",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.inviteCopied": {
+    "of": "c2756e0294f8",
+    "back": "Copied",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.inviteCopy": {
+    "of": "6a752b442eff",
+    "back": "Copy link",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.inviteNew": {
+    "of": "138f79b619c9",
+    "back": "New link",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.inviteQr": {
+    "of": "5246e57a01b8",
+    "back": "QR code for the invitation",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.inviteEmailLabel": {
+    "of": "db7a09886f42",
+    "back": "Their email address",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.inviteEmailPlaceholder": {
+    "of": "db7a09886f42",
+    "back": "their email address",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.inviteEmail": {
+    "of": "a9749156679e",
+    "back": "Email an invitation",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.inviteSent": {
+    "of": "26dc612f9b7d",
+    "back": "Sent to {address}. The invitation is valid for one person and expires after one month.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.inviteNotSent": {
+    "of": "3671df8870ec",
+    "back": "{notice} The link below works: send it yourself.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.inviteNotSentDefault": {
+    "of": "8dfab70ed696",
+    "back": "The email was not sent.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.inviteFailed": {
+    "of": "a7d5ee2275f4",
+    "back": "That invitation could not be made.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.zoneKnown": {
+    "of": "781a14af7fda",
+    "back": "Days are counted in {zone}, so a run of days is your days.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.zoneGuessed": {
+    "of": "ad5c948ae8ab",
+    "back": "Days are counted in {zone} — a guess from your country, not something you told us. If your day ends somewhere else, {link} and this follows you.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.zoneGuessedLink": {
+    "of": "1328e2b448c7",
+    "back": "set your time zone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.zoneFloor": {
+    "of": "d75a1555c581",
+    "back": "Days are counted in {zone}, because nothing here knows your time zone yet — so a day may end in the middle of your afternoon. {link} and the run of days becomes your own.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.zoneFloorLink": {
+    "of": "422d8922efb8",
+    "back": "Set your time zone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.buddyOff": {
+    "of": "ea46173c06a1",
+    "back": "Remove from friends list",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.buddyOn": {
+    "of": "4aefad5f908d",
+    "back": "Add to friends list",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.buddyIs": {
+    "of": "13d88a62f285",
+    "back": "★ Buddy",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.buddyNot": {
+    "of": "97abb7d676b1",
+    "back": "☆ Buddy",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ignoreOff": {
+    "of": "81e827849368",
+    "back": "Stop ignoring",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ignoreOn": {
+    "of": "df217c95726c",
+    "back": "Ignore: they cannot ask you to play, and their messages are hidden",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ignored": {
+    "of": "efe9e82d4a59",
+    "back": "Ignored",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ignore": {
+    "of": "0e54a9909fbe",
+    "back": "Ignore",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.recencyNow": {
+    "of": "4e14a5510bcb",
+    "back": "Seen in the last 5 minutes",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.recencyRecent": {
+    "of": "3711cd6f9146",
+    "back": "Seen in the last 15 minutes",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.recencyToday": {
+    "of": "2231988004cd",
+    "back": "Seen in the last 30 minutes",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.legendNow": {
+    "of": "86abe4d440cc",
+    "back": "5 min",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.legendRecent": {
+    "of": "cc5624ab9e0e",
+    "back": "15 min",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.legendToday": {
+    "of": "cd4c9c36a163",
+    "back": "30 min",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.buddiesTitle": {
+    "of": "f72d71d3376f",
+    "back": "Buddies",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.buddiesEmpty": {
+    "of": "30c5809fecde",
+    "back": "Nobody yet. Star people on the {link} page and they are listed here, most recently seen first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.buddiesPlayers": {
+    "of": "f430319dd8f0",
+    "back": "players",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ignoredTitle": {
+    "of": "efe9e82d4a59",
+    "back": "Ignored",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ignoredNote": {
+    "of": "619bf69f4cb4",
+    "back": "They cannot ask you to play, and their messages in a game are hidden from you.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ageWelcome": {
+    "of": "de42c0ffc811",
+    "back": "Welcome. For the site to choose the right settings for you, we need your age group.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ageQuestion": {
+    "of": "22e7297b1037",
+    "back": "How old are you?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ageConsentLead": {
+    "of": "b46ea7413fb4",
+    "back": "Somebody under 13 needs a parent or guardian to say this account is all right. If that is you, please give your name below; it is kept with today's date and shown to nobody but the people who run the site.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ageConsentName": {
+    "of": "b60c4229840c",
+    "back": "Your name",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ageConsentRelationship": {
+    "of": "68a3b8bd2f91",
+    "back": "You are the child's",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ageAgree": {
+    "of": "e7caf934d1ea",
+    "back": "I am this child's parent or guardian, and they may have an account here",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ageSave": {
+    "of": "f6b2ff39f540",
+    "back": "Save",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ageShown": {
+    "of": "40d5d36b1c39",
+    "back": "Age:",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ageConsented": {
+    "of": "7c5cfc2752e6",
+    "back": "consent recorded",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ageChange": {
+    "of": "ea5e3417aabc",
+    "back": "Change",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ageUnsaid": {
+    "of": "0fdc93c443ff",
+    "back": "Not said yet",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ageWhy": {
+    "of": "f60dbcec9acf",
+    "back": "We ask for your age group once to use settings appropriate for your age. We store only the age group.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ageUnderThirteen": {
+    "of": "57538702d8ff",
+    "back": "Under 13",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ageThirteenToSeventeen": {
+    "of": "f9e0bbcc945e",
+    "back": "13 to 17",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.ageEighteenPlus": {
+    "of": "e37b8d456230",
+    "back": "18 or over",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.parent": {
+    "of": "8cd3a9452aa4",
+    "back": "Parent",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.guardian": {
+    "of": "259d0d6ef46a",
+    "back": "Guardian",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.problemNeedsParent": {
+    "of": "ba69629105b7",
+    "back": "Somebody under 13 needs a parent or guardian to consent before the account can go on.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.problemNoName": {
+    "of": "a4fb88bbf59f",
+    "back": "A parent or guardian needs to give their name.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.problemRelationship": {
+    "of": "51486ff13457",
+    "back": "Say whether you are the parent or a guardian.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.problemAgree": {
+    "of": "bb8b389a3bf4",
+    "back": "A parent or guardian needs to agree.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.problemNotForBand": {
+    "of": "4f62161df4f2",
+    "back": "Consent is recorded only for a member under 13.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.problemConsentAlone": {
+    "of": "6da0ea8c4789",
+    "back": "Consent goes with an age band, and none was given.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.childProfile": {
+    "of": "e87d8b46b0f6",
+    "back": "A member under 13 keeps no city, country or bio here, so nothing says where they are.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.removeHeading": {
+    "of": "205096fdbbc3",
+    "back": "Delete account",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.removeLead": {
+    "of": "6f8c8f625e23",
+    "back": "This cannot be taken back. Your profile, your messages, your buddy and ignore lists, your experience points and your puzzle solves go. Any game still waiting for you is resigned, or called off if nobody has moved yet. Your finished games stay, because each belongs to the other player too, with your account taken off them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.removeOpen": {
+    "of": "fae9639db573",
+    "back": "Delete account…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.removeKeepName": {
+    "of": "4686a5b297b0",
+    "back": "Leave my name on my old games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.removeBlankName": {
+    "of": "79bcdc44e27a",
+    "back": "Take my name off my old games as well",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.removeBlankNote": {
+    "of": "7b15fcbfedf9",
+    "back": "With your name taken off, your old games show an empty seat, and your place on every ladder goes too.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.removeType": {
+    "of": "103f51f43011",
+    "back": "Type {phrase} to confirm",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.removeSignIn": {
+    "of": "576f39cc6f86",
+    "back": "Sign in with Google again to confirm it is you",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.removeSignInNote": {
+    "of": "8ae7dcf2bc36",
+    "back": "For security, you must sign in with Google again. That way nobody can delete your account from a device where you are still signed in.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.removePress": {
+    "of": "85fc0961014a",
+    "back": "Delete my account",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.removeKeep": {
+    "of": "fa0a12e7d0ab",
+    "back": "Keep my account",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.removeLegend": {
+    "of": "745b0530e9b3",
+    "back": "Your name on your old games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.removeFailed": {
+    "of": "e5aeaa6b13ea",
+    "back": "Your account could not be deleted.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.keepLives": {
+    "of": "10aae6b91df1",
+    "back": "This account lives only in this browser, and only for {days} days.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.keepUnlessGoogle": {
+    "of": "d45a09d50f39",
+    "back": "After that, or on any other device, you cannot get back into it — unless you link Google.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.keepNoGoogle": {
+    "of": "f167a1b07352",
+    "back": "After that, or on any other device, you cannot get back into it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.keepLinkGoogle": {
+    "of": "6bae568ca221",
+    "back": "Link Google",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.keepLinkGoogleNote": {
+    "of": "8d9acafffb83",
+    "back": "Sign in on any device, for as long as you like, and keep this name, these games and this XP. If your Google address already has an account here, you are signed in to that one instead.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.keepAddWords": {
+    "of": "3b2d367d60f0",
+    "back": "Add four words",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.keepAddWordsNote": {
+    "of": "ac68f9e96bcd",
+    "back": "Play as yourself on a device somebody else is signed in on. Words do not sign a browser in, so on their own they will not bring this account back after {days} days.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wLead": {
+    "of": "6ac79b972b54",
+    "back": "Four words that let you play as yourself on somebody else's device, without anybody signing out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wUnset": {
+    "of": "9c4fda68b75f",
+    "back": "No four words are set yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wSet": {
+    "of": "3d1f877f55e5",
+    "back": "Four words are set",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wSince": {
+    "of": "2b3380d624bf",
+    "back": " — since {date}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wKept": {
+    "of": "ea1b7f6ce9fb",
+    "back": "They cannot be shown again, not even to you. Forgotten them? Choose four new ones — it takes half a minute.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wChoose": {
+    "of": "1aa3a67c3b3d",
+    "back": "Choose your four words",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wChooseAgain": {
+    "of": "3baf4776ff43",
+    "back": "Choose four new words",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wRemove": {
+    "of": "3828375a2d45",
+    "back": "Remove",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wRemoveQuestion": {
+    "of": "972d56aa5dd3",
+    "back": "Remove your four words?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wRemoveYes": {
+    "of": "785eff4405d7",
+    "back": "Yes, remove them",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wRemoveNo": {
+    "of": "27d1d93c9b94",
+    "back": "Keep them",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wCannotRemove": {
+    "of": "d6cfe37881c3",
+    "back": "Your four words are the only way into this account, so they cannot be removed. Add a sign-in address first, and then they can go.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wSaved": {
+    "of": "adaa603aa732",
+    "back": "Saved. With these four words you can play under your name on any device.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wSlots": {
+    "of": "e235e1cc5fcf",
+    "back": "Your four words, in the order you arranged them",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wEmptyBox": {
+    "of": "41971f03237e",
+    "back": "Box {box} of {total}, empty",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wNextBox": {
+    "of": "9c725a24942e",
+    "back": "Box {box} of {total}, the next to be filled",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wHidden": {
+    "of": "f111834fc17b",
+    "back": "A word, set and hidden",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wTileTitle": {
+    "of": "1fe9ad26f1be",
+    "back": "Tap to take this word back out. Drag it, or use the arrow keys, to move it to another box.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wTileHint": {
+    "of": "9eba851aa808",
+    "back": "Enter takes this word back out. The arrow keys move it one box along; Home and End to the first and last box.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wMoved": {
+    "of": "3c88b7582492",
+    "back": "{word} is now in box {box} of {total}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wArrange": {
+    "of": "a586f7092cae",
+    "back": "Drag a word to another box if a different order is easier to remember — the order is yours, and it never matters to the words. Tap a word to take it back out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wKeepOne": {
+    "of": "14e11f6b83bf",
+    "back": "Tap a word to keep it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wToGoNone": {
+    "of": "d7ba53450a0f",
+    "back": "No more to go.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wToGoOne": {
+    "of": "43a06712d650",
+    "back": "One more to go.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wToGoTwo": {
+    "of": "173d536206a9",
+    "back": "Two more to go.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wToGoThree": {
+    "of": "afd1fe81bdfe",
+    "back": "Three more to go.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wToGoFour": {
+    "of": "5199cb591470",
+    "back": "Four more to go.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wFinding": {
+    "of": "a25d3d70c33d",
+    "back": "Finding four words…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wRefresh": {
+    "of": "207c01867710",
+    "back": "Show me four other words",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wWriteDown": {
+    "of": "44aeaa119ba0",
+    "back": "Write these four words down somewhere now.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wWriteDownWhy": {
+    "of": "1f039277481a",
+    "back": "After saving, the words are no longer displayed. If you forget them, you can choose four new ones.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wAcknowledge": {
+    "of": "cb528c2b2111",
+    "back": "I have written these four words down.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wSave": {
+    "of": "f1179e464ff8",
+    "back": "Save these four words",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wStartOver": {
+    "of": "8344f8a16164",
+    "back": "Start over",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wDrawFailed": {
+    "of": "42d4c24afe3b",
+    "back": "Could not offer any words.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wSaveFailed": {
+    "of": "c9d0ce818992",
+    "back": "Could not set those words.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.wRemoveFailed": {
+    "of": "eaa96cc6982d",
+    "back": "Could not remove those words.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdTitle": {
+    "of": "226b3e6a8786",
+    "back": "Your data",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdLead": {
+    "of": "4e633c2adfe6",
+    "back": "Here you can see what data is stored. The privacy page explains who can access it and why we store it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdNothing": {
+    "of": "7f8129857031",
+    "back": "nothing",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdNone": {
+    "of": "db028eeb570f",
+    "back": "none",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdEmail": {
+    "of": "e4d205382041",
+    "back": "Your email address",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdNoEmail": {
+    "of": "2584cb926b63",
+    "back": "none: you came in with an invite code",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdName": {
+    "of": "b60c4229840c",
+    "back": "Your name",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdPicture": {
+    "of": "7f19d0f6e0cf",
+    "back": "Your picture",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdPictureGoogle": {
+    "of": "d130cd28c9c4",
+    "back": "the one Google gave",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdAge": {
+    "of": "9f234b305f54",
+    "back": "Your age band",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdNotAsked": {
+    "of": "a77e4c7cfc47",
+    "back": "not asked yet",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdConsent": {
+    "of": "47a2859b3728",
+    "back": "A parent's or guardian's consent",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdConsentOn": {
+    "of": "d069bcd6cdab",
+    "back": "on file, with their name and the date",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdWords": {
+    "of": "f2adcf82d7dd",
+    "back": "Your four words",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdWordsSet": {
+    "of": "03ab29443ef5",
+    "back": "set (we keep only a verification value for the words)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdNotSet": {
+    "of": "06c6cbc2bdef",
+    "back": "not set",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdPlace": {
+    "of": "d1f47a7ee35d",
+    "back": "Your city, country and time zone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdBio": {
+    "of": "7acbbd08b9a5",
+    "back": "What you wrote about yourself",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdInvite": {
+    "of": "56951b1635a1",
+    "back": "The invite you came in with",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdJoined": {
+    "of": "217afcb304f1",
+    "back": "When you joined",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdSeen": {
+    "of": "edecf56d6984",
+    "back": "When you were last here",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdMail": {
+    "of": "0c23c30480be",
+    "back": "Email about your games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdOnline": {
+    "of": "971dcdbf271b",
+    "back": "Showing when you are online",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdOn": {
+    "of": "ea325d761f98",
+    "back": "on",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdOff": {
+    "of": "2337c37f0721",
+    "back": "off",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdGames": {
+    "of": "46990f6f9be1",
+    "back": "Games you have a seat in",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdGamesTitle": {
+    "of": "5b34b3611b5f",
+    "back": "Every game you have a seat in",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdMessages": {
+    "of": "0b39fff5317e",
+    "back": "Messages you sent, and received",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdAnd": {
+    "of": "79946a37bde5",
+    "back": "{first} and {second}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdInbox": {
+    "of": "40baf2787319",
+    "back": "Lines in your inbox",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdBuddies": {
+    "of": "7fa0a4087eb9",
+    "back": "Buddies, and people you ignore",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdAndPeople": {
+    "of": "79946a37bde5",
+    "back": "{first} and {second}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdXp": {
+    "of": "79add028008e",
+    "back": "Experience points awarded, one line each",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdSolves": {
+    "of": "5b1293cb75c1",
+    "back": "Puzzles you solved",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.holdApplause": {
+    "of": "aa4566850057",
+    "back": "Games where you left a reaction",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.agoNow": {
+    "of": "6df1f93830d9",
+    "back": "just now",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.agoMinutes": {
+    "of": "205cfbb04f8b",
+    "back": "{count} min ago",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.agoHours": {
+    "of": "f96eaec9304f",
+    "back": "{count} h ago",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.agoYesterday": {
+    "of": "93cae23fdfb8",
+    "back": "yesterday",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.agoDays": {
+    "of": "d20c4af1d77a",
+    "back": "{count} days ago",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.rowAria": {
+    "of": "f7e00dba6781",
+    "back": "{black} vs {white}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.rowWould": {
+    "of": "414dfd703a99",
+    "back": "you would be {colour}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.rowWere": {
+    "of": "02efee6a3f07",
+    "back": "you were {colour}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.rowAre": {
+    "of": "01b777383a18",
+    "back": "you are {colour}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.myGamesTabs": {
+    "of": "f6ee879cb2d9",
+    "back": "Choose games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.noneGoing": {
+    "of": "acde7304da60",
+    "back": "No games in progress.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.newGameArrow": {
+    "of": "ef5065a03cd3",
+    "back": "New game →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.colTimeLimit": {
+    "of": "fa5a417d68d3",
+    "back": "Time limit",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.colLocation": {
+    "of": "30fb259129e5",
+    "back": "Location",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.noResigning": {
+    "of": "81f663cbb3c0",
+    "back": "Resigning not allowed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.waitingAll": {
+    "of": "14553cb87de2",
+    "back": "{total} waiting",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.waitingSome": {
+    "of": "6e25ba1e2ff0",
+    "back": "{shown} of {total} waiting",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.recEmpty": {
+    "of": "3d56cd5e6b2d",
+    "back": "No games yet. Rated games are shared games between two members: press Play beside someone on the {link} page.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.recPlayers": {
+    "of": "f430319dd8f0",
+    "back": "players",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.recOverall": {
+    "of": "cb3bdb46e67f",
+    "back": "Overall:",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.recStandingPool": {
+    "of": "6cd70707ea3a",
+    "back": "Against the bots, rated in a pool of their own.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.recEmptyTable": {
+    "of": "eccdd6d17192",
+    "back": "No rated game of any one game yet. Rated games are shared games between two members, or a game against one of the {link}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.recBots": {
+    "of": "f17c0acbd8e5",
+    "back": "bots",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.recVerdict": {
+    "of": "1d296412b6a7",
+    "back": "Your own read: you thought you played well in {up} of the {judged} games you judged{tail}. Only you see this.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.recVerdictTail": {
+    "of": "04648b47038c",
+    "back": ", and won {upWins} of the {up} you felt good about and {downWins} of the {down} you did not",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.recUpTitle": {
+    "of": "a2bb05328f07",
+    "back": "The games you thought you played well",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.recJudgedTitle": {
+    "of": "f58051429fc3",
+    "back": "Every game you judged",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.recPublic": {
+    "of": "b1d31521282d",
+    "back": "Your public page",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.cardLocal": {
+    "of": "9f7196c31e65",
+    "back": "{game} · {board} · {moves} · {who} to play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.cardParty": {
+    "of": "2acf42ce5434",
+    "back": "{game} · {players} · {who} to play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.cardMahjong": {
+    "of": "451bf6197669",
+    "back": "{game} · {players} · {who} to take a pair",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.buddyLocal": {
+    "of": "27b8ad37fc9a",
+    "back": "{time} there",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.buddyGames": {
+    "of": "1ee32ebd1db7",
+    "back": "games together",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.xpNoMember": {
+    "of": "c2b90c6c799e",
+    "back": "This sign-in has no member record. Therefore we cannot show XP here. This does not show whether any XP was earned in this session.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.xpEarned": {
+    "of": "537395dcac0a",
+    "back": "Earned",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.xpAllLevels": {
+    "of": "cdc4c73d4378",
+    "back": "All 100 levels",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.xpWhere": {
+    "of": "43884a844675",
+    "back": "Where you stand",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.xpStartAgain": {
+    "of": "8344f8a16164",
+    "back": "Start again",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.xpEmpty": {
+    "of": "5860534b1b05",
+    "back": "Nothing yet. XP comes from turning up and trying things: every game you finish, and every one of the {games} here you try for the first time, each of Gomoji's languages among them. {link}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.xpEmptyLink": {
+    "of": "9a34ee2a8ec5",
+    "back": "Pick a game and start earning",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.xpEarlier": {
+    "of": "a499005d2162",
+    "back": "Earlier awards",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.accountTitle": {
+    "of": "2bbf49d9e905",
+    "back": "Your account",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.tabsAria": {
+    "of": "53093f211a04",
+    "back": "Which part of your account",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.unnamed": {
+    "of": "b6cdf9312570",
+    "back": "Unnamed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.welcome": {
+    "of": "c4dc122420dc",
+    "back": "Welcome",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.welcomeName": {
+    "of": "dab4935dc02f",
+    "back": "You are in. One question before the board: what should the other players call you?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.welcomeNoAddress": {
+    "of": "db5a6976a42d",
+    "back": "Your account has a name to be going on with; change it to the one you want.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.welcomeGoogle": {
+    "of": "f6dffe16c517",
+    "back": "Google's name is filled in; change it if you like.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.newBoardNote": {
+    "of": "66ea003a6c5b",
+    "back": "These settings apply when setting up new games on any device where you are signed in.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mine.turnNote": {
+    "of": "087fec683d2e",
+    "back": "How a turn works, on every board you play.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

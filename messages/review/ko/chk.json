@@ -1,0 +1,1538 @@
+{
+  "chk.noKindAt": {
+    "of": "03f79236c683",
+    "back": "no {kind} at {size}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.noCheck": {
+    "of": "6468867dee3d",
+    "back": "no check for {kind}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.notInList": {
+    "of": "a8ba95f709c7",
+    "back": "{word} is not in the word list",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.notGridSize": {
+    "of": "e00d584f32cc",
+    "back": "not a grid of that size",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.noMoveMade": {
+    "of": "6842e423c68f",
+    "back": "no move was made",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.moveNotWritten": {
+    "of": "b2b80fceb481",
+    "back": "The move notation is invalid",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.moveNotAllowed": {
+    "of": "2b30d6e3d685",
+    "back": "move {n} is not allowed there",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.moreMovesGame": {
+    "of": "4adec8e9fe91",
+    "back": "The move limit for storing a game was exceeded",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.moreMovesSolve": {
+    "of": "67039c5ce9e7",
+    "back": "The move limit for storing a solution was exceeded",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.itWasWon": {
+    "of": "785959348da7",
+    "back": "it was won",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.itWasSolved": {
+    "of": "2862da8a1be9",
+    "back": "it was solved",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.dealNotDeck": {
+    "of": "c596e8c2d9c2",
+    "back": "The dealt cards do not form a complete deck",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.notEveryCardHome": {
+    "of": "6b2d0b717145",
+    "back": "Some cards have not been moved home",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.stonesGivens": {
+    "of": "01a7a68e58ac",
+    "back": "the givens are not a grid of stones",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.stonesAnswer": {
+    "of": "8dd20fab9430",
+    "back": "the answer is not a grid of stones",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.emptyCells": {
+    "of": "144475a5c426",
+    "back": "There are empty cells in the answer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.stoneChanged": {
+    "of": "330ba4546f63",
+    "back": "a printed stone was changed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.rowNotHalf": {
+    "of": "0fc67234ce94",
+    "back": "row {n} is not half black stones",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.columnNotHalf": {
+    "of": "f8d2290ad064",
+    "back": "column {n} is not half black stones",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.rowThree": {
+    "of": "4bf934f39839",
+    "back": "row {n} has three alike next to each other",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "chk.columnThree": {
+    "of": "33bf5928ca51",
+    "back": "column {n} has three alike next to each other",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "chk.rowRepeats": {
+    "of": "26b140bc16af",
+    "back": "row {n} repeats another",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.columnRepeats": {
+    "of": "873d072081ff",
+    "back": "column {n} repeats another",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.regionsNotGrid": {
+    "of": "81f6b1298c28",
+    "back": "the regions are not a grid",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.stoneEveryRow": {
+    "of": "69981020e6bd",
+    "back": "There is a row without a stone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.columnTwoStones": {
+    "of": "4f3c23039b38",
+    "back": "column {n} has two stones",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.regionTwoStones": {
+    "of": "9eec3edbba0d",
+    "back": "a region has two stones",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.stonesTouch": {
+    "of": "fd93eae5adcb",
+    "back": "the stones in rows {first} and {second} touch",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.cannotRunOut": {
+    "of": "2c70ce9365f7",
+    "back": "There is no guess limit for {kind} puzzles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.givensKana": {
+    "of": "a24be1a8febc",
+    "back": "the givens are not a hidden kana word",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.givensWord": {
+    "of": "21325b13db5b",
+    "back": "the givens are not a hidden word",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.answerKana": {
+    "of": "490a486f7a4b",
+    "back": "The answer must consist of complete words written in hiragana",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.answerGuesses": {
+    "of": "659011fa78ee",
+    "back": "The answer must consist of complete words",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.noLevelGuesses": {
+    "of": "5e7a6657675b",
+    "back": "There is no level that sets the number of allowed guesses",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.moreGuesses": {
+    "of": "1474152e11b9",
+    "back": "more guesses than the rows allow",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kanaNotLoaded": {
+    "of": "cc3dbc8c0a90",
+    "back": "the kana word list is not loaded",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.wordsNotLoaded": {
+    "of": "04ceee938447",
+    "back": "the word list is not loaded",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.aWordNotGuessed": {
+    "of": "02d3cbf8b571",
+    "back": "a word was not guessed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.theWordNotGuessed": {
+    "of": "947ec0b5bd3d",
+    "back": "the word was not guessed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.goOnBoth": {
+    "of": "40012f1126a9",
+    "back": "guesses go on after both words were found",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.goOnAllFour": {
+    "of": "b6899e45b784",
+    "back": "guesses go on after all four words were found",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.goOnAfterWord": {
+    "of": "2f5b07e324ea",
+    "back": "guesses go on after the word was found",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.foundBoth": {
+    "of": "56842d4ab2da",
+    "back": "both words were found",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.foundAllFour": {
+    "of": "776aaf79ceb7",
+    "back": "all four words were found",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.theWordFound": {
+    "of": "03708764989f",
+    "back": "the word was found",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.guessesLeft": {
+    "of": "0dda577ba7c2",
+    "back": "there are guesses left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.wordTyped": {
+    "of": "09af64310e4e",
+    "back": "the word was typed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hold.played": {
+    "of": "8545a628deff",
+    "back": "{unit} has been played already",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hold.stay": {
+    "of": "3d662f82d31f",
+    "back": "the one in place {place} must stay {unit}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hold.use": {
+    "of": "8aa59de2377f",
+    "back": "the guess must use {unit}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hold.grey": {
+    "of": "c8d4a40a9a98",
+    "back": "{unit} was marked black and may not be used again",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.rowsLeft": {
+    "of": "ff820285e256",
+    "back": "there are rows left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.neverTyped": {
+    "of": "ecb28156418f",
+    "back": "the word was never typed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.goOnAfterTyped": {
+    "of": "572216f0e973",
+    "back": "guesses go on after the word was typed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.notPinned": {
+    "of": "5b78792c29c8",
+    "back": "the word was not pinned down",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.islandsGivens": {
+    "of": "0ff446e59625",
+    "back": "the givens are not a grid of islands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.islandMoved": {
+    "of": "04f41984d962",
+    "back": "an island was moved",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.islandAdded": {
+    "of": "1972b4c08f00",
+    "back": "an island was added",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.cellNeither": {
+    "of": "b8958071d2a1",
+    "back": "a cell is neither water nor a bridge",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.noIslands": {
+    "of": "568448bfecdb",
+    "back": "there are no islands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.bridgeNoReach": {
+    "of": "2b64ec62c35e",
+    "back": "the bridge at row {row}, column {col} does not reach an island",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.islandWants": {
+    "of": "15c411c3ac2f",
+    "back": "the island at row {row}, column {col} wants {wants} and has {has}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.islandsNotJoined": {
+    "of": "7b07df120819",
+    "back": "the islands are not all joined into one",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.cluesGivens": {
+    "of": "d32005a4ebb9",
+    "back": "the givens are not a set of clues",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.shadedGrid": {
+    "of": "b10fb764686a",
+    "back": "not a grid of shaded and empty cells that size",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.rowNoClue": {
+    "of": "f0fbd5e24a2c",
+    "back": "row {n} does not match its clue",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.columnNoClue": {
+    "of": "1e3be16e5dc2",
+    "back": "column {n} does not match its clue",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.noCubeSize": {
+    "of": "64d1dd9969bd",
+    "back": "no cube of that size",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.notCubeSize": {
+    "of": "a7c000435e47",
+    "back": "not a cube of that size",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.noSuchLayer": {
+    "of": "fea41c14fe4b",
+    "back": "a layer the cube does not have",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.notEveryFace": {
+    "of": "17970ad4768d",
+    "back": "not every face is one colour",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.freecellCells": {
+    "of": "f69f51103007",
+    "back": "FreeCell is played with {cells} cells",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.solitaireTurns": {
+    "of": "f7147f2ebb9c",
+    "back": "Solitaire turns one card or three",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.spiderSuits": {
+    "of": "ac0cf63e33c2",
+    "back": "Spider is played with {suits} suits",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.dealNotTwoDecks": {
+    "of": "fc245790818b",
+    "back": "The dealt cards do not form two decks of those suits",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.notEveryRun": {
+    "of": "a042f3a47a1b",
+    "back": "There is an unfinished run of cards",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.latticeSide": {
+    "of": "db0c0d6b8836",
+    "back": "a lattice is {side} across",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.latticeGivens": {
+    "of": "c726f328dca4",
+    "back": "the givens are not a scrambled lattice and its solution",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.latticeAnswer": {
+    "of": "c08b9ee47b00",
+    "back": "the answer is not a lattice and its swaps",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.noLevelSwaps": {
+    "of": "34bb78ca90f8",
+    "back": "no level to count the swaps by",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.moreSwaps": {
+    "of": "d62e3cd21403",
+    "back": "more swaps than the level allows",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.swapsNoMake": {
+    "of": "42c7521343ba",
+    "back": "the swaps do not make that grid",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.gridNotSolution": {
+    "of": "9fa3e599e4a2",
+    "back": "the grid is not the solution",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.gridWasSolved": {
+    "of": "b404ed752d1c",
+    "back": "the grid was solved",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.swapsLeft": {
+    "of": "2f5f2037274c",
+    "back": "there are swaps left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.notLevelSize": {
+    "of": "cb774a789b8f",
+    "back": "the givens are not a level of that size",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.notMaze": {
+    "of": "c62db6080a38",
+    "back": "the givens are not a maze",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.notLineThrough": {
+    "of": "616ceb3f83d4",
+    "back": "that is not a line through the maze",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.lineNoGoal": {
+    "of": "5b4bec5c3ad4",
+    "back": "the line does not reach the goal",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.notBoardSize": {
+    "of": "bd88f20134af",
+    "back": "the givens are not a board of that size",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.notLevelLength": {
+    "of": "ba54a1f3151b",
+    "back": "the givens are not a level of that length",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.notALevel": {
+    "of": "ce09b7f842bc",
+    "back": "the givens are not a level",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.notLegalJumps": {
+    "of": "3442ce0af733",
+    "back": "that is not a run of legal jumps on this board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.onePegLeft": {
+    "of": "5ac9da3b3492",
+    "back": "Only one peg should remain, in the target hole",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.tsunagiLayout": {
+    "of": "daf8d7735e08",
+    "back": "the givens are not a Tsunagi layout",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.notSiteLevel": {
+    "of": "ff009ce02e21",
+    "back": "not one of the site's levels",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.akariGivens": {
+    "of": "776b3771e949",
+    "back": "the givens are not an Akari board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.akariAnswer": {
+    "of": "24b12ab3a96d",
+    "back": "the answer is not a grid of bulbs",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.akariBlack": {
+    "of": "39a55e9bb759",
+    "back": "a bulb is on a black square",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.akariTwoBulbs": {
+    "of": "36661510c2a8",
+    "back": "two bulbs light each other",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.akariNumber": {
+    "of": "850d6ba0dc28",
+    "back": "a numbered square does not touch its number of bulbs",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.akariDark": {
+    "of": "3121686904c2",
+    "back": "some white squares are dark",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.crossGivens": {
+    "of": "bad607160c96",
+    "back": "the givens are not a Cross Sums board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.crossAnswer": {
+    "of": "677434eae8ba",
+    "back": "the answer is not a grid of digits",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.crossRun": {
+    "of": "33e980685ed5",
+    "back": "The digits in a run do not add up to the clue or a digit repeats",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.cellsEmpty": {
+    "of": "3484975393a4",
+    "back": "There is an empty cell",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hitoriGivens": {
+    "of": "b428065d6cd4",
+    "back": "the givens are not a Hitori board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hitoriAnswer": {
+    "of": "c3dbdc60277b",
+    "back": "the answer is not a grid of shaded cells",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hitoriRules": {
+    "of": "61a19a0032dd",
+    "back": "a number repeats among the cells left, two shaded cells touch, or the cells left do not join up",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.loopGivens": {
+    "of": "6a0dceaf2a01",
+    "back": "the givens are not a Loop board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.loopAnswer": {
+    "of": "d76c41393f10",
+    "back": "the answer is not a set of edges",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.loopNumber": {
+    "of": "1f28224ada46",
+    "back": "a number is not touched by its number of edges",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.loopBranches": {
+    "of": "63828eb5096f",
+    "back": "the line branches or stops",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.loopNotOne": {
+    "of": "89381471360a",
+    "back": "the line is not one loop",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.regionsGivens": {
+    "of": "a7adc2b73f29",
+    "back": "the givens are not a Regions board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.regionsAnswer": {
+    "of": "677434eae8ba",
+    "back": "the answer is not a grid of numbers",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.regionsChanged": {
+    "of": "78f3adccfebb",
+    "back": "a printed number was changed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.regionsRules": {
+    "of": "d5ebd8dc5c61",
+    "back": "a region is not as big as its number, or two regions of one size touch",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.shikakuGivens": {
+    "of": "5bed35987abd",
+    "back": "the givens are not a Shikaku board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.shikakuAnswer": {
+    "of": "ce839c67b941",
+    "back": "the answer is not a set of rectangles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.shikakuRules": {
+    "of": "b6bb3503993a",
+    "back": "a rectangle does not hold exactly one number, or its area",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.shikakuUncovered": {
+    "of": "8f8e18c89cf4",
+    "back": "some cells are in no rectangle",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.noSuchPuzzle": {
+    "of": "4848901ef422",
+    "back": "no such puzzle",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.noSuchRace": {
+    "of": "69a4831bed74",
+    "back": "no such race",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.answerNoSolve": {
+    "of": "fd5a5c3143f8",
+    "back": "The solution does not meet the requirements ({reason})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.alreadyFinished": {
+    "of": "b7060ff4c584",
+    "back": "already finished",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.sittingOver": {
+    "of": "5d0b929bd057",
+    "back": "the sitting is over",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.notStarted": {
+    "of": "2755e234be44",
+    "back": "not started",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.alreadyOver": {
+    "of": "b7060ff4c584",
+    "back": "already over",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hachinosu.notHive": {
+    "of": "45f2fabb6f12",
+    "back": "The givens are not a hive.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hachinosu.notWords": {
+    "of": "ec4fee9c3cdd",
+    "back": "The answer is not a list of words.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hachinosu.notInHive": {
+    "of": "7b89f72bf9e8",
+    "back": "A word uses a letter that is not in the hive, or leaves out its centre.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hachinosu.notListed": {
+    "of": "7f15e2ce71b8",
+    "back": "A word is not on the list.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hachinosu.noList": {
+    "of": "190ada92eb4c",
+    "back": "The word list is not loaded.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hachinosu.goesOn": {
+    "of": "377357bca124",
+    "back": "Words go on after the goal was reached.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hachinosu.short": {
+    "of": "e39eaf62a59a",
+    "back": "The words do not reach the goal.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kuniate.notQuestion": {
+    "of": "c87dea9cb97a",
+    "back": "The givens are not a country to find.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kuniate.notGuesses": {
+    "of": "27e97eecd83b",
+    "back": "The answer is not a list of guesses.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kuniate.notFound": {
+    "of": "05ec9b9cfe8c",
+    "back": "The country was not guessed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kuniate.goesOn": {
+    "of": "cb7d3816adcd",
+    "back": "Guesses go on after the country was found.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kuniate.wasFound": {
+    "of": "daf1ff8ba70f",
+    "back": "The country was found.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kuniate.guessesLeft": {
+    "of": "f91938c5c84c",
+    "back": "There are guesses left.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hitofude.notBoard": {
+    "of": "3968fd326387",
+    "back": "The givens are not a board of numbers.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hitofude.wrongSize": {
+    "of": "f669bc948363",
+    "back": "That is not a grid of this size.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hitofude.offLine": {
+    "of": "42d71315e09d",
+    "back": "A square is not on the line.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hitofude.crosses": {
+    "of": "4df324e5fb7d",
+    "back": "The line crosses itself.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hitofude.jumps": {
+    "of": "3642e071b092",
+    "back": "The line jumps.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hitofude.outOfOrder": {
+    "of": "76c7381ce550",
+    "back": "The numbers are out of order.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hitofude.wrongStart": {
+    "of": "d02554d68b5b",
+    "back": "The line does not start on the first number.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.hitofude.wrongEnd": {
+    "of": "77fec7700757",
+    "back": "The line does not end on the last number.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.jirai.givens": {
+    "of": "c1a3d27d5ae1",
+    "back": "the givens are not a Jirai board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.jirai.answer": {
+    "of": "80938f863707",
+    "back": "the answer is not a grid of squares",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.jirai.outside": {
+    "of": "cf4346985979",
+    "back": "the answer has a square outside the shape",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.jirai.missing": {
+    "of": "d19372cd4cb5",
+    "back": "the answer is missing a square",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.jirai.openingChanged": {
+    "of": "7b70f3f3765c",
+    "back": "a square the opening uncovered was changed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.jirai.safeCovered": {
+    "of": "e443c5ca4542",
+    "back": "there are safe squares still covered",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.jirai.mineUncovered": {
+    "of": "0481c1982843",
+    "back": "a mine was uncovered",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.jirai.numberWrong": {
+    "of": "43e83e761ddf",
+    "back": "a number does not match the covered squares round it",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.jirai.openingCovered": {
+    "of": "9ddff4bcdcc3",
+    "back": "the opening was covered again",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kazu.givensNotGrid": {
+    "of": "93973687e524",
+    "back": "the givens are not a grid",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kazu.givensNotRegions": {
+    "of": "8569ab038dea",
+    "back": "the givens are not a grid with regions",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kazu.givensNotCages": {
+    "of": "a05351ab7dcd",
+    "back": "the givens are not a grid with cages",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kazu.givensNotMarks": {
+    "of": "1dd605b7bf00",
+    "back": "the givens are not a grid with marks",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kazu.givensNotClues": {
+    "of": "2dc0cea7c26e",
+    "back": "the givens are not a square with clues",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kazu.regionsNotSound": {
+    "of": "a4c3e6d50b7e",
+    "back": "the regions do not divide the grid",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kazu.answerNotGrid": {
+    "of": "06e54dfe7795",
+    "back": "the answer is not a grid",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kazu.givenChanged": {
+    "of": "7584d8751e5c",
+    "back": "a given was changed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kazu.rowRepeats": {
+    "of": "bb412643fc15",
+    "back": "row {n} repeats a number",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kazu.columnRepeats": {
+    "of": "f16d00e0c049",
+    "back": "column {n} repeats a number",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kazu.boxRepeats": {
+    "of": "1eee5d4afd5d",
+    "back": "A number repeats in box {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kazu.regionRepeats": {
+    "of": "79a95d264723",
+    "back": "region {n} repeats a number",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kazu.diagonalRepeats": {
+    "of": "ab7b9ab366c6",
+    "back": "a diagonal repeats a number",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kazu.cageRepeats": {
+    "of": "2c0bfe79533c",
+    "back": "cage {n} repeats a number",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kazu.cageSumWrong": {
+    "of": "63cf015c3952",
+    "back": "cage {n} does not add to {sum}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kazu.markNotTrue": {
+    "of": "7a1bd93bb35c",
+    "back": "a mark is not true",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kazu.clueSeesWrong": {
+    "of": "0e6ba647eaf0",
+    "back": "The {side} clue requires {clue} to be visible, but {seen} are currently visible",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.side.top": {
+    "of": "1b27b035fbbd",
+    "back": "top",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.side.bottom": {
+    "of": "f0ae03ee7f46",
+    "back": "bottom",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.side.left": {
+    "of": "dc0103c11a2b",
+    "back": "left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.side.right": {
+    "of": "f594aa6a15b9",
+    "back": "right",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.awase.givensNotDeal": {
+    "of": "b63403861f7e",
+    "back": "the givens are not a deal of that layout",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.awase.answerNotMoves": {
+    "of": "df0a72cf9730",
+    "back": "the answer is not a list of moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.awase.moveNotAllowed": {
+    "of": "75fdd60ada1d",
+    "back": "a move the rules do not allow",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.awase.tilesLeft": {
+    "of": "e2e263fd0281",
+    "back": "tiles are left on the layout",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kumimoji.noHand": {
+    "of": "2ba7e4f0ca2c",
+    "back": "no Kumimoji with a hand of {size}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kumimoji.givensNotBag": {
+    "of": "e66ac5cbbe85",
+    "back": "the givens are not a bag of tiles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kumimoji.wildCountWrong": {
+    "of": "9a6938cb3970",
+    "back": "the bag has the wrong number of wild tiles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kumimoji.bagExceedsSet": {
+    "of": "99182ec27a41",
+    "back": "The bag contains more tiles than the tile set allows",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kumimoji.answerNotGrid": {
+    "of": "06e54dfe7795",
+    "back": "the answer is not a grid",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kumimoji.gridNotTheBag": {
+    "of": "b2e9f61f535b",
+    "back": "the grid does not use exactly the tiles of the bag",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kumimoji.tilesApart": {
+    "of": "41dbcc9f79b9",
+    "back": "the tiles are not all joined",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "chk.kumimoji.gridNotFinished": {
+    "of": "19ffcdf99c24",
+    "back": "the grid is not finished",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

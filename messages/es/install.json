@@ -1,0 +1,10 @@
+{
+  "install": {
+    "title": "Añadir a la pantalla de inicio",
+    "lead": "Se abre como una aplicación: pantalla completa, sin barra del navegador, y la sesión sigue iniciada.",
+    "ios": "Toque Compartir (en el menú ••• en los iPhone más recientes) y después Añadir a pantalla de inicio.",
+    "android": "Abra el menú ⋮ del navegador y después Instalar aplicación o Añadir a la pantalla de inicio.",
+    "button": "Instalar aplicación",
+    "dismiss": "Ahora no"
+  }
+}

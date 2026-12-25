@@ -1,0 +1,31 @@
+{
+  "catalogue": {
+    "played": "{quantity, plural, other {対局数 {count}}}",
+    "nobodyYet": "まだ誰も対局していません",
+    "beFirst": "最初の対局者になる →",
+    "beFirstStranger": "閲覧は自由です。参加して最初の対局者になる →",
+    "topPlayer": "首位",
+    "poolPeople": "対人",
+    "poolComputer": "対コンピュータ",
+    "topMeansPeople": "この種目の対人順位表の首位です。会員同士のレーティング対局で、レーティングの高い順。成績はその順位表での勝ち–負け–引き分けです。",
+    "topMeansComputer": "対人の順位はまだないため、コンピュータ相手の順位表の首位です。対人の順位表とは別で、合算しません。成績はその順位表での勝ち–負け–引き分けです。",
+    "noStanding": "レーティング対局はまだありません",
+    "joinToSeeWho": "参加すると、誰なのかわかります →",
+    "play": "対局する →",
+    "standings": "順位表 →",
+    "wonTitle": "この順位表で勝ったレーティング対局",
+    "lostTitle": "この順位表で負けたレーティング対局",
+    "drawnTitle": "この順位表で引き分けたレーティング対局",
+    "lastToday": "最終対局：今日",
+    "lastYesterday": "最終対局：昨日",
+    "lastDays": "最終対局：{count}日前",
+    "lastMonths": "最終対局：{count}か月前",
+    "lastYears": "最終対局：{count}年前",
+    "familyPlayed": "{quantity, plural, other {この系統で{count}局}}",
+    "familyTried": "{total}種目中{played}種目で対局あり",
+    "crownsHeld": "最多首位",
+    "crownCount": "{total}種目中{count}",
+    "crownMeans": "首位とは、一つの種目の順位表の一番上のことです。この対局者は、この系統の種目で誰よりも多く首位に立っています。",
+    "crownsShared": "{count}人が首位を分け合っています"
+  }
+}

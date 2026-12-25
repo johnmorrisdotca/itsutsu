@@ -1,0 +1,303 @@
+{
+  "pmaze": {
+    "blockBefore": "El bloque anterior",
+    "blockAfter": "El bloque siguiente",
+    "blockLine": "Bloque {block} de {blocks} · niveles {first}–{last}",
+    "ofCount": "de {count}",
+    "keptAccount": "Sus niveles resueltos se guardan en su cuenta.",
+    "keptBrowser": "Sus niveles resueltos se guardan en este navegador. Regístrese y se guardarán en una cuenta.",
+    "startLevel": "Empezar el nivel {level}",
+    "levelLocked": "El nivel {level} está bloqueado",
+    "firstUnfinished": "El nivel {level} es el primero que no ha terminado.",
+    "playFirst": "Jugar el nivel {level}, el primero que no ha terminado",
+    "shut": "El nivel {level} de {size} se abre cuando se resuelven todos los niveles del bloque {block} (niveles {first}–{last}).",
+    "preview": {
+      "open": "Nivel {level} de {count} en {size}: aún sin resolver.",
+      "solved": "Nivel {level} de {count} en {size}: resuelto, mejor tiempo {time}.",
+      "locked": "Nivel {level} de {count} en {size}: bloqueado hasta que se resuelvan todos los niveles del bloque {block}.",
+      "tobiishiOpen": "Nivel {level} de {count} en {size}: {board}, {goal}. Aún sin resolver.",
+      "tobiishiSolved": "Nivel {level} de {count} en {size}: {board}, {goal}. Resuelto, mejor tiempo {time}."
+    },
+    "tally": "{what}: {done} de {count} resueltos.",
+    "tallyBlocks": "{what}: {done} de {count} resueltos. Cada bloque de 16 se abre cuando todos los del anterior están resueltos.",
+    "smallerBoards": "← Tableros más pequeños, desde {size}",
+    "biggerBoards": "Tableros más grandes, hasta {size} →",
+    "zoomGroup": "Zoom",
+    "zoomIn": "Acercar",
+    "zoomOut": "Alejar",
+    "zoomBoard": "Ampliar el tablero",
+    "wholeBoard": "Tablero completo",
+    "theLine": "La línea",
+    "theJumps": "Los saltos",
+    "howToPlay": "Cómo jugar",
+    "options": {
+      "legendSolid": "Sólido",
+      "legendSize": "Tamaño",
+      "legendLength": "Longitud",
+      "kindOfBoard": "Tipo de tablero",
+      "pieces": "Piezas"
+    },
+    "count": {
+      "cell": "{quantity, plural, =1 {{count} celda} other {{count} celdas}}",
+      "peg": "{quantity, plural, =1 {{count} clavija} other {{count} clavijas}}"
+    },
+    "meikyuu": {
+      "shelfTall": "Alto, para un teléfono sostenido en vertical",
+      "shelfColossal": "Colosal, unas diez mil celdas: una caja cuadrada y después una alta",
+      "shelfSolid": "Por dado: los cinco tamaños de cada uno juntos",
+      "shelfShapes": "Por forma: los cinco tamaños de cada una juntos",
+      "moreSolids": "Más sólidos: {to} →",
+      "solidShelfOne": "d3 a d8",
+      "solidShelfTwo": "d10 a d16",
+      "solidShelfThree": "d20 a d30",
+      "solidShelfFour": "globo, caja, cruz, anillo",
+      "solidShelfFive": "toro, estrella, corazón",
+      "colourSample": "Un laberinto pequeño con estos colores",
+      "cellsSays": "Cuántas celdas tiene el laberinto: cuantas más hay, más hay que mirar, y los más grandes se amplían.",
+      "score": "{says} Este puntúa {score}."
+    },
+    "tobiishi": {
+      "boardSays": "El tablero en el que se juega este nivel.",
+      "goalSays": "El agujero en el que debe quedar la última clavija: se dibuja con un anillo discontinuo.",
+      "pegsSays": "Con cuántas clavijas empieza el nivel. Cada salto quita una, así que hace falta un salto menos que ese número para dejar una sola clavija.",
+      "peg": "Clavija {x}, {y}",
+      "hole": "Agujero vacío {x}, {y}",
+      "goal": "meta",
+      "legal": "se puede saltar hasta aquí",
+      "board": "Tablero {name}"
+    },
+    "tsunagi": {
+      "withPortals": "{size}×{size} con portales",
+      "attempt": "{quantity, plural, =1 {· {count} intento} other {· {count} intentos}}",
+      "notJoined": "{quantity, plural, =1 {{count} pareja aún no está unida: sus canicas parpadean.} other {{count} parejas aún no están unidas: sus canicas parpadean.}}",
+      "allJoined": "{quantity, plural, =1 {Todas las parejas están unidas; queda {count} celda vacía.} other {Todas las parejas están unidas; quedan {count} celdas vacías.}}",
+      "joinedEmpty": "{quantity, plural, =1 {Todas las parejas unidas; queda {count} celda vacía.} other {Todas las parejas unidas; quedan {count} celdas vacías.}}",
+      "progress": "{joined} de {pairs} unidas · {percent}% del tablero",
+      "strokesLeft": "{quantity, plural, =1 {Queda {left} de {count} trazo.} other {Quedan {left} de {count} trazos.}}",
+      "outOfStrokes": "Sin trazos. Reinicie para intentarlo de nuevo.",
+      "noteOff": "Las explosiones están desactivadas, según lo elegido en la configuración: una resolución cuenta, no da puntos y no abre el bloque siguiente.",
+      "noteSoft": "Las explosiones están suavizadas, según lo elegido en la configuración: una resolución cuenta, pero no da puntos.",
+      "noteSoftCheat": "Las explosiones están suavizadas, según lo elegido en la configuración, y se ha usado Truco: una resolución cuenta, pero no da puntos.",
+      "noteCheat": "Se ha usado Truco: una resolución cuenta, pero no da puntos.",
+      "boomNext": "El próximo trazo provoca una explosión.",
+      "boomIn": "{quantity, plural, =1 {Una explosión en {count} trazo.} other {Una explosión en {count} trazos.}}",
+      "blast": "¡Estallido! Se borró una línea y la contigua se redujo a la mitad.",
+      "boom": "¡Bum! Una línea se redujo a la mitad.",
+      "howTo": "Pulse una canica y arrastre hasta su pareja. Arrastre hacia atrás para acortar una línea; toque una canica para borrarla.",
+      "cheatSays": "Dibuja una línea sin terminar. Una resolución que lo usó no da puntos.",
+      "solvedAlready": "Ha resuelto este nivel. Este es su tablero terminado.",
+      "solvedAlreadyBest": "Ha resuelto este nivel, con un mejor tiempo de {time}. Este es su tablero terminado.",
+      "restartAgain": "Reiniciar lo juega de nuevo desde un tablero vacío.",
+      "restartAttempt": "Reiniciar lo juega de nuevo desde un tablero vacío; será el intento {count}.",
+      "explosionsLegend": "Explosiones, en los niveles que las tienen",
+      "explosionsAria": "Explosiones",
+      "cheatingAria": "Trucos",
+      "explosions": {
+        "on": "Normales",
+        "soft": "Suaves",
+        "off": "Desactivadas"
+      },
+      "cheats": {
+        "off": "Sin trucos",
+        "allowed": "Permitir trucos"
+      },
+      "costSoft": "Un nivel resuelto con las explosiones suavizadas cuenta, pero no da puntos y no figura en la tabla de los más rápidos.",
+      "costOff": "Un nivel resuelto con las explosiones desactivadas cuenta, pero no da puntos y no figura en la tabla de los más rápidos; con las explosiones desactivadas, no abre el bloque siguiente.",
+      "costCheat": "Truco dibuja una línea sin terminar. Un nivel resuelto con Truco cuenta, pero no da puntos y no figura en la tabla de los más rápidos.",
+      "costSoftCheat": "Truco dibuja una línea sin terminar. Un nivel resuelto con las explosiones suavizadas o con Truco cuenta, pero no da puntos y no figura en la tabla de los más rápidos.",
+      "costOffCheat": "Truco dibuja una línea sin terminar. Un nivel resuelto con las explosiones desactivadas o con Truco cuenta, pero no da puntos y no figura en la tabla de los más rápidos; con las explosiones desactivadas, no abre el bloque siguiente.",
+      "marks": {
+        "colours": "Colores",
+        "numbers": "Números"
+      },
+      "fill": {
+        "marbles": "Canicas",
+        "lines": "Líneas"
+      },
+      "set": {
+        "classic": "Clásico",
+        "portals": "Portales"
+      },
+      "joinBy": "Unir por",
+      "fillWith": "Rellenar cada línea con",
+      "levelsAria": "Niveles",
+      "moveZoom": "Mover y ampliar el tablero",
+      "sizePortals": "{size}×{size} portales",
+      "cell": {
+        "marble": "canica {n}",
+        "line": "línea {n}",
+        "blocked": "bloqueada",
+        "bridge": "puente",
+        "empty": "vacía",
+        "waypoint": "punto de paso de la línea {n}",
+        "portal": "portal {mark}"
+      }
+    },
+    "pad": {
+      "up": "Mover la vista hacia arriba",
+      "down": "Mover la vista hacia abajo",
+      "left": "Mover la vista hacia la izquierda",
+      "right": "Mover la vista hacia la derecha",
+      "hideArrows": "Ocultar las flechas",
+      "showArrows": "Mostrar las flechas",
+      "arrows": "Flechas",
+      "turn": "Girar",
+      "turnAria": "Gire la mesa un cuarto de vuelta en el sentido de las agujas del reloj, manteniendo cada ficha en vertical",
+      "turnTitle": "Gire la mesa un cuarto de vuelta en el sentido de las agujas del reloj",
+      "moveZoomTable": "Mover y ampliar la mesa"
+    },
+    "chip": {
+      "marksOf": "{marks} de 5",
+      "new": "Novedad: {things}"
+    },
+    "pick": {
+      "group": "Niveles {first} a {last}",
+      "solvedAria": ", resuelto en {time}",
+      "lockedAria": ", bloqueado",
+      "nextAria": ", siguiente",
+      "teaches": ", enseña {words}",
+      "test": ", la prueba del bloque",
+      "attempts": "{quantity, plural, =1 {, {count} intento} other {, {count} intentos}}",
+      "bestTitle": ": mejor tiempo {time}",
+      "lockedTitle": ": bloqueado",
+      "tagNew": "Nuevo",
+      "tagTest": "Prueba"
+    },
+    "suido": {
+      "board": "Tablero de Suido, {width} por {height}",
+      "bare": "{where}: terreno desnudo",
+      "end": "{where}: pieza final",
+      "straight": "{where}: pieza recta",
+      "elbow": "{where}: pieza en codo",
+      "tee": "{where}: pieza en T",
+      "cross": "{where}: pieza en cruz",
+      "pump": "bomba",
+      "drain": "desagüe",
+      "locked": "bloqueada",
+      "bigPart": "parte de una pieza grande, gira con ella",
+      "block": "gira con su bloque",
+      "open": "abierta hacia {sides}",
+      "north": "norte",
+      "east": "este",
+      "south": "sur",
+      "west": "oeste"
+    },
+    "guide": {
+      "ground": {
+        "name": "Terreno",
+        "text": "Terreno desnudo, sin nada encima. Solo lo tienen los tableros en los que el agua no necesita llegar a todas las piezas, y nunca se gira."
+      },
+      "end": {
+        "name": "Final",
+        "text": "Una abertura: una tubería que se detiene. Se orienta en cualquiera de cuatro direcciones. Allí donde el agua llega a un final, la abertura debe encontrarse con la abertura de una pieza contigua, o el agua se escapa."
+      },
+      "straight": {
+        "name": "Recta",
+        "text": "Dos aberturas en lados opuestos. Se orienta de dos maneras, a lo largo o a lo ancho, así que un toque la voltea."
+      },
+      "elbow": {
+        "name": "Codo",
+        "text": "Dos aberturas en lados que se encuentran, una esquina. Se orienta en cualquiera de cuatro direcciones."
+      },
+      "tee": {
+        "name": "T",
+        "text": "Tres aberturas, una tubería que se ramifica. Se orienta en cualquiera de cuatro direcciones, y el agua se divide en ella."
+      },
+      "cross": {
+        "name": "Cruz",
+        "text": "Cuatro aberturas, un cruce donde se unen los cuatro vecinos. Se ve igual girada, así que un toque no cambia nada."
+      },
+      "pump": {
+        "name": "Bomba",
+        "text": "De donde viene el agua, dibujada como una gota en un disco azul oscuro sobre una pieza. Una bomba puede estar en cualquier pieza salvo el terreno, y se gira como ella. Un tablero tiene una bomba o varias, y cada bomba llena sus propias tuberías."
+      },
+      "drain": {
+        "name": "Desagüe",
+        "text": "Donde debe terminar el agua, un cuenco redondo sobre una pieza que se llena cuando el agua llega a él. En un tablero de desagües, el agua debe llegar a todos los desagües, y las piezas que no necesita pueden quedarse secas y orientadas de cualquier manera."
+      },
+      "pumpAndDrain": {
+        "name": "De la bomba al desagüe",
+        "text": "Una bomba y un desagüe con sus aberturas unidas: el agua corre de uno a otro y llena los dos. Es todo el juego: gire las piezas hasta que se llegue a todos los desagües y nada gotee."
+      },
+      "locked": {
+        "name": "Pieza bloqueada",
+        "text": "Una pieza que no se puede girar, marcada con un pequeño candado. Se queda como la da el tablero, así que es un punto fijo desde el que trabajar."
+      },
+      "wall": {
+        "name": "Muro",
+        "text": "Una barra gruesa en el borde entre dos celdas, que el agua no puede cruzar: dos piezas que se miran a través de ella no se unen."
+      },
+      "wrap": {
+        "name": "Bordes que se unen",
+        "text": "Un tablero con un borde rojo discontinuo: una tubería que sale por un lado entra por el lado opuesto, así que el tablero es un anillo y su borde no es borde."
+      },
+      "bigSnake": {
+        "name": "Pieza grande: una tubería, una abertura",
+        "text": "Un cuadrado de cuatro celdas que es una sola pieza, con una tubería dentro que serpentea y se detiene: una única abertura. Gira entera, un cuarto cada vez."
+      },
+      "bigHairpin": {
+        "name": "Pieza grande: una horquilla",
+        "text": "Una tubería que entra y vuelve a salir directamente, de modo que sus dos aberturas están una al lado de la otra en un borde del cuadrado."
+      },
+      "bigTwoStraights": {
+        "name": "Pieza grande: dos tuberías una al lado de la otra",
+        "text": "Dos tuberías que pasan una junto a otra y nunca se encuentran, por cerca que estén: el agua de una nunca llega a la otra. Cuatro aberturas, dos en cada uno de dos lados opuestos. Se orienta de dos maneras."
+      },
+      "bigTwoElbows": {
+        "name": "Pieza grande: una esquina dentro de otra",
+        "text": "Dos tuberías, cada una una esquina, una doblándose dentro de la otra. Nunca se encuentran. Cuatro aberturas, en dos lados que se encuentran."
+      },
+      "bigThroughAndBranch": {
+        "name": "Pieza grande: una tubería que atraviesa y otra que se ramifica",
+        "text": "Una tubería atraviesa recta el cuadrado mientras la otra se ramifica hacia el lado. Seis aberturas, dos en cada uno de tres lados."
+      },
+      "bigHairpinOverStraight": {
+        "name": "Pieza grande: una horquilla y una tubería recta",
+        "text": "Una tubería en forma de U con las dos aberturas en un borde, y una tubería recta que cruza el lado opuesto del cuadrado. Nunca se encuentran."
+      },
+      "bigBranchAndStraight": {
+        "name": "Pieza grande: una tubería ramificada y una recta",
+        "text": "Una tubería que entra, se ramifica y tiene una rama que termina dentro del cuadrado, junto a una tubería que cruza recta."
+      },
+      "bigTwoStubbedPipes": {
+        "name": "Pieza grande: dos tuberías con un tramo ciego dentro",
+        "text": "Dos tuberías de dos aberturas cada una. Cada una es una T con una de sus ramas terminando dentro del cuadrado."
+      },
+      "bigThreePipes": {
+        "name": "Pieza grande: tres tuberías, una abertura cada una",
+        "text": "Tres tuberías separadas en un cuadrado de cuatro celdas: dos tramos cortos y uno más largo que entra y se detiene dentro. Ninguna está unida a otra."
+      },
+      "bigThreePipesTwoOpenings": {
+        "name": "Pieza grande: tres tuberías, dos aberturas cada una",
+        "text": "Tres tuberías separadas de dos aberturas cada una: dos esquinas simples y una tubería con una rama que se detiene dentro del cuadrado."
+      },
+      "bigCrossingAndStub": {
+        "name": "Pieza grande: un cruce dentro y un tramo ciego",
+        "text": "Una tubería con seis aberturas, una cruz y unas T unidas dentro del cuadrado, y un tramo ciego propio a su lado."
+      },
+      "bigGrid": {
+        "name": "Pieza grande: una cuadrícula de cruces",
+        "text": "Una tubería con ocho aberturas, el máximo que tiene un cuadrado: cada celda una T o una cruz, de modo que el agua va en todas las direcciones dentro de ella."
+      },
+      "bigTwoTeePipes": {
+        "name": "Pieza grande: dos tuberías de dos T",
+        "text": "Dos tuberías de cuatro aberturas cada una, cada celda una T: ocho aberturas en total, y agua que nunca pasa de una tubería a la otra."
+      },
+      "blockTurn": {
+        "name": "Bloque que gira como uno",
+        "text": "Cuatro piezas normales, una esquina, un final, una recta y una T, que no se pueden girar por separado. Un toque gira el cuadrado entero un cuarto, y cada pieza pasa al siguiente lugar al girar, como una pieza más grande que no está unida por dentro."
+      },
+      "title": "Las piezas",
+      "lead": "Todas las piezas de Suido, dibujadas tal como están en el tablero. Un toque gira una pieza normal un cuarto; una pieza grande y un bloque giran como un solo cuadrado.",
+      "groupTurn": "Piezas que se giran",
+      "groupWater": "Dónde empieza y termina el agua",
+      "groupTwist": "Lo que añade un tablero",
+      "groupBlock": "Un cuadrado que gira como uno",
+      "bigTitle": "Piezas grandes",
+      "bigLead": "Una pieza grande ocupa cuatro cuadrados y es una sola pieza para girar. Dentro hay una, dos o tres tuberías separadas: el agua de una nunca llega a otra, por cerca que pasen. Estas son unas pocas de las 699 formas que puede tener una pieza grande.",
+      "familiesTitle": "Todas las familias de pieza grande",
+      "familiesLead": "Una familia es el conjunto de piezas grandes cuyas tuberías tienen el mismo número de aberturas: 2+2 son dos tuberías de dos aberturas cada una, y 1+1+1 son tres tuberías de una abertura cada una. Hay 32 familias, y cada imagen es una forma de su familia, con cuántas formas tiene.",
+      "family": "{family} · {count}"
+    }
+  }
+}

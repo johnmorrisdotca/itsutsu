@@ -1,0 +1,218 @@
+{
+  "terms.title": {
+    "of": "a9ebd889eddf",
+    "back": "Terms of use",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.subtitle": {
+    "of": "c5431ce21cc0",
+    "back": "What we ask of everyone who uses this place, and what the site does in return.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.lastChanged": {
+    "of": "2d1e10916983",
+    "back": "Last updated: {date}",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.governing": {
+    "of": "dcd715a7bb02",
+    "back": "The Japanese version of these terms is a reference translation. The English version is the official one, and where the two differ the English version takes precedence.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "The line that says the English version governs. The Japanese expert read it on 2026-11-02: 参考訳 and 優先 are how a Japanese site usually says it, and 正文 is an alternative a native reader may prefer. No person who reads Japanese has read it."
+  },
+  "terms.oneAccount.h": {
+    "of": "39827b5002b0",
+    "back": "One account per person",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.oneAccount.paraA": {
+    "of": "2b9c8b391c22",
+    "back": "We ask for one account per person. A friend who wants to play has an invitation of their own. If you share sign-in details, two people's records become one, and the rating stops showing anybody's strength.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.oneAccount.paraB": {
+    "of": "8ecf7086a3c4",
+    "back": "Two people using one screen is fine. A game played taking turns on one device is for exactly that. This game is kept as a game played taking turns on one device, and does not enter either person's standings table.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.ownMoves.h": {
+    "of": "1ae2eb813b31",
+    "back": "Play your own moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.ownMoves.paraA": {
+    "of": "40f929b03121",
+    "back": "The computers are the site's own, named as programs and rated among programs. We ask that a game against a person be played by that person themselves. Choosing moves with an engine you prepared yourself is not playing, and takes something from the opponent across the board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.beKind.h": {
+    "of": "104c7f4b37bf",
+    "back": "Kindness in front of the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.beKind.paraA": {
+    "of": "d3258864de56",
+    "back": "Reactions, notes on a move and letters are for the game and its participants. Say what you could say across a real board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.beKind.paraB": {
+    "of": "cadeecb3cc4d",
+    "back": "Even if there is someone who is not considerate, you do not have to put up with it. If you set them to be ignored from their page, that person can no longer send you a letter or offer you a game. \"不具合を報告\", at the bottom of every page, reaches the operator together with the page that was open.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.shut.h": {
+    "of": "3f24c8e948c7",
+    "back": "Stopping an account",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.shut.paraA": {
+    "of": "a1770273940c",
+    "back": "The operator can stop an account. A stopped account becomes unusable from its next visit, and the invitation the account joined with becomes unusable too. Finished games and the rating remain. This is because the other players played those games as well.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.shut.paraB": {
+    "of": "1343daaaf4a2",
+    "back": "If the account has an email address, the operator writes the reason and sends it to that address. For enquiries, please contact {contact}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.ending.h": {
+    "of": "ceb3867bc2b3",
+    "back": "Ending an account",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.ending.paraA": {
+    "of": "2799c40f57c0",
+    "back": "An account can be ended at any time, by you or by the operator. You can delete your own account from \"アカウントを削除\" under \"プロフィール\" on your own page. If asked, the operator can delete it, or can stop it as described above. What is deleted and what remains is written on the privacy page.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.ending.paraB": {
+    "of": "fcfe68ee5fb2",
+    "back": "A finished game is kept for both players. Neither can delete it, and even if an account is deleted, the game remains with the other player, and only the tie to the deleted account is removed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.abandoned.h": {
+    "of": "c0579397c625",
+    "back": "A game somebody stops playing",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.abandoned.paraA": {
+    "of": "9d617b19483d",
+    "back": "A game is settled by the rules it was set up with. The rules are shown beside the board. In a game with a time allowance, the clock decides. What happens when time runs out is as that game provides. A game with no time allowance waits for its players. Either player can resign, except where it was set up so that nobody can resign.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.beta.h": {
+    "of": "d3d7d830b1b4",
+    "back": "Free, and in development",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.beta.paraA": {
+    "of": "d7264a411149",
+    "back": "{site} is free, and is a beta version. It changes almost every week, it sometimes stops, and we do not promise particular hours of operation. When there is a problem, it reaches us through \"不具合を報告\".",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.changes.h": {
+    "of": "a1947aa411f3",
+    "back": "Changes to the terms",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  },
+  "terms.changes.paraA": {
+    "of": "686263e84e7e",
+    "back": "These terms change along with the site. When they change they are also written in plain words like these, and the date at the top is renewed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    },
+    "ask": "Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it."
+  }
+}

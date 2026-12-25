@@ -1,0 +1,22 @@
+{
+  "messages": {
+    "title": "Nachrichten",
+    "with": "Zwischen Ihnen und {who}",
+    "placeholder": "Nachricht schreiben…",
+    "send": "Senden",
+    "failed": "Das wurde nicht gesendet. Versuchen Sie es gleich noch einmal.",
+    "empty": "Noch nichts geschrieben. Sagen Sie Hallo — die Nachricht landet im Posteingang.",
+    "ignored": "Sie ignorieren diese Person, daher wird nichts, was sie schreibt, hier angezeigt, und Sie können ihr nicht schreiben, bis Sie das aufheben.",
+    "you": "Sie",
+    "childClosed": "Nur Personen auf der Freundesliste dieses Mitglieds können ihm schreiben, da es unter 13 Jahre alt ist. Sobald es Sie hinzufügt, können Sie hier Nachrichten senden.",
+    "nobody": "Hier gibt es niemanden mit diesem Namen, dem Sie schreiben könnten.",
+    "refuseNoSuchMember": "Es gibt niemanden mit diesem Namen, dem Sie schreiben könnten.",
+    "refuseNotAPerson": "Nachrichten gehen nur an Personen — ein Bot liest nicht.",
+    "refuseToYourself": "Sie können sich selbst keine Nachricht schreiben.",
+    "refuseNotTaking": "Diese Person nimmt keine Nachrichten von Ihnen an.",
+    "refuseYouIgnore": "Sie ignorieren diese Person. Heben Sie das auf, um ihr zu schreiben.",
+    "refuseChild": "Diese Person ist unter 13 Jahre alt, daher können nur Personen auf ihrer eigenen Freundesliste ihr schreiben.",
+    "refuseEmpty": "Schreiben Sie zuerst etwas.",
+    "refuseTooLong": "Das ist zu lang für eine Nachricht."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "home": {
+    "hero": "Board games, puzzles and cards, played at your own pace.",
+    "catalogue": "{count} from five in a row to Reversi, go, Solitaire and Mahjong, puzzles for one, and party games round one phone. Play across the table or across the world, learn the shapes that win, and keep every game you finish.",
+    "numbers": "{site} is in early release, by invitation only — so far {players}, {games} between people, and {here}.",
+    "hereNow": "{count} here now",
+    "numbersAsk": "Ask for an invite, or help test it",
+    "askInvite": "Ask for an invite",
+    "learnGames": "Learn the games",
+    "fiveTitle": "Five in a row",
+    "fiveBody": "Gomoku, renju, connect6 and the family of games that grew from a line of stones, beside Reversi, checkers and go: {count} board games, each with its rules a click away.",
+    "phonesTitle": "Two phones, one board",
+    "phonesBody": "Start a game, hand the other seat over as a QR code, and take turns from wherever you are. No account, no app.",
+    "keptTitle": "Every game kept",
+    "keptBody": "A finished game is filed with its stones in order, and kept for good: no move history here goes missing after a few years. Replay it, send a friend the exact move you mean, and see how a player's rating moves.",
+    "forkTitle": "Fork any position",
+    "forkBody": "A close game deserves a second try. From any move of any game, start another game at exactly that position, against the same opponent, and play both.",
+    "opponentsTitle": "Always somebody to play",
+    "opponentsBody": "Five graded bots, gentlest first, play every game here, and two specialists play only Reversi or only five in a row. Games against them are rated, and their records are kept like anybody's.",
+    "ladderTitle": "A ladder for every game",
+    "ladderBody": "Each game has its own rating and its own ladder, and games against the programs are scored apart, so beating a computer never moves where you stand among people.",
+    "paceTitle": "Your pace",
+    "paceBody": "Play with no clock and move when you can, a move a day if that suits you, or put a blitz, rapid or classical clock on it. Keep a dozen games going at once, the way the old turn-based sites did; the ones waiting on you come first.",
+    "learnTitle": "Learn the shapes",
+    "learn": "{quantity, plural, =1 {A strategy guide on the threats, openings and endings that decide these games, each naming the games it applies to.} other {{count} strategy guides on the threats, openings and endings that decide these games, each naming the games it applies to.}}",
+    "families": {
+      "title": "{count} families of games",
+      "lead": "Five in a row is where it started; the other families are the games that grew up beside it, from Reversi and checkers to go and hex. Open one to see its games, their rules, and a picture of each board."
+    },
+    "storyTitle": "Where this comes from",
+    "story": {
+      "one": "For years the founder of this site and his parents played across two households on the great turn-based sites of the early web, ItsYourTurn and GoldToken — Othello with his father, and five-in-a-row, Pente and Othello with his mother — sometimes hours a day, dozens of games open at once, and memberships bought to lift the daily cap on moves, because twenty was never going to last until lunch. Those sites understood that a game between people who love each other does not need to be fast; it needs to be kept. {site} is a continuation of that, and a tribute to it.",
+      "two": "The family is half Japanese, and the games came with the heritage. Five in a row has been played on go boards in Japan since the Heian period, a thousand years ago, and the name of this site is just the Japanese for the number — {kanji}, five stones.",
+      "read": "Read the whole story →"
+    },
+    "door": "{site} {kanji} is by invitation. If you have a code, {enter}. If you do not, {ask}.",
+    "doorEnter": "come in",
+    "doorAsk": "ask for one",
+    "beta": {
+      "title": "In beta, free, and looking for testers",
+      "lead": "{site} is a beta: the games are real and every finished one is kept, but pages still change from week to week and some things will break. It is free, with nothing to pay and nothing to buy, and it is by invitation while it is small.",
+      "nobody": "Everybody who helps test is thanked by name, under the name they play by, on {link}. We are grateful to every one of them.",
+      "some": "{quantity, plural, =1 {One person is helping test {site} already, and each is thanked by name, under the name they play by, on {link}. We are grateful to every one of them.} other {{count} people are helping test {site} already, and each is thanked by name, under the name they play by, on {link}. We are grateful to every one of them.}}",
+      "thanksLink": "our thank-you page"
+    },
+    "ask": {
+      "lead": "We need beta testers, and a tester needs no skill at any of these games. What helps most:",
+      "play": "Play a few games, against a person or one of the bots, on a phone as well as a computer.",
+      "report": "Tell us where a rule looked wrong, a page was confusing, or a move did not go where you put it.",
+      "say": "Say which games you would like to see here next, and which ones you played on the older sites.",
+      "member": "You are already in, which makes you a tester. Write to {mail} with anything you find, and hand the other seat of a game to a friend: two people on one board is the best test there is.",
+      "stranger": "To join, ask for an invite and say a line about yourself. If you would like to test, say so in the same note. Players from {sites} are especially welcome. You can also write to {mail}."
+    },
+    "start": {
+      "newTitle": "New to these games",
+      "returningTitle": "Played them before",
+      "browse": "Browse the games",
+      "browseLine": "{label} — every game with its rules, a picture of its board, and where it came from.",
+      "guide": "Read a guide",
+      "guideLine": "{label} — the shapes that win and the mistakes everybody makes once.",
+      "story": "Read the story",
+      "storyLine": "{label} — why the site exists, and how it counts.",
+      "begin": "Start a game",
+      "beginLine": "{label} — pick the game, the board and the opponent: a person or a program.",
+      "roots": "Where the games came from",
+      "rootsLine": "{label} — a thousand years of five in a row, Othello, and the famous openings.",
+      "bots": "Meet the bots",
+      "botsLine": "{label} — five graded bots and two specialists, and how they were measured.",
+      "beginLineInvite": "{label} — pick the game, the board and the opponent: a person or a program, once you have an invite.",
+      "older": "Played for years on {first} or {second}? Write to {mail} with the site and the name you played under, and your record can be copied over, game by game, beside what you play here."
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "catalogue": {
+    "played": "{quantity, plural, =1 {{count} partida jugada} other {{count} partidas jugadas}}",
+    "nobodyYet": "Nadie ha jugado esto todavía",
+    "beFirst": "Sea la primera persona en jugar →",
+    "beFirstStranger": "Leer es gratis: regístrese para ser la primera persona en jugarlo →",
+    "topPlayer": "Mejor jugador",
+    "poolPeople": "entre personas",
+    "poolComputer": "contra bots",
+    "topMeansPeople": "La cima de la clasificación de este juego entre personas: partidas con valoración entre miembros, la mejor valoración primero. El historial es ganadas–perdidas–empatadas en esa clasificación.",
+    "topMeansComputer": "Nadie tiene todavía una posición entre personas, así que esta es la cima de la clasificación contra los bots: una clasificación aparte, que nunca se suma a la de las personas. El historial es ganadas–perdidas–empatadas en esa clasificación.",
+    "noStanding": "Todavía no hay partidas con valoración",
+    "joinToSeeWho": "Regístrese para ver quién →",
+    "play": "Jugar →",
+    "standings": "Clasificación →",
+    "wonTitle": "Las partidas con valoración que ganaron en esta clasificación",
+    "lostTitle": "Las partidas con valoración que perdieron en esta clasificación",
+    "drawnTitle": "Las partidas con valoración que empataron en esta clasificación",
+    "lastToday": "Última partida: hoy",
+    "lastYesterday": "Última partida: ayer",
+    "lastDays": "Última partida: hace {count} días",
+    "lastMonths": "Última partida: hace {count} meses",
+    "lastYears": "Última partida: hace {count} años",
+    "familyPlayed": "{quantity, plural, =1 {{count} partida jugada en toda la familia} other {{count} partidas jugadas en toda la familia}}",
+    "familyTried": "{played} de {total} probados aquí",
+    "crownsHeld": "Más coronas",
+    "crownCount": "{count} de {total}",
+    "crownMeans": "Una corona es la cima de la clasificación de un juego, tal como la muestra ese juego. Este jugador está en la cima de más juegos de esta familia que nadie más.",
+    "crownsShared": "Coronas compartidas por {count} jugadores"
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "summary.opening": {
+    "of": "529ed5a83e82",
+    "back": "{opening} opening",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.resignAllowed": {
+    "of": "014d80592b12",
+    "back": "Resigning allowed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.noResign": {
+    "of": "703fcc9493aa",
+    "back": "No resigning",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.handicap": {
+    "of": "908aabff5d9b",
+    "back": "{colour} handicap",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.handicapWith": {
+    "of": "9ca95ead70ae",
+    "back": "{colour} handicap: {parts}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.secondStone": {
+    "of": "7122b1371d48",
+    "back": "second stone {where}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.screen": {
+    "of": "8e20e6dd56fe",
+    "back": "Both seats are yours: two people at one screen, taking turns on this device.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.openingDecidesPosted": {
+    "of": "29cfd9c07458",
+    "back": "The {opening} opening decides who plays which colour, once the first stones are down. The other seat is posted for whoever answers it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.openingDecidesAgainst": {
+    "of": "afab8b4e1b69",
+    "back": "Against {against}. The {opening} opening decides who plays which colour, once the first stones are down.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.lotPosted": {
+    "of": "721a81372441",
+    "back": "Who plays black is drawn by lot as the game is made.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.lotAgainst": {
+    "of": "8d57988b1f67",
+    "back": "Against {against}. Who plays black is drawn by lot as you press Start.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.settledPosted": {
+    "of": "7ace28c3ff31",
+    "back": "The seat is posted for whoever answers it; the colours are settled when the game is made.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.settledAgainst": {
+    "of": "06a8f7eff1d2",
+    "back": "Against {against}. The colours are settled when the game is made.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.seatedPosted": {
+    "of": "6d2e419d856a",
+    "back": "You are {mine} and {order}. The seat for {theirs} is posted under “My games” for whoever answers it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.seatedAgainst": {
+    "of": "43ee73dde2ce",
+    "back": "Against {against}, who plays {theirs}; you are {mine} and {order}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.moveFirst": {
+    "of": "3119cbf20d50",
+    "back": "move first",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.moveSecond": {
+    "of": "70d5a00fa7e3",
+    "back": "move second",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.offerNote": {
+    "of": "fc9fbd049586",
+    "back": "This is an offer: {them} can accept or decline it, and declining costs nobody anything.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.gameOn": {
+    "of": "ff00fb44d626",
+    "back": "{name} on {board}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.gameOnBlocked": {
+    "of": "96e04de9db1b",
+    "back": "{name} on {board}, with the star points blocked.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.againstPlayer": {
+    "of": "bde532e7388f",
+    "back": "Against {player}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.againstHandOver": {
+    "of": "01c2b114d63b",
+    "back": "Against whoever you hand the seat to",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.computerNamed": {
+    "of": "52b70de3062c",
+    "back": "{name} (a computer)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "summary.postForAnyone": {
+    "of": "63a2fb4cb9fb",
+    "back": "Post the seat for anyone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

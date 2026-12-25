@@ -1,0 +1,24 @@
+{
+  "site": {
+    "language": "Idioma"
+  },
+  "nav": {
+    "about": "Acerca de",
+    "rules": "Reglas",
+    "record": "Historial de partidas",
+    "players": "Jugadores",
+    "everyGame": "Todos los juegos",
+    "play": "Mis partidas",
+    "newGame": "Nueva partida",
+    "games": "Juegos",
+    "learn": "Aprender",
+    "admin": "Administración",
+    "privacy": "Privacidad",
+    "terms": "Condiciones",
+    "xp": "XP"
+  },
+  "account": {
+    "signIn": "Iniciar sesión",
+    "signOut": "Cerrar sesión"
+  }
+}

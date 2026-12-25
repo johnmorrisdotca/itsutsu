@@ -1,0 +1,122 @@
+{
+  "setup.opening": {
+    "of": "61c79020cef6",
+    "back": "Opening rule — the rule for how a game begins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "setup.ratings": {
+    "of": "e26a8b0128bb",
+    "back": "Rating.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "setup.rated": {
+    "of": "c4fb2984a285",
+    "back": "Rated game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "setup.ratedMeans": {
+    "of": "5150dccffcba",
+    "back": "The result is reflected in both players' ratings.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "setup.friendly": {
+    "of": "3bcbab7bd075",
+    "back": "Friendly game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "setup.friendlyMeans": {
+    "of": "7b1a95987ce3",
+    "back": "A game played to enjoy the game itself. The rating does not change.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "setup.opponent": {
+    "of": "4b5b0ea03cb3",
+    "back": "Opponent — the person you play against.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "setup.anyoneMeans": {
+    "of": "e14653948429",
+    "back": "The first person to come sits in the other seat.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "setup.askedFor": {
+    "of": "c49b7fbb0bc8",
+    "back": "Nominated — the person named for this game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "setup.hereNow": {
+    "of": "a221878cbe83",
+    "back": "Online now.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "setup.playersYouKnow": {
+    "of": "89e0f8170f4c",
+    "back": "Acquaintances — people you know.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "setup.theComputer": {
+    "of": "5e77744a8f89",
+    "back": "Against the computer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "setup.showAll": {
+    "of": "e2bc17b814ea",
+    "back": "Show all {count} people.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "setup.showFewer": {
+    "of": "8ab5d1f1fa80",
+    "back": "Fold it back up — show fewer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "setup.alsoUnder": {
+    "of": "ad7a91f29891",
+    "back": "Also listed under {family}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "terms": {
+    "title": "Condiciones de juego",
+    "subtitle": "Lo que pedimos a todas las personas que están aquí, y lo que hace el sitio a cambio.",
+    "lastChanged": "Última modificación: {date}",
+    "governing": "Esta página también se ofrece en su idioma a modo de referencia. La versión que rige es la inglesa, y cuando las dos difieren prevalece la inglesa.",
+    "oneAccount": {
+      "h": "Una cuenta por persona",
+      "paraA": "Pedimos a cada persona que mantenga una sola cuenta. Una amistad que quiera jugar recibe una invitación propia; compartir un acceso convierte a dos personas en un solo historial y en una valoración que no describe a nadie.",
+      "paraB": "Dos personas ante una misma pantalla no es ningún problema, y para eso sirve una partida en una sola pantalla. Se guarda como una partida en una pantalla, no en la clasificación de ninguna de las dos personas."
+    },
+    "ownMoves": {
+      "h": "Haga sus propias jugadas",
+      "paraA": "Los bots son del propio sitio, se nombran como programas y se valoran entre programas. Pedimos que una partida contra una persona la juegue esa persona: elegir las jugadas con un motor propio no es jugar, y le quita algo a la persona que está al otro lado del tablero."
+    },
+    "beKind": {
+      "h": "Amabilidad en el tablero",
+      "paraA": "Las reacciones, las notas sobre una jugada y los mensajes son para la partida y para las personas que participan en ella. Diga lo que diría ante un tablero de verdad.",
+      "paraB": "Si alguien no lo hace, usted no tiene por qué aguantarlo. Ignore a esa persona desde su página, y ya no podrá enviarle mensajes ni ofrecerle una partida. Informar de un problema, al pie de cada página, llega al operador junto con la página en la que usted estaba."
+    },
+    "shut": {
+      "h": "Cuando se cierra una cuenta",
+      "paraA": "El operador puede cerrar una cuenta. La cuenta deja de funcionar en su siguiente visita, y la invitación con la que entró también deja de funcionar. Las partidas terminadas de la cuenta y su valoración se conservan, porque las demás personas también jugaron esas partidas.",
+      "paraB": "Cuando la cuenta tiene una dirección, el operador escribe a esa dirección para explicar el motivo. Para preguntar por ello, escriba a {contact}."
+    },
+    "ending": {
+      "h": "Eliminar una cuenta",
+      "paraA": "Cualquiera de las dos partes puede terminar una cuenta en cualquier momento. Usted puede eliminar la suya desde su propia página, en Perfil, con Eliminar esta cuenta; el operador puede eliminarla cuando usted lo pida, o cerrarla como se indica más arriba. La página de privacidad explica qué se elimina y qué se conserva.",
+      "paraB": "Una partida terminada se conserva para los dos jugadores: ninguno de ellos puede borrarla, y al eliminar una cuenta la partida queda con la otra persona, sin la cuenta eliminada."
+    },
+    "abandoned": {
+      "h": "Una partida que alguien deja de jugar",
+      "paraA": "Una partida se resuelve según las reglas con las que se configuró, que se muestran junto al tablero. Con reloj, decide el reloj: quedarse sin tiempo cuesta lo que esa partida dice que cuesta. Sin reloj, la partida espera a sus jugadores; cualquiera de ellos puede rendirse, a menos que se haya configurado para que nadie pueda."
+    },
+    "beta": {
+      "h": "Gratuito, y todavía en construcción",
+      "paraA": "{site} es gratuito y está en fase beta. Cambia casi todas las semanas, a veces no está disponible y no prometemos ningún horario concreto. Cuando algo va mal, Informar de un problema es como nos enteramos."
+    },
+    "changes": {
+      "h": "Cuando estas condiciones cambian",
+      "paraA": "Estas condiciones cambian con el sitio, con palabras sencillas como estas, y la fecha de arriba se actualiza cuando lo hacen."
+    }
+  }
+}

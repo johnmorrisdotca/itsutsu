@@ -1,0 +1,75 @@
+{
+  "pcard": {
+    "replay": {
+      "dealt": "The deal, as it was dealt.",
+      "stepped": "Step through it with the scrubber, from the deal to the last card home.",
+      "givenUp": "Given up here: step back through how it got there."
+    },
+    "score": {
+      "vegas": "Vegas {score}",
+      "score": "Score {score}"
+    },
+    "dealsAria": "Deals",
+    "scoreAria": "Score",
+    "mj": {
+      "freeAria": "Free tiles",
+      "findAria": "Find",
+      "playersAria": "Players",
+      "bonusAria": "Flowers and seasons",
+      "playerOne": "Solitaire",
+      "playerTwo": "Two",
+      "playerThree": "Three",
+      "playerFour": "Four",
+      "alone": "Alone, against the clock: clear the whole layout.",
+      "party": "{quantity, plural, =1 {{who} take turns on one layout, a pair a turn, passing one device round; dragons and winds score most, and any seat can be a computer.} other {{who} take turns on one layout, a pair a turn, passing one device round; dragons and winds score most, and any seat can be a computer.}}",
+      "shuffle": "Shuffle",
+      "shuffleTitle": "Shuffle is for when no free pair is left",
+      "status": "{quantity, plural, =1 {{tiles} tiles left, {count} pair free} other {{tiles} tiles left, {count} pairs free}}",
+      "turn": "{name} to take a pair.",
+      "turnComputer": "{name} to take a pair…",
+      "took": "{name} took {pair} +{points}",
+      "again": ", and goes again",
+      "wins": "{name} wins.",
+      "share": "{names} share the win.",
+      "endAsk": "End it for everybody? It is not kept.",
+      "seatTitle": "{wind} seat",
+      "computerPlays": "A computer plays the {wind} seat",
+      "seatNameAria": "The {wind} seat's name",
+      "replacing": "Beginning forgets the table game this browser is keeping.",
+      "nobody": "At least one seat is a person's.",
+      "start": "Start",
+      "pointsAria": "Points",
+      "continueGame": "Continue the table game",
+      "blocked": "blocked",
+      "layoutAria": "{quantity, plural, =1 {Mahjong layout, {count} tile left} other {Mahjong layout, {count} tiles left}}"
+    },
+    "pile": {
+      "stock": "The stock",
+      "stockCount": "{quantity, plural, =1 {The stock: {count} card. Turn {turn}} other {The stock: {count} cards. Turn {turn}}}",
+      "waste": "The waste",
+      "foundation": "The {suit} foundation",
+      "column": "Column {n}",
+      "freeCell": "Free cell {n}",
+      "faceDown": "a face-down card",
+      "empty": "{pile}: empty",
+      "stockDeals": "{quantity, plural, =1 {The stock: {count} deal left. Deal a card to every column} other {The stock: {count} deals left. Deal a card to every column}}",
+      "runNot": "Run {n}: not made yet",
+      "runMade": "Run {n}: the {suit}, made"
+    },
+    "card": {
+      "name": "{rank} of {suit}"
+    },
+    "suit": {
+      "spades": "spades",
+      "hearts": "hearts",
+      "diamonds": "diamonds",
+      "clubs": "clubs"
+    },
+    "rank": {
+      "ace": "ace",
+      "jack": "jack",
+      "queen": "queen",
+      "king": "king"
+    }
+  }
+}

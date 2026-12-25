@@ -1,0 +1,8 @@
+{
+  "readmoves": {
+    "unreadable": "Could not read \"{text}\".",
+    "pass": "That list has a pass in it, which this board cannot take yet.",
+    "nothing": "Could not read any moves in that. Try a list like H8 K10 J9, or an SGF game.",
+    "offBoard": "\"{word}\" is not a point on a {size}×{size} board."
+  }
+}

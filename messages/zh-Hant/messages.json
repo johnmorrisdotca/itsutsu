@@ -1,0 +1,22 @@
+{
+  "messages": {
+    "title": "訊息",
+    "with": "你和 {who} 之間",
+    "placeholder": "寫點什麼給對方…",
+    "send": "傳送",
+    "failed": "沒有傳送成功，請稍後再試。",
+    "empty": "還沒有任何訊息。打聲招呼吧，對方的收件匣會收到。",
+    "ignored": "你已封鎖對方，所以對方寫的內容不會顯示在這裡，在你解除之前也無法寫給對方。",
+    "you": "你",
+    "childClosed": "這位玩家未滿 13 歲，所以只有他自己好友名單上的人可以寫訊息給他。如果他加你為好友，你就可以在這裡寫訊息給他。",
+    "nobody": "這裡找不到使用這個名稱的人。",
+    "refuseNoSuchMember": "找不到使用這個名稱的人。",
+    "refuseNotAPerson": "只能寫給真人，電腦對手不會讀訊息。",
+    "refuseToYourself": "那是你自己。",
+    "refuseNotTaking": "對方不接收你的訊息。",
+    "refuseYouIgnore": "你已封鎖對方。解除封鎖後才能寫訊息給對方。",
+    "refuseChild": "這位玩家未滿 13 歲，所以只有他自己好友名單上的人可以寫訊息給他。",
+    "refuseEmpty": "先寫點內容吧。",
+    "refuseTooLong": "訊息太長了。"
+  }
+}

@@ -1,0 +1,445 @@
+{
+  "mail.because": {
+    "of": "782582a43e66",
+    "back": "You are getting this because you play on {site}. Questions? Write to {address}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.stopHow": {
+    "of": "a1a921b30388",
+    "back": "To stop {words}, or any email from {site}:",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.yourGames": {
+    "of": "a7fe632fde0a",
+    "back": "Your games:",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.questions": {
+    "of": "74e524e3dfd0",
+    "back": "Questions? Write to {address}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.turn.subject": {
+    "of": "23ef2286015e",
+    "back": "It is your turn on {site}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.turn.body": {
+    "of": "0626728fecc5",
+    "back": "Somebody has moved, and the board is waiting for you.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.over.subject": {
+    "of": "1113654fbc8e",
+    "back": "Your game on {site} has finished",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.over.draw": {
+    "of": "18050ddf4449",
+    "back": "Your game has ended in a draw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.over.won": {
+    "of": "fbf25181f3cc",
+    "back": "Your game has finished, and you won.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.over.lost": {
+    "of": "989bb5ec8029",
+    "back": "Your game has finished, and you lost.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.over.record": {
+    "of": "e8788ec1a5bf",
+    "back": "The record is with your games:",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.over.subjectWon": {
+    "of": "83d4e7187e4a",
+    "back": "You won at {game} against {opponent}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.over.subjectLost": {
+    "of": "bc63251c8edb",
+    "back": "{opponent} won your game of {game}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.over.subjectDraw": {
+    "of": "ccb27d810ccd",
+    "back": "Your game of {game} with {opponent} was a draw",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.over.headWon": {
+    "of": "a3a011f40472",
+    "back": "You won your game of {game} against {opponent}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.over.headLost": {
+    "of": "3bed5a2b1726",
+    "back": "You lost your game of {game} to {opponent}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.over.headDraw": {
+    "of": "e3b5ef1d6a14",
+    "back": "Your game of {game} with {opponent} was a draw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.over.ratingUp": {
+    "of": "61ba0ab853a1",
+    "back": "Your rating went up {change}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.over.ratingDown": {
+    "of": "7538b06aca9b",
+    "back": "Your rating went down {change}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.over.finalPosition": {
+    "of": "0f09bc19fd48",
+    "back": "The final position:",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.over.playAgain": {
+    "of": "65bdb44c5fbb",
+    "back": "Play again:",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.over.person": {
+    "of": "5e291d7bcb2d",
+    "back": "{name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.length.moves": {
+    "of": "22a01785f45c",
+    "back": "It took {moves}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.length.in": {
+    "of": "e1c2607a2a3a",
+    "back": "It took {moves} in {over}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.length.over": {
+    "of": "32568b6e3427",
+    "back": "It took {moves} over {over}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.length.underMinute": {
+    "of": "c9e0762d976b",
+    "back": "under a minute",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.minute.one": {
+    "of": "b91e5d04376b",
+    "back": "{count} minute",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}分钟"
+  },
+  "mail.minute.other": {
+    "of": "b91e5d04376b",
+    "back": "{count} minutes",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.hour.one": {
+    "of": "934fe71aec5c",
+    "back": "{count} hour",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}小时"
+  },
+  "mail.hour.other": {
+    "of": "934fe71aec5c",
+    "back": "{count} hours",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.day.one": {
+    "of": "4f6e43e6c2bc",
+    "back": "{count} day",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}天"
+  },
+  "mail.day.other": {
+    "of": "4f6e43e6c2bc",
+    "back": "{count} days",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.invite.subject": {
+    "of": "1976ca307013",
+    "back": "{who} has invited you to play on {site}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.invite.lead": {
+    "of": "7ac37f1fb59a",
+    "back": "{who} has invited you to {site}, a site for turn-based board games — five in a row, Othello, Pente and more — played at your own pace.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.invite.valid": {
+    "of": "a3374bb34bfc",
+    "back": "Your invitation lets one person in and is good for {days} days:",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.invite.why": {
+    "of": "47c80cde443d",
+    "back": "You are getting this because {who} typed your address into {site} to send it. {site} has not saved your address, and will not write to you again unless somebody sends you another invitation.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.invite.named": {
+    "of": "5e291d7bcb2d",
+    "back": "{name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.invite.aFriend": {
+    "of": "9019a440f675",
+    "back": "A friend",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.refusal.notProduction": {
+    "of": "d4c43afb5123",
+    "back": "Email is not switched on here, so nothing was sent.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.refusal.noKey": {
+    "of": "44bc2e257a10",
+    "back": "Email is not switched on here yet, so nothing was sent.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.refusal.memberDayCap": {
+    "of": "ba85bf7d7704",
+    "back": "You have sent as many emails as one person may in a day ({limit}), so this one was not sent. Try again tomorrow.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.refusal.siteDayCap": {
+    "of": "96d69400ed16",
+    "back": "The site reached today's email limit and this email wasn't sent. Try again tomorrow.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.refusal.requestRepeatCap": {
+    "of": "797b65049a53",
+    "back": "A request for this address, or from where you are, has already been sent today. Please wait for an answer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.refusal.requestDayCap": {
+    "of": "a0ce0dbb3aca",
+    "back": "Today's invite requests have all been sent. Please write to {address} instead, and say who you are.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.refusal.siteMonthCap": {
+    "of": "3f5777600bfe",
+    "back": "The site reached this month's email limit and this email wasn't sent.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.refusal.countUnavailable": {
+    "of": "a54ac5327af5",
+    "back": "The email could not be sent just now, so nothing was sent.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.refusal.transportError": {
+    "of": "0ef92bd9e290",
+    "back": "The email could not be confirmed as sent. It may not arrive.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.refusal.noticesOff": {
+    "of": "db923b366d0e",
+    "back": "Notices about games are not switched on yet, so nothing was sent.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.refusal.noAddress": {
+    "of": "863e6a5dc30c",
+    "back": "There is no address to write to, so nothing was sent.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.refusal.noStopLink": {
+    "of": "bb61bc657256",
+    "back": "This email was not sent because it lacked an unsubscribe link. Every email must provide a way to unsubscribe.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.refusal.toAChild": {
+    "of": "e4f737c481b3",
+    "back": "Not sent: the address belongs to a member under 13, and the site never emails a child.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.request.badAddress": {
+    "of": "bc2a21a5f9f6",
+    "back": "Please give an email address we can answer you at.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.request.nameLong": {
+    "of": "597b6c641fa6",
+    "back": "Please keep your name under {limit} characters.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.request.aboutLong": {
+    "of": "9716a7930858",
+    "back": "Please keep it under {limit} characters.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mail.request.links": {
+    "of": "75394a722889",
+    "back": "Please leave links out — a sentence about who you are is plenty.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

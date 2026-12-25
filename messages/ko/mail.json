@@ -1,0 +1,68 @@
+{
+  "mail": {
+    "because": "{site} 사이트에서 대국을 두고 계셔서 이 메일을 받으셨어요. 궁금한 점이 있으신가요? 문의: {address}",
+    "stopHow": "{words} 수신을 중단하거나 {site} 사이트의 모든 이메일 수신을 중단하려면:",
+    "yourGames": "내 게임:",
+    "questions": "궁금한 점이 있으신가요? 문의: {address}",
+    "turn": {
+      "subject": "{site} 사이트에서 내 차례예요",
+      "body": "누군가 수를 뒀어요. 판이 기다리고 있어요."
+    },
+    "over": {
+      "subject": "{site} 사이트의 대국이 끝났어요",
+      "draw": "대국이 무승부로 끝났어요.",
+      "won": "대국이 끝났고, 승리했어요.",
+      "lost": "대국이 끝났고, 패배했어요.",
+      "record": "기록은 내 게임에 있어요:",
+      "subjectWon": "{opponent} 님과 둔 {game}에서 이겼어요",
+      "subjectLost": "{game} 대국에서 {opponent} 쪽이 이겼어요",
+      "subjectDraw": "{opponent} 님과 둔 {game}에서 비겼어요",
+      "headWon": "{game} 대국에서 {opponent} 상대로 이겼어요.",
+      "headLost": "{game} 대국에서 {opponent} 상대로 졌어요.",
+      "headDraw": "{opponent} 님과 둔 {game}에서 비겼어요.",
+      "ratingUp": "레이팅이 {change} 올랐어요.",
+      "ratingDown": "레이팅이 {change} 내려갔어요.",
+      "finalPosition": "최종 국면:",
+      "playAgain": "다시 하기:",
+      "person": "{name} 님"
+    },
+    "length": {
+      "moves": "걸린 수: {moves}.",
+      "in": "걸린 수: {moves}, 걸린 시간: {over}.",
+      "over": "걸린 수: {moves}, 이어진 기간: {over}.",
+      "underMinute": "1분 미만"
+    },
+    "minute": "{quantity, plural, other {{count}분}}",
+    "hour": "{quantity, plural, other {{count}시간}}",
+    "day": "{quantity, plural, other {{count}일}}",
+    "invite": {
+      "subject": "{who}이 {site} 사이트에서 함께 게임을 하자고 초대했어요",
+      "lead": "{who}이 {site} 사이트에 초대했어요. 오목, 오델로, Pente 등 차례를 주고받는 보드게임을 각자 편한 속도로 즐길 수 있어요.",
+      "valid": "이 초대장으로 한 사람이 들어올 수 있고, {days}일 동안 유효해요:",
+      "why": "{who}이 초대장을 보내려고 {site} 사이트에 이 이메일 주소를 입력했어요. {site} 사이트는 주소를 저장하지 않았고, 다른 초대장이 발송될 때만 다시 메일을 보내요.",
+      "named": "{name} 님",
+      "aFriend": "친구 한 명"
+    },
+    "refusal": {
+      "notProduction": "여기서는 이메일이 켜져 있지 않아서 아무것도 보내지 않았어요.",
+      "noKey": "여기서는 아직 이메일이 켜져 있지 않아서 아무것도 보내지 않았어요.",
+      "memberDayCap": "한 사람이 하루에 보낼 수 있는 이메일({limit})을 모두 보내서 이 메일은 보내지 않았어요. 내일 다시 시도해 주세요.",
+      "siteDayCap": "사이트가 하루에 보내기로 한 이메일을 모두 보내서 이 메일은 보내지 않았어요. 내일 다시 시도해 주세요.",
+      "requestRepeatCap": "이 주소로, 또는 지금 계신 곳에서 보낸 요청이 오늘 이미 접수됐어요. 답변을 기다려 주세요.",
+      "requestDayCap": "오늘의 초대 요청이 모두 접수됐어요. 대신 아래 주소로 누구인지 알려 주세요: {address}",
+      "siteMonthCap": "사이트가 이번 달에 보내기로 한 이메일을 모두 보내서 이 메일은 보내지 않았어요.",
+      "countUnavailable": "지금은 이메일을 보낼 수 없어서 아무것도 보내지 않았어요.",
+      "transportError": "이메일이 발송되었는지 확인할 수 없어요. 도착하지 않을 수도 있어요.",
+      "noticesOff": "대국 알림이 아직 켜져 있지 않아서 아무것도 보내지 않았어요.",
+      "noAddress": "보낼 주소가 없어서 아무것도 보내지 않았어요.",
+      "noStopLink": "보내지 않았어요. 모든 이메일에는 수신을 중단하는 방법이 들어가는데, 이 이메일에는 그 링크를 넣을 수 없었어요.",
+      "toAChild": "보내지 않았어요. 이 주소는 만 13세 미만 회원의 것이며, 사이트는 어린이에게 이메일을 보내지 않아요."
+    },
+    "request": {
+      "badAddress": "답장을 받을 수 있는 이메일 주소를 입력해 주세요.",
+      "nameLong": "이름은 {limit}자 이내로 적어 주세요.",
+      "aboutLong": "{limit}자 이내로 적어 주세요.",
+      "links": "링크는 넣지 마세요 — 자신이 누구인지 한 문장이면 충분해요."
+    }
+  }
+}

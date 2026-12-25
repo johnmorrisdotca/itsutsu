@@ -1,0 +1,31 @@
+{
+  "mosaic": {
+    "heading": "Fond d’écran de la partie",
+    "openLabel": "Toutes les positions",
+    "blurb": "Toutes les positions de cette partie, dans l’ordre, sur une seule image de la taille de votre écran. Créée dans votre navigateur; rien n’est envoyé nulle part.",
+    "make": "Créer l’image",
+    "making": "Dessin en cours…",
+    "download": "Télécharger",
+    "fullScreen": "Voir en plein écran",
+    "again": "Créer de nouveau",
+    "pickLegend": "Il y a plus de positions que l’image n’en contient. Afficher ({count} positions, {tiles} vignettes) :",
+    "pickOpening": "l’ouverture, à partir du premier coup",
+    "pickSpread": "toute la partie, à intervalles réguliers",
+    "pickEnding": "la fin, jusqu’au dernier coup",
+    "failed": "L’image n’a pas pu être dessinée dans ce navigateur.",
+    "shapeLabel": "Format",
+    "landscape": "Paysage",
+    "landscapeNote": "1920×1080, un ordinateur de bureau ou un téléviseur",
+    "portrait": "Portrait",
+    "portraitNote": "1170×2532, un iPhone",
+    "shownOf": "{shown} positions sur {total}",
+    "vs": "{black} contre {white}",
+    "altGame": "Toutes les positions de cette partie, {count}",
+    "altSoFar": "Toutes les positions de cette partie jusqu’ici, {count}",
+    "close": "Fermer",
+    "inPlay": "En cours",
+    "wallpaperDrawing": "Dessin du plateau…",
+    "wallpaperFailed": "Le plateau n’a pas pu être dessiné dans ce navigateur.",
+    "wallpaperAlt": "Le plateau terminé ({name}), en fond d’écran"
+  }
+}

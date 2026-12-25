@@ -1,0 +1,60 @@
+{
+  "filter.narrowedTo": {
+    "of": "90b10e7b23fe",
+    "back": "Narrowed down to / filtered by.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "filter.player": {
+    "of": "288054af6d19",
+    "back": "Player (the site's own word for one).",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "filter.result": {
+    "of": "e3bf3a629b89",
+    "back": "Result.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "filter.board": {
+    "of": "c13b62d0138c",
+    "site": true,
+    "where": "the Board section of every rules page"
+  },
+  "filter.rules": {
+    "of": "5465c97039aa",
+    "site": true,
+    "where": "the Rules field in the record's filter bar"
+  },
+  "filter.sort": {
+    "of": "4a873c9e20d0",
+    "back": "Sort order.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "filter.any": {
+    "of": "b55eb06d25e1",
+    "back": "All / any.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "filter.searchNames": {
+    "of": "6766d642196e",
+    "back": "Search names.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

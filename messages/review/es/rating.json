@@ -1,0 +1,170 @@
+{
+  "rating.tierUnratedNote": {
+    "of": "0ac025b42361",
+    "back": "Fewer than four rated games.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.tierProvisionalNote": {
+    "of": "74e82367794e",
+    "back": "The rating is still finding its level and changes quickly.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.tierEstablishedNote": {
+    "of": "8740a825d9b3",
+    "back": "Twenty rated games or more.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.streakWon": {
+    "of": "6ded40374dea",
+    "back": "Winning streak: {count}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.streakLost": {
+    "of": "4952e980fdf4",
+    "back": "Losing streak: {count}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.streakDrawn": {
+    "of": "f672c9e71e4d",
+    "back": "Drawing streak: {count}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusedWord": {
+    "of": "376416868a83",
+    "back": "Will not count",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.willNotCount": {
+    "of": "84a1c6167b9c",
+    "back": "This game will not count",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.didNotCount": {
+    "of": "d058a3487b8e",
+    "back": "This game did not count",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalUnnamed": {
+    "of": "6951db784006",
+    "back": "For the game to count toward the rating, both players must have a name.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalUnnamedShort": {
+    "of": "85e3a27de189",
+    "back": "Will not count — a seat has no name",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalOnePlayer": {
+    "of": "5579209253e3",
+    "back": "The same person occupies both seats. A rating compares two different players. The game is saved and can be replayed like any other, with no rating changes.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalOnePlayerShort": {
+    "of": "8c26ba04eb92",
+    "back": "Will not count — one player",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalKeptRecord": {
+    "of": "daf3a0666d78",
+    "back": "One of these names belongs to a record kept from before this site, which nobody plays under here. The game is filed, but the ladder is left alone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalKeptRecordShort": {
+    "of": "1960ee595b34",
+    "back": "Will not count — a kept record",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalHotSeat": {
+    "of": "484011f4c82f",
+    "back": "Both played on the same screen. The site cannot distinguish two players using the same sign-in, even if they entered different names. That is why the game does not count toward the rating.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalHotSeatShort": {
+    "of": "a55fbdb400de",
+    "back": "Will not count — one screen",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalHandicap": {
+    "of": "70eb819701fe",
+    "back": "One player accepted a handicap. The rating changes only if both play on equal terms. The game is saved and can be replayed like any other.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalHandicapShort": {
+    "of": "cc61efc73a3a",
+    "back": "Will not count — a handicap",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalHeadStart": {
+    "of": "e8ec1faf4628",
+    "back": "One player has a head start. The rating changes only if both play on equal terms. The game is saved and can be replayed like any other.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalHeadStartShort": {
+    "of": "3c1451e21de7",
+    "back": "Will not count — a head start",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

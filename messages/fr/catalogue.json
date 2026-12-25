@@ -1,0 +1,31 @@
+{
+  "catalogue": {
+    "played": "{quantity, plural, one {{count} partie jouée} other {{count} parties jouées}}",
+    "nobodyYet": "Personne n’y a encore joué",
+    "beFirst": "Soyez la première personne à y jouer →",
+    "beFirstStranger": "Consultez les règles librement. Inscrivez-vous pour être la première personne à jouer →",
+    "topPlayer": "Meilleur joueur",
+    "poolPeople": "parmi les personnes",
+    "poolComputer": "contre l’ordinateur",
+    "topMeansPeople": "Ce classement repose sur les parties cotées entre membres. La meilleure cote figure en tête. Le bilan indique les victoires, les défaites et les parties nulles, dans cet ordre.",
+    "topMeansComputer": "Personne ne figure encore au classement entre membres. Voici donc le haut du classement contre l’ordinateur, qui est calculé séparément. Le bilan indique les victoires, les défaites et les parties nulles, dans cet ordre.",
+    "noStanding": "Aucune partie cotée pour l’instant",
+    "joinToSeeWho": "Inscrivez-vous pour voir qui →",
+    "play": "Jouer →",
+    "standings": "Classement →",
+    "wonTitle": "Victoires en partie cotée dans ce classement",
+    "lostTitle": "Défaites en partie cotée dans ce classement",
+    "drawnTitle": "Parties nulles cotées dans ce classement",
+    "lastToday": "Dernière partie aujourd’hui",
+    "lastYesterday": "Dernière partie hier",
+    "lastDays": "Dernière partie il y a {count} jours",
+    "lastMonths": "Dernière partie il y a {count} mois",
+    "lastYears": "Dernière partie il y a {count} ans",
+    "familyPlayed": "{quantity, plural, one {{count} partie jouée dans toute la famille} other {{count} parties jouées dans toute la famille}}",
+    "familyTried": "{played} sur {total} essayés ici",
+    "crownsHeld": "Le plus de couronnes",
+    "crownCount": "{count} sur {total}",
+    "crownMeans": "Une couronne, c’est le haut du classement d’un jeu, tel que ce jeu l’affiche. Cette personne est en tête dans plus de jeux de cette famille que quiconque.",
+    "crownsShared": "Couronnes partagées par {count} joueurs"
+  }
+}

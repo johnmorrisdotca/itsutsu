@@ -1,0 +1,24 @@
+{
+  "site": {
+    "language": "Language"
+  },
+  "nav": {
+    "about": "About",
+    "rules": "Rules",
+    "record": "Game history",
+    "players": "Players",
+    "everyGame": "All games",
+    "play": "My games",
+    "newGame": "New game",
+    "games": "Games",
+    "learn": "Learn",
+    "admin": "Admin",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "xp": "XP"
+  },
+  "account": {
+    "signIn": "Sign in",
+    "signOut": "Sign out"
+  }
+}

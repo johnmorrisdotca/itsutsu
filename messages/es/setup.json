@@ -1,0 +1,19 @@
+{
+  "setup": {
+    "opening": "Apertura",
+    "ratings": "Valoraciones",
+    "rated": "Con valoración",
+    "ratedMeans": "El resultado modifica las valoraciones de ambos jugadores.",
+    "friendly": "Amistosa",
+    "friendlyMeans": "Se juega por el gusto de jugar. No se modifica ninguna valoración.",
+    "opponent": "Rival",
+    "anyoneMeans": "Quien llegue primero ocupa el otro lugar.",
+    "askedFor": "Solicitado",
+    "hereNow": "En línea ahora",
+    "playersYouKnow": "Jugadores que conoce",
+    "theComputer": "Bots",
+    "showAll": "Mostrar todos ({count})",
+    "showFewer": "Mostrar menos",
+    "alsoUnder": "también en {family}"
+  }
+}

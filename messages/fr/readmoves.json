@@ -1,0 +1,8 @@
+{
+  "readmoves": {
+    "unreadable": "Impossible de lire « {text} ».",
+    "pass": "Cette liste contient une passe, que ce plateau ne peut pas encore accepter.",
+    "nothing": "Impossible de reconnaître les coups dans ce texte. Essayez une liste comme H8 K10 J9 ou une partie au format SGF.",
+    "offBoard": "« {word} » n’est pas un point d’un plateau de {size}×{size}."
+  }
+}

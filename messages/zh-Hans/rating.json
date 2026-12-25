@@ -1,0 +1,25 @@
+{
+  "rating": {
+    "tierUnratedNote": "计分对局不足四局。",
+    "tierProvisionalNote": "仍在寻找自己的水平；变动较快。",
+    "tierEstablishedNote": "计分对局二十局或以上。",
+    "streakWon": "连胜{count}场。",
+    "streakLost": "连败{count}场。",
+    "streakDrawn": "连续{count}场和棋。",
+    "refusedWord": "不会计分",
+    "willNotCount": "这局游戏不会计分",
+    "didNotCount": "这局游戏没有计分",
+    "refusalUnnamed": "这里有个座位没有名字，所以结果没有归属的人。两个座位都有名字，才能让对局计分。",
+    "refusalUnnamedShort": "不会计分——有座位没有名字",
+    "refusalOnePlayer": "两个座位是同一位玩家。等级分说明的是两个人之间的比较，而这里只有一个人——所以这局游戏会像其他对局一样存档、可回放，但不会改变等级分。",
+    "refusalOnePlayerShort": "不会计分——只有一位玩家",
+    "refusalKeptRecord": "其中一个名字属于本站出现之前保存的记录，这里没有人使用这个名字玩。这局游戏会存档，但不影响排行榜。",
+    "refusalKeptRecordShort": "不会计分——保存的记录",
+    "refusalHotSeat": "双方共用一块屏幕，本站无法通过登录确认两边分别是谁。即使填了两个不同的名字，同屏对战也不计等级分。",
+    "refusalHotSeatShort": "不会计分——同一块屏幕",
+    "refusalHandicap": "有一方让了子，所以你们两人下的不是同样的规则。等级分是两位地位平等的玩家之间的一次交换，而让子的对局无法给本站提供这样的交换——所以它会像其他对局一样存档、可回放，但不会改变等级分。",
+    "refusalHandicapShort": "不会计分——有让子",
+    "refusalHeadStart": "有一方拥有起步优势，所以你们两人并不处于平等地位。等级分是两位地位平等的玩家之间的一次交换，而带起步优势的对局无法给本站提供这样的交换——所以它会像其他对局一样存档、可回放，但不会改变等级分。",
+    "refusalHeadStartShort": "不会计分——有起步优势"
+  }
+}

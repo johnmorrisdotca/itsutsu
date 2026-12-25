@@ -1,0 +1,126 @@
+{
+  "headstart.stonesDescription": {
+    "of": "906ad2dde082",
+    "back": "Place handicap stones on the star points before the first move. White moves first after that and komi is half a point.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.cornersDescription": {
+    "of": "cbd9a63dc660",
+    "back": "Discs of this colour on the corners before the first move, which nothing can ever turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.menDescription": {
+    "of": "042b82b1b797",
+    "back": "Men taken off the other side's back row before the first move: odds of a man, as the clubs gave them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.fromGo": {
+    "of": "d3bffd91a432",
+    "back": "Go",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.fromOthello": {
+    "of": "3b349e6eaded",
+    "back": "Othello",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.fromDraughts": {
+    "of": "5a8eb6bcd61b",
+    "back": "Draughts",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.stones.one": {
+    "of": "247939412dc2",
+    "back": "1 handicap stone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "접바둑 돌 1개"
+  },
+  "headstart.stones.other": {
+    "of": "f56014221a13",
+    "back": "{count} handicap stones",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.corners.one": {
+    "of": "eff5b3fdd655",
+    "back": "1 corner",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "모서리 1개"
+  },
+  "headstart.corners.other": {
+    "of": "1d650226de3b",
+    "back": "{count} corners",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.men.one": {
+    "of": "0df1ca33d42d",
+    "back": "a man off the other side",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "상대편 말 1개 제거"
+  },
+  "headstart.men.other": {
+    "of": "4697ab0b16e7",
+    "back": "{count} men off the other side",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.freeTurn.one": {
+    "of": "5c9b3baf6389",
+    "back": "One extra turn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "추가 차례 1번"
+  },
+  "headstart.freeTurn.other": {
+    "of": "6617a920e9c4",
+    "back": "{count} extra turns",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.described": {
+    "of": "0b38fa1255b0",
+    "back": "{colour} handicap · {parts}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

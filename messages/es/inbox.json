@@ -1,0 +1,30 @@
+{
+  "inbox": {
+    "title": "Bandeja de entrada",
+    "lead": "Lo que ha pasado en sus partidas mientras estaba ausente: se conserva durante treinta días.",
+    "empty": "Todavía no hay nada. Aquí aparece cuando termina una partida suya, alguien le propone una partida o una carrera, o responde a una suya, alguien ocupa un lugar que usted publicó, llega una nota con una jugada o alguien le escribe.",
+    "unread": "Sin leer: {count}",
+    "open": "Ver la partida",
+    "answer": "Responder",
+    "reply": "Responder",
+    "somebody": "Alguien",
+    "aGame": "un juego",
+    "gameWon": "Ganó su partida de {game} contra {who}.",
+    "gameLost": "Perdió su partida de {game} contra {who}.",
+    "gameDrawn": "Su partida de {game} contra {who} terminó en empate.",
+    "offerAsked": "{who} le propuso una partida de {game}.",
+    "offerMatch": "{who} le propuso una partida de {game}: un encuentro de {count} partidas.",
+    "offerDetail": "{who} le propuso una partida de {game}: {detail}.",
+    "declined": "{who} rechazó su invitación para jugar a {game}.",
+    "withdrawn": "{who} retiró la invitación para jugar a {game}.",
+    "seatTaken": "{who} ocupó el lugar que ofreció en {game}. Su partida ya empezó.",
+    "tableInvite": "{who} le reservó un lugar para jugar a {game} en una mesa con varios dispositivos.",
+    "raceOffer": "{who} le propuso una carrera en {game}.",
+    "tableWon": "Ganó la partida de {game} en la mesa.",
+    "tableShared": "Compartió la victoria en la partida de {game} en la mesa.",
+    "tableLost": "La partida de {game} terminó y ganó otra persona.",
+    "tableEnded": "La partida de {game} terminó sin ganador.",
+    "message": "{who} le envió un mensaje: “{text}”",
+    "note": "{who} le escribió en su partida de {game}: “{text}”"
+  }
+}

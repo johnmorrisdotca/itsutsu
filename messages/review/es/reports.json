@@ -1,0 +1,218 @@
+{
+  "reports.open": {
+    "of": "a46b610ffb5b",
+    "back": "Report a problem",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.title": {
+    "of": "a46b610ffb5b",
+    "back": "Report a problem",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.intro": {
+    "of": "ff0e44e03d7f",
+    "back": "Tell us what went wrong and what you were doing. With it we keep the page you were on, the version, the date, your name on this site if you are signed in, and a screenshot if you add one.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "reports.checking": {
+    "of": "117814a3584e",
+    "back": "One moment…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.paused": {
+    "of": "9de500a600c2",
+    "back": "Reporting is paused for a moment. Please try again a little later.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.sent": {
+    "of": "dd1adda8b67e",
+    "back": "Thank you. It has reached us, with the page you were on.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.question": {
+    "of": "a1711f29bbd8",
+    "back": "What happened?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.placeholder": {
+    "of": "5eff77516f29",
+    "back": "On my phone, after tapping Undo, my move appeared on the wrong intersection.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.removeShot": {
+    "of": "c004126ffedf",
+    "back": "Remove the screenshot",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.addShot": {
+    "of": "f5ebd3096afe",
+    "back": "Add a screenshot",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.pasteShot": {
+    "of": "33dea423a60f",
+    "back": "or paste one into the box",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.shotAlt": {
+    "of": "4ea4462d6164",
+    "back": "The screenshot that will go with the report",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.carriesPage": {
+    "of": "8f63f4d7594a",
+    "back": "Page",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.carriesVersion": {
+    "of": "e8f5f3634326",
+    "back": "Version",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.carriesShot": {
+    "of": "922a0cc24585",
+    "back": "Screenshot",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.carriesDate": {
+    "of": "93b2a9ef782c",
+    "back": "Date",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.close": {
+    "of": "aeccae342e4b",
+    "back": "Close",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.sending": {
+    "of": "9415ac2416c5",
+    "back": "Sending…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.send": {
+    "of": "2ae589caa4e6",
+    "back": "Send it",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.rateLimited": {
+    "of": "f84aa6855b43",
+    "back": "That is a lot of reports at once. Try again in {minutes} minutes; your words are still here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.failed": {
+    "of": "45148b130af7",
+    "back": "Could not send it just now. Your words are still here; try again in a moment.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.shotNotPicture": {
+    "of": "831c93b9c33d",
+    "back": "That is not a picture. A screenshot is a PNG, JPEG or WebP.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.shotTooLarge": {
+    "of": "5738e299c16f",
+    "back": "That picture is too large to send. Try a smaller part of the screen.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.tooShort": {
+    "of": "6a069842d852",
+    "back": "Say a little more about what went wrong.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.tooLong": {
+    "of": "0d8fcb911686",
+    "back": "Keep it under {max} characters.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.shotUnsendable": {
+    "of": "b2becb8e7ccb",
+    "back": "That picture could not be sent. Try a smaller one, or send the report without it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "reports.noReporter": {
+    "of": "a690bfe4e19f",
+    "back": "This browser could not be told apart; reload and try again.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

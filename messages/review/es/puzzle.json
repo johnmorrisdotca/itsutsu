@@ -1,0 +1,1546 @@
+{
+  "puzzle.clock.timeUp": {
+    "of": "8b1ceb96a507",
+    "back": "Time is up.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.clock.tenSeconds": {
+    "of": "b48a5712388a",
+    "back": "Ten seconds left.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.clock.minutesLeft.one": {
+    "of": "df26552ed69b",
+    "back": "One minute left.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.clock.minutesLeft.other": {
+    "of": "b504e4575efa",
+    "back": "{count} minutes left.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.clock.countdown": {
+    "of": "9bd636f2f008",
+    "back": "{clock} countdown",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.outcome.won": {
+    "of": "5e942d03576e",
+    "back": "Won",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.outcome.found": {
+    "of": "d043219554f0",
+    "back": "Found",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.outcome.solved": {
+    "of": "81f22d92df32",
+    "back": "Solved",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.outcome.outOfTime": {
+    "of": "677898d85018",
+    "back": "Out of time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.outcome.outOfSwaps": {
+    "of": "b099841eef3b",
+    "back": "Out of swaps",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.outcome.outOfGuesses": {
+    "of": "25da95153f23",
+    "back": "Out of guesses",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.outcome.givenUp": {
+    "of": "e4fefe2440ce",
+    "back": "Given up",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.sizeLabel.draw": {
+    "of": "0f7d46d154f5",
+    "back": "Draw",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.sizeLabel.freeCells": {
+    "of": "ec4338357e55",
+    "back": "Empty squares",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.sizeLabel.suits": {
+    "of": "a819566d7a21",
+    "back": "Suits",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.sizeLabel.layout": {
+    "of": "8e9ae57fcbe1",
+    "back": "Layout",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.sizeLabel.length": {
+    "of": "dc8528ecd0fc",
+    "back": "Length",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.sizeLabel.hand": {
+    "of": "5684206e6054",
+    "back": "Hand",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.sizeLabel.lattice": {
+    "of": "fefcfbb636a2",
+    "back": "Lattice",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.sizeLabel.size": {
+    "of": "59b73925d8a0",
+    "back": "Size",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.level.number": {
+    "of": "015a57d1188b",
+    "back": "Level {number}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.level.portal": {
+    "of": "ff0c5151a829",
+    "back": "Portal level {number}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.level.big": {
+    "of": "71183e8b0a1c",
+    "back": "Big-pieces level {number}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.level.next": {
+    "of": "c7e91654832f",
+    "back": "Level {next} →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.level.nextSkipping": {
+    "of": "fefd2d3e2afa",
+    "back": "Next unfinished: level {next} →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.key.inWordTwice": {
+    "of": "73f43f8491b6",
+    "back": "in the word twice",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.key.inWordTimes": {
+    "of": "2594beccad13",
+    "back": "in the word {count} times",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.key.inRow": {
+    "of": "8e6e51dbde55",
+    "back": "{count} in the row",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.help.headStart": {
+    "of": "64f358408455",
+    "back": "Head start",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.count.hint.one": {
+    "of": "e31c13a8755e",
+    "back": "{count} hint",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.count.hint.other": {
+    "of": "cc837033f7cf",
+    "back": "{count} hints",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.help.cheated": {
+    "of": "d00f32acec2e",
+    "back": "Cheat drew a line",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.help.explosionsSoft": {
+    "of": "6af869187d39",
+    "back": "explosions softened",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.help.explosionsOff": {
+    "of": "d7469beb5779",
+    "back": "explosions off",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.help.guided": {
+    "of": "f4e978aed12e",
+    "back": "the solve's steps were shown",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.help.helped": {
+    "of": "0758b60e7bf3",
+    "back": "Helped: {help}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.mode.sakasa.blurb": {
+    "of": "8f69eadc3960",
+    "back": "Don't find the word: fill all {rows} rows without typing it. Every green stays, every orange is used again, and a black is never typed twice.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.mode.sakasa.ruleLetter": {
+    "of": "c3909041d74a",
+    "back": "Sakasa 逆さ (the wrong way round), a choice at any level and our version of Antiwordle, turns the puzzle over: a word is hidden as ever, and the aim is never to type it. Fill every row without it and you have won; type it and the game is over. Every letter you uncover must be used again, a green in its place and an orange anywhere, a black letter may never be typed again, and no word twice, so each row closes in on the one word you are avoiding. Harder is longer: easy asks for as many rows as an ordinary hard Gomoji gives, hard the whole board. There is no head start, and in kana no free black word. Each row got through scores {row}, and getting through them all {through} more. There is a Sakasa of the day at every length, the same word for everybody.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.mode.sakasa.ruleKana": {
+    "of": "370d23b03e7e",
+    "back": "Sakasa 逆さ (the wrong way round), a choice at any level and our version of Antiwordle, turns the puzzle over: a word is hidden as ever, and the aim is never to type it. Fill every row without it and you have won; type it and the game is over. Every kana you uncover must be used again, a green in its place and an orange anywhere, a black kana may never be typed again, and no word twice, so each row closes in on the one word you are avoiding. Harder is longer: easy asks for as many rows as an ordinary hard Gomoji gives, hard the whole board. There is no head start, and in kana no free black word. Each row got through scores {row}, and getting through them all {through} more. There is a Sakasa of the day at every length, the same word for everybody.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.mode.nige.blurb": {
+    "of": "41a942796571",
+    "back": "No word is hidden yet: each guess gets the colours that leave the most words, and it is found only when nothing else is left. {rows} guesses.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.mode.nige.ruleLetter": {
+    "of": "f2b66a822f98",
+    "back": "Nige 逃げ (running away), a choice at any level and our version of Absurdle, hides no word at all: every guess is answered with the colours that leave the most words still possible, never going back on a colour already shown, and the word is found only when your guess is the one word left. It gives every row of the board at every level, the level's word list being its difficulty; there is no head start, and in kana no free black word. The line under the board says how many words it still has to hide among, and when the rows run out it names one of them. There is a Nige of the day at every length as well, the same for everybody, the letters and the colours the same as ever.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.mode.nige.ruleKana": {
+    "of": "8d8afe38cb10",
+    "back": "Nige 逃げ (running away), a choice at any level and our version of Absurdle, hides no word at all: every guess is answered with the colours that leave the most words still possible, never going back on a colour already shown, and the word is found only when your guess is the one word left. It gives every row of the board at every level, the level's word list being its difficulty; there is no head start, and in kana no free black word. The line under the board says how many words it still has to hide among, and when the rows run out it names one of them. There is a Nige of the day at every length as well, the same for everybody, the kana and the colours the same as ever.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.mode.futago.ruleLetter": {
+    "of": "4010678e9879",
+    "back": "Futago 双子 (twins), a choice at any level, hides two words at once, side by side on one board: every guess goes to both words until a word is found, each key is split to show both boards' colours, and there is one guess more than for one word. There are two words of the day at every length as well.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.mode.futago.ruleKana": {
+    "of": "1d9c9f08eaa3",
+    "back": "Futago 双子 (twins), a choice at any level, hides two kana words at once, side by side on one board, the free black word black against both: every guess goes to both words until a word is found, each kana key is split to show both boards' colours, and there is one guess more than for one word. There are two words of the day at every length as well.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.mode.yotsugo.ruleLetter": {
+    "of": "d4e8229b0eae",
+    "back": "Yotsugo 四つ子 (quadruplets), a choice at any level, hides four words at once, in the four quarters of two boards: every guess goes to every quarter until its word is found, each key is split in four corners to show each quarter's colour, and there are three guesses more than for one word — nine at hard at every length.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.mode.yotsugo.ruleKana": {
+    "of": "37aab8d54f98",
+    "back": "Yotsugo 四つ子 (quadruplets), a choice at any level, hides four kana words at once, in the four quarters of two boards, the free black word black against all four: every guess goes to every quarter until its word is found, each kana key is split in four corners to show each quarter's colour, and there are three guesses more than for one word.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.short": {
+    "of": "6c5ae8f970a3",
+    "back": "Short",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.medium": {
+    "of": "cd98149a405d",
+    "back": "Medium",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.long": {
+    "of": "060bda593b21",
+    "back": "Long",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.small": {
+    "of": "53a5305b621d",
+    "back": "Small",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.large": {
+    "of": "45fbe99b103c",
+    "back": "Large",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.huge": {
+    "of": "588839f3a74d",
+    "back": "Huge",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.colossal": {
+    "of": "0d9c29747f68",
+    "back": "Colossal",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.cube": {
+    "of": "b35b34371dcb",
+    "back": "Cube",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.sphere": {
+    "of": "539057953ae5",
+    "back": "Sphere",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.octahedron": {
+    "of": "a1a24cc9c315",
+    "back": "Octahedron",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.icosahedron": {
+    "of": "60e045425f5f",
+    "back": "Icosahedron",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.tetrahedron": {
+    "of": "6bfcd1de74f3",
+    "back": "Tetrahedron",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.prism": {
+    "of": "2d1a307fa929",
+    "back": "Triangular prism",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.trapezohedron": {
+    "of": "168fe592381e",
+    "back": "Trapezohedron",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.dodecahedron": {
+    "of": "4b26ab49bb4b",
+    "back": "Dodecahedron",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.rhombicDodecahedron": {
+    "of": "b6294dc01d56",
+    "back": "Rhombic dodecahedron",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.bipyramid": {
+    "of": "6954e29750fd",
+    "back": "Bipyramid",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.icositetrahedron": {
+    "of": "01dc6b2a5cdb",
+    "back": "Icositetrahedron",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.triacontahedron": {
+    "of": "718f4a3096e4",
+    "back": "Triacontahedron",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.box": {
+    "of": "2d5668b34a81",
+    "back": "Box",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.cross": {
+    "of": "52f957fe645a",
+    "back": "Cross",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.ring": {
+    "of": "2a8c6b0172e9",
+    "back": "Ring",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.torus": {
+    "of": "72cbe5730360",
+    "back": "Torus",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.star": {
+    "of": "06768d0d9b38",
+    "back": "Star",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.heart": {
+    "of": "15446a7351fb",
+    "back": "Heart",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.solid": {
+    "of": "18abd6a42e80",
+    "back": "{step} ({solid})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.colossalTall": {
+    "of": "4af5fe6b5138",
+    "back": "Colossal tall {width}×{height}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.tall": {
+    "of": "313b61c96df6",
+    "back": "Tall {width}×{height}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.inWords": {
+    "of": "da1f3d537c9f",
+    "back": "{size} size",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.inWordsSolid": {
+    "of": "ef677185458b",
+    "back": "the {size} size",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.sizes": {
+    "of": "3bf7bf0e920a",
+    "back": "Sizes",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.boardsYouMake": {
+    "of": "20a88873b6fa",
+    "back": "Boards you make",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.proofSuido": {
+    "of": "5a58d4ec155e",
+    "back": "Every level and every board has exactly one answer. The levels were made once, and the package they come from proves every one of them again each time it is built; a board you make is checked in the same way before you see it. So there is never a board with two answers or none.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.proofTobiishi": {
+    "of": "fe5f73d61beb",
+    "back": "Every level has at least one answer: each was made by working backward from its goal, one jump at a time, and the package they come from replays that answer on every level each time it is built. So there is never a level with no way through. A level may have more than one, and any of them solves it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.proofMeikyuu": {
+    "of": "91ad79a09c5c",
+    "back": "Every maze has exactly one way through: the passages are carved so that there is one path between any two places, and the package they come from proves it again for every level each time it is built. So there is never a maze with two ways through, or none.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.proofLevels": {
+    "of": "cc8f15ca5e1a",
+    "back": "Every level has exactly one answer. The site's own solver proved it when the levels were made, and proves it again every time the site is built, so there is never a board with two answers or none.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.proofDeal": {
+    "of": "27dee07391f0",
+    "back": "Every deal can be won: the browser that deals it has already played it out to the last card, and deals none it has not.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.proofWinnable": {
+    "of": "aba318775a1b",
+    "back": "Every winnable deal can be won: the browser that deals it has already played it out to the last card, and a deal is only called winnable once it has. Any deal is the shuffle as it falls, and some of those cannot be won.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.proofCube": {
+    "of": "7ed9eb5cb55e",
+    "back": "Every scramble can be solved: it is made by turning a solved cube, so turning back the way it came always solves it, and any other way to every face one colour counts as well.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.proofLayout": {
+    "of": "cf6f4b7375e2",
+    "back": "Every deal can be cleared: the browser that deals it first works out an order for taking the pairs off, so that order clears it, and any other order that clears it counts as well.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "puzzle.rules.proofTiles": {
+    "of": "e7a1426cf70e",
+    "back": "Every bag can be finished: the browser that deals it lays its tiles out as one crossword first, and any other crossword of the same tiles counts as well.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.proofKuniate": {
+    "of": "647ffe438793",
+    "back": "The country comes from the puzzle's number, so one address always asks for the same country, and the day's is the same for everybody.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.proofGrid": {
+    "of": "f5cfa2f935a4",
+    "back": "Every puzzle has exactly one answer. The browser that makes it checks that before you see it, so there is never a grid with two answers or none.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.levelsLine": {
+    "of": "525eb17c5950",
+    "back": "Levels: {list}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.madeLevelsLine": {
+    "of": "311d97f81899",
+    "back": "A board you make, at a level: {list}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.aloneGame": {
+    "of": "e822edfec2a7",
+    "back": "A game is for one person, in your own browser: the deal is shuffled and every move is checked there, and nothing is sent anywhere until the last card is home.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.aloneSolve": {
+    "of": "71ded4271e6b",
+    "back": "Solving is for one person, in one sitting, in your own browser: nothing about a puzzle is sent anywhere until it is done.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.paidCube": {
+    "of": "ade3fa823bd6",
+    "back": "A solved cube is checked by the site, turn by turn from the scramble, and a member is paid XP for it, once per scramble.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.paidCards": {
+    "of": "9b7e25475329",
+    "back": "A won game is checked by the site, move by move from the deal, and a member is paid XP for it, once per deal.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.paidGrid": {
+    "of": "760c1f231736",
+    "back": "A finished puzzle is checked by the site against every rule above, and a member is paid XP for a grid that is right, once per grid.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.keptSuido": {
+    "of": "efbcac70c4b5",
+    "back": "A level or a board left half turned is kept for a member and waits in My games, pieces and clock as they were. The levels you have solved are kept on your account, or in this browser without one.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.keptLevels": {
+    "of": "482e1e672801",
+    "back": "A level left half drawn is kept for a member and waits in My games, lines and clock as they were. The levels you have solved are kept on your account, or in this browser without one.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.keptPuzzle": {
+    "of": "e037289514ed",
+    "back": "A puzzle left half done is kept for a member and waits in My games, as it was left, clock and all. Without an account nothing is kept: the same address brings back the same puzzle, and its clock starts again.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.notRated": {
+    "of": "eefb260d7c57",
+    "back": "Nothing is rated, nobody is beaten and no ladder counts a solve. A puzzle is a game in the catalogue and not a game between two players.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.tilesInHand": {
+    "of": "eb86cc92b9a4",
+    "back": "{count} tiles in hand",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.layoutSize": {
+    "of": "b0b218542fb0",
+    "back": "{name} ({count} tiles)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.count.jump.one": {
+    "of": "6daf50078637",
+    "back": "{count} jump",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.count.jump.other": {
+    "of": "f27d49a37304",
+    "back": "{count} jumps",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.count.letter.one": {
+    "of": "b2e10b58fc5c",
+    "back": "{count} letter",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.count.letter.other": {
+    "of": "d49cf6a7cdd0",
+    "back": "{count} letters",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.count.kana.one": {
+    "of": "a4e44f56ba4b",
+    "back": "{count} kana",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.count.kana.other": {
+    "of": "a4e44f56ba4b",
+    "back": "{count} kana",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.count.tile.one": {
+    "of": "0d49b86c6b15",
+    "back": "{count} tile",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.count.tile.other": {
+    "of": "3a6d6ccc6b62",
+    "back": "{count} tiles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.count.word.one": {
+    "of": "51f709910721",
+    "back": "{count} word",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.count.word.other": {
+    "of": "860cd9ce65de",
+    "back": "{count} words",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.size.across": {
+    "of": "c77d0f248711",
+    "back": "{count} across",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.timeTaken": {
+    "of": "6f1a907fbcfc",
+    "back": "time taken",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.pause": {
+    "of": "cd25ee5b1db8",
+    "back": "Pause",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.resume": {
+    "of": "5685e1faf0b3",
+    "back": "Resume",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.paused": {
+    "of": "c28d816de982",
+    "back": "Paused",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.pausedWords": {
+    "of": "1783156bd8e0",
+    "back": "The clock has stopped, and the grid is covered until you come back.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.timeLeft": {
+    "of": "adef1eec1619",
+    "back": "time left on the {clock}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.hint": {
+    "of": "f3a2b24a9b14",
+    "back": "Hint",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.hintUsed": {
+    "of": "8b2f0a91a95f",
+    "back": "Hint · {count} used",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.hintNoRace": {
+    "of": "6c32a09855bb",
+    "back": "No hints in a race",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.hintChosenAtSetUp": {
+    "of": "201dc700fb1c",
+    "back": "Hints are chosen when the puzzle is set up",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.show": {
+    "of": "5c492f37a63f",
+    "back": "Show",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.showSpent": {
+    "of": "989d20cd1160",
+    "back": "No checks left: Show is paid for from the checks",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.showWords": {
+    "of": "1510bffe4280",
+    "back": "Mark the cells that are wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.check": {
+    "of": "3de6b90617a7",
+    "back": "Check",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.checkLeft": {
+    "of": "b452da2014a1",
+    "back": "Check · {count} left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.noChecks": {
+    "of": "98bd01ce6881",
+    "back": "No checks left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.way.gamePage": {
+    "of": "ad4c277677a9",
+    "back": "{name}'s page",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.way.family": {
+    "of": "4fb77e0eba6a",
+    "back": "Family",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.inMoves.one": {
+    "of": "189cf8f7d0dd",
+    "back": ", in {count} move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.inMoves.other": {
+    "of": "8a0b1c16054f",
+    "back": ", in {count} moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.givenUpTail": {
+    "of": "84d14d713226",
+    "back": " after {time}{moves}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.wonTail": {
+    "of": "956dbc501b79",
+    "back": " in {time}{moves}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.outOfTimeTail": {
+    "of": "014bd3c96a6f",
+    "back": ": the {clock} clock ran down from {time} and ran out before it was solved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.solvedTail": {
+    "of": "d92be4d0ca6b",
+    "back": " in {time}{moves}{onClock}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.onClock": {
+    "of": "64d22d8b0e07",
+    "back": ", on the {clock}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.resultGivenUp": {
+    "of": "1d7024ad03a2",
+    "back": "Given up after {time}{moves}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.resultWon": {
+    "of": "6e932acc847c",
+    "back": "Won in {time}{moves}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.resultSolved": {
+    "of": "c25d6b9bcb95",
+    "back": "Solved in {time}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.joinToBePaid": {
+    "of": "80ca3590caf5",
+    "back": "A member is paid XP for a solve. Join, and the next one counts.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.paid": {
+    "of": "931eb9ccbd59",
+    "back": "+{points} XP, for {awards}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.alreadyPaid": {
+    "of": "08a4ef873460",
+    "back": "Already paid for this puzzle, or the day's allowance is spent — the solve still stands.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.recording": {
+    "of": "14bd114a4d99",
+    "back": "Recording your solve…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.unsolvedGuest": {
+    "of": "bb49e892a6d8",
+    "back": "It ends unsolved. A member's is kept, and paid a little for playing it out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.unsolvedPaid": {
+    "of": "d56f793d3dd9",
+    "back": "It ends unsolved: +{points} XP for playing it out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.unsolved": {
+    "of": "5e7198c3d977",
+    "back": "It ends unsolved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.unsolvedKeeping": {
+    "of": "4ff7ebea97c1",
+    "back": "It ends unsolved. Keeping it…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.keptBefore": {
+    "of": "78cb8a8fe280",
+    "back": "Kept in",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.keptLink": {
+    "of": "b71ce02578f8",
+    "back": "My games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.keptAfter": {
+    "of": "86c56ea9ff32",
+    "back": "as it stood, with your finished puzzles.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.helpedCounts": {
+    "of": "c5b51276171b",
+    "back": "{says}. It counts as solved, but scores no points and is not on the fastest table.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.helpedNoBlock": {
+    "of": "af9d292ec344",
+    "back": "{says}. It counts as solved, but scores no points and is not on the fastest table, and it does not open the next block: solve it with its explosions on for that.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.handedIn": {
+    "of": "5f6e9755b4fc",
+    "back": "Handed in. The race above says how it stands.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.dealAgain": {
+    "of": "ae7777f5475f",
+    "back": "Deal again →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.another": {
+    "of": "53d1139fcb83",
+    "back": "Another one: {name} →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.changeDraw": {
+    "of": "1d8a3a624e55",
+    "back": "Change the draw or passes",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.changeLanguage": {
+    "of": "1fb80cb14360",
+    "back": "Change the language or level",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.rules.proofHachinosu": {
+    "of": "ccc5bb949323",
+    "back": "Every hive can be finished with common words: the browser that makes it counts them first, and sets the goal from what they are worth.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.changeClue": {
+    "of": "fc3237144ada",
+    "back": "Change the clue or level",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.changeSize": {
+    "of": "7700090e76d4",
+    "back": "Change the size or level",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.seeHowFar": {
+    "of": "1b14731e9286",
+    "back": "See how far it got",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.seeGame": {
+    "of": "f1f2d1a4fbd1",
+    "back": "See this game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.done.replay": {
+    "of": "f04d8928aca9",
+    "back": "Replay this solve",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.award.puzzleSolved": {
+    "of": "ce9c8249cd7e",
+    "back": "the solve",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.award.puzzleEnded": {
+    "of": "637d2275dd0d",
+    "back": "playing it out",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.award.firstOfVariant": {
+    "of": "9655a8372537",
+    "back": "your first of this puzzle",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.award.firstOfFamily": {
+    "of": "01809bf392f5",
+    "back": "your first puzzle at all",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.award.everyVariantPlayed": {
+    "of": "1f069b6faaec",
+    "back": "every game on the site played",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.award.everyFamilyPlayed": {
+    "of": "6fac1ef9ab06",
+    "back": "every family met",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.award.raceWon": {
+    "of": "be73ce88259c",
+    "back": "winning the race",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.queued": {
+    "of": "9efde19c2316",
+    "back": "You're offline, so this is kept on this device and handed in when you're back online.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.couldNotRecord": {
+    "of": "5e92a012d4b8",
+    "back": "The site could not record that solve.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.couldNotReach": {
+    "of": "49b9310fed1c",
+    "back": "The site could not be reached to record that solve.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.solve.couldNotKeep": {
+    "of": "8975d4010959",
+    "back": "The site could not keep it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.count.point.one": {
+    "of": "93d18f41c342",
+    "back": "{count} point",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.count.point.other": {
+    "of": "226aab03ab0b",
+    "back": "{count} points",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.count.puzzle.one": {
+    "of": "5b67595f3435",
+    "back": "{count} puzzle",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.count.puzzle.other": {
+    "of": "c6c3deadbeb1",
+    "back": "{count} puzzles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.count.check.one": {
+    "of": "e8bdcaab5435",
+    "back": "{count} check",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.count.check.other": {
+    "of": "6052c6645f8c",
+    "back": "{count} checks",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.press.undo": {
+    "of": "29fa864fd744",
+    "back": "Undo",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.press.restart": {
+    "of": "4d1e6caec772",
+    "back": "Restart",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.press.cheat": {
+    "of": "0c7c59cae88d",
+    "back": "Cheat",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.press.fit": {
+    "of": "7c7b26aa92e6",
+    "back": "Fit",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.press.playAgain": {
+    "of": "b92c7344f600",
+    "back": "Play it again",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.press.solved": {
+    "of": "85dc24943798",
+    "back": "Solved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.press.solvedBest": {
+    "of": "b7a4ad989035",
+    "back": "Solved, best {time}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.replay.back": {
+    "of": "bab433a630d3",
+    "back": "One move back",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.replay.move": {
+    "of": "73050e251745",
+    "back": "Move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.replay.on": {
+    "of": "18f98093fc42",
+    "back": "One move on",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "puzzle.replay.deal": {
+    "of": "02b3edfd44e0",
+    "back": "The deal",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "pieces": {
+    "refusal": {
+      "free": "{colour} ist frei."
+    },
+    "seat": {
+      "same": "Die Gegenseite spielt bereits in dieser Farbe.",
+      "alike": "Diese Farbe sieht der Farbe der gegnerischen Steine zu ähnlich, um sie auseinanderzuhalten."
+    },
+    "table": {
+      "same": "Jemand anderes am Tisch hat diese Farbe.",
+      "letter": "Die Murmel einer anderen Person trägt den Buchstaben dieser Farbe.",
+      "alike": "Diese Farbe ist den Murmeln einer anderen Person zu ähnlich, um sie auseinanderzuhalten."
+    }
+  }
+}

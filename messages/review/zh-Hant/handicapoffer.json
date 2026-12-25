@@ -1,0 +1,26 @@
+{
+  "handicapoffer.already": {
+    "of": "a0808f3d6a04",
+    "back": "Already a rule of {game} for {colour}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "handicapoffer.twoStones": {
+    "of": "a245c7074e0c",
+    "back": "Only in a game that places two stones a turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "handicapoffer.captures": {
+    "of": "10f6bc0baf14",
+    "back": "Only in a game with captures.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

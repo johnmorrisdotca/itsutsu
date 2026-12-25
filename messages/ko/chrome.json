@@ -1,0 +1,67 @@
+{
+  "chrome": {
+    "stage": "베타",
+    "betaTitle": "{site} 사이트는 베타 중이에요. 거의 매일 새로운 기능이 들어오고, 아직 다듬는 중인 부분이 있어요. 테스트를 도와주는 분들께 여기서 감사드려요.",
+    "homeLink": "{site} 홈",
+    "tagline": "오목, 그리고 거기서 자라난 게임들.",
+    "versionTitle": "버전 {version} — 지금까지 반영된 내용",
+    "siteDescription": "{site}: 오목, 렌주, 커넥트6 등 줄과 격자 게임 모음. 두 사람이 한 브라우저에서, 또는 코드 하나로 연결한 두 기기에서 즐겨요.",
+    "strip": {
+      "label": "내 게임과 현황",
+      "noGames": "진행 중인 대국 없음",
+      "yourMove": "내 차례 {count}",
+      "going": "진행 중 {count}",
+      "recordTitle": "사람 및 봇과의 레이팅 대국",
+      "won": "승",
+      "lost": "패",
+      "drawn": "무",
+      "level": "Lv {level} · {name}"
+    },
+    "menu": {
+      "account": "계정",
+      "inbox": "받은 편지함",
+      "profile": "프로필",
+      "settings": "설정",
+      "whatsNew": "새로운 소식 →"
+    },
+    "offline": {
+      "intro": "한 번 연 게임은 오프라인에서도 할 수 있도록 이 기기에 저장돼요. 인터넷이 끊기기 전에 모든 게임을 미리 저장할 수도 있어요.",
+      "keepAll": "모든 게임 오프라인 저장",
+      "keeping": "모든 게임을 이 기기에 저장하는 중: {total}페이지 중 {done}페이지, 지금까지 {size}…",
+      "done": "모든 게임이 이 기기에 저장되었어요({size}). 연결 없이도 모두 할 수 있어요.",
+      "again": "다시 저장",
+      "remove": "삭제",
+      "ready": "오프라인 가능",
+      "readyTitle": "이전에 이 기기에서 열어 두어서 연결 없이도 할 수 있어요",
+      "notice": "오프라인 상태예요. {link}에서 ‘오프라인 가능’으로 표시된 게임은 바로 할 수 있어요. 실시간 대국, 레이스, 기록은 인터넷에 연결되면 이용할 수 있어요.",
+      "gamesList": "게임 목록"
+    },
+    "notFound": {
+      "title": "페이지를 찾을 수 없음",
+      "body": "이 주소에는 페이지가 없어요. 없는 게임이거나, 링크가 다 복사되지 않았을 수 있어요.",
+      "home": "홈"
+    },
+    "embed": {
+      "played": "{quantity, plural, other {{count}번 대국}}",
+      "black": "흑",
+      "white": "백",
+      "draw": "무승부",
+      "versus": "대",
+      "over": "{count}판 기준"
+    },
+    "famous": {
+      "step": "{count}수를 한 수씩 보기",
+      "moves": "수",
+      "hide": "수 숨기기",
+      "thisGame": "이 대국",
+      "notPlayed": "유명한 대국이며, {site} 사이트에서 둔 대국이 아니에요. 기보:",
+      "round": "{round}라운드",
+      "mosaicAlt": "{event}, {black} 대 {white}의 모든 형세",
+      "versus": "대",
+      "title": "유명한 대국",
+      "blurb": "선수권과 역사적 대국을 이 사이트의 규칙으로 한 수씩 다시 볼 수 있어요. 대국의 모든 형세를 브라우저에서 한 장의 이미지로 만들 수 있어요.",
+      "source": "기보:",
+      "sourceName": "Andries Brouwer의 바둑 기보 데이터베이스, CWI (퍼블릭 도메인)"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "opening": "開局ルール：{opening}",
+    "resignAllowed": "投了できる",
+    "noResign": "投了なし",
+    "handicap": "{colour}にハンデ",
+    "handicapWith": "{colour}にハンデ：{parts}",
+    "secondStone": "2手目は{where}",
+    "screen": "両方の席は自分たちのものです。1台の端末で、2人が交代で打ちます。",
+    "openingDecidesPosted": "開局ルール「{opening}」により、最初の数手が打たれたあとで、どちらがどの色を持つかが決まります。もう一方の席は、応じた人のために掲示されます。",
+    "openingDecidesAgainst": "{against}と対局します。開局ルール「{opening}」により、最初の数手が打たれたあとで、どちらがどの色を持つかが決まります。",
+    "lotPosted": "どちらが黒を持つかは、対局が作られるときに抽選で決まります。",
+    "lotAgainst": "{against}と対局します。どちらが黒を持つかは、「始める」を押したときに抽選で決まります。",
+    "settledPosted": "席は、応じた人のために掲示されます。色は、対局が作られるときに決まります。",
+    "settledAgainst": "{against}と対局します。色は、対局が作られるときに決まります。",
+    "seatedPosted": "自分は{mine}で、{order}です。{theirs}の席は、応じた人のために、ゲームのページに掲示されます。",
+    "seatedAgainst": "{against}と対局します。相手は{theirs}、自分は{mine}で、{order}です。",
+    "moveFirst": "先手",
+    "moveSecond": "後手",
+    "offerNote": "これは申し込みです。{them}は承諾することも断ることもでき、断っても誰にも不利益はありません。",
+    "gameOn": "{board}の{name}。",
+    "gameOnBlocked": "{board}の{name}（星の点をふさぐ）。",
+    "againstPlayer": "{player}と対局",
+    "againstHandOver": "席を渡した相手と対局",
+    "computerNamed": "{name}（コンピュータ）",
+    "postForAnyone": "誰でも座れる席として掲示する"
+  }
+}

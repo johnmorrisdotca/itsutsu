@@ -1,0 +1,85 @@
+{
+  "privacy": {
+    "title": "Privacidad",
+    "subtitle": "Qué guarda {site} sobre usted, quién puede verlo y cómo pedir que se elimine.",
+    "lastChanged": "Última modificación: {date}",
+    "governing": "Esta página también se ofrece en su idioma a modo de referencia. La versión que rige es la inglesa, y cuando las dos difieren prevalece la inglesa.",
+    "wordsAccount": "Una cuenta con palabras y sin dirección de Google vive en un solo navegador durante {days} días, a menos que vincule Google. Pasado ese tiempo, nadie puede iniciar sesión en ella, aunque sus partidas siguen en el sitio.",
+    "short": {
+      "h": "La versión corta",
+      "paraA": "{site} guarda lo que necesita para gestionar un sitio de juegos: quién es usted cuando inicia sesión, las partidas que juega y cómo fueron, lo que usted decide contar de sí a otros jugadores y los mensajes que les envía. No vende nada de eso, no le muestra publicidad ni le sigue por otros sitios.",
+      "paraB": "Leer es abierto y para jugar hace falta una invitación. Una persona desconocida puede leer los juegos y sus reglas, las páginas Acerca de y Aprender, la página de agradecimientos y esta, y no ve nada sobre ningún miembro. Su nombre, su historial y su posición se muestran solo a quienes han iniciado sesión."
+    },
+    "what": {
+      "h": "Qué guardamos",
+      "paraA": "Hay dos maneras de iniciar sesión. Solo guardamos los datos que requiere cada una:",
+      "pointA": "Cómo inicia sesión. Con Google, recibimos su dirección de correo electrónico, su nombre y su imagen; guardamos la dirección para reconocerle la próxima vez, y el nombre y la imagen como punto de partida de un perfil que usted puede cambiar. Con cuatro palabras en su lugar, guardamos las palabras solo como un hash, igual que se guarda una contraseña: no se pueden volver a leer, y nadie en el sitio puede decirle cuáles eran. {wordsAccount}",
+      "pointB": "Cómo entró: el código de invitación que usó, cuándo se unió y cuándo estuvo aquí por última vez.",
+      "pointC": "Su perfil, cada parte del cual es opcional y usted puede cambiarla en su propia página: el nombre con el que juega, su ciudad y su país, su zona horaria, unas palabras sobre usted, los días en que no juega y cuándo está ausente, cómo prefiere que se vea un tablero, cómo empieza una partida nueva para usted y si aparece en la lista como presente y si se le envía un correo electrónico cuando es su jugada.",
+      "pointD": "Sus partidas: cada jugada de cada partida que juega, cuándo se hizo, quién estaba en cada bando y el resultado. Su valoración, su historial, sus rachas, sus puntos de experiencia y su nivel se calculan a partir de esas partidas, y los aplausos, las reacciones y las notas dejadas en ellas se guardan con ellas. Una partida terminada permanece en su propia dirección; ocultarla de su propia lista no la elimina de ningún otro sitio.",
+      "pointE": "Sus puzles: cada puzle que termina, cuál fue, cuánto tardó y cuándo, y cualquier carrera en la que participó: quién era la otra persona y los dos relojes. El puzle en sí se genera en su navegador y no se envía a ninguna parte nada de uno sin terminar.",
+      "pointF": "Lo que dice a otras personas: los mensajes directos a otro miembro, y las listas de amistades y de personas ignoradas que usted mantiene.",
+      "pointG": "Su franja de edad: menor de 13, de 13 a 17, o 18 o más, y nada más exacto que eso. Para un miembro menor de 13, que dio su consentimiento para la cuenta: el nombre que dio un padre, una madre o un tutor, si es el padre, la madre o un tutor, y cuándo.",
+      "pointH": "Registros de otros sitios: los registros de algunos jugadores de ItsYourTurn y GoldToken, copiados a mano de esos sitios con la fecha en que se leyeron, para que las personas a las que este sitio rinde homenaje se recuerden aquí. Nombran al jugador, el sitio, las partidas y los resultados, y nada más privado de lo que mostraba ese sitio. Si uno de ellos es suyo y quiere que se cambie o se retire, escríbanos."
+    },
+    "not": {
+      "h": "Qué no guardamos",
+      "paraA": "Nunca pedimos su dirección postal, su número de teléfono ni una tarjeta de pago. Aquí no hay nada que pagar.",
+      "paraB": "Cuando pide una invitación desde la página de registro, su nombre, su dirección y lo que escribió nos llegan como un solo correo electrónico, y el sitio no guarda nada de eso. Solo guarda un recuento codificado, para poder distinguir una persona de demasiadas solicitudes desde un mismo lugar. Cuando un miembro le invita por correo electrónico, su dirección va en ese único mensaje y no se guarda.",
+      "paraC": "El sitio no guarda ningún registro de las páginas que visita y no usa analíticas. La empresa que lo aloja guarda los registros de solicitudes habituales, la dirección de red, la página y la hora, durante un breve tiempo, como hace todo proveedor de alojamiento, y solo los leemos para encontrar un fallo."
+    },
+    "who": {
+      "h": "Quién puede verlo",
+      "paraA": "Las personas desconocidas, sin invitación: los juegos y sus reglas, las páginas Acerca de, Aprender y agradecimientos, y esta página. Nada sobre un miembro les llega, salvo la página de agradecimientos, que nombra a las personas que probaron la beta y pidieron que se les agradeciera públicamente.",
+      "paraB": "Los miembros: su nombre y el nivel junto a él, su historial, sus valoraciones y su posición, y las partidas que ha jugado, porque cada partida aquí es una página que cualquier miembro puede abrir, mientras se juega y después, con sus jugadas y las reacciones. Si los rellenó, su ciudad, su país, su zona horaria y las palabras sobre usted y, si lo permite, si está aquí ahora. Su dirección de correo electrónico no se muestra a nadie: ni a su rival, ni en su página, en ningún sitio.",
+      "paraC": "Los miembros que le tienen como amistad: en su actividad, las partidas que empieza y termina, la experiencia que gana día a día, los niveles que alcanza y cuántos puzles de cada tipo resolvió en un día. Una partida que ocultó de su propia lista no se sigue en su actividad. La pestaña Todos de la actividad muestra solo partidas terminadas en las que todos los jugadores son un bot o han dicho que tienen 18 años o más, de modo que nada sobre un miembro menor de 18 años, o que no lo ha dicho, aparece nunca en ella.",
+      "paraD": "La persona a la que escribe: un mensaje directo se le muestra a ella y a usted. Nada en el sitio lo muestra a nadie más, y el operador no lee los mensajes salvo cuando se denuncia uno.",
+      "paraE": "Otro sitio, si el operador le da un token: una vista incrustada muestra una partida o el resumen de un jugador, de solo lectura, tal como lo vería un miembro, y nada más.",
+      "paraF": "El operador, que gestiona el sitio: su dirección de correo electrónico, su código de invitación, cuándo estuvo aquí y los problemas que usted notifica. El operador puede cerrar una cuenta, restaurarla, cambiarle el nombre, fijar palabras nuevas para un miembro que haya perdido las suyas o abrir el selector para que pueda elegirlas, asociar un registro guardado con un nombre para el que nadie tenía cuenta al miembro al que pertenece, fijar la franja de edad de un miembro y registrar a mano el consentimiento de un padre o una madre para una familia, y eliminar una cuenta cuando se pide. Cada acto de este tipo se registra con quién lo hizo, a quién, cuándo y qué cambió, nunca las palabras en sí y nunca el nombre de un padre o una madre. Nadie en el sitio puede iniciar sesión como usted: no existe esa puerta."
+    },
+    "reports": {
+      "h": "Cuando informa de un problema",
+      "paraA": "Cualquiera puede informar de un problema desde el pie de cualquier página. Guardamos lo que escribió, la página en la que estaba sin nada de lo que va después del signo de interrogación, porque esa parte puede contener un enlace privado, la versión del sitio, la fecha, una captura de pantalla si la añade y su nombre en este sitio si ha iniciado sesión. Los informes se guardan en Sumilabu, el tablero de trabajo donde se planifica el trabajo de este sitio, y los leen las personas que arreglan las cosas."
+    },
+    "cookies": {
+      "h": "Cookies",
+      "paraA": "El sitio usa cookies solo para funcionar: una que le mantiene con la sesión iniciada, una que recuerda su idioma y otra de corta duración que anota que acaba de cambiarlo, y una por cada partida en la que ocupó un lugar desde un enlace sin iniciar sesión, para que el navegador que tiene el enlace conserve su lugar. Mientras inicia sesión con Google, la biblioteca de inicio de sesión establece sus propias cookies de corta duración para ese paso. No hay cookies de publicidad ni de analítica, y nada de terceros.",
+      "paraB": "Su navegador también guarda algunas cosas de este sitio en su propio almacenamiento, que permanecen en su dispositivo: una partida de práctica que dejó a medias, sus notas privadas sobre una partida, hacia qué lado giró un tablero, si eligió Solo el tablero, las tarjetas de resultado que ha cerrado y las opciones de una pantalla de configuración mientras las elige. Una de ellas sale de su dispositivo: si informa de un problema, el navegador guarda un identificador aleatorio para sí mismo y lo envía con cada informe, de modo que varios informes de un mismo navegador se puedan distinguir de los de muchas personas. No es su nombre, su dirección ni su cuenta. Borrar los datos de este sitio en su navegador elimina todas ellas."
+    },
+    "services": {
+      "h": "Quién más lo gestiona",
+      "paraA": "Unos pocos servicios mantienen el sitio en funcionamiento, y cada uno ve solo lo que necesita:",
+      "pointA": "Google, para que inicie sesión, si así lo elige.",
+      "pointB": "Vercel, que aloja el sitio, y Neon, que almacena su base de datos, ambos en Estados Unidos.",
+      "pointC": "Resend, que entrega los pocos correos electrónicos que envía el sitio.",
+      "pointD": "Sumilabu, nuestro propio tablero de trabajo, que guarda los problemas que usted notifica.",
+      "pointE": "No usamos redes publicitarias, servicios de análisis ni píxeles de seguimiento."
+    },
+    "email": {
+      "h": "Correo electrónico",
+      "paraA": "El propio sitio envía correos electrónicos solo cuando algo lo pide: una invitación que un miembro envía a una amistad, y avisos sobre sus propias partidas (una partida que ha terminado, o su jugada) mientras el sitio tenga activados los correos electrónicos de partidas, de los tipos que usted elija en su página. Cada uno indica cómo dejar de recibirlo, sin iniciar sesión. Cuando pide una invitación o informa de un problema, cualquier respuesta procede de una persona, a la dirección que usted dio. Su dirección nunca se vende ni se cede."
+    },
+    "children": {
+      "h": "Menores",
+      "paraA": "Algunas de las personas que juegan aquí son menores, en familias que juegan juntas, y el sitio está pensado con eso en mente: nada sobre un miembro llega a una persona desconocida, la página de un miembro está tras la invitación y no hay publicidad.",
+      "paraB": "El sitio pregunta su franja de edad cuando se une, antes que nada: menor de 13, de 13 a 17, o 18 o más. No se pregunta ni se guarda nada más exacto. Un miembro menor de 13 necesita el consentimiento de un padre, una madre o un tutor para mantener una cuenta aquí: en la misma página, el padre, la madre o el tutor da su nombre e indica si es el padre, la madre o un tutor, y lo guardamos junto con la fecha. Sin eso, la cuenta no puede continuar. A los miembros que se unieron antes de que existiera la pregunta se les pregunta en su próxima visita a su propia página, y el operador puede registrar la respuesta a mano para una familia.",
+      "paraC": "Un padre, una madre o un tutor puede leer lo que guardamos sobre su hijo o hija, y eliminar la cuenta del menor, desde la propia página del menor (Perfil), o escribir a {contact} y el operador lo hace por ellos.",
+      "pointA": "Un miembro menor de 13 no conserva ciudad, país ni una línea sobre sí: lo que ya estuviera escrito se borra al fijar la franja, y no se puede añadir nada. Su hora local no se muestra nunca a nadie.",
+      "pointB": "Solo las personas de la propia lista de amistades del menor, personas que el menor eligió, pueden escribirle u ofrecerle una partida. A todas las demás se les explica por qué y no se les ofrece el cuadro de texto.",
+      "pointC": "Un miembro menor de 13 nunca aparece en la lista como presente ahora, y no se muestra cuándo estuvo por última vez en el sitio, diga lo que diga el interruptor.",
+      "pointD": "El sitio nunca envía un correo electrónico a un miembro menor de 13 y no envía una invitación por correo electrónico en su nombre.",
+      "pointE": "Por lo demás, un menor juega como cualquiera: sus partidas, su historial, su valoración, su experiencia y su nivel se muestran igual que los de todos, porque sus partidas son partidas."
+    },
+    "keeping": {
+      "h": "Conservación y eliminación",
+      "paraA": "Conservamos su cuenta y todo lo que contiene mientras exista la cuenta, y las partidas terminadas mientras exista el sitio, porque una partida pertenece a las dos personas que la jugaron.",
+      "paraB": "Para eliminar su cuenta, abra su propia página, elija Perfil y use Eliminar esta cuenta al final; o escriba a {contact} y el operador la elimina por usted. Se eliminan su perfil, sus mensajes, sus listas, sus puntos de experiencia y sus puzles resueltos. Una partida que todavía le espera se termina primero, para que nadie se quede esperando una jugada que nunca llega: se da por rendida, o se cancela si nadie ha movido todavía, y una oferta que usted hizo o le enviaron se retira o se rechaza. Todas las partidas que jugó permanecen en el historial, porque cada una pertenece también a la otra persona, sin su cuenta: usted elige si su nombre permanece en ellas o también se retira. La única partida que permanece tal como está, solo sin su cuenta, es la que no se puede terminar de esta manera porque quien la creó la configuró para que nadie pueda rendirse y la partida ya ha empezado.",
+      "paraC": "Lo que guardamos sobre usted figura en la misma página, en Sus datos, con palabras sencillas y en recuentos. No hay nada que guardemos que esta página no describa."
+    },
+    "changes": {
+      "h": "Cambios",
+      "paraA": "Cuando el sitio cambia lo que guarda o quién lo ve, esta página cambia en la misma versión y la fecha de arriba se actualiza. Una prueba lee esta página contrastándola con el código, de modo que las dos no puedan alejarse sin que nadie lo note.",
+      "paraB": "Si tiene preguntas, escriba a {contact}."
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "headstart": {
+    "stonesDescription": "Piedras colocadas en los puntos estrella antes de la primera jugada. El otro color mueve entonces primero, y el komi es de medio punto.",
+    "cornersDescription": "Fichas de este color en las esquinas antes de la primera jugada, que nada puede voltear nunca.",
+    "menDescription": "Peones retirados de la fila de fondo del otro bando antes de la primera jugada: ventaja de un peón, como la daban los clubes.",
+    "fromGo": "Go",
+    "fromOthello": "Othello",
+    "fromDraughts": "Damas",
+    "stones": "{quantity, plural, =1 {1 piedra de handicap} other {{count} piedras de handicap}}",
+    "corners": "{quantity, plural, =1 {1 esquina} other {{count} esquinas}}",
+    "men": "{quantity, plural, =1 {un peón quitado al otro bando} other {{count} peones quitados al otro bando}}",
+    "freeTurn": "{quantity, plural, =1 {1 turno libre} other {{count} turnos libres}}",
+    "described": "Ventaja inicial de {colour}: {parts}"
+  }
+}

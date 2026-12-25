@@ -1,0 +1,31 @@
+{
+  "reports": {
+    "open": "Signaler un problème",
+    "title": "Signaler un problème",
+    "intro": "Dites-nous ce qui n’a pas fonctionné et ce que vous faisiez. Avec votre message, nous conservons la page où vous étiez, la version, la date, votre nom sur ce site si vous avez ouvert une session, et une capture d’écran si vous en ajoutez une.",
+    "checking": "Un instant…",
+    "paused": "Les signalements sont suspendus un moment. Réessayez un peu plus tard.",
+    "sent": "Merci. Votre signalement nous est parvenu, avec la page où vous étiez.",
+    "question": "Que s’est-il passé?",
+    "placeholder": "Sur mon téléphone, mon coup s’est retrouvé à la mauvaise intersection après que j’ai appuyé sur Annuler.",
+    "removeShot": "Retirer la capture d’écran",
+    "addShot": "Ajouter une capture d’écran",
+    "pasteShot": "ou en coller une dans la zone",
+    "shotAlt": "La capture d’écran qui accompagnera le signalement",
+    "carriesPage": "Page",
+    "carriesVersion": "Version",
+    "carriesShot": "Capture d’écran",
+    "carriesDate": "Date",
+    "close": "Fermer",
+    "sending": "Envoi…",
+    "send": "Envoyer",
+    "rateLimited": "Vous avez envoyé plusieurs signalements en peu de temps. Réessayez dans {minutes} min. Votre texte est toujours là.",
+    "failed": "Impossible de l’envoyer pour l’instant. Votre texte est toujours là; réessayez dans un moment.",
+    "shotNotPicture": "Ce fichier n’est pas une image. Utilisez un PNG, un JPEG ou un WebP.",
+    "shotTooLarge": "Cette image est trop grande pour être envoyée. Essayez une plus petite partie de l’écran.",
+    "tooShort": "Dites-nous un peu plus sur ce qui n’a pas fonctionné.",
+    "tooLong": "Limitez le texte à {max} caractères.",
+    "shotUnsendable": "Cette image n’a pas pu être envoyée. Essayez-en une plus petite, ou envoyez le signalement sans elle.",
+    "noReporter": "Ce navigateur n’a pas pu être identifié; rechargez et réessayez."
+  }
+}

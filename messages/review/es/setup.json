@@ -1,0 +1,122 @@
+{
+  "setup.opening": {
+    "of": "cba19243805c",
+    "back": "Opening",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "setup.ratings": {
+    "of": "c26b580216f1",
+    "back": "Ratings",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "setup.rated": {
+    "of": "848aeaf3f0cb",
+    "back": "Rated",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "setup.ratedMeans": {
+    "of": "48eb5556ba6d",
+    "back": "The result moves both players' ratings.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "setup.friendly": {
+    "of": "c0a6c32228b7",
+    "back": "Friendly",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "setup.friendlyMeans": {
+    "of": "6fc6bd473258",
+    "back": "Played for its own sake. No rating moves.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "setup.opponent": {
+    "of": "b1a3afafd798",
+    "back": "Opponent",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "setup.anyoneMeans": {
+    "of": "24602faab22e",
+    "back": "Whoever comes along first takes the other seat.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "setup.askedFor": {
+    "of": "d81de4ca85de",
+    "back": "Requested",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "setup.hereNow": {
+    "of": "89787758e259",
+    "back": "Online now",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "setup.playersYouKnow": {
+    "of": "374471ba4ed8",
+    "back": "Players you know",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "setup.theComputer": {
+    "of": "f17c0acbd8e5",
+    "back": "Bots",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "setup.showAll": {
+    "of": "22bd8762558d",
+    "back": "Show all {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "setup.showFewer": {
+    "of": "677b6ee8c1b5",
+    "back": "Show fewer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "setup.alsoUnder": {
+    "of": "91755a76c19a",
+    "back": "also under {family}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

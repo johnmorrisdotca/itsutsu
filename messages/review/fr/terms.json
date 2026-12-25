@@ -1,0 +1,194 @@
+{
+  "terms.title": {
+    "of": "90d6657934c6",
+    "back": "Terms of play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.subtitle": {
+    "of": "73cb78c8c0fb",
+    "back": "What we ask of everybody here, and what the site does in return.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.lastChanged": {
+    "of": "656e718dd841",
+    "back": "Last changed {date}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.governing": {
+    "of": "f362047029ba",
+    "back": "This page is also offered in your language for reference. The English version is the one that governs, and where the two differ the English prevails.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.oneAccount.h": {
+    "of": "89ff68b5168a",
+    "back": "One account each",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.oneAccount.paraA": {
+    "of": "749d5b966c7a",
+    "back": "Keep one account per person. If a friend wants to play, send them their own invitation. If you share an account, your results get mixed and the rating no longer represents your play.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.oneAccount.paraB": {
+    "of": "7f681b2affab",
+    "back": "Two people on one screen is fine and is what a game on one screen is for. It is kept as a game at one screen, not on either person's leaderboard.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ownMoves.h": {
+    "of": "6d09f014683d",
+    "back": "Play your own moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ownMoves.paraA": {
+    "of": "39195226c66c",
+    "back": "The site provides its own computer opponents, identified as such and rated separately. Against a person, choose your own moves. Your opponent expects to play against you.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beKind.h": {
+    "of": "61aec9e3c6d4",
+    "back": "Respect your opponents",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beKind.paraA": {
+    "of": "0bb462ab9d7c",
+    "back": "Reactions, notes on a move and messages are for the game and the people in it. Say what you would say across a real board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beKind.paraB": {
+    "of": "cfbf144f29ec",
+    "back": "If someone is disrespectful, you can ignore them from their profile. That person will no longer be able to write to you or invite you to play. To reach the operator, use Report a problem at the bottom of the page. Your report includes that page’s address.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.shut.h": {
+    "of": "ad52c02c6bb6",
+    "back": "When an account is shut",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.shut.paraA": {
+    "of": "3ca2d6c7f042",
+    "back": "The operator can shut an account. It stops working on its next visit, and the invite it came in with stops working too. Its finished games and its rating stay, because the other players played those games as well.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.shut.paraB": {
+    "of": "3a3c46140396",
+    "back": "Where the account has an address, the operator writes to it to say why. To ask about it, write to {contact}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ending.h": {
+    "of": "5bf44f573121",
+    "back": "Ending an account",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ending.paraA": {
+    "of": "64c73ebf010e",
+    "back": "Either side can end an account at any time. You can remove yours from your own page, under Profile, with Remove this account; the operator can remove it when you ask, or shut it as above. The privacy page says what goes and what stays.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ending.paraB": {
+    "of": "0fc80fb5342b",
+    "back": "A finished game is kept for both players: neither of them can delete it, and removing an account leaves the game with the other player, with the account taken off it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.abandoned.h": {
+    "of": "969999e36baa",
+    "back": "A game somebody stops playing",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.abandoned.paraA": {
+    "of": "cfb643348610",
+    "back": "A game is settled by the rules it was set up with, which are shown beside the board. With a clock, the clock decides: running out of time costs what that game says it costs. With no clock, the game waits for its players; either of them can resign it, unless it was set up so that nobody may.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beta.h": {
+    "of": "216860472eb6",
+    "back": "Free, and still being built",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beta.paraA": {
+    "of": "fe54aaeb1d83",
+    "back": "{site} is free and in beta. It changes most weeks, it is sometimes down, and we promise no particular hours. When something is wrong, Report a problem is how we hear about it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.changes.h": {
+    "of": "a51404078a64",
+    "back": "Changes to the terms",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.changes.paraA": {
+    "of": "d73170f2e5fc",
+    "back": "These terms change with the site, in plain words like these, and the date at the top moves when they do.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

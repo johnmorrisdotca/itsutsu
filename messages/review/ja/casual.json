@@ -1,0 +1,132 @@
+{
+  "casual.levels.one": {
+    "of": "63737d115d10",
+    "back": "{count} level",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "{count}レベル"
+  },
+  "casual.levels.other": {
+    "of": "63737d115d10",
+    "back": "{count} levels",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "casual.stories.one": {
+    "of": "aeab4bfec68e",
+    "back": "{count} story",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "{count}話"
+  },
+  "casual.stories.other": {
+    "of": "aeab4bfec68e",
+    "back": "{count} stories",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "casual.offered": {
+    "of": "561e90ad4b95",
+    "back": "{levels}, to play alone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "casual.boardLine": {
+    "of": "51d04d07e1fb",
+    "back": "There are {levels}. {board}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "casual.line": {
+    "of": "266b7ffc8561",
+    "back": "{levels} to play alone. They are not rated, and are kept in this browser.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "casual.source": {
+    "of": "f496c74f8e78",
+    "back": "On {site} you play alone, it is not rated, and it earns no points",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "casual.levelOf": {
+    "of": "8d0fcf99072d",
+    "back": "{word} {level} of {total}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "casual.cardGoing": {
+    "of": "163c07255a36",
+    "back": "{word} {level} is {going}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "casual.familyLine": {
+    "of": "86b6dca214d7",
+    "back": "{count}. Each takes a minute or two a level, played alone. Nothing is rated or scored, and the levels you clear are kept in this browser.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "casual.house.alone": {
+    "of": "90979380933d",
+    "back": "Played alone, with a finger or the mouse, the same on a phone or a computer. Nothing is rated, and clearing a level earns no points and no experience.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "casual.house.kept": {
+    "of": "8b1ee6da12c4",
+    "back": "Your progress (the levels cleared in each game, and the level you were on) is saved only in the browser you play in. If you clear the site's data it starts again, and it does not carry over to other devices.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "casual.house.physics": {
+    "of": "e6e345304eb2",
+    "back": "The physics is the Karakuri package's own and runs in your browser with each step fixed at a sixtieth of a second. Nothing in it is random, so a level plays the same way every time and on every device.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "casual.house.solved": {
+    "of": "9f8b3db406ed",
+    "back": "Every level can be cleared. Before one was kept, it was checked by a search or by playing it through.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "casual.house.restart": {
+    "of": "072c7d173fc8",
+    "back": "\"Restart\" starts the level again. \"Give up\" ends it uncleared. \"New game\" goes back to the choice of level and leaves the level you were on as it is.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

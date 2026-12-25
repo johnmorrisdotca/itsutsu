@@ -1,0 +1,146 @@
+{
+  "messages.title": {
+    "of": "1fd65f7e85bb",
+    "back": "Messages",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "messages.with": {
+    "of": "33c98e92a141",
+    "back": "Between you and {who}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "messages.placeholder": {
+    "of": "b4a3b14d5635",
+    "back": "Write a message…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "messages.send": {
+    "of": "079bef4e232f",
+    "back": "Send",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "messages.failed": {
+    "of": "cfbf4be4baea",
+    "back": "That did not send. Try again in a moment.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "messages.empty": {
+    "of": "07f40718b9b0",
+    "back": "Nothing written yet. Say hello — the message lands in their inbox.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "messages.ignored": {
+    "of": "136d90dc75f4",
+    "back": "You have ignored them, so nothing they write is shown here, and you cannot write to them until you take it off.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "messages.you": {
+    "of": "752dd02be4df",
+    "back": "You",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "messages.childClosed": {
+    "of": "65042ab24fa3",
+    "back": "Only people on this member’s friends list can write to them, as they are under 13. Once they add you, you can send messages here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "messages.nobody": {
+    "of": "28f3ea524fcc",
+    "back": "There is nobody here by that name to write to.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "messages.refuseNoSuchMember": {
+    "of": "a83d79edf2f1",
+    "back": "There is nobody by that name to write to.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "messages.refuseNotAPerson": {
+    "of": "9a7269ab62c6",
+    "back": "Messages go only to people — a bot does not read.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "messages.refuseToYourself": {
+    "of": "545382e9c35f",
+    "back": "You cannot message yourself.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "messages.refuseNotTaking": {
+    "of": "3f6f136c928a",
+    "back": "They are not taking messages from you.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "messages.refuseYouIgnore": {
+    "of": "55c65dc8e5c1",
+    "back": "You have ignored them. Take that off to write to them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "messages.refuseChild": {
+    "of": "2b2738cefea1",
+    "back": "This player is under 13, so only the people on their own buddy list can write to them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "messages.refuseEmpty": {
+    "of": "f639670d9452",
+    "back": "Say something first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "messages.refuseTooLong": {
+    "of": "fd481fb15344",
+    "back": "That is too long for a message.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

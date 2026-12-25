@@ -1,0 +1,31 @@
+{
+  "reports": {
+    "open": "报告问题",
+    "title": "报告问题",
+    "intro": "告诉我们出了什么问题，以及你当时在做什么。我们会随报告保存你所在的页面、版本、日期、你在本站的名字（如果已登录），以及你添加的截图。",
+    "checking": "请稍候……",
+    "paused": "报告功能暂时暂停。请稍后再试。",
+    "sent": "谢谢。我们已经收到，并附有你所在的页面。",
+    "question": "发生了什么？",
+    "placeholder": "我在手机上按了“悔棋”之后，下的那一步落在了错误的点上。",
+    "removeShot": "移除截图",
+    "addShot": "添加截图",
+    "pasteShot": "或者把截图粘贴到输入框中",
+    "shotAlt": "将随报告一起发送的截图",
+    "carriesPage": "页面",
+    "carriesVersion": "版本",
+    "carriesShot": "截图",
+    "carriesDate": "日期",
+    "close": "关闭",
+    "sending": "正在发送……",
+    "send": "发送",
+    "rateLimited": "一次提交的报告太多了。请{minutes}分钟后再试；你写的内容还在。",
+    "failed": "暂时无法发送。你写的内容还在；请稍后再试。",
+    "shotNotPicture": "这不是图片。截图应为PNG、JPEG或WebP格式。",
+    "shotTooLarge": "这张图片太大，无法发送。请试试屏幕的较小部分。",
+    "tooShort": "请再多说一点出了什么问题。",
+    "tooLong": "请控制在{max}个字符以内。",
+    "shotUnsendable": "这张图片无法发送。请换一张较小的，或者不带图片发送报告。",
+    "noReporter": "无法识别这个浏览器；请刷新后重试。"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "home": {
+    "hero": "Juegos de mesa, puzles y cartas, para jugar a su propio ritmo.",
+    "catalogue": "{count}, desde el cinco en línea hasta Reversi, Go, Solitario y Mahjong, puzles para una persona y juegos de grupo alrededor de un solo teléfono. Juegue en la misma mesa o desde cualquier parte del mundo, aprenda las formas que ganan y conserve cada partida que termine.",
+    "numbers": "{site} está en versión inicial, solo por invitación: hasta ahora {players}, {games} entre personas y {here}.",
+    "hereNow": "{count} aquí ahora",
+    "numbersAsk": "Pida una invitación o ayude a probarlo",
+    "askInvite": "Pedir una invitación",
+    "learnGames": "Aprender los juegos",
+    "fiveTitle": "Cinco en línea",
+    "fiveBody": "Gomoku, Renju, Connect6 y la familia de juegos que nació de una línea de piedras, junto a Reversi, damas y Go: {count} juegos de mesa, cada uno con sus reglas a un clic de distancia.",
+    "phonesTitle": "Dos teléfonos, un tablero",
+    "phonesBody": "Empiece una partida, entregue el otro lugar como un código QR y jueguen por turnos desde donde estén. Sin cuenta, sin aplicación.",
+    "keptTitle": "Cada partida, conservada",
+    "keptBody": "Una partida terminada se archiva con sus piedras en orden y se conserva para siempre: aquí ningún historial de jugadas desaparece pasados unos años. Reprodúzcala, envíe a una amistad la jugada exacta a la que se refiere y vea cómo se mueve la valoración de un jugador.",
+    "forkTitle": "Bifurque cualquier posición",
+    "forkBody": "Una partida reñida merece una segunda oportunidad. Desde cualquier jugada de cualquier partida, empiece otra partida exactamente en esa posición, contra el mismo rival, y juegue las dos.",
+    "opponentsTitle": "Siempre hay alguien con quien jugar",
+    "opponentsBody": "Cinco bots por niveles, del más suave al más fuerte, juegan a todos los juegos de aquí, y dos especialistas juegan solo a Reversi o solo al cinco en línea. Las partidas contra ellos tienen valoración, y sus historiales se conservan como los de cualquiera.",
+    "ladderTitle": "Una clasificación para cada juego",
+    "ladderBody": "Cada juego tiene su propia valoración y su propia clasificación, y las partidas contra los bots se puntúan aparte, de modo que ganar a un bot nunca cambia el lugar que ocupa entre las personas.",
+    "paceTitle": "Su ritmo",
+    "paceBody": "Juegue sin reloj y mueva cuando pueda, una jugada al día si le conviene, o ponga un reloj de blitz, rápido o clásico. Mantenga una docena de partidas a la vez, como hacían los antiguos sitios por turnos; las que le esperan a usted van primero.",
+    "learnTitle": "Aprenda las formas",
+    "learn": "{quantity, plural, =1 {Una guía de estrategia sobre las amenazas, las aperturas y los finales que deciden estos juegos, con los juegos a los que se aplica cada una.} other {{count} guías de estrategia sobre las amenazas, las aperturas y los finales que deciden estos juegos, con los juegos a los que se aplica cada una.}}",
+    "families": {
+      "title": "{count} familias de juegos",
+      "lead": "El cinco en línea es donde empezó todo; las otras familias son los juegos que crecieron a su lado, desde Reversi y las damas hasta Go y Hex. Abra una para ver sus juegos, sus reglas y una imagen de cada tablero."
+    },
+    "storyTitle": "De dónde viene esto",
+    "story": {
+      "one": "Durante años, el fundador de este sitio y sus padres jugaron entre dos hogares en los grandes sitios por turnos de los primeros tiempos de la web, ItsYourTurn y GoldToken (Othello con su padre, y cinco en línea, Pente y Othello con su madre), a veces horas al día, con decenas de partidas abiertas a la vez, y con suscripciones de pago para levantar el límite diario de jugadas, porque veinte nunca iban a durar hasta el almuerzo. Esos sitios entendían que una partida entre personas que se quieren no necesita ser rápida; necesita conservarse. {site} es una continuación de eso, y un homenaje.",
+      "two": "La familia es medio japonesa, y los juegos llegaron con la herencia. El cinco en línea se juega en tableros de Go en Japón desde el periodo Heian, hace mil años, y el nombre de este sitio es simplemente el número en japonés: {kanji}, cinco piedras.",
+      "read": "Leer la historia completa →"
+    },
+    "door": "{site} {kanji} es por invitación. Si tiene un código, {enter}. Si no, {ask}.",
+    "doorEnter": "entre",
+    "doorAsk": "pida uno",
+    "beta": {
+      "title": "En beta, gratuito y en busca de probadores",
+      "lead": "{site} es una beta: los juegos son reales y cada partida terminada se conserva, pero las páginas siguen cambiando de una semana a otra y algunas cosas fallarán. Es gratuito, sin nada que pagar ni nada que comprar, y es por invitación mientras sea pequeño.",
+      "nobody": "Todas las personas que ayudan a probarlo reciben un agradecimiento con su nombre, el nombre con el que juegan, en {link}. Estamos agradecidos a cada una de ellas.",
+      "some": "{quantity, plural, =1 {Una persona ya está ayudando a probar {site}, y a cada una se le agradece con su nombre, el nombre con el que juega, en {link}. Estamos agradecidos a cada una de ellas.} other {{count} personas ya están ayudando a probar {site}, y a cada una se le agradece con su nombre, el nombre con el que juega, en {link}. Estamos agradecidos a cada una de ellas.}}",
+      "thanksLink": "nuestra página de agradecimientos"
+    },
+    "ask": {
+      "lead": "Necesitamos probadores de la beta, y un probador no necesita ninguna habilidad en ninguno de estos juegos. Lo que más ayuda:",
+      "play": "Juegue unas cuantas partidas, contra una persona o contra uno de los bots, tanto en un teléfono como en un PC.",
+      "report": "Díganos dónde una regla parecía equivocada, una página resultaba confusa o una jugada no fue adonde usted la puso.",
+      "say": "Díganos a qué juegos le gustaría que se añadieran aquí a continuación, y a cuáles jugó en los sitios antiguos.",
+      "member": "Usted ya está dentro, lo que le convierte en probador. Escriba a {mail} con cualquier cosa que encuentre, y entregue el otro lugar de una partida a una amistad: dos personas ante un mismo tablero es la mejor prueba que existe.",
+      "stranger": "Para unirse, pida una invitación y diga una línea sobre usted. Si le gustaría probar, dígalo en la misma nota. Los jugadores de {sites} son especialmente bienvenidos. También puede escribir a {mail}."
+    },
+    "start": {
+      "newTitle": "¿Es la primera vez que juega?",
+      "returningTitle": "Ya los ha jugado",
+      "browse": "Explorar los juegos",
+      "browseLine": "{label}: cada juego con sus reglas, una imagen de su tablero y de dónde viene.",
+      "guide": "Leer una guía",
+      "guideLine": "{label}: las formas que ganan y los errores que todo el mundo comete una vez.",
+      "story": "Leer la historia",
+      "storyLine": "{label}: por qué existe el sitio y cómo funciona.",
+      "begin": "Empezar una partida",
+      "beginLine": "{label}: elija el juego, el tablero y el rival, ya sea una persona o un bot.",
+      "roots": "De dónde vienen los juegos",
+      "rootsLine": "{label}: mil años de cinco en línea, Othello y las aperturas famosas.",
+      "bots": "Conocer a los bots",
+      "botsLine": "{label}: cinco bots por niveles y dos especialistas, y cómo se midieron.",
+      "beginLineInvite": "{label}: elija el juego, el tablero y el rival, ya sea una persona o un bot, cuando tenga una invitación.",
+      "older": "¿Jugó durante años en {first} o {second}? Escriba a {mail} con el sitio y el nombre con el que jugaba, y su historial se podrá copiar, partida a partida, junto a lo que juegue aquí."
+    }
+  }
+}

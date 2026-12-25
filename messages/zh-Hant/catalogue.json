@@ -1,0 +1,31 @@
+{
+  "catalogue": {
+    "played": "{quantity, plural, other {已進行 {count} 局}}",
+    "nobodyYet": "還沒有人玩過",
+    "beFirst": "搶先來玩 →",
+    "beFirstStranger": "閱讀免費，註冊後就能搶先來玩 →",
+    "topPlayer": "最強玩家",
+    "poolPeople": "真人之中",
+    "poolComputer": "對電腦對手",
+    "topMeansPeople": "這個遊戲真人排行榜的榜首：會員之間的積分賽，積分最高者排前面。戰績為這個排行榜上的勝–負–和。",
+    "topMeansComputer": "目前真人還沒有任何排名，所以這裡是對電腦對手排行榜的榜首。這是獨立的排行榜，不會併入真人的排行榜。戰績為這個排行榜上的勝–負–和。",
+    "noStanding": "還沒有積分賽",
+    "joinToSeeWho": "註冊後查看是誰 →",
+    "play": "開始玩 →",
+    "standings": "排行榜 →",
+    "wonTitle": "這位玩家在此排行榜的積分賽勝場",
+    "lostTitle": "這位玩家在此排行榜的積分賽敗場",
+    "drawnTitle": "這位玩家在此排行榜的積分賽和局數",
+    "lastToday": "上次對局是今天",
+    "lastYesterday": "上次對局是昨天",
+    "lastDays": "上次對局在 {count} 天前",
+    "lastMonths": "上次對局在 {count} 個月前",
+    "lastYears": "上次對局在 {count} 年前",
+    "familyPlayed": "{quantity, plural, other {整個類別已進行 {count} 局}}",
+    "familyTried": "已試玩 {played}／{total}",
+    "crownsHeld": "最多王冠",
+    "crownCount": "{count}／{total}",
+    "crownMeans": "王冠代表某個遊戲排行榜的榜首，以該遊戲顯示的為準。這位玩家在這個類別中拿下榜首的遊戲比任何人都多。",
+    "crownsShared": "{count} 位玩家並列最多王冠"
+  }
+}

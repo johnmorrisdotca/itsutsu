@@ -1,0 +1,218 @@
+{
+  "mosaic.heading": {
+    "of": "460d97960e76",
+    "back": "Game wallpaper",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.openLabel": {
+    "of": "605c5f1d98a9",
+    "back": "Every position",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.blurb": {
+    "of": "c2d853b63789",
+    "back": "Make a wallpaper showing every position of the game in order in a single image. The image is made in your browser and is not sent anywhere.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.make": {
+    "of": "1b6e7a863e5f",
+    "back": "Make the picture",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.making": {
+    "of": "0f08cfdc0a95",
+    "back": "Drawing…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.download": {
+    "of": "0a4ca9bc91ee",
+    "back": "Download",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.fullScreen": {
+    "of": "9ec9bbbf1c66",
+    "back": "View full screen",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.again": {
+    "of": "a5b46089e584",
+    "back": "Make it again",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.pickLegend": {
+    "of": "8f12cf3b37e6",
+    "back": "More positions than the picture holds. Show ({count} positions, {tiles} tiles):",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.pickOpening": {
+    "of": "9b35f4119f7d",
+    "back": "the opening, counted from the first move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.pickSpread": {
+    "of": "d860158c0889",
+    "back": "the whole game, skipping evenly",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.pickEnding": {
+    "of": "4d14d9411858",
+    "back": "the ending, counted back from the last move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.failed": {
+    "of": "f9505b827937",
+    "back": "The picture could not be drawn in this browser.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.shapeLabel": {
+    "of": "f1cd655a5837",
+    "back": "Shape",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.landscape": {
+    "of": "79b03b4207ca",
+    "back": "Landscape",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.landscapeNote": {
+    "of": "074bb7502871",
+    "back": "1920×1080, a desktop or TV",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.portrait": {
+    "of": "abaa893444db",
+    "back": "Portrait",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.portraitNote": {
+    "of": "78e31a0cf013",
+    "back": "1170×2532, an iPhone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.shownOf": {
+    "of": "c6eb5549411a",
+    "back": "{shown} of {total} positions",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.vs": {
+    "of": "5bf62ef993c5",
+    "back": "{black} vs {white}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.altGame": {
+    "of": "c0908329cb24",
+    "back": "Every position of this game, {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.altSoFar": {
+    "of": "4bf13cd9ed8c",
+    "back": "Every position of this game so far, {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.close": {
+    "of": "1e8c10206f5b",
+    "back": "Close",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.inPlay": {
+    "of": "6bb891dbf9cc",
+    "back": "In play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.wallpaperDrawing": {
+    "of": "c1cf0816a2f8",
+    "back": "Drawing the board…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.wallpaperFailed": {
+    "of": "ef2a75a0e4ca",
+    "back": "The board could not be drawn in this browser.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "mosaic.wallpaperAlt": {
+    "of": "5343f6616542",
+    "back": "The finished board of {name}, as a wallpaper",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

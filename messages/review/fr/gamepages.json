@@ -1,0 +1,1082 @@
+{
+  "gamepages.games": {
+    "of": "54d3ffbd180f",
+    "back": "Games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.game": {
+    "of": "01f23a67656c",
+    "back": "Game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.newGame": {
+    "of": "c1f44907f339",
+    "back": "New game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.newGameOf": {
+    "of": "7be736a116b1",
+    "back": "New game of {game}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.startGame": {
+    "of": "7b166e65c2a7",
+    "back": "Start: {game}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.playGame": {
+    "of": "217083feac59",
+    "back": "Play: {game}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.begin": {
+    "of": "38b910afbd13",
+    "back": "Begin",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.howToPlay": {
+    "of": "3e9ad2ff6ad5",
+    "back": "How to play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.liveGame": {
+    "of": "ba00f2e62403",
+    "back": "Live game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.gameReview": {
+    "of": "75e38e2925aa",
+    "back": "Review the game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.gameHistory": {
+    "of": "ae6d32e34eee",
+    "back": "Game history",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.backToHistory": {
+    "of": "3047fd838f07",
+    "back": "Return to the history",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.started": {
+    "of": "3f74c8d5f4bd",
+    "back": "Started {when}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.finishedAt": {
+    "of": "81683af2894f",
+    "back": "finished {when}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.friendlyUnrated": {
+    "of": "8bbc9f63867c",
+    "back": "Friendly · unrated",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.playAgainAs": {
+    "of": "b06a63a77fb0",
+    "back": "Play again as {colour}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.fork": {
+    "of": "02cca811370f",
+    "back": "Start again from here",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.forkNote": {
+    "of": "ed2a05f8c629",
+    "back": "Start a second game from this exact position, against the same opponent. Both games go on. You set the clock and whether the game will be rated before it starts; the board and the rules follow the position.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.forkButton": {
+    "of": "5e55faad1418",
+    "back": "Play from move {move}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.watching": {
+    "of": "1ba7407a5c4a",
+    "back": "You are watching this game. Open your own seat link to play.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.seatWaiting": {
+    "of": "428111161f01",
+    "back": "Your seat is still waiting.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.seatLimit": {
+    "of": "9fd2a7dfd2ab",
+    "back": "You already have as many games on the go as this site allows at once, so it was not claimed for you.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.seatHeldLine": {
+    "of": "ca7d92fa90b3",
+    "back": "You hold a seat in {held}, and the limit here is {limit} at once, so the seat was not claimed for you.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.heldLink.one": {
+    "of": "746e381b101f",
+    "back": "{count} game still being played",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.heldLink.other": {
+    "of": "27ecc8930e74",
+    "back": "{count} games still being played",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.heldTitle": {
+    "of": "76b1e20bbc4d",
+    "back": "The games still being played with you in a seat — the ones the limit counts.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.seatFinish": {
+    "of": "47899c1de271",
+    "back": "Finish or resign a game in {link}, then open the same link again. It is still valid.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.yourGames": {
+    "of": "ce3afdcd6451",
+    "back": "Your games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.offerDeclined": {
+    "of": "0e7176565873",
+    "back": "This offer was declined",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.offerWithdrawn": {
+    "of": "5ba3b8837f20",
+    "back": "This offer was withdrawn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.offerBodyDeclined": {
+    "of": "0ea606955e00",
+    "back": "A game of {game} on {board} was offered here and the other player chose not to play it. It was never started, so there is no result: nobody won, nobody lost, and no rating moved for either of them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.offerBodyWithdrawn": {
+    "of": "048030c620a5",
+    "back": "A game of {game} on {board} was offered here and the offer was taken back before it was answered. It was never started, so there is no result: nobody won, nobody lost, and no rating moved for either of them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.offerNote": {
+    "of": "bef0166fc2fd",
+    "back": "Offers cost nothing to refuse, which is the point of them — ask again whenever you like.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.pictureAlt": {
+    "of": "7c922973c89e",
+    "back": "A game of {game} in progress",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.practiceBoard": {
+    "of": "365b865f6ec4",
+    "back": "Practice board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.fromCountry": {
+    "of": "1720ede08d39",
+    "back": "Origin: {country}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.alsoKnownAs": {
+    "of": "17a412180900",
+    "back": "Also known as {names}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.objective": {
+    "of": "8005869283b9",
+    "back": "Objective",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.fullRules": {
+    "of": "c68410435eae",
+    "back": "Full rules of {game}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.moreOnThis": {
+    "of": "63565364d184",
+    "back": "More on this game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.rules": {
+    "of": "3a0814f304ea",
+    "back": "Rules",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.leaderboard": {
+    "of": "7d7338b35778",
+    "back": "Leaderboard",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.family": {
+    "of": "f14b5d69f2f3",
+    "back": "Family",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.background": {
+    "of": "2bf0a6d69405",
+    "back": "Background",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.yourGamesOf": {
+    "of": "ce3afdcd6451",
+    "back": "Your games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.wikipedia": {
+    "of": "83d61d865208",
+    "back": "Read about {game} on Wikipedia ↗",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.gamesLead": {
+    "of": "88908f99b58d",
+    "back": "Almost every game here is five in a row with one idea changed. Every name leads to that game — its rules, its record, its standings and a board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.publicRead": {
+    "of": "eb41652d9b65",
+    "back": "Anyone may read about the games here: the rules, what they are, where they come from and the family they belong to. Playing one needs an invite.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.askInvite": {
+    "of": "3fbe2fb341c2",
+    "back": "Request an invitation",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.haveInvite": {
+    "of": "47194038339a",
+    "back": "I have an invite →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.publicLead": {
+    "of": "b518bf6d9f3d",
+    "back": "Almost every game here is five in a row with one idea changed. Every name below leads to that game, and the three ways of looking at the list are the same games arranged differently.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.inThisFamily": {
+    "of": "627fc51e0bb0",
+    "back": "{count} in this family, including {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.fromOtherFamilies": {
+    "of": "c07ccd0be775",
+    "back": "And {count} from other families, listed here too.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.everyFamily": {
+    "of": "7dde6c0e980f",
+    "back": "Every family, and every game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.diceNote": {
+    "of": "c0e284a5f1c9",
+    "back": "{count}, played alone or by a table of people round one device, with a computer in any seat. Nothing is at stake: what a game counts stays in that game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.partyNote": {
+    "of": "846de988b392",
+    "back": "{count}, each played by passing one phone or tablet round the table. A game from another family says where it lives.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.tableCardsNote": {
+    "of": "478091f548a4",
+    "back": "{count}, played by passing one phone or tablet round the table, or on several devices at Hitotsu, with a computer in any seat.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.tablesNote": {
+    "of": "abcb310caa32",
+    "back": "{count}, played round one device, on two devices or against the computer at four strengths.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.noBackground": {
+    "of": "d93051ed5709",
+    "back": "There is no background art for {game} yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.backgroundWhere": {
+    "of": "9f688326d9c8",
+    "back": "This is where it will go when there is. The page exists ahead of the pictures on purpose: the address is part of how a game is laid out here, so it is kept whether or not anything has been drawn — and saying plainly that nothing has been is better than filling the space with something that was made for another purpose.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.rulesOf": {
+    "of": "69dd4a01dce2",
+    "back": "The rules of {game}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.yoursCrumb": {
+    "of": "ce3afdcd6451",
+    "back": "Your games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.yourGamesTitle": {
+    "of": "2bc3adb31191",
+    "back": "Your games of {game}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.meUnknown": {
+    "of": "3fa9ab2d135e",
+    "back": "Sign in to find your games.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.meNoPlayer": {
+    "of": "9642ab33d8c4",
+    "back": "You do not yet have a game to display. Finish one and it will appear here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.everyGameHere": {
+    "of": "2f964c550f73",
+    "back": "Every game of {game} played here",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.titleYourGame": {
+    "of": "2db2ae39edda",
+    "back": "Your game: {game}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.titleSolve": {
+    "of": "145b685323ab",
+    "back": "A solve",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.titleSolveOf": {
+    "of": "20952c6ae004",
+    "back": "A solve of {game}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.titleYourPuzzle": {
+    "of": "0cce780ca30c",
+    "back": "Your puzzle",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.titleYourPuzzleOf": {
+    "of": "9255b4281a63",
+    "back": "Your puzzle: {game}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.titleAllSolves": {
+    "of": "575c32e8139e",
+    "back": "All solves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.titleDailyWords": {
+    "of": "ca02bca0523a",
+    "back": "Daily words",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.titleOnlineTable": {
+    "of": "15454f707886",
+    "back": "Online table",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.titleFromHistory": {
+    "of": "1888336fa59f",
+    "back": "From your history",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.linkRules": {
+    "of": "ab385d1b517c",
+    "back": "rules",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.linkHistory": {
+    "of": "1ebfac22540f",
+    "back": "history",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.linkGame": {
+    "of": "ce198b5f79a5",
+    "back": "the game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.eloNote": {
+    "of": "3bf54b8b426c",
+    "back": "Elo ratings are specific to each game. They start at 1,600 and change here only after {game} games between two named members. The rating is hidden for the first few games, then provisional until it becomes established after twenty games.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.ask": {
+    "of": "913c40fc8c4e",
+    "back": "Ask",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.noRatedGames": {
+    "of": "3f206e0609a5",
+    "back": "No rated games of {game} between members yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.beFirst": {
+    "of": "27cd5243d4db",
+    "back": "Be the first to play the game {game} →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.againstBots": {
+    "of": "7567c6811e75",
+    "back": "Against the computer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.botLadderNote": {
+    "of": "c87b640aca9a",
+    "back": "A separate leaderboard, on this game alone, for the games where one seat was a program. These ratings are not the ones above and the two are never added together. A grade is a name for how a program plays, not a promise about how it does: look at the ratings and the games behind them, which is what this leaderboard is for.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.noBotGames": {
+    "of": "376fb8d1e3f4",
+    "back": "Nobody has finished a rated game of {game} against a program yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.playOne": {
+    "of": "f225725379e9",
+    "back": "Play →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.familyLoading": {
+    "of": "af4ec5a70b19",
+    "back": "Loading the games…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.familyFailed": {
+    "of": "8939a7fba971",
+    "back": "The games in this family could not be loaded. Close it and open it again, or choose Cards or List above.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.puzzleLine.chip": {
+    "of": "f9bb3c2b4ebd",
+    "back": "A puzzle for one person, solved in your browser.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.puzzleLine.join": {
+    "of": "7ae3fc2f7173",
+    "back": "Join to play one →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.alsoIn": {
+    "of": "8823f737b2f0",
+    "back": "Also in {family}:",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.whereThisIs": {
+    "of": "3724ca495405",
+    "back": "Where this is",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.familyAlone": {
+    "of": "aa841d74a1a2",
+    "back": "The only one in its family so far.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.alsoShownUnder": {
+    "of": "04a6f5b775a3",
+    "back": "Also shown under {shelves}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.titleAlsoInFamily": {
+    "of": "2b6abfa59639",
+    "back": "Also in this family",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.titleAlsoOnShelf": {
+    "of": "09681e7f40c4",
+    "back": "Other family where this game is listed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.theOneYouCameFrom": {
+    "of": "1e08b86651d4",
+    "back": "— the one you came from",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.alsoUnder": {
+    "of": "43400fb7f225",
+    "back": "also under {family}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.letterGroup": {
+    "of": "1ba6bc4a1b83",
+    "back": "Games by first letter",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.all": {
+    "of": "2ff599814388",
+    "back": "All",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.kindGroup": {
+    "of": "1c0731e8e8b6",
+    "back": "Games by win condition",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.any": {
+    "of": "3ce7a48962e9",
+    "back": "Any",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.noMatch": {
+    "of": "d74a756b96d3",
+    "back": "No game matches.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.catalogueTabs": {
+    "of": "f3852b458cbd",
+    "back": "How to show the games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.notHere": {
+    "of": "2424a9a1fd1c",
+    "back": "Not a game played here — this is from a record kept from elsewhere.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.countElsewhere": {
+    "of": "0664e87ea51e",
+    "back": "Counted on another site — no game here to open.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.playedHereEmpty": {
+    "of": "173c73c023ad",
+    "back": "No games of {game} have been played here yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.lookingForGame": {
+    "of": "cea2fb2a20ba",
+    "back": "Looking for a game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.playButton": {
+    "of": "f225725379e9",
+    "back": "Play →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.openSourceCredit": {
+    "of": "841ba19805a4",
+    "back": "Runs on {package}, open source.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.ladderRead": {
+    "of": "92e7c019c2c6",
+    "back": "Anyone may read about the game {game}. Who is winning at it is the playing half of this site, and that needs an invite.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.champion": {
+    "of": "f25af569c73e",
+    "back": "Champion:",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.ladderEmpty": {
+    "of": "58f63aa937ef",
+    "back": "Nobody holds a standing at {game} yet. A standing comes from a rated game between two members.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.yourRecordAt": {
+    "of": "58e7570b5262",
+    "back": "Your record at {game}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.fullLeaderboard": {
+    "of": "49a6acbcd4ed",
+    "back": "Full leaderboard →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.rulesObjective": {
+    "of": "8005869283b9",
+    "back": "Objective",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.rulesBoard": {
+    "of": "fa5172d8e857",
+    "back": "Board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.rulesPlay": {
+    "of": "3e9ad2ff6ad5",
+    "back": "How to play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.rulesHouse": {
+    "of": "273da4fcc05d",
+    "back": "House rules",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.rulesClose": {
+    "of": "711e5f2e198d",
+    "back": "Close",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.rulesOpen": {
+    "of": "3a0814f304ea",
+    "back": "Rules",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.playFooter": {
+    "of": "987963d8a7f1",
+    "back": "{game} — {tagline} {rules}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.facetPlay": {
+    "of": "afb63b89736a",
+    "back": "play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.facetLeaderboard": {
+    "of": "66ca828b9575",
+    "back": "leaderboard",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.facetFamily": {
+    "of": "abd6a5db86b7",
+    "back": "family",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.show": {
+    "of": "081adca5e87e",
+    "back": "show",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.hide": {
+    "of": "6ea31005b79d",
+    "back": "hide",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.listIntro": {
+    "of": "624f1d900e75",
+    "back": "{games} games in {families} families. Each game has its own page with its rules, record, leaderboard and board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.realTitle": {
+    "of": "6942d2801070",
+    "back": "From real games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.realLead": {
+    "of": "8f090adee688",
+    "back": "How the last {count} games played out here ended — each one leads to its game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.realEmpty": {
+    "of": "3381064bfe7a",
+    "back": "Nobody has finished a game of this here yet, so there is nothing to draw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.realFirst": {
+    "of": "a30837a6057d",
+    "back": "Be the first to play →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.realShut": {
+    "of": "937c92198dd8",
+    "back": "The boards of games members have played here are for members.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.realJoin": {
+    "of": "39f64e4d75c1",
+    "back": "No invite? Ask for one →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamepages.realOpen": {
+    "of": "33f7f7f32cd6",
+    "back": "Open this game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

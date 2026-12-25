@@ -1,0 +1,30 @@
+{
+  "inbox": {
+    "title": "收件箱",
+    "lead": "你不在时，对局里发生的事，保留三十天。",
+    "empty": "暂时没有内容。你的对局结束、有人邀你对局或比赛、有人回应你的邀请、有人坐上你发布的座位、走棋时附上了留言，或者有人给你写信，这里都会显示。",
+    "unread": "收件箱有{count}条新消息",
+    "open": "查看对局",
+    "answer": "去回应",
+    "reply": "回复",
+    "somebody": "有人",
+    "aGame": "一局游戏",
+    "gameWon": "你与{who}的{game}对局已结束——你赢了。",
+    "gameLost": "你与{who}的{game}对局已结束——你输了。",
+    "gameDrawn": "你与{who}的{game}对局已结束——和棋。",
+    "offerAsked": "{who}邀你玩一局{game}。",
+    "offerMatch": "{who}邀你玩一局{game}——共{count}局的比赛。",
+    "offerDetail": "{who}邀你玩一局{game}——{detail}。",
+    "declined": "{who}拒绝了你的{game}对局。",
+    "withdrawn": "{who}撤回了{game}对局邀请。",
+    "seatTaken": "{who}坐上了你在{game}发布的座位。你的对局已经开始。",
+    "tableInvite": "{who}邀你加入多设备牌桌，玩{game}。",
+    "raceOffer": "{who}邀你进行{game}竞速。",
+    "tableWon": "你的{game}牌桌已结束——你赢了。",
+    "tableShared": "你的{game}牌桌已结束——你和别人共同获胜。",
+    "tableLost": "你的{game}牌桌已结束——别人赢了。",
+    "tableEnded": "你的{game}牌桌已被结束，没有人获胜。",
+    "message": "{who}给你发了一条消息：“{text}”",
+    "note": "{who}在你们的{game}对局中给你留言：“{text}”"
+  }
+}

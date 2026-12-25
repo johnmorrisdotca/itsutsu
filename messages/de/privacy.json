@@ -1,0 +1,85 @@
+{
+  "privacy": {
+    "title": "Datenschutz",
+    "subtitle": "Was {site} über Sie speichert, wer es sehen kann und wie Sie es entfernen lassen.",
+    "lastChanged": "Zuletzt geändert: {date}",
+    "governing": "Diese Seite wird zur Orientierung auch in Ihrer Sprache angeboten. Maßgeblich ist die englische Fassung; wo beide voneinander abweichen, gilt die englische.",
+    "wordsAccount": "Ohne verknüpftes Google-Konto gilt ein Konto mit vier Wörtern {days} Tage lang in einem einzigen Browser. Danach können Sie sich mit diesem Konto nicht mehr anmelden. Die gespielten Partien bleiben auf der Website.",
+    "short": {
+      "h": "Die Kurzfassung",
+      "paraA": "{site} speichert, was es braucht, um eine Spieleseite zu betreiben: wer Sie sind, wenn Sie sich anmelden, die Partien, die Sie spielen, und wie sie verliefen, was Sie anderen Spielenden über sich mitteilen möchten, und die Nachrichten, die Sie ihnen senden. Es verkauft nichts davon, zeigt Ihnen keine Werbung und verfolgt Sie nicht über andere Seiten hinweg.",
+      "paraB": "Lesen ist offen, und zum Spielen braucht es eine Einladung. Eine fremde Person kann die Spiele und ihre Regeln, die Seiten „Über uns“ und „Lernen“, die Dankesseite und diese Seite lesen und sieht nichts über irgendein Mitglied. Ihr Name, Ihre Bilanz und Ihr Stand werden nur Personen gezeigt, die angemeldet sind."
+    },
+    "what": {
+      "h": "Was wir speichern",
+      "paraA": "Sie können sich auf zwei Arten anmelden. Wir speichern jeweils die dafür erforderlichen Angaben:",
+      "pointA": "Wie Sie sich anmelden. Mit Google erhalten wir Ihre E-Mail-Adresse, Ihren Namen und Ihr Bild; die Adresse speichern wir, um Sie beim nächsten Mal wiederzuerkennen, und Namen und Bild als Anfang eines Profils, das Sie ändern können. Mit vier Wörtern stattdessen speichern wir die Wörter nur als Hash, so wie ein Passwort gespeichert wird: Sie lassen sich nicht zurücklesen, und niemand bei der Seite kann Ihnen sagen, wie sie lauteten. {wordsAccount}",
+      "pointB": "Wie Sie hereingekommen sind: der verwendete Einladungscode, wann Sie beigetreten sind und wann Sie zuletzt hier waren.",
+      "pointC": "Ihr Profil, jeder Teil davon freiwillig und von Ihnen auf Ihrer eigenen Seite änderbar: der Name, unter dem Sie spielen, Ihre Stadt und Ihr Land, Ihre Zeitzone, ein paar Worte über sich selbst, die Tage, an denen Sie nicht spielen, und wann Sie abwesend sind, wie ein Brett für Sie aussehen soll, wie eine neue Partie für Sie beginnt, und ob Sie als online angezeigt und per E-Mail benachrichtigt werden, wenn Sie am Zug sind.",
+      "pointD": "Ihre Partien: jeder Zug jeder Partie, die Sie spielen, wann er gemacht wurde, wer auf beiden Seiten saß, und das Ergebnis. Ihre Wertung, Ihre Bilanz, Ihre Serien, Ihre Erfahrungspunkte und Ihre Stufe werden aus diesen Partien berechnet, und der Applaus, die Reaktionen und die dort hinterlassenen Anmerkungen werden mit ihnen aufbewahrt. Eine beendete Partie bleibt unter ihrer eigenen Adresse; sie aus Ihrer eigenen Liste auszublenden entfernt sie nirgendwo sonst.",
+      "pointE": "Ihre Rätsel: jedes Rätsel, das Sie beenden, welches es war, wie lange es dauerte und wann, und jedes Rennen, an dem Sie teilnahmen – wer die andere Person war und beide Uhren. Das Rätsel selbst wird in Ihrem Browser erzeugt, und von einem unfertigen wird nichts irgendwohin gesendet.",
+      "pointF": "Was Sie zu anderen Personen sagen: Direktnachrichten an ein anderes Mitglied sowie die Freundes- und Ignorierlisten, die Sie führen.",
+      "pointG": "Wir speichern Ihre Altersgruppe: unter 13, 13 bis 17 oder ab 18 Jahren. Bei Mitgliedern unter 13 speichern wir zusätzlich, wer in das Konto eingewilligt hat: den angegebenen Namen, ob die Person Elternteil oder erziehungsberechtigt ist und das Datum der Einwilligung.",
+      "pointH": "Einträge von anderen Seiten: die Einträge einiger Spielender von ItsYourTurn und GoldToken, von Hand von diesen Seiten kopiert, mit dem Datum, an dem sie gelesen wurden, damit die Personen, denen diese Seite eine Hommage ist, hier in Erinnerung bleiben. Sie nennen die Person, die Seite, die Partien und die Ergebnisse und nichts Privateres, als jene Seite zeigte. Wenn einer davon Ihrer ist und Sie ihn geändert oder entfernt haben möchten, schreiben Sie uns."
+    },
+    "not": {
+      "h": "Was wir nicht speichern",
+      "paraA": "Wir fragen nie nach Ihrer Wohnadresse, Ihrer Telefonnummer oder einer Zahlungskarte. Es gibt hier nichts zu bezahlen.",
+      "paraB": "Wenn Sie auf der Beitrittsseite um eine Einladung bitten, erreichen uns Ihr Name, Ihre Adresse und das, was Sie geschrieben haben, als eine einzige E-Mail, und die Seite speichert nichts davon. Sie speichert nur eine verwürfelte Zählung, damit zu viele Anfragen von einem Ort von der Anfrage einer einzelnen Person unterschieden werden können. Wenn ein Mitglied Sie per E-Mail einlädt, geht Ihre Adresse in diese eine Nachricht und wird nicht gespeichert.",
+      "paraC": "Die Seite führt kein Protokoll der Seiten, die Sie besuchen, und betreibt keine Analyse. Die Firma, die sie hostet, führt gewöhnliche Anfrageprotokolle mit der Netzwerkadresse, der Seite und der Zeit, für kurze Zeit, wie es jeder Host tut, und wir lesen sie nur, um einen Fehler zu finden."
+    },
+    "who": {
+      "h": "Wer es sehen kann",
+      "paraA": "Ohne Einladung sind die Spiele und ihre Regeln, „Über uns“, „Lernen“, die Dankesseite und diese Seite sichtbar. Angaben zu Mitgliedern sind nur auf der Dankesseite öffentlich, wenn die genannten Personen beim Testen geholfen haben und öffentlich genannt werden wollten.",
+      "paraB": "Mitglieder: Ihr Name und die Stufe daneben, Ihre Bilanz, Ihre Wertungen und wo Sie stehen, und die Partien, die Sie gespielt haben, denn jede Partie hier ist eine Seite, die jedes Mitglied öffnen kann, während sie gespielt wird und danach, mit ihren Zügen und den Reaktionen darauf. Wenn Sie sie ausgefüllt haben, Ihre Stadt, Ihr Land, Ihre Zeitzone und die Worte über sich selbst, und, wenn Sie es erlauben, ob Sie gerade online sind. Ihre E-Mail-Adresse wird niemandem gezeigt: nicht Ihrer Gegenseite, nicht auf Ihrer Seite, nirgends.",
+      "paraC": "Die Mitglieder, die Sie auf ihrer Freundesliste haben: in ihrem Feed die Partien, die Sie beginnen und beenden, die Erfahrung, die Sie Tag für Tag verdienen, die Stufen, die Sie erreichen, und wie viele Rätsel jeder Art Sie an einem Tag gelöst haben. Eine Partie, die Sie aus Ihrer eigenen Liste ausgeblendet haben, wird nicht in deren Feed weiterverfolgt. Der Tab „Alle“ des Feeds zeigt nur beendete Partien, in denen jede spielende Person ein Bot ist oder gesagt hat, 18 oder älter zu sein, sodass nichts über ein Mitglied unter 18 oder eines, das es nicht gesagt hat, je darauf steht.",
+      "paraD": "Die Person, der Sie schreiben: Eine Direktnachricht wird ihr und Ihnen angezeigt. Nichts auf der Seite zeigt sie jemand anderem, und der Betreiber liest Nachrichten nicht, außer wenn eine gemeldet wird.",
+      "paraE": "Eine andere Seite, wenn der Betreiber ihr ein Token gibt: Eine eingebettete Ansicht zeigt eine Partie oder die Zusammenfassung einer spielenden Person, nur lesend, so wie ein Mitglied sie sehen würde, und nicht mehr.",
+      "paraF": "Der Betreiber, der die Seite betreibt: Ihre E-Mail-Adresse, Ihr Einladungscode, wann Sie hier waren und die Probleme, die Sie melden. Der Betreiber kann ein Konto sperren, wiederherstellen und umbenennen, neue Wörter für ein Mitglied setzen, das seine verloren hat, oder die Auswahl öffnen, damit es selbst wählen kann, einen unter einem Namen geführten Eintrag, für den niemand ein Konto hatte, dem Mitglied zuordnen, zu dem er gehört, die Altersgruppe eines Mitglieds setzen und die Einwilligung eines Elternteils für eine Familie von Hand erfassen und ein Konto entfernen, wenn darum gebeten wird. Jede solche Handlung wird protokolliert, mit der Angabe, wer sie vorgenommen hat, an wem, wann und was sich geändert hat, nie aber mit den Wörtern selbst und nie mit dem Namen eines Elternteils. Niemand bei der Seite kann sich als Sie anmelden: Eine solche Tür gibt es nicht."
+    },
+    "reports": {
+      "h": "Wenn Sie ein Problem melden",
+      "paraA": "Jede Person kann am Ende jeder Seite ein Problem melden. Wir speichern, was Sie geschrieben haben, die Seite, auf der Sie waren, ohne alles nach dem Fragezeichen, weil dieser Teil einen privaten Link enthalten kann, die Version der Seite, das Datum, einen Screenshot, wenn Sie einen hinzufügen, und Ihren Namen auf dieser Seite, wenn Sie angemeldet sind. Meldungen werden auf Sumilabu aufbewahrt, dem Board, auf dem die Arbeit dieser Seite geplant wird, und von den Personen gelesen, die Dinge reparieren."
+    },
+    "cookies": {
+      "h": "Cookies",
+      "paraA": "Die Seite setzt Cookies nur, damit sie läuft: eines, das Sie angemeldet hält, eines, das sich Ihre Sprache merkt, und ein kurzlebiges, das vermerkt, dass Sie sie gerade geändert haben, und eines für jede Partie, an der Sie über einen Link ohne Anmeldung Platz genommen haben, damit der Browser, der den Link hält, seinen Platz behält. Während Sie sich mit Google anmelden, setzt die Anmeldebibliothek für diesen Schritt ihre eigenen kurzlebigen Cookies. Es gibt keine Werbe- oder Analyse-Cookies und nichts von Dritten.",
+      "paraB": "Ihr Browser speichert für diese Seite auch einige Dinge in seinem eigenen Speicher, die auf Ihrem Gerät bleiben: eine Übungspartie, die Sie halb gespielt verlassen haben, Ihre privaten Notizen zu einer Partie, wie herum Sie ein Brett gedreht haben, ob Sie „Nur das Brett“ gewählt haben, die Ergebniskarten, die Sie geschlossen haben, und die Auswahl auf einem Einrichtungsbildschirm, während Sie sie treffen. Eine davon verlässt Ihr Gerät: Wenn Sie ein Problem melden, behält der Browser eine zufällige ID für sich und sendet sie mit jeder Meldung, sodass mehrere Meldungen aus einem Browser von vielen Personen unterschieden werden können. Sie ist nicht Ihr Name, Ihre Adresse oder Ihr Konto. Das Löschen der Daten dieser Seite in Ihrem Browser entfernt alle."
+    },
+    "services": {
+      "h": "Welche Dienste eingebunden sind",
+      "paraA": "Einige Dienste halten die Seite am Laufen, und jeder sieht nur, was er braucht:",
+      "pointA": "Google, um Sie anzumelden, wenn Sie das wählen.",
+      "pointB": "Vercel, das die Seite hostet, und Neon, das ihre Datenbank speichert, beide in den Vereinigten Staaten.",
+      "pointC": "Resend, das die wenigen E-Mails zustellt, die die Seite sendet.",
+      "pointD": "Sumilabu, unser eigenes Board, das die Probleme enthält, die Sie melden.",
+      "pointE": "Kein Werbenetzwerk, kein Analysedienst, kein Tracking-Pixel."
+    },
+    "email": {
+      "h": "E-Mail",
+      "paraA": "Die Seite selbst sendet E-Mails nur, wenn etwas danach verlangt: eine Einladung, die ein Mitglied an eine Freundin oder einen Freund schickt, und Hinweise zu Ihren eigenen Partien (eine beendete Partie oder Ihr Zug), solange die Seite E-Mails zu Partien eingeschaltet hat, und zwar in den Arten, die Sie auf Ihrer Seite wählen. Jede sagt, wie Sie sie abbestellen, ohne sich anzumelden. Wenn Sie um eine Einladung bitten oder ein Problem melden, kommt jede Antwort von einer Person, an die Adresse, die Sie angegeben haben. Ihre Adresse wird nie verkauft oder weitergegeben."
+    },
+    "children": {
+      "h": "Kinder",
+      "paraA": "Einige der Personen, die hier spielen, sind Kinder, in Familien, die zusammen spielen, und die Seite ist mit diesem Gedanken gebaut: Nichts über ein Mitglied erreicht eine fremde Person, die Seite eines Mitglieds liegt hinter der Einladung, und es gibt keine Werbung.",
+      "paraB": "Die Seite fragt beim Beitritt als Erstes nach Ihrer Altersgruppe: unter 13, 13 bis 17 oder 18 oder älter. Nichts Genaueres wird gefragt oder gespeichert. Ein Mitglied unter 13 braucht die Einwilligung eines Elternteils oder einer erziehungsberechtigten Person, um hier ein Konto zu behalten: Auf derselben Seite gibt der Elternteil oder die erziehungsberechtigte Person ihren Namen an und sagt, ob sie Elternteil oder erziehungsberechtigt ist, und wir speichern das mit dem Datum. Ohne sie kann das Konto nicht fortgesetzt werden. Mitglieder, die beitraten, bevor es die Frage gab, werden bei ihrem nächsten Besuch auf ihrer eigenen Seite gefragt, und der Betreiber kann die Antwort für eine Familie von Hand erfassen.",
+      "paraC": "Ein Elternteil oder eine erziehungsberechtigte Person kann einsehen, was wir über das Kind speichern, und das Konto des Kindes von der eigenen Seite des Kindes (Profil) entfernen, oder an {contact} schreiben, und der Betreiber erledigt es für sie.",
+      "pointA": "Ein Mitglied unter 13 hat keine Stadt, kein Land und keine Zeile über sich selbst: Alles bereits Geschriebene wird gelöscht, wenn die Altersgruppe gesetzt wird, und nichts kann hinzugefügt werden. Seine Ortszeit wird nie jemandem gezeigt.",
+      "pointB": "Nur die Personen auf der eigenen Freundesliste des Kindes, von dem Kind gewählte Personen, können ihm schreiben oder ihm eine Partie anbieten. Allen anderen wird gesagt, warum, und das Feld wird ihnen nicht angeboten.",
+      "pointC": "Ein Mitglied unter 13 wird nie als gerade online angezeigt, und wann es zuletzt auf der Seite war, wird nicht gezeigt, was auch immer der Schalter sagt.",
+      "pointD": "Die Seite sendet nie eine E-Mail an ein Mitglied unter 13 und verschickt keine Einladung per E-Mail in dessen Namen.",
+      "pointE": "Ansonsten spielt ein Kind wie alle anderen: Seine Partien, Bilanz, Wertung, Erfahrung und Stufe werden gezeigt wie bei allen, weil seine Partien Partien sind."
+    },
+    "keeping": {
+      "h": "Aufbewahrung und Löschung",
+      "paraA": "Wir bewahren Ihr Konto und alles darin so lange auf, wie das Konto besteht, und beendete Partien so lange, wie die Seite besteht, weil eine Partie beiden Personen gehört, die sie gespielt haben.",
+      "paraB": "Öffnen Sie zum Löschen Ihres Kontos Ihr Profil und wählen Sie unten „Konto löschen“. Sie können auch an {contact} schreiben. Der Betreiber löscht das Konto dann für Sie. Ihr Profil, Ihre Nachrichten, Ihre Listen, Ihre Erfahrungspunkte und die Einträge zu gelösten Rätseln werden gelöscht. Damit niemand vergeblich auf Sie wartet, geben wir laufende Partien für Sie auf. Hat noch niemand gezogen, sagen wir die Partie ab. Offene Angebote werden zurückgezogen oder abgelehnt. Gespielte Partien bleiben in der Bilanz, weil sie auch der anderen Seite gehören. Die Verknüpfung mit Ihrem Konto wird entfernt. Sie entscheiden, ob Ihr Name bei den Partien stehen bleibt. Hat eine Partie bereits begonnen und ist Aufgeben dort nicht erlaubt, läuft sie unverändert weiter. Wir entfernen nur die Verknüpfung mit Ihrem Konto.",
+      "paraC": "Was wir über Sie speichern, ist auf derselben Seite unter „Ihre Daten“ aufgelistet, in einfachen Worten und in Zahlen. Es gibt nichts, was wir speichern und diese Seite nicht beschreibt."
+    },
+    "changes": {
+      "h": "Änderungen",
+      "paraA": "Wenn die Seite ändert, was sie speichert oder wer es sieht, ändert sich diese Seite in derselben Version, und das Datum oben rückt mit. Ein Test gleicht diese Seite mit dem Code ab, sodass beide nicht unbemerkt auseinanderdriften können.",
+      "paraB": "Fragen gehen an {contact}."
+    }
+  }
+}

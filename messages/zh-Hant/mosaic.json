@@ -1,0 +1,31 @@
+{
+  "mosaic": {
+    "heading": "對局桌布",
+    "openLabel": "每個局面",
+    "blurb": "這一局的每個局面，依序排在一張和你螢幕一樣大的圖片上。在你的瀏覽器中製作，不會傳送到任何地方。",
+    "make": "製作圖片",
+    "making": "繪製中⋯⋯",
+    "download": "下載",
+    "fullScreen": "全螢幕檢視",
+    "again": "重新製作",
+    "pickLegend": "局面比圖片能容納的還多。顯示（{count} 個局面，{tiles} 格）：",
+    "pickOpening": "開局，從第一步開始算",
+    "pickSpread": "整局，平均跳著取",
+    "pickEnding": "結尾，從最後一步往回算",
+    "failed": "這個瀏覽器無法繪製圖片。",
+    "shapeLabel": "形狀",
+    "landscape": "橫式",
+    "landscapeNote": "1920×1080，桌機或電視",
+    "portrait": "直式",
+    "portraitNote": "1170×2532，iPhone",
+    "shownOf": "{shown} / {total} 個局面",
+    "vs": "{black} 對 {white}",
+    "altGame": "這一局的每個局面，{count}",
+    "altSoFar": "這一局到目前為止的每個局面，{count}",
+    "close": "關閉",
+    "inPlay": "進行中",
+    "wallpaperDrawing": "正在繪製棋盤⋯⋯",
+    "wallpaperFailed": "這個瀏覽器無法繪製棋盤。",
+    "wallpaperAlt": "{name} 的終局棋盤桌布"
+  }
+}

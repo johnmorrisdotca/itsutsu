@@ -1,0 +1,19 @@
+{
+  "setup": {
+    "opening": "开局",
+    "ratings": "等级分",
+    "rated": "计等级分",
+    "ratedMeans": "结果会改变双方玩家的等级分。",
+    "friendly": "友谊赛",
+    "friendlyMeans": "纯粹为了玩而玩，不影响等级分。",
+    "opponent": "对手",
+    "anyoneMeans": "最先来的人会坐到另一个座位上。",
+    "askedFor": "已邀请",
+    "hereNow": "当前在线",
+    "playersYouKnow": "你认识的玩家",
+    "theComputer": "机器人",
+    "showAll": "显示全部{count}个",
+    "showFewer": "收起",
+    "alsoUnder": "也在{family}下"
+  }
+}

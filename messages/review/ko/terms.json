@@ -1,0 +1,194 @@
+{
+  "terms.title": {
+    "of": "18ef141702d1",
+    "back": "Terms of play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.subtitle": {
+    "of": "8c043bf1a0fb",
+    "back": "This explains our shared rules and how the site operates.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.lastChanged": {
+    "of": "4138517b628a",
+    "back": "Last changed {date}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.governing": {
+    "of": "a514cfab415a",
+    "back": "This translation is for reference. The English version governs and takes precedence if the content differs.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.oneAccount.h": {
+    "of": "50ad13bf47ca",
+    "back": "One account each",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.oneAccount.paraA": {
+    "of": "d78ad6cf7ea0",
+    "back": "Please use only one account per person. Send a separate invite code to a friend you want to play with. Sharing an account mixes two people’s records and makes ratings inaccurate.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.oneAccount.paraB": {
+    "of": "68bf90340c9f",
+    "back": "Two people can share a device. Games played this way are recorded as games played together on one device and do not count on either player’s leaderboard.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ownMoves.h": {
+    "of": "75a5dc050ee1",
+    "back": "Play your own moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ownMoves.paraA": {
+    "of": "453d4804f1ff",
+    "back": "The bots we made are marked as programs, and games involving bots are rated separately. Choose your own moves when playing a person. Using an external engine takes away your opponent’s chance to play directly against a person.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beKind.h": {
+    "of": "dd3f46a95423",
+    "back": "Be kind at the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beKind.paraA": {
+    "of": "7939ebd43777",
+    "back": "When leaving reactions, notes or messages, use words you would say if you were sitting across from the person.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beKind.paraB": {
+    "of": "a6036356fbc3",
+    "back": "If someone makes you uncomfortable, select Ignore on their page. They can no longer message you or request a game. The Report a Problem link at the bottom of each page sends the report and the page you were viewing to the operator.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.shut.h": {
+    "of": "d11c789c7794",
+    "back": "When an account is shut",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.shut.paraA": {
+    "of": "8e185ec42042",
+    "back": "The operator can suspend an account. The suspended account is unavailable from its next visit, and its signup invite code becomes invalid. Finished games and ratings remain because they also belong to the opponents’ records.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.shut.paraB": {
+    "of": "4d98220ef817",
+    "back": "If the account has an email address, the operator sends the reason to that address. Send questions to {contact}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ending.h": {
+    "of": "e95567cc241f",
+    "back": "Ending an account",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ending.paraA": {
+    "of": "670d71b47d2f",
+    "back": "The member or operator can close the account at any time. Use Delete account under Profile on your page to delete it yourself. If asked, the operator can delete it or suspend it as described above. The privacy policy explains what remains after deletion.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.ending.paraB": {
+    "of": "1b1bd0f34826",
+    "back": "Completed games stay in both players’ records. Neither player can delete them. If you delete an account, its connection to the game is removed and the game stays in the other player’s record.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.abandoned.h": {
+    "of": "45735bbe2642",
+    "back": "A game somebody stops playing",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.abandoned.paraA": {
+    "of": "7908ad8efe0b",
+    "back": "The rules next to the board determine the result. If a timed game runs out of time, its configured outcome applies. An untimed game waits for the next move. Either player can resign unless resignations are disabled.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beta.h": {
+    "of": "07d16f8ba186",
+    "back": "It is free to use. It is still in development.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.beta.paraA": {
+    "of": "6b40d2c13c22",
+    "back": "{site} is a free beta service. It changes almost weekly and may sometimes be unavailable. Operating hours are not guaranteed. If there is a problem, report it through Report a Problem.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.changes.h": {
+    "of": "cc6ce9075bbc",
+    "back": "When these change",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "terms.changes.paraA": {
+    "of": "0bf6f5cf95bc",
+    "back": "When the site changes, we update the terms in plain language. The date of the change is shown at the top of this page.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

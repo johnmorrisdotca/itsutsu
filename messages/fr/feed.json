@@ -1,0 +1,79 @@
+{
+  "feed": {
+    "title": "Activité",
+    "homeLink": "Votre activité",
+    "lead": "Ce à quoi vous et vos amis avez joué récemment, du plus récent au plus ancien.",
+    "leadEveryone": "Retrouvez les parties récemment terminées, les nouveaux jeux et les nouvelles du site : premières parties, changements en tête du classement et meilleurs temps. Seuls les adversaires informatiques et les membres qui déclarent avoir au moins 18 ans sont nommés.",
+    "tabMine": "Vous et vos amis",
+    "tabEveryone": "Tout le monde",
+    "tabsLabel": "Activité à afficher",
+    "today": "Aujourd’hui",
+    "yesterday": "Hier",
+    "won": {
+      "you": "Vous avez battu {other} à {game}",
+      "named": "{who} a battu {other} à {game}"
+    },
+    "lost": {
+      "you": "Vous avez perdu contre {other} à {game}",
+      "named": "{who} a perdu contre {other} à {game}"
+    },
+    "drawn": {
+      "you": "Partie nulle entre vous et {other} à {game}",
+      "named": "Partie nulle entre {who} et {other} à {game}"
+    },
+    "started": {
+      "you": "Vous avez commencé une partie contre {other} : {game}",
+      "named": "{who} a commencé une partie contre {other} : {game}"
+    },
+    "waiting": {
+      "you": "Vous avez créé une partie de {game}. Une place est libre.",
+      "named": "{who} a créé une partie de {game}. Une place est libre."
+    },
+    "xp": {
+      "you": "Vous avez gagné {xp}",
+      "named": "{who} a gagné {xp}"
+    },
+    "ip": {
+      "you": "Vous avez gagné {ip}",
+      "named": "{who} a gagné {ip}"
+    },
+    "credited": {
+      "you": "Vous avez reçu un crédit de {xp} pour des parties jouées sur d’autres sites",
+      "named": "{who} a reçu un crédit de {xp} pour des parties jouées sur d’autres sites"
+    },
+    "level": {
+      "you": "Vous avez atteint le niveau {level}, {name}",
+      "named": "{who} a atteint le niveau {level}, {name}"
+    },
+    "puzzleOne": {
+      "you": "Vous avez résolu un casse-tête {game}",
+      "named": "{who} a résolu un casse-tête {game}"
+    },
+    "puzzleMany": {
+      "you": "Vous avez résolu {count} casse-tête {game}",
+      "named": "{who} a résolu {count} casse-tête {game}"
+    },
+    "news": {
+      "firstGameWon": "Première partie jouée ici : {game}; {who} a battu {other}",
+      "firstGameDrawn": "Première partie de {game} ici : partie nulle entre {who} et {other}",
+      "firstGame": "Première partie jouée ici : {game}",
+      "firstPlace": "{who} prend la première place à {game}",
+      "botBeaten": "{who} a battu {other} à {game}. C’est la première fois que quelqu’un y parvient ici.",
+      "botBeatenNobody": "{other} subit sa première défaite à {game}",
+      "firstWin": "Première victoire ici pour {who}, à {game}",
+      "firstLoss": "Première défaite ici pour {who}, à {game}",
+      "bestTime": "Nouveau meilleur temps à {game} {board} : {who}, {time}",
+      "bestTimeNobody": "Nouveau meilleur temps à {game} {board} : {time}"
+    },
+    "added": "Nouveautés : {games}",
+    "seeGame": "Voir la partie",
+    "seeLadder": "Voir le classement",
+    "seeFastest": "Voir les meilleurs temps",
+    "seeSolves": "Voir ses casse-tête résolus",
+    "somebody": "quelqu’un",
+    "emptyMine": "Rien ici pour l’instant. Quand vous ou un ami commencez ou terminez une partie, gagnez de l’XP, atteignez un niveau ou résolvez un casse-tête, cela s’affiche ici, du plus récent au plus ancien.",
+    "emptyEveryone": "Rien ici pour l’instant : aucune partie terminée récemment entre des joueurs que cet onglet peut montrer, aucun nouveau jeu et aucune nouvelle.",
+    "beFirst": "Soyez la première personne à jouer →",
+    "findBuddies": "Trouver des amis →"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "gomoku": {
+    "seatOne": "対局者1",
+    "seatTwo": "対局者2",
+    "playerNumber": "対局者{number}",
+    "obstacleNone": "すべての交点に打てます。",
+    "obstacleHoshi": "星の点がふさがれます。中央の天元は空いたままです。",
+    "drawNone": "制限はありません。どちらかが勝つか、盤が埋まるまで続きます。",
+    "drawHalf": "盤の点の数の半分の手数が進んでも勝負がつかなければ、引き分けになります。",
+    "drawThreeQuarters": "盤の点の数の4分の3の手数が進んでも勝負がつかなければ、引き分けになります。",
+    "cells": "{count}マス",
+    "hexagon": "{count}マスの六角形の盤",
+    "hexagram": "{count}マスの六芒星の盤",
+    "squareA": "{size}×{size}の盤",
+    "squareAn": "{size}×{size}の盤",
+    "shelfGuests": "ほかの系統から{games}",
+    "shelfBoth": "{games}、ほかの系統から{guests}ゲーム"
+  }
+}

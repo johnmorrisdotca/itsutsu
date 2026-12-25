@@ -1,0 +1,79 @@
+{
+  "feed": {
+    "title": "피드",
+    "homeLink": "내 피드",
+    "lead": "최근 나와 친구들이 즐긴 게임이에요. 최신순으로 보여 줘요.",
+    "leadEveryone": "최근 여기서 끝난 대국, 새로 들어온 게임, 그리고 사이트의 소식을 보여 줘요. 첫 기록, 새 1위, 최고 기록 같은 소식이에요. 봇과, 18세 이상이라고 밝힌 회원만 이름이 나와요.",
+    "tabMine": "나와 친구들",
+    "tabEveryone": "모두",
+    "tabsLabel": "누구의 활동을 볼지",
+    "today": "오늘",
+    "yesterday": "어제",
+    "won": {
+      "you": "{game} 게임에서 {other} 님을 이겼어요",
+      "named": "{who} 님이 {game} 게임에서 {other} 님을 이겼어요"
+    },
+    "lost": {
+      "you": "{game} 게임에서 {other} 님에게 졌어요",
+      "named": "{who} 님이 {game} 게임에서 {other} 님에게 졌어요"
+    },
+    "drawn": {
+      "you": "{game} 게임에서 {other} 님과 비겼어요",
+      "named": "{who} 님이 {game} 게임에서 {other} 님과 비겼어요"
+    },
+    "started": {
+      "you": "{other} 님을 상대로 {game} 게임을 시작했어요",
+      "named": "{who} 님이 {other} 님을 상대로 {game} 게임을 시작했어요"
+    },
+    "waiting": {
+      "you": "{game} 게임을 시작하고, 누군가 앉기를 기다리고 있어요",
+      "named": "{who} 님이 {game} 게임을 시작하고, 누군가 앉기를 기다리고 있어요"
+    },
+    "xp": {
+      "you": "{xp}를 얻었어요",
+      "named": "{who} 님이 {xp}를 얻었어요"
+    },
+    "ip": {
+      "you": "{ip}를 얻었어요",
+      "named": "{who} 님이 {ip}를 얻었어요"
+    },
+    "credited": {
+      "you": "다른 사이트에서 한 대국으로 {xp}를 인정받았어요",
+      "named": "{who} 님이 다른 사이트에서 한 대국으로 {xp}를 인정받았어요"
+    },
+    "level": {
+      "you": "레벨 {level}({name})에 올랐어요",
+      "named": "{who} 님이 레벨 {level}({name})에 올랐어요"
+    },
+    "puzzleOne": {
+      "you": "{game} 퍼즐을 풀었어요",
+      "named": "{who} 님이 {game} 퍼즐을 풀었어요"
+    },
+    "puzzleMany": {
+      "you": "{game} 퍼즐 {count}개를 풀었어요",
+      "named": "{who} 님이 {game} 퍼즐 {count}개를 풀었어요"
+    },
+    "news": {
+      "firstGameWon": "{game} 게임이 이곳에서 처음으로 플레이됐어요: {who} 님이 {other} 님을 이겼어요",
+      "firstGameDrawn": "{game} 게임이 이곳에서 처음으로 플레이됐어요: {who} 님이 {other} 님과 비겼어요",
+      "firstGame": "{game} 게임이 이곳에서 처음으로 플레이됐어요",
+      "firstPlace": "{who} 님이 {game} 게임에서 1위를 차지했어요",
+      "botBeaten": "{who} 님이 {game} 게임에서 {other} 봇을 이겼어요. 이곳에서는 처음이에요",
+      "botBeatenNobody": "{game} 게임에서 {other} 봇이 처음으로 패배했어요",
+      "firstWin": "{who} 님이 이곳에서 처음으로 이겼어요 ({game} 게임)",
+      "firstLoss": "{who} 님이 이곳에서 처음으로 졌어요 ({game} 게임)",
+      "bestTime": "{game} {board} 최고 기록 경신: {who} 님, {time}",
+      "bestTimeNobody": "{game} {board} 최고 기록 경신: {time}"
+    },
+    "added": "새 게임: {games}",
+    "seeGame": "게임 보기",
+    "seeLadder": "순위표 보기",
+    "seeFastest": "가장 빠른 기록 보기",
+    "seeSolves": "푼 퍼즐 보기",
+    "somebody": "회원",
+    "emptyMine": "아직 아무것도 없어요. 나나 친구가 게임을 시작하거나 끝내거나, XP를 얻거나, 레벨에 오르거나, 퍼즐을 풀면 최신순으로 여기에 표시돼요.",
+    "emptyEveryone": "아직 아무것도 없어요. 이 탭에서 보여 줄 수 있는 플레이어들 사이에 최근 끝난 대국도, 새 게임도, 소식도 없어요.",
+    "beFirst": "첫 번째로 플레이하기 →",
+    "findBuddies": "친구 찾기 →"
+  }
+}

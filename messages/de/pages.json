@@ -1,0 +1,23 @@
+{
+  "pages": {
+    "gamesWith": "Spiele mit",
+    "everyGame": "alle Spiele",
+    "diceTitle": "Würfelsimulator",
+    "diceDescription": "Tippen Sie, um einen bis zehn Würfel zu werfen, d4 bis d100, mit Bonus, Vorteil oder Nachteil: die Summe, die genauen Wahrscheinlichkeiten, Ihr Wurfverlauf und Ihre Statistik.",
+    "diceIntro": "Korokoro {kanji}, das Geräusch rollender Würfel: Tippen Sie auf den Filz, um einen bis zehn Würfel zu werfen, von d4 bis d100, und lesen Sie die Wahrscheinlichkeiten Ihres Wurfs ab. Ihre Würfe bleiben auf diesem Gerät.",
+    "diceAbout": "Jeder Wurf stammt aus dem kryptografischen Zufallsgenerator Ihres Geräts, sodass ihn niemand, auch diese Website nicht, vorhersagen oder lenken kann; wählen Sie unter Zufälligkeit einen Seed, wenn eine Runde einen Wurf überprüfen möchte. Korokoro ist Open Source unter der MIT-Lizenz, auf {github} und npm als {package}, für jede Website oder jedes Spiel, das Würfel braucht.",
+    "historyDescription": "Jede gespielte Partie, mit den Steinen in der Reihenfolge, in der sie gesetzt wurden.",
+    "releasesTitle": "Neuigkeiten",
+    "releasesLead": "Die neuesten Änderungen stehen oben und sind aus Sicht der Spielenden beschrieben. Die Liste stammt direkt aus dem Änderungsprotokoll, das mit jeder Änderung aktualisiert wird. Ihre aktuelle Version ist markiert.",
+    "releasesNote": "Alle Spiele stehen auf {link}, und wie jedes gespielt wird, steht beim Spiel selbst.",
+    "releasesOnePage": "einer Seite",
+    "releasesUnreadable": "Der Versionsverlauf konnte nicht gelesen werden.",
+    "releases": "{quantity, plural, =1 {{count} Version} other {{count} Versionen}}",
+    "releasesOlder": "Ältere Versionen ({count})",
+    "thisEdition": "Diese Ausgabe",
+    "running": "läuft mit {version}",
+    "hideTime": "Uhrzeit ausblenden",
+    "showTime": "Uhrzeit anzeigen",
+    "released": "Veröffentlicht {when}"
+  }
+}

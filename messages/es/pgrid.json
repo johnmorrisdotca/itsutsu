@@ -1,0 +1,130 @@
+{
+  "pgrid": {
+    "hitofude": {
+      "label": "Tablero de Hitofude, {size} por {size}. {howTo}",
+      "howTo": "Arrastre desde el 1, o toque una casilla junto al final de la línea. Arrastre hacia atrás, o toque la línea, para deshacer una parte de ella.",
+      "next": "Siguiente número: {number}.",
+      "left": "{quantity, plural, =1 {Queda {count} casilla por rellenar.} other {Quedan {count} casillas por rellenar.}}",
+      "tooSoon": "Ese es el último número, y quedan casillas por rellenar. Retroceda con la línea y pase primero por ellas.",
+      "step": "la línea llegó hasta ella"
+    },
+    "check": {
+      "noneWrong": "Nada incorrecto por ahora",
+      "okFilled": "Todo está relleno y es correcto.",
+      "okStones": "Todas las piedras son correctas.",
+      "okBridges": "Todos los puentes están dibujados y son correctos.",
+      "okSquares": "Todas las casillas están sombreadas y son correctas.",
+      "okPlace": "Todo está en su sitio.",
+      "okJirai": "Todas las casillas seguras están descubiertas.",
+      "wrongCell": "{quantity, plural, =1 {{count} celda está mal} other {{count} celdas están mal}}",
+      "wrongStone": "{quantity, plural, =1 {{count} piedra está mal} other {{count} piedras están mal}}",
+      "wrongBridge": "{quantity, plural, =1 {{count} puente está mal} other {{count} puentes están mal}}",
+      "wrongSquare": "{quantity, plural, =1 {{count} casilla está mal} other {{count} casillas están mal}}",
+      "wrongRectangle": "{quantity, plural, =1 {{count} rectángulo está mal} other {{count} rectángulos están mal}}",
+      "wrongBulb": "{quantity, plural, =1 {{count} bombilla está mal} other {{count} bombillas están mal}}",
+      "wrongLine": "{quantity, plural, =1 {{count} línea está mal} other {{count} líneas están mal}}",
+      "wrongFlag": "{quantity, plural, =1 {{count} bandera está mal} other {{count} banderas están mal}}",
+      "noFlagWrong": "Ninguna bandera está mal",
+      "leftFill": "{count} por rellenar",
+      "leftDraw": "{count} por dibujar",
+      "leftShade": "{count} por sombrear",
+      "leftPlace": "{count} por colocar",
+      "leftRows": "{quantity, plural, =1 {{count} fila sin una piedra} other {{count} filas sin una piedra}}",
+      "leftUncover": "{quantity, plural, =1 {{count} casilla segura por descubrir} other {{count} casillas seguras por descubrir}}"
+    },
+    "num": {
+      "fullNotRight": "Todas las celdas están rellenas, y todavía no es correcto.",
+      "tap": "Toque una celda y luego un número.",
+      "clear": "borrar la celda"
+    },
+    "bw": {
+      "fullNotRight": "Todas las celdas tienen una piedra, y todavía no es correcto.",
+      "tap": "Toque para negra, otra vez para blanca, otra más para borrar."
+    },
+    "hs": {
+      "fullNotRight": "Hay una piedra en cada fila, y todavía no es correcto.",
+      "tap": "Toque para una piedra, otra vez para una cruz, otra más para borrar."
+    },
+    "lines": {
+      "press": "Líneas",
+      "says": "Una línea desde cada piedra a lo largo de su fila y su columna. Cuenta como una pista."
+    },
+    "step": {
+      "several": "varias celdas",
+      "at": "fila {row}, columna {column}: {what}",
+      "hLine": "línea horizontal {row}, columna {column}",
+      "vLine": "fila {row}, línea vertical {column}",
+      "cleared": "borrado",
+      "stone": "una piedra",
+      "cross": "una cruz",
+      "black": "negra",
+      "white": "blanca",
+      "island": "isla {count}",
+      "flag": "una bandera",
+      "covered": "cubierta",
+      "blank": "descubierta, en blanco",
+      "uncovered": "descubierta, {count}"
+    },
+    "pencil": {
+      "label": "Puzle de {thing}, {size} por {size}. {howTo}",
+      "remove": "Quitar",
+      "removeSays": "Toque un rectángulo para eliminarlo."
+    },
+    "jirai": {
+      "neighbours": "Vecinos",
+      "shape": "Forma",
+      "wrapOnly": "Los bordes que se unen solo admiten un rectángulo",
+      "shapeLeast": "Una forma necesita un tablero de al menos {size}×{size}",
+      "flag": "Bandera",
+      "wrongFlag": "{where}: una bandera que está mal"
+    },
+    "note": {
+      "tobiishiFinished": "Cómo terminó: una ficha restante, en la meta, con los saltos que se hicieron.",
+      "tobiishiWorkedOut": "Resuelto antes de guardar sus saltos. Cada nivel tiene una solución, así que esta es aquella con la que se creó.",
+      "tobiishiDealt": "Sus saltos se reservan, así que este es el tablero tal como se repartió.",
+      "meikyuuFinished": "Cómo terminó: la línea dibujada desde la salida hasta la meta.",
+      "meikyuuWorkedOut": "Resuelto antes de guardar su línea. Cada laberinto de aquí tiene un camino de salida, así que este es ese camino.",
+      "meikyuuDealt": "Su línea se reserva, así que este es el laberinto tal como se repartió.",
+      "suidoFinished": "Cómo terminó: el agua corre desde la bomba hasta todo lo que debe alcanzar, y nada gotea.",
+      "suidoUnsolved": "Terminó sin resolver, cuando se agotó su reloj: así estaba.",
+      "suidoWorkedOut": "Resuelto antes de guardar su tablero. Cada tablero de aquí tiene una solución, así que esta es esa solución, deducida a partir del puzle.",
+      "suidoDealt": "Su tablero terminado no se guardó, así que este es el tablero tal como se repartió.",
+      "replay": "Retroceda por él con el control deslizante: desde donde empezó hasta la solución.",
+      "finished": "Sus pasos no se guardaron, así que muestra cómo terminó, sin nada por recorrer.",
+      "workedOut": "Resuelto antes de guardar su cuadrícula. Cada puzle de aquí tiene una solución, así que esta es esa solución, deducida a partir del puzle.",
+      "dealt": "No se guardó la cuadrícula terminada. Este es el puzle en su estado inicial.",
+      "unsolved": "Terminó sin resolver, cuando se agotó su reloj: así estaba, y el control deslizante retrocede por cómo llegó hasta ahí."
+    },
+    "finished": {
+      "thisPuzzle": "este puzle",
+      "jirai": "Un tablero de Jirai terminado, tal como estaba en este paso",
+      "puzzle": "Un puzle terminado, tal como estaba en este paso"
+    },
+    "cell": {
+      "where": "fila {row}, columna {col}",
+      "empty": "vacía",
+      "given": "dato",
+      "printed": "impreso",
+      "cage": "una jaula que suma {sum}",
+      "blank": "en blanco",
+      "black": "negra",
+      "white": "blanca",
+      "region": "región {region}",
+      "stone": "piedra",
+      "cross": "cruz"
+    },
+    "bridges": {
+      "island": "{where}: isla {count}, {bridges}",
+      "has": "{quantity, plural, =1 {{count} puente} other {{count} puentes}}",
+      "full": "completa",
+      "over": "demasiados"
+    },
+    "tower": {
+      "top": "desde arriba de la columna {n}",
+      "bottom": "desde abajo de la columna {n}",
+      "left": "desde la izquierda de la fila {n}",
+      "right": "desde la derecha de la fila {n}",
+      "seen": "Torres vistas {side}: "
+    }
+  }
+}

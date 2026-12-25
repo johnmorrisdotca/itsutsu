@@ -1,0 +1,25 @@
+{
+  "rating": {
+    "tierUnratedNote": "Menos de cuatro partidas valoradas.",
+    "tierProvisionalNote": "La valoración aún busca su nivel y cambia rápido.",
+    "tierEstablishedNote": "Veinte partidas valoradas o más.",
+    "streakWon": "Racha de victorias: {count}.",
+    "streakLost": "Racha de derrotas: {count}.",
+    "streakDrawn": "Racha de empates: {count}.",
+    "refusedWord": "No contará",
+    "willNotCount": "Esta partida no contará",
+    "didNotCount": "Esta partida no contó",
+    "refusalUnnamed": "Para que la partida cuente para la valoración, cada uno de los dos jugadores debe tener un nombre.",
+    "refusalUnnamedShort": "No contará — un lugar sin nombre",
+    "refusalOnePlayer": "La misma persona ocupa los dos lugares. La valoración compara a dos jugadores distintos. La partida se guarda y se puede volver a ver como cualquier otra, sin cambios en la valoración.",
+    "refusalOnePlayerShort": "No contará — un solo jugador",
+    "refusalKeptRecord": "Uno de estos nombres pertenece a un registro conservado de antes de este sitio, con el que nadie juega aquí. La partida se archiva, pero la clasificación no se toca.",
+    "refusalKeptRecordShort": "No contará — un registro conservado",
+    "refusalHotSeat": "Ambos jugaron desde la misma pantalla. El sitio no puede distinguir a dos jugadores si usan la misma sesión, aunque hayan indicado nombres distintos. Por eso la partida no cuenta para la valoración.",
+    "refusalHotSeatShort": "No contará — una sola pantalla",
+    "refusalHandicap": "Un jugador aceptó un hándicap. La valoración solo cambia si ambos juegan en igualdad de condiciones. La partida se guarda y se puede volver a ver como cualquier otra.",
+    "refusalHandicapShort": "No contará — un hándicap",
+    "refusalHeadStart": "Un jugador tiene una ventaja inicial. La valoración solo cambia si ambos juegan en igualdad de condiciones. La partida se guarda y se puede volver a ver como cualquier otra.",
+    "refusalHeadStartShort": "No contará — una ventaja inicial"
+  }
+}

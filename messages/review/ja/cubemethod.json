@@ -1,0 +1,101 @@
+{
+  "cubemethod.speedLabel": {
+    "of": "9879b0f53d66",
+    "back": "Playback speed",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "ask": "A native read of how a cuber would say these is recommended; the cube words follow Kyuubu's own Japanese."
+  },
+  "cubemethod.speedSlow": {
+    "of": "da12b4a6e0d9",
+    "back": "Slowly",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "ask": "A native read of how a cuber would say these is recommended; the cube words follow Kyuubu's own Japanese."
+  },
+  "cubemethod.speedNormal": {
+    "of": "a126ef4d9fa5",
+    "back": "Ordinary",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "ask": "A native read of how a cuber would say these is recommended; the cube words follow Kyuubu's own Japanese."
+  },
+  "cubemethod.speedFast": {
+    "of": "1ed3039730ba",
+    "back": "Fast",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "ask": "A native read of how a cuber would say these is recommended; the cube words follow Kyuubu's own Japanese."
+  },
+  "cubemethod.replayStep": {
+    "of": "73ae25319526",
+    "back": "This step from the start",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "ask": "A native read of how a cuber would say these is recommended; the cube words follow Kyuubu's own Japanese."
+  },
+  "cubemethod.begins": {
+    "of": "de0a2f1ec9ed",
+    "back": "The start of this step",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "ask": "A native read of how a cuber would say these is recommended; the cube words follow Kyuubu's own Japanese."
+  },
+  "cubemethod.turnsLabel": {
+    "of": "bf2228d0889f",
+    "back": "The turns of this step",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "ask": "A native read of how a cuber would say these is recommended; the cube words follow Kyuubu's own Japanese."
+  },
+  "cubemethod.watching": {
+    "of": "a069cdfdbbb9",
+    "back": "Go through the turns one move at a time. You can pause to look closely, go over a move again with Back and Forward, or drag the bar to move to any move. If you turn the cube yourself, you carry on from there yourself.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "ask": "A native read of how a cuber would say these is recommended; the cube words follow Kyuubu's own Japanese."
+  },
+  "cubemethod.lessonEnd": {
+    "of": "4e92f1927a2e",
+    "back": "Done. This step is complete and the cube is in the right state. You can go back to any move to look again, play it again from the start, or turn it yourself.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "ask": "A native read of how a cuber would say these is recommended; the cube words follow Kyuubu's own Japanese."
+  },
+  "cubemethod.hideTurns": {
+    "of": "fed4bbe40545",
+    "back": "Hide the turns",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "ask": "A native read of how a cuber would say these is recommended; the cube words follow Kyuubu's own Japanese."
+  },
+  "cubemethod.makeTurn": {
+    "of": "1426c3c1be13",
+    "back": "Turn this one move for me",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "ask": "A native read of how a cuber would say these is recommended; the cube words follow Kyuubu's own Japanese."
+  }
+}

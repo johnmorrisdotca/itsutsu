@@ -1,0 +1,79 @@
+{
+  "feed": {
+    "title": "Feed",
+    "homeLink": "Ihr Feed",
+    "lead": "Was Sie und Ihre Freunde zuletzt gespielt haben, neueste zuerst.",
+    "leadEveryone": "Zuletzt hier beendete Partien, neue Spiele und Neuigkeiten der Website: Premieren, neue Spitzenreiter und Bestzeiten. Namentlich genannt werden nur Bots und Mitglieder, die angegeben haben, 18 oder älter zu sein.",
+    "tabMine": "Sie und Ihre Freunde",
+    "tabEveryone": "Alle",
+    "tabsLabel": "Wessen Aktivität angezeigt wird",
+    "today": "Heute",
+    "yesterday": "Gestern",
+    "won": {
+      "you": "Sie haben {other} bei {game} besiegt",
+      "named": "{who} hat {other} bei {game} besiegt"
+    },
+    "lost": {
+      "you": "Sie haben bei {game} gegen {other} verloren",
+      "named": "{who} hat bei {game} gegen {other} verloren"
+    },
+    "drawn": {
+      "you": "Sie haben bei {game} remis gegen {other} gespielt",
+      "named": "{who} hat bei {game} remis gegen {other} gespielt"
+    },
+    "started": {
+      "you": "Sie haben eine Partie {game} gegen {other} gestartet",
+      "named": "{who} hat eine Partie {game} gegen {other} gestartet"
+    },
+    "waiting": {
+      "you": "Sie haben eine Partie {game} gestartet und warten darauf, dass sich jemand dazusetzt",
+      "named": "{who} hat eine Partie {game} gestartet und wartet darauf, dass sich jemand dazusetzt"
+    },
+    "xp": {
+      "you": "Sie haben {xp} verdient",
+      "named": "{who} hat {xp} verdient"
+    },
+    "ip": {
+      "you": "Sie haben {ip} gewonnen",
+      "named": "{who} hat {ip} gewonnen"
+    },
+    "credited": {
+      "you": "Ihnen wurden {xp} für Partien auf anderen Websites gutgeschrieben",
+      "named": "{who} wurden {xp} für Partien auf anderen Websites gutgeschrieben"
+    },
+    "level": {
+      "you": "Sie haben Stufe {level} erreicht, {name}",
+      "named": "{who} hat Stufe {level} erreicht, {name}"
+    },
+    "puzzleOne": {
+      "you": "Sie haben bei {game} ein Rätsel gelöst",
+      "named": "{who} hat bei {game} ein Rätsel gelöst"
+    },
+    "puzzleMany": {
+      "you": "Sie haben bei {game} {count} Rätsel gelöst",
+      "named": "{who} hat bei {game} {count} Rätsel gelöst"
+    },
+    "news": {
+      "firstGameWon": "{game} wurde hier zum ersten Mal gespielt: {who} hat {other} besiegt",
+      "firstGameDrawn": "{game} wurde hier zum ersten Mal gespielt: {who} hat remis gegen {other} gespielt",
+      "firstGame": "{game} wurde hier zum ersten Mal gespielt",
+      "firstPlace": "{who} hat bei {game} den ersten Platz erreicht",
+      "botBeaten": "{who} hat als erste Person hier {other} bei {game} besiegt",
+      "botBeatenNobody": "{other} wurde bei {game} zum ersten Mal besiegt",
+      "firstWin": "Der erste Sieg von {who} hier, bei {game}",
+      "firstLoss": "Die erste Niederlage von {who} hier, bei {game}",
+      "bestTime": "Neue Bestzeit bei {game} {board}: {who}, {time}",
+      "bestTimeNobody": "Neue Bestzeit bei {game} {board}: {time}"
+    },
+    "added": "Neu hier: {games}",
+    "seeGame": "Partie ansehen",
+    "seeLadder": "Rangliste ansehen",
+    "seeFastest": "Schnellste Zeiten ansehen",
+    "seeSolves": "Gelöste Rätsel ansehen",
+    "somebody": "jemand",
+    "emptyMine": "Noch nichts da. Wenn Sie oder ein Freund eine Partie beginnen oder beenden, XP verdienen, eine Stufe erreichen oder ein Rätsel lösen, erscheint es hier, neueste zuerst.",
+    "emptyEveryone": "Noch nichts da: keine zuletzt beendeten Partien zwischen Spielenden, die dieser Tab zeigen darf, keine neuen Spiele und keine Neuigkeiten.",
+    "beFirst": "Spielen Sie die erste Partie →",
+    "findBuddies": "Freunde finden →"
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "err": {
+    "signIn": "Sign in first.",
+    "badJson": "Expected a JSON body.",
+    "invalid": "Invalid request.",
+    "notFound": "Not found.",
+    "wrong": "Something went wrong.",
+    "tooMany": "Too Many Requests",
+    "rateLimited": "Rate limit exceeded. Please retry in {seconds} seconds.",
+    "unconfigured": "This deployment is not configured correctly.",
+    "inviteNeeded": "An invite code is needed to use this site.",
+    "changeFailed": "Could not change that.",
+    "sendFailed": "Could not send that.",
+    "paging": {
+      "invalid": "Invalid paging parameters.",
+      "noSort": "\"{word}\" is not a sort {of} has. Try one of: {sorts}.",
+      "noDirection": "\"{word}\" is not a direction. Use \"asc\" or \"desc\"."
+    },
+    "game": {
+      "none": "No such game.",
+      "over": "That game is already over.",
+      "finished": "That game is over.",
+      "notSeated": "You do not hold a seat in this game.",
+      "wasNotSeated": "You did not hold a seat in this game.",
+      "wrongLink": "That link does not hold a seat in this game.",
+      "hasStones": "That game has stones on it — resign it rather than calling it off.",
+      "notDone": "That could not be done.",
+      "callOffFailed": "Could not call off that game.",
+      "colourChoice": "A colour from the palette, or null.",
+      "starSignIn": "Sign in to star a game.",
+      "starFailed": "Could not change that star.",
+      "noneOfYours": "No game of yours by that id.",
+      "hideChoice": "Hidden, or not?",
+      "hideFinished": "Only a finished game can be hidden.",
+      "resignFailed": "Could not resign that game.",
+      "noResign": "This game was set up so that nobody may resign it.",
+      "loadFailed": "Could not load that game.",
+      "deleteFailed": "Could not delete that game.",
+      "movesLoadFailed": "Could not load those moves.",
+      "cannotPlay": "That intersection cannot be played.",
+      "movedFirst": "Someone moved first. Reload to catch up.",
+      "notAccepted": "That game is an offer nobody has accepted yet. It is answered, not played.",
+      "invalidMove": "Invalid move.",
+      "moveFailed": "Could not play that move.",
+      "takeBackFailed": "Could not take that back.",
+      "startFailed": "Could not start that game.",
+      "notStarted": "That game could not be started.",
+      "readMine": "Could not read your games.",
+      "historyFailed": "Could not load game history.",
+      "recordInvalid": "That game could not be recorded.",
+      "recordFailed": "Could not record that game.",
+      "atLimit": "You have as many games on the go as this site allows at once.",
+      "notYours": "You did not play that game.",
+      "stillPlaying": "That game is still being played.",
+      "signInAgain": "Sign in to play again.",
+      "fewerMoves": "That game has fewer moves.",
+      "lostOnTime": "A turn in that position was lost on time, so it can only be continued with a clock.",
+      "signInSomeone": "Sign in to play someone.",
+      "openingNotShared": "That game was played under an opening a shared game cannot use, so it cannot be continued or played again here.",
+      "limit": "You have {count} games on the go, and {limit} at once is the limit here — finish or resign one before taking on another.",
+      "notOurs": "{variant} is not a game this site has.",
+      "wrongLength": "{variant} is played to {length} in a row, not {asked}. A game written with the wrong length has taken its rules from somewhere else.",
+      "wontFit": "{length} in a row will not fit on a {size}×{size} board, so nobody could ever win.",
+      "notThatSize": "{variant} is not played on {size}×{size}. It plays on: {sizes}."
+    },
+    "colourFailed": "Could not change that colour.",
+    "notYourTurn": "It is not your turn.",
+    "offer": {
+      "acceptFailed": "Could not accept that game.",
+      "declineFailed": "Could not decline that game.",
+      "withdrawFailed": "Could not withdraw that offer.",
+      "none": "No such offer.",
+      "answered": "That offer has already been answered.",
+      "own": "That is your own offer — it is waiting on somebody else.",
+      "noSeat": "That offer has no seat to take."
+    },
+    "reaction": {
+      "noMove": "That move has not been played.",
+      "invalid": "Invalid reaction."
+    },
+    "applause": {
+      "signIn": "Sign in to leave a mark.",
+      "notAMark": "That is not one of the marks.",
+      "onceFinished": "A game is applauded once it is finished.",
+      "failed": "Could not leave that mark."
+    },
+    "verdict": {
+      "choice": "Up, down, or neither.",
+      "waitOver": "Wait until the game is over.",
+      "failed": "Could not record that."
+    },
+    "settings": {
+      "started": "The first stone is down, so the rules are fixed.",
+      "settled": "Somebody has taken the other seat, so the rules are what they agreed to.",
+      "differentGame": "The game is in this match's address, so it cannot be changed. Cancel this board and set up the game you want.",
+      "notApplied": "Those rules could not be applied.",
+      "failed": "Could not change those rules.",
+      "boardSize": "Not a board size this game offers."
+    },
+    "sit": {
+      "words": "Those four words do not match that name.",
+      "failed": "Could not take that seat.",
+      "handBackFailed": "Could not hand the board back.",
+      "already": "You already have a seat at this board.",
+      "whichSeat": "Both seats are free — say which one you are taking.",
+      "needName": "A seat needs a name on it.",
+      "taken": "That seat has been taken.",
+      "justTaken": "Somebody else just took that seat.",
+      "postedOwn": "You posted this seat — it is waiting for somebody else."
+    },
+    "clock": {
+      "none": "This game has no clock.",
+      "ownMove": "It is your move; time is given to the other side.",
+      "giveFailed": "Could not give time.",
+      "notUp": "Their time is not up yet.",
+      "notTheirs": "It is your move, not theirs.",
+      "invalidClaim": "Invalid claim.",
+      "claimFailed": "Could not claim that."
+    },
+    "table": {
+      "none": "No such table.",
+      "noneOrNoSeat": "No such table, or no seat of yours at it.",
+      "over": "That table is over.",
+      "signInPlay": "Sign in to play.",
+      "signInSet": "Sign in to set a table.",
+      "endRefused": "A table can be ended before its first move, or once a turn has waited a week on somebody else.",
+      "endFailed": "Could not end that table.",
+      "leaveFailed": "Could not leave that table.",
+      "moveShape": "How many moves the page had seen, a seat and a move.",
+      "moveFailed": "Could not make that move.",
+      "readFailed": "Could not read that table.",
+      "setShape": "A game, its board and its seats.",
+      "seatKinds": "Each seat is you, a buddy, a link or a computer.",
+      "setFailed": "Could not set that table.",
+      "keptShape": "A game, how it stands, and who sat where.",
+      "notOneDevice": "That game is not played on one device here.",
+      "winnerAbsent": "A winner who was not at the table.",
+      "retiredGoing": "This game was started on a version of the game that has since changed, so it cannot be shown or played on. Anybody at the table can end it, or leave it.",
+      "retiredOver": "This game was started on a version of the game that has since changed, so it cannot be shown or played on. Who sat at it and how it ended are shown here.",
+      "badCount": "That game is not played by that many.",
+      "seatOne": "Seat 1 is yours.",
+      "oneSeat": "You can sit in one seat.",
+      "noComputer": "That game has no such computer player.",
+      "childLink": "A member under 13 invites buddies by name rather than by a link anybody could open.",
+      "oneBuddySeat": "Each buddy can sit in one seat.",
+      "notThatSize": "That game is not offered at that size.",
+      "askBuddies": "You can ask the people on your buddy list.",
+      "movedOn": "The table moved on.",
+      "notAMove": "That is not a move in this game.",
+      "notAllowed": "That move is not allowed.",
+      "seatIgnored": "Somebody at that table is not taking games with you.",
+      "seatChild": "A player at that table is under 13, so only the people on their own buddy list can sit with them.",
+      "capYou": "You are at {most} tables already. Finish or end one first.",
+      "capThem": "Somebody you asked is at {most} tables already."
+    },
+    "buddy": {
+      "readFailed": "Could not read the buddy list.",
+      "which": "Which member?",
+      "addFailed": "Could not add that buddy.",
+      "removeFailed": "Could not remove that buddy."
+    },
+    "ignore": {
+      "readFailed": "Could not read the ignore list.",
+      "addFailed": "Could not ignore that member."
+    },
+    "message": {
+      "signIn": "Sign in to write to somebody.",
+      "shape": "A message needs somebody to go to and something to say."
+    },
+    "players": {
+      "invalid": "Invalid autocomplete parameters.",
+      "failed": "Could not load player suggestions."
+    },
+    "ladder": {
+      "failed": "Could not load the ladder."
+    },
+    "member": {
+      "none": "No such member.",
+      "endingsGame": "Which game?",
+      "endingsOutcome": "Won, lost or all?",
+      "endingsFailed": "Could not read those games.",
+      "notTaking": "That member is not taking games from you.",
+      "childBuddiesOnly": "This player is under 13, so only the people on their own buddy list can offer them a game."
+    },
+    "name": {
+      "short": "At least two characters.",
+      "letters": "Letters, numbers and single spaces.",
+      "wontDo": "That name will not do.",
+      "notFree": "That name is not free: somebody here goes by it, it is kept for a remembered player, or a record already stands under it.",
+      "failed": "Could not change the name.",
+      "remembered": "That name is kept for a player who is remembered here."
+    },
+    "me": {
+      "keepLength": "Not a length this site offers.",
+      "noAccount": "There is no account behind this session.",
+      "timeZone": "Unknown time zone.",
+      "notDates": "Those are not dates.",
+      "awayAllowance": "Only {days} away days a year; {used} used.",
+      "awayRange": "The range must end after it starts."
+    },
+    "remove": {
+      "signIn": "Sign in to remove your account.",
+      "shape": "Say whether your name stays on your old games, and type the confirmation.",
+      "notConfirmed": "That is not what the box asks for, so nothing was removed.",
+      "signInAgain": "Sign in with Google again first, so we know it is you asking.",
+      "failed": "Your account could not be removed, and it may be only part way. Write to us and we will finish it."
+    },
+    "phrase": {
+      "keepOrDrop": "Keep a word or take one back, not both at once.",
+      "notAPick": "That is not a pick.",
+      "expired": "That pick has expired. Start again — it takes half a minute.",
+      "noSecret": "This site cannot set a phrase: no signing secret.",
+      "drawFailed": "Could not offer any words.",
+      "readFailed": "Could not read that.",
+      "writeDown": "Write the four words down somewhere first, then tick the box.",
+      "notFinished": "That is not a finished phrase.",
+      "expiredChoose": "That pick has expired. Choose four words again — it takes half a minute.",
+      "needFour": "That phrase is not finished: four words are needed.",
+      "notFromList": "Those are not four words from the list.",
+      "setFailed": "Could not set those words.",
+      "removeFailed": "Could not remove those words.",
+      "noAccountRead": "No account to read.",
+      "noAccountSet": "No account to set a phrase on.",
+      "noAccountChange": "No account to change.",
+      "notAPhrase": "That is not a phrase.",
+      "wrongCount": "A phrase is four words; this one has {count}.",
+      "notAWord": "One of those is not a word.",
+      "notOffered": "\"{word}\" is not one of the words offered."
+    },
+    "invite": {
+      "signIn": "Sign in to invite someone.",
+      "notEmail": "That does not look like an email address.",
+      "child": "Members under 13 can share the link themselves, but the site does not send invitations by email for them.",
+      "createFailed": "Could not create an invitation."
+    },
+    "mail": {
+      "badForm": "Expected a form.",
+      "nothingToStop": "That link does not stop anything.",
+      "choose": "Stop this kind of email, or all of it.",
+      "failed": "Could not record that. Please write to {address} and it will be done by hand.",
+      "stopped": "Stopped."
+    },
+    "kept": {
+      "needAccount": "Keeping a game in your history needs an account.",
+      "badId": "Not a kept game's id.",
+      "otherGame": "That id is another game's.",
+      "failed": "Could not keep that game."
+    },
+    "houseki": {
+      "notCounted": "Only a level or the Daily is counted.",
+      "notAGame": "That is not a game.",
+      "noDaily": "This game has no Daily.",
+      "noLevel": "There is no such level.",
+      "notThatLevel": "That is not a game of that level.",
+      "notWon": "That game was not won.",
+      "notToday": "That is not today's Daily.",
+      "dailyNotFinished": "That Daily is not finished.",
+      "wouldNotReplay": "The game could not be played again from its start.",
+      "needAccount": "Counting a win for points needs an account.",
+      "shape": "A Houseki game, what was won, and the game's own save.",
+      "recordFailed": "Could not record that win."
+    },
+    "session": {
+      "invalid": "Invalid sign-in.",
+      "failed": "Could not sign in.",
+      "codeNotAccepted": "That code was not accepted.",
+      "cannotIssue": "This deployment cannot issue sessions."
+    },
+    "embed": {
+      "invalidSummary": "Invalid summary parameters.",
+      "summaryFailed": "Could not load the summary."
+    },
+    "race": {
+      "notIn": "You are not in this race.",
+      "answerShape": "The answer, as a grid.",
+      "finishFailed": "Could not record that finish.",
+      "giveUpFailed": "Could not give up.",
+      "onlyHost": "Only the race's host can offer its other seat.",
+      "seatTaken": "The other seat is already taken.",
+      "toBuddy": "A race is offered to one of your buddies.",
+      "needAccount": "Racing needs an account.",
+      "offerWho": "Which member to offer the seat to.",
+      "offerFailed": "Could not offer that race.",
+      "startFailed": "Could not start.",
+      "shape": "A puzzle, its size, level and seed, the givens and the answer.",
+      "makeFailed": "Could not make that race."
+    },
+    "puzzle": {
+      "notSeed": "Not a seed.",
+      "noLevel": "No {level} {kind}.",
+      "noAllowance": "No such Check allowance.",
+      "keepNeedsAccount": "Keeping a puzzle needs an account.",
+      "runShape": "A puzzle, its size, level and seed, and what is written on it.",
+      "noKindAt": "No {kind} at {size}.",
+      "notGridSize": "Not a grid of that size.",
+      "tooManyGuesses": "More guesses than that puzzle has.",
+      "keepFailed": "Could not keep that puzzle.",
+      "solveNeedsAccount": "Solving for XP needs an account.",
+      "solveShape": "A puzzle, its size and level, the givens and the answer.",
+      "notDeal": "Not the deal of that seed.",
+      "notCube": "Not the cube of that seed.",
+      "moreChecks": "More checks than the allowance.",
+      "noClock": "No clock to run out: this puzzle was not played on one.",
+      "notHold": "Not what a puzzle of that size could hold.",
+      "afterClock": "Solved after its clock ran out.",
+      "notOver": "Not over: {reason}.",
+      "notSolved": "Not solved: {reason}.",
+      "noHelp": "No help is offered on this puzzle.",
+      "noExplosions": "This level has no explosions to ease.",
+      "recordFailed": "Could not record that puzzle.",
+      "tsunagiShape": "A size and a level.",
+      "noTsunagiLevel": "No level {level} at {size}×{size}.",
+      "attemptNeedsAccount": "Counting attempts on an account needs one.",
+      "attemptFailed": "Could not count that attempt."
+    },
+    "query": {
+      "invalid": "These listing filters are not valid: {names}.",
+      "theQuery": "the query",
+      "noMember": "No member has the id \"{id}\", so these listing filters are not valid: {param}."
+    },
+    "record": {
+      "offBoard": "A move falls outside the board.",
+      "winnerMismatch": "The winner must match the result.",
+      "sharedPoint": "Two moves share an intersection."
+    },
+    "match": {
+      "posted": "A match of {games} games needs somebody named to play; a posted seat could be taken for one game and not the rest.",
+      "hotSeat": "A match of {games} games is between two players, not two chairs at one screen.",
+      "fresh": "A match of {games} games starts fresh; a rematch or a fork keeps the colours it came from.",
+      "needNamed": "A match of {games} games needs somebody named to play."
+    },
+    "credentials": {
+      "phraseLast": "Your four words are the only way into this account. Add a recovery email address first, and then they can go.",
+      "emailLast": "That address is the only way into this account. Set four words first, and then it can go."
+    },
+    "notConfigured": {
+      "title": "Not configured",
+      "heading": "This deployment is not configured",
+      "body": "Something this site needs in order to run safely is missing or wrong. If you are the operator: check the environment configuration and redeploy."
+    }
+  }
+}

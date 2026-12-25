@@ -1,0 +1,1434 @@
+{
+  "learn.pageTitle": {
+    "of": "2118cbc10988",
+    "back": "Learn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.lead": {
+    "of": "5a5a47f844a9",
+    "back": "{learn}: the shapes that win, the moves that force, and the mistakes everyone makes once.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.tabsLabel": {
+    "of": "3a860eab7cc7",
+    "back": "How to show the games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.crumb": {
+    "of": "2118cbc10988",
+    "back": "Learn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cubePageTitle": {
+    "of": "4e49fb77b78d",
+    "back": "Solve the cube",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.title": {
+    "of": "cfd08ac225db",
+    "back": "Five in a row, from the first stone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.summary": {
+    "of": "78de49c5426f",
+    "back": "Threats, shapes and tempo: the ideas every gomoku family game is built on.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.threatsH": {
+    "of": "f65d6960d02a",
+    "back": "The game is about threats, not lines",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.threatsA": {
+    "of": "c31ffc24daa5",
+    "back": "Nobody wins by quietly building a five. A five is the end of a sequence of threats the opponent had to answer, each one leaving them a little less choice. Think in threats and the board starts to read itself.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.threatsB": {
+    "of": "2464072f0f27",
+    "back": "A four (四) is one stone short of five: four in a row with at least one open end, or four with a gap. It must be blocked at once or it is five. An open three (活三, live three) is three in a row, or three with one gap, with both ends open and room beyond: it must be answered now, because next move it becomes an open four (活四), which has two ends to block and only one stone to block with. That is the whole ladder: three forces, four forces harder, open four wins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "learn.five.shapesH": {
+    "of": "7aba4b149f3d",
+    "back": "The shapes that win",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.shapesA": {
+    "of": "cd17266d8acb",
+    "back": "Four-three (四三): one stone makes a four and an open three at once. The four must be blocked; the three becomes an open four. This is the standard winning shape, and in Renju it is the only double black is allowed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.shapesB": {
+    "of": "968b8243876c",
+    "back": "Three-three (三三): one stone makes two open threes. Whichever is blocked, the other becomes an open four. Forbidden to black in Renju and to both in Omok, which tells you how strong it is.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.shapesC": {
+    "of": "ea34c8edaffb",
+    "back": "Four-four (四四): two fours at once. Unblockable. Forbidden to black in Renju.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.shapesD": {
+    "of": "efaf997db830",
+    "back": "A VCF, victory by continuous fours (四追い), is a sequence where every move is a four and the last is a four-three or a double. Because every move forces, the opponent never gets a free stone. Look for it whenever you have two or three stones near each other and the opponent has none.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.tempoH": {
+    "of": "ce98e71dd058",
+    "back": "Tempo and the free stone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.tempoA": {
+    "of": "e0d808a618a7",
+    "back": "The player who makes a threat chooses where the reply goes. The player who answers gets nothing for it. So the question after every move is: does this stone force a reply, and if not, what does the opponent get to do with their free stone?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.tempoB": {
+    "of": "a9947cc06b4a",
+    "back": "Defend with a stone that also threatens. A block that makes your own three is worth two moves. A block that makes nothing hands the initiative straight back.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.openingH": {
+    "of": "036d65598b3c",
+    "back": "The opening",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.openingA": {
+    "of": "d1d18c7db182",
+    "back": "Black’s first stone belongs in the centre; every line through tengen (天元) has the most room.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.openingB": {
+    "of": "1583e7b73aa4",
+    "back": "White’s first stone goes adjacent or diagonal to it. Too far away and black builds unopposed; too close and white gets tangled.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.openingC": {
+    "of": "d5b7befebbf8",
+    "back": "Plain Gomoku is a known black win with perfect play, which is why the serious rule sets restrict black (Renju), swap colours (Swap2) or push black’s second stone away (Pro). If you play the plain game for a game that matters, give white the first move now and then, or use an opening.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.readingH": {
+    "of": "0583a2ce4236",
+    "back": "Reading",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.readingA": {
+    "of": "2f193b141b0e",
+    "back": "Before you play, count the opponent’s threats on the board. If there is a four, block it. If there is an open three, block it unless you have a four of your own to play first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.readingB": {
+    "of": "081f74fc24d2",
+    "back": "When blocking an open three, block the end that leaves your stone useful, usually the end nearer your own stones.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.readingC": {
+    "of": "1f3dceabfb5c",
+    "back": "A line with an enemy stone at one end is a dead three: it can become a four but never an open four. Do not spend moves answering it until it is a four.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.misereH": {
+    "of": "de6488c4b93c",
+    "back": "Misère Five: losing on purpose",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.misereA": {
+    "of": "8497ba8c0925",
+    "back": "Making five loses, so a four is a threat to the one who makes it: the opponent’s task is to leave you nothing but the fifth point. Keep your lines short and broken, and force your opponent’s to grow.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.five.misereB": {
+    "of": "032190be3a7d",
+    "back": "Parity decides the end. The board fills, and whoever is forced to complete a five loses; a full board with no five goes to the opener. Count the safe points late in the game as you would in Notakto.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.renju.title": {
+    "of": "5ddc09653735",
+    "back": "Renju: playing black with your hands tied",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.renju.summary": {
+    "of": "b959524fa8c1",
+    "back": "What the forbidden shapes take from black, what white does with them, and the openings.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.renju.restrictH": {
+    "of": "b057540e9829",
+    "back": "Black’s restrictions are white’s weapon",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.renju.restrictA": {
+    "of": "eae37b40df55",
+    "back": "Black may not make a double three, a double four or an overline. White may do all three, and white’s overline wins. The point of the rules is that black’s first-move advantage is worth about that much, so the two sides end up even.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.renju.restrictB": {
+    "of": "0d27d59af02e",
+    "back": "For white this means one thing above all: force black towards forbidden points. A point black is not allowed to play is a point white does not have to defend. Set up your shape so that the stone black needs next makes a three-three, and black cannot play it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "learn.renju.threeH": {
+    "of": "6a6d5fe192db",
+    "back": "What a three is, precisely",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.renju.threeA": {
+    "of": "4cae6c6c56a9",
+    "back": "A three counts only if it can become a straight four with one more stone, and that stone must itself be a legal move for black. A three whose only completion is forbidden is not a three, and does not count towards a double.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.renju.threeB": {
+    "of": "2ad181f087c0",
+    "back": "A four is any line one stone short of exactly five. A straight four with two open ends is one four, not two.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.renju.threeC": {
+    "of": "64bb0a5fe8bd",
+    "back": "A five wins at once even if the same stone would also have made a forbidden shape.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.renju.threeD": {
+    "of": "6067eca70bb5",
+    "back": "The board marks black’s forbidden points with a cross. Learn to see them before the marks appear; that is the skill the game is testing.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.renju.openingsH": {
+    "of": "749124dac3bd",
+    "back": "The openings",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.renju.openingsA": {
+    "of": "008c5cbbab26",
+    "back": "The RIF opening restricts the first three moves: tengen, then the central 3×3, then the central 5×5. White may then swap colors. All 26 resulting openings have names and known evaluations. In direct openings White's stone lies on the same row or column as tengen, and in indirect openings it lies diagonally. The two play quite differently.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.renju.openingsB": {
+    "of": "448442d954c4",
+    "back": "The fourth move is white’s free choice and decides the character of the game. In tournament play black then offers two fifth moves and white removes one; here that step is not enforced, so black simply plays the fifth.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.renju.openingsC": {
+    "of": "d256d1e13d31",
+    "back": "A good habit for white in a swap: take black in the balanced openings and white in the sharp ones, since black’s forbidden points bite hardest when the position is sharp.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.renju.protocolsH": {
+    "of": "0338c88735e4",
+    "back": "The opening protocols, and which are here",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.renju.protocolsA": {
+    "of": "3ab192e9845e",
+    "back": "Renju has spent a century balancing its opening, and the protocols are its history. Three are playable here. RIF (連珠国際連盟ルール) confines the first three stones and lets white swap. Sakata (坂田ルール) is RIF with a single fifth move that must stay inside the central 7×7, which takes away black’s sharpest fifth stones. Tarannikov nests the first five stones in the 1×1, 3×3, 5×5, 7×7 and 9×9 and offers a swap after every one of them, so any stone that tips the balance is simply handed to the other player.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.renju.protocolsB": {
+    "of": "2582f864a36f",
+    "back": "Three more are not built yet, because they all rest on one mechanism this board does not have: black putting down several candidate fifth moves and white removing all but one. Yamaguchi has black declare, before the swap, how many fifth moves it will offer. Soosyrv-8 declares the number after white’s fourth stone, up to eight, and then offers the swap. Taraguchi-10 is Tarannikov’s nested squares with a swap after each of the first four stones, after which white may instead demand ten fifth-move candidates. When the candidate mechanism arrives, all three come with it, along with the fifth-move pair in full RIF.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.caps.title": {
+    "of": "f85fc858c01a",
+    "back": "Ninuki-renju: two ways to win",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.caps.summary": {
+    "of": "fca7fa9de974",
+    "back": "Captures change the value of every shape. Threats can be taken apart, and pairs are points.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.caps.pairH": {
+    "of": "4ed33c31e9c6",
+    "back": "Never leave a pair with an open end",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.caps.pairA": {
+    "of": "c34d10109d36",
+    "back": "Two of your stones side by side with an empty point at one end and an enemy stone at the other are a capture waiting to happen. Every pair you make, ask where the flank is. Three in a row cannot be captured, which makes a three far safer than a pair.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.caps.pairB": {
+    "of": "4633128a62a4",
+    "back": "Moving into a flanked position is safe: only the stone that closes the trap captures. So a pair between two enemy stones is not in danger; it is the empty end you watch.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.caps.defenceH": {
+    "of": "150446d7fbd5",
+    "back": "Capture as defence",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.caps.defenceA": {
+    "of": "9103e502dd3c",
+    "back": "A four can be broken by capturing one of its stones. Before you block a four, look for the capture: it takes the stone away and brings you one captured pair closer to winning.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.caps.defenceB": {
+    "of": "e180f19d9ec6",
+    "back": "An open three built from a pair plus one can often be captured out of existence rather than blocked.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.caps.defenceC": {
+    "of": "ad3444174f46",
+    "back": "Five pairs win outright. At four captures, every capture threat is as forcing as a four.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "learn.caps.proH": {
+    "of": "91af6ab6d204",
+    "back": "The Pro opening",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.caps.proA": {
+    "of": "2be7ae06dfc5",
+    "back": "Black’s second stone must leave the central 5×5. It is the tournament rule for a reason: the first player’s advantage is larger in the capture game than in plain gomoku, and the exclusion takes some of it back.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.caps.sannukiH": {
+    "of": "3afa37ce950b",
+    "back": "Sannuki-renju: triples fall too",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.caps.sannukiA": {
+    "of": "8e2f4b6bd68c",
+    "back": "Three in a row is no longer safe. A three with an empty point at one end and an enemy stone at the other is exactly as exposed as a pair. Only a four cannot be taken.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.caps.sannukiB": {
+    "of": "cda3632a880f",
+    "back": "The count is in stones, fifteen to win. A triple is worth half again a pair, so an opponent who has left a three flanked is the first thing to look at.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.caps.sannukiC": {
+    "of": "9dc566e26f68",
+    "back": "Because threes are capturable, an open three is a weaker threat than in the pair game: your opponent may answer it by taking it, and gain three stones. Build fours from pairs plus one rather than from threes plus one where you can.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.six.title": {
+    "of": "4f40e87eb355",
+    "back": "Connect6: two stones a turn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.six.summary": {
+    "of": "6afb65c4e992",
+    "back": "Threats arrive in pairs, and a line of four with open ends takes both stones to block.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "learn.six.countH": {
+    "of": "3d78738d3a67",
+    "back": "Count threats in twos",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.six.countA": {
+    "of": "6272ddfd3875",
+    "back": "You place two stones, so you can block two things or make two things. An opponent’s shape that needs three blocks is unblockable.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.six.countB": {
+    "of": "d84cc9e1cb6d",
+    "back": "Four in a row with both ends open needs two stones to block: the opponent has exactly two. Four with both ends open plus any other threat wins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.six.countC": {
+    "of": "e451ec71e615",
+    "back": "Five in a row with one open end is a single threat. Do not panic at it; one stone blocks it and the other is free.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.six.shapeH": {
+    "of": "4490ce3ca65b",
+    "back": "Shape",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.six.shapeA": {
+    "of": "917e64dbaf34",
+    "back": "Because you place pairs, connected shapes matter more than in gomoku. Two stones with a gap between them are a potential four in two moves; keep your stones near each other and force the opponent to spend both stones on defence each turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.drops.title": {
+    "of": "e026819e71f1",
+    "back": "The drop family: gravity is the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.drops.summary": {
+    "of": "563fb73eb2b9",
+    "back": "Columns, parity and the threats you set up for later.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.drops.storedH": {
+    "of": "d75fe7b4fe61",
+    "back": "Threats are stored, not played",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.drops.storedA": {
+    "of": "42dadc6022ab",
+    "back": "A threat in a drop game is an empty point that would complete your four, sitting above stones that have not been played yet. It cannot be taken until the column fills to just beneath it. So the game is about which threats are stacked where, and who is forced to fill the column below.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.drops.storedB": {
+    "of": "e70d8a17845a",
+    "back": "Two of your threats in the same column, one directly above the other, is decisive: whoever fills to the lower one loses it, and the other side then has the upper. Two threats in adjacent columns on the same row are nearly as good.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.drops.parityH": {
+    "of": "1169ec708cfd",
+    "back": "Parity",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.drops.parityA": {
+    "of": "29fcfa30c5df",
+    "back": "On a board with an odd number of columns, the player who moved first will fill the last point of an odd row and the second player the last point of an even row, if the rows fill in turn. So threats on odd rows favour one side and even rows the other. Count the rows from the bottom and remember which are yours.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "learn.drops.parityB": {
+    "of": "f6b2d74c37e9",
+    "back": "The middle column is worth the most: on a board seven wide, every four across or on a diagonal passes through it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "learn.drops.variantsH": {
+    "of": "25a7b302854e",
+    "back": "The variants",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.drops.variantsA": {
+    "of": "1cb6c7eff7e1",
+    "back": "Ring Drop: the edges join. A three at the right edge threatens the left; do not think of the sides as safe.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.drops.variantsB": {
+    "of": "97562f41abe1",
+    "back": "Hole Drop and Hot Drop: the random squares change parity for their column. Work out which rows they push your threats onto before you commit to a plan on that side.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.drops.variantsC": {
+    "of": "41f61f8c0f23",
+    "back": "Clear Drop: a full bottom row vanishes and everything drops. A stored threat one row up becomes playable at once, and one on the bottom row disappears. Time the clearing.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.drops.variantsD": {
+    "of": "250c44c11f83",
+    "back": "Giveaway Drop: play away from lines. The rule against playing on top of the opponent’s last stone means you cannot be forced into a four by a single column; count the safe moves left, as in a game of nim.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.drops.variantsE": {
+    "of": "ca338f2a0ab9",
+    "back": "Edge Drop: the board fills from the outside in. Lines along the edges come early; lines through the centre come last, and the centre is where the game is decided.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.drops.variantsF": {
+    "of": "173936aa2191",
+    "back": "Worm Drop: the two wormhole mouths join the board to itself. A line that reaches one mouth carries on from the other in the same direction, so a column or diagonal far from your stones may be next to them. Read every line through the mouths before you call a position safe.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.twist.title": {
+    "of": "86793551943b",
+    "back": "Twist Five and Twist Four: the board moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.twist.summary": {
+    "of": "74ee6e2f1bc6",
+    "back": "Think in quadrants, and never rely on a line that a single turn undoes.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.twist.edgeH": {
+    "of": "6ff18067613d",
+    "back": "A line across a quadrant edge is easily broken",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "learn.twist.edgeA": {
+    "of": "323780f2fd80",
+    "back": "Every turn ends with a quadrant rotating. A line that crosses from one quadrant into another can be broken by turning either. A line that lives inside one quadrant survives every turn of the other three, and turning its own quadrant only moves it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.twist.edgeB": {
+    "of": "8a9c123dd6a7",
+    "back": "So the strong shapes are the ones inside a quadrant, especially the centre cell of a 3×3 quadrant, which does not move at all when the quadrant turns. On the 6×6 board those four centre points are the anchors of every plan.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.twist.turnH": {
+    "of": "70afe0181081",
+    "back": "Use the turn on your own move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.twist.turnA": {
+    "of": "7afae6260544",
+    "back": "You place, then turn. Placing a stone that will line up after the turn is the basic tactic: the stone goes down where the line will be, not where it is.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.twist.turnB": {
+    "of": "9ce701d99347",
+    "back": "Turning to break the opponent’s line is defence; turning to complete your own is attack. The best turns do both.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.twist.turnC": {
+    "of": "fb91e2f7957d",
+    "back": "Five for both at once is a draw. When you are losing, look for a turn that makes their five and yours together.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.title": {
+    "of": "bbce72e0999b",
+    "back": "Trap Three, Square Four, tic-tac-toe and the trick games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.summary": {
+    "of": "a165ac2471f2",
+    "back": "Games short enough to read to the end, and what reading to the end feels like.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.trapH": {
+    "of": "8254354fbe92",
+    "back": "Trap Three",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.trapA": {
+    "of": "29e054559130",
+    "back": "Every stone you place narrows what you can play next: a stone that would make three of your own, and not four, is illegal for you in practice, because it loses. Count your safe moves, and count your opponent’s.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "learn.small.trapB": {
+    "of": "139f4295e4f3",
+    "back": "The winning idea is to leave your opponent with no safe move. On a 5×5 board that comes quickly. Play towards a position where every empty point makes a three for them and a four for you.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.trapC": {
+    "of": "490755351287",
+    "back": "Four is safe to make and wins. A line of two with both ends open is a threat to make four in two moves; but it is also a trap for you if the only continuation makes three. Check both.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.squareH": {
+    "of": "704cf0e2eee8",
+    "back": "Square Four",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.squareA": {
+    "of": "048142aaf91b",
+    "back": "The 2×2 square is the quiet win. Three pieces in an L shape threaten a square in one move; the opponent must sit on the fourth point or move a piece into it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.squareB": {
+    "of": "e3b162258f30",
+    "back": "In the placing phase, spread out enough to threaten both a line and a square. In the sliding phase, every move both leaves a point and takes one: look at what the piece you move stops guarding.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.squareC": {
+    "of": "ceb1bf336fa1",
+    "back": "The game is a draw with perfect play. Wins come from the opponent guarding the line and forgetting the square, or the other way round.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.tttH": {
+    "of": "3ce19d7118bf",
+    "back": "Tic-tac-toe",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.tttA": {
+    "of": "776c34dec138",
+    "back": "Playing the first move in the center or a corner is strong: if the opponent plays the center, only a corner is a safe response; if the opponent plays a corner, only the center is a safe response. Playing the first move on an edge is weakest, but it still draws if both sides play correctly.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "learn.small.tttB": {
+    "of": "c86e69578ccb",
+    "back": "The only winning idea is the fork: a move that makes two lines of two at once. Every drawing strategy is a list of forks to prevent.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.tttC": {
+    "of": "cb6bf7a7912a",
+    "back": "It is always a draw between players who know that. That is the lesson, and the reason the bigger boards exist.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.wildH": {
+    "of": "14327328d90f",
+    "back": "Wild tic-tac-toe",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.wildA": {
+    "of": "0427bd448d83",
+    "back": "You may place either colour, and a line of either wins for whoever completes it. So a line of two of any colour with an open end is a threat to you and a threat to your opponent equally: whoever moves next takes it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.wildB": {
+    "of": "36b7e3e37e20",
+    "back": "Never leave a two with an open end on your opponent’s turn unless you are forced to. The first player wins with the centre, followed by correct play; the second player’s task is to keep every line at one stone or full.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.notaktoH": {
+    "of": "2722e4b305ce",
+    "back": "Notakto",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.notaktoA": {
+    "of": "5f55c2ab9af1",
+    "back": "Every stone is black, and three in a row loses. Think of the board as a set of lines that are alive (two empty points or more, no three possible yet) and dead.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.notaktoB": {
+    "of": "59342be3eebd",
+    "back": "On one 3×3 board the first player wins with correct play, but only by starting in the centre. Count the safe moves left after each of your candidates; the player who runs out first loses, so leave an even number.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "learn.small.makerH": {
+    "of": "fcb426345a8d",
+    "back": "Maker and Breaker",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.makerA": {
+    "of": "8ce504ae9260",
+    "back": "The Maker wants any five of one colour, whoever placed it; the Breaker wants a full board without one. The Breaker’s job is easier to describe than to do: every open four of either colour must be answered with the other colour at once.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.makerB": {
+    "of": "d5871e8cd99b",
+    "back": "As Maker, build two-colour threats: a black four and a white four that share no point cannot both be blocked in one move. As Breaker, place stones where they cut two lines of different colours at once, and keep every line mixed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.small.makerC": {
+    "of": "75a823eaab66",
+    "back": "On the 6×6 board the Maker is generally thought to have the edge, which is why the site lets the players change seats between games.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.pieces.title": {
+    "of": "5b86fc98cf6e",
+    "back": "Domino Five and Block Five: placing the pieces in order",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.pieces.summary": {
+    "of": "2b4732c71f7e",
+    "back": "You both see the same pieces coming. The game is in what you do with a piece you would rather not have.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.pieces.queueH": {
+    "of": "248afaf9c1f2",
+    "back": "Read the queue before the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.pieces.queueA": {
+    "of": "243a8ffcc41a",
+    "back": "Both players get the same run of pieces, and the next three are shown. So you know what your opponent will have to lay, and they know yours. A white-white domino in black’s hand is not a disaster if black lays it where white’s stones cannot use it: on the far side of the board, or into a line black has already blocked.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.pieces.queueB": {
+    "of": "283b9333b910",
+    "back": "Plan two pieces ahead. If the piece after next is good for you, place the current one to make room for it where it will count.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.pieces.cutsH": {
+    "of": "e919c71b7f85",
+    "back": "Every piece cuts both ways",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.pieces.cutsA": {
+    "of": "54c9522dff20",
+    "back": "A piece carrying the opponent’s colour can complete the opponent’s five, and then the opponent wins whoever laid it. Before you lay, check every cell of the piece against the opponent’s lines, not only your own.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.pieces.cutsB": {
+    "of": "ce1b3560c434",
+    "back": "A piece carrying both colours can be laid so that your stone extends your line while the opponent’s stone lands on a dead point: next to the edge, or on a line already blocked.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.pieces.cutsC": {
+    "of": "1ed0611b10f3",
+    "back": "In Block Five, singles are the scarce resource. A single fills the one gap a four needs, or blocks the one gap the opponent’s four needs. Spend them on decisions, never on tempo.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.pieces.nothingH": {
+    "of": "bc5767af83da",
+    "back": "When nothing fits",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.pieces.nothingA": {
+    "of": "f908fa10c6d8",
+    "back": "Late in the game the board runs out of room for the larger shapes and the turn passes. Two passes in a row end it as a draw. If you are ahead on the board, keep it tidy so your pieces still fit; if you are behind, a crowded board and a draw may be the best result available.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.holdTitle": {
+    "of": "d428c6941ef9",
+    "back": "Hold it white side down",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.holdAim": {
+    "of": "0e830a976ec7",
+    "back": "Turn the whole cube so white is underneath. Every step after this is written for the cube held this way.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.holdHow": {
+    "of": "b809fa0a5c1a",
+    "back": "On a 3×3 the white centre goes on the bottom; the centres never move, so they say which colour each face will be. A 2×2 has no centres: hold it with a white sticker underneath its back-left corner, and build round that corner.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.crossTitle": {
+    "of": "bda47a52db4b",
+    "back": "The white cross",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.crossAim": {
+    "of": "7a12606fa01b",
+    "back": "Put the four white edges round the white centre, each with its other colour matching the centre beside it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.crossHow": {
+    "of": "463fec67a99a",
+    "back": "One edge at a time, turn faces to bring it down under its own centre. There is no algorithm to learn here: it is worked out by eye, and the turns shown are one way to do it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.cornersTitle": {
+    "of": "5c6ccfe5dc44",
+    "back": "The white corners",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.cornersAim": {
+    "of": "e1e16224c509",
+    "back": "Put the four white corners in, finishing the whole white layer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.cornersHow": {
+    "of": "45e13e6fd587",
+    "back": "Turn the top until a corner sits above the place it belongs, then repeat R U R' U' from that side until it drops in, white facing down. Each repeat turns it a further third of a turn, so it takes one, three or five.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.layerTitle": {
+    "of": "60fcddc9934b",
+    "back": "The first layer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.layerAim": {
+    "of": "238b43fd1694",
+    "back": "Put the other three white corners in round the one you are holding, each matching its neighbours.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.layerHow": {
+    "of": "b9de4aab28d8",
+    "back": "A 2×2’s first layer is its whole bottom. Turn the top, the right and the front, one face at a time, to bring each corner down beside the ones already home.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.middleTitle": {
+    "of": "4f53d9871741",
+    "back": "The middle layer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.middleAim": {
+    "of": "84d2f0f17cc0",
+    "back": "Put the four middle edges in, finishing the first two layers.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.middleHow": {
+    "of": "3cb0b006b3e5",
+    "back": "Find an edge on top with no yellow, turn the top so its front colour matches the centre below, then send it right or left with the algorithm for that side.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.yCrossTitle": {
+    "of": "3c262d615512",
+    "back": "The yellow cross",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.yCrossAim": {
+    "of": "0a616bc680ea",
+    "back": "Make a yellow cross on top. The edges need not match their sides yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.yCrossHow": {
+    "of": "6ab44d5ae8b3",
+    "back": "Hold a yellow line running left to right, or a corner shape pointing to the back left, and do F R U R' U' F'. A dot takes it three times, a corner shape twice, a line once.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.yFaceTitle": {
+    "of": "1ce423aec912",
+    "back": "The yellow face",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.yFaceAim": {
+    "of": "47ead2f72557",
+    "back": "Turn every yellow sticker to face up.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.yFaceHow": {
+    "of": "725748fcec65",
+    "back": "Do the Sune, R U R' U R U2 R', with the top turned first. When one yellow corner is already up, hold it at the front left. Repeat until the whole top is yellow.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.yCornersTitle": {
+    "of": "4a9ab201516d",
+    "back": "The yellow corners",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.yCornersAim": {
+    "of": "02a64188cb4c",
+    "back": "Move the yellow corners round until each sits between its own colours.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.yCornersHow": {
+    "of": "99f9e6560798",
+    "back": "Find a corner already sitting between its own colours and hold it at the front left. The corner cycle, R' F R' B2 R F' R' B2 R2, moves the other three round it; once or twice puts them home.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.yEdgesTitle": {
+    "of": "5837e36e59e7",
+    "back": "The yellow edges",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.yEdgesAim": {
+    "of": "8e355916f436",
+    "back": "Cycle the last edges into place, and the cube is solved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.yEdgesHow": {
+    "of": "ede3a080b2ae",
+    "back": "Hold a finished side at the back, if there is one, and do the edge cycle, R U' R U R U R U' R' U' R2. Once or twice finishes it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.algCornerIn": {
+    "of": "0b65829ef852",
+    "back": "Corner in",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.algEdgeRight": {
+    "of": "043d76fa5987",
+    "back": "Edge to the right",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.algEdgeLeft": {
+    "of": "bd90ea61583d",
+    "back": "Edge to the left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.algYellowCross": {
+    "of": "3c262d615512",
+    "back": "Yellow cross",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.algSune": {
+    "of": "66fddfa72d26",
+    "back": "Sune",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.algCornerCycle": {
+    "of": "dbada54bacb9",
+    "back": "Corner cycle",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.algEdgeCycle": {
+    "of": "c1c15e176b33",
+    "back": "Edge cycle",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.guideLead": {
+    "of": "a2f1c06c4d6a",
+    "back": "The layer-by-layer method most people learn first: white on the bottom, then the middle, then yellow on top. Seven algorithms, each short, and a cube to practise every step on.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.notationHeading": {
+    "of": "1d228f051e41",
+    "back": "Reading the turns",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.notationA": {
+    "of": "ef07493220d7",
+    "back": "Each letter is a face, seen from the front: R right, L left, U up, D down, F front, B back. A letter alone turns that face clockwise, as you look at it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.notationB": {
+    "of": "d012eb55f1e1",
+    "back": "A mark after it, R', turns it anticlockwise. A 2 after it, R2, turns it halfway round.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.notationC": {
+    "of": "73a36fe1ef53",
+    "back": "x, y and z turn the whole cube the way R, U and F turn it: x brings the front up to the top, y spins it on the table, z tips the top over to the right. Turning the whole cube never counts as a move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.sizeLabel": {
+    "of": "e0eba9b76682",
+    "back": "Which cube",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.twoByTwo": {
+    "of": "2036dfe1198d",
+    "back": "A 2×2 has no middle layer and no edges, so it takes four of the steps: hold it, build the first layer, then the yellow face and the yellow corners with the 3×3’s own algorithms.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.practise": {
+    "of": "bdb39a49f43b",
+    "back": "Practise this step",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.practising": {
+    "of": "937cea4cd046",
+    "back": "Turn the cube until the step is done: drag a sticker to turn its layer, drag around the cube to look at it, or type the turns (x, y and z turn the whole cube).",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.lineUp": {
+    "of": "bacf94a105e2",
+    "back": "Line it up",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.showTurns": {
+    "of": "369af906a082",
+    "back": "Show the turns",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.turnFor": {
+    "of": "2d6c61e4f1d5",
+    "back": "Turn it for me",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.another": {
+    "of": "47e9e882469b",
+    "back": "Another cube",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.again": {
+    "of": "cc92cb4b8980",
+    "back": "Start again",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.done": {
+    "of": "5c7134d34920",
+    "back": "Done: that step is finished.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.playHeading": {
+    "of": "a2f7630bf9b7",
+    "back": "Then time yourself",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "learn.cube.play": {
+    "of": "67b528244421",
+    "back": "Once the steps come without looking, scramble one for real. On the play page, Show me how gives the next step whenever you are stuck; a solve that uses it scores no points.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "casual": {
+    "levels": "{quantity, plural, =1 {{count} Level} other {{count} Level}}",
+    "stories": "{quantity, plural, =1 {{count} Geschichte} other {{count} Geschichten}}",
+    "offered": "{levels} zum Alleinspielen.",
+    "boardLine": "{levels}. {board}",
+    "line": "{levels} zum Alleinspielen; ohne Wertung, in Ihrem Browser gespeichert.",
+    "source": "Auf {site}: allein gespielt, ohne Wertung und ohne Punkte",
+    "levelOf": "{word} {level} von {total}",
+    "cardGoing": "{word} {level} {going}",
+    "familyLine": "{count}, jeweils allein gespielt, ein bis zwei Minuten pro Level. Nichts hier wird gewertet oder gezählt; die Level, die Sie gewinnen, werden in diesem Browser gespeichert.",
+    "house": {
+      "alone": "Allein gespielt, mit einem Finger oder der Maus, auf einem Telefon wie an einem Schreibtisch. Nichts hier wird gewertet, und ein gewonnenes Level bringt keine Punkte und keine Erfahrung.",
+      "kept": "Dieser Browser speichert, welche Level Sie in jedem Spiel geschafft haben und in welchem Sie zuletzt waren. Wenn Sie die Daten der Website löschen oder auf einem anderen Gerät spielen, fangen Sie von vorn an.",
+      "physics": "Die Physik ist die des Karakuri-Pakets selbst und läuft in Ihrem Browser mit einem festen Zeitschritt von einer Sechzigstelsekunde und ohne Zufall darin, sodass ein Level jedes Mal und auf jedem Gerät gleich abläuft.",
+      "solved": "Jedes Level lässt sich gewinnen: Jedes wurde durch eine Suche oder durch Durchspielen bewiesen, bevor es behalten wurde.",
+      "restart": "„Neu starten“ beginnt das Level von vorn; „Aufgeben“ beendet es ungelöst; „Neue Partie“ geht zurück zur Levelwahl und lässt das, auf dem Sie waren, wie es ist."
+    }
+  }
+}

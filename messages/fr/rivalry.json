@@ -1,0 +1,76 @@
+{
+  "rivalry": {
+    "title": "Face à face",
+    "versus": "contre",
+    "wins": "Victoires",
+    "draws": "Parties nulles",
+    "games": "Parties",
+    "allGames": "Toutes les parties",
+    "lastPlayed": "Dernière partie",
+    "notYet": "Pas encore",
+    "streak": "Série",
+    "against": "contre {name}",
+    "unnamed": "Une personne",
+    "streakWon": {
+      "one": "{name} a gagné la dernière partie",
+      "other": "{name} a gagné les {count} dernières"
+    },
+    "streakDrawn": {
+      "one": "La dernière partie a été nulle",
+      "other": "Les {count} dernières ont été nulles"
+    },
+    "never": {
+      "you": "Vous et {name} n’avez jamais joué l’un contre l’autre",
+      "named": "{one} et {other} n’ont jamais joué l’un contre l’autre"
+    },
+    "neverGame": {
+      "you": "Vous et {name} n’avez encore jamais joué à {game}",
+      "named": "{one} et {other} n’ont encore jamais joué à {game}"
+    },
+    "gapMonths": {
+      "you": "Vous n’avez pas joué contre {name} depuis {count} mois",
+      "named": "{one} et {other} n’ont pas joué l’un contre l’autre depuis {count} mois"
+    },
+    "gapYear": {
+      "you": "Vous n’avez pas joué contre {name} depuis un an",
+      "named": "{one} et {other} n’ont pas joué l’un contre l’autre depuis un an"
+    },
+    "gapYears": {
+      "you": "Vous n’avez pas joué contre {name} depuis {count} ans",
+      "named": "{one} et {other} n’ont pas joué l’un contre l’autre depuis {count} ans"
+    },
+    "firstWin": {
+      "you": "Votre première victoire contre {name}",
+      "named": "{winner} remporte sa première victoire contre {loser}"
+    },
+    "firstLoss": {
+      "you": "{name} remporte sa première victoire contre vous"
+    },
+    "beaten": {
+      "you": "Vous avez battu {name} {count} fois de suite",
+      "named": "{winner} a battu {loser} {count} fois de suite"
+    },
+    "lostTo": {
+      "you": "Vous avez perdu contre {name} {count} fois de suite"
+    },
+    "drawnRun": {
+      "you": "Vos {count} dernières parties contre {name} ont été nulles",
+      "named": "Les {count} dernières parties entre {one} et {other} ont été nulles"
+    },
+    "allDrawn": {
+      "you": "Toutes les parties entre vous et {name} ont été nulles",
+      "named": "Toutes les parties entre {one} et {other} ont été nulles"
+    },
+    "tied": {
+      "you": "Vous et {name} êtes à égalité, {score}",
+      "named": "{one} et {other} sont à égalité, {score}"
+    },
+    "lead": {
+      "you": "Vous menez {score} devant {name}",
+      "named": "{leader} mène {score} devant {trailer}"
+    },
+    "behind": {
+      "you": "{name} mène {score} devant vous"
+    }
+  }
+}

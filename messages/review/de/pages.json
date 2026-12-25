@@ -1,0 +1,162 @@
+{
+  "pages.gamesWith": {
+    "of": "dc0a73f6f186",
+    "back": "Games with",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.everyGame": {
+    "of": "296f89469380",
+    "back": "every game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.diceTitle": {
+    "of": "f721db4acab5",
+    "back": "Dice roller",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.diceDescription": {
+    "of": "c285394ad14b",
+    "back": "Tap to roll one to ten dice, d4 to d100, with a bonus, advantage or disadvantage: the total, the exact odds, your roll history and your stats.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.diceIntro": {
+    "of": "84f0c13710c0",
+    "back": "Korokoro {kanji}, the sound of dice tumbling: tap the felt to roll one to ten dice, from a d4 to a d100, and read the odds of what you threw. Your rolls stay on this device.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.diceAbout": {
+    "of": "244fd137b43a",
+    "back": "Every roll comes from your device's cryptographic generator, so nobody, this site included, can predict or steer it; choose a seed under Randomness when a table wants to check a roll. Korokoro is open source under the MIT licence, on {github} and npm as {package}, for any site or game that wants dice.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.historyDescription": {
+    "of": "584bff5f2e8c",
+    "back": "Every game played, with the stones in the order they were laid.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releasesTitle": {
+    "of": "432880c8a0d3",
+    "back": "What's new",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releasesLead": {
+    "of": "c7700af247e1",
+    "back": "The latest changes come first and are described from players’ point of view. The list comes directly from the changelog, which is updated with each change. Your current version is marked.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releasesNote": {
+    "of": "b515c71f621c",
+    "back": "Every game is on {link}, and how each is played is under the game itself.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releasesOnePage": {
+    "of": "92ecc9c0d621",
+    "back": "one page",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releasesUnreadable": {
+    "of": "7d9db6ea91ab",
+    "back": "The release history could not be read.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releases.one": {
+    "of": "df682101785e",
+    "back": "{count} release",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releases.other": {
+    "of": "3119b7122bd0",
+    "back": "{count} releases",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releasesOlder": {
+    "of": "fff702a068b6",
+    "back": "Older releases ({count})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.thisEdition": {
+    "of": "5fca1173b462",
+    "back": "This edition",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.running": {
+    "of": "0d8362c45f09",
+    "back": "running {version}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.hideTime": {
+    "of": "5b7234af3cc3",
+    "back": "Hide the time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.showTime": {
+    "of": "6da323096c37",
+    "back": "Show the time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.released": {
+    "of": "c57747b9f036",
+    "back": "Released {when}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "err": {
+    "signIn": "Melden Sie sich zuerst an.",
+    "badJson": "Die Anfrage muss Daten im JSON-Format enthalten.",
+    "invalid": "Ungültige Anfrage.",
+    "notFound": "Nicht gefunden.",
+    "wrong": "Etwas ist schiefgelaufen.",
+    "tooMany": "Zu viele Anfragen",
+    "rateLimited": "Anfragelimit überschritten. Bitte versuchen Sie es in {seconds} Sekunden erneut.",
+    "unconfigured": "Diese Installation ist nicht richtig konfiguriert.",
+    "inviteNeeded": "Um diese Website zu nutzen, ist ein Einladungscode nötig.",
+    "changeFailed": "Das konnte nicht geändert werden.",
+    "sendFailed": "Das konnte nicht gesendet werden.",
+    "paging": {
+      "invalid": "Ungültige Seitenparameter.",
+      "noSort": "„{word}“ ist keine Sortierung für {of}. Zur Auswahl stehen: {sorts}.",
+      "noDirection": "„{word}“ ist keine Richtung. Verwenden Sie „asc“ oder „desc“."
+    },
+    "game": {
+      "none": "Diese Partie gibt es nicht.",
+      "over": "Diese Partie ist bereits beendet.",
+      "finished": "Diese Partie ist beendet.",
+      "notSeated": "Sie haben in dieser Partie keinen Platz.",
+      "wasNotSeated": "Sie hatten in dieser Partie keinen Platz.",
+      "wrongLink": "Dieser Link gehört zu keinem Platz in dieser Partie.",
+      "hasStones": "In dieser Partie liegen schon Steine — geben Sie sie auf, statt sie abzubrechen.",
+      "notDone": "Das konnte nicht ausgeführt werden.",
+      "callOffFailed": "Die Partie konnte nicht abgebrochen werden.",
+      "colourChoice": "Eine Farbe aus der Palette oder null.",
+      "starSignIn": "Melden Sie sich an, um eine Partie mit einem Stern zu markieren.",
+      "starFailed": "Der Stern konnte nicht geändert werden.",
+      "noneOfYours": "Keine Ihrer Partien hat diese ID.",
+      "hideChoice": "Ausgeblendet oder nicht?",
+      "hideFinished": "Nur eine beendete Partie kann ausgeblendet werden.",
+      "resignFailed": "Die Partie konnte nicht aufgegeben werden.",
+      "noResign": "Diese Partie wurde so eingerichtet, dass niemand sie aufgeben darf.",
+      "loadFailed": "Die Partie konnte nicht geladen werden.",
+      "deleteFailed": "Die Partie konnte nicht gelöscht werden.",
+      "movesLoadFailed": "Diese Züge konnten nicht geladen werden.",
+      "cannotPlay": "Auf diesem Schnittpunkt dürfen Sie keinen Stein setzen.",
+      "movedFirst": "Jemand hat zuerst gezogen. Laden Sie die Seite neu, um auf den aktuellen Stand zu kommen.",
+      "notAccepted": "Die Partie wurde angeboten, aber noch nicht angenommen. Spielen können Sie erst, wenn das Angebot angenommen wurde.",
+      "invalidMove": "Ungültiger Zug.",
+      "moveFailed": "Der Zug konnte nicht gespielt werden.",
+      "takeBackFailed": "Das konnte nicht zurückgenommen werden.",
+      "startFailed": "Die Partie konnte nicht gestartet werden.",
+      "notStarted": "Diese Partie hat noch nicht begonnen.",
+      "readMine": "Ihre Partien konnten nicht geladen werden.",
+      "historyFailed": "Der Partienverlauf konnte nicht geladen werden.",
+      "recordInvalid": "Diese Partie konnte nicht aufgezeichnet werden.",
+      "recordFailed": "Die Partie konnte nicht aufgezeichnet werden.",
+      "atLimit": "Sie haben so viele Partien laufen, wie diese Website gleichzeitig erlaubt.",
+      "notYours": "Sie haben diese Partie nicht gespielt.",
+      "stillPlaying": "Diese Partie läuft noch.",
+      "signInAgain": "Melden Sie sich an, um noch einmal zu spielen.",
+      "fewerMoves": "Diese Partie hat weniger Züge.",
+      "lostOnTime": "In dieser Stellung ist bereits ein Zug wegen Zeitüberschreitung verfallen. Sie können nur mit Uhr weiterspielen.",
+      "signInSomeone": "Melden Sie sich an, um gegen jemanden zu spielen.",
+      "openingNotShared": "Diese Partie wurde mit einer Eröffnung gespielt, die eine geteilte Partie nicht verwenden kann, daher kann sie hier weder fortgesetzt noch erneut gespielt werden.",
+      "limit": "Sie haben {count} Partien laufen, erlaubt sind hier höchstens {limit} gleichzeitig — beenden Sie eine oder geben Sie eine auf, bevor Sie eine weitere annehmen.",
+      "notOurs": "Das Spiel {variant} gibt es auf dieser Website nicht.",
+      "wrongLength": "{variant} wird mit {length} in einer Reihe gespielt, nicht mit {asked}. Eine Partie mit falscher Länge hat ihre Regeln von anderswo übernommen.",
+      "wontFit": "{length} in einer Reihe passen nicht auf ein Brett von {size}×{size}, daher könnte nie jemand gewinnen.",
+      "notThatSize": "{variant} wird nicht auf {size}×{size} gespielt. Gespielt wird auf: {sizes}."
+    },
+    "colourFailed": "Die Farbe konnte nicht geändert werden.",
+    "notYourTurn": "Sie sind nicht am Zug.",
+    "offer": {
+      "acceptFailed": "Die Partie konnte nicht angenommen werden.",
+      "declineFailed": "Die Partie konnte nicht abgelehnt werden.",
+      "withdrawFailed": "Das Angebot konnte nicht zurückgezogen werden.",
+      "none": "Dieses Angebot gibt es nicht.",
+      "answered": "Dieses Angebot wurde bereits beantwortet.",
+      "own": "Das ist Ihr eigenes Angebot — es wartet auf jemand anderen.",
+      "noSeat": "Dieses Angebot hat keinen Platz zu vergeben."
+    },
+    "reaction": {
+      "noMove": "Dieser Zug wurde nicht gespielt.",
+      "invalid": "Ungültige Reaktion."
+    },
+    "applause": {
+      "signIn": "Melden Sie sich an, um eine Markierung zu hinterlassen.",
+      "notAMark": "Das ist keine der Markierungen.",
+      "onceFinished": "Eine Partie kann erst nach ihrem Ende Applaus bekommen.",
+      "failed": "Die Markierung konnte nicht hinterlassen werden."
+    },
+    "verdict": {
+      "choice": "Daumen hoch, Daumen runter oder keines von beiden.",
+      "waitOver": "Warten Sie, bis die Partie vorbei ist.",
+      "failed": "Das konnte nicht gespeichert werden."
+    },
+    "settings": {
+      "started": "Der erste Stein liegt, die Regeln stehen also fest.",
+      "settled": "Jemand hat den anderen Platz eingenommen, daher gelten die Regeln, denen zugestimmt wurde.",
+      "differentGame": "Das Spiel ist durch die Adresse der Partie festgelegt. Brechen Sie die Partie ab und richten Sie eine neue mit dem gewünschten Spiel ein.",
+      "notApplied": "Diese Regeln konnten nicht angewendet werden.",
+      "failed": "Die Regeln konnten nicht geändert werden.",
+      "boardSize": "Das ist keine Brettgröße, die dieses Spiel anbietet."
+    },
+    "sit": {
+      "words": "Diese vier Wörter passen nicht zu diesem Namen.",
+      "failed": "Der Platz konnte nicht eingenommen werden.",
+      "handBackFailed": "Das Brett konnte nicht zurückgegeben werden.",
+      "already": "Sie haben bereits einen Platz an diesem Brett.",
+      "whichSeat": "Beide Plätze sind frei. Wählen Sie Ihren Platz.",
+      "needName": "Ein Platz braucht einen Namen.",
+      "taken": "Dieser Platz ist vergeben.",
+      "justTaken": "Jemand anderes hat diesen Platz gerade eingenommen.",
+      "postedOwn": "Sie haben diesen Platz ausgeschrieben — er wartet auf jemand anderen."
+    },
+    "clock": {
+      "none": "Diese Partie hat keine Uhr.",
+      "ownMove": "Sie können Ihrem Gegenüber nur zusätzliche Zeit geben, wenn es am Zug ist.",
+      "giveFailed": "Es konnte keine Zeit gutgeschrieben werden.",
+      "notUp": "Die Zeit der Gegenseite ist noch nicht abgelaufen.",
+      "notTheirs": "Sie sind am Zug, nicht die Gegenseite.",
+      "invalidClaim": "Ungültige Forderung.",
+      "claimFailed": "Das konnte nicht eingefordert werden."
+    },
+    "table": {
+      "none": "Diesen Tisch gibt es nicht.",
+      "noneOrNoSeat": "Diesen Tisch gibt es nicht, oder Sie haben dort keinen Platz.",
+      "over": "Dieser Tisch ist beendet.",
+      "signInPlay": "Melden Sie sich an, um zu spielen.",
+      "signInSet": "Melden Sie sich an, um einen Tisch einzurichten.",
+      "endRefused": "Sie können den Tisch schließen, bevor jemand gezogen hat oder wenn die Person am Zug seit einer Woche nicht gezogen hat.",
+      "endFailed": "Der Tisch konnte nicht beendet werden.",
+      "leaveFailed": "Der Tisch konnte nicht verlassen werden.",
+      "moveShape": "Wie viele Züge die Seite gesehen hatte, ein Platz und ein Zug.",
+      "moveFailed": "Der Zug konnte nicht ausgeführt werden.",
+      "readFailed": "Der Tisch konnte nicht gelesen werden.",
+      "setShape": "Ein Spiel, sein Brett und seine Plätze.",
+      "seatKinds": "Ein Platz kann von Ihnen, einer Person auf Ihrer Freundesliste oder einem Bot belegt oder per Link vergeben werden.",
+      "setFailed": "Der Tisch konnte nicht eingerichtet werden.",
+      "keptShape": "Ein Spiel, wie es steht, und wer wo saß.",
+      "notOneDevice": "Dieses Spiel wird hier nicht auf einem Gerät gespielt.",
+      "winnerAbsent": "Eine gewinnende Person, die nicht am Tisch saß.",
+      "retiredGoing": "Diese Partie wurde mit einer Version des Spiels begonnen, die sich inzwischen geändert hat, daher kann sie weder angezeigt noch weitergespielt werden. Jede Person am Tisch kann sie beenden oder verlassen.",
+      "retiredOver": "Diese Partie wurde mit einer Version des Spiels begonnen, die sich inzwischen geändert hat, daher kann sie weder angezeigt noch weitergespielt werden. Wer daran saß und wie sie endete, wird hier angezeigt.",
+      "badCount": "Dieses Spiel wird nicht mit so vielen Personen gespielt.",
+      "seatOne": "Platz 1 gehört Ihnen.",
+      "oneSeat": "Sie können nur einen Platz belegen.",
+      "noComputer": "Dieses Spiel hat keinen solchen Bot.",
+      "childLink": "Ein Mitglied unter 13 lädt Freunde mit Namen ein, nicht über einen Link, den jeder öffnen könnte.",
+      "oneBuddySeat": "Jede Person auf Ihrer Freundesliste kann nur einen Platz belegen.",
+      "notThatSize": "Dieses Spiel wird in dieser Größe nicht angeboten.",
+      "askBuddies": "Sie können die Personen auf Ihrer Freundesliste fragen.",
+      "movedOn": "Am Tisch ist es weitergegangen.",
+      "notAMove": "Das ist kein Zug in diesem Spiel.",
+      "notAllowed": "Dieser Zug ist nicht erlaubt.",
+      "seatIgnored": "Jemand an diesem Tisch nimmt keine Partien mit Ihnen an.",
+      "seatChild": "Eine Person an diesem Tisch ist unter 13 Jahre alt, daher können sich nur Personen auf ihrer eigenen Freundesliste zu ihr setzen.",
+      "capYou": "Sie sind bereits an {most} Tischen. Beenden Sie zuerst einen.",
+      "capThem": "Jemand, den Sie gefragt haben, ist bereits an {most} Tischen."
+    },
+    "buddy": {
+      "readFailed": "Die Freundesliste konnte nicht gelesen werden.",
+      "which": "Welches Mitglied?",
+      "addFailed": "Das Mitglied konnte nicht zur Freundesliste hinzugefügt werden.",
+      "removeFailed": "Das Mitglied konnte nicht von der Freundesliste entfernt werden."
+    },
+    "ignore": {
+      "readFailed": "Die Ignorierliste konnte nicht gelesen werden.",
+      "addFailed": "Dieses Mitglied konnte nicht ignoriert werden."
+    },
+    "message": {
+      "signIn": "Melden Sie sich an, um jemandem zu schreiben.",
+      "shape": "Eine Nachricht braucht jemanden, an den sie geht, und etwas zu sagen."
+    },
+    "players": {
+      "invalid": "Ungültige Autovervollständigungsparameter.",
+      "failed": "Spielervorschläge konnten nicht geladen werden."
+    },
+    "ladder": {
+      "failed": "Die Rangliste konnte nicht geladen werden."
+    },
+    "member": {
+      "none": "Dieses Mitglied gibt es nicht.",
+      "endingsGame": "Welches Spiel?",
+      "endingsOutcome": "Gewonnen, verloren oder alle?",
+      "endingsFailed": "Diese Partien konnten nicht gelesen werden.",
+      "notTaking": "Dieses Mitglied nimmt keine Partien von Ihnen an.",
+      "childBuddiesOnly": "Diese Person ist unter 13 Jahre alt, daher können ihr nur Personen auf ihrer eigenen Freundesliste eine Partie anbieten."
+    },
+    "name": {
+      "short": "Mindestens zwei Zeichen.",
+      "letters": "Buchstaben, Zahlen und einzelne Leerzeichen.",
+      "wontDo": "Dieser Name geht nicht.",
+      "notFree": "Dieser Name ist nicht frei: Jemand hier trägt ihn, er ist für eine Person reserviert, an die hier erinnert wird, oder unter ihm steht bereits eine Bilanz.",
+      "failed": "Der Name konnte nicht geändert werden.",
+      "remembered": "Dieser Name ist für eine Person reserviert, an die hier erinnert wird."
+    },
+    "me": {
+      "keepLength": "Das ist keine Länge, die diese Website anbietet.",
+      "noAccount": "Hinter dieser Sitzung steht kein Konto.",
+      "timeZone": "Unbekannte Zeitzone.",
+      "notDates": "Das sind keine gültigen Datumsangaben.",
+      "awayAllowance": "Nur {days} Abwesenheitstage pro Jahr; {used} verbraucht.",
+      "awayRange": "Der Zeitraum muss nach seinem Beginn enden."
+    },
+    "remove": {
+      "signIn": "Melden Sie sich an, um Ihr Konto zu löschen.",
+      "shape": "Geben Sie an, ob Ihr Name bei Ihren alten Partien bleibt, und geben Sie die Bestätigung ein.",
+      "notConfirmed": "Das ist nicht das, was das Feld verlangt, daher wurde nichts gelöscht.",
+      "signInAgain": "Melden Sie sich zuerst erneut mit Google an, damit wir wissen, dass Sie es sind.",
+      "failed": "Ihr Konto konnte nicht vollständig gelöscht werden. Schreiben Sie uns, damit wir die Löschung abschließen können."
+    },
+    "phrase": {
+      "keepOrDrop": "Behalten Sie ein Wort oder nehmen Sie eines zurück, nicht beides gleichzeitig.",
+      "notAPick": "Das ist keine Auswahl.",
+      "expired": "Diese Auswahl ist abgelaufen. Beginnen Sie von vorn — es dauert eine halbe Minute.",
+      "noSecret": "Diese Website kann keine Wortfolge festlegen: Es gibt keinen Signaturschlüssel.",
+      "drawFailed": "Es konnten keine Wörter angeboten werden.",
+      "readFailed": "Das konnte nicht gelesen werden.",
+      "writeDown": "Schreiben Sie die vier Wörter zuerst irgendwo auf und setzen Sie dann das Häkchen.",
+      "notFinished": "Das ist keine vollständige Wortfolge.",
+      "expiredChoose": "Diese Auswahl ist abgelaufen. Wählen Sie erneut vier Wörter — es dauert eine halbe Minute.",
+      "needFour": "Diese Wortfolge ist nicht vollständig: Es werden vier Wörter benötigt.",
+      "notFromList": "Das sind nicht vier Wörter aus der Liste.",
+      "setFailed": "Die Wörter konnten nicht festgelegt werden.",
+      "removeFailed": "Die Wörter konnten nicht entfernt werden.",
+      "noAccountRead": "Kein Konto zum Lesen.",
+      "noAccountSet": "Kein Konto, auf dem eine Wortfolge festgelegt werden könnte.",
+      "noAccountChange": "Kein Konto zum Ändern.",
+      "notAPhrase": "Das ist keine Wortfolge.",
+      "wrongCount": "Eine Wortfolge besteht aus vier Wörtern; diese hat {count}.",
+      "notAWord": "Eines davon ist kein Wort.",
+      "notOffered": "„{word}“ gehört nicht zu den angebotenen Wörtern."
+    },
+    "invite": {
+      "signIn": "Melden Sie sich an, um jemanden einzuladen.",
+      "notEmail": "Das sieht nicht wie eine E-Mail-Adresse aus.",
+      "child": "Mitglieder unter 13 können den Link selbst teilen, aber die Website verschickt für sie keine Einladungen per E-Mail.",
+      "createFailed": "Die Einladung konnte nicht erstellt werden."
+    },
+    "mail": {
+      "badForm": "Ein Formular wurde erwartet.",
+      "nothingToStop": "Dieser Link bestellt nichts ab.",
+      "choose": "Diese Art von E-Mail abbestellen oder alle.",
+      "failed": "Das konnte nicht gespeichert werden. Bitte schreiben Sie an {address}, dann wird es von Hand erledigt.",
+      "stopped": "Abbestellt."
+    },
+    "kept": {
+      "needAccount": "Um eine Partie im Partienverlauf zu speichern, brauchen Sie ein Konto.",
+      "badId": "Die ID gehört zu keiner gespeicherten Partie.",
+      "otherGame": "Diese ID gehört zu einer anderen Partie.",
+      "failed": "Die Partie konnte nicht gespeichert werden."
+    },
+    "houseki": {
+      "notCounted": "Nur ein Level oder das Tagesspiel zählt.",
+      "notAGame": "Das ist kein Spiel.",
+      "noDaily": "Dieses Spiel hat kein Tagesspiel.",
+      "noLevel": "Dieses Level gibt es nicht.",
+      "notThatLevel": "Die Partie gehört nicht zu diesem Level.",
+      "notWon": "Diese Partie wurde nicht gewonnen.",
+      "notToday": "Das ist nicht das heutige Tagesspiel.",
+      "dailyNotFinished": "Dieses Tagesspiel ist nicht beendet.",
+      "wouldNotReplay": "Die Partie konnte nicht vom ersten Zug an nachgespielt werden.",
+      "needAccount": "Sie brauchen ein Konto, damit Ihr Sieg für Punkte zählt.",
+      "shape": "Eine Houseki-Partie, was gewonnen wurde, und der eigene Spielstand der Partie.",
+      "recordFailed": "Der Sieg konnte nicht erfasst werden."
+    },
+    "session": {
+      "invalid": "Ungültige Anmeldung.",
+      "failed": "Die Anmeldung war nicht möglich.",
+      "codeNotAccepted": "Dieser Code wurde nicht akzeptiert.",
+      "cannotIssue": "Diese Installation kann keine Sitzungen ausstellen."
+    },
+    "embed": {
+      "invalidSummary": "Ungültige Zusammenfassungsparameter.",
+      "summaryFailed": "Die Zusammenfassung konnte nicht geladen werden."
+    },
+    "race": {
+      "notIn": "Sie nehmen an diesem Rennen nicht teil.",
+      "answerShape": "Die Antwort als Gitter.",
+      "finishFailed": "Der Zieleinlauf konnte nicht erfasst werden.",
+      "giveUpFailed": "Das Aufgeben ist fehlgeschlagen.",
+      "onlyHost": "Nur wer das Rennen ausrichtet, kann den anderen Platz anbieten.",
+      "seatTaken": "Der andere Platz ist bereits besetzt.",
+      "toBuddy": "Ein Rennen wird einem Ihrer Freunde angeboten.",
+      "needAccount": "Für Rennen brauchen Sie ein Konto.",
+      "offerWho": "Welchem Mitglied der Platz angeboten werden soll.",
+      "offerFailed": "Das Rennen konnte nicht angeboten werden.",
+      "startFailed": "Der Start war nicht möglich.",
+      "shape": "Erforderlich sind das Rätsel, seine Größe, sein Level und sein Seed sowie die Vorgaben und die Lösung.",
+      "makeFailed": "Das Rennen konnte nicht erstellt werden."
+    },
+    "puzzle": {
+      "notSeed": "Kein Seed.",
+      "noLevel": "{kind}: Level {level} gibt es nicht.",
+      "noAllowance": "Kein solches Prüf-Kontingent.",
+      "keepNeedsAccount": "Um ein Rätsel zu speichern, brauchen Sie ein Konto.",
+      "runShape": "Ein Rätsel, seine Größe, Stufe und sein Seed und das, was darauf eingetragen ist.",
+      "noKindAt": "{kind} gibt es nicht in der Größe {size}.",
+      "notGridSize": "Kein Gitter dieser Größe.",
+      "tooManyGuesses": "Mehr Versuche, als dieses Rätsel hat.",
+      "keepFailed": "Das Rätsel konnte nicht gespeichert werden.",
+      "solveNeedsAccount": "Um beim Rätsellösen XP zu verdienen, brauchen Sie ein Konto.",
+      "solveShape": "Ein Rätsel, seine Größe und Stufe, die Vorgaben und die Antwort.",
+      "notDeal": "Nicht das Blatt dieses Seeds.",
+      "notCube": "Nicht der Würfel dieses Seeds.",
+      "moreChecks": "Die erlaubte Zahl der Prüfungen wurde überschritten.",
+      "noClock": "Dieses Rätsel wurde ohne Zeitlimit gespielt.",
+      "notHold": "Nicht das, was ein Rätsel dieser Größe enthalten könnte.",
+      "afterClock": "Nach Ablauf der Uhr gelöst.",
+      "notOver": "Nicht beendet: {reason}.",
+      "notSolved": "Nicht gelöst: {reason}.",
+      "noHelp": "Für dieses Rätsel gibt es keine Hilfe.",
+      "noExplosions": "In diesem Level gibt es keine Explosionen, die sich abmildern lassen.",
+      "recordFailed": "Das Rätsel konnte nicht erfasst werden.",
+      "tsunagiShape": "Größe und Level sind erforderlich.",
+      "noTsunagiLevel": "Für {size}×{size} gibt es kein Level {level}.",
+      "attemptNeedsAccount": "Um Versuche zu zählen, brauchen Sie ein Konto.",
+      "attemptFailed": "Der Versuch konnte nicht gezählt werden."
+    },
+    "query": {
+      "invalid": "Diese Listenfilter sind ungültig: {names}.",
+      "theQuery": "die Abfrage",
+      "noMember": "Kein Mitglied hat die ID „{id}“, daher sind diese Listenfilter ungültig: {param}."
+    },
+    "record": {
+      "offBoard": "Ein Zug liegt außerhalb des Bretts.",
+      "winnerMismatch": "Wer gewonnen hat, muss zum Ergebnis passen.",
+      "sharedPoint": "Zwei Züge liegen auf demselben Schnittpunkt."
+    },
+    "match": {
+      "posted": "Ein Match über {games} Partien braucht jemanden mit Namen als Gegenüber; ein ausgeschriebener Platz könnte für eine Partie eingenommen werden und für die übrigen nicht.",
+      "hotSeat": "Für ein Match über {games} Partien treten zwei eigenständige Spielende an. Zwei Plätze an einem Bildschirm reichen dafür nicht aus.",
+      "fresh": "Ein Match über {games} Partien beginnt von vorn; eine Revanche oder eine Abzweigung behält die Farben, aus denen sie hervorgegangen ist.",
+      "needNamed": "Ein Match über {games} Partien braucht jemanden mit Namen zum Spielen."
+    },
+    "credentials": {
+      "phraseLast": "Ihre vier Wörter sind der einzige Weg in dieses Konto. Fügen Sie zuerst eine Wiederherstellungs-E-Mail-Adresse hinzu, dann können sie entfallen.",
+      "emailLast": "Diese Adresse ist der einzige Weg in dieses Konto. Legen Sie zuerst vier Wörter fest, dann kann sie entfallen."
+    },
+    "notConfigured": {
+      "title": "Nicht konfiguriert",
+      "heading": "Diese Installation ist nicht konfiguriert",
+      "body": "Etwas, das diese Website für einen sicheren Betrieb braucht, fehlt oder ist falsch. Wenn Sie den Betrieb verantworten: Prüfen Sie die Umgebungskonfiguration und stellen Sie die Website neu bereit."
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "handicapoffer": {
+    "already": "{game}では、{colour}にすでに決まっている規則です。",
+    "twoStones": "1手に2つ置くゲームでのみ選べます。",
+    "captures": "石を取れるゲームでのみ選べます。"
+  }
+}

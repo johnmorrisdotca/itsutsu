@@ -1,0 +1,2002 @@
+{
+  "pword.headStart.off": {
+    "of": "4e8d17a9dd01",
+    "back": "No head start",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.headStart.dodge": {
+    "of": "3ae779a99570",
+    "back": "A word that dodges hides nothing yet, so there is nothing to turn black before the first guess.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.headStart.backwards": {
+    "of": "7db826895411",
+    "back": "Played backwards, a head start would only take letters away, so there is none.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.headStart.notEasy": {
+    "of": "2bf42923e39d",
+    "back": "A head start is for easy: choose Easy to have one.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.headStart.chosen": {
+    "of": "dd95ea863c1d",
+    "back": "{count} {unit} not in {which} are black from the start. It uses no row, but it costs {points} points.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "pword.headStart.letters": {
+    "of": "14b69bd6eeb0",
+    "back": "letters",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.headStart.kana": {
+    "of": "384231ea9ba7",
+    "back": "kana",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.headStart.whichFour": {
+    "of": "3310b8730790",
+    "back": "any of the four words",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.headStart.whichTwo": {
+    "of": "8f1e532aa10e",
+    "back": "either word",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.headStart.whichOne": {
+    "of": "d998fdd886f6",
+    "back": "the word",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.headStart.nothing": {
+    "of": "a7cd4ca0054f",
+    "back": "Nothing is ruled out on the keyboard until the board rules it out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.futago.howMany": {
+    "of": "5305becf7f75",
+    "back": "How many words",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.futago.oneWord": {
+    "of": "6273cc349453",
+    "back": "One word",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.futago.four": {
+    "of": "cc4c305ae10d",
+    "back": "Four hidden words, {guesses} guesses: each goes to all four, and each key shows all four colours.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.futago.two": {
+    "of": "695ecb81499b",
+    "back": "Two hidden words, {guesses} guesses: each goes to both words, and each key shows both colours.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.futago.one": {
+    "of": "7adb6b49f496",
+    "back": "One hidden word, one board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.way.howPlayed": {
+    "of": "1b2fd4422267",
+    "back": "How the word is played",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.way.find": {
+    "of": "dd06a8e26b97",
+    "back": "Find it",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.way.popOnly": {
+    "of": "55dc326bf034",
+    "back": "Pop culture words are found from their category, so they are only ever found.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.way.findBlurb": {
+    "of": "3233de534d81",
+    "back": "Hidden before the first guess, and found before the rows run out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.solve.guessLetters": {
+    "of": "1f4a0b279896",
+    "back": "A guess is {size} letters.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.solve.guessKana": {
+    "of": "1f4a0b279896",
+    "back": "A guess is {size} kana.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.solve.notInList": {
+    "of": "0e859ffc7348",
+    "back": "{word} is not in the word list.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.solve.hideAmong.one": {
+    "of": "534c9fab0b95",
+    "back": ", and {count} word for it to hide among",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "、隠れられる単語は{count}個"
+  },
+  "pword.solve.hideAmong.other": {
+    "of": "534c9fab0b95",
+    "back": ", and {count} words for it to hide among",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.solve.typeBackwards.one": {
+    "of": "afab95c128b1",
+    "back": "Type any {size}-letter word but the hidden one, keeping every letter uncovered. {count} row to get through.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "隠れた単語以外の{size}文字の単語を打ち、見つかった文字をすべて使い続けます。通り抜ける行は、あと{count}行です。"
+  },
+  "pword.solve.typeBackwards.other": {
+    "of": "afab95c128b1",
+    "back": "Type any {size}-letter word but the hidden one, keeping every letter uncovered. {count} rows to get through.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.solve.typeBackwardsKana.one": {
+    "of": "8f6671d4033f",
+    "back": "Type any word but the hidden one, keeping every kana uncovered. {count} row to get through.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "隠れた単語以外の単語を打ち、見つかったかなをすべて使い続けます。通り抜ける行は、あと{count}行です。"
+  },
+  "pword.solve.typeBackwardsKana.other": {
+    "of": "8f6671d4033f",
+    "back": "Type any word but the hidden one, keeping every kana uncovered. {count} rows to get through.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.solve.typeA.one": {
+    "of": "ef14ae60cf35",
+    "back": "Type a {size}-letter word and press Enter{goes}. {count} guess left{dodge}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "{size}文字の単語を打って、Enterを押します{goes}。予想は残り{count}回{dodge}。"
+  },
+  "pword.solve.typeA.other": {
+    "of": "ef14ae60cf35",
+    "back": "Type a {size}-letter word and press Enter{goes}. {count} guesses left{dodge}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.solve.goesFour": {
+    "of": "b413ee502869",
+    "back": ": it goes to all four words",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.solve.goesTwo": {
+    "of": "b1dce7b6ccfb",
+    "back": ": it goes to both words",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.solve.freeFirst": {
+    "of": "9548826a7901",
+    "back": "The first word is free, black everywhere.  ",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.solve.freeFirstTwo": {
+    "of": "583e6f000c5d",
+    "back": "The first word is free, black everywhere for both words.  ",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.solve.freeFirstFour": {
+    "of": "7ec29b32d6a6",
+    "back": "The first word is free, and black everywhere against every one of the four quarters.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.solve.allFour": {
+    "of": "4c6eb39d2023",
+    "back": "Every guess goes to all four words.  ",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.solve.allTwo": {
+    "of": "b2f189abb103",
+    "back": "Every guess goes to both words.  ",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.solve.guessesLeft.one": {
+    "of": "bb663728d22d",
+    "back": "{count} guess left{dodge}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "予想は残り{count}回{dodge}。"
+  },
+  "pword.solve.guessesLeft.other": {
+    "of": "bb663728d22d",
+    "back": "{count} guesses left{dodge}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.hachinosu.press": {
+    "of": "4a990af4e4d3",
+    "back": "Letter {letter}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.hachinosu.pressCentre": {
+    "of": "37ab6ee22e8f",
+    "back": "Centre letter {letter}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.hachinosu.howTo": {
+    "of": "c0242d341493",
+    "back": "Press or enter the letters and press Enter. Every word needs {letter}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.hachinosu.tooShort": {
+    "of": "cf868ba11bd7",
+    "back": "Too short. A word is four letters or more.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.hachinosu.needsCentre": {
+    "of": "d591a417f58a",
+    "back": "It needs the centre letter {letter}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.hachinosu.notInHive": {
+    "of": "6d4ad4a310a0",
+    "back": "It contains a letter not in the beehive.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.hachinosu.notListed": {
+    "of": "f1566ae2f055",
+    "back": "That word is not on the list.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.hachinosu.already": {
+    "of": "0cd7001bf71d",
+    "back": "You have already found that word.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.hachinosu.delete": {
+    "of": "69279030e116",
+    "back": "Delete one letter",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.hachinosu.shuffle": {
+    "of": "265f5d386d2e",
+    "back": "Shuffle",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.hachinosu.enter": {
+    "of": "df3535a64718",
+    "back": "Decide",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.hachinosu.points": {
+    "of": "4277775143e6",
+    "back": "{points} points of {goal}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.hachinosu.noWords": {
+    "of": "4d84dce1d244",
+    "back": "No words yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.hachinosu.missed": {
+    "of": "1bd986c4a161",
+    "back": "Commonly used words you could not find",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.kuniate.placeholder": {
+    "of": "2dcde5bc3c4e",
+    "back": "Type a country name",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.kuniate.outlineLabel": {
+    "of": "a1d9cbf8e74f",
+    "back": "The shape of the hidden country",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.kuniate.flagLabel": {
+    "of": "455df6764eaa",
+    "back": "The flag of the hidden country",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.kuniate.km": {
+    "of": "ad0e858d026b",
+    "back": "{km} km",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.kuniate.way.n": {
+    "of": "39d9c6ad2c54",
+    "back": "to the north",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.kuniate.way.ne": {
+    "of": "93315c6596bc",
+    "back": "to the north-east",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.kuniate.way.e": {
+    "of": "afdce0d43b34",
+    "back": "to the east",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.kuniate.way.se": {
+    "of": "93f56235c8c9",
+    "back": "to the south-east",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.kuniate.way.s": {
+    "of": "371849b66ef7",
+    "back": "to the south",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.kuniate.way.sw": {
+    "of": "4b1cf9c0e2b5",
+    "back": "to the south-west",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.kuniate.way.w": {
+    "of": "6c6c5a54d294",
+    "back": "to the west",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.kuniate.way.nw": {
+    "of": "1827647f89be",
+    "back": "to the north-west",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.kuniate.left.one": {
+    "of": "ffb16a038a75",
+    "back": "{count} guess left.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    },
+    "unused": "予想は残り{count}回です。"
+  },
+  "pword.kuniate.left.other": {
+    "of": "ffb16a038a75",
+    "back": "{count} guesses left.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.kuniate.capitalIs": {
+    "of": "52d8e0970f63",
+    "back": "Capital: {capital}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.kuniate.another": {
+    "of": "dd0d09d44a53",
+    "back": "Another country",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-30"
+    }
+  },
+  "pword.out.guesses": {
+    "of": "450d00391c22",
+    "back": "Out of {rows} guesses",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.out.theWords": {
+    "of": "86c451d8f76b",
+    "back": "The words were",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.out.theWord": {
+    "of": "86c451d8f76b",
+    "back": "The word was",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.out.stillHiding": {
+    "of": "bd109ef2be60",
+    "back": "It was still hiding among {count} words, one of them",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.out.caughtShort": {
+    "of": "19546a964a8d",
+    "back": "Caught on row {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.out.playedOutPaid": {
+    "of": "8866bbf8d6f3",
+    "back": "+{points} XP for playing it out. ",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.out.keptBefore": {
+    "of": "1d7eb865c773",
+    "back": "Kept in",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.out.keptAfter": {
+    "of": "d134c9bca96f",
+    "back": "with your guesses.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.out.anotherFour": {
+    "of": "32ef88a166bf",
+    "back": "Four more words →",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.out.anotherTwo": {
+    "of": "fb6831408a55",
+    "back": "Two more words →",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.out.anotherOne": {
+    "of": "ca02d105bbd5",
+    "back": "Another word →",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.credit.languageTool": {
+    "of": "229cb2a810c2",
+    "back": "LanguageTool's German dictionary",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.credit.licence": {
+    "of": "f52c3ba0fc99",
+    "back": "licence",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.credit.words": {
+    "of": "17fb5c68d66f",
+    "back": "Words from {source} and {wiktionary}, ranked by {frequency} by Hermit Dave, a count of OpenSubtitles 2018; all used under {licence}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.credit.kana": {
+    "of": "ce84aa1496e8",
+    "back": "Words from {jmdict} by the Electronic Dictionary Research and Development Group, used under its {licence} (CC BY-SA 4.0), release {release}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.koushi.left.one": {
+    "of": "4e8cea558f8b",
+    "back": "{count} swap left",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "入れ替えは残り{count}回"
+  },
+  "pword.koushi.left.other": {
+    "of": "4e8cea558f8b",
+    "back": "{count} swaps left",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.koushi.how": {
+    "of": "8ad5e4864179",
+    "back": "· Tap a letter, then another, to swap them, or drag one onto the other.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.koushi.another": {
+    "of": "be06f33cc197",
+    "back": "Another lattice →",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.koushi.sparesAria": {
+    "of": "37d385125012",
+    "back": "{kept} of {total} swaps to spare",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.koushi.summary.one": {
+    "of": "319486ba82a7",
+    "back": "{count} swap, {kept} to spare{note}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "入れ替え{count}回、余り{kept}回{note}。"
+  },
+  "pword.koushi.summary.other": {
+    "of": "319486ba82a7",
+    "back": "{count} swaps, {kept} to spare{note}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.koushi.asFew": {
+    "of": "059a03e06c1b",
+    "back": ": as few as it can be done in",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.board.foundIn": {
+    "of": "84c21888296e",
+    "back": "✓ Found in {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.hist.newest": {
+    "of": "7d251efa4474",
+    "back": "Your newest {count} of {total}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.hist.foundIn": {
+    "of": "626daa7b1e30",
+    "back": "Found in {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.hist.notFound": {
+    "of": "5dd82fa738d9",
+    "back": "Not found",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.hist.noGuesses": {
+    "of": "098df30872d5",
+    "back": "Its guesses were not kept: it was played before they were.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.hist.guessesAria": {
+    "of": "f4a909d33703",
+    "back": "Guesses: {list}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.hist.points": {
+    "of": "08dddeac1319",
+    "back": "points",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.key.enter": {
+    "of": "df3535a64718",
+    "back": "Enter",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.key.deleteLetter": {
+    "of": "ba94894e32cc",
+    "back": "delete a letter",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.key.deleteKana": {
+    "of": "4022cbaf20af",
+    "back": "delete a kana",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.key.makes": {
+    "of": "67f2fcf80f6b",
+    "back": "make {kana}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.key.nothingToChange": {
+    "of": "2213c1292d08",
+    "back": "{kind}: nothing to change",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.key.changeKana": {
+    "of": "fb2289885e4d",
+    "back": "change the kana: {what}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.key.small": {
+    "of": "c05f6b95b8cf",
+    "back": "small or large",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.key.mark": {
+    "of": "0106e6251d41",
+    "back": "its mark",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.key.inPlace": {
+    "of": "f28b6a6fee8a",
+    "back": "in its place",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.key.elsewhere": {
+    "of": "5efefc5dd7ce",
+    "back": "in the word elsewhere",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.key.notIn": {
+    "of": "e6a30403dec3",
+    "back": "not in it",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.key.column": {
+    "of": "df80324e8159",
+    "back": "its row of the chart is here",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.key.notTried": {
+    "of": "db0d1b0ca1a4",
+    "back": "not tried",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.key.word": {
+    "of": "93c02afadba6",
+    "back": "word {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.key.firstWord": {
+    "of": "5427b5ec86aa",
+    "back": "first word",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.key.secondWord": {
+    "of": "096849e32f42",
+    "back": "second word",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.key.thirdWord": {
+    "of": "d630283f6e4e",
+    "back": "third word",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.key.fourthWord": {
+    "of": "52b615deceb9",
+    "back": "fourth word",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.keys.show": {
+    "of": "835b735f2baf",
+    "back": "Show keys",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.keys.hide": {
+    "of": "637a9d38c122",
+    "back": "Hide keys",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.score.inPlace": {
+    "of": "f28b6a6fee8a",
+    "back": "In place",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.score.elsewhere": {
+    "of": "7947a2791b15",
+    "back": "Found elsewhere",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.score.columns": {
+    "of": "e96f5a5d8ffe",
+    "back": "Same row",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.score.theWord": {
+    "of": "aeaf97fd13df",
+    "back": "The word",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.score.speed": {
+    "of": "31a45c698782",
+    "back": "Speed",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.score.nothingFound": {
+    "of": "d2686384d7d9",
+    "back": "— nothing of the word was found.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.score.headStart": {
+    "of": "b6d56b94f7bc",
+    "back": "Head start",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.score.caught": {
+    "of": "e1c4000db922",
+    "back": "— caught on the first row.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.score.rows": {
+    "of": "81bed2ba90a9",
+    "back": "Rows got through",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.score.everyRow": {
+    "of": "4261227f0483",
+    "back": "Every row",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.pop.categories": {
+    "of": "88074d4c5cc6",
+    "back": "Categories",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.pop.category": {
+    "of": "88074d4c5cc6",
+    "back": "Category",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.setting.language": {
+    "of": "9682ba3b92f7",
+    "back": "Language",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.setting.wordList": {
+    "of": "2f8855ee48f9",
+    "back": "Word list",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.setting.popOnly": {
+    "of": "9d7d06ed724a",
+    "back": "Pop culture is in English only.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.setting.english": {
+    "of": "e56600d6cdbc",
+    "back": "English words from SCOWL, Kevin Atkinson's spelling lists: easy hides one of the commonest.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.setting.french": {
+    "of": "5e54ab0c832f",
+    "back": "French words from Lexique, every hidden one in Wiktionary too; accents fold to their letter.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.setting.german": {
+    "of": "4eddc6b4cd67",
+    "back": "German words from LanguageTool's dictionary, with Ä, Ö and Ü as letters of their own.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.setting.japanese": {
+    "of": "5d49febe5356",
+    "back": "Kana words from JMdict, in hiragana, typed on the kana keys or in romaji.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.setting.pop": {
+    "of": "410ffbe71a16",
+    "back": "Pop culture words kept by hand, each shown with its category: a Pokemon, a Greek deity.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.today": {
+    "of": "3cd777b4eb02",
+    "back": "Today's {size}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.fastest": {
+    "of": "b240d0945388",
+    "back": "Today's fastest",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.past": {
+    "of": "73ffe8ff4625",
+    "back": "Past words",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.heading": {
+    "of": "cd336ddc21ff",
+    "back": "Today's words",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.lead": {
+    "of": "a84d8fa8683d",
+    "back": "The same word for everybody today at each length, the same two for a {futago} and four for a {yotsugo}, the same word that dodges for a {nige} and a word to avoid for a {sakasa}, new at midnight UTC.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.caught": {
+    "of": "60b8a97cd075",
+    "back": "caught",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.notFound": {
+    "of": "5dd82fa738d9",
+    "back": "not found",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.halfDone": {
+    "of": "adf0a1325e5d",
+    "back": "Half done",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.notYet": {
+    "of": "319df777c4a4",
+    "back": "Not yet",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.archive.title": {
+    "of": "b44a18b829bf",
+    "back": "{name} daily words",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.archive.crumb": {
+    "of": "dd7e1c766471",
+    "back": "Daily words",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.archive.lead": {
+    "of": "11ccce5b014d",
+    "back": "Every day has one word at each length, the same for everybody, new at midnight UTC. Here are the days gone by, a word leading to its puzzle and a day to its fastest finds; today's words wait on the game's page until tomorrow.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.archive.playToday": {
+    "of": "80130ed2ff1a",
+    "back": "Play today's words",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.archive.everyMonth": {
+    "of": "144080ba23da",
+    "back": "Every month",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.archive.show": {
+    "of": "17efc6654ed2",
+    "back": "Show",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.archive.search": {
+    "of": "04cdb76d5b4a",
+    "back": "Search these days",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.archive.placeholder": {
+    "of": "eae1edd267dd",
+    "back": "A word or a date",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.archive.noDay": {
+    "of": "658aab45c4d0",
+    "back": "No day has passed yet. The first day's words are listed here the day after it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.archive.noMatch": {
+    "of": "92420a923d30",
+    "back": "No day listed here has \"{search}\". Try another month, or every month.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.archive.weekOf": {
+    "of": "b7a2da476ad8",
+    "back": "Week of {date}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.archive.day": {
+    "of": "85217f7aff77",
+    "back": "Day",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.archive.fastestFinds": {
+    "of": "9618a9fe9ecb",
+    "back": "{day}: the fastest finds",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.day.today": {
+    "of": "d3c7e191f750",
+    "back": "Today, {day}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.day.lead": {
+    "of": "2d3469aab22e",
+    "back": "The words of this day, and the fastest to find each — on the day or since.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.day.leadToday": {
+    "of": "7ccbfe1a4c7e",
+    "back": "Today's words stay hidden until tomorrow. The times are already racing.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.day.before": {
+    "of": "ba2a4d45c9e6",
+    "back": "← The day before",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.day.after": {
+    "of": "42a8b684eae6",
+    "back": "The day after →",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.day.every": {
+    "of": "8f6910b0ac46",
+    "back": "Every past day",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.day.nobody": {
+    "of": "aa7df245a846",
+    "back": "Nobody has found this one yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.day.playYourself": {
+    "of": "b321a7223129",
+    "back": "Play it yourself →",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.day.level": {
+    "of": "01ad19be23a5",
+    "back": "Level",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.daily.archive.month": {
+    "of": "1625179badc0",
+    "back": "Month",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.koushi.keptBefore": {
+    "of": "8fd814d65612",
+    "back": "Kept in",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.koushi.keptAfter": {
+    "of": "d134c9bca96f",
+    "back": "as you left it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.solve.refused": {
+    "of": "6dfc62b46f0d",
+    "back": "{mode} rule: {reason}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.hold.played": {
+    "of": "268ce2b91975",
+    "back": "{unit} has been played already",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.hold.stay": {
+    "of": "07c121b4eda7",
+    "back": "the {ordinal} must stay {unit}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.hold.use": {
+    "of": "da3577d13a42",
+    "back": "the guess must use {unit}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.hold.grey": {
+    "of": "491c702db957",
+    "back": "{unit} was black, and may not be used again",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.hold.letterMust": {
+    "of": "23fcaf83ed4a",
+    "back": "the {ordinal} letter must be {unit}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.hold.kanaStay": {
+    "of": "1113d4590bb8",
+    "back": "{kana} must stay in place {place}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.hold.kanaUse": {
+    "of": "a5499288cfa5",
+    "back": "{kana} must be used",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.ord.first": {
+    "of": "46581b484a82",
+    "back": "first",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.ord.second": {
+    "of": "985cf137bf7c",
+    "back": "second",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.ord.third": {
+    "of": "bcc7c57acabb",
+    "back": "third",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.ord.fourth": {
+    "of": "bb2193ac1dba",
+    "back": "fourth",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.ord.fifth": {
+    "of": "05c8d01f9d8a",
+    "back": "fifth",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.ord.sixth": {
+    "of": "ce04d4e750e6",
+    "back": "sixth",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.ord.seventh": {
+    "of": "6b25b6187e1d",
+    "back": "seventh",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.ord.other": {
+    "of": "b43bf1d4de87",
+    "back": "{n}th",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.mode.twoWords": {
+    "of": "a33cf2c93d11",
+    "back": "Two words",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.mode.fourWords": {
+    "of": "a65bd9420ebb",
+    "back": "Four words",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.cell.hit": {
+    "of": "f3dd5b5b9f82",
+    "back": "in the right place",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.cell.near": {
+    "of": "a1d921c0b890",
+    "back": "in the word elsewhere",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.cell.kin": {
+    "of": "7327c218a989",
+    "back": "the word has another kana from the same row",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.cell.miss": {
+    "of": "e6a30403dec3",
+    "back": "not in the word",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.cell.wrongSize": {
+    "of": "881e11f122e1",
+    "back": "the size is wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.cell.wrongMark": {
+    "of": "4ac647a5c590",
+    "back": "the dakuten or handakuten is wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.cell.wrongBoth": {
+    "of": "ec8aec2f4550",
+    "back": "the size and the dakuten or handakuten are wrong",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.cell.letter": {
+    "of": "89872e663e62",
+    "back": "letter {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.cell.chosen": {
+    "of": "9968877d4460",
+    "back": "chosen",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.cell.givenFree": {
+    "of": "2368850269cd",
+    "back": "in for free",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.koushi.near": {
+    "of": "5cf9715e8273",
+    "back": "needed elsewhere in one of the words",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.koushi.miss": {
+    "of": "a678fc79ecb4",
+    "back": "not needed by either word",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pword.out.kind": {
+    "of": "acd603f0a879",
+    "back": "You did your best. Now you have come to know this word.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.open": {
+    "of": "159e723aa11b",
+    "back": "How to read the colours",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.openLong": {
+    "of": "ca4f5eebeb3c",
+    "back": "How to read the colours and arrows",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.title": {
+    "of": "07de4154c9f5",
+    "back": "What the colours and arrows mean",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.close": {
+    "of": "f6c244f98893",
+    "back": "Close",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.gotIt": {
+    "of": "46d386f39ac9",
+    "back": "Got it",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.board": {
+    "of": "c024b6c4e2da",
+    "back": "On the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.boardLetters": {
+    "of": "3c3197e2307c",
+    "back": "Every time you guess, each letter gets a colour. From the colour you can tell how that letter fits the hidden word.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.boardKana": {
+    "of": "bffbf8d86546",
+    "back": "Every time you guess, each kana gets a colour. From the colour you can tell how that kana fits the hidden word.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.meaning.of": {
+    "of": "3c500c0285af",
+    "back": "What {word} means: {meaning}",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.tapGuess": {
+    "of": "f6313e2f3744",
+    "back": "Tap a guess and you can learn what that word means.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.greenName": {
+    "of": "f7037ed9d47d",
+    "back": "Green",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.greenLetter": {
+    "of": "70228b937330",
+    "back": "The letter is right, and the place is right too.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.greenKana": {
+    "of": "2eca14583ba8",
+    "back": "The kana is right, and the place is right too.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.orangeName": {
+    "of": "dbbb820e10fc",
+    "back": "Orange",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.orangeLetter": {
+    "of": "53ae3d3c6f2b",
+    "back": "The word has this letter, but the place is different.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.orangeKana": {
+    "of": "6374afb416c4",
+    "back": "The word has this kana, but the place is different.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.yellowName": {
+    "of": "d451c07d739b",
+    "back": "Yellow",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.yellowKana": {
+    "of": "c4f4b4f01d67",
+    "back": "It is not this kana, but a kana from the same row goes here. In the fifty-sound chart, か, き, く, け, こ are the 「か row」. If you put in か and the word has き there, both are in the か row, so it is yellow.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.blackName": {
+    "of": "ef4c09e426e7",
+    "back": "Black",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.greyName": {
+    "of": "3eed9839ff64",
+    "back": "Dark grey",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.blackLetter": {
+    "of": "d30b89b83e76",
+    "back": "The word does not have this letter at all.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.blackKana": {
+    "of": "7b4cf965e3d3",
+    "back": "The word does not have this kana, and no kana from the same row goes here either.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.arrows": {
+    "of": "b7bacd1a85a3",
+    "back": "Arrows",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.arrowsLead": {
+    "of": "a8c82329e5b6",
+    "back": "A small arrow on a green or orange kana means that the kana is right, but is a little different from the word's kana. Until the arrow is gone, it does not count as found.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.arrowDownName": {
+    "of": "ae1291cd4136",
+    "back": "Downward arrow",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.arrowDown": {
+    "of": "f064e903e93c",
+    "back": "The size is different. For example, a big つ and a small っ. The 「小」 key changes the size.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.arrowUpName": {
+    "of": "bb34ce65e1ed",
+    "back": "Upward arrow",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.arrowUp": {
+    "of": "35ba1a31ddc3",
+    "back": "The dots or circles (dakuten, handakuten) are different. For example, 「は」「ば」「ぱ」. The 「゛゜」 key changes the dots or circles.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.arrowBothName": {
+    "of": "ffbd5a469efa",
+    "back": "Both arrows",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.arrowBoth": {
+    "of": "2aea630fac3e",
+    "back": "The size, and the dots or circles, are both different.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.keyboard": {
+    "of": "14274feb4c27",
+    "back": "On the keyboard",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.keyboardLead": {
+    "of": "4d109ce6406e",
+    "back": "On each key appears the best result for that letter from all your guesses so far.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.keyGreenName": {
+    "of": "110a21e6ec41",
+    "back": "Green key",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.keyGreen": {
+    "of": "27cd39fb4b12",
+    "back": "In a guess, you have put it in the right place.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.keyOrangeName": {
+    "of": "88263e97f5d8",
+    "back": "Orange key",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.keyOrange": {
+    "of": "384de2395147",
+    "back": "It is in the word, but its place has not been found yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.keyYellowName": {
+    "of": "dfc89d602a49",
+    "back": "Yellow key",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.keyYellow": {
+    "of": "712aa505958c",
+    "back": "A kana from this row is in the word, but it is not this kana.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.keyBlackName": {
+    "of": "9401c801790e",
+    "back": "Black key",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.keyBlack": {
+    "of": "5748cb2d14fc",
+    "back": "It is not in the word, so you do not need to use it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.keyWhiteName": {
+    "of": "452c91e6163f",
+    "back": "White key",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.keyWhite": {
+    "of": "7327d5b3834f",
+    "back": "You have not tried it yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.keyRingName": {
+    "of": "6aad680c48af",
+    "back": "Ring and number",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "pword.help.keyRing": {
+    "of": "86661bb72ffa",
+    "back": "A ring around a key or a small number is about the word you are typing now. It means that letter is in the current row, and the number shows how many times it is in.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  }
+}

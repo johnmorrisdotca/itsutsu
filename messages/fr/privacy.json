@@ -1,0 +1,85 @@
+{
+  "privacy": {
+    "title": "Confidentialité",
+    "subtitle": "Ce que {site} conserve à votre sujet, qui y a accès et comment demander la suppression de ces renseignements.",
+    "lastChanged": "Dernière modification : {date}",
+    "governing": "Cette page est aussi offerte dans votre langue à titre de référence. La version anglaise est celle qui fait foi, et en cas de divergence entre les deux, la version anglaise l’emporte.",
+    "wordsAccount": "Un compte avec des mots et sans adresse Google vit dans un seul navigateur pendant {days} jours, à moins que vous ne liiez Google. Passé ce délai, plus personne ne peut s’y connecter, bien que ses parties restent sur le site.",
+    "short": {
+      "h": "La version courte",
+      "paraA": "{site} conserve ce qu’il faut pour faire fonctionner un site de jeux : qui vous êtes quand vous vous connectez, les parties que vous jouez et comment elles se sont déroulées, ce que vous choisissez de dire de vous aux autres joueurs, et les messages que vous leur envoyez. Il ne vend rien de tout cela, ne vous montre pas de publicité et ne vous suit pas sur d’autres sites.",
+      "paraB": "Tout le monde peut consulter les pages de jeux et leurs règles, les sections À propos et Apprendre, la page de remerciements et la présente page. Il faut une invitation pour jouer. Les personnes non connectées n’ont pas accès aux renseignements sur les membres. Votre nom, votre bilan et votre rang sont réservés aux personnes connectées."
+    },
+    "what": {
+      "h": "Ce que nous conservons",
+      "paraA": "Un compte ici se connecte de deux façons, et nous ne conservons que ce dont chacune a besoin :",
+      "pointA": "Comment vous vous connectez. Avec Google, nous recevons votre adresse courriel, votre nom et votre photo; nous gardons l’adresse pour vous reconnaître la prochaine fois, et le nom et la photo comme point de départ d’un profil que vous pouvez modifier. Avec quatre mots à la place, nous ne gardons les mots que sous forme d’empreinte (hash), comme on garde un mot de passe : on ne peut pas les relire, et personne au site ne peut vous dire ce qu’ils étaient. {wordsAccount}",
+      "pointB": "Comment vous avez accédé au site : le code d’invitation que vous avez utilisé, la date de votre inscription et la date de votre dernière visite.",
+      "pointC": "Votre profil, dont chaque élément est facultatif et modifiable par vous sur votre propre page : le nom sous lequel vous jouez, votre ville et votre pays, votre fuseau horaire, quelques mots sur vous, les jours où vous ne jouez pas et vos périodes d’absence, l’apparence que vous préférez pour un plateau, la façon dont une nouvelle partie commence pour vous, et deux réglages : afficher ou non votre présence en ligne, et recevoir ou non un courriel quand c’est à vous de jouer.",
+      "pointD": "Vos parties : chaque coup de chaque partie que vous jouez, le moment où il a été joué, qui était assis de chaque côté, et le résultat. Votre cote, votre dossier, vos séries, vos points d’expérience et votre niveau sont calculés à partir de ces parties, et les applaudissements, les réactions et les notes laissés sur elles sont conservés avec elles. Une partie terminée reste à sa propre adresse; la masquer dans votre propre liste ne la retire d’aucun autre endroit.",
+      "pointE": "Vos casse-tête : chaque casse-tête que vous terminez, lequel c’était, le temps que cela a pris et le moment, ainsi que toute course à laquelle vous avez participé — qui était l’autre personne et les deux chronomètres. Le casse-tête lui-même est créé dans votre navigateur et rien d’un casse-tête inachevé n’est envoyé quelque part.",
+      "pointF": "Ce que vous dites aux gens : les messages directs à un autre membre, et les listes d’amis et de membres ignorés que vous tenez.",
+      "pointG": "Votre tranche d’âge : moins de 13 ans, de 13 à 17 ans, ou 18 ans ou plus, et rien de plus précis que cela. Pour un membre de moins de 13 ans dont un parent ou un tuteur a consenti au compte : le nom donné par ce parent ou ce tuteur, la mention précisant s’il s’agit du parent ou d’un tuteur, et la date.",
+      "pointH": "Dossiers d’autres sites : les dossiers de quelques joueurs d’ItsYourTurn et de GoldToken, copiés à la main depuis ces sites avec la date de leur lecture, afin que les personnes à qui ce site rend hommage soient rappelées ici. Ils indiquent le joueur, le site, les jeux et les résultats, et rien de plus privé que ce que ce site montrait. Si l’un d’eux est le vôtre et que vous voulez le faire modifier ou retirer, écrivez-nous."
+    },
+    "not": {
+      "h": "Ce que nous ne conservons pas",
+      "paraA": "Nous ne demandons jamais votre adresse postale, votre numéro de téléphone ni une carte de paiement. Il n’y a rien à payer ici.",
+      "paraB": "Quand vous demandez une invitation depuis la page d’inscription, votre nom, votre adresse et ce que vous avez écrit nous parviennent dans un seul courriel, et le site n’en enregistre rien. Il ne garde qu’un décompte brouillé, afin de distinguer un trop grand nombre de demandes provenant d’un même endroit de celles d’une personne. Quand un membre vous invite par courriel, votre adresse figure dans ce seul message et n’est pas conservée.",
+      "paraC": "Le site ne tient aucun journal des pages que vous visitez et n’utilise aucun outil d’analyse. L’entreprise qui l’héberge conserve les journaux de requêtes habituels, soit l’adresse réseau, la page et l’heure, pendant une courte période, comme le fait tout hébergeur, et nous ne les lisons que pour trouver une panne."
+    },
+    "who": {
+      "h": "Qui peut le voir",
+      "paraA": "Les personnes sans invitation peuvent consulter les pages de jeux et leurs règles, les sections À propos et Apprendre, la page de remerciements et la présente page. Elles n’ont pas accès aux renseignements sur les membres, sauf aux noms des personnes qui ont testé la bêta et demandé à être remerciées publiquement.",
+      "paraB": "Les membres : votre nom et le niveau qui l’accompagne, votre dossier, vos cotes et votre rang, et les parties que vous avez jouées, parce que chaque partie ici est une page que n’importe quel membre peut ouvrir, pendant qu’elle se joue et après, avec ses coups et les réactions qu’elle a reçues. Si vous les avez remplis, votre ville, votre pays, votre fuseau horaire et les mots sur vous, et, si vous le permettez, si vous êtes ici en ce moment. Votre adresse courriel n’est montrée à personne : ni à votre adversaire, ni sur votre page, nulle part.",
+      "paraC": "Les membres qui vous gardent comme ami : dans leur fil, les parties que vous commencez et terminez, l’expérience que vous gagnez jour après jour, les niveaux que vous atteignez, et le nombre de casse-tête de chaque type que vous avez résolus en une journée. Une partie que vous avez masquée dans votre propre liste n’est pas suivie jusque dans leur fil. L’onglet Tout le monde du fil ne montre que des parties terminées dont tous les joueurs sont des robots ou ont dit avoir 18 ans ou plus, de sorte que rien au sujet d’un membre de moins de 18 ans, ou d’un membre qui ne l’a pas dit, n’y figure jamais.",
+      "paraD": "La personne à qui vous écrivez : un message direct lui est montré, ainsi qu’à vous. Rien sur le site ne le montre à quelqu’un d’autre, et l’exploitant ne lit pas les messages, sauf lorsqu’on en signale un.",
+      "paraE": "Un autre site, si l’exploitant lui donne un jeton : une vue intégrée montre une partie ou le sommaire d’un joueur, en lecture seule, comme le verrait un membre, et rien de plus.",
+      "paraF": "L’exploitant, qui fait fonctionner le site : votre adresse courriel, votre code d’invitation, les moments de vos visites, et les problèmes que vous signalez. L’exploitant peut fermer un compte, le rétablir, le renommer, définir de nouveaux mots pour un membre qui a perdu les siens ou ouvrir le sélecteur pour qu’il puisse les choisir, rattacher un dossier tenu sous un nom pour lequel personne n’avait de compte au membre à qui il appartient, définir la tranche d’âge d’un membre et enregistrer à la main le consentement d’un parent pour une famille, et supprimer un compte quand on le demande. Chaque acte de ce genre est consigné avec qui l’a fait, à qui, quand et ce qui a changé, jamais les mots eux-mêmes et jamais le nom d’un parent. Personne au site ne peut se connecter à votre place : une telle porte n’existe pas."
+    },
+    "reports": {
+      "h": "Quand vous signalez un problème",
+      "paraA": "N’importe qui peut signaler un problème depuis le bas de n’importe quelle page. Nous conservons ce que vous avez écrit, la page où vous étiez sans rien de ce qui suit le point d’interrogation, parce que cette partie peut contenir un lien privé, la version du site, la date, une capture d’écran si vous en ajoutez une, et votre nom sur ce site si vous êtes connecté. Les signalements sont conservés dans Sumilabu, le tableau où le travail de ce site est planifié, et lus par les personnes qui règlent les problèmes."
+    },
+    "cookies": {
+      "h": "Témoins (cookies)",
+      "paraA": "Le site ne dépose des témoins que pour fonctionner : un qui vous garde connecté, un qui retient votre langue et un autre, de courte durée, qui note que vous venez de la changer, et un pour chaque partie où vous avez pris place depuis un lien sans vous connecter, afin que le navigateur qui détient le lien garde sa place. Pendant que vous vous connectez avec Google, la bibliothèque de connexion dépose ses propres témoins de courte durée pour cette étape. Il n’y a aucun témoin publicitaire ni d’analyse, et rien de la part d’un tiers.",
+      "paraB": "Votre navigateur conserve aussi quelques éléments pour ce site dans son propre stockage, qui restent sur votre appareil : une partie d’entraînement que vous avez laissée en plan, vos notes privées sur une partie, le sens dans lequel vous avez tourné un plateau, si vous avez choisi Plateau seul, les cartes de résultat que vous avez fermées, et les choix d’un écran de préparation pendant que vous les faites. L’un d’eux quitte votre appareil : si vous signalez un problème, le navigateur se garde un identifiant aléatoire et l’envoie avec chaque signalement, de sorte que plusieurs signalements provenant d’un même navigateur puissent être distingués de ceux de nombreuses personnes. Ce n’est ni votre nom, ni votre adresse, ni votre compte. Effacer les données de ce site dans votre navigateur les supprime tous."
+    },
+    "services": {
+      "h": "Qui d’autre s’en occupe",
+      "paraA": "Quelques services font fonctionner le site, et chacun ne voit que ce dont il a besoin :",
+      "pointA": "Google, pour vous connecter, si vous le choisissez.",
+      "pointB": "Vercel, qui héberge le site, et Neon, qui stocke sa base de données, tous deux aux États-Unis.",
+      "pointC": "Resend, qui livre les quelques courriels que le site envoie.",
+      "pointD": "Sumilabu, notre propre tableau, qui contient les problèmes que vous signalez.",
+      "pointE": "Aucun réseau publicitaire, aucun service d’analyse, aucun pixel de suivi."
+    },
+    "email": {
+      "h": "Courriel",
+      "paraA": "Le site lui-même n’envoie de courriel que lorsque quelque chose le demande : une invitation qu’un membre envoie à un ami, et des notes sur vos propres parties (une partie terminée, ou votre tour de jouer) tant que les courriels de parties sont activés sur le site, selon les types que vous choisissez sur votre page. Chacun explique comment cesser de le recevoir, sans vous connecter. Quand vous demandez une invitation ou signalez un problème, toute réponse vient d’une personne, à l’adresse que vous avez donnée. Votre adresse n’est jamais vendue ni communiquée."
+    },
+    "children": {
+      "h": "Enfants",
+      "paraA": "Certaines des personnes qui jouent ici sont des enfants, dans des familles qui jouent ensemble, et le site est conçu en en tenant compte : rien au sujet d’un membre n’atteint une personne qui n’est pas membre, la page d’un membre est derrière l’invitation, et il n’y a pas de publicité.",
+      "paraB": "Le site demande votre tranche d’âge à l’inscription, avant toute autre chose : moins de 13 ans, de 13 à 17 ans, ou 18 ans ou plus. Rien de plus précis n’est demandé ni conservé. Un membre de moins de 13 ans a besoin du consentement d’un parent ou d’un tuteur pour garder un compte ici : sur la même page, le parent ou le tuteur donne son nom et dit s’il est le parent ou un tuteur, et nous le conservons avec la date. Sans ce consentement, le compte ne peut pas continuer. Les membres inscrits avant que la question existe se la font poser à leur prochaine visite sur leur propre page, et l’exploitant peut enregistrer la réponse à la main pour une famille.",
+      "paraC": "Un parent ou un tuteur peut lire ce que nous détenons au sujet de son enfant, et supprimer le compte de l’enfant, depuis la propre page de l’enfant (Profil), ou écrire à {contact} et l’exploitant le fait pour lui.",
+      "pointA": "Un membre de moins de 13 ans n’a ni ville, ni pays, ni ligne de présentation : tout ce qui était déjà écrit est effacé quand la tranche d’âge est définie, et rien ne peut être ajouté. Son heure locale n’est jamais montrée à personne.",
+      "pointB": "Seules les personnes que l’enfant a ajoutées à sa liste d’amis peuvent lui écrire ou l’inviter à jouer. Les autres voient une explication et ne peuvent pas accéder au champ de saisie.",
+      "pointC": "Un membre de moins de 13 ans n’est jamais indiqué comme présent en ce moment, et le moment de sa dernière visite sur le site n’est pas montré, quel que soit le réglage.",
+      "pointD": "Le site n’envoie jamais de courriel à un membre de moins de 13 ans, et n’envoie pas d’invitation par courriel en son nom.",
+      "pointE": "Pour le reste, un enfant joue comme n’importe qui : ses parties, son dossier, sa cote, son expérience et son niveau sont montrés comme ceux de tout le monde, parce que ses parties sont des parties."
+    },
+    "keeping": {
+      "h": "Conservation et suppression",
+      "paraA": "Nous conservons votre compte et tout ce qu’il contient aussi longtemps que le compte existe, et les parties terminées aussi longtemps que le site existe, parce qu’une partie appartient aux deux personnes qui l’ont jouée.",
+      "paraB": "Pour supprimer votre compte, ouvrez votre propre page, choisissez Profil, et utilisez Supprimer ce compte au bas de la page; ou écrivez à {contact} et l’exploitant le supprime pour vous. Votre profil, vos messages, vos listes, vos points d’expérience et vos casse-tête résolus disparaissent. Une partie qui vous attend encore est d’abord terminée, afin que personne n’attende un coup qui ne vient jamais : elle est abandonnée, ou annulée si personne n’a encore joué, et une offre que vous avez faite ou reçue est retirée ou refusée. Chaque partie que vous avez jouée reste dans le dossier, parce que chacune appartient aussi à l’autre joueur, avec votre compte retiré : vous choisissez si votre nom y reste ou en est retiré également. La seule partie qui reste telle quelle, avec seulement votre compte retiré, est celle qui ne peut pas être terminée de cette façon parce que son hôte l’a configurée de façon que personne ne puisse l’abandonner et que le jeu a commencé.",
+      "paraC": "Ce que nous détenons à votre sujet est énuméré sur la même page, sous Vos données, en mots simples et en nombres. Nous ne détenons rien que cette page ne décrit pas."
+    },
+    "changes": {
+      "h": "Modifications",
+      "paraA": "Quand le site change ce qu’il conserve ou qui le voit, cette page change dans la même version et la date en haut est mise à jour. Un test compare cette page au code, de sorte que les deux ne peuvent pas diverger sans qu’on le remarque.",
+      "paraB": "Si vous avez des questions, écrivez à {contact}."
+    }
+  }
+}

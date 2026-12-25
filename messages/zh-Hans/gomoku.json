@@ -1,0 +1,19 @@
+{
+  "gomoku": {
+    "seatOne": "玩家1",
+    "seatTwo": "玩家2",
+    "playerNumber": "玩家{number}",
+    "obstacleNone": "每个交叉点都可以落子。",
+    "obstacleHoshi": "星位被封住。中心的tengen保持开放。",
+    "drawNone": "没有限制。游戏在有人获胜或棋盘下满时结束。",
+    "drawHalf": "已下的步数达到棋盘点数的一半而无人获胜时，为和棋。",
+    "drawThreeQuarters": "已下的步数达到棋盘点数的四分之三而无人获胜时，为和棋。",
+    "cells": "{count}格",
+    "hexagon": "{count}格的六边形",
+    "hexagram": "{count}格的六角星",
+    "squareA": "{size}×{size}的棋盘",
+    "squareAn": "{size}×{size}的棋盘",
+    "shelfGuests": "来自其他系列的{games}",
+    "shelfBoth": "{games}，以及来自其他系列的{guests}"
+  }
+}

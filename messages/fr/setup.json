@@ -1,0 +1,19 @@
+{
+  "setup": {
+    "opening": "Ouverture",
+    "ratings": "Cotes",
+    "rated": "Cotée",
+    "ratedMeans": "Le résultat modifie la cote des deux joueurs.",
+    "friendly": "Amicale",
+    "friendlyMeans": "Jouée pour le plaisir. Aucune cote n’est modifiée.",
+    "opponent": "Adversaire",
+    "anyoneMeans": "La première personne qui se présente prend l’autre place.",
+    "askedFor": "Demandé",
+    "hereNow": "En ligne maintenant",
+    "playersYouKnow": "Joueurs que vous connaissez",
+    "theComputer": "Ordinateur",
+    "showAll": "Tout afficher ({count})",
+    "showFewer": "En afficher moins",
+    "alsoUnder": "aussi dans {family}"
+  }
+}

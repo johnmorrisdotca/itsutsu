@@ -1,0 +1,31 @@
+{
+  "catalogue": {
+    "played": "{quantity, plural, =1 {{count} game played} other {{count} games played}}",
+    "nobodyYet": "Nobody has played this yet",
+    "beFirst": "Be the first to play →",
+    "beFirstStranger": "Reading is free — join to be the first to play it →",
+    "topPlayer": "Top player",
+    "poolPeople": "among people",
+    "poolComputer": "against bots",
+    "topMeansPeople": "The top of this game's ladder among people: rated games between members, best rating first. The record is won–lost–drawn on that ladder.",
+    "topMeansComputer": "Nobody holds a standing among people yet, so this is the top of the ladder against the bots — a separate ladder, never added to the people's. The record is won–lost–drawn on that ladder.",
+    "noStanding": "No rated games yet",
+    "joinToSeeWho": "Join to see who →",
+    "play": "Play →",
+    "standings": "Leaderboard →",
+    "wonTitle": "The rated games they won on this ladder",
+    "lostTitle": "The rated games they lost on this ladder",
+    "drawnTitle": "The rated games they drew on this ladder",
+    "lastToday": "Last played today",
+    "lastYesterday": "Last played yesterday",
+    "lastDays": "Last played {count} days ago",
+    "lastMonths": "Last played {count} months ago",
+    "lastYears": "Last played {count} years ago",
+    "familyPlayed": "{quantity, plural, =1 {{count} game played across the family} other {{count} games played across the family}}",
+    "familyTried": "{played} of {total} tried here",
+    "crownsHeld": "Most crowns",
+    "crownCount": "{count} of {total}",
+    "crownMeans": "A crown is the top of one game's ladder, as that game shows it. This player tops more of this family's games than anybody else.",
+    "crownsShared": "Crowns shared by {count} players"
+  }
+}

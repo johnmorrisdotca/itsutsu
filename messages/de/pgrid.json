@@ -1,0 +1,130 @@
+{
+  "pgrid": {
+    "hitofude": {
+      "label": "Brett Hitofude, {size} mal {size}. {howTo}",
+      "howTo": "Ziehen Sie von der 1 aus, oder tippen Sie ein Feld neben dem Ende der Linie an. Ziehen Sie zurück oder tippen Sie die Linie an, um einen Teil davon zurückzunehmen.",
+      "next": "Nächste Zahl: {number}.",
+      "left": "{quantity, plural, =1 {Noch {count} Feld zu füllen.} other {Noch {count} Felder zu füllen.}}",
+      "tooSoon": "Sie sind schon bei der letzten Zahl, aber es sind noch Felder frei. Nehmen Sie die Linie ein Stück zurück und führen Sie sie zuerst durch die übrigen Felder.",
+      "step": "die Linie hat es erreicht"
+    },
+    "check": {
+      "noneWrong": "Bisher nichts falsch",
+      "okFilled": "Alles ist ausgefüllt und richtig.",
+      "okStones": "Jeder Stein ist richtig.",
+      "okBridges": "Jede Brücke ist gezeichnet und richtig.",
+      "okSquares": "Jedes Feld ist gefärbt und richtig.",
+      "okPlace": "Alles ist an seinem Platz.",
+      "okJirai": "Jedes sichere Feld ist aufgedeckt.",
+      "wrongCell": "{quantity, plural, =1 {{count} Feld ist falsch} other {{count} Felder sind falsch}}",
+      "wrongStone": "{quantity, plural, =1 {{count} Stein ist falsch} other {{count} Steine sind falsch}}",
+      "wrongBridge": "{quantity, plural, =1 {{count} Brücke ist falsch} other {{count} Brücken sind falsch}}",
+      "wrongSquare": "{quantity, plural, =1 {{count} Feld ist falsch} other {{count} Felder sind falsch}}",
+      "wrongRectangle": "{quantity, plural, =1 {{count} Rechteck ist falsch} other {{count} Rechtecke sind falsch}}",
+      "wrongBulb": "{quantity, plural, =1 {{count} Lampe ist falsch} other {{count} Lampen sind falsch}}",
+      "wrongLine": "{quantity, plural, =1 {{count} Linie ist falsch} other {{count} Linien sind falsch}}",
+      "wrongFlag": "{quantity, plural, =1 {{count} Flagge ist falsch} other {{count} Flaggen sind falsch}}",
+      "noFlagWrong": "Keine Flagge ist falsch",
+      "leftFill": "noch {count} zu füllen",
+      "leftDraw": "noch {count} zu zeichnen",
+      "leftShade": "noch {count} zu färben",
+      "leftPlace": "noch {count} zu setzen",
+      "leftRows": "{quantity, plural, =1 {{count} Zeile ohne Stein} other {{count} Zeilen ohne Stein}}",
+      "leftUncover": "{quantity, plural, =1 {{count} sicheres Feld noch aufzudecken} other {{count} sichere Felder noch aufzudecken}}"
+    },
+    "num": {
+      "fullNotRight": "Alle Felder sind ausgefüllt. Mindestens ein Eintrag ist noch falsch.",
+      "tap": "Tippen Sie erst ein Feld und dann eine Zahl an.",
+      "clear": "Feld leeren"
+    },
+    "bw": {
+      "fullNotRight": "Alle Felder enthalten einen Stein. Die Lösung stimmt noch nicht.",
+      "tap": "Tippen für Schwarz, noch einmal für Weiß, noch einmal zum Löschen."
+    },
+    "hs": {
+      "fullNotRight": "In jeder Zeile liegt ein Stein. Die Lösung stimmt noch nicht.",
+      "tap": "Tippen für einen Stein, noch einmal für ein Kreuz, noch einmal zum Löschen."
+    },
+    "lines": {
+      "press": "Linien",
+      "says": "Eine Linie von jedem Stein entlang seiner Zeile und Spalte. Zählt als ein Tipp."
+    },
+    "step": {
+      "several": "mehrere Felder",
+      "at": "Zeile {row}, Spalte {column}: {what}",
+      "hLine": "waagerechte Linie {row}, Spalte {column}",
+      "vLine": "Zeile {row}, senkrechte Linie {column}",
+      "cleared": "geleert",
+      "stone": "ein Stein",
+      "cross": "ein Kreuz",
+      "black": "schwarz",
+      "white": "weiß",
+      "island": "Insel {count}",
+      "flag": "eine Flagge",
+      "covered": "verdeckt",
+      "blank": "aufgedeckt, leer",
+      "uncovered": "aufgedeckt, {count}"
+    },
+    "pencil": {
+      "label": "Rätsel {thing}, {size} mal {size}. {howTo}",
+      "remove": "Entfernen",
+      "removeSays": "Tippen Sie ein Rechteck an, um es wegzunehmen."
+    },
+    "jirai": {
+      "neighbours": "Nachbarn",
+      "shape": "Form",
+      "wrapOnly": "Verbundene Ränder gibt es nur beim Rechteck",
+      "shapeLeast": "Eine Form braucht ein Brett von mindestens {size}×{size}",
+      "flag": "Flagge",
+      "wrongFlag": "{where}: falsch gesetzte Flagge"
+    },
+    "note": {
+      "tobiishiFinished": "Am Ende blieb nach den gespielten Sprüngen ein Stift im Zielloch.",
+      "tobiishiWorkedOut": "Gelöst, bevor seine Sprünge gespeichert wurden. Jedes Level hat eine Lösung, also ist dies die, aus der es erstellt wurde.",
+      "tobiishiDealt": "Das Brett zeigt die Anfangsstellung. Die Sprünge werden ausgeblendet.",
+      "meikyuuFinished": "So endete es: die Linie vom Start zum Ziel.",
+      "meikyuuWorkedOut": "Gelöst, bevor seine Linie gespeichert wurde. Jedes Labyrinth hier hat einen Weg hindurch, also ist dies dieser Weg.",
+      "meikyuuDealt": "Das Labyrinth wird ohne Lösungsweg angezeigt.",
+      "suidoFinished": "So endete es: Das Wasser fließt von der Pumpe zu allem, was es erreichen soll, und nichts leckt.",
+      "suidoUnsolved": "Es endete ungelöst, als seine Uhr ablief: So stand es.",
+      "suidoWorkedOut": "Gelöst, bevor sein Brett gespeichert wurde. Jedes Brett hier hat eine Lösung, also ist dies diese Lösung, aus dem Rätsel errechnet.",
+      "suidoDealt": "Sein fertiges Brett wurde nicht gespeichert, also ist dies das Brett, wie es ausgeteilt wurde.",
+      "replay": "Sehen Sie sich mit dem Regler alle Schritte vom Anfang bis zur Lösung an.",
+      "finished": "Hier sehen Sie den Endstand. Die einzelnen Schritte wurden nicht gespeichert.",
+      "workedOut": "Gelöst, bevor sein Gitter gespeichert wurde. Jedes Rätsel hier hat eine Lösung, also ist dies diese Lösung, aus dem Rätsel errechnet.",
+      "dealt": "Sein fertiges Gitter wurde nicht gespeichert, also ist dies das Rätsel, wie es ausgeteilt wurde.",
+      "unsolved": "Beim Ablauf der Zeit war das Rätsel noch ungelöst. Hier sehen Sie den Endstand. Mit dem Regler können Sie die einzelnen Schritte nachvollziehen."
+    },
+    "finished": {
+      "thisPuzzle": "dieses Rätsel",
+      "jirai": "Ein fertiges Jirai-Brett, wie es bei diesem Schritt stand",
+      "puzzle": "Ein fertiges Rätsel, wie es bei diesem Schritt stand"
+    },
+    "cell": {
+      "where": "Zeile {row}, Spalte {col}",
+      "empty": "leer",
+      "given": "vorgegeben",
+      "printed": "gedruckt",
+      "cage": "ein Käfig mit der Summe {sum}",
+      "blank": "leer",
+      "black": "schwarz",
+      "white": "weiß",
+      "region": "Region {region}",
+      "stone": "Stein",
+      "cross": "Kreuz"
+    },
+    "bridges": {
+      "island": "{where}: Insel {count}, {bridges}",
+      "has": "{quantity, plural, =1 {{count} Brücke} other {{count} Brücken}}",
+      "full": "voll",
+      "over": "zu viele"
+    },
+    "tower": {
+      "top": "von oben in Spalte {n}",
+      "bottom": "von unten in Spalte {n}",
+      "left": "von links in Zeile {n}",
+      "right": "von rechts in Zeile {n}",
+      "seen": "Sichtbare Türme {side}: "
+    }
+  }
+}

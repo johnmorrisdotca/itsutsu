@@ -1,0 +1,50 @@
+{
+  "install.title": {
+    "of": "5a1178303efb",
+    "back": "Add to Home Screen",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "install.lead": {
+    "of": "9c7e5ce33edd",
+    "back": "It opens like an app: the whole screen, no browser bar, and you stay signed in.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "install.ios": {
+    "of": "3a202497ed79",
+    "back": "Tap Share (in the ••• menu on newer iPhones), then Add to Home Screen.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "install.android": {
+    "of": "fd61b9ac727e",
+    "back": "Open the browser's ⋮ menu, then Install app or Add to Home screen.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "install.button": {
+    "of": "ac59b8c97d9d",
+    "back": "Install app",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "install.dismiss": {
+    "of": "a12252500035",
+    "back": "Not now",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

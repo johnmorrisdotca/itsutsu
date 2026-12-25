@@ -1,0 +1,79 @@
+{
+  "feed": {
+    "title": "動態",
+    "homeLink": "你的動態",
+    "lead": "你和好友最近在玩什麼，最新的在最上面。",
+    "leadEveryone": "這裡最近結束的對局、新上線的遊戲，以及本站的消息：首次紀錄、新的榜首與最佳時間。只會顯示電腦對手和已表明年滿 18 歲的會員名稱。",
+    "tabMine": "你和好友",
+    "tabEveryone": "所有人",
+    "tabsLabel": "要顯示誰的動態",
+    "today": "今天",
+    "yesterday": "昨天",
+    "won": {
+      "you": "你在 {game} 擊敗了 {other}",
+      "named": "{who} 在 {game} 擊敗了 {other}"
+    },
+    "lost": {
+      "you": "你在 {game} 輸給了 {other}",
+      "named": "{who} 在 {game} 輸給了 {other}"
+    },
+    "drawn": {
+      "you": "你在 {game} 和 {other} 下成和局",
+      "named": "{who} 在 {game} 和 {other} 下成和局"
+    },
+    "started": {
+      "you": "你開了一局 {game}，對手是 {other}",
+      "named": "{who} 開了一局 {game}，對手是 {other}"
+    },
+    "waiting": {
+      "you": "你開了一局 {game}，正在等人入座",
+      "named": "{who} 開了一局 {game}，正在等人入座"
+    },
+    "xp": {
+      "you": "你獲得了 {xp}",
+      "named": "{who} 獲得了 {xp}"
+    },
+    "ip": {
+      "you": "你贏得了 {ip}",
+      "named": "{who} 贏得了 {ip}"
+    },
+    "credited": {
+      "you": "你因在其他網站玩遊戲而獲得 {xp}",
+      "named": "{who} 因在其他網站玩遊戲而獲得 {xp}"
+    },
+    "level": {
+      "you": "你升到了 {level} 級：{name}",
+      "named": "{who} 升到了 {level} 級：{name}"
+    },
+    "puzzleOne": {
+      "you": "你解開了一道 {game} 謎題",
+      "named": "{who} 解開了一道 {game} 謎題"
+    },
+    "puzzleMany": {
+      "you": "你解開了 {count} 道 {game} 謎題",
+      "named": "{who} 解開了 {count} 道 {game} 謎題"
+    },
+    "news": {
+      "firstGameWon": "{game} 在這裡首度開打：{who} 擊敗了 {other}",
+      "firstGameDrawn": "{game} 在這裡首度開打：{who} 和 {other} 下成和局",
+      "firstGame": "{game} 在這裡首度開打",
+      "firstPlace": "{who} 拿下 {game} 的第一名",
+      "botBeaten": "{who} 在 {game} 擊敗了 {other}，是這裡第一位擊敗它的人",
+      "botBeatenNobody": "{other} 在 {game} 首度被擊敗",
+      "firstWin": "{who} 在這裡的首勝，是在 {game}",
+      "firstLoss": "{who} 在這裡的首敗，是在 {game}",
+      "bestTime": "{game} {board} 的新最佳時間：{who}，{time}",
+      "bestTimeNobody": "{game} {board} 的新最佳時間：{time}"
+    },
+    "added": "新上架：{games}",
+    "seeGame": "查看這局",
+    "seeLadder": "查看排行榜",
+    "seeFastest": "查看最快時間",
+    "seeSolves": "查看他們的解題紀錄",
+    "somebody": "有人",
+    "emptyMine": "這裡還沒有內容。當你或好友開始或結束一局、獲得經驗值、升級或解開謎題時，就會顯示在這裡，最新的在最上面。",
+    "emptyEveryone": "這裡還沒有內容：這個分頁可顯示的玩家之間最近沒有結束的對局，也沒有新遊戲和新消息。",
+    "beFirst": "搶先來玩 →",
+    "findBuddies": "尋找好友 →"
+  }
+}

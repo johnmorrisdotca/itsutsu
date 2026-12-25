@@ -1,0 +1,234 @@
+{
+  "catalogue.played.one": {
+    "of": "73fde0ad322e",
+    "back": "{count} game played",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.played.other": {
+    "of": "7ccf8a8c2e33",
+    "back": "{count} games played",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.nobodyYet": {
+    "of": "e266913d182c",
+    "back": "Nobody has played this yet",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.beFirst": {
+    "of": "d7a6e9ee072b",
+    "back": "Be the first to play →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.beFirstStranger": {
+    "of": "fa4252caf014",
+    "back": "Reading is free — join to be the first to play it →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.topPlayer": {
+    "of": "5bb873a14fdd",
+    "back": "Top player",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.poolPeople": {
+    "of": "227037d149fa",
+    "back": "among people",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.poolComputer": {
+    "of": "52726e96b84b",
+    "back": "against bots",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.topMeansPeople": {
+    "of": "72c2b2e5e40e",
+    "back": "The top of this game's ladder among people: rated games between members, best rating first. The record is won–lost–drawn on that ladder.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.topMeansComputer": {
+    "of": "69d36fe49e87",
+    "back": "Nobody holds a standing among people yet, so this is the top of the ladder against the bots — a separate ladder, never added to the people's. The record is won–lost–drawn on that ladder.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.noStanding": {
+    "of": "089cba53a0cb",
+    "back": "No rated games yet",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.joinToSeeWho": {
+    "of": "3b3a7a312b0c",
+    "back": "Join to see who →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.play": {
+    "of": "04b19bdd2bc7",
+    "back": "Play →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.standings": {
+    "of": "14c088de58b4",
+    "back": "Leaderboard →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.wonTitle": {
+    "of": "734578f3818f",
+    "back": "Wins in rated games on this leaderboard",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.lostTitle": {
+    "of": "fd87cf28c9ac",
+    "back": "Losses in rated games on this leaderboard",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.drawnTitle": {
+    "of": "149167722924",
+    "back": "Draws in rated games on this leaderboard",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.lastToday": {
+    "of": "da6c91717db0",
+    "back": "Last played today",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.lastYesterday": {
+    "of": "db37e0b7bc9d",
+    "back": "Last played yesterday",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.lastDays": {
+    "of": "0ede6a28e752",
+    "back": "Last played {count} days ago",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.lastMonths": {
+    "of": "5a40adfb5d7d",
+    "back": "Last played {count} months ago",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.lastYears": {
+    "of": "4b273d265c45",
+    "back": "Last played {count} years ago",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.familyPlayed.one": {
+    "of": "71895d26ffae",
+    "back": "{count} game played across the family",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.familyPlayed.other": {
+    "of": "545a69014177",
+    "back": "{count} games played across the family",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.familyTried": {
+    "of": "aa11bb2fd292",
+    "back": "{played} of {total} tried here",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.crownsHeld": {
+    "of": "b78b8ed52942",
+    "back": "Most crowns",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.crownCount": {
+    "of": "5467532031f9",
+    "back": "{count} of {total}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.crownMeans": {
+    "of": "7774d49f952f",
+    "back": "A crown is the top of one game's ladder, as that game shows it. This player tops more of this family's games than anybody else.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.crownsShared": {
+    "of": "408f191117cc",
+    "back": "Crowns shared by {count} players",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

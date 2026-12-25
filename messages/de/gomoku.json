@@ -1,0 +1,19 @@
+{
+  "gomoku": {
+    "seatOne": "Spieler 1",
+    "seatTwo": "Spieler 2",
+    "playerNumber": "Spieler {number}",
+    "obstacleNone": "Jeder Schnittpunkt ist spielbar.",
+    "obstacleHoshi": "Die Sternpunkte sind gesperrt. Tengen, in der Mitte, bleibt offen.",
+    "drawNone": "Kein Limit. Die Partie endet, wenn jemand gewinnt oder das Brett voll ist.",
+    "drawHalf": "Remis, sobald halb so viele Züge gespielt wurden, wie das Brett Punkte hat, ohne dass jemand gewonnen hat.",
+    "drawThreeQuarters": "Remis, sobald drei Viertel so viele Züge gespielt wurden, wie das Brett Punkte hat, ohne dass jemand gewonnen hat.",
+    "cells": "{count} Felder",
+    "hexagon": "ein Sechseck aus {count} Feldern",
+    "hexagram": "ein Hexagramm aus {count} Feldern",
+    "squareA": "ein {size}×{size}-Brett",
+    "squareAn": "ein {size}×{size}-Brett",
+    "shelfGuests": "{games} aus anderen Familien",
+    "shelfBoth": "{games} und {guests} aus anderen Familien"
+  }
+}

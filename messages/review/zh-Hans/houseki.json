@@ -1,0 +1,1667 @@
+{
+  "houseki.fallingTriplets.tagline": {
+    "of": "9b0b278dde83",
+    "back": "Slide a falling column of three gems, cycle their colours, and line up three of a colour across, down or diagonally.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.fallingTriplets.origin": {
+    "of": "51adf2cda651",
+    "back": "A kind of falling-gem puzzle with a long history in arcades. The rules here are our own, in the Houseki package: a triplet is cycled, never turned, and one clear can set off a whole run of chains.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.fallingTriplets.board": {
+    "of": "25c3d83b02b1",
+    "back": "A well eight columns wide and thirteen rows deep, with three hidden rows above it where each piece comes in. A free game offers four shapes of well; a level brings its own board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.fallingTriplets.ruleOne": {
+    "of": "5e04c09ec4a4",
+    "back": "Each piece is three gems in a column. Slide it left and right, and cycle the order of its colours; it stays standing until it lands.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.fallingTriplets.ruleTwo": {
+    "of": "1b2fc768cb75",
+    "back": "When it lands, its gems join the stones below. Three or more of one colour in a line, across, down or diagonally, clear together.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.fallingTriplets.ruleThree": {
+    "of": "643c9ab76b10",
+    "back": "Gems above a clear fall, and may line up again. Each step of a run like that is a chain, and a later step is worth more than an earlier one.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.fallingTriplets.ruleFour": {
+    "of": "0acde56c4030",
+    "back": "In Relaxed play nothing falls by itself: put the triplet down when you are ready. In Arcade the pieces fall on a clock that speeds up, and Drop sends one straight to the bottom.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.fallingTriplets.ruleFive": {
+    "of": "5a80ab1a6d2d",
+    "back": "A level has a set board, a set queue of pieces and a goal: clear the marked gems, make a chain of a given length, or empty the board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.fallingTriplets.ruleSix": {
+    "of": "a7969eeec047",
+    "back": "You win a level by reaching its goal. You lose when the stones reach the top of the well, or when the queue runs out first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.colourChains.tagline": {
+    "of": "3eb623626b96",
+    "back": "Turn a falling pair of stones, join four or more of one colour, and keep the chains running.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.colourChains.origin": {
+    "of": "1849c042a5d8",
+    "back": "A kind of falling-pair puzzle. The rules here are our own, in the Houseki package, with two optional extras of its own: magnetic stones (Shizen) and weather (Arashi).",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.colourChains.board": {
+    "of": "ab7bb86c2a5a",
+    "back": "A well six columns wide and twelve rows deep, with three hidden rows above it. A free game offers four shapes of well; a level brings its own board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.colourChains.ruleOne": {
+    "of": "9b1a84ef4da6",
+    "back": "Each piece is a pair of stones. Slide it left and right and turn it a quarter at a time, either way.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.colourChains.ruleTwo": {
+    "of": "bc72ad8392c4",
+    "back": "When it lands, every stone falls until it rests. Four or more stones of one colour that touch up, down or across clear together.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.colourChains.ruleThree": {
+    "of": "9631762ee4e7",
+    "back": "Stones above a clear fall and may join a new group. Each step of that is a chain, and a later step is worth more.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.colourChains.ruleFour": {
+    "of": "e93b8aae339a",
+    "back": "In Relaxed play nothing falls by itself: place the pair when you are ready. In Arcade the pairs fall on a clock, and Drop sends one to the bottom.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.colourChains.ruleFive": {
+    "of": "9c601b2ff656",
+    "back": "In the Shizen levels some stones are magnetic: a hard drop can rebound a cell to the side before it settles. In the Arashi levels the weather turns: an earthquake jumbles the stones, and lightning strikes the stones at the top of the columns, on a set schedule.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.colourChains.ruleSix": {
+    "of": "9bbcbd30384d",
+    "back": "A level has a set board, a queue of pairs and a goal. You win by reaching it, and lose when the well is full or the queue runs out first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.tsumiki.tagline": {
+    "of": "4288027fcb60",
+    "back": "Lay three shapes on an eight by eight board, and clear every row and column you fill.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.tsumiki.origin": {
+    "of": "c78ffba61325",
+    "back": "A puzzle of fitting shapes into a grid, in a line that runs from wooden block sets and tangrams to the block games on today's phones. 積み木 means building blocks. The rules, the scores and the levels here are our own, in the Houseki package.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.tsumiki.board": {
+    "of": "f9bf8fcdd5c8",
+    "back": "One board, eight squares by eight. A level brings its own goal and sometimes stones to clear; the Daily is one game for everybody, and a free game is a new one each time.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.tsumiki.ruleOne": {
+    "of": "fefd0f6ef7b6",
+    "back": "You have three shapes. Choose one, then the square where its top left should go, or drag it onto the board. A shape cannot be turned.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.tsumiki.ruleTwo": {
+    "of": "49d08a893ca8",
+    "back": "When a row or a column is full, it clears. Several can clear with one shape, and they clear together.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.tsumiki.ruleThree": {
+    "of": "46163a637a59",
+    "back": "When all three shapes are laid, three more come. They can be laid in any order.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.tsumiki.ruleFour": {
+    "of": "1d6c00ca76e5",
+    "back": "A shape scores a point for each of its squares. One line clearing adds 10; lines cleared together are worth much more, and shapes in a row that each clear something add more again.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.tsumiki.ruleFive": {
+    "of": "67a61313b0f4",
+    "back": "A level has a goal: a score, a number of lines, or every gold stone cleared. The game ends when none of the shapes left will fit anywhere. In a free game and the Daily, that ending is your score.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.tsumiki.boardLabel": {
+    "of": "f0c0c3309697",
+    "back": "Tsumiki board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.tsumiki.keys": {
+    "of": "2cd095d833f2",
+    "back": "Keys: Tab to a shape and Enter to choose it, then arrows move among the squares and Enter lays it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.tsumiki.lines": {
+    "of": "b64884b06989",
+    "back": "Lines",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.tsumiki.tray": {
+    "of": "8229929e2301",
+    "back": "The shapes to lay",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.tsumiki.shape": {
+    "of": "d551b05ef980",
+    "back": "Shape {number}, of {cells} squares",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.tsumiki.choose": {
+    "of": "42d89e802af4",
+    "back": "Choose a shape, then a square.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.tsumiki.place": {
+    "of": "f2a8b187cb3b",
+    "back": "Now choose where its top left goes.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.tsumiki.noRoom": {
+    "of": "33a6f82d1af7",
+    "back": "It will not fit there.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.tsumiki.goalScore": {
+    "of": "039b370c2282",
+    "back": "{done} of {total} points",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.tsumiki.goalLines": {
+    "of": "e97db6475b50",
+    "back": "{done} of {total} lines",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.tsumiki.goalStones": {
+    "of": "7653a57cf9f9",
+    "back": "{done} of {total} stones cleared",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.stoneCollapse.tagline": {
+    "of": "2c432b60f005",
+    "back": "Choose a group of two or more touching stones of one colour and take it away; the rest fall into the gap.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.stoneCollapse.origin": {
+    "of": "90d59bcf6e9c",
+    "back": "A kind of group-removal puzzle in the Same Game family. The rules, the scores and the levels here are our own, in the Houseki package.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.stoneCollapse.board": {
+    "of": "06d10d0d195d",
+    "back": "A full board, eight stones across and ten down to start. A free game offers four shapes; a level brings its own board and its own number of moves.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.stoneCollapse.ruleOne": {
+    "of": "ae8c6b800801",
+    "back": "Choose a stone and the whole group it belongs to lights up, with what it would score. A group is stones of one colour that touch up, down, left or right; touching on a corner does not join them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.stoneCollapse.ruleTwo": {
+    "of": "536efb37c5d0",
+    "back": "A group of two or more can be taken. A stone on its own cannot. Choose the same group again, or press Take group, to remove it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.stoneCollapse.ruleThree": {
+    "of": "fb9786df94bd",
+    "back": "The stones above fall into the gap, and an empty column closes up toward the left. Nothing clears by itself: every group is your choice.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.stoneCollapse.ruleFour": {
+    "of": "e7bb08161c41",
+    "back": "A group of n stones scores 5 × n × (n − 1), so a pair is 10, three are 30 and five are 100. Clearing the whole board earns a bonus.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.stoneCollapse.ruleFive": {
+    "of": "678b21014541",
+    "back": "A level has a goal: clear the board, clear the marked stones, or reach a score, in a set number of moves.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.stoneCollapse.ruleSix": {
+    "of": "be96f4c6f748",
+    "back": "You win a level by reaching its goal in time. It ends unwon when the moves are spent or no group is left to take.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.gemSwap.tagline": {
+    "of": "2e058b7337c1",
+    "back": "Swap two neighbouring gems to line up three or more of a colour, and let the cascades run.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.gemSwap.origin": {
+    "of": "32bfb6d0ed19",
+    "back": "A kind of match-three puzzle. The rules, the special gems and the levels here are our own, in the Houseki package.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.gemSwap.board": {
+    "of": "501dc9398512",
+    "back": "A full board, eight gems across and eight down to start. A free game offers four shapes; a level brings its own board and its own number of moves.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.gemSwap.ruleOne": {
+    "of": "aae154e324f6",
+    "back": "Choose a gem and then the gem beside it, above it or below it, to swap them. A swap that makes no line of three or more goes back where it was and costs nothing.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.gemSwap.ruleTwo": {
+    "of": "7a30f6632bbf",
+    "back": "A line of three or more gems of one colour clears. The gems above fall, new ones come in, and any new line clears in turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.gemSwap.ruleThree": {
+    "of": "50de41776b01",
+    "back": "A line of four makes a gem that clears its whole row or column, a line of five makes one that clears a whole colour, and two lines that cross make a bomb.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.gemSwap.ruleFour": {
+    "of": "64b5a11e345e",
+    "back": "A level has goals, such as a score to reach or seals to clear, and a set number of swaps to reach them in.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.gemSwap.ruleFive": {
+    "of": "45de3668b9fc",
+    "back": "You win a level when its goals are met. It ends unwon when the swaps are spent first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.gemSwap.ruleSix": {
+    "of": "733508735b18",
+    "back": "There is no clock: take as long as you like over each swap.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.magneticBlocks.tagline": {
+    "of": "e4cebd4e24da",
+    "back": "Turn a falling block of four bonded gems and set it down on a floor that turns magnetic on a schedule.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.magneticBlocks.origin": {
+    "of": "0c8f98ba3d4c",
+    "back": "A falling-block puzzle of our own, in the Houseki package: its four gems are bonded in a square, and the floor decides whether the bonds hold.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.magneticBlocks.board": {
+    "of": "fb25c376dfcc",
+    "back": "A well eight columns wide and sixteen rows deep to start. A free game offers four shapes; a level brings its own board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.magneticBlocks.ruleOne": {
+    "of": "37e367d66504",
+    "back": "Each piece is a square of four gems bonded together. Slide it, and turn it a quarter at a time.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.magneticBlocks.ruleTwo": {
+    "of": "76857173d438",
+    "back": "On a Calm floor a block settles with its bonds, as one body. On a Pull floor the bonds break and every column settles on its own.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.magneticBlocks.ruleThree": {
+    "of": "7c357fc183a6",
+    "back": "Four or more connected gems of one colour clear together, and what is above falls and may clear in turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.magneticBlocks.ruleFour": {
+    "of": "17c4ca816518",
+    "back": "The floor changes on a schedule you can read ahead. Once in a level you may use the Floor Switch to pick the floor for one block, after a look at what it will do.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.magneticBlocks.ruleFive": {
+    "of": "5bb1088c13e5",
+    "back": "With Magnetic Impact on, a hard drop knocks out the gems that support the block where it lands. Place sets a block down gently, without it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.magneticBlocks.ruleSix": {
+    "of": "3dbbdbb23c34",
+    "back": "A level has a set board, a queue of blocks and a goal. You win by reaching it, and lose when the well is full or the queue runs out first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.house.alone": {
+    "of": "256e3d664879",
+    "back": "Played alone, with a finger or the keyboard, on a phone or a desk. There is no opponent and no rating.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.house.kept": {
+    "of": "df9f0117b86e",
+    "back": "A game part way through is kept in this browser until it is finished, and waits in My games. Clear the site's data and it is gone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.house.points": {
+    "of": "a995079d0d01",
+    "back": "A level won earns points on the points boards (a first win only counts once, and the harder the level, the more it is worth). The site checks a win by playing the game again from its start before it counts, so a win is never taken on trust.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.house.sameForAll": {
+    "of": "b67c7729d98a",
+    "back": "Every level, lesson and Daily is the same for everybody, and nothing in the play is left to chance once it begins: the same moves always give the same game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.house.daily": {
+    "of": "f44e3421ba62",
+    "back": "The Daily is one game for everybody on each date (the date in UTC), and finishing it counts once a day.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.house.noDaily": {
+    "of": "857dc6764de6",
+    "back": "There is no Daily for this game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.house.modes": {
+    "of": "8d6ea2ecde40",
+    "back": "Relaxed play has no clock. Arcade play drops the pieces on a clock; it pauses when you leave the page, and Continue gives you a count of three.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.house.turns": {
+    "of": "b256501a13e9",
+    "back": "The game waits for you: it has no clock at all.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.rules.levels": {
+    "of": "edbb60a78c73",
+    "back": "{levels} levels in {campaigns}, from easy to hard, and {lessons} guided lessons.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.line.summary": {
+    "of": "37409acf1b47",
+    "back": "{levels} levels, lessons and a free game to play alone. A level won earns points.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.line.join": {
+    "of": "9655a2d8326f",
+    "back": "Join to play →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.card.label": {
+    "of": "fa2368f95a91",
+    "back": "Houseki game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.card.wonOf": {
+    "of": "7fc1df9e65f8",
+    "back": "{won} of {levels} levels won",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.card.waiting": {
+    "of": "73c993b4d89b",
+    "back": "{what} waiting",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.card.more.one": {
+    "of": "96eeb3e2f5fb",
+    "back": "{count} more game waiting",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "还有{count}局在等待"
+  },
+  "houseki.card.more.other": {
+    "of": "96eeb3e2f5fb",
+    "back": "{count} more games waiting",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.campaign.classic": {
+    "of": "a525bf4ed4de",
+    "back": "Classic",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.campaign.shizen": {
+    "of": "b0fbbd481a3e",
+    "back": "Shizen",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.campaign.arashi": {
+    "of": "a27a2c0bc4e7",
+    "back": "Arashi",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.what.campaignLevel": {
+    "of": "0a151131c052",
+    "back": "{campaign} level {number}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.what.lesson": {
+    "of": "1d5335dcb25b",
+    "back": "Lesson {number}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.what.daily": {
+    "of": "31b0f4a0c390",
+    "back": "Daily",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.what.free": {
+    "of": "fe40df7adcf2",
+    "back": "Free game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.fallingTriplets.boardLabel": {
+    "of": "25a66cd2a02a",
+    "back": "Falling Triplets well",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.colourChains.boardLabel": {
+    "of": "10f02c55abdb",
+    "back": "Colour Chains well",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.stoneCollapse.boardLabel": {
+    "of": "70425ab4b4e3",
+    "back": "Stone Collapse board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.gemSwap.boardLabel": {
+    "of": "6121b78fbbb1",
+    "back": "Gem Swap board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.magneticBlocks.boardLabel": {
+    "of": "ad900adaea0f",
+    "back": "Magnetic Blocks well",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.fallingTriplets.keys": {
+    "of": "4de5800559f1",
+    "back": "Keys: ← → move · ↑ or X cycle · Z cycle back · ↓ down · Space drop or place · Esc pause.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.colourChains.keys": {
+    "of": "bece1a0289b9",
+    "back": "Keys: ← → move · ↑ or X turn right · Z turn left · ↓ down · Space drop or place · Esc pause.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.magneticBlocks.keys": {
+    "of": "824c2eaee974",
+    "back": "Keys: ← → move · ↑ or X turn right · Z turn left · Space drop or place · Esc pause.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.stoneCollapse.keys": {
+    "of": "1df21d95fb91",
+    "back": "Keys: arrows move among the stones, Enter chooses a stone, and again to take its group.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.gemSwap.keys": {
+    "of": "719ee5a93545",
+    "back": "Keys: arrows move among the gems, Enter chooses one, and again on a neighbour swaps them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.score": {
+    "of": "1251e35c137a",
+    "back": "Score",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.bestChain": {
+    "of": "d672b86083dc",
+    "back": "Best chain",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.movesLeft": {
+    "of": "48192d4930a5",
+    "back": "Moves left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.swaps": {
+    "of": "3485aad5ece7",
+    "back": "Swaps",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.swapsLeft": {
+    "of": "017c39d43f91",
+    "back": "Swaps left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.stonesLeft": {
+    "of": "3c7742dc1232",
+    "back": "Stones left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.piecesLeft": {
+    "of": "b5f61e0704c0",
+    "back": "Pieces left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.pairsLeft": {
+    "of": "5d41711468de",
+    "back": "Pairs left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.blocksLeft": {
+    "of": "61babe4b8a88",
+    "back": "Blocks left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.next": {
+    "of": "a898d7c3d78c",
+    "back": "Next",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.goalTargets": {
+    "of": "02fa42a9cb3c",
+    "back": "Marked gems cleared: {done} of {total}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.goalTargetStones": {
+    "of": "2176af7904b3",
+    "back": "Marked stones taken: {done} of {total}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.goalChain": {
+    "of": "de3020faf9ed",
+    "back": "Best chain: {done} of {total}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.goalEmpty": {
+    "of": "480e9b993c2b",
+    "back": "Clear the board: {left} left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.goalClear": {
+    "of": "811fe5ba38c8",
+    "back": "Clear the board: {left} stones left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.goalScore": {
+    "of": "822fb36abbbc",
+    "back": "Score: {done} of {total}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.goalCollect": {
+    "of": "8a66b6b733c9",
+    "back": "Collect {colour} gems: {done} of {total}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.goalSeals": {
+    "of": "65572d0a75b7",
+    "back": "Seals cleared: {done} of {total}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.controls": {
+    "of": "ed31fbb483ee",
+    "back": "Controls",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.left": {
+    "of": "ab52c89c199d",
+    "back": "Left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.right": {
+    "of": "5cb1517e101e",
+    "back": "Right",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.turnLeft": {
+    "of": "067d19dd0e42",
+    "back": "Turn left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.turnRight": {
+    "of": "4ff5203b418b",
+    "back": "Turn right",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.cycle": {
+    "of": "ad3221dd6681",
+    "back": "Cycle",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.reverse": {
+    "of": "2bace28c1591",
+    "back": "Cycle back",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.down": {
+    "of": "e75e8b4e5c97",
+    "back": "Down",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.drop": {
+    "of": "001ea999edb7",
+    "back": "Drop",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.place": {
+    "of": "901d1623fc1e",
+    "back": "Place",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.takeGroup": {
+    "of": "73e6273d3509",
+    "back": "Take group",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.reshuffle": {
+    "of": "015d030df0ea",
+    "back": "Reshuffle",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.restart": {
+    "of": "cc92cb4b8980",
+    "back": "Restart",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.restartKeeps": {
+    "of": "5cff14d59311",
+    "back": "Starts this game again from the beginning.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.readyIn": {
+    "of": "903747528e31",
+    "back": "Ready in {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.chain": {
+    "of": "e9128c4700fa",
+    "back": "Chain {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.clearing": {
+    "of": "14d99240ac35",
+    "back": "Clearing…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.earthquake": {
+    "of": "f61a4157ff31",
+    "back": "Earthquake: the stones have shifted.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.lightning": {
+    "of": "c36c5a743ec0",
+    "back": "Lightning: the stones at the top are gone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.placeTriplet": {
+    "of": "a4ca4b5efef8",
+    "back": "Place the triplet when you are ready.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.placePair": {
+    "of": "b68629849734",
+    "back": "Place the pair when you are ready.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.placeBlock": {
+    "of": "768c3272ddbf",
+    "back": "Place the block when you are ready.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.chooseGroup": {
+    "of": "96dbe78c9fc3",
+    "back": "Choose a stone to light its group.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.groupChosen": {
+    "of": "77e82909f015",
+    "back": "{count} stones chosen, worth {points}. Take the group, or choose another.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.chooseGem": {
+    "of": "9c70f2065960",
+    "back": "Choose a gem, then one beside it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.chooseNeighbour": {
+    "of": "c62eb3ec9fad",
+    "back": "Now choose a gem beside it, above it or below it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.swapBack": {
+    "of": "2e000bdd0462",
+    "back": "That swap makes no line of three, so it goes back.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.impact": {
+    "of": "3df148731ee4",
+    "back": "Magnetic Impact knocks out {count} supporting gems.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.impactDrop": {
+    "of": "d0b8a5bef48d",
+    "back": "Drop instead would knock out {count} supporting gems.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.about": {
+    "of": "df6d8f75d5e3",
+    "back": "About this game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.kept": {
+    "of": "71d0ac5622ac",
+    "back": "A game part way through is kept in this browser until it is finished. A level won earns points.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.idleDetail": {
+    "of": "5c0a1c203cd0",
+    "back": "Nothing has moved for a couple of minutes. An Arcade game pauses itself when you leave the page; the others simply wait.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.idleKept": {
+    "of": "5d520a998ee4",
+    "back": "This game is kept in this browser, so it will be here when you come back.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.floor.calm": {
+    "of": "648e6fb8bce1",
+    "back": "Calm",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.floor.pull": {
+    "of": "c83dfc2b7d1f",
+    "back": "Pull",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.floor.switch": {
+    "of": "beac92bf5235",
+    "back": "Floor Switch",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.floor.help": {
+    "of": "bc7ff5cff5e8",
+    "back": "Choose the floor for this block, look at where it will come to rest, then place or drop it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.floor.available": {
+    "of": "93ea59175696",
+    "back": "1 Floor Switch available",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.floor.spent": {
+    "of": "bbf7cc215109",
+    "back": "Floor Switch spent",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.floor.cancel": {
+    "of": "b732b51a8c7b",
+    "back": "Cancel floor",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.floorNow": {
+    "of": "56852c9d3d2b",
+    "back": "Floor now",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.floorNext": {
+    "of": "ca4f5ee82e28",
+    "back": "then",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.won": {
+    "of": "11fce56ba667",
+    "back": "{what} won",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.lessonDone": {
+    "of": "37af58da6ab0",
+    "back": "{what} done",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.dailyDone": {
+    "of": "4efe7d3c4723",
+    "back": "Today's Daily is finished",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.gameOver": {
+    "of": "72b5b64a134a",
+    "back": "That game is over",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.lost": {
+    "of": "698893539135",
+    "back": "Not this time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.lostText": {
+    "of": "1d3988733ccf",
+    "back": "The goal was not reached. The level stays open to try again.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.lostFree": {
+    "of": "0851f6225aba",
+    "back": "The game ended before it could go on. Start another whenever you like.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.gaveUp": {
+    "of": "49432365317e",
+    "back": "You gave up",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.gaveUpText": {
+    "of": "7b2ea775a1e8",
+    "back": "{what} is left unfinished. It stays open to try again.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.score": {
+    "of": "62c36f981617",
+    "back": "Score: {score}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.nextLevel": {
+    "of": "6983d4c3c01c",
+    "back": "Next level →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.nextLesson": {
+    "of": "50c21c13998e",
+    "back": "Next lesson →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.again": {
+    "of": "b8784c8dd563",
+    "back": "Try again",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.playAgain": {
+    "of": "a5667b483fa1",
+    "back": "Play again",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.setUp": {
+    "of": "620542f0a266",
+    "back": "Choose how to play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.counting": {
+    "of": "b828aa05c028",
+    "back": "Counting your win…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.countedFirst": {
+    "of": "27d2a4a54c4d",
+    "back": "Counted: {ip} points.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.countedAgain": {
+    "of": "abf702acbf08",
+    "back": "Counted before: this level still stands at {ip} points, and a level counts once.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.failedSignIn": {
+    "of": "80491942ab03",
+    "back": "This win was not counted, because points need an account.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.failedRefused": {
+    "of": "5a4fae3553bc",
+    "back": "The site would not count this win, because it could not play the game again to the same win.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.failedUnreachable": {
+    "of": "15d8c69f4000",
+    "back": "The site could not be reached, so this win is not counted yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.retry": {
+    "of": "000c7b8ed2a6",
+    "back": "Try again to count it",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.noPointsLesson": {
+    "of": "6460dc12f2b4",
+    "back": "A lesson earns no points.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.end.noPointsFree": {
+    "of": "6a921ca06fd6",
+    "back": "A free game earns no points.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.door.picture": {
+    "of": "ee03539e2fc9",
+    "back": "A game of {title} part way through",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.door.offered": {
+    "of": "1c4004bca2ce",
+    "back": "{levels} levels and {lessons} lessons to play alone, and a free game. A level won earns points.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.door.offeredDaily": {
+    "of": "15d81856ba74",
+    "back": "{levels} levels and {lessons} lessons to play alone, a Daily, and a free game. A level won earns points.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.family.note": {
+    "of": "6283d03a5561",
+    "back": "Each is played alone, a level at a time. A game part way through is kept in this browser, and a level won earns points.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.levels": {
+    "of": "ff534801b8fd",
+    "back": "Levels",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.lessons": {
+    "of": "60db1afb4022",
+    "back": "Lessons",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.daily": {
+    "of": "31b0f4a0c390",
+    "back": "Daily",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.free": {
+    "of": "fe40df7adcf2",
+    "back": "Free play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.campaign": {
+    "of": "0f3c951aa1a0",
+    "back": "Campaign",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.levelLabel": {
+    "of": "5fa6fb413d82",
+    "back": "Level {number}, difficulty {marks} of 5{state}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.won": {
+    "of": "871f478e3c8b",
+    "back": ", won",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.lessonsBlurb": {
+    "of": "5625137a9b84",
+    "back": "Short guided lessons that teach the game by playing it. Nothing is counted.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.dailyBlurb": {
+    "of": "ec86f8f8a9a4",
+    "back": "The same game for everybody today ({day}, UTC). Finish it for points, once a day.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.dailyDone": {
+    "of": "9207c12986c8",
+    "back": "You have finished today's Daily.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.dailyOpen": {
+    "of": "4a5332e91cd3",
+    "back": "Today's Daily is waiting.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.size": {
+    "of": "50db7447b966",
+    "back": "Size",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.colours": {
+    "of": "e1403841f3c4",
+    "back": "Colours",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.pace": {
+    "of": "19f48756db89",
+    "back": "Pace",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.relaxed": {
+    "of": "a6a935c94cb1",
+    "back": "Relaxed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.relaxedBlurb": {
+    "of": "46b4c69e7de5",
+    "back": "No clock",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.arcade": {
+    "of": "9c6f16778338",
+    "back": "Arcade",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.arcadeBlurb": {
+    "of": "c423def744a8",
+    "back": "Falls on a clock",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.noClock": {
+    "of": "5fd59a628532",
+    "back": "This game waits for you: it has no clock.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.start": {
+    "of": "677dddc59cc7",
+    "back": "Start: {what} →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.continue": {
+    "of": "ba48666a7ebe",
+    "back": "Continue: {what} →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.setup.points": {
+    "of": "5bce73dfcce6",
+    "back": "A level won earns points, and a game part way through is kept in this browser.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "houseki.play.masthead": {
+    "of": "228677ac3e05",
+    "back": "Played alone, kept in your browser; a level won earns points",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

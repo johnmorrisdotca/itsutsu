@@ -1,0 +1,19 @@
+{
+  "gomoku": {
+    "seatOne": "Joueur 1",
+    "seatTwo": "Joueur 2",
+    "playerNumber": "Joueur {number}",
+    "obstacleNone": "Chaque intersection est jouable.",
+    "obstacleHoshi": "Les points étoiles sont bloqués. Le tengen, au centre, reste libre.",
+    "drawNone": "Aucune limite. La partie se termine quand quelqu’un gagne ou que le plateau se remplit.",
+    "drawHalf": "La partie est nulle si personne ne gagne avant que le nombre de coups atteigne la moitié du nombre d’intersections du plateau.",
+    "drawThreeQuarters": "La partie est nulle si personne ne gagne avant que le nombre de coups atteigne les trois quarts du nombre d’intersections du plateau.",
+    "cells": "{count} cases",
+    "hexagon": "un hexagone de {count} cases",
+    "hexagram": "un hexagramme de {count} cases",
+    "squareA": "un plateau de {size}×{size}",
+    "squareAn": "un plateau de {size}×{size}",
+    "shelfGuests": "{games} d’autres familles",
+    "shelfBoth": "{games}, et {guests} d’autres familles"
+  }
+}

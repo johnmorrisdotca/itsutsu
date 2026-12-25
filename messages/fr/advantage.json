@@ -1,0 +1,20 @@
+{
+  "advantage": {
+    "discsNote": "Ce décompte indique qui mène pour le moment. Quand les disques se retournent, l’avance change souvent de camp, même tard dans la partie. Au trentième coup, les jeux sont rarement faits.",
+    "discsFewerNote": "Ce décompte indique où vous en êtes. Ici, le but est de finir la partie avec moins de disques que votre adversaire.",
+    "homeNote": "On compte les pièces arrivées dans le camp opposé. Le nombre indique la progression de chaque camp dans la course. Il ne prédit pas l’ordre d’arrivée : une file de pièces restée en arrière peut avancer plus vite que des pièces déjà dispersées.",
+    "homeFewerNote": "Nombre de pièces arrivées dans le camp opposé.",
+    "scoreNote": "Voici le résultat selon le décompte par aire dans la position actuelle, komi des blancs compris. On compte les pierres et les zones vides que touche une seule couleur. Le calcul ne distingue pas les groupes morts : une pierre menacée de capture compte jusqu’à ce qu’elle soit prise. En début de partie, la majeure partie du plateau n’appartient encore à personne.",
+    "scoreFewerNote": "Résultat selon le décompte par aire dans la position actuelle, komi des blancs compris.",
+    "materialNote": "On compte simplement les pièces encore sur le plateau, dames comprises. Le matériel pèse lourd dans ce jeu. Une pièce qui va être prise de force compte encore : ce nombre ne prédit pas le prochain coup.",
+    "materialFewerNote": "Nombre de pièces encore sur le plateau, dames comprises.",
+    "unreadable": "Cette façon d’évaluer la position ne convient pas à ce jeu",
+    "unreadableTurning": "Un quart du plateau pivote après chaque pierre. Tout ce qu’on pourrait compter dans cette position change dès le coup suivant. L’évaluation serait périmée avant même de s’afficher.",
+    "unreadableQueued": "Ici, une pièce couvre plusieurs points et votre prochain coup dépend de la pièce qui arrive en tête de file. L’analyse des lignes suppose qu’on pose des pierres une à une, où on veut. Aucune de ces conditions n’est remplie.",
+    "unreadableConnection": "Une seule question décide de la partie : une chaîne relie-t-elle les deux bords? Compter les pierres ne permet pas d’y répondre. Une seule pierre peut relier deux groupes et trancher une partie qui semblait équilibrée.",
+    "unreadableSquare": "Pour gagner, il faut placer ses quatre pièces en ligne ou en carré, et les pièces ne cessent de se déplacer. Chaque camp en a quatre : tous les décomptes sont à égalité, et aucune ligne ne reste en place assez longtemps pour être évaluée.",
+    "unreadableAsymmetric": "Les deux camps poursuivent des buts différents. L’un tente de former une ligne, l’autre de les empêcher toutes. Aucune mesure unique ne permet de dire quel camp a l’avantage.",
+    "unreadableShared": "Les pierres sont communes aux deux camps. Il n’y a donc pas de position noire à comparer à une position blanche. Seule compte la forme que les deux adversaires construisent ensemble.",
+    "threatsNote": "Les menaces sur le plateau sont décrites en mots. Un pourcentage laisserait croire que le site explore les suites de coups possibles, ce qu’il ne fait pas."
+  }
+}

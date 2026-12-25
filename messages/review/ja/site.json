@@ -1,0 +1,109 @@
+{
+  "site.language": {
+    "of": "9682ba3b92f7",
+    "back": "Language",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "nav.about": {
+    "of": "f54860656b90",
+    "site": true,
+    "where": "the About page's own heading"
+  },
+  "nav.rules": {
+    "of": "5465c97039aa",
+    "site": true,
+    "where": "the Rules trail and heading on a game's rules page"
+  },
+  "nav.record": {
+    "of": "2dc56b693e76",
+    "site": true,
+    "where": "the Game history page's title"
+  },
+  "nav.players": {
+    "of": "288054af6d19",
+    "site": true,
+    "where": "the Players page heading"
+  },
+  "nav.everyGame": {
+    "of": "bc91cbd3982d",
+    "site": true,
+    "where": "the All games heading on /games, over the catalogue"
+  },
+  "nav.play": {
+    "of": "e9ce9f871e35",
+    "back": "Games in progress — my own games, going.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "nav.newGame": {
+    "of": "41bd348a70ff",
+    "back": "New game — the same word as the heading of the set-up screen this button opens.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "nav.games": {
+    "of": "fd2460833058",
+    "back": "Games — the catalogue of games, not a game in progress.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "nav.learn": {
+    "of": "271097de9610",
+    "site": true,
+    "where": "the Learn heading on its own page"
+  },
+  "nav.admin": {
+    "of": "bb6d995724f4",
+    "site": true,
+    "where": "the Admin page's own heading, the join form, and the operator badge"
+  },
+  "nav.privacy": {
+    "of": "fd55785d8031",
+    "back": "Privacy — the loanword every Japanese site uses for the page that says what it keeps about you.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "nav.terms": {
+    "of": "a9ebd889eddf",
+    "back": "Terms of use — the usual Japanese name for a site's terms page.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "nav.xp": {
+    "of": "6ab86fa3b08b",
+    "back": "Experience points",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "account.signIn": {
+    "of": "343ffb055585",
+    "back": "Sign in.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "account.signOut": {
+    "of": "7c23a4922538",
+    "back": "Sign out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "wincover.seeBoard": {
+    "of": "37281dbf41c6",
+    "back": "See the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "wincover.solved": {
+    "of": "f9e850d82493",
+    "back": "Solved",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "wincover.won": {
+    "of": "23b967507640",
+    "back": "Won",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "wincover.youWin": {
+    "of": "9e984e623ee7",
+    "back": "You win",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "wincover.wins": {
+    "of": "53fad75f0deb",
+    "back": "{who} wins",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "wincover.shareWin": {
+    "of": "4deca3691481",
+    "back": "{who} shared the win",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "wincover.draw": {
+    "of": "897bb04486a1",
+    "back": "Draw",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "wincover.you": {
+    "of": "a83b8bc2853a",
+    "back": "Me",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "wincover.afterTime": {
+    "of": "25d8ee12b8db",
+    "back": "(taking {time})",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "wincover.afterTimeMoves": {
+    "of": "12c5715248f1",
+    "back": "(taking {time}, {moves})",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "wincover.againSamePlayers": {
+    "of": "206b72d87930",
+    "back": "Another game with the same players",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "wincover.playAgain": {
+    "of": "b30372911405",
+    "back": "Another game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "wincover.computer": {
+    "of": "5fe9c0fb811b",
+    "back": "The computer",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

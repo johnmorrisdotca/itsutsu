@@ -1,0 +1,12 @@
+{
+  "filter": {
+    "narrowedTo": "Filtré par",
+    "player": "Joueur",
+    "result": "Résultat",
+    "board": "Plateau",
+    "rules": "Règles",
+    "sort": "Tri",
+    "any": "Tous",
+    "searchNames": "Chercher un nom"
+  }
+}

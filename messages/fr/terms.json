@@ -1,0 +1,44 @@
+{
+  "terms": {
+    "title": "Conditions de jeu",
+    "subtitle": "Ce que nous demandons à tout le monde ici, et ce que le site fait en retour.",
+    "lastChanged": "Dernière modification : {date}",
+    "governing": "Cette page est aussi offerte dans votre langue à titre de référence. La version anglaise est celle qui fait foi, et en cas de divergence entre les deux, la version anglaise l’emporte.",
+    "oneAccount": {
+      "h": "Un compte chacun",
+      "paraA": "Gardez un seul compte par personne. Si un ami veut jouer, envoyez-lui sa propre invitation. En partageant un compte, vous mélangez vos résultats et la cote ne représente plus votre jeu.",
+      "paraB": "Deux personnes devant un même écran, c’est très bien, et c’est à cela que sert une partie sur un seul écran. Elle est conservée comme une partie à un seul écran, et ne figure au classement d’aucune des deux personnes."
+    },
+    "ownMoves": {
+      "h": "Jouez vos propres coups",
+      "paraA": "Le site propose ses propres adversaires informatiques, identifiés comme tels et cotés séparément. Contre une personne, choisissez vous-même vos coups. Votre adversaire s’attend à jouer contre vous."
+    },
+    "beKind": {
+      "h": "Respectez vos adversaires",
+      "paraA": "Les réactions, les notes sur un coup et les messages sont destinés à la partie et aux personnes qui y participent. Dites ce que vous diriez de l’autre côté d’un vrai plateau.",
+      "paraB": "Si quelqu’un manque de respect, vous pouvez l’ignorer depuis son profil. Cette personne ne pourra plus vous écrire ni vous inviter à jouer. Pour joindre l’exploitant, utilisez Signaler un problème au bas de la page. Votre signalement comprend l’adresse de cette page."
+    },
+    "shut": {
+      "h": "Quand un compte est fermé",
+      "paraA": "L’exploitant peut fermer un compte. Il cesse de fonctionner à sa prochaine visite, et l’invitation avec laquelle il est arrivé cesse elle aussi de fonctionner. Ses parties terminées et sa cote restent, parce que les autres joueurs ont aussi joué ces parties.",
+      "paraB": "Si le compte a une adresse, l’exploitant lui écrit pour en expliquer la raison. Pour poser une question à ce sujet, écrivez à {contact}."
+    },
+    "ending": {
+      "h": "Mettre fin à un compte",
+      "paraA": "L’une ou l’autre des parties peut mettre fin à un compte à tout moment. Vous pouvez supprimer le vôtre depuis votre propre page, sous Profil, avec Supprimer ce compte; l’exploitant peut le supprimer quand vous le demandez, ou le fermer comme ci-dessus. La page de confidentialité indique ce qui disparaît et ce qui reste.",
+      "paraB": "Une partie terminée est conservée pour les deux joueurs : ni l’un ni l’autre ne peut la supprimer, et supprimer un compte laisse la partie à l’autre joueur, avec le compte retiré de celle-ci."
+    },
+    "abandoned": {
+      "h": "Une partie que quelqu’un cesse de jouer",
+      "paraA": "Une partie est réglée par les règles avec lesquelles elle a été configurée, qui sont affichées à côté du plateau. Avec une minuterie, c’est la minuterie qui décide : manquer de temps coûte ce que cette partie dit que cela coûte. Sans minuterie, la partie attend ses joueurs; l’un ou l’autre peut l’abandonner, à moins qu’elle ait été configurée de façon que personne ne le puisse."
+    },
+    "beta": {
+      "h": "Gratuit, et encore en construction",
+      "paraA": "{site} est gratuit et en version bêta. Il change presque chaque semaine, il est parfois hors service, et nous ne promettons aucune heure particulière. Quand quelque chose ne va pas, Signaler un problème est la façon dont nous l’apprenons."
+    },
+    "changes": {
+      "h": "Modifications des conditions",
+      "paraA": "Ces conditions changent avec le site, dans des mots simples comme ceux-ci, et la date en haut est mise à jour quand elles changent."
+    }
+  }
+}

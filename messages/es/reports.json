@@ -1,0 +1,31 @@
+{
+  "reports": {
+    "open": "Informar de un problema",
+    "title": "Informar de un problema",
+    "intro": "Cuéntenos qué salió mal y qué estaba haciendo. Junto con ello guardamos la página en la que estaba, la versión, la fecha, su nombre en este sitio si ha iniciado sesión y una captura de pantalla si la añade.",
+    "checking": "Un momento…",
+    "paused": "Los informes están en pausa por un momento. Inténtelo de nuevo un poco más tarde.",
+    "sent": "Gracias. Nos ha llegado, con la página en la que estaba.",
+    "question": "¿Qué pasó?",
+    "placeholder": "En el teléfono, después de tocar Deshacer, mi jugada apareció en la intersección equivocada.",
+    "removeShot": "Quitar la captura de pantalla",
+    "addShot": "Añadir una captura de pantalla",
+    "pasteShot": "o pegue una en el cuadro",
+    "shotAlt": "La captura de pantalla que irá con el informe",
+    "carriesPage": "Página",
+    "carriesVersion": "Versión",
+    "carriesShot": "Captura de pantalla",
+    "carriesDate": "Fecha",
+    "close": "Cerrar",
+    "sending": "Enviando…",
+    "send": "Enviarlo",
+    "rateLimited": "Son muchos informes de golpe. Inténtelo de nuevo en {minutes} minutos; su texto sigue aquí.",
+    "failed": "No se pudo enviar en este momento. Su texto sigue aquí; inténtelo de nuevo en un momento.",
+    "shotNotPicture": "Eso no es una imagen. Una captura de pantalla es un PNG, JPEG o WebP.",
+    "shotTooLarge": "Esa imagen es demasiado grande para enviarla. Pruebe con una parte más pequeña de la pantalla.",
+    "tooShort": "Cuente un poco más sobre lo que salió mal.",
+    "tooLong": "Que no pase de {max} caracteres.",
+    "shotUnsendable": "No se pudo enviar esa imagen. Pruebe con una más pequeña, o envíe el informe sin ella.",
+    "noReporter": "No se pudo distinguir este navegador; recargue la página e inténtelo de nuevo."
+  }
+}

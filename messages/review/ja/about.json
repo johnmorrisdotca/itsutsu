@@ -1,0 +1,3902 @@
+{
+  "about.where.title": {
+    "of": "ce74be8a1991",
+    "back": "Where this site comes from",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.where.a": {
+    "of": "48634cb82245",
+    "back": "For years the founder of this site and his parents played, split between two houses, on the big turn-based sites of the early web: ItsYourTurn and GoldToken. With his father he played Othello above all, and with his mother five-in-a-row (gomoku narabe) and Pente, and Othello too. Not one move a day; sometimes he played for hours a day. They ran dozens of games at once among the same three people, went back every few minutes to see whether it was their turn, and it usually was. The sites limited the number of moves: a free member got a set number of moves a day, twenty on one and a hundred on the other. Twenty moves would not last until lunch, so the family became members to lift the limit. His father also played against strangers from all over the world on Little Golem, the connoisseur's site. The founder did not join it, but it was part of the same circle of games.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.where.b": {
+    "of": "9e8cfa534bfa",
+    "back": "What those sites understood has since been half forgotten. A game between people who care about each other does not need to be fast, but it does need to be kept there: the position that is always there when you come back, the list of games waiting for me, the record of who beat whom, and a ladder to climb. It was also a way of being in the same room while living apart in two houses. One move is a small note saying \"I am here, I am thinking of you\", and a hundred moves in a day make a conversation.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.where.c": {
+    "of": "af45934a1467",
+    "back": "{site} carries that on, and is a tribute to those people. What mattered is kept as it was: the game waits for me, the games waiting for my move line up first, every finished game is recorded, and the other seat is a link that can be handed to anyone. To that I added what only the smartphone in my pocket makes possible: a QR code for the other seat, a board that tells me when I am in danger, and a hint when I want one. There is no limit on moves. Play a hundred moves if you like.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.title": {
+    "of": "3dbdac93dedf",
+    "back": "Five stones, and where they came from",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.a": {
+    "of": "379437e06731",
+    "back": "The game of lining up five is older than almost anything else people still play for fun. In Japan it is called gomoku narabe, and the oldest example in the records goes back a thousand years, to the Heian period. The tools a house had were a go board and go stones, so they used those. Similar games are said to have existed even earlier in China. The rules are short enough to write on a fingernail: if I line up five of my colour in a row, I win. That is exactly why it has lasted.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.b": {
+    "of": "b1920d55373f",
+    "back": "The trouble with such a simple rule is that the first player wins if play is correct, and Japanese players had noticed this by the 19th century. The answer was renju. It means \"a string of pearls\", and the name was taken from a Buddhist phrase by the journalist Kuroiwa Ruikō in 1899. In renju, black is restricted by forbidding the double three, the double four and the overline. Renju became a serious competition in Japan through the 20th century; the Renju International Federation was founded in 1988, and the first Renju World Championship was held in Kyoto in 1989. It is still played there today.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.c": {
+    "of": "c2cce14a1cad",
+    "back": "Renju's relative, ninuki-renju, in which a pair of stones can be captured by bracketing it, crossed the Pacific in an unexpected way. In 1977 Gary Gabrel, who was working at a restaurant in Stillwater, Oklahoma, turned it into Pente, and Pente became one of the best-selling abstract games in America in the early 1980s. Pente is the game the founder played most with his mother, and the capture games here come from the same source.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.d": {
+    "of": "d436cd30926a",
+    "back": "The family has kept growing. Connect6 was devised in 2003 by Professor I-Chen Wu of Taiwan, with one idea meant to take away the first player's advantage: after black's single first stone, each turn places two stones. Tic-tac-toe is the oldest of the family; boards for lining up three are carved into Roman floors, where it was called terni lapilli. Connect Four, in which stones are dropped, was released by Milton Bradley in 1974 and was solved in 1988: the first player wins by starting in the middle column. The drop games here start from that idea and spread out in seven directions.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "about.stones.hogetsu": {
+    "of": "d0aab5b2cb21",
+    "back": "Hogetsu, the diagonal opening. In renju all twenty-six openings are named after the moon and stars, and because this opening is very strong for black, the tournament rules let white swap seats after it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.hogetsuLabel": {
+    "of": "b497f546e4a2",
+    "back": "Three stones in a diagonal in the centre of a renju board: black, white, black.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.capture": {
+    "of": "d41971de62d5",
+    "back": "A capture in Pente. The black stone with a ring brackets the two white stones, and both white stones disappear from the board. Lining up five still wins, and so does capturing five pairs.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.captureLabel": {
+    "of": "549187b3db89",
+    "back": "A black stone at each end of a pair of white stones; the pair is faded, about to be captured.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.originsLabel": {
+    "of": "523961876ba5",
+    "back": "A chronology from 1875 to 2025 showing the years Reversi, renju, Othello, Connect Four, Pente and Connect6 appeared.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.originsCaption": {
+    "of": "c7751eac4371",
+    "back": "The years the newer games of the family were born. Gomoku itself overflows the left edge by nine centuries, and tic-tac-toe by twenty.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.evReversi": {
+    "of": "7c0ca6fcbb27",
+    "back": "Reversi",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.evReversiNote": {
+    "of": "c1137ca799ca",
+    "back": "London",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.evRenju": {
+    "of": "9a59459c6de0",
+    "back": "Renju named",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.evRenjuNote": {
+    "of": "130016b2599b",
+    "back": "Tokyo",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.evOthello": {
+    "of": "911809b38d29",
+    "back": "Othello",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.evOthelloNote": {
+    "of": "cf2abf0c5be3",
+    "back": "Japan",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.evConnectFour": {
+    "of": "9dc5c8a54e93",
+    "back": "Connect Four",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.evConnectFourNote": {
+    "of": "f7f181033c4d",
+    "back": "USA",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.evPente": {
+    "of": "a6e73b926e39",
+    "back": "Pente",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.evPenteNote": {
+    "of": "842ef3fb5c0d",
+    "back": "Oklahoma",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.evConnectSix": {
+    "of": "bdc222d8a038",
+    "back": "Connect6",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.stones.evConnectSixNote": {
+    "of": "33db161daa04",
+    "back": "Taiwan",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.japan.title": {
+    "of": "ab2f4332e5b9",
+    "back": "The Japanese thread",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.japan.a": {
+    "of": "87514dbdab6a",
+    "back": "The founder's family is half Japanese, and the games came with that heritage. Gomoku narabe, go and Othello were played at home long before they were played through a screen, and the Japanese names added beside the English labels here are not decoration but the names by which those games were called at the table. The name of the site is a number. {name}, {reading}, simply means \"five\": the five stones in a row, and the five stones in the mark.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.japan.b": {
+    "of": "52d6e74d9198",
+    "back": "The look of the site comes from the tools used over centuries: the ivory colour of a clamshell go stone, the charcoal colour of slate stones, the honey colour of a kaya board, the washi on which game records were printed. The Japanese typeface is a mincho face, of the family go books use for their diagrams. When a label has a Japanese name beside it, that name is the older one.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.japan.c": {
+    "of": "b27afe0deea0",
+    "back": "There is also a design idea underneath, and it is a Japanese one: ma, the gap between things that gives them their form. A board is mostly empty. A good position is read not only from where the stones are but from where they are not. The pages here also try to leave room in the same way and to say only one thing at a time.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.othello.title": {
+    "of": "911809b38d29",
+    "back": "Othello",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.othello.a": {
+    "of": "0f252337d923",
+    "back": "Othello was the game the founder played most with his father, for hours at a stretch, and he got properly good at it. It is, perhaps surprisingly, a Japanese game. Its ancestor Reversi was an English parlour game of the 1880s, and two inventors argued in the letters column of a newspaper over who had devised it. The form now played around the world, with the fixed start of four discs in the centre, the 8×8 board, the name taken from Shakespeare's play about a Moor and a Venetian, and black and white flipping each other, was fixed by Goro Hasegawa of Japan and released in Japan in 1973. Since the first world championship in 1977 most world champions have come from Japan, and the game's one-line selling point, \"a minute to learn, a lifetime to master\", is also a Japanese slogan.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.othello.b": {
+    "of": "894fdd3cd0ed",
+    "back": "In one important respect Othello is the opposite of five in a row. In gomoku a stone stays for ever once placed, but in Othello nothing is mine until the end, and a board that is nearly all one colour at move 50 can belong to the opponent at move 60. Playing both for years gives a kind of double vision: seeing a position at once as a set of lines and as a set of edges and corners. The following are on the board here now: Othello as the family played it, the old Reversi with a free start, the reversed Reversi in which having fewer discs wins, the small Reversi that can grow to a bigger board mid-game, the large Reversi whose edges are one square further off, and the same game played on a hexagon, where lines can run in six directions rather than eight and there are six corners to take rather than four.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "about.othello.c": {
+    "of": "be9cc76ba60e",
+    "back": "Othello also settled an old argument. Free gomoku was solved in 1993 and renju in 2001, both as first-player wins, which is why renju has restrictions. 6×6 Othello was shown in 1993 to be a win for the second player. The full board remained unsolved until 2023, when Hiroki Takizawa showed that with best play on both sides it is a draw, thirty-two discs each. Nobody will ever play it perfectly, but that is what makes the game interesting.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.othello.startLabel": {
+    "of": "34b31c58f32d",
+    "back": "An Othello board with the first four discs and black's first disc placed at f5, flipping e5.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.othello.startCaption": {
+    "of": "a49d2d602dc4",
+    "back": "The fixed start of Othello and black's first disc placed at f5, flipping the neighbouring white disc. Every move must flip at least one disc, and there are only four first moves, all the same by symmetry.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.othello.solvedLabel": {
+    "of": "db4fb607cd34",
+    "back": "A chronology from 1985 to 2025 showing the years Connect Four, gomoku, 6×6 Othello, renju and 8×8 Othello were solved, and the winner of each with best play.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.othello.solvedCaption": {
+    "of": "5eeb4c5ea884",
+    "back": "The games of this family that computers have solved, and who wins with best play. Free gomoku and renju are won by black, the smaller Othello board is won by the second player, and the real board is a draw. Pente and Connect6 have not yet been solved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.othello.evConnectFourNote": {
+    "of": "ff42c5b5a291",
+    "back": "Allis; Allen",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.othello.evGomoku": {
+    "of": "12aa647be78f",
+    "back": "Gomoku 15×15",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.othello.evGomokuNote": {
+    "of": "ef1f4777a1e3",
+    "back": "Allis",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.othello.evOthelloSix": {
+    "of": "7e8bdbbb3ff3",
+    "back": "Othello 6×6",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.othello.evOthelloSixNote": {
+    "of": "59cfdb602d00",
+    "back": "Feinstein",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.othello.evRenju": {
+    "of": "75157daade50",
+    "back": "Renju",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.othello.evRenjuNote": {
+    "of": "669a2e60efe4",
+    "back": "Wágner and Virág",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.othello.evOthelloEight": {
+    "of": "9de793c6b12a",
+    "back": "Othello 8×8",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.othello.evOthelloEightNote": {
+    "of": "93e902449ea7",
+    "back": "Takizawa",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.ladders.title": {
+    "of": "c3da4ea6786a",
+    "back": "Ladders, ratings and tournaments",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.ladders.a": {
+    "of": "189171e1bc33",
+    "back": "The turn-based sites ran on ladders. I asked the player above me for a game, if I won we swapped places, and the head of the list was the person nobody had beaten lately. It was a rating without any calculation, and it gave every game a meaning beyond itself. Behind the calculation that came later stands Arpad Elo, a physics professor who was also a master chess player. His method was adopted by the United States Chess Federation in 1960 and by the world chess federation in 1970. Almost every rating you see on a game site is a descendant of it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.ladders.b": {
+    "of": "b6449e5a0467",
+    "back": "Five in a row has had its own championships for much longer than people think. The renju world championship has run since 1989, a separate Gomoku World Championship has been held since 2009, and since then the two have been held together. The players at the top are mostly from Japan, China, Estonia, Russia and the Czech Republic, and the openings they use have names, just as chess openings do. Some of them can also be chosen here when starting a game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.ladders.c": {
+    "of": "95f6909fcfa4",
+    "back": "On this site every finished game is recorded in the game records, and every named player has a rating and a tier on the players page, which move with each result. Computers are on the same terms. In addition to the overall rating there is one for each game, because being strong at one game does not mean being strong at the next.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.legendFirst": {
+    "of": "0aca41274cee",
+    "back": "first player wins",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.legendSecond": {
+    "of": "bf56d7d72e91",
+    "back": "second player wins",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.legendDraw": {
+    "of": "897bb04486a1",
+    "back": "a draw",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.go.title": {
+    "of": "6b7009fe8242",
+    "back": "Go, the board underneath",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.go.captureLabel": {
+    "of": "a250e9019547",
+    "back": "A white stone in the centre of a small go board, with black stones on all four neighbouring points. The white stone is shown faded, just before it is lifted off.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.go.capture": {
+    "of": "495a8b28005e",
+    "back": "Liberties are the empty points a stone touches along the lines. The white stone began with four, the black stone with the ring blocks the last of them, and white is lifted from the board. Everything the capture games here do (such as bracketing a pair) is a simplified form of this one idea.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.go.eyesLabel": {
+    "of": "60640be0a79b",
+    "back": "A ring of black stones enclosing two separate single empty points, a shape that can never be captured.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.go.eyes": {
+    "of": "76d5bdfe93fa",
+    "back": "With two eyes the group is alive for ever. If white fills either empty point, white's own stone is left with no liberty, which is forbidden, and white cannot fill both at once. This is the whole of life and death in one picture, and the reason go is a harder game than it looks.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.go.sizeGame": {
+    "of": "fd2460833058",
+    "back": "Game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.go.sizeBoard": {
+    "of": "c13b62d0138c",
+    "back": "Board",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.go.sizePositions": {
+    "of": "988c77578ad0",
+    "back": "Positions allowed by the rules",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.go.sizeTicTacToe": {
+    "of": "3dff4a627437",
+    "back": "Tic-tac-toe",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.go.sizeConnectFour": {
+    "of": "9dc5c8a54e93",
+    "back": "Connect Four",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.go.sizeChess": {
+    "of": "bd82298bdb6d",
+    "back": "Chess",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.go.sizeChessCount": {
+    "of": "5bdc1925bdf2",
+    "back": "about 4.8 × 10⁴⁴",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.go.sizeGomoku": {
+    "of": "4b47c708bd63",
+    "back": "Gomoku",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.go.sizeGomokuCount": {
+    "of": "942d1d329857",
+    "back": "less than 3²²⁵ ≈ 10¹⁰⁷",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.go.sizeGo": {
+    "of": "4f1a5689b066",
+    "back": "Go",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.go.sizes": {
+    "of": "fb72d802149f",
+    "back": "These are the numbers of positions that can legally stand on the board, not of games that can be played; the numbers of games are larger still. The numbers for tic-tac-toe and Connect Four are exact and settled. The figure for go is also exact: John Tromp counted all 171 digits in 2016. The chess number is Tromp's estimate, and the gomoku number is only the upper limit when each of the board's 225 points has three possible states, because nobody has counted the positions that obey the rules.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.go.a": {
+    "of": "1a6740464bee",
+    "back": "Everything here is drawn on a go board. The grid, the star points, the colours of clamshell and slate, and the mincho typeface used for the Japanese names are all borrowed from go. Go is now one of the games that can be played here, so it is worth explaining what kind of game it is. Go was born in China more than 2,500 years ago, and it is the oldest board game still played with its rules almost unchanged. A Chinese player of the 4th century BC and a player today would need only a few minutes to agree on how to count, and could then begin playing as they are. It is called weiqi in China, baduk in Korea and igo in Japan, and the Japanese name is the one that entered English. The rules are shorter than those of five in a row. Starting with black, stones are placed on empty intersections. A stone, or a connected group of stones, is captured when the last empty point it touches is filled. You cannot fill your own last liberty, and you cannot repeat the whole position of the board. That is the ko rule, which stops two players taking the same stone back and forth for ever. When both players pass, whoever has enclosed more of the board wins. That is all of the rules, and it was enough to produce two thousand years of discussion. The first picture shows a capture, and the second shows the whole of life and death: a group with two separate eyes cannot be filled, and so is never captured.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.go.b": {
+    "of": "2bcdd9381f29",
+    "back": "The size is the famous part. A 19×19 board has 361 points, and the number of positions that can legally appear on it was determined exactly in 2016 by John Tromp after years of computation: 2.08 × 10¹⁷⁰, a number of 171 digits. There are about 10⁸⁰ atoms in the observable universe, so the number of positions on this board exceeds the number of atoms in the universe by about 90 digits. This is no exaggeration; it is the reason that brute force, which had already solved Connect Four and beaten the world champion at chess, did not work for go. Two of the ideas go produced are direct ancestors of things on this site. One is komi, the points given to white, who plays second: 6.5 points, or 7.5 under Chinese rules, where the half point exists only to remove draws. The other is the handicap game, in which black begins with up to nine stones already placed, so that two people nine ranks apart can have a real game and not merely a formality. Every rating and tier on the players page is chasing what the handicap game did first. Go is also the game computers were kept at bay longest. Chess fell in 1997, but it was thought go would hold out another ten years, and then in Seoul in March 2016 DeepMind's AlphaGo beat Lee Sedol four games to one. What people remember is move 37 of the second game, a shoulder hit on the fifth line, a move no professional would play, which commentators first called a mistake. That move decided the game, and the word people used afterwards was \"beautiful\". Lee Sedol won the fourth game with his own move 78. It was the last time a human beat a top-level program in an even game, although in 2023 a researcher won again by playing to a weakness found by another program he had set to look for one. That is a different kind of win. Go is now on the board here. To learn, play it on the small boards, and when ready, on the full board. At the end the whole board is counted, and white receives {komi} points of komi. Go sits in the territory family together with Hex, the other game here in which the result is decided not by a line but by enclosing or connecting.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.title": {
+    "of": "962b35d441ad",
+    "back": "The words on the labels",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.head.word": {
+    "of": "e88845352db9",
+    "back": "Word",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.head.reading": {
+    "of": "751fe897b787",
+    "back": "Romanisation",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.head.meaning": {
+    "of": "80c9b3e4254a",
+    "back": "Meaning",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.head.where": {
+    "of": "a99625ae0df7",
+    "back": "Where you meet it",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.itsutsuMeaning": {
+    "of": "1a577f8e7d27",
+    "back": "five (things)",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.itsutsuWhere": {
+    "of": "9070881e2dee",
+    "back": "the name of the site: five stones in a row",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.gomoku": {
+    "of": "f90aaddec853",
+    "back": "lining up five pieces",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.gomokuGame": {
+    "of": "4b47c708bd63",
+    "back": "Gomoku",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.renju": {
+    "of": "60d141f8798f",
+    "back": "a string of pearls",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.renjuGame": {
+    "of": "75157daade50",
+    "back": "Renju",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.igo": {
+    "of": "923abda84fb5",
+    "back": "the game of surrounding",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.igoGame": {
+    "of": "4f1a5689b066",
+    "back": "Go",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.goban": {
+    "of": "2f66f4bbc6a8",
+    "back": "a go board and go stones",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.gobanWhere": {
+    "of": "a48d23c4f179",
+    "back": "the board and stones used for every game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.hoshi": {
+    "of": "85751cef8285",
+    "back": "star points and tengen (the centre point)",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.hoshiWhere": {
+    "of": "137bc1418deb",
+    "back": "the dots on the board, and the layout of obstacles that keeps the centre clear",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.sente": {
+    "of": "a39b109669d6",
+    "back": "moving first and moving second",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.senteWhere": {
+    "of": "a3ba750c5aa0",
+    "back": "who plays first, and why komi and swaps exist",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.joseki": {
+    "of": "ae9ce9a27cfe",
+    "back": "a settled sequence of moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.josekiWhere": {
+    "of": "c3fb4140249f",
+    "back": "the famous openings",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.ko": {
+    "of": "d7a8027eb9f9",
+    "back": "eternity; the ko rule",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.koWhere": {
+    "of": "34de0e0b65c2",
+    "back": "go's rule against retaking immediately",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.taikyoku": {
+    "of": "3c61afbd9365",
+    "back": "one game between two people",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.taikyokuWhere": {
+    "of": "9164529fc6ba",
+    "back": "My games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.kifu": {
+    "of": "8c6ee46a75a2",
+    "back": "a written record of a game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.kifuWhere": {
+    "of": "2dc56b693e76",
+    "back": "game records",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.meikyoku": {
+    "of": "6fd2118a8de5",
+    "back": "a famous game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.meikyokuWhere": {
+    "of": "b58f7aaf6a79",
+    "back": "famous games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.banzuke": {
+    "of": "8a4ed37e67f1",
+    "back": "a ranking table, from sumo",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.banzukeWhere": {
+    "of": "9004b50db6db",
+    "back": "the ladder",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.kyu": {
+    "of": "bcb5c60686eb",
+    "back": "kyū (the student grade), dan (the master grade) and meijin",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.kyuWhere": {
+    "of": "5dbfdb1c4e80",
+    "back": "the computers, from the gentlest to the strongest",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.ma": {
+    "of": "ccc9f88b4981",
+    "back": "the space between things",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.maWhere": {
+    "of": "beb960db2979",
+    "back": "how these pages are laid out",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.caption": {
+    "of": "44670db868ee",
+    "back": "The Japanese words this site uses and their readings. Kyū decrease toward 1 as a player improves, and after that dan increase from 1. This is the same in go, shogi and the martial arts.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.a": {
+    "of": "05e32b8eae66",
+    "back": "Most of the Japanese on these pages comes from go, because go is where the vocabulary of boards and stones was settled. A record of a game, whatever game it records, is a kifu, and the table that ranks players is a banzuke, borrowed from the sumo ranking sheet. Ranks are kyū and dan, and at the top of the old go houses was the meijin. The table lists all the words met here, and where they are met.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.words.b": {
+    "of": "a132ae68d354",
+    "back": "If some of these words sound familiar from anime, that is no accident either. Hikaru no Go, with story by Yumi Hotta and art by Takeshi Obata, was serialised in Weekly Shōnen Jump from 1998 to 2003 and then became an anime. It tells of a boy possessed by the ghost of a Heian-period go master, who learns go from the ghost and gradually becomes a player in his own right. It is widely said to have sent a generation of Japanese children to go classes, and it is also where many readers outside Japan first learned words such as sente, jōseki and meijin. The game the ghost plays can also be played here, on boards of {boards}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.title": {
+    "of": "082679b2d0a4",
+    "back": "One engine for every game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.label": {
+    "of": "de8b40c13361",
+    "back": "{count} rows of rules go into one engine, and the board, the server, the computers and the game records all consult that engine.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.rowsTitle": {
+    "of": "e77238293fa2",
+    "back": "{count} rows of rules",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.rows": {
+    "of": "5a752f6a54ca",
+    "back": "One row per game, giving the boards used, the conditions for winning and losing, and whether stones are captured, flipped, jumped over or do not move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.engineTitle": {
+    "of": "fba8d0c62a5a",
+    "back": "One engine",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.engine": {
+    "of": "08b93a19a92a",
+    "back": "Pure functions. They take a position and a move and return a new position, touching nothing else. They never ask which game is being played; they ask the row.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.askBoard": {
+    "of": "c13b62d0138c",
+    "back": "The playing board",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.askBoardBody": {
+    "of": "b5a003951d3c",
+    "back": "It shows which points are legal, what is under threat, and a hint when one is asked for.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.askServer": {
+    "of": "e8b52972d980",
+    "back": "The server",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.askServerBody": {
+    "of": "7117795bacb0",
+    "back": "It replays each move before saving it, so that a game cannot be won by a move the rules refuse.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.askBots": {
+    "of": "5fe9c0fb811b",
+    "back": "The computers",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.askBotsBody": {
+    "of": "e58efa6bb091",
+    "back": "They search the moves the rules allow, in a worker thread inside your own browser.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.askRecord": {
+    "of": "2dc56b693e76",
+    "back": "The game record",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.askRecordBody": {
+    "of": "4bef5d0afc5d",
+    "back": "To draw a position, it replays a game from its first move. For games that have an SGF number, it also writes SGF.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.caption": {
+    "of": "9aba58cef4cb",
+    "back": "How the site is put together. Adding a game means adding a row, and everything below already knows what to do.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.stackPart": {
+    "of": "1bb5512d7923",
+    "back": "Part",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.stackRuns": {
+    "of": "ec1fba5fcdf5",
+    "back": "What it runs on",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.stackPages": {
+    "of": "2bb9df236923",
+    "back": "Pages",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.stackPagesBody": {
+    "of": "86be9795e63a",
+    "back": "Written in Next.js 16 and React 19 with TypeScript, and drawn on the server wherever possible.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.stackRules": {
+    "of": "5465c97039aa",
+    "back": "Rules",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.stackRulesBody": {
+    "of": "4f0c5de21346",
+    "back": "One pure engine with a module for each rule, and each module is tested right next to its source.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.stackGames": {
+    "of": "7062d21e112c",
+    "back": "Games and players",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.stackGamesBody": {
+    "of": "e9090712592c",
+    "back": "Postgres, through Prisma",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.stackBots": {
+    "of": "5fe9c0fb811b",
+    "back": "Computers",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.stackBotsBody": {
+    "of": "7aa379578f0c",
+    "back": "A Web Worker inside the reader's browser, never on the server.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.stackFiles": {
+    "of": "30c709dca546",
+    "back": "Game files",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.stackTests": {
+    "of": "8a535a3f4dcd",
+    "back": "Tests",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.stackTestsBody": {
+    "of": "22b8475a1619",
+    "back": "Vitest for the rules and pages, and Playwright for tests that have a browser play every game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.stackCaption": {
+    "of": "313e240cad73",
+    "back": "What the site stands on. Every game is also played automatically from start to finish by a simulator, which checks the rules against a second copy written out by hand.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.a": {
+    "of": "c612dfb5f0a6",
+    "back": "This is for readers who want to know how it is built. Every game here is one row in one table, and a single engine runs all of them. The engine does not know the names of games. What it knows is what a row says: the size of the board, how many in a line win, and whether a bracketed run is flipped or captured. It answers the same few questions for every game: can this move be played, and what does the board look like after it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.engine.b": {
+    "of": "d4426873a6f5",
+    "back": "Four parts of the site ask the engine these questions, and none of them has rules of its own. That is why a new game arrives, on the day its row is made, together with its board, its computer opponents, its record and its replay, and why a rule fixed once is fixed everywhere. Every change is listed in the release notes in the order it was released.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.notation.title": {
+    "of": "959f1d116255",
+    "back": "How a move is written down",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.notation.centreLabel": {
+    "of": "63acbcdf4d9e",
+    "back": "A 9×9 board with one black stone on the central point, labelled E5.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.notation.centre": {
+    "of": "22dfa8cb7bc0",
+    "back": "The centre of a 9×9 board. E is the fifth column counting from the left, and 5 is the fifth row counting from the bottom edge. The same point written for a file is ee.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.notation.headBoard": {
+    "of": "52ad35cdcf41",
+    "back": "Notation on the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.notation.headSgf": {
+    "of": "0c6c9dea0e0a",
+    "back": "Notation in SGF",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.notation.headWhere": {
+    "of": "caa37d9c56e0",
+    "back": "That position",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.notation.centreOf": {
+    "of": "a69fea49b569",
+    "back": "the centre of a 15×15 board",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.notation.bottomLeft": {
+    "of": "3d777c390c85",
+    "back": "the bottom-left corner",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.notation.topRight": {
+    "of": "cfc210f62206",
+    "back": "the top-right corner",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.notation.table": {
+    "of": "5fcb302a24fa",
+    "back": "The same three points on a 15×15 board, in the two schemes. They differ in almost everything: where the origin is, which way the rows are counted, and whether the letter I exists. That is why the rightmost column is P on the board but the fifteenth letter, o, in the file.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.notation.a": {
+    "of": "365a8423887c",
+    "back": "A move here is written as a letter and a number. For example H8 is the centre of the full board. The letter is the column counted from the left, and the number is the row counted up from the bottom edge, so row 1 is at the bottom of the board and not the top. This notation appears on every move in the game records, next to a hint when one is asked for, and in the list of moves beside a game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.notation.b": {
+    "of": "038d3d7f6e57",
+    "back": "There is no column I. Go boards have left out the letter ever since letters were put on them, because I, l and 1 look the same at a glance and misreading a coordinate means misreading the game. The columns run A to H, then J. On a 19×19 board the letters go up to T and not S. The published records of renju use the same convention, so a championship game played in Kyoto can be replayed here move by move without converting anything.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.notation.c": {
+    "of": "3b425ae22feb",
+    "back": "The standard this belongs to is SGF, the Smart Game Format, which Anders Kierulf wrote in 1987 for his program Smart Go and which became its present fourth edition in the 1990s. Go records are saved in this format, and not only go records. SGF assigns a number to each game it supports: GM[1] is go, GM[2] is Othello, GM[4] is gomoku and renju, and GM[11] is Hex. Most of the families on this site had a number in a standard made before the web. It is worth naming because the alternative that comes to mind is not suitable: PGN is for chess only, and there is no reason for a gomoku record to pretend to be a chess game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.notation.d": {
+    "of": "bf3e0910df8d",
+    "back": "SGF does not write a point the way the board does, and it is better to say so plainly than to imply a compatibility that does not exist. An SGF point is two lowercase letters, the column and then the row, counted from the top-left corner with no letter skipped. So H8 here is hh, and A1 at the bottom-left is ao. One scheme is for reading and the other for storing, and the table below shows the whole of the difference between them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.notation.e": {
+    "of": "b4abdcb3f8f2",
+    "back": "Every finished game is saved, each single game can be copied out as text from its replay screen, and the whole record can be taken away as a plain list. A finished game of go, Othello, gomoku, renju or Hex can be downloaded as an .sgf file from its replay screen and opened in any program that can read that game. For games that SGF has no number for (the capture games, Connect6, the drop-style games and so on), no SGF file is provided at all. If a file for one of those games claimed one of the four numbers above, it would become a different game that has borrowed the name.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "about.notation.f": {
+    "of": "c3847a19c34d",
+    "back": "The checkers and draughts family has a file of its own, and it is not SGF. A finished game of English checkers, Pool Checkers, International Draughts, Canadian Checkers, Russian Checkers or Brazilian Checkers can be downloaded from its replay screen as a .pdn file. PDN (Portable Draughts Notation) is to draughts what SGF is to go and PGN is to chess. The file names the game by PDN's own number (21, 23, 20, 27, 25 and 26 in turn for these six) and writes the starting position as a FEN tag, so a game started with fewer pieces, or with white to move first, still reads correctly. The first four write a move with the number of the dark squares, counted one row at a time from black's side. For example 11-15, and a capturing move is 15x24. Russian and Brazilian checkers write letters and numbers, c3-d4, and c3:e5 for a capturing move. A move that takes several pieces is written in the file as one move listing every square it stops on (15x24x31), and a turn lost to the clock becomes a comment, as in an SGF file. The result is written white first, as in PGN, so a program that reads English checkers results black first will show it reversed, but the moves themselves are not affected. In the on-screen record a move one square forward is written g3→h4 and a capturing move g5:e3, and when two are jumped in a row it writes the whole chain, g5:e3:c1.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "about.xp.title": {
+    "of": "ce2b812941ac",
+    "back": "Experience points and levels",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.xp.headAward": {
+    "of": "aa4e830fee2d",
+    "back": "Award",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.xp.headPoints": {
+    "of": "6ab86fa3b08b",
+    "back": "Experience points",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.xp.headCap": {
+    "of": "692422754b55",
+    "back": "Daily maximum",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.xp.headFor": {
+    "of": "b8e1cf9f8949",
+    "back": "For",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.xp.prices": {
+    "of": "906d424ee659",
+    "back": "A few of the awards and the experience points each pays, read from the table that pays them. A dash means no daily limit, which is appropriate for things that can happen only once.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.xp.a": {
+    "of": "0db646a6dcec",
+    "back": "There are two ladders here, and they measure different things. The rating shows how well I play. It moves only in rated games, there is one number for each game and one overall, and it falls as easily as it rises. Experience shows that I showed up and tried things. Every finished game adds some, even a game I lost, and it never goes down. Neither can be bought with the other.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.xp.b": {
+    "of": "da2e771af68e",
+    "back": "Experience points are spent on levels. There are {levels} levels, and each has a name taken from the history of games. Level 1 is {first}, level 10 is {tenth}, and the top is {last}, which needs {top} experience points. The first ten levels come quickly, so a new member has something to hold on to. After ten the climb gets harder, and after twenty harder still, and the last ten levels alone make up {share}% of the whole ladder. It is designed as a standing built up over a lifetime. The computers climb on the same terms as people, from the games they finish, and only the awards a computer cannot earn, such as making a buddy or setting up a profile, are excluded.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.xp.c": {
+    "of": "26d8cd5fef3a",
+    "back": "The awards are small for just showing up and larger for doing something new: a game I have never played, a family I have never met, a win over someone with a much higher rating than mine. Most have a daily limit, so a hundred quick games against the gentlest computer are worth no more than a handful. Each level has its own page under experience points, and you can see who is standing there.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.tiers.unrated": {
+    "of": "4b20dcc35ade",
+    "back": "Undetermined",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.tiers.unratedNote": {
+    "of": "3e4f3e039ef8",
+    "back": "a dash, not a number",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.tiers.provisional": {
+    "of": "8ae1c06517b2",
+    "back": "Provisional",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.tiers.provisionalNote": {
+    "of": "8f7473689dd3",
+    "back": "moves a lot",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.tiers.established": {
+    "of": "20db9f87b860",
+    "back": "Established",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.tiers.establishedNote": {
+    "of": "8647c73ca18b",
+    "back": "moves slowly",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.tiers.games": {
+    "of": "99034f7833d5",
+    "back": "{range} games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.tiers.label": {
+    "of": "3da963e72eb2",
+    "back": "A rating is undetermined for the first {unrated} rated games, provisional up to {provisional} games, and established after that.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.tiers.caption": {
+    "of": "1dfa75ebda42",
+    "back": "The three stages of a rating, shown by the number of rated games behind it. Everyone starts from {start}. The number moves by up to {provisionalK} per game while provisional, and up to {establishedK} once established.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.curve.label": {
+    "of": "cb83a0934a6f",
+    "back": "The total experience needed for each level from 1 to {levels}: nearly flat up to the first twenty levels, then becoming steeper, reaching {top} at the top.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.curve.axis": {
+    "of": "01ad19be23a5",
+    "back": "level",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.curve.caption": {
+    "of": "311602bc4e6c",
+    "back": "The total experience needed to stand on each level, with the milestone levels named. The shaded band is the last ten levels, which make up {share}% of the whole climb to {top}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.elo.label": {
+    "of": "fb8591c17c38",
+    "back": "The expected score against an opponent from 400 points behind to 400 points ahead: a smooth S-shaped curve passing through one half where ratings are equal.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.elo.axis": {
+    "of": "f741f4db735d",
+    "back": "my rating minus the opponent's rating",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.elo.caption": {
+    "of": "8487fe2b5306",
+    "back": "What the Elo method expects of me. With equal ratings, half a point per game. With 200 points more, three wins in four games. With 400 points more, nine wins in ten. If I beat the expectation, my rating rises by the difference times K.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "about.bots.title": {
+    "of": "6425470a7c4c",
+    "back": "How strong the computers are",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.bots.headGrade": {
+    "of": "0c12cb546507",
+    "back": "Grade",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.bots.headStrength": {
+    "of": "2787c4e40623",
+    "back": "Strength",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.bots.headDoes": {
+    "of": "fe5f7269088f",
+    "back": "What it does at the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.bots.grades": {
+    "of": "84772c7e6044",
+    "back": "The five graded players, gentlest first. They are members just like the others: games against them are rated, each one's record is kept, and they earn experience from games on the same terms as people. The only exceptions are things only a person can do, such as adding a buddy or setting up a profile.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.bots.a": {
+    "of": "bb545cb34d7d",
+    "back": "There is always someone to play against here, because five of the players are computers. But they are not five programs; they are one program given five different thinking budgets. The same code plays all {games} of the games on the site, and it can do this because it does not know which game it is playing. It asks the rules what a legal move is, in the same way the board does, and it applies everything it knows about five in a row to a game of draughts it has never heard of. Besides the five there are two specialists, who do the opposite. One of them plays only Othello and reads it as an Othello player does: corners first, and the number of discs last of all.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.bots.b": {
+    "of": "6122c37fd7ea",
+    "back": "One move is a search. It tries a move, tries every plausible reply to it, tries every reply to that, and keeps the line that comes out worst for the opponent. The problem is that the tree has no bottom, so the real question is not how deep to read but what to spend. Each move is given {millis} milliseconds of real time and reads deeper until it runs out, so running out of time costs it one move's worth of foresight, not an answer. A budget counted in the number of positions instead of milliseconds cannot do this job. The same number of positions is a tenth of a second on one board and three minutes on another, and without anything in the code saying so, the player would be superb at draughts and useless at gomoku.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.bots.c": {
+    "of": "4a152c100708",
+    "back": "What to spend the {millis} milliseconds on was the expensive lesson. To judge a position in the line-making games, you place a stone and look for every five it could still become. That is a few hundred small searches and takes about a millisecond. Doing it at every node of the tree does not make the search slower; it stops being a search at all. Measured, it took 195 seconds to produce one move on a 15×15 board. Now it is done once, at the top, for the best {reading} moves the light judgement can find, and the tree below is read with the light judgement. Almost all of the difference between a program that answers in half a second and one that answers in three minutes is of this kind: not a cleverer idea, but a decision about where an expensive idea is affordable.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.bots.d": {
+    "of": "6a17b3020788",
+    "back": "And the thinking happens in your browser. The computer's move is calculated not on a server but on the very device you are reading this on. That is why all five can always be there, why there is no upper limit on how many games you can have open against them, and why it costs this site nothing for you to play one at two in the morning. A game site that thinks on its own machines eventually has to meter its users' usage. This site has no such problem to solve.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.bots.e": {
+    "of": "076bb96d6c57",
+    "back": "None of this tells me whether the order of the grades is correct, so I made the grades play each other. Every grade played every other grade, with the same thinking time a real move is given, with colours alternating, twenty games per pairing. The results are on each one's own page, game by game. They are honest in a way a single label cannot be: a computer can really be stronger at five in a row than at Othello, and giving both one name is what misleads. The numbers below are the totals of the whole round robin.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.bots.f": {
+    "of": "6a07aff0f14f",
+    "back": "This showed something worth publishing: the top two grades are the same player. Played against each other, 名人 and 国手 finished 7 wins to 13 at Othello and 3 to 6 with 11 draws at draughts. Both look like results, and neither is one. Over this many games between equals, even a coin toss would come out about this far from even about one time in four, and about half the time. So the table says level and does not pretend otherwise. The difference between these two names only appears at about ten times the thinking time, which no move on this site is given. What twenty games shows clearly is the other end: 段 did not win a single game against 名人. And the site's own flagship is missing from the numbers entirely. A round robin at gomoku ran for over an hour without finishing, so there is no row for it, and having no row is what the page shows when it does not know. You can meet any of them from the players page.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "ask": "The English is an uneven sentence about how likely a coin toss is to look as lopsided as two measured results; the Japanese follows its meaning, and a reader should confirm it says what the writer meant."
+  },
+  "about.bots.measuredHeadGrade": {
+    "of": "0c12cb546507",
+    "back": "Grade",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.bots.measured": {
+    "of": "06c0c5577e88",
+    "back": "Wins–losses–draws over the whole round robin. Each grade played every other grade, {games} games per pairing with colours alternating, with the same thinking time a real move is given. Measured on {date}, at {boards}. If any of the code that decides how a grade plays is changed, these figures disappear from the page, and they return when measured again.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.bots.measuredBoard": {
+    "of": "035def61d526",
+    "back": "{game} on {board}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.bots.measuredAnd": {
+    "of": "427566260604",
+    "back": " and ",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.bots.graphLabel": {
+    "of": "b81ac20b2a86",
+    "back": "How often each computer grade beat the grade just below it, shown over {pairings} measured pairings across {games} games. A bar that reaches halfway means the two grades are equally strong.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.bots.graphOver": {
+    "of": "3be4c7256460",
+    "back": "{higher} against {lower}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.bots.graphCaption": {
+    "of": "5dcf026eb7d7",
+    "back": "Each bar is one step of the ladder at one game: how often the higher grade beat the grade just below it, over {played} measured games. A half would mean two players nothing separates.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.bots.graphInOrder": {
+    "of": "c61fe2ecb070",
+    "back": "Every step here is above half, so for these games the ladder is in the order it says. The closest is {higher} against {lower} at {game} ({share}%).",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.bots.graphClosest": {
+    "of": "2588783ae1ff",
+    "back": "The closest step is {higher} against {lower} at {game}, at {share}%.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.catalogue.title": {
+    "of": "b5cb57d42459",
+    "back": "The games that are here",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.catalogue.headFamily": {
+    "of": "6df543c4a401",
+    "back": "Family",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.catalogue.headGames": {
+    "of": "fd2460833058",
+    "back": "Games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.catalogue.headDecides": {
+    "of": "69fa6e3a3115",
+    "back": "How it is decided",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.catalogue.families": {
+    "of": "11805e992bfb",
+    "back": "The {families} families and the number of games each holds, read from the catalogue itself. A family is a way of finding a game, not a filing cabinet. A game belongs to one family, and is also shown on another family's shelf when someone looking there would want to find it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.catalogue.a": {
+    "of": "c06c3f6172e1",
+    "back": "There are {games} games here, divided into {families} families, and these numbers are not written into this sentence; they are counted from the catalogue every time the page is drawn. A page that tells how big a site is must not be able to be wrong about it. A game here means a set of rules with its own page, with its rules, its records, its standings and a board. Counting the kinds of board each is played on, there are {setups} different games you can sit down to, and for {choice} of them you can choose the size of the board before you start.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.catalogue.b": {
+    "of": "a4cbfa0b1db5",
+    "back": "Most of them derive from five in a row, which is where the site's name comes from, but {notLine} of them have their winner decided by something quite different: discs that flip, pieces that are jumped over and taken from the board, a race from one corner to another, a chain connecting two sides, or territory that is enclosed and counted. That was not the plan from the start. It happened because the two households this site pays tribute to did not play only one game either. As the evening went on they moved from Othello to Pente to a game whose name no one could remember, and a site with only lines would have been a smaller room than the one it is trying to remember.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.catalogue.c": {
+    "of": "1638552b8574",
+    "back": "Of the {games}, {ours} are our own. As far as we know they are rules that exist only here: a drop game played on a board whose edges are joined, one in which a full bottom row disappears, a five in a row played with dominoes taken from a shared queue, and a board in which a quarter of the board turns each time a stone is placed. The remaining {others} are our versions of games that someone else published, and each says so on its own rules page, with its proper name and who devised it. Borrowing a game without saying whose it is would be the one thing a site made out of other people's evenings has no excuse for.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.catalogue.d.other": {
+    "of": "b97b87765f7b",
+    "back": "Of the families, {groups} are not board games at all. {families} contain {count} kinds of puzzle for one person: {puzzles}. Each is made in your own browser from a number, has exactly one answer, and is timed from the first entry. The site checks a finished grid and gives the member experience points for it, and a puzzle costs the server nothing.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.catalogue.d.one": {
+    "of": "b97b87765f7b",
+    "back": "Of the families, {groups} are not board games at all. {families} contain {count} kind of puzzle for one person: {puzzles}. Each is made in your own browser from a number, has exactly one answer, and is timed from the first entry. The site checks a finished grid and gives the member experience points for it, and a puzzle costs the server nothing.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "系統のうち{groups}は、盤上のゲームではまったくなく、{families}は、1人で遊ぶ{count}種類のパズルを収めています。{puzzles}。どれもお使いのブラウザの中で、ひとつの数から作られ、答えはちょうどひとつで、最初の入力から時間が計られます。サイトは、完成した盤面を確認して会員に経験値を与え、パズルのために、サーバーには何の費用もかかりません。"
+  },
+  "about.catalogue.puzzle": {
+    "of": "02c716309968",
+    "back": "{game} (our version of {inspired}, at {sizes})",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.catalogue.sizesRange": {
+    "of": "91d30f184d33",
+    "back": "{from}×{from} up to {to}×{to}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.catalogue.e": {
+    "of": "61b2d071dafd",
+    "back": "The whole catalogue is here, and it can be read without an account. You can read the rules of every game, whether or not you ever play a move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.title": {
+    "of": "9c41639713c4",
+    "back": "The catalogue in charts",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.deciderLine": {
+    "of": "7eef5298426d",
+    "back": "Make a line",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.deciderLineNote": {
+    "of": "c50b891994a1",
+    "back": "line up five, four or three, including drop games and games with a twist",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.deciderCapture": {
+    "of": "172b348b61f2",
+    "back": "A line, or captures",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.deciderCaptureNote": {
+    "of": "4a2c1baaba6c",
+    "back": "bracket a pair and lift it; capturing enough pairs also wins",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.deciderAvoid": {
+    "of": "1e6a526730ea",
+    "back": "Avoid a line",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.deciderAvoidNote": {
+    "of": "a41976337f47",
+    "back": "the reversed games, where the line you make is the one that loses",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.deciderFlip": {
+    "of": "c254fdc42cf4",
+    "back": "Most discs",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.deciderFlipNote": {
+    "of": "d1ccf0b9f572",
+    "back": "bracketed runs are flipped, and the discs are counted at the end",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.deciderJump": {
+    "of": "eec56333033f",
+    "back": "Take every piece",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.deciderJumpNote": {
+    "of": "cfb5a7aae9a6",
+    "back": "jump and promote until the other side cannot move",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.deciderRace": {
+    "of": "1d010748458d",
+    "back": "Race home",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.deciderRaceNote": {
+    "of": "d70653157005",
+    "back": "the first to fill the camp on the far side wins",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.deciderConnect": {
+    "of": "e3a6626090b9",
+    "back": "Join two sides",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.deciderConnectNote": {
+    "of": "12806d9b65af",
+    "back": "a chain from edge to edge",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.deciderTerritory": {
+    "of": "e4aff31bdcb3",
+    "back": "Surround ground",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.deciderTerritoryNote": {
+    "of": "6b3a3f0d4982",
+    "back": "stones plus enclosed empty points, with komi for white",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.noCountry": {
+    "of": "3345b30740c1",
+    "back": "No particular country",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.noCountryNote": {
+    "of": "37fe434946ac",
+    "back": "our own games, and our variations of other people's games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.a": {
+    "of": "41dd471a9b13",
+    "back": "The games here look alike in a thumbnail, with a grid and stones of two colours, but they play nothing alike. The quickest way to see the difference is how a game is won. More games are decided by a line than by anything else, which is where the site started, and the rest are decided by counting, jumping, racing, connecting or surrounding.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.b": {
+    "of": "3c9108d12c8c",
+    "back": "They come from all over the place. Five in a row and its tournament forms were settled in Japan, which is why the site's name is Japanese. The draughts family is a map in itself, with one national rule set after another. And a good share of the rest belongs to no country at all, because it was made here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.c": {
+    "of": "4bbdbe87db6c",
+    "back": "And they are played on many kinds of board. 15×15 is the board used in competition for five in a row, and 19×19 is the full go board. The five-in-a-row games offer both, along with smaller boards for a quicker game. Every board a game offers is on its set-up page, and the whole list is on the games list.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.wonLabel": {
+    "of": "fb82110c7543",
+    "back": "How the games here are won, shown by the number of games decided each way.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.wonCaption": {
+    "of": "cc2b2632da7b",
+    "back": "How the {games} games are won, read from the rules of each game when this page is drawn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.fromLabel": {
+    "of": "2cd45aa0a38c",
+    "back": "Where the games here come from, shown by the number of games from each country.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.fromCaption": {
+    "of": "c39502f227e0",
+    "back": "Where the games come from: the country named on each game's rules page, with Japan marked. A game with no country is one of ours, or our variation of someone else's.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.boardsLabel": {
+    "of": "b34950045ae6",
+    "back": "How many games offer each size of square board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.charts.boardsCaption": {
+    "of": "0ae2a230a42a",
+    "back": "How many games can be played on each square board. Hexagonal and star-shaped boards are left out, because their sizes are counted in cells and points, not in the length of a side.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.ratings.title": {
+    "of": "c7c035b41224",
+    "back": "Ratings in numbers",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.ratings.a": {
+    "of": "c2ccbe45fb13",
+    "back": "The ladder here uses the Elo method, which Arpad Elo devised for chess in 1960 and FIDE (the international chess federation) adopted in 1970. The whole idea can be said in one line: a rating is a prediction. If my rating is R and my opponent's is R′, the score the Elo method expects of me is E = 1 / (1 + 10^((R′ − R) / 400)), so a gap of 400 points means ten to one. After a game my rating moves by K × (S − E). S is the score I actually got, 1 for a win, a half for a draw and 0 for a loss, and K expresses how fast the number may move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.ratings.b": {
+    "of": "c9670bb8cb28",
+    "back": "Here K is 40 for a player's first twenty rated games and 20 after that, which is about what FIDE does for newcomers. Everyone starts at 1600. Until four rated games have been played the rating is undetermined: the number exists, but the page shows a dash, because a rating calculated from three games is a coin toss with decimals. Up to twenty games it is provisional, and after that it is established. The site keeps one rating across all games for the ladder, and one rating for each game I play, because a renju player and a Pente player are not the same player.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.ratings.c": {
+    "of": "61b43b4a5652",
+    "back": "Most of the sites this one grew out of keep a number for each kind of game, in the same spirit. FIDE and the US Chess Federation still use the Elo method itself. Lichess and Chess.com use its descendants, Glicko and Glicko-2, which add a measure of how certain the number is. Go in Europe uses a variant of the Elo method with a scale of kyu and dan on top of it. Little Golem, PlayOK and ItsYourTurn each keep an Elo-style rating for every game they offer. The dash you see beside a new name here is the honest form of what those sites show as a question mark.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.ratings.d": {
+    "of": "b55baa79a2d6",
+    "back": "There is one rule here that is not in the calculation above, and it is worth knowing before anyone goes looking for easy opponents. A player who is more than 400 points above the opponent gains nothing at all from winning. A loss is still counted, and so is a draw. The Elo method by itself already makes a big favourite's win worth almost nothing: at a 400-point difference the expected score is ten to one, so the gain rounds to a point or two. But almost nothing is not nothing, and a number that can be raised by beating beginners will in fact be raised that way. Beyond that gap, the number simply does not move upward.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.ratings.e": {
+    "of": "1794175b05ef",
+    "back": "The older sites answered the same questions in different ways, and Pente.org publishes how it works, a courtesy more sites should follow. According to its own FAQ, an established player there moves on a K of 32, more than one and a half times as fast as ours, and 64 for a set of games rather than a single game. For its provisional players it does not use a larger K at all, but averages the value of the games played so far. A strange and candid result of that is that a provisional player can lose rating by winning, if the win was against someone far enough below them. And since May 2019 it has had a floor: a rating cannot fall more than 200 points below the best that player has ever held. We have none of those three.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.ladder.player": {
+    "of": "288054af6d19",
+    "back": "Player",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.ladder.rating": {
+    "of": "e26a8b0128bb",
+    "back": "Rating",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.ladder.games": {
+    "of": "996ee591303b",
+    "back": "Games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.ladder.tier": {
+    "of": "06062af79c67",
+    "back": "Tier",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.ladder.win": {
+    "of": "58f98c19fc9d",
+    "back": "W",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.ladder.loss": {
+    "of": "f283c347e112",
+    "back": "L",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.ladder.draw": {
+    "of": "b6a993c256ef",
+    "back": "D",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.ladder.caption": {
+    "of": "6945fb1dedf0",
+    "back": "What a ladder looks like here, shown with made-up names. Everyone starts from 1600. With fewer than four rated games a dash is shown, the number settles over the next sixteen games while K is high, and after twenty it moves slowly.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.rules.here": {
+    "of": "ff267cf7f05c",
+    "back": "Here",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.rules.provisionalUntil": {
+    "of": "f4977cf13fbc",
+    "back": "Provisional until",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.rules.provisionalHere": {
+    "of": "e529aa603c23",
+    "back": "twenty rated games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.rules.provisionalThere": {
+    "of": "20e70e49d824",
+    "back": "twenty games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.rules.kEstablished": {
+    "of": "ea3a134e8636",
+    "back": "K for an established player",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.rules.kEstablishedThere": {
+    "of": "58d720183cc9",
+    "back": "32 for one game, 64 for a set",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.rules.kProvisional": {
+    "of": "610e0ce8942c",
+    "back": "K for a provisional player",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.rules.kProvisionalThere": {
+    "of": "059f00cb8e90",
+    "back": "an average of the games so far, not a K",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.rules.facing": {
+    "of": "4883773dbf0a",
+    "back": "Playing against a provisional opponent",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.rules.facingHere": {
+    "of": "e4693967ba0f",
+    "back": "no difference",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.rules.facingThere": {
+    "of": "ca0039b270f3",
+    "back": "K scaled by the opponent's games ÷ 20",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.rules.floor": {
+    "of": "57e267df3aeb",
+    "back": "A rating floor",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.rules.floorHere": {
+    "of": "868310e193d1",
+    "back": "none",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.rules.floorThere": {
+    "of": "f8c3db790c3d",
+    "back": "200 below your best, since May 2019",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.rules.favourite": {
+    "of": "bf99bf2cc953",
+    "back": "A heavy favourite winning",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.rules.favouriteHere": {
+    "of": "87a685b3300c",
+    "back": "gains nothing beyond a 400-point gap",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.rules.favouriteThere": {
+    "of": "c7682b94acf6",
+    "back": "not mentioned",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.rules.caption": {
+    "of": "fbdcb6d0201b",
+    "back": "The right-hand column is Pente.org's, from its published FAQ, and describes that site, not this one. The left-hand column is what the code here actually does, from the same file the ladder is calculated with, so where the two disagree, they really do disagree.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.openings.title": {
+    "of": "c3fb4140249f",
+    "back": "Famous openings",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.openings.kagetsuLabel": {
+    "of": "d43b4d23ced6",
+    "back": "Three stones in the centre of a renju board: black, white right beside it, and black above the white stone, diagonal from black's first stone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.openings.kagetsu": {
+    "of": "0f714ce907cd",
+    "back": "Kagetsu (\"flower moon\") is the strongest of the direct openings. Together with Hogetsu it is the pair that every renju rule set has had to tame.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.openings.direct": {
+    "of": "3f995fd2410c",
+    "back": "Direct",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.openings.indirect": {
+    "of": "1ea9d42a434a",
+    "back": "Indirect",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.openings.table": {
+    "of": "c616cb9336cc",
+    "back": "The twenty-six renju openings: thirteen where the second stone, white's, is right beside black's, and thirteen where it is diagonal. Every one is named after a moon or a star, and the name stands for the position of the third stone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "about.openings.a": {
+    "of": "5191c286ee9f",
+    "back": "Renju is the one game in this family with a canon of named openings, and the names are like a small poem. The second stone, white's, goes either right beside black's first stone (a direct opening) or diagonally from it (an indirect opening), and in either case the third stone, black's, lands on one of thirteen points. That makes twenty-six openings, each named after a moon or a star. Two of them, Kagetsu and Hogetsu, are so strong for black that the modern tournament rules exist largely to blunt them. Under the rule used at world championships since 2017, called Soosõrv-8 after the Estonian player who proposed it, the first player names the opening, the second may swap seats, and the fifth move is offered as a choice among several, so that neither side can steer the game into a known win.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "about.openings.b": {
+    "of": "7a8c5c2fe8a5",
+    "back": "The world championship has been held every two years since Kyoto in 1989, and the winners have come in turn from Japan, Russia, Estonia, China and Taiwan. In the present era China's Qi Guan has won it more than once, and the strongest rivals come from Russia and Estonia. The Renju International Federation publishes the games move by move. The openings that decide those games are almost all indirect ones, Hogetsu and its neighbours, because a direct opening other than Kagetsu gives white too easy a game. The Learn shelf here has a renju guide covering the shapes that come out of them, and the renju board is played with the same three forbidden shapes.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "ask": "Names the winner and the rule 'Soosõrv-8' in Latin script, because their Japanese spellings are not settled; a native read can decide whether a katakana form exists."
+  },
+  "about.openings.c": {
+    "of": "029dc96eeaed",
+    "back": "Pente has its own championship too. Parker Brothers held a national tournament during the game's first boom in the early 1980s, and since the turn of the century Pente.org has crowned an online world champion most years, with a ladder that has run for twenty years. Pente openings have no names, but there is one rule that does. In tournament play black's second stone must be at least three intersections from the centre. It is called the tournament rule, and does for Pente what the swap does for renju. The capture games here offer it as the Pro opening in their set-up: the first stone goes in the centre, and black's second stone goes outside the central 5×5.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.drop.title": {
+    "of": "35079f693eb4",
+    "back": "Connect Four, solved",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.drop.label": {
+    "of": "cd05d52fbebe",
+    "back": "A Connect Four grid with seven columns and six rows, with the first black disc at the bottom of the middle column and a few more discs stacked around it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.drop.caption": {
+    "of": "d2a7de3ff0e0",
+    "back": "The only winning first move. If dropped in the middle column, the first player wins by move 41 with best play; beside it, the game is a draw; anywhere else, the second player wins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.drop.a": {
+    "of": "8c1f50af7fe8",
+    "back": "Connect Four is the game in this family that a computer solved first. Milton Bradley released it in 1974. In October 1988 James Allen announced on a Usenet newsgroup that the first player wins, and two weeks later Victor Allis independently proved the same thing in his master's thesis at the Vrije Universiteit Amsterdam, using a program built from nine rules of thumb, not a search. The board has 4,531,985,219,092 positions allowed by the rules. The result is exact. If the first player starts in the middle column, the first player wins; if in the columns beside it, the game is a draw; if in any other column, the second player wins with correct play. John Tromp later calculated the value of every starting position, and you can look any of them up.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.drop.b": {
+    "of": "5253f13d581b",
+    "back": "None of that makes it an easy game for a person, and this is where the hustlers come in. For some years now the parks and squares of New York (Washington Square, Union Square, the pavements of Times Square) have had a small business of playing Connect Four for money against passers-by, with regulars who will play anyone who thinks they have a chance. The video footage has spread everywhere. The regulars win almost every game, sometimes while talking to someone else, because they have memorised the threats the way a chess player knows an opening. The children in the clips are the part people remember. A child of six or seven who has learned the pattern of \"odd threats\" beats an adult who has not, every time, and the games are short enough for a crowd to gather. That is the whole lesson of a solved game: it is not that the answer is known, it is that the answer can be learned. The drop games here start from the standard board and spread out in seven directions, and none of them is solved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "about.sites.title": {
+    "of": "394d91e6a223",
+    "back": "Sites worth knowing",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.headSite": {
+    "of": "27ffeb62f499",
+    "back": "Site",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.headSince": {
+    "of": "b72fa99613fb",
+    "back": "Since",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.headGames": {
+    "of": "fd2460833058",
+    "back": "Games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.headFree": {
+    "of": "6b328eb54d03",
+    "back": "Free",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.headPaid": {
+    "of": "1c7d329f60fa",
+    "back": "Paid",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.headRatings": {
+    "of": "e26a8b0128bb",
+    "back": "Ratings",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.iytSince": {
+    "of": "8df51b9ad7d4",
+    "back": "1998",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.iytGames": {
+    "of": "b78dcf29d47c",
+    "back": "about 40, with variants",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.iytFree": {
+    "of": "80a18bf8261c",
+    "back": "a daily limit on moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.iytPaid": {
+    "of": "2d6f67119f3b",
+    "back": "unlimited moves, tournaments, more games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.iytRatings": {
+    "of": "2d0a3a6f4abf",
+    "back": "one number per kind of game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.gtSince": {
+    "of": "0010dc2a6a24",
+    "back": "around 2000",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.gtGames": {
+    "of": "30fdd95ecedb",
+    "back": "over 60, with variants",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.gtFree": {
+    "of": "9b41610d7873",
+    "back": "a limit on open games and moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.gtPaid": {
+    "of": "79d142ea3a33",
+    "back": "more open games, tournaments, ladders",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.gtRatings": {
+    "of": "72f2cbae2927",
+    "back": "ratings and tokens",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.lgSince": {
+    "of": "fc2759447fa7",
+    "back": "2002",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.lgGames": {
+    "of": "3851a4564940",
+    "back": "over 30 abstract games, many variants",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.lgFree": {
+    "of": "b55eb06d25e1",
+    "back": "everything",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.lgPaid": {
+    "of": "86bebfc5c745",
+    "back": "none; donations",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.lgRatings": {
+    "of": "43c77bebfca8",
+    "back": "Elo-style, per game, with monthly championships",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.penteGames": {
+    "of": "a394aa1ed165",
+    "back": "Pente and its variants",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.pentePaid": {
+    "of": "a1595873a2fc",
+    "back": "membership, optional",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.penteRatings": {
+    "of": "8cb2ec9f0ef3",
+    "back": "ratings, tournaments, a world championship",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.playokGames": {
+    "of": "f8e52428fab6",
+    "back": "over 30 live games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.playokPaid": {
+    "of": "868310e193d1",
+    "back": "none",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.playokRatings": {
+    "of": "1afe89a142cc",
+    "back": "Elo per game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.caption": {
+    "of": "39a65c426f51",
+    "back": "From each site's own pages and long memory. Exact limits and prices change, so ask each site for the precise details. {site} has {games} games, everything free with no paid tier at all, no limit on moves, up to {limit} games open at once, a rating for each game and an overall ladder. This number is read from the catalogue and not typed in here, because for a long time it said \"about 35\" while it was really ten games off.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.a": {
+    "of": "4d9ea0ec96e8",
+    "back": "These are the places this site learned from, and they are still there. ItsYourTurn has run turn-based games by email since 1998, from the first period of the web, and it is where the founder's family played for years. Its form is the form of this site: a list of games waiting for me, a list waiting for the other player, invitations and records. A free account has a limit on the moves per day, which is why the family became members. The paid tier removes the limit and opens tournaments and the rarer games. It has about forty games counting variants, and it keeps a rating for each kind of game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.b": {
+    "of": "f36dc8648f32",
+    "back": "GoldToken came soon after, around 2000, with a bigger catalogue of over sixty games and their variants, and a community that felt like a club: tokens earned by playing, ladders, tournaments and a forum. A free account limits how many games you can have open at once, and membership removes that and adds more. It was the other half of the family's evenings. Little Golem, started in 2002 by Richard Malaschitz in Slovakia, is the connoisseur's site. It has Hex, Go, gomoku, Amazons, Twixt and dozens of other abstract games, many in several variants, with monthly championships and an Elo-style rating for each, and no paid tier at all, running on donations. Some of the strongest players in the world in several of those games enter its championships, and the founder's father played there for years.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.c": {
+    "of": "d71c125234f6",
+    "back": "Pente.org has kept ranked Pente alive online for twenty years, with the tournament rule, several variants of its own, a ladder and a world championship, and membership is optional. PlayOK, which many still call Kurnik, the name Marek Futrega gave it when he started it in Poland in 2001, is where you go for a live game of gomoku against a stranger at two in the morning, with an Elo rating for each game and rooms that never seem to empty. Membership numbers are the one thing none of these sites states plainly. Each has had tens of thousands of registered players at its peak, and each has a hard core of people who have been there for twenty years.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.d": {
+    "of": "9da9e4f4d202",
+    "back": "Have you played for years on ItsYourTurn or GoldToken? Your record can come with you. If you email {mail} with the site and the name you used, the games, wins, losses and draws will be copied over by hand, game by game, so your page here shows them added to what you play here, as one record spanning every site you have brought. No other site shows a combined record like that. There are two things it is not. First, it is a snapshot copied once: games you play there afterwards will not appear here unless you contact us again. Second, what is combined is the record, not the rating. Numbers of games and wins can be added across sites, but each site measures ratings on its own scale, so a rating from another site is never mixed into the one here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "ask": "A promise to copy a member's record over from another site, and what it is not: it binds the site, so a native read is recommended."
+  },
+  "about.sites.e": {
+    "of": "7b60dbde8c4d",
+    "back": "If you have a code, the door is here. If you do not, the learning shelf is open to everyone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.playokSince": {
+    "of": "1cb6c6c7ca3f",
+    "back": "2001",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.sites.pmGames": {
+    "of": "29bdd31b44e7",
+    "back": "puzzles only: nearly forty kinds of Number Place and over fifty logic puzzles",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "about.sites.pmFree": {
+    "of": "456de01426b4",
+    "back": "registering is free",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "about.sites.pmRatings": {
+    "of": "c7f650515f92",
+    "back": "a score for each puzzle, with all-time and monthly boards",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "about.sites.f": {
+    "of": "80f168e36a55",
+    "back": "PuzzleMadness is a site I would like people who like the \"Numbers\" shelf here to open. It is a hobby site made by one developer, registering is free, and the contents are only puzzles. There are nearly forty kinds of Number Place, from a giant 16×16 board that writes the numbers past nine as letters to Samurai, where five boards overlap. Besides that there are over fifty logic puzzles, such as Nonograms, Kakuro, Slitherlink, Star Battle, Futoshiki and Skyscrapers. What is useful to look at is the leaderboards. Every puzzle's page has an all-time and a monthly board, simple enough to read at a glance, and the star beside a name shows how many puzzles that person has solved. The score is five points for each square you fill in yourself, and fifty points are taken off if you have it write in the candidates automatically. So a harder puzzle is simply worth more, and taking a long time loses you no points. This is what was read on 24 September and 2 November 2026. The site's own statement is the standard for the exact details. A dash in the table above means a fact that could not be confirmed, so it is not listed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "about.sites.vintGames": {
+    "of": "ac1a17f3384b",
+    "back": "over thirty: chess, draughts, gomoku, renju, Othello and more",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "about.sites.vintPaid": {
+    "of": "40e374c71016",
+    "back": "a VIP page",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "about.sites.vintRatings": {
+    "of": "563a9ff83216",
+    "back": "a top five for several games, with a number beside each name",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "about.sites.g": {
+    "of": "6bfeabf594f2",
+    "back": "Vint.ee is an Estonian games site made by NewRock Solutions OÜ, and it calls itself the home of intelligent entertainment. Its top page lines up over thirty online games, among them chess, Fischer random chess, international and Russian draughts, gomoku, renju, Othello, Entropy, Lines of Action and Number Place. Several of the games have a table of the top five, and the counter of chess games played read 1,828,831. Besides the games there are a forum, an events calendar, a page for the Mind Sports Olympiad, a page for trainers and a VIP page; it can be used in thirteen languages, Japanese being one. An account is made with an email address, Google or Facebook. Only that top page could be read, on 2 November 2026, because the rest of the site turns away connections from a script. When it began, whether it is free to play, what the VIP page offers, how many members it has and whether a world champion plays on its boards are not known here, so none of them is asserted.",
+    "review": {
+      "by": "agent",
+      "on": "2026-11-02"
+    }
+  },
+  "about.shots.boardDesk": {
+    "of": "6f3b356af367",
+    "back": "The practice board on a desk (English display). A game of gomoku twelve moves in, with the side panel showing that black can force a win.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.shots.boardPhone": {
+    "of": "03a1f5300ab9",
+    "back": "The same practice board on a smartphone (English display). The board fills the width of the screen.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.shots.setUp": {
+    "of": "191f9a89049e",
+    "back": "The list of computers on the set-up screen (English display). Each has a grade or a style, and Rafa Duarte is chosen.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.shots.vsComputer": {
+    "of": "5b4a21667d50",
+    "back": "A game of gomoku against a computer (English display). It shows the board, the list of moves with \"every position\" beneath it, private notes, the confirm switch, and a row of emoji and ready-made messages to send with a move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.shots.replayDesk": {
+    "of": "909ccbaa8f78",
+    "back": "A finished game of Reversi between Kyu and Dan (English display). It shows the head-to-head card and the board with the slider at move 33 of 60.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.shots.replayPhone": {
+    "of": "0a1562ebe832",
+    "back": "The same finished game on a smartphone (English display), with the slider under the board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.shots.pictureWindow": {
+    "of": "b6d4225d902c",
+    "back": "The picture window opened over AlphaGo against Lee Sedol (English display). It shows the two shapes, the choice for a long game, a Download button and, under the title bar, the picture.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.shots.wallDesk": {
+    "of": "e29bbbc6b2a9",
+    "back": "A downloaded landscape picture of AlphaGo against Lee Sedol. It has a title bar naming the game, and 128 small boards in eight full rows, ending on the last move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.shots.wallPhone": {
+    "of": "426d16cc91dc",
+    "back": "The same game as a portrait picture for a smartphone, tall and narrow, with the title bar on three lines above sixteen full rows.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.shots.gamePage": {
+    "of": "674bf6631214",
+    "back": "The Go page (English display). It shows the board, the object of the game, the games played here and, in the side column, the final positions of recent games.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.shots.famous": {
+    "of": "c388e0029547",
+    "back": "The Famous games page (English display), opening with the four games of the 2016 Google DeepMind Challenge Match between Lee Sedol and AlphaGo.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.shots.computerPlayer": {
+    "of": "a55568279237",
+    "back": "A computer's page (English display), listing for each game how it measured against the grades on either side of it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.shots.xpBoard": {
+    "of": "a2c61482d772",
+    "back": "The XP board (English display), with filters for people or computers, and for experience earned here or everywhere.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.board.title": {
+    "of": "68d84d0c99cf",
+    "back": "On the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.board.a": {
+    "of": "10238e6c8a44",
+    "back": "The board is the same on a desktop and on a smartphone. I place a stone, look at it, and then send it. On a smartphone the stone shows which point it landed on, four arrows can move it one point at a time before I send it, and the send button stays fixed at the bottom of the screen. Every button and list is big enough to press with a thumb. Against a computer, a switch on the board lets the move be played immediately on touch, and the site remembers the choice.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.board.b": {
+    "of": "8138cf1a9417",
+    "back": "The board helps without playing for me. When a capture is forced, or when I have only one or two legal moves, it marks them, dims the rest and tells me why. When I have no legal move at all, it passes for me and says so on both boards. Go gets extra help for beginners: a cross on points where a stone cannot be placed, a ring on the point that captures or saves a group in atari, and a warning before a stone would fill my own eye. When a game ends, a card over the board shows who won and why and the experience the game paid, and offers a rematch.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.board.c": {
+    "of": "98b10ec07e7d",
+    "back": "Around a live game there is the following. A message to send with the move can be one of the ready-made lines (\"{hello}\", \"{noRush}\") or my own words with an emoji. There is a private notes box that stays only in the browser, a button to turn the board round and see it from the other side, and a choice of board size. I can also resign.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.board.d": {
+    "of": "7379ede204d3",
+    "back": "The practice board is the one I can start using straight away. I play both sides, take moves back, ask whether either side has a winning line, and paste in a game from ItsYourTurn or GoldToken to step through it. Games played there do not count toward ratings. \"Just the board\" opens only the board over the page, showing only the controls needed to play, or the slider of a finished game. Esc or \"Close\" takes me back, and it stays on from game to game until I turn it off. The wood grain can also be chosen: {themes}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.board.e": {
+    "of": "fcfd27a7b0d6",
+    "back": "Starting a game takes one screen. It shows the game, the board, the opponent, every rule and which colour I take, and a single press starts it. The computers are listed there by name and grade, each with a note on how it actually fared against the grades on either side of it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.board.shotA": {
+    "of": "344a1787520e",
+    "back": "The practice board at gomoku, twelve moves in, on a desktop and on a smartphone. The panel beside it has noticed that black can force a win.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.board.shotB": {
+    "of": "ebb13e0c94c1",
+    "back": "Eight moves into a game of gomoku against Rafa Duarte, one of the named computers. The messages and emoji under the board go with my next move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.board.shotC": {
+    "of": "58b6eea757ca",
+    "back": "Choosing who to play. The named computers have styles as well as grades: attacking, defensive or changeable.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.title": {
+    "of": "9485d6d54da9",
+    "back": "Every move, forwards and back",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.headControl": {
+    "of": "ed31fbb483ee",
+    "back": "Control",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.headDoes": {
+    "of": "a733d68296db",
+    "back": "What it does",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.slider": {
+    "of": "66c48147f87e",
+    "back": "The slider",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.sliderDoes": {
+    "of": "927d8ca3b5ef",
+    "back": "Drag from the first move to the last. The board shows that position, with its move number and the point played.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.steps": {
+    "of": "1443b721e7af",
+    "back": "To the start · Back · Forward · To the end",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.stepsDoes": {
+    "of": "22e320094c52",
+    "back": "One move at a time, or straight to either end.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.list": {
+    "of": "8bf041633796",
+    "back": "The move list",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.listDoes": {
+    "of": "ba2dbd7e207d",
+    "back": "Every move, numbered. Click one to jump to it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.fork": {
+    "of": "f59bb90b09e0",
+    "back": "Fork",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.forkDoes": {
+    "of": "9042255b4857",
+    "back": "Shown once I step back in a game I played: a new game from exactly that position, against the same opponent.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.pictureDoes": {
+    "of": "def72863cdb9",
+    "back": "The whole game as one picture, the size of the screen. See the next section.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.sgf": {
+    "of": "0af16b48f918",
+    "back": "SGF file",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.sgfDoes": {
+    "of": "7171383c3793",
+    "back": "Download a finished game as an SGF file (the format that game-record programs read). This applies to every game that SGF has a number for.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.applause": {
+    "of": "7df754828249",
+    "back": "Applause",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.applauseDoes": {
+    "of": "66bad46502db",
+    "back": "Five emoji that anyone can leave on a finished game, to say it was worth playing.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.controls": {
+    "of": "51c26b106480",
+    "back": "The controls under the board of a finished game. A game played on one screen has the same slider.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.a": {
+    "of": "a889e97d4726",
+    "back": "Every game here saves its moves, and I can go back to any of them. A finished game opens at its final position, with a slider beside the board. If I drag it, step with the arrows under it or press play, the board shows that position with its move number and where the stone went. In the move list beside it, clicking a move jumps to it. A game in progress shows its moves in the same panel, and a game played by two people on one screen has the same slider.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.b": {
+    "of": "489e9504615c",
+    "back": "Above a finished game there is a head-to-head card counting how the two players stand against each other: each one's wins, draws, the current streak and when they last played. In a game I played, if I step back to an earlier position, \"Fork\" appears. It is a second game that starts from exactly that position against the same opponent. Like any other offer of a game, or a rematch, it waits until the opponent accepts.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.replay.shotA": {
+    "of": "348174d3b4cd",
+    "back": "A finished game of Reversi between two computers, with the slider dragged back to move 33 of 60. The head-to-head card is above the board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.picture.title": {
+    "of": "cdaaad73d6f8",
+    "back": "The game as one picture",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.picture.a": {
+    "of": "799d9f48b178",
+    "back": "Beside the move list of every game there is a quiet button, \"{open}\". It opens the game as one picture: all the positions in order, one small board per move, and above them a bar giving the name of the game, when it was played and how it ended. It comes in two shapes: {landscape} ({landscapeNote}) and {portrait} ({portraitNote}). It starts with the one that matches my screen's orientation, so the picture fits well as a wallpaper. \"{download}\" saves it as a PNG. My own browser draws it from the moves the page already has. Nothing is sent anywhere and nothing is stored, so refreshing simply draws it again.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.picture.b": {
+    "of": "a321f68eac41",
+    "back": "The boards always form a complete grid, so the picture ends with the last move in the bottom-right corner. A long game has more moves than a picture has room for. Past about {most} boards, each one becomes too small to read as a game, so a long game offers a choice: the whole game with moves skipped evenly, or the ending, counted back from the last move. If the number of moves does not form a rectangle, a few are skipped, and the bar shows how many positions out of the total the picture contains.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.picture.c": {
+    "of": "20fb925ba3a5",
+    "back": "The same picture appears in four more places. A game in progress shows every position so far, and redraws after each move. On a player's own page, games of one kind can be put side by side, each as it ended: won, lost or all. Each game's page shows how the most recent games played here ended, and each tile leads to that game. Famous games replays championship and historic games, including AlphaGo against Lee Sedol, under this site's own rules, and makes a picture of every move of each of them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.picture.shotA": {
+    "of": "a439f2a81cb2",
+    "back": "The picture window opened over AlphaGo against Lee Sedol, a long game of go on the 19×19 board. It has more positions than a picture can hold, so it offers the two ways of fitting them, and the bar across the top says how many it shows.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.picture.shotB": {
+    "of": "8fa70079082a",
+    "back": "Two downloaded pictures of the same game, exactly as the button saves them: AlphaGo against Lee Sedol, the fourth game of their 2016 match, in go. On the left is the landscape one for a 1920×1080 screen, and on the right the portrait one for a smartphone. Each ends with the last move in the bottom-right corner.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.picture.shotC": {
+    "of": "a4965bee0abd",
+    "back": "The go page, with the final positions of games played here in its side column, and Famous games, opening with the 2016 match between Lee Sedol and AlphaGo.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.title": {
+    "of": "cdc00aab7fbb",
+    "back": "Playing with people",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.headWhat": {
+    "of": "7a688306423b",
+    "back": "What",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.headWhere": {
+    "of": "828d4cec1f3c",
+    "back": "Where",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.headShort": {
+    "of": "a8cf394d6153",
+    "back": "In short",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.rematch": {
+    "of": "ec89f1796426",
+    "back": "Play, rematch, fork",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.rematchWhere": {
+    "of": "2e1fca7e72be",
+    "back": "A player's page, a finished game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.rematchShort": {
+    "of": "891519f73cae",
+    "back": "It remains an offer until the other player accepts it. Declining costs nothing, and it can be withdrawn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.paired": {
+    "of": "0b8b7937ae60",
+    "back": "Paired games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.pairedWhere": {
+    "of": "a72b0122911d",
+    "back": "Setting up a game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.pairedShort": {
+    "of": "2f29f1dd927d",
+    "back": "A match of {sizes} games at once against one player, taking each colour in turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.waiting": {
+    "of": "754e4426e9fd",
+    "back": "The waiting room",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.waitingShort": {
+    "of": "1e2e9620922d",
+    "back": "Everyone waiting for a game, shown with rating, time limit and country. \"Sit down\" shows me the game before I join.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.note": {
+    "of": "2c31522da576",
+    "back": "A message with a move",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.noteWhere": {
+    "of": "4cf97c26bc62",
+    "back": "Beside the send button",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.noteShort": {
+    "of": "4940a7fba393",
+    "back": "An emoji and up to {max} characters, which arrive with the move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.messages": {
+    "of": "94d14c42c7f3",
+    "back": "Messages",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.messagesWhere": {
+    "of": "0e694a7967b1",
+    "back": "A player's page",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.messagesShort": {
+    "of": "af12a4860b98",
+    "back": "Up to {max} characters, delivered to their inbox. Ignoring someone stops messages in both directions.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.inbox": {
+    "of": "467045a783ac",
+    "back": "Inbox",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.inboxShort": {
+    "of": "0d9e2572d48f",
+    "back": "What happened while I was away: a game that finished, a game that was offered, a seat that was taken, a message. Kept for {days} days.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.buddies": {
+    "of": "86e8df92c1e9",
+    "back": "Buddies",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.buddiesWhere": {
+    "of": "c64d3fe0002a",
+    "back": "My own page",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.buddiesShort": {
+    "of": "b4bed24015d7",
+    "back": "The people I know, whether they are around, the games between us, and \"Play\" beside each name.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.headStart": {
+    "of": "fe66455f5b78",
+    "back": "A head start",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.headStartShort": {
+    "of": "ef2abd05efa5",
+    "back": "Free turns for the weaker player, or the traditional handicap in go, Othello and draughts. It does not count toward ratings.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.words": {
+    "of": "39a59a4e5809",
+    "back": "Four words (合言葉)",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.wordsWhere": {
+    "of": "a3e7b25ee1b4",
+    "back": "Somebody else's device",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.wordsShort": {
+    "of": "51c3b1df4d38",
+    "back": "Tapping my 合言葉 takes my own seat on a shared tablet, with nothing to type.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.link": {
+    "of": "ce15465ef6eb",
+    "back": "A seat link",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.linkWhere": {
+    "of": "dbf43caa1917",
+    "back": "Beside the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.linkShort": {
+    "of": "d86c43c9342f",
+    "back": "A link or QR code for an empty seat, to hand to whoever should sit in it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.language": {
+    "of": "9682ba3b92f7",
+    "back": "Language",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.languageWhere": {
+    "of": "58e26579b042",
+    "back": "The menu under my name",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.languageShort": {
+    "of": "703aca04929a",
+    "back": "The language you chose is saved to your account, so it carries over to every device.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.where": {
+    "of": "40430bc0b582",
+    "back": "Where to find the things that happen between players. None of them costs anything.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.a": {
+    "of": "2f4be4bbd351",
+    "back": "Most games here are slow. I make a move, and my opponent answers when they get to it. When I send a move, the next game waiting for me opens by itself, oldest first. A message can go with a move: I choose an emoji, write a line beside the send button, and it arrives with the move. Nothing ties me to another person until they agree to it. An offered game, a rematch or a fork waits in their list with \"Accept\" and \"Decline\".",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.b": {
+    "of": "928ed64c2436",
+    "back": "The table above says where each of these is. The players page lists everyone, sortable by every column, and the computers are listed together with everybody else. The XP board ranks everyone by experience, and can count people, computers or both.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.people.shotCaption": {
+    "of": "cf467f82ebd4",
+    "back": "A computer's page, showing how it measured against the neighbouring grades at each game, and the XP board. Both are from the local copy where the screenshots were taken, which held only a handful of players.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.games": {
+    "of": "fd2460833058",
+    "back": "Games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.gamesWhat": {
+    "of": "1e2b5556a925",
+    "back": "Every game here, by family, with its rules, its board and its background.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.learn": {
+    "of": "271097de9610",
+    "back": "Learn",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.learnWhat": {
+    "of": "f787bed9cec9",
+    "back": "Strategy guides: the shapes that win, the moves that leave no choice, and the mistakes everyone makes once.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.about": {
+    "of": "8f99308316dd",
+    "back": "About this site",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.aboutWhat": {
+    "of": "1dc16d0d1ab5",
+    "back": "This page: where the site and its games came from.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.join": {
+    "of": "af727cd717c0",
+    "back": "Join",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.joinWhat": {
+    "of": "f7d081047544",
+    "back": "Use an invitation 合言葉, or ask for one.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.play": {
+    "of": "9164529fc6ba",
+    "back": "My games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.playWhat": {
+    "of": "23851b8a26b0",
+    "back": "My games: my move beside the opponent's move, and open games I can join. Finished games, taking turns on one device and puzzles are each on a tab.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.history": {
+    "of": "2dc56b693e76",
+    "back": "Game records",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.historyWhat": {
+    "of": "347518628193",
+    "back": "Every finished game, which can be replayed move by move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.players": {
+    "of": "288054af6d19",
+    "back": "Players",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.playersWhat": {
+    "of": "de5e4d96ea71",
+    "back": "Everybody who plays, the ladder, and the computers.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.champions": {
+    "of": "3f1972678f8a",
+    "back": "Champions",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.championsWhat": {
+    "of": "902be171a24c",
+    "back": "Who stands at the top of each game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.famous": {
+    "of": "b58f7aaf6a79",
+    "back": "Famous games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.famousWhat": {
+    "of": "16e9f4b2721c",
+    "back": "Championship and historic games, replayed under this site's own rules.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.xp": {
+    "of": "6ab86fa3b08b",
+    "back": "Experience points",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.xpWhat": {
+    "of": "e26a85ef3893",
+    "back": "Experience and levels: everybody ranked by what they have earned.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.inbox": {
+    "of": "467045a783ac",
+    "back": "Inbox",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.inboxWhat": {
+    "of": "f156f32c8924",
+    "back": "What happened in my games while I was away.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.open": {
+    "of": "d6107bf9da8e",
+    "back": "open to everyone to read",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.members": {
+    "of": "f3dac09a9f92",
+    "back": "members only",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.title": {
+    "of": "1082d059992f",
+    "back": "How a game goes here",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.stepsLabel": {
+    "of": "2297af317f98",
+    "back": "The six steps of a game here, from choosing one to the ladder.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.choose": {
+    "of": "2c01205b05f1",
+    "back": "Choose",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.chooseBody": {
+    "of": "5cb359c78eea",
+    "back": "{games} games in {families} families, each with its rules on its own page.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.setUp": {
+    "of": "0d8619aae051",
+    "back": "Set up",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.setUpBody": {
+    "of": "246956605fa6",
+    "back": "The size of the board, the opening, rated or friendly, and who I am playing.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.seat": {
+    "of": "494cd315984a",
+    "back": "Take a seat",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.seatBody": {
+    "of": "bb53457f5385",
+    "back": "Send the other seat as a link or a QR code, pass one device across the table, or play one of the {bots} graded computers.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.play": {
+    "of": "535523ceada7",
+    "back": "Play",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.playBody": {
+    "of": "5cf2d894a13b",
+    "back": "Take turns at my own pace. The game waits, and the games waiting for me are listed first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.file": {
+    "of": "2dc56b693e76",
+    "back": "Record",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.fileBody": {
+    "of": "4df91adbff7f",
+    "back": "Every finished game goes into the record, and can be replayed move by move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.climb": {
+    "of": "8e6bdc9e4d3b",
+    "back": "Climb",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.climbBody": {
+    "of": "0725b15f72a0",
+    "back": "Rated games move my rating, and every game I finish earns experience toward the next level.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.stepsCaption": {
+    "of": "3a147e7b17ce",
+    "back": "A game here, from start to finish. Up to {limit} games can be open at once against people, and as many as I like against the computers. Nothing about any of it is metered.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.pageHead": {
+    "of": "2bb9df236923",
+    "back": "Page",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.forHead": {
+    "of": "05b36669c4ad",
+    "back": "What it is for",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.noInviteHead": {
+    "of": "4eb39bd3f128",
+    "back": "Without an invitation",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.where": {
+    "of": "1f68dfba045f",
+    "back": "Where things are. Reading about the games is open to anybody, but the people who play them, their records and the ladders are for members, because a player's page carries their name and some of them are children.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.terms": {
+    "of": "19444c3977b6",
+    "back": "{site} today",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.stage": {
+    "of": "f7140e93e14a",
+    "back": "Stage",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.stageBody": {
+    "of": "525e8a7a5913",
+    "back": "Beta: open to members, and still changing every week",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.price": {
+    "of": "3a19040ba751",
+    "back": "Price",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.priceBody": {
+    "of": "2e4f3c9dc15c",
+    "back": "Free. No paid tier, no advertisements, and no limit on moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.gettingIn": {
+    "of": "7aa42dedd4b2",
+    "back": "How to get in",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.gettingInBody": {
+    "of": "34db908f5c3b",
+    "back": "By an invitation 合言葉, from a member or from us",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.games": {
+    "of": "fd2460833058",
+    "back": "Games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.gamesBody": {
+    "of": "b33da4c0803e",
+    "back": "{games}, all of them free to play",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.open": {
+    "of": "d5877c6543f6",
+    "back": "Open at once",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.openBody": {
+    "of": "7b3362cd2f37",
+    "back": "up to {limit} games against people; no limit against programs",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.botsRow": {
+    "of": "5fe9c0fb811b",
+    "back": "Computers",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.botsRowBody": {
+    "of": "477d69cabc43",
+    "back": "{bots} graded ones, thinking inside your own browser",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.termsCaption": {
+    "of": "1709802fb390",
+    "back": "What you are signing up for. The number of games and the limits are read from the site itself.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.a": {
+    "of": "782b6ba8f670",
+    "back": "{site} is a place to play board games, slowly or quickly, with people I know or, when nobody is around, with a computer. Every one of the {games} games follows the same six steps, because all of them run on one engine and one set of pages.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.b": {
+    "of": "1180debeb988",
+    "back": "The other seat is the part that is different from most sites. I do not need to look for an opponent in a lobby. I hand over the seat as a link in a message or a QR code on my screen, and whoever opens it sits down. A game can also be played on one device passed across a table, which is how most of these games were played for most of their history. Either way the game is kept, so I can put my smartphone down after a move and pick it up tomorrow.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.how.c": {
+    "of": "7ab32ed49558",
+    "back": "The site is laid out so that the games are open to anyone curious and the people are for members. Without an account I can read every game's rules, its family, its background and the strategy guides. The players, their records and the ladders need an invitation.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.beta.title": {
+    "of": "adc6057b3b55",
+    "back": "In beta, free, and by invitation",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.beta.a": {
+    "of": "392dff3e17f0",
+    "back": "{site} is in beta. That means it works and people play on it, and also that it changes every week: new games are added, rules are tidied up, and pages move. It costs nothing, and there is no paid tier waiting behind the free one. The sites this one grew out of sold memberships to lift a limit on moves, but here there is no limit to lift.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.beta.b": {
+    "of": "3fc2763ab2cb",
+    "back": "For now the door is by invitation. That keeps the site small while it is being built, and keeps the players' pages among people who were invited in. If I know someone who plays here, I can ask them for a code. If I do not, I can ask for one on the join page, which needs only a name, an email address and a sentence about what I like to play, or write to {mail}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.beta.c": {
+    "of": "e0d22d60b67c",
+    "back": "We are also looking for beta testers: people who will play lots of games, try the unusual ones, and tell us when something is wrong, confusing or missing. A game whose rule seems off, a page that is slow on a smartphone, a game you wish were here: all of it is useful, and it helps even more with the name of the game and what you expected. When asking for a code, say that you want to test, or write to the same address.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.title": {
+    "of": "8f99308316dd",
+    "back": "About this site",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.description": {
+    "of": "a3aa2cb18f7e",
+    "back": "Where {site} comes from, how a game here goes, how to get an invitation, the games in charts, and the Japanese thread running through all of it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.lead": {
+    "of": "9fcd438db8bc",
+    "back": "A tribute to the sites a family played on, and to a game a thousand years old.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "about.page.tabs": {
+    "of": "c24608f0e74b",
+    "back": "Which part of the story to read",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

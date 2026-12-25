@@ -1,0 +1,610 @@
+{
+  "played.otherSeat": {
+    "of": "1eee3f3486d2",
+    "back": "the other seat",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.somebody": {
+    "of": "b2abf4de2d83",
+    "back": "Somebody",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.applauseWell": {
+    "of": "63850c74e0dc",
+    "back": "Well played",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.applauseBrilliant": {
+    "of": "08ab62663bcf",
+    "back": "Brilliant",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.applauseAstonishing": {
+    "of": "c4f6fda4053e",
+    "back": "Astonishing",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.applauseRespect": {
+    "of": "23e2e7fc9b2d",
+    "back": "Respect",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.applauseBeautiful": {
+    "of": "5d298142134e",
+    "back": "A beautiful game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.applauseTitle": {
+    "of": "6faa8d36f142",
+    "back": "Applause",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.applauseHint": {
+    "of": "7f1ef71e9ba5",
+    "back": "Anybody who has seen this game may leave one mark on it. There is no way to boo.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.applauseYours": {
+    "of": "065afbc2906b",
+    "back": "Yours",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.applauseNone": {
+    "of": "12e30f38fb11",
+    "back": "No applause yet. Be the first person to say the game was worth playing.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.applauseSignedOut": {
+    "of": "005f27e6a28f",
+    "back": "Sign in to react to this game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.applauseNoAccount": {
+    "of": "681a0e1429da",
+    "back": "Leaving a mark needs an account — an invite code on its own does not make one.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.reactionNice": {
+    "of": "43a9670aeb8a",
+    "back": "Nice move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.reactionFire": {
+    "of": "e1b69c65dea5",
+    "back": "On fire",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.reactionSurprise": {
+    "of": "36898f85266f",
+    "back": "Did not see that coming",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.reactionThinking": {
+    "of": "c43f61f1a8fc",
+    "back": "Thinking",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.reactionClose": {
+    "of": "9e0740005ce6",
+    "back": "It was close",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.reactionHa": {
+    "of": "72aa80bf1ac4",
+    "back": "Ha",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.reactionOhNo": {
+    "of": "2418579ddd93",
+    "back": "Oh no",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.reactionWellPlayed": {
+    "of": "63850c74e0dc",
+    "back": "Well played",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.reactionTakeTime": {
+    "of": "c1523ce850eb",
+    "back": "Take your time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.reactionHello": {
+    "of": "9172e8eec99f",
+    "back": "Hello",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.quickHello": {
+    "of": "e2bdb14b121f",
+    "back": "Hello, good luck",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.quickNoRush": {
+    "of": "9072a69808a4",
+    "back": "No rush",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.quickThink": {
+    "of": "905e67122096",
+    "back": "Need to think about this one",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.quickMisclick": {
+    "of": "c72cae14e90c",
+    "back": "Oops, misclick",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.quickAway": {
+    "of": "bb2f67a9dc1c",
+    "back": "Have to go — back later",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.quickGoodGame": {
+    "of": "5f6f730be4cf",
+    "back": "Good game, thank you",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.noClock": {
+    "of": "ffa672a9d1ab",
+    "back": "No time limit",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.minutes.one": {
+    "of": "c963f72e8dbb",
+    "back": "{count} minute",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.minutes.other": {
+    "of": "1c3c36c66261",
+    "back": "{count} minutes",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.hours.one": {
+    "of": "879249c47b0f",
+    "back": "{count} hour",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.hours.other": {
+    "of": "102ee2e7d326",
+    "back": "{count} hours",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.days.one": {
+    "of": "ec11d1c8856e",
+    "back": "{count} day",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.days.other": {
+    "of": "cdf99cd5076f",
+    "back": "{count} days",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.perMove": {
+    "of": "12c6064c3642",
+    "back": "{time} a move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.perGame": {
+    "of": "cb9ee418225a",
+    "back": "{time} each for the whole game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.overdue": {
+    "of": "12a48c2c2eba",
+    "back": "out of time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.leftSeconds": {
+    "of": "66a1c14c9f0e",
+    "back": "{seconds}s",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.leftMinutes": {
+    "of": "70a9109a285c",
+    "back": "{minutes}m {seconds}s",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.leftHours": {
+    "of": "08e911fd6c6b",
+    "back": "{hours}h {minutes}m",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.leftDays": {
+    "of": "4325c53ffcdc",
+    "back": "{days}d {hours}h",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.endingsHeading": {
+    "of": "79966a8dd004",
+    "back": "Every game, as it ended",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.endingsBlurb": {
+    "of": "2eb4be3de9d7",
+    "back": "The last position of each game of one kind, side by side on one picture the size of your screen. Drawn in your browser, newest game first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.endingsGame": {
+    "of": "01f23a67656c",
+    "back": "Game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.endingsWhich": {
+    "of": "1cc520c7178d",
+    "back": "Games to display",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.endingsWon": {
+    "of": "7113946f0991",
+    "back": "Won",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.endingsLost": {
+    "of": "e24825d33ec3",
+    "back": "Lost",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.endingsAll": {
+    "of": "9eabb7d16aec",
+    "back": "All finished",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.endingsMake": {
+    "of": "6d417829a03f",
+    "back": "Make the picture",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.endingsMaking": {
+    "of": "1bd69d858aa0",
+    "back": "Drawing…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.endingsDownload": {
+    "of": "cdaaab442d26",
+    "back": "Download",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.endingsNone": {
+    "of": "a212fb85f75b",
+    "back": "No finished games of that kind to draw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.endingsOtherSizes.one": {
+    "of": "2587b7a241da",
+    "back": "1 game on other board sizes left out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.endingsOtherSizes.other": {
+    "of": "063ad91fd486",
+    "back": "{count} games on other board sizes left out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.endingsFailed": {
+    "of": "eaf3edbc4a33",
+    "back": "The picture could not be made.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.poolPeople": {
+    "of": "0ca2800a4fb4",
+    "back": "Against people",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.poolComputer": {
+    "of": "7567c6811e75",
+    "back": "Against the computer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.rated": {
+    "of": "55556eac7c67",
+    "back": "Rated",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.friendly": {
+    "of": "e97acc16e453",
+    "back": "Friendly",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.paidIp": {
+    "of": "de2e8b10dc5d",
+    "back": "Paid IP",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.judged": {
+    "of": "bc669092eeba",
+    "back": "Judged",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.sortPlayed": {
+    "of": "3b73ac3cbcf8",
+    "back": "Date played",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.sortLength": {
+    "of": "e912493ce534",
+    "back": "Length",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.sortBoard": {
+    "of": "78d7bed9704e",
+    "back": "Board size",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.sortTime": {
+    "of": "5fe7dbbca560",
+    "back": "Time taken",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.playersGames": {
+    "of": "6402ba5088f0",
+    "back": "Games: {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.textDate": {
+    "of": "99c40ab40592",
+    "back": "Date",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.textGame": {
+    "of": "01f23a67656c",
+    "back": "Game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.textBlack": {
+    "of": "363e04e91a4c",
+    "back": "Black",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.textWhite": {
+    "of": "a3bdd3c553e0",
+    "back": "White",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.textResult": {
+    "of": "f1ed9999c72b",
+    "back": "Result",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.textMoves": {
+    "of": "0e3cf0195646",
+    "back": "Moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.textNone": {
+    "of": "4bafc8d312d0",
+    "back": "No games yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "played.textPartial": {
+    "of": "94233bbe2f35",
+    "back": "{shown} of {total} games; the rest are on the site.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

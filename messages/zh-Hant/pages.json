@@ -1,0 +1,23 @@
+{
+  "pages": {
+    "gamesWith": "和這位玩家的遊戲：",
+    "everyGame": "所有遊戲",
+    "diceTitle": "擲骰器",
+    "diceDescription": "點一下就能擲 1 到 10 顆骰子（d4 到 d100）。可加上修正值，或選優勢、劣勢。結果會列出合計點數、確切機率、擲骰紀錄和統計。",
+    "diceIntro": "Korokoro {kanji} 是骰子滾動的聲音：點一下絨布就能擲 1 到 10 顆骰子，從 d4 到 d100 都有，還能看出你擲出的結果機率有多少。你的擲骰紀錄只留在這部裝置上。",
+    "diceAbout": "每次擲骰都來自你裝置的加密亂數產生器，所以沒有人能預測或操控，包括本站；當牌桌想查證某次擲骰時，可以在「隨機性」下選擇種子。Korokoro 以 MIT 授權條款開放原始碼，放在 {github}，也以 {package} 發布在 npm，任何想用骰子的網站或遊戲都能使用。",
+    "historyDescription": "所有下過的對局，連同棋子落下的順序。",
+    "releasesTitle": "最新消息",
+    "releasesLead": "最新的在最前面，用玩家看得懂的話寫成。內容直接取自更新紀錄本身，而更新紀錄與修改是在同一次提交中寫下的，所以這份清單不會落後於它所描述的網站。你目前使用的版本會加上標記。",
+    "releasesNote": "所有遊戲都列在 {link}，每個遊戲的玩法則附在遊戲頁面上。",
+    "releasesOnePage": "一頁",
+    "releasesUnreadable": "無法讀取發布紀錄。",
+    "releases": "{quantity, plural, other {{count} 個版本}}",
+    "releasesOlder": "較舊的版本（{count}）",
+    "thisEdition": "目前版本",
+    "running": "執行中的版本：{version}",
+    "hideTime": "隱藏時間",
+    "showTime": "顯示時間",
+    "released": "{when} 發布"
+  }
+}

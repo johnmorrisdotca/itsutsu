@@ -1,0 +1,16 @@
+{
+  "pieces": {
+    "refusal": {
+      "free": "{colour} is free."
+    },
+    "seat": {
+      "same": "The other side already plays in that colour.",
+      "alike": "That colour is too like the other side's pieces to tell apart."
+    },
+    "table": {
+      "same": "Another player at the table has that colour.",
+      "letter": "Another player's marble carries that colour's letter.",
+      "alike": "That colour is too like another player's marbles to tell apart."
+    }
+  }
+}

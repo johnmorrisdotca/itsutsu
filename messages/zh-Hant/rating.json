@@ -1,0 +1,25 @@
+{
+  "rating": {
+    "tierUnratedNote": "積分賽未滿四局。",
+    "tierProvisionalNote": "仍在摸索水準；變動很快。",
+    "tierEstablishedNote": "已打滿二十局積分賽。",
+    "streakWon": "連續獲勝 {count} 局。",
+    "streakLost": "連續落敗 {count} 局。",
+    "streakDrawn": "連續和局 {count} 局。",
+    "refusedWord": "不計積分",
+    "willNotCount": "這局不計積分",
+    "didNotCount": "這局未計積分",
+    "refusalUnnamed": "這裡有個座位沒有名稱，所以結果沒有人可以歸屬。兩個座位都有名稱，對局才會計分。",
+    "refusalUnnamedShort": "不計積分：有座位未命名",
+    "refusalOnePlayer": "兩個座位是同一位玩家。積分說明兩個人如何比較，而這裡只有一個人，所以這局會像其他對局一樣存檔並可回放，但不會有任何積分變動。",
+    "refusalOnePlayerShort": "不計積分：同一位玩家",
+    "refusalKeptRecord": "其中一個名稱屬於這個網站之前保存的紀錄，在這裡沒有人以它玩。這局會存檔，但排行榜不受影響。",
+    "refusalKeptRecordShort": "不計積分：保存的站外紀錄",
+    "refusalHotSeat": "兩個座位都在同一個螢幕上下，所以沒有辦法靠登入區分你們兩位。積分是兩位獨立玩家之間的交換，而同機輪流玩無法給網站這樣的東西，不論兩個名稱怎麼寫。",
+    "refusalHotSeatShort": "不計積分：同機對局",
+    "refusalHandicap": "有一方讓子，所以你們兩位不是依同樣的規則在下。積分是兩位條件相等的玩家之間的交換，而讓子對局無法給網站這樣的東西，所以這局會像其他對局一樣存檔並可回放，但不會有任何積分變動。",
+    "refusalHandicapShort": "不計積分：有讓子",
+    "refusalHeadStart": "有一方佔有先行優勢，所以你們兩位不是在條件相等的情況下對局。積分是兩位條件相等的玩家之間的交換，而有先行優勢的對局無法給網站這樣的東西，所以這局會像其他對局一樣存檔並可回放，但不會有任何積分變動。",
+    "refusalHeadStartShort": "不計積分：有讓先"
+  }
+}

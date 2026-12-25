@@ -1,0 +1,24 @@
+{
+  "rules": {
+    "object": "목표",
+    "board": "판",
+    "play": {
+      "title": "하는 방법",
+      "button": "플레이 →"
+    },
+    "house": "하우스 룰",
+    "learn": "배우기",
+    "inspired": {
+      "tetromino": "테트로미노 일곱 가지 모양",
+      "starBattle": "스타 배틀(별 한 개)",
+      "anagramGrid": "애너그램 격자 경주 게임",
+      "swapGrid": "글자를 맞바꾸는 낱말 격자"
+    },
+    "inspiredBy": "{name}에서 영감을 받았어요. 이름은 그 소유자의 것이고, 이 규칙은 저희가 직접 만든 버전이에요.",
+    "alsoKnownAs": "다른 이름: {names}.",
+    "from": "유래: {country}",
+    "imageAlt": "{game} 게임이 진행 중인 모습",
+    "everyGamePlayed": "여기서 한 {game} 게임 전체",
+    "wikipedia": "위키백과에서 {game} 게임 알아보기 ↗"
+  }
+}

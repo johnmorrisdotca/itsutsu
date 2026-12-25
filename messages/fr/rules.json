@@ -1,0 +1,24 @@
+{
+  "rules": {
+    "object": "But du jeu",
+    "board": "Plateau",
+    "play": {
+      "title": "Comment jouer",
+      "button": "Jouer →"
+    },
+    "house": "Règles de la maison",
+    "learn": "Apprendre",
+    "inspired": {
+      "tetromino": "les sept formes de tétromino",
+      "starBattle": "Star Battle (une étoile)",
+      "anagramGrid": "les jeux de course sur grille d’anagrammes",
+      "swapGrid": "la grille de mots où l’on échange les lettres"
+    },
+    "inspiredBy": "Inspiration : {name}. Le nom appartient à son propriétaire; ceci est notre propre version des règles.",
+    "alsoKnownAs": "Aussi appelé : {names}.",
+    "from": "Origine : {country}",
+    "imageAlt": "Une partie en cours : {game}",
+    "everyGamePlayed": "Toutes les parties jouées ici : {game}",
+    "wikipedia": "Wikipédia : en savoir plus sur {game} ↗"
+  }
+}

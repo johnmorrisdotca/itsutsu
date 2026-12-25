@@ -1,0 +1,236 @@
+{
+  "catalogue.played.one": {
+    "of": "0ebddd49404e",
+    "back": "{count} game played",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "已進行 {count} 局"
+  },
+  "catalogue.played.other": {
+    "of": "0ebddd49404e",
+    "back": "{count} games played",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.nobodyYet": {
+    "of": "6d3a10d0d778",
+    "back": "Nobody has played this yet",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.beFirst": {
+    "of": "f8d9c2d4bdb6",
+    "back": "Be the first to play →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.beFirstStranger": {
+    "of": "6cc51daabddc",
+    "back": "Reading is free — join to be the first to play it →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.topPlayer": {
+    "of": "755d49432047",
+    "back": "Top player",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.poolPeople": {
+    "of": "0b1282dd427c",
+    "back": "among people",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.poolComputer": {
+    "of": "66f4dd17d271",
+    "back": "against bots",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.topMeansPeople": {
+    "of": "f1866c76c58b",
+    "back": "The top of this game's ladder among people: rated games between members, best rating first. The record is won–lost–drawn on that ladder.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.topMeansComputer": {
+    "of": "2a1a3a8265a5",
+    "back": "Nobody holds a standing among people yet, so this is the top of the ladder against the bots — a separate ladder, never added to the people's. The record is won–lost–drawn on that ladder.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.noStanding": {
+    "of": "0573dfecc9bc",
+    "back": "No rated games yet",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.joinToSeeWho": {
+    "of": "cfdb9ca37d27",
+    "back": "Join to see who →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.play": {
+    "of": "49a9334bc4ca",
+    "back": "Play →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.standings": {
+    "of": "79b49b879102",
+    "back": "Leaderboard →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.wonTitle": {
+    "of": "4a05f91971bb",
+    "back": "Rated wins by this player on this leaderboard.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.lostTitle": {
+    "of": "3beb16e1cccd",
+    "back": "Rated losses by this player on this leaderboard.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.drawnTitle": {
+    "of": "98b83d2116fc",
+    "back": "Rated draws by this player on this leaderboard.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.lastToday": {
+    "of": "f8bc96fabd28",
+    "back": "Last played today.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.lastYesterday": {
+    "of": "d672f0be286b",
+    "back": "Last played yesterday.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.lastDays": {
+    "of": "c6a775331dd9",
+    "back": "Last played {count} days ago.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.lastMonths": {
+    "of": "4438a6f71cee",
+    "back": "Last played {count} months ago.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.lastYears": {
+    "of": "36f493e2e3d7",
+    "back": "Last played {count} years ago.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.familyPlayed.one": {
+    "of": "79d5f89fb802",
+    "back": "{count} game played across the family",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "整個類別已進行 {count} 局"
+  },
+  "catalogue.familyPlayed.other": {
+    "of": "79d5f89fb802",
+    "back": "{count} games played across the family",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.familyTried": {
+    "of": "d55782983c70",
+    "back": "{played} of {total} tried here",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.crownsHeld": {
+    "of": "0da3f61b3673",
+    "back": "Most crowns",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.crownCount": {
+    "of": "e8c0eb0cdf6e",
+    "back": "{count} of {total}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.crownMeans": {
+    "of": "d265b8153c6b",
+    "back": "A crown is the top of one game's ladder, as that game shows it. This player tops more of this family's games than anybody else.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "catalogue.crownsShared": {
+    "of": "3baef14e8039",
+    "back": "{count} players tied for the most crowns.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

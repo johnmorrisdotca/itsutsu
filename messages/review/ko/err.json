@@ -1,0 +1,2178 @@
+{
+  "err.signIn": {
+    "of": "a6bbc773dc99",
+    "back": "Sign in first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.badJson": {
+    "of": "04ba33072685",
+    "back": "Expected a JSON body.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.invalid": {
+    "of": "3f5223441c60",
+    "back": "Invalid request.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.notFound": {
+    "of": "24084ea86bef",
+    "back": "Not found.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.wrong": {
+    "of": "18b6d89125a7",
+    "back": "Something went wrong.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.tooMany": {
+    "of": "bad7f4a6a76f",
+    "back": "Too Many Requests",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.rateLimited": {
+    "of": "50da01e230f2",
+    "back": "Rate limit exceeded. Please retry in {seconds} seconds.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.unconfigured": {
+    "of": "9e8cbdd6ae9a",
+    "back": "This deployment is not configured correctly.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.inviteNeeded": {
+    "of": "3a02fd585266",
+    "back": "An invite code is needed to use this site.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.changeFailed": {
+    "of": "6fad0dc6c3dd",
+    "back": "Could not change that.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.sendFailed": {
+    "of": "419b2f68f158",
+    "back": "Could not send that.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.paging.invalid": {
+    "of": "00ce02fd8a38",
+    "back": "Invalid paging parameters.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.none": {
+    "of": "da97c3880f9b",
+    "back": "No such game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.over": {
+    "of": "e0e2ad300305",
+    "back": "That game is already over.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.finished": {
+    "of": "064923bbaaa8",
+    "back": "That game is over.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.notSeated": {
+    "of": "a093cd89ef79",
+    "back": "You do not hold a seat in this game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.wasNotSeated": {
+    "of": "338ce9201ee4",
+    "back": "There is no record of your participation in this game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.wrongLink": {
+    "of": "19a40feeca9f",
+    "back": "That link does not hold a seat in this game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.hasStones": {
+    "of": "c99f61b3e223",
+    "back": "That game has stones on it — resign it rather than calling it off.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.notDone": {
+    "of": "b206561ef093",
+    "back": "That could not be done.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.callOffFailed": {
+    "of": "eae63a3c9d5c",
+    "back": "Could not call off that game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.colourChoice": {
+    "of": "4babe67f23f9",
+    "back": "A colour from the palette, or null.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.colourFailed": {
+    "of": "8943447e2850",
+    "back": "Could not change that colour.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.starSignIn": {
+    "of": "e95b4f03fb9d",
+    "back": "Sign in to star a game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.starFailed": {
+    "of": "83e02e298f2c",
+    "back": "Could not change that star.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.noneOfYours": {
+    "of": "df48baf4f5a3",
+    "back": "No game of yours by that id.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.hideChoice": {
+    "of": "201c755e243d",
+    "back": "Hidden, or not?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.hideFinished": {
+    "of": "d76e36a69181",
+    "back": "Only a finished game can be hidden.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.resignFailed": {
+    "of": "d63508675186",
+    "back": "Could not resign that game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.noResign": {
+    "of": "28fb365befcf",
+    "back": "This game was set up so that nobody may resign it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.loadFailed": {
+    "of": "2e041ad065c2",
+    "back": "Could not load that game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.deleteFailed": {
+    "of": "684dd126cde4",
+    "back": "Could not delete that game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.movesLoadFailed": {
+    "of": "e0f1829df8d1",
+    "back": "Could not load those moves.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.notYourTurn": {
+    "of": "28edb57dda53",
+    "back": "It is not your turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.cannotPlay": {
+    "of": "47a40975b801",
+    "back": "That intersection cannot be played.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.movedFirst": {
+    "of": "a1ac5e8b60aa",
+    "back": "Someone else moved first. Refresh to see the latest state.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.notAccepted": {
+    "of": "040d14651323",
+    "back": "That game is an offer nobody has accepted yet. It is answered, not played.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.invalidMove": {
+    "of": "715ff9abd857",
+    "back": "Invalid move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.moveFailed": {
+    "of": "4e79829eec5b",
+    "back": "Could not play that move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.takeBackFailed": {
+    "of": "767b8d22de7f",
+    "back": "Could not take that back.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.startFailed": {
+    "of": "898149660c4a",
+    "back": "Could not start that game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.notStarted": {
+    "of": "8dffeb48f37a",
+    "back": "That game could not be started.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.readMine": {
+    "of": "ff464af33a41",
+    "back": "Could not read your games.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.historyFailed": {
+    "of": "111321f13d40",
+    "back": "Could not load game history.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.recordInvalid": {
+    "of": "91500f702fed",
+    "back": "That game could not be recorded.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.recordFailed": {
+    "of": "07fac8c4cce4",
+    "back": "Could not record that game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.offer.acceptFailed": {
+    "of": "0b1ab5d24efc",
+    "back": "Could not accept that game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.offer.declineFailed": {
+    "of": "2ed93690c75c",
+    "back": "Could not decline that game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.offer.withdrawFailed": {
+    "of": "6ffd8e4b1edc",
+    "back": "Could not withdraw that offer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.reaction.noMove": {
+    "of": "495bcdf80435",
+    "back": "That move has not yet been recorded.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.reaction.invalid": {
+    "of": "4689f989b33b",
+    "back": "Invalid reaction.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.applause.signIn": {
+    "of": "61b02be25afc",
+    "back": "Sign in to leave a mark.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.applause.notAMark": {
+    "of": "654aff5f8055",
+    "back": "That is not one of the marks.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.applause.onceFinished": {
+    "of": "24324d5f6f71",
+    "back": "A game is applauded once it is finished.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.applause.failed": {
+    "of": "0b061095f1c4",
+    "back": "Could not leave that mark.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.verdict.choice": {
+    "of": "6411ca90c125",
+    "back": "Up, down, or neither.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.verdict.waitOver": {
+    "of": "1f1283cb2b7f",
+    "back": "Wait until the game is over.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.verdict.failed": {
+    "of": "d13e4c760a21",
+    "back": "Could not record that.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.settings.started": {
+    "of": "a067bf0bad3c",
+    "back": "The first stone is down, so the rules are fixed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.settings.settled": {
+    "of": "a20ade103393",
+    "back": "Somebody has taken the other seat, so the rules are what they agreed to.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.settings.differentGame": {
+    "of": "9c38e958a944",
+    "back": "The game is in this match's address, so it cannot be changed. Cancel this board and set up the game you want.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.settings.notApplied": {
+    "of": "81f7ad3d6419",
+    "back": "Those rules could not be applied.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.settings.failed": {
+    "of": "294be96b22cf",
+    "back": "Could not change those rules.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.sit.words": {
+    "of": "28daba63bb5b",
+    "back": "Those four words do not match that name.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.sit.failed": {
+    "of": "e57a2af602a2",
+    "back": "Could not take that seat.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.sit.handBackFailed": {
+    "of": "1c8ca87eddeb",
+    "back": "Could not hand the board back.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.atLimit": {
+    "of": "746cb441674e",
+    "back": "You have as many games on the go as this site allows at once.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.sit.already": {
+    "of": "b884aa8d26dd",
+    "back": "You already have a seat at this board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.sit.whichSeat": {
+    "of": "05dfa9579f48",
+    "back": "Both seats are free — say which one you are taking.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.sit.needName": {
+    "of": "078690c6ea34",
+    "back": "A seat needs a name on it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.sit.taken": {
+    "of": "21c0fd5cfba2",
+    "back": "That seat has been taken.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.sit.justTaken": {
+    "of": "34a20af7dcc2",
+    "back": "Somebody else just took that seat.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.sit.postedOwn": {
+    "of": "cc3d437e05db",
+    "back": "You posted this seat — it is waiting for somebody else.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.clock.none": {
+    "of": "dfa50e78c051",
+    "back": "This game has no clock.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.clock.ownMove": {
+    "of": "3179e3bfde48",
+    "back": "It is your move; time is given to the other side.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.clock.giveFailed": {
+    "of": "1138de8dbfa0",
+    "back": "Could not give time.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.clock.notUp": {
+    "of": "ccb26c3ea261",
+    "back": "Their time is not up yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.clock.notTheirs": {
+    "of": "094b05244572",
+    "back": "It is your move, not theirs.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.clock.invalidClaim": {
+    "of": "7b26542f8556",
+    "back": "Invalid claim.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.clock.claimFailed": {
+    "of": "98b40c16b851",
+    "back": "Could not claim that.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.none": {
+    "of": "c41aa02ad64e",
+    "back": "No such table.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.noneOrNoSeat": {
+    "of": "2f04bac924e4",
+    "back": "No such table, or no seat of yours at it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.over": {
+    "of": "c4d33c908dd1",
+    "back": "That table is over.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.signInPlay": {
+    "of": "7e548d4cb435",
+    "back": "Sign in to play.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.signInSet": {
+    "of": "cb2479c1104d",
+    "back": "Sign in to set a table.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.endRefused": {
+    "of": "0c0d9a38aa06",
+    "back": "A table can be ended before its first move, or once a turn has waited a week on somebody else.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.endFailed": {
+    "of": "fcfa3eecc22a",
+    "back": "Could not end that table.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.leaveFailed": {
+    "of": "846fad032ea2",
+    "back": "Could not leave that table.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.moveShape": {
+    "of": "99561b757422",
+    "back": "The number of moves shown on this page, the seat, and the move to play are required.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.moveFailed": {
+    "of": "4e79829eec5b",
+    "back": "Could not make that move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.readFailed": {
+    "of": "5efcc9c00ea5",
+    "back": "Could not read that table.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.setShape": {
+    "of": "16cd11d10fe0",
+    "back": "A game, its board and its seats.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.seatKinds": {
+    "of": "54b5be6d1652",
+    "back": "Each seat is you, a buddy, a link or a bot.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.setFailed": {
+    "of": "5a7268205703",
+    "back": "Could not set that table.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.buddy.readFailed": {
+    "of": "4168fc27d275",
+    "back": "Could not read the buddy list.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.buddy.which": {
+    "of": "482fbb6965e5",
+    "back": "Which member?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.buddy.addFailed": {
+    "of": "a42b142b5819",
+    "back": "Could not add that buddy.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.buddy.removeFailed": {
+    "of": "6625ca79031c",
+    "back": "Could not remove that buddy.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.ignore.readFailed": {
+    "of": "c252a07dffdb",
+    "back": "Could not read the ignore list.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.ignore.addFailed": {
+    "of": "a62cece16968",
+    "back": "Could not ignore that member.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.message.signIn": {
+    "of": "de3d3c5a6c89",
+    "back": "Sign in to write to somebody.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.message.shape": {
+    "of": "df742bfab3ff",
+    "back": "A message needs somebody to go to and something to say.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.players.invalid": {
+    "of": "8a2b0b7bea42",
+    "back": "Invalid autocomplete parameters.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.players.failed": {
+    "of": "b0c6c5184bbb",
+    "back": "Could not load player suggestions.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.ladder.failed": {
+    "of": "bf6af25e1532",
+    "back": "Could not load the ladder.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.member.none": {
+    "of": "d8c3a4234aa7",
+    "back": "No such member.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.member.endingsGame": {
+    "of": "316ebb8a0f0d",
+    "back": "Which game?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.member.endingsOutcome": {
+    "of": "7021c56300b2",
+    "back": "Won, lost or all?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.member.endingsFailed": {
+    "of": "9909799f6ee4",
+    "back": "Could not read those games.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.name.short": {
+    "of": "7bc7390771d7",
+    "back": "At least two characters.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.name.letters": {
+    "of": "f69f036b4bc0",
+    "back": "Letters, numbers and single spaces.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.name.wontDo": {
+    "of": "bf1e79f44825",
+    "back": "That name will not do.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.name.notFree": {
+    "of": "d60bb88de0cd",
+    "back": "That name is not free: somebody here goes by it, it is kept for a remembered player, or a record already stands under it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.name.failed": {
+    "of": "705a8c850adc",
+    "back": "Could not change the name.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.me.keepLength": {
+    "of": "7d9222dc8e9e",
+    "back": "Not a length this site offers.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.me.noAccount": {
+    "of": "59308434cb73",
+    "back": "There is no account behind this session.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.me.timeZone": {
+    "of": "1f095d78688f",
+    "back": "Unknown time zone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.me.notDates": {
+    "of": "45649ce46342",
+    "back": "Those are not dates.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.me.awayAllowance": {
+    "of": "d911df33a32d",
+    "back": "Only {days} away days a year; {used} used.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.me.awayRange": {
+    "of": "4e7d4350b927",
+    "back": "The range must end after it starts.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.remove.signIn": {
+    "of": "47ed1f10cc7b",
+    "back": "Sign in to remove your account.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.remove.shape": {
+    "of": "ad012c29dc45",
+    "back": "Say whether your name stays on your old games, and type the confirmation.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.remove.notConfirmed": {
+    "of": "d063e6e2c9b1",
+    "back": "That is not what the box asks for, so nothing was removed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.remove.signInAgain": {
+    "of": "7cf889d0dfa7",
+    "back": "Sign in with Google again first, so we know it is you asking.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.remove.failed": {
+    "of": "55bd0108c510",
+    "back": "Your account could not be removed, and it may be only part way. Write to us and we will finish it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.keepOrDrop": {
+    "of": "730fb77cd5c9",
+    "back": "Keep a word or take one back, not both at once.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.notAPick": {
+    "of": "e8c87c44eabe",
+    "back": "That is not a pick.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.expired": {
+    "of": "d6fbacbc1b4b",
+    "back": "That pick has expired. Start again — it takes half a minute.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.noSecret": {
+    "of": "1280502dc1c2",
+    "back": "This site cannot set a phrase: no signing secret.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.drawFailed": {
+    "of": "bbfda7944cd7",
+    "back": "Could not offer any words.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.readFailed": {
+    "of": "34352aed1085",
+    "back": "Could not read that.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.writeDown": {
+    "of": "5dafe81e3095",
+    "back": "Write the four words down somewhere first, then tick the box.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.notFinished": {
+    "of": "184842bfe456",
+    "back": "That is not a finished phrase.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.expiredChoose": {
+    "of": "c4b36b194038",
+    "back": "That pick has expired. Choose four words again — it takes half a minute.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.needFour": {
+    "of": "2de189234d71",
+    "back": "That phrase is not finished: four words are needed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.notFromList": {
+    "of": "19fecd91ed66",
+    "back": "Those are not four words from the list.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.setFailed": {
+    "of": "978016482ff0",
+    "back": "Could not set those words.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.removeFailed": {
+    "of": "563add4e6d05",
+    "back": "Could not remove those words.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.noAccountRead": {
+    "of": "723f2724adbe",
+    "back": "No account to read.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.noAccountSet": {
+    "of": "bd1fbee5dec4",
+    "back": "No account to set a phrase on.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.noAccountChange": {
+    "of": "03f230620299",
+    "back": "No account to change.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.invite.signIn": {
+    "of": "60f06229a070",
+    "back": "Sign in to invite someone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.invite.notEmail": {
+    "of": "49158db45d4f",
+    "back": "That does not look like an email address.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.invite.child": {
+    "of": "2ceb2c3f01a5",
+    "back": "Members under 13 can share the link themselves, but the site does not send invitations by email for them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.invite.createFailed": {
+    "of": "ed4f2a29d558",
+    "back": "Could not create an invitation.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.mail.badForm": {
+    "of": "08c2d628928f",
+    "back": "Expected a form.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.mail.nothingToStop": {
+    "of": "76f28531c925",
+    "back": "This link cannot unsubscribe you from email.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.mail.choose": {
+    "of": "41d2beaa9783",
+    "back": "Stop this kind of email, or all of it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.mail.failed": {
+    "of": "410be1623bce",
+    "back": "Could not record that. Please write to {address} and it will be done by hand.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.kept.needAccount": {
+    "of": "bc3a3e114c43",
+    "back": "Keeping a game in your history needs an account.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.kept.badId": {
+    "of": "78660fa2fac6",
+    "back": "Not a kept game's id.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.kept.otherGame": {
+    "of": "d897ce4fe948",
+    "back": "That id is another game's.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.kept.failed": {
+    "of": "e531e0b0e3d6",
+    "back": "Could not keep that game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.houseki.notCounted": {
+    "of": "caea81e85c38",
+    "back": "Only a level or the Daily is counted.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.houseki.notAGame": {
+    "of": "cd37bb285260",
+    "back": "That is not a game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.houseki.noDaily": {
+    "of": "425b21e3bdcf",
+    "back": "This game has no Daily.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.houseki.noLevel": {
+    "of": "f27085057d7c",
+    "back": "There is no such level.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.houseki.notThatLevel": {
+    "of": "1226685cce87",
+    "back": "That is not a game of that level.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.houseki.notWon": {
+    "of": "dad0afc42b18",
+    "back": "You did not win that game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.houseki.notToday": {
+    "of": "13142f52aab3",
+    "back": "That is not today's Daily.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.houseki.dailyNotFinished": {
+    "of": "3ed36ef5e702",
+    "back": "That Daily is not finished.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.houseki.wouldNotReplay": {
+    "of": "58b6ae0dc6b3",
+    "back": "The game could not be played again from its start.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.houseki.needAccount": {
+    "of": "5456a97f5dfd",
+    "back": "Counting a win for points needs an account.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.houseki.shape": {
+    "of": "9f7fefa733bc",
+    "back": "A Houseki game, what was won, and the game's own save.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.houseki.recordFailed": {
+    "of": "4890e6b198bb",
+    "back": "Could not record that win.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.session.invalid": {
+    "of": "039b67f3006b",
+    "back": "Invalid sign-in.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.session.failed": {
+    "of": "6009116f1bf3",
+    "back": "Could not sign in.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.session.codeNotAccepted": {
+    "of": "58ae441116c7",
+    "back": "That code was not accepted.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.session.cannotIssue": {
+    "of": "8f3df3b703b1",
+    "back": "This deployment cannot issue sessions.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.embed.invalidSummary": {
+    "of": "4b3ca24a4e06",
+    "back": "Invalid summary parameters.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.embed.summaryFailed": {
+    "of": "e8f6231f6108",
+    "back": "Could not load the summary.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.race.notIn": {
+    "of": "c8fa279f08b7",
+    "back": "You are not in this race.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.race.answerShape": {
+    "of": "2b5d8db2c9af",
+    "back": "The answer, as a grid.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.race.finishFailed": {
+    "of": "2a8f6e708386",
+    "back": "Could not record that finish.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.race.giveUpFailed": {
+    "of": "98489d4e0ec6",
+    "back": "Could not give up.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.race.onlyHost": {
+    "of": "0fbf0a92338e",
+    "back": "Only the person who created the race can invite a friend to the open seat.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.race.seatTaken": {
+    "of": "09f867f1cd9a",
+    "back": "The other seat is already taken.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.race.toBuddy": {
+    "of": "006d1d522558",
+    "back": "A race is offered to one of your buddies.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.race.needAccount": {
+    "of": "36028aced3f4",
+    "back": "Racing needs an account.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.race.offerWho": {
+    "of": "41a54fd4d92a",
+    "back": "Which member to offer the seat to.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.race.offerFailed": {
+    "of": "bfbfd68bc98b",
+    "back": "Could not offer that race.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.race.startFailed": {
+    "of": "894247580348",
+    "back": "Could not start.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.race.shape": {
+    "of": "48f390075de2",
+    "back": "A puzzle, its size, level and seed, the givens and the answer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.race.makeFailed": {
+    "of": "a6a7a5a0a286",
+    "back": "Could not make that race.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.notSeed": {
+    "of": "dfbbeb7cd7ba",
+    "back": "Not a seed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.noLevel": {
+    "of": "d0be724b1694",
+    "back": "{kind} has no {level} level.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.noAllowance": {
+    "of": "f5135b2d9c64",
+    "back": "That number of answer checks is unsupported.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.keepNeedsAccount": {
+    "of": "0597662bf9fa",
+    "back": "Keeping a puzzle needs an account.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.runShape": {
+    "of": "deafda2c32af",
+    "back": "A puzzle, its size, level and seed, and what is written on it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.noKindAt": {
+    "of": "4bacc826dc3a",
+    "back": "{kind} has no {size} size.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.notGridSize": {
+    "of": "907c25dde302",
+    "back": "Not a grid of that size.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.tooManyGuesses": {
+    "of": "8070a46cfde4",
+    "back": "You made more guesses than this puzzle allows.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.keepFailed": {
+    "of": "40cfbf513c8f",
+    "back": "Could not keep that puzzle.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.solveNeedsAccount": {
+    "of": "2713b8cea2e2",
+    "back": "Solving for XP needs an account.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.solveShape": {
+    "of": "9feec1e591b6",
+    "back": "A puzzle, its size and level, the givens and the answer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.notDeal": {
+    "of": "f5e3ecc0faa4",
+    "back": "Not the deal of that seed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.notCube": {
+    "of": "402c9a60d771",
+    "back": "Not the cube of that seed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.moreChecks": {
+    "of": "76aba4ca4855",
+    "back": "More checks than the allowance.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.noClock": {
+    "of": "c2c2811872e4",
+    "back": "This puzzle was played without a timer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.notHold": {
+    "of": "1022f10bf0e2",
+    "back": "Not what a puzzle of that size could hold.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.afterClock": {
+    "of": "7032794f241b",
+    "back": "You solved it after the time limit expired.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.notOver": {
+    "of": "6257ce944777",
+    "back": "Not over: {reason}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.notSolved": {
+    "of": "bc798aa2ecf6",
+    "back": "Not solved: {reason}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.noHelp": {
+    "of": "da8d8d5c1f61",
+    "back": "No help is offered on this puzzle.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.noExplosions": {
+    "of": "8a96da7aba75",
+    "back": "This level has no explosions to ease.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.recordFailed": {
+    "of": "48f4035599e9",
+    "back": "Could not record that puzzle.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.tsunagiShape": {
+    "of": "d73b2878fa9d",
+    "back": "A size and a level.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.noTsunagiLevel": {
+    "of": "08a768d9ad51",
+    "back": "There is no {level} level at {size}×{size} size.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.attemptNeedsAccount": {
+    "of": "64ce341594c3",
+    "back": "Sign in to record your attempts on your account.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.puzzle.attemptFailed": {
+    "of": "67ddf903fc4a",
+    "back": "Could not count that attempt.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.notYours": {
+    "of": "750042e9c8e0",
+    "back": "You did not play that game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.member.notTaking": {
+    "of": "b92c73cde9a5",
+    "back": "That member is not taking games from you.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.member.childBuddiesOnly": {
+    "of": "48e06c016304",
+    "back": "This player is under 13, so only the people on their own buddy list can offer them a game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.stillPlaying": {
+    "of": "3c60303df114",
+    "back": "That game is still being played.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.signInAgain": {
+    "of": "7db30fdf67e8",
+    "back": "Sign in to play again.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.fewerMoves": {
+    "of": "1ca44d26057e",
+    "back": "That game does not have a move that far into the record.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.lostOnTime": {
+    "of": "190ca0601808",
+    "back": "A turn in that position was lost on time, so it can only be continued with a clock.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.signInSomeone": {
+    "of": "85086ee2c076",
+    "back": "Sign in to play someone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.openingNotShared": {
+    "of": "b1ecf97b4745",
+    "back": "Shared games do not support this opening. You cannot continue or restart this game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.offer.none": {
+    "of": "779785eb4da4",
+    "back": "No such offer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.offer.answered": {
+    "of": "3ed4b93de463",
+    "back": "That offer has already been answered.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.offer.own": {
+    "of": "ae8d6ccf43f4",
+    "back": "That is your own offer — it is waiting on somebody else.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.offer.noSeat": {
+    "of": "885f3204d072",
+    "back": "That offer has no seat to take.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.limit": {
+    "of": "2b3e46929c60",
+    "back": "You have {count} games in progress. Here you can have up to {limit} at once. To start another game, finish or resign one.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.query.invalid": {
+    "of": "1dd559b45640",
+    "back": "These listing filters are not valid: {names}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.query.theQuery": {
+    "of": "f8d240bf18a6",
+    "back": "the query",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.query.noMember": {
+    "of": "f88dc3e9e415",
+    "back": "No member has the ID “{id}”, so these listing filters are not valid: {param}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.record.offBoard": {
+    "of": "ac70a5444ad8",
+    "back": "A move falls outside the board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.record.winnerMismatch": {
+    "of": "5dc190f254e4",
+    "back": "The winner must match the result.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.record.sharedPoint": {
+    "of": "bf236beb7ff7",
+    "back": "Two moves share an intersection.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.settings.boardSize": {
+    "of": "a46f6b5d2475",
+    "back": "Not a board size this game offers.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.name.remembered": {
+    "of": "afa641c9e4f3",
+    "back": "This name is reserved for a player honored here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.match.posted": {
+    "of": "f285fd98cc8e",
+    "back": "A match of {games} games needs somebody named to play; a posted seat could be taken for one game and not the rest.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.match.hotSeat": {
+    "of": "0de87c624a11",
+    "back": "A match of {games} games is between two players, not two chairs at one screen.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.match.fresh": {
+    "of": "70b1a14d8308",
+    "back": "A match of {games} games starts fresh; a rematch or a fork keeps the colours it came from.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.match.needNamed": {
+    "of": "60a3384aeb3e",
+    "back": "A match of {games} games needs somebody named to play.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.notOurs": {
+    "of": "7abe2fcbce2c",
+    "back": "{variant} is not a game this site has.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.wrongLength": {
+    "of": "91b27c159c59",
+    "back": "The {variant} game is a game of {length} in a row. It is not {asked}. A game written with the wrong length has taken its rules from somewhere else.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.wontFit": {
+    "of": "15e0a601f2f8",
+    "back": "No one can win because a row of {length} stones does not fit on the {size}×{size} board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.game.notThatSize": {
+    "of": "8085d1498bca",
+    "back": "{variant} is not played on {size}×{size}. It plays on: {sizes}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.credentials.phraseLast": {
+    "of": "f1a016848567",
+    "back": "Your four words are the only way into this account. Add a recovery email address first, and then they can go.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.credentials.emailLast": {
+    "of": "6a152642b028",
+    "back": "That address is the only way into this account. Set four words first, and then it can go.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.notAPhrase": {
+    "of": "473df3542fe3",
+    "back": "That is not a phrase.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.wrongCount": {
+    "of": "7fc37b5dd62b",
+    "back": "A phrase is four words; this one has {count}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.notAWord": {
+    "of": "7bc19dc5888e",
+    "back": "One of those is not a word.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.phrase.notOffered": {
+    "of": "48f54b13f5f2",
+    "back": "“{word}” is not among the suggested words.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.keptShape": {
+    "of": "869638513ee6",
+    "back": "A game, how it stands, and who sat where.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.notOneDevice": {
+    "of": "2dbe09e9289d",
+    "back": "That game is not played on one device here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.winnerAbsent": {
+    "of": "5ef44dcdc0bd",
+    "back": "A winner who was not at the table.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.retiredGoing": {
+    "of": "3a1d0a382413",
+    "back": "The game version changed after this game began, so the board cannot be displayed and play cannot continue. Anyone at the table can end the game or leave.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.retiredOver": {
+    "of": "3de54357298b",
+    "back": "The game version changed after this game began, so the board cannot be displayed and play cannot continue. The participants and outcome are shown here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.badCount": {
+    "of": "6714ddc22439",
+    "back": "That game is not played by that many.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.seatOne": {
+    "of": "bc384a9da22c",
+    "back": "Seat 1 is yours.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.oneSeat": {
+    "of": "d57096449b7b",
+    "back": "You can sit in one seat.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.noComputer": {
+    "of": "cba48ffb5721",
+    "back": "That game has no such computer player.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.childLink": {
+    "of": "21eef28ae090",
+    "back": "A member under 13 invites buddies by name rather than by a link anybody could open.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.oneBuddySeat": {
+    "of": "d90bb36ee3c1",
+    "back": "Each buddy can sit in one seat.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.notThatSize": {
+    "of": "2e6f0466b980",
+    "back": "That game is not offered at that size.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.askBuddies": {
+    "of": "3026a48c438c",
+    "back": "You can ask the people on your buddy list.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.movedOn": {
+    "of": "78c3de8ea9c1",
+    "back": "The table moved on.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.notAMove": {
+    "of": "c7dc12e6d07d",
+    "back": "That is not a move in this game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.notAllowed": {
+    "of": "9c167002a060",
+    "back": "That move is not allowed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.seatIgnored": {
+    "of": "6ff03b317fa1",
+    "back": "Somebody at that table is not taking games with you.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.seatChild": {
+    "of": "c29b127c4b95",
+    "back": "A player at that table is under 13, so only the people on their own buddy list can sit with them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.capYou": {
+    "of": "c316ecd59cbc",
+    "back": "You are at {most} tables already. Finish or end one first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.table.capThem": {
+    "of": "dc8bc3223a86",
+    "back": "Somebody you asked is at {most} tables already.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.paging.noSort": {
+    "of": "a914dda063c5",
+    "back": "{of} has no sort “{word}”. Try one of these: {sorts}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.paging.noDirection": {
+    "of": "3478e394613e",
+    "back": "“{word}” is not a valid sort direction. Use “asc” or “desc.”",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.mail.stopped": {
+    "of": "46487a134951",
+    "back": "Stopped.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.notConfigured.title": {
+    "of": "9182f8fe0e7c",
+    "back": "Not configured",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.notConfigured.heading": {
+    "of": "b143f06d763e",
+    "back": "This deployment is not configured",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "err.notConfigured.body": {
+    "of": "e2113d8bf60a",
+    "back": "Something this site needs in order to run safely is missing or wrong. If you are the operator: check the environment configuration and redeploy.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

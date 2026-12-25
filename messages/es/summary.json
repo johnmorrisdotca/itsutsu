@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "opening": "Apertura {opening}",
+    "resignAllowed": "Se permite rendirse",
+    "noResign": "No se permite rendirse",
+    "handicap": "Hándicap de {colour}",
+    "handicapWith": "Hándicap de {colour}: {parts}",
+    "secondStone": "segunda piedra {where}",
+    "screen": "Los dos lugares son suyos: dos personas en una sola pantalla, por turnos en este dispositivo.",
+    "openingDecidesPosted": "La apertura {opening} decide quién juega con cada color, una vez puestas las primeras piedras. El otro lugar se publica para quien lo responda.",
+    "openingDecidesAgainst": "Contra {against}. La apertura {opening} decide quién juega con cada color, una vez puestas las primeras piedras.",
+    "lotPosted": "Quién juega con negras se sortea al crear la partida.",
+    "lotAgainst": "Contra {against}. Quién juega con negras se sortea al pulsar Empezar.",
+    "settledPosted": "El lugar se publica para quien lo responda; los colores se fijan al crear la partida.",
+    "settledAgainst": "Contra {against}. Los colores se fijan al crear la partida.",
+    "seatedPosted": "Usted juega con {mine} y {order}. El lugar de {theirs} se publica en la página de partidas para quien lo responda.",
+    "seatedAgainst": "Contra {against}, que juega con {theirs}; usted juega con {mine} y {order}.",
+    "moveFirst": "mueve primero",
+    "moveSecond": "mueve segundo",
+    "offerNote": "Esto es una oferta: {them} puede aceptarla o rechazarla, y rechazarla no le cuesta nada a nadie.",
+    "gameOn": "{name} en {board}.",
+    "gameOnBlocked": "{name} en {board}, con los puntos estrella bloqueados.",
+    "againstPlayer": "Contra {player}",
+    "againstHandOver": "Contra quien usted ceda el lugar",
+    "computerNamed": "{name} (un bot)",
+    "postForAnyone": "Publicar el lugar para cualquiera"
+  }
+}

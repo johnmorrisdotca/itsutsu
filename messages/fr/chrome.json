@@ -1,0 +1,67 @@
+{
+  "chrome": {
+    "stage": "Bêta",
+    "betaTitle": "{site} est en version bêta : du nouveau arrive presque chaque jour, et certains défauts sont encore en cours de correction. Les personnes qui aident à le tester sont remerciées ici.",
+    "homeLink": "Accueil {site}",
+    "tagline": "Le cinq en ligne, et les jeux qui en sont issus.",
+    "versionTitle": "Notes de la version {version}",
+    "siteDescription": "{site} : gomoku, renju, Connect6 et autres jeux d’alignement ou de grille. Jouez à deux dans le même navigateur, ou sur deux appareils à l’aide d’un code.",
+    "strip": {
+      "label": "Vos parties et votre rang",
+      "noGames": "Aucune partie en cours",
+      "yourMove": "À vous : {count}",
+      "going": "{count} en cours",
+      "recordTitle": "Parties cotées contre des personnes ou l’ordinateur",
+      "won": "V",
+      "lost": "D",
+      "drawn": "N",
+      "level": "Niv. {level} · {name}"
+    },
+    "menu": {
+      "account": "Compte",
+      "inbox": "Boîte de réception",
+      "profile": "Profil",
+      "settings": "Réglages",
+      "whatsNew": "Quoi de neuf →"
+    },
+    "offline": {
+      "intro": "Quand vous ouvrez une partie, elle est enregistrée sur cet appareil pour que vous puissiez y jouer hors ligne. Vous pouvez aussi enregistrer toutes vos parties avant de perdre la connexion.",
+      "keepAll": "Enregistrer toutes les parties hors ligne",
+      "keeping": "Conservation de toutes les parties sur cet appareil : {done} pages sur {total}, {size} jusqu’ici…",
+      "done": "Toutes les parties sont conservées sur cet appareil ({size}), alors chacune se joue sans connexion.",
+      "again": "Enregistrer de nouveau",
+      "remove": "Retirer",
+      "ready": "Jouable hors ligne",
+      "readyTitle": "Cette partie a déjà été ouverte sur cet appareil et se joue sans connexion.",
+      "notice": "Vous êtes hors ligne. Dans la {link}, les parties marquées « Jouable hors ligne » restent accessibles. Les parties en direct, les courses et les dossiers nécessitent une connexion.",
+      "gamesList": "liste des parties"
+    },
+    "notFound": {
+      "title": "Page introuvable",
+      "body": "Il n’y a aucune page à cette adresse. Il s’agissait peut-être d’une partie qui n’existe pas, ou d’un lien qui n’a pas été copié en entier.",
+      "home": "Accueil"
+    },
+    "embed": {
+      "played": "{quantity, plural, one {{count} partie jouée} other {{count} parties jouées}}",
+      "black": "Noir",
+      "white": "Blanc",
+      "draw": "Nulle",
+      "versus": "c.",
+      "over": "sur {count} parties"
+    },
+    "famous": {
+      "step": "Parcourir les {count} coups",
+      "moves": "Coups",
+      "hide": "Masquer les coups",
+      "thisGame": "cette partie",
+      "notPlayed": "Une partie célèbre, non jouée sur {site}. Source :",
+      "round": "ronde {round}",
+      "mosaicAlt": "Toutes les positions de la partie {black} contre {white}, {event}",
+      "versus": "contre",
+      "title": "Parties célèbres",
+      "blurb": "Parties de championnat et parties historiques, rejouées coup par coup selon les règles propres à ce site. Chacune peut être transformée en une image de chaque position — dessinée dans votre navigateur.",
+      "source": "Source :",
+      "sourceName": "Base de données de parties de go d’Andries Brouwer, CWI (domaine public)"
+    }
+  }
+}

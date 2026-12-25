@@ -1,0 +1,31 @@
+{
+  "mosaic": {
+    "heading": "Game wallpaper",
+    "openLabel": "Every position",
+    "blurb": "Every position of this game, in order, on one image the size of your screen. Made in your browser; nothing is sent anywhere.",
+    "make": "Make the picture",
+    "making": "Drawing…",
+    "download": "Download",
+    "fullScreen": "View full screen",
+    "again": "Make it again",
+    "pickLegend": "More positions than the picture holds. Show ({count} positions, {tiles} tiles):",
+    "pickOpening": "the opening, counted from the first move",
+    "pickSpread": "the whole game, skipping evenly",
+    "pickEnding": "the ending, counted back from the last move",
+    "failed": "The picture could not be drawn in this browser.",
+    "shapeLabel": "Shape",
+    "landscape": "Landscape",
+    "landscapeNote": "1920×1080, a desktop or TV",
+    "portrait": "Portrait",
+    "portraitNote": "1170×2532, an iPhone",
+    "shownOf": "{shown} of {total} positions",
+    "vs": "{black} vs {white}",
+    "altGame": "Every position of this game, {count}",
+    "altSoFar": "Every position of this game so far, {count}",
+    "close": "Close",
+    "inPlay": "In play",
+    "wallpaperDrawing": "Drawing the board…",
+    "wallpaperFailed": "The board could not be drawn in this browser.",
+    "wallpaperAlt": "The finished board of {name}, as a wallpaper"
+  }
+}

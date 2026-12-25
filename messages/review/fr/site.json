@@ -1,0 +1,102 @@
+{
+  "site.language": {
+    "of": "5f6baab4dbe1",
+    "back": "Language",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "nav.about": {
+    "of": "307ef284ba57",
+    "where": "the About page's own heading"
+  },
+  "nav.rules": {
+    "of": "3a0814f304ea",
+    "where": "the Rules trail and heading on a game's rules page"
+  },
+  "nav.record": {
+    "of": "ae6d32e34eee",
+    "where": "the Game history page's title"
+  },
+  "nav.players": {
+    "of": "b55049be7f2f",
+    "where": "the Players page heading"
+  },
+  "nav.everyGame": {
+    "of": "5ba29b5a86f1",
+    "where": "the All games heading on /games, over the catalogue"
+  },
+  "nav.play": {
+    "of": "54ca9fe80131",
+    "back": "My games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "nav.newGame": {
+    "of": "c1f44907f339",
+    "back": "New game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "nav.games": {
+    "of": "54d3ffbd180f",
+    "back": "Games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "nav.learn": {
+    "of": "28abc275074d",
+    "where": "the Learn heading on its own page"
+  },
+  "nav.admin": {
+    "of": "4b42c6690ebe",
+    "where": "the Admin page's own heading, the join form, and the operator badge"
+  },
+  "nav.privacy": {
+    "of": "f19bb4113daf",
+    "back": "Privacy",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "nav.terms": {
+    "of": "97d4be896069",
+    "back": "Terms",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "nav.xp": {
+    "of": "168aad3e9812",
+    "back": "XP",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "account.signIn": {
+    "of": "0ac3d2cb3005",
+    "back": "Sign in",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "account.signOut": {
+    "of": "b18aeed1a806",
+    "back": "Sign out",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

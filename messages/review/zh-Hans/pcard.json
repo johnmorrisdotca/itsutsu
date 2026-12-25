@@ -1,0 +1,503 @@
+{
+  "pcard.replay.dealt": {
+    "of": "647cc476015c",
+    "back": "The deal, as it was dealt.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.replay.stepped": {
+    "of": "38e729e997d5",
+    "back": "Step through it with the scrubber, from the deal to the last card home.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.replay.givenUp": {
+    "of": "195a864fc78a",
+    "back": "Given up here: step back through how it got there.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.score.vegas": {
+    "of": "393a272e77bd",
+    "back": "Vegas {score}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.score.score": {
+    "of": "649e0b89a455",
+    "back": "Score {score}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.dealsAria": {
+    "of": "a4ccf6a41f65",
+    "back": "Deals",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.scoreAria": {
+    "of": "1251e35c137a",
+    "back": "Score",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.freeAria": {
+    "of": "f76c6ec16346",
+    "back": "Free tiles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.findAria": {
+    "of": "3003318e729a",
+    "back": "Find",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.playersAria": {
+    "of": "991e63fe2920",
+    "back": "Players",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.bonusAria": {
+    "of": "5064f9059121",
+    "back": "Flowers and seasons",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.playerOne": {
+    "of": "7077d6f6144f",
+    "back": "Solitaire",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.playerTwo": {
+    "of": "af344ece36cd",
+    "back": "Two",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.playerThree": {
+    "of": "85a55ed48d6f",
+    "back": "Three",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.playerFour": {
+    "of": "37dcc74579d8",
+    "back": "Four",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.alone": {
+    "of": "16acb8258039",
+    "back": "Alone, against the clock: clear the whole layout.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.party.one": {
+    "of": "3a26caaaea97",
+    "back": "{who} take turns on one layout, a pair a turn, passing one device round; dragons and winds score most, and any seat can be a computer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{who}在同一个牌阵上轮流，每回合取一对，传着同一台设备玩；箭牌和风牌得分最高，任何座位都可以是机器人。"
+  },
+  "pcard.mj.party.other": {
+    "of": "3a26caaaea97",
+    "back": "{who} take turns on one layout, a pair a turn, passing one device round; dragons and winds score most, and any seat can be a computer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.shuffle": {
+    "of": "39422bfba148",
+    "back": "Shuffle",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.shuffleTitle": {
+    "of": "d7c06288e3a0",
+    "back": "Shuffle is for when no free pair is left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.status.one": {
+    "of": "0ed10dbb84ff",
+    "back": "{tiles} tiles left, {count} pair free",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "剩{tiles}张牌，{count}对可取"
+  },
+  "pcard.mj.status.other": {
+    "of": "0ed10dbb84ff",
+    "back": "{tiles} tiles left, {count} pairs free",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.turn": {
+    "of": "a9c71652abbb",
+    "back": "{name} to take a pair.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.turnComputer": {
+    "of": "aed1b7610074",
+    "back": "{name} to take a pair…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.took": {
+    "of": "435a5173e761",
+    "back": "{name} took {pair} +{points}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.again": {
+    "of": "c848d022916f",
+    "back": ", and goes again",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.wins": {
+    "of": "8dc093177494",
+    "back": "{name} wins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.share": {
+    "of": "e31d8f657dad",
+    "back": "{names} tie for the win.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.endAsk": {
+    "of": "196e44b7df07",
+    "back": "End it for everybody? It is not kept.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.seatTitle": {
+    "of": "865ddea03702",
+    "back": "{wind} seat",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.computerPlays": {
+    "of": "487d9cec10ae",
+    "back": "A computer plays the {wind} seat",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.seatNameAria": {
+    "of": "105fb6dbfe09",
+    "back": "The {wind} seat's name",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.replacing": {
+    "of": "90cde14b7ee9",
+    "back": "Beginning forgets the table game this browser is keeping.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.nobody": {
+    "of": "8ea26cf42955",
+    "back": "At least one seat is a person's.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.start": {
+    "of": "d2bb025a2e51",
+    "back": "Start",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.pointsAria": {
+    "of": "89e35e662a1e",
+    "back": "Points",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.continueGame": {
+    "of": "e094a904eddf",
+    "back": "Continue the table game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.stock": {
+    "of": "cd924ef9eb1f",
+    "back": "The stock",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.stockCount.one": {
+    "of": "bb1d06122a9d",
+    "back": "The stock: {count} card. Turn {turn}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "备用牌堆：{count}张牌。每次翻{turn}张"
+  },
+  "pcard.pile.stockCount.other": {
+    "of": "bb1d06122a9d",
+    "back": "The stock: {count} cards. Turn {turn}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.waste": {
+    "of": "01bc89516a8a",
+    "back": "The waste",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.foundation": {
+    "of": "0b84200aac60",
+    "back": "The {suit} foundation",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.column": {
+    "of": "5064d31dd01b",
+    "back": "Column {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.freeCell": {
+    "of": "5592b0ea4c00",
+    "back": "Free cell {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.faceDown": {
+    "of": "e219fe6c56c9",
+    "back": "a face-down card",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.empty": {
+    "of": "56f77ef3495b",
+    "back": "{pile}: empty",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.stockDeals.one": {
+    "of": "be851350cdec",
+    "back": "The stock: {count} deal left. Deal a card to every column",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "备用牌堆：还剩{count}次发牌。给每一列发一张牌"
+  },
+  "pcard.pile.stockDeals.other": {
+    "of": "be851350cdec",
+    "back": "The stock: {count} deals left. Deal a card to every column",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.runNot": {
+    "of": "36af4846fa10",
+    "back": "Run {n}: not made yet",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.pile.runMade": {
+    "of": "8b7dea84e786",
+    "back": "Run {n}: the {suit}, made",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.card.name": {
+    "of": "8d2e464cd520",
+    "back": "{rank} of {suit}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.suit.spades": {
+    "of": "437a8ad7ff48",
+    "back": "spades",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.suit.hearts": {
+    "of": "d52c7dd3bd22",
+    "back": "hearts",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.suit.diamonds": {
+    "of": "2753766d18e2",
+    "back": "diamonds",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.suit.clubs": {
+    "of": "b27207e6a363",
+    "back": "clubs",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.rank.ace": {
+    "of": "559aead08264",
+    "back": "ace",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.rank.jack": {
+    "of": "6da43b944e49",
+    "back": "jack",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.rank.queen": {
+    "of": "4ae81572f06e",
+    "back": "queen",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.rank.king": {
+    "of": "86be9a55762d",
+    "back": "king",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.blocked": {
+    "of": "402b481292a8",
+    "back": "blocked",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pcard.mj.layoutAria.one": {
+    "of": "9770c3e00969",
+    "back": "Mahjong layout, {count} tile left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "麻将消除牌阵，剩{count}张牌"
+  },
+  "pcard.mj.layoutAria.other": {
+    "of": "9770c3e00969",
+    "back": "Mahjong layout, {count} tiles left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "pcard": {
+    "replay": {
+      "dealt": "처음 나눈 그대로의 카드 배치예요.",
+      "stepped": "슬라이더로 처음 나눈 순간부터 마지막 카드가 파운데이션에 올라갈 때까지 한 단계씩 넘겨 보세요.",
+      "givenUp": "여기서 포기했어요. 어떻게 여기까지 왔는지 거꾸로 넘겨 보세요."
+    },
+    "score": {
+      "vegas": "베이거스 {score}",
+      "score": "점수 {score}"
+    },
+    "dealsAria": "나눠 주기",
+    "scoreAria": "점수",
+    "mj": {
+      "freeAria": "꺼낼 수 있는 타일",
+      "findAria": "찾기",
+      "playersAria": "플레이어",
+      "bonusAria": "꽃과 계절",
+      "playerOne": "솔리테어",
+      "playerTwo": "두 명",
+      "playerThree": "세 명",
+      "playerFour": "네 명",
+      "alone": "혼자서, 시계와 겨루며 배치 전체를 치우세요.",
+      "party": "{quantity, plural, other {{who}이서 기기 하나를 돌려 가며 같은 배치에서 한 차례에 한 쌍씩 가져가요. 삼원패와 풍패의 점수가 가장 높고, 어느 자리든 컴퓨터로 채울 수 있어요.}}",
+      "shuffle": "섞기",
+      "shuffleTitle": "가져갈 수 있는 쌍이 없을 때 섞을 수 있어요",
+      "status": "{quantity, plural, other {남은 타일 {tiles}개 · 가져갈 수 있는 쌍 {count}개}}",
+      "turn": "{name}의 차례예요. 한 쌍을 가져가세요.",
+      "turnComputer": "{name}의 차례: 한 쌍을 가져가는 중…",
+      "took": "{name}: {pair} 가져감 +{points}",
+      "again": ", 한 번 더 해요",
+      "wins": "{name}의 승리예요.",
+      "share": "{names}의 공동 승리예요.",
+      "endAsk": "모두의 게임을 여기서 끝낼까요? 진행 상황은 저장되지 않아요.",
+      "seatTitle": "{wind} 자리",
+      "computerPlays": "컴퓨터가 {wind} 자리를 맡아요",
+      "seatNameAria": "{wind} 자리 이름",
+      "replacing": "시작하면 이 브라우저에 저장된 다인용 게임이 사라져요.",
+      "nobody": "사람이 한 명 이상 참여해야 해요.",
+      "start": "시작",
+      "pointsAria": "점수",
+      "continueGame": "다인용 게임 이어하기",
+      "blocked": "막힘",
+      "layoutAria": "{quantity, plural, other {마작 배치, 남은 타일 {count}개}}"
+    },
+    "pile": {
+      "stock": "스톡",
+      "stockCount": "{quantity, plural, other {스톡: 카드 {count}장. {turn}장씩 넘기기}}",
+      "waste": "넘긴 카드 더미",
+      "foundation": "{suit} 파운데이션",
+      "column": "{n}번 열",
+      "freeCell": "프리셀 {n}",
+      "faceDown": "뒷면 카드 한 장",
+      "empty": "{pile}: 비어 있음",
+      "stockDeals": "{quantity, plural, other {스톡: {count}번 남음. 모든 열에 카드를 한 장씩 나눠요}}",
+      "runNot": "{n}번째 런: 아직 완성 안 됨",
+      "runMade": "{n}번째 런: {suit}, 완성"
+    },
+    "card": {
+      "name": "{suit} {rank}"
+    },
+    "suit": {
+      "spades": "스페이드",
+      "hearts": "하트",
+      "diamonds": "다이아몬드",
+      "clubs": "클럽"
+    },
+    "rank": {
+      "ace": "에이스",
+      "jack": "잭",
+      "queen": "퀸",
+      "king": "킹"
+    }
+  }
+}

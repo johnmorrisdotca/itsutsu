@@ -1,0 +1,25 @@
+{
+  "rating": {
+    "tierUnratedNote": "Weniger als vier gewertete Partien.",
+    "tierProvisionalNote": "Die Wertung kann sich noch stark ändern.",
+    "tierEstablishedNote": "Zwanzig gewertete Partien oder mehr.",
+    "streakWon": "{count} in Folge gewonnen.",
+    "streakLost": "{count} in Folge verloren.",
+    "streakDrawn": "{count} Remis in Folge.",
+    "refusedWord": "Zählt nicht",
+    "willNotCount": "Diese Partie ist ungewertet",
+    "didNotCount": "Diese Partie blieb ungewertet",
+    "refusalUnnamed": "Diese Partie zählt nur für die Wertung, wenn beiden Plätzen ein Name zugeordnet ist. Hier fehlt ein Name.",
+    "refusalUnnamedShort": "Zählt nicht – ein Platz hat keinen Namen",
+    "refusalOnePlayer": "Beide Plätze gehören derselben Person. Die Partie bleibt im Verlauf und lässt sich nachspielen. Sie ist ungewertet, denn für eine gewertete Partie sind zwei verschiedene Spielende nötig.",
+    "refusalOnePlayerShort": "Zählt nicht – eine Person",
+    "refusalKeptRecord": "Einer dieser Namen gehört zu einem Eintrag aus der Zeit vor dieser Seite, unter dem hier niemand spielt. Die Partie wird abgelegt, aber die Rangliste bleibt unberührt.",
+    "refusalKeptRecordShort": "Zählt nicht – ein aufbewahrter Eintrag",
+    "refusalHotSeat": "Beide Plätze wurden an einem Bildschirm gespielt, deshalb gibt es keine Möglichkeit, Sie beide anhand einer Anmeldung zu unterscheiden. Eine Wertung ist ein Austausch zwischen zwei getrennten Spielenden, und eine Partie mit weitergegebenem Gerät kann der Seite keinen liefern – wie auch immer die beiden Namen lauten.",
+    "refusalHotSeatShort": "Zählt nicht – ein Bildschirm",
+    "refusalHandicap": "Eine Seite hat eine Vorgabe genommen, deshalb spielen Sie beide nicht nach denselben Regeln. Eine Wertung ist ein Austausch zwischen zwei Spielenden zu gleichen Bedingungen, und eine Partie mit Vorgabe kann der Seite keinen liefern – deshalb wird sie abgelegt und kann wie jede andere nachgespielt werden, aber keine Wertung ändert sich.",
+    "refusalHandicapShort": "Zählt nicht – eine Vorgabe",
+    "refusalHeadStart": "Eine Seite hat einen Vorsprung, deshalb spielen Sie beide nicht zu gleichen Bedingungen. Eine Wertung ist ein Austausch zwischen zwei Spielenden zu gleichen Bedingungen, und eine Partie mit Vorsprung kann der Seite keinen liefern – deshalb wird sie abgelegt und kann wie jede andere nachgespielt werden, aber keine Wertung ändert sich.",
+    "refusalHeadStartShort": "Zählt nicht – ein Vorsprung"
+  }
+}

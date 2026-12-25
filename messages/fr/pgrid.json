@@ -1,0 +1,130 @@
+{
+  "pgrid": {
+    "hitofude": {
+      "label": "Plateau Hitofude, {size} sur {size}. {howTo}",
+      "howTo": "Faites glisser depuis 1, ou touchez une case voisine du bout de la ligne. Faites glisser en arrière, ou touchez la ligne, pour en effacer une partie.",
+      "next": "Prochain nombre : {number}.",
+      "left": "{quantity, plural, one {{count} case encore à remplir.} other {{count} cases encore à remplir.}}",
+      "tooSoon": "Il reste des cases à remplir avant d’atteindre le dernier nombre. Reprenez votre tracé pour passer d’abord par ces cases.",
+      "step": "la ligne l’a atteinte"
+    },
+    "check": {
+      "noneWrong": "Aucune erreur jusqu’ici",
+      "okFilled": "Tout est rempli correctement.",
+      "okStones": "Chaque pierre est juste.",
+      "okBridges": "Chaque pont est tracé et juste.",
+      "okSquares": "Toutes les cases à noircir sont bien noircies.",
+      "okPlace": "Tout est en place.",
+      "okJirai": "Chaque case sûre est découverte.",
+      "wrongCell": "{quantity, plural, one {{count} case est erronée} other {{count} cases sont erronées}}",
+      "wrongStone": "{quantity, plural, one {{count} pierre est erronée} other {{count} pierres sont erronées}}",
+      "wrongBridge": "{quantity, plural, one {{count} pont est erroné} other {{count} ponts sont erronés}}",
+      "wrongSquare": "{quantity, plural, one {{count} case est erronée} other {{count} cases sont erronées}}",
+      "wrongRectangle": "{quantity, plural, one {{count} rectangle est erroné} other {{count} rectangles sont erronés}}",
+      "wrongBulb": "{quantity, plural, one {{count} ampoule est erronée} other {{count} ampoules sont erronées}}",
+      "wrongLine": "{quantity, plural, one {{count} ligne est erronée} other {{count} lignes sont erronées}}",
+      "wrongFlag": "{quantity, plural, one {{count} drapeau est erroné} other {{count} drapeaux sont erronés}}",
+      "noFlagWrong": "Aucun drapeau n’est erroné",
+      "leftFill": "Reste à remplir : {count}",
+      "leftDraw": "Reste à tracer : {count}",
+      "leftShade": "Reste à noircir : {count}",
+      "leftPlace": "Reste à placer : {count}",
+      "leftRows": "{quantity, plural, one {{count} rangée sans pierre} other {{count} rangées sans pierre}}",
+      "leftUncover": "{quantity, plural, one {{count} case sûre encore à découvrir} other {{count} cases sûres encore à découvrir}}"
+    },
+    "num": {
+      "fullNotRight": "Toutes les cases sont remplies, mais la solution est inexacte.",
+      "tap": "Touchez une case, puis un nombre.",
+      "clear": "effacer la case"
+    },
+    "bw": {
+      "fullNotRight": "Chaque case contient une pierre, et ce n’est pas encore juste.",
+      "tap": "Touchez une fois pour poser une pierre noire, deux fois pour une blanche, trois fois pour vider la case."
+    },
+    "hs": {
+      "fullNotRight": "Une pierre dans chaque rangée, et ce n’est pas encore juste.",
+      "tap": "Touchez une fois pour poser une pierre, deux fois pour mettre une croix, trois fois pour vider la case."
+    },
+    "lines": {
+      "press": "Lignes",
+      "says": "Une ligne partant de chaque pierre le long de sa rangée et de sa colonne. Compte pour un indice."
+    },
+    "step": {
+      "several": "plusieurs cases",
+      "at": "rangée {row}, colonne {column} : {what}",
+      "hLine": "ligne horizontale {row}, colonne {column}",
+      "vLine": "rangée {row}, ligne verticale {column}",
+      "cleared": "effacée",
+      "stone": "une pierre",
+      "cross": "une croix",
+      "black": "noire",
+      "white": "blanche",
+      "island": "île {count}",
+      "flag": "un drapeau",
+      "covered": "couverte",
+      "blank": "découverte, vide",
+      "uncovered": "découverte, {count}"
+    },
+    "pencil": {
+      "label": "Casse-tête {thing}, {size} sur {size}. {howTo}",
+      "remove": "Retirer",
+      "removeSays": "Touchez un rectangle pour l’enlever."
+    },
+    "jirai": {
+      "neighbours": "Voisinage",
+      "shape": "Forme",
+      "wrapOnly": "Les bords liés n’acceptent qu’un rectangle",
+      "shapeLeast": "Une forme demande un plateau d’au moins {size}×{size}",
+      "flag": "Drapeau",
+      "wrongFlag": "{where} : un drapeau erroné"
+    },
+    "note": {
+      "tobiishiFinished": "Comment cela s’est terminé : un seul pion restant, dans le but, par les sauts qui ont été faits.",
+      "tobiishiWorkedOut": "Résolu avant que ses sauts soient conservés. Chaque niveau a une solution, voici donc celle à partir de laquelle il a été créé.",
+      "tobiishiDealt": "Ses sauts sont gardés secrets, voici donc le plateau tel qu’il a été distribué.",
+      "meikyuuFinished": "Comment cela s’est terminé : la ligne tracée du départ jusqu’au but.",
+      "meikyuuWorkedOut": "Résolu avant que sa ligne soit conservée. Chaque labyrinthe du site a un seul chemin, voici donc ce chemin.",
+      "meikyuuDealt": "Sa ligne est gardée secrète, voici donc le labyrinthe tel qu’il a été distribué.",
+      "suidoFinished": "Comment cela s’est terminé : l’eau coule de la pompe jusqu’à tout ce qu’elle doit atteindre, et rien ne fuit.",
+      "suidoUnsolved": "Il s’est terminé sans être résolu, quand sa minuterie s’est épuisée : voici où il en était.",
+      "suidoWorkedOut": "Résolu avant que son plateau soit conservé. Chaque plateau du site a une seule solution, voici donc cette solution, déduite du casse-tête.",
+      "suidoDealt": "Son plateau terminé n’a pas été conservé, voici donc le plateau tel qu’il a été distribué.",
+      "replay": "Revenez en arrière avec le curseur de lecture : du départ jusqu’à la solution.",
+      "finished": "Ses étapes n’ont pas été conservées, il montre donc comment il s’est terminé, sans rien à parcourir.",
+      "workedOut": "Résolu avant que sa grille soit conservée. Chaque casse-tête du site a une seule solution, voici donc cette solution, déduite du casse-tête.",
+      "dealt": "Sa grille terminée n’a pas été conservée, voici donc le casse-tête tel qu’il a été distribué.",
+      "unsolved": "Il s’est terminé sans être résolu, quand sa minuterie s’est épuisée : voici où il en était, et le curseur de lecture revient en arrière sur la façon dont il y est arrivé."
+    },
+    "finished": {
+      "thisPuzzle": "ce casse-tête",
+      "jirai": "Un plateau de Jirai terminé, tel qu’il se présentait à cette étape",
+      "puzzle": "Un casse-tête terminé, tel qu’il se présentait à cette étape"
+    },
+    "cell": {
+      "where": "rangée {row}, colonne {col}",
+      "empty": "vide",
+      "given": "donné",
+      "printed": "imprimé",
+      "cage": "une cage dont la somme est {sum}",
+      "blank": "vide",
+      "black": "noire",
+      "white": "blanche",
+      "region": "région {region}",
+      "stone": "pierre",
+      "cross": "croix"
+    },
+    "bridges": {
+      "island": "{where} : île {count}, {bridges}",
+      "has": "{quantity, plural, one {{count} pont} other {{count} ponts}}",
+      "full": "complète",
+      "over": "trop de ponts"
+    },
+    "tower": {
+      "top": "depuis le haut de la colonne {n}",
+      "bottom": "depuis le bas de la colonne {n}",
+      "left": "depuis la gauche de la rangée {n}",
+      "right": "depuis la droite de la rangée {n}",
+      "seen": "Tours vues {side} : "
+    }
+  }
+}

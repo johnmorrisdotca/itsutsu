@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "opening": "{opening} 開局",
+    "resignAllowed": "允許認輸",
+    "noResign": "不可認輸",
+    "handicap": "{colour}讓子",
+    "handicapWith": "{colour}讓子：{parts}",
+    "secondStone": "第二顆棋子 {where}",
+    "screen": "兩個座位都是你的：兩個人共用一個螢幕，在這台裝置上輪流下。",
+    "openingDecidesPosted": "第一批棋子落下後，由 {opening} 開局決定誰執哪一色。另一個座位已張貼，等人來接。",
+    "openingDecidesAgainst": "對手是 {against}。第一批棋子落下後，由 {opening} 開局決定誰執哪一色。",
+    "lotPosted": "建立對局時會抽籤決定誰執黑。",
+    "lotAgainst": "對手是 {against}。按下開始時會抽籤決定誰執黑。",
+    "settledPosted": "這個座位會開放給其他玩家。執哪一色，在建立對局時決定。",
+    "settledAgainst": "對手是 {against}。建立對局時會確定執哪一色。",
+    "seatedPosted": "你是{mine}，{order}。{theirs}的座位已張貼在遊戲頁面上，等人來接。",
+    "seatedAgainst": "對手是 {against}，執{theirs}；你是{mine}，{order}。",
+    "moveFirst": "先下",
+    "moveSecond": "後下",
+    "offerNote": "這是一個邀請：{them} 可以接受或拒絕，拒絕也不會有任何損失。",
+    "gameOn": "{name}，棋盤：{board}。",
+    "gameOnBlocked": "{name}，棋盤：{board}，星位已封鎖。",
+    "againstPlayer": "對手：{player}",
+    "againstHandOver": "對手：你把座位交給的人",
+    "computerNamed": "{name}（電腦）",
+    "postForAnyone": "公開座位"
+  }
+}

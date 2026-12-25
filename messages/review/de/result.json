@@ -1,0 +1,458 @@
+{
+  "result.decided": {
+    "of": "2047005dacc9",
+    "back": "{colour} wins",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.line": {
+    "of": "3c9d3ed90b50",
+    "back": "{who} completed a winning line.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.lineYou": {
+    "of": "f80abd62dd38",
+    "back": "You completed a winning line.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.captures": {
+    "of": "6854dafdf852",
+    "back": "{who} captured the required number of stones.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.capturesYou": {
+    "of": "8b9a38f6f76a",
+    "back": "You captured the required number of stones.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.time": {
+    "of": "e3712a3a2b26",
+    "back": "{who} ran out of time.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.timeYou": {
+    "of": "cc5e5bbbd633",
+    "back": "You ran out of time.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.resign": {
+    "of": "7fef120c4c60",
+    "back": "{who} resigned.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.resignYou": {
+    "of": "7f83c36bb628",
+    "back": "You resigned.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.trap": {
+    "of": "1b44a71b3841",
+    "back": "{who} had no way out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.trapYou": {
+    "of": "3d60e74d33ef",
+    "back": "You had no way out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.square": {
+    "of": "bbc7d18e63bb",
+    "back": "{who} made the winning square.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.squareYou": {
+    "of": "a9a73583521c",
+    "back": "You made the winning square.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.full": {
+    "of": "88520b26a9af",
+    "back": "{who} led when the board filled.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.fullYou": {
+    "of": "42ff2820819a",
+    "back": "You led when the board filled.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.count": {
+    "of": "8c5a1a41addd",
+    "back": "{who} had more discs at the end.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.countYou": {
+    "of": "005c02c723de",
+    "back": "You had more discs at the end.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.camp": {
+    "of": "74c71bf75510",
+    "back": "{who} filled the far camp first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.campYou": {
+    "of": "d42fa64a90f3",
+    "back": "You filled the far camp first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.connection": {
+    "of": "8ab5960e1444",
+    "back": "{who} joined both sides of the board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.connectionYou": {
+    "of": "e8a0238400e1",
+    "back": "You joined both sides of the board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.blocked": {
+    "of": "33093fcfe19f",
+    "back": "{who} had no move left.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.blockedYou": {
+    "of": "4b95ee928a57",
+    "back": "You had no move left.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.territory": {
+    "of": "dccc08102de4",
+    "back": "{who} enclosed more territory.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.territoryYou": {
+    "of": "cba6820859ec",
+    "back": "You enclosed more territory.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.noProgressRacing": {
+    "of": "ee6beed7df7e",
+    "back": "Within the allowed number of turns, nobody moved a piece closer to the goal.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.noProgressTaking": {
+    "of": "81d5d1e0928f",
+    "back": "Nothing was taken and no man moved for longer than its rules allow.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.reached": {
+    "of": "2363eba89524",
+    "back": "{who} reached the far row.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.reachedYou": {
+    "of": "5d18926e2a04",
+    "back": "You reached the far row.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.joined": {
+    "of": "fd89dd29cff0",
+    "back": "{who} joined all their men into one group.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.joinedYou": {
+    "of": "3bc246e561e1",
+    "back": "You joined all your men into one group.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.reduced": {
+    "of": "89730d7c00d9",
+    "back": "{who} left the other side with only two stones.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.reducedYou": {
+    "of": "cbe55c9e0365",
+    "back": "You left the other side with only two stones.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.noProgressMilling": {
+    "of": "7dc59ee8ae77",
+    "back": "Nobody laid or took a man for longer than the rules allow.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.noProgressPlacing": {
+    "of": "fea1e5a5a8a7",
+    "back": "Every piece was down, and the sliding went on longer than its rules allow.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.noMoves": {
+    "of": "e4f47dfd988c",
+    "back": "Neither side had a move left.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.repetition": {
+    "of": "800b808a8ca9",
+    "back": "The same position came round again, with the same side to move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.endgameCount": {
+    "of": "504c2f104f19",
+    "back": "The ending was not won within the moves its rules allow.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.length": {
+    "of": "9fc754e56647",
+    "back": "The game ran to the length it was given.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.bothLines": {
+    "of": "0c7f70ea225d",
+    "back": "Both made a line at once.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.boardFull": {
+    "of": "ee52a6302940",
+    "back": "The board filled with nobody winning.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.draw": {
+    "of": "25dae6585d5e",
+    "back": "Neither side won.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.scorePairs": {
+    "of": "e2b817c9b2b9",
+    "back": "Pairs captured",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.scoreDiscs": {
+    "of": "d3196eb9676b",
+    "back": "Discs",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.scoreArea": {
+    "of": "6fd004361a22",
+    "back": "Area",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.scoreLine": {
+    "of": "719960890d77",
+    "back": "{label}: {black} {blackScore} · {white} {whiteScore}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.rematch": {
+    "of": "3bdaca951744",
+    "back": "Rematch",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.again": {
+    "of": "10a00075734f",
+    "back": "Play again",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.newGame": {
+    "of": "7e1618a52f03",
+    "back": "New game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.review": {
+    "of": "56a43a215c87",
+    "back": "Review the moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.close": {
+    "of": "b808f6e97075",
+    "back": "Close",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.xp": {
+    "of": "378526a2d683",
+    "back": "+{points} XP from this game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.rating": {
+    "of": "21fe32702968",
+    "back": "Rating {mine} · opponent {theirs}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.levelUp": {
+    "of": "517c0aeba361",
+    "back": "Level-up: {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.nextLevel": {
+    "of": "fb5f1c199940",
+    "back": "Next level: {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.waiting.one": {
+    "of": "9a1d8b1771ac",
+    "back": "Your move in 1 game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "result.waiting.other": {
+    "of": "b8aa795d6630",
+    "back": "Your move in {count} games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "opening": "{opening} opening",
+    "resignAllowed": "Resigning allowed",
+    "noResign": "No resigning",
+    "handicap": "{colour} handicap",
+    "handicapWith": "{colour} handicap: {parts}",
+    "secondStone": "second stone {where}",
+    "screen": "Both seats are yours: two people at one screen, taking turns on this device.",
+    "openingDecidesPosted": "The {opening} opening decides who plays which colour, once the first stones are down. The other seat is posted for whoever answers it.",
+    "openingDecidesAgainst": "Against {against}. The {opening} opening decides who plays which colour, once the first stones are down.",
+    "lotPosted": "Who plays black is drawn by lot as the game is made.",
+    "lotAgainst": "Against {against}. Who plays black is drawn by lot as you press Start.",
+    "settledPosted": "The seat is posted for whoever answers it; the colours are settled when the game is made.",
+    "settledAgainst": "Against {against}. The colours are settled when the game is made.",
+    "seatedPosted": "You are {mine} and {order}. The {theirs} seat is posted on the games page for whoever answers it.",
+    "seatedAgainst": "Against {against}, who plays {theirs}; you are {mine} and {order}.",
+    "moveFirst": "move first",
+    "moveSecond": "move second",
+    "offerNote": "This is an offer: {them} can accept or decline it, and declining costs nobody anything.",
+    "gameOn": "{name} on {board}.",
+    "gameOnBlocked": "{name} on {board}, with the star points blocked.",
+    "againstPlayer": "Against {player}",
+    "againstHandOver": "Against whoever you hand the seat to",
+    "computerNamed": "{name} (a computer)",
+    "postForAnyone": "Post the seat for anyone"
+  }
+}

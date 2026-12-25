@@ -1,0 +1,1786 @@
+{
+  "pset.options": {
+    "of": "81db3b5709d0",
+    "back": "Options",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.level": {
+    "of": "ee50666c457d",
+    "back": "Level",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.notOffered": {
+    "of": "a77ea94ff37d",
+    "back": "Not offered at {size}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.noLevelAt": {
+    "of": "6290bc78aed2",
+    "back": "With {size}×{size} a puzzle of level {level} cannot be made",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.strict": {
+    "of": "c7ab3def67a9",
+    "back": "Strict",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.free": {
+    "of": "162d92c98acd",
+    "back": "Free",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.strictBlurb": {
+    "of": "29dfe3af85b7",
+    "back": "Every letter found must be played again, a green one in its place.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.freeBlurb": {
+    "of": "07b82c1ae905",
+    "back": "Any word may be guessed, whatever the last ones found.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.howDrawn": {
+    "of": "5b63d9cedf1b",
+    "back": "How the grid is drawn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.checks": {
+    "of": "d3b4f171e562",
+    "back": "Checks",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.hints": {
+    "of": "1464cceb759f",
+    "back": "Hints",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.hintsOn": {
+    "of": "1464cceb759f",
+    "back": "Hints",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.hintsOff": {
+    "of": "4bcae46afbf2",
+    "back": "No hints",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.raceCouldNotMake": {
+    "of": "8a2ebac35b19",
+    "back": "The site could not make the race.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.couldNotReach": {
+    "of": "3a6e65dd26e4",
+    "back": "The site could not be reached.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.racePassAndPlay": {
+    "of": "93181906f96b",
+    "back": "Pass and play is on this device; a race is between two members on two.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.raceNeedsAccount": {
+    "of": "f486b06dc25f",
+    "back": "A race is between two members; this session has no account yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.friendNeedsAccount": {
+    "of": "0e1af9967956",
+    "back": "Starting with a friend needs an account.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.clock": {
+    "of": "d0ec9e1607c1",
+    "back": "Clock",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.clockOwnMeasure": {
+    "of": "658c20889ed1",
+    "back": "{name} keeps its own measure of how you did, so it is played with no clock.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.col.puzzle": {
+    "of": "a7d3a975e5e9",
+    "back": "Puzzle",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.col.time": {
+    "of": "112f861342a8",
+    "back": "Time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.col.points": {
+    "of": "55a18e3a79c7",
+    "back": "Points",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.col.when": {
+    "of": "f44c613faa05",
+    "back": "When",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.col.guesses": {
+    "of": "3a32ca0d5d6d",
+    "back": "Guesses",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.col.swaps": {
+    "of": "0e33bc909f9b",
+    "back": "Swaps",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.col.moves": {
+    "of": "b40251303944",
+    "back": "Moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.col.replay": {
+    "of": "3ffa4f770751",
+    "back": "Replay",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.link.leaderboard": {
+    "of": "1fc9c0613e26",
+    "back": "leaderboard",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.link.playOne": {
+    "of": "680c8aec4219",
+    "back": "play one",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.link.justMine": {
+    "of": "e7adce6c6205",
+    "back": "just mine",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.link.fastestHere": {
+    "of": "0b60c8806d4d",
+    "back": "fastest here",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.link.everybodys": {
+    "of": "bd20f6b4667c",
+    "back": "everybody's solves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.link.rules": {
+    "of": "342a6f5c0dec",
+    "back": "rules",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.link.yourSolves": {
+    "of": "916a6a0d1035",
+    "back": "your solves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.title": {
+    "of": "a26dc69590f7",
+    "back": "{name} · All solves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.allSolves": {
+    "of": "60847033bfd4",
+    "back": "All solves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.lead": {
+    "of": "2d4b1fdd2562",
+    "back": "Every solve of it kept here, by everybody. Open a time to watch that solve again, step by step.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.filteredBy": {
+    "of": "1a521db19829",
+    "back": "Filtered by",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.stopNarrowing": {
+    "of": "7360756537a7",
+    "back": "Stop narrowing to {label}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.remove": {
+    "of": "f8c9602a0287",
+    "back": "— remove",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.sort": {
+    "of": "e3ce4d37d09b",
+    "back": "Sort:",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.newestFirst": {
+    "of": "826280b15eb8",
+    "back": "newest first",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.fastestFirst": {
+    "of": "62714ddf9bde",
+    "back": "fastest first",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.tallyHead": {
+    "of": "9717a03eb041",
+    "back": " from {puzzles}{when}: each puzzle counts once, at its best, and the rows marked",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.tallyTail": {
+    "of": "f908f856eb4f",
+    "back": " are the ones counted.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.withStar": {
+    "of": "28074fe53831",
+    "back": "with a star",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.inWhen": {
+    "of": "f999272ccccf",
+    "back": " in {when}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.previous": {
+    "of": "18de8f657ff7",
+    "back": "← Previous",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.next": {
+    "of": "17fd6b8557d4",
+    "back": "Next →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.page": {
+    "of": "19e1f8cc434f",
+    "back": "Page {page} of {pages}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.yourSolvesChip": {
+    "of": "58b412b31846",
+    "back": "Your solves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.theirSolvesChip": {
+    "of": "b83e43002941",
+    "back": "{name}'s solves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.solvedFastest": {
+    "of": "c1a125937861",
+    "back": "Solved, fastest first",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.noMatch": {
+    "of": "747e9b09501c",
+    "back": "No solves match what this record is narrowed to.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.nobody": {
+    "of": "1b835c842b18",
+    "back": "Nobody has solved this here yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.playOneArrow": {
+    "of": "64f2a290295a",
+    "back": "Play one →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.beFirstArrow": {
+    "of": "15f3644116c0",
+    "back": "Be the first →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.race": {
+    "of": "9e334420f8c1",
+    "back": "race",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.helped": {
+    "of": "46a6cd3132c1",
+    "back": "helped",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.rec.counted": {
+    "of": "55d6eac09539",
+    "back": "Counted in the points above",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.gotThrough": {
+    "of": "bed1dbe24a63",
+    "back": "Got through",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.caught": {
+    "of": "d3f6a811920c",
+    "back": "Caught",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.result": {
+    "of": "a71bc39fe3f3",
+    "back": "Result",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.theWord": {
+    "of": "b511d0776212",
+    "back": "The word",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.keptBackShort": {
+    "of": "66125773a559",
+    "back": "Kept back until tomorrow",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.level": {
+    "of": "ee50666c457d",
+    "back": "Level",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.time": {
+    "of": "112f861342a8",
+    "back": "Time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.countdown": {
+    "of": "8d972fc2b5ab",
+    "back": "Countdown",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.points": {
+    "of": "55a18e3a79c7",
+    "back": "Points",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.helpUsed": {
+    "of": "de3845162c6f",
+    "back": "Help used",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.none": {
+    "of": "265a0222634a",
+    "back": "None",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.finished": {
+    "of": "7b4a9395b9b0",
+    "back": "Finished",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.checksOf": {
+    "of": "fc224e810175",
+    "back": "{checks} of {allowed}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.levelBand": {
+    "of": "bb95f8032a2c",
+    "back": "{number}, {level}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.yours": {
+    "of": "64e6ae1471a4",
+    "back": "Yours",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.yourTitle": {
+    "of": "e66e6861510b",
+    "back": "Your {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.leadBy": {
+    "of": "fbf8c27577c3",
+    "back": "{outcome} by ",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.storyOf": {
+    "of": "e67a83fb7392",
+    "back": "· {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.word": {
+    "of": "b57f8d7339c9",
+    "back": "Word",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.solve": {
+    "of": "c7d72431d939",
+    "back": "Solve",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.playedOn": {
+    "of": "fdbb32efa222",
+    "back": "Played on {site} · ",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.keptBackFixed": {
+    "of": "676cfa13c42c",
+    "back": "This level is the same board for everybody, so how it was solved is kept back until you have solved it yourself. Here it is as it is dealt.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.keptBackToday": {
+    "of": "81e312038d51",
+    "back": "Today's puzzle is the same for everybody, so how it was solved is kept back until tomorrow, or until you have finished it yourself.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.playIt": {
+    "of": "562753198649",
+    "back": "Play it",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.playTodays": {
+    "of": "38e93750abef",
+    "back": "Play today's",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.race": {
+    "of": "102d4035568a",
+    "back": "Race",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.theRaceItWas": {
+    "of": "43750d1a93fd",
+    "back": "The race it was played in",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.allTheirs": {
+    "of": "371228531277",
+    "back": "All this person's games of {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.fastestSame": {
+    "of": "4d23bd9f1d6d",
+    "back": "Fastest times, equal {size} and level",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.onClock": {
+    "of": "50c219e1274c",
+    "back": " on the {clock}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.inMode": {
+    "of": "f199631c4547",
+    "back": " in {mode}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.allYours": {
+    "of": "58b383a97b07",
+    "back": "All your games of {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.solve.playAnother": {
+    "of": "9b3a53afe8ac",
+    "back": "Play another",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.me.lead.guest": {
+    "of": "ecec32723a79",
+    "back": "This page lists your own solves, and it does not know who you are yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.me.lead.words": {
+    "of": "1d33d9953b51",
+    "back": "Every word you have played, found or not, with your guesses and what each scored.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.me.lead.solves": {
+    "of": "1652a73f7f71",
+    "back": "Your solves of it, newest first, and your races.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.me.yourSolves": {
+    "of": "58b412b31846",
+    "back": "Your solves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.me.yourRaces": {
+    "of": "792eb45d102d",
+    "back": "Your races",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.me.none": {
+    "of": "64a6b436305b",
+    "back": "None yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.me.playOne": {
+    "of": "64f2a290295a",
+    "back": "Play one →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.me.playAFriend": {
+    "of": "4e79d9268035",
+    "back": "Play a friend →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.me.inARace": {
+    "of": "f204368d01f7",
+    "back": "in a race",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.me.against": {
+    "of": "d09b6c3f23fb",
+    "back": "{size} against {other}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.me.nobodyYet": {
+    "of": "7a33a5ce960b",
+    "back": "nobody yet",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.me.notOver": {
+    "of": "6263be94f1a4",
+    "back": "not over",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.me.nobodyWon": {
+    "of": "d9d4b3999601",
+    "back": "nobody won",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.me.youWon": {
+    "of": "0ab55db8d788",
+    "back": "you won",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.me.theyWon": {
+    "of": "c7085ab1ca4a",
+    "back": "they won",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.standings.title": {
+    "of": "773e03aa07df",
+    "back": "Leaderboard",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.standings.lead": {
+    "of": "fe34f669852d",
+    "back": "Everybody's points at it, all time and this month, then the fastest solves at every size and level. A solve on your own is timed by your browser; a race by the site.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.fast.heading": {
+    "of": "f0f9d2e0b1f1",
+    "back": "Fastest solves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.fast.shut": {
+    "of": "001bbe92a0ef",
+    "back": "Reading about {title} is open to anybody. Knowing who is fastest is the playing part of this site, and that needs an invitation.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.fast.every": {
+    "of": "289e0d0f7b51",
+    "back": "Every size and level →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.fast.nobody": {
+    "of": "1b835c842b18",
+    "back": "Nobody has solved this here yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.fast.beFirst": {
+    "of": "15f3644116c0",
+    "back": "Be the first →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.fast.everySolve": {
+    "of": "bda5f10a5688",
+    "back": "Every solve at this size and level, fastest first",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.fast.everySolveLink": {
+    "of": "1e17aba1a9ef",
+    "back": "· every solve →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.fast.nobodyYet": {
+    "of": "57c73d616de3",
+    "back": "nobody yet — be the first",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.fast.headStart": {
+    "of": "65b2958afeca",
+    "back": "head start",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.fast.hints": {
+    "of": "d7dde817b3ad",
+    "back": "hints",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.fast.watchAgain": {
+    "of": "eb58929dff54",
+    "back": "Watch this solve again, step by step",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.fast.replay": {
+    "of": "69f6db6440f8",
+    "back": "Replay ▸",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.fast.anySize": {
+    "of": "d554766d3245",
+    "back": "Any size",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.fast.nobodyOnClock": {
+    "of": "d6c07ca35b07",
+    "back": "nobody yet on the {clock} — be the first",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.points.heading": {
+    "of": "773e03aa07df",
+    "back": "Leaderboard",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.points.shut": {
+    "of": "0c34ccc427af",
+    "back": "Reading about {title} is open to anybody. Knowing who leads is the playing part of this site, and that needs an invitation.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.points.whole": {
+    "of": "adfe65aede26",
+    "back": "The whole board →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.points.gomoji": {
+    "of": "bad8593bf452",
+    "back": "Every letter you find scores, more the sooner and more in its place; the word itself more the bigger the board, and more for guesses left and speed. A word not found still scores its letters, and a head start costs {help}. Your best of each word counts.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.points.cardsFull": {
+    "of": "bc671dc71127",
+    "back": "{cell} for every card brought home, so every deal won scores {total}. Your best of each deal counts.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.points.spider": {
+    "of": "e56c83c52bc4",
+    "back": "{cell} for every card of both decks put into a run, so every deal won scores {total}. Your best of each deal counts.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.points.mahjong": {
+    "of": "04ebe2636cae",
+    "back": "{cell} a tile you take, −{help} a Hint. Your best of each deal counts.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.points.tobiishi": {
+    "of": "dccefa4e104f",
+    "back": "{cell} for every jump of a level's shortest way, so {sizes} points for a short, a medium or a long level. A level has no Check or Hint. Your best of each level counts.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.points.suido": {
+    "of": "2d04882872e8",
+    "back": "{cell} for every piece of pipe on the board, −{help} a Hint. Your best of each board counts.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.points.bridges": {
+    "of": "21f0b5fd21b0",
+    "back": "{cell} for each end of every bridge the answer has — every island's number, added up — and −{help} a Check or Hint. Your best of each puzzle counts.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.points.pictureLogic": {
+    "of": "ef53d302f1a1",
+    "back": "{cell} for every square of the grid, each one decided, shaded or empty, and −{help} a Check or Hint. Your best of each puzzle counts.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.points.pencil": {
+    "of": "ae4ce5803ba5",
+    "back": "{cell} for every cell of the grid the answer decides, and −{help} a Check or Hint. Your best of each puzzle counts.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.points.default": {
+    "of": "01596e4aa91f",
+    "back": "{cell} a cell you fill, −{help} a Check or Hint. Your best of each puzzle counts.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.lf.heading": {
+    "of": "ea1fd286db49",
+    "back": "Fastest on level {level}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.lf.nobody": {
+    "of": "92cd7bb45900",
+    "back": "Nobody has solved level {level} at {where} yet. The first time here is the one to beat.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.time.noLonger": {
+    "of": "05442c7b9f4e",
+    "back": "This solve is no longer kept",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.time.open": {
+    "of": "6907b9af7fec",
+    "back": "Open this solve",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.points.madeOf": {
+    "of": "0cd5cad5f759",
+    "back": "The solves these points were made of",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.mine.openSolve": {
+    "of": "19a47c1aed56",
+    "back": "Your {name}, which finished {ago}, as it ended",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.mine.points": {
+    "of": "e019a5a5e9a4",
+    "back": "points",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.mine.unitGuesses": {
+    "of": "59675592e33d",
+    "back": "guesses",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.mine.unitSwaps": {
+    "of": "07ad570d67b4",
+    "back": "swaps",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.mine.unitMoves": {
+    "of": "a1a4a814dd9a",
+    "back": "moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.mine.noHelp": {
+    "of": "266527829e51",
+    "back": "no help",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.mine.raceAt": {
+    "of": "dfa08e51ce6a",
+    "back": "Race at {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.mine.somebody": {
+    "of": "ceeda0e109e9",
+    "back": "somebody",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.mine.raceAgainst": {
+    "of": "1e7b7effa12e",
+    "back": "a race against ",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.mine.waitingOnYou": {
+    "of": "8cbd6d7344f1",
+    "back": ", waiting on you",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.mine.carryOn": {
+    "of": "3b1a77d430f7",
+    "back": "Carry on with {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.mine.soFar": {
+    "of": "846291567d1b",
+    "back": "{time} so far",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.mine.checks.one": {
+    "of": "7854833676f2",
+    "back": "one check",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.mine.checks.other": {
+    "of": "6052c6645f8c",
+    "back": "{count} checks",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.mine.hints": {
+    "of": "d7dde817b3ad",
+    "back": "hints",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.mine.strict": {
+    "of": "f32549b4a72a",
+    "back": "strict",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.mine.countdownLeft": {
+    "of": "fdf25b14c1c8",
+    "back": "{countdown}, {time} left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.mine.allLevels": {
+    "of": "268b96a8fa33",
+    "back": "All levels",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.front.picture": {
+    "of": "41494a9a5c1e",
+    "back": "A {title} puzzle in progress",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.front.todaysDeal": {
+    "of": "036ccb17c282",
+    "back": "Today's deal →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.front.todaysPuzzle": {
+    "of": "ffb9dd32aae1",
+    "back": "Today's puzzle →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.front.ourVersion": {
+    "of": "8d33a66efbaf",
+    "back": "Our version of {name}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.front.fullRules": {
+    "of": "5d2e328d10ae",
+    "back": "Full rules of {title}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.front.moreHeading": {
+    "of": "2845b9ce64c6",
+    "back": "More on this game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.front.rules": {
+    "of": "db8661d1e95a",
+    "back": "Rules",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.front.yourWords": {
+    "of": "374c2bb2411a",
+    "back": "Your words",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.front.pastDaily": {
+    "of": "ffc63cf04ac4",
+    "back": "Past daily words",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.front.background": {
+    "of": "dbb654a486a5",
+    "back": "Background",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.title": {
+    "of": "69aaff0ad1aa",
+    "back": "Race at {game}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.crumb": {
+    "of": "102d4035568a",
+    "back": "Race",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.checksEach.one": {
+    "of": "5bccf7ee9920",
+    "back": "one check each",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.checksEach.other": {
+    "of": "4dbd2069e973",
+    "back": "{count} checks each",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.faster": {
+    "of": "6a458442d1a3",
+    "back": "the faster correct solve wins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.seats": {
+    "of": "eec2fc5fe8fd",
+    "back": "The two seats",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.offeredTo": {
+    "of": "1ef48bed046a",
+    "back": "Offered to {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.aBuddy": {
+    "of": "b272b5a3cc18",
+    "back": "a buddy",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.open": {
+    "of": "b3b7a9421ed2",
+    "back": "The other seat, still open",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.host": {
+    "of": "c859f965f300",
+    "back": "The host",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.guest": {
+    "of": "8203c8df215e",
+    "back": "The guest",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.you": {
+    "of": "5eb91762a7b0",
+    "back": "(you)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.nobody": {
+    "of": "20f46bbeafc3",
+    "back": "Nobody has taken it yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.notStarted": {
+    "of": "62a728dfd584",
+    "back": "Not started.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.solvingSince": {
+    "of": "326f896b439e",
+    "back": "Solving since {time} UTC.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.solvedIn": {
+    "of": "8211c698306e",
+    "back": "Solved in {time}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.outOfGuesses": {
+    "of": "c51be617511e",
+    "back": "Out of guesses: no finish.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.gaveUp": {
+    "of": "903a853cb6f6",
+    "back": "Gave up: the sitting ran out with no finish.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.notOver": {
+    "of": "61d88e1569ef",
+    "back": "Not over yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.tie": {
+    "of": "b84b53063ffd",
+    "back": "Nobody won: a tie, or nobody finished.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.won": {
+    "of": "2cfed9f4b883",
+    "back": "{name} won.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.takeSeat": {
+    "of": "949a5504ba5f",
+    "back": "Take the seat and race →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.needsAccount": {
+    "of": "32bd0379971b",
+    "back": "A race is between two members, and this sign-in has no member account, so the seat was not taken.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.notYours": {
+    "of": "2d3e464c64c0",
+    "back": "This race is between the two people above. Start one of your own from {setup}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.setUp": {
+    "of": "ca1f5a400cd4",
+    "back": "the set-up",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.otherSeat": {
+    "of": "deb66b7b0701",
+    "back": "The other seat",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.sendLink": {
+    "of": "2ffd1ed6a63f",
+    "back": "Send this link to the person you are racing. Whoever opens it takes the other seat.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.message": {
+    "of": "d0d12ddec011",
+    "back": "Shall we compete at {game}? {url}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.starting": {
+    "of": "cc264e10724a",
+    "back": "Starting…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.startClock": {
+    "of": "a1a680e3de07",
+    "back": "Start my clock →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.refresh": {
+    "of": "fe5f6628c7b5",
+    "back": "Refresh",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.clockRuns": {
+    "of": "8df5719d2de4",
+    "back": "The clock runs from Start until your grid is right, in one sitting.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.noStart": {
+    "of": "e322ad623cff",
+    "back": "The site could not start your clock.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.noReach": {
+    "of": "3a6e65dd26e4",
+    "back": "The site could not be reached.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.noOffer": {
+    "of": "99786b4e4c75",
+    "back": "The site could not offer the race.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.offerNone": {
+    "of": "e5e1e6c6304a",
+    "back": "Or offer it to a buddy by name, once you have one: add them from their page.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.offerLabel": {
+    "of": "58d532abf2de",
+    "back": "Or offer it to a buddy",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.offering": {
+    "of": "774ad13f06f5",
+    "back": "Offering…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.offerSeat": {
+    "of": "6da727587f31",
+    "back": "Offer the seat",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.race.offerInstead": {
+    "of": "958fa7897007",
+    "back": "Offer it instead",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.crumb.setUp": {
+    "of": "12beb07b0d96",
+    "back": "Set up",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.crumb.play": {
+    "of": "b61eda6f4b63",
+    "back": "Play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.sizes.shorter": {
+    "of": "cf1e67dd1798",
+    "back": "← Shorter, from {size}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.sizes.longer": {
+    "of": "5ba719386f8d",
+    "back": "Longer, to {size} →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.words.settingsHeading": {
+    "of": "8df6be208602",
+    "back": "Languages and word lists",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.words.settingsNote": {
+    "of": "dbab316c02bc",
+    "back": "Chosen on the set-up. Each keeps its own words of the day, fastest times and record.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.words.daily": {
+    "of": "f4e2408d8def",
+    "back": "Daily words",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.words.leaderboard": {
+    "of": "773e03aa07df",
+    "back": "Leaderboard",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.words.gridDrawn": {
+    "of": "5b63d9cedf1b",
+    "back": "How the grid is drawn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.front.todaysWay": {
+    "of": "5c777520682f",
+    "back": "Today's puzzle: {way}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.board.pencil": {
+    "of": "f2dd22972e4a",
+    "back": "{game} board, {size} by {size}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pset.sizes.room": {
+    "of": "84a8a679874a",
+    "back": "Longer →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

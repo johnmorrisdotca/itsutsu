@@ -1,0 +1,7 @@
+{
+  "handicapoffer": {
+    "already": "{game}에서 이미 {colour}에게 적용되는 규칙이에요.",
+    "twoStones": "한 차례에 돌 두 개를 놓는 게임에서만 가능해요.",
+    "captures": "잡기가 있는 게임에서만 가능해요."
+  }
+}

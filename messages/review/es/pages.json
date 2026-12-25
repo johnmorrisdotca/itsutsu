@@ -1,0 +1,162 @@
+{
+  "pages.gamesWith": {
+    "of": "6718ab53d97d",
+    "back": "Games with",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.everyGame": {
+    "of": "39e1ad1aec68",
+    "back": "every game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.diceTitle": {
+    "of": "a79a550cafc0",
+    "back": "Dice roller",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.diceDescription": {
+    "of": "d49aba11de15",
+    "back": "Tap to roll one to ten dice, d4 to d100, with a bonus, advantage or disadvantage: the total, the exact odds, your roll history and your stats.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.diceIntro": {
+    "of": "b84bb55a5a90",
+    "back": "Korokoro {kanji}, the sound of dice tumbling: tap the felt to roll one to ten dice, from a d4 to a d100, and read the odds of what you threw. Your rolls stay on this device.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.diceAbout": {
+    "of": "c93d1dbd43ac",
+    "back": "Every roll comes from your device's cryptographic generator, so nobody, this site included, can predict or steer it; choose a seed under Randomness when a table wants to check a roll. Korokoro is open source under the MIT licence, on {github} and npm as {package}, for any site or game that wants dice.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.historyDescription": {
+    "of": "31b86c7a3235",
+    "back": "Every game played, with the stones in the order they were laid.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releasesTitle": {
+    "of": "6269d80114a4",
+    "back": "What's new",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releasesLead": {
+    "of": "70a8ad8f7317",
+    "back": "Newest first, in a player’s words. Read from the changelog itself, which is written in the same commit as the work, so this list cannot fall behind the site it describes. The edition you are being served is marked.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releasesNote": {
+    "of": "1dbb99dcc88c",
+    "back": "Every game is on {link}, and how each is played is under the game itself.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releasesOnePage": {
+    "of": "4996744bcb47",
+    "back": "one page",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releasesUnreadable": {
+    "of": "35e06b5a6d46",
+    "back": "The release history could not be read.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releases.one": {
+    "of": "81ca8d838780",
+    "back": "{count} release",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releases.other": {
+    "of": "7e89a84ff532",
+    "back": "{count} releases",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.releasesOlder": {
+    "of": "2b9c309c986f",
+    "back": "Older releases ({count})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.thisEdition": {
+    "of": "f126f37caece",
+    "back": "This edition",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.running": {
+    "of": "52cb51cf9a7c",
+    "back": "running {version}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.hideTime": {
+    "of": "58304b3b7c93",
+    "back": "Hide the time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.showTime": {
+    "of": "6e32d5b0e89b",
+    "back": "Show the time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pages.released": {
+    "of": "15b4c75db237",
+    "back": "Released {when}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

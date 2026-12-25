@@ -1,0 +1,714 @@
+{
+  "gamescreen.stones": {
+    "of": "c620907acb32",
+    "back": "Stones",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.grid": {
+    "of": "7e795dd6843a",
+    "back": "Grid",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.coordinates": {
+    "of": "b1fd9aa859e0",
+    "back": "Coordinates",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.moveNumbers": {
+    "of": "73123620018e",
+    "back": "Move numbers",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.moveNumbersHint": {
+    "of": "158aa73253ee",
+    "back": "Numbers the stones as a printed game record does.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.flipHint": {
+    "of": "20e4dc710eea",
+    "back": "Your own view: the far side of the board nearest you, letters and numbers with it. Nobody else's board moves.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.pieceColours": {
+    "of": "e2b5dfe1df10",
+    "back": "Piece colours",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.colourOf": {
+    "of": "3b975179b806",
+    "back": "{colour}'s colour",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.computer": {
+    "of": "ae3e8a6314d2",
+    "back": "Computer opponent",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.thinking": {
+    "of": "16102f048054",
+    "back": "thinking…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.playsAs": {
+    "of": "c638eb78e0a7",
+    "back": "Plays as",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.nobody": {
+    "of": "5f601e6c6da5",
+    "back": "Nobody — two people",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.strength": {
+    "of": "ee50666c457d",
+    "back": "Strength",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.computerNote": {
+    "of": "bf7faa81bc64",
+    "back": "Thinks on this device, so it can take seconds over a move instead of the quarter second a server reply allows. The game itself is still recorded, as any practice game is.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.botStopped": {
+    "of": "967e297669a6",
+    "back": "The bot stopped: {why}. Choose “Nobody” and back again to restart it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.botStoppedWhy": {
+    "of": "0a933cf5477d",
+    "back": "the bot stopped",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.toPlay": {
+    "of": "28bfcbace921",
+    "back": "{colour} to play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.draw": {
+    "of": "0b5021d805e6",
+    "back": "Draw",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.inspiredBy": {
+    "of": "358c666abb57",
+    "back": "Inspired by {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.undoOff": {
+    "of": "305a42484449",
+    "back": "Undo is switched off for this game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.resizeBigger": {
+    "of": "42ba75962a42",
+    "back": "{seat} wants a bigger board — {size}×{size}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.resizeSmaller": {
+    "of": "ab600f64d2f2",
+    "back": "{seat} wants a smaller board — {size}×{size}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.resizeNote": {
+    "of": "fc28e5c03f4a",
+    "back": "The stones keep their positions, and nobody loses a turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.helpFor": {
+    "of": "b4059c7db5f4",
+    "back": "{seat}, {message}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.hintLine": {
+    "of": "3d1ae284f58d",
+    "back": "{point} — {label}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.setUpTitle": {
+    "of": "d685ddb9bbfa",
+    "back": "Set up",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.firstStone": {
+    "of": "28dc81510763",
+    "back": "First stone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.alwaysBlack": {
+    "of": "15ef29b5e360",
+    "back": "{game} always opens with black.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.obstacles": {
+    "of": "c679a0266794",
+    "back": "Obstacles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.inARow": {
+    "of": "c59056e14148",
+    "back": "{count} in a row",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.allowUndo": {
+    "of": "a50e3d399445",
+    "back": "Allow taking moves back",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.allowUndoHint": {
+    "of": "843ba6c76309",
+    "back": "Switch off for a game where every stone is final.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.allowSkip": {
+    "of": "1266dcb05a32",
+    "back": "Allow skipping a turn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.allowSwap": {
+    "of": "8fcf2e697cf2",
+    "back": "Allow swapping colours",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.allowResize": {
+    "of": "3d242ca6b76a",
+    "back": "Allow resizing the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.length": {
+    "of": "d5a804455b33",
+    "back": "Length",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.analysis": {
+    "of": "6c97bc52f46d",
+    "back": "Analysis",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.hints": {
+    "of": "1464cceb759f",
+    "back": "Hints",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.warnBeforeThree": {
+    "of": "c8b4d4fae206",
+    "back": "Warn before a three forms",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.hintsPerPlayer": {
+    "of": "6bdb2787d652",
+    "back": "Hints per player",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.changingRule": {
+    "of": "32c4fdd09f8e",
+    "back": "Changing a rule starts a new game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.statMoves": {
+    "of": "b40251303944",
+    "back": "Moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.statTime": {
+    "of": "053502a7c3f2",
+    "back": "Time used",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.statLongest": {
+    "of": "378e27737ac8",
+    "back": "Longest think",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.statThreats": {
+    "of": "1b3de252af7a",
+    "back": "Threats ignored",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.statLosing": {
+    "of": "3e31a18b3ed6",
+    "back": "Losing moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.statHints": {
+    "of": "12132920df16",
+    "back": "Hints used",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.statsLine": {
+    "of": "d0440808c3a0",
+    "back": "{moves} · {time} at the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.winsOnTime": {
+    "of": "fe0d2852a3b4",
+    "back": "{who} wins on time",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.winsOnDiscs": {
+    "of": "1df7c1a9bde2",
+    "back": "{who} wins on discs, {black} to {white}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.winsCamp": {
+    "of": "13a0887752e6",
+    "back": "{who} wins: the far camp is full",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.winsTopBottom": {
+    "of": "daf0d97449ac",
+    "back": "{who} wins: top and bottom are joined",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.winsLeftRight": {
+    "of": "b76ee2f99851",
+    "back": "{who} wins: left and right are joined",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.winsBlocked": {
+    "of": "80a20e244b2f",
+    "back": "{who} won: the other side has no move left.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.winsResign": {
+    "of": "6b94ce29f6a9",
+    "back": "{who} wins by resignation",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.winsIn": {
+    "of": "6e4de8b34edf",
+    "back": "{who} wins in {moves}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.whoToPlay": {
+    "of": "9136f5cf13bc",
+    "back": "{who} to play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.fatalLine": {
+    "of": "9d4958b4b9b0",
+    "back": "{label} — {colour}, move {move}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.captureLine": {
+    "of": "4d6590af3662",
+    "back": "{label} · {black} {blackCount} · {white} {whiteCount} · {rule}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.handicapLead": {
+    "of": "de89eca53c71",
+    "back": "{lead}: {parts}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.homeOf": {
+    "of": "c22e58b34b66",
+    "back": "of {count} home",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.nextMove": {
+    "of": "fd977cc187f9",
+    "back": "Move {move}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.reviewingAt": {
+    "of": "33ecc6d45ab0",
+    "back": "{move} · reviewing {index} of {total}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.passAndPlay": {
+    "of": "6a7748ebde4a",
+    "back": "Pass and play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.sourcePractice": {
+    "of": "0d05187c5dc5",
+    "back": "On {site}: both sides are yours, and nothing here is rated",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.sourcePass": {
+    "of": "2431a4b9dce8",
+    "back": "Game played on {site}, at one screen",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.settingUp": {
+    "of": "c974861f6405",
+    "back": "Setting out the board…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.moveFormats": {
+    "of": "43f7d971b78e",
+    "back": "How the moves are written",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.historyAria": {
+    "of": "be25c531fd73",
+    "back": "What happens when a move is clicked",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.keys": {
+    "of": "fbcd126b7428",
+    "back": "Keys: R turns, F flips, S lays a single stone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.atLatestLine": {
+    "of": "5323ad0f2614",
+    "back": "{label} — move {move}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.reviewingLine": {
+    "of": "9a0bb1f6543d",
+    "back": "{label} — move {index} of {total}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.startsNewLine": {
+    "of": "dbbba5f04367",
+    "back": "Playing here starts a new line.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.branchDiscards.one": {
+    "of": "550084ddef68",
+    "back": "Playing {point} from here discards the 1 move that came after this position. This cannot be undone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.branchDiscards.other": {
+    "of": "c17e560729a9",
+    "back": "Playing {point} from here discards the {count} moves that came after this position. This cannot be undone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.resultDraw": {
+    "of": "0b5021d805e6",
+    "back": "Draw",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.resultUnfinished": {
+    "of": "fffe6d0a71c8",
+    "back": "Unfinished",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.resultYouWon": {
+    "of": "3418fbf4a671",
+    "back": "You won",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.resultYouLost": {
+    "of": "f8cf43c9e432",
+    "back": "You lost",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.flip": {
+    "of": "d4c9f25b2932",
+    "back": "Flip the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.boardGroup": {
+    "of": "bd78738c12a5",
+    "back": "Board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.openingNamed": {
+    "of": "b309f76cef2d",
+    "back": "{name} opening",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.rules": {
+    "of": "db8661d1e95a",
+    "back": "Rules",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.clock": {
+    "of": "d0ec9e1607c1",
+    "back": "Clock",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.drawFull": {
+    "of": "ebda34ea7b86",
+    "back": "Draw. The board is full.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.secondStone": {
+    "of": "54a0f93e613e",
+    "back": "second stone {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.practiceBoard": {
+    "of": "c5c10bfdf904",
+    "back": "Practice board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.players": {
+    "of": "a9fa23dfd4b8",
+    "back": "Players",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "gamescreen.stonesAsUsual": {
+    "of": "b652bb6b1780",
+    "back": "{colour} stones, as usual",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

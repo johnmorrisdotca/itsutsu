@@ -1,0 +1,1522 @@
+{
+  "pkumi.length.short": {
+    "of": "4ca8d4f77574",
+    "back": "Short",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.length.medium": {
+    "of": "a567bdaa1136",
+    "back": "Medium",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.length.full": {
+    "of": "088b27d0ed00",
+    "back": "Full",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.count.player.one": {
+    "of": "d38f40144815",
+    "back": "{count} player",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}位玩家"
+  },
+  "pkumi.count.player.other": {
+    "of": "d38f40144815",
+    "back": "{count} players",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.playersAria": {
+    "of": "991e63fe2920",
+    "back": "Players",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.solo": {
+    "of": "707a12369268",
+    "back": "One player: the solo game, with its clock and its leaderboard. Choose more to pass this device round.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.party": {
+    "of": "8b30c56933ba",
+    "back": "{count} players pass this device round, one bag, kept in this browser only.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.recommendDouble": {
+    "of": "fa97abd5f429",
+    "back": "Double, 288 tiles, is recommended for {from} or more.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.recommendFull": {
+    "of": "4a323e31aab3",
+    "back": "Full, all 144 tiles, is recommended for {from} or more.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.tooSmall.one": {
+    "of": "1f3873eaa1ac",
+    "back": "{what} is too small for {players}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{what}对{players}来说太小了。"
+  },
+  "pkumi.opts.tooSmall.other": {
+    "of": "1f3873eaa1ac",
+    "back": "{what} are too small for {players}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.tooFew": {
+    "of": "393bfb5ccd91",
+    "back": "{tiles} tiles cannot deal {players} hands of {size} and a round of draws ({needed})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.languageAria": {
+    "of": "9f6fee1aba17",
+    "back": "Language",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.english": {
+    "of": "d1648bacbc16",
+    "back": "English",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.japanese": {
+    "of": "cc2216f901a8",
+    "back": "Japanese · ひらがな",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.lengthAria": {
+    "of": "b3bfa31ec607",
+    "back": "Game length",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.setAria": {
+    "of": "dc85c177c59b",
+    "back": "Tile set",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.double": {
+    "of": "0eda8221b9a8",
+    "back": "Double",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.oneSet": {
+    "of": "b286e20ea80d",
+    "back": "One set",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.recommendedMark": {
+    "of": "f53696a0c014",
+    "back": ", recommended",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.diagonalsAria": {
+    "of": "7d2bebc94d76",
+    "back": "Diagonals",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.diagOn": {
+    "of": "7d2bebc94d76",
+    "back": "Diagonals",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.diagOff": {
+    "of": "facb0b674e51",
+    "back": "No diagonals",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.diagOnSays": {
+    "of": "e11d1f8380fe",
+    "back": "Three or more tiles in a line corner to corner must spell a word too, read downward.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.diagOffSays": {
+    "of": "eeed87b01c9e",
+    "back": "Words across and down only; tiles may touch at a corner.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.helpAria": {
+    "of": "40d33aa115c4",
+    "back": "Help",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.helpOn": {
+    "of": "40d33aa115c4",
+    "back": "Help",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.opts.helpOff": {
+    "of": "6970ef05a7b5",
+    "back": "No help",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tiles.heading": {
+    "of": "94e8cdc661f2",
+    "back": "The tiles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tiles.which": {
+    "of": "669dda4ee904",
+    "back": "Which set of tiles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tiles.setEnglish": {
+    "of": "3ffb45b959e3",
+    "back": "The English set",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tiles.setJapanese": {
+    "of": "293e5b007440",
+    "back": "The Japanese set",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tiles.summary.one": {
+    "of": "9d9c7d3d81ff",
+    "back": "{total} tiles in {kinds}. The most is {commonest}, {most} of them; the hard ones are {rarest}, only one of each.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{total}个字块，共{kinds}。最多的是{commonest}，有{most}个；最难的是{rarest}，每种只有一个。"
+  },
+  "pkumi.tiles.summary.other": {
+    "of": "46cb21c85fd0",
+    "back": "{total} tiles in {kinds}. The most is {commonest}, {most} of them; the hard ones are {rarest}, only {count} of each.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tiles.formAria": {
+    "of": "3d1a95b43411",
+    "back": "{glyph}, {count} in the set. Show every form it plays as.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tiles.wildLetter": {
+    "of": "b0096f4c73d9",
+    "back": "The wild tile stands in for some of a game's tiles, most at easy and none at hard: it is any letter you choose, and you can change your mind.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tiles.wildKana": {
+    "of": "63c313d98b08",
+    "back": "The wild tile stands in for some of a game's tiles, most at easy and none at hard: it is any kana you choose, and you can change your mind.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tiles.howMany": {
+    "of": "7a1d52ce7946",
+    "back": "How many tiles a game takes",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tiles.colLength": {
+    "of": "fcd53935fd79",
+    "back": "Length",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tiles.colTiles": {
+    "of": "94e8cdc661f2",
+    "back": "Tiles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tiles.colDouble": {
+    "of": "f6539f8d792f",
+    "back": "Double set",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tiles.colWild": {
+    "of": "dd785f25b0e2",
+    "back": "Wild at easy · medium · hard",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tiles.foot": {
+    "of": "02b6c040856b",
+    "back": "With the {classic}-tile hand. A Short game from the {quick}-tile hand is {quickShort} tiles. The Double set is two English sets together; Japanese plays one.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tiles.toFront": {
+    "of": "c3adbda478d1",
+    "back": "Pictures of it being played, and a hand to try, on the game's page →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tiles.formsOne": {
+    "of": "5876a7085694",
+    "back": "{kana} plays as itself alone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tiles.formsMany": {
+    "of": "a0aac7f263f6",
+    "back": "{kana} plays as {count} kana, with nothing to choose: a line is a word if it spells one read any of these ways.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tiles.formsAria": {
+    "of": "621aafe2fccb",
+    "back": "What {kana} plays as",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tile.wild": {
+    "of": "fb259fbf5f9d",
+    "back": "Wild, {glyph}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tile.wildBlank": {
+    "of": "3ac8e946a4c1",
+    "back": "Wild, unassigned",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tray.hand": {
+    "of": "c33eeeb00f4a",
+    "back": "Your hand",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tray.sort": {
+    "of": "a96c9a854190",
+    "back": "Sort",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tray.help": {
+    "of": "40d33aa115c4",
+    "back": "Help",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tray.helpOffered": {
+    "of": "c1be3f22fd03",
+    "back": "Arrange your hand into a word",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tray.helpNot": {
+    "of": "490b2c5dbc3c",
+    "back": "Help is chosen on the set-up screen, before the game starts",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tray.inBag": {
+    "of": "32caf4defd6c",
+    "back": "{count} in the bag",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tray.handUsed": {
+    "of": "d98a00506673",
+    "back": "Hand used.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tray.bagOut": {
+    "of": "39f7fbbc6ab9",
+    "back": "Every tile is out of the bag.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tray.inHand": {
+    "of": "fcb4364e33ba",
+    "back": "{tile} in your hand",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tray.draw": {
+    "of": "7ef047921776",
+    "back": "Draw",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tray.trade": {
+    "of": "35ed267a976b",
+    "back": "Swap tiles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tray.tradeSays": {
+    "of": "c17444819a0b",
+    "back": "Give the chosen tile back and take {take}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tray.toHand": {
+    "of": "e7e2d2682278",
+    "back": "To hand",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tray.allBack": {
+    "of": "77d7b6fb827a",
+    "back": "All back",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tray.startAgain": {
+    "of": "cc92cb4b8980",
+    "back": "Start again",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.wild.letter": {
+    "of": "f34077177788",
+    "back": "This wild tile is the letter",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.wild.kana": {
+    "of": "320effe98ff0",
+    "back": "This wild tile is the kana",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.wild.chooseReading": {
+    "of": "96e3ec59eb12",
+    "back": "Choose reading",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.wild.choose": {
+    "of": "c11330b85234",
+    "back": "Choose",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.say.tapDrag": {
+    "of": "d247190a9e22",
+    "back": "Tap a tile, then a square, or drag it onto the table. On a keyboard, choose a square and type.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.say.notWords.one": {
+    "of": "ccedcfba1fe1",
+    "back": "Not a word: {words}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "不是词：{words}。"
+  },
+  "pkumi.say.notWords.other": {
+    "of": "ccedcfba1fe1",
+    "back": "Not words: {words}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.say.join": {
+    "of": "8ac9cf2a7152",
+    "back": "Join every tile into one crossword.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.say.twoLetters": {
+    "of": "1977b8c099d9",
+    "back": "A word takes two letters or more.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.say.toLay.one": {
+    "of": "96365d91f1ee",
+    "back": "{count} tile to lay.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "还有{count}个字块要放。"
+  },
+  "pkumi.say.toLay.other": {
+    "of": "96365d91f1ee",
+    "back": "{count} tiles to lay.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.say.drawNext": {
+    "of": "869c5083044b",
+    "back": "Sound. Draw the next tile.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.say.drawLast": {
+    "of": "f308f6c7b9f8",
+    "back": "Sound. Draw the last tile: it is wild, and you choose its letter.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.say.drawEveryone": {
+    "of": "b3d82569e6a1",
+    "back": "Sound. Draw, and everybody takes a tile.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.say.allDown": {
+    "of": "3f996a84e3b6",
+    "back": "Every tile is down.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.say.helpNone": {
+    "of": "4f2b810433b4",
+    "back": "No word in this hand: trade a tile for three.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.say.helpFront": {
+    "of": "77ca560d8009",
+    "back": "{word} is at the front of your hand. Press Help again for another word.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.try.heading": {
+    "of": "8ea7870c4fcc",
+    "back": "Try a hand",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.try.lead": {
+    "of": "335a22ac4bf6",
+    "back": "Ten tiles: a hand of seven, and three more to draw. Lay them into one crossword, every line of two or more letters a word.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.try.wordsAria": {
+    "of": "b41f95a7a7aa",
+    "back": "Words on the table",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.try.real": {
+    "of": "8a8a7be2e631",
+    "back": "A real game is 40 tiles or more, against the clock →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.try.idle": {
+    "of": "c7cc669d0e11",
+    "back": "Tap a tile, then a square. Your first tap fetches the game's English word list, about {kb} KB, once; nothing is sent anywhere.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.try.loading": {
+    "of": "e31491eb489a",
+    "back": "Fetching the word list…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.try.failed": {
+    "of": "1c620b3ffc38",
+    "back": "The word list could not be fetched just now. Reload the page to try again.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.try.finished": {
+    "of": "2c585ca50208",
+    "back": "Every tile is down in one crossword. That is a whole Kumimoji, {count} tiles long.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.try.empty": {
+    "of": "04dc9ae95b3c",
+    "back": "Tap a tile, then a square. Tap a tile on the table twice to send it back.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.solve.score": {
+    "of": "037fdf6ffd89",
+    "back": "All {tiles} tiles in one crossword. {points} points: ten a tile, and the rest for speed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.solve.scoreLess.one": {
+    "of": "3d09a72f50d3",
+    "back": "All {tiles} tiles in one crossword. {points} points: ten a tile, and the rest for speed, less {per} for each of {count} Help.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{tiles}个字块全部放进一个填字游戏。得分{points}：每个字块10分，其余是速度分，每用一次辅助扣{per}，共用了{count}次。"
+  },
+  "pkumi.solve.scoreLess.other": {
+    "of": "3d09a72f50d3",
+    "back": "All {tiles} tiles in one crossword. {points} points: ten a tile, and the rest for speed, less {per} for each of {count} Helps.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.shots.heading": {
+    "of": "e33229114949",
+    "back": "See it played",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.shots.open": {
+    "of": "0a87cae1d020",
+    "back": "{caption} Opens the picture full size.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.who": {
+    "of": "a79545c42afc",
+    "back": "Who is playing?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.lead": {
+    "of": "bf47a3c46869",
+    "back": "{count} players pass this device round, each with a hand and a table of their own. Names stay in this browser; leave one empty for its number. A computer plays its own turns, where everybody can watch.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.playerLabel": {
+    "of": "23c4e78ffa4c",
+    "back": "Player {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.computerName": {
+    "of": "42c507d35b2e",
+    "back": "Computer {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.computerAria": {
+    "of": "22ab68703cbb",
+    "back": "Player {n} is a computer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.replacing": {
+    "of": "af4f5c11eab2",
+    "back": "Beginning forgets the pass-and-play game this browser is keeping.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.continueThat": {
+    "of": "b4f6054653c4",
+    "back": "Continue that one instead",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.nobody": {
+    "of": "b0ccfb6a6e0d",
+    "back": "At least one seat is a person's: somebody has to watch.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.begin": {
+    "of": "d2bb025a2e51",
+    "back": "Begin",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.orderAria": {
+    "of": "5da9d11e5576",
+    "back": "The order of play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.bot": {
+    "of": "a4d14414860b",
+    "back": "bot",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.resigned": {
+    "of": "e0d02f30db7d",
+    "back": "resigned",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.out": {
+    "of": "7520ba453f85",
+    "back": "out",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.endAsk": {
+    "of": "ce1d40a61048",
+    "back": "End this game for everybody? It is not kept.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.endYes": {
+    "of": "fbe0c3900a92",
+    "back": "Yes, end it",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.keepPlaying": {
+    "of": "748b5bd5d584",
+    "back": "Keep playing",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.endGame": {
+    "of": "7339aaffb062",
+    "back": "End this game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.tied": {
+    "of": "cac135374e81",
+    "back": "Tied: {names}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.standing": {
+    "of": "5bff87c25107",
+    "back": "{name} wins, the last one standing",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.wins": {
+    "of": "9760a2761923",
+    "back": "{name} wins",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.share": {
+    "of": "68ebafb2bb6b",
+    "back": "{names} share the win",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.party.continueGame": {
+    "of": "c897601e9a00",
+    "back": "Continue the pass-and-play game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.seats.full": {
+    "of": "df565d60ecb4",
+    "back": "{count} are playing: nobody else can join.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.seats.lastRound": {
+    "of": "dccb29fcd5f4",
+    "back": "The last round has begun: nobody can join now.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.seats.bag.one": {
+    "of": "2f52e07e3568",
+    "back": "The bag holds {count} tile, fewer than a hand of {size}: nobody can join now.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "袋里只剩{count}个字块，不够{size}个的一手牌：现在没人能加入。"
+  },
+  "pkumi.seats.bag.other": {
+    "of": "2f52e07e3568",
+    "back": "The bag holds {count} tiles, fewer than a hand of {size}: nobody can join now.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.seats.over": {
+    "of": "534e160a1214",
+    "back": "The game is over.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.seats.leaveOut": {
+    "of": "074e70e71dcc",
+    "back": "went out: stays to the end",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.seats.leaveLast": {
+    "of": "e59aa76fd3f8",
+    "back": "the last person: end the game instead",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.seats.open": {
+    "of": "f2aaceda2071",
+    "back": "Join or leave",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.seats.close": {
+    "of": "3fd47edce45b",
+    "back": "Close",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.seats.leaveAsk.one": {
+    "of": "261e415bb4b5",
+    "back": "Leave, and put {count} tile back in the bag?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "离开，并把{count}个字块放回袋里？"
+  },
+  "pkumi.seats.leaveAsk.other": {
+    "of": "261e415bb4b5",
+    "back": "Leave, and put {count} tiles back in the bag?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.seats.leaveYes": {
+    "of": "848b2d603baa",
+    "back": "Yes, leave",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.seats.stay": {
+    "of": "b2cae9cd92ac",
+    "back": "Stay",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.seats.leave": {
+    "of": "7345ed45ce93",
+    "back": "Leave",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.seats.nameAria": {
+    "of": "2c780c6a1c64",
+    "back": "The new player's name",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.seats.join": {
+    "of": "451755e3831f",
+    "back": "Join",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.seats.addComputer": {
+    "of": "af71d13dc327",
+    "back": "Add a computer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.seats.note": {
+    "of": "f0024a9869ff",
+    "back": "A new player sits down after {name} with a hand of {size} from the bag. Leaving puts a player's hand and table back in the bag.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.turn.whose": {
+    "of": "ece7b27e67d8",
+    "back": "{name}’s turn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.turn.whoseLast": {
+    "of": "529e21cb96a9",
+    "back": "{name}’s turn, the last",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.turn.whoseStanding": {
+    "of": "2e83f6a58c2f",
+    "back": "{name}’s turn, the last one standing",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.turn.allTables": {
+    "of": "2ca3fd3b7bb8",
+    "back": "All tables",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.turn.passBack": {
+    "of": "9501cc9ef6df",
+    "back": "Pass back",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.turn.done": {
+    "of": "c0b3fbff51cc",
+    "back": "Done",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.turn.doneOut": {
+    "of": "b35ecc5a309a",
+    "back": "Done, and go out",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.turn.outSaid": {
+    "of": "fa90b5f3bb47",
+    "back": "Your hand is used and your crossword is sound: press Done to go out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.turn.tradeFirst": {
+    "of": "ec891e54c6e6",
+    "back": "No word in your hand: choose a tile and trade it for three first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.turn.standing": {
+    "of": "5c85a7e58928",
+    "back": "Everybody else has resigned. Lay a tile on a sound crossword and press Done to win, or resign.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.turn.traded": {
+    "of": "728eb32dadbd",
+    "back": "Traded: lay what you can or press Done. Your next trade is on your next turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.turn.resignAsk": {
+    "of": "05fc94c6921e",
+    "back": "Resign, and play no more turns this game?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.board.won": {
+    "of": "842f69cf668c",
+    "back": "won",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.board.laid": {
+    "of": "a87755e052d6",
+    "back": "{laid} laid · {hand} in hand",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.board.resigned": {
+    "of": "e0d02f30db7d",
+    "back": "resigned",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.board.wentOut": {
+    "of": "7520ba453f85",
+    "back": "went out",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.board.toPlay": {
+    "of": "e5d6d83913fd",
+    "back": "to play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.board.handAria": {
+    "of": "8974be21a447",
+    "back": "{name}’s hand",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.board.noTiles": {
+    "of": "92c9f5ba6847",
+    "back": "No tiles in hand",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.board.allTablesBack": {
+    "of": "dd173731748b",
+    "back": "← All tables",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.board.back": {
+    "of": "3a14a3c2be4d",
+    "back": "← Back",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.board.backToMine": {
+    "of": "0ee0b36a5e59",
+    "back": "← Back to my table",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.board.backToMineAria": {
+    "of": "e55c5486da3f",
+    "back": "Back to my table",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.board.lookAt": {
+    "of": "24e9129892b5",
+    "back": "Look at {name}’s table",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.board.before": {
+    "of": "7cbefa06cfae",
+    "back": "The table before",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.board.next": {
+    "of": "4e7316148ad4",
+    "back": "The next table",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.board.viewing": {
+    "of": "388cf1236fc5",
+    "back": "{name}’s table · {at} of {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.board.wentOutLast": {
+    "of": "03c67663f598",
+    "back": "{names} went out — last turn for {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.board.passTo": {
+    "of": "57a2f471adb3",
+    "back": "Pass to {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.board.imName": {
+    "of": "59bdea10ffa8",
+    "back": "I'm {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.board.allTablesOpen": {
+    "of": "2ca3fd3b7bb8",
+    "back": "All tables",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.computer.looking": {
+    "of": "a7071f5e7b71",
+    "back": "Looking at its tiles…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.computer.rebuilt": {
+    "of": "48bac1c72c31",
+    "back": "Took its tiles up to build again",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.computer.laid": {
+    "of": "c351bf6fa62b",
+    "back": "Laid {word}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.computer.drew": {
+    "of": "4d8d8b3c01c6",
+    "back": "Draw: a tile for everybody",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.computer.traded": {
+    "of": "6435e1aa5953",
+    "back": "Traded {tile} for three tiles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.computer.done": {
+    "of": "c0b3fbff51cc",
+    "back": "Done",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.computer.doneOut": {
+    "of": "468c1f91472a",
+    "back": "Done, and out",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.computer.resigned": {
+    "of": "fb08a9ac9eb8",
+    "back": "Resigned: it can do nothing more",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.computer.playing": {
+    "of": "ad754d8a6008",
+    "back": "{name} is playing",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.computer.stuck": {
+    "of": "c5716f12691d",
+    "back": "This computer cannot move: end the game below.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.computer.seatTitle": {
+    "of": "73f8e37e2268",
+    "back": "A computer plays this seat",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.computer.mark": {
+    "of": "a4d14414860b",
+    "back": "Bot",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.tiles.japanese": {
+    "of": "3a944ddb3868",
+    "back": "Japanese",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.table.emptySquare": {
+    "of": "e2f1e150b463",
+    "back": "empty square",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.table.typingAcross": {
+    "of": "0c1d35d75d7d",
+    "back": "Typing across, toward {way} on the screen.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.table.typingDown": {
+    "of": "527ccc821bb0",
+    "back": "Typing down, toward {way} on the screen.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.table.way.right": {
+    "of": "14ab1f2bce0a",
+    "back": "right",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.table.way.down": {
+    "of": "13c12b064b63",
+    "back": "down",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.table.way.left": {
+    "of": "e2e0c454e5d5",
+    "back": "left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.table.way.up": {
+    "of": "db5ba671d244",
+    "back": "up",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.table.misspelt": {
+    "of": "fb957b22d890",
+    "back": "in a line that is not a word",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pkumi.table.apart": {
+    "of": "27259000d59b",
+    "back": "not joined to the rest",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

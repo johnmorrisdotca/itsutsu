@@ -1,0 +1,84 @@
+{
+  "points": {
+    "title": "IP, {site} Points",
+    "lead": "Won by results alone, in every game and every puzzle. XP is for taking part; IP is for winning.",
+    "everyGame": "every game",
+    "vs": {
+      "title": "XP and IP",
+      "xpHead": "XP, experience",
+      "ipHead": "IP, {site} Points",
+      "means": "What it means",
+      "meansXp": "How long and how widely you have been part of the site",
+      "meansIp": "How well you play",
+      "earned": "Earned by",
+      "earnedXp": "Everything: games finished, new games tried, streaks, buddies, applause",
+      "earnedIp": "Results: wins, draws, close losses and every puzzle solved",
+      "loss": "A loss",
+      "lossXp": "Still earns: you took part",
+      "lossIp": "Earns nothing, unless the score was close",
+      "shows": "Shows",
+      "showsXp": "Your level and title, beside your name",
+      "showsIp": "Where you stand on every game's board, every family's, and this one"
+    },
+    "pays": {
+      "title": "What a game pays",
+      "intro": "Every game has a most it can pay, below, and none is more than {most}. A result earns a share of it.",
+      "result": "Result",
+      "winner": "Winner",
+      "loser": "Loser",
+      "won": "Won on the board",
+      "wonLoser": "up to {share}, the closer the score the more",
+      "resignedFrom": "The other side resigned, from move {move}",
+      "resignedBefore": "The other side resigned before move {move}",
+      "time": "Won on time",
+      "drawn": "Drawn",
+      "upset": "Beating a stronger player pays up to {most} of the win, and beating a much weaker one as little as {least}, by the two ratings before the game.",
+      "favoured": "A head start or a handicap in the winner's favour pays {share} of the win.",
+      "again": "The same two players again the same day: the second game pays {second}, and every one after that {later}.",
+      "rounded": "Every result is rounded to the nearest {step}, and no result pays more than {most}, however big the upset.",
+      "oneScreen": "A game on one screen, or on the practice board, pays nothing: nobody can say who played it."
+    },
+    "max": {
+      "title": "The most each game pays",
+      "game": "Game",
+      "most": "Most, by board"
+    },
+    "puzzle": {
+      "title": "What a puzzle pays",
+      "intro": "Every puzzle is priced on one scale: {least} for the smallest and easiest, up to {most} for the biggest and hardest. A bigger board or a harder level pays more, and the price is the same for every player. Meikyuu, Suido and Tsunagi have up to 256 levels in each size, from easiest to hardest, and the later a level comes the more it pays, up to {top}.",
+      "hints": "Each Check or Hint takes some of the price off, in proportion to the points it cost the puzzle's own score.",
+      "words": "A word puzzle, Kumimoji and Koushi pay half the price for finishing and half for how well it went. A word that ran out of guesses pays only for what it found.",
+      "best": "Your best solve of each puzzle counts once.",
+      "puzzle": "Puzzle",
+      "pays": "Pays, smallest to biggest",
+      "range": "{least} to {most}"
+    },
+    "board": {
+      "title": "IP leaderboard",
+      "shut": "Who has won the most at {title} is the playing half of this site, and that needs an invite.",
+      "haveInvite": "I have an invite →",
+      "noInvite": "No invite? Ask for one",
+      "allTime": "All time",
+      "thisMonth": "This month",
+      "thisWeek": "This week",
+      "explain": "IP, {site} Points, is won by results alone: a win pays the most the game is worth, a draw half, and a close loss a little; beating a stronger player pays more. XP is for taking part.",
+      "siteLink": "Every game together, and how each is priced →",
+      "player": "Player",
+      "xpTitle": "Experience 経験 — what this member has earned on {site}",
+      "empty": "Nobody on it yet.",
+      "beFirst": "Be the first →",
+      "aMember": "A member",
+      "guest": "Guest"
+    },
+    "figure": {
+      "several": "Won across several games and puzzles: each game's own board leads to its games",
+      "games": "The games this IP was won in"
+    },
+    "player": {
+      "none": "None won yet: IP is for results →",
+      "allTime": "all time",
+      "thisMonth": "this month",
+      "thisWeek": "this week"
+    }
+  }
+}

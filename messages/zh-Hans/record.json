@@ -1,0 +1,8 @@
+{
+  "record": {
+    "downloadSgf": "下载为SGF",
+    "downloadPdn": "下载为PDN",
+    "finishedIn": "用时{when}完成",
+    "weekOf": "{date}那一周"
+  }
+}

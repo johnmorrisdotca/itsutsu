@@ -1,0 +1,44 @@
+{
+  "terms": {
+    "title": "Terms of play",
+    "subtitle": "What we ask of everybody here, and what the site does in return.",
+    "lastChanged": "Last changed {date}",
+    "governing": "This page is also offered in your language for reference. The English version is the one that governs, and where the two differ the English prevails.",
+    "oneAccount": {
+      "h": "One account each",
+      "paraA": "We ask each person to keep one account. A friend who wants to play gets an invite of their own; sharing a login makes one record out of two people and a rating that describes nobody.",
+      "paraB": "Two people on one screen is fine and is what a game on one screen is for. It is kept as a game at one screen, not on either person's ladder."
+    },
+    "ownMoves": {
+      "h": "Play your own moves",
+      "paraA": "The bots are the site's own, named as programs and rated among programs. We ask that a game against a person is played by the person: choosing moves with an engine of your own is not playing, and it takes something from the person across the board."
+    },
+    "beKind": {
+      "h": "Be kind at the board",
+      "paraA": "Reactions, notes on a move and messages are for the game and the people in it. Say what you would say across a real board.",
+      "paraB": "If somebody is not, you do not have to put up with it. Ignore them from their page, and they can no longer send you a message or offer you a game. Report a problem, at the foot of every page, reaches the operator with the page you were on."
+    },
+    "shut": {
+      "h": "When an account is shut",
+      "paraA": "The operator can shut an account. It stops working on its next visit, and the invite it came in with stops working too. Its finished games and its rating stay, because the other players played those games as well.",
+      "paraB": "Where the account has an address, the operator writes to it to say why. To ask about it, write to {contact}."
+    },
+    "ending": {
+      "h": "Ending an account",
+      "paraA": "Either side can end an account at any time. You can remove yours from your own page, under Profile, with Remove this account; the operator can remove it when you ask, or shut it as above. The privacy page says what goes and what stays.",
+      "paraB": "A finished game is kept for both players: neither of them can delete it, and removing an account leaves the game with the other player, with the account taken off it."
+    },
+    "abandoned": {
+      "h": "A game somebody stops playing",
+      "paraA": "A game is settled by the rules it was set up with, which are shown beside the board. With a clock, the clock decides: running out of time costs what that game says it costs. With no clock, the game waits for its players; either of them can resign it, unless it was set up so that nobody may."
+    },
+    "beta": {
+      "h": "Free, and still being built",
+      "paraA": "{site} is free and in beta. It changes most weeks, it is sometimes down, and we promise no particular hours. When something is wrong, Report a problem is how we hear about it."
+    },
+    "changes": {
+      "h": "When these change",
+      "paraA": "These terms change with the site, in plain words like these, and the date at the top moves when they do."
+    }
+  }
+}

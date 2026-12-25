@@ -1,0 +1,267 @@
+{
+  "ending.resign": {
+    "of": "6a9489189389",
+    "back": "Resign",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.resignAsk": {
+    "of": "60a468c23fb7",
+    "back": "Resign this game? The other side wins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.resignForTwo": {
+    "of": "949cac15f59c",
+    "back": "Resign this game on behalf of {name}? The other player wins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.resignForMany": {
+    "of": "08b40c57d251",
+    "back": "Resign this game on behalf of {name}? The table ends here, and there is no winner.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.resigned": {
+    "of": "06e8294438f1",
+    "back": "{name} resigned.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.resignedNobody": {
+    "of": "2a9ac4c0587b",
+    "back": "{name} resigned. The game ended where it stood, and there is no winner.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.resignedWinners": {
+    "of": "06d547074c92",
+    "back": "{name} resigned. {winners} wins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.giveUp": {
+    "of": "152231e9785c",
+    "back": "Give up",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.giveUpAsk": {
+    "of": "bacb6a633389",
+    "back": "Give up? It ends here, left unsolved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.newGame": {
+    "of": "41bd348a70ff",
+    "back": "New game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.newGameAsk": {
+    "of": "473ab6e8e9ca",
+    "back": "Start a new game? The one in progress ends here and is not saved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.newGameYes": {
+    "of": "ff6dc043de67",
+    "back": "Start a new game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.keepPlaying": {
+    "of": "f751bed20659",
+    "back": "Keep playing",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.newGameKeeps": {
+    "of": "23dd3b604390",
+    "back": "Starts a new game. This one stays where it is, under In progress.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.continue": {
+    "of": "719b827bc968",
+    "back": "Continue →",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.continueTo": {
+    "of": "8f0f86d5c4c2",
+    "back": "Continue {what} →",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.doorEnds": {
+    "of": "5cfe3783777f",
+    "back": "Starting a new game ends the one in progress here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.doorKeeps": {
+    "of": "927fbb22c328",
+    "back": "Starting a new game leaves the one in progress where it is.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.othersGoing.one": {
+    "of": "514560403a09",
+    "back": "{others}{plus} other {game} game is in In progress",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "「対局中」に、ほかの{game}が{others}{plus}局あります"
+  },
+  "ending.othersGoing.other": {
+    "of": "514560403a09",
+    "back": "{others}{plus} other {game} games are in In progress",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.doorAsk": {
+    "of": "473ab6e8e9ca",
+    "back": "Start a new game? The one in progress ends here and is not saved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.doorKeep": {
+    "of": "2622780db4e6",
+    "back": "Keep it",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.resignFiled": {
+    "of": "c8440a1b9f4d",
+    "back": "Resign this game? The other side wins and it is kept in the record.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.cancel": {
+    "of": "3804deb71bca",
+    "back": "Cancel",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.cancelAsk": {
+    "of": "263b43121dd1",
+    "back": "Call off this game? Not one move has been played yet, so there is no winner or loser, and no rating moves.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.couldNotDo": {
+    "of": "95d8c22288c8",
+    "back": "That could not be done just now.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.leaveIt": {
+    "of": "c71a3242036e",
+    "back": "No, leave it as it is",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.star": {
+    "of": "e83b4e9092c1",
+    "back": "Put a star on this game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.starWord": {
+    "of": "0a0804d45959",
+    "back": "Star",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.starTitle": {
+    "of": "1cbdfcf4aa75",
+    "back": "If you put a star on it, it is listed first among your finished games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.starred": {
+    "of": "61412dec7945",
+    "back": "Starred: take the star off",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.starredWord": {
+    "of": "503c8a7d59dc",
+    "back": "Starred",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "ending.starredTitle": {
+    "of": "2a49ce090cfd",
+    "back": "Starred: listed first among your finished games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

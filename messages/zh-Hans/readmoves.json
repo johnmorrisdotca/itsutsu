@@ -1,0 +1,8 @@
+{
+  "readmoves": {
+    "unreadable": "无法读取“{text}”。",
+    "pass": "这份棋谱含有跳过回合的记录，当前棋盘暂不支持导入。",
+    "nothing": "无法从中读出任何着法。请试试像H8 K10 J9这样的列表，或SGF棋谱。",
+    "offBoard": "“{word}”不是{size}×{size}棋盘上的点。"
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "pmaze": {
+    "blockBefore": "Bloc précédent",
+    "blockAfter": "Bloc suivant",
+    "blockLine": "Bloc {block} sur {blocks} · niveaux {first}–{last}",
+    "ofCount": "sur {count}",
+    "keptAccount": "Vos niveaux résolus sont conservés dans votre compte.",
+    "keptBrowser": "Vos niveaux résolus sont conservés dans ce navigateur. Inscrivez-vous, et ils seront conservés dans un compte.",
+    "startLevel": "Commencer le niveau {level}",
+    "levelLocked": "Le niveau {level} est verrouillé",
+    "firstUnfinished": "Le niveau {level} est le premier que vous n’avez pas terminé.",
+    "playFirst": "Jouer le niveau {level}, le premier que vous n’avez pas terminé",
+    "shut": "Le niveau {level} en {size} s’ouvre quand tous les niveaux du bloc {block} (niveaux {first}–{last}) sont résolus.",
+    "preview": {
+      "open": "Niveau {level} sur {count} en {size} : pas encore résolu.",
+      "solved": "Niveau {level} sur {count} en {size} : résolu, meilleur temps {time}.",
+      "locked": "Niveau {level} sur {count} en {size} : verrouillé jusqu’à ce que tous les niveaux du bloc {block} soient résolus.",
+      "tobiishiOpen": "Niveau {level} sur {count} en {size} : {board}, {goal}. Pas encore résolu.",
+      "tobiishiSolved": "Niveau {level} sur {count} en {size} : {board}, {goal}. Résolu, meilleur temps {time}."
+    },
+    "tally": "{what} : {done} sur {count} résolus.",
+    "tallyBlocks": "{what} : {done} sur {count} résolus. Chaque bloc de 16 s’ouvre quand le précédent est entièrement résolu.",
+    "smallerBoards": "← Plateaux plus petits, à partir de {size}",
+    "biggerBoards": "Plateaux plus grands, jusqu’à {size} →",
+    "zoomGroup": "Zoom",
+    "zoomIn": "Zoomer",
+    "zoomOut": "Dézoomer",
+    "zoomBoard": "Agrandir le plateau",
+    "wholeBoard": "Plateau entier",
+    "theLine": "La ligne",
+    "theJumps": "Les sauts",
+    "howToPlay": "Comment jouer",
+    "options": {
+      "legendSolid": "Solide",
+      "legendSize": "Taille",
+      "legendLength": "Longueur",
+      "kindOfBoard": "Type de plateau",
+      "pieces": "Pièces"
+    },
+    "count": {
+      "cell": "{quantity, plural, one {{count} case} other {{count} cases}}",
+      "peg": "{quantity, plural, one {{count} cheville} other {{count} chevilles}}"
+    },
+    "meikyuu": {
+      "shelfTall": "Hauts, pour un téléphone tenu à la verticale",
+      "shelfColossal": "Colossaux, environ dix mille cases : une boîte carrée, puis une haute",
+      "shelfSolid": "Sur un dé : les cinq tailles de chacun ensemble",
+      "shelfShapes": "Sur une forme : les cinq tailles de chacune ensemble",
+      "moreSolids": "Plus de solides : {to} →",
+      "solidShelfOne": "d3 à d8",
+      "solidShelfTwo": "d10 à d16",
+      "solidShelfThree": "d20 à d30",
+      "solidShelfFour": "globe, boîte, croix, anneau",
+      "solidShelfFive": "tore, étoile, cœur",
+      "colourSample": "Un petit labyrinthe dans ces couleurs",
+      "cellsSays": "Plus le labyrinthe a de cases, plus il y a de chemins à examiner. Vous pouvez agrandir les grands labyrinthes avec le zoom.",
+      "score": "{says} Celui-ci obtient {score}."
+    },
+    "tobiishi": {
+      "boardSays": "Le plateau sur lequel ce niveau se joue.",
+      "goalSays": "Placez la dernière cheville dans le trou marqué d’un cercle pointillé.",
+      "pegsSays": "Le nombre de chevilles avec lequel le niveau commence. Chaque saut en retire une, alors il faut un saut de moins pour n’en laisser qu’une.",
+      "peg": "Cheville {x}, {y}",
+      "hole": "Trou vide {x}, {y}",
+      "goal": "objectif",
+      "legal": "on peut y sauter",
+      "board": "Plateau {name}"
+    },
+    "tsunagi": {
+      "withPortals": "{size}×{size} avec portails",
+      "attempt": "{quantity, plural, one {· {count} essai} other {· {count} essais}}",
+      "notJoined": "{quantity, plural, one {{count} paire n’est pas encore reliée : ses billes clignotent.} other {{count} paires ne sont pas encore reliées : leurs billes clignotent.}}",
+      "allJoined": "{quantity, plural, one {Toutes les paires sont reliées; {count} case est encore vide.} other {Toutes les paires sont reliées; {count} cases sont encore vides.}}",
+      "joinedEmpty": "{quantity, plural, one {Toutes les paires reliées; {count} case est encore vide.} other {Toutes les paires reliées; {count} cases sont encore vides.}}",
+      "progress": "Paires reliées : {joined} sur {pairs} · {percent} % du plateau",
+      "strokesLeft": "{quantity, plural, one {{left} tracé restant sur {count}.} other {{left} tracés restants sur {count}.}}",
+      "outOfStrokes": "Plus de tracés. Recommencez pour réessayer.",
+      "noteOff": "Les explosions sont désactivées, comme choisi à la configuration : une résolution compte, ne rapporte aucun point et n’ouvre pas le bloc suivant.",
+      "noteSoft": "Les explosions sont adoucies, comme choisi à la configuration : une résolution compte, mais ne rapporte aucun point.",
+      "noteSoftCheat": "Les explosions sont adoucies, comme choisi à la configuration, et Triche a été utilisée : une résolution compte, mais ne rapporte aucun point.",
+      "noteCheat": "Triche a été utilisée : une résolution compte, mais ne rapporte aucun point.",
+      "boomNext": "Le prochain tracé déclenche une explosion.",
+      "boomIn": "{quantity, plural, one {Une explosion dans {count} tracé.} other {Une explosion dans {count} tracés.}}",
+      "blast": "Explosion! Une ligne a été effacée, et celle d’à côté réduite de moitié.",
+      "boom": "Boum! Une ligne a été réduite de moitié.",
+      "howTo": "Appuyez sur une bille et glissez jusqu’à sa partenaire. Glissez en arrière pour raccourcir une ligne; touchez une bille pour l’effacer.",
+      "cheatSays": "Trace une ligne inachevée. Une résolution qui l’a utilisée ne rapporte aucun point.",
+      "solvedAlready": "Vous avez résolu ce niveau. Voici votre plateau terminé.",
+      "solvedAlreadyBest": "Vous avez résolu ce niveau, au mieux en {time}. Voici votre plateau terminé.",
+      "restartAgain": "Recommencer rejoue le niveau depuis un plateau vide.",
+      "restartAttempt": "Recommencer rejoue le niveau depuis un plateau vide; ce sera l’essai {count}.",
+      "explosionsLegend": "Explosions, sur les niveaux qui en ont",
+      "explosionsAria": "Explosions",
+      "cheatingAria": "Triche",
+      "explosions": {
+        "on": "Normales",
+        "soft": "Adoucies",
+        "off": "Désactivées"
+      },
+      "cheats": {
+        "off": "Sans triche",
+        "allowed": "Permettre la triche"
+      },
+      "costSoft": "Un niveau résolu avec les explosions adoucies compte, mais ne rapporte aucun point et ne figure pas au tableau des plus rapides.",
+      "costOff": "Un niveau résolu avec les explosions désactivées compte, mais ne rapporte aucun point et ne figure pas au tableau des plus rapides; avec les explosions désactivées, il n’ouvre pas le bloc suivant.",
+      "costCheat": "Triche trace une ligne inachevée. Un niveau résolu avec Triche compte, mais ne rapporte aucun point et ne figure pas au tableau des plus rapides.",
+      "costSoftCheat": "Triche trace une ligne inachevée. Un niveau résolu avec les explosions adoucies ou avec Triche compte, mais ne rapporte aucun point et ne figure pas au tableau des plus rapides.",
+      "costOffCheat": "Triche trace une ligne inachevée. Un niveau résolu avec les explosions désactivées ou avec Triche compte, mais ne rapporte aucun point et ne figure pas au tableau des plus rapides; avec les explosions désactivées, il n’ouvre pas le bloc suivant.",
+      "marks": {
+        "colours": "Couleurs",
+        "numbers": "Numéros"
+      },
+      "fill": {
+        "marbles": "Billes",
+        "lines": "Lignes"
+      },
+      "set": {
+        "classic": "Classique",
+        "portals": "Portails"
+      },
+      "joinBy": "Relier par",
+      "fillWith": "Remplir chaque ligne avec",
+      "levelsAria": "Niveaux",
+      "moveZoom": "Déplacer et zoomer le plateau",
+      "sizePortals": "{size}×{size} avec portails",
+      "cell": {
+        "marble": "bille {n}",
+        "line": "ligne {n}",
+        "blocked": "bloquée",
+        "bridge": "pont",
+        "empty": "vide",
+        "waypoint": "point de passage de la ligne {n}",
+        "portal": "portail {mark}"
+      }
+    },
+    "pad": {
+      "up": "Déplacer la vue vers le haut",
+      "down": "Déplacer la vue vers le bas",
+      "left": "Déplacer la vue vers la gauche",
+      "right": "Déplacer la vue vers la droite",
+      "hideArrows": "Masquer les flèches",
+      "showArrows": "Afficher les flèches",
+      "arrows": "Flèches",
+      "turn": "Pivoter",
+      "turnAria": "Faire pivoter la table d’un quart de tour dans le sens horaire, en gardant chaque tuile droite",
+      "turnTitle": "Faire pivoter la table d’un quart de tour dans le sens horaire",
+      "moveZoomTable": "Déplacer et zoomer la table"
+    },
+    "chip": {
+      "marksOf": "{marks} sur 5",
+      "new": "Nouveau : {things}"
+    },
+    "pick": {
+      "group": "Niveaux {first} à {last}",
+      "solvedAria": ", résolu en {time}",
+      "lockedAria": ", verrouillé",
+      "nextAria": ", suivant",
+      "teaches": ", enseigne {words}",
+      "test": ", l’épreuve du bloc",
+      "attempts": "{quantity, plural, one {, {count} essai} other {, {count} essais}}",
+      "bestTitle": " : meilleur temps {time}",
+      "lockedTitle": " : verrouillé",
+      "tagNew": "Nouveau",
+      "tagTest": "Épreuve"
+    },
+    "suido": {
+      "board": "Plateau Suido, {width} sur {height}",
+      "bare": "{where} : sol nu",
+      "end": "{where} : pièce terminale",
+      "straight": "{where} : pièce droite",
+      "elbow": "{where} : pièce en coude",
+      "tee": "{where} : pièce en T",
+      "cross": "{where} : pièce en croix",
+      "pump": "pompe",
+      "drain": "drain",
+      "locked": "verrouillée",
+      "bigPart": "partie d’une grosse pièce, tourne avec elle",
+      "block": "tourne avec son bloc",
+      "open": "ouverte : {sides}",
+      "north": "nord",
+      "east": "est",
+      "south": "sud",
+      "west": "ouest"
+    },
+    "guide": {
+      "ground": {
+        "name": "Sol",
+        "text": "Du sol nu, sans rien dessus. Seuls les plateaux où l’eau n’a pas à atteindre chaque pièce en ont, et il n’est jamais tourné."
+      },
+      "end": {
+        "name": "Extrémité",
+        "text": "Une ouverture : un tuyau qui s’arrête. Elle peut être orientée dans l’un des quatre sens. Partout où l’eau atteint une extrémité, l’ouverture doit rejoindre l’ouverture d’une pièce voisine, sinon l’eau s’écoule."
+      },
+      "straight": {
+        "name": "Droit",
+        "text": "Deux ouvertures sur des côtés opposés. Touchez la pièce pour passer de la verticale à l’horizontale ou inversement."
+      },
+      "elbow": {
+        "name": "Coude",
+        "text": "Deux ouvertures sur des côtés adjacents, reliées par un coude. La pièce peut prendre quatre orientations."
+      },
+      "tee": {
+        "name": "Té",
+        "text": "Trois ouvertures, un tuyau qui se ramifie. Il peut être orienté dans l’un des quatre sens, et l’eau s’y divise."
+      },
+      "cross": {
+        "name": "Croisement",
+        "text": "Quatre ouvertures, un croisement où les quatre voisines se rejoignent. Il a le même aspect une fois tourné, alors un toucher n’y change rien."
+      },
+      "pump": {
+        "name": "Pompe",
+        "text": "L’endroit d’où vient l’eau, dessiné comme une goutte dans un disque bleu foncé sur une pièce. Une pompe peut se trouver sur n’importe quelle pièce sauf le sol, et se tourne comme elle. Un plateau a une ou plusieurs pompes, et chaque pompe remplit ses propres tuyaux."
+      },
+      "drain": {
+        "name": "Drain",
+        "text": "L’endroit où l’eau doit aboutir, une cuvette ronde sur une pièce qui se remplit quand l’eau l’atteint. Sur un plateau de drains, l’eau doit atteindre chaque drain, et les pièces dont elle n’a pas besoin peuvent rester sèches et orientées dans n’importe quel sens."
+      },
+      "pumpAndDrain": {
+        "name": "De la pompe au drain",
+        "text": "Une pompe et un drain dont les ouvertures sont jointes : l’eau coule de l’une à l’autre et remplit les deux. C’est tout le jeu : tournez les pièces jusqu’à ce que chaque drain soit atteint et que rien ne fuie."
+      },
+      "locked": {
+        "name": "Pièce verrouillée",
+        "text": "Une pièce qu’on ne peut pas tourner, marquée d’un petit cadenas. Elle reste comme le plateau la donne, alors c’est un point fixe à partir duquel travailler."
+      },
+      "wall": {
+        "name": "Mur",
+        "text": "Une épaisse barre en travers de l’arête entre deux cases, que l’eau ne peut pas traverser : deux pièces face à face de part et d’autre ne se joignent pas."
+      },
+      "wrap": {
+        "name": "Bords reliés",
+        "text": "Le rebord rouge pointillé indique que les côtés opposés du plateau se rejoignent. Un tuyau qui sort d’un côté revient de l’autre."
+      },
+      "bigSnake": {
+        "name": "Grosse pièce : un tuyau, une ouverture",
+        "text": "Un carré de quatre cases qui forme une seule pièce, avec un seul tuyau qui serpente et s’arrête : une seule ouverture. Elle tourne d’un bloc, d’un quart de tour à la fois."
+      },
+      "bigHairpin": {
+        "name": "Grosse pièce : une épingle à cheveux",
+        "text": "Un tuyau qui entre et ressort aussitôt, de sorte que ses deux ouvertures sont côte à côte sur un même bord du carré."
+      },
+      "bigTwoStraights": {
+        "name": "Grosse pièce : deux tuyaux côte à côte",
+        "text": "Deux tuyaux qui passent l’un à côté de l’autre sans jamais se rejoindre, même très proches : l’eau de l’un n’atteint jamais l’autre. Quatre ouvertures, deux sur chacun de deux côtés opposés. Elle a deux orientations."
+      },
+      "bigTwoElbows": {
+        "name": "Grosse pièce : un coin dans un autre",
+        "text": "Deux tuyaux, chacun un coin, l’un courbé à l’intérieur de l’autre. Ils ne se rejoignent jamais. Quatre ouvertures, sur deux côtés qui se rejoignent."
+      },
+      "bigThroughAndBranch": {
+        "name": "Grosse pièce : un tuyau traversant, un tuyau ramifié",
+        "text": "Un tuyau traverse tout droit le carré pendant que l’autre se ramifie sur le côté. Six ouvertures, deux sur chacun de trois côtés."
+      },
+      "bigHairpinOverStraight": {
+        "name": "Grosse pièce : une épingle à cheveux et un tuyau droit",
+        "text": "Un tuyau en U dont les deux ouvertures sont sur un même bord, et un tuyau droit qui traverse le côté opposé du carré. Ils ne se rejoignent jamais."
+      },
+      "bigBranchAndStraight": {
+        "name": "Grosse pièce : un tuyau ramifié et un tuyau droit",
+        "text": "Un tuyau qui entre, se ramifie, et dont une branche se termine à l’intérieur du carré, à côté d’un tuyau qui traverse tout droit."
+      },
+      "bigTwoStubbedPipes": {
+        "name": "Grosse pièce : deux tuyaux avec un moignon à l’intérieur",
+        "text": "Deux tuyaux de deux ouvertures chacun. Chacun est un té dont l’une des branches se termine à l’intérieur du carré."
+      },
+      "bigThreePipes": {
+        "name": "Grosse pièce : trois tuyaux, une ouverture chacun",
+        "text": "Trois tuyaux distincts dans un carré de quatre cases : deux courts moignons et un plus long qui entre et s’arrête à l’intérieur. Aucun n’est joint à un autre."
+      },
+      "bigThreePipesTwoOpenings": {
+        "name": "Grosse pièce : trois tuyaux, deux ouvertures chacun",
+        "text": "Trois tuyaux distincts de deux ouvertures chacun : deux simples coins et un tuyau avec une branche qui s’arrête à l’intérieur du carré."
+      },
+      "bigCrossingAndStub": {
+        "name": "Grosse pièce : un croisement à l’intérieur, et un moignon",
+        "text": "Un tuyau à six ouvertures, une croix et des tés joints à l’intérieur du carré, et un moignon bien à lui à côté."
+      },
+      "bigGrid": {
+        "name": "Grosse pièce : une grille de croisements",
+        "text": "Un tuyau à huit ouvertures, le maximum pour un carré : chaque case est un té ou une croix, alors l’eau circule dans tous les sens à l’intérieur."
+      },
+      "bigTwoTeePipes": {
+        "name": "Grosse pièce : deux tuyaux de deux tés",
+        "text": "Deux tuyaux de quatre ouvertures chacun, chaque case étant un té : huit ouvertures en tout, et une eau qui ne passe jamais d’un tuyau à l’autre."
+      },
+      "blockTurn": {
+        "name": "Bloc qui tourne d’un seul tenant",
+        "text": "Quatre pièces ordinaires, un coin, une extrémité, un droit et un té, qui ne peuvent pas être tournées seules. Un toucher tourne tout le carré d’un quart de tour, et chaque pièce passe à la place suivante en tournant, comme une plus grosse pièce qui n’est pas jointe à l’intérieur."
+      },
+      "title": "Les pièces",
+      "lead": "Toutes les pièces de Suido, dessinées exactement comme sur le plateau. Un toucher tourne une pièce ordinaire d’un quart de tour; une grosse pièce et un bloc tournent comme un seul carré.",
+      "groupTurn": "Pièces que vous tournez",
+      "groupWater": "Où l’eau commence et finit",
+      "groupTwist": "Ce qu’un plateau ajoute",
+      "groupBlock": "Un carré qui tourne d’un seul tenant",
+      "bigTitle": "Grosses pièces",
+      "bigLead": "Une grosse pièce occupe quatre cases et se tourne comme une seule pièce. À l’intérieur se trouvent un, deux ou trois tuyaux distincts : l’eau de l’un n’atteint jamais un autre, même s’ils passent tout près. Voici quelques-unes des 699 formes que peut avoir une grosse pièce.",
+      "familiesTitle": "Chaque famille de grosses pièces",
+      "familiesLead": "Une famille regroupe les grosses pièces dont les tuyaux ont les mêmes nombres d’ouvertures : 2+2 est deux tuyaux de deux ouvertures chacun, et 1+1+1 est trois tuyaux d’une ouverture chacun. Il y a 32 familles, et chaque image est une forme de sa famille, avec le nombre de formes qu’elle compte.",
+      "family": "{family} · {count}"
+    }
+  }
+}

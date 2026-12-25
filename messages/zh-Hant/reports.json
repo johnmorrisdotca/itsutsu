@@ -1,0 +1,31 @@
+{
+  "reports": {
+    "open": "回報問題",
+    "title": "回報問題",
+    "intro": "請告訴我們哪裡出了問題，以及你當時在做什麼。回報會附上你所在的頁面、網站版本、日期和你選擇附上的截圖。已登入時也會附上站內名稱。同一個瀏覽器的回報會附上相同的隨機識別碼。",
+    "checking": "請稍候⋯⋯",
+    "paused": "回報功能暫時停用，請稍後再試。",
+    "sent": "謝謝你。我們已經收到，也附上了你所在的頁面。",
+    "question": "發生了什麼事？",
+    "placeholder": "在手機上按了悔棋之後，我下的那一步落在錯誤的位置。",
+    "removeShot": "移除螢幕截圖",
+    "addShot": "附上螢幕截圖",
+    "pasteShot": "或貼到輸入框中",
+    "shotAlt": "將隨回報一起送出的螢幕截圖",
+    "carriesPage": "頁面",
+    "carriesVersion": "版本",
+    "carriesShot": "螢幕截圖",
+    "carriesDate": "日期",
+    "close": "關閉",
+    "sending": "傳送中⋯⋯",
+    "send": "送出",
+    "rateLimited": "短時間內回報太多次了。請在 {minutes} 分鐘後再試；你寫的內容還在。",
+    "failed": "目前無法送出。你寫的內容還在，請稍後再試。",
+    "shotNotPicture": "這不是圖片。螢幕截圖必須是 PNG、JPEG 或 WebP。",
+    "shotTooLarge": "這張圖片太大，無法送出。請改截較小的畫面範圍。",
+    "tooShort": "請再多說明一下哪裡出了問題。",
+    "tooLong": "請控制在 {max} 個字元以內。",
+    "shotUnsendable": "這張圖片無法送出。請換一張較小的，或不附圖直接送出回報。",
+    "noReporter": "無法辨識這個瀏覽器；請重新載入後再試。"
+  }
+}

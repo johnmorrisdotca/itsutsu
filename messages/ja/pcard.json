@@ -1,0 +1,75 @@
+{
+  "pcard": {
+    "replay": {
+      "dealt": "配られたままの配りです。",
+      "stepped": "スクラバーで、配りから最後のカードがホームに入るまでを、1手ずつたどれます。",
+      "givenUp": "ここであきらめました。ここまでの道筋を、さかのぼってたどれます。"
+    },
+    "score": {
+      "vegas": "ベガス {score}",
+      "score": "スコア {score}"
+    },
+    "dealsAria": "配り方",
+    "scoreAria": "得点方式",
+    "mj": {
+      "freeAria": "空き牌",
+      "findAria": "探す",
+      "playersAria": "人数",
+      "bonusAria": "花牌と季節牌",
+      "playerOne": "1人",
+      "playerTwo": "2人",
+      "playerThree": "3人",
+      "playerFour": "4人",
+      "alone": "ひとりで、時計と競います。配置の牌をすべて取り除きます。",
+      "party": "{quantity, plural, other {{who}が、1つの配置を、1回に1組ずつ取りながら、端末を順番に回して遊びます。三元牌と風牌が最も高得点で、どの席もコンピュータにできます。}}",
+      "shuffle": "シャッフル",
+      "shuffleTitle": "シャッフルは、空いているペアがなくなったときに使います",
+      "status": "{quantity, plural, other {残り{tiles}枚・空きのペアは{count}組}}",
+      "turn": "{name}の番です。ペアを取ってください。",
+      "turnComputer": "{name}がペアを選んでいます…",
+      "took": "{name}が{pair}を取りました　+{points}",
+      "again": "。続けてもう1手打ちます",
+      "wins": "{name}の勝ちです。",
+      "share": "{names}が勝ちを分け合いました。",
+      "endAsk": "全員のために、終えますか？ゲームは保存されません。",
+      "seatTitle": "{wind}の席",
+      "computerPlays": "{wind}の席は、コンピュータが打ちます",
+      "seatNameAria": "{wind}の席の名前",
+      "replacing": "はじめると、このブラウザーに残っているテーブルのゲームは、忘れられます。",
+      "nobody": "少なくとも1つの席は人にしてください。",
+      "start": "スタート",
+      "pointsAria": "得点",
+      "continueGame": "テーブルのゲームを続ける",
+      "blocked": "動かせない",
+      "layoutAria": "{quantity, plural, other {麻雀の配置、残り{count}枚}}"
+    },
+    "pile": {
+      "stock": "山札",
+      "stockCount": "{quantity, plural, other {山札：{count}枚。{turn}枚ずつめくる}}",
+      "waste": "捨て札",
+      "foundation": "{suit}のホーム",
+      "column": "{n}列目",
+      "freeCell": "フリーセル{n}",
+      "faceDown": "裏向きのカード",
+      "empty": "{pile}：空",
+      "stockDeals": "{quantity, plural, other {山札：配る分があと{count}回。すべての列にカードを1枚ずつ配る}}",
+      "runNot": "{n}組目：まだできていません",
+      "runMade": "{n}組目：{suit}、完成"
+    },
+    "card": {
+      "name": "{suit}の{rank}"
+    },
+    "suit": {
+      "spades": "スペード",
+      "hearts": "ハート",
+      "diamonds": "ダイヤ",
+      "clubs": "クラブ"
+    },
+    "rank": {
+      "ace": "エース",
+      "jack": "ジャック",
+      "queen": "クイーン",
+      "king": "キング"
+    }
+  }
+}

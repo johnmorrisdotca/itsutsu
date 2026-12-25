@@ -1,0 +1,76 @@
+{
+  "rivalry": {
+    "title": "Direkter Vergleich",
+    "versus": "gegen",
+    "wins": "Siege",
+    "draws": "Remis",
+    "games": "Partien",
+    "allGames": "Alle Spiele",
+    "lastPlayed": "Zuletzt gespielt",
+    "notYet": "Noch nie",
+    "streak": "Serie",
+    "against": "gegen {name}",
+    "unnamed": "Jemand",
+    "streakWon": {
+      "one": "{name} hat die letzte Partie gewonnen",
+      "other": "{name} hat die letzten {count} Partien gewonnen"
+    },
+    "streakDrawn": {
+      "one": "Die letzte Partie endete remis",
+      "other": "Die letzten {count} Partien endeten remis"
+    },
+    "never": {
+      "you": "Sie und {name} haben noch nie gegeneinander gespielt",
+      "named": "{one} und {other} haben noch nie gegeneinander gespielt"
+    },
+    "neverGame": {
+      "you": "Sie und {name} haben noch nie {game} gegeneinander gespielt",
+      "named": "{one} und {other} haben noch nie {game} gegeneinander gespielt"
+    },
+    "gapMonths": {
+      "you": "Sie haben seit {count} Monaten nicht gegen {name} gespielt",
+      "named": "{one} und {other} haben seit {count} Monaten nicht gegeneinander gespielt"
+    },
+    "gapYear": {
+      "you": "Sie haben seit einem Jahr nicht gegen {name} gespielt",
+      "named": "{one} und {other} haben seit einem Jahr nicht gegeneinander gespielt"
+    },
+    "gapYears": {
+      "you": "Sie haben seit {count} Jahren nicht gegen {name} gespielt",
+      "named": "{one} und {other} haben seit {count} Jahren nicht gegeneinander gespielt"
+    },
+    "firstWin": {
+      "you": "Ihr erster Sieg gegen {name}",
+      "named": "Der erste Sieg von {winner} gegen {loser}"
+    },
+    "firstLoss": {
+      "you": "Der erste Sieg von {name} gegen Sie"
+    },
+    "beaten": {
+      "you": "Sie haben {name} {count} Mal in Folge besiegt",
+      "named": "{winner} hat {loser} {count} Mal in Folge besiegt"
+    },
+    "lostTo": {
+      "you": "Sie haben {count} Mal in Folge gegen {name} verloren"
+    },
+    "drawnRun": {
+      "you": "Ihre letzten {count} Partien gegen {name} endeten remis",
+      "named": "Die letzten {count} Partien zwischen {one} und {other} endeten remis"
+    },
+    "allDrawn": {
+      "you": "Jede Partie zwischen Ihnen und {name} endete remis",
+      "named": "Jede Partie zwischen {one} und {other} endete remis"
+    },
+    "tied": {
+      "you": "Sie und {name} liegen gleichauf: {score}",
+      "named": "{one} und {other} liegen gleichauf: {score}"
+    },
+    "lead": {
+      "you": "Sie führen mit {score} gegen {name}",
+      "named": "{leader} führt mit {score} gegen {trailer}"
+    },
+    "behind": {
+      "you": "{name} führt mit {score} gegen Sie"
+    }
+  }
+}

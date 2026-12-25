@@ -1,0 +1,17 @@
+{
+  "wincover": {
+    "seeBoard": "See the board",
+    "solved": "Solved",
+    "won": "Won",
+    "youWin": "You win",
+    "wins": "{who} wins",
+    "shareWin": "{who} share the win",
+    "draw": "Draw",
+    "you": "You",
+    "afterTime": " in {time}",
+    "afterTimeMoves": " in {time}, in {moves}",
+    "againSamePlayers": "Play again, same players",
+    "playAgain": "Play again",
+    "computer": "The computer"
+  }
+}

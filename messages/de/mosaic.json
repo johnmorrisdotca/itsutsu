@@ -1,0 +1,31 @@
+{
+  "mosaic": {
+    "heading": "Hintergrundbild der Partie",
+    "openLabel": "Jede Stellung",
+    "blurb": "Jede Stellung dieser Partie, der Reihe nach, auf einem Bild in der Größe Ihres Bildschirms. In Ihrem Browser erstellt; nichts wird irgendwohin gesendet.",
+    "make": "Bild erstellen",
+    "making": "Wird gezeichnet…",
+    "download": "Herunterladen",
+    "fullScreen": "Im Vollbild ansehen",
+    "again": "Erneut erstellen",
+    "pickLegend": "Mehr Stellungen, als das Bild fasst. Zeigen ({count} Stellungen, {tiles} Kacheln):",
+    "pickOpening": "die Eröffnung, vom ersten Zug an gezählt",
+    "pickSpread": "die ganze Partie mit Stellungen in gleichmäßigen Abständen",
+    "pickEnding": "das Ende, vom letzten Zug aus zurückgezählt",
+    "failed": "Das Bild konnte in diesem Browser nicht gezeichnet werden.",
+    "shapeLabel": "Format",
+    "landscape": "Querformat",
+    "landscapeNote": "1920×1080 für Computer oder Fernseher",
+    "portrait": "Hochformat",
+    "portraitNote": "1170×2532 für ein iPhone",
+    "shownOf": "{shown} von {total} Stellungen",
+    "vs": "{black} gegen {white}",
+    "altGame": "Alle {count} Stellungen dieser Partie",
+    "altSoFar": "Die bisherigen {count} Stellungen dieser Partie",
+    "close": "Schließen",
+    "inPlay": "Läuft",
+    "wallpaperDrawing": "Das Brett wird gezeichnet…",
+    "wallpaperFailed": "Das Brett konnte in diesem Browser nicht gezeichnet werden.",
+    "wallpaperAlt": "Das fertige Brett von {name} als Hintergrundbild"
+  }
+}

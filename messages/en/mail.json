@@ -1,0 +1,68 @@
+{
+  "mail": {
+    "because": "You are getting this because you play on {site}. Questions? Write to {address}.",
+    "stopHow": "To stop {words}, or any email from {site}:",
+    "yourGames": "Your games:",
+    "questions": "Questions? Write to {address}.",
+    "turn": {
+      "subject": "It is your turn on {site}",
+      "body": "Somebody has moved, and the board is waiting for you."
+    },
+    "over": {
+      "subject": "Your game on {site} has finished",
+      "draw": "Your game has ended in a draw.",
+      "won": "Your game has finished, and you won.",
+      "lost": "Your game has finished, and you lost.",
+      "record": "The record is with your games:",
+      "subjectWon": "You won at {game} against {opponent}",
+      "subjectLost": "{opponent} won your game of {game}",
+      "subjectDraw": "Your game of {game} with {opponent} was a draw",
+      "headWon": "You won your game of {game} against {opponent}.",
+      "headLost": "You lost your game of {game} to {opponent}.",
+      "headDraw": "Your game of {game} with {opponent} was a draw.",
+      "ratingUp": "Your rating went up {change}.",
+      "ratingDown": "Your rating went down {change}.",
+      "finalPosition": "The final position:",
+      "playAgain": "Play again:",
+      "person": "{name}"
+    },
+    "length": {
+      "moves": "It took {moves}.",
+      "in": "It took {moves} in {over}.",
+      "over": "It took {moves} over {over}.",
+      "underMinute": "under a minute"
+    },
+    "minute": "{quantity, plural, =1 {{count} minute} other {{count} minutes}}",
+    "hour": "{quantity, plural, =1 {{count} hour} other {{count} hours}}",
+    "day": "{quantity, plural, =1 {{count} day} other {{count} days}}",
+    "invite": {
+      "subject": "{who} has invited you to play on {site}",
+      "lead": "{who} has invited you to {site}, a site for turn-based board games — five in a row, Othello, Pente and more — played at your own pace.",
+      "valid": "Your invitation lets one person in and is good for {days} days:",
+      "why": "You are getting this because {who} typed your address into {site} to send it. {site} has not saved your address, and will not write to you again unless somebody sends you another invitation.",
+      "named": "{name}",
+      "aFriend": "A friend"
+    },
+    "refusal": {
+      "notProduction": "Email is not switched on here, so nothing was sent.",
+      "noKey": "Email is not switched on here yet, so nothing was sent.",
+      "memberDayCap": "You have sent as many emails as one person may in a day ({limit}), so this one was not sent. Try again tomorrow.",
+      "siteDayCap": "The site has sent all the email it allows itself today, so this one was not sent. Try again tomorrow.",
+      "requestRepeatCap": "A request for this address, or from where you are, has already been sent today. Please wait for an answer.",
+      "requestDayCap": "Today's invite requests have all been sent. Please write to {address} instead, and say who you are.",
+      "siteMonthCap": "The site has sent all the email it allows itself this month, so this one was not sent.",
+      "countUnavailable": "The email could not be sent just now, so nothing was sent.",
+      "transportError": "The email could not be confirmed as sent. It may not arrive.",
+      "noticesOff": "Notices about games are not switched on yet, so nothing was sent.",
+      "noAddress": "There is no address to write to, so nothing was sent.",
+      "noStopLink": "Not sent: every email says how to stop getting it, and this one could not be given that link.",
+      "toAChild": "Not sent: the address belongs to a member under 13, and the site never emails a child."
+    },
+    "request": {
+      "badAddress": "Please give an email address we can answer you at.",
+      "nameLong": "Please keep your name under {limit} characters.",
+      "aboutLong": "Please keep it under {limit} characters.",
+      "links": "Please leave links out — a sentence about who you are is plenty."
+    }
+  }
+}

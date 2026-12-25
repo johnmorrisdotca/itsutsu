@@ -1,0 +1,75 @@
+{
+  "pcard": {
+    "replay": {
+      "dealt": "剛發好牌時的樣子。",
+      "stepped": "用拖曳條逐步檢視，從發牌一直到最後一張牌歸位。",
+      "givenUp": "這局在這裡放棄。用滑桿往回看每一步。"
+    },
+    "score": {
+      "vegas": "拉斯維加斯 {score}",
+      "score": "分數 {score}"
+    },
+    "dealsAria": "發牌",
+    "scoreAria": "分數",
+    "mj": {
+      "freeAria": "可取的牌",
+      "findAria": "顯示配對",
+      "playersAria": "玩家",
+      "bonusAria": "花牌與季節牌",
+      "playerOne": "接龍",
+      "playerTwo": "兩人",
+      "playerThree": "三人",
+      "playerFour": "四人",
+      "alone": "單人遊玩，計時挑戰：清空整個牌陣。",
+      "party": "{quantity, plural, other {{who}共用一台裝置，在同一個牌陣上輪流取牌，每回合取一對。三元牌和風牌得分最高，任何座位都可以由電腦對手擔任。}}",
+      "shuffle": "洗牌",
+      "shuffleTitle": "洗牌用在沒有可取的牌對時",
+      "status": "{quantity, plural, other {剩 {tiles} 張牌，有 {count} 對可取}}",
+      "turn": "輪到 {name} 取一對。",
+      "turnComputer": "輪到 {name} 取一對…",
+      "took": "{name} 取了 {pair}，+{points}",
+      "again": "，並再取一次",
+      "wins": "{name} 獲勝。",
+      "share": "{names} 並列獲勝。",
+      "endAsk": "要為所有人結束這局嗎？這局不會保留。",
+      "seatTitle": "{wind}位",
+      "computerPlays": "電腦對手擔任{wind}位",
+      "seatNameAria": "{wind}位的名稱",
+      "replacing": "開始新局會清除這個瀏覽器保留的多人牌局。",
+      "nobody": "至少要有一個座位是真人。",
+      "start": "開始",
+      "pointsAria": "分數",
+      "continueGame": "繼續多人牌局",
+      "blocked": "被擋住",
+      "layoutAria": "{quantity, plural, other {麻將牌陣，剩 {count} 張牌}}"
+    },
+    "pile": {
+      "stock": "牌堆",
+      "stockCount": "{quantity, plural, other {牌堆：{count} 張牌。每次翻 {turn} 張}}",
+      "waste": "棄牌堆",
+      "foundation": "{suit}收牌堆",
+      "column": "第 {n} 行",
+      "freeCell": "空格 {n}",
+      "faceDown": "一張蓋著的牌",
+      "empty": "{pile}：空",
+      "stockDeals": "{quantity, plural, other {牌堆：還剩 {count} 次發牌。每一行發一張牌}}",
+      "runNot": "第 {n} 組：尚未完成",
+      "runMade": "第 {n} 組：{suit}，已完成"
+    },
+    "card": {
+      "name": "{suit}{rank}"
+    },
+    "suit": {
+      "spades": "黑桃",
+      "hearts": "紅心",
+      "diamonds": "方塊",
+      "clubs": "梅花"
+    },
+    "rank": {
+      "ace": "A",
+      "jack": "J",
+      "queen": "Q",
+      "king": "K"
+    }
+  }
+}

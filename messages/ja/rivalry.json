@@ -1,0 +1,76 @@
+{
+  "rivalry": {
+    "title": "対戦成績",
+    "versus": "対",
+    "wins": "勝ち",
+    "draws": "引き分け",
+    "games": "対局数",
+    "allGames": "通算",
+    "lastPlayed": "最終対局",
+    "notYet": "まだなし",
+    "streak": "連続記録",
+    "against": "{name}との対戦",
+    "unnamed": "ある対局者",
+    "streakWon": {
+      "one": "直近の対局は{name}の勝ち",
+      "other": "{name}が{count}連勝中"
+    },
+    "streakDrawn": {
+      "one": "直近の対局は引き分け",
+      "other": "{count}局連続で引き分け"
+    },
+    "never": {
+      "you": "{name}とはまだ対戦したことがありません",
+      "named": "{one}と{other}はまだ対戦したことがありません"
+    },
+    "neverGame": {
+      "you": "{name}とは{game}でまだ対戦したことがありません",
+      "named": "{one}と{other}は{game}でまだ対戦したことがありません"
+    },
+    "gapMonths": {
+      "you": "{name}とは{count}か月対戦していません",
+      "named": "{one}と{other}は{count}か月対戦していません"
+    },
+    "gapYear": {
+      "you": "{name}とは1年対戦していません",
+      "named": "{one}と{other}は1年対戦していません"
+    },
+    "gapYears": {
+      "you": "{name}とは{count}年対戦していません",
+      "named": "{one}と{other}は{count}年対戦していません"
+    },
+    "firstWin": {
+      "you": "{name}に初勝利",
+      "named": "{winner}が{loser}に初勝利"
+    },
+    "firstLoss": {
+      "you": "{name}があなたに初勝利"
+    },
+    "beaten": {
+      "you": "{name}に{count}連勝中",
+      "named": "{winner}が{loser}に{count}連勝中"
+    },
+    "lostTo": {
+      "you": "{name}に{count}連敗中"
+    },
+    "drawnRun": {
+      "you": "{name}との直近{count}局は引き分け",
+      "named": "{one}と{other}の直近{count}局は引き分け"
+    },
+    "allDrawn": {
+      "you": "{name}との対局はすべて引き分け",
+      "named": "{one}と{other}の対局はすべて引き分け"
+    },
+    "tied": {
+      "you": "{name}とは{score}で互角",
+      "named": "{one}と{other}は{score}で互角"
+    },
+    "lead": {
+      "you": "{name}に{score}でリード",
+      "named": "{leader}が{trailer}に{score}でリード"
+    },
+    "behind": {
+      "you": "{name}があなたに{score}でリード"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "pieces.refusal.free": {
+    "of": "c7936383e3d8",
+    "back": "{colour} is free.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pieces.seat.same": {
+    "of": "0c8e20b7e28a",
+    "back": "The other side is already playing in that colour.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pieces.seat.alike": {
+    "of": "ab039716b2b7",
+    "back": "That colour is too similar to the other side's pieces to tell them apart.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pieces.table.same": {
+    "of": "19a395299e6a",
+    "back": "Another person at the table is already using that colour.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pieces.table.letter": {
+    "of": "45843ee23854",
+    "back": "Another person's marble carries that colour's letter.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pieces.table.alike": {
+    "of": "82a26340b565",
+    "back": "That colour is too similar to another person's marbles to tell them apart.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

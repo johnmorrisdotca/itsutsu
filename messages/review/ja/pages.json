@@ -1,0 +1,163 @@
+{
+  "pages.gamesWith": {
+    "of": "279eef8b193f",
+    "back": "Opponent of the games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pages.everyGame": {
+    "of": "fd2c246fd04c",
+    "back": "All games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pages.diceTitle": {
+    "of": "bd1e47b55dbb",
+    "back": "Dice roll",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pages.diceDescription": {
+    "of": "a27770eb7161",
+    "back": "Tap to roll 1 to 10 dice. From d4 to d100, with a bonus, advantage and disadvantage supported, it shows the total, the exact odds, the history of your rolls and your statistics.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pages.diceIntro": {
+    "of": "3da705e68a51",
+    "back": "Korokoro ({kanji}) is the sound of dice rolling. Tap the felt and you can roll 1 to 10 dice from d4 to d100, and also read the odds of the result. The record of your rolls stays on this device.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pages.diceAbout": {
+    "of": "540e1d970892",
+    "back": "Every result comes from your device's cryptographic random number generator, so no one, this site included, can predict or manipulate it. When a table wants to check a roll, choose a seed under \"乱数 (randomness)\". Korokoro is open source (MIT licence), published on {github} and as {package} on npm. It can be used by any site or game that needs dice.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pages.historyDescription": {
+    "of": "8b140fc66ea2",
+    "back": "Every game is recorded in the order the stones were placed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pages.releasesTitle": {
+    "of": "6c89d3260903",
+    "back": "What was updated",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pages.releasesLead": {
+    "of": "172c53ec0c7d",
+    "back": "Newest first, written in words that reach players. It is read from the changelog itself, which is written in the same commit as the work, so this list cannot fall behind the site. The version being shown now is marked. The text of the changelog stays in English as a record.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pages.releasesNote": {
+    "of": "871c67f56201",
+    "back": "Every game is on {link}. How to play each is on the game's own page.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pages.releasesOnePage": {
+    "of": "8a0c89efa4f8",
+    "back": "one page",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pages.releasesUnreadable": {
+    "of": "2ca33fa3d117",
+    "back": "The update history could not be loaded.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pages.releases.one": {
+    "of": "1770dc0e881a",
+    "back": "{count} updates",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "{count}件の更新"
+  },
+  "pages.releases.other": {
+    "of": "1770dc0e881a",
+    "back": "{count} updates",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pages.releasesOlder": {
+    "of": "33e28f9308ba",
+    "back": "Past updates ({count})",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pages.thisEdition": {
+    "of": "2200e74483ea",
+    "back": "Current edition",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pages.running": {
+    "of": "833dd8c42b60",
+    "back": "running {version}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pages.hideTime": {
+    "of": "441110766da7",
+    "back": "Hide the time",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pages.showTime": {
+    "of": "fa1582033b2c",
+    "back": "Show the time",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "pages.released": {
+    "of": "14eac7c22262",
+    "back": "Released: {when}",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

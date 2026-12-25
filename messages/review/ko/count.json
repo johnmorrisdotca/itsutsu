@@ -1,0 +1,155 @@
+{
+  "count.gameKind.one": {
+    "of": "b72dffaa172c",
+    "back": "{count} game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "게임 {count}개"
+  },
+  "count.gameKind.other": {
+    "of": "b72dffaa172c",
+    "back": "{count} games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.gamePlayed.one": {
+    "of": "00ffc3794d72",
+    "back": "{count} game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}판"
+  },
+  "count.gamePlayed.other": {
+    "of": "00ffc3794d72",
+    "back": "{count} games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.move.one": {
+    "of": "8cfb3c93a5a3",
+    "back": "{count} move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}수"
+  },
+  "count.move.other": {
+    "of": "8cfb3c93a5a3",
+    "back": "{count} moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.offer.one": {
+    "of": "a63bc7d41f88",
+    "back": "{count} offer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "신청 {count}건"
+  },
+  "count.offer.other": {
+    "of": "a63bc7d41f88",
+    "back": "{count} offers",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.player.one": {
+    "of": "810d62679b30",
+    "back": "{count} player",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}명"
+  },
+  "count.player.other": {
+    "of": "810d62679b30",
+    "back": "{count} players",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.puzzle.one": {
+    "of": "a2eebc8a824f",
+    "back": "{count} puzzle",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "퍼즐 {count}개"
+  },
+  "count.puzzle.other": {
+    "of": "a2eebc8a824f",
+    "back": "{count} puzzles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.step.one": {
+    "of": "f9a895d44916",
+    "back": "{count} step",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}단계"
+  },
+  "count.step.other": {
+    "of": "f9a895d44916",
+    "back": "{count} steps",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.level.one": {
+    "of": "cb2f2c608446",
+    "back": "{count} level",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}레벨"
+  },
+  "count.level.other": {
+    "of": "cb2f2c608446",
+    "back": "{count} levels",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.pair.one": {
+    "of": "a526d2089b4b",
+    "back": "{count} pair",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}쌍"
+  },
+  "count.pair.other": {
+    "of": "a526d2089b4b",
+    "back": "{count} pairs",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

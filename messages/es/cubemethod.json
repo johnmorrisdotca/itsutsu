@@ -1,0 +1,15 @@
+{
+  "cubemethod": {
+    "speedLabel": "Velocidad",
+    "speedSlow": "Lento",
+    "speedNormal": "Normal",
+    "speedFast": "Rápido",
+    "replayStep": "Repetir el paso",
+    "begins": "El paso empieza aquí",
+    "turnsLabel": "Los giros de este paso",
+    "watching": "Mire los giros uno a uno. Haga una pausa para verlo de cerca, retroceda y avance para repasar uno otra vez, o arrastre la barra para saltar. Gire el cubo usted mismo para continuar a mano desde ahí.",
+    "lessonEnd": "Listo: ese paso ha terminado y el cubo está como debe estar. Repase cualquier giro, repítalo desde el principio, o gire el cubo usted mismo.",
+    "hideTurns": "Ocultar los giros",
+    "makeTurn": "Hacer este giro por mí"
+  }
+}

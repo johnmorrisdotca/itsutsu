@@ -1,0 +1,342 @@
+{
+  "err": {
+    "signIn": "请先登录。",
+    "badJson": "需要JSON格式的请求体。",
+    "invalid": "请求无效。",
+    "notFound": "未找到。",
+    "wrong": "出错了。",
+    "tooMany": "请求过多",
+    "rateLimited": "请求过于频繁。请在{seconds}秒后重试。",
+    "unconfigured": "此部署的配置不正确。",
+    "inviteNeeded": "使用本站需要邀请码。",
+    "changeFailed": "无法更改。",
+    "sendFailed": "无法发送。",
+    "paging": {
+      "invalid": "分页参数无效。",
+      "noSort": "“{word}”不是{of}支持的排序方式。请试试这些：{sorts}。",
+      "noDirection": "“{word}”不是排序方向。请使用“asc”或“desc”。"
+    },
+    "game": {
+      "none": "没有这个游戏。",
+      "over": "这局游戏已经结束。",
+      "finished": "这局游戏已结束。",
+      "notSeated": "你在这局游戏中没有座位。",
+      "wasNotSeated": "你在这局游戏中没有过座位。",
+      "wrongLink": "这个链接在这局游戏中没有对应的座位。",
+      "hasStones": "这局游戏已经落了子——请认输，而不是取消对局。",
+      "notDone": "无法完成。",
+      "callOffFailed": "无法取消这局游戏。",
+      "colourChoice": "调色板中的一种颜色，或为null。",
+      "starSignIn": "登录后才能收藏游戏。",
+      "starFailed": "无法更改这个星标。",
+      "noneOfYours": "你没有这个编号的对局。",
+      "hideChoice": "隐藏，还是不隐藏？",
+      "hideFinished": "只有已结束的对局才能隐藏。",
+      "resignFailed": "无法在这局游戏中认输。",
+      "noResign": "这局游戏设置为任何人都不能认输。",
+      "loadFailed": "无法加载这局游戏。",
+      "deleteFailed": "无法删除这局游戏。",
+      "movesLoadFailed": "无法加载这些着法。",
+      "cannotPlay": "这个交叉点不能落子。",
+      "movedFirst": "有人先走了。请刷新页面以同步。",
+      "notAccepted": "对局邀请还没人接受。请先回复邀请，再开始下棋。",
+      "invalidMove": "着法无效。",
+      "moveFailed": "无法走这一步。",
+      "takeBackFailed": "无法悔这一步棋。",
+      "startFailed": "无法开始这局游戏。",
+      "notStarted": "这局游戏无法开始。",
+      "readMine": "无法读取你的对局。",
+      "historyFailed": "无法加载对局历史。",
+      "recordInvalid": "这局游戏无法记录。",
+      "recordFailed": "无法记录这局游戏。",
+      "atLimit": "你同时进行的对局数已达到本站允许的上限。",
+      "notYours": "你没有玩过这局游戏。",
+      "stillPlaying": "这局游戏还在进行中。",
+      "signInAgain": "登录后才能再来一局。",
+      "fewerMoves": "这局游戏的步数更少。",
+      "lostOnTime": "这个局面下的一个回合因超时而输掉，所以只能带着棋钟继续。",
+      "signInSomeone": "登录后才能和别人对局。",
+      "openingNotShared": "这局游戏使用的开局，是共享对局无法使用的，所以不能在这里继续或再玩一次。",
+      "limit": "你同时进行的对局有{count}局，而这里同时最多{limit}局——请先结束或认输一局，再开始新的。",
+      "notOurs": "{variant}不是本站提供的游戏。",
+      "wrongLength": "{variant}的规则是连成{length}子，而不是{asked}子。规则写成了错误的长度，说明它的规则取自别处。",
+      "wontFit": "{size}×{size}的棋盘放不下连成{length}子，所以没有人能获胜。",
+      "notThatSize": "{variant}不能在{size}×{size}的棋盘上玩。可用的尺寸：{sizes}。"
+    },
+    "colourFailed": "无法更改这个颜色。",
+    "notYourTurn": "还没轮到你。",
+    "offer": {
+      "acceptFailed": "无法接受这局游戏。",
+      "declineFailed": "无法拒绝这局游戏。",
+      "withdrawFailed": "无法撤回这个邀请。",
+      "none": "没有这个邀请。",
+      "answered": "这个邀请已经被回应了。",
+      "own": "这是你自己的邀请——它正在等别人回应。",
+      "noSeat": "这个邀请没有可坐的座位。"
+    },
+    "reaction": {
+      "noMove": "这一步还没有走。",
+      "invalid": "反应无效。"
+    },
+    "applause": {
+      "signIn": "登录后才能留下标记。",
+      "notAMark": "这不是可选的标记之一。",
+      "onceFinished": "对局结束后才能为它鼓掌。",
+      "failed": "无法留下这个标记。"
+    },
+    "verdict": {
+      "choice": "赞、踩，或都不选。",
+      "waitOver": "请等到对局结束。",
+      "failed": "无法记录。"
+    },
+    "settings": {
+      "started": "第一颗棋子已经落下，所以规则已固定。",
+      "settled": "已有人坐到另一个座位上，所以规则就是他们同意的那样。",
+      "differentGame": "游戏在这场对局的地址里，所以无法更改。请取消这个棋盘，再设置你想要的游戏。",
+      "notApplied": "这些规则无法应用。",
+      "failed": "无法更改这些规则。",
+      "boardSize": "这个游戏不提供这个棋盘尺寸。"
+    },
+    "sit": {
+      "words": "这四个词与这个名字不匹配。",
+      "failed": "无法坐到这个座位上。",
+      "handBackFailed": "无法交还棋盘。",
+      "already": "你在这个棋盘上已经有座位了。",
+      "whichSeat": "两个座位都空着——请说明你要坐哪一个。",
+      "needName": "座位需要写上名字。",
+      "taken": "这个座位已经有人坐了。",
+      "justTaken": "有人刚刚坐了这个座位。",
+      "postedOwn": "这个座位是你发布的——它正在等别人来坐。"
+    },
+    "clock": {
+      "none": "这局游戏没有棋钟。",
+      "ownMove": "轮到你走了；时间是给对方的。",
+      "giveFailed": "无法给时间。",
+      "notUp": "对方的时间还没用完。",
+      "notTheirs": "轮到你走，不是对方。",
+      "invalidClaim": "申请无效。",
+      "claimFailed": "无法提出这个申请。"
+    },
+    "table": {
+      "none": "没有这张牌桌。",
+      "noneOrNoSeat": "没有这张牌桌，或者你在那里没有座位。",
+      "over": "那张牌桌已结束。",
+      "signInPlay": "登录后才能玩。",
+      "signInSet": "登录后才能开设牌桌。",
+      "endRefused": "牌桌可以在第一步走出之前结束，或者在某一回合已等别人一周之后结束。",
+      "endFailed": "无法结束这张牌桌。",
+      "leaveFailed": "无法离开这张牌桌。",
+      "moveShape": "页面已看到的步数、一个座位和一步棋。",
+      "moveFailed": "无法走这一步。",
+      "readFailed": "无法读取这张牌桌。",
+      "setShape": "一个游戏、它的棋盘和它的座位。",
+      "seatKinds": "每个座位是你自己、一位好友、一个链接或一个机器人。",
+      "setFailed": "无法设置这张牌桌。",
+      "keptShape": "一个游戏、它的局面，以及谁坐在哪里。",
+      "notOneDevice": "这里不能在同一台设备上玩这局游戏。",
+      "winnerAbsent": "获胜者不在牌桌上。",
+      "retiredGoing": "这局游戏是在某个后来已更改的游戏版本上开始的，所以无法再显示或继续玩。牌桌上的任何人都可以结束它，或者离开。",
+      "retiredOver": "这局游戏是在某个后来已更改的游戏版本上开始的，所以无法再显示或继续玩。这里显示了谁坐在牌桌上以及它是如何结束的。",
+      "badCount": "这个游戏不是这么多人玩的。",
+      "seatOne": "1号座位是你的。",
+      "oneSeat": "你只能坐一个座位。",
+      "noComputer": "这个游戏没有这样的机器人。",
+      "childLink": "未满13岁的会员按名字邀请好友，而不是用任何人都能打开的链接。",
+      "oneBuddySeat": "每位好友只能坐一个座位。",
+      "notThatSize": "这个游戏不提供这个尺寸。",
+      "askBuddies": "你可以邀请好友列表里的人。",
+      "movedOn": "牌桌已经往下进行了。",
+      "notAMove": "这不是这个游戏里的着法。",
+      "notAllowed": "这一步不允许。",
+      "seatIgnored": "那张牌桌上有人不接受与你一起玩。",
+      "seatChild": "那张牌桌上有一位玩家未满13岁，所以只有在对方好友列表里的人才能和对方同桌。",
+      "capYou": "你已经在{most}张牌桌上了。请先结束或退出一张。",
+      "capThem": "你邀请的人已经在{most}张牌桌上了。"
+    },
+    "buddy": {
+      "readFailed": "无法读取好友列表。",
+      "which": "哪位会员？",
+      "addFailed": "无法添加这位好友。",
+      "removeFailed": "无法移除这位好友。"
+    },
+    "ignore": {
+      "readFailed": "无法读取屏蔽列表。",
+      "addFailed": "无法屏蔽这位会员。"
+    },
+    "message": {
+      "signIn": "登录后才能给别人写消息。",
+      "shape": "消息需要有收件人和内容。"
+    },
+    "players": {
+      "invalid": "自动补全参数无效。",
+      "failed": "无法加载玩家建议。"
+    },
+    "ladder": {
+      "failed": "无法加载排行榜。"
+    },
+    "member": {
+      "none": "没有这位会员。",
+      "endingsGame": "哪个游戏？",
+      "endingsOutcome": "胜、负，还是全部？",
+      "endingsFailed": "无法读取这些对局。",
+      "notTaking": "这位会员不接受你的对局邀请。",
+      "childBuddiesOnly": "这位玩家未满13岁，只有在对方好友列表里的人才能邀请对方对局。"
+    },
+    "name": {
+      "short": "至少两个字符。",
+      "letters": "只能用字母、数字和单个空格。",
+      "wontDo": "这个名字不行。",
+      "notFree": "这个名字不能用：这里已有人在用，或者是为一位被铭记的玩家保留的，或者已有战绩记在这个名字下。",
+      "failed": "无法更改名字。",
+      "remembered": "这个名字是为一位在这里被铭记的玩家保留的。"
+    },
+    "me": {
+      "keepLength": "本站不提供这个时长。",
+      "noAccount": "这个会话背后没有账号。",
+      "timeZone": "未知时区。",
+      "notDates": "这些不是日期。",
+      "awayAllowance": "每年只有{days}个离开日；已用{used}个。",
+      "awayRange": "结束时间必须晚于开始时间。"
+    },
+    "remove": {
+      "signIn": "登录后才能删除你的账号。",
+      "shape": "请说明你的名字是否保留在你以前的对局上，并输入确认内容。",
+      "notConfirmed": "这不是输入框要求的内容，所以什么都没有删除。",
+      "signInAgain": "请先重新用Google登录，这样我们才能确认是你本人在操作。",
+      "failed": "你的账号无法删除，可能只删除了一部分。请写信给我们，我们会帮你完成。"
+    },
+    "phrase": {
+      "keepOrDrop": "保留一个词或取回一个词，不能同时进行。",
+      "notAPick": "这不是一个选择。",
+      "expired": "这个选择已过期。请重新开始——只需半分钟。",
+      "noSecret": "本站无法设置词组：没有签名密钥。",
+      "drawFailed": "无法提供任何词。",
+      "readFailed": "无法读取。",
+      "writeDown": "请先把这四个词写在某个地方，然后勾选方框。",
+      "notFinished": "这不是一个完整的词组。",
+      "expiredChoose": "这个选择已过期。请重新选择四个词——只需半分钟。",
+      "needFour": "这个词组不完整：需要四个词。",
+      "notFromList": "这不是列表中的四个词。",
+      "setFailed": "无法设置这些词。",
+      "removeFailed": "无法移除这些词。",
+      "noAccountRead": "没有可读取的账号。",
+      "noAccountSet": "没有可设置词组的账号。",
+      "noAccountChange": "没有可更改的账号。",
+      "notAPhrase": "这不是词组。",
+      "wrongCount": "词组由四个词组成；这个有{count}个。",
+      "notAWord": "其中有一个不是词。",
+      "notOffered": "“{word}”不是所提供的词之一。"
+    },
+    "invite": {
+      "signIn": "登录后才能邀请别人。",
+      "notEmail": "这看起来不像邮箱地址。",
+      "child": "未满13岁的会员可以自己分享链接，但本站不会代他们通过邮件发送邀请。",
+      "createFailed": "无法创建邀请。"
+    },
+    "mail": {
+      "badForm": "需要表单。",
+      "nothingToStop": "这个链接不会停止任何邮件。",
+      "choose": "停止这类邮件，或停止全部邮件。",
+      "failed": "无法记录。请写信到{address}，我们会手动处理。",
+      "stopped": "已停止。"
+    },
+    "kept": {
+      "needAccount": "把对局保留在你的历史中需要账号。",
+      "badId": "这不是已保留对局的编号。",
+      "otherGame": "这个编号属于另一局游戏。",
+      "failed": "无法保留这局游戏。"
+    },
+    "houseki": {
+      "notCounted": "只计入某个关卡或每日挑战。",
+      "notAGame": "这不是一局游戏。",
+      "noDaily": "这个游戏没有每日挑战。",
+      "noLevel": "没有这个关卡。",
+      "notThatLevel": "这不是该关卡的对局。",
+      "notWon": "这局游戏没有获胜。",
+      "notToday": "这不是今天的每日挑战。",
+      "dailyNotFinished": "这个每日挑战尚未完成。",
+      "wouldNotReplay": "无法从头重新玩这局游戏。",
+      "needAccount": "把获胜计入积分需要账号。",
+      "shape": "一局Houseki游戏、获胜的内容，以及这局游戏自己的存档。",
+      "recordFailed": "无法记录这次获胜。"
+    },
+    "session": {
+      "invalid": "登录无效。",
+      "failed": "无法登录。",
+      "codeNotAccepted": "此代码无效。",
+      "cannotIssue": "此部署无法签发会话。"
+    },
+    "embed": {
+      "invalidSummary": "摘要参数无效。",
+      "summaryFailed": "无法加载摘要。"
+    },
+    "race": {
+      "notIn": "你不在这场竞速中。",
+      "answerShape": "答案，以网格形式。",
+      "finishFailed": "无法记录这次完成。",
+      "giveUpFailed": "无法放弃。",
+      "onlyHost": "只有竞速的主持人才能邀请别人坐另一个座位。",
+      "seatTaken": "另一个座位已经有人了。",
+      "toBuddy": "竞速邀请只能发给你的一位好友。",
+      "needAccount": "竞速需要账号。",
+      "offerWho": "要邀请哪位会员坐这个座位。",
+      "offerFailed": "无法发出这个竞速邀请。",
+      "startFailed": "无法开始。",
+      "shape": "一道谜题、它的尺寸、等级和种子，已给出的数字，以及答案。",
+      "makeFailed": "无法创建这场竞速。"
+    },
+    "puzzle": {
+      "notSeed": "这不是种子。",
+      "noLevel": "没有{level}{kind}。",
+      "noAllowance": "没有这样的检查次数。",
+      "keepNeedsAccount": "保留谜题需要账号。",
+      "runShape": "一道谜题、它的尺寸、等级和种子，以及其上所写的内容。",
+      "noKindAt": "没有{size}的{kind}。",
+      "notGridSize": "不是这个尺寸的网格。",
+      "tooManyGuesses": "猜测次数超过了这道谜题所拥有的次数。",
+      "keepFailed": "无法保留这道谜题。",
+      "solveNeedsAccount": "解题获得XP需要账号。",
+      "solveShape": "一道谜题、它的尺寸和等级，已给出的数字，以及答案。",
+      "notDeal": "这不是该种子的发牌。",
+      "notCube": "这不是该种子的魔方。",
+      "moreChecks": "检查次数超过了允许的次数。",
+      "noClock": "没有可耗尽的棋钟：这道谜题不是计时玩的。",
+      "notHold": "不是这个尺寸的谜题所能容纳的内容。",
+      "afterClock": "在棋钟用尽之后才解开。",
+      "notOver": "未结束：{reason}。",
+      "notSolved": "未解开：{reason}。",
+      "noHelp": "这道谜题不提供帮助。",
+      "noExplosions": "这个关卡没有可缓解的爆炸。",
+      "recordFailed": "无法记录这道谜题。",
+      "tsunagiShape": "一个尺寸和一个等级。",
+      "noTsunagiLevel": "{size}×{size}没有第{level}级。",
+      "attemptNeedsAccount": "把尝试次数计入账号需要有账号。",
+      "attemptFailed": "无法计入这次尝试。"
+    },
+    "query": {
+      "invalid": "这些列表筛选条件无效：{names}。",
+      "theQuery": "查询",
+      "noMember": "没有编号为“{id}”的会员，所以这些列表筛选条件无效：{param}。"
+    },
+    "record": {
+      "offBoard": "有一步落在棋盘之外。",
+      "winnerMismatch": "获胜者必须与结果一致。",
+      "sharedPoint": "有两步落在同一个交叉点。"
+    },
+    "match": {
+      "posted": "{games}局的比赛需要指定对手；发布的座位只能被人接下一局，其余几局就没法保证了。",
+      "hotSeat": "{games}局的比赛是在两位玩家之间进行，而不是在同一块屏幕前的两把椅子之间。",
+      "fresh": "{games}局的比赛从头开始；再来一局或分支会沿用其来源的颜色。",
+      "needNamed": "{games}局的比赛需要指定对手。"
+    },
+    "credentials": {
+      "phraseLast": "你的四个词是进入这个账号的唯一方式。请先添加一个恢复用邮箱地址，然后才能删除它们。",
+      "emailLast": "那个地址是进入这个账号的唯一方式。请先设置四个词，然后才能删除它。"
+    },
+    "notConfigured": {
+      "title": "未配置",
+      "heading": "此部署尚未配置",
+      "body": "本站要安全运行所需的某项内容缺失或有误。如果你是运营者：请检查环境配置并重新部署。"
+    }
+  }
+}

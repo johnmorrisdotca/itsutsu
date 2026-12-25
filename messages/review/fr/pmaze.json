@@ -1,0 +1,1778 @@
+{
+  "pmaze.blockBefore": {
+    "of": "85fce1fb701d",
+    "back": "Previous block",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.blockAfter": {
+    "of": "449841f29d41",
+    "back": "Next block",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.blockLine": {
+    "of": "8ca88776e53a",
+    "back": "Block {block} of {blocks} · levels {first}–{last}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.ofCount": {
+    "of": "0c9e449f29a8",
+    "back": "of {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.keptAccount": {
+    "of": "adc0887b7302",
+    "back": "Your solved levels are kept on your account.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.keptBrowser": {
+    "of": "46b84cc059be",
+    "back": "Your solved levels are kept in this browser. Join, and they are kept on an account.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.startLevel": {
+    "of": "fe5b544b962f",
+    "back": "Start level {level}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.levelLocked": {
+    "of": "661decf558eb",
+    "back": "Level {level} is locked",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.firstUnfinished": {
+    "of": "6451a4834f81",
+    "back": "Level {level} is the first one you have not finished.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.playFirst": {
+    "of": "7851d55062fc",
+    "back": "Play level {level}, the first one you have not finished",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.shut": {
+    "of": "6ea8e1487ff9",
+    "back": "Level {level} at {size} opens when every level in block {block} (levels {first}–{last}) is solved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.preview.open": {
+    "of": "7c93edde803e",
+    "back": "Level {level} of {count} at {size}: not solved yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.preview.solved": {
+    "of": "b058847d3245",
+    "back": "Level {level} of {count} at {size}: solved, best {time}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.preview.locked": {
+    "of": "8a5fddf9c6fd",
+    "back": "Level {level} of {count} at {size}: locked until every level of block {block} is solved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.preview.tobiishiOpen": {
+    "of": "2d3be31e81ef",
+    "back": "Level {level} of {count} at {size}: {board}, {goal}. Not solved yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.preview.tobiishiSolved": {
+    "of": "9924517ba36e",
+    "back": "Level {level} of {count} at {size}: {board}, {goal}. Solved, best {time}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tally": {
+    "of": "2003f29d214d",
+    "back": "{what}: {done} of {count} solved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tallyBlocks": {
+    "of": "96d075e25988",
+    "back": "{what}: {done} of {count} solved. Each block of 16 opens when the one before it is all solved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.smallerBoards": {
+    "of": "de60f52322a6",
+    "back": "← Smaller boards, from {size}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.biggerBoards": {
+    "of": "582fac01a843",
+    "back": "Bigger boards, to {size} →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.zoomGroup": {
+    "of": "509c517ede79",
+    "back": "Zoom",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.zoomIn": {
+    "of": "c9c4547ae630",
+    "back": "Zoom in",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.zoomOut": {
+    "of": "a1388f905238",
+    "back": "Zoom out",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.zoomBoard": {
+    "of": "5c4b7eede00b",
+    "back": "Enlarge the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.wholeBoard": {
+    "of": "425cf5871f7b",
+    "back": "Whole board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.theLine": {
+    "of": "223550bd924c",
+    "back": "The line",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.theJumps": {
+    "of": "d1091b369b6a",
+    "back": "The jumps",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.howToPlay": {
+    "of": "3e9ad2ff6ad5",
+    "back": "How to play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.options.legendSolid": {
+    "of": "d101fbd2c745",
+    "back": "Solid",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.options.legendSize": {
+    "of": "77093e0c33ff",
+    "back": "Size",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.options.legendLength": {
+    "of": "e912493ce534",
+    "back": "Length",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.options.kindOfBoard": {
+    "of": "9d69d2206574",
+    "back": "Kind of board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.options.pieces": {
+    "of": "5bab750acd50",
+    "back": "Pieces",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.count.cell.one": {
+    "of": "69ae24d311e4",
+    "back": "{count} cell",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.count.cell.other": {
+    "of": "b07d75f71eef",
+    "back": "{count} cells",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.count.peg.one": {
+    "of": "a7f653b30c28",
+    "back": "{count} peg",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.count.peg.other": {
+    "of": "5c9c6a3d3250",
+    "back": "{count} pegs",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.meikyuu.shelfTall": {
+    "of": "96d22981f99d",
+    "back": "Tall, for a phone held upright",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.meikyuu.shelfColossal": {
+    "of": "0e3911cd6138",
+    "back": "Colossal, about ten thousand cells: a square box, then a tall one",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.meikyuu.shelfSolid": {
+    "of": "8df0befd43d2",
+    "back": "Over a die: all five sizes of each together",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.meikyuu.shelfShapes": {
+    "of": "ee605511124b",
+    "back": "Over a shape: all five sizes of each together",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.meikyuu.moreSolids": {
+    "of": "89836d320576",
+    "back": "More solids: {to} →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.meikyuu.solidShelfOne": {
+    "of": "70802b490782",
+    "back": "d3 to d8",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.meikyuu.solidShelfTwo": {
+    "of": "ba522401f35d",
+    "back": "d10 to d16",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.meikyuu.solidShelfThree": {
+    "of": "6ca73f82dc38",
+    "back": "d20 to d30",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.meikyuu.solidShelfFour": {
+    "of": "9773aa2c9839",
+    "back": "globe, box, cross, ring",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.meikyuu.solidShelfFive": {
+    "of": "ab20ca0c1f7a",
+    "back": "torus, star, heart",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.meikyuu.colourSample": {
+    "of": "ed8dd52ec9de",
+    "back": "A little maze in these colours",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.meikyuu.cellsSays": {
+    "of": "0c1fc85ea0e6",
+    "back": "The more squares the maze has, the more paths there are to examine. You can enlarge large mazes by zooming in.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.meikyuu.score": {
+    "of": "72c3e62aee4f",
+    "back": "{says} This one scores {score}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tobiishi.boardSays": {
+    "of": "bc7473b97ad4",
+    "back": "The board this level is played on.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tobiishi.goalSays": {
+    "of": "9db089fc98f0",
+    "back": "Put the last peg in the hole marked by a dotted circle.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tobiishi.pegsSays": {
+    "of": "003b284ad3ab",
+    "back": "How many pegs the level starts with. Each jump takes one, so it takes one jump fewer than that to leave one peg.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.withPortals": {
+    "of": "a79a9a324852",
+    "back": "{size}×{size} with portals",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.attempt.one": {
+    "of": "c7552936b6a3",
+    "back": "· {count} attempt",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.attempt.other": {
+    "of": "f0366a107f7c",
+    "back": "· {count} attempts",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.notJoined.one": {
+    "of": "c8b31da51341",
+    "back": "{count} pair is not joined yet: its marbles are flashing.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.notJoined.other": {
+    "of": "c68a27b6af6e",
+    "back": "{count} pairs are not joined yet: their marbles are flashing.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.allJoined.one": {
+    "of": "a323f57efb7d",
+    "back": "Every pair is joined; {count} cell is still empty.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.allJoined.other": {
+    "of": "8b553edd878e",
+    "back": "Every pair is joined; {count} cells are still empty.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.joinedEmpty.one": {
+    "of": "735d2e9bbe4f",
+    "back": "Every pair joined; {count} cell is still empty.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.joinedEmpty.other": {
+    "of": "2d413832847a",
+    "back": "Every pair joined; {count} cells are still empty.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.progress": {
+    "of": "062ef24c9c80",
+    "back": "Pairs joined: {joined} of {pairs} · {percent}% of the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.strokesLeft.one": {
+    "of": "3f5390865163",
+    "back": "{left} of {count} stroke left.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.strokesLeft.other": {
+    "of": "4d9bfbb74759",
+    "back": "{left} of {count} strokes left.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.outOfStrokes": {
+    "of": "dfbe76a55241",
+    "back": "Out of strokes. Restart to try again.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.noteOff": {
+    "of": "e6f483160a45",
+    "back": "Explosions are off, as chosen at set-up: a solve counts, scores no points and does not open the next block.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.noteSoft": {
+    "of": "b3ca1a3b9445",
+    "back": "Explosions are softened, as chosen at set-up: a solve counts, but scores no points.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.noteSoftCheat": {
+    "of": "3bf6fc567d78",
+    "back": "Explosions are softened, as chosen at set-up, and Cheat has been used: a solve counts, but scores no points.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.noteCheat": {
+    "of": "12b0c34d7287",
+    "back": "Cheat has been used: a solve counts, but scores no points.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.boomNext": {
+    "of": "723f7fc718fb",
+    "back": "The next stroke sets off an explosion.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.boomIn.one": {
+    "of": "869e6f30250d",
+    "back": "An explosion in {count} stroke.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.boomIn.other": {
+    "of": "9a6374a4e9ec",
+    "back": "An explosion in {count} strokes.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.blast": {
+    "of": "4f8db5578fe0",
+    "back": "Blast! A line was wiped, and the one beside it cut back to half.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.boom": {
+    "of": "d733c92fe17d",
+    "back": "Boom! A line was cut back to half.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.howTo": {
+    "of": "f8b62773d500",
+    "back": "Press a marble and drag to its partner. Drag back to shorten a line; tap a marble to clear it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.cheatSays": {
+    "of": "2defaaf5aa4b",
+    "back": "Draws one unfinished line. A solve that used it scores no points.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.solvedAlready": {
+    "of": "214c3eec91b2",
+    "back": "You have solved this level. This is your finished board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.solvedAlreadyBest": {
+    "of": "b13e9dc4c5f0",
+    "back": "You have solved this level, at best in {time}. This is your finished board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.restartAgain": {
+    "of": "af13a36c43b6",
+    "back": "Restart plays the level again from an empty board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.restartAttempt": {
+    "of": "cc21efb7b2c2",
+    "back": "Restart plays the level again from an empty board; it will be attempt {count}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.explosionsLegend": {
+    "of": "bfbe8534d71a",
+    "back": "Explosions, on the levels that have them",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.explosionsAria": {
+    "of": "cb3ad7287553",
+    "back": "Explosions",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.cheatingAria": {
+    "of": "76ab07914342",
+    "back": "Cheating",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.explosions.on": {
+    "of": "867e88cc541c",
+    "back": "Normal",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.explosions.soft": {
+    "of": "54eaba9ad042",
+    "back": "Softer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.explosions.off": {
+    "of": "eebbe5fc68d1",
+    "back": "Off",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.cheats.off": {
+    "of": "66988c4c7fca",
+    "back": "No cheating",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.cheats.allowed": {
+    "of": "ff974d6012bd",
+    "back": "Allow cheating",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.costSoft": {
+    "of": "a2713d4eb1ce",
+    "back": "A level solved with explosions softened counts, but scores no points and is not on the fastest table.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.costOff": {
+    "of": "cebdcafcb1da",
+    "back": "A level solved with explosions off counts, but scores no points and is not on the fastest table; with explosions off, it does not open the next block.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.costCheat": {
+    "of": "57fedce72af9",
+    "back": "Cheat draws one unfinished line. A level solved with Cheat counts, but scores no points and is not on the fastest table.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.costSoftCheat": {
+    "of": "1b8e85cd6457",
+    "back": "Cheat draws one unfinished line. A level solved with explosions softened or Cheat counts, but scores no points and is not on the fastest table.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.costOffCheat": {
+    "of": "24663bb7f38a",
+    "back": "Cheat draws one unfinished line. A level solved with explosions off or Cheat counts, but scores no points and is not on the fastest table; with explosions off, it does not open the next block.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.marks.colours": {
+    "of": "8c2b9f2d48b6",
+    "back": "Colours",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.marks.numbers": {
+    "of": "260693a74c3a",
+    "back": "Numbers",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.fill.marbles": {
+    "of": "52dff19d685d",
+    "back": "Marbles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.fill.lines": {
+    "of": "d08e01417571",
+    "back": "Lines",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.set.classic": {
+    "of": "3de7d663e57c",
+    "back": "Classic",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.set.portals": {
+    "of": "09874031af1a",
+    "back": "Portals",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.joinBy": {
+    "of": "fa705e6192ea",
+    "back": "Join by",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.fillWith": {
+    "of": "98d43aecc3fe",
+    "back": "Fill each line with",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.levelsAria": {
+    "of": "4fa1343a6cf6",
+    "back": "Levels",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.moveZoom": {
+    "of": "a97757107678",
+    "back": "Move and zoom the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pad.up": {
+    "of": "488445e9aeb1",
+    "back": "Move the view up",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pad.down": {
+    "of": "6e3f15383f9e",
+    "back": "Move the view down",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pad.left": {
+    "of": "c921b6b26421",
+    "back": "Move the view left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pad.right": {
+    "of": "ef9057ec4928",
+    "back": "Move the view right",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pad.hideArrows": {
+    "of": "7f3243bcd369",
+    "back": "Hide the arrows",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pad.showArrows": {
+    "of": "f217eb69fcd2",
+    "back": "Show the arrows",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pad.arrows": {
+    "of": "a47578369f92",
+    "back": "Arrows",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pad.turn": {
+    "of": "bc301ef97255",
+    "back": "Turn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pad.turnAria": {
+    "of": "43bd49dec1bc",
+    "back": "Turn the table a quarter turn clockwise, keeping every tile upright",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pad.turnTitle": {
+    "of": "d865e95fed9e",
+    "back": "Turn the table a quarter turn clockwise",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pad.moveZoomTable": {
+    "of": "1c8c923f6000",
+    "back": "Move and zoom the table",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.sizePortals": {
+    "of": "a79a9a324852",
+    "back": "{size}×{size} portals",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.chip.marksOf": {
+    "of": "46b3c008da69",
+    "back": "{marks} of 5",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.chip.new": {
+    "of": "a8786c1de22e",
+    "back": "New: {things}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pick.group": {
+    "of": "350cc40b02d7",
+    "back": "Levels {first} to {last}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pick.solvedAria": {
+    "of": "dd570cc01e02",
+    "back": ", solved in {time}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pick.lockedAria": {
+    "of": "e1b30dee54c7",
+    "back": ", locked",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pick.nextAria": {
+    "of": "3b96e6bf9721",
+    "back": ", next",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pick.teaches": {
+    "of": "282cc3ec5d25",
+    "back": ", teaches {words}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pick.test": {
+    "of": "586b85ec24e7",
+    "back": ", the block's test",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pick.attempts.one": {
+    "of": "02e8a3cfed1b",
+    "back": ", {count} attempt",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pick.attempts.other": {
+    "of": "7a98e654f292",
+    "back": ", {count} attempts",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pick.bestTitle": {
+    "of": "e6cce67e07f1",
+    "back": ": best {time}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pick.lockedTitle": {
+    "of": "f6047647ad31",
+    "back": ": locked",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pick.tagNew": {
+    "of": "c3634f2edeef",
+    "back": "New",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.pick.tagTest": {
+    "of": "09683587cf52",
+    "back": "Test",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tobiishi.peg": {
+    "of": "44355556fb9b",
+    "back": "Peg {x}, {y}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tobiishi.hole": {
+    "of": "dfd2c82cd571",
+    "back": "Empty hole {x}, {y}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tobiishi.goal": {
+    "of": "af51f84571f3",
+    "back": "goal",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tobiishi.legal": {
+    "of": "fdd6a1d93953",
+    "back": "can be jumped to",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.cell.marble": {
+    "of": "a63845a0d1d8",
+    "back": "marble {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.cell.line": {
+    "of": "baee19272412",
+    "back": "line {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.cell.blocked": {
+    "of": "255c9e9620fe",
+    "back": "blocked",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.cell.bridge": {
+    "of": "59e5c3319a45",
+    "back": "bridge",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.cell.empty": {
+    "of": "8cd51be961ac",
+    "back": "empty",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.cell.waypoint": {
+    "of": "3dece052468e",
+    "back": "waypoint for line {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tsunagi.cell.portal": {
+    "of": "dabc4e8afce1",
+    "back": "portal {mark}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.suido.board": {
+    "of": "5b39cce7b8b0",
+    "back": "Suido board, {width} by {height}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.suido.bare": {
+    "of": "6f5dc5eeb2d4",
+    "back": "{where}: bare ground",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.suido.end": {
+    "of": "1a2b41029a80",
+    "back": "{where}: end piece",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.suido.straight": {
+    "of": "b03631591b14",
+    "back": "{where}: straight piece",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.suido.elbow": {
+    "of": "50758207ef4b",
+    "back": "{where}: elbow piece",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.suido.tee": {
+    "of": "31a76d5ea64a",
+    "back": "{where}: T piece",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.suido.cross": {
+    "of": "e9ad6e3297cd",
+    "back": "{where}: cross piece",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.suido.pump": {
+    "of": "c276bcc86be7",
+    "back": "pump",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.suido.drain": {
+    "of": "510345478efc",
+    "back": "drain",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.suido.locked": {
+    "of": "9f39a799ef09",
+    "back": "locked",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.suido.bigPart": {
+    "of": "ad605e2ec338",
+    "back": "part of a big piece, turns with it",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.suido.block": {
+    "of": "efce408b9fd7",
+    "back": "turns with its block",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.suido.open": {
+    "of": "37d5ce629e3d",
+    "back": "open {sides}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.suido.north": {
+    "of": "77e821400e30",
+    "back": "north",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.suido.east": {
+    "of": "b6cf348bc9b1",
+    "back": "east",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.suido.south": {
+    "of": "660f4c2c8363",
+    "back": "south",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.suido.west": {
+    "of": "e47ce92812da",
+    "back": "west",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.tobiishi.board": {
+    "of": "f2be8cbad040",
+    "back": "{name} board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.ground.name": {
+    "of": "361847a8cfe5",
+    "back": "Ground",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.ground.text": {
+    "of": "199d5a6cb188",
+    "back": "Bare ground, with nothing on it. Only boards whose water need not reach every piece have it, and it is never turned.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.end.name": {
+    "of": "1ea27c9dc14d",
+    "back": "End",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.end.text": {
+    "of": "251eabfc8285",
+    "back": "One opening: a pipe that stops. It faces any of four ways. Wherever the water reaches an end, the opening must meet the opening of a piece beside it, or the water runs out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.straight.name": {
+    "of": "664a0432f64f",
+    "back": "Straight",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.straight.text": {
+    "of": "9ff84bde6b28",
+    "back": "Two openings on opposite sides. Tap the piece to switch between vertical and horizontal.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.elbow.name": {
+    "of": "33052ca36953",
+    "back": "Elbow",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.elbow.text": {
+    "of": "06d32e8f53e9",
+    "back": "Two openings on adjoining sides, joined by an elbow. The piece can have four orientations.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.tee.name": {
+    "of": "5a4fdea7984c",
+    "back": "Tee",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.tee.text": {
+    "of": "02ff10bcc72a",
+    "back": "Three openings, a pipe that branches. It faces any of four ways, and the water splits at it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.cross.name": {
+    "of": "9754625259af",
+    "back": "Cross",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.cross.text": {
+    "of": "d8c0eadc66dc",
+    "back": "Four openings, a crossing where all four neighbours join. It looks the same turned, so a tap on it changes nothing.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.pump.name": {
+    "of": "817d8bc091bf",
+    "back": "Pump",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.pump.text": {
+    "of": "39a4705110df",
+    "back": "Where the water comes from, drawn as a drop in a dark blue disc on a piece. A pump may sit on any piece but ground, and is turned like it. A board has one pump or several, and every pump fills its own pipes.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.drain.name": {
+    "of": "795b048ba216",
+    "back": "Drain",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.drain.text": {
+    "of": "7cb45bb2c5e7",
+    "back": "Where the water must end up, a round bowl on a piece that fills when the water reaches it. On a board of drains the water must reach every drain, and pieces it does not need may stay dry and face any way.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.pumpAndDrain.name": {
+    "of": "38b2447fe760",
+    "back": "Pump to drain",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.pumpAndDrain.text": {
+    "of": "62defea72149",
+    "back": "A pump and a drain with their openings joined: the water runs from the one to the other and fills both. It is the whole of the game: turn the pieces until every drain is reached and nothing leaks.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.locked.name": {
+    "of": "bfd1ebe444da",
+    "back": "Locked piece",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.locked.text": {
+    "of": "1e6605e586ad",
+    "back": "A piece that cannot be turned, marked by a small padlock. It stays as the board gives it, so it is a fixed point to work from.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.wall.name": {
+    "of": "1e2b8fa40abe",
+    "back": "Wall",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.wall.text": {
+    "of": "2349cc6a55cb",
+    "back": "A thick bar across the edge between two cells, which the water cannot cross: two pieces that face each other across it do not join.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.wrap.name": {
+    "of": "df06b3381181",
+    "back": "Edges that join",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.wrap.text": {
+    "of": "808236b53f9b",
+    "back": "The dotted red edge shows that opposite sides of the board connect. A pipe that leaves one side comes back on the other.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigSnake.name": {
+    "of": "5350dc8ce16c",
+    "back": "Big piece: one pipe, one opening",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigSnake.text": {
+    "of": "6ef511d097ce",
+    "back": "A square of four cells that is one piece, with one pipe in it that winds round and stops: a single opening. It turns as a whole, a quarter at a time.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigHairpin.name": {
+    "of": "210e97197555",
+    "back": "Big piece: a hairpin",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigHairpin.text": {
+    "of": "bc75f3077e16",
+    "back": "One pipe that goes in and comes straight back out, so both of its openings are side by side on one edge of the square.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigTwoStraights.name": {
+    "of": "4dc8bbbcd922",
+    "back": "Big piece: two pipes side by side",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigTwoStraights.text": {
+    "of": "95cfb2246c46",
+    "back": "Two pipes that run alongside each other and never meet, however close: the water in one never reaches the other. Four openings, two on each of two opposite sides. It faces two ways.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigTwoElbows.name": {
+    "of": "c0bda92b50cc",
+    "back": "Big piece: one corner inside another",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigTwoElbows.text": {
+    "of": "02f83caeddc4",
+    "back": "Two pipes, each a corner, one bending inside the other. They never meet. Four openings, on two sides that meet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigThroughAndBranch.name": {
+    "of": "8560133d9f3f",
+    "back": "Big piece: one pipe through, one branching",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigThroughAndBranch.text": {
+    "of": "f56e62b2a77f",
+    "back": "One pipe runs straight through the square while the other branches off to the side. Six openings, two on each of three sides.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigHairpinOverStraight.name": {
+    "of": "33f931c16dc8",
+    "back": "Big piece: a hairpin and a straight pipe",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigHairpinOverStraight.text": {
+    "of": "e3c97c3c8a74",
+    "back": "A U-shaped pipe with both openings on one edge, and a straight pipe running across the opposite side of the square. They never meet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigBranchAndStraight.name": {
+    "of": "3b065675c202",
+    "back": "Big piece: a branching pipe and a straight one",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigBranchAndStraight.text": {
+    "of": "c33be4eec71b",
+    "back": "A pipe that comes in, branches, and has one branch ending inside the square, beside a pipe that runs straight across.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigTwoStubbedPipes.name": {
+    "of": "176451c6321d",
+    "back": "Big piece: two pipes with a stub inside",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigTwoStubbedPipes.text": {
+    "of": "ae18681ff445",
+    "back": "Two pipes of two openings each. Each is a tee with one of its branches ending inside the square.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigThreePipes.name": {
+    "of": "e590f3089379",
+    "back": "Big piece: three pipes, one opening each",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigThreePipes.text": {
+    "of": "626cce9c48ee",
+    "back": "Three separate pipes in a square of four cells: two short stubs and a longer one that goes in and stops inside. None is joined to another.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigThreePipesTwoOpenings.name": {
+    "of": "54199650ebda",
+    "back": "Big piece: three pipes, two openings each",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigThreePipesTwoOpenings.text": {
+    "of": "c7397553f462",
+    "back": "Three separate pipes of two openings each: two plain corners and a pipe with a branch that stops inside the square.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigCrossingAndStub.name": {
+    "of": "618b5bee4e9e",
+    "back": "Big piece: a crossing inside, and a stub",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigCrossingAndStub.text": {
+    "of": "e6c9ce52a365",
+    "back": "One pipe with six openings, a cross and tees joined inside the square, and a stub of its own beside it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigGrid.name": {
+    "of": "c320fe400a44",
+    "back": "Big piece: a grid of crossings",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigGrid.text": {
+    "of": "7921c058b29e",
+    "back": "One pipe with eight openings, the most a square has: every cell a tee or a cross, so the water goes every way inside it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigTwoTeePipes.name": {
+    "of": "41bc54f024a4",
+    "back": "Big piece: two pipes of two tees",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigTwoTeePipes.text": {
+    "of": "f65b669b43c4",
+    "back": "Two pipes of four openings each, every cell a tee: eight openings in all, and water that never crosses from one pipe to the other.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.blockTurn.name": {
+    "of": "1d268f0ac7ae",
+    "back": "Block that turns as one",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.blockTurn.text": {
+    "of": "3bd887311671",
+    "back": "Four ordinary pieces, a corner, an end, a straight and a tee, that cannot be turned on their own. A tap turns the whole square a quarter, and each piece moves round to the next place as it turns, like a bigger piece that is not joined inside.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.title": {
+    "of": "e10d3e4130dd",
+    "back": "The pieces",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.lead": {
+    "of": "02b961edc143",
+    "back": "Every piece in Suido, drawn just as it is on the board. A tap turns an ordinary piece a quarter; a big piece and a block turn as one square.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.groupTurn": {
+    "of": "1a3fe6b21b92",
+    "back": "Pieces you turn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.groupWater": {
+    "of": "22d2746b4426",
+    "back": "Where the water starts and ends",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.groupTwist": {
+    "of": "7c235d00449c",
+    "back": "What a board adds",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.groupBlock": {
+    "of": "dbec482a9d3c",
+    "back": "A square that turns as one",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigTitle": {
+    "of": "9282135761fc",
+    "back": "Big pieces",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.bigLead": {
+    "of": "007652bfd34e",
+    "back": "A big piece fills four squares and is one piece to turn. Inside it are one, two or three separate pipes: water in one never reaches another, however close they run. These are a few of the 699 shapes a big piece can have.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.familiesTitle": {
+    "of": "9cc930006b87",
+    "back": "Every family of big piece",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.familiesLead": {
+    "of": "9d32792e85ca",
+    "back": "A family is the big pieces whose pipes have the same numbers of openings: 2+2 is two pipes of two openings each, and 1+1+1 is three pipes of one opening each. There are 32 families, and each picture is one shape of its family, with how many shapes it has.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "pmaze.guide.family": {
+    "of": "9fca7133c800",
+    "back": "{family} · {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

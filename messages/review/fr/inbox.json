@@ -1,0 +1,210 @@
+{
+  "inbox.title": {
+    "of": "1be28e157b58",
+    "back": "Inbox",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.lead": {
+    "of": "a5c7fd7d775a",
+    "back": "What happened in your games while you were away — kept for thirty days.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.empty": {
+    "of": "e7c368c83ec0",
+    "back": "Nothing for now. You will see your game results, invitations to play or race, and replies to your invitations here. You will also be notified if someone takes a seat you posted, adds a note to a move or writes to you.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.unread": {
+    "of": "f766eb3f6615",
+    "back": "New in your inbox: {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.open": {
+    "of": "2a0e2a7ef4cd",
+    "back": "See the game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.answer": {
+    "of": "05af80398c58",
+    "back": "Reply",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.reply": {
+    "of": "05af80398c58",
+    "back": "Reply",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.somebody": {
+    "of": "b2abf4de2d83",
+    "back": "Somebody",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.aGame": {
+    "of": "26c77fd4a608",
+    "back": "a game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.gameWon": {
+    "of": "d32066999007",
+    "back": "Your game of {game} against {who} is over — you won.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.gameLost": {
+    "of": "8a830e3c3c93",
+    "back": "Your game of {game} against {who} is over — you lost.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.gameDrawn": {
+    "of": "4d1427e1cccd",
+    "back": "Your game ({game}) against {who} ended in a draw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.offerAsked": {
+    "of": "fc0f6080a182",
+    "back": "{who} invites you to play {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.offerMatch": {
+    "of": "2ef6621dd695",
+    "back": "{who} invites you to a match of {count} games of {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.offerDetail": {
+    "of": "6be1c23b6f0d",
+    "back": "{who} invites you to play {game} ({detail}).",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.declined": {
+    "of": "0f9a48f5793d",
+    "back": "{who} declined your invitation to play {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.withdrawn": {
+    "of": "13f975128f61",
+    "back": "{who} withdrew their invitation to play {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.seatTaken": {
+    "of": "8e1c8fc92cbe",
+    "back": "{who} took the open seat in your {game} game. Play has started.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.tableInvite": {
+    "of": "ea0e12b31cb2",
+    "back": "{who} invites you to play {game} on multiple devices.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.raceOffer": {
+    "of": "e145b6d7b0ec",
+    "back": "{who} invites you to race in {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.tableWon": {
+    "of": "273a61d6ab2f",
+    "back": "Your table of {game} is over — you won.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.tableShared": {
+    "of": "7151b8b43b95",
+    "back": "Your table of {game} is over — you shared the win.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.tableLost": {
+    "of": "93f5aa5118c1",
+    "back": "Your table of {game} is over — somebody else won.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.tableEnded": {
+    "of": "698f7d39d818",
+    "back": "Your table of {game} is over — it was closed, and nobody won.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.message": {
+    "of": "1e41e3463c7c",
+    "back": "{who} sent you a message: “{text}”",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "inbox.note": {
+    "of": "13a6c0c693ab",
+    "back": "{who} wrote to you in your game of {game}: “{text}”",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

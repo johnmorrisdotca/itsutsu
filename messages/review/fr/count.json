@@ -1,0 +1,146 @@
+{
+  "count.gameKind.one": {
+    "of": "f836b56b960b",
+    "back": "{count} game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.gameKind.other": {
+    "of": "0a648d9a4a1d",
+    "back": "{count} games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.gamePlayed.one": {
+    "of": "317ba6f5c2fc",
+    "back": "{count} game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.gamePlayed.other": {
+    "of": "2ad9746fd832",
+    "back": "{count} games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.move.one": {
+    "of": "5f830b32712c",
+    "back": "{count} move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.move.other": {
+    "of": "0e4dfe251952",
+    "back": "{count} moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.offer.one": {
+    "of": "7338430e918d",
+    "back": "{count} offer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.offer.other": {
+    "of": "83263bf88ee8",
+    "back": "{count} offers",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.player.one": {
+    "of": "4ff9cc3933cb",
+    "back": "{count} player",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.player.other": {
+    "of": "bf15cae22e99",
+    "back": "{count} players",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.puzzle.one": {
+    "of": "227e7070d497",
+    "back": "{count} puzzle",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.puzzle.other": {
+    "of": "227e7070d497",
+    "back": "{count} puzzles",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.step.one": {
+    "of": "643770dc0fd8",
+    "back": "{count} step",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.step.other": {
+    "of": "ef87e695a8e5",
+    "back": "{count} steps",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.level.one": {
+    "of": "ea9e3e4aed98",
+    "back": "{count} level",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.level.other": {
+    "of": "5e21e86e8581",
+    "back": "{count} levels",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.pair.one": {
+    "of": "6b7a550deb5b",
+    "back": "{count} pair",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "count.pair.other": {
+    "of": "465a881e5369",
+    "back": "{count} pairs",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

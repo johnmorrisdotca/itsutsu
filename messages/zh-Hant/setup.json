@@ -1,0 +1,19 @@
+{
+  "setup": {
+    "opening": "開局",
+    "ratings": "積分",
+    "rated": "積分賽",
+    "ratedMeans": "對局結果會影響雙方的積分。",
+    "friendly": "友誼賽",
+    "friendlyMeans": "純粹為了好玩，不影響積分。",
+    "opponent": "對手",
+    "anyoneMeans": "先到的人就坐上另一個位子。",
+    "askedFor": "指定對手",
+    "hereNow": "目前在線上",
+    "playersYouKnow": "你認識的玩家",
+    "theComputer": "電腦對手",
+    "showAll": "顯示全部 {count} 個",
+    "showFewer": "顯示較少",
+    "alsoUnder": "也屬於 {family}"
+  }
+}

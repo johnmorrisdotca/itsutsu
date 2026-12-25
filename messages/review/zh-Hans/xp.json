@@ -1,0 +1,1299 @@
+{
+  "xp.unit": {
+    "of": "168aad3e9812",
+    "back": "XP",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.pointsEarned": {
+    "of": "8744f17f0cff",
+    "back": "Points earned",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.dismiss": {
+    "of": "3fd47edce45b",
+    "back": "Dismiss",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.levelUp": {
+    "of": "94996ca62233",
+    "back": "Level up",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.nextLevel": {
+    "of": "b087cd1b94b4",
+    "back": "Next level: {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.title": {
+    "of": "337717173807",
+    "back": "Level",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.toNext": {
+    "of": "69c1c5ef130c",
+    "back": "{count} to {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.atTheTop": {
+    "of": "c336f87756b2",
+    "back": "The top of the ladder.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.board.title": {
+    "of": "d9604f939ba2",
+    "back": "Where everybody stands by experience",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.imported.includes": {
+    "of": "444a95872dbb",
+    "back": "Includes {xp} XP for {games} games played on {sites}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.imported.includesElsewhere": {
+    "of": "8c7e76a8e99f",
+    "back": "Includes {xp} XP credited for games played on other sites.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.scope.everywhere": {
+    "of": "4d12c71b8494",
+    "back": "Counting everywhere: experience earned here, plus credit for games played on other sites.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.scope.here": {
+    "of": "1134e3f13000",
+    "back": "Counting this site only: experience earned here, and nothing credited from elsewhere.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.scope.countEverywhere": {
+    "of": "e3e0a1a4f9c6",
+    "back": "Include worldwide",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.board.nobody": {
+    "of": "53cbdee8079c",
+    "back": "Nobody on the board yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.board.count": {
+    "of": "0af5700150b1",
+    "back": "{shown} of {total} on the board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.board.next": {
+    "of": "6c039d728471",
+    "back": "Show the next {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.board.top": {
+    "of": "0b22ec1abd35",
+    "back": "Back to the top of the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.standing.computers": {
+    "of": "7bd10a7ab569",
+    "back": "This board is narrowed to the bots, so you are not among them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.standing.none": {
+    "of": "f4428b645dcb",
+    "back": "You are on {level} with no experience yet, so you are not on the board. {finish} and you will be.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.standing.levelName": {
+    "of": "14fbe2db9199",
+    "back": "level {level}, {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.standing.finish": {
+    "of": "982011299957",
+    "back": "Finish a game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.standing.have": {
+    "of": "9ee91271cc84",
+    "back": "You have {total} XP and stand at {badge}, {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.standing.marked": {
+    "of": "7f2aa0124f28",
+    "back": "— your row is marked below.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.standing.rankPeople": {
+    "of": "7e6834e7da9c",
+    "back": "— {rank} of {total} among the people.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.standing.rankBoard": {
+    "of": "f47b3357a73c",
+    "back": "— {rank} of {total} on the board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.you": {
+    "of": "a0c7716669b5",
+    "back": "You",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.unnamed": {
+    "of": "ee49d4415354",
+    "back": "A member with no name yet",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.sort.sorted": {
+    "of": "097c0e3aef20",
+    "back": "{column}, sorted {way}. Press to reverse.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.sort.by": {
+    "of": "60a3e4ec386f",
+    "back": "Sort by {column}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.sort.ascending": {
+    "of": "ca715c0d8d83",
+    "back": "ascending",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.sort.descending": {
+    "of": "4b77c3546823",
+    "back": "descending",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.col.place": {
+    "of": "af58f99e3f13",
+    "back": "Place in the order shown",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.col.placeAmong": {
+    "of": "e28c439034ed",
+    "back": "Place in the order shown, among {who}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.col.member": {
+    "of": "6e6d6ddbb7c1",
+    "back": "Member",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.col.levelTitle": {
+    "of": "23b153b2ade7",
+    "back": "Read from the total; the curve is monotonic",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.col.ipTitle": {
+    "of": "5cad96c3519c",
+    "back": "{site} Points, won by results alone: the IP board ranks them",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.col.today": {
+    "of": "d5f5a7a01073",
+    "back": "Today",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.col.todayTitle": {
+    "of": "941e978cd940",
+    "back": "XP earned here today, on each member's own day. Credit from other sites counts in the total, never as a gain",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.col.week": {
+    "of": "fbe4336d91e5",
+    "back": "7 days",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.col.weekTitle": {
+    "of": "493d00592264",
+    "back": "XP earned here over the last seven days, today included. Credit from other sites counts in the total, never as a gain",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.col.behind": {
+    "of": "8d181a02f5c4",
+    "back": "Behind next",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.col.behindTitle": {
+    "of": "2b20744d85ee",
+    "back": "Points behind the row directly above, in the order shown",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.col.aheadTitle": {
+    "of": "cc8e5a7a27e3",
+    "back": "Ahead of the row above, in this order",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.col.last": {
+    "of": "66c4b1ba7720",
+    "back": "Last earned",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.col.lastTitle": {
+    "of": "8fc416d140ba",
+    "back": "When they last earned anything",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.about.matchGone": {
+    "of": "97673372bf8b",
+    "back": "a match no longer kept",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.about.matchGoneYours": {
+    "of": "c27b0fbfb9f2",
+    "back": "This game is no longer on this site.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "xp.about.matchGoneTheirs": {
+    "of": "c27b0fbfb9f2",
+    "back": "This game is no longer on this site.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "xp.about.thatMatch": {
+    "of": "41c3624545b2",
+    "back": "that match",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.about.familyRenamed": {
+    "of": "bb48e73558fa",
+    "back": "A family that has been renamed since this was earned.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.about.theirPage": {
+    "of": "f5e4a3a761e6",
+    "back": "their page",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.about.aBot": {
+    "of": "11a2be4d4548",
+    "back": "a bot",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.about.yourRival": {
+    "of": "19cb70bc760c",
+    "back": "your rival",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.about.theirRival": {
+    "of": "ce9645f675d3",
+    "back": "their rival",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.about.stale": {
+    "of": "27c6fff54c59",
+    "back": "Nothing on the site answers to this any more.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.about.race": {
+    "of": "c722de7648c5",
+    "back": "a race at a puzzle",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.history.title": {
+    "of": "8f06aa8fd877",
+    "back": "How the XP was earned",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.history.introYours": {
+    "of": "fbc1b0086aa3",
+    "back": "Every award, newest first, under the day it was earned — counted in your own time zone. Total is where the whole stood once that award was counted, credit from other sites included.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.history.introTheirs": {
+    "of": "5b7426463a91",
+    "back": "Every award, newest first, under the day it was earned — counted in their own time zone. Total is where the whole stood once that award was counted, credit from other sites included.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.history.for": {
+    "of": "f029d9cb4a76",
+    "back": "For",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.history.about": {
+    "of": "52d25a9e30ba",
+    "back": "About",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.history.total": {
+    "of": "e8dc871a7fde",
+    "back": "Total",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.history.totalTitle": {
+    "of": "64461d560fd7",
+    "back": "The whole total once this award was counted",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.history.emptyYours": {
+    "of": "68f89db08bdf",
+    "back": "Nothing earned yet. Every game you finish earns XP, and so does every game here you try for the first time. {link}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.history.emptyYoursLink": {
+    "of": "6e412823138a",
+    "back": "Pick a game and start earning",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.history.emptyTheirs": {
+    "of": "9ce75a5ed021",
+    "back": "Nothing earned here yet — each award will be listed here, day by day, as it arrives. {link}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.history.emptyTheirsLink": {
+    "of": "0ab92b571d48",
+    "back": "See where everyone stands",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.history.dayTotal": {
+    "of": "72128f62de72",
+    "back": "{total} that day",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.history.older": {
+    "of": "80ba9da497fc",
+    "back": "Older awards",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.backToNewest": {
+    "of": "1c59875d3a15",
+    "back": "Back to the newest",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.history.skipped.one": {
+    "of": "af16ad854366",
+    "back": "{count} award on this page was earned under a rule this version of the site cannot explain, and is not shown. The total still counts it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "本页有{count}项奖励是按此版本的站点无法解释的规则获得的，因此不显示。总数仍然包含它。"
+  },
+  "xp.history.skipped.other": {
+    "of": "1fdb7c3983c7",
+    "back": "{count} awards on this page were earned under a rule this version of the site cannot explain, and are not shown. The total still counts them.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.history.elsewhere": {
+    "of": "12b879b1cca8",
+    "back": "From another site",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.history.elsewhereTitle": {
+    "of": "325773d9bc7b",
+    "back": "Credit for a record kept from another site. There is no game here to open.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.promotions.levelUp": {
+    "of": "94996ca62233",
+    "back": "Level-up",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.promotions.when": {
+    "of": "8b6ff498515b",
+    "back": "When",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.promotions.to": {
+    "of": "c60ae92f6984",
+    "back": "to",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.promotions.several": {
+    "of": "0488e791bffc",
+    "back": "{levels} at once",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.promotions.imported": {
+    "of": "3ba9d91e890c",
+    "back": "Imported, for play on {sites}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.promotions.otherSites": {
+    "of": "5b0c8ea0c147",
+    "back": "other sites",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.promotions.backfilled": {
+    "of": "d85e26c7dc82",
+    "back": "Backfilled, for play on {day}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.ladder.name": {
+    "of": "d44e9b3d3b31",
+    "back": "Name",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.ladder.toReach": {
+    "of": "37ee956958f9",
+    "back": "To reach",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.ladder.toReachTitle": {
+    "of": "9957d050b919",
+    "back": "Total XP a member must hold to stand on this rung",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.ladder.climb": {
+    "of": "ad6b997ec5d1",
+    "back": "Climb",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.ladder.climbTitle": {
+    "of": "5d41c7241342",
+    "back": "XP climbed from the rung below",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.ladder.why": {
+    "of": "c0f631c3055f",
+    "back": "Why this one",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.ladder.caption": {
+    "of": "e8b333ba373f",
+    "back": "Every level of the experience ladder, with what it is called, what it costs to reach, and why the name was chosen.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.announce.award": {
+    "of": "8421d9e70d90",
+    "back": "{amount} {unit}: {label}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.announce.levelUp": {
+    "of": "b938332acae1",
+    "back": "{head} {up}: {name}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.announce.next": {
+    "of": "0149ee6e272e",
+    "back": "{head} {next}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.who.everyone": {
+    "of": "06d9ae036b34",
+    "back": "everyone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.who.people": {
+    "of": "991e63fe2920",
+    "back": "the people",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.who.computers": {
+    "of": "a4d14414860b",
+    "back": "the bots",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.title": {
+    "of": "309a86950a1e",
+    "back": "Experience",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.showEveryone": {
+    "of": "a650626d5546",
+    "back": "Show everyone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.joinSite": {
+    "of": "57c68032bccf",
+    "back": "Join {site}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.playAGame": {
+    "of": "f372b64012a6",
+    "back": "Play a game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.narrowed": {
+    "of": "662d9200d4c6",
+    "back": "Filtered by {who}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.amount": {
+    "of": "3f22dedbbfd1",
+    "back": "{count} XP",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.board.metaTitle": {
+    "of": "851c02f6ac82",
+    "back": "XP leaderboard",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.board.metaDescription": {
+    "of": "66dfd1686f47",
+    "back": "A ranking of all {site} members by XP, showing level, total XP and when they last earned XP.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.board.intro": {
+    "of": "c451ae337102",
+    "back": "Experience is not the rating. A rating says how well you play; experience says you turned up and tried things — a game finished, a game won, a game you had never played before, a buddy added, a weekend. Every level has a name, from {first} up to {last}. Press a heading to sort by it. Today and 7 days are what each member earned here on their own days — credit from other sites counts in the total, never as a gain; Behind next is how far a row trails the one above it. The games finished here before the ladder existed were paid for when it was built, so it reaches back to the first game on the site — and a record kept from another site is credited too, which Include worldwide counts and unticking it leaves out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.board.sortRefused": {
+    "of": "81de8fbb23e5",
+    "back": "That was not an order the leaderboard has, so this is the board by XP.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.board.whoLabel": {
+    "of": "1b853ce7afac",
+    "back": "Which players the board lists",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.board.scopeLabel": {
+    "of": "675fa6066922",
+    "back": "How much experience the board counts",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.board.narrowed": {
+    "of": "a1fe5269e2d1",
+    "back": "Filtered by {who}: {count} on the board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.board.emptyNarrowed": {
+    "of": "d7c5b3083c02",
+    "back": "None of {who} has earned any experience here yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.board.emptyGuest": {
+    "of": "c3ddf111bec9",
+    "back": "Nobody has earned any experience here yet. {join} and be the first onto the ladder.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.board.emptyMember": {
+    "of": "e2a4ac780107",
+    "back": "Nobody has earned any experience here yet. {play} and be the first onto the ladder — finishing one earns experience whether you win it or not.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.levels.title": {
+    "of": "51473508932c",
+    "back": "All levels",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.levels.titleCount": {
+    "of": "4ac05d0ec67d",
+    "back": "All {levels}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.levels.metaDescription": {
+    "of": "723dbf3e3fc1",
+    "back": "Every rung of {site}'s experience ladder, from {first} to {last}: what each level is called, what it costs, and why.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.levels.intro": {
+    "of": "21d9a1b2f7d4",
+    "back": "Experience is the second of the two ladders here, and it is not the rating. A rating says how well you play; experience says you turned up and tried things — so an unrated game at one screen pays it, and a game you lost still pays for having been finished. Every level has a name out of gaming, from the arcade at the bottom to the pantheon at the top, and {count} of them reach {top} at {xp} XP.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.levels.guest": {
+    "of": "0d7a0bc06393",
+    "back": "Everybody starts at {level}. {join}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.levels.joinLink": {
+    "of": "13334baf6d48",
+    "back": "Join, and start climbing it",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.levels.marked": {
+    "of": "8f806e7d4011",
+    "back": "The marked levels are worth stopping to see: {marked}. Select a level to see its name, the XP required and the players who have reached it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.levels.youAre": {
+    "of": "7ae811641050",
+    "back": "You are on {level}, with {xp} XP. {rest}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.levels.topOfLadder": {
+    "of": "2019c96d47b4",
+    "back": "That is the top of the ladder — there is no rung above {top}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.levels.moreReaches": {
+    "of": "ae2ad588506b",
+    "back": "{count} more reaches {next}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.levels.progress": {
+    "of": "da511b1248b1",
+    "back": "{into} of {span} XP into level {level}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.floor": {
+    "of": "6d3578986e70",
+    "back": "Level {level}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.label": {
+    "of": "14fbe2db9199",
+    "back": "Level {level}, {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.none": {
+    "of": "96ded30f6f30",
+    "back": "No such level",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.pageTitle": {
+    "of": "137e5b7c4b6b",
+    "back": "Level {level} · {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.either": {
+    "of": "3386bfb55225",
+    "back": "The rungs either side",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.bottom": {
+    "of": "770acbae0bf7",
+    "back": "The bottom of the ladder",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.top": {
+    "of": "561ef04f2b1f",
+    "back": "The top of the ladder",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.crumb": {
+    "of": "6d3578986e70",
+    "back": "Level {level}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.toReachIt": {
+    "of": "9981b77d440f",
+    "back": "To reach it",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.climbedFrom": {
+    "of": "213a68787870",
+    "back": "Climbed from {from}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.aboveIt": {
+    "of": "296551b187b7",
+    "back": "Above it",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.nextRung": {
+    "of": "886023b95c20",
+    "back": "On to {next}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.nothingAbove": {
+    "of": "cb283ecf07a0",
+    "back": "Nothing — this is the top",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.rangeOpen": {
+    "of": "1f2db95904a9",
+    "back": "A member stands here on {from} XP or more.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.rangeClosed": {
+    "of": "21c1b639b468",
+    "back": "A member stands here on {from} XP up to {to}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.where": {
+    "of": "49065daa5f9c",
+    "back": "The whole ladder is on {ladder}, who is where is on {leaderboard}, and who went up a level lately is on {promotions}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.whereLadder": {
+    "of": "2ab468bf29f1",
+    "back": "the hundred levels",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.whereBoard": {
+    "of": "1ee95aa94712",
+    "back": "the leaderboard",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.wherePromotions": {
+    "of": "2a2ae9c8f865",
+    "back": "recent promotions",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.players": {
+    "of": "a81e60bcedb0",
+    "back": "Players at this level",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.whoLabel": {
+    "of": "cff3e084cd44",
+    "back": "Which players the rung lists",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.scopeLabel": {
+    "of": "9ffd24f878ce",
+    "back": "How much experience the rung counts",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.youAreOn": {
+    "of": "87ffbba89009",
+    "back": "You are on {link}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.youLink": {
+    "of": "3f7245d22c20",
+    "back": "level {level}, {name} →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.nobody": {
+    "of": "eb1b6f991948",
+    "back": "Nobody is standing on level {level} yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.nobodyNarrowed": {
+    "of": "e579c8513ac4",
+    "back": "None of {who} is standing on level {level} yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.more": {
+    "of": "74387929fdf9",
+    "back": "Only the first {count} people are listed here, with higher experience points first. Everyone's position can be viewed on {leaderboard}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.inviteGuest": {
+    "of": "b4388cc44471",
+    "back": "{join} and be the first to stand here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.level.inviteMember": {
+    "of": "5d2dea85d7c1",
+    "back": "{play} and be the first to stand here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.promotions.title": {
+    "of": "2a2ae9c8f865",
+    "back": "Recent level-ups",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.promotions.metaDescription": {
+    "of": "bbafe63e0e65",
+    "back": "Who went up an experience level on {site} lately, newest first: from which level to which, and when.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.promotions.intro": {
+    "of": "810f17892ec3",
+    "back": "Who went up a level lately, newest first. A level is read from the total, so a promotion is the moment an award carried somebody over a rung. An award that carried them over more than one is a single line, from where they stood to where they arrived. Games finished before the ladder was built were paid for by a backfill on 13 September 2026; a promotion that came from it is dated by the backfill and says which day’s play it was for. A record kept from another site is credited too: Include worldwide counts it, and a promotion the credit paid is dated by the payment and says where the play was; unticking it leaves it out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.promotions.whoLabel": {
+    "of": "37fdbe5ba898",
+    "back": "Which players the list shows",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.promotions.scopeLabel": {
+    "of": "d21803fbc80b",
+    "back": "How much experience the list counts",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.promotions.emptyNarrowed": {
+    "of": "de85f9a38d10",
+    "back": "None of {who} has gone up a level yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.promotions.emptyGuest": {
+    "of": "20d2fb874ee9",
+    "back": "Nobody has gone up a level yet. {join} and be the first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.promotions.emptyMember": {
+    "of": "4036f74a9963",
+    "back": "Nobody has gone up a level yet. {play} and be the first — finishing one earns experience whether you win it or not.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.promotions.older": {
+    "of": "ab21950a113f",
+    "back": "Show older level-ups",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.imported.twinLabel": {
+    "of": "ec364c3f1235",
+    "back": "{label}, elsewhere",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "xp.imported.twinBlurb": {
+    "of": "862ad37b51d8",
+    "back": "Counted from a record kept from another site: {label}, there rather than here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "headstart.stonesDescription": {
+    "of": "18fd5cd3261a",
+    "back": "Stones set on the star points before the first move. The other colour then moves first, and komi is half a point.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.cornersDescription": {
+    "of": "8cc879b3864a",
+    "back": "Discs of this colour on the corners before the first move, which nothing can ever turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.menDescription": {
+    "of": "3bdd05dea319",
+    "back": "Before play, take pieces from the stronger player's back rank. Giving odds of one man used to be common in clubs.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.fromGo": {
+    "of": "2ab797ca4d77",
+    "back": "Go",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.fromOthello": {
+    "of": "f5958436e3f7",
+    "back": "Othello",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.fromDraughts": {
+    "of": "143413686517",
+    "back": "Draughts",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.stones.one": {
+    "of": "922d6d4a21d1",
+    "back": "1 handicap stone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "1 顆讓子"
+  },
+  "headstart.stones.other": {
+    "of": "d22059386945",
+    "back": "{count} handicap stones",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.corners.one": {
+    "of": "5b6a97ee6bb3",
+    "back": "1 corner",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "1 個角落"
+  },
+  "headstart.corners.other": {
+    "of": "f7fefec8d552",
+    "back": "{count} corners",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.men.one": {
+    "of": "bb376d816502",
+    "back": "a man off the other side",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "讓對方少一個兵"
+  },
+  "headstart.men.other": {
+    "of": "4478edd4cb72",
+    "back": "{count} men off the other side",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.freeTurn.one": {
+    "of": "6a1747170e1e",
+    "back": "One handicap turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "讓先 1 回合"
+  },
+  "headstart.freeTurn.other": {
+    "of": "e524c5b6cb49",
+    "back": "{count} handicap turns.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "headstart.described": {
+    "of": "958efef9ebc5",
+    "back": "{colour} head start: {parts}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

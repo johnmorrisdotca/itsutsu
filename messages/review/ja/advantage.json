@@ -1,0 +1,130 @@
+{
+  "advantage.discsNote": {
+    "of": "b7bdad43354c",
+    "back": "It is a count of discs, not a forecast. In a game where discs are flipped, the lead changes hands many times near the end. Even a board that looks settled at move 30 almost never is.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "advantage.discsFewerNote": {
+    "of": "9baa97ac1d24",
+    "back": "It is a count of discs, not a forecast. Here the smaller number is better, and the aim is to finish with fewer discs than your opponent.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "advantage.homeNote": {
+    "of": "268f86883dd9",
+    "back": "It is the number of pieces that have reached the far camp. It shows how far each side has come, not who will arrive first. A group of pieces left behind can sometimes move faster than pieces that have already spread out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "advantage.homeFewerNote": {
+    "of": "d87b3b1b4dd4",
+    "back": "It is the number of pieces that have reached the far camp.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "advantage.scoreNote": {
+    "of": "b05fb7f8f725",
+    "back": "It is the score counted on the board as it stands, as stones plus the empty points surrounded by only one colour. Komi is included for White. It cannot tell which stones are dead, so a stone that will be captured is counted until it is captured. Early on, most of the board is still nobody's territory.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "advantage.scoreFewerNote": {
+    "of": "2fa43816f4e9",
+    "back": "It is the score counted on the board as it stands, with komi included for White.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "advantage.materialNote": {
+    "of": "15812f3954b9",
+    "back": "It is a plain count of the pieces left on the board, kings included. Here the number of pieces mostly decides the game, but a piece that is about to be forced into a capture is still counted. The number does not know what happens next.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "advantage.materialFewerNote": {
+    "of": "d17e1729c55c",
+    "back": "It is a plain count of the pieces left on the board, kings included.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "advantage.unreadable": {
+    "of": "123130425f07",
+    "back": "This game's advantage cannot be judged by this method",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "advantage.unreadableTurning": {
+    "of": "bc23336d1bc8",
+    "back": "A quarter of the board turns after every stone. Whatever is counted about this position falls apart on the next move, so any reading is already out of date by the time it is shown.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "advantage.unreadableQueued": {
+    "of": "3d0e300b92c4",
+    "back": "Here one piece covers several points, and what you can play next is whatever the waiting line hands you. Reading lines assumes stones placed one at a time, freely, and neither is true here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "advantage.unreadableConnection": {
+    "of": "20b72bc7db0d",
+    "back": "The whole position is one question, whether a chain reaches from one side to the other, and a count of stones cannot answer it. One stone can join two groups and decide a board that looked even.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "advantage.unreadableSquare": {
+    "of": "3ca36da78356",
+    "back": "Whoever lines up their four pieces in a row or a square wins. The pieces keep moving, and each side has four. Counting only ever gives the same number, and no line stays where it is, so there is nothing to read.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "advantage.unreadableAsymmetric": {
+    "of": "4378eb55f946",
+    "back": "The two players have different aims here: one tries to make a line and the other tries to stop every line. There is no common number on which both sides can be compared.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "advantage.unreadableShared": {
+    "of": "aa7b5a18e7c2",
+    "back": "The stones in this game do not belong to a colour, so black's position and white's position cannot be compared. All there is is the shape the two players build together.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "advantage.threatsNote": {
+    "of": "1d2e52030350",
+    "back": "It is a reading of the threats on the board, given in words rather than a number. This site does not search the position, so giving a number would make it look as if it had.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

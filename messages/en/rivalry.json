@@ -1,0 +1,76 @@
+{
+  "rivalry": {
+    "title": "Head to head",
+    "versus": "vs",
+    "wins": "Wins",
+    "draws": "Draws",
+    "games": "Games",
+    "allGames": "All games",
+    "lastPlayed": "Last played",
+    "notYet": "Not yet",
+    "streak": "Streak",
+    "against": "against {name}",
+    "unnamed": "A player",
+    "streakWon": {
+      "one": "{name} won the last game",
+      "other": "{name} won the last {count}"
+    },
+    "streakDrawn": {
+      "one": "The last game was a draw",
+      "other": "The last {count} were draws"
+    },
+    "never": {
+      "you": "You and {name} have never played each other",
+      "named": "{one} and {other} have never played each other"
+    },
+    "neverGame": {
+      "you": "You and {name} have never played {game} before",
+      "named": "{one} and {other} have never played {game} before"
+    },
+    "gapMonths": {
+      "you": "You haven't played {name} in {count} months",
+      "named": "{one} and {other} haven't played each other in {count} months"
+    },
+    "gapYear": {
+      "you": "You haven't played {name} in a year",
+      "named": "{one} and {other} haven't played each other in a year"
+    },
+    "gapYears": {
+      "you": "You haven't played {name} in {count} years",
+      "named": "{one} and {other} haven't played each other in {count} years"
+    },
+    "firstWin": {
+      "you": "Your first win against {name}",
+      "named": "{winner}'s first win against {loser}"
+    },
+    "firstLoss": {
+      "you": "{name}'s first win against you"
+    },
+    "beaten": {
+      "you": "You've beaten {name} {count} times in a row",
+      "named": "{winner} has beaten {loser} {count} times in a row"
+    },
+    "lostTo": {
+      "you": "You've lost to {name} {count} times in a row"
+    },
+    "drawnRun": {
+      "you": "Your last {count} games against {name} were draws",
+      "named": "The last {count} games between {one} and {other} were draws"
+    },
+    "allDrawn": {
+      "you": "Every game between you and {name} has been a draw",
+      "named": "Every game between {one} and {other} has been a draw"
+    },
+    "tied": {
+      "you": "You and {name} are tied {score}",
+      "named": "{one} and {other} are tied {score}"
+    },
+    "lead": {
+      "you": "You lead {name} {score}",
+      "named": "{leader} leads {trailer} {score}"
+    },
+    "behind": {
+      "you": "{name} leads you {score}"
+    }
+  }
+}

@@ -1,0 +1,500 @@
+{
+  "boardlook.themeKaya": {
+    "of": "7ef88ac5d5a3",
+    "back": "Kaya",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.themeShinkaya": {
+    "of": "6848f7a90fd7",
+    "back": "Shin-kaya",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.themeWashi": {
+    "of": "d13c9afab600",
+    "back": "Washi",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.themeSumi": {
+    "of": "74bf9744d848",
+    "back": "Sumi",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.themeMatcha": {
+    "of": "ba980d06796a",
+    "back": "Matcha",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.feltGreen": {
+    "of": "64035d1d2969",
+    "back": "Green",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.feltBlue": {
+    "of": "6bd61827c599",
+    "back": "Blue",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.feltRed": {
+    "of": "b0111de0e398",
+    "back": "Red",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.feltBlack": {
+    "of": "ed7d2c54184b",
+    "back": "Black",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.feltPicker": {
+    "of": "712ad2f566ff",
+    "back": "Board colour",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.feltOwnAria": {
+    "of": "3106bf79a68c",
+    "back": "Your board, {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.feltOwnTitle": {
+    "of": "50f44672e83e",
+    "back": "Your board ({name})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.stonesClassic": {
+    "of": "6adf26574d6d",
+    "back": "Slate & shell",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.stonesJade": {
+    "of": "378aa5bd82ed",
+    "back": "Jade & bone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.stonesSakura": {
+    "of": "2f242bfac78c",
+    "back": "Plum & blossom",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.stonesIndigo": {
+    "of": "6079927548ac",
+    "back": "Indigo and off-white.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.stonesNeon": {
+    "of": "483d15147042",
+    "back": "Neon",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.gridAuto": {
+    "of": "3903ccc1fc97",
+    "back": "Traditional view",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.gridAutoHint": {
+    "of": "d3c520fa771f",
+    "back": "Each game uses its original board drawing style. Gomoku and Go pieces are drawn on intersections, while tic-tac-toe and Reversi pieces are drawn in squares.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.gridLines": {
+    "of": "2cfc5f84c95b",
+    "back": "{site} view",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.gridLinesHint": {
+    "of": "17b7acef04be",
+    "back": "Pieces are always drawn on intersections, like Go. This is the site's drawing style and includes tic-tac-toe.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.gridCells": {
+    "of": "26424c65d9fe",
+    "back": "Squares view",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.gridCellsHint": {
+    "of": "324f20864df9",
+    "back": "Pieces are always drawn in squares, as on a chessboard. This includes Gomoku.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.sizeBy": {
+    "of": "ec58fcd474bb",
+    "back": "{width} by {height} board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.solidStep": {
+    "of": "6409a707f097",
+    "back": "{name}, size {step} of 5",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.focusThis": {
+    "of": "7cc5f0efa289",
+    "back": "this board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.focusDialog": {
+    "of": "dfb80b85f390",
+    "back": "{board}, on its own",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.focusOpen": {
+    "of": "57403253d68e",
+    "back": "Open {board} on its own",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.focusCloseAria": {
+    "of": "fdda50c417e0",
+    "back": "Close, back to the page",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.focusCloseTitle": {
+    "of": "31b1ad68e654",
+    "back": "Close (Esc)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.focusClose": {
+    "of": "c7fdddf79eaa",
+    "back": "Close",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.scaleGroup": {
+    "of": "e31bdac9539a",
+    "back": "Board size",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.scaleHeading": {
+    "of": "da1a832e699d",
+    "back": "Board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.scaleRegular": {
+    "of": "6f5de510e11d",
+    "back": "Regular",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.scaleRegularWhole": {
+    "of": "509d24be6c5f",
+    "back": "Regular board size, as the page draws it",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.scaleLarge": {
+    "of": "7d4ca7f48eff",
+    "back": "Large",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.scaleLargeWhole": {
+    "of": "eb339175cf9b",
+    "back": "Large board, halfway to full screen",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.scaleFull": {
+    "of": "038d17665fc5",
+    "back": "Full",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.scaleFullWhole": {
+    "of": "b81f3e1ea381",
+    "back": "Full screen board, as large as the window allows",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.bareEnter": {
+    "of": "8638e7a73076",
+    "back": "Just the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.bareEnterTitle": {
+    "of": "31f1cfd21d81",
+    "back": "Show only the board and moves.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.bareClose": {
+    "of": "c7fdddf79eaa",
+    "back": "Close",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.bareCloseTitle": {
+    "of": "157023610be6",
+    "back": "Close, and bring back the rest of the page (Esc)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.bareLabel": {
+    "of": "8638e7a73076",
+    "back": "Just the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.twistAnti": {
+    "of": "bf1bc0d7866f",
+    "back": "Turn quadrant {quadrant} anticlockwise",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.twistClock": {
+    "of": "144f5e116683",
+    "back": "Turn quadrant {quadrant} clockwise",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.guideCapture": {
+    "of": "d691aa73d606",
+    "back": "You must capture.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.guideMost": {
+    "of": "8cdd3af0158c",
+    "back": "You must choose a move that captures the most pieces.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.guideOnly.one": {
+    "of": "ea2b98c37864",
+    "back": "There is only one legal move now: {moves}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "現在只有一種走法：{moves}。"
+  },
+  "boardlook.guideOnly.other": {
+    "of": "588b2cd88f3f",
+    "back": "There are only {count} legal moves now: {moves}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.guidePieces.one": {
+    "of": "6850a81693a6",
+    "back": "The piece that may move: {moves}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "可以移動的棋子：{moves}。"
+  },
+  "boardlook.guidePieces.other": {
+    "of": "6850a81693a6",
+    "back": "The pieces that may move: {moves}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.squareBlocked": {
+    "of": "a79a2428fcf4",
+    "back": "blocked",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.squareHot": {
+    "of": "6ed3675ff171",
+    "back": "hotspot",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.squareWorm": {
+    "of": "ea91c8450df0",
+    "back": "wormhole",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.squareForbidden": {
+    "of": "8fd68093fa6b",
+    "back": "forbidden",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.squareEmpty": {
+    "of": "2f8267a89ad5",
+    "back": "empty",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.squareKing": {
+    "of": "1d51a0c83c29",
+    "back": "{colour} king",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.squareStone": {
+    "of": "4c2a1a8f503d",
+    "back": "{colour} stone",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.squareLine": {
+    "of": "9527c80dcf1a",
+    "back": "{point}, {what}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.playedOn": {
+    "of": "a6d0c550063a",
+    "back": "Played on {site} · {day}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "boardlook.storyTitle": {
+    "of": "ca1c3326c6ae",
+    "back": "{black} vs {white} · {game}, {board}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

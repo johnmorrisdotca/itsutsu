@@ -1,0 +1,31 @@
+{
+  "catalogue": {
+    "played": "{quantity, plural, other {{count}판 플레이됨}}",
+    "nobodyYet": "아직 아무도 플레이하지 않았어요",
+    "beFirst": "첫 번째로 플레이하기 →",
+    "beFirstStranger": "읽어 보는 건 무료예요 — 가입하고 첫 번째로 플레이해 보세요 →",
+    "topPlayer": "최고 플레이어",
+    "poolPeople": "사람 중",
+    "poolComputer": "봇 상대",
+    "topMeansPeople": "이 게임의 사람들 사이 순위표 맨 위예요. 회원끼리 둔 레이팅 대국 기준이고, 레이팅이 높은 순이에요. 전적은 그 순위표에서의 승–패–무예요.",
+    "topMeansComputer": "아직 사람 중에는 순위를 가진 사람이 없어서, 봇을 상대로 한 순위표의 맨 위예요. 별도의 순위표라서 사람들의 순위표에는 합산되지 않아요. 전적은 그 순위표에서의 승–패–무예요.",
+    "noStanding": "레이팅 대국이 아직 없어요",
+    "joinToSeeWho": "가입하고 누구인지 보기 →",
+    "play": "플레이 →",
+    "standings": "순위표 →",
+    "wonTitle": "이 순위표에서 이긴 레이팅 대국",
+    "lostTitle": "이 순위표에서 진 레이팅 대국",
+    "drawnTitle": "이 순위표에서 비긴 레이팅 대국",
+    "lastToday": "마지막 플레이: 오늘",
+    "lastYesterday": "마지막 플레이: 어제",
+    "lastDays": "마지막 플레이: {count}일 전",
+    "lastMonths": "마지막 플레이: {count}개월 전",
+    "lastYears": "마지막 플레이: {count}년 전",
+    "familyPlayed": "{quantity, plural, other {계열 전체에서 {count}판 플레이됨}}",
+    "familyTried": "여기서 {total}개 중 {played}개를 해 봤어요",
+    "crownsHeld": "왕관 최다",
+    "crownCount": "{total}개 중 {count}개",
+    "crownMeans": "왕관은 한 게임의 순위표에서 1위를 뜻하며, 그 게임이 보여 주는 기준을 따라요. 이 플레이어는 이 계열에서 누구보다 많은 게임의 1위예요.",
+    "crownsShared": "왕관 공동 보유: {count}명"
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "puzzle": {
+    "clock": {
+      "timeUp": "時間到。",
+      "tenSeconds": "剩下十秒。",
+      "minutesLeft": "{quantity, plural, other {剩下 {count} 分鐘。}}",
+      "countdown": "{clock}倒數計時"
+    },
+    "outcome": {
+      "won": "獲勝",
+      "found": "找到了",
+      "solved": "已解開",
+      "outOfTime": "時間到",
+      "outOfSwaps": "交換次數用完",
+      "outOfGuesses": "猜測次數用完",
+      "givenUp": "已放棄"
+    },
+    "sizeLabel": {
+      "draw": "翻牌",
+      "freeCells": "空格",
+      "suits": "花色",
+      "layout": "牌局",
+      "length": "長度",
+      "hand": "手牌",
+      "lattice": "字格",
+      "size": "大小"
+    },
+    "level": {
+      "number": "第 {number} 關",
+      "portal": "傳送門第 {number} 關",
+      "big": "大塊第 {number} 關",
+      "next": "第 {next} 關 →",
+      "nextSkipping": "第 {next} 關，你還沒完成的第一關 →"
+    },
+    "key": {
+      "inWordTwice": "在單字中出現 2 次",
+      "inWordTimes": "在單字中出現 {count} 次",
+      "inRow": "這一列有 {count} 個"
+    },
+    "help": {
+      "headStart": "起步提示",
+      "cheated": "作弊畫了一條線",
+      "explosionsSoft": "爆炸已減弱",
+      "explosionsOff": "爆炸已關閉",
+      "guided": "已顯示解題步驟",
+      "helped": "有輔助：{help}"
+    },
+    "count": {
+      "hint": "{quantity, plural, other {{count} 次提示}}",
+      "jump": "{quantity, plural, other {{count} 次跳躍}}",
+      "letter": "{quantity, plural, other {{count} 個字母}}",
+      "kana": "{quantity, plural, other {{count} 個假名}}",
+      "tile": "{quantity, plural, other {{count} 張牌}}",
+      "word": "{quantity, plural, other {{count} 個單字}}",
+      "point": "{quantity, plural, other {{count} 分}}",
+      "puzzle": "{quantity, plural, other {{count} 個謎題}}",
+      "check": "{quantity, plural, other {{count} 次檢查}}"
+    },
+    "mode": {
+      "sakasa": {
+        "blurb": "避開答案，把 {rows} 列填滿。綠色字母要留在原位，橘色字母必須再用，黑色字母不能重複使用。",
+        "ruleLetter": "Sakasa 逆さ（顛倒），任何難度都能選用，是我們版本的 Antiwordle，把謎題整個翻過來：單字照樣藏起來，但目標是永遠不要打出它。填滿每一列而沒有打出它就獲勝；一旦打出它，遊戲就結束。你揭露的每個字母都必須再用一次，綠色的要放在原位，橘色的可以放在任何位置，黑色字母不能再打第二次，同一個單字也不能用兩次，所以每一列都會逼近你要避開的那個單字。越難，列數越多：簡單要填的列數和一般困難的 Gomoji 相同，困難則要填滿整個版面。沒有起手優勢，假名版也沒有附贈的黑色單字。每通過一列得 {row}，全部通過再多得 {through}。每種長度都有每日 Sakasa，所有人都是同一個單字。",
+        "ruleKana": "Sakasa 逆さ（顛倒），任何難度都能選用，是我們版本的 Antiwordle，把謎題整個翻過來：單字照樣藏起來，但目標是永遠不要打出它。填滿每一列而沒有打出它就獲勝；一旦打出它，遊戲就結束。你揭露的每個假名都必須再用一次，綠色的要放在原位，橘色的可以放在任何位置，黑色假名不能再打第二次，同一個單字也不能用兩次，所以每一列都會逼近你要避開的那個單字。越難，列數越多：簡單要填的列數和一般困難的 Gomoji 相同，困難則要填滿整個版面。沒有起手優勢，假名版也沒有附贈的黑色單字。每通過一列得 {row}，全部通過再多得 {through}。每種長度都有每日 Sakasa，所有人都是同一個單字。"
+      },
+      "nige": {
+        "blurb": "一開始沒有固定答案。每次猜測會顯示能保留最多候選單字的顏色，直到只剩一種可能。最多可以猜 {rows} 次。",
+        "ruleLetter": "Nige 逃げ（逃跑），任何難度都能選用，是我們版本的 Absurdle，完全不藏單字：每次猜測都會得到讓剩餘可能單字最多的顏色，絕不推翻已經顯示過的顏色，只有當你猜的剛好是唯一剩下的單字時，才算找到。每個難度都提供整個版面的所有列，難度由該難度的字庫決定；沒有起手優勢，假名版也沒有附贈的黑色單字。版面下方那一行會告訴你它還有多少單字可以躲，列數用完時，它會說出其中一個。每種長度也都有每日 Nige，所有人都一樣，字母和顏色也和平常一樣。",
+        "ruleKana": "Nige 逃げ（逃跑），任何難度都能選用，是我們版本的 Absurdle，完全不藏單字：每次猜測都會得到讓剩餘可能單字最多的顏色，絕不推翻已經顯示過的顏色，只有當你猜的剛好是唯一剩下的單字時，才算找到。每個難度都提供整個版面的所有列，難度由該難度的字庫決定；沒有起手優勢，假名版也沒有附贈的黑色單字。版面下方那一行會告訴你它還有多少單字可以躲，列數用完時，它會說出其中一個。每種長度也都有每日 Nige，所有人都一樣，假名和顏色也和平常一樣。"
+      },
+      "futago": {
+        "ruleLetter": "任何難度都可選 Futago 双子（雙胞胎），同時猜左右並排的兩個單字。每次輸入會同時在還沒解開的兩側判定。鍵盤上的每個字母也分成兩半，顯示兩側的顏色。比單字模式多一次機會。每日題目每種長度也都有兩個單字。",
+        "ruleKana": "任何難度都可選 Futago 双子（雙胞胎），同時猜左右並排的兩個假名單字。開局附贈的單字在左右兩側都會顯示全黑。每次輸入會在還沒解開的版面判定；假名鍵分成兩半，顯示兩側的顏色。比單字模式多一次機會。每日題目每種長度也都有兩個單字。"
+      },
+      "yotsugo": {
+        "ruleLetter": "Yotsugo 四つ子（四胞胎），任何難度都能選用，同時藏四個單字，分別在兩個版面的四個象限中：每次猜測都會送到每個象限，直到該象限的單字被找到為止，每個按鍵會分成四個角，顯示每個象限的顏色，猜測次數比單一單字多三次，每種長度的困難模式都是九次。",
+        "ruleKana": "Yotsugo 四つ子（四胞胎），任何難度都能選用，同時藏四個假名單字，分別在兩個版面的四個象限中，附贈的黑色單字對四個單字都是黑色：每次猜測都會送到每個象限，直到該象限的單字被找到為止，每個假名鍵會分成四個角，顯示每個象限的顏色，猜測次數比單一單字多三次。"
+      }
+    },
+    "size": {
+      "short": "短",
+      "medium": "中",
+      "long": "長",
+      "small": "小",
+      "large": "大",
+      "huge": "特大",
+      "colossal": "巨大",
+      "cube": "立方體",
+      "sphere": "球體",
+      "octahedron": "八面體",
+      "icosahedron": "二十面體",
+      "tetrahedron": "四面體",
+      "prism": "三角柱",
+      "trapezohedron": "偏方面體",
+      "dodecahedron": "十二面體",
+      "rhombicDodecahedron": "菱形十二面體",
+      "bipyramid": "雙錐",
+      "icositetrahedron": "二十四面體",
+      "triacontahedron": "三十面體",
+      "box": "長方體",
+      "cross": "十字",
+      "ring": "環",
+      "torus": "環面",
+      "star": "星形",
+      "heart": "愛心",
+      "solid": "{step}{solid}",
+      "colossalTall": "超大直式 {width}×{height}",
+      "tall": "直式 {width}×{height}",
+      "inWords": "{size} 尺寸",
+      "inWordsSolid": "{size}",
+      "across": "橫向 {count} 格"
+    },
+    "rules": {
+      "sizes": "大小",
+      "boardsYouMake": "你自製的棋盤",
+      "proofSuido": "每個關卡和每個棋盤都只有一個答案。關卡是一次做好的，它們所屬的套件在每次建置時都會把每一關重新證明一遍；你自製的棋盤，在你看到之前也會用同樣的方式檢查。所以不會出現有兩個答案或沒有答案的棋盤。",
+      "proofTobiishi": "每個關卡至少有一個答案：每一關都是從終點開始倒推、一次跳一步做出來的，它們所屬的套件在每次建置時，都會在每一關重播那個答案。所以不會出現無路可走的關卡。一個關卡可能有不只一種解法，任何一種都能解開它。",
+      "proofMeikyuu": "每個迷宮都只有一條通路：通道是這樣挖出來的，任意兩處之間都只有一條路徑，它們所屬的套件在每次建置時，都會對每一關重新證明這一點。所以不會出現有兩條通路或沒有通路的迷宮。",
+      "proofLevels": "每個關卡都只有一個答案。本站自己的解題程式在製作關卡時就證明過了，並且在每次建置網站時再證明一次，所以不會出現有兩個答案或沒有答案的棋盤。",
+      "proofDeal": "每個牌局都有解。瀏覽器在發牌前就先完整求解，只會發出確定能贏的牌。",
+      "proofWinnable": "「有解牌局」在發牌前已由瀏覽器完整求解，因此都能贏。「任意牌局」是隨機洗牌後發出，有些牌局可能無解。",
+      "proofCube": "每個打亂都能解開：它是從已還原的方塊轉動而來，所以照原路轉回去一定能解開，其他能讓每一面變成同一種顏色的方法也算。",
+      "proofLayout": "每個牌局都能清空。發牌的瀏覽器會先排出一個成對取牌的順序，照這個順序就能清空，其他能清空的取法也算。",
+      "proofTiles": "每一袋牌都能排完：發牌的瀏覽器會先把這些牌排成一個填字遊戲，用同一批牌排出的其他填字方式也算。",
+      "proofKuniate": "國家由謎題的編號決定，所以同一個網址永遠問同一個國家，每日題目對所有人都是同一個。",
+      "proofGrid": "每個謎題都只有一個答案。製作它的瀏覽器會在你看到之前先檢查，所以不會出現有兩個答案或沒有答案的格子。",
+      "levelsLine": "難度：{list}。",
+      "madeLevelsLine": "你自製的棋盤，各難度：{list}。",
+      "aloneGame": "遊戲只屬於一個人，在你自己的瀏覽器中進行：牌是在那裡洗的，每一步也都在那裡檢查，直到最後一張牌歸位前，不會傳送任何資料到任何地方。",
+      "aloneSolve": "解題只屬於一個人，一次完成，在你自己的瀏覽器中進行：謎題完成前，不會傳送任何與它有關的資料。",
+      "paidCube": "還原後，本站會從打亂的狀態起逐步驗證。會員每種打亂方式可以領一次經驗值。",
+      "paidCards": "獲勝的牌局由本站從發牌起一步一步檢查，會員可以獲得經驗值，每副牌只有一次。",
+      "paidGrid": "完成的謎題由本站依上述每項規則檢查，答案正確的格子，會員可以獲得經驗值，每個格子謎題只有一次。",
+      "keptSuido": "會員做到一半的關卡或棋盤會出現在「我的對局」，保留管片方向與計時。已解開的關卡會存入帳號，沒有帳號時則存在這個瀏覽器。",
+      "keptLevels": "會員畫到一半的關卡會出現在「我的對局」，保留畫好的線和計時。已解開的關卡會存入帳號，沒有帳號時則存在這個瀏覽器。",
+      "keptPuzzle": "會員做到一半的謎題會出現在「我的對局」，保留離開時的進度和計時。沒有帳號就不會保存進度。同一個網址仍會開啟同一題，計時會重新開始。",
+      "notRated": "單人謎題不計對局積分，也不影響對局排行榜。你可以在遊戲目錄裡找到這些謎題。",
+      "tilesInHand": "手牌 {count} 張",
+      "layoutSize": "{name}（{count} 張牌）",
+      "proofHachinosu": "每個蜂巢都能用常見單字完成：製作它的瀏覽器會先把這些單字數一遍，再依它們的價值來訂目標。"
+    },
+    "solve": {
+      "timeTaken": "所用時間",
+      "pause": "暫停",
+      "resume": "繼續",
+      "paused": "已暫停",
+      "pausedWords": "計時已停止，回來之前格子會被蓋住。",
+      "timeLeft": "{clock}計時剩餘時間",
+      "hint": "提示",
+      "hintUsed": "提示 · 已用 {count} 次",
+      "hintNoRace": "競賽中不能用提示",
+      "hintChosenAtSetUp": "提示要在設定謎題時選擇",
+      "show": "顯示",
+      "showSpent": "沒有檢查次數了：「顯示」要用檢查次數來換",
+      "showWords": "標出錯誤的格子",
+      "check": "檢查",
+      "checkLeft": "檢查 · 剩 {count} 次",
+      "noChecks": "沒有檢查次數了",
+      "queued": "你目前離線，所以這筆紀錄會先存在這台裝置上，等你重新連上網路後再提交。",
+      "couldNotRecord": "本站無法記錄這次解題。",
+      "couldNotReach": "無法連上本站來記錄這次解題。",
+      "couldNotKeep": "本站無法保存。"
+    },
+    "way": {
+      "gamePage": "{name} 的頁面",
+      "family": "類別"
+    },
+    "done": {
+      "inMoves": "{quantity, plural, other {，共 {count} 步}}",
+      "givenUpTail": "，歷時 {time}{moves}。",
+      "wonTail": "，用時 {time}{moves}。",
+      "outOfTimeTail": "：{clock}計時從 {time} 倒數到零，仍未解開。",
+      "solvedTail": "，用時 {time}{moves}{onClock}。",
+      "onClock": "，使用{clock}計時",
+      "resultGivenUp": "已放棄，歷時 {time}{moves}",
+      "resultWon": "獲勝，用時 {time}{moves}",
+      "resultSolved": "已解開，用時 {time}",
+      "joinToBePaid": "會員解題可以獲得經驗值。加入之後，下一次就算數。",
+      "paid": "+{points} 經驗值，來自{awards}。",
+      "alreadyPaid": "這個謎題已經領過經驗值，或今天的額度已用完，不過解題紀錄仍然有效。",
+      "recording": "正在記錄你的解題…",
+      "unsolvedGuest": "以未解開結束。會員的謎題會被保存，玩到最後還能獲得少量經驗值。",
+      "unsolvedPaid": "以未解開結束：玩到最後獲得 +{points} 經驗值。",
+      "unsolved": "以未解開結束。",
+      "unsolvedKeeping": "以未解開結束。保存中…",
+      "keptBefore": "已保存在",
+      "keptLink": "我的對局",
+      "keptAfter": "，維持當時的樣子，和你完成的謎題放在一起。",
+      "helpedCounts": "{says}。算作已解開，但不得分，也不會列入最快排行。",
+      "helpedNoBlock": "{says}。算作已解開，但不得分，也不會列入最快排行，而且不會開啟下一組關卡：想開啟的話，請在爆炸開啟的狀態下解開它。",
+      "handedIn": "已提交。上方的競賽會顯示目前的排名。",
+      "dealAgain": "重新發牌 →",
+      "another": "再來一個 {name} →",
+      "changeDraw": "更改翻牌張數或翻牌輪數",
+      "changeLanguage": "更改語言或難度",
+      "changeClue": "更改線索或難度",
+      "changeSize": "更改大小或難度",
+      "seeHowFar": "看看進行到哪裡",
+      "seeGame": "查看這一局",
+      "replay": "回放這次解題"
+    },
+    "award": {
+      "puzzleSolved": "解題",
+      "puzzleEnded": "玩到最後",
+      "firstOfVariant": "你第一次玩這個謎題",
+      "firstOfFamily": "你的第一個謎題",
+      "everyVariantPlayed": "玩遍本站所有遊戲",
+      "everyFamilyPlayed": "每種類別都玩過",
+      "raceWon": "贏得競賽"
+    },
+    "press": {
+      "undo": "復原",
+      "restart": "重來",
+      "cheat": "作弊",
+      "fit": "符合視窗",
+      "playAgain": "再玩一次",
+      "solved": "已解開。",
+      "solvedBest": "已解開，最佳 {time}。"
+    },
+    "replay": {
+      "back": "上一步",
+      "move": "步數",
+      "on": "下一步",
+      "deal": "起始牌局"
+    }
+  }
+}

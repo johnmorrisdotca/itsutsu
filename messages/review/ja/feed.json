@@ -1,0 +1,411 @@
+{
+  "feed.title": {
+    "of": "f38badbb2bd0",
+    "back": "Recent activity.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.homeLink": {
+    "of": "283cbba485f9",
+    "back": "Your own recent activity.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.lead": {
+    "of": "021867bcc8e7",
+    "back": "What you and your buddies played recently. Newest first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.leadEveryone": {
+    "of": "6f8917c81e1d",
+    "back": "Games that ended here recently, games newly added, and the site's news (first events, new leaders, fastest records). Names are shown only for computers and members who answered that they are 18 or over.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "ask": "Says who is named by age (18 or over): about children, so a native read is recommended."
+  },
+  "feed.tabMine": {
+    "of": "e177f601419f",
+    "back": "You and your buddies.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.tabEveryone": {
+    "of": "f7af6675ec30",
+    "back": "Everyone (the same word as the Players page's Everyone filter).",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.tabsLabel": {
+    "of": "224cb9f319ae",
+    "back": "Whose activity to show.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.today": {
+    "of": "5c9cf5e0dd47",
+    "back": "Today.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.yesterday": {
+    "of": "655d11bd2af0",
+    "back": "Yesterday.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.won.you": {
+    "of": "035ed08aff4a",
+    "back": "You won against {other} at {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.won.named": {
+    "of": "1ec820b7a1f7",
+    "back": "{who} won against {other} at {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.lost.you": {
+    "of": "064309d1e20e",
+    "back": "You lost to {other} at {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.lost.named": {
+    "of": "7fc0ff50abc5",
+    "back": "{who} lost to {other} at {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.drawn.you": {
+    "of": "0f0297e50d73",
+    "back": "You drew with {other} at {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.drawn.named": {
+    "of": "069d32a33afb",
+    "back": "{who} drew with {other} at {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.started.you": {
+    "of": "ac62b837fac2",
+    "back": "You started a game of {game} with {other}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.started.named": {
+    "of": "3784b4d53b56",
+    "back": "{who} started a game of {game} with {other}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.waiting.you": {
+    "of": "4c252bd1637a",
+    "back": "You started a game of {game}. Waiting for an opponent.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.waiting.named": {
+    "of": "24c006f3c282",
+    "back": "{who} started a game of {game}. Waiting for an opponent.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.xp.you": {
+    "of": "dd1abae1bf32",
+    "back": "You earned {xp}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.xp.named": {
+    "of": "bb5cb5eef5c6",
+    "back": "{who} earned {xp}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.ip.you": {
+    "of": "d6a22d3043ce",
+    "back": "You won {ip}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.ip.named": {
+    "of": "eace885e69e1",
+    "back": "{who} won {ip}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.credited.you": {
+    "of": "1ee3bd474d1d",
+    "back": "{xp} was added for games on other sites.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.credited.named": {
+    "of": "b6ec2031999c",
+    "back": "{xp} was added to {who} for games played on other sites.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.level.you": {
+    "of": "52c0f7a2fd64",
+    "back": "You became level {level}, \"{name}\".",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.level.named": {
+    "of": "5bc0e07a782e",
+    "back": "{who} became level {level}, \"{name}\".",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.puzzleOne.you": {
+    "of": "8fc4cf0ed861",
+    "back": "You solved 1 {game} puzzle.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.puzzleOne.named": {
+    "of": "6646eddc5a3b",
+    "back": "{who} solved 1 {game} puzzle.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.puzzleMany.you": {
+    "of": "938a2e9e8b2e",
+    "back": "You solved {count} {game} puzzles.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.puzzleMany.named": {
+    "of": "f7b4f1240347",
+    "back": "{who} solved {count} {game} puzzles.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.news.firstGameWon": {
+    "of": "24cce9f0cc3c",
+    "back": "{game} was played here for the first time. {who} won against {other}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.news.firstGameDrawn": {
+    "of": "809d5fb1f26d",
+    "back": "{game} was played here for the first time. {who} and {other} drew.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.news.firstGame": {
+    "of": "785310f34b17",
+    "back": "{game} was played here for the first time.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.news.firstPlace": {
+    "of": "d527c5df71fc",
+    "back": "{who} took first place at {game}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.news.botBeaten": {
+    "of": "1eada1db3a07",
+    "back": "{who} won against {other} at {game}. The first person here to win.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.news.botBeatenNobody": {
+    "of": "8cf0727fa05c",
+    "back": "{other} lost at {game} for the first time.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.news.firstWin": {
+    "of": "d6b9659d61e2",
+    "back": "{who} won for the first time here ({game}).",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.news.firstLoss": {
+    "of": "f824262779ef",
+    "back": "{who} lost for the first time here ({game}).",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.news.bestTime": {
+    "of": "cd5656fcf3a8",
+    "back": "Fastest record at {game} {board} broken: {who}, {time}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.news.bestTimeNobody": {
+    "of": "ab718d5bbb74",
+    "back": "Fastest record at {game} {board} broken: {time}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.added": {
+    "of": "3c3698899346",
+    "back": "Newly added: {games}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.seeGame": {
+    "of": "178afeb1b4d4",
+    "back": "See the game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.seeLadder": {
+    "of": "3811f7402556",
+    "back": "See the ladder.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.seeFastest": {
+    "of": "9f787c76b544",
+    "back": "See the fastest records.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.seeSolves": {
+    "of": "06601c3efb6d",
+    "back": "See the records of what was solved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.somebody": {
+    "of": "4d212f9c677e",
+    "back": "Somebody.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.emptyMine": {
+    "of": "8b9b611a4641",
+    "back": "Nothing yet. When you or your buddies start or finish a game, earn experience, go up a level or solve a puzzle, it is shown here, newest first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.emptyEveryone": {
+    "of": "2008ba32fd54",
+    "back": "Nothing yet. There are no recent games between players this tab can show, no new games and no news.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.beFirst": {
+    "of": "8a33551af916",
+    "back": "Become the first to play →",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "feed.findBuddies": {
+    "of": "e04cbe94072f",
+    "back": "Find buddies.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

@@ -1,0 +1,492 @@
+{
+  "home.hero": {
+    "of": "6b3b0588c23d",
+    "back": "Board games, puzzles and cards, at my own pace.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.catalogue": {
+    "of": "b55dbe9b9f94",
+    "back": "{count}. From gomoku to Reversi, go, Solitaire and mahjong, there are also puzzles to solve alone and party games played around one smartphone. You can play with someone in front of you or anyone in the world, learn the shapes that win, and every game you finish is kept.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.numbers": {
+    "of": "47163b304a0e",
+    "back": "{site} is in early release and by invitation. So far there are {players}, {games} between people, and {here}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.hereNow": {
+    "of": "24665811a734",
+    "back": "{count} people online now",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.numbersAsk": {
+    "of": "c9b3ab36657f",
+    "back": "Ask for an invitation, or help with testing",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.askInvite": {
+    "of": "1035573ff769",
+    "back": "Ask for an invitation",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.learnGames": {
+    "of": "052b26cac00d",
+    "back": "Learn the games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.fiveTitle": {
+    "of": "4b47c708bd63",
+    "back": "Gomoku",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.fiveBody": {
+    "of": "75c78dbea3a0",
+    "back": "Gomoku, renju, Connect6 and the other games that grew from lining up stones, plus Reversi, checkers and go. There are {count} kinds of board games in all, and each one's rules are one click away.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.phonesTitle": {
+    "of": "1ef5886fbc20",
+    "back": "One board on two smartphones",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.phonesBody": {
+    "of": "e8482c451f69",
+    "back": "Start a game, hand over the other seat as a QR code, and you can take turns from your own places. No account or app is needed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.keptTitle": {
+    "of": "89b015c24314",
+    "back": "Every game saved",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.keptBody": {
+    "of": "7d83b57a055c",
+    "back": "A finished game is recorded with its stones in order and stays for good. The move history does not vanish after a few years. You can replay it, send a friend the one move you want to show, and see how a player's rating moved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.forkTitle": {
+    "of": "b967a8fdfed7",
+    "back": "Branch from any position",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.forkBody": {
+    "of": "6fa0e0a391c6",
+    "back": "A close game is worth another try. From any move of any game, you can start another game against the same opponent from the same position, and carry on both.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.opponentsTitle": {
+    "of": "720d8868fd8d",
+    "back": "There is always an opponent",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.opponentsBody": {
+    "of": "9b40355e2f34",
+    "back": "Five graded computers, from the gentlest, play every game. In addition there are two specialist computers that play only Reversi or only gomoku. Games against computers are also rated games, and the record is kept just like a person's.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.ladderTitle": {
+    "of": "36ec528a0e22",
+    "back": "A ranking table for each game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.ladderBody": {
+    "of": "e7ee3e5dc28b",
+    "back": "Each game has its own rating and ranking table. Games against computers are counted separately, so beating a computer does not change your ranking among people.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.paceTitle": {
+    "of": "73f957495a91",
+    "back": "At your own pace",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.paceBody": {
+    "of": "d2a3b25eb18e",
+    "back": "With no clock, you can play when you are able. One move a day is fine. You can also add a blitz, rapid or classical time limit. Like the old turn-based sites, you can run a dozen or so games at once, and the games waiting for my move come first.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.learnTitle": {
+    "of": "c4bd14ccd0d8",
+    "back": "Learn the standard patterns",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.learn.one": {
+    "of": "b2df379f80e0",
+    "back": "A strategy guide explaining the attacking lines, openings and endings that decide these games. Each also shows which games it applies to.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "これらのゲームの勝敗を分ける攻め筋、序盤、終盤を解説した攻略ガイドです。それぞれ、当てはまるゲームも示しています。"
+  },
+  "home.learn.other": {
+    "of": "d28d8bb5de24",
+    "back": "{count} strategy guides explain the attacking lines, openings and endings that decide these games. Each also shows which games it applies to.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.families.title": {
+    "of": "5de1d8fc47bb",
+    "back": "{count} families",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.families.lead": {
+    "of": "79264c40d376",
+    "back": "It began with gomoku, and the other families are the games that grew up beside it, from Reversi and checkers to go and hex. Open one to see the games of that family, their rules, and a picture of each board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.storyTitle": {
+    "of": "f791321b94a3",
+    "back": "Origin",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.story.one": {
+    "of": "5f0b05dca0c9",
+    "back": "For many years the creator of this site and his parents played across two homes on ItsYourTurn and GoldToken, the big turn-based sites of the early web. Othello with his father, and gomoku, Pente and Othello with his mother. For hours a day, with dozens of games open at once, they even became members to raise the daily limit on moves, because twenty moves would not last until noon. Those sites understood that a game between people who love each other does not need to be fast, and that what matters is that it stays. {site} is a continuation of that, and a mark of respect for it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.story.two": {
+    "of": "dc4bd8797248",
+    "back": "The family is half Japanese, and the games came with that heritage. Gomoku has been played on go boards in Japan since the Heian period, 1,000 years ago. The name of this site is just the number five said in Japanese: {kanji}, that is, five stones.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.story.read": {
+    "of": "0856d61be591",
+    "back": "Read the whole story →",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.door": {
+    "of": "38b2c7776b72",
+    "back": "{site} {kanji} is invitation-only. If you have a 合言葉, {enter}. If you do not, {ask}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.doorEnter": {
+    "of": "c4c1dc458a51",
+    "back": "please enter from here",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.doorAsk": {
+    "of": "4c351a3fee90",
+    "back": "please ask from here",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.beta.title": {
+    "of": "d5150c48b88e",
+    "back": "Beta version, free, looking for testing collaborators",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.beta.lead": {
+    "of": "fd7d7ff31da2",
+    "back": "{site} is a beta version. The games are real and every finished game is kept, but pages change from week to week and bugs may appear. It is free, and no payment or purchase is needed. While it is small it is invitation-only.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.beta.nobody": {
+    "of": "7efcc0296726",
+    "back": "Everyone who helps with testing is thanked on {link} under the name they play with. We are grateful to everyone who has helped.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.beta.some.one": {
+    "of": "77169a935804",
+    "back": "One person is already helping test {site}, and they are thanked on {link} under the name they play with. We are grateful to everyone who has helped.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    },
+    "unused": "すでに1人の方が{site}のテストに協力してくださっていて、遊んでいる名前で、{link}にお名前を載せてお礼をしています。ご協力くださったすべての方に感謝しています。"
+  },
+  "home.beta.some.other": {
+    "of": "1337e5754129",
+    "back": "{count} people are already helping test {site}, and each is thanked on {link} under the name they play with. We are grateful to everyone who has helped.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.beta.thanksLink": {
+    "of": "a3220c3f17b5",
+    "back": "the thank-you page",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.ask.lead": {
+    "of": "43a04dc956de",
+    "back": "We are looking for people to help with testing, and skill at the games does not matter. What helps most is the following.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.ask.play": {
+    "of": "24f49d6fb468",
+    "back": "Play a few games against people or computers, on a smartphone as well as a computer.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.ask.report": {
+    "of": "14a186e77a32",
+    "back": "Tell us where a rule looked wrong, which page was confusing, or where a move did not go where you placed it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.ask.say": {
+    "of": "338da0da6f2c",
+    "back": "Tell us which game you want to play here next, and which games you played on earlier sites.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.ask.member": {
+    "of": "2af408c9b261",
+    "back": "You are already a member, so you are also a testing collaborator. Please send what you notice to {mail}. It is also good to hand the other seat of a game to a friend. Two people on one board is the best test.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.ask.stranger": {
+    "of": "d44ee10e0ffe",
+    "back": "To join, ask for an invitation and add a line about yourself. If you also want to help with testing, say so in the same message. People who played on {sites} are especially welcome. You can also contact {mail} directly.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.start.newTitle": {
+    "of": "43d73e93a7df",
+    "back": "For those new to it",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.start.returningTitle": {
+    "of": "58e2ee0dcdf8",
+    "back": "For those who have played before",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.start.browse": {
+    "of": "d556262bddf7",
+    "back": "Look at the games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.start.browseLine": {
+    "of": "c4cf5bde5bde",
+    "back": "{label}: every game's rules, a picture of its board, and its origin are given.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.start.guide": {
+    "of": "eea36ad71ba6",
+    "back": "Read a guide",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.start.guideLine": {
+    "of": "de5d424c0a00",
+    "back": "{label}: it introduces the shapes that win and the mistakes everyone makes once.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.start.story": {
+    "of": "a5e7d48ad5e2",
+    "back": "Read the story",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.start.storyLine": {
+    "of": "92c6b4d46036",
+    "back": "{label}: it describes why this site exists and how it counts.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.start.begin": {
+    "of": "050c4775155a",
+    "back": "Start a game",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.start.beginLine": {
+    "of": "c974d0c53af2",
+    "back": "{label}: choose the game, the board and the opponent (a person or a computer).",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.start.roots": {
+    "of": "c3446a96ff04",
+    "back": "The roots of the games",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.start.rootsLine": {
+    "of": "fdb14e500b07",
+    "back": "{label}: it introduces a thousand years of gomoku, Othello, and famous openings.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.start.bots": {
+    "of": "1cbfca558238",
+    "back": "Get to know the computers",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.start.botsLine": {
+    "of": "71958fcd69d6",
+    "back": "{label}: it introduces the five graded and two specialist computers, and how their strength was measured.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.start.beginLineInvite": {
+    "of": "a551af79692d",
+    "back": "{label}: choose the game, the board and the opponent (a person or a computer) (after an invitation arrives).",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  },
+  "home.start.older": {
+    "of": "561ff507197c",
+    "back": "Have you played for many years on {first} or {second}? Write to {mail} with the site and the name you played under. Your record can be copied one game at a time and shown beside your games here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-10-06"
+    }
+  }
+}

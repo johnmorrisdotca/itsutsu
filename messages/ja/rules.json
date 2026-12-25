@@ -1,0 +1,24 @@
+{
+  "rules": {
+    "object": "目的",
+    "board": "盤",
+    "play": {
+      "title": "手順",
+      "button": "遊ぶ →"
+    },
+    "house": "細則",
+    "learn": "学び",
+    "inspired": {
+      "tetromino": "7種類のテトロミノ",
+      "starBattle": "スターバトル（星が1つの形）",
+      "anagramGrid": "文字タイルを並べ替えて単語の格子を作る競争ゲーム",
+      "swapGrid": "文字を入れ替えて単語を直す格子のパズル"
+    },
+    "inspiredBy": "{name}に着想を得た版です。名称は権利者に帰属し、ここに記すのは当サイト独自の規則です。",
+    "alsoKnownAs": "別名は{names}。",
+    "from": "{country}発",
+    "imageAlt": "対局中の{game}の盤面",
+    "everyGamePlayed": "ここでの{game}の全対局",
+    "wikipedia": "{game}をウィキペディアで読む ↗"
+  }
+}

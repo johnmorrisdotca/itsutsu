@@ -1,0 +1,506 @@
+{
+  "replay.start": {
+    "of": "6071e9d077cd",
+    "back": "Start",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.back": {
+    "of": "da336fdc0dbd",
+    "back": "Back",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.play": {
+    "of": "c3396195e91c",
+    "back": "Play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.pause": {
+    "of": "2c35e9a3a4ed",
+    "back": "Pause",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.forward": {
+    "of": "acfc4e74a650",
+    "back": "Forward",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.end": {
+    "of": "4cace601aa24",
+    "back": "End",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.scrubber": {
+    "of": "af9fb5c3e82d",
+    "back": "Move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.moveOf": {
+    "of": "d9338d9e4ba8",
+    "back": "Move {move} of {last}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.made": {
+    "of": "e1128eb90687",
+    "back": "made {when}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.ended": {
+    "of": "a5100e6c262d",
+    "back": "ended {when}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.started": {
+    "of": "9e5df8a97c7d",
+    "back": "started {when}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.boardLabel": {
+    "of": "db1c3f6328d3",
+    "back": "this game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.noStones": {
+    "of": "73454c9e7721",
+    "back": "No stones were played in this game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.noMoves": {
+    "of": "f1fffe79d7bb",
+    "back": "No moves yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.flip": {
+    "of": "890857c8561b",
+    "back": "Flip the board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.flipBack": {
+    "of": "52fd065a74e7",
+    "back": "Flip the board back",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.showNumbers": {
+    "of": "68bafeacb8e2",
+    "back": "Show move numbers",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.hideNumbers": {
+    "of": "77e33594831d",
+    "back": "Hide move numbers",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.moves": {
+    "of": "ecbe6a8eda88",
+    "back": "Moves",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.movesAsText": {
+    "of": "a4b4a85f4d73",
+    "back": "Moves as text",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.copyAsText": {
+    "of": "34a74d33fc9c",
+    "back": "Copy as text",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.copyAll": {
+    "of": "dbe2e2e8a4dd",
+    "back": "Copy it all",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.copied": {
+    "of": "fcce450c45f4",
+    "back": "Copied",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.show": {
+    "of": "86927b464e9e",
+    "back": "show",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.hide": {
+    "of": "0c19fe121207",
+    "back": "hide",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.advanced": {
+    "of": "4820d952cb11",
+    "back": "Advanced",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.forkSays": {
+    "of": "952d646af154",
+    "back": "A new game from the position on the board, move {move}, against the same player, each of you keeping your colour. You set the clock first, and this game stays as it ended.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.forkHint": {
+    "of": "d80fffdd3340",
+    "back": "Step back to an earlier move, and you can play a new game on from that position against the same player.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.forkLabel": {
+    "of": "9e2beb9f49e6",
+    "back": "Play from move {move}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.said": {
+    "of": "fec89873056c",
+    "back": "Game messages.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.sent": {
+    "of": "277e1a592116",
+    "back": "What they sent",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.beforeGame": {
+    "of": "6bea4d90900c",
+    "back": "Before the game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.moveNumber": {
+    "of": "2fce7963a82d",
+    "back": "Move {move}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.hideGameHint": {
+    "of": "c042a20e4194",
+    "back": "Hidden games still count in your totals; they just leave your public list.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.showOnList": {
+    "of": "85300cbfab4a",
+    "back": "Show on my list",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.hideFromList": {
+    "of": "3617f01784a3",
+    "back": "Hide from my list",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.selfVerdict": {
+    "of": "6f37116d7b3a",
+    "back": "How do you think you played?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.selfWell": {
+    "of": "833c7ca252f3",
+    "back": "Well",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.selfNotWell": {
+    "of": "4f1ee61008e0",
+    "back": "Not well",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.selfPrivate": {
+    "of": "941d8c79e061",
+    "back": "Private; only you see it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.empty": {
+    "of": "3ad262244b4b",
+    "back": "No games match these filters yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.rowAria": {
+    "of": "9071c7c4e49f",
+    "back": "Replay: {black} vs {white}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.vs": {
+    "of": "a1fb540bcc5b",
+    "back": "vs",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.allShown": {
+    "of": "8ac689f483f5",
+    "back": "All {games} shown.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.progressMore": {
+    "of": "edd268af7a91",
+    "back": "{shown} of {total} shown. Keep scrolling for more.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.progressLoading": {
+    "of": "86b61a8df403",
+    "back": "{shown} of {total} shown — reading more…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.scrollFailed": {
+    "of": "81c38fb9b617",
+    "back": "More games could not be loaded just now — the pages below still work.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.pagination": {
+    "of": "842433f0a425",
+    "back": "Pagination",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.pageOf": {
+    "of": "067d5708564e",
+    "back": "Page {page} of {pages} · {games}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.previous": {
+    "of": "13256df2ec81",
+    "back": "Previous",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.next": {
+    "of": "ae9d525462f3",
+    "back": "Next",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.stopNarrowing": {
+    "of": "74f234352ddb",
+    "back": "Stop narrowing to {label}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.remove": {
+    "of": "f11cc93bc73e",
+    "back": "— remove",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.howItWent": {
+    "of": "7bebe7d550d1",
+    "back": "How it went for {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.yours": {
+    "of": "c84459f0729f",
+    "back": "Yours",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.leadAll": {
+    "of": "46bd7afcb2dd",
+    "back": "Every finished game, newest first. Open one to replay it stone by stone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.leadGame": {
+    "of": "5cb2ffc3095a",
+    "back": "Every finished game of {game}, newest first. Open one to replay it stone by stone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.memberUnknown": {
+    "of": "8f0600047522",
+    "back": "That member could not be found, so this is the unfiltered record.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.filtersInvalid": {
+    "of": "5eafb9b42af7",
+    "back": "Those filters were not valid, so this is the unfiltered record.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.textHeadingAll": {
+    "of": "960bd966ea9f",
+    "back": "{site} — every finished game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.textHeadingGame": {
+    "of": "59b25c622b13",
+    "back": "{site} — every finished game of {game}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.formatIyt": {
+    "of": "ac8716beacb4",
+    "back": "IYT style",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "replay.formatGt": {
+    "of": "18f5d7a8e941",
+    "back": "GT style",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

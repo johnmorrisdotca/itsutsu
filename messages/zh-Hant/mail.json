@@ -1,0 +1,68 @@
+{
+  "mail": {
+    "because": "你會收到這封信，是因為你在 {site} 上玩遊戲。有任何問題嗎？請寫信到 {address}。",
+    "stopHow": "要停止接收{words}，或停止接收 {site} 的任何電子郵件：",
+    "yourGames": "我的對局：",
+    "questions": "有任何問題嗎？請寫信到 {address}。",
+    "turn": {
+      "subject": "{site} 上輪到你了",
+      "body": "對方下了一步，棋盤正等著你。"
+    },
+    "over": {
+      "subject": "你在 {site} 上的對局已經結束",
+      "draw": "你的對局以和局結束。",
+      "won": "你的對局已經結束，你獲勝了。",
+      "lost": "你的對局已經結束，你落敗了。",
+      "record": "到「我的對局」查看紀錄：",
+      "subjectWon": "你在 {game} 中擊敗了 {opponent}",
+      "subjectLost": "{opponent} 贏了你的 {game} 對局",
+      "subjectDraw": "你和 {opponent} 的 {game} 對局以和局結束",
+      "headWon": "你在 {game} 對局中擊敗了 {opponent}。",
+      "headLost": "你在 {game} 對局中輸給了 {opponent}。",
+      "headDraw": "你和 {opponent} 的 {game} 對局以和局結束。",
+      "ratingUp": "你的積分上升了 {change}。",
+      "ratingDown": "你的積分下降了 {change}。",
+      "finalPosition": "最終局面：",
+      "playAgain": "再玩一局：",
+      "person": "{name}"
+    },
+    "length": {
+      "moves": "這局共 {moves}。",
+      "in": "這局共 {moves}，歷時 {over}。",
+      "over": "這局共 {moves}，橫跨 {over}。",
+      "underMinute": "不到一分鐘"
+    },
+    "minute": "{quantity, plural, other {{count} 分鐘}}",
+    "hour": "{quantity, plural, other {{count} 小時}}",
+    "day": "{quantity, plural, other {{count} 天}}",
+    "invite": {
+      "subject": "{who} 邀請你到 {site} 玩遊戲",
+      "lead": "{who} 邀請你加入 {site}。這裡有五子棋、Othello、Pente 等回合制棋盤遊戲，你可以照自己的步調下棋。",
+      "valid": "這份邀請可讓一個人加入，有效期限為 {days} 天：",
+      "why": "你收到這封信，是因為 {who} 在 {site} 輸入你的電子郵件地址，請我們寄出邀請。{site} 沒有儲存你的地址，只有再收到別人寄給你的邀請時，才會再寄信給你。",
+      "named": "{name}",
+      "aFriend": "一位朋友"
+    },
+    "refusal": {
+      "notProduction": "這裡尚未開啟電子郵件功能，所以沒有寄出任何信件。",
+      "noKey": "這裡還沒有開啟電子郵件功能，所以沒有寄出任何信件。",
+      "memberDayCap": "你今天寄出的電子郵件已達個人每日上限（{limit} 封），所以這封信沒有寄出。請明天再試。",
+      "siteDayCap": "本站今天寄出的郵件已達上限，這封信沒有寄出。請明天再試。",
+      "requestRepeatCap": "今天已經送出過針對這個地址、或來自你所在位置的申請。請等候回覆。",
+      "requestDayCap": "今天的邀請申請名額已經全部用完。請改寫信到 {address}，並說明你是誰。",
+      "siteMonthCap": "本站這個月寄出的郵件已達上限，這封信沒有寄出。",
+      "countUnavailable": "目前無法寄出這封電子郵件，所以沒有寄出任何信件。",
+      "transportError": "無法確認這封電子郵件已寄出，可能不會送達。",
+      "noticesOff": "對局通知功能尚未開啟，所以沒有寄出任何信件。",
+      "noAddress": "沒有可寄信的地址，所以沒有寄出任何信件。",
+      "noStopLink": "未寄出：每封電子郵件都會說明如何停止接收，而這封信無法附上該連結。",
+      "toAChild": "未寄出：該地址屬於未滿 13 歲的會員，本站絕不會寄電子郵件給兒童。"
+    },
+    "request": {
+      "badAddress": "請提供我們可以回覆你的電子郵件地址。",
+      "nameLong": "請將你的名字控制在 {limit} 個字元以內。",
+      "aboutLong": "請控制在 {limit} 個字元以內。",
+      "links": "請不要附上連結——一句話介紹你是誰就夠了。"
+    }
+  }
+}

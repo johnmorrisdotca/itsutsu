@@ -1,0 +1,24 @@
+{
+  "rules": {
+    "object": "Objective",
+    "board": "Board",
+    "play": {
+      "title": "How to play",
+      "button": "Play →"
+    },
+    "house": "House rules",
+    "learn": "Learn",
+    "inspired": {
+      "tetromino": "the seven tetromino shapes",
+      "starBattle": "Star Battle (one star)",
+      "anagramGrid": "the anagram-grid race games",
+      "swapGrid": "the swap-the-letters word grid"
+    },
+    "inspiredBy": "Inspired by {name}. The name belongs to its owner; this is our own version of the rules.",
+    "alsoKnownAs": "Also known as {names}.",
+    "from": "From {country}",
+    "imageAlt": "A game of {game} in progress",
+    "everyGamePlayed": "Every game of {game} played here",
+    "wikipedia": "Read about {game} on Wikipedia ↗"
+  }
+}

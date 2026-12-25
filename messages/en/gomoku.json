@@ -1,0 +1,19 @@
+{
+  "gomoku": {
+    "seatOne": "Player 1",
+    "seatTwo": "Player 2",
+    "playerNumber": "Player {number}",
+    "obstacleNone": "Every intersection is playable.",
+    "obstacleHoshi": "The star points are sealed off. Tengen, at the centre, stays open.",
+    "drawNone": "No limit. The game ends when somebody wins or the board fills.",
+    "drawHalf": "A draw once half as many moves as the board has points have been played with nobody winning.",
+    "drawThreeQuarters": "A draw once three quarters as many moves as the board has points have been played with nobody winning.",
+    "cells": "{count} cells",
+    "hexagon": "a hexagon of {count} cells",
+    "hexagram": "a hexagram of {count} cells",
+    "squareA": "a {size}×{size} board",
+    "squareAn": "an {size}×{size} board",
+    "shelfGuests": "{games} from other families",
+    "shelfBoth": "{games}, and {guests} from other families"
+  }
+}

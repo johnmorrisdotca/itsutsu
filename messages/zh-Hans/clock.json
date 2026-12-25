@@ -1,0 +1,8 @@
+{
+  "clock": {
+    "noneDescription": "想用多久都行。",
+    "blitzDescription": "3分钟，之后是三个10秒的读秒时段。",
+    "rapidDescription": "10分钟，之后是三个30秒的读秒时段。",
+    "classicalDescription": "30分钟，之后是五个1分钟的读秒时段。"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "handicapoffer": {
+    "already": "這已經是 {game} 中{colour}的規則了。",
+    "twoStones": "只適用於每回合下兩顆棋子的遊戲。",
+    "captures": "只適用於有吃子的遊戲。"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "feed": {
+    "title": "动态",
+    "homeLink": "你的动态",
+    "lead": "你和你的好友最近玩的内容，最新的在前。",
+    "leadEveryone": "最近在这里结束的对局、新上线的游戏，以及本站的消息：首次、新的领先者和最佳用时。只有机器人和已表示年满18岁的会员才会显示名字。",
+    "tabMine": "你和你的好友",
+    "tabEveryone": "所有人",
+    "tabsLabel": "显示谁的动态",
+    "today": "今天",
+    "yesterday": "昨天",
+    "won": {
+      "you": "你在{game}中击败了{other}",
+      "named": "{who}在{game}中击败了{other}"
+    },
+    "lost": {
+      "you": "你在{game}中输给了{other}",
+      "named": "{who}在{game}中输给了{other}"
+    },
+    "drawn": {
+      "you": "你在{game}中与{other}战平",
+      "named": "{who}在{game}中与{other}战平"
+    },
+    "started": {
+      "you": "你开始了一局{game}，对手是{other}",
+      "named": "{who}开始了一局{game}，对手是{other}"
+    },
+    "waiting": {
+      "you": "你开始了一局{game}，等待有人入座",
+      "named": "{who}开始了一局{game}，等待有人入座"
+    },
+    "xp": {
+      "you": "你获得了{xp}",
+      "named": "{who}获得了{xp}"
+    },
+    "ip": {
+      "you": "你赢得了{ip}",
+      "named": "{who}赢得了{ip}"
+    },
+    "credited": {
+      "you": "你因在其他网站上玩过的游戏获得了{xp}",
+      "named": "{who}因在其他网站上玩过的游戏获得了{xp}"
+    },
+    "level": {
+      "you": "你升到了{level}级，{name}",
+      "named": "{who}升到了{level}级，{name}"
+    },
+    "puzzleOne": {
+      "you": "你解开了一道{game}谜题",
+      "named": "{who}解开了一道{game}谜题"
+    },
+    "puzzleMany": {
+      "you": "你解开了{count}道{game}谜题",
+      "named": "{who}解开了{count}道{game}谜题"
+    },
+    "news": {
+      "firstGameWon": "{game}首次在这里被玩：{who}击败了{other}",
+      "firstGameDrawn": "{game}首次在这里被玩：{who}与{other}战平",
+      "firstGame": "{game}首次在这里被玩",
+      "firstPlace": "{who}在{game}中登上第一名",
+      "botBeaten": "{who}在{game}中击败了{other}，是这里第一个做到的人",
+      "botBeatenNobody": "{other}在{game}中首次被击败",
+      "firstWin": "{who}在这里的首场胜利：{game}",
+      "firstLoss": "{who}在这里的首场失利：{game}",
+      "bestTime": "{game}{board}的新最佳用时：{who}，{time}",
+      "bestTimeNobody": "{game}{board}的新最佳用时：{time}"
+    },
+    "added": "这里新增：{games}",
+    "seeGame": "查看对局",
+    "seeLadder": "查看排行榜",
+    "seeFastest": "查看最快用时",
+    "seeSolves": "查看他们的解题记录",
+    "somebody": "有人",
+    "emptyMine": "这里还没有内容。当你或好友开始或结束一局游戏、获得经验值、升级或解开谜题时，会显示在这里，最新的在前。",
+    "emptyEveryone": "这里还没有内容：最近没有此标签页可显示的玩家之间结束的对局，没有新游戏，也没有消息。",
+    "beFirst": "成为第一个玩的人 →",
+    "findBuddies": "找好友 →"
+  }
+}

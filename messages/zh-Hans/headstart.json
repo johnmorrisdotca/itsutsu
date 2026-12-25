@@ -1,0 +1,15 @@
+{
+  "headstart": {
+    "stonesDescription": "第一步之前，先在星位上放好棋子。然后由另一种颜色先走，贴目为半点。",
+    "cornersDescription": "第一步之前，这种颜色的棋子先放在角上，这些棋子永远不会被翻转。",
+    "menDescription": "第一步之前，从对方底线拿走若干棋子：让一子，就像棋社从前所给的那样。",
+    "fromGo": "围棋",
+    "fromOthello": "奥赛罗棋",
+    "fromDraughts": "跳棋",
+    "stones": "{quantity, plural, other {{count}颗让子}}",
+    "corners": "{quantity, plural, other {{count}个角}}",
+    "men": "{quantity, plural, other {拿掉对方{count}枚棋子}}",
+    "freeTurn": "{quantity, plural, other {{count}次自由回合}}",
+    "described": "{colour}的起步优势：{parts}"
+  }
+}

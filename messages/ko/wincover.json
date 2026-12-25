@@ -1,0 +1,17 @@
+{
+  "wincover": {
+    "seeBoard": "판 보기",
+    "solved": "해결",
+    "won": "승리",
+    "youWin": "승리했어요",
+    "wins": "{who} 승리",
+    "shareWin": "{who} 공동 승리",
+    "draw": "무승부",
+    "you": "나",
+    "afterTime": " — {time} 만에",
+    "afterTimeMoves": " — {time} 만에, 총 {moves}",
+    "againSamePlayers": "같은 상대와 다시 하기",
+    "playAgain": "다시 하기",
+    "computer": "봇"
+  }
+}

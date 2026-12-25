@@ -1,0 +1,226 @@
+{
+  "puzzle": {
+    "clock": {
+      "timeUp": "Se acabó el tiempo.",
+      "tenSeconds": "Quedan diez segundos.",
+      "minutesLeft": "{quantity, plural, =1 {Queda un minuto.} other {Quedan {count} minutos.}}",
+      "countdown": "Cuenta regresiva: {clock}"
+    },
+    "outcome": {
+      "won": "Ganado",
+      "found": "Encontrado",
+      "solved": "Resuelto",
+      "outOfTime": "Sin tiempo",
+      "outOfSwaps": "Sin intercambios",
+      "outOfGuesses": "Sin intentos",
+      "givenUp": "Abandonado"
+    },
+    "sizeLabel": {
+      "draw": "Robo",
+      "freeCells": "Casillas libres",
+      "suits": "Palos",
+      "layout": "Disposición",
+      "length": "Longitud",
+      "hand": "Mano",
+      "lattice": "Retícula",
+      "size": "Tamaño"
+    },
+    "level": {
+      "number": "Nivel {number}",
+      "portal": "Nivel de portal {number}",
+      "big": "Nivel de piezas grandes {number}",
+      "next": "Nivel {next} →",
+      "nextSkipping": "Siguiente pendiente: nivel {next} →"
+    },
+    "key": {
+      "inWordTwice": "dos veces en la palabra",
+      "inWordTimes": "{count} veces en la palabra",
+      "inRow": "{count} en la fila"
+    },
+    "help": {
+      "headStart": "Ventaja inicial",
+      "cheated": "La trampa trazó una línea",
+      "explosionsSoft": "explosiones suavizadas",
+      "explosionsOff": "explosiones desactivadas",
+      "guided": "se mostraron los pasos de la solución",
+      "helped": "Con ayuda: {help}"
+    },
+    "count": {
+      "hint": "{quantity, plural, =1 {{count} pista} other {{count} pistas}}",
+      "jump": "{quantity, plural, =1 {{count} salto} other {{count} saltos}}",
+      "letter": "{quantity, plural, =1 {{count} letra} other {{count} letras}}",
+      "kana": "{quantity, plural, =1 {{count} kana} other {{count} kana}}",
+      "tile": "{quantity, plural, =1 {{count} ficha} other {{count} fichas}}",
+      "word": "{quantity, plural, =1 {{count} palabra} other {{count} palabras}}",
+      "point": "{quantity, plural, =1 {{count} punto} other {{count} puntos}}",
+      "puzzle": "{quantity, plural, =1 {{count} puzle} other {{count} puzles}}",
+      "check": "{quantity, plural, =1 {{count} comprobación} other {{count} comprobaciones}}"
+    },
+    "mode": {
+      "sakasa": {
+        "blurb": "No encuentre la palabra: llene las {rows} filas sin escribirla. Cada verde se queda, cada naranja se usa de nuevo y un negro no se escribe dos veces.",
+        "ruleLetter": "Sakasa 逆さ (del revés), una opción en cualquier nivel y nuestra versión de Antiwordle, da la vuelta al puzle: como siempre hay una palabra oculta, y el objetivo es no escribirla nunca. Llene todas las filas sin ella y habrá ganado; escríbala y la partida se acaba. Cada letra que descubra debe usarse de nuevo, un verde en su sitio y un naranja en cualquier lugar, una letra negra no puede volver a escribirse, y ninguna palabra se repite, de modo que cada fila se va cerrando sobre la única palabra que se está evitando. Más difícil es más largo: el fácil pide tantas filas como un Gomoji difícil normal, el difícil el tablero entero. No hay ventaja inicial, y en kana no hay palabra negra gratuita. Cada fila superada suma {row}, y superarlas todas suma {through} más. Hay un Sakasa del día en cada longitud, la misma palabra para todos.",
+        "ruleKana": "Sakasa 逆さ (del revés), una opción en cualquier nivel y nuestra versión de Antiwordle, da la vuelta al puzle: como siempre hay una palabra oculta, y el objetivo es no escribirla nunca. Llene todas las filas sin ella y habrá ganado; escríbala y la partida se acaba. Cada kana que descubra debe usarse de nuevo, un verde en su sitio y un naranja en cualquier lugar, un kana negro no puede volver a escribirse, y ninguna palabra se repite, de modo que cada fila se va cerrando sobre la única palabra que se está evitando. Más difícil es más largo: el fácil pide tantas filas como un Gomoji difícil normal, el difícil el tablero entero. No hay ventaja inicial, y en kana no hay palabra negra gratuita. Cada fila superada suma {row}, y superarlas todas suma {through} más. Hay un Sakasa del día en cada longitud, la misma palabra para todos."
+      },
+      "nige": {
+        "blurb": "Todavía no hay ninguna palabra oculta: cada intento recibe los colores que dejan más palabras posibles, y solo se encuentra cuando no queda ninguna otra. {rows} intentos.",
+        "ruleLetter": "Nige 逃げ (huida), una opción en cualquier nivel y nuestra versión de Absurdle, no oculta ninguna palabra: cada intento recibe como respuesta los colores que dejan más palabras posibles, sin volver nunca atrás sobre un color ya mostrado, y la palabra solo se encuentra cuando su intento es la única palabra que queda. Da todas las filas del tablero en cada nivel, y la dificultad es la lista de palabras del nivel; no hay ventaja inicial, y en kana no hay palabra negra gratuita. La línea bajo el tablero indica entre cuántas palabras tiene aún que esconderse y, cuando se acaban las filas, nombra una de ellas. También hay un Nige del día en cada longitud, igual para todos, con las letras y los colores de siempre.",
+        "ruleKana": "Nige 逃げ (huida), una opción en cualquier nivel y nuestra versión de Absurdle, no oculta ninguna palabra: cada intento recibe como respuesta los colores que dejan más palabras posibles, sin volver nunca atrás sobre un color ya mostrado, y la palabra solo se encuentra cuando su intento es la única palabra que queda. Da todas las filas del tablero en cada nivel, y la dificultad es la lista de palabras del nivel; no hay ventaja inicial, y en kana no hay palabra negra gratuita. La línea bajo el tablero indica entre cuántas palabras tiene aún que esconderse y, cuando se acaban las filas, nombra una de ellas. También hay un Nige del día en cada longitud, igual para todos, con los kana y los colores de siempre."
+      },
+      "futago": {
+        "ruleLetter": "Futago 双子 (gemelos), una opción en cualquier nivel, oculta dos palabras a la vez, una junto a otra en un mismo tablero: cada intento va a las dos palabras hasta que se encuentra una, cada tecla se divide para mostrar los colores de ambos tableros, y hay un intento más que para una sola palabra. También hay dos palabras del día en cada longitud.",
+        "ruleKana": "Futago 双子 (gemelos), una opción en cualquier nivel, oculta dos palabras en kana a la vez, una junto a otra en un mismo tablero, con la palabra negra gratuita en negro frente a ambas: cada intento va a las dos palabras hasta que se encuentra una, cada tecla de kana se divide para mostrar los colores de ambos tableros, y hay un intento más que para una sola palabra. También hay dos palabras del día en cada longitud."
+      },
+      "yotsugo": {
+        "ruleLetter": "Yotsugo 四つ子 (cuatrillizos), una opción en cualquier nivel, oculta cuatro palabras a la vez, en los cuatro cuartos de dos tableros: cada intento va a cada cuarto hasta que se encuentra su palabra, cada tecla se divide en cuatro esquinas para mostrar el color de cada cuarto, y hay tres intentos más que para una sola palabra: nueve en difícil en cada longitud.",
+        "ruleKana": "Yotsugo 四つ子 (cuatrillizos), una opción en cualquier nivel, oculta cuatro palabras en kana a la vez, en los cuatro cuartos de dos tableros, con la palabra negra gratuita en negro frente a las cuatro: cada intento va a cada cuarto hasta que se encuentra su palabra, cada tecla de kana se divide en cuatro esquinas para mostrar el color de cada cuarto, y hay tres intentos más que para una sola palabra."
+      }
+    },
+    "size": {
+      "short": "Corto",
+      "medium": "Mediano",
+      "long": "Largo",
+      "small": "Pequeño",
+      "large": "Grande",
+      "huge": "Enorme",
+      "colossal": "Colosal",
+      "cube": "Cubo",
+      "sphere": "Esfera",
+      "octahedron": "Octaedro",
+      "icosahedron": "Icosaedro",
+      "tetrahedron": "Tetraedro",
+      "prism": "Prisma triangular",
+      "trapezohedron": "Trapezoedro",
+      "dodecahedron": "Dodecaedro",
+      "rhombicDodecahedron": "Dodecaedro rómbico",
+      "bipyramid": "Bipirámide",
+      "icositetrahedron": "Icositetraedro",
+      "triacontahedron": "Triacontaedro",
+      "box": "Caja",
+      "cross": "Cruz",
+      "ring": "Anillo",
+      "torus": "Toro",
+      "star": "Estrella",
+      "heart": "Corazón",
+      "solid": "{step} ({solid})",
+      "colossalTall": "Alto colosal {width}×{height}",
+      "tall": "Alto {width}×{height}",
+      "inWords": "tamaño {size}",
+      "inWordsSolid": "el tamaño {size}",
+      "across": "{count} de ancho"
+    },
+    "rules": {
+      "sizes": "Tamaños",
+      "boardsYouMake": "Tableros que usted crea",
+      "proofSuido": "Cada nivel y cada tablero tiene exactamente una solución. Los niveles se hicieron una sola vez, y el paquete del que proceden vuelve a comprobar cada uno de ellos cada vez que se compila; un tablero que usted crea se comprueba de la misma manera antes de que lo vea. Así que nunca hay un tablero con dos soluciones ni sin ninguna.",
+      "proofTobiishi": "Cada nivel tiene al menos una solución: cada uno se hizo trabajando hacia atrás desde su meta, un salto cada vez, y el paquete del que proceden repite esa solución en todos los niveles cada vez que se compila. Así que nunca hay un nivel sin salida. Un nivel puede tener más de una, y cualquiera de ellas lo resuelve.",
+      "proofMeikyuu": "Cada laberinto tiene exactamente un camino de salida: los pasillos se tallan de modo que haya un solo camino entre dos lugares cualesquiera, y el paquete del que proceden lo vuelve a comprobar en todos los niveles cada vez que se compila. Así que nunca hay un laberinto con dos caminos de salida ni sin ninguno.",
+      "proofLevels": "Cada nivel tiene exactamente una solución. El propio resolvedor del sitio lo comprobó cuando se hicieron los niveles, y lo vuelve a comprobar cada vez que se compila el sitio, así que nunca hay un tablero con dos soluciones ni sin ninguna.",
+      "proofDeal": "Todo reparto se puede ganar: el navegador que lo reparte ya lo ha jugado hasta la última carta, y no reparte ninguno que no haya jugado.",
+      "proofWinnable": "Todo reparto ganable se puede ganar: el navegador que lo reparte ya lo ha jugado hasta la última carta, y un reparto solo se llama ganable una vez que se ha hecho así. Un reparto cualquiera es la mezcla tal como cae, y algunas de ellas no se pueden ganar.",
+      "proofCube": "Toda mezcla se puede resolver: se hace girando un cubo resuelto, así que deshacer los giros en sentido inverso siempre la resuelve, y cualquier otra manera de dejar cada cara de un solo color también cuenta.",
+      "proofLayout": "Todo reparto se puede despejar: el navegador que lo reparte establece primero un orden para retirar las parejas, así que ese orden lo despeja, y cualquier otro orden que lo despeje también cuenta.",
+      "proofTiles": "Toda bolsa se puede terminar: el navegador que la reparte coloca primero sus fichas como un único crucigrama, y cualquier otro crucigrama con las mismas fichas también cuenta.",
+      "proofKuniate": "El país sale del número del puzle, así que una misma dirección siempre pide el mismo país, y el del día es el mismo para todos.",
+      "proofGrid": "Cada puzle tiene exactamente una solución. El navegador que lo crea lo comprueba antes de que usted lo vea, así que nunca hay una cuadrícula con dos soluciones ni sin ninguna.",
+      "levelsLine": "Niveles: {list}.",
+      "madeLevelsLine": "Un tablero que usted crea, en un nivel: {list}.",
+      "aloneGame": "Una partida es para una sola persona, en su propio navegador: el reparto se baraja y cada jugada se comprueba allí, y no se envía nada a ninguna parte hasta que la última carta llega a su lugar.",
+      "aloneSolve": "Resolver es cosa de una sola persona, en una sola sesión, en su propio navegador: no se envía nada de un puzle a ninguna parte hasta que está terminado.",
+      "paidCube": "El sitio comprueba un cubo resuelto, giro a giro desde la mezcla, y un miembro recibe XP por ello, una vez por mezcla.",
+      "paidCards": "El sitio comprueba una partida ganada, jugada a jugada desde el reparto, y un miembro recibe XP por ella, una vez por reparto.",
+      "paidGrid": "El sitio comprueba un puzle terminado con todas las reglas anteriores, y un miembro recibe XP por una cuadrícula correcta, una vez por cuadrícula.",
+      "keptSuido": "Un nivel o un tablero a medio girar se guarda para un miembro y espera en Mis partidas, con las piezas y el reloj como estaban. Los niveles que ha resuelto se guardan en su cuenta, o en este navegador si no tiene una.",
+      "keptLevels": "Un nivel a medio dibujar se guarda para un miembro y espera en Mis partidas, con las líneas y el reloj como estaban. Los niveles que ha resuelto se guardan en su cuenta, o en este navegador si no tiene una.",
+      "keptPuzzle": "Un puzle a medio hacer se guarda para un miembro y espera en Mis partidas, tal como se dejó, con el reloj y todo. Sin cuenta no se guarda nada: la misma dirección devuelve el mismo puzle y su reloj empieza de nuevo.",
+      "notRated": "Nada se valora, a nadie se le gana y ninguna clasificación cuenta una resolución. Un puzle es un juego del catálogo y no una partida entre dos jugadores.",
+      "tilesInHand": "{count} fichas en la mano",
+      "layoutSize": "{name} ({count} fichas)",
+      "proofHachinosu": "Toda colmena se puede terminar con palabras comunes: el navegador que la crea las cuenta primero y fija la meta según lo que valen."
+    },
+    "solve": {
+      "timeTaken": "tiempo empleado",
+      "pause": "Pausar",
+      "resume": "Reanudar",
+      "paused": "En pausa",
+      "pausedWords": "El reloj se ha detenido y la cuadrícula queda tapada hasta que vuelva.",
+      "timeLeft": "tiempo restante en el reloj {clock}",
+      "hint": "Pista",
+      "hintUsed": "Pista · usadas: {count}",
+      "hintNoRace": "Sin pistas en una carrera",
+      "hintChosenAtSetUp": "Las pistas se eligen al preparar el puzle",
+      "show": "Mostrar",
+      "showSpent": "No quedan comprobaciones: Mostrar se paga con las comprobaciones",
+      "showWords": "Marcar las celdas que están mal",
+      "check": "Comprobar",
+      "checkLeft": "Comprobar · quedan {count}",
+      "noChecks": "No quedan comprobaciones",
+      "queued": "Está sin conexión, así que esto se guarda en este dispositivo y se entrega cuando vuelva a conectarse.",
+      "couldNotRecord": "El sitio no pudo registrar esa resolución.",
+      "couldNotReach": "No se pudo contactar con el sitio para registrar esa resolución.",
+      "couldNotKeep": "El sitio no pudo guardarlo."
+    },
+    "way": {
+      "gamePage": "Página de {name}",
+      "family": "Familia"
+    },
+    "done": {
+      "inMoves": "{quantity, plural, =1 {, en {count} jugada} other {, en {count} jugadas}}",
+      "givenUpTail": " tras {time}{moves}.",
+      "wonTail": " en {time}{moves}.",
+      "outOfTimeTail": ": el reloj {clock} fue bajando desde {time} y se agotó antes de que se resolviera.",
+      "solvedTail": " en {time}{moves}{onClock}.",
+      "onClock": ", con el reloj {clock}",
+      "resultGivenUp": "Abandonado tras {time}{moves}",
+      "resultWon": "Ganado en {time}{moves}",
+      "resultSolved": "Resuelto en {time}",
+      "joinToBePaid": "Un miembro recibe XP por resolver. Regístrese y la próxima contará.",
+      "paid": "+{points} XP, por {awards}.",
+      "alreadyPaid": "Ya se pagó por este puzle, o se agotó el límite del día — la resolución sigue valiendo.",
+      "recording": "Registrando su resolución…",
+      "unsolvedGuest": "Termina sin resolver. El de un miembro se guarda, y se paga un poco por jugarlo hasta el final.",
+      "unsolvedPaid": "Termina sin resolver: +{points} XP por jugarlo hasta el final.",
+      "unsolved": "Termina sin resolver.",
+      "unsolvedKeeping": "Termina sin resolver. Guardándolo…",
+      "keptBefore": "Guardado en",
+      "keptLink": "Mis partidas",
+      "keptAfter": "tal como estaba, junto con sus puzles terminados.",
+      "helpedCounts": "{says}. Cuenta como resuelto, pero no da puntos y no figura en la tabla de los más rápidos.",
+      "helpedNoBlock": "{says}. Cuenta como resuelto, pero no da puntos, no figura en la tabla de los más rápidos y no abre el siguiente bloque: para eso, resuélvalo con sus explosiones activadas.",
+      "handedIn": "Entregado. La carrera de arriba indica cómo va.",
+      "dealAgain": "Repartir de nuevo →",
+      "another": "Otro más: {name} →",
+      "changeDraw": "Cambiar el robo o las pasadas",
+      "changeLanguage": "Cambiar el idioma o el nivel",
+      "changeClue": "Cambiar la pista o el nivel",
+      "changeSize": "Cambiar el tamaño o el nivel",
+      "seeHowFar": "Ver hasta dónde llegó",
+      "seeGame": "Ver esta partida",
+      "replay": "Ver de nuevo esta resolución"
+    },
+    "award": {
+      "puzzleSolved": "la resolución",
+      "puzzleEnded": "jugarlo hasta el final",
+      "firstOfVariant": "su primer puzle de este tipo",
+      "firstOfFamily": "su primer puzle de todos",
+      "everyVariantPlayed": "haber jugado todos los juegos del sitio",
+      "everyFamilyPlayed": "haber conocido todas las familias",
+      "raceWon": "ganar la carrera"
+    },
+    "press": {
+      "undo": "Deshacer",
+      "restart": "Reiniciar",
+      "cheat": "Trampa",
+      "fit": "Ajustar",
+      "playAgain": "Jugar de nuevo",
+      "solved": "Resuelto.",
+      "solvedBest": "Resuelto, mejor tiempo {time}."
+    },
+    "replay": {
+      "back": "Una jugada atrás",
+      "move": "Jugada",
+      "on": "Una jugada adelante",
+      "deal": "El reparto"
+    }
+  }
+}

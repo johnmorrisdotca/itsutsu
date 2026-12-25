@@ -1,0 +1,13 @@
+{
+  "count": {
+    "gameKind": "{quantity, plural, other {{count}ゲーム}}",
+    "gamePlayed": "{quantity, plural, other {{count}局}}",
+    "move": "{quantity, plural, other {{count}手}}",
+    "offer": "{quantity, plural, other {{count}件の対局申し込み}}",
+    "player": "{quantity, plural, other {{count}人}}",
+    "puzzle": "{quantity, plural, other {{count}問}}",
+    "step": "{quantity, plural, other {{count}手順}}",
+    "level": "{quantity, plural, other {{count}レベル}}",
+    "pair": "{quantity, plural, other {{count}組}}"
+  }
+}

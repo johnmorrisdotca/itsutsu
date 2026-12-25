@@ -1,0 +1,2995 @@
+{
+  "party.rules.playersSame": {
+    "of": "ef913c72fb66",
+    "back": "{count} players",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.playersRange": {
+    "of": "37c23da3ca17",
+    "back": "{fewest}–{most} players",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.or": {
+    "of": "718c59bab29f",
+    "back": "{rest} or {last}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.orTwo": {
+    "of": "4826dfde29fe",
+    "back": "{a} or {b}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.default": {
+    "of": "586c12591997",
+    "back": "{what} (the default)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.usual": {
+    "of": "f90e5079282c",
+    "back": "{what} (the usual game)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerDots": {
+    "of": "91ef764b379f",
+    "back": "on {sizes} boxes",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerGhost": {
+    "of": "5ef9555d546f",
+    "back": "in {languages}, where a word of {lengths} letters or more loses",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.languageEnglish": {
+    "of": "d1648bacbc16",
+    "back": "English",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.languageJapanese": {
+    "of": "3a944ddb3868",
+    "back": "Japanese",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerMancala": {
+    "of": "d547619e5d90",
+    "back": "by {rules} rules",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerTenka": {
+    "of": "96bfa86b9b80",
+    "back": "on a map of the world or of Europe, {rounds}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.tenkaRounds": {
+    "of": "7fd16608fcd3",
+    "back": "{count} rounds",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.tenkaLast": {
+    "of": "cb67438d8f1c",
+    "back": "to the last player standing",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerTrain": {
+    "of": "a01240b1f30b",
+    "back": "with a {sets} set",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerDice": {
+    "of": "4a2299834bf3",
+    "back": "with {dice} dice each (d{lowest} to d{highest}), to {points} points, or for {rounds} rounds",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerPig": {
+    "of": "6449a320d4d2",
+    "back": "to {list} points, with one die",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerTenThousand": {
+    "of": "22c7589702dd",
+    "back": "to {list} points, with six dice",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerLiarsDice": {
+    "of": "8acbb5655c6e",
+    "back": "with {list} dice each, hidden",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerSayu": {
+    "of": "180134730c9f",
+    "back": "with {list} counters each",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerYacht": {
+    "of": "a775366d0093",
+    "back": "with five dice and a sheet of thirteen boxes, alone or at a table",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerPachisi": {
+    "of": "f778a2a9c564",
+    "back": "with two dice and four pawns each, round a cross of sixty-eight squares",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.hitotsuHand": {
+    "of": "532a5f7dca11",
+    "back": "for one hand",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.hitotsuPoints": {
+    "of": "15ef5abd26b2",
+    "back": "to {points} points",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerHitotsu": {
+    "of": "5a79094856cb",
+    "back": "{list}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerGunjin": {
+    "of": "5ea295b44423",
+    "back": "as {boards}, with every piece hidden from the other side",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerSugorokuSingle": {
+    "of": "8a24a08d259c",
+    "back": "as a single game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerSugorokuMatch": {
+    "of": "093f1239173d",
+    "back": "as a single game, or a match to {points} points with the doubling cube",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerToPoints": {
+    "of": "15ef5abd26b2",
+    "back": "to {points} points",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerOverDeals": {
+    "of": "af70804081cf",
+    "back": "over {count} deals",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerOverRounds": {
+    "of": "56c9f38a11d0",
+    "back": "over {count} rounds",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerGoFish": {
+    "of": "3ec7bfa6f973",
+    "back": "in one deal, until every book is down",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerWar": {
+    "of": "b71c0b570d5b",
+    "back": "for {count} turns at most",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.offerStackUp": {
+    "of": "9a30ea8cfe33",
+    "back": "with a stock pile of {sizes} cards each",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.played": {
+    "of": "32375050b04a",
+    "back": "Played {words}. {board}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.forPlayers": {
+    "of": "8e47f66656d7",
+    "back": "For {players}, passing one phone or tablet round the table.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.kept": {
+    "of": "442e2ec33a6d",
+    "back": "The game is kept in the browser it is played in, after every move: close the tab, answer a call, and it is there when you come back, waiting on My games under Pass and play.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.rules.never": {
+    "of": "34922f93397f",
+    "back": "Nothing is rated, nothing is sent to the site, and no ladder counts a game. A party game is for the people round the table.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.front.line": {
+    "of": "7cbbff8954a0",
+    "back": "Pass and play for {players}, {boards}. Never rated; kept only in the browser it is played in.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.front.chip": {
+    "of": "99fc28ebecdb",
+    "back": "Pass and play for {players} on one device, kept in your browser.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.front.picture": {
+    "of": "69739269eca8",
+    "back": "A game of {title} part way through",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.play": {
+    "of": "96e604253d68",
+    "back": "Play →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.joinToPlay": {
+    "of": "871c5d8bd1d5",
+    "back": "Join to play →",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.computerNumber": {
+    "of": "fff51ac0e28f",
+    "back": "Computer {number}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.seatColour": {
+    "of": "34f746bf2aa3",
+    "back": "{player}, {colour}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.playerColourAria": {
+    "of": "c270ad80e91c",
+    "back": "{player}'s colour: {colour}. Change it",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.chooseSeatColour": {
+    "of": "9047966ea8dc",
+    "back": "Choose this player's colour",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tableOwn": {
+    "of": "0232bf097b53",
+    "back": "{colour}, the table's own",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.yourColour": {
+    "of": "6a4e2f5a0ffc",
+    "back": "Your colour",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.ofColour": {
+    "of": "b7d8f321b93b",
+    "back": "{name}'s colour",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.colourAria": {
+    "of": "65c9b944a573",
+    "back": "{whose}: {colour}. Change colour",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.chooseYours": {
+    "of": "b3abed7fa48f",
+    "back": "Choose your colour",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.chooseOf": {
+    "of": "8b2668ebdb37",
+    "back": "Choose {name}'s colour",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.changeColour": {
+    "of": "b9d0e19c75a7",
+    "back": "Change colour",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.colourEveryone": {
+    "of": "a6789e924cd7",
+    "back": "Everybody at the table sees it; each player chooses their own.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.colourOnTurn": {
+    "of": "b3e0c5cb6337",
+    "back": "Each player chooses on their own turn, and may change it on any turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.players": {
+    "of": "991e63fe2920",
+    "back": "Players",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.toPlay": {
+    "of": "ece7b27e67d8",
+    "back": "{name} to play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.turnSuffix": {
+    "of": "aa05e051b4ac",
+    "back": "’s turn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.turnTrail": {
+    "of": "bcb6d294e04a",
+    "back": "{colour} ({letter})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dots.wins": {
+    "of": "969cf1e2240b",
+    "back": "{name} wins, with {boxes}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dots.share": {
+    "of": "5aaa15bbfb84",
+    "back": "{names} tie for the win, each closing {boxes}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dots.aboutBoard": {
+    "of": "da56f3afad2c",
+    "back": "Dots and Boxes, {size} by {size} boxes",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dots.lineFromTo": {
+    "of": "d2649bd48ce2",
+    "back": "Line from {from} to {to}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dots.boxOf": {
+    "of": "24db204e6801",
+    "back": "{name}'s box",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.mancala.ruleAria": {
+    "of": "371fe7009586",
+    "back": "Mancala by {rules} rules",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.mancala.defaultMark": {
+    "of": "a10f79ad92e6",
+    "back": "(default)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.mancala.seatNear": {
+    "of": "6bc06348a1a5",
+    "back": "{player}, {colour}, the near row, sowing first",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.mancala.seatFar": {
+    "of": "a1aa0205bc17",
+    "back": "{player}, {colour}, the far row",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.mancala.nameNear": {
+    "of": "18e0d52c1cd0",
+    "back": "{player} (near row, sows first)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.mancala.nameFar": {
+    "of": "f0af608c63c3",
+    "back": "{player} (far row)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.mancala.storeOf": {
+    "of": "2f80ac48d880",
+    "back": "{name}'s {store}: {seeds}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.mancala.pitOf": {
+    "of": "32eb0fd7d2ab",
+    "back": "{name}'s pit: {seeds}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.mancala.pitAria": {
+    "of": "bd1e433064d7",
+    "back": "{name}'s pit {place}, {seeds}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.mancala.scoreEach": {
+    "of": "496151f9b61a",
+    "back": "{seeds} each",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.mancala.scoreTo": {
+    "of": "d8f884dbac9a",
+    "back": "{seeds} to {other}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.mancala.draw": {
+    "of": "52f27ebfc808",
+    "back": "A draw, {score}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.mancala.wins": {
+    "of": "f2cff8f966bb",
+    "back": "{name} wins, {score}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.train.theMexican": {
+    "of": "7097ea2885ea",
+    "back": "the {train}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.train.ownTrain": {
+    "of": "49365581f102",
+    "back": "their own train",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.train.tileNowhere": {
+    "of": "863c1850ba86",
+    "back": "{tile}, goes nowhere now",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.train.tileGoes.one": {
+    "of": "bf6d6bf8ce87",
+    "back": "{tile}, goes on {count} train",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{tile}，可放在{count}列火车上"
+  },
+  "party.train.tileGoes.other": {
+    "of": "bf6d6bf8ce87",
+    "back": "{tile}, goes on {count} trains",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.train.colPlayer": {
+    "of": "991e63fe2920",
+    "back": "Player",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.train.colRound": {
+    "of": "91da6aeb894b",
+    "back": "This round",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.handOver.passTo": {
+    "of": "682d3a4ad47d",
+    "back": "Pass to {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.handOver.ready": {
+    "of": "95eeae617368",
+    "back": "I'm {name}: start my turn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.board.squareEmpty": {
+    "of": "9eb56be4b949",
+    "back": "{where}, empty",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.board.pieceOf": {
+    "of": "7949cb70d8ac",
+    "back": "{where}, {name}'s {colour} piece",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.board.holeWhere": {
+    "of": "9afd3d7c501d",
+    "back": "row {row}, hole {col}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.board.holeEmpty": {
+    "of": "f7bac30fa969",
+    "back": "Empty hole, {where}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.board.holePiece": {
+    "of": "c45d6956f156",
+    "back": "{name}'s {colour} piece, {where}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.blocks.laid.one": {
+    "of": "9f26eae7a5d3",
+    "back": "{count} piece laid.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "已放{count}块。"
+  },
+  "party.blocks.laid.other": {
+    "of": "9f26eae7a5d3",
+    "back": "{count} pieces laid.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.blocks.cardLaid.one": {
+    "of": "cef67ace3c3b",
+    "back": "{count} piece laid",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "已放{count}块"
+  },
+  "party.blocks.cardLaid.other": {
+    "of": "cef67ace3c3b",
+    "back": "{count} pieces laid",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.blocks.forFour": {
+    "of": "37dcc74579d8",
+    "back": "for four",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.blocks.inHand": {
+    "of": "8fc4ae688dc1",
+    "back": "{colour} piece in hand, {size} squares",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.pairgo.team": {
+    "of": "1d21f699bb2b",
+    "back": "{colour} ({names})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.pairgo.toPlayAfter": {
+    "of": "d04cde023828",
+    "back": " to play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.pairgo.passedBy": {
+    "of": "75eba7b8b120",
+    "back": "{name} ({colour})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.pairgo.winBy": {
+    "of": "cf521c9c6350",
+    "back": "{team} win by {margin}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.pairgo.win": {
+    "of": "5feb2f6db2d6",
+    "back": "{team} win",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.pairgo.countLine": {
+    "of": "ba3b2438acbe",
+    "back": "Black {black}; White {white} + {komi} komi = {total}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.pairgo.resigned": {
+    "of": "cfeff29b9ad1",
+    "back": "{team} resigned.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.pairgo.cardTeams": {
+    "of": "aec88be1261d",
+    "back": ", two teams of two",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.pairgo.cardToPlay": {
+    "of": "dea4fec0cde0",
+    "back": " · {name} ({colour}) to play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.pairgo.standing": {
+    "of": "cef371712c8b",
+    "back": "{colour} · {count} captured",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.out": {
+    "of": "dd0c1ddc7199",
+    "back": "Out",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.blocks.standing": {
+    "of": "2f7973179492",
+    "back": "{squares} squares · {left} pieces left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.kumimoji.standing": {
+    "of": "cf56166df0f3",
+    "back": "{hand} in hand · {laid} laid",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.train.standing": {
+    "of": "996fcf2531c2",
+    "back": "{points} points, {tiles}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.standing": {
+    "of": "0643d3d1c8c9",
+    "back": "{points} points · {cards}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.race.home": {
+    "of": "58080ea880b9",
+    "back": "{home} of {each} home",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.mancala.inStore": {
+    "of": "05326d5c0a94",
+    "back": "{seeds} in store",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.lengthSingle": {
+    "of": "8a24a08d259c",
+    "back": "Single game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.lengthMatch": {
+    "of": "68b4ee36e9a4",
+    "back": "Match to {points}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.points.one": {
+    "of": "759d98d771d5",
+    "back": "{count} point",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}分"
+  },
+  "party.sugoroku.points.other": {
+    "of": "759d98d771d5",
+    "back": "{count} points",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.cubeNone": {
+    "of": "add0de215dd5",
+    "back": "No cube",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.cubeCrawford": {
+    "of": "bf16c7cd6641",
+    "back": "Crawford game: no cube",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.cubeMiddle": {
+    "of": "add2d50ce6ad",
+    "back": "Cube in the middle",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.cubeHeld": {
+    "of": "758e2a800dc2",
+    "back": "Cube {value}, {name}'s",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.scoreLine": {
+    "of": "2ed61a5f4b50",
+    "back": "{length}: {a} {x}, {b} {y}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.matchDrawn": {
+    "of": "a515ca185686",
+    "back": "The match is drawn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.matchWinner": {
+    "of": "e8db084de19a",
+    "back": "{name} wins the match.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.doubleOffered": {
+    "of": "f91b95b2603b",
+    "back": "{offerer} doubles to {value}. {name}: take it or drop it?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.openingRoll": {
+    "of": "469e9f5e24a2",
+    "back": "{name} to play the opening roll.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.rollTurn": {
+    "of": "7abb081072e0",
+    "back": "{name} to play: roll the dice.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.rollTurnDouble": {
+    "of": "16abb3aeefa0",
+    "back": "{name} to play: roll the dice, or double.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.howDrop": {
+    "of": "dbd4453a03ad",
+    "back": " (the double was dropped)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.howConcede": {
+    "of": "432bef5d5892",
+    "back": " (the other side gave up)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.kindGammon": {
+    "of": "8c04bed05bde",
+    "back": " with a gammon",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.kindBackgammon": {
+    "of": "0b4dfcce3059",
+    "back": " with a backgammon",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.endWins": {
+    "of": "dfeb1ffa6f04",
+    "back": "{winner} wins{how}{kind}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.endMatchWins": {
+    "of": "f272ae7ae531",
+    "back": "{winner} wins the match {high} to {low}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.off": {
+    "of": "45073a299a1d",
+    "back": "{count} off",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.gameBegins": {
+    "of": "6953b2b9a068",
+    "back": "Game {n} begins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.newsDrawn": {
+    "of": "64ee577ba6dc",
+    "back": "The game was drawn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.newsWon": {
+    "of": "2390cc18836a",
+    "back": "{winner} won the game for {points}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.newsWonDrop": {
+    "of": "a44745b082be",
+    "back": "{winner} won the game, the double dropped, for {points}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.newsWonConcede": {
+    "of": "049ef3d73462",
+    "back": "{winner} won the game, the other side gave up, for {points}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.newsWonGammon": {
+    "of": "0994c1333e86",
+    "back": "{winner} won the game a gammon, for {points}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.newsWonBackgammon": {
+    "of": "be9940b7a627",
+    "back": "{winner} won the game a backgammon, for {points}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.newsDoubled": {
+    "of": "53126a089f4f",
+    "back": "{name} doubled.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.newsTook": {
+    "of": "7b0c1b4e9bc2",
+    "back": "{name} took the double.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.newsDropped": {
+    "of": "7be969dfc71c",
+    "back": "{name} dropped the double.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.newsConceded": {
+    "of": "e8deed631908",
+    "back": "{name} gave up the game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.newsNoMove": {
+    "of": "a2a8e5433bd2",
+    "back": "{name} rolled {dice} and could not move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.newsPlayed": {
+    "of": "d0550346af30",
+    "back": "{name} rolled {dice} and played {play}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.computerShown": {
+    "of": "0238ad4a9596",
+    "back": "Computer ({strength})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.computerPlain": {
+    "of": "a4d14414860b",
+    "back": "Computer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.toPlay": {
+    "of": "cbe5ef0f98be",
+    "back": "{name} to play.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.boardAsBegins": {
+    "of": "6bb382cba847",
+    "back": "The {game} board as the game begins",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.lengthLineSingle": {
+    "of": "5a10808b5303",
+    "back": "One game, no cube.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.lengthLineMatch": {
+    "of": "4559ea85b8d8",
+    "back": "{length} points, with the doubling cube, gammons and the Crawford rule.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.single": {
+    "of": "8a24a08d259c",
+    "back": "Single",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.toLength": {
+    "of": "e5e5e99995df",
+    "back": "To {points}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.sideWhite": {
+    "of": "f66ad7e35e3b",
+    "back": "White",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.sideBlack": {
+    "of": "972dca36f177",
+    "back": "Black",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.lengthWorld": {
+    "of": "f1e5caa658bb",
+    "back": "The whole world",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.lengthEurope": {
+    "of": "0cc58be9c3e1",
+    "back": "All of Europe",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.lengthRounds": {
+    "of": "7fd16608fcd3",
+    "back": "{count} rounds",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.noteWorld": {
+    "of": "c96ff928cdf8",
+    "back": "Play until one player holds the world.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.noteEurope": {
+    "of": "1da48015340c",
+    "back": "Play until one player holds all of Europe.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.noteRounds": {
+    "of": "bd47df011643",
+    "back": "Most territories after {count} rounds wins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.roundOne": {
+    "of": "b0cc988b045b",
+    "back": "Round {round}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.roundOf": {
+    "of": "e34dbcf1ecee",
+    "back": "Round {round} of {rounds}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.pachisi.boardAria": {
+    "of": "2602af56ff73",
+    "back": "Pachisi board",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.pachisi.pawnAria": {
+    "of": "3420716448a7",
+    "back": "Move {name}'s pawn {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.pachisi.dieNone": {
+    "of": "a64e5c2303ed",
+    "back": "Not thrown yet",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.pachisi.dieValue": {
+    "of": "d6363d467d6a",
+    "back": "A {value}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.pachisi.dieUsed": {
+    "of": "96fda443319a",
+    "back": "A {value}, used",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.pachisi.valuesAria": {
+    "of": "690a25d78615",
+    "back": "Values to move by",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.pachisi.rolled": {
+    "of": "c9f9a767f7be",
+    "back": "{name} threw {a} and {b}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.pachisi.rolledDouble": {
+    "of": "cc3a7f555ae2",
+    "back": "{name} threw {a} and {b}: doubles, and another throw after.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.sugoroku.boardLabel": {
+    "of": "58f219d16a66",
+    "back": "{a} white, {b} black",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.columnsNote": {
+    "of": "4b4d298336e4",
+    "back": "Territories · armies · cards.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.neutralArmy": {
+    "of": "8c789545a933",
+    "back": "Neutral army",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.neutralOf": {
+    "of": "012902802e65",
+    "back": "the neutral army's",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.neutralWho": {
+    "of": "8c789545a933",
+    "back": "the neutral army",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.possessive": {
+    "of": "24a1c9686e5b",
+    "back": "{name}'s",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.chipAria": {
+    "of": "81cf05750a7b",
+    "back": "{name}, {whose} ({colour}, {letter}), {armies}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.chipTitle": {
+    "of": "fa3ef6f16b2c",
+    "back": "{name}: {whose}, {armies}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.stepsAria": {
+    "of": "73878df5096e",
+    "back": "The steps of a turn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.oneFewer": {
+    "of": "f784bfdb5e66",
+    "back": "One fewer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.oneMore": {
+    "of": "2b29df78a0ee",
+    "back": "One more",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.kindLand": {
+    "of": "05cccae333e8",
+    "back": "Land",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.kindSea": {
+    "of": "0ac6d5192ec2",
+    "back": "Sea",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.kindAir": {
+    "of": "2f8267a89ad5",
+    "back": "Air",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.kindWild": {
+    "of": "06523a2d6408",
+    "back": "Wild",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.cardLabel": {
+    "of": "c1aab294bec6",
+    "back": "{kind}: {name}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.deck": {
+    "of": "59d1c79d2f36",
+    "back": "Deck: {count}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.handHidden": {
+    "of": "38b6dc10dc26",
+    "back": "{cards}, shown once the device is passed on.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.tradeKinds": {
+    "of": "fe3f184909af",
+    "back": "{trade}: {kinds}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.diceNone": {
+    "of": "39a8d77a472c",
+    "back": "No dice thrown yet this turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.diceAgainst": {
+    "of": "74570c72706a",
+    "back": "against",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.diceLost": {
+    "of": "61396e413c6c",
+    "back": "{who} lost {armies}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.diceLostBoth": {
+    "of": "4ee91f29739a",
+    "back": "{a}, and {b}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.diceThrows": {
+    "of": "7d50180d2f3b",
+    "back": "{count} throws.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.diceTakes": {
+    "of": "2b4693bd9fa3",
+    "back": " {who} takes {territory}!",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.diceFrom": {
+    "of": "401dcbad534e",
+    "back": "{count} throws from {from} into {to}:",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.diceOnce": {
+    "of": "327555de0e3a",
+    "back": "{from} into {to}:",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.diceThrew": {
+    "of": "a3516bdbe215",
+    "back": "{attacker} threw {a}; {defender} threw {d}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.dieAttack": {
+    "of": "75fac8b89bb7",
+    "back": "Attacker's die: {value}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.dieDefend": {
+    "of": "ad513328bb50",
+    "back": "Defender's die: {value}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.newsOut": {
+    "of": "fb78201ae12d",
+    "back": "{by} knocked {seat} out and took their cards.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.newsTrade": {
+    "of": "7eb7d7f3e4fb",
+    "back": "{name} traded a set for {armies}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.newsDrawWild": {
+    "of": "60109d119b82",
+    "back": "{name} took a card (wild).",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.newsDraw": {
+    "of": "4d146d62612e",
+    "back": "{name} took a card ({kind}, {territory}).",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.nothingYet": {
+    "of": "ffaf0d4a31d8",
+    "back": "Nothing yet.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.takesWorld": {
+    "of": "8adb375c5f60",
+    "back": "{name} takes the world. 天下統一!",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.winsCount": {
+    "of": "b3e661a9c1b7",
+    "back": "{name} wins the count, with {held}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.sharesCount": {
+    "of": "e1de1371606b",
+    "back": "{names} tie for the win, each holding {held}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.worldTitle": {
+    "of": "33650a369521",
+    "back": "The world",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.worldLead": {
+    "of": "c29fd1fa00db",
+    "back": "Forty-two territories in six continents. Hold every territory of a continent at the start of your turn and it adds its bonus to your armies. A dashed line on the map is a sea link: armies may attack and move across it as across a border.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.colContinent": {
+    "of": "db8619f055a8",
+    "back": "Continent",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.colBonus": {
+    "of": "a21911780672",
+    "back": "Bonus",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.colTerritories": {
+    "of": "f9bab1c5399d",
+    "back": "Territories",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.bySea": {
+    "of": "f7ea6d3f4a14",
+    "back": "{name} (by sea: {others})",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.tenka.worldCredit": {
+    "of": "da2328e2b10e",
+    "back": "The territories, continents and bonuses are the classic world-conquest board's, as a graph of who touches whom; only that geography is used, none of the artwork or wording of any published game. The map is drawn from Natural Earth (public domain), countries and their provinces, states and regions, so Canada, the United States, Russia, China and Australia are divided along real borders.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.gunjin.nameRed": {
+    "of": "4438c55deb26",
+    "back": "{name} (red, moves first)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.gunjin.nameBlue": {
+    "of": "c69cf31fa797",
+    "back": "{name} (blue)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.finish.legend": {
+    "of": "fbf541886e71",
+    "back": "Going out",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.finish.on": {
+    "of": "c6cadaf5daa8",
+    "back": "The last card must be a number.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.finish.off": {
+    "of": "9416e19476de",
+    "back": "The last card may be any card.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.finish.last": {
+    "of": "1e3c819bb711",
+    "back": "Your last card must be a number: draw instead.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.mode.legend": {
+    "of": "a1e5a5f1c1bb",
+    "back": "The cards",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.mode.classic": {
+    "of": "cb16fb2c8593",
+    "back": "Usual deck",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.mode.allWild": {
+    "of": "c259c1b4de93",
+    "back": "All wild",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.mode.launcher": {
+    "of": "94a513e33207",
+    "back": "Launcher",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.mode.classicLine": {
+    "of": "833a0a17c1ed",
+    "back": "The usual deck, drawn from a pile.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.mode.allWildLine": {
+    "of": "c7d6d547e5d6",
+    "back": "Every card is a wild: no colours and no numbers.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.mode.launcherLine": {
+    "of": "80241a526298",
+    "back": "No draw pile: a draw fires a few cards at you, or many.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.mode.noNumbers": {
+    "of": "4328b6cc159c",
+    "back": "There are no numbers in an all wild deck.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.mode.noChallenge": {
+    "of": "9194d640ad8e",
+    "back": "A Wild Draw Four is never challenged when every card is wild.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.mode.noStack": {
+    "of": "31cbd39b6d0b",
+    "back": "A launcher's cards cannot be stacked.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.mode.noPile": {
+    "of": "f8d4ff366050",
+    "back": "A launcher decides how many cards a draw takes.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.playLine": {
+    "of": "7f60a8f03f25",
+    "back": "{name} to play: {colour}, or the same number or symbol, or a wild.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.caught": {
+    "of": "a4557d40f0e1",
+    "back": "{name} forgot to call Hitotsu!: two cards.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.took": {
+    "of": "3ed4cd27caa0",
+    "back": "{name} took {count}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.challengeGuilty": {
+    "of": "8d7dc875388d",
+    "back": "{name} challenged {by}, who had the colour.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.challengeInnocent": {
+    "of": "81e853da451f",
+    "back": "{name} challenged {by}, who did not have the colour.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.swap": {
+    "of": "604d15791523",
+    "back": "{name} swapped hands with {other}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.rotate": {
+    "of": "8fff54580700",
+    "back": "Every hand passed on.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.jump": {
+    "of": "1cedc71c47cd",
+    "back": "{name} jumped in!",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.skipped": {
+    "of": "111b5fa08292",
+    "back": "{name} is skipped.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.reversed": {
+    "of": "57bc4babfc95",
+    "back": "Play turns round.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.drew.one": {
+    "of": "5ef74e8140f2",
+    "back": "{name} drew a card.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{name}抽了一张牌。"
+  },
+  "party.hitotsu.drew.other": {
+    "of": "3e8cd6af40ee",
+    "back": "{name} drew {count} cards.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.stockAria": {
+    "of": "ad96046c09d7",
+    "back": "the stock, face down",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.topAria": {
+    "of": "8ac72ab4054c",
+    "back": "{card} on top",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.waiting": {
+    "of": "a8bd4b973f3b",
+    "back": "+{count} waiting",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.noGo": {
+    "of": "c08c2f15300f",
+    "back": ", does not go",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.hitotsu.points.one": {
+    "of": "759d98d771d5",
+    "back": "{count} point",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}分"
+  },
+  "party.hitotsu.points.other": {
+    "of": "759d98d771d5",
+    "back": "{count} points",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.diceWar.points.one": {
+    "of": "759d98d771d5",
+    "back": "{count} point",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}分"
+  },
+  "party.diceWar.points.other": {
+    "of": "759d98d771d5",
+    "back": "{count} points",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.diceWar.roundOf": {
+    "of": "a7c7020209bd",
+    "back": "Round {round} of {to}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.diceWar.roundFirst": {
+    "of": "3e35793f3ead",
+    "back": "Round {round}, first to {points}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.diceWar.wonRound": {
+    "of": "2eb41137a64a",
+    "back": "{name} won the round with {high} and takes {points}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.diceWar.wonWar": {
+    "of": "0634a39088f0",
+    "back": "{name} won the war with {high} and takes {points}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.diceWar.calledOff": {
+    "of": "1dc62777e629",
+    "back": "{names} tied again and again, so the round is called off and nobody scores.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.diceWar.tiedWar": {
+    "of": "c45f98e3b888",
+    "back": "{names} tied with {high}: war!",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.diceWar.rollAgain": {
+    "of": "8bf4f020fb5e",
+    "back": "{names} roll again, with {points} at stake.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.diceWar.rollFirst": {
+    "of": "7fc9c382e5f7",
+    "back": "Everybody rolls. The highest total scores a point.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.diceWar.rollNext": {
+    "of": "7a69241e1b27",
+    "back": "Everybody rolls for the next point.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.diceWar.reached": {
+    "of": "66d4a71f9f43",
+    "back": "{names} reached {points}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.diceWar.shareMost": {
+    "of": "ce6f84263c70",
+    "back": "{names} share the most points after {rounds} rounds.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.diceWar.hasMost": {
+    "of": "696c0be35c75",
+    "back": "{names} has the most points after {rounds} rounds.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.diceWar.cardRound": {
+    "of": "b0cc988b045b",
+    "back": "Round {round}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.diceWar.toRoll": {
+    "of": "b8c50bab262d",
+    "back": "{name} to roll",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.lead.pig": {
+    "of": "cf91548198a9",
+    "back": "Pig for two to eight round one phone or tablet, with a computer in any seat: one die, and when to stop. Nothing here is rated.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.lead.tenThousand": {
+    "of": "fc57e15d33b9",
+    "back": "Ten Thousand for two to eight round one phone or tablet, with a computer in any seat: six dice, and how long to press your luck. Nothing here is rated.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.lead.liarsDice": {
+    "of": "46aa393b5fde",
+    "back": "Liar's Dice for two to eight round one phone or tablet, with a computer in any seat: hidden dice, a bid on them all, and a call. Nothing here is rated.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.lead.sayu": {
+    "of": "1a19ed15c986",
+    "back": "Sayu for two to eight round one phone or tablet, with a computer in any seat: throw, and pass your counters left, right or into the pot. Nothing here is rated, and a counter is worth nothing outside its game.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.play": {
+    "of": "d2bb025a2e51",
+    "back": "Play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.playGame": {
+    "of": "5479e3026d08",
+    "back": "Play {game}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.about": {
+    "of": "26a0857ddfaf",
+    "back": "About {game}, its rules and its family",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.soundOn": {
+    "of": "5c244fea70ed",
+    "back": "Dice sound on",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.soundOff": {
+    "of": "43decb99d69a",
+    "back": "Dice sound off",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.tapTray": {
+    "of": "59e660e63bc0",
+    "back": "Tap the tray or press Roll to throw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.roll": {
+    "of": "d69afeca492a",
+    "back": "Roll",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.won": {
+    "of": "842f69cf668c",
+    "back": "Won",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.bank": {
+    "of": "e668c012e193",
+    "back": "Bank {points}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.banked": {
+    "of": "dacdd5d80124",
+    "back": "{name} banked {points}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.points": {
+    "of": "f7e20f8002bc",
+    "back": "{points} points",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.playTo": {
+    "of": "e7e88a24e500",
+    "back": "Play to",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.pointsTo": {
+    "of": "f7e20f8002bc",
+    "back": "{points} points",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.scoresTo": {
+    "of": "2307a108c18f",
+    "back": "Banked scores. First to {points}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.turnPoints": {
+    "of": "0bf25bc813b9",
+    "back": "{name}: {points} this turn",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.pig.first": {
+    "of": "1cc2c8764446",
+    "back": "Throw as often as you dare. A 1 loses the turn's points. First to {points} wins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "party.dice.pig.rolled": {
+    "of": "b849ad62c475",
+    "back": "{name} threw a {die}: {points} this turn.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.pig.bust": {
+    "of": "2f2593ac32dd",
+    "back": "{name} threw a 1 and lost {points}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.ten.first": {
+    "of": "c59758339974",
+    "back": "Roll six dice, keep the ones that score, and bank your points before you roll a zero-score throw. When someone reaches {points}, the final round begins.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.ten.bust": {
+    "of": "6ab844d1d100",
+    "back": "Nothing scored: {name} lost {points}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.ten.kept": {
+    "of": "afb4b2619c57",
+    "back": "{name} set aside {points}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.ten.hot": {
+    "of": "76e330a22846",
+    "back": "Hot dice: {name} set aside {points} and throws all six again.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.ten.choose": {
+    "of": "172de3bf3ca1",
+    "back": "{name}: choose the dice to set aside.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.ten.aside": {
+    "of": "b2cae9cd92ac",
+    "back": "Set aside",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.ten.asideMark": {
+    "of": "2cb462a340a2",
+    "back": "Aside",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.ten.chooseDice": {
+    "of": "330b53eb5df9",
+    "back": "Tap the dice to set aside",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.ten.notAll": {
+    "of": "bb27fee51e3a",
+    "back": "Those do not all score",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.ten.keep": {
+    "of": "e83111c41931",
+    "back": "Set aside for {points}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.ten.rollDice": {
+    "of": "657e3f9723d7",
+    "back": "Roll {dice} dice",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.ten.lastRound": {
+    "of": "934dae9d8164",
+    "back": "Last round: pass the highest",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.liars.opens": {
+    "of": "f6266263f91e",
+    "back": "{name} opens the bidding.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.liars.bidBy": {
+    "of": "cb4b99a3da7f",
+    "back": "{name} bid {count} × {face}s",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.liars.yourDice": {
+    "of": "fc9f33267ce2",
+    "back": "Your dice",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.liars.bid": {
+    "of": "f45f0751c762",
+    "back": "Your bid",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.liars.whichNumber": {
+    "of": "f14e1b3c33c0",
+    "back": "Which number",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.liars.fewer": {
+    "of": "838cca2a714b",
+    "back": "One die fewer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.liars.more": {
+    "of": "ad61d7fb437e",
+    "back": "One die more",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.liars.bidThis": {
+    "of": "9b31ea0daa22",
+    "back": "Bid {count} × {face}s",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.liars.call": {
+    "of": "57185dbf3431",
+    "back": "Liar!",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.liars.out": {
+    "of": "dd0c1ddc7199",
+    "back": "Out",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.liars.dice.one": {
+    "of": "314c02a9fa61",
+    "back": "{count} die",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}个骰子"
+  },
+  "party.dice.liars.dice.other": {
+    "of": "314c02a9fa61",
+    "back": "{count} dice",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.liars.diceEach": {
+    "of": "e62c96222577",
+    "back": "Dice each",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.liars.onTable": {
+    "of": "f59a69fbe57a",
+    "back": "{count} dice on the table",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.liars.stood": {
+    "of": "1c8cc8a01c51",
+    "back": "{caller} called {bidder}'s {count} × {face}s. There were {found}, so the bid stood: {loser} loses a die.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.liars.fellShort": {
+    "of": "d5115f762292",
+    "back": "{caller} called {bidder}'s {count} × {face}s. There were only {found}: {loser} loses a die.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.liars.passNote": {
+    "of": "9893f9a12e8b",
+    "back": "Nobody's dice are shown until they have it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.sayu.left": {
+    "of": "e2e0c454e5d5",
+    "back": "Left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.sayu.right": {
+    "of": "14ab1f2bce0a",
+    "back": "Right",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.sayu.pot": {
+    "of": "ae9ecc8e8014",
+    "back": "Pot",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.sayu.keep": {
+    "of": "df2dbb559532",
+    "back": "Keep",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.sayu.first": {
+    "of": "83265ed881ee",
+    "back": "Everybody starts with {counters}. Throw, and each die sends a counter on or keeps it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.sayu.threw": {
+    "of": "1fd3e8772ec8",
+    "back": "{name} threw.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.sayu.roll": {
+    "of": "a961ff229be2",
+    "back": "Roll {dice}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.sayu.counters": {
+    "of": "ce25524782a4",
+    "back": "Counters",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.sayu.startWith": {
+    "of": "d4df5b2af55c",
+    "back": "Each starts with",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.dice.sayu.count.one": {
+    "of": "49fa44de57cc",
+    "back": "{count} counter",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    },
+    "unused": "{count}个筹码"
+  },
+  "party.dice.sayu.count.other": {
+    "of": "49fa44de57cc",
+    "back": "{count} counters",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.yacht.dieNone": {
+    "of": "a64e5c2303ed",
+    "back": "Not thrown yet",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.yacht.dieHeld": {
+    "of": "9b5592688760",
+    "back": "{value}, {held}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.yacht.dieTapHold": {
+    "of": "342a9699e1e5",
+    "back": "Die {n}: {label}. Tap to hold it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.yacht.dieTapRelease": {
+    "of": "1541e7b0861f",
+    "back": "Die {n}: {label}. Tap to let it go.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.yacht.boxAria": {
+    "of": "1b9e92d8e390",
+    "back": "Score {score} for {box}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.yacht.turnOf": {
+    "of": "e332c8f200d9",
+    "back": "Turn {n} of {total}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.computerTag": {
+    "of": "a4d14414860b",
+    "back": "computer",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.gunjin.moved": {
+    "of": "240a9afea517",
+    "back": "{name} moved a piece from {from} to {to}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.gunjin.bothOff": {
+    "of": "3a9841d3f60e",
+    "back": "{name}'s piece attacked {other}'s on {to}: both were taken off.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.gunjin.bothOffRanks": {
+    "of": "fb26c2272ff8",
+    "back": "{name}'s {a} and {other}'s {b} met on {to}: both were taken off.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.gunjin.took": {
+    "of": "cfe792067e50",
+    "back": "{name}'s piece from {from} took {other}'s on {to}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.gunjin.tookRanks": {
+    "of": "980ddec865bd",
+    "back": "{name}'s {a} from {from} took {other}'s {b} on {to}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.gunjin.lost": {
+    "of": "864782204402",
+    "back": "{name}'s piece from {from} attacked {other}'s on {to} and was taken off.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.gunjin.lostRanks": {
+    "of": "a32336f13085",
+    "back": "{name}'s {a} from {from} attacked {other}'s {b} on {to} and was taken off.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.gunjin.reasonObjective": {
+    "of": "40f4d38216ef",
+    "back": "the leader was taken",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.gunjin.reasonThreshold": {
+    "of": "90b2af4d84b4",
+    "back": "too few pieces were left",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.gunjin.reasonBlocked": {
+    "of": "d180c6ace100",
+    "back": "the other side had no move",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.gunjin.reasonFlagWon": {
+    "of": "3758bd8f06da",
+    "back": "the flag was taken",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.gunjin.reasonFlagHeld": {
+    "of": "0af39420b719",
+    "back": "the flag reached the far row and stayed there",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.gunjin.reasonResigned": {
+    "of": "5f03fecac809",
+    "back": "resigned",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.gunjin.reasonDraw": {
+    "of": "10dc99bf323f",
+    "back": "a draw was agreed",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.gunjin.reasonRepeat": {
+    "of": "c2093b56ed23",
+    "back": "the position came round three times",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.online.unreachable": {
+    "of": "fc92f46657a6",
+    "back": "The site could not be reached.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.online.openTable": {
+    "of": "221e3da0a43a",
+    "back": "Open the table",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.online.nextPlayer": {
+    "of": "0c1074c20801",
+    "back": "The next player",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.online.seatN": {
+    "of": "336309658aa4",
+    "back": "Seat {n}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.passPlayTitle": {
+    "of": "0664ddd600f7",
+    "back": "{game}, pass and play",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.onlineTableTitle": {
+    "of": "2867c67a1f29",
+    "back": "{game}, online table",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.online.aBuddy": {
+    "of": "b95286196497",
+    "back": "A buddy",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.train.laneOpen": {
+    "of": "efcfd630ab84",
+    "back": "{owner}: {tiles}, open end {end}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.train.laneMarker": {
+    "of": "d4981bc03171",
+    "back": "{owner}: {tiles}, open end {end}, marker out",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.train.laneEmptyTitle": {
+    "of": "3f0dc4b7cebb",
+    "back": "{owner}: empty, starts with {engine}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.train.laneOpenTitle": {
+    "of": "02fc58af445d",
+    "back": "{owner}: open end {end}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.blocks.pieceAria": {
+    "of": "0204b71eb1ac",
+    "back": "{size}-square piece",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.pairgo.captured": {
+    "of": "6404cdaf2995",
+    "back": "captured: Black {black}, White {white}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.race.played": {
+    "of": "d9bc999f5779",
+    "back": "{moves} played.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.race.wins": {
+    "of": "549fc0aae479",
+    "back": "{name} wins, the first to fill {camp}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.default": {
+    "of": "a10f79ad92e6",
+    "back": "(default)",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "party.online.loadingWords": {
+    "of": "fe9049006f8b",
+    "back": "Loading the word list…",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

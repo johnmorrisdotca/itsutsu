@@ -1,0 +1,90 @@
+{
+  "cubemethod.speedLabel": {
+    "of": "c03f7e871a41",
+    "back": "How fast",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "cubemethod.speedSlow": {
+    "of": "d0a3a92c2149",
+    "back": "Slow",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "cubemethod.speedNormal": {
+    "of": "666599febd98",
+    "back": "Normal",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "cubemethod.speedFast": {
+    "of": "adaf9daf57bb",
+    "back": "Fast",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "cubemethod.replayStep": {
+    "of": "9a715effe65a",
+    "back": "Replay the step",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "cubemethod.begins": {
+    "of": "bdc06abc9c29",
+    "back": "The step begins here",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "cubemethod.turnsLabel": {
+    "of": "2d93e7e06985",
+    "back": "The turns of this step",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "cubemethod.watching": {
+    "of": "462ae1a40a46",
+    "back": "Watch the turns one at a time. Pause to look closer, step back and on to go over one again, or drag the bar to jump. Turn the cube yourself to carry on by hand from there.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "cubemethod.lessonEnd": {
+    "of": "36f371e60917",
+    "back": "Done: that step is finished, and the cube is as it should be. Go back over any turn, replay it from the start, or turn the cube yourself.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "cubemethod.hideTurns": {
+    "of": "7c3019d9bec1",
+    "back": "Hide the turns",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "cubemethod.makeTurn": {
+    "of": "6ff950f654af",
+    "back": "Turn this one for me",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

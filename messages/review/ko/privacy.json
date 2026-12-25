@@ -1,0 +1,474 @@
+{
+  "privacy.title": {
+    "of": "5cdfba05d4bf",
+    "back": "Privacy",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.subtitle": {
+    "of": "ac525c3037e8",
+    "back": "Explains what personal information {site} keeps, who can see it, and how it can be removed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.lastChanged": {
+    "of": "4138517b628a",
+    "back": "Last changed {date}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.governing": {
+    "of": "a514cfab415a",
+    "back": "This translation is for reference. The English version governs and takes precedence if the content differs.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.wordsAccount": {
+    "of": "227c1c1e46ba",
+    "back": "An account with four words set and no Google email address linked can be used in one browser for only {days} days unless you link Google. After that, no one can sign in to the account. Games played on it remain on the site.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.short.h": {
+    "of": "50f301540ea6",
+    "back": "The short version",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.short.paraA": {
+    "of": "156272fd3b42",
+    "back": "{site} keeps only information needed to run the site: sign-in information, the games played and their progress, information you choose to share with other players, and messages sent. It does not sell this information, display ads, or track users on other sites.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.short.paraB": {
+    "of": "484aa7313d79",
+    "back": "Anyone can read the games and rules, the About, Learn and Thanks pages, and this page. Playing requires an invitation. Member names, records and rankings are visible only to people who are signed in.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.what.h": {
+    "of": "7ec964a69462",
+    "back": "What we keep",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.what.paraA": {
+    "of": "8dcf954ff8e5",
+    "back": "An account here signs in one of two ways, and we keep only what each needs:",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.what.pointA": {
+    "of": "0755bb501fcd",
+    "back": "How you sign in. With Google, we receive your email address, your name and your picture; we keep the address to recognise you next time, and the name and picture as the start of a profile you can change. With four words instead, we keep the words only as a hash, the way a password is kept: they cannot be read back, and nobody at the site can tell you what they were. {wordsAccount}",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.what.pointB": {
+    "of": "6d24633ba540",
+    "back": "Sign-up information includes the invite code used, sign-up time, and last visit time.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.what.pointC": {
+    "of": "a05d51a504db",
+    "back": "Profile details and settings are optional and can be changed on your page. We keep your play name, city and country, time zone, bio, days you do not play and periods away, board appearance and new game settings, and preferences for online status and turn emails.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.what.pointD": {
+    "of": "06b1b01883b6",
+    "back": "For each game played, we store moves, times, participants, and result. We calculate ratings, records, streaks, experience, and levels from games. We also keep applause, reactions, and notes left on games. Completed games remain at their original URL even if hidden on your list.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.what.pointE": {
+    "of": "485fdefa8a2e",
+    "back": "Your puzzles: each puzzle you finish, which one it was, how long it took and when, and any race you sat in — who the other person was and both clocks. The puzzle itself is made in your browser and nothing of an unfinished one is sent anywhere.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.what.pointF": {
+    "of": "59f98c6b6468",
+    "back": "We keep personal messages you sent to other members and the buddy and ignore lists you manage.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.what.pointG": {
+    "of": "0fe10603f3c9",
+    "back": "We keep only one of these age groups: under 13, 13–17, or 18 and older. For members under 13 we also keep the consenting parent or guardian’s name, relationship to the child, and the time of consent.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.what.pointH": {
+    "of": "fb48e47f67e6",
+    "back": "Records from other sites: a few players' records from ItsYourTurn and GoldToken, copied by hand from those sites with the date they were read, so that the people this site is a tribute to are remembered here. They name the player, the site, the games and the results, and nothing more private than that site showed. If one of them is yours and you want it changed or taken down, write to us.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.not.h": {
+    "of": "ea5370d0ee2c",
+    "back": "What we do not keep",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.not.paraA": {
+    "of": "547fcd00e1cb",
+    "back": "We never request your home address, phone number, or payment card details. There is nothing to pay for on the site.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.not.paraB": {
+    "of": "826a98b26fba",
+    "back": "If you request an invitation on the sign-up page, your name, email address, and message reach us in one email. The site saves none of that information. Only an obfuscated request count is kept to detect too many requests from one place. If a member emails you an invitation, your email address is used only in that message and is not saved.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.not.paraC": {
+    "of": "f1de98fc0014",
+    "back": "The site keeps no log of the pages you visit and runs no analytics. The company that hosts it keeps ordinary request logs, the network address, the page and the time, for a short while, as every host does, and we read them only to find a fault.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.who.h": {
+    "of": "96830d9a5526",
+    "back": "Who can see it",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.who.paraA": {
+    "of": "4905f4d9f605",
+    "back": "Visitors without an invitation can see the games and rules, About, Learn, Thanks, and this page. They can see beta testers on the Thanks page if the testers agreed to be named publicly. Other member information is not public.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.who.paraB": {
+    "of": "f2c5c568223e",
+    "back": "Members: your name and the level beside it, your record, your ratings and where you stand, and the games you have played, because every game here is a page any member can open, while it is played and after, with its moves and the reactions on it. If you filled them in, your city, country, time zone and the words about yourself, and, if you allow it, whether you are here now. Your email address is shown to nobody: not your opponent, not on your page, nowhere.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.who.paraC": {
+    "of": "3bbd15eb1c89",
+    "back": "The members who keep you as a buddy: on their feed, the games you start and finish, the experience you earn a day at a time, the levels you reach, and how many puzzles of each kind you solved on a day. A game you hid from your own list is not followed into their feed. The feed's Everyone tab shows only finished games in which every player is a bot or has said they are 18 or over, so nothing about a member under 18, or one who has not said, is ever on it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.who.paraD": {
+    "of": "9b29a3268859",
+    "back": "Private messages are visible only to you and the recipient. Operators read only messages that have been reported.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.who.paraE": {
+    "of": "3e94181b4fdd",
+    "back": "External sites issued a token by an operator show read-only game or player summaries limited to what members can see.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.who.paraF": {
+    "of": "6534c1459f3f",
+    "back": "The operator, who runs the site: your email address, your invite code, when you were here, and the problems you report. The operator can shut an account, restore it, rename it, set new words for a member who has lost theirs or open the picker so they can choose, attach a record kept under a name nobody had an account for to the member it belongs to, set a member's age band and record a parent's consent for a family by hand, and remove an account when it is asked for. Every such act is logged with who did it, to whom, when and what changed, never the words themselves and never a parent's name. Nobody at the site can sign in as you: there is no such door.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.reports.h": {
+    "of": "6bd40113aa1b",
+    "back": "When you report a problem",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.reports.paraA": {
+    "of": "2b7756ec6b43",
+    "back": "Anybody can report a problem from the foot of any page. We keep what you wrote, the page you were on without anything after the question mark, because that part can hold a private link, the version of the site, the date, a screenshot if you add one, and your name on this site if you are signed in. Reports are kept on Sumilabu, the board this site's work is planned on, and read by the people who fix things.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.cookies.h": {
+    "of": "675c106b1b6c",
+    "back": "Cookies",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.cookies.paraA": {
+    "of": "2b1f6fd4da78",
+    "back": "The site sets cookies only to run: one that keeps you signed in, one that remembers your language and a short-lived one that notes you just changed it, and one for each game you took a seat at from a link without signing in, so the browser holding the link keeps its seat. While you sign in with Google, the sign-in library sets its own short-lived cookies for that step. There are no advertising or analytics cookies, and nothing from a third party.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.cookies.paraB": {
+    "of": "64a1ca4e81e2",
+    "back": "The browser stores unfinished practice games, private game notes, board orientation, the board-only setting, dismissed result cards, and choices in progress on the setup screen. This information stays on the device. When you report an issue, the browser sends a separately stored random ID on each report. It distinguishes reports from the same browser from other people’s reports. It contains no name, address, or account information. Clearing the site data from your browser removes all of it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.services.h": {
+    "of": "649299794ced",
+    "back": "Who else handles it",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.services.paraA": {
+    "of": "3bceb1e13fa2",
+    "back": "Several services help run the site. Each receives only the information it needs.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.services.pointA": {
+    "of": "e6ccec65832c",
+    "back": "You can sign in with Google if you choose.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.services.pointB": {
+    "of": "96098ccb092e",
+    "back": "Vercel, which hosts the site, and Neon, which stores its database, both in the United States.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.services.pointC": {
+    "of": "e999a1eb4171",
+    "back": "Resend delivers the small number of emails the site sends.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.services.pointD": {
+    "of": "60d45d96c615",
+    "back": "Reported issues are stored in Sumilabu, our own work board.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.services.pointE": {
+    "of": "5fd355d2fbd0",
+    "back": "We do not use advertising networks, analytics services, or tracking pixels.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.email.h": {
+    "of": "3b7dbc4c0c4c",
+    "back": "Email",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.email.paraA": {
+    "of": "dc471ebca422",
+    "back": "The site itself sends email only when something asks for it: an invitation a member sends to a friend, and notes about your own games (a game that has finished, or your move) while the site has game emails switched on, of the kinds you choose on your page. Every one says how to stop getting it, without signing in. When you ask for an invite or report a problem, any answer comes from a person, to the address you gave. Your address is never sold or given out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.children.h": {
+    "of": "17d5b20ecdb5",
+    "back": "Children",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.children.paraA": {
+    "of": "495fae3b1d8a",
+    "back": "Some of the people who play here are children, in families that play together, and the site is built with that in mind: nothing about a member reaches a stranger, a member's page is behind the invite, and there is no advertising.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.children.paraB": {
+    "of": "63c255ede5df",
+    "back": "The site asks your age band when you join, before anything else: under 13, 13 to 17, or 18 or over. Nothing more exact is asked or kept. A member under 13 needs a parent's or guardian's consent to keep an account here: on the same page, the parent or guardian gives their name and says whether they are the parent or a guardian, and we keep that with the date. Without it, the account cannot go on. Members who joined before the question existed are asked on their next visit to their own page, and the operator can record the answer for a family by hand.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.children.paraC": {
+    "of": "0d3a3535dd5d",
+    "back": "A parent or guardian can review the personal information the site keeps in the child’s profile and remove the account. If you contact {contact}, an operator can do it for you.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.children.pointA": {
+    "of": "83f461d30f1d",
+    "back": "A member under 13 keeps no city, country or line about themselves: anything already written is cleared when the band is set, and none can be added. Their local time is never shown to anybody.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.children.pointB": {
+    "of": "72365ee0bb32",
+    "back": "Only people the child added to their buddy list can message them or request a game. Other members see the reason for the restriction and cannot open an input box.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.children.pointC": {
+    "of": "7ba06631c4d9",
+    "back": "Whether members under 13 are online and when they last visited are never public, regardless of settings.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.children.pointD": {
+    "of": "7b9bba96e2ee",
+    "back": "We do not email members under 13. We also do not send invitations by email on their behalf.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.children.pointE": {
+    "of": "ddceb780d9f4",
+    "back": "Children otherwise use the games just as other members do. Their games, records, ratings, experience and levels are shown the same way.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.keeping.h": {
+    "of": "dfa3dd858fab",
+    "back": "Keeping and removing",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.keeping.paraA": {
+    "of": "0b05638e49a7",
+    "back": "We keep your account and everything in it for as long as the account exists, and finished games for as long as the site does, because a game belongs to both people who played it.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.keeping.paraB": {
+    "of": "9da6cbce4d0a",
+    "back": "To delete your account, select Delete account at the bottom of Profile on your page. You can contact {contact} to have an operator do it for you. Your profile, messages, lists, experience, and puzzle solves are deleted. Games waiting on your turn are ended by resignation, and games in which nobody has moved are canceled. Outgoing requests are withdrawn and incoming ones declined. Played games remain because they are also your opponents’ records, with only your account detached. You can choose to keep your name on them. If the host disabled resignations and play has begun, the game is left running with only your account detached.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.keeping.paraC": {
+    "of": "51f78145425a",
+    "back": "On the same page, ‘My data’ shows everything the site keeps in plain words and numbers. All stored information is described in this privacy policy.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.changes.h": {
+    "of": "48125302a8d0",
+    "back": "Changes",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.changes.paraA": {
+    "of": "f2eef7a9172c",
+    "back": "When the site changes what it keeps or who sees it, this page changes in the same release and the date at the top moves. A test reads this page against the code, so the two cannot quietly drift apart.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "privacy.changes.paraB": {
+    "of": "63f8385c39ac",
+    "back": "Questions go to this address: {contact}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

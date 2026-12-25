@@ -1,0 +1,76 @@
+{
+  "rivalry": {
+    "title": "Cara a cara",
+    "versus": "vs",
+    "wins": "Victorias",
+    "draws": "Empates",
+    "games": "Partidas",
+    "allGames": "Todas las partidas",
+    "lastPlayed": "Última partida",
+    "notYet": "Todavía no",
+    "streak": "Racha",
+    "against": "contra {name}",
+    "unnamed": "Un jugador",
+    "streakWon": {
+      "one": "{name} ganó la última partida",
+      "other": "{name} ganó las últimas {count}"
+    },
+    "streakDrawn": {
+      "one": "La última partida terminó en empate",
+      "other": "Las últimas {count} terminaron en empate"
+    },
+    "never": {
+      "you": "Usted y {name} nunca han jugado entre sí",
+      "named": "{one} y {other} nunca han jugado entre sí"
+    },
+    "neverGame": {
+      "you": "Usted y {name} nunca han jugado antes a {game}",
+      "named": "{one} y {other} nunca han jugado antes a {game}"
+    },
+    "gapMonths": {
+      "you": "Hace {count} meses que usted no juega contra {name}",
+      "named": "Hace {count} meses que {one} y {other} no juegan entre sí"
+    },
+    "gapYear": {
+      "you": "Hace un año que usted no juega contra {name}",
+      "named": "Hace un año que {one} y {other} no juegan entre sí"
+    },
+    "gapYears": {
+      "you": "Hace {count} años que usted no juega contra {name}",
+      "named": "Hace {count} años que {one} y {other} no juegan entre sí"
+    },
+    "firstWin": {
+      "you": "Su primera victoria contra {name}",
+      "named": "La primera victoria de {winner} contra {loser}"
+    },
+    "firstLoss": {
+      "you": "La primera victoria de {name} contra usted"
+    },
+    "beaten": {
+      "you": "Ha ganado a {name} {count} veces seguidas",
+      "named": "{winner} ha ganado a {loser} {count} veces seguidas"
+    },
+    "lostTo": {
+      "you": "Ha perdido contra {name} {count} veces seguidas"
+    },
+    "drawnRun": {
+      "you": "Sus últimas {count} partidas contra {name} terminaron en empate",
+      "named": "Las últimas {count} partidas entre {one} y {other} terminaron en empate"
+    },
+    "allDrawn": {
+      "you": "Todas las partidas entre usted y {name} han terminado en empate",
+      "named": "Todas las partidas entre {one} y {other} han terminado en empate"
+    },
+    "tied": {
+      "you": "Usted y {name} van empatados: {score}",
+      "named": "{one} y {other} van empatados: {score}"
+    },
+    "lead": {
+      "you": "Usted va por delante de {name}: {score}",
+      "named": "{leader} va por delante de {trailer}: {score}"
+    },
+    "behind": {
+      "you": "{name} va por delante de usted: {score}"
+    }
+  }
+}

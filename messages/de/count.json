@@ -1,0 +1,13 @@
+{
+  "count": {
+    "gameKind": "{quantity, plural, =1 {{count} Spiel} other {{count} Spiele}}",
+    "gamePlayed": "{quantity, plural, =1 {{count} Partie} other {{count} Partien}}",
+    "move": "{quantity, plural, =1 {{count} Zug} other {{count} Züge}}",
+    "offer": "{quantity, plural, =1 {{count} Angebot} other {{count} Angebote}}",
+    "player": "{quantity, plural, =1 {{count} Spieler} other {{count} Spieler}}",
+    "puzzle": "{quantity, plural, =1 {{count} Rätsel} other {{count} Rätsel}}",
+    "step": "{quantity, plural, =1 {{count} Schritt} other {{count} Schritte}}",
+    "level": "{quantity, plural, =1 {{count} Stufe} other {{count} Stufen}}",
+    "pair": "{quantity, plural, =1 {{count} Paar} other {{count} Paare}}"
+  }
+}

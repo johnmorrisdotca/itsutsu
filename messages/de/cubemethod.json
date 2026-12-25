@@ -1,0 +1,15 @@
+{
+  "cubemethod": {
+    "speedLabel": "Tempo",
+    "speedSlow": "Langsam",
+    "speedNormal": "Normal",
+    "speedFast": "Schnell",
+    "replayStep": "Schritt wiederholen",
+    "begins": "Der Schritt beginnt hier",
+    "turnsLabel": "Die Drehungen dieses Schritts",
+    "watching": "Sehen Sie sich die Drehungen nacheinander an. Pausieren Sie, um genauer hinzusehen, gehen Sie zurück und vor, um eine noch einmal durchzugehen, oder ziehen Sie die Leiste, um zu springen. Drehen Sie den Würfel selbst, um von dort von Hand weiterzumachen.",
+    "lessonEnd": "Fertig: Dieser Schritt ist abgeschlossen, und der Würfel ist, wie er sein soll. Gehen Sie eine Drehung noch einmal durch, wiederholen Sie sie von Anfang an oder drehen Sie den Würfel selbst.",
+    "hideTurns": "Drehungen ausblenden",
+    "makeTurn": "Diese Drehung für mich ausführen"
+  }
+}

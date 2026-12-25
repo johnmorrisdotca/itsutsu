@@ -1,0 +1,170 @@
+{
+  "rating.tierUnratedNote": {
+    "of": "2ee2dbf37e58",
+    "back": "Fewer than four rated games.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.tierProvisionalNote": {
+    "of": "a30800edbee3",
+    "back": "Provisional rating, which can change quickly.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.tierEstablishedNote": {
+    "of": "a0e69b5593a3",
+    "back": "Twenty rated games or more.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.streakWon": {
+    "of": "d3b882301754",
+    "back": "{count} won in a row.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.streakLost": {
+    "of": "36b643aafdb9",
+    "back": "{count} lost in a row.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.streakDrawn": {
+    "of": "1ca422671526",
+    "back": "Consecutive draws: {count}.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusedWord": {
+    "of": "77229f6949ff",
+    "back": "Will not count",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.willNotCount": {
+    "of": "ce8ad643e53b",
+    "back": "This game will not count",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.didNotCount": {
+    "of": "0562d302f71e",
+    "back": "This game did not count",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalUnnamed": {
+    "of": "0c07c5a30b92",
+    "back": "For a game to be rated, both seats must be occupied by named players.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalUnnamedShort": {
+    "of": "25ccb736ec39",
+    "back": "Unrated: one seat is anonymous",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalOnePlayer": {
+    "of": "25fadbdf7f26",
+    "back": "Both seats are the same player. A rating says how two people compare, and there is only one person here — so the game is saved and replayed like any other, but no rating moves.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalOnePlayerShort": {
+    "of": "96bf626a725c",
+    "back": "Unrated: only one player",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalKeptRecord": {
+    "of": "edf5d181a3d9",
+    "back": "One of these names belongs to a record kept from before this site, which nobody plays under here. The game is saved, but the ladder is left alone.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalKeptRecordShort": {
+    "of": "986a0911c41f",
+    "back": "Unrated: imported record",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalHotSeat": {
+    "of": "2acf9968eccf",
+    "back": "Both seats were played from one screen, so there is no way to tell the two players apart from a single login. A rating is an exchange between two separate players, and hot-seat play cannot give the site one — however the two names read.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalHotSeatShort": {
+    "of": "88e573400500",
+    "back": "Unrated: one screen",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalHandicap": {
+    "of": "df168facb20a",
+    "back": "One side took a handicap, so the two of you are not playing by the same rules. A rating is an exchange between two players on equal terms, and a handicap game cannot give the site one — so it is saved and replayed like any other, but no rating moves.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalHandicapShort": {
+    "of": "3c13ed22176c",
+    "back": "Unrated: handicap",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalHeadStart": {
+    "of": "b540c7a163ad",
+    "back": "One side has a head start, so the two of you are not playing on equal terms. A rating is an exchange between two players on equal terms, and a head-start game cannot give the site one — so it is saved and replayed like any other, but no rating moves.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "rating.refusalHeadStartShort": {
+    "of": "6363e378b1df",
+    "back": "Unrated: head start",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

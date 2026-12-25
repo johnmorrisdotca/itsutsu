@@ -1,0 +1,67 @@
+{
+  "chrome": {
+    "stage": "Beta",
+    "betaTitle": "{site} está en fase beta: llegan novedades casi a diario y todavía se están puliendo algunas asperezas. Aquí se agradece a las personas que ayudan a probarlo.",
+    "homeLink": "Inicio de {site}",
+    "tagline": "Cinco en línea y los juegos que nacieron de ella.",
+    "versionTitle": "Versión {version}: lo que se ha publicado",
+    "siteDescription": "{site}: Gomoku, Renju, Connect6 y la familia de juegos de líneas y cuadrículas. Dos jugadores, un navegador, o dos dispositivos, a un código de distancia.",
+    "strip": {
+      "label": "Sus partidas y su situación",
+      "noGames": "Ninguna partida en curso",
+      "yourMove": "Su jugada: {count}",
+      "going": "En curso: {count}",
+      "recordTitle": "Partidas con valoración, contra personas y bots",
+      "won": "G",
+      "lost": "P",
+      "drawn": "E",
+      "level": "Nv. {level} · {name}"
+    },
+    "menu": {
+      "account": "Cuenta",
+      "inbox": "Bandeja de entrada",
+      "profile": "Perfil",
+      "settings": "Configuración",
+      "whatsNew": "Novedades →"
+    },
+    "offline": {
+      "intro": "Cada juego que abre se guarda en este dispositivo para jugar sin conexión. También puede guardarlos todos ahora, antes de quedarse sin señal.",
+      "keepAll": "Guardar todos los juegos sin conexión",
+      "keeping": "Guardando todos los juegos en este dispositivo: {done} de {total} páginas, {size} hasta ahora…",
+      "done": "Todos los juegos están guardados en este dispositivo ({size}), así que cada uno funciona sin conexión.",
+      "again": "Guardar de nuevo",
+      "remove": "Quitar",
+      "ready": "Listo sin conexión",
+      "readyTitle": "Abierto antes en este dispositivo, así que funciona sin conexión",
+      "notice": "Está sin conexión. Los juegos marcados como Listo sin conexión en la {link} siguen funcionando aquí; las partidas en vivo, las carreras y los registros esperan a que haya conexión.",
+      "gamesList": "lista de juegos"
+    },
+    "notFound": {
+      "title": "Página no encontrada",
+      "body": "No hay ninguna página en esta dirección. Puede haber sido un juego que no existe, o un enlace que no se copió completo.",
+      "home": "Inicio"
+    },
+    "embed": {
+      "played": "{quantity, plural, =1 {{count} partida jugada} other {{count} partidas jugadas}}",
+      "black": "Negro",
+      "white": "Blanco",
+      "draw": "Tablas",
+      "versus": "vs",
+      "over": "en {count} partidas"
+    },
+    "famous": {
+      "step": "Recorrer las {count} jugadas",
+      "moves": "Jugadas",
+      "hide": "Ocultar jugadas",
+      "thisGame": "esta partida",
+      "notPlayed": "Una partida famosa, no jugada en {site}. Registro:",
+      "round": "ronda {round}",
+      "mosaicAlt": "Todas las posiciones de {black} contra {white}, {event}",
+      "versus": "vs",
+      "title": "Partidas famosas",
+      "blurb": "Partidas de campeonato e históricas, reproducidas jugada a jugada con las reglas propias de este sitio. De cada una se puede hacer una imagen con todas sus posiciones, dibujada en su navegador.",
+      "source": "Registro:",
+      "sourceName": "Base de datos de partidas de Go de Andries Brouwer, CWI (dominio público)"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "opening": "Ouverture {opening}",
+    "resignAllowed": "Abandon permis",
+    "noResign": "Pas d’abandon",
+    "handicap": "Handicap de {colour}",
+    "handicapWith": "Handicap de {colour} : {parts}",
+    "secondStone": "deuxième pierre {where}",
+    "screen": "Les deux places sont à vous : deux personnes devant un seul écran, jouant à tour de rôle sur cet appareil.",
+    "openingDecidesPosted": "L’ouverture {opening} décide qui joue quelle couleur, une fois les premières pierres posées. L’autre place est affichée pour quiconque y répond.",
+    "openingDecidesAgainst": "Contre {against}. L’ouverture {opening} décide qui joue quelle couleur, une fois les premières pierres posées.",
+    "lotPosted": "Qui joue Noir est tiré au sort à la création de la partie.",
+    "lotAgainst": "Contre {against}. Qui joue Noir est tiré au sort quand vous appuyez sur Commencer.",
+    "settledPosted": "La place est affichée pour quiconque y répond; les couleurs sont fixées à la création de la partie.",
+    "settledAgainst": "Contre {against}. Les couleurs sont fixées à la création de la partie.",
+    "seatedPosted": "Vous êtes {mine} et {order}. La place de {theirs} est affichée sur la page des parties pour quiconque y répond.",
+    "seatedAgainst": "Contre {against}, qui joue {theirs}; vous êtes {mine} et {order}.",
+    "moveFirst": "jouez en premier",
+    "moveSecond": "jouez en deuxième",
+    "offerNote": "{them} peut accepter ou refuser l’invitation sans pénalité.",
+    "gameOn": "{name} sur {board}.",
+    "gameOnBlocked": "{name} sur {board}, avec les points étoiles bloqués.",
+    "againstPlayer": "Contre {player}",
+    "againstHandOver": "Contre la personne à qui vous cédez la place",
+    "computerNamed": "{name} (un ordinateur)",
+    "postForAnyone": "Ouvrir la place à tous"
+  }
+}

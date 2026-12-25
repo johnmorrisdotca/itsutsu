@@ -1,0 +1,73 @@
+{
+  "home": {
+    "hero": "Jeux de plateau, casse-tête et cartes, à votre propre rythme.",
+    "catalogue": "{count}, du cinq en ligne au Reversi, en passant par le go, le solitaire et le mahjong. Découvrez aussi des casse-tête en solo et des jeux de groupe sur un seul téléphone. Jouez à la même table ou à distance, apprenez à repérer les formes gagnantes et retrouvez chaque partie terminée dans votre historique.",
+    "numbers": "{site} en est à ses débuts, sur invitation seulement — jusqu’ici {players}, {games} entre personnes, et {here}.",
+    "hereNow": "{count} ici en ce moment",
+    "numbersAsk": "Demandez une invitation, ou aidez à le tester",
+    "askInvite": "Demander une invitation",
+    "learnGames": "Apprendre les jeux",
+    "fiveTitle": "Cinq en ligne",
+    "fiveBody": "Gomoku, Renju, Connect6 et la famille de jeux issue d’une ligne de pierres, à côté du Reversi, des dames et du go : {count} jeux de plateau, chacun avec ses règles à un clic.",
+    "phonesTitle": "Deux téléphones, un seul plateau",
+    "phonesBody": "Commencez une partie et envoyez un code QR pour inviter quelqu’un à prendre l’autre place. Jouez à tour de rôle, où que vous soyez. Aucun compte ni application nécessaire.",
+    "keptTitle": "Chaque partie conservée",
+    "keptBody": "Une partie terminée est classée avec ses pierres dans l’ordre, et conservée pour de bon : ici, aucun historique de coups ne disparaît après quelques années. Rejouez-la, envoyez à un ami le coup précis dont vous parlez, et voyez comment évolue la cote d’un joueur.",
+    "forkTitle": "Repartir de n’importe quelle position",
+    "forkBody": "Une partie serrée mérite une deuxième chance. À partir de n’importe quel coup de n’importe quelle partie, commencez une autre partie exactement à cette position, contre le même adversaire, et jouez les deux.",
+    "opponentsTitle": "Toujours quelqu’un avec qui jouer",
+    "opponentsBody": "Cinq robots de force graduée, du plus doux au plus fort, jouent à tous les jeux d’ici, et deux spécialistes ne jouent qu’au Reversi ou qu’au cinq en ligne. Les parties contre eux comptent pour la cote, et leurs dossiers sont conservés comme ceux de n’importe qui.",
+    "ladderTitle": "Un classement pour chaque jeu",
+    "ladderBody": "Chaque jeu a sa propre cote et son propre classement, et les parties contre les programmes sont comptées à part, de sorte que battre un ordinateur ne change jamais votre rang parmi les personnes.",
+    "paceTitle": "Votre rythme",
+    "paceBody": "Jouez sans minuterie et jouez quand vous le pouvez, un coup par jour si cela vous convient, ou mettez une minuterie blitz, rapide ou classique. Gardez une douzaine de parties en cours en même temps, comme le faisaient les anciens sites au tour par tour; celles qui vous attendent passent en premier.",
+    "learnTitle": "Apprenez les formes",
+    "learn": "{quantity, plural, one {Un guide de stratégie sur les menaces, les ouvertures et les fins de partie. Il indique à quels jeux il s’applique.} other {{count} guides de stratégie sur les menaces, les ouvertures et les finales qui décident de ces jeux, chacun nommant les jeux auxquels il s’applique.}}",
+    "families": {
+      "title": "{count} familles de jeux",
+      "lead": "Le cinq en ligne, c’est là que tout a commencé; les autres familles sont les jeux qui ont grandi à ses côtés, du Reversi et des dames au go et au hex. Ouvrez-en une pour voir ses jeux, leurs règles, et une image de chaque plateau."
+    },
+    "storyTitle": "D’où cela vient",
+    "story": {
+      "one": "Pendant des années, le fondateur de ce site et ses parents ont joué entre deux foyers sur les grands sites au tour par tour des débuts du Web, ItsYourTurn et GoldToken — à l’Othello avec son père, et au cinq en ligne, au Pente et à l’Othello avec sa mère — parfois des heures par jour, des dizaines de parties ouvertes en même temps, avec des abonnements achetés pour lever la limite quotidienne de coups, parce que vingt coups ne dureraient jamais jusqu’à midi. Ces sites avaient compris qu’une partie entre des gens qui s’aiment n’a pas besoin d’être rapide; elle a besoin d’être conservée. {site} en est la continuation, et un hommage.",
+      "two": "La famille est à moitié japonaise, et les jeux sont venus avec l’héritage. Le cinq en ligne se joue sur des plateaux de go au Japon depuis l’époque Heian, il y a mille ans, et le nom de ce site n’est que le mot japonais pour ce nombre — {kanji}, cinq pierres.",
+      "read": "Lire toute l’histoire →"
+    },
+    "door": "{site} {kanji} est sur invitation. Si vous avez un code, {enter}. Sinon, {ask}.",
+    "doorEnter": "entrez",
+    "doorAsk": "demandez-en un",
+    "beta": {
+      "title": "Une bêta gratuite à essayer",
+      "lead": "{site} est une version bêta : les jeux sont réels et chaque partie terminée est conservée, mais les pages changent encore d’une semaine à l’autre et certaines choses vont planter. C’est gratuit, il n’y a rien à payer ni à acheter, et c’est sur invitation tant que le site est petit.",
+      "nobody": "Toutes les personnes qui aident à tester sont remerciées par leur nom, sous le nom avec lequel elles jouent, sur {link}. Nous sommes reconnaissants envers chacune d’elles.",
+      "some": "{quantity, plural, one {Une personne aide déjà à tester {site} : elle est remerciée par son nom, sous le nom avec lequel elle joue, sur {link}. Nous lui en sommes reconnaissants.} other {{count} personnes aident déjà à tester {site}, et chacune est remerciée par son nom, sous le nom avec lequel elle joue, sur {link}. Nous sommes reconnaissants envers chacune d’elles.}}",
+      "thanksLink": "notre page de remerciements"
+    },
+    "ask": {
+      "lead": "Nous avons besoin de personnes pour tester la bêta, et aucune habileté à ces jeux n’est requise. Ce qui aide le plus :",
+      "play": "Jouez quelques parties contre une personne ou l’ordinateur, sur téléphone et sur ordinateur.",
+      "report": "Dites-nous où une règle vous a semblé fausse, où une page était confuse, ou quand un coup n’est pas allé où vous l’aviez mis.",
+      "say": "Dites-nous quels jeux vous aimeriez voir arriver ici ensuite, et auxquels vous jouiez sur les anciens sites.",
+      "member": "Vous êtes déjà membre et vous pouvez nous aider à tester le site. Écrivez à {mail} pour signaler ce que vous trouvez. Invitez aussi un ami à jouer : une partie à deux est le meilleur test qui soit.",
+      "stranger": "Pour vous joindre à nous, demandez une invitation et écrivez une ligne sur vous. Si vous aimeriez tester, dites-le dans le même mot. Les personnes qui jouent sur {sites} sont particulièrement bienvenues. Vous pouvez aussi écrire à {mail}."
+    },
+    "start": {
+      "newTitle": "Nouveau dans ces jeux",
+      "returningTitle": "Vous y avez déjà joué",
+      "browse": "Parcourir les jeux",
+      "browseLine": "{label} — chaque jeu avec ses règles, une image de son plateau, et son origine.",
+      "guide": "Lire un guide",
+      "guideLine": "{label} — les formes qui gagnent et les erreurs que tout le monde fait une fois.",
+      "story": "Lire l’histoire",
+      "storyLine": "{label} — pourquoi le site existe, et comment il compte.",
+      "begin": "Commencer une partie",
+      "beginLine": "{label} — choisissez le jeu, le plateau et l’adversaire : une personne ou un programme.",
+      "roots": "D’où viennent les jeux",
+      "rootsLine": "{label} — mille ans de cinq en ligne, Othello et les ouvertures célèbres.",
+      "bots": "Découvrir les adversaires informatiques",
+      "botsLine": "{label} — cinq adversaires informatiques de force croissante, deux spécialistes et les résultats de leurs essais.",
+      "beginLineInvite": "{label} — choisissez le jeu, le plateau et l’adversaire : une personne ou un programme, une fois que vous avez une invitation.",
+      "older": "Vous avez joué pendant des années sur {first} ou {second}? Écrivez à {mail} avec le site et le nom sous lequel vous jouiez, et votre dossier pourra être copié ici, partie par partie, à côté de ce que vous jouez ici."
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "setup": {
+    "opening": "오프닝",
+    "ratings": "레이팅",
+    "rated": "레이팅 대국",
+    "ratedMeans": "결과가 두 플레이어의 레이팅에 반영돼요.",
+    "friendly": "친선",
+    "friendlyMeans": "편하게 즐기는 대국이에요. 레이팅은 바뀌지 않아요.",
+    "opponent": "상대",
+    "anyoneMeans": "먼저 오는 사람이 반대편 자리에 앉아요.",
+    "askedFor": "신청한 상대",
+    "hereNow": "지금 온라인",
+    "playersYouKnow": "아는 플레이어",
+    "theComputer": "봇",
+    "showAll": "전체 보기 ({count})",
+    "showFewer": "접기",
+    "alsoUnder": "{family}에도 있어요"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "clock": {
+    "noneDescription": "원하는 만큼 시간을 쓰세요.",
+    "blitzDescription": "3분, 이후 10초씩 3번의 초읽기.",
+    "rapidDescription": "10분, 이후 30초씩 3번의 초읽기.",
+    "classicalDescription": "30분, 이후 1분씩 5번의 초읽기."
+  }
+}

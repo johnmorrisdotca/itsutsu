@@ -1,0 +1,31 @@
+{
+  "mosaic": {
+    "heading": "対局の壁紙",
+    "openLabel": "すべての局面",
+    "blurb": "この対局のすべての局面を、順番に、画面の大きさの1枚の画像に並べます。ブラウザで作るので、どこにも送信されません。",
+    "make": "画像を作る",
+    "making": "描いています…",
+    "download": "ダウンロード",
+    "fullScreen": "全画面で見る",
+    "again": "作り直す",
+    "pickLegend": "画像に入りきらない局面があります。表示する部分を選んでください（{count}局面、{tiles}枚）：",
+    "pickOpening": "序盤（最初の手から数える）",
+    "pickSpread": "対局全体（等間隔に間引く）",
+    "pickEnding": "終盤（最後の手から数える）",
+    "failed": "このブラウザでは画像を描けませんでした。",
+    "shapeLabel": "形",
+    "landscape": "横長",
+    "landscapeNote": "1920×1080、パソコンやテレビ向け",
+    "portrait": "縦長",
+    "portraitNote": "1170×2532、iPhone向け",
+    "shownOf": "{total}局面のうち{shown}局面",
+    "vs": "{black}対{white}",
+    "altGame": "この対局のすべての局面（{count}）",
+    "altSoFar": "この対局のここまでのすべての局面（{count}）",
+    "close": "閉じる",
+    "inPlay": "対局中",
+    "wallpaperDrawing": "盤を描いています…",
+    "wallpaperFailed": "このブラウザでは盤を描けませんでした。",
+    "wallpaperAlt": "{name}の終局図を壁紙にしたもの"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "reports": {
+    "open": "Report a problem",
+    "title": "Report a problem",
+    "intro": "Tell us what went wrong and what you were doing. With it we keep the page you were on, the version, the date, your name on this site if you are signed in, and a screenshot if you add one.",
+    "checking": "One moment…",
+    "paused": "Reporting is paused for a moment. Please try again a little later.",
+    "sent": "Thank you. It has reached us, with the page you were on.",
+    "question": "What happened?",
+    "placeholder": "The move I made went on the wrong point, on a phone, after I pressed Undo.",
+    "removeShot": "Remove the screenshot",
+    "addShot": "Add a screenshot",
+    "pasteShot": "or paste one into the box",
+    "shotAlt": "The screenshot that will go with the report",
+    "carriesPage": "Page",
+    "carriesVersion": "Version",
+    "carriesShot": "Screenshot",
+    "carriesDate": "Date",
+    "close": "Close",
+    "sending": "Sending…",
+    "send": "Send it",
+    "rateLimited": "That is a lot of reports at once. Try again in {minutes} minutes; your words are still here.",
+    "failed": "Could not send it just now. Your words are still here; try again in a moment.",
+    "shotNotPicture": "That is not a picture. A screenshot is a PNG, JPEG or WebP.",
+    "shotTooLarge": "That picture is too large to send. Try a smaller part of the screen.",
+    "tooShort": "Say a little more about what went wrong.",
+    "tooLong": "Keep it under {max} characters.",
+    "shotUnsendable": "That picture could not be sent. Try a smaller one, or send the report without it.",
+    "noReporter": "This browser could not be told apart; reload and try again."
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "site.language": {
+    "of": "df028fd6bd35",
+    "back": "Language",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "nav.about": {
+    "of": "44962ebffa0d",
+    "where": "the About page's own heading"
+  },
+  "nav.rules": {
+    "of": "5465c97039aa",
+    "where": "the Rules trail and heading on a game's rules page"
+  },
+  "nav.record": {
+    "of": "820ce6241aa4",
+    "where": "the Game history page's title"
+  },
+  "nav.players": {
+    "of": "991e63fe2920",
+    "where": "the Players page heading"
+  },
+  "nav.everyGame": {
+    "of": "4b2a9d1a8d8e",
+    "where": "the All games heading on /games, over the catalogue"
+  },
+  "nav.play": {
+    "of": "723f146d4031",
+    "back": "My games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "nav.newGame": {
+    "of": "9cd1f7593bc5",
+    "back": "New game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "nav.games": {
+    "of": "9f9bdcb9d358",
+    "back": "Games",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "nav.learn": {
+    "of": "dcb9874582c0",
+    "where": "the Learn heading on its own page"
+  },
+  "nav.admin": {
+    "of": "bb6d995724f4",
+    "where": "the Admin page's own heading, the join form, and the operator badge"
+  },
+  "nav.privacy": {
+    "of": "298a9a82bd7e",
+    "back": "Privacy",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "nav.terms": {
+    "of": "a0e89a21a40f",
+    "back": "Terms of play.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "nav.xp": {
+    "of": "3eca4b1b2323",
+    "back": "XP",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "account.signIn": {
+    "of": "92fc480bee59",
+    "back": "Sign in",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "account.signOut": {
+    "of": "057f31bc16c8",
+    "back": "Sign out",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

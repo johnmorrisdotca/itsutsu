@@ -1,0 +1,130 @@
+{
+  "pgrid": {
+    "hitofude": {
+      "label": "Hitofude 棋盤，{size}×{size}。{howTo}",
+      "howTo": "從 1 開始拖曳，或點一下線尾旁邊的格子。往回拖曳，或點一下線，就能收回一段。",
+      "next": "下一個數字：{number}。",
+      "left": "{quantity, plural, other {還有 {count} 格要填。}}",
+      "tooSoon": "這是最後一個數字，但還有格子沒填。請先把線收回去，先經過那些格子。",
+      "step": "線走到了這裡"
+    },
+    "check": {
+      "noneWrong": "目前沒有錯誤",
+      "okFilled": "全部填好，而且都正確。",
+      "okStones": "每顆棋子都正確。",
+      "okBridges": "每座橋都畫好了，而且都正確。",
+      "okSquares": "每個格子都塗好了，而且都正確。",
+      "okPlace": "全部就位。",
+      "okJirai": "每個安全格子都翻開了。",
+      "wrongCell": "{quantity, plural, other {{count} 格錯誤}}",
+      "wrongStone": "{quantity, plural, other {{count} 顆棋子錯誤}}",
+      "wrongBridge": "{quantity, plural, other {{count} 座橋錯誤}}",
+      "wrongSquare": "{quantity, plural, other {{count} 個格子錯誤}}",
+      "wrongRectangle": "{quantity, plural, other {{count} 個長方形錯誤}}",
+      "wrongBulb": "{quantity, plural, other {{count} 個燈泡錯誤}}",
+      "wrongLine": "{quantity, plural, other {{count} 條線錯誤}}",
+      "wrongFlag": "{quantity, plural, other {{count} 面旗子錯誤}}",
+      "noFlagWrong": "沒有錯誤的旗子",
+      "leftFill": "還有 {count} 格要填",
+      "leftDraw": "還有 {count} 條要畫",
+      "leftShade": "還有 {count} 格要塗",
+      "leftPlace": "還有 {count} 個要放",
+      "leftRows": "{quantity, plural, other {還有 {count} 個橫列沒放棋子}}",
+      "leftUncover": "{quantity, plural, other {還有 {count} 個安全格子要翻開}}"
+    },
+    "num": {
+      "fullNotRight": "每一格都填滿了，但還不正確。",
+      "tap": "點一下格子，再點一個數字。",
+      "clear": "清除這一格"
+    },
+    "bw": {
+      "fullNotRight": "每一格都有棋子，但還不正確。",
+      "tap": "點一下放黑棋，再點一下放白棋，再點一下就清除。"
+    },
+    "hs": {
+      "fullNotRight": "每一列都有棋子，但還不正確。",
+      "tap": "點一下放棋子，再點一下標上叉叉，再點一下就清除。"
+    },
+    "lines": {
+      "press": "連線",
+      "says": "從每顆棋子沿著它的列和行畫出一條線。算作一次提示。"
+    },
+    "step": {
+      "several": "好幾格",
+      "at": "第 {row} 橫列，第 {column} 直行：{what}",
+      "hLine": "橫線：第 {row} 橫列，第 {column} 直行",
+      "vLine": "直線：第 {row} 橫列，第 {column} 直行",
+      "cleared": "已清除",
+      "stone": "一顆棋子",
+      "cross": "一個叉叉",
+      "black": "黑",
+      "white": "白",
+      "island": "島 {count}",
+      "flag": "一面旗子",
+      "covered": "未翻開",
+      "blank": "已翻開，空白",
+      "uncovered": "已翻開，{count}"
+    },
+    "pencil": {
+      "label": "{thing} 謎題，{size}×{size}。{howTo}",
+      "remove": "移除",
+      "removeSays": "點一下長方形就把它拿掉。"
+    },
+    "jirai": {
+      "neighbours": "鄰格",
+      "shape": "形狀",
+      "wrapOnly": "相連的邊緣只適用於長方形",
+      "shapeLeast": "形狀需要至少 {size}×{size} 的棋盤",
+      "flag": "旗標",
+      "wrongFlag": "{where}：錯誤的旗子"
+    },
+    "note": {
+      "tobiishiFinished": "重播跳躍後的終局：終點洞裡只剩一顆棋子。",
+      "tobiishiWorkedOut": "在保存跳躍紀錄之前就解開了。每個關卡都有答案，所以這就是製作它時所依據的答案。",
+      "tobiishiDealt": "跳躍紀錄沒有保存，這裡顯示初始棋盤。",
+      "meikyuuFinished": "結束的樣子：從起點畫到終點的線。",
+      "meikyuuWorkedOut": "在保存線條之前就解開了。這裡的每個迷宮都只有一條通路，所以這就是那條路。",
+      "meikyuuDealt": "畫線紀錄沒有保存，這裡顯示初始迷宮。",
+      "suidoFinished": "結束的樣子：水從幫浦流到所有該到的地方，而且沒有漏水。",
+      "suidoUnsolved": "它在計時用完時以未解開結束：這就是當時的狀態。",
+      "suidoWorkedOut": "在保存棋盤之前就解開了。這裡的每個棋盤都只有一個答案，所以這就是那個答案，由謎題推算出來的。",
+      "suidoDealt": "完成時的棋盤沒有保存，這裡顯示初始棋盤。",
+      "replay": "用滑桿一步步往回看：從開始的樣子一路到答案。",
+      "finished": "它的步驟沒有保存，所以只顯示結束的樣子，沒有可逐步查看的內容。",
+      "workedOut": "在保存格子之前就解開了。這裡的每個謎題都只有一個答案，所以這就是那個答案，由謎題推算出來的。",
+      "dealt": "完成時的方格沒有保存，這裡顯示原本的題目。",
+      "unsolved": "它在計時用完時以未解開結束：這就是當時的狀態，滑桿可以逐步回看它是怎麼走到這一步的。"
+    },
+    "finished": {
+      "thisPuzzle": "這個謎題",
+      "jirai": "已完成的 Jirai 棋盤，停在這一步的樣子",
+      "puzzle": "已完成的謎題，停在這一步的樣子"
+    },
+    "cell": {
+      "where": "第 {row} 橫列，第 {col} 直行",
+      "empty": "空",
+      "given": "題目給定",
+      "printed": "印好的",
+      "cage": "加總為 {sum} 的框",
+      "blank": "空白",
+      "black": "黑",
+      "white": "白",
+      "region": "區域 {region}",
+      "stone": "棋子",
+      "cross": "叉叉"
+    },
+    "bridges": {
+      "island": "{where}：島 {count}，{bridges}",
+      "has": "{quantity, plural, other {{count} 座橋}}",
+      "full": "已滿",
+      "over": "太多"
+    },
+    "tower": {
+      "top": "從第 {n} 直行上方看",
+      "bottom": "從第 {n} 直行下方看",
+      "left": "從第 {n} 橫列左側看",
+      "right": "從第 {n} 橫列右側看",
+      "seen": "{side}看到的塔："
+    }
+  }
+}

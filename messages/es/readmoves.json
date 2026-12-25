@@ -1,0 +1,8 @@
+{
+  "readmoves": {
+    "unreadable": "No se pudo leer “{text}”.",
+    "pass": "Esa lista contiene un pase, que este tablero todavía no admite.",
+    "nothing": "No se pudo leer ninguna jugada ahí. Pruebe con una lista como H8 K10 J9, o una partida SGF.",
+    "offBoard": "“{word}” no es un punto de un tablero de {size}×{size}."
+  }
+}

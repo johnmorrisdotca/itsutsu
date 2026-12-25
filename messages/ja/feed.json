@@ -1,0 +1,79 @@
+{
+  "feed": {
+    "title": "近況",
+    "homeLink": "自分の近況",
+    "lead": "あなたと仲間が最近遊んだこと。新しい順です。",
+    "leadEveryone": "最近ここで終わった対局、新しく加わったゲーム、そしてサイトのニュース（初めての出来事、新しい首位、最速記録）です。名前を表示するのは、コンピュータと18歳以上と答えた会員だけです。",
+    "tabMine": "あなたと仲間",
+    "tabEveryone": "全員",
+    "tabsLabel": "誰の近況を表示するか",
+    "today": "今日",
+    "yesterday": "昨日",
+    "won": {
+      "you": "{game}で{other}に勝ちました",
+      "named": "{who}が{game}で{other}に勝ちました"
+    },
+    "lost": {
+      "you": "{game}で{other}に負けました",
+      "named": "{who}が{game}で{other}に負けました"
+    },
+    "drawn": {
+      "you": "{game}で{other}と引き分けました",
+      "named": "{who}が{game}で{other}と引き分けました"
+    },
+    "started": {
+      "you": "{other}と{game}の対局を始めました",
+      "named": "{who}が{other}と{game}の対局を始めました"
+    },
+    "waiting": {
+      "you": "{game}の対局を始めました。相手を待っています",
+      "named": "{who}が{game}の対局を始めました。相手を待っています"
+    },
+    "xp": {
+      "you": "{xp}を獲得しました",
+      "named": "{who}が{xp}を獲得しました"
+    },
+    "ip": {
+      "you": "{ip}を勝ち取りました",
+      "named": "{who}が{ip}を勝ち取りました"
+    },
+    "credited": {
+      "you": "他のサイトでの対局に対して{xp}が加算されました",
+      "named": "{who}に、他のサイトでの対局分として{xp}が加算されました"
+    },
+    "level": {
+      "you": "レベル{level}「{name}」になりました",
+      "named": "{who}がレベル{level}「{name}」になりました"
+    },
+    "puzzleOne": {
+      "you": "{game}のパズルを1問解きました",
+      "named": "{who}が{game}のパズルを1問解きました"
+    },
+    "puzzleMany": {
+      "you": "{game}のパズルを{count}問解きました",
+      "named": "{who}が{game}のパズルを{count}問解きました"
+    },
+    "news": {
+      "firstGameWon": "{game}がここで初めて遊ばれました。{who}が{other}に勝ちました",
+      "firstGameDrawn": "{game}がここで初めて遊ばれました。{who}と{other}は引き分けでした",
+      "firstGame": "{game}がここで初めて遊ばれました",
+      "firstPlace": "{who}が{game}で首位に立ちました",
+      "botBeaten": "{who}が{game}で{other}に勝ちました。ここで勝った最初の人です",
+      "botBeatenNobody": "{other}が{game}で初めて負けました",
+      "firstWin": "{who}がここで初めて勝ちました（{game}）",
+      "firstLoss": "{who}がここで初めて負けました（{game}）",
+      "bestTime": "{game} {board}の最速記録を更新：{who}、{time}",
+      "bestTimeNobody": "{game} {board}の最速記録を更新：{time}"
+    },
+    "added": "新しく加わりました：{games}",
+    "seeGame": "対局を見る",
+    "seeLadder": "順位表を見る",
+    "seeFastest": "最速記録を見る",
+    "seeSolves": "解いた記録を見る",
+    "somebody": "誰か",
+    "emptyMine": "まだ何もありません。あなたや仲間が対局を始めたり終えたり、経験値を得たり、レベルが上がったり、パズルを解いたりすると、ここに新しい順で表示されます。",
+    "emptyEveryone": "まだ何もありません。このタブに表示できる対局者どうしの最近の対局も、新しいゲームも、ニュースもありません。",
+    "beFirst": "最初の対局者になる →",
+    "findBuddies": "仲間を探す →"
+  }
+}

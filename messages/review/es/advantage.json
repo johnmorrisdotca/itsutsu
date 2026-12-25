@@ -1,0 +1,130 @@
+{
+  "advantage.discsNote": {
+    "of": "94c1b88411f2",
+    "back": "This count does not predict the outcome. In games where discs are flipped, the lead changes sides often, even late in the game. A game that looks settled at move thirty rarely is.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "advantage.discsFewerNote": {
+    "of": "d7f3bcb1466b",
+    "back": "This count does not predict the outcome. Here a lower number is better, because the goal is to finish with fewer discs than your opponent.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "advantage.homeNote": {
+    "of": "3b7bb4d31fd7",
+    "back": "The count of pieces that have reached the opposite camp shows how far each side has advanced, without predicting who will arrive first. A line of pieces that has fallen behind can advance faster than a group that is already spread out.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "advantage.homeFewerNote": {
+    "of": "b1ea0fd7bbd8",
+    "back": "A count of pieces that have reached the far camp.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "advantage.scoreNote": {
+    "of": "96d24bc1f8bc",
+    "back": "The area score in the current position includes White's komi. It counts stones and empty regions that only touch stones of one color. The calculation does not identify dead groups and keeps counting stones until they are captured. Early on, most of the board still belongs to neither side.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "advantage.scoreFewerNote": {
+    "of": "83b237d9cb9c",
+    "back": "The area score in the current position, including White's komi.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "advantage.materialNote": {
+    "of": "da0c26084b49",
+    "back": "It counts the pieces still on the board, including kings. Material matters a lot here, but the count includes even pieces that will be forced to capture and does not anticipate the next move.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "advantage.materialFewerNote": {
+    "of": "58e2fb1568af",
+    "back": "A plain count of pieces still on the board, kings included.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "advantage.unreadable": {
+    "of": "d6afb10b252f",
+    "back": "This analysis does not work for this game",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "advantage.unreadableTurning": {
+    "of": "ca80b05cba49",
+    "back": "Every time a stone is placed, one quarter of the board turns. The next move alters any count of the position, so the analysis would be out of date before it appeared.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "advantage.unreadableQueued": {
+    "of": "6295941f5821",
+    "back": "Here each piece covers several intersections, and the queue of available pieces determines which one you can play next. Analyzing lines would require being able to place stones one at a time and freely choose where to put them. Neither is possible here.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "advantage.unreadableConnection": {
+    "of": "d4b66b238c1c",
+    "back": "What matters is whether a chain connects the two sides of the board. Counting the stones is not enough to tell. A single stone can join two groups and decide a game that looked even.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "advantage.unreadableSquare": {
+    "of": "68f6bae0120d",
+    "back": "To win you have to place your own four pieces in a line or a square, and the pieces never stop moving. Both sides have four, so the count is always equal, and no line stays still long enough to be assessed.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-23"
+    }
+  },
+  "advantage.unreadableAsymmetric": {
+    "of": "8cfcd6305ad4",
+    "back": "Each player has a different goal. One tries to form a line and the other tries to prevent it. There is no common measure for telling who is ahead.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "advantage.unreadableShared": {
+    "of": "1632e04134e5",
+    "back": "The two players share the stones. There is no separate Black and White position to compare. Only the shape they both build matters.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  },
+  "advantage.threatsNote": {
+    "of": "566af1814d2c",
+    "back": "The threats on the board are described in words. A percentage would imply that the site evaluates possible future moves, which it does not.",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-15"
+    }
+  }
+}

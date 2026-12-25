@@ -1,0 +1,303 @@
+{
+  "pmaze": {
+    "blockBefore": "前一組",
+    "blockAfter": "後一組",
+    "blockLine": "第 {block} 組，共 {blocks} 組 · 第 {first}–{last} 關",
+    "ofCount": "共 {count}",
+    "keptAccount": "你解開的關卡保存在你的帳號中。",
+    "keptBrowser": "你解開的關卡保存在這個瀏覽器中。加入後，就會保存在帳號中。",
+    "startLevel": "開始第 {level} 關",
+    "levelLocked": "第 {level} 關已鎖定",
+    "firstUnfinished": "第 {level} 關是你還沒完成的第一關。",
+    "playFirst": "玩第 {level} 關，你還沒完成的第一關",
+    "shut": "{size} 的第 {level} 關，要等第 {block} 組（第 {first}–{last} 關）全部解開才會開啟。",
+    "preview": {
+      "open": "{size} 的第 {level} 關，共 {count} 關：還沒解開。",
+      "solved": "{size} 的第 {level} 關，共 {count} 關：已解開，最佳 {time}。",
+      "locked": "{size} 的第 {level} 關，共 {count} 關：已鎖定，要等第 {block} 組全部解開才會開啟。",
+      "tobiishiOpen": "{size} 的第 {level} 關，共 {count} 關：{board}，{goal}。還沒解開。",
+      "tobiishiSolved": "{size} 的第 {level} 關，共 {count} 關：{board}，{goal}。已解開，最佳 {time}。"
+    },
+    "tally": "{what}：{count} 關中已解開 {done} 關。",
+    "tallyBlocks": "{what}：{count} 關中已解開 {done} 關。每 16 關為一組，前一組全部解開後才會開啟下一組。",
+    "smallerBoards": "← 較小的棋盤，從 {size}",
+    "biggerBoards": "較大的棋盤，到 {size} →",
+    "zoomGroup": "縮放",
+    "zoomIn": "放大",
+    "zoomOut": "縮小",
+    "zoomBoard": "縮放棋盤",
+    "wholeBoard": "整個棋盤",
+    "theLine": "路線",
+    "theJumps": "跳躍",
+    "howToPlay": "怎麼玩",
+    "options": {
+      "legendSolid": "立體形狀",
+      "legendSize": "大小",
+      "legendLength": "長度",
+      "kindOfBoard": "棋盤種類",
+      "pieces": "管片"
+    },
+    "count": {
+      "cell": "{quantity, plural, other {{count} 格}}",
+      "peg": "{quantity, plural, other {{count} 顆棋子}}"
+    },
+    "meikyuu": {
+      "shelfTall": "直式，適合直立拿著的手機",
+      "shelfColossal": "超大迷宮約有一萬格，先列方形，再列直式。",
+      "shelfSolid": "骰子形狀：每種的五種大小合在一起",
+      "shelfShapes": "各種形狀：每種的五種大小合在一起",
+      "moreSolids": "更多立體形狀：{to} →",
+      "solidShelfOne": "d3 到 d8",
+      "solidShelfTwo": "d10 到 d16",
+      "solidShelfThree": "d20 到 d30",
+      "solidShelfFour": "球體、長方體、十字、環",
+      "solidShelfFive": "環面、星形、愛心",
+      "colourSample": "用這些顏色畫的小迷宮",
+      "cellsSays": "格數越多，迷宮越大。較大的迷宮可以縮放。",
+      "score": "{says}這個迷宮得 {score} 分。"
+    },
+    "tobiishi": {
+      "boardSays": "這一關使用的棋盤。",
+      "goalSays": "最後一顆棋子必須留在虛線圈標出的終點洞。",
+      "pegsSays": "這一關一開始有幾顆棋子。每跳一次就少一顆，所以要剩下一顆，只需要比這個數字少一次的跳躍。",
+      "peg": "棋子 {x}, {y}",
+      "hole": "空洞 {x}, {y}",
+      "goal": "終點",
+      "legal": "可以跳到這裡",
+      "board": "{name} 棋盤"
+    },
+    "tsunagi": {
+      "withPortals": "{size}×{size} 含傳送門",
+      "attempt": "{quantity, plural, other {· 第 {count} 次嘗試}}",
+      "notJoined": "{quantity, plural, other {{count} 組還沒連起來：它們的彈珠正在閃爍。}}",
+      "allJoined": "{quantity, plural, other {每一組都連起來了；還有 {count} 格是空的。}}",
+      "joinedEmpty": "{quantity, plural, other {每一組都連起來了；還有 {count} 格是空的。}}",
+      "progress": "已連起 {joined} / {pairs} 組 · 佔棋盤的 {percent}%",
+      "strokesLeft": "{quantity, plural, other {{count} 筆中還剩 {left} 筆。}}",
+      "outOfStrokes": "筆畫用完了。按「重來」再試一次。",
+      "noteOff": "爆炸已關閉，這是設定時選擇的：解開仍然算數，但不得分，也不會開啟下一組。",
+      "noteSoft": "爆炸已減弱，這是設定時選擇的：解開仍然算數，但不得分。",
+      "noteSoftCheat": "爆炸已減弱（設定時選擇的），而且用過「作弊」：解開仍然算數，但不得分。",
+      "noteCheat": "用過「作弊」：解開仍然算數，但不得分。",
+      "boomNext": "下一筆會引發爆炸。",
+      "boomIn": "{quantity, plural, other {{count} 筆後爆炸。}}",
+      "blast": "轟！一條線被清掉，旁邊的線被截到剩一半。",
+      "boom": "砰！一條線被截到剩一半。",
+      "howTo": "按住一顆彈珠，拖曳到它的另一半。往回拖曳可以縮短線；點一下彈珠就清除。",
+      "cheatSays": "畫出一條未完成的線。使用過它的解題不得分。",
+      "solvedAlready": "你已經解開這一關。這是你完成的棋盤。",
+      "solvedAlreadyBest": "你已經解開這一關，最佳成績是 {time}。這是你完成的棋盤。",
+      "restartAgain": "「重來」會從空的棋盤重新玩一次。",
+      "restartAttempt": "「重來」會從空的棋盤重新玩一次；這將是第 {count} 次嘗試。",
+      "explosionsLegend": "爆炸，在有爆炸的關卡",
+      "explosionsAria": "爆炸",
+      "cheatingAria": "作弊",
+      "explosions": {
+        "on": "一般",
+        "soft": "較輕",
+        "off": "關閉"
+      },
+      "cheats": {
+        "off": "不作弊",
+        "allowed": "允許作弊"
+      },
+      "costSoft": "在爆炸減弱的情況下解開的關卡仍然算數，但不得分，也不會列入最快排行。",
+      "costOff": "在爆炸關閉的情況下解開的關卡仍然算數，但不得分，也不會列入最快排行；爆炸關閉時，也不會開啟下一組。",
+      "costCheat": "「作弊」會畫出一條未完成的線。使用「作弊」解開的關卡仍然算數，但不得分，也不會列入最快排行。",
+      "costSoftCheat": "「作弊」會畫出一條未完成的線。在爆炸減弱或使用「作弊」的情況下解開的關卡仍然算數，但不得分，也不會列入最快排行。",
+      "costOffCheat": "「作弊」會畫出一條未完成的線。在爆炸關閉或使用「作弊」的情況下解開的關卡仍然算數，但不得分，也不會列入最快排行；爆炸關閉時，也不會開啟下一組。",
+      "marks": {
+        "colours": "顏色",
+        "numbers": "數字"
+      },
+      "fill": {
+        "marbles": "彈珠",
+        "lines": "線"
+      },
+      "set": {
+        "classic": "經典",
+        "portals": "傳送門"
+      },
+      "joinBy": "連接方式",
+      "fillWith": "每條線填上",
+      "levelsAria": "關卡",
+      "moveZoom": "移動並縮放棋盤",
+      "sizePortals": "{size}×{size} 傳送門",
+      "cell": {
+        "marble": "彈珠 {n}",
+        "line": "線 {n}",
+        "blocked": "封住",
+        "bridge": "橋",
+        "empty": "空",
+        "waypoint": "第 {n} 條線的中繼點",
+        "portal": "傳送門 {mark}"
+      }
+    },
+    "pad": {
+      "up": "把視野往上移",
+      "down": "把視野往下移",
+      "left": "把視野往左移",
+      "right": "把視野往右移",
+      "hideArrows": "隱藏箭頭",
+      "showArrows": "顯示箭頭",
+      "arrows": "箭頭",
+      "turn": "旋轉",
+      "turnAria": "把桌面順時針轉四分之一圈，保持每張字牌朝上",
+      "turnTitle": "把桌面順時針轉四分之一圈",
+      "moveZoomTable": "移動並縮放桌面"
+    },
+    "chip": {
+      "marksOf": "{marks} / 5",
+      "new": "新：{things}"
+    },
+    "pick": {
+      "group": "第 {first} 到 {last} 關",
+      "solvedAria": "，已用 {time} 解開",
+      "lockedAria": "，已鎖定",
+      "nextAria": "，下一關",
+      "teaches": "，介紹 {words}",
+      "test": "，本組挑戰",
+      "attempts": "{quantity, plural, other {，第 {count} 次嘗試}}",
+      "bestTitle": "：最佳 {time}",
+      "lockedTitle": "：已鎖定",
+      "tagNew": "新",
+      "tagTest": "測驗"
+    },
+    "suido": {
+      "board": "Suido 棋盤，{width}×{height}",
+      "bare": "{where}：空地",
+      "end": "{where}：端頭管片",
+      "straight": "{where}：直管片",
+      "elbow": "{where}：彎管片",
+      "tee": "{where}：三通管片",
+      "cross": "{where}：十字管片",
+      "pump": "幫浦",
+      "drain": "排水口",
+      "locked": "鎖定",
+      "bigPart": "大塊管片的一部分，跟著它一起轉",
+      "block": "跟著它的區塊一起轉",
+      "open": "朝 {sides} 開口",
+      "north": "北",
+      "east": "東",
+      "south": "南",
+      "west": "西"
+    },
+    "guide": {
+      "ground": {
+        "name": "空地",
+        "text": "空格沒有管片，也不能旋轉。只會出現在不用把所有管片都接通的棋盤上。"
+      },
+      "end": {
+        "name": "端頭",
+        "text": "一個開口：到此為止的水管。它可以朝四個方向中的任何一個。水流到端頭的地方，開口必須和旁邊管片的開口相接，否則水就會流失。"
+      },
+      "straight": {
+        "name": "直管",
+        "text": "兩個管口在相對的兩側。可以橫向或直向接通，點一下即可切換。"
+      },
+      "elbow": {
+        "name": "彎管",
+        "text": "兩個開口在相鄰的兩側，也就是一個轉角。它可以朝四個方向中的任何一個。"
+      },
+      "tee": {
+        "name": "三通",
+        "text": "三個開口，會分岔的水管。它可以朝四個方向中的任何一個，水會在這裡分流。"
+      },
+      "cross": {
+        "name": "十字",
+        "text": "四個開口，四個鄰格都在這裡相接的交叉口。轉過去看起來一樣，所以點一下什麼都不會改變。"
+      },
+      "pump": {
+        "name": "幫浦",
+        "text": "水的來源，畫成管片上深藍色圓盤裡的一滴水。幫浦可以放在除了空地以外的任何管片上，並和它一起轉動。一個棋盤有一台或好幾台幫浦，每台幫浦各自供應自己的水管。"
+      },
+      "drain": {
+        "name": "排水口",
+        "text": "水必須到達的終點，管片上的一個圓碗，水到達時會裝滿。在排水口棋盤上，水必須接通每個排水口，水用不到的管片可以保持乾燥，朝哪個方向都可以。"
+      },
+      "pumpAndDrain": {
+        "name": "幫浦接排水口",
+        "text": "幫浦和排水口的開口相接：水從一個流到另一個，並把兩者都裝滿。這就是整個遊戲：轉動管片，直到每個排水口都接通而且沒有漏水。"
+      },
+      "locked": {
+        "name": "鎖定的管片",
+        "text": "不能轉動的管片，用一個小掛鎖標示。它維持棋盤給它的樣子，所以是可以當作基準的固定點。"
+      },
+      "wall": {
+        "name": "牆",
+        "text": "橫在兩格之間邊界上的一道粗線，水不能穿過它：隔著牆面對面的兩個管片不會相通。"
+      },
+      "wrap": {
+        "name": "邊緣相連",
+        "text": "紅色虛線框表示棋盤的相對邊緣彼此相連。水管從一側伸出去，可以和對面邊緣的水管接通。"
+      },
+      "bigSnake": {
+        "name": "大塊管片：一條水管，一個開口",
+        "text": "四格合成一塊的正方形管片，裡面只有一條彎彎曲曲、最後停住的水管：只有一個開口。它整塊一起轉動，每次轉四分之一圈。"
+      },
+      "bigHairpin": {
+        "name": "大塊管片：髮夾彎",
+        "text": "一條水管進去之後直接折回來，所以它的兩個開口並排在正方形的同一條邊上。"
+      },
+      "bigTwoStraights": {
+        "name": "大塊管片：兩條並排的水管",
+        "text": "兩條水管並行經過彼此，不論靠得多近都不會相通：一條裡的水永遠不會流到另一條。四個開口，在相對的兩側各有兩個。它有兩種朝向。"
+      },
+      "bigTwoElbows": {
+        "name": "大塊管片：一個轉角包在另一個裡面",
+        "text": "兩條水管，各是一個轉角，一個彎在另一個裡面。它們永遠不會相通。四個開口，在相鄰的兩側。"
+      },
+      "bigThroughAndBranch": {
+        "name": "大塊管片：一條穿過，一條分岔",
+        "text": "一條水管直直穿過正方形，另一條則往側面分岔。六個開口，三個側邊各兩個。"
+      },
+      "bigHairpinOverStraight": {
+        "name": "大塊管片：髮夾彎加一條直管",
+        "text": "一條 U 形水管，兩個開口都在同一條邊上，另有一條直管橫過正方形的對側。它們永遠不會相通。"
+      },
+      "bigBranchAndStraight": {
+        "name": "大塊管片：一條分岔的水管和一條直管",
+        "text": "一條進來後分岔的水管，其中一個分支在正方形裡面停住，旁邊是一條直直穿過的水管。"
+      },
+      "bigTwoStubbedPipes": {
+        "name": "大塊管片：兩條裡面有短支的水管",
+        "text": "兩條水管，各有兩個開口。每條都是一個三通，其中一個分支在正方形裡面停住。"
+      },
+      "bigThreePipes": {
+        "name": "大塊管片：三條水管，各一個開口",
+        "text": "四格正方形裡有三條獨立的水管：兩條短支，和一條較長、進去後在裡面停住的。它們之間都不相通。"
+      },
+      "bigThreePipesTwoOpenings": {
+        "name": "大塊管片：三條水管，各兩個開口",
+        "text": "三條獨立的水管，各有兩個開口：兩個單純的轉角，和一條有分支、分支在正方形裡面停住的水管。"
+      },
+      "bigCrossingAndStub": {
+        "name": "大塊管片：裡面有交叉口，旁邊有一條短支",
+        "text": "一條有六個開口的水管，在正方形裡面由一個十字和幾個三通相接，旁邊還有它自己的一條短支。"
+      },
+      "bigGrid": {
+        "name": "大塊管片：交叉口組成的格子",
+        "text": "一條有八個開口的水管，是一個正方形所能有的最多開口：每一格都是三通或十字，所以水在裡面往每個方向都能流。"
+      },
+      "bigTwoTeePipes": {
+        "name": "大塊管片：兩條各由三通組成的水管",
+        "text": "兩條水管，各有四個開口，每一格都是三通：共八個開口，水絕不會從一條流到另一條。"
+      },
+      "blockTurn": {
+        "name": "一起轉動的區塊",
+        "text": "四個普通管片：一個轉角、一個端頭、一個直管和一個三通，不能單獨轉動。點一下就把整個正方形轉四分之一圈，每個管片轉到下一個位置，就像一塊裡面沒有相連的大管片。"
+      },
+      "title": "管片",
+      "lead": "Suido 裡的每一種管片，畫得和棋盤上完全一樣。點一下就把普通管片轉四分之一圈；大塊管片和區塊則整個正方形一起轉。",
+      "groupTurn": "你要轉動的管片",
+      "groupWater": "水的起點和終點",
+      "groupTwist": "棋盤機關",
+      "groupBlock": "一起轉動的正方形",
+      "bigTitle": "大塊管片",
+      "bigLead": "一塊大管片佔四格，轉動時算一塊。裡面有一條、兩條或三條獨立的水管：一條裡的水永遠不會流到另一條，不論它們靠得多近。這些只是大塊管片可能有的 699 種形狀中的幾種。",
+      "familiesTitle": "每一種大塊管片",
+      "familiesLead": "一個類型，是指水管開口數相同的大塊管片：2+2 是兩條各有兩個開口的水管，1+1+1 是三條各有一個開口的水管。共有 32 種類型，每張圖都是該類型的一種形狀，並標出它有幾種形狀。",
+      "family": "{family} · {count}"
+    }
+  }
+}

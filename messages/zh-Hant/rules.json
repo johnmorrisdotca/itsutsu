@@ -1,0 +1,24 @@
+{
+  "rules": {
+    "object": "目標",
+    "board": "棋盤",
+    "play": {
+      "title": "玩法",
+      "button": "開始玩 →"
+    },
+    "house": "房規",
+    "learn": "學習",
+    "inspired": {
+      "tetromino": "7 種四格骨牌形狀",
+      "starBattle": "Star Battle（單星）",
+      "anagramGrid": "字母重組方格競賽類遊戲",
+      "swapGrid": "交換字母的文字方格"
+    },
+    "inspiredBy": "靈感來自 {name}。名稱屬於其所有人；這是我們自己版本的規則。",
+    "alsoKnownAs": "又稱 {names}。",
+    "from": "來自 {country}",
+    "imageAlt": "一場進行中的 {game} 對局",
+    "everyGamePlayed": "這裡進行過的每一局 {game}",
+    "wikipedia": "在維基百科閱讀 {game} ↗"
+  }
+}

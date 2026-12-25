@@ -1,0 +1,75 @@
+{
+  "pcard": {
+    "replay": {
+      "dealt": "El reparto, tal como se repartió.",
+      "stepped": "Recórralo con el control deslizante, desde el reparto hasta que la última carta llega a su base.",
+      "givenUp": "Abandonada aquí: retroceda paso a paso por cómo se llegó a este punto."
+    },
+    "score": {
+      "vegas": "Vegas {score}",
+      "score": "Puntuación {score}"
+    },
+    "dealsAria": "Repartos",
+    "scoreAria": "Puntuación",
+    "mj": {
+      "freeAria": "Fichas libres",
+      "findAria": "Buscar",
+      "playersAria": "Jugadores",
+      "bonusAria": "Flores y estaciones",
+      "playerOne": "Solitario",
+      "playerTwo": "Dos",
+      "playerThree": "Tres",
+      "playerFour": "Cuatro",
+      "alone": "En solitario, contra el reloj: despeje toda la disposición.",
+      "party": "{quantity, plural, =1 {{who} se turnan en una misma disposición, una pareja por turno, pasándose un dispositivo; los dragones y los vientos puntúan más, y cualquier lugar puede ser un bot.} other {{who} se turnan en una misma disposición, una pareja por turno, pasándose un dispositivo; los dragones y los vientos puntúan más, y cualquier lugar puede ser un bot.}}",
+      "shuffle": "Mezclar",
+      "shuffleTitle": "Mezclar es para cuando no queda ninguna pareja libre",
+      "status": "{quantity, plural, =1 {{tiles} fichas restantes, {count} pareja libre} other {{tiles} fichas restantes, {count} parejas libres}}",
+      "turn": "{name} debe tomar una pareja.",
+      "turnComputer": "{name} debe tomar una pareja…",
+      "took": "{name} tomó {pair} +{points}",
+      "again": ", y vuelve a jugar",
+      "wins": "{name} gana.",
+      "share": "{names} comparten la victoria.",
+      "endAsk": "¿Terminarla para todos? No se guarda.",
+      "seatTitle": "Lugar {wind}",
+      "computerPlays": "Un bot juega en el lugar de {wind}",
+      "seatNameAria": "Nombre del lugar {wind}",
+      "replacing": "Empezar olvida la partida de mesa que este navegador tiene guardada.",
+      "nobody": "Al menos un lugar debe ser de una persona.",
+      "start": "Empezar",
+      "pointsAria": "Puntos",
+      "continueGame": "Continuar la partida de mesa",
+      "blocked": "bloqueada",
+      "layoutAria": "{quantity, plural, =1 {Disposición de Mahjong, {count} ficha restante} other {Disposición de Mahjong, {count} fichas restantes}}"
+    },
+    "pile": {
+      "stock": "El mazo",
+      "stockCount": "{quantity, plural, =1 {El mazo: {count} carta. Voltear {turn}} other {El mazo: {count} cartas. Voltear {turn}}}",
+      "waste": "El descarte",
+      "foundation": "La base de {suit}",
+      "column": "Columna {n}",
+      "freeCell": "Celda libre {n}",
+      "faceDown": "una carta boca abajo",
+      "empty": "{pile}: sin cartas",
+      "stockDeals": "{quantity, plural, =1 {El mazo: {count} reparto restante. Reparta una carta a cada columna} other {El mazo: {count} repartos restantes. Reparta una carta a cada columna}}",
+      "runNot": "Serie {n}: aún sin formar",
+      "runMade": "Serie {n}: de {suit}, completada"
+    },
+    "card": {
+      "name": "{rank} de {suit}"
+    },
+    "suit": {
+      "spades": "picas",
+      "hearts": "corazones",
+      "diamonds": "diamantes",
+      "clubs": "tréboles"
+    },
+    "rank": {
+      "ace": "as",
+      "jack": "jota",
+      "queen": "reina",
+      "king": "rey"
+    }
+  }
+}

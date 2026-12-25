@@ -1,0 +1,12 @@
+{
+  "filter": {
+    "narrowedTo": "Filtered by",
+    "player": "Player",
+    "result": "Result",
+    "board": "Board",
+    "rules": "Rules",
+    "sort": "Sort",
+    "any": "Any",
+    "searchNames": "Search names"
+  }
+}
