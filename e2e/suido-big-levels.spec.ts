@@ -217,10 +217,10 @@ test.describe("Suido's big-pieces levels", () => {
     });
 
     test("and reads in Japanese on a Japanese page, with no English name left in it", async ({ browser, baseURL }) => {
-      const context = await browser.newContext({ baseURL, locale: "ja-JP", storageState: { cookies: [], origins: [] } });
+      const context = await browser.newContext({ baseURL, storageState: { cookies: [], origins: [] } });
       const page = await context.newPage();
       try {
-        await page.goto(`${AT}/rules`);
+        await page.goto(`/ja${AT}/rules`);
         await ready(page, "suido-guide");
         const guide = page.getByTestId("suido-guide");
         await expect(guide.locator('[data-piece="pump"] strong')).toHaveText("ポンプ");
