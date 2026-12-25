@@ -64,14 +64,14 @@ import { PHRASES_CHK } from "./phrases.chk.constants";
 
 /** Picker order, document language and regional formatting conventions. */
 export const LOCALES: Record<Locale, LocaleSpec> = {
-  en: { tag: "en", formatTag: "en", endonym: "English", english: "English", script: "latin", kanjiReadsAsOwn: false },
-  ja: { tag: "ja", formatTag: "ja", endonym: "日本語", english: "Japanese", script: "han", kanjiReadsAsOwn: true },
-  "zh-Hans": { tag: "zh-Hans", formatTag: "zh-CN", endonym: "简体中文", english: "Chinese (Simplified)", script: "han", kanjiReadsAsOwn: false },
-  "zh-Hant": { tag: "zh-Hant", formatTag: "zh-TW", endonym: "繁體中文", english: "Chinese (Traditional)", script: "han", kanjiReadsAsOwn: false },
-  de: { tag: "de", formatTag: "de-DE", endonym: "Deutsch", english: "German", script: "latin", kanjiReadsAsOwn: false },
-  fr: { tag: "fr", formatTag: "fr-CA", endonym: "Français", english: "French", script: "latin", kanjiReadsAsOwn: false },
-  es: { tag: "es", formatTag: "es-ES", endonym: "Español", english: "Spanish", script: "latin", kanjiReadsAsOwn: false },
-  ko: { tag: "ko", formatTag: "ko-KR", endonym: "한국어", english: "Korean", script: "hangul", kanjiReadsAsOwn: false },
+  en: { tag: "en", formatTag: "en", endonym: "English", english: "English", script: "latin", kanjiReadsAsOwn: false, offer: "Read this page in English" },
+  ja: { tag: "ja", formatTag: "ja", endonym: "日本語", english: "Japanese", script: "han", kanjiReadsAsOwn: true, offer: "このページを日本語で読む" },
+  "zh-Hans": { tag: "zh-Hans", formatTag: "zh-CN", endonym: "简体中文", english: "Chinese (Simplified)", script: "han", kanjiReadsAsOwn: false, offer: "用简体中文阅读本页" },
+  "zh-Hant": { tag: "zh-Hant", formatTag: "zh-TW", endonym: "繁體中文", english: "Chinese (Traditional)", script: "han", kanjiReadsAsOwn: false, offer: "用繁體中文閱讀本頁" },
+  de: { tag: "de", formatTag: "de-DE", endonym: "Deutsch", english: "German", script: "latin", kanjiReadsAsOwn: false, offer: "Diese Seite auf Deutsch lesen" },
+  fr: { tag: "fr", formatTag: "fr-CA", endonym: "Français", english: "French", script: "latin", kanjiReadsAsOwn: false, offer: "Lire cette page en français" },
+  es: { tag: "es", formatTag: "es-ES", endonym: "Español", english: "Spanish", script: "latin", kanjiReadsAsOwn: false, offer: "Leer esta página en español" },
+  ko: { tag: "ko", formatTag: "ko-KR", endonym: "한국어", english: "Korean", script: "hangul", kanjiReadsAsOwn: false, offer: "이 페이지를 한국어로 읽기" },
 };
 
 export const LOCALE_LIST = Object.keys(LOCALES) as readonly Locale[];

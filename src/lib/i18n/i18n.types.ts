@@ -38,6 +38,12 @@ export type LocaleSpec = {
    * quietly becoming "both are the same language".
    */
   kanjiReadsAsOwn: boolean;
+  /**
+   * The one line that offers a reader this language on an open page, said in
+   * it. Here and not in the phrase table: the line is shown to somebody
+   * reading another language, whose browser holds none of this one's words.
+   */
+  offer: string;
 };
 
 /**

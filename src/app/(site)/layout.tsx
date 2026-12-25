@@ -3,6 +3,8 @@ import { Geist, Geist_Mono, Zen_Old_Mincho } from "next/font/google";
 import "../globals.css";
 
 import { JaLocale } from "@/components/i18n/JaLocale";
+import { AddressLanguage } from "@/components/layout/AddressLanguage";
+import { LanguageOffer } from "@/components/layout/LanguageOffer";
 import { APP_COLOURS } from "@/lib/app/app.constants";
 import { appleStartupImages } from "@/lib/app/appleLaunch";
 import { BARE_HEAD_SCRIPT } from "@/components/layout/bare";
@@ -23,7 +25,9 @@ import "@/lib/history/headerCounts";
 import "@/components/layout/SiteHeader";
 import { TestModeBanner } from "@/components/layout/TestModeBanner";
 import { OfflineKeeper } from "@/components/offline/OfflineKeeper";
-import { currentLocale, currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentMemberId } from "@/lib/auth/currentSession";
+import { currentLocale, currentSpeaker, readersLocale } from "@/lib/i18n/currentLocale";
+import { languageOnAccount } from "@/lib/i18n/memberLanguage";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import { pageWords } from "@/lib/i18n/pageWords";
 import { LOCALES } from "@/lib/i18n/i18n.constants";
@@ -105,6 +109,9 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
    * offered a translation into the language it is already in.
    */
   const locale = await currentLocale();
+  /* The reader's own language, and whether an account chose one. A kept copy has no reader: English, and nothing chosen. */
+  const own = await readersLocale();
+  const chosen = (await languageOnAccount(await currentMemberId())) !== null;
   return (
     <html
       lang={LOCALES[locale].tag}
@@ -138,7 +145,9 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         {/* The offline keeper, started on every page, and the line that says so when there is no connection. */}
         <OfflineKeeper />
         <JaLocale locale={locale} text={locale === "en" ? undefined : pageWords(locale)}>
+          <AddressLanguage own={own} />
           {children}
+          <LanguageOffer chosen={chosen} />
         </JaLocale>
       </body>
     </html>
