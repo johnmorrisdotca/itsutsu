@@ -6,7 +6,7 @@
 The site speaks English and Japanese. This sheet is **only the Japanese a**
 **machine wrote**, which is the only part that needs a reader.
 
-Phrases: 6195. Drafted and unread: 0. Read by the reviewer agent: 6195.
+Phrases: 6196. Drafted and unread: 0. Read by the reviewer agent: 6196.
 Read by a person who reads Japanese: 0. Waiting for a decision or a native read: 125
 (these come first). **Review** says who has read a line and on what day. The terms
 the reviewer settled are in `docs/plans/en-ja-everywhere/TERMS.md`.
@@ -153,7 +153,7 @@ consent, brands, legal): the agent's pass is not enough for it.
 | — — — | Where the account has an address, the operator writes to it to say why. To ask about it, write to {contact}. | **アカウントにメールアドレスがある場合、運営者はそのアドレスに理由を書いて送ります。問い合わせは{contact}までお願いします。** | If the account has an email address, the operator writes the reason and sends it to that address. For enquiries, please contact {contact}. | Agent 2026-11-02, native read wanted | Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it. |  |
 | — — — | What we ask of everybody here, and what the site does in return. | **ここをご利用のすべての方にお願いすることと、サイトがその代わりに行うことです。** | What we ask of everyone who uses this place, and what the site does in return. | Agent 2026-11-02, native read wanted | Legal text (the terms of play). The Japanese expert read it clause for clause against the English on 2026-11-02 and corrected what drifted; no person who reads Japanese has read it, so a native read is still wanted before anybody relies on it. |  |
 
-## 2. Written by a machine — please check these (5794)
+## 2. Written by a machine — please check these (5795)
 
 | Where a reader meets it | English on the site | Japanese | What it says back | Review | Correction |
 | --- | --- | --- | --- | --- | --- |
@@ -5796,6 +5796,7 @@ consent, brands, legal): the agent's pass is not enough for it.
 | — — — | Before the game | **対局の前** | Before the game | Agent 2026-10-06 |  |
 | — — — | Copy it all | **すべてコピー** | Copy everything | Agent 2026-10-06 |  |
 | — — — | Copy as text | **テキストでコピー** | Copy as text | Agent 2026-10-06 |  |
+| — — — | Did you mean {name}? | **もしかして：{name}** | Did you mean {name}? | Agent 2026-12-25 |  |
 | — — — | No games match these filters yet. | **この条件に合う対局は、まだありません。** | No game matches these filters yet. | Agent 2026-10-06 |  |
 | — — — | End | **最後へ** | To the end | Agent 2026-10-06 |  |
 | — — — | ended {when} | **{when}に終局** | ended at {when} | Agent 2026-10-06 |  |

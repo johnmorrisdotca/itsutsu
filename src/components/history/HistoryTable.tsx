@@ -3,6 +3,7 @@
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
 import Link from "@/components/ui/Link";
+import type { ReactNode } from "react";
 
 import { GameName } from "@/components/games/GameName";
 import { GameThumb } from "@/components/games/GameThumb";
@@ -22,12 +23,13 @@ import { seatName } from "@/lib/gomoku/seatWords";
 import type { RuleVariant } from "@/lib/gomoku/gomoku.types";
 import { boardWords } from "@/lib/gomoku/boardWords";
 /** One row per game. The whole row is the link into the replay. */
-export function HistoryTable({ items }: { items: GameSummary[] }) {
+export function HistoryTable({ items, emptyNote }: { items: GameSummary[]; emptyNote?: ReactNode }) {
   const say = useSpeaker();
   if (items.length === 0) {
     return (
       <p className="rounded-2xl border border-dashed border-rule px-4 py-10 text-center text-sm text-muted">
         {say.say("replay.empty")}
+        {emptyNote}
       </p>
     );
   }

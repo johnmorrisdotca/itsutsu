@@ -7,6 +7,7 @@ import { countText } from "@/lib/rating/figures";
 import type { GameSummary, Pagination } from "@/lib/history/gameHistory.types";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 import { useLiveScroll } from "@/lib/ui/useLiveScroll";
+import type { ReactNode } from "react";
 
 /**
  * THE RECORD, WITH THE PAGES AFTER THE FIRST ONE ARRIVING AS THE READER GETS
@@ -46,6 +47,7 @@ export function LiveRecord({
   endpoint,
   at,
   params,
+  emptyNote,
 }: {
   /** The server's own page, already rendered against the same filters. */
   first: GameSummary[];
@@ -57,6 +59,8 @@ export function LiveRecord({
   /** Where the pager's links point, when the pager is what is on screen. */
   at: string;
   params: Record<string, string>;
+  /** Shown inside the empty box, under its own line. */
+  emptyNote?: ReactNode;
 }) {
   const hydrated = useHydrated();
   const say = useSpeaker();
@@ -75,7 +79,7 @@ export function LiveRecord({
 
   return (
     <div className="flex flex-col gap-4" data-testid="live-record" {...readyMark(hydrated)}>
-      <HistoryTable items={[...first, ...more]} />
+      <HistoryTable items={[...first, ...more]} emptyNote={emptyNote} />
 
       {scrolling ? (
         <>

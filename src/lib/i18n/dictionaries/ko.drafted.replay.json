@@ -58,6 +58,7 @@
     "replay.leadAll": { "text": "끝난 대국을 최신순으로 보여 줘요. 대국을 열면 한 수씩 다시 볼 수 있어요.", "back": "Shows finished games newest first. Open a game to replay it one move at a time.", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.leadGame": { "text": "끝난 {game} 대국을 최신순으로 보여 줘요. 대국을 열면 한 수씩 다시 볼 수 있어요.", "back": "Shows finished {game} games newest first. Open a game to replay it one move at a time.", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.memberUnknown": { "text": "그 회원을 찾을 수 없어서 필터 없는 기록을 보여 줘요.", "back": "That member could not be found, so this is the unfiltered record.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "replay.didYouMean": { "text": "혹시 이 이름을 찾고 있나요? {name}", "back": "Did you mean {name}?", "review": { "by": "agent", "on": "2026-12-25" } },
     "replay.filtersInvalid": { "text": "필터가 올바르지 않아서 필터 없는 기록을 보여 줘요.", "back": "Those filters were not valid, so this is the unfiltered record.", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.textHeadingAll": { "text": "{site} — 끝난 모든 대국", "back": "{site} — every finished game", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.textHeadingGame": { "text": "{site} — {game} 게임의 끝난 모든 대국", "back": "{site} — every finished game of {game}", "review": { "by": "agent", "on": "2026-12-15" } },

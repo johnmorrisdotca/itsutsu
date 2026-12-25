@@ -15,6 +15,9 @@ import { RULE_VARIANT_DISPLAY } from "@/lib/gomoku/variants.constants";
 import { fetchGameHistoryPage, fetchWholeRecord } from "@/lib/history/gameHistory";
 import { resolveMember } from "@/lib/history/recordMember";
 import { recordAsText } from "@/lib/history/recordText";
+import { suggestName } from "@/lib/history/nameSuggestion";
+import Link from "@/components/ui/Link";
+import { weave } from "@/lib/i18n/weave";
 import { toGameHistoryQuery } from "@/lib/history/gameHistoryQuery";
 import { type ImpliedPlayer, recordAddress } from "@/lib/history/recordAddress";
 import { RIVALRY_MOMENTS } from "@/lib/record/rivalry.constants";
@@ -120,6 +123,7 @@ export async function RecordPage({
   ]);
 
   const copy = variant === undefined ? null : RULE_VARIANT_DISPLAY[variant];
+  const meant = asked.search !== null && page.items.length === 0 ? await suggestName(asked.search) : null;
 
   /*
    * WHERE THE PAGES AFTER THE FIRST ONE COME FROM.
@@ -269,6 +273,19 @@ export async function RecordPage({
         endpoint={endpoint}
         at={base}
         params={flat}
+        emptyNote={
+          meant === null ? null : (
+            <span className="mt-2 block" data-testid="history-did-you-mean">
+              {weave(say.say("replay.didYouMean"), {
+                name: (
+                  <Link href={`${base}?search=${encodeURIComponent(meant)}`} className="underline underline-offset-4">
+                    {meant}
+                  </Link>
+                ),
+              })}
+            </span>
+          )
+        }
       />
       {/*
         Every game these filters select, not just the page being looked at:

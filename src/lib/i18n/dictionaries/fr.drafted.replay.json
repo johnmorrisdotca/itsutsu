@@ -58,6 +58,7 @@
     "replay.leadAll": { "text": "Toutes les parties terminées, de la plus récente à la plus ancienne. Ouvrez-en une pour la revoir coup par coup.", "back": "All finished games, from newest to oldest. Open one to review it move by move.", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.leadGame": { "text": "Toutes les parties terminées de {game}, de la plus récente à la plus ancienne. Ouvrez-en une pour la revoir coup par coup.", "back": "All finished games of {game}, from newest to oldest. Open one to review it move by move.", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.memberUnknown": { "text": "Ce membre est introuvable; voici donc le dossier non filtré.", "back": "That member could not be found, so this is the unfiltered record.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "replay.didYouMean": { "text": "Vouliez-vous dire {name}?", "back": "Did you mean {name}?", "review": { "by": "agent", "on": "2026-12-25" } },
     "replay.filtersInvalid": { "text": "Ces filtres n’étaient pas valides; voici donc le dossier non filtré.", "back": "Those filters were not valid, so this is the unfiltered record.", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.textHeadingAll": { "text": "{site} — chaque partie terminée", "back": "{site} — every finished game", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.textHeadingGame": { "text": "{site} — chaque partie terminée du jeu {game}", "back": "{site} — every finished game of {game}", "review": { "by": "agent", "on": "2026-12-15" } },

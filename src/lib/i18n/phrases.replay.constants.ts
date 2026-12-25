@@ -70,6 +70,7 @@ export const PHRASES_REPLAY = {
   "replay.leadAll": "Every finished game, newest first. Open one to replay it stone by stone.",
   "replay.leadGame": "Every finished game of {game}, newest first. Open one to replay it stone by stone.",
   "replay.memberUnknown": "That member could not be found, so this is the unfiltered record.",
+  "replay.didYouMean": "Did you mean {name}?",
   "replay.filtersInvalid": "Those filters were not valid, so this is the unfiltered record.",
   "replay.textHeadingAll": "{site} — every finished game",
   "replay.textHeadingGame": "{site} — every finished game of {game}",
