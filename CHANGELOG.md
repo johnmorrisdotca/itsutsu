@@ -10,6 +10,9 @@ The site calls itself **Beta** whatever the number says: real accounts and persi
 
 **0.221.0 through 0.225.0 all carry the same date, and that is not an error.** They went out together, in one deploy, as a single 0.221.0 with five lines under it — the release this rule was written from. They were split into a release each afterwards, dated the day they actually shipped, which is the one thing about them that was never in doubt. The rows those five closed on the board are stamped 0.221.0, the number they were shipped at; nothing rewrites a closed row, and a stamp that says where the work landed is still true.
 
+## 0.563.0 — 2026-12-25 11:03 UTC
+- Every page you can read without an invite has its own address in Japanese, so a shared link opens in the language you were reading, and a line at the foot of the page offers yours
+
 ## 0.562.15 — 2026-12-23 16:21 UTC
 - A finger on the middle of a Cube sticker that is still turning no longer turns two layers at once
 
