@@ -221,6 +221,15 @@ test.describe("a member's language, on every device they sign in on", () => {
     await expect(there.page.locator("html")).toHaveAttribute("lang", "ja");
     expect(there.page.url(), "the second device asked for a language").toMatch(/\/history$/);
 
+    // Their front page is in it, any other plain address offers it, and English chosen at the front door stays English.
+    await there.page.goto("/about");
+    await expect(there.page.getByTestId("language-offer").locator("a")).toHaveAttribute("href", "/ja/about");
+    await there.page.goto("/");
+    await expect(there.page).toHaveURL(/\/ja$/);
+    await choose(there.page, "en");
+    await expect(there.page).toHaveURL((url) => url.pathname === "/");
+    await expect(there.page.locator("html")).toHaveAttribute("lang", "en");
+
     await here.context.close();
     await there.context.close();
   });

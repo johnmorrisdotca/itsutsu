@@ -1,3 +1,4 @@
+import robots from "@/app/robots";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 
@@ -182,8 +183,7 @@ describe("the privacy page", () => {
     const proxy = read("src/proxy.ts");
     const openExactly = proxy.match(/const OPEN_EXACTLY = \[([\s\S]*?)\n\];/)?.[1] ?? "";
     expect(openExactly).toContain('"/privacy"');
-    const robots = read("src/app/robots.ts");
-    expect(robots.match(/allow: \[([^\]]*)\]/)?.[1] ?? "").toContain('"/privacy"');
+    expect(robots().rules).toMatchObject({ allow: expect.arrayContaining(["/privacy"]) });
     expect(read("src/components/layout/SiteFooter.tsx")).toContain('href: "/privacy", phrase: "nav.privacy"');
     expect(PHRASES["nav.privacy"]).toBe("Privacy");
     expect(read("src/components/auth/JoinDoor.tsx")).toContain('href="/privacy"');

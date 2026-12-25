@@ -6,6 +6,7 @@ import { useLocale } from "@/components/i18n/LocaleProvider";
 import { TAP_HEIGHT } from "@/components/ui/ui.constants";
 import { chooseLanguage } from "@/lib/i18n/chooseLanguage";
 import { LOCALES } from "@/lib/i18n/i18n.constants";
+import type { Locale } from "@/lib/i18n/i18n.types";
 import { offeredAddress } from "@/lib/i18n/languageOffer";
 import { useSitePathname } from "@/lib/stranger/useSitePathname";
 
@@ -15,15 +16,15 @@ import { useSitePathname } from "@/lib/stranger/useSitePathname";
  * request, and held to the foot of the window over the end of the page, so
  * that nothing moves when it arrives.
  */
-export function LanguageOffer({ chosen }: { chosen: boolean }) {
+export function LanguageOffer({ account }: { account: Locale | null }) {
   const reading = useLocale();
   const pathname = useSitePathname();
   const [offer, setOffer] = useState<ReturnType<typeof offeredAddress>>(null);
 
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- the browser's languages are known only here
-    setOffer(offeredAddress(reading, navigator.languages, { pathname, search: window.location.search }, document.cookie, chosen));
-  }, [reading, pathname, chosen]);
+    setOffer(offeredAddress(reading, navigator.languages, { pathname, search: window.location.search }, document.cookie, account));
+  }, [reading, pathname, account]);
 
   if (offer === null) return null;
   const { locale, href } = offer;

@@ -109,9 +109,9 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
    * offered a translation into the language it is already in.
    */
   const locale = await currentLocale();
-  /* The reader's own language, and whether an account chose one. A kept copy has no reader: English, and nothing chosen. */
+  /* The reader's own language, and the one on their account. A kept copy has no reader: English, and no account. */
   const own = await readersLocale();
-  const chosen = (await languageOnAccount(await currentMemberId())) !== null;
+  const account = await languageOnAccount(await currentMemberId());
   return (
     <html
       lang={LOCALES[locale].tag}
@@ -147,7 +147,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         <JaLocale locale={locale} text={locale === "en" ? undefined : pageWords(locale)}>
           <AddressLanguage own={own} />
           {children}
-          <LanguageOffer chosen={chosen} />
+          <LanguageOffer account={account === null ? null : own} />
         </JaLocale>
       </body>
     </html>

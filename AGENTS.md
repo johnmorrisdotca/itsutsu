@@ -1208,7 +1208,8 @@ that reads its query are answered live.
   for the rest.
 - **An open page has one address a language,** and the address alone decides
   it: English plain, the rest under `/<code>` (`src/lib/i18n/addresses.ts`), no
-  cookie or browser header. The gate decides on the plain address. Their kept
+  cookie or browser header. Only a member's `/` goes to the account's language
+  (`app/(site)/page.tsx`). The gate decides on the plain address. Their kept
   copies are `app/in/[lang]`, a second root layout (`next/root-params`).
 - **A language comes from `OFFERED_LOCALES`,** so one added there gets its
   addresses, kept copies and links at once; a waiting one has none. Link with

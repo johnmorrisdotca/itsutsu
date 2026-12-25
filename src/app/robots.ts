@@ -1,5 +1,7 @@
 import type { MetadataRoute } from "next";
 
+import { PREFIXED_LOCALES } from "@/lib/i18n/addresses";
+
 /**
  * What a crawler may read.
  *
@@ -23,14 +25,19 @@ import type { MetadataRoute } from "next";
  * advertised. `proxy.test.ts` checked only that this file refuses by default,
  * which is why nothing said so; it now checks that everything allowed here is
  * a path the gate would really let through.
+ *
+ * Every offered language's pages are open to crawlers alike: a stranger's are
+ * kept copies, about 575 a language, so reading them costs little.
  */
+const PAGES = ["/$", "/about", "/games", "/learn", "/thanks", "/privacy", "/terms"];
+
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: {
       userAgent: "*",
       // `/games` covers the catalogue and every game beneath it: the game, its
       // rules, its family and its background are all open reading.
-      allow: ["/$", "/about", "/games", "/learn", "/thanks", "/privacy", "/terms", "/art/", "/brand/"],
+      allow: [...PAGES, ...PREFIXED_LOCALES.flatMap((locale) => PAGES.map((page) => (page === "/$" ? `/${locale}$` : `/${locale}${page}`))), "/art/", "/brand/"],
       disallow: "/",
     },
   };

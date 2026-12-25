@@ -1,3 +1,5 @@
+import { redirect } from "next/navigation";
+
 import Link from "@/components/ui/Link";
 
 import { BrandStones } from "@/components/layout/BrandMarks";
@@ -11,7 +13,11 @@ import { HomeStart } from "@/components/home/HomeStart";
 import { ASK_FOR_INVITE_PATH } from "@/components/auth/askForInvite.constants";
 import { currentReader } from "@/lib/auth/currentReader";
 import { FEED_PATH } from "@/lib/feed/feed.constants";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentMemberId } from "@/lib/auth/currentSession";
+import { addressFor } from "@/lib/i18n/addresses";
+import { currentLocale, currentSpeaker, readersLocale } from "@/lib/i18n/currentLocale";
+import { DEFAULT_LOCALE } from "@/lib/i18n/i18n.constants";
+import { languageOnAccount } from "@/lib/i18n/memberLanguage";
 import type { Speaker } from "@/lib/i18n/i18n";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { SITE_NAME } from "@/lib/i18n/siteName";
@@ -46,6 +52,10 @@ function pitchBody(body: (typeof PITCH)[number]["body"], say: Speaker): string {
 }
 
 export default async function Home() {
+  // A member's front page is in the account's language. A stranger is only ever offered another.
+  const [locale, own, account] = await Promise.all([currentLocale(), readersLocale(), currentMemberId().then(languageOnAccount)]);
+  if (account !== null && locale === DEFAULT_LOCALE && own !== DEFAULT_LOCALE) redirect(addressFor(own, "/"));
+
   // The header has already asked; the member row behind it is cached for the
   // request, so asking again here reads no more than the cookie.
   const [reader, numbers, say] = await Promise.all([currentReader(), siteNumbers(), currentSpeaker()]);

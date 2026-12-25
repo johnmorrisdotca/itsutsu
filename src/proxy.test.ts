@@ -6,9 +6,10 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { EMBED_TOKEN_PARAM, signEmbedToken } from "@/lib/auth/embedToken";
 import { SESSION_COOKIE, signSession } from "@/lib/auth/session";
 import { signStopToken } from "@/lib/mail/mailStop";
-import { PREFIXED_LOCALES } from "@/lib/i18n/addresses";
+import { languageAddress, PREFIXED_LOCALES } from "@/lib/i18n/addresses";
 import { LOCALE_LIST } from "@/lib/i18n/i18n.constants";
 
+import robots from "./app/robots";
 import { MATCHER_EXEMPT, config, proxy, wouldBeOpen } from "./proxy";
 
 /**
@@ -233,9 +234,8 @@ describe("the paths that stay open", () => {
 
   it("keeps the robots file open, since it is the file that says what is", () => {
     expect(wouldBeOpen("/robots.txt")).toBe(true);
-    const robots = readFileSync("src/app/robots.ts", "utf8");
     // Whatever it allows, it must refuse the rest rather than allow by default.
-    expect(robots).toContain('disallow: "/"');
+    expect(robots().rules).toMatchObject({ disallow: "/" });
   });
 
   /**
@@ -250,14 +250,12 @@ describe("the paths that stay open", () => {
    * away from the pages this site most wants found.
    */
   it("never invites a crawler to a path the gate shuts", () => {
-    const robots = readFileSync("src/app/robots.ts", "utf8");
-    const listed = robots.match(/allow: \[([^\]]*)\]/)?.[1] ?? "";
-    const allowed = [...listed.matchAll(/"([^"]+)"/g)].map((match) => match[1]);
-    expect(allowed.length, "no allow list was found to check").toBeGreaterThan(0);
+    const { allow: allowed } = robots().rules as { allow: string[] };
+    expect(allowed).toContain("/ja/games");
     for (const entry of allowed) {
       // "/$" is robots.txt's way of saying the front page and nothing under it.
-      const path = entry === "/$" ? "/" : entry.replace(/\/$/, "");
-      expect(wouldBeOpen(path), `robots.txt invites crawlers to ${entry}, which the gate shuts`).toBe(true);
+      const path = entry === "/$" ? "/" : entry.replace(/[/$]$/, "");
+      expect(wouldBeOpen(languageAddress(path)?.path ?? path), `robots.txt invites crawlers to ${entry}, which the gate shuts`).toBe(true);
     }
   });
 });
