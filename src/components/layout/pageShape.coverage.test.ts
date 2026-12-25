@@ -83,6 +83,7 @@ const H2_OF_ITS_OWN: Record<string, string> = {
 
 /** Pages with no title at all, and why. */
 const NO_TITLE: Record<string, string> = {
+  "/[...missing]": "draws nothing of its own: it is the not-found page, whose heading is in `not-found.tsx`",
   "/": "the home page opens with its hero",
   "/embed": "a widget drawn inside another site's frame",
   "/join": "the doorstep: a centred card with the wordmark over it and no page frame",

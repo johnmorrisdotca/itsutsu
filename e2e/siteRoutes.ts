@@ -82,6 +82,8 @@ export const ROUTES: Record<string, Route> = {
   "/learn": { url: () => "/learn" },
   "/learn/cube": { url: () => "/learn/cube" },
   "/stranger/[[...path]]": { skip: "the kept copy of the open pages, reached only by the gate's rewrite: each page it draws is measured at its own address in this list" },
+  "/in/[lang]/[[...path]]": { skip: "the kept copy of the open pages in another language, reached only by the gate's rewrite, as `/stranger` is" },
+  "/[...missing]": { skip: "every address nothing else has: it draws the not-found page and nothing of its own" },
   "/stop/[token]": { skip: "reached only through a signed link from an email; mail-stop.spec opens it with a real token and measures it at 390px" },
   "/learn/[slug]": { url: () => "/learn/five-in-a-row" },
   "/me": { url: () => "/me" },
