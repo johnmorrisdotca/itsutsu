@@ -87,7 +87,7 @@ export const DEFAULT_LOCALE: Locale = "en";
 
 /**
  * The cookie a language chosen by hand is remembered in, for the pages with one
- * address (`chooseLanguage`). An open page's language is its address, and no
+ * address (`rememberLanguage`). An open page's language is its address, and no
  * cookie changes it (`addresses.ts`).
  */
 export const LANG_COOKIE = "lang";

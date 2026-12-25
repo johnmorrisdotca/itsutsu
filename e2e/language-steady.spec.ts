@@ -328,8 +328,11 @@ function finishedPuzzle(): Survey {
   };
 }
 
-/** The screen every game is set up on, which has its own rule that it does not move (`set-up-steady.spec.ts`). */
-const SET_UP: Survey = { name: "the set-up screen", open: openSetUpPage };
+/**
+ * The screen a game is set up on, which has its own rule that it does not move (`set-up-steady.spec.ts`). One game's,
+ * which has one address: choosing a language on `/games/new`, an open page, goes to another address.
+ */
+const SET_UP: Survey = { name: "the set-up screen", open: (page) => openSetUpPage(page, "gomoku") };
 
 const VIEWPORTS = [
   { width: 1280, height: 800 },

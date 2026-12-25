@@ -36,8 +36,7 @@ export function LanguageOffer({ chosen }: { chosen: boolean }) {
         className={`inline-flex items-center py-2 underline underline-offset-4 ${TAP_HEIGHT}`}
         onClick={(event) => {
           if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
-          event.preventDefault();
-          void chooseLanguage(locale).finally(() => window.location.assign(href));
+          chooseLanguage(locale);
         }}
       >
         {LOCALES[locale].offer}

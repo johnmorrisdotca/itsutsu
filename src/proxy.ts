@@ -6,6 +6,7 @@ import { NOT_CONFIGURED_HTML } from "@/lib/auth/notConfigured.constants";
 import { carriesOwnCredential } from "@/lib/auth/ownCredentials";
 import { SESSION_COOKIE, verifySession } from "@/lib/auth/session";
 import { languageAddress } from "@/lib/i18n/addresses";
+import { rememberLanguage } from "@/lib/i18n/rememberLanguage";
 import { maintenanceRefusal } from "@/lib/site/maintenance";
 import { answerOpenPage } from "@/lib/stranger/openPageAnswer";
 
@@ -272,8 +273,7 @@ function isOpenPath(pathname: string): boolean {
 async function carryOn(request: NextRequest, open: ReturnType<typeof languageAddress> = null): Promise<NextResponse> {
   return (
     (await maintenanceRefusal(request, open?.path)) ??
-    answerOpenPage(request, open) ??
-    NextResponse.next()
+    rememberLanguage(request, answerOpenPage(request, open) ?? NextResponse.next())
   );
 }
 
@@ -300,7 +300,7 @@ export async function proxy(request: NextRequest) {
    * ever "continue", and a wrong or missing token falls through to the
    * session check below exactly as before.
    */
-  if (await carriesOwnCredential(request)) return NextResponse.next();
+  if (await carriesOwnCredential(request)) return rememberLanguage(request, NextResponse.next());
 
   /*
    * THE TICKET THIS BLOCK IS FOR: a gate with no key cannot verify a

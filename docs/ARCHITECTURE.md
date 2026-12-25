@@ -180,7 +180,7 @@ It lets a request through when:
 Both tokens are checked in `src/lib/auth/ownCredentials.ts`.
 
 Otherwise a page redirects to `/join` and an API route answers 401. The gate
-also reads the language of an open page off its address (`/ja/games` is
+also keeps a language just chosen in a cookie, reads the language of an open page off its address (`/ja/games` is
 `/games`, decided the same way), and during
 maintenance it answers 503. Maintenance is an environment variable rather than
 a database row, so the gate costs no query per request.

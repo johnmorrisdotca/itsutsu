@@ -552,8 +552,9 @@ overrides any default your harness gives you:
     (Canada's anti-spam law). The token names one member and one kind of
     email, is checked by `verifyStopToken`, and the page and route re-check it
     and can do nothing but switch that member's email off or back on. The page
-    reads the language of the member its token names, or the one picked on it
-    (`chooseLanguage`).
+    reads the language of the member its token names, and a language chosen
+    there is remembered on the yes side of the decision (`rememberLanguage`);
+    it decides nothing.
   - Neither exception is shuttered for maintenance.
 - **The open pages are answered from a kept copy, after the gate's yes**:
   `answerOpenPage` inside `carryOn` rewrites a reader with no session to

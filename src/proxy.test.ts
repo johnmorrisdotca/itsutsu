@@ -829,6 +829,16 @@ describe("an address per language never changes what the gate opens", () => {
     expect(response.headers.getSetCookie()).toEqual([]);
   });
 
+  it("keeps a language just chosen for a year, and only a language on offer", async () => {
+    vi.stubEnv("NODE_ENV", "production");
+    process.env.AUTH_SECRET = SECRET;
+    const asked = (cookie: string) => proxy(new NextRequest("https://itsutsu.com/ja/about", { headers: { cookie } }));
+    expect((await asked("lang-chosen=ja")).headers.getSetCookie().join()).toMatch(/^lang=ja;.*Max-Age=31536000/);
+    for (const cookie of ["lang-chosen=de", "lang-chosen=xx", "lang=ja; lang-chosen=ja", "lang=ja"]) {
+      expect((await asked(cookie)).headers.getSetCookie(), cookie).toEqual([]);
+    }
+  });
+
   it("keeps the door a door while the site is being worked on, in every language", async () => {
     process.env.SITE_MAINTENANCE = "on";
     for (const locale of PREFIXED_LOCALES) {

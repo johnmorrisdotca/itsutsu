@@ -94,10 +94,12 @@ export function LanguagePicker({
             onClick={(event) => {
               // A modified click asks for a new tab; leave it to the browser.
               if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
-              event.preventDefault();
-              // An open page has an address to go to; any other is the same page, drawn again.
-              const go = () => (onChoose && !isOpenPage(pathname) ? onChoose() : window.location.assign(href));
-              void chooseLanguage(option.locale).then(go, go);
+              chooseLanguage(option.locale);
+              // An open page has an address to go to, and the link takes the reader there; any other is the same page, drawn again.
+              if (onChoose && !isOpenPage(pathname)) {
+                event.preventDefault();
+                onChoose();
+              }
             }}
             hrefLang={option.tag}
             lang={option.tag}

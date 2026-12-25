@@ -1,40 +1,16 @@
-"use server";
-
-import { cookies } from "next/headers";
-
-import { currentMemberId } from "@/lib/auth/currentSession";
-
-import { OFFERED_LOCALES } from "./dictionaries";
-import {
-  LANG_CHOSEN_COOKIE,
-  LANG_CHOSEN_FOR_SECONDS,
-  LANG_COOKIE,
-  LANG_REMEMBER_FOR_SECONDS,
-} from "./i18n.constants";
-import { readLocale } from "./locale";
-import { keepChosenLanguage } from "./memberLanguage";
+import { LANG_CHOSEN_COOKIE, LANG_CHOSEN_FOR_SECONDS } from "./i18n.constants";
+import type { Locale } from "./i18n.types";
 
 /**
- * A language picked by hand: remembered in this browser, and kept on the
- * account of a member.
+ * A language picked by hand, said in the minute-long cookie the next request
+ * carries (`LANG_CHOSEN_COOKIE`). The gate keeps it for a year from there
+ * (`rememberLanguage`) and the next live render puts it on a member's account.
  *
- * A Server Function, so that it reaches a reader with no invite too (the whole
- * of /api is behind the gate) and a stop link can be read in the other language
- * with nobody signed in. It decides nothing about the page: an open page's
- * language is its address, which the picker goes to next. What the cookie says
- * is for the pages with one address, and to stop the line that offers a
- * language once one has been chosen, which is why the browser may read it.
- *
- * Two cookies, for the reason `LANG_CHOSEN_COOKIE` gives: the language, for a
- * year, and a minute-long marker saying it was chosen just now, which outranks
- * the account until the account has it.
+ * Written by the browser and not by a Server Function: a function that sets a
+ * cookie draws the page again in the same answer, and for a kept copy in
+ * another language that is the other root layout, so the router loaded the old
+ * address over the one the reader had asked for.
  */
-export async function chooseLanguage(locale: string): Promise<void> {
-  const asked = readLocale(locale);
-  if (asked === null || !OFFERED_LOCALES.includes(asked)) return;
-
-  const jar = await cookies();
-  jar.set({ name: LANG_COOKIE, value: asked, path: "/", maxAge: LANG_REMEMBER_FOR_SECONDS, sameSite: "lax" });
-  jar.set({ name: LANG_CHOSEN_COOKIE, value: asked, path: "/", maxAge: LANG_CHOSEN_FOR_SECONDS, sameSite: "lax", httpOnly: true });
-  await keepChosenLanguage(await currentMemberId(), asked);
+export function chooseLanguage(locale: Locale): void {
+  document.cookie = `${LANG_CHOSEN_COOKIE}=${locale}; path=/; max-age=${LANG_CHOSEN_FOR_SECONDS}; samesite=lax`;
 }

@@ -124,8 +124,8 @@ test.describe("the account menu", () => {
     await expect(panel).toBeVisible();
     await expect(panel.getByTestId("admin-link")).toHaveText("管理");
     await expect(page).toHaveURL(/\/history$/);
-    await panel.getByTestId("about-link").click();
-    await expect(page).toHaveURL(/\/ja\/about$/);
+    await panel.getByTestId("settings-link").click();
+    await expect(page).toHaveURL(/\/me\/settings$/);
     await ready(page, "account-menu");
     await page.getByTestId("account-menu-button").click();
     // The page reached by a real link was rendered in the chosen language, not from a cache of the old one.

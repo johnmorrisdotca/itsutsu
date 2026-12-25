@@ -629,8 +629,9 @@ of every such email that works without signing in, so the link carries a token
 of its own kind naming one member and one kind of email, checked by
 `verifyStopToken`, and the page and route re-check it and can do nothing but
 switch that member's email off or back on. Neither exception is shuttered for
-maintenance. The page reads the language of the member its token names, or the
-one picked on it (`chooseLanguage`).
+maintenance. The page reads the language of the member its token names, and a
+language chosen there is remembered like anywhere else, on the yes side of the
+decision (`rememberLanguage`); it decides nothing.
 
 **The open pages are answered from a kept copy, after the gate's yes.** A reader
 with no session who asks for one of the pages the gate opens is rewritten, by
