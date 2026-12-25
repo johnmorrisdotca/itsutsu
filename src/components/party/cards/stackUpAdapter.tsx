@@ -13,6 +13,9 @@ import { TableWords } from "./CardTableParts";
 /** What a card is called to a reader: its number, or Wild. */
 const cardWord = (card: string, say: Speaker): string => (card === "nw" ? say.say("ctable.stackUp.wild") : String(stackUpValue(card)));
 
+/** The room a press naming a card keeps: "ストックのワイルドを山2に積む", its longest label in either language. */
+const PILE_ROOM = "min-w-60";
+
 /** A length in hundredths of the table's width. */
 const cqw = (value: number) => `${value}cqw`;
 
@@ -125,11 +128,11 @@ function actionsFor(game: StackUpGame, chosen: readonly string[], say: Speaker):
   const top = stock[stock.length - 1];
   game.building.forEach((pile, to) => {
     if (top !== undefined && stackUpFits(top, pile))
-      actions.push({ label: say.say("ctable.stackUp.stockOn", { card: cardWord(top, say), pile: String(to + 1) }), move: { play: top, from: "stock", to }, testId: `stackup-stock-${to}`, strong: true });
+      actions.push({ label: say.say("ctable.stackUp.stockOn", { card: cardWord(top, say), pile: String(to + 1) }), move: { play: top, from: "stock", to }, testId: `stackup-stock-${to}`, strong: true, room: PILE_ROOM });
     game.discards[seat]?.forEach((discard, from) => {
       const card = discard[discard.length - 1];
       if (card !== undefined && stackUpFits(card, pile))
-        actions.push({ label: say.say("ctable.stackUp.discardPlay", { from: String(from + 1), card: cardWord(card, say), pile: String(to + 1) }), move: { play: card, from: "discard", pile: from, to }, testId: `stackup-lift-${from}-${to}` });
+        actions.push({ label: say.say("ctable.stackUp.discardPlay", { from: String(from + 1), card: cardWord(card, say), pile: String(to + 1) }), move: { play: card, from: "discard", pile: from, to }, testId: `stackup-lift-${from}-${to}`, room: PILE_ROOM });
     });
   });
   if ((game.hands[seat] ?? []).length === 0) actions.push({ label: say.say("ctable.stackUp.pass"), move: { pass: true }, testId: "stackup-pass", strong: true });
