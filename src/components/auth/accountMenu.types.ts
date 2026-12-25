@@ -13,7 +13,6 @@ export type Who = {
 export type MenuLanguages = {
   options: readonly LanguageOption[];
   current: string;
-  param: string;
   label: string;
 };
 

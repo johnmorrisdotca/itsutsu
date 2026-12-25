@@ -1,3 +1,5 @@
+import { languageAddress, LANGUAGE_TREE } from "@/lib/i18n/addresses";
+
 /**
  * WHERE THE CACHED COPY OF A PAGE LIVES, AND HOW TO SAY WHERE A READER IS.
  *
@@ -15,9 +17,12 @@
  * and a platform's router may answer otherwise. `sitePathOf` is the one answer
  * both sides give whichever it is.
  *
- * Plain values, no imports: a client component reads it, and so does the gate.
+ * Plain values: a client component reads it, and so does the gate.
  */
 export const STRANGER_PREFIX = "/stranger";
+
+/** The start of a route that holds kept copies: the English one's, or another language's. */
+const KEPT_TREE = new RegExp(`^(?:${STRANGER_PREFIX}|${LANGUAGE_TREE}/[^/]+)(?=/|$)`);
 
 /**
  * How a request to the suite's own server asks for the kept copy. That server
@@ -29,9 +34,8 @@ export const STRANGER_PREFIX = "/stranger";
  */
 export const ASK_FOR_KEPT_COPY = "x-itsutsu-kept-copy";
 
-/** The address a reader sees, whichever of the two routes drew the page. */
+/** The plain address of the page a reader sees, whichever route drew it and whatever language its address names. */
 export function sitePathOf(pathname: string): string {
-  if (pathname === STRANGER_PREFIX) return "/";
-  if (pathname.startsWith(`${STRANGER_PREFIX}/`)) return pathname.slice(STRANGER_PREFIX.length);
-  return pathname;
+  const asked = pathname.replace(KEPT_TREE, "") || "/";
+  return languageAddress(asked)?.path ?? asked;
 }

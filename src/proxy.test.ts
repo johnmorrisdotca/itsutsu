@@ -6,6 +6,8 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { EMBED_TOKEN_PARAM, signEmbedToken } from "@/lib/auth/embedToken";
 import { SESSION_COOKIE, signSession } from "@/lib/auth/session";
 import { signStopToken } from "@/lib/mail/mailStop";
+import { PREFIXED_LOCALES } from "@/lib/i18n/addresses";
+import { LOCALE_LIST } from "@/lib/i18n/i18n.constants";
 
 import { MATCHER_EXEMPT, config, proxy, wouldBeOpen } from "./proxy";
 
@@ -466,29 +468,6 @@ describe("a stop link needs no sign-in, and opens nothing else", () => {
     expect(route.status).toBe(200);
   });
 
-  /*
-   * A language asked for on the page the link opens is remembered, as anywhere else (ENJA-12): the page reads the
-   * member's saved language, and a reader who wants the other one must be able to say so. It is the yes side only:
-   * a wrong token asking for a language is still sent the ordinary way, and a good one still continues.
-   */
-  it("remembers a language asked for on a stop link, and still only continues", async () => {
-    production();
-    const token = await signStopToken("m-1", "your-turn");
-    const asked = await proxy(new NextRequest(`https://itsutsu.com/stop/${token}?lang=en`));
-    // The same page, with the language out of its address and kept in cookies; never anywhere else.
-    expect(new URL(asked.headers.get("location") ?? "").pathname).toBe(`/stop/${token}`);
-    expect(new URL(asked.headers.get("location") ?? "").searchParams.has("lang")).toBe(false);
-    expect(asked.cookies.get("lang")?.value).toBe("en");
-    expect(asked.cookies.get("lang-chosen")?.value).toBe("en");
-
-    const plain = await proxy(new NextRequest(`https://itsutsu.com/stop/${token}`));
-    expect(plain.status).toBe(200);
-    expect(plain.headers.get("location")).toBeNull();
-
-    const wrong = await proxy(new NextRequest(`https://itsutsu.com/stop/nonsense?lang=en`));
-    expect(wrong.headers.get("location") ?? "").toContain("/join");
-  });
-
   it("sends a stranger with no token, or a wrong one, the ordinary way", async () => {
     production();
     const token = (await signStopToken("m-1", "your-turn"))!;
@@ -775,139 +754,87 @@ describe("the site being worked on", () => {
 });
 
 /**
- * A language asked for in the address.
- *
- * `rememberLanguage` had no cases at all until the language became a
- * cross-device preference, and the reason it needs them now is that it is the
- * ONE THING THE GATE CONTRIBUTES to that feature: the render on the other
- * side of its redirect cannot tell a fresh choice from a year-old cookie
- * unless this file says so.
- *
- * `proxy.test.ts` is deliberately where this lives rather than an i18n test.
- * The rule for this file is that an addition may only wrap a yes the gate has
- * already arrived at, so the claim worth pinning is not "the cookie is set"
- * but "no decision moved to make room for it" — and only the gate's own tests
- * can say that.
+ * ONE ADDRESS A LANGUAGE, AND ONE GATE. `/ja/games` is `/games` asked for in
+ * Japanese: what a stranger may open is decided on the plain address, so the
+ * answer is the same in every language, yes and no alike. Every code the site
+ * has a word for is tried, the waiting ones included: a language nobody is
+ * offered yet has no addresses, so it opens nothing at all.
  */
-describe("remembering a language asked for in the address", () => {
+describe("an address per language never changes what the gate opens", () => {
   const ENV = { ...process.env };
   const SECRET = "a-secret-long-enough-to-be-accepted";
-
   afterEach(() => {
     process.env = { ...ENV };
     vi.unstubAllEnvs();
   });
 
-  function ask(path: string, cookie?: string): NextRequest {
+  const OPEN = ["/", "/join", "/about", "/about/ladders", "/learn", "/learn/cube", "/games", "/games/cards", "/games/list", "/games/hex", "/games/hex/rules", "/games/hex/family", "/games/hex/background", "/games/gomoji/daily", "/thanks", "/privacy", "/terms", "/dice"];
+  const SHUT = ["/history", "/players", "/admin", "/backlog", "/me", "/feed", "/play", "/games/hex/play", "/games/hex/new", "/games/hex/begin", "/games/hex/match/abc", "/games/hex/match/abc/seat/tok", "/games/hex/me", "/games/hex/history", "/games/hex/standings", "/games/gomoji/daily/2026-10-03", "/games/hex/rules/secret", "/joinery", "/gamesy", "/thanks/anything", "/privacyx", "/stranger/games", "/in/ja/games"];
+  const OTHERS = LOCALE_LIST.filter((locale) => locale !== "en");
+
+  async function answer(path: string): Promise<Response> {
+    vi.stubEnv("NODE_ENV", "production");
     process.env.AUTH_SECRET = SECRET;
-    return new NextRequest(
-      `https://itsutsu.com${path}`,
-      cookie === undefined ? undefined : { headers: { cookie } },
-    );
+    return proxy(new NextRequest(`https://itsutsu.com${path}`));
   }
+  const under = (locale: string, path: string) => `/${locale}${path === "/" ? "" : path}`;
 
-  /** The cookies a response's Set-Cookie headers carried, by name. */
-  function cookiesOn(response: Response): Record<string, string> {
-    const found: Record<string, string> = {};
-    for (const line of response.headers.getSetCookie()) {
-      const [pair = ""] = line.split(";");
-      const at = pair.indexOf("=");
-      if (at > 0) found[pair.slice(0, at).trim()] = pair.slice(at + 1).trim();
-    }
-    return found;
-  }
-
-  it("takes the language out of the address and keeps it in a cookie", async () => {
-    const response = await proxy(ask("/games?lang=ja"));
-    expect(response.status).toBe(307);
-    const location = response.headers.get("location") ?? "";
-    expect(location).toContain("/games");
-    expect(location, "the address kept the language on it").not.toContain("lang=");
-    expect(cookiesOn(response).lang).toBe("ja");
+  it("speaks the codes this test goes through", () => {
+    expect(OTHERS).toEqual(["ja", "zh-Hans", "zh-Hant", "de", "fr", "es", "ko"]);
+    expect(PREFIXED_LOCALES.length).toBeGreaterThan(0);
   });
 
-  /*
-   * THE ONE NEW THING THE GATE DOES. A member's language lives on their
-   * account from this release on, and the account is one request behind at
-   * the moment they change their mind — so something has to say "this was
-   * chosen just now", and only the request carrying `?lang=` knows it.
-   * `memberLanguage.ts` does the keeping; this only says so in a cookie.
-   */
-  it("says in a second cookie that the language was chosen just now", async () => {
-    const set = cookiesOn(await proxy(ask("/games?lang=ja")));
-    expect(set["lang-chosen"]).toBe("ja");
-    // The language, not a flag: whoever reads the marker needs to know WHICH,
-    // and a flag plus the other cookie would be two sources for one fact.
-    expect(set["lang-chosen"]).toBe(set.lang);
-  });
-
-  it("gives the marker a life measured in a minute, and the language a year", async () => {
-    const lines = (await proxy(ask("/games?lang=ja"))).headers.getSetCookie();
-    const marker = lines.find((line) => line.startsWith("lang-chosen="));
-    const kept = lines.find((line) => line.startsWith("lang="));
-    // A marker that outlived its click would become a second standing
-    // preference, which is the thing it exists to prevent.
-    expect(marker).toContain("Max-Age=60");
-    expect(kept).toContain(`Max-Age=${60 * 60 * 24 * 365}`);
-    for (const line of [marker, kept]) {
-      expect(line).toContain("HttpOnly");
-      expect(line).toContain("Path=/");
+  it("opens an open page under every offered language, and no page of a language nobody is offered", async () => {
+    for (const locale of OTHERS) {
+      for (const path of OPEN) {
+        expect((await answer(under(locale, path))).status, under(locale, path)).toBe(PREFIXED_LOCALES.includes(locale) ? 200 : 307);
+      }
     }
   });
 
-  it("sets neither cookie for a language the site does not speak", async () => {
-    for (const wrong of ["it", "zh", "nl", "klingon", "", "JA"]) {
-      const response = await proxy(ask(`/games?lang=${wrong}`));
-      expect(response.status, `lang=${wrong} must not redirect`).toBe(200);
-      expect(cookiesOn(response), `lang=${wrong} must keep nothing`).toEqual({});
+  it("holds every shut page shut under every language", async () => {
+    for (const locale of OTHERS) {
+      for (const path of SHUT) {
+        const response = await answer(under(locale, path));
+        expect(response.status, under(locale, path)).toBe(307);
+        expect(response.headers.get("x-middleware-rewrite"), under(locale, path)).toBeNull();
+        expect(new URL(response.headers.get("location") ?? "").pathname, under(locale, path)).toBe("/join");
+      }
     }
   });
 
-  it("never answers a form post with a redirect", async () => {
-    process.env.AUTH_SECRET = SECRET;
-    const posted = await proxy(
-      new NextRequest("https://itsutsu.com/games?lang=ja", { method: "POST" }),
-    );
-    expect(posted.headers.get("location")).toBeNull();
-    expect(cookiesOn(posted)).toEqual({});
+  it("opens nothing under a code, a file or a route of the API that had to be asked for plainly", async () => {
+    for (const path of ["/en", "/en/games", "/xx/games", "/JA/games", "/ja/api/session", "/ja/api/games", "/ja/art/games/caro.jpg", "/ja/sw.js", "/ja/ja/games", "/ja/stop/abc", "/ja/embed"]) {
+      expect((await answer(path)).status, path).not.toBe(200);
+    }
   });
 
-  /*
-   * THE INVARIANT, and the only reason a cookie belongs in this file at all.
-   * `rememberLanguage` runs inside `carryOn`, which is where all three of the
-   * gate's yeses arrive, so it can only ever act on a request already being
-   * let through. A `?lang=` on a shut path must still be shut, and neither
-   * cookie may appear on that answer: a cookie set on a refusal would be the
-   * gate leaking a decision it never made.
-   */
-  it("cannot turn a refusal into a way through, and leaves no cookie on one", async () => {
-    const shut = await proxy(ask("/history?lang=ja"));
-    expect(shut.status).toBe(307);
-    expect(shut.headers.get("location")).toContain("/join");
-    expect(cookiesOn(shut)).toEqual({});
+  it("never sends anybody to another site, however the address is spelled", async () => {
+    for (const locale of PREFIXED_LOCALES) {
+      for (const tail of ["//other.example", "/\\other.example", "/%2F%2Fother.example", "/%5Cother.example", "//other.example/games", "/%09/other.example"]) {
+        const response = await answer(`/${locale}${tail}`);
+        for (const header of ["location", "x-middleware-rewrite"]) {
+          const to = response.headers.get(header);
+          if (to !== null) expect(new URL(to, "https://itsutsu.com").host, `/${locale}${tail}`).toBe("itsutsu.com");
+        }
+        expect(response.status, `/${locale}${tail}`).not.toBe(200);
+      }
+    }
   });
 
-  it("carries the whole address to the door, language and all", async () => {
-    // The language is dropped only on the way past a yes. A visitor sent to
-    // the door must still arrive back where they were going.
-    const shut = await proxy(ask("/history?result=white&lang=ja"));
-    expect(shut.headers.get("location") ?? "").toContain("result%3Dwhite");
+  it("no longer reads a language out of the query, or redirects for one", async () => {
+    const response = await answer("/games?lang=ja");
+    expect(response.status).toBe(200);
+    expect(response.headers.get("location")).toBeNull();
+    expect(response.headers.getSetCookie()).toEqual([]);
   });
 
-  it("remembers for a member's session exactly as it does for a stranger", async () => {
-    // Signed with the key the gate is about to verify with, or the session is
-    // simply not a session and the case would prove nothing about languages.
-    process.env.AUTH_SECRET = SECRET;
-    const token = await signSession({
-      kind: "player",
-      email: "her@example.com",
-      exp: Math.floor(Date.now() / 1000) + 3600,
-    });
-    const response = await proxy(ask("/history?lang=ja", `${SESSION_COOKIE}=${token}`));
-    expect(response.status).toBe(307);
-    // Who is asking is not this file's business: the gate sets the same two
-    // cookies either way and never looks up an account to decide.
-    expect(cookiesOn(response)["lang-chosen"]).toBe("ja");
+  it("keeps the door a door while the site is being worked on, in every language", async () => {
+    process.env.SITE_MAINTENANCE = "on";
+    for (const locale of PREFIXED_LOCALES) {
+      expect((await answer(`/${locale}/join`)).status, locale).toBe(200);
+      expect((await answer(`/${locale}/games`)).status, locale).toBe(503);
+    }
   });
 });
 
@@ -959,11 +886,8 @@ describe("a stranger on an open page is answered from the kept copy", () => {
     }
   });
 
-  it("still takes a language out of the address before anything else, then keeps the page", async () => {
-    const response = await proxy(ask("/games/hex?lang=en"));
-    expect(response.status).toBe(307);
-    expect(response.headers.get("x-middleware-rewrite")).toBeNull();
-    const kept = await proxy(ask("/games/hex", "lang=en; lang-chosen=en"));
-    expect(new URL(kept.headers.get("x-middleware-rewrite") ?? "https://x.test/").pathname).toBe("/stranger/games/hex");
+  it("keeps a page in another language from that language's own tree", async () => {
+    const response = await proxy(ask("/ja/games/hex", "lang=en; lang-chosen=en"));
+    expect(new URL(response.headers.get("x-middleware-rewrite") ?? "https://x.test/").pathname).toBe("/in/ja/games/hex");
   });
 });

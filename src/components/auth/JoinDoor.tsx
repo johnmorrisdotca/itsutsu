@@ -9,9 +9,9 @@ import { stampInviteRequestForm } from "@/lib/auth/inviteRequestStamp";
 import { LanguagePicker } from "@/components/layout/LanguagePicker";
 import { currentSpeaker } from "@/lib/i18n/currentLocale";
 import { languageOptions } from "@/lib/i18n/dictionaries";
-import { LANG_PARAM } from "@/lib/i18n/i18n.constants";
 import { versionStamps } from "@/lib/version";
 import { BrandAvatar, BrandWordmark } from "@/components/layout/BrandMarks";
+import { addressFor } from "@/lib/i18n/addresses";
 import { isAdminEmail } from "@/lib/auth/admin";
 import { currentSession } from "@/lib/auth/currentSession";
 import { authOptions, isGoogleAuthConfigured } from "@/lib/auth/google";
@@ -42,7 +42,7 @@ export async function JoinDoor({ searchParams, kept = false }: { searchParams: R
   const stamps = versionStamps();
   const next = safeDestination(typeof params.next === "string" ? params.next : null);
 
-  if ((await currentSession()) !== null) redirect(next);
+  if ((await currentSession()) !== null) redirect(addressFor(say.locale, next));
 
   const google = await getServerSession(authOptions);
   const email = google?.user?.email ?? null;
@@ -107,7 +107,7 @@ export async function JoinDoor({ searchParams, kept = false }: { searchParams: R
       {/* The doorstep has no footer either, so the picker is here: a visitor who is not reading English can choose the language before they sign in. */}
       <div className="text-xs text-muted" data-testid="join-language">
         <Suspense fallback={null}>
-          <LanguagePicker options={languageOptions()} current={say.locale} param={LANG_PARAM} label={say.say("site.language")} />
+          <LanguagePicker options={languageOptions()} current={say.locale} label={say.say("site.language")} />
         </Suspense>
       </div>
     </div>

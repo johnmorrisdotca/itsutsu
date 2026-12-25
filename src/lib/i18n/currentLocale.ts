@@ -6,6 +6,7 @@ import { cache } from "react";
 import { currentMemberId } from "@/lib/auth/currentSession";
 
 import { OFFERED_LOCALES } from "./dictionaries";
+import { LANGUAGE_HEADER } from "./addresses";
 import { speaker, type Speaker } from "./i18n";
 import { LANG_CHOSEN_COOKIE, LANG_COOKIE } from "./i18n.constants";
 import type { Locale } from "./i18n.types";
@@ -13,7 +14,8 @@ import { keepChosenLanguage, languageOnAccount } from "./memberLanguage";
 import { readLocale, resolveLocale } from "./locale";
 
 /**
- * The language this request should be answered in.
+ * The language this reader's pages with one address are answered in: the
+ * account's, or what this browser was told or asks for.
  *
  * The only impure half of the i18n library, and it is deliberately thin: it
  * gathers four strings and hands them to `resolveLocale`, which is where
@@ -51,7 +53,7 @@ import { readLocale, resolveLocale } from "./locale";
  * `resolveLocale` takes named sources rather than reading anything: a path
  * segment is one more string arriving there, and nothing below it moves.
  */
-export const currentLocale = cache(async (): Promise<Locale> => {
+export const readersLocale = cache(async (): Promise<Locale> => {
   const [jar, head] = await Promise.all([cookies(), headers()]);
   const justChosen = jar.get(LANG_CHOSEN_COOKIE)?.value ?? null;
   /*
@@ -82,6 +84,33 @@ export const currentLocale = cache(async (): Promise<Locale> => {
     },
     OFFERED_LOCALES,
   );
+});
+
+/**
+ * The language an open page's address asked for, or null on a page with one
+ * address. The gate says it in a header; a kept copy in another language has
+ * no request, and its route says it instead.
+ */
+async function addressLocale(): Promise<Locale | null> {
+  const said = readLocale((await headers()).get(LANGUAGE_HEADER));
+  if (said !== null) return said;
+  try {
+    const { lang } = await import("next/root-params");
+    return readLocale(await lang());
+  } catch {
+    // Outside the app's render (a unit test, a route handler) there is no route to ask.
+    return null;
+  }
+}
+
+/**
+ * The language this request should be answered in: the address's on an open
+ * page, and the reader's own on any other. The reader's is worked out either
+ * way, since that is also where a language just chosen reaches the account.
+ */
+export const currentLocale = cache(async (): Promise<Locale> => {
+  const [address, own] = await Promise.all([addressLocale(), readersLocale()]);
+  return address ?? own;
 });
 
 /** The site, ready to talk to whoever sent this request. */

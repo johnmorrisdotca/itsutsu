@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 import { describe, expect, it } from "vitest";
 
-import { strangerPageFor } from "@/app/(site)/stranger/[[...path]]/strangerPages";
+import { KEPT_WORDS, strangerPageFor } from "@/app/(site)/stranger/[[...path]]/strangerPages";
 import { CASUAL_FAMILY_KEY } from "@/lib/casual/casual.constants";
 import { CASUAL_SLUGS, GAME_SLUGS, HOUSEKI_SLUGS, PARTY_SLUGS, PUZZLE_SLUGS } from "@/lib/gomoku/slugs.data";
 import { HOUSEKI_FAMILY_KEY } from "@/lib/houseki/houseki.constants";
@@ -56,9 +56,32 @@ describe("the route that holds the copies", () => {
   });
 
   it("reads nothing of the request itself: a copy has none", () => {
-    for (const path of ["src/app/(site)/stranger/[[...path]]/page.tsx", "src/app/(site)/stranger/[[...path]]/strangerPages.tsx"]) {
+    for (const path of ["src/app/(site)/stranger/[[...path]]/page.tsx", "src/app/(site)/stranger/[[...path]]/strangerPages.tsx", "src/app/in/[lang]/[[...path]]/page.tsx"]) {
       expect(read(path), `${path} reads the request, which a kept copy does not have`).not.toMatch(/\b(cookies|headers|connection)\(\)|\bsearchParams\s*[:=]\s*await/);
     }
+  });
+});
+
+describe("the route that holds the other languages' copies", () => {
+  const route = read("src/app/in/[lang]/[[...path]]/page.tsx");
+
+  it("is kept as the English one is, and draws nothing while the site is built", () => {
+    expect(route).toMatch(/export const dynamic = "force-static";/);
+    expect(route).toMatch(/export const revalidate = 3600;/);
+    expect(route).toMatch(/export function generateStaticParams\(\) \{\s*return \[\];\s*\}/);
+  });
+
+  it("asks for the words every folder's layout would have handed its pages", () => {
+    const folders = readdirSync(join(ROOT, "src/app/(site)")).filter((name) => {
+      try {
+        return /<PageWords section=/.test(read(`src/app/(site)/${name}/layout.tsx`));
+      } catch {
+        return false;
+      }
+    });
+    const kept = folders.filter((name) => strangerRouteFor(`/${name}`) !== null);
+    expect(kept.length).toBeGreaterThan(3);
+    expect([...KEPT_WORDS].sort()).toEqual(kept.sort());
   });
 });
 
@@ -110,11 +133,10 @@ describe("where the gate reaches the rewrite", () => {
   const gate = read("src/proxy.ts");
 
   it("calls it once, from the one place all three of the gate's yeses arrive", () => {
-    expect(gate.match(/strangerRewrite\(request\)/g)?.length).toBe(1);
+    expect(gate.match(/answerOpenPage\(request, open\)/g)?.length).toBe(1);
     const carryOn = gate.slice(gate.indexOf("async function carryOn"), gate.indexOf("export async function proxy"));
-    expect(carryOn).toContain("strangerRewrite(request)");
-    // After the shutter and the language, never before: the shutter refuses and the language redirects, and neither may be skipped by a copy.
-    expect(carryOn.indexOf("maintenanceRefusal")).toBeLessThan(carryOn.indexOf("strangerRewrite"));
-    expect(carryOn.indexOf("rememberLanguage")).toBeLessThan(carryOn.indexOf("strangerRewrite"));
+    expect(carryOn).toContain("answerOpenPage(request, open)");
+    // After the shutter, never before: the shutter refuses, and may not be skipped by a copy.
+    expect(carryOn.indexOf("maintenanceRefusal")).toBeLessThan(carryOn.indexOf("answerOpenPage"));
   });
 });

@@ -4,7 +4,7 @@ import { Suspense } from "react";
 import { ReportProblem } from "@/components/reports/ReportProblem";
 import { currentSpeaker } from "@/lib/i18n/currentLocale";
 import { languageOptions } from "@/lib/i18n/dictionaries";
-import { LANG_PARAM, type PhraseKey } from "@/lib/i18n/i18n.constants";
+import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { versionStamps } from "@/lib/version";
 
 import { LanguagePicker } from "./LanguagePicker";
@@ -105,7 +105,6 @@ export async function SiteFooter() {
             <LanguagePicker
               options={languageOptions()}
               current={say.locale}
-              param={LANG_PARAM}
               label={say.say("site.language")}
             />
           </Suspense>

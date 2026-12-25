@@ -7,7 +7,6 @@ import { currentSession } from "@/lib/auth/currentSession";
 import { memberKeyOf } from "@/lib/auth/memberKey";
 import { currentSpeaker } from "@/lib/i18n/currentLocale";
 import { languageOptions } from "@/lib/i18n/dictionaries";
-import { LANG_PARAM } from "@/lib/i18n/i18n.constants";
 import { versionStamps } from "@/lib/version";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import { xpFlashFor, type XpToastHold } from "@/lib/xp/xpFlash";
@@ -100,7 +99,7 @@ async function Account({ className }: { className: string }) {
       <AccountMenu
         initial={who}
         admit={admit}
-        languages={{ options: languageOptions(), current: say.locale, param: LANG_PARAM, label: say.say("site.language") }}
+        languages={{ options: languageOptions(), current: say.locale, label: say.say("site.language") }}
         version={{ stage: say.say("chrome.stage"), semver }}
       />
     </span>

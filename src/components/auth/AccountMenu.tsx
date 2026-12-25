@@ -2,7 +2,7 @@
 
 import { forgetKeptPages } from "@/lib/offline/offlineKeeper";
 import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import Link from "@/components/ui/Link";
+import Link, { useLocalePath } from "@/components/ui/Link";
 import { useRouter } from "next/navigation";
 import { Suspense, useEffect, useRef, useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
@@ -62,6 +62,7 @@ export function AccountMenu({
   version: MenuVersion;
 }) {
   const router = useRouter();
+  const localePath = useLocalePath();
   const pathname = useSitePathname();
   /*
    * The server already knows who is here; the first paint uses that, so nothing
@@ -82,9 +83,6 @@ export function AccountMenu({
   const queryClient = useQueryClient();
   const { mutateAsync: deleteSession } = useMutation({
     mutationFn: () => fetch("/api/session", { method: "DELETE" }),
-  });
-  const { mutateAsync: rememberLanguage } = useMutation({
-    mutationFn: (href: string) => fetch(href, { redirect: "manual", cache: "no-store", credentials: "same-origin" }),
   });
   const say = useSpeaker();
   /*
@@ -143,34 +141,7 @@ export function AccountMenu({
     await forgetKeptPages();
     // Any cached member data belongs to the session that just ended.
     queryClient.clear();
-    router.push("/");
-    router.refresh();
-  }
-
-  /*
-   * A language is chosen INSIDE the menu, so the menu stays. The gate reads
-   * `?lang=` off any GET, sets the cookie and redirects to the clean address
-   * (`rememberLanguage`, called by proxy.ts); a fetch collects that cookie without the
-   * page going anywhere, and `router.refresh()` empties the client router
-   * cache and redraws every server-rendered word in the new language, this
-   * panel included, since `languages` arrives as a prop. The panel is client
-   * state keyed to the path, and the path has not changed, so it is still
-   * open when the words come back. The owner, 2026-09-24: "Clicking on the
-   * languages in the menu should NOT close the menu."
-   *
-   * The refresh is the part that matters, and `LanguagePicker.tsx` says why:
-   * a language change that leaves the client cache full of the old language
-   * is the 0.126.0 bug. If the fetch cannot be made at all, the anchor's own
-   * address is followed instead, and the language changes the way it always
-   * did, with a page load.
-   */
-  async function chooseLanguage(href: string) {
-    try {
-      await rememberLanguage(href);
-    } catch {
-      window.location.assign(href);
-      return;
-    }
+    router.push(localePath("/"));
     router.refresh();
   }
 
@@ -215,6 +186,7 @@ export function AccountMenu({
           className={`absolute top-full z-50 mt-2 rounded-2xl border border-rule-strong/70 bg-paper p-2 text-sm shadow-lg ${alignLeft ? "left-0" : "right-0"}`}
           style={{ width: MENU_WIDTH_PX, maxWidth: `calc(100vw - ${MENU_EDGE_PX * 2}px)` }}
           data-testid="account-menu-panel"
+          // A language chosen here does not close it on a page with one address (the owner, 2026-09-24); on an open page it goes to another address.
           // Any link followed from here closes it — `/admin/tickets` from `/admin` keeps the path, so the address alone would not.
           onClick={(event) => {
             const target = event.target as HTMLElement;
@@ -271,7 +243,7 @@ export function AccountMenu({
             <p className="mb-1 text-xs text-muted">{languages.label}</p>
             {/* The picker reads the query to carry it across, which needs a boundary of its own. */}
             <Suspense fallback={null}>
-              <LanguagePicker {...languages} testId="menu-language-picker" onChoose={chooseLanguage} />
+              <LanguagePicker {...languages} testId="menu-language-picker" onChoose={() => router.refresh()} />
             </Suspense>
           </div>
           {data.admin ? (

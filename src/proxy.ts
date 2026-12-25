@@ -5,9 +5,9 @@ import { said } from "@/lib/api/refusal";
 import { NOT_CONFIGURED_HTML } from "@/lib/auth/notConfigured.constants";
 import { carriesOwnCredential } from "@/lib/auth/ownCredentials";
 import { SESSION_COOKIE, verifySession } from "@/lib/auth/session";
-import { rememberLanguage } from "@/lib/i18n/rememberLanguage";
+import { languageAddress } from "@/lib/i18n/addresses";
 import { maintenanceRefusal } from "@/lib/site/maintenance";
-import { strangerRewrite } from "@/lib/stranger/strangerRewrite";
+import { answerOpenPage } from "@/lib/stranger/openPageAnswer";
 
 /**
  * The gate.
@@ -237,8 +237,8 @@ function isOpenPath(pathname: string): boolean {
 }
 
 /**
- * Carry on — unless the site is being worked on — and keep the language, when
- * one was asked for on the way.
+ * Carry on — unless the site is being worked on — and say which language an
+ * open page's address asked for.
  *
  * The gate has already said yes by the time this runs, and this is where all
  * three of its yeses arrive, which is why the maintenance shutter is here and
@@ -254,16 +254,12 @@ function isOpenPath(pathname: string): boolean {
  * that queried Postgres per request would be both the cost fault and a shutter
  * that cannot answer during the hour the database is being worked on.
  *
- * The kept copy is the last thing on the way through: a reader with no session
- * asking for an open page is rewritten to a copy of it drawn at most once an
- * hour (`strangerRewrite`). It wraps the `next()` this decision had already
- * reached, reads no database, and answers `null` for anybody who might be more
- * than an ordinary stranger, which leaves the request going exactly where it
- * was going. Like the shutter and the language it can only narrow or carry on,
- * and it can never turn a no into a yes: it runs after every yes there is.
- *
- * The language cookie still decides nothing, and is still here because a
- * Server Component can read a cookie while it renders and cannot set one.
+ * AN OPEN PAGE IN ANOTHER LANGUAGE (`/ja/games`) is the plain page asked for
+ * in that language: the gate decides about the plain address, so what a
+ * stranger may open is the same in every language, and `answerOpenPage` sends
+ * the request to the page with the language beside it, or to its kept copy.
+ * It reads no database, and like the shutter it can only narrow or carry on:
+ * it runs after every yes there is.
  *
  * The players page's narrowing was kept here too, in a cookie, until it had
  * an account to live on. It is remembered by the page now, through the
@@ -273,11 +269,10 @@ function isOpenPath(pathname: string): boolean {
  * cookie set here for `/players?who=…` remembered whichever of the bar's
  * links had last come into view, a narrowing nobody chose.
  */
-async function carryOn(request: NextRequest): Promise<NextResponse> {
+async function carryOn(request: NextRequest, open: ReturnType<typeof languageAddress> = null): Promise<NextResponse> {
   return (
-    (await maintenanceRefusal(request)) ??
-    rememberLanguage(request) ??
-    strangerRewrite(request) ??
+    (await maintenanceRefusal(request, open?.path)) ??
+    answerOpenPage(request, open) ??
     NextResponse.next()
   );
 }
@@ -296,19 +291,16 @@ export async function proxy(request: NextRequest) {
   }
   const { pathname } = request.nextUrl;
 
-  if (isOpenPath(pathname)) return carryOn(request);
+  const open = languageAddress(pathname);
+  if (isOpenPath(open?.path ?? pathname)) return carryOn(request, open);
 
   /*
    * An embed or a stop link, each carrying its own narrow credential rather
    * than a session: see `ownCredentials.ts`, where both are reasoned. Only
    * ever "continue", and a wrong or missing token falls through to the
    * session check below exactly as before.
-   *
-   * The one addition, and it is on the yes side: a language asked for on the page the stop link opens is
-   * remembered like anywhere else (`rememberLanguage` reads no database and decides nothing), so a reader of that
-   * page can change its language with the picker. It wraps the `next()` this decision had already reached.
    */
-  if (await carriesOwnCredential(request)) return rememberLanguage(request) ?? NextResponse.next();
+  if (await carriesOwnCredential(request)) return NextResponse.next();
 
   /*
    * THE TICKET THIS BLOCK IS FOR: a gate with no key cannot verify a

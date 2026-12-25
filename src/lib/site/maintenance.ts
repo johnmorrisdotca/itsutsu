@@ -86,10 +86,11 @@ async function isOperator(request: NextRequest): Promise<boolean> {
  */
 export async function maintenanceRefusal(
   request: NextRequest,
+  /** The address without its language, where it has one: `/ja/join` is a door as `/join` is. */
+  pathname: string = request.nextUrl.pathname,
 ): Promise<NextResponse | null> {
   if (!maintenanceIsOn(process.env[MAINTENANCE_ENV])) return null;
 
-  const { pathname } = request.nextUrl;
   if (isDoor(pathname)) return null;
   if (await isOperator(request)) return null;
 

@@ -1,5 +1,10 @@
+"use client";
+
 import NextLink from "next/link";
 import type { ComponentProps } from "react";
+
+import { useLocale } from "@/components/i18n/LocaleProvider";
+import { addressFor } from "@/lib/i18n/addresses";
 
 /**
  * THE SITE'S LINK: Next's, with prefetching OFF unless a link asks for it.
@@ -17,7 +22,17 @@ import type { ComponentProps } from "react";
  * Every file imports this rather than `next/link` (an ESLint rule refuses the
  * direct import), so a new link cannot bring prefetching back by default. A
  * link that is worth it passes `prefetch` itself, and says why beside it.
+ *
+ * IT ALSO GIVES AN OPEN PAGE'S ADDRESS THE READER'S LANGUAGE (`addressFor`), so
+ * a link is written plain and leads a reader of Japanese to `/ja/…`.
  */
-export default function Link({ prefetch = false, ...rest }: ComponentProps<typeof NextLink>) {
-  return <NextLink prefetch={prefetch} {...rest} />;
+export default function Link({ prefetch = false, href, ...rest }: ComponentProps<typeof NextLink>) {
+  const locale = useLocale();
+  return <NextLink prefetch={prefetch} href={typeof href === "string" ? addressFor(locale, href) : href} {...rest} />;
+}
+
+/** For an address followed in code rather than drawn as a link: `addressFor` in the reader's language. */
+export function useLocalePath(): (href: string) => string {
+  const locale = useLocale();
+  return (href) => addressFor(locale, href);
 }

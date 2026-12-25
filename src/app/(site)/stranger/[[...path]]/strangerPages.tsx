@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 import { JoinDoor } from "@/components/auth/JoinDoor";
+import { PageWords } from "@/components/i18n/PageWords";
 import { strangerRouteFor } from "@/lib/stranger/strangerRoutes";
 import { withTabFromPath } from "@/lib/ui/tabs";
 
@@ -41,8 +42,23 @@ const none = Promise.resolve({});
 const props = <Props,>(value: { params?: Record<string, string>; searchParams?: Promise<Record<string, string | string[] | undefined>> }): Props =>
   ({ params: Promise.resolve(value.params ?? {}), searchParams: value.searchParams ?? none }) as Props;
 
+/**
+ * The folders whose layout hands a browser more words (`PageWords`). A kept
+ * page is drawn outside its folder, so it asks for them here; the pages under
+ * /games ask for their own. `strangerCache.coverage.test.ts` holds this list
+ * to the layouts.
+ */
+export const KEPT_WORDS = ["about", "join", "learn", "privacy", "terms", "thanks"];
+
 /** What a kept address draws, or null for one that is no page (the route says not found). */
 export function strangerPageFor(segments: readonly string[]): Drawn | null {
+  const drawn = pageAt(segments);
+  const [folder] = segments;
+  if (drawn === null || folder === undefined || !KEPT_WORDS.includes(folder)) return drawn;
+  return { ...drawn, page: async () => <PageWords section={folder}>{await drawn.page()}</PageWords> };
+}
+
+function pageAt(segments: readonly string[]): Drawn | null {
   const pathname = `/${segments.join("/")}`;
   if (strangerRouteFor(pathname) === null) return null;
   const [first, second, third] = segments;

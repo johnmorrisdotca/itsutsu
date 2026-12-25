@@ -2,10 +2,11 @@ import { NextRequest } from "next/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { SESSION_COOKIE } from "@/lib/auth/session";
+import { LANGUAGE_HEADER, languageAddress } from "@/lib/i18n/addresses";
 import { SUITE_SERVER_ENV } from "@/lib/suiteServer";
 
 import { ASK_FOR_KEPT_COPY } from "./strangerPath";
-import { strangerRewrite } from "./strangerRewrite";
+import { answerOpenPage } from "./openPageAnswer";
 
 /** The live site: production, on Vercel. Every case below is about the live site unless it says otherwise. */
 beforeEach(() => {
@@ -25,7 +26,7 @@ function ask(path: string, init: { cookie?: string; language?: string; method?: 
 
 /** Where the request was sent, or null when it carried on as it was. */
 function rewrittenTo(request: NextRequest): string | null {
-  const response = strangerRewrite(request);
+  const response = answerOpenPage(request, languageAddress(request.nextUrl.pathname));
   if (response === null) return null;
   const target = response.headers.get("x-middleware-rewrite");
   return target === null ? null : new URL(target).pathname + new URL(target).search;
@@ -70,14 +71,6 @@ describe("anybody who might be more than an ordinary stranger is answered live",
     expect(rewrittenTo(ask("/games/gomoku", { method: "PUT" }))).toBeNull();
   });
 
-  it("answers a reader of Japanese live, however they said so, and a reader who chose English is kept", () => {
-    expect(rewrittenTo(ask("/games/gomoku", { language: "ja-JP,ja;q=0.9,en;q=0.8" }))).toBeNull();
-    expect(rewrittenTo(ask("/games/gomoku", { cookie: "lang=ja" }))).toBeNull();
-    expect(rewrittenTo(ask("/games/gomoku", { cookie: "lang=en; lang-chosen=ja" }))).toBeNull();
-    expect(rewrittenTo(ask("/games/gomoku", { cookie: "lang=en", language: "ja" }))).toBe("/stranger/games/gomoku");
-    expect(rewrittenTo(ask("/games/gomoku", { cookie: "lang=ja; lang-chosen=en" }))).toBe("/stranger/games/gomoku");
-  });
-
   it("answers live a page whose query changes what it says, and ignores a query on one whose does not", () => {
     expect(rewrittenTo(ask("/games?letter=A"))).toBeNull();
     expect(rewrittenTo(ask("/games/cards?kind=puzzle"))).toBeNull();
@@ -97,6 +90,41 @@ describe("anybody who might be more than an ordinary stranger is answered live",
   });
 });
 
+describe("the address alone decides the language", () => {
+  it("answers each language from its own copy", () => {
+    expect(rewrittenTo(ask("/ja"))).toBe("/in/ja");
+    expect(rewrittenTo(ask("/ja/games/gomoku"))).toBe("/in/ja/games/gomoku");
+    expect(rewrittenTo(ask("/ja/about"))).toBe("/in/ja/about");
+    expect(rewrittenTo(ask("/ja/join?next=%2Fplayers"))).toBe("/in/ja/join?next=%2Fplayers");
+  });
+
+  it("takes no notice of a cookie or of what the browser asks for, on either side", () => {
+    for (const said of [{ language: "ja-JP,ja;q=0.9" }, { cookie: "lang=ja" }, { cookie: "lang=en; lang-chosen=ja" }]) {
+      expect(rewrittenTo(ask("/games/gomoku", said)), JSON.stringify(said)).toBe("/stranger/games/gomoku");
+    }
+    expect(rewrittenTo(ask("/ja/games/gomoku", { cookie: "lang=en", language: "en" }))).toBe("/in/ja/games/gomoku");
+  });
+
+  it("answers anybody else in another language from the live page, told the language", () => {
+    for (const request of [ask("/ja/games/gomoku", { cookie: `${SESSION_COOKIE}=x` }), ask("/ja/games?letter=A"), ask("/ja/join", { method: "POST" })]) {
+      expect(rewrittenTo(request)?.split("?")[0]).toBe(languageAddress(request.nextUrl.pathname)?.path);
+      expect(answerOpenPage(request, languageAddress(request.nextUrl.pathname))?.headers.get(`x-middleware-request-${LANGUAGE_HEADER}`)).toBe("ja");
+    }
+  });
+
+  it("tells a plain page it is English, whatever a request claims about itself", () => {
+    const request = ask("/games/gomoku", { cookie: `${SESSION_COOKIE}=x`, language: "ja" });
+    request.headers.set(LANGUAGE_HEADER, "ja");
+    const response = answerOpenPage(request, null);
+    expect(response?.headers.get("x-middleware-rewrite")).toBeNull();
+    expect(response?.headers.get(`x-middleware-request-${LANGUAGE_HEADER}`)).toBe("en");
+  });
+
+  it("leaves a file, the API and a way in alone", () => {
+    for (const path of ["/api/session", "/sw.js", "/art/games/caro.jpg", "/stop/abc"]) expect(answerOpenPage(ask(path), null), path).toBeNull();
+  });
+});
+
 describe("where the copy is not made", () => {
   it("is not made by a dev server, which keeps nothing, unless a request asks", () => {
     vi.stubEnv("NODE_ENV", "development");
@@ -112,10 +140,9 @@ describe("where the copy is not made", () => {
     expect(rewrittenTo(ask("/games", { asks: true }))).toBe("/stranger/games");
   });
 
-  it("cannot be asked for into existence a rule that does not hold: asking changes nothing for a member or a reader of Japanese", () => {
+  it("cannot be asked for into existence a rule that does not hold: asking changes nothing for a member", () => {
     vi.stubEnv("VERCEL", undefined);
     expect(rewrittenTo(ask("/games", { asks: true, cookie: `${SESSION_COOKIE}=x` }))).toBeNull();
-    expect(rewrittenTo(ask("/games", { asks: true, language: "ja" }))).toBeNull();
   });
 
   it("is made on the live site whether or not anybody asks, and the header means nothing there", () => {

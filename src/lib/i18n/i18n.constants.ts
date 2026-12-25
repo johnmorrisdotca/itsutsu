@@ -86,18 +86,10 @@ export const LOCALE_LIST = Object.keys(LOCALES) as readonly Locale[];
 export const DEFAULT_LOCALE: Locale = "en";
 
 /**
- * How a language is asked for, and how it is remembered.
- *
- * A plain word in the query, the way the players page's filter is asked for,
- * and remembered in a cookie by the proxy on the way past — because a Server
- * Component can read a cookie while it renders and cannot set one. See
- * `proxy.ts`, which already does exactly this for the directory filter.
- *
- * The query is deliberately *not* where a page reads the answer from: it is
- * only how a choice is made. Reading it would make the address and the
- * remembered answer two sources for one fact.
+ * The cookie a language chosen by hand is remembered in, for the pages with one
+ * address (`chooseLanguage`). An open page's language is its address, and no
+ * cookie changes it (`addresses.ts`).
  */
-export const LANG_PARAM = "lang";
 export const LANG_COOKIE = "lang";
 
 /** A year: a language is not a thing anybody wants to keep re-choosing. */
@@ -121,15 +113,13 @@ export const LANG_REMEMBER_FOR_SECONDS = 60 * 60 * 24 * 365;
  *
  * So this is a second cookie with one meaning, which is the rule this
  * repository already states for `flipped: false` and for the board's nullable
- * grades. `proxy.ts` sets it beside the other one, on the redirect it was
- * already returning: it reads no database, learns nothing about who is
- * asking, and decides nothing it did not decide before. `currentLocale` is
- * the only thing that reads it — once to answer in the language just picked,
+ * grades. `chooseLanguage` sets it beside the other one. `currentLocale.ts` is
+ * what reads it — once to answer in the language just picked,
  * and once to write that choice onto the account it belongs to.
  *
  * SHORT ON PURPOSE. It has one job on the very next request, and a marker
  * that outlived its click would quietly become a second standing preference,
- * which is the thing it exists to prevent. A minute covers the redirect and
+ * which is the thing it exists to prevent. A minute covers the choice and
  * the page after it with room to spare. A marker still in the jar after that
  * has been acted on already and acting on it again writes nothing — see
  * `sameStored`.

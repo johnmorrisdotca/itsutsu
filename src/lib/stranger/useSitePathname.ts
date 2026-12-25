@@ -13,3 +13,8 @@ import { sitePathOf } from "./strangerPath";
 export function useSitePathname(): string {
   return sitePathOf(usePathname());
 }
+
+/** The address as it stands, language and all, for the one component that must see the language change. */
+export function useAddress(): string {
+  return usePathname();
+}
