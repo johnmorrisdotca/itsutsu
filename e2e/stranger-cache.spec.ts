@@ -77,11 +77,17 @@ test.describe("what a stranger is handed", () => {
     expect(sent.headers()["cache-control"]).toMatch(KEPT);
   });
 
-  test("a reader of Japanese is answered live, in Japanese, and the English copy is not touched", async ({ browser, request }) => {
+  test("a Japanese address is its own copy, and the plain address is English whatever the browser asks for", async ({ browser, request }) => {
     const ja = await japaneseReader(browser);
-    const japanese = await ja.request.get("/games/gomoku/rules");
-    expect(japanese.headers()["cache-control"], "a reader of Japanese was handed a kept copy").toMatch(/private|no-store/);
-    expect(await japanese.text()).toContain('<html lang="ja"');
+    const plain = await ja.request.get("/games/gomoku/rules");
+    expect(plain.headers()["cache-control"]).toMatch(KEPT);
+    expect(await plain.text()).toContain('<html lang="en"');
+    for (const path of ["/ja", "/ja/about", "/ja/games/gomoku/rules"]) {
+      const first = await request.get(path);
+      expect(first.headers()["cache-control"], path).toMatch(KEPT);
+      expect(await first.text(), path).toContain('<html lang="ja"');
+      expect((await request.get(path)).headers()["x-nextjs-cache"], `${path} was drawn again for the second visit`).toBe("HIT");
+    }
     await ja.close();
 
     // And English, right after: the copy is the English one still, and says so.

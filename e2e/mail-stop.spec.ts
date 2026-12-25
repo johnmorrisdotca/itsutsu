@@ -118,8 +118,8 @@ test.describe("stopping email from its own link", () => {
     /*
      * The way back, by clicking. The frame around the page (header, footer, picker) follows the browser, which asks
      * for English here, so the picker shows English as the language it is already in and offers 日本語 to click; once
-     * it has been clicked the frame and the page agree, and English is a click away. Both clicks go through the gate
-     * (a stop link remembers a language like any page), and the page answers each in kind with the same state behind it.
+     * it has been clicked the frame and the page agree, and English is a click away. The page answers each click
+     * in kind, with the same state behind it, and nobody has to be signed in.
      */
     await page.getByTestId("language-picker").locator('[data-locale="ja"]').click();
     await expect(page.getByTestId("language-picker").locator('[data-current="true"]')).toHaveAttribute("data-locale", "ja");

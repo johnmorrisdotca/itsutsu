@@ -231,16 +231,10 @@ test.describe("the pages that stay open", () => {
 
   test("asking for a language cannot open a page the gate shuts", async ({ request }) => {
     /*
-     * The language is remembered by the gate file, because a Server Component
-     * can read a cookie and not set one — so something that runs on the way in
-     * had to do it. AGENTS.md is exact about what that may be: an addition
-     * wraps the `next()` a decision has already ARRIVED at, never the
-     * deciding. This is that rule as a test rather than as a comment.
-     *
-     * Signed out on purpose. Run as the operator these all answer 200 quite
-     * correctly, which is how a check like this passes while proving nothing.
+     * Signed out on purpose. Run as the operator these answer quite otherwise,
+     * which is how a check like this passes while proving nothing.
      */
-    for (const path of ["/players?lang=ja", "/history?lang=ja", "/me?lang=ja"]) {
+    for (const path of ["/ja/players", "/ja/history", "/ja/me", "/ja/games/gomoku/play"]) {
       const response = await request.get(path, { maxRedirects: 0 });
       const to = response.headers()["location"] ?? "";
       expect(`${response.status()} ${to}`, `${path} let a stranger past the door`).toContain("/join");

@@ -349,7 +349,10 @@ test.describe("nothing moves when the language does", () => {
   // An invited browser, whose account is nobody's: see `language.spec.ts`. Every case ends on English, and a failed one is put back below.
   test.use({ storageState: PLAYER_STATE });
   test.afterEach(async ({ page }, info) => {
-    if (info.status !== info.expectedStatus) await page.goto("/about?lang=en");
+    if (info.status === info.expectedStatus) return;
+    await page.goto("/history");
+    await page.getByTestId("language-picker").locator('[data-locale="en"]').click();
+    await expect(page.locator("html")).toHaveAttribute("lang", "en");
   });
 
   /* The tolerances are worth nothing if they would pass anything: a board pushed five pixels has to fail, and a control pushed along its row. */

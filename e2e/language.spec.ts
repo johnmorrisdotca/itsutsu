@@ -37,8 +37,8 @@ test.describe("the language a reader chooses", () => {
    * AS AN INVITED BROWSER, NOT AS THE OPERATOR, and that is a fixture
    * decision rather than tidiness.
    *
-   * These four cases are about the DEVICE half: a cookie set by the gate and
-   * read back by the next render. That is all they were ever about, and while
+   * These cases are about the DEVICE half: a choice made with the picker and
+   * carried to the next page. That is all they were ever about, and while
    * a language lived only in a cookie the identity behind them could not
    * matter — the browser context was thrown away and took the cookie with it.
    *
@@ -66,7 +66,10 @@ test.describe("the language a reader chooses", () => {
    * English, so the next one starts where it says it does.
    */
   test.afterEach(async ({ page }) => {
-    await page.goto("/about?lang=en");
+    // A page with one address, which follows the account; English again, by the picker.
+    await page.goto("/history");
+    await choose(page, "en");
+    await expect(current(page)).toHaveAttribute("data-locale", "en");
   });
 
   test("goes to Japanese and back to English, by clicking and nothing else", async ({ page }) => {
@@ -105,8 +108,8 @@ test.describe("the language a reader chooses", () => {
      * link called "Games" while the site is in Japanese finds nothing — which
      * is a test failing at the one moment its subject is working.
      */
-    await page.getByRole("navigation").locator('a[href="/games"]').first().click();
-    await expect(page).toHaveURL(/\/games$/);
+    await page.getByRole("navigation").locator('a[href="/ja/games"]').first().click();
+    await expect(page).toHaveURL(/\/ja\/games$/);
     await expect(current(page), "the choice did not follow the reader").toHaveAttribute(
       "data-locale",
       "ja",
@@ -116,16 +119,16 @@ test.describe("the language a reader chooses", () => {
     await expect(current(page), "still stuck, one page along").toHaveAttribute("data-locale", "en");
   });
 
-  test("is remembered rather than carried in the address", async ({ page }) => {
-    /*
-     * The language is not part of what a page IS. An address with `?lang=` on
-     * it would be copied, shared and bookmarked, and would then overrule the
-     * language of whoever opened it — so the proxy takes it back out.
-     */
+  test("is the address of an open page, and follows the account on any other", async ({ page }) => {
     await page.goto("/about");
-    await page.getByTestId("language-picker").locator('[data-locale="ja"]').click();
+    await choose(page, "ja");
+    await expect(page).toHaveURL(/\/ja\/about$/);
+    // The plain address is the English one, whatever has been chosen.
+    await page.goto("/about");
+    await expect(current(page)).toHaveAttribute("data-locale", "en");
+    await page.goto("/history");
     await expect(current(page)).toHaveAttribute("data-locale", "ja");
-    expect(page.url(), "the address kept the language on it").not.toContain("lang=");
+    expect(page.url()).toMatch(/\/history$/);
   });
 
   test("does not un-narrow a page that was narrowed", async ({ page }) => {
@@ -191,7 +194,7 @@ test.describe("a member's language, on every device they sign in on", () => {
   test("follows them to a device that has never been told anything", async ({ browser, baseURL }) => {
     const member = freshMember();
     const here = await device(browser, baseURL ?? "", member);
-    await here.page.goto("/about");
+    await here.page.goto("/history");
     await expect(current(here.page)).toHaveAttribute("data-locale", "en");
     await choose(here.page, "ja");
     await expect(current(here.page), "choosing 日本語 did nothing").toHaveAttribute("data-locale", "ja");
@@ -205,18 +208,18 @@ test.describe("a member's language, on every device they sign in on", () => {
 
     /*
      * THE CASE THE TICKET IS FOR. Another device, signed in as the same
-     * member: its own context, its own cookie jar with no language in it, no
-     * `?lang=` in the address, and a browser that asks for English. Japanese
+     * member: its own context, its own cookie jar with no language in it, nothing
+     * in the address, and a browser that asks for English. Japanese
      * can only have come from the account.
      */
     const there = await device(browser, baseURL ?? "", member);
-    await there.page.goto("/about");
+    await there.page.goto("/history");
     await expect(
       current(there.page),
       "a second device did not speak the language the member chose",
     ).toHaveAttribute("data-locale", "ja");
     await expect(there.page.locator("html")).toHaveAttribute("lang", "ja");
-    expect(there.page.url(), "the second device asked for a language").not.toContain("lang=");
+    expect(there.page.url(), "the second device asked for a language").toMatch(/\/history$/);
 
     await here.context.close();
     await there.context.close();
@@ -245,7 +248,7 @@ test.describe("a member's language, on every device they sign in on", () => {
      */
     const member = freshMember();
     const here = await device(browser, baseURL ?? "", member);
-    await here.page.goto("/about");
+    await here.page.goto("/history");
     await choose(here.page, "ja");
     await expect(current(here.page)).toHaveAttribute("data-locale", "ja");
 
@@ -254,7 +257,7 @@ test.describe("a member's language, on every device they sign in on", () => {
     expect(keptOn(await keptPreferences(member.email)), "the way back reached nothing").toBe("en");
 
     const there = await device(browser, baseURL ?? "", member, { locale: "ja-JP" });
-    await there.page.goto("/about");
+    await there.page.goto("/history");
     await expect(
       current(there.page),
       "a device asking for Japanese was not brought back by the account",
@@ -278,7 +281,7 @@ test.describe("a member's language, on every device they sign in on", () => {
      */
     const member = freshMember();
     const here = await device(browser, baseURL ?? "", member);
-    await here.page.goto("/about");
+    await here.page.goto("/history");
     await choose(here.page, "ja");
     await expect(current(here.page)).toHaveAttribute("data-locale", "ja");
 
@@ -286,7 +289,7 @@ test.describe("a member's language, on every device they sign in on", () => {
     await stale.context.addCookies([
       { name: "lang", value: "en", url: baseURL ?? "", httpOnly: true, sameSite: "Lax" },
     ]);
-    await stale.page.goto("/about");
+    await stale.page.goto("/history");
     await expect(
       current(stale.page),
       "a year-old cookie beat the language the member chose",
@@ -304,7 +307,7 @@ test.describe("a member's language, on every device they sign in on", () => {
      */
     const member = freshMember();
     const here = await device(browser, baseURL ?? "", member);
-    await here.page.goto("/about");
+    await here.page.goto("/history");
     await choose(here.page, "ja");
     await expect(current(here.page)).toHaveAttribute("data-locale", "ja");
 
@@ -318,6 +321,41 @@ test.describe("a member's language, on every device they sign in on", () => {
 
     await here.context.close();
     await stranger.close();
+  });
+});
+
+/**
+ * ONE ADDRESS A LANGUAGE. A stranger is read to in the language of the address
+ * they are at, sent nowhere, and offered their own in one line.
+ */
+test.describe("an open page's address", () => {
+  test.use({ storageState: { cookies: [], origins: [] } });
+
+  test("says the language, and names the page's other addresses", async ({ page }) => {
+    await page.goto("/ja/games/gomoku");
+    await expect(page.locator("html")).toHaveAttribute("lang", "ja");
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://itsutsu.com/ja/games/gomoku");
+    await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute("href", "https://itsutsu.com/games/gomoku");
+    await expect(page.locator('link[rel="alternate"][hreflang="ja"]')).toHaveAttribute("href", "https://itsutsu.com/ja/games/gomoku");
+    await expect(page.locator('link[rel="alternate"][hreflang="x-default"]')).toHaveAttribute("href", "https://itsutsu.com/games/gomoku");
+  });
+
+  test("offers a Japanese browser its own language on the English page, and takes it there only when pressed", async ({ browser, baseURL }) => {
+    const context = await browser.newContext({ baseURL: baseURL ?? "", locale: "ja-JP", storageState: { cookies: [], origins: [] } });
+    const page = await context.newPage();
+    await page.goto("/about");
+    await expect(page.locator("html")).toHaveAttribute("lang", "en");
+    const offer = page.getByTestId("language-offer");
+    await expect(offer).toHaveText("このページを日本語で読む");
+    await offer.locator("a").click();
+    await expect(page).toHaveURL(/\/ja\/about$/);
+    await expect(page.locator("html")).toHaveAttribute("lang", "ja");
+    await expect(page.getByTestId("language-offer")).toHaveCount(0);
+    // A choice made is not asked about again.
+    await page.goto("/about");
+    await expect(page.locator("html")).toHaveAttribute("lang", "en");
+    await expect(page.getByTestId("language-offer")).toHaveCount(0);
+    await context.close();
   });
 });
 

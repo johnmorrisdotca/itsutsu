@@ -113,7 +113,7 @@ test.describe("the account menu", () => {
    * cache full of the old one.
    */
   test("keeps the menu open when a language is chosen, and when it is chosen back", async ({ page }) => {
-    await page.goto("/games");
+    await page.goto("/history");
     await ready(page, "account-menu");
     await page.getByTestId("account-menu-button").click();
     const panel = page.getByTestId("account-menu-panel");
@@ -123,9 +123,9 @@ test.describe("the account menu", () => {
     await expect(picker.locator("[data-current=true]")).toHaveAttribute("data-locale", "ja");
     await expect(panel).toBeVisible();
     await expect(panel.getByTestId("admin-link")).toHaveText("管理");
-    await expect(page).toHaveURL(/\/games$/);
+    await expect(page).toHaveURL(/\/history$/);
     await panel.getByTestId("about-link").click();
-    await expect(page).toHaveURL(/\/about$/);
+    await expect(page).toHaveURL(/\/ja\/about$/);
     await ready(page, "account-menu");
     await page.getByTestId("account-menu-button").click();
     // The page reached by a real link was rendered in the chosen language, not from a cache of the old one.
@@ -147,7 +147,7 @@ test.describe("the account menu", () => {
    * the browser's hyphenation follow.
    */
   test("goes to Japanese, back to English and to Japanese again, by clicking, with the menu staying open", async ({ page }) => {
-    await page.goto("/games");
+    await page.goto("/history");
     await ready(page, "account-menu");
     await page.getByTestId("account-menu-button").click();
     const panel = page.getByTestId("account-menu-panel");
@@ -168,6 +168,21 @@ test.describe("the account menu", () => {
     await picker.locator("[data-locale=en]").click();
     await expect(page.locator("html")).toHaveAttribute("lang", "en");
     await expect(panel.getByTestId("admin-link")).toHaveText("Admin");
+  });
+
+  // An open page has an address for each language, so choosing one goes there, and the menu is shut by the move.
+  test("takes an open page to its address in the language chosen, and back", async ({ page }) => {
+    await page.goto("/games");
+    await ready(page, "account-menu");
+    await page.getByTestId("account-menu-button").click();
+    await page.getByTestId("menu-language-picker").locator("[data-locale=ja]").click();
+    await expect(page).toHaveURL(/\/ja\/games$/);
+    await expect(page.locator("html")).toHaveAttribute("lang", "ja");
+    await ready(page, "account-menu");
+    await page.getByTestId("account-menu-button").click();
+    await page.getByTestId("menu-language-picker").locator("[data-locale=en]").click();
+    await expect(page).toHaveURL(/\/games$/);
+    await expect(page.locator("html")).toHaveAttribute("lang", "en");
   });
 
   test("offers About, the Profile tab and the Settings tab, and points at its trigger", async ({ page }) => {

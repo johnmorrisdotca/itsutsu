@@ -246,7 +246,7 @@ test.describe("the replay's other conditions", () => {
   });
 
   test("is in Japanese for a reader of Japanese: the controls and the move are said in it", async ({ page }) => {
-    const practice = await openStep(page, "yellowFace", `${AT}?lang=ja`);
+    const practice = await openStep(page, "yellowFace", `/ja${AT}`);
     await practice.getByTestId("cube-practice-turn").click();
     await expect(practice).toHaveAttribute("data-lesson-at", "1");
     await expect(practice.getByTestId("cube-step-back")).toContainText("戻る");
