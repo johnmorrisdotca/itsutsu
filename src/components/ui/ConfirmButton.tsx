@@ -1,8 +1,8 @@
 "use client";
 
 import { useState, type ReactNode } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 
 import { Button } from "./Controls";
@@ -64,7 +64,7 @@ export function ConfirmButton({
   /** Names three things: the button, the panel, and the answer. */
   testId: string;
 }) {
-  const speaker = useSpeaker();
+  const speaker: Translator = useTranslations();
   const [asking, setAsking] = useState(false);
   /*
    * WHY THE TRIGGER CARRIES A READY MARK.
@@ -143,7 +143,7 @@ export function ConfirmButton({
           {confirm}
         </Button>
         <Button onClick={() => say(ASKING.dismissed)} data-testid={`${testId}-no`}>
-          {cancel ?? speaker.say("ending.leaveIt")}
+          {cancel ?? speaker("ending.leaveIt")}
         </Button>
       </div>
     </div>

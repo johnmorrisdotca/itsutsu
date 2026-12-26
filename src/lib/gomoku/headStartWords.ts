@@ -1,4 +1,5 @@
-import type { Speaker } from "../i18n/i18n";
+import type { Say } from "../i18n/messages.types";
+import { countValues } from "../i18n/formats";
 
 import { stoneName } from "./seatWords";
 import { TRADITIONAL_HEAD_START_DISPLAY } from "./headStartNames.constants";
@@ -16,8 +17,8 @@ import type { HeadStart } from "./gomoku.types";
 export { HEAD_START_DISPLAY, TRADITIONAL_HEAD_START_DISPLAY } from "./headStartNames.constants";
 
 /** "1 free turn", "3 free turns", "先行3手". */
-export function freeTurnsWords(turns: number, say: Speaker): string {
-  return say.count("headstart.freeTurn", turns);
+export function freeTurnsWords(turns: number, say: Say): string {
+  return say("headstart.freeTurn", { ...countValues(say.locale, turns) });
 }
 
 /**
@@ -25,13 +26,13 @@ export function freeTurnsWords(turns: number, say: Speaker): string {
  * stones" — or null for an even game. The same shape as `describeHandicap`'s
  * "Black handicap: no double three", so the two read as one kind of fact.
  */
-export function describeHeadStart(settings: { variant: string; headStart?: HeadStart | null }, say: Speaker): string | null {
+export function describeHeadStart(settings: { variant: string; headStart?: HeadStart | null }, say: Say): string | null {
   if (!hasHeadStart(settings)) return null;
   const { stone, freeTurns, traditional } = headStartOf(settings);
   if (stone === null) return null;
   const parts: string[] = [];
   if (freeTurns > 0) parts.push(freeTurnsWords(freeTurns, say));
   const kind = traditionalKind(settings.variant);
-  if (kind !== null && traditional > 0) parts.push(say.count(TRADITIONAL_HEAD_START_DISPLAY[kind].count, traditional));
-  return say.say("headstart.described", { colour: stoneName(say, stone), parts: say.joined(parts) });
+  if (kind !== null && traditional > 0) parts.push(say(TRADITIONAL_HEAD_START_DISPLAY[kind].count, { ...countValues(say.locale, traditional) }));
+  return say("headstart.described", { colour: stoneName(say, stone), parts: say.joined(parts) });
 }

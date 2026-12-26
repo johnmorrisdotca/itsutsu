@@ -99,11 +99,11 @@ describe("who a notice is written to", () => {
 describe("the rows a member chooses from", () => {
   it("gives every kind the words each door needs, in both languages, and a row in the registry", async () => {
     const { MAIL_KINDS: kinds } = await import("./mailStop");
-    const { speaker } = await import("@/lib/i18n/i18n");
+    const { translatorFor } = await import("@/lib/i18n/translations");
     for (const kind of STOP_KIND_LIST) {
       const row = kinds[kind];
       for (const locale of COPY_LOCALES) {
-        expect(speaker(locale).say(row.words).trim().length, `${kind} is missing words in ${locale}`).toBeGreaterThan(0);
+        expect(translatorFor(locale)(row.words).trim().length, `${kind} is missing words in ${locale}`).toBeGreaterThan(0);
       }
       expect(PREFERENCE_SPECS).toHaveProperty([row.preference]);
     }

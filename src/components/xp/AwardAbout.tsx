@@ -1,10 +1,11 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import Link from "@/components/ui/Link";
 
 import { GameName } from "@/components/games/GameName";
 import { GameThumb } from "@/components/games/GameThumb";
 import { PlayerName } from "@/components/players/PlayerName";
 import { familyPath, matchPath } from "@/lib/gomoku/slugs";
-import { speaker } from "@/lib/i18n/i18n";
+
 import { playerPath } from "@/lib/rating/playerKey";
 
 import type { AwardAboutProps } from "./xp.types";
@@ -23,7 +24,7 @@ import type { AwardAboutProps } from "./xp.types";
  * saying so in the markup is what keeps the exception from looking identical to
  * an oversight.
  */
-export function AwardAbout({ about, whose, say = speaker("en") }: AwardAboutProps) {
+export function AwardAbout({ about, whose, say = translatorFor("en") }: AwardAboutProps) {
   const yours = whose === "yours";
 
   if (about.of === "game") {
@@ -40,9 +41,9 @@ export function AwardAbout({ about, whose, say = speaker("en") }: AwardAboutProp
       return (
         <span
           className="text-muted"
-          title={say.say(yours ? "xp.about.matchGoneYours" : "xp.about.matchGoneTheirs")}
+          title={say(yours ? "xp.about.matchGoneYours" : "xp.about.matchGoneTheirs")}
         >
-          {say.say("xp.about.matchGone")}
+          {say("xp.about.matchGone")}
         </span>
       );
     }
@@ -58,7 +59,7 @@ export function AwardAbout({ about, whose, say = speaker("en") }: AwardAboutProp
         <GameName variant={about.variant} />
         <span className="text-muted"> · </span>
         <Link href={matchPath(about.variant, about.gameId)} className="underline underline-offset-4">
-          {say.say("xp.about.thatMatch")}
+          {say("xp.about.thatMatch")}
         </Link>
       </>
     );
@@ -76,7 +77,7 @@ export function AwardAbout({ about, whose, say = speaker("en") }: AwardAboutProp
      * that are PHRASES rather than names: "that match", "your rival".
      */
     return about.through === null ? (
-      <span title={say.say("xp.about.familyRenamed")}>{about.title}</span>
+      <span title={say("xp.about.familyRenamed")}>{about.title}</span>
     ) : (
       <Link href={familyPath(about.through)} className="underline-offset-2 hover:underline">
         {about.title}
@@ -94,10 +95,10 @@ export function AwardAbout({ about, whose, say = speaker("en") }: AwardAboutProp
        * has one and this one does not.
        */
       <Link href={playerPath("", about.memberId)} className="underline underline-offset-4">
-        {say.say("xp.about.theirPage")}
+        {say("xp.about.theirPage")}
       </Link>
     ) : (
-      <PlayerName name={about.name} memberId={about.memberId} fallback={say.say("xp.about.aBot")} />
+      <PlayerName name={about.name} memberId={about.memberId} fallback={say("xp.about.aBot")} />
     );
   }
 
@@ -108,7 +109,7 @@ export function AwardAbout({ about, whose, say = speaker("en") }: AwardAboutProp
         <GameName variant={about.variant} />
         <span className="text-muted"> · </span>
         <Link href={playerPath("", about.memberId)} className="underline underline-offset-4">
-          {say.say(yours ? "xp.about.yourRival" : "xp.about.theirRival")}
+          {say(yours ? "xp.about.yourRival" : "xp.about.theirRival")}
         </Link>
       </>
     );
@@ -116,7 +117,7 @@ export function AwardAbout({ about, whose, say = speaker("en") }: AwardAboutProp
 
   if (about.of === "words") {
     return about.stale === true ? (
-      <span className="text-muted" title={say.say("xp.about.stale")}>
+      <span className="text-muted" title={say("xp.about.stale")}>
         {about.said}
       </span>
     ) : (
@@ -125,7 +126,7 @@ export function AwardAbout({ about, whose, say = speaker("en") }: AwardAboutProp
   }
 
   if (about.of === "race") {
-    return <span className="text-muted">{say.say("xp.about.race")}</span>;
+    return <span className="text-muted">{say("xp.about.race")}</span>;
   }
 
   // Nothing to point at, said as nothing rather than as a link back to the

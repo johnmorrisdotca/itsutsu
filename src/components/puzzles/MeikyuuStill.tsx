@@ -1,8 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { loadMeikyuuPackage, MEIKYUU_LOOK } from "@/lib/puzzles/meikyuu/browser";
 import { decodeWay } from "@/lib/puzzles/meikyuu/steps";
 
@@ -57,7 +56,7 @@ function FlatStill({
   /** A picture, for the set-up's preview: a solid takes no input at all, so the page scrolls over it. A flat maze is always one. */
   picture?: boolean;
 }) {
-  const { locale } = useSpeaker();
+  const { locale } = usePageTranslations();
   const { column, stand: measured } = useStand(tall && fixed === undefined);
   const stand: MeikyuuStand = !tall ? "square" : (fixed ?? measured);
   const [drawn, setDrawn] = useState<{ code: string; svg: string } | null>(null);

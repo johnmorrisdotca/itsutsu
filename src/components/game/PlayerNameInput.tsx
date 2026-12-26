@@ -1,10 +1,10 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { useEffect, useId, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 
 import type { PlayerSuggestion } from "@/lib/history/gameHistory.types";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /** Long enough that typing does not fire a request per keystroke. */
 const DEBOUNCE_MS = 180;
@@ -33,7 +33,7 @@ export function PlayerNameInput({
   className: string;
   onChange: (name: string) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const listId = useId();
   const query = value.trim();
   const [settled, setSettled] = useState("");
@@ -78,7 +78,7 @@ export function PlayerNameInput({
       <datalist id={listId}>
         {visible.map((suggestion) => (
           <option key={suggestion.name} value={suggestion.name}>
-            {say.count("count.gamePlayed", suggestion.games)}
+            {say("count.gamePlayed", { ...countValues(say.locale, suggestion.games) })}
           </option>
         ))}
       </datalist>

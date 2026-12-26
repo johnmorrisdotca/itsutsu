@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import Link from "@/components/ui/Link";
 
 import {
@@ -8,7 +9,6 @@ import {
   type DirectoryFilter,
   type DirectoryWho,
 } from "@/lib/rating/directoryFilter";
-import type { Speaker } from "@/lib/i18n/i18n";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { SHOW_EVERYBODY_HREF } from "@/lib/rating/rememberedFilter";
 
@@ -47,8 +47,8 @@ function without(filter: DirectoryFilter, one: Narrowing): DirectoryFilter {
   return one === "settled" ? { ...filter, settled: false } : { ...filter, active: false };
 }
 
-function chipName(filter: DirectoryFilter, one: Narrowing, say: Speaker): string {
-  return one === "who" ? say.pairName(WHO_DISPLAY[filter.who].label, WHO_DISPLAY[filter.who].kanji).text : say.say(NARROWING_WORDS[one].chip);
+function chipName(filter: DirectoryFilter, one: Narrowing, say: Say): string {
+  return one === "who" ? say.pairName(WHO_DISPLAY[filter.who].label, WHO_DISPLAY[filter.who].kanji).text : say(NARROWING_WORDS[one].chip);
 }
 
 /** The sentence an empty list prints: who nobody here is. */
@@ -59,17 +59,17 @@ const NOBODY = {
   [DIRECTORY_WHO.everyone]: { bare: "players.nobodyAny", where: "players.nobodyAnyWhere" },
 } as const satisfies Record<DirectoryWho, { bare: PhraseKey; where: PhraseKey }>;
 
-function nobodyWho(filter: DirectoryFilter, say: Speaker): string {
+function nobodyWho(filter: DirectoryFilter, say: Say): string {
   const clauses = [
-    ...(filter.settled ? [say.say(NARROWING_WORDS.settled.clause)] : []),
-    ...(filter.active ? [say.say(NARROWING_WORDS.active.clause, { days: say.number(AWAY_AFTER_DAYS) })] : []),
+    ...(filter.settled ? [say(NARROWING_WORDS.settled.clause)] : []),
+    ...(filter.active ? [say(NARROWING_WORDS.active.clause, { days: say.number(AWAY_AFTER_DAYS) })] : []),
   ];
   const words = NOBODY[filter.who];
-  return clauses.length === 0 ? say.say(words.bare) : say.say(words.where, { clauses: say.list(clauses) });
+  return clauses.length === 0 ? say(words.bare) : say(words.where, { clauses: say.list(clauses) });
 }
 
 type NarrowingProps = {
-  say: Speaker;
+  say: Say;
   filter: DirectoryFilter;
   /** The address as it stands, so taking one narrowing off keeps the rest. */
   query: string;
@@ -83,16 +83,16 @@ export function DirectoryNarrowed({ say, filter, query, rememberedWho }: Narrowi
   if (on.length === 0) return null;
   return (
     <p className="flex flex-wrap items-center gap-2 text-xs text-muted" data-testid="directory-narrowed">
-      <span>{say.say("players.filteredBy")}</span>
+      <span>{say("players.filteredBy")}</span>
       {on.map((one) => (
         <span key={one} className={`${FILTER_CHIP} ${FILTER_CHIP_OFF} inline-flex items-center gap-1.5`}>
           <span className="text-ink">{chipName(filter, one, say)}</span>
           {one === "who" && rememberedWho !== null ? (
-            <span data-testid="narrowed-remembered">({say.say(NARROWING_WORDS.remembered)})</span>
+            <span data-testid="narrowed-remembered">({say(NARROWING_WORDS.remembered)})</span>
           ) : null}
           <Link
             href={filterBarHref(without(filter, one), query)}
-            aria-label={say.say("players.removeChip", { name: chipName(filter, one, say) })}
+            aria-label={say("players.removeChip", { name: chipName(filter, one, say) })}
             className="px-0.5 text-ink hover:text-ink-soft"
             data-testid={`narrowed-off-${one}`}
           >
@@ -123,7 +123,7 @@ export function DirectoryEmpty({ say, filter, query }: Omit<NarrowingProps, "rem
               className="underline underline-offset-4"
               data-testid={`narrowed-off-${one}`}
             >
-              {say.say("players.removeChip", { name: chipName(filter, one, say) })}
+              {say("players.removeChip", { name: chipName(filter, one, say) })}
             </Link>
           ))}
           {/*
@@ -133,7 +133,7 @@ export function DirectoryEmpty({ say, filter, query }: Omit<NarrowingProps, "rem
             to remove, and appear to do nothing at all.
           */}
           <Link href={SHOW_EVERYBODY_HREF} className="underline underline-offset-4" data-testid="directory-clear">
-            {say.say("players.showEveryone")}
+            {say("players.showEveryone")}
           </Link>
         </span>
       )}

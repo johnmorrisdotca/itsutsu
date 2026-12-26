@@ -7,16 +7,16 @@ import { PlayerName } from "@/components/players/PlayerName";
 import { PANEL_CLASS } from "@/components/ui/ui.constants";
 import { findMembersByNames } from "@/lib/auth/members";
 import { currentReader } from "@/lib/auth/currentReader";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { SITE_NAME } from "@/lib/i18n/siteName";
-import { weave } from "@/lib/i18n/weave";
+
 import { CONTACT_ADDRESS } from "@/lib/mail/mail.constants";
 import { playerKey } from "@/lib/rating/playerKey";
 import { BETA_TESTERS, communitiesSaid } from "@/lib/thanks/testers";
 import { nameTagsOf } from "@/lib/xp/nameTagsOf";
 
 export async function generateMetadata() {
-  return { title: titleWithKanji(await currentSpeaker(), "auth.thanks.title", "感謝") };
+  return { title: titleWithKanji(await currentTranslations(), "auth.thanks.title", "感謝") };
 }
 
 /**
@@ -46,7 +46,7 @@ export async function generateMetadata() {
  * names will go and how to be among them, which is the page's second job.
  */
 export default async function ThanksPage() {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const reader = await currentReader();
   const members = reader.signedIn ? await findMembersByNames(BETA_TESTERS.map((tester) => tester.name)) : null;
   // The flag, badge and level beside each name, as on every list.
@@ -54,13 +54,13 @@ export default async function ThanksPage() {
   return (
     <Page>
       <SiteHeader />
-      <PageTitle title={say.say("auth.thanks.title")} kanji="感謝" lead={say.say("auth.thanks.lead", { site: SITE_NAME })} />
+      <PageTitle title={say("auth.thanks.title")} kanji="感謝" lead={say("auth.thanks.lead", { site: SITE_NAME })} />
 
       <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="thanks-testers">
-        <SectionHeading title={say.say("auth.thanks.testers")} kanji="試験協力者" />
+        <SectionHeading title={say("auth.thanks.testers")} kanji="試験協力者" />
         {BETA_TESTERS.length === 0 ? (
           <p className="text-sm text-muted" data-testid="thanks-empty">
-            {say.say("auth.thanks.empty")}
+            {say("auth.thanks.empty")}
           </p>
         ) : (
           <ul className="flex flex-col divide-y divide-rule">
@@ -77,8 +77,8 @@ export default async function ThanksPage() {
                   ) : (
                     <span data-testid="thanks-tester-name">{tester.name}</span>
                   )}
-                  {tester.from ? <span className="text-xs font-normal text-muted">{say.say("auth.thanks.from", { place: tester.from })}</span> : null}
-                  <span className="text-xs font-normal text-muted">{say.say("auth.thanks.since", { when: tester.since })}</span>
+                  {tester.from ? <span className="text-xs font-normal text-muted">{say("auth.thanks.from", { place: tester.from })}</span> : null}
+                  <span className="text-xs font-normal text-muted">{say("auth.thanks.since", { when: tester.since })}</span>
                 </span>
                 <span className="text-sm text-muted">{tester.helped}</span>
               </li>
@@ -94,24 +94,24 @@ export default async function ThanksPage() {
         more beta testers."
       */}
       <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="thanks-join" id="join">
-        <SectionHeading title={say.say("auth.thanks.join")} kanji="協力募集" />
+        <SectionHeading title={say("auth.thanks.join")} kanji="協力募集" />
         <BetaAsk signedIn={reader.signedIn} testId="thanks-join" />
       </section>
 
       <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="thanks-communities">
-        <SectionHeading title={say.say("auth.thanks.older")} kanji="先達" />
-        <p className="text-sm leading-relaxed text-ink-soft">{say.say("auth.thanks.olderBody", { sites: communitiesSaid(say) })}</p>
+        <SectionHeading title={say("auth.thanks.older")} kanji="先達" />
+        <p className="text-sm leading-relaxed text-ink-soft">{say("auth.thanks.olderBody", { sites: communitiesSaid(say) })}</p>
       </section>
 
       <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="thanks-how">
-        <SectionHeading title={say.say("auth.thanks.how")} kanji="掲載" />
+        <SectionHeading title={say("auth.thanks.how")} kanji="掲載" />
         <p className="text-sm leading-relaxed text-ink-soft">
-          {weave(say.say("auth.thanks.howBody"), {
-            mail: (
+          {say.rich("auth.thanks.howBody", {
+            mail: () => (
               <a href={`mailto:${CONTACT_ADDRESS}`} className="underline underline-offset-4" data-testid="thanks-mail">
                 {CONTACT_ADDRESS}
               </a>
-            ),
+            )
           })}
         </p>
       </section>

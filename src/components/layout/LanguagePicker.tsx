@@ -1,8 +1,7 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { addressFor, isOpenPage } from "@/lib/i18n/addresses";
 import { chooseLanguage } from "@/lib/i18n/chooseLanguage";
 import type { LanguageOption } from "@/lib/i18n/i18n.types";
@@ -61,7 +60,7 @@ export function LanguagePicker({
 }) {
   const pathname = useSitePathname();
   const params = useSearchParams();
-  const say = useSpeaker();
+  const say = usePageTranslations();
 
   if (options.length < 2) return null;
 

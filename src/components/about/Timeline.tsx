@@ -1,4 +1,4 @@
-import type { Speaker } from "@/lib/i18n/i18n";
+import type { Say } from "@/lib/i18n/messages.types";
 
 import type { TimelineEvent, TimelineProps, Verdict } from "./about.types";
 
@@ -13,7 +13,7 @@ const DOT = 6;
  * follows the page's type and colours; the lanes are set by hand in the data
  * because a chart with six labels does not need a layout engine.
  */
-export function Timeline({ say, from, to, step, events, caption, label, verdicts = false }: TimelineProps & { say: Speaker }) {
+export function Timeline({ say, from, to, step, events, caption, label, verdicts = false }: TimelineProps & { say: Say }) {
   const deepest = Math.max(...events.map((e) => Math.abs(e.lane)));
   const height = AXIS_Y + LANE * deepest + 40 + (verdicts ? 18 : 0);
   const x = (year: number) => PAD + ((year - from) / (to - from)) * (WIDTH - PAD * 2);
@@ -86,11 +86,11 @@ function Dot({ cx, cy, verdict }: { cx: number; cy: number; verdict?: Verdict })
   );
 }
 
-function Legend({ y, say }: { y: number; say: Speaker }) {
+function Legend({ y, say }: { y: number; say: Say }) {
   const items: { verdict: Verdict; text: string }[] = [
-    { verdict: "first", text: say.say("about.legendFirst") },
-    { verdict: "second", text: say.say("about.legendSecond") },
-    { verdict: "draw", text: say.say("about.legendDraw") },
+    { verdict: "first", text: say("about.legendFirst") },
+    { verdict: "second", text: say("about.legendSecond") },
+    { verdict: "draw", text: say("about.legendDraw") },
   ];
   return (
     <g>

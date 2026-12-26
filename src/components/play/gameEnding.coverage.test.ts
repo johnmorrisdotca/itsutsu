@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 
@@ -5,8 +6,9 @@ import { describe, expect, it } from "vitest";
 
 import { code } from "@/components/games/sourceScan";
 
-import { GAME_ENDING_COPY } from "./gameEnding.constants";
+import { gameEndingCopy } from "./gameEnding.constants";
 
+const GAME_ENDING_COPY = gameEndingCopy(translatorFor("en"));
 /**
  * EVERY GAME IN PROGRESS OFFERS THE SAME CONTROLS: Continue and New game on its
  * front door, Resign (or Give up) and New game under its board.

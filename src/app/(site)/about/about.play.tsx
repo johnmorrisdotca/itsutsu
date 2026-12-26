@@ -1,8 +1,9 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { FigureTable } from "@/components/about/FigureTable";
 import { Screenshot, ScreenshotRow } from "@/components/about/Screenshot";
 import { BOARD_THEMES } from "@/components/board/Board.constants";
 import { themeName } from "@/components/board/boardNames";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { MATCH_SIZES } from "@/lib/history/liveMatch";
 import { MESSAGE_MAX } from "@/lib/history/reactions.constants";
 import { INBOX_KEEP_DAYS } from "@/lib/inbox/inbox.constants";
@@ -31,46 +32,46 @@ import { shot } from "./about.shots";
 const PAIRED = MATCH_SIZES.filter((size) => size > 1);
 
 /** "two, four or six", from the sizes a paired match allows: words for English, numerals for Japanese. */
-const spoken = (say: Speaker, sizes: readonly number[]): string => say.list(sizes.map((size) => say.words(size)));
+const spoken = (say: Say, sizes: readonly number[]): string => say.list(sizes.map((size) => say.words(size)));
 
-export const boardSection = (say: Speaker): AboutSection => ({
+export const boardSection = (say: Say): AboutSection => ({
   id: "board",
-  title: say.say("about.board.title"),
+  title: say("about.board.title"),
   chapter: ABOUT_CHAPTERS.play,
   kanji: "盤上",
   paragraphs: [
     rich(say, "about.board.a"),
     rich(say, "about.board.b"),
-    rich(say, "about.board.c", { hello: say.say("played.quickHello"), noRush: say.say("played.quickNoRush") }),
+    rich(say, "about.board.c", { hello: say("played.quickHello"), noRush: say("played.quickNoRush") }),
     rich(say, "about.board.d", { themes: say.list((Object.keys(BOARD_THEMES) as (keyof typeof BOARD_THEMES)[]).map((theme) => themeName(say, theme).label)) }),
     rich(say, "about.board.e"),
   ],
   figures: {
     0: <ScreenshotRow shots={[shot(say, "boardDesk"), shot(say, "boardPhone")]} caption={rich(say, "about.board.shotA")} />,
     2: <Screenshot {...shot(say, "vsComputer")} caption={rich(say, "about.board.shotB")} />,
-    4: <Screenshot {...shot(say, "setUp")} caption={say.say("about.board.shotC")} />,
+    4: <Screenshot {...shot(say, "setUp")} caption={say("about.board.shotC")} />,
   },
 });
 
-const controls = (say: Speaker) => (
+const controls = (say: Say) => (
   <FigureTable
-    head={[say.say("about.replay.headControl"), say.say("about.replay.headDoes")]}
+    head={[say("about.replay.headControl"), say("about.replay.headDoes")]}
     rows={[
-      [say.say("about.replay.slider"), say.say("about.replay.sliderDoes")],
-      [say.say("about.replay.steps"), say.say("about.replay.stepsDoes")],
-      [say.say("about.replay.list"), say.say("about.replay.listDoes")],
-      [say.say("about.replay.fork"), say.say("about.replay.forkDoes")],
-      [mosaicWords(say).openLabel, say.say("about.replay.pictureDoes")],
-      [say.say("about.replay.sgf"), say.say("about.replay.sgfDoes")],
-      [say.say("about.replay.applause"), say.say("about.replay.applauseDoes")],
+      [say("about.replay.slider"), say("about.replay.sliderDoes")],
+      [say("about.replay.steps"), say("about.replay.stepsDoes")],
+      [say("about.replay.list"), say("about.replay.listDoes")],
+      [say("about.replay.fork"), say("about.replay.forkDoes")],
+      [mosaicWords(say).openLabel, say("about.replay.pictureDoes")],
+      [say("about.replay.sgf"), say("about.replay.sgfDoes")],
+      [say("about.replay.applause"), say("about.replay.applauseDoes")],
     ]}
-    caption={say.say("about.replay.controls")}
+    caption={say("about.replay.controls")}
   />
 );
 
-export const replaySection = (say: Speaker): AboutSection => ({
+export const replaySection = (say: Say): AboutSection => ({
   id: "replay",
-  title: say.say("about.replay.title"),
+  title: say("about.replay.title"),
   chapter: ABOUT_CHAPTERS.play,
   kanji: "再生",
   paragraphs: [rich(say, "about.replay.a"), rich(say, "about.replay.b")],
@@ -80,7 +81,7 @@ export const replaySection = (say: Speaker): AboutSection => ({
   },
 });
 
-export const pictureSection = (say: Speaker): AboutSection => {
+export const pictureSection = (say: Say): AboutSection => {
   const words = mosaicWords(say);
   const landscape = shapeWords(say, "landscape");
   const portrait = shapeWords(say, "portrait");
@@ -88,7 +89,7 @@ export const pictureSection = (say: Speaker): AboutSection => {
   const inSentence = (label: string) => (say.locale === "en" ? label.toLowerCase() : label);
   return {
     id: "picture",
-    title: say.say("about.picture.title"),
+    title: say("about.picture.title"),
     chapter: ABOUT_CHAPTERS.play,
     kanji: MOSAIC_COPY.kanji,
     paragraphs: [
@@ -111,34 +112,34 @@ export const pictureSection = (say: Speaker): AboutSection => {
   };
 };
 
-const where = (say: Speaker) => (
+const where = (say: Say) => (
   <FigureTable
-    head={[say.say("about.people.headWhat"), say.say("about.people.headWhere"), say.say("about.people.headShort")]}
+    head={[say("about.people.headWhat"), say("about.people.headWhere"), say("about.people.headShort")]}
     rows={[
-      [say.say("about.people.rematch"), say.say("about.people.rematchWhere"), say.say("about.people.rematchShort")],
-      [say.say("about.people.paired"), say.say("about.people.pairedWhere"), say.say("about.people.pairedShort", { sizes: spoken(say, PAIRED) })],
-      [say.say("about.people.waiting"), <Inside key="games" href="/games">{say.say("nav.games")}</Inside>, say.say("about.people.waitingShort")],
-      [say.say("about.people.note"), say.say("about.people.noteWhere"), say.say("about.people.noteShort", { max: String(MESSAGE_MAX) })],
-      [say.say("about.people.messages"), say.say("about.people.messagesWhere"), say.say("about.people.messagesShort", { max: String(MESSAGE_TEXT_MAX) })],
-      [say.say("about.people.inbox"), <Inside key="inbox" href="/inbox">{say.say("about.people.inbox")}</Inside>, say.say("about.people.inboxShort", { days: String(INBOX_KEEP_DAYS) })],
-      [say.say("about.people.buddies"), <Inside key="me" href="/me">{say.say("about.people.buddiesWhere")}</Inside>, say.say("about.people.buddiesShort")],
-      [say.say("about.people.headStart"), say.say("about.people.pairedWhere"), say.say("about.people.headStartShort")],
-      [say.say("about.people.words"), say.say("about.people.wordsWhere"), say.say("about.people.wordsShort")],
-      [say.say("about.people.link"), say.say("about.people.linkWhere"), say.say("about.people.linkShort")],
-      [say.say("about.people.language"), say.say("about.people.languageWhere"), say.say("about.people.languageShort")],
+      [say("about.people.rematch"), say("about.people.rematchWhere"), say("about.people.rematchShort")],
+      [say("about.people.paired"), say("about.people.pairedWhere"), say("about.people.pairedShort", { sizes: spoken(say, PAIRED) })],
+      [say("about.people.waiting"), <Inside key="games" href="/games">{say("nav.games")}</Inside>, say("about.people.waitingShort")],
+      [say("about.people.note"), say("about.people.noteWhere"), say("about.people.noteShort", { max: String(MESSAGE_MAX) })],
+      [say("about.people.messages"), say("about.people.messagesWhere"), say("about.people.messagesShort", { max: String(MESSAGE_TEXT_MAX) })],
+      [say("about.people.inbox"), <Inside key="inbox" href="/inbox">{say("about.people.inbox")}</Inside>, say("about.people.inboxShort", { days: String(INBOX_KEEP_DAYS) })],
+      [say("about.people.buddies"), <Inside key="me" href="/me">{say("about.people.buddiesWhere")}</Inside>, say("about.people.buddiesShort")],
+      [say("about.people.headStart"), say("about.people.pairedWhere"), say("about.people.headStartShort")],
+      [say("about.people.words"), say("about.people.wordsWhere"), say("about.people.wordsShort")],
+      [say("about.people.link"), say("about.people.linkWhere"), say("about.people.linkShort")],
+      [say("about.people.language"), say("about.people.languageWhere"), say("about.people.languageShort")],
     ]}
-    caption={say.say("about.people.where")}
+    caption={say("about.people.where")}
   />
 );
 
-export const peopleSection = (say: Speaker): AboutSection => ({
+export const peopleSection = (say: Say): AboutSection => ({
   id: "people",
-  title: say.say("about.people.title"),
+  title: say("about.people.title"),
   chapter: ABOUT_CHAPTERS.play,
   kanji: "相手",
   paragraphs: [rich(say, "about.people.a"), rich(say, "about.people.b")],
   figures: {
     0: where(say),
-    1: <ScreenshotRow shots={[shot(say, "computerPlayer"), shot(say, "xpBoard")]} caption={say.say("about.people.shotCaption")} />,
+    1: <ScreenshotRow shots={[shot(say, "computerPlayer"), shot(say, "xpBoard")]} caption={say("about.people.shotCaption")} />,
   },
 });

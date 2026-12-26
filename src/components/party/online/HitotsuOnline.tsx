@@ -1,5 +1,5 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
 import { AskIfAway } from "@/components/game/AskIfAway";
 import { HITOTSU_ONE_HAND, type HitotsuGame, type HitotsuMove, hitotsuWinners } from "@johnmorrisdotca/hitotsu";
 
@@ -12,8 +12,7 @@ import { HitotsuSeats } from "../hitotsu/HitotsuSeats";
 import { HitotsuTableTop } from "../hitotsu/HitotsuTableTop";
 import type { OnlineBoardProps } from "./online.types";
 import { hitotsuScreenWords, onlineWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * HITOTSU AT A TABLE ON SEVERAL DEVICES: everybody else along the top, the
@@ -26,7 +25,7 @@ import type { Speaker } from "@/lib/i18n/i18n";
  * one move at a time, by the table's own computer player.
  */
 export function HitotsuOnline({ game, appearance, canMove, onMove, mySeat }: OnlineBoardProps<HitotsuGame, HitotsuMove>) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const HITOTSU_COPY = hitotsuScreenWords(say.locale);
   const ONLINE_COPY = onlineWords(say.locale);
   const over = game.phase === "over";
@@ -68,6 +67,6 @@ export function HitotsuOnline({ game, appearance, canMove, onMove, mySeat }: Onl
 }
 
 /** A seat's standing at Hitotsu: its points so far and the cards it holds. */
-export function hitotsuStanding(game: HitotsuGame, seat: number, say: Speaker): string {
-  return say.say("party.hitotsu.standing", { points: String(game.scores[seat] ?? 0), cards: hitotsuScreenWords(say.locale).cards(game.hands[seat]?.length ?? 0) });
+export function hitotsuStanding(game: HitotsuGame, seat: number, say: Say): string {
+  return say("party.hitotsu.standing", { points: String(game.scores[seat] ?? 0), cards: hitotsuScreenWords(say.locale).cards(game.hands[seat]?.length ?? 0) });
 }

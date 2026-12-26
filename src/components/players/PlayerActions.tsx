@@ -4,7 +4,7 @@ import { BuddyButton } from "@/components/mine/BuddyButton";
 import { messagesPath } from "@/lib/messages/messages.constants";
 import { ChallengeButton } from "@/components/mine/ChallengeButton";
 import { IgnoreButton } from "@/components/mine/IgnoreButton";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { shownName } from "@/lib/rating/shownName";
 
 import { RowMore } from "./RowMore";
@@ -95,8 +95,8 @@ export async function PlayerActions({
   testId?: string;
 }) {
   if (isYou || !canAsk || memberId === undefined) return null;
-  const say = await currentSpeaker();
-  const message = say.pair("players.message", "手紙");
+  const say = await currentTranslations();
+  const message = say.pair(say("players.message"), "手紙");
   const rowName = shownName(name ?? "");
   if (isComputer || !person) {
     // A program is offered a game; a kept record plays none. Either may be starred.
@@ -134,7 +134,7 @@ export async function PlayerActions({
       {reachable ? <ChallengeButton memberId={memberId} strong /> : null}
       {!reachable ? (
         <span className="text-xs text-muted" data-testid="child-closed">
-          {say.say("players.childClosed")}
+          {say("players.childClosed")}
         </span>
       ) : null}
       {/* Off the board: a conversation, the ignore list applied in full — see `messages.ts`. */}

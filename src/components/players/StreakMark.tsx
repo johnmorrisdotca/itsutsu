@@ -1,4 +1,5 @@
-import type { Speaker } from "@/lib/i18n/i18n";
+import type { Say } from "@/lib/i18n/messages.types";
+
 import { STREAK_DISPLAY, streakLabel, streakText, type Streak } from "@/lib/rating/streak";
 
 import { blankOf, streakCounts } from "./recordScopeWords";
@@ -32,7 +33,7 @@ export function StreakMark({
 }: {
   streak: Streak | null;
   /** The reader's language for the hover note; the surrounding table words are still English. */
-  say: Speaker;
+  say: Say;
   of?: RecordOf;
   /** How many games the row counted, which tells "none yet" from "not known". */
   played?: number;

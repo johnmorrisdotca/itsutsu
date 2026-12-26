@@ -26,7 +26,7 @@ import { useYachtComputer } from "./useYachtComputer";
 import { YachtSheet } from "./YachtSheet";
 import { YachtTurnLine } from "./YachtTurnLine";
 import { partyScreenWords, yachtWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { seatedName } from "@/lib/party/partyNames";
 
 /** The dice a mask holds, one flag a die. */
@@ -43,7 +43,7 @@ const flags = (game: YachtGame, mask: number) => game.dice.map((_, at) => isHeld
  * dice as the last roll left them, held ones still held.
  */
 export function YachtPlay({ game, keep, appearance, gameHref }: { game: YachtGame; keep: (game: YachtGame | null) => void; appearance: Appearance; gameHref: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PARTY_COPY = partyScreenWords(say.locale);
   const YACHT_COPY = yachtWords(say.locale);
   const hydrated = useHydrated();

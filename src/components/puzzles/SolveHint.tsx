@@ -1,6 +1,6 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { BUTTON_BASE, BUTTON_QUIET, ROOM_FOR_A_WORD } from "@/components/ui/ui.constants";
 
 import type { Hinting } from "./useHints";
@@ -14,8 +14,8 @@ import type { Hinting } from "./useHints";
  */
 export function SolveHint({ hinting, onHint, disabled, racing, without }: { hinting: Hinting; onHint: () => void; disabled: boolean; racing: boolean; without?: string }) {
   // `without` is a puzzle with no hints to choose at all, saying why in its own words (a Suido level: `suido.constants.ts`).
-  const say = useSpeaker();
-  const why = without ?? (racing ? say.say("puzzle.solve.hintNoRace") : !hinting.allowed ? say.say("puzzle.solve.hintChosenAtSetUp") : undefined);
+  const say: Translator = useTranslations();
+  const why = without ?? (racing ? say("puzzle.solve.hintNoRace") : !hinting.allowed ? say("puzzle.solve.hintChosenAtSetUp") : undefined);
   return (
     <button
       type="button"
@@ -27,7 +27,7 @@ export function SolveHint({ hinting, onHint, disabled, racing, without }: { hint
       data-testid="puzzle-hint"
       data-allowed={hinting.allowed ? "true" : "false"}
     >
-      {hinting.allowed ? say.say("puzzle.solve.hintUsed", { count: String(hinting.used) }) : say.say("puzzle.solve.hint")}
+      {hinting.allowed ? say("puzzle.solve.hintUsed", { count: String(hinting.used) }) : say("puzzle.solve.hint")}
     </button>
   );
 }

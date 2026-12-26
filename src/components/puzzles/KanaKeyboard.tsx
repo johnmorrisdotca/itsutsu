@@ -1,7 +1,7 @@
 "use client";
+import type { Say } from "@/lib/i18n/messages.types";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
 import { commaOf } from "@/lib/puzzles/puzzleText";
 import { cycleMark, toggleSize } from "@johnmorrisdotca/kotoba";
 import type { KanaMark } from "@johnmorrisdotca/kotoba";
@@ -15,7 +15,7 @@ import { WORD_KEY, WORD_KEY_COUNT, WORD_KEY_MARK_STONES, WORD_KEY_PLAIN, WORD_KE
 const NONE_COUNTED: ReadonlyMap<string, number> = new Map();
 
 /** A split key's halves, in words, for a screen reader. */
-const markWords = (say: Speaker): Record<KanaMark, string> => ({ hit: say.say("pword.key.inPlace"), near: say.say("pword.key.elsewhere"), kin: say.say("pword.key.column"), miss: say.say("pword.key.notIn") });
+const markWords = (say: Say): Record<KanaMark, string> => ({ hit: say("pword.key.inPlace"), near: say("pword.key.elsewhere"), kin: say("pword.key.column"), miss: say("pword.key.notIn") });
 
 /**
  * The gojūon, a column to a consonant and five kana down each, read left to
@@ -81,7 +81,7 @@ export function KanaKeyboard({
   onEnter?: () => void;
   onBack: () => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const marked = style === WORD_STYLES.tiles ? WORD_TILE_MARK : WORD_KEY_MARK_STONES;
   // A shade shorter than English's keys on a phone: six rows of them have to leave Enter on the screen.
   const key = `${WORD_KEY} min-h-8 px-0 text-sm normal-case sm:min-h-11 sm:text-base`;
@@ -143,12 +143,12 @@ export function KanaKeyboard({
       <div className="flex gap-1">
         <MakeKey kind="小" makes={small} keyClass={key} onPress={onSmall} disabled={disabled} inert={inert} testId="kana-key-small" />
         <MakeKey kind="゛゜" makes={toned} keyClass={key} onPress={onMark} disabled={disabled} inert={inert} testId="kana-key-mark" />
-        <button type="button" className={`${key} ${WORD_KEY_PLAIN}`} onClick={onBack} disabled={disabled} aria-label={say.say("pword.key.deleteKana")} data-testid="kana-key-back" {...inert}>
+        <button type="button" className={`${key} ${WORD_KEY_PLAIN}`} onClick={onBack} disabled={disabled} aria-label={say("pword.key.deleteKana")} data-testid="kana-key-back" {...inert}>
           ⌫
         </button>
         {onEnter === undefined ? null : (
           <button type="button" className={`${key} ${WORD_KEY_PLAIN} flex-[2]`} onClick={onEnter} disabled={disabled} data-testid="kana-key-enter" {...inert}>
-            <span className="text-[0.7rem] normal-case sm:text-sm">{say.say("pword.key.enter")}</span>
+            <span className="text-[0.7rem] normal-case sm:text-sm">{say("pword.key.enter")}</span>
           </button>
         )}
       </div>
@@ -178,22 +178,22 @@ function MakeKey({
   inert: object;
   testId: string;
 }) {
-  const say = useSpeaker();
-  const what = say.say(kind === "小" ? "pword.key.small" : "pword.key.mark");
+  const say = usePageTranslations();
+  const what = say(kind === "小" ? "pword.key.small" : "pword.key.mark");
   return (
     <button
       type="button"
       className={`${keyClass} ${WORD_KEY_PLAIN} flex-col gap-0.5 leading-none`}
       onClick={onPress}
       disabled={disabled || makes === null}
-      aria-label={makes === null ? say.say("pword.key.nothingToChange", { kind }) : say.say("pword.key.makes", { kana: makes })}
+      aria-label={makes === null ? say("pword.key.nothingToChange", { kind }) : say("pword.key.makes", { kana: makes })}
       data-testid={testId}
       data-makes={makes ?? ""}
       {...inert}
     >
       {/* Two lines always, so the key is one height whatever it says and the keyboard never grows under a finger. */}
       <span className="text-base sm:text-lg">{makes ?? kind}</span>
-      <span className="text-[0.55rem] text-muted" title={say.say("pword.key.changeKana", { what })}>
+      <span className="text-[0.55rem] text-muted" title={say("pword.key.changeKana", { what })}>
         {makes === null ? "\u00a0" : kind}
       </span>
     </button>

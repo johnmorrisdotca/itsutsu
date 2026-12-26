@@ -7,7 +7,7 @@ import type { MyGame, MyGameGroup, ShownGroup } from "@/lib/history/myGames";
 import { viewHref, viewOfGroup } from "@/lib/history/myGamesViews";
 import type { NameTag } from "@/lib/xp/nameTagsOf";
 import { playerPath } from "@/lib/rating/playerKey";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { myGamesCopy } from "./mine.copy";
 import { GroupHeading } from "./GroupHeading";
 import { Row } from "./MyGameRow";
@@ -68,7 +68,7 @@ export async function Group({
   /** Where the first page is, past it, for the list that pages with arrows. */
   newest?: string | null;
 }) {
-  const MY_GAMES_COPY = myGamesCopy(await currentSpeaker());
+  const MY_GAMES_COPY = myGamesCopy(await currentTranslations());
   const copy = MY_GAMES_COPY.groups[group];
   return (
     <div className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid={`my-games-${group}`}>

@@ -7,9 +7,8 @@ import { chainTo, pageRoots, reachOf, sourceGraph } from "../pageFunctionGraph";
 
 import { COPY_LOCALES, type DraftLocale } from "./copyLocale";
 import { draftedText } from "./draftedText.build";
-import { PHRASES, PHRASE_KEYS } from "./i18n.constants";
+import { english, japanese, reviewedMessages } from "./messageReview";
 import { jaBack } from "./copyJa.types";
-import { JA_DRAFTED } from "./dictionaries/ja.drafted.constants";
 import { FATAL_MOVE_COPY_JA, OUTLOOK_COPY_JA } from "./dictionaries/analysis.ja.constants";
 import { ALSO_LISTED_COPY_JA, FAMILY_COPY_JA } from "./dictionaries/families.ja.constants";
 import { rulesAttributionJa } from "./dictionaries/attribution.ja.constants";
@@ -18,9 +17,9 @@ import { HANDICAP_COPY_JA, OPENING_COPY_JA, SECOND_STONE_COPY_JA } from "./dicti
 import { VARIANT_COPY_JA } from "./dictionaries/variants.ja.constants";
 import { PUZZLE_COPY_JA } from "./dictionaries/puzzles.ja.constants";
 import { isCases, overlayLines } from "./copyTable";
-import { buildCopyText, buildPhraseText, jaTextJson, PUZZLE_TABLES_AUTHORED } from "./jaText.build";
+import { buildCopyText, jaTextJson, PUZZLE_TABLES_AUTHORED } from "./jaText.build";
 import { variantCopy } from "../gomoku/variantCopy";
-import { speaker } from "./i18n";
+import { translatorFor } from "./translations";
 import { registerJaText } from "./jaRegistry";
 import { jaText } from "./jaText";
 import { loadJaText } from "./jaText.data";
@@ -67,23 +66,25 @@ function missingCopy(reference: unknown, actual: unknown, path = "copy"): string
 }
 
 describe.each(COPY_LOCALES.filter((locale) => locale !== "en" && locale !== "ja"))("%s dictionary", (locale) => {
-  const { phrases, drafted, copy } = draftedText(locale);
+  const { copy } = draftedText(locale);
+  const { text, stale, records } = reviewedMessages(locale);
   const path = resolve(ROOT, `src/lib/i18n/${locale}Text.generated.json.br`);
-  const json = jaTextJson(phrases, copy);
+  const json = jaTextJson(copy);
 
   it("serves exactly the text in its authored files", () => {
     if (process.env.JA_TEXT_WRITE === "1" && (!existsSync(path) || unpackText(readFileSync(path)) !== json)) {
       writeFileSync(path, packText(json));
     }
     expect(unpackText(readFileSync(path))).toBe(json);
-    expect(loadJaText(locale)).toEqual({ ...copy, phrases });
+    expect(jaText(locale)).toEqual(copy);
   });
 
   it("has the full phrase catalogue with its source or review notes", () => {
     expect(missingCopy(buildCopyText(), copy)).toEqual([]);
-    if (!NOT_YET_TRANSLATED.includes(locale)) expect(phrases).not.toEqual(PHRASES);
-    expect(Object.keys(phrases).sort()).toEqual([...PHRASE_KEYS].sort());
-    for (const row of Object.values(drafted)) {
+    if (!NOT_YET_TRANSLATED.includes(locale)) expect(text).not.toEqual(english);
+    expect(Object.keys(records).sort()).toEqual(Object.keys(english).sort());
+    expect(stale).toEqual([]);
+    for (const row of Object.values(records)) {
       expect(row.where || row.back).toBeTruthy();
       if (!row.where && (!NOT_YET_TRANSLATED.includes(locale) || !row.ask)) expect(row.review?.on).toBeTruthy();
     }
@@ -95,15 +96,14 @@ it("uses the selected browser dictionary for phrases and game copy across langua
   const german = variantCopy("freestyle", "de");
   const edited = {
     ...original,
-    phrases: { ...original.phrases, "rules.object": "Objectif" },
     variants: { ...original.variants, freestyle: { ...original.variants.freestyle, tagline: "Cinq en ligne" } },
   };
   try {
     registerJaText(edited, "fr");
-    expect(speaker("fr").say("rules.object")).toBe("Objectif");
+    expect(translatorFor("fr")("rules.object")).toBe(reviewedMessages("fr").text["rules.object"]);
     expect(variantCopy("freestyle", "fr").tagline).toBe("Cinq en ligne");
     expect(variantCopy("freestyle", "de")).toBe(german);
-    expect(speaker("de").say("rules.object")).toBe(loadJaText("de").phrases["rules.object"]);
+    expect(translatorFor("de")("rules.object")).toBe(reviewedMessages("de").text["rules.object"]);
   } finally {
     registerJaText(original, "fr");
   }
@@ -113,7 +113,7 @@ describe("the Japanese a reader is given", () => {
   if (process.env.JA_TEXT_WRITE === "1") {
     it("is rewritten from the authored files (pnpm i18n:text)", () => {
       // A file that already unpacks to these words stays as it is: Brotli's bytes can differ between Node's builds, and a rewrite would show as a change nobody made.
-      const json = jaTextJson(buildPhraseText(), buildCopyText());
+      const json = jaTextJson(buildCopyText());
       const now = existsSync(resolve(ROOT, TEXT_FILE)) ? unpackText(readFileSync(resolve(ROOT, TEXT_FILE))) : null;
       if (now !== json) writeFileSync(resolve(ROOT, TEXT_FILE), packText(json));
     });
@@ -121,10 +121,10 @@ describe("the Japanese a reader is given", () => {
   }
 
   it("is the text of the authored phrases and of the authored copy beside the games, the computer players, the families, the levels and the awards, none left out and none left over", () => {
-    expect(unpackText(readFileSync(resolve(ROOT, TEXT_FILE))), "run `pnpm i18n:text`: the authored Japanese and what a reader is given have come apart").toBe(jaTextJson(buildPhraseText(), buildCopyText()));
+    expect(unpackText(readFileSync(resolve(ROOT, TEXT_FILE))), "run `pnpm i18n:text`: the authored Japanese and what a reader is given have come apart").toBe(jaTextJson(buildCopyText()));
     const text = loadJaText();
-    expect(text.phrases).toEqual(buildPhraseText());
-    expect({ ...text, phrases: undefined }).toEqual({ ...buildCopyText(), phrases: undefined });
+    expect(japanese.stale).toEqual([]);
+    expect(text).toEqual(buildCopyText());
   });
 
   it("gives a reader every sentence of the puzzles' Japanese, and nothing else: a line for a line, with no back-translation, review or question", () => {
@@ -182,7 +182,8 @@ const REVIEW_SIDE = (path: string) =>
   path.startsWith("src/lib/i18n/dictionaries/") ||
   /\.ja\.(?:\w+\.)?constants\.ts$/.test(path) ||
   [
-    "src/lib/i18n/dictionaries.review.ts",
+    "src/lib/i18n/messageReview.ts",
+    "src/lib/i18n/messageFiles.ts",
     "src/lib/i18n/jaText.build.ts",
     "src/lib/i18n/japaneseReview.ts",
     "src/lib/i18n/gameCopyReview.ts",
@@ -190,7 +191,7 @@ const REVIEW_SIDE = (path: string) =>
   ].includes(path);
 
 /** The module that reads the text a reader of Japanese is shown. */
-const TEXT_SIDE = (path: string) => path === "src/lib/i18n/jaText.data.ts";
+const TEXT_SIDE = (path: string) => path === "src/lib/i18n/jaText.data.ts" || path === "src/lib/i18n/messageData.ts";
 
 const SWAPPED_FOR_A_BROWSER = "src/lib/i18n/jaText.server.ts";
 const WHERE_A_BROWSER_IS_GIVEN_JAPANESE = "src/components/i18n/JaLocale.tsx";
@@ -218,7 +219,7 @@ function browserReach(): Map<string, string | null> {
  */
 function sentencesWithBacks(): { ja: string; back: string }[] {
   const pairs: { ja: string; back: string }[] = [];
-  for (const phrase of Object.values(JA_DRAFTED)) if (phrase !== undefined) pairs.push({ ja: phrase.text, back: phrase.back });
+  for (const phrase of Object.values(japanese.drafted)) if (phrase !== undefined) pairs.push({ ja: phrase.text, back: phrase.back });
   const line = (entry: readonly [string, string]) => pairs.push({ ja: entry[0], back: jaBack(entry) });
   for (const ja of Object.values(VARIANT_COPY_JA)) [ja.tagline, ja.origin, ja.board, ...ja.rules].forEach(line);
   for (const ja of Object.values(OPENING_COPY_JA)) [ja.tagline, ...ja.rules].forEach(line);
@@ -284,7 +285,7 @@ describe("where the back-translations can be reached from", () => {
     expect(importers, "only the server's loader imports the Japanese").toEqual([SWAPPED_FOR_A_BROWSER]);
     expect(files.get(LAYOUT)?.reaches).toContain(WHERE_A_BROWSER_IS_GIVEN_JAPANESE);
     const layout = readFileSync(resolve(ROOT, LAYOUT), "utf8");
-    expect(layout).toMatch(/<JaLocale locale=\{locale\} text=\{locale === "en" \? undefined : pageWords\(locale\)\}>/);
+    expect(layout).toMatch(/<JaLocale locale=\{locale\} text=\{pageWords\(locale\)\}>/);
     // One component for every language: a different one at the same place is a different thing to React, and
     // choosing a language would rebuild the whole page, shutting the account menu that was used to choose it.
     expect(layout, "the layout must not draw a second provider for another language").not.toMatch(/<LocaleProvider\b/);

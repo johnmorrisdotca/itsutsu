@@ -1,4 +1,4 @@
-import type { Review } from "@/lib/i18n/dictionaries/ja.drafted.constants";
+import type { Review } from "@/lib/i18n/messageReview";
 
 /**
  * The hundred level names, in Japanese.

@@ -1,5 +1,5 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
 import { useMemo } from "react";
 
 import { reviewAcrossVariants, type ReviewNote } from "@/lib/gomoku/review";
@@ -7,8 +7,8 @@ import { pointName } from "@/lib/gomoku/notation";
 import { GAME_STATUS } from "@/lib/gomoku/gomoku.constants";
 import { pairedText, seatName, stoneName } from "@/lib/gomoku/seatWords";
 import { variantName } from "@/lib/gomoku/variantCopy";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
+
 import { FORBIDDEN_PATTERN_DISPLAY } from "@/lib/gomoku/openings.constants";
 import type { GameState, Seat, Stone } from "@/lib/gomoku/gomoku.types";
 import { SectionTitle } from "@/components/ui/Controls";
@@ -18,7 +18,7 @@ import type { GameSession } from "./game.types";
 /** Consecutive wins per seat, as the record knows them; null while unknown. */
 export type WinStreaks = Record<Seat, number | null>;
 
-function describe(note: ReviewNote, state: GameState, say: Speaker): string {
+function describe(note: ReviewNote, state: GameState, say: Say): string {
   const GAME_COPY = gameCopy(say);
   const variant = variantName(note.variant, say);
   const colour = stoneName(say, note.stone);
@@ -55,7 +55,7 @@ export function GameReviewPanel({
   session: GameSession;
   streaks: WinStreaks;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   const { state, names, fatalMoves } = session;
   const finished = state.status !== GAME_STATUS.playing;

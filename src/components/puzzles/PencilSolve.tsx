@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { useCallback, useMemo, useState, type KeyboardEvent } from "react";
 
 import { PLAY_SURFACE, ROOM_FOR_THREE_LINES } from "@/components/ui/ui.constants";
@@ -55,7 +54,7 @@ export function PencilSolve({
   hints?: boolean;
 }) {
   const hydrated = useHydrated();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const { size, seed, givens, solution } = puzzle;
   const kind = puzzle.kind as PencilKind;
   const engine = pencilEngine(kind);
@@ -184,7 +183,7 @@ export function PencilSolve({
           code={shown}
           view={history.reviewing ? undefined : view}
           readOnly={done !== null || history.reviewing}
-          label={say.say("pgrid.pencil.label", { thing: say.locale === "ja" ? puzzleName(kind, say.locale) : PENCIL_COPY[kind].thing[1], size: String(size), howTo: copy.howTo })}
+          label={say("pgrid.pencil.label", { thing: say.locale === "ja" ? puzzleName(kind, say.locale) : PENCIL_COPY[kind].thing[1], size: String(size), howTo: copy.howTo })}
           onPress={press}
           onKey={onKey}
         />
@@ -206,7 +205,7 @@ export function PencilSolve({
                   {value}
                 </button>
               ))}
-              <button type="button" className={PUZZLE_KEY} onClick={() => enter(0)} disabled={pausing.paused} aria-label={say.say("pgrid.num.clear")} data-testid="puzzle-key-clear">
+              <button type="button" className={PUZZLE_KEY} onClick={() => enter(0)} disabled={pausing.paused} aria-label={say("pgrid.num.clear")} data-testid="puzzle-key-clear">
                 ×
               </button>
             </div>
@@ -224,13 +223,13 @@ export function PencilSolve({
                   disabled={pausing.paused}
                   data-testid="shikaku-remove"
                 >
-                  {say.say("pgrid.pencil.remove")}
+                  {say("pgrid.pencil.remove")}
                 </button>
               ) : null}
               <SolveHint hinting={hinting} onHint={hint} disabled={disabled} racing={race !== null} />
             </div>
             <span className={`text-sm text-muted ${ROOM_FOR_THREE_LINES}`} data-testid={checked !== null ? "puzzle-checked" : "pencil-said"} aria-live="polite">
-              {checked !== null ? pencilChecked(kind, checked, say) : (said ?? (kind === "shikaku" && ui.erase ? say.say("pgrid.pencil.removeSays") : copy.howTo))}
+              {checked !== null ? pencilChecked(kind, checked, say) : (said ?? (kind === "shikaku" && ui.erase ? say("pgrid.pencil.removeSays") : copy.howTo))}
             </span>
           </div>
         </>

@@ -2,9 +2,8 @@
 
 import Link from "@/components/ui/Link";
 import { useEffect, useMemo, useState } from "react";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BoardPicker } from "@/components/live/BoardPicker";
 import { startPress } from "@/components/live/live.constants";
 import { PICK_BOARD_PREVIEW, PICK_BOARD_ROW, PICK_CHIP_OPEN, PICK_CHIP_SHUT, SET_UP_OPTIONS_AND_PLAY, SET_UP_PLAY_COLUMN } from "@/components/live/picker.constants";
@@ -83,7 +82,7 @@ export function MeikyuuSetUp({
   bestSolves?: Record<number, Record<number, string>>;
   initialSize: number;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const words = meikyuuWords(say.locale);
   const sizeLabel = (each: number) => meikyuuSizeLabel(each, say);
   const hydrated = useHydrated();
@@ -181,18 +180,18 @@ export function MeikyuuSetUp({
           <MeikyuuLevelPreview size={size} level={chosen} best={best[chosen]} solveId={bestSolves[size]?.[chosen] ?? null} ready={ready} />
           <MeikyuuLevelPicker size={size} block={block} best={best} next={next} chosen={chosen} onChoose={(level) => setPicked({ size, level })} />
           <div className="flex items-center gap-2" data-testid="meikyuu-blocks">
-            <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-2.5 py-1 text-sm`} onClick={() => turnBlock(-1)} disabled={block <= 1} aria-label={say.say("pmaze.blockBefore")} data-testid="meikyuu-block-back">
+            <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-2.5 py-1 text-sm`} onClick={() => turnBlock(-1)} disabled={block <= 1} aria-label={say("pmaze.blockBefore")} data-testid="meikyuu-block-back">
               ‹
             </button>
             <span className="min-w-44 text-center text-sm tabular-nums" data-testid="meikyuu-block" data-block={block}>
-              {say.say("pmaze.blockLine", { block: String(block), blocks: String(blocks), first: String(first), last: String(last) })}
+              {say("pmaze.blockLine", { block: String(block), blocks: String(blocks), first: String(first), last: String(last) })}
             </span>
-            <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-2.5 py-1 text-sm`} onClick={() => turnBlock(1)} disabled={block >= blocks} aria-label={say.say("pmaze.blockAfter")} data-testid="meikyuu-block-on">
+            <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-2.5 py-1 text-sm`} onClick={() => turnBlock(1)} disabled={block >= blocks} aria-label={say("pmaze.blockAfter")} data-testid="meikyuu-block-on">
               ›
             </button>
           </div>
           <p className="text-xs text-muted" data-testid="meikyuu-levels-caption" data-complete={whole ? "true" : "false"}>
-            {whole ? `★ ${words.progress.cheer(sizeLabel(size).toLowerCase(), count)}` : say.say("pmaze.tally", { what: sizeLabel(size), done: String(done.size), count: String(count) })}
+            {whole ? `★ ${words.progress.cheer(sizeLabel(size).toLowerCase(), count)}` : say("pmaze.tally", { what: sizeLabel(size), done: String(done.size), count: String(count) })}
           </p>
         </div>
         <div className="flex max-w-full flex-col items-center gap-2 md:shrink-0" data-testid="meikyuu-sizes">
@@ -216,7 +215,7 @@ export function MeikyuuSetUp({
               ))}
             </div>
           </fieldset>
-          <BoardPicker value={size} sizes={shape === "solid" ? solidTiles : shape === "colossal" ? MEIKYUU_COLOSSAL_SIZES : tall ? tallShown : MEIKYUU_SIZES} onChange={chooseSize} names={PUZZLE_SIZE_NAMES.meikyuu} beside legend={say.say(shape === "solid" ? "pmaze.options.legendSolid" : "pmaze.options.legendSize")} />
+          <BoardPicker value={size} sizes={shape === "solid" ? solidTiles : shape === "colossal" ? MEIKYUU_COLOSSAL_SIZES : tall ? tallShown : MEIKYUU_SIZES} onChange={chooseSize} names={PUZZLE_SIZE_NAMES.meikyuu} beside legend={say(shape === "solid" ? "pmaze.options.legendSolid" : "pmaze.options.legendSize")} />
           {/* Two rows under the tiles, kept whatever shape is chosen, so choosing one moves nothing: the press that turns the shelf (the tall sizes' second shelf, or the next shelf of solids), and a solid's five steps. */}
           <div className="flex w-full flex-col items-center gap-1.5" data-testid="meikyuu-under-tiles">
             <div className="flex w-full justify-center">
@@ -231,7 +230,7 @@ export function MeikyuuSetUp({
                 data-shelf={solid !== null ? shelf : undefined}
               >
                 {solid !== null
-                  ? say.say("pmaze.meikyuu.moreSolids", { to: say.say(SHELF_NAMES[(shelf + 1) % MEIKYUU_SOLID_SHELVES.length]!) })
+                  ? say("pmaze.meikyuu.moreSolids", { to: say(SHELF_NAMES[(shelf + 1) % MEIKYUU_SOLID_SHELVES.length]!) })
                   : moreTall
                     ? words.shapeCopy.lessTall(sizeFrom(MEIKYUU_TALL_SIZES[0]!))
                     : words.shapeCopy.moreTall(sizeFrom(MEIKYUU_TALL_SIZES[MEIKYUU_TALL_SIZES.length - 1]!))}
@@ -264,7 +263,7 @@ export function MeikyuuSetUp({
       </div>
 
       <div className={SET_UP_OPTIONS_AND_PLAY}>
-        <SetUpSection title={say.say("pset.options")} kanji="設定" testId="puzzle-settings">
+        <SetUpSection title={say("pset.options")} kanji="設定" testId="puzzle-settings">
           <p className="text-xs text-muted" data-testid="puzzle-size-note">
             {words.copy.levelsNote}
           </p>
@@ -277,14 +276,14 @@ export function MeikyuuSetUp({
         </SetUpSection>
         <div className={SET_UP_PLAY_COLUMN} data-testid="puzzle-play-buttons">
           <Link href={meikyuuLevelPath(size, chosen)} className={PLAY_BUTTON} data-testid="puzzle-solve" data-level={chosen}>
-            <PressLabel words={say.say("pmaze.startLevel", { level: String(chosen) })} kanji={startPress(say).start.kanji} />
+            <PressLabel words={say("pmaze.startLevel", { level: String(chosen) })} kanji={startPress(say).start.kanji} />
           </Link>
           {/* What the level Start plays is, before it is started. The room four rows of chips take (four of 1.375rem and three gaps of 0.375rem), chips being a fixed width so that two to a row is the most a narrow column holds: a long solid's name, the rhombic dodecahedron's, wraps the chips onto a third row on a phone, and the screen must not change height when one is chosen. */}
           <div className="min-h-[6.625rem]" data-testid="meikyuu-chips-room">
             {row === undefined ? null : <MeikyuuLevelChips code={row.code} cells={row.cells} score={row.score} level={chosen} />}
           </div>
           <p className="text-xs text-muted" data-testid="meikyuu-kept-where">
-            {say.say(hasAccount ? "pmaze.keptAccount" : "pmaze.keptBrowser")}
+            {say(hasAccount ? "pmaze.keptAccount" : "pmaze.keptBrowser")}
           </p>
         </div>
       </div>

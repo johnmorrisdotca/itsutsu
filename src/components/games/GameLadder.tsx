@@ -1,10 +1,10 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { connection } from "next/server";
 import Link from "@/components/ui/Link";
 
 import { ASK_FOR_INVITE_PATH } from "@/components/auth/askForInvite.constants";
 import { Paired } from "@/components/i18n/Paired";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
 import { LadderSideView, PlayerLink } from "@/components/players/Standings";
 import { RecordLine } from "@/components/players/PlayerRecord";
@@ -56,7 +56,7 @@ const SHOWN = 25;
 
 export async function GameLadder({ variant, title }: { variant: string; title: string }) {
   await connection();
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
 
   /*
    * WHO IS ASKING — the session, not the address.
@@ -79,7 +79,7 @@ export async function GameLadder({ variant, title }: { variant: string; title: s
       <section className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="game-ladder">
         <Heading say={say} />
         <p className="text-sm text-muted" data-testid="game-ladder-shut">
-          {say.say("gamepages.ladderRead", { game: title })}
+          {say("gamepages.ladderRead", { game: title })}
         </p>
         {/*
           The same words the catalogue uses for the same door, so a reader who
@@ -88,11 +88,11 @@ export async function GameLadder({ variant, title }: { variant: string; title: s
         */}
         <p className="text-sm">
           <Link href="/join" className="font-semibold underline-offset-2 hover:underline" data-testid="ladder-join">
-            {say.say("gamepages.haveInvite")}
+            {say("gamepages.haveInvite")}
           </Link>{" "}
           <span className="text-muted">·</span>{" "}
           <Link href={ASK_FOR_INVITE_PATH} className="underline-offset-2 hover:underline" data-testid="ladder-ask-for-invite">
-            {say.say("gamepages.askInvite")}
+            {say("gamepages.askInvite")}
           </Link>
         </p>
       </section>
@@ -141,7 +141,7 @@ export async function GameLadder({ variant, title }: { variant: string; title: s
       */}
       {leader === undefined ? null : (
         <p className="text-sm" data-testid="game-champion">
-          <span className="text-muted">{say.say("gamepages.champion")}</span> <PlayerLink name={leader.name} memberId={leader.memberId} tag={leader.tag} />{" "}
+          <span className="text-muted">{say("gamepages.champion")}</span> <PlayerLink name={leader.name} memberId={leader.memberId} tag={leader.tag} />{" "}
           <span className="font-mono text-muted tabular-nums">{leader.rating}</span>
         </p>
       )}
@@ -149,7 +149,7 @@ export async function GameLadder({ variant, title }: { variant: string; title: s
       <LadderSideView
         say={say}
         standings={standings}
-        emptyNote={say.say("gamepages.ladderEmpty", { game: title })}
+        emptyNote={say("gamepages.ladderEmpty", { game: title })}
         invitation={
           leader !== undefined ? undefined : (
             <p className="text-sm">
@@ -158,7 +158,7 @@ export async function GameLadder({ variant, title }: { variant: string; title: s
                 className="font-semibold underline-offset-2 hover:underline"
                 data-testid="ladder-be-first"
               >
-                {say.say("gamepages.beFirst", { game: title })}
+                {say("gamepages.beFirst", { game: title })}
               </Link>
             </p>
           )
@@ -178,7 +178,7 @@ export async function GameLadder({ variant, title }: { variant: string; title: s
           className="flex flex-col gap-1 border-t border-rule pt-2 text-sm"
           data-testid="your-game-record"
         >
-          <span className="text-muted">{say.say("gamepages.yourRecordAt", { game: title })}</span>
+          <span className="text-muted">{say("gamepages.yourRecordAt", { game: title })}</span>
           {/*
             The run over those same games — every finished game of this one,
             rated or not — which came back from the same read that counted
@@ -200,10 +200,10 @@ export async function GameLadder({ variant, title }: { variant: string; title: s
 }
 
 /** The panel's name. */
-function Heading({ say }: { say: Speaker }) {
+function Heading({ say }: { say: Say }) {
   return (
     <h2 className={SECTION_TITLE}>
-      <Paired en={say.say("gamepages.leaderboard")} kanji="番付" kanjiClassName="font-mincho normal-case tracking-normal" />
+      <Paired en={say("gamepages.leaderboard")} kanji="番付" kanjiClassName="font-mincho normal-case tracking-normal" />
     </h2>
   );
 }
@@ -220,7 +220,7 @@ function Heading({ say }: { say: Speaker }) {
  * nowhere would be the dead end this site has a gate against, and an empty one
  * that led nowhere would be a dead end with nothing in it.
  */
-function WholeLadder({ variant, say }: { variant: string; say: Speaker }) {
+function WholeLadder({ variant, say }: { variant: string; say: Say }) {
   return (
     <p className="text-xs">
       <Link
@@ -228,7 +228,7 @@ function WholeLadder({ variant, say }: { variant: string; say: Speaker }) {
         className="text-muted underline-offset-2 hover:underline"
         data-testid="game-ladder-all"
       >
-        {say.say("gamepages.fullLeaderboard")}
+        {say("gamepages.fullLeaderboard")}
       </Link>
     </p>
   );

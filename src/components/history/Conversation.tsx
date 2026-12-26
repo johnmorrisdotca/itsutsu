@@ -2,7 +2,7 @@ import Link from "@/components/ui/Link";
 
 import { PANEL_CLASS, SECTION_TITLE } from "@/components/ui/ui.constants";
 import { stoneName } from "@/lib/gomoku/seatWords";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { messageIn } from "@/lib/history/reactions.constants";
 import { conversationFor, spokenCount } from "@/lib/history/conversation";
 import type { GameDetail } from "@/lib/history/gameHistory.types";
@@ -33,7 +33,7 @@ export async function Conversation({
 }) {
   const entries = conversationFor(game.reactions, { hidden });
   if (entries.length === 0) return null;
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
 
   const nameFor = (stone: string) =>
     stone === "black"
@@ -48,11 +48,11 @@ export async function Conversation({
       <h2 className={SECTION_TITLE}>
         {say.pairsWithKanji ? (
           <>
-            {say.say(spoken > 0 ? "replay.said" : "replay.sent")}{" "}
+            {say(spoken > 0 ? "replay.said" : "replay.sent")}{" "}
             <span className="font-mincho text-[0.8rem] font-normal tracking-normal">対話</span>
           </>
         ) : (
-          say.say(spoken > 0 ? "replay.said" : "replay.sent")
+          say(spoken > 0 ? "replay.said" : "replay.sent")
         )}
       </h2>
 
@@ -65,14 +65,14 @@ export async function Conversation({
           >
             <span className="w-24 shrink-0 text-xs text-muted">
               {entry.moveNumber === null ? (
-                say.say("replay.beforeGame")
+                say("replay.beforeGame")
               ) : (
                 <Link
                   href={`${basePath}/${entry.moveNumber}`}
                   className="underline-offset-4 hover:underline"
                   data-testid="conversation-move"
                 >
-                  {say.say("replay.moveNumber", { move: String(entry.moveNumber) })}
+                  {say("replay.moveNumber", { move: String(entry.moveNumber) })}
                 </Link>
               )}
             </span>

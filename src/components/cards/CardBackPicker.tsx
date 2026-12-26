@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { partyTable } from "@/lib/i18n/partyTables";
 
 import { CARD_BACK_CHOICES, CARD_BACK_WORDS, CARD_BOX } from "./Cards.constants";
@@ -15,12 +14,12 @@ import { CardBackOf } from "./ChosenCardBack";
  * patch is a board's.
  */
 export function CardBackPicker() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const { back, choose } = useCardBackChoice();
   const words = partyTable(CARD_BACK_WORDS, "cardBacks", say.locale);
   const backName = (each: (typeof CARD_BACK_CHOICES)[number]) => words[each];
   return (
-    <div className="flex items-center gap-2" role="radiogroup" aria-label={say.say("ctable.back.aria")} data-testid="card-back-picker">
+    <div className="flex items-center gap-2" role="radiogroup" aria-label={say("ctable.back.aria")} data-testid="card-back-picker">
       {CARD_BACK_CHOICES.map((each) => {
         const chosen = back === each;
         return (
@@ -29,8 +28,8 @@ export function CardBackPicker() {
             type="button"
             role="radio"
             aria-checked={chosen}
-            aria-label={say.say("ctable.back.label", { name: backName(each) })}
-            title={say.say("ctable.back.label", { name: backName(each) })}
+            aria-label={say("ctable.back.label", { name: backName(each) })}
+            title={say("ctable.back.label", { name: backName(each) })}
             onClick={() => choose(each)}
             data-testid={`card-back-${each}`}
             className={`surface-light block h-7 w-5 cursor-pointer rounded-[3px] outline-none transition-shadow focus-visible:ring-2 focus-visible:ring-moss ${

@@ -12,7 +12,7 @@ import { housekiRequestKey } from "@/lib/houseki/housekiAddress";
 import { housekiRulesPage } from "@/lib/houseki/housekiRulesPage";
 import type { HousekiKind, HousekiRequest } from "@/lib/houseki/houseki.types";
 import { gamePath, setUpPath } from "@/lib/gomoku/slugs";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
 import { HousekiPlay } from "./HousekiPlay";
 import { requestWords } from "./housekiWords";
@@ -24,7 +24,7 @@ import { requestWords } from "./housekiWords";
  * kept in the browser (`HousekiPlay`).
  */
 export async function HousekiPlayPage({ kind, request }: { kind: HousekiKind; request: HousekiRequest }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const rules = housekiRulesPage(kind, say);
   const reader = await currentReader();
   const appearance = (await appearanceFor(reader.memberId)) ?? DEFAULT_APPEARANCE;
@@ -33,11 +33,11 @@ export async function HousekiPlayPage({ kind, request }: { kind: HousekiKind; re
       <SiteHeader />
       {/* Just the board's header (`BoardMasthead`), drawn only in that mode. */}
       <div data-bare-only>
-        <BoardMasthead story={{ kind: say.say("houseki.card.label"), kanji: rules.kanji, title: rules.title, source: say.say("houseki.play.masthead") }} />
+        <BoardMasthead story={{ kind: say("houseki.card.label"), kanji: rules.kanji, title: rules.title, source: say("houseki.play.masthead") }} />
       </div>
       <GameTrailNav
         game={{ label: say.pairName(rules.title, rules.kanji).text, href: gamePath(kind), testId: "play-up" }}
-        steps={[{ label: say.say("pset.crumb.setUp"), href: setUpPath(kind) }, { label: requestWords(say, request) }]}
+        steps={[{ label: say("pset.crumb.setUp"), href: setUpPath(kind) }, { label: requestWords(say, request) }]}
       />
       <BoardScaled>
         <HousekiPlay key={housekiRequestKey(request)} kind={kind} request={request} appearance={appearance} />

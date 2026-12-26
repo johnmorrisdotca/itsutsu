@@ -1,9 +1,8 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { useState } from "react";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT, PICK_WORD_CHIP } from "@/components/live/picker.constants";
 import type { MahjongBonusRule } from "@johnmorrisdotca/jarajara";
@@ -36,11 +35,11 @@ export function MahjongSetUpOptions({
   bonus,
   setBonus,
 }: ReturnType<typeof useMahjongChoice>) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const MAHJONG_COPY = mahjongCopy(say.locale);
   return (
     <>
-      <div className="grid grid-cols-4 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say.say("pcard.mj.playersAria")} data-testid="mahjong-players">
+      <div className="grid grid-cols-4 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say("pcard.mj.playersAria")} data-testid="mahjong-players">
         {Array.from({ length: AWASE_TABLE.most }, (_, at) => at + 1).map((each) => (
           <button
             key={each}
@@ -51,14 +50,14 @@ export function MahjongSetUpOptions({
             onClick={() => setPlayers(each)}
             data-testid={`mahjong-players-${each}`}
           >
-            <Paired en={say.say(PLAYER_WORDS[each]!)} kanji={PLAYER_KANJI[each]!} kanjiClassName="opacity-70" inReadersLanguage />
+            <Paired en={say(PLAYER_WORDS[each]!)} kanji={PLAYER_KANJI[each]!} kanjiClassName="opacity-70" inReadersLanguage />
           </button>
         ))}
       </div>
       <p className="min-h-12 text-xs text-muted" data-testid="mahjong-players-blurb">
-        {players === 1 ? say.say("pcard.mj.alone") : say.count("pcard.mj.party", players, { who: say.say(PLAYER_WORDS[players]!) })}
+        {players === 1 ? say("pcard.mj.alone") : say("pcard.mj.party", { ...countValues(say.locale, players), who: say(PLAYER_WORDS[players]!) })}
       </p>
-      <div className="grid grid-cols-2 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say.say("pcard.mj.bonusAria")} data-testid="mahjong-bonus">
+      <div className="grid grid-cols-2 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say("pcard.mj.bonusAria")} data-testid="mahjong-bonus">
         {(["group", "same"] as const).map((each) => (
           <button
             key={each}

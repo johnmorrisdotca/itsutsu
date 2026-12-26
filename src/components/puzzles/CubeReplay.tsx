@@ -5,7 +5,7 @@ import { WORDS, cubeSolved, decodeCubeMoves, scrubPath, turnAll, type KyuubuLang
 import type { KyuubuHandle } from "@johnmorrisdotca/kyuubu/react";
 
 import { BOARD_THEMES, DEFAULT_APPEARANCE } from "@/components/board/Board.constants";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { groupCubeSteps } from "@/lib/puzzles/cube/steps";
 
 import { cubeCopy } from "./mazeWords";
@@ -46,7 +46,7 @@ export function CubeReplay({
   /** Whether moving the replay turns the cube between where it was and where it goes. */
   animate?: boolean;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const language: KyuubuLanguage = say.locale === "ja" ? "ja" : "en";
   const CUBE_COPY = cubeCopy(say.locale);
   // Only the turns that count are steps; a turn of the whole cube in the hand rides with the turn after it.

@@ -1,8 +1,8 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { pairedText } from "@/lib/gomoku/seatWords";
 import { notFound } from "next/navigation";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
 import { familyBlurb } from "@/lib/gomoku/familyCopy";
 
 import { FamilyMark } from "@/components/games/FamilyMark";
@@ -20,7 +20,7 @@ import { familyCountWords } from "@/lib/gomoku/familyWords";
 const KARAKURI = GAME_FAMILIES.find((family) => family.key === CASUAL_FAMILY_KEY);
 
 /** The page's title, for the game page's metadata: the family's name and its kanji for a reader of English, the kanji alone for a reader of Japanese. */
-export function casualFamilyTitle(say: Speaker): string {
+export function casualFamilyTitle(say: Say): string {
   if (KARAKURI === undefined) return CASUAL_FAMILY_KEY;
   return pairedText(say, KARAKURI.title, KARAKURI.kanji);
 }
@@ -42,7 +42,7 @@ export function casualFamilyTitle(say: Speaker): string {
  */
 export async function CasualFamilyPage() {
   if (KARAKURI === undefined) notFound();
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   return (
     <Page>
       <SiteHeader />
@@ -51,7 +51,7 @@ export async function CasualFamilyPage() {
       <div className="flex items-center gap-4" data-testid="karakuri-family">
         <FamilyMark family={KARAKURI.title} size="regular" />
         <p className="text-sm text-muted" data-testid="family-guest-count">
-          {say.say("casual.familyLine", { count: familyCountWords(KARAKURI, say) })}
+          {say("casual.familyLine", { count: familyCountWords(KARAKURI, say) })}
         </p>
       </div>
 
@@ -59,7 +59,7 @@ export async function CasualFamilyPage() {
 
       <p className="text-sm">
         <Link href="/games" className="underline underline-offset-4" data-testid="family-all-games">
-          {say.say("gamepages.everyFamily")} {say.pairsWithKanji ? <span className="font-mincho">全種目</span> : null} →
+          {say("gamepages.everyFamily")} {say.pairsWithKanji ? <span className="font-mincho">全種目</span> : null} →
         </Link>
       </p>
     </Page>

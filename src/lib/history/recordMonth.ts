@@ -1,4 +1,4 @@
-import type { Speaker } from "@/lib/i18n/i18n";
+import type { Say } from "@/lib/i18n/messages.types";
 
 /**
  * A CALENDAR MONTH IN AN ADDRESS: `month=2026-09`, in UTC.
@@ -44,7 +44,7 @@ export function monthBounds(month: string): { start: Date; end: Date } {
  * reader's language: "September 2026", "2026年9月". The month's name is the
  * language's own (`i18n/format.constants.ts`), never one typed here.
  */
-export function monthWords(month: string, say: Speaker): string {
+export function monthWords(month: string, say: Say): string {
   return say.month(month) ?? month;
 }
 
@@ -86,6 +86,6 @@ export function weekBounds(week: string): { start: Date; end: Date } {
 }
 
 /** A week in words, for the chip that says a record was narrowed to it: "the week of 21 September 2026", "2026年9月21日の週". */
-export function weekWords(week: string, say: Speaker): string {
-  return say.say("record.weekOf", { date: say.day(week, "long") ?? week });
+export function weekWords(week: string, say: Say): string {
+  return say("record.weekOf", { date: say.day(week, "long") ?? week });
 }

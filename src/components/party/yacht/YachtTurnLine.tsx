@@ -7,7 +7,7 @@ import type { YachtGame } from "@/lib/party/yacht/yacht.types";
 import { MarbleChip } from "../MarbleChip";
 import { TrainComputerMark } from "../TrainComputerMark";
 import { yachtBoxWords, yachtWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { seatedName } from "@/lib/party/partyNames";
 
 /**
@@ -16,7 +16,7 @@ import { seatedName } from "@/lib/party/partyNames";
  * them), which of their three rolls this is, and the last box written.
  */
 export function YachtTurnLine({ game }: { game: YachtGame }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const YACHT_BOX_WORDS = yachtBoxWords(say.locale);
   const YACHT_COPY = yachtWords(say.locale);
   if (resignedBy(game) !== null) return <ResignedResult game={game} seats={game.players.length} nameOf={(seat) => seatedName(game, seat, say)} />;

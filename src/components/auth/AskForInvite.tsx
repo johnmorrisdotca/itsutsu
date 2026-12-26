@@ -4,7 +4,8 @@ import { useActionState, useId, useRef, useState } from "react";
 import { useMutation } from "@tanstack/react-query";
 
 import { askForInvite, issueInviteRequestStamp } from "@/app/(site)/join/askForInvite.actions";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import { BUTTON_BASE, BUTTON_STRONG, INPUT_CLASS, PANEL_CLASS, TONE_CLASS } from "@/components/ui/ui.constants";
 import { INVITE_REQUEST_FIELDS } from "./askForInvite.constants";
@@ -33,7 +34,7 @@ const IDLE: AskForInviteState = { kind: "idle" };
  * when it is drawn for somebody, and Send waits for it.
  */
 export function AskForInvite({ stamp, open = false, stampOnOpen = false }: { stamp: string | null; open?: boolean; stampOnOpen?: boolean }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   const [state, send, sending] = useActionState(askForInvite, IDLE);
   const aboutHint = useId();
   const { mutateAsync: issueStamp } = useMutation({ mutationFn: issueInviteRequestStamp, gcTime: 0 });
@@ -59,7 +60,7 @@ export function AskForInvite({ stamp, open = false, stampOnOpen = false }: { sta
       onToggle={(event) => whenOpened(event.currentTarget.open)}
     >
       <summary className="cursor-pointer text-sm font-medium" data-testid="ask-for-invite-open">
-        {say.say("auth.ask.open")}
+        {say("auth.ask.open")}
       </summary>
       {state.kind === "sent" ? (
         <p className={`mt-3 rounded-xl border px-3 py-2 text-sm ${TONE_CLASS.good}`} role="status" data-testid="ask-for-invite-sent">
@@ -68,7 +69,7 @@ export function AskForInvite({ stamp, open = false, stampOnOpen = false }: { sta
       ) : (
         <form action={send} className="mt-3 flex flex-col gap-3" data-testid="ask-for-invite-form">
           <p className="text-sm text-muted">
-            {say.say("auth.ask.lead", { site: SITE_NAME })}
+            {say("auth.ask.lead", { site: SITE_NAME })}
           </p>
           <input type="hidden" name="stamp" value={stampNow ?? ""} />
           {/*
@@ -79,12 +80,12 @@ export function AskForInvite({ stamp, open = false, stampOnOpen = false }: { sta
           */}
           <div className="absolute -left-[9999px] h-px w-px overflow-hidden" aria-hidden="true">
             <label>
-              {say.say("auth.ask.website")}
+              {say("auth.ask.website")}
               <input type="text" name={INVITE_REQUEST_FIELDS.trap} tabIndex={-1} autoComplete="off" defaultValue="" />
             </label>
           </div>
           <label className="flex flex-col gap-1">
-            <span className="text-sm">{say.say("auth.ask.email")}</span>
+            <span className="text-sm">{say("auth.ask.email")}</span>
             <input
               type="email"
               name="email"
@@ -97,7 +98,7 @@ export function AskForInvite({ stamp, open = false, stampOnOpen = false }: { sta
           </label>
           <label className="flex flex-col gap-1">
             <span className="text-sm">
-              {say.say("auth.ask.name")} <span className="text-muted">{say.say("auth.ask.optional")}</span>
+              {say("auth.ask.name")} <span className="text-muted">{say("auth.ask.optional")}</span>
             </span>
             <input
               type="text"
@@ -111,7 +112,7 @@ export function AskForInvite({ stamp, open = false, stampOnOpen = false }: { sta
           <div className="flex flex-col gap-1">
             <label className="flex flex-col gap-1">
               <span className="text-sm">
-                {say.say("auth.ask.about")} <span className="text-muted">{say.say("auth.ask.optional")}</span>
+                {say("auth.ask.about")} <span className="text-muted">{say("auth.ask.optional")}</span>
               </span>
               <textarea
                 name="about"
@@ -123,7 +124,7 @@ export function AskForInvite({ stamp, open = false, stampOnOpen = false }: { sta
               />
             </label>
             <span id={aboutHint} className="text-xs text-muted">
-              {say.say("auth.ask.aboutHint")}
+              {say("auth.ask.aboutHint")}
             </span>
           </div>
           {state.kind === "problem" ? (
@@ -137,7 +138,7 @@ export function AskForInvite({ stamp, open = false, stampOnOpen = false }: { sta
             className={`${BUTTON_BASE} ${BUTTON_STRONG} w-full py-2`}
             data-testid="ask-for-invite-send"
           >
-            {sending ? say.say("auth.ask.sending") : say.say("auth.ask.send")}
+            {sending ? say("auth.ask.sending") : say("auth.ask.send")}
           </button>
         </form>
       )}

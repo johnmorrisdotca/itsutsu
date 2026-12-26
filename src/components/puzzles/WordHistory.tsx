@@ -1,6 +1,7 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { Paired } from "@/components/i18n/Paired";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import { commaOf } from "@/lib/puzzles/puzzleText";
 import Link from "@/components/ui/Link";
 
@@ -56,18 +57,18 @@ function readWord(kind: WordKind, word: OwnWord): { hidden: string; boards: { gu
 }
 
 export async function WordHistory({ words, total, kind = "gomoji" }: { words: readonly OwnWord[]; total: number; kind?: WordKind }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   return (
     <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="word-history">
       <h2 className={SECTION_TITLE}>
-        <Paired en={say.say("pset.front.yourWords")} kanji="言葉" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
+        <Paired en={say("pset.front.yourWords")} kanji="言葉" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
         {total > 0 ? <span className="ml-2 normal-case tracking-normal text-muted">{total}</span> : null}
       </h2>
       {words.length === 0 ? (
         <p className="text-sm text-muted">
-          {say.say("pset.me.none")}{" "}
+          {say("pset.me.none")}{" "}
           <Link href={setUpPath(kind)} className="font-semibold text-ink underline-offset-2 hover:underline">
-            {say.say("pset.me.playOne")}
+            {say("pset.me.playOne")}
           </Link>
         </p>
       ) : (
@@ -77,16 +78,16 @@ export async function WordHistory({ words, total, kind = "gomoji" }: { words: re
           ))}
         </ul>
       )}
-      {total > words.length ? <p className="text-xs text-muted">{say.say("pword.hist.newest", { count: String(words.length), total: String(total) })}</p> : null}
+      {total > words.length ? <p className="text-xs text-muted">{say("pword.hist.newest", { count: String(words.length), total: String(total) })}</p> : null}
     </section>
   );
 }
 
-function WordRow({ word, kind, say }: { word: OwnWord; kind: WordKind; say: Speaker }) {
+function WordRow({ word, kind, say }: { word: OwnWord; kind: WordKind; say: Say }) {
   const { hidden, boards } = readWord(kind, word);
   // Found in 3 of the 6 guesses the level gave (`guessesTaken`), as the boards say it.
   const taken = guessesTaken(kind, word.size, word.level, word.givens, word.answer);
-  const outcome = word.solved ? say.say("pword.hist.foundIn", { count: taken === null ? (boards?.[0] === undefined ? "?" : String(Math.max(...boards.map((board) => board.guesses.length)))) : guessesText(taken) }) : say.say("pword.hist.notFound");
+  const outcome = word.solved ? say("pword.hist.foundIn", { count: taken === null ? (boards?.[0] === undefined ? "?" : String(Math.max(...boards.map((board) => board.guesses.length)))) : guessesText(taken) }) : say("pword.hist.notFound");
   return (
     <li className="flex flex-col gap-2 py-2" data-testid="word-history-row" data-solved={word.solved ? "true" : "false"}>
       <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
@@ -102,14 +103,14 @@ function WordRow({ word, kind, say }: { word: OwnWord; kind: WordKind; say: Spea
         </span>
         {/* This one word's points, and so the way into it, like its time and the word itself. */}
         <Link href={mySolvePath(kind, word.id)} className="ml-auto text-right leading-none underline-offset-2 hover:underline" data-testid="word-history-points">
-          <span className="font-semibold tabular-nums">{word.points}</span> <span className="text-[0.65rem] tracking-wide text-muted uppercase">{say.say("pword.hist.points")}</span>
+          <span className="font-semibold tabular-nums">{word.points}</span> <span className="text-[0.65rem] tracking-wide text-muted uppercase">{say("pword.hist.points")}</span>
         </Link>
       </div>
       {boards === null ? (
-        <p className="text-xs text-muted">{say.say("pword.hist.noGuesses")}</p>
+        <p className="text-xs text-muted">{say("pword.hist.noGuesses")}</p>
       ) : (
         boards.map((board, at) => (
-          <div key={at} className="flex flex-wrap gap-x-3 gap-y-1.5" aria-label={say.say("pword.hist.guessesAria", { list: board.guesses.map((guess) => guess.toUpperCase()).join(commaOf(say)) })} data-testid="word-history-board">
+          <div key={at} className="flex flex-wrap gap-x-3 gap-y-1.5" aria-label={say("pword.hist.guessesAria", { list: board.guesses.map((guess) => guess.toUpperCase()).join(commaOf(say)) })} data-testid="word-history-board">
             {board.guesses.map((guess, row) => {
               const marks = board.marks(guess);
               return (

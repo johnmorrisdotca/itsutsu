@@ -17,7 +17,7 @@ import type { OnlineOffer, SeatChoice } from "../online/online.types";
 import { SeatColourButton } from "../SeatColourButton";
 import { HitotsuTableTop } from "./HitotsuTableTop";
 import { hitotsuHouseWords, hitotsuScreenWords, onlineWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 const SPEC = PARTY_SPECS.hitotsu;
 const COUNTS = Array.from({ length: SPEC.mostPlayers - SPEC.fewestPlayers + 1 }, (_, at) => SPEC.fewestPlayers + at);
@@ -113,7 +113,7 @@ const onOff = (value: boolean): OnOff => (value ? "on" : "off");
  * rows are always laid out, those nobody sits in kept invisible.
  */
 export function HitotsuSetUp({ appearance, onStart, ready, online }: { appearance: Appearance; onStart: (game: HitotsuGame) => void; ready: { "data-ready": string }; online?: OnlineOffer }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const HITOTSU_COPY = hitotsuScreenWords(say.locale);
   const onOffNames: Record<OnOff, string> = { on: HITOTSU_COPY.on, off: HITOTSU_COPY.off };
   const HITOTSU_HOUSE_COPY = hitotsuHouseWords(say.locale);
@@ -136,8 +136,8 @@ export function HitotsuSetUp({ appearance, onStart, ready, online }: { appearanc
   const played: HitotsuOptions = { ...playedUnder(options), jumpIn: options.jumpIn && jumpAllowed };
   const allWild = options.mode === "all-wild";
   const launcher = options.mode === "launcher";
-  const modeNames: Record<HitotsuMode, string> = { classic: say.say("party.hitotsu.mode.classic"), "all-wild": say.say("party.hitotsu.mode.allWild"), launcher: say.say("party.hitotsu.mode.launcher") };
-  const modeLines: Record<HitotsuMode, string> = { classic: say.say("party.hitotsu.mode.classicLine"), "all-wild": say.say("party.hitotsu.mode.allWildLine"), launcher: say.say("party.hitotsu.mode.launcherLine") };
+  const modeNames: Record<HitotsuMode, string> = { classic: say("party.hitotsu.mode.classic"), "all-wild": say("party.hitotsu.mode.allWild"), launcher: say("party.hitotsu.mode.launcher") };
+  const modeLines: Record<HitotsuMode, string> = { classic: say("party.hitotsu.mode.classicLine"), "all-wild": say("party.hitotsu.mode.allWildLine"), launcher: say("party.hitotsu.mode.launcherLine") };
   const preview = startHitotsu(size, names.slice(0, count), 1, played, seated.map(() => true));
   const choose = (next: Mode) => {
     setMode(next);
@@ -184,7 +184,7 @@ export function HitotsuSetUp({ appearance, onStart, ready, online }: { appearanc
               >
                 <span className="text-sm font-semibold">
                   {option === "classic" ? HITOTSU_COPY.classic : HITOTSU_COPY.party}
-                  {option === "classic" ? <span className="ml-1 text-xs font-normal text-muted">{say.say("party.default")}</span> : null}
+                  {option === "classic" ? <span className="ml-1 text-xs font-normal text-muted">{say("party.default")}</span> : null}
                 </span>
                 <span className="text-xs leading-snug text-muted">{option === "classic" ? HITOTSU_COPY.classicLine : HITOTSU_COPY.partyLine}</span>
               </button>
@@ -252,12 +252,12 @@ export function HitotsuSetUp({ appearance, onStart, ready, online }: { appearanc
           })}
         </Section>
 
-        <Section legend={say.say("party.hitotsu.mode.legend")}>
-          <Tiles legend={say.say("party.hitotsu.mode.legend")} value={options.mode} options={HITOTSU_MODES} names={modeNames} lines={modeLines} testId="hitotsu-deck" onChange={(value) => set("mode", value)} />
+        <Section legend={say("party.hitotsu.mode.legend")}>
+          <Tiles legend={say("party.hitotsu.mode.legend")} value={options.mode} options={HITOTSU_MODES} names={modeNames} lines={modeLines} testId="hitotsu-deck" onChange={(value) => set("mode", value)} />
         </Section>
 
         <Section legend={HITOTSU_COPY.house}>
-          <Tiles legend={HITOTSU_HOUSE_COPY.stacking.legend} value={played.stacking} options={["off", "same", "any"] as const} names={HITOTSU_HOUSE_COPY.stacking.names} lines={HITOTSU_HOUSE_COPY.stacking.lines} testId="hitotsu-stacking" disabled={launcher} note={launcher ? say.say("party.hitotsu.mode.noStack") : undefined} onChange={(value) => set("stacking", value)} />
+          <Tiles legend={HITOTSU_HOUSE_COPY.stacking.legend} value={played.stacking} options={["off", "same", "any"] as const} names={HITOTSU_HOUSE_COPY.stacking.names} lines={HITOTSU_HOUSE_COPY.stacking.lines} testId="hitotsu-stacking" disabled={launcher} note={launcher ? say("party.hitotsu.mode.noStack") : undefined} onChange={(value) => set("stacking", value)} />
           <Tiles
             legend={HITOTSU_HOUSE_COPY.jumpIn.legend}
             value={onOff(played.jumpIn)}
@@ -269,10 +269,10 @@ export function HitotsuSetUp({ appearance, onStart, ready, online }: { appearanc
             note={jumpAllowed ? undefined : HITOTSU_HOUSE_COPY.jumpIn.people}
             onChange={(value) => set("jumpIn", value === "on")}
           />
-          <Tiles legend={HITOTSU_HOUSE_COPY.sevenZero.legend} value={onOff(played.sevenZero)} options={ON_OFF} names={onOffNames} lines={{ on: HITOTSU_HOUSE_COPY.sevenZero.on, off: HITOTSU_HOUSE_COPY.sevenZero.off }} testId="hitotsu-seven-zero" disabled={allWild} note={allWild ? say.say("party.hitotsu.mode.noNumbers") : undefined} onChange={(value) => set("sevenZero", value === "on")} />
-          <Tiles legend={HITOTSU_HOUSE_COPY.drawToMatch.legend} value={onOff(played.drawToMatch)} options={ON_OFF} names={onOffNames} lines={{ on: HITOTSU_HOUSE_COPY.drawToMatch.on, off: HITOTSU_HOUSE_COPY.drawToMatch.off }} testId="hitotsu-draw-to-match" disabled={launcher} note={launcher ? say.say("party.hitotsu.mode.noPile") : undefined} onChange={(value) => set("drawToMatch", value === "on")} />
-          <Tiles legend={say.say("party.hitotsu.finish.legend")} value={onOff(played.finishOnNumber)} options={ON_OFF} names={onOffNames} lines={{ on: say.say("party.hitotsu.finish.on"), off: say.say("party.hitotsu.finish.off") }} testId="hitotsu-finish-on-number" disabled={allWild} note={allWild ? say.say("party.hitotsu.mode.noNumbers") : undefined} onChange={(value) => set("finishOnNumber", value === "on")} />
-          <Tiles legend={HITOTSU_HOUSE_COPY.wildFour.legend} value={played.wildFour} options={["challenge", "strict"] as const} names={HITOTSU_HOUSE_COPY.wildFour.names} lines={HITOTSU_HOUSE_COPY.wildFour.lines} testId="hitotsu-wild-four" disabled={allWild} note={allWild ? say.say("party.hitotsu.mode.noChallenge") : undefined} onChange={(value) => set("wildFour", value)} />
+          <Tiles legend={HITOTSU_HOUSE_COPY.sevenZero.legend} value={onOff(played.sevenZero)} options={ON_OFF} names={onOffNames} lines={{ on: HITOTSU_HOUSE_COPY.sevenZero.on, off: HITOTSU_HOUSE_COPY.sevenZero.off }} testId="hitotsu-seven-zero" disabled={allWild} note={allWild ? say("party.hitotsu.mode.noNumbers") : undefined} onChange={(value) => set("sevenZero", value === "on")} />
+          <Tiles legend={HITOTSU_HOUSE_COPY.drawToMatch.legend} value={onOff(played.drawToMatch)} options={ON_OFF} names={onOffNames} lines={{ on: HITOTSU_HOUSE_COPY.drawToMatch.on, off: HITOTSU_HOUSE_COPY.drawToMatch.off }} testId="hitotsu-draw-to-match" disabled={launcher} note={launcher ? say("party.hitotsu.mode.noPile") : undefined} onChange={(value) => set("drawToMatch", value === "on")} />
+          <Tiles legend={say("party.hitotsu.finish.legend")} value={onOff(played.finishOnNumber)} options={ON_OFF} names={onOffNames} lines={{ on: say("party.hitotsu.finish.on"), off: say("party.hitotsu.finish.off") }} testId="hitotsu-finish-on-number" disabled={allWild} note={allWild ? say("party.hitotsu.mode.noNumbers") : undefined} onChange={(value) => set("finishOnNumber", value === "on")} />
+          <Tiles legend={HITOTSU_HOUSE_COPY.wildFour.legend} value={played.wildFour} options={["challenge", "strict"] as const} names={HITOTSU_HOUSE_COPY.wildFour.names} lines={HITOTSU_HOUSE_COPY.wildFour.lines} testId="hitotsu-wild-four" disabled={allWild} note={allWild ? say("party.hitotsu.mode.noChallenge") : undefined} onChange={(value) => set("wildFour", value)} />
         </Section>
 
         <p className={`min-h-5 text-xs ${nobody ? "text-shu" : "text-muted"}`}>{nobody ? HITOTSU_COPY.onePerson : severalOffer === undefined ? HITOTSU_COPY.kept : ONLINE_COPY.keptNote(seatsFillable(severalOffer, count))}</p>

@@ -1,8 +1,7 @@
 "use client";
 
 import { memo, useMemo, useRef, useState, type FocusEvent, type KeyboardEvent, type MouseEvent, type PointerEvent } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { cellLabel } from "@/lib/puzzles/cellLabel";
 import { clueDepth, crossesPath, metLines, outlines, runBetween, shadedPath, type MetLines } from "@/lib/puzzles/pictureLogic/paint";
 import type { CellState, PictureClues } from "@/lib/puzzles/pictureLogic/pictureLogic.types";
@@ -238,9 +237,9 @@ const PaperLayer = memo(function PaperLayer({
 
 /** One button a cell, for a keyboard and a screen reader: drawn again only when a cell's state or a Show mark changes, never for a drag's tint. */
 const CellButtons = memo(function CellButtons({ cells, wrong, size, depth, stop, live }: { cells: readonly CellState[]; wrong: ReadonlySet<number>; size: number; depth: number; stop: number; live: boolean }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const states = pictureCellWords(say.locale);
-  const said: Record<CellState, string> = { 0: say.say("pgrid.cell.blank"), 1: states["#"]!, 2: states.x! };
+  const said: Record<CellState, string> = { 0: say("pgrid.cell.blank"), 1: states["#"]!, 2: states.x! };
   const side = size + depth;
   return (
     <>

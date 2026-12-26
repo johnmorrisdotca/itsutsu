@@ -1,5 +1,6 @@
 
-import type { Speaker } from "../../lib/i18n/i18n";
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import type { PhraseKey } from "../../lib/i18n/i18n.constants";
 
 /**
@@ -131,12 +132,12 @@ export const POLL_RELIEF_FLOOR_MS = 2_500;
  * never do. Any press or key on the page wakes it too; the button is there so
  * nobody has to know that.
  */
-export const livePausedCopy = (say: Speaker) => ({
-  line: say.say("live.pausedLine"),
-  check: say.say("live.pausedCheck"),
+export const livePausedCopy = (say: Say) => ({
+  line: say("live.pausedLine"),
+  check: say("live.pausedCheck"),
   /* The countdown while the board IS asking — see `NextCheck`. */
-  nextIn: (seconds: number) => say.say("live.pausedNextIn", { seconds: String(seconds) }),
-  checking: say.say("live.pausedChecking"),
+  nextIn: (seconds: number) => say("live.pausedNextIn", { seconds: String(seconds) }),
+  checking: say("live.pausedChecking"),
 });
 
 /**
@@ -154,41 +155,41 @@ export const livePausedCopy = (say: Speaker) => ({
  * because a link that asked for something and quietly got the usual setting looks
  * exactly like a link that asked for nothing.
  */
-export const setUpUnread = (say: Speaker, names: readonly string[]) =>
-  say.say(names.length > 1 ? "live.unreadMany" : "live.unreadOne", { names: say.list(names) });
+export const setUpUnread = (say: Say, names: readonly string[]) =>
+  say(names.length > 1 ? "live.unreadMany" : "live.unreadOne", { names: say.list(names) });
 
 /** The kanji beside the folded rows' headings (an English reader's second script). */
 export const SET_UP_KANJI = { opening: "定石", ratings: "評価" } as const;
 
-export const setUpCopy = (say: Speaker) => {
+export const setUpCopy = (say: Say) => {
   /** An English label and the kanji beside it, said as one in the reader's language. */
   const pairText = (key: PhraseKey, kanji: string) => {
-    const pair = say.pair(key, kanji);
+    const pair = say.pair(say(key), kanji);
     return pair.kanji === null ? pair.text : `${pair.text} ${pair.kanji}`;
   };
   return {
   /** Under the sample board on the set-up screen, so nobody takes it for a game in progress. */
-  previewIs: (game: string) => say.say("live.previewIs", { game }),
+  previewIs: (game: string) => say("live.previewIs", { game }),
   // A puzzle's, in the same shape and length, so the line under the board is the same height whichever is chosen.
-  previewMahjong: say.say("live.previewMahjong"),
-  previewClue: say.say("live.previewClue"),
-  previewHive: say.say("live.previewHive"),
-  previewPuzzle: (puzzle: string) => say.say("live.previewPuzzle", { puzzle }),
+  previewMahjong: say("live.previewMahjong"),
+  previewClue: say("live.previewClue"),
+  previewHive: say("live.previewHive"),
+  previewPuzzle: (puzzle: string) => say("live.previewPuzzle", { puzzle }),
   /** A card game's, which has a deal and not a grid. */
-  previewCards: (game: string) => say.say("live.previewCards", { game }),
+  previewCards: (game: string) => say("live.previewCards", { game }),
   /** Added where the board is dealt from a seed, so this arrangement is one of many. */
-  previewDealt: say.say("live.previewDealt"),
+  previewDealt: say("live.previewDealt"),
   /** The heading and lead, where nothing but the opponent is known. */
-  against: (who: string) => say.say("live.against", { who }),
-  againstHint: (who: string) => say.say("live.againstHint", { who }),
+  against: (who: string) => say("live.against", { who }),
+  againstHint: (who: string) => say("live.againstHint", { who }),
   /** The heading and lead for a game being played again. */
-  again: (who: string) => say.say("live.again", { who }),
+  again: (who: string) => say("live.again", { who }),
   // `who` is said, not merely accepted: a confirmation that does not name the
   // person is a confirmation of nothing. The spec that caught it asks for the
   // name here, and the signature had promised it all along.
-  againHint: (who: string, colour: string) => say.say("live.againHint", { who, colour }),
+  againHint: (who: string, colour: string) => say("live.againHint", { who, colour }),
   /** Said when a rematch has been altered, because then it is not one. */
-  againChanged: say.say("live.againChanged"),
+  againChanged: say("live.againChanged"),
   /**
    * Said when a rematch's player has been changed. Then it is a new game with
    * these rules and not a rematch, and nothing a rematch is — the swap, the award —
@@ -196,24 +197,24 @@ export const setUpCopy = (say: Speaker) => {
    * random, neither of which has a name yet.
    */
   againElsewhere: (them: string, chosen: string | null) =>
-    chosen === null ? say.say("live.againNobody", { them }) : say.say("live.againElsewhere", { them, chosen }),
+    chosen === null ? say("live.againNobody", { them }) : say("live.againElsewhere", { them, chosen }),
   /** The heading and lead for a fork. */
-  fork: (move: number) => say.say("live.fork", { move: String(move) }),
-  forkHint: (move: number, who: string) => say.say("live.forkHint", { move: String(move), who }),
-  forkAlone: say.say("live.forkAlone"),
+  fork: (move: number) => say("live.fork", { move: String(move) }),
+  forkHint: (move: number, who: string) => say("live.forkHint", { move: String(move), who }),
+  forkAlone: say("live.forkAlone"),
   /** The head start's colour select, first under the Handicap heading: who is given a start. */
-  headStartFor: say.say("live.headStartFor"),
+  headStartFor: say("live.headStartFor"),
   /** What a head start is for, where somebody is choosing one. */
-  headStartHint: say.say("live.headStartHint"),
+  headStartHint: say("live.headStartHint"),
   /** The answer that gives nobody anything. */
-  headStartNone: say.say("live.headStartNone"),
-  freeTurns: say.say("live.freeTurns"),
-  freeTurnsHint: (colour: string) => say.say("live.freeTurnsHint", { colour }),
+  headStartNone: say("live.headStartNone"),
+  freeTurns: say("live.freeTurns"),
+  freeTurnsHint: (colour: string) => say("live.freeTurnsHint", { colour }),
   /** The handicap's colour select, under the Handicap heading: who takes on the harder rules. */
-  handicapFor: say.say("live.handicapFor"),
+  handicapFor: say("live.handicapFor"),
   /** What a handicap is for, where somebody is choosing one. */
-  handicapHint: say.say("live.handicapHint"),
-  handicapOpen: (colour: string) => say.say("live.handicapOpen", { colour, lower: colour.toLowerCase() }),
+  handicapHint: say("live.handicapHint"),
+  handicapOpen: (colour: string) => say("live.handicapOpen", { colour, lower: colour.toLowerCase() }),
   /**
    * SAID OUT LOUD WHEN A NAMED PLAYER IS NOT OFFERED AT THIS GAME.
    *
@@ -227,11 +228,11 @@ export const setUpCopy = (say: Speaker) => {
    * So it says which. This is the shape the lobby sentence already had a rule
    * about — fall back, and say you have.
    */
-  notAtThisGame: (who: string, game: string) => say.say("live.notAtThisGame", { who, game }),
+  notAtThisGame: (who: string, game: string) => say("live.notAtThisGame", { who, game }),
   /** Said where the opponent came in on the address rather than being chosen. */
-  opponentFixed: say.say("live.opponentFixed"),
+  opponentFixed: say("live.opponentFixed"),
   /** The way back out of a pre-filled screen to a blank one. */
-  startOver: say.say("live.startOver"),
+  startOver: say("live.startOver"),
   /**
    * What the button at the bottom now does, since it no longer makes anything.
    *
@@ -240,9 +241,9 @@ export const setUpCopy = (say: Speaker) => {
    * to be played. Somebody who has used this screen before needs telling once.
    */
   /* Sitting down at a matched seat IS the start: the rules are the ones just chosen, and the name is on the button. */
-  startLeads: say.say("live.startLeads"),
+  startLeads: say("live.startLeads"),
   /** What Begin does here: it writes the game, and the next thing you see is the board. */
-  beginHere: say.say("live.beginHere"),
+  beginHere: say("live.beginHere"),
   /**
    * THE BUTTON AT THE BOTTOM, named for what it does — and what it does has
    * changed twice.
@@ -265,13 +266,13 @@ export const setUpCopy = (say: Speaker) => {
   /** The press after a game has already been begun from this address, in this tab. */
   board: pairText("live.board", "対局へ"),
   /** The same press where somebody is already asking for exactly this game. */
-  continueToSeat: (who: string) => say.say("live.continueToSeat", { who }) + (say.pairsWithKanji ? " 次へ" : ""),
+  continueToSeat: (who: string) => say("live.continueToSeat", { who }) + (say.pairsWithKanji ? " 次へ" : ""),
   /* Which seat the asker takes, where it is theirs to choose — see `colourChoice.ts`. */
   colour: {
-    label: say.say("live.youPlay"),
-    black: say.say("live.black"),
-    white: say.say("live.white"),
-    lot: say.say("live.lot"),
+    label: say("live.youPlay"),
+    black: say("live.black"),
+    white: say("live.white"),
+    lot: say("live.lot"),
   },
   /**
    * How many games at once, as GoldToken asks it: No / Two-game / Four-game /
@@ -279,17 +280,17 @@ export const setUpCopy = (say: Speaker) => {
    * advantage of moving first evens out over it.
    */
   games: {
-    label: say.say("live.gamesLabel"),
-    one: say.say("live.gamesOne"),
-    many: (count: number) => say.say("live.gamesMany", { count: String(count) }),
+    label: say("live.gamesLabel"),
+    one: say("live.gamesOne"),
+    many: (count: number) => say("live.gamesMany", { count: String(count) }),
     /** Added to the seating sentence, so the press says what it will make. */
-    said: (count: number) => say.say("live.gamesSaid", { count: String(count) }),
+    said: (count: number) => say("live.gamesSaid", { count: String(count) }),
   },
   /** The headings over the screen's groups, in the order they are drawn. */
   sections: {
-    opponent: { title: say.say("live.sectionOpponent"), kanji: "対戦相手" },
-    rules: { title: say.say("live.sectionRules"), kanji: "規則" },
-    handicap: { title: say.say("live.sectionHandicap"), kanji: "ハンデ" },
+    opponent: { title: say("live.sectionOpponent"), kanji: "対戦相手" },
+    rules: { title: say("live.sectionRules"), kanji: "規則" },
+    handicap: { title: say("live.sectionHandicap"), kanji: "ハンデ" },
   },
   /**
    * The handicap group's folded row when neither side has been given anything
@@ -299,7 +300,7 @@ export const setUpCopy = (say: Speaker) => {
    * fold that is hiding a question, which is the fault `SetUpFold` exists to
    * not be. "None" is the answer, and it is the true one.
    */
-  noHandicap: say.say("live.noHandicap"),
+  noHandicap: say("live.noHandicap"),
   /**
    * The two words on a folded choice.
    *
@@ -316,18 +317,17 @@ export const setUpCopy = (say: Speaker) => {
      * has not been answered — it is the way to change your mind about one that
      * has. See `SetUpFold` on never summarising a question.
      */
-    among: (count: number) => say.say("live.foldAmong", { count: String(count) }),
+    among: (count: number) => say("live.foldAmong", { count: String(count) }),
   },
   /** The opening's own kanji, for the folded row's heading. */
   openingKanji: "定石",
   /** And the ratings', for the same row. */
   ratingsKanji: "評価",
   /** Where a posted seat can be found by whoever takes it. */
-  postedWhere: say.say("live.postedWhere"),
+  postedWhere: say("live.postedWhere"),
   /** The way to anybody the lists here do not hold. */
   /** With a `{link}` standing where the link to the players page falls; `weave` puts it there. */
-  elsewhere: say.say("live.elsewhere"),
-  elsewhereLink: say.say("live.elsewhereLink"),
+  elsewhereLink: say("live.elsewhereLink"),
   };
 };
 
@@ -338,7 +338,7 @@ export const setUpCopy = (say: Speaker) => {
  * used to be decided beside a board is decided on the doorstep now, so the panel
  * states rather than offers — see `SharedRules`.
  */
-export const sharedRulesCopy = (say: Speaker) => ({
+export const sharedRulesCopy = (say: Say) => ({
   /**
    * Why the rows are answers.
    *
@@ -347,9 +347,9 @@ export const sharedRulesCopy = (say: Speaker) => ({
    * change these, stone or no stone. A note that gives an out-of-date reason is
    * worse than a note giving none, because a reader believes it.
    */
-  settled: say.say("live.settled"),
-  handicapMeans: say.say("live.handicapMeans"),
-  headStartMeans: say.say("live.headStartMeans"),
+  settled: say("live.settled"),
+  handicapMeans: say("live.handicapMeans"),
+  headStartMeans: say("live.headStartMeans"),
 });
 
 /**
@@ -367,7 +367,7 @@ export const sharedRulesCopy = (say: Speaker) => ({
  * reading the DOORSTEP's words for its own paragraph is the sort of borrowing
  * that makes the next rewording miss one of the two.
  */
-export const signInToPlay = (say: Speaker) => say.say("live.signInToPlay");
+export const signInToPlay = (say: Say) => say("live.signInToPlay");
 
 /**
  * WHAT A READER WHO CAME IN BY INVITE CODE IS TOLD, where the choices they are
@@ -383,7 +383,7 @@ export const signInToPlay = (say: Speaker) => say.say("live.signInToPlay");
  * /join sends anybody already in straight back where they were going, so a
  * link there from here would be a press that lands on this same page.
  */
-export const askNeedsAccount = (say: Speaker) => say.say("live.askNeedsAccount");
+export const askNeedsAccount = (say: Say) => say("live.askNeedsAccount");
 
 /**
  * THE DOORSTEP, IN WORDS: the page between choosing a game and playing one.
@@ -398,34 +398,34 @@ export const askNeedsAccount = (say: Speaker) => say.say("live.askNeedsAccount")
  * which is how a confirmation screen becomes a step people click through without
  * reading.
  */
-export const doorstepCopy = (say: Speaker) => {
+export const doorstepCopy = (say: Say) => {
   const pairText = (key: PhraseKey, kanji: string) => {
-    const pair = say.pair(key, kanji);
+    const pair = say.pair(say(key), kanji);
     return pair.kanji === null ? pair.text : `${pair.text} ${pair.kanji}`;
   };
   return {
-  title: say.say("live.doorstepTitle"),
+  title: say("live.doorstepTitle"),
   kanji: say.pairsWithKanji ? "確認" : "",
   /** Above the table of rows, saying why nothing on this page can be changed here. */
-  note: say.say("live.doorstepNote"),
+  note: say("live.doorstepNote"),
   /** Taking a seat somebody has already posted, rather than making a second game. */
-  sit: (who: string) => say.say("live.sit", { who }) + (say.pairsWithKanji ? " 着席" : ""),
+  sit: (who: string) => say("live.sit", { who }) + (say.pairsWithKanji ? " 着席" : ""),
   change: pairText("live.change", "変更"),
   /** Who a game against a computer player drawn at random is against, before the draw. */
-  drawnFrom: (names: readonly string[]) => say.say("live.drawnFrom", { names: names.join(!say.spacesBetweenWords ? "、" : ", ") }),
+  drawnFrom: (names: readonly string[]) => say("live.drawnFrom", { names: names.join(!say.spacesBetweenWords ? "、" : ", ") }),
   /** Once this doorstep has made its game, the same control opens its board. */
   board: pairText("live.board", "対局へ"),
-  made: say.say("live.made"),
-  another: say.say("live.another"),
-  refused: say.say("live.refused"),
+  made: say("live.made"),
+  another: say("live.another"),
+  refused: say("live.refused"),
   /*
    * WHERE THE GAME CAME FROM A REMATCH, what it is now — see `describeLineage`.
    * `them` is always the player from last time: the one a rematch repeats, and the
    * one a new game against somebody else is not a rematch of.
    */
-  rematchOf: (them: string) => say.say("live.rematchOf", { them }),
-  rematchChanged: (them: string) => say.say("live.rematchChanged", { them }),
-  notRematch: (them: string) => say.say("live.notRematch", { them }),
+  rematchOf: (them: string) => say("live.rematchOf", { them }),
+  rematchChanged: (them: string) => say("live.rematchChanged", { them }),
+  notRematch: (them: string) => say("live.notRematch", { them }),
   /**
    * The seat went between this page being drawn and Begin being pressed.
    *
@@ -433,15 +433,15 @@ export const doorstepCopy = (say: Speaker) => {
    * one used to do it silently — a press naming one person quietly posting a game
    * for anyone. The destination was right; doing it without saying so was not.
    */
-  seatGone: say.say("live.seatGone"),
+  seatGone: say("live.seatGone"),
   /** Why a posted seat is no longer there to be taken — one line per reason. */
   gone: {
-    taken: say.say("live.goneTaken"),
-    finished: say.say("live.goneFinished"),
-    missing: say.say("live.goneMissing"),
-    "other-game": say.say("live.goneOtherGame"),
+    taken: say("live.goneTaken"),
+    finished: say("live.goneFinished"),
+    missing: say("live.goneMissing"),
+    "other-game": say("live.goneOtherGame"),
     /** A seat whose game is set up differently — another opening, rated where friendly was chosen. */
-    "other-rules": say.say("live.goneOtherRules"),
+    "other-rules": say("live.goneOtherRules"),
   },
   };
 };
@@ -462,34 +462,34 @@ export const doorstepCopy = (say: Speaker) => {
  * rebuff. The owner: "no penalties for refusing."
  */
 /** The panel beside a game that is one of a match; see `MatchPanel`. */
-export const matchPanelCopy = (say: Speaker) => ({
-  title: say.say("live.matchTitle"),
+export const matchPanelCopy = (say: Say) => ({
+  title: say("live.matchTitle"),
   kanji: say.pairsWithKanji ? "番勝負" : "",
-  lead: (size: number) => say.say("live.matchLead", { size: String(size) }),
-  game: (index: number) => say.say("live.matchGame", { index: String(index) }),
-  you: (colour: string) => say.say("live.matchYou", { colour: colour.toLowerCase() }),
-  here: say.say("live.matchHere"),
+  lead: (size: number) => say("live.matchLead", { size: String(size) }),
+  game: (index: number) => say("live.matchGame", { index: String(index) }),
+  you: (colour: string) => say("live.matchYou", { colour: colour.toLowerCase() }),
+  here: say("live.matchHere"),
   state: {
-    offered: say.say("live.matchOffered"),
-    playing: say.say("live.matchPlaying"),
-    black: say.say("live.matchBlack"),
-    white: say.say("live.matchWhite"),
-    drawn: say.say("live.matchDrawn"),
-    declined: say.say("live.matchDeclined"),
-    withdrawn: say.say("live.matchWithdrawn"),
+    offered: say("live.matchOffered"),
+    playing: say("live.matchPlaying"),
+    black: say("live.matchBlack"),
+    white: say("live.matchWhite"),
+    drawn: say("live.matchDrawn"),
+    declined: say("live.matchDeclined"),
+    withdrawn: say("live.matchWithdrawn"),
   },
 });
 
-export const offerPanelCopy = (say: Speaker) => ({
+export const offerPanelCopy = (say: Say) => ({
   toMe: {
-    title: say.say("live.offerToMeTitle"),
+    title: say("live.offerToMeTitle"),
     kanji: say.pairsWithKanji ? "申込" : "",
-    lead: (who: string) => say.say("live.offerToMeLead", { who }),
+    lead: (who: string) => say("live.offerToMeLead", { who }),
   },
   fromMe: {
-    title: say.say("live.offerFromMeTitle"),
+    title: say("live.offerFromMeTitle"),
     kanji: say.pairsWithKanji ? "申込済" : "",
-    lead: (who: string) => say.say("live.offerFromMeLead", { who }),
+    lead: (who: string) => say("live.offerFromMeLead", { who }),
   },
 });
 
@@ -502,8 +502,8 @@ export const offerPanelCopy = (say: Speaker) => ({
  * take a couple of seconds, and a board that sits still is indistinguishable
  * from one that has stopped working.
  */
-export const botSeatCopy = (say: Speaker) => ({
-  thinking: say.say("live.thinking"),
+export const botSeatCopy = (say: Say) => ({
+  thinking: say("live.thinking"),
 });
 
 /**
@@ -513,12 +513,12 @@ export const botSeatCopy = (say: Speaker) => ({
  * is a setting rather than a question asked every turn — a button that moves
  * you somewhere should say where before it is pressed, not after.
  */
-export const liveMoveCopy = (say: Speaker) => ({
-  submit: say.say("live.submit"),
-  submitToNext: say.say("live.submitToNext"),
-  submitToSame: (game: string) => say.say("live.submitToSame", { game }),
-  submitToMyGames: say.say("live.submitToMyGames"),
-  startOver: say.say("live.startMoveOver"),
+export const liveMoveCopy = (say: Say) => ({
+  submit: say("live.submit"),
+  submitToNext: say("live.submitToNext"),
+  submitToSame: (game: string) => say("live.submitToSame", { game }),
+  submitToMyGames: say("live.submitToMyGames"),
+  startOver: say("live.startMoveOver"),
   /*
    * WHERE THE STONE ACTUALLY WENT, said in words. On a phone the point a
    * finger lands on and the point it meant are a few pixels apart, and the
@@ -526,14 +526,14 @@ export const liveMoveCopy = (say: Speaker) => ({
    * says it, which are two different ways of being told and one of them
    * survives a thumb being in the way.
    */
-  placedAt: (point: string) => say.say("live.placedAt", { point }),
+  placedAt: (point: string) => say("live.placedAt", { point }),
   /** The arrows that move it a point at a time, before it is sent. */
   nudge: {
-    label: say.say("live.nudge"),
-    up: say.say("live.nudgeUp"),
-    down: say.say("live.nudgeDown"),
-    left: say.say("live.nudgeLeft"),
-    right: say.say("live.nudgeRight"),
+    label: say("live.nudge"),
+    up: say("live.nudgeUp"),
+    down: say("live.nudgeDown"),
+    left: say("live.nudgeLeft"),
+    right: say("live.nudgeRight"),
   },
 });
 
@@ -583,25 +583,25 @@ export const BOARD_FIT_ROOM = "--board-room";
 export const BOARD_FIT_BELOW_PX = 72;
 
 /** What the Go help under the board says; see `GoHelp`. */
-export const goHelpCopy = (say: Speaker) => ({
-  title: say.say("live.goHelpTitle"),
+export const goHelpCopy = (say: Say) => ({
+  title: say("live.goHelpTitle"),
   kanji: say.pairsWithKanji ? "手引" : "",
-  passed: (them: string) => say.say("live.goPassed", { them }),
+  passed: (them: string) => say("live.goPassed", { them }),
   atariMine: (at: string, liberty: string, stones: number) =>
-    say.say("live.goAtariMine", { at, liberty, stones: say.count("live.stones", stones) }),
+    say("live.goAtariMine", { at, liberty, stones: say("live.stones", { ...countValues(say.locale, stones) }) }),
   atariTheirs: (them: string, at: string, liberty: string, stones: number) =>
-    say.say("live.goAtariTheirs", { them, at, liberty, stones: say.count("live.stones", stones) }),
-  fillsOwnEye: (placed: string) => say.say("live.goFillsOwnEye", { placed }),
-  selfAtari: (placed: string) => say.say("live.goSelfAtari", { placed }),
-  howToWin: say.say("live.goHowToWin"),
+    say("live.goAtariTheirs", { them, at, liberty, stones: say("live.stones", { ...countValues(say.locale, stones) }) }),
+  fillsOwnEye: (placed: string) => say("live.goFillsOwnEye", { placed }),
+  selfAtari: (placed: string) => say("live.goSelfAtari", { placed }),
+  howToWin: say("live.goHowToWin"),
 });
 
 /** The note that can go with a move, offered where the move is sent; see `MoveNoteField`. */
-export const moveNoteCopy = (say: Speaker) => ({
-  open: say.say("live.noteOpen"),
-  label: say.say("live.noteLabel"),
-  placeholder: say.say("live.notePlaceholder"),
-  close: say.say("live.noteClose"),
+export const moveNoteCopy = (say: Say) => ({
+  open: say("live.noteOpen"),
+  label: say("live.noteLabel"),
+  placeholder: say("live.notePlaceholder"),
+  close: say("live.noteClose"),
 });
 
 /**
@@ -648,10 +648,10 @@ export const SET_UP_PREVIEW_CAPTION = "min-h-[calc(3lh+0.5rem)] text-center text
  * Japanese and the kanji beside them is dropped: it is the English reader's
  * second script, and theirs is already the first.
  */
-export const startPress = (say: Speaker) => ({
-  start: { words: say.say("live.start"), kanji: say.pairsWithKanji ? "始" : "" },
-  alone: { words: say.say("live.startAlone"), kanji: say.pairsWithKanji ? "独" : "" },
-  friend: { words: say.say("live.startFriend"), kanji: say.pairsWithKanji ? "友" : "" },
-  resume: { words: say.say("live.startResume"), kanji: say.pairsWithKanji ? "続" : "" },
-  starting: say.say("live.starting"),
+export const startPress = (say: Say) => ({
+  start: { words: say("live.start"), kanji: say.pairsWithKanji ? "始" : "" },
+  alone: { words: say("live.startAlone"), kanji: say.pairsWithKanji ? "独" : "" },
+  friend: { words: say("live.startFriend"), kanji: say.pairsWithKanji ? "友" : "" },
+  resume: { words: say("live.startResume"), kanji: say.pairsWithKanji ? "続" : "" },
+  starting: say("live.starting"),
 });

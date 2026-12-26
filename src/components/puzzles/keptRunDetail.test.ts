@@ -1,11 +1,11 @@
+import { translatorFor } from "@/lib/i18n/translations";
+import { countValues } from "@/lib/i18n/formats";
 import { describe, expect, it } from "vitest";
-
-import { speaker } from "@/lib/i18n/i18n";
 
 import { keptRunDetail } from "./keptRunDetail";
 
-const EN = speaker("en");
-const JA = speaker("ja");
+const EN = translatorFor("en");
+const JA = translatorFor("ja");
 const RUN = { size: 3, level: "easy", seed: 1234, checksAllowed: null, hintsAllowed: false, strict: false, elapsedMs: 83_000 };
 
 describe("a kept run, named by what it is", () => {
@@ -32,13 +32,13 @@ describe("a kept run, named by what it is", () => {
 
 describe("the note above a puzzle's set-up, in both languages", () => {
   it("counts the runs in each, and names the run in the Continue", () => {
-    const en = speaker("en");
-    const ja = speaker("ja");
-    expect(en.count("live.kept", 1)).toBe("You have one in progress");
-    expect(en.count("live.kept", 3)).toBe("You have 3 in progress");
-    expect(ja.count("live.kept", 3)).toContain("3");
-    expect(en.say("live.keptContinue", { run: "3×3 · Easy" })).toBe("Continue your 3×3 · Easy");
-    expect(ja.say("live.keptContinue", { run: "3×3 · Easy" })).toContain("3×3 · Easy");
-    expect(ja.say("live.keptContinue", { run: "3×3 · Easy" })).not.toContain("Continue");
+    const en = translatorFor("en");
+    const ja = translatorFor("ja");
+    expect(en("live.kept", { ...countValues(en.locale, 1) })).toBe("You have one in progress");
+    expect(en("live.kept", { ...countValues(en.locale, 3) })).toBe("You have 3 in progress");
+    expect(ja("live.kept", { ...countValues(ja.locale, 3) })).toContain("3");
+    expect(en("live.keptContinue", { run: "3×3 · Easy" })).toBe("Continue your 3×3 · Easy");
+    expect(ja("live.keptContinue", { run: "3×3 · Easy" })).toContain("3×3 · Easy");
+    expect(ja("live.keptContinue", { run: "3×3 · Easy" })).not.toContain("Continue");
   });
 });

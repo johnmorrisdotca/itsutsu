@@ -1,10 +1,12 @@
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import { connection } from "next/server";
 import Link from "@/components/ui/Link";
 
 import { ASK_FOR_INVITE_PATH } from "@/components/auth/askForInvite.constants";
 import { Paired } from "@/components/i18n/Paired";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import { PlayerName } from "@/components/players/PlayerName";
 import { PANEL_CLASS, SECTION_TITLE, TABLE_SCROLL } from "@/components/ui/ui.constants";
 import { currentMemberId, currentSession } from "@/lib/auth/currentSession";
@@ -39,10 +41,10 @@ import { hadHeadStart } from "@/lib/puzzles/gomoji/headStart";
 export async function PuzzleFastest({ kind, title, whole = false }: { kind: PuzzleKind; title: string; whole?: boolean }) {
   await connection();
   const session = await currentSession();
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const heading = (
     <h2 className={SECTION_TITLE}>
-      <Paired en={say.say("pset.fast.heading")} kanji="最速" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
+      <Paired en={say("pset.fast.heading")} kanji="最速" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
     </h2>
   );
   if (session === null) {
@@ -50,14 +52,14 @@ export async function PuzzleFastest({ kind, title, whole = false }: { kind: Puzz
       <section className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="puzzle-fastest">
         {heading}
         <p className="text-sm text-muted" data-testid="puzzle-fastest-shut">
-          {say.say("pset.fast.shut", { title })}
+          {say("pset.fast.shut", { title })}
         </p>
         <p className="text-sm">
           <Link href="/join" className="font-semibold underline-offset-2 hover:underline">
-            {say.say("points.board.haveInvite")}
+            {say("points.board.haveInvite")}
           </Link>{" "}
           <Link href={ASK_FOR_INVITE_PATH} className="text-muted underline-offset-2 hover:underline">
-            {say.say("points.board.noInvite")}
+            {say("points.board.noInvite")}
           </Link>
         </p>
       </section>
@@ -72,7 +74,7 @@ export async function PuzzleFastest({ kind, title, whole = false }: { kind: Puzz
       {whole ? null : (
         <p className="text-sm">
           <Link href={standingsPath(kind)} className="font-semibold underline-offset-2 hover:underline" data-testid="puzzle-fastest-all">
-            {say.say("pset.fast.every")}
+            {say("pset.fast.every")}
           </Link>
         </p>
       )}
@@ -111,7 +113,7 @@ export function FastestTable({
   tags: ReadonlyMap<string, NameTag>;
   whole: boolean;
   me: string | null;
-  say: Speaker;
+  say: Say;
 }) {
   const spec = PUZZLE_SPECS[kind];
   const words = spec.helps === false;
@@ -148,9 +150,9 @@ export function FastestTable({
   if (shown.length === 0) {
     return (
       <p className="text-sm text-muted" data-testid="puzzle-fastest-nobody">
-        {say.say("pset.fast.nobody")}{say.pairsWithKanji ? " " : ""}
+        {say("pset.fast.nobody")}{say.pairsWithKanji ? " " : ""}
         <Link href={setUpPath(kind)} className="font-semibold text-ink underline-offset-2 hover:underline">
-          {say.say("pset.fast.beFirst")}
+          {say("pset.fast.beFirst")}
         </Link>
       </p>
     );
@@ -171,12 +173,12 @@ export function FastestTable({
         <thead className="text-[0.62rem] font-semibold tracking-normal text-muted uppercase @sm:tracking-[0.12em]">
           <tr>
             <th className={`${cell} w-6 text-right`}>#</th>
-            <th className={`${cell} w-full text-left`}>{say.say("points.board.player")}</th>
-            <th className={`${cell} text-right`}>{say.say("pset.col.time")}</th>
-            {words ? <th className={`${cell} text-right`}>{say.say(spec.lattice === true ? "pset.col.swaps" : spec.cards === true ? "pset.col.moves" : "pset.col.guesses")}</th> : null}
-            <th className={`${cell} text-right`}>{say.say("pset.col.points")}</th>
+            <th className={`${cell} w-full text-left`}>{say("points.board.player")}</th>
+            <th className={`${cell} text-right`}>{say("pset.col.time")}</th>
+            {words ? <th className={`${cell} text-right`}>{say(spec.lattice === true ? "pset.col.swaps" : spec.cards === true ? "pset.col.moves" : "pset.col.guesses")}</th> : null}
+            <th className={`${cell} text-right`}>{say("pset.col.points")}</th>
             <th className={`${replay} py-1 text-right`}>
-              <span className="sr-only">{say.say("pset.col.replay")}</span>
+              <span className="sr-only">{say("pset.col.replay")}</span>
             </th>
           </tr>
         </thead>
@@ -198,10 +200,10 @@ export function FastestTable({
                     <Link
                       href={puzzleRecordHref(kind, { size: row.size, level: row.level, clock: row.clock, words: words ? row.count : null, sort: PUZZLE_RECORD_SORTS.fastest })}
                       className="underline-offset-2 hover:underline"
-                      title={say.say("pset.fast.everySolve")}
+                      title={say("pset.fast.everySolve")}
                       data-testid="puzzle-fastest-every"
                     >
-                      {label} <span className="font-normal text-muted">{say.say("pset.fast.everySolveLink")}</span>
+                      {label} <span className="font-normal text-muted">{say("pset.fast.everySolveLink")}</span>
                     </Link>
                   )}
                 </th>
@@ -210,7 +212,7 @@ export function FastestTable({
                 <tr className="border-t border-rule">
                   <td colSpan={columns} className="py-1 text-muted">
                     <Link href={setUpPath(kind)} className="underline-offset-2 hover:underline">
-                      {say.say("pset.fast.nobodyYet")}
+                      {say("pset.fast.nobodyYet")}
                     </Link>
                   </td>
                 </tr>
@@ -218,14 +220,14 @@ export function FastestTable({
                 row.at.fastest.map((solve, index) => {
                   const mine = solve.memberId === me;
                   const help = [
-                    solve.hintsUsed !== null && solve.hintsUsed > 0 ? (hadHeadStart(kind, row.level, solve.hintsUsed) ? say.say("pset.fast.headStart") : say.say("pset.fast.hints")) : null,
-                    solve.checksAllowed !== null ? say.count("puzzle.count.check", solve.checksAllowed) : null,
+                    solve.hintsUsed !== null && solve.hintsUsed > 0 ? (hadHeadStart(kind, row.level, solve.hintsUsed) ? say("pset.fast.headStart") : say("pset.fast.hints")) : null,
+                    solve.checksAllowed !== null ? say("puzzle.count.check", { ...countValues(say.locale, solve.checksAllowed) }) : null,
                   ].filter((part) => part !== null);
                   return (
                     <tr key={solve.id} className="border-t border-rule align-baseline" data-testid="puzzle-fastest-rank" data-solve={solve.id} data-member={solve.memberId}>
                       <td className={`${cell} text-right text-muted tabular-nums`}>{index + 1}</td>
                       <td className={`${cell} whitespace-nowrap`}>
-                        <PlayerName name={names.get(solve.memberId) ?? ""} memberId={solve.memberId} fallback={say.say("points.board.aMember")} tag={tags.get(solve.memberId)} />
+                        <PlayerName name={names.get(solve.memberId) ?? ""} memberId={solve.memberId} fallback={say("points.board.aMember")} tag={tags.get(solve.memberId)} />
                         {help.length === 0 ? null : (
                           <span className="block text-xs text-muted" data-testid="puzzle-fastest-help">
                             {help.join(" · ")}
@@ -248,10 +250,10 @@ export function FastestTable({
                         <Link
                           href={mine ? mySolvePath(kind, solve.id) : solvePath(kind, solve.id)}
                           className="text-xs underline-offset-2 hover:underline"
-                          title={say.say("pset.fast.watchAgain")}
+                          title={say("pset.fast.watchAgain")}
                           data-testid="puzzle-fastest-replay"
                         >
-                          {say.say("pset.fast.replay")}
+                          {say("pset.fast.replay")}
                         </Link>
                       </td>
                     </tr>
@@ -265,13 +267,13 @@ export function FastestTable({
           <tbody key={clock} data-testid="puzzle-fastest-row" data-clock={clock}>
             <tr className="border-t border-rule-strong">
               <th colSpan={columns} scope="rowgroup" className="pt-2 pb-1 text-left text-xs font-semibold">
-                {say.say("pset.fast.anySize")} <ClockMark clock={clock} />
+                {say("pset.fast.anySize")} <ClockMark clock={clock} />
               </th>
             </tr>
             <tr className="border-t border-rule">
               <td colSpan={columns} className="py-1 text-muted">
                 <Link href={joinQuery(setUpPath(kind), `?clock=${clock}`)} className="underline-offset-2 hover:underline" data-testid="puzzle-fastest-clock-first">
-                  {say.say("pset.fast.nobodyOnClock", { clock: clockName(clock, say.locale) })}
+                  {say("pset.fast.nobodyOnClock", { clock: clockName(clock, say.locale) })}
                 </Link>
               </td>
             </tr>

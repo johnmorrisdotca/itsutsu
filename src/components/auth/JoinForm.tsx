@@ -5,8 +5,7 @@ import { useRouter } from "next/navigation";
 import { useQueryClient } from "@tanstack/react-query";
 import { signIn } from "next-auth/react";
 import { useId, useState, type FormEvent } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import {
   BUTTON_BASE,
   BUTTON_STRONG,
@@ -73,7 +72,7 @@ export function JoinForm({
   const router = useRouter();
   const localePath = useLocalePath();
   const queryClient = useQueryClient();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const hydrated = useHydrated();
   const next = nextFromAddress && hydrated ? nextInAddress(nextAsDrawn) : nextAsDrawn;
   const mode: "invite" | "admin" = operator ? "admin" : "invite";
@@ -123,7 +122,7 @@ export function JoinForm({
           | null;
         setError(
           response.status === 429
-            ? say.say("auth.join.tooMany")
+            ? say("auth.join.tooMany")
             : (refusalText(body, say, "auth.join.refused")),
         );
         setBusy(false);
@@ -142,7 +141,7 @@ export function JoinForm({
       router.replace(landed?.welcome === true ? `/me?welcome=1&next=${encodeURIComponent(landing)}` : landing);
       router.refresh();
     } catch {
-      setError(say.say("auth.join.unreachable"));
+      setError(say("auth.join.unreachable"));
       setBusy(false);
     }
   }
@@ -168,16 +167,16 @@ export function JoinForm({
         </h1>
         <p className="text-sm text-muted">
           {mode === "admin"
-            ? say.say("auth.join.operatorLead")
+            ? say("auth.join.operatorLead")
             : shut
-              ? say.say("auth.join.shutLead", { site: SITE_NAME })
+              ? say("auth.join.shutLead", { site: SITE_NAME })
               : pending !== null
                 ? registration === "open"
-                  ? say.say("auth.join.pendingOpen", { name: pending.name || pending.email })
-                  : say.say("auth.join.pendingCode", { name: pending.name || pending.email, count: say.number(CODE_WORDS) })
+                  ? say("auth.join.pendingOpen", { name: pending.name || pending.email })
+                  : say("auth.join.pendingCode", { name: pending.name || pending.email, count: say.number(CODE_WORDS) })
                 : registration === "open"
-                  ? say.say("auth.join.openLead")
-                  : say.say("auth.join.codeLead")}
+                  ? say("auth.join.openLead")
+                  : say("auth.join.codeLead")}
         </p>
       </div>
 
@@ -200,7 +199,7 @@ export function JoinForm({
             data-testid="google-signin"
             data-next={next}
           >
-            {say.say("auth.join.google")}
+            {say("auth.join.google")}
           </button>
           {mode === "invite" && !showInviteCode && !shut ? (
             <button
@@ -209,10 +208,10 @@ export function JoinForm({
               className="text-center text-xs text-muted underline underline-offset-4"
               data-testid="show-invite-code"
             >
-              {say.say("auth.join.useCode")}
+              {say("auth.join.useCode")}
             </button>
           ) : mode === "admin" ? (
-            <p className="text-center text-xs text-muted">{say.say("auth.join.orOperator")}</p>
+            <p className="text-center text-xs text-muted">{say("auth.join.orOperator")}</p>
           ) : null}
         </>
       ) : null}
@@ -230,7 +229,7 @@ export function JoinForm({
           */
           <div className="flex flex-col gap-1">
             <label className="flex flex-col gap-1">
-              <span className="text-sm">{say.say("auth.join.codeLabel")}</span>
+              <span className="text-sm">{say("auth.join.codeLabel")}</span>
               <input
                 className={`${INPUT_CLASS} font-mono`}
                 value={code}
@@ -245,14 +244,14 @@ export function JoinForm({
               />
             </label>
             <span id={codeHintId} className="text-xs text-muted">
-              {say.say("auth.join.codeHint")}
+              {say("auth.join.codeHint")}
             </span>
           </div>
         )
       ) : (
         <>
           <label className="flex flex-col gap-1">
-            <span className="text-sm">{say.say("auth.join.email")}</span>
+            <span className="text-sm">{say("auth.join.email")}</span>
             <input
               type="email"
               className={INPUT_CLASS}
@@ -263,7 +262,7 @@ export function JoinForm({
             />
           </label>
           <label className="flex flex-col gap-1">
-            <span className="text-sm">{say.say("auth.join.operatorToken")}</span>
+            <span className="text-sm">{say("auth.join.operatorToken")}</span>
             <input
               type="password"
               className={INPUT_CLASS}
@@ -294,11 +293,11 @@ export function JoinForm({
             className={`${BUTTON_BASE} ${BUTTON_STRONG} w-full py-2`}
             data-testid="join-submit"
           >
-            {busy ? say.say("auth.join.checking") : say.say("auth.join.enter")}
+            {busy ? say("auth.join.checking") : say("auth.join.enter")}
           </button>
           {pending !== null ? (
             <Link href="/api/auth/signout" className="text-xs text-muted underline underline-offset-4">
-              {say.say("auth.join.notYou")}
+              {say("auth.join.notYou")}
             </Link>
           ) : null}
         </div>

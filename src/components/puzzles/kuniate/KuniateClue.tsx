@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { country, countryName } from "@johnmorrisdotca/kuni";
 
 import { BOARD_THEMES, DEFAULT_APPEARANCE } from "@/components/board/Board.constants";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { KUNIATE_CAPITAL, KUNIATE_FLAG } from "@/lib/puzzles/kuniate/code";
 
 import { PuzzleBoard } from "../PuzzleBoard";
@@ -25,7 +25,7 @@ type Shown = { code: string; size: number; outline?: { viewBox: string; path: st
  * Each is fetched for this one country and nothing else (`loaders.constants.ts`).
  */
 export function KuniateClue({ code, size }: { code: string; size: number }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [shown, setShown] = useState<Shown>(null);
   const way = size;
 
@@ -54,11 +54,11 @@ export function KuniateClue({ code, size }: { code: string; size: number }) {
               {capital}
             </p>
           ) : here?.outline !== undefined ? (
-            <svg viewBox={here.outline.viewBox} className="block h-full w-full" role="img" aria-label={say.say("pword.kuniate.outlineLabel")} data-testid="kuniate-outline">
+            <svg viewBox={here.outline.viewBox} className="block h-full w-full" role="img" aria-label={say("pword.kuniate.outlineLabel")} data-testid="kuniate-outline">
               <path d={here.outline.path} fill={INK} />
             </svg>
           ) : here?.flag !== undefined ? (
-            <span className="flex max-h-full w-full items-center justify-center [&>svg]:h-auto [&>svg]:max-h-full [&>svg]:w-full [&>svg]:shadow-[0_0_0_1px_#d6d3d1]" role="img" aria-label={say.say("pword.kuniate.flagLabel")} data-testid="kuniate-flag" dangerouslySetInnerHTML={{ __html: here.flag }} />
+            <span className="flex max-h-full w-full items-center justify-center [&>svg]:h-auto [&>svg]:max-h-full [&>svg]:w-full [&>svg]:shadow-[0_0_0_1px_#d6d3d1]" role="img" aria-label={say("pword.kuniate.flagLabel")} data-testid="kuniate-flag" dangerouslySetInnerHTML={{ __html: here.flag }} />
           ) : null}
         </div>
       </PuzzleBoard>

@@ -1,8 +1,8 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { NO_HEAD_START, STONES, STONE_DISPLAY } from "@/lib/gomoku/gomoku.constants";
 import { dottedText, stoneName } from "@/lib/gomoku/seatWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { TRADITIONAL_HEAD_START_DISPLAY, freeTurnsWords } from "@/lib/gomoku/headStartWords";
 import { freeTurnsOffered, traditionalCounts, traditionalKind } from "@/lib/gomoku/rules/headStart";
 import type { HeadStart, Stone } from "@/lib/gomoku/gomoku.types";
@@ -51,7 +51,7 @@ export function HeadStartChoice({
   disabled?: boolean;
   testPrefix?: string;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const SET_UP_COPY = setUpCopy(say);
   const stone = value.stone;
   const kind = traditionalKind(variant);
@@ -106,7 +106,7 @@ export function HeadStartChoice({
           ) : null}
 
           {tradition !== null && counts.length > 0 ? (
-            <Field label={dottedText(say, tradition.label, tradition.kanji)} hint={say.say("live.sourceLine", { description: say.say(tradition.description), from: say.say(tradition.from) })}>
+            <Field label={dottedText(say, tradition.label, tradition.kanji)} hint={say("live.sourceLine", { description: say(tradition.description), from: say(tradition.from) })}>
               <Select
                 value={counts.includes(value.traditional) ? value.traditional : 0}
                 disabled={disabled}
@@ -116,7 +116,7 @@ export function HeadStartChoice({
                 <option value={0}>{SET_UP_COPY.headStartNone}</option>
                 {counts.map((given) => (
                   <option key={given} value={given}>
-                    {say.count(tradition.count, given)}
+                    {say(tradition.count, { ...countValues(say.locale, given) })}
                   </option>
                 ))}
               </Select>

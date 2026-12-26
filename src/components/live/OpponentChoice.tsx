@@ -1,11 +1,8 @@
 "use client";
-
+import { translatorFor } from "@/lib/i18n/translations";
 import { useId, useState, type ReactNode } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { inReadersLanguage } from "@/lib/rating/guestName";
-import { speaker as speakerFor } from "@/lib/i18n/i18n";
-import { weave } from "@/lib/i18n/weave";
 import { Paired } from "@/components/i18n/Paired";
 import { SECTION_TITLE } from "@/components/ui/ui.constants";
 import { BOT_PROFILES } from "@/lib/gomoku/opponent.constants";
@@ -67,10 +64,10 @@ export function OpponentChoice({
   signedIn,
   canAsk,
 }: OpponentChoiceProps) {
-  const speaker = useSpeaker();
-  const say = speaker.say;
+  const speaker = usePageTranslations();
+  const say = speaker;
   const SET_UP_COPY = setUpCopy(speaker);
-  const groups = opponentGroups({ variant, opponents, named });
+  const groups = opponentGroups({ variant, opponents, named }, say);
   const shown = shownChoice(value, groups);
   /*
    * TWO GATES, BECAUSE THEY ARE TWO ROUTES. A seat for anyone is a posted game,
@@ -191,8 +188,8 @@ export function OpponentChoice({
       */}
       {canAsk ? (
         <p className="min-h-[3lh] text-xs text-muted md:min-h-0 md:pt-3" style={answerRowFoot(answers)} data-testid="set-up-opponent-elsewhere">
-          {weave(SET_UP_COPY.elsewhere, {
-            link: (
+          {say.rich("live.elsewhere", {
+            link: () => (
               <Link href="/players" className="underline underline-offset-4 hover:text-ink">
                 {SET_UP_COPY.elsewhereLink}
               </Link>
@@ -232,7 +229,7 @@ function Run({
   disabled: boolean;
   onChange: (next: string) => void;
 }) {
-  const speaker = useSpeaker();
+  const speaker = usePageTranslations();
   const SET_UP_COPY = setUpCopy(speaker);
   const heading = useId();
   const grid = useId();
@@ -250,7 +247,7 @@ function Run({
    */
   const [pinned, setPinned] = useState(shown);
   const run = capTiles(group.tiles, [pinned, shown], expanded);
-  const words = speaker.pair(OPPONENT_GROUP_WORDS[group.kind].phrase, OPPONENT_GROUP_WORDS[group.kind].kanji);
+  const words = speaker.pair(speaker(OPPONENT_GROUP_WORDS[group.kind].phrase), OPPONENT_GROUP_WORDS[group.kind].kanji);
   const program = group.tiles.find((tile) => tile.value === shown && tile.tier !== null);
 
   const body = (
@@ -290,7 +287,7 @@ function Run({
           data-group={group.kind}
           data-expanded={expanded ? "true" : "false"}
         >
-          {expanded ? speaker.say("setup.showFewer") : speaker.say("setup.showAll", { count: String(run.total) })}
+          {expanded ? speaker("setup.showFewer") : speaker("setup.showAll", { count: String(run.total) })}
         </button>
       ) : null}
       {/*
@@ -390,7 +387,7 @@ function markLetter(tile: OpponentTile): string {
 /** A tile's picture and words, from who it is and which game is being set up. */
 function tileWords(tile: OpponentTile, variant: string, locale: Locale) {
   const random = tile.value === RANDOM_COMPUTER;
-  const shownAs = random ? randomComputerWords(speakerFor(locale)).name : tile.computer ? tile.name : inReadersLanguage(shownName(tile.name), speakerFor(locale));
+  const shownAs = random ? randomComputerWords(translatorFor(locale)).name : tile.computer ? tile.name : inReadersLanguage(shownName(tile.name), translatorFor(locale));
   const profile = tile.tier === null ? null : botProfile(tile.tier, locale);
   const initial = markLetter(tile);
   return {
@@ -408,7 +405,7 @@ function tileWords(tile: OpponentTile, variant: string, locale: Locale) {
       ) : (
         <Paired en={tile.name} kanji={profile.native ?? ""} kanjiClassName="text-xs font-normal opacity-70" />
       ),
-    line: profile?.strength ?? (random ? randomComputerWords(speakerFor(locale)).means : null),
+    line: profile?.strength ?? (random ? randomComputerWords(translatorFor(locale)).means : null),
     /*
      * What this grade MEASURED at this game, under what it says it tries to
      * do. Two different claims, and the second is the one that has been
@@ -416,7 +413,7 @@ function tileWords(tile: OpponentTile, variant: string, locale: Locale) {
      * drawn where nothing has been measured for this game against the code
      * that is running.
      */
-    measured: measuredLine(tile.tier, variant, speakerFor(locale)),
+    measured: measuredLine(tile.tier, variant, translatorFor(locale)),
   };
 }
 

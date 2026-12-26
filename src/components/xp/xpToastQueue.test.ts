@@ -1,6 +1,5 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
-
-import { speaker } from "@/lib/i18n/i18n";
 
 import {
   XP_TOAST_DWELL_MS,
@@ -170,7 +169,7 @@ describe("how long a toast stays", () => {
 });
 
 describe("what is announced", () => {
-  const english = speaker("en");
+  const english = translatorFor("en");
 
   it("says the points and the label, once", () => {
     expect(announcement(english, 25, "First win at Reversi")).toBe("+25 XP: First win at Reversi.");
@@ -192,7 +191,7 @@ describe("what is announced", () => {
    * label is the award's own and arrives already in the reader's script.
    */
   it("says it in the reader's language", () => {
-    const japanese = speaker("ja");
+    const japanese = translatorFor("ja");
     expect(announcement(japanese, 50, "初勝利", { name: "初段", reached: true })).toBe("+50経験値を獲得：初勝利。昇級：初段に到達。");
     expect(announcement(japanese, 50, "初勝利", { name: "二段", reached: false })).toBe("+50経験値を獲得：初勝利。次のレベル：二段です。");
   });

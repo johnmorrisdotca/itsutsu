@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useSyncExternalStore } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { BUTTON_BASE, BUTTON_QUIET, FOCUS_RING } from "@/components/ui/ui.constants";
 import { BARE_ATTRIBUTE, readBare, subscribeBare, writeBare } from "./bare";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
@@ -31,7 +31,7 @@ export function BareBoard({
    */
   compact?: boolean;
 } = {}) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   const bare = useSyncExternalStore(subscribeBare, readBare, () => false);
 
   useEffect(() => {
@@ -44,7 +44,7 @@ export function BareBoard({
     if (bare) {
       panel.setAttribute("role", "dialog");
       panel.setAttribute("aria-modal", "true");
-      panel.setAttribute("aria-label", say.say("boardlook.bareLabel"));
+      panel.setAttribute("aria-label", say("boardlook.bareLabel"));
     } else {
       panel.removeAttribute("role");
       panel.removeAttribute("aria-modal");
@@ -95,16 +95,16 @@ export function BareBoard({
         data-testid="bare-board-toggle"
         title={
           bare
-            ? say.say("boardlook.bareCloseTitle")
-            : say.say("boardlook.bareEnterTitle")
+            ? say("boardlook.bareCloseTitle")
+            : say("boardlook.bareEnterTitle")
         }
       >
         {bare ? (
           <>
-            <span aria-hidden="true">× </span>{say.say("boardlook.bareClose")} <span className="ml-1 text-xs text-muted">Esc</span>
+            <span aria-hidden="true">× </span>{say("boardlook.bareClose")} <span className="ml-1 text-xs text-muted">Esc</span>
           </>
         ) : (
-          say.say("boardlook.bareEnter")
+          say("boardlook.bareEnter")
         )}
       </button>
     </div>

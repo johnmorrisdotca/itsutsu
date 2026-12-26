@@ -1,4 +1,6 @@
-import { speaker, type Speaker } from "@/lib/i18n/i18n";
+import { stored } from "@/lib/i18n/messageRegistry";
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 
@@ -16,13 +18,13 @@ import type { BoardThemeTokens, GridStyle } from "./board.types";
 
 type Named = { label: string; kanji: string };
 
-const named = (say: Speaker, key: PhraseKey, kanji: string): Named => ({
-  label: say.say(key),
+const named = (say: Say, key: PhraseKey, kanji: string): Named => ({
+  label: say(key),
   kanji: say.pairsWithKanji ? kanji : "",
 });
 
 /** The name of a board surface: Kaya 榧. */
-export function themeName(say: Speaker, theme: keyof typeof BOARD_THEMES): Named {
+export function themeName(say: Say, theme: keyof typeof BOARD_THEMES): Named {
   switch (theme) {
     case "kaya":
       return named(say, "boardlook.themeKaya", "榧");
@@ -38,7 +40,7 @@ export function themeName(say: Speaker, theme: keyof typeof BOARD_THEMES): Named
 }
 
 /** The name of a felt: Green 緑. */
-export function feltName(say: Speaker, felt: keyof typeof FELTS): Named {
+export function feltName(say: Say, felt: keyof typeof FELTS): Named {
   switch (felt) {
     case "green":
       return named(say, "boardlook.feltGreen", "緑");
@@ -52,7 +54,7 @@ export function feltName(say: Speaker, felt: keyof typeof FELTS): Named {
 }
 
 /** The name of a pair of stones: Slate & shell 那智黒. */
-export function stoneSetName(say: Speaker, set: keyof typeof STONE_SETS): Named {
+export function stoneSetName(say: Say, set: keyof typeof STONE_SETS): Named {
   switch (set) {
     case "classic":
       return named(say, "boardlook.stonesClassic", "那智黒");
@@ -68,14 +70,14 @@ export function stoneSetName(say: Speaker, set: keyof typeof STONE_SETS): Named 
 }
 
 /** The name of one of the three ways of drawing a board, and what it does. */
-export function gridStyleName(say: Speaker, grid: GridStyle): Named & { hint: string } {
+export function gridStyleName(say: Say, grid: GridStyle): Named & { hint: string } {
   switch (grid) {
     case "auto":
-      return { ...named(say, "boardlook.gridAuto", "伝統"), hint: say.say("boardlook.gridAutoHint") };
+      return { ...named(say, "boardlook.gridAuto", "伝統"), hint: say("boardlook.gridAutoHint") };
     case "lines":
-      return { ...{ label: say.say("boardlook.gridLines", { site: SITE_NAME }), kanji: say.pairsWithKanji ? "碁盤" : "" }, hint: say.say("boardlook.gridLinesHint") };
+      return { ...{ label: say("boardlook.gridLines", { site: SITE_NAME }), kanji: say.pairsWithKanji ? "碁盤" : "" }, hint: say("boardlook.gridLinesHint") };
     case "cells":
-      return { ...named(say, "boardlook.gridCells", "升目"), hint: say.say("boardlook.gridCellsHint") };
+      return { ...named(say, "boardlook.gridCells", "升目"), hint: say("boardlook.gridCellsHint") };
   }
 }
 
@@ -89,6 +91,10 @@ export function dottedName({ label, kanji }: Named): string {
   return kanji === "" ? label : `${label} · ${kanji}`;
 }
 
+export function englishSurfaceNames() {
+  return Object.fromEntries(Object.entries({ ...BOARD_THEMES, ...FELTS }).map(([key, theme]) => [key, surfaceTestName(theme)]));
+}
+
 /**
  * The English name of a surface, for the attribute a browser test reads to
  * learn which surface is drawn ("Kaya", "Green"). It is for tests and never
@@ -96,24 +102,23 @@ export function dottedName({ label, kanji }: Named): string {
  */
 export function surfaceTestName(theme: BoardThemeTokens): string {
   if (theme.surfaceName !== undefined) return theme.surfaceName;
-  const english = speaker("en");
   for (const key of Object.keys(BOARD_THEMES) as (keyof typeof BOARD_THEMES)[]) {
-    if (BOARD_THEMES[key] === theme) return themeName(english, key).label;
+    if (BOARD_THEMES[key] === theme) return stored.surfaces?.[key] ?? themeName(translatorFor("en"), key).label;
   }
   for (const key of Object.keys(FELTS) as (keyof typeof FELTS)[]) {
-    if (FELTS[key] === theme) return feltName(english, key).label;
+    if (FELTS[key] === theme) return stored.surfaces?.[key] ?? feltName(translatorFor("en"), key).label;
   }
   return "";
 }
 
 /** What the board-size chooser says: the short name, its kanji, and the whole of it for a screen reader. */
-export function scaleWords(say: Speaker, scale: BoardScale): Named & { whole: string } {
+export function scaleWords(say: Say, scale: BoardScale): Named & { whole: string } {
   switch (scale) {
     case "regular":
-      return { ...named(say, "boardlook.scaleRegular", "標準"), whole: say.say("boardlook.scaleRegularWhole") };
+      return { ...named(say, "boardlook.scaleRegular", "標準"), whole: say("boardlook.scaleRegularWhole") };
     case "large":
-      return { ...named(say, "boardlook.scaleLarge", "大"), whole: say.say("boardlook.scaleLargeWhole") };
+      return { ...named(say, "boardlook.scaleLarge", "大"), whole: say("boardlook.scaleLargeWhole") };
     case "full":
-      return { ...named(say, "boardlook.scaleFull", "全画面"), whole: say.say("boardlook.scaleFullWhole") };
+      return { ...named(say, "boardlook.scaleFull", "全画面"), whole: say("boardlook.scaleFullWhole") };
   }
 }

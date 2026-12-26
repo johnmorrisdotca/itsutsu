@@ -8,13 +8,13 @@ import { SiteHeader } from "@/components/layout/SiteHeader";
 import { Tabs } from "@/components/ui/Tabs";
 import { openTabOf } from "@/lib/ui/tabs";
 import { ABOUT_TABS } from "./about.chapters";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import { aboutSections } from "./about.constants";
 
 export async function generateMetadata() {
-  const say = await currentSpeaker();
-  return { title: say.say("about.page.title"), description: say.say("about.page.description", { site: SITE_NAME }) };
+  const say = await currentTranslations();
+  return { title: say("about.page.title"), description: say("about.page.description", { site: SITE_NAME }) };
 }
 
 /**
@@ -31,7 +31,7 @@ export async function generateMetadata() {
  */
 export default async function AboutPage({ searchParams }: PageProps<"/about">) {
   const asked = await searchParams;
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const open = openTabOf(ABOUT_TABS, asked);
   if (open === null) notFound();
   const shown = aboutSections(say).filter((section) => section.chapter === open);
@@ -39,9 +39,9 @@ export default async function AboutPage({ searchParams }: PageProps<"/about">) {
     <Page>
       <SiteHeader />
 
-      <PageTitle title={say.say("about.page.title")} kanji="五つについて" lead={say.say("about.page.lead")} />
+      <PageTitle title={say("about.page.title")} kanji="五つについて" lead={say("about.page.lead")} />
 
-      <Tabs tabs={ABOUT_TABS} active={open} base="/about" label={say.say("about.page.tabs")} />
+      <Tabs tabs={ABOUT_TABS} active={open} base="/about" label={say("about.page.tabs")} />
 
       {shown.map((section, index) => (
         <section key={section.id} className="flex flex-col gap-4" data-testid="about-section">

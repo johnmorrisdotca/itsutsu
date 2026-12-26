@@ -21,7 +21,7 @@ import { dottedText, pairedText } from "@/lib/gomoku/seatWords";
 import { variantName } from "@/lib/gomoku/variantCopy";
 import { variantCopy } from "@/lib/gomoku/variantCopy";
 import { openingCopy } from "@/lib/gomoku/openingCopy";
-import { useLocale, useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useLocale, usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { availableOpenings } from "@/lib/gomoku/engine";
 import type {
   DrawLimit,
@@ -52,7 +52,7 @@ import { boardWords } from "@/lib/gomoku/boardWords";
 
 export function GameSettingsPanel({ session, actions }: GamePanelProps) {
   const locale = useLocale();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   const AWARENESS_DISPLAY = awarenessDisplay(say);
   const HINT_POLICY_DISPLAY = hintPolicyDisplay(say);
@@ -92,8 +92,8 @@ export function GameSettingsPanel({ session, actions }: GamePanelProps) {
     // "8×8" and not "8×8 eight": the size names are for choosing between
     // boards, and there is no choosing here.
     locks.size === null ? null : `${size}×${size}`,
-    locks.opening === null ? null : say.say("gamescreen.openingNamed", { name: openingCopy(opening, locale).label.toLowerCase() }),
-    locks.winLength === null ? null : say.say("gamescreen.inARow", { count: String(settings.winLength) }),
+    locks.opening === null ? null : say("gamescreen.openingNamed", { name: openingCopy(opening, locale).label.toLowerCase() }),
+    locks.winLength === null ? null : say("gamescreen.inARow", { count: String(settings.winLength) }),
     locks.obstacles === null ? null : say.pairName(OBSTACLE_LAYOUT_DISPLAY[obstacles].label.toLowerCase(), OBSTACLE_LAYOUT_DISPLAY[obstacles].kanji).text,
   ].filter((one): one is string => one !== null);
   // Lines the reading cannot help with are greyed rather than hidden, so the rule is visible.
@@ -127,7 +127,7 @@ export function GameSettingsPanel({ session, actions }: GamePanelProps) {
 
       <fieldset disabled={begun} className="flex min-w-0 flex-col gap-4">
       {locks.size === null ? (
-      <Field label={say.say("gamescreen.boardGroup")} hint={said(locks.size)}>
+      <Field label={say("gamescreen.boardGroup")} hint={said(locks.size)}>
         <Select
           value={size}
           disabled={locks.size !== null}
@@ -143,7 +143,7 @@ export function GameSettingsPanel({ session, actions }: GamePanelProps) {
       </Field>
       ) : null}
 
-      <Field label={say.say("gamescreen.rules")} hint={variantCopy(variant, locale).tagline}>
+      <Field label={say("gamescreen.rules")} hint={variantCopy(variant, locale).tagline}>
         <Select
           value={variant}
           onChange={(event) =>
@@ -196,7 +196,7 @@ export function GameSettingsPanel({ session, actions }: GamePanelProps) {
             : WIN_LENGTHS
           ).map((option) => (
             <option key={option} value={option}>
-              {say.say("gamescreen.inARow", { count: String(option) })}
+              {say("gamescreen.inARow", { count: String(option) })}
             </option>
           ))}
         </Select>
@@ -204,11 +204,11 @@ export function GameSettingsPanel({ session, actions }: GamePanelProps) {
       ) : null}
 
       <Field
-        label={say.say("gamescreen.firstStone")}
+        label={say("gamescreen.firstStone")}
         hint={
           canChooseOpener
             ? undefined
-            : say.say("gamescreen.alwaysBlack", { game: variantName(variant, say) })
+            : say("gamescreen.alwaysBlack", { game: variantName(variant, say) })
         }
       >
         <Select
@@ -228,7 +228,7 @@ export function GameSettingsPanel({ session, actions }: GamePanelProps) {
       </Field>
 
       {locks.obstacles === null ? (
-      <Field label={say.say("gamescreen.obstacles")} hint={said(locks.obstacles, say.say(OBSTACLE_LAYOUT_DISPLAY[obstacles].description))}>
+      <Field label={say("gamescreen.obstacles")} hint={said(locks.obstacles, say(OBSTACLE_LAYOUT_DISPLAY[obstacles].description))}>
         <Select
           value={obstacles}
           disabled={locks.obstacles !== null}
@@ -280,26 +280,26 @@ export function GameSettingsPanel({ session, actions }: GamePanelProps) {
           <HandicapPanel session={session} actions={actions} />
 
           <Toggle
-            label={say.say("gamescreen.allowUndo")}
+            label={say("gamescreen.allowUndo")}
             checked={settings.allowUndo}
             onChange={(next) => actions.reset({ allowUndo: next })}
-            hint={say.say("gamescreen.allowUndoHint")}
+            hint={say("gamescreen.allowUndoHint")}
           />
           <Toggle
-            label={say.say("gamescreen.allowSkip")}
+            label={say("gamescreen.allowSkip")}
             checked={locks.allowSkip === null && settings.allowSkip}
             disabled={locks.allowSkip !== null}
             onChange={(next) => actions.reset({ allowSkip: next })}
             hint={said(locks.allowSkip, GAME_COPY.skipHint)}
           />
           <Toggle
-            label={say.say("gamescreen.allowSwap")}
+            label={say("gamescreen.allowSwap")}
             checked={settings.allowSwap}
             onChange={(next) => actions.reset({ allowSwap: next })}
             hint={GAME_COPY.swapHint}
           />
           <Toggle
-            label={say.say("gamescreen.allowResize")}
+            label={say("gamescreen.allowResize")}
             checked={settings.allowResize}
             onChange={(next) => actions.reset({ allowResize: next })}
             hint={GAME_COPY.resizeHint}
@@ -311,8 +311,8 @@ export function GameSettingsPanel({ session, actions }: GamePanelProps) {
             every size and nobody has to work anything out.
           */}
           <Field
-            label={say.say("gamescreen.length")}
-            hint={said(locks.drawLimit, say.say(DRAW_LIMIT_DISPLAY[settings.drawLimit].blurb))}
+            label={say("gamescreen.length")}
+            hint={said(locks.drawLimit, say(DRAW_LIMIT_DISPLAY[settings.drawLimit].blurb))}
           >
             <Select
               value={settings.drawLimit}
@@ -332,8 +332,8 @@ export function GameSettingsPanel({ session, actions }: GamePanelProps) {
           </fieldset>
 
           <Field
-            label={say.say("gamescreen.clock")}
-            hint={say.say(TIME_CONTROL_DISPLAY[session.settings.timeControl].description)}
+            label={say("gamescreen.clock")}
+            hint={say(TIME_CONTROL_DISPLAY[session.settings.timeControl].description)}
           >
             <Select
               value={session.settings.timeControl}
@@ -353,7 +353,7 @@ export function GameSettingsPanel({ session, actions }: GamePanelProps) {
           </Field>
 
           <Field
-            label={say.say("gamescreen.analysis")}
+            label={say("gamescreen.analysis")}
             hint={locks.reading ?? AWARENESS_DISPLAY[session.settings.awareness].description}
           >
             <Select
@@ -375,7 +375,7 @@ export function GameSettingsPanel({ session, actions }: GamePanelProps) {
           </Field>
 
           <Field
-            label={say.say("gamescreen.hints")}
+            label={say("gamescreen.hints")}
             hint={locks.reading ?? HINT_POLICY_DISPLAY[session.settings.hintPolicy].description}
           >
             <Select
@@ -396,7 +396,7 @@ export function GameSettingsPanel({ session, actions }: GamePanelProps) {
           </Field>
 
           <Toggle
-            label={say.say("gamescreen.warnBeforeThree")}
+            label={say("gamescreen.warnBeforeThree")}
             checked={reading && session.settings.earlyWarning}
             disabled={!reading}
             onChange={(next) => actions.setSessionSettings({ earlyWarning: next })}
@@ -412,7 +412,7 @@ export function GameSettingsPanel({ session, actions }: GamePanelProps) {
           />
 
           {session.settings.hintPolicy === HINT_POLICIES.limited ? (
-            <Field label={say.say("gamescreen.hintsPerPlayer")}>
+            <Field label={say("gamescreen.hintsPerPlayer")}>
               <Select
                 value={session.settings.hintsPerSeat}
                 onChange={(event) =>
@@ -433,7 +433,7 @@ export function GameSettingsPanel({ session, actions }: GamePanelProps) {
       </details>
 
       <p className="text-xs text-muted">
-        {say.say("gamescreen.changingRule")}
+        {say("gamescreen.changingRule")}
       </p>
     </section>
   );

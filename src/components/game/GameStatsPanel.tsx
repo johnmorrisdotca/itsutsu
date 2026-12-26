@@ -1,5 +1,5 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { formatDuration } from "@/lib/clock/clock";
 import { SEATS } from "@/lib/gomoku/gomoku.constants";
 import { seatName } from "@/lib/gomoku/seatWords";
@@ -7,7 +7,7 @@ import { SectionTitle } from "@/components/ui/Controls";
 import { gameCopy } from "./game.constants";
 import type { GameSession } from "./game.types";
 import { TABLE_SCROLL } from "@/components/ui/ui.constants";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /** The rows shown for each player, in the order a post-game glance wants them. */
 const ROWS = [
@@ -28,7 +28,7 @@ const ROWS = [
  * well someone played.
  */
 export function GameStatsPanel({ session }: { session: GameSession }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   const { stats } = session;
   /*
@@ -47,8 +47,8 @@ export function GameStatsPanel({ session }: { session: GameSession }) {
       </SectionTitle>
 
       <p className="text-xs text-muted">
-        {say.say("gamescreen.statsLine", {
-          moves: say.count("count.move", session.state.moves.length),
+        {say("gamescreen.statsLine", {
+          moves: say("count.move", { ...countValues(say.locale, session.state.moves.length) }),
           time: formatDuration(totalThinking),
         })}
       </p>
@@ -69,7 +69,7 @@ export function GameStatsPanel({ session }: { session: GameSession }) {
           <tbody>
             {ROWS.map((row) => (
               <tr key={row.key} className="border-t border-rule">
-                <td className="py-1 text-muted">{say.say(row.label)}</td>
+                <td className="py-1 text-muted">{say(row.label)}</td>
                 {Object.values(SEATS).map((seat) => {
                   const value = stats.bySeat[seat][row.key];
                   return (

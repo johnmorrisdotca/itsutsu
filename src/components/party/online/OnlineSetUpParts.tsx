@@ -8,7 +8,7 @@ import type { OnlineSeatAsk } from "@/lib/party/online/online.types";
 
 import type { OnlineOffer, SeatChoice } from "./online.types";
 import { onlineWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { refusalOr } from "@/lib/api/refusalText";
 
 /**
@@ -33,7 +33,7 @@ export function firstChoices(offer: OnlineOffer | undefined, most: number): Seat
 
 /** Where the table is played: this device, or several. Nothing at all where the game cannot be played on several. */
 export function WhereChoice({ offer, several, onChange }: { offer: OnlineOffer | undefined; several: boolean; onChange: (several: boolean) => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   if (offer === undefined) return null;
   return (
@@ -80,7 +80,7 @@ export function SeatChoiceSelect({
   onChoose: (seat: number, choice: SeatChoice) => void;
   disabled?: boolean;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   if (seat === 0) {
     return (
@@ -100,14 +100,14 @@ export function SeatChoiceSelect({
       data-testid="online-seat-choice"
       data-seat={seat}
       data-choice={chosen}
-      aria-label={say.say("party.online.seatN", { n: String(seat + 1) })}
+      aria-label={say("party.online.seatN", { n: String(seat + 1) })}
     >
       {offer.links ? <option value="link">{ONLINE_COPY.link}</option> : null}
       {offer.buddies.map((buddy) => {
         const value: SeatChoice = `buddy:${buddy.id}`;
         return (
           <option key={buddy.id} value={value} disabled={takenElsewhere.has(value)}>
-            {ONLINE_COPY.buddyLabel(buddy.name || say.say("party.online.aBuddy"))}
+            {ONLINE_COPY.buddyLabel(buddy.name || say("party.online.aBuddy"))}
           </option>
         );
       })}
@@ -132,7 +132,7 @@ export function seatAskOf(choice: SeatChoice): OnlineSeatAsk {
  * is the table's address. A refusal is said in the server's own words.
  */
 export function useStartTable(offer: OnlineOffer | undefined) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   const router = useRouter();
   const [starting, setStarting] = useState(false);
@@ -154,7 +154,7 @@ export function useStartTable(offer: OnlineOffer | undefined) {
       }
       setProblem(refusalOr(body, say, ONLINE_COPY.couldNotStart));
     } catch {
-      setProblem(say.say("party.online.unreachable"));
+      setProblem(say("party.online.unreachable"));
     }
     setStarting(false);
   };

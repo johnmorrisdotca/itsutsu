@@ -18,8 +18,7 @@ import {
   type MagneticLesson,
 } from "@johnmorrisdotca/houseki/magnetic-blocks";
 import { useEffect, useMemo, useRef, useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BUTTON_BASE, BUTTON_QUIET } from "@/components/ui/ui.constants";
 import { HOUSEKI_SPECS, type HousekiColour } from "@/lib/houseki/houseki.constants";
 
@@ -90,7 +89,7 @@ const spaceOf = (state: GameState): "land" | "hard-drop" => (state.settings.mode
  */
 export default function MagneticBlocksGame(props: HousekiGameProps) {
   const { request, appearance, readOnly = false, onKeep, onEnd, onTitle, stopped = false } = props;
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [state, setState] = useState<GameState>(() => open(props));
   const game = useRef<GameState>(state);
   const kept = useRef("");
@@ -210,16 +209,16 @@ export default function MagneticBlocksGame(props: HousekiGameProps) {
   const shownFloor = state.pendingFloorOverride ?? state.floor;
   const status =
     counting !== null
-      ? say.say("houseki.play.readyIn", { count: String(counting) })
+      ? say("houseki.play.readyIn", { count: String(counting) })
       : state.phase === "paused"
-        ? say.say("puzzle.solve.paused")
+        ? say("puzzle.solve.paused")
         : ["clear-mark", "clear-remove", "gravity"].includes(state.phase) && state.chain > 1
-          ? say.say("houseki.play.chain", { count: String(state.chain) })
+          ? say("houseki.play.chain", { count: String(state.chain) })
           : relaxed
-            ? say.say("houseki.play.placeBlock")
+            ? say("houseki.play.placeBlock")
             : "";
   const preview = state.queue.slice(0, 3).map((piece) => piece.map((colour) => ({ colour: colour as HousekiColour })));
-  const floorWord = (floor: Floor) => say.say(floor === "magnetic" ? "houseki.floor.pull" : "houseki.floor.calm");
+  const floorWord = (floor: Floor) => say(floor === "magnetic" ? "houseki.floor.pull" : "houseki.floor.calm");
 
   return (
     <>
@@ -228,57 +227,57 @@ export default function MagneticBlocksGame(props: HousekiGameProps) {
       <div className="flex flex-col gap-3 empty:hidden" data-testid="houseki-hud">
       {readOnly ? null : (
         <StatRow>
-          <Stat label={say.say("houseki.play.score")} value={state.score} testId="houseki-score" />
-          <Stat label={say.say("houseki.play.bestChain")} value={state.maxChain} testId="houseki-chain" />
-          <Stat label={say.say("houseki.play.blocksLeft")} value={Math.max(0, limit - state.placements)} testId="houseki-left" />
+          <Stat label={say("houseki.play.score")} value={state.score} testId="houseki-score" />
+          <Stat label={say("houseki.play.bestChain")} value={state.maxChain} testId="houseki-chain" />
+          <Stat label={say("houseki.play.blocksLeft")} value={Math.max(0, limit - state.placements)} testId="houseki-left" />
         </StatRow>
       )}
-      {!readOnly && targets.length > 0 ? <GoalBar text={say.say("houseki.play.goalTargets", { done: String(done), total: String(targets.length) })} done={done} total={targets.length} /> : null}
-      {!readOnly && goal?.kind === "clear-all" ? <p className="text-sm font-medium">{say.say("houseki.play.goalEmpty", { left: String(state.board.filter(Boolean).length) })}</p> : null}
+      {!readOnly && targets.length > 0 ? <GoalBar text={say("houseki.play.goalTargets", { done: String(done), total: String(targets.length) })} done={done} total={targets.length} /> : null}
+      {!readOnly && goal?.kind === "clear-all" ? <p className="text-sm font-medium">{say("houseki.play.goalEmpty", { left: String(state.board.filter(Boolean).length) })}</p> : null}
       {level !== null && !readOnly ? <HousekiObjective>{level.objective[locale]}</HousekiObjective> : null}
       {lesson !== null && !readOnly ? <p className="text-sm" data-testid="houseki-lesson">{lesson.instruction.map((line) => line[locale]).join(" ")}</p> : null}
       {readOnly ? null : (
         <div className="flex flex-wrap items-center gap-x-5 gap-y-1">
-          <NextPieces label={say.say("houseki.play.next")} pieces={preview} vertical={false} />
+          <NextPieces label={say("houseki.play.next")} pieces={preview} vertical={false} />
           <span className="flex items-center gap-1.5 text-xs" data-testid="houseki-floor">
-            <span className="text-muted">{say.say("houseki.play.floorNow")}</span>
+            <span className="text-muted">{say("houseki.play.floorNow")}</span>
             <b className={`rounded-md px-1.5 py-0.5 ${shownFloor === "magnetic" ? "bg-slate-700 text-white" : "bg-shade"}`}>{shownFloor === "magnetic" ? "✧ " : "● "}{floorWord(shownFloor)}</b>
-            <span className="text-muted">{say.say("houseki.play.floorNext")}</span>
+            <span className="text-muted">{say("houseki.play.floorNext")}</span>
             <b className="rounded-md bg-shade px-1.5 py-0.5">{state.nextFloor === "magnetic" ? "✧ " : "● "}{floorWord(state.nextFloor)}</b>
           </span>
         </div>
       )}
       </div>
       <BoardColumn>
-      <HousekiWell cols={state.settings.width} rows={state.settings.height} cells={cells} appearance={appearance} label={say.say("houseki.magneticBlocks.boardLabel")} phase={state.phase} fit={readOnly} round={false} />
+      <HousekiWell cols={state.settings.width} rows={state.settings.height} cells={cells} appearance={appearance} label={say("houseki.magneticBlocks.boardLabel")} phase={state.phase} fit={readOnly} round={false} />
       </BoardColumn>
       {readOnly ? null : (
         <div className="flex flex-col gap-3" data-testid="houseki-actions">
           <p className="min-h-[2lh] text-sm" aria-live="polite" data-testid="houseki-status">
             {status}
-            {impactCount > 0 && state.phase === "falling" ? ` ${say.say(relaxed ? "houseki.play.impactDrop" : "houseki.play.impact", { count: String(impactCount) })}` : ""}
+            {impactCount > 0 && state.phase === "falling" ? ` ${say(relaxed ? "houseki.play.impactDrop" : "houseki.play.impact", { count: String(impactCount) })}` : ""}
           </p>
-          <Controls label={say.say("houseki.play.controls")}>
-            <ControlButton label="←" testId="houseki-left-button" onPress={() => play({ kind: "left" })} disabled={locked} title={say.say("houseki.play.left")} />
-            <ControlButton label={`↶ ${say.say("houseki.play.turnLeft")}`} testId="houseki-turn-left" onPress={() => play({ kind: "rotate-anticlockwise" })} disabled={locked} title={say.say("houseki.play.turnLeft")} />
-            <ControlButton label={`${say.say("houseki.play.turnRight")} ↷`} testId="houseki-turn-right" onPress={() => play({ kind: "rotate-clockwise" })} disabled={locked} title={say.say("houseki.play.turnRight")} />
-            <ControlButton label="→" testId="houseki-right-button" onPress={() => play({ kind: "right" })} disabled={locked} title={say.say("houseki.play.right")} />
-            <ControlButton label={say.say("houseki.play.down")} testId="houseki-down" onPress={() => play({ kind: "soft-drop" })} disabled={locked} hidden={relaxed} />
-            <ControlButton label={say.say("houseki.play.drop")} testId="houseki-drop" onPress={() => play({ kind: "hard-drop" })} disabled={locked} hidden={!showDrop} strong={!relaxed} />
-            <ControlButton label={say.say("houseki.play.place")} testId="houseki-place" onPress={() => play({ kind: "land" })} disabled={locked} hidden={!relaxed} strong />
+          <Controls label={say("houseki.play.controls")}>
+            <ControlButton label="←" testId="houseki-left-button" onPress={() => play({ kind: "left" })} disabled={locked} title={say("houseki.play.left")} />
+            <ControlButton label={`↶ ${say("houseki.play.turnLeft")}`} testId="houseki-turn-left" onPress={() => play({ kind: "rotate-anticlockwise" })} disabled={locked} title={say("houseki.play.turnLeft")} />
+            <ControlButton label={`${say("houseki.play.turnRight")} ↷`} testId="houseki-turn-right" onPress={() => play({ kind: "rotate-clockwise" })} disabled={locked} title={say("houseki.play.turnRight")} />
+            <ControlButton label="→" testId="houseki-right-button" onPress={() => play({ kind: "right" })} disabled={locked} title={say("houseki.play.right")} />
+            <ControlButton label={say("houseki.play.down")} testId="houseki-down" onPress={() => play({ kind: "soft-drop" })} disabled={locked} hidden={relaxed} />
+            <ControlButton label={say("houseki.play.drop")} testId="houseki-drop" onPress={() => play({ kind: "hard-drop" })} disabled={locked} hidden={!showDrop} strong={!relaxed} />
+            <ControlButton label={say("houseki.play.place")} testId="houseki-place" onPress={() => play({ kind: "land" })} disabled={locked} hidden={!relaxed} strong />
             {state.phase === "paused" || counting !== null ? (
-              <ControlButton label={say.say("puzzle.solve.resume")} testId="houseki-resume" onPress={() => void resume()} disabled={stopped || terminal || counting !== null} />
+              <ControlButton label={say("puzzle.solve.resume")} testId="houseki-resume" onPress={() => void resume()} disabled={stopped || terminal || counting !== null} />
             ) : (
-              <ControlButton label={say.say("puzzle.solve.pause")} testId="houseki-pause" onPress={() => play({ kind: "pause" })} disabled={locked} hidden={relaxed} />
+              <ControlButton label={say("puzzle.solve.pause")} testId="houseki-pause" onPress={() => play({ kind: "pause" })} disabled={locked} hidden={relaxed} />
             )}
           </Controls>
           {state.settings.floorSwitch ? (
-            <section className="flex flex-col gap-1.5 rounded-lg border border-rule p-2" aria-label={say.say("houseki.floor.switch")} data-testid="houseki-switch">
+            <section className="flex flex-col gap-1.5 rounded-lg border border-rule p-2" aria-label={say("houseki.floor.switch")} data-testid="houseki-switch">
               <div className="flex flex-wrap items-center gap-2">
-                <b className="text-sm">{say.say("houseki.floor.switch")}</b>
-                <span className="text-xs text-muted" data-testid="houseki-charges">{state.floorSwitchCharges > 0 ? say.say("houseki.floor.available") : say.say("houseki.floor.spent")}</span>
+                <b className="text-sm">{say("houseki.floor.switch")}</b>
+                <span className="text-xs text-muted" data-testid="houseki-charges">{state.floorSwitchCharges > 0 ? say("houseki.floor.available") : say("houseki.floor.spent")}</span>
               </div>
-              <p className="min-h-[2lh] text-xs text-muted" data-chrome>{say.say("houseki.floor.help")}</p>
+              <p className="min-h-[2lh] text-xs text-muted" data-chrome>{say("houseki.floor.help")}</p>
               <div className="flex flex-wrap gap-2">
                 {(["calm", "magnetic"] as const).map((floor) => (
                   <button
@@ -294,12 +293,12 @@ export default function MagneticBlocksGame(props: HousekiGameProps) {
                   </button>
                 ))}
                 <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET}`} disabled={locked || state.pendingFloorOverride === null} onClick={() => play({ kind: "cancel-floor-override" })} data-testid="houseki-floor-cancel">
-                  {say.say("houseki.floor.cancel")}
+                  {say("houseki.floor.cancel")}
                 </button>
               </div>
             </section>
           ) : null}
-          <p className="min-h-[2lh] text-xs text-muted" data-chrome>{say.say("houseki.magneticBlocks.keys")}</p>
+          <p className="min-h-[2lh] text-xs text-muted" data-chrome>{say("houseki.magneticBlocks.keys")}</p>
         </div>
       )}
     </>

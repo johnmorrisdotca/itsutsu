@@ -1,9 +1,8 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
-import { phraseWith } from "@/components/i18n/phraseWith";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { DEFAULT_APPEARANCE } from "@/components/board/Board.constants";
 import { FeltPatches } from "@/components/board/FeltPatches";
 import type { Appearance } from "@/components/board/board.types";
@@ -57,7 +56,7 @@ export function KumimojiSolve({
   /** Whether Help was chosen on the set-up screen (`hints=1`); never in a race. */
   hints?: boolean;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const hydrated = useHydrated();
   const { felt, chooseFelt } = useFeltChoice(appearance);
   const theme = tableTheme({ ...appearance, felt });
@@ -140,12 +139,9 @@ export function KumimojiSolve({
       ) : (
         <>
           <p className={`${SELECTABLE} text-sm`} data-testid="kumimoji-score">
-            {phraseWith(
-              hinting.used > 0
-                ? say.count("pkumi.solve.scoreLess", hinting.used, { tiles: String(puzzle.givens.length), per: String(POINTS_A_HELP) })
-                : say.say("pkumi.solve.score", { tiles: String(puzzle.givens.length) }),
-              { points: <strong>{Math.max(0, kumimojiPoints(puzzle.givens, done.elapsedMs) - POINTS_A_HELP * hinting.used)}</strong> },
-            )}
+            {hinting.used > 0
+                ? say.rich("pkumi.solve.scoreLess", { ...countValues(say.locale, hinting.used), tiles: String(puzzle.givens.length), per: String(POINTS_A_HELP), points: () => <strong>{Math.max(0, kumimojiPoints(puzzle.givens, done.elapsedMs) - POINTS_A_HELP * hinting.used)}</strong> })
+                : say.rich("pkumi.solve.score", { tiles: String(puzzle.givens.length), points: () => <strong>{Math.max(0, kumimojiPoints(puzzle.givens, done.elapsedMs) - POINTS_A_HELP * hinting.used)}</strong> })}
           </p>
           <SolveDone puzzle={puzzle} done={done} hasAccount={hasAccount} race={race} />
         </>

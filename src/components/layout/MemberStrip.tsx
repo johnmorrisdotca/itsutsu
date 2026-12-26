@@ -1,7 +1,7 @@
 import Link from "@/components/ui/Link";
 
 import { currentMemberRow } from "@/lib/auth/currentSession";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { levelShown } from "@/lib/xp/levelShown";
 import { levelPath, xpLevelName } from "@/lib/xp/levelNames";
 import { xpForBadge } from "@/lib/xp/xpScope";
@@ -25,12 +25,12 @@ import { StripGames, StripIp } from "./StripGames";
 export async function MemberStrip() {
   const member = await currentMemberRow();
   if (member === null) return null;
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const xp = xpForBadge({ xp: member.xp, xpEverywhere: member.xpEverywhere });
   const level = levelShown({ xp });
   return (
     <nav
-      aria-label={say.say("chrome.strip.label")}
+      aria-label={say("chrome.strip.label")}
       data-chrome
       data-quiet-in-play
       className="flex flex-wrap items-baseline justify-end gap-x-4 gap-y-1 text-[0.7rem] font-semibold tracking-[0.12em] text-muted uppercase select-none"
@@ -39,11 +39,11 @@ export async function MemberStrip() {
       <StripGames memberId={member.id} />
       {level === null ? null : (
         <Link href={levelPath(level)} className="whitespace-nowrap underline-offset-4 hover:text-ink hover:underline" data-testid="strip-level">
-          {say.say("chrome.strip.level", { level: String(level), name: xpLevelName(level, say.locale) })}
+          {say("chrome.strip.level", { level: String(level), name: xpLevelName(level, say.locale) })}
         </Link>
       )}
       <Link href="/xp" className="whitespace-nowrap underline-offset-4 hover:text-ink hover:underline" data-testid="strip-xp">
-        {say.say("xp.amount", { count: say.number(xp) })}
+        {say("xp.amount", { count: say.number(xp) })}
       </Link>
       <StripIp />
     </nav>

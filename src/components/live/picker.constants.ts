@@ -1,6 +1,5 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { OPENING_RULES, STONES } from "@/lib/gomoku/gomoku.constants";
-import type { Speaker } from "@/lib/i18n/i18n";
-import { PHRASES } from "@/lib/i18n/i18n.constants";
 import type { OpeningRule, Stone } from "@/lib/gomoku/gomoku.types";
 import { LONG_PRO_EXCLUSION, PRO_EXCLUSION } from "@/lib/gomoku/rules/opening";
 
@@ -367,7 +366,6 @@ export const ANSWER_BODY_GAP = "md:pt-3";
  */
 export const ANSWER_ROW_SEAT = "grid grid-cols-1 gap-2 sm:grid-cols-2 md:grid-cols-1";
 
-
 /** Rated and Friendly: two answers, side by side once there is room for both lines. */
 export const PICK_PAIR = "grid grid-cols-1 gap-2 sm:grid-cols-2";
 
@@ -488,20 +486,10 @@ export const DOORSTEP_FIGURE = "m-0 flex min-w-0 flex-col items-center gap-1.5";
 
 export const DOORSTEP_FIGURE_NAME = "text-center text-xs leading-snug text-ink-soft";
 
-/** The tile for a computer player drawn at random, under the programs it is drawn from. In English; `randomComputerWords` is the reader's. */
-export const RANDOM_COMPUTER_WORDS = {
-  name: PHRASES["live.randomName"],
-  /** How the line over Continue names it. */
-  against: PHRASES["live.randomAgainst"],
-  /** The mark on its black stone, where a program carries its own script. */
+/** The tile for a computer player drawn at random. */
+export const randomComputerWords = (say: Say) => ({
+  name: say("live.randomName"),
+  against: say("live.randomAgainst"),
   mark: "?",
-  means: PHRASES["live.randomMeans"],
-} as const;
-
-/** The same words in the reader's language. */
-export const randomComputerWords = (say: Speaker) => ({
-  name: say.say("live.randomName"),
-  against: say.say("live.randomAgainst"),
-  mark: "?",
-  means: say.say("live.randomMeans"),
+  means: say("live.randomMeans"),
 });

@@ -1,8 +1,7 @@
 "use client";
 
 import { useState, useSyncExternalStore } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BUTTON_BASE, BUTTON_QUIET, TAP_HEIGHT } from "@/components/ui/ui.constants";
 import { keepEveryGame, type KeepProgress } from "@/lib/offline/keepAll";
 import { offlineGameAddresses } from "@/lib/offline/offlineGames";
@@ -53,7 +52,7 @@ export function megabytes(bytes: number): string {
  * can), since a button that keeps nothing is a promise it cannot keep.
  */
 export function KeepAllOffline() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const running = useKeeperRunning();
   const localePath = useLocalePath();
   const [progress, setProgress] = useState<KeepProgress | null>(null);
@@ -89,25 +88,25 @@ export function KeepAllOffline() {
     <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-muted" data-testid="keep-all-offline">
       {progress !== null ? (
         <span role="status" data-testid="keep-all-progress">
-          {say.say("chrome.offline.keeping", { done: say.number(progress.done), total: say.number(progress.total), size: megabytes(progress.bytes) })}
+          {say("chrome.offline.keeping", { done: say.number(progress.done), total: say.number(progress.total), size: megabytes(progress.bytes) })}
         </span>
       ) : shown !== null ? (
         <>
           <span data-testid="keep-all-done">
-            {say.say("chrome.offline.done", { size: megabytes(shown.bytes) })}
+            {say("chrome.offline.done", { size: megabytes(shown.bytes) })}
           </span>
           <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} ${TAP_HEIGHT}`} onClick={() => void keepAll()}>
-            {say.say("chrome.offline.again")}
+            {say("chrome.offline.again")}
           </button>
           <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} ${TAP_HEIGHT}`} onClick={() => void removeAll()} data-testid="keep-all-remove">
-            {say.say("chrome.offline.remove")}
+            {say("chrome.offline.remove")}
           </button>
         </>
       ) : (
         <>
-          <span>{say.say("chrome.offline.intro")}</span>
+          <span>{say("chrome.offline.intro")}</span>
           <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} ${TAP_HEIGHT}`} onClick={() => void keepAll()} data-testid="keep-all-button">
-            {say.say("chrome.offline.keepAll")}
+            {say("chrome.offline.keepAll")}
           </button>
         </>
       )}

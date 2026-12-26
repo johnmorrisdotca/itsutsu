@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { useCallback, useMemo, useState } from "react";
 
 import { BUTTON_BASE, BUTTON_QUIET, PLAY_SURFACE, ROOM_FOR_THREE_LINES } from "@/components/ui/ui.constants";
@@ -51,7 +50,7 @@ export function JiraiSolve({
   hints?: boolean;
 }) {
   const hydrated = useHydrated();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const copy = jiraiCopy(say.locale);
   const { size, seed, givens, solution } = puzzle;
   const opens = useNarrowZoom(HUGE_START_ZOOM);
@@ -159,7 +158,7 @@ export function JiraiSolve({
               disabled={pausing.paused}
               data-testid="jirai-flag"
             >
-              {say.say("pgrid.jirai.flag")}
+              {say("pgrid.jirai.flag")}
             </button>
             <SolveHint hinting={hinting} onHint={hint} disabled={disabled} racing={race !== null} />
           </div>

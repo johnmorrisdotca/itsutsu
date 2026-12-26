@@ -1,8 +1,8 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG } from "@/components/ui/ui.constants";
 
@@ -40,11 +40,11 @@ export function InstallHint() {
 }
 
 function Hint({ platform, canPrompt }: { platform: "ios" | "android"; canPrompt: boolean }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   const hint = { platform, canPrompt };
 
   const steps =
-    hint.platform === "ios" ? say.say("install.ios") : hint.canPrompt ? null : say.say("install.android");
+    hint.platform === "ios" ? say("install.ios") : hint.canPrompt ? null : say("install.android");
 
   return (
     <aside
@@ -52,8 +52,8 @@ function Hint({ platform, canPrompt }: { platform: "ios" | "android"; canPrompt:
       data-platform={hint.platform}
       className="flex flex-col gap-2 rounded-2xl border border-rule bg-ivory px-4 py-3 text-sm"
     >
-      <p className="font-medium text-ink">{say.say("install.title")}</p>
-      <p className="text-ink-soft">{say.say("install.lead")}</p>
+      <p className="font-medium text-ink">{say("install.title")}</p>
+      <p className="text-ink-soft">{say("install.lead")}</p>
       {steps === null ? null : <p className="text-ink-soft">{steps}</p>}
       <div className="flex flex-wrap gap-2">
         {hint.canPrompt ? (
@@ -63,7 +63,7 @@ function Hint({ platform, canPrompt }: { platform: "ios" | "android"; canPrompt:
             className={`${BUTTON_BASE} ${BUTTON_STRONG}`}
             data-testid="install-hint-install"
           >
-            {say.say("install.button")}
+            {say("install.button")}
           </button>
         ) : null}
         <button
@@ -72,7 +72,7 @@ function Hint({ platform, canPrompt }: { platform: "ios" | "android"; canPrompt:
           className={`${BUTTON_BASE} ${BUTTON_QUIET}`}
           data-testid="install-hint-dismiss"
         >
-          {say.say("install.dismiss")}
+          {say("install.dismiss")}
         </button>
       </div>
     </aside>

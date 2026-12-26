@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { Paired } from "@/components/i18n/Paired";
 import Link from "@/components/ui/Link";
 
@@ -8,9 +9,8 @@ import { IpCell, XpCell, ipHeadTitle } from "@/components/players/recordTrailing
 import { BUTTON_BASE, BUTTON_STRONG, PANEL_CLASS, SECTION_TITLE, TABLE_SCROLL } from "@/components/ui/ui.constants";
 import { LevelName } from "@/components/xp/LevelName";
 import { seatName, stoneName } from "@/lib/gomoku/seatWords";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
-import { weave } from "@/lib/i18n/weave";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import { rulesPath } from "@/lib/gomoku/slugs";
 import { describeClock } from "@/lib/history/deadline";
 import type { GameSummary } from "@/lib/history/gameHistory.types";
@@ -69,7 +69,7 @@ export async function OpenGamesBoard({
   /** Each poster's rating, level, XP and country, by `posterKeyOf`. */
   standings: ReadonlyMap<string, PosterStanding>;
 }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const copy = myGamesCopy(say).openBoard;
   const OPEN_SEATS_FILTER_COPY = openSeatsFilterCopy(say);
   const says = waitingRoomSays({ total, shown });
@@ -88,25 +88,25 @@ export async function OpenGamesBoard({
           <thead className={TABLE_HEAD_CLASS}>
             <tr>
               <th className={HEAD} scope="col">
-                {say.say("players.colGame")}
+                {say("players.colGame")}
               </th>
               <th className={HEAD} scope="col">
-                {say.say("mine.colTimeLimit")}
+                {say("mine.colTimeLimit")}
               </th>
               <th className={HEAD} scope="col">
-                {say.say("players.colPlayer")}
+                {say("players.colPlayer")}
               </th>
               <th className={HEAD} scope="col">
-                {say.say("players.colRating")}
+                {say("players.colRating")}
               </th>
               <th className={HEAD} scope="col">
-                {say.say("players.colXp")}
+                {say("players.colXp")}
               </th>
               <th className={HEAD} scope="col" title={ipHeadTitle(say)}>
                 IP
               </th>
               <th className={HEAD} scope="col">
-                {say.say("mine.colLocation")}
+                {say("mine.colLocation")}
               </th>
               <th className={HEAD} scope="col">
                 <span className="sr-only">{copy.sitDown}</span>
@@ -120,8 +120,8 @@ export async function OpenGamesBoard({
                   {says === "nobody-waiting" ? (
                     <>
                       {copy.nobodyWaiting}{" "}
-                      {weave(copy.postFirstSentence, {
-                        link: (
+                      {say.rich("mine.openPost", {
+                        link: () => (
                           <Link href="/games/new" className="underline underline-offset-4" data-testid="waiting-room-post-first">
                             {copy.postFirst}
                           </Link>
@@ -153,7 +153,7 @@ export async function OpenGamesBoard({
 }
 
 /** One person waiting, and the way to sit down with them. */
-function SeatRow({ game, standing, say }: { game: GameSummary; standing: PosterStanding | null; say: Speaker }) {
+function SeatRow({ game, standing, say }: { game: GameSummary; standing: PosterStanding | null; say: Say }) {
   const copy = myGamesCopy(say).openBoard;
   const poster = posterOf(game);
   const rating = standing?.rating ?? null;
@@ -181,7 +181,7 @@ function SeatRow({ game, standing, say }: { game: GameSummary; standing: PosterS
         {describeClock(game.clockMode, game.moveTimeMs, say)}
         <span className="block text-muted">
           {boardWords(game.variant as RuleVariant, game.size, say)}
-          {game.allowResign ? "" : ` · ${say.say("mine.noResigning")}`}
+          {game.allowResign ? "" : ` · ${say("mine.noResigning")}`}
         </span>
       </td>
       <td className="py-1.5 pr-3">

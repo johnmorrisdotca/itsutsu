@@ -1,6 +1,6 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
-import { speaker } from "@/lib/i18n/i18n";
 import type { Locale } from "@/lib/i18n/i18n.types";
 import type { OutgoingMail, SendOutcome } from "@/lib/mail/mail.types";
 
@@ -29,7 +29,7 @@ vi.mock("@/lib/auth/currentSession", () => ({
   currentMemberRow: async () => member,
   currentEmail: async () => null,
 }));
-vi.mock("@/lib/i18n/currentLocale", () => ({ currentSpeaker: async () => speaker(language) }));
+vi.mock("@/lib/i18n/currentLocale", () => ({ currentTranslations: async () => translatorFor(language) }));
 vi.mock("@/lib/invite/inviteStore", () => ({ mintInviteCode: () => mintInviteCode() }));
 // The member inviting is an adult here; the under-13 refusal is childRules.test.ts and child-rules.spec.ts.
 vi.mock("@/lib/auth/ageBandStore", () => ({ ageBandOf: async () => ({ band: null, consented: false }) }));

@@ -3,11 +3,11 @@ import { redirect } from "next/navigation";
 import { RecordPage } from "@/components/history/RecordPage";
 import { titleWithKanji } from "@/components/games/pageTitles";
 import { recordGameRedirect } from "@/lib/history/recordAddress";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
 export async function generateMetadata() {
-  const say = await currentSpeaker();
-  return { title: titleWithKanji(say, "nav.record", "棋譜"), description: say.say("pages.historyDescription") };
+  const say = await currentTranslations();
+  return { title: titleWithKanji(say, "nav.record", "棋譜"), description: say("pages.historyDescription") };
 }
 
 /** The whole record. */

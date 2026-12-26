@@ -5,7 +5,7 @@ import { IMPORTED_VOLUME_COPY, XP_AWARD_COPY } from "@/lib/xp/xpAwardCopy.consta
 import { IMPORTED_VOLUME_COPY_JA, XP_AWARD_COPY_JA } from "@/lib/xp/xpAwardCopy.ja.constants";
 import type { XpEventType } from "@/lib/xp/xp.types";
 
-import type { Review } from "./dictionaries/ja.drafted.constants";
+import type { Review } from "./messageReview";
 
 /**
  * The Japanese that is kept in a table beside its data rather than in the

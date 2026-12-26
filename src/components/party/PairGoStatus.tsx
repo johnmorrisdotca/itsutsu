@@ -1,9 +1,10 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import type { Appearance } from "@/components/board/board.types";
 import { ResultMark } from "@/components/game/ResultMark";
 import { RESULT_MARKS } from "@/components/game/resultMark.constants";
 import { PANEL_CLASS } from "@/components/ui/ui.constants";
 import { stoneName } from "@/lib/gomoku/seatWords";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { GAME_STATUS, MOVE_KINDS, STONES, WIN_REASONS } from "@/lib/gomoku/gomoku.constants";
 import type { Stone } from "@/lib/gomoku/gomoku.types";
 import { pairCount, pairPlayerOfMove, pairPlayerToMove, pairPlayers } from "@/lib/gomoku/party/pairGo";
@@ -11,12 +12,12 @@ import type { PairGoGame } from "@/lib/gomoku/party/pairGo.types";
 
 import { PairStone } from "./PairStone";
 import { pairGoWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /** A team as the table reads it: "Black (Aiko and Ben)". */
-export function teamWords(game: PairGoGame, stone: Stone, say: Speaker): string {
+export function teamWords(game: PairGoGame, stone: Stone, say: Say): string {
   const names = pairPlayers(game, say).filter((player) => player.stone === stone).map((player) => player.name);
-  return say.say("party.pairgo.team", { colour: stoneName(say, stone), names: say.list(names) });
+  return say("party.pairgo.team", { colour: stoneName(say, stone), names: say.list(names) });
 }
 
 /**
@@ -25,7 +26,7 @@ export function teamWords(game: PairGoGame, stone: Stone, say: Speaker): string 
  * another pass ends the game.
  */
 export function PairGoTurnLine({ game, appearance }: { game: PairGoGame; appearance: Appearance }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PAIR_GO_COPY = pairGoWords(say.locale);
   const { state } = game;
   if (state.status !== GAME_STATUS.playing) return <PairGoResult game={game} appearance={appearance} />;
@@ -42,12 +43,12 @@ export function PairGoTurnLine({ game, appearance }: { game: PairGoGame; appeara
             {player.name}
           </span>{" "}
           <span data-testid="pairgo-turn-colour">({stoneName(say, player.stone)})</span>
-          <span className="text-muted">{say.say("party.pairgo.toPlayAfter")}</span>
+          <span className="text-muted">{say("party.pairgo.toPlayAfter")}</span>
         </span>
       </p>
       {passedBy !== null ? (
         <p className="text-sm" data-testid="pairgo-passed">
-          {PAIR_GO_COPY.passed(say.say("party.pairgo.passedBy", { name: passedBy.name, colour: stoneName(say, passedBy.stone) }))}
+          {PAIR_GO_COPY.passed(say("party.pairgo.passedBy", { name: passedBy.name, colour: stoneName(say, passedBy.stone) }))}
         </p>
       ) : (
         <p className="text-xs text-muted">{PAIR_GO_COPY.noTalking}</p>
@@ -58,7 +59,7 @@ export function PairGoTurnLine({ game, appearance }: { game: PairGoGame; appeara
 
 /** How the game ended: the count after two passes, or a team's resignation. */
 function PairGoResult({ game, appearance }: { game: PairGoGame; appearance: Appearance }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PAIR_GO_COPY = pairGoWords(say.locale);
   const { state } = game;
   const winner = state.winner;
@@ -74,15 +75,15 @@ function PairGoResult({ game, appearance }: { game: PairGoGame; appearance: Appe
         <ResultMark kind={RESULT_MARKS.success} />
         <PairStone stone={winner} appearance={appearance} />
         <span className="min-w-0">
-          {counted ? say.say("party.pairgo.winBy", { team: teamWords(game, winner, say), margin: String(margin) }) : say.say("party.pairgo.win", { team: teamWords(game, winner, say) })}
+          {counted ? say("party.pairgo.winBy", { team: teamWords(game, winner, say), margin: String(margin) }) : say("party.pairgo.win", { team: teamWords(game, winner, say) })}
         </span>
       </p>
       {counted ? (
         <p className="text-sm" data-testid="pairgo-count">
-          {PAIR_GO_COPY.counted} {say.say("party.pairgo.countLine", { black: String(count.black), white: String(count.white), komi: String(count.komi), total: String(white) })}
+          {PAIR_GO_COPY.counted} {say("party.pairgo.countLine", { black: String(count.black), white: String(count.white), komi: String(count.komi), total: String(white) })}
         </p>
       ) : (
-        <p className="text-sm">{say.say("party.pairgo.resigned", { team: teamWords(game, loser, say) })}</p>
+        <p className="text-sm">{say("party.pairgo.resigned", { team: teamWords(game, loser, say) })}</p>
       )}
     </div>
   );

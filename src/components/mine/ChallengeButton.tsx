@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "@/components/ui/Link";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { setUpLink } from "@/lib/gomoku/slugs";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG } from "@/components/ui/ui.constants";
 
@@ -89,7 +89,7 @@ export function ChallengeButton({
    */
   variant?: string;
 }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   return (
     <Link
       href={setUpLink({
@@ -101,7 +101,7 @@ export function ChallengeButton({
       className={`${BUTTON_BASE} ${strong ? BUTTON_STRONG : BUTTON_QUIET} px-3 py-1 text-xs`}
       data-testid="challenge"
     >
-      {label ?? say.say("mine.play")}
+      {label ?? say("mine.play")}
     </Link>
   );
 }

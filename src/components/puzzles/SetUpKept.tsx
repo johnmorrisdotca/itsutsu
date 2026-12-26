@@ -1,8 +1,7 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import Link from "@/components/ui/Link";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BUTTON_BASE, BUTTON_QUIET } from "@/components/ui/ui.constants";
 
 /**
@@ -24,20 +23,20 @@ import { BUTTON_BASE, BUTTON_QUIET } from "@/components/ui/ui.constants";
  * Several kept: it says how many, and leads to My games.
  */
 export function SetUpKept({ href, detail, count }: { href: string; detail: string; count: number }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
     <section className="flex flex-col gap-2 rounded-xl border border-rule-strong/60 px-3 py-3" data-testid="set-up-kept" data-count={count}>
       <p className="text-sm font-semibold" data-testid="set-up-kept-title">
-        {say.count("live.kept", count)}
+        {say("live.kept", { ...countValues(say.locale, count) })}
       </p>
       <Link href={href} className={`${BUTTON_BASE} ${BUTTON_QUIET} h-auto w-full justify-start py-2 text-left`} data-testid="set-up-resume">
-        <span className="flex-1">{say.say("live.keptContinue", { run: detail })}</span>
+        <span className="flex-1">{say("live.keptContinue", { run: detail })}</span>
         <span aria-hidden="true">→</span>
       </Link>
-      <p className="min-h-[2lh] text-xs text-muted md:min-h-0">{say.say("live.keptNote")}</p>
+      <p className="min-h-[2lh] text-xs text-muted md:min-h-0">{say("live.keptNote")}</p>
       {count > 1 ? (
         <Link href="/play" className="text-sm underline underline-offset-4" data-testid="set-up-kept-all">
-          {say.say("live.keptMyGames")} →
+          {say("live.keptMyGames")} →
         </Link>
       ) : null}
     </section>

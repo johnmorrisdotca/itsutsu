@@ -1,4 +1,4 @@
-import type { Speaker } from "@/lib/i18n/i18n";
+import type { Say } from "@/lib/i18n/messages.types";
 import { DEFAULT_LOCALE } from "@/lib/i18n/i18n.constants";
 
 /**
@@ -10,9 +10,9 @@ import { DEFAULT_LOCALE } from "@/lib/i18n/i18n.constants";
 const GUEST_PLACEHOLDER = /^Guest(?: ([A-Z0-9]{1,4}\.?))?$/;
 
 /** A name as a reader is shown it: a guest placeholder said in the reader's language, any other name unchanged. */
-export function inReadersLanguage(shown: string, say: Speaker): string {
+export function inReadersLanguage(shown: string, say: Say): string {
   const match = GUEST_PLACEHOLDER.exec(shown);
   if (match === null || say.locale === DEFAULT_LOCALE) return shown;
-  const guest = say.say("points.board.guest");
+  const guest = say("points.board.guest");
   return match[1] === undefined ? guest : `${guest} ${match[1]}`;
 }

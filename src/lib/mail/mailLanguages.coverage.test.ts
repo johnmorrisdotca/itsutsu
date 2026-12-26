@@ -1,10 +1,11 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { COPY_LOCALES as LOCALES } from "@/lib/i18n/copyLocale";
 import { describe, expect, it } from "vitest";
 
 import { RESULT_REASONS } from "@/components/history/resultCard.constants";
 import { RULE_VARIANT_DISPLAY } from "@/lib/gomoku/variants.constants";
-import { PHRASE_KEYS } from "@/lib/i18n/i18n.constants";
-import { speaker } from "@/lib/i18n/i18n";
+import { flatMessages, messageTree } from "@/lib/i18n/messageFiles";
+import type { PhraseKey } from "@/lib/i18n/messages.types";
 import { englishWordsIn, hasJapanese } from "@/lib/i18n/leftoverEnglish";
 import type { Locale } from "@/lib/i18n/i18n.types";
 import type { GameResultFacts, ResultReason } from "@/lib/history/gameResult.types";
@@ -31,7 +32,6 @@ import { noticeMail } from "./noticeMail";
  * What a Japanese render may still hold of English is a name: the site's, a provider's, a person's (a name somebody
  * typed is theirs in any language), and a game whose own-script name is not Japanese (Caro is "Cờ ca-rô").
  */
-
 
 const NAMES = ["Itsutsu", "Sakura", "Kuro", "Kenji", "Tanaka", "Sample", "ID", "retired-game", "Cờ ca-rô"];
 const STOP = "https://itsutsu.com/stop/t0k3n";
@@ -64,7 +64,7 @@ const SPANS: { moves: number; ended: number | null }[] = [
 
 /** Every email the site writes to a member, as the text a person would read, for one language. */
 function everyNotice(locale: Locale): { name: string; mail: OutgoingMail }[] {
-  const say = speaker(locale);
+  const say = translatorFor(locale);
   const out: { name: string; mail: OutgoingMail }[] = [];
   for (const kind of STOP_KIND_LIST) {
     if (kind === "your-turn") out.push({ name: "your turn", mail: noticeMail({ kind, gameId: "g", stone: "white", memberId: "m" }, "a@example.test", null, STOP, say) });
@@ -144,14 +144,14 @@ describe("a notice in each language", () => {
   });
 
   it("names the footer's kind of email in the reader's language, so it matches the stop page", () => {
-    const turn = noticeMail({ kind: "your-turn", gameId: "g", stone: "white", memberId: "m" }, "a@example.test", null, STOP, speaker("ja"));
-    expect(turn.text).toContain(speaker("ja").say("auth.stop.wordsYourTurn"));
-    const finished = noticeMail(over("black"), "a@example.test", base, STOP, speaker("ja"));
-    expect(finished.text).toContain(speaker("ja").say("auth.stop.wordsGameOver"));
+    const turn = noticeMail({ kind: "your-turn", gameId: "g", stone: "white", memberId: "m" }, "a@example.test", null, STOP, translatorFor("ja"));
+    expect(turn.text).toContain(translatorFor("ja")("auth.stop.wordsYourTurn"));
+    const finished = noticeMail(over("black"), "a@example.test", base, STOP, translatorFor("ja"));
+    expect(finished.text).toContain(translatorFor("ja")("auth.stop.wordsGameOver"));
   });
 
   it("says what each ending was, to each side, in Japanese", () => {
-    const say = speaker("ja");
+    const say = translatorFor("ja");
     const won = noticeMail(over("black"), "a@example.test", base, STOP, say);
     expect(won.subject).toBe("リバーシでKuro T.さんに勝ちました");
     expect(won.text).toContain("レーティングが12上がりました。");
@@ -213,8 +213,8 @@ describe("the invitation to somebody with no account", () => {
 describe("what a person is told when an email was not sent, or a request could not be read", () => {
   it("is said in both languages for every refusal, each one saying that it was not sent", () => {
     for (const refusal of Object.keys(MAIL_REFUSAL_PHRASE) as MailRefusal[]) {
-      const en = mailRefusalText(speaker("en"), refusal);
-      const ja = mailRefusalText(speaker("ja"), refusal);
+      const en = mailRefusalText(translatorFor("en"), refusal);
+      const ja = mailRefusalText(translatorFor("ja"), refusal);
       expect(en, refusal).not.toMatch(/\{\w+\}/);
       expect(ja, refusal).not.toMatch(/\{\w+\}/);
       expect(hasJapanese(ja), refusal).toBe(true);
@@ -222,8 +222,8 @@ describe("what a person is told when an email was not sent, or a request could n
       expect(ja, refusal).not.toBe(en);
     }
     // The limit and the address are read from where they live.
-    expect(mailRefusalText(speaker("ja"), "member-day-cap")).toContain("5通");
-    expect(mailRefusalText(speaker("ja"), "request-day-cap")).toContain("hello@itsutsu.com");
+    expect(mailRefusalText(translatorFor("ja"), "member-day-cap")).toContain("5通");
+    expect(mailRefusalText(translatorFor("ja"), "request-day-cap")).toContain("hello@itsutsu.com");
   });
 
   it("reports each problem with the invite form in the visitor's language", () => {
@@ -240,7 +240,7 @@ describe("what a person is told when an email was not sent, or a request could n
     };
     for (const [name, fields] of Object.entries(cases)) {
       const said = (locale: Locale) => {
-        const reading = readInviteRequest(form(fields), speaker(locale));
+        const reading = readInviteRequest(form(fields), translatorFor(locale));
         expect(reading.kind, `${name} in ${locale}`).toBe("problem");
         return reading.kind === "problem" ? reading.problem : "";
       };
@@ -260,13 +260,14 @@ describe("what a person is told when an email was not sent, or a request could n
 
 describe("the phrases an email is made of", () => {
   it("are all answered in Japanese, so none can fall back to English in a reader's inbox", () => {
-    const ja = speaker("ja");
-    const en = speaker("en");
-    const mailKeys = PHRASE_KEYS.filter((key) => key.startsWith("mail."));
+    const ja = translatorFor("ja");
+    const en = translatorFor("en");
+    const mailKeys = flatMessages(messageTree("en")).filter(([key]) => key.startsWith("mail."));
     expect(mailKeys.length).toBeGreaterThan(50);
-    for (const key of mailKeys) {
-      const said = ja.say(key);
-      expect(said, `${key} has no Japanese`).not.toBe(en.say(key));
+    for (const [key, text] of mailKeys) {
+      const values = { ...Object.fromEntries([...text.matchAll(/\{(\w+)\}/g)].map(([, name]) => [name!, `{${name}}`])), quantity: 2 };
+      const said = ja(key as PhraseKey, values);
+      expect(said, `${key} has no Japanese`).not.toBe(en(key as PhraseKey, values));
       expect(hasJapanese(said), key).toBe(true);
     }
   });

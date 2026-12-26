@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import Link from "@/components/ui/Link";
 import { notFound } from "next/navigation";
@@ -12,9 +13,8 @@ import { XP_WHO_SAID, xpWhoHref } from "@/lib/xp/xpWho";
 import { xpWhoFor } from "@/lib/xp/xpWhoServer";
 import { RecordScopeBar } from "@/components/players/RecordScopeBar";
 import { ImportedXpNote } from "@/components/xp/ImportedXpNote";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
-import { weave } from "@/lib/i18n/weave";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import { RECORD_SCOPES } from "@/lib/rating/recordScope";
 import { importedFactsFor } from "@/lib/xp/importedRecipients";
 import { importedNoteText } from "@/lib/xp/importedNote";
@@ -64,12 +64,12 @@ function levelFrom(raw: string): number | null {
 }
 
 export async function generateMetadata({ params }: PageProps<"/xp/levels/[level]">) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const level = levelFrom((await params).level);
-  if (level === null) return { title: say.say("xp.level.none") };
+  if (level === null) return { title: say("xp.level.none") };
   const rung = ladderRung(level, say.locale);
   return {
-    title: say.say("xp.level.pageTitle", { level: String(level), name: xpLevelName(level, say.locale) }),
+    title: say("xp.level.pageTitle", { level: String(level), name: xpLevelName(level, say.locale) }),
     description: rung?.note,
   };
 }
@@ -78,7 +78,7 @@ export default async function LevelPage({ params, searchParams }: PageProps<"/xp
   const level = levelFrom((await params).level);
   if (level === null) notFound();
 
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const rung = ladderRung(level, say.locale);
   /*
    * Belt and braces, and not dead code: `levelFrom` bounds the number against
@@ -116,20 +116,20 @@ export default async function LevelPage({ params, searchParams }: PageProps<"/xp
     <Page>
       <SiteHeader />
 
-      <nav className="flex items-center justify-between gap-3 text-sm" aria-label={say.say("xp.level.either")}>
+      <nav className="flex items-center justify-between gap-3 text-sm" aria-label={say("xp.level.either")}>
         {level > 1 ? (
           <Link href={levelPath(level - 1)} className="underline underline-offset-4" data-testid="level-below">
             ← {level - 1}. {xpLevelName(level - 1, say.locale)}
           </Link>
         ) : (
-          <span className="text-muted">{say.say("xp.level.bottom")}</span>
+          <span className="text-muted">{say("xp.level.bottom")}</span>
         )}
         {level < XP_LEVELS ? (
           <Link href={levelPath(level + 1)} className="underline underline-offset-4" data-testid="level-above">
             {level + 1}. {xpLevelName(level + 1, say.locale)} →
           </Link>
         ) : (
-          <span className="text-muted">{say.say("xp.level.top")}</span>
+          <span className="text-muted">{say("xp.level.top")}</span>
         )}
       </nav>
 
@@ -137,34 +137,34 @@ export default async function LevelPage({ params, searchParams }: PageProps<"/xp
         title={rung.name}
         kanji={rung.kanji}
         lead={rung.note}
-        crumb={<span className="font-mono tracking-[0.14em] uppercase">{say.say("xp.level.crumb", { level: String(level) })}</span>}
+        crumb={<span className="font-mono tracking-[0.14em] uppercase">{say("xp.level.crumb", { level: String(level) })}</span>}
         testId="level-name-heading"
       />
       <section className={`${PANEL_CLASS} flex flex-col gap-4`}>
         <dl className="flex flex-wrap gap-x-8 gap-y-2 text-sm" data-testid="level-costs">
           <div>
-            <dt className="text-xs text-muted uppercase">{say.say("xp.level.toReachIt")}</dt>
-            <dd className="font-mono tabular-nums">{say.say("xp.amount", { count: countText(rung.toReach, say.locale) })}</dd>
+            <dt className="text-xs text-muted uppercase">{say("xp.level.toReachIt")}</dt>
+            <dd className="font-mono tabular-nums">{say("xp.amount", { count: countText(rung.toReach, say.locale) })}</dd>
           </div>
           <div>
             <dt className="text-xs text-muted uppercase">
-              {say.say("xp.level.climbedFrom", { from: level === 1 ? "—" : String(level - 1) })}
+              {say("xp.level.climbedFrom", { from: level === 1 ? "—" : String(level - 1) })}
             </dt>
             {/* Nobody climbed to level 1, so there is no figure — an em dash, not
                 a nought, which would read as a rung that was free. */}
             <dd className="font-mono tabular-nums">
-              {rung.step === 0 ? "—" : say.say("xp.amount", { count: countText(rung.step, say.locale) })}
+              {rung.step === 0 ? "—" : say("xp.amount", { count: countText(rung.step, say.locale) })}
             </dd>
           </div>
           <div>
             <dt className="text-xs text-muted uppercase">
-              {range.to === null ? say.say("xp.level.aboveIt") : say.say("xp.level.nextRung", { next: String(level + 1) })}
+              {range.to === null ? say("xp.level.aboveIt") : say("xp.level.nextRung", { next: String(level + 1) })}
             </dt>
             <dd className="font-mono tabular-nums">
               {range.to === null ? (
-                <span className="text-muted">{say.say("xp.level.nothingAbove")}</span>
+                <span className="text-muted">{say("xp.level.nothingAbove")}</span>
               ) : (
-                say.say("xp.amount", { count: countText(range.to - range.from, say.locale) })
+                say("xp.amount", { count: countText(range.to - range.from, say.locale) })
               )}
             </dd>
           </div>
@@ -172,55 +172,55 @@ export default async function LevelPage({ params, searchParams }: PageProps<"/xp
 
         <p className="text-sm text-muted">
           {range.to === null
-            ? say.say("xp.level.rangeOpen", { from: countText(range.from, say.locale) })
-            : say.say("xp.level.rangeClosed", { from: countText(range.from, say.locale), to: countText(range.to - 1, say.locale) })}{" "}
-          {weave(say.say("xp.level.where"), {
-            ladder: (
+            ? say("xp.level.rangeOpen", { from: countText(range.from, say.locale) })
+            : say("xp.level.rangeClosed", { from: countText(range.from, say.locale), to: countText(range.to - 1, say.locale) })}{" "}
+          {say.rich("xp.level.where", {
+            ladder: () => (
               <Link href="/xp/levels" className="underline underline-offset-4" data-testid="to-ladder">
-                {say.say("xp.level.whereLadder")}
+                {say("xp.level.whereLadder")}
               </Link>
             ),
-            leaderboard: (
+            leaderboard: () => (
               <Link href="/xp" className="underline underline-offset-4" data-testid="to-leaderboard">
-                {say.say("xp.level.whereBoard")}
+                {say("xp.level.whereBoard")}
               </Link>
             ),
-            promotions: (
+            promotions: () => (
               <Link href="/xp/promotions" className="underline underline-offset-4" data-testid="to-promotions">
-                {say.say("xp.level.wherePromotions")}
+                {say("xp.level.wherePromotions")}
               </Link>
-            ),
+            )
           })}
         </p>
       </section>
 
       <section className={`${PANEL_CLASS} flex flex-col gap-3`}>
-        <SectionHeading title={say.say("xp.level.players")} kanji="在籍" />
+        <SectionHeading title={say("xp.level.players")} kanji="在籍" />
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-          <WhoFilter say={say} who={who} hrefFor={(next) => xpWhoHref(levelPath(level), query, next)} label={say.say("xp.level.whoLabel")} />
+          <WhoFilter say={say} who={who} hrefFor={(next) => xpWhoHref(levelPath(level), query, next)} label={say("xp.level.whoLabel")} />
           <RecordScopeBar
             say={say}
             base={levelPath(level)}
             scope={scope}
             hrefFor={(next) => xpScopeHref(levelPath(level), query, next)}
-            label={say.say("xp.level.scopeLabel")}
+            label={say("xp.level.scopeLabel")}
           />
           {who !== DIRECTORY_WHO.everyone ? (
             <p className="text-xs text-muted" data-testid="level-narrowed">
-              {say.say("xp.narrowed", { who: say.say(XP_WHO_SAID[who]) })}{" "}
+              {say("xp.narrowed", { who: say(XP_WHO_SAID[who]) })}{" "}
               <Link href={xpWhoHref(levelPath(level), query, DIRECTORY_WHO.everyone)} className="underline underline-offset-4">
-                {say.say("xp.showEveryone")}
+                {say("xp.showEveryone")}
               </Link>
             </p>
           ) : null}
         </div>
         <p className="text-xs text-muted" data-testid="level-scope-said" data-scope={scope}>
-          {say.say(scope === RECORD_SCOPES.here ? "xp.scope.here" : "xp.scope.everywhere")}
+          {say(scope === RECORD_SCOPES.here ? "xp.scope.here" : "xp.scope.everywhere")}
           {scope === RECORD_SCOPES.here ? (
             <>
               {" "}
               <Link href={xpScopeHref(levelPath(level), query, RECORD_SCOPES.everywhere)} className="underline underline-offset-4">
-                {say.say("xp.scope.countEverywhere")}
+                {say("xp.scope.countEverywhere")}
               </Link>
             </>
           ) : null}
@@ -233,12 +233,12 @@ export default async function LevelPage({ params, searchParams }: PageProps<"/xp
         */}
         {mine !== null && mine !== level ? (
           <p className="text-sm" data-testid="level-you-are">
-            {weave(say.say("xp.level.youAreOn"), {
-              link: (
+            {say.rich("xp.level.youAreOn", {
+              link: () => (
                 <Link href={`${levelPath(mine)}?${query}`} className="font-medium underline underline-offset-4" data-testid="level-you-are-link">
-                  {say.say("xp.level.youLink", { level: String(mine), name: xpLevelName(mine, say.locale) })}
+                  {say("xp.level.youLink", { level: String(mine), name: xpLevelName(mine, say.locale) })}
                 </Link>
-              ),
+              )
             })}
           </p>
         ) : null}
@@ -268,7 +268,7 @@ function WhoIsHere({
   say,
 }: {
   /** The reader's language. */
-  say: Speaker;
+  say: Say;
   level: number;
   roll: LevelRoll;
   /** What each member on the rung has won across the site, by member id (`ipTotalsOf`). */
@@ -287,10 +287,10 @@ function WhoIsHere({
           <thead className={TABLE_HEAD_CLASS}>
             <tr>
               <th className={HEAD} scope="col">
-                {say.say("xp.col.member")}
+                {say("xp.col.member")}
               </th>
               <th className={HEAD} scope="col">
-                {say.say("xp.unit")}
+                {say("xp.unit")}
               </th>
               <th className={HEAD} scope="col" title={ipHeadTitle(say)}>
                 IP
@@ -302,8 +302,8 @@ function WhoIsHere({
               <tr className={ROW_CLASS}>
                 <td className="py-3 pr-3 text-sm text-muted" colSpan={3} data-testid="level-empty">
                   {who === DIRECTORY_WHO.everyone
-                    ? say.say("xp.level.nobody", { level: String(level) })
-                    : say.say("xp.level.nobodyNarrowed", { who: say.say(XP_WHO_SAID[who]), level: String(level) })}
+                    ? say("xp.level.nobody", { level: String(level) })
+                    : say("xp.level.nobodyNarrowed", { who: say(XP_WHO_SAID[who]), level: String(level) })}
                 </td>
               </tr>
             ) : (
@@ -318,12 +318,12 @@ function WhoIsHere({
                     <PlayerName
                       name={member.name}
                       memberId={member.id}
-                      fallback={say.say("xp.unnamed")}
+                      fallback={say("xp.unnamed")}
                       // Everybody here stands on this rung, which the page is named for.
                       tag={withoutLevel(tags.get(member.id))}
                     />
                     {member.id === viewerId ? (
-                      <span className="ml-2 text-[0.65rem] tracking-wide text-moss uppercase">{say.say("xp.you")}</span>
+                      <span className="ml-2 text-[0.65rem] tracking-wide text-moss uppercase">{say("xp.you")}</span>
                     ) : null}
                     {notes.get(member.id) ?? null}
                   </td>
@@ -338,13 +338,13 @@ function WhoIsHere({
 
       {roll.more ? (
         <p className="text-xs text-muted" data-testid="level-more">
-          {weave(say.say("xp.level.more"), {
-            count: countText(LEVEL_ROLL, say.locale),
-            leaderboard: (
+          {say.rich("xp.level.more", {
+            count: () => countText(LEVEL_ROLL, say.locale),
+            leaderboard: () => (
               <Link href="/xp" className="underline underline-offset-4">
-                {say.say("xp.level.whereBoard")}
+                {say("xp.level.whereBoard")}
               </Link>
-            ),
+            )
           })}
         </p>
       ) : null}
@@ -358,19 +358,19 @@ function WhoIsHere({
          */
         <p className="text-sm" data-testid="level-invite">
           {viewerId === null
-            ? weave(say.say("xp.level.inviteGuest"), {
-                join: (
+            ? say.rich("xp.level.inviteGuest", {
+                join: () => (
                   <Link href="/join" className="underline underline-offset-4" data-testid="level-join-link">
-                    {say.say("xp.joinSite", { site: SITE_NAME })}
+                    {say("xp.joinSite", { site: SITE_NAME })}
                   </Link>
-                ),
+                )
               })
-            : weave(say.say("xp.level.inviteMember"), {
-                play: (
+            : say.rich("xp.level.inviteMember", {
+                play: () => (
                   <Link href="/games/new" className="underline underline-offset-4" data-testid="level-play-link">
-                    {say.say("xp.playAGame")}
+                    {say("xp.playAGame")}
                   </Link>
-                ),
+                )
               })}
         </p>
       ) : null}

@@ -7,7 +7,7 @@ import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 
 import { adopterFor } from "./keptStores";
 import { keptWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * THE PRESS THAT OPENS A GAME FROM THE HISTORY ON THIS DEVICE: the game, as
@@ -17,7 +17,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * device the member is signed in on, not only the one it was played on.
  */
 export function KeptOpen({ game, id, state, over, table }: { game: string; id: string; state: string; over: boolean; table: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const KEPT_COPY = keptWords(say.locale);
   const hydrated = useHydrated();
   const [status, setStatus] = useState<"ready" | "opening" | "unreadable">("ready");

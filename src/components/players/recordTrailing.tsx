@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import Link from "@/components/ui/Link";
 
 import { CELL, HEAD } from "./PlayerRecord";
@@ -8,7 +9,6 @@ import { RowActions } from "@/components/ui/Controls";
 import { LocalTime } from "@/components/ui/LocalTime";
 import { SortableHead, type RecordSort } from "./recordSort";
 import { TIER_DISPLAY } from "@/lib/rating/elo";
-import type { Speaker } from "@/lib/i18n/i18n";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 
@@ -73,13 +73,13 @@ import type { IpShown, RecordColumns, RecordTableRow, ShownRating } from "./reco
  * programs it is not one. Two pages drew this mark for themselves and a third
  * did not draw it at all.
  */
-function RatingCell({ rating, say }: { rating: ShownRating | null; say: Speaker }) {
+function RatingCell({ rating, say }: { rating: ShownRating | null; say: Say }) {
   if (rating === null) return <td className={CELL} data-testid="record-rating">–</td>;
   return (
     <td className={CELL} data-testid="record-rating">
       {rating.rating}
       {rating.pool === RATING_POOLS.computer ? (
-        <ComputerPoolMark say={say} title={say.say("players.botsPool")} testId="rating-pool-computer" />
+        <ComputerPoolMark say={say} title={say("players.botsPool")} testId="rating-pool-computer" />
       ) : null}
     </td>
   );
@@ -147,10 +147,10 @@ function RatingCell({ rating, say }: { rating: ShownRating | null; say: Speaker 
  * carries the same columns as the table of people beside it is one table, which
  * is the whole reason `RecordTable` exists.
  */
-export function XpCell({ say, xp, blankBecause }: { say: Speaker; xp: number | null; blankBecause?: PhraseKey }) {
+export function XpCell({ say, xp, blankBecause }: { say: Say; xp: number | null; blankBecause?: PhraseKey }) {
   if (xp === null) {
     return (
-      <td className={CELL} title={say.say(blankBecause ?? XP_BLANK_BECAUSE.unclaimedName)} data-testid="record-xp">
+      <td className={CELL} title={say(blankBecause ?? XP_BLANK_BECAUSE.unclaimedName)} data-testid="record-xp">
         –
       </td>
     );
@@ -160,7 +160,7 @@ export function XpCell({ say, xp, blankBecause }: { say: Speaker; xp: number | n
       <Link
         href="/xp"
         className="underline-offset-2 hover:underline"
-        title={say.say("players.xpLinkTitle", { site: SITE_NAME })}
+        title={say("players.xpLinkTitle", { site: SITE_NAME })}
         data-testid="record-xp-link"
       >
         {say.number(xp)}
@@ -180,10 +180,10 @@ export function XpCell({ say, xp, blankBecause }: { say: Speaker; xp: number | n
  * together, which no one page lists, so it is printed plain and says so on
  * hover (`IpFigure`). A dash is a name nobody has claimed, as in the XP cell.
  */
-export function IpCell({ say, ip }: { say: Speaker; ip: IpShown | null }) {
+export function IpCell({ say, ip }: { say: Say; ip: IpShown | null }) {
   if (ip === null) {
     return (
-      <td className={CELL} title={say.say(XP_BLANK_BECAUSE.unclaimedName)} data-testid="record-ip">
+      <td className={CELL} title={say(XP_BLANK_BECAUSE.unclaimedName)} data-testid="record-ip">
         –
       </td>
     );
@@ -202,7 +202,7 @@ export function championIp(champion: { variant: string; ip: number | null; leade
 }
 
 /** The IP heading, for a table built by hand as for this one: the same words everywhere. */
-export const ipHeadTitle = (say: Speaker): string => say.say("players.ipHeadTitle", { site: SITE_NAME });
+export const ipHeadTitle = (say: Say): string => say("players.ipHeadTitle", { site: SITE_NAME });
 
 /**
  * How many columns these switches come to, for the span of the empty row.
@@ -234,7 +234,7 @@ export function trailingHeadings({
   columns,
   sort,
 }: {
-  say: Speaker;
+  say: Say;
   columns: RecordColumns;
   sort: RecordSort | undefined;
 }) {
@@ -242,7 +242,7 @@ export function trailingHeadings({
     <>
       {columns.rating !== false ? (
         <SortableHead say={say} sort={sort} slot="rating">
-          {say.say("players.colRating")}
+          {say("players.colRating")}
         </SortableHead>
       ) : null}
       {columns.xp !== false ? (
@@ -263,9 +263,9 @@ export function trailingHeadings({
           say={say}
           sort={sort}
           slot="xp"
-          title={say.say("points.board.xpTitle", { site: SITE_NAME })}
+          title={say("points.board.xpTitle", { site: SITE_NAME })}
         >
-          {say.say("players.colXp")}
+          {say("players.colXp")}
         </SortableHead>
       ) : null}
       {columns.ip !== false ? (
@@ -276,12 +276,12 @@ export function trailingHeadings({
       ) : null}
       {columns.tier === true ? (
         <SortableHead say={say} sort={sort} slot="tier">
-          {say.say("players.colTier")}
+          {say("players.colTier")}
         </SortableHead>
       ) : null}
       {columns.joined === true ? (
         <SortableHead say={say} sort={sort} slot="joined">
-          {say.say("players.colJoined")}
+          {say("players.colJoined")}
         </SortableHead>
       ) : null}
       {/*
@@ -331,7 +331,7 @@ export function TrailingCells({
   row,
   columns,
 }: {
-  say: Speaker;
+  say: Say;
   row: RecordTableRow;
   columns: RecordColumns;
 }) {

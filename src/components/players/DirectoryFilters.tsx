@@ -1,6 +1,6 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import type { ReactNode } from "react";
 
-import type { Speaker } from "@/lib/i18n/i18n";
 import { AWAY_AFTER_DAYS, filterBarHref, type DirectoryFilter } from "@/lib/rating/directoryFilter";
 
 import { ToggleLink } from "@/components/ui/ViewTabs";
@@ -27,7 +27,7 @@ export function DirectoryFilters({
   total,
   worldwide,
 }: {
-  say: Speaker;
+  say: Say;
   filter: DirectoryFilter;
   /**
    * The address as it stands, so narrowing keeps whatever else is on it.
@@ -63,28 +63,28 @@ export function DirectoryFilters({
       <WhoFilter say={say} who={filter.who} hrefFor={(who) => to({ ...filter, who })} />
 
       {/* Switches, each on or off over the list: ticked boxes, not tabs (`ToggleLink`). */}
-      <nav className="flex flex-wrap items-center gap-x-3 gap-y-1" aria-label={say.say("players.filterLabel")}>
+      <nav className="flex flex-wrap items-center gap-x-3 gap-y-1" aria-label={say("players.filterLabel")}>
         <ToggleLink
           href={to({ ...filter, settled: !filter.settled })}
           on={filter.settled}
           testId="only-settled"
-          title={say.say("players.filterEstablishedTitle")}
+          title={say("players.filterEstablishedTitle")}
         >
-          {say.say("players.chipEstablished")}
+          {say("players.chipEstablished")}
         </ToggleLink>
         <ToggleLink
           href={to({ ...filter, active: !filter.active })}
           on={filter.active}
           testId="only-active"
-          title={say.say("players.filterActiveTitle", { days: say.number(AWAY_AFTER_DAYS) })}
+          title={say("players.filterActiveTitle", { days: say.number(AWAY_AFTER_DAYS) })}
         >
-          {say.say("players.chipActive")}
+          {say("players.chipActive")}
         </ToggleLink>
         {worldwide}
       </nav>
 
       <p className="text-xs text-muted" data-testid="directory-count">
-        {shown === total ? say.say("players.listedAll", { total: say.number(total) }) : say.say("players.listedSome", { shown: say.number(shown), total: say.number(total) })}
+        {shown === total ? say("players.listedAll", { total: say.number(total) }) : say("players.listedSome", { shown: say.number(shown), total: say.number(total) })}
       </p>
     </div>
   );

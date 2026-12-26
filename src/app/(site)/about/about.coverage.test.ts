@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 
@@ -6,7 +7,7 @@ import { describe, expect, it } from "vitest";
 import { GAME_FAMILIES } from "@/lib/gomoku/families";
 import { RULE_VARIANT_LIST } from "@/lib/gomoku/gomoku.constants";
 import { ABOUT_TABS } from "./about.chapters";
-import { speaker } from "@/lib/i18n/i18n";
+
 import { aboutSections } from "./about.constants";
 import { SITE_PAGES } from "./about.pages";
 import { SHOTS } from "./about.shots";
@@ -35,7 +36,7 @@ import { wouldBeOpen } from "@/proxy";
 
 const ABOUT = join(process.cwd(), "src", "app", "(site)", "about");
 /** The sections in English; the same sections are built for every language. */
-const ABOUT_SECTIONS = aboutSections(speaker("en"));
+const ABOUT_SECTIONS = aboutSections(translatorFor("en"));
 
 /** "40 games", "forty games", "about 35 games" — a size of this site, set in prose. */
 const COUNTED = [

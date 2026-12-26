@@ -1,5 +1,5 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import type { GamePoolFilter } from "@/lib/history/gameHistory.types";
-import type { Speaker } from "@/lib/i18n/i18n";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 
 /**
@@ -90,9 +90,9 @@ export function streakText(streak: Streak | null): string {
  * finished games to make a streak of yet" for all three, which was a false
  * statement on a row showing 511 games. See `StreakMark`, which decides.
  */
-export function streakLabel(streak: Streak | null, say: Speaker): string {
+export function streakLabel(streak: Streak | null, say: Say): string {
   if (streak === null || streak.count <= 0) return "";
-  return say.say(STREAK_DISPLAY[streak.kind].label, { count: say.number(streak.count) });
+  return say(STREAK_DISPLAY[streak.kind].label, { count: say.number(streak.count) });
 }
 
 /** What a result counts as. A draw is its own kind, which is the whole decision. */

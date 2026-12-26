@@ -1,8 +1,8 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { HistoryTable } from "./HistoryTable";
 import { Pager } from "./Pager";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { countText } from "@/lib/rating/figures";
 import type { GameSummary, Pagination } from "@/lib/history/gameHistory.types";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
@@ -63,7 +63,7 @@ export function LiveRecord({
   emptyNote?: ReactNode;
 }) {
   const hydrated = useHydrated();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const locale = say.locale;
   const { more, next, loading, failed, sentinel } = useLiveScroll<GameSummary>({
     endpoint,
@@ -93,10 +93,10 @@ export function LiveRecord({
           <div ref={sentinel} className="h-8" aria-hidden data-testid="record-sentinel" />
           <p className="text-sm text-muted" aria-live="polite" data-testid="record-progress">
             {next === null ? (
-              <>{say.say("replay.allShown", { games: say.count("count.gamePlayed", pagination.total) })}</>
+              <>{say("replay.allShown", { games: say("count.gamePlayed", { ...countValues(say.locale, pagination.total) }) })}</>
             ) : (
               <>
-                {say.say(loading ? "replay.progressLoading" : "replay.progressMore", {
+                {say(loading ? "replay.progressLoading" : "replay.progressMore", {
                   shown: countText(shown, locale),
                   total: countText(pagination.total, locale),
                 })}
@@ -113,7 +113,7 @@ export function LiveRecord({
           */}
           {failed ? (
             <p className="text-sm text-muted" data-testid="record-scroll-failed">
-              {say.say("replay.scrollFailed")}
+              {say("replay.scrollFailed")}
             </p>
           ) : null}
           <Pager pagination={pagination} params={params} basePath={at} />

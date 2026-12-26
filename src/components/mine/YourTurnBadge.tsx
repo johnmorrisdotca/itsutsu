@@ -2,8 +2,7 @@
 
 import { useHeaderCounts } from "@/components/layout/useHeaderCounts";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { myGamesCopy } from "./mine.copy";
 
 /**
@@ -89,7 +88,7 @@ import { myGamesCopy } from "./mine.copy";
  * for on a bill nobody wants.
  */
 export function YourTurnBadge() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const data = useHeaderCounts();
   /*
    * BOTH KINDS OF WAITING, IN ONE PIP. A game wanting a move and an offer

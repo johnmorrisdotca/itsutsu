@@ -1,5 +1,5 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { GameName } from "@/components/games/GameName";
 import { PartyTableCard } from "@/components/party/PartyTableCard";
 
@@ -10,7 +10,7 @@ import { waitsOnPerson } from "@/lib/party/diceWar/diceWarThrow";
 
 import { useKeptDiceWarGame } from "./diceWarStore";
 import { diceWarScreenWords, partyScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * A GAME OF DICE WAR, WAITING IN MY GAMES. "Anything a person plays is kept
@@ -19,7 +19,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * the other tables' games. Only while it is not finished.
  */
 export function DiceWarCard() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const DICE_WAR_COPY = diceWarScreenWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);
   const [game] = useKeptDiceWarGame();
@@ -27,8 +27,8 @@ export function DiceWarCard() {
   const variant = PARTY_KINDS.diceWar;
   return (
     <PartyTableCard thumb={variant} heading={DICE_WAR_COPY.card} href={passAndPlayPath(variant)} resume={PARTY_COPY.resume} dataVariant={variant}>
-      <GameName variant={variant} /> · {say.say("party.diceWar.cardRound", { round: String(game.round) })}
-      {waitsOnPerson(game) ? ` · ${say.count("count.player", game.players.length)}` : ` · ${say.say("party.diceWar.toRoll", { name: diceWarSeatName(game.players, game.computers, game.rollers[0] ?? 0, say) })}`}
+      <GameName variant={variant} /> · {say("party.diceWar.cardRound", { round: String(game.round) })}
+      {waitsOnPerson(game) ? ` · ${say("count.player", { ...countValues(say.locale, game.players.length) })}` : ` · ${say("party.diceWar.toRoll", { name: diceWarSeatName(game.players, game.computers, game.rollers[0] ?? 0, say) })}`}
     </PartyTableCard>
   );
 }

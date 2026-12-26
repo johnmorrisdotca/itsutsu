@@ -1,5 +1,5 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
 import { AskIfAway } from "@/components/game/AskIfAway";
 import { blocksScores } from "@/lib/gomoku/party/partyBlocks";
 import type { PartyBlocksState } from "@/lib/gomoku/party/partyBlocks.types";
@@ -11,8 +11,7 @@ import { PartyBlocksTray } from "../PartyBlocksTray";
 import { useBlocksHand } from "../useBlocksHand";
 import type { OnlineBoardProps } from "./online.types";
 import { blocksWords, onlineWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * BLOCK FIVE AT A TABLE ON SEVERAL DEVICES: the turn line, board and tray the
@@ -21,7 +20,7 @@ import type { Speaker } from "@/lib/i18n/i18n";
  * sent rather than kept.
  */
 export function BlocksOnline({ game, appearance, canMove, onMove }: OnlineBoardProps<PartyBlocksState, BlocksLay>) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   const PARTY_BLOCKS_COPY = blocksWords(say.locale);
   const hand = useBlocksHand(game, canMove, (piece, cells) => onMove({ piece, cells }));
@@ -54,7 +53,7 @@ export function BlocksOnline({ game, appearance, canMove, onMove }: OnlineBoardP
 }
 
 /** A seat's standing at Block Five: squares covered, and pieces still in hand. */
-export function blocksStanding(game: PartyBlocksState, seat: number, say: Speaker): string {
+export function blocksStanding(game: PartyBlocksState, seat: number, say: Say): string {
   const score = blocksScores(game)[seat];
-  return score === undefined ? "" : say.say("party.blocks.standing", { squares: String(score.squares), left: String(score.piecesLeft) });
+  return score === undefined ? "" : say("party.blocks.standing", { squares: String(score.squares), left: String(score.piecesLeft) });
 }

@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { DICE_WAR_LIMITS, decodeDiceWar, diceWarOver, diceWarPeopleToRoll, diceWarWinners, encodeDiceWar, playDiceWar, seededSource } from "@johnmorrisdotca/korokoro";
 import { describe, expect, it } from "vitest";
 
@@ -7,10 +8,9 @@ import { DICE_WAR_DEFAULTS, DICE_WAR_DICE, DICE_WAR_LIMITS_HERE, DICE_WAR_POINT_
 import { DICE_WAR_RULES } from "./diceWarRules";
 import { lastThrow, throwDiceWar, waitsOnPerson } from "./diceWarThrow";
 import { diceWarEnding, diceWarNext, diceWarRoundLine, diceWarSaid, namesInLine } from "./diceWarWords";
-import { speaker } from "@/lib/i18n/i18n";
 
 /** The English speaker: these tests read the English words. */
-const EN = speaker("en");
+const EN = translatorFor("en");
 
 /**
  * DICE WAR (diceWar), as the site seats it: the rules are Korokoro's, so what is

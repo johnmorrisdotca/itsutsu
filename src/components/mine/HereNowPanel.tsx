@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { Paired } from "@/components/i18n/Paired";
 import { PlayerName } from "@/components/players/PlayerName";
 import { RowActions } from "@/components/ui/Controls";
@@ -5,8 +6,8 @@ import { RowActions } from "@/components/ui/Controls";
 import { PANEL_CLASS, SECTION_TITLE } from "@/components/ui/ui.constants";
 import type { HereNow } from "@/lib/social/presence";
 import { ChallengeButton } from "./ChallengeButton";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import { startCopy } from "./mine.copy";
 import { RecencyLegend, RecencyMark } from "./Recency";
 
@@ -32,7 +33,7 @@ export async function HereNowPanel({
    */
   me: string | null;
 }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const START_COPY = startCopy(say);
   const others = here.filter((entry) => entry.id !== me);
   return (
@@ -83,7 +84,7 @@ export async function HereNowPanel({
 /** How many are shown before the rest fold: enough to answer "is anybody about", on one phone screen. */
 const HERE_SHOWN = 6;
 
-function HereRow({ entry, me, say }: { entry: HereNow; me: string | null; say: Speaker }) {
+function HereRow({ entry, me, say }: { entry: HereNow; me: string | null; say: Say }) {
   return (
     <li className="flex items-center gap-2 py-0.5 text-sm">
       <RecencyMark recency={entry.recency} say={say} />
@@ -93,7 +94,7 @@ function HereRow({ entry, me, say }: { entry: HereNow; me: string | null; say: S
         ) : (
           entry.email
         )}
-        {entry.localTime !== null ? <span className="text-xs text-muted">{say.say("players.localThere", { time: entry.localTime })}</span> : null}
+        {entry.localTime !== null ? <span className="text-xs text-muted">{say("players.localThere", { time: entry.localTime })}</span> : null}
       </span>
       <RowActions>
         {/* Everybody here is a member seen lately — a person, with or without an address. */}

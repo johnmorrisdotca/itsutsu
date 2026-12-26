@@ -6,8 +6,7 @@ import { Kyuubu, type KyuubuHandle } from "@johnmorrisdotca/kyuubu/react";
 
 import { BoardFrame } from "@/components/board/BoardFrame";
 import type { BoardThemeTokens } from "@/components/board/board.types";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 import { CUBE_FILL } from "./cube.constants";
 import { cubeCopy } from "./mazeWords";
@@ -49,7 +48,7 @@ export function CubeBoard({
   /** How long a quarter turn takes to show, in milliseconds, when it is made from code (a replay's own turns); Kyuubu's own pace when left out. None for a device that asks for reduced motion, whatever this says. */
   turnMs?: number;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const kyuubu = (
       <Kyuubu
         ref={cube}

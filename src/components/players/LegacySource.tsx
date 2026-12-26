@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import Link from "@/components/ui/Link";
 import { ResultMark } from "@/components/game/ResultMark";
 import { markOfOutcome } from "@/components/game/resultMarks";
@@ -16,11 +17,10 @@ import type {
   LegacyPlayer,
   LegacySource,
 } from "@/lib/legacy/legacyPlayers.types";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { formatSpecFor } from "@/lib/i18n/format";
-import { weave } from "@/lib/i18n/weave";
+
 import { weekdayWords } from "@/lib/social/daysOff";
 import { KeptGames } from "./KeptGames";
 
@@ -28,7 +28,7 @@ import { KeptGames } from "./KeptGames";
  * The days a kept record's player took off, as the record wrote them in English ("Saturday and Sunday"), said as the
  * reader's language says its weekdays. A phrase that is not a list of weekday names is a note somebody wrote, and is shown as written.
  */
-function daysOffWords(written: string, say: Speaker): string {
+function daysOffWords(written: string, say: Say): string {
   const english = formatSpecFor("en").weekdays;
   const days = written.split(/,\s*|\s+and\s+/).map((name) => english.indexOf(name.trim()));
   return days.length > 0 && days.every((day) => day >= 0) ? say.list(days.map((day) => weekdayWords(say, day).label)) : written;
@@ -64,12 +64,12 @@ const RESULT_WORD: Readonly<Record<"won" | "lost" | "drawn", PhraseKey>> = { won
  */
 
 /** One game's individual results, where the source site logged them one by one rather than only a total. */
-function GameLog({ game, say }: { game: LegacyGameRecord; say: Speaker }) {
+function GameLog({ game, say }: { game: LegacyGameRecord; say: Say }) {
   if (game.log === undefined || game.log.length === 0) return null;
   return (
     <details className="ml-0">
       <summary className="cursor-pointer text-xs text-muted underline-offset-2 hover:underline">
-        {say.say("players.legacyOpen", { count: say.number(game.log.length) })}
+        {say("players.legacyOpen", { count: say.number(game.log.length) })}
       </summary>
       <ul className="mt-1.5 flex flex-col divide-y divide-rule text-xs" data-testid="legacy-log">
         {game.log.map((entry, index) => (
@@ -78,7 +78,7 @@ function GameLog({ game, say }: { game: LegacyGameRecord; say: Speaker }) {
             <span className="flex-1 truncate px-2">{entry.opponent}</span>
             <span className="inline-flex items-center gap-1 font-mono">
               <ResultMark kind={markOfOutcome(entry.result === "drawn" ? "draw" : entry.result)} />
-              {say.say(RESULT_WORD[entry.result])}
+              {say(RESULT_WORD[entry.result])}
             </span>
           </li>
         ))}
@@ -101,7 +101,7 @@ const ELSEWHERE = { here: false } as const;
 const HEADING = "pb-1.5 text-[0.68rem] font-semibold tracking-[0.1em] text-muted uppercase";
 
 /** Won, lost and drawn, and what falls out of them, for one row of a table. */
-function ResultCells({ record, say }: { record: { won: number; lost: number; drawn: number }; say: Speaker }) {
+function ResultCells({ record, say }: { record: { won: number; lost: number; drawn: number }; say: Say }) {
   const figures = figuresOf(record);
   return (
     <>
@@ -123,7 +123,7 @@ function ResultCells({ record, say }: { record: { won: number; lost: number; dra
  * play, tournaments, the ladder — with its total and its by-game breakdown in
  * the same columns, so the eye reads down a column rather than across a line.
  */
-function LegacyClassTable({ row, say }: { row: LegacyClassRecord; say: Speaker }) {
+function LegacyClassTable({ row, say }: { row: LegacyClassRecord; say: Say }) {
   const detail = row.detail ?? [];
   return (
     <section className={`${PANEL_CLASS} flex flex-col gap-3`}>
@@ -132,10 +132,10 @@ function LegacyClassTable({ row, say }: { row: LegacyClassRecord; say: Speaker }
         <table className="w-full text-sm" data-testid={detail.length > 0 ? "legacy-detail" : "legacy-class"}>
           <thead>
             <tr className="text-left">
-              <th className={HEADING}>{say.say("players.legacyGame")}</th>
-              <th className={`${HEADING} text-right`}>{say.say("players.colPlayed")}</th>
-              <th className={`${HEADING} text-right`}>{say.say("players.wld")}</th>
-              <th className={`${HEADING} text-right`}>{say.say("players.colWinRate")}</th>
+              <th className={HEADING}>{say("players.legacyGame")}</th>
+              <th className={`${HEADING} text-right`}>{say("players.colPlayed")}</th>
+              <th className={`${HEADING} text-right`}>{say("players.wld")}</th>
+              <th className={`${HEADING} text-right`}>{say("players.colWinRate")}</th>
             </tr>
           </thead>
           <tbody>
@@ -160,7 +160,7 @@ function LegacyClassTable({ row, say }: { row: LegacyClassRecord; say: Speaker }
           <tfoot>
             <tr className="border-t-2 border-rule-strong font-medium">
               <td className="py-1.5 pr-3" data-testid="legacy-class-total">
-                {detail.length > 0 ? say.say("players.legacyTotal") : row.class}
+                {detail.length > 0 ? say("players.legacyTotal") : row.class}
               </td>
               <ResultCells record={row.record} say={say} />
             </tr>
@@ -169,7 +169,7 @@ function LegacyClassTable({ row, say }: { row: LegacyClassRecord; say: Speaker }
       </div>
       {detail.length > 0 && !row.detailComplete ? (
         <p className="text-xs text-muted">
-          {say.say("players.legacyBreakdown")}
+          {say("players.legacyBreakdown")}
         </p>
       ) : null}
     </section>
@@ -177,11 +177,11 @@ function LegacyClassTable({ row, say }: { row: LegacyClassRecord; say: Speaker }
 }
 
 /** Remarks left on something posted at one site — kept exactly as found. */
-function LegacyComments({ source, say }: { source: LegacySource; say: Speaker }) {
+function LegacyComments({ source, say }: { source: LegacySource; say: Say }) {
   if (source.comments === undefined || source.comments.length === 0) return null;
   return (
     <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="legacy-comments">
-      <h3 className={SECTION_TITLE}>{say.say("players.legacyComments")}</h3>
+      <h3 className={SECTION_TITLE}>{say("players.legacyComments")}</h3>
       <ul className="flex flex-col gap-3">
         {source.comments.map((comment, index) => (
           <li
@@ -200,7 +200,7 @@ function LegacyComments({ source, say }: { source: LegacySource; say: Speaker })
 }
 
 /** This person's own record against one other legacy player, game by game. */
-function HeadToHead({ source, say }: { source: LegacySource; say: Speaker }) {
+function HeadToHead({ source, say }: { source: LegacySource; say: Say }) {
   if (source.headToHead === undefined || source.headToHead.length === 0) return null;
   return (
     <>
@@ -214,7 +214,7 @@ function HeadToHead({ source, say }: { source: LegacySource; say: Speaker }) {
         return (
           <section key={entry.opponent} className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="legacy-head-to-head">
             <h3 className="flex items-baseline justify-between gap-3 text-[0.7rem] font-semibold tracking-[0.14em] text-muted uppercase">
-              {say.say("players.legacyAgainst")}{" "}
+              {say("players.legacyAgainst")}{" "}
               {opponent !== null ? (
                 <Link
                   href={`/players/${opponent.slug}`}
@@ -255,7 +255,7 @@ function HeadToHead({ source, say }: { source: LegacySource; say: Speaker }) {
                       <td className="py-1.5 pr-3 font-mono">
                         <span className="inline-flex items-center gap-1">
                           <ResultMark kind={markOfOutcome(game.result === "drawn" ? "draw" : game.result)} />
-                          {say.say(RESULT_WORD[game.result])}
+                          {say(RESULT_WORD[game.result])}
                         </span>
                       </td>
                     </tr>
@@ -274,20 +274,20 @@ function HeadToHead({ source, say }: { source: LegacySource; say: Speaker }) {
  * What one site says about the person, above their figures: the handle they
  * used, the years, the days they set aside, and any line of context.
  */
-function SourceHeading({ legacy, source, say }: { legacy: LegacyPlayer; source: LegacySource; say: Speaker }) {
+function SourceHeading({ legacy, source, say }: { legacy: LegacyPlayer; source: LegacySource; say: Say }) {
   const handle = <span className="font-medium text-ink-soft">{source.handle ?? legacy.name}</span>;
   return (
     <div className="flex flex-col gap-1.5">
       <p className="text-sm text-muted">
-        {weave(say.say("players.legacyPlayedAs"), { handle })}
+        {say.rich("players.legacyPlayedAs", { handle: () => handle })}
         {source.joined !== undefined && source.lastActive !== undefined
-          ? say.say("players.legacyYears", { from: source.joined, to: source.lastActive })
+          ? say("players.legacyYears", { from: source.joined, to: source.lastActive })
           : null}
-        {source.daysOff !== undefined ? say.say("players.legacyDaysOff", { days: daysOffWords(source.daysOff, say) }) : null}
+        {source.daysOff !== undefined ? say("players.legacyDaysOff", { days: daysOffWords(source.daysOff, say) }) : null}
         {say.sentence("")}{" "}
         {source.siteUrl !== undefined ? (
           <Link href={source.siteUrl} className="underline-offset-2 hover:underline">
-            {say.say("players.legacyProfile", { site: source.site })}
+            {say("players.legacyProfile", { site: source.site })}
           </Link>
         ) : null}
       </p>
@@ -309,7 +309,7 @@ export async function LegacySourcePanel({
   /** The slug whose kept games belong to this record, when there are any. */
   keptFor?: string;
 }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const figures = figuresForSource(source);
   return (
     <div className="flex flex-col gap-6" data-testid="legacy-source" data-site={source.site}>
@@ -319,7 +319,7 @@ export async function LegacySourcePanel({
           testId="legacy-figures"
           figures={[
             {
-              label: say.say("players.colPlayed"),
+              label: say("players.colPlayed"),
               value: (
                 <PlayedFigure
                   say={say}
@@ -329,7 +329,7 @@ export async function LegacySourcePanel({
               ),
             },
             {
-              label: say.say("players.wld"),
+              label: say("players.wld"),
               value: (
                 <RecordFigure
                   say={say}
@@ -338,7 +338,7 @@ export async function LegacySourcePanel({
                 />
               ),
             },
-            { label: say.say("players.colWinRate"), value: winRateText(figures.winRate) },
+            { label: say("players.colWinRate"), value: winRateText(figures.winRate) },
           ]}
         />
         {/*
@@ -348,7 +348,7 @@ export async function LegacySourcePanel({
           beside it — which is the fourth figure this row is waiting for.
         */}
         <p className="text-xs text-muted">
-          {say.say("players.legacyFigures")}
+          {say("players.legacyFigures")}
         </p>
       </section>
       <HeadToHead source={source} say={say} />

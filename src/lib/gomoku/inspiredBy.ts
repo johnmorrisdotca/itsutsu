@@ -1,4 +1,4 @@
-import { speaker } from "../i18n/i18n";
+import { translatorFor } from "../i18n/translations";
 import type { PhraseKey } from "../i18n/i18n.constants";
 import type { Locale } from "../i18n/i18n.types";
 
@@ -18,5 +18,5 @@ const DESCRIBED: Readonly<Record<string, PhraseKey>> = {
 export function inspiredByIn(line: string | undefined, locale: Locale): string | undefined {
   if (line === undefined || locale === "en") return line;
   const key = DESCRIBED[line];
-  return key === undefined ? line : speaker(locale).say(key);
+  return key === undefined ? line : translatorFor(locale)(key);
 }

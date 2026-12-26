@@ -1,10 +1,11 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import {
   PLACEMENTS,
   VARIANT_SPECS,
   boardSizesFor,
 } from "@/lib/gomoku/gomoku.constants";
 import { variantName } from "@/lib/gomoku/variantCopy";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { advantageReadingFor } from "@/lib/gomoku/advantage";
 import { UNREADABLE_DISPLAY } from "@/lib/gomoku/advantage.constants";
 import type { GameSettings } from "@/lib/gomoku/gomoku.types";
@@ -34,7 +35,7 @@ export type SettingsLocks = {
   drawLimit: string | null;
 };
 
-export function settingsLocks(settings: GameSettings, say: Speaker): SettingsLocks {
+export function settingsLocks(settings: GameSettings, say: Say): SettingsLocks {
   const spec = VARIANT_SPECS[settings.variant];
   const GAME_COPY = gameCopy(say);
   const fixed = GAME_COPY.fixedBy(variantName(settings.variant, say));
@@ -63,7 +64,7 @@ export function settingsLocks(settings: GameSettings, say: Speaker): SettingsLoc
      */
     advantage: (() => {
       const kind = advantageReadingFor(spec);
-      return kind.kind === "unreadable" ? say.say(UNREADABLE_DISPLAY[kind.reason].sentence) : null;
+      return kind.kind === "unreadable" ? say(UNREADABLE_DISPLAY[kind.reason].sentence) : null;
     })(),
     /*
      * Two reasons a game may not be given a length, and the player is told

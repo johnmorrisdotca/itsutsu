@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import {
   BOARD_SIZE_DISPLAY,
   HANDICAP_RULES,
@@ -10,7 +11,7 @@ import { RULE_VARIANT_DISPLAY, variantLabel } from "@/lib/gomoku/variants.consta
 import { OPENING_DISPLAY } from "@/lib/gomoku/openings.constants";
 import { handicapCopy, openingCopy, secondStoneLabel } from "@/lib/gomoku/openingCopy";
 import { pairedText, stoneName } from "@/lib/gomoku/seatWords";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { describeHeadStart } from "@/lib/gomoku/headStartWords";
 import { boardWords } from "@/lib/gomoku/boardWords";
 import type { Handicap, HeadStart, OpeningRule, RuleVariant } from "@/lib/gomoku/gomoku.types";
@@ -67,11 +68,11 @@ export type SettingsLike = {
  * wrap twice costs back the height this whole disclosure is for. It is one
  * tap away, with everything else.
  */
-export function describeSettings(rules: SettingsLike, refusal: RatingRefusal | null, say: Speaker): SettingWord[] {
+export function describeSettings(rules: SettingsLike, refusal: RatingRefusal | null, say: Say): SettingWord[] {
   return [
     { text: openingWords(say, rules.opening), notable: rules.opening !== OPENING_RULES.free },
     {
-      text: say.say(rules.allowResign ? "summary.resignAllowed" : "summary.noResign"),
+      text: say(rules.allowResign ? "summary.resignAllowed" : "summary.noResign"),
       notable: !rules.allowResign,
     },
     {
@@ -99,34 +100,34 @@ export function describeSettings(rules: SettingsLike, refusal: RatingRefusal | n
      * choice stands.
      */
     refusal !== null
-      ? { text: say.say(RATING_REFUSED_WORD), notable: true }
-      : { text: say.say(rules.rated ? "played.rated" : "played.friendly"), notable: !rules.rated },
+      ? { text: say(RATING_REFUSED_WORD), notable: true }
+      : { text: say(rules.rated ? "played.rated" : "played.friendly"), notable: !rules.rated },
   ];
 }
 
 /** "Pro opening", "開局ルール：五路制限": an opening named for the reader, or the stored word where this build has none. */
-export function openingWords(say: Speaker, opening: string): string {
+export function openingWords(say: Say, opening: string): string {
   const name = opening in OPENING_DISPLAY ? openingCopy(opening as OpeningRule, say.locale).label : opening;
-  return say.say("summary.opening", { opening: name });
+  return say("summary.opening", { opening: name });
 }
 
 /** The handicap in a sentence, or null when there is none. */
-export function describeHandicap(handicap: Handicap, say: Speaker): string | null {
+export function describeHandicap(handicap: Handicap, say: Say): string | null {
   if (handicap.stone === null) return null;
   const parts = HANDICAP_RULES.filter((rule) => handicap[rule]).map((rule) =>
     handicapCopy(rule, say.locale).label.toLowerCase(),
   );
   if (handicap.secondStoneExclusion > 0) {
     parts.push(
-      say.say("summary.secondStone", { where: secondStoneLabel(handicap.secondStoneExclusion, say.locale).toLowerCase() }),
+      say("summary.secondStone", { where: secondStoneLabel(handicap.secondStoneExclusion, say.locale).toLowerCase() }),
     );
   }
   const who = stoneName(say, handicap.stone);
-  return parts.length > 0 ? say.say("summary.handicapWith", { colour: who, parts: say.joined(parts) }) : say.say("summary.handicap", { colour: who });
+  return parts.length > 0 ? say("summary.handicapWith", { colour: who, parts: say.joined(parts) }) : say("summary.handicap", { colour: who });
 }
 
 /** One line: "Renju 連珠 · 15×15 · Pro opening · Black handicap: no double three". */
-export function describeRules(rules: RulesLike, say: Speaker): string {
+export function describeRules(rules: RulesLike, say: Say): string {
   const variant = rules.variant in RULE_VARIANT_DISPLAY
     ? RULE_VARIANT_DISPLAY[rules.variant as RuleVariant]
     : null;

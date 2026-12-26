@@ -18,7 +18,7 @@ import type { Tab } from "@/lib/ui/tabs";
 import { gamesGoing } from "@/lib/history/gamesGoing";
 import { seatClaims } from "@/lib/history/seatCookie";
 import { BotCatchUp } from "./BotCatchUp";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { myGamesCopy } from "./mine.copy";
 import { FavouritesPanel } from "./FavouritesPanel";
 import { Group } from "./MyGamesGroup";
@@ -181,7 +181,7 @@ export async function MyGamesList({
   /** Where the History tab was paged to (`?before=`, an ISO time), or null for the newest. */
   historyBefore?: string | null;
 } = {}) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const MY_GAMES_COPY = myGamesCopy(say);
   const claims = seatClaims((await cookies()).getAll());
   // The member, by id — however they came in. Null for a browser holding only seat cookies.
@@ -372,7 +372,7 @@ export async function MyGamesList({
       <BotCatchUp games={stuck} />
       {/* The count of games going is on the Going tab now, and the strip reads the same number. */}
       <span hidden data-testid="my-games-heading" data-going={going} />
-      <Tabs tabs={tabs} active={view} base="/play" label={say.say("mine.myGamesTabs")} />
+      <Tabs tabs={tabs} active={view} base="/play" label={say("mine.myGamesTabs")} />
 
       {view === "going" ? (
         goingShown === 0 && opened === null ? (
@@ -382,9 +382,9 @@ export async function MyGamesList({
               nothing going is shown the door to one, not told about it.
             */}
             <p className="text-sm text-muted">
-              {say.say("mine.noneGoing")}{" "}
+              {say("mine.noneGoing")}{" "}
               <Link href="/games/new" className="font-medium text-ink underline underline-offset-4" data-testid="empty-new-game">
-                {say.say("mine.newGameArrow")}
+                {say("mine.newGameArrow")}
               </Link>
             </p>
           </div>

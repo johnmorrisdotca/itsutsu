@@ -1,9 +1,8 @@
 "use client";
 
 import type { PointerEvent as ReactPointerEvent, ReactNode } from "react";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG } from "@/components/ui/ui.constants";
 import { tileFace, type TileFaceOf } from "@/lib/puzzles/kumimoji/tileFace";
 import { KUMIMOJI_TRADE } from "@/lib/puzzles/kumimoji/tiles.constants";
@@ -68,7 +67,7 @@ export function KumimojiTray({
    */
   done?: { label: ReactNode; can: boolean; run: () => void; note: string | null };
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const describe = tileDescription ?? tileSaid(say);
   return (
     <div
@@ -82,7 +81,7 @@ export function KumimojiTray({
       <div className="flex items-baseline justify-between text-xs text-muted">
         <span className="flex items-baseline gap-2">
           <span className="min-w-20">
-            <Paired en={say.say("pkumi.tray.hand")} kanji="手札" inReadersLanguage />
+            <Paired en={say("pkumi.tray.hand")} kanji="手札" inReadersLanguage />
           </span>
           {/* On the hand's own line, so the four presses under it keep a quarter each. */}
           <button
@@ -93,28 +92,28 @@ export function KumimojiTray({
             data-testid="kumimoji-sort"
             aria-keyshortcuts="/"
           >
-            {say.say("pkumi.tray.sort")}
+            {say("pkumi.tray.sort")}
           </button>
           <button
             type="button"
             className="min-w-12 rounded px-1 text-moss underline underline-offset-2 enabled:cursor-pointer disabled:opacity-50 disabled:no-underline"
             disabled={disabled || !presses.help.can}
             onClick={presses.help.run}
-            title={say.say(presses.help.offered ? "pkumi.tray.helpOffered" : "pkumi.tray.helpNot")}
+            title={say(presses.help.offered ? "pkumi.tray.helpOffered" : "pkumi.tray.helpNot")}
             data-testid="kumimoji-help"
             data-offered={presses.help.offered ? "true" : "false"}
           >
-            {say.say("pkumi.tray.help")}
+            {say("pkumi.tray.help")}
           </button>
         </span>
         <span className="tabular-nums" data-testid="kumimoji-bag" data-left={left}>
-          {say.say("pkumi.tray.inBag", { count: String(left) })}
+          {say("pkumi.tray.inBag", { count: String(left) })}
         </span>
       </div>
-      <div className="flex min-h-11 flex-wrap items-center gap-1.5" data-hand-row="true" data-testid="kumimoji-hand" aria-label={say.say("pkumi.tray.hand")}>
+      <div className="flex min-h-11 flex-wrap items-center gap-1.5" data-hand-row="true" data-testid="kumimoji-hand" aria-label={say("pkumi.tray.hand")}>
         {hand.length === 0 ? (
           <span className="text-sm text-muted" data-testid="kumimoji-hand-empty">
-            {say.say(left > 0 ? "pkumi.tray.handUsed" : "pkumi.tray.bagOut")}
+            {say(left > 0 ? "pkumi.tray.handUsed" : "pkumi.tray.bagOut")}
           </span>
         ) : (
           hand.map((letter, at) => (
@@ -131,7 +130,7 @@ export function KumimojiTray({
               data-at={at}
               data-chosen={chosenAt === at ? "true" : undefined}
               aria-pressed={chosenAt === at}
-              aria-label={say.say("pkumi.tray.inHand", { tile: describe(letter) })}
+              aria-label={say("pkumi.tray.inHand", { tile: describe(letter) })}
             >
               <TileFace face={faceOf(letter)} />
             </button>
@@ -141,23 +140,23 @@ export function KumimojiTray({
       {/* Four presses a quarter of the row each, so a phone keeps them on one line under the thumb. */}
       <div className="grid auto-rows-[minmax(3.5rem,auto)] grid-cols-4 gap-1.5 sm:flex sm:flex-wrap">
         <button type="button" className={`${BUTTON_BASE} ${BUTTON_STRONG} px-2`} disabled={disabled || !presses.draw.can} onClick={presses.draw.run} data-testid="kumimoji-draw">
-          {say.say("pkumi.tray.draw")} <span className="hidden font-mincho opacity-70 sm:inline">{say.pairsWithKanji ? "引く" : ""}</span>
+          {say("pkumi.tray.draw")} <span className="hidden font-mincho opacity-70 sm:inline">{say.pairsWithKanji ? "引く" : ""}</span>
         </button>
         <button
           type="button"
           className={`${BUTTON_BASE} ${presses.trade.urge === true ? BUTTON_STRONG : BUTTON_QUIET} px-2 sm:min-w-24`}
           disabled={disabled || !presses.trade.can}
           onClick={presses.trade.run}
-          title={say.say("pkumi.tray.tradeSays", { take: String(KUMIMOJI_TRADE.take) })}
+          title={say("pkumi.tray.tradeSays", { take: String(KUMIMOJI_TRADE.take) })}
           data-testid="kumimoji-trade"
         >
-          {say.say("pkumi.tray.trade")}
+          {say("pkumi.tray.trade")}
         </button>
         <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-2 sm:min-w-24`} disabled={disabled || !presses.back.can} onClick={presses.back.run} data-testid="kumimoji-back">
-          {say.say("pkumi.tray.toHand")}
+          {say("pkumi.tray.toHand")}
         </button>
         <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-2 sm:min-w-24`} disabled={disabled || !presses.allBack.can} onClick={presses.allBack.run} data-testid="kumimoji-all-back">
-          {say.say("pkumi.tray.allBack")}
+          {say("pkumi.tray.allBack")}
         </button>
       </div>
       {done === undefined ? null : (

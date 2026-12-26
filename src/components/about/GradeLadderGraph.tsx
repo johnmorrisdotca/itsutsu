@@ -1,5 +1,5 @@
-import type { Speaker } from "@/lib/i18n/i18n";
-import { weave } from "@/lib/i18n/weave";
+import type { Say } from "@/lib/i18n/messages.types";
+
 import { addressFor } from "@/lib/i18n/addresses";
 import { GameName } from "@/components/games/GameName";
 import { BOT_MEMBERS } from "@/lib/bots/bots.constants";
@@ -80,7 +80,7 @@ function stepOf(measurement: LadderMeasurement, higher: BotTier, lower: BotTier)
   return { variant: measurement.variant as RuleVariant, higher, lower, share: wins / decided, played: decided + draws };
 }
 
-export function GradeLadderGraph({ say }: { say: Speaker }) {
+export function GradeLadderGraph({ say }: { say: Say }) {
   const measured = measuredLadderAll(builtLadderFingerprint());
   /*
    * GROUPED BY GAME, because a bar has to say what it is about. Drawn as a
@@ -122,7 +122,7 @@ export function GradeLadderGraph({ say }: { say: Speaker }) {
         viewBox={`0 0 ${WIDTH} ${height}`}
         className="w-full"
         role="img"
-        aria-label={say.say("about.bots.graphLabel", { pairings: String(all.length), games: String(games.length) })}
+        aria-label={say("about.bots.graphLabel", { pairings: String(all.length), games: String(games.length) })}
       >
         {/* The quarters, and the half drawn darker: it is the line the whole figure is about. */}
         {[0, 0.25, 0.5, 0.75, 1].map((mark) => (
@@ -179,7 +179,7 @@ export function GradeLadderGraph({ say }: { say: Speaker }) {
                 return (
                   <g key={`${game.variant}-${step.higher}`}>
                     <text x={PAD.left - 8} y={y + 13} textAnchor="end" fontSize={10} fill="var(--ink-soft)">
-                      {say.say("about.bots.graphOver", { higher: BOT_MEMBERS[step.higher].name, lower: BOT_MEMBERS[step.lower].name })}
+                      {say("about.bots.graphOver", { higher: BOT_MEMBERS[step.higher].name, lower: BOT_MEMBERS[step.lower].name })}
                     </text>
                     <rect
                       x={PAD.left}
@@ -200,12 +200,8 @@ export function GradeLadderGraph({ say }: { say: Speaker }) {
         })}
       </svg>
       <figcaption className="text-xs text-muted">
-        {say.say("about.bots.graphCaption", { played: String(played) })}{" "}
-        {weave(say.say(inOrder ? "about.bots.graphInOrder" : "about.bots.graphClosest", {
-          higher: BOT_MEMBERS[lowest.higher].name,
-          lower: BOT_MEMBERS[lowest.lower].name,
-          share: String(Math.round(lowest.share * 100)),
-        }), { game: <GameName variant={lowest.variant} /> })}
+        {say("about.bots.graphCaption", { played: String(played) })}{" "}
+        {say.rich(inOrder ? "about.bots.graphInOrder" : "about.bots.graphClosest", { higher: BOT_MEMBERS[lowest.higher].name, lower: BOT_MEMBERS[lowest.lower].name, share: String(Math.round(lowest.share * 100)), game: () => <GameName variant={lowest.variant} /> })}
       </figcaption>
     </figure>
   );

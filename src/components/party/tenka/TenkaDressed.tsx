@@ -7,7 +7,7 @@ import type { TenkaCardKind, TenkaMapKey, TenkaOwner } from "@/lib/party/tenka/t
 
 import { usePartyMarbles } from "../partyMarbles";
 import { ownerMarble } from "./TenkaChips";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { tenkaNeutralMarble } from "@/components/party/partyWords";
 import { tenkaLocale } from "./tenkaWords";
 
@@ -59,7 +59,7 @@ function Drawn({ draw, className, style }: { draw: () => TenkaDrawn; className?:
  * already made, or drawn again for any other reason, shows the die at rest.
  */
 export function DressedDie({ face, owner, side, small, tumble, index, count, label }: { face: number; owner: TenkaOwner; side: "attack" | "defend"; small: boolean; tumble: boolean; index: number; count: number; label: string }) {
-  const { locale } = useSpeaker();
+  const { locale } = usePageTranslations();
   const marble = ownerMarble(owner, usePartyMarbles(), tenkaNeutralMarble(locale));
   const style = {
     "--tk-attack": marble.fill,
@@ -74,7 +74,7 @@ export function DressedDie({ face, owner, side, small, tumble, index, count, lab
 
 /** One card of the hand: the territory's own outline, its name, and the symbol of its army. */
 export function DressedCard({ card, territory, kind, map, name, label }: { card: number; territory: number | null; kind: TenkaCardKind; map: TenkaMapKey; name: string; label: string }) {
-  const { locale } = useSpeaker();
+  const { locale } = usePageTranslations();
   const style = { "--tk-card-width": "64px" } as CSSProperties;
   const draw = useMemo(() => () => dressing().card!({ card, territory, kind, map, name, label, locale: tenkaLocale(locale) }), [card, territory, kind, map, name, label, locale]);
   return <Drawn draw={draw} className="block w-16 shrink-0" style={style} />;
@@ -82,7 +82,7 @@ export function DressedCard({ card, territory, kind, map, name, label }: { card:
 
 /** The back of a card, for the deck, with `label` for a screen reader. */
 export function DressedBack({ label }: { label: string }) {
-  const { locale } = useSpeaker();
+  const { locale } = usePageTranslations();
   const draw = useMemo(() => () => dressing().back!({ label, locale: tenkaLocale(locale) }), [label, locale]);
   return <Drawn draw={draw} className="block w-16 shrink-0" />;
 }

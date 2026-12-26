@@ -1,7 +1,6 @@
 "use client";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT, PICK_WORD_CHIP } from "@/components/live/picker.constants";
 import { clockDisplay, puzzleName } from "@/lib/puzzles/puzzleCopy";
 import { PUZZLE_CLOCK_LIST, offersClock } from "@/lib/puzzles/puzzles.constants";
@@ -20,13 +19,13 @@ import type { PuzzleClock, PuzzleKind } from "@/lib/puzzles/puzzles.types";
  * Not carried into a race, which is a contest of its own.
  */
 export function PuzzleClockChips({ kind, chosen, onChoose }: { kind: PuzzleKind; chosen: PuzzleClock; onChoose: (clock: PuzzleClock) => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const display = clockDisplay(say.locale);
   const offered = offersClock(kind);
   const shown = offered ? chosen : "none";
   return (
     <>
-      <div className="grid grid-cols-2 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say.say("pset.clock")} data-testid="puzzle-clock-choice">
+      <div className="grid grid-cols-2 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say("pset.clock")} data-testid="puzzle-clock-choice">
         {PUZZLE_CLOCK_LIST.map((each) => {
           const copy = display[each];
           return (
@@ -49,7 +48,7 @@ export function PuzzleClockChips({ kind, chosen, onChoose }: { kind: PuzzleKind;
       <p className="min-h-8 text-xs text-muted" data-testid="puzzle-clock-blurb">
         {offered
           ? display[shown].blurb
-          : say.say("pset.clockOwnMeasure", { name: puzzleName(kind, say.locale) })}
+          : say("pset.clockOwnMeasure", { name: puzzleName(kind, say.locale) })}
       </p>
     </>
   );

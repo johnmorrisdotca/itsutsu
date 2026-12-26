@@ -1,11 +1,11 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
 import { STONES } from "@/lib/gomoku/gomoku.constants";
 
 import { rematchTitle, swapNote } from "./setUpHeadingWords";
-import { speaker } from "@/lib/i18n/i18n";
 
-const say = speaker("en");
+const say = translatorFor("en");
 
 /**
  * A REMATCH'S HEADING, FROM WHERE THE CHOICES STAND.

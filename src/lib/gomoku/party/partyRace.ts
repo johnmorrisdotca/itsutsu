@@ -1,5 +1,6 @@
 // Relative: the engine boundary (`boundary.coverage.test.ts`) allows no alias under src/lib/gomoku.
-import { speaker, type Speaker } from "../../i18n/i18n";
+import { translatorFor } from "../../i18n/translations";
+import type { Say } from "../../i18n/messages.types";
 
 import type { Point } from "../gomoku.types";
 import { playerNumberName } from "../seatWords";
@@ -31,7 +32,7 @@ export function cleanPartyName(name: string): string {
 }
 
 /** A player's name as the table reads it: the one they gave, or "Player 3". */
-export function partyPlayerName(players: readonly { name: string }[], player: number, say: Speaker = speaker("en")): string {
+export function partyPlayerName(players: readonly { name: string }[], player: number, say: Say = translatorFor("en")): string {
   const given = players[player]?.name.trim() ?? "";
   return given === "" ? playerNumberName(say, player + 1) : given;
 }

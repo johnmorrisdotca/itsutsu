@@ -1,6 +1,6 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { useCallback, useState } from "react";
 
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG } from "@/components/ui/ui.constants";
@@ -44,7 +44,7 @@ export function useStoneLines(): { on: boolean; toggle: () => boolean } {
  * (`HiddenStonesSolve`), and the Hint button's count says so.
  */
 export function StoneLinesToggle({ on, onToggle, disabled }: { on: boolean; onToggle: () => void; disabled: boolean }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   return (
     <button
       type="button"
@@ -52,11 +52,11 @@ export function StoneLinesToggle({ on, onToggle, disabled }: { on: boolean; onTo
       onClick={onToggle}
       disabled={disabled}
       aria-pressed={on}
-      title={say.say("pgrid.lines.says")}
+      title={say("pgrid.lines.says")}
       data-testid="puzzle-lines"
       data-on={on ? "true" : "false"}
     >
-      {say.say("pgrid.lines.press")}
+      {say("pgrid.lines.press")}
     </button>
   );
 }

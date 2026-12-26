@@ -68,11 +68,11 @@ describe("and the rating choice is worded in one file", () => {
      * and the open-seat filters are other forms about other things, and word
      * nothing like it.
      */
-    const wording = filesUnder("src")
+    const wording = [...filesUnder("src"), ...readdirSync("messages/en").map((file) => `messages/en/${file}`)]
       .filter((path) => readFileSync(path, "utf8").includes("Game will affect ratings"))
       .map((path) => path.split("/").pop());
     // The words are one phrase in the catalogue, and the one file that says that phrase is the form.
-    expect(wording).toEqual(["phrases.live.constants.ts"]);
+    expect(wording).toEqual(["live.json"]);
     const saying = filesUnder("src")
       .filter((path) => !path.includes("/i18n/") && readFileSync(path, "utf8").includes('"live.ratedAffects"'))
       .map((path) => path.split("/").pop());

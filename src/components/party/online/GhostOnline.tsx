@@ -14,7 +14,7 @@ import { GhostRoundOver, GhostTurnLine } from "../GhostTurnLine";
 import { useGhostWords } from "../useGhostWords";
 import type { OnlineBoardProps } from "./online.types";
 import { ghostWords, onlineWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * SUPERGHOST AT A TABLE ON SEVERAL DEVICES: the turn line, the fragment and
@@ -25,7 +25,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * and checks the rest (`onlineWordGames.ts`, the owner 2026-09-29).
  */
 export function GhostOnline({ game, canMove, onMove }: OnlineBoardProps<GhostGame, GhostTableMove>) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GHOST_COPY = ghostWords(say.locale);
   const ONLINE_COPY = onlineWords(say.locale);
   const [pending, setPending] = useState<string | null>(null);

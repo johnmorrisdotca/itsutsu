@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
 
 import { myGamesCopy } from "./mine.copy";
@@ -30,7 +29,7 @@ export function GroupHeading({
   /** The panel's own id; the count is `${testId}-count`. */
   testId: string;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
     <h3 className="flex items-center gap-2 text-[0.7rem] font-semibold tracking-[0.14em] text-muted uppercase">
       <Paired en={label} kanji={kanji} kanjiClassName="text-[0.8rem] font-normal tracking-normal" />

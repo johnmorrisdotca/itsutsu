@@ -1,4 +1,4 @@
-import type { Speaker } from "../i18n/i18n";
+import type { Say } from "../i18n/messages.types";
 import type { Locale } from "../i18n/i18n.types";
 import { jaText } from "../i18n/jaText";
 
@@ -35,7 +35,7 @@ export function variantCopy(variant: RuleVariant, locale: Locale): VariantCopy {
  * a label that cannot hold the name's component (`GameName`). A name this build
  * does not know comes back as it was stored.
  */
-export function variantName(variant: string, say: Speaker): string {
+export function variantName(variant: string, say: Say): string {
   const copy = RULE_VARIANT_DISPLAY[variant as RuleVariant];
   return copy === undefined ? variant : say.pairName(variantCopy(variant as RuleVariant, say.locale).label, copy.kanji).text;
 }

@@ -1,6 +1,6 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import type { ReactNode } from "react";
 
-import type { Speaker } from "@/lib/i18n/i18n";
 import type { Locale } from "@/lib/i18n/i18n.types";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 
@@ -43,19 +43,19 @@ export type AboutSection = {
  *
  * Every word of it is a phrase (`about.*`), so each section is built for the reader's language.
  */
-function baseSections(say: Speaker): AboutSection[] {
+function baseSections(say: Say): AboutSection[] {
   const figures = storyFigures(say);
   return [
     {
       id: "where",
-      title: say.say("about.where.title"),
+      title: say("about.where.title"),
       chapter: ABOUT_CHAPTERS.story,
       kanji: "由来",
       paragraphs: [rich(say, "about.where.a"), rich(say, "about.where.b"), rich(say, "about.where.c")],
     },
     {
       id: "stones",
-      title: say.say("about.stones.title"),
+      title: say("about.stones.title"),
       chapter: ABOUT_CHAPTERS.roots,
       kanji: "五つの石",
       paragraphs: [rich(say, "about.stones.a"), rich(say, "about.stones.b"), rich(say, "about.stones.c"), rich(say, "about.stones.d")],
@@ -63,14 +63,14 @@ function baseSections(say: Speaker): AboutSection[] {
     },
     {
       id: "japan",
-      title: say.say("about.japan.title"),
+      title: say("about.japan.title"),
       chapter: ABOUT_CHAPTERS.japan,
       kanji: "和",
       paragraphs: [rich(say, "about.japan.a", { reading: SITE_NAME.toLowerCase() }, { name: <span className="font-mincho">五つ</span> }), rich(say, "about.japan.b"), rich(say, "about.japan.c")],
     },
     {
       id: "othello",
-      title: say.say("about.othello.title"),
+      title: say("about.othello.title"),
       chapter: ABOUT_CHAPTERS.roots,
       kanji: "オセロ",
       paragraphs: [rich(say, "about.othello.a"), rich(say, "about.othello.b"), rich(say, "about.othello.c")],
@@ -78,7 +78,7 @@ function baseSections(say: Speaker): AboutSection[] {
     },
     {
       id: "ladders",
-      title: say.say("about.ladders.title"),
+      title: say("about.ladders.title"),
       chapter: ABOUT_CHAPTERS.numbers,
       kanji: "番付",
       paragraphs: [rich(say, "about.ladders.a"), rich(say, "about.ladders.b"), rich(say, "about.ladders.c")],
@@ -96,7 +96,7 @@ function baseSections(say: Speaker): AboutSection[] {
  */
 const kept = new Map<Locale, AboutSection[]>();
 
-export function aboutSections(say: Speaker): AboutSection[] {
+export function aboutSections(say: Say): AboutSection[] {
   const known = kept.get(say.locale);
   if (known !== undefined) return known;
   const out: AboutSection[] = [];

@@ -1,5 +1,4 @@
 "use client";
-
 import { Paired } from "@/components/i18n/Paired";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
@@ -7,7 +6,7 @@ import { useState } from "react";
 import { BUTTON_BASE, BUTTON_QUIET } from "@/components/ui/ui.constants";
 import type { Asking } from "@/components/ui/ui.types";
 import { ConfirmButton } from "@/components/ui/ConfirmButton";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { myGamesCopy } from "./mine.copy";
 import { refusalText } from "@/lib/api/refusalText";
 
@@ -68,7 +67,7 @@ export function ResignButton({
   /** The trigger's look: small in a list of games, the ordinary quiet button in the row under a board (`GameEnding`). */
   className?: string;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const router = useRouter();
   const [busy, setBusy] = useState(false);
   const [refused, setRefused] = useState<string | null>(null);
@@ -123,10 +122,10 @@ export function ResignButton({
         }
         question={
           nothingPlayed
-            ? say.say("ending.cancelAsk")
-            : say.say("ending.resignFiled")
+            ? say("ending.cancelAsk")
+            : say("ending.resignFiled")
         }
-        confirm={say.say(nothingPlayed ? "ending.cancel" : "ending.resign")}
+        confirm={say(nothingPlayed ? "ending.cancel" : "ending.resign")}
         onConfirm={() => void resign()}
         onAsking={onAsking}
         disabled={busy}

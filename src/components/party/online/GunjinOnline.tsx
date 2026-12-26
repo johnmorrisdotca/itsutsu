@@ -15,7 +15,7 @@ import { GunjinDrawAnswer, GunjinDrawOffer, GunjinDrawWaiting, GunjinResult } fr
 import { GunjinMoving, MovesPanel } from "../gunjin/GunjinMoving";
 import type { OnlineBoardProps } from "./online.types";
 import { gunjinBoardWords, gunjinWords, onlineWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * GUNJIN AT A TABLE ON TWO DEVICES: the same screens the table on one device
@@ -26,7 +26,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * rank it was not sent. The other seat's moves arrive at the poll.
  */
 export function GunjinOnline({ game, appearance, canMove, onMove, mySeat }: OnlineBoardProps<GunjinGame, GunjinMove>) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GUNJIN_COPY = gunjinWords(say.locale);
   const ONLINE_COPY = onlineWords(say.locale);
   const seat = (mySeat === 1 ? 1 : 0) as 0 | 1;

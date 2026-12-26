@@ -1,8 +1,7 @@
 "use client";
 
 import type { KeyboardEvent, MouseEvent } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
 
 import { xpAmount, XP_LEVEL_UP_KANJI, XP_TOAST_STYLE as style } from "./xp.constants";
@@ -42,7 +41,7 @@ export function XpToast({
   onHold: (id: string, why: XpToastHold) => void;
   onRelease: (id: string, why: XpToastHold) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const level = item.level;
   const reached = level?.reached === true;
   /*
@@ -51,7 +50,7 @@ export function XpToast({
    * 昇級 stays beside it — and for a reader whose own script that is, the
    * pairing collapses to the one word, as `SectionTitle` does.
    */
-  const levelUp = say.pair("xp.levelUp", XP_LEVEL_UP_KANJI);
+  const levelUp = say.pair(say("xp.levelUp"), XP_LEVEL_UP_KANJI);
 
   function onKeyDown(event: KeyboardEvent<HTMLDivElement>) {
     if (event.key !== "Escape") return;
@@ -81,7 +80,7 @@ export function XpToast({
         <span className={style.amount} data-testid="xp-toast-points">
           {xpAmount(item.points)}
         </span>
-        <span className={style.unit}>{say.say("xp.unit")}</span>
+        <span className={style.unit}>{say("xp.unit")}</span>
       </span>
       <span className={style.body}>
         <span className={style.label} data-testid="xp-toast-label">
@@ -103,13 +102,13 @@ export function XpToast({
           </span>
         ) : (
           <span className={style.levelNext} data-testid="xp-toast-level">
-            {say.say("xp.nextLevel", { name: level.name })}
+            {say("xp.nextLevel", { name: level.name })}
           </span>
         )}
       </span>
       <button
         type="button"
-        aria-label={say.say("xp.dismiss")}
+        aria-label={say("xp.dismiss")}
         className={style.dismiss}
         data-testid="xp-toast-dismiss"
         onClick={onButton}

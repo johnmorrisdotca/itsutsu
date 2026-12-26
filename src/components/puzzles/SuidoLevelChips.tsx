@@ -2,8 +2,7 @@
 
 import type { Twist } from "@johnmorrisdotca/suido";
 import { suidoBigMarks, suidoBigRole, suidoMarks, suidoRole } from "@johnmorrisdotca/suido/levels-info";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import type { SuidoSet } from "@/lib/puzzles/suido/seed";
 import { suidoSizeKey } from "@/lib/puzzles/suido/sizes";
 
@@ -23,7 +22,7 @@ import { readerName } from "./readerName";
  * 15th and 16th of a block still say theirs, from the marks (`suidoRole`).
  */
 export function SuidoLevelChips({ size, level, twists, set = "classic" }: { size: number; level: number; twists: readonly Twist[]; set?: SuidoSet }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const words = suidoWords(say.locale);
   const key = suidoSizeKey(size);
   const role = set === "big" ? suidoBigRole(level) : key === null ? null : suidoRole(key, level);

@@ -36,7 +36,7 @@ import { freshCardSeed } from "./cardTableStores";
 import { useCardComputer } from "./useCardComputer";
 import { useKeepTurning } from "./useKeepTurning";
 import { cardTableWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /** A choice made on one turn, forgotten when the game moves on: the moves made when it was made, and what it was. */
 type Held<T> = { at: number; value: T };
@@ -59,7 +59,7 @@ type Held<T> = { at: number; value: T };
  * drawn face down, with nothing about its cards in the page.
  */
 export function CardPlay({ adapter, game, keep, appearance, gameHref, gameName, ready }: { adapter: CardAdapter<unknown, unknown>; game: unknown; keep: (game: unknown) => void; appearance: Appearance; gameHref: string; gameName: string; ready: { "data-ready": string } }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_ENDING_COPY = gameEndingCopy(say);
   const CARD_TABLE_COPY = cardTableWords(say.locale);
   const rules = adapter.rules;

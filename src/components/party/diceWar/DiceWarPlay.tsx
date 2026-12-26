@@ -31,7 +31,7 @@ import { TableWallpaper } from "../TableWallpaper";
 import { DiceWarBoard } from "./DiceWarBoard";
 import { useDiceWarComputer } from "./useDiceWarComputer";
 import { diceWarScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * A GAME OF DICE WAR UNDER WAY: the round and what the last throw did, the
@@ -42,7 +42,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * thrown for them after a pause (`useDiceWarComputer`).
  */
 export function DiceWarPlay({ game, keep, gameHref }: { game: DiceWarGame; keep: (game: DiceWarGame | null) => void; gameHref: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_ENDING_COPY = gameEndingCopy(say);
   const DICE_WAR_COPY = diceWarScreenWords(say.locale);
   const hydrated = useHydrated();

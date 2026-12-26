@@ -26,7 +26,7 @@ import { GunjinDrawAnswer, GunjinDrawOffer } from "./GunjinDraw";
 import { GunjinMoving, MovesPanel } from "./GunjinMoving";
 import { GunjinSide } from "./GunjinSide";
 import { gunjinBoardWords, gunjinWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /** The device is handed on once for each of these: the setup's step, the turn and the side to act. A pass confirmed does not change it, so the cover stays down for it. */
 const turnKey = (game: GunjinGame) => `${game.match.setupStep}:${game.match.turn}:${game.match.currentPlayer}`;
@@ -47,7 +47,7 @@ const turnKey = (game: GunjinGame) => `${game.match.setupStep}:${game.match.turn
  * whatever it was showing, and a game opened in a new tab does the same.
  */
 export function GunjinPlay({ game, keep, appearance, gameHref, ready }: { game: GunjinGame; keep: (game: GunjinGame | null) => void; appearance: Appearance; gameHref: string; ready: { "data-ready": string } }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_ENDING_COPY = gameEndingCopy(say);
   const GUNJIN_COPY = gunjinWords(say.locale);
   const [handedFor, setHandedFor] = useState<string | null>(null);

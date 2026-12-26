@@ -29,7 +29,7 @@ import type { PartyTableGameProps } from "./party.types";
 import { useGhostWords } from "./useGhostWords";
 import { PlayingNow } from "@/components/layout/PlayingNow";
 import { ghostWords, partyScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * SUPERGHOST PASSED ROUND THE TABLE, at /games/superghost/pass-and-play.
@@ -47,7 +47,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * move does, and draws the answer.
  */
 export function GhostGame({ gameHref, online }: PartyTableGameProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GHOST_COPY = ghostWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);
   const hydrated = useHydrated();

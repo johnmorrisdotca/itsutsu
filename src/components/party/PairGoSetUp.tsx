@@ -24,7 +24,7 @@ import { SeatChoiceSelect, WhereChoice, firstChoices, seatsFillable, useStartTab
 import type { SeatChoice } from "./online/online.types";
 import type { PairGoSetUpProps } from "./party.types";
 import { onlineWords, pairGoWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
 
 const NO_NAMES: PairTeams = { black: ["", ""], white: ["", ""] };
@@ -43,7 +43,7 @@ const PAIR_PLAYERS = 4;
  * White — is the one thing about Pair Go a table has to agree before it starts.
  */
 export function PairGoSetUp({ appearance, onStart, ready, online }: PairGoSetUpProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   const PAIR_GO_COPY = pairGoWords(say.locale);
   const [size, setSize] = useState(PAIR_GO_DEFAULT_SIZE);

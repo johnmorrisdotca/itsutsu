@@ -1,4 +1,5 @@
-import { speaker, type Speaker } from "../i18n/i18n";
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import { DEFAULT_LOCALE } from "../i18n/i18n.constants";
 import { joinedWith } from "./puzzleText";
 
@@ -137,10 +138,10 @@ export function knownCounts(guesses: readonly string[], marks: readonly (readonl
  * (`typedCounts`), each from two, as the key shows them. "R, in the word
  * twice", "R, 2 in the row", or both; nothing extra when neither is shown.
  */
-export function keyLabel(letter: string, known: number, typed: number, say: Speaker = speaker(DEFAULT_LOCALE)): string | undefined {
+export function keyLabel(letter: string, known: number, typed: number, say: Say = translatorFor(DEFAULT_LOCALE)): string | undefined {
   const said: string[] = [];
-  if (known >= 2) said.push(known === 2 ? say.say("puzzle.key.inWordTwice") : say.say("puzzle.key.inWordTimes", { count: String(known) }));
-  if (typed >= 2) said.push(say.say("puzzle.key.inRow", { count: String(typed) }));
+  if (known >= 2) said.push(known === 2 ? say("puzzle.key.inWordTwice") : say("puzzle.key.inWordTimes", { count: String(known) }));
+  if (typed >= 2) said.push(say("puzzle.key.inRow", { count: String(typed) }));
   if (said.length === 0) return undefined;
   return joinedWith(say, [letter.toUpperCase(), ...said]);
 }

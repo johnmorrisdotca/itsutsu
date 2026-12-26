@@ -1,10 +1,10 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import Link from "@/components/ui/Link";
-import { Fragment, type ReactNode } from "react";
 
 import { GameCount } from "@/components/games/GameCount";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { PlayerName } from "@/components/players/PlayerName";
 import { RAISED_LINK } from "@/components/ui/ui.constants";
 import { LevelName } from "@/components/xp/LevelName";
@@ -13,7 +13,7 @@ import type { TopPlayerShown } from "@/lib/catalogue/catalogue.types";
 import type { RuleVariant } from "@/lib/gomoku/gomoku.types";
 import { matchPath, setUpPath, standingsPath } from "@/lib/gomoku/slugs";
 import { RULE_VARIANT_DISPLAY } from "@/lib/gomoku/variants.constants";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { countText } from "@/lib/rating/figures";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 
@@ -54,7 +54,7 @@ import type { FamilyStatsLineProps, GameStatsStripProps } from "./games.types";
  * under it is itself one stretched link to the game.
  */
 export function GameStatsStrip({ stats, signedIn, compact = false, standings = true }: GameStatsStripProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const hydrated = useHydrated();
   const variant = stats.variant;
   const strip = {
@@ -68,7 +68,7 @@ export function GameStatsStrip({ stats, signedIn, compact = false, standings = t
     return (
       <div {...strip}>
         <span className={`${STAT_CHIP} text-muted`} data-testid="game-stats-nobody">
-          {say.say("catalogue.nobodyYet")}
+          {say("catalogue.nobodyYet")}
         </span>
         {/*
           TO THE SET-UP SCREEN, NOT TO THE PRACTICE BOARD. "Be the first to
@@ -83,7 +83,7 @@ export function GameStatsStrip({ stats, signedIn, compact = false, standings = t
           className={`${STAT_LINK} px-1 font-semibold`}
           data-testid="game-stats-be-first"
         >
-          {say.say(signedIn ? "catalogue.beFirst" : "catalogue.beFirstStranger")}
+          {say(signedIn ? "catalogue.beFirst" : "catalogue.beFirstStranger")}
         </Link>
       </div>
     );
@@ -92,18 +92,19 @@ export function GameStatsStrip({ stats, signedIn, compact = false, standings = t
   return (
     <div {...strip}>
       <span className={STAT_CHIP} data-testid="game-stats-played">
-        {phraseWith(say.say(say.form("catalogue.played", stats.played)), {
-          count: (
+        {say.rich("catalogue.played", {
+          quantity: stats.played,
+          count: () => (
             <GameCount
               count={countText(stats.played, say.locale)}
               variant={variant}
               outcome="decided"
-              title={say.say("rules.everyGamePlayed", { game: RULE_VARIANT_DISPLAY[variant as RuleVariant].label })}
+              title={say("rules.everyGamePlayed", { game: RULE_VARIANT_DISPLAY[variant as RuleVariant].label })}
               raised
               className="font-mono font-semibold tabular-nums"
               testId="game-stats-played-count"
             />
-          ),
+          )
         })}
       </span>
       <TopPlayer top={stats.top} variant={variant} />
@@ -130,12 +131,12 @@ export function GameStatsStrip({ stats, signedIn, compact = false, standings = t
       */}
       {signedIn ? (
         <Link href={setUpPath(variant)} className={`${STAT_LINK} px-1 font-semibold`} data-testid="game-stats-play">
-          {say.say("catalogue.play")}
+          {say("catalogue.play")}
         </Link>
       ) : null}
       {standings ? (
         <Link href={standingsPath(variant)} className={`${STAT_LINK} px-1`} data-testid="game-stats-standings">
-          {say.say("catalogue.standings")}
+          {say("catalogue.standings")}
         </Link>
       ) : null}
     </div>
@@ -151,14 +152,14 @@ export function GameStatsStrip({ stats, signedIn, compact = false, standings = t
  * this site keeps having to fix. The hover says which, in a sentence.
  */
 function TopPlayer({ top, variant }: { top: TopPlayerShown | null; variant: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
     <span
       className={STAT_CHIP}
       title={
         top === null
           ? undefined
-          : say.say(top.pool === "people" ? "catalogue.topMeansPeople" : "catalogue.topMeansComputer")
+          : say(top.pool === "people" ? "catalogue.topMeansPeople" : "catalogue.topMeansComputer")
       }
       data-testid="game-stats-top"
       data-pool={top?.pool}
@@ -166,17 +167,17 @@ function TopPlayer({ top, variant }: { top: TopPlayerShown | null; variant: stri
       <span aria-hidden className={CROWN_MARK}>
         首
       </span>
-      <span className={STAT_LABEL}>{say.say("catalogue.topPlayer")}</span>
+      <span className={STAT_LABEL}>{say("catalogue.topPlayer")}</span>
       {top === null ? (
         <span className="text-muted" data-testid="game-stats-no-standing">
-          {say.say("catalogue.noStanding")}
+          {say("catalogue.noStanding")}
         </span>
       ) : (
         <>
           <Holder holder={top} />
           <TopRecord top={top} variant={variant} />
           <span className={STAT_POOL_TAG} data-testid="game-stats-pool">
-            {say.say(top.pool === "people" ? "catalogue.poolPeople" : "catalogue.poolComputer")}
+            {say(top.pool === "people" ? "catalogue.poolPeople" : "catalogue.poolComputer")}
           </span>
         </>
       )}
@@ -193,11 +194,11 @@ function TopPlayer({ top, variant }: { top: TopPlayerShown | null; variant: stri
  * to meet them.
  */
 function Holder({ holder }: { holder: TopPlayerShown }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   if (holder.name === null) {
     return (
       <Link href="/join" className={STAT_LINK} data-testid="game-stats-join-to-see">
-        {say.say("catalogue.joinToSeeWho")}
+        {say("catalogue.joinToSeeWho")}
       </Link>
     );
   }
@@ -230,12 +231,12 @@ function Holder({ holder }: { holder: TopPlayerShown }) {
  * name, which is not this page's to publish, so the numbers are plain.
  */
 function TopRecord({ top, variant }: { top: TopPlayerShown; variant: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const linkable = top.memberId !== null || top.name !== null;
   const titles = {
-    won: say.say("catalogue.wonTitle"),
-    lost: say.say("catalogue.lostTitle"),
-    drawn: say.say("catalogue.drawnTitle"),
+    won: say("catalogue.wonTitle"),
+    lost: say("catalogue.lostTitle"),
+    drawn: say("catalogue.drawnTitle"),
   };
   const figure = (count: number, outcome: "won" | "lost" | "drawn", tone: string) => {
     const title = titles[outcome];
@@ -290,34 +291,34 @@ function TopRecord({ top, variant }: { top: TopPlayerShown; variant: string }) {
  * with the rows beneath it.
  */
 export function FamilyStatsLine({ stats }: FamilyStatsLineProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const { crowns } = stats;
   return (
     <span className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 text-xs font-normal text-muted" data-testid="family-stats">
       <span data-testid="family-stats-played">
-        {say.count("catalogue.familyPlayed", stats.played)}
+        {say("catalogue.familyPlayed", { ...countValues(say.locale, stats.played) })}
       </span>
       <span aria-hidden>·</span>
       <span data-testid="family-stats-tried">
-        {say.say("catalogue.familyTried", { played: String(stats.gamesPlayed), total: String(stats.games) })}
+        {say("catalogue.familyTried", { played: String(stats.gamesPlayed), total: String(stats.games) })}
       </span>
       {crowns === null ? null : (
         <>
           <span aria-hidden>·</span>
           {crowns.kind === "held" ? (
-            <span className="inline-flex flex-wrap items-baseline gap-x-1" title={say.say("catalogue.crownMeans")} data-testid="family-stats-crowns">
+            <span className="inline-flex flex-wrap items-baseline gap-x-1" title={say("catalogue.crownMeans")} data-testid="family-stats-crowns">
               <span aria-hidden className={CROWN_MARK}>
                 首
               </span>
-              <span className={STAT_LABEL}>{say.say("catalogue.crownsHeld")}</span>
+              <span className={STAT_LABEL}>{say("catalogue.crownsHeld")}</span>
               <Holder holder={crowns.holder} />
               <span className="font-mono tabular-nums">
-                {say.say("catalogue.crownCount", { count: String(crowns.games.length), total: String(stats.games) })}
+                {say("catalogue.crownCount", { count: String(crowns.games.length), total: String(stats.games) })}
               </span>
             </span>
           ) : (
-            <span title={say.say("catalogue.crownMeans")} data-testid="family-stats-crowns">
-              {say.say("catalogue.crownsShared", { count: String(crowns.holders) })}
+            <span title={say("catalogue.crownMeans")} data-testid="family-stats-crowns">
+              {say("catalogue.crownsShared", { count: String(crowns.holders) })}
             </span>
           )}
         </>
@@ -327,32 +328,17 @@ export function FamilyStatsLine({ stats }: FamilyStatsLineProps) {
 }
 
 /** "Last played 3 days ago", in the reader's language. */
-function lastPlayedText(say: Speaker, since: SinceLastPlayed): string {
+function lastPlayedText(say: Say, since: SinceLastPlayed): string {
   switch (since.unit) {
     case "today":
-      return say.say("catalogue.lastToday");
+      return say("catalogue.lastToday");
     case "yesterday":
-      return say.say("catalogue.lastYesterday");
+      return say("catalogue.lastYesterday");
     case "days":
-      return say.say("catalogue.lastDays", { count: countText(since.count, say.locale) });
+      return say("catalogue.lastDays", { count: countText(since.count, say.locale) });
     case "months":
-      return say.say("catalogue.lastMonths", { count: countText(since.count, say.locale) });
+      return say("catalogue.lastMonths", { count: countText(since.count, say.locale) });
     case "years":
-      return say.say("catalogue.lastYears", { count: countText(since.count, say.locale) });
+      return say("catalogue.lastYears", { count: countText(since.count, say.locale) });
   }
-}
-
-/**
- * A phrase with a node where a placeholder was — a link where "{count}" is.
- *
- * `say` fills placeholders with text, and a count here has to be a LINK, in
- * whatever position the reader's language puts the number: "12 games played"
- * in English, "対局数 12" in Japanese. Asked with no values, `say` hands back
- * the phrase with its placeholders standing, and this splits it around them.
- */
-function phraseWith(template: string, nodes: Record<string, ReactNode>): ReactNode {
-  return template.split(/(\{\w+\})/).map((part, index) => {
-    const name = /^\{(\w+)\}$/.exec(part)?.[1];
-    return <Fragment key={index}>{name !== undefined && name in nodes ? nodes[name] : part}</Fragment>;
-  });
 }

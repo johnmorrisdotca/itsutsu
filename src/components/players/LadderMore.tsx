@@ -3,8 +3,8 @@
 import Link from "@/components/ui/Link";
 
 import { BUTTON_BASE, BUTTON_QUIET } from "@/components/ui/ui.constants";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import { weave } from "@/lib/i18n/weave";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
+
 import type { LadderEntry } from "@/lib/rating/ladder";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 import { useLiveScroll } from "@/lib/ui/useLiveScroll";
@@ -115,7 +115,7 @@ export function LadderMore({
   sort: RecordSort;
 }) {
   const hydrated = useHydrated();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const { more, next, loading, failed, sentinel } = useLiveScroll<LadderEntry>({
     endpoint,
     from,
@@ -142,7 +142,7 @@ export function LadderMore({
     <div className="flex flex-col gap-3" data-testid="ladder-live" {...readyMark(hydrated)}>
       <RecordTable
         say={say}
-        subject={say.say("players.colPlayer")}
+        subject={say("players.colPlayer")}
         rows={rows.map(ladderRow)}
         columns={{ tier: true }}
         sort={sort}
@@ -164,12 +164,12 @@ export function LadderMore({
           Not The Way To It.
         */
         empty={
-          weave(say.say("players.ladderEmpty"), {
-            link: (
+          say.rich("players.ladderEmpty", {
+            link: () => (
               <Link href="/players" className="underline underline-offset-4">
-                {say.say("players.ladderFind")}
+                {say("players.ladderFind")}
               </Link>
-            ),
+            )
           })
         }
       />
@@ -181,23 +181,23 @@ export function LadderMore({
           <div ref={sentinel} className="h-8" aria-hidden data-testid="ladder-sentinel" />
           <p className="text-sm text-muted" aria-live="polite" data-testid="ladder-progress">
             {next === null
-              ? say.say("players.ladderAll", { total: say.number(total) })
-              : say.say(loading ? "players.ladderLoading" : "players.ladderScroll", { shown: say.number(rows.length), total: say.number(total) })}
+              ? say("players.ladderAll", { total: say.number(total) })
+              : say(loading ? "players.ladderLoading" : "players.ladderScroll", { shown: say.number(rows.length), total: say.number(total) })}
           </p>
         </>
       ) : (
         <div className="flex flex-wrap items-center gap-3">
           <p className="text-sm text-muted" data-testid="ladder-count">
-            {say.say("players.ladderCount", { shown: say.number(rows.length), total: say.number(total) })}
+            {say("players.ladderCount", { shown: say.number(rows.length), total: say.number(total) })}
           </p>
           {failed ? (
             <span className="text-sm text-muted" data-testid="ladder-scroll-failed">
-              {say.say("players.ladderFailed")}
+              {say("players.ladderFailed")}
             </span>
           ) : null}
           {from === null ? null : (
             <Link href={link(from)} className={`${BUTTON_BASE} ${BUTTON_QUIET}`} data-testid="ladder-next">
-              {say.say("players.showNext", { count: say.number(Math.min(first.length, total - rows.length)) })}
+              {say("players.showNext", { count: say.number(Math.min(first.length, total - rows.length)) })}
             </Link>
           )}
           {/*
@@ -208,7 +208,7 @@ export function LadderMore({
           */}
           {new URLSearchParams(sort.query).get("cursor") === null ? null : (
             <Link href={link(null)} className="text-sm underline underline-offset-4" data-testid="ladder-top">
-              {say.say("players.ladderTop")}
+              {say("players.ladderTop")}
             </Link>
           )}
         </div>

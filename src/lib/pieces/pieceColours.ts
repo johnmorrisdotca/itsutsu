@@ -1,4 +1,5 @@
-import type { Speaker } from "../i18n/i18n";
+import type { Say } from "@/lib/i18n/messages.types";
+
 import { blend, distance, shade } from "./colourMath";
 
 /**
@@ -129,11 +130,11 @@ export function nextFreeColour(wanted: PieceColour, others: readonly string[]): 
  * sentence with a space and Japanese does not.
  */
 /** A colour's name in the reader's language: its English label, or its kanji for a Japanese reader. */
-export function pieceColourName(say: Speaker, colour: PieceColour): string {
+export function pieceColourName(say: Say, colour: PieceColour): string {
   return say.pairName(PIECE_COLOURS[colour].label, PIECE_COLOURS[colour].kanji).text;
 }
 
-export function offerWords(colour: PieceColour, say: Speaker): string {
+export function offerWords(colour: PieceColour, say: Say): string {
   const name = pieceColourName(say, colour);
-  return `${!say.spacesBetweenWords ? "" : " "}${say.say("pieces.refusal.free", { colour: name })}`;
+  return `${!say.spacesBetweenWords ? "" : " "}${say("pieces.refusal.free", { colour: name })}`;
 }

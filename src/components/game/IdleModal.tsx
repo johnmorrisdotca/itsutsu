@@ -5,7 +5,7 @@ import { useEffect, useRef } from "react";
 
 import { Button } from "@/components/ui/Controls";
 import { BUTTON_BASE, BUTTON_QUIET, SECTION_HEADING } from "@/components/ui/ui.constants";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { gameCopy } from "./game.constants";
 
 /**
@@ -33,7 +33,7 @@ export function IdleModal({
   /** What leaving costs here: nothing for a game that is kept, the run for a puzzle. */
   kept?: string;
 }) {
-  const GAME_COPY = gameCopy(useSpeaker());
+  const GAME_COPY = gameCopy(usePageTranslations());
   const dialog = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {

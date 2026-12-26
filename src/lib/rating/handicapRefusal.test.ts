@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { readFileSync } from "node:fs";
 
 import { describe, expect, it } from "vitest";
@@ -7,9 +8,8 @@ import { hasHandicap } from "@/lib/gomoku/rules/handicap";
 
 import { draftRatingRefusal, handicapRefusal } from "./handicapRefusal";
 import { RATING_REFUSALS, RATING_REFUSAL_DISPLAY } from "./rateable.constants";
-import { speaker } from "@/lib/i18n/i18n";
 
-const say = speaker("en");
+const say = translatorFor("en");
 
 /**
  * A HANDICAP GAME MOVES NOBODY'S RATING.
@@ -63,10 +63,10 @@ describe("handicapRefusal", () => {
 
   it("has words for the set-up screen, the board and the filed game", () => {
     const display = RATING_REFUSAL_DISPLAY[RATING_REFUSALS.handicap];
-    expect(say.say(display.playing)).toBe("This game will not count");
-    expect(say.say(display.filed)).toBe("This game did not count");
-    expect(say.say(display.sentence)).toMatch(/handicap/);
-    expect(say.say(display.short)).toMatch(/handicap/);
+    expect(say(display.playing)).toBe("This game will not count");
+    expect(say(display.filed)).toBe("This game did not count");
+    expect(say(display.sentence)).toMatch(/handicap/);
+    expect(say(display.short)).toMatch(/handicap/);
   });
 });
 
@@ -108,9 +108,9 @@ describe("a head start", () => {
 
   it("has words that say head start, on every page that says why", () => {
     const display = RATING_REFUSAL_DISPLAY[RATING_REFUSALS.headStart];
-    expect(say.say(display.playing)).toBe("This game will not count");
-    expect(say.say(display.filed)).toBe("This game did not count");
-    expect(say.say(display.sentence)).toMatch(/head start/);
-    expect(say.say(display.short)).toMatch(/head start/);
+    expect(say(display.playing)).toBe("This game will not count");
+    expect(say(display.filed)).toBe("This game did not count");
+    expect(say(display.sentence)).toMatch(/head start/);
+    expect(say(display.short)).toMatch(/head start/);
   });
 });

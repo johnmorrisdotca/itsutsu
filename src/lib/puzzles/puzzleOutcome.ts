@@ -1,4 +1,5 @@
-import { speaker, type Speaker } from "../i18n/i18n";
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import { DEFAULT_LOCALE } from "../i18n/i18n.constants";
 
 import type { GuessesTaken } from "./gomoji/guessesTaken";
@@ -24,13 +25,13 @@ const WORD_PUZZLES: ReadonlySet<PuzzleKind> = new Set<PuzzleKind>(["gomoji", "go
  * - a word otherwise: its rows ran out, "Out of guesses" ("Out of swaps" for Koushi);
  * - anything else left unsolved: "Given up".
  */
-export function puzzleOutcome(kind: PuzzleKind, solved: boolean, clocked: boolean, taken: GuessesTaken | null, say: Speaker = speaker(DEFAULT_LOCALE)): PuzzleOutcome {
-  if (solved) return { words: say.say(CARD_PUZZLES.has(kind) ? "puzzle.outcome.won" : WORD_PUZZLES.has(kind) ? "puzzle.outcome.found" : "puzzle.outcome.solved"), mark: "success" };
+export function puzzleOutcome(kind: PuzzleKind, solved: boolean, clocked: boolean, taken: GuessesTaken | null, say: Say = translatorFor(DEFAULT_LOCALE)): PuzzleOutcome {
+  if (solved) return { words: say(CARD_PUZZLES.has(kind) ? "puzzle.outcome.won" : WORD_PUZZLES.has(kind) ? "puzzle.outcome.found" : "puzzle.outcome.solved"), mark: "success" };
   const rowsLeft = taken !== null && taken.unit !== "moves" && taken.used < taken.allowed;
-  if (clocked && !CARD_PUZZLES.has(kind) && (taken === null || rowsLeft)) return { words: say.say("puzzle.outcome.outOfTime"), mark: "failure" };
+  if (clocked && !CARD_PUZZLES.has(kind) && (taken === null || rowsLeft)) return { words: say("puzzle.outcome.outOfTime"), mark: "failure" };
   // A word ends unsolved only when its rows or its clock run out, so with no clock it was the rows.
-  if (WORD_PUZZLES.has(kind) || (taken !== null && taken.unit !== "moves")) return { words: say.say(taken?.unit === "swaps" ? "puzzle.outcome.outOfSwaps" : "puzzle.outcome.outOfGuesses"), mark: "failure" };
-  return { words: say.say("puzzle.outcome.givenUp"), mark: "failure" };
+  if (WORD_PUZZLES.has(kind) || (taken !== null && taken.unit !== "moves")) return { words: say(taken?.unit === "swaps" ? "puzzle.outcome.outOfSwaps" : "puzzle.outcome.outOfGuesses"), mark: "failure" };
+  return { words: say("puzzle.outcome.givenUp"), mark: "failure" };
 }
 
 /**
@@ -40,13 +41,13 @@ export function puzzleOutcome(kind: PuzzleKind, solved: boolean, clocked: boolea
  * printed over all of them, and "Fastest at this size" said nothing about a
  * card game.
  */
-export function puzzleSizeLabel(kind: PuzzleKind, say: Speaker = speaker(DEFAULT_LOCALE)): string {
-  if (kind === "solitaire") return say.say("puzzle.sizeLabel.draw");
-  if (kind === "freecell") return say.say("puzzle.sizeLabel.freeCells");
-  if (kind === "spider") return say.say("puzzle.sizeLabel.suits");
-  if (kind === "mahjong") return say.say("puzzle.sizeLabel.layout");
-  if (WORD_PUZZLES.has(kind)) return say.say("puzzle.sizeLabel.length");
-  if (kind === "kumimoji") return say.say("puzzle.sizeLabel.hand");
-  if (kind === "koushi") return say.say("puzzle.sizeLabel.lattice");
-  return say.say("puzzle.sizeLabel.size");
+export function puzzleSizeLabel(kind: PuzzleKind, say: Say = translatorFor(DEFAULT_LOCALE)): string {
+  if (kind === "solitaire") return say("puzzle.sizeLabel.draw");
+  if (kind === "freecell") return say("puzzle.sizeLabel.freeCells");
+  if (kind === "spider") return say("puzzle.sizeLabel.suits");
+  if (kind === "mahjong") return say("puzzle.sizeLabel.layout");
+  if (WORD_PUZZLES.has(kind)) return say("puzzle.sizeLabel.length");
+  if (kind === "kumimoji") return say("puzzle.sizeLabel.hand");
+  if (kind === "koushi") return say("puzzle.sizeLabel.lattice");
+  return say("puzzle.sizeLabel.size");
 }

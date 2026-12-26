@@ -1,4 +1,4 @@
-import { speaker } from "@/lib/i18n/i18n";
+import { translatorFor } from "@/lib/i18n/translations";
 import type { Locale } from "@/lib/i18n/i18n.types";
 import { jaText } from "@/lib/i18n/jaText";
 
@@ -58,7 +58,7 @@ import { XP_LEVELS } from "./xpCurve";
  * of "no value here", the same in both languages.
  */
 function floorName(level: number, locale: Locale): string {
-  return speaker(locale).say("xp.level.floor", { level: Number.isInteger(level) ? String(level) : "—" });
+  return translatorFor(locale)("xp.level.floor", { level: Number.isInteger(level) ? String(level) : "—" });
 }
 
 /**

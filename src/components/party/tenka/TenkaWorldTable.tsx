@@ -1,6 +1,6 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { PANEL_CLASS, SECTION_TITLE, TABLE_SCROLL } from "@/components/ui/ui.constants";
 import { TENKA_CONTINENTS, TENKA_TERRITORIES } from "@/lib/party/tenka/tenkaMap";
-import type { Speaker } from "@/lib/i18n/i18n";
 
 import { continentName, territoryName } from "./tenkaWords";
 
@@ -11,22 +11,22 @@ import { continentName, territoryName } from "./tenkaWords";
  * rules read (`tenkaMap.ts`), so the page cannot say one thing and the game do
  * another. No outlines here: they are the board's, in the browser.
  */
-export function TenkaWorldTable({ say }: { say: Speaker }) {
+export function TenkaWorldTable({ say }: { say: Say }) {
   return (
     <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="tenka-world">
       <h2 className={SECTION_TITLE}>
-        {say.say("party.tenka.worldTitle")} {say.pairsWithKanji ? <span className="font-mincho normal-case tracking-normal">天下</span> : null}
+        {say("party.tenka.worldTitle")} {say.pairsWithKanji ? <span className="font-mincho normal-case tracking-normal">天下</span> : null}
       </h2>
       <p className="text-sm">
-        {say.say("party.tenka.worldLead")}
+        {say("party.tenka.worldLead")}
       </p>
       <div className={TABLE_SCROLL}>
         <table className="w-full text-left text-sm" data-testid="tenka-continents">
           <thead>
             <tr className="border-b border-rule text-xs text-muted">
-              <th className="py-1 pr-3 font-semibold">{say.say("party.tenka.colContinent")}</th>
-              <th className="py-1 pr-3 font-semibold tabular-nums">{say.say("party.tenka.colBonus")}</th>
-              <th className="py-1 font-semibold">{say.say("party.tenka.colTerritories")}</th>
+              <th className="py-1 pr-3 font-semibold">{say("party.tenka.colContinent")}</th>
+              <th className="py-1 pr-3 font-semibold tabular-nums">{say("party.tenka.colBonus")}</th>
+              <th className="py-1 font-semibold">{say("party.tenka.colTerritories")}</th>
             </tr>
           </thead>
           <tbody>
@@ -41,7 +41,7 @@ export function TenkaWorldTable({ say }: { say: Speaker }) {
                     .map((territory) => {
                       const name = territoryName(TENKA_TERRITORIES[territory], say);
                       const sea = TENKA_TERRITORIES[territory].sea.map((other) => territoryName(TENKA_TERRITORIES[other], say));
-                      return sea.length > 0 ? say.say("party.tenka.bySea", { name, others: sea.join(!say.spacesBetweenWords ? "、" : ", ") }) : name;
+                      return sea.length > 0 ? say("party.tenka.bySea", { name, others: sea.join(!say.spacesBetweenWords ? "、" : ", ") }) : name;
                     })
                     .join(!say.spacesBetweenWords ? "；" : "; ")}
                 </td>
@@ -51,7 +51,7 @@ export function TenkaWorldTable({ say }: { say: Speaker }) {
         </table>
       </div>
       <p className="text-xs text-muted">
-        {say.say("party.tenka.worldCredit")}
+        {say("party.tenka.worldCredit")}
       </p>
     </section>
   );

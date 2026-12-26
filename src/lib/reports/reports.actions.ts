@@ -3,7 +3,7 @@
 import { headers } from "next/headers";
 
 import { checkRateLimit, RATE_LIMITS } from "@/lib/api/rateLimit";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { currentMemberRow, currentSession } from "@/lib/auth/currentSession";
 import { reportsHealthy, sendReport } from "@/lib/sumilabu/reportsClient";
 import type { ReportSent } from "@/lib/sumilabu/reportsClient.types";
@@ -81,16 +81,16 @@ function decodedBytes(base64: string): number {
 }
 
 export async function submitReport(asked: { body: string; path: string; reporterRef: string; image?: string | null }): Promise<ReportSent> {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const body = asked.body.trim();
-  if (body.length < REPORT_LIMITS.bodyMin) return { ok: false, reason: "invalid", problem: say.say("reports.tooShort") };
-  if (body.length > REPORT_LIMITS.bodyMax) return { ok: false, reason: "invalid", problem: say.say("reports.tooLong", { max: say.number(REPORT_LIMITS.bodyMax) }) };
+  if (body.length < REPORT_LIMITS.bodyMin) return { ok: false, reason: "invalid", problem: say("reports.tooShort") };
+  if (body.length > REPORT_LIMITS.bodyMax) return { ok: false, reason: "invalid", problem: say("reports.tooLong", { max: say.number(REPORT_LIMITS.bodyMax) }) };
   const image = asked.image?.trim() || null;
   if (image !== null && (!BASE64.test(image) || decodedBytes(image) > REPORT_IMAGE_MAX_BYTES)) {
-    return { ok: false, reason: "invalid", problem: say.say("reports.shotUnsendable") };
+    return { ok: false, reason: "invalid", problem: say("reports.shotUnsendable") };
   }
   const reporterRef = asked.reporterRef.trim().slice(0, REPORT_LIMITS.refMax);
-  if (reporterRef === "") return { ok: false, reason: "invalid", problem: say.say("reports.noReporter") };
+  if (reporterRef === "") return { ok: false, reason: "invalid", problem: say("reports.noReporter") };
 
   // Our own function calls are paid for, whatever Sumilabu's limit says: five a
   // reader's address per ten minutes, the same as Sumilabu's per reporter.

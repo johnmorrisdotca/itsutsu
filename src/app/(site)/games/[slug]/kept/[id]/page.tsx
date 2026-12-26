@@ -1,5 +1,4 @@
 import { notFound } from "next/navigation";
-
 import { withWords } from "@/components/i18n/PageWords";
 import { GameName } from "@/components/games/GameName";
 import { GameThumb } from "@/components/games/GameThumb";
@@ -16,7 +15,7 @@ import { PANEL_CLASS } from "@/components/ui/ui.constants";
 import { currentMemberId } from "@/lib/auth/currentSession";
 import { gameNameFor, type GameKey } from "@/lib/catalogue/gameKeys";
 import { titleWithKanji } from "@/components/games/pageTitles";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { gamePath, partyKindFor, variantFor } from "@/lib/gomoku/slugs";
 import { tableState } from "@/lib/history/everyGame";
 import { viewHref } from "@/lib/history/myGamesViews";
@@ -29,7 +28,7 @@ import { nameTagsOf } from "@/lib/xp/nameTagsOf";
 import { KEPT_GAME_KEYS } from "@/lib/party/kept/keptReport";
 
 export async function generateMetadata() {
-  return { title: titleWithKanji(await currentSpeaker(), "gamepages.titleFromHistory", "履歴") };
+  return { title: titleWithKanji(await currentTranslations(), "gamepages.titleFromHistory", "履歴") };
 }
 export const dynamic = "force-dynamic";
 
@@ -51,7 +50,7 @@ export const dynamic = "force-dynamic";
  */
 async function KeptGamePage({ params }: PageProps<"/games/[slug]/kept/[id]">) {
   const { slug, id } = await params;
-  const MY_GAMES_COPY = myGamesCopy(await currentSpeaker());
+  const MY_GAMES_COPY = myGamesCopy(await currentTranslations());
   const key: GameKey | null = partyKindFor(slug) ?? variantFor(slug);
   const memberId = await currentMemberId();
   if (key === null || memberId === null || !KEPT_GAME_KEYS.includes(key)) notFound();
@@ -60,7 +59,7 @@ async function KeptGamePage({ params }: PageProps<"/games/[slug]/kept/[id]">) {
   const own = row.hostMemberId === memberId;
   const owner = row.seats.find((seat) => seat.memberId === row.hostMemberId && seat.kind === KEPT_SEAT_KINDS.member);
 
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const KEPT_COPY = keptWords(say.locale);
   const tags = await nameTagsOf(row.seats.map((seat) => seat.memberId));
   // How it stands for whoever filed it: the reader when it is theirs, the player whose history it is from when not.

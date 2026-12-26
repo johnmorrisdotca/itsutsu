@@ -25,7 +25,7 @@ import { SeatColourButton } from "../SeatColourButton";
 import { DiceWarBoard } from "./DiceWarBoard";
 import type { DiceWarGame } from "@johnmorrisdotca/korokoro";
 import { diceWarScreenWords, seatColourName } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 const COUNTS = Array.from({ length: DICE_WAR_LIMITS_HERE.mostPlayers - DICE_WAR_LIMITS_HERE.fewestPlayers + 1 }, (_, at) => DICE_WAR_LIMITS_HERE.fewestPlayers + at);
 /** Every way the set-up offers to end a game, one tile each: a score, or a number of rounds. */
@@ -52,7 +52,7 @@ function percent(chance: number): string {
  * rows are all eight places.
  */
 export function DiceWarSetUp({ onStart, ready }: { onStart: (game: DiceWarGame) => void; ready: { "data-ready": string } }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const DICE_WAR_COPY = diceWarScreenWords(say.locale);
   // Every place's marble as this table shows it, with any colour a player chose (`usePartyMarbles`).
   const marbles = usePartyMarbles();

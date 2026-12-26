@@ -1,5 +1,5 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import type { RuleVariant } from "@/lib/gomoku/gomoku.types";
-import type { Speaker } from "@/lib/i18n/i18n";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 
 /**
@@ -144,14 +144,14 @@ export function guideBySlug(slug: string): Guide | null {
 }
 
 /** A guide in the reader's language: its title, summary and every paragraph and bullet. */
-export function guideWords(guide: Guide, say: Speaker) {
+export function guideWords(guide: Guide, say: Say) {
   return {
-    title: say.say(guide.title),
-    summary: say.say(guide.summary),
+    title: say(guide.title),
+    summary: say(guide.summary),
     sections: guide.sections.map((section) => ({
-      heading: say.say(section.heading),
-      paragraphs: section.paragraphs?.map((key) => say.say(key)),
-      points: section.points?.map((key) => say.say(key)),
+      heading: say(section.heading),
+      paragraphs: section.paragraphs?.map((key) => say(key)),
+      points: section.points?.map((key) => say(key)),
     })),
   };
 }

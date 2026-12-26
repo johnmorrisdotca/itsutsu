@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import Link from "@/components/ui/Link";
 
 import { GameName } from "@/components/games/GameName";
@@ -5,16 +6,14 @@ import { GameThumb } from "@/components/games/GameThumb";
 import { PlayerName } from "@/components/players/PlayerName";
 import { PANEL_CLASS } from "@/components/ui/ui.constants";
 import { LocalTime } from "@/components/ui/LocalTime";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
-import { weave } from "@/lib/i18n/weave";
+
 import { matchPath } from "@/lib/gomoku/slugs";
 import { INBOX_KINDS } from "@/lib/inbox/inbox.constants";
 import { messagesPath } from "@/lib/messages/messages.constants";
 import { tablePath } from "@/lib/party/online/onlinePaths";
 import type { InboxItemShown } from "@/lib/inbox/inbox";
-
 
 /**
  * WHAT HAPPENED WHILE YOU WERE AWAY, newest first — one line each, the game's
@@ -24,11 +23,11 @@ import type { InboxItemShown } from "@/lib/inbox/inbox";
  * hiding: an empty table is data.
  */
 export async function InboxList({ items }: { items: readonly InboxItemShown[] }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   if (items.length === 0) {
     return (
       <p className={`${PANEL_CLASS} text-sm text-muted`} data-testid="inbox-empty">
-        {say.say("inbox.empty")}
+        {say("inbox.empty")}
       </p>
     );
   }
@@ -49,11 +48,11 @@ export async function InboxList({ items }: { items: readonly InboxItemShown[] })
               <LocalTime at={item.createdAt} />
               {item.kind === INBOX_KINDS.message && item.fromMemberId !== null ? (
                 <Link href={messagesPath(item.fromMemberId)} className="underline underline-offset-4" data-testid="inbox-open">
-                  {say.say("inbox.reply")}
+                  {say("inbox.reply")}
                 </Link>
               ) : item.gameId !== null && item.variant !== null ? (
                 <Link href={atTable(item.kind) ? tablePath(item.variant, item.gameId) : matchPath(item.variant, item.gameId)} className="underline underline-offset-4" data-testid="inbox-open">
-                  {item.kind === INBOX_KINDS.offer || item.kind === INBOX_KINDS.raceOffer ? say.say("inbox.answer") : say.say("inbox.open")}
+                  {item.kind === INBOX_KINDS.offer || item.kind === INBOX_KINDS.raceOffer ? say("inbox.answer") : say("inbox.open")}
                 </Link>
               ) : null}
             </p>
@@ -76,34 +75,34 @@ const GAME_OVER: Readonly<Record<string, PhraseKey>> = { won: "inbox.gameWon", l
 const TABLE_OVER: Readonly<Record<string, PhraseKey>> = { won: "inbox.tableWon", shared: "inbox.tableShared", lost: "inbox.tableLost" };
 
 /** One item in words: who, what, and which game, as one sentence of the reader's language. */
-function said(item: InboxItemShown, say: Speaker) {
-  const who = <PlayerName name={item.fromName} memberId={item.fromMemberId} fallback={say.say("inbox.somebody")} />;
-  const game = item.variant !== null ? <GameName variant={item.variant} /> : say.say("inbox.aGame");
-  const parts = { who, game, text: item.detail };
+function said(item: InboxItemShown, say: Say) {
+  const who = <PlayerName name={item.fromName} memberId={item.fromMemberId} fallback={say("inbox.somebody")} />;
+  const game = item.variant !== null ? <GameName variant={item.variant} /> : say("inbox.aGame");
+  const parts = { who: () => who, game: () => game, text: item.detail };
   switch (item.kind) {
     case INBOX_KINDS.gameOver:
-      return weave(say.say(GAME_OVER[item.detail] ?? "inbox.gameDrawn"), parts);
+      return say.rich(GAME_OVER[item.detail] ?? "inbox.gameDrawn", { ...parts });
     case INBOX_KINDS.offer: {
       const match = LEGACY_MATCH.exec(item.detail);
-      if (match !== null) return weave(say.say("inbox.offerMatch", { count: say.number(Number(match[1])) }), parts);
-      return weave(say.say(item.detail !== "" ? "inbox.offerDetail" : "inbox.offerAsked", { detail: item.detail }), parts);
+      if (match !== null) return say.rich("inbox.offerMatch", { count: say.number(Number(match[1])), ...parts });
+      return say.rich(item.detail !== "" ? "inbox.offerDetail" : "inbox.offerAsked", { detail: item.detail, ...parts });
     }
     case INBOX_KINDS.offerDeclined:
-      return weave(say.say("inbox.declined"), parts);
+      return say.rich("inbox.declined", { ...parts });
     case INBOX_KINDS.offerWithdrawn:
-      return weave(say.say("inbox.withdrawn"), parts);
+      return say.rich("inbox.withdrawn", { ...parts });
     case INBOX_KINDS.seatTaken:
-      return weave(say.say("inbox.seatTaken"), parts);
+      return say.rich("inbox.seatTaken", { ...parts });
     case INBOX_KINDS.tableInvite:
-      return weave(say.say("inbox.tableInvite"), parts);
+      return say.rich("inbox.tableInvite", { ...parts });
     case INBOX_KINDS.raceOffer:
-      return weave(say.say("inbox.raceOffer"), parts);
+      return say.rich("inbox.raceOffer", { ...parts });
     case INBOX_KINDS.tableOver:
-      return weave(say.say(TABLE_OVER[item.detail] ?? "inbox.tableEnded"), parts);
+      return say.rich(TABLE_OVER[item.detail] ?? "inbox.tableEnded", { ...parts });
     case INBOX_KINDS.message:
-      return weave(say.say("inbox.message"), parts);
+      return say.rich("inbox.message", { ...parts });
     case INBOX_KINDS.note:
-      return weave(say.say("inbox.note"), parts);
+      return say.rich("inbox.note", { ...parts });
     default:
       return item.detail;
   }

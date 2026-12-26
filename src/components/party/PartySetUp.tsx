@@ -6,7 +6,7 @@ import { SeatColourButton } from "./SeatColourButton";
 import { useState } from "react";
 
 import { BUTTON_LEAD, BUTTON_STRONG, PANEL_CLASS, SECTION_TITLE } from "@/components/ui/ui.constants";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { PARTY_NAME_MOST } from "@/lib/gomoku/party/partyRace";
 import { playerNumberName } from "@/lib/gomoku/seatWords";
 import type { PartyRaceState } from "@/lib/gomoku/party/partyRace.types";
@@ -24,7 +24,7 @@ import { marbleLabel, onlineWords, partyScreenWords } from "./partyWords";
  * one — so choosing four shows exactly where the four sit.
  */
 export function PartySetUp<S extends PartyRaceState, C extends number>({ kind, appearance, onStart, ready, online }: PartySetUpProps<S, C>) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PARTY_COPY = partyScreenWords(say.locale);
   const ONLINE_COPY = onlineWords(say.locale);
   // Every place's marble as this table shows it, with any colour a player chose (`usePartyMarbles`).
@@ -63,7 +63,7 @@ export function PartySetUp<S extends PartyRaceState, C extends number>({ kind, a
           {preview.players.map((_, index) => (
             <label key={rules.seatOf(preview, index)} className="flex items-center gap-2 text-sm">
               <SeatColourButton player={index} playing={count} />
-              <span className="sr-only">{say.say("party.seatColour", { player: playerNumberName(say, index + 1), colour: marbleLabel(marbles[index], say.locale) })}</span>
+              <span className="sr-only">{say("party.seatColour", { player: playerNumberName(say, index + 1), colour: marbleLabel(marbles[index], say.locale) })}</span>
               {severalOffer !== undefined ? (
                 <SeatChoiceSelect offer={severalOffer} seat={index} choices={choices} onChoose={onChoose} />
               ) : (

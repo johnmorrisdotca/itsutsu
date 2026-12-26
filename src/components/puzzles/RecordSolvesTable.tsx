@@ -1,6 +1,6 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import Link from "@/components/ui/Link";
 
-import type { Speaker } from "@/lib/i18n/i18n";
 import { solveHelpSays } from "@/lib/puzzles/solveHelp";
 import { PlayerName } from "@/components/players/PlayerName";
 import { TABLE_SCROLL } from "@/components/ui/ui.constants";
@@ -46,27 +46,27 @@ export function RecordSolvesTable({
   counted: ReadonlySet<string> | null;
   /** Whether a filter is on, which changes what an empty table says. */
   filtered: boolean;
-  say: Speaker;
+  say: Say;
 }) {
   return (
     <div className={TABLE_SCROLL}>
       <table className="w-full text-sm" data-testid="record-solves">
         <thead className="text-[0.62rem] font-semibold tracking-[0.12em] text-muted uppercase">
           <tr>
-            <th className="py-1 pr-2 text-left">{say.say("points.board.player")}</th>
-            <th className="py-1 pr-2 text-left">{say.say("pset.col.puzzle")}</th>
-            <th className="py-1 pr-2 text-left">{say.say("pset.col.time")}</th>
-            <th className="py-1 pr-2 text-right">{say.say("pset.col.points")}</th>
-            <th className="py-1 text-left">{say.say("pset.col.when")}</th>
+            <th className="py-1 pr-2 text-left">{say("points.board.player")}</th>
+            <th className="py-1 pr-2 text-left">{say("pset.col.puzzle")}</th>
+            <th className="py-1 pr-2 text-left">{say("pset.col.time")}</th>
+            <th className="py-1 pr-2 text-right">{say("pset.col.points")}</th>
+            <th className="py-1 text-left">{say("pset.col.when")}</th>
           </tr>
         </thead>
         <tbody>
           {solves.length === 0 ? (
             <tr className="border-t border-rule">
               <td colSpan={5} className="py-2 text-muted" data-testid="record-empty">
-                {say.say(filtered ? "pset.rec.noMatch" : "pset.rec.nobody")}{" "}
+                {say(filtered ? "pset.rec.noMatch" : "pset.rec.nobody")}{" "}
                 <Link href={setUpPath(kind)} className="font-semibold text-ink underline-offset-2 hover:underline">
-                  {say.say(filtered ? "pset.rec.playOneArrow" : "pset.rec.beFirstArrow")}
+                  {say(filtered ? "pset.rec.playOneArrow" : "pset.rec.beFirstArrow")}
                 </Link>
               </td>
             </tr>
@@ -77,7 +77,7 @@ export function RecordSolvesTable({
               return (
                 <tr key={solve.id} className="border-t border-rule" data-testid="record-solve" data-solve={solve.id} data-member={solve.memberId} data-counted={counted?.has(solve.id) ? "true" : undefined}>
                   <td className="py-1 pr-2">
-                    <PlayerName name={names.get(solve.memberId) ?? ""} memberId={solve.memberId} fallback={say.say("points.board.aMember")} tag={tags.get(solve.memberId)} />
+                    <PlayerName name={names.get(solve.memberId) ?? ""} memberId={solve.memberId} fallback={say("points.board.aMember")} tag={tags.get(solve.memberId)} />
                   </td>
                   <td className="py-1 pr-2 whitespace-nowrap">
                     {sizeWordIn(solve.size, kind, say)}{commaOf(say)}<span className="text-muted">{levelNameOf(solve.level, say.locale)}</span>
@@ -92,16 +92,16 @@ export function RecordSolvesTable({
                       </span>
                     )}
                     {solve.guesses === null || !solve.solved ? null : <span className="ml-1 text-xs text-muted tabular-nums">{guessesText(solve.guesses)}</span>}
-                    {solve.raceId === null ? null : <span className="ml-1 text-xs text-muted">{say.say("pset.rec.race")}</span>}
+                    {solve.raceId === null ? null : <span className="ml-1 text-xs text-muted">{say("pset.rec.race")}</span>}
                     {solve.helped === null ? null : (
                       <span className="ml-1 text-xs text-muted" title={solveHelpSays(solve.helped, say)} data-testid="record-solve-helped" data-helped={solve.helped}>
-                        {say.say("pset.rec.helped")}
+                        {say("pset.rec.helped")}
                       </span>
                     )}
                   </td>
                   <td className="py-1 pr-2 text-right whitespace-nowrap">
                     {counted?.has(solve.id) ? (
-                      <span className="mr-1 text-xs text-muted" title={say.say("pset.rec.counted")} data-testid="record-solve-counted">
+                      <span className="mr-1 text-xs text-muted" title={say("pset.rec.counted")} data-testid="record-solve-counted">
                         ★
                       </span>
                     ) : null}

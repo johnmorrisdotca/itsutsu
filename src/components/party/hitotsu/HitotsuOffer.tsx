@@ -4,7 +4,7 @@ import { GameInProgressOffer } from "@/components/play/GameInProgressOffer";
 
 import { useKeptHitotsu } from "./hitotsuStore";
 import { hitotsuScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * THE PLAY BUTTON on Hitotsu's own page and its rules page, under the picture as
@@ -13,7 +13,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * (`GameInProgressOffer`).
  */
 export function HitotsuOffer({ href }: { href: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const HITOTSU_COPY = hitotsuScreenWords(say.locale);
   const [game, keep] = useKeptHitotsu();
   const going = game !== undefined && game !== null && game.phase !== "over";

@@ -1,6 +1,6 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import Link from "@/components/ui/Link";
 
 import { thousands } from "@/lib/ui/thousands";
@@ -38,12 +38,12 @@ export function SolvePoints({
   testId?: string;
   className?: string;
 }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   return (
     <Link
       href={puzzleRecordHref(kind, { member: memberId, month, week })}
       className={`font-mono tabular-nums underline-offset-2 hover:underline ${className}`}
-      title={say.say("pset.points.madeOf")}
+      title={say("pset.points.madeOf")}
       data-testid={testId}
     >
       {thousands(points)}
@@ -71,12 +71,12 @@ export function OneSolvePoints({
   testId?: string;
   className?: string;
 }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   return (
     <Link
       href={mine ? mySolvePath(kind, solveId) : solvePath(kind, solveId)}
       className={`font-mono tabular-nums underline-offset-2 hover:underline ${className}`}
-      title={say.say("pset.time.open")}
+      title={say("pset.time.open")}
       data-testid={testId}
       data-solve={solveId}
     >

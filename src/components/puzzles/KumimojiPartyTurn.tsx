@@ -1,7 +1,6 @@
 "use client";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { EndGameButton, GameEnding } from "@/components/play/GameEnding";
 import { useCallback, useMemo, useRef, useState } from "react";
 
@@ -78,7 +77,7 @@ export function KumimojiPartyTurn({
   /** A press on its way to the table: nothing more is pressed until it answers. */
   busy?: boolean;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const play = seatPlay(game);
   // Every table is read by the rules the game was set up with: with Diagonals, along its diagonals too.
   const verdict = useMemo(() => judgeTiles(play.tiles, words, { diagonals: game.settings.diagonals }), [play.tiles, words, game.settings.diagonals]);
@@ -108,14 +107,14 @@ export function KumimojiPartyTurn({
       },
     },
   };
-  const said = out ? say.say("pkumi.turn.outSaid") : sayState(say, play.hand.length, left, verdict, "pkumi.say.drawEveryone");
+  const said = out ? say("pkumi.turn.outSaid") : sayState(say, play.hand.length, left, verdict, "pkumi.say.drawEveryone");
   const note =
     refused === "trade"
-      ? say.say("pkumi.turn.tradeFirst")
+      ? say("pkumi.turn.tradeFirst")
       : refused === "standing"
-        ? say.say("pkumi.turn.standing")
+        ? say("pkumi.turn.standing")
         : game.traded && play.hand.length > 0
-          ? say.say("pkumi.turn.traded")
+          ? say("pkumi.turn.traded")
           : null;
 
   if (looking) {
@@ -129,16 +128,16 @@ export function KumimojiPartyTurn({
     <section ref={root} className={`flex flex-col gap-3 ${PARTY_TRAY_ROOM}`} data-testid="kumimoji-party-turn" data-player={game.turn}>
       <div className="flex items-baseline justify-between gap-2">
         <p className="min-w-0 truncate text-base font-semibold" data-testid="kumimoji-party-whose">
-          {say.say(isLastTurn(game) ? "pkumi.turn.whoseLast" : lastStanding(game) ? "pkumi.turn.whoseStanding" : "pkumi.turn.whose", { name })}
+          {say(isLastTurn(game) ? "pkumi.turn.whoseLast" : lastStanding(game) ? "pkumi.turn.whoseStanding" : "pkumi.turn.whose", { name })}
         </p>
         <span className="flex shrink-0 items-baseline gap-3 text-sm">
           <button type="button" className="text-moss underline underline-offset-2" onClick={() => setLooking(true)} data-testid="kumimoji-party-all-open">
-            <Paired en={say.say("pkumi.turn.allTables")} kanji="全" kanjiClassName="opacity-70" inReadersLanguage />
+            <Paired en={say("pkumi.turn.allTables")} kanji="全" kanjiClassName="opacity-70" inReadersLanguage />
           </button>
           {/* Handed over too soon, or to the wrong person: the pass screen again, with nothing played or lost. */}
           {onHide === undefined ? null : (
             <button type="button" className="text-muted underline underline-offset-2" onClick={onHide} data-testid="kumimoji-party-hide">
-              {say.say("pkumi.turn.passBack")}
+              {say("pkumi.turn.passBack")}
             </button>
           )}
         </span>
@@ -167,7 +166,7 @@ export function KumimojiPartyTurn({
       {/* Resign, once nothing more can be got from the bag (`mayResign`), and only after a second press says so. */}
       {mayResign(game) ? (
         <GameEnding testId="kumimoji-party-resign-row">
-          <EndGameButton onEnd={() => hands.resign(game)} question={say.say("pkumi.turn.resignAsk")} disabled={busy} testId="kumimoji-party-resign" />
+          <EndGameButton onEnd={() => hands.resign(game)} question={say("pkumi.turn.resignAsk")} disabled={busy} testId="kumimoji-party-resign" />
         </GameEnding>
       ) : null}
       <KumimojiTray
@@ -180,7 +179,7 @@ export function KumimojiPartyTurn({
         onHandDown={desk.onHandDown}
         onTray={desk.onTray}
         done={{
-          label: say.say(out ? "pkumi.turn.doneOut" : "pkumi.turn.done"),
+          label: say(out ? "pkumi.turn.doneOut" : "pkumi.turn.done"),
           can: !busy && refused === null,
           run: () => hands.done(game, verdict, spellable),
           note,

@@ -15,7 +15,7 @@ import { PartyBlocksBoard } from "./PartyBlocksBoard";
 import { PARTY_MARBLES } from "./party.constants";
 import type { PartyBlocksSetUpProps } from "./party.types";
 import { blocksWords, onlineWords, seatColourName } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { playerNumberName } from "@/lib/gomoku/seatWords";
 
 /**
@@ -25,7 +25,7 @@ import { playerNumberName } from "@/lib/gomoku/seatWords";
  * where they start before they choose who sits where.
  */
 export function PartyBlocksSetUp({ appearance, onStart, ready, online }: PartyBlocksSetUpProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   const PARTY_BLOCKS_COPY = blocksWords(say.locale);
   // Every place's marble as this table shows it, with any colour a player chose (`usePartyMarbles`).

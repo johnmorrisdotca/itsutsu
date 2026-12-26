@@ -3,9 +3,9 @@ import { OPENING_RULES } from "@/lib/gomoku/gomoku.constants";
 import { RULE_VARIANT_DISPLAY } from "@/lib/gomoku/variants.constants";
 import { variantCopy } from "@/lib/gomoku/variantCopy";
 import { openingCopy } from "@/lib/gomoku/openingCopy";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { stoneName } from "@/lib/gomoku/seatWords";
-import { weave } from "@/lib/i18n/weave";
+
 import { OPENING_DISPLAY } from "@/lib/gomoku/openings.constants";
 import type { OpeningRule, RuleVariant, Stone } from "@/lib/gomoku/gomoku.types";
 import type { GameDetail } from "@/lib/history/gameHistory.types";
@@ -68,7 +68,7 @@ export async function SharedRules({
   refusal: RatingRefusal | null;
 }) {
   const variant = game.variant as RuleVariant;
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const locale = say.locale;
   const SHARED_RULES_COPY = sharedRulesCopy(say);
   const copy = RULE_VARIANT_DISPLAY[variant] === undefined ? undefined : variantCopy(variant, locale);
@@ -77,7 +77,7 @@ export async function SharedRules({
 
   return (
     <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="shared-rules">
-      <SectionTitle kanji="規則">{say.say("live.sectionRules")}</SectionTitle>
+      <SectionTitle kanji="規則">{say("live.sectionRules")}</SectionTitle>
       <p className="text-sm font-semibold" data-testid="shared-rules-line">
         {describeRules(game, say)}
       </p>
@@ -89,7 +89,7 @@ export async function SharedRules({
       */}
       {game.openSeat !== null ? (
         <p className="text-xs text-moss" data-testid="shared-open-line">
-          {say.say("live.openSeatLine", { colour: stoneName(say, game.openSeat as Stone) })}
+          {say("live.openSeatLine", { colour: stoneName(say, game.openSeat as Stone) })}
         </p>
       ) : null}
       {refusal !== null ? (
@@ -98,9 +98,9 @@ export async function SharedRules({
           data-testid="shared-unrated-line"
         >
           <span className="font-semibold">
-            {say.sentence(say.pairsWithKanji ? `${say.say(RATING_REFUSAL_DISPLAY[refusal].playing)} ${RATING_REFUSAL_DISPLAY[refusal].kanji}` : say.say(RATING_REFUSAL_DISPLAY[refusal].playing))}
+            {say.sentence(say.pairsWithKanji ? `${say(RATING_REFUSAL_DISPLAY[refusal].playing)} ${RATING_REFUSAL_DISPLAY[refusal].kanji}` : say(RATING_REFUSAL_DISPLAY[refusal].playing))}
           </span>{" "}
-          {say.say(RATING_REFUSAL_DISPLAY[refusal].sentence)}
+          {say(RATING_REFUSAL_DISPLAY[refusal].sentence)}
         </p>
       ) : null}
 
@@ -133,10 +133,10 @@ export async function SharedRules({
         */}
         <RulesStatement rules={draftFromGame(game)} note={SHARED_RULES_COPY.settled} refusal={refusal} say={say} />
         <p className="text-xs text-muted" data-testid="shared-times-line">
-          {weave(say.say("live.startedAt"), { when: <LocalTime at={game.playedAt} /> })}
+          {say.rich("live.startedAt", { when: () => <LocalTime at={game.playedAt} /> })}
           {game.status === "finished" && game.lastMoveAt !== null ? (
             <>
-              {" "}· {weave(say.say("live.finishedAt"), { when: <LocalTime at={game.lastMoveAt} /> })}
+              {" "}· {say.rich("live.finishedAt", { when: () => <LocalTime at={game.lastMoveAt!} /> })}
             </>
           ) : null}
         </p>

@@ -29,7 +29,7 @@ import { useKeptTrainGame } from "./trainStore";
 import { useTrainComputer } from "./useTrainComputer";
 import { PlayingNow } from "@/components/layout/PlayingNow";
 import { partyScreenWords, trainWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { seatedName } from "@/lib/party/partyNames";
 
 /**
@@ -47,7 +47,7 @@ import { seatedName } from "@/lib/party/partyNames";
  * shows no hand at all, and plays itself (`useTrainComputer`).
  */
 export function TrainGame({ appearance, gameHref, online }: PartyTableGameProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PARTY_COPY = partyScreenWords(say.locale);
   const TRAIN_COPY = trainWords(say.locale);
   const hydrated = useHydrated();
@@ -199,7 +199,7 @@ export function TrainGame({ appearance, gameHref, online }: PartyTableGameProps)
  * drawn while it is up.
  */
 function TrainCover({ game, onReveal }: { game: TrainGameState; onReveal: () => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const TRAIN_COPY = trainWords(say.locale);
   const name = seatedName(game, game.toPlay, say);
   return (

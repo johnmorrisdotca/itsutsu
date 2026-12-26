@@ -6,10 +6,8 @@ import { useEffect, useMemo, useState, type CSSProperties, type ReactNode } from
 import { decodeLayout, flowOfGame, gameCode, hintFor, isGameSolved, newGame, turnAt, turnedToFaceAt, type Game } from "@johnmorrisdotca/suido";
 import { SUIDO_FIT, type SuidoView, type SuidoViewer } from "@johnmorrisdotca/suido/draw";
 import { declaredTwists } from "@johnmorrisdotca/suido/levels-info";
-
 import { Paired } from "@/components/i18n/Paired";
-import { phraseWith } from "@/components/i18n/phraseWith";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT, PICK_WORD_CHIP } from "@/components/live/picker.constants";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG, PLAY_SURFACE, ROOM_FOR_THREE_LINES } from "@/components/ui/ui.constants";
 import { setUpPath } from "@/lib/gomoku/slugs";
@@ -136,7 +134,7 @@ export function SuidoSolve({
   /** The member's best solve of each level at this size, to open from its time. */
   bestSolves?: Record<number, string>;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const SUIDO_COPY = suidoWords(say.locale).copy;
   const hydrated = useHydrated();
   const { kind, size, seed } = puzzle;
@@ -205,13 +203,13 @@ export function SuidoSolve({
       ? undefined
       : {
           next: onwardTo === null ? null : { href: onwardPath(onwardTo), label: nextLevelLabel(level, onwardTo, say) },
-          all: { href: suidoLevelsPath(size, set), label: say.say("pset.mine.allLevels") },
+          all: { href: suidoLevelsPath(size, set), label: say("pset.mine.allLevels") },
         };
   const count = big ? SUIDO_BIG_LEVEL_COUNT : suidoLevelCount(size);
   const asked =
     level === null ? undefined : (
       <>
-        {suidoSizeWord(size)} · {say.say(big ? "puzzle.level.big" : "puzzle.level.number", { number: String(level) })} <span className="text-xs">{say.say("pmaze.ofCount", { count: String(count) })}</span>
+        {suidoSizeWord(size)} · {say(big ? "puzzle.level.big" : "puzzle.level.number", { number: String(level) })} <span className="text-xs">{say("pmaze.ofCount", { count: String(count) })}</span>
       </>
     );
   const levelRow = level === null ? undefined : big ? suidoBigBoardRow(level) : suidoLevelsLoaded(size) ? suidoLevelsAt(size)[level - 1] : undefined;
@@ -227,14 +225,14 @@ export function SuidoSolve({
     return (
       <section className={`${PLAY_SURFACE} flex flex-col gap-4`} data-testid="puzzle-play" data-kind={kind} data-seed={seed} data-level={level} {...readyMark(hydrated)}>
         <p className="text-sm" data-testid="suido-shut">
-          {say.say("pmaze.shut", { level: String(level), size: suidoSizeWord(size), block: String(block - 1), first: String(from), last: String(to) })}
+          {say("pmaze.shut", { level: String(level), size: suidoSizeWord(size), block: String(block - 1), first: String(from), last: String(to) })}
         </p>
         <p className="flex flex-wrap gap-2">
           <Link href={onwardPath(first)} className={`${BUTTON_BASE} ${BUTTON_QUIET}`} data-testid="suido-shut-first">
-            {say.say("pmaze.playFirst", { level: String(first) })}
+            {say("pmaze.playFirst", { level: String(first) })}
           </Link>
           <Link href={suidoLevelsPath(size, set)} className={`${BUTTON_BASE} ${BUTTON_QUIET}`}>
-            {say.say("pset.mine.allLevels")}
+            {say("pset.mine.allLevels")}
           </Link>
         </p>
       </section>
@@ -256,8 +254,8 @@ export function SuidoSolve({
         <div className="flex flex-col gap-2" data-testid="suido-solved-view">
           <p className="text-sm">
             {solvedHere[level] === undefined
-              ? say.say("puzzle.press.solved")
-              : phraseWith(say.say("puzzle.press.solvedBest"), { time: <SolveTime kind="suido" solveId={bestSolves[level] ?? null} elapsedMs={solvedHere[level]!} mine testId="suido-best-time" /> })}
+              ? say("puzzle.press.solved")
+              : say.rich("puzzle.press.solvedBest", { time: () => <SolveTime kind="suido" solveId={bestSolves[level] ?? null} elapsedMs={solvedHere[level]!} mine testId="suido-best-time" /> })}
           </p>
           <div className="flex flex-wrap gap-2">
             {onward.next === null ? null : (
@@ -269,7 +267,7 @@ export function SuidoSolve({
               {onward.all.label}
             </Link>
             <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET}`} onClick={() => setReviewing(false)} data-testid="suido-play-again">
-              {say.say("puzzle.press.playAgain")}
+              {say("puzzle.press.playAgain")}
             </button>
           </div>
         </div>

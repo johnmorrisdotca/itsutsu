@@ -1,10 +1,9 @@
 "use client";
 
 import { useState } from "react";
-
 import { Paired } from "@/components/i18n/Paired";
 import { SECTION_TITLE } from "@/components/ui/ui.constants";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 import { setUpCopy } from "./live.constants";
 import { ANSWER_BODY_GAP, ANSWER_PART, ANSWER_SPREAD } from "./picker.constants";
@@ -62,7 +61,7 @@ export function SetUpFold({
   place,
   children,
 }: SetUpFoldProps) {
-  const SET_UP_COPY = setUpCopy(useSpeaker());
+  const SET_UP_COPY = setUpCopy(usePageTranslations());
   const [open, setOpen] = useState(openInitially);
 
   return (

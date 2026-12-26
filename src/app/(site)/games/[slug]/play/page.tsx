@@ -22,9 +22,9 @@ import { gameCopyOf } from "@/lib/catalogue/gameKeys";
 import { casualKindFor, gamePath, housekiKindFor, puzzleFor, variantFor } from "@/lib/gomoku/slugs";
 import { puzzleForAddress } from "@/lib/catalogue/settingAddress";
 import { variantCopy } from "@/lib/gomoku/variantCopy";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { SITE_NAME } from "@/lib/i18n/siteName";
-import { weave } from "@/lib/i18n/weave";
+
 import { pairedText } from "@/lib/gomoku/seatWords";
 import { rulesPageFor } from "@/lib/learn/rulesPage";
 import { BoardMasthead } from "@/components/board/BoardMasthead";
@@ -33,9 +33,9 @@ import { GameTrailNav } from "@/components/games/GameTrail";
 export async function generateMetadata({ params }: PageProps<"/games/[slug]/play">): Promise<Metadata> {
   const { slug } = await params;
   const puzzle = puzzleFor(slug);
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const copy = gameCopyOf(variantFor(slug) ?? puzzle ?? casualKindFor(slug) ?? housekiKindFor(slug) ?? "", say.locale);
-  return { title: copy === null ? say.say("gamepages.games") : say.say("gamepages.playGame", { game: say.pairName(copy.label, copy.kanji).text }) };
+  return { title: copy === null ? say("gamepages.games") : say("gamepages.playGame", { game: say.pairName(copy.label, copy.kanji).text }) };
 }
 
 /**
@@ -62,7 +62,7 @@ async function PlayPage({ params, searchParams }: PageProps<"/games/[slug]/play"
   if (houseki !== null) return <HousekiPlayPage kind={houseki} request={housekiRequestOf(houseki, query)} />;
   const variant = variantFor(slug);
   if (variant === null) notFound();
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const copy = variantCopy(variant, say.locale);
   const rules = rulesPageFor(variant, say);
   const siblings = siblingsOf(variant);
@@ -80,10 +80,10 @@ async function PlayPage({ params, searchParams }: PageProps<"/games/[slug]/play"
       {/* Just the board's header (`BoardMasthead`), drawn only in that mode. */}
       <div data-bare-only>
         <BoardMasthead
-          story={{ kind: say.say("gamepages.practiceBoard"), kanji: say.pairsWithKanji ? "試し打ち" : "", title: gameNameFor(variant, say), source: say.say("gamescreen.sourcePractice", { site: SITE_NAME }) }}
+          story={{ kind: say("gamepages.practiceBoard"), kanji: say.pairsWithKanji ? "試し打ち" : "", title: gameNameFor(variant, say), source: say("gamescreen.sourcePractice", { site: SITE_NAME }) }}
         />
       </div>
-      <GameTrailNav game={{ label: gameNameFor(variant, say), href: gamePath(variant) }} steps={[{ label: say.say("gamepages.practiceBoard") }]} />
+      <GameTrailNav game={{ label: gameNameFor(variant, say), href: gamePath(variant) }} steps={[{ label: say("gamepages.practiceBoard") }]} />
       {/* The board and its sidebar at the size this reader keeps for this kind of screen (`BoardScaled`). */}
       <BoardScaled>
         <GameViewClient
@@ -110,8 +110,9 @@ async function PlayPage({ params, searchParams }: PageProps<"/games/[slug]/play"
             it is — rather than to a second board, which is where the reader
             already is.
           */}
-          {weave(say.say("gamepages.playFooter", { tagline: copy.tagline }), {
-            game: (
+          {say.rich("gamepages.playFooter", {
+            tagline: copy.tagline,
+            game: () => (
               <>
                 <Link href={gamePath(variant)} className="font-medium text-ink underline underline-offset-4">
                   {gameNameFor(variant, say)}
@@ -119,14 +120,13 @@ async function PlayPage({ params, searchParams }: PageProps<"/games/[slug]/play"
                 {say.pairsWithKanji ? <span className="font-mincho"> {copy.kanji}</span> : null}
               </>
             ),
-            // Over the board, not a page away from it: see `RulesModal`.
-            rules: <RulesModal rules={{ title: rules.title, kanji: rules.kanji, object: rules.object, board: rules.board, play: rules.play, house: rules.house }} />,
+            rules: () => <RulesModal rules={{ title: rules.title, kanji: rules.kanji, object: rules.object, board: rules.board, play: rules.play, house: rules.house }} />
           })}
         </p>
         <OpenSourceCredit game={variant} />
         {siblings !== null && siblings.games.length > 0 ? (
           <p data-testid="family-links">
-            {say.say("gamepages.alsoIn", { family: pairedText(say, siblings.family.title, siblings.family.kanji) })}{" "}
+            {say("gamepages.alsoIn", { family: pairedText(say, siblings.family.title, siblings.family.kanji) })}{" "}
             {siblings.games.map((game, i) => (
               <span key={game}>
                 {i > 0 ? " · " : ""}

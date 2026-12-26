@@ -5,11 +5,10 @@ import { TENKA_WRAP_TAG } from "./tenka.constants";
 import { chipRadius, chipWidth } from "./tenkaView";
 import type { TenkaWrapsProps } from "./tenka.types";
 import { tenkaWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { territoryName } from "./tenkaWords";
 
 /** A territory's name as a tag says it, without "The". */
-
 
 /**
  * WHERE THE WORLD WRAPS ROUND. The Bering Strait is the map's seam, so Alaska
@@ -22,7 +21,7 @@ import { territoryName } from "./tenkaWords";
  * the map panned from one edge to the other.
  */
 export function TenkaWraps({ game, scale, reach, dark, layer, onTerritory }: TenkaWrapsProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const TENKA_COPY = tenkaWords(say.locale);
   // Only the world wraps round (the Bering Strait); Europe has no edge to go off.
   const shapes = tenkaShapesFor(game);

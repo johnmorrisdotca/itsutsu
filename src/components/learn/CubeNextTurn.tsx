@@ -1,8 +1,7 @@
 "use client";
 
 import { WORDS, fill, moveName, movementText, movesNotation, rotationKeys, undoOf, type Guide, type KyuubuLanguage } from "@johnmorrisdotca/kyuubu";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BUTTON_BASE, BUTTON_QUIET, TAP_HEIGHT } from "@/components/ui/ui.constants";
 
 /**
@@ -34,7 +33,7 @@ export function CubeNextTurn({
   onTakeBack: () => void;
   onHide: () => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const language: KyuubuLanguage = say.locale === "ja" ? "ja" : "en";
   const words = WORDS[language];
   const next = guide.next;
@@ -48,7 +47,7 @@ export function CubeNextTurn({
   let how = "";
   if (next !== null) {
     if (last !== undefined) how = words.guideOffHow;
-    else if (next.rotation) how = fill(words.guideWholeHow, { key: next.moves.map(rotationKeys).join(" "), button: say.say("cubemethod.makeTurn") });
+    else if (next.rotation) how = fill(words.guideWholeHow, { key: next.moves.map(rotationKeys).join(" "), button: say("cubemethod.makeTurn") });
     else if (look) how = words.guideLook;
     else how = next.moves[0]?.turns === 2 ? words.guideDragHalf : words.guideDrag;
   }
@@ -89,11 +88,11 @@ export function CubeNextTurn({
         ) : null}
         {next !== null ? (
           <button type="button" className={button} onClick={onMake} data-testid="cube-next-make">
-            {say.say("cubemethod.makeTurn")}
+            {say("cubemethod.makeTurn")}
           </button>
         ) : null}
         <button type="button" className={button} onClick={onHide} data-testid="cube-next-hide">
-          {say.say("cubemethod.hideTurns")}
+          {say("cubemethod.hideTurns")}
         </button>
       </div>
     </div>

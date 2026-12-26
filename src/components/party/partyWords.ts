@@ -1,10 +1,11 @@
+import type { Say } from "@/lib/i18n/messages.types";
+import { translatorFor } from "@/lib/i18n/translations";
 import { playerNumberName } from "@/lib/gomoku/seatWords";
-import type { Speaker } from "@/lib/i18n/i18n";
 import type { Locale } from "@/lib/i18n/i18n.types";
 import { partyTable } from "@/lib/i18n/partyTables";
 import { trainSetLabel, trainSetName } from "@johnmorrisdotca/domino";
 import { PIECE_COLOURS } from "@/lib/pieces/pieceColours";
-import { speaker } from "@/lib/i18n/i18n";
+
 import { PARTY_TABLE_WORDS } from "@/lib/party/partyTableWords";
 import { GUNJIN_BOARDS } from "@/lib/party/gunjin/gunjin.constants";
 import { SUGOROKU_STRENGTH_LINES, SUGOROKU_STRENGTH_NAMES } from "@/lib/party/sugoroku/sugoroku.constants";
@@ -74,7 +75,7 @@ export function marbleLabel(marble: { label: string }, locale: Locale): string {
   const at = PARTY_MARBLES.findIndex((one) => one.label === marble.label);
   if (at >= 0) return marbleWords(locale)[at]?.label ?? marble.label;
   const chosen = Object.values(PIECE_COLOURS).find((one) => one.label === marble.label);
-  return chosen === undefined ? marble.label : speaker(locale).pairName(chosen.label, chosen.kanji).text;
+  return chosen === undefined ? marble.label : translatorFor(locale).pairName(chosen.label, chosen.kanji).text;
 }
 
 /** A Mexican Train set's name in the reader's language: "Double-twelve", or ダブルトゥエルブ (Domino's own words for it). */
@@ -83,6 +84,6 @@ export function trainSetShown(set: number, locale: Locale): string {
 }
 
 /** "Player 2, Blue" or "対局者2、青": a seat's name and its marble's colour, as a screen reader hears a name field. */
-export function seatColourName(say: Speaker, seat: number, marble: { label: string }): string {
-  return say.say("party.seatColour", { player: playerNumberName(say, seat + 1), colour: marbleLabel(marble, say.locale) });
+export function seatColourName(say: Say, seat: number, marble: { label: string }): string {
+  return say("party.seatColour", { player: playerNumberName(say, seat + 1), colour: marbleLabel(marble, say.locale) });
 }

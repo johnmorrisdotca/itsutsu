@@ -1,14 +1,14 @@
 "use client";
+import type { Say } from "@/lib/i18n/messages.types";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
 import type { SizeProgress } from "@/lib/puzzles/meikyuu/completion";
 import { meikyuuSolidOf, meikyuuTallShape } from "@/lib/puzzles/meikyuu/sizes";
 
 import { meikyuuWords } from "./mazeWords";
 
 /** What a size is called in a row of progress: "Small", "6×9" for a tall size (the section says it is tall), and "Cube" for a solid's (the set-up says which step). */
-export function progressName(size: number, label: (size: number) => string, say: Speaker): string {
+export function progressName(size: number, label: (size: number) => string, say: Say): string {
   const solid = meikyuuSolidOf(size);
   if (solid !== null) {
     const named = meikyuuWords(say.locale).solid[solid.kind];
@@ -25,7 +25,7 @@ export function progressName(size: number, label: (size: number) => string, say:
  * drawn at the share done with the figures beside it for anybody who cannot see the bar. `holds` is how many rows' room to keep.
  */
 export function MeikyuuProgress({ rows, label, className = "", holds = 0 }: { rows: readonly SizeProgress[]; label: (size: number) => string; className?: string; holds?: number }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const words = meikyuuWords(say.locale).progress;
   return (
     <ul className={`flex w-full flex-col gap-1.5 ${className}`} aria-label={words.legend} data-testid="meikyuu-progress">

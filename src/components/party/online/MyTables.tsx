@@ -14,10 +14,9 @@ import { tablePath } from "@/lib/party/online/onlinePaths";
 import type { MyTable } from "@/lib/party/online/server/myTables";
 import type { NameTag } from "@/lib/xp/nameTag.types";
 import { onlineWords } from "@/components/party/partyWords";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { playerNumberName } from "@/lib/gomoku/seatWords";
 import { onlineSeatName } from "./onlineSeatName";
-
 
 /**
  * THE PARTY TABLES A MEMBER SITS AT ON SEVERAL DEVICES, on My games: under
@@ -32,7 +31,7 @@ import { onlineSeatName } from "./onlineSeatName";
  * An empty panel keeps its heading and says so.
  */
 export async function MyTables({ tables, finished, tags }: { tables: readonly MyTable[]; finished: boolean; tags: ReadonlyMap<string, NameTag> }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   const heading = finished ? ONLINE_COPY.myFinishedHeading : ONLINE_COPY.myHeading;
   return (
@@ -58,7 +57,7 @@ export async function MyTables({ tables, finished, tags }: { tables: readonly My
 
 /** One table on My games: under Going, how it stands; on Completed, among every other kind of finished game (`completed.ts`), how it went. */
 export async function TableRow({ table, finished, tags }: { table: MyTable; finished: boolean; tags: ReadonlyMap<string, NameTag> }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   const href = tablePath(table.game, table.id);
   const toPlay = table.toPlay === null ? undefined : table.seats[table.toPlay];
@@ -71,7 +70,7 @@ export async function TableRow({ table, finished, tags }: { table: MyTable; fini
       data-your-move={table.yourMove ? "true" : undefined}
       data-result={table.result ?? undefined}
     >
-      <Link href={href} data-card-link="" className="absolute inset-0 rounded-lg" aria-label={say.say("party.online.openTable")} />
+      <Link href={href} data-card-link="" className="absolute inset-0 rounded-lg" aria-label={say("party.online.openTable")} />
       <GameThumb variant={table.game} size="small" />
       <span className="flex min-w-0 flex-1 basis-48 flex-col gap-0.5">
         <span className="truncate font-medium">
@@ -107,7 +106,7 @@ export async function TableRow({ table, finished, tags }: { table: MyTable; fini
               ? ONLINE_COPY.myYourMove
               : toPlay?.kind === ONLINE_SEAT_KINDS.open
                 ? ONLINE_COPY.myOpen
-                : ONLINE_COPY.myTheirMove(toPlay === undefined ? say.say("party.online.nextPlayer") : onlineSeatName(toPlay, say.say("party.online.nextPlayer"), ONLINE_COPY.computerSeat))}
+                : ONLINE_COPY.myTheirMove(toPlay === undefined ? say("party.online.nextPlayer") : onlineSeatName(toPlay, say("party.online.nextPlayer"), ONLINE_COPY.computerSeat))}
         </span>
       </span>
       <span className="ml-auto flex shrink-0 items-center gap-2">

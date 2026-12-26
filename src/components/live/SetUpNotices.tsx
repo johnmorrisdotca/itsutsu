@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { stoneName } from "@/lib/gomoku/seatWords";
 import { variantName } from "@/lib/gomoku/variantCopy";
 
@@ -31,7 +30,7 @@ export function SetUpNotices({
   dropped,
   variant,
 }: SetUpNoticesProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const SET_UP_COPY = setUpCopy(say);
   return (
     <>
@@ -51,7 +50,7 @@ export function SetUpNotices({
       {again !== null ? (
         <p className="text-xs text-moss" data-testid="set-up-again">
           {repeat
-            ? SET_UP_COPY.againHint(chosenName ?? say.say("live.them"), stoneName(say, again.colour))
+            ? SET_UP_COPY.againHint(chosenName ?? say("live.them"), stoneName(say, again.colour))
             : sameOpponent
               ? SET_UP_COPY.againChanged
               : SET_UP_COPY.againElsewhere(again.opponent.name, chosenName)}
@@ -61,7 +60,7 @@ export function SetUpNotices({
         <p className="text-xs text-moss" data-testid="set-up-fork">
           {fork.alone
             ? say.sentences([say.sentence(SET_UP_COPY.fork(fork.move)), SET_UP_COPY.forkAlone])
-            : SET_UP_COPY.forkHint(fork.move, opponent?.name ?? say.say("live.sameOpponent"))}
+            : SET_UP_COPY.forkHint(fork.move, opponent?.name ?? say("live.sameOpponent"))}
         </p>
       ) : null}
       {again === null && fork === null && opponent !== null ? (

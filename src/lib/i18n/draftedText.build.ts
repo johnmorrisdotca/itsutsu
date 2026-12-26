@@ -2,8 +2,6 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 import type { DraftLocale } from "./copyLocale";
-import type { Dictionary } from "./dictionaries";
-import type { DraftedPhrase } from "./dictionaries/ja.drafted.constants";
 import type { JaCopyText } from "./jaText.types";
 import { textOf } from "./jaText.build";
 
@@ -33,7 +31,7 @@ export function draftedText(locale: DraftLocale) {
     }
   }
 
-  const { phrases, levels, awards, importedVolumes, attribution, families, alsoListed, secondStone, labels, ...copy } = fields;
+  const { levels, awards, importedVolumes, attribution, families, alsoListed, secondStone, labels, ...copy } = fields;
   const stripBack = ({ back, ...row }: Fields) => {
     if (typeof back !== "string" || !back.trim()) throw new Error("Missing English back-translation");
     return row;
@@ -53,10 +51,7 @@ export function draftedText(locale: DraftLocale) {
     alsoListed: rows(alsoListed, (row) => row.why),
     secondStone: rows(secondStone, (row) => row.label),
   };
-  const drafted = phrases as Record<keyof Dictionary, DraftedPhrase & { where?: string }>;
   return {
-    drafted,
-    phrases: Object.fromEntries(Object.entries(drafted).map(([key, row]) => [key, row.text])) as Dictionary,
     copy: { ...(textOf(domain) as JaCopyText), labels: rows(labels ?? {}, (row) => stripBack(row).text) as Record<string, string> },
   };
 }

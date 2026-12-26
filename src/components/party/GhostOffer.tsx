@@ -5,7 +5,7 @@ import { GHOST_PHASE } from "@/lib/party/superghost/superghost";
 
 import { useKeptGhostGame } from "./ghostStore";
 import { ghostWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * THE PLAY BUTTON on Superghost's own page and its rules page, under the picture as
@@ -14,7 +14,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * (`GameInProgressOffer`).
  */
 export function GhostOffer({ href }: { href: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GHOST_COPY = ghostWords(say.locale);
   const [game, keep] = useKeptGhostGame();
   const going = game !== undefined && game !== null && game.phase !== GHOST_PHASE.finished;

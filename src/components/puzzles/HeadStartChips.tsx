@@ -1,7 +1,6 @@
 "use client";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT, PICK_WORD_CHIP } from "@/components/live/picker.constants";
 import { HEAD_START_DISPLAY } from "@/lib/gomoku/headStartWords";
 import { offersHeadStart } from "@/lib/puzzles/gomoji/headStart";
@@ -38,10 +37,10 @@ export function HeadStartChips({
   /** A Sakasa chosen (`backwards.ts`): every letter is to be avoided already, so a head start would only take letters away. */
   backwards?: boolean;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const offered = offersHeadStart(kind, level) && !dodge && !backwards;
   // As many as the word has (`headStartKeys`): the size chosen above.
-  const unit = say.say(kind === "gomojiKana" ? "pword.headStart.kana" : "pword.headStart.letters");
+  const unit = say(kind === "gomojiKana" ? "pword.headStart.kana" : "pword.headStart.letters");
   return (
     <>
       <div className="grid grid-cols-3 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say.pairName(HEAD_START_DISPLAY.label, HEAD_START_DISPLAY.kanji).text} data-testid="puzzle-head-start">
@@ -59,21 +58,21 @@ export function HeadStartChips({
             {each ? (
               <Paired en={HEAD_START_DISPLAY.label} kanji={HEAD_START_DISPLAY.kanji} kanjiClassName="opacity-70" />
             ) : (
-              <Paired en={say.say("pword.headStart.off")} kanji="無" kanjiClassName="opacity-70" inReadersLanguage />
+              <Paired en={say("pword.headStart.off")} kanji="無" kanjiClassName="opacity-70" inReadersLanguage />
             )}
           </button>
         ))}
       </div>
       <p className="min-h-8 text-xs text-muted" data-testid="puzzle-head-start-blurb">
         {dodge
-          ? say.say("pword.headStart.dodge")
+          ? say("pword.headStart.dodge")
           : backwards
-          ? say.say("pword.headStart.backwards")
+          ? say("pword.headStart.backwards")
           : !offered
-          ? say.say("pword.headStart.notEasy")
+          ? say("pword.headStart.notEasy")
           : chosen
-            ? say.say("pword.headStart.chosen", { count: String(size), unit, which: say.say(words === 4 ? "pword.headStart.whichFour" : words === 2 ? "pword.headStart.whichTwo" : "pword.headStart.whichOne"), points: String(POINTS_A_HELP) })
-            : say.say("pword.headStart.nothing")}
+            ? say("pword.headStart.chosen", { count: String(size), unit, which: say(words === 4 ? "pword.headStart.whichFour" : words === 2 ? "pword.headStart.whichTwo" : "pword.headStart.whichOne"), points: String(POINTS_A_HELP) })
+            : say("pword.headStart.nothing")}
       </p>
     </>
   );

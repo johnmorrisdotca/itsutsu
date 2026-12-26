@@ -9,7 +9,7 @@ import { MarbleChip } from "./MarbleChip";
 import { TrainComputerMark } from "./TrainComputerMark";
 import { trainWords } from "@/components/party/partyWords";
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { seatedName } from "@/lib/party/partyNames";
 
 /**
@@ -18,7 +18,7 @@ import { seatedName } from "@/lib/party/partyNames";
  * tiles), and each total so far, lowest best. The player to move is marked.
  */
 export function TrainScores({ game }: { game: TrainGame }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const TRAIN_COPY = trainWords(say.locale);
   const totals = trainTotals(game);
   return (
@@ -56,7 +56,7 @@ export function TrainScores({ game }: { game: TrainGame }) {
  * face up now, as at a real table when the hands are counted.
  */
 export function TrainRoundOver({ game, onNext }: { game: TrainGame; onNext?: () => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const TRAIN_COPY = trainWords(say.locale);
   const result = game.results.at(-1);
   if (result === undefined) return null;
@@ -74,8 +74,8 @@ export function TrainRoundOver({ game, onNext }: { game: TrainGame; onNext?: () 
       <table className="w-full text-sm">
         <thead>
           <tr className="text-left text-xs text-muted">
-            <th className="py-1 font-normal">{say.say("party.train.colPlayer")}</th>
-            <th className="py-1 text-right font-normal">{say.say("party.train.colRound")}</th>
+            <th className="py-1 font-normal">{say("party.train.colPlayer")}</th>
+            <th className="py-1 text-right font-normal">{say("party.train.colRound")}</th>
             <th className="py-1 text-right font-normal">{TRAIN_COPY.total}</th>
           </tr>
         </thead>

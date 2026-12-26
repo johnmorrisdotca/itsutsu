@@ -9,7 +9,7 @@ import { MarbleChip } from "../MarbleChip";
 import { dieWidth } from "./diceWar.constants";
 import { DiceWarDie } from "./DiceWarDie";
 import { diceWarScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * THE TABLE OF A THROW, one row a player: their marble and name, the dice they
@@ -25,7 +25,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * the table itself, with nothing to press.
  */
 export function DiceWarBoard({ game }: { game: DiceWarGame }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const DICE_WAR_COPY = diceWarScreenWords(say.locale);
   const throwMade = lastThrow(game);
   const width = dieWidth(game.dice);

@@ -1,5 +1,5 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { GameName } from "@/components/games/GameName";
 import { PartyTableCard } from "@/components/party/PartyTableCard";
 
@@ -10,7 +10,7 @@ import { PAIR_GO_VARIANT, pairPlayerToMove } from "@/lib/gomoku/party/pairGo";
 import { passAndPlayPath } from "@/lib/gomoku/slugs";
 
 import { useKeptPairGo } from "./pairGoStore";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { pairGoWords } from "@/components/party/partyWords";
 
 /**
@@ -20,7 +20,7 @@ import { pairGoWords } from "@/components/party/partyWords";
  * the board for two and the Chinese Checkers table. Only while it is going.
  */
 export function PairGoCard() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PAIR_GO_COPY = pairGoWords(say.locale);
   const [game] = useKeptPairGo();
   if (game === undefined || game === null || game.state.status !== GAME_STATUS.playing) return null;
@@ -28,8 +28,8 @@ export function PairGoCard() {
   const { moves, settings } = game.state;
   return (
     <PartyTableCard thumb={PAIR_GO_VARIANT} heading={PAIR_GO_COPY.card} href={passAndPlayPath(PAIR_GO_VARIANT)} resume={PAIR_GO_COPY.resume} testId="pairgo-game" continueTestId="pairgo-game-continue" flow={false}>
-      <GameName variant={PAIR_GO_VARIANT} />{say.say("party.pairgo.cardTeams")} · {boardWords(settings.variant, settings.size, say)} · {say.count("count.move", moves.length)}
-      {toMove !== null ? say.say("party.pairgo.cardToPlay", { name: toMove.name, colour: stoneName(say, toMove.stone) }) : ""}
+      <GameName variant={PAIR_GO_VARIANT} />{say("party.pairgo.cardTeams")} · {boardWords(settings.variant, settings.size, say)} · {say("count.move", { ...countValues(say.locale, moves.length) })}
+      {toMove !== null ? say("party.pairgo.cardToPlay", { name: toMove.name, colour: stoneName(say, toMove.stone) }) : ""}
     </PartyTableCard>
   );
 }

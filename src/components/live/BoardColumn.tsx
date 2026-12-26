@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 import { BoardFocus } from "@/components/board/BoardFocus";
 import type { BoardStory } from "@/components/board/board.types";
@@ -62,7 +62,7 @@ export function BoardColumn({
   story: BoardStory;
   children: ReactNode;
 }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   const hydrated = useHydrated();
   const column = useRef<HTMLDivElement>(null);
   const [room, setRoom] = useState<number | null>(null);
@@ -100,7 +100,7 @@ export function BoardColumn({
       {...readyMark(hydrated)}
     >
       {/* The board and the controls for the move being made, openable on their own (`BoardFocus`). */}
-      <BoardFocus label={say.say("replay.boardLabel")} layout="flex w-full flex-col gap-2" story={story}>
+      <BoardFocus label={say("replay.boardLabel")} layout="flex w-full flex-col gap-2" story={story}>
         {children}
       </BoardFocus>
     </div>

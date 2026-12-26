@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "@/components/ui/Link";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { YourTurnBadge } from "@/components/mine/YourTurnBadge";
 import { BUTTON_BASE, BUTTON_STRONG, TAP_HEIGHT } from "@/components/ui/ui.constants";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
@@ -114,7 +114,7 @@ function currentHref(pathname: string): string | null {
 /** The site's sections, with the one the reader is in underlined. */
 export function NavLinks() {
   const pathname = useSitePathname();
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   const here = currentHref(pathname);
   return (
     <>
@@ -163,7 +163,7 @@ export function NavLinks() {
                 decision, not a reversal of it — what he took out of the bar was
                 two scripts at once, and there is still only ever one here.
               */}
-              {say.say(item.phrase)}
+              {say(item.phrase)}
               {/* The count of games waiting on you belongs beside the page that
                   holds them, not beside the one that starts new ones. */}
               {item.href === "/play" ? <YourTurnBadge /> : null}
@@ -185,7 +185,7 @@ export function NavLinks() {
         data-testid="nav-new-game"
         data-quiet-in-play
       >
-        {say.say("nav.newGame")}
+        {say("nav.newGame")}
       </Link>
     </>
   );

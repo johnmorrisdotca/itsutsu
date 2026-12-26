@@ -6,11 +6,11 @@ import { SiteHeader } from "@/components/layout/SiteHeader";
 import { CubeMethodGuide } from "@/components/learn/CubeMethodGuide";
 import Link from "@/components/ui/Link";
 import { PANEL_CLASS } from "@/components/ui/ui.constants";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { cubeGuideCopy } from "@/lib/learn/cubeMethod";
 
 export async function generateMetadata() {
-  return { title: (await currentSpeaker()).say("learn.cubePageTitle") };
+  return { title: (await currentTranslations())("learn.cubePageTitle") };
 }
 
 /**
@@ -21,7 +21,7 @@ export async function generateMetadata() {
  * as all of Learn is (`OPEN_PATTERNS` in `src/proxy.ts`): it names no member.
  */
 export default async function CubeGuidePage() {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const CUBE_GUIDE_COPY = cubeGuideCopy(say);
   return (
     <Page>
@@ -33,7 +33,7 @@ export default async function CubeGuidePage() {
         crumb={
           <>
             <Link href="/learn" className="underline-offset-2 hover:underline">
-              {say.say("learn.crumb")}
+              {say("learn.crumb")}
             </Link>{" "}
             / {CUBE_GUIDE_COPY.title}
           </>

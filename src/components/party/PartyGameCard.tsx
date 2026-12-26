@@ -1,5 +1,5 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { GameName } from "@/components/games/GameName";
 import { PartyTableCard } from "@/components/party/PartyTableCard";
 
@@ -9,7 +9,7 @@ import { passAndPlayPath } from "@/lib/gomoku/slugs";
 
 import { MarbleChip } from "./MarbleChip";
 import type { PartyRaceKind } from "./party.types";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { partyScreenWords } from "@/components/party/partyWords";
 
 /**
@@ -21,16 +21,16 @@ import { partyScreenWords } from "@/components/party/partyWords";
  * one has nothing left to come back to.
  */
 export function PartyGameCard<S extends PartyRaceState, C extends number>({ kind }: { kind: PartyRaceKind<S, C> }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PARTY_COPY = partyScreenWords(say.locale);
   const [game] = kind.useKept();
   if (game === undefined || game === null || game.status !== PARTY_STATUS.playing) return null;
   const variant = kind.rules.variant;
   return (
     <PartyTableCard thumb={variant} heading={PARTY_COPY.card} href={passAndPlayPath(variant)} resume={PARTY_COPY.resume} dataVariant={variant}>
-      <GameName variant={variant} /> · {say.count("count.player", game.players.length)} · {say.count("count.move", game.moves.length)} ·
+      <GameName variant={variant} /> · {say("count.player", { ...countValues(say.locale, game.players.length) })} · {say("count.move", { ...countValues(say.locale, game.moves.length) })} ·
       <MarbleChip player={game.toPlay} />
-      {say.say("party.toPlay", { name: partyPlayerName(game.players, game.toPlay, say) })}
+      {say("party.toPlay", { name: partyPlayerName(game.players, game.toPlay, say) })}
     </PartyTableCard>
   );
 }

@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "@/components/ui/Link";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 
 import { PLAY_BUTTON } from "@/components/ui/ui.constants";
 
@@ -19,10 +19,10 @@ import { PLAY_BUTTON } from "@/components/ui/ui.constants";
  * chosen on the set-up screen, not here.
  */
 export function PlayButton({ href, testId = "game-set-up", label }: { href: string; testId?: string; /** Said in the reader's language where the page is translated. */ label?: string }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   return (
     <Link href={href} className={PLAY_BUTTON} data-testid={testId}>
-      {label ?? say.say("gamepages.playButton")}
+      {label ?? say("gamepages.playButton")}
     </Link>
   );
 }

@@ -1,8 +1,7 @@
 "use client";
 
 import { memo } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { cellLabel } from "@/lib/puzzles/cellLabel";
 import { CELL_BLOCKED, CELL_BRIDGE } from "@johnmorrisdotca/tsunagi";
 import { portalMark } from "@johnmorrisdotca/tsunagi/draw";
@@ -41,27 +40,27 @@ export const TsunagiCell = memo(function TsunagiCell({
   size: number;
   onLink: (portal: number | null) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const box = { position: "absolute", left: `${left}%`, top: `${top}%`, width: `${share}%`, height: `${share}%` } as const;
   // A ghost of the far edge is the real cell a finger is on, drawn faded, and nothing to read twice.
   if (ghost) return <div style={box} data-ghost={at} aria-hidden="true" />;
   const what =
     cell >= 0
-      ? say.say("pmaze.tsunagi.cell.marble", { n: String(cell + 1) })
+      ? say("pmaze.tsunagi.cell.marble", { n: String(cell + 1) })
       : owner >= 0
-        ? say.say("pmaze.tsunagi.cell.line", { n: String(owner + 1) })
+        ? say("pmaze.tsunagi.cell.line", { n: String(owner + 1) })
         : cell === CELL_BLOCKED
-          ? say.say("pmaze.tsunagi.cell.blocked")
+          ? say("pmaze.tsunagi.cell.blocked")
           : cell === CELL_BRIDGE
-            ? say.say("pmaze.tsunagi.cell.bridge")
-            : say.say("pmaze.tsunagi.cell.empty");
+            ? say("pmaze.tsunagi.cell.bridge")
+            : say("pmaze.tsunagi.cell.empty");
   const label = cellLabel(
     say,
     Math.floor(at / size),
     at % size,
     what,
-    ...(waypoint < 0 ? [] : [say.say("pmaze.tsunagi.cell.waypoint", { n: String(waypoint + 1) })]),
-    ...(portal < 0 ? [] : [say.say("pmaze.tsunagi.cell.portal", { mark: portalMark(portal) })]),
+    ...(waypoint < 0 ? [] : [say("pmaze.tsunagi.cell.waypoint", { n: String(waypoint + 1) })]),
+    ...(portal < 0 ? [] : [say("pmaze.tsunagi.cell.portal", { mark: portalMark(portal) })]),
   );
   return (
     <div

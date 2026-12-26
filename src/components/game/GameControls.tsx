@@ -5,8 +5,8 @@ import { pointName } from "@/lib/gomoku/notation";
 import { canChooseColour, canExtendOpening, seatToPlay } from "@/lib/gomoku/engine";
 import { GAME_STATUS, SEATS, STONES, VARIANT_SPECS } from "@/lib/gomoku/gomoku.constants";
 import { seatName, stoneName } from "@/lib/gomoku/seatWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import { weave } from "@/lib/i18n/weave";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
+
 import { EndGameButton, GameEnding, NewGameButton } from "@/components/play/GameEnding";
 import { gameEndingCopy } from "@/components/play/gameEnding.constants";
 import { Button } from "@/components/ui/Controls";
@@ -19,7 +19,7 @@ import type { GamePanelProps } from "./game.types";
 
 /** Which colour the next stone will be, in the games where the mover chooses. */
 function ColourChooser({ session, actions }: GamePanelProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   if (session.placing === null || session.state.status !== "playing") return null;
   return (
@@ -44,7 +44,7 @@ function ColourChooser({ session, actions }: GamePanelProps) {
  * and in swap2 the option of laying two more stones instead.
  */
 function OpeningChoice({ session, actions }: GamePanelProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   const { state, names } = session;
   if (!canChooseColour(state) || session.reviewing) return null;
@@ -78,7 +78,7 @@ function OpeningChoice({ session, actions }: GamePanelProps) {
 
 /** What the engine suggested, once a hint has been spent on this position. */
 function HintLine({ session }: Pick<GamePanelProps, "session">) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const { hint, state } = session;
   if (hint === null) return null;
 
@@ -86,21 +86,21 @@ function HintLine({ session }: Pick<GamePanelProps, "session">) {
   const shown = say.pairName(label, kanji);
   return (
     <p className="text-xs text-moss" data-testid="hint-line">
-      {weave(say.say("gamescreen.hintLine"), {
-        point: <span className="font-mono font-semibold">{pointName(state.settings.size, hint.point)}</span>,
-        label: (
+      {say.rich("gamescreen.hintLine", {
+        point: () => <span className="font-mono font-semibold">{pointName(state.settings.size, hint.point)}</span>,
+        label: () => (
           <>
             {shown.text}
             {shown.kanji === null ? null : <span className="opacity-70"> {shown.kanji}</span>}
           </>
-        ),
+        )
       })}
     </p>
   );
 }
 
 export function GameControls({ session, actions, computerSeat = null }: GamePanelProps & { /** The seat a computer holds at this board, or null when two people are playing. */ computerSeat?: Seat | null }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   const GAME_ENDING_COPY = gameEndingCopy(say);
   const { state, settings, hintsLeft, helpRequest } = session;
@@ -135,7 +135,7 @@ export function GameControls({ session, actions, computerSeat = null }: GamePane
           onClick={actions.undo}
           disabled={!session.canUndo}
           title={
-            state.settings.allowUndo ? undefined : say.say("gamescreen.undoOff")
+            state.settings.allowUndo ? undefined : say("gamescreen.undoOff")
           }
         >
           {GAME_COPY.undo.label}
@@ -234,13 +234,13 @@ export function GameControls({ session, actions, computerSeat = null }: GamePane
           data-testid="resize-proposal"
         >
           <p className="text-sm font-semibold">
-            {say.say(session.resizeProposal.direction === "grow" ? "gamescreen.resizeBigger" : "gamescreen.resizeSmaller", {
+            {say(session.resizeProposal.direction === "grow" ? "gamescreen.resizeBigger" : "gamescreen.resizeSmaller", {
               seat: seatName(say, session.resizeProposal.from),
               size: String(session.resizeProposal.size),
             })}
           </p>
           <p className="text-xs leading-snug opacity-85">
-            {say.say("gamescreen.resizeNote")}
+            {say("gamescreen.resizeNote")}
           </p>
           <div className="flex gap-2">
             <Button onClick={actions.acceptResize} strong data-testid="accept-resize">
@@ -285,7 +285,7 @@ export function GameControls({ session, actions, computerSeat = null }: GamePane
             data-testid="help-request"
           >
             <p className="text-sm font-semibold">
-              {say.say("gamescreen.helpFor", { seat: seatName(say, helpRequest === "one" ? "two" : "one"), message: GAME_COPY.helpWaiting })}
+              {say("gamescreen.helpFor", { seat: seatName(say, helpRequest === "one" ? "two" : "one"), message: GAME_COPY.helpWaiting })}
             </p>
             <Button onClick={actions.cancelHelp}>{GAME_COPY.cancelHelp.label}</Button>
           </div>

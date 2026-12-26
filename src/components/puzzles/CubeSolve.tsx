@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { setUpPath } from "@/lib/gomoku/slugs";
 import { EndGameButton, GameEnding, NewGameLink } from "@/components/play/GameEnding";
 import { ENDINGS } from "@/components/play/gameEnding.constants";
@@ -54,7 +53,7 @@ export function CubeSolve({
    */
   animateScramble?: boolean;
 }) {
-  const CUBE_COPY = cubeCopy(useSpeaker().locale);
+  const CUBE_COPY = cubeCopy(usePageTranslations().locale);
   const hydrated = useHydrated();
   const n = puzzle.size;
   // A kept run's turns are made at once, not played out again.

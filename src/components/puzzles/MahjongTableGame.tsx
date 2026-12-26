@@ -1,9 +1,7 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
 import { useRouter } from "next/navigation";
-import type { Speaker } from "@/lib/i18n/i18n";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import { phraseWith } from "@/components/i18n/phraseWith";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
 import { ResultMark } from "@/components/game/ResultMark";
 import { RESULT_MARKS } from "@/components/game/resultMark.constants";
@@ -54,7 +52,7 @@ import { PlayingNow } from "@/components/layout/PlayingNow";
  * points, no leaderboard, no XP.
  */
 export function MahjongTableGame({ puzzle, players, appearance = DEFAULT_APPEARANCE }: { puzzle: Puzzle; players: number; appearance?: Appearance }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const MAHJONG_COPY = mahjongCopy(say.locale);
   const hydrated = useHydrated();
   const router = useRouter();
@@ -89,7 +87,7 @@ export function MahjongTableGame({ puzzle, players, appearance = DEFAULT_APPEARA
     return (
       <section className={`${PLAY_SURFACE} flex flex-col gap-4`} data-testid="mahjong-table" data-stage="names" {...readyMark(hydrated)}>
         <h2 className={SECTION_HEADING}>
-          <Paired en={say.say("pcard.mj.playersAria")} kanji="席" kanjiClassName="text-sm font-normal opacity-70" inReadersLanguage />
+          <Paired en={say("pcard.mj.playersAria")} kanji="席" kanjiClassName="text-sm font-normal opacity-70" inReadersLanguage />
         </h2>
         <p className="text-sm text-muted">{MAHJONG_COPY.tableLead}</p>
         <MahjongTableNames
@@ -161,20 +159,22 @@ export function MahjongTableGame({ puzzle, players, appearance = DEFAULT_APPEARA
           </strong>
         ) : (
           <>
-            {phraseWith(say.say(computerTurn ? "pcard.mj.turnComputer" : "pcard.mj.turn"), { name: <strong>{mahjongSeatName(say, table.seats, state.turn)}</strong> })}{" "}
+            {say.rich(computerTurn ? "pcard.mj.turnComputer" : "pcard.mj.turn", { name: () => <strong>{mahjongSeatName(say, table.seats, state.turn)}</strong> })}{" "}
           </>
         )}{" "}
         {last === undefined ? null : (
           <span className="inline-flex items-center gap-1 align-middle text-muted" data-testid="mahjong-table-last">
-            {phraseWith(say.say("pcard.mj.took", { name: mahjongSeatName(say, table.seats, last.seat), points: String(last.points) }), {
-              pair: (
+            {say.rich("pcard.mj.took", {
+              name: mahjongSeatName(say, table.seats, last.seat),
+              points: String(last.points),
+              pair: () => (
                 <>
                   <MahjongTileFace code={last.codes[0]} className="h-6" />
                   <MahjongTileFace code={last.codes[1]} className="h-6" />
                 </>
-              ),
+              )
             })}
-            {last.again && !state.over ? say.say("pcard.mj.again") : ""}
+            {last.again && !state.over ? say("pcard.mj.again") : ""}
           </span>
         )}
         {state.shuffledAfter !== null && state.shuffledAfter === state.taken.length && !state.over ? <span className="text-muted"> {MAHJONG_COPY.shuffled}</span> : null}
@@ -222,7 +222,7 @@ export function MahjongTableGame({ puzzle, players, appearance = DEFAULT_APPEARA
       ) : (
         <div className="flex flex-wrap items-center gap-2">
           <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET}`} onClick={undo} disabled={lastPerson < 0 || computerTurn} data-testid="mahjong-table-undo">
-            {say.say("puzzle.press.undo")}
+            {say("puzzle.press.undo")}
           </button>
           <EndTable onEnd={() => keep(null)} />
         </div>
@@ -232,31 +232,31 @@ export function MahjongTableGame({ puzzle, players, appearance = DEFAULT_APPEARA
   );
 }
 
-function winnersLine(table: AwaseTable, winners: readonly number[], say: Speaker): string {
+function winnersLine(table: AwaseTable, winners: readonly number[], say: Say): string {
   const names = winners.map((at) => mahjongSeatName(say, table.seats, at));
-  if (names.length === 1) return say.say("pcard.mj.wins", { name: names[0]! });
-  return say.say("pcard.mj.share", { names: inALine(say, names) });
+  if (names.length === 1) return say("pcard.mj.wins", { name: names[0]! });
+  return say("pcard.mj.share", { names: inALine(say, names) });
 }
 
 /** Ending the game for everybody, asked twice: it is forgotten, and the names screen comes back. */
 function EndTable({ onEnd }: { onEnd: () => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [asking, setAsking] = useState(false);
   if (!asking) {
     return (
       <button type="button" className="ml-auto text-sm text-muted underline underline-offset-2" onClick={() => setAsking(true)} data-testid="mahjong-table-end">
-        {say.say("pkumi.party.endGame")}
+        {say("pkumi.party.endGame")}
       </button>
     );
   }
   return (
     <span className="ml-auto flex flex-wrap items-center gap-2 text-sm">
-      {say.say("pcard.mj.endAsk")}
+      {say("pcard.mj.endAsk")}
       <button type="button" className={`${BUTTON_BASE} ${BUTTON_STRONG}`} onClick={onEnd} data-testid="mahjong-table-end-yes">
-        {say.say("pkumi.party.endYes")}
+        {say("pkumi.party.endYes")}
       </button>
       <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET}`} onClick={() => setAsking(false)}>
-        {say.say("pkumi.party.keepPlaying")}
+        {say("pkumi.party.keepPlaying")}
       </button>
     </span>
   );

@@ -11,7 +11,7 @@ import {
   pieceMoves,
 } from "@/lib/gomoku/engine";
 import { AskIfAway } from "@/components/game/AskIfAway";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { gameCopy } from "@/components/game/game.constants";
 import { PieceTray } from "@/components/game/PieceTray";
 import { useAdvanceToNextGame } from "./useAdvanceToNextGame";
@@ -88,7 +88,7 @@ export function SharedGame({
   poll = DEFAULT_POLL,
   keepsColour = false,
 }: SharedGameProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   const [error, setError] = useState<string | null>(null);
   // Mute this opponent's messages for this game only; remembered in this browser.
@@ -463,7 +463,6 @@ export function SharedGame({
       <div data-chrome className="contents">
         <GoHelp state={state} seat={seat} pending={pending} />
       </div>
-
 
       {/* Resigning, a wave across the board, muting, and who is opposite — see `SharedGameFooter`. */}
       <div data-chrome className="contents">

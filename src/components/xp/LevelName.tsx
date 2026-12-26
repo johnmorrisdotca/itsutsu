@@ -1,9 +1,7 @@
 "use client";
-
+import { translatorFor } from "@/lib/i18n/translations";
 import Link from "@/components/ui/Link";
-
 import { useLocale } from "@/components/i18n/LocaleProvider";
-import { speaker } from "@/lib/i18n/i18n";
 import type { Locale } from "@/lib/i18n/i18n.types";
 import { levelNameRow, levelPath, xpLevelKanji, xpLevelName } from "@/lib/xp/levelNames";
 
@@ -58,7 +56,7 @@ export function levelBadge(
   const name = xpLevelName(level, locale);
   const kanji = xpLevelKanji(level);
   /* For a reader of Japanese the name IS the kanji where the level has one, so pairing them would say it twice. */
-  const whole = kanji === "" || !speaker(locale).pairsWithKanji ? name : `${name} ${kanji}`;
+  const whole = kanji === "" || !translatorFor(locale).pairsWithKanji ? name : `${name} ${kanji}`;
 
   /*
    * The number is always shown and the NAME is what may be dropped, which is the
@@ -69,7 +67,7 @@ export function levelBadge(
   return {
     shown: compact ? `${level}` : `${level} · ${name}`,
     whole,
-    label: speaker(locale).say("xp.level.label", { level: String(level), name: whole }),
+    label: translatorFor(locale)("xp.level.label", { level: String(level), name: whole }),
     href: levelNameRow(level, locale) === null ? null : levelPath(level),
   };
 }

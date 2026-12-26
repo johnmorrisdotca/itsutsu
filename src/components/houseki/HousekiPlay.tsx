@@ -4,7 +4,7 @@ import { useCallback, useRef, useState } from "react";
 
 import type { Appearance } from "@/components/board/board.types";
 import { AskIfAway } from "@/components/game/AskIfAway";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
 import { PlayingNow } from "@/components/layout/PlayingNow";
 import { EndGameButton, GameEnding, NewGameLink } from "@/components/play/GameEnding";
@@ -54,7 +54,7 @@ function nextOf(kind: HousekiKind, request: HousekiRequest): HousekiRequest | nu
  * (`/api/houseki/win`). A lesson and a free game earn nothing and write nothing.
  */
 export function HousekiPlay({ kind, request, appearance }: { kind: HousekiKind; request: HousekiRequest; appearance: Appearance }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const hydrated = useHydrated();
   const save = useHousekiSave();
   const [run, setRun] = useState(0);
@@ -156,28 +156,28 @@ export function HousekiPlay({ kind, request, appearance }: { kind: HousekiKind; 
           <div ref={result} className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="houseki-result" data-result={phase} role="status">
             <h2 className={SECTION_HEADING} data-testid="houseki-result-title">
               {phase === "won"
-                ? say.say(request.kind === "lesson" ? "houseki.end.lessonDone" : "houseki.end.won", { what })
+                ? say(request.kind === "lesson" ? "houseki.end.lessonDone" : "houseki.end.won", { what })
                 : phase === "complete"
-                  ? say.say(request.kind === "daily" ? "houseki.end.dailyDone" : "houseki.end.gameOver")
+                  ? say(request.kind === "daily" ? "houseki.end.dailyDone" : "houseki.end.gameOver")
                   : phase === "lost"
-                    ? say.say("houseki.end.lost")
-                    : say.say("houseki.end.gaveUp")}
+                    ? say("houseki.end.lost")
+                    : say("houseki.end.gaveUp")}
             </h2>
             <p className="text-sm">
-              {phase === "gaveUp" ? say.say("houseki.end.gaveUpText", { what }) : phase === "lost" ? say.say(request.kind === "level" || request.kind === "lesson" ? "houseki.end.lostText" : "houseki.end.lostFree") : say.say("houseki.end.score", { score: say.number(score) })}
+              {phase === "gaveUp" ? say("houseki.end.gaveUpText", { what }) : phase === "lost" ? say(request.kind === "level" || request.kind === "lesson" ? "houseki.end.lostText" : "houseki.end.lostFree") : say("houseki.end.score", { score: say.number(score) })}
             </p>
             {phase === "won" || phase === "complete" ? <PointsLine counting={counting} request={request} onRetry={() => lastEnd.current !== null && void count(lastEnd.current)} /> : null}
             <div className="flex flex-wrap gap-2">
               {phase === "won" && next !== null ? (
                 <Link href={housekiPlayPath(kind, housekiQuery(next))} className={`${BUTTON_BASE} ${BUTTON_STRONG}`} data-testid="houseki-next">
-                  {say.say(request.kind === "lesson" ? "houseki.end.nextLesson" : "houseki.end.nextLevel")}
+                  {say(request.kind === "lesson" ? "houseki.end.nextLesson" : "houseki.end.nextLevel")}
                 </Link>
               ) : null}
               <button type="button" onClick={again} className={`${BUTTON_BASE} ${phase === "won" && next !== null ? BUTTON_QUIET : BUTTON_STRONG}`} data-testid="houseki-again">
-                {phase === "won" || phase === "complete" ? say.say("houseki.end.playAgain") : say.say("houseki.end.again")}
+                {phase === "won" || phase === "complete" ? say("houseki.end.playAgain") : say("houseki.end.again")}
               </button>
               <Link href={setUpPath(kind)} className={`${BUTTON_BASE} ${BUTTON_QUIET}`} data-testid="houseki-levels">
-                {say.say("houseki.end.setUp")}
+                {say("houseki.end.setUp")}
               </Link>
             </div>
           </div>
@@ -185,8 +185,8 @@ export function HousekiPlay({ kind, request, appearance }: { kind: HousekiKind; 
         {/* The one row of presses every play has: Restart, which Just the board keeps, then Give up and New game, which it leaves out (`GameEnding`). */}
         <div className="flex flex-wrap items-center gap-2">
           {ended ? null : (
-            <button type="button" onClick={again} className={`${BUTTON_BASE} ${BUTTON_QUIET}`} title={say.say("houseki.play.restartKeeps")} data-testid="houseki-restart">
-              {say.say("houseki.play.restart")}
+            <button type="button" onClick={again} className={`${BUTTON_BASE} ${BUTTON_QUIET}`} title={say("houseki.play.restartKeeps")} data-testid="houseki-restart">
+              {say("houseki.play.restart")}
             </button>
           )}
           <GameEnding>
@@ -201,43 +201,43 @@ export function HousekiPlay({ kind, request, appearance }: { kind: HousekiKind; 
           <h2 className={SECTION_TITLE}>
             <Paired en={label} kanji={HOUSEKI_KANJI[kind]} kanjiClassName="normal-case tracking-normal" />
           </h2>
-          <p className="text-sm">{save === undefined ? "" : say.say("houseki.card.wonOf", { won: say.number(won), levels: say.number(levelsOf(kind)) })}</p>
-          <p className="min-h-[2lh] text-xs text-muted md:min-h-0">{say.say("houseki.play.kept")}</p>
+          <p className="text-sm">{save === undefined ? "" : say("houseki.card.wonOf", { won: say.number(won), levels: say.number(levelsOf(kind)) })}</p>
+          <p className="min-h-[2lh] text-xs text-muted md:min-h-0">{say("houseki.play.kept")}</p>
         </section>
         <p className="text-sm" data-chrome>
           <Link href={rulesPath(kind)} className="underline underline-offset-4">
-            {say.say("gamepages.rules")} →
+            {say("gamepages.rules")} →
           </Link>{" "}
           ·{" "}
           <Link href={gamePath(kind)} className="underline underline-offset-4">
-            {say.say("houseki.play.about")} →
+            {say("houseki.play.about")} →
           </Link>
         </p>
       </aside>
       {/* "Are you still there?", as every board a person plays on asks (`idleWatch.coverage.test.ts`): an Arcade game pauses itself when the page is left, and the rest simply wait. */}
-      <AskIfAway watching={phase === "playing"} detail={say.say("houseki.play.idleDetail")} kept={say.say("houseki.play.idleKept")} />
+      <AskIfAway watching={phase === "playing"} detail={say("houseki.play.idleDetail")} kept={say("houseki.play.idleKept")} />
     </section>
   );
 }
 
 /** What became of the win: counted, being counted, or not. */
 function PointsLine({ counting, request, onRetry }: { counting: Counting; request: HousekiRequest; onRetry: () => void }) {
-  const say = useSpeaker();
-  if (!paysPoints(request)) return <p className="text-xs text-muted">{say.say(request.kind === "lesson" ? "houseki.end.noPointsLesson" : "houseki.end.noPointsFree")}</p>;
-  if (counting.state === "idle" || counting.state === "sending") return <p className="text-sm" data-testid="houseki-points" data-counting="sending">{say.say("houseki.end.counting")}</p>;
+  const say = usePageTranslations();
+  if (!paysPoints(request)) return <p className="text-xs text-muted">{say(request.kind === "lesson" ? "houseki.end.noPointsLesson" : "houseki.end.noPointsFree")}</p>;
+  if (counting.state === "idle" || counting.state === "sending") return <p className="text-sm" data-testid="houseki-points" data-counting="sending">{say("houseki.end.counting")}</p>;
   if (counting.state === "counted") {
     return (
       <p className="text-sm font-medium" data-testid="houseki-points" data-counting="counted" data-ip={counting.ip}>
-        {say.say(counting.first ? "houseki.end.countedFirst" : "houseki.end.countedAgain", { ip: say.number(counting.ip) })}
+        {say(counting.first ? "houseki.end.countedFirst" : "houseki.end.countedAgain", { ip: say.number(counting.ip) })}
       </p>
     );
   }
   return (
     <div className="flex flex-wrap items-center gap-2 text-sm" data-testid="houseki-points" data-counting="failed">
-      <span>{say.say(counting.why === "signin" ? "houseki.end.failedSignIn" : counting.why === "unreachable" ? "houseki.end.failedUnreachable" : "houseki.end.failedRefused")}</span>
+      <span>{say(counting.why === "signin" ? "houseki.end.failedSignIn" : counting.why === "unreachable" ? "houseki.end.failedUnreachable" : "houseki.end.failedRefused")}</span>
       {counting.why === "signin" ? null : (
         <button type="button" onClick={onRetry} className={`${BUTTON_BASE} ${BUTTON_QUIET}`} data-testid="houseki-points-retry">
-          {say.say("houseki.end.retry")}
+          {say("houseki.end.retry")}
         </button>
       )}
     </div>

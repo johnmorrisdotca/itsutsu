@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { playerNumberName } from "@/lib/gomoku/seatWords";
 import { usePartyMarbles } from "./partyMarbles";
 import { PlayerCountChoice } from "./PlayerCountChoice";
@@ -33,7 +32,7 @@ const COUNTS = Array.from({ length: SPEC.mostPlayers - SPEC.fewestPlayers + 1 },
  * need, the ones past the count chosen kept in their place and hidden.
  */
 export function DotsSetUp({ appearance, onStart, ready, online }: DotsSetUpProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const DOTS_COPY = dotsWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);
   const ONLINE_COPY = onlineWords(say.locale);
@@ -99,7 +98,7 @@ export function DotsSetUp({ appearance, onStart, ready, online }: DotsSetUpProps
             return (
               <label key={index} className={`flex items-center gap-2 text-sm ${sitting ? "" : "invisible"}`} aria-hidden={sitting ? undefined : true}>
                 <SeatColourButton player={index} playing={count} />
-                <span className="sr-only">{say.say("party.seatColour", { player: playerNumberName(say, index + 1), colour: marbleLabel(marbles[index], say.locale) })}</span>
+                <span className="sr-only">{say("party.seatColour", { player: playerNumberName(say, index + 1), colour: marbleLabel(marbles[index], say.locale) })}</span>
                 {severalOffer !== undefined ? (
                   <SeatChoiceSelect offer={severalOffer} seat={index} choices={choices} onChoose={onChoose} disabled={!sitting} />
                 ) : (

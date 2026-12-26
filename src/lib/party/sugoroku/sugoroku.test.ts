@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { VARIANTS, pipCount, replayRecord, seededDice, openingFrom } from "@johnmorrisdotca/sugoroku";
 import { describe, expect, it } from "vitest";
 
@@ -22,10 +23,9 @@ import {
   viewOf,
 } from "./sugorokuTable";
 import { sugorokuEnding, sugorokuNews, sugorokuStanding, sugorokuStatus } from "./sugorokuWords";
-import { speaker } from "@/lib/i18n/i18n";
 
 /** The English speaker: these tests read the rules' English words. */
-const EN = speaker("en");
+const EN = translatorFor("en");
 
 /** A random number from a seed, the same every run: a test must never pass or fail by luck. */
 function seeded(start: number): () => number {

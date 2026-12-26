@@ -1,14 +1,14 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 
 import { createElement } from "react";
-import { renderToStaticMarkup } from "react-dom/server";
+import { renderWithMessages } from "../../../scripts/vitest/renderWithMessages";
 import { describe, expect, it } from "vitest";
 
 import { PICTURE_PX } from "@/components/games/games.constants";
 import type { PictureSize } from "@/components/games/games.types";
 import { ALL_BOARD_SIZES } from "@/lib/gomoku/gomoku.constants";
-import { speaker } from "@/lib/i18n/i18n";
 
 import type { BoardSizeMarkWords } from "./board.types";
 import { BoardSizeMark } from "./BoardSizeMark";
@@ -32,7 +32,7 @@ import { boardSizeMarkVoice, boardSizeNumeralPx } from "./boardSizeVoice";
  * out without its number fails here whatever board it is drawing.
  */
 function draw(side: number, words: BoardSizeMarkWords, size: PictureSize = "regular"): string {
-  return renderToStaticMarkup(createElement(BoardSizeMark, { side, size, words }));
+  return renderWithMessages(createElement(BoardSizeMark, { side, size, words }));
 }
 
 /**
@@ -50,7 +50,7 @@ describe("boardSizeMarkVoice", () => {
   it("names the size in words where nothing beside it does", () => {
     expect(boardSizeMarkVoice(19, "none")).toEqual({ role: "img", "aria-label": "19 by 19 board" });
     expect(boardSizeMarkVoice(3, "none")).toEqual({ role: "img", "aria-label": "3 by 3 board" });
-    expect(boardSizeMarkVoice(3, "none", speaker("ja"))).toEqual({ role: "img", "aria-label": "3×3の盤" });
+    expect(boardSizeMarkVoice(3, "none", translatorFor("ja"))).toEqual({ role: "img", "aria-label": "3×3の盤" });
   });
 });
 

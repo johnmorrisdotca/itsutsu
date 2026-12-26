@@ -2,8 +2,7 @@
 
 import Link from "@/components/ui/Link";
 import { useMemo, useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BoardPicker } from "@/components/live/BoardPicker";
 import { startPress } from "@/components/live/live.constants";
 import { PICK_BOARD_PREVIEW, PICK_BOARD_ROW, SET_UP_OPTIONS_AND_PLAY, SET_UP_PLAY_COLUMN } from "@/components/live/picker.constants";
@@ -52,7 +51,7 @@ export function TobiishiSetUp({
   bestSolves?: Record<number, Record<number, string>>;
   initialSize: number;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const TOBIISHI_COPY = tobiishiWords(say.locale).copy;
   const hydrated = useHydrated();
   const [size, setSize] = useState(initialSize);
@@ -80,23 +79,23 @@ export function TobiishiSetUp({
           <TobiishiLevelPreview size={size} level={chosen} best={best[chosen]} solveId={bestSolves[size]?.[chosen] ?? null} />
           <TobiishiLevelPicker size={size} best={best} next={next} chosen={chosen} onChoose={(level) => setPicked({ size, level })} />
           <p className="text-xs text-muted" data-testid="tobiishi-levels-caption">
-            {say.say("pmaze.tally", { what: tobiishiSizeLabel(size, say), done: String(done.size), count: String(count) })}
+            {say("pmaze.tally", { what: tobiishiSizeLabel(size, say), done: String(done.size), count: String(count) })}
           </p>
         </div>
         <div className="flex max-w-full flex-col items-center gap-2 md:shrink-0" data-testid="tobiishi-sizes">
-          <BoardPicker value={size} sizes={TOBIISHI_SIZES} onChange={setSize} names={PUZZLE_SIZE_NAMES.tobiishi} beside legend={say.say("pmaze.options.legendLength")} />
+          <BoardPicker value={size} sizes={TOBIISHI_SIZES} onChange={setSize} names={PUZZLE_SIZE_NAMES.tobiishi} beside legend={say("pmaze.options.legendLength")} />
         </div>
       </div>
 
       <div className={SET_UP_OPTIONS_AND_PLAY}>
-        <SetUpSection title={say.say("pset.options")} kanji="設定" testId="puzzle-settings">
+        <SetUpSection title={say("pset.options")} kanji="設定" testId="puzzle-settings">
           <p className="text-xs text-muted" data-testid="puzzle-size-note">
             {TOBIISHI_COPY.levelsNote}
           </p>
         </SetUpSection>
         <div className={SET_UP_PLAY_COLUMN} data-testid="puzzle-play-buttons">
           <Link href={tobiishiLevelPath(size, chosen)} className={PLAY_BUTTON} data-testid="puzzle-solve" data-level={chosen}>
-            <PressLabel words={say.say("pmaze.startLevel", { level: String(chosen) })} kanji={startPress(say).start.kanji} />
+            <PressLabel words={say("pmaze.startLevel", { level: String(chosen) })} kanji={startPress(say).start.kanji} />
           </Link>
           {/* What the level Start plays is, before it is started. */}
           {/* The room four rows of chips take (four of 1.375rem and three gaps of 0.375rem), chips being a fixed width so that two to a row is the most a narrow column holds, the most any level's wrap to at any width: a board's and a goal's names are longer for some levels than others, and the screen must not change height when one is chosen. */}
@@ -104,7 +103,7 @@ export function TobiishiSetUp({
             {ref === null ? null : <TobiishiLevelChips code={tobiishiCodeOf(ref)} level={chosen} />}
           </div>
           <p className="text-xs text-muted" data-testid="tobiishi-kept-where">
-            {say.say(hasAccount ? "pmaze.keptAccount" : "pmaze.keptBrowser")}
+            {say(hasAccount ? "pmaze.keptAccount" : "pmaze.keptBrowser")}
           </p>
         </div>
       </div>

@@ -1,8 +1,8 @@
 "use client";
 
 import type { ReactNode } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 
 /**
  * A figure counted on another site, which has no game here to open
@@ -11,9 +11,9 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * `GameCount` is read by the server as well (`gamesHref`) and cannot hold a hook.
  */
 export function ElsewhereCount({ count, className, testId }: { count: ReactNode; className: string; testId?: string }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   return (
-    <span className={className} data-testid={testId} title={say.say("gamepages.countElsewhere")}>
+    <span className={className} data-testid={testId} title={say("gamepages.countElsewhere")}>
       {count}
     </span>
   );

@@ -7,7 +7,7 @@ import { sugorokuOver, sugorokuToPlay } from "@/lib/party/sugoroku/sugorokuTable
 import { SugorokuStage } from "../sugoroku/SugorokuStage";
 import type { OnlineBoardProps } from "./online.types";
 import { onlineWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * ONE OF THE SEVEN AT A TABLE ON TWO DEVICES: the same stage the table on one
@@ -18,7 +18,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * player at the strength the seat was given.
  */
 export function SugorokuOnline({ game, appearance, canMove, onMove, mySeat }: OnlineBoardProps<SugorokuTable, SugorokuMove>) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   const over = sugorokuOver(game);
   const mine = mySeat === 0 || mySeat === 1;

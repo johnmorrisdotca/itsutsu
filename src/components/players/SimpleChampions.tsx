@@ -6,7 +6,7 @@ import { PlayerLink } from "@/components/players/Standings";
 import { withoutLevel } from "@/lib/xp/nameTag.types";
 import { XP_BLANK_BECAUSE } from "@/components/players/players.constants";
 import { IpCell, XpCell, championIp, ipHeadTitle } from "@/components/players/recordTrailing";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import { LevelName } from "@/components/xp/LevelName";
 import { levelShown } from "@/lib/xp/levelShown";
@@ -27,19 +27,19 @@ const HEAD_CLASS = "text-left text-[0.7rem] font-semibold tracking-[0.14em] text
  * its games. A game nobody has played rated says so on its line.
  */
 export async function SimpleChampions({ champions }: { champions: ReadonlyMap<string, VariantChampion> }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const games = [...new Set(GAME_FAMILIES.flatMap((family) => boardGamesOf(family)))];
   return (
     <div className={TABLE_SCROLL}>
       <table className="w-full text-sm" data-testid="champions-simple">
         <thead className={HEAD_CLASS}>
           <tr>
-            <th className="py-1 pr-3">{say.say("players.colGame")}</th>
-            <th className="py-1 pr-3">{say.say("players.colLeader")}</th>
-            <th className="py-1 pr-3">{say.say("players.colRating")}</th>
+            <th className="py-1 pr-3">{say("players.colGame")}</th>
+            <th className="py-1 pr-3">{say("players.colLeader")}</th>
+            <th className="py-1 pr-3">{say("players.colRating")}</th>
             {/* Directly after Rating, where the owner put it on every stats table. */}
-            <th className="py-1 pr-3" title={say.say("points.board.xpTitle", { site: SITE_NAME })}>
-              {say.say("players.colXp")}
+            <th className="py-1 pr-3" title={say("points.board.xpTitle", { site: SITE_NAME })}>
+              {say("players.colXp")}
             </th>
             <th className="py-1 pr-3" title={ipHeadTitle(say)}>
               IP
@@ -62,7 +62,7 @@ export async function SimpleChampions({ champions }: { champions: ReadonlyMap<st
                 </td>
                 {champion === undefined ? (
                   <td className="py-1.5 pr-3 text-xs text-muted" colSpan={4}>
-                    {say.say("players.champEmpty")}
+                    {say("players.champEmpty")}
                   </td>
                 ) : (
                   <>

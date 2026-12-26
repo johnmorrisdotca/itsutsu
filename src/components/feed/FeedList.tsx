@@ -1,9 +1,9 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import Link from "@/components/ui/Link";
 
 import { SECTION_TITLE } from "@/components/ui/ui.constants";
 import type { FeedDay } from "@/lib/feed/feed.types";
 import { dayHeading } from "@/lib/feed/feedWords";
-import type { Speaker } from "@/lib/i18n/i18n";
 
 import { FEED_KINDS } from "@/lib/feed/feed.constants";
 
@@ -36,7 +36,7 @@ export function FeedList({
   /** The reader's own day keys, in the zone the lines were gathered in. */
   today: string;
   yesterday: string;
-  say: Speaker;
+  say: Say;
   /** The sentence an empty feed says. */
   empty: string;
   /** Where an empty feed offers to go, as label and address. */
@@ -45,7 +45,7 @@ export function FeedList({
   if (days.length === 0) {
     return (
       <section className="flex flex-col gap-2" data-testid="feed-empty">
-        <h2 className={SECTION_TITLE}>{say.say("feed.today")}</h2>
+        <h2 className={SECTION_TITLE}>{say("feed.today")}</h2>
         <p className="text-sm text-muted">{empty}</p>
         <p className="flex flex-wrap gap-4 text-sm">
           {waysIn.map((way) => (
@@ -65,7 +65,7 @@ export function FeedList({
         return (
           <section key={day.day} className="flex flex-col" data-testid="feed-day" data-day={day.day}>
             <h2 className={SECTION_TITLE}>
-              {"phrase" in heading ? say.say(heading.phrase) : dates.format(new Date(`${heading.date}T12:00:00Z`))}
+              {"phrase" in heading ? say(heading.phrase) : dates.format(new Date(`${heading.date}T12:00:00Z`))}
             </h2>
             <ul className="flex flex-col divide-y divide-rule">
               {day.entries.map((entry) =>

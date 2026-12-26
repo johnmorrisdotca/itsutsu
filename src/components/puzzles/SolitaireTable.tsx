@@ -1,5 +1,5 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import type { PointerEvent as ReactPointerEvent, ReactNode } from "react";
 
 import { BoardFrame } from "@/components/board/BoardFrame";
@@ -7,7 +7,7 @@ import type { BoardThemeTokens } from "@/components/board/board.types";
 import { CardPile } from "@/components/cards/CardPile";
 import type { CardSpot, PileCard } from "@/components/cards/cards.types";
 import { DEFAULT_STEP } from "@/components/cards/pileLayout";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { cardSays, suitSays } from "@/lib/cards/cardSays";
 import { SUIT_DISPLAY, SUITS } from "@/lib/cards/cards.constants";
 import { cardAt } from "@/lib/cards/deck";
@@ -64,7 +64,7 @@ export function SolitaireTable({
   onPress?: (spot: TableSpot) => void;
   onLift?: (spot: TableSpot, event: ReactPointerEvent<HTMLElement>) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const press = readOnly ? undefined : (spot: CardSpot) => onPress?.(spot as TableSpot);
   const lift = readOnly ? undefined : (spot: CardSpot, event: ReactPointerEvent<HTMLElement>) => onLift?.(spot as TableSpot, event);
   const shared = { picked: picked as CardSpot | null, lifted: lifted as CardSpot | null, onPress: press, onLift: lift };
@@ -77,18 +77,18 @@ export function SolitaireTable({
         <Place left={leftOf(0)} top={gap} width={CARD}>
           <CardPile
             id="s"
-            label={say.say("pcard.pile.stock")}
+            label={say("pcard.pile.stock")}
             spread="stack"
             cards={faceUp(table.stock, () => false)}
             emptyMark={canRecycle ? "↻" : undefined}
-            labelFor={() => (table.stock.length > 0 ? say.count("pcard.pile.stockCount", table.stock.length, { turn: say.words(draw3 ? 3 : 1) }) : say.say("pcard.pile.stock"))}
+            labelFor={() => (table.stock.length > 0 ? say("pcard.pile.stockCount", { ...countValues(say.locale, table.stock.length), turn: say.words(draw3 ? 3 : 1) }) : say("pcard.pile.stock"))}
             {...shared}
           />
         </Place>
         <Place left={leftOf(1)} top={gap} width={draw3 ? CARD * (1 + 2 * wasteStep) : CARD}>
           <CardPile
             id="w"
-            label={say.say("pcard.pile.waste")}
+            label={say("pcard.pile.waste")}
             spread={draw3 ? "right" : "stack"}
             showLast={draw3 ? 3 : undefined}
             step={{ faceDown: wasteStep, faceUp: wasteStep }}
@@ -101,7 +101,7 @@ export function SolitaireTable({
           <Place key={pile} left={leftOf(3 + suit)} top={gap} width={CARD}>
             <CardPile
               id={pile}
-              label={say.say("pcard.pile.foundation", { suit: suitSays(say, SUITS[suit]) })}
+              label={say("pcard.pile.foundation", { suit: suitSays(say, SUITS[suit]) })}
               spread="stack"
               cards={faceUp(pileCards(table, pile), () => true)}
               emptyMark={SUIT_DISPLAY[SUITS[suit]].symbol}
@@ -116,12 +116,12 @@ export function SolitaireTable({
             <ColumnZone key={pile} pile={pile} left={leftOf(index)} readOnly={readOnly} onPress={press}>
               <CardPile
                 id={pile}
-                label={say.say("pcard.pile.column", { n: String(index + 1) })}
+                label={say("pcard.pile.column", { n: String(index + 1) })}
                 spread="down"
                 room={columnRoom(rows)}
                 cards={faceUp(column.cards, (at) => at >= column.down)}
                 emptyMark="K"
-                labelFor={(spot) => (spot.index >= column.down ? cardSays(say, cardAt(column.cards[spot.index])) : say.say("pcard.pile.faceDown"))}
+                labelFor={(spot) => (spot.index >= column.down ? cardSays(say, cardAt(column.cards[spot.index])) : say("pcard.pile.faceDown"))}
                 {...shared}
               />
             </ColumnZone>

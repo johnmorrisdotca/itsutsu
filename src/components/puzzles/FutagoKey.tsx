@@ -1,4 +1,5 @@
-import { speaker, type Speaker } from "@/lib/i18n/i18n";
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import { DEFAULT_LOCALE } from "@/lib/i18n/i18n.constants";
 import { colonOf, semicolonOf } from "@/lib/puzzles/puzzleText";
 
@@ -50,8 +51,8 @@ export function FutagoKeyHalves<Mark extends string>({ marks, marked }: { marks:
 const WORD_PLACES = ["pword.key.firstWord", "pword.key.secondWord", "pword.key.thirdWord", "pword.key.fourthWord"] as const;
 
 /** What a screen reader hears of a split key's parts: "first word: in its place; second word: not in it", and so on to a fourth. */
-export function futagoKeyWords<Mark extends string>(marks: readonly (Mark | undefined)[], words: Record<Mark, string>, say: Speaker = speaker(DEFAULT_LOCALE)): string {
-  const said = (mark: Mark | undefined) => (mark === undefined ? say.say("pword.key.notTried") : words[mark]);
-  const place = (at: number) => (WORD_PLACES[at] === undefined ? say.say("pword.key.word", { count: String(at + 1) }) : say.say(WORD_PLACES[at]));
+export function futagoKeyWords<Mark extends string>(marks: readonly (Mark | undefined)[], words: Record<Mark, string>, say: Say = translatorFor(DEFAULT_LOCALE)): string {
+  const said = (mark: Mark | undefined) => (mark === undefined ? say("pword.key.notTried") : words[mark]);
+  const place = (at: number) => (WORD_PLACES[at] === undefined ? say("pword.key.word", { count: String(at + 1) }) : say(WORD_PLACES[at]));
   return marks.map((mark, at) => `${place(at)}${colonOf(say)}${said(mark)}`).join(semicolonOf(say));
 }

@@ -8,8 +8,7 @@ import { BUTTON_BASE, BUTTON_QUIET, ROOM_FOR_A_WORD } from "@/components/ui/ui.c
 import type { Asking } from "@/components/ui/ui.types";
 import { resignedBy } from "@/lib/party/resign";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 import { ENDINGS, gameEndingCopy, type Ending } from "./gameEnding.constants";
 
@@ -61,7 +60,7 @@ export function EndGameButton({
   onAsking?: (asking: Asking) => void;
   testId: string;
 }) {
-  const GAME_ENDING_COPY = gameEndingCopy(useSpeaker());
+  const GAME_ENDING_COPY = gameEndingCopy(usePageTranslations());
   const resign = ending === ENDINGS.resign;
   const word = resign ? GAME_ENDING_COPY.resign : GAME_ENDING_COPY.giveUp;
   return (
@@ -100,7 +99,7 @@ export function NewGameButton({
   testId: string;
 }) {
   const hydrated = useHydrated();
-  const GAME_ENDING_COPY = gameEndingCopy(useSpeaker());
+  const GAME_ENDING_COPY = gameEndingCopy(usePageTranslations());
   if (going) {
     return (
       <ConfirmButton
@@ -129,7 +128,7 @@ export function NewGameButton({
  * asked, and the title says where the one in progress will be.
  */
 export function NewGameLink({ href, testId, className = LOOK }: { href: string; testId: string; className?: string }) {
-  const GAME_ENDING_COPY = gameEndingCopy(useSpeaker());
+  const GAME_ENDING_COPY = gameEndingCopy(usePageTranslations());
   return (
     <Link href={href} className={className} title={GAME_ENDING_COPY.newGameKeeps} data-testid={testId}>
       {GAME_ENDING_COPY.newGame}
@@ -165,7 +164,7 @@ export function TableEnding({
   onResign: (seat: number) => void;
   onNewGame: () => void;
 }) {
-  const GAME_ENDING_COPY = gameEndingCopy(useSpeaker());
+  const GAME_ENDING_COPY = gameEndingCopy(usePageTranslations());
   const resigned = resignedBy(game);
   return (
     <GameEnding>

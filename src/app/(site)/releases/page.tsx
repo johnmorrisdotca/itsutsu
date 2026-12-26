@@ -7,12 +7,12 @@ import { SiteHeader } from "@/components/layout/SiteHeader";
 import { PANEL_CLASS } from "@/components/ui/ui.constants";
 import { titleWithKanji } from "@/components/games/pageTitles";
 import { readReleases } from "@/lib/backlog/releasesFile";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import { weave } from "@/lib/i18n/weave";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import { VERSION } from "@/lib/version";
 
 export async function generateMetadata() {
-  return { title: titleWithKanji(await currentSpeaker(), "pages.releasesTitle", "更新履歴") };
+  return { title: titleWithKanji(await currentTranslations(), "pages.releasesTitle", "更新履歴") };
 }
 
 // Read from the changelog on every request, never at build time.
@@ -32,22 +32,22 @@ export const dynamic = "force-dynamic";
  * was never anything here to keep back, only somewhere better to put it.
  */
 export default async function ReleasesPage() {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const releases = await readReleases();
 
   return (
     <Page>
       <SiteHeader />
-      <PageTitle title={say.say("pages.releasesTitle")} kanji="更新履歴" lead={say.say("pages.releasesLead")} />
+      <PageTitle title={say("pages.releasesTitle")} kanji="更新履歴" lead={say("pages.releasesLead")} />
       <section className={`${PANEL_CLASS} flex flex-col gap-4`} data-testid="release-history">
         <Releases releases={releases} current={VERSION} />
         <p className="text-xs text-muted">
-          {weave(say.say("pages.releasesNote"), {
-            link: (
+          {say.rich("pages.releasesNote", {
+            link: () => (
               <Link href="/games" className="underline underline-offset-4">
-                {say.say("pages.releasesOnePage")}
+                {say("pages.releasesOnePage")}
               </Link>
-            ),
+            )
           })}
         </p>
       </section>

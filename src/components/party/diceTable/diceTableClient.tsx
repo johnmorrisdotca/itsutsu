@@ -1,8 +1,6 @@
 "use client";
-
+import { translatorFor } from "@/lib/i18n/translations";
 import dynamic from "next/dynamic";
-
-import { speaker } from "@/lib/i18n/i18n";
 
 import type { PartyTableGameProps } from "../party.types";
 import { PlayLoading } from "../PlayLoading";
@@ -21,7 +19,7 @@ const Table = dynamic(() => import("./DiceTable").then((module) => module.DiceTa
 });
 const Offer = dynamic(() => import("./DiceTableOffer").then((module) => module.DiceTableOffer), {
   ssr: false,
-  loading: () => <PlayLoading label={(locale) => speaker(locale).say("party.dice.play")} />,
+  loading: () => <PlayLoading label={(locale) => translatorFor(locale)("party.dice.play")} />,
 });
 const Card = dynamic(() => import("./DiceTableCard").then((module) => module.DiceTableCard), { ssr: false });
 

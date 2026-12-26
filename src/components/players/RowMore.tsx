@@ -1,6 +1,6 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { BuddyButton } from "@/components/mine/BuddyButton";
 import { IgnoreButton } from "@/components/mine/IgnoreButton";
 import { RowMenu } from "@/components/ui/RowMenu";
@@ -28,11 +28,11 @@ import type { RowMoreProps } from "./recordTable.types";
  * button — because who is your buddy is a fact about the row, not an action.
  */
 export function RowMore({ memberId, name, isBuddy, ignoring, ignorable = true }: RowMoreProps) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   return (
     <RowMenu
-      label={say.say(isBuddy ? (ignoring ? "players.moreForBoth" : "players.moreForBuddy") : ignoring ? "players.moreForIgnored" : "players.moreFor", { name })}
-      title={say.say(ignorable ? "players.rowTitleBoth" : "players.rowTitleBuddy", { name })}
+      label={say(isBuddy ? (ignoring ? "players.moreForBoth" : "players.moreForBuddy") : ignoring ? "players.moreForIgnored" : "players.moreFor", { name })}
+      title={say(ignorable ? "players.rowTitleBoth" : "players.rowTitleBuddy", { name })}
       className={ignoring ? "text-shu" : ""}
       face={
         <>

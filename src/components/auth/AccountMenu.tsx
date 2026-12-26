@@ -1,7 +1,8 @@
 "use client";
 
 import { forgetKeptPages } from "@/lib/offline/offlineKeeper";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import Link, { useLocalePath } from "@/components/ui/Link";
 import { useRouter } from "next/navigation";
 import { Suspense, useEffect, useRef, useState } from "react";
@@ -84,7 +85,7 @@ export function AccountMenu({
   const { mutateAsync: deleteSession } = useMutation({
     mutationFn: () => fetch("/api/session", { method: "DELETE" }),
   });
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   /*
    * Read here rather than at the element, because there are early returns
    * below it and a hook may not sit after one. The menu opens from a button,
@@ -128,7 +129,7 @@ export function AccountMenu({
     return (
       // A fingertip's height on a phone, where it stands alone in the corner of the logo's row.
       <Link href="/join" className={`inline-flex items-center whitespace-nowrap font-medium hover:underline underline-offset-4 ${TAP_HEIGHT}`} data-testid="sign-in">
-        {say.say("account.signIn")}
+        {say("account.signIn")}
       </Link>
     );
   }
@@ -152,7 +153,7 @@ export function AccountMenu({
   }
 
   const named = data.member || data.admin;
-  const label = data.name || data.email || say.say("chrome.menu.account");
+  const label = data.name || data.email || say("chrome.menu.account");
 
   return (
     <span ref={box} className="relative" data-testid="account-menu" data-open={open} {...readyMark(hydrated)}>
@@ -213,30 +214,30 @@ export function AccountMenu({
           {data.member ? (
             // What happened while they were away. The count is on /play, not here on every page.
             <Link href="/inbox" className={ITEM} data-testid="inbox-link">
-              {say.say("chrome.menu.inbox")}
+              {say("chrome.menu.inbox")}
             </Link>
           ) : null}
           {data.member ? (
             // What you and your buddies have been doing, and the games finished lately: see /feed.
             <Link href={FEED_PATH} className={ITEM} data-testid="feed-link">
-              {say.say("feed.title")}
+              {say("feed.title")}
             </Link>
           ) : null}
           {named ? (
             <>
               {/* Who you are and what others see: the Profile tab. The name above opens the whole page. */}
               <Link href="/me/profile" className={ITEM} data-testid="profile-link">
-                {say.say("chrome.menu.profile")}
+                {say("chrome.menu.profile")}
               </Link>
               {/* How the site behaves for you: the Settings tab. The pair both sites' menus name. */}
               <Link href="/me/settings" className={ITEM} data-testid="settings-link">
-                {say.say("chrome.menu.settings")}
+                {say("chrome.menu.settings")}
               </Link>
             </>
           ) : null}
           {/* Every page the masthead has, here too, for when the masthead is folded on a phone. */}
           <Link href="/about" className={ITEM} data-testid="about-link">
-            {say.say("nav.about")}
+            {say("nav.about")}
           </Link>
           <hr className={DIVIDER} />
           <div className="px-2 py-1.5">
@@ -250,7 +251,7 @@ export function AccountMenu({
             <>
               <hr className={DIVIDER} />
               <Link href="/admin" className={ITEM} data-testid="admin-link">
-                {say.say("nav.admin")}
+                {say("nav.admin")}
               </Link>
               {ADMIN_SHORTCUTS.map((shortcut) => (
                 <Link key={shortcut.href} href={shortcut.href} className={`${ITEM} pl-5 text-muted`} data-testid={shortcut.testId}>
@@ -264,11 +265,11 @@ export function AccountMenu({
             <span>
               {version.stage} · v{version.semver}
             </span>
-            <span>{say.say("chrome.menu.whatsNew")}</span>
+            <span>{say("chrome.menu.whatsNew")}</span>
           </Link>
           <hr className={DIVIDER} />
           <button type="button" onClick={signOut} className={`${ITEM} w-full text-left`} data-testid="sign-out">
-            {say.say("account.signOut")}
+            {say("account.signOut")}
           </button>
         </div>
       ) : null}

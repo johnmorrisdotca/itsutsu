@@ -7,7 +7,8 @@ import { currentMemberId } from "@/lib/auth/currentSession";
 
 import { OFFERED_LOCALES } from "./dictionaries";
 import { LANGUAGE_HEADER } from "./addresses";
-import { speaker, type Speaker } from "./i18n";
+import { translatorFor } from "./translations";
+import type { Say } from "./messages.types";
 import { LANG_CHOSEN_COOKIE, LANG_COOKIE } from "./i18n.constants";
 import type { Locale } from "./i18n.types";
 import { keepChosenLanguage, languageOnAccount } from "./memberLanguage";
@@ -114,8 +115,8 @@ export const currentLocale = cache(async (): Promise<Locale> => {
 });
 
 /** The site, ready to talk to whoever sent this request. */
-export async function currentSpeaker(): Promise<Speaker> {
-  return speaker(await currentLocale());
+export async function currentTranslations(): Promise<Say> {
+  return translatorFor(await currentLocale());
 }
 
 /**
@@ -128,9 +129,9 @@ export async function currentSpeaker(): Promise<Speaker> {
  * they do everywhere. It keeps nothing: the reader is not necessarily that member, so a choice made here is not
  * written to anybody's account.
  */
-export async function speakerFor(onAccount: Locale | null): Promise<Speaker> {
+export async function translationsForAccount(onAccount: Locale | null): Promise<Say> {
   const [jar, head] = await Promise.all([cookies(), headers()]);
-  return speaker(
+  return translatorFor(
     resolveLocale(
       {
         justChosen: jar.get(LANG_CHOSEN_COOKIE)?.value ?? null,

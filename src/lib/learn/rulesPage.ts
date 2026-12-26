@@ -1,3 +1,6 @@
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import {
   LINE_RULES,
   PLACEMENTS,
@@ -13,7 +16,6 @@ import { variantCopy } from "@/lib/gomoku/variantCopy";
 import { openingCopy } from "@/lib/gomoku/openingCopy";
 import { aliasesFor } from "@/lib/legacy/gameAliases";
 import { DEFAULT_LOCALE, type PhraseKey } from "@/lib/i18n/i18n.constants";
-import { speaker, type Speaker } from "@/lib/i18n/i18n";
 import type { Vars } from "@/lib/i18n/i18n.types";
 
 import { type Origin, originFor, wikipediaUrl } from "./origins";
@@ -21,19 +23,19 @@ import type { ForbiddenPattern, RuleVariant } from "@/lib/gomoku/gomoku.types";
 import type { GameKey } from "@/lib/catalogue/gameKeys";
 
 /** The separator a list of three or more is joined with in the reader's language. */
-function separator(say: Speaker): string {
+function separator(say: Say): string {
   return !say.spacesBetweenWords ? "、" : ", ";
 }
 
 /** "a, b, c" — a list inside a sentence, joined the way the reader's language joins one. */
-export function joined(say: Speaker, parts: readonly string[]): string {
+export function joined(say: Say, parts: readonly string[]): string {
   return parts.join(separator(say));
 }
 
 /** "a, b and c" — a list for a sentence rather than a table, with its last item joined by the reader's own "and". */
-function listOf(say: Speaker, parts: readonly string[]): string {
+function listOf(say: Say, parts: readonly string[]): string {
   if (parts.length <= 1) return parts[0] ?? "";
-  return say.say("rulespage.list.and", { head: joined(say, parts.slice(0, -1)), last: parts[parts.length - 1] as string });
+  return say("rulespage.list.and", { head: joined(say, parts.slice(0, -1)), last: parts[parts.length - 1] as string });
 }
 
 /** The phrase that names each forbidden shape, with the kanji a player already knows it by. */
@@ -116,23 +118,23 @@ function namesFor(variant: RuleVariant, label: string): string[] {
   return names;
 }
 
-function lineWording(say: Speaker, rule: string, length: number): string {
+function lineWording(say: Say, rule: string, length: number): string {
   switch (rule) {
     case LINE_RULES.exact:
-      return say.say("rulespage.object.ruleExact", { length: String(length) });
+      return say("rulespage.object.ruleExact", { length: String(length) });
     case LINE_RULES.exactOpen:
-      return say.say("rulespage.object.ruleExactOpen", { length: String(length) });
+      return say("rulespage.object.ruleExactOpen", { length: String(length) });
     default:
-      return say.say("rulespage.object.ruleAtLeast", { length: String(length) });
+      return say("rulespage.object.ruleAtLeast", { length: String(length) });
   }
 }
 
-export function rulesPageFor(variant: RuleVariant, say: Speaker = speaker(DEFAULT_LOCALE)): RulesPage {
+export function rulesPageFor(variant: RuleVariant, say: Say = translatorFor(DEFAULT_LOCALE)): RulesPage {
   const spec = VARIANT_SPECS[variant];
   const copy = variantCopy(variant, say.locale);
   const length = spec.winLength ?? 5;
   const sizes = boardSizesFor(variant);
-  const word = (key: PhraseKey, vars?: Vars) => say.say(key, vars);
+  const word = (key: PhraseKey, vars?: Vars) => say(key, vars);
 
   const object: string[] = [];
   if (spec.movers === "breakthrough") {
@@ -177,7 +179,7 @@ export function rulesPageFor(variant: RuleVariant, say: Speaker = speaker(DEFAUL
   if (spec.captures && spec.capturesToWin !== null) {
     object.push(
       word(spec.captureSizes.length > 1 ? "rulespage.object.capturesBoth" : "rulespage.object.capturesPairs", {
-        stones: say.count("rulespage.count.enemyStone", spec.capturesToWin),
+        stones: say("rulespage.count.enemyStone", { ...countValues(say.locale, spec.capturesToWin) }),
       }),
     );
   }
@@ -201,13 +203,13 @@ export function rulesPageFor(variant: RuleVariant, say: Speaker = speaker(DEFAUL
   if (spec.rocks !== null && spec.rocks.arriveAfter !== null) {
     board.push(
       word("rulespage.board.rocksFall", {
-        after: say.count("rulespage.count.stone", spec.rocks.arriveAfter),
-        dead: say.count("rulespage.count.rock", spec.deadSquares),
-        hot: say.count("rulespage.count.hotspot", spec.hotSquares),
+        after: say("rulespage.count.stone", { ...countValues(say.locale, spec.rocks.arriveAfter) }),
+        dead: say("rulespage.count.rock", { ...countValues(say.locale, spec.deadSquares) }),
+        hot: say("rulespage.count.hotspot", { ...countValues(say.locale, spec.hotSquares) }),
       }),
     );
   } else if (spec.rocks !== null) {
-    board.push(word("rulespage.board.rocks", { dead: say.count("rulespage.count.point", spec.deadSquares) }));
+    board.push(word("rulespage.board.rocks", { dead: say("rulespage.count.point", { ...countValues(say.locale, spec.deadSquares) }) }));
     board.push(word("rulespage.board.hotspots", { hot: String(spec.hotSquares) }));
   } else {
     if (spec.deadSquares > 0) {
@@ -224,7 +226,7 @@ export function rulesPageFor(variant: RuleVariant, say: Speaker = speaker(DEFAUL
   if (spec.movers === "breakthrough") board.push(word("rulespage.board.breakthrough"));
   if (spec.movers === "linesOfAction") board.push(word("rulespage.board.linesOfAction"));
   if (spec.movers === "amazons") board.push(word("rulespage.board.amazons"));
-  if (spec.pieces !== null && !spec.mills) board.push(word("rulespage.board.pieces", { pieces: say.count("rulespage.count.piece", spec.pieces) }));
+  if (spec.pieces !== null && !spec.mills) board.push(word("rulespage.board.pieces", { pieces: say("rulespage.count.piece", { ...countValues(say.locale, spec.pieces) }) }));
   if (spec.connects) board.push(word("rulespage.board.connects"));
   if (spec.camps) board.push(word("rulespage.board.camps"));
   if (spec.checkers) board.push(checkersBoardLine(variant, opens, say));
@@ -316,13 +318,13 @@ export function rulesPageFor(variant: RuleVariant, say: Speaker = speaker(DEFAUL
     play.push(word("rulespage.play.goKo"));
     play.push(word("rulespage.play.goPass"));
   } else if (spec.pieces !== null) {
-    play.push(word("rulespage.play.pieces", { pieces: say.count("rulespage.count.piece", spec.pieces) }));
+    play.push(word("rulespage.play.pieces", { pieces: say("rulespage.count.piece", { ...countValues(say.locale, spec.pieces) }) }));
   } else {
     play.push(
       spec.stonesPerTurn > 1
         ? word("rulespage.play.stonesMany", {
-            first: say.count("rulespage.count.stone", spec.firstTurnStones),
-            per: say.count("rulespage.count.stone", spec.stonesPerTurn),
+            first: say("rulespage.count.stone", { ...countValues(say.locale, spec.firstTurnStones) }),
+            per: say("rulespage.count.stone", { ...countValues(say.locale, spec.stonesPerTurn) }),
           })
         : word("rulespage.play.stoneOne"),
     );

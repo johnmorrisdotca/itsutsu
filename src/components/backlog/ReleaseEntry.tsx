@@ -1,10 +1,8 @@
 "use client";
 
 import { useId, useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { LocalTime } from "@/components/ui/LocalTime";
-import { weave } from "@/lib/i18n/weave";
 
 import type { Release } from "@/lib/backlog/releases";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
@@ -45,12 +43,12 @@ export function ReleaseEntry({
   current: boolean;
   running: string;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const hydrated = useHydrated();
   const whenId = useId();
   const [open, setOpen] = useState(false);
   const [title = "", ...more] = release.notes;
-  const edition = say.pair("pages.thisEdition", "現行");
+  const edition = say.pair(say("pages.thisEdition"), "現行");
   const titleLine = (
     <span className="text-sm font-medium" data-testid="release-title">
       {title}
@@ -72,7 +70,7 @@ export function ReleaseEntry({
         ) : null}
         {current && running !== release.version ? (
           <span className="min-w-0 truncate font-mono text-xs text-muted" data-testid="running-version">
-            {say.say("pages.running", { version: running })}
+            {say("pages.running", { version: running })}
           </span>
         ) : null}
         {release.date === null ? null : release.at === null ? (
@@ -86,7 +84,7 @@ export function ReleaseEntry({
             data-testid="release-date"
             aria-expanded={open}
             aria-controls={whenId}
-            title={say.say(open ? "pages.hideTime" : "pages.showTime")}
+            title={say(open ? "pages.hideTime" : "pages.showTime")}
             onClick={() => setOpen(!open)}
             {...readyMark(hydrated)}
           >
@@ -96,7 +94,7 @@ export function ReleaseEntry({
       </span>
       {open && release.at !== null ? (
         <span id={whenId} className="text-xs text-muted" data-testid="release-when">
-          {weave(say.say("pages.released"), { when: <LocalTime at={release.at} style="full" /> })}
+          {say.rich("pages.released", { when: () => <LocalTime at={release.at!} style="full" /> })}
         </span>
       ) : null}
       {more.length === 0 ? (

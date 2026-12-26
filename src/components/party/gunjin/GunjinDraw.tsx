@@ -7,8 +7,7 @@ import { GUNJIN_REASON_PHRASES } from "@/lib/party/gunjin/gunjin.constants";
 import { gunjinDrawOfferedBy, gunjinDrawOfferedTo } from "@/lib/party/gunjin/gunjin";
 import type { GunjinGame } from "@/lib/party/gunjin/gunjin.types";
 import { gunjinWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * OFFERING A DRAW, and answering one: the two things beside Resign that end a
@@ -22,7 +21,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * offer of the other side's waiting to be answered first.
  */
 export function GunjinDrawOffer({ game, names, onOffer }: { game: GunjinGame; names: readonly string[]; onOffer: () => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_ENDING_COPY = gameEndingCopy(say);
   const GUNJIN_COPY = gunjinWords(say.locale);
   const { match } = game;
@@ -48,7 +47,7 @@ export function GunjinDrawOffer({ game, names, onOffer }: { game: GunjinGame; na
  * is on its way (the device is on the cover).
  */
 export function GunjinDrawAnswer({ game, names, onAccept, onDecline }: { game: GunjinGame; names: readonly string[]; onAccept: () => void; onDecline: () => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GUNJIN_COPY = gunjinWords(say.locale);
   const to = gunjinDrawOfferedTo(game);
   const by = gunjinDrawOfferedBy(game);
@@ -70,7 +69,7 @@ export function GunjinDrawAnswer({ game, names, onAccept, onDecline }: { game: G
 
 /** What the side that offered a draw is told while it waits at its own device: the answer is the other side's. */
 export function GunjinDrawWaiting({ game, names, seat }: { game: GunjinGame; names: readonly string[]; seat: number }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GUNJIN_COPY = gunjinWords(say.locale);
   if (game.match.phase !== "play" || gunjinDrawOfferedBy(game) !== seat) return null;
   return (
@@ -87,14 +86,14 @@ export function GunjinDrawWaiting({ game, names, seat }: { game: GunjinGame; nam
  * resignation mark of its own (a draw is no winner, and says nothing else).
  */
 export function GunjinResult({ game, names }: { game: GunjinGame; names: readonly string[] }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_ENDING_COPY = gameEndingCopy(say);
   const GUNJIN_COPY = gunjinWords(say.locale);
   const result = game.match.result;
   if (game.match.phase !== "finished" || result === undefined) return null;
   const winner = result.winner;
   const reasonKey = GUNJIN_REASON_PHRASES[result.reason];
-  const reason = reasonKey === undefined ? result.reason : say.say(reasonKey);
+  const reason = reasonKey === undefined ? result.reason : say(reasonKey);
   const line =
     winner === null || winner === undefined
       ? GUNJIN_COPY.drawn(reason)

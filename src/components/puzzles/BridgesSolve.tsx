@@ -1,8 +1,8 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import type { Say } from "@/lib/i18n/messages.types";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { checkSentence } from "@/lib/puzzles/checkWords";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { PLAY_SURFACE, ROOM_FOR_THREE_LINES } from "@/components/ui/ui.constants";
 import { useCallback, useMemo, useState } from "react";
 
@@ -58,7 +58,7 @@ export function BridgesSolve({
   hints?: boolean;
 }) {
   const hydrated = useHydrated();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const copy = bridgesCopy(say.locale);
   const { kind, size, seed } = puzzle;
   const board = useMemo(() => boardOf(puzzle.givens, size)!, [puzzle.givens, size]);
@@ -163,7 +163,7 @@ export function BridgesSolve({
           <BridgesGrid board={board} counts={counts} chosen={live ? chosen : null} wrong={hinting.marked} done={done !== null || history.reviewing} onTap={tap} onDrag={drag} />
         </TsunagiViewport>
       </SolvePaused>
-      <PuzzleSteps steps={steps} viewing={history.viewing} go={history.go} size={size} say={(value) => bridgesCellWords(say.locale)[value] ?? say.say("pgrid.step.island", { count: value })} />
+      <PuzzleSteps steps={steps} viewing={history.viewing} go={history.go} size={size} say={(value) => bridgesCellWords(say.locale)[value] ?? say("pgrid.step.island", { count: value })} />
       {done === null ? (
         <div className="flex flex-col gap-2">
           <div className="flex flex-wrap items-center gap-3">
@@ -183,6 +183,6 @@ export function BridgesSolve({
 }
 
 /** What Check says: how many bridges drawn are wrong, and how many are still to draw, never which. */
-function checkedLine({ wrong, missing }: { wrong: number; missing: number }, say: Speaker): string {
-  return checkSentence(say, "pgrid.check.okBridges", wrong, "pgrid.check.wrongBridge", missing > 0 ? say.say("pgrid.check.leftDraw", { count: String(missing) }) : null);
+function checkedLine({ wrong, missing }: { wrong: number; missing: number }, say: Say): string {
+  return checkSentence(say, "pgrid.check.okBridges", wrong, "pgrid.check.wrongBridge", missing > 0 ? say("pgrid.check.leftDraw", { count: String(missing) }) : null);
 }

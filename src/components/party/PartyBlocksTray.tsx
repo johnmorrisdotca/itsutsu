@@ -8,10 +8,9 @@ import { PANEL_CLASS } from "@/components/ui/ui.constants";
 import { BLOCKS_PIECES } from "@/lib/gomoku/party/partyBlocks.constants";
 import { blocksPiecesLeft, blocksPieceSize, heldCells } from "@/lib/gomoku/party/partyBlocks";
 
-
 import type { PartyBlocksTrayProps } from "./party.types";
 import { blocksWords, marbleLabel } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * THE PIECES OF THE PLAYER TO MOVE, as Block Five's own tray holds its one:
@@ -22,7 +21,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * phone in three rows of seven.
  */
 export function PartyBlocksTray({ game, hold, onHold, onRotate, onFlip, refusal }: PartyBlocksTrayProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   const PARTY_BLOCKS_COPY = blocksWords(say.locale);
   // Every place's marble as this table shows it, with any colour a player chose (`usePartyMarbles`).
@@ -36,7 +35,7 @@ export function PartyBlocksTray({ game, hold, onHold, onRotate, onFlip, refusal 
       <SectionTitle kanji={PARTY_BLOCKS_COPY.trayKanji}>{PARTY_BLOCKS_COPY.tray}</SectionTitle>
       <div className="flex min-h-[6.5rem] items-center gap-4">
         <div className="flex w-[6.5rem] shrink-0 justify-center" data-testid="blocks-in-hand" data-piece={hold.piece} data-turns={hold.turns} data-flipped={hold.flipped ? "true" : "false"}>
-          <PieceGlyph cells={heldCells(hold)} scale={1} paint={paint(say.say("party.blocks.inHand", { colour: marbleLabel(marble, say.locale), size: String(blocksPieceSize(hold.piece)) }))} />
+          <PieceGlyph cells={heldCells(hold)} scale={1} paint={paint(say("party.blocks.inHand", { colour: marbleLabel(marble, say.locale), size: String(blocksPieceSize(hold.piece)) }))} />
         </div>
         <div className="flex flex-wrap gap-2">
           <Button onClick={onRotate} data-testid="blocks-rotate">
@@ -58,7 +57,7 @@ export function PartyBlocksTray({ game, hold, onHold, onRotate, onFlip, refusal 
               type="button"
               onClick={() => onHold(piece)}
               aria-pressed={piece === hold.piece}
-              aria-label={say.say("party.blocks.pieceAria", { size: String(blocksPieceSize(piece)) })}
+              aria-label={say("party.blocks.pieceAria", { size: String(blocksPieceSize(piece)) })}
               data-testid="blocks-piece"
               data-piece={piece}
               className={`flex aspect-square w-full min-h-11 items-center justify-center rounded-md border ${

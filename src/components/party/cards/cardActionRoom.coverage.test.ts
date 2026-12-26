@@ -24,7 +24,7 @@ describe("the presses of a card table", () => {
   for (const name of adapters) {
     it(`${name}: a press that names a card keeps room for it`, () => {
       const lines = readFileSync(join(DIR, name), "utf8").split("\n");
-      const bare = lines.flatMap((line, at) => (/\blabel:\s*say\.say\(.*\bcard(?:Named|Word)\(/.test(line) && !/\broom:/.test(line) ? [`${name}:${at + 1}: ${line.trim()}`] : []));
+      const bare = lines.flatMap((line, at) => (/\blabel:\s*say\(.*\bcard(?:Named|Word)\(/.test(line) && !/\broom:/.test(line) ? [`${name}:${at + 1}: ${line.trim()}`] : []));
       expect(bare).toEqual([]);
     });
   }

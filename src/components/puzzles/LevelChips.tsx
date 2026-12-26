@@ -1,9 +1,8 @@
 "use client";
 
 import { useState, type ReactNode } from "react";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 import { readerName } from "./readerName";
 
@@ -54,7 +53,7 @@ export function LevelChips({
   twists: readonly LevelChip[];
   copy: LevelChipsCopy;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [open, setOpen] = useState<string | null>(null);
   const says = (key: string): string => (key === "difficulty" ? copy.difficulty.says : key === "teaches" ? copy.teaches.says : key === "tests" ? copy.tests.says : (twists.find((twist) => twist.key === key)?.says ?? ""));
   const chip = (key: string, content: ReactNode, strong = false) => (
@@ -80,13 +79,13 @@ export function LevelChips({
               "difficulty",
               <>
                 {copy.difficulty.label}{" "}
-                <span aria-label={say.say("pmaze.chip.marksOf", { marks: String(marks) })} data-testid={`${prefix}-difficulty`} data-marks={marks}>
+                <span aria-label={say("pmaze.chip.marksOf", { marks: String(marks) })} data-testid={`${prefix}-difficulty`} data-marks={marks}>
                   {"●".repeat(marks)}
                   <span className="opacity-30">{"●".repeat(5 - marks)}</span>
                 </span>
               </>,
             )}
-        {role?.role === "teaches" && role.newOnes.length > 0 ? chip("teaches", say.say("pmaze.chip.new", { things: say.list(role.newOnes) }), true) : null}
+        {role?.role === "teaches" && role.newOnes.length > 0 ? chip("teaches", say("pmaze.chip.new", { things: say.list(role.newOnes) }), true) : null}
         {role?.role === "tests" ? chip("tests", <><Paired en={copy.tests.label} kanji={copy.tests.kanji} kanjiClassName="opacity-70" inReadersLanguage /></>, true) : null}
         {twists.map((twist) =>
           chip(

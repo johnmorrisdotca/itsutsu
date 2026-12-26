@@ -2,8 +2,7 @@
 
 import { useState } from "react";
 import type { SolveStage } from "@johnmorrisdotca/kyuubu";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { SectionHeading } from "@/components/layout/Headings";
 import { BUTTON_BASE, BUTTON_QUIET, TAP_HEIGHT } from "@/components/ui/ui.constants";
 import type { LessonSpeed } from "@/lib/learn/cubeLesson";
@@ -22,7 +21,7 @@ import { CubePractice } from "./CubePractice";
  */
 export function CubeMethodGuide() {
   const hydrated = useHydrated();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const CUBE_GUIDE_COPY = cubeGuideCopy(say);
   const CUBE_STAGE_WORDS = cubeStageWords(say);
   const [n, setN] = useState<TaughtSize>(3);

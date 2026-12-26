@@ -1,12 +1,12 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
 import { useEffect, useState } from "react";
 
 import { KanaKeyboard } from "@/components/puzzles/KanaKeyboard";
 import { WordKeyboard } from "@/components/puzzles/WordKeyboard";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG, BUTTON_TAP } from "@/components/ui/ui.constants";
 import { DELETE_KEY } from "@/lib/ui/keyNames.constants";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { WORD_STYLES } from "@/lib/puzzles/gomoji/wordStyles";
 import { cycleMark, toggleSize } from "@johnmorrisdotca/kotoba";
 import type { PartyLanguage } from "@/lib/party/party.types";
@@ -17,7 +17,7 @@ import type { GhostAnswerProblem, GhostEnd } from "@/lib/party/superghost/superg
 import { ghostShown } from "./party.constants";
 import type { GhostKeysProps } from "./party.types";
 import { ghostWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 const NOTHING: ReadonlyMap<string, never> = new Map<string, never>();
 
@@ -35,7 +35,7 @@ const NOTHING: ReadonlyMap<string, never> = new Map<string, never>();
  * and Backspace as they read.
  */
 export function GhostKeys({ game, pending, onPending, onMove, judge }: GhostKeysProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GHOST_COPY = ghostWords(say.locale);
   const [typed, setTyped] = useState("");
   const [problem, setProblem] = useState<{ kind: GhostAnswerProblem; word: string } | null>(null);
@@ -171,7 +171,7 @@ function changeLast(typed: string, change: (kana: string) => string): string {
 }
 
 /** Why a word is not taken, in words. */
-function problemWords(problem: { kind: GhostAnswerProblem; word: string }, fragment: string, shortest: number, language: PartyLanguage, say: Speaker): string {
+function problemWords(problem: { kind: GhostAnswerProblem; word: string }, fragment: string, shortest: number, language: PartyLanguage, say: Say): string {
   const GHOST_COPY = ghostWords(say.locale);
   switch (problem.kind) {
     case "letters":

@@ -7,7 +7,7 @@ import { AskForInvite } from "./AskForInvite";
 import { JoinForm } from "./JoinForm";
 import { stampInviteRequestForm } from "@/lib/auth/inviteRequestStamp";
 import { LanguagePicker } from "@/components/layout/LanguagePicker";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { languageOptions } from "@/lib/i18n/dictionaries";
 import { versionStamps } from "@/lib/version";
 import { BrandAvatar, BrandWordmark } from "@/components/layout/BrandMarks";
@@ -38,7 +38,7 @@ import { fetchSiteSettings } from "@/lib/site/siteStore";
  */
 export async function JoinDoor({ searchParams, kept = false }: { searchParams: Record<string, string | string[] | undefined>; kept?: boolean }) {
   const params = searchParams;
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const stamps = versionStamps();
   const next = safeDestination(typeof params.next === "string" ? params.next : null);
 
@@ -66,7 +66,7 @@ export async function JoinDoor({ searchParams, kept = false }: { searchParams: R
       </header>
       {typeof params.error === "string" ? (
         <p className="max-w-sm text-center text-sm text-shu" data-testid="join-error" data-width-reason="a short notice centred on the doorstep, which has no page frame">
-          {say.say("auth.join.googleFailed", { error: params.error })}
+          {say("auth.join.googleFailed", { error: params.error })}
         </p>
       ) : null}
       <JoinForm
@@ -90,7 +90,7 @@ export async function JoinDoor({ searchParams, kept = false }: { searchParams: R
         <AskForInvite stamp={kept ? null : await stampInviteRequestForm()} stampOnOpen={kept} open={params.ask === "1"} />
       ) : null}
       <p className="flex items-baseline gap-3 font-mono text-xs text-muted tabular-nums" data-testid="join-version">
-        <span className="font-sans font-semibold text-ink-soft">{say.say("chrome.stage")}</span>
+        <span className="font-sans font-semibold text-ink-soft">{say("chrome.stage")}</span>
         <span>{stamps.semver}</span>
         <span className="opacity-70">{stamps.roman}</span>
         <span className="font-mincho opacity-70">{stamps.kanji}</span>
@@ -98,16 +98,16 @@ export async function JoinDoor({ searchParams, kept = false }: { searchParams: R
       {/* The doorstep has no footer, so the two pages a stranger should read before asking are here. */}
       <span className="flex gap-3">
         <Link href="/privacy" className="text-xs text-muted underline underline-offset-4" data-testid="join-privacy">
-          {say.say("nav.privacy")}
+          {say("nav.privacy")}
         </Link>
         <Link href="/terms" className="text-xs text-muted underline underline-offset-4" data-testid="join-terms">
-          {say.say("auth.join.terms")}
+          {say("auth.join.terms")}
         </Link>
       </span>
       {/* The doorstep has no footer either, so the picker is here: a visitor who is not reading English can choose the language before they sign in. */}
       <div className="text-xs text-muted" data-testid="join-language">
         <Suspense fallback={null}>
-          <LanguagePicker options={languageOptions()} current={say.locale} label={say.say("site.language")} />
+          <LanguagePicker options={languageOptions()} current={say.locale} label={say("site.language")} />
         </Suspense>
       </div>
     </div>

@@ -1,9 +1,11 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { expect, test } from "@playwright/test";
 
-import { GAME_COPY } from "../src/components/game/game.constants";
+import { gameCopy } from "../src/components/game/game.constants";
 import { PLAYER_STATE, ready, submitIfPending } from "./support";
 import { gamesMade, namesPlayedUnder } from "./tidy";
 
+const GAME_COPY = gameCopy(translatorFor("en"));
 /** The games the Play apart case makes, taken away when the file finishes. */
 const tidyAway = gamesMade();
 /** The names this file's games are played under, which outlive the games. See `namesPlayedUnder`. */

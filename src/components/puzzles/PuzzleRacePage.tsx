@@ -1,11 +1,11 @@
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import Link from "@/components/ui/Link";
 import { BoardScaled } from "@/components/board/BoardScaled";
 import { notFound } from "next/navigation";
 import QRCode from "qrcode";
-
 import { Paired } from "@/components/i18n/Paired";
-import { phraseWith } from "@/components/i18n/phraseWith";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { PageTitle } from "@/components/layout/Headings";
 import { Page } from "@/components/layout/Page";
 import { SiteHeader } from "@/components/layout/SiteHeader";
@@ -31,7 +31,7 @@ import { PuzzlePlayClient } from "./PuzzlePlayClient";
 import { RaceControls } from "./RaceControls";
 import { RaceOffer } from "./RaceOffer";
 import { clockText } from "@/lib/puzzles/clockText";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { GameTrail } from "@/components/games/GameTrail";
 import { PUZZLE_WIDTH_REASON } from "./paint.constants";
 
@@ -46,7 +46,7 @@ import { PUZZLE_WIDTH_REASON } from "./paint.constants";
  * puzzle again from the seed, as the host's did.
  */
 export async function PuzzleRacePage({ kind, id }: { kind: PuzzleKind; id: string }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const race = await raceFor(id);
   if (race === null || race.kind !== kind) notFound();
   const reader = await currentReader();
@@ -58,19 +58,19 @@ export async function PuzzleRacePage({ kind, id }: { kind: PuzzleKind; id: strin
   const kumimojiParts =
     kind === "kumimoji"
       ? [
-          say.say(race.language === "japanese" ? "pkumi.opts.japanese" : "pkumi.opts.english"),
-          say.say(race.gameLength === "short" ? "pkumi.length.short" : race.gameLength === "medium" ? "pkumi.length.medium" : "pkumi.length.full"),
-          say.count("puzzle.count.tile", race.givens.length),
-          ...(race.doubleSet ? [say.say("pkumi.opts.double")] : []),
-          ...(race.diagonals ? [say.say("pkumi.opts.diagOn")] : []),
+          say(race.language === "japanese" ? "pkumi.opts.japanese" : "pkumi.opts.english"),
+          say(race.gameLength === "short" ? "pkumi.length.short" : race.gameLength === "medium" ? "pkumi.length.medium" : "pkumi.length.full"),
+          say("puzzle.count.tile", { ...countValues(say.locale, race.givens.length) }),
+          ...(race.doubleSet ? [say("pkumi.opts.double")] : []),
+          ...(race.diagonals ? [say("pkumi.opts.diagOn")] : []),
         ]
       : [];
   const factsLine = [
     joinedWith(say, [sizeWordIn(race.size, kind, say), levelName(level, say.locale)]),
     ...kumimojiParts,
-    ...(race.checksAllowed === null ? [] : [say.count("pset.race.checksEach", race.checksAllowed)]),
+    ...(race.checksAllowed === null ? [] : [say("pset.race.checksEach", { ...countValues(say.locale, race.checksAllowed) })]),
     `№ ${race.seed}`,
-    say.say("pset.race.faster"),
+    say("pset.race.faster"),
   ].join(dot);
   const names: Record<RaceSeat, { name: string; memberId: string | null }> = {
     host: { name: race.hostName, memberId: race.hostMemberId },
@@ -98,9 +98,9 @@ export async function PuzzleRacePage({ kind, id }: { kind: PuzzleKind; id: strin
       {/* Furniture, for just the board; the seats and their Start stay, being what starts the race. */}
       <div data-chrome>
       <PageTitle
-        title={say.say("pset.race.title", { game: copy.label })}
+        title={say("pset.race.title", { game: copy.label })}
         kanji="競解"
-        crumb={<GameTrail game={{ label: copy.label, href: gamePath(kind), testId: "race-up" }} steps={[{ label: say.say("pset.race.crumb") }]} />}
+        crumb={<GameTrail game={{ label: copy.label, href: gamePath(kind), testId: "race-up" }} steps={[{ label: say("pset.race.crumb") }]} />}
         lead={factsLine}
         testId="puzzle-race"
       />
@@ -108,7 +108,7 @@ export async function PuzzleRacePage({ kind, id }: { kind: PuzzleKind; id: strin
 
       <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="race-seats">
         <h2 className={SECTION_TITLE}>
-          <Paired en={say.say("pset.race.seats")} kanji="両席" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
+          <Paired en={say("pset.race.seats")} kanji="両席" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
         </h2>
         <ul className="grid gap-2 sm:grid-cols-2">
           {RACE_SEATS.map((each) => (
@@ -116,14 +116,14 @@ export async function PuzzleRacePage({ kind, id }: { kind: PuzzleKind; id: strin
               <span className="font-medium">
                 {names[each].memberId === null && each === "guest" && offeredTo !== null ? (
                   <span className="text-muted" data-testid="race-offered-to">
-                    {phraseWith(say.say("pset.race.offeredTo"), { name: <PlayerName name={offeredTo.name} memberId={offeredTo.id} fallback={say.say("pset.race.aBuddy")} tagged={false} /> })}
+                    {say.rich("pset.race.offeredTo", { name: () => <PlayerName name={offeredTo.name} memberId={offeredTo.id} fallback={say("pset.race.aBuddy")} tagged={false} /> })}
                   </span>
                 ) : names[each].memberId === null ? (
-                  <span className="text-muted">{say.say("pset.race.open")}</span>
+                  <span className="text-muted">{say("pset.race.open")}</span>
                 ) : (
-                  <PlayerName name={names[each].name} memberId={names[each].memberId} fallback={say.say(each === "host" ? "pset.race.host" : "pset.race.guest")} />
+                  <PlayerName name={names[each].name} memberId={names[each].memberId} fallback={say(each === "host" ? "pset.race.host" : "pset.race.guest")} />
                 )}
-                {seat === each ? <span className="ml-1 text-xs text-muted">{say.say("pset.race.you")}</span> : null}
+                {seat === each ? <span className="ml-1 text-xs text-muted">{say("pset.race.you")}</span> : null}
               </span>
               <span className="text-muted">{seatWords(read[each], names[each].memberId === null, say)}</span>
             </li>
@@ -137,7 +137,7 @@ export async function PuzzleRacePage({ kind, id }: { kind: PuzzleKind; id: strin
         {offeredHere ? (
           /* A whole-page load, not a client navigation: the seat route claims and redirects back to this very address, which the router would otherwise answer from its cache, seatless. */
           <a href={seatPath(kind, id, race.guestToken)} className={`${BUTTON_BASE} ${BUTTON_STRONG} self-start px-5 py-2`} data-testid="race-take-seat">
-            {say.say("pset.race.takeSeat")}
+            {say("pset.race.takeSeat")}
           </a>
         ) : null}
         <RaceControls
@@ -169,17 +169,17 @@ export async function PuzzleRacePage({ kind, id }: { kind: PuzzleKind; id: strin
 
       {seat === null && !reader.hasAccount ? (
         <p className="text-sm text-muted" data-testid="race-needs-account">
-          {say.say("pset.race.needsAccount")}
+          {say("pset.race.needsAccount")}
         </p>
       ) : null}
       {seat === null && !offeredHere ? (
         <p className="text-sm text-muted" data-testid="race-not-yours">
-          {phraseWith(say.say("pset.race.notYours"), {
-            setup: (
+          {say.rich("pset.race.notYours", {
+            setup: () => (
               <Link href={setUpPath(kind)} className="underline underline-offset-2">
-                {say.say("pset.race.setUp")}
+                {say("pset.race.setUp")}
               </Link>
-            ),
+            )
           })}
         </p>
       ) : null}
@@ -187,22 +187,22 @@ export async function PuzzleRacePage({ kind, id }: { kind: PuzzleKind; id: strin
   );
 }
 
-function seatWords(state: SeatState, empty: boolean, say: Speaker): string {
-  if (empty) return say.say("pset.race.nobody");
+function seatWords(state: SeatState, empty: boolean, say: Say): string {
+  if (empty) return say("pset.race.nobody");
   switch (state.state) {
     case "waiting":
-      return say.say("pset.race.notStarted");
+      return say("pset.race.notStarted");
     case "solving":
-      return say.say("pset.race.solvingSince", { time: state.since.toISOString().slice(11, 16) });
+      return say("pset.race.solvingSince", { time: state.since.toISOString().slice(11, 16) });
     case "finished":
-      return say.say("pset.race.solvedIn", { time: clockText(state.elapsedMs) });
+      return say("pset.race.solvedIn", { time: clockText(state.elapsedMs) });
     case "gaveUp":
-      return say.say(state.why === "outOfGuesses" ? "pset.race.outOfGuesses" : "pset.race.gaveUp");
+      return say(state.why === "outOfGuesses" ? "pset.race.outOfGuesses" : "pset.race.gaveUp");
   }
 }
 
-function outcomeWords(outcome: ReturnType<typeof readRace>["outcome"], names: Record<RaceSeat, { name: string; memberId: string | null }>, say: Speaker): string {
-  if (!outcome.over) return say.say("pset.race.notOver");
-  if (outcome.winner === null) return say.say("pset.race.tie");
-  return say.say("pset.race.won", { name: names[outcome.winner].name || say.say(outcome.winner === "host" ? "pset.race.host" : "pset.race.guest") });
+function outcomeWords(outcome: ReturnType<typeof readRace>["outcome"], names: Record<RaceSeat, { name: string; memberId: string | null }>, say: Say): string {
+  if (!outcome.over) return say("pset.race.notOver");
+  if (outcome.winner === null) return say("pset.race.tie");
+  return say("pset.race.won", { name: names[outcome.winner].name || say(outcome.winner === "host" ? "pset.race.host" : "pset.race.guest") });
 }

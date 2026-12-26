@@ -5,7 +5,7 @@ import { AccountMenu } from "@/components/auth/AccountMenu";
 import type { Who } from "@/components/auth/accountMenu.types";
 import { currentSession } from "@/lib/auth/currentSession";
 import { memberKeyOf } from "@/lib/auth/memberKey";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { languageOptions } from "@/lib/i18n/dictionaries";
 import { versionStamps } from "@/lib/version";
 import { SITE_NAME } from "@/lib/i18n/siteName";
@@ -92,15 +92,15 @@ async function Nav() {
 
 /** Everything about the reader's own account, the operator's links among it, so the bar is the same for everybody. */
 async function Account({ className }: { className: string }) {
-  const [who, admit, say] = await Promise.all([whoIsHere(), admitsOnArrival(), currentSpeaker()]);
+  const [who, admit, say] = await Promise.all([whoIsHere(), admitsOnArrival(), currentTranslations()]);
   const { semver } = versionStamps();
   return (
     <span className={`flex items-center text-sm ${className}`} data-testid="account-slot">
       <AccountMenu
         initial={who}
         admit={admit}
-        languages={{ options: languageOptions(), current: say.locale, label: say.say("site.language") }}
-        version={{ stage: say.say("chrome.stage"), semver }}
+        languages={{ options: languageOptions(), current: say.locale, label: say("site.language") }}
+        version={{ stage: say("chrome.stage"), semver }}
       />
     </span>
   );
@@ -144,7 +144,7 @@ export async function SiteHeader({
   /** A game-end batch of toasts the page's result card is saying instead — see `XpToasts`. */
   xpHeldBy?: XpToastHold;
 }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   if (hero) {
     return (
       <>
@@ -154,11 +154,11 @@ export async function SiteHeader({
             corner to the account, which is pinned there: centred at full
             width, the wordmark ran under the account's face.
           */}
-          <Link href="/" aria-label={say.say("chrome.homeLink", { site: SITE_NAME })} className="block w-[calc(100%-4rem)] max-w-2xl self-start select-none sm:w-full sm:self-auto">
+          <Link href="/" aria-label={say("chrome.homeLink", { site: SITE_NAME })} className="block w-[calc(100%-4rem)] max-w-2xl self-start select-none sm:w-full sm:self-auto">
             <BrandHero className="w-full" />
           </Link>
           <p className="flex flex-wrap items-center justify-center gap-2 text-sm text-muted">
-            {say.say("chrome.tagline")}
+            {say("chrome.tagline")}
             <BetaMark />
           </p>
           <Bar hero />
@@ -187,7 +187,7 @@ export async function SiteHeader({
             header spec measures that it never lands on the bar.
           */}
           <span className="order-1 flex items-center gap-2 sm:order-none">
-            <Link href="/" aria-label={say.say("chrome.homeLink", { site: SITE_NAME })} className="block select-none">
+            <Link href="/" aria-label={say("chrome.homeLink", { site: SITE_NAME })} className="block select-none">
               <BrandWordmark className="h-9 w-auto sm:h-10" />
             </Link>
             <BetaMark />

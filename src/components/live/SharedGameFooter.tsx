@@ -5,8 +5,8 @@ import { LocalTime } from "@/components/ui/LocalTime";
 import { otherStone } from "@/lib/gomoku/engine";
 import { GAME_STATUS } from "@/lib/gomoku/gomoku.constants";
 import { stoneName } from "@/lib/gomoku/seatWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import { weave } from "@/lib/i18n/weave";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
+
 import { setUpPath } from "@/lib/gomoku/slugs";
 import { shownName } from "@/lib/rating/shownName";
 
@@ -36,7 +36,7 @@ export function SharedGameFooter({
   onAsking,
   refreshGame,
 }: SharedGameFooterProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
     <>
       {/*
@@ -109,22 +109,16 @@ export function SharedGameFooter({
             className="size-3.5 accent-ink"
             data-testid="mute-game"
           />
-          {say.say("live.mute")}
+          {say("live.mute")}
         </label>
       ) : null}
       {opponent !== null && seat !== null ? (
         <p className="text-xs text-muted" data-testid="opponent-line">
-          {weave(
-            say.say(opponent.country !== "" ? "live.playingAgainstFrom" : "live.playingAgainst", {
-              colour: stoneName(say, seat).toLowerCase(),
-              country: opponent.country,
-            }),
-            { name: <span className="font-medium text-ink">{shownName(opponent.name)}</span> },
-          )}
+          {say.rich(opponent.country !== "" ? "live.playingAgainstFrom" : "live.playingAgainst", { colour: stoneName(say, seat).toLowerCase(), country: opponent.country, name: () => <span className="font-medium text-ink">{shownName(opponent.name)}</span> })}
           {opponent.awayUntil ? (
             <>
               {say.sentences(["", ""])}
-              {weave(say.say("live.awayUntil"), { when: <LocalTime at={opponent.awayUntil} style="date" /> })}
+              {say.rich("live.awayUntil", { when: () => <LocalTime at={opponent.awayUntil!} style="date" /> })}
             </>
           ) : null}
         </p>

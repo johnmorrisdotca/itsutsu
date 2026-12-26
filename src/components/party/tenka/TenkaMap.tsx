@@ -16,7 +16,7 @@ import { TenkaWraps } from "./TenkaWraps";
 import { READABLE_SCALE, areaAround, nearestTerritory } from "./tenkaView";
 import { useMapView } from "./useMapView";
 import { tenkaNeutralMarble, tenkaRegionWords, tenkaWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * THE WORLD, ON THE SITE'S OWN BOARD.
@@ -41,7 +41,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * enough that every counter there is drawn whole.
  */
 export function TenkaMap({ game, appearance, marks, onTerritory, readOnly: preview = false, handle }: TenkaMapProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const TENKA_COPY = tenkaWords(say.locale);
   const TENKA_REGION_NAMES = tenkaRegionWords(say.locale);
   // Every place's marble as this table shows it, with any colour a player chose (`usePartyMarbles`).

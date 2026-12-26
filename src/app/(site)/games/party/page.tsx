@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-
 import { withWords } from "@/components/i18n/PageWords";
 import { FamilyMark } from "@/components/games/FamilyMark";
 import { FamilyShelf } from "@/components/games/FamilyShelf";
@@ -9,7 +8,7 @@ import { PageTitle } from "@/components/layout/Headings";
 import { Page } from "@/components/layout/Page";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import Link from "@/components/ui/Link";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { Paired } from "@/components/i18n/Paired";
 import { pairedText } from "@/lib/gomoku/seatWords";
 import { familyBlurb } from "@/lib/gomoku/familyCopy";
@@ -20,8 +19,8 @@ import { familyCountWords } from "@/lib/gomoku/familyWords";
 const PARTY = GAME_FAMILIES.find((family) => family.key === "party");
 
 export async function generateMetadata(): Promise<Metadata> {
-  const say = await currentSpeaker();
-  return { title: PARTY === undefined ? say.say("gamepages.games") : pairedText(say, PARTY.title, PARTY.kanji) };
+  const say = await currentTranslations();
+  return { title: PARTY === undefined ? say("gamepages.games") : pairedText(say, PARTY.title, PARTY.kanji) };
 }
 
 /**
@@ -41,7 +40,7 @@ export async function generateMetadata(): Promise<Metadata> {
  * everybody, prerendered.
  */
 async function PartyGamesPage() {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const locale = say.locale;
   if (PARTY === undefined) notFound();
   return (
@@ -57,7 +56,7 @@ async function PartyGamesPage() {
       <div className="flex items-center gap-4" data-testid="party-family">
         <FamilyMark family={PARTY.title} size="regular" />
         <p className="text-sm text-muted" data-testid="family-guest-count">
-          {say.say("gamepages.partyNote", { count: familyCountWords(PARTY, say) })}
+          {say("gamepages.partyNote", { count: familyCountWords(PARTY, say) })}
         </p>
       </div>
 
@@ -65,7 +64,7 @@ async function PartyGamesPage() {
 
       <p className="text-sm">
         <Link href="/games" className="underline underline-offset-4" data-testid="family-all-games">
-          <Paired en={say.say("gamepages.everyFamily")} kanji="全種目" kanjiClassName="font-mincho" /> →
+          <Paired en={say("gamepages.everyFamily")} kanji="全種目" kanjiClassName="font-mincho" /> →
         </Link>
       </p>
     </Page>

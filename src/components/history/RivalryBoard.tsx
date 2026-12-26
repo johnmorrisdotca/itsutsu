@@ -2,7 +2,7 @@
 
 import { GameCount } from "@/components/games/GameCount";
 import { GameName } from "@/components/games/GameName";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { PlayerName } from "@/components/players/PlayerName";
 import { LocalTime } from "@/components/ui/LocalTime";
 import { LevelName } from "@/components/xp/LevelName";
@@ -43,7 +43,7 @@ import { SECTION_TITLE } from "@/components/ui/ui.constants";
  * date is rewritten into the reader's zone once the browser takes over.
  */
 export function RivalryBoard({ one, other, readerIsOne, all, game, line, testId = "rivalry" }: RivalryBoardProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const hydrated = useHydrated();
   const who = { one, other, readerIsOne };
   const variant = game?.variant;
@@ -53,7 +53,7 @@ export function RivalryBoard({ one, other, readerIsOne, all, game, line, testId 
   const streak = streakWords(say, who, scope);
   /* Every game beside this game's only where it is a longer list; the same set twice says nothing. */
   const showAll = game !== null && all.total > game.tally.total;
-  const unnamed = say.say("rivalry.unnamed");
+  const unnamed = say("rivalry.unnamed");
   const pair = { memberId: one.memberId, against: other.memberId };
   const mirrored = { memberId: other.memberId, against: one.memberId };
   /*
@@ -82,7 +82,7 @@ export function RivalryBoard({ one, other, readerIsOne, all, game, line, testId 
       />
       <div className="flex flex-col gap-5 px-4 py-5 sm:px-8 sm:py-6">
         <h2 className={`flex flex-wrap items-center justify-center gap-x-2 text-center ${SECTION_TITLE}`}>
-          <span>{say.say("rivalry.title")}</span>
+          <span>{say("rivalry.title")}</span>
           {variant !== undefined ? (
             <>
               <span aria-hidden>·</span>
@@ -104,13 +104,13 @@ export function RivalryBoard({ one, other, readerIsOne, all, game, line, testId 
                 className={`${bigNumber} text-moss ${leader === "other" ? "opacity-60" : ""}`}
                 testId={`${testId}-one-wins`}
               />
-              <span className={smallLabel}>{say.say("rivalry.wins")}</span>
+              <span className={smallLabel}>{say("rivalry.wins")}</span>
             </div>
             <span
               className="mt-3 -rotate-6 rounded-md bg-ink px-2.5 py-1 font-mono text-sm font-black uppercase tracking-[0.2em] text-paper shadow-md sm:mt-5 motion-safe:animate-[rivalry-land_500ms_cubic-bezier(0.2,1.3,0.4,1)_both]"
               aria-hidden
             >
-              {say.say("rivalry.versus")}
+              {say("rivalry.versus")}
             </span>
             <div className="flex flex-col items-center gap-1.5">
               <GameCount
@@ -121,7 +121,7 @@ export function RivalryBoard({ one, other, readerIsOne, all, game, line, testId 
                 className={`${bigNumber} text-shu ${leader === "one" ? "opacity-60" : ""}`}
                 testId={`${testId}-other-wins`}
               />
-              <span className={smallLabel}>{say.say("rivalry.wins")}</span>
+              <span className={smallLabel}>{say("rivalry.wins")}</span>
             </div>
           </div>
 
@@ -136,13 +136,13 @@ export function RivalryBoard({ one, other, readerIsOne, all, game, line, testId 
         </p>
 
         <dl className="grid grid-cols-2 gap-x-4 gap-y-3 border-t border-rule pt-4 text-sm sm:flex sm:flex-wrap sm:justify-center sm:gap-x-10">
-          <Stat label={say.say("rivalry.games")}>
+          <Stat label={say("rivalry.games")}>
             <GameCount count={scope.total} variant={variant} {...pair} outcome="decided" testId={`${testId}-games`} />
           </Stat>
-          <Stat label={say.say("rivalry.draws")}>
+          <Stat label={say("rivalry.draws")}>
             <GameCount count={scope.draws} variant={variant} {...pair} outcome="drawn" testId={`${testId}-draws`} />
           </Stat>
-          <Stat label={say.say("rivalry.streak")}>
+          <Stat label={say("rivalry.streak")}>
             <span data-testid={`${testId}-streak`}>{streak ?? NO_STREAK_TEXT}</span>
           </Stat>
           {/*
@@ -152,20 +152,20 @@ export function RivalryBoard({ one, other, readerIsOne, all, game, line, testId 
             game. The LINE's gap still reads every game, because a sentence
             about not having played somebody is about them, not about a game.
           */}
-          <Stat label={say.say("rivalry.lastPlayed")}>
+          <Stat label={say("rivalry.lastPlayed")}>
             <span data-testid={`${testId}-last`}>
-              {scope.lastPlayedAt === null ? say.say("rivalry.notYet") : <LocalTime at={scope.lastPlayedAt} style="date" />}
+              {scope.lastPlayedAt === null ? say("rivalry.notYet") : <LocalTime at={scope.lastPlayedAt} style="date" />}
             </span>
           </Stat>
           {showAll ? (
-            <Stat label={say.say("rivalry.allGames")}>
+            <Stat label={say("rivalry.allGames")}>
               <span className="tabular-nums" data-testid={`${testId}-all`}>
                 <GameCount count={all.wins} {...pair} outcome="won" testId={`${testId}-all-one-wins`} />
                 {" – "}
                 <GameCount count={all.losses} {...mirrored} outcome="won" testId={`${testId}-all-other-wins`} />
                 <span className="text-muted">
                   {" · "}
-                  {say.say("rivalry.draws")}{" "}
+                  {say("rivalry.draws")}{" "}
                 </span>
                 <GameCount count={all.draws} {...pair} outcome="drawn" testId={`${testId}-all-draws`} />
               </span>

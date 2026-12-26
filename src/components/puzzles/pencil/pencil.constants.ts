@@ -1,4 +1,6 @@
-import { speaker, type CountKey, type Speaker } from "@/lib/i18n/i18n";
+import { translatorFor } from "@/lib/i18n/translations";
+import type { CountKey, Say } from "@/lib/i18n/messages.types";
+
 import { DEFAULT_LOCALE, type PhraseKey } from "@/lib/i18n/i18n.constants";
 import { checkSentence } from "@/lib/puzzles/checkWords";
 import type { PencilKind } from "@/lib/puzzles/pencil/pencil.types";
@@ -27,8 +29,8 @@ export const PENCIL_COPY: Record<PencilKind, { howTo: string; corner?: string; t
 };
 
 /** What a Check says: how many of the marks are wrong and how many are still to make, never which. */
-export function pencilChecked(kind: PencilKind, checked: { wrong: number; missing: number }, say: Speaker = speaker(DEFAULT_LOCALE)): string {
-  const left = checked.missing > 0 ? say.say(LEFT_PHRASE[kind], { count: String(checked.missing) }) : null;
+export function pencilChecked(kind: PencilKind, checked: { wrong: number; missing: number }, say: Say = translatorFor(DEFAULT_LOCALE)): string {
+  const left = checked.missing > 0 ? say(LEFT_PHRASE[kind], { count: String(checked.missing) }) : null;
   return checkSentence(say, "pgrid.check.okPlace", checked.wrong, WRONG_PHRASE[kind], left);
 }
 
@@ -51,15 +53,15 @@ const LEFT_PHRASE = {
 } as const satisfies Record<PencilKind, PhraseKey>;
 
 /** What a step wrote at one mark place, for the list of steps. */
-export function pencilStepWord(kind: PencilKind, value: string | number, say: Speaker = speaker(DEFAULT_LOCALE), words: typeof PENCIL_COPY = PENCIL_COPY): string {
-  if (value === "." || value === 0) return say.say("pgrid.step.cleared");
+export function pencilStepWord(kind: PencilKind, value: string | number, say: Say = translatorFor(DEFAULT_LOCALE), words: typeof PENCIL_COPY = PENCIL_COPY): string {
+  if (value === "." || value === 0) return say("pgrid.step.cleared");
   return words[kind].step === "" ? String(value) : words[kind].step;
 }
 
 /** A Loop (Slitherlink) edge said in words, for the list of steps: which line of the grid, and where along it. */
-export function edgeWords(size: number, edge: number, say: Speaker = speaker(DEFAULT_LOCALE)): string {
+export function edgeWords(size: number, edge: number, say: Say = translatorFor(DEFAULT_LOCALE)): string {
   const horizontal = size * (size + 1);
-  if (edge < horizontal) return say.say("pgrid.step.hLine", { row: String(Math.floor(edge / size) + 1), column: String((edge % size) + 1) });
+  if (edge < horizontal) return say("pgrid.step.hLine", { row: String(Math.floor(edge / size) + 1), column: String((edge % size) + 1) });
   const at = edge - horizontal;
-  return say.say("pgrid.step.vLine", { row: String(Math.floor(at / (size + 1)) + 1), column: String((at % (size + 1)) + 1) });
+  return say("pgrid.step.vLine", { row: String(Math.floor(at / (size + 1)) + 1), column: String((at % (size + 1)) + 1) });
 }

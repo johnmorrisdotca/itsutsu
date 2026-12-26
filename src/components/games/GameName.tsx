@@ -1,8 +1,7 @@
 "use client";
 
 import Link from "@/components/ui/Link";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { RAISED_LINK, STRETCHED_LINK } from "@/components/ui/ui.constants";
 import { NAME_KANJI_CLASS } from "./games.constants";
 import { type GameKey, gameCopyOf } from "@/lib/catalogue/gameKeys";
@@ -76,7 +75,7 @@ export function GameName({
   stretched?: boolean;
   className?: string;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const known = knownGame(variant, name);
   const copy = known === null ? null : gameCopyOf(known);
 
@@ -84,7 +83,7 @@ export function GameName({
     return (
       <span
         className={`text-muted italic ${className}`}
-        title={say.say("gamepages.notHere")}
+        title={say("gamepages.notHere")}
         data-testid="game-not-here"
       >
         {name ?? variant ?? ""}

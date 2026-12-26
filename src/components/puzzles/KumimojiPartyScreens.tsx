@@ -1,10 +1,8 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
 import { useState } from "react";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import type { BoardThemeTokens } from "@/components/board/board.types";
 import { WinCoverOver } from "@/components/game/WinCover";
@@ -54,7 +52,7 @@ export function KumimojiPartyNames({
   replacing: PartyGame | null;
   onBegin: (seats: PartySeat[]) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [computers, setComputers] = useState<readonly boolean[]>(() => Array.from({ length: count }, () => false));
   const nobody = computers.every(Boolean);
   /* A computer's name as it will be dealt: numbered among the computers, in seat order. */
@@ -71,27 +69,27 @@ export function KumimojiPartyNames({
       }}
     >
       <h2 className={SECTION_HEADING}>
-        <Paired en={say.say("pkumi.party.who")} kanji="誰" kanjiClassName={SECTION_HEADING_KANJI} inReadersLanguage />
+        <Paired en={say("pkumi.party.who")} kanji="誰" kanjiClassName={SECTION_HEADING_KANJI} inReadersLanguage />
       </h2>
       <p className="text-sm text-muted">
-        {say.say("pkumi.party.lead", { count: String(count) })}
+        {say("pkumi.party.lead", { count: String(count) })}
       </p>
       <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
         {Array.from({ length: count }, (_, at) => (
           <div key={at} className="flex items-center gap-2 text-sm" data-testid="kumimoji-party-seat-row" data-at={at}>
             <label htmlFor={`kumimoji-party-player-${at}`} className="w-16 shrink-0 text-muted">
-              {say.say("pkumi.party.playerLabel", { n: String(at + 1) })}
+              {say("pkumi.party.playerLabel", { n: String(at + 1) })}
             </label>
             {computers[at] === true ? (
               <span className="flex min-w-0 flex-1 items-center rounded border border-dashed border-rule px-2 py-1.5" data-testid="kumimoji-party-seat-computer-name">
-                {say.say("pkumi.party.computerName", { n: String(computerNumber(at)) })}
+                {say("pkumi.party.computerName", { n: String(computerNumber(at)) })}
               </span>
             ) : (
               <input
                 id={`kumimoji-party-player-${at}`}
                 name={`player-${at}`}
                 defaultValue={remembered[at] ?? ""}
-                placeholder={say.say("pkumi.party.playerLabel", { n: String(at + 1) })}
+                placeholder={say("pkumi.party.playerLabel", { n: String(at + 1) })}
                 maxLength={KUMIMOJI_PARTY.nameMost}
                 autoComplete="off"
                 className="min-w-0 flex-1 rounded border border-rule bg-paper px-2 py-1.5 text-ink"
@@ -102,7 +100,7 @@ export function KumimojiPartyNames({
             <button
               type="button"
               aria-pressed={computers[at] === true}
-              aria-label={say.say("pkumi.party.computerAria", { n: String(at + 1) })}
+              aria-label={say("pkumi.party.computerAria", { n: String(at + 1) })}
               className={`shrink-0 rounded-full border p-0.5 ${computers[at] === true ? "border-ochre bg-ochre-soft" : "border-transparent opacity-60 hover:opacity-100"}`}
               onClick={() => setComputers((now) => now.map((one, seat) => (seat === at ? !one : one)))}
               data-testid="kumimoji-party-seat-computer"
@@ -115,19 +113,19 @@ export function KumimojiPartyNames({
       </div>
       {replacing === null ? null : (
         <p className="text-sm text-muted" data-testid="kumimoji-party-replacing">
-          {say.say("pkumi.party.replacing")}
+          {say("pkumi.party.replacing")}
           {say.sentences(["", ""])}
           <Link href={partyAddress(replacing)} className="underline underline-offset-2">
-            {say.say("pkumi.party.continueThat")}
+            {say("pkumi.party.continueThat")}
           </Link>
           {say.sentence("")}
         </p>
       )}
       <p className="min-h-5 text-sm text-muted" data-testid="kumimoji-party-names-note">
-        {nobody ? say.say("pkumi.party.nobody") : ""}
+        {nobody ? say("pkumi.party.nobody") : ""}
       </p>
       <button type="submit" className={PLAY_BUTTON} disabled={nobody} data-testid="kumimoji-party-begin">
-        <PressLabel words={say.say("pkumi.party.begin")} kanji="始" />
+        <PressLabel words={say("pkumi.party.begin")} kanji="始" />
       </button>
     </form>
   );
@@ -138,11 +136,11 @@ export function KumimojiPartyNames({
  * everybody, which asks twice.
  */
 export function KumimojiPartyOrder({ game, onEnd }: { game: PartyGame; onEnd: () => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [ending, setEnding] = useState(false);
   return (
     <>
-      <ol className="flex flex-wrap justify-center gap-x-3 gap-y-1 text-sm text-muted" data-testid="kumimoji-party-order" aria-label={say.say("pkumi.party.orderAria")}>
+      <ol className="flex flex-wrap justify-center gap-x-3 gap-y-1 text-sm text-muted" data-testid="kumimoji-party-order" aria-label={say("pkumi.party.orderAria")}>
         {game.players.map((_, at) => (
           <li key={at} className={at === game.turn ? "font-semibold text-ink" : game.resigned.includes(at) ? "line-through" : ""} data-resigned={game.resigned.includes(at) ? "true" : undefined}>
             {seatName(say, game, at)}
@@ -154,17 +152,17 @@ export function KumimojiPartyOrder({ game, onEnd }: { game: PartyGame; onEnd: ()
       <div className="flex flex-wrap items-center justify-center gap-2 text-sm">
         {ending ? (
           <>
-            <span>{say.say("pkumi.party.endAsk")}</span>
+            <span>{say("pkumi.party.endAsk")}</span>
             <button type="button" className={`${BUTTON_BASE} ${BUTTON_STRONG}`} onClick={onEnd} data-testid="kumimoji-party-end-yes">
-              {say.say("pkumi.party.endYes")}
+              {say("pkumi.party.endYes")}
             </button>
             <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET}`} onClick={() => setEnding(false)}>
-              {say.say("pkumi.party.keepPlaying")}
+              {say("pkumi.party.keepPlaying")}
             </button>
           </>
         ) : (
           <button type="button" className="text-muted underline underline-offset-2" onClick={() => setEnding(true)} data-testid="kumimoji-party-end">
-            {say.say("pkumi.party.endGame")}
+            {say("pkumi.party.endGame")}
           </button>
         )}
       </div>
@@ -173,16 +171,16 @@ export function KumimojiPartyOrder({ game, onEnd }: { game: PartyGame; onEnd: ()
 }
 
 /** A word in brackets after a name: " (bot)" in English, "（コンピュータ）" in Japanese. */
-function marked(say: Speaker, key: PhraseKey): string {
-  return !say.spacesBetweenWords ? `（${say.say(key)}）` : ` (${say.say(key)})`;
+function marked(say: Say, key: PhraseKey): string {
+  return !say.spacesBetweenWords ? `（${say(key)}）` : ` (${say(key)})`;
 }
 
 /** The line over the finish: who won, how. */
-function headline(game: PartyGame, say: Speaker): string {
+function headline(game: PartyGame, say: Say): string {
   const winners = winnersOf(game).map((at) => seatName(say, game, at));
-  if (game.ending === "tied") return say.say("pkumi.party.tied", { names: inALine(say, winners) });
-  if (game.ending === "standing") return say.say("pkumi.party.standing", { name: winners[0] ?? "" });
-  return winners.length === 1 ? say.say("pkumi.party.wins", { name: winners[0]! }) : say.say("pkumi.party.share", { names: inALine(say, winners) });
+  if (game.ending === "tied") return say("pkumi.party.tied", { names: inALine(say, winners) });
+  if (game.ending === "standing") return say("pkumi.party.standing", { name: winners[0] ?? "" });
+  return winners.length === 1 ? say("pkumi.party.wins", { name: winners[0]! }) : say("pkumi.party.share", { names: inALine(say, winners) });
 }
 
 /**
@@ -202,7 +200,7 @@ export function KumimojiPartyFinish({
   /** The win's cover over every player's crossword, when the game ended on this page (`WinCover`); none where the page around draws its own. */
   cover?: { news: WinNews | null; onClose: () => void } | null;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const all = <KumimojiPartyAll game={game} theme={theme} />;
   return (
     <div className="flex flex-col gap-4" data-testid="kumimoji-party-finish" data-ending={game.ending ?? ""}>
@@ -233,12 +231,12 @@ export function KumimojiPartyFinish({
  * answer to the Resume a solo game has there.
  */
 export function KumimojiPartyResume() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const game = useKeptParty();
   if (game === null || game.ending !== null) return null;
   return (
     <Link href={partyAddress(game)} className={`${BUTTON_BASE} ${BUTTON_QUIET} w-full`} data-testid="kumimoji-party-continue">
-      {say.say("pkumi.party.continueGame")} →
+      {say("pkumi.party.continueGame")} →
     </Link>
   );
 }

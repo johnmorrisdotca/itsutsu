@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 
 import {
   FAMILY_FOLD,
@@ -56,7 +56,7 @@ export function FamilyFold({
   load?: (familyKey: string) => Promise<ReactNode>;
   children?: ReactNode;
 }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   const [loaded, setLoaded] = useState<{ games: ReactNode } | "failed" | null>(null);
   const asking = useRef(false);
   const hydrated = useHydrated();
@@ -116,7 +116,7 @@ export function FamilyFold({
       {...readyMark(hydrated)}
     >
       {summary}
-      {load === undefined ? children : loaded === null ? <p className="mt-2 text-sm text-muted" data-testid="family-loading">{say.say("gamepages.familyLoading")}</p> : loaded === "failed" ? <p className="mt-2 text-sm text-muted" data-testid="family-failed">{say.say("gamepages.familyFailed")}</p> : loaded.games}
+      {load === undefined ? children : loaded === null ? <p className="mt-2 text-sm text-muted" data-testid="family-loading">{say("gamepages.familyLoading")}</p> : loaded === "failed" ? <p className="mt-2 text-sm text-muted" data-testid="family-failed">{say("gamepages.familyFailed")}</p> : loaded.games}
     </details>
   );
 }

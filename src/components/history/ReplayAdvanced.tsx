@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { ChallengeButton } from "@/components/mine/ChallengeButton";
 import { SectionTitle } from "@/components/ui/Controls";
 import { forkOffered } from "@/lib/history/fork";
@@ -22,29 +21,29 @@ import { forkOffered } from "@/lib/history/fork";
  * follows it from here into the game it makes.
  */
 export function ReplayAdvanced({ gameId, variant, move, last, seated }: { gameId: string; variant: string; move: number; last: number; seated: boolean }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   if (!seated) return null;
   const offered = forkOffered({ move, last, seated });
   return (
     <details className="group flex flex-col gap-2" data-testid="replay-advanced">
       <summary className="flex cursor-pointer list-none items-center justify-between gap-2">
-        <SectionTitle kanji="詳細">{say.say("replay.advanced")}</SectionTitle>
+        <SectionTitle kanji="詳細">{say("replay.advanced")}</SectionTitle>
         <span className="text-xs text-muted">
-          <span className="group-open:hidden">{say.say("replay.show")}</span>
-          <span className="hidden group-open:inline">{say.say("replay.hide")}</span>
+          <span className="group-open:hidden">{say("replay.show")}</span>
+          <span className="hidden group-open:inline">{say("replay.hide")}</span>
         </span>
       </summary>
       <div className="mt-2 flex flex-col items-start gap-2">
         {offered ? (
           <>
             <p className="text-xs text-muted" data-testid="replay-advanced-says">
-              {say.say("replay.forkSays", { move: String(move) })}
+              {say("replay.forkSays", { move: String(move) })}
             </p>
-            <ChallengeButton from={{ id: gameId, move }} variant={variant} label={`${say.say("replay.forkLabel", { move: String(move) })}${say.pairsWithKanji ? " 分岐" : ""}`} />
+            <ChallengeButton from={{ id: gameId, move }} variant={variant} label={`${say("replay.forkLabel", { move: String(move) })}${say.pairsWithKanji ? " 分岐" : ""}`} />
           </>
         ) : (
           <p className="text-xs text-muted" data-testid="replay-advanced-hint">
-            {say.say("replay.forkHint")}
+            {say("replay.forkHint")}
           </p>
         )}
       </div>

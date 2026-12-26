@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import {
   OBSTACLE_LAYOUTS,
   OPENING_RULES,
@@ -19,7 +20,6 @@ import { boardPhrase } from "@/lib/gomoku/boardWords";
 import { describeHeadStart } from "@/lib/gomoku/headStartWords";
 import { openingCopy } from "@/lib/gomoku/openingCopy";
 import { pairedText, stoneName } from "@/lib/gomoku/seatWords";
-import type { Speaker } from "@/lib/i18n/i18n";
 
 /**
  * WHAT THE DOORSTEP SAYS, IN SENTENCES.
@@ -53,7 +53,7 @@ function other(stone: Stone): Stone {
 }
 
 /** A colour inside a sentence: "black", not "Black". */
-function colourWord(say: Speaker, stone: Stone): string {
+function colourWord(say: Say, stone: Stone): string {
   return stoneName(say, stone).toLowerCase();
 }
 
@@ -82,9 +82,9 @@ export type DoorstepWho = {
 };
 
 /** A name as this site prints it, with a program marked as one. */
-export function playerWord(name: string, computer: boolean, say: Speaker): string {
+export function playerWord(name: string, computer: boolean, say: Say): string {
   if (!computer) return shownName(name);
-  return say.pairsWithKanji ? `${name} ${ROBOT_KANJI}` : say.say("summary.computerNamed", { name });
+  return say.pairsWithKanji ? `${name} ${ROBOT_KANJI}` : say("summary.computerNamed", { name });
 }
 
 /**
@@ -100,7 +100,7 @@ export function playerWord(name: string, computer: boolean, say: Speaker): strin
  * black. So the page says the opening decides, which is true and useful, rather
  * than naming a colour that is in range and wrong half the time.
  */
-export function describeSeating(rules: { opening: string }, who: DoorstepWho, say: Speaker): string {
+export function describeSeating(rules: { opening: string }, who: DoorstepWho, say: Say): string {
   /*
    * The offer note is appended to whatever the seating turns out to be, rather
    * than written into each branch: there are four ways out of the function
@@ -112,22 +112,22 @@ export function describeSeating(rules: { opening: string }, who: DoorstepWho, sa
   return describeSeats(rules, who, say) + (note === "" ? "" : say.sentences(["", note]));
 }
 
-function describeSeats(rules: { opening: string }, who: DoorstepWho, say: Speaker): string {
+function describeSeats(rules: { opening: string }, who: DoorstepWho, say: Say): string {
   const against = who.opponent === null ? null : playerWord(who.opponent, who.computer, say);
 
   if (who.screen) {
-    return say.say("summary.screen");
+    return say("summary.screen");
   }
 
   if (openingDecidesColours(rules.opening as OpeningRule)) {
     const opening = OPENING_DISPLAY[rules.opening as OpeningRule] === undefined ? rules.opening : openingCopy(rules.opening as OpeningRule, say.locale).label;
     return against === null
-      ? say.say("summary.openingDecidesPosted", { opening })
-      : say.say("summary.openingDecidesAgainst", { opening, against });
+      ? say("summary.openingDecidesPosted", { opening })
+      : say("summary.openingDecidesAgainst", { opening, against });
   }
 
   if (who.lot === true) {
-    return against === null ? say.say("summary.lotPosted") : say.say("summary.lotAgainst", { against });
+    return against === null ? say("summary.lotPosted") : say("summary.lotAgainst", { against });
   }
   if (who.mine === null) {
     /*
@@ -135,15 +135,15 @@ function describeSeats(rules: { opening: string }, who: DoorstepWho, say: Speake
      * page has not met yet, and it answers the way this codebase answers an
      * unmeasurable question: it declines rather than guessing a colour.
      */
-    return against === null ? say.say("summary.settledPosted") : say.say("summary.settledAgainst", { against });
+    return against === null ? say("summary.settledPosted") : say("summary.settledAgainst", { against });
   }
 
   const mine = colourWord(say, who.mine);
   const theirs = colourWord(say, other(who.mine));
-  const order = say.say(who.mine === who.opener ? "summary.moveFirst" : "summary.moveSecond");
+  const order = say(who.mine === who.opener ? "summary.moveFirst" : "summary.moveSecond");
   return against === null
-    ? say.say("summary.seatedPosted", { mine, theirs, order })
-    : say.say("summary.seatedAgainst", { against, mine, theirs, order });
+    ? say("summary.seatedPosted", { mine, theirs, order })
+    : say("summary.seatedAgainst", { against, mine, theirs, order });
 }
 
 /**
@@ -160,10 +160,10 @@ function describeSeats(rules: { opening: string }, who: DoorstepWho, say: Speake
  * board at one screen either — neither names anybody to ask — and those two
  * never reach here, since this only runs where `who.opponent` is a name.
  */
-export function offerNote(who: DoorstepWho, say: Speaker): string {
+export function offerNote(who: DoorstepWho, say: Say): string {
   if (who.computer || who.screen || who.opponent === null) return "";
   const them = playerWord(who.opponent, who.computer, say);
-  return say.say("summary.offerNote", { them });
+  return say("summary.offerNote", { them });
 }
 
 /**
@@ -185,7 +185,7 @@ export function offerNote(who: DoorstepWho, say: Speaker): string {
  * move no rating whatever the draft says, so "Rated." above either would be this
  * page contradicting itself in two sentences.
  */
-export function describeGameProse(rules: RulesDraft, refused: RatingRefusal | null, say: Speaker): string {
+export function describeGameProse(rules: RulesDraft, refused: RatingRefusal | null, say: Say): string {
   const variant = rules.variant as RuleVariant;
   const copy = RULE_VARIANT_DISPLAY[variant];
   const name = copy === undefined ? variantLabel(rules.variant) : pairedText(say, copy.label, copy.kanji);
@@ -205,7 +205,7 @@ export function describeGameProse(rules: RulesDraft, refused: RatingRefusal | nu
   const board = boardPhrase(variant, size, say);
   const blocked = rules.obstacles === OBSTACLE_LAYOUTS.hoshi;
 
-  const sentences = [say.say(blocked ? "summary.gameOnBlocked" : "summary.gameOn", { name, board })];
+  const sentences = [say(blocked ? "summary.gameOnBlocked" : "summary.gameOn", { name, board })];
   for (const word of describeSettings(rules, refused, say)) {
     if (word.text === openingWords(say, OPENING_RULES.free)) continue;
     sentences.push(say.sentence(word.text));
@@ -231,7 +231,7 @@ export function describeGameProse(rules: RulesDraft, refused: RatingRefusal | nu
 export function describeLineage(
   again: { opponent: { name: string; computer: boolean } } | null,
   { repeat, sameOpponent }: { repeat: boolean; sameOpponent: boolean },
-  say: Speaker,
+  say: Say,
 ): string | null {
   if (again === null) return null;
   const them = playerWord(again.opponent.name, again.opponent.computer, say);

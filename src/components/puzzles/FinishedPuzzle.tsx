@@ -1,11 +1,10 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
 import dynamic from "next/dynamic";
 import { useMemo, useState, type ReactNode } from "react";
 
 import { BoardFocus } from "@/components/board/BoardFocus";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import type { BoardStory } from "@/components/board/board.types";
 import { symbolOf } from "@/lib/puzzles/puzzleCode";
@@ -115,7 +114,7 @@ export function FinishedPuzzle({
   story: BoardStory;
 }) {
   const { style } = useWordStyle();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const hydrated = useHydrated();
   // Where a word's or a Solitaire's replay stands, held out here: opening the box on its own moves what is inside it.
   const [wordAt, setWordAt] = useState<number | null>(null);
@@ -162,7 +161,7 @@ export function FinishedPuzzle({
         </div>
         <MeikyuuColours className="self-start" />
         <p className="text-sm text-muted" data-testid={`solve-note-${state}`}>
-          {say.say(MEIKYUU_NOTES[state]!)}
+          {say(MEIKYUU_NOTES[state]!)}
         </p>
       </Focused>
     );
@@ -178,7 +177,7 @@ export function FinishedPuzzle({
           <TobiishiStill code={givens} way={answer} solved={answer !== null || derive} />
         </div>
         <p className="text-sm text-muted" data-testid={`solve-note-${state}`}>
-          {say.say(TOBIISHI_NOTES[state]!)}
+          {say(TOBIISHI_NOTES[state]!)}
         </p>
       </Focused>
     );
@@ -298,7 +297,7 @@ const SUIDO_NOTES: Record<string, PhraseKey | null> = {
  * every board has is worked out here, in the browser, once the page has taken over.
  */
 function SuidoFinished({ size, level, givens, answer, steps, derive, story, hydrated }: { size: number; level: PuzzleLevel; givens: string; answer: string | null; steps: string | null; derive: boolean; story: BoardStory; hydrated: boolean }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   // The board as it stood, the last grid of the steps kept: a Suido code is longer than its cells, so the log is read at its first grid's length.
   const stood = useMemo(() => (steps === null ? null : (decodeStepLog(steps, steps.split("~")[0]!.length)?.at(-1) ?? null)), [steps]);
   const worked = useMemo(() => (answer === null && stood === null && derive && hydrated ? solvedAnswerOf("suido", size, level, givens) : null), [answer, stood, derive, hydrated, size, level, givens]);
@@ -313,7 +312,7 @@ function SuidoFinished({ size, level, givens, answer, steps, derive, story, hydr
         <SuidoBoard layout={game.start} masks={game.masks} quarters={game.quarters} readOnly done />
       </div>
       <p className="text-sm text-muted" data-testid={`solve-note-${state}`}>
-        {SUIDO_NOTES[state] === null ? "" : say.say(SUIDO_NOTES[state]!)}
+        {SUIDO_NOTES[state] === null ? "" : say(SUIDO_NOTES[state]!)}
       </p>
     </Focused>
   );
@@ -340,7 +339,7 @@ function GridReplay({
   story: BoardStory;
   hydrated: boolean;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   /* The answer worked out in the browser, after it has taken over from the
      server's page: never on the server, and once, however often it draws. */
   const worked = useMemo(() => (answer === null && derive && hydrated ? solvedAnswerOf(kind, size, level, givens) : null), [answer, derive, hydrated, kind, size, level, givens]);
@@ -371,7 +370,7 @@ function GridReplay({
         />
       ) : null}
       <p className="text-sm text-muted" data-testid={`solve-note-${state}`}>
-        {NOTES[state] === null ? "" : say.say(NOTES[state]!)}
+        {NOTES[state] === null ? "" : say(NOTES[state]!)}
       </p>
     </Focused>
   );
@@ -390,20 +389,20 @@ const NOTES: Record<string, PhraseKey | null> = {
 const BLACK_WHITE_STEPS: Record<number, PhraseKey> = { 1: "pgrid.step.black", 2: "pgrid.step.white" };
 
 /** What a step wrote in a cell, for the list of steps: "7", "a stone", "white", "cleared". */
-function sayCell(kind: PuzzleKind, value: number | string, say: Speaker): string {
-  if (kind === "hiddenStones") return say.say(value === "stone" ? "pgrid.step.stone" : value === "cross" ? "pgrid.step.cross" : "pgrid.step.cleared");
-  if (kind === "blackAndWhite") return say.say(BLACK_WHITE_STEPS[value as number] ?? "pgrid.step.cleared");
-  if (kind === "bridges") return bridgesCellWords(say.locale)[value as string] ?? say.say("pgrid.step.island", { count: String(value) });
+function sayCell(kind: PuzzleKind, value: number | string, say: Say): string {
+  if (kind === "hiddenStones") return say(value === "stone" ? "pgrid.step.stone" : value === "cross" ? "pgrid.step.cross" : "pgrid.step.cleared");
+  if (kind === "blackAndWhite") return say(BLACK_WHITE_STEPS[value as number] ?? "pgrid.step.cleared");
+  if (kind === "bridges") return bridgesCellWords(say.locale)[value as string] ?? say("pgrid.step.island", { count: String(value) });
   if (kind === "pictureLogic") return pictureCellWords(say.locale)[value === 1 ? "#" : value === 2 ? "x" : "."]!;
   if (isPencilKind(kind)) return pencilStepWord(kind, value, say, pencilCopy(say.locale));
   if (kind === "jirai") return jiraiStepWord(String(value), say);
   if (kind === "hitofude") return hitofudeStepWord(value, say);
-  return value === 0 ? say.say("pgrid.step.cleared") : symbolOf(value as number);
+  return value === 0 ? say("pgrid.step.cleared") : symbolOf(value as number);
 }
 
 /** One frame drawn on the kind's own grid, read-only. */
 function GridOf({ kind, size, frame }: { kind: PuzzleKind; size: number; frame: Frame }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   if (frame.kind === "stones") return <HiddenStonesGrid size={size} regions={frame.regions} marks={frame.cells} done={readOnly} onPress={NOTHING} />;
   if (frame.kind === "blackAndWhite") return <BlackAndWhiteGrid size={size} givens={frame.printed} stones={frame.cells} done={readOnly} onPress={NOTHING} />;
   if (frame.kind === "bridges") {
@@ -420,10 +419,10 @@ function GridOf({ kind, size, frame }: { kind: PuzzleKind; size: number; frame: 
   }
   if (frame.kind === "hitofude") {
     const code = frame.cells.join("");
-    return <HitofudeBoard size={size} givens={frame.givens} code={code} solved={checkHitofude(size, frame.givens, code).ok} readOnly label={say.say("pgrid.finished.puzzle")} />;
+    return <HitofudeBoard size={size} givens={frame.givens} code={code} solved={checkHitofude(size, frame.givens, code).ok} readOnly label={say("pgrid.finished.puzzle")} />;
   }
-  if (frame.kind === "jirai") return <JiraiBoard size={size} givens={frame.givens} code={frame.cells.join("")} readOnly label={say.say("pgrid.finished.jirai")} />;
-  if (frame.kind === "pencil") return <PencilBoard kind={frame.pencil} size={size} givens={frame.givens} code={frame.cells.join("")} readOnly label={say.say("pgrid.finished.puzzle")} />;
+  if (frame.kind === "jirai") return <JiraiBoard size={size} givens={frame.givens} code={frame.cells.join("")} readOnly label={say("pgrid.finished.jirai")} />;
+  if (frame.kind === "pencil") return <PencilBoard kind={frame.pencil} size={size} givens={frame.givens} code={frame.cells.join("")} readOnly label={say("pgrid.finished.puzzle")} />;
   const asked = frame.asked;
   return (
     <PuzzleGrid
@@ -444,9 +443,9 @@ function GridOf({ kind, size, frame }: { kind: PuzzleKind; size: number; frame: 
 
 /** The board and what goes under it, in the box that opens on its own; marked ready once the browser has it. */
 function Focused({ story, hydrated, testId, state, children }: { story: BoardStory; hydrated: boolean; testId: string; state: string; children: ReactNode }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
-    <BoardFocus label={say.say("pgrid.finished.thisPuzzle")} story={story} layout="flex flex-col gap-3">
+    <BoardFocus label={say("pgrid.finished.thisPuzzle")} story={story} layout="flex flex-col gap-3">
       <div className="flex flex-col gap-3" data-testid={testId} data-state={state} {...readyMark(hydrated)}>
         {children}
       </div>

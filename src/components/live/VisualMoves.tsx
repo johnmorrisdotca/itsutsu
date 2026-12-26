@@ -1,7 +1,7 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { MosaicDialog } from "@/components/history/MosaicDialog";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { stoneName } from "@/lib/gomoku/seatWords";
 import { variantName } from "@/lib/gomoku/variantCopy";
 import { VARIANT_SPECS } from "@/lib/gomoku/gomoku.constants";
@@ -22,7 +22,7 @@ import { MOSAIC_COPY } from "@/lib/record/mosaic.constants";
  * could disagree with the first, and redrawing it takes a moment.
  */
 export function VisualMoves({ detail }: { detail: GameDetail }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const variant = detail.variant as RuleVariant;
   if (!mosaicDraws(variant) || detail.moves.length === 0) return null;
   return (
@@ -33,15 +33,15 @@ export function VisualMoves({ detail }: { detail: GameDetail }) {
       size={detail.size}
       grid={VARIANT_SPECS[variant].grid}
       title={() => ({
-        name: say.say("mosaic.vs", { black: detail.blackName || stoneName(say, "black"), white: detail.whiteName || stoneName(say, "white") }),
+        name: say("mosaic.vs", { black: detail.blackName || stoneName(say, "black"), white: detail.whiteName || stoneName(say, "white") }),
         details: [
           `${variantName(variant, say)} ${detail.size}×${detail.size}`,
-          `${say.say("mosaic.inPlay")}, ${say.count("count.move", detail.moves.length)}`,
+          `${say("mosaic.inPlay")}, ${say("count.move", { ...countValues(say.locale, detail.moves.length) })}`,
           MOSAIC_COPY.site,
         ],
       })}
       fileName={`itsutsu-${slugFor(variant)}-${detail.id}-move-${detail.moves.length}.png`}
-      alt={say.say("mosaic.altSoFar", { count: say.count("count.move", detail.moves.length) })}
+      alt={say("mosaic.altSoFar", { count: say("count.move", { ...countValues(say.locale, detail.moves.length) }) })}
     />
   );
 }

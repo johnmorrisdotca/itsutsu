@@ -1,9 +1,9 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { BUTTON_BASE, BUTTON_QUIET } from "@/components/ui/ui.constants";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 
@@ -66,8 +66,8 @@ export function ViewPad({
   testId: string;
   inline?: boolean;
 }) {
-  const say = useSpeaker();
-  const label = testId === "kumimoji" ? say.say("pmaze.pad.moveZoomTable") : (given ?? say.say("pmaze.tsunagi.moveZoom"));
+  const say: Translator = useTranslations();
+  const label = testId === "kumimoji" ? say("pmaze.pad.moveZoomTable") : (given ?? say("pmaze.tsunagi.moveZoom"));
   const open = useSyncExternalStore(subscribe, arrowsShown, () => false);
   const toggle = () => keepArrows(!open);
   const arrows = (
@@ -76,10 +76,10 @@ export function ViewPad({
       className={`${BUTTON_BASE} ${BUTTON_QUIET} min-h-9 px-3 py-1 text-xs ${inline ? "" : "shadow-sm"}`}
       onClick={toggle}
       aria-pressed={open}
-      aria-label={say.say(open ? "pmaze.pad.hideArrows" : "pmaze.pad.showArrows")}
+      aria-label={say(open ? "pmaze.pad.hideArrows" : "pmaze.pad.showArrows")}
       data-testid={`${testId}-arrows`}
     >
-      {say.say("pmaze.pad.arrows")}
+      {say("pmaze.pad.arrows")}
     </button>
   );
   if (inline) {
@@ -87,13 +87,13 @@ export function ViewPad({
     return (
       <div className="flex flex-wrap items-center justify-center gap-1.5" role="group" aria-label={label} data-pad="true" data-testid={`${testId}-pad`}>
         <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} min-h-9 px-3 py-1 text-xs`} onClick={onFit} aria-pressed={fitted} data-fit="true" data-testid={`${testId}-fit`}>
-          <Paired en={say.say("puzzle.press.fit")} kanji="全体" kanjiClassName="opacity-70" inReadersLanguage />
+          <Paired en={say("puzzle.press.fit")} kanji="全体" kanjiClassName="opacity-70" inReadersLanguage />
         </button>
         {arrows}
         {(open ? order : []).map((key) => {
           const each = PAD.find((one) => one !== null && one.key === key)!;
           return (
-            <button key={key} type="button" className={TABLE_PAD_KEY} onClick={() => onPress(key)} aria-label={say.say(each.label)} title={say.say(each.label)} data-testid={`${testId}-pad-${key}`}>
+            <button key={key} type="button" className={TABLE_PAD_KEY} onClick={() => onPress(key)} aria-label={say(each.label)} title={say(each.label)} data-testid={`${testId}-pad-${key}`}>
               {each.glyph}
             </button>
           );
@@ -109,12 +109,12 @@ export function ViewPad({
             type="button"
             className={`${BUTTON_BASE} ${BUTTON_QUIET} min-h-9 px-3 py-1 text-xs shadow-sm`}
             onClick={onTurn}
-            aria-label={say.say("pmaze.pad.turnAria")}
-            title={say.say("pmaze.pad.turnTitle")}
+            aria-label={say("pmaze.pad.turnAria")}
+            title={say("pmaze.pad.turnTitle")}
             data-turn="true"
             data-testid={`${testId}-turn`}
           >
-            {say.say("pmaze.pad.turn")}
+            {say("pmaze.pad.turn")}
           </button>
         )}
         {arrows}
@@ -126,7 +126,7 @@ export function ViewPad({
           data-fit="true"
           data-testid={`${testId}-fit`}
         >
-          <Paired en={say.say("puzzle.press.fit")} kanji="全体" kanjiClassName="opacity-70" inReadersLanguage />
+          <Paired en={say("puzzle.press.fit")} kanji="全体" kanjiClassName="opacity-70" inReadersLanguage />
         </button>
       </div>
       {open ? (
@@ -135,7 +135,7 @@ export function ViewPad({
             each === null ? (
               <span key={at} aria-hidden="true" />
             ) : (
-              <button key={each.key} type="button" className={TABLE_PAD_KEY} onClick={() => onPress(each.key)} aria-label={say.say(each.label)} title={say.say(each.label)} data-testid={`${testId}-pad-${each.key}`}>
+              <button key={each.key} type="button" className={TABLE_PAD_KEY} onClick={() => onPress(each.key)} aria-label={say(each.label)} title={say(each.label)} data-testid={`${testId}-pad-${each.key}`}>
                 {each.glyph}
               </button>
             ),

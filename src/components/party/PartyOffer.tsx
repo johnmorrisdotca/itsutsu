@@ -5,8 +5,7 @@ import Link from "@/components/ui/Link";
 import { BUTTON_BASE, BUTTON_QUIET } from "@/components/ui/ui.constants";
 import { PARTY_STATUS } from "@/lib/gomoku/party/partyRace";
 import type { PartyRaceState } from "@/lib/gomoku/party/partyRace.types";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import type { RaceVariant } from "@/lib/gomoku/party/partyRace.types";
 
 import type { PartyRaceKind } from "./party.types";
@@ -20,7 +19,7 @@ import { raceWords } from "./partyWords";
  * of the link, which would only have led back to the same game.
  */
 export function PartyOffer<S extends PartyRaceState, C extends number>({ kind, href }: { kind: PartyRaceKind<S, C>; href: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [game, keep] = kind.useKept();
   const going = game !== undefined && game !== null && game.status === PARTY_STATUS.playing;
   return (

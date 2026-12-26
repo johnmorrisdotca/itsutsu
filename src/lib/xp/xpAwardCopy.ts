@@ -1,7 +1,7 @@
+import { fill } from "@/lib/i18n/copyFill";
 import { RECORDED_FAMILIES } from "@/lib/gomoku/families";
 import { RULE_VARIANT_LIST } from "@/lib/gomoku/gomoku.constants";
 import { copyLocale } from "@/lib/i18n/copyLocale";
-import { fill } from "@/lib/i18n/i18n";
 import { jaText } from "@/lib/i18n/jaText";
 import type { Locale } from "@/lib/i18n/i18n.types";
 import { inWords } from "@/lib/text/inWords";

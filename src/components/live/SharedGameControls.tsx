@@ -1,5 +1,5 @@
 import { writeTurned } from "@/components/board/turned";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { gameCopy } from "@/components/game/game.constants";
 import { stoneName } from "@/lib/gomoku/seatWords";
 import { Button } from "@/components/ui/Controls";
@@ -19,7 +19,7 @@ import type { ColourChooserProps, GoPassProps, RuleNotesProps, TurnBoardProps } 
 
 /** What the rules say about the position that the stones alone do not. */
 export function RuleNotes({ state }: RuleNotesProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   return (
     <>
@@ -34,7 +34,7 @@ export function RuleNotes({ state }: RuleNotesProps) {
       {state.status === GAME_STATUS.playing &&
       rulesFor(state.settings, state.toPlay).forbidden.length > 0 ? (
         <p className="text-xs text-muted">
-          {say.say("live.mayNotPlay", { colour: stoneName(say, state.toPlay) })}
+          {say("live.mayNotPlay", { colour: stoneName(say, state.toPlay) })}
         </p>
       ) : null}
     </>
@@ -42,7 +42,7 @@ export function RuleNotes({ state }: RuleNotesProps) {
 }
 
 export function TurnBoardButton({ gameId, turned }: TurnBoardProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
     <>
       {/*
@@ -57,10 +57,10 @@ export function TurnBoardButton({ gameId, turned }: TurnBoardProps) {
           onClick={() => writeTurned(gameId, !turned)}
           className="rounded-full border border-rule bg-ivory/70 px-3 py-1 text-xs text-ink-soft transition-colors hover:bg-ivory"
           aria-pressed={turned}
-          title={say.say("live.ownView")}
+          title={say("live.ownView")}
           data-testid="turn-board"
         >
-          {say.say(turned ? "replay.flipBack" : "replay.flip")}
+          {say(turned ? "replay.flipBack" : "replay.flip")}
           {say.pairsWithKanji ? <> <span className="font-mincho">盤反転</span></> : null}
         </button>
       </div>
@@ -69,7 +69,7 @@ export function TurnBoardButton({ gameId, turned }: TurnBoardProps) {
 }
 
 export function ColourChooser({ placing, onChoose }: ColourChooserProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   return (
     <div
@@ -91,7 +91,7 @@ export function ColourChooser({ placing, onChoose }: ColourChooserProps) {
 }
 
 export function GoPassButton({ disabled, onPass }: GoPassProps) {
-  const GAME_COPY = gameCopy(useSpeaker());
+  const GAME_COPY = gameCopy(usePageTranslations());
   return (
     <div className="flex flex-wrap gap-2">
       <Button

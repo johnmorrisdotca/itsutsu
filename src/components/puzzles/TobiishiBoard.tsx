@@ -3,8 +3,7 @@
 import { isGameSolved, isGameStuck, jumpAt, legalJumps, pegCount, restart as restartGame, undo as undoJump, type Game } from "@johnmorrisdotca/tobiishi";
 import { boundsOf, draw, pointOf, THEMES } from "@johnmorrisdotca/tobiishi/draw";
 import { useEffect, useImperativeHandle, useMemo, useRef, useState, type KeyboardEvent, type PointerEvent, type Ref } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { cellFacts } from "@/lib/puzzles/cellLabel";
 import { tobiishiChallengeOf, tobiishiPackOf, tobiishiRefOfCode } from "@/lib/puzzles/tobiishi/levels";
 import { encodeJumps, replayJumps } from "@/lib/puzzles/tobiishi/way";
@@ -77,7 +76,7 @@ export function TobiishiBoard({
   onChange?: (reading: TobiishiReading) => void;
   handle?: Ref<TobiishiHandle>;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const language = packageLanguage(say.locale);
   const level = useMemo(() => {
     const named = tobiishiRefOfCode(code);
@@ -117,7 +116,7 @@ export function TobiishiBoard({
   const { width, height } = boundsOf(game);
   const where = (cell: number) => pointOf(game, cell);
   const reach = new Set(selected === null ? [] : legalJumps(game).filter((jump) => jump.from === selected).map((jump) => jump.to));
-  const title = say.say("pmaze.tobiishi.board", { name: tobiishiPackOf(ref.pack).title[language] });
+  const title = say("pmaze.tobiishi.board", { name: tobiishiPackOf(ref.pack).title[language] });
   const svg = draw(game, { material: "stone", selected, title });
 
   /** The jump a peg makes to a hole, if the engine allows it; selecting nothing afterwards. */
@@ -282,7 +281,7 @@ export function TobiishiBoard({
                     width: `${((HOLE_RADIUS * 2) / width) * 100}%`,
                     height: `${((HOLE_RADIUS * 2) / height) * 100}%`,
                   }}
-                  aria-label={cellFacts(say, say.say(peg ? "pmaze.tobiishi.peg" : "pmaze.tobiishi.hole", { x: String(cell.x + 1), y: String(cell.y + 1) }), ...(goal ? [say.say("pmaze.tobiishi.goal")] : []), ...(legal ? [say.say("pmaze.tobiishi.legal")] : []))}
+                  aria-label={cellFacts(say, say(peg ? "pmaze.tobiishi.peg" : "pmaze.tobiishi.hole", { x: String(cell.x + 1), y: String(cell.y + 1) }), ...(goal ? [say("pmaze.tobiishi.goal")] : []), ...(legal ? [say("pmaze.tobiishi.legal")] : []))}
                   aria-pressed={selected === index}
                   data-testid="tobiishi-hole"
                   data-cell={index}

@@ -1,3 +1,4 @@
+import { countValues } from "@/lib/i18n/formats";
 import { Paired } from "@/components/i18n/Paired";
 
 import { GameListRows } from "@/components/games/GameListRows";
@@ -11,7 +12,7 @@ import { aliasesFor } from "@/lib/legacy/gameAliases";
 import type { Locale } from "@/lib/i18n/i18n.types";
 
 import { SECTION_HEADING } from "@/components/ui/ui.constants";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
 /**
  * Every game on the site, as plain text: the name, its name in its own script,
@@ -27,7 +28,7 @@ import { currentSpeaker } from "@/lib/i18n/currentLocale";
  * the only way to the second. It is a view now, at /games/list.
  */
 export async function GameList({ stats, signedIn }: { stats: CatalogueStats; signedIn: boolean }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const locale = say.locale;
   return (
     <div className="flex flex-col gap-8" data-testid="every-game">
@@ -37,7 +38,7 @@ export async function GameList({ stats, signedIn }: { stats: CatalogueStats; sig
           ten families" is a fact about the catalogue, and the catalogue is the
           page it is printed on.
         */}
-        {say.say("gamepages.listIntro", { games: String(RULE_VARIANT_LIST.length), families: String(HOME_FAMILIES.length) })}
+        {say("gamepages.listIntro", { games: String(RULE_VARIANT_LIST.length), families: String(HOME_FAMILIES.length) })}
       </p>
       {/*
         Each game once, under its home: Party games lists only its own party
@@ -48,7 +49,7 @@ export async function GameList({ stats, signedIn }: { stats: CatalogueStats; sig
           <h2 className={`${SECTION_HEADING} border-b border-rule pb-1`}>
             <Paired en={family.title} kanji={family.kanji} kanjiClassName="text-sm font-normal opacity-70" />
             <span className="ml-auto text-xs font-normal text-muted">
-              {say.count("count.gameKind", family.games.length)}
+              {say("count.gameKind", { ...countValues(say.locale, family.games.length) })}
             </span>
           </h2>
           <p className="text-sm text-muted">{familyBlurb(family, locale)}</p>

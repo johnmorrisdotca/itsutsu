@@ -5,9 +5,8 @@ import { useState } from "react";
 import type { Kind } from "@johnmorrisdotca/suido";
 
 import type { SuidoSquares } from "@/lib/puzzles/suido/seed";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT, PICK_WORD_CHIP } from "@/components/live/picker.constants";
 import type { PuzzleAsked } from "@/lib/puzzles/puzzleAddress";
 
@@ -44,11 +43,11 @@ export function useSuidoChoice(asked: PuzzleAsked | undefined) {
  * room their longest wording takes.
  */
 export function SuidoSetUpOptions({ pipes, setPipes, squares, setSquares }: ReturnType<typeof useSuidoChoice>) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const { kinds: SUIDO_KINDS, squares: SUIDO_SQUARES } = suidoWords(say.locale);
   return (
     <>
-      <div className="grid grid-cols-2 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say.say("pmaze.options.kindOfBoard")} data-testid="suido-kind">
+      <div className="grid grid-cols-2 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say("pmaze.options.kindOfBoard")} data-testid="suido-kind">
         {(["drains", "network"] as const).map((each) => (
           <button
             key={each}
@@ -66,7 +65,7 @@ export function SuidoSetUpOptions({ pipes, setPipes, squares, setSquares }: Retu
       <p className="min-h-12 text-xs text-muted" data-testid="suido-kind-blurb">
         {SUIDO_KINDS[pipes].blurb}
       </p>
-      <div className="grid grid-cols-2 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say.say("pmaze.options.pieces")} data-testid="suido-squares">
+      <div className="grid grid-cols-2 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say("pmaze.options.pieces")} data-testid="suido-squares">
         {SUIDO_SQUARES_LIST.map((each) => (
           <button
             key={each}

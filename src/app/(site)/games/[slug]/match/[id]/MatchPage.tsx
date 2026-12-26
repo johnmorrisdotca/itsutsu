@@ -9,7 +9,7 @@ import { FiledMatchPage } from "./FiledMatchPage";
 import { LiveMatch } from "./LiveMatch";
 import { STONES } from "@/lib/gomoku/gomoku.constants";
 import { seatName } from "@/lib/gomoku/seatWords";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { variantName } from "@/lib/gomoku/variantCopy";
 import { isOffered, offerIsMine, offeredSeat, offererSeat, wasRefused } from "@/lib/history/offers";
 import { acrossTheBoard, mutedColours } from "@/lib/history/acrossTheBoard";
@@ -71,7 +71,7 @@ export async function MatchPage({
    */
   seatFull?: boolean;
 }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   // A puzzle's match is a race: two people, one grid, two clocks. See `PuzzleRacePage`.
   const puzzle = puzzleFor(slug);
   if (puzzle !== null) return <PuzzleRacePage kind={puzzle} id={id} />;
@@ -143,7 +143,7 @@ export async function MatchPage({
         <SiteHeader />
         <GameTrailNav
           game={{ label: variantName(game.variant, say), href: gamePath(game.variant as RuleVariant) }}
-          steps={[{ label: say.say("gamepages.game") }]}
+          steps={[{ label: say("gamepages.game") }]}
         />
         <SeatFullNotice shown={seatFull} />
         {/* The board and its sidebar at the size this reader keeps for this kind of screen (`BoardScaled`). */}

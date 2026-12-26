@@ -1,4 +1,6 @@
-import { speaker, type Speaker } from "@/lib/i18n/i18n";
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import { DEFAULT_LOCALE } from "@/lib/i18n/i18n.constants";
 import { commaOf, stopOf } from "@/lib/puzzles/puzzleText";
 
@@ -15,15 +17,15 @@ export const JIRAI_COPY = {
 };
 
 /** What a Check says: how many flags are on no mine and how many safe squares are still covered, never which. */
-export function jiraiChecked({ wrong, missing }: { wrong: number; missing: number }, say: Speaker = speaker(DEFAULT_LOCALE)): string {
-  if (wrong === 0 && missing === 0) return say.say("pgrid.check.okJirai");
-  const bad = wrong === 0 ? say.say("pgrid.check.noFlagWrong") : say.count("pgrid.check.wrongFlag", wrong);
-  return `${bad}${commaOf(say)}${say.count("pgrid.check.leftUncover", missing)}${stopOf(say)}`;
+export function jiraiChecked({ wrong, missing }: { wrong: number; missing: number }, say: Say = translatorFor(DEFAULT_LOCALE)): string {
+  if (wrong === 0 && missing === 0) return say("pgrid.check.okJirai");
+  const bad = wrong === 0 ? say("pgrid.check.noFlagWrong") : say("pgrid.check.wrongFlag", { ...countValues(say.locale, wrong) });
+  return `${bad}${commaOf(say)}${say("pgrid.check.leftUncover", { ...countValues(say.locale, missing) })}${stopOf(say)}`;
 }
 
 /** What a step did at one square, for the list of steps. */
-export function jiraiStepWord(value: string, say: Speaker = speaker(DEFAULT_LOCALE)): string {
-  if (value === "f") return say.say("pgrid.step.flag");
-  if (value === ".") return say.say("pgrid.step.covered");
-  return value === "0" ? say.say("pgrid.step.blank") : say.say("pgrid.step.uncovered", { count: value });
+export function jiraiStepWord(value: string, say: Say = translatorFor(DEFAULT_LOCALE)): string {
+  if (value === "f") return say("pgrid.step.flag");
+  if (value === ".") return say("pgrid.step.covered");
+  return value === "0" ? say("pgrid.step.blank") : say("pgrid.step.uncovered", { count: value });
 }

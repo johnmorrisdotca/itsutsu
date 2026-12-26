@@ -2,7 +2,7 @@ import Link from "@/components/ui/Link";
 import { Suspense } from "react";
 
 import { ReportProblem } from "@/components/reports/ReportProblem";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { languageOptions } from "@/lib/i18n/dictionaries";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { versionStamps } from "@/lib/version";
@@ -75,7 +75,7 @@ const LINKS: readonly { href: string; phrase: PhraseKey }[] = [
  */
 export async function SiteFooter() {
   const stamps = versionStamps();
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   return (
     <footer
       data-chrome
@@ -88,7 +88,7 @@ export async function SiteFooter() {
         </span>
         {LINKS.map((link) => (
           <Link key={link.href} href={link.href} className="underline-offset-4 hover:underline" data-quiet-in-play>
-            {say.say(link.phrase)}
+            {say(link.phrase)}
           </Link>
         ))}
         {/* On every page, for anybody reading it: the page they are on is the one reported. It stays while a game is played, where a problem is most likely met (`PlayingNow`). */}
@@ -105,7 +105,7 @@ export async function SiteFooter() {
             <LanguagePicker
               options={languageOptions()}
               current={say.locale}
-              label={say.say("site.language")}
+              label={say("site.language")}
             />
           </Suspense>
         </span>
@@ -118,11 +118,11 @@ export async function SiteFooter() {
       <Link
         href="/releases"
         className="flex flex-wrap items-baseline gap-x-3 font-mono tabular-nums underline-offset-4 hover:underline"
-        title={say.say("chrome.versionTitle", { version: stamps.semver })}
+        title={say("chrome.versionTitle", { version: stamps.semver })}
         data-testid="version-link"
         data-quiet-in-play
       >
-        <span className="font-sans font-semibold text-ink-soft">{say.say("chrome.stage")}</span>
+        <span className="font-sans font-semibold text-ink-soft">{say("chrome.stage")}</span>
         <span data-testid="site-version">{stamps.semver}</span>
         <span className="opacity-70">{stamps.roman}</span>
         <span className="font-mincho opacity-70">{stamps.kanji}</span>

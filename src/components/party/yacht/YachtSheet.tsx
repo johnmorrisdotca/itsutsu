@@ -8,7 +8,7 @@ import type { YachtGame } from "@/lib/party/yacht/yacht.types";
 
 import { MarbleChip } from "../MarbleChip";
 import { yachtBoxWords, yachtWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { seatedName } from "@/lib/party/partyNames";
 
 /**
@@ -19,7 +19,7 @@ import { seatedName } from "@/lib/party/partyNames";
  * down (`onBox`) — so nobody has to work out a full house in their head.
  */
 export function YachtSheet({ game, onBox }: { game: YachtGame; onBox?: (box: number) => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const YACHT_BOX_WORDS = yachtBoxWords(say.locale);
   const YACHT_COPY = yachtWords(say.locale);
   const playing = game.phase === YACHT_PHASES.playing;
@@ -68,7 +68,7 @@ export function YachtSheet({ game, onBox }: { game: YachtGame; onBox?: (box: num
                             data-testid="yacht-box"
                             data-box={box}
                             data-would={boxScore(key, game.dice)}
-                            aria-label={say.say("party.yacht.boxAria", { score: String(boxScore(key, game.dice)), box: YACHT_BOX_WORDS[key].name })}
+                            aria-label={say("party.yacht.boxAria", { score: String(boxScore(key, game.dice)), box: YACHT_BOX_WORDS[key].name })}
                           >
                             {boxScore(key, game.dice)}
                           </button>

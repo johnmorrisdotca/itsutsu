@@ -4,11 +4,11 @@ import { gzipSync } from "node:zlib";
 
 import { describe, expect, it } from "vitest";
 
-import type { TextLocale } from "./copyLocale";
+import { COPY_LOCALES } from "./copyLocale";
+import { messageTree } from "./messageFiles";
 import { packText, unpackText } from "@/lib/packed/pack";
 
-import { loadJaText } from "./jaText.data";
-import { wordsNamed } from "./pageWords";
+import { messagesNamed } from "./pageWords";
 import { buildPageWords, pagesAndTheirWords, pageWordsJson } from "./pageWords.build";
 
 /** The most phrases one part of the site may hand a browser, compressed. */
@@ -17,7 +17,6 @@ const PHRASE_LIMIT = 60_000;
 const FILE = join(process.cwd(), "src/lib/i18n/pageWords.generated.json.br");
 const manifest = buildPageWords();
 const pages = pagesAndTheirWords();
-const TEXT_LOCALES: readonly TextLocale[] = ["ja", "zh-Hans", "zh-Hant", "de", "fr", "es", "ko"];
 
 describe("the words a page is handed", () => {
   it("are listed as the imports say (pnpm i18n:text writes the list)", () => {
@@ -36,11 +35,11 @@ describe("the words a page is handed", () => {
     }
   });
 
-  it.each(TEXT_LOCALES)("keep every page under the limit of phrases in %s", (locale) => {
-    const text = loadJaText(locale);
+  it.each(COPY_LOCALES)("keep every page under the limit of phrases in %s", (locale) => {
+    const text = messageTree(locale);
     for (const { page, sections } of pages) {
       const phrases = [manifest.base, ...sections.map((name) => manifest.sections[name]!)].flatMap((words) => words.phrases);
-      expect(gzipSync(JSON.stringify(wordsNamed(text, { phrases, copy: [] }).phrases)).length, page).toBeLessThan(PHRASE_LIMIT);
+      expect(gzipSync(JSON.stringify(messagesNamed(text, phrases))).length, page).toBeLessThan(PHRASE_LIMIT);
     }
   });
 });

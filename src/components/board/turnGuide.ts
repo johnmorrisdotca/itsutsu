@@ -1,8 +1,10 @@
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import { TURN_CHOICE_KINDS } from "@/lib/gomoku/gomoku.constants";
 import { indexOf } from "@/lib/gomoku/engine";
 import { pointName } from "@/lib/gomoku/notation";
 import type { Cell, GameState, TurnChoices } from "@/lib/gomoku/gomoku.types";
-import { speaker, type Speaker } from "@/lib/i18n/i18n";
+
 import { FEW_LEGAL_MOVES, SQUARE_GUIDES } from "./Board.constants";
 import type { SquareGuide, TurnGuide } from "./board.types";
 
@@ -78,14 +80,11 @@ export function squareGuide(guide: TurnGuide | null, index: number, cell: Cell):
  * The guide in words: the rule, shown on screen, when a rule narrowed the
  * choice; and the choices by name, for a screen reader, always.
  */
-export function turnGuideWords(guide: TurnGuide, size: number, say: Speaker = speaker("en")): { shown: string | null; spoken: string } {
+export function turnGuideWords(guide: TurnGuide, size: number, say: Say = translatorFor("en")): { shown: string | null; spoken: string } {
   const names = guide.choices.map((point) => pointName(size, point));
   const moves = say.list(names);
   const shown =
-    guide.reason === null ? null : say.say(guide.reason === "capture" ? "boardlook.guideCapture" : "boardlook.guideMost");
-  const spoken = say.say(say.form(guide.veiled ? "boardlook.guideOnly" : "boardlook.guidePieces", names.length), {
-    count: say.number(names.length),
-    moves,
-  });
+    guide.reason === null ? null : say(guide.reason === "capture" ? "boardlook.guideCapture" : "boardlook.guideMost");
+  const spoken = say(guide.veiled ? "boardlook.guideOnly" : "boardlook.guidePieces", { quantity: names.length, count: say.number(names.length), moves });
   return { shown, spoken };
 }

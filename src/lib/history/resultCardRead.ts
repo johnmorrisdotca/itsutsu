@@ -1,6 +1,6 @@
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import "server-only";
-
-import { speaker, type Speaker } from "@/lib/i18n/i18n";
 
 import type { Stone } from "@/lib/gomoku/gomoku.types";
 import { replayGame } from "@/lib/gomoku/replay";
@@ -46,7 +46,7 @@ export async function resultCardFor(input: {
   claims: Map<string, string>;
   keepFinishedDays: number;
   /** The reader's language, for the head start said in words; English where nobody says. */
-  say?: Speaker;
+  say?: Say;
   now?: Date;
 }): Promise<ResultCardData | null> {
   const { game, seat } = input;
@@ -93,7 +93,7 @@ export async function resultCardFor(input: {
     gameId: game.id,
     facts,
     names: { black: game.blackName, white: game.whiteName },
-    headStart: describeHeadStart(game, input.say ?? speaker("en")),
+    headStart: describeHeadStart(game, input.say ?? translatorFor("en")),
     /*
      * The game-end batch, where it has not been shown yet, so the card and the
      * toasts it stands in for are one announcement; the ledger rows keyed to this

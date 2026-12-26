@@ -1,11 +1,12 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
 import { NO_HANDICAP, NO_HEAD_START, STONES } from "@/lib/gomoku/gomoku.constants";
 import type { SetUpFork, SetUpOpponent } from "./setUp.types";
-import { speaker } from "@/lib/i18n/i18n";
+
 import { postForAnyone, recapWords } from "./setUpWords";
 
-const say = speaker("en");
+const say = translatorFor("en");
 const POST_FOR_ANYONE = postForAnyone(say);
 
 /**

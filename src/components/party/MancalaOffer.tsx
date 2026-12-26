@@ -5,7 +5,7 @@ import { MANCALA_STATUS } from "@/lib/party/mancala/mancala";
 
 import { useKeptMancalaGame } from "./mancalaStore";
 import { mancalaWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * THE PLAY BUTTON on Mancala's own page and its rules page, under the picture as
@@ -14,7 +14,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * (`GameInProgressOffer`).
  */
 export function MancalaOffer({ href }: { href: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const MANCALA_COPY = mancalaWords(say.locale);
   const [game, keep] = useKeptMancalaGame();
   const going = game !== undefined && game !== null && game.status === MANCALA_STATUS.playing;

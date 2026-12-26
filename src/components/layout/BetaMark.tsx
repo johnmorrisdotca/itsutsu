@@ -1,6 +1,5 @@
 import Link from "@/components/ui/Link";
-
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 
 /**
@@ -19,15 +18,15 @@ import { SITE_NAME } from "@/lib/i18n/siteName";
  * visitor with no invite can follow it too.
  */
 export async function BetaMark({ className = "" }: { className?: string }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   return (
     <Link
       href="/thanks"
       className={`inline-block rounded-full border border-ochre/40 bg-ochre-soft px-1.5 py-px text-[0.6rem] leading-tight font-semibold tracking-[0.14em] text-ochre uppercase select-none hover:border-ochre ${className}`}
-      title={say.say("chrome.betaTitle", { site: SITE_NAME })}
+      title={say("chrome.betaTitle", { site: SITE_NAME })}
       data-testid="beta-mark"
     >
-      {say.say("chrome.stage")}
+      {say("chrome.stage")}
     </Link>
   );
 }

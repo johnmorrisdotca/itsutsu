@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { GameName } from "@/components/games/GameName";
 import { GameThumb } from "@/components/games/GameThumb";
 import { botName } from "@/lib/bots/bots";
@@ -5,8 +6,7 @@ import { ladderNeighbours, readsAsLevel } from "@/lib/gomoku/ladderNeighbours";
 import type { LadderMeasurement, LadderNeighbour } from "@/lib/gomoku/ladderStrength.types";
 import type { BotTier } from "@/lib/gomoku/opponent.types";
 import { SECTION_TITLE } from "@/components/ui/ui.constants";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
 /**
  * WHAT THIS GRADE ACTUALLY DOES, GAME BY GAME.
@@ -40,8 +40,8 @@ import type { Speaker } from "@/lib/i18n/i18n";
  * opponent is not helped by it.
  */
 export async function LadderStrength({ tier, measured }: { tier: BotTier; measured: readonly LadderMeasurement[] }) {
-  const say = await currentSpeaker();
-  const title = say.pair("players.strengthTitle", "実力");
+  const say = await currentTranslations();
+  const title = say.pair(say("players.strengthTitle"), "実力");
   const rows = measured
     .map((measurement) => ({ measurement, beside: ladderNeighbours(measurement, tier) }))
     .filter(({ beside }) => beside.above !== null || beside.below !== null);
@@ -77,17 +77,17 @@ export async function LadderStrength({ tier, measured }: { tier: BotTier; measur
 }
 
 /** One comparison, in words a player can read without a key. */
-function sentence(tier: BotTier, beside: LadderNeighbour | null, say: Speaker): string | null {
+function sentence(tier: BotTier, beside: LadderNeighbour | null, say: Say): string | null {
   if (beside === null) return null;
   const them = botName(beside.tier);
   const score = `${beside.wins}–${beside.losses}${beside.draws > 0 ? `–${beside.draws}` : ""}`;
   const me = botName(tier);
-  if (readsAsLevel(beside)) return say.say("players.strengthLevel", { them, score });
-  return beside.wins > beside.losses ? say.say("players.strengthBeats", { winner: me, loser: them, score }) : say.say("players.strengthBeats", { winner: them, loser: me, score });
+  if (readsAsLevel(beside)) return say("players.strengthLevel", { them, score });
+  return beside.wins > beside.losses ? say("players.strengthBeats", { winner: me, loser: them, score }) : say("players.strengthBeats", { winner: them, loser: me, score });
 }
 
-function note(measured: readonly LadderMeasurement[], say: Speaker): string {
+function note(measured: readonly LadderMeasurement[], say: Say): string {
   const games = measured[0]?.gamesPerPairing ?? 0;
   const on = measured.map((measurement) => measurement.measuredOn).sort().at(-1);
-  return say.say("players.strengthNote", { games: say.number(games), on: on ?? "" });
+  return say("players.strengthNote", { games: say.number(games), on: on ?? "" });
 }

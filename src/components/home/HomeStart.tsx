@@ -1,10 +1,10 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import Link from "@/components/ui/Link";
 import type { ReactNode } from "react";
 
 import { PANEL_CLASS, SECTION_HEADING } from "@/components/ui/ui.constants";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
-import { weave } from "@/lib/i18n/weave";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import { CONTACT_ADDRESS } from "@/lib/mail/mail.constants";
 import { START_NEW, START_RETURNING, type StartLink } from "./home.constants";
 
@@ -17,23 +17,25 @@ import { START_NEW, START_RETURNING, type StartLink } from "./home.constants";
  * on what is there, so neither has to guess from a word in the navigation.
  */
 export async function HomeStart({ signedIn }: { signedIn: boolean }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   return (
     <section className="grid gap-4 md:grid-cols-2" data-testid="front-start">
-      <StartList say={say} title={say.pair("home.start.newTitle", "初めて")} links={START_NEW} signedIn={signedIn} />
-      <StartList say={say} title={say.pair("home.start.returningTitle", "経験者")} links={START_RETURNING} signedIn={signedIn}>
+      <StartList say={say} title={say.pair(say("home.start.newTitle"), "初めて")} links={START_NEW} signedIn={signedIn} />
+      <StartList say={say} title={say.pair(say("home.start.returningTitle"), "経験者")} links={START_RETURNING} signedIn={signedIn}>
         {/*
           The invitation the About page makes, said where a player from the
           older sites is most likely to be standing. Copied by hand, once: a
           snapshot of a record, never a rating mixed into ours.
         */}
         <p className="text-sm text-muted">
-          {weave(say.say("home.start.older", { first: "ItsYourTurn", second: "GoldToken" }), {
-            mail: (
+          {say.rich("home.start.older", {
+            first: "ItsYourTurn",
+            second: "GoldToken",
+            mail: () => (
               <a href={`mailto:${CONTACT_ADDRESS}`} className="underline underline-offset-4">
                 {CONTACT_ADDRESS}
               </a>
-            ),
+            )
           })}
         </p>
       </StartList>
@@ -48,7 +50,7 @@ function StartList({
   signedIn,
   children,
 }: {
-  say: Speaker;
+  say: Say;
   title: { text: string; kanji: string | null };
   links: readonly StartLink[];
   signedIn: boolean;
@@ -64,12 +66,12 @@ function StartList({
         {links.map((link) => (
           <li key={link.href}>
             <span className="text-muted">
-              {weave(say.say(link.membersOnly && !signedIn && link.lineInvite !== undefined ? link.lineInvite : link.line), {
-                label: (
+              {say.rich(link.membersOnly && !signedIn && link.lineInvite !== undefined ? link.lineInvite : link.line, {
+                label: () => (
                   <Link href={link.href} className="font-medium text-ink underline underline-offset-4">
-                    {say.say(link.label)}
+                    {say(link.label)}
                   </Link>
-                ),
+                )
               })}
             </span>
           </li>

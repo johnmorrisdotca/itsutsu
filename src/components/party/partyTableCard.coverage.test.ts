@@ -1,4 +1,4 @@
-import { execFileSync } from "node:child_process";
+import { readdirSync } from "node:fs";
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
@@ -8,8 +8,8 @@ import { describe, expect, it } from "vitest";
  * whether it has one going and what its line says; the picture, the heading, the wrapping row and the button are
  * the frame's, and a new game draws them there.
  */
-const FILES = execFileSync("git", ["ls-files", "src/components"], { encoding: "utf8" })
-  .split("\n")
+const FILES = readdirSync("src/components", { recursive: true, encoding: "utf8" })
+  .map((file) => `src/components/${file}`)
   .filter((path) => /\.tsx$/.test(path) && !path.endsWith("PartyTableCard.tsx") && !path.endsWith("GoingCard.tsx"));
 
 describe("the card of a party game going", () => {

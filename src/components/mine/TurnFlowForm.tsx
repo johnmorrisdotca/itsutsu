@@ -1,8 +1,7 @@
 "use client";
 
 import { useId, useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Select } from "@/components/ui/Controls";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 import { AFTER_MOVE, MOVE_CONFIRM, type AfterMove, type MoveConfirm } from "@/lib/preferences/turnFlow";
@@ -26,7 +25,7 @@ export function TurnFlowForm({
 }: {
   initial: { moveConfirm: MoveConfirm; moveConfirmComputer: MoveConfirm; afterMove: AfterMove };
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const confirmHint = useId();
   const afterHint = useId();
   const computerHint = useId();
@@ -54,7 +53,7 @@ export function TurnFlowForm({
       }
       setSaved(true);
     } catch {
-      setError(say.say("mine.saveFailed"));
+      setError(say("mine.saveFailed"));
     } finally {
       setBusy(false);
     }
@@ -68,7 +67,7 @@ export function TurnFlowForm({
   return (
     <div className="flex flex-col gap-4" data-testid="turn-flow" {...readyMark(useHydrated())}>
       <label className="flex flex-col gap-1">
-        <span className="text-sm font-medium">{say.say("mine.tfMove")}</span>
+        <span className="text-sm font-medium">{say("mine.tfMove")}</span>
         <Select
           value={fields.moveConfirm}
           aria-describedby={confirmHint}
@@ -76,16 +75,16 @@ export function TurnFlowForm({
           onChange={(event) => void save({ moveConfirm: event.target.value as MoveConfirm })}
           data-testid="turn-flow-confirm"
         >
-          <option value={MOVE_CONFIRM.preview}>{say.say("mine.tfPreview")}</option>
-          <option value={MOVE_CONFIRM.straightAway}>{say.say("mine.tfStraight")}</option>
+          <option value={MOVE_CONFIRM.preview}>{say("mine.tfPreview")}</option>
+          <option value={MOVE_CONFIRM.straightAway}>{say("mine.tfStraight")}</option>
         </Select>
         <span id={confirmHint} className="text-xs text-muted">
-          {say.say("mine.tfMoveNote")}
+          {say("mine.tfMoveNote")}
         </span>
       </label>
 
       <label className="flex flex-col gap-1">
-        <span className="text-sm font-medium">{say.say("mine.tfBot")}</span>
+        <span className="text-sm font-medium">{say("mine.tfBot")}</span>
         <Select
           value={fields.moveConfirmComputer}
           aria-describedby={computerHint}
@@ -93,16 +92,16 @@ export function TurnFlowForm({
           onChange={(event) => void save({ moveConfirmComputer: event.target.value as MoveConfirm })}
           data-testid="turn-flow-confirm-computer"
         >
-          <option value={MOVE_CONFIRM.preview}>{say.say("mine.tfPreview")}</option>
-          <option value={MOVE_CONFIRM.straightAway}>{say.say("mine.tfStraight")}</option>
+          <option value={MOVE_CONFIRM.preview}>{say("mine.tfPreview")}</option>
+          <option value={MOVE_CONFIRM.straightAway}>{say("mine.tfStraight")}</option>
         </Select>
         <span id={computerHint} className="text-xs text-muted">
-          {say.say("mine.tfBotNote")}
+          {say("mine.tfBotNote")}
         </span>
       </label>
 
       <label className="flex flex-col gap-1">
-        <span className="text-sm font-medium">{say.say("mine.tfAfter")}</span>
+        <span className="text-sm font-medium">{say("mine.tfAfter")}</span>
         <Select
           value={fields.afterMove}
           aria-describedby={afterHint}
@@ -110,20 +109,20 @@ export function TurnFlowForm({
           onChange={(event) => void save({ afterMove: event.target.value as AfterMove })}
           data-testid="turn-flow-after"
         >
-          <option value={AFTER_MOVE.nextWaiting}>{say.say("mine.tfNext")}</option>
-          <option value={AFTER_MOVE.sameGame}>{say.say("mine.tfSame")}</option>
-          <option value={AFTER_MOVE.myGames}>{say.say("mine.tfMyGames")}</option>
-          <option value={AFTER_MOVE.stay}>{say.say("mine.tfStay")}</option>
+          <option value={AFTER_MOVE.nextWaiting}>{say("mine.tfNext")}</option>
+          <option value={AFTER_MOVE.sameGame}>{say("mine.tfSame")}</option>
+          <option value={AFTER_MOVE.myGames}>{say("mine.tfMyGames")}</option>
+          <option value={AFTER_MOVE.stay}>{say("mine.tfStay")}</option>
         </Select>
         <span id={afterHint} className="text-xs text-muted">
-          {say.say("mine.tfAfterNote")}
+          {say("mine.tfAfterNote")}
         </span>
       </label>
 
       {error !== null ? <p className="text-sm text-clay">{error}</p> : null}
       {saved && error === null ? (
         <p className="text-sm text-muted" data-testid="turn-flow-saved">
-          {say.say("mine.saved")}
+          {say("mine.saved")}
         </p>
       ) : null}
     </div>

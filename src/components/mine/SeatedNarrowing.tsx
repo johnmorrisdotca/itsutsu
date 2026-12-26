@@ -1,7 +1,7 @@
 import Link from "@/components/ui/Link";
 
 import { PANEL_CLASS } from "@/components/ui/ui.constants";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { myGamesCopy } from "./mine.copy";
 
 /**
@@ -16,7 +16,7 @@ import { myGamesCopy } from "./mine.copy";
  * be there either way.
  */
 export async function SeatedNarrowing({ total }: { total: number }) {
-  const copy = myGamesCopy(await currentSpeaker()).seated;
+  const copy = myGamesCopy(await currentTranslations()).seated;
   return (
     <div className={`${PANEL_CLASS} flex flex-col gap-1`} data-testid="my-games-seated">
       <p className="flex flex-wrap items-baseline gap-2 text-sm font-medium">

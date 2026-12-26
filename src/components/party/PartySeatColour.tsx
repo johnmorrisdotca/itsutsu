@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { PieceColourPicker } from "@/components/board/PieceColourPicker";
 import { FOCUS_RING } from "@/components/ui/ui.constants";
 import { tableColourRefusal, tableRefusalWords } from "@/lib/pieces/tableColours";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 import { MarbleChip } from "./MarbleChip";
 import { Paired } from "@/components/i18n/Paired";
@@ -48,7 +48,7 @@ export function PartySeatColour({
   /** Which edge of the control the picker opens from: its start, or its end where the control sits at the right of a line. */
   align?: "start" | "end";
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const marbles = usePartyMarbles();
   const { colours, choose } = usePartyTable();
   const [open, setOpen] = useState(false);
@@ -75,7 +75,7 @@ export function PartySeatColour({
 
   const usual = PARTY_MARBLES[seat];
   if (usual === undefined || choose === null) return null;
-  const whose = yours ? say.say("party.yourColour") : say.say("party.ofColour", { name });
+  const whose = yours ? say("party.yourColour") : say("party.ofColour", { name });
   return (
     <div
       ref={box}
@@ -89,14 +89,14 @@ export function PartySeatColour({
         type="button"
         onClick={() => setOpen(!open)}
         aria-expanded={open}
-        aria-label={say.say("party.colourAria", { whose, colour: marbleLabel(marbles[seat] ?? usual, say.locale) })}
-        title={yours ? say.say("party.chooseYours") : say.say("party.chooseOf", { name })}
+        aria-label={say("party.colourAria", { whose, colour: marbleLabel(marbles[seat] ?? usual, say.locale) })}
+        title={yours ? say("party.chooseYours") : say("party.chooseOf", { name })}
         className={`${FOCUS_RING} inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-full border border-rule px-2 pr-3 text-sm text-ink-soft hover:border-rule-strong sm:min-h-9`}
         data-testid="party-seat-colour-toggle"
       >
         <MarbleChip player={seat} />
         <span>
-          <Paired en={say.say("party.changeColour")} kanji="色" kanjiClassName="text-muted" inReadersLanguage />
+          <Paired en={say("party.changeColour")} kanji="色" kanjiClassName="text-muted" inReadersLanguage />
         </span>
       </button>
       {open ? (
@@ -112,7 +112,7 @@ export function PartySeatColour({
               choose(seat, colour);
               setOpen(false);
             }}
-            usual={{ face: marbleFace(usual), name: say.say("party.tableOwn", { colour: marbleLabel(usual, say.locale) }) }}
+            usual={{ face: marbleFace(usual), name: say("party.tableOwn", { colour: marbleLabel(usual, say.locale) }) }}
             label={whose}
             unavailable={(colour) => {
               const refusal = tableColourRefusal(seat, colour, marbles, playing);
@@ -121,7 +121,7 @@ export function PartySeatColour({
             testId="party-seat-colour-picker"
           />
           <p className="text-xs text-muted">
-            {yours ? say.say("party.colourEveryone") : say.say("party.colourOnTurn")}
+            {yours ? say("party.colourEveryone") : say("party.colourOnTurn")}
           </p>
         </div>
       ) : null}

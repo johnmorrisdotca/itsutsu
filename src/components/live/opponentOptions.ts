@@ -1,8 +1,10 @@
+import type { Say } from "@/lib/i18n/messages.types";
+import { translatorFor } from "@/lib/i18n/translations";
 import { botsFor } from "@/lib/bots/bots.constants";
 import type { RuleVariant } from "@/lib/gomoku/gomoku.types";
 import type { Opponent } from "@/lib/social/opponents";
 
-import { OPPONENT_GROUPS, PEOPLE_CAP, RANDOM_COMPUTER_WORDS } from "./picker.constants";
+import { OPPONENT_GROUPS, PEOPLE_CAP, randomComputerWords } from "./picker.constants";
 import type { CappedRun, OpponentGroup, OpponentTile } from "./picker.types";
 import type { SetUpOpponent } from "./setUp.types";
 
@@ -78,7 +80,7 @@ export function opponentGroups({
   variant: string;
   opponents: readonly Opponent[];
   named: SetUpOpponent | null;
-}): OpponentGroup[] {
+}, say: Say = translatorFor("en")): OpponentGroup[] {
   const computers = botsFor(variant as RuleVariant);
   const person = (one: { id: string; name: string }): OpponentTile => ({
     value: `${MEMBER}${one.id}`,
@@ -118,7 +120,7 @@ export function opponentGroups({
          * is that program under a vaguer name.
          */
         ...(computers.length > 1
-          ? [{ value: RANDOM_COMPUTER, name: RANDOM_COMPUTER_WORDS.name, computer: true, tier: null }]
+          ? [{ value: RANDOM_COMPUTER, name: randomComputerWords(say).name, computer: true, tier: null }]
           : []),
       ],
     },

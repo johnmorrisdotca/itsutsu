@@ -15,8 +15,7 @@ import {
   type GameState,
 } from "@johnmorrisdotca/houseki/stone-collapse";
 import { useEffect, useMemo, useRef, useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { HOUSEKI_SPECS } from "@/lib/houseki/houseki.constants";
 
 import { BoardColumn, Controls, ControlButton, GoalBar, HousekiObjective, Stat, StatRow } from "./HousekiParts";
@@ -78,7 +77,7 @@ function open(props: HousekiGameProps): GameState {
  */
 export default function StoneCollapseGame(props: HousekiGameProps) {
   const { request, appearance, readOnly = false, onKeep, onEnd, onTitle, stopped = false } = props;
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [state, setState] = useState<GameState>(() => open(props));
   const game = useRef<GameState>(state);
   const kept = useRef("");
@@ -143,13 +142,13 @@ export default function StoneCollapseGame(props: HousekiGameProps) {
     goal === undefined
       ? null
       : goal.kind === "clear-targets"
-        ? { text: say.say("houseki.play.goalTargetStones", { done: String(done), total: String(targets.length) }), done, total: targets.length }
+        ? { text: say("houseki.play.goalTargetStones", { done: String(done), total: String(targets.length) }), done, total: targets.length }
         : goal.kind === "score-target"
-          ? { text: say.say("houseki.play.goalScore", { done: String(Math.min(state.score, goal.minimumScore)), total: String(goal.minimumScore) }), done: Math.min(state.score, goal.minimumScore), total: goal.minimumScore }
-          : { text: say.say("houseki.play.goalClear", { left: String(left) }), done: 0, total: 0 };
+          ? { text: say("houseki.play.goalScore", { done: String(Math.min(state.score, goal.minimumScore)), total: String(goal.minimumScore) }), done: Math.min(state.score, goal.minimumScore), total: goal.minimumScore }
+          : { text: say("houseki.play.goalClear", { left: String(left) }), done: 0, total: 0 };
   const picked = state.selectedIds.length;
   const locked = readOnly || stopped || terminal || state.phase !== "ready";
-  const status = state.phase !== "ready" ? say.say("houseki.play.clearing") : picked > 0 ? say.say("houseki.play.groupChosen", { count: String(picked), points: String(state.previewScore) }) : say.say("houseki.play.chooseGroup");
+  const status = state.phase !== "ready" ? say("houseki.play.clearing") : picked > 0 ? say("houseki.play.groupChosen", { count: String(picked), points: String(state.previewScore) }) : say("houseki.play.chooseGroup");
 
   return (
     <>
@@ -158,10 +157,10 @@ export default function StoneCollapseGame(props: HousekiGameProps) {
       <div className="flex flex-col gap-3 empty:hidden" data-testid="houseki-hud">
       {readOnly ? null : (
         <StatRow>
-          <Stat label={say.say("houseki.play.score")} value={state.score} testId="houseki-score" />
-          <Stat label={say.say("gamescreen.statMoves")} value={state.moves} testId="houseki-moves" />
-          {limit !== undefined ? <Stat label={say.say("houseki.play.movesLeft")} value={Math.max(0, limit - state.moves)} testId="houseki-left" /> : null}
-          <Stat label={say.say("houseki.play.stonesLeft")} value={left} testId="houseki-stones" />
+          <Stat label={say("houseki.play.score")} value={state.score} testId="houseki-score" />
+          <Stat label={say("gamescreen.statMoves")} value={state.moves} testId="houseki-moves" />
+          {limit !== undefined ? <Stat label={say("houseki.play.movesLeft")} value={Math.max(0, limit - state.moves)} testId="houseki-left" /> : null}
+          <Stat label={say("houseki.play.stonesLeft")} value={left} testId="houseki-stones" />
         </StatRow>
       )}
       {progress !== null && !readOnly && progress.total > 0 ? <GoalBar text={progress.text} done={progress.done} total={progress.total} /> : null}
@@ -175,7 +174,7 @@ export default function StoneCollapseGame(props: HousekiGameProps) {
         rows={state.settings.height}
         cells={cells}
         appearance={appearance}
-        label={say.say("houseki.stoneCollapse.boardLabel")}
+        label={say("houseki.stoneCollapse.boardLabel")}
         phase={state.phase} fit={readOnly}
         onCell={readOnly || stopped || terminal ? undefined : press}
       />
@@ -185,11 +184,11 @@ export default function StoneCollapseGame(props: HousekiGameProps) {
           <p className="min-h-[2lh] text-sm" aria-live="polite" data-testid="houseki-status">
             {status}
           </p>
-          <Controls label={say.say("houseki.play.controls")}>
-            <ControlButton label={say.say("houseki.play.takeGroup")} testId="houseki-take" wide onPress={() => act({ kind: "confirm" })} disabled={locked || picked === 0} strong />
-            <ControlButton label={say.say("ending.cancel")} testId="houseki-cancel" onPress={() => act({ kind: "cancel" })} disabled={locked || picked === 0} />
+          <Controls label={say("houseki.play.controls")}>
+            <ControlButton label={say("houseki.play.takeGroup")} testId="houseki-take" wide onPress={() => act({ kind: "confirm" })} disabled={locked || picked === 0} strong />
+            <ControlButton label={say("ending.cancel")} testId="houseki-cancel" onPress={() => act({ kind: "cancel" })} disabled={locked || picked === 0} />
           </Controls>
-          <p className="text-xs text-muted" data-chrome>{say.say("houseki.stoneCollapse.keys")}</p>
+          <p className="text-xs text-muted" data-chrome>{say("houseki.stoneCollapse.keys")}</p>
         </div>
       )}
     </>

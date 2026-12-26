@@ -8,7 +8,7 @@ import { DotsBoard } from "../DotsBoard";
 import { DotsTurnLine } from "../DotsTurnLine";
 import type { OnlineBoardProps } from "./online.types";
 import { dotsWords, onlineWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * DOTS AND BOXES AT A TABLE ON SEVERAL DEVICES: the same turn line and board
@@ -16,7 +16,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * reader's own turn. A line tapped is sent; the table's answer is the board.
  */
 export function DotsOnline({ game, appearance, canMove, onMove }: OnlineBoardProps<DotsGame, number>) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const DOTS_COPY = dotsWords(say.locale);
   const ONLINE_COPY = onlineWords(say.locale);
   return (

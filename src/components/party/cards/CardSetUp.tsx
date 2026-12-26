@@ -1,5 +1,6 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import { useState, type ReactNode } from "react";
 
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT } from "@/components/live/picker.constants";
@@ -16,23 +17,22 @@ import type { CardSetUpProps } from "./cardTable.types";
 import { CardTableSurface } from "./CardTableParts";
 import { freshCardSeed } from "./cardTableStores";
 import { cardTableWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /** What each game's length is called on its tiles. */
-const LENGTH_WORDS: Record<CardSetUpProps["kind"], (size: number, say: Speaker) => string> = {
-  hearts: (size, say) => say.say("ctable.length.to", { size: String(size) }),
-  bigTwo: (size, say) => say.count("ctable.length.deals", size),
-  president: (size, say) => say.say("ctable.length.rounds", { count: String(size) }),
-  goFish: (_size, say) => say.say("ctable.length.oneDeal"),
-  crazyEights: (size, say) => say.say("ctable.length.to", { size: String(size) }),
-  spades: (size, say) => say.say("ctable.length.to", { size: String(size) }),
-  ginRummy: (size, say) => say.say("ctable.length.to", { size: String(size) }),
-  euchre: (size, say) => say.say("ctable.length.to", { size: String(size) }),
-  cribbage: (size, say) => say.say(size === 61 ? "ctable.length.cribShort" : "ctable.length.cribLong"),
-  ohHell: (size, say) => say.say(size === 7 ? "ctable.length.ohHellShort" : "ctable.length.ohHellLong"),
-  war: (size, say) => say.say("ctable.length.turns", { count: String(size) }),
-  stackUp: (size, say) => say.say("ctable.length.stock", { count: String(size) }),
+const LENGTH_WORDS: Record<CardSetUpProps["kind"], (size: number, say: Say) => string> = {
+  hearts: (size, say) => say("ctable.length.to", { size: String(size) }),
+  bigTwo: (size, say) => say("ctable.length.deals", { ...countValues(say.locale, size) }),
+  president: (size, say) => say("ctable.length.rounds", { count: String(size) }),
+  goFish: (_size, say) => say("ctable.length.oneDeal"),
+  crazyEights: (size, say) => say("ctable.length.to", { size: String(size) }),
+  spades: (size, say) => say("ctable.length.to", { size: String(size) }),
+  ginRummy: (size, say) => say("ctable.length.to", { size: String(size) }),
+  euchre: (size, say) => say("ctable.length.to", { size: String(size) }),
+  cribbage: (size, say) => say(size === 61 ? "ctable.length.cribShort" : "ctable.length.cribLong"),
+  ohHell: (size, say) => say(size === 7 ? "ctable.length.ohHellShort" : "ctable.length.ohHellLong"),
+  war: (size, say) => say("ctable.length.turns", { count: String(size) }),
+  stackUp: (size, say) => say("ctable.length.stock", { count: String(size) }),
 };
 
 function Section({ legend, children }: { legend: string; children: ReactNode }) {
@@ -56,7 +56,7 @@ function Section({ legend, children }: { legend: string; children: ReactNode }) 
  * nobody sits in kept in place and hidden.
  */
 export function CardSetUp({ kind, appearance, onStart, ready }: CardSetUpProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const CARD_TABLE_COPY = cardTableWords(say.locale);
   const spec = CARD_GAME_SPECS[kind];
   const counts = Array.from({ length: spec.mostPlayers - spec.fewestPlayers + 1 }, (_, at) => spec.fewestPlayers + at);

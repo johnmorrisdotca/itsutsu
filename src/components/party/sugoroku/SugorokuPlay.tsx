@@ -21,7 +21,7 @@ import { useDiceSound } from "../yacht/diceSound";
 import { SugorokuStage } from "./SugorokuStage";
 import { useSugorokuComputer } from "./useSugorokuComputer";
 import { sugorokuScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * A MATCH OF ONE OF THE SEVEN ROUND ONE DEVICE, with the computer in either
@@ -36,7 +36,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * board keeps white at the bottom whoever is to play.
  */
 export function SugorokuPlay({ table, keep, appearance, gameHref, ready }: { table: SugorokuTable; keep: (table: SugorokuTable | null) => void; appearance: Appearance; gameHref: string; ready: { "data-ready": string } }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const SUGOROKU_COPY = sugorokuScreenWords(say.locale);
   const { felt, chooseFelt } = useFeltChoice(appearance);
   const sound = useDiceSound();

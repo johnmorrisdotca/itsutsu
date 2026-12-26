@@ -1,4 +1,5 @@
-import { speaker, type Speaker } from "../i18n/i18n";
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import { DEFAULT_LOCALE, type PhraseKey } from "../i18n/i18n.constants";
 
 /**
@@ -36,13 +37,13 @@ const HELP_PHRASE: Record<SolveHelp, PhraseKey> = {
 };
 
 /** The help in a few words, for a list of the help a solve took beside its checks and hints. */
-export function solveHelpWords(help: SolveHelp, say: Speaker = speaker(DEFAULT_LOCALE)): string {
-  return say.say(HELP_PHRASE[help]);
+export function solveHelpWords(help: SolveHelp, say: Say = translatorFor(DEFAULT_LOCALE)): string {
+  return say(HELP_PHRASE[help]);
 }
 
 /** What a helped solve says about itself, wherever it is shown. */
-export function solveHelpSays(help: SolveHelp, say: Speaker = speaker(DEFAULT_LOCALE)): string {
-  return say.say("puzzle.help.helped", { help: solveHelpWords(help, say) });
+export function solveHelpSays(help: SolveHelp, say: Say = translatorFor(DEFAULT_LOCALE)): string {
+  return say("puzzle.help.helped", { help: solveHelpWords(help, say) });
 }
 
 /** Whether a solve with this help (or none) opens what a solve opens: every help but explosions off. */

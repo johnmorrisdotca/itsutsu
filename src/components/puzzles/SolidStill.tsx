@@ -3,8 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 
 import type { SolidMount } from "@johnmorrisdotca/meikyuu/3d/play";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { loadSolidPackage, MEIKYUU_LOOK } from "@/lib/puzzles/meikyuu/browser";
 import { encodeWay } from "@/lib/puzzles/meikyuu/way";
 
@@ -21,7 +20,7 @@ const FRAME_SIDE = 9;
  * nothing is drawn). In the wood every Meikyuu board is drawn on.
  */
 export function SolidStill({ code, way = null, solved = false, testId = "meikyuu-still", picture = false }: { code: string; way?: string | null; solved?: boolean; testId?: string; picture?: boolean }) {
-  const { locale } = useSpeaker();
+  const { locale } = usePageTranslations();
   const host = useRef<HTMLDivElement>(null);
   const mount = useRef<SolidMount | null>(null);
   const [drawn, setDrawn] = useState<string | null>(null);

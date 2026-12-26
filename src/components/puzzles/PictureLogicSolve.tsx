@@ -1,8 +1,8 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import type { Say } from "@/lib/i18n/messages.types";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { checkSentence } from "@/lib/puzzles/checkWords";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { useCallback, useMemo, useState } from "react";
 
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT, PICK_WORD_CHIP } from "@/components/live/picker.constants";
@@ -68,7 +68,7 @@ export function PictureLogicSolve({
   hints?: boolean;
 }) {
   const hydrated = useHydrated();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const copy = pictureCopy(say.locale);
   const { kind, size, seed } = puzzle;
   const clues = useMemo(() => decodeClues(puzzle.givens, size)!, [puzzle.givens, size]);
@@ -190,6 +190,6 @@ export function PictureLogicSolve({
 }
 
 /** What Check says: how many squares are wrong, and how many of the picture's are still to shade, never which. */
-function checkedLine({ wrong, toShade }: { wrong: number; toShade: number }, say: Speaker): string {
-  return checkSentence(say, "pgrid.check.okSquares", wrong, "pgrid.check.wrongSquare", toShade > 0 ? say.say("pgrid.check.leftShade", { count: String(toShade) }) : null);
+function checkedLine({ wrong, toShade }: { wrong: number; toShade: number }, say: Say): string {
+  return checkSentence(say, "pgrid.check.okSquares", wrong, "pgrid.check.wrongSquare", toShade > 0 ? say("pgrid.check.leftShade", { count: String(toShade) }) : null);
 }

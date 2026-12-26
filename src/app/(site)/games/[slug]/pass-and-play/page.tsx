@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import type { Metadata } from "next";
 import { withWords } from "@/components/i18n/PageWords";
 import { OpenSourceCredit } from "@/components/games/OpenSourceCredit";
@@ -16,8 +17,8 @@ import type { PartyTable } from "@/components/party/party.types";
 import { appearanceFor } from "@/lib/auth/members";
 import { currentReader } from "@/lib/auth/currentReader";
 import { gameNameFor } from "@/lib/catalogue/gameKeys";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import type { GameKey } from "@/lib/catalogue/gameKeys";
 import { gamePath, partyKindFor, variantFor } from "@/lib/gomoku/slugs";
 import { onlineOfferFor } from "@/lib/party/online/server/onlineOffer";
@@ -37,14 +38,14 @@ function tableAt(slug: string): { key: GameKey; table: PartyTable } | null {
 
 export async function generateMetadata({ params }: PageProps<"/games/[slug]/pass-and-play">): Promise<Metadata> {
   const found = tableAt((await params).slug);
-  const say = await currentSpeaker();
-  return { title: found === null ? say.say("gamepages.games") : headingOf(gameNameFor(found.key, say), found.table.words(say.locale).title, say) };
+  const say = await currentTranslations();
+  return { title: found === null ? say("gamepages.games") : headingOf(gameNameFor(found.key, say), found.table.words(say.locale).title, say) };
 }
 
 /** "Chinese Checkers, pass and play"; "Pair Go" and "Block Five for four", which name their game already. */
-function headingOf(game: string, title: string, say: Speaker): string {
+function headingOf(game: string, title: string, say: Say): string {
   if (title.includes(game)) return title;
-  return say.locale !== "en" ? say.say("party.passPlayTitle", { game }) : `${game}, ${title.toLowerCase()}`;
+  return say.locale !== "en" ? say("party.passPlayTitle", { game }) : `${game}, ${title.toLowerCase()}`;
 }
 
 /**
@@ -72,7 +73,7 @@ async function PassAndPlayPage({ params }: PageProps<"/games/[slug]/pass-and-pla
   const found = tableAt((await params).slug);
   if (found === null) notFound();
   const { key, table } = found;
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const words = table.words(say.locale);
   const reader = await currentReader();
   // And, where the game can be played on several devices, what its set-up offers for that (`onlineOfferFor`).

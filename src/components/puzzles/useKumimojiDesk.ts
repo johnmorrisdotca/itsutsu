@@ -1,9 +1,8 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import { useCallback, useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent, type RefObject } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { handSpelling, wordsInHand } from "@/lib/puzzles/kumimoji/help";
 import { placeOf, squareAt, type GridVerdict } from "@/lib/puzzles/kumimoji/grid";
@@ -56,7 +55,7 @@ export function useKumimojiDesk({
   words: TileWords;
   help: { allowed: boolean; spend: () => void };
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [chosen, setChosen] = useState<Chosen>(null);
   const [cursor, setCursor] = useState<Cursor>(null);
   /* How far the player has turned the table to look at it: theirs alone, kept across moves, never saved with the game. */
@@ -193,12 +192,12 @@ export function useKumimojiDesk({
       offered: help.allowed,
       can: help.allowed && play.hand.length > 1,
       run: () => {
-        if (helpWords.length === 0) return setHelpSaid(say.say("pkumi.say.helpNone"));
+        if (helpWords.length === 0) return setHelpSaid(say("pkumi.say.helpNone"));
         const word = helpWords[helpAt.current % helpWords.length]!;
         helpAt.current += 1;
         help.spend();
         move((now) => handSpelling(now, word));
-        setHelpSaid(say.say("pkumi.say.helpFront", { word: (words.wordOf(word) ?? word).toUpperCase() }));
+        setHelpSaid(say("pkumi.say.helpFront", { word: (words.wordOf(word) ?? word).toUpperCase() }));
       },
     },
   };
@@ -249,12 +248,12 @@ function bringTableIntoView(root: HTMLElement | null) {
 }
 
 /** The line under the table: what to do next, or what is wrong. `drawWord` is what the next step is called where the hand is used and a tile is left. */
-export function sayState(say: Speaker, inHand: number, left: number, verdict: GridVerdict, drawKey: PhraseKey = "pkumi.say.drawNext"): string {
-  if (verdict.tiles === 0) return say.say("pkumi.say.tapDrag");
-  if (verdict.notWords.length > 0) return say.count("pkumi.say.notWords", verdict.notWords.length, { words: say.list(verdict.notWords.map((word) => word.toUpperCase())) });
-  if (verdict.apart.size > 0) return say.say("pkumi.say.join");
-  if (verdict.tiles === 1) return say.say("pkumi.say.twoLetters");
-  if (inHand > 0) return say.count("pkumi.say.toLay", inHand);
-  if (left > 0) return say.say(drawKey);
-  return say.say("pkumi.say.allDown");
+export function sayState(say: Say, inHand: number, left: number, verdict: GridVerdict, drawKey: PhraseKey = "pkumi.say.drawNext"): string {
+  if (verdict.tiles === 0) return say("pkumi.say.tapDrag");
+  if (verdict.notWords.length > 0) return say("pkumi.say.notWords", { ...countValues(say.locale, verdict.notWords.length), words: say.list(verdict.notWords.map((word) => word.toUpperCase())) });
+  if (verdict.apart.size > 0) return say("pkumi.say.join");
+  if (verdict.tiles === 1) return say("pkumi.say.twoLetters");
+  if (inHand > 0) return say("pkumi.say.toLay", { ...countValues(say.locale, inHand) });
+  if (left > 0) return say(drawKey);
+  return say("pkumi.say.allDown");
 }

@@ -4,7 +4,7 @@ import { useState } from "react";
 
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT, PICK_WORD_CHIP } from "@/components/live/picker.constants";
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { JIRAI_SHAPE_DISPLAY } from "@/lib/puzzles/jirai/jirai.constants";
 import { jiraiGridDisplay } from "@/lib/puzzles/puzzleCopy";
 import { CLASSIC_JIRAI, isJiraiVariant, JIRAI_GRIDS, JIRAI_SHAPE_LEAST, JIRAI_SHAPES, type JiraiGrid, type JiraiShape, type JiraiVariant } from "@/lib/puzzles/jirai/variants";
@@ -30,11 +30,11 @@ export function useJiraiChoice(asked: PuzzleAsked | undefined, size: number): { 
  * until a seed is drawn, and the seed says it from then on (`jiraiVariantOfSeed`).
  */
 export function JiraiSetUpOptions({ size, ...choice }: { size: number } & ReturnType<typeof useJiraiChoice>) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const grids = jiraiGridDisplay(say.locale);
   return (
     <>
-      <div className="grid grid-cols-2 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say.say("pgrid.jirai.neighbours")} data-testid="jirai-grid">
+      <div className="grid grid-cols-2 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say("pgrid.jirai.neighbours")} data-testid="jirai-grid">
         {JIRAI_GRIDS.map((each) => (
           <button
             key={each}
@@ -52,7 +52,7 @@ export function JiraiSetUpOptions({ size, ...choice }: { size: number } & Return
       <p className="min-h-12 text-xs text-muted" data-testid="jirai-grid-blurb">
         {grids[choice.grid].blurb}
       </p>
-      <div className="grid grid-cols-2 gap-1.5 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say.say("pgrid.jirai.shape")} data-testid="jirai-shape">
+      <div className="grid grid-cols-2 gap-1.5 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say("pgrid.jirai.shape")} data-testid="jirai-shape">
         {JIRAI_SHAPES.map((each) => {
           const possible = isJiraiVariant(choice.grid, each) && (each === "rectangle" || size >= JIRAI_SHAPE_LEAST);
           return (
@@ -62,7 +62,7 @@ export function JiraiSetUpOptions({ size, ...choice }: { size: number } & Return
               role="radio"
               aria-checked={choice.shape === each}
               disabled={!possible}
-              title={possible ? undefined : choice.grid === "wrap" ? say.say("pgrid.jirai.wrapOnly") : say.say("pgrid.jirai.shapeLeast", { size: String(JIRAI_SHAPE_LEAST) })}
+              title={possible ? undefined : choice.grid === "wrap" ? say("pgrid.jirai.wrapOnly") : say("pgrid.jirai.shapeLeast", { size: String(JIRAI_SHAPE_LEAST) })}
               className={`${PICK_WORD_CHIP} ${choice.shape === each ? PICK_CHIP_OPEN : PICK_CHIP_SHUT} disabled:opacity-40`}
               onClick={() => choice.setShape(each)}
               data-testid={`jirai-shape-${each}`}

@@ -5,7 +5,7 @@ import { markOfSeat } from "@/components/game/resultMarks";
 
 import { PANEL_CLASS, SECTION_TITLE } from "@/components/ui/ui.constants";
 import { stoneName } from "@/lib/gomoku/seatWords";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { matchPath } from "@/lib/gomoku/slugs";
 import { matchGames } from "@/lib/history/matchGames";
 
@@ -34,7 +34,7 @@ export async function MatchPanel({
   if (matchId === null) return null;
   const games = await matchGames(matchId, memberId);
   if (games.length < 2) return null;
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const copy = matchPanelCopy(say);
   return (
     <div className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="match-panel">

@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import Link from "@/components/ui/Link";
 import { useMemo } from "react";
 import { SOLVABLE_SIZES, movementSays, movesNotation, solveSteps, type CubeMove, type SolveStep } from "@johnmorrisdotca/kyuubu";
@@ -58,7 +57,7 @@ export function CubeGuide({
   onCube: boolean;
   onToggleCube: () => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const CUBE_COPY = cubeCopy(say.locale);
   const steps = useMemo(() => (open ? stepsFrom(state, n) : null), [open, state, n]);
   if (!SOLVABLE_SIZES.includes(n)) {

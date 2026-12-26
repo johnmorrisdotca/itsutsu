@@ -1,9 +1,9 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import type { Say } from "@/lib/i18n/messages.types";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { gameCopy } from "@/components/game/game.constants";
 import { stoneName } from "@/lib/gomoku/seatWords";
-import { weave } from "@/lib/i18n/weave";
+
 import { ConfirmButton } from "@/components/ui/ConfirmButton";
 import { Button } from "@/components/ui/Controls";
 import { LocalTime } from "@/components/ui/LocalTime";
@@ -11,7 +11,7 @@ import { TONE_CLASS, PLAY_SURFACE } from "@/components/ui/ui.constants";
 import { GAME_STATUS } from "@/lib/gomoku/gomoku.constants";
 import type { GameState, Stone } from "@/lib/gomoku/gomoku.types";
 import { describeRemaining } from "@/lib/history/deadline";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { FORFEITS_TO_LOSE } from "@/lib/history/moveTime.constants";
 import type { GameDetail } from "@/lib/history/gameHistory.types";
 import type { LiveGameCache } from "./sharedGame.types";
@@ -46,7 +46,7 @@ export function MatchClock({
   token: string | null;
   onError: (message: string | null) => void;
 } & LiveGameCache) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   const { deadline, now, overdue, canClaim, endsTheGame, give, claim } = useMatchClock({
     detail,
@@ -69,9 +69,9 @@ export function MatchClock({
         data-testid="deadline"
       >
         <span>
-          {weave(GAME_COPY.mustMoveBy, {
+          {say.rich("game.mustMoveBy", {
             name: stoneName(say, state.toPlay),
-            when: (
+            when: () => (
               <span className="font-mono tabular-nums">
                 <LocalTime at={deadline.toISOString()} style="time" />
               </span>
@@ -93,7 +93,7 @@ export function MatchClock({
           {detail.timeoutPenalty === "turn" &&
           (detail.forfeits.black > 0 || detail.forfeits.white > 0) ? (
             <span className="ml-2 text-xs opacity-80">
-              {say.say("live.forfeitLine", {
+              {say("live.forfeitLine", {
                 colour: stoneName(say, state.toPlay),
                 note: GAME_COPY.forfeitsNote(detail.forfeits[state.toPlay], FORFEITS_TO_LOSE),
               })}
@@ -134,17 +134,17 @@ export function MatchClock({
         state.status === GAME_STATUS.playing ? (
           <Button
             onClick={give}
-            title={say.say("live.giveTimeHint")}
+            title={say("live.giveTimeHint")}
             data-testid="give-time"
           >
-            {say.say("live.giveTime")}
+            {say("live.giveTime")}
           </Button>
         ) : null}
       </div>
     ) : null}
     {detail.clockMode === "game" && detail.moveTimeMs !== null ? (
       <p className={`${PLAY_SURFACE} text-xs text-muted`} data-testid="time-budgets">
-        {say.say("live.timeBudgets", {
+        {say("live.timeBudgets", {
           black: stoneName(say, "black"),
           blackTime: describeBudget(detail.blackTimeMs ?? detail.moveTimeMs, say),
           white: stoneName(say, "white"),
@@ -156,6 +156,6 @@ export function MatchClock({
   );
 }
 /** A budget in words: "1h 20m", "45s". */
-function describeBudget(ms: number, say: Speaker): string {
+function describeBudget(ms: number, say: Say): string {
   return describeRemaining(new Date(ms), new Date(0), say);
 }

@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import "server-only";
 
 import { currentMemberId } from "@/lib/auth/currentSession";
@@ -12,7 +13,6 @@ import { colourAfterSwap, opponentOf, seatOf } from "@/lib/history/rematch";
 import { prisma } from "@/lib/prisma";
 import { fetchGameDetail } from "@/lib/history/gameHistory";
 import type { StoredGame } from "@/lib/gomoku/replay";
-import type { Speaker } from "@/lib/i18n/i18n";
 
 import { setUpUnread } from "./live.constants";
 import { ANYONE, RANDOM_COMPUTER } from "./opponentOptions";
@@ -48,7 +48,7 @@ export async function setUpFrom({
   defaults,
   say,
 }: {
-  say: Speaker;
+  say: Say;
   /** The game the address names, or null at /games/new where it is still a choice. */
   variant: RuleVariant | null;
   asked: Query;
@@ -116,7 +116,7 @@ export async function setUpFrom({
     problem: withUnread(
       say,
       want.against !== null && !drawComputer && opponent === null
-        ? say.say("live.problemUnreachable")
+        ? say("live.problemUnreachable")
         : null,
       unreadAsked(asked, want, initial, false),
     ),
@@ -193,24 +193,24 @@ async function fromFinishedGame(
   variant: RuleVariant | null,
   want: SetUpAsked,
   asked: Query,
-  say: Speaker,
+  say: Say,
 ): Promise<SetUpFrom> {
   const blank = blankFrom(variant);
   const origin = await prisma.game.findUnique({ where: { id }, select: GAME_FOR_SET_UP });
-  if (origin === null) return { ...blank, problem: say.say("live.problemNoGame") };
+  if (origin === null) return { ...blank, problem: say("live.problemNoGame") };
   if (origin.status === "active") {
-    return { ...blank, problem: say.say("live.problemStillPlaying") };
+    return { ...blank, problem: say("live.problemStillPlaying") };
   }
 
   const mineId = await currentMemberId();
   const theirId = opponentOf(origin, mineId);
   const colour = colourAfterSwap(origin, mineId);
   if (theirId === null || colour === null) {
-    return { ...blank, problem: say.say("live.problemNotYours") };
+    return { ...blank, problem: say("live.problemNotYours") };
   }
   const them = await personNamed(theirId);
   if (them === null) {
-    return { ...blank, problem: say.say("live.problemOpponentGone") };
+    return { ...blank, problem: say("live.problemOpponentGone") };
   }
 
   const again: SetUpAgain = { id: origin.id, colour, opponent: them };
@@ -272,7 +272,7 @@ async function fromFinishedGame(
 async function opponentChosen(
   against: string | null,
   them: SetUpOpponent,
-  say: Speaker,
+  say: Say,
 ): Promise<{ opponent: SetUpOpponent | null; drawComputer: boolean; problem: string | null }> {
   if (against === null || against === them.id) return { opponent: them, drawComputer: false, problem: null };
   if (against === ANYONE) return { opponent: null, drawComputer: false, problem: null };
@@ -282,7 +282,7 @@ async function opponentChosen(
     return {
       opponent: them,
       drawComputer: false,
-      problem: say.say("live.problemStillAgainst", { name: them.name }),
+      problem: say("live.problemStillAgainst", { name: them.name }),
     };
   }
   return { opponent: named, drawComputer: false, problem: null };
@@ -302,13 +302,13 @@ async function fromPosition(
   variant: RuleVariant | null,
   want: SetUpAsked,
   asked: Query,
-  say: Speaker,
+  say: Say,
 ): Promise<SetUpFrom> {
   const blank = blankFrom(variant);
   const origin = await prisma.game.findUnique({ where: { id: from.id }, select: GAME_FOR_SET_UP });
-  if (origin === null) return { ...blank, problem: say.say("live.problemNoPosition") };
+  if (origin === null) return { ...blank, problem: say("live.problemNoPosition") };
   if (from.move > origin.moveCount) {
-    return { ...blank, problem: say.say("live.problemFewMoves") };
+    return { ...blank, problem: say("live.problemFewMoves") };
   }
 
   const mineId = await currentMemberId();
@@ -426,7 +426,7 @@ function carriedFrom(origin: {
  * A problem with the address, and the parts of it that could not be used, said
  * together. Either alone is said alone; neither is silence.
  */
-function withUnread(say: Speaker, problem: string | null, unread: readonly string[]): string | null {
+function withUnread(say: Say, problem: string | null, unread: readonly string[]): string | null {
   const note = unread.length === 0 ? null : setUpUnread(say, unread);
   if (problem === null) return note;
   return note === null ? problem : say.sentences([problem, note]);

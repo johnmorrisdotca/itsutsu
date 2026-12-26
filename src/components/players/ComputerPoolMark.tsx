@@ -1,4 +1,4 @@
-import type { Speaker } from "@/lib/i18n/i18n";
+import type { Say } from "@/lib/i18n/messages.types";
 
 /**
  * The mark beside a rating that was earned against the computer players: the
@@ -12,10 +12,10 @@ import type { Speaker } from "@/lib/i18n/i18n";
  * cell at 390px has less room for six full-width characters than for four
  * letters.
  */
-export function ComputerPoolMark({ say, title, testId }: { say: Speaker; title: string; testId: string }) {
+export function ComputerPoolMark({ say, title, testId }: { say: Say; title: string; testId: string }) {
   return (
     <span className="ml-1 text-[0.68rem] font-normal opacity-70" title={title} data-testid={testId}>
-      {say.say("players.botsMark")}
+      {say("players.botsMark")}
     </span>
   );
 }

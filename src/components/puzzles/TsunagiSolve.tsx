@@ -1,5 +1,5 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import Link from "@/components/ui/Link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
@@ -7,7 +7,7 @@ import { DEFAULT_APPEARANCE } from "@/components/board/Board.constants";
 import type { Appearance } from "@/components/board/board.types";
 import { FeltPatches } from "@/components/board/FeltPatches";
 import { useFeltChoice } from "@/components/board/useFeltChoice";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BUTTON_BASE, BUTTON_QUIET, PLAY_SURFACE, ROOM_FOR_A_WORD, ROOM_FOR_TWO_WORDS } from "@/components/ui/ui.constants";
 import { setUpPath } from "@/lib/gomoku/slugs";
 import type { Puzzle } from "@/lib/puzzles/puzzles.types";
@@ -110,7 +110,7 @@ export function TsunagiSolve({
   /** Whether Cheat is allowed, as the account last chose at set-up; null where it never has. */
   cheatsChosen?: TsunagiCheatsChoice | null;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const hydrated = useHydrated();
   const { size, seed } = puzzle;
   // The seed names the level and its set (`tsunagi/levels.ts`); what a reader sees is its number in the set.
@@ -156,7 +156,7 @@ export function TsunagiSolve({
   const onwardTo = firstUnsolvedTsunagiLevel(size, new Set([...opening, ...(opensNow ? [level] : [])]), set);
   const onward = {
     next: onwardTo === null ? null : { href: tsunagiLevelPath(size, seedIn(set, onwardTo)), label: nextLevelLabel(level, onwardTo, say) },
-    all: { href: tsunagiLevelsPath(size, set), label: say.say("pset.mine.allLevels") },
+    all: { href: tsunagiLevelsPath(size, set), label: say("pset.mine.allLevels") },
   };
   // A level already solved opens on its finished board; only Restart starts it again (`TsunagiSolvedView`).
   const answerLines = useMemo(() => linesOfAnswer(layout, puzzle.solution), [layout, puzzle.solution]);
@@ -255,7 +255,7 @@ export function TsunagiSolve({
     show(blown.lines);
     setUndo([]);
     setBlasted(new Set(blown.cells));
-    setBlastSays(say.say(blown.hit.length > 1 ? "pmaze.tsunagi.blast" : "pmaze.tsunagi.boom"));
+    setBlastSays(say(blown.hit.length > 1 ? "pmaze.tsunagi.blast" : "pmaze.tsunagi.boom"));
   }, [layout, played, eased, show, finish, puzzle.solution, puzzle.givens, say]);
 
   // Kept in this browser as soon as it is solved, so the board of levels opens the next row with or without an account.
@@ -314,7 +314,7 @@ export function TsunagiSolve({
     setFlagged(new Set(missing));
     const empty = filled(layout, now.current);
     setCheckSays(
-      missing.length > 0 ? say.count("pmaze.tsunagi.notJoined", missing.length) : say.count("pmaze.tsunagi.allJoined", empty.of - empty.done),
+      missing.length > 0 ? say("pmaze.tsunagi.notJoined", { ...countValues(say.locale, missing.length) }) : say("pmaze.tsunagi.allJoined", { ...countValues(say.locale, empty.of - empty.done) }),
     );
   };
 
@@ -325,7 +325,7 @@ export function TsunagiSolve({
   const lastBoom = boomIn === 1;
   const asked = (
     <>
-      {set === "portals" ? say.say("pmaze.tsunagi.sizePortals", { size: String(size) }) : `${size}×${size}`} · {say.say("puzzle.level.number", { number: String(level) })} <span className="text-xs">{say.say("pmaze.ofCount", { count: String(count) })}</span>{" "}
+      {set === "portals" ? say("pmaze.tsunagi.sizePortals", { size: String(size) }) : `${size}×${size}`} · {say("puzzle.level.number", { number: String(level) })} <span className="text-xs">{say("pmaze.ofCount", { count: String(count) })}</span>{" "}
       {/*
         ONE WIDTH FOR EVERY COUNT. The first stroke turns "0 attempts" into "1
         attempt", and where the line over the board sat on the edge of wrapping,
@@ -334,7 +334,7 @@ export function TsunagiSolve({
         play and during it.
       */}
       <span className="inline-block min-w-[13ch] text-xs text-muted" data-testid="tsunagi-attempts" data-count={attempts}>
-        {say.count("pmaze.tsunagi.attempt", attempts)}
+        {say("pmaze.tsunagi.attempt", { ...countValues(say.locale, attempts) })}
       </span>
     </>
   );
@@ -345,14 +345,14 @@ export function TsunagiSolve({
     return (
       <section className={`${PLAY_SURFACE} flex flex-col gap-4`} data-testid="puzzle-play" data-kind="tsunagi" data-seed={level} data-set={set} {...readyMark(hydrated)}>
         <p className="text-sm" data-testid="tsunagi-shut">
-          {say.say("pmaze.shut", { level: String(level), size: `${size}×${size}`, block: String(block - 1), first: String((block - 2) * TSUNAGI_BLOCK + 1), last: String((block - 1) * TSUNAGI_BLOCK) })}
+          {say("pmaze.shut", { level: String(level), size: `${size}×${size}`, block: String(block - 1), first: String((block - 2) * TSUNAGI_BLOCK + 1), last: String((block - 1) * TSUNAGI_BLOCK) })}
         </p>
         <p className="flex flex-wrap gap-2">
           <Link href={tsunagiLevelPath(size, seedIn(set, first))} className={`${BUTTON_BASE} ${BUTTON_QUIET}`} data-testid="tsunagi-shut-first">
-            {say.say("pmaze.playFirst", { level: String(first) })}
+            {say("pmaze.playFirst", { level: String(first) })}
           </Link>
           <Link href={tsunagiLevelsPath(size, set)} className={`${BUTTON_BASE} ${BUTTON_QUIET}`}>
-            {say.say("pset.mine.allLevels")}
+            {say("pset.mine.allLevels")}
           </Link>
         </p>
       </section>
@@ -407,7 +407,7 @@ export function TsunagiSolve({
         <div className="flex flex-col gap-3">
           <div className="flex flex-wrap items-center gap-3">
             <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} min-w-28`} onClick={takeBack} disabled={undo.length === 0 || pausing.paused || spent} data-testid="tsunagi-undo">
-              {say.say("puzzle.press.undo")}
+              {say("puzzle.press.undo")}
             </button>
             <button
               type="button"
@@ -416,20 +416,20 @@ export function TsunagiSolve({
               disabled={startedAt === null || pausing.paused || lines.every((line) => line.length === 0)}
               data-testid="tsunagi-restart"
             >
-              {say.say("puzzle.press.restart")}
+              {say("puzzle.press.restart")}
             </button>
             <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} min-w-28`} onClick={check} disabled={pausing.paused} data-testid="tsunagi-check">
-              {say.say("puzzle.solve.check")}
+              {say("puzzle.solve.check")}
             </button>
             {cheatOffered ? (
-              <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} ${ROOM_FOR_A_WORD}`} onClick={cheat} disabled={pausing.paused || spent} title={say.say("pmaze.tsunagi.cheatSays")} data-testid="tsunagi-cheat">
-                {say.say("puzzle.press.cheat")}
+              <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} ${ROOM_FOR_A_WORD}`} onClick={cheat} disabled={pausing.paused || spent} title={say("pmaze.tsunagi.cheatSays")} data-testid="tsunagi-cheat">
+                {say("puzzle.press.cheat")}
               </button>
             ) : null}
             <span className="min-h-[2lh] basis-full text-sm text-muted tabular-nums" data-testid="tsunagi-progress" data-joined={pairsJoined} data-filled={cover.done} aria-live="polite">
               {pairsJoined === pairs && cover.done < cover.of
-                ? say.count("pmaze.tsunagi.joinedEmpty", cover.of - cover.done)
-                : say.say("pmaze.tsunagi.progress", { joined: String(pairsJoined), pairs: String(pairs), percent: String(Math.round((100 * cover.done) / cover.of)) })}
+                ? say("pmaze.tsunagi.joinedEmpty", { ...countValues(say.locale, cover.of - cover.done) })
+                : say("pmaze.tsunagi.progress", { joined: String(pairsJoined), pairs: String(pairs), percent: String(Math.round((100 * cover.done) / cover.of)) })}
             </span>
           </div>
           {layout.strokes === null ? null : (
@@ -440,23 +440,23 @@ export function TsunagiSolve({
               data-limit={layout.strokes}
               aria-live="polite"
             >
-              {spent ? say.say("pmaze.tsunagi.outOfStrokes") : say.count("pmaze.tsunagi.strokesLeft", layout.strokes, { left: String(layout.strokes - strokeCount) })}
+              {spent ? say("pmaze.tsunagi.outOfStrokes") : say("pmaze.tsunagi.strokesLeft", { ...countValues(say.locale, layout.strokes), left: String(layout.strokes - strokeCount) })}
             </p>
           )}
           {eased === null && !cheatedShown ? null : (
             // Said before the solve, not after it: what the help chosen will cost.
             <p className="text-sm text-muted" data-testid="tsunagi-help-note" data-helped={strongestHelp([cheatedShown ? SOLVE_HELPS.cheated : null, eased]) ?? undefined}>
               {eased === SOLVE_HELPS.explosionsOff
-                ? say.say("pmaze.tsunagi.noteOff")
+                ? say("pmaze.tsunagi.noteOff")
                 : eased === SOLVE_HELPS.explosionsSoft
-                  ? say.say(cheatedShown ? "pmaze.tsunagi.noteSoftCheat" : "pmaze.tsunagi.noteSoft")
-                  : say.say("pmaze.tsunagi.noteCheat")}
+                  ? say(cheatedShown ? "pmaze.tsunagi.noteSoftCheat" : "pmaze.tsunagi.noteSoft")
+                  : say("pmaze.tsunagi.noteCheat")}
             </p>
           )}
           {boomIn === null ? null : (
             <p className={`text-sm ${lastBoom ? "font-semibold text-shu" : "text-muted"}`} data-testid="tsunagi-boom-countdown" data-left={boomIn} data-strokes={strokeCount} aria-live="polite">
               {blastSays === null ? "" : `${blastSays} `}
-              {lastBoom ? say.say("pmaze.tsunagi.boomNext") : say.count("pmaze.tsunagi.boomIn", boomIn)}
+              {lastBoom ? say("pmaze.tsunagi.boomNext") : say("pmaze.tsunagi.boomIn", { ...countValues(say.locale, boomIn) })}
             </p>
           )}
           {checkSays === null ? null : (
@@ -464,7 +464,7 @@ export function TsunagiSolve({
               {checkSays}
             </p>
           )}
-          <p className="min-h-[2lh] text-sm text-muted">{say.say("pmaze.tsunagi.howTo")}</p>
+          <p className="min-h-[2lh] text-sm text-muted">{say("pmaze.tsunagi.howTo")}</p>
         </div>
       ) : (
         <SolveDone

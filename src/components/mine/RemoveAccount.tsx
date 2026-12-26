@@ -9,8 +9,7 @@ import { useState, type FormEvent } from "react";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG, INPUT_CLASS, TAP_HEIGHT } from "@/components/ui/ui.constants";
 import { removalConfirmed, removalPhrase } from "@/lib/auth/removeAccountRules";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { removeCopy } from "./mine.copy";
 import type { RemoveAccountProps } from "./removeAccount.types";
 import { refusalText } from "@/lib/api/refusalText";
@@ -31,7 +30,7 @@ export function RemoveAccount({ name, google, fresh }: RemoveAccountProps) {
   const router = useRouter();
   const localePath = useLocalePath();
   const queryClient = useQueryClient();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const REMOVE_COPY = removeCopy(say);
   const hydrated = useHydrated();
   const [open, setOpen] = useState(false);
@@ -82,7 +81,7 @@ export function RemoveAccount({ name, google, fresh }: RemoveAccountProps) {
         <form onSubmit={submit} className="flex flex-col gap-3" data-testid="remove-account-form">
           <p className="text-sm text-ink-soft">{REMOVE_COPY.lead}</p>
           <fieldset className="flex flex-col gap-2">
-            <legend className="sr-only">{say.say("mine.removeLegend")}</legend>
+            <legend className="sr-only">{say("mine.removeLegend")}</legend>
             {[false, true].map((blank) => (
               <label key={String(blank)} className="flex items-center gap-2 text-sm">
                 <input

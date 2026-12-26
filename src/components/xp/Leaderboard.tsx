@@ -1,10 +1,11 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import Link from "@/components/ui/Link";
 
 import { PlayerName } from "@/components/players/PlayerName";
 import { CELL, HEAD, ROW_CLASS, TABLE_CLASS, TABLE_HEAD_CLASS } from "@/components/players/PlayerRecord";
 import { ariaSort, sortHref } from "@/lib/api/paging";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import type { SortChoice, SortColumn, SortSpec } from "@/lib/api/paging.types";
 import { countText } from "@/lib/rating/figures";
 import type { RecordScope } from "@/lib/rating/recordScope";
@@ -85,7 +86,7 @@ function SortHead({
   /** The spec's word for this column, or null for a column nothing can order by. */
   param: string | null;
   /** The reader's language, for what a screen reader is told of the sort. */
-  say: Speaker;
+  say: Say;
   /** The heading as drawn: what a screen reader is told it sorts by. */
   children: string;
   title?: string;
@@ -128,11 +129,11 @@ function SortHead({
          */
         aria-label={
           inForce
-            ? say.say("xp.sort.sorted", {
+            ? say("xp.sort.sorted", {
                 column: children,
-                way: say.say(way === "ascending" ? "xp.sort.ascending" : "xp.sort.descending"),
+                way: say(way === "ascending" ? "xp.sort.ascending" : "xp.sort.descending"),
               })
-            : say.say("xp.sort.by", { column: children })
+            : say("xp.sort.by", { column: children })
         }
       >
         {children}
@@ -182,7 +183,7 @@ export type LeaderboardProps = {
   /** What the empty board offers, worded by the page for whoever is reading. */
   empty: React.ReactNode;
   /** The reader's language: every heading, hover and marker here is said in it. */
-  say: Speaker;
+  say: Say;
   /**
    * What each row earned here today and over seven days, in each member's own
    * days, by member id — never imported credit, under either scope. A row missing from it prints a dash:
@@ -221,7 +222,7 @@ export function Leaderboard({
 }: LeaderboardProps) {
   const spec = xpBoardSortSpec(scope) as SortSpec<string>;
   const head = { spec, current, at, query, say };
-  const xp = say.say("xp.unit");
+  const xp = say("xp.unit");
   /* Behind next follows the order in force, so it is computed over the rows as drawn. */
   const gaps = xpGapsFor(rows.map((row) => row.xp), above);
 
@@ -232,20 +233,20 @@ export function Leaderboard({
           <tr>
             {/* Rank is the row's place in the order in force, so it is a
                 consequence of the sort and can never be one. See the spec. */}
-            <SortHead {...head} param={null} title={rankAmong === undefined ? say.say("xp.col.place") : say.say("xp.col.placeAmong", { who: rankAmong })}>
+            <SortHead {...head} param={null} title={rankAmong === undefined ? say("xp.col.place") : say("xp.col.placeAmong", { who: rankAmong })}>
               #
             </SortHead>
             <SortHead {...head} param="name">
-              {say.say("xp.col.member")}
+              {say("xp.col.member")}
             </SortHead>
-            <SortHead {...head} param="level" title={say.say("xp.col.levelTitle")}>
-              {say.say("xp.level")}
+            <SortHead {...head} param="level" title={say("xp.col.levelTitle")}>
+              {say("xp.level.title")}
             </SortHead>
             <SortHead {...head} param="xp">
               {xp}
             </SortHead>
             {/* Not sortable: IP is summed from the games and solves for the rows on screen, and ranked on its own board (/points). */}
-            <SortHead {...head} param={null} title={say.say("xp.col.ipTitle", { site: SITE_NAME })}>
+            <SortHead {...head} param={null} title={say("xp.col.ipTitle", { site: SITE_NAME })}>
               IP
             </SortHead>
             {/*
@@ -255,17 +256,17 @@ export function Leaderboard({
             */}
             {/* Earned here only, under either scope: credit imported from another
                 site is in the total and never a gain. See `xpGains.ts`. */}
-            <SortHead {...head} param={null} title={say.say("xp.col.todayTitle")}>
-              {say.say("xp.col.today")}
+            <SortHead {...head} param={null} title={say("xp.col.todayTitle")}>
+              {say("xp.col.today")}
             </SortHead>
-            <SortHead {...head} param={null} title={say.say("xp.col.weekTitle")}>
-              {say.say("xp.col.week")}
+            <SortHead {...head} param={null} title={say("xp.col.weekTitle")}>
+              {say("xp.col.week")}
             </SortHead>
-            <SortHead {...head} param={null} title={say.say("xp.col.behindTitle")}>
-              {say.say("xp.col.behind")}
+            <SortHead {...head} param={null} title={say("xp.col.behindTitle")}>
+              {say("xp.col.behind")}
             </SortHead>
-            <SortHead {...head} param="last-earned" title={say.say("xp.col.lastTitle")}>
-              {say.say("xp.col.last")}
+            <SortHead {...head} param="last-earned" title={say("xp.col.lastTitle")}>
+              {say("xp.col.last")}
             </SortHead>
           </tr>
         </thead>
@@ -295,9 +296,9 @@ export function Leaderboard({
                 >
                   <td className={`${CELL} text-muted`}>{from + index + 1}</td>
                   <td className="py-1.5 pr-3">
-                    <PlayerName name={row.name} memberId={row.id} fallback={say.say("xp.unnamed")} tag={{ country: row.country, kind: row.kind, level: null }} />
+                    <PlayerName name={row.name} memberId={row.id} fallback={say("xp.unnamed")} tag={{ country: row.country, kind: row.kind, level: null }} />
                     {you ? (
-                      <span className="ml-2 text-[0.65rem] tracking-wide text-moss uppercase">{say.say("xp.you")}</span>
+                      <span className="ml-2 text-[0.65rem] tracking-wide text-moss uppercase">{say("xp.you")}</span>
                     ) : null}
                     {notes?.get(row.id) ?? null}
                   </td>
@@ -317,7 +318,7 @@ export function Leaderboard({
                   <td
                     className={`${CELL} text-muted`}
                     data-testid="xp-board-behind"
-                    title={(gaps[index] ?? 0) < 0 ? say.say("xp.col.aheadTitle") : undefined}
+                    title={(gaps[index] ?? 0) < 0 ? say("xp.col.aheadTitle") : undefined}
                   >
                     {xpBehindText(gaps[index], say.locale)}
                   </td>

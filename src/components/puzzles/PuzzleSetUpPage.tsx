@@ -8,7 +8,7 @@ import { listedGameOf } from "@/lib/catalogue/gameSettings";
 import { gamePath, joinQuery, playPath, rulesPath } from "@/lib/gomoku/slugs";
 import { preferencesFor } from "@/lib/preferences/memberPreferences";
 import { WORD_STYLES } from "@/lib/puzzles/gomoji/wordStyles";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { puzzleCopy } from "@/lib/puzzles/puzzleCopy";
 import { PUZZLE_SPECS, drawnOnBoard } from "@/lib/puzzles/puzzles.constants";
 import { meikyuuSolvedBy } from "@/lib/puzzles/server/meikyuuRecords";
@@ -69,7 +69,7 @@ export async function PuzzleSetUpPage({
   query?: Record<string, string | string[] | undefined>;
 }) {
   // One Gomoji, whatever its language: its name, its front door and its rules are the game's (`gameSettings.ts`).
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const copy = puzzleCopy(listedGameOf(kind), say.locale);
   const onBoard = drawnOnBoard(kind);
   // One of this puzzle already going is noted above the set-up, naming itself, apart from the Start presses that begin what is chosen (`SetUpKept`).
@@ -87,14 +87,14 @@ export async function PuzzleSetUpPage({
         /* The puzzle's name, as a game's set-up is headed (`SetUpHeading`): Play was the press that led here, and Start is the one below. */
         title={copy.label}
         kanji={copy.kanji}
-        crumb={<GameTrail game={{ label: say.pairName(copy.label, copy.kanji).text, href: gamePath(kind), testId: "set-up-up" }} steps={[{ label: say.say("pset.crumb.setUp") }]} />}
+        crumb={<GameTrail game={{ label: say.pairName(copy.label, copy.kanji).text, href: gamePath(kind), testId: "set-up-up" }} steps={[{ label: say("pset.crumb.setUp") }]} />}
         lead={
           <>
             {/* The gap and the stop are the language's own: a space and "." in English, nothing and "。" in Japanese (a half-width stop after 手順 was the fault). */}
             {copy.tagline}
             {say.sentences(["", ""])}
             <Link href={rulesPath(kind)} className="underline underline-offset-4">
-              {say.say("rules.play")}
+              {say("rules.play.title")}
             </Link>
             {say.sentence("")}
           </>

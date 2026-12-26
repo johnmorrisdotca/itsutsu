@@ -1,8 +1,8 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import Link from "@/components/ui/Link";
 
 import { ariaSort, sortHref } from "@/lib/api/paging";
 import type { SortChoice, SortColumn, SortSpec } from "@/lib/api/paging.types";
-import type { Speaker } from "@/lib/i18n/i18n";
 
 import { HEAD } from "./PlayerRecord";
 
@@ -137,7 +137,7 @@ export function SortableHead({
   children,
   title,
 }: {
-  say: Speaker;
+  say: Say;
   sort: RecordSort | undefined;
   slot: RecordSortSlot;
   children: React.ReactNode;
@@ -172,8 +172,8 @@ export function SortableHead({
          */
         aria-label={
           inForce
-            ? say.say("players.sortedBy", { label: name, way: say.say(way === "ascending" ? "players.ascending" : "players.descending") })
-            : say.say("players.sortBy", { label: name })
+            ? say("players.sortedBy", { label: name, way: say(way === "ascending" ? "players.ascending" : "players.descending") })
+            : say("players.sortBy", { label: name })
         }
       >
         {children}

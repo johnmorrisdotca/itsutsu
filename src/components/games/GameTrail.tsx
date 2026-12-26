@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "@/components/ui/Link";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Fragment, type ReactNode } from "react";
 
 import type { TrailStep } from "./games.types";
@@ -41,14 +41,14 @@ export function GameTrail({
   /** A span inside `PageTitle`'s crumb line; a paragraph where it stands alone (`GameTrailNav`). */
   as?: "p" | "span";
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const all: TrailStep[] = [game, ...steps];
   const Tag = as;
   const named = (label: TrailStep["label"]) => (typeof label === "string" ? say.pairName(label, "").text : label);
   return (
     <Tag data-testid="game-trail">
       <Link href="/games" className={STEP} data-testid={rootTestId}>
-        {root ?? say.say("gamepages.games")}
+        {root ?? say("gamepages.games")}
       </Link>
       {all.map((step, i) => (
         <Fragment key={i}>
@@ -71,9 +71,9 @@ export function GameTrail({
  * alone, marked as the page's furniture so Just the board leaves it out.
  */
 export function GameTrailNav(props: Parameters<typeof GameTrail>[0]) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
-    <nav aria-label={say.say("gamepages.whereThisIs")} data-chrome className="text-xs text-muted">
+    <nav aria-label={say("gamepages.whereThisIs")} data-chrome className="text-xs text-muted">
       <GameTrail as="p" {...props} />
     </nav>
   );

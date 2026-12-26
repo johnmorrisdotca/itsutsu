@@ -5,7 +5,7 @@ import { useState } from "react";
 import { mosaicPlan, mosaicSvg } from "@/lib/record/mosaic";
 import { MOSAIC_PICKS, MOSAIC_SHAPES, type MosaicPick } from "@/lib/record/mosaic.constants";
 import { mosaicWords } from "@/lib/record/mosaicWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import type { MosaicFrame, MosaicTitle } from "@/lib/record/mosaic.types";
 
 import { MosaicPanel } from "./MosaicPanel";
@@ -44,7 +44,7 @@ export function MosaicMaker({
   alt: string;
   auto?: boolean;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const words = mosaicWords(say);
   const [pick, setPick] = useState<MosaicPick>(MOSAIC_PICKS.spread);
 

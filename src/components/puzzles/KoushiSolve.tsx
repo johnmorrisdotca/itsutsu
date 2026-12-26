@@ -1,6 +1,6 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { countValues } from "@/lib/i18n/formats";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { stopOf } from "@/lib/puzzles/puzzleText";
 import Link from "@/components/ui/Link";
 import { useCallback, useEffect, useMemo, useState } from "react";
@@ -63,7 +63,7 @@ export function KoushiSolve({
   appearance?: Appearance;
 }) {
   const hydrated = useHydrated();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const { felt, chooseFelt } = useFeltChoice(appearance);
   const dressed = useMemo(() => ({ ...appearance, felt }), [appearance, felt]);
   const { kind, size, level, seed } = puzzle;
@@ -129,9 +129,9 @@ export function KoushiSolve({
         <>
           <p className="min-h-[3lh] text-sm" aria-live="polite">
             <strong className="tabular-nums" data-testid="koushi-swaps-left" data-left={left}>
-              {say.count("pword.koushi.left", left)}
+              {say("pword.koushi.left", { ...countValues(say.locale, left) })}
             </strong>{" "}
-            <span className="text-muted">{say.say("pword.koushi.how")}</span>
+            <span className="text-muted">{say("pword.koushi.how")}</span>
           </p>
           <div className="flex flex-wrap items-center gap-2">
             <FeltPatches felt={felt} wood={appearance.boardTheme} onChoose={chooseFelt} />
@@ -141,10 +141,10 @@ export function KoushiSolve({
         <div className="flex flex-col gap-2" data-testid="koushi-out">
           <p className="text-base" data-testid={done.outOfTime ? "puzzle-out-of-time" : undefined}>
             <ResultMark kind="failure" className="mr-1.5" />
-            {say.say(done.outOfTime ? "puzzle.outcome.outOfTime" : "puzzle.outcome.outOfSwaps")}
+            {say(done.outOfTime ? "puzzle.outcome.outOfTime" : "puzzle.outcome.outOfSwaps")}
             {stopOf(say)}
             {say.pairsWithKanji ? " " : ""}
-            {say.say("pword.out.theWords")}
+            {say("pword.out.theWords")}
             {say.pairsWithKanji ? " " : ""}
             <strong className="uppercase tracking-wide" data-testid="koushi-words">
               {words.join(" · ")}
@@ -153,19 +153,19 @@ export function KoushiSolve({
           </p>
           {hasAccount && race === null ? (
             <p className="text-xs text-muted" data-testid="koushi-kept">
-              {done.paid !== null && done.paid.points > 0 ? say.say("pword.out.playedOutPaid", { points: String(done.paid.points) }) : ""}
-              {say.say("pword.koushi.keptBefore")}
+              {done.paid !== null && done.paid.points > 0 ? say("pword.out.playedOutPaid", { points: String(done.paid.points) }) : ""}
+              {say("pword.koushi.keptBefore")}
               {say.pairsWithKanji ? " " : ""}
               <Link href={viewHref("completed")} className="underline">
-                {say.say("puzzle.done.keptLink")}
+                {say("puzzle.done.keptLink")}
               </Link>
               {say.pairsWithKanji ? " " : ""}
-              {say.say("pword.koushi.keptAfter")}
+              {say("pword.koushi.keptAfter")}
             </p>
           ) : null}
           <div className="flex flex-wrap gap-2" data-testid="puzzle-way-on">
             <Link href={joinQuery(playPath(kind), puzzleQuery({ size, level, seed: null, clock }))} className={`${BUTTON_BASE} ${BUTTON_STRONG}`} data-testid="koushi-another">
-              {say.say("pword.koushi.another")}
+              {say("pword.koushi.another")}
             </Link>
             <PuzzleWayBack kind={kind} />
           </div>
@@ -185,17 +185,17 @@ export function KoushiSolve({
  * ring for each of the five spent, so a perfect solve is five black stones.
  */
 export function KoushiMarks({ spare, used }: { spare: number; used: number }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const kept = Math.min(spare, SPARE_SWAPS);
   return (
     <div className="flex flex-wrap items-center gap-3" data-testid="koushi-marks" data-spare={kept}>
-      <span className="flex gap-1.5" role="img" aria-label={say.say("pword.koushi.sparesAria", { kept: String(kept), total: String(SPARE_SWAPS) })}>
+      <span className="flex gap-1.5" role="img" aria-label={say("pword.koushi.sparesAria", { kept: String(kept), total: String(SPARE_SWAPS) })}>
         {Array.from({ length: SPARE_SWAPS }, (_, at) => (
           <span key={at} className={at < kept ? KOUSHI_MARK_KEPT : KOUSHI_MARK_SPENT} />
         ))}
       </span>
       <span className="text-sm text-muted">
-        {say.count("pword.koushi.summary", used, { kept: String(kept), note: kept === SPARE_SWAPS ? say.say("pword.koushi.asFew") : "" })}
+        {say("pword.koushi.summary", { ...countValues(say.locale, used), kept: String(kept), note: kept === SPARE_SWAPS ? say("pword.koushi.asFew") : "" })}
       </span>
     </div>
   );

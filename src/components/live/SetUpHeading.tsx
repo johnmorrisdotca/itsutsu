@@ -1,12 +1,11 @@
 import Link from "@/components/ui/Link";
-
 import { Paired } from "@/components/i18n/Paired";
 import { PageTitle } from "@/components/layout/Headings";
 import { PAGE_TITLE_KANJI } from "@/components/ui/ui.constants";
 import type { RuleVariant } from "@/lib/gomoku/gomoku.types";
 import { gamePath, rulesPath, setUpLink } from "@/lib/gomoku/slugs";
 import { variantCopy, variantName } from "@/lib/gomoku/variantCopy";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { setUpCopy } from "./live.constants";
 import { RematchSwap, RematchTitle } from "./RematchHeading";
 import { stillARematch } from "./setUpStart";
@@ -45,10 +44,10 @@ export async function SetUpHeading({
   /** The game the address names, or null at /games/new. */
   variant: RuleVariant | null;
 }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const SET_UP_COPY = setUpCopy(say);
   const copy = variant === null ? null : variantCopy(variant, say.locale);
-  const plain: HeadingTitle = copy !== null ? { en: copy.label, kanji: copy.kanji } : { en: say.say("live.newGame"), kanji: "新規対局" };
+  const plain: HeadingTitle = copy !== null ? { en: copy.label, kanji: copy.kanji } : { en: say("live.newGame"), kanji: "新規対局" };
 
   const title: HeadingTitle =
     from.fork !== null
@@ -78,16 +77,16 @@ export async function SetUpHeading({
       ? null
       : copy !== null
         ? copy.tagline
-        : say.say("live.setUpLead");
+        : say("live.setUpLead");
 
   return (
     <PageTitle
       testId="set-up-title"
       crumb={
         variant !== null && copy !== null ? (
-          <GameTrail game={{ label: variantName(variant, say), href: gamePath(variant) }} steps={[{ label: say.say("live.setUp") }]} />
+          <GameTrail game={{ label: variantName(variant, say), href: gamePath(variant) }} steps={[{ label: say("live.setUp") }]} />
         ) : (
-          <GameTrail game={{ label: say.say("live.setUp") }} />
+          <GameTrail game={{ label: say("live.setUp") }} />
         )
       }
       title={
@@ -103,11 +102,11 @@ export async function SetUpHeading({
             {lead}{say.sentences(["", ""])}
             {variant !== null ? (
               <Link href={rulesPath(variant)} className="underline underline-offset-4">
-                {say.say("live.howToPlay")}
+                {say("live.howToPlay")}
               </Link>
             ) : (
               <Link href="/games" className="underline underline-offset-4">
-                {say.say("live.allGames")}
+                {say("live.allGames")}
               </Link>
             )}
             {say.sentence("")}

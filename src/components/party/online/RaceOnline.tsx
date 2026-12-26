@@ -12,7 +12,7 @@ import { RaceTurnLine } from "../PartyRaceGame";
 import type { PartyRaceKind } from "../party.types";
 import type { OnlineBoardProps } from "./online.types";
 import { onlineWords, partyScreenWords, raceWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import type { RaceVariant } from "@/lib/gomoku/party/partyRace.types";
 
 /**
@@ -28,7 +28,7 @@ export function RaceOnline<S extends PartyRaceState, C extends number>({
   canMove,
   onMove,
 }: OnlineBoardProps<S, RaceMove> & { kind: PartyRaceKind<S, C> }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);
   const [selected, setSelected] = useState<Point | null>(null);

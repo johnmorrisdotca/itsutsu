@@ -1,6 +1,6 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { cardFromId } from "../cards/deck";
 import { cardSays, suitSays } from "../cards/cardSays";
-import type { Speaker } from "../i18n/i18n";
 import type { PhraseKey } from "../i18n/i18n.constants";
 
 import { rankWords } from "./cards";
@@ -19,19 +19,19 @@ const SUIT_NAMES = { S: "spades", H: "hearts", D: "diamonds", C: "clubs" } as co
 const FACES: Partial<Record<CardRank, PhraseKey>> = { 1: "pcard.rank.ace", 11: "pcard.rank.jack", 12: "pcard.rank.queen", 13: "pcard.rank.king" };
 
 /** A card's name in full, as a screen reader and a sentence say it: "queen of spades", or スペードのクイーン. */
-export function cardNamed(card: CardId, say: Speaker): string {
+export function cardNamed(card: CardId, say: Say): string {
   const found = cardFromId(card);
   return found === null ? card : cardSays(say, found);
 }
 
 /** A suit's name: "spades", or スペード. */
-export function suitNamed(suit: CardSuit, say: Speaker): string {
+export function suitNamed(suit: CardSuit, say: Say): string {
   return suitSays(say, SUIT_NAMES[suit]);
 }
 
 /** A rank as a request names it: "sevens" and "queens", or 7 and クイーン. */
-export function ranksNamed(rank: CardRank, say: Speaker): string {
+export function ranksNamed(rank: CardRank, say: Say): string {
   if (say.locale === "en") return rankWords(rank);
   const face = FACES[rank];
-  return face === undefined ? String(rank) : say.say(face);
+  return face === undefined ? String(rank) : say(face);
 }

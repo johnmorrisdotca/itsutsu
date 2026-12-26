@@ -1,4 +1,4 @@
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { titleWithKanji } from "@/components/games/pageTitles";
 import { FamousMosaic } from "@/components/famous/FamousMosaic";
 import { FamousReplay } from "@/components/famous/FamousReplay";
@@ -18,7 +18,7 @@ import { FAMOUS_GAMES } from "@/lib/famous/famousGames.data";
 import { frameOf } from "@/lib/record/mosaic";
 
 export async function generateMetadata() {
-  return { title: titleWithKanji(await currentSpeaker(), "chrome.famous.title", FAMOUS_KANJI) };
+  return { title: titleWithKanji(await currentTranslations(), "chrome.famous.title", FAMOUS_KANJI) };
 }
 
 /**
@@ -34,14 +34,14 @@ export async function generateMetadata() {
  * its record came from.
  */
 export default async function FamousGamesPage() {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   return (
     <Page board>
       <SiteHeader />
       {/* A tab of Games, drawn as one: the Games heading and strip with Famous games open (`GAMES_TABS`). */}
-      <PageTitle title={say.say("nav.games")} kanji="種目" />
-      <Tabs tabs={GAMES_TABS} active="famous" base="/games" label={say.say("gamepages.catalogueTabs")} />
-      <p className="text-sm text-muted">{say.say("chrome.famous.blurb")}</p>
+      <PageTitle title={say("nav.games")} kanji="種目" />
+      <Tabs tabs={GAMES_TABS} active="famous" base="/games" label={say("gamepages.catalogueTabs")} />
+      <p className="text-sm text-muted">{say("chrome.famous.blurb")}</p>
       <div className="grid gap-4 md:grid-cols-2" data-testid="famous-games">
         {FAMOUS_GAMES.map((game) => {
           const last = famousTimeline(game).at(-1)!;
@@ -56,7 +56,7 @@ export default async function FamousGamesPage() {
                 />
                 <div className="flex min-w-0 flex-col gap-1 text-sm">
                   <p className="font-semibold">
-                    {game.black} <span className="text-muted">{say.say("chrome.famous.versus")}</span> {game.white}
+                    {game.black} <span className="text-muted">{say("chrome.famous.versus")}</span> {game.white}
                   </p>
                   <p>
                     {game.event}
@@ -68,9 +68,9 @@ export default async function FamousGamesPage() {
                     {game.place === null ? null : <> · {game.place}</>}
                   </p>
                   <p className="text-xs text-muted">
-                    {say.say("chrome.famous.source")}{" "}
+                    {say("chrome.famous.source")}{" "}
                     <a href={source.url} target="_blank" rel="noreferrer noopener" className="underline underline-offset-2">
-                      {say.say(source.nameKey)}
+                      {say(source.nameKey)}
                     </a>
                   </p>
                 </div>

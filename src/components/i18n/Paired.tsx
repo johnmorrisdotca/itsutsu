@@ -1,6 +1,6 @@
 "use client";
 
-import { useSpeaker } from "./LocaleProvider";
+import { usePageTranslations } from "./LocaleProvider";
 
 /**
  * A word and its kanji: "Players 対局者", or just "対局者".
@@ -46,7 +46,7 @@ export function Paired({
    */
   inReadersLanguage?: boolean;
 }) {
-  const speaker = useSpeaker();
+  const speaker = usePageTranslations();
   if (inReadersLanguage) {
     return speaker.pairsWithKanji && kanji !== "" ? (
       <>

@@ -14,8 +14,9 @@ test.describe("terms of play", () => {
 
   test("a stranger reads every section, and the contact address is a link", async ({ page }) => {
     const { TERMS_OUTLINE } = await import("../src/app/(site)/terms/terms.constants");
-    const { PHRASES_TERMS } = await import("../src/lib/i18n/phrases.terms.constants");
-    const headings = TERMS_OUTLINE.map((section) => PHRASES_TERMS[section.heading as keyof typeof PHRASES_TERMS]);
+    const { translatorFor } = await import("../src/lib/i18n/translations");
+    const t = translatorFor("en");
+    const headings = TERMS_OUTLINE.map((section) => t(section.heading));
     const response = await page.goto("/terms");
     expect(response?.status()).toBe(200);
     expect(page.url()).toContain("/terms");
@@ -48,7 +49,8 @@ test.describe("terms of play", () => {
 
   test("a reader of Japanese is told at the head that the English version governs, and reads every section in Japanese", async ({ page }) => {
     const { TERMS_OUTLINE } = await import("../src/app/(site)/terms/terms.constants");
-    const { JA_DRAFTED_TERMS } = await import("../src/lib/i18n/dictionaries/ja.drafted.terms.constants");
+    const { translatorFor } = await import("../src/lib/i18n/translations");
+    const t = translatorFor("ja");
     await page.goto("/terms");
     await page.getByTestId("language-picker").locator('[data-locale="ja"]').click();
 
@@ -60,7 +62,7 @@ test.describe("terms of play", () => {
 
     await expect(page.getByTestId("terms-section")).toHaveCount(TERMS_OUTLINE.length);
     for (const section of TERMS_OUTLINE) {
-      const heading = JA_DRAFTED_TERMS[section.heading]!.text;
+      const heading = t(section.heading);
       await expect(page.getByRole("heading", { name: heading, exact: true }), `${heading} is missing`).toBeVisible();
     }
     await expect(page.getByTestId("terms-changed")).toContainText("最終更新：");

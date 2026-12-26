@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { MOVE_KINDS, STONE_DISPLAY } from "@/lib/gomoku/gomoku.constants";
 import { stoneName } from "@/lib/gomoku/seatWords";
 import { stonelessWord } from "@/lib/gomoku/rules/stoneless";
@@ -68,11 +67,11 @@ export function PlayedMoves({
    */
   format?: MoveFormatChoice;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   if (moves.length === 0) {
     return (
       <p className="text-xs text-muted" data-testid={`${testId}-empty`}>
-        {emptyNote ?? say.say("replay.noMoves")}
+        {emptyNote ?? say("replay.noMoves")}
       </p>
     );
   }

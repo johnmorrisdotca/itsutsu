@@ -1,8 +1,7 @@
 "use client";
 
 import { useMemo } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { variantName } from "@/lib/gomoku/variantCopy";
 import { Board } from "@/components/board/Board";
 import { DEFAULT_APPEARANCE } from "@/components/board/Board.constants";
@@ -57,7 +56,7 @@ export function BoardPreview({
   /** Choosing a Reversi board's felt here, on the patches under it; none where it cannot be chosen. */
   onFelt?: (felt: Felt) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const SET_UP_COPY = setUpCopy(say);
   /*
    * Only the three choices that change the PICTURE, and taken loosely on
@@ -122,7 +121,6 @@ export function BoardPreview({
   }, [settings, position]);
 
   if (state === null || !(variant in RULE_VARIANT_DISPLAY)) return null;
-
 
   return (
     <figure className="flex flex-col items-center gap-2" data-testid="board-preview">

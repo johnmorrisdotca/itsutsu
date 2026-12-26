@@ -2,8 +2,7 @@
 
 import Link from "@/components/ui/Link";
 import type { ReactNode } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BoardPicker } from "@/components/live/BoardPicker";
 import { startPress } from "@/components/live/live.constants";
 import { PICK_BOARD_PREVIEW, PICK_BOARD_ROW, SET_UP_OPTIONS_AND_PLAY, SET_UP_PLAY_COLUMN } from "@/components/live/picker.constants";
@@ -63,7 +62,7 @@ export type SuidoScreen = {
  * numbers across every size) and hand this one the same things to draw, so the screen is one and never changes height when a set is chosen.
  */
 export function SuidoSetUpLayout({ screen }: { screen: SuidoScreen }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const copy = suidoWords(say.locale).copy;
   const sets = suidoWords(say.locale).sets;
   const { set, size, tiles } = screen;
@@ -80,30 +79,30 @@ export function SuidoSetUpLayout({ screen }: { screen: SuidoScreen }) {
           <SuidoLevelPreview size={size} set={set} level={screen.chosen} best={screen.best[screen.chosen]} solveId={screen.bestSolves[screen.chosen] ?? null} locked={screen.chosenLocked} ready={screen.ready} />
           <SuidoLevelPicker size={size} set={set} block={screen.block} best={screen.best} open={screen.open} next={screen.next} chosen={screen.chosen} onChoose={screen.onChoose} describe={screen.describe} />
           <div className="flex items-center gap-2" data-testid="suido-blocks">
-            <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-2.5 py-1 text-sm`} onClick={() => screen.turnBlock(-1)} disabled={screen.block <= 1} aria-label={say.say("pmaze.blockBefore")} data-testid="suido-block-back">
+            <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-2.5 py-1 text-sm`} onClick={() => screen.turnBlock(-1)} disabled={screen.block <= 1} aria-label={say("pmaze.blockBefore")} data-testid="suido-block-back">
               ‹
             </button>
             <span className="min-w-44 text-center text-sm tabular-nums" data-testid="suido-block" data-block={screen.block}>
-              {say.say("pmaze.blockLine", { block: String(screen.block), blocks: String(screen.blocks), first: String(screen.first), last: String(screen.last) })}
+              {say("pmaze.blockLine", { block: String(screen.block), blocks: String(screen.blocks), first: String(screen.first), last: String(screen.last) })}
             </span>
-            <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-2.5 py-1 text-sm`} onClick={() => screen.turnBlock(1)} disabled={screen.block >= screen.blocks} aria-label={say.say("pmaze.blockAfter")} data-testid="suido-block-on">
+            <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-2.5 py-1 text-sm`} onClick={() => screen.turnBlock(1)} disabled={screen.block >= screen.blocks} aria-label={say("pmaze.blockAfter")} data-testid="suido-block-on">
               ›
             </button>
           </div>
           <p className="text-xs text-muted" data-testid="suido-levels-caption">
-            {say.say("pmaze.tallyBlocks", { what: set === "big" ? sets.big.label : suidoSizeWord(size), done: String(screen.done), count: String(screen.count) })}
+            {say("pmaze.tallyBlocks", { what: set === "big" ? sets.big.label : suidoSizeWord(size), done: String(screen.done), count: String(screen.count) })}
           </p>
         </div>
         <div className="flex max-w-full flex-col items-center gap-2 md:shrink-0" data-testid="suido-sizes">
           <BoardPicker value={size} sizes={tiles.sizes} onChange={tiles.onChange} names={PUZZLE_SIZE_NAMES.suido} beside />
           <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} text-sm`} onClick={tiles.turnShelf} data-testid="suido-more-sizes">
-            {tiles.onLast ? say.say("pmaze.smallerBoards", { size: suidoSizeWord(tiles.smallest) }) : say.say("pmaze.biggerBoards", { size: suidoSizeWord(tiles.furthest) })}
+            {tiles.onLast ? say("pmaze.smallerBoards", { size: suidoSizeWord(tiles.smallest) }) : say("pmaze.biggerBoards", { size: suidoSizeWord(tiles.furthest) })}
           </button>
         </div>
       </div>
 
       <div className={SET_UP_OPTIONS_AND_PLAY}>
-        <SetUpSection title={say.say("pset.options")} kanji="設定" testId="puzzle-settings">
+        <SetUpSection title={say("pset.options")} kanji="設定" testId="puzzle-settings">
           <p className="text-xs text-muted" data-testid="puzzle-size-note">
             {set === "big" ? copy.bigNote : copy.levelsNote}
           </p>
@@ -114,22 +113,22 @@ export function SuidoSetUpLayout({ screen }: { screen: SuidoScreen }) {
           {screen.chosenLocked ? (
             // The same button, saying why it cannot start: a locked level is looked at, never played.
             <span className={`${PLAY_BUTTON} cursor-not-allowed opacity-60`} aria-disabled="true" data-testid="puzzle-solve" data-level={screen.chosen} data-locked="true">
-              <PressLabel words={say.say("pmaze.levelLocked", { level: String(screen.chosen) })} kanji="鍵" />
+              <PressLabel words={say("pmaze.levelLocked", { level: String(screen.chosen) })} kanji="鍵" />
             </span>
           ) : (
             <Link href={suidoLevelPath(size, screen.chosen, set)} className={PLAY_BUTTON} data-testid="puzzle-solve" data-level={screen.chosen}>
-              <PressLabel words={say.say("pmaze.startLevel", { level: String(screen.chosen) })} kanji={startPress(say).start.kanji} />
+              <PressLabel words={say("pmaze.startLevel", { level: String(screen.chosen) })} kanji={startPress(say).start.kanji} />
             </Link>
           )}
           {/* What the level Start plays asks, before it is started. */}
           <SuidoLevelChips size={size} level={screen.chosen} twists={screen.twists} set={set} />
           {screen.skippedPast !== null ? (
             <p className="text-xs text-muted" data-testid="suido-first-unsolved">
-              {say.say("pmaze.firstUnfinished", { level: String(screen.skippedPast) })}
+              {say("pmaze.firstUnfinished", { level: String(screen.skippedPast) })}
             </p>
           ) : null}
           <p className="text-xs text-muted" data-testid="suido-kept-where">
-            {say.say(screen.hasAccount ? "pmaze.keptAccount" : "pmaze.keptBrowser")}
+            {say(screen.hasAccount ? "pmaze.keptAccount" : "pmaze.keptBrowser")}
           </p>
         </div>
       </div>

@@ -1,4 +1,6 @@
-import { speaker, type Speaker } from "../i18n/i18n";
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import { DEFAULT_LOCALE } from "../i18n/i18n.constants";
 
 import { clockName } from "./puzzleCopy";
@@ -66,14 +68,14 @@ export function isUrgent(leftMs: number | null): boolean {
  * clock reads 4:00 until it reads 3:00), so a polite live region holding them
  * speaks once a minute. The full allowance says nothing: the set-up said it.
  */
-export function countdownSaying(clock: PuzzleClock, leftMs: number | null, say: Speaker = speaker(DEFAULT_LOCALE)): string {
+export function countdownSaying(clock: PuzzleClock, leftMs: number | null, say: Say = translatorFor(DEFAULT_LOCALE)): string {
   const limit = clockLimitMs(clock);
   if (limit === null || leftMs === null) return "";
-  if (leftMs <= 0) return say.say("puzzle.clock.timeUp");
-  if (leftMs <= COUNTDOWN_URGENT_MS) return say.say("puzzle.clock.tenSeconds");
+  if (leftMs <= 0) return say("puzzle.clock.timeUp");
+  if (leftMs <= COUNTDOWN_URGENT_MS) return say("puzzle.clock.tenSeconds");
   const minutes = Math.ceil(leftMs / 60_000);
   if (minutes * 60_000 >= limit) return "";
-  return say.count("puzzle.clock.minutesLeft", minutes);
+  return say("puzzle.clock.minutesLeft", { ...countValues(say.locale, minutes) });
 }
 
 /**
@@ -81,6 +83,6 @@ export function countdownSaying(clock: PuzzleClock, leftMs: number | null, say: 
  * which a list does not mention. A bare "rabbit" in a line of facts read as
  * an animal, not a clock.
  */
-export function clockWord(clock: string, say: Speaker = speaker(DEFAULT_LOCALE)): string {
-  return isPuzzleClock(clock) && clock !== "none" ? say.say("puzzle.clock.countdown", { clock: clockName(clock, say.locale) }) : "";
+export function clockWord(clock: string, say: Say = translatorFor(DEFAULT_LOCALE)): string {
+  return isPuzzleClock(clock) && clock !== "none" ? say("puzzle.clock.countdown", { clock: clockName(clock, say.locale) }) : "";
 }

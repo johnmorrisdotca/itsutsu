@@ -1,7 +1,0 @@
-{
-  "phrases": {
-    "handicapoffer.already": { "text": "已是{game}中{colour}的规则。", "back": "Already a rule of {game} for {colour}.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "handicapoffer.twoStones": { "text": "只适用于每回合下两颗棋子的游戏。", "back": "Only in a game that places two stones a turn.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "handicapoffer.captures": { "text": "只适用于有吃子的游戏。", "back": "Only in a game with captures.", "review": { "by": "agent", "on": "2026-12-15" } }
-  }
-}

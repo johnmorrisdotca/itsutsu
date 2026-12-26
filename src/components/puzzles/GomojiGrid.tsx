@@ -3,7 +3,7 @@
 import type { PointerEvent } from "react";
 import { BOARD_THEMES, DEFAULT_APPEARANCE, EDGE_LINE_WIDTH, FELTS, LINE_WIDTH, STAR_RADIUS } from "@/components/board/Board.constants";
 import type { Appearance, BoardThemeTokens } from "@/components/board/board.types";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { cellFacts } from "@/lib/puzzles/cellLabel";
 import { foundInPlace, type LetterMark } from "@/lib/puzzles/gomoji/code";
@@ -180,7 +180,7 @@ function PartRows({
   onChoose: (place: number) => void;
   onLook?: LookAt | undefined;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const tiles = style === WORD_STYLES.tiles;
   const { guesses, done, reveal } = side;
   const letterSize = wordLetterSize(size);
@@ -203,8 +203,8 @@ function PartRows({
       const arrow = mark === null ? "" : (arrows[row]?.[at] ?? "");
       const label =
         letter === ""
-          ? say.say("pgrid.cell.empty")
-          : cellFacts(say, letter.toUpperCase(), ...(mark === null ? [] : [say.say(MARK_PHRASES[mark])]), ...(arrow === "" ? [] : [say.say(ARROW_PHRASES[arrow])]), ...(row < free ? [say.say("pword.cell.givenFree")] : []));
+          ? say("pgrid.cell.empty")
+          : cellFacts(say, letter.toUpperCase(), ...(mark === null ? [] : [say(MARK_PHRASES[mark])]), ...(arrow === "" ? [] : [say(ARROW_PHRASES[arrow])]), ...(row < free ? [say("pword.cell.givenFree")] : []));
       const focused = live && typing.at === at;
       const moving = reveal?.row === row && letter !== "" ? revealAttrs(reveal.dir, at, size) : null;
       const said = {
@@ -216,7 +216,7 @@ function PartRows({
         "data-known": known ? "hit" : undefined,
         "data-focus": focused ? "true" : undefined,
         ...moving?.data,
-        "aria-label": live ? cellFacts(say, label, say.say("pword.cell.letter", { n: String(at + 1) }), ...(focused ? [say.say("pword.cell.chosen")] : [])) : label,
+        "aria-label": live ? cellFacts(say, label, say("pword.cell.letter", { n: String(at + 1) }), ...(focused ? [say("pword.cell.chosen")] : [])) : label,
       };
       // Inside the stone or tile, at its lower right, in its letter's colour: read with the kana, not beside it.
       const badge = arrow === "" ? null : <ArrowMark arrow={arrow} />;

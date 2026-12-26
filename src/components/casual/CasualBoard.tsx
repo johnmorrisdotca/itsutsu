@@ -2,8 +2,7 @@
 
 import { mountKarakuri, type KarakuriGame, type StatusEvent } from "@johnmorrisdotca/karakuri/play";
 import { useEffect, useRef, useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import type { CasualKind } from "@/lib/casual/casual.types";
 import { CASUAL_SPECS } from "@/lib/casual/casual.constants";
 
@@ -53,7 +52,7 @@ export function CasualBoard({
   onStatus?: (event: StatusEvent) => void;
   testId?: string;
 }) {
-  const { locale } = useSpeaker();
+  const { locale } = usePageTranslations();
   const host = useRef<HTMLDivElement>(null);
   const told = useRef(onStatus);
   const [mounted, setMounted] = useState(false);

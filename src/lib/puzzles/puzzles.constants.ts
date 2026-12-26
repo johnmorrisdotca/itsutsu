@@ -12,7 +12,7 @@ import { layoutFor } from "@johnmorrisdotca/jarajara";
 import { SUIDO_CODE_MOST, SUIDO_LEVEL_SIZES } from "./suido/sizes";
 import { thousands } from "../ui/thousands";
 import { MEIKYUU_COLOSSAL_LEVELS_A_SIZE, MEIKYUU_COLOSSAL_LEVELS_TOTAL, MEIKYUU_LEVELS_A_SIZE, MEIKYUU_SOLID_LEVELS_A_SIZE, MEIKYUU_SOLID_LEVELS_TOTAL, MEIKYUU_SQUARE_LEVELS_TOTAL, MEIKYUU_TALL_LEVELS_TOTAL } from "./meikyuu/levelCounts";
-import { MEIKYUU_EVERY_SIZE, MEIKYUU_SIZES, MEIKYUU_SOLID_KANJI, MEIKYUU_SOLID_NAMES, MEIKYUU_SOLID_SIZES, MEIKYUU_TALL_SHAPES, meikyuuSizeLabel, meikyuuSolidOf } from "./meikyuu/sizes";
+import { MEIKYUU_EVERY_SIZE, MEIKYUU_SIZES, MEIKYUU_SOLID_KANJI, MEIKYUU_SOLID_SIZES, MEIKYUU_TALL_SHAPES, meikyuuSizeLabel, meikyuuSolidOf } from "./meikyuu/sizes";
 import { TOBIISHI_LEVELS_A_SIZE } from "./tobiishi/levelCounts";
 import { TOBIISHI_SIZES, tobiishiSizeLabel } from "./tobiishi/sizes";
 import { JIRAI_DISPLAY, JIRAI_LEVEL_BLURBS, JIRAI_SIZE_NAMES, JIRAI_SPEC } from "./jirai/jirai.constants";
@@ -88,6 +88,28 @@ function mahjongTiles(size: number): number {
 }
 
 /** How many levels Meikyuu has in all, read from its sizes rather than typed into its copy: the four sizes, the tall ones, the colossal ones and the solids'. */
+/** The name of each solid on its game tile, beside the kanji in the size display. */
+export const MEIKYUU_SOLID_NAMES = {
+  "cube": "Cube",
+  "sphere": "Sphere",
+  "octahedron": "Octahedron",
+  "icosahedron": "Icosahedron",
+  "tetrahedron": "Tetrahedron",
+  "prism": "Triangular prism",
+  "trapezohedron": "Trapezohedron",
+  "dodecahedron": "Dodecahedron",
+  "rhombic-dodecahedron": "Rhombic dodecahedron",
+  "bipyramid": "Bipyramid",
+  "icositetrahedron": "Icositetrahedron",
+  "triacontahedron": "Triacontahedron",
+  "box": "Box",
+  "cross": "Cross",
+  "ring": "Ring",
+  "torus": "Torus",
+  "star": "Star",
+  "heart": "Heart"
+} as const;
+
 const MEIKYUU_LEVELS_TOTAL = MEIKYUU_SQUARE_LEVELS_TOTAL + MEIKYUU_TALL_LEVELS_TOTAL + MEIKYUU_COLOSSAL_LEVELS_TOTAL + MEIKYUU_SOLID_LEVELS_TOTAL;
 /** The tall sizes as a person reads them, "6×9, 8×12 and so on to 20×30". */
 const MEIKYUU_TALL_RANGE = `${MEIKYUU_TALL_SHAPES[0]![0]}×${MEIKYUU_TALL_SHAPES[0]![1]} to ${MEIKYUU_TALL_SHAPES.at(-1)![0]}×${MEIKYUU_TALL_SHAPES.at(-1)![1]}`;

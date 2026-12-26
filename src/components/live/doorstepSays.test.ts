@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
 import {
@@ -9,9 +10,8 @@ import {
 import { RATING_REFUSALS, RATING_REFUSED_WORD } from "@/lib/rating/rateable.constants";
 import { describeGameProse, describeLineage, describeSeating, type DoorstepWho } from "./doorstepSays";
 import type { RulesDraft } from "./rulesDraft";
-import { speaker } from "@/lib/i18n/i18n";
 
-const say = speaker("en");
+const say = translatorFor("en");
 
 /**
  * WHAT THE DOORSTEP TELLS SOMEBODY BEFORE THEY COMMIT TO A GAME.
@@ -105,7 +105,7 @@ describe("the game a doorstep is about, in sentences", () => {
    */
   it("says a game at one screen will not count, rather than reading the draft's flag", () => {
     const said = describeGameProse({ ...draft, rated: true }, RATING_REFUSALS.hotSeat, say);
-    expect(said).toContain(`${say.say(RATING_REFUSED_WORD)}.`);
+    expect(said).toContain(`${say(RATING_REFUSED_WORD)}.`);
     expect(said).not.toContain("Rated.");
   });
 
@@ -114,7 +114,7 @@ describe("the game a doorstep is about, in sentences", () => {
     expect(describeSeating(draft, screen, say)).toContain("two people at one screen");
     // The doorstep hands both halves the same answer, read off the same `screen`.
     const refused = screen.screen ? RATING_REFUSALS.hotSeat : null;
-    expect(describeGameProse({ ...draft, rated: true }, refused, say)).toContain(say.say(RATING_REFUSED_WORD));
+    expect(describeGameProse({ ...draft, rated: true }, refused, say)).toContain(say(RATING_REFUSED_WORD));
   });
 
   it("leaves the rating to the draft for a fork against a person, which is an offer and counts", () => {

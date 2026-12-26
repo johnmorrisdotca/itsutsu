@@ -3,8 +3,11 @@ import { dirname, join, relative } from "node:path";
 
 import ts from "typescript";
 
-import { PHRASE_KEYS } from "./i18n.constants";
+import { flatMessages, messageTree } from "./messageFiles";
+
 import type { PageWordsManifest, WordsNeeded } from "./pageWords.types";
+
+const PHRASE_KEYS = flatMessages(messageTree("en")).map(([key]) => key);
 
 /**
  * WHICH WORDS EACH PART OF THE SITE NEEDS IN THE BROWSER.
@@ -21,13 +24,13 @@ const APP = join(SOURCE, "app");
 const SITE = join(APP, "(site)");
 
 /** The whole catalogue and how it is read: following these would make every module need every word. */
-const NOT_FOLLOWED = /i18n\/(i18n\.constants|phrases\.[a-z]+\.constants|jaText|i18n)\.ts$/;
+const NOT_FOLLOWED = /i18n\/(i18n\.constants|jaText|translations|messageRegistry|messageData)\.ts$/;
 
 /** A key that arrives as a value, from a server's answer, which no literal here names. */
 const HANDED_IN: Readonly<Record<string, string>> = { "lib/api/refusalText.ts": "err." };
 
-/** English is all this tree is drawn in, so it is given no words. */
-const ENGLISH_ONLY = new Set(["stranger"]);
+/** Kept pages use the same sections as the pages they draw. */
+const KEPT_PAGES = new Set(["stranger"]);
 
 type Module = { client: boolean; action: boolean; imports: string[]; keys: Set<string>; copy: Set<string> };
 
@@ -83,7 +86,7 @@ function read(path: string): Module {
     }
     if (ts.isStringLiteralLike(node)) {
       if (known.has(node.text)) entry.keys.add(node.text);
-      else if (known.has(`${node.text}.one`)) [`${node.text}.one`, `${node.text}.other`].forEach((key) => entry.keys.add(key));
+      else if (known.has(`${node.text}.one`)) prefixed(`${node.text}.`);
     }
     if (ts.isTemplateExpression(node) && /^[a-z]+\.[A-Za-z.]*$/.test(node.head.text)) prefixed(node.head.text);
     const table = copyRead(node);
@@ -169,7 +172,7 @@ export function buildPageWords(): PageWordsManifest {
 export function pagesAndTheirWords(): { page: string; sections: string[]; phrases: string[]; copy: string[] }[] {
   return files(SITE, /^page\.tsx$/)
     .map((path) => relative(SITE, path))
-    .filter((page) => page !== "page.tsx" && !ENGLISH_ONLY.has(page.split("/")[0]!))
+    .filter((page) => page !== "page.tsx" && !KEPT_PAGES.has(page.split("/")[0]!))
     .map((page) => {
       const layouts: string[] = [];
       for (let dir = dirname(join(SITE, page)); dir !== SITE; dir = dirname(dir)) if (existsSync(join(dir, "layout.tsx"))) layouts.push(join(dir, "layout.tsx"));

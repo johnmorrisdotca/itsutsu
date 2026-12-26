@@ -10,7 +10,7 @@ import { casualPlayPath } from "@/lib/gomoku/slugs";
 
 import { useCasualSave } from "./casualStore";
 import { casualWords } from "@/components/casual/casualWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * EVERY CASUAL GAME WITH SOMETHING KEPT, WAITING IN MY GAMES. "Anything a
@@ -33,7 +33,7 @@ export function CasualCards() {
 }
 
 function CasualCard({ kind, going, won, next }: { kind: CasualKind; going: number | null; won: number; next: number }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const CASUAL_COPY = casualWords(say.locale);
   const spec = CASUAL_SPECS[kind];
   const story = kind === "choiceStory";
@@ -53,7 +53,7 @@ function CasualCard({ kind, going, won, next }: { kind: CasualKind; going: numbe
       </span>
       <span className="text-xs text-muted">
         {CASUAL_COPY.wonOf(won, spec.levels, story)}
-        {going === null ? "" : ` · ${say.say("casual.cardGoing", { word: CASUAL_COPY.levelWord(story), level: String(going), going: CASUAL_COPY.going.toLowerCase() })}`}
+        {going === null ? "" : ` · ${say("casual.cardGoing", { word: CASUAL_COPY.levelWord(story), level: String(going), going: CASUAL_COPY.going.toLowerCase() })}`}
       </span>
     </GoingCard>
   );

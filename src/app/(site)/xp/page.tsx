@@ -1,6 +1,6 @@
+import { countValues } from "@/lib/i18n/formats";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import Link from "@/components/ui/Link";
-
 import { Paired } from "@/components/i18n/Paired";
 import { PageTitle } from "@/components/layout/Headings";
 import { Page } from "@/components/layout/Page";
@@ -13,8 +13,8 @@ import { XpScopeSaid } from "@/components/xp/XpScopeSaid";
 import { YourXpStanding } from "@/components/xp/YourXpStanding";
 import type { SortChoice } from "@/lib/api/paging.types";
 import { isRefusal } from "@/lib/api/paging";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import { weave } from "@/lib/i18n/weave";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import { currentTestModeReader } from "@/lib/testMode/testMode";
 import { countText } from "@/lib/rating/figures";
 import { levelPath, xpLevelName } from "@/lib/xp/levelNames";
@@ -35,8 +35,8 @@ import { xpScopeFor } from "@/lib/xp/xpScopeServer";
 import { ipTotalsOf } from "@/lib/points/ipBoards";
 
 export async function generateMetadata() {
-  const say = await currentSpeaker();
-  return { title: say.say("xp.board.metaTitle"), description: say.say("xp.board.metaDescription", { site: SITE_NAME }) };
+  const say = await currentTranslations();
+  return { title: say("xp.board.metaTitle"), description: say("xp.board.metaDescription", { site: SITE_NAME }) };
 }
 
 /* The reader's own row is marked and their standing is read off the session. */
@@ -95,7 +95,7 @@ export default async function XpPage({ searchParams }: PageProps<"/xp">) {
    * remembered on the board's own keys, and both applied in the query itself,
    * so the page, the total and every rank below are about the narrowed set.
    */
-  const [who, scope, say] = await Promise.all([xpWhoFor(asked), xpScopeFor(asked), currentSpeaker()]);
+  const [who, scope, say] = await Promise.all([xpWhoFor(asked), xpScopeFor(asked), currentTranslations()]);
 
   const wanted = readXpBoardPaging(params, scope);
   /*
@@ -141,56 +141,56 @@ export default async function XpPage({ searchParams }: PageProps<"/xp">) {
       <SiteHeader />
 
       <PageTitle
-        title={say.say("xp.title")}
+        title={say("xp.title")}
         kanji="経験値"
         aside={
           <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
             <Link href="/xp/promotions" className="text-sm underline underline-offset-4" data-testid="to-promotions">
-              <Paired en={say.say("xp.promotions.title")} kanji="昇級" />
+              <Paired en={say("xp.promotions.title")} kanji="昇級" />
             </Link>
             <Link href="/xp/levels" className="text-sm underline underline-offset-4" data-testid="to-ladder">
-              <Paired en={say.say("xp.levels.titleCount", { levels: say.count("count.level", XP_LEVELS) })} kanji="段位" />
+              <Paired en={say("xp.levels.titleCount", { levels: say("count.level", { ...countValues(say.locale, XP_LEVELS) }) })} kanji="段位" />
             </Link>
           </div>
         }
       />
       <section className={`${PANEL_CLASS} flex flex-col gap-4`}>
         <p className="text-sm text-muted">
-          {weave(say.say("xp.board.intro"), {
-            first: (
+          {say.rich("xp.board.intro", {
+            first: () => (
               <Link href={levelPath(1)} className="underline underline-offset-4">
                 {xpLevelName(1, say.locale)}
               </Link>
             ),
-            last: (
+            last: () => (
               <Link href={levelPath(XP_LEVELS)} className="underline underline-offset-4">
                 {xpLevelName(XP_LEVELS, say.locale)}
               </Link>
-            ),
+            )
           })}
         </p>
 
         {refused ? (
           <p className="text-sm text-muted" data-testid="xp-sort-refused">
-            {say.say("xp.board.sortRefused")}
+            {say("xp.board.sortRefused")}
           </p>
         ) : null}
 
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-          <WhoFilter say={say} who={who} hrefFor={(next) => xpWhoHref("/xp", query, next)} label={say.say("xp.board.whoLabel")} />
+          <WhoFilter say={say} who={who} hrefFor={(next) => xpWhoHref("/xp", query, next)} label={say("xp.board.whoLabel")} />
           <RecordScopeBar
             say={say}
             base="/xp"
             scope={scope}
             hrefFor={(next) => xpScopeHref("/xp", query, next)}
-            label={say.say("xp.board.scopeLabel")}
+            label={say("xp.board.scopeLabel")}
           />
           {narrowed ? (
             /* "Every page a link lands on says what it was narrowed to, and lets it be taken off." */
             <p className="text-xs text-muted" data-testid="xp-narrowed">
-              {say.say("xp.board.narrowed", { who: say.say(XP_WHO_SAID[who]), count: countText(board.total, say.locale) })}{" "}
+              {say("xp.board.narrowed", { who: say(XP_WHO_SAID[who]), count: countText(board.total, say.locale) })}{" "}
               <Link href={xpWhoHref("/xp", query, DIRECTORY_WHO.everyone)} className="underline underline-offset-4">
-                {say.say("xp.showEveryone")}
+                {say("xp.showEveryone")}
               </Link>
             </p>
           ) : null}
@@ -209,7 +209,7 @@ export default async function XpPage({ searchParams }: PageProps<"/xp">) {
           from={from}
           viewerId={viewer?.memberId ?? null}
           viewerZone={viewer?.timeZone ?? ""}
-          rankAmong={narrowed ? say.say(XP_WHO_SAID[who]) : undefined}
+          rankAmong={narrowed ? say(XP_WHO_SAID[who]) : undefined}
           say={say}
           gains={gains}
           ip={ip}
@@ -219,9 +219,9 @@ export default async function XpPage({ searchParams }: PageProps<"/xp">) {
               /* An empty narrowed table keeps its shape and says whose it is: the computer
                  players before any of them has earned, say. */
               <>
-                {say.say("xp.board.emptyNarrowed", { who: say.say(XP_WHO_SAID[who]) })}{" "}
+                {say("xp.board.emptyNarrowed", { who: say(XP_WHO_SAID[who]) })}{" "}
                 <Link href={xpWhoHref("/xp", query, DIRECTORY_WHO.everyone)} className="underline underline-offset-4" data-testid="xp-show-everyone">
-                  {say.say("xp.showEveryone")}
+                  {say("xp.showEveryone")}
                 </Link>
               </>
             ) : viewer === null ? (
@@ -231,22 +231,22 @@ export default async function XpPage({ searchParams }: PageProps<"/xp">) {
                * told what the site wants from them.
                */
               <>
-                {weave(say.say("xp.board.emptyGuest"), {
-                  join: (
+                {say.rich("xp.board.emptyGuest", {
+                  join: () => (
                     <Link href="/join" className="underline underline-offset-4" data-testid="xp-join-link">
-                      {say.say("xp.joinSite", { site: SITE_NAME })}
+                      {say("xp.joinSite", { site: SITE_NAME })}
                     </Link>
-                  ),
+                  )
                 })}
               </>
             ) : (
               <>
-                {weave(say.say("xp.board.emptyMember"), {
-                  play: (
+                {say.rich("xp.board.emptyMember", {
+                  play: () => (
                     <Link href="/games/new" className="underline underline-offset-4" data-testid="xp-play-link">
-                      {say.say("xp.playAGame")}
+                      {say("xp.playAGame")}
                     </Link>
-                  ),
+                  )
                 })}
               </>
             )

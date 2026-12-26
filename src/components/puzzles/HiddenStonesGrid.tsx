@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { cellLabel } from "@/lib/puzzles/cellLabel";
 import { DEFAULT_APPEARANCE, STONE_SETS } from "@/components/board/Board.constants";
 // The board's stone, named apart from this grid's own `StoneMark` (what a cell holds).
@@ -61,7 +60,7 @@ export function HiddenStonesGrid({
   set?: StoneSetTokens;
   onPress: (index: number) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
     <div className="w-full" data-testid="puzzle-grid" data-size={size} data-done={done ? "true" : "false"}>
       <PuzzleBoard size={size}>
@@ -84,7 +83,7 @@ export function HiddenStonesGrid({
               style={{ backgroundColor: REGION_FILLS[region % REGION_FILLS.length] }}
               onClick={() => onPress(index)}
               disabled={done}
-              aria-label={cellLabel(say, row, col, say.say("pgrid.cell.region", { region: String(region + 1) }), ...(mark === "" ? [] : [say.say(mark === "stone" ? "pgrid.cell.stone" : "pgrid.cell.cross")]))}
+              aria-label={cellLabel(say, row, col, say("pgrid.cell.region", { region: String(region + 1) }), ...(mark === "" ? [] : [say(mark === "stone" ? "pgrid.cell.stone" : "pgrid.cell.cross")]))}
               data-testid="puzzle-cell"
               data-index={index}
               data-region={region}

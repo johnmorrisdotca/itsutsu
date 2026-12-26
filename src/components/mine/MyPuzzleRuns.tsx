@@ -2,7 +2,7 @@ import Link from "@/components/ui/Link";
 
 import { GameName } from "@/components/games/GameName";
 import { GameThumb } from "@/components/games/GameThumb";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { PlayerName } from "@/components/players/PlayerName";
 import { CardArrow } from "@/components/ui/CardArrow";
 import { BUTTON_BASE, BUTTON_QUIET, PANEL_CLASS, RAISED_LINK, STRETCHED_HOST } from "@/components/ui/ui.constants";
@@ -36,7 +36,7 @@ import { myGamesCopy } from "./mine.copy";
  * keeps its heading and says so, with the way to a puzzle.
  */
 export async function MyPuzzleRuns({ runs, races = [] }: { runs: Awaited<ReturnType<typeof runsOf>>; races?: Awaited<ReturnType<typeof racesWaitingOn>> }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const MY_GAMES_COPY = myGamesCopy(say);
   const copy = MY_GAMES_COPY.puzzlesGoing;
   return (
@@ -47,7 +47,7 @@ export async function MyPuzzleRuns({ runs, races = [] }: { runs: Awaited<ReturnT
         <p className="text-sm text-muted" data-testid="puzzles-going-empty">
           {MY_GAMES_COPY.empty.puzzles}{" "}
           <Link href={familyPath("numberPlace")} className="font-medium text-ink underline underline-offset-4">
-            {say.say("pset.me.playOne")}
+            {say("pset.me.playOne")}
           </Link>
         </p>
       ) : null}
@@ -58,15 +58,15 @@ export async function MyPuzzleRuns({ runs, races = [] }: { runs: Awaited<ReturnT
           const href = matchPath(kind, race.id);
           return (
             <li key={race.id} className={`${STRETCHED_HOST} ${MY_PUZZLE_ROW}`} data-testid="puzzle-race-waiting" data-kind={kind} data-race={race.id}>
-              <Link href={href} data-card-link="" className="absolute inset-0 rounded-lg" aria-label={say.say("pset.mine.raceAt", { name: puzzleName(kind, say.locale) })} />
+              <Link href={href} data-card-link="" className="absolute inset-0 rounded-lg" aria-label={say("pset.mine.raceAt", { name: puzzleName(kind, say.locale) })} />
               <GameThumb variant={kind} size="small" />
               <span className="flex min-w-0 flex-1 basis-48 flex-col gap-0.5">
                 <span className="truncate font-medium">
                   <GameName variant={kind} raised />
                 </span>
                 <span className="text-xs text-muted">
-                  {sizeWordIn(race.size, kind, say)} · {fixedLevelName(kind, race.seed, say) ?? levelLabel(race.level as PuzzleLevel, say.locale)} · {say.say("pset.mine.raceAgainst")}
-                  <PlayerName name={race.against.name} memberId={race.against.memberId} fallback={say.say("pset.mine.somebody")} className={RAISED_LINK} tagged={false} />{say.say("pset.mine.waitingOnYou")}
+                  {sizeWordIn(race.size, kind, say)} · {fixedLevelName(kind, race.seed, say) ?? levelLabel(race.level as PuzzleLevel, say.locale)} · {say("pset.mine.raceAgainst")}
+                  <PlayerName name={race.against.name} memberId={race.against.memberId} fallback={say("pset.mine.somebody")} className={RAISED_LINK} tagged={false} />{say("pset.mine.waitingOnYou")}
                 </span>
               </span>
               <span className="ml-auto flex shrink-0 items-center gap-2">
@@ -87,7 +87,7 @@ export async function MyPuzzleRuns({ runs, races = [] }: { runs: Awaited<ReturnT
           return (
             <li key={run.id} className={`${STRETCHED_HOST} ${MY_PUZZLE_ROW}`} data-testid="puzzle-going" data-kind={kind} data-seed={run.seed}>
               {/* The whole card carries on, as a game's row opens its game; the name above it leads to the puzzle. */}
-              <Link href={href} data-card-link="" className="absolute inset-0 rounded-lg" aria-label={say.say("pset.mine.carryOn", { name: puzzleName(kind, say.locale) })} />
+              <Link href={href} data-card-link="" className="absolute inset-0 rounded-lg" aria-label={say("pset.mine.carryOn", { name: puzzleName(kind, say.locale) })} />
               <GameThumb variant={kind} size="small" />
               <span className="flex min-w-0 flex-1 basis-48 flex-col gap-0.5">
                 <span className="truncate font-medium">
@@ -101,7 +101,7 @@ export async function MyPuzzleRuns({ runs, races = [] }: { runs: Awaited<ReturnT
               <span className="ml-auto flex shrink-0 items-center gap-2">
                 {fixed !== null ? (
                   <Link href={joinQuery(setUpPath(kind), kind === "tsunagi" || kind === "suido" ? levelsQueryOf(kind, run.size, run.seed) : `?size=${suidoSizeInAddress(run.size)}`)} className={`${RAISED_LINK} shrink-0 text-sm text-muted underline underline-offset-4`} data-testid="puzzle-going-levels">
-                    {say.say("pset.mine.allLevels")}
+                    {say("pset.mine.allLevels")}
                   </Link>
                 ) : null}
                 <Link href={href} className={`${BUTTON_BASE} ${BUTTON_QUIET} ${RAISED_LINK} shrink-0`} data-testid="puzzle-going-continue">

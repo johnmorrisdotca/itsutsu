@@ -1,8 +1,8 @@
 import { FamilyMark } from "@/components/games/FamilyMark";
 import { Paired } from "@/components/i18n/Paired";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { familyBlurb } from "@/lib/gomoku/familyCopy";
-import { weave } from "@/lib/i18n/weave";
+
 import { GameName } from "@/components/games/GameName";
 import { GameThumb } from "@/components/games/GameThumb";
 import { CardArrow } from "@/components/ui/CardArrow";
@@ -33,7 +33,7 @@ import { ALSO_LISTED_IN } from "@/lib/gomoku/familyShelves";
  * it is and offers all of it.
  */
 export async function GameFamily({ variant }: { variant: GameKey }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const siblings = siblingsOf(variant);
   if (siblings === null) return null;
   const { family } = siblings;
@@ -57,7 +57,7 @@ export async function GameFamily({ variant }: { variant: GameKey }) {
   return (
     <section className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="game-family">
       <h2 className={SECTION_TITLE}>
-        <Paired en={say.say(alone ? "gamepages.family" : siblings.games.length > 0 ? "gamepages.titleAlsoInFamily" : "gamepages.titleAlsoOnShelf")} kanji="同族" kanjiClassName="font-mincho normal-case tracking-normal" />
+        <Paired en={say(alone ? "gamepages.family" : siblings.games.length > 0 ? "gamepages.titleAlsoInFamily" : "gamepages.titleAlsoOnShelf")} kanji="同族" kanjiClassName="font-mincho normal-case tracking-normal" />
       </h2>
       <div className="flex items-center gap-3">
         <FamilyMark family={family.title} size="regular" />
@@ -79,19 +79,19 @@ export async function GameFamily({ variant }: { variant: GameKey }) {
       */}
       {alone ? (
         <p className="text-xs text-muted" data-testid="game-family-alone">
-          {say.say("gamepages.familyAlone")}
+          {say("gamepages.familyAlone")}
         </p>
       ) : null}
       {shelves.length > 0 ? (
         <p className="text-xs text-muted" data-testid="game-family-shelves">
-          {weave(say.say("gamepages.alsoShownUnder"), {
-            shelves: say.listPieces(
+          {say.rich("gamepages.alsoShownUnder", {
+            shelves: () => say.listPieces(
               shelves.map((shelf) => (
                 <Link key={shelf.key} href={familyPagePath(shelf)} className="underline underline-offset-2" data-testid="game-family-shelf">
                   {say.pairName(shelf.title, shelf.kanji).text}
                 </Link>
               )),
-            ),
+            )
           })}
         </p>
       ) : null}

@@ -1,6 +1,6 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { countValues } from "@/lib/i18n/formats";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 import { meikyuuWords } from "./mazeWords";
 import { MEIKYUU_SOLID_KINDS, type MeikyuuSolidKind } from "@/lib/puzzles/meikyuu/sizes";
@@ -15,7 +15,7 @@ import { meikyuuFacts } from "./meikyuuFacts";
  * Null while the level's list is not here yet, and nothing is guessed.
  */
 export function MeikyuuLevelChips({ code, cells, score, level }: { code: string; cells: number; score: number; level: number }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const words = meikyuuWords(say.locale);
   // A maze over a solid has four parts to its recipe (`cube:7:prim:48213`): the solid it is over, and one way to play, over the surface.
   const solidKind = code.split(":").length === 4 ? code.split(":")[0] : null;
@@ -27,9 +27,9 @@ export function MeikyuuLevelChips({ code, cells, score, level }: { code: string;
   const chips: LevelChip[] = [
     { key: "shape", label: shape.label, kanji: shape.kanji, says: shape.says },
     { key: "way", label: way.label, kanji: way.kanji, says: way.says },
-    { key: "cells", label: say.count("pmaze.count.cell", cells), says: say.say("pmaze.meikyuu.cellsSays") },
+    { key: "cells", label: say("pmaze.count.cell", { ...countValues(say.locale, cells) }), says: say("pmaze.meikyuu.cellsSays") },
   ];
   // The five marks are the score in fifths; the score itself is in the chip's line, so a level can be told from its neighbour.
-  const copy = { ...words.chips, difficulty: { ...words.chips.difficulty, says: say.say("pmaze.meikyuu.score", { says: words.chips.difficulty.says, score: String(score) }) } };
+  const copy = { ...words.chips, difficulty: { ...words.chips.difficulty, says: say("pmaze.meikyuu.score", { says: words.chips.difficulty.says, score: String(score) }) } };
   return <LevelChips prefix="meikyuu" level={level} marks={Math.min(5, Math.max(1, Math.ceil(score / 20)))} role={null} twists={chips} copy={copy} />;
 }

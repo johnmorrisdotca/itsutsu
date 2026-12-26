@@ -1,4 +1,5 @@
-import { speaker, type Speaker } from "../../i18n/i18n";
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import { DEFAULT_LOCALE } from "../../i18n/i18n.constants";
 import type { PuzzleKind, PuzzleLevel } from "../puzzles.types";
 import { decodeKanaGivens, decodeKanaGuesses, toKatakana } from "../gomojiKana/kanaCode";
@@ -45,8 +46,8 @@ export const FUTAGO_DISPLAY = { label: "Futago", kanji: "双子" } as const;
  * stamped for their pictures (`puzzleArtFingerprint.ts`) and none of which
  * shows a Futago.
  */
-export function futagoRule(grid: WordGrid, say: Speaker = speaker(DEFAULT_LOCALE)): string {
-  return say.say(grid === "gomojiKana" ? "puzzle.mode.futago.ruleKana" : "puzzle.mode.futago.ruleLetter");
+export function futagoRule(grid: WordGrid, say: Say = translatorFor(DEFAULT_LOCALE)): string {
+  return say(grid === "gomojiKana" ? "puzzle.mode.futago.ruleKana" : "puzzle.mode.futago.ruleLetter");
 }
 
 /** How many boards a Futago has. */

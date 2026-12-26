@@ -8,7 +8,7 @@ import { hasHeadStart } from "@/lib/gomoku/rules/headStart";
 import type { GameSettings } from "@/lib/gomoku/gomoku.types";
 import { seatPath } from "@/lib/gomoku/slugs";
 import { Button, SectionTitle } from "@/components/ui/Controls";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { gameCopy } from "@/components/game/game.constants";
 import type { GameDefaults } from "@/components/game/gameDefaults";
 import { SHARED_OPENINGS } from "@/lib/history/sharedOpenings.constants";
@@ -41,7 +41,7 @@ export function StartSharedGame({
   /** Where a new game starts for this member: the clock, and whether it counts. */
   defaults: GameDefaults;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const router = useRouter();
   const panel = useRef<HTMLElement>(null);
   const [starting, setStarting] = useState(false);
@@ -111,21 +111,21 @@ export function StartSharedGame({
       const created = (await response.json()) as CreatedGame;
       router.push(seatPath(settings.variant, created.id, created.blackToken));
     } catch {
-      setError(say.say("live.startSharedFailed"));
+      setError(say("live.startSharedFailed"));
       setStarting(false);
     }
   }
 
   return (
     <section ref={panel} id="post-seat" className="flex scroll-mt-6 flex-col gap-2">
-      <SectionTitle kanji="通信対局">{say.say("live.sharedTitle")}</SectionTitle>
+      <SectionTitle kanji="通信対局">{say("live.sharedTitle")}</SectionTitle>
       {postSeat ? (
         <p className="text-xs text-moss" data-testid="post-seat-note">
-          {say.say("live.postSeatNote")}
+          {say("live.postSeatNote")}
         </p>
       ) : null}
       <p className="text-xs text-muted">
-        {say.say("live.sharedHere")}
+        {say("live.sharedHere")}
       </p>
       <p className="text-xs text-ink-soft" data-testid="shared-rules-summary">
         {describeRules(rules, say)}
@@ -158,7 +158,7 @@ export function StartSharedGame({
         refused={null}
       />
       <Button onClick={start} disabled={starting} data-testid="start-shared-game">
-        {say.say(starting ? "live.starting" : "live.startShared")}
+        {say(starting ? "live.starting" : "live.startShared")}
       </Button>
       {error !== null ? (
         <p className="text-xs text-shu">{error}</p>

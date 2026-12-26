@@ -1,7 +1,7 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT, PICK_WORD_CHIP } from "@/components/live/picker.constants";
 import type { KumimojiLanguage, KumimojiLength } from "@/lib/puzzles/kumimoji/kumimoji.types";
@@ -57,7 +57,7 @@ export function KumimojiSetUpOptions({
   hints: boolean;
   setHints: (hints: boolean) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const double = doubleSet && language === "english";
   const inBag = (length: KumimojiLength, two: boolean) => kumimojiTileCount(size, length, TILE_MIX_TOTAL, two && language === "english");
   const fits = (length: KumimojiLength, two: boolean) => partyFits(players, size, inBag(length, two));
@@ -71,17 +71,17 @@ export function KumimojiSetUpOptions({
     if (language === "english") setDoubleSet(true);
     setGameLength("full");
   };
-  const tooFew = (tiles: number) => say.say("pkumi.opts.tooFew", { tiles: String(tiles), players: String(players), size: String(size), needed: String(partyTilesNeeded(players, size)) });
+  const tooFew = (tiles: number) => say("pkumi.opts.tooFew", { tiles: String(tiles), players: String(players), size: String(size), needed: String(partyTilesNeeded(players, size)) });
   return (
     <>
-      <div className="grid grid-cols-8 gap-1 pt-1" role="radiogroup" aria-label={say.say("pkumi.opts.playersAria")} data-testid="kumimoji-players">
+      <div className="grid grid-cols-8 gap-1 pt-1" role="radiogroup" aria-label={say("pkumi.opts.playersAria")} data-testid="kumimoji-players">
         {Array.from({ length: KUMIMOJI_PARTY.most }, (_, at) => at + 1).map((each) => (
           <button
             key={each}
             type="button"
             role="radio"
             aria-checked={players === each}
-            aria-label={say.count("pkumi.count.player", each)}
+            aria-label={say("pkumi.count.player", { ...countValues(say.locale, each) })}
             className={`${PARTY_PLAYERS_CHIP} ${players === each ? PICK_CHIP_OPEN : PICK_CHIP_SHUT}`}
             onClick={() => choosePlayers(each)}
             data-testid={`kumimoji-players-${each}`}
@@ -93,16 +93,16 @@ export function KumimojiSetUpOptions({
       {/* Three lines' room at a phone's width whatever it says, so the options below never move when the players do. */}
       <p className="min-h-12 text-xs text-muted" data-testid="kumimoji-players-blurb">
         {players === 1
-          ? say.say("pkumi.opts.solo")
+          ? say("pkumi.opts.solo")
           : [
-              say.say("pkumi.opts.party", { count: String(players) }),
-              crowd ? say.say(recommended, { from: String(KUMIMOJI_PARTY.doubleFrom) }) : "",
-              tooSmall.length === 0 ? "" : say.count("pkumi.opts.tooSmall", tooSmall.length, { what: say.list(tooSmall.map((each) => say.say(LENGTH_WORDS[each]))), players: String(players) }),
+              say("pkumi.opts.party", { count: String(players) }),
+              crowd ? say(recommended, { from: String(KUMIMOJI_PARTY.doubleFrom) }) : "",
+              tooSmall.length === 0 ? "" : say("pkumi.opts.tooSmall", { ...countValues(say.locale, tooSmall.length), what: say.list(tooSmall.map((each) => say(LENGTH_WORDS[each]))), players: String(players) }),
             ]
               .filter((part) => part !== "")
               .join(!say.spacesBetweenWords ? "" : " ")}
       </p>
-      <div className="grid grid-cols-2 gap-1.5 pt-1" role="radiogroup" aria-label={say.say("pkumi.opts.languageAria")} data-testid="kumimoji-language">
+      <div className="grid grid-cols-2 gap-1.5 pt-1" role="radiogroup" aria-label={say("pkumi.opts.languageAria")} data-testid="kumimoji-language">
         {(["english", "japanese"] as const).map((each) => (
           <button
             key={each}
@@ -116,11 +116,11 @@ export function KumimojiSetUpOptions({
             }}
             data-testid={`kumimoji-language-${each}`}
           >
-            {say.say(each === "english" ? "pkumi.opts.english" : "pkumi.opts.japanese")}
+            {say(each === "english" ? "pkumi.opts.english" : "pkumi.opts.japanese")}
           </button>
         ))}
       </div>
-      <div className="grid grid-cols-3 gap-1.5 pt-1" role="radiogroup" aria-label={say.say("pkumi.opts.lengthAria")} data-testid="kumimoji-length">
+      <div className="grid grid-cols-3 gap-1.5 pt-1" role="radiogroup" aria-label={say("pkumi.opts.lengthAria")} data-testid="kumimoji-length">
         {LENGTHS.map((each) => (
           <button
             key={each}
@@ -133,11 +133,11 @@ export function KumimojiSetUpOptions({
             title={fits(each, double) ? undefined : tooFew(inBag(each, double))}
             data-testid={`kumimoji-length-${each}`}
           >
-            {say.say(LENGTH_WORDS[each])} · {inBag(each, double)}
+            {say(LENGTH_WORDS[each])} · {inBag(each, double)}
           </button>
         ))}
       </div>
-      <div className="grid grid-cols-2 gap-1.5" role="radiogroup" aria-label={say.say("pkumi.opts.setAria")} data-testid="kumimoji-double">
+      <div className="grid grid-cols-2 gap-1.5" role="radiogroup" aria-label={say("pkumi.opts.setAria")} data-testid="kumimoji-double">
         {[false, true].map((each) => (
           <button
             key={String(each)}
@@ -151,8 +151,8 @@ export function KumimojiSetUpOptions({
             data-testid={`kumimoji-double-${each ? "on" : "off"}`}
             data-recommended={each && crowd && language === "english" ? "true" : undefined}
           >
-            {say.say(each ? "pkumi.opts.double" : "pkumi.opts.oneSet")} · {kumimojiTileCount(size, gameLength, TILE_MIX_TOTAL, each && language === "english")}
-            {each && crowd && language === "english" ? <span aria-label={say.say("pkumi.opts.recommendedMark")}> ★</span> : null}
+            {say(each ? "pkumi.opts.double" : "pkumi.opts.oneSet")} · {kumimojiTileCount(size, gameLength, TILE_MIX_TOTAL, each && language === "english")}
+            {each && crowd && language === "english" ? <span aria-label={say("pkumi.opts.recommendedMark")}> ★</span> : null}
           </button>
         ))}
       </div>
@@ -163,7 +163,7 @@ export function KumimojiSetUpOptions({
         too (`judgeGrid`). Off by default, and part of the game, as the
         language is: the address, a kept game and a race all carry it.
       */}
-      <div className="grid grid-cols-2 gap-1.5" role="radiogroup" aria-label={say.say("pkumi.opts.diagonalsAria")} data-testid="kumimoji-diagonals-choice">
+      <div className="grid grid-cols-2 gap-1.5" role="radiogroup" aria-label={say("pkumi.opts.diagonalsAria")} data-testid="kumimoji-diagonals-choice">
         {[false, true].map((each) => (
           <button
             key={String(each)}
@@ -172,10 +172,10 @@ export function KumimojiSetUpOptions({
             aria-checked={diagonals === each}
             className={`${PICK_WORD_CHIP} ${diagonals === each ? PICK_CHIP_OPEN : PICK_CHIP_SHUT}`}
             onClick={() => setDiagonals(each)}
-            title={say.say(each ? "pkumi.opts.diagOnSays" : "pkumi.opts.diagOffSays")}
+            title={say(each ? "pkumi.opts.diagOnSays" : "pkumi.opts.diagOffSays")}
             data-testid={`kumimoji-diagonals-${each ? "on" : "off"}`}
           >
-            <Paired en={say.say(each ? "pkumi.opts.diagOn" : "pkumi.opts.diagOff")} kanji={each ? "斜め有" : "斜め無"} kanjiClassName="opacity-70" inReadersLanguage />
+            <Paired en={say(each ? "pkumi.opts.diagOn" : "pkumi.opts.diagOff")} kanji={each ? "斜め有" : "斜め無"} kanjiClassName="opacity-70" inReadersLanguage />
           </button>
         ))}
       </div>
@@ -185,7 +185,7 @@ export function KumimojiSetUpOptions({
         own hints switch, which a Kumimoji spends on arranging the hand
         into a word (`help.ts`).
       */}
-      <div className="grid grid-cols-2 gap-1.5" role="radiogroup" aria-label={say.say("pkumi.opts.helpAria")} data-testid="kumimoji-help-choice">
+      <div className="grid grid-cols-2 gap-1.5" role="radiogroup" aria-label={say("pkumi.opts.helpAria")} data-testid="kumimoji-help-choice">
         {[false, true].map((each) => (
           <button
             key={String(each)}
@@ -196,7 +196,7 @@ export function KumimojiSetUpOptions({
             onClick={() => setHints(each)}
             data-testid={`kumimoji-help-${each ? "on" : "off"}`}
           >
-            <Paired en={say.say(each ? "pkumi.opts.helpOn" : "pkumi.opts.helpOff")} kanji={each ? "助け有" : "助け無"} kanjiClassName="opacity-70" inReadersLanguage />
+            <Paired en={say(each ? "pkumi.opts.helpOn" : "pkumi.opts.helpOff")} kanji={each ? "助け有" : "助け無"} kanjiClassName="opacity-70" inReadersLanguage />
           </button>
         ))}
       </div>

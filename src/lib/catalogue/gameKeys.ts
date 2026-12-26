@@ -1,10 +1,10 @@
 // Relative, not `@/`: `families.ts` imports this, the browser specs import that, and Playwright resolves no alias.
+import type { Say } from "@/lib/i18n/messages.types";
 import { RULE_VARIANT_LIST } from "../gomoku/gomoku.constants";
 import type { RuleVariant } from "../gomoku/gomoku.types";
 import { RULE_VARIANT_DISPLAY, type VariantCopy } from "../gomoku/variants.constants";
 import { variantCopy } from "../gomoku/variantCopy";
 import { DEFAULT_LOCALE } from "../i18n/i18n.constants";
-import type { Speaker } from "../i18n/i18n";
 import type { Locale } from "../i18n/i18n.types";
 import { CASUAL_KIND_LIST } from "../casual/casual.constants";
 import { HOUSEKI_KIND_LIST } from "../houseki/houseki.constants";
@@ -123,7 +123,7 @@ export function gameCopyOf(key: string, locale: Locale = DEFAULT_LOCALE): Varian
 }
 
 /** A game's name as one string in the reader's language, whichever kind it is: "Gomoku", or 五目並べ for a reader of Japanese. */
-export function gameNameFor(key: GameKey, say: Speaker): string {
+export function gameNameFor(key: GameKey, say: Say): string {
   const copy = gameCopyFor(key, say.locale);
   return say.pairName(copy.label, copy.kanji).text;
 }

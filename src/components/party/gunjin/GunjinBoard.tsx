@@ -13,8 +13,7 @@ import { GUNJIN_LAKES } from "@/lib/party/gunjin/gunjin.constants";
 import { squareName } from "@/lib/party/gunjin/gunjinNews";
 import type { GunjinPlacement, GunjinSquare } from "@/lib/party/gunjin/gunjin.types";
 import { gunjinWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /** The package's own board is 52 units to a square inside a viewBox that leaves 2 units all round. */
 const CELL = 52;
@@ -61,7 +60,7 @@ export function GunjinBoard({
   onSquare?: (square: GunjinSquare) => void;
   testId?: string;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GUNJIN_COPY = gunjinWords(say.locale);
   const language = say.locale === "ja" ? "ja" : "en";
   const { width, height } = view;

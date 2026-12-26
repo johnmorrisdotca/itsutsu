@@ -5,8 +5,7 @@ import { PlayerXpHistory } from "@/components/xp/PlayerXpHistory";
 import type { RuleVariant } from "@/lib/gomoku/gomoku.types";
 import { mosaicDraws } from "@/lib/record/mosaic";
 import { XP_HISTORY_TAB } from "@/lib/xp/xpHistoryDays";
-
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import { EndPositions } from "./EndPositions";
 import { ItsutsuRecord } from "./ItsutsuRecord";
@@ -45,7 +44,7 @@ export async function PlayerChapters({
   keptRecord,
   askable,
 }: PlayerChaptersProps) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   return (
     <>
       {/*
@@ -64,7 +63,7 @@ export async function PlayerChapters({
         </section>
       ) : null}
 
-      <Tabs tabs={tabs} active={open} base={`/players/${slug}`} label={say.say("players.chaptersLabel")} />
+      <Tabs tabs={tabs} active={open} base={`/players/${slug}`} label={say("players.chaptersLabel")} />
 
       {earner !== null && open === XP_HISTORY_TAB ? (
         <PlayerXpHistory memberId={earner} isYou={earner === reader.memberId} asked={asked} at={`/players/${slug}`} />
@@ -81,7 +80,7 @@ export async function PlayerChapters({
              * in the one place it would be noticed. Their own wording says
              * this record was made elsewhere and is kept rather than added to.
              */
-            emptyNote={keptRecord === null || KEPT_RECORD_COPY[keptRecord.kind] === undefined ? undefined : say.say(KEPT_RECORD_COPY[keptRecord.kind]!.here, { site: SITE_NAME })}
+            emptyNote={keptRecord === null || KEPT_RECORD_COPY[keptRecord.kind] === undefined ? undefined : say(KEPT_RECORD_COPY[keptRecord.kind]!.here, { site: SITE_NAME })}
           />
           {/*
             Every game they have finished, the ones they have going, the games
@@ -130,7 +129,7 @@ export async function PlayerChapters({
           */}
           {askable && record.games > 0 ? (
             <p className="flex flex-wrap items-center gap-3 text-sm text-muted" data-testid="ask-after-record">
-              {say.say("players.seenEnough")}{" "}
+              {say("players.seenEnough")}{" "}
               {/*
                 ONE OFFER, TWO WORDINGS. It was two components because a game
                 against a program had to be asked for by id and a game against a

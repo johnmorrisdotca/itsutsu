@@ -1,5 +1,5 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { notFound, redirect } from "next/navigation";
-
 import { withWords } from "@/components/i18n/PageWords";
 import { DEFAULT_APPEARANCE } from "@/components/board/Board.constants";
 import { BoardScaled } from "@/components/board/BoardScaled";
@@ -9,12 +9,12 @@ import { Page } from "@/components/layout/Page";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { OnlineTable } from "@/components/party/online/OnlineTable";
 import { onlineWords } from "@/components/party/partyWords";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { PANEL_CLASS } from "@/components/ui/ui.constants";
 import { appearanceFor } from "@/lib/auth/members";
 import { currentMemberId } from "@/lib/auth/currentSession";
 import { gameCopyFor, gameNameFor } from "@/lib/catalogue/gameKeys";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { gamePath, partyKindFor, puzzleFor, variantFor } from "@/lib/gomoku/slugs";
 import { isOnlineGame } from "@/lib/party/online/onlineGames";
 import { tablePath } from "@/lib/party/online/onlinePaths";
@@ -26,14 +26,14 @@ import { sayRefusal } from "@/lib/api/refusalText";
 
 export async function generateMetadata() {
   return {
-    title: (await currentSpeaker()).say("gamepages.titleOnlineTable"),
+    title: (await currentTranslations())("gamepages.titleOnlineTable"),
     // A table can be reached from a seat link; neither should be indexed.
     robots: { index: false, follow: false },
   };
 }
 
 /** Why a seat link sent the reader here rather than seating them, from `?seat=`. */
-function seatNotice(said: string | string[] | undefined, reason: string | string[] | undefined, say: Speaker): string | null {
+function seatNotice(said: string | string[] | undefined, reason: string | string[] | undefined, say: Say): string | null {
   const ONLINE_COPY = onlineWords(say.locale);
   if (said === "full") return ONLINE_COPY.full;
   if (said === "over") return ONLINE_COPY.over;
@@ -54,7 +54,7 @@ async function TablePage({ params, searchParams }: PageProps<"/games/[slug]/tabl
   const key = partyKindFor(slug) ?? variantFor(slug) ?? puzzleFor(slug);
   if (key === null || !isOnlineGame(key)) notFound();
   const readerId = await currentMemberId();
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   const notice = seatNotice(asked.seat, asked.reason, say);
   if (readerId === null) notFound();
@@ -85,7 +85,7 @@ async function TablePage({ params, searchParams }: PageProps<"/games/[slug]/tabl
       <GameTrailNav game={{ label: gameNameFor(view.game, say), href: gamePath(view.game) }} steps={[{ label: ONLINE_COPY.title }]} />
       {/* Furniture, for just the board, and quiet while a game is played on it (`PlayingNow`). */}
       <div data-chrome data-quiet-in-play>
-        <PageTitle title={say.say("party.onlineTableTitle", { game: gameNameFor(view.game, say) })} kanji={say.pairsWithKanji ? ONLINE_COPY.kanji : ""} lead={ONLINE_COPY.lead} />
+        <PageTitle title={say("party.onlineTableTitle", { game: gameNameFor(view.game, say) })} kanji={say.pairsWithKanji ? ONLINE_COPY.kanji : ""} lead={ONLINE_COPY.lead} />
       </div>
       {notice !== null ? (
         <p className={`${PANEL_CLASS} text-sm`} data-testid="online-seat-notice">

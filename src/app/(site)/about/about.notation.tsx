@@ -1,6 +1,7 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { Diagram } from "@/components/about/Diagram";
 import { FigureTable } from "@/components/about/FigureTable";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { rich } from "./about.links";
 import { SGF_POINTS } from "./about.names.constants";
 import type { AboutSection } from "./about.constants";
@@ -18,12 +19,12 @@ import { ABOUT_CHAPTERS } from "./about.chapters";
  */
 
 /** The centre of a small board, named. */
-const centre = (say: Speaker) => (
+const centre = (say: Say) => (
   <Diagram
     rows={9}
     cols={9}
     grid="lines"
-    label={say.say("about.notation.centreLabel")}
+    label={say("about.notation.centreLabel")}
     stones={[{ row: 4, col: 4, colour: "black", label: "E5", ring: true }]}
     caption={rich(say, "about.notation.centre")}
   />
@@ -33,23 +34,23 @@ const centre = (say: Speaker) => (
 const WHERE = ["about.notation.centreOf", "about.notation.bottomLeft", "about.notation.topRight"] as const;
 
 /** The two schemes side by side, on a full-size board. */
-const coordinates = (say: Speaker) => (
+const coordinates = (say: Say) => (
   <FigureTable
-    head={[say.say("about.notation.headBoard"), say.say("about.notation.headSgf"), say.say("about.notation.headWhere")]}
+    head={[say("about.notation.headBoard"), say("about.notation.headSgf"), say("about.notation.headWhere")]}
     rows={[
       ...SGF_POINTS.map(([board, sgf], at) => [
         <span key="board" className="font-mono">{board}</span>,
         <span key="sgf" className="font-mono">{sgf}</span>,
-        say.say(WHERE[at]!),
+        say(WHERE[at]!),
       ]),
     ]}
     caption={rich(say, "about.notation.table")}
   />
 );
 
-export const notationSection = (say: Speaker): AboutSection => ({
+export const notationSection = (say: Say): AboutSection => ({
   id: "notation",
-  title: say.say("about.notation.title"),
+  title: say("about.notation.title"),
   chapter: ABOUT_CHAPTERS.numbers,
   kanji: "棋譜",
   paragraphs: [

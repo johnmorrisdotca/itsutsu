@@ -13,7 +13,7 @@ function repeatedKeys(path: string): string[] {
   const repeated: string[] = [];
   const visit = (node: ts.Node) => {
     if (ts.isObjectLiteralExpression(node)) {
-      const names = node.properties.map((property) => property.name!.getText(source));
+      const names = node.properties.map((property) => ts.isStringLiteral(property.name!) ? property.name!.text : property.name!.getText(source));
       repeated.push(...names.filter((name, at) => names.indexOf(name) !== at));
     }
     ts.forEachChild(node, visit);
@@ -23,7 +23,7 @@ function repeatedKeys(path: string): string[] {
 }
 
 /** What a message is filled with: its `{names}`, but not the number a plural is picked by. */
-const gaps = (message: string) => [...new Set([...message.matchAll(/\{(\w+)\}/g)].map((match) => match[1]!))].sort();
+const gaps = (message: string) => [...new Set([...message.matchAll(/\{(\w+)(?:\}|,\s*plural,)|<(\w+)><\/\2>/g)].map((match) => match[1] ?? match[2]!))].sort();
 /** The tags it opens: a link or an emphasis, which a language may leave out and may not invent. */
 const tags = (message: string) => [...message.matchAll(/<([\w-]+)>/g)].map((match) => match[1]!);
 

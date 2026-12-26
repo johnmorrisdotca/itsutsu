@@ -1,5 +1,6 @@
 // Free of Korokoro, like the rest of the party constants: the rules page and the catalogue import this, and a page's server function must not carry the dice package for it (`diceWar.test.ts` holds these to its limits).
-import type { Speaker } from "../../i18n/i18n";
+import type { Say } from "@/lib/i18n/messages.types";
+
 import { seatedName } from "../partyNames";
 
 /** How a game of Dice War is played to its end: to a score, or for a number of rounds. */
@@ -29,6 +30,6 @@ export const DICE_WAR_SIDES = [4, 6, 8, 10, 12, 20, 100] as const;
 export const DICE_WAR_DEFAULTS = { players: 2, dice: 1, sides: 6, goal: "points" as DiceWarGoalKind, to: DICE_WAR_DEFAULT_POINTS };
 
 /** A seat's name as the table says it: the one typed, or "Computer 3" or "Player 2", or コンピュータ3 and 対局者2. */
-export function diceWarSeatName(players: readonly string[], computers: readonly boolean[], seat: number, say: Speaker): string {
+export function diceWarSeatName(players: readonly string[], computers: readonly boolean[], seat: number, say: Say): string {
   return seatedName({ players, computers }, seat, say);
 }

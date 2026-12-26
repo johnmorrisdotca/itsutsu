@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { botsFor } from "@/lib/bots/bots.constants";
 import { fixedOpener } from "@/lib/gomoku/rules/creation";
 import type { RuleVariant } from "@/lib/gomoku/gomoku.types";
@@ -7,7 +8,6 @@ import type { BeginAction } from "./beginGame";
 import { COLOUR_CHOICES, colourIsChosen, type ColourChoice } from "./colourChoice";
 import type { PieceColour } from "@/lib/pieces/pieceColours";
 import { describeSeating } from "./doorstepSays";
-import type { Speaker } from "@/lib/i18n/i18n";
 
 import { doorstepCopy, setUpCopy } from "./live.constants";
 import type { MatchSize } from "@/lib/history/liveMatch";
@@ -38,7 +38,7 @@ export function setUpBegin({
   pieceColour = null,
   say,
 }: {
-  say: Speaker;
+  say: Say;
   /** The colour the asker chose for their own pieces, or null for the game's own (`pieceColours.ts`). */
   pieceColour?: PieceColour | null;
   /** The form as it stands, with any posted seat's board already settled into it. */

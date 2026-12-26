@@ -1,5 +1,6 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { botName } from "@/lib/bots/bots";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { builtLadderFingerprint } from "@/lib/gomoku/ladderFingerprint.built";
 import { ladderNeighbours, readsAsLevel } from "@/lib/gomoku/ladderNeighbours";
 import { measuredLadder } from "@/lib/gomoku/ladderStrength";
@@ -26,7 +27,7 @@ import type { RuleVariant } from "@/lib/gomoku/gomoku.types";
  * anybody touches how a grade chooses a move, and a confidently wrong strength
  * is worse than none.
  */
-export function measuredLine(tier: BotTier | null, variant: string, say: Speaker): string | null {
+export function measuredLine(tier: BotTier | null, variant: string, say: Say): string | null {
   if (tier === null) return null;
   /*
    * The chooser holds the game as a string — it comes from an address — and
@@ -42,8 +43,8 @@ export function measuredLine(tier: BotTier | null, variant: string, say: Speaker
 
   const them = botName(above.tier);
   const me = botName(tier);
-  if (readsAsLevel(above)) return say.say("live.measured", { them });
+  if (readsAsLevel(above)) return say("live.measured", { them });
   return above.wins > above.losses
-    ? say.say("live.measuredBeats", { winner: me, loser: them })
-    : say.say("live.measuredBeats", { winner: them, loser: me });
+    ? say("live.measuredBeats", { winner: me, loser: them })
+    : say("live.measuredBeats", { winner: them, loser: me });
 }

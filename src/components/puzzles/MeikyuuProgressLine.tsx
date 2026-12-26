@@ -1,8 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { progressOf, solidProgressOf, type SolvedLevels } from "@/lib/puzzles/meikyuu/completion";
 import { everyMeikyuuLevelLoaded, loadEveryMeikyuuLevels } from "@/lib/puzzles/meikyuu/levels";
 import { MEIKYUU_COLOSSAL_SIZES, MEIKYUU_SIZES, MEIKYUU_SOLID_DICE, MEIKYUU_SOLID_SHAPES, MEIKYUU_SOLID_SIZES, MEIKYUU_TALL_SIZES, meikyuuSizeLabel } from "@/lib/puzzles/meikyuu/sizes";
@@ -20,7 +19,7 @@ import { MeikyuuProgress } from "./MeikyuuProgress";
  * an empty table is data, and it shows what there is to finish.
  */
 export function MeikyuuProgressLine({ account = null }: { account?: SolvedLevels | null }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const words = meikyuuWords(say.locale);
   const sizeLabel = (size: number) => meikyuuSizeLabel(size, say);
   const hydrated = useHydrated();
@@ -43,13 +42,13 @@ export function MeikyuuProgressLine({ account = null }: { account?: SolvedLevels
     <section className="flex flex-col gap-2" aria-label={words.progress.yours} data-testid="meikyuu-front-progress">
       <h3 className="text-xs font-semibold tracking-wide text-muted uppercase">{words.progress.yours}</h3>
       <MeikyuuProgress rows={squares} label={sizeLabel} className="max-w-sm" />
-      <p className="pt-1 text-xs text-muted">{say.say("pmaze.meikyuu.shelfTall")}</p>
+      <p className="pt-1 text-xs text-muted">{say("pmaze.meikyuu.shelfTall")}</p>
       <MeikyuuProgress rows={tall} label={sizeLabel} className="max-w-sm" />
-      <p className="pt-1 text-xs text-muted">{say.say("pmaze.meikyuu.shelfColossal")}</p>
+      <p className="pt-1 text-xs text-muted">{say("pmaze.meikyuu.shelfColossal")}</p>
       <MeikyuuProgress rows={colossal} label={sizeLabel} className="max-w-sm" />
-      <p className="pt-1 text-xs text-muted">{say.say("pmaze.meikyuu.shelfSolid")}</p>
+      <p className="pt-1 text-xs text-muted">{say("pmaze.meikyuu.shelfSolid")}</p>
       <MeikyuuProgress rows={dice} label={sizeLabel} className="max-w-sm" />
-      <p className="pt-1 text-xs text-muted">{say.say("pmaze.meikyuu.shelfShapes")}</p>
+      <p className="pt-1 text-xs text-muted">{say("pmaze.meikyuu.shelfShapes")}</p>
       <MeikyuuProgress rows={shapes} label={sizeLabel} className="max-w-sm" />
     </section>
   );

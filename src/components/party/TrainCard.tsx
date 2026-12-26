@@ -11,7 +11,7 @@ import { PARTY_KINDS } from "@/lib/party/party.constants";
 import { MarbleChip } from "./MarbleChip";
 import { useKeptTrainGame } from "./trainStore";
 import { partyScreenWords, trainSetShown, trainWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * A GAME OF MEXICAN TRAIN, WAITING IN MY GAMES. "Anything a person plays is
@@ -20,7 +20,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * beside the other tables' games. Only while it is not finished.
  */
 export function TrainCard() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PARTY_COPY = partyScreenWords(say.locale);
   const TRAIN_COPY = trainWords(say.locale);
   const [game] = useKeptTrainGame();
@@ -30,7 +30,7 @@ export function TrainCard() {
     <PartyTableCard thumb={variant} heading={PARTY_COPY.card} href={passAndPlayPath(variant)} resume={PARTY_COPY.resume} dataVariant={variant}>
       <GameName variant={variant} /> · {trainSetShown(game.set, say.locale)} · {TRAIN_COPY.round(game.round + 1, game.rounds)} ·
       <MarbleChip player={game.toPlay} />
-      {say.say("party.toPlay", { name: seatedName(game, game.toPlay, say) })}
+      {say("party.toPlay", { name: seatedName(game, game.toPlay, say) })}
     </PartyTableCard>
   );
 }

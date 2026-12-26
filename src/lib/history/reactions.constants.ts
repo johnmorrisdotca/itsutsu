@@ -1,5 +1,7 @@
-import type { Speaker } from "../i18n/i18n";
-import { PHRASES, type PhraseKey } from "../i18n/i18n.constants";
+import { stored } from "../i18n/messageRegistry";
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
+import type { PhraseKey } from "../i18n/i18n.constants";
 
 /**
  * Emoji a player may send the other during a shared game.
@@ -44,13 +46,13 @@ export const REACTION_EMOJI = REACTIONS.map((reaction) => reaction.emoji) as [
  * than typing.
  */
 export const QUICK_PHRASES = [
-  { emoji: "👋", phrase: "played.quickHello", text: PHRASES["played.quickHello"] },
-  { emoji: "🍵", phrase: "played.quickNoRush", text: PHRASES["played.quickNoRush"] },
-  { emoji: "🤔", phrase: "played.quickThink", text: PHRASES["played.quickThink"] },
-  { emoji: "😅", phrase: "played.quickMisclick", text: PHRASES["played.quickMisclick"] },
-  { emoji: "👋", phrase: "played.quickAway", text: PHRASES["played.quickAway"] },
-  { emoji: "🙇", phrase: "played.quickGoodGame", text: PHRASES["played.quickGoodGame"] },
-] as const satisfies readonly { emoji: ReactionEmoji; phrase: PhraseKey; text: string }[];
+  { emoji: "👋", phrase: "played.quickHello" },
+  { emoji: "🍵", phrase: "played.quickNoRush" },
+  { emoji: "🤔", phrase: "played.quickThink" },
+  { emoji: "😅", phrase: "played.quickMisclick" },
+  { emoji: "👋", phrase: "played.quickAway" },
+  { emoji: "🙇", phrase: "played.quickGoodGame" },
+] as const satisfies readonly { emoji: ReactionEmoji; phrase: PhraseKey }[];
 
 /**
  * A message in the reader's language when it is one of the quick phrases.
@@ -59,9 +61,14 @@ export const QUICK_PHRASES = [
  * thing for both players and for the computer's greeting; what a reader sees
  * is that phrase in their own language. Anything typed is shown as it was.
  */
-export function messageIn(say: Speaker, text: string): string {
-  const quick = QUICK_PHRASES.find((phrase) => phrase.text === text);
-  return quick === undefined ? text : say.say(quick.phrase);
+export function messageIn(say: Say, text: string): string {
+  const quick = QUICK_PHRASES.find((phrase) => storedReaction(phrase.phrase) === text);
+  return quick === undefined ? text : say(quick.phrase);
+}
+
+/** Quick replies travel as the same English values that older games already store. */
+export function storedReaction(key: typeof QUICK_PHRASES[number]["phrase"]): string {
+  return stored.reactions?.[key] ?? translatorFor("en")(key);
 }
 
 /** How many recent reactions a game carries to its readers. */

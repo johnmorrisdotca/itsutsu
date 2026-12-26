@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { SECTION_TITLE } from "@/components/ui/ui.constants";
 
 import { partyScreenWords } from "./partyWords";
@@ -25,7 +24,7 @@ export function PlayerCountChoice<C extends number>({
   /** The id each button carries, with its count as `data-count`. */
   testId: string;
 }) {
-  const PARTY_COPY = partyScreenWords(useSpeaker().locale);
+  const PARTY_COPY = partyScreenWords(usePageTranslations().locale);
   return (
     <fieldset className="flex flex-col gap-2">
       <legend className={SECTION_TITLE}>{PARTY_COPY.howMany}</legend>

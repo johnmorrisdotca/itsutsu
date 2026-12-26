@@ -5,10 +5,8 @@ import { termsSections } from "@/app/(site)/terms/terms.sections";
 import { GoverningNote } from "@/components/layout/GoverningNote";
 import { PLAYER_SESSION_DAYS } from "@/lib/auth/session";
 
-import { JA_DRAFTED_PRIVACY } from "./dictionaries/ja.drafted.privacy.constants";
-import { JA_DRAFTED_TERMS } from "./dictionaries/ja.drafted.terms.constants";
-import { PHRASES, PHRASE_KEYS, type PhraseKey } from "./i18n.constants";
-import { speaker } from "./i18n";
+import { english, japanese } from "./messageReview";
+import { translatorFor } from "./translations";
 import { englishWordsIn } from "./leftoverEnglish";
 
 /*
@@ -21,8 +19,8 @@ import { englishWordsIn } from "./leftoverEnglish";
  * an age or a consent is the same figure in the Japanese.
  */
 
-const LEGAL_KEYS = PHRASE_KEYS.filter((key) => key.startsWith("privacy.") || key.startsWith("terms."));
-const AUTHORED = { ...JA_DRAFTED_PRIVACY, ...JA_DRAFTED_TERMS };
+const LEGAL_KEYS = Object.keys(english).filter((key) => key.startsWith("privacy.") || key.startsWith("terms."));
+const AUTHORED = Object.fromEntries(Object.entries(japanese.drafted).filter(([key]) => key.startsWith("privacy.") || key.startsWith("terms.")));
 
 describe("the Japanese of Privacy and Terms", () => {
   it("answers every one of their phrases, and nothing else is in these files", () => {
@@ -40,7 +38,7 @@ describe("the Japanese of Privacy and Terms", () => {
 
   it("keeps every figure of the English: an age or a count is the same number in Japanese", () => {
     for (const key of LEGAL_KEYS) {
-      const figures = PHRASES[key].match(/\d+/g) ?? [];
+      const figures = english[key].match(/\d+/g) ?? [];
       for (const figure of figures) expect(AUTHORED[key]!.text, `${key} drops the ${figure}`).toContain(figure);
     }
   });
@@ -49,18 +47,18 @@ describe("the Japanese of Privacy and Terms", () => {
     const stops = (text: string) => (text.match(/[.。]/g) ?? []).length;
     for (const key of LEGAL_KEYS.filter((one) => one.startsWith("privacy.children."))) {
       // Not equal by punctuation, which differs by language, but never fewer statements than the English makes.
-      expect(stops(AUTHORED[key]!.text), `${key} says less than the English`).toBeGreaterThanOrEqual(Math.ceil(stops(PHRASES[key]) / 2));
+      expect(stops(AUTHORED[key]!.text), `${key} says less than the English`).toBeGreaterThanOrEqual(Math.ceil(stops(english[key]) / 2));
     }
   });
 
   it("asks a person to read what concerns a child, and says it in the question", () => {
-    const children: PhraseKey[] = [...LEGAL_KEYS.filter((key) => key.startsWith("privacy.children.")), "privacy.what.pointG", "privacy.who.paraC", "privacy.who.paraF"];
+    const children: string[] = [...LEGAL_KEYS.filter((key) => key.startsWith("privacy.children.")), "privacy.what.pointG", "privacy.who.paraC", "privacy.who.paraF"];
     for (const key of children) expect(AUTHORED[key]!.ask, key).toMatch(/child|parent/i);
   });
 
   it("renders every section of both pages in Japanese, with no English sentence left in it", () => {
-    const ja = speaker("ja");
-    const en = speaker("en");
+    const ja = translatorFor("ja");
+    const en = translatorFor("en");
     const pages = [
       { name: "privacy", ja: privacySections(ja, PLAYER_SESSION_DAYS), en: privacySections(en, PLAYER_SESSION_DAYS) },
       { name: "terms", ja: termsSections(ja), en: termsSections(en) },
@@ -84,7 +82,7 @@ describe("the Japanese of Privacy and Terms", () => {
   });
 
   it("fills the contact address and the words-only lifetime into the Japanese from where they live", () => {
-    const text = privacySections(speaker("ja"), 17)
+    const text = privacySections(translatorFor("ja"), 17)
       .flatMap((section) => [...section.paragraphs, ...(section.points ?? [])])
       .join("\n");
     expect(text).toContain("17日間");
@@ -95,11 +93,11 @@ describe("the Japanese of Privacy and Terms", () => {
 describe("the line that says the English version governs", () => {
   it("is drawn at the head of the Japanese pages, and never for a reader of English", () => {
     for (const phrase of ["privacy.governing", "terms.governing"] as const) {
-      expect(GoverningNote({ say: speaker("en"), phrase, testId: "x" })).toBeNull();
-      const note = GoverningNote({ say: speaker("ja"), phrase, testId: "x" });
+      expect(GoverningNote({ say: translatorFor("en"), phrase, testId: "x" })).toBeNull();
+      const note = GoverningNote({ say: translatorFor("ja"), phrase, testId: "x" });
       expect(note, phrase).not.toBeNull();
       expect(note!.props.lang).toBe("ja");
-      expect(note!.props.children).toBe(speaker("ja").say(phrase));
+      expect(note!.props.children).toBe(translatorFor("ja")(phrase));
     }
   });
 

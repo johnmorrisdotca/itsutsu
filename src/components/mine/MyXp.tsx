@@ -1,5 +1,6 @@
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import Link from "@/components/ui/Link";
-import { weave } from "@/lib/i18n/weave";
 
 import { CELL, HEAD, ROW_CLASS, TABLE_CLASS, TABLE_HEAD_CLASS } from "@/components/players/PlayerRecord";
 import { DayZoneNote } from "./DayZoneNote";
@@ -7,8 +8,8 @@ import { AwardAbout } from "@/components/xp/AwardAbout";
 import { ABOUT_ON_A_DESK } from "@/components/xp/xp.constants";
 import { Paired } from "@/components/i18n/Paired";
 import { currentMemberRow } from "@/lib/auth/currentSession";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import { isRefusal } from "@/lib/api/paging";
 import { LevelName } from "@/components/xp/LevelName";
 import { levelPath, xpLevelName } from "@/lib/xp/levelNames";
@@ -112,7 +113,7 @@ function Earned({ row }: { row: XpLedgerRow }) {
  * hundred rungs, and where the reader stands among people, are MORE of what the
  * line above already shows. They are the only links here that lead off the panel.
  */
-function Standing({ xp, say }: { xp: number; say: Speaker }) {
+function Standing({ xp, say }: { xp: number; say: Say }) {
   const standing = xpStanding(xp);
   const atTheTop = standing.span === 0;
   const next = standing.level + 1;
@@ -120,7 +121,7 @@ function Standing({ xp, say }: { xp: number; say: Speaker }) {
     <div className="flex flex-col gap-1.5" data-testid="my-xp-standing">
       <p className="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-sm">
         <span className="font-mono text-lg tabular-nums" data-testid="my-xp-total">
-          {say.number(xp)} {say.say("xp.unit")}
+          {say.number(xp)} {say("xp.unit")}
         </span>
         {/*
           The badge rather than a word: the number, the name, the kanji on hover
@@ -131,10 +132,11 @@ function Standing({ xp, say }: { xp: number; say: Speaker }) {
         <LevelName level={standing.level} className="text-sm font-semibold" testId="my-xp-level" />
         <span className="text-muted" data-testid="my-xp-next">
           {atTheTop ? (
-            say.say("xp.atTheTop")
+            say("xp.atTheTop")
           ) : (
-            weave(say.say("xp.toNext", { count: say.number(standing.toNext) }), {
-              name: (
+            say.rich("xp.toNext", {
+              count: say.number(standing.toNext),
+              name: () => (
                 <>
               {/*
                 The rung AHEAD, named and linked — a plain `Link` and not a
@@ -152,7 +154,7 @@ function Standing({ xp, say }: { xp: number; say: Speaker }) {
                 {xpLevelName(next, say.locale)}
               </Link>
                 </>
-              ),
+              )
             })
           )}
         </span>
@@ -174,11 +176,11 @@ function Standing({ xp, say }: { xp: number; say: Speaker }) {
           className="underline underline-offset-4"
           data-testid="my-xp-ladder-link"
         >
-          <Paired en={say.say("mine.xpAllLevels")} kanji="百級" kanjiClassName="" />
+          <Paired en={say("mine.xpAllLevels")} kanji="百級" kanjiClassName="" />
         </Link>
         {" · "}
         <Link href="/xp" className="underline underline-offset-4" data-testid="my-xp-leaderboard-link">
-          <Paired en={say.say("mine.xpWhere")} kanji="順位" kanjiClassName="" />
+          <Paired en={say("mine.xpWhere")} kanji="順位" kanjiClassName="" />
         </Link>
       </p>
     </div>
@@ -199,14 +201,14 @@ function Standing({ xp, say }: { xp: number; say: Speaker }) {
  * saying what an award was for is the column a ledger exists for.
  */
 
-function Headings({ say }: { say: Speaker }) {
+function Headings({ say }: { say: Say }) {
   return (
     <thead className={TABLE_HEAD_CLASS}>
       <tr>
-        <th scope="col" className={HEAD}>{say.say("mine.xpEarned")}</th>
-        <th scope="col" className={HEAD}>{say.say("xp.unit")}</th>
-        <th scope="col" className={HEAD}>{say.say("xp.history.for")}</th>
-        <th scope="col" className={`${HEAD} ${ABOUT_ON_A_DESK}`}>{say.say("xp.history.about")}</th>
+        <th scope="col" className={HEAD}>{say("mine.xpEarned")}</th>
+        <th scope="col" className={HEAD}>{say("xp.unit")}</th>
+        <th scope="col" className={HEAD}>{say("xp.history.for")}</th>
+        <th scope="col" className={`${HEAD} ${ABOUT_ON_A_DESK}`}>{say("xp.history.about")}</th>
       </tr>
     </thead>
   );
@@ -231,7 +233,7 @@ export async function MyXp({
   /** The page's own search parameters: the cursor, the sort, and the open tab. */
   params: Record<string, string | string[] | undefined>;
 }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   // The signed-in member's row, as the session names it — by id, however they came in.
   const row = await currentMemberRow();
   if (row === null) {
@@ -244,7 +246,7 @@ export async function MyXp({
      */
     return (
       <p className="text-sm text-muted" data-testid="my-xp-no-member">
-        {say.say("mine.xpNoMember")}
+        {say("mine.xpNoMember")}
       </p>
     );
   }
@@ -268,7 +270,7 @@ export async function MyXp({
         <p className="text-sm text-ink-soft" data-testid="my-xp-refused">
           {sayRefusal(say, page)}{" "}
           <Link href="/me/xp" className="underline underline-offset-4">
-            {say.say("mine.xpStartAgain")}
+            {say("mine.xpStartAgain")}
           </Link>
         </p>
       ) : (
@@ -287,12 +289,13 @@ export async function MyXp({
                       somebody has not had — counted from `XP_VARIANTS_TO_PLAY`, never typed.
                     */}
                     <td colSpan={4} className="py-3 text-sm text-muted" data-testid="my-xp-empty">
-                      {weave(say.say("mine.xpEmpty", { games: say.count("count.gameKind", XP_VARIANTS_TO_PLAY) }), {
-                        link: (
+                      {say.rich("mine.xpEmpty", {
+                        games: say("count.gameKind", { ...countValues(say.locale, XP_VARIANTS_TO_PLAY) }),
+                        link: () => (
                           <Link href="/games" className="underline underline-offset-4">
-                            {say.say("mine.xpEmptyLink")}
+                            {say("mine.xpEmptyLink")}
                           </Link>
-                        ),
+                        )
                       })}
                     </td>
                   </tr>
@@ -363,7 +366,7 @@ export async function MyXp({
                 className="underline underline-offset-4"
                 data-testid="my-xp-more"
               >
-                {say.say("mine.xpEarlier")}
+                {say("mine.xpEarlier")}
               </Link>
             </p>
           )}
@@ -376,7 +379,7 @@ export async function MyXp({
              * AGENTS.md is about. It should never appear.
              */
             <p className="text-xs text-muted" data-testid="my-xp-skipped">
-              {say.count("xp.history.skipped", page.skipped.unknownType)}
+              {say("xp.history.skipped", { ...countValues(say.locale, page.skipped.unknownType) })}
             </p>
           ) : null}
         </>

@@ -1,5 +1,5 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
 import { ResignedResult } from "@/components/play/ResignedResult";
 import { resignedBy } from "@/lib/party/resign";
 import type { ReactNode } from "react";
@@ -16,21 +16,20 @@ import { territoriesHeld } from "@/lib/party/tenka/tenkaTurn";
 
 import { MarbleChip } from "../MarbleChip";
 import { territoryName } from "./tenkaWords";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { marbleLabel, tenkaWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { partyPlayerName } from "@/lib/party/partyNames";
 
-
 /** What the draw at the end of the last turn says: the kind and the territory of the card, or that it was wild. */
-function drawLine(game: TenkaGame, say: Speaker): string {
+function drawLine(game: TenkaGame, say: Say): string {
   const draw = game.lastDraw!;
   const map = tenkaMapOf(game);
   const territory = cardTerritory(draw.card, map);
   const name = partyPlayerName(game, draw.seat, say);
-  if (territory === null) return say.say("party.tenka.newsDrawWild", { name });
-  const kind = say.say(({ land: "party.tenka.kindLand", sea: "party.tenka.kindSea", air: "party.tenka.kindAir", wild: "party.tenka.kindWild" } as const)[cardKind(draw.card, map)]);
-  return say.say("party.tenka.newsDraw", { name, kind, territory: territoryName(map.territories[territory], say) });
+  if (territory === null) return say("party.tenka.newsDrawWild", { name });
+  const kind = say(({ land: "party.tenka.kindLand", sea: "party.tenka.kindSea", air: "party.tenka.kindAir", wild: "party.tenka.kindWild" } as const)[cardKind(draw.card, map)]);
+  return say("party.tenka.newsDraw", { name, kind, territory: territoryName(map.territories[territory], say) });
 }
 
 /**
@@ -46,7 +45,7 @@ function drawLine(game: TenkaGame, say: Speaker): string {
  * swatches beside the map.
  */
 export function TenkaTurnLine({ game, colour = null }: { game: TenkaGame; colour?: ReactNode }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const TENKA_COPY = tenkaWords(say.locale);
   // Every place's marble as this table shows it, with any colour a player chose (`usePartyMarbles`).
   const marbles = usePartyMarbles();
@@ -63,18 +62,18 @@ export function TenkaTurnLine({ game, colour = null }: { game: TenkaGame; colour
         ))}
         <span>
           {world
-            ? say.say("party.tenka.takesWorld", { name: names[0] })
+            ? say("party.tenka.takesWorld", { name: names[0] })
             : names.length === 1
-              ? say.say("party.tenka.winsCount", { name: names[0], held })
-              : say.say("party.tenka.sharesCount", { names: say.joined(names), held })}
+              ? say("party.tenka.winsCount", { name: names[0], held })
+              : say("party.tenka.sharesCount", { names: say.joined(names), held })}
         </span>
       </p>
     );
   }
   const marble = marbles[game.toPlay];
   const news = [
-    game.lastOut !== null ? say.say("party.tenka.newsOut", { by: partyPlayerName(game, game.lastOut.by, say), seat: partyPlayerName(game, game.lastOut.seat, say) }) : null,
-    game.lastTrade !== null ? say.say("party.tenka.newsTrade", { name: partyPlayerName(game, game.lastTrade.seat, say), armies: TENKA_COPY.armies(game.lastTrade.armies) }) : null,
+    game.lastOut !== null ? say("party.tenka.newsOut", { by: partyPlayerName(game, game.lastOut.by, say), seat: partyPlayerName(game, game.lastOut.seat, say) }) : null,
+    game.lastTrade !== null ? say("party.tenka.newsTrade", { name: partyPlayerName(game, game.lastTrade.seat, say), armies: TENKA_COPY.armies(game.lastTrade.armies) }) : null,
     game.lastDraw !== null && game.lastDraw.seat !== game.toPlay && game.phase === TENKA_PHASES.reinforce
       ? drawLine(game, say)
       : null,
@@ -89,11 +88,11 @@ export function TenkaTurnLine({ game, colour = null }: { game: TenkaGame; colour
             {partyPlayerName(game, game.toPlay, say)}
           </span>
           <span className="text-muted">
-            {say.say("party.turnSuffix")} · {say.say("party.turnTrail", { colour: marbleLabel(marble, say.locale), letter: marble.letter })}
+            {say("party.turnSuffix")} · {say("party.turnTrail", { colour: marbleLabel(marble, say.locale), letter: marble.letter })}
           </span>
         </span>
         <span className={`truncate text-sm ${news.length === 0 ? "invisible" : ""}`} data-testid="tenka-news">
-          {news.length === 0 ? say.say("party.tenka.nothingYet") : news.join(" ")}
+          {news.length === 0 ? say("party.tenka.nothingYet") : news.join(" ")}
         </span>
       </span>
       {colour === null ? null : <div className="ml-auto shrink-0">{colour}</div>}

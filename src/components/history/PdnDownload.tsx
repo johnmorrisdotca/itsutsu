@@ -1,6 +1,6 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { Button } from "@/components/ui/Controls";
 import type { GameDetail } from "@/lib/history/gameHistory.types";
 import { PDN_MIME, pdnFileName, pdnOffered, writePdn } from "@/lib/record/pdn";
@@ -20,7 +20,7 @@ function calendarDate(iso: string): string | null {
  * the two is offered the other is not. Nothing at all for any other game.
  */
 export function PdnDownload({ game }: { game: GameDetail }) {
-  const speaker = useSpeaker();
+  const speaker: Translator = useTranslations();
   if (!pdnOffered(game.variant)) return null;
 
   function download() {
@@ -40,7 +40,7 @@ export function PdnDownload({ game }: { game: GameDetail }) {
 
   return (
     <Button onClick={download} data-testid="download-pdn">
-      {speaker.say("record.downloadPdn")}
+      {speaker("record.downloadPdn")}
     </Button>
   );
 }

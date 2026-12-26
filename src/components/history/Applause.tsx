@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { useState } from "react";
 
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG, SECTION_TITLE } from "@/components/ui/ui.constants";
@@ -33,7 +32,7 @@ export function Applause({
    */
   hasAccount: boolean;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [tally, setTally] = useState(initial);
   const [busy, setBusy] = useState(false);
 
@@ -52,7 +51,7 @@ export function Applause({
   return (
     <section className="flex flex-col gap-2" data-testid="applause" {...readyMark(useHydrated())}>
       <h2 className={`flex items-baseline gap-2 ${SECTION_TITLE}`}>
-        {say.say(APPLAUSE_COPY.title.label)}
+        {say(APPLAUSE_COPY.title.label)}
         {say.pairsWithKanji ? <span className="text-[0.8rem] font-normal tracking-normal opacity-70">{APPLAUSE_COPY.title.kanji}</span> : null}
         {tally.total > 0 ? <span className="font-normal tracking-normal">{tally.total}</span> : null}
       </h2>
@@ -67,19 +66,19 @@ export function Applause({
               onClick={() => void leave(mark.emoji)}
               disabled={!hasAccount || busy}
               aria-pressed={mine}
-              title={mine ? `${say.say(mark.label)} · ${say.say(APPLAUSE_COPY.yours)}` : say.say(mark.label)}
+              title={mine ? `${say(mark.label)} · ${say(APPLAUSE_COPY.yours)}` : say(mark.label)}
               data-testid={`applause-${mark.slug}`}
               className={`${BUTTON_BASE} ${mine ? BUTTON_STRONG : BUTTON_QUIET} px-2.5 py-1 text-sm`}
             >
               <span aria-hidden>{mark.emoji}</span>
-              <span className="sr-only">{say.say(mark.label)}</span>
+              <span className="sr-only">{say(mark.label)}</span>
               {count > 0 ? <span className="font-mono text-xs tabular-nums">{count}</span> : null}
             </button>
           );
         })}
       </div>
       <p className="text-xs text-muted">
-        {say.say(
+        {say(
           !signedIn
             ? APPLAUSE_COPY.signedOut
             : !hasAccount

@@ -1,4 +1,4 @@
-import { speaker } from "@/lib/i18n/i18n";
+import { translatorFor } from "@/lib/i18n/translations";
 import { DEFAULT_LOCALE, type PhraseKey } from "@/lib/i18n/i18n.constants";
 import type { Locale, Vars } from "@/lib/i18n/i18n.types";
 import { playerPath } from "@/lib/rating/playerKey";
@@ -109,17 +109,17 @@ export function appliedNarrowings(input: {
   const { player, outcome, pool, rated, verdict, ip = "", month = "", week = "", locale } = input;
   const monthRead = readMonth(month);
   const weekRead = readWeek(week);
-  const english = speaker(DEFAULT_LOCALE);
-  const reader = speaker(locale);
+  const english = translatorFor(DEFAULT_LOCALE);
+  const reader = translatorFor(locale);
   /** "Finished in <span>", the English label and the reader's phrase side by side, as every chip with a phrase has them. */
-  const finishedIn = (key: string, when: (say: ReturnType<typeof speaker>) => string): Narrowing => ({
+  const finishedIn = (key: string, when: (say: ReturnType<typeof translatorFor>) => string): Narrowing => ({
     key,
-    label: english.say("record.finishedIn", { when: when(english) }),
+    label: english("record.finishedIn", { when: when(english) }),
     phrase: { key: "record.finishedIn", vars: { when: when(reader) } },
   });
   /** A chip whose words are one phrase, the English beside the reader's. */
   const withPhrase = (key: string, phrase: PhraseKey | undefined): Narrowing | null =>
-    phrase === undefined ? null : { key, label: english.say(phrase), phrase: { key: phrase, vars: {} } };
+    phrase === undefined ? null : { key, label: english(phrase), phrase: { key: phrase, vars: {} } };
   const list: (Narrowing | null)[] = [
     player === null
       ? null
@@ -133,7 +133,7 @@ export function appliedNarrowings(input: {
            * so the chip asks it rather than spelling it out a second time; the
            * full name still narrows the query, which is not what is shown.
            */
-          label: english.say("played.playersGames", { name: shownName(player.name) }),
+          label: english("played.playersGames", { name: shownName(player.name) }),
           phrase: { key: "played.playersGames", vars: { name: shownName(player.name) } },
           href: player.removable ? undefined : playerPath(player.name, player.memberId),
           ...(player.via === "member" ? { clears: "member" } : {}),
@@ -149,7 +149,7 @@ export function appliedNarrowings(input: {
     monthRead === null ? null : finishedIn("month", (say) => monthWords(monthRead, say)),
     weekRead === null ? null : finishedIn("week", (say) => weekWords(weekRead, say)),
     // Unlike outcome, verdict has no player-independent reading at all — see verdictWhere.
-    verdict === "" || player === null ? null : named("verdict", verdictLabel(verdict), verdictIn(reader, verdict)),
+    verdict === "" || player === null ? null : named("verdict", verdictLabel(verdict, english), verdictIn(reader, verdict)),
   ];
   return list.filter((one): one is Narrowing => one !== null);
 }

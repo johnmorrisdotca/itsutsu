@@ -1,8 +1,8 @@
 "use client";
 
 import type { ReactNode } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { BUTTON_LEAD, BUTTON_STRONG, PANEL_CLASS } from "@/components/ui/ui.constants";
 
 /**
@@ -36,19 +36,19 @@ export function PartyHandOver({
   onReady: () => void;
   children?: ReactNode;
 }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   return (
     <div className={`${PANEL_CLASS} flex flex-col items-center gap-3 py-8 text-center`} data-testid={testId}>
       <p className="flex items-center gap-2 text-xl font-semibold" data-testid={`${testId}-to`}>
         {mark}
-        {say.say("party.handOver.passTo", { name })}
+        {say("party.handOver.passTo", { name })}
       </p>
       <p className="max-w-md text-sm text-muted" data-width-reason="a line of guidance centred under the name it belongs to, which reads as one with it">
         {note}
       </p>
       {children}
       <button type="button" className={`${BUTTON_LEAD} ${BUTTON_STRONG}`} onClick={onReady} data-testid={`${testId}-ready`}>
-        {ready ?? say.say("party.handOver.ready", { name })}
+        {ready ?? say("party.handOver.ready", { name })}
       </button>
     </div>
   );

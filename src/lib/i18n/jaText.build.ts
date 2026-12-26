@@ -2,8 +2,6 @@ import { FATAL_MOVE_COPY_JA, OUTLOOK_COPY_JA } from "./dictionaries/analysis.ja.
 import { ALSO_LISTED_COPY_JA, FAMILY_COPY_JA } from "./dictionaries/families.ja.constants";
 import { rulesAttributionJa } from "./dictionaries/attribution.ja.constants";
 import { BOT_COPY_JA } from "./dictionaries/bots.ja.constants";
-import { JA_DRAFTED } from "./dictionaries/ja.drafted.constants";
-import { JA_ALREADY_SAID } from "./dictionaries/ja.site.constants";
 import { HANDICAP_COPY_JA, OPENING_COPY_JA, SECOND_STONE_COPY_JA } from "./dictionaries/openings.ja.constants";
 import { VARIANT_COPY_JA } from "./dictionaries/variants.ja.constants";
 import { jaText as lineText } from "./copyJa.types";
@@ -15,7 +13,6 @@ import { FREECELL_COPY_JA, MAHJONG_COPY_JA, SOLITAIRE_COPY_JA, SOLITAIRE_OPTIONS
 import { CUBE_COPY_JA, SUIDO_WORDS_JA, TOBIISHI_JA, TSUNAGI_CHIPS_JA } from "./dictionaries/puzzles.ja.mazeUi.constants";
 import { MEIKYUU_WORDS_JA } from "./dictionaries/puzzles.ja.meikyuuUi.constants";
 import { KUMIMOJI_SHOTS_JA, KUMIMOJI_WALLPAPER_COPY_JA, LOOK_COPY_JA, WORD_STYLE_DISPLAY_JA } from "./dictionaries/puzzles.ja.misc.constants";
-import { PHRASE_KEYS } from "./i18n.constants";
 import { PARTY_COPY_JA, PARTY_TABLE_WORDS_JA } from "./dictionaries/party.ja.constants";
 import {
   CARD_TABLE_COPY_JA,
@@ -51,7 +48,7 @@ import {
   YACHT_BOX_WORDS_JA,
   YACHT_COPY_JA,
 } from "./dictionaries/party.ja.tables.constants";
-import type { JaCopyText, JaPartyText, JaPhraseText, JaPuzzleText } from "./jaText.types";
+import type { JaCopyText, JaPartyText, JaPuzzleText } from "./jaText.types";
 import { LEVEL_NAMES_JA } from "../xp/levelNames.ja.constants";
 import { IMPORTED_VOLUME_COPY_JA, XP_AWARD_COPY_JA } from "../xp/xpAwardCopy.ja.constants";
 import type { XpEventType } from "../xp/xp.types";
@@ -72,16 +69,6 @@ import type { ImportedVolumeType } from "../xp/xpAwardCopy.constants";
  * a page or a browser module that imports it ships the back-translations
  * again, and the same test fails for that.
  */
-
-/** A phrase's Japanese, in catalogue order: the owner's own kanji where the site already said it, the drafted text otherwise. */
-export function buildPhraseText(): JaPhraseText {
-  const text: Record<string, string> = {};
-  for (const key of PHRASE_KEYS) {
-    const said = JA_ALREADY_SAID[key]?.text ?? JA_DRAFTED[key]?.text;
-    if (said !== undefined) text[key] = said;
-  }
-  return text;
-}
 
 /** Where a puzzle is named in the attribution paragraphs, until the page fills the puzzle's own kanji in. */
 const puzzleMark = (kind: string) => `{puzzle.${kind}}`;
@@ -237,16 +224,8 @@ export function buildCopyText(): JaCopyText {
   return { variants, openings, handicaps, secondStone, bots, families, alsoListed, attribution, outlooks, fatalMove, levels, awards, importedVolumes, puzzles: buildPuzzleText(), party: buildPartyText() } as unknown as JaCopyText;
 }
 
-/**
- * The one file a server reads the Japanese from (`jaText.data.ts`): the phrases
- * one to a line, then the copy beside data one table to a line, and nothing else;
- * the file holds this text packed with Brotli (`packed/pack.ts`).
- * JSON has no comment to carry a "do not edit" header, so the rule is written
- * here, in `jaText.coverage.test.ts` (which fails when the file is not what this
- * makes) and in AGENTS.md. No indentation: every byte of it is in every function.
- */
-export function jaTextJson(phrases: JaPhraseText, copy: JaCopyText): string {
-  const lines = Object.entries(phrases).map(([key, value]) => `${JSON.stringify(key)}:${JSON.stringify(value)}`);
+/** One copy table per line, packed with Brotli by pnpm i18n:text. */
+export function jaTextJson(copy: JaCopyText): string {
   const tables = Object.entries(copy).map(([key, value]) => `${JSON.stringify(key)}:${JSON.stringify(value)}`);
-  return `{"phrases":{\n${lines.join(",\n")}\n},\n"copy":{\n${tables.join(",\n")}\n}}\n`;
+  return `{\n${tables.join(",\n")}\n}\n`;
 }

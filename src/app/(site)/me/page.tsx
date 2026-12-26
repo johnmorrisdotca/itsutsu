@@ -9,7 +9,7 @@ import { MyXp } from "@/components/mine/MyXp";
 import { NameForm } from "@/components/mine/NameForm";
 import { AgeBandForm } from "@/components/mine/AgeBandForm";
 import { ageCopy } from "@/components/mine/mine.copy";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { ageBandOf } from "@/lib/auth/ageBandStore";
 import { isAgeBand } from "@/lib/social/ageBand";
 import { isChild } from "@/lib/social/childRules";
@@ -42,7 +42,7 @@ import { mailKindsFrom } from "@/lib/mail/mailStop";
 import { WelcomeMail } from "@/components/mine/WelcomeMail";
 
 export async function generateMetadata() {
-  return { title: (await currentSpeaker()).say("mine.accountTitle") };
+  return { title: (await currentTranslations())("mine.accountTitle") };
 }
 export const dynamic = "force-dynamic";
 
@@ -76,7 +76,7 @@ function supportedTimeZones(): string[] {
  */
 export default async function MePage({ searchParams }: PageProps<"/me">) {
   const params = await searchParams;
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const [me, row, mailSending] = await Promise.all([currentSession(), currentMemberRow(), gameEmailsOn()]);
   if (me === null || row === null) redirect("/join?next=%2Fme");
 
@@ -153,7 +153,7 @@ export default async function MePage({ searchParams }: PageProps<"/me">) {
               // eslint-disable-next-line @next/next/no-img-element -- a Google avatar
               <img src={member.picture} alt="" className="size-8 self-center rounded-full" referrerPolicy="no-referrer" />
             ) : null}
-            {name || say.say("mine.unnamed")}
+            {name || say("mine.unnamed")}
           </>
         }
         lead={member?.email ? member.email : undefined}
@@ -161,7 +161,7 @@ export default async function MePage({ searchParams }: PageProps<"/me">) {
 
       {askAge ? (
         <section className={`${PANEL_CLASS} flex flex-col gap-3 border-moss/50 bg-moss-soft`} data-testid="welcome">
-          <SectionHeading title={say.say("mine.welcome")} kanji="ようこそ" />
+          <SectionHeading title={say("mine.welcome")} kanji="ようこそ" />
           <p className="text-sm text-ink-soft">{ageCopy(say).welcomeLead}</p>
           <AgeBandForm band={null} consented={false} place="welcome" />
         </section>
@@ -169,9 +169,9 @@ export default async function MePage({ searchParams }: PageProps<"/me">) {
 
       {welcome && !askAge ? (
         <section className={`${PANEL_CLASS} flex flex-col gap-2 border-moss/50 bg-moss-soft`} data-testid="welcome">
-          <SectionHeading title={say.say("mine.welcome")} kanji="ようこそ" />
+          <SectionHeading title={say("mine.welcome")} kanji="ようこそ" />
           <p className="text-sm text-ink-soft">
-            {say.sentences([say.say("mine.welcomeName"), say.say(addressless ? "mine.welcomeNoAddress" : "mine.welcomeGoogle")])}
+            {say.sentences([say("mine.welcomeName"), say(addressless ? "mine.welcomeNoAddress" : "mine.welcomeGoogle")])}
           </p>
           {addressless ? (
             /*
@@ -222,7 +222,7 @@ export default async function MePage({ searchParams }: PageProps<"/me">) {
       {welcome ? null : (
         <>
           {/* Bare, under the title, as every page's tabs are; the open tab's content is the panel. */}
-          <Tabs tabs={TABS} active={open} base="/me" label={say.say("mine.tabsAria")} />
+          <Tabs tabs={TABS} active={open} base="/me" label={say("mine.tabsAria")} />
           <section className={`${PANEL_CLASS} flex flex-col gap-4`}>
             {open === "record" ? <MyRecord name={name} /> : null}
 
@@ -266,7 +266,7 @@ export default async function MePage({ searchParams }: PageProps<"/me">) {
               <div className="flex flex-col gap-3" data-testid="game-defaults-panel">
                 <SettingsForm initial={profileFields} child={isChild(band)} mailSending={mailSending} />
                 <p className="border-t border-rule pt-4 text-sm text-muted">
-                  {say.say("mine.newBoardNote")}
+                  {say("mine.newBoardNote")}
                 </p>
                 <GameDefaultsForm initial={gameDefaultsFrom(member?.gameDefaults)} />
 
@@ -274,7 +274,7 @@ export default async function MePage({ searchParams }: PageProps<"/me">) {
                   How a turn works, beside what a board is set out with: both are
                   answers somebody gives once and finds on every device.
                 */}
-                <p className="text-sm text-muted">{say.say("mine.turnNote")}</p>
+                <p className="text-sm text-muted">{say("mine.turnNote")}</p>
                 <TurnFlowForm
                   initial={{
                     moveConfirm: preferences.moveConfirm,

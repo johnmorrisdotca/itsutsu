@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono, Zen_Old_Mincho } from "next/font/google";
 import "../globals.css";
-
 import { JaLocale } from "@/components/i18n/JaLocale";
 import { AddressLanguage } from "@/components/layout/AddressLanguage";
 import { LanguageOffer } from "@/components/layout/LanguageOffer";
@@ -26,7 +25,7 @@ import "@/components/layout/SiteHeader";
 import { TestModeBanner } from "@/components/layout/TestModeBanner";
 import { OfflineKeeper } from "@/components/offline/OfflineKeeper";
 import { currentMemberId } from "@/lib/auth/currentSession";
-import { currentLocale, currentSpeaker, readersLocale } from "@/lib/i18n/currentLocale";
+import { currentLocale, currentTranslations, readersLocale } from "@/lib/i18n/currentLocale";
 import { languageOnAccount } from "@/lib/i18n/memberLanguage";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import { pageWords } from "@/lib/i18n/pageWords";
@@ -63,10 +62,10 @@ const mincho = Zen_Old_Mincho({
 });
 
 export async function generateMetadata(): Promise<Metadata> {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   return {
     title: { default: "Itsutsu 五つ", template: "%s · Itsutsu" },
-    description: say.say("chrome.siteDescription", { site: SITE_NAME }),
+    description: say("chrome.siteDescription", { site: SITE_NAME }),
     applicationName: "Itsutsu",
     /*
      * Opened from an iPhone's home screen. iOS reads these rather than the
@@ -144,7 +143,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         <TestModeBanner />
         {/* The offline keeper, started on every page, and the line that says so when there is no connection. */}
         <OfflineKeeper />
-        <JaLocale locale={locale} text={locale === "en" ? undefined : pageWords(locale)}>
+        <JaLocale locale={locale} text={pageWords(locale)}>
           <AddressLanguage own={own} />
           {children}
           <LanguageOffer account={account === null ? null : own} />

@@ -1,5 +1,5 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { copyLocale } from "@/lib/i18n/copyLocale";
-import { speaker } from "@/lib/i18n/i18n";
 import type { Locale } from "@/lib/i18n/i18n.types";
 
 import { XP_EVENTS, XP_EVENT_SPECS } from "./xp.constants";
@@ -122,14 +122,14 @@ export function importedXpCopy(type: ImportedXpType, locale: Locale = "en"): Imp
     const words = IMPORTED_VOLUME_COPY.en[volume];
     return { label: words.label, kanji, blurb: words.blurb };
   }
-  const say = speaker(locale);
+  const say = translatorFor(locale);
   const spec = xpEventCopy(twin, locale);
   /* English reads "a hundred wins at a game" as a phrase and lower-cases it mid-sentence; Japanese has no case. */
   const mid = copyLocale(locale) === "ja" ? spec.label : spec.label.toLowerCase();
   return {
-    label: say.say("xp.imported.twinLabel", { label: spec.label }),
+    label: say("xp.imported.twinLabel", { label: spec.label }),
     kanji: spec.kanji,
-    blurb: say.say("xp.imported.twinBlurb", { label: mid }),
+    blurb: say("xp.imported.twinBlurb", { label: mid }),
   };
 }
 

@@ -1,11 +1,11 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
 import { HANDICAP_RULES, STONES, VARIANT_SPECS } from "./gomoku.constants";
 import type { RuleVariant } from "./gomoku.types";
 import { handicapOffer } from "./handicapOffer";
-import { speaker } from "@/lib/i18n/i18n";
 
-const say = speaker("en");
+const say = translatorFor("en");
 
 /**
  * Whether a handicap toggle is a choice at this game, for this colour.

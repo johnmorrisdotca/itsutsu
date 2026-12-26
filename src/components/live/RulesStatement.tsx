@@ -1,10 +1,11 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { boardSizesFor } from "@/lib/gomoku/gomoku.constants";
 import { OPENING_DISPLAY } from "@/lib/gomoku/openings.constants";
 import { openingCopy } from "@/lib/gomoku/openingCopy";
 import type { OpeningRule, RuleVariant } from "@/lib/gomoku/gomoku.types";
 import { variantName } from "@/lib/gomoku/variantCopy";
 import { describeMoveTime } from "@/lib/history/deadline";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { gameCopy } from "@/components/game/game.constants";
 import { RATING_REFUSAL_DISPLAY, type RatingRefusal } from "@/lib/rating/rateable.constants";
 import { penaltyMeans } from "./penalty";
@@ -33,7 +34,7 @@ export function RulesStatement({
   refusal = null,
   say,
 }: {
-  say: Speaker;
+  say: Say;
   rules: RulesDraft;
   /**
    * Why this game cannot move a rating, when it cannot — so the Ratings row
@@ -65,25 +66,25 @@ export function RulesStatement({
   const variant = rules.variant as RuleVariant;
   const timed = rules.moveTimeMs !== null;
   const said: { label: string; value: string }[] = [
-    { label: say.say("live.sectionRules"), value: variantName(rules.variant, say) },
+    { label: say("live.sectionRules"), value: variantName(rules.variant, say) },
   ];
   // Only where there was a choice, the same rule the form follows.
   if (boardSizesFor(variant).length > 1) {
-    said.push({ label: say.say("live.boardLabel"), value: `${rules.size}×${rules.size}` });
+    said.push({ label: say("live.boardLabel"), value: `${rules.size}×${rules.size}` });
   }
   said.push({
-    label: say.say("live.openingLabel"),
+    label: say("live.openingLabel"),
     value: OPENING_DISPLAY[rules.opening as OpeningRule] === undefined ? rules.opening : openingCopy(rules.opening as OpeningRule, say.locale).label,
   });
   said.push({
     label: GAME_COPY.allowResign.label,
-    value: say.say(rules.allowResign ? "live.allowed" : "live.notAllowed"),
+    value: say(rules.allowResign ? "live.allowed" : "live.notAllowed"),
   });
   said.push({ label: GAME_COPY.moveTime.label, value: describeMoveTime(rules.moveTimeMs, say) });
   if (timed) {
     said.push({
       label: GAME_COPY.clock.label,
-      value: say.say(rules.clockMode === "game" ? "live.clockWholeGame" : "live.clockPerMove"),
+      value: say(rules.clockMode === "game" ? "live.clockWholeGame" : "live.clockPerMove"),
     });
   }
   /*
@@ -95,11 +96,11 @@ export function RulesStatement({
    * verdict, so the short form carries both.
    */
   said.push({
-    label: say.say("live.ratingsLabel"),
+    label: say("live.ratingsLabel"),
     value:
       refusal !== null
-        ? say.say(RATING_REFUSAL_DISPLAY[refusal].short)
-        : say.say(rules.rated ? "live.countsTowards" : "live.friendlyUnaffected"),
+        ? say(RATING_REFUSAL_DISPLAY[refusal].short)
+        : say(rules.rated ? "live.countsTowards" : "live.friendlyUnaffected"),
   });
   if (timed && rules.clockMode !== "game") {
     said.push({ label: GAME_COPY.penalty.label, value: penaltyMeans(rules.timeoutPenalty, say) });
@@ -107,7 +108,7 @@ export function RulesStatement({
 
   return (
     <div className="mt-1 flex flex-col gap-2 border-t border-rule pt-3" data-testid="rules-statement">
-      <p className="text-xs text-muted">{note ?? say.say("live.statementNote")}</p>
+      <p className="text-xs text-muted">{note ?? say("live.statementNote")}</p>
       <dl className="flex flex-col gap-1.5">
         {said.map((row) => (
           <div key={row.label} className="flex min-w-0 items-baseline justify-between gap-3 text-sm">

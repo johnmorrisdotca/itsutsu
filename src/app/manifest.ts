@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 import { appManifest } from "@/lib/app/appManifest";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
 /**
  * The web app manifest, for a phone that adds the site to its home screen.
@@ -19,5 +19,5 @@ import { currentSpeaker } from "@/lib/i18n/currentLocale";
  * which makes it a route that runs per request rather than a file built once.
  */
 export default async function manifest(): Promise<MetadataRoute.Manifest> {
-  return appManifest(await currentSpeaker());
+  return appManifest(await currentTranslations());
 }

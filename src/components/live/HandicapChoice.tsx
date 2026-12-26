@@ -9,7 +9,7 @@ import {
 } from "@/lib/gomoku/gomoku.constants";
 import { handicapCopy, secondStoneLabel } from "@/lib/gomoku/openingCopy";
 import { dottedText, stoneName } from "@/lib/gomoku/seatWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { handicapOffer } from "@/lib/gomoku/handicapOffer";
 import type { Handicap, RuleVariant, Stone } from "@/lib/gomoku/gomoku.types";
 import { Field, Select, Toggle } from "@/components/ui/Controls";
@@ -58,7 +58,7 @@ export function HandicapChoice({
   onChange: (next: Handicap) => void;
   disabled?: boolean;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   const SET_UP_COPY = setUpCopy(say);
   const stone = value.stone;
@@ -118,7 +118,7 @@ export function HandicapChoice({
                   checked={available ? value[rule] : imposed}
                   disabled={disabled || !available}
                   onChange={(next) => (available ? onChange({ ...value, [rule]: next }) : undefined)}
-                  hint={say.sentences([say.say("live.sourceLine", { description: copy.description, from: copy.from }), ...(note !== null ? [note] : [])])}
+                  hint={say.sentences([say("live.sourceLine", { description: copy.description, from: copy.from }), ...(note !== null ? [note] : [])])}
                 />
               </div>
             );

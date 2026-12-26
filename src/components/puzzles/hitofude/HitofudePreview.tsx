@@ -1,8 +1,7 @@
 "use client";
 
 import { useMemo } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { blankLine } from "@/lib/puzzles/hitofude/code";
 import { generateHitofude } from "@/lib/puzzles/hitofude/generate";
 import { puzzleName } from "@/lib/puzzles/puzzleCopy";
@@ -20,7 +19,7 @@ const PREVIEW_SEED = 7;
  * because a board is searched for and that is not the server's work.
  */
 export function HitofudePreview({ size, level }: { size: number; level: PuzzleLevel }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const made = useMemo(() => generateHitofude(size, level, PREVIEW_SEED), [size, level]);
-  return <HitofudeBoard size={size} givens={made.givens} code={blankLine(made.givens, size) ?? ""} readOnly label={say.say("pset.board.pencil", { game: puzzleName(PUZZLE_KINDS.hitofude, say.locale), size: String(size) })} />;
+  return <HitofudeBoard size={size} givens={made.givens} code={blankLine(made.givens, size) ?? ""} readOnly label={say("pset.board.pencil", { game: puzzleName(PUZZLE_KINDS.hitofude, say.locale), size: String(size) })} />;
 }

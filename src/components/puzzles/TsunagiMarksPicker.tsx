@@ -1,11 +1,10 @@
 "use client";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT, PICK_WORD_CHIP } from "@/components/live/picker.constants";
 
 import type { TsunagiSet } from "@/lib/puzzles/tsunagi/levels";
-
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 
 import type { TsunagiFill, TsunagiMarks } from "./puzzles.constants";
@@ -22,9 +21,9 @@ const FILLS: readonly { fill: TsunagiFill; label: PhraseKey; kanji: string }[] =
 
 /** Colours or numbers: two chips, on the set-up screen and beside the board while playing. */
 export function TsunagiMarksPicker({ marks, onChoose }: { marks: TsunagiMarks; onChoose: (next: TsunagiMarks) => void }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   return (
-    <div className="grid basis-full grid-cols-2 gap-1.5 sm:flex sm:basis-auto" role="radiogroup" aria-label={say.say("pmaze.tsunagi.joinBy")} data-testid="tsunagi-marks">
+    <div className="grid basis-full grid-cols-2 gap-1.5 sm:flex sm:basis-auto" role="radiogroup" aria-label={say("pmaze.tsunagi.joinBy")} data-testid="tsunagi-marks">
       {CHOICES.map((each) => (
         <button
           key={each.marks}
@@ -35,7 +34,7 @@ export function TsunagiMarksPicker({ marks, onChoose }: { marks: TsunagiMarks; o
           onClick={() => onChoose(each.marks)}
           data-testid={`tsunagi-marks-${each.marks}`}
         >
-          <Paired en={say.say(each.label)} kanji={each.kanji} kanjiClassName="opacity-70" inReadersLanguage />
+          <Paired en={say(each.label)} kanji={each.kanji} kanjiClassName="opacity-70" inReadersLanguage />
         </button>
       ))}
     </div>
@@ -44,9 +43,9 @@ export function TsunagiMarksPicker({ marks, onChoose }: { marks: TsunagiMarks; o
 
 /** Marbles along every line, or the line alone: two chips, beside Colours and Numbers wherever they are. */
 export function TsunagiFillPicker({ fill, onChoose }: { fill: TsunagiFill; onChoose: (next: TsunagiFill) => void }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   return (
-    <div className="grid basis-full grid-cols-2 gap-1.5 sm:flex sm:basis-auto" role="radiogroup" aria-label={say.say("pmaze.tsunagi.fillWith")} data-testid="tsunagi-fill">
+    <div className="grid basis-full grid-cols-2 gap-1.5 sm:flex sm:basis-auto" role="radiogroup" aria-label={say("pmaze.tsunagi.fillWith")} data-testid="tsunagi-fill">
       {FILLS.map((each) => (
         <button
           key={each.fill}
@@ -57,7 +56,7 @@ export function TsunagiFillPicker({ fill, onChoose }: { fill: TsunagiFill; onCho
           onClick={() => onChoose(each.fill)}
           data-testid={`tsunagi-fill-${each.fill}`}
         >
-          <Paired en={say.say(each.label)} kanji={each.kanji} kanjiClassName="opacity-70" inReadersLanguage />
+          <Paired en={say(each.label)} kanji={each.kanji} kanjiClassName="opacity-70" inReadersLanguage />
         </button>
       ))}
     </div>
@@ -71,9 +70,9 @@ const SETS: readonly { set: TsunagiSet; label: PhraseKey; kanji: string }[] = [
 
 /** Which levels: the classic ones from 4×4 up, or the ones with portals. Two chips, on the set-up screen. */
 export function TsunagiSetPicker({ set, onChoose }: { set: TsunagiSet; onChoose: (next: TsunagiSet) => void }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   return (
-    <div className="flex gap-1.5" role="radiogroup" aria-label={say.say("pmaze.tsunagi.levelsAria")} data-testid="tsunagi-set">
+    <div className="flex gap-1.5" role="radiogroup" aria-label={say("pmaze.tsunagi.levelsAria")} data-testid="tsunagi-set">
       {SETS.map((each) => (
         <button
           key={each.set}
@@ -84,7 +83,7 @@ export function TsunagiSetPicker({ set, onChoose }: { set: TsunagiSet; onChoose:
           onClick={() => onChoose(each.set)}
           data-testid={`tsunagi-set-${each.set}`}
         >
-          <Paired en={say.say(each.label)} kanji={each.kanji} kanjiClassName="opacity-70" inReadersLanguage />
+          <Paired en={say(each.label)} kanji={each.kanji} kanjiClassName="opacity-70" inReadersLanguage />
         </button>
       ))}
     </div>

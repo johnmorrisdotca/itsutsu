@@ -6,7 +6,7 @@ import { useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 
 import { FamilyMark } from "@/components/games/FamilyMark";
 import { GameThumb } from "@/components/games/GameThumb";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { OneName } from "@/components/i18n/OneName";
 import { boardGamesShownIn } from "@/lib/gomoku/families";
 import type { RuleVariant } from "@/lib/gomoku/gomoku.types";
@@ -139,7 +139,7 @@ export function GamePicker({
    * honours it only while that family shows the chosen game and falls back to
    * the game's home otherwise: the open family always holds the chosen game.
    */
-  const speaker = useSpeaker();
+  const speaker = usePageTranslations();
   const [browsing, setBrowsing] = useState<string | null>(null);
   const family = familyShown(value, browsing);
   /*
@@ -234,7 +234,7 @@ export function GamePicker({
       <span aria-hidden="true" className="mb-0.5 hidden text-sm text-ink-soft lg:block">
         {label}
       </span>
-      <div role="tablist" aria-label={speaker.say("live.familiesLabel")} className={FAMILY_TILES}>
+      <div role="tablist" aria-label={speaker("live.familiesLabel")} className={FAMILY_TILES}>
         {shelves.map((entry, at) => {
           const showing = entry.title === opened.title;
           return (
@@ -389,7 +389,7 @@ export function GamePicker({
               <>
                 {" "}
                 <span data-testid="set-up-variant-home">
-                  {speaker.say("setup.alsoUnder", {
+                  {speaker("setup.alsoUnder", {
                     family: speaker.pairName(chosenGuest.home.title, chosenGuest.home.kanji).text,
                   })}
                 </span>

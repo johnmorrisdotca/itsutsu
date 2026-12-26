@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
 import { describeRules, describeSettings } from "./rulesSummary";
@@ -7,9 +8,8 @@ import {
   RATING_REFUSED_WORD,
   type RatingRefusal,
 } from "@/lib/rating/rateable.constants";
-import { speaker } from "@/lib/i18n/i18n";
 
-const say = speaker("en");
+const say = translatorFor("en");
 
 /**
  * The line above a board describes that board.
@@ -150,11 +150,11 @@ describe("describeSettings", () => {
    */
   describe("a game the site cannot rate", () => {
     it("says it will not count, whatever the row's column says", () => {
-      expect(words({}, RATING_REFUSALS.hotSeat)).toContain(say.say(RATING_REFUSED_WORD));
+      expect(words({}, RATING_REFUSALS.hotSeat)).toContain(say(RATING_REFUSED_WORD));
       expect(words({}, RATING_REFUSALS.hotSeat)).not.toContain("Rated");
       // And for every reason, not only the one that found the twelve.
       for (const refusal of Object.values(RATING_REFUSALS)) {
-        expect(words({}, refusal), refusal).toContain(say.say(RATING_REFUSED_WORD));
+        expect(words({}, refusal), refusal).toContain(say(RATING_REFUSED_WORD));
       }
     });
 
@@ -162,11 +162,11 @@ describe("describeSettings", () => {
       // A hot-seat game is not a friendly: see the note on `hotSeat` in
       // rateable.constants.ts. The column reading false does not make it one.
       expect(words({ rated: false }, RATING_REFUSALS.hotSeat)).not.toContain("Friendly");
-      expect(words({ rated: false }, RATING_REFUSALS.hotSeat)).toContain(say.say(RATING_REFUSED_WORD));
+      expect(words({ rated: false }, RATING_REFUSALS.hotSeat)).toContain(say(RATING_REFUSED_WORD));
     });
 
     it("is notable, which a refused rating always is", () => {
-      expect(notable({}, RATING_REFUSALS.onePlayer)).toEqual([say.say(RATING_REFUSED_WORD)]);
+      expect(notable({}, RATING_REFUSALS.onePlayer)).toEqual([say(RATING_REFUSED_WORD)]);
     });
 
     it("leaves a draft alone: with no refusal, the choice is still the answer", () => {
@@ -186,7 +186,7 @@ describe("describeSettings", () => {
        * control, which is the only thing this line has to get right about a
        * draft: what it says must be what will happen.
        */
-      expect(words({ rated: true }, RATING_REFUSALS.hotSeat)).toContain(say.say(RATING_REFUSED_WORD));
+      expect(words({ rated: true }, RATING_REFUSALS.hotSeat)).toContain(say(RATING_REFUSED_WORD));
       expect(words({ rated: true }, RATING_REFUSALS.hotSeat)).not.toContain("Rated");
     });
   });

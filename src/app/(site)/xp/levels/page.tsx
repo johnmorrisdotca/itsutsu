@@ -1,15 +1,14 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import Link from "@/components/ui/Link";
-
 import { Paired } from "@/components/i18n/Paired";
 import { PageTitle } from "@/components/layout/Headings";
 import { Page } from "@/components/layout/Page";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { PANEL_CLASS } from "@/components/ui/ui.constants";
 import { LevelLadder } from "@/components/xp/LevelLadder";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
-import { weave } from "@/lib/i18n/weave";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import { countText } from "@/lib/rating/figures";
 import { LEVEL_MILESTONES, levelLadder } from "@/lib/xp/levelLadder";
 import { levelPath, xpLevelName } from "@/lib/xp/levelNames";
@@ -18,10 +17,10 @@ import { viewerXp } from "@/lib/xp/xpViewer";
 import { xpForBadge } from "@/lib/xp/xpScope";
 
 export async function generateMetadata() {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   return {
-    title: say.say("xp.levels.title"),
-    description: say.say("xp.levels.metaDescription", {
+    title: say("xp.levels.title"),
+    description: say("xp.levels.metaDescription", {
       site: SITE_NAME,
       first: xpLevelName(1, say.locale),
       last: xpLevelName(XP_LEVELS, say.locale),
@@ -51,7 +50,7 @@ export const dynamic = "force-dynamic";
  * array in memory and nothing else. See `xpViewer.ts`.
  */
 export default async function LevelsPage() {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const rungs = levelLadder(say.locale);
   const viewer = await viewerXp();
   const standing = viewer?.standing ?? null;
@@ -63,29 +62,29 @@ export default async function LevelsPage() {
       {/* The leaderboard and the ladder are two halves of one thing, and each
           is the other's way on. See Nothing Is A Dead End. */}
       <PageTitle
-        title={say.say("xp.levels.title")}
+        title={say("xp.levels.title")}
         kanji="段位"
         aside={
           <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
             <Link href="/xp/promotions" className="text-sm underline underline-offset-4" data-testid="to-promotions">
-              <Paired en={say.say("xp.promotions.title")} kanji="昇級" />
+              <Paired en={say("xp.promotions.title")} kanji="昇級" />
             </Link>
             <Link href="/xp" className="text-sm underline underline-offset-4" data-testid="to-leaderboard">
-              <Paired en={say.say("xp.board.metaTitle")} kanji="経験値" />
+              <Paired en={say("xp.board.metaTitle")} kanji="経験値" />
             </Link>
           </div>
         }
       />
       <section className={`${PANEL_CLASS} flex flex-col gap-4`}>
         <p className="text-sm text-muted">
-          {weave(say.say("xp.levels.intro"), {
-            count: countText(XP_LEVELS, say.locale),
-            xp: countText(xpForLevel(XP_LEVELS), say.locale),
-            top: (
+          {say.rich("xp.levels.intro", {
+            count: () => countText(XP_LEVELS, say.locale),
+            xp: () => countText(xpForLevel(XP_LEVELS), say.locale),
+            top: () => (
               <Link href={levelPath(XP_LEVELS)} className="underline underline-offset-4">
                 {xpLevelName(XP_LEVELS, say.locale)}
               </Link>
-            ),
+            )
           })}
         </p>
 
@@ -97,17 +96,17 @@ export default async function LevelsPage() {
            * rather than as a door being shut.
            */
           <p className="text-sm" data-testid="ladder-join">
-            {weave(say.say("xp.levels.guest"), {
-              level: (
+            {say.rich("xp.levels.guest", {
+              level: () => (
                 <Link href={levelPath(1)} className="underline underline-offset-4">
-                  {say.say("xp.standing.levelName", { level: "1", name: xpLevelName(1, say.locale) })}
+                  {say("xp.standing.levelName", { level: "1", name: xpLevelName(1, say.locale) })}
                 </Link>
               ),
-              join: (
+              join: () => (
                 <Link href="/join" className="underline underline-offset-4" data-testid="ladder-join-link">
-                  {say.say("xp.levels.joinLink")}
+                  {say("xp.levels.joinLink")}
                 </Link>
-              ),
+              )
             })}
           </p>
         ) : (
@@ -122,7 +121,7 @@ export default async function LevelsPage() {
           />
         )}
 
-        <p className="text-xs text-muted">{say.say("xp.levels.marked", { marked: LEVEL_MILESTONES.join(", ") })}</p>
+        <p className="text-xs text-muted">{say("xp.levels.marked", { marked: LEVEL_MILESTONES.join(", ") })}</p>
 
         <LevelLadder rungs={rungs} standing={standing?.level ?? null} say={say} />
       </section>
@@ -150,7 +149,7 @@ function YourRung({
   into: number;
   span: number;
   toNext: number;
-  say: Speaker;
+  say: Say;
 }) {
   const top = level >= XP_LEVELS;
   return (
@@ -160,29 +159,29 @@ function YourRung({
       data-level={level}
     >
       <p className="text-sm">
-        {weave(say.say("xp.levels.youAre"), {
-          level: (
+        {say.rich("xp.levels.youAre", {
+          level: () => (
             <Link href={levelPath(level)} className="font-semibold underline underline-offset-4">
-              {say.say("xp.standing.levelName", { level: String(level), name: xpLevelName(level, say.locale) })}
+              {say("xp.standing.levelName", { level: String(level), name: xpLevelName(level, say.locale) })}
             </Link>
           ),
-          xp: countText(xp, say.locale),
-          rest: top ? (
+          xp: () => countText(xp, say.locale),
+          rest: () => top ? (
             <span className="text-muted">
-              {say.say("xp.levels.topOfLadder", { top: xpLevelName(XP_LEVELS, say.locale) })}
+              {say("xp.levels.topOfLadder", { top: xpLevelName(XP_LEVELS, say.locale) })}
             </span>
           ) : (
             <span className="text-muted">
-              {weave(say.say("xp.levels.moreReaches"), {
-                count: countText(toNext, say.locale),
-                next: (
+              {say.rich("xp.levels.moreReaches", {
+                count: () => countText(toNext, say.locale),
+                next: () => (
                   <Link href={levelPath(level + 1)} className="underline underline-offset-4">
                     {xpLevelName(level + 1, say.locale)}
                   </Link>
-                ),
+                )
               })}
             </span>
-          ),
+          )
         })}
       </p>
       {top ? null : (
@@ -191,7 +190,7 @@ function YourRung({
         <div
           className="h-1.5 w-full overflow-hidden rounded-full bg-rule"
           role="img"
-          aria-label={say.say("xp.levels.progress", { into: countText(into, say.locale), span: countText(span, say.locale), level: String(level) })}
+          aria-label={say("xp.levels.progress", { into: countText(into, say.locale), span: countText(span, say.locale), level: String(level) })}
         >
           <div
             className="h-full rounded-full bg-moss"

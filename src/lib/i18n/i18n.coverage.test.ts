@@ -3,9 +3,10 @@ import { describe, expect, it } from "vitest";
 
 import { COPY_LOCALES, WAITING_LOCALES } from "./copyLocale";
 import { OFFERED_LOCALES, languageOptions, speaks } from "./dictionaries";
-import { DICTIONARIES } from "./dictionaries.review";
-import { placeholdersIn, speaker } from "./i18n";
-import { DEFAULT_LOCALE, LOCALES, LOCALE_LIST, PHRASES, PHRASE_KEYS } from "./i18n.constants";
+import { createTranslator } from "next-intl";
+import { english, reviewedMessages } from "./messageReview";
+import { flatMessages, messageTree, placeholdersIn } from "./messageFiles";
+import { DEFAULT_LOCALE, LOCALES, LOCALE_LIST } from "./i18n.constants";
 import { renderedSource, withoutComments } from "./rendered";
 
 /**
@@ -29,6 +30,9 @@ import { renderedSource, withoutComments } from "./rendered";
  * a Japanese speaker. The gate proves the shape, never the wording — see
  * `japanese.coverage.test.ts`, which is about exactly that distinction.
  */
+
+const PHRASE_KEYS = Object.keys(english);
+const DICTIONARIES = Object.fromEntries(COPY_LOCALES.map((locale) => [locale, reviewedMessages(locale).text]));
 
 describe("every language the site names", () => {
   it.each(LOCALE_LIST)("%s says what it calls itself", (locale) => {
@@ -111,15 +115,20 @@ describe.each(COPY_LOCALES)("%s, as a language the site is worded in", (locale) 
    */
   it("keeps every name the English sentence was going to fill in", () => {
     for (const key of PHRASE_KEYS) {
-      const wanted = [...placeholdersIn(PHRASES[key])].sort();
+      const wanted = [...placeholdersIn(english[key])].sort();
       const got = [...placeholdersIn(dictionary?.[key] ?? "")].sort();
       expect(got, `${locale} changed the placeholders in ${key}`).toEqual(wanted);
     }
   });
 
   it("can be spoken without throwing", () => {
-    const say = speaker(locale);
-    for (const key of PHRASE_KEYS) expect(say.say(key)).toBeTypeOf("string");
+    const tree = messageTree(locale);
+    const t = createTranslator({ locale, messages: tree as Record<string, string>, onError: (error) => { throw error; } });
+    for (const [key, text] of flatMessages(tree)) {
+      const vars = Object.fromEntries(placeholdersIn(text).map((name) => [name, name]));
+      const marks = Object.fromEntries([...text.matchAll(/<([\w-]+)>/g)].map((match) => [match[1]!, (content: string) => content]));
+      expect(t.markup(key, { ...vars, ...marks, quantity: 2 }), key).toBeTypeOf("string");
+    }
   });
 });
 
@@ -179,7 +188,7 @@ describe("the English catalogue", () => {
       ).toBe(false);
     }
     // And a real call site still counts, or the gate would fail on everything.
-    expect(withoutComments(`say.say("${key}")`)).toContain(`"${key}"`);
+    expect(withoutComments(`say("${key}")`)).toContain(`"${key}"`);
   });
 
   it("names every phrase in kebab-free dotted sections", () => {
@@ -187,7 +196,7 @@ describe("the English catalogue", () => {
   });
 
   it("has nothing blank in it", () => {
-    for (const key of PHRASE_KEYS) expect(PHRASES[key].trim()).not.toBe("");
+    for (const key of PHRASE_KEYS) expect(english[key].trim()).not.toBe("");
   });
 
   /*
@@ -198,8 +207,8 @@ describe("the English catalogue", () => {
    */
   it("holds no phrase that is the site's own name", () => {
     for (const key of PHRASE_KEYS) {
-      expect(PHRASES[key]).not.toContain("Itsutsu");
-      expect(PHRASES[key]).not.toContain("五つ");
+      expect(english[key]).not.toContain("Itsutsu");
+      expect(english[key]).not.toContain("五つ");
     }
   });
 });

@@ -1,3 +1,5 @@
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import { PlayerName } from "@/components/players/PlayerName";
 import Link from "@/components/ui/Link";
 
@@ -5,8 +7,8 @@ import { RowMenu } from "@/components/ui/RowMenu";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG, RAISED_LINK, STRETCHED_HOST } from "@/components/ui/ui.constants";
 import { STONES, STONE_DISPLAY } from "@/lib/gomoku/gomoku.constants";
 import { seatName, stoneName } from "@/lib/gomoku/seatWords";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import { matchPath } from "@/lib/gomoku/slugs";
 import { STALE_AFTER_DAYS, type MyGame } from "@/lib/history/myGames";
 import { myGamesCopy } from "./mine.copy";
@@ -34,13 +36,13 @@ import { GAME_RESULT_DISPLAY } from "@/lib/history/gameHistory.constants";
  */
 
 /** A rating change as a figure with its sign and its word, green for up and red for down. */
-function RatingChange({ change, say }: { change: number; say: Speaker }) {
+function RatingChange({ change, say }: { change: number; say: Say }) {
   return (
     <span className="text-right leading-tight" data-testid="game-rating-change" data-change={change}>
       <span className={`block font-mono text-base font-semibold tabular-nums ${change > 0 ? "text-moss" : change < 0 ? "text-shu" : ""}`}>
         {change > 0 ? `+${change}` : change < 0 ? `−${-change}` : "±0"}
       </span>
-      <span className="block text-[0.6rem] tracking-wide text-muted uppercase">{say.say("players.colRating")}</span>
+      <span className="block text-[0.6rem] tracking-wide text-muted uppercase">{say("players.colRating")}</span>
     </span>
   );
 }
@@ -52,19 +54,19 @@ function tagOf(tags: ReadonlyMap<string, NameTag>, memberId: string | null): Nam
 
 /** "3 days ago", the way a list of games reads it, and a list of puzzles solved. */
 /** A colour as the reader's language says it, with the kanji beside it for a reader of English: "Black 黒", "黒". */
-function colourWords(seat: "black" | "white", say: Speaker): string {
+function colourWords(seat: "black" | "white", say: Say): string {
   const shown = say.pairName(stoneName(say, seat), STONE_DISPLAY[seat].kanji);
   return shown.kanji === null ? shown.text : `${shown.text} ${shown.kanji}`;
 }
 
-export function ago(iso: string, now: Date, say: Speaker): string {
+export function ago(iso: string, now: Date, say: Say): string {
   const minutes = Math.max(0, Math.round((now.getTime() - new Date(iso).getTime()) / 60_000));
-  if (minutes < 1) return say.say("mine.agoNow");
-  if (minutes < 60) return say.say("mine.agoMinutes", { count: say.number(minutes) });
+  if (minutes < 1) return say("mine.agoNow");
+  if (minutes < 60) return say("mine.agoMinutes", { count: say.number(minutes) });
   const hours = Math.round(minutes / 60);
-  if (hours < 24) return say.say("mine.agoHours", { count: say.number(hours) });
+  if (hours < 24) return say("mine.agoHours", { count: say.number(hours) });
   const days = Math.round(hours / 24);
-  return days === 1 ? say.say("mine.agoYesterday") : say.say("mine.agoDays", { count: say.number(days) });
+  return days === 1 ? say("mine.agoYesterday") : say("mine.agoDays", { count: say.number(days) });
 }
 
 export async function Row({
@@ -81,7 +83,7 @@ export async function Row({
   /** Whether the reader has starred this finished game (`favourites.ts`); null where no star is offered. */
   starred?: boolean | null;
 }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const MY_GAMES_COPY = myGamesCopy(say);
   const { game, seat, group, offer, offerSide } = item;
   const black = game.blackName.trim() || seatName(say, "one");
@@ -143,7 +145,7 @@ export async function Row({
         says so in words — Your move, or Open: the owner's "you play your move, then
         the next game opens up" starts with seeing which rows are doors.
       */}
-      <Link href={href} data-card-link="" className="absolute inset-0 rounded-lg" aria-label={say.say("mine.rowAria", { black, white })} />
+      <Link href={href} data-card-link="" className="absolute inset-0 rounded-lg" aria-label={say("mine.rowAria", { black, white })} />
       {/*
         The board, so the queue can be scanned rather than read. The owner: "it's
         all just text. very ugly and hard to scan." A Reversi board and a
@@ -165,7 +167,7 @@ export async function Row({
         {named ? (
           <span className="truncate font-medium">
             <PlayerName name={game.blackName} memberId={game.blackMemberId} fallback={seatName(say, "one")} linkable={named} className={RAISED_LINK} tag={tagOf(tags, game.blackMemberId)} />
-            <span className="px-1 text-muted">{say.say("players.versus")}</span>
+            <span className="px-1 text-muted">{say("players.versus")}</span>
             <PlayerName name={game.whiteName} memberId={game.whiteMemberId} fallback={seatName(say, "two")} linkable={named} className={RAISED_LINK} tag={tagOf(tags, game.whiteMemberId)} />
           </span>
         ) : (
@@ -194,7 +196,7 @@ export async function Row({
               <GameName variant={game.variant} raised /> ·{" "}
             </>
           ) : null}
-          {boardWords(game.variant, game.size, say)} · {say.count("count.move", game.moveCount)} ·{" "}
+          {boardWords(game.variant, game.size, say)} · {say("count.move", { ...countValues(say.locale, game.moveCount) })} ·{" "}
           {/*
             "you WOULD be white" on an offer, because you are not in it yet.
             The colour is the fact a reader most wants before answering — a
@@ -203,7 +205,7 @@ export async function Row({
           */}
           {named ? (
             <>
-              {say.say(offer === "offered" && offerSide === "to-me" ? "mine.rowWould" : group === "finished" ? "mine.rowWere" : "mine.rowAre", { colour: colourWords(seat, say) })} ·{" "}
+              {say(offer === "offered" && offerSide === "to-me" ? "mine.rowWould" : group === "finished" ? "mine.rowWere" : "mine.rowAre", { colour: colourWords(seat, say) })} ·{" "}
             </>
           ) : null}
           {ago(item.since, now, say)}
@@ -261,7 +263,7 @@ export async function Row({
         {earned !== undefined ? (
           <span className="text-right leading-tight" data-testid="game-xp-earned" data-xp={earned}>
             <span className="block font-mono text-base font-semibold tabular-nums">+{say.number(earned)}</span>
-            <span className="block text-[0.6rem] tracking-wide text-muted uppercase">{say.say("players.colXp")}</span>
+            <span className="block text-[0.6rem] tracking-wide text-muted uppercase">{say("players.colXp")}</span>
           </span>
         ) : null}
         {item.stale ? (

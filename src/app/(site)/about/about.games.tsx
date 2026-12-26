@@ -1,6 +1,6 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { Fragment } from "react";
 
-import type { Speaker } from "@/lib/i18n/i18n";
 import { familyBlurb } from "@/lib/gomoku/familyCopy";
 import { FamilyMark } from "@/components/games/FamilyMark";
 import { FigureTable as Table } from "@/components/about/FigureTable";
@@ -53,9 +53,9 @@ const NOT_A_LINE = RULE_VARIANT_LIST.filter((variant) => {
   return spec.flips || spec.camps || spec.connects || spec.checkers || spec.go || spec.chineseCheckers;
 }).length;
 
-const families = (say: Speaker) => (
+const families = (say: Say) => (
   <Table
-    head={[say.say("about.catalogue.headFamily"), say.say("about.catalogue.headGames"), say.say("about.catalogue.headDecides")]}
+    head={[say("about.catalogue.headFamily"), say("about.catalogue.headGames"), say("about.catalogue.headDecides")]}
     rows={GAME_FAMILIES.map((family) => [
       <span key={family.key} className="flex items-center gap-2">
         <FamilyMark family={family.title} size="small" />
@@ -69,20 +69,20 @@ const families = (say: Speaker) => (
         {familyBlurb(family, say.locale)}
       </span>,
     ])}
-    caption={say.say("about.catalogue.families", { families: String(GAME_FAMILIES.length) })}
+    caption={say("about.catalogue.families", { families: String(GAME_FAMILIES.length) })}
   />
 );
 
 /** The sizes a puzzle is offered at: "5×5 up to 9×9", or "4×4, 6×6, 8×8". */
-function puzzleSizes(say: Speaker, sizes: readonly number[]): string {
+function puzzleSizes(say: Say, sizes: readonly number[]): string {
   return sizes.length > 3
-    ? say.say("about.catalogue.sizesRange", { from: String(sizes[0]!), to: String(sizes.at(-1)!) })
+    ? say("about.catalogue.sizesRange", { from: String(sizes[0]!), to: String(sizes.at(-1)!) })
     : say.list(sizes.map((side) => `${side}×${side}`));
 }
 
-export const catalogueSection = (say: Speaker): AboutSection => ({
+export const catalogueSection = (say: Say): AboutSection => ({
   id: "catalogue",
-  title: say.say("about.catalogue.title"),
+  title: say("about.catalogue.title"),
   chapter: ABOUT_CHAPTERS.games,
   kanji: "目録",
   paragraphs: [

@@ -16,7 +16,7 @@ import { HandicapChoice } from "./HandicapChoice";
 import { HeadStartChoice } from "./HeadStartChoice";
 import { OpponentChoice } from "./OpponentChoice";
 import { ANYONE, RANDOM_COMPUTER, againstFromAddress, idIn, valueFor, whoIs } from "./opponentOptions";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BeginBar } from "./BeginBar";
 import { BoardPreview } from "./BoardPreview";
 import { DEFAULT_APPEARANCE, STONE_SETS } from "@/components/board/Board.constants";
@@ -151,7 +151,7 @@ export function SetUpGame({
   /** Why the address could not be honoured, when it could not. */
   problem?: string | null;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   /*
    * EVERY CHOICE STARTS FROM THE ADDRESS AND IS WRITTEN BACK TO IT. The owner: "We
    * need Memory when viewing Gaming pages... a refresh loses the Checkers
@@ -402,7 +402,7 @@ export function SetUpGame({
           disabled={busy}
           showOpen={false}
           showVariant={chooseGame}
-          variantLabel={say.say("live.gameLabel")}
+          variantLabel={say("live.gameLabel")}
           chooser={RULES_CHOOSERS.pictures}
           positionFixed={fork !== null}
           preview={<BoardPreview rules={settled} appearance={{ ...appearance, felt }} onFelt={chooseFelt} position={fork?.position ?? null} />}

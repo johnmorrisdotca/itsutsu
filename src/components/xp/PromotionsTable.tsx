@@ -1,3 +1,4 @@
+import { countValues } from "@/lib/i18n/formats";
 import { PlayerName } from "@/components/players/PlayerName";
 import { CELL, HEAD, ROW_CLASS, TABLE_CLASS, TABLE_HEAD_CLASS } from "@/components/players/PlayerRecord";
 import { promotionsCursor } from "@/lib/xp/promotions";
@@ -38,13 +39,13 @@ export function PromotionsTable({ items, creditFrom, viewerId, viewerZone, empty
         <thead className={TABLE_HEAD_CLASS}>
           <tr>
             <th className={HEAD} scope="col">
-              {say.say("xp.col.member")}
+              {say("xp.col.member")}
             </th>
             <th className={HEAD} scope="col">
-              {say.say("xp.promotions.levelUp")}
+              {say("xp.promotions.levelUp")}
             </th>
             <th className={HEAD} scope="col">
-              {say.say("xp.promotions.when")}
+              {say("xp.promotions.when")}
             </th>
           </tr>
         </thead>
@@ -71,8 +72,8 @@ export function PromotionsTable({ items, creditFrom, viewerId, viewerZone, empty
                   data-to={promotion.to}
                 >
                   <td className="py-1.5 pr-3">
-                    <PlayerName name={promotion.name} memberId={promotion.memberId} fallback={say.say("xp.unnamed")} tag={withoutLevel(tags.get(promotion.memberId))} />
-                    {you ? <span className="ml-2 text-[0.65rem] tracking-wide text-moss uppercase">{say.say("xp.you")}</span> : null}
+                    <PlayerName name={promotion.name} memberId={promotion.memberId} fallback={say("xp.unnamed")} tag={withoutLevel(tags.get(promotion.memberId))} />
+                    {you ? <span className="ml-2 text-[0.65rem] tracking-wide text-moss uppercase">{say("xp.you")}</span> : null}
                   </td>
                   <td className="py-1.5 pr-3">
                     <span className="inline-flex flex-wrap items-baseline gap-x-2">
@@ -80,13 +81,13 @@ export function PromotionsTable({ items, creditFrom, viewerId, viewerZone, empty
                       <span aria-hidden className="text-muted">
                         →
                       </span>
-                      <span className="sr-only">{say.say("xp.promotions.to")}</span>
+                      <span className="sr-only">{say("xp.promotions.to")}</span>
                       <LevelName level={promotion.to} testId="promotion-to" />
                     </span>
                     {/* One award over several rungs is one line, and it says how many. */}
                     {climbed > 1 ? (
                       <span className="ml-2 text-xs text-muted" data-testid="promotion-several">
-                        {say.say("xp.promotions.several", { levels: say.count("count.level", climbed) })}
+                        {say("xp.promotions.several", { levels: say("count.level", { ...countValues(say.locale, climbed) }) })}
                       </span>
                     ) : null}
                   </td>
@@ -98,13 +99,13 @@ export function PromotionsTable({ items, creditFrom, viewerId, viewerZone, empty
                     </time>
                     {promotion.imported ? (
                       <span className="block text-xs" data-testid="promotion-imported">
-                        {say.say("xp.promotions.imported", {
-                          sites: creditFrom.get(promotionsCursor(promotion)) ?? say.say("xp.promotions.otherSites"),
+                        {say("xp.promotions.imported", {
+                          sites: creditFrom.get(promotionsCursor(promotion)) ?? say("xp.promotions.otherSites"),
                         })}
                       </span>
                     ) : promotion.paidLater !== null ? (
                       <span className="block text-xs" data-testid="promotion-backfilled">
-                        {say.say("xp.promotions.backfilled", { day: promotion.paidLater })}
+                        {say("xp.promotions.backfilled", { day: promotion.paidLater })}
                       </span>
                     ) : null}
                   </td>

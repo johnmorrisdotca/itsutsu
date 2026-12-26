@@ -1,4 +1,4 @@
-import type { Speaker } from "../i18n/i18n";
+import type { Say } from "@/lib/i18n/messages.types";
 
 import type { MosaicPick } from "./mosaic.constants";
 
@@ -26,5 +26,5 @@ export type MosaicPicture = {
   height: number;
   title: MosaicTitle;
   /** The language of the words drawn in the title bar; English where nobody says. */
-  say?: Speaker;
+  say?: Say;
 };

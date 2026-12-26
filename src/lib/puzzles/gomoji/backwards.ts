@@ -1,4 +1,5 @@
-import { speaker, type Speaker } from "../../i18n/i18n";
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import { DEFAULT_LOCALE } from "../../i18n/i18n.constants";
 import type { PuzzleKind } from "../puzzles.types";
 import { kanaWordsOf } from "../gomojiKana/kanaWords";
@@ -90,18 +91,18 @@ export function brokenHold(keep: BackwardsKeep, next: string): BrokenHold | null
 }
 
 /** Why a guess may not follow, in words, or null when it may. */
-export function breaksKeep(keep: BackwardsKeep, next: string, say: Speaker = speaker(DEFAULT_LOCALE)): string | null {
+export function breaksKeep(keep: BackwardsKeep, next: string, say: Say = translatorFor(DEFAULT_LOCALE)): string | null {
   const broken = brokenHold(keep, next);
   if (broken === null) return null;
   switch (broken.code) {
     case "chk.hold.played":
-      return say.say("pword.hold.played", broken.values);
+      return say("pword.hold.played", broken.values);
     case "chk.hold.stay":
-      return say.say("pword.hold.stay", { ordinal: ordinalIn(broken.values.place, say), unit: broken.values.unit });
+      return say("pword.hold.stay", { ordinal: ordinalIn(broken.values.place, say), unit: broken.values.unit });
     case "chk.hold.use":
-      return say.say("pword.hold.use", broken.values);
+      return say("pword.hold.use", broken.values);
     case "chk.hold.grey":
-      return say.say("pword.hold.grey", broken.values);
+      return say("pword.hold.grey", broken.values);
   }
 }
 
@@ -113,7 +114,7 @@ const show = (unit: string) => unit.toUpperCase();
  * and no letter shown grey typed again. The hidden word always keeps to it,
  * so a player is never left with no guess at all: only, at the last, with it.
  */
-export function breaksBackwardsRule(kind: PuzzleKind, guesses: readonly string[], word: string, next: string, say: Speaker = speaker(DEFAULT_LOCALE)): string | null {
+export function breaksBackwardsRule(kind: PuzzleKind, guesses: readonly string[], word: string, next: string, say: Say = translatorFor(DEFAULT_LOCALE)): string | null {
   return breaksKeep(backwardsKeep(kind, guesses, word), next, say);
 }
 

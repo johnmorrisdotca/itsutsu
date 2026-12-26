@@ -1,10 +1,9 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { RevealOnMount } from "@/components/ui/RevealOnMount";
 import { country } from "@johnmorrisdotca/kuni";
 import { useCallback, useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
 import { ResultMark } from "@/components/game/ResultMark";
 import Link from "@/components/ui/Link";
@@ -33,7 +32,7 @@ import { KuniateRows } from "./kuniate/KuniateRows";
  * own, in the browser only (`PuzzlePlay`): Kuni's lists and each country's outline are this game's to fetch, and no other puzzle carries them.
  */
 export function KuniateSolve({ puzzle, hasAccount, race = null, resumed = null }: { puzzle: Puzzle; hasAccount: boolean; race?: SolveRace | null; resumed?: ResumedRun | null }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const hydrated = useHydrated();
   const { kind, size, level, seed, givens } = puzzle;
   const hidden = readQuestion(givens, size) ?? "";
@@ -71,39 +70,39 @@ export function KuniateSolve({ puzzle, hasAccount, race = null, resumed = null }
       <KuniateRows guesses={guesses} hidden={hidden} />
       {done === null ? (
         <span className="min-h-5 text-sm text-muted" data-testid="kuniate-said" aria-live="polite">
-          {say.count("pword.kuniate.left", KUNIATE_GUESS_COUNT - guesses.length)}
+          {say("pword.kuniate.left", { ...countValues(say.locale, KUNIATE_GUESS_COUNT - guesses.length) })}
         </span>
       ) : (
         <p className={`${SELECTABLE} text-base`} data-testid="kuniate-answer">
           <strong data-testid="kuniate-was">{answerName}</strong>
-          {capital === undefined ? null : ` · ${say.say("pword.kuniate.capitalIs", { capital })}`}
+          {capital === undefined ? null : ` · ${say("pword.kuniate.capitalIs", { capital })}`}
         </p>
       )}
       {done === null ? null : done.outOfGuesses === true ? (
         <RevealOnMount className={`${SELECTABLE} flex flex-col gap-2`} data-testid="word-out">
           <p className="text-base" data-testid={done.outOfTime ? "puzzle-out-of-time" : undefined}>
             <ResultMark kind="failure" className="mr-1.5" />
-            {done.outOfTime ? <Paired en={say.say("puzzle.outcome.outOfTime")} kanji="時間切れ" /> : say.say("pword.out.guesses", { rows: String(KUNIATE_GUESS_COUNT) })}
+            {done.outOfTime ? <Paired en={say("puzzle.outcome.outOfTime")} kanji="時間切れ" /> : say("pword.out.guesses", { rows: String(KUNIATE_GUESS_COUNT) })}
           </p>
           {hasAccount && race === null ? (
             <p className="text-xs text-muted" data-testid="word-kept">
-              {done.paid !== null && done.paid.points > 0 ? say.say("pword.out.playedOutPaid", { points: String(done.paid.points) }) : ""}
-              {say.say("pword.out.keptBefore")}
+              {done.paid !== null && done.paid.points > 0 ? say("pword.out.playedOutPaid", { points: String(done.paid.points) }) : ""}
+              {say("pword.out.keptBefore")}
               {say.pairsWithKanji ? " " : ""}
               <Link href={viewHref("completed")} className="underline">
-                {say.say("puzzle.done.keptLink")}
+                {say("puzzle.done.keptLink")}
               </Link>
               {say.pairsWithKanji ? " " : ""}
-              {say.say("pword.out.keptAfter")}
+              {say("pword.out.keptAfter")}
             </p>
           ) : null}
           <div className="flex flex-wrap gap-2" data-testid="puzzle-way-on">
             <Link href={joinQuery(playPath(kind), puzzleQuery({ size, level, seed: null, checks: null, hints: false, clock }))} className={`${BUTTON_BASE} ${BUTTON_STRONG}`} data-testid="word-another">
-              {say.say("pword.kuniate.another")}
+              {say("pword.kuniate.another")}
             </Link>
             <PuzzleWayBack kind={kind} />
           </div>
-          <PuzzleWallpaper puzzle={puzzle} result={say.say("pword.out.guesses", { rows: String(KUNIATE_GUESS_COUNT) })} />
+          <PuzzleWallpaper puzzle={puzzle} result={say("pword.out.guesses", { rows: String(KUNIATE_GUESS_COUNT) })} />
         </RevealOnMount>
       ) : (
         <SolveDone puzzle={puzzle} done={done} hasAccount={hasAccount} race={race} checks={null} />

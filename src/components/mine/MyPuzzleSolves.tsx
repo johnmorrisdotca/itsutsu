@@ -1,7 +1,8 @@
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import Link from "@/components/ui/Link";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
 import { solveHelpWords } from "@/lib/puzzles/solveHelp";
 import { GameName } from "@/components/games/GameName";
 import { GameThumb } from "@/components/games/GameThumb";
@@ -25,15 +26,15 @@ import { puzzleOutcome } from "@/lib/puzzles/puzzleOutcome";
 const TAKEN_UNIT = { guesses: "pset.mine.unitGuesses", swaps: "pset.mine.unitSwaps", moves: "pset.mine.unitMoves" } as const;
 
 /** The help a solve took, in words: "no help", "2 checks", "1 check, 1 hint". Nothing where it was never recorded. */
-function helpWords(solve: MySolve, say: Speaker): string | null {
+function helpWords(solve: MySolve, say: Say): string | null {
   if (solve.checksUsed === null && solve.hintsUsed === null && solve.helped === null) return null;
   const parts = [
     solve.helped === null ? null : solveHelpWords(solve.helped, say),
-    solve.checksUsed ? say.count("puzzle.count.check", solve.checksUsed) : null,
+    solve.checksUsed ? say("puzzle.count.check", { ...countValues(say.locale, solve.checksUsed) }) : null,
     // A word's one help is its Head start, kept as a hint (`headStart.ts`), and said as what it was.
     hintsWords(solve.kind, solve.level, solve.hintsUsed, say)?.toLowerCase() ?? null,
   ].filter((part) => part !== null);
-  return parts.length === 0 ? say.say("pset.mine.noHelp") : parts.join(!say.spacesBetweenWords ? "、" : ", ");
+  return parts.length === 0 ? say("pset.mine.noHelp") : parts.join(!say.spacesBetweenWords ? "、" : ", ");
 }
 
 /**
@@ -44,7 +45,7 @@ function helpWords(solve: MySolve, say: Speaker): string | null {
  * puzzle as it ended.
  */
 export async function PuzzleSolveRow({ solve, now }: { solve: MySolve; now: Date }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const help = helpWords(solve, say);
   const ended = puzzleOutcome(solve.kind, solve.solved, solve.clock !== "none", solve.guesses, say);
   return (
@@ -54,7 +55,7 @@ export async function PuzzleSolveRow({ solve, now }: { solve: MySolve; now: Date
         href={mySolvePath(solve.kind, solve.id)}
         data-card-link=""
         className="absolute inset-0 rounded-lg"
-        aria-label={say.say("pset.mine.openSolve", { name: puzzleName(solve.kind, say.locale), ago: ago(solve.finishedAt.toISOString(), now, say) })}
+        aria-label={say("pset.mine.openSolve", { name: puzzleName(solve.kind, say.locale), ago: ago(solve.finishedAt.toISOString(), now, say) })}
         data-testid="puzzle-solved-open"
       />
       <GameThumb variant={solve.kind} size="small" />
@@ -67,17 +68,17 @@ export async function PuzzleSolveRow({ solve, now }: { solve: MySolve; now: Date
           <ResultMark kind={ended.mark} className="mr-1" />
           <span data-testid="puzzle-solved-outcome">{ended.words}</span> · {sizeWordIn(solve.size, solve.kind, say)} ·{" "}
           {levelLabel(solve.level, say.locale)} · {clockText(solve.elapsedMs)}
-          {solve.guesses === null || !solve.solved ? "" : ` · ${guessesText(solve.guesses)} ${say.say(TAKEN_UNIT[solve.guesses.unit ?? "guesses"])}`}
+          {solve.guesses === null || !solve.solved ? "" : ` · ${guessesText(solve.guesses)} ${say(TAKEN_UNIT[solve.guesses.unit ?? "guesses"])}`}
           {help === null ? "" : ` · ${help}`}
           {clockWord(solve.clock, say) === "" ? "" : ` · ${clockWord(solve.clock, say)}`}
-          {solve.raceId === null ? "" : ` · ${say.say("pset.rec.race")}`} · {ago(solve.finishedAt.toISOString(), now, say)}
+          {solve.raceId === null ? "" : ` · ${say("pset.rec.race")}`} · {ago(solve.finishedAt.toISOString(), now, say)}
         </span>
       </span>
       <span className="ml-auto flex shrink-0 items-center gap-2">
         {/* The score, large, where a game's row keeps its controls: the number this row is for. */}
         <span className="flex flex-col items-end leading-none" data-testid="puzzle-solved-points">
           <span className="text-lg font-semibold tabular-nums">{solve.points}</span>
-          <span className="text-[0.65rem] tracking-wide text-muted uppercase">{say.say("pset.mine.points")}</span>
+          <span className="text-[0.65rem] tracking-wide text-muted uppercase">{say("pset.mine.points")}</span>
         </span>
         <CardArrow />
       </span>

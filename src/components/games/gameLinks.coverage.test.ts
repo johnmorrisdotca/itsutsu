@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 import { describe, expect, it } from "vitest";
 
-import { PHRASES } from "@/lib/i18n/i18n.constants";
+import { english as PHRASES } from "@/lib/i18n/messageReview";
 
 // What a comment is, where a game is named, and what a control is: shared with gamePictures.coverage.test.ts.
 import { PAIRED_NAME, code, inside, insideControl, isGameName, namesPrinted } from "./sourceScan";

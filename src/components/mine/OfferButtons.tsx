@@ -2,11 +2,10 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-
 import { Paired } from "@/components/i18n/Paired";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG } from "@/components/ui/ui.constants";
 import { OFFER_ACTIONS, type OfferAction } from "@/lib/history/offers.types";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { myGamesCopy } from "./mine.copy";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 import { refusalOr } from "@/lib/api/refusalText";
@@ -70,7 +69,7 @@ export function OfferButtons({
     }
   }
 
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const copy = myGamesCopy(say).offer;
   return (
     <span className="flex flex-col items-end gap-1" data-testid="offer-buttons" {...readyMark(useHydrated())}>

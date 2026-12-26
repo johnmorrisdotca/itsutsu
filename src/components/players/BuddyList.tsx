@@ -1,3 +1,4 @@
+import { countValues } from "@/lib/i18n/formats";
 import Link from "@/components/ui/Link";
 
 import { gamesHref } from "@/components/games/GameCount";
@@ -6,8 +7,8 @@ import { ChallengeButton } from "@/components/mine/ChallengeButton";
 import { RecencyLegend, RecencyMark } from "@/components/mine/Recency";
 import { PlayerName } from "@/components/players/PlayerName";
 import { MEMBER_KINDS } from "@/lib/auth/memberKind";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import { weave } from "@/lib/i18n/weave";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import { nameTagsOf } from "@/lib/xp/nameTagsOf";
 import { RowActions } from "@/components/ui/Controls";
 import { RAISED_LINK } from "@/components/ui/ui.constants";
@@ -36,7 +37,7 @@ import { gamesWithEach } from "@/lib/social/buddyGames";
  * and both linking to those games rather than printing a number and stopping.
  */
 export async function BuddyList({ memberId }: { memberId: string }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const [buddies, games] = await Promise.all([fetchBuddies(memberId), gamesWithEach(memberId)]);
   // The flag, badge and level beside each name, as on the members list, in one read for the page.
   const tags = await nameTagsOf(buddies.map((buddy) => buddy.id));
@@ -51,12 +52,12 @@ export async function BuddyList({ memberId }: { memberId: string }) {
     return (
       <div className="flex flex-col gap-3" data-testid="buddy-list">
         <p className="text-sm text-muted">
-          {weave(say.say("players.buddyEmpty"), {
-            link: (
+          {say.rich("players.buddyEmpty", {
+            link: () => (
               <Link href="/players" className="underline underline-offset-4">
-                {say.say("players.membersList")}
+                {say("players.membersList")}
               </Link>
-            ),
+            )
           })}
         </p>
       </div>
@@ -65,7 +66,7 @@ export async function BuddyList({ memberId }: { memberId: string }) {
 
   return (
     <div className="flex flex-col gap-3" data-testid="buddy-list">
-      <p className="text-sm text-muted">{say.count("players.buddyCount", buddies.length)}</p>
+      <p className="text-sm text-muted">{say("players.buddyCount", { ...countValues(say.locale, buddies.length) })}</p>
       {/*
         The table's size and the table's name: the owner, 2026-09-26, "Buddies has
         totally different name formatting. Larger font and no flags etc..."
@@ -86,7 +87,7 @@ export async function BuddyList({ memberId }: { memberId: string }) {
               </span>
               <span className="text-xs text-muted">
                 {buddy.city}
-                {buddy.localTime !== null ? `${buddy.city ? " · " : ""}${say.say("players.localThere", { time: buddy.localTime })}` : ""}
+                {buddy.localTime !== null ? `${buddy.city ? " · " : ""}${say("players.localThere", { time: buddy.localTime })}` : ""}
               </span>
               {/*
                 A NUMBER ABOUT GAMES LEADS TO EXACTLY THOSE GAMES. The figure
@@ -98,14 +99,14 @@ export async function BuddyList({ memberId }: { memberId: string }) {
               */}
               <span className="text-xs text-muted" data-testid="buddy-going">
                 {with_.going === 0 ? (
-                  say.say("players.noGoing")
+                  say("players.noGoing")
                 ) : (
                   <Link
                     href={`/play?with=${encodeURIComponent(buddy.id)}`}
                     className={`${RAISED_LINK} underline underline-offset-4`}
                     data-testid="buddy-going-link"
                   >
-                    {with_.yours > 0 ? say.say("players.goingYours", { going: say.number(with_.going), yours: say.number(with_.yours) }) : say.say("players.going", { going: say.number(with_.going) })}
+                    {with_.yours > 0 ? say("players.goingYours", { going: say.number(with_.going), yours: say.number(with_.yours) }) : say("players.going", { going: say.number(with_.going) })}
                   </Link>
                 )}
               </span>
@@ -115,7 +116,7 @@ export async function BuddyList({ memberId }: { memberId: string }) {
                 className={`${RAISED_LINK} text-xs text-muted underline underline-offset-4`}
                 data-testid="buddy-played"
               >
-                {say.say("players.gamesTogether")}
+                {say("players.gamesTogether")}
               </Link>
               <span className="ml-auto">
                 <RowActions>

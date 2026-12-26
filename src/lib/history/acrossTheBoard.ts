@@ -1,7 +1,9 @@
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import "server-only";
 
 import { STONES } from "@/lib/gomoku/gomoku.constants";
-import { speaker, type Speaker } from "@/lib/i18n/i18n";
+
 import type { Stone } from "@/lib/gomoku/gomoku.types";
 import { prisma } from "@/lib/prisma";
 import { isIgnoring } from "@/lib/social/ignores";
@@ -40,7 +42,7 @@ export async function acrossTheBoard(
   seat: Stone | null,
   seats: SeatIds,
   names: { blackName: string; whiteName: string },
-  say: Speaker = speaker("en"),
+  say: Say = translatorFor("en"),
   now: Date = new Date(),
 ): Promise<Across | null> {
   if (seat === null) return null;
@@ -60,7 +62,7 @@ export async function acrossTheBoard(
       ? member.awayUntil.toISOString()
       : null;
   return {
-    name: member?.name || otherName || say.say("played.otherSeat"),
+    name: member?.name || otherName || say("played.otherSeat"),
     country: member?.country ?? "",
     awayUntil: away,
   };

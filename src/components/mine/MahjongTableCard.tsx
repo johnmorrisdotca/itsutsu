@@ -1,5 +1,5 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { GoingCard } from "./GoingCard";
 import { Paired } from "@/components/i18n/Paired";
 
@@ -8,8 +8,8 @@ import { GameName } from "@/components/games/GameName";
 import { tableAddress, useKeptMahjongTable } from "@/components/puzzles/mahjongTableKept";
 
 import { readTable, seatName } from "@johnmorrisdotca/jarajara/table";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import { weave } from "@/lib/i18n/weave";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
+
 import { myGamesCopy } from "./mine.copy";
 
 /**
@@ -19,7 +19,7 @@ import { myGamesCopy } from "./mine.copy";
  * the server, so it waits here, read from the browser, until it is over.
  */
 export function MahjongTableCard() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const MY_GAMES_COPY = myGamesCopy(say);
   const [table] = useKeptMahjongTable();
   const state = table === null || table === undefined ? null : readTable(table);
@@ -34,7 +34,7 @@ export function MahjongTableCard() {
       continueTestId="local-mahjong-table-continue"
     >
       <span className="text-sm font-medium">
-        {weave(say.say("mine.cardMahjong", { players: say.count("count.player", table.seats.length), who: seatName(table.seats, state.turn) }), { game: <GameName variant="mahjong" /> })}
+        {say.rich("mine.cardMahjong", { players: say("count.player", { ...countValues(say.locale, table.seats.length) }), who: seatName(table.seats, state.turn), game: () => <GameName variant="mahjong" /> })}
       </span>
     </GoingCard>
   );

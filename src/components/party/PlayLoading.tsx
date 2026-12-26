@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { PLAY_BUTTON } from "@/components/ui/ui.constants";
 import type { Locale } from "@/lib/i18n/i18n.types";
 
@@ -10,7 +9,7 @@ import type { Locale } from "@/lib/i18n/i18n.types";
  * where it will be and reads the word in the reader's language, as the button that replaces it does.
  */
 export function PlayLoading({ label }: { label: (locale: Locale) => string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
     <div className="flex flex-col" data-testid="party-kind-offer" data-ready="false">
       <span className={PLAY_BUTTON} aria-hidden="true">

@@ -1,9 +1,6 @@
 import { COPY_LOCALES, WAITING_LOCALES } from "./copyLocale";
-import { LOCALES, LOCALE_LIST, type PhraseKey } from "./i18n.constants";
+import { LOCALES, LOCALE_LIST } from "./i18n.constants";
 import type { LanguageOption, Locale } from "./i18n.types";
-
-/** Every phrase, answered. Partial dictionaries are refused by the type. */
-export type Dictionary = Record<PhraseKey, string>;
 
 /** The picker reads the locale registry without loading the dictionaries. */
 export const OFFERED_LOCALES: readonly Locale[] = LOCALE_LIST.filter((locale) =>

@@ -1,5 +1,4 @@
 "use client";
-
 import { Paired } from "@/components/i18n/Paired";
 import {
   LEAD_DISPLAY,
@@ -11,7 +10,7 @@ import {
 import { STONE_DISPLAY, STONES } from "@/lib/gomoku/gomoku.constants";
 import { stoneName } from "@/lib/gomoku/seatWords";
 import { SectionTitle } from "@/components/ui/Controls";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { gameCopy } from "./game.constants";
 import type { Advantage } from "@/lib/gomoku/advantage.types";
 import type { GameSession } from "./game.types";
@@ -25,7 +24,7 @@ import type { Stone } from "@/lib/gomoku/gomoku.types";
  * space: a game that cannot be weighed says so, in a sentence about that game.
  */
 export function AdvantagePanel({ session }: { session: GameSession }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   const { advantage } = session;
 
@@ -45,7 +44,7 @@ export function AdvantagePanel({ session }: { session: GameSession }) {
 
 /** The name of a colour, as this game's seat labels have it. */
 function SideName({ stone }: { stone: Stone }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
     <span>
       <Paired en={stoneName(say, stone)} kanji={STONE_DISPLAY[stone].kanji} kanjiClassName="text-muted" />
@@ -90,7 +89,7 @@ function Sides({
  * board, which speaks only to the player to move, does not.
  */
 function Threats({ advantage }: { advantage: Extract<Advantage, { kind: "threats" }> }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const { outlook, lead, decided } = advantage;
   const heading = decided
     ? LEAD_DISPLAY.decided
@@ -118,7 +117,7 @@ function Threats({ advantage }: { advantage: Extract<Advantage, { kind: "threats
           </>
         }
       />
-      <p className="text-[0.7rem] leading-snug text-muted">{say.say(THREATS_NOTE)}</p>
+      <p className="text-[0.7rem] leading-snug text-muted">{say(THREATS_NOTE)}</p>
     </>
   );
 }
@@ -128,7 +127,7 @@ function Threats({ advantage }: { advantage: Extract<Advantage, { kind: "threats
  * number is and — as much to the point — what it is not.
  */
 function Count({ advantage }: { advantage: Extract<Advantage, { kind: "count" }> }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const copy = MEASURE_DISPLAY[advantage.measure];
 
   return (
@@ -142,7 +141,7 @@ function Count({ advantage }: { advantage: Extract<Advantage, { kind: "count" }>
         white={<span className="tabular-nums">{advantage.white}</span>}
       />
       <p className="text-[0.7rem] leading-snug text-muted">
-        {say.say(advantage.fewer ? copy.fewerNote : copy.note)}
+        {say(advantage.fewer ? copy.fewerNote : copy.note)}
       </p>
     </>
   );
@@ -154,7 +153,7 @@ function Count({ advantage }: { advantage: Extract<Advantage, { kind: "count" }>
  * made without looking at the board.
  */
 function Unreadable({ advantage }: { advantage: Extract<Advantage, { kind: "unreadable" }> }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const copy = UNREADABLE_DISPLAY[advantage.reason];
 
   return (
@@ -163,8 +162,8 @@ function Unreadable({ advantage }: { advantage: Extract<Advantage, { kind: "unre
         {copy.kanji}
       </span>
       <span className="flex flex-col gap-0.5">
-        <span className="text-sm font-semibold text-ink">{say.say(copy.label)}</span>
-        <span className="text-xs leading-snug text-muted">{say.say(copy.sentence)}</span>
+        <span className="text-sm font-semibold text-ink">{say(copy.label)}</span>
+        <span className="text-xs leading-snug text-muted">{say(copy.sentence)}</span>
       </span>
     </div>
   );

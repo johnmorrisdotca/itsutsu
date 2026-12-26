@@ -9,13 +9,13 @@ import { SiteHeader } from "@/components/layout/SiteHeader";
 import { CardArrow } from "@/components/ui/CardArrow";
 import { PANEL_CLASS, STRETCHED_CARD } from "@/components/ui/ui.constants";
 import { RULE_VARIANT_DISPLAY } from "@/lib/gomoku/variants.constants";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { Paired } from "@/components/i18n/Paired";
 import { cubeGuideCopy } from "@/lib/learn/cubeMethod";
 import { GUIDES, guideWords } from "@/lib/learn/strategy";
 
 export async function generateMetadata() {
-  return { title: (await currentSpeaker()).say("learn.pageTitle") };
+  return { title: (await currentTranslations())("learn.pageTitle") };
 }
 
 /**
@@ -33,7 +33,7 @@ export default async function LearnIndexPage() {
    * actually said, so it is where the key belongs. The heading was printing
    * "Learn" untranslated to every reader until it got one.
    */
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const CUBE_GUIDE_COPY = cubeGuideCopy(say);
   return (
     <Page>
@@ -42,10 +42,10 @@ export default async function LearnIndexPage() {
         A TAB OF GAMES, drawn as one: the Games heading and strip with the
         learning shelf open (`GAMES_TABS`). The shelf's own name is the tab.
       */}
-      <PageTitle title={say.say("nav.games")} kanji="種目" />
-      <Tabs tabs={GAMES_TABS} active="learn" base="/games" label={say.say("learn.tabsLabel")} />
+      <PageTitle title={say("nav.games")} kanji="種目" />
+      <Tabs tabs={GAMES_TABS} active="learn" base="/games" label={say("learn.tabsLabel")} />
       <p className="text-sm text-muted">
-        {say.say("learn.lead", { learn: say.say("nav.learn") })}
+        {say("learn.lead", { learn: say("nav.learn") })}
       </p>
       <ul className="grid gap-3 sm:grid-cols-2" data-testid="learn-index">
         {GUIDES.map((guide) => {

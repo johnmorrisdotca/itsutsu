@@ -1,5 +1,5 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { ToggleLink } from "@/components/ui/ViewTabs";
-import type { Speaker } from "@/lib/i18n/i18n";
 
 import {
   RECORD_SCOPES,
@@ -33,10 +33,10 @@ export function RecordScopeBar({
   view,
   query,
   scope,
-  label = say.say("players.scopeLabel"),
+  label = say("players.scopeLabel"),
   hrefFor,
 }: {
-  say: Speaker;
+  say: Say;
   base: string;
   view?: string;
   /**
@@ -71,11 +71,11 @@ export function RecordScopeBar({
         testId="include-worldwide"
         title={
           on
-            ? say.say("players.scopeOnTitle")
-            : say.say("players.scopeOffTitle")
+            ? say("players.scopeOnTitle")
+            : say("players.scopeOffTitle")
         }
       >
-        {say.say("xp.scope.countEverywhere")}
+        {say("xp.scope.countEverywhere")}
       </ToggleLink>
     </span>
   );

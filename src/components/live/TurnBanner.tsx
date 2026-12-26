@@ -1,10 +1,10 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { discCount } from "@/lib/gomoku/engine";
 import { WIN_REASONS } from "@/lib/gomoku/gomoku.constants";
 import { stoneName } from "@/lib/gomoku/seatWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import { weave } from "@/lib/i18n/weave";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
+
 import type { Stone } from "@/lib/gomoku/gomoku.types";
 import type { replayGame } from "@/lib/gomoku/replay";
 import { endedWithNoMoves } from "@/lib/gomoku/rules/forcedPass";
@@ -51,7 +51,7 @@ export function TurnBanner({
   /** When the last move landed, once the game is over; shown so nobody has to go to the record for it. */
   finishedAt?: string | null;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   if (finished) {
     const won = state.winner;
@@ -61,29 +61,29 @@ export function TurnBanner({
         {won === null
           ? endedWithNoMoves(state)
             ? GAME_COPY.drawNoMoves
-            : say.say("game.drawFull")
+            : say("game.drawFull")
           : state.winBy === WIN_REASONS.resign
-            ? say.say("live.winsResign", { colour })
+            ? say("live.winsResign", { colour })
             : state.winBy === null
-              ? say.say("live.winsOver", { colour })
+              ? say("live.winsOver", { colour })
             : state.winBy === WIN_REASONS.count
-              ? say.say("live.winsDiscs", { colour, black: String(discCount(state.board).black), white: String(discCount(state.board).white) })
+              ? say("live.winsDiscs", { colour, black: String(discCount(state.board).black), white: String(discCount(state.board).white) })
               : state.winBy === WIN_REASONS.camp
-                ? say.say("live.winsCamp", { colour })
+                ? say("live.winsCamp", { colour })
                 : state.winBy === WIN_REASONS.connection
-                  ? say.say("live.winsConnection", { colour })
+                  ? say("live.winsConnection", { colour })
                 : state.winBy === WIN_REASONS.blocked
-                  ? say.say("live.winsBlocked", { colour })
+                  ? say("live.winsBlocked", { colour })
                   : state.winBy === WIN_REASONS.reduced
-                    ? say.say("live.winsReduced", { colour })
+                    ? say("live.winsReduced", { colour })
                     : state.winBy === WIN_REASONS.reached
-                      ? say.say("live.winsReached", { colour })
+                      ? say("live.winsReached", { colour })
                       : state.winBy === WIN_REASONS.joined
-                        ? say.say("live.winsJoined", { colour })
-                : say.say("live.winsIn", { colour, moves: say.count("count.move", state.moves.length) })}
+                        ? say("live.winsJoined", { colour })
+                : say("live.winsIn", { colour, moves: say("count.move", { ...countValues(say.locale, state.moves.length) }) })}
         {finishedAt !== null ? (
           <span className="block text-xs font-normal opacity-80" data-testid="finished-at">
-            {weave(say.say("live.finished"), { when: <LocalTime at={finishedAt} /> })}
+            {say.rich("live.finished", { when: () => <LocalTime at={finishedAt} /> })}
           </span>
         ) : null}
       </p>
@@ -124,18 +124,18 @@ export function TurnBanner({
         {offer.side === "to-me" ? (
           <>
             <span className="font-semibold">
-              {say.say("live.offerToMeBold", { who: offer.who })}
+              {say("live.offerToMeBold", { who: offer.who })}
               {say.pairsWithKanji ? " 申込" : ""}.
             </span>{" "}
-            {say.say("live.offerToMeRest")}
+            {say("live.offerToMeRest")}
           </>
         ) : (
           <>
             <span className="font-semibold">
-              {say.say("live.offerFromMeBold", { who: offer.who })}
+              {say("live.offerFromMeBold", { who: offer.who })}
               {say.pairsWithKanji ? " 申込済" : ""}.
             </span>{" "}
-            {say.say("live.offerFromMeRest")}
+            {say("live.offerFromMeRest")}
           </>
         )}
       </p>
@@ -150,10 +150,10 @@ export function TurnBanner({
         data-awaiting="true"
       >
         <span className="font-semibold">
-          {say.say("live.awaitingBold")}
+          {say("live.awaitingBold")}
           {say.pairsWithKanji ? " 募集中" : ""}.
         </span>{" "}
-        {say.say("live.awaitingRest")}
+        {say("live.awaitingRest")}
       </p>
     );
   }
@@ -161,7 +161,7 @@ export function TurnBanner({
   if (seat === null) {
     return (
       <p className={`rounded-xl border px-3 py-2.5 text-sm ${TONE_CLASS.calm}`}>
-        {say.say("live.watching", { colour: stoneName(say, state.toPlay) })}
+        {say("live.watching", { colour: stoneName(say, state.toPlay) })}
       </p>
     );
   }
@@ -174,8 +174,8 @@ export function TurnBanner({
       data-testid="turn-banner"
     >
       {yourTurn
-        ? say.say("live.yourMove", { colour: stoneName(say, seat) })
-        : say.say("live.waitingFor", { colour: stoneName(say, state.toPlay) })}
+        ? say("live.yourMove", { colour: stoneName(say, seat) })
+        : say("live.waitingFor", { colour: stoneName(say, state.toPlay) })}
       {/* A turn of two parts says which part is owed: a mill's man to take, or a queen's arrow to shoot. */}
       {yourTurn && (state.pendingRemoval || state.pendingShot !== null) ? (
         <TurnOwed>{state.pendingRemoval ? gameCopy(say).millPrompt : gameCopy(say).shootPrompt}</TurnOwed>

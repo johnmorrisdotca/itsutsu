@@ -1,4 +1,4 @@
-import type { Speaker } from "@/lib/i18n/i18n";
+import type { Say } from "@/lib/i18n/messages.types";
 import type { Locale } from "@/lib/i18n/i18n.types";
 import { countText } from "@/lib/rating/figures";
 
@@ -32,19 +32,19 @@ export type ImportedNote = { text: string; games: number | null; locale: Locale 
  * "ItsYourTurn", "ItsYourTurn and GoldToken", in the reader's language — in a
  * note under a total, and on a promotion that credit paid.
  */
-export function importedSitesSaid(say: Speaker, sites: readonly string[]): string {
+export function importedSitesSaid(say: Say, sites: readonly string[]): string {
   return say.list(sites);
 }
 
-export function importedNoteText(say: Speaker, facts: ImportedFacts): ImportedNote {
+export function importedNoteText(say: Say, facts: ImportedFacts): ImportedNote {
   /* A credit whose record no longer answers to the member's name — renamed since
      it was paid — still says it is a credit, without inventing where it came
      from. */
   if (facts.games === null || facts.sites.length === 0) {
-    return { text: say.say("xp.imported.includesElsewhere", { xp: countText(facts.xp, say.locale) }), games: null, locale: say.locale };
+    return { text: say("xp.imported.includesElsewhere", { xp: countText(facts.xp, say.locale) }), games: null, locale: say.locale };
   }
   return {
-    text: say.say("xp.imported.includes", { xp: countText(facts.xp, say.locale), sites: importedSitesSaid(say, facts.sites) }),
+    text: say("xp.imported.includes", { xp: countText(facts.xp, say.locale), games: "{games}", sites: importedSitesSaid(say, facts.sites) }),
     games: facts.games,
     locale: say.locale,
   };

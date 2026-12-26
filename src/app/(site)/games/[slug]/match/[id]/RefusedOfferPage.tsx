@@ -11,8 +11,8 @@ import { GameTrail } from "@/components/games/GameTrail";
 import { variantName } from "@/lib/gomoku/variantCopy";
 import type { RuleVariant } from "@/lib/gomoku/gomoku.types";
 import { Paired } from "@/components/i18n/Paired";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import { weave } from "@/lib/i18n/weave";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import { gamePath } from "@/lib/gomoku/slugs";
 
 /**
@@ -47,37 +47,38 @@ export async function RefusedOfferPage({ game }: { game: GameDetail }) {
    * be told, and a single timestamp would have meant both.
    */
   const declined = game.declinedAt !== null;
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   return (
     <Page>
       <SiteHeader />
       {/* The title and the notice together carry `refused-offer`: what happened is said in the title. */}
       <section className="flex flex-col gap-6" data-testid="refused-offer">
         <PageTitle
-          title={say.say(declined ? "gamepages.offerDeclined" : "gamepages.offerWithdrawn")}
+          title={say(declined ? "gamepages.offerDeclined" : "gamepages.offerWithdrawn")}
           kanji={declined ? "辞退" : "取消"}
           crumb={
             <GameTrail
               game={{ label: variantName(game.variant, say), href: gamePath(game.variant as RuleVariant) }}
-              steps={[{ label: say.say("gamepages.game") }]}
+              steps={[{ label: say("gamepages.game") }]}
             />
           }
         />
         <div className={`${PANEL_CLASS} flex flex-col gap-3`}>
           <p className="text-sm text-ink-soft">
-            {weave(say.say(declined ? "gamepages.offerBodyDeclined" : "gamepages.offerBodyWithdrawn", { board: boardPhrase(game.variant, game.size, say) }), {
-              game: <GameName variant={game.variant} />,
+            {say.rich(declined ? "gamepages.offerBodyDeclined" : "gamepages.offerBodyWithdrawn", {
+              board: boardPhrase(game.variant, game.size, say),
+              game: () => <GameName variant={game.variant} />
             })}
           </p>
           <p className="text-xs text-muted">
-            {say.say("gamepages.offerNote")}
+            {say("gamepages.offerNote")}
           </p>
           <p className="flex flex-wrap gap-4 text-sm">
             <Link href="/play" className="font-medium underline underline-offset-4">
-              {say.say("gamepages.yourGames")}
+              {say("gamepages.yourGames")}
             </Link>
             <Link href="/games/new" className="font-medium underline underline-offset-4">
-              <Paired en={say.say("gamepages.newGame")} kanji="新規対局" />
+              <Paired en={say("gamepages.newGame")} kanji="新規対局" />
             </Link>
           </p>
         </div>

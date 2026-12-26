@@ -1,4 +1,5 @@
-import { speaker, type Speaker } from "../i18n/i18n";
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import type { Locale } from "../i18n/i18n.types";
 
 import { COUNTRY_ALIASES, COUNTRY_CODES, type MemberCountryCode } from "./countries.constants";
@@ -44,16 +45,16 @@ function fold(text: string): string {
 
 export type MemberCountry = { code: MemberCountryCode; name: string; flag: string };
 
-const speakers = new Map<Locale, Speaker>();
+const speakers = new Map<Locale, Say>();
 
 /** The name of a country as this reader's language says it (`countries.*` in the phrase table): English for every language with no words. */
 export function countryNameIn(code: MemberCountryCode, locale: Locale): string {
   let said = speakers.get(locale);
   if (said === undefined) {
-    said = speaker(locale);
+    said = translatorFor(locale);
     speakers.set(locale, said);
   }
-  return said.say(COUNTRY_PHRASE[code]);
+  return said(COUNTRY_PHRASE[code]);
 }
 
 /**

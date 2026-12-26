@@ -1,11 +1,12 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { AWASE_CHECK_REASONS, awaseRefusal, type AwaseCheckCode } from "@johnmorrisdotca/jarajara/awase";
 import { KAZU_CHECK_REASONS, kazuRefusal, type KazuCheckCode } from "@johnmorrisdotca/kazu";
 import { KUMIMOJI_CHECK_REASONS, kumimojiRefusal, type KumimojiCheckCode } from "@johnmorrisdotca/kumimoji";
 import { describe, expect, it } from "vitest";
 
 import { sayRefusal } from "@/lib/api/refusalText";
-import { PHRASES } from "@/lib/i18n/i18n.constants";
-import { speaker } from "@/lib/i18n/i18n";
+import { english as PHRASES } from "@/lib/i18n/messageReview";
+
 import { reasonValue } from "./puzzleReasons";
 import { checkSolution } from "./puzzleCheck";
 import { generatePuzzle } from "./generate";
@@ -28,7 +29,7 @@ function valuesFor(clauseText: string): Record<string, string | number> | undefi
   return names.length === 0 ? undefined : Object.fromEntries(names.map((name) => [name, VALUES[name] as string | number]));
 }
 
-const ja = speaker("ja");
+const ja = translatorFor("ja");
 
 const PACKAGES = [
   {

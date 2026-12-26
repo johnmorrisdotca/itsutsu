@@ -1,4 +1,4 @@
-import type { Speaker } from "../i18n/i18n";
+import type { Say } from "../i18n/messages.types";
 
 import {
   LINE_RULES,
@@ -42,14 +42,14 @@ export function handicapOffer(
   rule: HandicapRule,
   variant: RuleVariant,
   stone: Stone,
-  say: Speaker,
+  say: Say,
 ): HandicapOffer {
   const spec = VARIANT_SPECS[variant];
   const open: HandicapOffer = { available: true, imposed: false, note: null };
   const already: HandicapOffer = {
     available: false,
     imposed: true,
-    note: say.say("handicapoffer.already", {
+    note: say("handicapoffer.already", {
       game: say.pairName(RULE_VARIANT_DISPLAY[variant].label, RULE_VARIANT_DISPLAY[variant].kanji).text,
       colour: stoneName(say, stone).toLowerCase(),
     }),
@@ -68,9 +68,9 @@ export function handicapOffer(
     case "singleStone":
       return spec.stonesPerTurn > 1
         ? open
-        : elsewhere(say.say("handicapoffer.twoStones"));
+        : elsewhere(say("handicapoffer.twoStones"));
     case "noCaptures":
-      return spec.captures ? open : elsewhere(say.say("handicapoffer.captures"));
+      return spec.captures ? open : elsewhere(say("handicapoffer.captures"));
     case "longerLine":
       return open;
   }

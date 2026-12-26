@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
 import { TableEnding } from "@/components/play/GameEnding";
 import { resignDots } from "@/lib/party/resignTables";
@@ -41,7 +40,7 @@ import { PlayingNow } from "@/components/layout/PlayingNow";
  * a line does, and draws the answer.
  */
 export function DotsGame({ appearance, gameHref, online }: PartyTableGameProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const DOTS_COPY = dotsWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);
   const hydrated = useHydrated();
@@ -146,11 +145,11 @@ export function DotsGame({ appearance, gameHref, online }: PartyTableGameProps) 
 
 /** Who is at the table, in turn order, with the boxes each holds — the one whose turn it is marked. */
 function TableScores({ game, dotsCopy, partyCopy }: { game: DotsGameState; dotsCopy: ReturnType<typeof dotsWords>; partyCopy: ReturnType<typeof partyScreenWords> }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
     <section className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="dots-players">
       <h2 className={SECTION_TITLE}>
-        <Paired en={say.say("party.players")} kanji="席" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
+        <Paired en={say("party.players")} kanji="席" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
       </h2>
       <ol className="flex flex-col gap-1.5">
         {game.players.map((_, seat) => (

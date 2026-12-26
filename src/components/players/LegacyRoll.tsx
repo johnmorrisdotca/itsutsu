@@ -1,9 +1,8 @@
 import { BuddyButton } from "@/components/mine/BuddyButton";
 import { Paired } from "@/components/i18n/Paired";
 import Link from "@/components/ui/Link";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import { weave } from "@/lib/i18n/weave";
 import { LEGACY_PLAYERS } from "@/lib/legacy/legacyPlayers.data";
 import type { LegacyKind } from "@/lib/legacy/legacyPlayers.types";
 import type { KeptRecordStar } from "@/lib/social/keptRecordStars";
@@ -26,7 +25,7 @@ export async function LegacyRoll({
   /** The star beside each name, by slug; none for a reader with no account. */
   stars: ReadonlyMap<string, KeptRecordStar>;
 }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const players = LEGACY_PLAYERS.filter((legacy) => legacy.kind === kind);
   if (players.length === 0) return null;
   return (
@@ -47,7 +46,7 @@ export async function LegacyRoll({
               {legacy.name}
             </Link>
             <span className="text-muted">
-              {say.say("players.rollLine", {
+              {say("players.rollLine", {
                 possessive: say.locale === "en" ? (legacy.possessive ?? "their") : "",
                 sites: say.list(legacy.sources.map((source) => source.site)),
               })}

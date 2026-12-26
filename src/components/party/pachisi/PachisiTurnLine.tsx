@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { ResignedResult } from "@/components/play/ResignedResult";
 import { resignedBy } from "@/lib/party/resign";
 import type { PachisiEvent, PachisiGame } from "@/lib/party/pachisi/pachisi.types";
@@ -5,18 +6,17 @@ import type { PachisiEvent, PachisiGame } from "@/lib/party/pachisi/pachisi.type
 import { MarbleChip } from "../MarbleChip";
 import { TrainComputerMark } from "../TrainComputerMark";
 import { pachisiWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { seatedName } from "@/lib/party/partyNames";
-import type { Speaker } from "@/lib/i18n/i18n";
 
 /** What the last move did, as a sentence: the throw, the move, a capture, a pawn home, and whether anything else could move. */
-function said(game: PachisiGame, last: PachisiEvent | null, say: Speaker): string {
+function said(game: PachisiGame, last: PachisiEvent | null, say: Say): string {
   const PACHISI_COPY = pachisiWords(say.locale);
   if (last === null) return "";
   const name = seatedName(game, last.seat, say);
   if (last.kind === "thirdDouble") return PACHISI_COPY.thirdDouble(name);
   const stuck = last.stuck ? ` ${PACHISI_COPY.noMove}` : "";
-  if (last.kind === "rolled") return `${say.say(last.dice[0] === last.dice[1] ? "party.pachisi.rolledDouble" : "party.pachisi.rolled", { name, a: String(last.dice[0]), b: String(last.dice[1]) })}${stuck}`;
+  if (last.kind === "rolled") return `${say(last.dice[0] === last.dice[1] ? "party.pachisi.rolledDouble" : "party.pachisi.rolled", { name, a: String(last.dice[0]), b: String(last.dice[1]) })}${stuck}`;
   const took = last.took === null ? "" : PACHISI_COPY.took(seatedName(game, last.took, say));
   if (last.kind === "entered") return `${PACHISI_COPY.entered(name)}${took}${stuck}`;
   return `${PACHISI_COPY.moved(name, last.by)}${took}${last.home ? PACHISI_COPY.home : ""}${stuck}`;
@@ -28,7 +28,7 @@ function said(game: PachisiGame, last: PachisiEvent | null, say: Speaker): strin
  * they are to throw or to move, and the last move said in words.
  */
 export function PachisiTurnLine({ game }: { game: PachisiGame }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PACHISI_COPY = pachisiWords(say.locale);
   if (resignedBy(game) !== null) return <ResignedResult game={game} seats={game.players.length} nameOf={(seat) => seatedName(game, seat, say)} />;
   if (game.phase === "finished") return null;

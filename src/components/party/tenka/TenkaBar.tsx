@@ -1,5 +1,5 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG } from "@/components/ui/ui.constants";
 import { TENKA_MOVES, TENKA_PHASES } from "@/lib/party/tenka/tenka.constants";
 import type { TenkaGame, TenkaPhase } from "@/lib/party/tenka/tenka.types";
@@ -13,27 +13,27 @@ import { TenkaDice } from "./TenkaDice";
 import type { TenkaBarProps } from "./tenka.types";
 import { choiceNow } from "./tenkaTaps";
 import { territoryName } from "./tenkaWords";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { tenkaWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { partyPlayerName } from "@/lib/party/partyNames";
 
 /** Which of the four steps a phase is part of. */
 const STEP_OF: Record<TenkaPhase, number> = { setUp: 0, reinforce: 0, attack: 1, occupy: 1, fortify: 2, shift: 2, over: 3 };
 
-const nameIn = (game: TenkaGame, territory: number, say: Speaker) => territoryName(tenkaMapOf(game).territories[territory], say);
+const nameIn = (game: TenkaGame, territory: number, say: Say) => territoryName(tenkaMapOf(game).territories[territory], say);
 
 function Stepper({ value, least, most, onChange }: { value: number; least: number; most: number; onChange: (value: number) => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
     <span className="inline-flex items-center gap-1" data-testid="tenka-stepper">
-      <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} min-w-11 px-2`} onClick={() => onChange(Math.max(least, value - 1))} disabled={value <= least} aria-label={say.say("party.tenka.oneFewer")}>
+      <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} min-w-11 px-2`} onClick={() => onChange(Math.max(least, value - 1))} disabled={value <= least} aria-label={say("party.tenka.oneFewer")}>
         −
       </button>
       <span className="min-w-8 text-center text-base font-semibold tabular-nums" data-testid="tenka-count">
         {value}
       </span>
-      <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} min-w-11 px-2`} onClick={() => onChange(Math.min(most, value + 1))} disabled={value >= most} aria-label={say.say("party.tenka.oneMore")}>
+      <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} min-w-11 px-2`} onClick={() => onChange(Math.min(most, value + 1))} disabled={value >= most} aria-label={say("party.tenka.oneMore")}>
         +
       </button>
     </span>
@@ -51,7 +51,7 @@ function Stepper({ value, least, most, onChange }: { value: number; least: numbe
  * by name, before anybody's cards are shown.
  */
 export function TenkaBar({ game, choice, onMove, onArmies, handed, onReady }: TenkaBarProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const TENKA_COPY = tenkaWords(say.locale);
   const now = choiceNow(game, choice);
   const player = partyPlayerName(game, game.toPlay, say);
@@ -66,7 +66,7 @@ export function TenkaBar({ game, choice, onMove, onArmies, handed, onReady }: Te
       data-phase={game.phase}
       aria-live="polite"
     >
-      <ol className="flex items-center gap-1 text-[0.7rem] font-semibold tracking-[0.1em] uppercase" aria-label={say.say("party.tenka.stepsAria")}>
+      <ol className="flex items-center gap-1 text-[0.7rem] font-semibold tracking-[0.1em] uppercase" aria-label={say("party.tenka.stepsAria")}>
         {TENKA_COPY.steps.map((label, at) => (
           <li key={label} className={`rounded-full px-2 py-0.5 ${at === step ? "bg-ink text-paper" : "text-muted"}`} aria-current={at === step ? "step" : undefined} data-testid="tenka-step" data-current={at === step ? "true" : undefined}>
             {label}
@@ -107,7 +107,7 @@ export function TenkaBar({ game, choice, onMove, onArmies, handed, onReady }: Te
 }
 
 function BarActions({ game, now, onMove, onArmies }: Pick<TenkaBarProps, "game" | "onMove" | "onArmies"> & { now: ReturnType<typeof choiceNow> }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const TENKA_COPY = tenkaWords(say.locale);
   const line = (text: string, testId = "tenka-say") => (
     <p className="text-sm" data-testid={testId}>

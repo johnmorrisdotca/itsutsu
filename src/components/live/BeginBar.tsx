@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Button } from "@/components/ui/Controls";
 import { PieceColourPicker } from "@/components/board/PieceColourPicker";
 import type { PieceColour } from "@/lib/pieces/pieceColours";
@@ -69,7 +68,7 @@ export function BeginBar({
   /** How many games at once, offered wherever the colour is: see `liveMatch.ts`. */
   games: { value: MatchSize; onChange: (count: MatchSize) => void } | null;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const DOORSTEP_COPY = doorstepCopy(say);
   const SET_UP_COPY = setUpCopy(say);
   const START_PRESS = startPress(say);
@@ -146,13 +145,13 @@ export function BeginBar({
       {pieceColour !== null ? (
         <div className="flex flex-wrap items-center gap-2 text-xs" data-testid="set-up-piece-colour">
           <span className="min-w-24 text-muted">
-            {say.say("live.yourPieces")}{say.pairsWithKanji ? <> <span className="font-mincho">色</span></> : null}
+            {say("live.yourPieces")}{say.pairsWithKanji ? <> <span className="font-mincho">色</span></> : null}
           </span>
           <PieceColourPicker
             value={pieceColour.value}
             onChoose={pieceColour.onChange}
-            usual={{ face: pieceColour.usual, name: say.say("live.ownStones") }}
-            label={say.say("live.pieceColourLabel")}
+            usual={{ face: pieceColour.usual, name: say("live.ownStones") }}
+            label={say("live.pieceColourLabel")}
             testId="set-up-piece-colours"
           />
         </div>

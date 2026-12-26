@@ -13,7 +13,7 @@ import { BOARD_UNITS, COUNT_SIZE, NAME_BOTTOM, NAME_TOP, SEED_RADIUS, countAt, h
 import { MANCALA_SEED_TONES } from "./party.constants";
 import type { MancalaBoardProps } from "./party.types";
 import { mancalaWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 const NAME_SIZE = 5.2;
 const HOLES = Array.from({ length: MANCALA_HOLES }, (_, hole) => hole);
@@ -35,7 +35,7 @@ const HOLES = Array.from({ length: MANCALA_HOLES }, (_, hole) => hole);
  * it is and how many seeds it holds.
  */
 export function MancalaBoard({ game, appearance, holes: drawn = null, landing = null, onPit, readOnly = false }: MancalaBoardProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const MANCALA_COPY = mancalaWords(say.locale);
   // Every place's marble as this table shows it, with any colour a player chose (`usePartyMarbles`).
   const marbles = usePartyMarbles();
@@ -59,7 +59,7 @@ export function MancalaBoard({ game, appearance, holes: drawn = null, landing = 
         data-testid="mancala-board"
         data-rules={game.ruleSet}
         role="group"
-        aria-label={say.say("party.mancala.ruleAria", { rules: ruleSet })}
+        aria-label={say("party.mancala.ruleAria", { rules: ruleSet })}
       >
         {/* EACH PLAYER'S NAME ALONG THEIR OWN EDGE, with their colour and the way their seeds go. */}
         {[1, 0].map((seat) => {
@@ -126,7 +126,7 @@ export function MancalaBoard({ game, appearance, holes: drawn = null, landing = 
               >
                 {seeds}
               </text>
-              <title>{store ? say.say("party.mancala.storeOf", { name: partyPlayerName(game, seat, say), store: game.ruleSet === MANCALA_RULE_SETS.kalah ? MANCALA_COPY.store : MANCALA_COPY.taken, seeds: MANCALA_COPY.seeds(seeds) }) : say.say("party.mancala.pitOf", { name: partyPlayerName(game, seat, say), seeds: MANCALA_COPY.seeds(seeds) })}</title>
+              <title>{store ? say("party.mancala.storeOf", { name: partyPlayerName(game, seat, say), store: game.ruleSet === MANCALA_RULE_SETS.kalah ? MANCALA_COPY.store : MANCALA_COPY.taken, seeds: MANCALA_COPY.seeds(seeds) }) : say("party.mancala.pitOf", { name: partyPlayerName(game, seat, say), seeds: MANCALA_COPY.seeds(seeds) })}</title>
             </g>
           );
         })}
@@ -155,7 +155,7 @@ export function MancalaBoard({ game, appearance, holes: drawn = null, landing = 
                   role="button"
                   tabIndex={may ? 0 : -1}
                   aria-disabled={may ? undefined : true}
-                  aria-label={say.say("party.mancala.pitAria", { name: partyPlayerName(game, owner, say), place: String(place), seeds: MANCALA_COPY.seeds(holes[hole]) })}
+                  aria-label={say("party.mancala.pitAria", { name: partyPlayerName(game, owner, say), place: String(place), seeds: MANCALA_COPY.seeds(holes[hole]) })}
                   data-testid="mancala-pit"
                   data-pit={hole}
                   data-seeds={holes[hole]}

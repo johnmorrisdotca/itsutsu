@@ -1,4 +1,6 @@
-import { speaker, type Speaker } from "../../i18n/i18n";
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import { DEFAULT_LOCALE } from "../../i18n/i18n.constants";
 import { puzzleHash } from "../puzzleCode";
 import type { PuzzleKind, PuzzleLevel } from "../puzzles.types";
@@ -114,8 +116,8 @@ export function hadHeadStart(kind: PuzzleKind, level: string, hintsKept: boolean
 }
 
 /** The help a kept solve took, in words — "1 hint", "3 hints", or "Head start" for a word puzzle's — or null for none. */
-export function hintsWords(kind: PuzzleKind, level: string, hintsUsed: number | null, say: Speaker = speaker(DEFAULT_LOCALE)): string | null {
+export function hintsWords(kind: PuzzleKind, level: string, hintsUsed: number | null, say: Say = translatorFor(DEFAULT_LOCALE)): string | null {
   if (!hintsUsed) return null;
-  if (hadHeadStart(kind, level, hintsUsed)) return say.say("puzzle.help.headStart");
-  return say.count("puzzle.count.hint", hintsUsed);
+  if (hadHeadStart(kind, level, hintsUsed)) return say("puzzle.help.headStart");
+  return say("puzzle.count.hint", { ...countValues(say.locale, hintsUsed) });
 }

@@ -14,7 +14,7 @@ import { HOUSEKI_FAMILY_KEY } from "@/lib/houseki/houseki.constants";
 import { GAME_FAMILIES, gamesShownIn } from "@/lib/gomoku/families";
 import { familyCountWords } from "@/lib/gomoku/familyWords";
 import { familyBlurb } from "@/lib/gomoku/familyCopy";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { scopeOfFamily } from "@/lib/points/ipBoards";
 import { setUpPath } from "@/lib/gomoku/slugs";
 
@@ -35,7 +35,7 @@ export const HOUSEKI_FAMILY_TITLE = HOUSEKI === undefined ? HOUSEKI_FAMILY_KEY :
  */
 export async function HousekiFamilyPage() {
   if (HOUSEKI === undefined) notFound();
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const scope = scopeOfFamily(HOUSEKI_FAMILY_KEY);
   const first = HOUSEKI.games[0]!;
   // A reader of Japanese is shown the family's kanji name where it is named in a trail or a sentence.
@@ -48,7 +48,7 @@ export async function HousekiFamilyPage() {
       <div className="flex items-center gap-4" data-testid="houseki-family">
         <FamilyMark family={HOUSEKI.title} size="regular" />
         <p className="text-sm text-muted" data-testid="family-guest-count">
-          {say.sentences([say.sentence(familyCountWords(HOUSEKI, say)), say.say("houseki.family.note")])}
+          {say.sentences([say.sentence(familyCountWords(HOUSEKI, say)), say("houseki.family.note")])}
         </p>
       </div>
 
@@ -62,7 +62,7 @@ export async function HousekiFamilyPage() {
 
       <p className="text-sm">
         <Link href="/games" className="underline underline-offset-4" data-testid="family-all-games">
-          <Paired en={say.say("gamepages.everyFamily")} kanji="全種目" kanjiClassName="" inReadersLanguage /> →
+          <Paired en={say("gamepages.everyFamily")} kanji="全種目" kanjiClassName="" inReadersLanguage /> →
         </Link>
       </p>
     </Page>

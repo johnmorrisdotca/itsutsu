@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { cardNamed, suitNamed } from "@/lib/cardGames/cardSay";
 import type { CardSuit } from "@/lib/cardGames/cardGames.types";
 import { dealerOf, partnerOf, teamOf } from "@/lib/cardGames/euchre/euchre";
@@ -19,15 +18,15 @@ const SUIT_SIGNS: Record<CardSuit, string> = { S: "♠", H: "♥", D: "♦", C: 
  * made them.
  */
 function EuchreCentre({ game, viewer, players }: CardCentreProps<EuchreGame>) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   if (game.phase === "order" || game.phase === "call") {
     return (
       <>
         <LaidCard card={game.phase === "order" ? game.upcard : null} left={43.5} top={8} testId="cards-upcard" />
         <TableWords left={15} top={30} width={70} testId="cards-making">
           {game.phase === "order"
-            ? say.say("ctable.euchre.orderUpQuestion", { name: players[dealerOf(game.deal)], card: cardNamed(game.upcard, say) })
-            : say.say("ctable.euchre.turnedDown", { card: cardNamed(game.upcard, say) })}
+            ? say("ctable.euchre.orderUpQuestion", { name: players[dealerOf(game.deal)], card: cardNamed(game.upcard, say) })
+            : say("ctable.euchre.turnedDown", { card: cardNamed(game.upcard, say) })}
         </TableWords>
       </>
     );
@@ -41,12 +40,12 @@ function EuchreCentre({ game, viewer, players }: CardCentreProps<EuchreGame>) {
       ))}
       {taken === null ? null : (
         <TableWords left={30} top={22} width={40} testId="cards-trick-taken">
-          {say.say("ctable.tookTrick", { name: players[taken] })}
+          {say("ctable.tookTrick", { name: players[taken] })}
         </TableWords>
       )}
       {game.trump === null || game.maker === null ? null : (
         <TableWords left={1} top={1} width={42} testId="cards-trumps">
-          {SUIT_SIGNS[game.trump]} {say.say("ctable.euchre.trumpsBy", { suit: suitNamed(game.trump, say), name: players[game.maker] })}
+          {SUIT_SIGNS[game.trump]} {say("ctable.euchre.trumpsBy", { suit: suitNamed(game.trump, say), name: players[game.maker] })}
         </TableWords>
       )}
     </>
@@ -63,23 +62,23 @@ export const EUCHRE_ADAPTER: CardAdapter<EuchreGame, EuchreMove> = {
     const dealer = dealerOf(game.deal);
     if (game.phase === "order") {
       const card = cardNamed(game.upcard, say);
-      const up = say.say(game.toPlay === dealer ? "ctable.euchre.pickUp" : "ctable.euchre.orderUp", { card });
+      const up = say(game.toPlay === dealer ? "ctable.euchre.pickUp" : "ctable.euchre.orderUp", { card });
       return [
         { label: up, move: { order: true }, testId: "cards-order" },
-        { label: say.say("ctable.pass"), move: { pass: true }, testId: "cards-pass" },
+        { label: say("ctable.pass"), move: { pass: true }, testId: "cards-pass" },
       ];
     }
     if (game.phase === "call") {
-      const calls = EUCHRE_RULES.moves(game).flatMap((move): CardAction<EuchreMove>[] => ("call" in move ? [{ label: say.say("ctable.euchre.call", { sign: SUIT_SIGNS[move.call], suit: suitNamed(move.call, say) }), move, testId: `cards-call-${move.call}` }] : []));
-      return game.toPlay === dealer ? calls : [...calls, { label: say.say("ctable.pass"), move: { pass: true }, testId: "cards-pass" }];
+      const calls = EUCHRE_RULES.moves(game).flatMap((move): CardAction<EuchreMove>[] => ("call" in move ? [{ label: say("ctable.euchre.call", { sign: SUIT_SIGNS[move.call], suit: suitNamed(move.call, say) }), move, testId: `cards-call-${move.call}` }] : []));
+      return game.toPlay === dealer ? calls : [...calls, { label: say("ctable.pass"), move: { pass: true }, testId: "cards-pass" }];
     }
     const card = chosen.length === 1 ? chosen[0] : null;
     if (game.phase === "discard") {
-      return [{ label: say.say("ctable.euchre.throw"), move: card === null ? null : { discard: card }, testId: "cards-discard-card", strong: true, why: say.say("ctable.euchre.throwWhy") }];
+      return [{ label: say("ctable.euchre.throw"), move: card === null ? null : { discard: card }, testId: "cards-discard-card", strong: true, why: say("ctable.euchre.throwWhy") }];
     }
     const move: EuchreMove | null = card === null ? null : { play: card };
     const ok = move !== null && EUCHRE_RULES.play(game, move) !== null;
-    return [{ label: say.say("ctable.play"), move: ok ? move : null, testId: "cards-play", strong: true, why: card === null ? say.say("ctable.chooseCard") : say.say("ctable.euchre.cannotPlay") }];
+    return [{ label: say("ctable.play"), move: ok ? move : null, testId: "cards-play", strong: true, why: card === null ? say("ctable.chooseCard") : say("ctable.euchre.cannotPlay") }];
   },
   quick: (game, card) => {
     if (game.phase === "discard") return { discard: card };
@@ -91,11 +90,11 @@ export const EUCHRE_ADAPTER: CardAdapter<EuchreGame, EuchreMove> = {
   arrived: (game, seat) => (game.phase === "discard" && seat === dealerOf(game.deal) ? [game.upcard] : []),
   status: (game, name, say) => {
     if (game.toPlay === null) return "";
-    const who = say.say("ctable.euchre.who", { name: name(game.toPlay), partner: name(partnerOf(game.toPlay)) });
-    if (game.phase === "order") return say.say("ctable.euchre.orderStatus", { who, card: cardNamed(game.upcard, say) });
-    if (game.phase === "call") return game.toPlay === dealerOf(game.deal) ? say.say("ctable.euchre.mustName", { name: name(game.toPlay) }) : say.say("ctable.euchre.nameTrumps", { who });
-    if (game.phase === "discard") return say.say("ctable.euchre.pickedUp", { name: name(game.toPlay), card: cardNamed(game.upcard, say) });
-    return say.say(game.trick.length === 0 ? "ctable.toLead" : "ctable.toPlay", { name: name(game.toPlay) });
+    const who = say("ctable.euchre.who", { name: name(game.toPlay), partner: name(partnerOf(game.toPlay)) });
+    if (game.phase === "order") return say("ctable.euchre.orderStatus", { who, card: cardNamed(game.upcard, say) });
+    if (game.phase === "call") return game.toPlay === dealerOf(game.deal) ? say("ctable.euchre.mustName", { name: name(game.toPlay) }) : say("ctable.euchre.nameTrumps", { who });
+    if (game.phase === "discard") return say("ctable.euchre.pickedUp", { name: name(game.toPlay), card: cardNamed(game.upcard, say) });
+    return say(game.trick.length === 0 ? "ctable.toLead" : "ctable.toPlay", { name: name(game.toPlay) });
   },
   standing: (game, seat, say) => {
     const team = teamOf(seat);
@@ -104,9 +103,9 @@ export const EUCHRE_ADAPTER: CardAdapter<EuchreGame, EuchreMove> = {
     const vars = { took: String(game.tricks[seat]), together: String(together) };
     return {
       score: String(game.scores[team]),
-      note: game.phase === "playing" ? say.say(making ? "ctable.euchre.noteMaking" : "ctable.euchre.note", vars) : seat === dealerOf(game.deal) && game.phase !== "over" ? say.say("ctable.dealerNote") : undefined,
+      note: game.phase === "playing" ? say(making ? "ctable.euchre.noteMaking" : "ctable.euchre.note", vars) : seat === dealerOf(game.deal) && game.phase !== "over" ? say("ctable.dealerNote") : undefined,
     };
   },
-  scoreWords: (say) => say.say("ctable.euchre.scoreWords"),
+  scoreWords: (say) => say("ctable.euchre.scoreWords"),
   Centre: EuchreCentre,
 };

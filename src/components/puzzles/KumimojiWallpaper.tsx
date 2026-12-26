@@ -2,8 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { useQueryClient } from "@tanstack/react-query";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import Link from "@/components/ui/Link";
 import { MosaicPanel } from "@/components/history/MosaicPanel";
 import { MosaicWindow } from "@/components/history/MosaicWindow";
@@ -42,7 +41,7 @@ const NONE: readonly WallpaperCrossword[] = [];
 export function KumimojiWallpaper() {
   const [fetched, setFetched] = useState<WallpaperFetch>({ state: "idle" });
   const queryClient = useQueryClient();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const KUMIMOJI_WALLPAPER_COPY = kumimojiWallpaperCopy(say.locale);
   const game = puzzleName(PUZZLE_KINDS.kumimoji, say.locale);
 

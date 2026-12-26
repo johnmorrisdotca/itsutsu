@@ -1,6 +1,6 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { Toggle } from "@/components/ui/Controls";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
@@ -36,22 +36,22 @@ export function MailChoices({
   /** Whether game emails go at all yet (`gameEmailsOn`, the operator's switch): until they do, the rows say they are kept for then. */
   sending: boolean;
 }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   return (
     <div className="flex flex-col gap-3" data-testid="mail-choices">
       <div data-testid="mail-all" data-on={all}>
-        <Toggle label={say.say("mine.mailAll", { site: SITE_NAME })} checked={all} onChange={onAll} hint={say.say("mine.mailAllHint")} />
+        <Toggle label={say("mine.mailAll", { site: SITE_NAME })} checked={all} onChange={onAll} hint={say("mine.mailAllHint")} />
       </div>
       <div className="flex flex-col gap-3 border-l border-rule pl-3">
         {STOP_KIND_LIST.map((kind) => (
           <div key={kind} data-testid={`mail-kind-${kind}`} data-on={kinds[kind]}>
-            <Toggle label={say.say(KIND_WORDS[kind].label)} checked={kinds[kind]} onChange={(next) => onKind(kind, next)} hint={say.say(KIND_WORDS[kind].hint)} disabled={!all} />
+            <Toggle label={say(KIND_WORDS[kind].label)} checked={kinds[kind]} onChange={(next) => onKind(kind, next)} hint={say(KIND_WORDS[kind].hint)} disabled={!all} />
           </div>
         ))}
       </div>
       <p className="text-xs text-muted">
-        {sending ? "" : `${say.say("mine.mailNotYet")} `}
-        {say.say("mine.mailStop")}
+        {sending ? "" : `${say("mine.mailNotYet")} `}
+        {say("mine.mailStop")}
       </p>
     </div>
   );

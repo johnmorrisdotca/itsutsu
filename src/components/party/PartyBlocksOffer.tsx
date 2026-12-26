@@ -7,7 +7,7 @@ import { BLOCKS_STATUS } from "@/lib/gomoku/party/partyBlocks";
 
 import { useKeptBlocksParty } from "./partyBlocksStore";
 import { blocksWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * THE WAY TO BLOCK FIVE FOR FOUR, on the game's own page: a second way on,
@@ -15,7 +15,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * with a New game under it that says what it ends (`GameInProgressOffer`).
  */
 export function PartyBlocksOffer({ href }: { href: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PARTY_BLOCKS_COPY = blocksWords(say.locale);
   const [game, keep] = useKeptBlocksParty();
   const going = game !== undefined && game !== null && game.status === BLOCKS_STATUS.playing;

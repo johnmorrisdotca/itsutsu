@@ -1,5 +1,5 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { puzzleTable } from "@/lib/i18n/puzzleTables";
-import type { Speaker } from "@/lib/i18n/i18n";
 import type { Locale } from "@/lib/i18n/i18n.types";
 import { SEAT_WINDS, seatName as packageSeatName, type AwaseSeat } from "@johnmorrisdotca/jarajara/table";
 
@@ -20,13 +20,13 @@ export const solitaireCopy = (locale: Locale): typeof SOLITAIRE_COPY => puzzleTa
 export const solitaireOptions = (locale: Locale): typeof SOLITAIRE_OPTIONS => puzzleTable(SOLITAIRE_OPTIONS, "solitaireOptions", locale);
 
 /** A seat's wind as a sentence says it: "east", or 東 for a Japanese reader. */
-export function windIn(say: Speaker, at: number): string {
+export function windIn(say: Say, at: number): string {
   const wind = SEAT_WINDS[at]!;
   return say.locale === "de" ? say.pairName(wind.label, wind.kanji).text : say.pairName(wind.label, wind.kanji).text.toLowerCase();
 }
 
 /** A seat's wind as a name: "East", or 東. */
-export function windName(say: Speaker, at: number): string {
+export function windName(say: Say, at: number): string {
   const wind = SEAT_WINDS[at]!;
   return say.pairName(wind.label, wind.kanji).text;
 }
@@ -35,10 +35,10 @@ export function windName(say: Speaker, at: number): string {
  * A Mahjong seat's name as the table shows it: what the person typed, or the seat's wind where nobody
  * named it, or "Computer 2" said in the reader's language. The package gives the English ones.
  */
-export function mahjongSeatName(say: Speaker, seats: readonly AwaseSeat[], at: number): string {
+export function mahjongSeatName(say: Say, seats: readonly AwaseSeat[], at: number): string {
   const name = packageSeatName(seats, at);
   const computer = /^Computer (\d+)$/.exec(name);
-  if (computer !== null && seats[at]?.name === "") return say.say("pkumi.party.computerName", { n: computer[1]! });
+  if (computer !== null && seats[at]?.name === "") return say("pkumi.party.computerName", { n: computer[1]! });
   if (seats[at]?.name === "" || seats[at] === undefined) return windName(say, at);
   return name;
 }

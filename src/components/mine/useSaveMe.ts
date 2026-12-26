@@ -2,8 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { refusalText } from "@/lib/api/refusalText";
 
 /**
@@ -13,7 +12,7 @@ import { refusalText } from "@/lib/api/refusalText";
  * words. One hook so the two forms cannot come to save differently.
  */
 export function useSaveMe() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const router = useRouter();
   const [busy, setBusy] = useState(false);
   const [saved, setSaved] = useState(false);

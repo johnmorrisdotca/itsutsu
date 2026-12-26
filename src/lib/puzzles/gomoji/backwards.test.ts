@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { beforeAll, describe, expect, it } from "vitest";
 
 import { generatePuzzle } from "../generate";
@@ -8,7 +9,7 @@ import type { PuzzleKind, PuzzleLevel } from "../puzzles.types";
 import { freshSeed } from "../random";
 import { decodeKanaGuesses } from "../gomojiKana/kanaCode";
 import { decodeGuesses, languageOf } from "./code";
-import { speaker } from "../../i18n/i18n";
+
 import { backwardsGuesses, backwardsKeep, breaksBackwardsRule, breaksKeep, brokenBackwardsRule } from "./backwards";
 import { hiddenOfPlay, rowsOfPlay } from "./backwardsPlay";
 import { sakasaScore } from "./backwardsScore";
@@ -59,8 +60,8 @@ describe("Gomoji Sakasa 逆さ: played backwards", () => {
     const values = (refused as unknown as { values: { unit: string } }).values;
     expect(values.unit).toBe(way[0]!.toUpperCase());
     // The reader's language is chosen by the page: the same key says it in Japanese.
-    expect(speaker("ja").say("chk.hold.played", values)).toContain(values.unit);
-    expect(speaker("ja").say("chk.hold.played", values)).not.toMatch(/[a-z]{3}/);
+    expect(translatorFor("ja")("chk.hold.played", values)).toContain(values.unit);
+    expect(translatorFor("ja")("chk.hold.played", values)).not.toMatch(/[a-z]{3}/);
   });
 
   it.each(KINDS)("%s: has a way through every row without the word, at every length and level", (kind) => {

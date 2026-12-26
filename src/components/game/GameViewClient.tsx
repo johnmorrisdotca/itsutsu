@@ -3,8 +3,8 @@
 import { MoveFormatProvider } from "./MoveFormatContext";
 import type { MoveFormatChoice } from "@/lib/record/moveFormats";
 import dynamic from "next/dynamic";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 
 import type { RuleVariant } from "@/lib/gomoku/gomoku.types";
 import type { GameDetail } from "@/lib/history/gameHistory.types";
@@ -21,10 +21,10 @@ import type { GameDefaults } from "./gameDefaults";
  */
 /** What the board's own place says while the board loads. */
 function SettingOut() {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   return (
     <div className="flex min-h-[24rem] w-full items-center justify-center text-sm text-muted">
-      {say.say("gamescreen.settingUp")}
+      {say("gamescreen.settingUp")}
     </div>
   );
 }

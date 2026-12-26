@@ -1,3 +1,4 @@
+import { countValues } from "@/lib/i18n/formats";
 import Link from "@/components/ui/Link";
 
 import { PlayerName } from "@/components/players/PlayerName";
@@ -12,8 +13,8 @@ import { listable } from "@/lib/social/listable";
 import { playerKey } from "@/lib/rating/playerKey";
 import { PANEL_CLASS, SECTION_TITLE } from "@/components/ui/ui.constants";
 import { matchPath } from "@/lib/gomoku/slugs";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import { weave } from "@/lib/i18n/weave";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import type { PlayerRecord } from "@/lib/history/playerRecord";
 import type { TimeGiftRecord } from "@/lib/history/timeGifts";
 
@@ -71,18 +72,18 @@ export async function ItsutsuRecord({
    */
   emptyNote?: string;
 }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   if (record.games === 0) {
     return (
       <p className={`${PANEL_CLASS} text-sm text-muted`} data-testid="player-no-games">
-        {emptyNote ?? say.say("players.emptyNote")}
+        {emptyNote ?? say("players.emptyNote")}
       </p>
     );
   }
   return (
     <div className="flex flex-col gap-6">
       <section className={`${PANEL_CLASS} flex flex-col gap-3`}>
-        <h3 className={SECTION_TITLE}>{say.say("players.byGame")}</h3>
+        <h3 className={SECTION_TITLE}>{say("players.byGame")}</h3>
         {/*
           THE SAME TABLE AS EVERY OTHER RECORD ON THE SITE, which is what
           changed here. This had its own headings — "Won · Lost · Drawn" as ONE
@@ -102,7 +103,7 @@ export async function ItsutsuRecord({
         */}
         <RecordTable
           say={say}
-          subject={say.say("players.colGame")}
+          subject={say("players.colGame")}
           rows={record.byVariant.map((row) => ({
             key: row.variant,
             /*
@@ -142,42 +143,42 @@ export async function ItsutsuRecord({
           */
           columns={{ rating: false, xp: false, ip: false }}
           testId="player-by-variant"
-          empty={<>{say.say("players.noGamesHere")}</>}
+          empty={<>{say("players.noGamesHere")}</>}
         />
       </section>
 
       {record.recent.length > 0 ? (
         <section className={`${PANEL_CLASS} flex flex-col gap-3`}>
-          <h3 className={SECTION_TITLE}>{say.say("players.recentGames")}</h3>
+          <h3 className={SECTION_TITLE}>{say("players.recentGames")}</h3>
           <ul className="flex flex-col divide-y divide-rule text-sm">
             {record.recent.map((game) => (
               <li key={game.id} className="flex items-center justify-between gap-3 py-1.5" data-testid="player-recent-game">
                 <span className="flex min-w-0 items-center gap-2">
                   <GameThumb variant={game.variant} size="small" />
                   <span>
-                  {weave(say.say("players.versusLine"), {
-                    game: <GameName variant={game.variant} />,
-                    other: game.opponent ? (
+                  {say.rich("players.versusLine", {
+                    game: () => <GameName variant={game.variant} />,
+                    other: () => game.opponent ? (
                       <PlayerName
                         name={game.opponent}
                         memberId={opponents?.members.get(playerKey(game.opponent))?.id}
-                        fallback={say.say("players.anonymous")}
+                        fallback={say("players.anonymous")}
                         testId="player-opponent"
                         tag={opponents?.tags?.get(opponents.members.get(playerKey(game.opponent))?.id ?? "")}
                       />
                     ) : (
-                      say.say("players.anonymous")
-                    ),
+                      say("players.anonymous")
+                    )
                   })}
                   </span>
                 </span>
                 <span className="flex flex-wrap items-center justify-end gap-3">
                   <span className="inline-flex items-center gap-1 font-mono text-xs tabular-nums" data-testid="player-recent-outcome">
                     <ResultMark kind={markOfOutcome(game.outcome === "drew" ? "draw" : game.outcome)} />
-                    {say.say(game.outcome === "won" ? "players.outcomeWon" : game.outcome === "lost" ? "players.outcomeLost" : "players.outcomeDrawn")}
+                    {say(game.outcome === "won" ? "players.outcomeWon" : game.outcome === "lost" ? "players.outcomeLost" : "players.outcomeDrawn")}
                   </span>
                   <Link href={matchPath(game.variant, game.id)} className="text-xs underline-offset-2 hover:underline">
-                    {say.say("players.replay")}
+                    {say("players.replay")}
                   </Link>
                   {/*
                     And what to do about the person, beside the game they were
@@ -195,12 +196,12 @@ export async function ItsutsuRecord({
 
       {gifts.gaveIn > 0 || gifts.receivedIn > 0 ? (
         <p className="text-xs text-muted" data-testid="time-gifts">
-          {say.say("players.giftsLine", {
+          {say("players.giftsLine", {
             text: say.joined([
-              gifts.gaveIn > 0 ? say.count("players.giftsGave", gifts.gaveIn) : say.say("players.giftsNone"),
+              gifts.gaveIn > 0 ? say("players.giftsGave", { ...countValues(say.locale, gifts.gaveIn) }) : say("players.giftsNone"),
               ...(gifts.receivedIn > 0
                 ? [
-                    say.say("players.giftsReceived", {
+                    say("players.giftsReceived", {
                       count: say.number(gifts.receivedIn),
                       won: say.number(gifts.wonAfterReceiving),
                       lost: say.number(gifts.lostAfterReceiving),

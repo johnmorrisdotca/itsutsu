@@ -5,7 +5,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Button } from "@/components/ui/Controls";
 import { MOSAIC_SHAPES, type MosaicShape } from "@/lib/record/mosaic.constants";
 import { mosaicWords, shapeWords } from "@/lib/record/mosaicWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { nextPaint, pngOf, saveAs, shapeForScreen } from "@/lib/record/mosaicImage";
 
 import { MosaicFullScreen } from "./MosaicFullScreen";
@@ -59,7 +59,7 @@ export function MosaicPanel({
   /** Choices of the caller's own under the shapes, told which shape is chosen. */
   extra?: (shape: MosaicShape) => ReactNode;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const words = mosaicWords(say);
   const [shape, setShape] = useState<MosaicShape>(shapeForScreen);
   // The picture on the page, and the shape it was drawn in — which lags the choice by a drawing.

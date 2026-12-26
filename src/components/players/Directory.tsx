@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import Link from "@/components/ui/Link";
 import { PlayerName } from "@/components/players/PlayerName";
 
@@ -6,10 +7,9 @@ import { memberKind } from "@/lib/auth/memberKind";
 import { DirectoryFilters } from "@/components/players/DirectoryFilters";
 import { RecencyMark } from "@/components/mine/Recency";
 import { buddyMemberIds } from "@/lib/social/buddies";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { SITE_NAME } from "@/lib/i18n/siteName";
-import { weave } from "@/lib/i18n/weave";
+
 import { currentReader } from "@/lib/auth/currentReader";
 import { DIRECTORY_SORT_SPEC } from "@/lib/rating/directory.sort";
 import {
@@ -69,7 +69,7 @@ function directoryRow(
   scope: RecordScope,
   actions: ReturnType<typeof directoryActions>,
   ip: ReadonlyMap<string, number>,
-  say: Speaker,
+  say: Say,
 ): RecordTableRow {
   /*
    * EVERY GAME PLAYED HERE, off the member's own row. It was 0.147.1's fix that
@@ -143,8 +143,8 @@ function directoryRow(
         {entry.isNew ? (
           <span
             className="text-[0.7rem] font-semibold text-moss"
-            title={say.say("players.dirNew")}
-            aria-label={say.say("players.dirNewAria")}
+            title={say("players.dirNew")}
+            aria-label={say("players.dirNewAria")}
             data-testid="record-new"
           >
             新
@@ -207,7 +207,7 @@ function directoryRow(
        */
       <span
         className="ml-0.5 align-super text-[0.6rem] text-muted"
-        title={say.say("players.dirKeptMark")}
+        title={say("players.dirKeptMark")}
         data-testid="record-kept-mark"
       >
         ※
@@ -265,7 +265,7 @@ export async function Directory({
   query: string;
   now: Date;
 }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const params = new URLSearchParams(query);
   const asked = readDirectoryPaging(params);
   /*
@@ -333,12 +333,12 @@ export async function Directory({
   return (
     <div className="flex flex-col gap-4" data-testid="directory-section">
       <p className="text-sm text-muted">
-        {weave(say.say("players.dirLead"), {
-          board: (
+        {say.rich("players.dirLead", {
+          board: () => (
             <Link href="/xp" className="underline underline-offset-4" data-testid="directory-xp-board">
-              {say.say("players.dirBoard")}
+              {say("players.dirBoard")}
             </Link>
-          ),
+          )
         })}
       </p>
       {/*
@@ -366,19 +366,19 @@ export async function Directory({
         */
         worldwide={
           scopeWorthAsking(anyKept ? 2 : 1) ? (
-            <RecordScopeBar say={say} base="/players" query={query} scope={scope} label={say.say("players.dirScope")} />
+            <RecordScopeBar say={say} base="/players" query={query} scope={scope} label={say("players.dirScope")} />
           ) : null
         }
       />
       <DirectoryNarrowed say={say} filter={filter} query={query} rememberedWho={rememberedWho} />
       {refused ? (
         <p className="text-sm text-muted" data-testid="directory-sort-refused">
-          {say.say("players.dirSortRefused")}
+          {say("players.dirSortRefused")}
         </p>
       ) : null}
       <RecordTable
         say={say}
-        subject={say.say("players.colMember")}
+        subject={say("players.colMember")}
         rows={people.map((entry) => directoryRow(entry, scope, actions, ip, say))}
         // XP is on by default on every table of people; only `joined` and the
         // controls are this table's own.
@@ -400,15 +400,16 @@ export async function Directory({
         caption={
           anyKept ? (
             <p className="text-xs leading-snug text-muted" data-testid="directory-kept-note">
-              {weave(say.say("players.dirKeptNote", { site: SITE_NAME }), {
-                mark: <span className="align-super text-[0.6rem]">※</span>,
-                bold: <span className="font-medium text-ink-soft">{say.say("players.dirNoUpdate")}</span>,
+              {say.rich("players.dirKeptNote", {
+                site: SITE_NAME,
+                mark: () => <span className="align-super text-[0.6rem]">※</span>,
+                bold: () => <span className="font-medium text-ink-soft">{say("players.dirNoUpdate")}</span>
               })}
               {tallySorted ? (
                 <>
                   {" "}
                   <span data-testid="directory-sort-here-note">
-                    {say.say("players.dirSortHere", { site: SITE_NAME })}
+                    {say("players.dirSortHere", { site: SITE_NAME })}
                   </span>
                 </>
               ) : null}
@@ -419,7 +420,7 @@ export async function Directory({
 
       <div className="flex flex-wrap items-center gap-3">
         <p className="text-sm text-muted" data-testid="directory-page-count">
-          {say.say("players.dirCount", { shown: say.number(people.length), total: say.number(page.matching) })}
+          {say("players.dirCount", { shown: say.number(people.length), total: say.number(page.matching) })}
         </p>
         {page.next === null ? null : (
           <Link
@@ -427,7 +428,7 @@ export async function Directory({
             className={`${BUTTON_BASE} ${BUTTON_QUIET}`}
             data-testid="directory-next"
           >
-            {say.say("players.showNext", { count: say.number(Math.min(paging.limit, page.matching - people.length)) })}
+            {say("players.showNext", { count: say.number(Math.min(paging.limit, page.matching - people.length)) })}
           </Link>
         )}
         {/*
@@ -445,7 +446,7 @@ export async function Directory({
             className="text-sm underline underline-offset-4"
             data-testid="directory-top"
           >
-            {say.say("players.dirTop")}
+            {say("players.dirTop")}
           </Link>
         )}
         {paging.sort.asked ? (
@@ -454,7 +455,7 @@ export async function Directory({
             className="text-sm underline underline-offset-4"
             data-testid="directory-own-order"
           >
-            {say.say("players.dirOwnOrder")}
+            {say("players.dirOwnOrder")}
           </Link>
         ) : null}
       </div>

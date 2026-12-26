@@ -1,4 +1,4 @@
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import type { WordScore } from "@johnmorrisdotca/kotoba";
 import { POINTS_A_HELP } from "@/lib/puzzles/puzzlePoints";
@@ -25,27 +25,27 @@ const PARTS: { key: keyof Omit<Scored, "total">; label: PhraseKey }[] = [
  * than printing a row of noughts.
  */
 export function WordScoreLine({ score, headStart = false }: { score: Scored; headStart?: boolean }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const parts = PARTS.filter((part) => (score[part.key] ?? 0) > 0);
   const total = Math.max(0, score.total - (headStart ? POINTS_A_HELP : 0));
   return (
     <div className={`${SELECTABLE} flex flex-col gap-1`} data-testid="word-score" data-total={total}>
       <p className="text-base">
         {pointsWith(say, total)}
-        {score.total === 0 ? <span className="text-muted"> {say.say("pword.score.nothingFound")}</span> : null}
+        {score.total === 0 ? <span className="text-muted"> {say("pword.score.nothingFound")}</span> : null}
       </p>
       {parts.length > 0 || headStart ? (
         <p className="text-xs text-muted">
           {parts.map((part, index) => (
             <span key={part.key} data-testid={`word-score-${part.key}`}>
               {index > 0 ? " · " : ""}
-              {say.say(part.label)} <span className="tabular-nums">{score[part.key] ?? 0}</span>
+              {say(part.label)} <span className="tabular-nums">{score[part.key] ?? 0}</span>
             </span>
           ))}
           {headStart ? (
             <span data-testid="word-score-head-start">
               {parts.length > 0 ? " · " : ""}
-              {say.say("pword.score.headStart")} <span className="tabular-nums">−{POINTS_A_HELP}</span>
+              {say("pword.score.headStart")} <span className="tabular-nums">−{POINTS_A_HELP}</span>
             </span>
           ) : null}
         </p>

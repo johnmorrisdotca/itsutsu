@@ -1,6 +1,7 @@
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import { boardWords } from "@/lib/gomoku/boardWords";
 import { variantName } from "@/lib/gomoku/variantCopy";
-import { speaker, type Speaker } from "@/lib/i18n/i18n";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 
 import type { BoardStory } from "./board.types";
@@ -13,18 +14,18 @@ import type { BoardStory } from "./board.types";
 export function playedHereStory(
   game: { blackName: string; whiteName: string; variant: string; size: number; playedAt: Date | string },
   kind: { label: string; kanji: string },
-  say: Speaker = speaker("en"),
+  say: Say = translatorFor("en"),
 ): BoardStory {
   const day = new Date(game.playedAt).toISOString().slice(0, 10);
   return {
     kind: kind.label,
     kanji: kind.kanji,
-    title: say.say("boardlook.storyTitle", {
+    title: say("boardlook.storyTitle", {
       black: game.blackName,
       white: game.whiteName,
       game: variantName(game.variant, say),
       board: boardWords(game.variant, game.size, say),
     }),
-    source: say.say("boardlook.playedOn", { day, site: SITE_NAME }),
+    source: say("boardlook.playedOn", { day, site: SITE_NAME }),
   };
 }

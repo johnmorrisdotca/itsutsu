@@ -1,8 +1,8 @@
 "use client";
 
 import type { ReactNode } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { TOWER_SIDES, type TowerClues, type TowerSide } from "@/lib/puzzles/towers/code";
 
@@ -30,7 +30,7 @@ const SIDE_PHRASES: Record<TowerSide, PhraseKey> = { top: "pgrid.tower.top", bot
  * with no clue is left empty wood.
  */
 export function TowerRing({ size, clues, children }: { size: number; clues: TowerClues; children: ReactNode }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   const span = size + 2;
   return (
     <div
@@ -51,7 +51,7 @@ export function TowerRing({ size, clues, children }: { size: number; clues: Towe
               data-side={side}
               data-at={at}
             >
-              <span className="sr-only">{say.say("pgrid.tower.seen", { side: say.say(SIDE_PHRASES[side], { n: String(at + 1) }) })}</span>
+              <span className="sr-only">{say("pgrid.tower.seen", { side: say(SIDE_PHRASES[side], { n: String(at + 1) }) })}</span>
               {clue}
             </span>
           );

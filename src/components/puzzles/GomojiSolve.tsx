@@ -1,8 +1,8 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { RevealOnMount } from "@/components/ui/RevealOnMount";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import { phraseWith } from "@/components/i18n/phraseWith";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
+
 import Link from "@/components/ui/Link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 
@@ -93,7 +93,7 @@ export function GomojiSolve({
 }) {
   const hydrated = useHydrated();
   const { style } = useWordStyle();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const keys = useWordKeys();
   // The same board colour picker a Reversi or Gomoku board offers (`useFeltChoice`); every Gomoji style shares it.
   const { felt, chooseFelt } = useFeltChoice(appearance);
@@ -181,18 +181,18 @@ export function GomojiSolve({
     if (closed) return;
     const word = wordOf(typing);
     if (word === null) {
-      setSaid(say.say("pword.solve.guessLetters", { size: String(size) }));
+      setSaid(say("pword.solve.guessLetters", { size: String(size) }));
       return;
     }
     if (!isWord(word, size, lang) && !(words.words.includes(word) && isDailyPoolWord(lang, size, word))) {
-      setSaid(say.say("pword.solve.notInList", { word: word.toUpperCase() }));
+      setSaid(say("pword.solve.notInList", { word: word.toUpperCase() }));
       return;
     }
     // Strict holds a guess to what every board still being played has found; a found board asks nothing more.
     // A Sakasa holds every guess to what the rows uncovered, whatever Strict says (`breaksBackwardsRule`).
     const breaks = backwards ? breaksBackwardsRule(kind, guesses, hidden, word, say) : strict ? (boards.filter((board) => !board.found).map((board) => breaksHardRule(board.rows, board.word, word, say)).find((each) => each !== null) ?? null) : null;
     if (breaks !== null) {
-      setSaid(say.say("pword.solve.refused", { mode: backwards ? say.pairName(BACKWARDS_DISPLAY.label, BACKWARDS_DISPLAY.kanji).text : say.say("pset.strict"), reason: breaks }));
+      setSaid(say("pword.solve.refused", { mode: backwards ? say.pairName(BACKWARDS_DISPLAY.label, BACKWARDS_DISPLAY.kanji).text : say("pset.strict"), reason: breaks }));
       return;
     }
     const at = begin();
@@ -243,8 +243,8 @@ export function GomojiSolve({
     done !== null && done.outOfGuesses ? (
       <WordAnswerCard
         outOfTime={done.outOfTime}
-        headline={backwards && !done.outOfTime ? say.say("pword.out.caughtShort", { n: String(guesses.length) }) : done.outOfTime ? say.say("puzzle.outcome.outOfTime") : say.say("pword.out.guesses", { rows: String(rows) })}
-        label={!backwards && many ? say.say("pword.out.theWords") : !backwards && dodge !== null && dodge.standing > 1 ? say.say("pword.out.stillHiding", { count: String(dodge.standing) }) : say.say("pword.out.theWord")}
+        headline={backwards && !done.outOfTime ? say("pword.out.caughtShort", { n: String(guesses.length) }) : done.outOfTime ? say("puzzle.outcome.outOfTime") : say("pword.out.guesses", { rows: String(rows) })}
+        label={!backwards && many ? say("pword.out.theWords") : !backwards && dodge !== null && dodge.standing > 1 ? say("pword.out.stillHiding", { count: String(dodge.standing) }) : say("pword.out.theWord")}
         words={words.words}
         kana={false}
       />
@@ -292,12 +292,8 @@ export function GomojiSolve({
         <>
           <p className="min-h-5 text-sm text-muted" data-testid="word-said" aria-live="polite">
             {said ?? (backwards
-              ? say.count("pword.solve.typeBackwards", rows - guesses.length, { size: String(size) })
-              : say.count("pword.solve.typeA", rows - guesses.length, {
-                  size: String(size),
-                  goes: count === 4 ? say.say("pword.solve.goesFour") : many ? say.say("pword.solve.goesTwo") : "",
-                  dodge: dodge === null ? "" : say.count("pword.solve.hideAmong", dodge.standing),
-                }))}
+              ? say("pword.solve.typeBackwards", { ...countValues(say.locale, rows - guesses.length), size: String(size) })
+              : say("pword.solve.typeA", { ...countValues(say.locale, rows - guesses.length), size: String(size), goes: count === 4 ? say("pword.solve.goesFour") : many ? say("pword.solve.goesTwo") : "", dodge: dodge === null ? "" : say("pword.solve.hideAmong", { ...countValues(say.locale, dodge.standing) }) }))}
           </p>
           <div className={`${wordKeysClass(keys.shown)} flex-col`} data-testid="word-keys-box">
             <WordKeyboard known={known} split={split} counted={counted} typed={typedCounts(typing.slots)} style={style} lang={lang} disabled={pausing.paused} onLetter={letter} onEnter={enter} onBack={back} />
@@ -314,14 +310,14 @@ export function GomojiSolve({
           {/* Where the word went, and what playing it out paid: a loss is kept, never lost. */}
           {hasAccount && race === null ? (
             <p className="text-xs text-muted" data-testid="word-kept">
-              {done.paid !== null && done.paid.points > 0 ? say.say("pword.out.playedOutPaid", { points: String(done.paid.points) }) : ""}
-              {say.say("pword.out.keptBefore")}
+              {done.paid !== null && done.paid.points > 0 ? say("pword.out.playedOutPaid", { points: String(done.paid.points) }) : ""}
+              {say("pword.out.keptBefore")}
               {say.pairsWithKanji ? " " : ""}
               <Link href={viewHref("completed")} className="underline">
-                {say.say("puzzle.done.keptLink")}
+                {say("puzzle.done.keptLink")}
               </Link>
               {say.pairsWithKanji ? " " : ""}
-              {say.say("pword.out.keptAfter")}
+              {say("pword.out.keptAfter")}
             </p>
           ) : null}
           <div className="flex flex-wrap gap-2" data-testid="puzzle-way-on">
@@ -330,11 +326,11 @@ export function GomojiSolve({
               className={`${BUTTON_BASE} ${BUTTON_STRONG}`}
               data-testid="word-another"
             >
-              {say.say(count === 4 ? "pword.out.anotherFour" : many ? "pword.out.anotherTwo" : "pword.out.anotherOne")}
+              {say(count === 4 ? "pword.out.anotherFour" : many ? "pword.out.anotherTwo" : "pword.out.anotherOne")}
             </Link>
             <PuzzleWayBack kind={kind} />
           </div>
-          <PuzzleWallpaper puzzle={puzzle} result={done.outOfTime ? say.say("puzzle.outcome.outOfTime") : backwards ? say.say("pword.out.caughtShort", { n: String(guesses.length) }) : say.say("pword.out.guesses", { rows: String(rows) })} />
+          <PuzzleWallpaper puzzle={puzzle} result={done.outOfTime ? say("puzzle.outcome.outOfTime") : backwards ? say("pword.out.caughtShort", { n: String(guesses.length) }) : say("pword.out.guesses", { rows: String(rows) })} />
         </RevealOnMount>
       ) : (
         <>
@@ -349,32 +345,31 @@ export function GomojiSolve({
       */}
       {lang === "en" || lang === "pop" ? null : (
         <p className={`${SELECTABLE} text-xs text-muted`} data-testid="word-credit">
-          {phraseWith(say.say("pword.credit.words"), {
-            source:
-              lang === "fr" ? (
+          {say.rich("pword.credit.words", {
+            source: () => lang === "fr" ? (
                 <a href="http://www.lexique.org" className="underline" rel="noreferrer" target="_blank">
                   Lexique 3.83
                 </a>
               ) : (
                 <a href="https://github.com/languagetool-org/german-pos-dict" className="underline" rel="noreferrer" target="_blank">
-                  {say.say("pword.credit.languageTool")}
+                  {say("pword.credit.languageTool")}
                 </a>
               ),
-            wiktionary: (
+            wiktionary: () => (
               <a href="https://en.wiktionary.org" className="underline" rel="noreferrer" target="_blank">
                 Wiktionary
               </a>
             ),
-            frequency: (
+            frequency: () => (
               <a href="https://github.com/hermitdave/FrequencyWords" className="underline" rel="noreferrer" target="_blank">
                 FrequencyWords
               </a>
             ),
-            licence: (
+            licence: () => (
               <a href="https://creativecommons.org/licenses/by-sa/4.0/" className="underline" rel="noreferrer" target="_blank">
                 CC BY-SA 4.0
               </a>
-            ),
+            )
           })}
         </p>
       )}

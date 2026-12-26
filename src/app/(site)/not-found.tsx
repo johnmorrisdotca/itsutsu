@@ -1,7 +1,7 @@
 import Link from "@/components/ui/Link";
 
 import { BrandAvatar, BrandStones } from "@/components/layout/BrandMarks";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
 /**
  * Nothing at this address. A wrong game slug, a match that was never played,
@@ -9,7 +9,7 @@ import { currentSpeaker } from "@/lib/i18n/currentLocale";
  * told which it was.
  */
 export default async function NotFound() {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   return (
     <div className="paper flex flex-1 flex-col items-center justify-center gap-6 px-4 py-16 text-center">
       <BrandAvatar className="size-20 opacity-90" />
@@ -18,26 +18,26 @@ export default async function NotFound() {
         <h1 className="font-mincho text-3xl font-bold">
           {say.pairsWithKanji ? (
             <>
-              何もない <span className="text-base font-normal text-muted">{say.say("chrome.notFound.title")}</span>
+              何もない <span className="text-base font-normal text-muted">{say("chrome.notFound.title")}</span>
             </>
           ) : (
-            say.say("chrome.notFound.title")
+            say("chrome.notFound.title")
           )}
         </h1>
         <p className="max-w-sm text-sm text-muted" data-width-reason="a short notice centred on a page with no frame">
-          {say.say("chrome.notFound.body")}
+          {say("chrome.notFound.body")}
         </p>
       </div>
       <BrandStones className="opacity-70" />
       <nav className="flex flex-wrap justify-center gap-4 text-sm">
         <Link href="/games" className="underline underline-offset-4">
-          {say.say("nav.games")}
+          {say("nav.games")}
         </Link>
         <Link href="/" className="underline underline-offset-4">
-          {say.say("chrome.notFound.home")}
+          {say("chrome.notFound.home")}
         </Link>
         <Link href="/history" className="underline underline-offset-4">
-          {say.say("nav.record")}
+          {say("nav.record")}
         </Link>
       </nav>
     </div>

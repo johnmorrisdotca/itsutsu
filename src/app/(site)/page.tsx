@@ -1,3 +1,5 @@
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import { redirect } from "next/navigation";
 
 import Link from "@/components/ui/Link";
@@ -15,13 +17,12 @@ import { currentReader } from "@/lib/auth/currentReader";
 import { FEED_PATH } from "@/lib/feed/feed.constants";
 import { currentMemberId } from "@/lib/auth/currentSession";
 import { addressFor } from "@/lib/i18n/addresses";
-import { currentLocale, currentSpeaker, readersLocale } from "@/lib/i18n/currentLocale";
+import { currentLocale, currentTranslations, readersLocale } from "@/lib/i18n/currentLocale";
 import { DEFAULT_LOCALE } from "@/lib/i18n/i18n.constants";
 import { languageOnAccount } from "@/lib/i18n/memberLanguage";
-import type { Speaker } from "@/lib/i18n/i18n";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { SITE_NAME } from "@/lib/i18n/siteName";
-import { weave } from "@/lib/i18n/weave";
+
 import { siteNumbers } from "@/lib/site/siteNumbers";
 import { RULE_VARIANT_LIST } from "@/lib/gomoku/gomoku.constants";
 import { GUIDES } from "@/lib/learn/strategy";
@@ -45,10 +46,10 @@ const PITCH = [
 ] as const satisfies readonly { title: PhraseKey; kanji: string; body: string }[];
 
 /** A card's paragraph. Two of them carry a count read from the catalogue: the games, and the guides on the shelf. */
-function pitchBody(body: (typeof PITCH)[number]["body"], say: Speaker): string {
-  if (body === "home.fiveBody") return say.say(body, { count: say.number(RULE_VARIANT_LIST.length) });
-  if (body === "home.learn") return say.count(body, GUIDES.length);
-  return say.say(body);
+function pitchBody(body: (typeof PITCH)[number]["body"], say: Say): string {
+  if (body === "home.fiveBody") return say(body, { count: say.number(RULE_VARIANT_LIST.length) });
+  if (body === "home.learn") return say(body, { ...countValues(say.locale, GUIDES.length) });
+  return say(body);
 }
 
 export default async function Home() {
@@ -58,14 +59,14 @@ export default async function Home() {
 
   // The header has already asked; the member row behind it is cached for the
   // request, so asking again here reads no more than the cookie.
-  const [reader, numbers, say] = await Promise.all([currentReader(), siteNumbers(), currentSpeaker()]);
-  const story = say.pair("home.storyTitle", "由来");
+  const [reader, numbers, say] = await Promise.all([currentReader(), siteNumbers(), currentTranslations()]);
+  const story = say.pair(say("home.storyTitle"), "由来");
   return (
     <Page>
       <SiteHeader hero />
 
       <section className="flex flex-col items-center gap-5 text-center" data-testid="front-door">
-        <h1 className="text-2xl font-semibold sm:text-3xl">{say.say("home.hero")}</h1>
+        <h1 className="text-2xl font-semibold sm:text-3xl">{say("home.hero")}</h1>
         {/*
           The whole catalogue, counted from the list /games draws, and the
           count leads to that list: it counted only the board games for two long after
@@ -73,12 +74,12 @@ export default async function Home() {
           know when a game is added.
         */}
         <p className="text-sm text-muted sm:text-base" data-testid="front-catalogue">
-          {weave(say.say("home.catalogue"), {
-            count: (
+          {say.rich("home.catalogue", {
+            count: () => (
               <Link href="/games/list" className="underline underline-offset-4" data-testid="front-catalogue-count">
-                {say.count("count.gameKind", EVERY_KIND_KEY.length)}
+                {say("count.gameKind", { ...countValues(say.locale, EVERY_KIND_KEY.length) })}
               </Link>
-            ),
+            )
           })}
         </p>
         {/*
@@ -89,21 +90,22 @@ export default async function Home() {
           `siteNumbers.ts`.
         */}
         <p className="text-xs text-muted" data-testid="site-numbers">
-          {weave(say.say("home.numbers", { site: SITE_NAME }), {
-            players: (
+          {say.rich("home.numbers", {
+            site: SITE_NAME,
+            players: () => (
               <Link href="/players" className="underline underline-offset-4" data-testid="site-numbers-players">
-                {say.count("count.player", numbers.players)}
+                {say("count.player", { ...countValues(say.locale, numbers.players) })}
               </Link>
             ),
-            games: <GameCount count={say.count("count.gamePlayed", numbers.games)} pool="people" testId="site-numbers-games" />,
-            here: say.say("home.hereNow", { count: say.number(numbers.hereNow) }),
+            games: () => <GameCount count={say("count.gamePlayed", { ...countValues(say.locale, numbers.games) })} pool="people" testId="site-numbers-games" />,
+            here: () => say("home.hereNow", { count: say.number(numbers.hereNow) })
           })}
           {!reader.signedIn && (
             <>
               {/* The gap between two sentences in the reader's language: a space in English, none in Japanese. */}
               {say.sentences(["", ""])}
               <a href="#beta" className="underline underline-offset-4" data-testid="site-numbers-beta">
-                {say.say("home.numbersAsk")}
+                {say("home.numbersAsk")}
               </a>
               {say.sentence("")}
             </>
@@ -121,11 +123,11 @@ export default async function Home() {
         <div className="flex flex-wrap justify-center gap-3" data-testid="front-door-ways">
           {reader.signedIn ? null : (
             <Link href={ASK_FOR_INVITE_PATH} className={`${BUTTON_BASE} ${BUTTON_STRONG} px-5 py-2 text-base`} data-testid="enter-ask">
-              {say.say("home.askInvite")}
+              {say("home.askInvite")}
             </Link>
           )}
           <Link href="/learn" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-5 py-2 text-base`} data-testid="enter-learn">
-            {say.say("home.learnGames")}
+            {say("home.learnGames")}
           </Link>
           {/*
             A member's own feed: what they and their buddies have been doing.
@@ -134,7 +136,7 @@ export default async function Home() {
           */}
           {reader.memberId !== null ? (
             <Link href={FEED_PATH} className={`${BUTTON_BASE} ${BUTTON_QUIET} px-5 py-2 text-base`} data-testid="enter-feed">
-              {say.say("feed.homeLink")}
+              {say("feed.homeLink")}
             </Link>
           ) : null}
         </div>
@@ -147,7 +149,7 @@ export default async function Home() {
 
       <section className="grid gap-4 md:grid-cols-2">
         {PITCH.map((item) => {
-          const title = say.pair(item.title, item.kanji);
+          const title = say.pair(say(item.title), item.kanji);
           return (
             <div key={item.title} className={`${PANEL_CLASS} flex flex-col gap-2`}>
               <h2 className={SECTION_HEADING}>
@@ -169,13 +171,13 @@ export default async function Home() {
           {story.text}
           {story.kanji === null ? null : <span className="font-mincho text-xs font-normal opacity-70">{story.kanji}</span>}
         </h2>
-        <p className="text-sm leading-relaxed text-ink-soft">{say.say("home.story.one", { site: SITE_NAME })}</p>
+        <p className="text-sm leading-relaxed text-ink-soft">{say("home.story.one", { site: SITE_NAME })}</p>
         <p className="text-sm leading-relaxed text-ink-soft">
-          {weave(say.say("home.story.two"), { kanji: <span className="font-mincho">五つ</span> })}
+          {say.rich("home.story.two", { kanji: () => <span className="font-mincho">五つ</span> })}
         </p>
         <p className="text-sm">
           <Link href="/about" className="font-medium underline underline-offset-4" data-testid="read-story">
-            {say.say("home.story.read")}
+            {say("home.story.read")}
           </Link>
         </p>
       </section>
@@ -187,18 +189,19 @@ export default async function Home() {
       */}
       {!reader.signedIn && (
         <footer className="border-t border-rule pt-5 text-xs text-muted" data-testid="invite-line">
-          {weave(say.say("home.door", { site: SITE_NAME }), {
-            kanji: <span className="font-mincho">五つ</span>,
-            enter: (
+          {say.rich("home.door", {
+            site: SITE_NAME,
+            kanji: () => <span className="font-mincho">五つ</span>,
+            enter: () => (
               <Link href="/join" className="underline underline-offset-4">
-                {say.say("home.doorEnter")}
+                {say("home.doorEnter")}
               </Link>
             ),
-            ask: (
+            ask: () => (
               <Link href={ASK_FOR_INVITE_PATH} className="underline underline-offset-4" data-testid="invite-line-ask">
-                {say.say("home.doorAsk")}
+                {say("home.doorAsk")}
               </Link>
-            ),
+            )
           })}
         </footer>
       )}

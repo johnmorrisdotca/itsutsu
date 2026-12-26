@@ -1,5 +1,5 @@
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import { weave } from "@/lib/i18n/weave";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import { Figures } from "@/components/ui/Figures";
 import { PlayedFigure, RecordFigure } from "./PlayerRecord";
 import { RecordTable } from "./RecordTable";
@@ -35,10 +35,10 @@ import { SECTION_TITLE } from "@/components/ui/ui.constants";
  * print, which is the same as not saying it.
  */
 export async function SnapshotWarning() {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   return (
     <p className="text-xs leading-snug text-muted" data-testid="whole-record-snapshot">
-      {weave(say.say("players.snapshot"), { bold: <span className="font-semibold text-ink-soft">{say.say("players.snapshotBold")}</span> })}
+      {say.rich("players.snapshot", { bold: () => <span className="font-semibold text-ink-soft">{say("players.snapshotBold")}</span> })}
     </p>
   );
 }
@@ -57,8 +57,8 @@ export async function WholeRecordPanel({
   showFigures?: boolean;
 }) {
   if (whole.figures.played === 0) return null;
-  const say = await currentSpeaker();
-  const title = say.pair("players.wholeTitle", "通算");
+  const say = await currentTranslations();
+  const title = say.pair(say("players.wholeTitle"), "通算");
 
   return (
     <section className="flex flex-col gap-3" data-testid="whole-record">
@@ -78,7 +78,7 @@ export async function WholeRecordPanel({
           testId="whole-record-figures"
           figures={[
             {
-              label: say.say("players.colPlayed"),
+              label: say("players.colPlayed"),
               value: (
                 <PlayedFigure
                   say={say}
@@ -93,7 +93,7 @@ export async function WholeRecordPanel({
               testId: "whole-played",
             },
             {
-              label: say.say("players.wld"),
+              label: say("players.wld"),
               /*
                 A total that includes another site has no set of games here to
                 open — it is partly a number copied down once. When this site
@@ -112,7 +112,7 @@ export async function WholeRecordPanel({
               ),
               testId: "whole-record-line",
             },
-            { label: say.say("players.colWinRate"), value: winRateText(whole.figures.winRate), testId: "whole-win-rate" },
+            { label: say("players.colWinRate"), value: winRateText(whole.figures.winRate), testId: "whole-win-rate" },
           ]}
         />
       ) : null}
@@ -135,7 +135,7 @@ export async function WholeRecordPanel({
       */}
       <RecordTable
         say={say}
-        subject={say.say("players.colSite")}
+        subject={say("players.colSite")}
         rows={whole.sources.map((source) => ({
           key: source.site,
           subject: (
@@ -163,7 +163,7 @@ export async function WholeRecordPanel({
                 )}
               </span>
               {source.handle !== null ? (
-                <span className="ml-1.5 text-muted">{say.say("players.asHandle", { handle: source.handle })}</span>
+                <span className="ml-1.5 text-muted">{say("players.asHandle", { handle: source.handle })}</span>
               ) : null}
             </>
           ),
@@ -179,7 +179,7 @@ export async function WholeRecordPanel({
           */
           of: { player: name, memberId, here: source.here },
           streak: null,
-          streakBlankBecause: say.say("players.wholeStreakBlank"),
+          streakBlankBecause: say("players.wholeStreakBlank"),
         }))}
         /*
           `xp: false` BECAUSE THE ROWS ARE SITES, NOT PEOPLE. The XP column is
@@ -189,13 +189,13 @@ export async function WholeRecordPanel({
         */
         columns={{ rating: false, xp: false, ip: false }}
         testId="whole-record-sources"
-        empty={<>{say.say("players.wholeEmpty")}</>}
+        empty={<>{say("players.wholeEmpty")}</>}
       />
 
       {whole.kept && showFigures ? <SnapshotWarning /> : null}
 
       <p className="text-xs leading-snug text-muted" data-testid="whole-record-no-rating">
-        {say.say("players.noCombined")}
+        {say("players.noCombined")}
       </p>
     </section>
   );

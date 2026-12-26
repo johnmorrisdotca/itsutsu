@@ -4,8 +4,8 @@ import type { ReactNode } from "react";
 
 import Link from "@/components/ui/Link";
 
-import { phraseWith } from "@/components/i18n/phraseWith";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import type { BoardThemeTokens } from "@/components/board/board.types";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG, PANEL_CLASS } from "@/components/ui/ui.constants";
 import type { LinkLayout } from "@johnmorrisdotca/tsunagi";
@@ -52,7 +52,7 @@ export function TsunagiSolvedView({
   /** What sits directly under the board: the level's row of chips. */
   under?: ReactNode;
 }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   return (
     <>
       <TsunagiViewport size={layout.size}>
@@ -62,12 +62,12 @@ export function TsunagiSolvedView({
       <div className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="tsunagi-solved-already">
         <p className="text-sm">
           {best === null
-            ? say.say("pmaze.tsunagi.solvedAlready")
-            : phraseWith(say.say("pmaze.tsunagi.solvedAlreadyBest"), { time: <SolveTime kind="tsunagi" solveId={best.solveId} elapsedMs={best.elapsedMs} mine testId="tsunagi-best-time" /> })}
+            ? say("pmaze.tsunagi.solvedAlready")
+            : say.rich("pmaze.tsunagi.solvedAlreadyBest", { time: () => <SolveTime kind="tsunagi" solveId={best.solveId} elapsedMs={best.elapsedMs} mine testId="tsunagi-best-time" /> })}
         </p>
         <p className="flex flex-wrap gap-2">
           <button type="button" className={`${BUTTON_BASE} ${BUTTON_STRONG}`} onClick={onRestart} data-testid="tsunagi-restart-solved">
-            {say.say("puzzle.press.restart")}
+            {say("puzzle.press.restart")}
           </button>
           {next === null ? null : (
             <Link href={next.href} className={`${BUTTON_BASE} ${BUTTON_QUIET}`} data-testid="puzzle-next-level">
@@ -79,7 +79,7 @@ export function TsunagiSolvedView({
           </Link>
         </p>
         <p className="text-xs text-muted">
-          {attempts > 0 ? say.say("pmaze.tsunagi.restartAttempt", { count: String(attempts + 1) }) : say.say("pmaze.tsunagi.restartAgain")}
+          {attempts > 0 ? say("pmaze.tsunagi.restartAttempt", { count: String(attempts + 1) }) : say("pmaze.tsunagi.restartAgain")}
         </p>
       </div>
     </>

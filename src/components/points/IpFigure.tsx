@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "@/components/ui/Link";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { thousands } from "@/lib/ui/thousands";
 import type { IpScope } from "@/lib/points/ipBoards";
 
@@ -36,14 +36,14 @@ export function IpFigure({
   className?: string;
   testId?: string;
 }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   const href = ipHref(scope, memberId, month, week);
   const text = `${thousands(ip)}${suffix}`;
   if (href === null || ip === 0) {
     return (
       <span
         className={className}
-        title={ip === 0 ? undefined : say.say("points.figure.several")}
+        title={ip === 0 ? undefined : say("points.figure.several")}
         data-testid={testId}
       >
         {text}
@@ -51,7 +51,7 @@ export function IpFigure({
     );
   }
   return (
-    <Link href={href} className={`underline-offset-2 hover:underline ${className}`} title={say.say("points.figure.games")} data-testid={testId}>
+    <Link href={href} className={`underline-offset-2 hover:underline ${className}`} title={say("points.figure.games")} data-testid={testId}>
       {text}
     </Link>
   );

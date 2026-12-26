@@ -5,7 +5,9 @@ import { BOARD_GRIDS, RULE_VARIANTS } from "@/lib/gomoku/gomoku.constants";
 import { replayTimeline } from "@/lib/gomoku/replay";
 
 import { framesOf, mosaicDraws, mosaicGrid, mosaicLayout, mosaicPlan, mosaicSvg, pickFrames } from "./mosaic";
-import { MOSAIC_COPY, MOSAIC_MOST_TILES, MOSAIC_PICKS, MOSAIC_SHAPES, type MosaicShape } from "./mosaic.constants";
+import { translatorFor } from "@/lib/i18n/translations";
+import { mosaicWords } from "./mosaicWords";
+import { MOSAIC_MOST_TILES, MOSAIC_PICKS, MOSAIC_SHAPES, type MosaicShape } from "./mosaic.constants";
 import type { MosaicFrame } from "./mosaic.types";
 import { MOSAIC_WORDMARK } from "./mosaicLogo.constants";
 
@@ -178,7 +180,7 @@ describe("mosaicSvg's labels and title bar", () => {
     const svg = picture(seven);
     expect(svg).toContain(">7 · D5</text>");
     expect(svg).toContain(">1 · A5</text>");
-    expect(svg).toContain(MOSAIC_COPY.shownOf(6, 7));
+    expect(svg).toContain(mosaicWords(translatorFor('en')).shownOf(6, 7));
     expect(picture(frames)).not.toContain("positions");
   });
 

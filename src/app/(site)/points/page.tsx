@@ -10,7 +10,7 @@ import { SiteHeader } from "@/components/layout/SiteHeader";
 import { IpBoard } from "@/components/points/IpBoard";
 import { PANEL_CLASS, SECTION_TITLE, TABLE_SCROLL } from "@/components/ui/ui.constants";
 import { GAME_FAMILIES, boardGamesOf } from "@/lib/gomoku/families";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { boardSizesFor } from "@/lib/gomoku/gomoku.constants";
 import { isPuzzleKind } from "@/lib/catalogue/gameKeys";
 import { GAME_MAX_BASE, gameMax, RESULT_MOST, RESULT_SHARES, RESULT_STEP } from "@/lib/points/gamePoints";
@@ -37,49 +37,49 @@ const percent = (share: number) => `${Math.round(share * 100)}%`;
  * never typed into a sentence, so this page cannot drift from what is paid.
  */
 export default async function PointsPage() {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   return (
     <Page>
       <SiteHeader />
-      <PageTitle title={say.say("points.title", { site: SITE_NAME })} kanji="点数" lead={say.say("points.lead")} />
+      <PageTitle title={say("points.title", { site: SITE_NAME })} kanji="点数" lead={say("points.lead")} />
 
       <Suspense fallback={null}>
-        <IpBoard scope={SITE_SCOPE} title={say.say("points.everyGame")} playHref="/games/new" whole testId="site-ip-board" />
+        <IpBoard scope={SITE_SCOPE} title={say("points.everyGame")} playHref="/games/new" whole testId="site-ip-board" />
       </Suspense>
 
       <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="ip-explained">
         <h2 className={SECTION_TITLE}>
-          <Paired en={say.say("points.vs.title")} kanji="経験と点数" kanjiClassName="normal-case tracking-normal" />
+          <Paired en={say("points.vs.title")} kanji="経験と点数" kanjiClassName="normal-case tracking-normal" />
         </h2>
         <div className={TABLE_SCROLL}>
           <table className="w-full text-sm">
             <thead className="text-[0.62rem] font-semibold tracking-[0.12em] text-muted uppercase">
               <tr>
                 <th className="py-1 pr-3 text-left" />
-                <th className="py-1 pr-3 text-left">{say.say("points.vs.xpHead")}</th>
-                <th className="py-1 text-left">{say.say("points.vs.ipHead", { site: SITE_NAME })}</th>
+                <th className="py-1 pr-3 text-left">{say("points.vs.xpHead")}</th>
+                <th className="py-1 text-left">{say("points.vs.ipHead", { site: SITE_NAME })}</th>
               </tr>
             </thead>
             <tbody className="align-top">
               <tr className="border-t border-rule">
-                <th className="py-1.5 pr-3 text-left font-semibold">{say.say("points.vs.means")}</th>
-                <td className="py-1.5 pr-3">{say.say("points.vs.meansXp")}</td>
-                <td className="py-1.5">{say.say("points.vs.meansIp")}</td>
+                <th className="py-1.5 pr-3 text-left font-semibold">{say("points.vs.means")}</th>
+                <td className="py-1.5 pr-3">{say("points.vs.meansXp")}</td>
+                <td className="py-1.5">{say("points.vs.meansIp")}</td>
               </tr>
               <tr className="border-t border-rule">
-                <th className="py-1.5 pr-3 text-left font-semibold">{say.say("points.vs.earned")}</th>
-                <td className="py-1.5 pr-3">{say.say("points.vs.earnedXp")}</td>
-                <td className="py-1.5">{say.say("points.vs.earnedIp")}</td>
+                <th className="py-1.5 pr-3 text-left font-semibold">{say("points.vs.earned")}</th>
+                <td className="py-1.5 pr-3">{say("points.vs.earnedXp")}</td>
+                <td className="py-1.5">{say("points.vs.earnedIp")}</td>
               </tr>
               <tr className="border-t border-rule">
-                <th className="py-1.5 pr-3 text-left font-semibold">{say.say("points.vs.loss")}</th>
-                <td className="py-1.5 pr-3">{say.say("points.vs.lossXp")}</td>
-                <td className="py-1.5">{say.say("points.vs.lossIp")}</td>
+                <th className="py-1.5 pr-3 text-left font-semibold">{say("points.vs.loss")}</th>
+                <td className="py-1.5 pr-3">{say("points.vs.lossXp")}</td>
+                <td className="py-1.5">{say("points.vs.lossIp")}</td>
               </tr>
               <tr className="border-t border-rule">
-                <th className="py-1.5 pr-3 text-left font-semibold">{say.say("points.vs.shows")}</th>
-                <td className="py-1.5 pr-3">{say.say("points.vs.showsXp")}</td>
-                <td className="py-1.5">{say.say("points.vs.showsIp")}</td>
+                <th className="py-1.5 pr-3 text-left font-semibold">{say("points.vs.shows")}</th>
+                <td className="py-1.5 pr-3">{say("points.vs.showsXp")}</td>
+                <td className="py-1.5">{say("points.vs.showsIp")}</td>
               </tr>
             </tbody>
           </table>
@@ -88,50 +88,50 @@ export default async function PointsPage() {
 
       <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="ip-shares">
         <h2 className={SECTION_TITLE}>
-          <Paired en={say.say("points.pays.title")} kanji="配点" kanjiClassName="normal-case tracking-normal" />
+          <Paired en={say("points.pays.title")} kanji="配点" kanjiClassName="normal-case tracking-normal" />
         </h2>
-        <p className="text-sm text-muted">{say.say("points.pays.intro", { most: String(GAME_MAX_BASE) })}</p>
+        <p className="text-sm text-muted">{say("points.pays.intro", { most: String(GAME_MAX_BASE) })}</p>
         <div className={TABLE_SCROLL}>
           <table className="w-full text-sm">
             <thead className="text-[0.62rem] font-semibold tracking-[0.12em] text-muted uppercase">
               <tr>
-                <th className="py-1 pr-3 text-left">{say.say("points.pays.result")}</th>
-                <th className="py-1 pr-3 text-right">{say.say("points.pays.winner")}</th>
-                <th className="py-1 text-right">{say.say("points.pays.loser")}</th>
+                <th className="py-1 pr-3 text-left">{say("points.pays.result")}</th>
+                <th className="py-1 pr-3 text-right">{say("points.pays.winner")}</th>
+                <th className="py-1 text-right">{say("points.pays.loser")}</th>
               </tr>
             </thead>
             <tbody>
-              <ShareRow result={say.say("points.pays.won")} winner={percent(RESULT_SHARES.won.winner)} loser={say.say("points.pays.wonLoser", { share: percent(RESULT_SHARES.closeLoss) })} />
-              <ShareRow result={say.say("points.pays.resignedFrom", { move: String(RESULT_SHARES.resignFromMove) })} winner={percent(RESULT_SHARES.resigned.winner)} loser={percent(RESULT_SHARES.resigned.loser)} />
-              <ShareRow result={say.say("points.pays.resignedBefore", { move: String(RESULT_SHARES.resignFromMove) })} winner={percent(RESULT_SHARES.resignedEarly.winner)} loser={percent(RESULT_SHARES.resignedEarly.loser)} />
-              <ShareRow result={say.say("points.pays.time")} winner={percent(RESULT_SHARES.time.winner)} loser={percent(RESULT_SHARES.time.loser)} />
-              <ShareRow result={say.say("points.pays.drawn")} winner={percent(RESULT_SHARES.drawn)} loser={percent(RESULT_SHARES.drawn)} />
+              <ShareRow result={say("points.pays.won")} winner={percent(RESULT_SHARES.won.winner)} loser={say("points.pays.wonLoser", { share: percent(RESULT_SHARES.closeLoss) })} />
+              <ShareRow result={say("points.pays.resignedFrom", { move: String(RESULT_SHARES.resignFromMove) })} winner={percent(RESULT_SHARES.resigned.winner)} loser={percent(RESULT_SHARES.resigned.loser)} />
+              <ShareRow result={say("points.pays.resignedBefore", { move: String(RESULT_SHARES.resignFromMove) })} winner={percent(RESULT_SHARES.resignedEarly.winner)} loser={percent(RESULT_SHARES.resignedEarly.loser)} />
+              <ShareRow result={say("points.pays.time")} winner={percent(RESULT_SHARES.time.winner)} loser={percent(RESULT_SHARES.time.loser)} />
+              <ShareRow result={say("points.pays.drawn")} winner={percent(RESULT_SHARES.drawn)} loser={percent(RESULT_SHARES.drawn)} />
             </tbody>
           </table>
         </div>
         <ul className="list-disc pl-5 text-sm text-muted">
           <li>
-            {say.say("points.pays.upset", { most: percent(1 + RESULT_SHARES.upset), least: percent(1 - RESULT_SHARES.upset) })}
+            {say("points.pays.upset", { most: percent(1 + RESULT_SHARES.upset), least: percent(1 - RESULT_SHARES.upset) })}
           </li>
-          <li>{say.say("points.pays.favoured", { share: percent(RESULT_SHARES.favoured) })}</li>
+          <li>{say("points.pays.favoured", { share: percent(RESULT_SHARES.favoured) })}</li>
           <li>
-            {say.say("points.pays.again", { second: percent(RESULT_SHARES.again[1]), later: percent(RESULT_SHARES.again[2]) })}
+            {say("points.pays.again", { second: percent(RESULT_SHARES.again[1]), later: percent(RESULT_SHARES.again[2]) })}
           </li>
-          <li>{say.say("points.pays.rounded", { step: String(RESULT_STEP), most: String(RESULT_MOST) })}</li>
-          <li>{say.say("points.pays.oneScreen")}</li>
+          <li>{say("points.pays.rounded", { step: String(RESULT_STEP), most: String(RESULT_MOST) })}</li>
+          <li>{say("points.pays.oneScreen")}</li>
         </ul>
       </section>
 
       <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="ip-maximums">
         <h2 className={SECTION_TITLE}>
-          <Paired en={say.say("points.max.title")} kanji="上限" kanjiClassName="normal-case tracking-normal" />
+          <Paired en={say("points.max.title")} kanji="上限" kanjiClassName="normal-case tracking-normal" />
         </h2>
         <div className={TABLE_SCROLL}>
           <table className="w-full text-sm">
             <thead className="text-[0.62rem] font-semibold tracking-[0.12em] text-muted uppercase">
               <tr>
-                <th className="py-1 pr-3 text-left">{say.say("points.max.game")}</th>
-                <th className="py-1 text-right">{say.say("points.max.most")}</th>
+                <th className="py-1 pr-3 text-left">{say("points.max.game")}</th>
+                <th className="py-1 text-right">{say("points.max.most")}</th>
               </tr>
             </thead>
             {GAME_FAMILIES.filter((family) => boardGamesOf(family).length > 0).map((family) => (
@@ -166,22 +166,22 @@ export default async function PointsPage() {
 
       <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="ip-puzzles">
         <h2 className={SECTION_TITLE}>
-          <Paired en={say.say("points.puzzle.title")} kanji="配点" kanjiClassName="normal-case tracking-normal" />
+          <Paired en={say("points.puzzle.title")} kanji="配点" kanjiClassName="normal-case tracking-normal" />
         </h2>
         <p className="text-sm text-muted">
-          {say.say("points.puzzle.intro", { least: String(PUZZLE_PRICE_LEAST), most: String(PUZZLE_PRICE_MOST), top: String(LEVEL_FAMILY_PRICE_MOST) })}
+          {say("points.puzzle.intro", { least: String(PUZZLE_PRICE_LEAST), most: String(PUZZLE_PRICE_MOST), top: String(LEVEL_FAMILY_PRICE_MOST) })}
         </p>
         <ul className="list-disc pl-5 text-sm text-muted">
-          <li>{say.say("points.puzzle.hints")}</li>
-          <li>{say.say("points.puzzle.words")}</li>
-          <li>{say.say("points.puzzle.best")}</li>
+          <li>{say("points.puzzle.hints")}</li>
+          <li>{say("points.puzzle.words")}</li>
+          <li>{say("points.puzzle.best")}</li>
         </ul>
         <div className={TABLE_SCROLL}>
           <table className="w-full text-sm">
             <thead className="text-[0.62rem] font-semibold tracking-[0.12em] text-muted uppercase">
               <tr>
-                <th className="py-1 pr-3 text-left">{say.say("points.puzzle.puzzle")}</th>
-                <th className="py-1 text-right">{say.say("points.puzzle.pays")}</th>
+                <th className="py-1 pr-3 text-left">{say("points.puzzle.puzzle")}</th>
+                <th className="py-1 text-right">{say("points.puzzle.pays")}</th>
               </tr>
             </thead>
             {GAME_FAMILIES.filter((family) => family.games.some(isPuzzleKind)).map((family) => (
@@ -202,7 +202,7 @@ export default async function PointsPage() {
                         </span>
                       </td>
                       <td className="py-1 text-right font-mono tabular-nums">
-                        {say.say("points.puzzle.range", { least: String(least), most: String(most) })}
+                        {say("points.puzzle.range", { least: String(least), most: String(most) })}
                       </td>
                     </tr>
                   );

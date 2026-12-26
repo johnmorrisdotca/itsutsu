@@ -1,4 +1,5 @@
-import type { Speaker } from "@/lib/i18n/i18n";
+import type { Say } from "@/lib/i18n/messages.types";
+
 import type { ImportedFacts } from "@/lib/xp/importedNote";
 import type { XpAbout } from "@/lib/xp/xpHistory.types";
 
@@ -115,7 +116,7 @@ export type AwardAboutProps = {
   about: XpAbout;
   whose: AwardWhose;
   /** The reader's language. English where a page that draws the ledger has not been given one yet. */
-  say?: Speaker;
+  say?: Say;
 };
 
 /** A player's XP history, on the XP tab of their page. */

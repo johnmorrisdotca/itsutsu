@@ -10,7 +10,7 @@ import { seatName } from "../cards/cardAdapters";
 import { MarbleChip } from "../MarbleChip";
 import { useKeptHitotsu } from "./hitotsuStore";
 import { hitotsuScreenWords, partyScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * A GAME OF HITOTSU, WAITING IN MY GAMES. "Anything a person plays is kept
@@ -19,7 +19,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * beside the other tables' games. Only while it is not finished.
  */
 export function HitotsuCard() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const HITOTSU_COPY = hitotsuScreenWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);
   const [game] = useKeptHitotsu();
@@ -29,7 +29,7 @@ export function HitotsuCard() {
     <PartyTableCard thumb={variant} heading={PARTY_COPY.card} href={passAndPlayPath(variant)} resume={PARTY_COPY.resume} dataVariant={variant}>
       <GameName variant={variant} /> · {HITOTSU_COPY.cards(game.hands[game.toPlay]?.length ?? 0)} ·
       <MarbleChip player={game.toPlay} />
-      {say.say("party.toPlay", { name: seatName(game.players, game.computers, game.toPlay, say) })}
+      {say("party.toPlay", { name: seatName(game.players, game.computers, game.toPlay, say) })}
     </PartyTableCard>
   );
 }

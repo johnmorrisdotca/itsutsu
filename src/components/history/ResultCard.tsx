@@ -1,9 +1,8 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import Link from "@/components/ui/Link";
 import { useId, useRef } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG } from "@/components/ui/ui.constants";
 import type { ResultCardData } from "@/lib/history/gameResult.types";
@@ -41,7 +40,7 @@ export function ResultCard({ gameId, facts, names, headStart, xp, settling, rati
   const dialog = useRef<HTMLDivElement | null>(null);
   const { open, close, seen } = useResultCard(gameId, dialog);
   useCardCatchesUp(settling, open);
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const heading = useId();
   const described = useId();
   if (!open) return null;
@@ -49,7 +48,7 @@ export function ResultCard({ gameId, facts, names, headStart, xp, settling, rati
   const headline = headlineOf(facts, say);
   const score = scoreWords(facts.score, say);
   const button = (key: keyof typeof RESULT_CARD_COPY) => {
-    const { text, kanji } = say.pair(RESULT_CARD_COPY[key].phrase, RESULT_CARD_COPY[key].kanji);
+    const { text, kanji } = say.pair(say(RESULT_CARD_COPY[key].phrase), RESULT_CARD_COPY[key].kanji);
     return kanji === null ? text : `${text} ${kanji}`;
   };
   const tone = RESULT_CARD_TONE[facts.outcome];
@@ -96,16 +95,16 @@ export function ResultCard({ gameId, facts, names, headStart, xp, settling, rati
               data-testid="result-card-xp"
               data-level={xp.level === null ? undefined : xp.level.reached ? "reached" : "next"}
             >
-              {say.say("result.xp", { points: String(xp.points) })}
+              {say("result.xp", { points: String(xp.points) })}
               {xp.level === null
                 ? null
-                : ` · ${say.say(xp.level.reached ? "result.levelUp" : "result.nextLevel", { name: xp.level.name })}`}
+                : ` · ${say(xp.level.reached ? "result.levelUp" : "result.nextLevel", { name: xp.level.name })}`}
             </p>
           ) : null}
           {/* What the game did to both ratings at this game, +7 / −7 (the owner, 2026-09-25: "that 1600 thingy like +10, -10"). */}
           {rating !== null ? (
             <p className="font-mono text-xs font-semibold tabular-nums" data-testid="result-card-rating" data-mine={rating.mine}>
-              {say.say("result.rating", { mine: signed(rating.mine), theirs: signed(rating.theirs) })}
+              {say("result.rating", { mine: signed(rating.mine), theirs: signed(rating.theirs) })}
             </p>
           ) : null}
           {rivalry !== null ? (
@@ -131,7 +130,7 @@ export function ResultCard({ gameId, facts, names, headStart, xp, settling, rati
           </Link>
           {waiting !== null ? (
             <Link href={waiting.href} onClick={seen} className={quiet} data-testid="result-card-waiting">
-              {say.count("result.waiting", waiting.count)}
+              {say("result.waiting", { ...countValues(say.locale, waiting.count) })}
             </Link>
           ) : null}
           <button

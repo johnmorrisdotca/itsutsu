@@ -1,5 +1,5 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { setUpPath } from "@/lib/gomoku/slugs";
 import { EndGameButton, GameEnding, NewGameLink } from "@/components/play/GameEnding";
 import { ENDINGS } from "@/components/play/gameEnding.constants";
@@ -25,7 +25,7 @@ import { SolitaireTable } from "./SolitaireTable";
 import { SolveDone, SolveHeader, SolvePaused, type ResumedRun, type SolveRace, useSolve } from "./solveShared";
 import { useKlondikeGame } from "./useKlondikeGame";
 import { useSolitaireScoring } from "./useSolitaireScoring";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * PLAYING SOLITAIRE: Klondike on the site's table, with the site's deck.
@@ -55,7 +55,7 @@ export function SolitaireSolve({
   resumed?: ResumedRun | null;
   appearance?: Appearance;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const SOLITAIRE_COPY = solitaireCopy(say.locale);
   const hydrated = useHydrated();
   const rules = useMemo(() => solitaireRules(puzzle.size, puzzle.level), [puzzle.size, puzzle.level]);
@@ -150,14 +150,14 @@ export function SolitaireSolve({
       <CardDragGhost ghost={drag.ghost} ghostRef={drag.ghostRef} />
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
         <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} ${TAP_HEIGHT} ${ROOM_FOR_A_WORD}`} onClick={() => { game.undo(); setPicked(null); }} disabled={!live || moves.length === 0 || game.finishing} data-testid="solitaire-undo">
-          {say.say("puzzle.press.undo")}
+          {say("puzzle.press.undo")}
         </button>
         <p className="min-w-16 text-sm tabular-nums" data-testid="solitaire-move-count">
-          {say.count("count.move", moves.length)}
+          {say("count.move", { ...countValues(say.locale, moves.length) })}
         </p>
         {score === null ? null : (
           <p className="text-sm tabular-nums" data-testid="solitaire-score" data-scoring={scoring}>
-            {say.say(scoring === "vegas" ? "pcard.score.vegas" : "pcard.score.score", { score: String(score) })}
+            {say(scoring === "vegas" ? "pcard.score.vegas" : "pcard.score.score", { score: String(score) })}
           </p>
         )}
         {done === null ? (

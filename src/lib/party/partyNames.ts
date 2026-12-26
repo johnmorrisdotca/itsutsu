@@ -1,6 +1,6 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { playerNumberName } from "../gomoku/seatWords";
 import { COMPUTER_SEAT_NAME } from "./online/online.constants";
-import type { Speaker } from "../i18n/i18n";
 
 /**
  * A NAME AT A PARTY TABLE, as every party game keeps and says it: what the
@@ -16,18 +16,18 @@ export function cleanPartyName(name: string): string {
 }
 
 /** A seat's name as the table reads it: the one given, or "Player 3" or "対局者3". */
-export function partyPlayerName(game: { players: readonly string[] }, seat: number, say: Speaker): string {
+export function partyPlayerName(game: { players: readonly string[] }, seat: number, say: Say): string {
   const given = game.players[seat]?.trim() ?? "";
   return given === "" ? playerNumberName(say, seat + 1) : given;
 }
 
 /** "Computer 3" or "コンピュータ3": what the nth seat is called when a computer sits there and nobody named it. */
-export function computerNumberName(say: Speaker, number: number): string {
-  return say.say("party.computerNumber", { number: String(number) });
+export function computerNumberName(say: Say, number: number): string {
+  return say("party.computerNumber", { number: String(number) });
 }
 
 /** A seat's name at a table where some seats are computers: the one given, or "Computer 3" or "Player 3". */
-export function seatedName(game: { players: readonly string[]; computers: readonly boolean[] }, seat: number, say: Speaker): string {
+export function seatedName(game: { players: readonly string[]; computers: readonly boolean[] }, seat: number, say: Say): string {
   const given = game.players[seat]?.trim() ?? "";
   // A table on several devices keeps its computer's seat under the site's own default name; the reader's language says it afresh.
   const kept = game.computers[seat] === true && given === COMPUTER_SEAT_NAME;

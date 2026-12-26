@@ -7,7 +7,7 @@ import type { Appearance } from "@/components/board/board.types";
 import { PartyDie } from "../PartyDie";
 import { DICE_TUMBLE_MS } from "./yacht.constants";
 import { yachtWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * ONE DIE: Korokoro's (`PartyDie`), which tumbles after a roll that threw it
@@ -17,7 +17,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * A die not thrown yet is a pale empty square.
  */
 function Die({ value, at, held, rollKey, tumbles, onPress, ring, word, width }: { value: number; at: number; held: boolean; rollKey: number; tumbles: boolean; onPress?: () => void; ring: boolean; word: string; width: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const picture = (
     <span className={`relative block aspect-square w-full rounded-[18%] ${held && ring ? "ring-[3px] ring-shu" : ""}`}>
       {/* Mounted before the first throw too, so the first roll tumbles; hidden under the empty square until then. */}
@@ -27,7 +27,7 @@ function Die({ value, at, held, rollKey, tumbles, onPress, ring, word, width }: 
       {value === 0 ? <span className="absolute inset-[4%] rounded-[18%] border-[2.5px] border-black/55 bg-[rgba(255,253,246,0.55)]" aria-hidden="true" /> : null}
     </span>
   );
-  const label = value === 0 ? say.say("party.yacht.dieNone") : held ? say.say("party.yacht.dieHeld", { value: String(value), held: word.toLowerCase() }) : String(value);
+  const label = value === 0 ? say("party.yacht.dieNone") : held ? say("party.yacht.dieHeld", { value: String(value), held: word.toLowerCase() }) : String(value);
   const mark = <span className={`text-[0.65rem] font-semibold tracking-[0.12em] uppercase ${word === "" ? "invisible" : !ring ? "text-ink" : held ? "text-shu" : "invisible"}`}>{word === "" ? "\u00a0" : word}</span>;
   // ONE ELEMENT WHETHER OR NOT IT CAN BE PRESSED: a die that changed from a span to a button would be mounted afresh, and a die mounted afresh has no earlier roll to tumble from.
   const pressable = onPress !== undefined;
@@ -41,7 +41,7 @@ function Die({ value, at, held, rollKey, tumbles, onPress, ring, word, width }: 
       role={pressable ? "button" : "img"}
       tabIndex={pressable ? 0 : undefined}
       aria-pressed={pressable ? held : undefined}
-      aria-label={pressable ? say.say(held ? "party.yacht.dieTapRelease" : "party.yacht.dieTapHold", { n: String(at + 1), label }) : label}
+      aria-label={pressable ? say(held ? "party.yacht.dieTapRelease" : "party.yacht.dieTapHold", { n: String(at + 1), label }) : label}
       onClick={onPress}
       onKeyDown={
         pressable
@@ -97,7 +97,7 @@ export function DiceTray({
   /** A word under each die, in place of the held mark (Sayu's: where its counter went). */
   marks?: readonly string[];
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const YACHT_COPY = yachtWords(say.locale);
   const theme = BOARD_THEMES[appearance.boardTheme];
   return (

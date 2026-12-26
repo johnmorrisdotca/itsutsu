@@ -5,7 +5,7 @@ import { Guide, movesNotation, scrubPath, turnAll, undoOf, type CubeMove, type S
 import type { KyuubuHandle } from "@johnmorrisdotca/kyuubu/react";
 
 import { BOARD_THEMES, DEFAULT_APPEARANCE } from "@/components/board/Board.constants";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { CubeBoard } from "@/components/puzzles/CubeBoard";
 import { CubeReplayPanel } from "@/components/puzzles/CubeReplayPanel";
 import { BUTTON_BASE, BUTTON_QUIET, TAP_HEIGHT } from "@/components/ui/ui.constants";
@@ -66,7 +66,7 @@ function useLookRound(box: RefObject<HTMLDivElement | null>): boolean {
  * carries on from where it stands.
  */
 export function CubePractice({ n, stage, speed, onSpeed }: { n: TaughtSize; stage: SolveStage; speed: LessonSpeed; onSpeed: (speed: LessonSpeed) => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const CUBE_GUIDE_COPY = cubeGuideCopy(say);
   const CUBE_ALGORITHM_NAMES = cubeAlgorithmNames(say);
   const [seed, setSeed] = useState(1);
@@ -181,7 +181,7 @@ export function CubePractice({ n, stage, speed, onSpeed }: { n: TaughtSize; stag
   const hint = shown === null || lesson !== null ? null : last !== undefined ? [undoOf(last)] : (shown.guide.next?.moves ?? null);
 
   const handsOff = lesson !== null && playing;
-  const status = lesson === null ? (done ? CUBE_GUIDE_COPY.done : CUBE_GUIDE_COPY.practising) : lesson.at >= lesson.plan.last && done ? say.say("cubemethod.lessonEnd") : say.say("cubemethod.watching");
+  const status = lesson === null ? (done ? CUBE_GUIDE_COPY.done : CUBE_GUIDE_COPY.practising) : lesson.at >= lesson.plan.last && done ? say("cubemethod.lessonEnd") : say("cubemethod.watching");
   const button = `${BUTTON_BASE} ${BUTTON_QUIET} ${TAP_HEIGHT}`;
   const lessonOn = lesson !== null;
 
@@ -216,8 +216,8 @@ export function CubePractice({ n, stage, speed, onSpeed }: { n: TaughtSize; stag
           each={lesson.plan.each}
           viewing={lesson.at}
           go={handGo}
-          startLabel={say.say("cubemethod.begins")}
-          listLabel={say.say("cubemethod.turnsLabel")}
+          startLabel={say("cubemethod.begins")}
+          listLabel={say("cubemethod.turnsLabel")}
           testId="cube-lesson"
           transport={
             <CubeLessonBar

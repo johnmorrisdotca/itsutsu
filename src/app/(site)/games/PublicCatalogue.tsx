@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import Link from "@/components/ui/Link";
 
 import { ASK_FOR_INVITE_PATH } from "@/components/auth/askForInvite.constants";
@@ -13,7 +14,7 @@ import { BUTTON_BASE, BUTTON_QUIET, PANEL_CLASS } from "@/components/ui/ui.const
 import { strangerCatalogueStats } from "@/lib/catalogue/publicCatalogueStats";
 import { GAME_FAMILIES, gamesShownIn } from "@/lib/gomoku/families";
 import type { CatalogueView } from "@/lib/gomoku/catalogueView";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { gameCopyFor } from "@/lib/catalogue/gameKeys";
 import { familyBlurb, listingWhy } from "@/lib/gomoku/familyCopy";
 import { DEFAULT_LOCALE } from "@/lib/i18n/i18n.constants";
@@ -84,13 +85,13 @@ function gameCopy(variant: CatalogueFamily["games"][number]["variant"], locale: 
  * member — `e2e/gate.spec.ts` holds /games to that — so a stranger is told
  * there is somebody at the top of each game, and invited in to see who.
  */
-export async function PublicCatalogue({ view, say }: { view: CatalogueView; say: Speaker }) {
+export async function PublicCatalogue({ view, say }: { view: CatalogueView; say: Say }) {
   const stats = await strangerCatalogueStats();
 
   return (
     <Page>
       <SiteHeader />
-      <PageTitle title={say.say("nav.games")} kanji="種目" />
+      <PageTitle title={say("nav.games")} kanji="種目" />
       <InstallHint />
 
       {/*
@@ -104,7 +105,7 @@ export async function PublicCatalogue({ view, say }: { view: CatalogueView; say:
         data-testid="games-join"
       >
         <span className="text-sm text-muted">
-          {say.say("gamepages.publicRead")}
+          {say("gamepages.publicRead")}
         </span>
         {/*
           And the way in for somebody with no invite at all, who until now had
@@ -112,10 +113,10 @@ export async function PublicCatalogue({ view, say }: { view: CatalogueView; say:
         */}
         <span className="flex flex-wrap items-baseline gap-x-4 gap-y-2">
           <Link href={ASK_FOR_INVITE_PATH} className="text-sm underline-offset-2 hover:underline" data-testid="games-ask-for-invite">
-            {say.say("gamepages.askInvite")}
+            {say("gamepages.askInvite")}
           </Link>
           <Link href="/join" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-4 py-2`}>
-            {say.say("gamepages.haveInvite")}
+            {say("gamepages.haveInvite")}
           </Link>
         </span>
       </section>
@@ -123,9 +124,9 @@ export async function PublicCatalogue({ view, say }: { view: CatalogueView; say:
       <BrandStones className="py-1 opacity-80" />
 
       <section className="flex flex-col gap-4">
-        <SectionHeading title={say.say("nav.everyGame")} kanji="全種目" />
+        <SectionHeading title={say("nav.everyGame")} kanji="全種目" />
         <p className="text-sm text-muted">
-          {say.say("gamepages.publicLead")}
+          {say("gamepages.publicLead")}
         </p>
         <GameCatalogue view={view} families={catalogueFamilies(say.locale)} stats={stats} signedIn={false} locale={say.locale} />
       </section>

@@ -1,4 +1,4 @@
-import type { Speaker } from "@/lib/i18n/i18n";
+import type { Say } from "@/lib/i18n/messages.types";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 
 /**
@@ -6,7 +6,7 @@ import type { PhraseKey } from "@/lib/i18n/i18n.constants";
  * of English the kanji beside them ("Rules 規則"). A Japanese reader's words are
  * Japanese already, so the kanji is not added.
  */
-export function titleWithKanji(say: Speaker, key: PhraseKey, kanji: string, vars?: Record<string, string>): string {
-  const words = say.say(key, vars);
+export function titleWithKanji(say: Say, key: PhraseKey, kanji: string, vars?: Record<string, string>): string {
+  const words = say(key, vars);
   return say.pairsWithKanji ? `${words} ${kanji}` : words;
 }

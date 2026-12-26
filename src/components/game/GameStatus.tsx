@@ -1,7 +1,7 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { fatalMoveCopy, outlookCopy } from "@/lib/gomoku/analysisCopy";
-import { useLocale, useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useLocale, usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { pairedText, seatName, stoneName } from "@/lib/gomoku/seatWords";
 import { handicapCopy, secondStoneLabel } from "@/lib/gomoku/openingCopy";
 import { stalledDrawOf } from "@/lib/gomoku/rules/noProgress";
@@ -42,7 +42,7 @@ import type { GameSession } from "./game.types";
 
 /** Whose move it is, drawn with the stone they are actually holding. */
 function ToPlay({ session }: { session: GameSession }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   const { state, names } = session;
   // The reader's stones with each seat's chosen colour over its side, as the board draws them (`seatStones`).
@@ -74,7 +74,7 @@ function ToPlay({ session }: { session: GameSession }) {
             ? GAME_COPY.drawByLength
             : state.board.includes(null)
               ? GAME_COPY.drawBothLines
-              : say.say("gamescreen.drawFull");
+              : say("gamescreen.drawFull");
     return (
       <p className="text-lg font-semibold" data-testid="to-play">
         {why}
@@ -90,7 +90,7 @@ function ToPlay({ session }: { session: GameSession }) {
   const loserSeat = state.seats[state.winner === STONES.black ? STONES.white : STONES.black];
   const who = names[seat].trim() || seatName(say, seat);
   const winLine = (): string => {
-    if (state.winBy === WIN_REASONS.time || session.lostOnTime !== null) return say.say("gamescreen.winsOnTime", { who });
+    if (state.winBy === WIN_REASONS.time || session.lostOnTime !== null) return say("gamescreen.winsOnTime", { who });
     if (state.winBy === WIN_REASONS.captures) return GAME_COPY.winsByCaptures(who, state.settings.capturesToWin);
     if (state.winBy === WIN_REASONS.trap) return GAME_COPY.winsByTrap(who, names[loserSeat].trim() || seatName(say, loserSeat));
     if (state.winBy === WIN_REASONS.square) return GAME_COPY.winsBySquare(who);
@@ -99,17 +99,17 @@ function ToPlay({ session }: { session: GameSession }) {
     if (state.winBy === WIN_REASONS.joined) return GAME_COPY.winsByJoined(who);
     if (state.winBy === WIN_REASONS.count) {
       const discs = discCount(state.board);
-      return say.say("gamescreen.winsOnDiscs", { who, black: String(discs.black), white: String(discs.white) });
+      return say("gamescreen.winsOnDiscs", { who, black: String(discs.black), white: String(discs.white) });
     }
-    if (state.winBy === WIN_REASONS.camp) return say.say("gamescreen.winsCamp", { who });
+    if (state.winBy === WIN_REASONS.camp) return say("gamescreen.winsCamp", { who });
     if (state.winBy === WIN_REASONS.connection) {
-      return say.say(state.winner === STONES.black ? "gamescreen.winsTopBottom" : "gamescreen.winsLeftRight", { who });
+      return say(state.winner === STONES.black ? "gamescreen.winsTopBottom" : "gamescreen.winsLeftRight", { who });
     }
-    if (state.winBy === WIN_REASONS.blocked) return say.say("gamescreen.winsBlocked", { who });
-    if (state.winBy === WIN_REASONS.resign) return say.say("gamescreen.winsResign", { who });
-    return say.say("gamescreen.winsIn", { who, moves: say.count("count.move", state.moves.length) });
+    if (state.winBy === WIN_REASONS.blocked) return say("gamescreen.winsBlocked", { who });
+    if (state.winBy === WIN_REASONS.resign) return say("gamescreen.winsResign", { who });
+    return say("gamescreen.winsIn", { who, moves: say("count.move", { ...countValues(say.locale, state.moves.length) }) });
   };
-  const text = state.status === GAME_STATUS.won ? winLine() : say.say("gamescreen.whoToPlay", { who });
+  const text = state.status === GAME_STATUS.won ? winLine() : say("gamescreen.whoToPlay", { who });
 
   return (
     <p className="flex items-center gap-2.5 text-lg font-semibold" data-testid="to-play">
@@ -175,7 +175,7 @@ function Outlook({ session }: { session: GameSession }) {
  * on the same terms — a warning given to one side would just be an advantage.
  */
 function BuildingNotice({ session }: { session: GameSession }) {
-  const GAME_COPY = gameCopy(useSpeaker());
+  const GAME_COPY = gameCopy(usePageTranslations());
   const { assessment, settings, state } = session;
   if (!settings.earlyWarning) return null;
   if (settings.awareness === AWARENESS_LEVELS.off) return null;
@@ -205,7 +205,7 @@ function BuildingNotice({ session }: { session: GameSession }) {
 
 /** 敗着 — the move the analysis says threw the game away. */
 function FatalNotice({ session }: { session: GameSession }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const fatal = fatalMoveCopy(say.locale);
   const latest = session.fatalMoves[session.fatalMoves.length - 1];
   if (latest === undefined) return null;
@@ -222,7 +222,7 @@ function FatalNotice({ session }: { session: GameSession }) {
       </span>
       <span className="flex flex-col gap-0.5">
         <span className="text-sm font-semibold">
-          {say.say("gamescreen.fatalLine", { label: fatal.label, colour: stoneName(say, latest.stone), move: String(latest.moveNumber) })}
+          {say("gamescreen.fatalLine", { label: fatal.label, colour: stoneName(say, latest.stone), move: String(latest.moveNumber) })}
         </span>
         <span className="text-xs leading-snug opacity-85">
           {fatal.detail}
@@ -238,7 +238,7 @@ function FatalNotice({ session }: { session: GameSession }) {
  * All of it is read from the engine; nothing here decides anything.
  */
 function VariantLine({ session }: { session: GameSession }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   const { state } = session;
   const { settings } = state;
@@ -285,7 +285,7 @@ function VariantLine({ session }: { session: GameSession }) {
   }
   if (spec.captures) {
     lines.push(
-      say.say("gamescreen.captureLine", {
+      say("gamescreen.captureLine", {
         label: GAME_COPY.captures.label,
         black: stoneName(say, "black"),
         blackCount: String(state.captures.black),
@@ -307,11 +307,11 @@ function VariantLine({ session }: { session: GameSession }) {
     );
     if (handicap.secondStoneExclusion > 0) {
       parts.push(
-        say.say("gamescreen.secondStone", { name: secondStoneLabel(handicap.secondStoneExclusion, say.locale).toLowerCase() }),
+        say("gamescreen.secondStone", { name: secondStoneLabel(handicap.secondStoneExclusion, say.locale).toLowerCase() }),
       );
     }
     const lead = GAME_COPY.handicapFor(stoneName(say, handicap.stone));
-    lines.push(parts.length > 0 ? say.say("gamescreen.handicapLead", { lead, parts: say.joined(parts) }) : say.sentence(lead));
+    lines.push(parts.length > 0 ? say("gamescreen.handicapLead", { lead, parts: say.joined(parts) }) : say.sentence(lead));
   }
   const given = describeHeadStart(settings, say);
   if (given !== null) lines.push(say.sentence(given));
@@ -337,7 +337,7 @@ function VariantLine({ session }: { session: GameSession }) {
 
 /** What the opening asks for right now, while it still asks for anything. */
 function OpeningNotice({ session }: { session: GameSession }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   const { state, names } = session;
   if (state.status !== GAME_STATUS.playing) return null;
@@ -362,7 +362,7 @@ function OpeningNotice({ session }: { session: GameSession }) {
 }
 
 export function GameStatus({ session }: { session: GameSession }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
     /*
       ROOM FOR TWO NOTES WHETHER OR NOT THEY ARE THERE. The outlook and a
@@ -379,7 +379,7 @@ export function GameStatus({ session }: { session: GameSession }) {
             <span className="font-mono tabular-nums">● {piecesHome(session.state.board, session.state.settings.size, STONES.black)}</span>
             <span className="px-2 text-muted">·</span>
             <span className="font-mono tabular-nums">○ {piecesHome(session.state.board, session.state.settings.size, STONES.white)}</span>
-            <span className="ml-2 text-muted">{say.say("gamescreen.homeOf", { count: String(campSize(session.state.settings.size)) })}</span>
+            <span className="ml-2 text-muted">{say("gamescreen.homeOf", { count: String(campSize(session.state.settings.size)) })}</span>
           </p>
         ) : null}
         {VARIANT_SPECS[session.state.settings.variant].chineseCheckers ? (
@@ -391,7 +391,7 @@ export function GameStatus({ session }: { session: GameSession }) {
             <span className="font-mono tabular-nums">
               ○ {starPiecesHome(session.state.board, session.state.settings.size, STAR_RADIUS, STONES.white)}
             </span>
-            <span className="ml-2 text-muted">{say.say("gamescreen.homeOf", { count: String(starCampSize(STAR_RADIUS)) })}</span>
+            <span className="ml-2 text-muted">{say("gamescreen.homeOf", { count: String(starCampSize(STAR_RADIUS)) })}</span>
           </p>
         ) : null}
         {VARIANT_SPECS[session.state.settings.variant].flips ? (
@@ -403,12 +403,12 @@ export function GameStatus({ session }: { session: GameSession }) {
         ) : null}
         <p className="text-sm text-muted">
           {session.moveIndex < session.moveTotal
-            ? say.say("gamescreen.reviewingAt", {
-                move: say.say("gamescreen.nextMove", { move: String(session.state.moves.length + 1) }),
+            ? say("gamescreen.reviewingAt", {
+                move: say("gamescreen.nextMove", { move: String(session.state.moves.length + 1) }),
                 index: String(session.moveIndex),
                 total: String(session.moveTotal),
               })
-            : say.say("gamescreen.nextMove", { move: String(session.state.moves.length + 1) })}
+            : say("gamescreen.nextMove", { move: String(session.state.moves.length + 1) })}
         </p>
         <VariantLine session={session} />
       </div>

@@ -3,8 +3,7 @@
 import Link from "@/components/ui/Link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Button, SectionTitle } from "@/components/ui/Controls";
 import { PressLabel } from "@/components/ui/PressLabel";
 import { BUTTON_LEAD, BUTTON_QUIET, PANEL_CLASS } from "@/components/ui/ui.constants";
@@ -101,7 +100,7 @@ export function Doorstep({
    */
   lineage: string | null;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const DOORSTEP_COPY = doorstepCopy(say);
   const START_PRESS = startPress(say);
   const router = useRouter();

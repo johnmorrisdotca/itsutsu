@@ -3,7 +3,7 @@
 import { useState } from "react";
 
 import type { Appearance, Felt } from "@/components/board/board.types";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BoardPicker } from "@/components/live/BoardPicker";
 import { PuzzleBoardPreview } from "@/components/live/PuzzleBoardPreview";
 import { PICK_BOARD_PREVIEW, PICK_BOARD_ROW, PICK_BOARD_ROW_UNDER_FAMILIES } from "@/components/live/picker.constants";
@@ -100,7 +100,7 @@ export function PuzzleSizes({
   beside?: boolean;
   shelves?: boolean;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const spec = PUZZLE_SPECS[kind];
   const every = sizesOffered(kind);
   const shelved = shelves && every.length > spec.offered.length;
@@ -130,7 +130,7 @@ export function PuzzleSizes({
       <div className="flex max-w-full flex-col items-center gap-2 md:shrink-0" data-testid="puzzle-sizes-shelved">
         {picker}
         <span className={`${BUTTON_BASE} ${BUTTON_QUIET} invisible text-sm`} aria-hidden="true">
-          {say.say("pset.sizes.room")}
+          {say("pset.sizes.room")}
         </span>
       </div>
     );
@@ -140,7 +140,7 @@ export function PuzzleSizes({
     <div className="flex max-w-full flex-col items-center gap-2 md:shrink-0" data-testid="puzzle-sizes-shelved">
       {picker}
       <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} text-sm`} onClick={turn} data-testid="puzzle-more-sizes">
-        {onLast ? say.say("pset.sizes.shorter", { size: sizeWordIn(every[0]!, kind, say) }) : say.say("pset.sizes.longer", { size: sizeWordIn(every[Math.min(every.length, nextShelf + SIZE_TILES) - 1]!, kind, say) })}
+        {onLast ? say("pset.sizes.shorter", { size: sizeWordIn(every[0]!, kind, say) }) : say("pset.sizes.longer", { size: sizeWordIn(every[Math.min(every.length, nextShelf + SIZE_TILES) - 1]!, kind, say) })}
       </button>
     </div>
   );

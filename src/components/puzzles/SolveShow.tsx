@@ -1,6 +1,6 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { BUTTON_BASE, BUTTON_QUIET, ROOM_FOR_A_WORD } from "@/components/ui/ui.constants";
 
 import type { Checking } from "./solveShared";
@@ -12,7 +12,7 @@ import type { Checking } from "./solveShared";
  * paid for from the same allowance: with three checks, three presses of either.
  */
 export function SolveShow({ checking, onShow, disabled }: { checking: Checking; onShow: () => void; disabled: boolean }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   const spent = checking.left === 0;
   return (
     <button
@@ -20,10 +20,10 @@ export function SolveShow({ checking, onShow, disabled }: { checking: Checking; 
       className={`${BUTTON_BASE} ${BUTTON_QUIET} ${ROOM_FOR_A_WORD}`}
       onClick={onShow}
       disabled={disabled || spent}
-      title={say.say(spent ? "puzzle.solve.showSpent" : "puzzle.solve.showWords")}
+      title={say(spent ? "puzzle.solve.showSpent" : "puzzle.solve.showWords")}
       data-testid="puzzle-show"
     >
-      {say.say("puzzle.solve.show")}
+      {say("puzzle.solve.show")}
     </button>
   );
 }

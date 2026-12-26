@@ -15,8 +15,7 @@ import {
   type Piece,
 } from "@johnmorrisdotca/houseki/tsumiki";
 import { useEffect, useMemo, useRef, useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 import { BoardColumn, GoalBar, Stat, StatRow } from "./HousekiParts";
 import { HousekiWell, MiniGem, type WellCell } from "./HousekiWell";
@@ -87,7 +86,7 @@ function PieceShape({ piece }: { piece: Piece }) {
  */
 export default function TsumikiGame(props: HousekiGameProps) {
   const { request, appearance, readOnly = false, onKeep, onEnd, onTitle, stopped = false } = props;
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [state, setState] = useState<GameState>(() => open(props));
   const game = useRef<GameState>(state);
   const kept = useRef("");
@@ -152,10 +151,10 @@ export default function TsumikiGame(props: HousekiGameProps) {
     goal === undefined
       ? null
       : goal.kind === "score"
-        ? say.say("houseki.tsumiki.goalScore", { done: String(status.goalDone), total: String(total) })
+        ? say("houseki.tsumiki.goalScore", { done: String(status.goalDone), total: String(total) })
         : goal.kind === "lines"
-          ? say.say("houseki.tsumiki.goalLines", { done: String(status.goalDone), total: String(total) })
-          : say.say("houseki.tsumiki.goalStones", { done: String(status.goalDone), total: String(total) });
+          ? say("houseki.tsumiki.goalLines", { done: String(status.goalDone), total: String(total) })
+          : say("houseki.tsumiki.goalStones", { done: String(status.goalDone), total: String(total) });
   const noRoom = slot !== null && over !== null && !canPlace(state, slot, Math.floor(over / SIDE), over % SIDE);
 
   return (
@@ -165,9 +164,9 @@ export default function TsumikiGame(props: HousekiGameProps) {
       <div className="flex flex-col gap-3 empty:hidden" data-testid="houseki-hud">
         {readOnly ? null : (
           <StatRow>
-            <Stat label={say.say("houseki.play.score")} value={state.score} testId="houseki-score" />
-            <Stat label={say.say("houseki.tsumiki.lines")} value={state.lines} testId="houseki-lines" />
-            <Stat label={say.say("gamescreen.statMoves")} value={state.moves} testId="houseki-moves" />
+            <Stat label={say("houseki.play.score")} value={state.score} testId="houseki-score" />
+            <Stat label={say("houseki.tsumiki.lines")} value={state.lines} testId="houseki-lines" />
+            <Stat label={say("gamescreen.statMoves")} value={state.moves} testId="houseki-moves" />
           </StatRow>
         )}
         {goalText !== null && !readOnly ? <GoalBar text={goalText} done={status.goalDone} total={total} /> : null}
@@ -181,7 +180,7 @@ export default function TsumikiGame(props: HousekiGameProps) {
           onPointerMove={readOnly || slot === null ? undefined : (event) => setOver(cellAt(event.clientX, event.clientY))}
           onPointerLeave={readOnly ? undefined : () => setOver(null)}
         >
-          <HousekiWell cols={SIDE} rows={SIDE} cells={cells} appearance={appearance} label={say.say("houseki.tsumiki.boardLabel")} phase={state.phase} fit={readOnly} round={false} onCell={locked ? undefined : place} />
+          <HousekiWell cols={SIDE} rows={SIDE} cells={cells} appearance={appearance} label={say("houseki.tsumiki.boardLabel")} phase={state.phase} fit={readOnly} round={false} onCell={locked ? undefined : place} />
         </div>
       </BoardColumn>
       {readOnly ? null : (
@@ -190,7 +189,7 @@ export default function TsumikiGame(props: HousekiGameProps) {
             className="flex items-center justify-center gap-2 sm:gap-4"
             style={{ containerType: "inline-size" }}
             role="group"
-            aria-label={say.say("houseki.tsumiki.tray")}
+            aria-label={say("houseki.tsumiki.tray")}
             data-testid="tsumiki-tray"
             data-chrome-keep
           >
@@ -201,7 +200,7 @@ export default function TsumikiGame(props: HousekiGameProps) {
                 className={`flex h-28 max-w-32 min-w-0 flex-1 touch-none items-center justify-center rounded-md border p-1 ${slot === at ? "border-ink ring-2 ring-ink" : "border-rule"} ${piece === null ? "invisible" : "cursor-grab"}`}
                 disabled={piece === null || locked}
                 aria-pressed={slot === at}
-                aria-label={say.say("houseki.tsumiki.shape", { number: String(at + 1), cells: String(piece?.cells.length ?? 0) })}
+                aria-label={say("houseki.tsumiki.shape", { number: String(at + 1), cells: String(piece?.cells.length ?? 0) })}
                 onClick={() => {
                   // The press that chose it, ending: a second press on a chosen shape is what lets it go.
                   if (justChosen.current) justChosen.current = false;
@@ -243,9 +242,9 @@ export default function TsumikiGame(props: HousekiGameProps) {
             ))}
           </div>
           <p className="min-h-5 text-sm" aria-live="polite" data-testid="houseki-status" data-no-room={noRoom ? "true" : "false"}>
-            {terminal ? "" : slot === null ? say.say("houseki.tsumiki.choose") : noRoom ? say.say("houseki.tsumiki.noRoom") : say.say("houseki.tsumiki.place")}
+            {terminal ? "" : slot === null ? say("houseki.tsumiki.choose") : noRoom ? say("houseki.tsumiki.noRoom") : say("houseki.tsumiki.place")}
           </p>
-          <p className="text-xs text-muted" data-chrome>{say.say("houseki.tsumiki.keys")}</p>
+          <p className="text-xs text-muted" data-chrome>{say("houseki.tsumiki.keys")}</p>
         </div>
       )}
     </>

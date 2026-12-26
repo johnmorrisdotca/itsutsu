@@ -1,10 +1,10 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import Link from "@/components/ui/Link";
 
 import { GameCount } from "@/components/games/GameCount";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { useHeaderCounts } from "./useHeaderCounts";
 
 const ITEM = "whitespace-nowrap underline-offset-4 hover:text-ink hover:underline";
@@ -20,7 +20,7 @@ const ITEM = "whitespace-nowrap underline-offset-4 hover:text-ink hover:underlin
  */
 export function StripGames({ memberId }: { memberId: string }) {
   const hydrated = useHydrated();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   // Seeded by the page's own render (`HeaderCountsSeed`), so nothing is asked as the page arrives; a tab coming back into focus asks.
   const data = useHeaderCounts();
   const moves = data?.yourMove ?? 0;
@@ -38,32 +38,32 @@ export function StripGames({ memberId }: { memberId: string }) {
       */}
       {data === undefined ? null : going + moves + offers === 0 ? (
         <Link href="/play" className={ITEM} data-testid="strip-waiting">
-          {say.say("chrome.strip.noGames")}
+          {say("chrome.strip.noGames")}
         </Link>
       ) : (
         <>
           {moves > 0 ? (
             <Link href="/play" className={`${ITEM} text-ink`} data-testid="strip-your-move">
-              {say.say("chrome.strip.yourMove", { count: say.number(moves) })}
+              {say("chrome.strip.yourMove", { count: say.number(moves) })}
             </Link>
           ) : null}
           {offers > 0 ? (
             <Link href="/play" className={`${ITEM} text-ink`} data-testid="strip-offers">
-              {say.count("count.offer", offers)}
+              {say("count.offer", { ...countValues(say.locale, offers) })}
             </Link>
           ) : null}
           {going > 0 ? (
             <Link href="/play" className={ITEM} data-testid="strip-going" data-going={going}>
-              {say.say("chrome.strip.going", { count: say.number(going) })}
+              {say("chrome.strip.going", { count: say.number(going) })}
             </Link>
           ) : null}
         </>
       )}
       {record === null ? null : (
-        <span className="whitespace-nowrap" data-testid="strip-record" title={say.say("chrome.strip.recordTitle")}>
-          <GameCount count={record.won} memberId={memberId} rated="yes" outcome="won" className={ITEM} testId="strip-won" />{say.say("chrome.strip.won")}{" · "}
-          <GameCount count={record.lost} memberId={memberId} rated="yes" outcome="lost" className={ITEM} testId="strip-lost" />{say.say("chrome.strip.lost")}{" · "}
-          <GameCount count={record.drawn} memberId={memberId} rated="yes" outcome="drawn" className={ITEM} testId="strip-drawn" />{say.say("chrome.strip.drawn")}
+        <span className="whitespace-nowrap" data-testid="strip-record" title={say("chrome.strip.recordTitle")}>
+          <GameCount count={record.won} memberId={memberId} rated="yes" outcome="won" className={ITEM} testId="strip-won" />{say("chrome.strip.won")}{" · "}
+          <GameCount count={record.lost} memberId={memberId} rated="yes" outcome="lost" className={ITEM} testId="strip-lost" />{say("chrome.strip.lost")}{" · "}
+          <GameCount count={record.drawn} memberId={memberId} rated="yes" outcome="drawn" className={ITEM} testId="strip-drawn" />{say("chrome.strip.drawn")}
         </span>
       )}
     </span>
@@ -81,7 +81,7 @@ export function StripGames({ memberId }: { memberId: string }) {
  * for a browser with no member behind it.
  */
 export function StripIp() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const data = useHeaderCounts();
   const ip = data?.ip;
   if (ip === undefined || ip === null) return null;

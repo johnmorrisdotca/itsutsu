@@ -7,8 +7,7 @@ import { puzzleQuery } from "@/lib/puzzles/puzzleAddress";
 import { blockRange, suidoBigLevelBand, suidoLevelBand, suidoLevelCount, SUIDO_BIG_LEVEL_COUNT } from "@/lib/puzzles/suido/levels";
 import { suidoLevelSeed, type SuidoSet } from "@/lib/puzzles/suido/seed";
 import { suidoSizeKey } from "@/lib/puzzles/suido/sizes";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 import { LevelPicker } from "./LevelPicker";
 import { suidoWords } from "./mazeWords";
@@ -54,7 +53,7 @@ export function SuidoLevelPicker({
   chosen: number;
   onChoose: (level: number) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const words = suidoWords(say.locale);
   const { first, last } = blockRange(block, set === "big" ? SUIDO_BIG_LEVEL_COUNT : suidoLevelCount(size));
   const key = suidoSizeKey(size);

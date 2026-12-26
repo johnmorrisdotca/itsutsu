@@ -2,8 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BUTTON_QUIET, BUTTON_STRONG, BUTTON_TAP, PANEL_CLASS } from "@/components/ui/ui.constants";
 import { STONE_DISPLAY } from "@/lib/gomoku/gomoku.constants";
 import { dottedText, stoneName } from "@/lib/gomoku/seatWords";
@@ -57,7 +56,7 @@ export function SitAsPanel({
   /** Everyone who could claim a seat here, from `seatPickList`. */
   members: readonly SeatPickMember[];
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const router = useRouter();
   const hydrated = useHydrated();
   const [open, setOpen] = useState(false);
@@ -137,7 +136,7 @@ export function SitAsPanel({
   const boundNotice =
     justBound ? (
       <p className="text-sm" data-testid="phrase-just-bound">
-        {say.say("live.sitAsBound")}
+        {say("live.sitAsBound")}
       </p>
     ) : null;
 
@@ -146,7 +145,7 @@ export function SitAsPanel({
       <div className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="sit-as-closed" {...readyMark(hydrated)}>
         {boundNotice}
         <p className="text-sm text-muted">
-          {say.say("live.sitAsIntro")}
+          {say("live.sitAsIntro")}
         </p>
         <button
           type="button"
@@ -154,7 +153,7 @@ export function SitAsPanel({
           className={`${BUTTON_TAP} ${BUTTON_QUIET} self-start`}
           data-testid="sit-as-open"
         >
-          {say.say("live.sitAsOpen")}
+          {say("live.sitAsOpen")}
         </button>
       </div>
     );
@@ -166,7 +165,7 @@ export function SitAsPanel({
     <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="sit-as-panel" {...readyMark(hydrated)}>
       {boundNotice}
       <p className="text-xs text-muted">
-        {say.say("live.sitAsHelp")}
+        {say("live.sitAsHelp")}
       </p>
 
       {who === null ? (
@@ -195,7 +194,7 @@ export function SitAsPanel({
           */}
           {members.length === 0 ? (
             <li className="text-sm text-muted" data-testid="sit-as-nobody">
-              {say.say("live.sitAsNobody")}
+              {say("live.sitAsNobody")}
             </li>
           ) : null}
         </ul>
@@ -212,7 +211,7 @@ export function SitAsPanel({
           className={`${BUTTON_TAP} self-start border-moss bg-moss-soft text-ink`}
           data-testid="sit-as-who"
         >
-          {say.say("live.sitAsPickOther", { who: who.shown })}
+          {say("live.sitAsPickOther", { who: who.shown })}
         </button>
       )}
 
@@ -244,7 +243,7 @@ export function SitAsPanel({
                 className={`min-h-12 min-w-24 rounded-xl border px-4 py-3 text-base ${
                   word === null ? "border-dashed border-rule text-muted" : "border-moss bg-moss-soft text-ink"
                 }`}
-                title={word === null ? say.say("live.sitAsEmpty") : say.say("live.sitAsTakeBack")}
+                title={word === null ? say("live.sitAsEmpty") : say("live.sitAsTakeBack")}
               >
                 {word ?? "—"}
               </button>
@@ -257,8 +256,8 @@ export function SitAsPanel({
         <div className="flex flex-col gap-2">
           <p className="text-xs text-muted" data-testid="sit-as-prefix">
             {prefix === ""
-              ? say.say("live.sitAsPrefix", { ordinal: say.say(ORDINAL[activeSlot] ?? "live.wordNext") })
-              : say.say("live.sitAsStarting", { prefix })}
+              ? say("live.sitAsPrefix", { ordinal: say(ORDINAL[activeSlot] ?? "live.wordNext") })
+              : say("live.sitAsStarting", { prefix })}
           </p>
           {step.kind === "letters" ? (
             <div className="flex flex-wrap gap-2" data-testid="sit-as-letters">
@@ -289,7 +288,7 @@ export function SitAsPanel({
               ))}
             </div>
           ) : (
-            <p className="text-xs text-shu">{say.say("live.sitAsNothing")}</p>
+            <p className="text-xs text-shu">{say("live.sitAsNothing")}</p>
           )}
           {prefix !== "" ? (
             <button
@@ -298,7 +297,7 @@ export function SitAsPanel({
               className={`${BUTTON_TAP} ${BUTTON_QUIET} self-start`}
               data-testid="sit-as-back"
             >
-              {say.say("live.sitAsBack")}
+              {say("live.sitAsBack")}
             </button>
           ) : null}
         </div>
@@ -310,7 +309,7 @@ export function SitAsPanel({
           className={`${BUTTON_TAP} ${BUTTON_STRONG} self-start`}
           data-testid="sit-as-submit"
         >
-          {say.say("live.sitAsSubmit")}
+          {say("live.sitAsSubmit")}
         </button>
       )}
 
@@ -320,7 +319,7 @@ export function SitAsPanel({
         className="min-h-12 self-start px-1 py-2 text-sm text-muted underline underline-offset-4"
         data-testid="sit-as-cancel"
       >
-        {say.say("live.sitAsCancel")}
+        {say("live.sitAsCancel")}
       </button>
 
       {error !== null ? (

@@ -1,10 +1,11 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import { memo, useRef, useState, type MouseEvent, type PointerEvent } from "react";
 
 import { BOARD_THEMES, DEFAULT_APPEARANCE } from "@/components/board/Board.constants";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
+
 import { cellFacts } from "@/lib/puzzles/cellLabel";
 import type { BridgesBoard } from "@/lib/puzzles/bridges/bridges.types";
 import { bridgesAt, otherEnd, spanToward } from "@/lib/puzzles/bridges/code";
@@ -59,7 +60,7 @@ export function BridgesGrid({
   onTap?: (island: number) => void;
   onDrag?: (from: number, to: number) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const { size, islands, spans } = board;
   const theme = BOARD_THEMES[DEFAULT_APPEARANCE.boardTheme];
   const live = !readOnly && !done;
@@ -235,10 +236,10 @@ const aimPath = ({ x1, y1, x2, y2 }: { x1: number; y1: number; x2: number; y2: n
 
 /** The paper's faint rules, as every puzzle's paper has, so a reader can count along a row: drawn once for a size, never again for a bridge laid or aimed. */
 /** What a screen reader hears for an island: where it is, its number, how many bridges it has, and whether that is enough. */
-function islandLabel(say: Speaker, island: { row: number; col: number; count: number }, has: number, state: "full" | "over" | "open"): string {
-  const where = say.say("pgrid.cell.where", { row: String(island.row + 1), col: String(island.col + 1) });
-  const head = say.say("pgrid.bridges.island", { where, count: String(island.count), bridges: say.count("pgrid.bridges.has", has) });
-  return cellFacts(say, head, ...(state === "open" ? [] : [say.say(state === "full" ? "pgrid.bridges.full" : "pgrid.bridges.over")]));
+function islandLabel(say: Say, island: { row: number; col: number; count: number }, has: number, state: "full" | "over" | "open"): string {
+  const where = say("pgrid.cell.where", { row: String(island.row + 1), col: String(island.col + 1) });
+  const head = say("pgrid.bridges.island", { where, count: String(island.count), bridges: say("pgrid.bridges.has", { ...countValues(say.locale, has) }) });
+  return cellFacts(say, head, ...(state === "open" ? [] : [say(state === "full" ? "pgrid.bridges.full" : "pgrid.bridges.over")]));
 }
 
 const Rules = memo(function Rules({ size, line }: { size: number; line: string }) {

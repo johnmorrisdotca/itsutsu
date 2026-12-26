@@ -1,6 +1,6 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { countValues } from "@/lib/i18n/formats";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { ReplayScrubber } from "@/components/history/ReplayScrubber";
 import { colonOf } from "@/lib/puzzles/puzzleText";
 
@@ -52,7 +52,7 @@ export function PuzzleSteps<V>({
   /** Where a mark place is, where it is not a cell of a grid `size` across: a Slitherlink's edges. Row and column by default. */
   where?: (index: number) => string;
 }) {
-  const reader = useSpeaker();
+  const reader = usePageTranslations();
   // Drawn from the start, at zero steps, so it never arrives and pushes the page down at the first entry.
   const last = steps.length - 1;
   return (
@@ -60,7 +60,7 @@ export function PuzzleSteps<V>({
       <ReplayScrubber index={viewing} last={last} onGo={go} testId="puzzle-steps" />
       <details className="text-sm" data-testid="puzzle-steps-list">
         <summary className="cursor-pointer text-xs text-muted">
-          {reader.count("count.step", last)}
+          {reader("count.step", { ...countValues(reader.locale, last) })}
         </summary>
         <ol className="mt-1 max-h-48 overflow-y-auto rounded-lg border border-rule">
           {steps.slice(1).map((step, at) => {
@@ -76,9 +76,9 @@ export function PuzzleSteps<V>({
                   <span className="w-7 shrink-0 text-right font-mono text-xs text-muted tabular-nums">{number}</span>
                   <span>
                     {change === null
-                      ? reader.say("pgrid.step.several")
+                      ? reader("pgrid.step.several")
                       : where === undefined
-                        ? reader.say("pgrid.step.at", { row: String(Math.floor(change.index / size) + 1), column: String((change.index % size) + 1), what: say(change.value) })
+                        ? reader("pgrid.step.at", { row: String(Math.floor(change.index / size) + 1), column: String((change.index % size) + 1), what: say(change.value) })
                         : `${where(change.index)}${colonOf(reader)}${say(change.value)}`}
                   </span>
                 </button>

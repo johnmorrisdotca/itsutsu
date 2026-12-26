@@ -16,7 +16,7 @@ import { SeatChoiceSelect, WhereChoice, firstChoices, seatsFillable, useStartTab
 import type { SeatChoice } from "./online/online.types";
 import type { MancalaSetUpProps } from "./party.types";
 import { marbleLabel, mancalaWords, onlineWords, partyScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 const SPEC = PARTY_SPECS.mancala;
 
@@ -34,7 +34,7 @@ const SPEC = PARTY_SPECS.mancala;
  * each with room for its longest line.
  */
 export function MancalaSetUp({ appearance, onStart, ready, online }: MancalaSetUpProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const MANCALA_COPY = mancalaWords(say.locale);
   const ONLINE_COPY = onlineWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);
@@ -87,7 +87,7 @@ export function MancalaSetUp({ appearance, onStart, ready, online }: MancalaSetU
                 >
                   <span className="text-base font-semibold">
                     {MANCALA_RULE_NAMES[ruleSet]}
-                    {option === SPEC.defaultSize ? <span className="ml-1 text-xs font-normal text-muted">{say.say("party.mancala.defaultMark")}</span> : null}
+                    {option === SPEC.defaultSize ? <span className="ml-1 text-xs font-normal text-muted">{say("party.mancala.defaultMark")}</span> : null}
                   </span>
                   <span className="text-xs leading-snug text-muted">{MANCALA_COPY.ruleLine[ruleSet]}</span>
                 </button>
@@ -101,7 +101,7 @@ export function MancalaSetUp({ appearance, onStart, ready, online }: MancalaSetU
             <label key={index} className="flex items-center gap-2 text-sm">
               <SeatColourButton player={index} playing={2} />
               <span className="sr-only">
-                {say.say(index === 0 ? "party.mancala.seatNear" : "party.mancala.seatFar", { player: playerNumberName(say, index + 1), colour: marbleLabel(marbles[index], say.locale) })}
+                {say(index === 0 ? "party.mancala.seatNear" : "party.mancala.seatFar", { player: playerNumberName(say, index + 1), colour: marbleLabel(marbles[index], say.locale) })}
               </span>
               {severalOffer !== undefined ? (
                 <SeatChoiceSelect offer={severalOffer} seat={index} choices={choices} onChoose={onChoose} />
@@ -110,7 +110,7 @@ export function MancalaSetUp({ appearance, onStart, ready, online }: MancalaSetU
                   type="text"
                   value={name}
                   maxLength={PARTY_NAME_MOST}
-                  placeholder={say.say(index === 0 ? "party.mancala.nameNear" : "party.mancala.nameFar", { player: playerNumberName(say, index + 1) })}
+                  placeholder={say(index === 0 ? "party.mancala.nameNear" : "party.mancala.nameFar", { player: playerNumberName(say, index + 1) })}
                   onChange={(event) => setNames((was) => was.map((one, at) => (at === index ? event.target.value : one)))}
                   className="min-h-11 w-full min-w-0 rounded-lg border border-rule-strong bg-paper px-3 text-base"
                   data-testid="mancala-name"

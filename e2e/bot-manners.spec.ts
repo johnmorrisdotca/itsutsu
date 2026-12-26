@@ -1,6 +1,6 @@
 import { expect, test, type APIRequestContext, type BrowserContext } from "@playwright/test";
 
-import { BOT_PHRASES } from "../src/lib/history/reactions.constants";
+import { BOT_PHRASES, storedReaction } from "../src/lib/history/reactions.constants";
 import { memberContext, removeMember } from "./members";
 import { gamesMade, namesPlayedUnder } from "./tidy";
 
@@ -83,7 +83,7 @@ test.describe("a computer player's manners", () => {
       data: { token: game.blackToken, row: 4, col: 4 },
     });
     expect(first.status()).toBe(201);
-    expect(await saidBy(game.id)).toContain(BOT_PHRASES.hello.text);
+    expect(await saidBy(game.id)).toContain(storedReaction(BOT_PHRASES.hello.phrase));
 
     // Several more moves must not collect a row of hellos.
     for (const [row, col] of [[0, 0], [0, 1], [0, 2]]) {
@@ -91,7 +91,7 @@ test.describe("a computer player's manners", () => {
         data: { token: game.blackToken, row, col },
       });
     }
-    const hellos = (await saidBy(game.id)).filter((t) => t === BOT_PHRASES.hello.text);
+    const hellos = (await saidBy(game.id)).filter((t) => t === storedReaction(BOT_PHRASES.hello.phrase));
     expect(hellos, "Dan said hello more than once").toHaveLength(1);
   });
 
@@ -110,7 +110,7 @@ test.describe("a computer player's manners", () => {
       data: { token: game.blackToken },
     });
     expect(gone.status()).toBe(200);
-    expect(await saidBy(game.id)).toContain(BOT_PHRASES.goodGame.text);
+    expect(await saidBy(game.id)).toContain(storedReaction(BOT_PHRASES.goodGame.phrase));
   });
 
   test("says thank you at the move it ended on, not before the first stone", async () => {
@@ -131,8 +131,8 @@ test.describe("a computer player's manners", () => {
     await request.post(`/api/games/${game.id}/resign`, { data: { token: game.blackToken } });
 
     const said = await whenSaid(game.id);
-    const hello = said.find((one) => one.text === BOT_PHRASES.hello.text);
-    const bye = said.find((one) => one.text === BOT_PHRASES.goodGame.text);
+    const hello = said.find((one) => one.text === storedReaction(BOT_PHRASES.hello.phrase));
+    const bye = said.find((one) => one.text === storedReaction(BOT_PHRASES.goodGame.phrase));
 
     expect(hello, "the computer never said hello").toBeDefined();
     expect(bye, "the computer never said thank you").toBeDefined();

@@ -6,7 +6,7 @@ import type { GhostEnd } from "@/lib/party/superghost/superghost.types";
 import { ghostShown } from "./party.constants";
 import type { GhostFragmentProps } from "./party.types";
 import { ghostWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /** One letter of the fragment: large, on a tile, a Japanese kana with the other forms it plays as small in its corner. */
 const TILE =
@@ -27,7 +27,7 @@ const SLOT =
  * with ば and ぱ small in its corner, because the fragment's は is all three.
  */
 export function GhostFragment({ game, pending, onEnd, note }: GhostFragmentProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GHOST_COPY = ghostWords(say.locale);
   const letters = [...game.fragment];
   const turn = game.phase === GHOST_PHASE.adding;

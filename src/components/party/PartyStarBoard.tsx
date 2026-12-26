@@ -1,7 +1,7 @@
 "use client";
+import type { Say } from "@/lib/i18n/messages.types";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
 import { marbleLabel } from "./partyWords";
 import { usePartyMarbles } from "./partyMarbles";
 import { BoardFrame } from "@/components/board/BoardFrame";
@@ -49,7 +49,7 @@ const HOLES = Array.from({ length: PARTY_SIZE * PARTY_SIZE }, (_, index) => ({
  */
 export function PartyStarBoard({ game, appearance, selected, targets, onHole, readOnly = false }: PartyBoardProps<PartyCheckersState>) {
   // Every place's marble as this table shows it, with any colour a player chose (`usePartyMarbles`).
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const marbles = usePartyMarbles();
   const spec = VARIANT_SPECS.chineseCheckers;
   const theme = boardThemeFor(appearance, spec);
@@ -129,7 +129,7 @@ export function PartyStarBoard({ game, appearance, selected, targets, onHole, re
   );
 }
 
-function holeLabel(point: Point, owner: number | null, players: PartyCheckersState["players"], marbles: readonly PartyMarble[], say: Speaker): string {
-  const where = say.say("party.board.holeWhere", { row: String(point.row + 1), col: String(point.col + 1) });
-  return owner === null ? say.say("party.board.holeEmpty", { where }) : say.say("party.board.holePiece", { name: partyPlayerName(players, owner, say), colour: marbleLabel(marbles[owner], say.locale).toLowerCase(), where });
+function holeLabel(point: Point, owner: number | null, players: PartyCheckersState["players"], marbles: readonly PartyMarble[], say: Say): string {
+  const where = say("party.board.holeWhere", { row: String(point.row + 1), col: String(point.col + 1) });
+  return owner === null ? say("party.board.holeEmpty", { where }) : say("party.board.holePiece", { name: partyPlayerName(players, owner, say), colour: marbleLabel(marbles[owner], say.locale).toLowerCase(), where });
 }

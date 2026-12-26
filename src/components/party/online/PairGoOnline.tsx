@@ -1,5 +1,5 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
 import { EndGameButton, GameEnding } from "@/components/play/GameEnding";
 
 import { Board } from "@/components/board/Board";
@@ -8,7 +8,7 @@ import { BUTTON_BASE, BUTTON_QUIET } from "@/components/ui/ui.constants";
 import { canPass } from "@/lib/gomoku/engine";
 import { GAME_STATUS } from "@/lib/gomoku/gomoku.constants";
 import { stoneName } from "@/lib/gomoku/seatWords";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { pairPlayerToMove } from "@/lib/gomoku/party/pairGo";
 import type { PairGoGame } from "@/lib/gomoku/party/pairGo.types";
 import { pairSeatStone, type PairGoMove } from "@/lib/party/online/onlinePairGo";
@@ -16,7 +16,7 @@ import { pairSeatStone, type PairGoMove } from "@/lib/party/online/onlinePairGo"
 import { PairGoTurnLine, teamWords } from "../PairGoStatus";
 import type { OnlineBoardProps } from "./online.types";
 import { onlineWords, pairGoWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * PAIR GO AT A TABLE ON SEVERAL DEVICES: the turn line and the site's own
@@ -25,7 +25,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * pass or a resignation is sent, and the table's answer is the board.
  */
 export function PairGoOnline({ game, appearance, canMove, onMove }: OnlineBoardProps<PairGoGame, PairGoMove>) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   const PAIR_GO_COPY = pairGoWords(say.locale);
   const playing = game.state.status === GAME_STATUS.playing;
@@ -57,7 +57,7 @@ export function PairGoOnline({ game, appearance, canMove, onMove }: OnlineBoardP
 }
 
 /** A seat's standing at Pair Go: the colour it plays, and that colour's captures. */
-export function pairGoStanding(game: PairGoGame, seat: number, say: Speaker): string {
+export function pairGoStanding(game: PairGoGame, seat: number, say: Say): string {
   const stone = pairSeatStone(seat);
-  return say.say("party.pairgo.standing", { colour: stoneName(say, stone), count: String(game.state.captures[stone]) });
+  return say("party.pairgo.standing", { colour: stoneName(say, stone), count: String(game.state.captures[stone]) });
 }

@@ -1,6 +1,6 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import type { Stone } from "@/lib/gomoku/gomoku.types";
 import { stoneName } from "@/lib/gomoku/seatWords";
-import type { Speaker } from "@/lib/i18n/i18n";
 
 import { setUpCopy } from "./live.constants";
 import type { HeadingTitle, RematchHeadingState } from "./setUp.types";
@@ -23,7 +23,7 @@ export function rematchTitle({
   againName: string;
   state: RematchHeadingState;
   plain: HeadingTitle;
-  say: Speaker;
+  say: Say;
 }): HeadingTitle {
   const SET_UP_COPY = setUpCopy(say);
   if (state.repeat) return { en: SET_UP_COPY.again(againName), kanji: "再戦" };
@@ -36,6 +36,6 @@ export function rematchTitle({
  * against somebody else, is a new game that swaps nothing, and naming the swap
  * over it would be the promise Begin broke.
  */
-export function swapNote(state: RematchHeadingState, colour: Stone, say: Speaker): string | null {
-  return state.repeat ? say.say("live.swapNote", { colour: stoneName(say, colour) }) : null;
+export function swapNote(state: RematchHeadingState, colour: Stone, say: Say): string | null {
+  return state.repeat ? say("live.swapNote", { colour: stoneName(say, colour) }) : null;
 }

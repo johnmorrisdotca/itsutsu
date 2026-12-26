@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
 import { GUNJIN_SIZES } from "./gunjin.constants";
@@ -6,10 +7,9 @@ import { decodeGunjin, decodeGunjinSeen, encodeGunjin, encodeGunjinSeen } from "
 import { gunjinReason } from "./gunjinNews";
 import type { GunjinGame, GunjinMove } from "./gunjin.types";
 import { GUNJIN_ONLINE } from "../online/onlineGunjin";
-import { speaker } from "../../i18n/i18n";
 
 /** The English speaker: these tests read the English words. */
-const EN = speaker("en");
+const EN = translatorFor("en");
 
 /** A game of this board with both sides arranged and the device handed to red: ready for the first move. */
 function begun(size: number): GunjinGame {

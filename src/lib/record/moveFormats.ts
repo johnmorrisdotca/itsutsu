@@ -1,5 +1,5 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { pointName } from "@/lib/gomoku/notation";
-import type { Speaker } from "@/lib/i18n/i18n";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import type { Point } from "@/lib/gomoku/gomoku.types";
 
@@ -32,9 +32,9 @@ export const MOVE_FORMAT_DISPLAY: Record<MoveFormatChoice, { label: PhraseKey | 
 };
 
 /** A way of writing moves, named for the reader: this site's own is its name, the others' are phrases. */
-export function moveFormatLabel(say: Speaker, choice: MoveFormatChoice): string {
+export function moveFormatLabel(say: Say, choice: MoveFormatChoice): string {
   const label = MOVE_FORMAT_DISPLAY[choice].label;
-  return label === null ? "Itsutsu" : say.say(label);
+  return label === null ? "Itsutsu" : say(label);
 }
 
 /** Columns WITH the letter I, as both other sites write them. */

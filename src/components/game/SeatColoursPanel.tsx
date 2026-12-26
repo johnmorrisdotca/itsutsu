@@ -9,7 +9,7 @@ import { stoneName } from "@/lib/gomoku/seatWords";
 import type { Stone } from "@/lib/gomoku/gomoku.types";
 import type { PieceColour } from "@/lib/pieces/pieceColours";
 import { refusalWords, seatColourRefusal, type SeatColours } from "@/lib/pieces/seatColours";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * BOTH SEATS' COLOURS ON A BOARD PLAYED AT ONE SCREEN: a row for Black and a
@@ -27,12 +27,12 @@ export function SeatColoursPanel({
   appearance: Appearance;
   onChoose: (side: Stone, colour: PieceColour | null) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const set = STONE_SETS[appearance.stoneSet];
   return (
     <div className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="seat-colours">
       <h2 className={SECTION_TITLE}>
-        {say.say("gamescreen.pieceColours")}
+        {say("gamescreen.pieceColours")}
         {say.pairsWithKanji ? <span className="font-mincho normal-case tracking-normal"> 色</span> : null}
       </h2>
       {([STONES.black, STONES.white] as Stone[]).map((side) => (
@@ -44,8 +44,8 @@ export function SeatColoursPanel({
           <PieceColourPicker
             value={colours[side] ?? null}
             onChoose={(colour) => onChoose(side, colour)}
-            usual={{ face: side === STONES.black ? set.black : set.white, name: say.say("gamescreen.stonesAsUsual", { colour: stoneName(say, side) }) }}
-            label={say.say("gamescreen.colourOf", { colour: stoneName(say, side) })}
+            usual={{ face: side === STONES.black ? set.black : set.white, name: say("gamescreen.stonesAsUsual", { colour: stoneName(say, side) }) }}
+            label={say("gamescreen.colourOf", { colour: stoneName(say, side) })}
             unavailable={(colour) => {
               const refusal = seatColourRefusal(side, colour, colours);
               return refusal === null ? null : refusalWords(refusal, say);

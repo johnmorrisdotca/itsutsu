@@ -1,6 +1,5 @@
 import { useId } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Toggle } from "@/components/ui/Controls";
 import { INPUT_CLASS } from "@/components/ui/ui.constants";
 import { KEEP_FINISHED_DAYS, KEEP_FINISHED_DISPLAY } from "@/lib/history/retention";
@@ -20,7 +19,7 @@ import type { ProfileSectionProps } from "./profileForm.types";
 export function ProfileSends({ fields, set, child = false, mailSending = false }: ProfileSectionProps) {
   /** The id the retention select is described by — see where it is used. */
   const keepHint = useId();
-  const say = useSpeaker();
+  const say = usePageTranslations();
 
   return (
     <>
@@ -35,15 +34,15 @@ export function ProfileSends({ fields, set, child = false, mailSending = false }
       <div className="flex flex-col gap-3">
         {child ? (
           <p className="text-sm text-muted" data-testid="child-settings-note">
-            {say.say("mine.sendsChild")}
+            {say("mine.sendsChild")}
           </p>
         ) : (
           <>
             <Toggle
-              label={say.say("mine.showOnline")}
+              label={say("mine.showOnline")}
               checked={fields.showOnline}
               onChange={(next) => set({ showOnline: next })}
-              hint={say.say("mine.showOnlineHint")}
+              hint={say("mine.showOnlineHint")}
             />
             <MailChoices
               all={fields.emailNotify}
@@ -68,7 +67,7 @@ export function ProfileSends({ fields, set, child = false, mailSending = false }
         */}
         <div className="flex flex-col gap-1">
           <label className="flex flex-col gap-1">
-            <span className="text-sm">{say.say("mine.keepFinished")}</span>
+            <span className="text-sm">{say("mine.keepFinished")}</span>
             <select
               className={`${INPUT_CLASS} ${PROFILE_WIDTH.keep}`}
               value={fields.keepFinishedDays}
@@ -84,7 +83,7 @@ export function ProfileSends({ fields, set, child = false, mailSending = false }
             </select>
           </label>
           <span id={keepHint} className="text-xs text-muted">
-            {say.say("mine.keepNote")}
+            {say("mine.keepNote")}
           </span>
         </div>
       </div>

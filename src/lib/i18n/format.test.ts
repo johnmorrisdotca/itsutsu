@@ -5,7 +5,7 @@ import { calendarDay, calendarMonth, readerDay } from "@/lib/ui/when";
 import { COPY_LOCALES } from "./copyLocale";
 import { FORMATS } from "./format.constants";
 import { listIn, listPiecesIn, numberIn, pluralFormIn, wordsIn } from "./format";
-import { speaker } from "./i18n";
+import { translatorFor } from "./translations";
 import { LOCALE_LIST } from "./i18n.constants";
 
 /**
@@ -136,8 +136,8 @@ describe("which form of a counted phrase a number takes", () => {
 
 describe("the speaker carries all of it", () => {
   it("answers in the reader's language", () => {
-    const en = speaker("en");
-    const ja = speaker("ja");
+    const en = translatorFor("en");
+    const ja = translatorFor("ja");
     expect(en.day("2026-10-06", "short")).toBe("6 Oct 2026");
     expect(ja.day("2026-10-06", "short")).toBe("2026年10月6日");
     expect(en.month("2026-10")).toBe("October 2026");

@@ -26,7 +26,7 @@ import { useComputerTurn } from "./useComputerTurn";
 import { useOnlineTable } from "./useOnlineTable";
 import { PlayingNow } from "@/components/layout/PlayingNow";
 import { onlineWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { playerNumberName } from "@/lib/gomoku/seatWords";
 import { onlineSeatName } from "./onlineSeatName";
 import { refusalOr, refusalText } from "@/lib/api/refusalText";
@@ -44,7 +44,7 @@ import { refusalOr, refusalText } from "@/lib/api/refusalText";
  * (`onlineRulesOf`), so what a page offers is what the server takes.
  */
 export function OnlineTable({ initial, appearance, intervals, gameHref, gameLabel, tags }: OnlineTableProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   const hydrated = useHydrated();
   const router = useRouter();
@@ -81,7 +81,7 @@ export function OnlineTable({ initial, appearance, intervals, gameHref, gameLabe
           setProblem(refusalOr(body, say, ONLINE_COPY.couldNotStart));
         }
       } catch {
-        setProblem(say.say("party.online.unreachable"));
+        setProblem(say("party.online.unreachable"));
       } finally {
         setSending(false);
       }
@@ -136,7 +136,7 @@ export function OnlineTable({ initial, appearance, intervals, gameHref, gameLabe
       {game === null ? (
         // The game the table holds cannot be read by the rules now (they changed after it was started): said, never a blank board.
         <p className={`${PANEL_CLASS} text-sm`} role="status" data-testid="online-retired">
-          {say.say(view.status === ONLINE_STATUS.playing ? "err.table.retiredGoing" : "err.table.retiredOver")}
+          {say(view.status === ONLINE_STATUS.playing ? "err.table.retiredGoing" : "err.table.retiredOver")}
         </p>
       ) : (
         <WinCoverOver news={news} onClose={moment.close}>
@@ -235,7 +235,7 @@ export function OnlineTable({ initial, appearance, intervals, gameHref, gameLabe
 
 /** What the table waits on, in words: the reader, somebody by name, an open seat — or how it ended. */
 function StatusLine({ view, sending, thinking }: { view: OnlineTableView; sending: boolean; thinking: boolean }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   if (view.status === ONLINE_STATUS.ended) {
     return (

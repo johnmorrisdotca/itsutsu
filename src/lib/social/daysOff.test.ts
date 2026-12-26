@@ -1,6 +1,5 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
-
-import { speaker } from "@/lib/i18n/i18n";
 
 import {
   MOST_DAYS_OFF,
@@ -47,16 +46,16 @@ describe("which days a member named", () => {
 
   it("has a name for every day, with the kanji beside it for an English reader", () => {
     for (const day of WEEKDAYS) {
-      const words = weekdayWords(speaker("en"), day);
+      const words = weekdayWords(translatorFor("en"), day);
       expect(words.label.length).toBeGreaterThan(2);
       expect(words.short).toHaveLength(3);
       expect(words.kanji).toHaveLength(1);
     }
-    expect(weekdayWords(speaker("en"), 0)).toEqual({ label: "Sunday", short: "Sun", kanji: "日" });
+    expect(weekdayWords(translatorFor("en"), 0)).toEqual({ label: "Sunday", short: "Sun", kanji: "日" });
   });
 
   it("names the day in a Japanese reader's own writing, and does not say it twice", () => {
-    expect(weekdayWords(speaker("ja"), 2)).toEqual({ label: "火曜日", short: "火", kanji: null });
+    expect(weekdayWords(translatorFor("ja"), 2)).toEqual({ label: "火曜日", short: "火", kanji: null });
   });
 });
 

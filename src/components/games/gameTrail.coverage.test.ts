@@ -2,7 +2,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 
 import { createElement } from "react";
-import { renderToStaticMarkup } from "react-dom/server";
+import { renderWithMessages } from "../../../scripts/vitest/renderWithMessages";
 import { describe, expect, it } from "vitest";
 
 import { GameTrail } from "./GameTrail";
@@ -120,7 +120,7 @@ function filesUnder(dir: string): string[] {
 
 describe("the trail under a game", () => {
   it("opens with Games, then the game, then the page's own steps, each a link but the last", () => {
-    const html = renderToStaticMarkup(
+    const html = renderWithMessages(
       createElement(GameTrail, {
         game: { label: "Gomoji", href: "/games/gomoji" },
         steps: [{ label: "Set up", href: "/games/gomoji/new?language=french" }, { label: "Play" }],
@@ -130,7 +130,7 @@ describe("the trail under a game", () => {
     expect(text).toBe("Games / Gomoji / Set up / Play");
     expect([...html.matchAll(/href="([^"]+)"/g)].map((m) => m[1])).toEqual(["/games", "/games/gomoji", "/games/gomoji/new?language=french"]);
     // On the game's own page the game is where the reader is, not a link.
-    const home = renderToStaticMarkup(createElement(GameTrail, { game: { label: "Gomoku" } }));
+    const home = renderWithMessages(createElement(GameTrail, { game: { label: "Gomoku" } }));
     expect(home.replace(/<[^>]+>/g, "")).toBe("Games / Gomoku");
     expect([...home.matchAll(/href="([^"]+)"/g)].map((m) => m[1])).toEqual(["/games"]);
   });

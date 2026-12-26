@@ -2,9 +2,8 @@
 
 import QRCode from "qrcode";
 import { useState, type FormEvent } from "react";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BUTTON_BASE, BUTTON_QUIET, INPUT_CLASS, PANEL_CLASS, SECTION_HEADING } from "@/components/ui/ui.constants";
 import type { InviteFriendsProps, InviteReply } from "./inviteFriends.types";
 import { refusalText } from "@/lib/api/refusalText";
@@ -21,7 +20,7 @@ import { refusalText } from "@/lib/api/refusalText";
  * link is shown with it, so the member can still send it themselves.
  */
 export function InviteFriends({ canEmail }: InviteFriendsProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [link, setLink] = useState<string | null>(null);
   const [qr, setQr] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
@@ -48,7 +47,7 @@ export function InviteFriends({ canEmail }: InviteFriendsProps) {
     }
     const reply = (await response.json()) as InviteReply;
     if (sendTo !== undefined && reply.emailed === true) {
-      setNotice(say.say("mine.inviteSent", { address: sendTo }));
+      setNotice(say("mine.inviteSent", { address: sendTo }));
       setAddress("");
       setBusy(false);
       return;
@@ -58,7 +57,7 @@ export function InviteFriends({ canEmail }: InviteFriendsProps) {
     setCopied(false);
     setQr(await QRCode.toDataURL(url, { width: 240, margin: 1 }));
     if (sendTo !== undefined) {
-      setNotice(say.say("mine.inviteNotSent", { notice: reply.notice ?? say.say("mine.inviteNotSentDefault") }));
+      setNotice(say("mine.inviteNotSent", { notice: reply.notice ?? say("mine.inviteNotSentDefault") }));
     }
     setBusy(false);
   }
@@ -82,15 +81,15 @@ export function InviteFriends({ canEmail }: InviteFriendsProps) {
   return (
     <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="invite-friends">
       <h2 className={SECTION_HEADING}>
-        <Paired en={say.say("mine.inviteTitle")} kanji="招待" kanjiClassName="text-xs font-normal opacity-70" />
+        <Paired en={say("mine.inviteTitle")} kanji="招待" kanjiClassName="text-xs font-normal opacity-70" />
       </h2>
       <p className="text-sm text-muted">
-        {say.say(canEmail ? "mine.inviteLeadEmail" : "mine.inviteLead")}
+        {say(canEmail ? "mine.inviteLeadEmail" : "mine.inviteLead")}
       </p>
       {link === null ? (
         <span>
           <button type="button" onClick={() => void invite()} disabled={busy} className={`${BUTTON_BASE} ${BUTTON_QUIET} px-3 py-1.5 text-sm`}>
-            {say.say("mine.inviteCreate")}
+            {say("mine.inviteCreate")}
           </button>
         </span>
       ) : (
@@ -99,23 +98,23 @@ export function InviteFriends({ canEmail }: InviteFriendsProps) {
             <input readOnly value={link} className={`${INPUT_CLASS} font-mono text-xs`} onFocus={(e) => e.currentTarget.select()} />
             <span className="flex gap-2">
               <button type="button" onClick={copy} className={`${BUTTON_BASE} ${BUTTON_QUIET} px-3 py-1 text-xs`}>
-                {say.say(copied ? "mine.inviteCopied" : "mine.inviteCopy")}
+                {say(copied ? "mine.inviteCopied" : "mine.inviteCopy")}
               </button>
               <button type="button" onClick={() => void invite()} disabled={busy} className={`${BUTTON_BASE} ${BUTTON_QUIET} px-3 py-1 text-xs`}>
-                {say.say("mine.inviteNew")}
+                {say("mine.inviteNew")}
               </button>
             </span>
           </div>
           {qr !== null ? (
             // eslint-disable-next-line @next/next/no-img-element -- a data URL drawn here
-            <img src={qr} alt={say.say("mine.inviteQr")} className="size-32 rounded-md border border-rule bg-ivory p-1" />
+            <img src={qr} alt={say("mine.inviteQr")} className="size-32 rounded-md border border-rule bg-ivory p-1" />
           ) : null}
         </div>
       )}
       {canEmail ? (
         <form onSubmit={emailIt} className="flex flex-wrap items-center gap-2" data-testid="invite-by-email">
           <label htmlFor="invite-email" className="sr-only">
-            {say.say("mine.inviteEmailLabel")}
+            {say("mine.inviteEmailLabel")}
           </label>
           <input
             id="invite-email"
@@ -125,11 +124,11 @@ export function InviteFriends({ canEmail }: InviteFriendsProps) {
             autoComplete="off"
             value={address}
             onChange={(e) => setAddress(e.target.value)}
-            placeholder={say.say("mine.inviteEmailPlaceholder")}
+            placeholder={say("mine.inviteEmailPlaceholder")}
             className={`${INPUT_CLASS} min-w-0 flex-1 text-sm`}
           />
           <button type="submit" disabled={busy} className={`${BUTTON_BASE} ${BUTTON_QUIET} px-3 py-1.5 text-sm`}>
-            {say.say("mine.inviteEmail")}
+            {say("mine.inviteEmail")}
           </button>
         </form>
       ) : null}

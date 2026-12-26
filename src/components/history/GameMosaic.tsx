@@ -1,9 +1,9 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import { useMemo } from "react";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
 import { stoneName } from "@/lib/gomoku/seatWords";
 import { variantName } from "@/lib/gomoku/variantCopy";
 
@@ -22,16 +22,16 @@ import { MosaicDialog } from "./MosaicDialog";
  * what, and how it ended — worked out in the handler, where there is only the
  * browser (see `SgfDownload` for why).
  */
-function titleOf(game: GameDetail, variant: RuleVariant, say: Speaker): MosaicTitle {
+function titleOf(game: GameDetail, variant: RuleVariant, say: Say): MosaicTitle {
   const at = new Date(game.lastMoveAt ?? game.playedAt);
   const pad = (value: number) => String(value).padStart(2, "0");
   const day = Number.isNaN(at.getTime()) ? null : `${at.getFullYear()}-${pad(at.getMonth() + 1)}-${pad(at.getDate())}`;
   return {
-    name: say.say("mosaic.vs", { black: game.blackName || stoneName(say, "black"), white: game.whiteName || stoneName(say, "white") }),
+    name: say("mosaic.vs", { black: game.blackName || stoneName(say, "black"), white: game.whiteName || stoneName(say, "white") }),
     details: [
       ...(day === null ? [] : [day]),
       `${variantName(variant, say)} ${game.size}×${game.size}`,
-      `${say.pairName(GAME_RESULT_DISPLAY[game.result].label, GAME_RESULT_DISPLAY[game.result].kanji).text}, ${say.count("count.move", game.moveCount)}`,
+      `${say.pairName(GAME_RESULT_DISPLAY[game.result].label, GAME_RESULT_DISPLAY[game.result].kanji).text}, ${say("count.move", { ...countValues(say.locale, game.moveCount) })}`,
       MOSAIC_COPY.site,
     ],
   };
@@ -51,7 +51,7 @@ function titleOf(game: GameDetail, variant: RuleVariant, say: Speaker): MosaicTi
  * drawn on a square grid would be a wrong picture, which is worse than none.
  */
 export function GameMosaic({ game, timeline }: { game: GameDetail; timeline: readonly GameState[] }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const frames = useMemo(() => framesOf(timeline), [timeline]);
   const variant = game.variant as RuleVariant;
   if (!mosaicDraws(variant) || frames.length === 0) return null;
@@ -65,7 +65,7 @@ export function GameMosaic({ game, timeline }: { game: GameDetail; timeline: rea
       grid={VARIANT_SPECS[variant].grid}
       title={() => titleOf(game, variant, say)}
       fileName={`itsutsu-${slugFor(variant)}-${game.id}.png`}
-      alt={say.say("mosaic.altGame", { count: say.count("count.move", frames.length) })}
+      alt={say("mosaic.altGame", { count: say("count.move", { ...countValues(say.locale, frames.length) }) })}
     />
   );
 }

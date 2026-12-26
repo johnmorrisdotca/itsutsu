@@ -27,7 +27,7 @@ import type { PartyTableGameProps } from "./party.types";
 import { useSowing } from "./useSowing";
 import { PlayingNow } from "@/components/layout/PlayingNow";
 import { mancalaWords, partyScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
 
 /**
@@ -45,7 +45,7 @@ import { Paired } from "@/components/i18n/Paired";
  * falling (`useSowing`) on the way to it.
  */
 export function MancalaGame({ appearance, gameHref, online }: PartyTableGameProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const MANCALA_COPY = mancalaWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);
   const hydrated = useHydrated();
@@ -162,13 +162,13 @@ export function MancalaGame({ appearance, gameHref, online }: PartyTableGameProp
 
 /** The two at the table, the one whose turn it is marked, with what each has in their store. */
 function TableStores({ game }: { game: MancalaGameState }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const MANCALA_COPY = mancalaWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);
   return (
     <section className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="mancala-players">
       <h2 className={SECTION_TITLE}>
-        <Paired en={say.say("party.players")} kanji="席" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
+        <Paired en={say("party.players")} kanji="席" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
       </h2>
       <ol className="flex flex-col gap-1.5">
         {game.players.map((_, seat) => (

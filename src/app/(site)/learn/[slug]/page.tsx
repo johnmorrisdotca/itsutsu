@@ -9,11 +9,11 @@ import { Page } from "@/components/layout/Page";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { PANEL_CLASS } from "@/components/ui/ui.constants";
 import { RULE_VARIANT_DISPLAY } from "@/lib/gomoku/variants.constants";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { GUIDES, guideBySlug, guideWords } from "@/lib/learn/strategy";
 
 export async function generateMetadata() {
-  return { title: (await currentSpeaker()).say("learn.pageTitle") };
+  return { title: (await currentTranslations())("learn.pageTitle") };
 }
 
 export function generateStaticParams() {
@@ -25,7 +25,7 @@ export default async function GuidePage({ params }: PageProps<"/learn/[slug]">) 
   const { slug } = await params;
   const guide = guideBySlug(slug);
   if (guide === null) notFound();
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const words = guideWords(guide, say);
 
   return (
@@ -38,7 +38,7 @@ export default async function GuidePage({ params }: PageProps<"/learn/[slug]">) 
         crumb={
           <>
             <Link href="/learn" className="underline-offset-2 hover:underline">
-              {say.say("learn.crumb")}
+              {say("learn.crumb")}
             </Link>{" "}
             / {words.title}
           </>

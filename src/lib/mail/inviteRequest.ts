@@ -1,8 +1,8 @@
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import "server-only";
 
 import { createHmac } from "node:crypto";
-
-import { speaker, type Speaker } from "@/lib/i18n/i18n";
 
 import type { SendDeps, SendOutcome } from "./mail.types";
 import { inviteRequestMail } from "./inviteRequestOperatorMail";
@@ -93,7 +93,7 @@ function plain(value: string, keepLines: boolean): string {
 }
 
 /** The form, read: a request, a problem the person can fix (said in their language), or a bot. */
-export function readInviteRequest(form: FormData, say: Speaker = speaker("en")): InviteRequestReading {
+export function readInviteRequest(form: FormData, say: Say = translatorFor("en")): InviteRequestReading {
   if (field(form, INVITE_REQUEST.trap) !== "") return { kind: "bot" };
 
   const email = field(form, "email").toLowerCase();
@@ -101,16 +101,16 @@ export function readInviteRequest(form: FormData, say: Speaker = speaker("en")):
   const about = plain(field(form, "about"), true);
 
   if (email === "" || email.length > INVITE_REQUEST.emailLength || !LOOKS_LIKE_AN_ADDRESS.test(email)) {
-    return { kind: "problem", problem: say.say("mail.request.badAddress") };
+    return { kind: "problem", problem: say("mail.request.badAddress") };
   }
   if (name.length > INVITE_REQUEST.nameLength) {
-    return { kind: "problem", problem: say.say("mail.request.nameLong", { limit: String(INVITE_REQUEST.nameLength) }) };
+    return { kind: "problem", problem: say("mail.request.nameLong", { limit: String(INVITE_REQUEST.nameLength) }) };
   }
   if (about.length > INVITE_REQUEST.aboutLength) {
-    return { kind: "problem", problem: say.say("mail.request.aboutLong", { limit: String(INVITE_REQUEST.aboutLength) }) };
+    return { kind: "problem", problem: say("mail.request.aboutLong", { limit: String(INVITE_REQUEST.aboutLength) }) };
   }
   if (HAS_A_LINK.test(about) || HAS_A_LINK.test(name)) {
-    return { kind: "problem", problem: say.say("mail.request.links") };
+    return { kind: "problem", problem: say("mail.request.links") };
   }
   return { kind: "request", request: { email, name, about } };
 }

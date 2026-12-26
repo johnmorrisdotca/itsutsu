@@ -1,6 +1,5 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-
-import { speaker } from "@/lib/i18n/i18n";
 
 import { MAIL_CAPS, MAIL_REFUSAL_PHRASE, RESEND_FREE_PLAN } from "./mail.constants";
 import { mailRefusalText } from "./mailWords";
@@ -94,7 +93,7 @@ describe("sendMail", () => {
 
         expect(outcome).toEqual({ sent: false, refusal });
         expect(transport).not.toHaveBeenCalled();
-        expect(mailRefusalText(speaker("en"), refusal)).toMatch(/not sent/);
+        expect(mailRefusalText(translatorFor("en"), refusal)).toMatch(/not sent/);
         expect(warn).toHaveBeenCalledWith(expect.stringContaining(refusal));
         // Nothing else was counted for an email that did not go.
         for (const key of [memberDayKey, siteDayKey, siteMonthKey]) {
@@ -227,8 +226,8 @@ describe("the caps stay inside Resend's free plan", () => {
 
   it("have words for every refusal, in both languages", () => {
     for (const refusal of Object.keys(MAIL_REFUSAL_PHRASE) as (keyof typeof MAIL_REFUSAL_PHRASE)[]) {
-      expect(mailRefusalText(speaker("en"), refusal).trim()).not.toBe("");
-      expect(mailRefusalText(speaker("ja"), refusal).trim()).not.toBe("");
+      expect(mailRefusalText(translatorFor("en"), refusal).trim()).not.toBe("");
+      expect(mailRefusalText(translatorFor("ja"), refusal).trim()).not.toBe("");
     }
   });
 });

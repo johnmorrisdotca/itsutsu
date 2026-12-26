@@ -10,7 +10,7 @@ import { sugorokuNames, sugorokuScoreWords } from "@/lib/party/sugoroku/sugoroku
 
 import { useKeptSugoroku } from "./sugorokuStore";
 import { partyScreenWords, sugorokuScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * A MATCH OF ONE OF THE SEVEN, WAITING IN MY GAMES. "Anything a person plays is
@@ -19,7 +19,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * beside the other tables' games. Only while it is not finished.
  */
 export function SugorokuCard({ kind }: { kind: SugorokuKind }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PARTY_COPY = partyScreenWords(say.locale);
   const SUGOROKU_COPY = sugorokuScreenWords(say.locale);
   const [table] = useKeptSugoroku(kind);
@@ -28,7 +28,7 @@ export function SugorokuCard({ kind }: { kind: SugorokuKind }) {
   return (
     <PartyTableCard thumb={kind} heading={SUGOROKU_COPY.card} href={passAndPlayPath(kind)} resume={PARTY_COPY.resume} dataVariant={kind}>
       <GameName variant={kind} /> · {sugorokuScoreWords(table, say)}
-      {to === null ? "" : ` · ${say.say("party.toPlay", { name: sugorokuNames(table, say)[to] })}`}
+      {to === null ? "" : ` · ${say("party.toPlay", { name: sugorokuNames(table, say)[to] })}`}
     </PartyTableCard>
   );
 }

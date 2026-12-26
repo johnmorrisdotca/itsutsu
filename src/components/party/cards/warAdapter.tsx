@@ -1,9 +1,8 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { WAR_RULES } from "@johnmorrisdotca/toranpu/war";
 import type { WarGame, WarMove } from "@johnmorrisdotca/toranpu/war";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { laidBy, warEnding, warWords } from "@/lib/cardGames/war/warWords";
 import { playerNumberName } from "@/lib/gomoku/seatWords";
 
@@ -21,7 +20,7 @@ const TURN: WarMove = { turn: true };
  * game is on the table.
  */
 function WarCentre({ game, players }: CardCentreProps<WarGame>) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const name = (seat: number) => players[seat] ?? playerNumberName(say, seat + 1);
   const last = game.last;
   const seats = [0, 1] as const;
@@ -40,7 +39,7 @@ function WarCentre({ game, players }: CardCentreProps<WarGame>) {
             </TableWords>
             {count === 0 ? null : <LaidCard card={null} left={left} top={11.5} testId="war-pile" />}
             <TableWords left={left - 3} top={31} width={19} testId="war-count">
-              {say.count("ctable.war.cards", count)}
+              {say("ctable.war.cards", { ...countValues(say.locale, count) })}
             </TableWords>
             {laid === null ? null : (
               <>
@@ -71,11 +70,11 @@ export const WAR_ADAPTER: CardAdapter<WarGame, WarMove> = {
   // A pile, never a hand: the table counts it and does not show it.
   hand: (game, seat) => game.hands[seat] ?? [],
   chooses: () => 0,
-  actions: (_game, _chosen, _target, _name, say) => [{ label: say.say("ctable.war.turnButton"), move: TURN, testId: "cards-turn", strong: true }],
+  actions: (_game, _chosen, _target, _name, say) => [{ label: say("ctable.war.turnButton"), move: TURN, testId: "cards-turn", strong: true }],
   quick: () => null,
-  status: (game, _name, say) => (game.phase === "over" ? "" : say.say("ctable.war.turnStatus", { n: String(game.moves.length + 1), size: String(game.size) })),
+  status: (game, _name, say) => (game.phase === "over" ? "" : say("ctable.war.turnStatus", { n: String(game.moves.length + 1), size: String(game.size) })),
   ending: warEnding,
   standing: (game, seat) => ({ score: String(game.hands[seat]?.length ?? 0) }),
-  scoreWords: (say) => say.say("ctable.war.scoreWords"),
+  scoreWords: (say) => say("ctable.war.scoreWords"),
   Centre: WarCentre,
 };

@@ -1,4 +1,5 @@
-import { speaker } from "./i18n";
+import { translatorFor } from "@/lib/i18n/translations";
+
 import { overlayLines } from "./copyTable";
 import type { CopyReview, JaLine } from "./copyJa.types";
 import { AGENT_READ_2026_10_06 } from "./copyJa.types";
@@ -96,7 +97,7 @@ function rows(): Row[] {
   /* Tobiishi's front-door line is built from the package's word for each length. */
   out.push({
     where: "Tobiishi screen: copy.levelsLine",
-    line: tobiishiLevelsLineJa((size) => tobiishiJumpsWord(size, speaker("ja")), (size) => tobiishiJumpsWord(size)),
+    line: tobiishiLevelsLineJa((size) => tobiishiJumpsWord(size, translatorFor("ja")), (size) => tobiishiJumpsWord(size)),
     review: AGENT_READ_2026_10_06,
   });
   return out;

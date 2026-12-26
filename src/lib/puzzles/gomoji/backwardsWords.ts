@@ -1,4 +1,5 @@
-import { speaker, type Speaker } from "../../i18n/i18n";
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import { DEFAULT_LOCALE } from "../../i18n/i18n.constants";
 import type { PuzzleSpec } from "../puzzles.types";
 import { SAKASA_SCORE } from "./backwardsScore";
@@ -21,11 +22,11 @@ export const BACKWARDS_DISPLAY = {
 } as const;
 
 /** The line under the chips on the set-up screen when a Sakasa is chosen (`PlayWayChips`). */
-export function backwardsBlurb(rows: number, say: Speaker = speaker(DEFAULT_LOCALE)): string {
-  return say.say("puzzle.mode.sakasa.blurb", { rows: String(rows) });
+export function backwardsBlurb(rows: number, say: Say = translatorFor(DEFAULT_LOCALE)): string {
+  return say("puzzle.mode.sakasa.blurb", { rows: String(rows) });
 }
 
 /** The bullet on a Gomoji's rules page, in the Play section (`puzzleRulesPage.ts`). */
-export function backwardsRule(grid: NonNullable<PuzzleSpec["wordGrid"]>, say: Speaker = speaker(DEFAULT_LOCALE)): string {
-  return say.say(grid === "gomojiKana" ? "puzzle.mode.sakasa.ruleKana" : "puzzle.mode.sakasa.ruleLetter", { row: String(SAKASA_SCORE.row), through: String(SAKASA_SCORE.through) });
+export function backwardsRule(grid: NonNullable<PuzzleSpec["wordGrid"]>, say: Say = translatorFor(DEFAULT_LOCALE)): string {
+  return say(grid === "gomojiKana" ? "puzzle.mode.sakasa.ruleKana" : "puzzle.mode.sakasa.ruleLetter", { row: String(SAKASA_SCORE.row), through: String(SAKASA_SCORE.through) });
 }

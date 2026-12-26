@@ -8,7 +8,7 @@ import { mintInviteCode } from "@/lib/invite/inviteStore";
 import { inviteMail } from "@/lib/mail/inviteMail";
 import { SITE_ORIGIN } from "@/lib/mail/mail.constants";
 import { mailRefusalText } from "@/lib/mail/mailWords";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { sendMail } from "@/lib/mail/sendMail";
 import { ageBandOf } from "@/lib/auth/ageBandStore";
 import { mayEmailInvites } from "@/lib/social/childRules";
@@ -73,7 +73,7 @@ export async function POST(request: Request) {
 
     // The friend has no account to read a language from: the email is English, and the inviter's own language too
     // where it is another (`inviteMail.ts`).
-    const say = await currentSpeaker();
+    const say = await currentTranslations();
     const outcome = await sendMail(
       inviteMail({
         locale: say.locale,

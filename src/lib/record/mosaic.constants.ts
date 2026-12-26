@@ -1,4 +1,3 @@
-import { PHRASES } from "../i18n/i18n.constants";
 
 /**
  * How a move mosaic chooses its positions when a game has more than fit — see
@@ -57,31 +56,8 @@ export const MOSAIC_ART = {
   labelFrom: 60,
 } as const;
 
-/**
- * The words of a mosaic in English: the dialog's and the picture's, read
- * straight from the phrase catalogue, and the two names that are the same in
- * every language. A reader's own language is `mosaicWords` (`mosaicWords.ts`);
- * this is for the places that have no speaker, and for the tests.
- * Relative imports only: the browser specs import this file.
- */
-export const MOSAIC_COPY = {
-  heading: PHRASES["mosaic.heading"],
-  openLabel: PHRASES["mosaic.openLabel"],
-  kanji: "棋譜絵",
-  blurb: PHRASES["mosaic.blurb"],
-  make: PHRASES["mosaic.make"],
-  making: PHRASES["mosaic.making"],
-  download: PHRASES["mosaic.download"],
-  fullScreen: PHRASES["mosaic.fullScreen"],
-  again: PHRASES["mosaic.again"],
-  failed: PHRASES["mosaic.failed"],
-  shapeLabel: PHRASES["mosaic.shapeLabel"],
-  brand: "Itsutsu",
-  site: "itsutsu.com",
-  /** The bar's note when the grid holds fewer positions than the game has: "120 of 211 positions". */
-  shownOf: (shown: number, total: number) =>
-    PHRASES["mosaic.shownOf"].replace("{shown}", String(shown)).replace("{total}", String(total)),
-} as const;
+/** The names every mosaic carries. Its captions come from mosaicWords. */
+export const MOSAIC_COPY = { kanji: "棋譜絵", brand: "Itsutsu", site: "itsutsu.com" } as const;
 
 /** What the live board's picture of its positions so far is called, beside its kanji. */
 export const VISUAL_MOVES_COPY = {

@@ -16,7 +16,7 @@ import type { OnlineOffer, SeatChoice } from "../online/online.types";
 import { GunjinBoard } from "./GunjinBoard";
 import { GunjinSide } from "./GunjinSide";
 import { gunjinBoardWords, gunjinWords, onlineWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * THE TABLE, BEFORE ANY PIECE IS PLACED: which of the four games, and what the
@@ -29,7 +29,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * line, and the board is the box its game's shape fixes.
  */
 export function GunjinSetUp({ appearance, onStart, ready, online }: { appearance: Appearance; onStart: (game: GunjinGame) => void; ready: { "data-ready": string }; online?: OnlineOffer }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GUNJIN_COPY = gunjinWords(say.locale);
   const ONLINE_COPY = onlineWords(say.locale);
   const [size, setSize] = useState<number>(GUNJIN_DEFAULT_SIZE);
@@ -108,7 +108,7 @@ export function GunjinSetUp({ appearance, onStart, ready, online }: { appearance
                   type="text"
                   value={names[seat]}
                   maxLength={PARTY_NAME_MOST}
-                  placeholder={say.say(seat === 0 ? "party.gunjin.nameRed" : "party.gunjin.nameBlue", { name: playerNumberName(say, seat + 1) })}
+                  placeholder={say(seat === 0 ? "party.gunjin.nameRed" : "party.gunjin.nameBlue", { name: playerNumberName(say, seat + 1) })}
                   onChange={(event) => setNames((was) => (seat === 0 ? [event.target.value, was[1]] : [was[0], event.target.value]))}
                   className="min-h-11 w-full min-w-0 rounded-lg border border-rule-strong bg-paper px-3 text-base"
                   data-testid="gunjin-name"

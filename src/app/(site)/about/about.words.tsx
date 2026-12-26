@@ -1,5 +1,6 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { FigureTable } from "@/components/about/FigureTable";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { boardSizesFor } from "@/lib/gomoku/gomoku.constants";
 
 import { ABOUT_CHAPTERS } from "./about.chapters";
@@ -19,33 +20,33 @@ import { GLOSSARY_READINGS } from "./about.names.constants";
 
 const M = ({ children }: { children: string }) => <span className="font-mincho text-base">{children}</span>;
 
-const glossary = (say: Speaker) => (
+const glossary = (say: Say) => (
   <FigureTable
-    head={[say.say("about.words.head.word"), say.say("about.words.head.reading"), say.say("about.words.head.meaning"), say.say("about.words.head.where")]}
+    head={[say("about.words.head.word"), say("about.words.head.reading"), say("about.words.head.meaning"), say("about.words.head.where")]}
     rows={[
-      [<M key="1">五つ</M>, GLOSSARY_READINGS[0], say.say("about.words.itsutsuMeaning"), say.say("about.words.itsutsuWhere")],
-      [<M key="2">五目並べ</M>, GLOSSARY_READINGS[1], say.say("about.words.gomoku"), <Game key="g2" variant="freestyle">{say.say("about.words.gomokuGame")}</Game>],
-      [<M key="3">連珠</M>, GLOSSARY_READINGS[2], say.say("about.words.renju"), <Game key="g3" variant="renju">{say.say("about.words.renjuGame")}</Game>],
-      [<M key="4">囲碁</M>, GLOSSARY_READINGS[3], say.say("about.words.igo"), <Game key="g4" variant="go">{say.say("about.words.igoGame")}</Game>],
-      [<M key="5">碁盤 · 碁石</M>, GLOSSARY_READINGS[4], say.say("about.words.goban"), say.say("about.words.gobanWhere")],
-      [<M key="6">星 · 天元</M>, GLOSSARY_READINGS[5], say.say("about.words.hoshi"), say.say("about.words.hoshiWhere")],
-      [<M key="7">先手 · 後手</M>, GLOSSARY_READINGS[6], say.say("about.words.sente"), say.say("about.words.senteWhere")],
-      [<M key="8">定石</M>, GLOSSARY_READINGS[7], say.say("about.words.joseki"), say.say("about.words.josekiWhere")],
-      [<M key="9">劫</M>, GLOSSARY_READINGS[8], say.say("about.words.ko"), say.say("about.words.koWhere")],
-      [<M key="10">対局</M>, GLOSSARY_READINGS[9], say.say("about.words.taikyoku"), <Inside key="p10" href="/play">{say.say("about.words.taikyokuWhere")}</Inside>],
-      [<M key="11">棋譜</M>, GLOSSARY_READINGS[10], say.say("about.words.kifu"), <Inside key="p11" href="/history">{say.say("about.words.kifuWhere")}</Inside>],
-      [<M key="12">名局</M>, GLOSSARY_READINGS[11], say.say("about.words.meikyoku"), <Inside key="p12" href="/famous">{say.say("about.words.meikyokuWhere")}</Inside>],
-      [<M key="13">番付</M>, GLOSSARY_READINGS[12], say.say("about.words.banzuke"), say.say("about.words.banzukeWhere")],
-      [<M key="14">級 · 段 · 名人</M>, GLOSSARY_READINGS[13], say.say("about.words.kyu"), say.say("about.words.kyuWhere")],
-      [<M key="15">間</M>, GLOSSARY_READINGS[14], say.say("about.words.ma"), say.say("about.words.maWhere")],
+      [<M key="1">五つ</M>, GLOSSARY_READINGS[0], say("about.words.itsutsuMeaning"), say("about.words.itsutsuWhere")],
+      [<M key="2">五目並べ</M>, GLOSSARY_READINGS[1], say("about.words.gomoku"), <Game key="g2" variant="freestyle">{say("about.words.gomokuGame")}</Game>],
+      [<M key="3">連珠</M>, GLOSSARY_READINGS[2], say("about.words.renju"), <Game key="g3" variant="renju">{say("about.words.renjuGame")}</Game>],
+      [<M key="4">囲碁</M>, GLOSSARY_READINGS[3], say("about.words.igo"), <Game key="g4" variant="go">{say("about.words.igoGame")}</Game>],
+      [<M key="5">碁盤 · 碁石</M>, GLOSSARY_READINGS[4], say("about.words.goban"), say("about.words.gobanWhere")],
+      [<M key="6">星 · 天元</M>, GLOSSARY_READINGS[5], say("about.words.hoshi"), say("about.words.hoshiWhere")],
+      [<M key="7">先手 · 後手</M>, GLOSSARY_READINGS[6], say("about.words.sente"), say("about.words.senteWhere")],
+      [<M key="8">定石</M>, GLOSSARY_READINGS[7], say("about.words.joseki"), say("about.words.josekiWhere")],
+      [<M key="9">劫</M>, GLOSSARY_READINGS[8], say("about.words.ko"), say("about.words.koWhere")],
+      [<M key="10">対局</M>, GLOSSARY_READINGS[9], say("about.words.taikyoku"), <Inside key="p10" href="/play">{say("about.words.taikyokuWhere")}</Inside>],
+      [<M key="11">棋譜</M>, GLOSSARY_READINGS[10], say("about.words.kifu"), <Inside key="p11" href="/history">{say("about.words.kifuWhere")}</Inside>],
+      [<M key="12">名局</M>, GLOSSARY_READINGS[11], say("about.words.meikyoku"), <Inside key="p12" href="/famous">{say("about.words.meikyokuWhere")}</Inside>],
+      [<M key="13">番付</M>, GLOSSARY_READINGS[12], say("about.words.banzuke"), say("about.words.banzukeWhere")],
+      [<M key="14">級 · 段 · 名人</M>, GLOSSARY_READINGS[13], say("about.words.kyu"), say("about.words.kyuWhere")],
+      [<M key="15">間</M>, GLOSSARY_READINGS[14], say("about.words.ma"), say("about.words.maWhere")],
     ]}
-    caption={say.say("about.words.caption")}
+    caption={say("about.words.caption")}
   />
 );
 
-export const wordsSection = (say: Speaker): AboutSection => ({
+export const wordsSection = (say: Say): AboutSection => ({
   id: "words",
-  title: say.say("about.words.title"),
+  title: say("about.words.title"),
   chapter: ABOUT_CHAPTERS.japan,
   kanji: "用語",
   paragraphs: [

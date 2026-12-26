@@ -12,7 +12,7 @@ import { CATALOGUE_VIEWS, readCatalogueView } from "@/lib/gomoku/catalogueView";
 import { keptFoldsFrom } from "@/lib/catalogue/familyFolds";
 import { cleanPreferences } from "@/lib/preferences/preferences";
 import { storedPreferencesFor } from "@/lib/preferences/memberPreferences";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { currentReader } from "@/lib/auth/currentReader";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { titleWithKanji } from "@/components/games/pageTitles";
@@ -21,7 +21,7 @@ import { KeepAllOffline } from "@/components/offline/KeepAllOffline";
 import { PublicCatalogue, catalogueFamilies } from "./PublicCatalogue";
 
 export async function generateMetadata() {
-  return { title: titleWithKanji(await currentSpeaker(), "gamepages.games", "種目") };
+  return { title: titleWithKanji(await currentTranslations(), "gamepages.games", "種目") };
 }
 
 // Read from the database on every request, never at build time.
@@ -52,7 +52,7 @@ async function GamesPage({ searchParams }: PageProps<"/games">) {
   // How the catalogue is laid out: a tab, so a path (/games/cards, /games/list). Anything else is not found.
   const view = readCatalogueView(asked[TAB_FROM_PATH]);
   if (view === null) notFound();
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const reader = await currentReader();
   if (!reader.signedIn) {
     return <PublicCatalogue view={view} say={say} />;
@@ -77,9 +77,9 @@ async function GamesPage({ searchParams }: PageProps<"/games">) {
         bar; a second one here, under it, was the same door twice.
       */}
       <PageTitle
-        title={say.say("nav.games")}
+        title={say("nav.games")}
         kanji="種目"
-        lead={say.say("gamepages.gamesLead")}
+        lead={say("gamepages.gamesLead")}
       />
       <InstallHint />
       {/* Every game kept for offline at once, like a region saved in a maps app (`KeepAllOffline`); drawn only where the keeper runs. */}

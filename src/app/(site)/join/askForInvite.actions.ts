@@ -3,7 +3,7 @@
 import { headers } from "next/headers";
 
 import { stampInviteRequestForm, stampIsAPerson } from "@/lib/auth/inviteRequestStamp";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { RATE_LIMITS, checkRateLimit } from "@/lib/api/rateLimit";
 import { mailRefusalText } from "@/lib/mail/mailWords";
 import { readInviteRequest, sendInviteRequest } from "@/lib/mail/inviteRequest";
@@ -24,14 +24,14 @@ import type { AskForInviteState } from "@/components/auth/askForInvite.types";
  * asking, how often — and says what happened in words the page can show.
  */
 export async function askForInvite(_before: AskForInviteState, form: FormData): Promise<AskForInviteState> {
-  const say = await currentSpeaker();
-  const sent: AskForInviteState = { kind: "sent", message: say.say("auth.ask.sent") };
+  const say = await currentTranslations();
+  const sent: AskForInviteState = { kind: "sent", message: say("auth.ask.sent") };
   /*
    * Only while the door is invite-only. Open, nobody needs to ask; closed,
    * the operator has shut it on purpose and a request would be a way round.
    */
   if ((await fetchSiteSettings()).registration !== "invite-only") {
-    return { kind: "problem", message: say.say("auth.ask.closed") };
+    return { kind: "problem", message: say("auth.ask.closed") };
   }
 
   const asked = await headers();
@@ -39,7 +39,7 @@ export async function askForInvite(_before: AskForInviteState, form: FormData): 
 
   const limit = checkRateLimit(`invite-request:${from}`, RATE_LIMITS.inviteRequest);
   if (!limit.allowed) {
-    return { kind: "problem", message: say.say("auth.ask.tooMany") };
+    return { kind: "problem", message: say("auth.ask.tooMany") };
   }
 
   /*

@@ -1,8 +1,9 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { turnPassedBy } from "@/lib/gomoku/rules/forcedPass";
 import { headStartTurnTaken } from "@/lib/gomoku/rules/headStart";
 import type { GameState, Stone } from "@/lib/gomoku/gomoku.types";
 import { stoneName } from "@/lib/gomoku/seatWords";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { gameCopy } from "./game.constants";
 
 /**
@@ -15,7 +16,7 @@ import { gameCopy } from "./game.constants";
  * side is told it came back to them; somebody watching, or two people at one
  * screen, are told whose it was.
  */
-export function passedTurnWords(state: GameState, viewer: Stone | null, say: Speaker): string | null {
+export function passedTurnWords(state: GameState, viewer: Stone | null, say: Say): string | null {
   const GAME_COPY = gameCopy(say);
   // A turn a head start took is a pass too, and says why: it was given, not missing.
   const given = headStartTurnTaken(state);

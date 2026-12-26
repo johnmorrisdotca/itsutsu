@@ -1,6 +1,5 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
-
-import { speaker } from "../i18n/i18n";
 
 import { CARD_GAME_LIST } from "../cardGames/cardGames.constants";
 import { CARD_GAME_RULES } from "../cardGames/cardGameRules";
@@ -11,7 +10,7 @@ import { warEnding, warWords } from "../cardGames/war/warWords";
 import type { PartyRules } from "./party.types";
 
 /** The English speaker: these tests read the English words. */
-const EN = speaker("en");
+const EN = translatorFor("en");
 
 /**
  * THE FAMILY CARD GAMES AS PARTY GAMES: hearts, spades, bigTwo, president,

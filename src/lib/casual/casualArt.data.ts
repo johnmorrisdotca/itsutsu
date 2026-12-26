@@ -7,4 +7,4 @@
  *
  *   pnpm screenshots:casual
  */
-export const CASUAL_ART_FINGERPRINT = "f64889b6e7ed1547";
+export const CASUAL_ART_FINGERPRINT = "c8fad543261567cf";

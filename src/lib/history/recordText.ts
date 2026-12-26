@@ -1,8 +1,10 @@
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import { GAME_RESULT_DISPLAY } from "./gameHistory.constants";
 import type { GameSummary } from "./gameHistory.types";
 import { seatName } from "@/lib/gomoku/seatWords";
 import { variantName } from "@/lib/gomoku/variantCopy";
-import { speaker, type Speaker } from "@/lib/i18n/i18n";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 
 /**
@@ -41,7 +43,7 @@ function nameOr(name: string, fallback: string): string {
   return name.trim() === "" ? fallback : name.trim();
 }
 
-function rowFor(game: GameSummary, say: Speaker): string[] {
+function rowFor(game: GameSummary, say: Say): string[] {
   return [
     game.playedAt.slice(0, 10),
     variantName(game.variant, say),
@@ -102,19 +104,19 @@ function line(cells: string[], widths: number[]): string {
 export function recordAsText(
   games: GameSummary[],
   { heading, total }: { heading: string; total: number },
-  say: Speaker = speaker("en"),
+  say: Say = translatorFor("en"),
 ): string {
-  if (games.length === 0) return `${heading}\n\n${say.say("played.textNone")}\n`;
+  if (games.length === 0) return `${heading}\n\n${say("played.textNone")}\n`;
 
   const rows = games.map((game) => rowFor(game, say));
-  const headings = COLUMNS.map((column) => say.say(column.heading));
+  const headings = COLUMNS.map((column) => say(column.heading));
   const widths = widthsFor(rows, headings);
 
   const out = [
     heading,
     games.length === total
-      ? say.sentence(say.count("count.gamePlayed", total))
-      : say.say("played.textPartial", { shown: String(games.length), total: String(total) }),
+      ? say.sentence(say("count.gamePlayed", { ...countValues(say.locale, total) }))
+      : say("played.textPartial", { shown: String(games.length), total: String(total) }),
     "",
     line(headings, widths),
     line(

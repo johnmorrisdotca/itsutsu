@@ -1,11 +1,11 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { pictureBox } from "@/components/games/picture";
 
 import { BOARD_SIZE_LATTICE, BOARD_SIZE_MARK_CLASS, BOARD_SIZE_NUMERAL_CLASS } from "./Board.constants";
 import { longBoardOf } from "./boardShape";
-import { MEIKYUU_SOLID_NAMES, MEIKYUU_SOLID_STEPS, meikyuuSolidOf } from "@/lib/puzzles/meikyuu/sizes";
+import { MEIKYUU_SOLID_NAMES } from "@/lib/puzzles/puzzles.constants";
+import { MEIKYUU_SOLID_STEPS, meikyuuSolidOf } from "@/lib/puzzles/meikyuu/sizes";
 import { SOLID_LINES } from "./solidMarkLines";
 import type { BoardSizeMarkProps } from "./board.types";
 /*
@@ -52,14 +52,14 @@ import { boardSizeMarkVoice, boardSizeNumeralPx } from "./boardSizeVoice";
  * size the owner chose for every picture on the site.
  */
 export function BoardSizeMark({ side, size, words, className = "", numeral }: BoardSizeMarkProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const box = pictureBox(size);
   // A Meikyuu maze over a solid: the solid, with its step big in the middle (`SolidMark`).
   const solid = meikyuuSolidOf(side);
   if (solid !== null) {
     const step = MEIKYUU_SOLID_STEPS.indexOf(solid.step) + 1;
     const drawing = SOLID_LINES[solid.kind];
-    const voice = words === "beside" ? ({ "aria-hidden": "true" } as const) : ({ role: "img", "aria-label": say.say("boardlook.solidStep", { name: MEIKYUU_SOLID_NAMES[solid.kind], step: String(step) }) } as const);
+    const voice = words === "beside" ? ({ "aria-hidden": "true" } as const) : ({ role: "img", "aria-label": say("boardlook.solidStep", { name: MEIKYUU_SOLID_NAMES[solid.kind], step: String(step) }) } as const);
     return (
       <span {...voice} className={className === "" ? BOARD_SIZE_MARK_CLASS : `${BOARD_SIZE_MARK_CLASS} ${className}`} style={box} data-testid="board-size-mark" data-solid={solid.kind} data-step={step} data-picture={size}>
         <svg viewBox="0 0 100 100" className="absolute inset-0 size-full text-rule-strong" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

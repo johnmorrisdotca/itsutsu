@@ -3,7 +3,7 @@
 import { useEffect, useRef, type CSSProperties, type ReactNode } from "react";
 
 import { ResultMark } from "@/components/game/ResultMark";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { SELECTABLE } from "@/components/ui/ui.constants";
 
 import { WORD_TILE_MARK } from "./puzzles.constants";
@@ -43,7 +43,7 @@ export type WordAnswerProps = {
  * line of small print stood, never moving what the replay draws.
  */
 export function WordAnswerCard({ headline, label, words, outOfTime = false, kana = false, meaning = null }: WordAnswerProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const many = words.length > 1;
   const card = useRef<HTMLElement>(null);
   // On a short window the board fills the screen and the answer would be under it: bring it into view, by the least scroll, and gently unless the device asks for none.
@@ -72,7 +72,7 @@ export function WordAnswerCard({ headline, label, words, outOfTime = false, kana
       </div>
       {meaning}
       <p className="text-sm text-muted" data-testid="word-out-kind">
-        {say.say("pword.out.kind")}
+        {say("pword.out.kind")}
       </p>
     </section>
   );

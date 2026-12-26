@@ -11,7 +11,7 @@ import type { NameTag } from "@/lib/xp/nameTag.types";
 
 import { MarbleChip } from "../MarbleChip";
 import { onlineWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { playerNumberName } from "@/lib/gomoku/seatWords";
 
 /**
@@ -33,7 +33,7 @@ export function OnlineSeats({
   /** Each member's flag and badge, read where the page rendered; a member seated since has none until the next load. */
   tags: Readonly<Record<string, NameTag>>;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   const open = view.status === ONLINE_STATUS.playing ? view.seats.filter((seat) => seat.link !== null) : [];
   return (
@@ -76,7 +76,7 @@ export function OnlineSeats({
 
 /** A seat's name: the member's, leading to their page; or what an open or a computer's seat is. */
 function SeatName({ seat, tag }: { seat: OnlineSeatView; tag: NameTag | undefined }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   // A member's seat, or a computer that is one of the site's programs: the name leads to their page.
   if (seat.kind === ONLINE_SEAT_KINDS.member || (seat.kind === ONLINE_SEAT_KINDS.computer && seat.memberId !== null)) {
@@ -93,7 +93,7 @@ function SeatName({ seat, tag }: { seat: OnlineSeatView; tag: NameTag | undefine
  * never drew.
  */
 function SeatLink({ seat, gameLabel }: { seat: OnlineSeatView; gameLabel: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   const [qr, setQr] = useState<{ for: string; data: string } | null>(null);
   const [origin, setOrigin] = useState<string | null>(null);

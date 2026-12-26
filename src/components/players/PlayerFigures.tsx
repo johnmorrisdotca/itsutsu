@@ -1,5 +1,6 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { Figures } from "@/components/ui/Figures";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { RATING_POOLS } from "@/lib/rating/pools";
 import { winRateText, type RecordFigures } from "@/lib/rating/figures";
 
@@ -38,7 +39,7 @@ export function PlayerFigures({
   counted,
   of,
 }: {
-  say: Speaker;
+  say: Say;
   /** The rating worth showing, with the pool that earned it, or null for none. */
   rating: ShownRating | null;
   /** The computer-pool rating, drawn only where there are rated games behind it. */
@@ -54,31 +55,31 @@ export function PlayerFigures({
       testId="player-figures"
       figures={[
         {
-          label: say.say("players.colRating"),
+          label: say("players.colRating"),
           value: (
             <>
               {rating === null ? "—" : rating.rating}
               {rating?.pool === RATING_POOLS.computer ? (
-                <ComputerPoolMark say={say} title={say.say("players.botsPool")} testId="player-rating-computer" />
+                <ComputerPoolMark say={say} title={say("players.botsPool")} testId="player-rating-computer" />
               ) : null}
             </>
           ),
           testId: "player-rating",
         },
         ...(computer !== null && computer.ratedGames > 0
-          ? [{ label: say.say("players.vsBots"), value: computer.rating, testId: "player-computer-rating" }]
+          ? [{ label: say("players.vsBots"), value: computer.rating, testId: "player-computer-rating" }]
           : []),
         {
-          label: say.say("players.colPlayed"),
+          label: say("players.colPlayed"),
           value: <PlayedFigure say={say} record={record} of={of} />,
           testId: "player-played",
         },
         {
-          label: say.say("players.wld"),
+          label: say("players.wld"),
           value: <RecordFigure say={say} record={record} of={of} />,
           testId: "player-record",
         },
-        { label: say.say("players.colWinRate"), value: winRateText(counted.winRate) },
+        { label: say("players.colWinRate"), value: winRateText(counted.winRate) },
       ]}
     />
   );

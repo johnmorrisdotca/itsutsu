@@ -16,7 +16,7 @@ import { puzzleForAddress } from "@/lib/catalogue/settingAddress";
 import { PuzzleMePage } from "@/components/puzzles/PuzzleMePage";
 import { gameNameFor } from "@/lib/catalogue/gameKeys";
 import { titleWithKanji } from "@/components/games/pageTitles";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { GameTrail } from "@/components/games/GameTrail";
 
 // Whose games these are is read from the session on every request.
@@ -24,9 +24,9 @@ export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: PageProps<"/games/[slug]/me">): Promise<Metadata> {
   const variant = variantFor((await params).slug);
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   return {
-    title: variant === null ? say.say("gamepages.yourGames") : titleWithKanji(say, "gamepages.titleYourGame", "自分の棋譜", { game: variantName(variant, say) }),
+    title: variant === null ? say("gamepages.yourGames") : titleWithKanji(say, "gamepages.titleYourGame", "自分の棋譜", { game: variantName(variant, say) }),
     robots: { index: false, follow: false },
   };
 }
@@ -55,7 +55,7 @@ async function MyGamesOfPage({ params, searchParams }: PageProps<"/games/[slug]/
   if (puzzle !== null) return <PuzzleMePage kind={puzzle} />;
   const variant = variantFor(slug);
   if (variant === null) notFound();
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
 
   // By member id: a member who came in with an invite code has games of their own here too.
   const myId = await currentMemberId();
@@ -66,18 +66,18 @@ async function MyGamesOfPage({ params, searchParams }: PageProps<"/games/[slug]/
       <Page>
         <SiteHeader />
         <PageTitle
-          title={say.say("gamepages.yourGamesTitle", { game: gameNameFor(variant, say) })}
-          crumb={<GameTrail game={{ label: gameNameFor(variant, say), href: gamePath(variant) }} steps={[{ label: say.say("gamepages.yoursCrumb") }]} />}
+          title={say("gamepages.yourGamesTitle", { game: gameNameFor(variant, say) })}
+          crumb={<GameTrail game={{ label: gameNameFor(variant, say), href: gamePath(variant) }} steps={[{ label: say("gamepages.yoursCrumb") }]} />}
           lead={
             myId === null
-              ? say.say("gamepages.meUnknown")
-              : say.say("gamepages.meNoPlayer")
+              ? say("gamepages.meUnknown")
+              : say("gamepages.meNoPlayer")
           }
         />
         <section className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="my-games-unknown">
           <p className="text-sm">
             <Link href={historyPath(variant)} className="underline underline-offset-4">
-              {say.say("gamepages.everyGameHere", { game: gameNameFor(variant, say) })}
+              {say("gamepages.everyGameHere", { game: gameNameFor(variant, say) })}
             </Link>
           </p>
         </section>

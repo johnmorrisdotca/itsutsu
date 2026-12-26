@@ -1,4 +1,4 @@
-import type { Speaker } from "@/lib/i18n/i18n";
+import type { Say } from "@/lib/i18n/messages.types";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import type { Vars } from "@/lib/i18n/i18n.types";
 
@@ -22,12 +22,12 @@ export type OutlineSection = {
 };
 
 /** The outline said in one reader's language. `vars` fills what every sentence may name: the contact address, the site. */
-export function sectionsFrom(say: Speaker, outline: readonly OutlineSection[], vars: Vars): readonly DocumentSection[] {
+export function sectionsFrom(say: Say, outline: readonly OutlineSection[], vars: Vars): readonly DocumentSection[] {
   return outline.map((section) => ({
     id: section.id,
-    heading: say.say(section.heading, vars),
+    heading: say(section.heading, vars),
     kanji: section.kanji,
-    paragraphs: section.paragraphs.map((key) => say.say(key, vars)),
-    ...(section.points === undefined ? {} : { points: section.points.map((key) => say.say(key, vars)) }),
+    paragraphs: section.paragraphs.map((key) => say(key, vars)),
+    ...(section.points === undefined ? {} : { points: section.points.map((key) => say(key, vars)) }),
   }));
 }

@@ -1,6 +1,6 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { countValues } from "@/lib/i18n/formats";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
 import Link from "@/components/ui/Link";
 import type { ReactNode } from "react";
@@ -24,11 +24,11 @@ import type { RuleVariant } from "@/lib/gomoku/gomoku.types";
 import { boardWords } from "@/lib/gomoku/boardWords";
 /** One row per game. The whole row is the link into the replay. */
 export function HistoryTable({ items, emptyNote }: { items: GameSummary[]; emptyNote?: ReactNode }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   if (items.length === 0) {
     return (
       <p className="rounded-2xl border border-dashed border-rule px-4 py-10 text-center text-sm text-muted">
-        {say.say("replay.empty")}
+        {say("replay.empty")}
         {emptyNote}
       </p>
     );
@@ -57,7 +57,7 @@ export function HistoryTable({ items, emptyNote }: { items: GameSummary[]; empty
                 href={matchPath(game.variant, game.id)}
                 data-card-link=""
                 className="absolute inset-0 rounded-xl"
-                aria-label={say.say("replay.rowAria", { black: game.blackName.trim() || seatName(say, "one"), white: game.whiteName.trim() || seatName(say, "two") })}
+                aria-label={say("replay.rowAria", { black: game.blackName.trim() || seatName(say, "one"), white: game.whiteName.trim() || seatName(say, "two") })}
                 /*
                   When it was played is the row's own date, pointed at rather
                   than copied into the name: an attribute cannot wait for the
@@ -72,7 +72,7 @@ export function HistoryTable({ items, emptyNote }: { items: GameSummary[]; empty
                 <span className="flex min-w-0 flex-col">
                   <span className="font-medium">
                     <PlayerName name={game.blackName} memberId={game.blackMemberId} fallback={seatName(say, "one")} linkable={linkable} className={RAISED_LINK} testId="history-player" tag={game.blackTag} />
-                    <span className="px-2 text-muted">{say.say("replay.vs")}</span>
+                    <span className="px-2 text-muted">{say("replay.vs")}</span>
                     <PlayerName name={game.whiteName} memberId={game.whiteMemberId} fallback={seatName(say, "two")} linkable={linkable} className={RAISED_LINK} testId="history-player" tag={game.whiteTag} />
                   </span>
                   <span className="text-xs text-muted" id={`played-${game.id}`}>
@@ -94,7 +94,7 @@ export function HistoryTable({ items, emptyNote }: { items: GameSummary[]; empty
               </span>
 
               <span className="text-sm text-muted tabular-nums">
-                {say.count("count.move", game.moveCount)}
+                {say("count.move", { ...countValues(say.locale, game.moveCount) })}
               </span>
 
               {/* The archive is nobody's side of a game, so a win is a tick and the colour is named. */}

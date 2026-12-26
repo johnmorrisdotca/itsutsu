@@ -10,7 +10,7 @@ import { useFeltChoice } from "@/components/board/useFeltChoice";
 import { startPress } from "@/components/live/live.constants";
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT, PICK_WORD_CHIP, SET_UP_OPTIONS_AND_PLAY, SET_UP_PLAY_COLUMN } from "@/components/live/picker.constants";
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { PressLabel } from "@/components/ui/PressLabel";
 import { PANEL_CLASS, PLAY_BUTTON } from "@/components/ui/ui.constants";
 import { GAME_SETTINGS, settingQuery } from "@/lib/catalogue/gameSettings";
@@ -51,7 +51,6 @@ import { freshJiraiSeed } from "@/lib/puzzles/jirai/variants";
 import { useKumimojiChoice } from "./useKumimojiChoice";
 import { useWordStyle } from "./WordStyleContext";
 import { refusalText } from "@/lib/api/refusalText";
-
 
 /**
  * Setting a puzzle up, at /games/<slug>/new: a size, the options, and Play.
@@ -95,7 +94,7 @@ export function PuzzleSetUp({
 }) {
   const hydrated = useHydrated();
   const router = useRouter();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const spec = PUZZLE_SPECS[kind];
   const copy = puzzleCopy(kind, say.locale);
   const [ownSize, setOwnSize] = useState(asked?.size ?? spec.defaultSize);
@@ -200,7 +199,7 @@ export function PuzzleSetUp({
       }
       router.push(body.at);
     } catch {
-      setRacing(say.say("pset.couldNotReach"));
+      setRacing(say("pset.couldNotReach"));
     }
   };
 
@@ -237,7 +236,7 @@ export function PuzzleSetUp({
         shared rather than a class typed here, so the alignment is decided once.
       */}
       <div className={SET_UP_OPTIONS_AND_PLAY}>
-      <SetUpSection title={say.say("pset.options")} kanji="設定" testId="puzzle-settings">
+      <SetUpSection title={say("pset.options")} kanji="設定" testId="puzzle-settings">
         {/* A word game's language and word list come first, with a line of their own in place of the board's (`WordSettingChips`). */}
         {GAME_SETTINGS[kind] === undefined ? (
           <p className="text-xs text-muted" data-testid="puzzle-size-note">
@@ -256,7 +255,7 @@ export function PuzzleSetUp({
         {/* One level is no choice: its chip is not drawn, and the line under it says what the game is. */}
         {spec.levels.length < 2 ? null : (
         /* Four levels (a Pencil puzzle's extra hard) are four chips to a row, so the row is one line high whether a puzzle has three levels or four. */
-        <div className={`grid ${spec.levels.length > 3 ? "grid-cols-4" : "grid-cols-3"} gap-1.5 sm:flex sm:flex-wrap`} role="radiogroup" aria-label={say.say("pset.level")}>
+        <div className={`grid ${spec.levels.length > 3 ? "grid-cols-4" : "grid-cols-3"} gap-1.5 sm:flex sm:flex-wrap`} role="radiogroup" aria-label={say("pset.level")}>
           {spec.levels.map((each) => (
             <button
               key={each}
@@ -266,7 +265,7 @@ export function PuzzleSetUp({
               className={`${PICK_WORD_CHIP} ${level === each ? PICK_CHIP_OPEN : PICK_CHIP_SHUT}`}
               onClick={() => setLevel(each)}
               disabled={!sizeLevels.includes(each)}
-              title={sizeLevels.includes(each) ? undefined : spec.cards === true ? say.say("pset.notOffered", { size: sizeWordIn(size, kind, say) }) : say.say("pset.noLevelAt", { size: String(size), level: levelName(each, say.locale) })}
+              title={sizeLevels.includes(each) ? undefined : spec.cards === true ? say("pset.notOffered", { size: sizeWordIn(size, kind, say) }) : say("pset.noLevelAt", { size: String(size), level: levelName(each, say.locale) })}
               data-testid={`puzzle-level-${each}`}
             >
               <Paired en={PUZZLE_LEVEL_DISPLAY[each].label} kanji={PUZZLE_LEVEL_DISPLAY[each].kanji} kanjiClassName="opacity-70" />
@@ -296,7 +295,7 @@ export function PuzzleSetUp({
           game." It was hard itself until then; now hard is the count of guesses.
         */}
         {spec.strict === true ? (
-          <div className="grid grid-cols-3 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say.say("pset.strict")}>
+          <div className="grid grid-cols-3 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say("pset.strict")}>
             {[false, true].map((each) => (
               <button
                 key={String(each)}
@@ -307,14 +306,14 @@ export function PuzzleSetUp({
                 onClick={() => setStrict(each)}
                 data-testid={`puzzle-strict-${each ? "on" : "off"}`}
               >
-                <Paired en={say.say(each ? "pset.strict" : "pset.free")} kanji={each ? "厳" : "自"} kanjiClassName="opacity-70" inReadersLanguage />
+                <Paired en={say(each ? "pset.strict" : "pset.free")} kanji={each ? "厳" : "自"} kanjiClassName="opacity-70" inReadersLanguage />
               </button>
             ))}
           </div>
         ) : null}
         {spec.strict === true ? (
           <p className="min-h-8 text-xs text-muted" data-testid="puzzle-strict-blurb">
-            {say.say(strict ? "pset.strictBlurb" : "pset.freeBlurb")}
+            {say(strict ? "pset.strictBlurb" : "pset.freeBlurb")}
           </p>
         ) : null}
         {/*
@@ -336,7 +335,7 @@ export function PuzzleSetUp({
         */}
         {spec.wordGrid === undefined ? null : (
           <>
-            <div className="grid grid-cols-3 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say.say("pset.howDrawn")} data-testid="puzzle-word-style">
+            <div className="grid grid-cols-3 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say("pset.howDrawn")} data-testid="puzzle-word-style">
               {WORD_STYLE_LIST.map((each) => (
                 <button
                   key={each}
@@ -365,7 +364,7 @@ export function PuzzleSetUp({
           race carries it too, the same for both seats.
         */}
         {spec.checks === false ? null : (
-        <div className="grid grid-cols-3 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say.say("pset.checks")}>
+        <div className="grid grid-cols-3 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say("pset.checks")}>
           {PUZZLE_CHECK_ALLOWANCES.map((each) => {
             const words = checkAllowanceWordsIn(each, say.locale);
             return (
@@ -390,7 +389,7 @@ export function PuzzleSetUp({
           pressed, we highlight what's wrong." Off by default; the button is
           always on the puzzle, disabled with its reason when it was not chosen.
         */}
-        <div className="grid grid-cols-3 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say.say("pset.hints")}>
+        <div className="grid grid-cols-3 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say("pset.hints")}>
           {[false, true].map((each) => (
             <button
               key={String(each)}
@@ -401,7 +400,7 @@ export function PuzzleSetUp({
               onClick={() => setHints(each)}
               data-testid={`puzzle-hints-${each ? "on" : "off"}`}
             >
-              <Paired en={say.say(each ? "pset.hintsOn" : "pset.hintsOff")} kanji={each ? "ヒント有" : "ヒント無"} kanjiClassName="opacity-70" inReadersLanguage />
+              <Paired en={say(each ? "pset.hintsOn" : "pset.hintsOff")} kanji={each ? "ヒント有" : "ヒント無"} kanjiClassName="opacity-70" inReadersLanguage />
             </button>
           ))}
         </div>
@@ -435,7 +434,7 @@ export function PuzzleSetUp({
           className={PLAY_BUTTON}
           onClick={race}
           disabled={!hasAccount || racing === "making" || players > 1}
-          title={players > 1 ? say.say("pset.racePassAndPlay") : hasAccount ? undefined : say.say("pset.raceNeedsAccount")}
+          title={players > 1 ? say("pset.racePassAndPlay") : hasAccount ? undefined : say("pset.raceNeedsAccount")}
           data-testid="puzzle-race"
         >
           {racing === "making" ? (
@@ -446,7 +445,7 @@ export function PuzzleSetUp({
         </button>
       {!hasAccount ? (
         <p className="text-xs text-muted" data-testid="puzzle-race-needs-account">
-          {say.say("pset.friendNeedsAccount")}
+          {say("pset.friendNeedsAccount")}
         </p>
       ) : null}
       {racing !== "" && racing !== "making" ? <span className="text-sm text-shu">{racing}</span> : null}

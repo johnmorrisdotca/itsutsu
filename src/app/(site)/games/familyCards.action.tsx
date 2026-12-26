@@ -7,7 +7,7 @@ import { currentReader } from "@/lib/auth/currentReader";
 import { forReader } from "@/lib/catalogue/catalogueReader";
 import { fetchCatalogueStats } from "@/lib/catalogue/catalogueStats";
 import { strangerCatalogueStats } from "@/lib/catalogue/publicCatalogueStats";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
 import { catalogueFamilies } from "./PublicCatalogue";
 
@@ -19,7 +19,7 @@ import { catalogueFamilies } from "./PublicCatalogue";
  * (`forReader`): the same cards the page used to carry. A press is the trigger, never a timer.
  */
 export async function loadFamilyCards(familyKey: string): Promise<ReactNode> {
-  const [say, reader] = await Promise.all([currentSpeaker(), currentReader()]);
+  const [say, reader] = await Promise.all([currentTranslations(), currentReader()]);
   const family = catalogueFamilies(say.locale).find((one) => one.key === familyKey);
   if (family === undefined) return null;
   const stats = reader.signedIn ? forReader(await fetchCatalogueStats(), true) : await strangerCatalogueStats();

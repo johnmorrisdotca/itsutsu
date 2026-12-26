@@ -8,8 +8,7 @@ import { ConfirmButton } from "@/components/ui/ConfirmButton";
 import Link from "@/components/ui/Link";
 import { BUTTON_BASE, BUTTON_QUIET } from "@/components/ui/ui.constants";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 import { gameEndingCopy } from "./gameEnding.constants";
 
@@ -57,7 +56,7 @@ export function GameInProgressOffer({
   mainTestId?: string;
 }) {
   const hydrated = useHydrated();
-  const GAME_ENDING_COPY = gameEndingCopy(useSpeaker());
+  const GAME_ENDING_COPY = gameEndingCopy(usePageTranslations());
   const router = useRouter();
   return (
     <div className="flex flex-col gap-2" data-testid={testId} data-going={going ? "true" : undefined} {...readyMark(hydrated)}>

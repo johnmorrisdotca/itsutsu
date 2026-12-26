@@ -1,5 +1,5 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { linesOf, pointIn } from "@/lib/record/moveFormats";
 import { capturePaths, slideWord } from "@/lib/gomoku/notation";
 import { MOVE_KINDS, VARIANT_SPECS } from "@/lib/gomoku/gomoku.constants";
@@ -22,7 +22,7 @@ import type { GamePanelProps } from "./game.types";
 import { useMoveFormat } from "./MoveFormatContext";
 import { MoveFormatPicker } from "./MoveFormatPicker";
 import { SELECTABLE } from "@/components/ui/ui.constants";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * The game record (棋譜). Every entry is a position to jump to, which is what
@@ -30,7 +30,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * back here is the same mechanism as undo.
  */
 export function MoveHistory({ session, actions }: GamePanelProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   const HISTORY_MODE_DISPLAY = historyModeDisplay(say);
   const fatalCopy = fatalMoveCopy(say.locale);
@@ -53,7 +53,7 @@ export function MoveHistory({ session, actions }: GamePanelProps) {
               historyMode: event.target.value as HistoryMode,
             })
           }
-          aria-label={say.say("gamescreen.historyAria")}
+          aria-label={say("gamescreen.historyAria")}
           data-testid="history-mode"
         >
           {Object.values(HISTORY_MODES).map((option) => (
@@ -75,10 +75,10 @@ export function MoveHistory({ session, actions }: GamePanelProps) {
         <details className="group" open data-testid="move-history-fold">
           <summary className="flex cursor-pointer list-none items-center justify-between gap-2 text-xs text-muted">
             <span>
-              {say.count("count.move", record.length)}
+              {say("count.move", { ...countValues(say.locale, record.length) })}
             </span>
-            <span className="group-open:hidden">{say.say("replay.show")}</span>
-            <span className="hidden group-open:inline">{say.say("replay.hide")}</span>
+            <span className="group-open:hidden">{say("replay.show")}</span>
+            <span className="hidden group-open:inline">{say("replay.hide")}</span>
           </summary>
           {/* How the moves are written, ours or the other sites' (`MoveFormatPicker`). */}
           <div className="mt-1">
@@ -183,7 +183,7 @@ export function MoveHistory({ session, actions }: GamePanelProps) {
           value={moveIndex}
           onChange={(event) => actions.jumpTo(Number(event.target.value))}
           className="w-full accent-ink"
-          aria-label={say.say("replay.scrubber")}
+          aria-label={say("replay.scrubber")}
           data-testid="history-scrubber"
         />
       ) : null}
@@ -199,15 +199,15 @@ export function MoveHistory({ session, actions }: GamePanelProps) {
           size={state.settings.size}
           grid={VARIANT_SPECS[state.settings.variant].grid}
           title={() => ({
-            name: say.say("mosaic.vs", { black: session.names.one || seatName(say, "one"), white: session.names.two || seatName(say, "two") }),
+            name: say("mosaic.vs", { black: session.names.one || seatName(say, "one"), white: session.names.two || seatName(say, "two") }),
             details: [
               `${variantName(state.settings.variant, say)} ${state.settings.size}×${state.settings.size}`,
-              say.count("count.move", record.length),
+              say("count.move", { ...countValues(say.locale, record.length) }),
               MOSAIC_COPY.site,
             ],
           })}
           fileName={`itsutsu-${slugFor(state.settings.variant)}-${record.length}-moves.png`}
-          alt={say.say("mosaic.altGame", { count: say.count("count.move", record.length) })}
+          alt={say("mosaic.altGame", { count: say("count.move", { ...countValues(say.locale, record.length) }) })}
         />
       ) : null}
     </section>

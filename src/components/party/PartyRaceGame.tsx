@@ -1,5 +1,5 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { ResignedResult } from "@/components/play/ResignedResult";
 import { resignedBy } from "@/lib/party/resign";
 import { TableEnding } from "@/components/play/GameEnding";
@@ -26,7 +26,7 @@ import { MarbleChip } from "./MarbleChip";
 import { PartySetUp } from "./PartySetUp";
 import type { PartyRaceKind, PartyTableGameProps } from "./party.types";
 import { PlayingNow } from "@/components/layout/PlayingNow";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import type { RaceVariant } from "@/lib/gomoku/party/partyRace.types";
 import { marbleLabel, partyScreenWords, raceWords } from "@/components/party/partyWords";
 
@@ -47,7 +47,7 @@ import { marbleLabel, partyScreenWords, raceWords } from "@/components/party/par
  * the answer to the kind's board to draw.
  */
 export function PartyRaceGame<S extends PartyRaceState, C extends number>({ kind, appearance, gameHref, online }: PartyTableGameProps & { kind: PartyRaceKind<S, C> }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PARTY_COPY = partyScreenWords(say.locale);
   const hydrated = useHydrated();
   const [game, keep] = kind.useKept();
@@ -130,7 +130,7 @@ export function PartyRaceGame<S extends PartyRaceState, C extends number>({ kind
         ) : null}
         <section className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="party-players">
           <h2 className={SECTION_TITLE}>
-            {say.say("party.players")} {say.pairsWithKanji ? <span className="font-mincho normal-case tracking-normal">席</span> : null}
+            {say("party.players")} {say.pairsWithKanji ? <span className="font-mincho normal-case tracking-normal">席</span> : null}
           </h2>
           <ol className="flex flex-col gap-1.5">
             {game.players.map((_, index) => (
@@ -143,13 +143,13 @@ export function PartyRaceGame<S extends PartyRaceState, C extends number>({ kind
                 <MarbleChip player={index} />
                 <span className="min-w-0 flex-1 truncate">{partyPlayerName(game.players, index, say)}</span>
                 <span className="shrink-0 text-xs text-muted tabular-nums">
-                  {say.say("party.race.home", { home: String(rules.piecesHome(game, index)), each: String(rules.piecesEach(game)) })}
+                  {say("party.race.home", { home: String(rules.piecesHome(game, index)), each: String(rules.piecesEach(game)) })}
                 </span>
               </li>
             ))}
           </ol>
           <p className="text-xs text-muted">
-            {say.say("party.race.played", { moves: say.count("count.move", game.moves.length) })} {PARTY_COPY.kept}
+            {say("party.race.played", { moves: say("count.move", { ...countValues(say.locale, game.moves.length) }) })} {PARTY_COPY.kept}
           </p>
         </section>
 
@@ -194,7 +194,7 @@ export function PartyRaceGame<S extends PartyRaceState, C extends number>({ kind
 
 /** Whose turn it is, by name and colour — or who has won. The same line at a table on several devices (`RaceOnline`). */
 export function RaceTurnLine({ game, farCamp }: { game: PartyRaceState; farCamp: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PARTY_COPY = partyScreenWords(say.locale);
   // Every place's marble as this table shows it, with any colour a player chose (`usePartyMarbles`).
   const marbles = usePartyMarbles();
@@ -205,7 +205,7 @@ export function RaceTurnLine({ game, farCamp }: { game: PartyRaceState; farCamp:
         <ResultMark kind={RESULT_MARKS.success} />
         <MarbleChip player={game.winner} />
         <span>
-          {say.say("party.race.wins", { name: partyPlayerName(game.players, game.winner, say), camp: farCamp })}
+          {say("party.race.wins", { name: partyPlayerName(game.players, game.winner, say), camp: farCamp })}
         </span>
       </p>
     );
@@ -226,7 +226,7 @@ export function RaceTurnLine({ game, farCamp }: { game: PartyRaceState; farCamp:
           {partyPlayerName(game.players, game.toPlay, say)}
         </span>
         <span className="text-muted">
-          {say.say("party.turnSuffix")} · {say.say("party.turnTrail", { colour: marbleLabel(marble, say.locale), letter: marble.letter })}
+          {say("party.turnSuffix")} · {say("party.turnTrail", { colour: marbleLabel(marble, say.locale), letter: marble.letter })}
         </span>
       </span>
     </p>

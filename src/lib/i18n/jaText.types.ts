@@ -12,7 +12,6 @@ import type { PartyKind } from "../party/party.types";
 import type { PuzzleKind } from "../puzzles/puzzles.types";
 import type { PartyTablesAuthored, PuzzleTablesAuthored } from "./jaText.build";
 
-import type { PhraseKey } from "./i18n.constants";
 
 /**
  * THE JAPANESE A READER IS SHOWN, AS WORDS AND NOTHING ELSE.
@@ -33,9 +32,6 @@ import type { PhraseKey } from "./i18n.constants";
  * `jaText.coverage.test.ts` fails when these copies are not what the authored
  * files say.
  */
-
-/** A phrase's Japanese, by key. A key with no Japanese is absent and reads in English. */
-export type JaPhraseText = Readonly<Partial<Record<PhraseKey, string>>>;
 
 export type JaVariantText = { label?: string; tagline: string; origin: string; rules: readonly string[]; board: string };
 export type JaOpeningText = { label: string; tagline: string; rules: readonly string[] };
@@ -120,4 +116,4 @@ export type JaPartyText = {
   tables: { [K in keyof PartyTablesAuthored]: JaTextOf<PartyTablesAuthored[K]> };
 };
 
-export type JaText = JaCopyText & { phrases: JaPhraseText };
+export type JaText = JaCopyText;

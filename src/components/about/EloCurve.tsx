@@ -1,4 +1,4 @@
-import type { Speaker } from "@/lib/i18n/i18n";
+import type { Say } from "@/lib/i18n/messages.types";
 
 /**
  * The expected score of a player against an opponent, by the difference in
@@ -12,7 +12,7 @@ const SPAN = 400;
 
 const expected = (difference: number) => 1 / (1 + 10 ** (-difference / 400));
 
-export function EloCurve({ say }: { say: Speaker }) {
+export function EloCurve({ say }: { say: Say }) {
   const plotW = WIDTH - PAD.left - PAD.right;
   const plotH = HEIGHT - PAD.top - PAD.bottom;
   const x = (d: number) => PAD.left + ((d + SPAN) / (2 * SPAN)) * plotW;
@@ -23,7 +23,7 @@ export function EloCurve({ say }: { say: Speaker }) {
 
   return (
     <figure className="mx-auto flex w-full max-w-2xl flex-col items-center gap-2" data-testid="about-elo-curve">
-      <svg viewBox={`0 0 ${WIDTH} ${HEIGHT}`} className="w-full" role="img" aria-label={say.say("about.elo.label")}>
+      <svg viewBox={`0 0 ${WIDTH} ${HEIGHT}`} className="w-full" role="img" aria-label={say("about.elo.label")}>
         {[0, 0.25, 0.5, 0.75, 1].map((e) => (
           <g key={e}>
             <line x1={PAD.left} x2={WIDTH - PAD.right} y1={y(e)} y2={y(e)} stroke="var(--rule)" />
@@ -50,11 +50,11 @@ export function EloCurve({ say }: { say: Speaker }) {
           </g>
         ))}
         <text x={WIDTH / 2} y={HEIGHT - 4} textAnchor="middle" fontSize={10} fill="var(--muted)">
-          {say.say("about.elo.axis")}
+          {say("about.elo.axis")}
         </text>
       </svg>
       <figcaption className="text-center text-xs leading-relaxed text-muted">
-        {say.say("about.elo.caption")}
+        {say("about.elo.caption")}
       </figcaption>
     </figure>
   );

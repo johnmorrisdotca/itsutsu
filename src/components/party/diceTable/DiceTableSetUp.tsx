@@ -3,7 +3,7 @@
 import { useState, type ReactNode } from "react";
 
 import type { Appearance } from "@/components/board/board.types";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT } from "@/components/live/picker.constants";
 import { BUTTON_LEAD, BUTTON_STRONG, PANEL_CLASS, SECTION_TITLE } from "@/components/ui/ui.constants";
 import { playerNumberName } from "@/lib/gomoku/seatWords";
@@ -33,7 +33,7 @@ function Section({ legend, children }: { legend: string; children: ReactNode }) 
  * to press: every set-up preview on this site is the board itself.
  */
 export function DiceTableSetUp({ kind, appearance, ready, onStart }: { kind: DiceTableKind; appearance: Appearance; ready: { "data-ready": string }; onStart: (game: unknown) => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const CARD_TABLE_COPY = cardTableWords(say.locale);
   const row = DICE_TABLE_ROWS[kind];
   const spec = PARTY_SPECS[kind];

@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { clockText } from "@/lib/puzzles/clockText";
 import { countdownSaying, countdownSeconds, isUrgent, timeLeftMs } from "@/lib/puzzles/puzzleClock";
 import { clockDisplay } from "@/lib/puzzles/puzzleCopy";
@@ -22,7 +21,7 @@ export function SolveCountdown({ clock, elapsedMs }: { clock: Exclude<PuzzleCloc
   const left = timeLeftMs(clock, elapsedMs) ?? 0;
   const urgent = isUrgent(left);
   const seconds = countdownSeconds(left);
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const shown = clockDisplay(say.locale)[clock];
   const name = say.pairName(shown.label, shown.kanji).text;
   return (
@@ -33,7 +32,7 @@ export function SolveCountdown({ clock, elapsedMs }: { clock: Exclude<PuzzleCloc
       <p
         className={`${PUZZLE_CLOCK} ${PUZZLE_COUNTDOWN} ${urgent ? PUZZLE_COUNTDOWN_URGENT : ""}`}
         role="timer"
-        aria-label={say.say("puzzle.solve.timeLeft", { clock: name })}
+        aria-label={say("puzzle.solve.timeLeft", { clock: name })}
         data-testid="puzzle-clock"
         data-clock={clock}
         data-left={seconds}

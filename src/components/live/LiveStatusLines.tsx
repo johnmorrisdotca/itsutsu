@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Button } from "@/components/ui/Controls";
 import { TONE_CLASS } from "@/components/ui/ui.constants";
 
@@ -33,7 +32,7 @@ export function LiveStatusLines({
   error: string | null;
   thinking: boolean;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const paused_ = livePausedCopy(say);
   return (
     <>

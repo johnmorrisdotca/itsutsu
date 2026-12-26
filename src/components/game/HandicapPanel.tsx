@@ -9,7 +9,7 @@ import {
 } from "@/lib/gomoku/gomoku.constants";
 import { handicapCopy, secondStoneLabel } from "@/lib/gomoku/openingCopy";
 import { dottedText, stoneName } from "@/lib/gomoku/seatWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { handicapOffer } from "@/lib/gomoku/handicapOffer";
 import type { Handicap, Stone } from "@/lib/gomoku/gomoku.types";
 import { Field, Select, Toggle } from "@/components/ui/Controls";
@@ -24,7 +24,7 @@ const NONE = "none";
  * plays the plain one. Changing any of it starts a new game.
  */
 export function HandicapPanel({ session, actions }: GamePanelProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   const { settings } = session.state;
   const { handicap } = settings;
@@ -65,7 +65,7 @@ export function HandicapPanel({ session, actions }: GamePanelProps) {
                   label={dottedText(say, copy.label, copy.kanji)}
                   checked={available ? handicap[rule] : imposed}
                   onChange={(next) => (available ? update({ [rule]: next }) : undefined)}
-                  hint={say.sentences([say.say("live.sourceLine", { description: copy.description, from: copy.from }), ...(note !== null ? [note] : [])])}
+                  hint={say.sentences([say("live.sourceLine", { description: copy.description, from: copy.from }), ...(note !== null ? [note] : [])])}
                 />
               </div>
             );

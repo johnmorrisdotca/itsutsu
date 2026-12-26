@@ -3,7 +3,7 @@
 import type { CardGameKind } from "@/lib/cardGames/cardGames.constants";
 import { CARD_GAME_DISPLAY } from "@/lib/cardGames/cardGames.copy";
 import { CARD_GAME_RULES } from "@/lib/cardGames/cardGameRules";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { PlayingNow } from "@/components/layout/PlayingNow";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 
@@ -23,7 +23,7 @@ import { CARD_TABLE_STORES } from "./cardTableStores";
  * games; what each plays is its adapter (`cardAdapters.ts`) and its rules.
  */
 export function CardGameTable({ kind, appearance, gameHref }: PartyTableGameProps & { kind: CardGameKind }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const hydrated = useHydrated();
   const [game, keep] = CARD_TABLE_STORES[kind].useKept();
   if (game === undefined) return <section className="min-h-[36rem]" data-testid="cards-game" {...readyMark(false)} aria-busy="true" />;

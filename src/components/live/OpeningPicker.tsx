@@ -1,6 +1,5 @@
 "use client";
-
-import { useLocale, useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useLocale, usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
 import { openingCopy } from "@/lib/gomoku/openingCopy";
 import type { OpeningRule } from "@/lib/gomoku/gomoku.types";
@@ -34,8 +33,8 @@ import { openingsOffered } from "./rulesDraft";
  * the game somebody is about to play.
  */
 export function OpeningPicker({ value, variant, size, onChange, disabled = false }: OpeningPickerProps) {
-  const speaker = useSpeaker();
-  const say = speaker.say;
+  const speaker = usePageTranslations();
+  const say = speaker;
   const offered = openingsOffered(variant);
   const only = offered.length === 1;
 

@@ -1,9 +1,8 @@
 "use client";
 
 import Link from "@/components/ui/Link";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT, PICK_WORD_CHIP } from "@/components/live/picker.constants";
 import { setUpPath } from "@/lib/gomoku/slugs";
 import { SUIDO_MAKE_QUERY, type SuidoMode } from "@/lib/puzzles/suido/mode";
@@ -22,7 +21,7 @@ import { readerName } from "./readerName";
  * where both ways have it.
  */
 export function SuidoModeSwitch({ mode, size }: { mode: SuidoMode; size?: number }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const modes = suidoWords(say.locale).modes;
   const sized = size === undefined ? "" : `size=${suidoSizeInAddress(size)}`;
   const hrefs: Record<SuidoMode, string> = {
@@ -30,7 +29,7 @@ export function SuidoModeSwitch({ mode, size }: { mode: SuidoMode; size?: number
     make: `${setUpPath("suido")}?${[SUIDO_MAKE_QUERY, sized].filter((part) => part !== "").join("&")}`,
   };
   return (
-    <nav className="grid grid-cols-2 gap-1.5 sm:flex sm:flex-wrap" aria-label={say.say("pmaze.howToPlay")} data-testid="suido-modes">
+    <nav className="grid grid-cols-2 gap-1.5 sm:flex sm:flex-wrap" aria-label={say("pmaze.howToPlay")} data-testid="suido-modes">
       {(["levels", "make"] as const).map((each) => (
         <Link
           key={each}

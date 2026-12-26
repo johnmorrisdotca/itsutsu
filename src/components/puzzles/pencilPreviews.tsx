@@ -1,8 +1,7 @@
 "use client";
 
 import { useMemo } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { generateJirai } from "@/lib/puzzles/jirai/generate";
 import { jiraiRecipeOf } from "@/lib/puzzles/jirai/board";
 import { previewJiraiSeed, type JiraiVariant } from "@/lib/puzzles/jirai/variants";
@@ -22,9 +21,9 @@ import { PencilBoard } from "./pencil/PencilBoard";
  * measures), on the board the solve draws (`PencilBoard`) with nothing written on it and nothing to press.
  */
 export function PencilPreview({ kind, size, level }: { kind: PencilKind; size: number; level: PuzzleLevel }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const made = useMemo(() => generatePencil(kind, size, level, 7), [kind, size, level]);
-  return <PencilBoard kind={kind} size={size} givens={made.givens} code={pencilEngine(kind).blank(size, made.givens)} readOnly label={say.say("pset.board.pencil", { game: puzzleName(kind, say.locale), size: String(size) })} />;
+  return <PencilBoard kind={kind} size={size} givens={made.givens} code={pencilEngine(kind).blank(size, made.givens)} readOnly label={say("pset.board.pencil", { game: puzzleName(kind, say.locale), size: String(size) })} />;
 }
 
 /**
@@ -32,8 +31,8 @@ export function PencilPreview({ kind, size, level }: { kind: PencilKind; size: n
  * uncovered, on the board the solve draws (`JiraiBoard`) and nothing to press.
  */
 export function JiraiPreview({ size, level, variant }: { size: number; level: PuzzleLevel; variant: JiraiVariant }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const made = useMemo(() => generateJirai(size, level, previewJiraiSeed(variant)), [size, level, variant]);
   const recipe = jiraiRecipeOf(size, made.givens);
-  return recipe === null ? null : <JiraiBoard size={size} givens={made.givens} code={recipe.cells} readOnly label={say.say("pset.board.pencil", { game: puzzleName(PUZZLE_KINDS.jirai, say.locale), size: String(size) })} />;
+  return recipe === null ? null : <JiraiBoard size={size} givens={made.givens} code={recipe.cells} readOnly label={say("pset.board.pencil", { game: puzzleName(PUZZLE_KINDS.jirai, say.locale), size: String(size) })} />;
 }

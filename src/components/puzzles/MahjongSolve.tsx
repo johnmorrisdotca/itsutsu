@@ -1,10 +1,10 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { useCallback, useMemo, useState } from "react";
 
 import { BOARD_THEMES, DEFAULT_APPEARANCE } from "@/components/board/Board.constants";
 import type { Appearance } from "@/components/board/board.types";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BUTTON_BASE, BUTTON_QUIET, PLAY_SURFACE, ROOM_FOR_A_WORD } from "@/components/ui/ui.constants";
 import { canTake, freePairs, geometryOf, hintFor, isCleared, matchesOf, tilesLeft } from "@johnmorrisdotca/jarajara";
 import { shuffleTiles } from "@johnmorrisdotca/jarajara";
@@ -52,7 +52,7 @@ export function MahjongSolve({
   hints?: boolean;
   appearance?: Appearance;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const MAHJONG_COPY = mahjongCopy(say.locale);
   const hydrated = useHydrated();
   const { size, givens } = puzzle;
@@ -195,15 +195,15 @@ export function MahjongSolve({
         <div className="flex flex-col gap-2">
           <div className="flex flex-wrap items-center gap-2">
             <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET}`} onClick={undo} disabled={moves.length === 0 || pausing.paused} data-testid="mahjong-undo">
-              {say.say("puzzle.press.undo")}
+              {say("puzzle.press.undo")}
             </button>
-            <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} ${ROOM_FOR_A_WORD}`} onClick={shuffle} disabled={!stuck || pausing.paused} title={stuck ? undefined : say.say("pcard.mj.shuffleTitle")} data-testid="mahjong-shuffle">
-              {say.say("pcard.mj.shuffle")}
+            <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} ${ROOM_FOR_A_WORD}`} onClick={shuffle} disabled={!stuck || pausing.paused} title={stuck ? undefined : say("pcard.mj.shuffleTitle")} data-testid="mahjong-shuffle">
+              {say("pcard.mj.shuffle")}
             </button>
             <SolveHint hinting={hinting} onHint={hint} disabled={pausing.paused || pairs.length === 0} racing={race !== null} />
           </div>
           <p className="min-h-[4lh] text-sm text-muted sm:min-h-[3lh]" data-testid="mahjong-said" data-stuck={stuck ? "true" : "false"} aria-live="polite">
-            {line} <span className="whitespace-nowrap">{!say.spacesBetweenWords ? "・" : "· "}{say.count("pcard.mj.status", pairs.length, { tiles: String(tilesLeft(cells)) })}</span>
+            {line} <span className="whitespace-nowrap">{!say.spacesBetweenWords ? "・" : "· "}{say("pcard.mj.status", { ...countValues(say.locale, pairs.length), tiles: String(tilesLeft(cells)) })}</span>
           </p>
           <MahjongFreeToggle />
           <MahjongFindToggle />

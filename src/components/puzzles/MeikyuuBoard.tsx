@@ -9,8 +9,7 @@ import { MEIKYUU_TALL_RATIO } from "@/lib/puzzles/meikyuu/sizes";
 import { MEIKYUU_GUTTER_LEAST } from "@/lib/puzzles/meikyuu/turn";
 import { encodeCells } from "@/lib/puzzles/meikyuu/steps";
 import { stoneOptionOf, type StoneLimit } from "@/lib/puzzles/meikyuu/stones";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 import { packageLanguage } from "./mazeWords";
 import { shutUndo } from "./meikyuuLocked";
@@ -126,7 +125,7 @@ export function MeikyuuBoard({
     stoneMode: (on) => mount.current?.stoneMode(on) ?? false,
   }));
   /* The reader's language, for the words the package says (a cell's name, the banner); read as the board is made and told when it changes. */
-  const { locale } = useSpeaker();
+  const { locale } = usePageTranslations();
   const languageNow = useRef(locale);
   useEffect(() => {
     languageNow.current = locale;

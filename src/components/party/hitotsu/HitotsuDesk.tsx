@@ -1,5 +1,5 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { useState } from "react";
 
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG, ROOM_FOR_A_WORD } from "@/components/ui/ui.constants";
@@ -8,7 +8,7 @@ import type { HitotsuCard, HitotsuGame, HitotsuMove } from "@johnmorrisdotca/hit
 import { HitotsuHand } from "./HitotsuHand";
 import { callMatters, hitotsuPresses, movesFor, playableFor, quickMove } from "./hitotsuPresses";
 import { hitotsuScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /** A choice made on one move of the game, forgotten when the game moves on. */
 type Held<T> = { at: number; value: T };
@@ -24,7 +24,7 @@ type Held<T> = { at: number; value: T };
  * (`HitotsuOnline`): what a move does is the rules', and `onMove` sends it.
  */
 export function HitotsuDesk({ game, seat, active, label, name, onMove }: { game: HitotsuGame; seat: number; active: boolean; label: string; name: (seat: number) => string; onMove: (move: HitotsuMove) => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const HITOTSU_COPY = hitotsuScreenWords(say.locale);
   const moves = game.moves.length;
   const [held, setHeld] = useState<Held<HitotsuCard | null>>({ at: -1, value: null });
@@ -52,7 +52,7 @@ export function HitotsuDesk({ game, seat, active, label, name, onMove }: { game:
   return (
     <div className="flex flex-col gap-2" data-testid="hitotsu-desk" data-seat={seat}>
       <p className="text-sm text-muted">
-        {label} · {say.count("party.hitotsu.points", game.scores[seat] ?? 0)}
+        {label} · {say("party.hitotsu.points", { ...countValues(say.locale, game.scores[seat] ?? 0) })}
       </p>
       <HitotsuHand cards={hand} chosen={chosen} playable={playable} onPress={open ? press : undefined} label={label} />
       {open && callMatters(game, seat) ? (

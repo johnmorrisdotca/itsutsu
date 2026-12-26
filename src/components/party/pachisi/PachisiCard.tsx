@@ -10,7 +10,7 @@ import { PARTY_KINDS } from "@/lib/party/party.constants";
 import { MarbleChip } from "../MarbleChip";
 import { useKeptPachisiGame } from "./pachisiStore";
 import { pachisiWords, partyScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { seatedName } from "@/lib/party/partyNames";
 
 /**
@@ -20,7 +20,7 @@ import { seatedName } from "@/lib/party/partyNames";
  * the other tables' games. Only while it is not finished.
  */
 export function PachisiCard() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PACHISI_COPY = pachisiWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);
   const [game] = useKeptPachisiGame();
@@ -30,7 +30,7 @@ export function PachisiCard() {
     <PartyTableCard thumb={variant} heading={PARTY_COPY.card} href={passAndPlayPath(variant)} resume={PARTY_COPY.resume} dataVariant={variant}>
       <GameName variant={variant} /> · {PACHISI_COPY.home4(pawnsHome(game, game.toPlay))} ·
       <MarbleChip player={game.toPlay} />
-      {say.say("party.toPlay", { name: seatedName(game, game.toPlay, say) })}
+      {say("party.toPlay", { name: seatedName(game, game.toPlay, say) })}
     </PartyTableCard>
   );
 }

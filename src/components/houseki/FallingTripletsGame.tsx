@@ -22,8 +22,7 @@ import {
   type TutorialDefinition,
 } from "@johnmorrisdotca/houseki/falling-triplets";
 import { useEffect, useMemo, useRef, useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { HOUSEKI_SPECS, type HousekiColour } from "@/lib/houseki/houseki.constants";
 
 import { BoardColumn, Controls, ControlButton, GoalBar, NextPieces, Stat, StatRow } from "./HousekiParts";
@@ -96,7 +95,7 @@ function open(props: HousekiGameProps): GameState {
  */
 export default function FallingTripletsGame(props: HousekiGameProps) {
   const { request, appearance, readOnly = false, onKeep, onEnd, onTitle, stopped = false } = props;
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [state, setState] = useState<GameState>(() => open(props));
   const game = useRef<GameState>(state);
   const input = useRef<ReturnType<typeof createInputScheduler>>(createInputScheduler());
@@ -263,20 +262,20 @@ export default function FallingTripletsGame(props: HousekiGameProps) {
     goal === null
       ? null
       : goal.type === "targets"
-        ? { text: say.say("houseki.play.goalTargets", { done: String(targets.filter((id) => !standing.has(id)).length), total: String(targets.length) }), done: targets.filter((id) => !standing.has(id)).length, total: targets.length }
+        ? { text: say("houseki.play.goalTargets", { done: String(targets.filter((id) => !standing.has(id)).length), total: String(targets.length) }), done: targets.filter((id) => !standing.has(id)).length, total: targets.length }
         : goal.type === "chain"
-          ? { text: say.say("houseki.play.goalChain", { done: String(Math.min(state.maxChain, goal.minimumChain)), total: String(goal.minimumChain) }), done: Math.min(state.maxChain, goal.minimumChain), total: goal.minimumChain }
-          : { text: say.say("houseki.play.goalEmpty", { left: String(state.board.filter(Boolean).length) }), done: 0, total: 0 };
+          ? { text: say("houseki.play.goalChain", { done: String(Math.min(state.maxChain, goal.minimumChain)), total: String(goal.minimumChain) }), done: Math.min(state.maxChain, goal.minimumChain), total: goal.minimumChain }
+          : { text: say("houseki.play.goalEmpty", { left: String(state.board.filter(Boolean).length) }), done: 0, total: 0 };
   const wave = state.waves.at(-1);
   const status =
     counting !== null
-      ? say.say("houseki.play.readyIn", { count: String(counting) })
+      ? say("houseki.play.readyIn", { count: String(counting) })
       : state.phase === "paused"
-        ? say.say("puzzle.solve.paused")
+        ? say("puzzle.solve.paused")
         : wave !== undefined && ["clear-mark", "clear-remove", "gravity"].includes(state.phase)
-          ? say.say("houseki.play.chain", { count: String(wave.chain) })
+          ? say("houseki.play.chain", { count: String(wave.chain) })
           : cheap
-            ? say.say("houseki.play.placeTriplet")
+            ? say("houseki.play.placeTriplet")
             : "";
   const preview = state.next.map((piece) => piece.map((colour) => ({ colour: colour as HousekiColour })));
   const locked = readOnly || stopped || terminal;
@@ -288,39 +287,39 @@ export default function FallingTripletsGame(props: HousekiGameProps) {
       <div className="flex flex-col gap-3 empty:hidden" data-testid="houseki-hud">
       {readOnly ? null : (
         <StatRow>
-          <Stat label={say.say("houseki.play.score")} value={state.score} testId="houseki-score" />
-          <Stat label={say.say("houseki.play.bestChain")} value={state.maxChain} testId="houseki-chain" />
-          {queueLeft !== null ? <Stat label={say.say("houseki.play.piecesLeft")} value={Math.max(0, queueLeft - state.completedPieces)} testId="houseki-left" /> : null}
+          <Stat label={say("houseki.play.score")} value={state.score} testId="houseki-score" />
+          <Stat label={say("houseki.play.bestChain")} value={state.maxChain} testId="houseki-chain" />
+          {queueLeft !== null ? <Stat label={say("houseki.play.piecesLeft")} value={Math.max(0, queueLeft - state.completedPieces)} testId="houseki-left" /> : null}
         </StatRow>
       )}
       {progress !== null && !readOnly && progress.total > 0 ? <GoalBar text={progress.text} done={progress.done} total={progress.total} /> : null}
       {progress !== null && !readOnly && progress.total === 0 ? <p className="text-sm font-medium">{progress.text}</p> : null}
       {lesson !== null && !readOnly ? <p className="text-sm" data-testid="houseki-lesson">{lesson.steps.map((step) => step.instruction[say.locale === "ja" ? "ja" : "en"]).join(" ")}</p> : null}
-      {readOnly ? null : <NextPieces label={say.say("houseki.play.next")} pieces={preview} />}
+      {readOnly ? null : <NextPieces label={say("houseki.play.next")} pieces={preview} />}
       </div>
       <BoardColumn>
-      <HousekiWell cols={width} rows={height} hidden={HIDDEN} cells={cells} appearance={appearance} label={say.say("houseki.fallingTriplets.boardLabel")} phase={state.phase} fit={readOnly} />
+      <HousekiWell cols={width} rows={height} hidden={HIDDEN} cells={cells} appearance={appearance} label={say("houseki.fallingTriplets.boardLabel")} phase={state.phase} fit={readOnly} />
       </BoardColumn>
       {readOnly ? null : (
         <div className="flex flex-col gap-3" data-testid="houseki-actions">
           <p className="min-h-[2lh] text-sm" aria-live="polite" data-testid="houseki-status">
             {status}
           </p>
-          <Controls label={say.say("houseki.play.controls")}>
-            <ControlButton label="←" testId="houseki-left-button" onHold={(on) => (on ? beginHold("left") : endHold("left"))} disabled={locked} title={say.say("houseki.play.left")} />
-            <ControlButton label={say.say("houseki.play.cycle")} testId="houseki-cycle" onPress={() => edge("cycle-forward")} disabled={locked} />
-            <ControlButton label={say.say("houseki.play.reverse")} testId="houseki-reverse" onPress={() => edge("cycle-backward")} disabled={locked} />
-            <ControlButton label="→" testId="houseki-right-button" onHold={(on) => (on ? beginHold("right") : endHold("right"))} disabled={locked} title={say.say("houseki.play.right")} />
-            <ControlButton label={say.say("houseki.play.down")} testId="houseki-down" onHold={(on) => (on ? beginHold("soft-drop") : endHold("soft-drop"))} disabled={locked} hidden={cheap} />
-            <ControlButton label={say.say("houseki.play.drop")} testId="houseki-drop" onPress={() => edge("hard-drop")} disabled={locked} hidden={cheap} strong />
-            <ControlButton label={say.say("houseki.play.place")} testId="houseki-place" onPress={() => edge("place")} disabled={locked} hidden={!cheap} strong />
+          <Controls label={say("houseki.play.controls")}>
+            <ControlButton label="←" testId="houseki-left-button" onHold={(on) => (on ? beginHold("left") : endHold("left"))} disabled={locked} title={say("houseki.play.left")} />
+            <ControlButton label={say("houseki.play.cycle")} testId="houseki-cycle" onPress={() => edge("cycle-forward")} disabled={locked} />
+            <ControlButton label={say("houseki.play.reverse")} testId="houseki-reverse" onPress={() => edge("cycle-backward")} disabled={locked} />
+            <ControlButton label="→" testId="houseki-right-button" onHold={(on) => (on ? beginHold("right") : endHold("right"))} disabled={locked} title={say("houseki.play.right")} />
+            <ControlButton label={say("houseki.play.down")} testId="houseki-down" onHold={(on) => (on ? beginHold("soft-drop") : endHold("soft-drop"))} disabled={locked} hidden={cheap} />
+            <ControlButton label={say("houseki.play.drop")} testId="houseki-drop" onPress={() => edge("hard-drop")} disabled={locked} hidden={cheap} strong />
+            <ControlButton label={say("houseki.play.place")} testId="houseki-place" onPress={() => edge("place")} disabled={locked} hidden={!cheap} strong />
             {state.phase === "paused" || counting !== null ? (
-              <ControlButton label={say.say("puzzle.solve.resume")} testId="houseki-resume" onPress={() => void resume()} disabled={stopped || terminal || counting !== null} />
+              <ControlButton label={say("puzzle.solve.resume")} testId="houseki-resume" onPress={() => void resume()} disabled={stopped || terminal || counting !== null} />
             ) : (
-              <ControlButton label={say.say("puzzle.solve.pause")} testId="houseki-pause" onPress={() => edge("pause")} disabled={locked} hidden={cheap} />
+              <ControlButton label={say("puzzle.solve.pause")} testId="houseki-pause" onPress={() => edge("pause")} disabled={locked} hidden={cheap} />
             )}
           </Controls>
-          <p className="min-h-[2lh] text-xs text-muted" data-chrome>{say.say("houseki.fallingTriplets.keys")}</p>
+          <p className="min-h-[2lh] text-xs text-muted" data-chrome>{say("houseki.fallingTriplets.keys")}</p>
         </div>
       )}
     </>

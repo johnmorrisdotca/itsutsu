@@ -11,4 +11,4 @@
  *
  *   pnpm screenshots:games
  */
-export const BOARD_ART_FINGERPRINT = "54117653ce00e6b3";
+export const BOARD_ART_FINGERPRINT = "40560750a4316221";

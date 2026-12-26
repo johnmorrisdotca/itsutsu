@@ -1,8 +1,0 @@
-{
-  "phrases": {
-    "readmoves.unreadable": { "text": "„{text}“ konnte nicht gelesen werden.", "back": "Could not read \"{text}\".", "review": { "by": "agent", "on": "2026-12-15" } },
-    "readmoves.pass": { "text": "Die Liste enthält einen ausgesetzten Zug. Dieses Brett kann solche Züge noch nicht einlesen.", "back": "The list contains a pass. This board cannot read such moves yet.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "readmoves.nothing": { "text": "In diesem Text waren keine Züge zu lesen. Versuchen Sie eine Liste wie H8 K10 J9 oder eine SGF-Partie.", "back": "Could not read any moves in that. Try a list like H8 K10 J9, or an SGF game.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "readmoves.offBoard": { "text": "„{word}“ ist kein Punkt auf einem {size}×{size}-Brett.", "back": "\"{word}\" is not a point on a {size}×{size} board.", "review": { "by": "agent", "on": "2026-12-15" } }
-  }
-}

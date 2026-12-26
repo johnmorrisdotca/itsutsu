@@ -1,12 +1,11 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
 import { useEffect, useRef, useState, type KeyboardEvent, type MouseEvent } from "react";
 
 import { blockAt, isLocked, placeAfter, shapeOf, SIDES, type Layout } from "@johnmorrisdotca/suido";
 import { attachSuidoView, drawSuido, paintSuido, SUIDO_STYLE, type SuidoView, type SuidoViewer } from "@johnmorrisdotca/suido/draw";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
 import { cellFacts } from "@/lib/puzzles/cellLabel";
 
 import { PuzzleBoard } from "./PuzzleBoard";
@@ -20,22 +19,22 @@ const SHAPE_PHRASES = { end: "pmaze.suido.end", straight: "pmaze.suido.straight"
  * drain. A piece of a block that turns as one is named by the cell it was given in and has been carried round by its block, so
  * it is said where it is now and as part of the block it moves with (`quarters` is how far its block has been turned).
  */
-function cellLabel(say: Speaker, layout: Layout, masks: readonly number[], quarters: readonly number[], cell: number): string {
+function cellLabel(say: Say, layout: Layout, masks: readonly number[], quarters: readonly number[], cell: number): string {
   const block = blockAt(layout, cell);
   const place = block === null ? cell : placeAfter(block, cell, quarters[cell] ?? 0);
   const mask = masks[place] ?? 0;
   const shape = shapeOf(mask);
-  const where = say.say("pgrid.cell.where", { row: String(Math.floor(place / layout.width) + 1), col: String((place % layout.width) + 1) });
-  if (shape === "blank") return say.say("pmaze.suido.bare", { where });
-  const opens = SIDES.map((bit, side) => ((mask & bit) !== 0 ? say.say(SIDE_PHRASES[side]!) : null)).filter((word) => word !== null);
+  const where = say("pgrid.cell.where", { row: String(Math.floor(place / layout.width) + 1), col: String((place % layout.width) + 1) });
+  if (shape === "blank") return say("pmaze.suido.bare", { where });
+  const opens = SIDES.map((bit, side) => ((mask & bit) !== 0 ? say(SIDE_PHRASES[side]!) : null)).filter((word) => word !== null);
   // A level's locked piece cannot be turned: said, so a reader's tools do not offer a press that does nothing.
   return cellFacts(
     say,
-    say.say(SHAPE_PHRASES[shape], { where }),
-    ...(layout.sources.includes(cell) ? [say.say("pmaze.suido.pump")] : layout.drains.includes(cell) ? [say.say("pmaze.suido.drain")] : []),
-    ...(isLocked(layout, cell) ? [say.say("pmaze.suido.locked")] : []),
-    ...(block === null ? [] : [say.say(block.big ? "pmaze.suido.bigPart" : "pmaze.suido.block")]),
-    say.say("pmaze.suido.open", { sides: say.list(opens) }),
+    say(SHAPE_PHRASES[shape], { where }),
+    ...(layout.sources.includes(cell) ? [say("pmaze.suido.pump")] : layout.drains.includes(cell) ? [say("pmaze.suido.drain")] : []),
+    ...(isLocked(layout, cell) ? [say("pmaze.suido.locked")] : []),
+    ...(block === null ? [] : [say(block.big ? "pmaze.suido.bigPart" : "pmaze.suido.block")]),
+    say("pmaze.suido.open", { sides: say.list(opens) }),
   );
 }
 
@@ -104,12 +103,12 @@ export function SuidoBoard({
   onViewer?: (viewer: SuidoViewer | null) => void;
   onView?: (view: SuidoView) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const live = !readOnly && !done;
   const box = useRef<HTMLDivElement>(null);
   const cursor = useRef(0);
   // Made once, from where the board stood when it was first drawn, so the picture is never replaced under the water.
-  const [drawn] = useState(() => drawSuido(layout, { masks, quarters, label: say.say("pmaze.suido.board", { width: String(layout.width), height: String(layout.height) }) }));
+  const [drawn] = useState(() => drawSuido(layout, { masks, quarters, label: say("pmaze.suido.board", { width: String(layout.width), height: String(layout.height) }) }));
 
   /* The box that moves and zooms the board, where it is one. */
   const viewer = useRef<SuidoViewer | null>(null);
@@ -134,7 +133,7 @@ export function SuidoBoard({
     const svg = box.current?.querySelector("svg");
     if (svg === null || svg === undefined) return;
     paintSuido(svg, layout, masks, quarters);
-    svg.setAttribute("aria-label", say.say("pmaze.suido.board", { width: String(layout.width), height: String(layout.height) }));
+    svg.setAttribute("aria-label", say("pmaze.suido.board", { width: String(layout.width), height: String(layout.height) }));
     svg.querySelectorAll<SVGGElement>(".sd-cell").forEach((cell, at) => {
       cell.setAttribute("data-testid", "suido-cell");
       cell.setAttribute("data-mask", String(masks[at] ?? 0));

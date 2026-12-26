@@ -1,8 +1,8 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import Link from "@/components/ui/Link";
-
 import { Paired } from "@/components/i18n/Paired";
 import { CELL, HEAD, ROW_CLASS, TABLE_CLASS, TABLE_HEAD_CLASS } from "@/components/players/PlayerRecord";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { countText } from "@/lib/rating/figures";
 import type { LadderRung } from "@/lib/xp/levelLadder";
 import { levelPath } from "@/lib/xp/levelNames";
@@ -42,24 +42,24 @@ import { TABLE_SCROLL } from "@/components/ui/ui.constants";
  */
 
 /** The ladder's own headings. Plain words: this table sorts by nothing. */
-function Headings({ say }: { say: Speaker }) {
+function Headings({ say }: { say: Say }) {
   return (
     <thead className={TABLE_HEAD_CLASS}>
       <tr>
         <th className={HEAD} scope="col">
-          {say.say("xp.level")}
+          {say("xp.level.title")}
         </th>
         <th className={HEAD} scope="col">
-          {say.say("xp.ladder.name")}
+          {say("xp.ladder.name")}
         </th>
-        <th className={HEAD} scope="col" title={say.say("xp.ladder.toReachTitle")}>
-          {say.say("xp.ladder.toReach")}
+        <th className={HEAD} scope="col" title={say("xp.ladder.toReachTitle")}>
+          {say("xp.ladder.toReach")}
         </th>
-        <th className={HEAD} scope="col" title={say.say("xp.ladder.climbTitle")}>
-          {say.say("xp.ladder.climb")}
+        <th className={HEAD} scope="col" title={say("xp.ladder.climbTitle")}>
+          {say("xp.ladder.climb")}
         </th>
         <th className={HEAD} scope="col">
-          {say.say("xp.ladder.why")}
+          {say("xp.ladder.why")}
         </th>
       </tr>
     </thead>
@@ -77,7 +77,7 @@ function Headings({ say }: { say: Speaker }) {
  * `font-mincho` span, because the rule for how the two scripts sit together
  * belongs in that component and nowhere else.
  */
-function Rung({ rung, here, say }: { rung: LadderRung; here: boolean; say: Speaker }) {
+function Rung({ rung, here, say }: { rung: LadderRung; here: boolean; say: Say }) {
   const band = rung.level % 10 === 1 && rung.level !== 1;
   const accent = rung.milestone ? "font-semibold text-moss" : "";
 
@@ -95,7 +95,7 @@ function Rung({ rung, here, say }: { rung: LadderRung; here: boolean; say: Speak
         {rung.level}
         {here ? (
           <span className="ml-2 font-sans text-[0.65rem] tracking-wide text-moss uppercase">
-            {say.say("xp.you")}
+            {say("xp.you")}
           </span>
         ) : null}
       </td>
@@ -132,7 +132,7 @@ export function LevelLadder({
   rungs: readonly LadderRung[];
   standing: number | null;
   /** The reader's language. */
-  say: Speaker;
+  say: Say;
 }) {
   return (
     /* Five columns with a sentence in the last one, so the table scrolls inside
@@ -140,7 +140,7 @@ export function LevelLadder({
     <div className={TABLE_SCROLL} data-testid="level-ladder">
       <table className={TABLE_CLASS}>
         <caption className="sr-only">
-          {say.say("xp.ladder.caption")}
+          {say("xp.ladder.caption")}
         </caption>
         <Headings say={say} />
         <tbody>

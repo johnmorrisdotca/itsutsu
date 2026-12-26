@@ -74,11 +74,11 @@ describe("what the gate looks at", () => {
 
   it("lets a phrase key, a class name, a path and a brand through", () => {
     write("src/components/Quiet.tsx", [
-      'import { useSpeaker } from "@/components/i18n/LocaleProvider";',
+      'import { usePageTranslations } from "@/components/i18n/LocaleProvider";',
       "export function Quiet() {",
-      "  const speaker = useSpeaker();",
+      "  const speaker = usePageTranslations();",
       "  return (",
-      '    <a href="/games/play-now" className="rounded-xl border px-3 text-sm" data-testid="play-now" title={speaker.say("nav.play")}>',
+      '    <a href="/games/play-now" className="rounded-xl border px-3 text-sm" data-testid="play-now" title={speaker("nav.play")}>',
       "      Itsutsu 五つ",
       "    </a>",
       "  );",
@@ -193,7 +193,7 @@ describe("what the gate sees in dates, numbers and counts", () => {
   });
 
   it("passes the helpers that replace them", () => {
-    expect(kinds('const a = say.count("count.move", record.length);')).toEqual([]);
+    expect(kinds('const a = say("count.move", { quantity: record.length, count: say.number(record.length) });')).toEqual([]);
     expect(kinds("const a = say.number(xp);")).toEqual([]);
     expect(kinds('const a = say.day(day, "short");')).toEqual([]);
   });

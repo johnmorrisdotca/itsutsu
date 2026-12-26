@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 
 import { SECTION_TITLE, TAP_HEIGHT } from "@/components/ui/ui.constants";
@@ -62,7 +62,7 @@ export function MosaicWindow({
   testId?: string;
   children: ReactNode;
 }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   const hydrated = useHydrated();
   const [open, setOpen] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
@@ -133,7 +133,7 @@ export function MosaicWindow({
                 className="min-h-11 rounded-full border border-rule-strong px-4 text-sm font-semibold text-ink hover:bg-shade"
                 data-testid="close-mosaic"
               >
-                {say.say("mosaic.close")} <span aria-hidden="true">×</span>
+                {say("mosaic.close")} <span aria-hidden="true">×</span>
               </button>
             </div>
             {children}

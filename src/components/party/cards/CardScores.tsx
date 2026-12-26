@@ -4,7 +4,7 @@ import { SECTION_TITLE, TABLE_SCROLL } from "@/components/ui/ui.constants";
 
 import { MarbleChip } from "../MarbleChip";
 import { cardTableWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * THE SCORES, one row a seat: the marble and name, the score in the game's own
@@ -13,7 +13,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * winners are marked when the game is over.
  */
 export function CardScores({ names, scoreWords, standing, winners }: { names: readonly string[]; scoreWords: string; standing: (seat: number) => { score: string; note?: string }; winners: readonly number[] }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const CARD_TABLE_COPY = cardTableWords(say.locale);
   return (
     // Side matter in just the board: the seats above the table already say each player's count (`data-chrome`).

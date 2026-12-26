@@ -5,7 +5,7 @@ import { CLOCK_URGENT_MS } from "@/lib/clock/clock.constants";
 import { seatToPlay } from "@/lib/gomoku/engine";
 import { GAME_STATUS, SEATS, STONE_DISPLAY } from "@/lib/gomoku/gomoku.constants";
 import { seatName } from "@/lib/gomoku/seatWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import type { Seat } from "@/lib/gomoku/gomoku.types";
 import { SectionTitle } from "@/components/ui/Controls";
 import { gameCopy } from "./game.constants";
@@ -20,7 +20,7 @@ import { PLAY_SURFACE } from "@/components/ui/ui.constants";
  * before the flag falls.
  */
 export function GameClock({ session }: { session: GameSession }) {
-  const GAME_COPY = gameCopy(useSpeaker());
+  const GAME_COPY = gameCopy(usePageTranslations());
   const active = seatToPlay(session.state);
   const running = session.state.status === GAME_STATUS.playing;
 
@@ -52,7 +52,7 @@ function ClockFace({
   seat: Seat;
   active: boolean;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   const clock = session.clocks[seat];
   const { time, byoyomi, periodsLeft } = readClock(clock);

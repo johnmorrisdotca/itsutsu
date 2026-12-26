@@ -16,7 +16,7 @@ import type { PartyMarble } from "../party.types";
 import { chipRadius, chipWidth, laidOutChips } from "./tenkaView";
 import { marbleLabel, tenkaNeutralMarble, tenkaWords } from "@/components/party/partyWords";
 import { territoryName } from "./tenkaWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { partyPlayerName } from "@/lib/party/partyNames";
 
 /** An owner's marble, as this table shows it (`usePartyMarbles`): a player's, or the neutral army's grey. */
@@ -41,7 +41,7 @@ function counterOrder(game: TenkaGame, marks: MapMarks): number[] {
  * (`laidOutChips`); either way it is a button, named in full.
  */
 export function TenkaChips({ game, marks, scale, onTerritory }: { game: TenkaGame; marks: MapMarks; scale: number; onTerritory?: (territory: number) => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const neutral = tenkaNeutralMarble(say.locale);
   // Every place's marble as this table shows it, with any colour a player chose (`usePartyMarbles`).
   const marbles = usePartyMarbles();
@@ -66,7 +66,7 @@ export function TenkaChips({ game, marks, scale, onTerritory }: { game: TenkaGam
         const marble = ownerMarble(owner, marbles, neutral);
         const armies = game.armies[territory];
         const name = territoryName(territories[territory], say);
-        const whose = owner === TENKA_NEUTRAL ? say.say("party.tenka.neutralOf") : say.say("party.tenka.possessive", { name: partyPlayerName(game, owner, say) });
+        const whose = owner === TENKA_NEUTRAL ? say("party.tenka.neutralOf") : say("party.tenka.possessive", { name: partyPlayerName(game, owner, say) });
         const fought = last !== null && (last.from === territory || last.to === territory);
         const dot = dots.has(territory);
         const width = radius * chipWidth(String(armies).length);
@@ -77,7 +77,7 @@ export function TenkaChips({ game, marks, scale, onTerritory }: { game: TenkaGam
             transform={`translate(${x} ${y})`}
             role={onTerritory === undefined ? undefined : "button"}
             tabIndex={onTerritory === undefined ? undefined : 0}
-            aria-label={say.say("party.tenka.chipAria", { name, whose, colour: marbleLabel(marble, say.locale), letter: marble.letter, armies: tenkaWords(say.locale).armies(armies) })}
+            aria-label={say("party.tenka.chipAria", { name, whose, colour: marbleLabel(marble, say.locale), letter: marble.letter, armies: tenkaWords(say.locale).armies(armies) })}
             className={onTerritory === undefined ? undefined : "cursor-pointer outline-none"}
             onClick={onTerritory === undefined ? undefined : () => onTerritory(territory)}
             onKeyDown={onTerritory === undefined ? undefined : press(territory)}
@@ -117,7 +117,7 @@ export function TenkaChips({ game, marks, scale, onTerritory }: { game: TenkaGam
                 </text>
               </>
             )}
-            <title>{say.say("party.tenka.chipTitle", { name, whose, armies: String(armies) })}</title>
+            <title>{say("party.tenka.chipTitle", { name, whose, armies: String(armies) })}</title>
           </g>
         );
       })}

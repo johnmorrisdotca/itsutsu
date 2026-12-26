@@ -1,8 +1,7 @@
 "use client";
 
 import { useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 import { MESSAGE_MAX, REACTIONS, type ReactionEmoji } from "@/lib/history/reactions.constants";
 
@@ -25,7 +24,7 @@ export type MoveNote = { emoji: ReactionEmoji; text: string | null };
  * nothing typed. Typing without picking sends 👋, the plain "hello" of the set.
  */
 export function MoveNoteField({ onChange, disabled }: { onChange: (note: MoveNote | null) => void; disabled: boolean }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const MOVE_NOTE_COPY = moveNoteCopy(say);
   const [open, setOpen] = useState(false);
   const [emoji, setEmoji] = useState<ReactionEmoji | null>(null);
@@ -58,8 +57,8 @@ export function MoveNoteField({ onChange, disabled }: { onChange: (note: MoveNot
             type="button"
             role="radio"
             aria-checked={emoji === reaction.emoji}
-            aria-label={say.say(reaction.label)}
-            title={say.say(reaction.label)}
+            aria-label={say(reaction.label)}
+            title={say(reaction.label)}
             disabled={disabled}
             onClick={() => {
               const next = emoji === reaction.emoji ? null : reaction.emoji;

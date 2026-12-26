@@ -3,14 +3,14 @@
 import { useEffect, useState } from "react";
 
 import { INPUT_CLASS } from "@/components/ui/ui.constants";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { stoneName } from "@/lib/gomoku/seatWords";
 import type { Stone } from "@/lib/gomoku/gomoku.types";
 import type { GameReaction } from "@/lib/history/gameHistory.types";
 import {
   MESSAGE_MAX,
   QUICK_PHRASES,
+  storedReaction,
   messageIn,
   REACTIONS,
   type ReactionEmoji,
@@ -31,7 +31,7 @@ export function ReactionBar({
   disabled: boolean;
   onSend: (emoji: ReactionEmoji, moveNumber: number | null, text: string | null) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [text, setText] = useState("");
 
   const send = (emoji: ReactionEmoji) => {
@@ -49,8 +49,8 @@ export function ReactionBar({
             type="button"
             onClick={() => send(reaction.emoji)}
             disabled={disabled}
-            title={say.say(reaction.label)}
-            aria-label={say.say("live.reactSend", { label: say.say(reaction.label) })}
+            title={say(reaction.label)}
+            aria-label={say("live.reactSend", { label: say(reaction.label) })}
             className="rounded-full border border-rule bg-ivory/70 px-2 py-1 text-lg leading-none transition-transform hover:scale-110 disabled:cursor-not-allowed disabled:opacity-40"
           >
             {reaction.emoji}
@@ -69,12 +69,12 @@ export function ReactionBar({
           <button
             key={phrase.phrase}
             type="button"
-            onClick={() => onSend(phrase.emoji, lastMove, phrase.text)}
+            onClick={() => onSend(phrase.emoji, lastMove, storedReaction(phrase.phrase))}
             disabled={disabled}
             className="rounded-full border border-rule bg-ivory/70 px-2.5 py-1 text-xs text-ink-soft transition-colors hover:bg-ivory disabled:cursor-not-allowed disabled:opacity-40"
             data-testid="quick-phrase"
           >
-            <span aria-hidden="true">{phrase.emoji}</span> {say.say(phrase.phrase)}
+            <span aria-hidden="true">{phrase.emoji}</span> {say(phrase.phrase)}
           </button>
         ))}
       </div>
@@ -89,8 +89,8 @@ export function ReactionBar({
           if (event.nativeEvent.isComposing || event.keyCode === 229) return;
           if (event.key === "Enter" && text.trim() !== "") send(REACTIONS[0].emoji);
         }}
-        placeholder={say.say("live.reactPlaceholder")}
-        aria-label={say.say("live.reactMessage")}
+        placeholder={say("live.reactPlaceholder")}
+        aria-label={say("live.reactMessage")}
         className={`${INPUT_CLASS} text-xs`}
         data-testid="reaction-text"
       />
@@ -110,7 +110,7 @@ export function ReactionBubbles({
   reactions: GameReaction[];
   yourStone: Stone | null;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [tick, setTick] = useState(() => Date.now());
 
   // Tick while anything is showing, so bubbles fade on time between polls.
@@ -142,7 +142,7 @@ export function ReactionBubbles({
       {showing.map((reaction) => {
         const mine = reaction.stone === yourStone;
         const found = REACTIONS.find((entry) => entry.emoji === reaction.emoji)?.label;
-        const label = found === undefined ? "" : say.say(found);
+        const label = found === undefined ? "" : say(found);
         return (
           <span
             key={reaction.id}
@@ -155,8 +155,8 @@ export function ReactionBubbles({
           >
             <span className="text-xl leading-none">{reaction.emoji}</span>
             <span className="text-xs text-muted">
-              {mine ? say.say("live.reactYou") : (reaction.stone === "black" || reaction.stone === "white" ? stoneName(say, reaction.stone) : reaction.stone)}
-              {reaction.moveNumber !== null ? ` · ${say.say("live.reactMove", { move: String(reaction.moveNumber) })}` : ""}
+              {mine ? say("live.reactYou") : (reaction.stone === "black" || reaction.stone === "white" ? stoneName(say, reaction.stone) : reaction.stone)}
+              {reaction.moveNumber !== null ? ` · ${say("live.reactMove", { move: String(reaction.moveNumber) })}` : ""}
               {reaction.text ? "" : label ? ` · ${label}` : ""}
             </span>
             {reaction.text ? (
@@ -173,7 +173,7 @@ export function ReactionBubbles({
 
 /** The last few reactions, kept on the page after their bubbles have gone. */
 export function ReactionLog({ reactions }: { reactions: GameReaction[] }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const recent = reactions.slice(-8);
   if (recent.length === 0) return null;
   return (
@@ -181,7 +181,7 @@ export function ReactionLog({ reactions }: { reactions: GameReaction[] }) {
       {recent.map((reaction) => (
         <span
           key={reaction.id}
-          title={`${reaction.moveNumber !== null ? say.say("live.reactLog", { colour: reaction.stone === "black" || reaction.stone === "white" ? stoneName(say, reaction.stone) : reaction.stone, move: String(reaction.moveNumber) }) : reaction.stone}${reaction.text ? `: ${messageIn(say, reaction.text)}` : ""}`}
+          title={`${reaction.moveNumber !== null ? say("live.reactLog", { colour: reaction.stone === "black" || reaction.stone === "white" ? stoneName(say, reaction.stone) : reaction.stone, move: String(reaction.moveNumber) }) : reaction.stone}${reaction.text ? `: ${messageIn(say, reaction.text)}` : ""}`}
         >
           <span
             aria-hidden="true"

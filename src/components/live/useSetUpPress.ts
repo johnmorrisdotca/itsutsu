@@ -1,8 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { useState } from "react";
 
 import { beginGame, type BeginAction } from "./beginGame";
@@ -54,7 +53,7 @@ export function useSetUpPress({
   /** Forget the game this address made, so a deliberate second one is still possible. */
   forget: () => void;
 } {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const router = useRouter();
   const [made, setMade] = useGameBegunHere(key);
   /*

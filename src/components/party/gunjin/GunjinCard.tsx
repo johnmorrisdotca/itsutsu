@@ -11,7 +11,7 @@ import { partyPlayerName } from "@/lib/party/partyNames";
 
 import { useKeptGunjin } from "./gunjinStore";
 import { gunjinBoardWords, gunjinWords, partyScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * A GAME OF GUNJIN, WAITING IN MY GAMES. "Anything a person plays is kept
@@ -21,7 +21,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * whose turn it is and nothing of the board, which is nobody else's to see.
  */
 export function GunjinCard() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GUNJIN_COPY = gunjinWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);
   const [game] = useKeptGunjin();
@@ -31,7 +31,7 @@ export function GunjinCard() {
   return (
     <PartyTableCard thumb={variant} heading={GUNJIN_COPY.card} href={passAndPlayPath(variant)} resume={PARTY_COPY.resume} dataVariant={variant}>
       <GameName variant={variant} /> · {gunjinBoardOf(game.size) === null ? "" : gunjinBoardWords(say.locale)[game.size]?.name}
-      {to === null ? "" : ` · ${say.say("party.toPlay", { name: partyPlayerName(game, to, say) })}`}
+      {to === null ? "" : ` · ${say("party.toPlay", { name: partyPlayerName(game, to, say) })}`}
     </PartyTableCard>
   );
 }

@@ -1,10 +1,11 @@
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import { HITOTSU_COLOUR_LOOK, colourWords, hitotsuMatches, isNumber, movesFor, waysFor, type HitotsuCard, type HitotsuGame, type HitotsuMove } from "@johnmorrisdotca/hitotsu";
 
 import { hitotsuScreenWords } from "@/components/party/partyWords";
-import type { Speaker } from "@/lib/i18n/i18n";
 
 /** The language the package is asked for: Japanese for a reader of Japanese, English for anyone else. */
-export const hitotsuLanguage = (say: Speaker): "en" | "ja" => (say.locale === "ja" ? "ja" : "en");
+export const hitotsuLanguage = (say: Say): "en" | "ja" => (say.locale === "ja" ? "ja" : "en");
 
 export { callMatters, movesFor, playableFor, quickMove } from "@johnmorrisdotca/hitotsu";
 
@@ -21,7 +22,7 @@ function lastMustBeNumber(game: HitotsuGame, seat: number, card: HitotsuCard): b
  * colour for a wild, one per player for a seven that swaps; then Draw, Keep
  * it, Pass, Take, Challenge — whichever the rules offer now.
  */
-export function hitotsuPresses(game: HitotsuGame, seat: number, chosen: HitotsuCard | null, call: boolean, name: (seat: number) => string, say: Speaker): HitotsuPress[] {
+export function hitotsuPresses(game: HitotsuGame, seat: number, chosen: HitotsuCard | null, call: boolean, name: (seat: number) => string, say: Say): HitotsuPress[] {
   const HITOTSU_COPY = hitotsuScreenWords(say.locale);
   const moves = movesFor(game, seat);
   if (moves.length === 0) return [];
@@ -42,7 +43,7 @@ export function hitotsuPresses(game: HitotsuGame, seat: number, chosen: HitotsuC
       move: ways[0] ?? null,
       testId: jumping ? "hitotsu-jump" : "hitotsu-play",
       strong: true,
-      why: chosen === null ? HITOTSU_COPY.playWhy : lastMustBeNumber(game, seat, chosen) ? say.say("party.hitotsu.finish.last") : HITOTSU_COPY.notThat,
+      why: chosen === null ? HITOTSU_COPY.playWhy : lastMustBeNumber(game, seat, chosen) ? say("party.hitotsu.finish.last") : HITOTSU_COPY.notThat,
     });
   }
   for (const move of moves) {
@@ -55,40 +56,40 @@ export function hitotsuPresses(game: HitotsuGame, seat: number, chosen: HitotsuC
 }
 
 /** The line over the table: whose turn it is and what they are to do. */
-export function hitotsuStatus(game: HitotsuGame, name: (seat: number) => string, say: Speaker): string {
+export function hitotsuStatus(game: HitotsuGame, name: (seat: number) => string, say: Say): string {
   const HITOTSU_COPY = hitotsuScreenWords(say.locale);
   if (game.toPlay === null) return "";
   const who = name(game.toPlay);
   if (game.challenge !== null) return HITOTSU_COPY.challengeOpen(who, name(game.challenge.by));
   if (game.pending > 0) return HITOTSU_COPY.facing(who, game.pending);
   if (game.drawn !== null) return HITOTSU_COPY.drew(who);
-  return say.say("party.hitotsu.playLine", { name: who, colour: colourWords(game.colour, hitotsuLanguage(say)) });
+  return say("party.hitotsu.playLine", { name: who, colour: colourWords(game.colour, hitotsuLanguage(say)) });
 }
 
 /** What the last move did beyond the card, in words: "Ben took four.", "Cy was caught: two cards." */
-export function hitotsuNewsLine(game: HitotsuGame, name: (seat: number) => string, say: Speaker): string {
+export function hitotsuNewsLine(game: HitotsuGame, name: (seat: number) => string, say: Say): string {
   return say.sentences(
     game.news
     .map((news) => {
       switch (news.kind) {
         case "caught":
-          return say.say("party.hitotsu.caught", { name: name(news.seat) });
+          return say("party.hitotsu.caught", { name: name(news.seat) });
         case "took":
-          return say.say("party.hitotsu.took", { name: name(news.seat), count: String(news.count) });
+          return say("party.hitotsu.took", { name: name(news.seat), count: String(news.count) });
         case "challenge":
-          return say.say(news.guilty ? "party.hitotsu.challengeGuilty" : "party.hitotsu.challengeInnocent", { name: name(news.seat), by: name(news.by) });
+          return say(news.guilty ? "party.hitotsu.challengeGuilty" : "party.hitotsu.challengeInnocent", { name: name(news.seat), by: name(news.by) });
         case "swap":
-          return say.say("party.hitotsu.swap", { name: name(news.seat), other: name(news.with) });
+          return say("party.hitotsu.swap", { name: name(news.seat), other: name(news.with) });
         case "rotate":
-          return say.say("party.hitotsu.rotate");
+          return say("party.hitotsu.rotate");
         case "jump":
-          return say.say("party.hitotsu.jump", { name: name(news.seat) });
+          return say("party.hitotsu.jump", { name: name(news.seat) });
         case "skipped":
-          return say.say("party.hitotsu.skipped", { name: name(news.seat) });
+          return say("party.hitotsu.skipped", { name: name(news.seat) });
         case "reversed":
-          return say.say("party.hitotsu.reversed");
+          return say("party.hitotsu.reversed");
         case "drew":
-          return say.count("party.hitotsu.drew", news.count, { name: name(news.seat) });
+          return say("party.hitotsu.drew", { ...countValues(say.locale, news.count), name: name(news.seat) });
       }
     }),
   );

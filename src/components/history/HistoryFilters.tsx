@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "@/components/ui/Link";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback } from "react";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
@@ -71,7 +71,7 @@ export function HistoryFilters({
   const router = useRouter();
   const pathname = useSitePathname();
   const params = useSearchParams();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const player = appliedPlayer?.name ?? null;
 
   /*
@@ -147,10 +147,10 @@ export function HistoryFilters({
           className="flex flex-wrap items-center gap-2 text-xs"
           data-testid="history-narrowed"
         >
-          <span className="text-muted">{say.say("filter.narrowedTo")}</span>
+          <span className="text-muted">{say("filter.narrowedTo")}</span>
           {narrowings.map((chip) => ({
             ...chip,
-            label: chip.phrase !== undefined ? say.say(chip.phrase.key, chip.phrase.vars) : (chip.said ?? chip.label),
+            label: chip.phrase !== undefined ? say(chip.phrase.key, chip.phrase.vars) : (chip.said ?? chip.label),
           })).map((one) =>
             one.href !== undefined ? (
               // The address itself is applying this one (/games/<slug>/me),
@@ -173,7 +173,7 @@ export function HistoryFilters({
                 // who arrived by a count's link is `member`, not `player`.
                 onClick={() => remove([one.clears ?? one.key, ...(one.alsoClears ?? [])])}
                 className="flex items-center gap-1.5 rounded-full border border-rule px-2.5 py-1 hover:border-ink-soft"
-                title={say.say("replay.stopNarrowing", { label: one.label })}
+                title={say("replay.stopNarrowing", { label: one.label })}
                 data-testid="history-narrowing"
                 data-narrowing={one.key}
               >
@@ -181,7 +181,7 @@ export function HistoryFilters({
                 <span aria-hidden className="text-muted">
                   ×
                 </span>
-                <span className="sr-only">{say.say("replay.remove")}</span>
+                <span className="sr-only">{say("replay.remove")}</span>
               </button>
             ),
           )}
@@ -196,11 +196,11 @@ export function HistoryFilters({
           row."
         */}
         <div className="sm:col-span-2 lg:col-span-1">
-          <Field label={say.say("filter.player")}>
+          <Field label={say("filter.player")}>
             <input
               type="search"
               className={`${INPUT_CLASS} min-w-0 flex-1`}
-              placeholder={say.say("filter.searchNames")}
+              placeholder={say("filter.searchNames")}
               defaultValue={value("search")}
               onChange={(event) => update("search", event.target.value)}
               data-testid="history-search"
@@ -216,7 +216,7 @@ export function HistoryFilters({
         own rephrasing.
       */}
         {player === null ? (
-          <Field label={say.say("filter.result")}>
+          <Field label={say("filter.result")}>
             <Select
               value={value("result", "all")}
               onChange={(event) => update("result", event.target.value)}
@@ -224,13 +224,13 @@ export function HistoryFilters({
             >
               {GAME_RESULT_FILTERS.map((option) => (
                 <option key={option} value={option}>
-                  {option === "all" ? say.say("filter.any") : say.pairName(GAME_RESULT_DISPLAY[option].label, GAME_RESULT_DISPLAY[option].kanji).text}
+                  {option === "all" ? say("filter.any") : say.pairName(GAME_RESULT_DISPLAY[option].label, GAME_RESULT_DISPLAY[option].kanji).text}
                 </option>
               ))}
             </Select>
           </Field>
         ) : (
-          <Field label={say.say("replay.howItWent", { name: player })}>
+          <Field label={say("replay.howItWent", { name: player })}>
             <Select
               value={value("outcome", "all")}
               onChange={(event) => update("outcome", event.target.value)}
@@ -239,7 +239,7 @@ export function HistoryFilters({
               {GAME_OUTCOME_FILTERS.map((option) => (
                 <option key={option} value={option}>
                   {option === "all"
-                    ? say.say("filter.any")
+                    ? say("filter.any")
                     : say.pairName(GAME_OUTCOME_DISPLAY[option].label, GAME_OUTCOME_DISPLAY[option].kanji).text}
                 </option>
               ))}
@@ -247,20 +247,20 @@ export function HistoryFilters({
           </Field>
         )}
 
-        <Field label={say.say("filter.board")}>
+        <Field label={say("filter.board")}>
           <Select
             value={value("size", "all")}
             onChange={(event) => update("size", event.target.value)}
           >
             {GAME_SIZE_FILTERS.map((option) => (
               <option key={option} value={option}>
-                {option === "all" ? say.say("filter.any") : `${option}×${option}`}
+                {option === "all" ? say("filter.any") : `${option}×${option}`}
               </option>
             ))}
           </Select>
         </Field>
 
-        <Field label={say.say("filter.rules")}>
+        <Field label={say("filter.rules")}>
           <Select
             value={variant ?? "all"}
             onChange={(event) => chooseGame(event.target.value)}
@@ -268,13 +268,13 @@ export function HistoryFilters({
           >
             {GAME_VARIANT_FILTERS.map((option) => (
               <option key={option} value={option}>
-                {option === "all" ? say.say("filter.any") : variantName(option, say)}
+                {option === "all" ? say("filter.any") : variantName(option, say)}
               </option>
             ))}
           </Select>
         </Field>
 
-        <Field label={say.say("filter.sort")}>
+        <Field label={say("filter.sort")}>
           {/*
             ONE PARAMETER RATHER THAN TWO. This select has always shown its
             options as `<word>:<direction>` and then split them back apart into
@@ -302,7 +302,7 @@ export function HistoryFilters({
             {GAME_SORT_COLUMNS.flatMap((column) =>
               (["desc", "asc"] as const).map((dir) => (
                 <option key={`${column.param}:${dir}`} value={`${column.param}:${dir}`}>
-                  {say.say(SORT_WORDS[column.param] ?? "played.sortPlayed")} {dir === "desc" ? "↓" : "↑"}
+                  {say(SORT_WORDS[column.param] ?? "played.sortPlayed")} {dir === "desc" ? "↓" : "↑"}
                 </option>
               )),
             )}

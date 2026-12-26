@@ -1,6 +1,6 @@
 // Free of the package, like the rest of the party constants: the rules page, the catalogue and the set-up's own words import this, and a page's server function must not carry the rules for it (`sugoroku.test.ts` holds these to the package's own limits).
+import type { Say } from "@/lib/i18n/messages.types";
 import { playerNumberName } from "../../gomoku/seatWords";
-import type { Speaker } from "../../i18n/i18n";
 import { partyTable } from "../../i18n/partyTables";
 
 /**
@@ -92,7 +92,7 @@ export const SUGOROKU_STRENGTH_NAMES: Record<SugorokuStrength, string> = {
 };
 
 /** The strengths' names in the speaker's language: Beginner, Casual, Careful, Strong, or their Japanese (`party.ja.tables.constants.ts`). */
-export function sugorokuStrengthWords(say: Speaker): Record<SugorokuStrength, string> {
+export function sugorokuStrengthWords(say: Say): Record<SugorokuStrength, string> {
   return partyTable(SUGOROKU_STRENGTH_NAMES, "sugorokuStrengthNames", say.locale);
 }
 
@@ -117,9 +117,9 @@ export function sugorokuComputerName(strength: SugorokuStrength): string {
 }
 
 /** A seat's name as a table says it: a computer's as "Computer (Careful)" (コンピュータ（慎重）), any other name as it is. */
-export function sugorokuComputerShown(name: string, say: Speaker): string {
+export function sugorokuComputerShown(name: string, say: Say): string {
   const strength = SUGOROKU_STRENGTHS.find((one) => name === sugorokuComputerName(one));
-  return strength === undefined ? name : say.say("party.sugoroku.computerShown", { strength: sugorokuStrengthWords(say)[strength] });
+  return strength === undefined ? name : say("party.sugoroku.computerShown", { strength: sugorokuStrengthWords(say)[strength] });
 }
 
 /** The strength a seat's name says, or null for a name that is no computer's of this game. */
@@ -136,8 +136,8 @@ export function sugorokuStorageKey(kind: SugorokuKind): string {
 export const SUGOROKU_SEATS = ["white", "black"] as const;
 
 /** A seat's name as the table says it: the one typed, or "Computer" or "Player 2". */
-export function sugorokuSeatName(players: readonly string[], computers: readonly boolean[], seat: number, say: Speaker): string {
+export function sugorokuSeatName(players: readonly string[], computers: readonly boolean[], seat: number, say: Say): string {
   const given = players[seat]?.trim() ?? "";
   if (given !== "") return sugorokuComputerShown(given, say);
-  return computers[seat] === true ? say.say("party.sugoroku.computerPlain") : playerNumberName(say, seat + 1);
+  return computers[seat] === true ? say("party.sugoroku.computerPlain") : playerNumberName(say, seat + 1);
 }

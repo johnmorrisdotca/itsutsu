@@ -16,7 +16,7 @@ import {
 } from "@/lib/preferences/boardScale";
 import { SCALE_TOP_PX, scaledPlayWidths } from "@/lib/preferences/boardScaleFit";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BareBoard } from "@/components/layout/BareBoard";
 
 import { BOARD_PLAY_WIDTH_REASON } from "./boardWidth.constants";
@@ -95,7 +95,7 @@ export function BoardScale({
   children: ReactNode;
 }) {
   const hydrated = useHydrated();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const device = useSyncExternalStore(subscribeResize, deviceNow, noDevice);
   const stored = useSyncExternalStore(noSubscription, storedNow, nothingStored);
   const [picked, setPicked] = useState<KeptScales>({});
@@ -243,10 +243,10 @@ export function BoardScale({
       */}
       <div className="flex flex-wrap items-center justify-end gap-x-3 gap-y-1" data-board-scale-chooser>
         <fieldset data-chrome data-board-scale-sizes className="hidden items-center gap-1 lg:flex" data-testid="board-scale">
-          <legend className="sr-only">{say.say("boardlook.scaleGroup")}</legend>
+          <legend className="sr-only">{say("boardlook.scaleGroup")}</legend>
           {/* Each in a room of its own, so that the words of neither language move the row (`language-steady.spec.ts`). */}
           <span className="mr-1 min-w-12 text-right text-xs text-muted" aria-hidden="true">
-            {say.say("boardlook.scaleHeading")}
+            {say("boardlook.scaleHeading")}
             {say.pairsWithKanji ? <span className="font-mincho"> 盤</span> : null}
           </span>
           {BOARD_SCALE_LIST.map((option) => {

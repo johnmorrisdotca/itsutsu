@@ -1,7 +1,8 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { GradeLadderGraph } from "@/components/about/GradeLadderGraph";
 import { MeasuredGrades } from "@/components/about/MeasuredGrades";
 import { FigureTable as Table } from "@/components/about/FigureTable";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { botProfile } from "@/lib/gomoku/botCopy";
 import { BOT_PROFILES, BOT_TIER_LIST, SEARCH } from "@/lib/gomoku/opponent.constants";
 import { RULE_VARIANT_LIST } from "@/lib/gomoku/gomoku.constants";
@@ -22,14 +23,14 @@ import { ABOUT_CHAPTERS } from "./about.chapters";
  * answer rather than the one the ladder implies.
  */
 
-const grades = (say: Speaker) => (
+const grades = (say: Say) => (
   <Table
     /*
      * Read out of the same rows the opponent chooser draws from, so a grade
      * reworded there is reworded here. A second description of a player is a
      * second thing to keep true.
      */
-    head={[say.say("about.bots.headGrade"), say.say("about.bots.headStrength"), say.say("about.bots.headDoes")]}
+    head={[say("about.bots.headGrade"), say("about.bots.headStrength"), say("about.bots.headDoes")]}
     rows={BOT_TIER_LIST.map((tier) => {
       const profile = botProfile(tier, say.locale);
       return [
@@ -42,13 +43,13 @@ const grades = (say: Speaker) => (
         </span>,
       ];
     })}
-    caption={say.say("about.bots.grades")}
+    caption={say("about.bots.grades")}
   />
 );
 
-export const botsSection = (say: Speaker): AboutSection => ({
+export const botsSection = (say: Say): AboutSection => ({
   id: "bots",
-  title: say.say("about.bots.title"),
+  title: say("about.bots.title"),
   chapter: ABOUT_CHAPTERS.programs,
   kanji: "棋力",
   paragraphs: [

@@ -1,5 +1,5 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { Paired } from "@/components/i18n/Paired";
 import { useQueryClient } from "@tanstack/react-query";
 import { useEffect, useState } from "react";
@@ -18,7 +18,7 @@ import { MOSAIC_COPY, MOSAIC_PICKS, MOSAIC_SHAPES } from "@/lib/record/mosaic.co
 import type { MosaicFrame } from "@/lib/record/mosaic.types";
 import { nextPaint, pngOf, shapeForScreen } from "@/lib/record/mosaicImage";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /** The board size most of these games were played on: a picture has one size, and the rest are said to be left out. */
 function commonSize(games: readonly GameDetail[]): number {
@@ -47,7 +47,7 @@ export function EndPositions({
   /** The games this player has finished here, most played first — see `ItsutsuRecord`'s breakdown. */
   variants: readonly RuleVariant[];
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const queryClient = useQueryClient();
   const ENDINGS_COPY = endingsCopy(say);
   const hydrated = useHydrated();
@@ -110,7 +110,7 @@ export function EndPositions({
           name,
           details: [
             `${RULE_VARIANT_DISPLAY[variant].label} ${size}×${size}`,
-            `${ENDINGS_COPY.outcomes[outcome]}, ${say.count("count.gamePlayed", frames.length)}`,
+            `${ENDINGS_COPY.outcomes[outcome]}, ${say("count.gamePlayed", { ...countValues(say.locale, frames.length) })}`,
             MOSAIC_COPY.site,
           ],
         },
@@ -171,7 +171,7 @@ export function EndPositions({
       {made !== null && made.left > 0 ? <p className="text-xs text-muted">{ENDINGS_COPY.otherSizes(made.left)}</p> : null}
       {made !== null ? (
         // eslint-disable-next-line @next/next/no-img-element -- a picture made in this browser a moment ago; there is nothing to optimise
-        <img src={made.url} alt={say.say("players.endsAlt", { games: say.count("count.gamePlayed", made.count) })} className="w-full rounded-lg border border-rule" data-testid="endings-picture" />
+        <img src={made.url} alt={say("players.endsAlt", { games: say("count.gamePlayed", { ...countValues(say.locale, made.count) }) })} className="w-full rounded-lg border border-rule" data-testid="endings-picture" />
       ) : null}
     </section>
   );

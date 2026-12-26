@@ -1,10 +1,11 @@
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import Link from "@/components/ui/Link";
 
 import { PANEL_CLASS, SECTION_HEADING, TONE_CLASS } from "@/components/ui/ui.constants";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { SITE_NAME } from "@/lib/i18n/siteName";
-import { weave } from "@/lib/i18n/weave";
+
 import { BETA_TESTERS } from "@/lib/thanks/testers";
 
 import { BetaAsk } from "./BetaAsk";
@@ -24,32 +25,34 @@ import { BetaAsk } from "./BetaAsk";
  * which /thanks draws too.
  */
 export async function HomeBeta({ signedIn }: { signedIn: boolean }) {
-  const say = await currentSpeaker();
-  const title = say.pair("home.beta.title", "試験公開");
+  const say = await currentTranslations();
+  const title = say.pair(say("home.beta.title"), "試験公開");
   return (
     <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="front-beta" id="beta">
       <h2 className={SECTION_HEADING}>
         {title.text}
         {title.kanji === null ? null : <span className="whitespace-nowrap font-mincho text-xs font-normal opacity-70">{title.kanji}</span>}
       </h2>
-      <p className="text-sm leading-relaxed text-ink-soft">{say.say("home.beta.lead", { site: SITE_NAME })}</p>
+      <p className="text-sm leading-relaxed text-ink-soft">{say("home.beta.lead", { site: SITE_NAME })}</p>
       <TestersLine say={say} />
       <BetaAsk signedIn={signedIn} testId="front-beta" />
     </section>
   );
 }
 
-function TestersLine({ say }: { say: Speaker }) {
+function TestersLine({ say }: { say: Say }) {
   const count = BETA_TESTERS.length;
   const link = (
     <Link href="/thanks" className="font-medium underline underline-offset-4" data-testid="front-thanks-link">
-      {say.say("home.beta.thanksLink")}
+      {say("home.beta.thanksLink")}
     </Link>
   );
-  const sentence = count === 0 ? say.say("home.beta.nobody") : say.count("home.beta.some", count, { site: SITE_NAME });
+  const sentence = count === 0
+    ? say.rich("home.beta.nobody", { link: () => link })
+    : say.rich("home.beta.some", { ...countValues(say.locale, count), site: SITE_NAME, link: () => link });
   return (
     <p className={`rounded-xl border px-3 py-2 text-sm ${TONE_CLASS.good}`} data-testid="front-thanks">
-      {weave(sentence, { link })}
+      {sentence}
     </p>
   );
 }

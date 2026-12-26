@@ -1,7 +1,6 @@
 import Link from "@/components/ui/Link";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import { weave } from "@/lib/i18n/weave";
 import { LadderMore } from "./LadderMore";
 import { LADDER_SORT_SPEC } from "@/lib/rating/ladder.sort";
 import { fetchLadderPage, readLadderPaging } from "@/lib/rating/ladder";
@@ -44,7 +43,7 @@ export async function Ladder({
 }: {
   query: string;
 }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const params = new URLSearchParams(query);
   const asked = readLadderPaging(params);
   /*
@@ -78,11 +77,11 @@ export async function Ladder({
   return (
     <div className="flex flex-col gap-4" data-testid="ladder-section">
       <p className="text-sm text-muted">
-        {weave(say.say("players.ladderLead"), {
-          link: (
+        {say.rich("players.ladderLead", {
+          link: () => (
             <Link href="/champions" className="underline underline-offset-4" data-testid="champions-link">
               {(() => {
-                const champions = say.pair("players.champions", "名人");
+                const champions = say.pair(say("players.champions"), "名人");
                 return (
                   <>
                     {champions.text}
@@ -91,12 +90,12 @@ export async function Ladder({
                 );
               })()}
             </Link>
-          ),
+          )
         })}
       </p>
       {refused ? (
         <p className="text-sm text-muted" data-testid="ladder-sort-refused">
-          {say.say("players.ladderSortRefused")}
+          {say("players.ladderSortRefused")}
         </p>
       ) : null}
       <LadderMore

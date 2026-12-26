@@ -1,14 +1,14 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { expect, test, type Locator } from "@playwright/test";
 
 import { setUpCopy } from "../src/components/live/live.constants";
 import { SEATS, STONE_DISPLAY } from "../src/lib/gomoku/gomoku.constants";
 import { seatName } from "../src/lib/gomoku/seatWords";
-import { speaker } from "../src/lib/i18n/i18n";
 
 import { memberContext } from "./members";
 import { openMoreSettings, openSetUpPage, ready } from "./support";
 
-const say = speaker("en");
+const say = translatorFor("en");
 const SET_UP_COPY = setUpCopy(say);
 
 /**

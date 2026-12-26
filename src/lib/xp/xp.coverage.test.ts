@@ -1,3 +1,4 @@
+import { placeholdersIn } from "@/lib/i18n/messageFiles";
 import { describe, expect, it } from "vitest";
 
 import { GAME_FAMILIES, RECORDED_FAMILIES, boardGamesOf } from "@/lib/gomoku/families";
@@ -12,7 +13,7 @@ import {
   dayStreakMilestoneFor,
   winStreakMilestoneFor,
 } from "./xp.constants";
-import { placeholdersIn } from "@/lib/i18n/i18n";
+
 import { XP_AWARD_COPY } from "./xpAwardCopy.constants";
 import { XP_AWARD_COPY_JA } from "./xpAwardCopy.ja.constants";
 import { xpEventCopy } from "./xpAwardCopy";

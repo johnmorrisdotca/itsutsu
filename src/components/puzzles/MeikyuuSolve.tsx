@@ -3,8 +3,7 @@
 import Link from "@/components/ui/Link";
 import { useEffect, useMemo, useRef, useState } from "react";
 
-import { phraseWith } from "@/components/i18n/phraseWith";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG, PLAY_SURFACE, ROOM_FOR_A_WORD, ROOM_FOR_TWO_WORDS, TAP_HEIGHT } from "@/components/ui/ui.constants";
 import { setUpPath } from "@/lib/gomoku/slugs";
 import { nextLevelLabel } from "@/lib/puzzles/fixedLevel";
@@ -76,7 +75,7 @@ export function MeikyuuSolve({
   /** The member's best solve of each level at this size, to open from its time. */
   bestSolves?: Record<number, string>;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const words = meikyuuWords(say.locale);
   const { copy: MEIKYUU_COPY, move: MOVE_COPY, progress: PROGRESS_COPY, stone: STONE_COPY, turn: TURN_COPY } = words;
   const hydrated = useHydrated();
@@ -142,11 +141,11 @@ export function MeikyuuSolve({
   const onwardTo = firstUnsolved(count, new Set([...solvedSet, level]));
   const onward = {
     next: onwardTo === null ? null : { href: meikyuuLevelPath(size, onwardTo), label: nextLevelLabel(level, onwardTo, say) },
-    all: { href: levelsPath(size), label: say.say("pset.mine.allLevels") },
+    all: { href: levelsPath(size), label: say("pset.mine.allLevels") },
   };
   const asked = (
     <>
-      {meikyuuSizeLabel(size, say)} · {say.say("puzzle.level.number", { number: String(level) })} <span className="text-xs">{say.say("pmaze.ofCount", { count: String(count) })}</span>
+      {meikyuuSizeLabel(size, say)} · {say("puzzle.level.number", { number: String(level) })} <span className="text-xs">{say("pmaze.ofCount", { count: String(count) })}</span>
     </>
   );
   const chips = row === undefined ? null : <MeikyuuLevelChips code={row.code} cells={row.cells} score={row.score} level={level} />;
@@ -165,8 +164,8 @@ export function MeikyuuSolve({
         <div className="flex flex-col gap-2" data-testid="meikyuu-solved-view">
           <p className="text-sm">
             {solvedHere[level] === undefined
-              ? say.say("puzzle.press.solved")
-              : phraseWith(say.say("puzzle.press.solvedBest"), { time: <SolveTime kind="meikyuu" solveId={bestSolves[level] ?? null} elapsedMs={solvedHere[level]!} mine testId="meikyuu-best-time" /> })}
+              ? say("puzzle.press.solved")
+              : say.rich("puzzle.press.solvedBest", { time: () => <SolveTime kind="meikyuu" solveId={bestSolves[level] ?? null} elapsedMs={solvedHere[level]!} mine testId="meikyuu-best-time" /> })}
           </p>
           <div className="flex flex-wrap gap-2">
             {onward.next === null ? null : (
@@ -178,7 +177,7 @@ export function MeikyuuSolve({
               {onward.all.label}
             </Link>
             <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET}`} onClick={() => setReviewing(false)} data-testid="meikyuu-play-again">
-              {say.say("puzzle.press.playAgain")}
+              {say("puzzle.press.playAgain")}
             </button>
           </div>
         </div>
@@ -195,15 +194,15 @@ export function MeikyuuSolve({
   const viewable = done !== null || live;
   const viewPad = (
     <>
-      <div className="flex flex-wrap gap-1.5" role="group" aria-label={say.say("pmaze.zoomGroup")} data-testid="meikyuu-zoom">
-        <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} ${TAP_HEIGHT} ${press}`} onClick={() => handle.current?.zoomOut()} disabled={!viewable} aria-label={say.say("pmaze.zoomOut")} data-testid="meikyuu-zoom-out">
+      <div className="flex flex-wrap gap-1.5" role="group" aria-label={say("pmaze.zoomGroup")} data-testid="meikyuu-zoom">
+        <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} ${TAP_HEIGHT} ${press}`} onClick={() => handle.current?.zoomOut()} disabled={!viewable} aria-label={say("pmaze.zoomOut")} data-testid="meikyuu-zoom-out">
           −
         </button>
-        <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} ${TAP_HEIGHT} ${press}`} onClick={() => handle.current?.zoomIn()} disabled={!viewable} aria-label={say.say("pmaze.zoomIn")} data-testid="meikyuu-zoom-in">
+        <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} ${TAP_HEIGHT} ${press}`} onClick={() => handle.current?.zoomIn()} disabled={!viewable} aria-label={say("pmaze.zoomIn")} data-testid="meikyuu-zoom-in">
           +
         </button>
         <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} ${TAP_HEIGHT} ${press} min-w-20`} onClick={() => handle.current?.fit()} disabled={!viewable} data-testid="meikyuu-fit">
-          {say.say("puzzle.press.fit")}
+          {say("puzzle.press.fit")}
         </button>
         <button
           type="button"
@@ -247,12 +246,12 @@ export function MeikyuuSolve({
       {done === null ? (
         <div className="flex flex-col gap-2">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-2" data-testid="meikyuu-controls">
-            <div className="flex flex-wrap gap-1.5" role="group" aria-label={say.say("pmaze.theLine")}>
+            <div className="flex flex-wrap gap-1.5" role="group" aria-label={say("pmaze.theLine")}>
               <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} ${TAP_HEIGHT} ${press} ${ROOM_FOR_A_WORD}`} onClick={() => handle.current?.undo()} disabled={!live || reading?.undoable !== true} data-testid="meikyuu-undo">
-                {say.say("puzzle.press.undo")}
+                {say("puzzle.press.undo")}
               </button>
               <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} ${TAP_HEIGHT} ${press} ${ROOM_FOR_TWO_WORDS}`} onClick={() => handle.current?.restart()} disabled={!live || reading?.clearable !== true} data-testid="meikyuu-restart">
-                {say.say("puzzle.press.restart")}
+                {say("puzzle.press.restart")}
               </button>
               {/* A marble laid beside the line, which the line cannot enter (`meikyuu/stones.ts`): a toggle, like Move, so a tap lays one and nothing draws until it is pressed again. */}
               <button

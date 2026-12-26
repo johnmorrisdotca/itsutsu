@@ -11,7 +11,7 @@ import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 import { GAME_STATUS, SEATS, STONE_DISPLAY } from "@/lib/gomoku/gomoku.constants";
 import { seatName, stoneName } from "@/lib/gomoku/seatWords";
 import { SITE_NAME } from "@/lib/i18n/siteName";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import type { RuleVariant, Seat } from "@/lib/gomoku/gomoku.types";
 import { markResultSeen } from "@/components/history/useResultCard";
 import { WinCoverOver, useWinMoment } from "./WinCover";
@@ -58,7 +58,7 @@ export function GameView({
   /** Where a new game starts for this member. */
   defaults: GameDefaults;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   // Nothing moving for a couple of minutes pauses the clock behind a modal.
   const { idle, confirm } = useIdleWatch();
@@ -226,10 +226,10 @@ export function GameView({
       <StoneColoursProvider colours={seatColours.colours}>
       <BoardFocus
         story={{
-          kind: say.say(match === null ? "gamescreen.practiceBoard" : "gamescreen.passAndPlay"),
+          kind: say(match === null ? "gamescreen.practiceBoard" : "gamescreen.passAndPlay"),
           kanji: say.pairsWithKanji ? (match === null ? "試し打ち" : "対面") : "",
           title: say.joined([variantName(session.state.settings.variant, say), boardWords(session.state.settings.variant, session.state.settings.size, say)]),
-          source: say.say(match === null ? "gamescreen.sourcePractice" : "gamescreen.sourcePass", { site: SITE_NAME }),
+          source: say(match === null ? "gamescreen.sourcePractice" : "gamescreen.sourcePass", { site: SITE_NAME }),
         }}
       >
       <div className="flex w-full flex-col items-start gap-8 lg:flex-row">

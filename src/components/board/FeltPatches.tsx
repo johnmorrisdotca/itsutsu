@@ -2,7 +2,7 @@
 
 import { VARIANT_SPECS } from "@/lib/gomoku/gomoku.constants";
 import type { RuleVariant } from "@/lib/gomoku/gomoku.types";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { wearsFelt } from "./appearance";
 import { feltName, nameWithKanji, themeName } from "./boardNames";
 import { boardPatchLook } from "./boardPaint";
@@ -42,9 +42,9 @@ const PATCH_ORDER: readonly Felt[] = ["wood", ...FELT_LIST.filter((each) => each
  * over it says it can be pressed.
  */
 export function FeltPatches({ felt, wood, onChoose }: { felt: Felt; wood: BoardTheme; onChoose: (felt: Felt) => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
-    <div className="flex items-center justify-center gap-2" role="radiogroup" aria-label={say.say("boardlook.feltPicker")} data-testid="felt-patches">
+    <div className="flex items-center justify-center gap-2" role="radiogroup" aria-label={say("boardlook.feltPicker")} data-testid="felt-patches">
       {PATCH_ORDER.map((each) => {
         const look = each === "wood" ? BOARD_THEMES[wood] : FELTS[each];
         const name = each === "wood" ? themeName(say, wood) : feltName(say, each);
@@ -55,8 +55,8 @@ export function FeltPatches({ felt, wood, onChoose }: { felt: Felt; wood: BoardT
             type="button"
             role="radio"
             aria-checked={chosen}
-            aria-label={each === "wood" ? say.say("boardlook.feltOwnAria", { name: name.label }) : name.label}
-            title={each === "wood" ? say.say("boardlook.feltOwnTitle", { name: name.label }) : nameWithKanji(name)}
+            aria-label={each === "wood" ? say("boardlook.feltOwnAria", { name: name.label }) : name.label}
+            title={each === "wood" ? say("boardlook.feltOwnTitle", { name: name.label }) : nameWithKanji(name)}
             onClick={() => onChoose(each)}
             data-testid={`felt-${each}`}
             className={`size-5 cursor-pointer rounded-[3px] outline-none transition-shadow focus-visible:ring-2 focus-visible:ring-moss ${

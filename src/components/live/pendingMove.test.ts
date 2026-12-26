@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
 import { createGame, playMove } from "@/lib/gomoku/engine";
@@ -5,9 +6,8 @@ import { MOVE_KINDS, RULE_VARIANTS, STONES } from "@/lib/gomoku/gomoku.constants
 import { RULE_VARIANT_DISPLAY } from "@/lib/gomoku/variants.constants";
 import { AFTER_MOVE } from "@/lib/preferences/turnFlow";
 import { pendingMove, submitWords } from "./pendingMove";
-import { speaker } from "@/lib/i18n/i18n";
 
-const say = speaker("en");
+const say = translatorFor("en");
 
 /**
  * A MOVE PLACED BUT NOT SENT.

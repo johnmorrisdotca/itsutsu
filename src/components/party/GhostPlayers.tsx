@@ -5,7 +5,7 @@ import { GHOST_PHASE, GHOST_WORD, ghostLettersOf, ghostStillIn } from "@/lib/par
 import { MarbleChip } from "./MarbleChip";
 import type { GhostPlayersProps } from "./party.types";
 import { ghostWords, partyScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * EVERYBODY AT THE TABLE, in turn order, each with the letters of the ghost
@@ -18,7 +18,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * is greyed, struck through and labelled Out.
  */
 export function GhostPlayers({ game, room = 0 }: GhostPlayersProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GHOST_COPY = ghostWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);
   const word = [...GHOST_WORD[game.language]];

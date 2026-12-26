@@ -4,7 +4,7 @@ import { CasualLine } from "@/components/casual/CasualLine";
 import { GameName } from "@/components/games/GameName";
 import { GameStatsStrip } from "@/components/games/GameStats";
 import { GameThumb } from "@/components/games/GameThumb";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { ReadyOffline } from "@/components/offline/ReadyOffline";
 import { PartyLine } from "@/components/party/PartyLine";
 import { PuzzleLine } from "@/components/puzzles/PuzzleLine";
@@ -30,17 +30,17 @@ import type { GameListEntry } from "./games.types";
  * language, so nothing here reaches for a table of copy or the legacy names.
  */
 export function GameListRows({ entries, familyHref, signedIn }: { entries: GameListEntry[]; familyHref: string; signedIn: boolean }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
     <dl className="flex flex-col gap-3">
       {entries.map(({ variant, tagline, inspiredBy, aliases, stats }) => {
         const facets = (play: string, family: string, board = false) => (
           <span className="flex flex-wrap gap-x-3 text-xs">
-            <Link href={play} className={CATALOGUE_LINK_CLASS}>{say.say("gamepages.facetPlay")}</Link>
-            <Link href={rulesPath(variant)} className={CATALOGUE_LINK_CLASS}>{say.say("gamepages.linkRules")}</Link>
-            {board ? <Link href={historyPath(variant)} className={CATALOGUE_LINK_CLASS}>{say.say("gamepages.linkHistory")}</Link> : null}
-            {board ? <Link href={standingsPath(variant)} className={CATALOGUE_LINK_CLASS}>{say.say("gamepages.facetLeaderboard")}</Link> : null}
-            <Link href={family} className={CATALOGUE_LINK_CLASS}>{say.say("gamepages.facetFamily")}</Link>
+            <Link href={play} className={CATALOGUE_LINK_CLASS}>{say("gamepages.facetPlay")}</Link>
+            <Link href={rulesPath(variant)} className={CATALOGUE_LINK_CLASS}>{say("gamepages.linkRules")}</Link>
+            {board ? <Link href={historyPath(variant)} className={CATALOGUE_LINK_CLASS}>{say("gamepages.linkHistory")}</Link> : null}
+            {board ? <Link href={standingsPath(variant)} className={CATALOGUE_LINK_CLASS}>{say("gamepages.facetLeaderboard")}</Link> : null}
+            <Link href={family} className={CATALOGUE_LINK_CLASS}>{say("gamepages.facetFamily")}</Link>
           </span>
         );
         return (
@@ -57,10 +57,10 @@ export function GameListRows({ entries, familyHref, signedIn }: { entries: GameL
               <span>{tagline}</span>
               <ReadyOffline game={variant} />
               {inspiredBy !== undefined ? (
-                <span className="text-xs text-muted italic">{say.say("gamescreen.inspiredBy", { name: inspiredBy })}</span>
+                <span className="text-xs text-muted italic">{say("gamescreen.inspiredBy", { name: inspiredBy })}</span>
               ) : null}
               {aliases.length > 0 ? (
-                <span className="text-xs text-muted">{say.say("gamepages.alsoKnownAs", { names: say.joined(aliases) })}</span>
+                <span className="text-xs text-muted">{say("gamepages.alsoKnownAs", { names: say.joined(aliases) })}</span>
               ) : null}
               {/*
                 The row's own figures. The owner: "The List View shows no row

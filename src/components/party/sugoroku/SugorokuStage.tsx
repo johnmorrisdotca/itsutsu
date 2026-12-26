@@ -13,7 +13,7 @@ import { SugorokuBoard } from "./SugorokuBoard";
 import { useSugorokuTurn } from "./useSugorokuTurn";
 import { gameEndingCopy } from "@/components/play/gameEnding.constants";
 import { sugorokuScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * A MATCH OF ONE OF THE SEVEN IN PLAY: what the table waits on and what last
@@ -45,7 +45,7 @@ export function SugorokuStage({
   thinking?: string | null;
   wrap?: (board: ReactNode) => ReactNode;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const SUGOROKU_COPY = sugorokuScreenWords(say.locale);
   // Resigning, in the one set of words every game uses (`gameEndingCopy`); asked in place in the stage's fixed row of three presses, which cannot grow a question beside it.
   const ENDING = gameEndingCopy(say);
@@ -61,7 +61,7 @@ export function SugorokuStage({
   const phase = turn.phase;
   const view: "black" | "white" = seat === 0 ? "white" : "black";
   const position = turn.game?.position ?? game?.position ?? viewOf(table).last?.position;
-  const status = over ? sugorokuEnding(table, say) : thinking !== null ? SUGOROKU_COPY.thinking(thinking) : phase === "move" && to !== null ? say.say("party.sugoroku.toPlay", { name: names[to] }) : sugorokuStatus(table, say);
+  const status = over ? sugorokuEnding(table, say) : thinking !== null ? SUGOROKU_COPY.thinking(thinking) : phase === "move" && to !== null ? say("party.sugoroku.toPlay", { name: names[to] }) : sugorokuStatus(table, say);
   const hint = confirming
     ? ENDING.resignAsk
     : phase === "move"
@@ -128,7 +128,7 @@ export function SugorokuStage({
             dice={turn.dice}
             highlight={canAct ? turn.highlight : null}
             appearance={appearance}
-            label={say.say("party.sugoroku.boardLabel", { a: names[0], b: names[1] })}
+            label={say("party.sugoroku.boardLabel", { a: names[0], b: names[1] })}
             onPress={turn.press}
           />
         ),

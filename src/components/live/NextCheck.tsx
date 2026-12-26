@@ -1,8 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 import { livePausedCopy } from "./live.constants";
 
@@ -31,7 +30,7 @@ import { livePausedCopy } from "./live.constants";
  * which says so itself with its own Check now.
  */
 export function NextCheck({ asking, answeredAt, every }: { asking: boolean; answeredAt: () => number; every: number }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const line = useRef<HTMLParagraphElement>(null);
   useEffect(() => {
     if (!asking) return;

@@ -19,7 +19,7 @@ import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 import { CasualBoardClient } from "./CasualBoardClient";
 import { keepCasual, useCasualSave } from "./casualStore";
 import { casualWords } from "@/components/casual/casualWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 type Phase = "playing" | "won" | "lost" | "gaveUp";
 
@@ -39,7 +39,7 @@ type Phase = "playing" | "won" | "lost" | "gaveUp";
  * experience (docs/plans/casual-games/README.md).
  */
 export function CasualPlay({ kind, level }: { kind: CasualKind; level: number }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const CASUAL_COPY = casualWords(say.locale);
   const hydrated = useHydrated();
   const save = useCasualSave();
@@ -88,7 +88,7 @@ export function CasualPlay({ kind, level }: { kind: CasualKind; level: number })
     >
       <div className="flex min-w-0 flex-col gap-3" data-scale-board data-bare-board>
         <p className={`text-sm font-medium ${ROOM_FOR_TWO_LINES} sm:min-h-0`} data-testid="casual-line" aria-live="polite">
-          {say.say("casual.levelOf", { word: CASUAL_COPY.levelWord(story), level: String(level), total: String(spec.levels) })}
+          {say("casual.levelOf", { word: CASUAL_COPY.levelWord(story), level: String(level), total: String(spec.levels) })}
           {info === "" ? "" : ` · ${info}`}
         </p>
         <PlayingNow on={phase === "playing"} />

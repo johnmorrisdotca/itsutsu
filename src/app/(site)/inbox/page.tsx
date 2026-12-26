@@ -4,12 +4,12 @@ import { SiteHeader } from "@/components/layout/SiteHeader";
 import { InboxList } from "@/components/inbox/InboxList";
 import { INBOX_KANJI } from "@/components/inbox/inbox.constants";
 import { titleWithKanji } from "@/components/games/pageTitles";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { currentMemberId } from "@/lib/auth/currentSession";
 import { openInbox } from "@/lib/inbox/inbox";
 
 export async function generateMetadata() {
-  return { title: titleWithKanji(await currentSpeaker(), "inbox.title", INBOX_KANJI) };
+  return { title: titleWithKanji(await currentTranslations(), "inbox.title", INBOX_KANJI) };
 }
 
 /* A member's own list, read and marked read on each visit. */
@@ -21,13 +21,13 @@ export const dynamic = "force-dynamic";
  * and clears what is past thirty days — see `openInbox`.
  */
 export default async function InboxPage() {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const memberId = await currentMemberId();
   const items = memberId === null ? [] : await openInbox(memberId);
   return (
     <Page>
       <SiteHeader />
-      <PageTitle title={say.say("inbox.title")} kanji={INBOX_KANJI} lead={say.say("inbox.lead")} />
+      <PageTitle title={say("inbox.title")} kanji={INBOX_KANJI} lead={say("inbox.lead")} />
       <section className="flex flex-col gap-4" data-testid="inbox">
         <InboxList items={items} />
       </section>

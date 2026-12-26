@@ -17,7 +17,7 @@ import type { TrainSetUpProps } from "./train.types";
 import { SeatChoiceSelect, WhereChoice, firstChoices, seatsFillable, useStartTable } from "./online/OnlineSetUpParts";
 import type { SeatChoice } from "./online/online.types";
 import { onlineWords, partyScreenWords, seatColourName, trainSetShown, trainWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { playerNumberName } from "@/lib/gomoku/seatWords";
 
 const SPEC = PARTY_SPECS.mexicanTrain;
@@ -41,7 +41,7 @@ function Choice<K extends string>({
   testId: string;
   onChange: (value: K) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
     <div className="flex flex-col gap-1">
       <span className="text-xs text-muted">{legend}</span>
@@ -61,7 +61,7 @@ function Choice<K extends string>({
           >
             <span className="text-sm font-semibold">
               {names[option]}
-              {at === 0 ? <span className="ml-1 text-xs font-normal text-muted">{say.say("party.default")}</span> : null}
+              {at === 0 ? <span className="ml-1 text-xs font-normal text-muted">{say("party.default")}</span> : null}
             </span>
             <span className="text-xs leading-snug text-muted">{lines[option]}</span>
           </button>
@@ -93,7 +93,7 @@ function Section({ legend, children }: { legend: string; children: ReactNode }) 
  * so choosing three rather than eight moves nothing below them.
  */
 export function TrainSetUp({ appearance, onStart, ready, online }: TrainSetUpProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);
   const TRAIN_COPY = trainWords(say.locale);

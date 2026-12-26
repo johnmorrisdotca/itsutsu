@@ -1,7 +1,6 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { HITOTSU_CLASSIC, startHitotsu, type HitotsuGame } from "@johnmorrisdotca/hitotsu";
 import { describe, expect, it } from "vitest";
-
-import { speaker } from "@/lib/i18n/i18n";
 
 import { hitotsuPresses } from "./hitotsuPresses";
 
@@ -12,14 +11,14 @@ function position(hand: string[], finishOnNumber: boolean): HitotsuGame {
 }
 
 const name = (seat: number) => ["Ann", "Ben"][seat]!;
-const playPress = (game: HitotsuGame, card: string, say = speaker("en")) => hitotsuPresses(game, 0, card, false, name, say).find((press) => press.testId === "hitotsu-play")!;
+const playPress = (game: HitotsuGame, card: string, say = translatorFor("en")) => hitotsuPresses(game, 0, card, false, name, say).find((press) => press.testId === "hitotsu-play")!;
 
 describe("the Play press when the table plays finish on a number card", () => {
   it("says why a last action card cannot go, and offers no move for it", () => {
     const press = playPress(position(["RS0"], true), "RS0");
     expect(press.move).toBeNull();
-    expect(press.why).toBe(speaker("en").say("party.hitotsu.finish.last"));
-    expect(playPress(position(["RS0"], true), "RS0", speaker("ja")).why).toBe(speaker("ja").say("party.hitotsu.finish.last"));
+    expect(press.why).toBe(translatorFor("en")("party.hitotsu.finish.last"));
+    expect(playPress(position(["RS0"], true), "RS0", translatorFor("ja")).why).toBe(translatorFor("ja")("party.hitotsu.finish.last"));
   });
 
   it("lets a last number card go, and an action card go from a hand of two", () => {

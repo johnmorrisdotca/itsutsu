@@ -1,4 +1,4 @@
-import type { Speaker } from "@/lib/i18n/i18n";
+import type { Say } from "@/lib/i18n/messages.types";
 
 /**
  * THE PEOPLE HELPING TEST ITSUTSU, THANKED BY NAME.
@@ -39,6 +39,6 @@ export const INVITED_COMMUNITIES = ["ItsYourTurn", "GoldToken", "Pente.org", "Ot
 
 /** The communities named as a sentence: "A, B, C and D". */
 /** The communities named in a sentence, joined the way the reader's language joins a list ("a, b and c", "a、b、c"). */
-export function communitiesSaid(say: Speaker): string {
+export function communitiesSaid(say: Say): string {
   return say.list(INVITED_COMMUNITIES);
 }

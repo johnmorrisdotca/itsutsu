@@ -1,5 +1,5 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
 import { AskIfAway } from "@/components/game/AskIfAway";
 import { MANCALA_STATUS } from "@/lib/party/mancala/mancala";
 import type { MancalaGame } from "@/lib/party/mancala/mancala.types";
@@ -9,8 +9,7 @@ import { MancalaBoard } from "../MancalaBoard";
 import { MancalaTurnLine } from "../MancalaTurnLine";
 import type { OnlineBoardProps } from "./online.types";
 import { mancalaWords, onlineWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * MANCALA AT A TABLE ON SEVERAL DEVICES: the turn line and board the table on
@@ -19,7 +18,7 @@ import type { Speaker } from "@/lib/i18n/i18n";
  * rather than sown seed by seed.
  */
 export function MancalaOnline({ game, appearance, canMove, onMove }: OnlineBoardProps<MancalaGame, number>) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const MANCALA_COPY = mancalaWords(say.locale);
   const ONLINE_COPY = onlineWords(say.locale);
   const playing = game.status === MANCALA_STATUS.playing;
@@ -35,6 +34,6 @@ export function MancalaOnline({ game, appearance, canMove, onMove }: OnlineBoard
 }
 
 /** A seat's standing at Mancala: the seeds in its store. */
-export function mancalaStanding(game: MancalaGame, seat: number, say: Speaker): string {
-  return say.say("party.mancala.inStore", { seeds: String(game.holes[storeOf(seat)] ?? 0) });
+export function mancalaStanding(game: MancalaGame, seat: number, say: Say): string {
+  return say("party.mancala.inStore", { seeds: String(game.holes[storeOf(seat)] ?? 0) });
 }

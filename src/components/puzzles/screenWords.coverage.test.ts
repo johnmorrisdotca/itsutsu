@@ -1,5 +1,5 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
-
 import { overlayLines } from "@/lib/i18n/copyTable";
 import { orphaned, problemsWith, unanswered } from "@/lib/i18n/copyTableAudit";
 import {
@@ -24,8 +24,6 @@ import {
   PICTURE_CELL_WORDS_JA,
   PICTURE_COPY_JA,
 } from "@/lib/i18n/dictionaries/puzzles.ja.grid.constants";
-
-import { speaker } from "@/lib/i18n/i18n";
 
 import { cubeCopy, MAZE_TABLES, suidoWords, tobiishiWords, tsunagiChips, meikyuuWords } from "./mazeWords";
 import { readerName } from "./readerName";
@@ -99,7 +97,7 @@ describe("the puzzle screens' tables of words speak Japanese", () => {
   });
 
   it("names every chip, kind and way in Japanese a reader can use, never in English and never a bare kanji that says too little", () => {
-    const say = speaker("ja");
+    const say = translatorFor("ja");
     const japanese = /[぀-ヿ一-鿿]/;
     const sheets: [string, Record<string, { label: string; kanji?: string }>][] = [
       ["Suido kinds", suidoWords("ja").kinds],
@@ -117,6 +115,6 @@ describe("the puzzle screens' tables of words speak Japanese", () => {
     // The four whose single kanji says too little have a name of their own.
     expect(readerName(say, suidoWords("ja").twists.wrap)).toBe("端がつながる");
     expect(readerName(say, tsunagiChips("ja").strokes)).toBe("線を引ける回数");
-    expect(readerName(speaker("en"), suidoWords("en").twists.wrap)).toBe("Edges join");
+    expect(readerName(translatorFor("en"), suidoWords("en").twists.wrap)).toBe("Edges join");
   });
 });

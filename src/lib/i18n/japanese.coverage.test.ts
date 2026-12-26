@@ -1,10 +1,8 @@
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
-import { JA_DRAFTED } from "./dictionaries/ja.drafted.constants";
-import { JA_ALREADY_SAID } from "./dictionaries/ja.site.constants";
-import { placeholdersIn } from "./i18n";
-import { PHRASES, PHRASE_KEYS } from "./i18n.constants";
+import { english, japanese } from "./messageReview";
+import { placeholdersIn } from "./messageFiles";
 import { JA_COPY_TABLES } from "./japaneseCopyTables";
 import { awaitsPerson, japaneseReview } from "./japaneseReview";
 import { renderedSource, withoutComments } from "./rendered";
@@ -28,6 +26,7 @@ import { renderedSource, withoutComments } from "./rendered";
  * Regenerate with: `WRITE_JAPANESE_REVIEW=1 pnpm vitest run src/lib/i18n`
  */
 
+const keys = Object.keys(english);
 const REVIEW_FILE = "docs/japanese-review.md";
 
 /**
@@ -67,26 +66,26 @@ describe("the comment stripper the gate below leans on", () => {
 
 describe("the two kinds of Japanese stay apart", () => {
   it("gives every phrase exactly one of the two, never both", () => {
-    const both = PHRASE_KEYS.filter(
-      (key) => JA_DRAFTED[key] !== undefined && JA_ALREADY_SAID[key] !== undefined,
+    const both = keys.filter(
+      (key) => japanese.drafted[key] !== undefined && japanese.site[key] !== undefined,
     );
     expect(both, "a phrase cannot be both the owner's own word and a machine's").toEqual([]);
   });
 
   it("leaves no phrase without Japanese at all", () => {
-    const neither = PHRASE_KEYS.filter(
-      (key) => JA_DRAFTED[key] === undefined && JA_ALREADY_SAID[key] === undefined,
+    const neither = keys.filter(
+      (key) => japanese.drafted[key] === undefined && japanese.site[key] === undefined,
     );
     expect(neither, "these phrases have no Japanese in either file").toEqual([]);
   });
 });
 
 describe("Japanese that claims to be already on the site", () => {
-  const already = PHRASE_KEYS.filter((key) => JA_ALREADY_SAID[key] !== undefined);
+  const already = keys.filter((key) => japanese.site[key] !== undefined);
 
   it("says where it already appears", () => {
     for (const key of already) {
-      expect(JA_ALREADY_SAID[key]?.where.trim(), `${key} does not say where`).not.toBe("");
+      expect(japanese.site[key]?.where.trim(), `${key} does not say where`).not.toBe("");
     }
   });
 
@@ -103,7 +102,7 @@ describe("Japanese that claims to be already on the site", () => {
    */
   it("is genuinely rendered somewhere else, not just mentioned in a comment", () => {
     for (const key of already) {
-      const word = JA_ALREADY_SAID[key]?.text ?? "";
+      const word = japanese.site[key]?.text ?? "";
       expect(
         RENDERED_SOURCE.includes(word),
         `${key}: "${word}" is not rendered anywhere else in src/ — only, at most, in a comment`,
@@ -113,7 +112,7 @@ describe("Japanese that claims to be already on the site", () => {
 });
 
 describe("Japanese a machine wrote", () => {
-  const drafted = PHRASE_KEYS.filter((key) => JA_DRAFTED[key] !== undefined);
+  const drafted = keys.filter((key) => japanese.drafted[key] !== undefined);
 
   /*
    * The back-translation is the whole mechanism by which somebody who cannot
@@ -123,14 +122,14 @@ describe("Japanese a machine wrote", () => {
    */
   it("says what it means back in English", () => {
     for (const key of drafted) {
-      expect(JA_DRAFTED[key]?.back.trim(), `${key} has no back-translation`).not.toBe("");
+      expect(japanese.drafted[key]?.back.trim(), `${key} has no back-translation`).not.toBe("");
     }
   });
 
   it("keeps every name the English sentence was going to fill in", () => {
     for (const key of drafted) {
-      const wanted = [...placeholdersIn(PHRASES[key])].sort();
-      const got = [...placeholdersIn(JA_DRAFTED[key]?.text ?? "")].sort();
+      const wanted = [...placeholdersIn(english[key])].sort();
+      const got = [...placeholdersIn(japanese.drafted[key]?.text ?? "")].sort();
       expect(got, `${key} changed the placeholders`).toEqual(wanted);
     }
   });
@@ -142,15 +141,15 @@ describe("Japanese a machine wrote", () => {
    */
   it("keeps those names in the back-translation too", () => {
     for (const key of drafted) {
-      const wanted = [...placeholdersIn(PHRASES[key])].sort();
-      const got = [...placeholdersIn(JA_DRAFTED[key]?.back ?? "")].sort();
+      const wanted = [...placeholdersIn(english[key])].sort();
+      const got = [...placeholdersIn(japanese.drafted[key]?.back ?? "")].sort();
       expect(got, `${key}'s back-translation dropped a placeholder`).toEqual(wanted);
     }
   });
 
   it("is actually in Japanese", () => {
     for (const key of drafted) {
-      const text = JA_DRAFTED[key]?.text ?? "";
+      const text = japanese.drafted[key]?.text ?? "";
       const stripped = text.replace(/\{\w+\}/g, "");
       expect(/[぀-ヿ一-鿿]/.test(stripped), `${key} has no Japanese in it`).toBe(true);
     }
@@ -158,12 +157,12 @@ describe("Japanese a machine wrote", () => {
 
   /* The owner, 2026-10-06 (TERMS.md): the computer is コンピュータ, one word, in every phrase. */
   it("says a computer as コンピュータ, never コンピューター", () => {
-    for (const key of drafted) expect(JA_DRAFTED[key]?.text ?? "", key).not.toMatch(/コンピューター/);
+    for (const key of drafted) expect(japanese.drafted[key]?.text ?? "", key).not.toMatch(/コンピューター/);
   });
 });
 
 describe("who has read the Japanese a machine wrote", () => {
-  const drafted = PHRASE_KEYS.filter((key) => JA_DRAFTED[key] !== undefined);
+  const drafted = keys.filter((key) => japanese.drafted[key] !== undefined);
 
   /*
    * A phrase is either read (`review`) or an open question (`ask`, nobody has
@@ -177,7 +176,7 @@ describe("who has read the Japanese a machine wrote", () => {
    */
   it("leaves no phrase drafted without a question to answer", () => {
     const unaccounted = drafted.filter((key) => {
-      const row = JA_DRAFTED[key];
+      const row = japanese.drafted[key];
       return row?.review === undefined && row?.ask === undefined;
     });
     expect(unaccounted, "these phrases are unread and ask nothing: review them, or ask").toEqual([]);
@@ -185,7 +184,7 @@ describe("who has read the Japanese a machine wrote", () => {
 
   it("dates each review as a real day, by the agent or by a person", () => {
     for (const key of drafted) {
-      const review = JA_DRAFTED[key]?.review;
+      const review = japanese.drafted[key]?.review;
       if (review === undefined) continue;
       expect(["agent", "person"], `${key} was read by somebody unknown`).toContain(review.by);
       expect(review.on, `${key} has no real date`).toMatch(/^\d{4}-\d{2}-\d{2}$/);
@@ -200,14 +199,14 @@ describe("who has read the Japanese a machine wrote", () => {
      * allowed is a note with nothing in it.
      */
     for (const key of drafted) {
-      const ask = JA_DRAFTED[key]?.ask;
+      const ask = japanese.drafted[key]?.ask;
       if (ask !== undefined) expect(ask.trim(), `${key} asks nothing`).not.toBe("");
     }
   });
 
   it("drops the note once a person has read the phrase", () => {
     for (const key of drafted) {
-      const row = JA_DRAFTED[key];
+      const row = japanese.drafted[key];
       if (row?.review?.by === "person") {
         expect(row.ask, `${key} has been read by a person: take its ask out`).toBeUndefined();
       }
@@ -322,8 +321,8 @@ describe("the review sheet somebody is handed", () => {
   it("shows who read each phrase, and lists what waits for a person first", () => {
     const sheet = readFileSync(REVIEW_FILE, "utf8");
     expect(sheet).toContain("| Review |");
-    const waiting = PHRASE_KEYS.filter((key) => {
-      const row = JA_DRAFTED[key];
+    const waiting = keys.filter((key) => {
+      const row = japanese.drafted[key];
       return row !== undefined && awaitsPerson(row);
     });
     const firstWaiting = sheet.indexOf("## 1. Waiting for a decision or a native read");
@@ -331,16 +330,16 @@ describe("the review sheet somebody is handed", () => {
     expect(firstWaiting, "the waiting section is missing").toBeGreaterThan(-1);
     expect(firstRest).toBeGreaterThan(firstWaiting);
     for (const key of waiting) {
-      const at = sheet.indexOf(JA_DRAFTED[key]?.text ?? "\0");
+      const at = sheet.indexOf(japanese.drafted[key]?.text ?? "\0");
       expect(at, `${key} is not in the sheet`).toBeGreaterThan(-1);
       expect(at, `${key} waits for a person and must come before the rest`).toBeLessThan(firstRest);
     }
     /* Two keys may share their Japanese wording, one waiting and one read: the
        sheet then holds it in both sections, so a read row whose wording a waiting
        row also has cannot be found by its text and is left to the first loop. */
-    const waitingWords = new Set(waiting.map((key) => JA_DRAFTED[key]?.text));
-    for (const key of PHRASE_KEYS) {
-      const row = JA_DRAFTED[key];
+    const waitingWords = new Set(waiting.map((key) => japanese.drafted[key]?.text));
+    for (const key of keys) {
+      const row = japanese.drafted[key];
       if (row === undefined || awaitsPerson(row) || waitingWords.has(row.text)) continue;
       const wording = `**${row.text}**`;
       if (!sheet.includes(wording)) continue;
@@ -350,9 +349,9 @@ describe("the review sheet somebody is handed", () => {
 
   it("names every phrase a machine wrote", () => {
     const sheet = readFileSync(REVIEW_FILE, "utf8");
-    for (const key of PHRASE_KEYS.filter((one) => JA_DRAFTED[one] !== undefined)) {
+    for (const key of keys.filter((one) => japanese.drafted[one] !== undefined)) {
       expect(sheet, `${key} is missing from the review sheet`).toContain(
-        JA_DRAFTED[key]?.text ?? "",
+        japanese.drafted[key]?.text ?? "",
       );
     }
   });

@@ -1,4 +1,4 @@
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { localTimeIn } from "@/lib/social/presence";
 
 /**
@@ -20,7 +20,7 @@ export async function Whereabouts({
   city: string | null | undefined;
   timeZone: string | null | undefined;
 }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const where = (city ?? "").trim();
   // The country is already said beside the name, so it is not repeated here —
   // this line is the city, and the time, and nothing anybody has read already.
@@ -32,7 +32,7 @@ export async function Whereabouts({
       {where !== "" ? <span data-testid="whereabouts-city">{where}</span> : null}
       {where !== "" && time !== null ? " · " : null}
       {time !== null ? (
-        <span data-testid="whereabouts-time">{say.say("players.localTime", { time })}</span>
+        <span data-testid="whereabouts-time">{say("players.localTime", { time })}</span>
       ) : null}
     </p>
   );

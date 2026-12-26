@@ -1,5 +1,5 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
 import { useState } from "react";
 
 import { AskIfAway } from "@/components/game/AskIfAway";
@@ -13,8 +13,7 @@ import { TrainTable } from "../TrainTable";
 import { TrainTurnLine } from "../TrainTurnLine";
 import type { OnlineBoardProps } from "./online.types";
 import { onlineWords, trainWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * MEXICAN TRAIN AT A TABLE ON SEVERAL DEVICES: the turn line, the trains, the
@@ -29,7 +28,7 @@ import type { Speaker } from "@/lib/i18n/i18n";
  * one move at a time, by the table's own computer player.
  */
 export function TrainOnline({ game, appearance, canMove, onMove, mySeat }: OnlineBoardProps<TrainGame, TrainMove>) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   const TRAIN_COPY = trainWords(say.locale);
   const [held, setHeld] = useState<{ turn: number; tile: Domino | null }>({ turn: -1, tile: null });
@@ -80,7 +79,7 @@ export function TrainOnline({ game, appearance, canMove, onMove, mySeat }: Onlin
 }
 
 /** A seat's standing at Mexican Train: its total so far, lowest best, and the tiles it holds. */
-export function trainStanding(game: TrainGame, seat: number, say: Speaker): string {
+export function trainStanding(game: TrainGame, seat: number, say: Say): string {
   const tiles = game.hands[seat]?.length ?? 0;
-  return say.say("party.train.standing", { points: String(trainTotals(game)[seat] ?? 0), tiles: trainWords(say.locale).tiles(tiles) });
+  return say("party.train.standing", { points: String(trainTotals(game)[seat] ?? 0), tiles: trainWords(say.locale).tiles(tiles) });
 }

@@ -1,8 +1,9 @@
+import { countValues } from "@/lib/i18n/formats";
 import Link from "@/components/ui/Link";
 
 import { BUTTON_BASE, BUTTON_QUIET } from "@/components/ui/ui.constants";
 import type { Pagination } from "@/lib/history/gameHistory.types";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /** Previous/next links that keep every other filter in the URL intact. */
 export function Pager({
@@ -25,17 +26,17 @@ export function Pager({
   };
 
   const { page, totalPages, total } = pagination;
-  const say = useSpeaker();
+  const say = usePageTranslations();
 
   return (
-    <nav className="flex items-center justify-between gap-4" aria-label={say.say("replay.pagination")}>
+    <nav className="flex items-center justify-between gap-4" aria-label={say("replay.pagination")}>
       <p className="text-sm text-muted">
-        {say.say("replay.pageOf", { page: String(page), pages: String(totalPages), games: say.count("count.gamePlayed", total) })}
+        {say("replay.pageOf", { page: String(page), pages: String(totalPages), games: say("count.gamePlayed", { ...countValues(say.locale, total) }) })}
       </p>
       <div className="flex gap-2">
         {page > 1 ? (
           <Link href={href(page - 1)} className={`${BUTTON_BASE} ${BUTTON_QUIET}`}>
-            {say.say("replay.previous")}
+            {say("replay.previous")}
           </Link>
         ) : null}
         {page < totalPages ? (
@@ -44,7 +45,7 @@ export function Pager({
             className={`${BUTTON_BASE} ${BUTTON_QUIET}`}
             data-testid="next-page"
           >
-            {say.say("replay.next")}
+            {say("replay.next")}
           </Link>
         ) : null}
       </div>

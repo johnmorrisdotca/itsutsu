@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
 import { PARTY_SPECS } from "../party.constants";
@@ -21,10 +22,9 @@ import {
   startDots,
 } from "./dotsAndBoxes";
 import type { DotsGame } from "./dotsAndBoxes.types";
-import { speaker } from "@/lib/i18n/i18n";
 
 /** The English speaker: these tests read the rules' English words. */
-const EN = speaker("en");
+const EN = translatorFor("en");
 
 /** A game that must exist: the test is about what comes after, not whether it starts. */
 function start(size: number, count: number, first = 0): DotsGame {

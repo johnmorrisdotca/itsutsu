@@ -1,8 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { MOSAIC_COPY } from "@/lib/record/mosaic.constants";
 import { mosaicWords } from "@/lib/record/mosaicWords";
 import type { MosaicFrame, MosaicTitle } from "@/lib/record/mosaic.types";
@@ -44,7 +43,7 @@ export function MosaicDialog({
   /** A small picture to open the window from, with an expand icon over its corner. */
   thumb?: ReactNode;
 }) {
-  const words = mosaicWords(useSpeaker());
+  const words = mosaicWords(usePageTranslations());
   if (count === 0) return null;
   return (
     <MosaicWindow

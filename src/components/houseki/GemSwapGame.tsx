@@ -15,8 +15,7 @@ import {
   type Goal,
 } from "@johnmorrisdotca/houseki/gem-swap";
 import { useEffect, useMemo, useRef, useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { HOUSEKI_SPECS } from "@/lib/houseki/houseki.constants";
 
 import { BoardColumn, Controls, ControlButton, GoalBar, Stat, StatRow } from "./HousekiParts";
@@ -82,7 +81,7 @@ function open(props: HousekiGameProps): GameState {
  */
 export default function GemSwapGame(props: HousekiGameProps) {
   const { request, appearance, readOnly = false, onKeep, onEnd, onTitle, stopped = false } = props;
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [state, setState] = useState<GameState>(() => open(props));
   const game = useRef<GameState>(state);
   const kept = useRef("");
@@ -150,7 +149,7 @@ export default function GemSwapGame(props: HousekiGameProps) {
   const moveLimit = challenge?.moveLimit;
   const goals = challenge?.goals ?? [];
   const locked = readOnly || stopped || terminal;
-  const status = state.phase !== "ready" ? say.say("houseki.play.clearing") : back ? say.say("houseki.play.swapBack") : chosen !== null ? say.say("houseki.play.chooseNeighbour") : say.say("houseki.play.chooseGem");
+  const status = state.phase !== "ready" ? say("houseki.play.clearing") : back ? say("houseki.play.swapBack") : chosen !== null ? say("houseki.play.chooseNeighbour") : say("houseki.play.chooseGem");
 
   return (
     <>
@@ -159,10 +158,10 @@ export default function GemSwapGame(props: HousekiGameProps) {
       <div className="flex flex-col gap-3 empty:hidden" data-testid="houseki-hud">
       {readOnly ? null : (
         <StatRow>
-          <Stat label={say.say("houseki.play.score")} value={state.score} testId="houseki-score" />
-          <Stat label={say.say("houseki.play.swaps")} value={state.swapCount} testId="houseki-moves" />
-          {moveLimit !== undefined ? <Stat label={say.say("houseki.play.swapsLeft")} value={Math.max(0, moveLimit - state.swapCount)} testId="houseki-left" /> : null}
-          <Stat label={say.say("houseki.play.bestChain")} value={state.bestChain} testId="houseki-chain" />
+          <Stat label={say("houseki.play.score")} value={state.score} testId="houseki-score" />
+          <Stat label={say("houseki.play.swaps")} value={state.swapCount} testId="houseki-moves" />
+          {moveLimit !== undefined ? <Stat label={say("houseki.play.swapsLeft")} value={Math.max(0, moveLimit - state.swapCount)} testId="houseki-left" /> : null}
+          <Stat label={say("houseki.play.bestChain")} value={state.bestChain} testId="houseki-chain" />
         </StatRow>
       )}
       {readOnly
@@ -179,7 +178,7 @@ export default function GemSwapGame(props: HousekiGameProps) {
         rows={state.settings.height}
         cells={cells}
         appearance={appearance}
-        label={say.say("houseki.gemSwap.boardLabel")}
+        label={say("houseki.gemSwap.boardLabel")}
         phase={state.phase} fit={readOnly}
         round={false}
         onCell={readOnly || stopped || terminal ? undefined : press}
@@ -190,10 +189,10 @@ export default function GemSwapGame(props: HousekiGameProps) {
           <p className="min-h-[2lh] text-sm" aria-live="polite" data-testid="houseki-status">
             {status}
           </p>
-          <Controls label={say.say("houseki.play.controls")}>
-            <ControlButton label={say.say("ending.cancel")} testId="houseki-cancel" onPress={() => setChosen(null)} disabled={locked || chosen === null} />
+          <Controls label={say("houseki.play.controls")}>
+            <ControlButton label={say("ending.cancel")} testId="houseki-cancel" onPress={() => setChosen(null)} disabled={locked || chosen === null} />
             <ControlButton
-              label={say.say("houseki.play.reshuffle")}
+              label={say("houseki.play.reshuffle")}
               testId="houseki-reshuffle"
               onPress={() => {
                 const result = applyAction(game.current, { kind: "reshuffle" });
@@ -204,7 +203,7 @@ export default function GemSwapGame(props: HousekiGameProps) {
               strong
             />
           </Controls>
-          <p className="min-h-[2lh] text-xs text-muted" data-chrome>{say.say("houseki.gemSwap.keys")}</p>
+          <p className="min-h-[2lh] text-xs text-muted" data-chrome>{say("houseki.gemSwap.keys")}</p>
         </div>
       )}
     </>
@@ -212,15 +211,15 @@ export default function GemSwapGame(props: HousekiGameProps) {
 }
 
 /** What a goal says, and how far along it is. */
-function goalLine(goal: Goal, state: GameState, say: ReturnType<typeof useSpeaker>): { text: string; done: number; total: number } {
-  if (goal.kind === "score") return { text: say.say("houseki.play.goalScore", { done: String(Math.min(state.score, goal.target)), total: String(goal.target) }), done: Math.min(state.score, goal.target), total: goal.target };
+function goalLine(goal: Goal, state: GameState, say: ReturnType<typeof usePageTranslations>): { text: string; done: number; total: number } {
+  if (goal.kind === "score") return { text: say("houseki.play.goalScore", { done: String(Math.min(state.score, goal.target)), total: String(goal.target) }), done: Math.min(state.score, goal.target), total: goal.target };
   if (goal.kind === "collect") {
     const got = Math.min(state.clearedByColour[goal.colour] ?? 0, goal.target);
-    return { text: say.say("houseki.play.goalCollect", { colour: goal.colour, done: String(got), total: String(goal.target) }), done: got, total: goal.target };
+    return { text: say("houseki.play.goalCollect", { colour: goal.colour, done: String(got), total: String(goal.target) }), done: got, total: goal.target };
   }
-  if (goal.kind === "chain") return { text: say.say("houseki.play.goalChain", { done: String(Math.min(state.bestChain, goal.target)), total: String(goal.target) }), done: Math.min(state.bestChain, goal.target), total: goal.target };
+  if (goal.kind === "chain") return { text: say("houseki.play.goalChain", { done: String(Math.min(state.bestChain, goal.target)), total: String(goal.target) }), done: Math.min(state.bestChain, goal.target), total: goal.target };
   const total = state.seals.length + state.sealsCleared;
-  return { text: say.say("houseki.play.goalSeals", { done: String(state.sealsCleared), total: String(total) }), done: state.sealsCleared, total };
+  return { text: say("houseki.play.goalSeals", { done: String(state.sealsCleared), total: String(total) }), done: state.sealsCleared, total };
 }
 
 /** The board as cells: each gem with its special mark, the one chosen to swap, the seals still on the board and the gems that are going. */

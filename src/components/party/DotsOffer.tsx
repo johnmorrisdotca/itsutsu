@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { GameInProgressOffer } from "@/components/play/GameInProgressOffer";
 import { DOTS_STATUS } from "@/lib/party/dotsAndBoxes/dotsAndBoxes";
 
@@ -14,7 +13,7 @@ import { dotsWords } from "./partyWords";
  * (`GameInProgressOffer`).
  */
 export function DotsOffer({ href }: { href: string }) {
-  const DOTS_COPY = dotsWords(useSpeaker().locale);
+  const DOTS_COPY = dotsWords(usePageTranslations().locale);
   const [game, keep] = useKeptDotsGame();
   const going = game !== undefined && game !== null && game.status === DOTS_STATUS.playing;
   return <GameInProgressOffer href={href} going={going} newGame={{ ends: () => keep(null) }} playLabel={DOTS_COPY.play} />;

@@ -1,9 +1,9 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { useRef, type ReactNode } from "react";
 
 import { SectionTitle } from "@/components/ui/Controls";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /** Whether a finished game's moves are open or folded, as the account keeps it (`movesShown`). */
 export type MovesShown = "open" | "folded";
@@ -29,7 +29,7 @@ export function MovesFold({
   saves: boolean;
   children: ReactNode;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const kept = useRef<MovesShown>(initial);
   function toggled(open: boolean) {
     const now: MovesShown = open ? "open" : "folded";
@@ -50,10 +50,10 @@ export function MovesFold({
       data-testid="moves-fold"
     >
       <summary className="flex cursor-pointer list-none items-center justify-between gap-2">
-        <SectionTitle kanji="棋譜">{say.say("replay.moves")}</SectionTitle>
+        <SectionTitle kanji="棋譜">{say("replay.moves")}</SectionTitle>
         <span className="text-xs text-muted">
-          {say.count("count.move", count)} · <span className="group-open:hidden">{say.say("replay.show")}</span>
-          <span className="hidden group-open:inline">{say.say("replay.hide")}</span>
+          {say("count.move", { ...countValues(say.locale, count) })} · <span className="group-open:hidden">{say("replay.show")}</span>
+          <span className="hidden group-open:inline">{say("replay.hide")}</span>
         </span>
       </summary>
       <div className="mt-2 flex flex-col gap-2">{children}</div>

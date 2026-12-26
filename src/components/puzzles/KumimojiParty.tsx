@@ -10,7 +10,7 @@ import { generatePuzzle } from "@/lib/puzzles/generate";
 import { isComputer, nameOf, partyLength, startParty } from "@/lib/puzzles/kumimoji/party";
 import { winnersOf } from "@/lib/puzzles/kumimoji/partyTurns";
 import { useWinMoment } from "@/components/game/WinCover";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { winCoverCopy } from "@/components/game/winCover.constants";
 import { tableNews } from "@/components/game/winNews";
 import type { PartyGame, PartySeat, PartySettings } from "@/lib/puzzles/kumimoji/party.types";
@@ -80,7 +80,7 @@ export function KumimojiParty({
   /** Playing on several devices instead, where the reader has an account (`OnlineOffer`): the names screen offers it. */
   online?: OnlineOffer;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const hydrated = useHydrated();
   const router = useRouter();
   const words = useMemo(() => tileWords(language), [language]);

@@ -5,12 +5,11 @@ import { Page } from "@/components/layout/Page";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { Tabs } from "@/components/ui/Tabs";
 import { GAMES_TABS } from "@/lib/catalogue/gamesTabs";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import { weave } from "@/lib/i18n/weave";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
 export async function generateMetadata() {
-  const say = await currentSpeaker();
-  return { title: say.say("pages.diceTitle"), description: say.say("pages.diceDescription") };
+  const say = await currentTranslations();
+  return { title: say("pages.diceTitle"), description: say("pages.diceDescription") };
 }
 
 /**
@@ -28,22 +27,22 @@ export async function generateMetadata() {
  * invite first.
  */
 export default async function DicePage() {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   return (
     <Page>
       <SiteHeader />
-      <PageTitle title={say.say("nav.games")} kanji="種目" />
-      <Tabs tabs={GAMES_TABS} active="dice" base="/games" label={say.say("gamepages.catalogueTabs")} />
-      <p className="text-sm text-muted">{weave(say.say("pages.diceIntro"), { kanji: <span className="font-mincho">コロコロ</span> })}</p>
+      <PageTitle title={say("nav.games")} kanji="種目" />
+      <Tabs tabs={GAMES_TABS} active="dice" base="/games" label={say("gamepages.catalogueTabs")} />
+      <p className="text-sm text-muted">{say.rich("pages.diceIntro", { kanji: () => <span className="font-mincho">コロコロ</span> })}</p>
       <DiceRollerClient locale={say.formatTag} />
       <p className="text-xs text-muted" data-testid="dice-about">
-        {weave(say.say("pages.diceAbout"), {
-          github: (
+        {say.rich("pages.diceAbout", {
+          github: () => (
             <a href="https://github.com/johnmorrisdotca/korokoro" className="underline underline-offset-2 hover:text-ink">
               GitHub
             </a>
           ),
-          package: <code>@johnmorrisdotca/korokoro</code>,
+          package: () => <code>@johnmorrisdotca/korokoro</code>
         })}
       </p>
       <OpenSourceCredit pkg="korokoro" />

@@ -1,6 +1,6 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { countValues } from "@/lib/i18n/formats";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { GameName } from "@/components/games/GameName";
 import { PartyTableCard } from "@/components/party/PartyTableCard";
 
@@ -20,7 +20,7 @@ import { dotsWords, partyScreenWords } from "./partyWords";
  * a finished one has nothing left to come back to.
  */
 export function DotsCard() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const DOTS_COPY = dotsWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);
   const [game] = useKeptDotsGame();
@@ -28,9 +28,9 @@ export function DotsCard() {
   const variant = PARTY_KINDS.dotsAndBoxes;
   return (
     <PartyTableCard thumb={variant} heading={PARTY_COPY.card} href={passAndPlayPath(variant)} resume={PARTY_COPY.resume} dataVariant={variant}>
-      <GameName variant={variant} /> · {say.count("count.player", game.players.length)} · {DOTS_COPY.drawn(game.lines.length, dotsLineCount(game.size))} ·
+      <GameName variant={variant} /> · {say("count.player", { ...countValues(say.locale, game.players.length) })} · {DOTS_COPY.drawn(game.lines.length, dotsLineCount(game.size))} ·
       <MarbleChip player={game.toPlay} />
-      {say.say("party.toPlay", { name: dotsPlayerName(game, game.toPlay, say) })}
+      {say("party.toPlay", { name: dotsPlayerName(game, game.toPlay, say) })}
     </PartyTableCard>
   );
 }

@@ -1,4 +1,4 @@
-import type { Review } from "@/lib/i18n/dictionaries/ja.drafted.constants";
+import type { Review } from "@/lib/i18n/messageReview";
 
 import type { XpEventType } from "./xp.types";
 import type { AwardWordsEn, ImportedVolumeType } from "./xpAwardCopy.constants";

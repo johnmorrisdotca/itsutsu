@@ -4,7 +4,7 @@ import { Page } from "@/components/layout/Page";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import Link from "@/components/ui/Link";
 import { casualCopy } from "@/lib/party/partyCopy";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import type { CasualKind } from "@/lib/casual/casual.types";
 import { gamePath, rulesPath } from "@/lib/gomoku/slugs";
 
@@ -18,7 +18,7 @@ import { CasualSetUp } from "./CasualSetUp";
  * database; what the player has won is in their browser (`casualStore.ts`).
  */
 export async function CasualSetUpPage({ kind }: { kind: CasualKind }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const copy = casualCopy(kind, say.locale);
   return (
     <Page>
@@ -26,12 +26,12 @@ export async function CasualSetUpPage({ kind }: { kind: CasualKind }) {
       <PageTitle
         title={copy.label}
         kanji={copy.kanji}
-        crumb={<GameTrail game={{ label: say.pairName(copy.label, copy.kanji).text, href: gamePath(kind), testId: "set-up-up" }} steps={[{ label: say.say("gamescreen.setUpTitle") }]} />}
+        crumb={<GameTrail game={{ label: say.pairName(copy.label, copy.kanji).text, href: gamePath(kind), testId: "set-up-up" }} steps={[{ label: say("gamescreen.setUpTitle") }]} />}
         lead={
           <>
             {copy.tagline}{" "}
             <Link href={rulesPath(kind)} className="underline underline-offset-4">
-              {say.say("gamepages.howToPlay")}
+              {say("gamepages.howToPlay")}
             </Link>
             .
           </>

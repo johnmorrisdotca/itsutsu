@@ -44,7 +44,7 @@ import {
   standingsPath,
   variantFor,
 } from "@/lib/gomoku/slugs";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { Paired } from "@/components/i18n/Paired";
 import { rulesPageFor } from "@/lib/learn/rulesPage";
 import { partyTableFor } from "@/components/party/partyTables";
@@ -54,11 +54,11 @@ import { GameTrail } from "@/components/games/GameTrail";
 export async function generateMetadata({ params }: PageProps<"/games/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   // Karakuri's family page answers here too, at /games/karakuri (`CasualFamilyPage`).
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   if (slug === CASUAL_FAMILY_KEY) return { title: casualFamilyTitle(say) };
   if (slug === HOUSEKI_FAMILY_KEY) return { title: HOUSEKI_FAMILY_TITLE };
   const copy = gameCopyOf(variantFor(slug) ?? puzzleFor(slug) ?? partyKindFor(slug) ?? casualKindFor(slug) ?? housekiKindFor(slug) ?? "", say.locale);
-  if (copy === null) return { title: say.say("gamepages.games") };
+  if (copy === null) return { title: say("gamepages.games") };
   return { title: say.pairsWithKanji ? `${copy.label} ${copy.kanji}` : copy.label, description: copy.tagline };
 }
 
@@ -127,7 +127,7 @@ async function GamePage({ params }: PageProps<"/games/[slug]">) {
   if (houseki !== null) return <HousekiFrontDoor kind={houseki} />;
   const variant = variantFor(slug);
   if (variant === null) notFound();
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const page = rulesPageFor(variant, say);
   /* The game's name as this reader says it: the kanji alone for Japanese, so a sentence about it reads in one language. */
   const gameName = say.pairName(page.title, page.kanji).text;
@@ -168,7 +168,7 @@ async function GamePage({ params }: PageProps<"/games/[slug]">) {
               {/* eslint-disable-next-line @next/next/no-img-element -- a static screenshot with no need of optimisation */}
               <img
                 src={page.image}
-                alt={say.say("gamepages.pictureAlt", { game: gameName })}
+                alt={say("gamepages.pictureAlt", { game: gameName })}
                 className="w-full rounded-xl border border-rule"
                 data-testid="game-picture"
               />
@@ -198,7 +198,7 @@ async function GamePage({ params }: PageProps<"/games/[slug]">) {
                 <GamePlayOrContinue variant={variant} />
               </Suspense>
               <Link href={playPath(variant)} className={`${BUTTON_BASE} ${BUTTON_QUIET} w-full`} data-testid="game-play">
-                <Paired en={say.say("gamepages.practiceBoard")} kanji="試し打ち" />
+                <Paired en={say("gamepages.practiceBoard")} kanji="試し打ち" />
               </Link>
               {/*
                 A GAME FOR THE WHOLE TABLE, where the game has one: Chinese
@@ -218,7 +218,7 @@ async function GamePage({ params }: PageProps<"/games/[slug]">) {
                   <span
                     className="mr-1.5 not-italic"
                     aria-hidden="true"
-                    title={say.say("gamepages.fromCountry", { country: page.from.country })}
+                    title={say("gamepages.fromCountry", { country: page.from.country })}
                     data-testid="origin-flag"
                     data-country={page.from.code}
                   >
@@ -229,7 +229,7 @@ async function GamePage({ params }: PageProps<"/games/[slug]">) {
               </p>
               {page.alsoKnownAs.length > 0 ? (
                 <p className="text-xs text-muted" data-testid="also-known-as">
-                  {say.say("gamepages.alsoKnownAs", { names: say.joined(page.alsoKnownAs) })}
+                  {say("gamepages.alsoKnownAs", { names: say.joined(page.alsoKnownAs) })}
                 </p>
               ) : null}
             </div>
@@ -243,7 +243,7 @@ async function GamePage({ params }: PageProps<"/games/[slug]">) {
           */}
           <section className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="game-object">
             <h2 className={SECTION_TITLE}>
-              <Paired en={say.say("gamepages.objective")} kanji="目的" kanjiClassName="font-mincho normal-case tracking-normal" />
+              <Paired en={say("gamepages.objective")} kanji="目的" kanjiClassName="font-mincho normal-case tracking-normal" />
             </h2>
             <ul className="flex list-disc flex-col gap-1.5 pl-5 text-sm leading-relaxed">
               {page.object.map((line) => (
@@ -252,7 +252,7 @@ async function GamePage({ params }: PageProps<"/games/[slug]">) {
             </ul>
             <p className="pt-1 text-sm">
               <Link href={rulesPath(variant)} className="font-semibold underline-offset-2 hover:underline" data-testid="game-rules-link">
-                {say.say("gamepages.fullRules", { game: gameName })}{say.pairsWithKanji ? <span className="font-mincho"> 規則</span> : null} →
+                {say("gamepages.fullRules", { game: gameName })}{say.pairsWithKanji ? <span className="font-mincho"> 規則</span> : null} →
               </Link>
             </p>
           </section>
@@ -310,7 +310,7 @@ async function GamePage({ params }: PageProps<"/games/[slug]">) {
 
           <nav className={`${PANEL_CLASS} flex flex-col gap-1 text-sm`} data-testid="game-facets">
             <h2 className={SECTION_TITLE}>
-              <Paired en={say.say("gamepages.moreOnThis")} kanji="一覧" kanjiClassName="font-mincho normal-case tracking-normal" />
+              <Paired en={say("gamepages.moreOnThis")} kanji="一覧" kanjiClassName="font-mincho normal-case tracking-normal" />
             </h2>
             {/*
               Every facet of this game, named once, so that nothing about it is
@@ -319,22 +319,22 @@ async function GamePage({ params }: PageProps<"/games/[slug]">) {
             */}
             <div className="-mx-2 flex flex-col">
               <Facet href={rulesPath(variant)}>
-                <Paired en={say.say("gamepages.rules")} kanji="規則" kanjiClassName="font-mincho opacity-70" />
+                <Paired en={say("gamepages.rules")} kanji="規則" kanjiClassName="font-mincho opacity-70" />
               </Facet>
               <Facet href={historyPath(variant)} testId="facet-history">
-                <Paired en={say.say("gamepages.gameHistory")} kanji="棋譜" kanjiClassName="font-mincho opacity-70" />
+                <Paired en={say("gamepages.gameHistory")} kanji="棋譜" kanjiClassName="font-mincho opacity-70" />
               </Facet>
               <Facet href={myGamePath(variant)} testId="facet-me">
-                <Paired en={say.say("gamepages.yourGamesOf")} kanji="自分の棋譜" kanjiClassName="font-mincho opacity-70" />
+                <Paired en={say("gamepages.yourGamesOf")} kanji="自分の棋譜" kanjiClassName="font-mincho opacity-70" />
               </Facet>
               <Facet href={standingsPath(variant)} testId="facet-standings">
-                <Paired en={say.say("gamepages.leaderboard")} kanji="番付" kanjiClassName="font-mincho opacity-70" />
+                <Paired en={say("gamepages.leaderboard")} kanji="番付" kanjiClassName="font-mincho opacity-70" />
               </Facet>
               <Facet href={familyPath(variant)} testId="facet-family">
-                <Paired en={say.say("gamepages.family")} kanji="同族" kanjiClassName="font-mincho opacity-70" />
+                <Paired en={say("gamepages.family")} kanji="同族" kanjiClassName="font-mincho opacity-70" />
               </Facet>
               <Facet href={backgroundPath(variant)} testId="facet-background">
-                <Paired en={say.say("gamepages.background")} kanji="背景" kanjiClassName="font-mincho opacity-70" />
+                <Paired en={say("gamepages.background")} kanji="背景" kanjiClassName="font-mincho opacity-70" />
               </Facet>
             </div>
           </nav>
@@ -352,7 +352,7 @@ async function GamePage({ params }: PageProps<"/games/[slug]">) {
                 className="underline-offset-2 hover:underline"
                 data-testid="wikipedia-link"
               >
-                {say.say("gamepages.wikipedia", { game: gameName })}
+                {say("gamepages.wikipedia", { game: gameName })}
               </a>
             </p>
           ) : null}

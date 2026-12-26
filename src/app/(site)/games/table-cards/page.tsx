@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-
 import { withWords } from "@/components/i18n/PageWords";
 import { FamilyMark } from "@/components/games/FamilyMark";
 import { FamilyShelf } from "@/components/games/FamilyShelf";
@@ -9,7 +8,7 @@ import { PageTitle } from "@/components/layout/Headings";
 import { Page } from "@/components/layout/Page";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import Link from "@/components/ui/Link";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { Paired } from "@/components/i18n/Paired";
 import { pairedText } from "@/lib/gomoku/seatWords";
 import { familyBlurb } from "@/lib/gomoku/familyCopy";
@@ -20,8 +19,8 @@ import { familyCountWords } from "@/lib/gomoku/familyWords";
 const TABLE_CARDS = GAME_FAMILIES.find((family) => family.key === "table-cards");
 
 export async function generateMetadata(): Promise<Metadata> {
-  const say = await currentSpeaker();
-  return { title: TABLE_CARDS === undefined ? say.say("gamepages.games") : pairedText(say, TABLE_CARDS.title, TABLE_CARDS.kanji) };
+  const say = await currentTranslations();
+  return { title: TABLE_CARDS === undefined ? say("gamepages.games") : pairedText(say, TABLE_CARDS.title, TABLE_CARDS.kanji) };
 }
 
 /**
@@ -33,7 +32,7 @@ export async function generateMetadata(): Promise<Metadata> {
  * gate already opens to anybody: it names games and nobody who plays them.
  */
 async function TableCardsPage() {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const locale = say.locale;
   if (TABLE_CARDS === undefined) notFound();
   return (
@@ -49,7 +48,7 @@ async function TableCardsPage() {
       <div className="flex items-center gap-4" data-testid="table-cards-family">
         <FamilyMark family={TABLE_CARDS.title} size="regular" />
         <p className="text-sm text-muted" data-testid="family-guest-count">
-          {say.say("gamepages.tableCardsNote", { count: familyCountWords(TABLE_CARDS, say) })}
+          {say("gamepages.tableCardsNote", { count: familyCountWords(TABLE_CARDS, say) })}
         </p>
       </div>
 
@@ -57,7 +56,7 @@ async function TableCardsPage() {
 
       <p className="text-sm">
         <Link href="/games" className="underline underline-offset-4" data-testid="family-all-games">
-          <Paired en={say.say("gamepages.everyFamily")} kanji="全種目" kanjiClassName="font-mincho" /> →
+          <Paired en={say("gamepages.everyFamily")} kanji="全種目" kanjiClassName="font-mincho" /> →
         </Link>
       </p>
     </Page>

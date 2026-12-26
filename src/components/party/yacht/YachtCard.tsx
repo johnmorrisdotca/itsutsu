@@ -11,7 +11,7 @@ import { YACHT_SHEET } from "@/lib/party/yacht/yacht.constants";
 import { MarbleChip } from "../MarbleChip";
 import { useKeptYachtGame } from "./yachtStore";
 import { partyScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { seatedName } from "@/lib/party/partyNames";
 
 /**
@@ -21,16 +21,16 @@ import { seatedName } from "@/lib/party/partyNames";
  * the other tables' games. Only while it is not finished.
  */
 export function YachtCard() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PARTY_COPY = partyScreenWords(say.locale);
   const [game] = useKeptYachtGame();
   if (game === undefined || game === null || game.phase === YACHT_PHASES.finished) return null;
   const variant = PARTY_KINDS.yacht;
   return (
     <PartyTableCard thumb={variant} heading={PARTY_COPY.card} href={passAndPlayPath(variant)} resume={PARTY_COPY.resume} dataVariant={variant}>
-      <GameName variant={variant} /> · {say.say("party.yacht.turnOf", { n: String(boxesFilled(game, game.toPlay) + 1), total: String(YACHT_SHEET) })} ·
+      <GameName variant={variant} /> · {say("party.yacht.turnOf", { n: String(boxesFilled(game, game.toPlay) + 1), total: String(YACHT_SHEET) })} ·
       <MarbleChip player={game.toPlay} />
-      {say.say("party.toPlay", { name: seatedName(game, game.toPlay, say) })}
+      {say("party.toPlay", { name: seatedName(game, game.toPlay, say) })}
     </PartyTableCard>
   );
 }

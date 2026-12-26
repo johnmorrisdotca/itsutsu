@@ -1,5 +1,6 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { Paired } from "@/components/i18n/Paired";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { PlayerName } from "./PlayerName";
 import { RecordTable } from "./RecordTable";
 import { TABLE_CLASS, TABLE_HEAD_CLASS } from "./PlayerRecord";
@@ -46,11 +47,11 @@ export function StandingsTable({
   actions,
   actionsLabel = "",
   testId = "standings-table",
-  empty = say.say("players.standingsEmpty"),
+  empty = say("players.standingsEmpty"),
   game,
   ip,
 }: {
-  say: Speaker;
+  say: Say;
   standings: LadderStanding[];
   /**
    * The game this ladder is, and what each member on it has won at it: the IP
@@ -91,7 +92,7 @@ export function StandingsTable({
   return (
     <RecordTable
       say={say}
-      subject={say.say("players.colPlayer")}
+      subject={say("players.colPlayer")}
       rows={standings.map((standing) => ({
         key: standing.key,
         // The level is the table's own, beside the name (`RecordTable`), so the tag goes without it.
@@ -154,7 +155,7 @@ export function LadderSideView({
   invitation,
   testId = "ladder-side-view",
 }: {
-  say: Speaker;
+  say: Say;
   standings: LadderStanding[];
   /** What no rows MEANS here, in a sentence, under the headings. */
   emptyNote: string;
@@ -178,8 +179,8 @@ export function LadderSideView({
           <thead className={TABLE_HEAD_CLASS}>
             <tr>
               <th className="py-1 pr-2">#</th>
-              <th className="py-1 pr-2">{say.say("players.colPlayer")}</th>
-              <th className="py-1 text-right">{say.say("players.colRating")}</th>
+              <th className="py-1 pr-2">{say("players.colPlayer")}</th>
+              <th className="py-1 text-right">{say("players.colRating")}</th>
             </tr>
           </thead>
           <tbody>

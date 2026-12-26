@@ -12,9 +12,8 @@
  * on their profile for exactly this kind of reason; with none set, the
  * server's own days are the best guess available.
  */
-
+import type { Say } from "@/lib/i18n/messages.types";
 import { formatSpecFor } from "@/lib/i18n/format";
-import type { Speaker } from "@/lib/i18n/i18n";
 
 const DAY_MS = 86_400_000;
 
@@ -31,7 +30,7 @@ const WEEKDAY_KANJI = ["日", "月", "火", "水", "木", "金", "土"] as const
  * so a second 日 beside it would say the day twice). The names are the
  * language's own, from the calendar table.
  */
-export function weekdayWords(say: Speaker, day: number): { label: string; short: string; kanji: string | null } {
+export function weekdayWords(say: Say, day: number): { label: string; short: string; kanji: string | null } {
   const spec = formatSpecFor(say.locale);
   return {
     label: spec.weekdays[day] as string,

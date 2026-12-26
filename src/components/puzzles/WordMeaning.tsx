@@ -1,6 +1,6 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { SELECTABLE } from "@/components/ui/ui.constants";
 
 /**
@@ -10,14 +10,14 @@ import { SELECTABLE } from "@/components/ui/ui.constants";
  * page asks for the meanings only then, `useHiddenMeanings`), so it never gives the word away.
  */
 export function WordMeaning({ words, lines, className = "" }: { words: readonly string[]; lines: readonly (string | null)[]; className?: string }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   return (
     <div className={`${SELECTABLE} flex flex-col ${className}`} data-testid="word-meaning">
       {words.map((word, at) => {
         const line = lines[at] ?? null;
         return (
           <p key={`${at}-${word}`} className="min-h-5 text-sm text-muted" data-testid="word-meaning-line" data-found={line === null ? "false" : "true"}>
-            {line === null ? " " : say.say("pword.meaning.of", { word, meaning: line })}
+            {line === null ? " " : say("pword.meaning.of", { word, meaning: line })}
           </p>
         );
       })}

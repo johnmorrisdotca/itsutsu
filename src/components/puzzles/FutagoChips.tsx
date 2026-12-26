@@ -1,7 +1,7 @@
 "use client";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT, PICK_WORD_CHIP } from "@/components/live/picker.constants";
 import { FUTAGO_DISPLAY } from "@/lib/puzzles/gomoji/futago";
 import { guessesFor } from "@/lib/puzzles/gomoji/layout";
@@ -37,14 +37,14 @@ export function FutagoChips({
   chosen: WordCount;
   onChoose: (chosen: WordCount) => void;
 }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   const grid = kind === "gomojiKana" ? "gomojiKana" : "gomoji";
   const free = grid === "gomojiKana" && level !== "hard" ? 1 : 0;
   const guesses = guessesFor(grid, size, level, free, chosen);
-  const name = (words: WordCount) => (words === 4 ? YOTSUGO_DISPLAY : words === 2 ? FUTAGO_DISPLAY : { label: say.say("pword.futago.oneWord"), kanji: "一語" });
+  const name = (words: WordCount) => (words === 4 ? YOTSUGO_DISPLAY : words === 2 ? FUTAGO_DISPLAY : { label: say("pword.futago.oneWord"), kanji: "一語" });
   return (
     <>
-      <div className="grid grid-cols-3 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say.say("pword.futago.howMany")} data-testid="puzzle-futago">
+      <div className="grid grid-cols-3 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say("pword.futago.howMany")} data-testid="puzzle-futago">
         {CHOICES.map((each) => (
           <button
             key={each.words}
@@ -61,10 +61,10 @@ export function FutagoChips({
       </div>
       <p className="min-h-8 text-xs text-muted" data-testid="puzzle-futago-blurb">
         {chosen === 4
-          ? say.say("pword.futago.four", { guesses: String(guesses) })
+          ? say("pword.futago.four", { guesses: String(guesses) })
           : chosen === 2
-            ? say.say("pword.futago.two", { guesses: String(guesses) })
-            : say.say("pword.futago.one")}
+            ? say("pword.futago.two", { guesses: String(guesses) })
+            : say("pword.futago.one")}
       </p>
     </>
   );

@@ -1,5 +1,6 @@
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import { DEFAULT_LOCALE } from "@/lib/i18n/i18n.constants";
-import { speaker, type Speaker } from "@/lib/i18n/i18n";
 import type { Locale } from "@/lib/i18n/i18n.types";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 
@@ -43,7 +44,7 @@ function oneLine(value: string): string {
 export function inviteMail(input: { to: string; inviterName: string; joinUrl: string; days: number; locale?: Locale }): OutgoingMail {
   const name = oneLine(input.inviterName).slice(0, NAME_LIMIT);
   const languages: Locale[] = input.locale === undefined || input.locale === DEFAULT_LOCALE ? [DEFAULT_LOCALE] : [DEFAULT_LOCALE, input.locale];
-  const parts = languages.map((locale) => inviteIn(speaker(locale), name, input));
+  const parts = languages.map((locale) => inviteIn(translatorFor(locale), name, input));
   return {
     to: input.to,
     subject: parts.map((part) => part.subject).join(" / "),
@@ -54,20 +55,20 @@ export function inviteMail(input: { to: string; inviterName: string; joinUrl: st
 /** Between the two languages of one email: a line that is the same in both. */
 const DIVIDER = "- - -";
 
-function inviteIn(say: Speaker, name: string, input: { joinUrl: string; days: number }): { subject: string; text: string } {
-  const who = name === "" ? say.say("mail.invite.aFriend") : say.say("mail.invite.named", { name });
+function inviteIn(say: Say, name: string, input: { joinUrl: string; days: number }): { subject: string; text: string } {
+  const who = name === "" ? say("mail.invite.aFriend") : say("mail.invite.named", { name });
   const vars = { who, site: SITE_NAME };
   return {
-    subject: say.say("mail.invite.subject", vars),
+    subject: say("mail.invite.subject", vars),
     text: [
-      say.say("mail.invite.lead", vars),
+      say("mail.invite.lead", vars),
       "",
-      say.say("mail.invite.valid", { days: String(input.days) }),
+      say("mail.invite.valid", { days: String(input.days) }),
       input.joinUrl,
       "",
-      say.say("mail.invite.why", vars),
+      say("mail.invite.why", vars),
       "",
-      say.say("mail.questions", { address: CONTACT_ADDRESS }),
+      say("mail.questions", { address: CONTACT_ADDRESS }),
     ].join("\n"),
   };
 }

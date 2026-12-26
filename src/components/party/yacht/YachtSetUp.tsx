@@ -18,7 +18,7 @@ import { SeatColourButton } from "../SeatColourButton";
 import { DiceTray } from "./DiceTray";
 import { YachtSheet } from "./YachtSheet";
 import { partyScreenWords, seatColourName, yachtWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 const COUNTS = Array.from({ length: YACHT_MOST_PLAYERS - YACHT_FEWEST_ALONE + 1 }, (_, at) => YACHT_FEWEST_ALONE + at);
 const BLANK = new Array<number>(YACHT_DICE).fill(0);
@@ -35,7 +35,7 @@ const NONE = new Array<boolean>(YACHT_DICE).fill(false);
  * the sheet's rows are the same thirteen whoever is at the table.
  */
 export function YachtSetUp({ appearance, onStart, ready }: { appearance: Appearance; onStart: (game: YachtGame) => void; ready: { "data-ready": string } }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PARTY_COPY = partyScreenWords(say.locale);
   const YACHT_COPY = yachtWords(say.locale);
   // Every place's marble as this table shows it, with any colour a player chose (`usePartyMarbles`).

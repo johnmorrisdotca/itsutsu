@@ -1,6 +1,6 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 
 import { ReplayButtons } from "./ReplayButtons";
 
@@ -27,7 +27,7 @@ export function ReplayScrubber({
   /** The slider is `${testId}-scrubber` and the buttons carry `testId` as their prefix, as `ReplayButtons` does. */
   testId: string;
 }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   return (
     <div className="flex flex-col gap-3">
       <input
@@ -37,7 +37,7 @@ export function ReplayScrubber({
         value={index}
         onChange={(event) => onGo(Number(event.target.value))}
         className="w-full accent-ink"
-        aria-label={say.say("replay.scrubber")}
+        aria-label={say("replay.scrubber")}
         data-testid={`${testId}-scrubber`}
       />
       <ReplayButtons index={index} last={last} onGo={onGo} testId={testId} />

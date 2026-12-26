@@ -1,8 +1,8 @@
 "use client";
 
 import { useMemo } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { Button } from "@/components/ui/Controls";
 import type { GameDetail } from "@/lib/history/gameHistory.types";
 import { sgfFileName, sgfRefusal, writeSgf } from "@/lib/record/sgf";
@@ -32,14 +32,14 @@ function calendarDate(iso: string): string | null {
  * with an apology beside it, because a reader of a Connect6 game was never
  * going to get a file and does not need telling so beside every replay.
  */
-export function SgfDownload({ game }: { game: GameDetail }) {
-  const speaker = useSpeaker();
+export function SgfDownload({ game, settings }: { game: GameDetail; settings: readonly string[] }) {
+  const speaker: Translator = useTranslations();
   const offered = useMemo(() => sgfRefusal(game) === null, [game]);
   if (!offered) return null;
 
   function download() {
     const playedOn = calendarDate(game.playedAt);
-    const written = writeSgf(game, playedOn);
+    const written = writeSgf(game, playedOn, settings);
     if (written.kind !== "written") return;
     const url = URL.createObjectURL(new Blob([written.text], { type: SGF_MIME }));
     const link = document.createElement("a");
@@ -54,7 +54,7 @@ export function SgfDownload({ game }: { game: GameDetail }) {
 
   return (
     <Button onClick={download} data-testid="download-sgf">
-      {speaker.say("record.downloadSgf")}
+      {speaker("record.downloadSgf")}
     </Button>
   );
 }

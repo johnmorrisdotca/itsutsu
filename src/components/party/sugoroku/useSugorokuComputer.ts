@@ -1,8 +1,7 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
 import { useEffect } from "react";
 
-import type { Speaker } from "@/lib/i18n/i18n";
 import { SUGOROKU_STRENGTHS, sugorokuSeatName } from "@/lib/party/sugoroku/sugoroku.constants";
 import type { SugorokuTable } from "@/lib/party/sugoroku/sugoroku.types";
 import { playSugoroku, sugorokuComputerMove, sugorokuOver, sugorokuToPlay } from "@/lib/party/sugoroku/sugorokuTable";
@@ -18,7 +17,7 @@ import { SUGOROKU_PAUSE_MS } from "./sugoroku.constants";
  * the tab is hidden; no server is asked anything. Returns the name of the
  * computer about to move, for the page to say so, or null.
  */
-export function useSugorokuComputer(table: SugorokuTable, keep: (table: SugorokuTable) => void, say: Speaker, played?: () => void): string | null {
+export function useSugorokuComputer(table: SugorokuTable, keep: (table: SugorokuTable) => void, say: Say, played?: () => void): string | null {
   const to = sugorokuOver(table) ? null : sugorokuToPlay(table);
   const strength = to === null ? undefined : SUGOROKU_STRENGTHS.find((one) => one === table.levels[to]);
   const moving = to !== null && table.computers[to] === true && strength !== undefined;

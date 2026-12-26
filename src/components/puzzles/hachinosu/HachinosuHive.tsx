@@ -1,6 +1,6 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { centredBaseline } from "@/lib/ui/svgText";
 
 import { PuzzleBoard } from "../PuzzleBoard";
@@ -39,14 +39,14 @@ const corners = (x: number, y: number) =>
  * the solve and a finished page are one drawing and the list of words is not needed to draw any of them.
  */
 export function HachinosuHive({ centre, letters, onLetter, disabled = false }: { centre: string; letters: string; onLetter?: (letter: string) => void; disabled?: boolean }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   const cell = (letter: string, x: number, y: number, middle: boolean) => (
     <g
       key={letter}
       data-testid="hachinosu-letter"
       data-letter={letter}
       data-centre={middle ? "true" : "false"}
-      {...(onLetter === undefined ? {} : { role: "button", tabIndex: disabled ? -1 : 0, "aria-label": say.say(middle ? "pword.hachinosu.pressCentre" : "pword.hachinosu.press", { letter: letter.toUpperCase() }) })}
+      {...(onLetter === undefined ? {} : { role: "button", tabIndex: disabled ? -1 : 0, "aria-label": say(middle ? "pword.hachinosu.pressCentre" : "pword.hachinosu.press", { letter: letter.toUpperCase() }) })}
       onClick={onLetter === undefined || disabled ? undefined : () => onLetter(letter)}
       className={onLetter === undefined ? undefined : "cursor-pointer outline-none"}
     >

@@ -1,5 +1,5 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import type { DiceTableKind } from "@/lib/party/diceTable/diceTable.constants";
 import { scoreWords } from "@/lib/party/diceTable/diceTableScore";
 import { TEN_THOUSAND_RULES } from "@/lib/party/tenThousand/tenThousand";
@@ -21,9 +21,9 @@ const PIG_ROW: DiceTableRow<PigGame, PigMove> = {
   rules: PIG_RULES,
   Board: PigBoard,
   hidden: false,
-  sizeLegend: (say) => say.say("party.dice.playTo"),
-  sizeWord: (size, say) => say.say("party.dice.pointsTo", { points: String(size) }),
-  standing: (game, seat, say) => say.say("party.dice.points", { points: String(game.banked[seat] ?? 0) }),
+  sizeLegend: (say) => say("party.dice.playTo"),
+  sizeWord: (size, say) => say("party.dice.pointsTo", { points: String(size) }),
+  standing: (game, seat, say) => say("party.dice.points", { points: String(game.banked[seat] ?? 0) }),
   thrown: (game) => game.thrown,
 };
 
@@ -31,9 +31,9 @@ const TEN_THOUSAND_ROW: DiceTableRow<TenThousandGame, TenThousandMove> = {
   rules: TEN_THOUSAND_RULES,
   Board: TenThousandBoard,
   hidden: false,
-  sizeLegend: (say) => say.say("party.dice.playTo"),
-  sizeWord: (size, say) => say.say("party.dice.pointsTo", { points: scoreWords(size) }),
-  standing: (game, seat, say) => say.say("party.dice.points", { points: scoreWords(game.banked[seat] ?? 0) }),
+  sizeLegend: (say) => say("party.dice.playTo"),
+  sizeWord: (size, say) => say("party.dice.pointsTo", { points: scoreWords(size) }),
+  standing: (game, seat, say) => say("party.dice.points", { points: scoreWords(game.banked[seat] ?? 0) }),
   thrown: (game) => game.thrown,
 };
 
@@ -41,9 +41,9 @@ const LIARS_ROW: DiceTableRow<LiarsGame, LiarsMove> = {
   rules: LIARS_RULES,
   Board: LiarsBoard,
   hidden: true,
-  sizeLegend: (say) => say.say("party.dice.liars.diceEach"),
-  sizeWord: (size, say) => say.count("party.dice.liars.dice", size),
-  standing: (game, seat, say) => ((game.cups[seat]?.length ?? 0) === 0 ? say.say("party.dice.liars.out") : say.count("party.dice.liars.dice", game.cups[seat]!.length)),
+  sizeLegend: (say) => say("party.dice.liars.diceEach"),
+  sizeWord: (size, say) => say("party.dice.liars.dice", { ...countValues(say.locale, size) }),
+  standing: (game, seat, say) => ((game.cups[seat]?.length ?? 0) === 0 ? say("party.dice.liars.out") : say("party.dice.liars.dice", { ...countValues(say.locale, game.cups[seat]!.length) })),
   thrown: (game) => game.thrown,
 };
 
@@ -51,9 +51,9 @@ const SAYU_ROW: DiceTableRow<SayuGame, SayuMove> = {
   rules: SAYU_RULES,
   Board: SayuBoard,
   hidden: false,
-  sizeLegend: (say) => say.say("party.dice.sayu.startWith"),
-  sizeWord: (size, say) => say.count("party.dice.sayu.count", size),
-  standing: (game, seat, say) => say.count("party.dice.sayu.count", game.counters[seat] ?? 0),
+  sizeLegend: (say) => say("party.dice.sayu.startWith"),
+  sizeWord: (size, say) => say("party.dice.sayu.count", { ...countValues(say.locale, size) }),
+  standing: (game, seat, say) => say("party.dice.sayu.count", { ...countValues(say.locale, game.counters[seat] ?? 0) }),
   thrown: (game) => game.thrown,
 };
 

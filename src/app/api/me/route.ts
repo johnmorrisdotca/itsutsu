@@ -7,7 +7,7 @@ import { AGE_BAND_LIST, AGE_BAND_PROBLEMS, CONSENT_LIMITS } from "@/lib/social/a
 
 import { badRequest, NO_STORE, readJson, refuse, serverError } from "@/lib/api/apiResponse";
 import { currentMemberId, currentSession } from "@/lib/auth/currentSession";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { fetchProfile, renameMember, updateProfile, type ProfileUpdate } from "@/lib/auth/members";
 import { AWAY_DAYS_A_YEAR, setAway } from "@/lib/social/vacation";
 import { PLAYER_SESSION_DAYS, SESSION_COOKIE, sessionCookieOptions, signSession } from "@/lib/auth/session";
@@ -119,7 +119,7 @@ export async function PATCH(request: Request) {
       return refuse(401, "err.signIn", undefined, { headers: NO_STORE });
     }
 
-    const say = await currentSpeaker();
+    const say = await currentTranslations();
     const body = await readJson(request);
     if (body === undefined) return badRequest("err.badJson");
     const parsed = nameSchema.safeParse(body);
@@ -130,11 +130,11 @@ export async function PATCH(request: Request) {
       return refuse(404, "err.me.noAccount", undefined, { headers: NO_STORE });
     }
     const { name, awayFrom, awayUntil, preferences, timeZoneFrom, ageBand, consent, ...rest } = parsed.data;
-    if (consent !== undefined && ageBand === undefined) return NextResponse.json({ error: say.say(AGE_BAND_PROBLEMS.consentAlone) }, { status: 400 });
+    if (consent !== undefined && ageBand === undefined) return NextResponse.json({ error: say(AGE_BAND_PROBLEMS.consentAlone) }, { status: 400 });
     if (ageBand !== undefined) {
       const decision = await ageBandGate(mine, ageBand, consent ?? null);
       if (!decision.ok) {
-        return NextResponse.json({ error: say.say(decision.problem), needsParent: decision.needsParent }, { status: 422, headers: NO_STORE });
+        return NextResponse.json({ error: say(decision.problem), needsParent: decision.needsParent }, { status: 422, headers: NO_STORE });
       }
       await recordAgeBand(mine, ageBand, decision.consent);
     }
@@ -161,7 +161,7 @@ export async function PATCH(request: Request) {
      */
     const bandNow = ageBand ?? (await ageBandOf(mine)).band;
     if (isChild(bandNow) && asksWithheld(profile)) {
-      return NextResponse.json({ error: say.say(CHILD_PROFILE_REFUSAL), reason: "child-withheld" }, { status: 422, headers: NO_STORE });
+      return NextResponse.json({ error: say(CHILD_PROFILE_REFUSAL), reason: "child-withheld" }, { status: 422, headers: NO_STORE });
     }
     /*
      * The zone, and where it came from, both decided before anything is written:

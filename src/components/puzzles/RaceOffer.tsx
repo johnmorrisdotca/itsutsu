@@ -2,8 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BUTTON_BASE, BUTTON_QUIET } from "@/components/ui/ui.constants";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 import { refusalText } from "@/lib/api/refusalText";
@@ -15,7 +14,7 @@ import { refusalText } from "@/lib/api/refusalText";
  * the link. With no buddies it says where they come from.
  */
 export function RaceOffer({ id, buddies, offeredTo }: { id: string; buddies: readonly { id: string; name: string }[]; offeredTo: string | null }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const router = useRouter();
   const hydrated = useHydrated();
   const [chosen, setChosen] = useState(offeredTo ?? buddies[0]?.id ?? "");
@@ -25,7 +24,7 @@ export function RaceOffer({ id, buddies, offeredTo }: { id: string; buddies: rea
   if (buddies.length === 0) {
     return (
       <p className="text-xs text-muted" data-testid="race-offer-none">
-        {say.say("pset.race.offerNone")}
+        {say("pset.race.offerNone")}
       </p>
     );
   }
@@ -46,7 +45,7 @@ export function RaceOffer({ id, buddies, offeredTo }: { id: string; buddies: rea
         router.refresh();
       }
     } catch {
-      setProblem(say.say("pset.race.noReach"));
+      setProblem(say("pset.race.noReach"));
     }
     setSending(false);
   };
@@ -54,7 +53,7 @@ export function RaceOffer({ id, buddies, offeredTo }: { id: string; buddies: rea
   return (
     <div className="flex flex-wrap items-center gap-2 text-sm" data-testid="race-offer" {...readyMark(hydrated)}>
       <label className="flex items-center gap-2">
-        <span className="text-muted">{say.say("pset.race.offerLabel")}</span>
+        <span className="text-muted">{say("pset.race.offerLabel")}</span>
         <select value={chosen} onChange={(event) => setChosen(event.target.value)} className="rounded-md border border-rule bg-paper px-2 py-1" data-testid="race-offer-choose">
           {buddies.map((buddy) => (
             <option key={buddy.id} value={buddy.id}>
@@ -64,7 +63,7 @@ export function RaceOffer({ id, buddies, offeredTo }: { id: string; buddies: rea
         </select>
       </label>
       <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET}`} onClick={offer} disabled={sending || chosen === ""} data-testid="race-offer-send">
-        {say.say(sending ? "pset.race.offering" : offeredTo === null ? "pset.race.offerSeat" : "pset.race.offerInstead")}
+        {say(sending ? "pset.race.offering" : offeredTo === null ? "pset.race.offerSeat" : "pset.race.offerInstead")}
       </button>
       {problem !== null ? <span className="text-shu">{problem}</span> : null}
     </div>

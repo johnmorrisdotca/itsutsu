@@ -1,7 +1,9 @@
-import { dictionaryFor } from "./jaText";
+import { reviewedMessages } from "./messageReview";
 import { describe, expect, it } from "vitest";
 
-import { fill, placeholdersIn, speaker } from "./i18n";
+import { fill } from "./copyFill";
+import { placeholdersIn } from "./messageFiles";
+import { translatorFor } from "./translations";
 
 describe("filling a sentence in", () => {
   it("puts the value where the name is", () => {
@@ -29,16 +31,16 @@ describe("filling a sentence in", () => {
 
 describe("saying something", () => {
   it("says it in English when English is asked for", () => {
-    expect(speaker("en").say("rules.object")).toBe("Objective");
+    expect(translatorFor("en")("rules.object")).toBe("Objective");
   });
 
   it("says it in the reader's language", () => {
-    expect(speaker("ja").say("rules.object")).toBe("目的");
-    expect(speaker("ja").say("rules.play.button")).toBe("遊ぶ →");
+    expect(translatorFor("ja")("rules.object")).toBe("目的");
+    expect(translatorFor("ja")("rules.play.button")).toBe("遊ぶ →");
   });
 
   it("reads the selected dictionary for a newly offered language", () => {
-    expect(speaker("de").say("rules.object")).toBe(dictionaryFor("de")["rules.object"]);
+    expect(translatorFor("de")("rules.object")).toBe(reviewedMessages("de").text["rules.object"]);
   });
 });
 
@@ -49,7 +51,7 @@ describe("saying something", () => {
  */
 describe("LOCALE + JP", () => {
   it("leaves English exactly as it was", () => {
-    expect(speaker("en").pair("nav.players", "対局者")).toEqual({
+    expect(translatorFor("en").pair(translatorFor("en")("nav.players"), "対局者")).toEqual({
       text: "Players",
       kanji: "対局者",
     });
@@ -62,7 +64,7 @@ describe("LOCALE + JP", () => {
    * make.
    */
   it("shows no second copy to a reader of that script", () => {
-    expect(speaker("ja").pair("nav.players", "対局者")).toEqual({
+    expect(translatorFor("ja").pair(translatorFor("ja")("nav.players"), "対局者")).toEqual({
       text: "対局者",
       kanji: null,
     });
@@ -73,17 +75,17 @@ describe("LOCALE + JP", () => {
    * Han scripts stacked is the same redundancy, whichever two.
    */
   it("shows no second copy to a Chinese reader either", () => {
-    expect(speaker("zh-Hans").pair("nav.players", "対局者").kanji).toBeNull();
+    expect(translatorFor("zh-Hans").pair(translatorFor("zh-Hans")("nav.players"), "対局者").kanji).toBeNull();
   });
 
   it("says null rather than an empty string when there is no pairing", () => {
-    expect(speaker("ja").pair("nav.players", "対局者").kanji).not.toBe("");
+    expect(translatorFor("ja").pair(translatorFor("ja")("nav.players"), "対局者").kanji).not.toBe("");
   });
 });
 
 describe("a name, which is nobody's to translate", () => {
   it("leaves the name in Latin script and keeps the kanji", () => {
-    expect(speaker("en").pairName("Gomoku", "五目並べ")).toEqual({
+    expect(translatorFor("en").pairName("Gomoku", "五目並べ")).toEqual({
       text: "Gomoku",
       kanji: "五目並べ",
     });
@@ -96,7 +98,7 @@ describe("a name, which is nobody's to translate", () => {
    * dictionary written.
    */
   it("promotes the kanji to being the name for a Japanese reader", () => {
-    expect(speaker("ja").pairName("Gomoku", "五目並べ")).toEqual({
+    expect(translatorFor("ja").pairName("Gomoku", "五目並べ")).toEqual({
       text: "五目並べ",
       kanji: null,
     });
@@ -109,7 +111,7 @@ describe("a name, which is nobody's to translate", () => {
    * questions forbids.
    */
   it("does not hand Japanese orthography to a Chinese reader", () => {
-    const shown = speaker("zh-Hant").pairName("Gomoku", "五目並べ");
+    const shown = translatorFor("zh-Hant").pairName("Gomoku", "五目並べ");
     expect(shown.text).toBe("Gomoku");
     expect(shown.kanji).toBeNull();
   });
@@ -120,8 +122,8 @@ describe("a name, which is nobody's to translate", () => {
    * same fault as a distance measure answering 0 for "I cannot tell".
    */
   it("says null, not an empty string, for a name with no kanji", () => {
-    expect(speaker("ja").pairName("Hex", "")).toEqual({ text: "Hex", kanji: null });
-    expect(speaker("en").pairName("Hex", "")).toEqual({ text: "Hex", kanji: null });
-    expect(speaker("en").pair("nav.players", "").kanji).toBeNull();
+    expect(translatorFor("ja").pairName("Hex", "")).toEqual({ text: "Hex", kanji: null });
+    expect(translatorFor("en").pairName("Hex", "")).toEqual({ text: "Hex", kanji: null });
+    expect(translatorFor("en").pair(translatorFor("en")("nav.players"), "").kanji).toBeNull();
   });
 });

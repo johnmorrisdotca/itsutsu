@@ -1,8 +1,7 @@
 "use client";
 
 import type { Twist } from "@johnmorrisdotca/suido";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 import { LevelChips } from "./LevelChips";
 import { suidoWords } from "./mazeWords";
@@ -13,7 +12,7 @@ import { suidoWords } from "./mazeWords";
  * place in a block, so the row is the twists alone (`LevelChips`, with the marks and the lesson left out).
  */
 export function SuidoSquaresChips({ twists }: { twists: readonly Twist[] }) {
-  const words = suidoWords(useSpeaker().locale);
+  const words = suidoWords(usePageTranslations().locale);
   return (
     <LevelChips
       prefix="suido"

@@ -16,7 +16,7 @@ import { SeatChoiceSelect, WhereChoice, firstChoices, seatsFillable, useStartTab
 import type { SeatChoice } from "./online/online.types";
 import type { GhostSetUpProps } from "./party.types";
 import { ghostWords, onlineWords, partyScreenWords, seatColourName } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { playerNumberName } from "@/lib/gomoku/seatWords";
 
 const SPEC = PARTY_SPECS.superghost;
@@ -35,7 +35,7 @@ const LANGUAGES: readonly PartyLanguage[] = SPEC.languages ?? [];
  * past the count chosen kept in their place and hidden.
  */
 export function GhostSetUp({ onStart, ready, online }: GhostSetUpProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GHOST_COPY = ghostWords(say.locale);
   const ONLINE_COPY = onlineWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);

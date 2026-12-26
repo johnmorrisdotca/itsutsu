@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "@/components/ui/Link";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 import { STAT_CHIP, STAT_LINK, STAT_STRIP } from "@/components/games/games.constants";
 import type { CasualKind } from "@/lib/casual/casual.types";
@@ -19,19 +19,19 @@ import { setUpPath } from "@/lib/gomoku/slugs";
  * above the card's stretched face, like every other link on a card.
  */
 export function CasualLine({ kind, signedIn }: { kind: CasualKind; signedIn: boolean }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
     <div className={STAT_STRIP} data-testid="casual-line" data-variant={kind}>
       <span className={`${STAT_CHIP} text-muted`}>
-        {say.say("casual.line", { levels: casualLevelsWords(kind, say) })}
+        {say("casual.line", { levels: casualLevelsWords(kind, say) })}
       </span>
       {signedIn ? (
         <Link href={setUpPath(kind)} className={STAT_LINK} data-testid="casual-line-play">
-          {say.say("party.play")}
+          {say("party.play")}
         </Link>
       ) : (
         <Link href="/join" className={STAT_LINK} data-testid="casual-line-join">
-          {say.say("party.joinToPlay")}
+          {say("party.joinToPlay")}
         </Link>
       )}
     </div>

@@ -1,7 +1,8 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
 import { STONES, WIN_REASONS } from "@/lib/gomoku/gomoku.constants";
-import { speaker } from "@/lib/i18n/i18n";
+
 import { RESULT_DRAW_REASONS } from "@/lib/history/gameResult.constants";
 import type { GameResultFacts, ResultReason } from "@/lib/history/gameResult.types";
 
@@ -65,7 +66,7 @@ describe("the reason", () => {
 });
 
 describe("every ending in Japanese", () => {
-  const ja = speaker("ja");
+  const ja = translatorFor("ja");
   const draws: readonly string[] = RESULT_DRAW_REASONS;
 
   it("reads in one language: the headline is the kanji and no sentence keeps an English word", () => {

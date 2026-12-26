@@ -1,12 +1,12 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { wordPoints } from "@/lib/puzzles/hachinosu/code";
 
 /** Words as chips, a four-letter word plain and a longer one showing it is worth more; found words are data, so they can be selected and copied. */
 export function HachinosuWords({ words, testId }: { words: readonly string[]; testId: string }) {
-  const say = useSpeaker();
-  if (words.length === 0) return <p className="text-sm text-muted">{say.say("pword.hachinosu.noWords")}</p>;
+  const say: Translator = useTranslations();
+  if (words.length === 0) return <p className="text-sm text-muted">{say("pword.hachinosu.noWords")}</p>;
   return (
     <ul className="flex flex-wrap gap-1.5 text-sm select-text" data-testid={testId}>
       {words.map((word) => (

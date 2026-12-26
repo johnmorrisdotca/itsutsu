@@ -1,12 +1,13 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
 import { createGame, playMove } from "@/lib/gomoku/engine";
 import { BLOCKED, MOVE_KINDS, RULE_VARIANTS, STONES } from "@/lib/gomoku/gomoku.constants";
 import type { Cell, GameState, Point } from "@/lib/gomoku/gomoku.types";
-import { speaker } from "@/lib/i18n/i18n";
+
 import { passedTurnWords } from "./passedTurn";
 
-const say = speaker("en");
+const say = translatorFor("en");
 
 const p = (row: number, col: number): Point => ({ row, col });
 
@@ -32,7 +33,7 @@ describe("what each board says about a turn that passed itself", () => {
     expect(passedTurnWords(state, STONES.black, say)).toBe("White had no move, so the turn passed back to you.");
     expect(passedTurnWords(state, null, say)).toBe("White had no move, so their turn passed.");
     // A Japanese reader is told the same in Japanese, with the colour as 白 and no English beside it.
-    expect(passedTurnWords(state, null, speaker("ja"))).toBe(speaker("ja").say("game.hadNoMove", { who: "白" }));
+    expect(passedTurnWords(state, null, translatorFor("ja"))).toBe(translatorFor("ja")("game.hadNoMove", { who: "白" }));
   });
 
   it("says nothing after an ordinary move, or a pass somebody chose", () => {

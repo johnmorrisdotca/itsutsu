@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import {
   DEFAULT_SETTINGS,
   DRAW_LIMITS,
@@ -20,7 +21,7 @@ import {
 import type { DrawLimit, Handicap, ObstacleLayout, OpeningRule, Point, RuleVariant, Stone } from "@/lib/gomoku/gomoku.types";
 import { HANDICAP_RULE_DISPLAY, OPENING_DISPLAY } from "@/lib/gomoku/openings.constants";
 import { describeHeadStart } from "@/lib/gomoku/headStartWords";
-import { speaker } from "@/lib/i18n/i18n";
+
 import { replayGame } from "@/lib/gomoku/replay";
 import { startingDiscs } from "@/lib/gomoku/rules/flips";
 import { headStartPieces, komiFor } from "@/lib/gomoku/rules/headStart";
@@ -189,26 +190,30 @@ function handicapLine(handicap: Handicap): string | null {
   return `Handicap on ${STONE_DISPLAY[handicap.stone].label}: ${rules.join(", ")}.`;
 }
 
-/** What the game was played under that no SGF property can hold, in words. */
-function commentFor(game: SgfSource, spec: SgfTypeSpec, unwrittenPasses: number, forfeits: number): string[] {
+/** The English game settings for an export, prepared on the server before the reader downloads it. */
+export function sgfSettings(game: SgfSource): string[] {
   const lines: string[] = [];
-  if (spec.rulesComment !== null) lines.push(spec.rulesComment);
   if (game.opening !== OPENING_RULES.free) {
     const opening = OPENING_DISPLAY[game.opening as OpeningRule];
     lines.push(`Opening: ${opening.label}. ${opening.tagline}`);
   }
   const handicap = handicapLine(game.handicap);
   if (handicap !== null) lines.push(handicap);
-  const headStart = describeHeadStart(game, speaker("en"));
+  const headStart = describeHeadStart(game, translatorFor("en"));
   if (headStart !== null) lines.push(`${headStart}.`);
   if (game.obstacles !== OBSTACLE_LAYOUTS.none) {
     const layout = OBSTACLE_LAYOUT_DISPLAY[game.obstacles as ObstacleLayout];
-    lines.push(`${layout.label}: ${speaker("en").say(layout.description)}`);
+    lines.push(`${layout.label}: ${translatorFor("en")(layout.description)}`);
   }
   if (game.drawLimit !== DRAW_LIMITS.none) {
     const limit = DRAW_LIMIT_DISPLAY[game.drawLimit as DrawLimit];
-    lines.push(`Length: ${limit.label}. ${speaker("en").say(limit.blurb)}`);
+    lines.push(`Length: ${limit.label}. ${translatorFor("en")(limit.blurb)}`);
   }
+  return lines;
+}
+
+function commentFor(spec: SgfTypeSpec, settings: readonly string[], unwrittenPasses: number, forfeits: number): string[] {
+  const lines = spec.rulesComment === null ? [...settings] : [spec.rulesComment, ...settings];
   if (unwrittenPasses > 0) {
     lines.push(
       `${unwrittenPasses} ${unwrittenPasses === 1 ? "turn" : "turns"} went by without a stone. ` +
@@ -251,7 +256,7 @@ function nodeFor(move: GameMove, spec: SgfTypeSpec): string | null {
  * calendar — the caller knows the zone and this does not; a date that is not
  * a whole date leaves DT out rather than writing something date-shaped.
  */
-export function writeSgf(game: SgfSource, playedOn: string | null): SgfWritten {
+export function writeSgf(game: SgfSource, playedOn: string | null, settings?: readonly string[]): SgfWritten {
   const result = checked(game);
   if ("refused" in result) return { kind: "refused", reason: result.refused };
   const { type, spec } = result;
@@ -266,7 +271,7 @@ export function writeSgf(game: SgfSource, playedOn: string | null): SgfWritten {
 
   const unwrittenPasses = spec.passes === "unwritable" ? game.moves.filter((move) => move.kind === MOVE_KINDS.pass).length : 0;
   const forfeits = game.moves.filter((move) => move.kind === MOVE_KINDS.forfeit).length;
-  const comment = commentFor(game, spec, unwrittenPasses, forfeits);
+  const comment = commentFor(spec, settings ?? sgfSettings(game), unwrittenPasses, forfeits);
   if (comment.length > 0) props.push(`GC[${text(comment.join("\n"))}]`);
   if (game.opener === STONES.white) props.push("PL[W]");
 

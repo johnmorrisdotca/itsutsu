@@ -1,8 +1,7 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { useQuery } from "@tanstack/react-query";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import type { Locale } from "@/lib/i18n/i18n.types";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { readerDay } from "@/lib/ui/when";
@@ -49,7 +48,7 @@ export function EmbedStats({
   token: string;
   player: string | null;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const locale = say.locale;
   const query = new URLSearchParams({ token });
   if (player !== null) query.set("player", player);
@@ -81,7 +80,7 @@ export function EmbedStats({
       <p className="flex items-baseline justify-between gap-2">
         <span className="font-mincho text-sm">棋譜</span>
         <span className="text-muted">
-          {say.count("chrome.embed.played", data.totalGames)}
+          {say("chrome.embed.played", { ...countValues(say.locale, data.totalGames) })}
         </span>
       </p>
 
@@ -96,7 +95,7 @@ export function EmbedStats({
             not what the person who embedded it agreed to.
           */}
           — <RecordFigure say={say} record={{ wins: data.player.won, losses: data.player.lost, draws: data.player.drawn }} of={{ here: false }} />{" "}
-          {say.say("chrome.embed.over", { count: say.number(data.player.played) })}
+          {say("chrome.embed.over", { count: say.number(data.player.played) })}
         </p>
       ) : null}
 
@@ -108,10 +107,10 @@ export function EmbedStats({
               className="flex items-baseline justify-between gap-2 text-muted"
             >
               <span className="truncate">
-                {nameOr(game.black, say.say("chrome.embed.black"))} {say.say("chrome.embed.versus")} {nameOr(game.white, say.say("chrome.embed.white"))}
+                {nameOr(game.black, say("chrome.embed.black"))} {say("chrome.embed.versus")} {nameOr(game.white, say("chrome.embed.white"))}
               </span>
               <span className="shrink-0 tabular-nums">
-                {RESULT_PHRASE[game.result] !== undefined ? say.say(RESULT_PHRASE[game.result]) : game.result === "abandoned" ? "—" : game.result} · {game.moveCount} ·{" "}
+                {RESULT_PHRASE[game.result] !== undefined ? say(RESULT_PHRASE[game.result]) : game.result === "abandoned" ? "—" : game.result} · {game.moveCount} ·{" "}
                 {playedOn(game.playedAt, locale)}
               </span>
             </li>

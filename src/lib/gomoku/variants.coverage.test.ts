@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 
@@ -14,7 +15,7 @@ import { VARIANT_COPY_JA } from "../i18n/dictionaries/variants.ja.constants";
 import { OPENING_COPY_JA } from "../i18n/dictionaries/openings.ja.constants";
 import { OPENING_DISPLAY } from "./openings.constants";
 import { variantCopy } from "./variantCopy";
-import { speaker } from "@/lib/i18n/i18n";
+
 import { hasGameImage, hasGameThumb } from "@/lib/learn/images";
 import { rulesPageFor } from "@/lib/learn/rulesPage";
 
@@ -154,7 +155,7 @@ describe("every game is finished, not just playable", () => {
   });
 
   it.each(VARIANTS)("%s reads in Japanese on its rules page, section by section", (variant) => {
-    const ja = speaker("ja");
+    const ja = translatorFor("ja");
     const page = rulesPageFor(variant, ja);
     for (const section of ["object", "board", "play", "house"] as const) {
       expect(page[section].length, `${variant} ${section}`).toBeGreaterThan(0);

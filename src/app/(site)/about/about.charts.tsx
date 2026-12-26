@@ -1,4 +1,4 @@
-import type { Speaker } from "@/lib/i18n/i18n";
+import type { Say } from "@/lib/i18n/messages.types";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { BarChart } from "@/components/about/BarChart";
 import type { BarRow, FigureTone } from "@/components/about/about.types";
@@ -48,11 +48,11 @@ function deciderOf(variant: RuleVariant): Decider {
   return "line";
 }
 
-const howWon = (say: Speaker): BarRow[] =>
+const howWon = (say: Say): BarRow[] =>
   DECIDERS.map((decider) => ({
-    label: say.say(decider.label),
+    label: say(decider.label),
     value: RULE_VARIANT_LIST.filter((variant) => deciderOf(variant) === decider.key).length,
-    note: say.say(decider.note),
+    note: say(decider.note),
     tone: decider.tone,
   }));
 
@@ -66,7 +66,7 @@ const COUNTRIES = [...new Set(RULE_VARIANT_LIST.map((variant) => RULE_VARIANT_DI
 
 const NO_COUNTRY = RULE_VARIANT_LIST.filter((variant) => RULE_VARIANT_DISPLAY[variant].country === undefined).length;
 
-const whereFrom = (say: Speaker): BarRow[] => [
+const whereFrom = (say: Say): BarRow[] => [
   ...COUNTRIES.map(({ code, value }) => ({
     label: (
       <>
@@ -76,7 +76,7 @@ const whereFrom = (say: Speaker): BarRow[] => [
     value,
     tone: code === "JP" ? ("shu" as const) : ("moss" as const),
   })),
-  { label: say.say("about.charts.noCountry"), value: NO_COUNTRY, note: say.say("about.charts.noCountryNote"), tone: "ochre" },
+  { label: say("about.charts.noCountry"), value: NO_COUNTRY, note: say("about.charts.noCountryNote"), tone: "ochre" },
 ];
 
 /** Square boards only: a hexagon counts its cells and a star its points, and neither is an N×N. */
@@ -90,15 +90,15 @@ const BOARDS: BarRow[] = [...new Set(SQUARE.flatMap((variant) => boardSizesFor(v
     tone: size === 15 || size === 19 ? ("ink" as const) : ("moss" as const),
   }));
 
-export const chartsSection = (say: Speaker): AboutSection => ({
+export const chartsSection = (say: Say): AboutSection => ({
   id: "charts",
-  title: say.say("about.charts.title"),
+  title: say("about.charts.title"),
   chapter: ABOUT_CHAPTERS.games,
   kanji: "図表",
   paragraphs: [rich(say, "about.charts.a"), rich(say, "about.charts.b"), rich(say, "about.charts.c")],
   figures: {
-    0: <BarChart rows={howWon(say)} label={say.say("about.charts.wonLabel")} caption={say.say("about.charts.wonCaption", { games: String(RULE_VARIANT_LIST.length) })} />,
-    1: <BarChart rows={whereFrom(say)} label={say.say("about.charts.fromLabel")} caption={say.say("about.charts.fromCaption")} />,
-    2: <BarChart rows={BOARDS} label={say.say("about.charts.boardsLabel")} caption={say.say("about.charts.boardsCaption")} />,
+    0: <BarChart rows={howWon(say)} label={say("about.charts.wonLabel")} caption={say("about.charts.wonCaption", { games: String(RULE_VARIANT_LIST.length) })} />,
+    1: <BarChart rows={whereFrom(say)} label={say("about.charts.fromLabel")} caption={say("about.charts.fromCaption")} />,
+    2: <BarChart rows={BOARDS} label={say("about.charts.boardsLabel")} caption={say("about.charts.boardsCaption")} />,
   },
 });

@@ -1,12 +1,12 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { endsOf, legalPlays, tileWords } from "@johnmorrisdotca/domino";
 
 import { DominoFace } from "./DominoFace";
 import type { TrainHandProps } from "./train.types";
 import { useTileDrag } from "./useTileDrag";
 import { trainWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { seatedName } from "@/lib/party/partyNames";
 
 /** A hand in the order a player sorts one: by the larger end, then the smaller, highest first, so a suit of sixes sits together. */
@@ -37,7 +37,7 @@ function StandingTile({ tile }: { tile: number }) {
  * people it waits under the cover until that player says it is them.
  */
 export function TrainHand({ game, seat, active, chosen, onChoose, onLay, onDragging }: TrainHandProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const TRAIN_COPY = trainWords(say.locale);
   const plays = active ? legalPlays(game) : [];
   const targetsOf = (tile: number) => plays.filter((play) => play.tile === tile).map((play) => play.train);
@@ -60,7 +60,7 @@ export function TrainHand({ game, seat, active, chosen, onChoose, onLay, onDragg
                   lifted ? "-translate-y-1.5 ring-2 ring-moss" : ""
                 } ${active && targets.length === 0 ? "opacity-55" : ""} ${floating?.tile === tile ? "opacity-30" : ""}`}
                 aria-pressed={isChosen}
-                aria-label={!active ? tileWords(tile) : targets.length === 0 ? say.say("party.train.tileNowhere", { tile: tileWords(tile) }) : say.count("party.train.tileGoes", targets.length, { tile: tileWords(tile) })}
+                aria-label={!active ? tileWords(tile) : targets.length === 0 ? say("party.train.tileNowhere", { tile: tileWords(tile) }) : say("party.train.tileGoes", { ...countValues(say.locale, targets.length), tile: tileWords(tile) })}
                 data-testid="train-hand-tile"
                 data-tile={tile}
                 data-targets={active ? targets.length : undefined}

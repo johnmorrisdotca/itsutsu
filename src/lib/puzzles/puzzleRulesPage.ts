@@ -1,5 +1,6 @@
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import { gameArtPath } from "@/lib/gomoku/artwork";
-import { speaker, type Speaker } from "@/lib/i18n/i18n";
 import { DEFAULT_LOCALE, type PhraseKey } from "@/lib/i18n/i18n.constants";
 import { originFor, wikipediaUrl } from "@/lib/learn/origins";
 import type { RulesPage } from "@/lib/learn/rulesPage";
@@ -33,7 +34,7 @@ import type { PuzzleKind } from "./puzzles.types";
  * accents, German's Ä, Ö and Ü, Pop culture's categories. Only on the game's
  * own page; a setting's rules are its game's.
  */
-function settingSections(kind: PuzzleKind, say: Speaker): { id: string; heading: string; kanji: string; lines: string[] }[] {
+function settingSections(kind: PuzzleKind, say: Say): { id: string; heading: string; kanji: string; lines: string[] }[] {
   if (listedGameOf(kind) !== kind) return [];
   const own = puzzleCopy(kind, say.locale);
   return settingsOf(kind)
@@ -49,7 +50,7 @@ function settingSections(kind: PuzzleKind, say: Speaker): { id: string; heading:
     });
 }
 
-export function puzzleRulesPage(kind: PuzzleKind, say: Speaker = speaker(DEFAULT_LOCALE)): RulesPage {
+export function puzzleRulesPage(kind: PuzzleKind, say: Say = translatorFor(DEFAULT_LOCALE)): RulesPage {
   const copy = puzzleCopy(kind, say.locale);
   const spec = PUZZLE_SPECS[kind];
   // A tile game's size is the hand it opens with (`PuzzleSpec.tiles`), not the side of a grid.
@@ -58,7 +59,7 @@ export function puzzleRulesPage(kind: PuzzleKind, say: Speaker = speaker(DEFAULT
   const levels = spec.levels
     .map((level) => withNote(say, levelName(level, say.locale), levelBlurbIn(kind, level, say.locale).toLowerCase()))
     .join(semicolonOf(say));
-  const word = (key: PhraseKey, vars?: Record<string, string>) => say.say(key, vars);
+  const word = (key: PhraseKey, vars?: Record<string, string>) => say(key, vars);
 
   const object = [copy.tagline, copy.rules[0]!];
   const heading = cardSizeWords(say.locale)[kind]?.heading ?? word(kind === "suido" ? "puzzle.rules.boardsYouMake" : "puzzle.rules.sizes");
@@ -126,13 +127,13 @@ export function puzzleRulesPage(kind: PuzzleKind, say: Speaker = speaker(DEFAULT
  * layout's name and how many tiles it holds (`PuzzleSpec.layouts`), or how
  * what a card game's size tiles choose (`CARD_SIZE_WORDS`).
  */
-function sizeText(kind: PuzzleKind, size: number, say: Speaker): string {
+function sizeText(kind: PuzzleKind, size: number, say: Say): string {
   const spec = PUZZLE_SPECS[kind];
   const cards = cardSizeWords(say.locale)[kind];
   if (cards !== undefined) return cards.word(size);
   if (spec.layouts === true) {
     const named = PUZZLE_SIZE_NAMES[kind][size];
-    return say.say("puzzle.rules.layoutSize", { name: named === undefined ? String(size) : say.pairName(named.label, named.kanji).text, count: String(layoutFor(size)?.slots.length ?? 0) });
+    return say("puzzle.rules.layoutSize", { name: named === undefined ? String(size) : say.pairName(named.label, named.kanji).text, count: String(layoutFor(size)?.slots.length ?? 0) });
   }
-  return spec.tiles === true ? say.say("puzzle.rules.tilesInHand", { count: String(size) }) : `${size}×${size}`;
+  return spec.tiles === true ? say("puzzle.rules.tilesInHand", { count: String(size) }) : `${size}×${size}`;
 }

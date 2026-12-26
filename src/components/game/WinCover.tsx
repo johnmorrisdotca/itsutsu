@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useId, useRef, useState, type ReactNode } from "react";
 
 import { RESULT_CARD_TONE } from "@/components/history/resultCard.constants";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
 import Link from "@/components/ui/Link";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG, TAP_HEIGHT } from "@/components/ui/ui.constants";
@@ -35,7 +35,7 @@ import { markOfOutcome } from "./resultMarks";
  * rather than cutting it off.
  */
 export function WinCover({ news, onClose }: { news: WinNews; onClose: () => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const card = useRef<HTMLDivElement | null>(null);
   const heading = useId();
   const tone = RESULT_CARD_TONE[news.tone];

@@ -1,8 +1,7 @@
 "use client";
 
 import { createContext, useContext, useId, type ReactNode, type SelectHTMLAttributes } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 import {
   BUTTON_BASE,
@@ -219,7 +218,7 @@ export function SectionTitle({
   children: ReactNode;
   kanji?: string;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   /*
    * `children` is a node, not a string, so it cannot be swapped for the kanji
    * the way a label can — the heading asks the reader's language instead, and

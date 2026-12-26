@@ -14,7 +14,7 @@ import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 import { CasualBoardClient } from "./CasualBoardClient";
 import { useCasualSave } from "./casualStore";
 import { casualWords } from "@/components/casual/casualWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * A CASUAL GAME'S SET-UP, at /games/<slug>/new: which level, and Start.
@@ -31,7 +31,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * paragraph under Start does not depend on the choice.
  */
 export function CasualSetUp({ kind }: { kind: CasualKind }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const CASUAL_COPY = casualWords(say.locale);
   const hydrated = useHydrated();
   const save = useCasualSave();

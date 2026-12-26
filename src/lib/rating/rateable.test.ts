@@ -1,12 +1,12 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
 import { NO_HANDICAP, NO_HEAD_START, STONES } from "@/lib/gomoku/gomoku.constants";
 import { isHotSeat } from "@/lib/history/liveGame";
 import { gameRatingRefusal, isRateable, ratingImpossible, ratingRefusal } from "./rateable";
 import { RATING_REFUSALS, RATING_REFUSAL_DISPLAY, RATING_REFUSED_WORD } from "./rateable.constants";
-import { speaker } from "@/lib/i18n/i18n";
 
-const say = speaker("en");
+const say = translatorFor("en");
 
 /** A game played straight: what every case below is, unless it says otherwise. */
 const straight = { headStart: NO_HEAD_START, handicap: NO_HANDICAP };
@@ -52,14 +52,14 @@ describe("ratingRefusal", () => {
   it("has a sentence for every refusal, so none can be shown as a blank", () => {
     for (const refusal of Object.values(RATING_REFUSALS)) {
       const display = RATING_REFUSAL_DISPLAY[refusal];
-      expect(say.say(display.playing).length).toBeGreaterThan(0);
-      expect(say.say(display.filed).length).toBeGreaterThan(0);
+      expect(say(display.playing).length).toBeGreaterThan(0);
+      expect(say(display.filed).length).toBeGreaterThan(0);
       expect(display.kanji.length).toBeGreaterThan(0);
-      expect(say.say(display.sentence).length).toBeGreaterThan(20);
+      expect(say(display.sentence).length).toBeGreaterThan(20);
       // And a short form, for the settings line and the row that used to read
       // "Rated" off the column beneath a notice saying it would not count.
-      expect(say.say(display.short).startsWith(say.say(RATING_REFUSED_WORD)), refusal).toBe(true);
-      expect(say.say(display.short).length, refusal).toBeGreaterThan(say.say(RATING_REFUSED_WORD).length);
+      expect(say(display.short).startsWith(say(RATING_REFUSED_WORD)), refusal).toBe(true);
+      expect(say(display.short).length, refusal).toBeGreaterThan(say(RATING_REFUSED_WORD).length);
     }
   });
 });

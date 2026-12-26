@@ -6,7 +6,7 @@ import { useCallback, useRef, useState } from "react";
 import { useQueryClient } from "@tanstack/react-query";
 
 import { gameCopy } from "@/components/game/game.constants";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { MINE_PATH } from "@/components/mine/mine.constants";
 import type { Asking } from "@/components/ui/ui.types";
 import { botInSeat } from "@/lib/bots/bots";
@@ -54,7 +54,7 @@ import { advanceHold, NOTHING_HELD, type AdvanceHold } from "./advanceHold";
 type Onward = { after: GameDetail; seat: Stone };
 
 export function useAdvanceToNextGame(afterMove: AfterMove = AFTER_MOVE.nextWaiting) {
-  const GAME_COPY = gameCopy(useSpeaker());
+  const GAME_COPY = gameCopy(usePageTranslations());
   const router = useRouter();
   const queryClient = useQueryClient();
   const [nowhereToGo, setNowhereToGo] = useState(false);

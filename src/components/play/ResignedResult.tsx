@@ -2,8 +2,7 @@
 
 import { PANEL_CLASS } from "@/components/ui/ui.constants";
 import { resignedBy, resignWinners } from "@/lib/party/resign";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 import { gameEndingCopy } from "./gameEnding.constants";
 
@@ -14,7 +13,7 @@ import { gameEndingCopy } from "./gameEnding.constants";
  * engine's own ending line says how its game is won, which this was not.
  */
 export function ResignedResult({ game, seats, nameOf }: { game: object; seats: number; nameOf: (seat: number) => string }) {
-  const GAME_ENDING_COPY = gameEndingCopy(useSpeaker());
+  const GAME_ENDING_COPY = gameEndingCopy(usePageTranslations());
   const resigned = resignedBy(game);
   if (resigned === null) return null;
   const winners = resignWinners(seats, resigned).map(nameOf);

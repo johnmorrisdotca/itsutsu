@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { playPath } from "@/lib/gomoku/slugs";
 import { puzzleQuery } from "@/lib/puzzles/puzzleAddress";
 import { tobiishiGoalOf, tobiishiPackOf, tobiishiRefOf } from "@/lib/puzzles/tobiishi/levels";
@@ -41,7 +40,7 @@ export function TobiishiLevelPicker({
   chosen: number;
   onChoose: (level: number) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const count = tobiishiLevelCount(size);
   return (
     <LevelPicker

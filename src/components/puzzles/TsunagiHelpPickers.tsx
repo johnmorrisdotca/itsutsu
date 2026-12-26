@@ -1,9 +1,8 @@
 "use client";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT, PICK_WORD_CHIP } from "@/components/live/picker.constants";
-
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 
 import type { TsunagiCheatsChoice, TsunagiExplosionsChoice } from "./puzzles.constants";
@@ -37,12 +36,12 @@ export function TsunagiHelpPickers({
   cheats: TsunagiCheatsChoice;
   onCheats: (next: TsunagiCheatsChoice) => void;
 }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   return (
     <div className="flex flex-col gap-2" data-testid="tsunagi-help">
       <div className="flex flex-col gap-1">
-        <span className="text-xs text-muted">{say.say("pmaze.tsunagi.explosionsLegend")}</span>
-        <div className="flex gap-1.5" role="radiogroup" aria-label={say.say("pmaze.tsunagi.explosionsAria")} data-testid="tsunagi-explosions">
+        <span className="text-xs text-muted">{say("pmaze.tsunagi.explosionsLegend")}</span>
+        <div className="flex gap-1.5" role="radiogroup" aria-label={say("pmaze.tsunagi.explosionsAria")} data-testid="tsunagi-explosions">
           {EXPLOSIONS.map((each) => (
             <button
               key={each.choice}
@@ -53,12 +52,12 @@ export function TsunagiHelpPickers({
               onClick={() => onExplosions(each.choice)}
               data-testid={`tsunagi-explosions-${each.choice}`}
             >
-              <Paired en={say.say(each.label)} kanji={each.kanji} kanjiClassName="opacity-70" inReadersLanguage />
+              <Paired en={say(each.label)} kanji={each.kanji} kanjiClassName="opacity-70" inReadersLanguage />
             </button>
           ))}
         </div>
       </div>
-      <div className="flex gap-1.5" role="radiogroup" aria-label={say.say("pmaze.tsunagi.cheatingAria")} data-testid="tsunagi-cheats">
+      <div className="flex gap-1.5" role="radiogroup" aria-label={say("pmaze.tsunagi.cheatingAria")} data-testid="tsunagi-cheats">
         {CHEATS.map((each) => (
           <button
             key={each.choice}
@@ -69,13 +68,13 @@ export function TsunagiHelpPickers({
             onClick={() => onCheats(each.choice)}
             data-testid={`tsunagi-cheats-${each.choice}`}
           >
-            <Paired en={say.say(each.label)} kanji={each.kanji} kanjiClassName="opacity-70" inReadersLanguage />
+            <Paired en={say(each.label)} kanji={each.kanji} kanjiClassName="opacity-70" inReadersLanguage />
           </button>
         ))}
       </div>
       {explosions === "on" && cheats === "off" ? null : (
         <p className="text-xs text-muted" data-testid="tsunagi-help-costs">
-          {say.say(costKey(explosions, cheats))}
+          {say(costKey(explosions, cheats))}
         </p>
       )}
     </div>

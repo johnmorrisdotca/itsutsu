@@ -1,5 +1,5 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import type { VariantCopy } from "../gomoku/variants.constants";
-import { speaker } from "../i18n/i18n";
 import type { Locale } from "../i18n/i18n.types";
 
 import { HOUSEKI_KANJI } from "./houseki.constants";
@@ -33,14 +33,14 @@ export function housekiCopy(kind: HousekiKind, locale: Locale): VariantCopy {
   const key = `${kind}:${locale}`;
   const made = MADE.get(key);
   if (made !== undefined) return made;
-  const say = speaker(locale);
+  const say = translatorFor(locale);
   const copy: VariantCopy = {
     label: HOUSEKI_LABEL[kind],
     kanji: HOUSEKI_KANJI[kind],
-    tagline: say.say(COPY_KEYS[kind].tagline),
-    origin: say.say(COPY_KEYS[kind].origin),
-    rules: COPY_KEYS[kind].rules.map((key) => say.say(key)),
-    board: say.say(COPY_KEYS[kind].board),
+    tagline: say(COPY_KEYS[kind].tagline),
+    origin: say(COPY_KEYS[kind].origin),
+    rules: COPY_KEYS[kind].rules.map((key) => say(key)),
+    board: say(COPY_KEYS[kind].board),
   };
   MADE.set(key, copy);
   return copy;

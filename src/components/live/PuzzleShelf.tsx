@@ -1,6 +1,6 @@
 import { listedGameOf } from "@/lib/catalogue/gameSettings";
 import { GameThumb } from "@/components/games/GameThumb";
-import { useLocale, useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useLocale, usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { OneName } from "@/components/i18n/OneName";
 import { gameCopyFor, isPuzzleKind } from "@/lib/catalogue/gameKeys";
 import { familyBlurb } from "@/lib/gomoku/familyCopy";
@@ -38,7 +38,7 @@ export function PuzzleShelf({
   disabled: boolean;
 }) {
   const locale = useLocale();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
     <>
       <span className="min-h-[3lh] text-xs leading-snug text-muted md:max-lg:min-h-0" data-testid="set-up-family-blurb">

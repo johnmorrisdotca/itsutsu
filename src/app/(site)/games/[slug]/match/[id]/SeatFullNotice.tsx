@@ -3,8 +3,7 @@ import Link from "@/components/ui/Link";
 import { currentMemberId } from "@/lib/auth/currentSession";
 import { ACTIVE_GAME_LIMIT, activeGameCount } from "@/lib/history/activeGames";
 import { SEATED_LIVE_PATH } from "@/lib/history/myFinished";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import { weave } from "@/lib/i18n/weave";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
 /**
  * Why a seat link did not seat you, on the page it sent you to.
@@ -26,7 +25,7 @@ export async function SeatFullNotice({ shown }: { shown: boolean }) {
    * so the page would be quoting them back their own guess. One extra count,
    * only ever on this path.
    */
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const mine = await currentMemberId();
   const held = mine === null ? null : await activeGameCount(mine);
   return (
@@ -35,9 +34,9 @@ export async function SeatFullNotice({ shown }: { shown: boolean }) {
       role="status"
       data-testid="seat-full-notice"
     >
-      <strong className="font-semibold">{say.say("gamepages.seatWaiting")}</strong>{" "}
+      <strong className="font-semibold">{say("gamepages.seatWaiting")}</strong>{" "}
       {held === null ? (
-        <>{say.say("gamepages.seatLimit")}</>
+        <>{say("gamepages.seatLimit")}</>
       ) : (
         <>
           {/*
@@ -53,26 +52,27 @@ export async function SeatFullNotice({ shown }: { shown: boolean }) {
             `seatedLive`, the same where this count reads, and says on the page
             what it was narrowed to.
           */}
-          {weave(say.say("gamepages.seatHeldLine", { limit: String(ACTIVE_GAME_LIMIT) }), {
-            held: (
+          {say.rich("gamepages.seatHeldLine", {
+            limit: String(ACTIVE_GAME_LIMIT),
+            held: () => (
               <Link
                 href={SEATED_LIVE_PATH}
                 className="font-medium underline underline-offset-4"
-                title={say.say("gamepages.heldTitle")}
+                title={say("gamepages.heldTitle")}
                 data-testid="seat-full-held"
               >
-                {say.say(say.form("gamepages.heldLink", held), { count: say.number(held) })}
+                {say("gamepages.heldLink", { quantity: held, count: say.number(held) })}
               </Link>
-            ),
+            )
           })}
         </>
       )}{" "}
-      {weave(say.say("gamepages.seatFinish"), {
-        link: (
+      {say.rich("gamepages.seatFinish", {
+        link: () => (
           <Link href="/play" className="font-medium underline underline-offset-4">
-            {say.say("gamepages.yourGames")}
+            {say("gamepages.yourGames")}
           </Link>
-        ),
+        )
       })}
     </p>
   );

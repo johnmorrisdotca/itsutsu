@@ -22,7 +22,7 @@ import { KumimojiTiles } from "@/components/puzzles/KumimojiTiles";
 import { SuidoPieceGuideLazy } from "@/components/puzzles/SuidoPieceGuideLazy";
 import { TenkaWorldTable } from "@/components/party/tenka/TenkaWorldTable";
 import { PARTY_KINDS } from "@/lib/party/party.constants";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import type { Paired } from "@/lib/i18n/i18n.types";
 import { rulesPageFor } from "@/lib/learn/rulesPage";
 import { cubeGuideCopy } from "@/lib/learn/cubeMethod";
@@ -32,7 +32,7 @@ import { titleWithKanji } from "@/components/games/pageTitles";
 
 export async function generateMetadata({ params }: PageProps<"/games/[slug]/rules">): Promise<Metadata> {
   const { slug } = await params;
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const copy = gameCopyOf(variantFor(slug) ?? puzzleFor(slug) ?? partyKindFor(slug) ?? casualKindFor(slug) ?? housekiKindFor(slug) ?? "", say.locale);
   const rules = titleWithKanji(say, "gamepages.rules", "規則");
   return { title: copy === null ? rules : `${copy.label} · ${rules}` };
@@ -104,7 +104,7 @@ async function RulesPage({ params }: PageProps<"/games/[slug]/rules">) {
   const variant = puzzle === null && party === null && casual === null && houseki === null ? variantFor(slug) : null;
   if (puzzle === null && party === null && casual === null && houseki === null && variant === null) notFound();
   const key = puzzle ?? party ?? casual ?? houseki ?? variant!;
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const page = puzzle !== null ? puzzleRulesPage(puzzle, say) : party !== null ? partyRulesPage(party, say) : casual !== null ? casualRulesPage(casual, say) : houseki !== null ? housekiRulesPage(houseki, say) : rulesPageFor(variant!, say);
   // A game's strategy guides; the cube's method, which is a guide of its own (`/learn/cube`).
   const guides =
@@ -119,8 +119,8 @@ async function RulesPage({ params }: PageProps<"/games/[slug]/rules">) {
    * kanji beside it, so a Japanese reader is shown that and nothing after it.
    */
   const name = say.pairName(page.title, page.kanji);
-  const played = say.pair("rules.everyGamePlayed", "棋譜", { game: name.text });
-  const learn = say.pair("rules.learn", "学び");
+  const played = say.pair(say("rules.everyGamePlayed", { game: name.text }), "棋譜");
+  const learn = say.pair(say("rules.learn"), "学び");
 
   return (
     <Page>
@@ -158,10 +158,10 @@ async function RulesPage({ params }: PageProps<"/games/[slug]/rules">) {
                   room with one exit that is locked.
                 */}
                 <GameTrail
-                  root={say.say("nav.games")}
+                  root={say("nav.games")}
                   rootTestId="rules-to-games"
                   game={{ label: name.text, href: gamePath(key), testId: "rules-up" }}
-                  steps={[{ label: say.say("nav.rules") }]}
+                  steps={[{ label: say("nav.rules") }]}
                 />
               </>
             }
@@ -178,7 +178,7 @@ async function RulesPage({ params }: PageProps<"/games/[slug]/rules">) {
                 <span
                   className="mr-1.5 not-italic"
                   aria-hidden="true"
-                  title={say.say("rules.from", { country: page.from.country })}
+                  title={say("rules.from", { country: page.from.country })}
                   data-testid="origin-flag"
                   data-country={page.from.code}
                 >
@@ -189,7 +189,7 @@ async function RulesPage({ params }: PageProps<"/games/[slug]/rules">) {
             </p>
             {page.inspiredBy !== undefined ? (
               <p className="text-xs text-muted" data-testid="inspired-by">
-                {say.say("rules.inspiredBy", { name: page.inspiredBy })}
+                {say("rules.inspiredBy", { name: page.inspiredBy })}
               </p>
             ) : null}
             {/*
@@ -198,15 +198,15 @@ async function RulesPage({ params }: PageProps<"/games/[slug]/rules">) {
             */}
             {page.alsoKnownAs.length > 0 ? (
               <p className="text-xs text-muted" data-testid="also-known-as">
-                {say.say("rules.alsoKnownAs", { names: page.alsoKnownAs.join(", ") })}
+                {say("rules.alsoKnownAs", { names: page.alsoKnownAs.join(", ") })}
               </p>
             ) : null}
           </PageTitle>
         <article className={`${PANEL_CLASS} flex min-w-0 flex-1 flex-col gap-6`} data-testid="rules-page">
-          <Part heading={say.pair("rules.object", "目的")} lines={page.object} />
-          <Part heading={say.pair("rules.board", "盤")} lines={page.board} />
-          <Part heading={say.pair("rules.play", "手順")} lines={page.play} />
-          <Part heading={say.pair("rules.house", "細則")} lines={page.house} />
+          <Part heading={say.pair(say("rules.object"), "目的")} lines={page.object} />
+          <Part heading={say.pair(say("rules.board"), "盤")} lines={page.board} />
+          <Part heading={say.pair(say("rules.play.title"), "手順")} lines={page.play} />
+          <Part heading={say.pair(say("rules.house"), "細則")} lines={page.house} />
           {/* A Gomoji's other languages and word lists, a section each, on the one rules page the one game has (`gameSettings.ts`). */}
           {(page.settings ?? []).map((setting) => (
             <div key={setting.id} id={setting.id} data-testid="rules-setting">
@@ -245,7 +245,7 @@ async function RulesPage({ params }: PageProps<"/games/[slug]/rules">) {
                 className="text-xs text-muted underline-offset-2 hover:underline"
                 data-testid="wikipedia-link"
               >
-                {say.say("rules.wikipedia", { game: name.text })}
+                {say("rules.wikipedia", { game: name.text })}
               </a>
             ) : null}
           </p>
@@ -275,12 +275,12 @@ async function RulesPage({ params }: PageProps<"/games/[slug]/rules">) {
             {/* eslint-disable-next-line @next/next/no-img-element -- a static screenshot with no need of optimisation */}
             <img
               src={page.image}
-              alt={say.say("rules.imageAlt", { game: name.text })}
+              alt={say("rules.imageAlt", { game: name.text })}
               className="w-full rounded-lg"
             />
             {/* The one big Play, under the picture, as on the game's page; see `PlayButton`. */}
             {/* A party game is set up at its table, the one way to play it; every other game at its set-up. */}
-            <PlayButton href={party !== null ? passAndPlayPath(party) : setUpPath(key)} testId="rules-play" label={say.say("rules.play.button")} />
+            <PlayButton href={party !== null ? passAndPlayPath(party) : setUpPath(key)} testId="rules-play" label={say("rules.play.button")} />
           </figure>
           {guides.length > 0 ? (
             <section className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="rules-learn">

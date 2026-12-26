@@ -7,7 +7,7 @@ import { useHydrated } from "@/lib/ui/hydrated";
 
 import { useKeptSugoroku } from "./sugorokuStore";
 import { sugorokuScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * THE PLAY BUTTON on a game's own page and its rules page, under the picture as
@@ -16,7 +16,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * (`GameInProgressOffer`).
  */
 export function SugorokuOffer({ kind, href }: { kind: SugorokuKind; href: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const SUGOROKU_COPY = sugorokuScreenWords(say.locale);
   const hydrated = useHydrated();
   const [table, keep] = useKeptSugoroku(kind);

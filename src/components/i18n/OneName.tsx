@@ -1,6 +1,6 @@
 "use client";
 
-import { useSpeaker } from "./LocaleProvider";
+import { usePageTranslations } from "./LocaleProvider";
 
 /**
  * A name in ONE language, on one line — the words under a picture.
@@ -26,7 +26,7 @@ import { useSpeaker } from "./LocaleProvider";
  * is still one language.
  */
 export function OneName({ en, kanji, className = "", wrap = false }: { en: string; kanji: string; className?: string; wrap?: boolean }) {
-  const text = useSpeaker().pairName(en, kanji).text;
+  const text = usePageTranslations().pairName(en, kanji).text;
   const script = text === kanji && kanji !== "" ? "font-mincho" : "";
   return <span className={`${wrap ? "whitespace-normal" : "whitespace-nowrap"} ${script} ${className}`.trim()}>{text}</span>;
 }

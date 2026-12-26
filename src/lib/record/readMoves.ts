@@ -1,5 +1,7 @@
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import { COLUMN_LETTERS } from "@/lib/gomoku/board.constants";
-import { speaker, type Speaker } from "@/lib/i18n/i18n";
+
 import { SGF_POINT_LETTERS } from "./sgf.constants";
 import type { Point } from "@/lib/gomoku/gomoku.types";
 
@@ -133,7 +135,7 @@ function pointOfCoordinate(column: number, row: number, size: number): Point | n
  * `H8 K10`, `h8k10`, `8,8`. A column letter and a row number, or two numbers
  * separated by anything that is not a digit.
  */
-function readCoordinates(text: string, size: number, say: Speaker): MovesRead {
+function readCoordinates(text: string, size: number, say: Say): MovesRead {
   const points: Point[] = [];
   const words = digitsFixed(text).match(/[A-Za-z]\s?\d{1,2}|\d{1,2}\s*[,.\-x]\s*\d{1,2}/g) ?? [];
   // Whatever is left once the moves are taken out: if it is not punctuation, it is a word nobody read.
@@ -155,12 +157,12 @@ function readCoordinates(text: string, size: number, say: Speaker): MovesRead {
   return {
     points,
     format: MOVE_FORMATS.coordinates,
-    problem: rest === "" ? null : say.say("readmoves.unreadable", { text: rest.slice(0, 12) }),
+    problem: rest === "" ? null : say("readmoves.unreadable", { text: rest.slice(0, 12) }),
   };
 }
 
 /** `f5d6c3` — two characters a square, run together, as Othello is published. */
-function readSquares(text: string, size: number, say: Speaker): MovesRead {
+function readSquares(text: string, size: number, say: Say): MovesRead {
   const bare = digitsFixed(text).replace(/[\s,;.]/g, "");
   if (!/^(?:[A-Za-z]\d){2,}$/.test(bare)) return { points: [], format: null, problem: null };
   const points: Point[] = [];
@@ -180,14 +182,14 @@ function readSquares(text: string, size: number, say: Speaker): MovesRead {
  * An empty pair — `B[]` — is a pass, which this reader refuses rather than
  * guesses at, because a pass is a turn and this returns points.
  */
-function readSgf(text: string, size: number, say: Speaker): MovesRead {
+function readSgf(text: string, size: number, say: Say): MovesRead {
   const nodes = text.match(/;\s*[BW]\s*\[[^\]]*\]/gi) ?? [];
   if (nodes.length === 0) return { points: [], format: null, problem: null };
   const points: Point[] = [];
   for (const node of nodes) {
     const inside = /\[([^\]]*)\]/.exec(node)?.[1]?.trim() ?? "";
     if (inside === "" || inside === "tt") {
-      return { points, format: MOVE_FORMATS.sgf, problem: say.say("readmoves.pass") };
+      return { points, format: MOVE_FORMATS.sgf, problem: say("readmoves.pass") };
     }
     const col = SGF_POINT_LETTERS.indexOf(inside[0] ?? "");
     const row = SGF_POINT_LETTERS.indexOf(inside[1] ?? "");
@@ -217,7 +219,7 @@ function readSgf(text: string, size: number, say: Speaker): MovesRead {
  * is left alone, because the reader was told which site it is and the squares
  * are the only thing in the paste written in that site's case.
  */
-function readSite(text: string, size: number, say: Speaker, format: MoveFormat, square: RegExp, fromTop: boolean): MovesRead {
+function readSite(text: string, size: number, say: Say, format: MoveFormat, square: RegExp, fromTop: boolean): MovesRead {
   const points: Point[] = [];
   for (const [word, letter, digits] of text.matchAll(square)) {
     const col = letter!.toLowerCase().charCodeAt(0) - "a".charCodeAt(0);
@@ -249,11 +251,11 @@ export function siteOf(text: string): MoveFormat | null {
 }
 
 /** The same sentence wherever a move lands outside the board, so one wording is read twice. */
-function offBoard(word: string, size: number, say: Speaker): string {
-  return say.say("readmoves.offBoard", { word, size: String(size) });
+function offBoard(word: string, size: number, say: Say): string {
+  return say("readmoves.offBoard", { word, size: String(size) });
 }
 
-const READERS: Record<MoveFormat, (text: string, size: number, say: Speaker) => MovesRead> = {
+const READERS: Record<MoveFormat, (text: string, size: number, say: Say) => MovesRead> = {
   [MOVE_FORMATS.coordinates]: readCoordinates,
   [MOVE_FORMATS.squares]: readSquares,
   [MOVE_FORMATS.sgf]: readSgf,
@@ -269,7 +271,7 @@ const READERS: Record<MoveFormat, (text: string, size: number, say: Speaker) => 
  * format the list was never in. Only when every reader has come up empty is
  * the list reported as unreadable, once, in one sentence.
  */
-export function readMoves(text: string, size: number, formats: readonly MoveFormat[], say: Speaker = speaker("en")): MovesRead {
+export function readMoves(text: string, size: number, formats: readonly MoveFormat[], say: Say = translatorFor("en")): MovesRead {
   const tidied = tidy(text);
   if (tidied === "") return { points: [], format: null, problem: null };
   for (const format of formats) {
@@ -281,6 +283,6 @@ export function readMoves(text: string, size: number, formats: readonly MoveForm
   return {
     points: [],
     format: null,
-    problem: say.say("readmoves.nothing"),
+    problem: say("readmoves.nothing"),
   };
 }

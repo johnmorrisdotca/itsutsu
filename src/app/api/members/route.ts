@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { NextResponse } from "next/server";
 import { z } from "zod";
 
@@ -12,7 +13,6 @@ import { countMembers, listMembers, memberSummaryFor, setBanned } from "@/lib/au
 import { MEMBER_KINDS } from "@/lib/auth/memberKind";
 import { overLimit, RATE_LIMITS } from "@/lib/api/rateLimit";
 import { DEFAULT_LOCALE } from "@/lib/i18n/i18n.constants";
-import { speaker } from "@/lib/i18n/i18n";
 
 /** How many rows the operator's list carries at once. */
 const MEMBERS_SHOWN = 200;
@@ -118,7 +118,7 @@ export async function PATCH(request: Request) {
       const target = await memberSummaryFor(parsed.data.id);
       if (target === null) return operatorRefusal(404, "No such member.");
       const decision = await ageBandGate(parsed.data.id, parsed.data.ageBand, parsed.data.consent ?? null);
-      if (!decision.ok) return operatorRefusal(400, speaker(DEFAULT_LOCALE).say(decision.problem));
+      if (!decision.ok) return operatorRefusal(400, translatorFor(DEFAULT_LOCALE)(decision.problem));
       // Logged in the same transaction as the band: the band before and after, never the parent's name.
       await recordAgeBand(parsed.data.id, parsed.data.ageBand, decision.consent, { actor: operatorActor(me), before: target.ageBand });
       return NextResponse.json(await memberSummaryFor(parsed.data.id), { headers: NO_STORE });

@@ -3,13 +3,13 @@ import type { ReactNode } from "react";
 import { currentLocale } from "@/lib/i18n/currentLocale";
 import { pageWords } from "@/lib/i18n/pageWords";
 
-import { AddWords } from "./AddWords";
+import { AddWords } from "./LocaleProvider";
 
-/** The words one top folder of `app` needs on top of every page's, for a reader of another language than English. */
+/** The words one top folder of `app` needs on top of every page's, for the reader’s language. */
 export async function PageWords({ section, children }: { section: string; children: ReactNode }) {
   const locale = await currentLocale();
   return (
-    <AddWords locale={locale} text={locale === "en" ? undefined : pageWords(locale, section)}>
+    <AddWords locale={locale} text={pageWords(locale, section)}>
       {children}
     </AddWords>
   );

@@ -1,8 +1,8 @@
 "use client";
 
 import type { ReactNode } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { MosaicDialog } from "@/components/history/MosaicDialog";
 import { VARIANT_SPECS } from "@/lib/gomoku/gomoku.constants";
 import { RULE_VARIANT_DISPLAY } from "@/lib/gomoku/variants.constants";
@@ -21,7 +21,7 @@ import { MOSAIC_COPY } from "@/lib/record/mosaic.constants";
  * one of them is wanted, and nothing on the server ever.
  */
 export function FamousMosaic({ game, thumb }: { game: FamousGame; thumb: ReactNode }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   const count = game.moves.split(" ").filter((token) => token !== "").length;
   return (
     <MosaicDialog
@@ -31,20 +31,20 @@ export function FamousMosaic({ game, thumb }: { game: FamousGame; thumb: ReactNo
       size={game.size}
       grid={VARIANT_SPECS[game.variant].grid}
       title={() => ({
-        name: `${game.black} ${say.say("chrome.famous.versus")} ${game.white}`,
+        name: `${game.black} ${say("chrome.famous.versus")} ${game.white}`,
         details: [
           game.date,
           // A bare number is a round; anything else is printed as the source wrote it.
-          game.round === null ? game.event : `${game.event}, ${/^\d+$/.test(game.round) ? say.say("chrome.famous.round", { round: game.round }) : game.round}`,
+          game.round === null ? game.event : `${game.event}, ${/^\d+$/.test(game.round) ? say("chrome.famous.round", { round: game.round }) : game.round}`,
           ...(game.place === null ? [] : [game.place]),
           `${RULE_VARIANT_DISPLAY[game.variant].label} ${game.size}×${game.size}`,
           game.result,
-          `${say.say("chrome.famous.source")} ${say.say(FAMOUS_SOURCES[game.source].nameKey)}`,
+          `${say("chrome.famous.source")} ${say(FAMOUS_SOURCES[game.source].nameKey)}`,
           MOSAIC_COPY.site,
         ],
       })}
       fileName={`itsutsu-famous-${game.id}.png`}
-      alt={say.say("chrome.famous.mosaicAlt", { black: game.black, white: game.white, event: game.event })}
+      alt={say("chrome.famous.mosaicAlt", { black: game.black, white: game.white, event: game.event })}
       thumb={thumb}
     />
   );

@@ -2,8 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useState, type FormEvent } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
 import { Select, Toggle } from "@/components/ui/Controls";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG, INPUT_CLASS, TAP_HEIGHT } from "@/components/ui/ui.constants";
@@ -35,7 +34,7 @@ import { refusalText } from "@/lib/api/refusalText";
  */
 export function AgeBandForm({ band, consented, place }: AgeBandFormProps) {
   const router = useRouter();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const AGE_COPY = ageCopy(say);
   const hydrated = useHydrated();
   const [editing, setEditing] = useState(band === null);
@@ -79,7 +78,7 @@ export function AgeBandForm({ band, consented, place }: AgeBandFormProps) {
         <span data-testid="age-band-shown">
           {AGE_COPY.shown}{say.sentences(["", ""])}
           <span className="font-medium">
-            {shown === null ? AGE_COPY.unsaid : <Paired en={say.say(shown.label)} kanji={shown.kanji} kanjiClassName="opacity-70" />}
+            {shown === null ? AGE_COPY.unsaid : <Paired en={say(shown.label)} kanji={shown.kanji} kanjiClassName="opacity-70" />}
           </span>
           {consented ? <span className="text-muted"> · {AGE_COPY.consented}</span> : null}
           {saved ? <span className="text-moss"> · {AGE_COPY.saved}</span> : null}
@@ -118,7 +117,7 @@ export function AgeBandForm({ band, consented, place }: AgeBandFormProps) {
                 data-testid="age-band-option"
                 data-band={option}
               >
-                <Paired en={say.say(AGE_BAND_DISPLAY[option].label)} kanji={AGE_BAND_DISPLAY[option].kanji} kanjiClassName="text-xs opacity-70" />
+                <Paired en={say(AGE_BAND_DISPLAY[option].label)} kanji={AGE_BAND_DISPLAY[option].kanji} kanjiClassName="text-xs opacity-70" />
               </button>
             );
           })}
@@ -145,7 +144,7 @@ export function AgeBandForm({ band, consented, place }: AgeBandFormProps) {
             <Select value={relationship} onChange={(event) => setRelationship(event.target.value)} data-testid="age-consent-relationship">
               {PARENT_RELATIONSHIP_LIST.map((option) => (
                 <option key={option} value={option}>
-                  {say.say(PARENT_RELATIONSHIP_DISPLAY[option])}
+                  {say(PARENT_RELATIONSHIP_DISPLAY[option])}
                 </option>
               ))}
             </Select>
@@ -181,7 +180,7 @@ export function AgeBandForm({ band, consented, place }: AgeBandFormProps) {
             }}
             className={`${BUTTON_BASE} ${BUTTON_QUIET} px-3 py-2`}
           >
-            {say.say("mine.cancel")}
+            {say("mine.cancel")}
           </button>
         ) : null}
       </div>

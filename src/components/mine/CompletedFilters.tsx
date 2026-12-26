@@ -7,8 +7,7 @@ import { Field, Select } from "@/components/ui/Controls";
 import { PANEL_CLASS } from "@/components/ui/ui.constants";
 import { completedHref } from "@/lib/history/completedFilter";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { myGamesCopy } from "./mine.copy";
 
 /** What the choices are, read once on the server (`completedChoices`). */
@@ -22,7 +21,7 @@ type Choices = { families: { key: string; title: string }[]; games: { slug: stri
  */
 export function CompletedFilters({ choices, family, game }: { choices: Choices; family: { key: string; title: string } | null; game: { slug: string; label: string } | null }) {
   const router = useRouter();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const copy = myGamesCopy(say).completedFilters;
   const go = (next: { family: string | null; game: string | null }) => router.push(completedHref(next));
   return (

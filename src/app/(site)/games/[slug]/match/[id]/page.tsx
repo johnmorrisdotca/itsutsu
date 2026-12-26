@@ -1,11 +1,11 @@
 import { withWords } from "@/components/i18n/PageWords";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
 import { MatchPage } from "./MatchPage";
 
 export async function generateMetadata() {
   return {
-    title: (await currentSpeaker()).say("gamepages.game"),
+    title: (await currentTranslations())("gamepages.game"),
     // A match page can be reached from a seat link; neither should be indexed.
     robots: { index: false, follow: false },
   };

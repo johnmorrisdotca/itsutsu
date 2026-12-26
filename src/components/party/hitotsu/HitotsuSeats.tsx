@@ -1,9 +1,9 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { MarbleChip } from "../MarbleChip";
 import { HitotsuCardView } from "./HitotsuCardView";
 import { hitotsuScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { ROOM_FOR_THREE_LINES } from "@/components/ui/ui.constants";
 
 /**
@@ -26,7 +26,7 @@ export function HitotsuSeats({
   scores: readonly number[];
   toPlay: number | null;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const HITOTSU_COPY = hitotsuScreenWords(say.locale);
   return (
     <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3" data-testid="hitotsu-seats">
@@ -48,8 +48,8 @@ export function HitotsuSeats({
               <span className="truncate">{names[seat]}</span>
             </span>
             <span className={`text-xs text-muted ${ROOM_FOR_THREE_LINES}`}>
-              {HITOTSU_COPY.cards(counts[seat])} · {say.count("party.hitotsu.points", scores[seat])}
-              {computers[seat] ? ` · ${say.say("party.computerTag")}` : ""}
+              {HITOTSU_COPY.cards(counts[seat])} · {say("party.hitotsu.points", { ...countValues(say.locale, scores[seat]) })}
+              {computers[seat] ? ` · ${say("party.computerTag")}` : ""}
               {counts[seat] === 1 ? <strong className="ml-1 text-shu"> {HITOTSU_COPY.one}</strong> : null}
             </span>
           </span>

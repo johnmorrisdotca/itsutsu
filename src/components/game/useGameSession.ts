@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { isSwapBlocked } from "@/lib/gomoku/analysis";
 import { readAdvantage } from "@/lib/gomoku/advantage";
 import { canPass as engineCanPass, canGrowBoard, canShrinkBoard, canSwapSeats, resign as engineResign, seatToPlay, winOnTime } from "@/lib/gomoku/engine";
@@ -14,7 +15,7 @@ import type { Appearance } from "@/components/board/board.types";
 import {
   DEFAULT_SEAT_NAMES,
   DEFAULT_SESSION_SETTINGS,
-  GAME_COPY,
+  gameCopy,
   HISTORY_MODES,
 } from "./game.constants";
 import { useBoardInput } from "./useBoardInput";
@@ -321,14 +322,16 @@ export function useGameSession(
     [assessment, helpMark, hint, settings],
   );
 
+  const say = usePageTranslations();
   const swapBlockedReason = useMemo(() => {
+    const GAME_COPY = gameCopy(say);
     if (!state.settings.allowSwap) return null;
     if (isSwapBlocked(assessment)) return GAME_COPY.swapUnavailableDecided;
     if (!canSwapSeats(state) && state.moves.length > 0) {
       return GAME_COPY.swapUnavailableSpent;
     }
     return null;
-  }, [assessment, state]);
+  }, [assessment, say, state]);
 
   const session: GameSession = {
     state,

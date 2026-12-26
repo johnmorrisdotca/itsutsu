@@ -1,5 +1,5 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import Link from "@/components/ui/Link";
-
 import { Paired } from "@/components/i18n/Paired";
 
 import { GameCount } from "@/components/games/GameCount";
@@ -14,10 +14,9 @@ import { withoutLevel } from "@/lib/xp/nameTag.types";
 import { XP_BLANK_BECAUSE } from "@/components/players/players.constants";
 import { IpCell, XpCell, championIp, ipHeadTitle } from "@/components/players/recordTrailing";
 import { titleWithKanji } from "@/components/games/pageTitles";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { SITE_NAME } from "@/lib/i18n/siteName";
-import { weave } from "@/lib/i18n/weave";
+
 import { LevelName } from "@/components/xp/LevelName";
 import { PANEL_CLASS, TABLE_SCROLL } from "@/components/ui/ui.constants";
 import { levelShown } from "@/lib/xp/levelShown";
@@ -30,7 +29,7 @@ import { ViewTabs } from "@/components/ui/ViewTabs";
 import { currentTestModeReader } from "@/lib/testMode/testMode";
 
 export async function generateMetadata() {
-  return { title: titleWithKanji(await currentSpeaker(), "players.champions", "名人") };
+  return { title: titleWithKanji(await currentTranslations(), "players.champions", "名人") };
 }
 
 // The standings are read from the database on every request, never at build time.
@@ -39,7 +38,7 @@ export const dynamic = "force-dynamic";
 const HEAD_CLASS = "text-left text-[0.7rem] font-semibold tracking-[0.14em] text-muted uppercase";
 
 /** One game's line: its name, and the player at the top of its ladder. */
-function ChampionRow({ variant, champion, say }: { variant: string; champion: VariantChampion | undefined; say: Speaker }) {
+function ChampionRow({ variant, champion, say }: { variant: string; champion: VariantChampion | undefined; say: Say }) {
   const copy = RULE_VARIANT_DISPLAY[variant as keyof typeof RULE_VARIANT_DISPLAY];
   return (
     <tr className="border-t border-rule" data-testid={`champion-row-${variant}`}>
@@ -54,7 +53,7 @@ function ChampionRow({ variant, champion, say }: { variant: string; champion: Va
       </td>
       {champion === undefined ? (
         <td className="py-1.5 pr-3 text-xs text-muted" colSpan={7}>
-          {say.say("players.champEmpty")}
+          {say("players.champEmpty")}
         </td>
       ) : (
         <>
@@ -105,7 +104,7 @@ function ChampionRow({ variant, champion, say }: { variant: string; champion: Va
               variant={variant}
               pool="people"
               rated="yes"
-              title={say.say("players.champGamesTitle")}
+              title={say("players.champGamesTitle")}
               testId="champion-games"
             />
           </td>
@@ -130,7 +129,7 @@ export default async function ChampionsPage({ searchParams }: PageProps<"/champi
    * table of players carries), each game leading to its own standings. The
    * full table, families and tiers and counts, is `?view=full`.
    */
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const full = (await searchParams).view === "full";
   const champions = await fetchChampions(await currentTestModeReader());
   return (
@@ -141,28 +140,28 @@ export default async function ChampionsPage({ searchParams }: PageProps<"/champi
         with Champions open. The owner, 2026-09-25: "Champions is a direct descendant
         of [Players]… yet there is no tab or link to view the Champs".
       */}
-      <PageTitle title={say.say("nav.players")} kanji="対局者" />
-      <Tabs tabs={PLAYERS_TABS} active="champions" base="/players" label={say.say("players.tabsLabel")} />
+      <PageTitle title={say("nav.players")} kanji="対局者" />
+      <Tabs tabs={PLAYERS_TABS} active="champions" base="/players" label={say("players.tabsLabel")} />
       <section className={`${PANEL_CLASS} flex flex-col gap-4`} data-testid="champions">
         <p className="text-sm text-muted">
-          {weave(say.say("players.champLead"), {
-            link: (
+          {say.rich("players.champLead", {
+            link: () => (
               <Link href="/players/ladder" className="underline underline-offset-4">
-                {say.say("players.ladderWord")}
+                {say("players.ladderWord")}
               </Link>
-            ),
+            )
           })}
         </p>
         {/* Two ways to read the same table: tabs, as every choice of what a page lists is (`ViewTabs`). */}
         <ViewTabs
-          label={say.say("players.champViews")}
+          label={say("players.champViews")}
           testId="champions-views"
           items={(["simple", "full"] as const).map((view) => ({
             key: view,
             href: view === "full" ? "/champions?view=full" : "/champions",
             current: (view === "full") === full,
             testId: `champions-view-${view}`,
-            label: say.say(view === "full" ? "players.viewFull" : "players.viewSimple"),
+            label: say(view === "full" ? "players.viewFull" : "players.viewSimple"),
           }))}
         />
         {full ? null : <SimpleChampions champions={champions} />}
@@ -172,19 +171,19 @@ export default async function ChampionsPage({ searchParams }: PageProps<"/champi
           <table className="w-full text-sm">
             <thead className={HEAD_CLASS}>
               <tr>
-                <th className="py-1 pr-3">{say.say("players.colGame")}</th>
-                <th className="py-1 pr-3">{say.say("players.colChampion")}</th>
-                <th className="py-1 pr-3">{say.say("players.colRating")}</th>
+                <th className="py-1 pr-3">{say("players.colGame")}</th>
+                <th className="py-1 pr-3">{say("players.colChampion")}</th>
+                <th className="py-1 pr-3">{say("players.colRating")}</th>
                 {/* Directly after Rating, where the owner put it on every stats table. */}
-                <th className="py-1 pr-3" title={say.say("points.board.xpTitle", { site: SITE_NAME })}>
-                  {say.say("players.colXp")}
+                <th className="py-1 pr-3" title={say("points.board.xpTitle", { site: SITE_NAME })}>
+                  {say("players.colXp")}
                 </th>
                 <th className="py-1 pr-3" title={ipHeadTitle(say)}>
                   IP
                 </th>
-                <th className="py-1 pr-3">{say.say("players.colTier")}</th>
-                <th className="py-1 pr-3">{say.say("players.colPlayers")}</th>
-                <th className="py-1 pr-3">{say.say("players.colGames")}</th>
+                <th className="py-1 pr-3">{say("players.colTier")}</th>
+                <th className="py-1 pr-3">{say("players.colPlayers")}</th>
+                <th className="py-1 pr-3">{say("players.colGames")}</th>
               </tr>
             </thead>
             {/* The families with a ladder: a puzzle has no champion, so Numbers is not a row here. */}

@@ -1,8 +1,9 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { applyTurn } from "@/lib/gomoku/opponentTurns";
 import { AFTER_MOVE, type AfterMove } from "@/lib/preferences/turnFlow";
 import type { GameState, RuleVariant } from "@/lib/gomoku/gomoku.types";
 import type { BotTurn } from "@/lib/gomoku/opponent.types";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { variantName } from "@/lib/gomoku/variantCopy";
 
 import { liveMoveCopy } from "./live.constants";
@@ -59,7 +60,7 @@ export function pendingMove(state: GameState, turn: BotTurn): PendingMove | null
  * and it names the GAME for "the next similar game", because "the next Pente"
  * is the sentence somebody means.
  */
-export function submitWords(afterMove: AfterMove, variant: RuleVariant, say: Speaker): string {
+export function submitWords(afterMove: AfterMove, variant: RuleVariant, say: Say): string {
   const copy = liveMoveCopy(say);
   if (afterMove === AFTER_MOVE.myGames) return copy.submitToMyGames;
   if (afterMove === AFTER_MOVE.sameGame) return copy.submitToSame(variantName(variant, say));

@@ -1,8 +1,9 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { FigureTable } from "@/components/about/FigureTable";
 import { RatingTiers } from "@/components/about/RatingTiers";
 import { LAST_TEN_SHARE, XpCurve } from "@/components/about/XpCurve";
 import { Paired } from "@/components/i18n/Paired";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { thousands } from "@/lib/ui/thousands";
 import { XP_EVENT_SPECS } from "@/lib/xp/xp.constants";
 import { xpEventCopy } from "@/lib/xp/xpAwardCopy";
@@ -43,9 +44,9 @@ const SAMPLES: readonly XpEventType[] = [
   "yearHere",
 ];
 
-const prices = (say: Speaker) => (
+const prices = (say: Say) => (
   <FigureTable
-    head={[say.say("about.xp.headAward"), say.say("about.xp.headPoints"), say.say("about.xp.headCap"), say.say("about.xp.headFor")]}
+    head={[say("about.xp.headAward"), say("about.xp.headPoints"), say("about.xp.headCap"), say("about.xp.headFor")]}
     rows={SAMPLES.map((type) => {
       const spec = XP_EVENT_SPECS[type];
       const copy = xpEventCopy(type, say.locale);
@@ -60,13 +61,13 @@ const prices = (say: Speaker) => (
         </span>,
       ];
     })}
-    caption={say.say("about.xp.prices")}
+    caption={say("about.xp.prices")}
   />
 );
 
-export const xpSection = (say: Speaker): AboutSection => ({
+export const xpSection = (say: Say): AboutSection => ({
   id: "xp",
-  title: say.say("about.xp.title"),
+  title: say("about.xp.title"),
   chapter: ABOUT_CHAPTERS.numbers,
   kanji: "経験値",
   paragraphs: [

@@ -26,7 +26,7 @@ import { useKeptBlocksParty } from "./partyBlocksStore";
 import { useBlocksHand } from "./useBlocksHand";
 import { PlayingNow } from "@/components/layout/PlayingNow";
 import { blocksWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * BLOCK FIVE FOR FOUR, PASSED ROUND THE TABLE.
@@ -44,7 +44,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * piece (`partyBlocksStore.ts`), and nowhere else.
  */
 export function PartyBlocksGame({ appearance, gameHref, online }: PartyTableGameProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PARTY_BLOCKS_COPY = blocksWords(say.locale);
   const hydrated = useHydrated();
   const [game, keep] = useKeptBlocksParty();

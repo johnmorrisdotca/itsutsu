@@ -1,7 +1,0 @@
-{
-  "phrases": {
-    "handicapoffer.already": { "text": "Ya es una regla de {game} para {colour}.", "back": "Already a rule of {game} for {colour}.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "handicapoffer.twoStones": { "text": "Solo en un juego que coloca dos piedras por turno.", "back": "Only in a game that places two stones a turn.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "handicapoffer.captures": { "text": "Solo en un juego con capturas.", "back": "Only in a game with captures.", "review": { "by": "agent", "on": "2026-12-15" } }
-  }
-}

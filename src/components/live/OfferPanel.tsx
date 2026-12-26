@@ -1,6 +1,6 @@
 import { OfferButtons } from "@/components/mine/OfferButtons";
 import { PANEL_CLASS, SECTION_TITLE } from "@/components/ui/ui.constants";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
 import { offerPanelCopy } from "./live.constants";
 
@@ -34,7 +34,7 @@ export async function OfferPanel({
   who: string;
 }) {
   const mine = side === "to-me";
-  const panel = offerPanelCopy(await currentSpeaker());
+  const panel = offerPanelCopy(await currentTranslations());
   const copy = mine ? panel.toMe : panel.fromMe;
   return (
     <div className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="offer-panel">

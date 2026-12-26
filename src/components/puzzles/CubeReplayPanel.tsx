@@ -3,8 +3,7 @@
 import { useMemo, type CSSProperties, type ReactNode } from "react";
 import { WORDS, fill, moveName, movesNotation, type CubeMove, type KyuubuLanguage } from "@johnmorrisdotca/kyuubu";
 import { KyuubuMoves } from "@johnmorrisdotca/kyuubu/react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BUTTON_BASE, BUTTON_QUIET } from "@/components/ui/ui.constants";
 
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
@@ -53,7 +52,7 @@ export function CubeReplayPanel({
   transport?: ReactNode;
   testId?: string;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const language: KyuubuLanguage = say.locale === "ja" ? "ja" : "en";
   const hydrated = useHydrated();
   const last = each.length;
@@ -73,12 +72,12 @@ export function CubeReplayPanel({
     [each, size, language, last],
   );
   const back = (
-    <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET}`} onClick={() => go(viewing - 1)} disabled={viewing === 0} aria-label={say.say("puzzle.replay.back")} data-testid="cube-replay-back">
+    <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET}`} onClick={() => go(viewing - 1)} disabled={viewing === 0} aria-label={say("puzzle.replay.back")} data-testid="cube-replay-back">
       ‹
     </button>
   );
   const on = (
-    <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET}`} onClick={() => go(viewing + 1)} disabled={viewing === last} aria-label={say.say("puzzle.replay.on")} data-testid="cube-replay-on">
+    <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET}`} onClick={() => go(viewing + 1)} disabled={viewing === last} aria-label={say("puzzle.replay.on")} data-testid="cube-replay-on">
       ›
     </button>
   );
@@ -102,7 +101,7 @@ export function CubeReplayPanel({
           value={viewing}
           onChange={(event) => go(Number(event.target.value))}
           className="min-w-0 flex-1 accent-moss"
-          aria-label={say.say("puzzle.replay.move")}
+          aria-label={say("puzzle.replay.move")}
           data-testid="cube-replay-scrubber"
         />
         {transport === undefined ? on : null}

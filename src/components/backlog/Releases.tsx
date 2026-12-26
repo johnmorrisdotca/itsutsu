@@ -1,6 +1,7 @@
+import { countValues } from "@/lib/i18n/formats";
 import { SECTION_TITLE } from "@/components/ui/ui.constants";
 import { currentRelease, type Release } from "@/lib/backlog/releases";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
 import { ReleaseEntry } from "./ReleaseEntry";
 
@@ -8,11 +9,11 @@ import { ReleaseEntry } from "./ReleaseEntry";
 const SHOWN = 12;
 
 export async function Releases({ releases, current }: { releases: Release[]; current: string }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   if (releases.length === 0) {
     return (
       <p className="text-sm text-muted" data-testid="releases-empty">
-        {say.say("pages.releasesUnreadable")}
+        {say("pages.releasesUnreadable")}
       </p>
     );
   }
@@ -24,7 +25,7 @@ export async function Releases({ releases, current }: { releases: Release[]; cur
 
   return (
     <div className="flex flex-col gap-2" data-testid="releases">
-      <span className={SECTION_TITLE}>{say.count("pages.releases", releases.length)}</span>
+      <span className={SECTION_TITLE}>{say("pages.releases", { ...countValues(say.locale, releases.length) })}</span>
       <ul className="flex flex-col">
         {recent.map((release) => (
           <ReleaseEntry
@@ -37,7 +38,7 @@ export async function Releases({ releases, current }: { releases: Release[]; cur
       </ul>
       {older.length === 0 ? null : (
         <details data-testid="older-releases">
-          <summary className="cursor-pointer text-sm font-medium">{say.say("pages.releasesOlder", { count: say.number(older.length) })}</summary>
+          <summary className="cursor-pointer text-sm font-medium">{say("pages.releasesOlder", { count: say.number(older.length) })}</summary>
           <ul className="flex flex-col pt-2">
             {older.map((release) => (
               <ReleaseEntry

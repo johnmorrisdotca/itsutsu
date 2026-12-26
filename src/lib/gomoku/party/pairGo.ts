@@ -1,10 +1,12 @@
 // Relative: the engine boundary (`boundary.coverage.test.ts`) allows no alias under src/lib/gomoku.
+import type { Say } from "../../i18n/messages.types";
 import { canPass, createGame, passTurn, playMove, resign, scoreArea } from "../engine";
-import type { Speaker } from "../../i18n/i18n";
 
 import { GAME_STATUS, MOVE_KINDS, RULE_VARIANTS, STONES, boardSizesFor } from "../gomoku.constants";
 import type { Point, Stone } from "../gomoku.types";
 import { indexOf, pointOf } from "../rules/board";
+import { stored } from "../../i18n/messageRegistry";
+import { translatorFor } from "../../i18n/translations";
 import { playerNumberName } from "../seatWords";
 import { komiFor } from "../rules/headStart";
 
@@ -63,14 +65,15 @@ function turnOrderOf(stone: Stone, place: PairPlace, opener: Stone): number {
 }
 
 /** One of the four, as the table reads them: the name they gave, or "Player 3" by their place in the order. */
-export function pairPlayer(teams: PairTeams, stone: Stone, place: PairPlace, opener: Stone, say: Speaker): PairPlayer {
+export function pairPlayer(teams: PairTeams, stone: Stone, place: PairPlace, opener: Stone, say?: Say): PairPlayer {
   const turnOrder = turnOrderOf(stone, place, opener);
   const given = cleanPairName(teams[stone][place] ?? "");
-  return { stone, place, turnOrder, name: given === "" ? playerNumberName(say, turnOrder + 1) : given };
+  const name = given || (say === undefined && stored.pairNames?.[turnOrder]) || playerNumberName(say ?? translatorFor("en"), turnOrder + 1);
+  return { stone, place, turnOrder, name };
 }
 
 /** All four, in the order their first turns come. */
-export function pairPlayers(game: PairGoGame, say: Speaker): PairPlayer[] {
+export function pairPlayers(game: PairGoGame, say?: Say): PairPlayer[] {
   return PAIR_SEATS.map(({ stone, place }) => pairPlayer(game.teams, stone, place, game.state.opener, say))
     .sort((a, b) => a.turnOrder - b.turnOrder);
 }
@@ -84,7 +87,7 @@ function turnsTaken(game: PairGoGame, stone: Stone, upTo: number): number {
  * Whose move it is: the colour the engine says is to play, and which of that
  * colour's two players — or null once the game is over.
  */
-export function pairPlayerToMove(game: PairGoGame, say: Speaker): PairPlayer | null {
+export function pairPlayerToMove(game: PairGoGame, say: Say): PairPlayer | null {
   const { state } = game;
   if (state.status !== GAME_STATUS.playing) return null;
   const place = (turnsTaken(game, state.toPlay, state.moves.length) % 2) as PairPlace;
@@ -100,7 +103,7 @@ export function pairTurnToMove(game: PairGoGame): number | null {
 }
 
 /** Who made the move at `index` in the record: the colour that moved, and which of its pair. */
-export function pairPlayerOfMove(game: PairGoGame, index: number, say: Speaker): PairPlayer | null {
+export function pairPlayerOfMove(game: PairGoGame, index: number, say: Say): PairPlayer | null {
   const move = game.state.moves[index];
   if (move === undefined) return null;
   const stone = move.by ?? move.stone;

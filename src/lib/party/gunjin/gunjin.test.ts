@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
 import { boardFeatures } from "@johnmorrisdotca/gunjin/views";
@@ -11,10 +12,9 @@ import { flagWithinReach } from "./gunjinFlag";
 import { GUNJIN_RULES } from "./gunjinRules";
 import { PARTY_SPECS } from "../party.constants";
 import { resignedBy } from "../resign";
-import { speaker } from "../../i18n/i18n";
 
 /** The English speaker: these tests read the English words. */
-const EN = speaker("en");
+const EN = translatorFor("en");
 
 /** A game of this board played to its end (or `most` moves) by a seeded random player, from the arrangements `gunjinMoves` offers. */
 function played(size: number, seed: number, most = 10_000): GunjinGame {

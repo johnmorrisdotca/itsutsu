@@ -3,7 +3,7 @@ import { PageTitle } from "@/components/layout/Headings";
 import { Page } from "@/components/layout/Page";
 import { SectionedDocument, longDate } from "@/components/layout/SectionedDocument";
 import { SiteHeader } from "@/components/layout/SiteHeader";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import { PLAYER_SESSION_DAYS } from "@/lib/auth/session";
 
@@ -11,8 +11,8 @@ import { CONTACT, PRIVACY_CHANGED, PRIVACY_KANJI } from "./privacy.constants";
 import { privacySections } from "./privacy.sections";
 
 export async function generateMetadata() {
-  const say = await currentSpeaker();
-  return { title: say.say("privacy.title"), description: say.say("privacy.subtitle", { site: SITE_NAME }) };
+  const say = await currentTranslations();
+  return { title: say("privacy.title"), description: say("privacy.subtitle", { site: SITE_NAME }) };
 }
 
 /**
@@ -28,15 +28,15 @@ export async function generateMetadata() {
  * opens with the line that says the English version governs (ENJA-11).
  */
 export default async function PrivacyPage() {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   return (
     <Page>
       <SiteHeader />
 
-      <PageTitle title={say.say("privacy.title")} kanji={PRIVACY_KANJI} lead={say.say("privacy.subtitle", { site: SITE_NAME })}>
+      <PageTitle title={say("privacy.title")} kanji={PRIVACY_KANJI} lead={say("privacy.subtitle", { site: SITE_NAME })}>
         <GoverningNote say={say} phrase="privacy.governing" testId="privacy-governing" />
         <p className="text-xs text-muted" data-testid="privacy-changed">
-          {say.say("privacy.lastChanged", { date: longDate(PRIVACY_CHANGED, say.locale) })}
+          {say("privacy.lastChanged", { date: longDate(PRIVACY_CHANGED, say.locale) })}
         </p>
       </PageTitle>
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { openingCopy } from "@/lib/gomoku/openingCopy";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { MOVE_TIME_OPTIONS, TIMEOUT_PENALTIES } from "@/lib/history/moveTime.constants";
 import { SHARED_OPENINGS } from "@/lib/history/sharedOpenings.constants";
 import { describeMoveTime } from "@/lib/history/deadline";
@@ -204,7 +204,7 @@ export function RulesForm({
   /** Choosing a puzzle from the row of families — see `GamePicker`. The set-up screen's own. */
   onPuzzle?: (kind: PuzzleKind | null) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   const SET_UP_COPY = setUpCopy(say);
   const change = (next: Partial<RulesDraft>) => onChange(applyRulesChange(value, next));
@@ -218,7 +218,7 @@ export function RulesForm({
       value={value}
       disabled={disabled}
       showVariant={showVariant}
-      variantLabel={variantLabel ?? say.say("live.sectionRules")}
+      variantLabel={variantLabel ?? say("live.sectionRules")}
       pictures={chooser === RULES_CHOOSERS.pictures}
       preview={preview}
       change={change}
@@ -250,7 +250,7 @@ export function RulesForm({
           onChange={(next) => change({ opening: next })}
         />
       ) : (
-        <Field label={say.say("live.openingLabel")}>
+        <Field label={say("live.openingLabel")}>
           <Select
             value={value.opening}
             disabled={disabled}
@@ -305,8 +305,8 @@ export function RulesForm({
             onChange={(event) => change({ clockMode: event.target.value })}
             data-testid="shared-rules-clock-mode"
           >
-            <option value="move">{say.say("live.clockPerMove")}</option>
-            <option value="game">{say.say("live.clockWholeGame")}</option>
+            <option value="move">{say("live.clockPerMove")}</option>
+            <option value="game">{say("live.clockWholeGame")}</option>
           </Select>
         </Field>
       ) : null}
@@ -332,15 +332,15 @@ export function RulesForm({
           onChange={(rated) => change({ rated })}
         />
       ) : refused !== null ? null : (
-        <Field label={say.say("live.ratingsLabel")}>
+        <Field label={say("live.ratingsLabel")}>
           <Select
             value={value.rated ? "rated" : "friendly"}
             disabled={disabled}
             onChange={(event) => change({ rated: event.target.value === "rated" })}
             data-testid="shared-rules-rated"
           >
-            <option value="rated">{say.say("live.ratedAffects")}</option>
-            <option value="friendly">{say.say("live.ratedNot")}</option>
+            <option value="rated">{say("live.ratedAffects")}</option>
+            <option value="friendly">{say("live.ratedNot")}</option>
           </Select>
         </Field>
       )}

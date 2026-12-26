@@ -1,4 +1,5 @@
-import { speaker, type Speaker } from "../../i18n/i18n";
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import { DEFAULT_LOCALE } from "../../i18n/i18n.constants";
 import type { WordGrid } from "./futago";
 
@@ -37,6 +38,6 @@ export const YOTSUGO_BOARDS = 4;
 export const YOTSUGO_MORE_GUESSES = YOTSUGO_BOARDS - 1;
 
 /** A Yotsugo in its Gomoji's rules, beside the Futago's (`puzzleRulesPage.ts`). */
-export function yotsugoRule(grid: WordGrid, say: Speaker = speaker(DEFAULT_LOCALE)): string {
-  return say.say(grid === "gomojiKana" ? "puzzle.mode.yotsugo.ruleKana" : "puzzle.mode.yotsugo.ruleLetter");
+export function yotsugoRule(grid: WordGrid, say: Say = translatorFor(DEFAULT_LOCALE)): string {
+  return say(grid === "gomojiKana" ? "puzzle.mode.yotsugo.ruleKana" : "puzzle.mode.yotsugo.ruleLetter");
 }

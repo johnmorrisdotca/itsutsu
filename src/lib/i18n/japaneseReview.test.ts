@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import type { DraftedPhrase } from "./dictionaries/ja.drafted.constants";
+import type { DraftedPhrase } from "./messageReview";
 import { awaitsPerson, reviewCounts, reviewLabel, reviewState } from "./japaneseReview";
 
 /**

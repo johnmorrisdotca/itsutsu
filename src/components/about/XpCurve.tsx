@@ -1,4 +1,5 @@
-import type { Speaker } from "@/lib/i18n/i18n";
+import type { Say } from "@/lib/i18n/messages.types";
+
 import { LEVEL_MILESTONES } from "@/lib/xp/levelLadder";
 import { xpLevelName } from "@/lib/xp/levelNames";
 import { XP_LEVELS, xpForLevel } from "@/lib/xp/xpCurve";
@@ -7,7 +8,6 @@ import { thousands } from "@/lib/ui/thousands";
 const WIDTH = 560;
 const HEIGHT = 250;
 const PAD = { left: 52, right: 18, top: 18, bottom: 34 };
-
 
 /** The share of the whole ladder the last ten rungs cost, read from the table. */
 export const LAST_TEN_SHARE = (xpForLevel(XP_LEVELS) - xpForLevel(XP_LEVELS - 10)) / xpForLevel(XP_LEVELS);
@@ -20,7 +20,7 @@ export const LAST_TEN_SHARE = (xpForLevel(XP_LEVELS) - xpForLevel(XP_LEVELS - 10
  * curve is held as a table precisely so it can be retuned, and a picture of
  * last month's curve is the stale-figure fault this page is built to avoid.
  */
-export function XpCurve({ say }: { say: Speaker }) {
+export function XpCurve({ say }: { say: Say }) {
   const top = xpForLevel(XP_LEVELS);
   const plotW = WIDTH - PAD.left - PAD.right;
   const plotH = HEIGHT - PAD.top - PAD.bottom;
@@ -37,7 +37,7 @@ export function XpCurve({ say }: { say: Speaker }) {
         viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
         className="w-full"
         role="img"
-        aria-label={say.say("about.curve.label", { levels: String(XP_LEVELS), top: thousands(top) })}
+        aria-label={say("about.curve.label", { levels: String(XP_LEVELS), top: thousands(top) })}
       >
         {ticks.map((xp) => (
           <g key={xp}>
@@ -81,11 +81,11 @@ export function XpCurve({ say }: { say: Speaker }) {
           );
         })}
         <text x={WIDTH / 2} y={HEIGHT - 4} textAnchor="middle" fontSize={10} fill="var(--muted)">
-          {say.say("about.curve.axis")}
+          {say("about.curve.axis")}
         </text>
       </svg>
       <figcaption className="text-center text-xs leading-relaxed text-muted">
-        {say.say("about.curve.caption", { share: String(Math.round(LAST_TEN_SHARE * 100)), top: thousands(top) })}
+        {say("about.curve.caption", { share: String(Math.round(LAST_TEN_SHARE * 100)), top: thousands(top) })}
       </figcaption>
     </figure>
   );

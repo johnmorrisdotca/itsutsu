@@ -1,8 +1,8 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { gameArtPath } from "@/lib/gomoku/artwork";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { originFor, wikipediaUrl } from "@/lib/learn/origins";
 import type { RulesPage } from "@/lib/learn/rulesPage";
-
 import { partyTable } from "../i18n/partyTables";
 
 import { partyCopy } from "./partyCopy";
@@ -23,13 +23,13 @@ export { partyBoardsWords, partyPlayersWords };
  * itself through `PARTY_TABLE_WORDS`, and the lines built from its spec
  * (`partyOfferedWords.ts`) through phrases.
  */
-export function partyRulesPage(kind: PartyKind, say: Speaker): RulesPage {
+export function partyRulesPage(kind: PartyKind, say: Say): RulesPage {
   const copy = partyCopy(kind, say.locale);
   const words = partyTable(PARTY_TABLE_WORDS, "tableWords", say.locale)[kind];
   const object = [copy.tagline, copy.rules.at(-1) ?? copy.tagline];
-  const board = [say.say("party.rules.played", { words: partyBoardsWords(kind, say), board: copy.board }), say.say("party.rules.forPlayers", { players: partyPlayersWords(kind, say) })];
+  const board = [say("party.rules.played", { words: partyBoardsWords(kind, say), board: copy.board }), say("party.rules.forPlayers", { players: partyPlayersWords(kind, say) })];
   const play = [...copy.rules.slice(0, -1), words.turn];
-  const house = [words.house, ...(words.more ?? []), say.say("party.rules.kept"), say.say("party.rules.never")];
+  const house = [words.house, ...(words.more ?? []), say("party.rules.kept"), say("party.rules.never")];
 
   return {
     variant: kind,

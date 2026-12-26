@@ -1,8 +1,8 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { checkSentence } from "@/lib/puzzles/checkWords";
-import { speaker, type Speaker } from "@/lib/i18n/i18n";
 import { DEFAULT_LOCALE } from "@/lib/i18n/i18n.constants";
 import { useCallback, useEffect, useMemo, useState } from "react";
 
@@ -61,7 +61,7 @@ export function NumberSolve({
   checks?: number | null;
 }) {
   const hydrated = useHydrated();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const { kind, size, seed } = puzzle;
   const opens = useNarrowZoom(COLOSSUS_START_ZOOM);
   // A More or Less code is the cells and then the marks, a Jigsaw's the cells and then the regions, a Towers the cells
@@ -195,7 +195,7 @@ export function NumberSolve({
         />
         </TsunagiViewport>
       </SolvePaused>
-      <PuzzleSteps steps={history.steps} viewing={history.viewing} go={history.go} size={size} say={(value) => (value === 0 ? say.say("pgrid.step.cleared") : symbolOf(value))} />
+      <PuzzleSteps steps={history.steps} viewing={history.viewing} go={history.go} size={size} say={(value) => (value === 0 ? say("pgrid.step.cleared") : symbolOf(value))} />
       {done === null ? (
         <>
           <div className={PUZZLE_KEYS} style={{ gridTemplateColumns: `repeat(${Math.min(size + 1, PUZZLE_KEYS_PER_ROW)}, minmax(0, 1fr))` }} data-testid="puzzle-keys">
@@ -204,7 +204,7 @@ export function NumberSolve({
                 {symbolOf(value)}
               </button>
             ))}
-            <button type="button" className={PUZZLE_KEY} onClick={() => enter(0)} disabled={pausing.paused} aria-label={say.say("pgrid.num.clear")} data-testid="puzzle-key-clear">
+            <button type="button" className={PUZZLE_KEY} onClick={() => enter(0)} disabled={pausing.paused} aria-label={say("pgrid.num.clear")} data-testid="puzzle-key-clear">
               ×
             </button>
           </div>
@@ -221,10 +221,10 @@ export function NumberSolve({
               </span>
             ) : fullNotRight ? (
               <span className="text-sm text-muted" data-testid="puzzle-not-right" aria-live="polite">
-                {say.say("pgrid.num.fullNotRight")}
+                {say("pgrid.num.fullNotRight")}
               </span>
             ) : (
-              <span className="text-sm text-muted">{say.say("pgrid.num.tap")}</span>
+              <span className="text-sm text-muted">{say("pgrid.num.tap")}</span>
             )}
           </div>
         </>
@@ -236,6 +236,6 @@ export function NumberSolve({
 }
 
 /** What Check says: how many are wrong and how many are still empty, never which. */
-export function checkedWords(checked: { wrong: number; empty: number }, say: Speaker = speaker(DEFAULT_LOCALE)): string {
-  return checkSentence(say, "pgrid.check.okFilled", checked.wrong, "pgrid.check.wrongCell", checked.empty > 0 ? say.say("pgrid.check.leftFill", { count: String(checked.empty) }) : null);
+export function checkedWords(checked: { wrong: number; empty: number }, say: Say = translatorFor(DEFAULT_LOCALE)): string {
+  return checkSentence(say, "pgrid.check.okFilled", checked.wrong, "pgrid.check.wrongCell", checked.empty > 0 ? say("pgrid.check.leftFill", { count: String(checked.empty) }) : null);
 }

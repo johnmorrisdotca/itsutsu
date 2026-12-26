@@ -1,5 +1,5 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { GoingCard } from "./GoingCard";
 import { Paired } from "@/components/i18n/Paired";
 import { useState } from "react";
@@ -8,8 +8,8 @@ import { loadSnapshot, type GameSnapshot } from "@/components/game/gameStorage";
 
 import { stoneName } from "@/lib/gomoku/seatWords";
 import { playPath } from "@/lib/gomoku/slugs";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import { weave } from "@/lib/i18n/weave";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
+
 import { myGamesCopy } from "./mine.copy";
 import { GameName } from "@/components/games/GameName";
 
@@ -22,7 +22,7 @@ import { boardWords } from "@/lib/gomoku/boardWords";
  * LocalGameCardClient), so the read happens once, in the initialiser.
  */
 export function LocalGameCard() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const MY_GAMES_COPY = myGamesCopy(say);
   const [snapshot] = useState<GameSnapshot | null>(() => loadSnapshot());
   if (snapshot === null || snapshot.moves.length === 0) return null;
@@ -38,11 +38,7 @@ export function LocalGameCard() {
       testId="local-game"
     >
       <span className="text-sm font-medium">
-        {weave(say.say("mine.cardLocal", {
-          board: boardWords(snapshot.settings.variant, snapshot.settings.size, say),
-          moves: say.count("count.move", snapshot.moves.length),
-          who: stoneName(say, toPlay),
-        }), { game: <GameName variant={snapshot.settings.variant} /> })}
+        {say.rich("mine.cardLocal", { board: boardWords(snapshot.settings.variant, snapshot.settings.size, say), moves: say("count.move", { ...countValues(say.locale, snapshot.moves.length) }), who: stoneName(say, toPlay), game: () => <GameName variant={snapshot.settings.variant} /> })}
       </span>
     </GoingCard>
   );

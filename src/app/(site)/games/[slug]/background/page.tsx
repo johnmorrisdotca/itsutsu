@@ -12,13 +12,13 @@ import { gameKeyFor, gamePath, rulesPath, slugFor } from "@/lib/gomoku/slugs";
 import { backgroundFor } from "@/lib/gomoku/backgrounds";
 import { GameTrail } from "@/components/games/GameTrail";
 import { titleWithKanji } from "@/components/games/pageTitles";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
 export async function generateMetadata({ params }: PageProps<"/games/[slug]/background">): Promise<Metadata> {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const copy = gameCopyOf(gameKeyFor((await params).slug) ?? "", say.locale);
   const page = titleWithKanji(say, "gamepages.background", "背景");
-  return { title: copy === null ? say.say("gamepages.background") : `${say.pairName(copy.label, copy.kanji).text} · ${page}` };
+  return { title: copy === null ? say("gamepages.background") : `${say.pairName(copy.label, copy.kanji).text} · ${page}` };
 }
 
 export function generateStaticParams() {
@@ -47,29 +47,29 @@ export function generateStaticParams() {
 async function BackgroundPage({ params }: PageProps<"/games/[slug]/background">) {
   const variant = gameKeyFor((await params).slug);
   if (variant === null) notFound();
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const art = isRuleVariant(variant) ? backgroundFor(variant) : null;
 
   return (
     <Page>
       <SiteHeader />
       <PageTitle
-        title={say.say("gamepages.background")}
+        title={say("gamepages.background")}
         kanji="背景"
-        crumb={<GameTrail game={{ label: gameNameFor(variant, say), href: gamePath(variant), testId: "background-up" }} steps={[{ label: say.say("gamepages.background") }]} />}
+        crumb={<GameTrail game={{ label: gameNameFor(variant, say), href: gamePath(variant), testId: "background-up" }} steps={[{ label: say("gamepages.background") }]} />}
       />
 
       {art === null ? (
         <section className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="background-none">
           <p className="text-sm">
-            {say.say("gamepages.noBackground", { game: gameNameFor(variant, say) })}
+            {say("gamepages.noBackground", { game: gameNameFor(variant, say) })}
           </p>
           <p className="text-sm text-muted">
-            {say.say("gamepages.backgroundWhere")}
+            {say("gamepages.backgroundWhere")}
           </p>
           <p className="pt-1 text-sm">
             <Link href={rulesPath(variant)} className="underline underline-offset-4">
-              {say.say("gamepages.rulesOf", { game: gameNameFor(variant, say) })}
+              {say("gamepages.rulesOf", { game: gameNameFor(variant, say) })}
               {say.pairsWithKanji ? <span className="font-mincho"> 規則</span> : null}
             </Link>
           </p>

@@ -1,8 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 
 import { XpToast, type XpToastHold } from "./XpToast";
@@ -65,7 +64,7 @@ export function XpToastHost({ items, onDismiss }: XpToastHostProps) {
   if (admitted !== queue) setQueue(admitted);
   const shown = onScreen(admitted);
 
-  const speaker = useSpeaker();
+  const speaker = usePageTranslations();
   const ready = useHydrated();
 
   const clocks = useRef(new Map<string, Clock>());
@@ -188,7 +187,7 @@ export function XpToastHost({ items, onDismiss }: XpToastHostProps) {
       </div>
       {shown.length === 0 ? null : (
         <ol
-          aria-label={speaker.say("xp.pointsEarned")}
+          aria-label={speaker("xp.pointsEarned")}
           className={style.host}
           style={DURATIONS}
           data-testid="xp-toast-host"

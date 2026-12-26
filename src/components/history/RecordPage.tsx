@@ -1,5 +1,5 @@
 import { isRefusal } from "@/lib/api/paging";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { variantName } from "@/lib/gomoku/variantCopy";
 import { GameName } from "@/components/games/GameName";
 import { PageTitle } from "@/components/layout/Headings";
@@ -17,7 +17,7 @@ import { resolveMember } from "@/lib/history/recordMember";
 import { recordAsText } from "@/lib/history/recordText";
 import { suggestName } from "@/lib/history/nameSuggestion";
 import Link from "@/components/ui/Link";
-import { weave } from "@/lib/i18n/weave";
+
 import { toGameHistoryQuery } from "@/lib/history/gameHistoryQuery";
 import { type ImpliedPlayer, recordAddress } from "@/lib/history/recordAddress";
 import { RIVALRY_MOMENTS } from "@/lib/record/rivalry.constants";
@@ -64,7 +64,7 @@ export async function RecordPage({
    */
   impliedPlayer?: ImpliedPlayer;
 }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const base = at ?? (variant === undefined ? "/history" : historyPath(variant));
   const { query: queryParams, flat } = recordAddress(params, { variant, impliedPlayer });
 
@@ -183,30 +183,30 @@ export async function RecordPage({
             <>
               {say.pairsWithKanji ? (
                 <>
-                  {say.say("nav.record")}
+                  {say("nav.record")}
                   <span className={PAGE_TITLE_KANJI}>棋譜</span>
                 </>
               ) : (
-                <span className="font-mincho">{say.say("nav.record")}</span>
+                <span className="font-mincho">{say("nav.record")}</span>
               )}
               <span className="text-lg font-normal" data-testid="record-game">
                 <GameName variant={variant} kanji />
               </span>
             </>
           ) : (
-            say.say("nav.record")
+            say("nav.record")
           )
         }
         kanji={variant !== undefined && copy !== null ? "" : "棋譜"}
         crumb={
           variant !== undefined && copy !== null ? (
-            <GameTrail game={{ label: variantName(variant, say), href: gamePath(variant) }} steps={[{ label: say.say(impliedPlayer === undefined ? "nav.record" : "replay.yours") }]} />
+            <GameTrail game={{ label: variantName(variant, say), href: gamePath(variant) }} steps={[{ label: say(impliedPlayer === undefined ? "nav.record" : "replay.yours") }]} />
           ) : undefined
         }
         lead={
           variant === undefined || copy === null
-            ? say.say("replay.leadAll")
-            : say.say("replay.leadGame", { game: variantName(variant, say) })
+            ? say("replay.leadAll")
+            : say("replay.leadGame", { game: variantName(variant, say) })
         }
       />
 
@@ -262,8 +262,8 @@ export async function RecordPage({
                * saying so — either way the reader cannot tell what they are
                * looking at.
                */
-              say.say("replay.memberUnknown")
-            : say.say("replay.filtersInvalid")}
+              say("replay.memberUnknown")
+            : say("replay.filtersInvalid")}
         </p>
       ) : null}
       <LiveRecord
@@ -276,12 +276,12 @@ export async function RecordPage({
         emptyNote={
           meant === null ? null : (
             <span className="mt-2 block" data-testid="history-did-you-mean">
-              {weave(say.say("replay.didYouMean"), {
-                name: (
+              {say.rich("replay.didYouMean", {
+                name: () => (
                   <Link href={`${base}?search=${encodeURIComponent(meant)}`} className="underline underline-offset-4">
                     {meant}
                   </Link>
-                ),
+                )
               })}
             </span>
           )
@@ -296,8 +296,8 @@ export async function RecordPage({
         text={recordAsText(whole.items, {
           heading:
             variant === undefined || copy === null
-              ? say.say("replay.textHeadingAll", { site: SITE_NAME })
-              : say.say("replay.textHeadingGame", { game: variantName(variant, say), site: SITE_NAME }),
+              ? say("replay.textHeadingAll", { site: SITE_NAME })
+              : say("replay.textHeadingGame", { game: variantName(variant, say), site: SITE_NAME }),
           total: whole.total,
         }, say)}
       />

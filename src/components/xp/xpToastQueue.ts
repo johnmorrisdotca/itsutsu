@@ -1,4 +1,4 @@
-import type { Speaker } from "@/lib/i18n/i18n";
+import type { Say } from "@/lib/i18n/messages.types";
 
 import {
   xpAmount,
@@ -116,10 +116,10 @@ export function resumeAfter(remaining: number): number {
  * label, and the level when one was reached. The sentence is on the card for
  * anyone who looks; the announcement is for anyone who cannot.
  */
-export function announcement(say: Speaker, points: number, label: string, level?: XpToastItem["level"]): string {
-  const head = say.say("xp.announce.award", { amount: xpAmount(points), unit: say.say("xp.unit"), label });
+export function announcement(say: Say, points: number, label: string, level?: XpToastItem["level"]): string {
+  const head = say("xp.announce.award", { amount: xpAmount(points), unit: say("xp.unit"), label });
   if (level === undefined) return head;
   return level.reached
-    ? say.say("xp.announce.levelUp", { head, up: say.say("xp.levelUp"), name: level.name })
-    : say.say("xp.announce.next", { head, next: say.say("xp.nextLevel", { name: level.name }) });
+    ? say("xp.announce.levelUp", { head, up: say("xp.levelUp"), name: level.name })
+    : say("xp.announce.next", { head, next: say("xp.nextLevel", { name: level.name }) });
 }

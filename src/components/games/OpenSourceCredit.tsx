@@ -1,7 +1,6 @@
 import { OPEN_SOURCE_ALSO, OPEN_SOURCE_PACKAGES, openSourceOf, openSourceVersion, type OpenSourcePackage } from "@/lib/catalogue/openSource";
 import type { GameKey } from "@/lib/catalogue/gameKeys";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import { weave } from "@/lib/i18n/weave";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
 /**
  * A GAME'S OPEN-SOURCE PACKAGE, said quietly: "Runs on Kyuubu 1.5.0, open
@@ -12,7 +11,7 @@ import { weave } from "@/lib/i18n/weave";
 export async function OpenSourceCredit({ game, pkg }: { game?: GameKey; pkg?: OpenSourcePackage }) {
   const which = pkg ?? (game === undefined ? null : openSourceOf(game));
   if (which === null) return null;
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   // A game on more than one package says so, each on its line.
   const also = pkg === undefined && game !== undefined ? (OPEN_SOURCE_ALSO[game] ?? []) : [];
   return (
@@ -22,13 +21,13 @@ export async function OpenSourceCredit({ game, pkg }: { game?: GameKey; pkg?: Op
         const version = openSourceVersion(each);
         return (
           <p key={each} className="text-xs text-muted" data-testid="open-source" data-package={each} data-version={version ?? ""}>
-            {weave(say.say("gamepages.openSourceCredit"), {
-              package: (
+            {say.rich("gamepages.openSourceCredit", {
+              package: () => (
                 <a href={repo} className="underline underline-offset-2 hover:text-ink">
                   {name}
                   {version === null ? "" : ` ${version}`}
                 </a>
-              ),
+              )
             })}
           </p>
         );

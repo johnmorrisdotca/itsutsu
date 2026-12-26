@@ -1,4 +1,5 @@
-import { speaker, type Speaker } from "../i18n/i18n";
+import { translatorFor } from "../i18n/translations";
+import type { Say } from "../i18n/messages.types";
 
 import { VARIANT_SPECS } from "./gomoku.constants";
 import type { RuleVariant } from "./gomoku.types";
@@ -37,10 +38,10 @@ function specOf(variant: RuleVariant | string): VariantSpec | null {
   return variant in VARIANT_SPECS ? VARIANT_SPECS[variant as RuleVariant] : null;
 }
 
-export function boardWords(variant: RuleVariant | string, size: number, say: Speaker = speaker("en")): string {
+export function boardWords(variant: RuleVariant | string, size: number, say: Say = translatorFor("en")): string {
   const spec = specOf(variant);
-  if (spec?.hexagon) return say.say("gomoku.cells", { count: say.number(hexagonCells(size)) });
-  if (spec?.chineseCheckers) return say.say("gomoku.cells", { count: say.number(starCells(size)) });
+  if (spec?.hexagon) return say("gomoku.cells", { count: say.number(hexagonCells(size)) });
+  if (spec?.chineseCheckers) return say("gomoku.cells", { count: say.number(starCells(size)) });
   return `${size}×${size}`;
 }
 
@@ -52,11 +53,11 @@ export function boardWords(variant: RuleVariant | string, size: number, say: Spe
  * jobs. A chip in a row of chips wants the shortest true thing; a sentence
  * wants a noun with a shape in it, and "a 91 cells board" is neither.
  */
-export function boardPhrase(variant: RuleVariant | string, size: number, say: Speaker = speaker("en")): string {
+export function boardPhrase(variant: RuleVariant | string, size: number, say: Say = translatorFor("en")): string {
   const spec = specOf(variant);
-  if (spec?.hexagon) return say.say("gomoku.hexagon", { count: say.number(hexagonCells(size)) });
-  if (spec?.chineseCheckers) return say.say("gomoku.hexagram", { count: say.number(starCells(size)) });
+  if (spec?.hexagon) return say("gomoku.hexagon", { count: say.number(hexagonCells(size)) });
+  if (spec?.chineseCheckers) return say("gomoku.hexagram", { count: say.number(starCells(size)) });
   // 8, 11, 18 — the sizes an English speaker says "an" before.
   const an = /^(8|11|18)/.test(String(size));
-  return say.say(an ? "gomoku.squareAn" : "gomoku.squareA", { size: String(size) });
+  return say(an ? "gomoku.squareAn" : "gomoku.squareA", { size: String(size) });
 }

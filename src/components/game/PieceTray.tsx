@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
 import { stoneName } from "@/lib/gomoku/seatWords";
 import type { Piece, PieceCell, Point } from "@/lib/gomoku/gomoku.types";
@@ -23,7 +22,7 @@ export function PieceGlyph({
   scale?: number;
   paint?: { fill: string; label: string };
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const rows = Math.max(...cells.map((cell) => cell.row)) + 1;
   const cols = Math.max(...cells.map((cell) => cell.col)) + 1;
   const size = `${1.1 * scale}rem`;
@@ -82,7 +81,7 @@ export function PieceTray({
   onToggleSingle: () => void;
   onPass: () => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   if (hand.piece === null) return null;
 
@@ -101,7 +100,7 @@ export function PieceTray({
           <Button onClick={onFlip} disabled={disabled || hand.layingSingle} data-testid="flip-piece">
             {GAME_COPY.flipPiece.label}
           </Button>
-          <span className="w-full text-[0.7rem] text-muted">{say.say("gamescreen.keys")}</span>
+          <span className="w-full text-[0.7rem] text-muted">{say("gamescreen.keys")}</span>
         </div>
       </div>
 

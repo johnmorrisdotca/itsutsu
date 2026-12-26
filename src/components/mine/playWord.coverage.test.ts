@@ -3,7 +3,8 @@ import { join } from "node:path";
 
 import { describe, expect, it } from "vitest";
 
-import { PHRASES, type PhraseKey } from "@/lib/i18n/i18n.constants";
+import { english as PHRASES } from "@/lib/i18n/messageReview";
+import type { PhraseKey } from "@/lib/i18n/messages.types";
 
 /**
  * ONE WORD FOR OFFERING SOMEBODY A GAME: PLAY (`mine.play`).
@@ -41,8 +42,8 @@ const EXCEPTIONS: readonly { file: string; text: string; why: string }[] = [
   { file: "src/components/party/party.constants.ts", text: "so ${challenger} takes a letter.", why: GHOST_MOVE },
   { file: "src/lib/party/party.constants.ts", text: "you may challenge the player who added the last one", why: `${GHOST_MOVE}, in its rules` },
   { file: "src/lib/party/party.constants.ts", text: "the challenger loses the round", why: `${GHOST_MOVE}, in its rules` },
-  { file: "src/lib/i18n/phrases.about.constants.ts", text: "DeepMind Challenge Match", why: "the name of the 2016 match between Lee Sedol and AlphaGo, in the About page's picture description" },
-  { file: "src/lib/i18n/dictionaries/ja.drafted.about.constants.ts", text: "DeepMind Challenge Match", why: "the same picture description's back-translation, which quotes the match's own name" },
+  { file: "messages/en/about.json", text: "DeepMind Challenge Match", why: "the name of the 2016 match between Lee Sedol and AlphaGo, in the About page's picture description" },
+  { file: "messages/review/ja/about.json", text: "DeepMind Challenge Match", why: "the same picture description's back-translation, which quotes the match's own name" },
   { file: "src/lib/party/partyRulesPage.ts", text: "or press Challenge. When challenged,", why: `${GHOST_MOVE}, on its rules page` },
   { file: "src/components/party/hitotsu/hitotsu.constants.ts", text: "May be challenged", why: `${FOUR_MOVE}: the house rule's tile` },
   { file: "src/components/party/hitotsu/hitotsu.constants.ts", text: "the next player may challenge.", why: FOUR_MOVE },
@@ -53,14 +54,14 @@ const EXCEPTIONS: readonly { file: string; text: string; why: string }[] = [
   { file: "src/lib/party/hitotsu/hitotsu.copy.ts", text: "but they may challenge it.", why: `${FOUR_MOVE}, in its rules` },
   { file: "src/lib/party/partyRulesPage.ts", text: "or Challenge a Wild Draw Four.", why: `${FOUR_MOVE}, on its rules page` },
   { file: "src/lib/party/partyRulesPage.ts", text: "and it cannot be challenged.", why: `${FOUR_MOVE}, on its rules page` },
-  { file: "src/lib/i18n/phrases.party.constants.ts", text: "A Wild Draw Four is never challenged when every card is wild.", why: `${FOUR_MOVE}: the set-up's line under the greyed-out rule in an all wild deck` },
-  { file: "src/lib/i18n/dictionaries/ja.drafted.party.constants.ts", text: "in all wild, a Wild Draw Four cannot be challenged", why: `${FOUR_MOVE}: that line's back-translation` },
+  { file: "messages/en/party.json", text: "A Wild Draw Four is never challenged when every card is wild.", why: `${FOUR_MOVE}: the set-up's line under the greyed-out rule in an all wild deck` },
+  { file: "messages/review/ja/party.json", text: "in all wild, a Wild Draw Four cannot be challenged", why: `${FOUR_MOVE}: that line's back-translation` },
   // Where the English moved to (ENJA-08): the table of what each party game says on its rules page, and the Japanese beside the English, whose back-translation keeps the game's own word.
   { file: "src/lib/party/partyTableWords.ts", text: "or press Challenge. When challenged,", why: `${GHOST_MOVE}, on its rules page` },
   { file: "src/lib/party/partyTableWords.ts", text: "or Challenge a Wild Draw Four.", why: `${FOUR_MOVE}, on its rules page` },
   { file: "src/lib/party/partyTableWords.ts", text: "and it cannot be challenged.", why: `${FOUR_MOVE}, on its rules page` },
-  { file: "src/lib/i18n/phrases.party.constants.ts", text: "challenged {by}, who", why: `${FOUR_MOVE}: what happened, over the table` },
-  { file: "src/lib/i18n/dictionaries/ja.drafted.party.constants.ts", text: "challenged {by}.", why: `${FOUR_MOVE}: the English back-translation of what happened, over the table` },
+  { file: "messages/en/party.json", text: "challenged {by}, who", why: `${FOUR_MOVE}: what happened, over the table` },
+  { file: "messages/review/ja/party.json", text: "challenged {by}.", why: `${FOUR_MOVE}: the English back-translation of what happened, over the table` },
   { file: "src/lib/i18n/dictionaries/party.ja.games.constants.ts", text: "you may challenge the person who added the last one", why: `${GHOST_MOVE}, in its rules (the English back-translation)` },
   { file: "src/lib/i18n/dictionaries/party.ja.games.constants.ts", text: "the challenger loses the round", why: `${GHOST_MOVE}, in its rules (the English back-translation)` },
   { file: "src/lib/i18n/dictionaries/party.ja.games.constants.ts", text: "but may challenge it", why: `${FOUR_MOVE}, in its rules (the English back-translation)` },
@@ -134,13 +135,15 @@ function shownText(line: string): string[] {
   return [...literals.filter((text) => /\s/.test(text) || /^Challeng/.test(text)), ...prose];
 }
 
-const FILES = filesUnder("src").map((path) => ({ path, source: readFileSync(path, "utf8") }));
+const FILES = [...filesUnder("src"), ...["messages/en", "messages/review/ja"].flatMap((dir) =>
+  readdirSync(dir).filter((file) => file.endsWith(".json")).map((file) => join(dir, file)),
+)].map((path) => ({ path, source: readFileSync(path, "utf8") }));
 
 describe("the word for offering a game", () => {
   it("is Play, the default label of the one button that offers one", () => {
     expect(PHRASES["mine.play"]).toBe("Play");
     const button = FILES.find(({ path }) => path.endsWith(join("mine", "ChallengeButton.tsx")));
-    expect(button?.source).toMatch(/label \?\? say\.say\("mine\.play"\)/);
+    expect(button?.source).toMatch(/label \?\? say\("mine\.play"\)/);
   });
 
   it("is never Challenge in anything a reader is shown", () => {
@@ -159,7 +162,7 @@ describe("the word for offering a game", () => {
     }
     expect(
       found,
-      'Challenge and Play are the same act here, and the site says Play ("mine.play" in src/lib/i18n/phrases.mine.constants.ts). ' +
+      'Challenge and Play are the same act here, and the site says Play ("mine.play" in messages/en/mine.json). ' +
         "Reword each of these; if one truly is not about offering a game, add it to EXCEPTIONS with the reason.",
     ).toEqual([]);
   });
@@ -171,7 +174,7 @@ describe("the word for offering a game", () => {
         const label = /\blabel=\{?\s*([`"][^`"]*)/.exec(match[0])?.[1];
         if (label === undefined || /^[`"]Play\b/.test(label)) continue;
         // A label said through a phrase whose English starts with Play (`${say.say("replay.forkLabel", …)}`) starts with Play.
-        const phrase = /\blabel=\{`\$\{say\.say\("([\w.]+)"/.exec(match[0])?.[1];
+        const phrase = /\blabel=\{`\$\{say\("([\w.]+)"/.exec(match[0])?.[1];
         if (phrase !== undefined && /^Play\b/.test(PHRASES[phrase as PhraseKey] ?? "")) continue;
         const line = source.slice(0, match.index).split("\n").length;
         found.push(`${path}:${line}: label ${label}…`);

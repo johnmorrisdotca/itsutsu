@@ -1,8 +1,7 @@
 "use client";
 
 import Link from "@/components/ui/Link";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { STAT_CHIP, STAT_LINK, STAT_STRIP } from "@/components/games/games.constants";
 import { levelsOf } from "@/lib/houseki/houseki.constants";
 import type { HousekiKind } from "@/lib/houseki/houseki.types";
@@ -19,17 +18,17 @@ import { setUpPath } from "@/lib/gomoku/slugs";
  * every other link on a card.
  */
 export function HousekiLine({ kind, signedIn }: { kind: HousekiKind; signedIn: boolean }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
     <div className={STAT_STRIP} data-testid="houseki-line" data-variant={kind}>
-      <span className={`${STAT_CHIP} text-muted`}>{say.say("houseki.line.summary", { levels: say.number(levelsOf(kind)) })}</span>
+      <span className={`${STAT_CHIP} text-muted`}>{say("houseki.line.summary", { levels: say.number(levelsOf(kind)) })}</span>
       {signedIn ? (
         <Link href={setUpPath(kind)} className={STAT_LINK} data-testid="houseki-line-play">
-          {say.say("catalogue.play")}
+          {say("catalogue.play")}
         </Link>
       ) : (
         <Link href="/join" className={STAT_LINK} data-testid="houseki-line-join">
-          {say.say("houseki.line.join")}
+          {say("houseki.line.join")}
         </Link>
       )}
     </div>

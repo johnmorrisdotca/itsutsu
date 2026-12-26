@@ -1,7 +1,6 @@
 "use client";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT, PICK_WORD_CHIP } from "@/components/live/picker.constants";
 
 import { mahjongCopy } from "./cardWords";
@@ -59,13 +58,13 @@ function TwoChips({
  * so turning it off in play is what the next set-up opens on.
  */
 export function MahjongFreeToggle({ withBlurb = false }: { withBlurb?: boolean }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const MAHJONG_COPY = mahjongCopy(say.locale);
   return (
     <TwoChips
       on={useMahjongFree()}
       write={writeMahjongFree}
-      label={say.say("pcard.mj.freeAria")}
+      label={say("pcard.mj.freeAria")}
       testId="mahjong-free"
       words={{ on: MAHJONG_COPY.freeOn, off: MAHJONG_COPY.freeOff }}
       kanji={{ on: "空牌", off: "素" }}
@@ -77,13 +76,13 @@ export function MahjongFreeToggle({ withBlurb = false }: { withBlurb?: boolean }
 
 /** FIND, OR NOT: lights the matches of whatever tile is pointed at or chosen (`mahjongFree.ts`). */
 export function MahjongFindToggle({ withBlurb = false }: { withBlurb?: boolean }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const MAHJONG_COPY = mahjongCopy(say.locale);
   return (
     <TwoChips
       on={useMahjongFind()}
       write={writeMahjongFind}
-      label={say.say("pcard.mj.findAria")}
+      label={say("pcard.mj.findAria")}
       testId="mahjong-find"
       words={{ on: MAHJONG_COPY.findOn, off: MAHJONG_COPY.findOff }}
       kanji={{ on: "探す", off: "無" }}

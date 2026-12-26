@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
 import { createGame, passTurn, playMove } from "../engine";
@@ -22,10 +23,9 @@ import {
   startPairGo,
 } from "./pairGo";
 import type { PairGoGame, PairTeams } from "./pairGo.types";
-import { speaker } from "@/lib/i18n/i18n";
 
 /** The English speaker: these tests read the rules' English words. */
-const EN = speaker("en");
+const EN = translatorFor("en");
 
 const p = (row: number, col: number): Point => ({ row, col });
 const TEAMS: PairTeams = { black: ["Aiko", "Ben"], white: ["Chloe", "Dev"] };

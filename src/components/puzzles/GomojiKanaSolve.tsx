@@ -1,8 +1,8 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { RevealOnMount } from "@/components/ui/RevealOnMount";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import { phraseWith } from "@/components/i18n/phraseWith";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
+
 import Link from "@/components/ui/Link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 
@@ -53,7 +53,6 @@ import { WinStack } from "./PuzzleWinSlot";
 import { BUTTON_BASE, BUTTON_STRONG, PLAY_SURFACE, SELECTABLE } from "@/components/ui/ui.constants";
 import { BACKWARDS_DISPLAY } from "@/lib/puzzles/gomoji/backwardsWords";
 import { DELETE_KEY, ENTER_KEY } from "@/lib/ui/keyNames.constants";
-
 
 function arrowOf(mark: KanaMarked): CellArrow {
   return mark.wrongSize && mark.wrongMark ? "↓↑" : mark.wrongSize ? "↓" : mark.wrongMark ? "↑" : "";
@@ -108,7 +107,7 @@ export function GomojiKanaSolve({
 }) {
   const hydrated = useHydrated();
   const { style } = useWordStyle();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const keys = useWordKeys();
   // The same board colour picker a Reversi or Gomoku board offers (`useFeltChoice`); every Gomoji style shares it.
   const { felt, chooseFelt } = useFeltChoice(appearance);
@@ -233,18 +232,18 @@ export function GomojiKanaSolve({
     setTyping(row);
     const word = wordOf(row);
     if (word === null) {
-      setSaid(say.say("pword.solve.guessKana", { size: String(size) }));
+      setSaid(say("pword.solve.guessKana", { size: String(size) }));
       return;
     }
     if (!words.allowed.has(word) && !(given.words.includes(word) && isDailyPoolWord("ja", size, word))) {
-      setSaid(say.say("pword.solve.notInList", { word }));
+      setSaid(say("pword.solve.notInList", { word }));
       return;
     }
     // Strict holds a guess to what every board still being played has found; a found board asks nothing more.
     // A Sakasa holds every guess to what the rows uncovered, whatever Strict says (`breaksBackwardsRule`).
     const breaks = backwards ? breaksBackwardsRule(kind, guesses, hidden, word, say) : strict ? (boards.filter((board) => !board.found).map((board) => breaksKanaHardRule(board.guessed, board.word, word, say)).find((each) => each !== null) ?? null) : null;
     if (breaks !== null) {
-      setSaid(say.say("pword.solve.refused", { mode: backwards ? say.pairName(BACKWARDS_DISPLAY.label, BACKWARDS_DISPLAY.kanji).text : say.say("pset.strict"), reason: breaks }));
+      setSaid(say("pword.solve.refused", { mode: backwards ? say.pairName(BACKWARDS_DISPLAY.label, BACKWARDS_DISPLAY.kanji).text : say("pset.strict"), reason: breaks }));
       return;
     }
     const at = begin();
@@ -301,8 +300,8 @@ export function GomojiKanaSolve({
     done !== null && done.outOfGuesses ? (
       <WordAnswerCard
         outOfTime={done.outOfTime}
-        headline={backwards && !done.outOfTime ? say.say("pword.out.caughtShort", { n: String(guesses.length) }) : done.outOfTime ? say.say("puzzle.outcome.outOfTime") : say.say("pword.out.guesses", { rows: String(rows) })}
-        label={!backwards && many ? say.say("pword.out.theWords") : !backwards && dodge !== null && dodge.standing > 1 ? say.say("pword.out.stillHiding", { count: String(dodge.standing) }) : say.say("pword.out.theWord")}
+        headline={backwards && !done.outOfTime ? say("pword.out.caughtShort", { n: String(guesses.length) }) : done.outOfTime ? say("puzzle.outcome.outOfTime") : say("pword.out.guesses", { rows: String(rows) })}
+        label={!backwards && many ? say("pword.out.theWords") : !backwards && dodge !== null && dodge.standing > 1 ? say("pword.out.stillHiding", { count: String(dodge.standing) }) : say("pword.out.theWord")}
         words={given.words}
         kana={true}
         meaning={<WordMeaning words={given.words} lines={meanings} />}
@@ -345,10 +344,10 @@ export function GomojiKanaSolve({
           {/* One line always: a meaning is cut with an ellipsis rather than wrapped, and below 390px, where the instruction takes two lines in English, both are kept, so the keys never move when a guess is tapped. */}
           <p className={`min-h-5 max-[389px]:min-h-[2lh] text-sm text-muted ${look.line !== null && said === null ? "truncate" : ""}`} data-testid="word-said" aria-live="polite" data-meaning={look.line !== null && said === null ? "true" : undefined}>
             {said ?? (look.line !== null
-              ? say.say("pword.meaning.of", { word: look.word ?? "", meaning: look.line })
+              ? say("pword.meaning.of", { word: look.word ?? "", meaning: look.line })
               : backwards
-              ? say.count("pword.solve.typeBackwardsKana", left)
-              : `${free === 1 ? say.say(count === 4 ? "pword.solve.freeFirstFour" : many ? "pword.solve.freeFirstTwo" : "pword.solve.freeFirst") : ""}${count === 4 ? say.say("pword.solve.allFour") : many ? say.say("pword.solve.allTwo") : ""}${say.count("pword.solve.guessesLeft", left, { dodge: dodge === null ? "" : say.count("pword.solve.hideAmong", dodge.standing) })}`)}
+              ? say("pword.solve.typeBackwardsKana", { ...countValues(say.locale, left) })
+              : `${free === 1 ? say(count === 4 ? "pword.solve.freeFirstFour" : many ? "pword.solve.freeFirstTwo" : "pword.solve.freeFirst") : ""}${count === 4 ? say("pword.solve.allFour") : many ? say("pword.solve.allTwo") : ""}${say("pword.solve.guessesLeft", { ...countValues(say.locale, left), dodge: dodge === null ? "" : say("pword.solve.hideAmong", { ...countValues(say.locale, dodge.standing) }) })}`)}
             {romaji === "" ? null : (
               <span className="ml-2 font-mono text-ink" data-testid="kana-romaji">
                 {romaji}…
@@ -382,14 +381,14 @@ export function GomojiKanaSolve({
           {backwards ? <SakasaScoreLine word={hidden} guesses={guesses} /> : <WordScoreLine score={score!} headStart={headStart} />}
           {hasAccount && race === null ? (
             <p className="text-xs text-muted" data-testid="word-kept">
-              {done.paid !== null && done.paid.points > 0 ? say.say("pword.out.playedOutPaid", { points: String(done.paid.points) }) : ""}
-              {say.say("pword.out.keptBefore")}
+              {done.paid !== null && done.paid.points > 0 ? say("pword.out.playedOutPaid", { points: String(done.paid.points) }) : ""}
+              {say("pword.out.keptBefore")}
               {say.pairsWithKanji ? " " : ""}
               <Link href={viewHref("completed")} className="underline">
-                {say.say("puzzle.done.keptLink")}
+                {say("puzzle.done.keptLink")}
               </Link>
               {say.pairsWithKanji ? " " : ""}
-              {say.say("pword.out.keptAfter")}
+              {say("pword.out.keptAfter")}
             </p>
           ) : null}
           <div className="flex flex-wrap gap-2" data-testid="puzzle-way-on">
@@ -398,11 +397,11 @@ export function GomojiKanaSolve({
               className={`${BUTTON_BASE} ${BUTTON_STRONG}`}
               data-testid="word-another"
             >
-              {say.say(count === 4 ? "pword.out.anotherFour" : many ? "pword.out.anotherTwo" : "pword.out.anotherOne")}
+              {say(count === 4 ? "pword.out.anotherFour" : many ? "pword.out.anotherTwo" : "pword.out.anotherOne")}
             </Link>
             <PuzzleWayBack kind={kind} />
           </div>
-          <PuzzleWallpaper puzzle={puzzle} result={done.outOfTime ? say.say("puzzle.outcome.outOfTime") : backwards ? say.say("pword.out.caughtShort", { n: String(guesses.length) }) : say.say("pword.out.guesses", { rows: String(rows) })} />
+          <PuzzleWallpaper puzzle={puzzle} result={done.outOfTime ? say("puzzle.outcome.outOfTime") : backwards ? say("pword.out.caughtShort", { n: String(guesses.length) }) : say("pword.out.guesses", { rows: String(rows) })} />
         </RevealOnMount>
       ) : (
         <>
@@ -413,17 +412,18 @@ export function GomojiKanaSolve({
       )}
       {/* JMdict's licence asks for this on every page that shows its words. */}
       <p className={`${SELECTABLE} text-xs text-muted`} data-testid="kana-credit">
-        {phraseWith(say.say("pword.credit.kana", { release: words.release }), {
-          jmdict: (
+        {say.rich("pword.credit.kana", {
+          release: words.release,
+          jmdict: () => (
             <a href="https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project" className="underline" rel="noreferrer" target="_blank">
               JMdict
             </a>
           ),
-          licence: (
+          licence: () => (
             <a href="https://www.edrdg.org/edrdg/licence.html" className="underline" rel="noreferrer" target="_blank">
-              {say.say("pword.credit.licence")}
+              {say("pword.credit.licence")}
             </a>
-          ),
+          )
         })}
       </p>
     </section>

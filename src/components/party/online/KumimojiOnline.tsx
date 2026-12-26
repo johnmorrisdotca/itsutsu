@@ -1,6 +1,6 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import type { Say } from "@/lib/i18n/messages.types";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { useEffect, useMemo, useState } from "react";
 
 import { KumimojiPartyAll } from "@/components/puzzles/KumimojiPartyBoards";
@@ -13,7 +13,6 @@ import { loadTileWords, tileWords, tileWordsReady } from "@/lib/puzzles/kumimoji
 import { KUMIMOJI_ONLINE, seatOf, type KumimojiMove } from "@/lib/party/online/onlineKumimoji";
 
 import type { OnlineBoardProps } from "./online.types";
-import type { Speaker } from "@/lib/i18n/i18n";
 
 /**
  * KUMIMOJI AT A TABLE ON SEVERAL DEVICES: on the reader's own turn, the same
@@ -27,7 +26,7 @@ import type { Speaker } from "@/lib/i18n/i18n";
  * tiles are real (`onlineKumimoji.ts`).
  */
 export function KumimojiOnline({ game, appearance, canMove, onMove }: OnlineBoardProps<PartyGame, KumimojiMove>) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const language = game.settings.language;
   const [loaded, setLoaded] = useState(false);
   useEffect(() => {
@@ -64,7 +63,7 @@ export function KumimojiOnline({ game, appearance, canMove, onMove }: OnlineBoar
     <div className="flex min-w-0 flex-col gap-3" data-testid="kumimoji-online" data-turn={game.turn} data-turns={game.turns} data-position={position} data-ready={ready ? "true" : "false"}>
       {!ready ? (
         <p className="min-h-[20rem] text-sm text-muted" aria-busy="true">
-          {say.say("party.online.loadingWords")}
+          {say("party.online.loadingWords")}
         </p>
       ) : game.ending !== null ? (
         <KumimojiPartyFinish game={game} theme={theme} />
@@ -73,7 +72,7 @@ export function KumimojiOnline({ game, appearance, canMove, onMove }: OnlineBoar
       ) : (
         <>
           <p className="text-base font-semibold" data-testid="kumimoji-party-whose">
-            {say.say("pkumi.turn.whose", { name: nameOf(game, game.turn) })}
+            {say("pkumi.turn.whose", { name: nameOf(game, game.turn) })}
           </p>
           <KumimojiPartyAll game={game} theme={theme} />
         </>
@@ -83,7 +82,7 @@ export function KumimojiOnline({ game, appearance, canMove, onMove }: OnlineBoar
 }
 
 /** A seat's standing at Kumimoji: the tiles in its hand, and on its table. */
-export function kumimojiStanding(game: PartyGame, seat: number, say: Speaker): string {
+export function kumimojiStanding(game: PartyGame, seat: number, say: Say): string {
   const player = game.players[seat];
-  return player === undefined ? "" : say.say("party.kumimoji.standing", { hand: String(player.hand.length), laid: String(player.tiles.size) });
+  return player === undefined ? "" : say("party.kumimoji.standing", { hand: String(player.hand.length), laid: String(player.tiles.size) });
 }

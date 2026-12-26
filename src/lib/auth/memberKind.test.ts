@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { PHRASES } from "@/lib/i18n/i18n.constants";
+import { english as PHRASES } from "@/lib/i18n/messageReview";
 
 import { MEMBER_KINDS, MEMBER_KIND_DISPLAY, memberKind, worthShowing } from "./memberKind";
 import { UNCLAIMABLE_REASONS } from "./memberId";

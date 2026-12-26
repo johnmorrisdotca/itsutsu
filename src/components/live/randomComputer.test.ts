@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
 import { botsFor } from "@/lib/bots/bots.constants";
@@ -5,12 +6,13 @@ import type { RuleVariant } from "@/lib/gomoku/gomoku.types";
 import { variantFor } from "@/lib/gomoku/slugs";
 
 import { ANYONE, RANDOM_COMPUTER, againstFromAddress, opponentGroups } from "./opponentOptions";
-import { RANDOM_COMPUTER_WORDS } from "./picker.constants";
+import { randomComputerWords } from "./picker.constants";
 import { readSetUpAsked } from "./setUpAsked";
 import { keptParams, silentFor } from "./setUpKept";
 import { drawnCreation } from "./setUpStart";
 import type { KeptBase } from "./setUp.types";
 
+const RANDOM_COMPUTER_WORDS = randomComputerWords(translatorFor("en"));
 /**
  * A COMPUTER PLAYER DRAWN AT RANDOM.
  *

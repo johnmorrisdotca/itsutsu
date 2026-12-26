@@ -3,7 +3,7 @@ import "server-only";
 import { STONES } from "@/lib/gomoku/gomoku.constants";
 import type { Stone } from "@/lib/gomoku/gomoku.types";
 import { addReaction } from "@/lib/history/reactions";
-import { BOT_PHRASES, type ReactionEmoji } from "@/lib/history/reactions.constants";
+import { BOT_PHRASES, storedReaction, type ReactionEmoji } from "@/lib/history/reactions.constants";
 import { prisma } from "@/lib/prisma";
 import { botInSeat } from "./bots";
 
@@ -60,7 +60,7 @@ async function say(
   id: string,
   row: Seats,
   stone: Stone,
-  phrase: { emoji: ReactionEmoji; text: string },
+  phrase: { emoji: ReactionEmoji; phrase: typeof BOT_PHRASES[keyof typeof BOT_PHRASES]["phrase"] },
   /**
    * Which move it is said at, or null for before the first stone.
    *
@@ -73,8 +73,8 @@ async function say(
    */
   at: number | null,
 ): Promise<void> {
-  if (await alreadySaid(id, stone, phrase.text)) return;
-  await addReaction(id, tokenFor(row, stone), phrase.emoji, at, phrase.text);
+  if (await alreadySaid(id, stone, storedReaction(phrase.phrase))) return;
+  await addReaction(id, tokenFor(row, stone), phrase.emoji, at, storedReaction(phrase.phrase));
 }
 
 /**

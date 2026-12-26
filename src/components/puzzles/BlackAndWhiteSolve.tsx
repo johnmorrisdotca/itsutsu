@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { useCallback, useMemo, useState } from "react";
 
 import { DEFAULT_APPEARANCE, STONE_SETS } from "@/components/board/Board.constants";
@@ -56,7 +55,7 @@ export function BlackAndWhiteSolve({
   set?: StoneSetTokens;
 }) {
   const hydrated = useHydrated();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const { kind, size, seed } = puzzle;
   const givens = useMemo<number[]>(() => decodeBlackAndWhite(puzzle.givens, size) ?? [], [puzzle.givens, size]);
   const answer = useMemo<number[]>(() => decodeBlackAndWhite(puzzle.solution, size) ?? [], [puzzle.solution, size]);
@@ -129,7 +128,7 @@ export function BlackAndWhiteSolve({
       <SolvePaused pausing={pausing}>
         <BlackAndWhiteGrid size={size} givens={givens} stones={history.shown} wrong={hinting.marked} done={done !== null} onPress={press} set={set} />
       </SolvePaused>
-      <PuzzleSteps steps={history.steps} viewing={history.viewing} go={history.go} size={size} say={(value) => say.say(value === BLACK ? "pgrid.step.black" : value === WHITE ? "pgrid.step.white" : "pgrid.step.cleared")} />
+      <PuzzleSteps steps={history.steps} viewing={history.viewing} go={history.go} size={size} say={(value) => say(value === BLACK ? "pgrid.step.black" : value === WHITE ? "pgrid.step.white" : "pgrid.step.cleared")} />
       {done === null ? (
         <div className="flex flex-col gap-2">
           {/* Check and Show at one end of the row, Hint at the other (the owner: "LHS Check, Show, RHS Hint"). */}
@@ -144,10 +143,10 @@ export function BlackAndWhiteSolve({
             </span>
           ) : fullNotRight ? (
             <span className="text-sm text-muted" data-testid="puzzle-not-right" aria-live="polite">
-              {say.say("pgrid.bw.fullNotRight")}
+              {say("pgrid.bw.fullNotRight")}
             </span>
           ) : (
-            <span className="text-sm text-muted">{say.say("pgrid.bw.tap")}</span>
+            <span className="text-sm text-muted">{say("pgrid.bw.tap")}</span>
           )}
         </div>
       ) : (

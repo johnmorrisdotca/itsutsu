@@ -2,16 +2,15 @@
 
 import { useRouter } from "next/navigation";
 import { useState, type FormEvent } from "react";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BUTTON_BASE, BUTTON_STRONG, INPUT_CLASS } from "@/components/ui/ui.constants";
 import { refusalText } from "@/lib/api/refusalText";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 
 /** The one thing a new member is asked: the name other players will see. */
 export function NameForm({ initial, next }: { initial: string; next: string | null }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const router = useRouter();
   const [name, setName] = useState(initial);
   const [error, setError] = useState<string | null>(null);
@@ -41,7 +40,7 @@ export function NameForm({ initial, next }: { initial: string; next: string | nu
   return (
     <form onSubmit={submit} className="flex flex-col gap-2" data-testid="name-form" {...readyMark(useHydrated())}>
       <label className="text-sm font-medium" htmlFor="display-name">
-        <Paired en={say.say("mine.nameLabel")} kanji="名前" kanjiClassName="text-xs font-normal opacity-70" inReadersLanguage />
+        <Paired en={say("mine.nameLabel")} kanji="名前" kanjiClassName="text-xs font-normal opacity-70" inReadersLanguage />
       </label>
       <div className="flex flex-wrap gap-2">
         <input
@@ -54,14 +53,14 @@ export function NameForm({ initial, next }: { initial: string; next: string | nu
           data-testid="display-name"
         />
         <button type="submit" disabled={busy || name.trim().length < 2} className={`${BUTTON_BASE} ${BUTTON_STRONG} px-4`}>
-          {say.say(next !== null ? "mine.nameSaveNext" : "mine.nameSave")}
+          {say(next !== null ? "mine.nameSaveNext" : "mine.nameSave")}
         </button>
       </div>
       <p className="text-xs text-muted">
-        {say.say("mine.nameHint")}
+        {say("mine.nameHint")}
       </p>
       {error !== null ? <p className="text-xs text-shu" data-testid="name-error">{error}</p> : null}
-      {saved && next === null ? <p className="text-xs text-moss">{say.say("mine.saved")}</p> : null}
+      {saved && next === null ? <p className="text-xs text-moss">{say("mine.saved")}</p> : null}
     </form>
   );
 }

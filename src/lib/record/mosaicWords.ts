@@ -1,5 +1,5 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import type { PhraseKey } from "../i18n/i18n.constants";
-import type { Speaker } from "../i18n/i18n";
 
 import type { MosaicPick, MosaicShape } from "./mosaic.constants";
 
@@ -8,26 +8,26 @@ import type { MosaicPick, MosaicShape } from "./mosaic.constants";
  * title-bar note and the two shapes. `MOSAIC_COPY` is the same in English for the
  * places with no speaker.
  */
-export function mosaicWords(say: Speaker) {
+export function mosaicWords(say: Say) {
   return {
-    heading: say.say("mosaic.heading"),
-    openLabel: say.say("mosaic.openLabel"),
-    blurb: say.say("mosaic.blurb"),
-    make: say.say("mosaic.make"),
-    making: say.say("mosaic.making"),
-    download: say.say("mosaic.download"),
-    fullScreen: say.say("mosaic.fullScreen"),
-    again: say.say("mosaic.again"),
-    failed: say.say("mosaic.failed"),
-    shapeLabel: say.say("mosaic.shapeLabel"),
-    close: say.say("mosaic.close"),
-    pickLegend: (count: number, tiles: number) => say.say("mosaic.pickLegend", { count: String(count), tiles: String(tiles) }),
+    heading: say("mosaic.heading"),
+    openLabel: say("mosaic.openLabel"),
+    blurb: say("mosaic.blurb"),
+    make: say("mosaic.make"),
+    making: say("mosaic.making"),
+    download: say("mosaic.download"),
+    fullScreen: say("mosaic.fullScreen"),
+    again: say("mosaic.again"),
+    failed: say("mosaic.failed"),
+    shapeLabel: say("mosaic.shapeLabel"),
+    close: say("mosaic.close"),
+    pickLegend: (count: number, tiles: number) => say("mosaic.pickLegend", { count: String(count), tiles: String(tiles) }),
     picks: {
-      opening: say.say("mosaic.pickOpening"),
-      spread: say.say("mosaic.pickSpread"),
-      ending: say.say("mosaic.pickEnding"),
+      opening: say("mosaic.pickOpening"),
+      spread: say("mosaic.pickSpread"),
+      ending: say("mosaic.pickEnding"),
     } satisfies Record<Exclude<MosaicPick, "every">, string>,
-    shownOf: (shown: number, total: number) => say.say("mosaic.shownOf", { shown: String(shown), total: String(total) }),
+    shownOf: (shown: number, total: number) => say("mosaic.shownOf", { shown: String(shown), total: String(total) }),
   };
 }
 
@@ -37,7 +37,7 @@ const SHAPE_PHRASES: Record<MosaicShape, { label: PhraseKey; note: PhraseKey }> 
 };
 
 /** A shape's name and what it is for, in the reader's language. */
-export function shapeWords(say: Speaker, shape: MosaicShape): { label: string; note: string } {
+export function shapeWords(say: Say, shape: MosaicShape): { label: string; note: string } {
   const phrases = SHAPE_PHRASES[shape];
-  return { label: say.say(phrases.label), note: say.say(phrases.note) };
+  return { label: say(phrases.label), note: say(phrases.note) };
 }

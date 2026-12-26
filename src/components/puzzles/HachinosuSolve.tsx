@@ -1,8 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG, PLAY_SURFACE, ROOM_FOR_A_WORD, TAP_HEIGHT } from "@/components/ui/ui.constants";
 import { isWord } from "@/lib/puzzles/gomoji/code";
 import { checkHachinosu } from "@/lib/puzzles/hachinosu/check";
@@ -34,7 +33,7 @@ const SAID: Record<string, PhraseKey> = {
  * is drawn (`PuzzlePlay`, `preparePuzzle`), and the check the server runs is the same list.
  */
 export function HachinosuSolve({ puzzle, hasAccount, race = null, resumed = null }: { puzzle: Puzzle; hasAccount: boolean; race?: SolveRace | null; resumed?: ResumedRun | null }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const hydrated = useHydrated();
   const { kind, size, seed, givens } = puzzle;
   const hive = useMemo(() => readHive(givens), [givens]);
@@ -134,23 +133,23 @@ export function HachinosuSolve({ puzzle, hasAccount, race = null, resumed = null
           </div>
           <div className="flex flex-wrap items-center gap-2">
             <button type="button" className={button} onClick={rub} disabled={!live || typed === ""} data-testid="hachinosu-delete">
-              {say.say("pword.hachinosu.delete")}
+              {say("pword.hachinosu.delete")}
             </button>
             <button type="button" className={button} onClick={shuffle} disabled={!live} data-testid="hachinosu-shuffle">
-              {say.say("pword.hachinosu.shuffle")}
+              {say("pword.hachinosu.shuffle")}
             </button>
             <button type="button" className={`${BUTTON_BASE} ${BUTTON_STRONG} ${TAP_HEIGHT} ${ROOM_FOR_A_WORD} px-4 py-1 text-sm`} onClick={send} disabled={!live || typed === ""} data-testid="hachinosu-enter">
-              {say.say("pword.hachinosu.enter")}
+              {say("pword.hachinosu.enter")}
             </button>
           </div>
           <span className="min-h-5 text-sm text-muted" data-testid="hachinosu-said" data-said={said ?? undefined} aria-live="polite">
-            {said === null ? say.say("pword.hachinosu.howTo", { letter: hive.centre.toUpperCase() }) : say.say(SAID[said]!, { letter: hive.centre.toUpperCase() })}
+            {said === null ? say("pword.hachinosu.howTo", { letter: hive.centre.toUpperCase() }) : say(SAID[said]!, { letter: hive.centre.toUpperCase() })}
           </span>
         </>
       ) : null}
       <div className="flex flex-col gap-2">
         <p className="text-sm font-medium tabular-nums" data-testid="hachinosu-points">
-          {say.say("pword.hachinosu.points", { points: say.number(points), goal: say.number(goal) })}
+          {say("pword.hachinosu.points", { points: say.number(points), goal: say.number(goal) })}
         </p>
         <div className="h-2 w-full overflow-hidden rounded-full border border-rule" aria-hidden="true">
           <div className="h-full bg-moss" style={{ width: `${Math.min(100, goal === 0 ? 0 : (points / goal) * 100)}%` }} />
@@ -161,7 +160,7 @@ export function HachinosuSolve({ puzzle, hasAccount, race = null, resumed = null
         <>
           <SolveDone puzzle={puzzle} done={done} hasAccount={hasAccount} race={race} checks={null} />
           <div className="flex flex-col gap-2" data-testid="hachinosu-missed-box">
-            <p className="text-sm font-medium">{say.say("pword.hachinosu.missed")}</p>
+            <p className="text-sm font-medium">{say("pword.hachinosu.missed")}</p>
             <HachinosuWords words={missed} testId="hachinosu-missed" />
           </div>
         </>

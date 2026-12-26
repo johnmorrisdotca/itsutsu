@@ -7,7 +7,7 @@ import { CardTableSurface, TableWords } from "../cards/CardTableParts";
 import { HitotsuCardView, hitotsuCardLabel } from "./HitotsuCardView";
 import { hitotsuLanguage } from "./hitotsuPresses";
 import { hitotsuScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 const cqw = (value: number) => `${value}cqw`;
 /** A card on the table, in hundredths of the table's width, as the family card games lay theirs. */
@@ -38,7 +38,7 @@ const UNDER_CARDS = ROW + 27;
  * cards played before the top one lie under it, turned, as a pile does.
  */
 export function HitotsuTableTop({ game, appearance }: { game: HitotsuGame; appearance?: Appearance }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const HITOTSU_COPY = hitotsuScreenWords(say.locale);
   const top = hitotsuTop(game);
   const look = HITOTSU_COLOUR_LOOK[game.colour];
@@ -46,7 +46,7 @@ export function HitotsuTableTop({ game, appearance }: { game: HitotsuGame; appea
   return (
     <CardTableSurface appearance={appearance}>
       {game.stock.length === 0 ? null : (
-        <span className="absolute block" style={{ left: cqw(19), top: cqw(ROW), width: cqw(CARD) }} data-testid="hitotsu-stock" role="img" aria-label={say.say("party.hitotsu.stockAria")}>
+        <span className="absolute block" style={{ left: cqw(19), top: cqw(ROW), width: cqw(CARD) }} data-testid="hitotsu-stock" role="img" aria-label={say("party.hitotsu.stockAria")}>
           <HitotsuCardView faceUp={false} />
         </span>
       )}
@@ -67,7 +67,7 @@ export function HitotsuTableTop({ game, appearance }: { game: HitotsuGame; appea
         data-testid="hitotsu-discard"
         data-card={top}
         role="img"
-        aria-label={say.say("party.hitotsu.topAria", { card: hitotsuCardLabel(top, hitotsuLanguage(say)) })}
+        aria-label={say("party.hitotsu.topAria", { card: hitotsuCardLabel(top, hitotsuLanguage(say)) })}
       >
         <HitotsuCardView card={top} called={isWild(top) ? game.colour : undefined} />
       </span>
@@ -86,7 +86,7 @@ export function HitotsuTableTop({ game, appearance }: { game: HitotsuGame; appea
       </TableWords>
       {game.pending > 0 ? (
         <TableWords left={38.5} top={UNDER_CARDS} width={32} testId="hitotsu-pending">
-          {say.say("party.hitotsu.waiting", { count: String(game.pending) })}
+          {say("party.hitotsu.waiting", { count: String(game.pending) })}
         </TableWords>
       ) : null}
     </CardTableSurface>

@@ -1,5 +1,5 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { inspiredByIn } from "../gomoku/inspiredBy";
-import { speaker } from "../i18n/i18n";
 import { overlay, pickLine } from "../i18n/copyTable";
 import type { Locale } from "../i18n/i18n.types";
 import { jaText } from "../i18n/jaText";
@@ -47,7 +47,7 @@ export function puzzleName(kind: PuzzleKind, locale: Locale): string {
   return locale === "ja" ? copy.kanji : copy.label;
 }
 
-const nameIn = (display: { label: string; kanji: string }, locale: Locale): string => speaker(locale).pairName(display.label, display.kanji).text;
+const nameIn = (display: { label: string; kanji: string }, locale: Locale): string => translatorFor(locale).pairName(display.label, display.kanji).text;
 
 /** A name set inside a sentence: lower case where the language has case, except German, which keeps a noun's capital. */
 const midSentence = (name: string, locale: Locale): string => (locale === "de" ? name : name.toLowerCase());

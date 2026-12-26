@@ -1,4 +1,4 @@
-import type { Review } from "./dictionaries/ja.drafted.constants";
+import type { Review } from "./messageReview";
 
 /**
  * The shape of Japanese copy that belongs to data: a game's rules, an

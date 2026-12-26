@@ -1,8 +1,8 @@
 import Link from "@/components/ui/Link";
 
 import { LevelName } from "@/components/xp/LevelName";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import { weave } from "@/lib/i18n/weave";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import { countText } from "@/lib/rating/figures";
 import { DIRECTORY_WHO, type DirectoryWho } from "@/lib/rating/directoryFilter";
 import type { RecordScope } from "@/lib/rating/recordScope";
@@ -36,14 +36,14 @@ export async function YourXpStanding({
   reader: TestModeReader;
 }) {
   if (viewer === null) return null;
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
 
   /* A reader is a person, and a board narrowed to the computer players is not
      one they can be on: said, rather than a rank counted among programs. */
   if (who === DIRECTORY_WHO.computers) {
     return (
       <p className="text-sm" data-testid="your-xp">
-        {say.say("xp.standing.computers")}
+        {say("xp.standing.computers")}
       </p>
     );
   }
@@ -55,17 +55,17 @@ export async function YourXpStanding({
   if (total <= 0) {
     return (
       <p className="text-sm" data-testid="your-xp">
-        {weave(say.say("xp.standing.none"), {
-          level: (
+        {say.rich("xp.standing.none", {
+          level: () => (
             <Link href={levelPath(level)} className="underline underline-offset-4">
-              {say.say("xp.standing.levelName", { level: String(level), name: xpLevelName(level, say.locale) })}
+              {say("xp.standing.levelName", { level: String(level), name: xpLevelName(level, say.locale) })}
             </Link>
           ),
-          finish: (
+          finish: () => (
             <Link href="/games/new" className="underline underline-offset-4">
-              {say.say("xp.standing.finish")}
+              {say("xp.standing.finish")}
             </Link>
-          ),
+          )
         })}
       </p>
     );
@@ -75,23 +75,23 @@ export async function YourXpStanding({
 
   return (
     <p className="text-sm" data-testid="your-xp" data-rank={rank ?? undefined}>
-      {weave(say.say("xp.standing.have"), {
-        total: countText(total, say.locale),
-        badge: <LevelName level={level} linkable={false} />,
-        name: (
+      {say.rich("xp.standing.have", {
+        total: () => countText(total, say.locale),
+        badge: () => <LevelName level={level} linkable={false} />,
+        name: () => (
           <Link href={levelPath(level)} className="underline underline-offset-4">
             {xpLevelName(level, say.locale)}
           </Link>
-        ),
+        )
       })}
       {rank === null ? (
-        <span className="text-muted"> {say.say("xp.standing.marked")}</span>
+        <span className="text-muted"> {say("xp.standing.marked")}</span>
       ) : (
         /* Ties share a number: two members on one total are level with each
            other, and separating them by `id` would be an order nobody can see. */
         <span className="text-muted">
           {" "}
-          {say.say(who === DIRECTORY_WHO.people ? "xp.standing.rankPeople" : "xp.standing.rankBoard", {
+          {say(who === DIRECTORY_WHO.people ? "xp.standing.rankPeople" : "xp.standing.rankBoard", {
             rank: countText(rank, say.locale),
             total: countText(board.total, say.locale),
           })}

@@ -1,7 +1,7 @@
+import { placeholdersIn } from "@/lib/i18n/messageFiles";
 import { describe, expect, it } from "vitest";
-
-import { PHRASES, PHRASE_KEYS } from "@/lib/i18n/i18n.constants";
-import { placeholdersIn } from "@/lib/i18n/i18n";
+import { english as PHRASES } from "@/lib/i18n/messageReview";
+const PHRASE_KEYS = Object.keys(PHRASES);
 
 import { FEED_KINDS, FEED_OUTCOMES } from "./feed.constants";
 import type { FeedEntry, FeedNewsEntry } from "./feed.types";

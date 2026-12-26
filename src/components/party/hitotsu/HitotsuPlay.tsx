@@ -28,7 +28,7 @@ import { HitotsuSeats } from "./HitotsuSeats";
 import { HitotsuTableTop } from "./HitotsuTableTop";
 import { useHitotsuComputer } from "./useHitotsuComputer";
 import { cardTableWords, hitotsuScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * A GAME OF HITOTSU ROUND ONE DEVICE, with a computer in any seat nobody sits
@@ -43,7 +43,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * and shows that player's cards only once they say they have it.
  */
 export function HitotsuPlay({ game, keep, appearance, gameHref, ready }: { game: HitotsuGame; keep: (game: HitotsuGame | null) => void; appearance: Appearance; gameHref: string; ready: { "data-ready": string } }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_ENDING_COPY = gameEndingCopy(say);
   const CARD_TABLE_COPY = cardTableWords(say.locale);
   const HITOTSU_COPY = hitotsuScreenWords(say.locale);

@@ -1,10 +1,9 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
+
 import type { BoardThemeTokens } from "@/components/board/board.types";
 import { BUTTON_BASE, BUTTON_QUIET, PLAY_BUTTON } from "@/components/ui/ui.constants";
 import { isComputer, passViewStart, stepView } from "@/lib/puzzles/kumimoji/party";
@@ -29,22 +28,22 @@ import { PARTY_ALL_GRID, PARTY_HAND_TILE_PX, PARTY_PASS_LAYER, TILE, TILE_PICTUR
  */
 
 /** A player's standing in a word or two: won, out, resigned, whose turn. */
-function standingOf(game: PartyGame, at: number, say: Speaker): string {
+function standingOf(game: PartyGame, at: number, say: Say): string {
   const word = winnersOf(game).includes(at)
-    ? say.say("pkumi.board.won")
+    ? say("pkumi.board.won")
     : game.resigned.includes(at)
-      ? say.say("pkumi.board.resigned")
+      ? say("pkumi.board.resigned")
       : game.out.includes(at)
-        ? say.say("pkumi.board.wentOut")
+        ? say("pkumi.board.wentOut")
         : game.ending === null && at === game.turn
-          ? say.say("pkumi.board.toPlay")
+          ? say("pkumi.board.toPlay")
           : null;
   return word === null ? "" : `${dotOf(say)}${word}`;
 }
 
 /** One player's crossword and hand, read-only, with their name and how many tiles each holds; `overTable` is laid over the table alone, never the hand. */
 export function PartyBoard({ game, at, theme, overTable = null }: { game: PartyGame; at: number; theme: BoardThemeTokens; overTable?: ReactNode }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const describe = tileSaid(say);
   const player = game.players[at]!;
   return (
@@ -62,7 +61,7 @@ export function PartyBoard({ game, at, theme, overTable = null }: { game: PartyG
           {isComputer(game, at) ? <ComputerMark /> : null}
         </span>
         <span className="shrink-0 text-xs text-muted tabular-nums" data-testid="kumimoji-party-board-counts">
-          {say.say("pkumi.board.laid", { laid: String(player.tiles.size), hand: String(player.hand.length) })}
+          {say("pkumi.board.laid", { laid: String(player.tiles.size), hand: String(player.hand.length) })}
           {standingOf(game, at, say)}
         </span>
       </figcaption>
@@ -70,10 +69,10 @@ export function PartyBoard({ game, at, theme, overTable = null }: { game: PartyG
         <KumimojiTable tiles={player.tiles} theme={theme} readOnly boxClass={TILE_PICTURE_BOX} />
         {overTable}
       </div>
-      <div className="flex min-h-7 flex-wrap items-center gap-1" data-testid="kumimoji-party-hand" aria-label={say.say("pkumi.board.handAria", { name: seatName(say, game, at) })}>
+      <div className="flex min-h-7 flex-wrap items-center gap-1" data-testid="kumimoji-party-hand" aria-label={say("pkumi.board.handAria", { name: seatName(say, game, at) })}>
         {player.hand.length === 0 ? (
           <span className="text-xs text-muted" data-testid="kumimoji-party-hand-empty">
-            {say.say("pkumi.board.noTiles")}
+            {say("pkumi.board.noTiles")}
           </span>
         ) : null}
         {player.hand.map((letter, place) => {
@@ -102,13 +101,13 @@ export function PartyBoard({ game, at, theme, overTable = null }: { game: PartyG
  * to your desk (`onOwn`); anybody else's large, read-only, with a way back.
  */
 export function KumimojiPartyAll({ game, theme, own = null, onOwn, onClose }: { game: PartyGame; theme: BoardThemeTokens; own?: number | null; onOwn?: () => void; onClose?: () => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [open, setOpen] = useState<number | null>(null);
   if (open !== null) {
     return (
       <div className="flex flex-col gap-3" data-testid="kumimoji-party-one" data-player={open}>
         <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} self-start`} onClick={() => setOpen(null)} data-testid="kumimoji-party-one-back">
-          {say.say("pkumi.board.allTablesBack")}
+          {say("pkumi.board.allTablesBack")}
         </button>
         <PartyBoard game={game} at={open} theme={theme} />
       </div>
@@ -118,7 +117,7 @@ export function KumimojiPartyAll({ game, theme, own = null, onOwn, onClose }: { 
     <div className="flex flex-col gap-3" data-testid="kumimoji-party-all">
       {onClose === undefined ? null : (
         <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} self-start`} onClick={onClose} data-testid="kumimoji-party-all-close">
-          {say.say(own === null ? "pkumi.board.back" : "pkumi.board.backToMine")}
+          {say(own === null ? "pkumi.board.back" : "pkumi.board.backToMine")}
         </button>
       )}
       <ul className={PARTY_ALL_GRID}>
@@ -128,7 +127,7 @@ export function KumimojiPartyAll({ game, theme, own = null, onOwn, onClose }: { 
               type="button"
               className="w-full min-w-0 rounded-xl p-1 text-left outline-none hover:bg-moss-soft/30 focus-visible:ring-2 focus-visible:ring-moss"
               onClick={() => (at === own && onOwn !== undefined ? onOwn() : setOpen(at))}
-              aria-label={at === own ? say.say("pkumi.board.backToMineAria") : say.say("pkumi.board.lookAt", { name: seatName(say, game, at) })}
+              aria-label={at === own ? say("pkumi.board.backToMineAria") : say("pkumi.board.lookAt", { name: seatName(say, game, at) })}
               data-testid="kumimoji-party-all-table"
               data-player={at}
               data-own={at === own ? "true" : undefined}
@@ -154,7 +153,7 @@ const SWIPE_PX = 40;
  * and the way to end the game.
  */
 export function KumimojiPartyPass({ game, theme, onUncover, children }: { game: PartyGame; theme: BoardThemeTokens; onUncover: () => void; children: ReactNode }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const name = seatName(say, game, game.turn);
   const [viewing, setViewing] = useState(() => passViewStart(game));
   const [all, setAll] = useState(false);
@@ -175,13 +174,13 @@ export function KumimojiPartyPass({ game, theme, onUncover, children }: { game: 
   return (
     <div className="flex flex-col gap-3" data-testid="kumimoji-party-pass-screen" data-viewing={viewing}>
       <div className="flex items-center justify-between gap-2">
-        <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-3`} onClick={() => step(-1)} aria-label={say.say("pkumi.board.before")} data-testid="kumimoji-party-view-prev">
+        <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-3`} onClick={() => step(-1)} aria-label={say("pkumi.board.before")} data-testid="kumimoji-party-view-prev">
           ‹
         </button>
         <span className="min-w-0 truncate text-sm text-muted" data-testid="kumimoji-party-viewing">
-          {say.say("pkumi.board.viewing", { name: seatName(say, game, viewing), at: String(viewing + 1), count: String(game.players.length) })}
+          {say("pkumi.board.viewing", { name: seatName(say, game, viewing), at: String(viewing + 1), count: String(game.players.length) })}
         </span>
-        <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-3`} onClick={() => step(1)} aria-label={say.say("pkumi.board.next")} data-testid="kumimoji-party-view-next">
+        <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-3`} onClick={() => step(1)} aria-label={say("pkumi.board.next")} data-testid="kumimoji-party-view-next">
           ›
         </button>
       </div>
@@ -206,21 +205,21 @@ export function KumimojiPartyPass({ game, theme, onUncover, children }: { game: 
             <div className={PARTY_PASS_LAYER} data-testid="kumimoji-party-cover" data-player={game.turn}>
               {game.lastTurns === null ? null : (
                 <p className="text-sm font-semibold text-shu" data-testid="kumimoji-party-last">
-                  {say.say("pkumi.board.wentOutLast", { names: lineOf(say, game.out.map((at) => seatName(say, game, at))), name })}
+                  {say("pkumi.board.wentOutLast", { names: lineOf(say, game.out.map((at) => seatName(say, game, at))), name })}
                 </p>
               )}
               <p className="text-lg font-semibold" data-testid="kumimoji-party-pass">
-                {say.say("pkumi.board.passTo", { name })}
+                {say("pkumi.board.passTo", { name })}
               </p>
               <button type="button" className={`${PLAY_BUTTON} pointer-events-auto`} onClick={onUncover} data-testid="kumimoji-party-uncover">
-                {say.say("pkumi.board.imName", { name })}
+                {say("pkumi.board.imName", { name })}
               </button>
             </div>
           }
         />
       </div>
       <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET}`} onClick={() => setAll(true)} data-testid="kumimoji-party-all-open">
-        <Paired en={say.say("pkumi.board.allTablesOpen")} kanji="全" kanjiClassName="opacity-70" inReadersLanguage />
+        <Paired en={say("pkumi.board.allTablesOpen")} kanji="全" kanjiClassName="opacity-70" inReadersLanguage />
       </button>
       {children}
     </div>

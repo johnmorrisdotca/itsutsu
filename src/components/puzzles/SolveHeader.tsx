@@ -1,9 +1,8 @@
 "use client";
 
 import type { ReactNode } from "react";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BUTTON_BASE, BUTTON_QUIET, TAP_HEIGHT } from "@/components/ui/ui.constants";
 import { HEAD_START_DISPLAY } from "@/lib/gomoku/headStartWords";
 import { clockText } from "@/lib/puzzles/clockText";
@@ -44,7 +43,7 @@ export function SolveHeader({
 }) {
   // A countdown where one was chosen (`PuzzleClockContext`), in the clock's own place.
   const clock = usePuzzleClock();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
     <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
       <div className={help === undefined ? "contents" : "flex w-full min-w-0 flex-wrap items-center justify-between gap-x-3 gap-y-1"}>
@@ -69,11 +68,11 @@ export function SolveHeader({
               </span>
             ) : wordCountOfGivens(puzzle.givens) === 4 ? (
               <span data-testid="puzzle-asked-yotsugo">
-                {" "}· <Paired en={say.say("pword.mode.fourWords")} kanji={YOTSUGO_DISPLAY.kanji} />
+                {" "}· <Paired en={say("pword.mode.fourWords")} kanji={YOTSUGO_DISPLAY.kanji} />
               </span>
             ) : wordCountOfGivens(puzzle.givens) === 2 ? (
               <span data-testid="puzzle-asked-futago">
-                {" "}· <Paired en={say.say("pword.mode.twoWords")} kanji={FUTAGO_DISPLAY.kanji} />
+                {" "}· <Paired en={say("pword.mode.twoWords")} kanji={FUTAGO_DISPLAY.kanji} />
               </span>
             ) : null}
             {headStart ? (
@@ -97,7 +96,7 @@ export function SolveHeader({
       */}
       <div className="flex items-center gap-2">
         {clock === "none" ? (
-          <p className={PUZZLE_CLOCK} data-testid="puzzle-clock" aria-label={say.say("puzzle.solve.timeTaken")}>
+          <p className={PUZZLE_CLOCK} data-testid="puzzle-clock" aria-label={say("puzzle.solve.timeTaken")}>
             {clockText(elapsedMs)}
           </p>
         ) : (
@@ -113,7 +112,7 @@ export function SolveHeader({
             aria-keyshortcuts={puzzle.kind === "gomoji" ? SPACE_KEY : "P"}
             data-testid="puzzle-pause"
           >
-            {say.say(pausing.paused ? "puzzle.solve.resume" : "puzzle.solve.pause")}
+            {say(pausing.paused ? "puzzle.solve.resume" : "puzzle.solve.pause")}
           </button>
         ) : null}
         {pausing !== undefined && !pausing.racing ? <PuzzleNewGameBeside kind={puzzle.kind} /> : null}

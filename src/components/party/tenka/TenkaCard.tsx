@@ -1,5 +1,5 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { GameName } from "@/components/games/GameName";
 import { PartyTableCard } from "@/components/party/PartyTableCard";
 
@@ -10,7 +10,7 @@ import { TENKA_PHASES, TENKA_WORLD_ROUNDS } from "@/lib/party/tenka/tenka.consta
 import { MarbleChip } from "../MarbleChip";
 import { useKeptTenkaGame } from "./tenkaStore";
 import { partyScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { tenkaRoundLine } from "./tenkaWords";
 import { partyPlayerName } from "@/lib/party/partyNames";
 
@@ -22,16 +22,16 @@ import { partyPlayerName } from "@/lib/party/partyNames";
  * a finished one has nothing left to come back to.
  */
 export function TenkaCard() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PARTY_COPY = partyScreenWords(say.locale);
   const [game] = useKeptTenkaGame();
   if (game === undefined || game === null || game.phase === TENKA_PHASES.over) return null;
   const variant = PARTY_KINDS.tenka;
   return (
     <PartyTableCard thumb={variant} heading={PARTY_COPY.card} href={passAndPlayPath(variant)} resume={PARTY_COPY.resume} dataVariant={variant}>
-      <GameName variant={variant} /> · {say.count("count.player", game.players.length)} · {tenkaRoundLine(say, game.round, game.rounds, TENKA_WORLD_ROUNDS)} ·
+      <GameName variant={variant} /> · {say("count.player", { ...countValues(say.locale, game.players.length) })} · {tenkaRoundLine(say, game.round, game.rounds, TENKA_WORLD_ROUNDS)} ·
       <MarbleChip player={game.toPlay} />
-      {say.say("party.toPlay", { name: partyPlayerName(game, game.toPlay, say) })}
+      {say("party.toPlay", { name: partyPlayerName(game, game.toPlay, say) })}
     </PartyTableCard>
   );
 }

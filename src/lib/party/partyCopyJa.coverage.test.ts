@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
 import { CASUAL_DISPLAY, CASUAL_KIND_LIST } from "@/lib/casual/casual.constants";
@@ -6,7 +7,7 @@ import { looksLikeEnglish } from "../../../scripts/check-i18n-strings.mjs";
 import { overlayLines } from "@/lib/i18n/copyTable";
 import { orphaned, problemsWith, unanswered } from "@/lib/i18n/copyTableAudit";
 import { PARTY_COPY_JA } from "@/lib/i18n/dictionaries/party.ja.constants";
-import { speaker } from "@/lib/i18n/i18n";
+
 import { casualCopy, partyCopy } from "./partyCopy";
 import { PARTY_DISPLAY, PARTY_KIND_LIST } from "./party.constants";
 import { partyRulesPage } from "./partyRulesPage";
@@ -52,17 +53,17 @@ describe("every party, card and casual game speaks Japanese", () => {
   });
 
   it.each(PARTY_KIND_LIST)("%s: a rules page for a reader of Japanese is Japanese", (kind) => {
-    const ja = partyRulesPage(kind, speaker("ja"));
+    const ja = partyRulesPage(kind, translatorFor("ja"));
     for (const [where, text] of [["tagline", ja.tagline], ["origin", ja.origin], ...[...ja.object, ...ja.board, ...ja.play, ...ja.house].map((one, at) => [`line ${at}`, one] as const)]) {
       expect(JAPANESE.test(text), `${kind} ${where}: ${text.slice(0, 50)}`).toBe(true);
     }
-    expect(looksLikeEnglish(partyRulesPage(kind, speaker("en")).tagline)).toBe(true);
+    expect(looksLikeEnglish(partyRulesPage(kind, translatorFor("en")).tagline)).toBe(true);
   });
 
   it.each(CASUAL_KIND_LIST)("%s: its rules page speaks the reader's language", (kind) => {
-    const ja = casualRulesPage(kind, speaker("ja"));
+    const ja = casualRulesPage(kind, translatorFor("ja"));
     for (const text of [ja.tagline, ja.origin, ...ja.object, ...ja.board, ...ja.play, ...ja.house]) expect(JAPANESE.test(text), `${kind}: ${text.slice(0, 50)}`).toBe(true);
-    const en = casualRulesPage(kind, speaker("en"));
+    const en = casualRulesPage(kind, translatorFor("en"));
     expect(en.house.length).toBe(ja.house.length);
     for (const text of en.house) expect(JAPANESE.test(text)).toBe(false);
   });

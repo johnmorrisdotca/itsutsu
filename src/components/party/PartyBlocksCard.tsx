@@ -1,5 +1,5 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { GameName } from "@/components/games/GameName";
 import { PartyTableCard } from "@/components/party/PartyTableCard";
 
@@ -10,7 +10,7 @@ import { passAndPlayPath } from "@/lib/gomoku/slugs";
 import { MarbleChip } from "./MarbleChip";
 import { useKeptBlocksParty } from "./partyBlocksStore";
 import { blocksWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * BLOCK FIVE FOR FOUR, WAITING IN MY GAMES. "Anything a person plays is kept
@@ -19,16 +19,16 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * beside the other tables. Only while it is going.
  */
 export function PartyBlocksCard() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PARTY_BLOCKS_COPY = blocksWords(say.locale);
   const [game] = useKeptBlocksParty();
   if (game === undefined || game === null || game.status !== BLOCKS_STATUS.playing) return null;
   const laid = game.moves.length;
   return (
     <PartyTableCard thumb={BLOCKS_PARTY_VARIANT} heading={PARTY_BLOCKS_COPY.card} href={passAndPlayPath(BLOCKS_PARTY_VARIANT)} resume={PARTY_BLOCKS_COPY.resume} testId="blocks-game" continueTestId="blocks-game-continue">
-      <GameName variant={BLOCKS_PARTY_VARIANT} /> {say.say("party.blocks.forFour")} · {say.count("party.blocks.cardLaid", laid)} ·
+      <GameName variant={BLOCKS_PARTY_VARIANT} /> {say("party.blocks.forFour")} · {say("party.blocks.cardLaid", { ...countValues(say.locale, laid) })} ·
       <MarbleChip player={game.toPlay} />
-      {say.say("party.toPlay", { name: partyPlayerName(game.players, game.toPlay, say) })}
+      {say("party.toPlay", { name: partyPlayerName(game.players, game.toPlay, say) })}
     </PartyTableCard>
   );
 }

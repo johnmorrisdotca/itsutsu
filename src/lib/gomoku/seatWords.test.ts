@@ -1,6 +1,6 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
-import { speaker } from "../i18n/i18n";
 import { stoneName } from "./seatWords";
 
 describe("a colour named in the reader's language", () => {
@@ -14,6 +14,6 @@ describe("a colour named in the reader's language", () => {
     ["zh-Hans", "黑方", "白方"],
     ["zh-Hant", "黑方", "白方"],
   ] as const)("%s", (locale, black, white) => {
-    expect([stoneName(speaker(locale), "black"), stoneName(speaker(locale), "white")]).toEqual([black, white]);
+    expect([stoneName(translatorFor(locale), "black"), stoneName(translatorFor(locale), "white")]).toEqual([black, white]);
   });
 });

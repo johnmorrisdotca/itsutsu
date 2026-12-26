@@ -1,5 +1,7 @@
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import { DEFAULT_LOCALE } from "@/lib/i18n/i18n.constants";
-import { speaker, type Speaker } from "@/lib/i18n/i18n";
+
 import { PIECE_COLOURS, TOO_ALIKE, isPieceColour, nextFreeColour, offerWords, type PieceColour } from "./pieceColours";
 import { distance } from "./colourMath";
 
@@ -69,8 +71,8 @@ export function tableColourRefusal(
 }
 
 /** What a table's refusal says, beside the chooser. */
-export function tableRefusalWords(refusal: TableColourRefusal, say: Speaker = speaker(DEFAULT_LOCALE)): string {
-  const said = say.say(
+export function tableRefusalWords(refusal: TableColourRefusal, say: Say = translatorFor(DEFAULT_LOCALE)): string {
+  const said = say(
     refusal.reason === "same" ? "pieces.table.same" : refusal.reason === "letter" ? "pieces.table.letter" : "pieces.table.alike",
   );
   return refusal.offer === null ? said : `${said}${offerWords(refusal.offer, say)}`;

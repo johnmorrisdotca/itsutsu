@@ -3,8 +3,7 @@
 import { useEffect, useImperativeHandle, useRef, type Ref } from "react";
 
 import type { SolidMount } from "@johnmorrisdotca/meikyuu/3d/play";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { loadSolidPackage, MEIKYUU_LOOK } from "@/lib/puzzles/meikyuu/browser";
 import { encodeCells } from "@/lib/puzzles/meikyuu/steps";
 import { stoneOptionOf, type StoneLimit } from "@/lib/puzzles/meikyuu/stones";
@@ -68,7 +67,7 @@ export function SolidBoard({
     stonesNow.current = stones;
     mount.current?.set({ stones: stoneOptionOf(stones) });
   }, [stones]);
-  const { locale } = useSpeaker();
+  const { locale } = usePageTranslations();
   const languageNow = useRef(locale);
   useEffect(() => {
     languageNow.current = locale;

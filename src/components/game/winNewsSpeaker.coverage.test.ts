@@ -1,5 +1,5 @@
-import { readFileSync } from "node:fs";
-import { execFileSync } from "node:child_process";
+import { readFileSync, readdirSync } from "node:fs";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
 /**
@@ -9,8 +9,8 @@ import { describe, expect, it } from "vitest";
  * Kumimoji's and Mahjong's (looked at on 2026-11-02). Every call in the components passes the speaker, and no
  * component reads the English copy table (`WIN_COVER_COPY`) for a label.
  */
-const FILES = execFileSync("git", ["ls-files", "src"], { encoding: "utf8" })
-  .split("\n")
+const FILES = readdirSync("src", { recursive: true, encoding: "utf8" })
+  .map((file) => join("src", file))
   .filter((path) => /\.tsx?$/.test(path) && !path.endsWith(".test.ts") && !path.endsWith("winNews.ts") && !path.endsWith("winCover.constants.ts"));
 
 /** How many arguments a call has, read from its parentheses (strings and nested brackets skipped). */

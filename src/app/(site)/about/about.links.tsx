@@ -1,10 +1,10 @@
+import type { Say, CountKey } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import Link from "@/components/ui/Link";
 import type { ReactNode } from "react";
 
-import type { Speaker } from "@/lib/i18n/i18n";
-import type { CountKey } from "@/lib/i18n/i18n";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
-import { markup, type MarkupRenderer } from "@/lib/i18n/markup";
+import type { RichTagsFunction } from "next-intl";
 import { ASK_FOR_INVITE_PATH } from "@/components/auth/askForInvite.constants";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import { gamePath } from "@/lib/gomoku/slugs";
@@ -67,10 +67,41 @@ export function Out({ href, children }: { href: string; children: ReactNode }) {
  * The tags a paragraph's phrase may carry (`markup`): a game, a page of this site, another site, italics, and the
  * mincho face a Japanese word sits in. A phrase says which kind of link it means and nothing about how it is drawn.
  */
-const RENDERERS: Record<string, MarkupRenderer> = {
-  game: (content, argument) => <Game variant={argument ?? ""}>{content}</Game>,
-  in: (content, argument) => <Inside href={argument ?? "/"}>{content}</Inside>,
-  out: (content, argument) => <Out href={argument ?? ""}>{content}</Out>,
+const RENDERERS: Record<string, RichTagsFunction> = {
+  "game_reversi": (content) => <Game variant="reversi">{content}</Game>,
+  "game_freestyle": (content) => <Game variant="freestyle">{content}</Game>,
+  "game_ninuki": (content) => <Game variant="ninuki">{content}</Game>,
+  "out_www-itsyourturn-com": (content) => <Out href="https://www.itsyourturn.com/">{content}</Out>,
+  "out_www-goldtoken-com": (content) => <Out href="https://www.goldtoken.com/">{content}</Out>,
+  "out_www-littlegolem-net": (content) => <Out href="https://www.littlegolem.net/">{content}</Out>,
+  "game_renju": (content) => <Game variant="renju">{content}</Game>,
+  "game_connect6": (content) => <Game variant="connect6">{content}</Game>,
+  "game_tictactoe": (content) => <Game variant="tictactoe">{content}</Game>,
+  "game_dropFour": (content) => <Game variant="dropFour">{content}</Game>,
+  "game_classicReversi": (content) => <Game variant="classicReversi">{content}</Game>,
+  "game_antiReversi": (content) => <Game variant="antiReversi">{content}</Game>,
+  "game_miniReversi": (content) => <Game variant="miniReversi">{content}</Game>,
+  "game_grandReversi": (content) => <Game variant="grandReversi">{content}</Game>,
+  "game_honeycomb": (content) => <Game variant="honeycomb">{content}</Game>,
+  "in_history": (content) => <Inside href="/history">{content}</Inside>,
+  "in_players-ladder": (content) => <Inside href="/players/ladder">{content}</Inside>,
+  "game_go": (content) => <Game variant="go">{content}</Game>,
+  "game_hex": (content) => <Game variant="hex">{content}</Game>,
+  "in_releases": (content) => <Inside href="/releases">{content}</Inside>,
+  "out_www-red-bean-com-sgf": (content) => <Out href="https://www.red-bean.com/sgf/">{content}</Out>,
+  "in_xp": (content) => <Inside href="/xp">{content}</Inside>,
+  "in_players-bots": (content) => <Inside href="/players/bots">{content}</Inside>,
+  "in_games": (content) => <Inside href="/games">{content}</Inside>,
+  "out_www-pente-org": (content) => <Out href="https://www.pente.org/">{content}</Out>,
+  "in_learn-renju": (content) => <Inside href="/learn/renju">{content}</Inside>,
+  "out_pente-org": (content) => <Out href="https://pente.org/">{content}</Out>,
+  "out_www-playok-com": (content) => <Out href="https://www.playok.com/">{content}</Out>,
+  "in_join": (content) => <Inside href="/join">{content}</Inside>,
+  "in_learn": (content) => <Inside href="/learn">{content}</Inside>,
+  "out_www-puzzlemadness-co-uk": (content) => <Out href="https://www.puzzlemadness.co.uk/">{content}</Out>,
+  "out_www-vint-ee": (content) => <Out href="https://www.vint.ee/">{content}</Out>,
+  "in_famous": (content) => <Inside href="/famous">{content}</Inside>,
+  "in_players": (content) => <Inside href="/players">{content}</Inside>,
   ask: (content) => <Inside href={ASK_FOR_INVITE_PATH}>{content}</Inside>,
   em: (content) => <em>{content}</em>,
   jp: (content) => <span className="font-mincho">{content}</span>,
@@ -79,21 +110,21 @@ const RENDERERS: Record<string, MarkupRenderer> = {
 
 /** One paragraph of the About page: the reader's phrase, its tags drawn as links and italics, its `{names}` filled. */
 export function rich(
-  say: Speaker,
+  say: Say,
   key: PhraseKey,
   vars: Readonly<Record<string, string | number>> = {},
   parts: Readonly<Record<string, ReactNode>> = {},
 ): ReactNode {
-  return markup(say.say(key, { ...vars, site: SITE_NAME }), RENDERERS, parts);
+  return say.rich(key, { ...RENDERERS, ...vars, site: SITE_NAME, ...Object.fromEntries(Object.entries(parts).map(([name, node]) => [name, () => node])) });
 }
 
 /** The same, for a paragraph whose wording follows a count (`say.count`): one phrase for one, another for the rest. */
 export function richCount(
-  say: Speaker,
+  say: Say,
   key: CountKey,
   count: number,
   vars: Readonly<Record<string, string | number>> = {},
   parts: Readonly<Record<string, ReactNode>> = {},
 ): ReactNode {
-  return markup(say.count(key, count, { ...vars, site: SITE_NAME }), RENDERERS, parts);
+  return rich(say, key, { ...vars, ...countValues(say.locale, count) }, parts);
 }

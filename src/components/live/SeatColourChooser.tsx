@@ -10,7 +10,7 @@ import { stoneName } from "@/lib/gomoku/seatWords";
 import type { Stone } from "@/lib/gomoku/gomoku.types";
 import { pieceColourName, type PieceColour } from "@/lib/pieces/pieceColours";
 import { refusalWords, seatColourRefusal, type SeatColours } from "@/lib/pieces/seatColours";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { ROOM_FOR_THREE_LINES } from "@/components/ui/ui.constants";
 
 import { rememberPieceColour } from "./rememberPieceColour";
@@ -53,7 +53,7 @@ export function SeatColourChooser({
   saves: boolean;
   onChanged: (colours: SeatColours) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [problem, setProblem] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const side = stoneName(say, seat);
@@ -91,26 +91,26 @@ export function SeatColourChooser({
       <p className={first ? `text-sm ${ROOM_FOR_THREE_LINES} sm:min-h-[2lh]` : "text-sm"}>
         {first ? (
           <>
-            <span className="font-semibold">{say.say("live.yourPieces")}</span>{" "}
+            <span className="font-semibold">{say("live.yourPieces")}</span>{" "}
             {say.pairsWithKanji ? <span className="font-mincho text-muted">色</span> : null}
             {say.pairsWithKanji ? " — " : "："}
             {chosen === null
-              ? say.say("live.seatColourFirst", { colour: side.toLowerCase() })
-              : say.say("live.seatColourChosen", { name: pieceColourName(say, chosen), colour: side })}
+              ? say("live.seatColourFirst", { colour: side.toLowerCase() })
+              : say("live.seatColourChosen", { name: pieceColourName(say, chosen), colour: side })}
           </>
         ) : (
           <span className="text-muted">
             {chosen === null
-              ? say.say("live.seatColourLine", { colour: side })
-              : say.say("live.seatColourLineNamed", { colour: side, name: pieceColourName(say, chosen) })}
+              ? say("live.seatColourLine", { colour: side })
+              : say("live.seatColourLineNamed", { colour: side, name: pieceColourName(say, chosen) })}
           </span>
         )}
       </p>
       <PieceColourPicker
         value={chosen}
         onChoose={(colour) => void choose(colour)}
-        usual={{ face: seat === "black" ? set.black : set.white, name: say.say("live.seatColourUsual", { colour: side }) }}
-        label={say.say("live.seatColourPlaying", { colour: side })}
+        usual={{ face: seat === "black" ? set.black : set.white, name: say("live.seatColourUsual", { colour: side }) }}
+        label={say("live.seatColourPlaying", { colour: side })}
         unavailable={(colour) => {
           const refusal = seatColourRefusal(seat, colour, colours);
           return refusal === null ? null : refusalWords(refusal, say);

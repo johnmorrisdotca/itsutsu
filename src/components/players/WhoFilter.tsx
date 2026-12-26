@@ -1,5 +1,6 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { Paired } from "@/components/i18n/Paired";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { ViewTabs } from "@/components/ui/ViewTabs";
 import { DIRECTORY_WHO, DIRECTORY_WHO_LIST, type DirectoryWho } from "@/lib/rating/directoryFilter";
 
@@ -26,9 +27,9 @@ export function WhoFilter({
   say,
   who,
   hrefFor,
-  label = say.say("players.whoLabel"),
+  label = say("players.whoLabel"),
 }: {
-  say: Speaker;
+  say: Say;
   who: DirectoryWho;
   hrefFor: (who: DirectoryWho) => string;
   label?: string;

@@ -1,7 +1,7 @@
 "use client";
+import type { Say } from "@/lib/i18n/messages.types";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
 import { marbleLabel } from "./partyWords";
 import { usePartyMarbles } from "./partyMarbles";
 import { BoardFrame } from "@/components/board/BoardFrame";
@@ -39,7 +39,7 @@ const SQUARES = Array.from({ length: SIZE * SIZE }, (_, index) => ({ row: Math.f
  */
 export function PartySquareBoard({ game, appearance, selected, targets, onHole, readOnly = false }: PartyBoardProps<PartyHalmaState>) {
   // Every place's marble as this table shows it, with any colour a player chose (`usePartyMarbles`).
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const marbles = usePartyMarbles();
   const spec = VARIANT_SPECS.halma;
   const theme = boardThemeFor(appearance, spec);
@@ -97,7 +97,7 @@ export function PartySquareBoard({ game, appearance, selected, targets, onHole, 
 }
 
 /** A square's name as the two-player board says it — "C13, empty" — and whose piece stands on it. */
-function squareLabel(game: PartyHalmaState, point: { row: number; col: number }, owner: number | null, marbles: readonly PartyMarble[], say: Speaker): string {
+function squareLabel(game: PartyHalmaState, point: { row: number; col: number }, owner: number | null, marbles: readonly PartyMarble[], say: Say): string {
   const where = pointName(SIZE, point);
-  return owner === null ? say.say("party.board.squareEmpty", { where }) : say.say("party.board.pieceOf", { where, name: partyPlayerName(game.players, owner, say), colour: marbleLabel(marbles[owner], say.locale).toLowerCase() });
+  return owner === null ? say("party.board.squareEmpty", { where }) : say("party.board.pieceOf", { where, name: partyPlayerName(game.players, owner, say), colour: marbleLabel(marbles[owner], say.locale).toLowerCase() });
 }

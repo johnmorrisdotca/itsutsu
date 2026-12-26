@@ -1,15 +1,14 @@
 "use client";
 
 import { useEffect, useMemo, useState, useSyncExternalStore, type ReactNode } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Board } from "@/components/board/Board";
 import { DEFAULT_APPEARANCE } from "@/components/board/Board.constants";
 import type { Appearance } from "@/components/board/board.types";
 import { readTurned, subscribeTurned, turnedFor, writeTurned } from "@/components/board/turned";
 import { Button } from "@/components/ui/Controls";
 import { LocalTime } from "@/components/ui/LocalTime";
-import { weave } from "@/lib/i18n/weave";
+
 import { ReplayAdvanced } from "./ReplayAdvanced";
 import { PlayedMoves } from "./PlayedMoves";
 import { MoveCount } from "./MoveCount";
@@ -41,16 +40,18 @@ function MoveList({
   current,
   onJump,
   offerSgf,
+  sgfSettings,
   format,
 }: {
   game: GameDetail;
   current: number;
   onJump: (moveNumber: number) => void;
   offerSgf: boolean;
+  sgfSettings: readonly string[];
   /** How the moves are written, the reader's choice over the record above (`MoveFormatPicker`), so the text copied is the text shown. */
   format: MoveFormatChoice;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [copied, setCopied] = useState(false);
   const names = useMemo(() => game.moves.map((move) => stonelessWord(move.kind) ?? pointIn(format, game.size, move)), [game, format]);
   // A pair a turn; GoldToken writes the turn's number with no stop after it.
@@ -78,10 +79,10 @@ function MoveList({
       <summary className="cursor-pointer list-none text-[0.7rem] font-semibold tracking-[0.14em] text-muted uppercase select-none hover:text-ink">
         {say.pairsWithKanji ? (
           <>
-            {say.say("replay.moves")} <span className="font-mincho normal-case tracking-normal">棋譜</span>
+            {say("replay.moves")} <span className="font-mincho normal-case tracking-normal">棋譜</span>
           </>
         ) : (
-          <span className="font-mincho normal-case tracking-normal">{say.say("replay.moves")}</span>
+          <span className="font-mincho normal-case tracking-normal">{say("replay.moves")}</span>
         )}
         <span className="ml-1 opacity-60 group-open:hidden">+</span>
         <span className="ml-1 hidden opacity-60 group-open:inline">−</span>
@@ -103,10 +104,10 @@ function MoveList({
       </p>
       <span className="flex flex-wrap gap-2">
         <Button onClick={copy} data-testid="copy-moves">
-          {say.say(copied ? "replay.copied" : "replay.copyAsText")}
+          {say(copied ? "replay.copied" : "replay.copyAsText")}
         </Button>
         {/* The same record as a file other programs open, where SGF has a type for the game. */}
-        {offerSgf ? <SgfDownload game={game} /> : null}
+        {offerSgf ? <SgfDownload game={game} settings={sgfSettings} /> : null}
         {/* The draughts family's file, which SGF has no number for (`PdnDownload`). */}
         {offerSgf ? <PdnDownload game={game} /> : null}
       </span>
@@ -121,6 +122,7 @@ export function GameReplay({
   appearance = DEFAULT_APPEARANCE,
   seated = false,
   offerSgf = false,
+  sgfSettings = [],
   offerMosaic = false,
   overlay = null,
   savesToAccount = false,
@@ -172,10 +174,11 @@ export function GameReplay({
    * played here. Defaults to false so no caller offers a file by omission.
    */
   offerSgf?: boolean;
+  sgfSettings?: readonly string[];
   /** Offer the game as one picture of every position, made in the browser — see `GameMosaic`. */
   offerMosaic?: boolean;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const timeline = useMemo(() => replayTimeline(game), [game]);
   /*
    * `initialIndex` is a MOVE NUMBER, handed down from the address
@@ -254,7 +257,7 @@ export function GameReplay({
   const current = game.moves[moveNumber - 1];
 
   return (
-    <BoardFocus label={say.say("replay.boardLabel")} story={story}>
+    <BoardFocus label={say("replay.boardLabel")} story={story}>
     <div
       className="flex w-full flex-col items-start gap-8 lg:flex-row lg:items-stretch"
       data-testid="game-replay"
@@ -303,9 +306,9 @@ export function GameReplay({
               the board" hide this column (display: none, so no screen reader reads it either) and
               draw that line once, in `MoveCount`, where it is the one thing that says it.
             */}
-            {weave(say.say("replay.moveOf", { move: "{move}", last: "{last}" }), {
-              move: <span className="font-mono tabular-nums">{moveNumber}</span>,
-              last: <span className="font-mono tabular-nums">{game.moveCount}</span>,
+            {say.rich("replay.moveOf", {
+              move: () => <span className="font-mono tabular-nums">{moveNumber}</span>,
+              last: () => <span className="font-mono tabular-nums">{game.moveCount}</span>
             })}
             {current !== undefined ? (
               <>
@@ -318,8 +321,8 @@ export function GameReplay({
                 <span className="block text-xs" data-testid="move-made-at">
                   {current.createdAt ? (
                     <>
-                      {weave(say.say(moveNumber === game.moveCount ? "replay.ended" : "replay.made"), {
-                        when: <LocalTime at={current.createdAt} />,
+                      {say.rich(moveNumber === game.moveCount ? "replay.ended" : "replay.made", {
+                        when: () => <LocalTime at={current.createdAt} />
                       })}
                     </>
                   ) : (
@@ -329,7 +332,7 @@ export function GameReplay({
               </>
             ) : (
               <span className="block text-xs" data-testid="replay-started-at">
-                {weave(say.say("replay.started"), { when: <LocalTime at={game.playedAt} /> })}
+                {say.rich("replay.started", { when: () => <LocalTime at={game.playedAt} /> })}
               </span>
             )}
           </p>
@@ -356,7 +359,7 @@ export function GameReplay({
             // PlayedMoves hands back a MOVE NUMBER (move.number), the same
             // thing it was given as `at` — never a timeline position.
             onJump={(number) => setIndex(timelineIndexForMove(timeline, number))}
-            emptyNote={say.say("replay.noStones")}
+            emptyNote={say("replay.noStones")}
             // The engine's moves, for a draughts capture's colon (`capturePaths`).
             played={timeline[timeline.length - 1]?.moves}
             format={format}
@@ -364,10 +367,10 @@ export function GameReplay({
         </MovesFold>
 
         <Button onClick={() => writeTurned(game.id, !turned)} strong={turned} data-testid="turn-board">
-          {say.say(turned ? "replay.flipBack" : "replay.flip")}
+          {say(turned ? "replay.flipBack" : "replay.flip")}
         </Button>
         <Button onClick={() => setShowNumbers(!showNumbers)} strong={showNumbers} data-testid="show-move-numbers">
-          {say.say(showNumbers ? "replay.hideNumbers" : "replay.showNumbers")}
+          {say(showNumbers ? "replay.hideNumbers" : "replay.showNumbers")}
         </Button>
         {/* The whole game as one picture, in a window on demand — see `GameMosaic`. */}
         {offerMosaic ? <GameMosaic game={game} timeline={timeline} /> : null}
@@ -378,6 +381,7 @@ export function GameReplay({
             current={moveNumber}
             onJump={(number) => setIndex(timelineIndexForMove(timeline, number))}
             offerSgf={offerSgf}
+            sgfSettings={sgfSettings}
             format={format}
           />
         </div>

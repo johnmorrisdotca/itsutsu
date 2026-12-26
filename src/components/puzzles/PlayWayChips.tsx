@@ -1,7 +1,6 @@
 "use client";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT, PICK_WORD_CHIP } from "@/components/live/picker.constants";
 import { backwardsBlurb, BACKWARDS_DISPLAY } from "@/lib/puzzles/gomoji/backwardsWords";
 import { backwardsGuesses } from "@/lib/puzzles/gomoji/backwardsRows";
@@ -44,11 +43,11 @@ export function PlayWayChips({
   chosen: GomojiWay;
   onChoose: (chosen: GomojiWay) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const way = offered ? chosen : "find";
   return (
     <>
-      <div className="grid grid-cols-3 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say.say("pword.way.howPlayed")} data-testid="puzzle-way">
+      <div className="grid grid-cols-3 gap-1.5 pt-1 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say("pword.way.howPlayed")} data-testid="puzzle-way">
         {WAYS.map((each) => (
           <button
             key={each.way}
@@ -60,18 +59,18 @@ export function PlayWayChips({
             onClick={() => onChoose(each.way)}
             data-testid={each.testId}
           >
-            <Paired en={each.label ?? say.say("pword.way.find")} kanji={each.kanji} kanjiClassName="opacity-70" />
+            <Paired en={each.label ?? say("pword.way.find")} kanji={each.kanji} kanjiClassName="opacity-70" />
           </button>
         ))}
       </div>
       <p className="min-h-12 text-xs text-muted" data-testid="puzzle-way-blurb">
         {!offered
-          ? say.say("pword.way.popOnly")
+          ? say("pword.way.popOnly")
           : way === "dodge"
             ? dodgeBlurb(dodgeGuesses(kind, size), say)
             : way === "backwards"
               ? backwardsBlurb(backwardsGuesses(kind, size, level), say)
-              : say.say("pword.way.findBlurb")}
+              : say("pword.way.findBlurb")}
       </p>
     </>
   );

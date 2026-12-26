@@ -25,7 +25,7 @@ import { PachisiDice } from "./PachisiDice";
 import { PachisiTurnLine } from "./PachisiTurnLine";
 import { usePachisiComputer } from "./usePachisiComputer";
 import { pachisiWords, partyScreenWords, yachtWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { seatedName } from "@/lib/party/partyNames";
 
 /** What a person may spend next: one of the values waiting, by its place in `pending`, or both dice together to enter. */
@@ -55,7 +55,7 @@ function diceUsed(game: PachisiGame): boolean[] {
  * and is not kept.
  */
 export function PachisiPlay({ game, keep, appearance, gameHref }: { game: PachisiGame; keep: (game: PachisiGame | null) => void; appearance: Appearance; gameHref: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PACHISI_COPY = pachisiWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);
   const YACHT_COPY = yachtWords(say.locale);
@@ -131,7 +131,7 @@ export function PachisiPlay({ game, keep, appearance, gameHref }: { game: Pachis
           </div>
           {personToMove && game.phase === "move" ? (
             <div className="flex flex-col gap-2">
-              <div className="flex flex-wrap gap-2" role="group" aria-label={say.say("party.pachisi.valuesAria")}>
+              <div className="flex flex-wrap gap-2" role="group" aria-label={say("party.pachisi.valuesAria")}>
                 {game.pending.map((value, use) =>
                   usable[use] ? (
                     <button key={use} type="button" onClick={() => setChoice({ at: game.moves.length, pick: use })} aria-pressed={chosen === use} className={pickClass(chosen === use)} data-testid="pachisi-value" data-value={value} data-use={use}>

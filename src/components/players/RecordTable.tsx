@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import {
   CELL,
   HEAD,
@@ -10,7 +11,7 @@ import {
   type RecordOf,
 } from "./PlayerRecord";
 import { LevelName } from "@/components/xp/LevelName";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { SortableHead, type RecordSort } from "./recordSort";
 import { TrailingCells, trailingHeadings, trailingWidth } from "./recordTrailing";
 /*
@@ -281,7 +282,6 @@ import { TABLE_SCROLL } from "@/components/ui/ui.constants";
  *    right thing; the cell was dropping the space on the floor.
  */
 
-
 export function RecordTable({
   say,
   subject,
@@ -295,7 +295,7 @@ export function RecordTable({
   sort,
 }: {
   /** The reader's language: a table is drawn by server pages and by the ladder's client list alike, so it is handed one. */
-  say: Speaker;
+  say: Say;
   /** The heading over the subject column — "Member", "Game", "Player". */
   subject: string;
   rows: readonly RecordTableRow[];

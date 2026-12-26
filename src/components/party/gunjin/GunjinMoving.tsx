@@ -10,13 +10,13 @@ import { gunjinSeatView } from "@/lib/party/gunjin/gunjinView";
 
 import { GunjinBoard } from "./GunjinBoard";
 import { gunjinBoardWords, gunjinWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 const sameSquare = (a: GunjinSquare | null, b: GunjinSquare) => a !== null && a.x === b.x && a.y === b.y;
 
 /** The last few moves, as both players may read them, beside the board. */
 export function MovesPanel({ game, names, note }: { game: GunjinGame; names: readonly string[]; note?: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GUNJIN_COPY = gunjinWords(say.locale);
   const lines = gunjinNewsLines(game, names, 6, say);
   return (
@@ -62,7 +62,7 @@ export function GunjinMoving({
   framed?: boolean;
   onMove: (from: GunjinSquare, to: GunjinSquare) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GUNJIN_COPY = gunjinWords(say.locale);
   const [picked, setPicked] = useState<GunjinSquare | null>(null);
   const { view, legal } = useMemo(() => gunjinSeatView(game, seat), [game, seat]);

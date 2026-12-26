@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { useEffect, useRef, useSyncExternalStore, type ReactNode } from "react";
 
 import { BUTTON_BASE, BUTTON_QUIET } from "@/components/ui/ui.constants";
@@ -56,7 +55,7 @@ export function useCubeZoom(): { zoom: number; set: (zoom: number) => void } {
  * Remembered per device in this browser.
  */
 export function CubeZoom({ children }: { children: ReactNode }) {
-  const CUBE_COPY = cubeCopy(useSpeaker().locale);
+  const CUBE_COPY = cubeCopy(usePageTranslations().locale);
   const { zoom, set } = useCubeZoom();
   const box = useRef<HTMLDivElement>(null);
 

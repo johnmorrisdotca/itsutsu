@@ -1,7 +1,7 @@
 "use client";
 
 import { MOVE_FORMAT_CHOICES, MOVE_FORMAT_DISPLAY, moveFormatLabel } from "@/lib/record/moveFormats";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 import { ViewTabs } from "@/components/ui/ViewTabs";
 
@@ -18,12 +18,12 @@ import { useMoveFormat } from "./MoveFormatContext";
  * the two cannot offer different choices.
  */
 export function MoveFormatPicker() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const { format, setFormat } = useMoveFormat();
   // A choice of how the record reads: tabs, as every such choice is (`ViewTabs`).
   return (
     <ViewTabs
-      label={say.say("gamescreen.moveFormats")}
+      label={say("gamescreen.moveFormats")}
       testId="move-format"
       items={MOVE_FORMAT_CHOICES.map((choice) => ({
         key: choice,

@@ -1,8 +1,7 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { useCallback, useMemo, useState, type KeyboardEvent } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BUTTON_BASE, BUTTON_QUIET, PLAY_SURFACE, ROOM_FOR_A_WORD, ROOM_FOR_THREE_LINES, ROOM_FOR_TWO_WORDS, TAP_HEIGHT } from "@/components/ui/ui.constants";
 import { checkHitofude } from "@/lib/puzzles/hitofude/check";
 import { blankLine, decodeLine, decodeNumbers, encodeLine } from "@/lib/puzzles/hitofude/code";
@@ -51,7 +50,7 @@ export function HitofudeSolve({
   hints?: boolean;
 }) {
   const hydrated = useHydrated();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const { kind, size, seed, givens, solution } = puzzle;
   const numbers = useMemo(() => decodeNumbers(givens, size) ?? [], [givens, size]);
   const blank = useMemo(() => blankLine(givens, size) ?? "", [givens, size]);
@@ -144,7 +143,7 @@ export function HitofudeSolve({
   const last = numbers.reduce((most, number) => Math.max(most, number), 0);
   const next = nextNumberOf(line, numbers);
   const left = size * size - line.length;
-  const said = checked !== null ? hitofudeChecked(checked, say) : line.length === 1 ? say.say("pgrid.hitofude.howTo") : next > last ? say.say("pgrid.hitofude.tooSoon") : `${say.say("pgrid.hitofude.next", { number: String(next) })} ${say.count("pgrid.hitofude.left", left)}`;
+  const said = checked !== null ? hitofudeChecked(checked, say) : line.length === 1 ? say("pgrid.hitofude.howTo") : next > last ? say("pgrid.hitofude.tooSoon") : `${say("pgrid.hitofude.next", { number: String(next) })} ${say("pgrid.hitofude.left", { ...countValues(say.locale, left) })}`;
 
   return (
     <section className={`${PLAY_SURFACE} flex flex-col gap-4`} data-testid="puzzle-play" data-kind={kind} data-seed={seed} data-code={code} data-wrong={[...hinting.marked].join(",")} {...readyMark(hydrated)}>
@@ -157,7 +156,7 @@ export function HitofudeSolve({
           wrong={hinting.marked}
           solved={done !== null && done.outOfGuesses !== true}
           readOnly={done !== null || history.reviewing}
-          label={say.say("pgrid.hitofude.label", { size: String(size), howTo: say.say("pgrid.hitofude.howTo") })}
+          label={say("pgrid.hitofude.label", { size: String(size), howTo: say("pgrid.hitofude.howTo") })}
           onSquare={onSquare}
           onKey={onKey}
         />
@@ -167,10 +166,10 @@ export function HitofudeSolve({
         <div className="flex flex-col gap-2">
           <div className="flex flex-wrap items-center gap-3">
             <button type="button" className={`${press} ${ROOM_FOR_A_WORD}`} onClick={undo} disabled={!live || strokes.length === 0} data-testid="hitofude-undo">
-              {say.say("puzzle.press.undo")}
+              {say("puzzle.press.undo")}
             </button>
             <button type="button" className={`${press} ${ROOM_FOR_TWO_WORDS}`} onClick={() => write(blank)} disabled={!live || code === blank} data-testid="hitofude-restart">
-              {say.say("puzzle.press.restart")}
+              {say("puzzle.press.restart")}
             </button>
             <SolveCheck checking={checking} onCheck={check} disabled={disabled} />
             <SolveShow checking={checking} onShow={show} disabled={disabled} />

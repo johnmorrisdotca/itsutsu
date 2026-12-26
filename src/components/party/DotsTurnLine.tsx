@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { ResignedResult } from "@/components/play/ResignedResult";
 import { resignedBy } from "@/lib/party/resign";
 import { usePartyMarbles } from "./partyMarbles";
@@ -22,7 +21,7 @@ import { dotsWords, marbleLabel } from "./partyWords";
 export function DotsTurnLine({ game }: { game: DotsGame }) {
   // Every place's marble as this table shows it, with any colour a player chose (`usePartyMarbles`).
   const marbles = usePartyMarbles();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const DOTS_COPY = dotsWords(say.locale);
   if (resignedBy(game) !== null) return <ResignedResult game={game} seats={game.players.length} nameOf={(seat) => dotsPlayerName(game, seat, say)} />;
   if (game.status === DOTS_STATUS.finished) {
@@ -35,7 +34,7 @@ export function DotsTurnLine({ game }: { game: DotsGame }) {
           <MarbleChip key={seat} player={seat} />
         ))}
         <span>
-          {names.length === 1 ? say.say("party.dots.wins", { name: names[0], boxes: most }) : say.say("party.dots.share", { names: say.list(names), boxes: most })}
+          {names.length === 1 ? say("party.dots.wins", { name: names[0], boxes: most }) : say("party.dots.share", { names: say.list(names), boxes: most })}
         </span>
       </p>
     );
@@ -57,7 +56,7 @@ export function DotsTurnLine({ game }: { game: DotsGame }) {
             {dotsPlayerName(game, game.toPlay, say)}
           </span>
           <span className="text-muted">
-            {say.say("party.turnSuffix")} · {say.say("party.turnTrail", { colour: marbleLabel(marble, say.locale), letter: marble.letter })}
+            {say("party.turnSuffix")} · {say("party.turnTrail", { colour: marbleLabel(marble, say.locale), letter: marble.letter })}
           </span>
         </span>
         {/* Always in its place, hidden when there is nothing to say, so the board never moves under a finger. */}

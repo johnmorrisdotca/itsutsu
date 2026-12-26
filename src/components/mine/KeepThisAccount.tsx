@@ -7,7 +7,7 @@ import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG } from "@/components/ui/ui.con
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 
 import type { KeepThisAccountProps } from "./keepThisAccount.types";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { keepAccountCopy } from "./mine.copy";
 
 /**
@@ -27,7 +27,7 @@ const AFTER_GOOGLE = `/api/session/google?next=${encodeURIComponent("/me")}`;
  * words are a link straight to the tab that sets them.
  */
 export function KeepThisAccount({ days, googleReady, place = "welcome" }: KeepThisAccountProps) {
-  const KEEP_ACCOUNT_COPY = keepAccountCopy(useSpeaker());
+  const KEEP_ACCOUNT_COPY = keepAccountCopy(usePageTranslations());
   const hydrated = useHydrated();
   /*
    * The same control in two places, told apart by its test ids so a spec about

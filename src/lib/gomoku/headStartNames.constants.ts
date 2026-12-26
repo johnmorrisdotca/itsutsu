@@ -1,4 +1,4 @@
-import type { CountKey } from "../i18n/i18n";
+import type { CountKey } from "../i18n/messages.types";
 import type { PhraseKey } from "../i18n/i18n.constants";
 
 import type { TraditionalHeadStart } from "./gomoku.types";

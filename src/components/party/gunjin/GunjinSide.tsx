@@ -1,5 +1,5 @@
 import { gunjinSideWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * A SIDE'S MARK, in the colour its pieces are drawn in: a round chip with its
@@ -8,7 +8,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * table's marbles, so the chip is the package's red and blue and not a marble.
  */
 export function GunjinSide({ seat }: { seat: number }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GUNJIN_SIDES = gunjinSideWords(say.locale);
   const side = GUNJIN_SIDES[seat === 0 ? 0 : 1];
   return (

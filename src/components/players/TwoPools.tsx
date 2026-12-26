@@ -1,6 +1,6 @@
 import { GameCount } from "@/components/games/GameCount";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import { weave } from "@/lib/i18n/weave";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import type { PlayerProfile } from "@/lib/rating/players";
 import { RATING_POOLS } from "@/lib/rating/pools";
 
@@ -30,11 +30,11 @@ export async function TwoPools({
   memberId?: string | null;
   profile: PlayerProfile;
 }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   return (
     <p className="text-xs text-muted" data-testid="two-pools">
-      {weave(say.say("players.twoPools"), {
-        people: (
+      {say.rich("players.twoPools", {
+        people: () => (
           <GameCount
             count={profile.ratedGames}
             player={name}
@@ -42,11 +42,11 @@ export async function TwoPools({
             pool={RATING_POOLS.people}
             rated="yes"
             className="font-medium text-ink-soft"
-            title={say.say("players.titleRatedPeople")}
+            title={say("players.titleRatedPeople")}
             testId="player-rated-people"
           />
         ),
-        bots: (
+        bots: () => (
           <GameCount
             count={profile.computer.ratedGames}
             player={name}
@@ -54,10 +54,10 @@ export async function TwoPools({
             pool={RATING_POOLS.computer}
             rated="yes"
             className="font-medium text-ink-soft"
-            title={say.say("players.titleRatedBots")}
+            title={say("players.titleRatedBots")}
             testId="player-rated-computer"
           />
-        ),
+        )
       })}
     </p>
   );

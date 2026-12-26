@@ -1,6 +1,6 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { useCallback, useEffect, useState } from "react";
 
 /** Where this device's answer is kept: a phone and a laptop answer differently, so it is the browser's, not the account's. */
@@ -53,7 +53,7 @@ export function wordKeysClass(shown: boolean | null): string {
 
 /** The press that shows or hides the keys, and the line saying the desk's keyboard works. */
 export function WordKeysToggle({ shown, onToggle }: { shown: boolean | null; onToggle: () => void }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   return (
     <div className="ml-auto flex items-center gap-2">
       <span className={`text-xs text-muted ${shown === null ? "pointer-coarse:hidden" : shown ? "hidden" : ""}`} data-testid="word-keys-note">
@@ -70,13 +70,13 @@ export function WordKeysToggle({ shown, onToggle }: { shown: boolean | null; onT
         <span aria-hidden="true">⌨ </span>
         {shown === null ? (
           <>
-            <span className="pointer-coarse:hidden">{say.say("pword.keys.show")}</span>
-            <span className="hidden pointer-coarse:inline">{say.say("pword.keys.hide")}</span>
+            <span className="pointer-coarse:hidden">{say("pword.keys.show")}</span>
+            <span className="hidden pointer-coarse:inline">{say("pword.keys.hide")}</span>
           </>
         ) : shown ? (
-          say.say("pword.keys.hide")
+          say("pword.keys.hide")
         ) : (
-          say.say("pword.keys.show")
+          say("pword.keys.show")
         )}
       </button>
     </div>

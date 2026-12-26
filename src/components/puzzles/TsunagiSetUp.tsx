@@ -7,7 +7,7 @@ import { DEFAULT_APPEARANCE } from "@/components/board/Board.constants";
 import type { Appearance } from "@/components/board/board.types";
 import { FeltPatches } from "@/components/board/FeltPatches";
 import { useFeltChoice } from "@/components/board/useFeltChoice";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BoardPicker } from "@/components/live/BoardPicker";
 import { startPress } from "@/components/live/live.constants";
 import { PICK_BOARD_PREVIEW, PICK_BOARD_ROW, SET_UP_OPTIONS_AND_PLAY, SET_UP_PLAY_COLUMN } from "@/components/live/picker.constants";
@@ -90,7 +90,7 @@ function TsunagiSetUpFor({
   set: TsunagiSet;
   onSet: (next: TsunagiSet) => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const hydrated = useHydrated();
   // Every board the shelves turn to: the same list the front door names (`sizesOffered`), or the sizes the levels with portals come in.
   const boards: readonly number[] = set === "portals" ? TSUNAGI_PORTAL_SIZES : sizesOffered("tsunagi");
@@ -177,30 +177,30 @@ function TsunagiSetUpFor({
             marks={marks}
           />
           <div className="flex items-center gap-2" data-testid="tsunagi-blocks">
-            <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-2.5 py-1 text-sm`} onClick={() => turnBlock(-1)} disabled={block <= 1} aria-label={say.say("pmaze.blockBefore")} data-testid="tsunagi-block-back">
+            <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-2.5 py-1 text-sm`} onClick={() => turnBlock(-1)} disabled={block <= 1} aria-label={say("pmaze.blockBefore")} data-testid="tsunagi-block-back">
               ‹
             </button>
             <span className="min-w-44 text-center text-sm tabular-nums" data-testid="tsunagi-block" data-block={block}>
-              {say.say("pmaze.blockLine", { block: String(block), blocks: String(blocks), first: String(first), last: String(last) })}
+              {say("pmaze.blockLine", { block: String(block), blocks: String(blocks), first: String(first), last: String(last) })}
             </span>
-            <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-2.5 py-1 text-sm`} onClick={() => turnBlock(1)} disabled={block >= blocks} aria-label={say.say("pmaze.blockAfter")} data-testid="tsunagi-block-on">
+            <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-2.5 py-1 text-sm`} onClick={() => turnBlock(1)} disabled={block >= blocks} aria-label={say("pmaze.blockAfter")} data-testid="tsunagi-block-on">
               ›
             </button>
           </div>
           <p className="text-xs text-muted" data-testid="tsunagi-levels-caption">
-            {say.say("pmaze.tallyBlocks", { what: set === "portals" ? say.say("pmaze.tsunagi.withPortals", { size: String(size) }) : `${size}×${size}`, done: String(done.size), count: String(count) })}
+            {say("pmaze.tallyBlocks", { what: set === "portals" ? say("pmaze.tsunagi.withPortals", { size: String(size) }) : `${size}×${size}`, done: String(done.size), count: String(count) })}
           </p>
         </div>
         <div className="flex max-w-full flex-col items-center gap-2 md:shrink-0" data-testid="tsunagi-sizes">
           <BoardPicker value={size} sizes={shown} onChange={setSize} names={PUZZLE_SIZE_NAMES.tsunagi} beside />
           <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} text-sm`} onClick={turnShelf} data-testid="tsunagi-more-sizes">
-            {onLast ? say.say("pmaze.smallerBoards", { size: `${boards[0]}×${boards[0]}` }) : say.say("pmaze.biggerBoards", { size: `${furthest}×${furthest}` })}
+            {onLast ? say("pmaze.smallerBoards", { size: `${boards[0]}×${boards[0]}` }) : say("pmaze.biggerBoards", { size: `${furthest}×${furthest}` })}
           </button>
         </div>
       </div>
 
       <div className={SET_UP_OPTIONS_AND_PLAY}>
-        <SetUpSection title={say.say("pset.options")} kanji="設定" testId="puzzle-settings">
+        <SetUpSection title={say("pset.options")} kanji="設定" testId="puzzle-settings">
           <p className="text-xs text-muted" data-testid="puzzle-size-note">
             {copy.board}
           </p>
@@ -214,11 +214,11 @@ function TsunagiSetUpFor({
           {chosenLocked ? (
             // The same button, saying why it cannot start: a locked level is looked at, never played.
             <span className={`${PLAY_BUTTON} cursor-not-allowed opacity-60`} aria-disabled="true" data-testid="puzzle-solve" data-level={chosen} data-locked="true">
-              <PressLabel words={say.say("pmaze.levelLocked", { level: String(chosen) })} kanji="鍵" />
+              <PressLabel words={say("pmaze.levelLocked", { level: String(chosen) })} kanji="鍵" />
             </span>
           ) : (
             <Link href={tsunagiLevelPath(size, seedIn(set, chosen))} className={PLAY_BUTTON} data-testid="puzzle-solve" data-level={chosen} data-set={set}>
-              <PressLabel words={say.say("pmaze.startLevel", { level: String(chosen) })} kanji={startPress(say).start.kanji} />
+              <PressLabel words={say("pmaze.startLevel", { level: String(chosen) })} kanji={startPress(say).start.kanji} />
             </Link>
           )}
           {/* What the level Start plays asks, before it is started. */}
@@ -228,11 +228,11 @@ function TsunagiSetUpFor({
           </div>
           {skippedPast ? (
             <p className="text-xs text-muted" data-testid="tsunagi-first-unsolved">
-              {say.say("pmaze.firstUnfinished", { level: String(gap) })}
+              {say("pmaze.firstUnfinished", { level: String(gap) })}
             </p>
           ) : null}
           <p className="text-xs text-muted" data-testid="tsunagi-kept-where">
-            {say.say(hasAccount ? "pmaze.keptAccount" : "pmaze.keptBrowser")}
+            {say(hasAccount ? "pmaze.keptAccount" : "pmaze.keptBrowser")}
           </p>
         </div>
       </div>

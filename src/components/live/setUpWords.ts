@@ -1,6 +1,6 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import type { Handicap, HeadStart } from "@/lib/gomoku/gomoku.types";
 import { describeHeadStart } from "@/lib/gomoku/headStartWords";
-import type { Speaker } from "@/lib/i18n/i18n";
 
 import { playerWord } from "./doorstepSays";
 import { randomComputerWords } from "./picker.constants";
@@ -28,7 +28,7 @@ import type { SetUpFork, SetUpOpponent } from "./setUp.types";
  * Said once because it is said twice — on the tile, and in the line over the
  * button. Two copies of it would be two things to keep in step.
  */
-export const postForAnyone = (say: Speaker): string => say.say("summary.postForAnyone");
+export const postForAnyone = (say: Say): string => say("summary.postForAnyone");
 
 /**
  * The setup screen's own words, in the order its fields appear.
@@ -71,15 +71,15 @@ export function recapWords({
   game: { variant: string; headStart: HeadStart };
   /** A computer player is to be drawn at random. */
   random?: boolean;
-  say: Speaker;
+  say: Say;
 }): SettingWord[] {
   const against: SettingWord =
     opponent !== null
-      ? { text: say.say("summary.againstPlayer", { player: playerWord(opponent.name, opponent.computer, say) }), notable: true }
+      ? { text: say("summary.againstPlayer", { player: playerWord(opponent.name, opponent.computer, say) }), notable: true }
       : random && fork === null
         ? { text: randomComputerWords(say).against, notable: true }
         : fork !== null
-          ? { text: say.say("summary.againstHandOver"), notable: true }
+          ? { text: say("summary.againstHandOver"), notable: true }
           : { text: postForAnyone(say), notable: false };
 
   const given = describeHeadStart(game, say);

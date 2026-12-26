@@ -1,8 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 import { MAHJONG_FACES, faceWords as packageFaceWords, faceWordsJa } from "@johnmorrisdotca/jarajara";
 import type { MahjongFace } from "@johnmorrisdotca/jarajara";
@@ -205,7 +204,7 @@ export function MahjongFaceSymbols({ prefix }: { prefix: string }) {
  * its ivory, drawn inline, at the height the caller's box gives it.
  */
 export function MahjongTileFace({ code, className = "h-8" }: { code: string; className?: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const face = MAHJONG_FACES.find((each) => each.code === code);
   if (face === undefined) return null;
   return (

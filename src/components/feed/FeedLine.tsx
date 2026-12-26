@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import Link from "@/components/ui/Link";
 import type { ReactNode } from "react";
 
@@ -8,7 +9,7 @@ import { LocalTime } from "@/components/ui/LocalTime";
 import { FEED_KINDS } from "@/lib/feed/feed.constants";
 import type { FeedActivityEntry, FeedPerson } from "@/lib/feed/feed.types";
 import { entryPhrase, phraseParts } from "@/lib/feed/feedWords";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { matchPath } from "@/lib/gomoku/slugs";
 import { puzzleRecordHref } from "@/lib/puzzles/puzzleRecordAddress";
 import { playerPath } from "@/lib/rating/playerKey";
@@ -24,10 +25,10 @@ import { xpHistoryHref } from "@/lib/xp/xpHistoryDays";
  * game itself, experience to that member's own XP history, and a level to the
  * level's page. No count of games is printed: a game is its own line.
  */
-export function FeedLine({ entry, say }: { entry: FeedActivityEntry; say: Speaker }) {
+export function FeedLine({ entry, say }: { entry: FeedActivityEntry; say: Say }) {
   const variant = "variant" in entry ? entry.variant : null;
   const gameId = "gameId" in entry ? entry.gameId : null;
-  const parts = phraseParts(say.say(entryPhrase(entry)));
+  const parts = phraseParts(say(entryPhrase(entry)));
   return (
     <li className="flex items-start gap-3 py-3" data-testid="feed-entry" data-kind={entry.kind} data-game-id={gameId ?? undefined} data-you={entry.you}>
       {variant !== null ? <GameThumb variant={variant} size="small" /> : null}
@@ -44,17 +45,17 @@ export function FeedLine({ entry, say }: { entry: FeedActivityEntry; say: Speake
 }
 
 /** A person named in a line, leading to their page. */
-function person(who: FeedPerson, say: Speaker, testId: string): ReactNode {
-  return <PlayerName name={who.name} memberId={who.memberId} fallback={say.say("feed.somebody")} testId={testId} />;
+function person(who: FeedPerson, say: Say, testId: string): ReactNode {
+  return <PlayerName name={who.name} memberId={who.memberId} fallback={say("feed.somebody")} testId={testId} />;
 }
 
 /** What goes in one `{slot}` of a line's sentence. */
-function slot(name: string, entry: FeedActivityEntry, say: Speaker): ReactNode {
+function slot(name: string, entry: FeedActivityEntry, say: Say): ReactNode {
   switch (name) {
     case "who":
       return person(entry.who, say, "feed-who");
     case "other":
-      return "other" in entry && entry.other !== null ? person(entry.other, say, "feed-other") : say.say("feed.somebody");
+      return "other" in entry && entry.other !== null ? person(entry.other, say, "feed-other") : say("feed.somebody");
     case "game":
       return "variant" in entry ? <GameName variant={entry.variant} /> : null;
     case "xp":
@@ -64,7 +65,7 @@ function slot(name: string, entry: FeedActivityEntry, say: Speaker): ReactNode {
           className="underline-offset-2 hover:underline"
           data-testid="feed-xp"
         >
-          {say.number(entry.points)} {say.say("xp.unit")}
+          {say.number(entry.points)} {say("xp.unit")}
         </Link>
       ) : null;
     case "ip":
@@ -96,7 +97,7 @@ function slot(name: string, entry: FeedActivityEntry, say: Speaker): ReactNode {
  * zone, and the record narrows by month, so a link on the count would open
  * more solves than it counted.
  */
-function LineFoot({ entry, say }: { entry: FeedActivityEntry; say: Speaker }) {
+function LineFoot({ entry, say }: { entry: FeedActivityEntry; say: Say }) {
   const variant = "variant" in entry ? entry.variant : null;
   const gameId = "gameId" in entry ? entry.gameId : null;
   return (
@@ -104,12 +105,12 @@ function LineFoot({ entry, say }: { entry: FeedActivityEntry; say: Speaker }) {
       <LocalTime at={entry.at} />
       {gameId !== null && variant !== null ? (
         <Link href={matchPath(variant, gameId)} className="underline underline-offset-4" data-testid="feed-open">
-          {say.say("feed.seeGame")}
+          {say("feed.seeGame")}
         </Link>
       ) : null}
       {entry.kind === FEED_KINDS.puzzles && entry.who.memberId !== null ? (
         <Link href={puzzleRecordHref(entry.variant, { member: entry.who.memberId })} className="underline underline-offset-4" data-testid="feed-solves">
-          {say.say("feed.seeSolves")}
+          {say("feed.seeSolves")}
         </Link>
       ) : null}
     </p>

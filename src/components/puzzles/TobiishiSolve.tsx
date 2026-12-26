@@ -3,8 +3,7 @@
 import Link from "@/components/ui/Link";
 import { useEffect, useMemo, useRef, useState } from "react";
 
-import { phraseWith } from "@/components/i18n/phraseWith";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG, PLAY_SURFACE, ROOM_FOR_A_WORD, ROOM_FOR_THREE_LINES, ROOM_FOR_TWO_WORDS, TAP_HEIGHT } from "@/components/ui/ui.constants";
 import { setUpPath } from "@/lib/gomoku/slugs";
 import { nextLevelLabel } from "@/lib/puzzles/fixedLevel";
@@ -66,7 +65,7 @@ export function TobiishiSolve({
   /** The member's best solve of each level at this length, to open from its time. */
   bestSolves?: Record<number, string>;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const TOBIISHI_COPY = tobiishiWords(say.locale).copy;
   const hydrated = useHydrated();
   const { kind, size, seed: level } = puzzle;
@@ -113,11 +112,11 @@ export function TobiishiSolve({
   const onwardTo = firstUnsolved(count, new Set([...solvedSet, level]));
   const onward = {
     next: onwardTo === null ? null : { href: tobiishiLevelPath(size, onwardTo), label: nextLevelLabel(level, onwardTo, say) },
-    all: { href: levelsPath(size), label: say.say("pset.mine.allLevels") },
+    all: { href: levelsPath(size), label: say("pset.mine.allLevels") },
   };
   const asked = (
     <>
-      {tobiishiSizeLabel(size, say)} · {say.say("puzzle.level.number", { number: String(level) })} <span className="text-xs">{say.say("pmaze.ofCount", { count: String(count) })}</span>
+      {tobiishiSizeLabel(size, say)} · {say("puzzle.level.number", { number: String(level) })} <span className="text-xs">{say("pmaze.ofCount", { count: String(count) })}</span>
       {ref === null ? null : (
         <span className="text-xs">
           {" "}
@@ -140,8 +139,8 @@ export function TobiishiSolve({
         <div className="flex flex-col gap-2" data-testid="tobiishi-solved-view">
           <p className="text-sm">
             {solvedHere[level] === undefined
-              ? say.say("puzzle.press.solved")
-              : phraseWith(say.say("puzzle.press.solvedBest"), { time: <SolveTime kind="tobiishi" solveId={bestSolves[level] ?? null} elapsedMs={solvedHere[level]!} mine testId="tobiishi-best-time" /> })}
+              ? say("puzzle.press.solved")
+              : say.rich("puzzle.press.solvedBest", { time: () => <SolveTime kind="tobiishi" solveId={bestSolves[level] ?? null} elapsedMs={solvedHere[level]!} mine testId="tobiishi-best-time" /> })}
           </p>
           <div className="flex flex-wrap gap-2">
             {onward.next === null ? null : (
@@ -153,7 +152,7 @@ export function TobiishiSolve({
               {onward.all.label}
             </Link>
             <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET}`} onClick={() => setReviewing(false)} data-testid="tobiishi-play-again">
-              {say.say("puzzle.press.playAgain")}
+              {say("puzzle.press.playAgain")}
             </button>
           </div>
         </div>
@@ -182,12 +181,12 @@ export function TobiishiSolve({
       {done === null ? (
         <div className="flex flex-col gap-2">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-2" data-testid="tobiishi-controls">
-            <div className="flex flex-wrap gap-1.5" role="group" aria-label={say.say("pmaze.theJumps")}>
+            <div className="flex flex-wrap gap-1.5" role="group" aria-label={say("pmaze.theJumps")}>
               <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} ${TAP_HEIGHT} ${press} ${ROOM_FOR_A_WORD}`} onClick={() => handle.current?.undo()} disabled={!live || reading?.undoable !== true} data-testid="tobiishi-undo">
-                {say.say("puzzle.press.undo")}
+                {say("puzzle.press.undo")}
               </button>
               <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} ${TAP_HEIGHT} ${press} ${ROOM_FOR_TWO_WORDS}`} onClick={() => handle.current?.restart()} disabled={!live || reading?.undoable !== true} data-testid="tobiishi-restart">
-                {say.say("puzzle.press.restart")}
+                {say("puzzle.press.restart")}
               </button>
             </div>
           </div>

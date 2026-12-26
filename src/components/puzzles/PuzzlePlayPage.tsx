@@ -17,7 +17,7 @@ import { dayKeyOf } from "@/lib/puzzles/dailyWords/dailyDay";
 import { dailyLanguageOf } from "@/lib/puzzles/dailyWords/dailyPools";
 import { dailySeedOf } from "@/lib/puzzles/gomoji/wordsSeed";
 import { redirect } from "next/navigation";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { puzzleCopy } from "@/lib/puzzles/puzzleCopy";
 import { puzzleRulesPage } from "@/lib/puzzles/puzzleRulesPage";
 import { runOf } from "@/lib/puzzles/server/puzzleRuns";
@@ -46,7 +46,7 @@ import { PUZZLE_WIDTH_REASON } from "./paint.constants";
  * nothing else; the puzzle itself is made in the browser (`PuzzlePlay`).
  */
 export async function PuzzlePlayPage({ kind, query }: { kind: PuzzleKind; query: Record<string, string | string[] | undefined> }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const copy = puzzleCopy(kind, say.locale);
   const name = say.pairName(copy.label, copy.kanji).text;
   const rules = puzzleRulesPage(kind, say);
@@ -123,7 +123,7 @@ export async function PuzzlePlayPage({ kind, query }: { kind: PuzzleKind; query:
       */}
       <GameTrailNav
         game={{ label: name, href: gamePath(kind), testId: "play-up" }}
-        steps={[{ label: say.say("pset.crumb.setUp"), href: setUpPath(kind) }, { label: say.say("pset.crumb.play") }]}
+        steps={[{ label: say("pset.crumb.setUp"), href: setUpPath(kind) }, { label: say("pset.crumb.play") }]}
       />
       {/* The solve at the size this reader keeps for this kind of screen (`BoardScaled`): Regular is the column it always had. */}
       <BoardScaled className="mx-auto w-full max-w-xl" widthReason={PUZZLE_WIDTH_REASON}>

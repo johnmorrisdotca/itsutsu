@@ -1,11 +1,12 @@
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import { playerNumberName } from "@/lib/gomoku/seatWords";
-import { speaker, type Speaker } from "@/lib/i18n/i18n";
 
 import { WIN_COVER_MARK, winCoverCopy } from "./winCover.constants";
 import type { WinNews, WinStep } from "./winCover.types";
 
 /** Names as a sentence says them: "Aiko", "Aiko and Ben", "Aiko, Ben and Chloe". */
-export function namesInALine(names: readonly string[], say: Speaker = speaker("en")): string {
+export function namesInALine(names: readonly string[], say: Say = translatorFor("en")): string {
   return names.length <= 1 ? (names[0] ?? "") : say.list(names);
 }
 
@@ -14,7 +15,7 @@ export function namesInALine(names: readonly string[], say: Speaker = speaker("e
  * 解決 in 4:49", or "Won 勝ち in 4:49, in 131 moves". Only ever a win: a puzzle
  * out of time or out of guesses, and a card game given up, end without a cover.
  */
-export function solvedNews(input: { cards: boolean; elapsed: string; moves?: number; xp?: string | null; next: WinStep | null }, say: Speaker = speaker("en")): WinNews {
+export function solvedNews(input: { cards: boolean; elapsed: string; moves?: number; xp?: string | null; next: WinStep | null }, say: Say = translatorFor("en")): WinNews {
   const WIN_COVER_COPY = winCoverCopy(say);
   const words = input.cards ? WIN_COVER_COPY.won : WIN_COVER_COPY.solved;
   return {
@@ -50,7 +51,7 @@ export function tableNews(
     detail?: string | null;
     next: WinStep | null;
   },
-  say: Speaker = speaker("en"),
+  say: Say = translatorFor("en"),
 ): WinNews | null {
   const WIN_COVER_COPY = winCoverCopy(say);
   const { names, winners, you } = input;
@@ -74,6 +75,6 @@ export function tableNews(
 }
 
 /** How a table's game ended, as one line said to nobody in particular: "Aiko wins", "Draw" — the words a wallpaper's title bar carries. */
-export function resultLine(names: readonly string[], winners: readonly number[], draw = false, say: Speaker = speaker("en")): string {
+export function resultLine(names: readonly string[], winners: readonly number[], draw = false, say: Say = translatorFor("en")): string {
   return tableNews({ names, winners, you: null, draw, next: null }, say)?.headline.label ?? "";
 }

@@ -14,7 +14,7 @@ import type { ResultMarkKind } from "@/components/game/resultMark.types";
 
 import { GroupHeading } from "./GroupHeading";
 import { ago } from "./MyGameRow";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { MY_PUZZLE_ROW } from "./mine.constants";
 import { myGamesCopy } from "./mine.copy";
 
@@ -81,7 +81,7 @@ export async function MyHistory({
   /** Somebody else's history, read by the reader (`PlayerHistory`): their side's words, and watching rather than carrying on. */
   theirs?: boolean;
 }) {
-  const copy = myGamesCopy(await currentSpeaker()).history;
+  const copy = myGamesCopy(await currentTranslations()).history;
   return (
     <section className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="history">
       <GroupHeading label={copy.label} kanji={copy.kanji} total={total} showing={page.entries.length < total ? page.entries.length : null} testId="history" />
@@ -119,7 +119,7 @@ export async function MyHistory({
 
 /** One game of the history: its picture and name, who else was in it, how it stands and when, opening to carry on or look back. */
 export async function HistoryRow({ entry, now, tags, theirs = false }: { entry: HistoryEntry; now: Date; tags: ReadonlyMap<string, NameTag>; theirs?: boolean }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const copy = myGamesCopy(say).history;
   // Somebody else's game reads from their side, and a game still going is watched rather than carried on with.
   const words = theirs ? { state: { ...copy.state, ...copy.theirs.state }, open: copy.theirs.open } : copy;

@@ -1,9 +1,8 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
 import { matchPath, seatPath } from "@/lib/gomoku/slugs";
 
 import { colourToTake, type ColourChoice } from "./colourChoice";
-import type { Speaker } from "@/lib/i18n/i18n";
 
 import { doorstepCopy } from "./live.constants";
 import { drawnCreation } from "./setUpStart";
@@ -79,7 +78,7 @@ export type BeginAction =
 export async function create(
   body: Record<string, unknown>,
   variant: string,
-  say: Speaker,
+  say: Say,
 ): Promise<string | { error: string }> {
   const response = await fetch("/api/games/live", {
     method: "POST",
@@ -107,7 +106,7 @@ export async function create(
 }
 
 /** Taking a seat somebody already posted, rather than posting a second one beside it. */
-export async function takeSeat(begin: { id: string }, say: Speaker): Promise<string | { error: string }> {
+export async function takeSeat(begin: { id: string }, say: Say): Promise<string | { error: string }> {
   const sat = await fetch(`/api/games/${begin.id}/sit`, { method: "POST" });
   if (!sat.ok) {
     const body = (await sat.json().catch(() => null)) as { error?: string } | null;
@@ -116,7 +115,6 @@ export async function takeSeat(begin: { id: string }, say: Speaker): Promise<str
   const { path } = (await sat.json()) as { path: string };
   return path;
 }
-
 
 /**
  * Begin, whatever shape it takes: take the seat, make the game, or make the
@@ -138,7 +136,7 @@ export async function beginGame({
   begin: BeginAction;
   variant: string;
   taking: boolean;
-  say: Speaker;
+  say: Say;
   /** The draw, made as the game is created and never before. */
   roll?: number;
 }): Promise<string | { error: string }> {

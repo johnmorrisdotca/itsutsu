@@ -43,7 +43,7 @@ export async function GET(
       page: url.searchParams.get("page") ?? undefined,
       pageSize: url.searchParams.get("limit") ?? undefined,
     });
-    if (!parsed.success) return badRequest("err.paging");
+    if (!parsed.success) return badRequest("err.paging.invalid");
 
     const { id } = await ctx.params;
     const page = await fetchGameMovesPage(id, parsed.data.page, parsed.data.pageSize);

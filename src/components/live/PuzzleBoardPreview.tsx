@@ -1,8 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { useMemo } from "react";
 
 import { BOARD_THEMES, DEFAULT_APPEARANCE, STONE_SETS } from "@/components/board/Board.constants";
@@ -128,7 +127,7 @@ export function PuzzleBoardPreview({
   /** Suido's kind of board and squares, as chosen on the set-up: the preview is a board of that kind. */
   suido?: SuidoWay;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const SET_UP_COPY = setUpCopy(say);
   const spec = PUZZLE_SPECS[kind];
   const words = spec.wordGrid;

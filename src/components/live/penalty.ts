@@ -1,5 +1,6 @@
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import { gameCopy } from "@/components/game/game.constants";
-import { speaker, type Speaker } from "@/lib/i18n/i18n";
 
 /**
  * What running out of time costs, said two ways.
@@ -11,7 +12,7 @@ import { speaker, type Speaker } from "@/lib/i18n/i18n";
  * control, and in the statement of a game already being played, there is room
  * to say what it actually means.
  */
-export function penaltyName(penalty: string, say: Speaker = speaker("en")): string {
+export function penaltyName(penalty: string, say: Say = translatorFor("en")): string {
   const GAME_COPY = gameCopy(say);
   if (penalty === "game") return GAME_COPY.penaltyGameShort;
   if (penalty === "game-strict") return GAME_COPY.penaltyStrictShort;
@@ -19,7 +20,7 @@ export function penaltyName(penalty: string, say: Speaker = speaker("en")): stri
 }
 
 /** The same rule as a sentence, for a hint or a statement. */
-export function penaltyMeans(penalty: string, say: Speaker = speaker("en")): string {
+export function penaltyMeans(penalty: string, say: Say = translatorFor("en")): string {
   const GAME_COPY = gameCopy(say);
   if (penalty === "game") return GAME_COPY.penaltyGame;
   if (penalty === "game-strict") return GAME_COPY.penaltyStrict;

@@ -1,7 +1,7 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { GoingCard } from "@/components/mine/GoingCard";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { GameName } from "@/components/games/GameName";
 
 import { HOUSEKI_KIND_LIST, levelsOf } from "@/lib/houseki/houseki.constants";
@@ -34,7 +34,7 @@ export function HousekiCards() {
 }
 
 function HousekiCard({ kind }: { kind: HousekiKind }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const save = useHousekiSave();
   if (save === undefined) return null;
   const run = latestRun(save, kind);
@@ -42,9 +42,9 @@ function HousekiCard({ kind }: { kind: HousekiKind }) {
   return (
     <GoingCard
       thumb={kind}
-      heading={say.say("houseki.card.label")}
+      heading={say("houseki.card.label")}
       href={run === null ? setUpPath(kind) : housekiPlayPath(kind, housekiQuery(run.request))}
-      action={run === null ? say.say("catalogue.play") : say.say("ending.continue")}
+      action={run === null ? say("catalogue.play") : say("ending.continue")}
       testId="houseki-card"
       continueTestId="houseki-card-continue"
       dataKind={kind}
@@ -53,9 +53,9 @@ function HousekiCard({ kind }: { kind: HousekiKind }) {
         <GameName variant={kind} />
       </span>
       <span className="text-xs text-muted">
-        {say.say("houseki.card.wonOf", { won: say.number(wonCount(save, kind)), levels: say.number(levelsOf(kind)) })}
-        {run === null ? "" : ` · ${say.say("houseki.card.waiting", { what: requestWords(say, run.request) })}`}
-        {waiting > 1 ? ` · ${say.count("houseki.card.more", waiting - 1)}` : ""}
+        {say("houseki.card.wonOf", { won: say.number(wonCount(save, kind)), levels: say.number(levelsOf(kind)) })}
+        {run === null ? "" : ` · ${say("houseki.card.waiting", { what: requestWords(say, run.request) })}`}
+        {waiting > 1 ? ` · ${say("houseki.card.more", { ...countValues(say.locale, waiting - 1) })}` : ""}
       </span>
     </GoingCard>
   );

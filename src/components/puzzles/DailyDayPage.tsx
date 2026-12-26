@@ -1,3 +1,5 @@
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import Link from "@/components/ui/Link";
 
 import { GameTrail } from "@/components/games/GameTrail";
@@ -6,8 +8,8 @@ import { Page } from "@/components/layout/Page";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { PlayerName } from "@/components/players/PlayerName";
 import { PANEL_CLASS, SECTION_TITLE, TABLE_SCROLL } from "@/components/ui/ui.constants";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import { levelLabelOf, puzzleName } from "@/lib/puzzles/puzzleCopy";
 import { gamePath } from "@/lib/gomoku/slugs";
 import { dailyDayPath, dailyPlayPath, dailyWordsPath, shownWord } from "@/lib/puzzles/dailyWords/dailyAddress";
@@ -31,7 +33,7 @@ import { SolveTime } from "./SolveTime";
  * before this is drawn). The pools for the kind are fetched by the route.
  */
 export async function DailyDayPage({ kind, day, today }: { kind: PuzzleKind; day: string; today: string }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const name = puzzleName(kind, say.locale);
   const past = day < today;
   const lengths = dailyLengths(kind).flatMap((size) => {
@@ -46,36 +48,36 @@ export async function DailyDayPage({ kind, day, today }: { kind: PuzzleKind; day
     <Page>
       <SiteHeader />
       <PageTitle
-        title={past ? dayLabel(day, locale) : say.say("pword.daily.day.today", { day: dayLabel(day, locale) })}
+        title={past ? dayLabel(day, locale) : say("pword.daily.day.today", { day: dayLabel(day, locale) })}
         kanji={past || !say.pairsWithKanji ? "" : "今日"}
         crumb={
           <GameTrail
             game={{ label: name, href: gamePath(kind) }}
-            steps={[{ label: say.say("pword.daily.archive.crumb"), href: dailyWordsPath(kind) }, { label: day }]}
+            steps={[{ label: say("pword.daily.archive.crumb"), href: dailyWordsPath(kind) }, { label: day }]}
           />
         }
-        lead={say.say(past ? "pword.daily.day.lead" : "pword.daily.day.leadToday")}
+        lead={say(past ? "pword.daily.day.lead" : "pword.daily.day.leadToday")}
       >
         <p className="flex flex-wrap gap-x-3 text-xs">
           {before >= DAILY_WORDS_EPOCH ? (
             <Link href={dailyDayPath(kind, before)} className="text-muted underline-offset-2 hover:underline" data-testid="daily-day-before">
-              {say.say("pword.daily.day.before")}
+              {say("pword.daily.day.before")}
             </Link>
           ) : null}
           {past ? (
             <Link href={dailyDayPath(kind, dayAfter(day))} className="text-muted underline-offset-2 hover:underline" data-testid="daily-day-after">
-              {say.say("pword.daily.day.after")}
+              {say("pword.daily.day.after")}
             </Link>
           ) : null}
           <Link href={dailyWordsPath(kind)} className="text-muted underline-offset-2 hover:underline">
-            {say.say("pword.daily.day.every")}
+            {say("pword.daily.day.every")}
           </Link>
         </p>
       </PageTitle>
       {boards.map((board) => (
         <section key={board.size} className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="daily-day-length" data-size={board.size}>
           <h2 className={SECTION_TITLE}>
-            {say.count(kind === "gomojiKana" ? "puzzle.count.kana" : "puzzle.count.letter", board.size)}
+            {say(kind === "gomojiKana" ? "puzzle.count.kana" : "puzzle.count.letter", { ...countValues(say.locale, board.size) })}
             {past ? (
               <span className="ml-2 font-mono text-base tracking-wide normal-case text-ink" data-testid="daily-day-word">
                 {shownWord(kind, board.word)}
@@ -89,25 +91,25 @@ export async function DailyDayPage({ kind, day, today }: { kind: PuzzleKind; day
   );
 }
 
-function FastestOfDay({ kind, rows, names, tags, playHref, say }: { kind: PuzzleKind; rows: readonly DailyFastest[]; names: Map<string, string>; tags: ReadonlyMap<string, NameTag>; playHref: string; say: Speaker }) {
+function FastestOfDay({ kind, rows, names, tags, playHref, say }: { kind: PuzzleKind; rows: readonly DailyFastest[]; names: Map<string, string>; tags: ReadonlyMap<string, NameTag>; playHref: string; say: Say }) {
   return (
     <div className={TABLE_SCROLL}>
       <table className="w-full text-sm" data-testid="daily-day-fastest-table">
         <thead className="text-[0.62rem] font-semibold tracking-[0.12em] text-muted uppercase">
           <tr>
-            <th className="py-1 pr-2 text-left">{say.say("pset.col.time")}</th>
-            <th className="py-1 pr-2 text-left">{say.say("pset.col.guesses")}</th>
-            <th className="py-1 pr-2 text-left">{say.say("points.board.player")}</th>
-            <th className="py-1 text-left">{say.say("pword.daily.day.level")}</th>
+            <th className="py-1 pr-2 text-left">{say("pset.col.time")}</th>
+            <th className="py-1 pr-2 text-left">{say("pset.col.guesses")}</th>
+            <th className="py-1 pr-2 text-left">{say("points.board.player")}</th>
+            <th className="py-1 text-left">{say("pword.daily.day.level")}</th>
           </tr>
         </thead>
         <tbody>
           {rows.length === 0 ? (
             <tr className="border-t border-rule">
               <td colSpan={4} className="py-2 text-muted" data-testid="daily-day-nobody">
-                {say.say("pword.daily.day.nobody")}{say.pairsWithKanji ? " " : ""}
+                {say("pword.daily.day.nobody")}{say.pairsWithKanji ? " " : ""}
                 <Link href={playHref} className="font-semibold text-ink underline-offset-2 hover:underline">
-                  {say.say("pset.fast.beFirst")}
+                  {say("pset.fast.beFirst")}
                 </Link>
               </td>
             </tr>
@@ -119,7 +121,7 @@ function FastestOfDay({ kind, rows, names, tags, playHref, say }: { kind: Puzzle
                 </td>
                 <td className="py-1 pr-2 tabular-nums text-muted">{row.guesses === null ? "—" : guessesText(row.guesses)}</td>
                 <td className="py-1 pr-2">
-                  <PlayerName name={names.get(row.memberId) ?? ""} memberId={row.memberId} fallback={say.say("points.board.aMember")} tag={tags.get(row.memberId)} />
+                  <PlayerName name={names.get(row.memberId) ?? ""} memberId={row.memberId} fallback={say("points.board.aMember")} tag={tags.get(row.memberId)} />
                 </td>
                 <td className="py-1 text-muted">{levelLabelOf(row.level, say.locale)}</td>
               </tr>
@@ -130,7 +132,7 @@ function FastestOfDay({ kind, rows, names, tags, playHref, say }: { kind: Puzzle
       {rows.length === 0 ? null : (
         <p className="pt-1 text-xs">
           <Link href={playHref} className="font-semibold underline-offset-2 hover:underline" data-testid="daily-day-play">
-            {say.say("pword.daily.day.playYourself")}
+            {say("pword.daily.day.playYourself")}
           </Link>
         </p>
       )}

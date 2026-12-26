@@ -1,6 +1,7 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { Paired } from "@/components/i18n/Paired";
 import { FigureTable } from "@/components/about/FigureTable";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { RULE_VARIANT_LIST } from "@/lib/gomoku/gomoku.constants";
 
 import { ABOUT_CHAPTERS } from "./about.chapters";
@@ -22,34 +23,34 @@ const HEAD = "text-sm font-semibold text-ink";
 const KANJI = "text-xs font-normal opacity-70";
 
 /** Who asks the engine, and what for. */
-const askers = (say: Speaker) => [
-  { title: say.say("about.engine.askBoard"), kanji: "盤", body: say.say("about.engine.askBoardBody") },
-  { title: say.say("about.engine.askServer"), kanji: "記録係", body: say.say("about.engine.askServerBody") },
-  { title: say.say("about.engine.askBots"), kanji: "コンピュータ", body: say.say("about.engine.askBotsBody") },
-  { title: say.say("about.engine.askRecord"), kanji: "棋譜", body: say.say("about.engine.askRecordBody") },
+const askers = (say: Say) => [
+  { title: say("about.engine.askBoard"), kanji: "盤", body: say("about.engine.askBoardBody") },
+  { title: say("about.engine.askServer"), kanji: "記録係", body: say("about.engine.askServerBody") },
+  { title: say("about.engine.askBots"), kanji: "コンピュータ", body: say("about.engine.askBotsBody") },
+  { title: say("about.engine.askRecord"), kanji: "棋譜", body: say("about.engine.askRecordBody") },
 ];
 
-const oneEngine = (say: Speaker) => (
+const oneEngine = (say: Say) => (
   <figure className="flex flex-col gap-2" data-testid="about-engine">
     <div
       className="flex flex-col items-stretch gap-2"
       role="img"
-      aria-label={say.say("about.engine.label", { count: String(RULE_VARIANT_LIST.length) })}
+      aria-label={say("about.engine.label", { count: String(RULE_VARIANT_LIST.length) })}
     >
       <div className={`${BOX} bg-moss-soft`}>
         <span className={HEAD}>
-          <Paired en={say.say("about.engine.rowsTitle", { count: String(RULE_VARIANT_LIST.length) })} kanji="規則" kanjiClassName={KANJI} />
+          <Paired en={say("about.engine.rowsTitle", { count: String(RULE_VARIANT_LIST.length) })} kanji="規則" kanjiClassName={KANJI} />
         </span>
-        {say.say("about.engine.rows")}
+        {say("about.engine.rows")}
       </div>
       <span className="text-center text-muted" aria-hidden>
         ↓
       </span>
       <div className={`${BOX} border-ink`}>
         <span className={HEAD}>
-          <Paired en={say.say("about.engine.engineTitle")} kanji="盤面" kanjiClassName={KANJI} />
+          <Paired en={say("about.engine.engineTitle")} kanji="盤面" kanjiClassName={KANJI} />
         </span>
-        {say.say("about.engine.engine")}
+        {say("about.engine.engine")}
       </div>
       <span className="text-center text-muted" aria-hidden>
         ↓
@@ -65,28 +66,28 @@ const oneEngine = (say: Speaker) => (
         ))}
       </div>
     </div>
-    <figcaption className="text-xs leading-relaxed text-muted">{say.say("about.engine.caption")}</figcaption>
+    <figcaption className="text-xs leading-relaxed text-muted">{say("about.engine.caption")}</figcaption>
   </figure>
 );
 
-const stack = (say: Speaker) => (
+const stack = (say: Say) => (
   <FigureTable
-    head={[say.say("about.engine.stackPart"), say.say("about.engine.stackRuns")]}
+    head={[say("about.engine.stackPart"), say("about.engine.stackRuns")]}
     rows={[
-      [say.say("about.engine.stackPages"), say.say("about.engine.stackPagesBody")],
-      [say.say("about.engine.stackRules"), say.say("about.engine.stackRulesBody")],
-      [say.say("about.engine.stackGames"), say.say("about.engine.stackGamesBody")],
-      [say.say("about.engine.stackBots"), say.say("about.engine.stackBotsBody")],
-      [say.say("about.engine.stackFiles"), <Out key="sgf" href="https://www.red-bean.com/sgf/">SGF</Out>],
-      [say.say("about.engine.stackTests"), say.say("about.engine.stackTestsBody")],
+      [say("about.engine.stackPages"), say("about.engine.stackPagesBody")],
+      [say("about.engine.stackRules"), say("about.engine.stackRulesBody")],
+      [say("about.engine.stackGames"), say("about.engine.stackGamesBody")],
+      [say("about.engine.stackBots"), say("about.engine.stackBotsBody")],
+      [say("about.engine.stackFiles"), <Out key="sgf" href="https://www.red-bean.com/sgf/">SGF</Out>],
+      [say("about.engine.stackTests"), say("about.engine.stackTestsBody")],
     ]}
-    caption={say.say("about.engine.stackCaption")}
+    caption={say("about.engine.stackCaption")}
   />
 );
 
-export const engineSection = (say: Speaker): AboutSection => ({
+export const engineSection = (say: Say): AboutSection => ({
   id: "engine",
-  title: say.say("about.engine.title"),
+  title: say("about.engine.title"),
   chapter: ABOUT_CHAPTERS.programs,
   kanji: "仕組み",
   paragraphs: [rich(say, "about.engine.a"), rich(say, "about.engine.b")],

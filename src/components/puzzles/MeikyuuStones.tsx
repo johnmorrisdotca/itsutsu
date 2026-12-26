@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT } from "@/components/live/picker.constants";
 import { MEIKYUU_STONE_LIMITS } from "@/lib/puzzles/meikyuu/stones";
 
@@ -15,7 +14,7 @@ import { useStoneLimit } from "./meikyuuStonesStore";
  */
 export function MeikyuuStones({ className = "" }: { className?: string }) {
   const { stones, choose } = useStoneLimit();
-  const STONE_COPY = meikyuuWords(useSpeaker().locale).stone;
+  const STONE_COPY = meikyuuWords(usePageTranslations().locale).stone;
   return (
     <div className={`flex flex-col gap-1.5 ${className}`} role="group" aria-label={STONE_COPY.legend} data-testid="meikyuu-stones">
       <p className="text-sm text-ink-soft">{STONE_COPY.legend}</p>

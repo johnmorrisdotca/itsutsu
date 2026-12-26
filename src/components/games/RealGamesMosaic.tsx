@@ -11,7 +11,7 @@ import type { RuleVariant } from "@/lib/gomoku/gomoku.types";
 
 import { MosaicTile } from "./MosaicTile";
 import { Paired } from "@/components/i18n/Paired";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
 /**
  * THE GAME, MADE OF ITS OWN GAMES: the final positions of the last dozen played
@@ -30,11 +30,11 @@ export async function RealGamesMosaic({ variant }: { variant: string }) {
   if (spec === undefined || spec.connects || spec.hexagon || spec.chineseCheckers) return null;
   await connection();
   const session = await currentSession();
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
 
   const heading = (
     <h2 className={SECTION_TITLE}>
-      <Paired en={say.say("gamepages.realTitle")} kanji="実戦" kanjiClassName="font-mincho normal-case tracking-normal" />
+      <Paired en={say("gamepages.realTitle")} kanji="実戦" kanjiClassName="font-mincho normal-case tracking-normal" />
     </h2>
   );
 
@@ -43,9 +43,9 @@ export async function RealGamesMosaic({ variant }: { variant: string }) {
       <section className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="real-games">
         {heading}
         <p className="text-sm text-muted" data-testid="real-games-shut">
-          {say.say("gamepages.realShut")}{" "}
+          {say("gamepages.realShut")}{" "}
           <Link href={ASK_FOR_INVITE_PATH} className="underline underline-offset-4" data-testid="real-games-ask">
-            {say.say("gamepages.realJoin")}
+            {say("gamepages.realJoin")}
           </Link>
         </p>
       </section>
@@ -56,18 +56,18 @@ export async function RealGamesMosaic({ variant }: { variant: string }) {
   return (
     <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="real-games">
       {heading}
-      <p className="text-xs text-muted">{say.say("gamepages.realLead", { count: String(MOSAIC_TILES) })}</p>
+      <p className="text-xs text-muted">{say("gamepages.realLead", { count: String(MOSAIC_TILES) })}</p>
       {tiles.length === 0 ? (
         <p className="text-sm text-muted" data-testid="real-games-empty">
-          {say.say("gamepages.realEmpty")}{" "}
+          {say("gamepages.realEmpty")}{" "}
           <Link href={playPath(variant)} className="underline underline-offset-4">
-            {say.say("gamepages.realFirst")}
+            {say("gamepages.realFirst")}
           </Link>
         </p>
       ) : (
         <div className="flex flex-wrap gap-2" data-testid="real-games-tiles">
           {tiles.map((tile) => (
-            <Link key={tile.id} href={matchPath(variant, tile.id)} data-testid="real-game" title={say.say("gamepages.realOpen")}>
+            <Link key={tile.id} href={matchPath(variant, tile.id)} data-testid="real-game" title={say("gamepages.realOpen")}>
               <MosaicTile tile={tile} grid={spec.grid} />
             </Link>
           ))}

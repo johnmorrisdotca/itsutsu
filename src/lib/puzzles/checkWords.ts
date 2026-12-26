@@ -1,5 +1,6 @@
-import type { Speaker } from "../i18n/i18n";
-import type { CountKey } from "../i18n/i18n";
+import type { Say, CountKey } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
+
 import type { PhraseKey } from "../i18n/i18n.constants";
 
 import { commaOf, stopOf } from "./puzzleText";
@@ -14,8 +15,8 @@ import { commaOf, stopOf } from "./puzzleText";
  * the counted noun for what can be wrong (`pgrid.check.wrongCell`...); `left` is
  * the clause for what is still to do, or null for nothing.
  */
-export function checkSentence(say: Speaker, ok: PhraseKey, wrong: number, wrongKey: CountKey, left: string | null): string {
-  if (wrong === 0 && left === null) return say.say(ok);
-  const bad = wrong === 0 ? say.say("pgrid.check.noneWrong") : say.count(wrongKey, wrong);
+export function checkSentence(say: Say, ok: PhraseKey, wrong: number, wrongKey: CountKey, left: string | null): string {
+  if (wrong === 0 && left === null) return say(ok);
+  const bad = wrong === 0 ? say("pgrid.check.noneWrong") : say(wrongKey, { ...countValues(say.locale, wrong) });
   return `${bad}${left === null ? "" : `${commaOf(say)}${left}`}${stopOf(say)}`;
 }

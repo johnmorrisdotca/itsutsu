@@ -1,5 +1,5 @@
-import type { Speaker } from "@/lib/i18n/i18n";
-import { weave } from "@/lib/i18n/weave";
+import type { Say } from "@/lib/i18n/messages.types";
+
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import type { LegacyKind, LegacyPlayer, LegacySource } from "@/lib/legacy/legacyPlayers.types";
@@ -48,24 +48,21 @@ export const KEPT_RECORD_COPY: Partial<
   },
 };
 
-export function keptRecordTail(kind: LegacyKind, gamesHere: number, say: Speaker): string {
+export function keptRecordTail(kind: LegacyKind, gamesHere: number, say: Say): string {
   const copy = KEPT_RECORD_COPY[kind];
-  if (gamesHere > 0) return say.say(copy?.tailWithGamesHere ?? "players.keptTailFallbackHere", { site: SITE_NAME });
-  return say.say(copy?.tail ?? "players.keptTailFallback", { site: SITE_NAME });
+  if (gamesHere > 0) return say(copy?.tailWithGamesHere ?? "players.keptTailFallbackHere", { site: SITE_NAME });
+  return say(copy?.tail ?? "players.keptTailFallback", { site: SITE_NAME });
 }
 
-function playedAs(legacy: LegacyPlayer, source: LegacySource, say: Speaker) {
+function playedAs(legacy: LegacyPlayer, source: LegacySource, say: Say) {
   const handle = <span className="font-medium text-ink-soft">{source.handle ?? legacy.name}</span>;
   const site = <span className="font-medium text-ink-soft">{source.site}</span>;
-  return weave(
-    source.joined !== undefined && source.lastActive !== undefined
-      ? say.say("players.playedAsYears", { from: source.joined, to: source.lastActive })
-      : say.say("players.playedAs"),
-    { handle, site },
-  );
+  return source.joined !== undefined && source.lastActive !== undefined
+      ? say.rich("players.playedAsYears", { from: source.joined, to: source.lastActive, handle: () => handle, site: () => site })
+      : say.rich("players.playedAs", { handle: () => handle, site: () => site });
 }
 
-export function PlayedEverywhere({ legacy, lead, say }: { legacy: LegacyPlayer; lead: string; say: Speaker }) {
+export function PlayedEverywhere({ legacy, lead, say }: { legacy: LegacyPlayer; lead: string; say: Say }) {
   return (
     <>
       {lead}{" "}

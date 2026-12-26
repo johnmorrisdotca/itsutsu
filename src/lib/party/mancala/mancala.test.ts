@@ -1,13 +1,13 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
 import { MANCALA_RULES, MANCALA_STATUS, decodeMancala, encodeMancala, legalPits, mancalaAgain, mustFeed, replayMancala, sowMancala, sowingFrames, startMancala } from "./mancala";
 import { partyPlayerName } from "../partyNames";
 import { MANCALA_BOARDS } from "./mancala.constants";
 import type { MancalaGame, MancalaSeat } from "./mancala.types";
-import { speaker } from "@/lib/i18n/i18n";
 
 /** The English speaker: these tests read the rules' English words. */
-const EN = speaker("en");
+const EN = translatorFor("en");
 
 /**
  * Mancala's rules (party kind "mancala"), both rule sets: Kalah, the default,

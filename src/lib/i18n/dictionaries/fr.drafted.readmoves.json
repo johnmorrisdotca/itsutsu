@@ -1,8 +1,0 @@
-{
-  "phrases": {
-    "readmoves.unreadable": { "text": "Impossible de lire « {text} ».", "back": "Could not read \"{text}\".", "review": { "by": "agent", "on": "2026-12-15" } },
-    "readmoves.pass": { "text": "Cette liste contient une passe, que ce plateau ne peut pas encore accepter.", "back": "That list has a pass in it, which this board cannot take yet.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "readmoves.nothing": { "text": "Impossible de reconnaître les coups dans ce texte. Essayez une liste comme H8 K10 J9 ou une partie au format SGF.", "back": "Unable to recognize the moves in this text. Try a list such as H8 K10 J9 or a game in SGF format.", "review": { "by": "agent", "on": "2026-12-15" } },
-    "readmoves.offBoard": { "text": "« {word} » n’est pas un point d’un plateau de {size}×{size}.", "back": "\"{word}\" is not a point on a {size}×{size} board.", "review": { "by": "agent", "on": "2026-12-15" } }
-  }
-}

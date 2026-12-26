@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { ResignedResult } from "@/components/play/ResignedResult";
 import { resignedBy } from "@/lib/party/resign";
 import { PANEL_CLASS } from "@/components/ui/ui.constants";
@@ -11,11 +12,10 @@ import { storeOf } from "@/lib/party/mancala/sowing";
 
 import { MarbleChip } from "./MarbleChip";
 import { mancalaWords } from "@/components/party/partyWords";
-import type { Speaker } from "@/lib/i18n/i18n";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /** What the last sowing did, in a line, or null when it did nothing worth saying. */
-function lastSaid(game: MancalaGame, say: Speaker): { kind: "again" | "captured" | "grandSlam"; text: string } | null {
+function lastSaid(game: MancalaGame, say: Say): { kind: "again" | "captured" | "grandSlam"; text: string } | null {
   const MANCALA_COPY = mancalaWords(say.locale);
   const last = game.last;
   if (last === null) return null;
@@ -37,7 +37,7 @@ function lastSaid(game: MancalaGame, say: Speaker): { kind: "again" | "captured"
  * (`sowing`), so it is said as the seed lands rather than before.
  */
 export function MancalaTurnLine({ game, sowing }: { game: MancalaGame; sowing: boolean }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const MANCALA_COPY = mancalaWords(say.locale);
   const rules = MANCALA_RULE_NAMES[game.ruleSet];
   const said = sowing ? null : lastSaid(game, say);
@@ -46,7 +46,7 @@ export function MancalaTurnLine({ game, sowing }: { game: MancalaGame; sowing: b
   if (game.status === MANCALA_STATUS.finished) {
     const [near, far] = [game.holes[storeOf(0)], game.holes[storeOf(1)]];
     const winner = game.winners.length === 1 ? game.winners[0] : null;
-    const score = winner === null ? say.say("party.mancala.scoreEach", { seeds: MANCALA_COPY.seeds(near) }) : say.say("party.mancala.scoreTo", { seeds: MANCALA_COPY.seeds(winner === 0 ? near : far), other: String(winner === 0 ? far : near) });
+    const score = winner === null ? say("party.mancala.scoreEach", { seeds: MANCALA_COPY.seeds(near) }) : say("party.mancala.scoreTo", { seeds: MANCALA_COPY.seeds(winner === 0 ? near : far), other: String(winner === 0 ? far : near) });
     return (
       <div className={`${PANEL_CLASS} flex flex-col gap-1`} data-testid="mancala-winner" data-winners={game.winners.join(",")} data-ending={game.ending ?? undefined} aria-live="polite">
         <p className="flex flex-wrap items-center gap-2 text-base font-semibold">
@@ -54,7 +54,7 @@ export function MancalaTurnLine({ game, sowing }: { game: MancalaGame; sowing: b
           {game.winners.map((seat) => (
             <MarbleChip key={seat} player={seat} />
           ))}
-          <span>{winner === null ? say.say("party.mancala.draw", { score }) : say.say("party.mancala.wins", { name: partyPlayerName(game, winner, say), score })}</span>
+          <span>{winner === null ? say("party.mancala.draw", { score }) : say("party.mancala.wins", { name: partyPlayerName(game, winner, say), score })}</span>
         </p>
         <p className="text-sm text-muted">
           {say.sentence(rules)} {game.ending === null ? null : MANCALA_COPY.ending[game.ending]}
@@ -72,7 +72,7 @@ export function MancalaTurnLine({ game, sowing }: { game: MancalaGame; sowing: b
             {partyPlayerName(game, game.toPlay, say)}
           </span>
           <span className="text-muted">
-            {say.say("party.turnSuffix")} · <span data-testid="mancala-rules-name">{rules}</span>
+            {say("party.turnSuffix")} · <span data-testid="mancala-rules-name">{rules}</span>
           </span>
         </span>
         {/* Always in its place and two lines tall, hidden when there is nothing to say, so the board never moves under a finger. */}

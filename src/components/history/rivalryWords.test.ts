@@ -1,7 +1,8 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
 import { RULE_VARIANT_DISPLAY } from "@/lib/gomoku/variants.constants";
-import { speaker } from "@/lib/i18n/i18n";
+
 import type { RivalryTallyShown } from "@/lib/record/rivalry.types";
 
 import { lineWords, streakWords } from "./rivalryWords";
@@ -15,8 +16,8 @@ import { lineWords, streakWords } from "./rivalryWords";
  * about the wrong person.
  */
 
-const en = speaker("en");
-const ja = speaker("ja");
+const en = translatorFor("en");
+const ja = translatorFor("ja");
 const john = { memberId: "cm-john", name: "John Morris", level: 7 };
 const dan = { memberId: "cm-dan", name: "Dan", level: null };
 const asJohn = { one: john, other: dan, readerIsOne: true };

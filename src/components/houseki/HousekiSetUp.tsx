@@ -3,7 +3,7 @@
 import { useState } from "react";
 
 import type { Appearance } from "@/components/board/board.types";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { SET_UP_PREVIEW_BOX } from "@/components/live/live.constants";
 import Link from "@/components/ui/Link";
 import { PANEL_CLASS, PLAY_BUTTON, SECTION_TITLE } from "@/components/ui/ui.constants";
@@ -43,7 +43,7 @@ const chosenLook = (chosen: boolean) => (chosen ? "border-ink bg-ink text-paper"
  * not depend on the choice.
  */
 export function HousekiSetUp({ kind, appearance }: { kind: HousekiKind; appearance: Appearance }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const hydrated = useHydrated();
   const save = useHousekiSave();
   const spec = HOUSEKI_SPECS[kind];
@@ -74,8 +74,8 @@ export function HousekiSetUp({ kind, appearance }: { kind: HousekiKind; appearan
       </div>
       <div className={`${PANEL_CLASS} flex min-w-0 flex-col gap-4`}>
         <fieldset className="flex flex-col gap-2">
-          <legend className={SECTION_TITLE}>{say.say("gamepages.howToPlay")}</legend>
-          <div className="grid grid-cols-2 gap-1.5 sm:grid-cols-4" role="radiogroup" aria-label={say.say("gamepages.howToPlay")}>
+          <legend className={SECTION_TITLE}>{say("gamepages.howToPlay")}</legend>
+          <div className="grid grid-cols-2 gap-1.5 sm:grid-cols-4" role="radiogroup" aria-label={say("gamepages.howToPlay")}>
             {ways.map((each) => (
               <button
                 key={each}
@@ -86,7 +86,7 @@ export function HousekiSetUp({ kind, appearance }: { kind: HousekiKind; appearan
                 data-testid={`houseki-way-${each}`}
                 className={`${TILE} h-12 text-sm font-medium ${chosenLook(each === way)}`}
               >
-                {say.say(WAY_KEYS[each])}
+                {say(WAY_KEYS[each])}
               </button>
             ))}
           </div>
@@ -97,7 +97,7 @@ export function HousekiSetUp({ kind, appearance }: { kind: HousekiKind; appearan
           {way === "levels" ? (
             <fieldset className="flex flex-col gap-2">
               {campaigns.length > 1 ? (
-                <div className="grid grid-cols-3 gap-1.5" role="radiogroup" aria-label={say.say("houseki.setup.campaign")}>
+                <div className="grid grid-cols-3 gap-1.5" role="radiogroup" aria-label={say("houseki.setup.campaign")}>
                   {campaigns.map((each) => (
                     <button key={each} type="button" role="radio" aria-checked={each === campaign} onClick={() => { setCampaign(each); setChosenLevel(null); }} data-testid={`houseki-campaign-${each}`} className={`${TILE} h-11 text-sm font-medium ${chosenLook(each === campaign)}`}>
                       {campaignName(say, each)}
@@ -105,7 +105,7 @@ export function HousekiSetUp({ kind, appearance }: { kind: HousekiKind; appearan
                   ))}
                 </div>
               ) : null}
-              <div className="grid grid-cols-5 gap-1.5 sm:grid-cols-[repeat(5,minmax(0,1fr))]" role="radiogroup" aria-label={say.say("houseki.setup.levels")}>
+              <div className="grid grid-cols-5 gap-1.5 sm:grid-cols-[repeat(5,minmax(0,1fr))]" role="radiogroup" aria-label={say("houseki.setup.levels")}>
                 {Array.from({ length: levels }, (_, index) => index + 1).map((option) => {
                   const done = won.includes(option);
                   const marks = marksOf(kind, campaign, option) ?? 1;
@@ -115,7 +115,7 @@ export function HousekiSetUp({ kind, appearance }: { kind: HousekiKind; appearan
                       type="button"
                       role="radio"
                       aria-checked={option === level}
-                      aria-label={say.say("houseki.setup.levelLabel", { number: say.number(option), marks: String(marks), state: done ? say.say("houseki.setup.won") : "" })}
+                      aria-label={say("houseki.setup.levelLabel", { number: say.number(option), marks: String(marks), state: done ? say("houseki.setup.won") : "" })}
                       onClick={() => setChosenLevel(option)}
                       data-testid="houseki-level"
                       data-level={option}
@@ -139,11 +139,11 @@ export function HousekiSetUp({ kind, appearance }: { kind: HousekiKind; appearan
 
           {way === "lessons" ? (
             <fieldset className="flex flex-col gap-2">
-              <p className="text-sm text-muted">{say.say("houseki.setup.lessonsBlurb")}</p>
-              <div className="grid grid-cols-3 gap-1.5" role="radiogroup" aria-label={say.say("houseki.setup.lessons")}>
+              <p className="text-sm text-muted">{say("houseki.setup.lessonsBlurb")}</p>
+              <div className="grid grid-cols-3 gap-1.5" role="radiogroup" aria-label={say("houseki.setup.lessons")}>
                 {Array.from({ length: spec.lessons }, (_, index) => index + 1).map((option) => (
                   <button key={option} type="button" role="radio" aria-checked={option === lesson} onClick={() => setLesson(option)} data-testid="houseki-lesson-tile" data-lesson={option} className={`${TILE} ${chosenLook(option === lesson)}`}>
-                    <span className="text-sm font-medium">{say.say("houseki.what.lesson", { number: say.number(option) })}</span>
+                    <span className="text-sm font-medium">{say("houseki.what.lesson", { number: say.number(option) })}</span>
                   </button>
                 ))}
               </div>
@@ -152,9 +152,9 @@ export function HousekiSetUp({ kind, appearance }: { kind: HousekiKind; appearan
 
           {way === "daily" ? (
             <div className="flex flex-col gap-2" data-testid="houseki-daily">
-              <p className="text-sm">{say.say("houseki.setup.dailyBlurb", { day: today })}</p>
+              <p className="text-sm">{say("houseki.setup.dailyBlurb", { day: today })}</p>
               <p className="text-sm font-medium" data-testid="houseki-daily-state">
-                {save === undefined ? "" : say.say(dailyDone(save, kind, today) ? "houseki.setup.dailyDone" : "houseki.setup.dailyOpen")}
+                {save === undefined ? "" : say(dailyDone(save, kind, today) ? "houseki.setup.dailyDone" : "houseki.setup.dailyOpen")}
               </p>
             </div>
           ) : null}
@@ -162,8 +162,8 @@ export function HousekiSetUp({ kind, appearance }: { kind: HousekiKind; appearan
           {way === "free" ? (
             <div className="flex flex-col gap-3">
               <fieldset className="flex flex-col gap-1.5">
-                <legend className="text-xs font-semibold tracking-[0.14em] text-muted uppercase">{say.say("houseki.setup.size")}</legend>
-                <div className="grid grid-cols-2 gap-1.5 sm:grid-cols-4" role="radiogroup" aria-label={say.say("houseki.setup.size")}>
+                <legend className="text-xs font-semibold tracking-[0.14em] text-muted uppercase">{say("houseki.setup.size")}</legend>
+                <div className="grid grid-cols-2 gap-1.5 sm:grid-cols-4" role="radiogroup" aria-label={say("houseki.setup.size")}>
                   {spec.sizes.map((each) => (
                     <button key={each.id} type="button" role="radio" aria-checked={each.id === size} onClick={() => setSize(each.id)} data-testid="houseki-size" data-size={each.id} className={`${TILE} h-14 ${chosenLook(each.id === size)}`}>
                       <span className="text-sm font-medium tabular-nums">{each.width} × {each.height}</span>
@@ -172,8 +172,8 @@ export function HousekiSetUp({ kind, appearance }: { kind: HousekiKind; appearan
                 </div>
               </fieldset>
               <fieldset className="flex flex-col gap-1.5">
-                <legend className="text-xs font-semibold tracking-[0.14em] text-muted uppercase">{say.say("houseki.setup.colours")}</legend>
-                <div className="grid grid-cols-3 gap-1.5" role="radiogroup" aria-label={say.say("houseki.setup.colours")}>
+                <legend className="text-xs font-semibold tracking-[0.14em] text-muted uppercase">{say("houseki.setup.colours")}</legend>
+                <div className="grid grid-cols-3 gap-1.5" role="radiogroup" aria-label={say("houseki.setup.colours")}>
                   {[...spec.colours].sort().map((each) => (
                     <button key={each} type="button" role="radio" aria-checked={each === colours} onClick={() => setColours(each)} data-testid="houseki-colours" data-colours={each} className={`${TILE} h-11 ${chosenLook(each === colours)}`}>
                       <span className="text-sm font-medium tabular-nums">{each}</span>
@@ -183,36 +183,36 @@ export function HousekiSetUp({ kind, appearance }: { kind: HousekiKind; appearan
               </fieldset>
               {spec.arcade ? (
                 <fieldset className="flex flex-col gap-1.5">
-                  <legend className="text-xs font-semibold tracking-[0.14em] text-muted uppercase">{say.say("houseki.setup.pace")}</legend>
-                  <div className="grid grid-cols-2 gap-1.5" role="radiogroup" aria-label={say.say("houseki.setup.pace")}>
+                  <legend className="text-xs font-semibold tracking-[0.14em] text-muted uppercase">{say("houseki.setup.pace")}</legend>
+                  <div className="grid grid-cols-2 gap-1.5" role="radiogroup" aria-label={say("houseki.setup.pace")}>
                     {[false, true].map((each) => (
                       <button key={String(each)} type="button" role="radio" aria-checked={each === arcade} onClick={() => setArcade(each)} data-testid="houseki-pace" data-pace={each ? "arcade" : "relaxed"} className={`${TILE} h-14 ${chosenLook(each === arcade)}`}>
-                        <span className="text-sm font-medium">{say.say(each ? "houseki.setup.arcade" : "houseki.setup.relaxed")}</span>
-                        <span className="px-1 text-[0.65rem] leading-tight opacity-80">{say.say(each ? "houseki.setup.arcadeBlurb" : "houseki.setup.relaxedBlurb")}</span>
+                        <span className="text-sm font-medium">{say(each ? "houseki.setup.arcade" : "houseki.setup.relaxed")}</span>
+                        <span className="px-1 text-[0.65rem] leading-tight opacity-80">{say(each ? "houseki.setup.arcadeBlurb" : "houseki.setup.relaxedBlurb")}</span>
                       </button>
                     ))}
                   </div>
                 </fieldset>
               ) : (
-                <p className="text-xs text-muted">{say.say("houseki.setup.noClock")}</p>
+                <p className="text-xs text-muted">{say("houseki.setup.noClock")}</p>
               )}
             </div>
           ) : null}
         </div>
 
         <Link href={housekiPlayPath(kind, housekiQuery(request))} className={PLAY_BUTTON} data-testid="houseki-start">
-          {say.say("houseki.setup.start", { what: requestWords(say, request) })}
+          {say("houseki.setup.start", { what: requestWords(say, request) })}
         </Link>
         <div className="flex min-h-12 flex-col gap-1 text-xs text-muted" data-testid="houseki-kept">
           {waiting === null ? null : (
             <Link href={housekiPlayPath(kind, housekiQuery(waiting.request))} className="text-sm font-semibold underline underline-offset-4" data-testid="houseki-continue">
-              {say.say("houseki.setup.continue", { what: requestWords(say, waiting.request) })}
+              {say("houseki.setup.continue", { what: requestWords(say, waiting.request) })}
             </Link>
           )}
           <span>
             {say.sentences([
-              ...(save === undefined ? [] : [say.sentence(say.say("houseki.card.wonOf", { won: say.number(wonCount(save, kind)), levels: say.number(levelsOf(kind)) }))]),
-              say.say("houseki.setup.points"),
+              ...(save === undefined ? [] : [say.sentence(say("houseki.card.wonOf", { won: say.number(wonCount(save, kind)), levels: say.number(levelsOf(kind)) }))]),
+              say("houseki.setup.points"),
             ])}
           </span>
         </div>

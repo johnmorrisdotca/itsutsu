@@ -1,3 +1,4 @@
+import { countValues } from "@/lib/i18n/formats";
 import type { Metadata } from "next";
 import { withWords } from "@/components/i18n/PageWords";
 import Link from "@/components/ui/Link";
@@ -14,20 +15,19 @@ import { IpBoard } from "@/components/points/IpBoard";
 import { pairedText } from "@/lib/gomoku/seatWords";
 import { EVERY_GAME_KEY, isCasualKind, isHousekiKind, isPartyKind, gameNameFor } from "@/lib/catalogue/gameKeys";
 import { HousekiFamilyPage } from "@/components/houseki/HousekiFamilyPage";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { familyOf, gamesShownIn } from "@/lib/gomoku/families";
 import { familyBlurb } from "@/lib/gomoku/familyCopy";
 import { gameKeyFor, gamePath, setUpPath, slugFor } from "@/lib/gomoku/slugs";
 import { scopeOfFamily } from "@/lib/points/ipBoards";
 import { GameTrail } from "@/components/games/GameTrail";
 import { Paired } from "@/components/i18n/Paired";
-import { weave } from "@/lib/i18n/weave";
 
 export async function generateMetadata({ params }: PageProps<"/games/[slug]/family">): Promise<Metadata> {
   const variant = gameKeyFor((await params).slug);
   const family = variant === null ? null : familyOf(variant);
-  const say = await currentSpeaker();
-  return { title: family === null ? say.say("gamepages.family") : pairedText(say, family.title, family.kanji) };
+  const say = await currentTranslations();
+  return { title: family === null ? say("gamepages.family") : pairedText(say, family.title, family.kanji) };
 }
 
 export function generateStaticParams() {
@@ -59,7 +59,7 @@ async function GameFamilyPage({ params }: PageProps<"/games/[slug]/family">) {
   // A Houseki game's family is the one page the family has, drawn here as it is at /games/houseki: the same room, reached from the game as every game's family is.
   if (isHousekiKind(variant)) return <HousekiFamilyPage />;
   const family = familyOf(variant);
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const locale = say.locale;
   // A game in no family is a gap the New Game Gate refuses, but a page must
   // not pretend to an answer it has not got.
@@ -79,19 +79,19 @@ async function GameFamilyPage({ params }: PageProps<"/games/[slug]/family">) {
         title={family.title}
         kanji={family.kanji}
         lead={familyBlurb(family, locale)}
-        crumb={<GameTrail game={{ label: gameNameFor(variant, say), href: gamePath(variant), testId: "family-up" }} steps={[{ label: say.say("gamepages.family") }]} />}
+        crumb={<GameTrail game={{ label: gameNameFor(variant, say), href: gamePath(variant), testId: "family-up" }} steps={[{ label: say("gamepages.family") }]} />}
       />
 
       <div className="flex items-center gap-4">
         <FamilyMark family={family.title} size="regular" />
         <p className="text-sm text-muted">
           {/* The game you came from, named and still clickable — it is a game like the rest. */}
-          {weave(say.say("gamepages.inThisFamily", { count: say.count("count.gameKind", family.games.length) }), { game: <GameName variant={variant} /> })}
+          {say.rich("gamepages.inThisFamily", { count: say("count.gameKind", { ...countValues(say.locale, family.games.length) }), game: () => <GameName variant={variant} /> })}
         </p>
       </div>
       {guests > 0 ? (
         <p className="-mt-3 text-sm text-muted" data-testid="family-guest-count">
-          {say.say("gamepages.fromOtherFamilies", { count: say.count("count.gameKind", guests) })}
+          {say("gamepages.fromOtherFamilies", { count: say("count.gameKind", { ...countValues(say.locale, guests) }) })}
         </p>
       ) : null}
 
@@ -112,7 +112,7 @@ async function GameFamilyPage({ params }: PageProps<"/games/[slug]/family">) {
 
       <p className="text-sm">
         <Link href="/games" className="underline underline-offset-4" data-testid="family-all-games">
-          <Paired en={say.say("gamepages.everyFamily")} kanji="全種目" kanjiClassName="font-mincho" /> →
+          <Paired en={say("gamepages.everyFamily")} kanji="全種目" kanjiClassName="font-mincho" /> →
         </Link>
       </p>
   </Page>

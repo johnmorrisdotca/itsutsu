@@ -1,7 +1,6 @@
 "use client";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT, PICK_WORD_CHIP } from "@/components/live/picker.constants";
 import type { SuidoSet } from "@/lib/puzzles/suido/seed";
 
@@ -11,7 +10,7 @@ const SETS: readonly SuidoSet[] = ["classic", "big"];
 
 /** Which levels: the ones by size, or the sixty-four with big pieces among the ordinary ones. Two chips, on the set-up screen, as Tsunagi's classic and portal levels are. */
 export function SuidoSetPicker({ set, onChoose }: { set: SuidoSet; onChoose: (next: SuidoSet) => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const words = suidoWords(say.locale).sets;
   return (
     <div className="flex flex-col gap-1.5" data-testid="suido-set-picker">

@@ -1,3 +1,4 @@
+import { countValues } from "@/lib/i18n/formats";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import Link from "@/components/ui/Link";
 
@@ -10,8 +11,8 @@ import { BUTTON_BASE, BUTTON_QUIET, PANEL_CLASS } from "@/components/ui/ui.const
 import { Paired } from "@/components/i18n/Paired";
 import { PromotionsTable } from "@/components/xp/PromotionsTable";
 import { nameTagsOf } from "@/lib/xp/nameTagsOf";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import { weave } from "@/lib/i18n/weave";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import { DIRECTORY_WHO, type DirectoryWho } from "@/lib/rating/directoryFilter";
 import { RECORD_SCOPES, type RecordScope } from "@/lib/rating/recordScope";
 import { importedSitesSaid } from "@/lib/xp/importedNote";
@@ -26,8 +27,8 @@ import { XP_WHO_PARAM, XP_WHO_SAID, xpWhoHref } from "@/lib/xp/xpWho";
 import { xpWhoFor } from "@/lib/xp/xpWhoServer";
 
 export async function generateMetadata() {
-  const say = await currentSpeaker();
-  return { title: say.say("xp.promotions.title"), description: say.say("xp.promotions.metaDescription", { site: SITE_NAME }) };
+  const say = await currentTranslations();
+  return { title: say("xp.promotions.title"), description: say("xp.promotions.metaDescription", { site: SITE_NAME }) };
 }
 
 /* Who the list is about and how much it counts are remembered on the member's account, and their own lines are marked. */
@@ -67,7 +68,7 @@ function pageHref(who: DirectoryWho, scope: RecordScope, older: string | null): 
 export default async function PromotionsPage({ searchParams }: PageProps<"/xp/promotions">) {
   const asked = await searchParams;
   const cursor = readPromotionsCursor(asked[OLDER]);
-  const [who, scope, say] = await Promise.all([xpWhoFor(asked), xpScopeFor(asked), currentSpeaker()]);
+  const [who, scope, say] = await Promise.all([xpWhoFor(asked), xpScopeFor(asked), currentTranslations()]);
   const narrowed = who !== DIRECTORY_WHO.everyone;
   const query = new URLSearchParams({ [XP_WHO_PARAM]: who, [XP_SCOPE_PARAM]: scope }).toString();
   const [page, viewer] = await Promise.all([
@@ -89,49 +90,49 @@ export default async function PromotionsPage({ searchParams }: PageProps<"/xp/pr
       <SiteHeader />
 
       <PageTitle
-        title={say.say("xp.promotions.title")}
+        title={say("xp.promotions.title")}
         kanji="昇級"
         aside={
           <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
             <Link href="/xp" className="text-sm underline underline-offset-4" data-testid="to-leaderboard">
-              <Paired en={say.say("xp.board.metaTitle")} kanji="経験値" />
+              <Paired en={say("xp.board.metaTitle")} kanji="経験値" />
             </Link>
             <Link href="/xp/levels" className="text-sm underline underline-offset-4" data-testid="to-ladder">
-              <Paired en={say.say("xp.levels.titleCount", { levels: say.count("count.level", XP_LEVELS) })} kanji="段位" />
+              <Paired en={say("xp.levels.titleCount", { levels: say("count.level", { ...countValues(say.locale, XP_LEVELS) }) })} kanji="段位" />
             </Link>
           </div>
         }
       />
       <section className={`${PANEL_CLASS} flex flex-col gap-4`}>
-        <p className="text-sm text-muted">{say.say("xp.promotions.intro")}</p>
+        <p className="text-sm text-muted">{say("xp.promotions.intro")}</p>
 
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-          <WhoFilter say={say} who={who} hrefFor={(next) => xpWhoHref(AT, query, next)} label={say.say("xp.promotions.whoLabel")} />
+          <WhoFilter say={say} who={who} hrefFor={(next) => xpWhoHref(AT, query, next)} label={say("xp.promotions.whoLabel")} />
           <RecordScopeBar
             say={say}
             base={AT}
             scope={scope}
             hrefFor={(next) => xpScopeHref(AT, query, next)}
-            label={say.say("xp.promotions.scopeLabel")}
+            label={say("xp.promotions.scopeLabel")}
           />
           {narrowed ? (
             /* "Every page a link lands on says what it was narrowed to, and lets it be taken off." */
             <p className="text-xs text-muted" data-testid="promotions-narrowed">
-              {say.say("xp.narrowed", { who: say.say(XP_WHO_SAID[who]) })}{" "}
+              {say("xp.narrowed", { who: say(XP_WHO_SAID[who]) })}{" "}
               <Link href={pageHref(DIRECTORY_WHO.everyone, scope, null)} className="underline underline-offset-4">
-                {say.say("xp.showEveryone")}
+                {say("xp.showEveryone")}
               </Link>
             </p>
           ) : null}
         </div>
         {/* What the list is counting, and under Itsutsu only the way back to Everywhere. */}
         <p className="text-xs text-muted" data-testid="promotions-scope-said" data-scope={scope}>
-          {say.say(scope === RECORD_SCOPES.here ? "xp.scope.here" : "xp.scope.everywhere")}
+          {say(scope === RECORD_SCOPES.here ? "xp.scope.here" : "xp.scope.everywhere")}
           {scope === RECORD_SCOPES.here ? (
             <>
               {" "}
               <Link href={xpScopeHref(AT, query, RECORD_SCOPES.everywhere)} className="underline underline-offset-4">
-                {say.say("xp.scope.countEverywhere")}
+                {say("xp.scope.countEverywhere")}
               </Link>
             </>
           ) : null}
@@ -147,30 +148,30 @@ export default async function PromotionsPage({ searchParams }: PageProps<"/xp/pr
           empty={
             narrowed ? (
               <>
-                {say.say("xp.promotions.emptyNarrowed", { who: say.say(XP_WHO_SAID[who]) })}{" "}
+                {say("xp.promotions.emptyNarrowed", { who: say(XP_WHO_SAID[who]) })}{" "}
                 <Link href={pageHref(DIRECTORY_WHO.everyone, scope, null)} className="underline underline-offset-4" data-testid="promotions-show-everyone">
-                  {say.say("xp.showEveryone")}
+                  {say("xp.showEveryone")}
                 </Link>
               </>
             ) : viewer === null ? (
               /* Somebody with no member row: an invitation, not the signed-in label. */
               <>
-                {weave(say.say("xp.promotions.emptyGuest"), {
-                  join: (
+                {say.rich("xp.promotions.emptyGuest", {
+                  join: () => (
                     <Link href="/join" className="underline underline-offset-4" data-testid="promotions-join-link">
-                      {say.say("xp.joinSite", { site: SITE_NAME })}
+                      {say("xp.joinSite", { site: SITE_NAME })}
                     </Link>
-                  ),
+                  )
                 })}
               </>
             ) : (
               <>
-                {weave(say.say("xp.promotions.emptyMember"), {
-                  play: (
+                {say.rich("xp.promotions.emptyMember", {
+                  play: () => (
                     <Link href="/games/new" className="underline underline-offset-4" data-testid="promotions-play-link">
-                      {say.say("xp.playAGame")}
+                      {say("xp.playAGame")}
                     </Link>
-                  ),
+                  )
                 })}
               </>
             )
@@ -181,12 +182,12 @@ export default async function PromotionsPage({ searchParams }: PageProps<"/xp/pr
         <div className="flex flex-wrap items-center gap-3">
           {page.next === null ? null : (
             <Link href={pageHref(who, scope, page.next)} className={`${BUTTON_BASE} ${BUTTON_QUIET}`} data-testid="promotions-older">
-              {say.say("xp.promotions.older")}
+              {say("xp.promotions.older")}
             </Link>
           )}
           {cursor === null ? null : (
             <Link href={pageHref(who, scope, null)} className="text-sm underline underline-offset-4" data-testid="promotions-newest">
-              {say.say("xp.backToNewest")}
+              {say("xp.backToNewest")}
             </Link>
           )}
         </div>

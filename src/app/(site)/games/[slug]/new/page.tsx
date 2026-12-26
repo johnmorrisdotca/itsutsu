@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-
 import { withWords } from "@/components/i18n/PageWords";
 import { Page } from "@/components/layout/Page";
 import { SiteHeader } from "@/components/layout/SiteHeader";
@@ -14,7 +13,7 @@ import { PuzzleSetUpPage } from "@/components/puzzles/PuzzleSetUpPage";
 import { CasualSetUpPage } from "@/components/casual/CasualSetUpPage";
 import { HousekiSetUpPage } from "@/components/houseki/HousekiSetUpPage";
 import { gameCopyOf } from "@/lib/catalogue/gameKeys";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { casualKindFor, housekiKindFor, puzzleFor, variantFor } from "@/lib/gomoku/slugs";
 import { puzzleForAddress } from "@/lib/catalogue/settingAddress";
 import { seatsToSitAt } from "@/lib/history/seatsToSitAt";
@@ -26,9 +25,9 @@ export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: PageProps<"/games/[slug]/new">): Promise<Metadata> {
   const { slug } = await params;
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const copy = gameCopyOf(variantFor(slug) ?? puzzleFor(slug) ?? casualKindFor(slug) ?? housekiKindFor(slug) ?? "", say.locale);
-  return { title: copy === null ? say.say("gamepages.newGame") : say.say("gamepages.newGameOf", { game: copy.label }) };
+  return { title: copy === null ? say("gamepages.newGame") : say("gamepages.newGameOf", { game: copy.label }) };
 }
 
 /**
@@ -80,7 +79,7 @@ async function SetUpPage({ params, searchParams }: PageProps<"/games/[slug]/new"
    * extra, which is the same promise the page made before it could be
    * pre-filled at all.
    */
-  const from = await setUpFrom({ variant, asked, defaults, say: await currentSpeaker() });
+  const from = await setUpFrom({ variant, asked, defaults, say: await currentTranslations() });
 
   return (
     <Page>

@@ -3,8 +3,7 @@
 import { useMemo, useState, type KeyboardEvent } from "react";
 
 import { countries, countryByName, fold } from "@johnmorrisdotca/kuni";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BUTTON_BASE, BUTTON_QUIET, TAP_HEIGHT } from "@/components/ui/ui.constants";
 import { KUNIATE_GUESSES } from "@/lib/puzzles/kuniate/pool.constants";
 
@@ -21,7 +20,7 @@ const MOST_SHOWN = 5;
  * the clue, so nothing on the page moves as it is typed.
  */
 export function KuniateGuess({ guessed, disabled, onGuess }: { guessed: readonly string[]; disabled: boolean; onGuess: (code: string) => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const [typed, setTyped] = useState("");
   const names = useMemo(
     () =>
@@ -63,8 +62,8 @@ export function KuniateGuess({ guessed, disabled, onGuess }: { guessed: readonly
         spellCheck={false}
         value={typed}
         disabled={disabled}
-        placeholder={say.say("pword.kuniate.placeholder")}
-        aria-label={say.say("pword.kuniate.placeholder")}
+        placeholder={say("pword.kuniate.placeholder")}
+        aria-label={say("pword.kuniate.placeholder")}
         onChange={(event) => setTyped(event.target.value)}
         onKeyDown={onKey}
         className={`${TAP_HEIGHT} w-full rounded-md border border-rule-strong bg-transparent px-3 text-base`}

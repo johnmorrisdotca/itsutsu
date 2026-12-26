@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { ResignedResult } from "@/components/play/ResignedResult";
 import { resignedBy } from "@/lib/party/resign";
 import { TRAIN_PHASES, mexicanOf, openEnd, tileOf, tileWords } from "@johnmorrisdotca/domino";
@@ -6,20 +7,19 @@ import type { TrainGame } from "@johnmorrisdotca/domino";
 import { MarbleChip } from "./MarbleChip";
 import { TrainComputerMark } from "./TrainComputerMark";
 import { trainWords as trainScreenWords } from "@/components/party/partyWords";
-import type { Speaker } from "@/lib/i18n/i18n";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { seatedName } from "@/lib/party/partyNames";
 
 /** Where a train is, in words: "the Mexican Train", "their own train", "Ann’s train". */
-function trainOf(game: TrainGame, train: number, by: number, say: Speaker): string {
+function trainOf(game: TrainGame, train: number, by: number, say: Say): string {
   const TRAIN_COPY = trainScreenWords(say.locale);
-  if (train === mexicanOf(game)) return say.say("party.train.theMexican", { train: TRAIN_COPY.mexicanTrain });
-  if (train === by) return say.say("party.train.ownTrain");
+  if (train === mexicanOf(game)) return say("party.train.theMexican", { train: TRAIN_COPY.mexicanTrain });
+  if (train === by) return say("party.train.ownTrain");
   return TRAIN_COPY.their(seatedName(game, train, say));
 }
 
 /** What the last move did, in a sentence, or null before the first. */
-export function lastMoveWords(game: TrainGame, say: Speaker): string | null {
+export function lastMoveWords(game: TrainGame, say: Say): string | null {
   const TRAIN_COPY = trainScreenWords(say.locale);
   const last = game.last;
   if (last === null || last.move.kind === "next") return null;
@@ -41,7 +41,7 @@ export function lastMoveWords(game: TrainGame, say: Speaker): string | null {
  * train it is on, since nothing else may be laid until it is.
  */
 export function TrainTurnLine({ game }: { game: TrainGame }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const TRAIN_COPY = trainScreenWords(say.locale);
   if (resignedBy(game) !== null) return <ResignedResult game={game} seats={game.players.length} nameOf={(seat) => seatedName(game, seat, say)} />;
   if (game.phase !== TRAIN_PHASES.playing) return null;
@@ -62,7 +62,7 @@ export function TrainTurnLine({ game }: { game: TrainGame }) {
       </p>
       {waiting === null ? null : (
         <p className="text-sm font-semibold text-shu" data-testid="train-cover-double">
-          {TRAIN_COPY.cover(tileWords(tileOf(openEnd(game, waiting), openEnd(game, waiting))), waiting === mexicanOf(game) ? say.say("party.train.theMexican", { train: TRAIN_COPY.mexicanTrain }) : TRAIN_COPY.their(seatedName(game, waiting, say)))}
+          {TRAIN_COPY.cover(tileWords(tileOf(openEnd(game, waiting), openEnd(game, waiting))), waiting === mexicanOf(game) ? say("party.train.theMexican", { train: TRAIN_COPY.mexicanTrain }) : TRAIN_COPY.their(seatedName(game, waiting, say)))}
         </p>
       )}
     </div>

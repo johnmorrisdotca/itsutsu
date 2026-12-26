@@ -1,6 +1,5 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import type { SolveAlgorithm, SolveStage } from "@johnmorrisdotca/kyuubu";
-
-import type { Speaker } from "@/lib/i18n/i18n";
 
 /**
  * THE METHOD IN WORDS: the layer-by-layer solve Kyuubu works out
@@ -21,30 +20,30 @@ export type CubeStageWords = {
 };
 
 /** Each stage's words in the reader's language (`learn.cube.*`). The turns inside them (R U R' U') are the same in every language. */
-export function cubeStageWords(say: Speaker): Record<SolveStage, CubeStageWords> {
+export function cubeStageWords(say: Say): Record<SolveStage, CubeStageWords> {
   return {
-    hold: { title: say.say("learn.cube.holdTitle"), aim: say.say("learn.cube.holdAim"), how: say.say("learn.cube.holdHow") },
-    whiteCross: { title: say.say("learn.cube.crossTitle"), aim: say.say("learn.cube.crossAim"), how: say.say("learn.cube.crossHow") },
-    whiteCorners: { title: say.say("learn.cube.cornersTitle"), aim: say.say("learn.cube.cornersAim"), how: say.say("learn.cube.cornersHow") },
-    whiteLayer: { title: say.say("learn.cube.layerTitle"), aim: say.say("learn.cube.layerAim"), how: say.say("learn.cube.layerHow") },
-    middleLayer: { title: say.say("learn.cube.middleTitle"), aim: say.say("learn.cube.middleAim"), how: say.say("learn.cube.middleHow") },
-    yellowCross: { title: say.say("learn.cube.yCrossTitle"), aim: say.say("learn.cube.yCrossAim"), how: say.say("learn.cube.yCrossHow") },
-    yellowFace: { title: say.say("learn.cube.yFaceTitle"), aim: say.say("learn.cube.yFaceAim"), how: say.say("learn.cube.yFaceHow") },
-    yellowCorners: { title: say.say("learn.cube.yCornersTitle"), aim: say.say("learn.cube.yCornersAim"), how: say.say("learn.cube.yCornersHow") },
-    yellowEdges: { title: say.say("learn.cube.yEdgesTitle"), aim: say.say("learn.cube.yEdgesAim"), how: say.say("learn.cube.yEdgesHow") },
+    hold: { title: say("learn.cube.holdTitle"), aim: say("learn.cube.holdAim"), how: say("learn.cube.holdHow") },
+    whiteCross: { title: say("learn.cube.crossTitle"), aim: say("learn.cube.crossAim"), how: say("learn.cube.crossHow") },
+    whiteCorners: { title: say("learn.cube.cornersTitle"), aim: say("learn.cube.cornersAim"), how: say("learn.cube.cornersHow") },
+    whiteLayer: { title: say("learn.cube.layerTitle"), aim: say("learn.cube.layerAim"), how: say("learn.cube.layerHow") },
+    middleLayer: { title: say("learn.cube.middleTitle"), aim: say("learn.cube.middleAim"), how: say("learn.cube.middleHow") },
+    yellowCross: { title: say("learn.cube.yCrossTitle"), aim: say("learn.cube.yCrossAim"), how: say("learn.cube.yCrossHow") },
+    yellowFace: { title: say("learn.cube.yFaceTitle"), aim: say("learn.cube.yFaceAim"), how: say("learn.cube.yFaceHow") },
+    yellowCorners: { title: say("learn.cube.yCornersTitle"), aim: say("learn.cube.yCornersAim"), how: say("learn.cube.yCornersHow") },
+    yellowEdges: { title: say("learn.cube.yEdgesTitle"), aim: say("learn.cube.yEdgesAim"), how: say("learn.cube.yEdgesHow") },
   };
 }
 
 /** The method's algorithms by the names people give them. */
-export function cubeAlgorithmNames(say: Speaker): Record<SolveAlgorithm, string> {
+export function cubeAlgorithmNames(say: Say): Record<SolveAlgorithm, string> {
   return {
-    cornerIn: say.say("learn.cube.algCornerIn"),
-    edgeRight: say.say("learn.cube.algEdgeRight"),
-    edgeLeft: say.say("learn.cube.algEdgeLeft"),
-    yellowCross: say.say("learn.cube.algYellowCross"),
-    sune: say.say("learn.cube.algSune"),
-    cornerCycle: say.say("learn.cube.algCornerCycle"),
-    edgeCycle: say.say("learn.cube.algEdgeCycle"),
+    cornerIn: say("learn.cube.algCornerIn"),
+    edgeRight: say("learn.cube.algEdgeRight"),
+    edgeLeft: say("learn.cube.algEdgeLeft"),
+    yellowCross: say("learn.cube.algYellowCross"),
+    sune: say("learn.cube.algSune"),
+    cornerCycle: say("learn.cube.algCornerCycle"),
+    edgeCycle: say("learn.cube.algEdgeCycle"),
   };
 }
 
@@ -55,25 +54,25 @@ export const CUBE_STAGES_BY_SIZE: Record<2 | 3, readonly SolveStage[]> = {
 };
 
 /** The guide's own words (`/learn/cube`), in the reader's language. */
-export function cubeGuideCopy(say: Speaker) {
+export function cubeGuideCopy(say: Say) {
   return {
-    title: say.say("learn.cubePageTitle"),
+    title: say("learn.cubePageTitle"),
     kanji: "解法",
-    lead: say.say("learn.cube.guideLead"),
-    notationHeading: say.say("learn.cube.notationHeading"),
-    notation: [say.say("learn.cube.notationA"), say.say("learn.cube.notationB"), say.say("learn.cube.notationC")],
-    sizeLabel: say.say("learn.cube.sizeLabel"),
+    lead: say("learn.cube.guideLead"),
+    notationHeading: say("learn.cube.notationHeading"),
+    notation: [say("learn.cube.notationA"), say("learn.cube.notationB"), say("learn.cube.notationC")],
+    sizeLabel: say("learn.cube.sizeLabel"),
     sizes: { 3: "3×3", 2: "2×2" } as Record<2 | 3, string>,
-    twoByTwo: say.say("learn.cube.twoByTwo"),
-    practise: say.say("learn.cube.practise"),
-    practising: say.say("learn.cube.practising"),
-    lineUp: say.say("learn.cube.lineUp"),
-    showTurns: say.say("learn.cube.showTurns"),
-    turnFor: say.say("learn.cube.turnFor"),
-    another: say.say("learn.cube.another"),
-    again: say.say("learn.cube.again"),
-    done: say.say("learn.cube.done"),
-    playHeading: say.say("learn.cube.playHeading"),
-    play: say.say("learn.cube.play"),
+    twoByTwo: say("learn.cube.twoByTwo"),
+    practise: say("learn.cube.practise"),
+    practising: say("learn.cube.practising"),
+    lineUp: say("learn.cube.lineUp"),
+    showTurns: say("learn.cube.showTurns"),
+    turnFor: say("learn.cube.turnFor"),
+    another: say("learn.cube.another"),
+    again: say("learn.cube.again"),
+    done: say("learn.cube.done"),
+    playHeading: say("learn.cube.playHeading"),
+    play: say("learn.cube.play"),
   };
 }

@@ -10,7 +10,7 @@ import type { OnlineOffer } from "@/lib/party/online/online.types";
 import { SeatChoiceSelect, firstChoices, seatsFillable, useStartTable } from "./OnlineSetUpParts";
 import type { SeatChoice } from "./online.types";
 import { onlineWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * KUMIMOJI'S SEATS ON SEVERAL DEVICES, where its names screen would be: the
@@ -21,7 +21,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * 2026-09-29).
  */
 export function KumimojiOnlineSeats({ offer, count, setup }: { offer: OnlineOffer; count: number; setup: { settings: PartySettings; bag: string } }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   const [choices, setChoices] = useState<SeatChoice[]>(() => firstChoices(offer, count));
   const table = useStartTable(offer);
@@ -41,7 +41,7 @@ export function KumimojiOnlineSeats({ offer, count, setup }: { offer: OnlineOffe
       <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
         {Array.from({ length: count }, (_, seat) => (
           <label key={seat} className="flex items-center gap-2 text-sm">
-            <span className="w-16 shrink-0 text-muted">{say.say("pkumi.party.playerLabel", { n: String(seat + 1) })}</span>
+            <span className="w-16 shrink-0 text-muted">{say("pkumi.party.playerLabel", { n: String(seat + 1) })}</span>
             <SeatChoiceSelect offer={offer} seat={seat} choices={choices} onChoose={(at, choice) => setChoices((was) => was.map((one, i) => (i === at ? choice : one)))} />
           </label>
         ))}

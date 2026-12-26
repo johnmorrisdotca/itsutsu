@@ -1,7 +1,6 @@
 "use client";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { PICK_CHIP_OPEN, PICK_CHIP_SHUT, PICK_WORD_CHIP } from "@/components/live/picker.constants";
 import type { SolitaireScoring } from "@/lib/puzzles/solitaire/scoring";
 import { SOLITAIRE_SCORING_LIST } from "@/lib/puzzles/solitaire/scoring";
@@ -20,12 +19,12 @@ import { solitaireOptions } from "./cardWords";
  * table.
  */
 export function SolitaireSetUpOptions({ anyDeal, setAnyDeal, scoring, setScoring }: { anyDeal: boolean; setAnyDeal: (any: boolean) => void; scoring: SolitaireScoring; setScoring: (scoring: SolitaireScoring) => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const { deals: DEAL_WORDS } = solitaireOptions(say.locale);
   const deal = anyDeal ? DEAL_WORDS.any : DEAL_WORDS.winnable;
   return (
     <>
-      <div className="grid grid-cols-2 gap-1.5 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say.say("pcard.dealsAria")} data-testid="solitaire-deals">
+      <div className="grid grid-cols-2 gap-1.5 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say("pcard.dealsAria")} data-testid="solitaire-deals">
         {([false, true] as const).map((any) => {
           const words = any ? DEAL_WORDS.any : DEAL_WORDS.winnable;
           return (
@@ -53,11 +52,11 @@ export function SolitaireSetUpOptions({ anyDeal, setAnyDeal, scoring, setScoring
 
 /** How the score is kept: on the set-up, and beside the table, the one choice in both. */
 export function SolitaireScoreChips({ chosen, onChoose }: { chosen: SolitaireScoring; onChoose: (scoring: SolitaireScoring) => void }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const { scores: SCORE_WORDS } = solitaireOptions(say.locale);
   return (
     <div className="flex flex-col gap-1.5">
-      <div className="grid grid-cols-3 gap-1.5 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say.say("pcard.scoreAria")} data-testid="solitaire-scoring">
+      <div className="grid grid-cols-3 gap-1.5 sm:flex sm:flex-wrap" role="radiogroup" aria-label={say("pcard.scoreAria")} data-testid="solitaire-scoring">
         {SOLITAIRE_SCORING_LIST.map((each) => (
           <button
             key={each}

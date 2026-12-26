@@ -1,5 +1,5 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import type { ShotProps } from "@/components/about/about.types";
-import type { Speaker } from "@/lib/i18n/i18n";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 
 /**
@@ -36,7 +36,7 @@ export const SHOTS = {
 type ShotName = keyof typeof SHOTS;
 
 /** A picture's props with its description in the reader's language. */
-export function shot(say: Speaker, name: ShotName): ShotProps {
+export function shot(say: Say, name: ShotName): ShotProps {
   const { alt, ...rest } = SHOTS[name];
-  return { ...rest, alt: say.say(alt) };
+  return { ...rest, alt: say(alt) };
 }

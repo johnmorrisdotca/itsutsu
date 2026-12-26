@@ -1,10 +1,10 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { titleWithKanji } from "@/components/games/pageTitles";
 import { PageTitle } from "@/components/layout/Headings";
 import { Page } from "@/components/layout/Page";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG } from "@/components/ui/ui.constants";
-import { currentSpeaker, speakerFor } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { currentTranslations, translationsForAccount } from "@/lib/i18n/currentLocale";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { SITE_NAME } from "@/lib/i18n/siteName";
 import { CONTACT_ADDRESS } from "@/lib/mail/mail.constants";
@@ -12,7 +12,7 @@ import { STOP_API_PATH, verifyStopToken, type StopKind } from "@/lib/mail/mailSt
 import { stopStateOf } from "@/lib/mail/mailStopWrite";
 
 export async function generateMetadata() {
-  return { title: titleWithKanji(await currentSpeaker(), "auth.stop.title", "配信停止"), robots: { index: false } };
+  return { title: titleWithKanji(await currentTranslations(), "auth.stop.title", "配信停止"), robots: { index: false } };
 }
 
 /** What each kind of email is called in a sentence, as a phrase: the reader's language says it, not the mail module. */
@@ -39,8 +39,8 @@ export default async function StopPage({ params, searchParams }: PageProps<"/sto
   const state = stop === null ? null : await stopStateOf(stop.member, stop.mail);
   // The language of the email that led here: the member's own, which the token names. Nobody is signed in, so
   // without one the page answers as any page does (a language just chosen, the browser's own).
-  const say = state === null ? await currentSpeaker() : await speakerFor(state.language);
-  const words = stop === null ? "" : say.say(KIND_WORDS[stop.mail]);
+  const say = state === null ? await currentTranslations() : await translationsForAccount(state.language);
+  const words = stop === null ? "" : say(KIND_WORDS[stop.mail]);
   const said = stop === null || typeof done !== "string" ? null : doneWords(done, words, say);
 
   return (
@@ -48,11 +48,11 @@ export default async function StopPage({ params, searchParams }: PageProps<"/sto
       <SiteHeader />
       <div lang={say.tag} className="flex flex-col gap-6" data-testid="stop-language" data-locale={say.locale}>
         {/* The title is a node, so it is drawn as the member's language says it whatever the frame is in (a string would be paired by the frame's). */}
-        <PageTitle title={<>{say.say("auth.stop.title")}</>} kanji={say.pairsWithKanji ? "配信停止" : ""} lead={say.say("auth.stop.lead", { site: SITE_NAME })} />
+        <PageTitle title={<>{say("auth.stop.title")}</>} kanji={say.pairsWithKanji ? "配信停止" : ""} lead={say("auth.stop.lead", { site: SITE_NAME })} />
 
         {stop === null || state === null ? (
           <p className="text-sm" data-testid="stop-unknown">
-            {say.say("auth.stop.unknown", { address: CONTACT_ADDRESS })}
+            {say("auth.stop.unknown", { address: CONTACT_ADDRESS })}
           </p>
         ) : (
           <section className="flex flex-col gap-5" data-testid="stop-page" data-kind={stop.mail} data-kind-on={state.kindOn} data-all-on={state.allOn}>
@@ -66,22 +66,22 @@ export default async function StopPage({ params, searchParams }: PageProps<"/sto
               token={token}
               what={stop.mail}
               on={state.kindOn}
-              now={say.say(state.kindOn ? "auth.stop.youGet" : "auth.stop.youDoNotGet", { words })}
-              stopLabel={say.say("auth.stop.stopKind", { words })}
-              turnOn={say.say("auth.stop.turnOn")}
+              now={say(state.kindOn ? "auth.stop.youGet" : "auth.stop.youDoNotGet", { words })}
+              stopLabel={say("auth.stop.stopKind", { words })}
+              turnOn={say("auth.stop.turnOn")}
               testId="stop-kind"
             />
             <StopChoice
               token={token}
               what="all"
               on={state.allOn}
-              now={say.say(state.allOn ? "auth.stop.allOn" : "auth.stop.allOff", { site: SITE_NAME })}
-              stopLabel={say.say("auth.stop.stopAll", { site: SITE_NAME })}
-              turnOn={say.say("auth.stop.turnOn")}
+              now={say(state.allOn ? "auth.stop.allOn" : "auth.stop.allOff", { site: SITE_NAME })}
+              stopLabel={say("auth.stop.stopAll", { site: SITE_NAME })}
+              turnOn={say("auth.stop.turnOn")}
               testId="stop-all"
             />
             <p className="text-xs text-muted">
-              {say.say("auth.stop.signedInNote", { address: CONTACT_ADDRESS })}
+              {say("auth.stop.signedInNote", { address: CONTACT_ADDRESS })}
             </p>
           </section>
         )}
@@ -105,10 +105,10 @@ function StopChoice({ token, what, on, now, stopLabel, turnOn, testId }: { token
 }
 
 /** What the press just did, in a sentence; null for anything else in the address. */
-function doneWords(done: string, words: string, say: Speaker): string | null {
-  if (done === "all-off") return say.say("auth.stop.doneAllOff", { site: SITE_NAME });
-  if (done === "all-on") return say.say("auth.stop.doneAllOn", { site: SITE_NAME });
-  if (done.endsWith("-off")) return say.say("auth.stop.doneOff", { words });
-  if (done.endsWith("-on")) return say.say("auth.stop.doneOn", { words });
+function doneWords(done: string, words: string, say: Say): string | null {
+  if (done === "all-off") return say("auth.stop.doneAllOff", { site: SITE_NAME });
+  if (done === "all-on") return say("auth.stop.doneAllOn", { site: SITE_NAME });
+  if (done.endsWith("-off")) return say("auth.stop.doneOff", { words });
+  if (done.endsWith("-on")) return say("auth.stop.doneOn", { words });
   return null;
 }

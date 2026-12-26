@@ -10,7 +10,7 @@ import { DominoFace } from "./DominoFace";
 import { HUB_HEIGHT, TABLE_UNITS, rowBoxes, tileX } from "./trainLayout";
 import type { TrainTableProps } from "./train.types";
 import { trainWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { seatedName } from "@/lib/party/partyNames";
 
 const NAME_SIZE = 3.1;
@@ -43,7 +43,7 @@ function shortName(name: string): string {
  * dropped on it does the same (`data-train`, read by the hand's drag).
  */
 export function TrainTable({ game, appearance, holding = null, onTrain, readOnly = false }: TrainTableProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const TRAIN_COPY = trainWords(say.locale);
   // Every place's marble as this table shows it, with any colour a player chose (`usePartyMarbles`).
   const marbles = usePartyMarbles();
@@ -110,7 +110,7 @@ export function TrainTable({ game, appearance, holding = null, onTrain, readOnly
               data-target={target ? "true" : undefined}
               role={tap === undefined ? undefined : "button"}
               tabIndex={tap === undefined ? undefined : 0}
-              aria-label={say.say(train.open && !isMexican ? "party.train.laneMarker" : "party.train.laneOpen", { owner, tiles: TRAIN_COPY.tiles(train.laid.length), end: String(openEnd(game, at)) })}
+              aria-label={say(train.open && !isMexican ? "party.train.laneMarker" : "party.train.laneOpen", { owner, tiles: TRAIN_COPY.tiles(train.laid.length), end: String(openEnd(game, at)) })}
               className={tap === undefined ? undefined : "cursor-pointer outline-none"}
               onClick={tap}
               onKeyDown={(event) => {
@@ -172,7 +172,7 @@ export function TrainTable({ game, appearance, holding = null, onTrain, readOnly
                   );
                 })
               )}
-              <title>{train.laid.length === 0 ? say.say("party.train.laneEmptyTitle", { owner, engine: String(game.engine) }) : say.say("party.train.laneOpenTitle", { owner, end: String(openEnd(game, at)) })}</title>
+              <title>{train.laid.length === 0 ? say("party.train.laneEmptyTitle", { owner, engine: String(game.engine) }) : say("party.train.laneOpenTitle", { owner, end: String(openEnd(game, at)) })}</title>
             </g>
           );
         })}

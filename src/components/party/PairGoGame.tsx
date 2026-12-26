@@ -1,5 +1,5 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { EndGameButton, GameEnding, NewGameButton } from "@/components/play/GameEnding";
 import { useLocalSeatColours } from "@/components/game/useLocalSeatColours";
 import { SeatColoursPanel } from "@/components/game/SeatColoursPanel";
@@ -27,7 +27,7 @@ import { PairStone } from "./PairStone";
 import { useKeptPairGo } from "./pairGoStore";
 import type { PartyTableGameProps } from "./party.types";
 import { PlayingNow } from "@/components/layout/PlayingNow";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
 import { pairGoWords } from "@/components/party/partyWords";
 
@@ -43,7 +43,7 @@ import { pairGoWords } from "@/components/party/partyWords";
  * rated, never on an account, never sent to a server.
  */
 export function PairGoGame({ appearance, gameHref, online }: PartyTableGameProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PAIR_GO_COPY = pairGoWords(say.locale);
   const hydrated = useHydrated();
   const [game, keep] = useKeptPairGo();
@@ -130,7 +130,7 @@ export function PairGoGame({ appearance, gameHref, online }: PartyTableGameProps
         </div>
         <section className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="pairgo-players">
           <h2 className={SECTION_TITLE}>
-            <Paired en={say.say("party.players")} kanji="席" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
+            <Paired en={say("party.players")} kanji="席" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
           </h2>
           <ol className="flex flex-col gap-1.5">
             {pairPlayers(game, say).map((player) => (
@@ -150,7 +150,7 @@ export function PairGoGame({ appearance, gameHref, online }: PartyTableGameProps
             ))}
           </ol>
           <p className="text-xs text-muted">
-            {boardWords(game.state.settings.variant, game.state.settings.size, say)} · {say.count("count.move", game.state.moves.length)} · {say.say("party.pairgo.captured", { black: String(game.state.captures.black), white: String(game.state.captures.white) })}. {PAIR_GO_COPY.kept}
+            {boardWords(game.state.settings.variant, game.state.settings.size, say)} · {say("count.move", { ...countValues(say.locale, game.state.moves.length) })} · {say("party.pairgo.captured", { black: String(game.state.captures.black), white: String(game.state.captures.white) })}. {PAIR_GO_COPY.kept}
           </p>
         </section>
 

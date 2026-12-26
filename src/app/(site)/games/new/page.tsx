@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-
 import { withWords } from "@/components/i18n/PageWords";
 import { Page } from "@/components/layout/Page";
 import { SiteHeader } from "@/components/layout/SiteHeader";
@@ -7,7 +6,7 @@ import { SetUpGame } from "@/components/live/SetUpGame";
 import { SetUpHeading } from "@/components/live/SetUpHeading";
 import { setUpFrom } from "@/components/live/setUpFrom";
 import { currentReader } from "@/lib/auth/currentReader";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { gameDefaultsFor } from "@/lib/auth/members";
 import { appearanceFor } from "@/lib/auth/memberAccount";
 import { seatsToSitAt } from "@/lib/history/seatsToSitAt";
@@ -18,7 +17,7 @@ import { preferredColour } from "@/lib/pieces/pieceColours";
 export const dynamic = "force-dynamic";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return { title: (await currentSpeaker()).say("gamepages.newGame") };
+  return { title: (await currentTranslations())("gamepages.newGame") };
 }
 
 /**
@@ -63,7 +62,7 @@ async function SetUpAnyGamePage({ searchParams }: PageProps<"/games/new">) {
    * Reads a row only where the address asked for one — a game to repeat, a
    * position to carry, a player to name. An ordinary visit costs nothing extra.
    */
-  const from = await setUpFrom({ variant: null, asked, defaults, say: await currentSpeaker() });
+  const from = await setUpFrom({ variant: null, asked, defaults, say: await currentTranslations() });
 
   return (
     <Page>

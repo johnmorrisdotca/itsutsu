@@ -18,7 +18,7 @@ import { freshTenkaSeed } from "./tenkaStore";
 import { SeatChoiceSelect, WhereChoice, firstChoices, seatsFillable, useStartTable } from "../online/OnlineSetUpParts";
 import type { SeatChoice } from "../online/online.types";
 import { onlineWords, partyScreenWords, seatColourName, tenkaWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { playerNumberName } from "@/lib/gomoku/seatWords";
 import { tenkaLengthNote, tenkaLengthWords } from "./tenkaWords";
 
@@ -65,7 +65,7 @@ function Choices<T extends string | number>({ label, options, value, onChange, w
  * chosen kept in their place and hidden.
  */
 export function TenkaSetUp({ appearance, onStart, ready, online }: TenkaSetUpProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const ONLINE_COPY = onlineWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);
   const TENKA_COPY = tenkaWords(say.locale);

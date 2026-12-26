@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
 import { dottedName, feltName, gridStyleName, scaleWords, stoneSetName, surfaceTestName, themeName } from "@/components/board/boardNames";
@@ -5,14 +6,13 @@ import { BOARD_THEMES, FELTS } from "@/components/board/Board.constants";
 import { squareLabel } from "@/components/board/squareLabel";
 import { gameEndingCopy } from "@/components/play/gameEnding.constants";
 import { STONES } from "@/lib/gomoku/gomoku.constants";
-import { speaker } from "@/lib/i18n/i18n";
 
 import { gameCopy } from "./game.constants";
 import { winCoverCopy } from "./winCover.constants";
 import { resultLine, tableNews } from "./winNews";
 
-const en = speaker("en");
-const ja = speaker("ja");
+const en = translatorFor("en");
+const ja = translatorFor("ja");
 
 /**
  * THE GAME SCREEN IN BOTH LANGUAGES. What an English reader sees is what it

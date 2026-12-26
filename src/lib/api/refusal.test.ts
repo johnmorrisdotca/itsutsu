@@ -1,10 +1,10 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 import { describe, expect, it } from "vitest";
+import { english as PHRASES } from "@/lib/i18n/messageReview";
 
-import { PHRASES } from "@/lib/i18n/i18n.constants";
-import { speaker } from "@/lib/i18n/i18n";
 import { no, reasonValue } from "@/lib/puzzles/puzzleReasons";
 import { checkSolution } from "@/lib/puzzles/puzzleCheck";
 
@@ -30,7 +30,7 @@ describe("a refusal as a key and its values", () => {
     const inner = partOf("chk.hachinosu.notHive");
     expect(english("err.puzzle.notSolved", { reason: inner })).toBe("Not solved: The givens are not a hive.");
     const body = said("err.puzzle.notSolved", { reason: inner });
-    expect(refusalOr(body, speaker("ja"), "")).not.toMatch(/。。/);
+    expect(refusalOr(body, translatorFor("ja"), "")).not.toMatch(/。。/);
   });
 
   it("has English for every key it is asked for, and nothing in it is a blank", () => {
@@ -48,8 +48,8 @@ describe("a refusal as a key and its values", () => {
 });
 
 describe("what a page shows for a refusal", () => {
-  const ja = speaker("ja");
-  const en = speaker("en");
+  const ja = translatorFor("ja");
+  const en = translatorFor("en");
 
   it("says the key in the reader's own language", () => {
     const body = said("err.game.none");
@@ -112,7 +112,7 @@ describe("a puzzle's check", () => {
         }
       });
     expect(checks.length).toBeGreaterThan(5);
-    const typed = checks.filter((path) => /speaker\(DEFAULT_LOCALE\)|ok: false, reason:/.test(readFileSync(path, "utf8")));
+    const typed = checks.filter((path) => /translatorFor\(DEFAULT_LOCALE\)|ok: false, reason:/.test(readFileSync(path, "utf8")));
     expect(typed, 'return no("chk.<game>.<why>") instead').toEqual([]);
   });
 });

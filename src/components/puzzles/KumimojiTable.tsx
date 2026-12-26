@@ -7,7 +7,7 @@ import type { Appearance, BoardThemeTokens } from "@/components/board/board.type
 import { cellFacts } from "@/lib/puzzles/cellLabel";
 import { WORD_STYLES } from "@/lib/puzzles/gomoji/wordStyles";
 import { placeOf, squareAt, type Tiles } from "@/lib/puzzles/kumimoji/grid";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { tileFace, type TileFaceOf } from "@/lib/puzzles/kumimoji/tileFace";
 import { TABLE, edgePan, fitView, keepInReach, panView, tableArea, zoomView, type View } from "@/lib/puzzles/kumimoji/tableView";
 import { turnArea, turnPlace, turnView, typingWay } from "@/lib/puzzles/kumimoji/turn";
@@ -287,7 +287,7 @@ export function KumimojiTable({
     for (let row = grid.top; row < grid.top + grid.rows; row += 1) for (let col = grid.left; col < grid.left + grid.cols; col += 1) all.push(squareAt(row, col));
     return all;
   }, [grid]);
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const describe = tileDescription ?? tileSaid(say);
   const typing = cursor === null ? null : typingWay(cursor.across, turn);
 
@@ -339,7 +339,7 @@ export function KumimojiTable({
                   onClick={() => onSquare?.(square)}
                   data-square={square}
                   data-testid="kumimoji-square"
-                  aria-label={cellFacts(say, say.say("pkumi.table.emptySquare"), ...(typingHere === null ? [] : [say.say(cursor!.across ? "pkumi.table.typingAcross" : "pkumi.table.typingDown", { way: say.say(WAY_PHRASES[typingHere.name as keyof typeof WAY_PHRASES]) })]))}
+                  aria-label={cellFacts(say, say("pkumi.table.emptySquare"), ...(typingHere === null ? [] : [say(cursor!.across ? "pkumi.table.typingAcross" : "pkumi.table.typingDown", { way: say(WAY_PHRASES[typingHere.name as keyof typeof WAY_PHRASES]) })]))}
                   data-typing={typingHere?.name}
                 >
                   {typingHere !== null ? (
@@ -383,7 +383,7 @@ export function KumimojiTable({
                 data-letter={letter}
                 data-mark={mark}
                 data-chosen={chosen === square ? "true" : undefined}
-                aria-label={cellFacts(say, description, ...(mark === "misspelt" ? [say.say("pkumi.table.misspelt")] : mark === "apart" ? [say.say("pkumi.table.apart")] : []), ...(chosen === square ? [say.say("pword.cell.chosen")] : []))}
+                aria-label={cellFacts(say, description, ...(mark === "misspelt" ? [say("pkumi.table.misspelt")] : mark === "apart" ? [say("pkumi.table.apart")] : []), ...(chosen === square ? [say("pword.cell.chosen")] : []))}
               >
                 <span className={look} style={face}>
                   <TileFace face={tileFaceOf} />
@@ -400,7 +400,7 @@ export function KumimojiTable({
          * controls on the page". A press is a gesture like any other, so the
          * view is the player's own until Fit.
          */
-        <ViewPad fitted={fitted} onFit={() => setFitted(true)} onPress={press} onTurn={onTurn === undefined ? undefined : turnOnce} label={say.say("pmaze.pad.moveZoomTable")} testId="kumimoji" />
+        <ViewPad fitted={fitted} onFit={() => setFitted(true)} onPress={press} onTurn={onTurn === undefined ? undefined : turnOnce} label={say("pmaze.pad.moveZoomTable")} testId="kumimoji" />
       )}
     </div>
   );

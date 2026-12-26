@@ -1,7 +1,7 @@
 "use client";
+import type { Say } from "@/lib/i18n/messages.types";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
 import { commaOf } from "@/lib/puzzles/puzzleText";
 import type { GomojiLanguage, LetterMark } from "@/lib/puzzles/gomoji/code";
 import { KEYBOARD_ROWS } from "@johnmorrisdotca/kotoba";
@@ -16,7 +16,7 @@ const NONE_TYPED: ReadonlyMap<string, number> = new Map();
 const NONE_COUNTED: ReadonlyMap<string, number> = new Map();
 
 /** A split key's halves, in words, for a screen reader. */
-const markWords = (say: Speaker): Record<LetterMark, string> => ({ hit: say.say("pword.key.inPlace"), near: say.say("pword.key.elsewhere"), miss: say.say("pword.key.notIn") });
+const markWords = (say: Say): Record<LetterMark, string> => ({ hit: say("pword.key.inPlace"), near: say("pword.key.elsewhere"), miss: say("pword.key.notIn") });
 
 /**
  * THE KEYBOARD UNDER A GOMOJI GRID, for a phone with no keys of its own:
@@ -67,7 +67,7 @@ export function WordKeyboard({
   onEnter?: () => void;
   onBack: () => void;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const marked = style === WORD_STYLES.tiles ? WORD_TILE_MARK : WORD_KEY_MARK_STONES;
   // Read-only, the keys keep their colours and take no press: `disabled` would dim the colours being read.
   const inert = readOnly ? { tabIndex: -1, "aria-disabled": true as const } : {};
@@ -78,7 +78,7 @@ export function WordKeyboard({
           {index === 2 && onEnter !== undefined ? (
             <button type="button" className={`${WORD_KEY} ${WORD_KEY_PLAIN} flex-[1.5]`} onClick={onEnter} disabled={disabled} data-testid="word-key-enter" {...inert}>
               {/* Its own size on a span, not a second size on the key, so the word fits at 390px ("ENTER" was clipped). */}
-              <span className="text-[0.7rem] normal-case sm:text-sm">{say.say("pword.key.enter")}</span>
+              <span className="text-[0.7rem] normal-case sm:text-sm">{say("pword.key.enter")}</span>
             </button>
           ) : null}
           {[...row].map((letter) => {
@@ -118,7 +118,7 @@ export function WordKeyboard({
             );
           })}
           {index === 2 ? (
-            <button type="button" className={`${WORD_KEY} ${WORD_KEY_PLAIN} flex-[1.5]`} onClick={onBack} disabled={disabled} aria-label={say.say("pword.key.deleteLetter")} data-testid="word-key-back" {...inert}>
+            <button type="button" className={`${WORD_KEY} ${WORD_KEY_PLAIN} flex-[1.5]`} onClick={onBack} disabled={disabled} aria-label={say("pword.key.deleteLetter")} data-testid="word-key-back" {...inert}>
               ⌫
             </button>
           ) : null}

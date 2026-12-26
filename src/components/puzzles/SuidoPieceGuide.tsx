@@ -4,8 +4,8 @@ import { useMemo, type CSSProperties } from "react";
 
 import { BIG_FAMILIES, SUIDO_BIG_FAMILIES_GUIDE, SUIDO_PIECE_GUIDE, type GuidePiece, type PieceGroup } from "@johnmorrisdotca/suido";
 import { drawGuidePiece, SUIDO_STYLE } from "@johnmorrisdotca/suido/draw";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { PANEL_CLASS, SECTION_TITLE } from "@/components/ui/ui.constants";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
@@ -33,7 +33,7 @@ const CELL_PX = 52;
  * so the package's guide, its drawing and its 699 shapes are not in any page's server function.
  */
 export function SuidoPieceGuide() {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   const hydrated = useHydrated();
   const figures = useMemo(() => Object.fromEntries([...SUIDO_PIECE_GUIDE, ...SUIDO_BIG_FAMILIES_GUIDE].map((piece) => [piece.id, drawGuidePiece(piece)])), []);
 
@@ -48,31 +48,31 @@ export function SuidoPieceGuide() {
   );
   const word = (piece: GuidePiece) => {
     const words = GUIDE_WORDS[piece.id]!;
-    return figure(piece, say.say(words.name), say.say(words.text));
+    return figure(piece, say(words.name), say(words.text));
   };
 
   return (
     <section className={`${PANEL_CLASS} flex flex-col gap-4`} data-testid="suido-guide" {...readyMark(hydrated)}>
       {/* The board's own style, once for every drawing here: its colours follow the device's light or dark. */}
       <style>{SUIDO_STYLE}</style>
-      <h2 className={SECTION_TITLE}>{say.say("pmaze.guide.title")}</h2>
-      <p className="text-sm">{say.say("pmaze.guide.lead")}</p>
+      <h2 className={SECTION_TITLE}>{say("pmaze.guide.title")}</h2>
+      <p className="text-sm">{say("pmaze.guide.lead")}</p>
       {SMALL_GROUPS.map(({ group, title }) => (
         <div key={group} className="flex flex-col gap-2" data-testid="suido-guide-group" data-group={group}>
-          <h3 className="text-sm font-semibold text-muted">{say.say(title)}</h3>
+          <h3 className="text-sm font-semibold text-muted">{say(title)}</h3>
           <div className={SMALL_GRID}>{SUIDO_PIECE_GUIDE.filter((piece) => piece.group === group).map(word)}</div>
         </div>
       ))}
       <div className="flex flex-col gap-2" data-testid="suido-guide-group" data-group="big">
-        <h3 className="text-sm font-semibold text-muted">{say.say("pmaze.guide.bigTitle")}</h3>
-        <p className="text-sm">{say.say("pmaze.guide.bigLead")}</p>
+        <h3 className="text-sm font-semibold text-muted">{say("pmaze.guide.bigTitle")}</h3>
+        <p className="text-sm">{say("pmaze.guide.bigLead")}</p>
         <div className={SMALL_GRID}>{SUIDO_PIECE_GUIDE.filter((piece) => piece.group === "big").map(word)}</div>
       </div>
       <div className="flex flex-col gap-2" data-testid="suido-guide-group" data-group="families">
-        <h3 className="text-sm font-semibold text-muted">{say.say("pmaze.guide.familiesTitle")}</h3>
-        <p className="text-sm">{say.say("pmaze.guide.familiesLead")}</p>
+        <h3 className="text-sm font-semibold text-muted">{say("pmaze.guide.familiesTitle")}</h3>
+        <p className="text-sm">{say("pmaze.guide.familiesLead")}</p>
         <div className="grid grid-cols-4 gap-x-2 gap-y-3 sm:flex sm:flex-wrap sm:gap-x-4">
-          {SUIDO_BIG_FAMILIES_GUIDE.map((piece, at) => figure(piece, say.say("pmaze.guide.family", { family: BIG_FAMILIES[at]!.family, count: String(BIG_FAMILIES[at]!.shapes) }), null))}
+          {SUIDO_BIG_FAMILIES_GUIDE.map((piece, at) => figure(piece, say("pmaze.guide.family", { family: BIG_FAMILIES[at]!.family, count: String(BIG_FAMILIES[at]!.shapes) }), null))}
         </div>
       </div>
     </section>

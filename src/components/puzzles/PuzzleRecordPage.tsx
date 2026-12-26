@@ -1,3 +1,5 @@
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import { pairedText } from "@/lib/gomoku/seatWords";
 import Link from "@/components/ui/Link";
 
@@ -7,8 +9,8 @@ import { Page } from "@/components/layout/Page";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { PANEL_CLASS } from "@/components/ui/ui.constants";
 import { currentMemberId } from "@/lib/auth/currentSession";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import { gamePath, setUpPath, standingsPath } from "@/lib/gomoku/slugs";
 import { monthWords, weekWords } from "@/lib/history/recordMonth";
 import { PUZZLE_RECORD_SORTS, puzzleRecordAsked, puzzleRecordHref, type PuzzleRecordAsked } from "@/lib/puzzles/puzzleRecordAddress";
@@ -50,11 +52,11 @@ type Chip = { key: string; label: string; without: string };
 export async function PuzzleRecordPage({ kind, query }: { kind: PuzzleKind; query: Query }) {
   const asked = puzzleRecordAsked(kind, query);
   const me = await currentMemberId();
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const name = puzzleName(kind, say.locale);
   const record = await puzzleRecordOf(kind, asked);
   const { names, tags } = await namesAndTagsOf([...record.solves.map((solve) => solve.memberId), ...(asked.member === null ? [] : [asked.member])]);
-  const whose = asked.member === null ? null : asked.member === me ? say.say("pset.rec.yourSolvesChip") : say.say("pset.rec.theirSolvesChip", { name: shownName(names.get(asked.member) || say.say("points.board.aMember")) });
+  const whose = asked.member === null ? null : asked.member === me ? say("pset.rec.yourSolvesChip") : say("pset.rec.theirSolvesChip", { name: shownName(names.get(asked.member) || say("points.board.aMember")) });
   const chips = chipsOf(kind, asked, whose, say);
   const pages = Math.max(1, Math.ceil(record.total / PUZZLE_RECORD_PAGE));
 
@@ -62,53 +64,53 @@ export async function PuzzleRecordPage({ kind, query }: { kind: PuzzleKind; quer
     <Page>
       <SiteHeader />
       <PageTitle
-        title={say.say("pset.rec.title", { name })}
+        title={say("pset.rec.title", { name })}
         kanji={say.pairsWithKanji ? "棋譜" : ""}
-        crumb={<GameTrail game={{ label: name, href: gamePath(kind) }} steps={[{ label: say.say("pset.rec.allSolves") }]} />}
-        lead={say.say("pset.rec.lead")}
+        crumb={<GameTrail game={{ label: name, href: gamePath(kind) }} steps={[{ label: say("pset.rec.allSolves") }]} />}
+        lead={say("pset.rec.lead")}
       >
         <p className="flex flex-wrap gap-x-3 text-xs">
-          <Link href={standingsPath(kind)} className="text-muted underline-offset-2 hover:underline">{say.say("pset.link.leaderboard")}</Link>
+          <Link href={standingsPath(kind)} className="text-muted underline-offset-2 hover:underline">{say("pset.link.leaderboard")}</Link>
           {me === null ? null : (
             <Link href={puzzleRecordHref(kind, { member: me })} className="text-muted underline-offset-2 hover:underline" data-testid="record-just-mine">
-              {say.say("pset.link.justMine")}
+              {say("pset.link.justMine")}
             </Link>
           )}
-          <Link href={setUpPath(kind)} className="text-muted underline-offset-2 hover:underline">{say.say("pset.link.playOne")}</Link>
+          <Link href={setUpPath(kind)} className="text-muted underline-offset-2 hover:underline">{say("pset.link.playOne")}</Link>
         </p>
       </PageTitle>
 
       <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="puzzle-record" data-total={record.total}>
         {chips.length > 0 ? (
           <div className="flex flex-wrap items-center gap-2 text-xs" data-testid="record-narrowed">
-            <span className="text-muted">{say.say("pset.rec.filteredBy")}</span>
+            <span className="text-muted">{say("pset.rec.filteredBy")}</span>
             {chips.map((chip) => (
               <Link
                 key={chip.key}
                 href={chip.without}
                 className="flex items-center gap-1.5 rounded-full border border-rule px-2.5 py-1 hover:border-ink-soft"
-                title={say.say("pset.rec.stopNarrowing", { label: chip.label })}
+                title={say("pset.rec.stopNarrowing", { label: chip.label })}
                 data-testid="record-narrowing"
                 data-narrowing={chip.key}
               >
                 {chip.label}
                 <span aria-hidden className="text-muted">×</span>
-                <span className="sr-only">{say.say("pset.rec.remove")}</span>
+                <span className="sr-only">{say("pset.rec.remove")}</span>
               </Link>
             ))}
           </div>
         ) : null}
 
         <p className="flex flex-wrap gap-x-3 text-xs" data-testid="record-sort">
-          <span className="text-muted">{say.say("pset.rec.sort")}</span>
+          <span className="text-muted">{say("pset.rec.sort")}</span>
           {[PUZZLE_RECORD_SORTS.newest, PUZZLE_RECORD_SORTS.fastest].map((sort) =>
             sort === asked.sort ? (
               <span key={sort} className="font-semibold" aria-current="true">
-                {say.say(sort === PUZZLE_RECORD_SORTS.newest ? "pset.rec.newestFirst" : "pset.rec.fastestFirst")}
+                {say(sort === PUZZLE_RECORD_SORTS.newest ? "pset.rec.newestFirst" : "pset.rec.fastestFirst")}
               </span>
             ) : (
               <Link key={sort} href={puzzleRecordHref(kind, { ...asked, sort, page: 1 })} className="underline-offset-2 hover:underline" data-testid={`record-sort-${sort}`}>
-                {say.say(sort === PUZZLE_RECORD_SORTS.newest ? "pset.rec.newestFirst" : "pset.rec.fastestFirst")}
+                {say(sort === PUZZLE_RECORD_SORTS.newest ? "pset.rec.newestFirst" : "pset.rec.fastestFirst")}
               </Link>
             ),
           )}
@@ -116,15 +118,15 @@ export async function PuzzleRecordPage({ kind, query }: { kind: PuzzleKind; quer
 
         {record.tally !== null ? (
           <p className="text-sm" data-testid="record-tally" data-points={record.tally.points}>
-            <span className="font-semibold tabular-nums">{say.count("puzzle.count.point", record.tally.points)}</span>
-            {say.say("pset.rec.tallyHead", {
-              puzzles: say.count("count.puzzle", record.tally.puzzles),
-              when: asked.month === null ? (asked.week === null ? "" : say.say("pset.rec.inWhen", { when: weekWords(asked.week, say) })) : say.say("pset.rec.inWhen", { when: monthWords(asked.month, say) }),
+            <span className="font-semibold tabular-nums">{say.rich("puzzle.count.point", { quantity: record.tally.points, count: () => say.number(record.tally!.points) })}</span>
+            {say("pset.rec.tallyHead", {
+              puzzles: say("count.puzzle", { ...countValues(say.locale, record.tally.puzzles) }),
+              when: asked.month === null ? (asked.week === null ? "" : say("pset.rec.inWhen", { when: weekWords(asked.week, say) })) : say("pset.rec.inWhen", { when: monthWords(asked.month, say) }),
             })}
             {say.pairsWithKanji ? " " : ""}
             <span aria-hidden>★</span>
-            <span className="sr-only">{say.say("pset.rec.withStar")}</span>
-            {say.say("pset.rec.tallyTail")}
+            <span className="sr-only">{say("pset.rec.withStar")}</span>
+            {say("pset.rec.tallyTail")}
           </p>
         ) : null}
 
@@ -137,15 +139,15 @@ export async function PuzzleRecordPage({ kind, query }: { kind: PuzzleKind; quer
           <p className="flex flex-wrap items-center gap-3 text-sm" data-testid="record-pager">
             {asked.page > 1 ? (
               <Link href={puzzleRecordHref(kind, { ...asked, page: asked.page - 1 })} className="underline-offset-2 hover:underline" data-testid="record-newer">
-                {say.say("pset.rec.previous")}
+                {say("pset.rec.previous")}
               </Link>
             ) : null}
             <span className="text-muted">
-              {say.say("pset.rec.page", { page: String(asked.page), pages: String(pages) })}
+              {say("pset.rec.page", { page: String(asked.page), pages: String(pages) })}
             </span>
             {asked.page < pages ? (
               <Link href={puzzleRecordHref(kind, { ...asked, page: asked.page + 1 })} className="underline-offset-2 hover:underline" data-testid="record-older">
-                {say.say("pset.rec.next")}
+                {say("pset.rec.next")}
               </Link>
             ) : null}
           </p>
@@ -156,7 +158,7 @@ export async function PuzzleRecordPage({ kind, query }: { kind: PuzzleKind; quer
 }
 
 /** The chips for what the record was narrowed to, each with the address that takes it off. */
-function chipsOf(kind: PuzzleKind, asked: PuzzleRecordAsked, whose: string | null, say: Speaker): Chip[] {
+function chipsOf(kind: PuzzleKind, asked: PuzzleRecordAsked, whose: string | null, say: Say): Chip[] {
   const off = (change: Partial<PuzzleRecordAsked>) => puzzleRecordHref(kind, { ...asked, ...change, page: 1 });
   const chips: (Chip | null)[] = [
     whose === null ? null : { key: "member", label: whose, without: off({ member: null }) },
@@ -164,22 +166,22 @@ function chipsOf(kind: PuzzleKind, asked: PuzzleRecordAsked, whose: string | nul
     asked.level === null ? null : { key: "level", label: levelLabel(asked.level, say.locale), without: off({ level: null }) },
     asked.clock === null ? null : { key: "clock", label: clockWords(asked.clock, say), without: off({ clock: null }) },
     asked.words === null ? null : { key: "words", label: wordsWords(asked.words, say), without: off({ words: null }) },
-    asked.month === null ? null : { key: "month", label: say.say("record.finishedIn", { when: monthWords(asked.month, say) }), without: off({ month: null }) },
-    asked.week === null ? null : { key: "week", label: say.say("record.finishedIn", { when: weekWords(asked.week, say) }), without: off({ week: null }) },
-    asked.sort === PUZZLE_RECORD_SORTS.fastest ? { key: "sort", label: say.say("pset.rec.solvedFastest"), without: off({ sort: PUZZLE_RECORD_SORTS.newest }) } : null,
+    asked.month === null ? null : { key: "month", label: say("record.finishedIn", { when: monthWords(asked.month, say) }), without: off({ month: null }) },
+    asked.week === null ? null : { key: "week", label: say("record.finishedIn", { when: weekWords(asked.week, say) }), without: off({ week: null }) },
+    asked.sort === PUZZLE_RECORD_SORTS.fastest ? { key: "sort", label: say("pset.rec.solvedFastest"), without: off({ sort: PUZZLE_RECORD_SORTS.newest }) } : null,
   ];
   return chips.filter((chip): chip is Chip => chip !== null);
 }
 
 /** A clock as a chip says it: "Rabbit 兎, one minute", or "No clock". */
-function clockWords(clock: PuzzleClock, say: Speaker): string {
+function clockWords(clock: PuzzleClock, say: Say): string {
   const shown = clockDisplay(say.locale)[clock];
   if (shown.ms === null) return say.locale === "ja" ? "時計なし" : say.pairName(shown.label, shown.kanji).text;
   return `${pairedText(say, shown.label, shown.kanji)} ${shown.time}`;
 }
 
 /** The count of words a Gomoji hid as a chip says it: "One word 一語", "Futago 双子", "Yotsugo 四つ子". */
-function wordsWords(words: WordCount, say: Speaker): string {
-  const shown = words === 4 ? YOTSUGO_DISPLAY : words === 2 ? FUTAGO_DISPLAY : { label: say.say("pword.futago.oneWord"), kanji: "一語" };
+function wordsWords(words: WordCount, say: Say): string {
+  const shown = words === 4 ? YOTSUGO_DISPLAY : words === 2 ? FUTAGO_DISPLAY : { label: say("pword.futago.oneWord"), kanji: "一語" };
   return say.pairName(shown.label, shown.kanji).text;
 }

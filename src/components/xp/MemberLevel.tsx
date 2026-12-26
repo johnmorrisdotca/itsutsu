@@ -1,8 +1,7 @@
 "use client";
 
 import Link from "@/components/ui/Link";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
 import { countText } from "@/lib/rating/figures";
 import { levelPath, xpLevelKanji, xpLevelName } from "@/lib/xp/levelNames";
@@ -81,7 +80,7 @@ import type { MemberLevelProps } from "./xp.types";
  * a figure here or, for a program, that there is no block beside the figures.
  */
 export function MemberLevel({ xp, imported = null, testId = "member-level" }: MemberLevelProps) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const hydrated = useHydrated();
   if (xp === undefined) return null;
   const level = levelShown({ xp });
@@ -93,7 +92,7 @@ export function MemberLevel({ xp, imported = null, testId = "member-level" }: Me
   /* For a reader of Japanese the badge already says the kanji as the name, so a second copy beside it would say it twice. */
   const kanji = say.pairsWithKanji ? xpLevelKanji(level) : "";
   const label = "text-[0.7rem] font-semibold tracking-[0.14em] text-muted uppercase";
-  const xpHeading = say.pair("xp.unit", XP_KANJI);
+  const xpHeading = say.pair(say("xp.unit"), XP_KANJI);
 
   return (
     <dl
@@ -103,7 +102,7 @@ export function MemberLevel({ xp, imported = null, testId = "member-level" }: Me
       {...readyMark(hydrated)}
     >
       <div className="flex flex-col gap-1">
-        <dt className={label}>{say.say("xp.level")}</dt>
+        <dt className={label}>{say("xp.level.title")}</dt>
         <dd className="flex items-baseline gap-2">
           {/*
             The full badge — the number AND the name — because this is a heading
@@ -128,7 +127,7 @@ export function MemberLevel({ xp, imported = null, testId = "member-level" }: Me
           <Link
             href="/xp"
             className="font-mono text-lg tabular-nums underline-offset-4 hover:underline"
-            title={say.say("xp.board")}
+            title={say("xp.board.title")}
             data-testid={`${testId}-total`}
           >
             {/* Written the way every count on the site is written — see `countText`. */}
@@ -141,7 +140,7 @@ export function MemberLevel({ xp, imported = null, testId = "member-level" }: Me
       <div className="flex min-w-40 grow flex-col gap-1.5">
         <dd className="text-xs text-muted" data-testid={`${testId}-next`}>
           {atTheTop ? (
-            say.say("xp.atTheTop")
+            say("xp.atTheTop")
           ) : (
             /*
               The whole sentence is the link, because the sentence is about the
@@ -155,9 +154,9 @@ export function MemberLevel({ xp, imported = null, testId = "member-level" }: Me
               className="underline-offset-4 hover:underline"
               data-testid={`${testId}-next-level`}
             >
-              {say.say("xp.toNext", {
+              {say.rich("xp.toNext", {
                 count: countText(standing.toNext, say.locale),
-                name: `Lv ${next} · ${xpLevelName(next, say.locale)}`,
+                name: () => `Lv ${next} · ${xpLevelName(next, say.locale)}`,
               })}
             </Link>
           )}

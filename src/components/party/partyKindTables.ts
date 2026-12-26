@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import type { ComponentType } from "react";
 
 import type { PartyKind } from "@/lib/party/party.types";
@@ -13,7 +14,6 @@ import { MancalaGame } from "./MancalaGame";
 import { MancalaOffer } from "./MancalaOffer";
 import { dotsWords, ghostWords, mancalaWords, onlineWords, partyScreenWords, cardTableWords, sugorokuScreenWords, yachtWords, pachisiWords, diceWarScreenWords, gunjinWords, hitotsuScreenWords } from "./partyWords";
 import { gameNameFor } from "@/lib/catalogue/gameKeys";
-import { speaker } from "@/lib/i18n/i18n";
 import type { Locale } from "@/lib/i18n/i18n.types";
 import type { PartyTable, PartyTableGameProps } from "./party.types";
 import { TenkaCard } from "./tenka/TenkaCard";
@@ -49,7 +49,7 @@ const DICE_TABLE_LEADS = { pig: "party.dice.lead.pig", tenThousand: "party.dice.
 /** A plain dice game's row: its lead is a phrase of its own, and the table, the button and the card are named components of `diceTableClient.tsx`. */
 function diceTable(kind: DiceTableKind, Game: ComponentType<PartyTableGameProps>, Offer: ComponentType<{ href: string }>, Card: ComponentType): PartyTable & { Card: ComponentType } {
   return {
-    words: (locale) => ({ title: partyScreenWords(locale).title, kanji: partyScreenWords(locale).kanji, lead: speaker(locale).say(DICE_TABLE_LEADS[kind]) }),
+    words: (locale) => ({ title: partyScreenWords(locale).title, kanji: partyScreenWords(locale).kanji, lead: translatorFor(locale)(DICE_TABLE_LEADS[kind]) }),
     Game,
     Offer,
     Card,
@@ -138,7 +138,7 @@ export const PARTY_KIND_TABLES: Record<PartyKind, PartyTable & { Card: Component
   ...(Object.fromEntries(
     SUGOROKU_KIND_LIST.map((kind) => [
       kind,
-      { words: (locale: Locale) => ({ title: partyScreenWords(locale).title, kanji: partyScreenWords(locale).kanji, lead: sugorokuScreenWords(locale).lead(gameNameFor(kind, speaker(locale))) }), ...SUGOROKU_COMPONENTS[kind] },
+      { words: (locale: Locale) => ({ title: partyScreenWords(locale).title, kanji: partyScreenWords(locale).kanji, lead: sugorokuScreenWords(locale).lead(gameNameFor(kind, translatorFor(locale))) }), ...SUGOROKU_COMPONENTS[kind] },
     ]),
   ) as Record<SugorokuKind, PartyTable & { Card: ComponentType }>),
   spades: cardTable("spades", SpadesTable, SpadesOffer, SpadesCard),
@@ -152,5 +152,5 @@ export const PARTY_KIND_TABLES: Record<PartyKind, PartyTable & { Card: Component
 
 /** A card game's row: the pass-and-play title every table shares, its own lead, and its three components. */
 function cardTable(kind: CardGameKind, Game: ComponentType<PartyTableGameProps>, Offer: ComponentType<{ href: string }>, Card: ComponentType): PartyTable & { Card: ComponentType } {
-  return { words: (locale) => ({ title: partyScreenWords(locale).title, kanji: partyScreenWords(locale).kanji, lead: cardTableWords(locale).lead(gameNameFor(kind, speaker(locale))) }), Game, Offer, Card };
+  return { words: (locale) => ({ title: partyScreenWords(locale).title, kanji: partyScreenWords(locale).kanji, lead: cardTableWords(locale).lead(gameNameFor(kind, translatorFor(locale))) }), Game, Offer, Card };
 }

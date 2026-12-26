@@ -26,7 +26,7 @@ import { SugorokuBoard } from "./SugorokuBoard";
 import { onlineWords, sugorokuScreenWords, sugorokuStrengthLines, sugorokuStrengthNames } from "@/components/party/partyWords";
 import { gameNameFor } from "@/lib/catalogue/gameKeys";
 import { playerNumberName } from "@/lib/gomoku/seatWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 function Section({ legend, children }: { legend: string; children: ReactNode }) {
   return (
@@ -49,7 +49,7 @@ function Section({ legend, children }: { legend: string; children: ReactNode }) 
  * in the room of five.
  */
 export function SugorokuSetUp({ kind, appearance, onStart, ready, online }: { kind: SugorokuKind; appearance: Appearance; onStart: (table: SugorokuTable) => void; ready: { "data-ready": string }; online?: OnlineOffer }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const strengthNames = sugorokuStrengthNames(say.locale);
   const strengthLines = sugorokuStrengthLines(say.locale);
   const ONLINE_COPY = onlineWords(say.locale);
@@ -84,7 +84,7 @@ export function SugorokuSetUp({ kind, appearance, onStart, ready, online }: { ki
             dice={null}
             highlight={null}
             appearance={appearance}
-            label={say.say("party.sugoroku.boardAsBegins", { game: gameNameFor(kind, say) })}
+            label={say("party.sugoroku.boardAsBegins", { game: gameNameFor(kind, say) })}
           />
         )}
       </div>
@@ -121,13 +121,13 @@ export function SugorokuSetUp({ kind, appearance, onStart, ready, online }: { ki
                   data-points={option}
                   className={`min-h-11 rounded-lg border px-1 text-sm font-semibold ${option === length ? PICK_CHIP_OPEN : PICK_CHIP_SHUT}`}
                 >
-                  {option === 1 ? say.say("party.sugoroku.single") : say.say("party.sugoroku.toLength", { points: String(option) })}
+                  {option === 1 ? say("party.sugoroku.single") : say("party.sugoroku.toLength", { points: String(option) })}
                 </button>
               ),
             )}
           </div>
           <p className="min-h-8 text-xs leading-snug text-muted" data-testid="sugoroku-length-line">
-            {length === 1 ? say.say("party.sugoroku.lengthLineSingle") : say.say("party.sugoroku.lengthLineMatch", { length: sugorokuLengthWords(length, say) })}
+            {length === 1 ? say("party.sugoroku.lengthLineSingle") : say("party.sugoroku.lengthLineMatch", { length: sugorokuLengthWords(length, say) })}
           </p>
         </Section>
 

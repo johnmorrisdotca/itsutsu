@@ -7,7 +7,7 @@ import { PANEL_CLASS, SECTION_TITLE, TABLE_SCROLL } from "@/components/ui/ui.con
 import { currentMemberId } from "@/lib/auth/currentSession";
 import { gamePath, historyPath, matchPath, mySolvePath, setUpPath, standingsPath } from "@/lib/gomoku/slugs";
 import { Paired } from "@/components/i18n/Paired";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { levelNameOf, puzzleCopy, puzzleName } from "@/lib/puzzles/puzzleCopy";
 import { PUZZLE_KINDS } from "@/lib/puzzles/puzzles.constants";
 import { sizeWordIn } from "@/lib/puzzles/sizeWord";
@@ -33,7 +33,7 @@ import { GameTrail } from "@/components/games/GameTrail";
  * instead, found and not found, with their guesses (`WordHistory`).
  */
 export async function PuzzleMePage({ kind }: { kind: PuzzleKind }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const copy = puzzleCopy(kind, say.locale);
   const name = puzzleName(kind, say.locale);
   const me = await currentMemberId();
@@ -46,21 +46,21 @@ export async function PuzzleMePage({ kind }: { kind: PuzzleKind }) {
     <Page>
       <SiteHeader />
       <PageTitle
-        title={say.say("pset.solve.yourTitle", { name })}
+        title={say("pset.solve.yourTitle", { name })}
         kanji={say.pairsWithKanji ? copy.kanji : ""}
-        crumb={<GameTrail game={{ label: name, href: gamePath(kind) }} steps={[{ label: say.say("pset.solve.yours") }]} />}
+        crumb={<GameTrail game={{ label: name, href: gamePath(kind) }} steps={[{ label: say("pset.solve.yours") }]} />}
         lead={
           me === null
-            ? say.say("pset.me.lead.guest")
+            ? say("pset.me.lead.guest")
             : words
-              ? say.say("pset.me.lead.words")
-              : say.say("pset.me.lead.solves")
+              ? say("pset.me.lead.words")
+              : say("pset.me.lead.solves")
         }
       >
         <p className="flex flex-wrap gap-x-3 text-xs">
-          <Link href={standingsPath(kind)} className="text-muted underline-offset-2 hover:underline">{say.say("pset.link.fastestHere")}</Link>
-          <Link href={historyPath(kind)} className="text-muted underline-offset-2 hover:underline" data-testid="me-everybody">{say.say("pset.link.everybodys")}</Link>
-          <Link href={setUpPath(kind)} className="text-muted underline-offset-2 hover:underline">{say.say("pset.link.playOne")}</Link>
+          <Link href={standingsPath(kind)} className="text-muted underline-offset-2 hover:underline">{say("pset.link.fastestHere")}</Link>
+          <Link href={historyPath(kind)} className="text-muted underline-offset-2 hover:underline" data-testid="me-everybody">{say("pset.link.everybodys")}</Link>
+          <Link href={setUpPath(kind)} className="text-muted underline-offset-2 hover:underline">{say("pset.link.playOne")}</Link>
         </p>
       </PageTitle>
 
@@ -69,15 +69,15 @@ export async function PuzzleMePage({ kind }: { kind: PuzzleKind }) {
       {words ? null : (
       <section className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="puzzle-own-solves">
         <h2 className={SECTION_TITLE}>
-          <Paired en={say.say("pset.me.yourSolves")} kanji="自分の解" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
+          <Paired en={say("pset.me.yourSolves")} kanji="自分の解" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
         </h2>
         {/* Every crossword you have finished as one picture, fetched on the press and drawn in your browser. */}
         {kind === PUZZLE_KINDS.kumimoji && me !== null ? <KumimojiWallpaper /> : null}
         {solves.length === 0 ? (
           <p className="text-sm text-muted">
-            {say.say("pset.me.none")}{say.pairsWithKanji ? " " : ""}
+            {say("pset.me.none")}{say.pairsWithKanji ? " " : ""}
             <Link href={setUpPath(kind)} className="font-semibold text-ink underline-offset-2 hover:underline">
-              {say.say("pset.me.playOne")}
+              {say("pset.me.playOne")}
             </Link>
           </p>
         ) : (
@@ -85,9 +85,9 @@ export async function PuzzleMePage({ kind }: { kind: PuzzleKind }) {
           <table className="w-full text-sm">
             <thead className="text-[0.62rem] font-semibold tracking-[0.12em] text-muted uppercase">
               <tr>
-                <th className="py-1 pr-2 text-left">{say.say("pset.col.puzzle")}</th>
-                <th className="py-1 pr-2 text-left">{say.say("pset.col.time")}</th>
-                <th className="py-1 text-left">{say.say("pset.col.when")}</th>
+                <th className="py-1 pr-2 text-left">{say("pset.col.puzzle")}</th>
+                <th className="py-1 pr-2 text-left">{say("pset.col.time")}</th>
+                <th className="py-1 text-left">{say("pset.col.when")}</th>
               </tr>
             </thead>
             <tbody>
@@ -99,7 +99,7 @@ export async function PuzzleMePage({ kind }: { kind: PuzzleKind }) {
                     </Link>
                     {solve.raceId !== null ? (
                       <Link href={matchPath(kind, solve.raceId)} className="ml-2 text-xs underline-offset-2 hover:underline">
-                        {say.say("pset.me.inARace")}
+                        {say("pset.me.inARace")}
                       </Link>
                     ) : null}
                   </td>
@@ -118,13 +118,13 @@ export async function PuzzleMePage({ kind }: { kind: PuzzleKind }) {
 
       <section className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="puzzle-own-races">
         <h2 className={SECTION_TITLE}>
-          <Paired en={say.say("pset.me.yourRaces")} kanji="競解" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
+          <Paired en={say("pset.me.yourRaces")} kanji="競解" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
         </h2>
         {races.length === 0 ? (
           <p className="text-sm text-muted">
-            {say.say("pset.me.none")}{say.pairsWithKanji ? " " : ""}
+            {say("pset.me.none")}{say.pairsWithKanji ? " " : ""}
             <Link href={setUpPath(kind)} className="font-semibold text-ink underline-offset-2 hover:underline">
-              {say.say("pset.me.playAFriend")}
+              {say("pset.me.playAFriend")}
             </Link>
           </p>
         ) : (
@@ -132,12 +132,12 @@ export async function PuzzleMePage({ kind }: { kind: PuzzleKind }) {
             {races.map((race) => {
               const read = readRace(race);
               const seat = seatOf(race, me);
-              const other = seat === "host" ? race.guestName || say.say("pset.me.nobodyYet") : race.hostName;
-              const standing = say.say(!read.outcome.over ? "pset.me.notOver" : read.outcome.winner === null ? "pset.me.nobodyWon" : read.outcome.winner === seat ? "pset.me.youWon" : "pset.me.theyWon");
+              const other = seat === "host" ? race.guestName || say("pset.me.nobodyYet") : race.hostName;
+              const standing = say(!read.outcome.over ? "pset.me.notOver" : read.outcome.winner === null ? "pset.me.nobodyWon" : read.outcome.winner === seat ? "pset.me.youWon" : "pset.me.theyWon");
               return (
                 <li key={race.id} data-testid="puzzle-own-race">
                   <Link href={matchPath(kind, race.id)} className="underline-offset-2 hover:underline">
-                    {say.say("pset.me.against", { size: sizeWordIn(race.size, kind, say), other })}
+                    {say("pset.me.against", { size: sizeWordIn(race.size, kind, say), other })}
                   </Link>{" "}
                   <span className="text-muted">
                     — <ResultMark kind={read.outcome.over ? markOfSeat(read.outcome.winner, seat ?? "", true) : RESULT_MARKS.other} className="mr-0.5" /> {standing}

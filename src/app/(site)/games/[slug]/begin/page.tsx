@@ -24,7 +24,7 @@ import { gamePath, rulesPath, variantFor } from "@/lib/gomoku/slugs";
 import { fixedOpener } from "@/lib/gomoku/rules/creation";
 import { draftRatingRefusal } from "@/lib/rating/handicapRefusal";
 import { variantCopy, variantName } from "@/lib/gomoku/variantCopy";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { GameTrail } from "@/components/games/GameTrail";
 
 export const dynamic = "force-dynamic";
@@ -32,7 +32,7 @@ export const dynamic = "force-dynamic";
 export async function generateMetadata({ params }: PageProps<"/games/[slug]/begin">): Promise<Metadata> {
   const { slug } = await params;
   const variant = variantFor(slug);
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   return {
     /*
      * The heading the page itself draws, rather than the same words typed again:
@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: PageProps<"/games/[slug]/begi
      * tab and the heading naming one page are the case where a second copy shows
      * up as the site disagreeing with itself in a browser's own tab strip.
      */
-    title: variant === null ? doorstepCopy(say).title : say.say("gamepages.startGame", { game: variantName(variant, say) }),
+    title: variant === null ? doorstepCopy(say).title : say("gamepages.startGame", { game: variantName(variant, say) }),
   };
 }
 
@@ -75,7 +75,7 @@ async function DoorstepPage({ params, searchParams }: PageProps<"/games/[slug]/b
   const [{ slug }, asked] = await Promise.all([params, searchParams]);
   const variant = variantFor(slug);
   if (variant === null) notFound();
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const DOORSTEP_COPY = doorstepCopy(say);
 
   // Where a new game starts for this member, by id: an invite-code member keeps defaults too.
@@ -218,14 +218,14 @@ async function DoorstepPage({ params, searchParams }: PageProps<"/games/[slug]/b
       */}
       <PageTitle
         testId="doorstep-title"
-        crumb={<GameTrail game={{ label: gameNameFor(variant, say), href: gamePath(variant) }} steps={[{ label: say.say("gamepages.begin") }]} />}
+        crumb={<GameTrail game={{ label: gameNameFor(variant, say), href: gamePath(variant) }} steps={[{ label: say("gamepages.begin") }]} />}
         title={<GameName variant={variant} kanji className="no-underline hover:underline" />}
         lead={
           <>
             {copy.tagline}
             {say.sentences(["", ""])}
             <Link href={rulesPath(variant)} className="underline underline-offset-4">
-              {say.say("gamepages.howToPlay")}
+              {say("gamepages.howToPlay")}
             </Link>
             {say.sentence("")}
           </>

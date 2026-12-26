@@ -1,8 +1,7 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import { describe, expect, it } from "vitest";
 
 import { SUIDO_PIECE_GUIDE } from "@johnmorrisdotca/suido";
-
-import { speaker } from "@/lib/i18n/i18n";
 
 import { GUIDE_WORDS } from "./suidoGuideWords";
 
@@ -16,22 +15,22 @@ describe("the words of the guide to Suido's pieces", () => {
   });
 
   it("say in English what the package says, word for word", () => {
-    const en = speaker("en");
+    const en = translatorFor("en");
     for (const piece of SUIDO_PIECE_GUIDE) {
-      expect(en.say(GUIDE_WORDS[piece.id]!.name), piece.id).toBe(piece.name);
-      expect(en.say(GUIDE_WORDS[piece.id]!.text), piece.id).toBe(piece.text);
+      expect(en(GUIDE_WORDS[piece.id]!.name), piece.id).toBe(piece.name);
+      expect(en(GUIDE_WORDS[piece.id]!.text), piece.id).toBe(piece.text);
     }
   });
 
   it("are in Japanese for every piece, not the English again", () => {
-    const en = speaker("en");
-    const ja = speaker("ja");
+    const en = translatorFor("en");
+    const ja = translatorFor("ja");
     for (const piece of SUIDO_PIECE_GUIDE) {
       for (const key of [GUIDE_WORDS[piece.id]!.name, GUIDE_WORDS[piece.id]!.text]) {
-        expect(ja.say(key), `${piece.id} ${key}`).not.toBe(en.say(key));
-        expect(ja.say(key), `${piece.id} ${key}`).toMatch(/[぀-ヿ一-鿿]/);
+        expect(ja(key), `${piece.id} ${key}`).not.toBe(en(key));
+        expect(ja(key), `${piece.id} ${key}`).toMatch(/[぀-ヿ一-鿿]/);
       }
     }
-    expect(ja.say("pmaze.guide.family", { family: "2+2", count: "36" })).toBe("2+2・36通り");
+    expect(ja("pmaze.guide.family", { family: "2+2", count: "36" })).toBe("2+2・36通り");
   });
 });

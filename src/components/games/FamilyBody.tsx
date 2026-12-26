@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { ReadyOffline } from "@/components/offline/ReadyOffline";
 import Link from "@/components/ui/Link";
 
@@ -6,7 +7,7 @@ import { GameStatsStrip } from "@/components/games/GameStats";
 import { PuzzleLine } from "@/components/puzzles/PuzzleLine";
 import { GameThumb } from "@/components/games/GameThumb";
 import { CardArrow } from "@/components/ui/CardArrow";
-import { weave } from "@/lib/i18n/weave";
+
 import { RAISED_LINK, STRETCHED_CARD } from "@/components/ui/ui.constants";
 import type { CatalogueStats } from "@/lib/catalogue/catalogue.types";
 import { isCasualKind, isHousekiKind, isPartyKind, isPuzzleKind } from "@/lib/catalogue/gameKeys";
@@ -14,13 +15,13 @@ import { HousekiLine } from "@/components/houseki/HousekiLine";
 import { CasualLine } from "@/components/casual/CasualLine";
 import { PartyLine } from "@/components/party/PartyLine";
 import { familyPath } from "@/lib/gomoku/slugs";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { pairedText } from "@/lib/gomoku/seatWords";
 
 import type { CatalogueFamily, CatalogueGame, CatalogueGuest } from "./games.types";
 
 /** What a family holds, drawn open: its blurb and a card for each of its games and each guest from another family. */
-export function FamilyBody({ family, stats, signedIn, say }: { family: CatalogueFamily; stats: CatalogueStats; signedIn: boolean; say: Speaker }) {
+export function FamilyBody({ family, stats, signedIn, say }: { family: CatalogueFamily; stats: CatalogueStats; signedIn: boolean; say: Say }) {
   return (
     <>
       <p className="mt-2 text-sm text-muted">{family.blurb}</p>
@@ -68,7 +69,7 @@ function FamilyGameCard({
   game: CatalogueGame | CatalogueGuest;
   stats: CatalogueStats;
   signedIn: boolean;
-  say: Speaker;
+  say: Say;
 }) {
   const guest = "home" in game;
   return (
@@ -91,12 +92,12 @@ function FamilyGameCard({
         </span>
         {guest ? (
           <span className="text-[0.7rem] text-muted" data-testid="family-game-home">
-            {weave(say.say("gamepages.alsoUnder"), {
-              family: (
+            {say.rich("gamepages.alsoUnder", {
+              family: () => (
                 <Link href={familyPath(game.variant)} className={`${RAISED_LINK} underline underline-offset-2`}>
                   {pairedText(say, game.home.title, game.home.kanji)}
                 </Link>
-              ),
+              )
             })}
           </span>
         ) : null}
@@ -110,7 +111,7 @@ function FamilyGameCard({
         {/* Whether this device can play it with no connection (`ReadyOffline`). */}
         <ReadyOffline game={game.variant} />
         {game.inspiredBy !== undefined ? (
-          <span className="text-[0.7rem] text-muted italic">{say.say("gamescreen.inspiredBy", { name: game.inspiredBy })}</span>
+          <span className="text-[0.7rem] text-muted italic">{say("gamescreen.inspiredBy", { name: game.inspiredBy })}</span>
         ) : null}
         {/*
           What has been played of it, and who is best at it. It replaces "12

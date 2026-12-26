@@ -1,5 +1,5 @@
 "use client";
-
+import { countValues } from "@/lib/i18n/formats";
 import { GameName } from "@/components/games/GameName";
 import { PartyTableCard } from "@/components/party/PartyTableCard";
 
@@ -12,7 +12,7 @@ import { MarbleChip } from "./MarbleChip";
 import { useKeptGhostGame } from "./ghostStore";
 import { ghostShown } from "./party.constants";
 import { ghostWords, partyScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * A GAME OF SUPERGHOST, WAITING IN MY GAMES. "Anything a person plays is kept
@@ -22,7 +22,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * Read back without the word list, so the tab fetches nothing to show it.
  */
 export function GhostCard() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GHOST_COPY = ghostWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);
   const [game] = useKeptGhostGame();
@@ -31,10 +31,10 @@ export function GhostCard() {
   const language = GHOST_COPY.languages[game.language].name;
   return (
     <PartyTableCard thumb={variant} heading={PARTY_COPY.card} href={passAndPlayPath(variant)} resume={PARTY_COPY.resume} dataVariant={variant}>
-      <GameName variant={variant} /> · {language} · {say.count("count.player", game.players.length)} · {GHOST_COPY.rounds(game.rounds.length)}
+      <GameName variant={variant} /> · {language} · {say("count.player", { ...countValues(say.locale, game.players.length) })} · {GHOST_COPY.rounds(game.rounds.length)}
       {game.fragment === "" ? null : <span data-testid="party-game-fragment">· {ghostShown(game.fragment, game.language)} ·</span>}
       <MarbleChip player={game.toPlay} />
-      {say.say("party.toPlay", { name: partyPlayerName(game, game.toPlay, say) })}
+      {say("party.toPlay", { name: partyPlayerName(game, game.toPlay, say) })}
     </PartyTableCard>
   );
 }

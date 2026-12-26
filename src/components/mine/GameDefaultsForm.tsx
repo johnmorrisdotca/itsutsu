@@ -1,8 +1,7 @@
 "use client";
 
 import { useId, useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Select, Toggle } from "@/components/ui/Controls";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 import { BUTTON_BASE, BUTTON_STRONG } from "@/components/ui/ui.constants";
@@ -27,7 +26,7 @@ import { refusalText } from "@/lib/api/refusalText";
  * preference either of them can change from another page.
  */
 export function GameDefaultsForm({ initial }: { initial: GameDefaults }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const GAME_COPY = gameCopy(say);
   /*
    * The ids the two notes below are attached with. Each is its select's
@@ -63,7 +62,7 @@ export function GameDefaultsForm({ initial }: { initial: GameDefaults }) {
       }
       setSaved(true);
     } catch {
-      setError(say.say("mine.saveFailed"));
+      setError(say("mine.saveFailed"));
     } finally {
       setBusy(false);
     }
@@ -79,7 +78,7 @@ export function GameDefaultsForm({ initial }: { initial: GameDefaults }) {
     <div className="flex flex-col gap-4" data-testid="game-defaults" {...readyMark(useHydrated())}>
       <div className="flex flex-col gap-1">
         <label className="flex flex-col gap-1">
-          <span className="text-sm font-medium">{say.say("mine.gdBoard")}</span>
+          <span className="text-sm font-medium">{say("mine.gdBoard")}</span>
           <Select
             value={String(fields.size)}
             onChange={(event) => set({ size: Number(event.target.value) })}
@@ -94,12 +93,12 @@ export function GameDefaultsForm({ initial }: { initial: GameDefaults }) {
           </Select>
         </label>
         <span id={boardHint} className="text-xs text-muted">
-          {say.say("mine.gdBoardNote")}
+          {say("mine.gdBoardNote")}
         </span>
       </div>
 
       <label className="flex flex-col gap-1">
-        <span className="text-sm font-medium">{say.say("mine.gdClockOne")}</span>
+        <span className="text-sm font-medium">{say("mine.gdClockOne")}</span>
         <Select
           value={fields.timeControl}
           onChange={(event) => set({ timeControl: event.target.value as GameDefaults["timeControl"] })}
@@ -114,7 +113,7 @@ export function GameDefaultsForm({ initial }: { initial: GameDefaults }) {
       </label>
 
       <label className="flex flex-col gap-1">
-        <span className="text-sm font-medium">{say.say("mine.gdClockTwo")}</span>
+        <span className="text-sm font-medium">{say("mine.gdClockTwo")}</span>
         <Select
           value={fields.moveTimeMs === null ? "none" : String(fields.moveTimeMs)}
           onChange={(event) =>
@@ -124,7 +123,7 @@ export function GameDefaultsForm({ initial }: { initial: GameDefaults }) {
         >
           {MOVE_TIME_OPTIONS.map((ms) => (
             <option key={ms === null ? "none" : ms} value={ms === null ? "none" : String(ms)}>
-              {ms === null ? say.say("mine.gdNoClock") : describeMoveTime(ms, say)}
+              {ms === null ? say("mine.gdNoClock") : describeMoveTime(ms, say)}
             </option>
           ))}
         </Select>
@@ -132,7 +131,7 @@ export function GameDefaultsForm({ initial }: { initial: GameDefaults }) {
 
       <div className="flex flex-col gap-1">
         <label className="flex flex-col gap-1">
-          <span className="text-sm font-medium">{say.say("mine.gdLength")}</span>
+          <span className="text-sm font-medium">{say("mine.gdLength")}</span>
           <Select
             value={fields.drawLimit}
             onChange={(event) => set({ drawLimit: event.target.value as DrawLimit })}
@@ -147,36 +146,36 @@ export function GameDefaultsForm({ initial }: { initial: GameDefaults }) {
           </Select>
         </label>
         <span id={lengthHint} className="text-xs text-muted">
-          {say.say("mine.gdLengthNote")}
+          {say("mine.gdLengthNote")}
         </span>
       </div>
 
       <Toggle
-        label={say.say("mine.gdRated")}
+        label={say("mine.gdRated")}
         checked={fields.rated}
         onChange={(next) => set({ rated: next })}
-        hint={say.say("mine.gdRatedHint")}
+        hint={say("mine.gdRatedHint")}
       />
       <Toggle
-        label={say.say("mine.gdUndo")}
+        label={say("mine.gdUndo")}
         checked={fields.allowUndo}
         onChange={(next) => set({ allowUndo: next })}
-        hint={say.say("mine.gdUndoHint")}
+        hint={say("mine.gdUndoHint")}
       />
       <Toggle
-        label={say.say("mine.gdSkip")}
+        label={say("mine.gdSkip")}
         checked={fields.allowSkip}
         onChange={(next) => set({ allowSkip: next })}
         hint={GAME_COPY.skipHint}
       />
       <Toggle
-        label={say.say("mine.gdSwap")}
+        label={say("mine.gdSwap")}
         checked={fields.allowSwap}
         onChange={(next) => set({ allowSwap: next })}
         hint={GAME_COPY.swapHint}
       />
       <Toggle
-        label={say.say("mine.gdResize")}
+        label={say("mine.gdResize")}
         checked={fields.allowResize}
         onChange={(next) => set({ allowResize: next })}
         hint={GAME_COPY.resizeHint}
@@ -190,7 +189,7 @@ export function GameDefaultsForm({ initial }: { initial: GameDefaults }) {
           className={`${BUTTON_BASE} ${BUTTON_STRONG} px-4`}
           data-testid="save-game-defaults"
         >
-          {say.say("mine.gdSave")}
+          {say("mine.gdSave")}
         </button>
         <button
           type="button"
@@ -198,13 +197,13 @@ export function GameDefaultsForm({ initial }: { initial: GameDefaults }) {
           className={`${BUTTON_BASE} px-3 text-xs`}
           data-testid="reset-game-defaults"
         >
-          {say.say("mine.gdReset")}
+          {say("mine.gdReset")}
         </button>
-        {saved ? <span className="text-xs text-moss">{say.say("mine.saved")}</span> : null}
+        {saved ? <span className="text-xs text-moss">{say("mine.saved")}</span> : null}
         {error !== null ? <span className="text-xs text-shu">{error}</span> : null}
       </div>
       <p className="text-xs text-muted">
-        {say.say("mine.gdNote")}
+        {say("mine.gdNote")}
       </p>
     </div>
   );

@@ -1,4 +1,5 @@
-import type { Speaker } from "@/lib/i18n/i18n";
+import type { Say } from "@/lib/i18n/messages.types";
+
 import type { ReactNode } from "react";
 
 import { CardArrow } from "@/components/ui/CardArrow";
@@ -46,7 +47,7 @@ export function MoreSettings({
   children,
 }: {
   /** The reader's language, said by whoever draws this. Nothing here is a client component, so a server one may pass it. */
-  say: Speaker;
+  say: Say;
   /** What the folded controls currently say, in the order they appear inside. */
   summary: SettingWord[];
   /** The controls themselves, moved here unchanged. */
@@ -70,7 +71,7 @@ export function MoreSettings({
       >
         <span className="flex min-w-0 flex-col gap-0.5">
           <span className={SECTION_TITLE}>
-            {say.say("live.moreRules")}
+            {say("live.moreRules")}
             {say.pairsWithKanji ? <> <span className="font-mincho normal-case tracking-normal">残りの規則</span></> : null}
           </span>
           <SettingWords words={summary} testId="more-settings-summary" />

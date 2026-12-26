@@ -1,5 +1,6 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import { pairedText } from "@/lib/gomoku/seatWords";
 import Link from "@/components/ui/Link";
 import { useRouter } from "next/navigation";
@@ -34,8 +35,7 @@ import { useMarkPuzzleEnded, useWinSlot } from "./PuzzleWinSlot";
 import type { Done, SolveRace } from "./solveShared";
 import { ResultMark } from "@/components/game/ResultMark";
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 
 /**
@@ -75,7 +75,7 @@ export function SolveDone({
   headStart?: boolean;
 }) {
   const router = useRouter();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const clock = usePuzzleClock();
   const another = () => {
     // A Futago's Another is two more words (`futago.ts`), a Yotsugo's four more (`yotsugo.ts`): its seed says so.
@@ -99,8 +99,8 @@ export function SolveDone({
   const cards = PUZZLE_SPECS[puzzle.kind].cards === true;
   // The cube is given up the same way, and is solved rather than won.
   const gaveUp = (cards || PUZZLE_SPECS[puzzle.kind].cube === true) && done.outOfGuesses === true && done.outOfTime !== true;
-  const moveWords = moves === undefined ? "" : say.count("puzzle.done.inMoves", moves);
-  const anotherLabel = cards ? say.say("puzzle.done.dealAgain") : say.say("puzzle.done.another", { name: puzzleName(puzzle.kind, say.locale) });
+  const moveWords = moves === undefined ? "" : say("puzzle.done.inMoves", { ...countValues(say.locale, moves) });
+  const anotherLabel = cards ? say("puzzle.done.dealAgain") : say("puzzle.done.another", { name: puzzleName(puzzle.kind, say.locale) });
   const time = clockText(done.elapsedMs);
   // The words between a link or a figure in a sentence: a space in English, nothing where Japanese is written solid.
   const gap = say.pairsWithKanji ? " " : "";
@@ -126,7 +126,7 @@ export function SolveDone({
           cards,
           elapsed: clockText(done.elapsedMs),
           moves,
-          xp: !hasAccount || done.problem !== null ? undefined : done.paid === null ? null : done.paid.points > 0 ? say.say("puzzle.done.paid", { points: String(done.paid.points), awards: awardWords(done.paid.awards, say) }) : undefined,
+          xp: !hasAccount || done.problem !== null ? undefined : done.paid === null ? null : done.paid.points > 0 ? say("puzzle.done.paid", { points: String(done.paid.points), awards: awardWords(done.paid.awards, say) }) : undefined,
           next: firstStep,
         }, say)}
         onClose={() => setCovered(false)}
@@ -141,58 +141,58 @@ export function SolveDone({
       {gaveUp ? (
         <p className="text-lg font-semibold" data-testid="puzzle-given-up">
           <ResultMark kind="failure" className="mr-1.5" />
-          <Paired en={say.say("puzzle.outcome.givenUp")} kanji="投了" kanjiClassName="text-base font-normal opacity-70" />
-          {say.say("puzzle.done.givenUpTail", { time, moves: moveWords })}
+          <Paired en={say("puzzle.outcome.givenUp")} kanji="投了" kanjiClassName="text-base font-normal opacity-70" />
+          {say("puzzle.done.givenUpTail", { time, moves: moveWords })}
         </p>
       ) : cards ? (
         <p className="text-lg font-semibold" data-testid="puzzle-won">
           <ResultMark kind="success" className="mr-1.5" />
-          <Paired en={say.say("puzzle.outcome.won")} kanji="勝ち" kanjiClassName="text-base font-normal opacity-70" />
-          {say.say("puzzle.done.wonTail", { time, moves: moveWords })}
+          <Paired en={say("puzzle.outcome.won")} kanji="勝ち" kanjiClassName="text-base font-normal opacity-70" />
+          {say("puzzle.done.wonTail", { time, moves: moveWords })}
         </p>
       ) : done.outOfTime ? (
         <p className="text-lg font-semibold" data-testid="puzzle-out-of-time">
           <ResultMark kind="failure" className="mr-1.5" />
-          <Paired en={say.say("puzzle.outcome.outOfTime")} kanji="時間切れ" kanjiClassName="text-base font-normal opacity-70" />
-          {say.say("puzzle.done.outOfTimeTail", { clock: timedName, time })}
+          <Paired en={say("puzzle.outcome.outOfTime")} kanji="時間切れ" kanjiClassName="text-base font-normal opacity-70" />
+          {say("puzzle.done.outOfTimeTail", { clock: timedName, time })}
         </p>
       ) : (
         <p className="text-lg font-semibold" data-testid="puzzle-solved-line">
           <ResultMark kind="success" className="mr-1.5" />
-          <Paired en={say.say("puzzle.outcome.solved")} kanji="解決" kanjiClassName="text-base font-normal opacity-70" />
-          {say.say("puzzle.done.solvedTail", { time, moves: moveWords, onClock: clock === "none" ? "" : say.say("puzzle.done.onClock", { clock: timedName }) })}
+          <Paired en={say("puzzle.outcome.solved")} kanji="解決" kanjiClassName="text-base font-normal opacity-70" />
+          {say("puzzle.done.solvedTail", { time, moves: moveWords, onClock: clock === "none" ? "" : say("puzzle.done.onClock", { clock: timedName }) })}
         </p>
       )}
       <p className="text-sm text-muted" data-testid="puzzle-paid">
         {done.outOfTime || gaveUp
           ? outOfTimeWords(done, hasAccount, say)
           : !hasAccount
-            ? say.say("puzzle.done.joinToBePaid")
+            ? say("puzzle.done.joinToBePaid")
             : done.paid !== null
               ? done.paid.points > 0
-                ? say.say("puzzle.done.paid", { points: String(done.paid.points), awards: awardWords(done.paid.awards, say) })
-                : say.say("puzzle.done.alreadyPaid")
-              : (done.problem ?? say.say("puzzle.done.recording"))}
+                ? say("puzzle.done.paid", { points: String(done.paid.points), awards: awardWords(done.paid.awards, say) })
+                : say("puzzle.done.alreadyPaid")
+              : (done.problem ?? say("puzzle.done.recording"))}
         {(done.outOfTime || gaveUp) && hasAccount && race === null ? (
           <>
             {gap}
-            {say.say("puzzle.done.keptBefore")}
+            {say("puzzle.done.keptBefore")}
             {gap}
             <Link href={viewHref("completed")} className="underline" data-testid="puzzle-out-of-time-kept">
-              {say.say("puzzle.done.keptLink")}
+              {say("puzzle.done.keptLink")}
             </Link>
             {gap}
-            {say.say("puzzle.done.keptAfter")}
+            {say("puzzle.done.keptAfter")}
           </>
         ) : null}
       </p>
       {done.helped == null ? null : (
         // A helped solve says what it costs, before anybody wonders where its points went.
         <p className="text-sm" data-testid="puzzle-helped" data-helped={done.helped}>
-          {say.say(helpOpensOn(done.helped) ? "puzzle.done.helpedCounts" : "puzzle.done.helpedNoBlock", { says: solveHelpSays(done.helped, say) })}
+          {say(helpOpensOn(done.helped) ? "puzzle.done.helpedCounts" : "puzzle.done.helpedNoBlock", { says: solveHelpSays(done.helped, say) })}
         </p>
       )}
-      {race === null ? null : <p className="text-sm text-muted">{say.say("puzzle.done.handedIn")}</p>}
+      {race === null ? null : <p className="text-sm text-muted">{say("puzzle.done.handedIn")}</p>}
       <div className="flex flex-wrap gap-2" data-testid="puzzle-way-on">
         {race === null && onward !== undefined ? (
           <>
@@ -211,12 +211,12 @@ export function SolveDone({
               {anotherLabel}
             </button>
             <Link href={setUpPath(puzzle.kind)} className={`${BUTTON_BASE} ${BUTTON_QUIET}`} data-testid="puzzle-set-up">
-              {say.say(cards ? "puzzle.done.changeDraw" : puzzle.kind === PUZZLE_KINDS.kuniate ? "puzzle.done.changeClue" : puzzle.kind === PUZZLE_KINDS.hachinosu ? "puzzle.done.changeLanguage" : "puzzle.done.changeSize")}
+              {say(cards ? "puzzle.done.changeDraw" : puzzle.kind === PUZZLE_KINDS.kuniate ? "puzzle.done.changeClue" : puzzle.kind === PUZZLE_KINDS.hachinosu ? "puzzle.done.changeLanguage" : "puzzle.done.changeSize")}
             </Link>
             {/* The solve just kept, to watch again step by step, as every past solve opens. */}
             {done.solveId ? (
               <Link href={mySolvePath(puzzle.kind, done.solveId)} className={`${BUTTON_BASE} ${BUTTON_QUIET}`} data-testid="puzzle-see-solve">
-                {say.say(done.outOfTime || gaveUp ? "puzzle.done.seeHowFar" : cards ? "puzzle.done.seeGame" : "puzzle.done.replay")}
+                {say(done.outOfTime || gaveUp ? "puzzle.done.seeHowFar" : cards ? "puzzle.done.seeGame" : "puzzle.done.replay")}
               </Link>
             ) : null}
           </>
@@ -228,12 +228,12 @@ export function SolveDone({
         puzzle={puzzle}
         result={
           gaveUp
-            ? say.say("puzzle.done.resultGivenUp", { time, moves: moveWords })
+            ? say("puzzle.done.resultGivenUp", { time, moves: moveWords })
             : cards
-              ? say.say("puzzle.done.resultWon", { time, moves: moveWords })
+              ? say("puzzle.done.resultWon", { time, moves: moveWords })
               : done.outOfTime
-                ? say.say("puzzle.outcome.outOfTime")
-                : say.say("puzzle.done.resultSolved", { time })
+                ? say("puzzle.outcome.outOfTime")
+                : say("puzzle.done.resultSolved", { time })
         }
       />
     </div>
@@ -242,10 +242,10 @@ export function SolveDone({
 }
 
 /** What an ending by the clock paid: playing it out, as a word played to its last guess pays. */
-function outOfTimeWords(done: Done, hasAccount: boolean, say: Speaker): string {
-  if (!hasAccount) return say.say("puzzle.done.unsolvedGuest");
-  if (done.paid !== null) return done.paid.points > 0 ? say.say("puzzle.done.unsolvedPaid", { points: String(done.paid.points) }) : say.say("puzzle.done.unsolved");
-  return done.problem ?? say.say("puzzle.done.unsolvedKeeping");
+function outOfTimeWords(done: Done, hasAccount: boolean, say: Say): string {
+  if (!hasAccount) return say("puzzle.done.unsolvedGuest");
+  if (done.paid !== null) return done.paid.points > 0 ? say("puzzle.done.unsolvedPaid", { points: String(done.paid.points) }) : say("puzzle.done.unsolved");
+  return done.problem ?? say("puzzle.done.unsolvedKeeping");
 }
 
 const AWARD_WORDS: Record<string, PhraseKey> = {
@@ -258,8 +258,8 @@ const AWARD_WORDS: Record<string, PhraseKey> = {
   raceWon: "puzzle.award.raceWon",
 };
 
-function awardWords(awards: readonly string[], say: Speaker): string {
-  const words = awards.map((award) => (AWARD_WORDS[award] === undefined ? award : say.say(AWARD_WORDS[award])));
-  if (words.length === 0) return say.say("puzzle.award.puzzleSolved");
+function awardWords(awards: readonly string[], say: Say): string {
+  const words = awards.map((award) => (AWARD_WORDS[award] === undefined ? award : say(AWARD_WORDS[award])));
+  if (words.length === 0) return say("puzzle.award.puzzleSolved");
   return say.list(words);
 }

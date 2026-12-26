@@ -6,7 +6,7 @@ import type { Appearance } from "@/components/board/board.types";
 import { AskIfAway } from "@/components/game/AskIfAway";
 import { WinCoverOver, useWinMoment } from "@/components/game/WinCover";
 import { resultLine, tableNews } from "@/components/game/winNews";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { PlayingNow } from "@/components/layout/PlayingNow";
 import { gameEndingCopy } from "@/components/play/gameEnding.constants";
 import { TableEnding } from "@/components/play/GameEnding";
@@ -47,7 +47,7 @@ type Kept = DiceTableBase<unknown>;
  * nobody's dice are drawn.
  */
 export function DiceTablePlay({ kind, game, keep, appearance, gameHref }: { kind: DiceTableKind; game: Kept; keep: (game: Kept | null) => void; appearance: Appearance; gameHref: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PARTY_COPY = partyScreenWords(say.locale);
   const hydrated = useHydrated();
   const sound = useDiceSound();
@@ -98,7 +98,7 @@ export function DiceTablePlay({ kind, game, keep, appearance, gameHref }: { kind
           </p>
         ) : null}
         {covered ? (
-          <PartyHandOver name={names[game.toPlay]!} mark={<MarbleChip player={game.toPlay} />} testId="dicetable-pass" note={say.say("party.dice.liars.passNote")} onReady={() => setOpened(position)} />
+          <PartyHandOver name={names[game.toPlay]!} mark={<MarbleChip player={game.toPlay} />} testId="dicetable-pass" note={say("party.dice.liars.passNote")} onReady={() => setOpened(position)} />
         ) : (
           <WinCoverOver news={moment.open ? tableNews({ names, winners: game.winners, you: lonePerson, detail: null, next: { label: `${PARTY_COPY.again} →`, onPress: again } }, say) : null} onClose={moment.close}>
             <row.Board game={game} appearance={appearance} names={names} viewer={viewer} canMove={personToMove} onMove={play} />
@@ -119,7 +119,7 @@ export function DiceTablePlay({ kind, game, keep, appearance, gameHref }: { kind
         ) : null}
         <div className="flex flex-wrap gap-2">
           <button type="button" onClick={sound.toggle} aria-pressed={sound.on} className={`${BUTTON_BASE} ${BUTTON_QUIET} min-w-40`} data-testid="dice-sound" data-on={sound.on ? "true" : "false"}>
-            {sound.on ? say.say("party.dice.soundOn") : say.say("party.dice.soundOff")}
+            {sound.on ? say("party.dice.soundOn") : say("party.dice.soundOff")}
           </button>
           <TableEnding prefix="dicetable" game={game} playing={!over} toPlay={toPlay} seats={game.players.length} nameOf={(seat) => names[seat] ?? ""} onResign={(seat) => keep(resignDiceTable(game, seat))} onNewGame={() => keep(null)} />
         </div>
@@ -127,7 +127,7 @@ export function DiceTablePlay({ kind, game, keep, appearance, gameHref }: { kind
         {over ? <TableWallpaper game={kind} result={resultLine(names, game.winners, false, say)} /> : null}
         <p className="text-sm">
           <Link href={gameHref} className="underline underline-offset-4">
-            {say.say("party.dice.about", { game: gameNameFor(kind, say) })} →
+            {say("party.dice.about", { game: gameNameFor(kind, say) })} →
           </Link>
         </p>
       </aside>

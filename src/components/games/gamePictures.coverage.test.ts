@@ -125,19 +125,19 @@ const NOT_A_LIST: Record<string, { line: string; why: string }[]> = {
     },
   ],
   "src/app/(site)/games/[slug]/match/[id]/RefusedOfferPage.tsx": [
-    { line: "game: <GameName variant={game.variant} />,", why: "a sentence saying what was offered, the name woven into it" },
+    { line: "game: () => <GameName variant={game.variant} />", why: "a sentence saying what was offered, the name woven into it" },
   ],
   "src/app/(site)/games/[slug]/family/page.tsx": [
-    { line: "{weave(say.say(\"gamepages.inThisFamily\", { count: say.count(\"count.gameKind\", family.games.length) }), { game: <GameName variant={variant} /> })}", why: 'a sentence: "7 games in this family, including Gomoku."' },
+    { line: '{say.rich("gamepages.inThisFamily", { count: say("count.gameKind", { ...countValues(say.locale, family.games.length) }), game: () => <GameName variant={variant} /> })}', why: 'a sentence: "7 games in this family, including Gomoku."' },
   ],
   "src/components/about/GradeLadderGraph.tsx": [
     {
-      line: "}), { game: <GameName variant={lowest.variant} /> })}",
+      line: '{say.rich(inOrder ? "about.bots.graphInOrder" : "about.bots.graphClosest", { higher: BOT_MEMBERS[lowest.higher].name, lower: BOT_MEMBERS[lowest.lower].name, share: String(Math.round(lowest.share * 100)), game: () => <GameName variant={lowest.variant} /> })}',
       why: "a sentence in the chart's caption, naming the closest step, in either way the data can come out",
     },
   ],
   "src/components/inbox/InboxList.tsx": [
-    { line: "const game = item.variant !== null ? <GameName variant={item.variant} /> : say.say(\"inbox.aGame\");", why: "a sentence saying what happened in a game, the name woven into it" },
+    { line: "const game = item.variant !== null ? <GameName variant={item.variant} /> : say(\"inbox.aGame\");", why: "a sentence saying what happened in a game, the name woven into it" },
   ],
   "src/components/game/GameBrowser.tsx": [
     {

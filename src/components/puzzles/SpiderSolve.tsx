@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
 
 import { BOARD_THEMES, DEFAULT_APPEARANCE } from "@/components/board/Board.constants";
@@ -46,7 +45,7 @@ export function SpiderSolve({
   resumed?: ResumedRun | null;
   appearance?: Appearance;
 }) {
-  const SPIDER_COPY = spiderCopy(useSpeaker().locale);
+  const SPIDER_COPY = spiderCopy(usePageTranslations().locale);
   const hydrated = useHydrated();
   const rules = useMemo<PatienceRules<Table, SpiderMove>>(
     () => ({ replay: (moves) => replaySpider(puzzle.givens, puzzle.size, moves), decode: decodeMoves, play: playSpider, won: spiderWon, finish: spiderFinishingMoves }),

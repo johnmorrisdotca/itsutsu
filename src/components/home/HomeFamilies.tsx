@@ -7,7 +7,7 @@ import { GAME_FAMILIES, familyPagePath } from "@/lib/gomoku/families";
 import { familyCountWords } from "@/lib/gomoku/familyWords";
 import { familyBlurb } from "@/lib/gomoku/familyCopy";
 import { Paired } from "@/components/i18n/Paired";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
 /**
  * THE FAMILIES, ON THE FRONT PAGE, SO A VISITOR SEES THE SHAPE OF THE
@@ -23,8 +23,8 @@ import { currentSpeaker } from "@/lib/i18n/currentLocale";
  * which is open to anyone and shows exactly the games the card counted.
  */
 export async function HomeFamilies() {
-  const say = await currentSpeaker();
-  const title = say.pair("home.families.title", "種目", { count: say.number(GAME_FAMILIES.length) });
+  const say = await currentTranslations();
+  const title = say.pair(say("home.families.title", { count: say.number(GAME_FAMILIES.length) }), "種目");
   return (
     <section className="flex flex-col gap-4" data-testid="front-families">
       <div className="flex flex-col gap-1">
@@ -33,7 +33,7 @@ export async function HomeFamilies() {
           {title.kanji === null ? null : <span className="whitespace-nowrap font-mincho text-xs font-normal opacity-70">{title.kanji}</span>}
         </h2>
         <p className="text-sm text-muted">
-          {say.say("home.families.lead")}
+          {say("home.families.lead")}
         </p>
       </div>
       <ul className="grid gap-3 sm:grid-cols-2">

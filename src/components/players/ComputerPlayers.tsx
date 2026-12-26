@@ -12,8 +12,7 @@ import { gamesPlayed, ratingShown, tierShown } from "@/lib/rating/shownRecord";
 import { fetchPlayedTallies } from "@/lib/history/playerRecord";
 import type { DirectoryEntry } from "@/lib/rating/directoryRows";
 import { MEMBER_KINDS } from "@/lib/auth/memberKind";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import { weave } from "@/lib/i18n/weave";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
 /**
  * The players that are programs.
@@ -43,7 +42,7 @@ import { weave } from "@/lib/i18n/weave";
  * printing that would be worse than printing nothing.
  */
 export async function ComputerPlayers({ entries }: { entries: DirectoryEntry[] }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   /*
    * Easiest first, so the ladder reads itself. The directory hands them over
    * in the order they were last seen, which for players who are always
@@ -189,25 +188,25 @@ export async function ComputerPlayers({ entries }: { entries: DirectoryEntry[] }
       */}
       <p className="text-xs text-muted">
         {experts.length > 0
-          ? say.say("players.botsLeadExperts", { graded: say.number(graded.length), experts: say.number(experts.length) })
-          : say.say("players.botsLead", { graded: say.number(graded.length) })}
+          ? say("players.botsLeadExperts", { graded: say.number(graded.length), experts: say.number(experts.length) })
+          : say("players.botsLead", { graded: say.number(graded.length) })}
       </p>
       <RecordTable
         say={say}
-        subject={say.say("players.colPlayer")}
+        subject={say("players.colPlayer")}
         rows={rows}
-        columns={{ tier: true, actions: say.say("players.colPlay") }}
+        columns={{ tier: true, actions: say("players.colPlay") }}
         testId="computer-players-table"
         rowTestId="computer-player"
-        empty={<>{say.say("players.botsEmpty")}</>}
+        empty={<>{say("players.botsEmpty")}</>}
         caption={
           <p className="text-xs text-muted">
-            {weave(say.say("players.botsCaption"), {
-              link: (
+            {say.rich("players.botsCaption", {
+              link: () => (
                 <Link href="/players" className="underline underline-offset-4">
-                  {say.say("players.playersLink")}
+                  {say("players.playersLink")}
                 </Link>
-              ),
+              )
             })}
           </p>
         }

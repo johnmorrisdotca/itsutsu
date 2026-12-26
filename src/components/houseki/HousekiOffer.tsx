@@ -1,6 +1,6 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { GameInProgressOffer } from "@/components/play/GameInProgressOffer";
 import { housekiQuery } from "@/lib/houseki/housekiAddress";
 import { latestRun } from "@/lib/houseki/housekiProgress";
@@ -17,7 +17,7 @@ import { useHousekiSave } from "./housekiStore";
  * (`housekiStore.ts`); the server cannot see it, so the first paint is the plain Play.
  */
 export function HousekiOffer({ kind }: { kind: HousekiKind }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   const save = useHousekiSave();
   const run = save === undefined ? null : latestRun(save, kind);
   return (
@@ -25,7 +25,7 @@ export function HousekiOffer({ kind }: { kind: HousekiKind }) {
       href={run === null ? setUpPath(kind) : housekiPlayPath(kind, housekiQuery(run.request))}
       going={run !== null}
       newGame={{ keeps: setUpPath(kind) }}
-      continueLabel={say.say("ending.continue")}
+      continueLabel={say("ending.continue")}
       testId="houseki-offer"
     />
   );

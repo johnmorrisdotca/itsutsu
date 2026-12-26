@@ -3,8 +3,7 @@
 import { PANEL_CLASS, SECTION_TITLE } from "@/components/ui/ui.constants";
 import { pointName } from "@/lib/gomoku/notation";
 import type { GameState, Stone } from "@/lib/gomoku/gomoku.types";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { stoneName } from "@/lib/gomoku/seatWords";
 
 import { goHelpCopy } from "./live.constants";
@@ -30,7 +29,7 @@ export function GoHelp({
   seat: Stone | null;
   pending: PendingMove | null;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   if (!isGo(state)) return null;
   const copy = goHelpCopy(say);
   const risk = pending === null ? null : goRisk(state, pending.turn, pending.after);

@@ -5,7 +5,7 @@ import { TRAIN_PHASES } from "@johnmorrisdotca/domino";
 
 import { useKeptTrainGame } from "./trainStore";
 import { trainWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * THE PLAY BUTTON on Mexican Train's own page and its rules page, under the picture as
@@ -14,7 +14,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * (`GameInProgressOffer`).
  */
 export function TrainOffer({ href }: { href: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const TRAIN_COPY = trainWords(say.locale);
   const [game, keep] = useKeptTrainGame();
   const going = game !== undefined && game !== null && game.phase !== TRAIN_PHASES.finished;

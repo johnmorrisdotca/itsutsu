@@ -2,7 +2,7 @@
 
 import type { PictureSize } from "@/components/games/games.types";
 import { pictureBox } from "@/components/games/picture";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { RATING_REFUSAL_DISPLAY } from "@/lib/rating/rateable.constants";
 
 import { PickMark } from "./PickMark";
@@ -26,8 +26,8 @@ import type { RatedPickerProps } from "./picker.types";
  * the words the rating notice already uses, where the tiles would have been.
  */
 export function RatedPicker({ value, refused, onChange, disabled = false }: RatedPickerProps) {
-  const speaker = useSpeaker();
-  const say = speaker.say;
+  const speaker = usePageTranslations();
+  const say = speaker;
 
   if (refused !== null) {
     const copy = RATING_REFUSAL_DISPLAY[refused];

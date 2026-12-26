@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { playPath } from "@/lib/gomoku/slugs";
 import { puzzleQuery } from "@/lib/puzzles/puzzleAddress";
 import { blockRange } from "@johnmorrisdotca/tsunagi";
@@ -52,7 +51,7 @@ export function TsunagiLevelPicker({
   onChoose: (level: number) => void;
   marks: TsunagiMarks;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const words = tsunagiChips(say.locale);
   const count = levelCountOf(size, set);
   const { first, last } = blockRange(block, count);

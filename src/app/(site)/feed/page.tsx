@@ -11,12 +11,12 @@ import { DAY_MS, FEED_PATH, FEED_TABS } from "@/lib/feed/feed.constants";
 import { feedDays } from "@/lib/feed/feed";
 import { readEveryoneFeed, readMineFeed } from "@/lib/feed/feedRead";
 import { titleWithKanji } from "@/components/games/pageTitles";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { openTabOf, type Tab } from "@/lib/ui/tabs";
 import { xpDayKey } from "@/lib/xp/xpDay";
 
 export async function generateMetadata() {
-  return { title: titleWithKanji(await currentSpeaker(), "feed.title", "近況") };
+  return { title: titleWithKanji(await currentTranslations(), "feed.title", "近況") };
 }
 
 /* The reader's own stream, read once on each visit: never cached, never polled. */
@@ -34,10 +34,10 @@ export const dynamic = "force-dynamic";
  */
 export default async function FeedPage({ searchParams }: PageProps<"/feed">) {
   const asked = await searchParams;
-  const [say, member] = await Promise.all([currentSpeaker(), currentMemberRow()]);
+  const [say, member] = await Promise.all([currentTranslations(), currentMemberRow()]);
   const tabs: Tab[] = [
-    { key: FEED_TABS.mine, label: say.say("feed.tabMine"), kanji: FEED_KANJI[FEED_TABS.mine] },
-    { key: FEED_TABS.everyone, label: say.say("feed.tabEveryone"), kanji: FEED_KANJI[FEED_TABS.everyone] },
+    { key: FEED_TABS.mine, label: say("feed.tabMine"), kanji: FEED_KANJI[FEED_TABS.mine] },
+    { key: FEED_TABS.everyone, label: say("feed.tabEveryone"), kanji: FEED_KANJI[FEED_TABS.everyone] },
   ];
   const open = openTabOf(tabs, asked);
   if (open === null) notFound();
@@ -51,25 +51,25 @@ export default async function FeedPage({ searchParams }: PageProps<"/feed">) {
       ? []
       : await readMineFeed({ id: member.id, timeZone: member.timeZone, xp: member.xp, xpEverywhere: member.xpEverywhere }, now);
 
-  const beFirst = { label: say.say("feed.beFirst"), href: FEED_WAYS_IN.play, testId: "feed-be-first" };
-  const findBuddies = { label: say.say("feed.findBuddies"), href: FEED_WAYS_IN.buddies, testId: "feed-find-buddies" };
+  const beFirst = { label: say("feed.beFirst"), href: FEED_WAYS_IN.play, testId: "feed-be-first" };
+  const findBuddies = { label: say("feed.findBuddies"), href: FEED_WAYS_IN.buddies, testId: "feed-find-buddies" };
 
   return (
     <Page>
       <SiteHeader />
       <PageTitle
-        title={say.say("feed.title")}
+        title={say("feed.title")}
         kanji={FEED_KANJI.title}
-        lead={everyone ? say.say("feed.leadEveryone") : say.say("feed.lead")}
+        lead={everyone ? say("feed.leadEveryone") : say("feed.lead")}
       />
-      <Tabs tabs={tabs} active={open} base={FEED_PATH} label={say.say("feed.tabsLabel")} />
+      <Tabs tabs={tabs} active={open} base={FEED_PATH} label={say("feed.tabsLabel")} />
       <section className={`${PANEL_CLASS} flex flex-col gap-4`} data-testid="feed-panel" data-tab={open}>
         <FeedList
           days={feedDays(entries, zone)}
           today={xpDayKey(now, zone)}
           yesterday={xpDayKey(new Date(now.getTime() - DAY_MS), zone)}
           say={say}
-          empty={everyone ? say.say("feed.emptyEveryone") : say.say("feed.emptyMine")}
+          empty={everyone ? say("feed.emptyEveryone") : say("feed.emptyMine")}
           waysIn={everyone ? [beFirst] : [beFirst, findBuddies]}
         />
       </section>

@@ -12,7 +12,7 @@ import { PARTY_KINDS } from "@/lib/party/party.constants";
 import { MarbleChip } from "./MarbleChip";
 import { useKeptMancalaGame } from "./mancalaStore";
 import { mancalaWords, partyScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * A GAME OF MANCALA, WAITING IN MY GAMES. "Anything a person plays is kept
@@ -22,7 +22,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * a finished one has nothing left to come back to.
  */
 export function MancalaCard() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const MANCALA_COPY = mancalaWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);
   const [game] = useKeptMancalaGame();
@@ -32,7 +32,7 @@ export function MancalaCard() {
     <PartyTableCard thumb={variant} heading={PARTY_COPY.card} href={passAndPlayPath(variant)} resume={PARTY_COPY.resume} dataVariant={variant}>
       <GameName variant={variant} /> · {MANCALA_RULE_NAMES[game.ruleSet]} · {MANCALA_COPY.sowings(game.moves.length)} ·
       <MarbleChip player={game.toPlay} />
-      {say.say("party.toPlay", { name: partyPlayerName(game, game.toPlay, say) })}
+      {say("party.toPlay", { name: partyPlayerName(game, game.toPlay, say) })}
     </PartyTableCard>
   );
 }

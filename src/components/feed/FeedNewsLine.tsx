@@ -1,3 +1,4 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import Link from "@/components/ui/Link";
 import type { ReactNode } from "react";
 
@@ -13,7 +14,7 @@ import { entryPhrase, phraseParts } from "@/lib/feed/feedWords";
 import { bestTimeParts } from "@/lib/feed/siteNews";
 import { SITE_NEWS } from "@/lib/feed/siteNews.constants";
 import { matchPath, standingsPath } from "@/lib/gomoku/slugs";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { SolveTime } from "@/components/puzzles/SolveTime";
 import { PUZZLE_LEVEL_DISPLAY } from "@/lib/puzzles/puzzles.constants";
 import type { PuzzleLevel } from "@/lib/puzzles/puzzles.types";
@@ -28,8 +29,8 @@ import type { PuzzleLevel } from "@/lib/puzzles/puzzles.types";
  * the game itself, the ladder somebody now tops, the fastest times a solve
  * has just gone to the head of. No count of games is printed.
  */
-export function FeedNewsLine({ entry, say }: { entry: FeedNewsEntry | FeedAddedEntry; say: Speaker }) {
-  const parts = phraseParts(say.say(entryPhrase(entry)));
+export function FeedNewsLine({ entry, say }: { entry: FeedNewsEntry | FeedAddedEntry; say: Say }) {
+  const parts = phraseParts(say(entryPhrase(entry)));
   const variant = entry.kind === FEED_KINDS.news ? entry.variant : null;
   const onward = entry.kind === FEED_KINDS.news ? onwardOf(entry, say) : null;
   return (
@@ -61,20 +62,20 @@ export function FeedNewsLine({ entry, say }: { entry: FeedNewsEntry | FeedAddedE
 }
 
 /** Where a news line leads for more of what it tells. */
-function onwardOf(entry: FeedNewsEntry, say: Speaker): ReactNode {
+function onwardOf(entry: FeedNewsEntry, say: Say): ReactNode {
   if (entry.variant === null) return null;
   const link = (href: string, words: string) => (
     <Link href={href} className="underline underline-offset-4" data-testid="feed-open">
       {words}
     </Link>
   );
-  if (entry.news === SITE_NEWS.tookFirstPlace) return link(standingsPath(entry.variant), say.say("feed.seeLadder"));
-  if (entry.news === SITE_NEWS.bestTime) return link(standingsPath(entry.variant), say.say("feed.seeFastest"));
-  return entry.gameId === null ? null : link(matchPath(entry.variant, entry.gameId), say.say("feed.seeGame"));
+  if (entry.news === SITE_NEWS.tookFirstPlace) return link(standingsPath(entry.variant), say("feed.seeLadder"));
+  if (entry.news === SITE_NEWS.bestTime) return link(standingsPath(entry.variant), say("feed.seeFastest"));
+  return entry.gameId === null ? null : link(matchPath(entry.variant, entry.gameId), say("feed.seeGame"));
 }
 
-function person(who: FeedPerson, say: Speaker, testId: string): ReactNode {
-  return <PlayerName name={who.name} memberId={who.memberId} fallback={say.say("feed.somebody")} testId={testId} />;
+function person(who: FeedPerson, say: Say, testId: string): ReactNode {
+  return <PlayerName name={who.name} memberId={who.memberId} fallback={say("feed.somebody")} testId={testId} />;
 }
 
 /** A best time's board, in brackets after the game: "Number Place (9×9, hard)", never "Solitaire draw 1 easy". */
@@ -92,7 +93,7 @@ function boardWords(entry: FeedNewsEntry): string {
  * language's own table (`Speaker.listPieces`), the same on the server and in
  * the browser, so nothing here asks `Intl`.
  */
-function gamesList(variants: readonly string[], say: Speaker): ReactNode {
+function gamesList(variants: readonly string[], say: Say): ReactNode {
   return say.listPieces(variants.map((_, index) => index)).map((piece, index) => {
     if (typeof piece === "string") return <span key={index}>{piece}</span>;
     const variant = variants[piece] as string;
@@ -105,13 +106,13 @@ function gamesList(variants: readonly string[], say: Speaker): ReactNode {
   });
 }
 
-function slot(name: string, entry: FeedNewsEntry | FeedAddedEntry, say: Speaker): ReactNode {
+function slot(name: string, entry: FeedNewsEntry | FeedAddedEntry, say: Say): ReactNode {
   if (entry.kind === FEED_KINDS.added) return name === "games" ? gamesList(entry.variants, say) : null;
   switch (name) {
     case "who":
       return person(entry.who, say, "feed-who");
     case "other":
-      return entry.other === null ? say.say("feed.somebody") : person(entry.other, say, "feed-other");
+      return entry.other === null ? say("feed.somebody") : person(entry.other, say, "feed-other");
     case "game":
       return entry.variant === null ? null : <GameName variant={entry.variant} />;
     case "board":

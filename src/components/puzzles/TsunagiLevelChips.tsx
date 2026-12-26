@@ -1,8 +1,7 @@
 "use client";
 
 import { tsunagiMarks, tsunagiRole, type Challenge } from "@johnmorrisdotca/tsunagi";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import type { TsunagiSet } from "@/lib/puzzles/tsunagi/levels";
 
 import { LevelChips } from "./LevelChips";
@@ -17,7 +16,7 @@ import { readerName } from "./readerName";
  * (`TSUNAGI_CHIPS`) and its challenges, read from the package.
  */
 export function TsunagiLevelChips({ size, level, set = "classic", challenges }: { size: number; level: number; set?: TsunagiSet; challenges: readonly Challenge[] }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const words = tsunagiChips(say.locale);
   const role = tsunagiRole(size, level, set);
   return (

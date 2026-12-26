@@ -2,13 +2,13 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { BUTTON_BASE, BUTTON_QUIET } from "@/components/ui/ui.constants";
 
 /** Hides a finished game from your own public list, or shows it again. It still counts. */
 export function HideGameButton({ id, hidden }: { id: string; hidden: boolean }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   const router = useRouter();
   const [state, setState] = useState(hidden);
   const [busy, setBusy] = useState(false);
@@ -33,10 +33,10 @@ export function HideGameButton({ id, hidden }: { id: string; hidden: boolean }) 
       onClick={toggle}
       disabled={busy}
       className={`${BUTTON_BASE} ${BUTTON_QUIET} px-3 py-1 text-xs`}
-      title={say.say("replay.hideGameHint")}
+      title={say("replay.hideGameHint")}
       data-testid="hide-game"
     >
-      {say.say(state ? "replay.showOnList" : "replay.hideFromList")}
+      {say(state ? "replay.showOnList" : "replay.hideFromList")}
     </button>
   );
 }

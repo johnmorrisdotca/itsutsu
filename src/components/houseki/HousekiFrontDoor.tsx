@@ -17,7 +17,7 @@ import { housekiRulesPage } from "@/lib/houseki/housekiRulesPage";
 import type { HousekiKind } from "@/lib/houseki/houseki.types";
 import { backgroundPath, rulesPath, setUpPath } from "@/lib/gomoku/slugs";
 import { familyOf, familyPagePath } from "@/lib/gomoku/families";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { scopeOfGame } from "@/lib/points/ipScope";
 import { PlayButton } from "@/components/games/PlayButton";
 
@@ -37,7 +37,7 @@ import { HousekiOffer } from "./HousekiOffer";
  * its own, read at request time in its own `connection()`.
  */
 export async function HousekiFrontDoor({ kind }: { kind: HousekiKind }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const page = housekiRulesPage(kind, say);
   const spec = HOUSEKI_SPECS[kind];
   const family = familyOf(kind);
@@ -54,7 +54,7 @@ export async function HousekiFrontDoor({ kind }: { kind: HousekiKind }) {
           <div className="flex flex-col gap-4 sm:flex-row sm:items-start" data-testid="game-front-door" data-kind="houseki">
             <div className={`${GAME_PICTURE_BOX} flex flex-col gap-2`}>
               {/* eslint-disable-next-line @next/next/no-img-element -- a static screenshot with no need of optimisation */}
-              <img src={page.image} alt={say.say("houseki.door.picture", { title: name })} className="w-full rounded-xl border border-rule" data-testid="game-picture" />
+              <img src={page.image} alt={say("houseki.door.picture", { title: name })} className="w-full rounded-xl border border-rule" data-testid="game-picture" />
               {/* The one big Play, under the picture, as on every game's page: to the set-up, where a level, a lesson, the Daily or a free game is chosen. */}
               <Suspense fallback={<PlayButton href={setUpPath(kind)} />}>
                 <HousekiOffer kind={kind} />
@@ -66,13 +66,13 @@ export async function HousekiFrontDoor({ kind }: { kind: HousekiKind }) {
               </PageTitle>
               <p className="text-xs text-muted italic">{page.origin}</p>
               <span className="text-xs text-muted" data-testid="houseki-offered">
-                {say.say(spec.daily ? "houseki.door.offeredDaily" : "houseki.door.offered", { levels: say.number(levelsOf(kind)), lessons: say.number(spec.lessons) })}
+                {say(spec.daily ? "houseki.door.offeredDaily" : "houseki.door.offered", { levels: say.number(levelsOf(kind)), lessons: say.number(spec.lessons) })}
               </span>
             </div>
           </div>
           <section className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="game-object">
             <h2 className={SECTION_TITLE}>
-              <Paired en={say.say("rules.object")} kanji="目的" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
+              <Paired en={say("rules.object")} kanji="目的" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
             </h2>
             <ul className="flex list-disc flex-col gap-1.5 pl-5 text-sm leading-relaxed">
               {page.object.map((line) => (
@@ -81,7 +81,7 @@ export async function HousekiFrontDoor({ kind }: { kind: HousekiKind }) {
             </ul>
             <p className="pt-1 text-sm">
               <Link href={rulesPath(kind)} className="font-semibold underline-offset-2 hover:underline" data-testid="game-rules-link">
-                <Paired en={say.say("pset.front.fullRules", { title: name })} kanji="規則" kanjiClassName="" inReadersLanguage /> →
+                <Paired en={say("pset.front.fullRules", { title: name })} kanji="規則" kanjiClassName="" inReadersLanguage /> →
               </Link>
             </p>
           </section>
@@ -97,19 +97,19 @@ export async function HousekiFrontDoor({ kind }: { kind: HousekiKind }) {
 
           <nav className={`${PANEL_CLASS} flex flex-col gap-1 text-sm`} data-testid="game-facets">
             <h2 className={SECTION_TITLE}>
-              <Paired en={say.say("pset.front.moreHeading")} kanji="一覧" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
+              <Paired en={say("pset.front.moreHeading")} kanji="一覧" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
             </h2>
             <div className="-mx-2 flex flex-col">
               <Facet href={rulesPath(kind)}>
-                <Paired en={say.say("pset.front.rules")} kanji="規則" kanjiClassName="opacity-70" inReadersLanguage />
+                <Paired en={say("pset.front.rules")} kanji="規則" kanjiClassName="opacity-70" inReadersLanguage />
               </Facet>
               {family !== null ? (
                 <Facet href={familyPagePath(family)} testId="facet-family">
-                  <Paired en={say.say("puzzle.way.family")} kanji="同族" kanjiClassName="opacity-70" inReadersLanguage />
+                  <Paired en={say("puzzle.way.family")} kanji="同族" kanjiClassName="opacity-70" inReadersLanguage />
                 </Facet>
               ) : null}
               <Facet href={backgroundPath(kind)} testId="facet-background">
-                <Paired en={say.say("pset.front.background")} kanji="背景" kanjiClassName="opacity-70" inReadersLanguage />
+                <Paired en={say("pset.front.background")} kanji="背景" kanjiClassName="opacity-70" inReadersLanguage />
               </Facet>
             </div>
           </nav>

@@ -1,9 +1,11 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { Paired } from "@/components/i18n/Paired";
 import Link from "@/components/ui/Link";
 import { notFound } from "next/navigation";
 
 import { Applause } from "@/components/history/Applause";
 import { FavouriteStar } from "@/components/mine/FavouriteStar";
+import { sgfSettings } from "@/lib/record/sgf";
 import { GameReplay } from "@/components/history/GameReplay";
 import { playedHereStory } from "@/components/board/boardStory";
 import { BoardMasthead } from "@/components/board/BoardMasthead";
@@ -19,9 +21,8 @@ import { PlayerName } from "@/components/players/PlayerName";
 import { STONE_DISPLAY } from "@/lib/gomoku/gomoku.constants";
 import { pairedText, seatName, stoneName } from "@/lib/gomoku/seatWords";
 import { variantName } from "@/lib/gomoku/variantCopy";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
-import type { Speaker } from "@/lib/i18n/i18n";
-import { weave } from "@/lib/i18n/weave";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
+
 import { gamePath, historyPath, matchPath } from "@/lib/gomoku/slugs";
 import { fetchGameDetail } from "@/lib/history/gameHistory";
 import { GAME_RESULT_DISPLAY } from "@/lib/history/gameHistory.constants";
@@ -74,7 +75,7 @@ import { GameTrail } from "@/components/games/GameTrail";
 export async function FiledMatchPage({ id, move }: { id: string; move?: number }) {
   // The whole conversation, not the last thirty of it. This is the page it is
   // kept on, and a record that quietly begins in the middle is not a record.
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const game = await fetchGameDetail(id, { whole: true });
   if (game === null) notFound();
   if (move !== undefined && (!Number.isInteger(move) || move < 0 || move > game.moveCount)) {
@@ -269,7 +270,7 @@ function FiledMatch({
   match,
   starred,
 }: {
-  say: Speaker;
+  say: Say;
   /** Whether this reader starred the game, for one who played it; null for anybody else. */
   starred: boolean | null;
   game: GameDetail;
@@ -323,20 +324,20 @@ function FiledMatch({
       */}
       {/* Just the board's header: what this is and where it was played (`BoardMasthead`), drawn only in that mode. */}
       <div data-bare-only>
-        <BoardMasthead story={playedHereStory(game, { label: say.say("gamepages.gameReview"), kanji: say.pairsWithKanji ? "棋譜" : "" }, say)} />
+        <BoardMasthead story={playedHereStory(game, { label: say("gamepages.gameReview"), kanji: say.pairsWithKanji ? "棋譜" : "" }, say)} />
       </div>
       <div data-chrome className="contents">
       <PageTitle
         crumb={
           <GameTrail
             game={{ label: variantName(game.variant, say), href: gamePath(game.variant as RuleVariant) }}
-            steps={[{ label: say.say("gamepages.gameHistory"), href: historyPath(game.variant) }, { label: say.say("gamepages.game") }]}
+            steps={[{ label: say("gamepages.gameHistory"), href: historyPath(game.variant) }, { label: say("gamepages.game") }]}
           />
         }
         title={
           <>
             <PlayerName name={game.blackName} memberId={game.blackMemberId} fallback={seatName(say, "one")} linkable={named} />
-            <span className="px-1 text-muted">{say.say("replay.vs")}</span>
+            <span className="px-1 text-muted">{say("replay.vs")}</span>
             <PlayerName name={game.whiteName} memberId={game.whiteMemberId} fallback={seatName(say, "two")} linkable={named} />
           </>
         }
@@ -348,10 +349,10 @@ function FiledMatch({
               mismatched; it printed the server's zone as though it were the
               reader's, which in production is UTC for everybody.
             */}
-            {weave(say.say("gamepages.started"), { when: <LocalTime at={game.playedAt} /> })}
+            {say.rich("gamepages.started", { when: () => <LocalTime at={game.playedAt} /> })}
             {game.lastMoveAt !== null ? (
               <>
-                {" "}· {weave(say.say("gamepages.finishedAt"), { when: <LocalTime at={game.lastMoveAt} /> })}
+                {" "}· {say.rich("gamepages.finishedAt", { when: () => <LocalTime at={game.lastMoveAt!} /> })}
               </>
             ) : null}{" "}
             ·{" "}
@@ -359,7 +360,7 @@ function FiledMatch({
             <GameName variant={game.variant} />{" "}
             · <ResultMark kind={seatResult(game.result, null, result.label, say).mark} className="mr-1" />
             <Paired en={result.label} kanji={result.kanji} kanjiClassName="" />
-            {!game.rated ? <span className="ml-2 rounded-full border border-rule px-2 py-0.5 text-xs">{say.say("gamepages.friendlyUnrated")}</span> : null}
+            {!game.rated ? <span className="ml-2 rounded-full border border-rule px-2 py-0.5 text-xs">{say("gamepages.friendlyUnrated")}</span> : null}
           </>
         }
         aside={
@@ -388,13 +389,13 @@ function FiledMatch({
             {againIn !== null ? (
               <ChallengeButton
                 rematch={game.id}
-                label={say.say("gamepages.playAgainAs", { colour: pairedText(say, stoneName(say, againIn), STONE_DISPLAY[againIn].kanji) })}
+                label={say("gamepages.playAgainAs", { colour: pairedText(say, stoneName(say, againIn), STONE_DISPLAY[againIn].kanji) })}
                 strong
               />
             ) : null}
             {seated ? <HideGameButton id={game.id} hidden={hidden} /> : null}
             <Link href={historyPath(game.variant)} className="text-sm underline underline-offset-4">
-              {say.say("gamepages.backToHistory")}
+              {say("gamepages.backToHistory")}
             </Link>
           </span>
         }
@@ -427,9 +428,9 @@ function FiledMatch({
           data-testid="record-unrated"
         >
           <span className="font-semibold">
-            {say.sentence(say.pairsWithKanji ? `${say.say(RATING_REFUSAL_DISPLAY[refusal].filed)} ${RATING_REFUSAL_DISPLAY[refusal].kanji}` : say.say(RATING_REFUSAL_DISPLAY[refusal].filed))}
+            {say.sentence(say.pairsWithKanji ? `${say(RATING_REFUSAL_DISPLAY[refusal].filed)} ${RATING_REFUSAL_DISPLAY[refusal].kanji}` : say(RATING_REFUSAL_DISPLAY[refusal].filed))}
           </span>{" "}
-          {say.say(RATING_REFUSAL_DISPLAY[refusal].sentence)}
+          {say(RATING_REFUSAL_DISPLAY[refusal].sentence)}
         </p>
       ) : null}
 
@@ -451,12 +452,13 @@ function FiledMatch({
         seated={seated}
         // A game played here, so it may be taken away as a file — see `SgfDownload`.
         offerSgf
+        sgfSettings={sgfSettings(game)}
         // And as one picture of every position, drawn in the browser — see `GameMosaic`.
         offerMosaic
         overlay={card === null ? null : <ResultCard {...card} />}
         savesToAccount={hasAccount}
         movesShown={movesShown}
-        story={playedHereStory(game, { label: say.say("gamepages.gameReview"), kanji: say.pairsWithKanji ? "棋譜" : "" }, say)}
+        story={playedHereStory(game, { label: say("gamepages.gameReview"), kanji: say.pairsWithKanji ? "棋譜" : "" }, say)}
       />
       </MoveFormatProvider>
 

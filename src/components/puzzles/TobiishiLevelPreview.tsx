@@ -1,7 +1,6 @@
 "use client";
 
-import { phraseWith } from "@/components/i18n/phraseWith";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { SET_UP_PREVIEW_BOX, SET_UP_PREVIEW_CAPTION } from "@/components/live/live.constants";
 import { tobiishiLevelCount } from "@/lib/puzzles/tobiishi/levelCounts";
 import { tobiishiCodeOf, tobiishiGoalOf, tobiishiPackOf, tobiishiRefOf } from "@/lib/puzzles/tobiishi/levels";
@@ -31,7 +30,7 @@ export function TobiishiLevelPreview({
   /** The member's best solve of it, which its time opens; null for a solve kept only in this browser. */
   solveId?: string | null;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const solved = best !== undefined;
   const ref = tobiishiRefOf(size, level);
   if (ref === null) return null;
@@ -44,8 +43,13 @@ export function TobiishiLevelPreview({
         <TobiishiStill key={`${size}-${level}-${solved ? "solved" : "dealt"}`} code={code} solved={solved} testId="tobiishi-preview-board" />
       </div>
       <figcaption className={SET_UP_PREVIEW_CAPTION} data-testid="tobiishi-preview-caption">
-        {phraseWith(say.say(solved ? "pmaze.preview.tobiishiSolved" : "pmaze.preview.tobiishiOpen", { level: String(level), count: String(tobiishiLevelCount(size)), size: tobiishiJumpsWord(size, say), board: say.pairName(pack.en, pack.ja).text, goal: say.pairName(goal.en, goal.ja).text }), {
-          time: solved ? <SolveTime kind="tobiishi" solveId={solveId} elapsedMs={best} mine testId="tobiishi-preview-best" /> : null,
+        {say.rich(solved ? "pmaze.preview.tobiishiSolved" : "pmaze.preview.tobiishiOpen", {
+          level: String(level),
+          count: String(tobiishiLevelCount(size)),
+          size: tobiishiJumpsWord(size, say),
+          board: say.pairName(pack.en, pack.ja).text,
+          goal: say.pairName(goal.en, goal.ja).text,
+          time: () => solved ? <SolveTime kind="tobiishi" solveId={solveId} elapsedMs={best} mine testId="tobiishi-preview-best" /> : null
         })}
       </figcaption>
     </figure>

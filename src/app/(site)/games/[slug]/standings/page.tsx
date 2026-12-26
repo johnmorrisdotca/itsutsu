@@ -13,7 +13,7 @@ import { siblingsOf } from "@/lib/gomoku/families";
 import { gamePath, historyPath, playPath, rulesPath, standingsPath, variantFor } from "@/lib/gomoku/slugs";
 import { puzzleForAddress } from "@/lib/catalogue/settingAddress";
 import { PuzzleStandingsPage } from "@/components/puzzles/PuzzleStandingsPage";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 import { titleWithKanji } from "@/components/games/pageTitles";
 import { pairedText } from "@/lib/gomoku/seatWords";
 import { variantCopy } from "@/lib/gomoku/variantCopy";
@@ -31,7 +31,7 @@ import { GameTrail } from "@/components/games/GameTrail";
 import { currentTestModeReader } from "@/lib/testMode/testMode";
 
 export async function generateMetadata() {
-  return { title: titleWithKanji(await currentSpeaker(), "gamepages.leaderboard", "番付") };
+  return { title: titleWithKanji(await currentTranslations(), "gamepages.leaderboard", "番付") };
 }
 
 // The ladder is read from the database on every request, never at build time.
@@ -56,7 +56,7 @@ async function GameChampionsPage({ params, searchParams }: PageProps<"/games/[sl
   if (puzzle !== null) return <PuzzleStandingsPage kind={puzzle} />;
   const variant = variantFor(slug);
   if (variant === null) notFound();
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const copy = variantCopy(variant, say.locale);
   const siblings = siblingsOf(variant);
   const testMode = await currentTestModeReader();
@@ -126,18 +126,18 @@ async function GameChampionsPage({ params, searchParams }: PageProps<"/games/[sl
       <PageTitle
         title={copy.label}
         kanji={copy.kanji}
-        crumb={<GameTrail game={{ label: gameNameFor(variant, say), href: gamePath(variant) }} steps={[{ label: say.say("gamepages.leaderboard") }]} />}
+        crumb={<GameTrail game={{ label: gameNameFor(variant, say), href: gamePath(variant) }} steps={[{ label: say("gamepages.leaderboard") }]} />}
       >
         <p className="text-sm font-medium">{copy.tagline}</p>
         <p className="flex flex-wrap gap-x-3 text-xs">
-          <Link href={rulesPath(variant)} className="text-muted underline-offset-2 hover:underline">{say.say("gamepages.linkRules")}</Link>
-          <Link href={historyPath(variant)} className="text-muted underline-offset-2 hover:underline">{say.say("gamepages.linkHistory")}</Link>
-          <Link href={gamePath(variant)} className="text-muted underline-offset-2 hover:underline">{say.say("gamepages.linkGame")}</Link>
+          <Link href={rulesPath(variant)} className="text-muted underline-offset-2 hover:underline">{say("gamepages.linkRules")}</Link>
+          <Link href={historyPath(variant)} className="text-muted underline-offset-2 hover:underline">{say("gamepages.linkHistory")}</Link>
+          <Link href={gamePath(variant)} className="text-muted underline-offset-2 hover:underline">{say("gamepages.linkGame")}</Link>
         </p>
       </PageTitle>
       <section className={`${PANEL_CLASS} flex flex-col gap-4`} data-testid="game-champions">
         <p className="text-sm text-muted">
-          {say.say("gamepages.eloNote", { game: gameNameFor(variant, say) })}
+          {say("gamepages.eloNote", { game: gameNameFor(variant, say) })}
         </p>
         {/*
           THE TABLE IS DRAWN EITHER WAY. It used to be replaced by a sentence
@@ -146,14 +146,14 @@ async function GameChampionsPage({ params, searchParams }: PageProps<"/games/[sl
           yet... and that's a change to have a link saying - be the first to
           play!" See Show The Data, Not The Way To It in AGENTS.md.
         */}
-        <StandingsTable say={say} standings={standings} game={variant} ip={ip} actions={reader.hasAccount ? actionsFor : undefined} actionsLabel={say.say("gamepages.ask")} />
+        <StandingsTable say={say} standings={standings} game={variant} ip={ip} actions={reader.hasAccount ? actionsFor : undefined} actionsLabel={say("gamepages.ask")} />
         {standings.length === 0 ? (
           <p className="flex flex-wrap items-baseline gap-x-2 text-sm" data-testid="standings-empty">
             <span className="text-muted">
-              {say.say("gamepages.noRatedGames", { game: gameNameFor(variant, say) })}
+              {say("gamepages.noRatedGames", { game: gameNameFor(variant, say) })}
             </span>
             <Link href={playPath(variant)} className="font-semibold underline-offset-2 hover:underline" data-testid="standings-be-first">
-              {say.say("gamepages.beFirst", { game: gameNameFor(variant, say) })}
+              {say("gamepages.beFirst", { game: gameNameFor(variant, say) })}
             </Link>
           </p>
         ) : null}
@@ -175,7 +175,7 @@ async function GameChampionsPage({ params, searchParams }: PageProps<"/games/[sl
         */}
         <section className="flex flex-col gap-3" data-testid="computer-standings">
             <h2 className={`flex items-baseline gap-2 ${SECTION_TITLE}`}>
-              {say.say("gamepages.againstBots")}
+              {say("gamepages.againstBots")}
               {say.pairsWithKanji ? <span className="font-mincho text-[0.8rem] font-normal tracking-normal"> コンピュータ</span> : null}
             </h2>
             <p className="text-xs text-muted">
@@ -187,7 +187,7 @@ async function GameChampionsPage({ params, searchParams }: PageProps<"/games/[sl
                 the grade order as a result would be reporting a plan rather
                 than what happened.
               */}
-              {say.say("gamepages.botLadderNote")}
+              {say("gamepages.botLadderNote")}
             </p>
           <StandingsTable
             say={say}
@@ -197,22 +197,22 @@ async function GameChampionsPage({ params, searchParams }: PageProps<"/games/[sl
             pool="computer"
             testId="computer-standings-table"
             actions={reader.hasAccount ? actionsFor : undefined}
-            actionsLabel={say.say("gamepages.ask")}
+            actionsLabel={say("gamepages.ask")}
           />
           {againstComputers.length === 0 ? (
             <p className="flex flex-wrap items-baseline gap-x-2 text-sm" data-testid="computer-standings-empty">
               <span className="text-muted">
-                {say.say("gamepages.noBotGames", { game: gameNameFor(variant, say) })}
+                {say("gamepages.noBotGames", { game: gameNameFor(variant, say) })}
               </span>
               <Link href={playPath(variant)} className="font-semibold underline-offset-2 hover:underline">
-                {say.say("gamepages.playOne")}
+                {say("gamepages.playOne")}
               </Link>
             </p>
           ) : null}
         </section>
         {siblings !== null && siblings.games.length > 0 ? (
           <p className="flex flex-wrap items-baseline gap-x-3 gap-y-1 pt-2 text-xs text-muted" data-testid="sibling-champions">
-            <span>{say.say("gamepages.alsoIn", { family: pairedText(say, siblings.family.title, siblings.family.kanji) })}</span>
+            <span>{say("gamepages.alsoIn", { family: pairedText(say, siblings.family.title, siblings.family.kanji) })}</span>
             {siblings.games.map((game) => (
               <Link key={game} href={standingsPath(game)} className="underline-offset-2 hover:underline">
                 {gameNameFor(game, say)}

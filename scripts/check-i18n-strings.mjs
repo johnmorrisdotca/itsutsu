@@ -3,8 +3,8 @@
  * ENGLISH TYPED OUTSIDE THE PHRASE TABLE.
  *
  * The owner, 2026-10-06: "we should make sure all apps are EN/JP support." Every
- * word a member reads has to come from `PHRASES` (`src/lib/i18n/`) through a
- * `Speaker`, or from a table of copy per language that sits beside the data it
+ * word a member reads has to come from `messages/<language>/<topic>.json` through
+ * next-intl, or from a table of copy per language that sits beside the data it
  * describes. This is what keeps that true: a new sentence typed straight into
  * a component fails the build, so the site cannot grow English faster than it
  * is translated. Ported from UmaKuma's `check-i18n-strings.mjs`, where it
@@ -47,11 +47,11 @@
  *                    with an "en-US", an "en-GB", `undefined` or nothing. Node and a
  *                    browser spell a date and a number differently, so a page drawn by
  *                    both is a hydration fault, and a locale typed here is one reader's.
- *                    A date is `Speaker.day` or `ui/when.ts`, a number `Speaker.number`.
+ *                    A date is `Say.day` or `ui/when.ts`, a number `Say.number`.
  *   5. `plural`      a count made plural by hand: `n === 1 ? "game" : "games"`,
  *                    `n === 1 ? "" : "s"`, `+ "s"`. Japanese has no plural but counts
  *                    with a counter word (3局, 5人, 2回), so the count is a phrase with
- *                    `{count}` in two forms and `Speaker.count` picks one.
+ *                    an ICU plural selecting its wording by `quantity`.
  *   6. `no-locale`   `countText(n)` with no locale: the figure is marked in English.
  *                    English and Japanese mark thousands alike, so nothing is wrong on
  *                    the page yet; the locale is what a third language will need.
@@ -86,7 +86,7 @@ export const PENDING_PATHS = [];
 
 /** Whole subtrees this gate never looks inside, each with why. */
 export const EXCLUDED_PATHS = [
-  ["src/lib/i18n", "the phrase catalogue and the dictionaries are where the words are kept"],
+  ["src/lib/i18n", "language names, format tables, copy overlays and the review sheets"],
   ["src/app/(site)/admin", "the operator's own pages: English by decision, read by one person (UmaKuma keeps its admin the same way)"],
   ["src/components/admin", "the operator's own pages, as src/app/(site)/admin"],
   ["src/app/api/admin", "the operator's own routes, as src/app/(site)/admin"],
@@ -169,26 +169,26 @@ export const ALLOWED_FILES = new Map([
   ["src/lib/bots/bots.constants.ts", "the English half of the computer players' bios; the Japanese is bots.ja.constants.ts, held by gameCopyJa.coverage.test.ts"],
   ["src/lib/bots/botNames.ts", "country names that key a flag lookup, the same strings a member types into their profile: names, not sentences"],
   ["src/lib/catalogue/openSource.ts", "the names of this site's own open-source packages (Narabe, Kazu, Hitotsu…): names, not sentences"],
-  ["src/lib/pieces/pieceColours.ts", "colour names, each an English label beside its own kanji (深紅, 朱, 琥珀…), which a Japanese reader is shown instead of the label (Speaker.pairName); and the one CSS gradient string"],
+  ["src/lib/pieces/pieceColours.ts", "colour names, each an English label beside its own kanji (深紅, 朱, 琥珀…), which a Japanese reader is shown instead of the label (Say.pairName); and the one CSS gradient string"],
   ["src/lib/catalogue/gameSettings.ts", "language and word-list names, each an English label beside its own name in Japanese (英語, 仏語, 独語, かな, 日常, ポップ) that a Japanese reader is shown instead"],
   ["src/lib/catalogue/gamesTabs.ts", "the catalogue's tab names, each an English label beside its own kanji (学び, 名局, 賽) that a Japanese reader is shown instead"],
-  ["src/lib/clock/clockNames.constants.ts", "the preset clocks' names, each an English label beside its own kanji (無制限, 早碁, 速碁, 持ち時間) that a Japanese reader is shown instead (Speaker.pairName); each description is a phrase"],
-  ["src/lib/rating/ratingNames.constants.ts", "the rating tiers' and pools' names, each an English label beside its own kanji (未定, 仮, 確定, 対人, 対コンピュータ, 総合) that a Japanese reader is shown instead (Speaker.pairName); each note is a phrase"],
+  ["src/lib/clock/clockNames.constants.ts", "the preset clocks' names, each an English label beside its own kanji (無制限, 早碁, 速碁, 持ち時間) that a Japanese reader is shown instead (Say.pairName); each description is a phrase"],
+  ["src/lib/rating/ratingNames.constants.ts", "the rating tiers' and pools' names, each an English label beside its own kanji (未定, 仮, 確定, 対人, 対コンピュータ, 総合) that a Japanese reader is shown instead (Say.pairName); each note is a phrase"],
   ["src/lib/rating/directory.sort.ts", "a sort spec's column labels and the name of the thing sorted, which `paging.ts` only checks are not empty and a sort button's English aria text reads; the visible headings are the table's own"],
   ["src/lib/rating/ladder.sort.ts", "a sort spec's column labels and the name of the thing sorted, as directory.sort.ts, and a note to the developer on why a column has no index"],
   ["src/lib/history/gameHistory.sort.ts", "a sort spec's column labels and the name of the thing sorted, as directory.sort.ts, and a note to the developer on why a column has no index"],
   ["src/lib/history/myFinished.sort.ts", "a sort spec's column label and the name of the thing sorted, as directory.sort.ts"],
-  ["src/lib/gomoku/gomoku.constants.ts", "the colours', first moves', obstacle layouts', board sizes' and draw limits' names, each an English label beside its own kanji (黒, 黒先, 平盤, 十五路…) that a Japanese reader is shown instead (Speaker.pairName); what each does is a phrase"],
-  ["src/lib/gomoku/advantage.constants.ts", "the advantage panel's names, each an English label beside its own kanji (石数, 互角, 必勝…) that a Japanese reader is shown instead (Speaker.pairName); every explanation is a phrase"],
-  ["src/lib/gomoku/headStartNames.constants.ts", "a head start's names, each an English label beside its own kanji (先手, 置き石, 駒落ち) that a Japanese reader is shown instead (Speaker.pairName); every description, source and count is a phrase"],
-  ["src/lib/gomoku/catalogueViewNames.constants.ts", "the catalogue's three views' names, each an English label beside its own kanji (系統, 一覧, 全種目) that a Japanese reader is shown instead (Speaker.pairName)"],
+  ["src/lib/gomoku/gomoku.constants.ts", "the colours', first moves', obstacle layouts', board sizes' and draw limits' names, each an English label beside its own kanji (黒, 黒先, 平盤, 十五路…) that a Japanese reader is shown instead (Say.pairName); what each does is a phrase"],
+  ["src/lib/gomoku/advantage.constants.ts", "the advantage panel's names, each an English label beside its own kanji (石数, 互角, 必勝…) that a Japanese reader is shown instead (Say.pairName); every explanation is a phrase"],
+  ["src/lib/gomoku/headStartNames.constants.ts", "a head start's names, each an English label beside its own kanji (先手, 置き石, 駒落ち) that a Japanese reader is shown instead (Say.pairName); every description, source and count is a phrase"],
+  ["src/lib/gomoku/catalogueViewNames.constants.ts", "the catalogue's three views' names, each an English label beside its own kanji (系統, 一覧, 全種目) that a Japanese reader is shown instead (Say.pairName)"],
   ["src/lib/gomoku/analysis.constants.ts", "the English half of the threat reading's words; the Japanese is analysis.ja.constants.ts, read through analysisCopy.ts. The measured ladder's fingerprint hashes this file (ladderFingerprint.ts), so it is never edited to translate it"],
   ["src/lib/record/sgf.ts", "the text written INTO a downloaded SGF file: the format's own property values (Draw, Void) and the comments other programs read, in English like the format; the button that offers it is a phrase (record.downloadSgf)"],
   ["src/lib/record/sgf.constants.ts", "the SGF format's game-type names (Go, Othello, Hex, Freestyle, Standard, Renju…) and the developer's notes on why a game has no SGF number, never drawn on a page; the rules comment is written into the file in English like the format"],
   ["src/lib/record/pdn.ts", "the text written INTO a downloaded PDN file: the format's own tag names (Event, Site, Date, White, Black, Result, GameType) and the comment other programs read, in English like the format; the button that offers it is a phrase (record.downloadPdn)"],
-  ["src/lib/history/gameHistory.constants.ts", "the finished game's results', outcomes' and verdicts' names, each an English label beside its own kanji (黒勝, 勝, 会心…) that a Japanese reader is shown instead (Speaker.pairName); the filters' words are phrases"],
-  ["src/lib/history/retentionNames.constants.ts", "how long a finished game stays on a list: each an English label beside its own kanji (無期限, 一週間…) that a Japanese reader is shown instead (Speaker.pairName)"],
-  ["src/components/history/resultNames.constants.ts", "the result card's headlines, each an English label beside its own kanji (勝ち, 負け, 引き分け) that a Japanese reader is shown instead (Speaker.pairName)"],
+  ["src/lib/history/gameHistory.constants.ts", "the finished game's results', outcomes' and verdicts' names, each an English label beside its own kanji (黒勝, 勝, 会心…) that a Japanese reader is shown instead (Say.pairName); the filters' words are phrases"],
+  ["src/lib/history/retentionNames.constants.ts", "how long a finished game stays on a list: each an English label beside its own kanji (無期限, 一週間…) that a Japanese reader is shown instead (Say.pairName)"],
+  ["src/components/history/resultNames.constants.ts", "the result card's headlines, each an English label beside its own kanji (勝ち, 負け, 引き分け) that a Japanese reader is shown instead (Say.pairName)"],
   ["src/lib/history/forfeitRows.ts", "the operator's repair tool for a game row written by a timeout: the reasons it gives for refusing a row are printed by its runner to whoever runs it, never drawn on a page"],
   ["src/components/board/Board.constants.ts", "the boards' paint: CSS gradients, class lists and sizes; the name of each surface, felt, stone set and view is a phrase (boardNames.ts)"],
   ["src/components/board/boardPaint.ts", "CSS for a swatch of a board's surface, never read as words"],
@@ -210,7 +210,7 @@ export const ALLOWED_FILES = new Map([
   ["src/lib/puzzles/hitofude/hitofude.constants.ts", "the English half of Hitofude's words (tagline, origin, rules, sizes); the Japanese is puzzles.ja.hitofude.constants.ts, held by puzzles.coverage.test.ts"],
   ["src/lib/puzzles/pencil/pencil.constants.ts", "the English half of the pencil puzzles' lines under the board; the Japanese is puzzles.ja.pencil.constants.ts, held by puzzleCopyTables.coverage.test.ts"],
   ["src/lib/puzzles/jirai/jirai.constants.ts", "the English half of Jirai's levels, neighbours and size names; the Japanese is puzzles.ja.levels.constants.ts, held by puzzleCopyTables.coverage.test.ts"],
-  ["src/lib/puzzles/meikyuu/look.constants.ts", "the English half of Meikyuu's colour chooser, with each colour's name beside its own kanji, which a Japanese reader is shown instead (Speaker.pairName); the Japanese is puzzles.ja.misc.constants.ts, held by puzzleCopyTables.coverage.test.ts"],
+  ["src/lib/puzzles/meikyuu/look.constants.ts", "the English half of Meikyuu's colour chooser, with each colour's name beside its own kanji, which a Japanese reader is shown instead (Say.pairName); the Japanese is puzzles.ja.misc.constants.ts, held by puzzleCopyTables.coverage.test.ts"],
   ["src/lib/puzzles/kumimoji/wallpaper.constants.ts", "the English half of Kumimoji's wallpaper words; the Japanese is puzzles.ja.misc.constants.ts, held by puzzleCopyTables.coverage.test.ts"],
   ["src/lib/puzzles/kumimoji/shots.constants.ts", "the English half of the captions of Kumimoji's pictures; the Japanese is puzzles.ja.misc.constants.ts, held by puzzleCopyTables.coverage.test.ts"],
   ["src/lib/puzzles/gomoji/wordStyles.ts", "the English half of the three ways a Gomoji grid is drawn, a name and a sentence each; the Japanese is puzzles.ja.misc.constants.ts, held by puzzleCopyTables.coverage.test.ts"],
@@ -226,7 +226,7 @@ export const ALLOWED_FILES = new Map([
   ["src/components/puzzles/mahjong.constants.ts", "the English half of Mahjong Solitaire's lines under the board; the Japanese is puzzles.ja.cards.constants.ts, laid over it by cardWords.ts. The pictures' stamp hashes this file, so it is never edited to translate it"],
   ["src/components/puzzles/kumimoji.constants.ts", "Tailwind class lists the scanner reads as words; no sentence is in it. The pictures' stamp hashes this file"],
   ["src/components/puzzles/paint.constants.ts", "CSS gradients, selectors and a developer's width reason, which read as words to the scanner; never drawn as text"],
-  ["src/lib/houseki/housekiCopy.ts", "the five Houseki games' English names (Falling Triplets, Colour Chains, Stone Collapse, Gem Swap, Magnetic Blocks), each beside its own kanji (HOUSEKI_KANJI) that a Japanese reader is shown instead (Speaker.pairName); every sentence about a game is a phrase"],
+  ["src/lib/houseki/housekiCopy.ts", "the five Houseki games' English names (Falling Triplets, Colour Chains, Stone Collapse, Gem Swap, Magnetic Blocks), each beside its own kanji (HOUSEKI_KANJI) that a Japanese reader is shown instead (Say.pairName); every sentence about a game is a phrase"],
   /*
    * THE PARTY, CARD AND CASUAL GAMES' ENGLISH HALVES (ENJA-08), as the games' and the puzzles' above: each is a table of English
    * beside a Japanese overlay of the same shape (`copyTable.ts`, read through `partyTable`) under src/lib/i18n/dictionaries/party.ja.*.
@@ -818,8 +818,8 @@ function main() {
       for (const v of list.sort((a, b) => a.line - b.line)) console.error(`  ${v.line}: [${v.kind}] ${v.snippet.trim().slice(0, 120)}`);
     }
     console.error(
-      "\nMove this text into PHRASES (src/lib/i18n/phrases.<area>.constants.ts) with its Japanese in the dictionaries, and read it\n" +
-        "with speaker.say(key). A name, a brand or a code is an allowance in ALLOWED_TERMS or ALLOWED_FILES in this script, with a reason.\n" +
+      "\nMove this text into messages/en/<topic>.json and its Japanese into messages/ja/<topic>.json, and read it\n" +
+        "with the next-intl translator. A name, a brand or a code is an allowance in ALLOWED_TERMS or ALLOWED_FILES in this script, with a reason.\n" +
         "Do not add the path to PENDING_PATHS: that list only shrinks.",
     );
   }

@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { useTranslations } from "next-intl";
+import type { Translator } from "@/lib/i18n/messages.types";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG, SECTION_HEADING } from "@/components/ui/ui.constants";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import { WORD_STYLES } from "@/lib/puzzles/gomoji/wordStyles";
@@ -124,7 +124,7 @@ function GuideRow({ example, name, children }: { example: ReactNode; name?: stri
  * a press outside it, and closing leaves the game exactly as it was.
  */
 export function WordMarksHelp({ kana }: { kana: boolean }) {
-  const say = useSpeaker();
+  const say: Translator = useTranslations();
   const hydrated = useHydrated();
   const [open, setOpen] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
@@ -140,7 +140,7 @@ export function WordMarksHelp({ kana }: { kana: boolean }) {
   const keys = kana ? KANA_KEYS : LETTER_KEYS;
   // The miss is black on a stone and dark grey on a tile (`WORD_STONE_LOOK`, `WORD_TILE_MARK`): the guide names it as it is drawn in the style chosen.
   const { style } = useWordStyle();
-  const nameOf = (row: Row) => say.say(row.mark === "miss" && style === WORD_STYLES.tiles ? "pword.help.greyName" : row.name);
+  const nameOf = (row: Row) => say(row.mark === "miss" && style === WORD_STYLES.tiles ? "pword.help.greyName" : row.name);
   return (
     <>
       <button
@@ -148,7 +148,7 @@ export function WordMarksHelp({ kana }: { kana: boolean }) {
         onClick={() => setOpen(true)}
         className={`${BUTTON_BASE} ${BUTTON_QUIET} gap-2 rounded-full px-3 py-1 text-sm whitespace-nowrap`}
         aria-haspopup="dialog"
-        aria-label={say.say("pword.help.openLong")}
+        aria-label={say("pword.help.openLong")}
         data-testid="word-help-open"
         data-word-help="open"
         {...readyMark(hydrated)}
@@ -156,7 +156,7 @@ export function WordMarksHelp({ kana }: { kana: boolean }) {
         <span className="flex size-5 items-center justify-center rounded-full bg-ink text-xs font-bold text-paper" aria-hidden="true">
           ?
         </span>
-        {say.say("pword.help.open")}
+        {say("pword.help.open")}
       </button>
       {open ? (
         <dialog
@@ -173,58 +173,58 @@ export function WordMarksHelp({ kana }: { kana: boolean }) {
           <div className="flex flex-col gap-5">
             <div className="flex items-start justify-between gap-3">
               <h2 id="word-help-title" className={SECTION_HEADING}>
-                {say.say("pword.help.title")}
+                {say("pword.help.title")}
               </h2>
               <button
                 type="button"
                 onClick={() => setOpen(false)}
                 className="-mt-1 -mr-1 flex size-11 shrink-0 items-center justify-center rounded-full text-2xl leading-none text-muted hover:text-ink focus-visible:ring-2 focus-visible:ring-moss"
-                aria-label={say.say("pword.help.close")}
+                aria-label={say("pword.help.close")}
                 data-testid="word-help-close"
               >
                 ×
               </button>
             </div>
             <section className="flex flex-col gap-3" data-testid="word-help-board">
-              <h3 className="text-base font-semibold">{say.say("pword.help.board")}</h3>
-              <p className="text-sm text-muted">{say.say(kana ? "pword.help.boardKana" : "pword.help.boardLetters")}</p>
+              <h3 className="text-base font-semibold">{say("pword.help.board")}</h3>
+              <p className="text-sm text-muted">{say(kana ? "pword.help.boardKana" : "pword.help.boardLetters")}</p>
               {kana ? (
                 <p className="text-sm text-muted" data-testid="word-help-tap">
-                  {say.say("pword.help.tapGuess")}
+                  {say("pword.help.tapGuess")}
                 </p>
               ) : null}
               <ul className="flex flex-col gap-3">
                 {rows.map((row) => (
                   <GuideRow key={row.mark} example={<MarkExample mark={row.mark} letter={row.letter} />} name={nameOf(row)}>
-                    {say.say(row.says)}
+                    {say(row.says)}
                   </GuideRow>
                 ))}
               </ul>
             </section>
             {kana ? (
               <section className="flex flex-col gap-3" data-testid="word-help-arrows">
-                <h3 className="text-base font-semibold">{say.say("pword.help.arrows")}</h3>
-                <p className="text-sm text-muted">{say.say("pword.help.arrowsLead")}</p>
+                <h3 className="text-base font-semibold">{say("pword.help.arrows")}</h3>
+                <p className="text-sm text-muted">{say("pword.help.arrowsLead")}</p>
                 <ul className="flex flex-col gap-3">
                   {ARROW_ROWS.map((row) => (
-                    <GuideRow key={row.arrow} example={<MarkExample mark={row.mark} letter={row.letter} arrow={row.arrow} />} name={say.say(row.name)}>
-                      {say.say(row.says)}
+                    <GuideRow key={row.arrow} example={<MarkExample mark={row.mark} letter={row.letter} arrow={row.arrow} />} name={say(row.name)}>
+                      {say(row.says)}
                     </GuideRow>
                   ))}
                 </ul>
               </section>
             ) : null}
             <section className="flex flex-col gap-3" data-testid="word-help-keyboard">
-              <h3 className="text-base font-semibold">{say.say("pword.help.keyboard")}</h3>
-              <p className="text-sm text-muted">{say.say("pword.help.keyboardLead")}</p>
+              <h3 className="text-base font-semibold">{say("pword.help.keyboard")}</h3>
+              <p className="text-sm text-muted">{say("pword.help.keyboardLead")}</p>
               <ul className="flex flex-col gap-3">
                 {keys.map((key) => (
-                  <GuideRow key={key.says} example={<KeyExample mark={key.mark} letter={key.letter} />} name={say.say(key.name)}>
-                    {say.say(key.says)}
+                  <GuideRow key={key.says} example={<KeyExample mark={key.mark} letter={key.letter} />} name={say(key.name)}>
+                    {say(key.says)}
                   </GuideRow>
                 ))}
                 <GuideRow
-                  name={say.say("pword.help.keyRingName")}
+                  name={say("pword.help.keyRingName")}
                   example={
                     <span className={`${WORD_KEY} ${WORD_KEY_PLAIN} ${WORD_KEY_TYPED} relative !min-h-12 w-12 flex-none text-lg normal-case`} aria-hidden="true">
                       {kana ? "か" : "E"}
@@ -232,12 +232,12 @@ export function WordMarksHelp({ kana }: { kana: boolean }) {
                     </span>
                   }
                 >
-                  {say.say("pword.help.keyRing")}
+                  {say("pword.help.keyRing")}
                 </GuideRow>
               </ul>
             </section>
             <button type="button" onClick={() => setOpen(false)} className={`${BUTTON_BASE} ${BUTTON_STRONG} w-full text-base`} data-testid="word-help-done">
-              {say.say("pword.help.gotIt")}
+              {say("pword.help.gotIt")}
             </button>
           </div>
         </dialog>

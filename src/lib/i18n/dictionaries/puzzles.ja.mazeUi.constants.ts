@@ -1,7 +1,7 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import type { JaLine } from "../copyJa.types";
 import { TOBIISHI_LEVELS_A_SIZE } from "../../puzzles/tobiishi/levelCounts";
 import { TOBIISHI_SIZES, tobiishiJumpsWord } from "../../puzzles/tobiishi/sizes";
-import { speaker } from "../i18n";
 
 /**
  * The words of Suido's, Tobiishi's and the Cube's screens, and of Tsunagi's row of
@@ -193,7 +193,7 @@ export function tobiishiLevelsLineJa(jaWord: (size: number) => string, enWord: (
 }
 
 /** Tobiishi's screen as a reader of Japanese is given it: the table above, with the front door's line for the levels made from the package's own word for each length. */
-const JA_SAYS = speaker("ja");
+const JA_SAYS = translatorFor("ja");
 export const TOBIISHI_JA = {
   chips: TOBIISHI_WORDS_JA.chips,
   copy: { ...TOBIISHI_WORDS_JA.copy, levelsLine: tobiishiLevelsLineJa((size) => tobiishiJumpsWord(size, JA_SAYS), (size) => tobiishiJumpsWord(size)) },

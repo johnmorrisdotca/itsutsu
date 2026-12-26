@@ -1,6 +1,5 @@
 "use client";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { STONE_DISPLAY } from "@/lib/gomoku/gomoku.constants";
 import { stoneName } from "@/lib/gomoku/seatWords";
 import type { Stone } from "@/lib/gomoku/gomoku.types";
@@ -29,11 +28,11 @@ export function InvitePanel({
   invites: SeatInvite[];
   yourStone: Stone | null;
 }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   return (
     <section className={`${PANEL_CLASS} flex flex-col gap-4`}>
-      <SectionTitle kanji="招待">{say.say("live.inviteTitle")}</SectionTitle>
-      <p className="text-xs text-muted">{say.say("live.inviteBody")}</p>
+      <SectionTitle kanji="招待">{say("live.inviteTitle")}</SectionTitle>
+      <p className="text-xs text-muted">{say("live.inviteBody")}</p>
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
         {invites.map((invite) => (
@@ -43,7 +42,7 @@ export function InvitePanel({
             qr={invite.qr}
             name={{ en: stoneName(say, invite.stone), kanji: STONE_DISPLAY[invite.stone].kanji }}
             mark={<StoneDot stone={invite.stone} />}
-            message={say.say("live.inviteMessage", { colour: stoneName(say, invite.stone), url: invite.url })}
+            message={say("live.inviteMessage", { colour: stoneName(say, invite.stone), url: invite.url })}
             isYours={invite.stone === yourStone}
             stone={invite.stone}
           />

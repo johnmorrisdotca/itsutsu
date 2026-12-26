@@ -7,7 +7,7 @@ import { casualPlayPath, setUpPath } from "@/lib/gomoku/slugs";
 
 import { useCasualSave } from "./casualStore";
 import { casualWords } from "@/components/casual/casualWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * THE BUTTON UNDER A CASUAL GAME'S PICTURE: Play (to the levels) where nothing
@@ -17,7 +17,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * see it, so the first paint is the plain Play.
  */
 export function CasualOffer({ kind }: { kind: CasualKind }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const CASUAL_COPY = casualWords(say.locale);
   const save = useCasualSave();
   const level = save === undefined ? null : goingLevel(save, kind);

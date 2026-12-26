@@ -1,8 +1,7 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import type { ReactNode } from "react";
 
 import type { RatingRefusal } from "@/lib/rating/rateable.constants";
-
-import type { Speaker } from "@/lib/i18n/i18n";
 
 import { setUpCopy } from "./live.constants";
 import { describeSettings } from "./rulesSummary";
@@ -39,7 +38,7 @@ export function foldedWords({
   opponent: SetUpOpponent | null;
   fork: SetUpFork | null;
   random: boolean;
-  say: Speaker;
+  say: Say;
 }): { rules: ReactNode; handicap: ReactNode } {
   /*
    * `recapWords` is asked for the handicap's words rather than a second

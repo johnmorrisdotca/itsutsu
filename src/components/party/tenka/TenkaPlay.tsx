@@ -28,7 +28,7 @@ import { NO_CHOICE, choiceNow, marksFor, tapTerritory } from "./tenkaTaps";
 import { freshTenkaSeed } from "./tenkaStore";
 import { PlayingNow } from "@/components/layout/PlayingNow";
 import { partyScreenWords, tenkaWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { partyPlayerName } from "@/lib/party/partyNames";
 
 /**
@@ -69,7 +69,7 @@ const turnKey = (game: TenkaGame) => `${game.round}:${game.toPlay}`;
  * hidden, goes round without asking.
  */
 export function TenkaPlay({ game, keep, appearance, gameHref, ready }: { game: TenkaGame; keep: (game: TenkaGame | null) => void; appearance: Appearance; gameHref: string; ready: { "data-ready": string } }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PARTY_COPY = partyScreenWords(say.locale);
   const TENKA_COPY = tenkaWords(say.locale);
   const [choice, setChoice] = useState(NO_CHOICE);

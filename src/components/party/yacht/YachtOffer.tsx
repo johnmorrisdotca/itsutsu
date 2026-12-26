@@ -5,7 +5,7 @@ import { YACHT_PHASES } from "@/lib/party/yacht/yacht";
 
 import { useKeptYachtGame } from "./yachtStore";
 import { yachtWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /**
  * THE PLAY BUTTON on Yacht's own page and its rules page, under the picture as
@@ -14,7 +14,7 @@ import { useSpeaker } from "@/components/i18n/LocaleProvider";
  * (`GameInProgressOffer`).
  */
 export function YachtOffer({ href }: { href: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const YACHT_COPY = yachtWords(say.locale);
   const [game, keep] = useKeptYachtGame();
   const going = game !== undefined && game !== null && game.phase !== YACHT_PHASES.finished;

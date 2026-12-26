@@ -1,5 +1,6 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import { ResignedResult } from "@/components/play/ResignedResult";
 import { resignedBy } from "@/lib/party/resign";
 import { usePartyMarbles } from "./partyMarbles";
@@ -12,11 +13,10 @@ import { partyPlayerName } from "@/lib/gomoku/party/partyRace";
 
 import { MarbleChip } from "./MarbleChip";
 import { blocksWords, marbleLabel, partyScreenWords } from "@/components/party/partyWords";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 
 /** Names joined as a sentence says them: "Aiko", "Aiko and Ben", "Aiko, Ben and Chloe". */
-function namesOf(game: PartyBlocksState, players: readonly number[], say: Speaker): string {
+function namesOf(game: PartyBlocksState, players: readonly number[], say: Say): string {
   return say.list(players.map((player) => partyPlayerName(game.players, player, say)));
 }
 
@@ -26,7 +26,7 @@ function namesOf(game: PartyBlocksState, players: readonly number[], say: Speake
  * and by how many squares.
  */
 export function PartyBlocksTurnLine({ game }: { game: PartyBlocksState }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PARTY_BLOCKS_COPY = blocksWords(say.locale);
   // Every place's marble as this table shows it, with any colour a player chose (`usePartyMarbles`).
   const marbles = usePartyMarbles();
@@ -60,7 +60,7 @@ export function PartyBlocksTurnLine({ game }: { game: PartyBlocksState }) {
             {partyPlayerName(game.players, game.toPlay, say)}
           </span>
           <span className="text-muted">
-            {say.say("party.turnSuffix")} · {say.say("party.turnTrail", { colour: marbleLabel(marble, say.locale), letter: marble.letter })}
+            {say("party.turnSuffix")} · {say("party.turnTrail", { colour: marbleLabel(marble, say.locale), letter: marble.letter })}
           </span>
         </span>
       </p>
@@ -75,14 +75,14 @@ export function PartyBlocksTurnLine({ game }: { game: PartyBlocksState }) {
 
 /** The four at the table in turn order: each one's squares covered, pieces left, and whether they are out. */
 export function PartyBlocksPlayers({ game }: { game: PartyBlocksState }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const PARTY_BLOCKS_COPY = blocksWords(say.locale);
   const PARTY_COPY = partyScreenWords(say.locale);
   const playing = game.status === BLOCKS_STATUS.playing;
   return (
     <section className={`${PANEL_CLASS} flex flex-col gap-2`} data-testid="blocks-players">
       <h2 className={SECTION_TITLE}>
-        {say.say("party.players")} {say.pairsWithKanji ? <span className="font-mincho normal-case tracking-normal">席</span> : null}
+        {say("party.players")} {say.pairsWithKanji ? <span className="font-mincho normal-case tracking-normal">席</span> : null}
       </h2>
       <ol className="flex flex-col gap-1.5">
         {blocksScores(game).map((score) => (
@@ -104,7 +104,7 @@ export function PartyBlocksPlayers({ game }: { game: PartyBlocksState }) {
         ))}
       </ol>
       <p className="text-xs text-muted">
-        {say.count("party.blocks.laid", game.moves.length)} {PARTY_COPY.kept}
+        {say("party.blocks.laid", { ...countValues(say.locale, game.moves.length) })} {PARTY_COPY.kept}
       </p>
     </section>
   );

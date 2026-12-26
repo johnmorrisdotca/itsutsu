@@ -1,5 +1,6 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import { Paired } from "@/components/i18n/Paired";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { K_ESTABLISHED, K_PROVISIONAL, PROVISIONAL_BELOW, RATING_START, UNRATED_BELOW } from "@/lib/rating/elo";
 
 /** How far the strip runs past the last boundary, so "established" has room to be read. */
@@ -11,15 +12,15 @@ const SHOWN_GAMES = PROVISIONAL_BELOW + 10;
  * them, so the picture moves when the rule does, and so are the K figures in
  * the caption.
  */
-export function RatingTiers({ say }: { say: Speaker }) {
+export function RatingTiers({ say }: { say: Say }) {
   const bands = [
-    { name: say.say("about.tiers.unrated"), kanji: "未定", from: 0, to: UNRATED_BELOW, tone: "var(--rule)", note: say.say("about.tiers.unratedNote") },
-    { name: say.say("about.tiers.provisional"), kanji: "仮", from: UNRATED_BELOW, to: PROVISIONAL_BELOW, tone: "var(--ochre-soft)", note: say.say("about.tiers.provisionalNote") },
-    { name: say.say("about.tiers.established"), kanji: "確定", from: PROVISIONAL_BELOW, to: SHOWN_GAMES, tone: "var(--moss-soft)", note: say.say("about.tiers.establishedNote") },
+    { name: say("about.tiers.unrated"), kanji: "未定", from: 0, to: UNRATED_BELOW, tone: "var(--rule)", note: say("about.tiers.unratedNote") },
+    { name: say("about.tiers.provisional"), kanji: "仮", from: UNRATED_BELOW, to: PROVISIONAL_BELOW, tone: "var(--ochre-soft)", note: say("about.tiers.provisionalNote") },
+    { name: say("about.tiers.established"), kanji: "確定", from: PROVISIONAL_BELOW, to: SHOWN_GAMES, tone: "var(--moss-soft)", note: say("about.tiers.establishedNote") },
   ];
   return (
     <figure className="flex flex-col gap-2" data-testid="about-rating-tiers">
-      <div className="flex overflow-hidden rounded-lg border border-rule text-xs" role="img" aria-label={say.say("about.tiers.label", { unrated: String(UNRATED_BELOW), provisional: String(PROVISIONAL_BELOW) })}>
+      <div className="flex overflow-hidden rounded-lg border border-rule text-xs" role="img" aria-label={say("about.tiers.label", { unrated: String(UNRATED_BELOW), provisional: String(PROVISIONAL_BELOW) })}>
         {bands.map((band) => (
           <div
             key={band.name}
@@ -30,14 +31,14 @@ export function RatingTiers({ say }: { say: Speaker }) {
               <Paired en={band.name} kanji={band.kanji} kanjiClassName="font-normal opacity-70" />
             </span>
             <span className="text-muted">
-              {say.say("about.tiers.games", { range: `${band.from}${band.to === SHOWN_GAMES ? "+" : `–${band.to - 1}`}` })}
+              {say("about.tiers.games", { range: `${band.from}${band.to === SHOWN_GAMES ? "+" : `–${band.to - 1}`}` })}
             </span>
             <span className="text-muted">{band.note}</span>
           </div>
         ))}
       </div>
       <figcaption className="text-xs leading-relaxed text-muted">
-        {say.say("about.tiers.caption", { start: String(RATING_START), provisionalK: String(K_PROVISIONAL), establishedK: String(K_ESTABLISHED) })}
+        {say("about.tiers.caption", { start: String(RATING_START), provisionalK: String(K_PROVISIONAL), establishedK: String(K_ESTABLISHED) })}
       </figcaption>
     </figure>
   );

@@ -5,7 +5,7 @@ import { useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 
 import { BUTTON_QUIET, BUTTON_STRONG, BUTTON_TAP } from "@/components/ui/ui.constants";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { readyMark, useHydrated } from "@/lib/ui/hydrated";
 import { readerDay } from "@/lib/ui/when";
 import { PHRASE_LENGTH } from "@/lib/phrase/phrase";
@@ -50,7 +50,7 @@ export function PhraseSetup({ initial }: { initial: PhraseStatusFields }) {
   const router = useRouter();
   const hydrated = useHydrated();
   // The date the words were set is written in the reader's own zone and language, which only the browser knows: it is drawn once `hydrated`, never by the server.
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const WORDS_COPY = wordsCopy(say);
   const queryClient = useQueryClient();
   const { data: status } = useQuery({

@@ -1,10 +1,10 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
+import { countValues } from "@/lib/i18n/formats";
 import { useMemo, useRef, useState } from "react";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
-import type { Speaker } from "@/lib/i18n/i18n";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
+
 import { DEFAULT_APPEARANCE } from "@/components/board/Board.constants";
 import Link from "@/components/ui/Link";
 import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG, PANEL_CLASS, SECTION_TITLE } from "@/components/ui/ui.constants";
@@ -46,7 +46,7 @@ const NONE: ReadonlySet<string> = new Set();
  * without an invite plays it exactly as a member does.
  */
 export function KumimojiTryIt() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const describe = tileSaid(say);
   const hydrated = useHydrated();
   const [play, setPlay] = useState<TilePlay>(() => deal(TRY_IT.bag, TRY_IT.hand));
@@ -121,10 +121,10 @@ export function KumimojiTryIt() {
   return (
     <section className={`${PANEL_CLASS} flex flex-col gap-3`} data-testid="kumimoji-try" data-finished={finished ? "true" : "false"} data-list={list.state} {...readyMark(hydrated)}>
       <h2 className={SECTION_TITLE}>
-        <Paired en={say.say("pkumi.try.heading")} kanji="試す" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
+        <Paired en={say("pkumi.try.heading")} kanji="試す" kanjiClassName="normal-case tracking-normal" inReadersLanguage />
       </h2>
       <p className="text-sm">
-        {say.say("pkumi.try.lead")}
+        {say("pkumi.try.lead")}
       </p>
       <KumimojiTable
         tiles={play.tiles}
@@ -143,7 +143,7 @@ export function KumimojiTryIt() {
         {said(say, list, play, verdict, left, finished)}
       </p>
       {found.length > 0 ? (
-        <ul className="flex flex-wrap gap-1.5" aria-label={say.say("pkumi.try.wordsAria")} data-testid="kumimoji-try-words">
+        <ul className="flex flex-wrap gap-1.5" aria-label={say("pkumi.try.wordsAria")} data-testid="kumimoji-try-words">
           {found.map((word, at) => (
             <li key={`${word}-${at}`} className="rounded-full bg-moss-soft px-2.5 py-0.5 text-xs font-semibold tracking-wide text-ink uppercase" data-testid="kumimoji-try-word">
               {word}
@@ -153,7 +153,7 @@ export function KumimojiTryIt() {
       ) : null}
       {selectedWild ? (
         <label className="flex flex-wrap items-center gap-2 text-sm" data-testid="kumimoji-try-wild">
-          <span>{say.say("pkumi.wild.letter")}</span>
+          <span>{say("pkumi.wild.letter")}</span>
           <select
             className="rounded border border-rule bg-paper px-2 py-1 text-ink"
             value={words.wildSound(selected) === null ? "" : selected}
@@ -164,7 +164,7 @@ export function KumimojiTryIt() {
             }}
             data-testid="kumimoji-try-reading"
           >
-            {words.wildSound(selected) === null ? <option value="">{say.say("pkumi.wild.choose")}</option> : null}
+            {words.wildSound(selected) === null ? <option value="">{say("pkumi.wild.choose")}</option> : null}
             {words.wildOptions.map((face) => {
               const code = words.wildFor(face);
               return code === null ? null : <option key={code} value={code}>{face.toUpperCase()}</option>;
@@ -172,9 +172,9 @@ export function KumimojiTryIt() {
           </select>
         </label>
       ) : null}
-      <div className="flex min-h-11 flex-wrap items-center gap-1.5" aria-label={say.say("pkumi.tray.hand")} data-testid="kumimoji-try-hand">
+      <div className="flex min-h-11 flex-wrap items-center gap-1.5" aria-label={say("pkumi.tray.hand")} data-testid="kumimoji-try-hand">
         {play.hand.length === 0 ? (
-          <span className="text-sm text-muted">{say.say(left > 0 ? "pkumi.tray.handUsed" : "pkumi.tray.bagOut")}</span>
+          <span className="text-sm text-muted">{say(left > 0 ? "pkumi.tray.handUsed" : "pkumi.tray.bagOut")}</span>
         ) : (
           play.hand.map((tile, at) => (
             <button
@@ -185,7 +185,7 @@ export function KumimojiTryIt() {
               style={wildStyle(tileFace(tile), { width: HAND_TILE_PX, height: HAND_TILE_PX, fontSize: tileLetterPx(HAND_TILE_PX) })}
               onClick={() => onHandTile(at)}
               aria-pressed={chosen?.from === "hand" && chosen.at === at}
-              aria-label={say.say("pkumi.tray.inHand", { tile: describe(tile) })}
+              aria-label={say("pkumi.tray.inHand", { tile: describe(tile) })}
               data-testid="kumimoji-try-tile"
               data-letter={tile}
             >
@@ -202,13 +202,13 @@ export function KumimojiTryIt() {
           onClick={() => move((now) => draw(now))}
           data-testid="kumimoji-try-draw"
         >
-          {say.say("pkumi.tray.draw")} <span className="font-mincho opacity-70">{say.pairsWithKanji ? "引く" : ""}</span> · {left}
+          {say("pkumi.tray.draw")} <span className="font-mincho opacity-70">{say.pairsWithKanji ? "引く" : ""}</span> · {left}
         </button>
         <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-3`} disabled={finished || play.hand.length < 2} onClick={() => move(sortHand)} data-testid="kumimoji-try-sort">
-          {say.say("pkumi.tray.sort")}
+          {say("pkumi.tray.sort")}
         </button>
         <button type="button" className={`${BUTTON_BASE} ${BUTTON_QUIET} px-3`} disabled={finished || play.tiles.size === 0} onClick={() => move(liftAll)} data-testid="kumimoji-try-all-back">
-          {say.say("pkumi.tray.allBack")}
+          {say("pkumi.tray.allBack")}
         </button>
         <button
           type="button"
@@ -220,12 +220,12 @@ export function KumimojiTryIt() {
           }}
           data-testid="kumimoji-try-again"
         >
-          {say.say("pkumi.tray.startAgain")}
+          {say("pkumi.tray.startAgain")}
         </button>
       </div>
       <p className="text-sm">
         <Link href={setUpPath(PUZZLE_KINDS.kumimoji)} className="font-semibold underline-offset-2 hover:underline" data-testid="kumimoji-try-play">
-          {say.say("pkumi.try.real")}
+          {say("pkumi.try.real")}
         </Link>
       </p>
     </section>
@@ -233,18 +233,18 @@ export function KumimojiTryIt() {
 }
 
 /** The line under the table: what the first tap will fetch, then what to do next, as the game says it. */
-function said(say: Speaker, list: List, play: TilePlay, verdict: ReturnType<typeof judgeWithWords> | null, left: number, finished: boolean): string {
-  if (list.state === "idle") return say.say("pkumi.try.idle", { kb: String(TRY_IT_LIST_KB) });
-  if (list.state === "loading") return say.say("pkumi.try.loading");
-  if (list.state === "failed") return say.say("pkumi.try.failed");
+function said(say: Say, list: List, play: TilePlay, verdict: ReturnType<typeof judgeWithWords> | null, left: number, finished: boolean): string {
+  if (list.state === "idle") return say("pkumi.try.idle", { kb: String(TRY_IT_LIST_KB) });
+  if (list.state === "loading") return say("pkumi.try.loading");
+  if (list.state === "failed") return say("pkumi.try.failed");
   if (verdict === null) return "";
-  if (finished) return say.say("pkumi.try.finished", { count: String(play.bag.length) });
-  if (verdict.tiles === 0) return say.say("pkumi.try.empty");
-  if (verdict.notWords.length > 0) return say.count("pkumi.say.notWords", verdict.notWords.length, { words: say.list(verdict.notWords.map((word) => word.toUpperCase())) });
-  if (verdict.apart.size > 0) return say.say("pkumi.say.join");
-  if (verdict.tiles === 1) return say.say("pkumi.say.twoLetters");
-  if (play.hand.length > 0) return say.count("pkumi.say.toLay", play.hand.length);
+  if (finished) return say("pkumi.try.finished", { count: String(play.bag.length) });
+  if (verdict.tiles === 0) return say("pkumi.try.empty");
+  if (verdict.notWords.length > 0) return say("pkumi.say.notWords", { ...countValues(say.locale, verdict.notWords.length), words: say.list(verdict.notWords.map((word) => word.toUpperCase())) });
+  if (verdict.apart.size > 0) return say("pkumi.say.join");
+  if (verdict.tiles === 1) return say("pkumi.say.twoLetters");
+  if (play.hand.length > 0) return say("pkumi.say.toLay", { ...countValues(say.locale, play.hand.length) });
   const lastOne = left === 1;
-  if (left > 0) return say.say(lastOne ? "pkumi.say.drawLast" : "pkumi.say.drawNext");
-  return say.say("pkumi.say.allDown");
+  if (left > 0) return say(lastOne ? "pkumi.say.drawLast" : "pkumi.say.drawNext");
+  return say("pkumi.say.allDown");
 }

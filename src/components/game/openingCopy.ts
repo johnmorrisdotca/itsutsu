@@ -1,10 +1,11 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import {
   OPENING_RULES,
   OPENING_STAGES,
 } from "@/lib/gomoku/gomoku.constants";
 import type { GameState } from "@/lib/gomoku/gomoku.types";
 import { seatName } from "@/lib/gomoku/seatWords";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { gameCopy } from "./game.constants";
 import type { SeatNames } from "./game.types";
 
@@ -13,7 +14,7 @@ import type { SeatNames } from "./game.types";
  * it asks nothing. This reads the opening state the engine keeps and never
  * decides anything itself.
  */
-export function openingPrompt(state: GameState, names: SeatNames, say: Speaker): string | null {
+export function openingPrompt(state: GameState, names: SeatNames, say: Say): string | null {
   const GAME_COPY = gameCopy(say);
   const { settings, opening, moves } = state;
   const who = (seat: NonNullable<typeof opening.actor>) =>

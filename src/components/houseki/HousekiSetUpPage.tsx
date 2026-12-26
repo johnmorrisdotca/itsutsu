@@ -9,7 +9,7 @@ import { appearanceFor } from "@/lib/auth/members";
 import { housekiCopy } from "@/lib/houseki/housekiCopy";
 import type { HousekiKind } from "@/lib/houseki/houseki.types";
 import { gamePath, rulesPath } from "@/lib/gomoku/slugs";
-import { currentSpeaker } from "@/lib/i18n/currentLocale";
+import { currentTranslations } from "@/lib/i18n/currentLocale";
 
 import { HousekiSetUp } from "./HousekiSetUp";
 
@@ -22,7 +22,7 @@ import { HousekiSetUp } from "./HousekiSetUp";
  * player has won is in their browser (`housekiStore.ts`).
  */
 export async function HousekiSetUpPage({ kind }: { kind: HousekiKind }) {
-  const say = await currentSpeaker();
+  const say = await currentTranslations();
   const copy = housekiCopy(kind, say.locale);
   const reader = await currentReader();
   const appearance = (await appearanceFor(reader.memberId)) ?? DEFAULT_APPEARANCE;
@@ -32,14 +32,14 @@ export async function HousekiSetUpPage({ kind }: { kind: HousekiKind }) {
       <PageTitle
         title={copy.label}
         kanji={copy.kanji}
-        crumb={<GameTrail game={{ label: say.pairName(copy.label, copy.kanji).text, href: gamePath(kind), testId: "set-up-up" }} steps={[{ label: say.say("pset.crumb.setUp") }]} />}
+        crumb={<GameTrail game={{ label: say.pairName(copy.label, copy.kanji).text, href: gamePath(kind), testId: "set-up-up" }} steps={[{ label: say("pset.crumb.setUp") }]} />}
         lead={
           <>
             {/* The gap and the stop are the language's own: a space and "." in English, nothing and "。" in Japanese. */}
             {copy.tagline}
             {say.sentences(["", ""])}
             <Link href={rulesPath(kind)} className="underline underline-offset-4">
-              {say.say("gamepages.howToPlay")}
+              {say("gamepages.howToPlay")}
             </Link>
             {say.sentence("")}
           </>

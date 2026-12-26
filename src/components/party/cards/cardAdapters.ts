@@ -1,7 +1,7 @@
 "use client";
-
+import type { Say } from "@/lib/i18n/messages.types";
 import type { CardGameKind } from "@/lib/cardGames/cardGames.constants";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import { seatedName } from "@/lib/party/partyNames";
 
 import type { CardAdapter } from "./cardTable.types";
@@ -39,6 +39,6 @@ export const CARD_ADAPTERS: Record<CardGameKind, CardAdapter<unknown, unknown>> 
 };
 
 /** A seat's name as the table says it: the one typed, or "Computer 3" or "Player 2", or コンピュータ3 and 対局者2. */
-export function seatName(players: readonly string[], computers: readonly boolean[], seat: number, say: Speaker): string {
+export function seatName(players: readonly string[], computers: readonly boolean[], seat: number, say: Say): string {
   return seatedName({ players, computers }, seat, say);
 }

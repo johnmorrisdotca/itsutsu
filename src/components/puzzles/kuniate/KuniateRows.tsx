@@ -1,8 +1,7 @@
 "use client";
 
 import { distanceKm, facts } from "@johnmorrisdotca/kuni/facts";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { compassPoint, type CompassPoint, type Point } from "@/lib/puzzles/kuniate/compass";
 import { KUNIATE_GUESS_COUNT } from "@/lib/puzzles/kuniate/code";
 import type { PhraseKey } from "@/lib/i18n/i18n.constants";
@@ -32,7 +31,7 @@ function whereIs(code: string): Point | null {
  * way to go from it; a place with no point on the map says neither rather than a wrong figure.
  */
 export function KuniateRows({ guesses, hidden }: { guesses: readonly string[]; hidden: string }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const to = whereIs(hidden);
   return (
     <ol className="flex flex-col gap-1" data-testid="kuniate-rows">
@@ -50,9 +49,9 @@ export function KuniateRows({ guesses, hidden }: { guesses: readonly string[]; h
               <span aria-hidden="true">✓</span>
             ) : (
               <span className="flex shrink-0 items-center gap-2 tabular-nums text-muted">
-                {km === null ? null : <span>{say.say("pword.kuniate.km", { km: say.number(km) })}</span>}
+                {km === null ? null : <span>{say("pword.kuniate.km", { km: say.number(km) })}</span>}
                 {point === null ? null : (
-                  <span className="text-base text-ink" role="img" aria-label={say.say(ARROWS[point].word)} title={say.say(ARROWS[point].word)}>
+                  <span className="text-base text-ink" role="img" aria-label={say(ARROWS[point].word)} title={say(ARROWS[point].word)}>
                     {ARROWS[point].mark}
                   </span>
                 )}

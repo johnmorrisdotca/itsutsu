@@ -1,8 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
 import { SECTION_HEADING, SECTION_HEADING_KANJI, SECTION_TITLE } from "@/components/ui/ui.constants";
 import type { RulesPage } from "@/lib/learn/rulesPage";
@@ -30,7 +29,7 @@ export type RulesInModal = Pick<RulesPage, "title" | "kanji" | "object" | "board
  * Closing it (×, Escape, or outside it) leaves the board exactly as it was.
  */
 export function RulesModal({ rules }: { rules: RulesInModal }) {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const hydrated = useHydrated();
   const [open, setOpen] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
@@ -51,7 +50,7 @@ export function RulesModal({ rules }: { rules: RulesInModal }) {
         data-testid="open-rules"
         {...readyMark(hydrated)}
       >
-        {say.say("gamepages.rulesOpen")}
+        {say("gamepages.rulesOpen")}
       </button>
       {open ? (
         <dialog
@@ -75,7 +74,7 @@ export function RulesModal({ rules }: { rules: RulesInModal }) {
                 type="button"
                 onClick={() => setOpen(false)}
                 className="rounded-full px-2 text-2xl leading-none text-muted hover:text-ink"
-                aria-label={say.say("gamepages.rulesClose")}
+                aria-label={say("gamepages.rulesClose")}
                 data-testid="close-rules"
               >
                 ×
@@ -84,7 +83,7 @@ export function RulesModal({ rules }: { rules: RulesInModal }) {
             {PARTS.map((part) => (
               <section key={part.key} className="flex flex-col gap-2">
                 <h3 className={`flex items-baseline gap-2 ${SECTION_TITLE}`}>
-                  <Paired en={say.say(part.heading)} kanji={part.kanji} kanjiClassName="font-mincho text-xs normal-case tracking-normal" />
+                  <Paired en={say(part.heading)} kanji={part.kanji} kanjiClassName="font-mincho text-xs normal-case tracking-normal" />
                 </h3>
                 <ul className="flex list-disc flex-col gap-1.5 pl-5 text-sm leading-relaxed">
                   {rules[part.key].map((line) => (

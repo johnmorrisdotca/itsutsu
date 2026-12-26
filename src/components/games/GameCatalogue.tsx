@@ -1,3 +1,5 @@
+import { translatorFor } from "@/lib/i18n/translations";
+import type { Say } from "@/lib/i18n/messages.types";
 import { Suspense } from "react";
 
 import { FamilyMark } from "@/components/games/FamilyMark";
@@ -17,7 +19,6 @@ import { VARIANT_SPECS } from "@/lib/gomoku/gomoku.constants";
 import { rulesAttribution } from "@/lib/gomoku/attributionCopy";
 import { shelfCountWords } from "@/lib/gomoku/familyWords";
 import { DEFAULT_LOCALE } from "@/lib/i18n/i18n.constants";
-import { speaker, type Speaker } from "@/lib/i18n/i18n";
 import type { Locale } from "@/lib/i18n/i18n.types";
 
 import { FamilyBody } from "@/components/games/FamilyBody";
@@ -67,10 +68,10 @@ export function GameCatalogue({
   /** The reader's language: a game's tagline is read in it. */
   locale?: Locale;
 }) {
-  const say = speaker(locale);
+  const say = translatorFor(locale);
   return (
     <section className="flex flex-col gap-4" data-testid="game-catalogue">
-      <Tabs tabs={GAMES_TABS} active={view} base="/games" label={say.say("gamepages.catalogueTabs")} />
+      <Tabs tabs={GAMES_TABS} active={view} base="/games" label={say("gamepages.catalogueTabs")} />
       {view === CATALOGUE_VIEWS.list ? <GameList stats={stats} signedIn={signedIn} /> : null}
       {view === CATALOGUE_VIEWS.cards ? (
         // The filters read the query on the client, so they render once that is known.
@@ -113,7 +114,7 @@ function Families({
   signedIn: boolean;
   folds: KeptFolds;
   keepsFolds: boolean;
-  say: Speaker;
+  say: Say;
 }) {
   return (
     <div className="flex flex-col gap-4">
@@ -165,8 +166,8 @@ function Families({
                 )}
               </span>
             </span>
-            <span className="text-xs text-muted group-open:hidden">{say.say("gamepages.show")}</span>
-            <span className="hidden text-xs text-muted group-open:inline">{say.say("gamepages.hide")}</span>
+            <span className="text-xs text-muted group-open:hidden">{say("gamepages.show")}</span>
+            <span className="hidden text-xs text-muted group-open:inline">{say("gamepages.hide")}</span>
           </summary>
           }
         >

@@ -1,7 +1,8 @@
+import type { Say } from "@/lib/i18n/messages.types";
 import type { ComponentType } from "react";
 
 import type { Appearance } from "@/components/board/board.types";
-import type { Speaker } from "@/lib/i18n/i18n";
+
 import type { DiceTableRules } from "@/lib/party/diceTable/diceTable.types";
 
 /**
@@ -27,10 +28,10 @@ export type DiceTableRow<S, M> = {
   /** Whether a seat's dice are hidden from the others: the device is covered between two people. */
   hidden: boolean;
   /** What the set-up's one choice is asking, and each option's words. */
-  sizeLegend: (say: Speaker) => string;
-  sizeWord: (size: number, say: Speaker) => string;
+  sizeLegend: (say: Say) => string;
+  sizeWord: (size: number, say: Say) => string;
   /** How a seat stands, in a few words: for My games' line and a table's seat list. */
-  standing: (game: S, seat: number, say: Speaker) => string;
+  standing: (game: S, seat: number, say: Say) => string;
   /** How many dice a game has thrown: it moving is what the dice's sound answers to. */
   thrown: (game: S) => number;
 };

@@ -1,9 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-
 import { Paired } from "@/components/i18n/Paired";
-import { useSpeaker } from "@/components/i18n/LocaleProvider";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { BUTTON_BASE, BUTTON_QUIET, SECTION_TITLE, TAP_HEIGHT } from "@/components/ui/ui.constants";
 import { choiceOfTheme, isDefaultChoice, themeOf, resolveFrame } from "@/lib/puzzles/meikyuu/look";
 import { FRAME_LIST, FRAMES, INK_LIST, INKS, PAPER_LIST, PAPERS, THEME_LIST, THEMES, type FrameId, type InkId, type PaperId } from "@/lib/puzzles/meikyuu/look.constants";
@@ -19,11 +18,11 @@ const SWATCH = "relative size-11 shrink-0 cursor-pointer rounded-full border-2 o
 
 /** The look as a few cells of maze, in the colours it will be drawn in: what the chooser shows before the board behind it can be seen. */
 function Sample() {
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const { look, choice } = useMeikyuuLook();
   const frame = resolveFrame(choice.frame);
   return (
-    <svg viewBox="0 0 9 7" className="mx-auto w-full max-w-52 rounded-md" role="img" aria-label={say.say("pmaze.meikyuu.colourSample")} data-testid="meikyuu-colours-sample" style={{ background: `linear-gradient(135deg, ${frame.light}, ${frame.base} 50%, ${frame.deep})`, padding: "0.4rem" }}>
+    <svg viewBox="0 0 9 7" className="mx-auto w-full max-w-52 rounded-md" role="img" aria-label={say("pmaze.meikyuu.colourSample")} data-testid="meikyuu-colours-sample" style={{ background: `linear-gradient(135deg, ${frame.light}, ${frame.base} 50%, ${frame.deep})`, padding: "0.4rem" }}>
       <rect x="0.5" y="0.5" width="8" height="6" fill={look.paper} />
       <path d="M1.5 1.5H7.5V5.5H1.5ZM1.5 3.5H3.5M4.5 1.5V3.5H6.5M3.5 5.5V4.5H5.5V3.5" fill="none" stroke={look.wall} strokeWidth="0.16" strokeLinecap="round" strokeLinejoin="round" />
       <path d="M2 2.2H4V2.9H5.5V4.5H7" fill="none" stroke={look.trail} strokeWidth="0.42" strokeLinecap="round" strokeLinejoin="round" />
@@ -87,7 +86,7 @@ export function MeikyuuColours({ className = "" }: { className?: string }) {
   const hydrated = useHydrated();
   const { choice, look, choose, reset } = useMeikyuuLook();
   const { edgePan, choose: chooseEdgePan } = useEdgePan();
-  const say = useSpeaker();
+  const say = usePageTranslations();
   const LOOK_COPY = lookCopy(say.locale);
   const MOVE_COPY = meikyuuWords(say.locale).move;
   const named = (label: string, kanji: string) => say.pairName(label, kanji).text;

@@ -1,3 +1,4 @@
+import { translatorFor } from "@/lib/i18n/translations";
 import robots from "@/app/robots";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
@@ -8,8 +9,7 @@ import { OPERATOR_ACTIONS } from "@/lib/auth/operatorLog.constants";
 import { PLAYER_SESSION_DAYS } from "@/lib/auth/session";
 import { CONTACT_ADDRESS } from "@/lib/mail/mail.constants";
 import { SITE_SETTING_SPECS } from "@/lib/site/site.constants";
-import { speaker } from "@/lib/i18n/i18n";
-import { PHRASES } from "@/lib/i18n/i18n.constants";
+import { english as PHRASES } from "@/lib/i18n/messageReview";
 
 import { CONTACT, PRIVACY_CHANGED } from "./privacy.constants";
 import { privacySections } from "./privacy.sections";
@@ -46,7 +46,7 @@ const ROOT = process.cwd();
 const read = (path: string) => readFileSync(join(ROOT, path), "utf8");
 
 // The English is the text the page is held to, and the one these checks read; the Japanese is held beside it below.
-const sections = privacySections(speaker("en"), PLAYER_SESSION_DAYS);
+const sections = privacySections(translatorFor("en"), PLAYER_SESSION_DAYS);
 const text = sections
   .flatMap((section) => [section.heading, ...section.paragraphs, ...(section.points ?? [])])
   .join("\n");
@@ -233,9 +233,9 @@ describe("removal is described as the control it is", () => {
     expect(keeping).toContain("under Your data");
     expect(keeping).not.toContain("by hand");
     // The control's heading is the words the page points at, and the control draws that heading.
-    expect(read("src/lib/i18n/phrases.mine.constants.ts")).toContain('"mine.removeHeading": "Remove this account"');
+    expect(PHRASES["mine.removeHeading"]).toBe("Remove this account");
     expect(read("src/components/mine/RemoveAccount.tsx")).toContain("REMOVE_COPY.heading");
-    expect(read("src/lib/i18n/phrases.mine.constants.ts")).toContain('"mine.holdTitle": "Your data"');
+    expect(PHRASES["mine.holdTitle"]).toBe("Your data");
     expect(read("src/components/mine/WhatWeHold.tsx")).toContain('"mine.holdTitle"');
   });
 });
@@ -247,7 +247,7 @@ describe("removal is described as the control it is", () => {
  */
 describe("the Children section says what changes for a member under 13", () => {
   const children = () => {
-    const found = privacySections(speaker("en"), PLAYER_SESSION_DAYS).find((one) => one.id === "children")!;
+    const found = privacySections(translatorFor("en"), PLAYER_SESSION_DAYS).find((one) => one.id === "children")!;
     return [...found.paragraphs, ...(found.points ?? [])].join("\n");
   };
   it("names each rule, and each rule is in the code", () => {
