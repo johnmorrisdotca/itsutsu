@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import { createGame, isLegalMove, playMove } from "@/lib/gomoku/engine";
 import { GAME_STATUS, RULE_VARIANTS, STONES } from "@/lib/gomoku/gomoku.constants";
 import type { Point } from "@/lib/gomoku/gomoku.types";
+import { LEGACY_GAMES, keptGameDetail } from "@/lib/legacy/legacyGames.data";
 
 /**
  * The one kept game — Kyokosan v Incognito, ItsYourTurn, 2005-01-07 — proved
@@ -50,4 +51,11 @@ describe("the kept game replays legally on the real engine", () => {
       expect(state.status).toBe(GAME_STATUS.playing);
     }
   });
+});
+
+it("hands on a time that is one moment in every zone", () => {
+  for (const game of LEGACY_GAMES) {
+    const { playedAt } = keptGameDetail(game);
+    expect(new Date(playedAt).toISOString()).toBe(playedAt.replace("Z", ":00.000Z"));
+  }
 });

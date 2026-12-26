@@ -43,20 +43,22 @@ export function keptGameName(slug: string): string {
 
 /** A kept game as the GameReplay board needs it — built from a fixed move list, not a database row. */
 export function keptGameDetail(game: LegacyGame): GameDetail {
+  // The source names no zone. Left out, a server and a browser each read the time in their own.
+  const playedAt = `${game.playedAt.replace(" ", "T")}Z`;
   // No per-move time was ever recorded for a kept game, only when it finished —
   // so every move carries that, the same honest choice as lastMoveAt below.
   const moves: GameMove[] = game.moves.map((point, index) => ({
     number: index + 1,
     row: point.row,
     col: point.col,
-    createdAt: game.playedAt,
+    createdAt: playedAt,
     stone: index % 2 === 0 ? "black" : "white",
     kind: "place",
   }));
 
   return {
     id: game.id,
-    playedAt: game.playedAt,
+    playedAt,
     status: "finished",
     blackName: keptGameName(game.black),
     whiteName: keptGameName(game.white),
@@ -79,7 +81,7 @@ export function keptGameDetail(game: LegacyGame): GameDetail {
     seed: 0,
     moveTimeMs: null,
     timeoutPenalty: "turn",
-    lastMoveAt: game.playedAt,
+    lastMoveAt: playedAt,
     forfeits: { black: 0, white: 0 },
     allowResign: true,
     drawLimit: "none",
