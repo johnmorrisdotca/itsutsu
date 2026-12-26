@@ -224,7 +224,7 @@
     }
   },
   "about.japan.a": {
-    "of": "12e2861e10bf",
+    "of": "79028c1b7650",
     "back": "The family is half Japanese, and the games came with the heritage. <game freestyle>Five in a row</game>, go, and <game reversi>Othello</game> were played at home long before any of them were played through a screen, and the Japanese names beside the labels here are not decoration — they are what the games were called at the table. The name of the site is the number. {name}, <em>{reading}</em>, is simply “five”: the five stones in a row, and the five stones in the mark.",
     "review": {
       "by": "agent",
@@ -1680,7 +1680,7 @@
     }
   },
   "about.catalogue.d.other": {
-    "of": "03bd9fb517ba",
+    "of": "ed709ff45164",
     "back": "Of the families, {groups} are not board games at all: {families} hold {count} puzzles for one person: {puzzles}. Each is made in your own browser from a number, with exactly one answer, and timed from your first entry. The site checks a finished grid and pays a member XP for it, and nothing about a puzzle costs a server anything.",
     "review": {
       "by": "agent",
@@ -1688,16 +1688,16 @@
     }
   },
   "about.catalogue.d.one": {
-    "of": "03bd9fb517ba",
+    "of": "ed709ff45164",
     "back": "Of the families, {groups} are not board games at all: {families} hold {count} puzzle for one person: {puzzles}. Each is made in your own browser from a number, with exactly one answer, and timed from your first entry. The site checks a finished grid and pays a member XP for it, and nothing about a puzzle costs a server anything.",
     "review": {
       "by": "agent",
       "on": "2026-12-15"
     },
-    "unused": "계열 중 {groups}개는 보드게임이 전혀 아니에요. {families}에는 한 사람을 위한 퍼즐 {count}개가 있어요. {puzzles}. 각 퍼즐은 내 브라우저에서 하나의 숫자로 만들어지고, 정답은 정확히 하나이며, 첫 입력부터 시간을 재요. 사이트는 완성된 격자를 확인하고 회원에게 XP를 지급하며, 퍼즐은 서버에 어떤 비용도 들이지 않아요."
+    "unused": "계열 중 {groups}개는 보드게임이 전혀 아니에요. {families}에는 한 사람을 위한 퍼즐 {count}개가 있어요. <puzzles></puzzles>. 각 퍼즐은 내 브라우저에서 하나의 숫자로 만들어지고, 정답은 정확히 하나이며, 첫 입력부터 시간을 재요. 사이트는 완성된 격자를 확인하고 회원에게 XP를 지급하며, 퍼즐은 서버에 어떤 비용도 들이지 않아요."
   },
   "about.catalogue.puzzle": {
-    "of": "536ef89e43a8",
+    "of": "fcefe0ef5036",
     "back": "{game}: our version of {inspired}, {sizes}",
     "review": {
       "by": "agent",
@@ -2569,7 +2569,7 @@
     }
   },
   "about.sites.d": {
-    "of": "72aa732bdf92",
+    "of": "8ad671e0a44a",
     "back": "Played for years on ItsYourTurn or GoldToken? Your record can come with you. Write to {mail} with the site and the name you played under, and it will be copied over by hand — games, wins, losses and draws, game by game — so your page here shows it added to what you play here, as one record across every site you have brought. No other site shows a record combined like that. Two things it is not. It is a snapshot, copied once: games you play there afterwards do not appear here unless you write again. And it is a combined record, never a combined rating — games and wins add up across sites, but each site measures its rating on its own scale, so a rating from elsewhere is never mixed into the one here.",
     "review": {
       "by": "agent",
@@ -3849,7 +3849,7 @@
     }
   },
   "about.beta.b": {
-    "of": "e2910a583590",
+    "of": "4360e2f73af9",
     "back": "For now, only invited people can join. This keeps the site small during development and makes player pages visible among invited people. Ask someone you know who plays here for an invite code. If you do not know anyone, <ask>request a code on the sign-up page</ask>. Give your name, email address and one sentence about the games you like. You can also write to {mail}.",
     "review": {
       "by": "agent",

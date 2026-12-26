@@ -224,7 +224,7 @@
     }
   },
   "about.japan.a": {
-    "of": "d970a42af919",
+    "of": "014139fee546",
     "back": "One branch of the family is Japanese, and the games are part of that heritage. At home they played Five in a Row, Go, and Othello long before playing on a screen. The Japanese names that accompany the names on this site are the ones the family used when sitting down to play. The site is named after a number. {name}, {reading}, simply means “five”: the five stones in a row and the five in the logo.",
     "review": {
       "by": "agent",
@@ -1680,7 +1680,7 @@
     }
   },
   "about.catalogue.d.other": {
-    "of": "dfff21e60f81",
+    "of": "fc6a2e96f97b",
     "back": "Of all the families, {groups} fall outside board games: {families} bring together {count} puzzles for one person: {puzzles}. Each puzzle is generated in your browser from a number, has a single solution, and is timed from the first entry you make. The site checks the completed grid and awards members XP for solving it. The puzzles do not consume server resources.",
     "review": {
       "by": "agent",
@@ -1688,7 +1688,7 @@
     }
   },
   "about.catalogue.d.one": {
-    "of": "a91a4a56b51e",
+    "of": "fe2ee5e986d4",
     "back": "Of all the families, {groups} fall outside board games: {families} bring together {count} puzzle for one person: {puzzles}. Each puzzle is generated in your browser from a number, has a single solution, and is timed from the first entry you make. The site checks the completed grid and awards members XP for solving it. The puzzles do not consume server resources.",
     "review": {
       "by": "agent",
@@ -1696,7 +1696,7 @@
     }
   },
   "about.catalogue.puzzle": {
-    "of": "084bc5537f58",
+    "of": "d3dea5a30ce5",
     "back": "{game}, our version of {inspired}, available in {sizes}",
     "review": {
       "by": "agent",
@@ -2568,7 +2568,7 @@
     }
   },
   "about.sites.d": {
-    "of": "289ab508bad8",
+    "of": "9eae4123eb91",
     "back": "Did you play for years on ItsYourTurn or GoldToken? You can bring your record. Write to {mail} and give the site and the username you played under. We will copy by hand, for each game type, your totals for games played, wins, losses, and draws. Your profile will show a single record with the results from here and from every site you have added. No other site brings records together that way. The copy is made once. If you play more games on those sites afterward, they will only be added if you write to us again. The record brings results together, but ratings are kept separate. Games and wins can be added together, but each site calculates ratings on its own scale, so outside ratings are not mixed into the one here.",
     "review": {
       "by": "agent",
@@ -3848,7 +3848,7 @@
     }
   },
   "about.beta.b": {
-    "of": "e27f2187a1e1",
+    "of": "1ae146252401",
     "back": "For now, you can only join by invitation. That way the site stays small while we develop it and profiles stay among invited people. If you know someone who plays here, ask them for a code. Otherwise, ask for one on the sign-up page with your name, email address, and a sentence about what you like to play. You can also write to {mail}.",
     "review": {
       "by": "agent",

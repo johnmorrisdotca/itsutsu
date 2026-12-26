@@ -1,4 +1,6 @@
+import { LOCALE_LIST } from "@/lib/i18n/i18n.constants";
 import { translatorFor } from "@/lib/i18n/translations";
+import { isValidElement } from "react";
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 
@@ -194,5 +196,19 @@ describe("the screenshots on the About page", () => {
         : [`${shot.src}: the file is ${size.width}×${size.height}, the page says ${shot.width}×${shot.height}`];
     });
     expect(wrong).toEqual([]);
+  });
+});
+
+describe("the About page in every language", () => {
+  /** The places in a node where a function stands in for text: React cannot draw one, and the page answers 500. */
+  const functionsIn = (node: unknown, at: string): string[] => {
+    if (typeof node === "function") return [at];
+    if (Array.isArray(node)) return node.flatMap((child, index) => functionsIn(child, `${at}.${index}`));
+    return isValidElement<{ children?: unknown }>(node) ? functionsIn(node.props.children, at) : [];
+  };
+
+  it.each(LOCALE_LIST)("fills every name in a paragraph with something to draw: %s", (locale) => {
+    const left = aboutSections(translatorFor(locale)).flatMap((section) => functionsIn([section.paragraphs, Object.values(section.figures ?? {})], section.id));
+    expect(left).toEqual([]);
   });
 });

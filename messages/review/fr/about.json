@@ -224,7 +224,7 @@
     }
   },
   "about.japan.a": {
-    "of": "1a94eabc8308",
+    "of": "0ad7c309e5ce",
     "back": "The family is partly of Japanese origin: the games are part of that heritage. They played <game freestyle>five in a row</game>, go and <game reversi>Othello</game> at home long before playing them on a screen. The Japanese names accompanying the titles on the site are the ones used around the table. The site bears the name of a number. {name}, read <em>{reading}</em>, quite simply means “five”: five lined-up stones and five stones in the logo.",
     "review": {
       "by": "agent",
@@ -1680,7 +1680,7 @@
     }
   },
   "about.catalogue.d.other": {
-    "of": "6ed604ce3a4e",
+    "of": "8ce9c628385e",
     "back": "The catalogue also has solo puzzles. In the puzzle families ({groups}) — {families} — you will find {count} puzzles: {puzzles}. Each is generated in your browser from a number and has just one solution. The timer starts as soon as you fill in a square. The site checks the completed grid and awards experience points to members. The server does not need to do any computing for these puzzles.",
     "review": {
       "by": "agent",
@@ -1688,7 +1688,7 @@
     }
   },
   "about.catalogue.d.one": {
-    "of": "b14163fb00b7",
+    "of": "e420a3f065aa",
     "back": "The catalogue also has solo puzzles. In the puzzle families ({groups}) — {families} — you will find {count} puzzle: {puzzles}. This puzzle is generated in your browser from a number and has just one solution. The timer starts as soon as you fill in a square. The site checks the completed grid and awards experience points to members. The server does not need to do any computing for this puzzle.",
     "review": {
       "by": "agent",
@@ -1696,7 +1696,7 @@
     }
   },
   "about.catalogue.puzzle": {
-    "of": "69b141557ae2",
+    "of": "ab800bfd8d63",
     "back": "{game}, our version ({inspired}), sizes: {sizes}",
     "review": {
       "by": "agent",
@@ -2568,7 +2568,7 @@
     }
   },
   "about.sites.d": {
-    "of": "c220526f6f6e",
+    "of": "d3ee8673ca6b",
     "back": "Have you played for years on ItsYourTurn or GoldToken? Your results can follow you. Write to {mail} giving the site and the name under which you played. We will copy your results by hand for each game: games played, wins, losses and drawn games. On your page they will be added to the results obtained here to form a single record of all the sites you have added. No other site presents such a combined record. Two clarifications: the copy is made once only. Games you play there afterwards will appear here only if you write to us again. And only game statistics are combined. Games and wins add up from site to site but each has its own rating scale. A rating earned elsewhere therefore never enters into the calculation of the one here.",
     "review": {
       "by": "agent",
@@ -3848,7 +3848,7 @@
     }
   },
   "about.beta.b": {
-    "of": "c7dd2de7632c",
+    "of": "e01e06e03e10",
     "back": "For now, access is by invitation. This lets the site stay small while it is being built and limits access to profiles to invited people. If you know someone who plays here, ask them for a code. Otherwise, <ask>request one on the sign-up page</ask>. All you need is your name, your email address and one sentence about the games you like. You can also write to {mail}.",
     "review": {
       "by": "agent",

@@ -224,7 +224,7 @@
     }
   },
   "about.japan.a": {
-    "of": "87514dbdab6a",
+    "of": "50546dabadb2",
     "back": "The founder's family is half Japanese, and the games came with that heritage. Gomoku narabe, go and Othello were played at home long before they were played through a screen, and the Japanese names added beside the English labels here are not decoration but the names by which those games were called at the table. The name of the site is a number. {name}, {reading}, simply means \"five\": the five stones in a row, and the five stones in the mark.",
     "review": {
       "by": "agent",
@@ -1681,7 +1681,7 @@
     }
   },
   "about.catalogue.d.other": {
-    "of": "b97b87765f7b",
+    "of": "a356458981df",
     "back": "Of the families, {groups} are not board games at all. {families} contain {count} kinds of puzzle for one person: {puzzles}. Each is made in your own browser from a number, has exactly one answer, and is timed from the first entry. The site checks a finished grid and gives the member experience points for it, and a puzzle costs the server nothing.",
     "review": {
       "by": "agent",
@@ -1689,16 +1689,16 @@
     }
   },
   "about.catalogue.d.one": {
-    "of": "b97b87765f7b",
+    "of": "a356458981df",
     "back": "Of the families, {groups} are not board games at all. {families} contain {count} kind of puzzle for one person: {puzzles}. Each is made in your own browser from a number, has exactly one answer, and is timed from the first entry. The site checks a finished grid and gives the member experience points for it, and a puzzle costs the server nothing.",
     "review": {
       "by": "agent",
       "on": "2026-10-06"
     },
-    "unused": "系統のうち{groups}は、盤上のゲームではまったくなく、{families}は、1人で遊ぶ{count}種類のパズルを収めています。{puzzles}。どれもお使いのブラウザの中で、ひとつの数から作られ、答えはちょうどひとつで、最初の入力から時間が計られます。サイトは、完成した盤面を確認して会員に経験値を与え、パズルのために、サーバーには何の費用もかかりません。"
+    "unused": "系統のうち{groups}は、盤上のゲームではまったくなく、{families}は、1人で遊ぶ{count}種類のパズルを収めています。<puzzles></puzzles>。どれもお使いのブラウザの中で、ひとつの数から作られ、答えはちょうどひとつで、最初の入力から時間が計られます。サイトは、完成した盤面を確認して会員に経験値を与え、パズルのために、サーバーには何の費用もかかりません。"
   },
   "about.catalogue.puzzle": {
-    "of": "02c716309968",
+    "of": "da80c6927bbb",
     "back": "{game} (our version of {inspired}, at {sizes})",
     "review": {
       "by": "agent",
@@ -2571,7 +2571,7 @@
     }
   },
   "about.sites.d": {
-    "of": "9da9e4f4d202",
+    "of": "6a73b685be0f",
     "back": "Have you played for years on ItsYourTurn or GoldToken? Your record can come with you. If you email {mail} with the site and the name you used, the games, wins, losses and draws will be copied over by hand, game by game, so your page here shows them added to what you play here, as one record spanning every site you have brought. No other site shows a combined record like that. There are two things it is not. First, it is a snapshot copied once: games you play there afterwards will not appear here unless you contact us again. Second, what is combined is the record, not the rating. Numbers of games and wins can be added across sites, but each site measures ratings on its own scale, so a rating from another site is never mixed into the one here.",
     "review": {
       "by": "agent",
@@ -3852,7 +3852,7 @@
     }
   },
   "about.beta.b": {
-    "of": "3fc2763ab2cb",
+    "of": "936972f9b123",
     "back": "For now the door is by invitation. That keeps the site small while it is being built, and keeps the players' pages among people who were invited in. If I know someone who plays here, I can ask them for a code. If I do not, I can ask for one on the join page, which needs only a name, an email address and a sentence about what I like to play, or write to {mail}.",
     "review": {
       "by": "agent",

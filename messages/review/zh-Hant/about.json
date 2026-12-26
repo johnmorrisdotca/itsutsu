@@ -224,7 +224,7 @@
     }
   },
   "about.japan.a": {
-    "of": "5755d2fd4fe8",
+    "of": "eb42e03a8575",
     "back": "The family is half Japanese, and the games came with the heritage. <game freestyle>Five in a row</game>, go, and <game reversi>Othello</game> were played at home long before any of them were played through a screen, and the Japanese names beside the labels here are not decoration — they are what the games were called at the table. The name of the site is the number. {name}, <em>{reading}</em>, is simply “five”: the five stones in a row, and the five stones in the mark.",
     "review": {
       "by": "agent",
@@ -1680,7 +1680,7 @@
     }
   },
   "about.catalogue.d.other": {
-    "of": "402622e6dd88",
+    "of": "550300b06c03",
     "back": "Of the families, {groups} are not board games at all: {families} hold {count} puzzles for one person: {puzzles}. Each is made in your own browser from a number, with exactly one answer, and timed from your first entry. The site checks a finished grid and pays a member XP for it, and nothing about a puzzle costs a server anything.",
     "review": {
       "by": "agent",
@@ -1688,16 +1688,16 @@
     }
   },
   "about.catalogue.d.one": {
-    "of": "402622e6dd88",
+    "of": "550300b06c03",
     "back": "Of the families, {groups} are not board games at all: {families} hold {count} puzzle for one person: {puzzles}. Each is made in your own browser from a number, with exactly one answer, and timed from your first entry. The site checks a finished grid and pays a member XP for it, and nothing about a puzzle costs a server anything.",
     "review": {
       "by": "agent",
       "on": "2026-12-15"
     },
-    "unused": "這些類別中，有 {groups} 個根本不是棋盤遊戲：{families} 收有 {count} 個給一個人玩的謎題：{puzzles}。每個都是在你自己的瀏覽器裡，由一個數字產生，只有唯一一個答案，並從你第一次輸入開始計時。網站會檢查完成的方格，並付給會員經驗值，而謎題的任何部分都不會花伺服器任何成本。"
+    "unused": "這些類別中，有 {groups} 個根本不是棋盤遊戲：{families} 收有 {count} 個給一個人玩的謎題：<puzzles></puzzles>。每個都是在你自己的瀏覽器裡，由一個數字產生，只有唯一一個答案，並從你第一次輸入開始計時。網站會檢查完成的方格，並付給會員經驗值，而謎題的任何部分都不會花伺服器任何成本。"
   },
   "about.catalogue.puzzle": {
-    "of": "ece22994a38f",
+    "of": "207620cfbefc",
     "back": "{game}, our own version, inspired by {inspired}, at {sizes}",
     "review": {
       "by": "agent",
@@ -2569,7 +2569,7 @@
     }
   },
   "about.sites.d": {
-    "of": "1b7350716f7d",
+    "of": "32ed4024afec",
     "back": "Played for years on ItsYourTurn or GoldToken? Your record can come with you. Write to {mail} with the site and the name you played under, and it will be copied over by hand — games, wins, losses and draws, game by game — so your page here shows it added to what you play here, as one record across every site you have brought. No other site shows a record combined like that. Two points to explain. It is a snapshot, copied once: games you play there afterwards do not appear here unless you write again. And it is a combined record, never a combined rating — games and wins add up across sites, but each site measures its rating on its own scale, so a rating from elsewhere is never mixed into the one here.",
     "review": {
       "by": "agent",
@@ -3849,7 +3849,7 @@
     }
   },
   "about.beta.b": {
-    "of": "e1a8ab056991",
+    "of": "a505d3c3ce94",
     "back": "For now the site is by invitation, keeping it small during development and limiting player pages to invited members. If you know a player here, ask them for an invite code. You can also request one on the sign-up page with your name, email and a sentence about what you like to play, or write to {mail}.",
     "review": {
       "by": "agent",
