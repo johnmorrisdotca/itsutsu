@@ -58,6 +58,7 @@
     "replay.leadAll": { "text": "Jede beendete Partie, die neueste zuerst. Öffnen Sie eine, um sie Stein für Stein nachzuspielen.", "back": "Every finished game, newest first. Open one to replay it stone by stone.", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.leadGame": { "text": "Jede beendete Partie von {game}, die neueste zuerst. Öffnen Sie eine, um sie Stein für Stein nachzuspielen.", "back": "Every finished game of {game}, newest first. Open one to replay it stone by stone.", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.memberUnknown": { "text": "Dieses Mitglied wurde nicht gefunden, daher ist dies die ungefilterte Übersicht.", "back": "That member could not be found, so this is the unfiltered record.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "replay.didYouMean": { "text": "Meinten Sie {name}?", "back": "Did you mean {name}?", "review": { "by": "agent", "on": "2026-12-25" } },
     "replay.filtersInvalid": { "text": "Diese Filter waren ungültig, daher ist dies die ungefilterte Übersicht.", "back": "Those filters were not valid, so this is the unfiltered record.", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.textHeadingAll": { "text": "{site} — jede beendete Partie", "back": "{site} — every finished game", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.textHeadingGame": { "text": "{site} — jede beendete Partie von {game}", "back": "{site} — every finished game of {game}", "review": { "by": "agent", "on": "2026-12-15" } },

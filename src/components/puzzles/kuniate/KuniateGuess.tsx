@@ -46,6 +46,7 @@ export function KuniateGuess({ guessed, disabled, onGuess }: { guessed: readonly
     onGuess(code);
   };
   const onKey = (event: KeyboardEvent<HTMLInputElement>) => {
+    if (event.nativeEvent.isComposing || event.keyCode === 229) return;
     if (event.key === "Enter" && matches[0] !== undefined) {
       event.preventDefault();
       take(matches[0].code);

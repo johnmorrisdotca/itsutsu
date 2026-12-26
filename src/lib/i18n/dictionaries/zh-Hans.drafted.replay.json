@@ -58,6 +58,7 @@
     "replay.leadAll": { "text": "每一局已结束的对局，最新的在前。打开一局，就能逐子回放。", "back": "Every finished game, newest first. Open one to replay it stone by stone.", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.leadGame": { "text": "{game}每一局已结束的对局，最新的在前。打开一局，就能逐子回放。", "back": "Every finished game of {game}, newest first. Open one to replay it stone by stone.", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.memberUnknown": { "text": "找不到那位会员，所以这里显示的是未经筛选的记录。", "back": "That member could not be found, so this is the unfiltered record.", "review": { "by": "agent", "on": "2026-12-15" } },
+    "replay.didYouMean": { "text": "你是不是要找“{name}”？", "back": "Did you mean {name}?", "review": { "by": "agent", "on": "2026-12-25" } },
     "replay.filtersInvalid": { "text": "那些筛选条件无效，所以这里显示的是未经筛选的记录。", "back": "Those filters were not valid, so this is the unfiltered record.", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.textHeadingAll": { "text": "{site}——每一局已结束的对局", "back": "{site} — every finished game", "review": { "by": "agent", "on": "2026-12-15" } },
     "replay.textHeadingGame": { "text": "{site}——{game}每一局已结束的对局", "back": "{site} — every finished game of {game}", "review": { "by": "agent", "on": "2026-12-15" } },

@@ -17,12 +17,12 @@ describe("the open-source credit under a game", () => {
   });
 
   it("credits every game a package plays, and every package a game here runs on", () => {
-    // Each game package the site depends on (bar Tane, seeded randomness under several games, Korokoro, on the dice page, and the board client, which is no game's) is credited under some game.
+    // Each game package the site depends on (bar Tane, seeded randomness under several games, Korokoro, on the dice page, and Ludishtein and the board client, which are no game's) is credited under some game.
     const credited = new Set([...EVERY_GAME_KEY.map(openSourceOf).filter((one) => one !== null), ...Object.values(OPEN_SOURCE_ALSO).flat()]);
     const games = Object.keys(pkg.dependencies)
       .filter((name) => name.startsWith("@johnmorrisdotca/"))
       .map((name) => name.slice("@johnmorrisdotca/".length))
-      .filter((name) => !["tane", "korokoro", "sumilabu-client"].includes(name));
+      .filter((name) => !["tane", "korokoro", "ludishtein", "sumilabu-client"].includes(name));
     for (const name of games) expect(credited.has(name as OpenSourcePackage), `${name} is credited under no game`).toBe(true);
     expect(openSourceOf("cube")).toBe("kyuubu");
     expect(openSourceOf("suido")).toBe("suido");

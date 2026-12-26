@@ -68,6 +68,9 @@ importers:
       '@johnmorrisdotca/kyuubu':
         specifier: 1.16.2
         version: 1.16.2(react@19.2.8)
+      '@johnmorrisdotca/ludishtein':
+        specifier: ^1.0.1
+        version: 1.0.1
       '@johnmorrisdotca/meikyuu':
         specifier: 3.5.0
         version: 3.5.0
@@ -645,6 +648,10 @@ packages:
     peerDependenciesMeta:
       react:
         optional: true
+
+  '@johnmorrisdotca/ludishtein@1.0.1':
+    resolution: {integrity: sha512-tER0/u8l/+EKrqi6IJ5M5rEKjxOv4UdweLturTRGLaG6KxO5VQNbHukItpewQfsXYIkvTDhT+0Tx3JeKwlgd9A==}
+    engines: {node: '>=22'}
 
   '@johnmorrisdotca/meikyuu@3.5.0':
     resolution: {integrity: sha512-N1RWoyHtSmbL4XCHw1Bve9qA4uf24esDm7YciXFJEWnxWfq9/IGyJ3FKcg51Ii/Xpospsdm0BLytLohKkMq7ZQ==}
@@ -3668,6 +3675,8 @@ snapshots:
   '@johnmorrisdotca/kyuubu@1.16.2(react@19.2.8)':
     optionalDependencies:
       react: 19.2.8
+
+  '@johnmorrisdotca/ludishtein@1.0.1': {}
 
   '@johnmorrisdotca/meikyuu@3.5.0': {}
 

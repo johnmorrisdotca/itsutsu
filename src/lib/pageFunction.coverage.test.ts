@@ -171,6 +171,7 @@ const GAME_PACKAGES_A_PAGE_PRINTS: ReadonlyMap<string, string> = new Map<string,
   ["@johnmorrisdotca/tsunagi/draw", "The board itself, drawn by the package and nowhere else (TsunagiGrid.tsx): pure SVG text with no DOM, 14 KB gzipped of which a page prints every level preview, every finished board and the board in play."],
   ["@johnmorrisdotca/tsunagi/renumbered", "Where each old level went (2 KB), for a browser's own record of its solves moved to the new numbers (`tsunagiKept.ts`), reached through the set-up screen."],
   ["@johnmorrisdotca/toranpu/card-backs", "The backs a reader may choose, reached by every face-down card a finished patience game's replay draws; about 11 KB, and the server draws only the Itsutsu back."],
+  ["@johnmorrisdotca/ludishtein", "Not a game: the closest player's name, printed under a history search that finds nothing (lib/history/nameSuggestion.ts)."],
 ]);
 
 /*

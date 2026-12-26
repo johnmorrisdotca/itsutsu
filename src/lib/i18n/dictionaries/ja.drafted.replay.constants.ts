@@ -306,6 +306,11 @@ export const JA_DRAFTED_REPLAY: Partial<Record<PhraseKey, DraftedPhrase>> = {
     back: "That member could not be found, so the whole unfiltered record is shown.",
     review: AGENT_READ,
   },
+  "replay.didYouMean": {
+    text: "もしかして：{name}",
+    back: "Did you mean {name}?",
+    review: { by: "agent", on: "2026-12-25" },
+  },
   "replay.filtersInvalid": {
     text: "その絞り込みは使えないので、絞り込まない全体の記録を表示しています。",
     back: "Those filters could not be used, so the whole unfiltered record is shown.",
