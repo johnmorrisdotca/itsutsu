@@ -25,6 +25,6 @@ export type MosaicPicture = {
   width: number;
   height: number;
   title: MosaicTitle;
-  /** The language of the words drawn in the title bar; English where nobody says. */
-  say?: Say;
+  /** The language of the words drawn in the title bar. */
+  say: Say;
 };

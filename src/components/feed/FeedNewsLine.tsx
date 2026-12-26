@@ -5,7 +5,6 @@ import type { ReactNode } from "react";
 import { GameName } from "@/components/games/GameName";
 import { GameThumb } from "@/components/games/GameThumb";
 import { PlayerName } from "@/components/players/PlayerName";
-import { sizeWord } from "@/components/puzzles/puzzles.constants";
 import { LocalTime } from "@/components/ui/LocalTime";
 import { isPuzzleKind } from "@/lib/catalogue/gameKeys";
 import { FEED_KINDS } from "@/lib/feed/feed.constants";
@@ -16,8 +15,8 @@ import { SITE_NEWS } from "@/lib/feed/siteNews.constants";
 import { matchPath, standingsPath } from "@/lib/gomoku/slugs";
 
 import { SolveTime } from "@/components/puzzles/SolveTime";
-import { PUZZLE_LEVEL_DISPLAY } from "@/lib/puzzles/puzzles.constants";
-import type { PuzzleLevel } from "@/lib/puzzles/puzzles.types";
+import { levelNameOf } from "@/lib/puzzles/puzzleCopy";
+import { sizeWordIn } from "@/lib/puzzles/sizeWord";
 
 /**
  * ONE LINE OF THE SITE'S NEWS, or one day's new games.
@@ -79,12 +78,11 @@ function person(who: FeedPerson, say: Say, testId: string): ReactNode {
 }
 
 /** A best time's board, in brackets after the game: "Number Place (9×9, hard)", never "Solitaire draw 1 easy". */
-function boardWords(entry: FeedNewsEntry): string {
+function boardWords(entry: FeedNewsEntry, say: Say): string {
   const parts = bestTimeParts(entry.subject);
   if (parts === null || entry.variant === null) return "";
   const kind = isPuzzleKind(entry.variant) ? entry.variant : undefined;
-  const level = PUZZLE_LEVEL_DISPLAY[parts.level as PuzzleLevel]?.label.toLowerCase() ?? parts.level;
-  return `(${sizeWord(parts.size, kind)}, ${level})`;
+  return `(${sizeWordIn(parts.size, kind, say)}, ${levelNameOf(parts.level, say.locale)})`;
 }
 
 /**
@@ -116,7 +114,7 @@ function slot(name: string, entry: FeedNewsEntry | FeedAddedEntry, say: Say): Re
     case "game":
       return entry.variant === null ? null : <GameName variant={entry.variant} />;
     case "board":
-      return boardWords(entry);
+      return boardWords(entry, say);
     case "time": {
       // The time opens the solve it was, as every time on a board of solves does.
       const parts = bestTimeParts(entry.subject);

@@ -1,5 +1,5 @@
 import { TOBIISHI_LEVELS_A_SIZE } from "@/lib/puzzles/tobiishi/levelCounts";
-import { TOBIISHI_SIZES, tobiishiJumpsWord } from "@/lib/puzzles/tobiishi/sizes";
+import { TOBIISHI_SIZES } from "@/lib/puzzles/tobiishi/sizes";
 
 import type { LevelChipsCopy } from "./LevelChips";
 
@@ -30,7 +30,7 @@ export const TOBIISHI_COPY = {
   levelsNote:
     "A level is a board with a few pegs on it and a goal hole, the same for everybody. Pick a length, then any level of it: Start plays the first one you have not solved. A level has no hint and no clock to run out, so a time on it is one anybody can be compared with.",
   /** The front door's line for the levels: how many there are of each length, read from the sizes and never typed. */
-  levelsLine: `${TOBIISHI_SIZES.map((size) => `${TOBIISHI_LEVELS_A_SIZE} of ${tobiishiJumpsWord(size)}`).join(", ")}: nine boards, three goal holes each.`,
+  levelsLine: `${TOBIISHI_SIZES.map((size) => `${TOBIISHI_LEVELS_A_SIZE} of ${size} jumps`).join(", ")}: nine boards, three goal holes each.`,
   /** The line under the board before the first jump. */
   howTo: "Tap a peg, then the empty hole it should jump to, or drag it there. Leave one peg, in the goal.",
   /** The line under the board once there are jumps: how far it has got. */

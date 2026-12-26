@@ -4,7 +4,7 @@ import Link from "@/components/ui/Link";
 import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { RAISED_LINK, STRETCHED_LINK } from "@/components/ui/ui.constants";
 import { NAME_KANJI_CLASS } from "./games.constants";
-import { type GameKey, gameCopyOf } from "@/lib/catalogue/gameKeys";
+import { type GameKey, gameCopyOf, isGameKey } from "@/lib/catalogue/gameKeys";
 import { aliasQuery, aliasedVariant } from "@/lib/legacy/gameAliases";
 import { gameKeyFor, gamePath } from "@/lib/gomoku/slugs";
 
@@ -77,7 +77,7 @@ export function GameName({
 }) {
   const say = usePageTranslations();
   const known = knownGame(variant, name);
-  const copy = known === null ? null : gameCopyOf(known);
+  const copy = known === null ? null : gameCopyOf(known, say.locale);
 
   if (known === null || copy === null) {
     return (
@@ -121,7 +121,7 @@ export function GameName({
 /** Which of our games this is, whether it arrived as a key, a slug or a name — a puzzle's key or slug included. */
 function knownGame(variant: string | undefined, name: string | undefined): GameKey | null {
   if (variant !== undefined) {
-    if (gameCopyOf(variant) !== null) return variant as GameKey;
+    if (isGameKey(variant)) return variant;
     return gameKeyFor(variant);
   }
   return name === undefined ? null : aliasedVariant(name);

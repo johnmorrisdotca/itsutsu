@@ -1,3 +1,4 @@
+import { stored } from "@/lib/i18n/messageRegistry";
 import { translatorFor } from "@/lib/i18n/translations";
 import type { Say } from "@/lib/i18n/messages.types";
 import type { Locale } from "../i18n/i18n.types";
@@ -80,13 +81,19 @@ export function allCountries(locale: Locale = "en"): MemberCountry[] {
   return built;
 }
 
+/** The names most stored countries are written in, which a page in another language is handed beside its own. */
+export function englishCountryNames(): Partial<Record<MemberCountryCode, string>> {
+  return stored.countries ?? Object.fromEntries(COUNTRY_CODES.map((code) => [code, countryNameIn(code, "en")]));
+}
+
 /** fold(name) -> code, for a given list of countries, plus every alias. */
 function foldedLookup(countries: MemberCountry[]): Map<string, MemberCountryCode> {
   const built = new Map<string, MemberCountryCode>();
+  const english = englishCountryNames();
   // The name in the list's own language, and in English, which is what most of what is stored says.
   for (const country of countries) {
     built.set(fold(country.name), country.code);
-    built.set(fold(countryNameIn(country.code, "en")), country.code);
+    built.set(fold(english[country.code] ?? ""), country.code);
   }
   for (const [alias, code] of Object.entries(COUNTRY_ALIASES)) built.set(fold(alias), code);
   return built;

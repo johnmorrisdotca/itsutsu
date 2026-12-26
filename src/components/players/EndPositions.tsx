@@ -100,6 +100,7 @@ export function EndPositions({
       }
       const { width, height } = MOSAIC_SHAPES[shapeForScreen()];
       const svg = mosaicSvg({
+        say,
         frames,
         pick: MOSAIC_PICKS.spread,
         size,

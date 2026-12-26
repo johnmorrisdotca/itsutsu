@@ -47,7 +47,7 @@ export function PuzzleShelf({
       <div className={PICK_TILE_GRID} role="radiogroup" aria-label={say.pairName(family.title, "").text}>
         {/* The puzzles alone: a party game on the same shelf (Cards' family games) is set up at its own table, from its own page. */}
         {family.games.filter(isPuzzleKind).map((kind) => {
-          const copy = gameCopyFor(kind);
+          const copy = gameCopyFor(kind, locale);
           return (
             <label
               key={kind}
@@ -76,7 +76,7 @@ export function PuzzleShelf({
         })}
       </div>
       <span className="text-xs leading-snug text-muted" data-testid="set-up-variant-hint">
-        {gameCopyFor(chosen).tagline}
+        {gameCopyFor(chosen, locale).tagline}
       </span>
     </>
   );

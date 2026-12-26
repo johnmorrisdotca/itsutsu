@@ -5,7 +5,8 @@ import { describe, expect, it } from "vitest";
 import { PUZZLE_KIND_LIST, PUZZLE_LEVEL_DISPLAY, PUZZLE_SPECS, sizesOffered } from "@/lib/puzzles/puzzles.constants";
 
 import { offeredLine } from "./offeredLine";
-import { sizeWord } from "./puzzles.constants";
+import { translatorFor } from "@/lib/i18n/translations";
+import { sizeWordIn } from "@/lib/puzzles/sizeWord";
 
 /**
  * A FRONT DOOR NAMES EVERY BOARD ITS SET-UP OFFERS. The owner, 2026-09-26:
@@ -18,7 +19,7 @@ describe("the line under a puzzle's description", () => {
     for (const kind of PUZZLE_KIND_LIST) {
       const line = offeredLine(kind);
       const [sizes, levels] = line.split(" · ");
-      expect(sizes, `${kind}'s boards`).toBe(sizesOffered(kind).map((side) => sizeWord(side, kind)).join(", "));
+      expect(sizes, `${kind}'s boards`).toBe(sizesOffered(kind).map((side) => sizeWordIn(side, kind, translatorFor("en"))).join(", "));
       for (const level of PUZZLE_SPECS[kind].levels) expect(levels, `${kind}'s levels`).toContain(PUZZLE_LEVEL_DISPLAY[level].label.toLowerCase());
     }
   });

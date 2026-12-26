@@ -154,7 +154,7 @@ export function survive(kind: PuzzleKind, size: number, word: string, rows: numb
   const guesses: string[] = [];
   const open = (after: readonly string[], among: readonly string[]) => {
     const keep = backwardsKeep(kind, after, word);
-    return among.filter((each) => each !== word && breaksKeep(keep, each) === null);
+    return among.filter((each) => each !== word && brokenHold(keep, each) === null);
   };
   while (guesses.length < rows) {
     const choices = open(guesses, pool);

@@ -100,10 +100,11 @@ function read(path: string): Module {
   return entry;
 }
 
-/** What the Client Components under these files can ask for. */
-function needed(entries: readonly string[]): { keys: Set<string>; copy: Set<string> } {
+/** What the Client Components under these files can ask for, and the files that ask. */
+function needed(entries: readonly string[]): { keys: Set<string>; copy: Set<string>; files: Set<string> } {
   const keys = new Set<string>();
   const copy = new Set<string>();
+  const files = new Set<string>();
   const seen = new Set<string>();
   const queue: [string, boolean][] = entries.map((entry) => [entry, false]);
   while (queue.length > 0) {
@@ -114,12 +115,13 @@ function needed(entries: readonly string[]): { keys: Set<string>; copy: Set<stri
     if (seen.has(mark) || from.action) continue;
     seen.add(mark);
     if (client) {
+      files.add(path);
       from.keys.forEach((key) => keys.add(key));
       from.copy.forEach((table) => copy.add(table));
     }
     for (const to of from.imports) queue.push([to, client]);
   }
-  return { keys, copy };
+  return { keys, copy, files };
 }
 
 function files(dir: string, names: RegExp): string[] {
@@ -180,6 +182,11 @@ export function pagesAndTheirWords(): { page: string; sections: string[]; phrase
       const need = needed(drawn);
       return { page, sections: drawn.map(declaredSection).filter((name) => name !== null), phrases: [...need.keys], copy: [...need.copy] };
     });
+}
+
+/** Every file of ours a browser may run, by its path under src. */
+export function browserFiles(): string[] {
+  return [...needed(files(SITE, DRAWN)).files].map((path) => relative(SOURCE, path)).sort();
 }
 
 /** One key to a line, so a change to what a page asks for reads as that change. */

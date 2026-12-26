@@ -6,6 +6,7 @@ import { playerNumberName } from "@/lib/gomoku/seatWords";
 import { translatorFor } from "./translations";
 import { QUICK_PHRASES, storedReaction } from "@/lib/history/reactions.constants";
 import { unpackText } from "@/lib/packed/pack";
+import { englishCountryNames } from "@/lib/social/countries";
 
 import type { Locale } from "./i18n.types";
 import { messagesFor } from "./messageRegistry";
@@ -70,6 +71,7 @@ export function pageWords(locale: Locale, section: string = "base"): PageText {
     reactions: locale !== "en" && needed.phrases.includes("played.quickHello")
       ? Object.fromEntries(QUICK_PHRASES.map(({ phrase }) => [phrase, storedReaction(phrase)]))
       : undefined,
+    countries: locale !== "en" && needed.phrases.includes("countries.JP") ? englishCountryNames() : undefined,
     messages: messagesNamed(messagesFor(locale), needed.phrases),
     copy: locale === "en" ? undefined : wordsNamed(jaText(locale), needed),
   };

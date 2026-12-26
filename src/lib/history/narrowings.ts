@@ -1,5 +1,5 @@
 import { translatorFor } from "@/lib/i18n/translations";
-import { DEFAULT_LOCALE, type PhraseKey } from "@/lib/i18n/i18n.constants";
+import type { PhraseKey } from "@/lib/i18n/i18n.constants";
 import type { Locale, Vars } from "@/lib/i18n/i18n.types";
 import { playerPath } from "@/lib/rating/playerKey";
 import { shownName } from "@/lib/rating/shownName";
@@ -67,8 +67,7 @@ export type Narrowing = {
   alsoClears?: readonly string[];
   /**
    * The chip's words in the reader's language, where they have a phrase. The
-   * older chips still carry English `label` alone; this is how a new one says
-   * itself without that, and `label` stays beside it as the English form.
+   * older chips carry `label` alone; `phrase` is the key those words came from.
    */
   phrase?: { key: PhraseKey; vars: Vars };
   /** The chip's words in the reader's language where they come from a name's own kanji rather than a phrase: it is shown instead of `label`. */
@@ -109,17 +108,16 @@ export function appliedNarrowings(input: {
   const { player, outcome, pool, rated, verdict, ip = "", month = "", week = "", locale } = input;
   const monthRead = readMonth(month);
   const weekRead = readWeek(week);
-  const english = translatorFor(DEFAULT_LOCALE);
   const reader = translatorFor(locale);
-  /** "Finished in <span>", the English label and the reader's phrase side by side, as every chip with a phrase has them. */
-  const finishedIn = (key: string, when: (say: ReturnType<typeof translatorFor>) => string): Narrowing => ({
+  /** "Finished in <span>", as every chip with a phrase has it. */
+  const finishedIn = (key: string, when: string): Narrowing => ({
     key,
-    label: english("record.finishedIn", { when: when(english) }),
-    phrase: { key: "record.finishedIn", vars: { when: when(reader) } },
+    label: reader("record.finishedIn", { when }),
+    phrase: { key: "record.finishedIn", vars: { when } },
   });
-  /** A chip whose words are one phrase, the English beside the reader's. */
+  /** A chip whose words are one phrase. */
   const withPhrase = (key: string, phrase: PhraseKey | undefined): Narrowing | null =>
-    phrase === undefined ? null : { key, label: english(phrase), phrase: { key: phrase, vars: {} } };
+    phrase === undefined ? null : { key, label: reader(phrase), phrase: { key: phrase, vars: {} } };
   const list: (Narrowing | null)[] = [
     player === null
       ? null
@@ -133,7 +131,7 @@ export function appliedNarrowings(input: {
            * so the chip asks it rather than spelling it out a second time; the
            * full name still narrows the query, which is not what is shown.
            */
-          label: english("played.playersGames", { name: shownName(player.name) }),
+          label: reader("played.playersGames", { name: shownName(player.name) }),
           phrase: { key: "played.playersGames", vars: { name: shownName(player.name) } },
           href: player.removable ? undefined : playerPath(player.name, player.memberId),
           ...(player.via === "member" ? { clears: "member" } : {}),
@@ -146,10 +144,10 @@ export function appliedNarrowings(input: {
     withPhrase("pool", pool === "" ? undefined : GAME_POOL_DISPLAY[pool]?.label),
     withPhrase("rated", rated === "" ? undefined : GAME_RATED_DISPLAY[rated]?.label),
     withPhrase("ip", ip === "" ? undefined : GAME_IP_DISPLAY[ip]?.label),
-    monthRead === null ? null : finishedIn("month", (say) => monthWords(monthRead, say)),
-    weekRead === null ? null : finishedIn("week", (say) => weekWords(weekRead, say)),
+    monthRead === null ? null : finishedIn("month", monthWords(monthRead, reader)),
+    weekRead === null ? null : finishedIn("week", weekWords(weekRead, reader)),
     // Unlike outcome, verdict has no player-independent reading at all — see verdictWhere.
-    verdict === "" || player === null ? null : named("verdict", verdictLabel(verdict, english), verdictIn(reader, verdict)),
+    verdict === "" || player === null ? null : named("verdict", verdictLabel(verdict, reader), verdictIn(reader, verdict)),
   ];
   return list.filter((one): one is Narrowing => one !== null);
 }

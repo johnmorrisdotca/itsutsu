@@ -33,7 +33,8 @@ import type { GamePanelProps } from "./game.types";
  * result theirs.
  */
 export function PasteMoves({ session, actions }: GamePanelProps) {
-  const PRACTICE_COPY = practiceCopy(usePageTranslations());
+  const say = usePageTranslations();
+  const PRACTICE_COPY = practiceCopy(say);
   const [text, setText] = useState("");
   const [said, setSaid] = useState<string | null>(null);
   // Which site the list came from, or null for anywhere — see `PRACTICE_COPY.paste.from`.
@@ -43,7 +44,7 @@ export function PasteMoves({ session, actions }: GamePanelProps) {
 
   function walk() {
     const site = from ?? siteOf(text);
-    const read = readMoves(text, size, site !== null ? [site] : formatsFor(variant, { flips: spec.flips, go: spec.go }));
+    const read = readMoves(text, size, site !== null ? [site] : formatsFor(variant, { flips: spec.flips, go: spec.go }), say);
     if (read.points.length === 0) {
       setSaid(read.problem ?? PRACTICE_COPY.paste.nothing);
       return;

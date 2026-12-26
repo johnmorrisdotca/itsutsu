@@ -1,5 +1,5 @@
 "use client";
-import { translatorFor } from "@/lib/i18n/translations";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { Paired } from "@/components/i18n/Paired";
 import { useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
@@ -59,6 +59,7 @@ function day(iso: string): string {
  * words were last set, which came down with the list.
  */
 export function AdminMembers() {
+  const say = usePageTranslations();
   const queryClient = useQueryClient();
   const { data } = useQuery<{
     items: MemberSummary[];
@@ -197,7 +198,7 @@ export function AdminMembers() {
                 {member.kind === MEMBER_KINDS.robot ? null : (
                   <span data-testid="member-age">
                     {" · "}
-                    {ageBandLabel(member.ageBand) === null ? ADMIN_AGE_COPY.rowUnsaid : ADMIN_AGE_COPY.row(translatorFor("en")(ageBandLabel(member.ageBand)!.label))}
+                    {ageBandLabel(member.ageBand) === null ? ADMIN_AGE_COPY.rowUnsaid : ADMIN_AGE_COPY.row(say(ageBandLabel(member.ageBand)!.label))}
                     {member.consent === null ? "" : ` · ${ADMIN_AGE_COPY.rowConsented}`}
                   </span>
                 )}

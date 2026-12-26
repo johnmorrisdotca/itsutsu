@@ -1,5 +1,5 @@
 "use client";
-import { translatorFor } from "@/lib/i18n/translations";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { useEffect, useRef, useState } from "react";
 
 import { wordsCopy } from "@/components/mine/mine.copy";
@@ -62,7 +62,7 @@ import type { AdminDrawFields, MemberWordsModalProps } from "./admin.types";
  * closing or saving clears it.
  */
 export function MemberWordsModal({ member, onClose, onSaved }: MemberWordsModalProps) {
-  const WORDS_COPY = wordsCopy(translatorFor("en"));
+  const WORDS_COPY = wordsCopy(usePageTranslations());
   const dialog = useRef<HTMLDialogElement>(null);
   /*
    * Whether the operator has agreed to replace the words that are there. It

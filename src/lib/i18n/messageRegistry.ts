@@ -21,8 +21,8 @@ export function messagesFor(locale: Locale): MessageTree {
   return tree;
 }
 
-/** Stored game names, reaction values and surface identifiers are stable across languages. */
-export const stored: Pick<PageText, "surfaces" | "pairNames" | "reactions"> = {};
+/** Stored game names, reaction values, country names and surface identifiers are stable across languages. */
+export const stored: Pick<PageText, "surfaces" | "pairNames" | "reactions" | "countries"> = {};
 
 export function registerPageMessages(locale: Locale, text: PageText) {
   if (typeof window === "undefined") return;
@@ -30,4 +30,5 @@ export function registerPageMessages(locale: Locale, text: PageText) {
   if (text.surfaces) stored.surfaces = text.surfaces;
   if (text.pairNames) stored.pairNames = text.pairNames;
   if (text.reactions) stored.reactions = text.reactions;
+  if (text.countries) stored.countries = text.countries;
 }

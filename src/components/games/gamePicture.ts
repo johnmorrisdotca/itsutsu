@@ -1,4 +1,4 @@
-import { type GameKey, gameCopyOf } from "@/lib/catalogue/gameKeys";
+import { type GameKey, isGameKey } from "@/lib/catalogue/gameKeys";
 import { gameKeyFor } from "@/lib/gomoku/slugs";
 import { aliasedVariant } from "@/lib/legacy/gameAliases";
 
@@ -20,7 +20,7 @@ import { aliasedVariant } from "@/lib/legacy/gameAliases";
  */
 export function pictureOf({ variant, name }: { variant?: string; name?: string }): GameKey | null {
   if (variant !== undefined) {
-    if (gameCopyOf(variant) !== null) return variant as GameKey;
+    if (isGameKey(variant)) return variant;
     return gameKeyFor(variant);
   }
   return name === undefined ? null : aliasedVariant(name);

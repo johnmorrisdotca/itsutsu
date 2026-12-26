@@ -38,11 +38,11 @@ describe("appliedNarrowings", () => {
     expect(appliedNarrowings({ ...NONE, week: "2026-09-22" })).toMatchObject([]);
   });
 
-  it("writes the month and the week in the reader's language, and keeps the English label beside them", () => {
+  it("writes the month and the week in the reader's language", () => {
     const [month] = appliedNarrowings({ ...NONE, locale: "ja", month: "2026-09" });
     expect(month).toMatchObject({
       key: "month",
-      label: "Finished in September 2026",
+      label: "2026年9月に終了",
       phrase: { key: "record.finishedIn", vars: { when: "2026年9月" } },
     });
     const [week] = appliedNarrowings({ ...NONE, locale: "ja", week: "2026-09-21" });

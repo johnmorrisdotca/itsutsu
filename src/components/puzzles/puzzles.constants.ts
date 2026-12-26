@@ -1,9 +1,6 @@
 import { STONE_SETS } from "@/components/board/Board.constants";
 import type { BoardThemeTokens } from "@/components/board/board.types";
 import { colourOfPair, marbleShades, TSUNAGI_COLOUR_SETS, TSUNAGI_DEFAULT_COLOUR_SET, type TsunagiBoardLook } from "@johnmorrisdotca/tsunagi/draw";
-import type { PuzzleKind } from "@/lib/puzzles/puzzles.types";
-import { CARD_SIZE_WORDS, PUZZLE_SIZE_NAMES } from "@/lib/puzzles/puzzles.constants";
-import { suidoSizeWord } from "@/lib/puzzles/suido/sizes";
 
 /*
  * The look of a puzzle: the grid, its cells and the keys under it.
@@ -110,24 +107,6 @@ export const PUZZLE_COUNTDOWN_URGENT = "font-bold text-shu ring-2 ring-current m
 
 /** How often the clock is redrawn: once a second, in the browser, and never on a server. */
 export const PUZZLE_CLOCK_TICK_MS = 1000;
-
-/** What a page says about a size: the cells across a grid, or the letters of a Gomoji word, which is not a square. */
-export function sizeWord(size: number, kind?: PuzzleKind): string {
-  if (kind === "gomoji" || kind === "gomojiMot" || kind === "gomojiWort" || kind === "gomojiPop") return `${size} letters`;
-  if (kind === "gomojiKana") return `${size} kana`;
-  // A Kumimoji's size is the hand it opens with.
-  if (kind === "kumimoji") return `${size} tiles`;
-  // Koushi comes at one size, the lattice; what a reader wants told is what is in it.
-  if (kind === "koushi") return "6 words";
-  // A card game's is what its size tiles choose: the cards Solitaire's stock turns, FreeCell's cells, Spider's suits.
-  const cards = kind === undefined ? undefined : CARD_SIZE_WORDS[kind];
-  if (cards !== undefined) return cards.word(size);
-  // A Mahjong size is a layout, called by its name; its width in tiles is only the number on its picture.
-  if (kind === "mahjong") return PUZZLE_SIZE_NAMES.mahjong[size]?.label ?? `${size} across`;
-  // A Suido's long boards are a width and a height in one number (`suido/sizes.ts`): 507 is 5×7.
-  if (kind === "suido") return suidoSizeWord(size);
-  return `${size}×${size}`;
-}
 
 /** The cages' dashed outlines, one drawing laid over the whole grid (Sum Cages). */
 export const PUZZLE_CAGE_LINES = "pointer-events-none absolute inset-0 h-full w-full stroke-ink/70 [stroke-dasharray:4_3] [stroke-width:1]";

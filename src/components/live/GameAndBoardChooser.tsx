@@ -174,7 +174,7 @@ export function GameAndBoardChooser({
           >
             {sizes.map((option) => (
               <option key={option} value={option}>
-                {boardWords(value.variant as RuleVariant, option)}
+                {boardWords(value.variant as RuleVariant, option, say)}
               </option>
             ))}
           </Select>

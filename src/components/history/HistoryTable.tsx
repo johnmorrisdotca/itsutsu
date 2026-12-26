@@ -99,7 +99,7 @@ export function HistoryTable({ items, emptyNote }: { items: GameSummary[]; empty
 
               {/* The archive is nobody's side of a game, so a win is a tick and the colour is named. */}
               <span className="inline-flex items-center gap-1 justify-self-end rounded-full border border-rule px-2.5 py-0.5 text-xs font-medium" data-testid="history-row-result">
-                <ResultMark kind={seatResult(game.result, null, result.label).mark} />
+                <ResultMark kind={seatResult(game.result, null, result.label, say).mark} />
                 <Paired en={result.label} kanji={result.kanji} kanjiClassName="ml-1.5 text-muted" />
               </span>
               <CardArrow className="absolute top-1/2 right-3 -translate-y-1/2" />

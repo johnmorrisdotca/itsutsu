@@ -79,6 +79,13 @@ export function isRuleVariant(key: string): key is RuleVariant {
  */
 export const EVERY_KIND_KEY: readonly GameKey[] = [...RULE_VARIANT_LIST, ...PUZZLE_KIND_LIST, ...PARTY_KIND_LIST, ...CASUAL_KIND_LIST, ...HOUSEKI_KIND_LIST];
 
+const KINDS: ReadonlySet<string> = new Set(EVERY_KIND_KEY);
+
+/** Whether a key read off a stored row or an address is a game this deploy has. */
+export function isGameKey(key: string): key is GameKey {
+  return KINDS.has(key);
+}
+
 /**
  * Every game, puzzle and party game, in that order: the whole catalogue, what
  * the cards and the lists show — one each. A language or a word list is a

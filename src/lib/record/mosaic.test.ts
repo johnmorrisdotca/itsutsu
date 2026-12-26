@@ -98,7 +98,7 @@ const BOARD = /<rect [^>]*rx="/g;
 /** A picture of these frames in one of the two shapes, titled "Ann vs Bo". */
 function picture(frames: readonly MosaicFrame[], shape: MosaicShape = "landscape", details: readonly string[] = ["2026-09-25", "itsutsu.com"]): string {
   const { width, height } = MOSAIC_SHAPES[shape];
-  return mosaicSvg({ frames, pick: MOSAIC_PICKS.spread, size: 9, grid: BOARD_GRIDS.lines, width, height, title: { name: "Ann vs Bo", details } });
+  return mosaicSvg({ say: translatorFor("en"), frames, pick: MOSAIC_PICKS.spread, size: 9, grid: BOARD_GRIDS.lines, width, height, title: { name: "Ann vs Bo", details } });
 }
 
 describe("mosaicGrid", () => {
@@ -197,6 +197,7 @@ describe("mosaicSvg's labels and title bar", () => {
   it("never lets a typed name out of its text", () => {
     const { width, height } = MOSAIC_SHAPES.landscape;
     const svg = mosaicSvg({
+      say: translatorFor("en"),
       frames,
       pick: MOSAIC_PICKS.spread,
       size: 9,

@@ -1,5 +1,5 @@
 "use client";
-import { translatorFor } from "@/lib/i18n/translations";
+import { usePageTranslations } from "@/components/i18n/LocaleProvider";
 import { useState } from "react";
 
 import { Select } from "@/components/ui/Controls";
@@ -27,7 +27,7 @@ import type { MemberAgeControlProps } from "./admin.types";
  * own form meets, and logs the act without the parent's name.
  */
 export function MemberAgeControl({ member, busy, onSet }: MemberAgeControlProps) {
-  const OPERATOR = translatorFor("en");
+  const say = usePageTranslations();
   const [pending, setPending] = useState<string | null>(null);
   const [name, setName] = useState("");
   const [relationship, setRelationship] = useState<string>(PARENT_RELATIONSHIPS.parent);
@@ -64,7 +64,7 @@ export function MemberAgeControl({ member, busy, onSet }: MemberAgeControlProps)
         </option>
         {AGE_BAND_LIST.map((band) => (
           <option key={band} value={band}>
-            {OPERATOR(AGE_BAND_DISPLAY[band].label)}
+            {say(AGE_BAND_DISPLAY[band].label)}
           </option>
         ))}
       </Select>
@@ -86,7 +86,7 @@ export function MemberAgeControl({ member, busy, onSet }: MemberAgeControlProps)
             <Select value={relationship} onChange={(event) => setRelationship(event.target.value)}>
               {PARENT_RELATIONSHIP_LIST.map((option) => (
                 <option key={option} value={option}>
-                  {OPERATOR(PARENT_RELATIONSHIP_DISPLAY[option])}
+                  {say(PARENT_RELATIONSHIP_DISPLAY[option])}
                 </option>
               ))}
             </Select>
