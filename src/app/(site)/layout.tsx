@@ -141,9 +141,9 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
           browser gets it, and an English reader is never sent a word of it.
         */}
         <TestModeBanner />
-        {/* The offline keeper, started on every page, and the line that says so when there is no connection. */}
-        <OfflineKeeper />
         <JaLocale locale={locale} text={pageWords(locale)}>
+          {/* The offline keeper, started on every page, and the line that says so when there is no connection. */}
+          <OfflineKeeper />
           <AddressLanguage own={own} />
           {children}
           <LanguageOffer account={account === null ? null : own} />
