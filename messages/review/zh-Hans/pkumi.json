@@ -363,7 +363,7 @@
     }
   },
   "pkumi.tiles.formsOne": {
-    "of": "5876a7085694",
+    "of": "9ac51dd4370e",
     "back": "{kana} plays as itself alone.",
     "review": {
       "by": "agent",
@@ -371,7 +371,7 @@
     }
   },
   "pkumi.tiles.formsMany": {
-    "of": "a0aac7f263f6",
+    "of": "23cd706a1ab1",
     "back": "{kana} plays as {count} kana, with nothing to choose: a line is a word if it spells one read any of these ways.",
     "review": {
       "by": "agent",
@@ -733,7 +733,7 @@
     }
   },
   "pkumi.solve.score": {
-    "of": "037fdf6ffd89",
+    "of": "423534f928ca",
     "back": "All {tiles} tiles in one crossword. {points} points: ten a tile, and the rest for speed.",
     "review": {
       "by": "agent",
@@ -750,7 +750,7 @@
     "unused": "{tiles}个字块全部放进一个填字游戏。得分{points}：每个字块10分，其余是速度分，每用一次辅助扣{per}，共用了{count}次。"
   },
   "pkumi.solve.scoreLess.other": {
-    "of": "3d09a72f50d3",
+    "of": "b8c0f6a70c75",
     "back": "All {tiles} tiles in one crossword. {points} points: ten a tile, and the rest for speed, less {per} for each of {count} Helps.",
     "review": {
       "by": "agent",

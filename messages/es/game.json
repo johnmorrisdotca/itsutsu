@@ -199,7 +199,7 @@
     "allowResignHint": "Cualquiera de los dos lugares puede abandonar la partida. Desactivado, una partida solo puede ganarse, quedar en empate o terminar por tiempo.",
     "openSeat": "Abierta a cualquiera",
     "openSeatHint": "Publique el otro lugar en la página de partidas. Quien responda primero se sienta como Blanco.",
-    "mustMoveBy": "{name} debe mover antes de {when}",
+    "mustMoveBy": "{name} debe mover antes de <when></when>",
     "nothingWaiting": "Ese era el último tablero que le esperaba.",
     "yourGames": "Sus partidas",
     "claimTurn": "Reclamar el turno",

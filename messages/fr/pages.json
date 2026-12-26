@@ -4,12 +4,12 @@
     "everyGame": "tous les jeux",
     "diceTitle": "Lanceur de dés",
     "diceDescription": "Touchez pour lancer de un à dix dés, du d4 au d100, avec un bonus, un avantage ou un désavantage : le total, les probabilités exactes, l’historique de vos lancers et vos statistiques.",
-    "diceIntro": "Korokoro {kanji}, le bruit de dés qui roulent : touchez le tapis pour lancer de un à dix dés, du d4 au d100, et lisez les probabilités de ce que vous avez obtenu. Vos lancers restent sur cet appareil.",
-    "diceAbout": "Chaque lancer vient du générateur cryptographique de votre appareil, alors personne, ce site compris, ne peut le prévoir ni l’orienter; choisissez une graine sous Aléatoire quand une table veut vérifier un lancer. Korokoro est un logiciel libre sous licence MIT, sur {github} et sur npm sous le nom {package}, pour tout site ou jeu qui veut des dés.",
+    "diceIntro": "Korokoro <kanji></kanji>, le bruit de dés qui roulent : touchez le tapis pour lancer de un à dix dés, du d4 au d100, et lisez les probabilités de ce que vous avez obtenu. Vos lancers restent sur cet appareil.",
+    "diceAbout": "Chaque lancer vient du générateur cryptographique de votre appareil, alors personne, ce site compris, ne peut le prévoir ni l’orienter; choisissez une graine sous Aléatoire quand une table veut vérifier un lancer. Korokoro est un logiciel libre sous licence MIT, sur <github></github> et sur npm sous le nom <package></package>, pour tout site ou jeu qui veut des dés.",
     "historyDescription": "Chaque partie jouée, avec les pierres dans l’ordre où elles ont été posées.",
     "releasesTitle": "Quoi de neuf",
     "releasesLead": "Les changements, du plus récent au plus ancien, dans les mots d’un joueur. Chaque modification figure dans le même commit que la note qui la décrit, de sorte que le journal reste à jour. La version du site que vous utilisez est indiquée.",
-    "releasesNote": "Chaque jeu se trouve sur {link}, et la façon de jouer à chacun est sous le jeu lui-même.",
+    "releasesNote": "Chaque jeu se trouve sur <link></link>, et la façon de jouer à chacun est sous le jeu lui-même.",
     "releasesOnePage": "une seule page",
     "releasesUnreadable": "L’historique des versions n’a pas pu être lu.",
     "releases": "{quantity, plural, one {{count} version} other {{count} versions}}",
@@ -18,6 +18,6 @@
     "running": "version {version} en service",
     "hideTime": "Masquer l’heure",
     "showTime": "Afficher l’heure",
-    "released": "Publication : {when}"
+    "released": "Publication : <when></when>"
   }
 }

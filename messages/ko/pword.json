@@ -96,8 +96,8 @@
     "credit": {
       "languageTool": "LanguageTool의 독일어 사전",
       "licence": "라이선스",
-      "words": "단어 출처: {source}, {wiktionary}. 순위는 Hermit Dave의 {frequency}(OpenSubtitles 2018 집계)를 기준으로 했어요. 모두 {licence}에 따라 사용해요.",
-      "kana": "단어 출처: Electronic Dictionary Research and Development Group의 {jmdict}. 해당 {licence}(CC BY-SA 4.0)에 따라 사용해요. 릴리스: {release}."
+      "words": "단어 출처: <source></source>, <wiktionary></wiktionary>. 순위는 Hermit Dave의 <frequency></frequency>(OpenSubtitles 2018 집계)를 기준으로 했어요. 모두 <licence></licence>에 따라 사용해요.",
+      "kana": "단어 출처: Electronic Dictionary Research and Development Group의 <jmdict></jmdict>. 해당 <licence></licence>(CC BY-SA 4.0)에 따라 사용해요. 릴리스: {release}."
     },
     "koushi": {
       "left": "{quantity, plural, other {남은 교환 {count}번}}",

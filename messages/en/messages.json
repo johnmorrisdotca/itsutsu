@@ -1,7 +1,7 @@
 {
   "messages": {
     "title": "Messages",
-    "with": "Between you and {who}",
+    "with": "Between you and <who></who>",
     "placeholder": "Write to them…",
     "send": "Send",
     "failed": "That did not send. Try again in a moment.",

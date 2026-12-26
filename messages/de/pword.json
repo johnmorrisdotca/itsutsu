@@ -96,8 +96,8 @@
     "credit": {
       "languageTool": "Das deutsche Wörterbuch von LanguageTool",
       "licence": "Lizenz",
-      "words": "Wörter aus {source} und {wiktionary}, gereiht nach {frequency} von Hermit Dave, einer Zählung von OpenSubtitles 2018; alle verwendet unter {licence}.",
-      "kana": "Wörter aus {jmdict} der Electronic Dictionary Research and Development Group, verwendet unter deren {licence} (CC BY-SA 4.0), Version {release}."
+      "words": "Wörter aus <source></source> und <wiktionary></wiktionary>, gereiht nach <frequency></frequency> von Hermit Dave, einer Zählung von OpenSubtitles 2018; alle verwendet unter <licence></licence>.",
+      "kana": "Wörter aus <jmdict></jmdict> der Electronic Dictionary Research and Development Group, verwendet unter deren <licence></licence> (CC BY-SA 4.0), Version {release}."
     },
     "koushi": {
       "left": "{quantity, plural, =1 {{count} Tauschzug übrig} other {{count} Tauschzüge übrig}}",

@@ -48,7 +48,7 @@
     }
   },
   "xp.toNext": {
-    "of": "c900df16ee5e",
+    "of": "d86814aee82e",
     "back": "{count} to {name}",
     "review": {
       "by": "agent",
@@ -152,7 +152,7 @@
     }
   },
   "xp.standing.none": {
-    "of": "bb9174116d68",
+    "of": "90808f0b3f4d",
     "back": "You are on {level} with no experience yet, so you are not on the board. {finish} and you will be.",
     "review": {
       "by": "agent",
@@ -176,7 +176,7 @@
     }
   },
   "xp.standing.have": {
-    "of": "26c4ec7efafd",
+    "of": "733932ada0dc",
     "back": "You have {total} XP and are currently at {badge}, “{name}”.",
     "review": {
       "by": "agent",
@@ -512,7 +512,7 @@
     }
   },
   "xp.history.emptyYours": {
-    "of": "3dd730c0b76d",
+    "of": "3800853ce323",
     "back": "Nothing earned yet. Every game you finish earns XP, and so does every game here you try for the first time. {link}.",
     "review": {
       "by": "agent",
@@ -528,7 +528,7 @@
     }
   },
   "xp.history.emptyTheirs": {
-    "of": "26d1e4ee5ff5",
+    "of": "e7b323210f67",
     "back": "Nothing earned here yet — each award will be listed here, day by day, as it arrives. {link}.",
     "review": {
       "by": "agent",
@@ -544,7 +544,7 @@
     }
   },
   "xp.history.dayTotal": {
-    "of": "984c11b97b41",
+    "of": "90afcf79a96e",
     "back": "{total} that day",
     "review": {
       "by": "agent",
@@ -825,7 +825,7 @@
     }
   },
   "xp.board.intro": {
-    "of": "0aea489f6faf",
+    "of": "bc566f1e01ed",
     "back": "Ratings reflect playing strength. XP records participation here, such as finishing or winning games, trying new games, adding friends, or playing over a weekend. The levels have names from {first} to {last}. Click a column heading to sort. Today and 7 Days count newly earned XP on this site using each member's local time. Imported XP counts in the total but not in those two columns. Gap to Previous shows the difference from the row above. When XP launched, awards for older games were backfilled all the way to the site's first game. Select Include Off-Site Records to also count records imported from other sites.",
     "review": {
       "by": "agent",
@@ -873,7 +873,7 @@
     }
   },
   "xp.board.emptyGuest": {
-    "of": "6787a2898259",
+    "of": "06127681d54e",
     "back": "Nobody has earned any experience here yet. {join} and be the first onto the ladder.",
     "review": {
       "by": "agent",
@@ -881,7 +881,7 @@
     }
   },
   "xp.board.emptyMember": {
-    "of": "7db66fcf85a4",
+    "of": "63bd8a6ba1c5",
     "back": "Nobody has earned any experience here yet. {play} and be the first onto the ladder — finishing one earns experience whether you win it or not.",
     "review": {
       "by": "agent",
@@ -913,7 +913,7 @@
     }
   },
   "xp.levels.intro": {
-    "of": "60845ef9c60a",
+    "of": "cba7e74ba472",
     "back": "Experience is the second of the two ladders here, and it is not the rating. A rating says how well you play; experience says you turned up and tried things — so an unrated game at one screen pays it, and a game you lost still pays for having been finished. Every level has a name out of gaming, from the arcade at the bottom to the pantheon at the top, and {count} of them reach {top} at {xp} XP.",
     "review": {
       "by": "agent",
@@ -921,7 +921,7 @@
     }
   },
   "xp.levels.guest": {
-    "of": "5c8b73f355f1",
+    "of": "a19ef949a868",
     "back": "Everybody starts at {level}. {join}.",
     "review": {
       "by": "agent",
@@ -945,7 +945,7 @@
     }
   },
   "xp.levels.youAre": {
-    "of": "7233608213ab",
+    "of": "b95463767aae",
     "back": "You are on {level}, with {xp} XP. {rest}",
     "review": {
       "by": "agent",
@@ -961,7 +961,7 @@
     }
   },
   "xp.levels.moreReaches": {
-    "of": "a0dd15e49644",
+    "of": "cda71fddce89",
     "back": "{count} more reaches {next}.",
     "review": {
       "by": "agent",
@@ -1097,7 +1097,7 @@
     }
   },
   "xp.level.where": {
-    "of": "cc1b5a6608e2",
+    "of": "31d0e1c58b22",
     "back": "The whole ladder is on {ladder}, who is where is on {leaderboard}, and who went up a level lately is on {promotions}.",
     "review": {
       "by": "agent",
@@ -1153,7 +1153,7 @@
     }
   },
   "xp.level.youAreOn": {
-    "of": "3c2133911520",
+    "of": "d812a561ee8c",
     "back": "You are on {link}",
     "review": {
       "by": "agent",
@@ -1185,7 +1185,7 @@
     }
   },
   "xp.level.more": {
-    "of": "10ed747e4a6e",
+    "of": "7bceab7f6bc5",
     "back": "The first {count} of them, highest first. The {leaderboard} ranks everybody.",
     "review": {
       "by": "agent",
@@ -1193,7 +1193,7 @@
     }
   },
   "xp.level.inviteGuest": {
-    "of": "90da2e6e9cf0",
+    "of": "15512c193c55",
     "back": "{join} and be the first to stand here.",
     "review": {
       "by": "agent",
@@ -1201,7 +1201,7 @@
     }
   },
   "xp.level.inviteMember": {
-    "of": "1c934ec895fa",
+    "of": "0626a4a3d028",
     "back": "{play} and be the first to stand here.",
     "review": {
       "by": "agent",
@@ -1257,7 +1257,7 @@
     }
   },
   "xp.promotions.emptyGuest": {
-    "of": "6daf2754b46d",
+    "of": "aa677b4bfd62",
     "back": "Nobody has gone up a level yet. {join} and be the first.",
     "review": {
       "by": "agent",
@@ -1265,7 +1265,7 @@
     }
   },
   "xp.promotions.emptyMember": {
-    "of": "253717f3e55a",
+    "of": "4812dcd07a8a",
     "back": "Nobody has gone up a level yet. {play} and be the first — finishing one earns experience whether you win it or not.",
     "review": {
       "by": "agent",

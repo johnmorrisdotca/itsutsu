@@ -363,7 +363,7 @@
     }
   },
   "pkumi.tiles.formsOne": {
-    "of": "950678e6b3d2",
+    "of": "c9ac91d7ed90",
     "back": "{kana} plays as itself alone.",
     "review": {
       "by": "agent",
@@ -371,7 +371,7 @@
     }
   },
   "pkumi.tiles.formsMany": {
-    "of": "e35fb7893e94",
+    "of": "70e6cf5525ec",
     "back": "{kana} plays as {count} kana, with nothing to choose: a line is a word if it spells one read any of these ways.",
     "review": {
       "by": "agent",
@@ -733,7 +733,7 @@
     }
   },
   "pkumi.solve.score": {
-    "of": "c3023ef985fb",
+    "of": "2f34b3bfdaa5",
     "back": "All {tiles} tiles in one crossword. {points} points: ten a tile, and the rest for speed.",
     "review": {
       "by": "agent",
@@ -750,7 +750,7 @@
     "unused": "{tiles}枚すべてを、ひとつのクロスワードにしました。{points}点：1枚10点で、残りは速さの点です。ヘルプ{count}回につき{per}点ずつ引かれています。"
   },
   "pkumi.solve.scoreLess.other": {
-    "of": "19605e817e14",
+    "of": "84be316a9378",
     "back": "All {tiles} tiles in one crossword. {points} points: ten a tile, and the rest for speed, less {per} for each of {count} Helps.",
     "review": {
       "by": "agent",

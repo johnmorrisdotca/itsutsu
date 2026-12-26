@@ -1408,7 +1408,7 @@
     }
   },
   "puzzle.count.point.one": {
-    "of": "0cc08bb52334",
+    "of": "2c57d344c70e",
     "back": "{count} point",
     "review": {
       "by": "agent",
@@ -1416,7 +1416,7 @@
     }
   },
   "puzzle.count.point.other": {
-    "of": "a20012178ce3",
+    "of": "6f050bc5cf9d",
     "back": "{count} points",
     "review": {
       "by": "agent",
@@ -1504,7 +1504,7 @@
     }
   },
   "puzzle.press.solvedBest": {
-    "of": "4509a0ce11e9",
+    "of": "2ef87b27ec55",
     "back": "Solved, best {time}.",
     "review": {
       "by": "agent",

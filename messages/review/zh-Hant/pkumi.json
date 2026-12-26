@@ -363,7 +363,7 @@
     }
   },
   "pkumi.tiles.formsOne": {
-    "of": "f88ed3eba8a8",
+    "of": "bf6a14ef0db2",
     "back": "{kana} plays as itself alone.",
     "review": {
       "by": "agent",
@@ -371,7 +371,7 @@
     }
   },
   "pkumi.tiles.formsMany": {
-    "of": "69772ad47080",
+    "of": "e9bf9c9808ec",
     "back": "{kana} can stand for {count} kana, without selecting a reading. A line of tiles is valid if any reading spells a word.",
     "review": {
       "by": "agent",
@@ -733,7 +733,7 @@
     }
   },
   "pkumi.solve.score": {
-    "of": "7306cfd14f6b",
+    "of": "3b58ff9a4da8",
     "back": "All {tiles} tiles in one crossword. {points} points: ten a tile, and the rest for speed.",
     "review": {
       "by": "agent",
@@ -750,7 +750,7 @@
     "unused": "全部 {tiles} 張字牌連成一個填字。{points} 分：每張字牌 10 分，其餘是速度分，使用 {count} 次輔助，每次扣 {per}。"
   },
   "pkumi.solve.scoreLess.other": {
-    "of": "1044f4ef7da0",
+    "of": "c9909690b906",
     "back": "All {tiles} tiles in one crossword. {points} points: ten a tile, and the rest for speed, less {per} for each of {count} Helps.",
     "review": {
       "by": "agent",

@@ -56,7 +56,7 @@
     }
   },
   "replay.moveOf": {
-    "of": "784c802c5872",
+    "of": "10a314e808b9",
     "back": "Move {move} of {last}",
     "review": {
       "by": "agent",
@@ -64,7 +64,7 @@
     }
   },
   "replay.made": {
-    "of": "454ec5111d1a",
+    "of": "2a37be3096d1",
     "back": "made {when}",
     "review": {
       "by": "agent",
@@ -72,7 +72,7 @@
     }
   },
   "replay.ended": {
-    "of": "81683af2894f",
+    "of": "f66af3592733",
     "back": "ended {when}",
     "review": {
       "by": "agent",
@@ -80,7 +80,7 @@
     }
   },
   "replay.started": {
-    "of": "07c23fc05711",
+    "of": "6c943a44afe8",
     "back": "started {when}",
     "review": {
       "by": "agent",
@@ -461,6 +461,14 @@
     "review": {
       "by": "agent",
       "on": "2026-12-15"
+    }
+  },
+  "replay.didYouMean": {
+    "of": "c2baf200f3e6",
+    "back": "Did you mean {name}?",
+    "review": {
+      "by": "agent",
+      "on": "2026-12-25"
     }
   },
   "replay.filtersInvalid": {

@@ -363,7 +363,7 @@
     }
   },
   "pkumi.tiles.formsOne": {
-    "of": "7d96f9a920a8",
+    "of": "f78a8198185f",
     "back": "{kana} plays as itself alone.",
     "review": {
       "by": "agent",
@@ -371,7 +371,7 @@
     }
   },
   "pkumi.tiles.formsMany": {
-    "of": "8dcef2f8d921",
+    "of": "24b7624bef8f",
     "back": "{kana} plays as {count} kana, with nothing to choose: a line is a word if it spells one read any of these ways.",
     "review": {
       "by": "agent",
@@ -733,7 +733,7 @@
     }
   },
   "pkumi.solve.score": {
-    "of": "446b7884cb42",
+    "of": "49f2b9127f53",
     "back": "All {tiles} tiles in one crossword. {points} points: ten a tile, and the rest for speed.",
     "review": {
       "by": "agent",
@@ -750,7 +750,7 @@
     "unused": "타일 {tiles}개를 모두 하나의 크로스워드에 놓았어요. {points}점: 타일당 10점에 나머지는 속도 점수이고, 도움말 {count}번 사용으로 번마다 {per}점이 깎였어요."
   },
   "pkumi.solve.scoreLess.other": {
-    "of": "a2a3c9114fd2",
+    "of": "4bb1d9772c1f",
     "back": "All {tiles} tiles in one crossword. {points} points: ten a tile, and the rest for speed, less {per} for each of {count} Helps.",
     "review": {
       "by": "agent",

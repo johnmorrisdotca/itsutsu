@@ -224,7 +224,7 @@
     }
   },
   "chrome.offline.notice": {
-    "of": "13e545184d28",
+    "of": "95b6cbeddb51",
     "back": "You are offline. Games marked ‘Available offline’ in {link} can be played right away. Live games, races and records are available once you reconnect.",
     "review": {
       "by": "agent",

@@ -360,7 +360,7 @@
     }
   },
   "pkumi.tiles.formsOne": {
-    "of": "8e42693610c2",
+    "of": "637b0626fccd",
     "back": "{kana} plays as itself alone.",
     "review": {
       "by": "agent",
@@ -368,7 +368,7 @@
     }
   },
   "pkumi.tiles.formsMany": {
-    "of": "f64c46608574",
+    "of": "fc218b58f8c6",
     "back": "{kana} plays as {count} kana, with nothing to choose: a line is a word if it spells one read any of these ways.",
     "review": {
       "by": "agent",
@@ -728,7 +728,7 @@
     }
   },
   "pkumi.solve.score": {
-    "of": "d9206b16649c",
+    "of": "db0e5693b030",
     "back": "All {tiles} tiles in one crossword. {points} points: ten a tile, and the rest for speed.",
     "review": {
       "by": "agent",
@@ -736,7 +736,7 @@
     }
   },
   "pkumi.solve.scoreLess.one": {
-    "of": "7500b50e2050",
+    "of": "460d8ac2ae53",
     "back": "All {tiles} tiles in one crossword. {points} points: ten a tile, and the rest for speed, less {per} for each of {count} Help.",
     "review": {
       "by": "agent",
@@ -744,7 +744,7 @@
     }
   },
   "pkumi.solve.scoreLess.other": {
-    "of": "22f26354d3d2",
+    "of": "515e7151f51c",
     "back": "All {tiles} tiles in one crossword. {points} points: ten a tile, and the rest for speed, less {per} for each of {count} Helps.",
     "review": {
       "by": "agent",

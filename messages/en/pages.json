@@ -4,12 +4,12 @@
     "everyGame": "every game",
     "diceTitle": "Dice roller",
     "diceDescription": "Tap to roll one to ten dice, d4 to d100, with a bonus, advantage or disadvantage: the total, the exact odds, your roll history and your stats.",
-    "diceIntro": "Korokoro {kanji}, the sound of dice tumbling: tap the felt to roll one to ten dice, from a d4 to a d100, and read the odds of what you threw. Your rolls stay on this device.",
-    "diceAbout": "Every roll comes from your device's cryptographic generator, so nobody, this site included, can predict or steer it; choose a seed under Randomness when a table wants to check a roll. Korokoro is open source under the MIT licence, on {github} and npm as {package}, for any site or game that wants dice.",
+    "diceIntro": "Korokoro <kanji></kanji>, the sound of dice tumbling: tap the felt to roll one to ten dice, from a d4 to a d100, and read the odds of what you threw. Your rolls stay on this device.",
+    "diceAbout": "Every roll comes from your device's cryptographic generator, so nobody, this site included, can predict or steer it; choose a seed under Randomness when a table wants to check a roll. Korokoro is open source under the MIT licence, on <github></github> and npm as <package></package>, for any site or game that wants dice.",
     "historyDescription": "Every game played, with the stones in the order they were laid.",
     "releasesTitle": "What's new",
     "releasesLead": "Newest first, in a player’s words. Read from the changelog itself, which is written in the same commit as the work, so this list cannot fall behind the site it describes. The edition you are being served is marked.",
-    "releasesNote": "Every game is on {link}, and how each is played is under the game itself.",
+    "releasesNote": "Every game is on <link></link>, and how each is played is under the game itself.",
     "releasesOnePage": "one page",
     "releasesUnreadable": "The release history could not be read.",
     "releases": "{quantity, plural, =1 {{count} release} other {{count} releases}}",
@@ -18,6 +18,6 @@
     "running": "running {version}",
     "hideTime": "Hide the time",
     "showTime": "Show the time",
-    "released": "Released {when}"
+    "released": "Released <when></when>"
   }
 }

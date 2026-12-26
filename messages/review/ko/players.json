@@ -200,7 +200,7 @@
     }
   },
   "players.recordLine": {
-    "of": "11995260cce8",
+    "of": "afd2612638ae",
     "back": "{played} played · {won}W {lost}L {drawn}D · {rate} · {streak}",
     "review": {
       "by": "agent",
@@ -208,7 +208,7 @@
     }
   },
   "players.figure": {
-    "of": "4a5681e89e11",
+    "of": "9d18737571fa",
     "back": "{won}W · {lost}L · {drawn}D",
     "review": {
       "by": "agent",
@@ -400,7 +400,7 @@
     }
   },
   "players.dirLead": {
-    "of": "a31b84fe93d1",
+    "of": "1ee1a1e41f83",
     "back": "The members, most recently seen first, with the record their name has earned. Press a heading to sort by it. The number beside a name is the level each one stands on, and XP 経験 is the experience that got them there. Press it to go to the {board} page that ranks everybody by it. New members are marked for two weeks. Press Play beside one, and the game is in their list the moment you start it.",
     "review": {
       "by": "agent",
@@ -456,7 +456,7 @@
     }
   },
   "players.dirKeptNote": {
-    "of": "c16aaa2c97dc",
+    "of": "7317fc17fd03",
     "back": "{mark} Tallies games from before {site}, on the sites named on that player’s own page. {bold} — they were copied down by hand once and are a snapshot of that day. Only what happens here is tallied as it happens; the rating and the streak are always {site}’s alone.",
     "review": {
       "by": "agent",
@@ -632,7 +632,7 @@
     }
   },
   "players.hereLine": {
-    "of": "26d10fe54c34",
+    "of": "ffeab962509f",
     "back": "{now} here in the last five minutes, {half} in the last half hour.",
     "review": {
       "by": "agent",
@@ -672,7 +672,7 @@
     }
   },
   "players.buddyEmpty": {
-    "of": "91b0a5458c1f",
+    "of": "a1e7226d9c0a",
     "back": "Nobody yet. A buddy is somebody you want to find again: star them on the {link} or on their own page, and they are listed here, most recently seen first, with the games you have going and a game you can offer beside each name.",
     "review": {
       "by": "agent",
@@ -761,7 +761,7 @@
     }
   },
   "players.botsCaption": {
-    "of": "8ad8af6d6d42",
+    "of": "1362a2f5d366",
     "back": "Each of them has a page of their own, the same as anybody else: follow a name to see the games that bot has played, or go to the {link} page for everybody.",
     "review": {
       "by": "agent",
@@ -777,7 +777,7 @@
     }
   },
   "players.ladderLead": {
-    "of": "0b66b854f20d",
+    "of": "49894e9c2302",
     "back": "Ratings are Elo, starting at 1600. A player is unrated for the first few games, provisional while the rating settles, and established after twenty games. Press a heading to sort by it. Each game keeps a ladder of its own too: see the {link} page.",
     "review": {
       "by": "agent",
@@ -801,7 +801,7 @@
     }
   },
   "players.ladderEmpty": {
-    "of": "0f6dafb30d9e",
+    "of": "8cf03425856b",
     "back": "Nobody has a rated game yet. Rated games are shared games between two members. {link}, and be the first onto the ladder.",
     "review": {
       "by": "agent",
@@ -977,7 +977,7 @@
     }
   },
   "players.keptLine": {
-    "of": "83f1786cd688",
+    "of": "daa10c8c954a",
     "back": "{date} · {game}, {board} · opponent: {opponent} · colour: {colour} · {result} · {source}",
     "review": {
       "by": "agent",
@@ -1081,7 +1081,7 @@
     }
   },
   "players.playedAs": {
-    "of": "52b2bb16cc9c",
+    "of": "911d99c4cc03",
     "back": "on {site}: {handle}",
     "review": {
       "by": "agent",
@@ -1089,7 +1089,7 @@
     }
   },
   "players.playedAsYears": {
-    "of": "158d8588c41f",
+    "of": "b4a586585b14",
     "back": "on {site}: {handle}, {from} to {to}",
     "review": {
       "by": "agent",
@@ -1185,7 +1185,7 @@
     }
   },
   "players.legacyPlayedAs": {
-    "of": "d13addbaaecf",
+    "of": "db859c95abd9",
     "back": "Name played under: {handle}",
     "review": {
       "by": "agent",
@@ -1281,7 +1281,7 @@
     }
   },
   "players.versusLine": {
-    "of": "2ebb218a52f5",
+    "of": "73cae935458d",
     "back": "{game} · vs {other}",
     "review": {
       "by": "agent",
@@ -1482,7 +1482,7 @@
     }
   },
   "players.twoPools": {
-    "of": "915f58f6f000",
+    "of": "4dc093101785",
     "back": "Played and the record beside it tally every finished game. The ratings are kept separately in two: games against people: {people}; games against bots: {bots}. A game against a program never moves where you stand among the people, and a game against yourself counts as neither.",
     "review": {
       "by": "agent",
@@ -1522,7 +1522,7 @@
     }
   },
   "players.snapshot": {
-    "of": "562f353086d6",
+    "of": "89a5535b4fce",
     "back": "{bold} The figures from other sites were copied down by hand, once, and are a snapshot of that day rather than a live count — nothing played there since is in them. Only what happened here is counted as it happens. Bringing the rest up to date automatically is a thing we would like to do and have not done.",
     "review": {
       "by": "agent",
@@ -1610,7 +1610,7 @@
     }
   },
   "players.champLead": {
-    "of": "881b0a879c3a",
+    "of": "b70be18fb10d",
     "back": "The best-rated player at each game today. Each game keeps its own rating. To see everybody together, see the {link} page.",
     "review": {
       "by": "agent",

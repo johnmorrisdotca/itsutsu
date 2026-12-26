@@ -176,7 +176,7 @@
     }
   },
   "pcard.mj.turn": {
-    "of": "a3e5ed978b40",
+    "of": "58d752d58219",
     "back": "{name} to take a pair.",
     "review": {
       "by": "agent",
@@ -184,7 +184,7 @@
     }
   },
   "pcard.mj.turnComputer": {
-    "of": "c8d16d82db09",
+    "of": "141483f53d45",
     "back": "{name} to take a pair…",
     "review": {
       "by": "agent",
@@ -192,7 +192,7 @@
     }
   },
   "pcard.mj.took": {
-    "of": "4dcb259cb347",
+    "of": "20046f9c4a26",
     "back": "{name} took {pair} +{points}",
     "review": {
       "by": "agent",

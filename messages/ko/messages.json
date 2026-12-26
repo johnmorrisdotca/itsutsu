@@ -1,7 +1,7 @@
 {
   "messages": {
     "title": "메시지",
-    "with": "나와 {who} 님의 대화",
+    "with": "나와 <who></who> 님의 대화",
     "placeholder": "메시지를 입력하세요…",
     "send": "보내기",
     "failed": "메시지를 보내지 못했어요. 잠시 후에 다시 해 보세요.",

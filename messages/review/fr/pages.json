@@ -32,7 +32,7 @@
     }
   },
   "pages.diceIntro": {
-    "of": "eec07949d914",
+    "of": "32346d7e0f50",
     "back": "Korokoro {kanji}, the sound of dice tumbling: tap the felt to roll one to ten dice, from a d4 to a d100, and read the odds of what you threw. Your rolls stay on this device.",
     "review": {
       "by": "agent",
@@ -40,7 +40,7 @@
     }
   },
   "pages.diceAbout": {
-    "of": "9574f136f8c1",
+    "of": "55ed4ce34538",
     "back": "Every roll comes from your device's cryptographic generator, so nobody, this site included, can predict or steer it; choose a seed under Randomness when a table wants to check a roll. Korokoro is open source under the MIT licence, on {github} and npm as {package}, for any site or game that wants dice.",
     "review": {
       "by": "agent",
@@ -72,7 +72,7 @@
     }
   },
   "pages.releasesNote": {
-    "of": "ec3ce2204960",
+    "of": "8cd571b823dc",
     "back": "Every game is on {link}, and how each is played is under the game itself.",
     "review": {
       "by": "agent",
@@ -152,7 +152,7 @@
     }
   },
   "pages.released": {
-    "of": "f8fe6e3f1ea7",
+    "of": "fdd16ec8b6dd",
     "back": "Released {when}",
     "review": {
       "by": "agent",

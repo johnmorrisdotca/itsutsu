@@ -432,7 +432,7 @@
     }
   },
   "live.elsewhere": {
-    "of": "20f58b14ec73",
+    "of": "922a5625b1a6",
     "back": "Somebody missing from the list? Find them on the {link} and press Play: they arrive here already chosen.",
     "review": {
       "by": "agent",
@@ -1328,7 +1328,7 @@
     }
   },
   "live.finished": {
-    "of": "9bf44f77ce35",
+    "of": "15d41514a5fa",
     "back": "Finished {when}",
     "review": {
       "by": "agent",
@@ -1456,7 +1456,7 @@
     }
   },
   "live.playingAgainst": {
-    "of": "fe6d97078da5",
+    "of": "2f2926186173",
     "back": "You are playing {colour} against {name}.",
     "review": {
       "by": "agent",
@@ -1464,7 +1464,7 @@
     }
   },
   "live.playingAgainstFrom": {
-    "of": "47217154ce43",
+    "of": "a043a7d5a743",
     "back": "You are playing {colour} against {name} ({country}).",
     "review": {
       "by": "agent",
@@ -1472,7 +1472,7 @@
     }
   },
   "live.awayUntil": {
-    "of": "b3a0ef3a08ec",
+    "of": "e9fa1196cb30",
     "back": "Away until {when}; their deadline is suspended.",
     "review": {
       "by": "agent",
@@ -1992,7 +1992,7 @@
     }
   },
   "live.startedAt": {
-    "of": "3f74c8d5f4bd",
+    "of": "b1687fda49e7",
     "back": "Started {when}",
     "review": {
       "by": "agent",
@@ -2000,7 +2000,7 @@
     }
   },
   "live.finishedAt": {
-    "of": "81683af2894f",
+    "of": "f66af3592733",
     "back": "finished {when}",
     "review": {
       "by": "agent",

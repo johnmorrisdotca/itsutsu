@@ -1552,7 +1552,7 @@
     }
   },
   "about.bots.measured": {
-    "of": "0d4fbe8d7333",
+    "of": "851194791287",
     "back": "Wins, losses and drawn games for the entire round robin. Each grade faces all the others: {games} games per pair of grades, alternating colours, with the thinking time of a real move. Measurements from {date} on the following boards: {boards}. As soon as the code determining how a grade plays changes, the figures disappear from the page. They return after new measurements.",
     "review": {
       "by": "agent",
@@ -1560,7 +1560,7 @@
     }
   },
   "about.bots.measuredBoard": {
-    "of": "e38f0068a74b",
+    "of": "99e1232c43c0",
     "back": "{game} on a {board} board",
     "review": {
       "by": "agent",
@@ -1600,7 +1600,7 @@
     }
   },
   "about.bots.graphInOrder": {
-    "of": "4efffed09fad",
+    "of": "d2d1b8c4501e",
     "back": "All the bars exceed half. For these games the grades are therefore in the stated order. The smallest gap is at {game}, between {higher} and {lower} ({share}% wins for the higher grade).",
     "review": {
       "by": "agent",
@@ -1608,7 +1608,7 @@
     }
   },
   "about.bots.graphClosest": {
-    "of": "decdd0ef67b6",
+    "of": "9bd37dd8dc26",
     "back": "The smallest gap is at {game}, between {higher} and {lower}: the higher grade wins in {share}% of cases.",
     "review": {
       "by": "agent",

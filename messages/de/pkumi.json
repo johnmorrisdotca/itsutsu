@@ -49,8 +49,8 @@
       "colWild": "Joker bei Leicht · Mittel · Schwer",
       "foot": "Mit der Hand aus {classic} Plättchen. Eine kurze Partie mit der Hand aus {quick} Plättchen sind {quickShort} Plättchen. Der Doppelsatz sind zwei englische Sätze zusammen; Japanisch spielt mit einem.",
       "toFront": "Bilder vom Spielen und eine Hand zum Ausprobieren auf der Seite des Spiels →",
-      "formsOne": "{kana} hat nur diese eine Lesart.",
-      "formsMany": "{kana} wird als {count} Kana gespielt, ohne Auswahl: Eine Linie ist ein Wort, wenn sie, auf eine dieser Arten gelesen, eines ergibt.",
+      "formsOne": "<kana></kana> hat nur diese eine Lesart.",
+      "formsMany": "<kana></kana> wird als {count} Kana gespielt, ohne Auswahl: Eine Linie ist ein Wort, wenn sie, auf eine dieser Arten gelesen, eines ergibt.",
       "formsAria": "Lesarten von {kana}",
       "japanese": "Japanisch"
     },
@@ -106,8 +106,8 @@
       "empty": "Tippen Sie ein Plättchen an und dann ein Feld. Tippen Sie ein Plättchen auf dem Tisch zweimal an, um es zurückzuschicken."
     },
     "solve": {
-      "score": "Alle {tiles} Plättchen ergeben ein Kreuzworträtsel. Sie erhalten {points} Punkte: zehn je Plättchen und weitere für die Zeit.",
-      "scoreLess": "{quantity, plural, =1 {Alle {tiles} Plättchen ergeben ein Kreuzworträtsel. Sie erhalten {points} Punkte: zehn je Plättchen und weitere für die Zeit. Genutzte Tipps: {count}. Pro Tipp gehen {per} Punkte ab.} other {Alle {tiles} Plättchen ergeben ein Kreuzworträtsel. Sie erhalten {points} Punkte: zehn je Plättchen und weitere für die Zeit. Genutzte Tipps: {count}. Pro Tipp gehen {per} Punkte ab.}}"
+      "score": "Alle {tiles} Plättchen ergeben ein Kreuzworträtsel. Sie erhalten <points></points> Punkte: zehn je Plättchen und weitere für die Zeit.",
+      "scoreLess": "{quantity, plural, =1 {Alle {tiles} Plättchen ergeben ein Kreuzworträtsel. Sie erhalten <points></points> Punkte: zehn je Plättchen und weitere für die Zeit. Genutzte Tipps: {count}. Pro Tipp gehen {per} Punkte ab.} other {Alle {tiles} Plättchen ergeben ein Kreuzworträtsel. Sie erhalten <points></points> Punkte: zehn je Plättchen und weitere für die Zeit. Genutzte Tipps: {count}. Pro Tipp gehen {per} Punkte ab.}}"
     },
     "shots": {
       "heading": "Beim Spielen zusehen",

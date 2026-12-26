@@ -4,12 +4,12 @@
     "everyGame": "所有游戏",
     "diceTitle": "骰子投掷器",
     "diceDescription": "点按即可掷出1到10个骰子，从d4到d100，可加修正值、优势或劣势：显示总点数、精确概率、你的掷骰记录和统计。",
-    "diceIntro": "Korokoro {kanji}，骰子滚动的声音：点按毡面，掷出1到10个骰子，从d4到d100，并查看你所掷结果的概率。你的掷骰记录保存在这台设备上。",
-    "diceAbout": "每次掷骰都来自你设备的加密随机数生成器，所以没有人能预测或操控，本站也不例外；如果牌桌想核对某次掷骰，可在“随机性”下选择一个种子。Korokoro以MIT许可证开源，见{github}，npm包名为{package}，任何需要骰子的网站或游戏都可以使用。",
+    "diceIntro": "Korokoro <kanji></kanji>，骰子滚动的声音：点按毡面，掷出1到10个骰子，从d4到d100，并查看你所掷结果的概率。你的掷骰记录保存在这台设备上。",
+    "diceAbout": "每次掷骰都来自你设备的加密随机数生成器，所以没有人能预测或操控，本站也不例外；如果牌桌想核对某次掷骰，可在“随机性”下选择一个种子。Korokoro以MIT许可证开源，见<github></github>，npm包名为<package></package>，任何需要骰子的网站或游戏都可以使用。",
     "historyDescription": "所有玩过的对局，棋子按落下的顺序排列。",
     "releasesTitle": "新功能",
     "releasesLead": "最新的在前，用玩家的话来说。内容直接读自更新日志，而更新日志与工作内容在同一次提交中写成，因此这份列表不会落后于它所描述的网站。你当前使用的版本已标出。",
-    "releasesNote": "所有游戏都在{link}，每个游戏的玩法在游戏页面中。",
+    "releasesNote": "所有游戏都在<link></link>，每个游戏的玩法在游戏页面中。",
     "releasesOnePage": "一个页面",
     "releasesUnreadable": "无法读取发布历史。",
     "releases": "{quantity, plural, other {{count}个版本}}",
@@ -18,6 +18,6 @@
     "running": "正在运行{version}",
     "hideTime": "隐藏时间",
     "showTime": "显示时间",
-    "released": "发布于{when}"
+    "released": "发布于<when></when>"
   }
 }

@@ -13,10 +13,10 @@
     "shut": "{size} 的第 {level} 關，要等第 {block} 組（第 {first}–{last} 關）全部解開才會開啟。",
     "preview": {
       "open": "{size} 的第 {level} 關，共 {count} 關：還沒解開。",
-      "solved": "{size} 的第 {level} 關，共 {count} 關：已解開，最佳 {time}。",
+      "solved": "{size} 的第 {level} 關，共 {count} 關：已解開，最佳 <time></time>。",
       "locked": "{size} 的第 {level} 關，共 {count} 關：已鎖定，要等第 {block} 組全部解開才會開啟。",
       "tobiishiOpen": "{size} 的第 {level} 關，共 {count} 關：{board}，{goal}。還沒解開。",
-      "tobiishiSolved": "{size} 的第 {level} 關，共 {count} 關：{board}，{goal}。已解開，最佳 {time}。"
+      "tobiishiSolved": "{size} 的第 {level} 關，共 {count} 關：{board}，{goal}。已解開，最佳 <time></time>。"
     },
     "tally": "{what}：{count} 關中已解開 {done} 關。",
     "tallyBlocks": "{what}：{count} 關中已解開 {done} 關。每 16 關為一組，前一組全部解開後才會開啟下一組。",
@@ -86,7 +86,7 @@
       "howTo": "按住一顆彈珠，拖曳到它的另一半。往回拖曳可以縮短線；點一下彈珠就清除。",
       "cheatSays": "畫出一條未完成的線。使用過它的解題不得分。",
       "solvedAlready": "你已經解開這一關。這是你完成的棋盤。",
-      "solvedAlreadyBest": "你已經解開這一關，最佳成績是 {time}。這是你完成的棋盤。",
+      "solvedAlreadyBest": "你已經解開這一關，最佳成績是 <time></time>。這是你完成的棋盤。",
       "restartAgain": "「重來」會從空的棋盤重新玩一次。",
       "restartAttempt": "「重來」會從空的棋盤重新玩一次；這將是第 {count} 次嘗試。",
       "explosionsLegend": "爆炸，在有爆炸的關卡",

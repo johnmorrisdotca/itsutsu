@@ -96,8 +96,8 @@
     "credit": {
       "languageTool": "dictionnaire allemand de LanguageTool",
       "licence": "licence",
-      "words": "Mots : {source} et {wiktionary}, classés par {frequency} par Hermit Dave, un décompte d’OpenSubtitles 2018; tous utilisés sous {licence}.",
-      "kana": "Mots issus de {jmdict}, de l’Electronic Dictionary Research and Development Group, utilisés sous sa {licence} (CC BY-SA 4.0), version {release}."
+      "words": "Mots : <source></source> et <wiktionary></wiktionary>, classés par <frequency></frequency> par Hermit Dave, un décompte d’OpenSubtitles 2018; tous utilisés sous <licence></licence>.",
+      "kana": "Mots issus de <jmdict></jmdict>, de l’Electronic Dictionary Research and Development Group, utilisés sous sa <licence></licence> (CC BY-SA 4.0), version {release}."
     },
     "koushi": {
       "left": "{quantity, plural, one {{count} échange restant} other {{count} échanges restants}}",

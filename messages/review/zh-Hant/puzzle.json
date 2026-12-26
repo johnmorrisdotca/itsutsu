@@ -1425,7 +1425,7 @@
     "unused": "{count} 分"
   },
   "puzzle.count.point.other": {
-    "of": "ce903e65719c",
+    "of": "2b1e6238a8f9",
     "back": "{count} points",
     "review": {
       "by": "agent",
@@ -1515,7 +1515,7 @@
     }
   },
   "puzzle.press.solvedBest": {
-    "of": "f382947e2e17",
+    "of": "6523d2c9e651",
     "back": "Solved, best {time}.",
     "review": {
       "by": "agent",

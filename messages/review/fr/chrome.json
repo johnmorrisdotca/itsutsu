@@ -224,7 +224,7 @@
     }
   },
   "chrome.offline.notice": {
-    "of": "8dd57b6cc99c",
+    "of": "b8f466cc7455",
     "back": "You are offline. In the {link}, games marked “Playable offline” are still available. Live games, races and records require a connection.",
     "review": {
       "by": "agent",

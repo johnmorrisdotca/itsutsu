@@ -1,6 +1,6 @@
 {
   "catalogue": {
-    "played": "{quantity, plural, one {{count} partie jouée} other {{count} parties jouées}}",
+    "played": "{quantity, plural, one {<count></count> partie jouée} other {<count></count> parties jouées}}",
     "nobodyYet": "Personne n’y a encore joué",
     "beFirst": "Soyez la première personne à y jouer →",
     "beFirstStranger": "Consultez les règles librement. Inscrivez-vous pour être la première personne à jouer →",

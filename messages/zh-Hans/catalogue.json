@@ -1,6 +1,6 @@
 {
   "catalogue": {
-    "played": "{quantity, plural, other {已玩{count}局}}",
+    "played": "{quantity, plural, other {已玩<count></count>局}}",
     "nobodyYet": "还没有人玩过这个",
     "beFirst": "成为第一个玩的人 →",
     "beFirstStranger": "浏览免费——加入后即可成为第一个玩的人 →",

@@ -52,7 +52,7 @@
       "kana": "{quantity, plural, one {{count} kana} other {{count} kana}}",
       "tile": "{quantity, plural, one {{count} tuile} other {{count} tuiles}}",
       "word": "{quantity, plural, one {{count} mot} other {{count} mots}}",
-      "point": "{quantity, plural, one {{count} point} other {{count} points}}",
+      "point": "{quantity, plural, one {<count></count> point} other {<count></count> points}}",
       "puzzle": "{quantity, plural, one {{count} casse-tête} other {{count} casse-tête}}",
       "check": "{quantity, plural, one {{count} vérification} other {{count} vérifications}}"
     },
@@ -214,7 +214,7 @@
       "fit": "Ajuster",
       "playAgain": "Rejouer",
       "solved": "Résolu.",
-      "solvedBest": "Résolu, meilleur temps {time}."
+      "solvedBest": "Résolu, meilleur temps <time></time>."
     },
     "replay": {
       "back": "Un coup en arrière",

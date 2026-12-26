@@ -1,7 +1,7 @@
 {
   "messages": {
     "title": "消息",
-    "with": "你与{who}之间",
+    "with": "你与<who></who>之间",
     "placeholder": "给对方写点什么……",
     "send": "发送",
     "failed": "没有发送出去，请稍后再试。",

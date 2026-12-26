@@ -1,7 +1,7 @@
 {
   "messages": {
     "title": "手紙",
-    "with": "{who}とのやりとり",
+    "with": "<who></who>とのやりとり",
     "placeholder": "メッセージを書く…",
     "send": "送信",
     "failed": "送信できませんでした。少ししてからもう一度お試しください。",

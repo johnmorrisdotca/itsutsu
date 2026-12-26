@@ -1552,7 +1552,7 @@
     }
   },
   "about.bots.measured": {
-    "of": "8afd780f5a96",
+    "of": "5f7d9bc836a2",
     "back": "Wins–losses–draws over a whole round robin: every grade against every other, {games} games a pairing with the colours alternating, at the budget a real move is given. Measured on {date}, at {boards}. The figures disappear from this page the moment any of the code that decides how a grade plays is changed, and come back when it is measured again.",
     "review": {
       "by": "agent",
@@ -1560,7 +1560,7 @@
     }
   },
   "about.bots.measuredBoard": {
-    "of": "8ac9f676add2",
+    "of": "e6e4227bb123",
     "back": "{game} on {board}",
     "review": {
       "by": "agent",
@@ -1600,7 +1600,7 @@
     }
   },
   "about.bots.graphInOrder": {
-    "of": "c6ec4c2293ff",
+    "of": "46c0bcf53459",
     "back": "Every step here is above half, so at these games the ladder is in the order it claims — the closest is {higher} over {lower} at {game} ({share}%).",
     "review": {
       "by": "agent",
@@ -1608,7 +1608,7 @@
     }
   },
   "about.bots.graphClosest": {
-    "of": "6eb3bd25d800",
+    "of": "4326ff2a8cfb",
     "back": "The closest step is {higher} over {lower} at {game}, at {share}%.",
     "review": {
       "by": "agent",

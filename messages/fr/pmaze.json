@@ -13,10 +13,10 @@
     "shut": "Le niveau {level} en {size} s’ouvre quand tous les niveaux du bloc {block} (niveaux {first}–{last}) sont résolus.",
     "preview": {
       "open": "Niveau {level} sur {count} en {size} : pas encore résolu.",
-      "solved": "Niveau {level} sur {count} en {size} : résolu, meilleur temps {time}.",
+      "solved": "Niveau {level} sur {count} en {size} : résolu, meilleur temps <time></time>.",
       "locked": "Niveau {level} sur {count} en {size} : verrouillé jusqu’à ce que tous les niveaux du bloc {block} soient résolus.",
       "tobiishiOpen": "Niveau {level} sur {count} en {size} : {board}, {goal}. Pas encore résolu.",
-      "tobiishiSolved": "Niveau {level} sur {count} en {size} : {board}, {goal}. Résolu, meilleur temps {time}."
+      "tobiishiSolved": "Niveau {level} sur {count} en {size} : {board}, {goal}. Résolu, meilleur temps <time></time>."
     },
     "tally": "{what} : {done} sur {count} résolus.",
     "tallyBlocks": "{what} : {done} sur {count} résolus. Chaque bloc de 16 s’ouvre quand le précédent est entièrement résolu.",
@@ -86,7 +86,7 @@
       "howTo": "Appuyez sur une bille et glissez jusqu’à sa partenaire. Glissez en arrière pour raccourcir une ligne; touchez une bille pour l’effacer.",
       "cheatSays": "Trace une ligne inachevée. Une résolution qui l’a utilisée ne rapporte aucun point.",
       "solvedAlready": "Vous avez résolu ce niveau. Voici votre plateau terminé.",
-      "solvedAlreadyBest": "Vous avez résolu ce niveau, au mieux en {time}. Voici votre plateau terminé.",
+      "solvedAlreadyBest": "Vous avez résolu ce niveau, au mieux en <time></time>. Voici votre plateau terminé.",
       "restartAgain": "Recommencer rejoue le niveau depuis un plateau vide.",
       "restartAttempt": "Recommencer rejoue le niveau depuis un plateau vide; ce sera l’essai {count}.",
       "explosionsLegend": "Explosions, sur les niveaux qui en ont",

@@ -199,7 +199,7 @@
     "allowResignHint": "任何一个座位都可以放弃对局。关闭后，对局只能以获胜、和棋或超时结束。",
     "openSeat": "向任何人开放",
     "openSeatHint": "把另一个座位发布到对局页面上。先回应的人会以白方身份坐下。",
-    "mustMoveBy": "{name}必须在{when}前走棋",
+    "mustMoveBy": "{name}必须在<when></when>前走棋",
     "nothingWaiting": "那是最后一块在等你的棋盘了。",
     "yourGames": "你的对局",
     "claimTurn": "跳过对手回合",

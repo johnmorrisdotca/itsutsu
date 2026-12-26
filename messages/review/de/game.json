@@ -1608,7 +1608,7 @@
     }
   },
   "game.mustMoveBy": {
-    "of": "adf1ab5fdb19",
+    "of": "91febb820ae2",
     "back": "{name} must move by {when}",
     "review": {
       "by": "agent",

@@ -4,12 +4,12 @@
     "everyGame": "todos los juegos",
     "diceTitle": "Lanzador de dados",
     "diceDescription": "Toque para lanzar de uno a diez dados, de d4 a d100, con bonificación, ventaja o desventaja: el total, las probabilidades exactas, su historial de tiradas y sus estadísticas.",
-    "diceIntro": "Korokoro {kanji}, el sonido de los dados al rodar: toque el fieltro para lanzar de uno a diez dados, de un d4 a un d100, y lea las probabilidades de lo que sacó. Sus tiradas se quedan en este dispositivo.",
-    "diceAbout": "Cada tirada procede del generador criptográfico de su dispositivo, de modo que nadie, ni siquiera este sitio, puede predecirla ni dirigirla; elija una semilla en Aleatoriedad cuando una mesa quiera comprobar una tirada. Korokoro es de código abierto con licencia MIT, está en {github} y en npm como {package}, para cualquier sitio o juego que necesite dados.",
+    "diceIntro": "Korokoro <kanji></kanji>, el sonido de los dados al rodar: toque el fieltro para lanzar de uno a diez dados, de un d4 a un d100, y lea las probabilidades de lo que sacó. Sus tiradas se quedan en este dispositivo.",
+    "diceAbout": "Cada tirada procede del generador criptográfico de su dispositivo, de modo que nadie, ni siquiera este sitio, puede predecirla ni dirigirla; elija una semilla en Aleatoriedad cuando una mesa quiera comprobar una tirada. Korokoro es de código abierto con licencia MIT, está en <github></github> y en npm como <package></package>, para cualquier sitio o juego que necesite dados.",
     "historyDescription": "Todas las partidas jugadas, con las piedras en el orden en que se colocaron.",
     "releasesTitle": "Novedades",
     "releasesLead": "Lo más reciente primero, con las palabras de un jugador. Se lee del propio registro de cambios, que se escribe en la misma confirmación que el trabajo, de modo que esta lista no puede quedar por detrás del sitio que describe. Se marca la edición que se le está sirviendo.",
-    "releasesNote": "Todos los juegos están en {link}, y cómo se juega a cada uno está en el propio juego.",
+    "releasesNote": "Todos los juegos están en <link></link>, y cómo se juega a cada uno está en el propio juego.",
     "releasesOnePage": "una sola página",
     "releasesUnreadable": "No se pudo leer el historial de versiones.",
     "releases": "{quantity, plural, =1 {{count} versión} other {{count} versiones}}",
@@ -18,6 +18,6 @@
     "running": "en ejecución: {version}",
     "hideTime": "Ocultar la hora",
     "showTime": "Mostrar la hora",
-    "released": "Publicada {when}"
+    "released": "Publicada <when></when>"
   }
 }

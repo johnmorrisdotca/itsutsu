@@ -1,6 +1,6 @@
 {
   "catalogue": {
-    "played": "{quantity, plural, other {{count}판 플레이됨}}",
+    "played": "{quantity, plural, other {<count></count>판 플레이됨}}",
     "nobodyYet": "아직 아무도 플레이하지 않았어요",
     "beFirst": "첫 번째로 플레이하기 →",
     "beFirstStranger": "읽어 보는 건 무료예요 — 가입하고 첫 번째로 플레이해 보세요 →",

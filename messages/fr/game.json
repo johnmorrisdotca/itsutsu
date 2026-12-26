@@ -199,7 +199,7 @@
     "allowResignHint": "Si cette option est activée, les deux joueurs peuvent abandonner. Sinon, la partie se termine par une victoire, une partie nulle ou une défaite au temps.",
     "openSeat": "Ouvert à tous",
     "openSeatHint": "Affichez l’autre place sur la page des parties. La première personne qui répond s’assoit avec Blanc.",
-    "mustMoveBy": "{name} doit jouer avant {when}",
+    "mustMoveBy": "{name} doit jouer avant <when></when>",
     "nothingWaiting": "Vous n’avez plus de partie où c’est à vous de jouer.",
     "yourGames": "Vos parties",
     "claimTurn": "Réclamer le tour",

@@ -704,7 +704,7 @@
     }
   },
   "mine.openPost": {
-    "of": "1b86423342b3",
+    "of": "dff1862c4cdd",
     "back": "{link} and it waits here for whoever comes in next.",
     "review": {
       "by": "agent",
@@ -1650,7 +1650,7 @@
     }
   },
   "mine.zoneGuessed": {
-    "of": "f545d3b00b35",
+    "of": "ccffbfbcf3f1",
     "back": "Days are counted in {zone} — a guess from your country, not something you told us. If your day ends somewhere else, {link} and this follows you.",
     "review": {
       "by": "agent",
@@ -1666,7 +1666,7 @@
     }
   },
   "mine.zoneFloor": {
-    "of": "0686be933637",
+    "of": "0701010c043c",
     "back": "Days are counted in {zone}, because nothing here knows your time zone yet — so a day may end in the middle of your afternoon. {link} and the run of days becomes your own.",
     "review": {
       "by": "agent",
@@ -1802,7 +1802,7 @@
     }
   },
   "mine.buddiesEmpty": {
-    "of": "cc6e66a78036",
+    "of": "e0d90a2673be",
     "back": "Nobody yet. Star people on the {link} page and they are listed here, most recently seen first.",
     "review": {
       "by": "agent",
@@ -2898,7 +2898,7 @@
     }
   },
   "mine.recEmpty": {
-    "of": "93478bfc680f",
+    "of": "4efbd06b8906",
     "back": "No games yet. Rated games are shared games between two members: press Play beside someone on the {link} page.",
     "review": {
       "by": "agent",
@@ -2930,7 +2930,7 @@
     }
   },
   "mine.recEmptyTable": {
-    "of": "62ddca3fc695",
+    "of": "75e536e782b4",
     "back": "No rated game of any one game yet. Rated games are shared games between two members, or a game against one of the {link}.",
     "review": {
       "by": "agent",
@@ -2946,7 +2946,7 @@
     }
   },
   "mine.recVerdict": {
-    "of": "9e01512dbdb4",
+    "of": "e1177a063abc",
     "back": "Your own read: you thought you played well in {up} of the {judged} games you judged{tail}. Only you see this.",
     "review": {
       "by": "agent",
@@ -2986,7 +2986,7 @@
     }
   },
   "mine.cardLocal": {
-    "of": "8d2f38823dde",
+    "of": "2005be0a6231",
     "back": "{game} · {board} · {moves} · {who} to play",
     "review": {
       "by": "agent",
@@ -2994,7 +2994,7 @@
     }
   },
   "mine.cardParty": {
-    "of": "e6bb6f71759d",
+    "of": "751774c78306",
     "back": "{game} · {players} · {who} to play",
     "review": {
       "by": "agent",
@@ -3002,7 +3002,7 @@
     }
   },
   "mine.cardMahjong": {
-    "of": "fa8a242db4d9",
+    "of": "5930b29da87e",
     "back": "{game} · {players} · {who} to take a pair",
     "review": {
       "by": "agent",
@@ -3066,7 +3066,7 @@
     }
   },
   "mine.xpEmpty": {
-    "of": "94b18c9fd700",
+    "of": "9b5e5e24ca29",
     "back": "Nothing yet. XP comes from turning up and trying things: every game you finish, and every one of the {games} here you try for the first time, each of Gomoji's languages among them. {link}.",
     "review": {
       "by": "agent",

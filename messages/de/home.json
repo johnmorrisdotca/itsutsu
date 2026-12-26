@@ -1,8 +1,8 @@
 {
   "home": {
     "hero": "Brettspiele, Rätsel und Kartenspiele in Ihrem Tempo.",
-    "catalogue": "{count} von Fünf in einer Reihe bis Reversi, Go, Solitär und Mahjong, Rätsel für eine Person und Partyspiele an einem Handy. Spielen Sie über den Tisch hinweg oder rund um die Welt, lernen Sie die Muster, die gewinnen, und behalten Sie jede Partie, die Sie beenden.",
-    "numbers": "{site} befindet sich in einer frühen Version, nur auf Einladung – bisher {players}, {games} zwischen Menschen und {here}.",
+    "catalogue": "<count></count> von Fünf in einer Reihe bis Reversi, Go, Solitär und Mahjong, Rätsel für eine Person und Partyspiele an einem Handy. Spielen Sie über den Tisch hinweg oder rund um die Welt, lernen Sie die Muster, die gewinnen, und behalten Sie jede Partie, die Sie beenden.",
+    "numbers": "{site} befindet sich in einer frühen Version, nur auf Einladung – bisher <players></players>, <games></games> zwischen Menschen und <here></here>.",
     "hereNow": "{count} gerade hier",
     "numbersAsk": "Eine Einladung anfragen oder beim Testen helfen",
     "askInvite": "Eine Einladung anfragen",
@@ -30,17 +30,17 @@
     "storyTitle": "Wie alles begann",
     "story": {
       "one": "Jahrelang spielten der Gründer dieser Seite und seine Eltern über zwei Haushalte hinweg auf den großen rundenbasierten Seiten des frühen Webs, ItsYourTurn und GoldToken – Othello mit seinem Vater und Fünf in einer Reihe, Pente und Othello mit seiner Mutter –, manchmal stundenlang jeden Tag, Dutzende Partien gleichzeitig offen, und mit gekauften Mitgliedschaften, um die tägliche Obergrenze für Züge aufzuheben, weil zwanzig nie bis zum Mittagessen reichen würden. Diese Seiten verstanden, dass eine Partie zwischen Menschen, die einander lieben, nicht schnell sein muss; sie muss aufbewahrt werden. {site} ist eine Fortsetzung davon und eine Hommage daran.",
-      "two": "Die Familie ist halb japanisch, und die Spiele kamen mit dem Erbe. Fünf in einer Reihe wird seit der Heian-Zeit, vor tausend Jahren, auf Go-Brettern in Japan gespielt, und der Name dieser Seite ist einfach das japanische Wort für die Zahl – {kanji}, fünf Steine.",
+      "two": "Die Familie ist halb japanisch, und die Spiele kamen mit dem Erbe. Fünf in einer Reihe wird seit der Heian-Zeit, vor tausend Jahren, auf Go-Brettern in Japan gespielt, und der Name dieser Seite ist einfach das japanische Wort für die Zahl – <kanji></kanji>, fünf Steine.",
       "read": "Die ganze Geschichte lesen →"
     },
-    "door": "{site} {kanji} ist nur auf Einladung. Wenn Sie einen Code haben, {enter}. Wenn nicht, {ask}.",
+    "door": "{site} <kanji></kanji> ist nur auf Einladung. Wenn Sie einen Code haben, <enter></enter>. Wenn nicht, <ask></ask>.",
     "doorEnter": "kommen Sie herein",
     "doorAsk": "fragen Sie nach einem",
     "beta": {
       "title": "In der Beta, kostenlos und auf der Suche nach Testenden",
       "lead": "{site} ist eine Beta: Die Spiele sind echt, und jede beendete Partie wird aufbewahrt, aber Seiten ändern sich noch von Woche zu Woche, und manches wird kaputtgehen. Die Nutzung ist kostenlos – nichts zu bezahlen, nichts zu kaufen –, und solange die Seite klein ist, geht es nur auf Einladung.",
-      "nobody": "Wir danken allen, die beim Testen helfen. Ihre Spielernamen stehen auf der Dankesseite: {link}.",
-      "some": "{quantity, plural, =1 {Eine Person hilft bereits beim Testen von {site}. Vielen Dank für die Hilfe. Den Spielernamen finden Sie hier: {link}.} other {{count} Personen helfen bereits beim Testen von {site}. Vielen Dank an alle. Ihre Spielernamen finden Sie hier: {link}.}}",
+      "nobody": "Wir danken allen, die beim Testen helfen. Ihre Spielernamen stehen auf der Dankesseite: <link></link>.",
+      "some": "{quantity, plural, =1 {Eine Person hilft bereits beim Testen von {site}. Vielen Dank für die Hilfe. Den Spielernamen finden Sie hier: <link></link>.} other {{count} Personen helfen bereits beim Testen von {site}. Vielen Dank an alle. Ihre Spielernamen finden Sie hier: <link></link>.}}",
       "thanksLink": "unsere Dankesseite"
     },
     "ask": {
@@ -48,26 +48,26 @@
       "play": "Spielen Sie ein paar Partien, gegen eine Person oder einen der Bots, auf einem Handy ebenso wie auf einem Computer.",
       "report": "Sagen Sie uns, wo eine Regel falsch aussah, eine Seite verwirrend war oder ein Zug nicht dorthin ging, wo Sie ihn hingesetzt haben.",
       "say": "Sagen Sie, welche Spiele Sie hier als Nächstes sehen möchten und welche Sie auf den älteren Seiten gespielt haben.",
-      "member": "Sie sind schon dabei und testen damit bereits. Schreiben Sie an {mail}, was Ihnen auffällt, und geben Sie den anderen Platz einer Partie an eine befreundete Person weiter: Zwei Personen an einem Brett sind der beste Test, den es gibt.",
-      "stranger": "Um beizutreten, fragen Sie eine Einladung an und sagen Sie einen Satz über sich. Wenn Sie testen möchten, sagen Sie es in derselben Nachricht. Spielende von {sites} sind besonders willkommen. Sie können auch an {mail} schreiben."
+      "member": "Sie sind schon dabei und testen damit bereits. Schreiben Sie an <mail></mail>, was Ihnen auffällt, und geben Sie den anderen Platz einer Partie an eine befreundete Person weiter: Zwei Personen an einem Brett sind der beste Test, den es gibt.",
+      "stranger": "Um beizutreten, fragen Sie eine Einladung an und sagen Sie einen Satz über sich. Wenn Sie testen möchten, sagen Sie es in derselben Nachricht. Spielende von {sites} sind besonders willkommen. Sie können auch an <mail></mail> schreiben."
     },
     "start": {
       "newTitle": "Neu bei diesen Spielen",
       "returningTitle": "Schon einmal gespielt",
       "browse": "Spiele durchstöbern",
-      "browseLine": "{label} — jedes Spiel mit seinen Regeln, einem Bild seines Bretts und seiner Herkunft.",
+      "browseLine": "<label></label> — jedes Spiel mit seinen Regeln, einem Bild seines Bretts und seiner Herkunft.",
       "guide": "Einen Leitfaden lesen",
-      "guideLine": "{label} — die Muster, die gewinnen, und die Fehler, die alle einmal machen.",
+      "guideLine": "<label></label> — die Muster, die gewinnen, und die Fehler, die alle einmal machen.",
       "story": "Die Geschichte lesen",
-      "storyLine": "{label} — warum die Seite existiert und wie sie zählt.",
+      "storyLine": "<label></label> — warum die Seite existiert und wie sie zählt.",
       "begin": "Eine Partie starten",
-      "beginLine": "{label} — Spiel, Brett und Gegner wählen: eine Person oder ein Bot.",
+      "beginLine": "<label></label> — Spiel, Brett und Gegner wählen: eine Person oder ein Bot.",
       "roots": "Woher die Spiele kommen",
-      "rootsLine": "{label} — tausend Jahre Fünf in einer Reihe, Othello und die berühmten Eröffnungen.",
+      "rootsLine": "<label></label> — tausend Jahre Fünf in einer Reihe, Othello und die berühmten Eröffnungen.",
       "bots": "Die Bots kennenlernen",
-      "botsLine": "{label} — fünf abgestufte Bots und zwei Spezialisten, und wie sie gemessen wurden.",
-      "beginLineInvite": "{label} — Spiel, Brett und Gegner wählen: eine Person oder ein Bot, sobald Sie eine Einladung haben.",
-      "older": "Jahrelang auf {first} oder {second} gespielt? Schreiben Sie an {mail} und nennen Sie die Website und Ihren dortigen Spielernamen. Wir können Ihre Bilanz Partie für Partie übernehmen und neben Ihrer Bilanz von hier anzeigen."
+      "botsLine": "<label></label> — fünf abgestufte Bots und zwei Spezialisten, und wie sie gemessen wurden.",
+      "beginLineInvite": "<label></label> — Spiel, Brett und Gegner wählen: eine Person oder ein Bot, sobald Sie eine Einladung haben.",
+      "older": "Jahrelang auf {first} oder {second} gespielt? Schreiben Sie an <mail></mail> und nennen Sie die Website und Ihren dortigen Spielernamen. Wir können Ihre Bilanz Partie für Partie übernehmen und neben Ihrer Bilanz von hier anzeigen."
     }
   }
 }

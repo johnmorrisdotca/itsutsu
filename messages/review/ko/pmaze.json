@@ -96,7 +96,7 @@
     }
   },
   "pmaze.preview.solved": {
-    "of": "98f07107043a",
+    "of": "6778d65bcdd0",
     "back": "Level {level} of {count} at {size}: solved, best {time}.",
     "review": {
       "by": "agent",
@@ -120,7 +120,7 @@
     }
   },
   "pmaze.preview.tobiishiSolved": {
-    "of": "0d8a08b8c59c",
+    "of": "d484b74665f4",
     "back": "Level {level} of {count} at {size}: {board}, {goal}. Solved, best {time}.",
     "review": {
       "by": "agent",
@@ -632,7 +632,7 @@
     }
   },
   "pmaze.tsunagi.solvedAlreadyBest": {
-    "of": "2f046438ea54",
+    "of": "9e20dfe14e76",
     "back": "You have solved this level, at best in {time}. This is your finished board.",
     "review": {
       "by": "agent",

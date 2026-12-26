@@ -1425,7 +1425,7 @@
     "unused": "{count}점"
   },
   "puzzle.count.point.other": {
-    "of": "0a301d816a7b",
+    "of": "278aa60fb6bd",
     "back": "{count} points",
     "review": {
       "by": "agent",
@@ -1515,7 +1515,7 @@
     }
   },
   "puzzle.press.solvedBest": {
-    "of": "f54bcdf9b03f",
+    "of": "384aa7e91362",
     "back": "Solved, best {time}.",
     "review": {
       "by": "agent",

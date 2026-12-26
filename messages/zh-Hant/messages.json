@@ -1,7 +1,7 @@
 {
   "messages": {
     "title": "訊息",
-    "with": "你和 {who} 之間",
+    "with": "你和 <who></who> 之間",
     "placeholder": "寫點什麼給對方…",
     "send": "傳送",
     "failed": "沒有傳送成功，請稍後再試。",

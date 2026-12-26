@@ -199,7 +199,7 @@
     "allowResignHint": "Either seat may give the game up. Off, and a game can only be won, drawn or timed out.",
     "openSeat": "Open to anyone",
     "openSeatHint": "Post the other seat on the games page. Whoever answers first sits down as White.",
-    "mustMoveBy": "{name} must move by {when}",
+    "mustMoveBy": "{name} must move by <when></when>",
     "nothingWaiting": "That was the last board waiting on you.",
     "yourGames": "Your games",
     "claimTurn": "Claim the turn",

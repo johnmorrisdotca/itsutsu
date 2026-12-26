@@ -49,8 +49,8 @@
       "colWild": "Comodines por nivel · Fácil · Medio · Difícil",
       "foot": "Con la mano de {classic} fichas. Una partida corta con la mano de {quick} fichas son {quickShort} fichas. El juego doble son dos juegos ingleses juntos; el japonés usa uno.",
       "toFront": "Imágenes de una partida y una mano para probar, en la página del juego →",
-      "formsOne": "{kana} se juega solo como sí mismo.",
-      "formsMany": "{kana} se juega como {count} kana, sin nada que elegir: una línea es una palabra si forma una leída de cualquiera de estas maneras.",
+      "formsOne": "<kana></kana> se juega solo como sí mismo.",
+      "formsMany": "<kana></kana> se juega como {count} kana, sin nada que elegir: una línea es una palabra si forma una leída de cualquiera de estas maneras.",
       "formsAria": "Cómo se juega {kana}",
       "japanese": "Japonés"
     },
@@ -106,8 +106,8 @@
       "empty": "Toque una ficha y luego una casilla. Toque dos veces una ficha de la mesa para devolverla."
     },
     "solve": {
-      "score": "Las {tiles} fichas en un solo crucigrama. {points} puntos: diez por ficha, y el resto por la rapidez.",
-      "scoreLess": "{quantity, plural, =1 {Las {tiles} fichas en un solo crucigrama. {points} puntos: diez por ficha, y el resto por la rapidez, menos {per} por {count} Ayuda.} other {Las {tiles} fichas en un solo crucigrama. {points} puntos: diez por ficha, y el resto por la rapidez, menos {per} por cada una de las {count} Ayudas.}}"
+      "score": "Las {tiles} fichas en un solo crucigrama. <points></points> puntos: diez por ficha, y el resto por la rapidez.",
+      "scoreLess": "{quantity, plural, =1 {Las {tiles} fichas en un solo crucigrama. <points></points> puntos: diez por ficha, y el resto por la rapidez, menos {per} por {count} Ayuda.} other {Las {tiles} fichas en un solo crucigrama. <points></points> puntos: diez por ficha, y el resto por la rapidez, menos {per} por cada una de las {count} Ayudas.}}"
     },
     "shots": {
       "heading": "Véalo en juego",

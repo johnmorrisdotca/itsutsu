@@ -8,7 +8,7 @@
     }
   },
   "home.catalogue": {
-    "of": "b55dbe9b9f94",
+    "of": "28824076267f",
     "back": "{count}. From gomoku to Reversi, go, Solitaire and mahjong, there are also puzzles to solve alone and party games played around one smartphone. You can play with someone in front of you or anyone in the world, learn the shapes that win, and every game you finish is kept.",
     "review": {
       "by": "agent",
@@ -16,7 +16,7 @@
     }
   },
   "home.numbers": {
-    "of": "47163b304a0e",
+    "of": "9450f265b6d4",
     "back": "{site} is in early release and by invitation. So far there are {players}, {games} between people, and {here}.",
     "review": {
       "by": "agent",
@@ -225,7 +225,7 @@
     }
   },
   "home.story.two": {
-    "of": "dc4bd8797248",
+    "of": "8befcd2dd384",
     "back": "The family is half Japanese, and the games came with that heritage. Gomoku has been played on go boards in Japan since the Heian period, 1,000 years ago. The name of this site is just the number five said in Japanese: {kanji}, that is, five stones.",
     "review": {
       "by": "agent",
@@ -241,7 +241,7 @@
     }
   },
   "home.door": {
-    "of": "38b2c7776b72",
+    "of": "07d197c9ebf9",
     "back": "{site} {kanji} is invitation-only. If you have a 合言葉, {enter}. If you do not, {ask}.",
     "review": {
       "by": "agent",
@@ -281,7 +281,7 @@
     }
   },
   "home.beta.nobody": {
-    "of": "7efcc0296726",
+    "of": "4fdd7ccf2c9e",
     "back": "Everyone who helps with testing is thanked on {link} under the name they play with. We are grateful to everyone who has helped.",
     "review": {
       "by": "agent",
@@ -298,7 +298,7 @@
     "unused": "すでに1人の方が{site}のテストに協力してくださっていて、遊んでいる名前で、{link}にお名前を載せてお礼をしています。ご協力くださったすべての方に感謝しています。"
   },
   "home.beta.some.other": {
-    "of": "1337e5754129",
+    "of": "37de9c50218d",
     "back": "{count} people are already helping test {site}, and each is thanked on {link} under the name they play with. We are grateful to everyone who has helped.",
     "review": {
       "by": "agent",
@@ -346,7 +346,7 @@
     }
   },
   "home.ask.member": {
-    "of": "2af408c9b261",
+    "of": "81136ccafa6f",
     "back": "You are already a member, so you are also a testing collaborator. Please send what you notice to {mail}. It is also good to hand the other seat of a game to a friend. Two people on one board is the best test.",
     "review": {
       "by": "agent",
@@ -354,7 +354,7 @@
     }
   },
   "home.ask.stranger": {
-    "of": "d44ee10e0ffe",
+    "of": "50f9acddba2e",
     "back": "To join, ask for an invitation and add a line about yourself. If you also want to help with testing, say so in the same message. People who played on {sites} are especially welcome. You can also contact {mail} directly.",
     "review": {
       "by": "agent",
@@ -386,7 +386,7 @@
     }
   },
   "home.start.browseLine": {
-    "of": "c4cf5bde5bde",
+    "of": "5aa26a43bb93",
     "back": "{label}: every game's rules, a picture of its board, and its origin are given.",
     "review": {
       "by": "agent",
@@ -402,7 +402,7 @@
     }
   },
   "home.start.guideLine": {
-    "of": "de5d424c0a00",
+    "of": "ebdd4d02afab",
     "back": "{label}: it introduces the shapes that win and the mistakes everyone makes once.",
     "review": {
       "by": "agent",
@@ -418,7 +418,7 @@
     }
   },
   "home.start.storyLine": {
-    "of": "92c6b4d46036",
+    "of": "0d9fae161e74",
     "back": "{label}: it describes why this site exists and how it counts.",
     "review": {
       "by": "agent",
@@ -434,7 +434,7 @@
     }
   },
   "home.start.beginLine": {
-    "of": "c974d0c53af2",
+    "of": "4f12d224a791",
     "back": "{label}: choose the game, the board and the opponent (a person or a computer).",
     "review": {
       "by": "agent",
@@ -450,7 +450,7 @@
     }
   },
   "home.start.rootsLine": {
-    "of": "fdb14e500b07",
+    "of": "e4893416bfa0",
     "back": "{label}: it introduces a thousand years of gomoku, Othello, and famous openings.",
     "review": {
       "by": "agent",
@@ -466,7 +466,7 @@
     }
   },
   "home.start.botsLine": {
-    "of": "71958fcd69d6",
+    "of": "3c114c575bc0",
     "back": "{label}: it introduces the five graded and two specialist computers, and how their strength was measured.",
     "review": {
       "by": "agent",
@@ -474,7 +474,7 @@
     }
   },
   "home.start.beginLineInvite": {
-    "of": "a551af79692d",
+    "of": "c2121ea8be5f",
     "back": "{label}: choose the game, the board and the opponent (a person or a computer) (after an invitation arrives).",
     "review": {
       "by": "agent",
@@ -482,7 +482,7 @@
     }
   },
   "home.start.older": {
-    "of": "561ff507197c",
+    "of": "b9bd35576ed7",
     "back": "Have you played for many years on {first} or {second}? Write to {mail} with the site and the name you played under. Your record can be copied one game at a time and shown beside your games here.",
     "review": {
       "by": "agent",

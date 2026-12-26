@@ -192,7 +192,7 @@
     }
   },
   "gamescreen.hintLine": {
-    "of": "3d1ae284f58d",
+    "of": "68ee4d99a24c",
     "back": "{point} — {label}",
     "review": {
       "by": "agent",
@@ -584,7 +584,7 @@
     }
   },
   "gamescreen.branchDiscards.one": {
-    "of": "f0da8cf8692a",
+    "of": "e2017e8a277b",
     "back": "Playing {point} from here discards the 1 move that came after this position. This cannot be undone.",
     "review": {
       "by": "agent",
@@ -592,7 +592,7 @@
     }
   },
   "gamescreen.branchDiscards.other": {
-    "of": "af922df4e374",
+    "of": "c24913fa3fe2",
     "back": "Playing {point} from here discards the {count} moves that came after this position. This cannot be undone.",
     "review": {
       "by": "agent",

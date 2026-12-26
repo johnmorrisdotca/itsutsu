@@ -199,7 +199,7 @@
     "allowResignHint": "어느 쪽이든 기권할 수 있어요. 이 설정을 끄면 승리, 무승부, 시간 초과로만 대국이 끝나요.",
     "openSeat": "누구나 참여 가능",
     "openSeatHint": "다른 자리를 게임 페이지에 올려요. 먼저 응하는 사람이 백으로 앉아요.",
-    "mustMoveBy": "{when}까지 둬야 하는 쪽: {name}",
+    "mustMoveBy": "<when></when>까지 둬야 하는 쪽: {name}",
     "nothingWaiting": "내 차례를 기다리던 마지막 판이었어요.",
     "yourGames": "내 게임",
     "claimTurn": "내 차례로 가져오기",

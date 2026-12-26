@@ -52,7 +52,7 @@
       "kana": "{quantity, plural, other {{count}文字}}",
       "tile": "{quantity, plural, other {{count}枚}}",
       "word": "{quantity, plural, other {{count}語}}",
-      "point": "{quantity, plural, other {{count}点}}",
+      "point": "{quantity, plural, other {<count></count>点}}",
       "puzzle": "{quantity, plural, other {{count}問}}",
       "check": "{quantity, plural, other {チェック{count}回}}"
     },
@@ -214,7 +214,7 @@
       "fit": "全体表示",
       "playAgain": "もう一度遊ぶ",
       "solved": "解決済みです。",
-      "solvedBest": "解決済みです。ベストは{time}です。"
+      "solvedBest": "解決済みです。ベストは<time></time>です。"
     },
     "replay": {
       "back": "1手戻る",

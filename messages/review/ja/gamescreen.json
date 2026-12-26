@@ -192,7 +192,7 @@
     }
   },
   "gamescreen.hintLine": {
-    "of": "3dc1deea6fd1",
+    "of": "c88eebb9f476",
     "back": "The move at {point}: {label}",
     "review": {
       "by": "agent",
@@ -593,7 +593,7 @@
     "unused": "ここで{point}に打つと、この局面のあとの1手が捨てられます。元には戻せません。"
   },
   "gamescreen.branchDiscards.other": {
-    "of": "ece4a88be625",
+    "of": "5c71ccfaf39b",
     "back": "Playing {point} from here discards the {count} moves that came after this position. This cannot be undone.",
     "review": {
       "by": "agent",

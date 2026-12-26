@@ -49,8 +49,8 @@
       "colWild": "百搭（简单 · 中等 · 困难）",
       "foot": "按{classic}个字块的手牌计算。用{quick}个字块的手牌玩短局是{quickShort}个字块。双副套装是两套英语字块合在一起；日语只用一套。",
       "toFront": "在这个游戏的页面上有对局图片，还有一手牌可以试玩 →",
-      "formsOne": "{kana}只当它自己用。",
-      "formsMany": "{kana}可当作{count}个假名用，无需选择：只要这一行按其中任何一种读法能拼成词，它就是词。",
+      "formsOne": "<kana></kana>只当它自己用。",
+      "formsMany": "<kana></kana>可当作{count}个假名用，无需选择：只要这一行按其中任何一种读法能拼成词，它就是词。",
       "formsAria": "{kana}可当作什么",
       "japanese": "日语"
     },
@@ -106,8 +106,8 @@
       "empty": "点按一个字块，再点按一个方格。点按桌上的字块两次，可把它放回去。"
     },
     "solve": {
-      "score": "{tiles}个字块全部放进一个填字游戏。得分{points}：每个字块10分，其余是速度分。",
-      "scoreLess": "{quantity, plural, other {{tiles}个字块全部放进一个填字游戏。得分{points}：每个字块10分，其余是速度分，每用一次辅助扣{per}，共用了{count}次。}}"
+      "score": "{tiles}个字块全部放进一个填字游戏。得分<points></points>：每个字块10分，其余是速度分。",
+      "scoreLess": "{quantity, plural, other {{tiles}个字块全部放进一个填字游戏。得分<points></points>：每个字块10分，其余是速度分，每用一次辅助扣{per}，共用了{count}次。}}"
     },
     "shots": {
       "heading": "看它怎么玩",

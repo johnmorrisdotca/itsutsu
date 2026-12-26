@@ -13,10 +13,10 @@
     "shut": "El nivel {level} de {size} se abre cuando se resuelven todos los niveles del bloque {block} (niveles {first}–{last}).",
     "preview": {
       "open": "Nivel {level} de {count} en {size}: aún sin resolver.",
-      "solved": "Nivel {level} de {count} en {size}: resuelto, mejor tiempo {time}.",
+      "solved": "Nivel {level} de {count} en {size}: resuelto, mejor tiempo <time></time>.",
       "locked": "Nivel {level} de {count} en {size}: bloqueado hasta que se resuelvan todos los niveles del bloque {block}.",
       "tobiishiOpen": "Nivel {level} de {count} en {size}: {board}, {goal}. Aún sin resolver.",
-      "tobiishiSolved": "Nivel {level} de {count} en {size}: {board}, {goal}. Resuelto, mejor tiempo {time}."
+      "tobiishiSolved": "Nivel {level} de {count} en {size}: {board}, {goal}. Resuelto, mejor tiempo <time></time>."
     },
     "tally": "{what}: {done} de {count} resueltos.",
     "tallyBlocks": "{what}: {done} de {count} resueltos. Cada bloque de 16 se abre cuando todos los del anterior están resueltos.",
@@ -86,7 +86,7 @@
       "howTo": "Pulse una canica y arrastre hasta su pareja. Arrastre hacia atrás para acortar una línea; toque una canica para borrarla.",
       "cheatSays": "Dibuja una línea sin terminar. Una resolución que lo usó no da puntos.",
       "solvedAlready": "Ha resuelto este nivel. Este es su tablero terminado.",
-      "solvedAlreadyBest": "Ha resuelto este nivel, con un mejor tiempo de {time}. Este es su tablero terminado.",
+      "solvedAlreadyBest": "Ha resuelto este nivel, con un mejor tiempo de <time></time>. Este es su tablero terminado.",
       "restartAgain": "Reiniciar lo juega de nuevo desde un tablero vacío.",
       "restartAttempt": "Reiniciar lo juega de nuevo desde un tablero vacío; será el intento {count}.",
       "explosionsLegend": "Explosiones, en los niveles que las tienen",

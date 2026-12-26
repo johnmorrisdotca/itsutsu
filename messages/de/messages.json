@@ -1,7 +1,7 @@
 {
   "messages": {
     "title": "Nachrichten",
-    "with": "Zwischen Ihnen und {who}",
+    "with": "Zwischen Ihnen und <who></who>",
     "placeholder": "Nachricht schreiben…",
     "send": "Senden",
     "failed": "Das wurde nicht gesendet. Versuchen Sie es gleich noch einmal.",

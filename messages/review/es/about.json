@@ -1552,7 +1552,7 @@
     }
   },
   "about.bots.measured": {
-    "of": "50674f964538",
+    "of": "6eac318ce346",
     "back": "Wins, losses and draws in a round-robin tournament. Bots of all grades were matched against each other, with {games} games per pairing. Colors were alternated and the same computation time per move as in a normal game was used. The measurement was made on {date}, on {boards}. If the code that determines how a grade plays changes, the figures are hidden until a new measurement is made.",
     "review": {
       "by": "agent",
@@ -1560,7 +1560,7 @@
     }
   },
   "about.bots.measuredBoard": {
-    "of": "76c66659aac3",
+    "of": "e6819b0a0923",
     "back": "{game} on {board}",
     "review": {
       "by": "agent",
@@ -1600,7 +1600,7 @@
     }
   },
   "about.bots.graphInOrder": {
-    "of": "cd668346215e",
+    "of": "732cd3d0cc99",
     "back": "All the bars exceed 50%, so in these games the results confirm the ranking order. The closest matchup was {higher} against {lower} in {game} ({share}%).",
     "review": {
       "by": "agent",
@@ -1608,7 +1608,7 @@
     }
   },
   "about.bots.graphClosest": {
-    "of": "dee7527e6419",
+    "of": "7f626e1a7397",
     "back": "The closest matchup was {higher} against {lower} in {game}, at {share}%.",
     "review": {
       "by": "agent",

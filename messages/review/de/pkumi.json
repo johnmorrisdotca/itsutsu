@@ -360,7 +360,7 @@
     }
   },
   "pkumi.tiles.formsOne": {
-    "of": "4f539d40daaf",
+    "of": "f8d9b166865d",
     "back": "{kana} has only this one reading.",
     "review": {
       "by": "agent",
@@ -368,7 +368,7 @@
     }
   },
   "pkumi.tiles.formsMany": {
-    "of": "08a0f4c0bc14",
+    "of": "3f65662bad85",
     "back": "{kana} plays as {count} kana, with nothing to choose: a line is a word if it spells one read any of these ways.",
     "review": {
       "by": "agent",
@@ -728,7 +728,7 @@
     }
   },
   "pkumi.solve.score": {
-    "of": "02e3f690e647",
+    "of": "7417c31ea4cf",
     "back": "All {tiles} tiles make a crossword. You get {points} points: ten per tile and extra points for time.",
     "review": {
       "by": "agent",
@@ -736,7 +736,7 @@
     }
   },
   "pkumi.solve.scoreLess.one": {
-    "of": "cfc695cb3056",
+    "of": "9b199c52092d",
     "back": "All {tiles} tiles make a crossword. You get {points} points: ten per tile plus extra for time. Hints used: {count}. Each hint costs {per} points.",
     "review": {
       "by": "agent",
@@ -744,7 +744,7 @@
     }
   },
   "pkumi.solve.scoreLess.other": {
-    "of": "cfc695cb3056",
+    "of": "9b199c52092d",
     "back": "All {tiles} tiles make a crossword. You get {points} points: ten per tile plus extra for time. Hints used: {count}. Each hint costs {per} points.",
     "review": {
       "by": "agent",

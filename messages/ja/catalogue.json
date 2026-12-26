@@ -1,6 +1,6 @@
 {
   "catalogue": {
-    "played": "{quantity, plural, other {対局数 {count}}}",
+    "played": "{quantity, plural, other {対局数 <count></count>}}",
     "nobodyYet": "まだ誰も対局していません",
     "beFirst": "最初の対局者になる →",
     "beFirstStranger": "閲覧は自由です。参加して最初の対局者になる →",

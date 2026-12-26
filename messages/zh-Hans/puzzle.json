@@ -52,7 +52,7 @@
       "kana": "{quantity, plural, other {{count}个假名}}",
       "tile": "{quantity, plural, other {{count}块}}",
       "word": "{quantity, plural, other {{count}个词}}",
-      "point": "{quantity, plural, other {{count}分}}",
+      "point": "{quantity, plural, other {<count></count>分}}",
       "puzzle": "{quantity, plural, other {{count}个谜题}}",
       "check": "{quantity, plural, other {{count}次检查}}"
     },
@@ -214,7 +214,7 @@
       "fit": "适应",
       "playAgain": "再玩一次",
       "solved": "已解出。",
-      "solvedBest": "已解出，最佳{time}。"
+      "solvedBest": "已解出，最佳<time></time>。"
     },
     "replay": {
       "back": "后退一步",

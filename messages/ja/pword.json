@@ -96,8 +96,8 @@
     "credit": {
       "languageTool": "LanguageToolのドイツ語辞書",
       "licence": "ライセンス",
-      "words": "単語は、{source}と{wiktionary}から取り、{frequency}（Hermit Daveによる、OpenSubtitles 2018の集計）で順位づけしています。すべて{licence}のもとで使っています。",
-      "kana": "単語は、電子辞書研究開発グループの{jmdict}から取っています。{licence}（CC BY-SA 4.0）のもとで使っており、リリースは{release}です。"
+      "words": "単語は、<source></source>と<wiktionary></wiktionary>から取り、<frequency></frequency>（Hermit Daveによる、OpenSubtitles 2018の集計）で順位づけしています。すべて<licence></licence>のもとで使っています。",
+      "kana": "単語は、電子辞書研究開発グループの<jmdict></jmdict>から取っています。<licence></licence>（CC BY-SA 4.0）のもとで使っており、リリースは{release}です。"
     },
     "koushi": {
       "left": "{quantity, plural, other {入れ替えは残り{count}回}}",

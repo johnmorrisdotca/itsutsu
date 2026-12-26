@@ -13,10 +13,10 @@
     "shut": "Level {level} bei {size} öffnet sich, wenn jedes Level in Block {block} (Level {first}–{last}) gelöst ist.",
     "preview": {
       "open": "Level {level} von {count} bei {size}: noch nicht gelöst.",
-      "solved": "Level {level} von {count} bei {size}: gelöst, Bestzeit {time}.",
+      "solved": "Level {level} von {count} bei {size}: gelöst, Bestzeit <time></time>.",
       "locked": "Level {level} von {count} bei {size}: gesperrt, bis jedes Level von Block {block} gelöst ist.",
       "tobiishiOpen": "Level {level} von {count} bei {size}: {board}, {goal}. Noch nicht gelöst.",
-      "tobiishiSolved": "Level {level} von {count} bei {size}: {board}, {goal}. Gelöst, Bestzeit {time}."
+      "tobiishiSolved": "Level {level} von {count} bei {size}: {board}, {goal}. Gelöst, Bestzeit <time></time>."
     },
     "tally": "{what}: {done} von {count} gelöst.",
     "tallyBlocks": "{what}: {done} von {count} gelöst. Sobald alle 16 Level eines Blocks gelöst sind, wird der nächste Block freigeschaltet.",
@@ -86,7 +86,7 @@
       "howTo": "Drücken Sie auf eine Murmel und ziehen Sie sie zu ihrem Partner. Ziehen Sie zurück, um eine Linie zu verkürzen; tippen Sie eine Murmel an, um sie zu löschen.",
       "cheatSays": "Zeichnet eine unfertige Linie. Eine Lösung, die dies genutzt hat, bringt keine Punkte.",
       "solvedAlready": "Sie haben dieses Level gelöst. Dies ist Ihr fertiges Brett.",
-      "solvedAlreadyBest": "Dieses Level ist gelöst. Hier sehen Sie Ihr fertiges Brett. Ihre Bestzeit: {time}.",
+      "solvedAlreadyBest": "Dieses Level ist gelöst. Hier sehen Sie Ihr fertiges Brett. Ihre Bestzeit: <time></time>.",
       "restartAgain": "Mit „Neu starten“ beginnen Sie mit einem leeren Brett.",
       "restartAttempt": "Mit „Neu starten“ beginnen Sie Versuch {count} mit einem leeren Brett.",
       "explosionsLegend": "Explosionen in passenden Leveln",

@@ -13,10 +13,10 @@
     "shut": "Level {level} at {size} opens when every level in block {block} (levels {first}–{last}) is solved.",
     "preview": {
       "open": "Level {level} of {count} at {size}: not solved yet.",
-      "solved": "Level {level} of {count} at {size}: solved, best {time}.",
+      "solved": "Level {level} of {count} at {size}: solved, best <time></time>.",
       "locked": "Level {level} of {count} at {size}: locked until every level of block {block} is solved.",
       "tobiishiOpen": "Level {level} of {count} at {size}: {board}, {goal}. Not solved yet.",
-      "tobiishiSolved": "Level {level} of {count} at {size}: {board}, {goal}. Solved, best {time}."
+      "tobiishiSolved": "Level {level} of {count} at {size}: {board}, {goal}. Solved, best <time></time>."
     },
     "tally": "{what}: {done} of {count} solved.",
     "tallyBlocks": "{what}: {done} of {count} solved. Each block of 16 opens when the one before it is all solved.",
@@ -86,7 +86,7 @@
       "howTo": "Press a marble and drag to its partner. Drag back to shorten a line; tap a marble to clear it.",
       "cheatSays": "Draws one unfinished line. A solve that used it scores no points.",
       "solvedAlready": "You have solved this level. This is your finished board.",
-      "solvedAlreadyBest": "You have solved this level, at best in {time}. This is your finished board.",
+      "solvedAlreadyBest": "You have solved this level, at best in <time></time>. This is your finished board.",
       "restartAgain": "Restart plays it again from an empty board.",
       "restartAttempt": "Restart plays it again from an empty board; it will be attempt {count}.",
       "explosionsLegend": "Explosions, on the levels that have them",

@@ -199,7 +199,7 @@
     "allowResignHint": "Jede Seite darf die Partie aufgeben. Ist es ausgeschaltet, kann eine Partie nur durch Sieg, Remis oder Zeitüberschreitung enden.",
     "openSeat": "Für alle offen",
     "openSeatHint": "Den anderen Platz unter „Meine Partien“ ausschreiben. Wer zuerst antwortet, übernimmt Weiß.",
-    "mustMoveBy": "{name} muss bis {when} ziehen",
+    "mustMoveBy": "{name} muss bis <when></when> ziehen",
     "nothingWaiting": "Das war das letzte Brett, das auf Sie wartete.",
     "yourGames": "Ihre Partien",
     "claimTurn": "Zug beanspruchen",

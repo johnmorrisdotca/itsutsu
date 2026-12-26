@@ -96,7 +96,7 @@
     }
   },
   "gamepages.started": {
-    "of": "46c97ef15774",
+    "of": "9110680b0f71",
     "back": "Started {when}",
     "review": {
       "by": "agent",
@@ -104,7 +104,7 @@
     }
   },
   "gamepages.finishedAt": {
-    "of": "13e2beeed3a1",
+    "of": "55d743b45a8b",
     "back": "finished {when}",
     "review": {
       "by": "agent",
@@ -176,7 +176,7 @@
     }
   },
   "gamepages.seatHeldLine": {
-    "of": "16051bf70191",
+    "of": "1ef9d0f3aaea",
     "back": "You are seated at {held}, and {limit} at once is the limit here, so it was not claimed for you.",
     "review": {
       "by": "agent",
@@ -208,7 +208,7 @@
     }
   },
   "gamepages.seatFinish": {
-    "of": "efba8279c231",
+    "of": "15b01716ad36",
     "back": "Finish one of the games in {link} or resign it, and then follow the link again — it has not been used up.",
     "review": {
       "by": "agent",
@@ -240,7 +240,7 @@
     }
   },
   "gamepages.offerBodyDeclined": {
-    "of": "a3f5f0844485",
+    "of": "f638dc10e1d9",
     "back": "The game of {game} on {board} was offered, but declined. It never started. There is no result and both ratings stay the same.",
     "review": {
       "by": "agent",
@@ -248,7 +248,7 @@
     }
   },
   "gamepages.offerBodyWithdrawn": {
-    "of": "fd2105d9665b",
+    "of": "6d8620ee956c",
     "back": "The game of {game} on {board} was offered, but the offer was withdrawn before it was answered. The game never started. There is no result and both ratings stay the same.",
     "review": {
       "by": "agent",
@@ -408,7 +408,7 @@
     }
   },
   "gamepages.inThisFamily": {
-    "of": "c153c521a826",
+    "of": "b255204821ff",
     "back": "{count} in this family, including {game}.",
     "review": {
       "by": "agent",
@@ -744,7 +744,7 @@
     }
   },
   "gamepages.alsoShownUnder": {
-    "of": "4411e65c1ae5",
+    "of": "cb04a38ba31e",
     "back": "Also shown under {shelves}.",
     "review": {
       "by": "agent",
@@ -776,7 +776,7 @@
     }
   },
   "gamepages.alsoUnder": {
-    "of": "43a9a84688d1",
+    "of": "8cdd61b9733c",
     "back": "also under {family}",
     "review": {
       "by": "agent",
@@ -872,7 +872,7 @@
     }
   },
   "gamepages.openSourceCredit": {
-    "of": "e2fb62a643e4",
+    "of": "c22be859a412",
     "back": "Runs on {package}, open source.",
     "review": {
       "by": "agent",
@@ -968,7 +968,7 @@
     }
   },
   "gamepages.playFooter": {
-    "of": "987963d8a7f1",
+    "of": "0361a90c60cf",
     "back": "{game} — {tagline} {rules}.",
     "review": {
       "by": "agent",

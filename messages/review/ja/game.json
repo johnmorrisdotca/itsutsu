@@ -1610,7 +1610,7 @@
     }
   },
   "game.mustMoveBy": {
-    "of": "35bfe0eedec6",
+    "of": "71a423f97e84",
     "back": "{name} must move by {when}",
     "review": {
       "by": "agent",

@@ -72,7 +72,7 @@
     }
   },
   "inbox.gameWon": {
-    "of": "9651779fcd5b",
+    "of": "63fa54d48df1",
     "back": "Your game of {game} against {who} is over — you won.",
     "review": {
       "by": "agent",
@@ -80,7 +80,7 @@
     }
   },
   "inbox.gameLost": {
-    "of": "ebeb7161b58f",
+    "of": "30bd9a64d92d",
     "back": "Your game of {game} against {who} is over — you lost.",
     "review": {
       "by": "agent",
@@ -88,7 +88,7 @@
     }
   },
   "inbox.gameDrawn": {
-    "of": "5fdfed6abc68",
+    "of": "80eeaf0c1eaf",
     "back": "Your game of {game} against {who} is over — a draw.",
     "review": {
       "by": "agent",
@@ -96,7 +96,7 @@
     }
   },
   "inbox.offerAsked": {
-    "of": "8d83e6650901",
+    "of": "acd7b09bda46",
     "back": "{who} asked you for a game of {game}.",
     "review": {
       "by": "agent",
@@ -104,7 +104,7 @@
     }
   },
   "inbox.offerMatch": {
-    "of": "afeffc8d71ea",
+    "of": "c2cceba68899",
     "back": "{who} invited you to a {count}-game match of {game}.",
     "review": {
       "by": "agent",
@@ -112,7 +112,7 @@
     }
   },
   "inbox.offerDetail": {
-    "of": "11a825703bdf",
+    "of": "0f49fc7ae271",
     "back": "{who} asked you for a game of {game} — {detail}.",
     "review": {
       "by": "agent",
@@ -120,7 +120,7 @@
     }
   },
   "inbox.declined": {
-    "of": "53ae3432e83b",
+    "of": "60c016f4ba8c",
     "back": "{who} declined your invitation to play {game}.",
     "review": {
       "by": "agent",
@@ -128,7 +128,7 @@
     }
   },
   "inbox.withdrawn": {
-    "of": "e7d3f04a3c74",
+    "of": "e5f2f98b9a3a",
     "back": "{who} took back the game of {game}.",
     "review": {
       "by": "agent",
@@ -136,7 +136,7 @@
     }
   },
   "inbox.seatTaken": {
-    "of": "d7e835de3370",
+    "of": "76f63f4cb368",
     "back": "{who} took the seat you posted at {game}. Your game has begun.",
     "review": {
       "by": "agent",
@@ -144,7 +144,7 @@
     }
   },
   "inbox.tableInvite": {
-    "of": "39f9b395b149",
+    "of": "23db1fe9124a",
     "back": "{who} gave you a seat at a table on several devices, playing {game}.",
     "review": {
       "by": "agent",
@@ -152,7 +152,7 @@
     }
   },
   "inbox.raceOffer": {
-    "of": "642edea7a933",
+    "of": "dbadf8c27698",
     "back": "{who} asked you to race at {game}.",
     "review": {
       "by": "agent",
@@ -160,7 +160,7 @@
     }
   },
   "inbox.tableWon": {
-    "of": "8d19c487e95a",
+    "of": "054c8aa7e7ab",
     "back": "Your table of {game} is over — you won.",
     "review": {
       "by": "agent",
@@ -168,7 +168,7 @@
     }
   },
   "inbox.tableShared": {
-    "of": "c46e29f46d6c",
+    "of": "2ad3520eb3fd",
     "back": "Your table of {game} is over — you shared the win.",
     "review": {
       "by": "agent",
@@ -176,7 +176,7 @@
     }
   },
   "inbox.tableLost": {
-    "of": "fac226ec4ccf",
+    "of": "6a542089fc3d",
     "back": "Your table of {game} is over — somebody else won.",
     "review": {
       "by": "agent",
@@ -184,7 +184,7 @@
     }
   },
   "inbox.tableEnded": {
-    "of": "9d3c98544afd",
+    "of": "d2dc48a73b97",
     "back": "Your table of {game} is over — it was ended, and nobody won.",
     "review": {
       "by": "agent",
@@ -192,7 +192,7 @@
     }
   },
   "inbox.message": {
-    "of": "f83e58f7c997",
+    "of": "e17ebc24219e",
     "back": "{who} sent you a message: “{text}”",
     "review": {
       "by": "agent",
@@ -200,7 +200,7 @@
     }
   },
   "inbox.note": {
-    "of": "095c7b7d35d8",
+    "of": "d73337e73997",
     "back": "{who} wrote to you in your game of {game}: “{text}”",
     "review": {
       "by": "agent",

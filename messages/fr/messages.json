@@ -1,7 +1,7 @@
 {
   "messages": {
     "title": "Messages",
-    "with": "Entre vous et {who}",
+    "with": "Entre vous et <who></who>",
     "placeholder": "Écrivez-lui…",
     "send": "Envoyer",
     "failed": "Impossible d’envoyer le message. Réessayez dans un instant.",

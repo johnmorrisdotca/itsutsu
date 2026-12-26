@@ -664,7 +664,7 @@
     }
   },
   "pword.credit.words": {
-    "of": "f361a5e2feef",
+    "of": "f448a7ecf600",
     "back": "Words from {source} and {wiktionary}, ranked by {frequency} by Hermit Dave, a count of OpenSubtitles 2018; all used under {licence}.",
     "review": {
       "by": "agent",
@@ -672,7 +672,7 @@
     }
   },
   "pword.credit.kana": {
-    "of": "780bdf7fdf58",
+    "of": "ba29ffe471fb",
     "back": "Words from {jmdict} by the Electronic Dictionary Research and Development Group, used under its {licence} (CC BY-SA 4.0), release {release}.",
     "review": {
       "by": "agent",

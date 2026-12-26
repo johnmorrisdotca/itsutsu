@@ -33,7 +33,7 @@
       "remove": "Quitar",
       "ready": "Listo sin conexión",
       "readyTitle": "Abierto antes en este dispositivo, así que funciona sin conexión",
-      "notice": "Está sin conexión. Los juegos marcados como Listo sin conexión en la {link} siguen funcionando aquí; las partidas en vivo, las carreras y los registros esperan a que haya conexión.",
+      "notice": "Está sin conexión. Los juegos marcados como Listo sin conexión en la <link></link> siguen funcionando aquí; las partidas en vivo, las carreras y los registros esperan a que haya conexión.",
       "gamesList": "lista de juegos"
     },
     "notFound": {

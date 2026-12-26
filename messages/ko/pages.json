@@ -4,12 +4,12 @@
     "everyGame": "모든 대국",
     "diceTitle": "주사위 굴리기",
     "diceDescription": "탭해서 주사위 1개에서 10개까지, d4에서 d100까지 굴려 보세요. 보너스, 유리함, 불리함도 쓸 수 있고, 합계와 정확한 확률, 굴린 기록, 통계를 볼 수 있어요.",
-    "diceIntro": "Korokoro({kanji})는 주사위가 데굴데굴 구르는 소리예요. 천을 탭해 d4부터 d100까지 주사위를 1~10개 굴리고, 나온 결과의 확률을 확인해 보세요. 굴린 기록은 이 기기에만 남아요.",
-    "diceAbout": "모든 굴림은 기기의 암호용 난수 생성기에서 나오므로, 이 사이트를 포함해 누구도 결과를 예측하거나 조종할 수 없어요. 테이블에서 굴림을 확인하고 싶을 때는 ‘무작위’에서 시드를 고르세요. Korokoro는 MIT 라이선스의 오픈 소스이며, 주사위가 필요한 모든 사이트와 게임을 위해 {github}, npm에 {package} 패키지로 올라와 있어요.",
+    "diceIntro": "Korokoro(<kanji></kanji>)는 주사위가 데굴데굴 구르는 소리예요. 천을 탭해 d4부터 d100까지 주사위를 1~10개 굴리고, 나온 결과의 확률을 확인해 보세요. 굴린 기록은 이 기기에만 남아요.",
+    "diceAbout": "모든 굴림은 기기의 암호용 난수 생성기에서 나오므로, 이 사이트를 포함해 누구도 결과를 예측하거나 조종할 수 없어요. 테이블에서 굴림을 확인하고 싶을 때는 ‘무작위’에서 시드를 고르세요. Korokoro는 MIT 라이선스의 오픈 소스이며, 주사위가 필요한 모든 사이트와 게임을 위해 <github></github>, npm에 <package></package> 패키지로 올라와 있어요.",
     "historyDescription": "지금까지 둔 모든 대국을, 돌을 놓은 순서대로 볼 수 있어요.",
     "releasesTitle": "새 소식",
     "releasesLead": "최신순으로, 플레이어의 말로 적었어요. 작업과 같은 커밋에서 쓰는 변경 기록을 그대로 읽어 오기 때문에, 이 목록이 사이트보다 뒤처질 수 없어요. 지금 보고 있는 버전에 표시가 있어요.",
-    "releasesNote": "모든 게임은 {link}에 있고, 하는 방법은 각 게임 안에 있어요.",
+    "releasesNote": "모든 게임은 <link></link>에 있고, 하는 방법은 각 게임 안에 있어요.",
     "releasesOnePage": "한 페이지",
     "releasesUnreadable": "릴리스 기록을 불러오지 못했어요.",
     "releases": "{quantity, plural, other {릴리스 {count}개}}",
@@ -18,6 +18,6 @@
     "running": "{version} 실행 중",
     "hideTime": "시간 숨기기",
     "showTime": "시간 보기",
-    "released": "릴리스: {when}"
+    "released": "릴리스: <when></when>"
   }
 }

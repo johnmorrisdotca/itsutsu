@@ -192,7 +192,7 @@
     }
   },
   "gamescreen.hintLine": {
-    "of": "5308304c7be9",
+    "of": "3326a31d5ee5",
     "back": "{point} — {label}",
     "review": {
       "by": "agent",
@@ -593,7 +593,7 @@
     "unused": "从这里下{point}，会丢弃这个局面之后的那1步棋。这无法撤销。"
   },
   "gamescreen.branchDiscards.other": {
-    "of": "b1e78fb6683e",
+    "of": "456854899618",
     "back": "Playing {point} from here discards the {count} moves that came after this position. This cannot be undone.",
     "review": {
       "by": "agent",

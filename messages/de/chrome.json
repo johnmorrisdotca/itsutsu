@@ -33,7 +33,7 @@
       "remove": "Entfernen",
       "ready": "Offline spielbar",
       "readyTitle": "Schon einmal auf diesem Gerät geöffnet, daher ohne Verbindung spielbar",
-      "notice": "Sie sind offline. In der {link} mit „Offline spielbar“ markierte Partien können Sie weiterhin spielen. Für Live-Partien, Wettläufe und Aufzeichnungen brauchen Sie eine Verbindung.",
+      "notice": "Sie sind offline. In der <link></link> mit „Offline spielbar“ markierte Partien können Sie weiterhin spielen. Für Live-Partien, Wettläufe und Aufzeichnungen brauchen Sie eine Verbindung.",
       "gamesList": "Spieleliste"
     },
     "notFound": {

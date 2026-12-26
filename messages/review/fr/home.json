@@ -8,7 +8,7 @@
     }
   },
   "home.catalogue": {
-    "of": "099d374dc421",
+    "of": "af9e09282c36",
     "back": "{count}, from five in a row to Reversi by way of go, solitaire and mahjong. Explore solo puzzles and group games on a single phone too. Play at the same table or from afar, learn to spot winning patterns and find every finished game in your history.",
     "review": {
       "by": "agent",
@@ -16,7 +16,7 @@
     }
   },
   "home.numbers": {
-    "of": "8ed38391d4df",
+    "of": "564b60b2332f",
     "back": "{site} is in early release, by invitation only — so far {players}, {games} between people, and {here}.",
     "review": {
       "by": "agent",
@@ -224,7 +224,7 @@
     }
   },
   "home.story.two": {
-    "of": "fe3138dd1ffe",
+    "of": "c5305e97b999",
     "back": "The family is half Japanese, and the games came with the heritage. Five in a row has been played on go boards in Japan since the Heian period, a thousand years ago, and the name of this site is just the Japanese for the number — {kanji}, five stones.",
     "review": {
       "by": "agent",
@@ -240,7 +240,7 @@
     }
   },
   "home.door": {
-    "of": "1682ae581318",
+    "of": "34b6b1478469",
     "back": "{site} {kanji} is by invitation. If you have a code, {enter}. If you do not, {ask}.",
     "review": {
       "by": "agent",
@@ -280,7 +280,7 @@
     }
   },
   "home.beta.nobody": {
-    "of": "a0b83edf84ba",
+    "of": "ffad1e5523dd",
     "back": "Everybody who helps test is thanked by name, under the name they play by, on {link}. We are grateful to every one of them.",
     "review": {
       "by": "agent",
@@ -288,7 +288,7 @@
     }
   },
   "home.beta.some.one": {
-    "of": "fb7a87db80d2",
+    "of": "f12013382280",
     "back": "One person is already helping test {site}: she or he is thanked by name, under the name they play by, on {link}. We are grateful to them.",
     "review": {
       "by": "agent",
@@ -296,7 +296,7 @@
     }
   },
   "home.beta.some.other": {
-    "of": "9aeb8bb31e32",
+    "of": "0761d694430f",
     "back": "{count} people are helping test {site} already, and each is thanked by name, under the name they play by, on {link}. We are grateful to every one of them.",
     "review": {
       "by": "agent",
@@ -344,7 +344,7 @@
     }
   },
   "home.ask.member": {
-    "of": "59fbd5c40250",
+    "of": "9712018e7575",
     "back": "You are already a member and can help us test the site. Write to {mail} to report what you find. Invite a friend to play too: a two-player game is the best test there is.",
     "review": {
       "by": "agent",
@@ -352,7 +352,7 @@
     }
   },
   "home.ask.stranger": {
-    "of": "1f2febecaf66",
+    "of": "d380ad01bca2",
     "back": "To join, ask for an invite and say a line about yourself. If you would like to test, say so in the same note. People who play on {sites} are especially welcome. You can also write to {mail}.",
     "review": {
       "by": "agent",
@@ -384,7 +384,7 @@
     }
   },
   "home.start.browseLine": {
-    "of": "c717f8078748",
+    "of": "d2c0cdf01caf",
     "back": "{label} — every game with its rules, a picture of its board, and where it came from.",
     "review": {
       "by": "agent",
@@ -400,7 +400,7 @@
     }
   },
   "home.start.guideLine": {
-    "of": "3f81db41d8fc",
+    "of": "68150bbd0064",
     "back": "{label} — the shapes that win and the mistakes everybody makes once.",
     "review": {
       "by": "agent",
@@ -416,7 +416,7 @@
     }
   },
   "home.start.storyLine": {
-    "of": "804a708cb7e8",
+    "of": "6189bfd47f27",
     "back": "{label} — why the site exists, and how it counts.",
     "review": {
       "by": "agent",
@@ -432,7 +432,7 @@
     }
   },
   "home.start.beginLine": {
-    "of": "ffec0c0816cc",
+    "of": "f676dc247afa",
     "back": "{label} — pick the game, the board and the opponent: a person or a program.",
     "review": {
       "by": "agent",
@@ -448,7 +448,7 @@
     }
   },
   "home.start.rootsLine": {
-    "of": "e1bec4b702c7",
+    "of": "dfc6dbd14c8f",
     "back": "{label} — a thousand years of five in a row, Othello and famous openings.",
     "review": {
       "by": "agent",
@@ -464,7 +464,7 @@
     }
   },
   "home.start.botsLine": {
-    "of": "67c293735672",
+    "of": "08d6befc6997",
     "back": "{label} — five computer opponents of increasing strength, two specialists and their test results.",
     "review": {
       "by": "agent",
@@ -472,7 +472,7 @@
     }
   },
   "home.start.beginLineInvite": {
-    "of": "1f996fb9f316",
+    "of": "8463cd4f2b2a",
     "back": "{label} — pick the game, the board and the opponent: a person or a program, once you have an invite.",
     "review": {
       "by": "agent",
@@ -480,7 +480,7 @@
     }
   },
   "home.start.older": {
-    "of": "544e90a81487",
+    "of": "0c176378d69e",
     "back": "Played for years on {first} or {second}? Write to {mail} with the site and the name you played under, and your record can be copied over, game by game, beside what you play here.",
     "review": {
       "by": "agent",

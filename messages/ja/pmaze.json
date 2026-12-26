@@ -13,10 +13,10 @@
     "shut": "{size}のレベル{level}は、ブロック{block}（レベル{first}～{last}）のレベルをすべて解くと開きます。",
     "preview": {
       "open": "{size}のレベル{level}（全{count}レベル）：まだ解いていません。",
-      "solved": "{size}のレベル{level}（全{count}レベル）：解決済み、ベストは{time}です。",
+      "solved": "{size}のレベル{level}（全{count}レベル）：解決済み、ベストは<time></time>です。",
       "locked": "{size}のレベル{level}（全{count}レベル）：ブロック{block}のレベルをすべて解くまで、ロックされています。",
       "tobiishiOpen": "{size}のレベル{level}（全{count}レベル）：{board}、{goal}。まだ解いていません。",
-      "tobiishiSolved": "{size}のレベル{level}（全{count}レベル）：{board}、{goal}。解決済み、ベストは{time}です。"
+      "tobiishiSolved": "{size}のレベル{level}（全{count}レベル）：{board}、{goal}。解決済み、ベストは<time></time>です。"
     },
     "tally": "{what}：{count}レベル中、{done}レベルを解きました。",
     "tallyBlocks": "{what}：{count}レベル中、{done}レベルを解きました。16レベルのブロックは、ひとつ前のブロックをすべて解くと開きます。",
@@ -86,7 +86,7 @@
       "howTo": "玉を押して、相手の玉までドラッグします。戻るようにドラッグすると線が短くなり、玉をタップすると線が消えます。",
       "cheatSays": "未完成の線を1本引きます。使って解くと、得点はありません。",
       "solvedAlready": "このレベルは解決済みです。これは、完成した盤です。",
-      "solvedAlreadyBest": "このレベルは解決済みで、ベストは{time}です。これは、完成した盤です。",
+      "solvedAlreadyBest": "このレベルは解決済みで、ベストは<time></time>です。これは、完成した盤です。",
       "restartAgain": "「最初からやり直す」を押すと、空の盤からもう一度遊べます。",
       "restartAttempt": "「最初からやり直す」を押すと、空の盤からもう一度遊べます。{count}回目の挑戦になります。",
       "explosionsLegend": "爆発（爆発のあるレベルで）",

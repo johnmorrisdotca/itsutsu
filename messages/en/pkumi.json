@@ -49,8 +49,8 @@
       "colWild": "Wild at easy · medium · hard",
       "foot": "With the {classic}-tile hand. A Short game from the {quick}-tile hand is {quickShort} tiles. The Double set is two English sets together; Japanese plays one.",
       "toFront": "Pictures of it being played, and a hand to try, on the game's page →",
-      "formsOne": "{kana} plays as itself alone.",
-      "formsMany": "{kana} plays as {count} kana, with nothing to choose: a line is a word if it spells one read any of these ways.",
+      "formsOne": "<kana></kana> plays as itself alone.",
+      "formsMany": "<kana></kana> plays as {count} kana, with nothing to choose: a line is a word if it spells one read any of these ways.",
       "formsAria": "What {kana} plays as",
       "japanese": "Japanese"
     },
@@ -106,8 +106,8 @@
       "empty": "Tap a tile, then a square. Tap a tile on the table twice to send it back."
     },
     "solve": {
-      "score": "All {tiles} tiles in one crossword. {points} points: ten a tile, and the rest for speed.",
-      "scoreLess": "{quantity, plural, =1 {All {tiles} tiles in one crossword. {points} points: ten a tile, and the rest for speed, less {per} for each of {count} Help.} other {All {tiles} tiles in one crossword. {points} points: ten a tile, and the rest for speed, less {per} for each of {count} Helps.}}"
+      "score": "All {tiles} tiles in one crossword. <points></points> points: ten a tile, and the rest for speed.",
+      "scoreLess": "{quantity, plural, =1 {All {tiles} tiles in one crossword. <points></points> points: ten a tile, and the rest for speed, less {per} for each of {count} Help.} other {All {tiles} tiles in one crossword. <points></points> points: ten a tile, and the rest for speed, less {per} for each of {count} Helps.}}"
     },
     "shots": {
       "heading": "See it played",

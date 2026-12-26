@@ -49,8 +49,8 @@
       "colWild": "쉬움 · 보통 · 어려움의 와일드",
       "foot": "손 패 {classic}개 기준이에요. 손 패 {quick}개로 하는 짧은 게임은 타일 {quickShort}개예요. 더블 세트는 영어 세트 두 벌을 합친 것이고, 일본어는 한 벌로 해요.",
       "toFront": "플레이하는 모습의 그림과 해 볼 수 있는 손 패가 게임 페이지에 있어요 →",
-      "formsOne": "{kana}: 그 자체로만 쓰여요.",
-      "formsMany": "{kana}: {count}개의 가나로 쓰여요. 고를 것은 없어요. 이 중 어느 방식으로 읽어서든 낱말이 되면 그 줄은 낱말이에요.",
+      "formsOne": "<kana></kana>: 그 자체로만 쓰여요.",
+      "formsMany": "<kana></kana>: {count}개의 가나로 쓰여요. 고를 것은 없어요. 이 중 어느 방식으로 읽어서든 낱말이 되면 그 줄은 낱말이에요.",
       "formsAria": "{kana}의 형태",
       "japanese": "일본어"
     },
@@ -106,8 +106,8 @@
       "empty": "타일을 탭한 다음 칸을 탭하세요. 탁자 위의 타일을 두 번 탭하면 손 패로 돌아가요."
     },
     "solve": {
-      "score": "타일 {tiles}개를 모두 하나의 크로스워드에 놓았어요. {points}점: 타일당 10점에 나머지는 속도 점수예요.",
-      "scoreLess": "{quantity, plural, other {타일 {tiles}개를 모두 하나의 크로스워드에 놓았어요. {points}점: 타일당 10점에 나머지는 속도 점수이고, 도움말 {count}번 사용으로 번마다 {per}점이 깎였어요.}}"
+      "score": "타일 {tiles}개를 모두 하나의 크로스워드에 놓았어요. <points></points>점: 타일당 10점에 나머지는 속도 점수예요.",
+      "scoreLess": "{quantity, plural, other {타일 {tiles}개를 모두 하나의 크로스워드에 놓았어요. <points></points>점: 타일당 10점에 나머지는 속도 점수이고, 도움말 {count}번 사용으로 번마다 {per}점이 깎였어요.}}"
     },
     "shots": {
       "heading": "플레이하는 모습 보기",

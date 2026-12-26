@@ -1,6 +1,6 @@
 {
   "catalogue": {
-    "played": "{quantity, plural, other {已進行 {count} 局}}",
+    "played": "{quantity, plural, other {已進行 <count></count> 局}}",
     "nobodyYet": "還沒有人玩過",
     "beFirst": "搶先來玩 →",
     "beFirstStranger": "閱讀免費，註冊後就能搶先來玩 →",

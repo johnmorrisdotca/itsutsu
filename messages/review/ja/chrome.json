@@ -224,7 +224,7 @@
     }
   },
   "chrome.offline.notice": {
-    "of": "f0e011e1a75d",
+    "of": "6e0e11a4ca89",
     "back": "You are offline. Games marked \"Offline OK\" on the {link} can still be played here. Live games, races and records have to wait until the connection returns.",
     "review": {
       "by": "agent",

@@ -48,7 +48,7 @@
     }
   },
   "xp.toNext": {
-    "of": "e03f3ce4207e",
+    "of": "78afc4a3a3af",
     "back": "{count} experience points to go until {name}.",
     "review": {
       "by": "agent",
@@ -152,7 +152,7 @@
     }
   },
   "xp.standing.none": {
-    "of": "a800951b5046",
+    "of": "e9c386d7abaa",
     "back": "You are now at {level}, but you have no experience yet, so you are not on the ranking table. When you {finish}, you will be on it.",
     "review": {
       "by": "agent",
@@ -176,7 +176,7 @@
     }
   },
   "xp.standing.have": {
-    "of": "6be601e346ab",
+    "of": "b615cb1eda45",
     "back": "Your experience is {total}, and you are now at {badge}, {name}.",
     "review": {
       "by": "agent",
@@ -512,7 +512,7 @@
     }
   },
   "xp.history.emptyYours": {
-    "of": "4b62e2010983",
+    "of": "7a36004a97ac",
     "back": "Nothing earned yet. Every game you finish to the end gives experience, and so does every game you play here for the first time. {link}",
     "review": {
       "by": "agent",
@@ -528,7 +528,7 @@
     }
   },
   "xp.history.emptyTheirs": {
-    "of": "1a4bf687fac4",
+    "of": "c96f88e04c10",
     "back": "Nothing has been earned here yet. Each time there is an award, it will be listed here day by day. {link}",
     "review": {
       "by": "agent",
@@ -544,7 +544,7 @@
     }
   },
   "xp.history.dayTotal": {
-    "of": "4f3cd6a5c216",
+    "of": "587ad4922698",
     "back": "{total} on this day",
     "review": {
       "by": "agent",
@@ -825,7 +825,7 @@
     }
   },
   "xp.board.intro": {
-    "of": "337e92b13521",
+    "of": "bad8af31bd87",
     "back": "Experience is a separate thing from the rating. The rating shows how strong your play is, and experience shows that you turned up and tried various things. Finishing a game, winning a game, trying a game you have not played, adding a buddy, and playing at the weekend all give experience. Every level has a name, from \"{first}\" to \"{last}\". Press a heading to sort by that column. \"Today\" and \"7 days\" are what each member earned here, on their own days. Credit from other sites goes into the total but is not counted as a gain. \"Gap to the one above\" shows how far a row falls short of the one above it. Games finished here before the experience system existed were also given experience when it was made, so it reaches back to the first game on the site. Records from other sites are credited too. Tick \"Include other sites\" to count them, and untick it to leave them out.",
     "review": {
       "by": "agent",
@@ -873,7 +873,7 @@
     }
   },
   "xp.board.emptyGuest": {
-    "of": "871534b0ef93",
+    "of": "a3178eb66790",
     "back": "Nobody has earned experience here yet. If you {join}, you can be the first person on the ranking table.",
     "review": {
       "by": "agent",
@@ -881,7 +881,7 @@
     }
   },
   "xp.board.emptyMember": {
-    "of": "eea67ea18342",
+    "of": "f05b9b9613d6",
     "back": "Nobody has earned experience here yet. If you {play}, you can be the first person on the ranking table. Whether you win or lose, finishing a game gives experience.",
     "review": {
       "by": "agent",
@@ -913,7 +913,7 @@
     }
   },
   "xp.levels.intro": {
-    "of": "7494d36759ea",
+    "of": "2cbecc547bc2",
     "back": "Experience is the second of the two measures here, and it is a separate thing from the rating. The rating shows how strong your play is, and experience shows that you turned up and tried things. So an unrated game on one screen also gives experience, and a game you lost gives experience too once you finish it. Every level has a name taken from games, from the arcade at the bottom to the hall of fame at the top, and across {count} levels you reach \"{top}\" at {xp} experience.",
     "review": {
       "by": "agent",
@@ -921,7 +921,7 @@
     }
   },
   "xp.levels.guest": {
-    "of": "1eebd47e3b01",
+    "of": "bff36b75c84d",
     "back": "Everybody starts at {level}. {join}.",
     "review": {
       "by": "agent",
@@ -945,7 +945,7 @@
     }
   },
   "xp.levels.youAre": {
-    "of": "2b39de63677a",
+    "of": "73f6c4ba9f55",
     "back": "You are now at {level}, with {xp} experience. {rest}",
     "review": {
       "by": "agent",
@@ -961,7 +961,7 @@
     }
   },
   "xp.levels.moreReaches": {
-    "of": "7b553a158bc0",
+    "of": "d4b10a0e7969",
     "back": "With {count} more experience you reach \"{next}\".",
     "review": {
       "by": "agent",
@@ -1097,7 +1097,7 @@
     }
   },
   "xp.level.where": {
-    "of": "614df97a732e",
+    "of": "097583d80dec",
     "back": "All the levels are on {ladder}, who is where is on {leaderboard}, and who has recently moved up is on {promotions}.",
     "review": {
       "by": "agent",
@@ -1153,7 +1153,7 @@
     }
   },
   "xp.level.youAreOn": {
-    "of": "de8c4b76154d",
+    "of": "2f114a096452",
     "back": "You are now at {link}",
     "review": {
       "by": "agent",
@@ -1185,7 +1185,7 @@
     }
   },
   "xp.level.more": {
-    "of": "74d65519ab04",
+    "of": "9a75696a41e5",
     "back": "The top {count} people are shown, highest experience first. Everyone’s rank is listed on {leaderboard}.",
     "review": {
       "by": "agent",
@@ -1193,7 +1193,7 @@
     }
   },
   "xp.level.inviteGuest": {
-    "of": "34bd21ed0410",
+    "of": "6865bc54dd3f",
     "back": "If you {join}, you can be the first person to stand here.",
     "review": {
       "by": "agent",
@@ -1201,7 +1201,7 @@
     }
   },
   "xp.level.inviteMember": {
-    "of": "f9edef750370",
+    "of": "e71943bc13d9",
     "back": "If you {play}, you can be the first person to stand here.",
     "review": {
       "by": "agent",
@@ -1257,7 +1257,7 @@
     }
   },
   "xp.promotions.emptyGuest": {
-    "of": "2804c7b9144b",
+    "of": "47307905c6c2",
     "back": "Nobody has gone up a level yet. If you {join}, you can be the first.",
     "review": {
       "by": "agent",
@@ -1265,7 +1265,7 @@
     }
   },
   "xp.promotions.emptyMember": {
-    "of": "eedca4394260",
+    "of": "03b3f6149124",
     "back": "Nobody has gone up a level yet. If you {play}, you can be the first. Whether you win or lose, finishing a game gives experience.",
     "review": {
       "by": "agent",

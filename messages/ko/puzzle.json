@@ -52,7 +52,7 @@
       "kana": "{quantity, plural, other {가나 {count}개}}",
       "tile": "{quantity, plural, other {타일 {count}개}}",
       "word": "{quantity, plural, other {낱말 {count}개}}",
-      "point": "{quantity, plural, other {{count}점}}",
+      "point": "{quantity, plural, other {<count></count>점}}",
       "puzzle": "{quantity, plural, other {퍼즐 {count}개}}",
       "check": "{quantity, plural, other {확인 {count}번}}"
     },
@@ -214,7 +214,7 @@
       "fit": "맞추기",
       "playAgain": "다시 하기",
       "solved": "해결했어요.",
-      "solvedBest": "해결했어요. 최고 기록 {time}."
+      "solvedBest": "해결했어요. 최고 기록 <time></time>."
     },
     "replay": {
       "back": "한 수 뒤로",

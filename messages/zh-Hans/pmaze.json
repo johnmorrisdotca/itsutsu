@@ -13,10 +13,10 @@
     "shut": "{size}的第{level}关要等第{block}组（第{first}–{last}关）的每一关都解开后才会开启。",
     "preview": {
       "open": "{size}，第{level}关，共{count}关：还没解开。",
-      "solved": "{size}，第{level}关，共{count}关：已解开，最佳{time}。",
+      "solved": "{size}，第{level}关，共{count}关：已解开，最佳<time></time>。",
       "locked": "{size}，第{level}关，共{count}关：要等第{block}组的每一关都解开才开启。",
       "tobiishiOpen": "{size}，第{level}关，共{count}关：{board}，{goal}。还没解开。",
-      "tobiishiSolved": "{size}，第{level}关，共{count}关：{board}，{goal}。已解开，最佳{time}。"
+      "tobiishiSolved": "{size}，第{level}关，共{count}关：{board}，{goal}。已解开，最佳<time></time>。"
     },
     "tally": "{what}：共{count}个，已解开{done}个。",
     "tallyBlocks": "{what}：共{count}个，已解开{done}个。每组16关，上一组全部解开后才会开启。",
@@ -86,7 +86,7 @@
       "howTo": "按住一颗弹珠，拖向它的搭档。往回拖可缩短一条线；点按一颗弹珠可清除它。",
       "cheatSays": "画出一条未完成的线。用了它的解题不得分。",
       "solvedAlready": "你已解开这一关。这是你完成的棋盘。",
-      "solvedAlreadyBest": "你已解开这一关，最佳用时{time}。这是你完成的棋盘。",
+      "solvedAlreadyBest": "你已解开这一关，最佳用时<time></time>。这是你完成的棋盘。",
       "restartAgain": "“重新开始”会从空棋盘再玩一遍。",
       "restartAttempt": "“重新开始”会从空棋盘再玩一遍；这将是第{count}次尝试。",
       "explosionsLegend": "爆炸，仅在有爆炸的关卡中",

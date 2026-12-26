@@ -33,7 +33,7 @@
       "remove": "Retirer",
       "ready": "Jouable hors ligne",
       "readyTitle": "Cette partie a déjà été ouverte sur cet appareil et se joue sans connexion.",
-      "notice": "Vous êtes hors ligne. Dans la {link}, les parties marquées « Jouable hors ligne » restent accessibles. Les parties en direct, les courses et les dossiers nécessitent une connexion.",
+      "notice": "Vous êtes hors ligne. Dans la <link></link>, les parties marquées « Jouable hors ligne » restent accessibles. Les parties en direct, les courses et les dossiers nécessitent une connexion.",
       "gamesList": "liste des parties"
     },
     "notFound": {

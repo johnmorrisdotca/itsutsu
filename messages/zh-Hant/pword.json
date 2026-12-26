@@ -96,8 +96,8 @@
     "credit": {
       "languageTool": "LanguageTool 的德文辭典",
       "licence": "授權",
-      "words": "單字來自 {source} 和 {wiktionary}，依 Hermit Dave 的 {frequency} 排序，那是對 OpenSubtitles 2018 的統計；全部依 {licence} 使用。",
-      "kana": "單字來自電子辭典研究開發團體的 {jmdict}，依其 {licence}（CC BY-SA 4.0）使用，版本 {release}。"
+      "words": "單字來自 <source></source> 和 <wiktionary></wiktionary>，依 Hermit Dave 的 <frequency></frequency> 排序，那是對 OpenSubtitles 2018 的統計；全部依 <licence></licence> 使用。",
+      "kana": "單字來自電子辭典研究開發團體的 <jmdict></jmdict>，依其 <licence></licence>（CC BY-SA 4.0）使用，版本 {release}。"
     },
     "koushi": {
       "left": "{quantity, plural, other {還剩 {count} 次交換}}",

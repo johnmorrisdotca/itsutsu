@@ -49,8 +49,8 @@
       "colWild": "萬用牌（簡單、普通、困難）",
       "foot": "以 {classic} 張手牌計算。以 {quick} 張手牌開始的短局是 {quickShort} 張字牌。雙副是兩套英文字牌合在一起；日文只用一套。",
       "toFront": "在遊戲頁面看實際玩的畫面，並試玩一手牌 →",
-      "formsOne": "{kana} 只當作它自己。",
-      "formsMany": "{kana} 能代表 {count} 種假名，不用指定讀法。一排字牌只要能用其中一種讀法拼成單字就算有效。",
+      "formsOne": "<kana></kana> 只當作它自己。",
+      "formsMany": "<kana></kana> 能代表 {count} 種假名，不用指定讀法。一排字牌只要能用其中一種讀法拼成單字就算有效。",
       "formsAria": "{kana} 可以當作什麼",
       "japanese": "日文"
     },
@@ -106,8 +106,8 @@
       "empty": "點一下字牌，再點一個格子。連點兩下桌上的字牌，可以把它收回去。"
     },
     "solve": {
-      "score": "全部 {tiles} 張字牌連成一個填字。{points} 分：每張字牌 10 分，其餘是速度分。",
-      "scoreLess": "{quantity, plural, other {全部 {tiles} 張字牌連成一個填字。{points} 分：每張字牌 10 分，其餘是速度分，使用 {count} 次輔助，每次扣 {per}。}}"
+      "score": "全部 {tiles} 張字牌連成一個填字。<points></points> 分：每張字牌 10 分，其餘是速度分。",
+      "scoreLess": "{quantity, plural, other {全部 {tiles} 張字牌連成一個填字。<points></points> 分：每張字牌 10 分，其餘是速度分，使用 {count} 次輔助，每次扣 {per}。}}"
     },
     "shots": {
       "heading": "看實際玩的畫面",

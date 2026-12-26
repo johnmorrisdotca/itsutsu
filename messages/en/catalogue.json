@@ -1,6 +1,6 @@
 {
   "catalogue": {
-    "played": "{quantity, plural, =1 {{count} game played} other {{count} games played}}",
+    "played": "{quantity, plural, =1 {<count></count> game played} other {<count></count> games played}}",
     "nobodyYet": "Nobody has played this yet",
     "beFirst": "Be the first to play →",
     "beFirstStranger": "Reading is free — join to be the first to play it →",

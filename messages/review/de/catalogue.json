@@ -1,6 +1,6 @@
 {
   "catalogue.played.one": {
-    "of": "73fde0ad322e",
+    "of": "881302936d52",
     "back": "{count} game played",
     "review": {
       "by": "agent",
@@ -8,7 +8,7 @@
     }
   },
   "catalogue.played.other": {
-    "of": "7ccf8a8c2e33",
+    "of": "58078b66e0ca",
     "back": "{count} games played",
     "review": {
       "by": "agent",

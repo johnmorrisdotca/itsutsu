@@ -1416,7 +1416,7 @@
     }
   },
   "pset.race.offeredTo": {
-    "of": "1ef48bed046a",
+    "of": "e549945622dc",
     "back": "Offered to {name}",
     "review": {
       "by": "agent",
@@ -1552,7 +1552,7 @@
     }
   },
   "pset.race.notYours": {
-    "of": "2d3e464c64c0",
+    "of": "fb4e25c189c8",
     "back": "This race is between the two people above. Start one of your own from {setup}.",
     "review": {
       "by": "agent",

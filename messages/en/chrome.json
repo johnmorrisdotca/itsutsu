@@ -33,7 +33,7 @@
       "remove": "Remove",
       "ready": "Ready offline",
       "readyTitle": "Opened on this device before, so it plays with no connection",
-      "notice": "You're offline. Games marked Ready offline on the {link} still play here; live games, races and records wait for a connection.",
+      "notice": "You're offline. Games marked Ready offline on the <link></link> still play here; live games, races and records wait for a connection.",
       "gamesList": "games list"
     },
     "notFound": {

@@ -199,7 +199,7 @@
     "allowResignHint": "どちらの席でも投了できます。オフにすると、対局は勝ち、引き分け、時間切れでしか終わりません。",
     "openSeat": "誰でも参加できる",
     "openSeatHint": "もう一方の席をゲームのページに掲示します。最初に応じた人が、白で着席します。",
-    "mustMoveBy": "{name}は{when}までに打つ必要があります",
+    "mustMoveBy": "{name}は<when></when>までに打つ必要があります",
     "nothingWaiting": "手番を待っている盤は、これで最後でした。",
     "yourGames": "対局中",
     "claimTurn": "手番を請求",

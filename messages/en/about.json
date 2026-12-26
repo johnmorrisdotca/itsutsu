@@ -223,14 +223,14 @@
       "e": "None of that says whether the ladder is in the right order, so the grades were made to play each other: every grade against every other, twenty games a pairing with the colours alternating, at the budget a real move gets. The result is on each one’s own page, game by game, and it is honest in a way a single label cannot be — a program can be genuinely better at five in a row than at Othello, and one name for both is what misleads. The figures below are the whole round robin added up.",
       "f": "It found something worth publishing: <em>the top two grades are the same player</em>. Played against each other, 名人 and 国手 finished seven wins to thirteen at Othello and three to six with eleven draws at draughts — both of which look like results and neither of which is — over that many games between equals, a coin does as well about a quarter and about half of the time. So the table says level rather than pretending, and the difference between those two names only appears at roughly ten times the thinking, which no move on this site gets. What twenty games shows plainly is the other end: 段 did not win a single game against 名人. And the site’s own flagship is missing from the figures entirely — a round robin at <game_freestyle>gomoku</game_freestyle> ran for over an hour without finishing, so there is no row for it, and no row is what a page shows when it does not know. You can meet any of them from <in_players-bots>the players page</in_players-bots>.",
       "measuredHeadGrade": "Grade",
-      "measured": "Wins–losses–draws over a whole round robin: every grade against every other, {games} games a pairing with the colours alternating, at the budget a real move is given. Measured on {date}, at {boards}. The figures disappear from this page the moment any of the code that decides how a grade plays is changed, and come back when it is measured again.",
-      "measuredBoard": "{game} on {board}",
+      "measured": "Wins–losses–draws over a whole round robin: every grade against every other, {games} games a pairing with the colours alternating, at the budget a real move is given. Measured on {date}, at <boards></boards>. The figures disappear from this page the moment any of the code that decides how a grade plays is changed, and come back when it is measured again.",
+      "measuredBoard": "<game></game> on {board}",
       "measuredAnd": " and ",
       "graphLabel": "How often each computer grade beat the grade directly below it, over {pairings} measured pairings across {games} games. A bar reaching halfway means the two grades are as strong as each other.",
       "graphOver": "{higher} over {lower}",
       "graphCaption": "Each bar is one step of the ladder at one game: how often the higher grade beat the grade directly below it, over {played} measured games. Half would be two players nothing separates.",
-      "graphInOrder": "Every step here is above half, so at these games the ladder is in the order it claims — the closest is {higher} over {lower} at {game} ({share}%).",
-      "graphClosest": "The closest step is {higher} over {lower} at {game}, at {share}%."
+      "graphInOrder": "Every step here is above half, so at these games the ladder is in the order it claims — the closest is {higher} over {lower} at <game></game> ({share}%).",
+      "graphClosest": "The closest step is {higher} over {lower} at <game></game>, at {share}%."
     },
     "catalogue": {
       "title": "What is on the board here",

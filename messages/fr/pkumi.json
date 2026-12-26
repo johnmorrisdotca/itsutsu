@@ -49,8 +49,8 @@
       "colWild": "Jokers : facile · moyen · difficile",
       "foot": "Avec la main de {classic} tuiles. Une partie Courte avec la main de {quick} tuiles compte {quickShort} tuiles. Le jeu Double est formé de deux jeux anglais réunis; le japonais n’en utilise qu’un seul.",
       "toFront": "Des images de la partie en cours, et une main à essayer, sur la page du jeu →",
-      "formsOne": "{kana} se joue sous sa seule forme.",
-      "formsMany": "{kana} se joue comme {count} kana, sans rien à choisir : une ligne est un mot si elle en épelle un, lu de l’une de ces façons.",
+      "formsOne": "<kana></kana> se joue sous sa seule forme.",
+      "formsMany": "<kana></kana> se joue comme {count} kana, sans rien à choisir : une ligne est un mot si elle en épelle un, lu de l’une de ces façons.",
       "formsAria": "Ce que {kana} peut représenter",
       "japanese": "Japonais"
     },
@@ -106,8 +106,8 @@
       "empty": "Touchez une tuile, puis une case. Touchez deux fois une tuile sur la table pour la renvoyer."
     },
     "solve": {
-      "score": "Les {tiles} tuiles en une seule grille de mots croisés. {points} points : dix par tuile, et le reste pour la vitesse.",
-      "scoreLess": "{quantity, plural, one {Les {tiles} tuiles en une seule grille de mots croisés. {points} points : dix par tuile, et le reste pour la vitesse, moins {per} pour {count} utilisation de l’Aide.} other {Les {tiles} tuiles en une seule grille de mots croisés. {points} points : dix par tuile, et le reste pour la vitesse, moins {per} pour chacune des {count} utilisations de l’Aide.}}"
+      "score": "Les {tiles} tuiles en une seule grille de mots croisés. <points></points> points : dix par tuile, et le reste pour la vitesse.",
+      "scoreLess": "{quantity, plural, one {Les {tiles} tuiles en une seule grille de mots croisés. <points></points> points : dix par tuile, et le reste pour la vitesse, moins {per} pour {count} utilisation de l’Aide.} other {Les {tiles} tuiles en une seule grille de mots croisés. <points></points> points : dix par tuile, et le reste pour la vitesse, moins {per} pour chacune des {count} utilisations de l’Aide.}}"
     },
     "shots": {
       "heading": "Voyez-le en action",
