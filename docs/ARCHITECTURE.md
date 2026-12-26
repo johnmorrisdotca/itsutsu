@@ -253,18 +253,18 @@ messages to its host. The README has the parameters and a snippet.
 
 ## Languages
 
-The site speaks English and Japanese. Every member-facing string is a phrase
-key in one catalogue (`src/lib/i18n/`), read on the server through
-`currentLocale()` and on the client through the locale provider, which is sent
-only the words its page can ask for (`pageWords.ts`). Japanese is
-kept in two dictionaries by provenance: `ja.site.constants.ts` for words the
-owner has already published, and `ja.drafted.constants.ts` for machine drafts
-no Japanese reader has checked. `japanese.coverage.test.ts` refuses a key in
-both or neither, and `docs/japanese-review.md` is generated from the two for
-review. Six more languages (Simplified and Traditional Chinese, German, French,
-Spanish and Korean) are worded and held to the same coverage tests, but are not
-offered: `WAITING_LOCALES` in `copyLocale.ts` names them, and taking one out of
-that list offers it.
+The site speaks English and Japanese. Public addresses select the language,
+and a signed-in page uses the reader's choice. `currentLocale()` supplies the
+same locale to the server translator and the client provider. The server reads
+the offered ICU messages in `messages/<language>/<topic>.json` once per process.
+`pageWords.ts` sends each browser the keys its page needs. Game and puzzle
+copy stays in the tables beside the data.
+
+`messages/review/` holds the wording fingerprints, English read-backs, review
+dates, questions and places of use. The review sheet is generated from these
+records and the copy tables. The six waiting languages are checked alongside
+English and Japanese. `WAITING_LOCALES` in `copyLocale.ts` keeps them off the
+picker, and the deployment includes only the two offered languages.
 
 ## Cost as a design constraint
 

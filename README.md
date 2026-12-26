@@ -148,16 +148,16 @@ and restart the server, in that order. A `next dev` or Playwright run with no
   board, the proxy, function size. `git grep -n "<name>"` and `ls <folder>`
   before creating a file: the one you think is new may exist (`src/proxy.ts`).
 - **Every word a person reads goes through the phrase table, in English and
-  Japanese.** The English is a key in `src/lib/i18n/phrases.<area>.constants.ts`
-  (the area is the first word of the key). The Japanese is an entry for the
-  same key in `src/lib/i18n/dictionaries/ja.drafted.<area>.constants.ts` with
-  `text`, `back` (what it literally says, in English) and EITHER
-  `review: { by: "agent", on: "<today>" }`, only after the `japanese-reviewer`
-  agent has passed it, OR `ask: "Written by <you> on <date>; nobody has read it."`
-  and no `review`. Never invent a `review`. Copy that belongs to a game, puzzle,
-  opening, computer player or family is not a phrase: it goes in the sibling
-  Japanese table beside it (AGENTS.md "Every Word Goes Through The Phrase
-  Table" says which). Then run, and commit what they write:
+  Japanese.** Add the ICU message to `messages/en/<topic>.json` and
+  `messages/ja/<topic>.json` under the same nested key. Give each waiting
+  language the same key and placeholders. Keep the literal English read-back,
+  any question, the review date and the wording's fingerprint in
+  `messages/review/<language>/<topic>.json`. Use `review: { by: "agent", on:
+  "<today>" }` only after the Japanese reviewer passes it. Until then use
+  `ask: "Written by Mac Studio on <date>. Nobody has read it."` and omit
+  `review`. Never invent a review. Copy belonging to a game, puzzle, opening,
+  computer player or family goes in its sibling Japanese table (AGENTS.md
+  "Every Word Goes Through The Phrase Table"). Then run, and commit what they write:
 
   ```sh
   pnpm i18n:text
@@ -165,10 +165,10 @@ and restart the server, in that order. A `next dev` or Playwright run with no
   pnpm i18n:check
   ```
 
-  `pnpm i18n:text` writes `src/lib/i18n/jaText.generated.json.br` and the second
+  `pnpm i18n:text` writes the packed copy tables and page manifest. The second
   command rewrites the `docs/japanese-review*.md` sheets: neither is ever edited
   by hand. If `pnpm i18n:check` objects to a sentence, put the sentence in the
-  phrase table; do not reword it until the check stops seeing English, and do
+  messages; do not reword it until the check stops seeing English, and do
   not add an allowance or shorten a `PENDING_PATHS` list to get past it.
 - **Pictures and generated files** are written by a command, never by hand.
   After a change to how a board, a puzzle, a party or casual game, or a Houseki
@@ -1469,7 +1469,8 @@ disagree; a move list replayed through the engine cannot.
 | `src/lib/phrase/` | The four-word credential: picking, hashing, taking a seat with it. |
 | `src/lib/xp/` | Experience points: awards, the ledger, levels, the boards. |
 | `src/lib/mail/` | Email through Resend, behind caps kept in the database. |
-| `src/lib/i18n/` | The phrase catalogue, in English and Japanese. |
+| `src/lib/i18n/` | Language selection, message readers and game copy. |
+| `messages/` | ICU messages and their review records. |
 | `src/lib/sumilabu/`, `src/lib/site/` | The shared features board and the site settings, both on Sumilabu. |
 | `src/components/board/` | The board and its themes. |
 | `src/components/game/` | The local game, its session, settings and record. |

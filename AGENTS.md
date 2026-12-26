@@ -118,16 +118,16 @@ and restart the server, in that order. A `next dev` or Playwright run with no
   board, the proxy, function size. `git grep -n "<name>"` and `ls <folder>`
   before creating a file: the one you think is new may exist (`src/proxy.ts`).
 - **Every word a person reads goes through the phrase table, in English and
-  Japanese.** The English is a key in `src/lib/i18n/phrases.<area>.constants.ts`
-  (the area is the first word of the key). The Japanese is an entry for the
-  same key in `src/lib/i18n/dictionaries/ja.drafted.<area>.constants.ts` with
-  `text`, `back` (what it literally says, in English) and EITHER
-  `review: { by: "agent", on: "<today>" }`, only after the `japanese-reviewer`
-  agent has passed it, OR `ask: "Written by <you> on <date>; nobody has read it."`
-  and no `review`. Never invent a `review`. Copy that belongs to a game, puzzle,
-  opening, computer player or family is not a phrase: it goes in the sibling
-  Japanese table beside it (AGENTS.md "Every Word Goes Through The Phrase
-  Table" says which). Then run, and commit what they write:
+  Japanese.** Add the ICU message to `messages/en/<topic>.json` and
+  `messages/ja/<topic>.json` under the same nested key. Give each waiting
+  language the same key and placeholders. Keep the literal English read-back,
+  any question, the review date and the wording's fingerprint in
+  `messages/review/<language>/<topic>.json`. Use `review: { by: "agent", on:
+  "<today>" }` only after the Japanese reviewer passes it. Until then use
+  `ask: "Written by Mac Studio on <date>. Nobody has read it."` and omit
+  `review`. Never invent a review. Copy belonging to a game, puzzle, opening,
+  computer player or family goes in its sibling Japanese table (AGENTS.md
+  "Every Word Goes Through The Phrase Table"). Then run, and commit what they write:
 
   ```sh
   pnpm i18n:text
@@ -135,10 +135,10 @@ and restart the server, in that order. A `next dev` or Playwright run with no
   pnpm i18n:check
   ```
 
-  `pnpm i18n:text` writes `src/lib/i18n/jaText.generated.json.br` and the second
+  `pnpm i18n:text` writes the packed copy tables and page manifest. The second
   command rewrites the `docs/japanese-review*.md` sheets: neither is ever edited
   by hand. If `pnpm i18n:check` objects to a sentence, put the sentence in the
-  phrase table; do not reword it until the check stops seeing English, and do
+  messages; do not reword it until the check stops seeing English, and do
   not add an allowance or shorten a `PENDING_PATHS` list to get past it.
 - **Pictures and generated files** are written by a command, never by hand.
   After a change to how a board, a puzzle, a party or casual game, or a Houseki
@@ -587,12 +587,17 @@ overrides any default your harness gives you:
 
 ### Every Word Goes Through The Phrase Table
 
-- **New visible text goes into `PHRASES` in English and Japanese.** The English
-  is a key in the file for its area, `src/lib/i18n/phrases.<area>.constants.ts`
-  (nav, rules, setup, xp and so on, the first word of the key); a new area is a
-  new file and one line in `i18n.constants.ts`, and `phrases.coverage.test.ts`
-  fails a key said twice or a file nobody joined. A component reads it with
-  `useSpeaker()`, a server page with `say`.
+- **New visible text goes into next-intl messages.** Use one JSON file per
+  language and topic under `messages/`. The first word of a key names its topic
+  (`site` also holds `nav` and `account`). Add a new English topic to
+  `src/lib/i18n/messages.types.ts`. The English type checks every key.
+  `messages.test.ts` and `phrases.coverage.test.ts` check repeated keys,
+  missing or extra translations, placeholders and topic files in all eight
+  languages. Use `useTranslations()` in a client component and
+  `currentTranslations()` on a server page. For a known language, such as an
+  email recipient's, use `translatorFor(locale)`. Each returns a callable
+  next-intl translator. Use `say.rich(key, { link: () => <Link … /> })` for a
+  message with a link or an inline control.
 - **Copy that belongs to data** (a game's rules, a level's name) gets a sibling
   table per language typed `Record<Locale, …>` beside the data, never a second
   copy of the data. For a game's words that sibling is
@@ -628,7 +633,7 @@ overrides any default your harness gives you:
   `src/lib/api/refusalText.ts`; a page must not show `body.error` directly). A
   key inside a value is said the same way (`Not solved: {reason}`), and a
   schema's `message` is a key too (`issueCode` reads it). A new game's check
-  says `no("chk.<game>.<why>")`, never `speaker(DEFAULT_LOCALE).say(…)`
+  says `no("chk.<game>.<why>")`, never `translatorFor(DEFAULT_LOCALE)(…)`
   (`src/lib/api/refusal.test.ts`).
   - **Operator-only routes are the exception**: `src/app/api/admin` and the
     five routes beside it that `currentAdmin` shuts (members, invites,
@@ -643,32 +648,24 @@ overrides any default your harness gives you:
   checks it before the change lands.** A phrase that no reader has passed does
   not ship. The process, and each ticket's part in it, is
   `docs/plans/en-ja-everywhere/README.md`.
-- **A reader is given the Japanese as text alone, and `pnpm i18n:text` makes
-  it.** The authored files (`dictionaries/`, `xpAwardCopy.ja.constants.ts`,
-  `levelNames.ja.constants.ts`) keep every sentence beside its `back`, `review`
-  and `ask`, and only the review sheets and the tests read them. The site runs
-  on one generated, Brotli-packed file, `jaText.generated.json.br`, read off
-  disk and never imported (see Function Size): **after editing any Japanese,
-  run `pnpm i18n:text` and commit the file**, or `jaText.coverage.test.ts`
-  fails with that instruction (on a merge, run it again rather than resolving
-  the generated file by hand).
-- **Code reads the words through `jaText()`** (`src/lib/i18n/jaText.ts`) and
-  never imports an authored file or a generated one: a server build reads them
-  itself, and a browser is handed only the ones its page can ask for, so no
-  `back` reaches any browser or page function (`jaText.coverage.test.ts` holds both halves). `next.config.ts`'s
-  `turbopack.resolveAlias` for `jaText.server` keeps the words out of a browser
-  build. A new table of Japanese copy beside data adds its text to
-  `jaText.types.ts` and `jaText.build.ts` in the same change.
+- **Review records live under `messages/review/`.** Each record names the
+  message and holds a fingerprint of the exact ICU wording, its read-back,
+  review and any question. For words already on the site, keep the place
+  they appeared. A changed wording loses its review until it is read again.
+  `messageReview.ts` reads the records for the sheets and tests.
+- **The server reads the offered messages once per process** through
+  `messageData.ts` and `messageRegistry.ts`. Only English and Japanese are
+  offered. The waiting languages and the review files stay out of the build.
+  The generated Brotli files hold only copy tables, read by `jaText()`. Add a
+  new table to `jaText.types.ts` and `jaText.build.ts` and run `pnpm i18n:text`.
 - **A browser is sent only the words its page needs.** The root layout hands
-  `JaLocale` what every page asks for; a folder of `app` adds its own with
-  `<PageWords section="…">` in a layout, and a page under `games/`, whose pages
-  ask for very different words, with `export default withWords("…", Page)`.
-  The list (`pageWords.generated.json.br`) is made from the imports under each
-  "use client" module by `pnpm i18n:text`; `pageWords.coverage.test.ts` fails
-  when it is behind, when a page can ask for a word nothing sends it, or when a
-  page's phrases pass 60 KB compressed. A phrase key that reaches the browser
-  only as a value (a server's refusal code) is named in `HANDED_IN`
-  (`pageWords.build.ts`).
+  `JaLocale` the base messages and its language's copy. A folder adds its own
+  with `<PageWords section="…">` in a layout or `withWords("…", Page)` on a
+  page. `NextIntlClientProvider` supplies the resulting messages to the client.
+  `pnpm i18n:text` builds `pageWords.generated.json.br` from client imports.
+  `pageWords.coverage.test.ts` checks the list, coverage and the 60 KB
+  compressed message limit. Name a key that arrives as a value, such as a
+  refusal code, in `HANDED_IN` in `pageWords.build.ts`.
 - **The root layout draws `JaLocale` for every language** and never a different
   component for another: a different component at the same place makes React
   rebuild the whole page when the language is chosen.
@@ -693,18 +690,17 @@ overrides any default your harness gives you:
 - **The pending list is empty and stays empty.** `PENDING_PATHS` in the script
   holds nothing, and `src/lib/i18n/inlineEnglish.coverage.test.ts` fails if a
   path is ever put back. A new path is never the way out of a red gate: the
-  text goes through `PHRASES`.
+  text goes through `messages/`.
 - **Dates, numbers, lists and counts follow the reader, with no `Intl` and no
   locale typed in.** The months, weekdays, thousands mark, list joins and date
   shapes of each language are one table, `src/lib/i18n/format.constants.ts`,
-  and the `Speaker` carries them: `say.day(key, style)` and `say.month(key)`
+  and `formatsFor` supplies them: `say.day(key, style)` and `say.month(key)`
   ("6 Oct 2026", "2026年10月6日"), `say.number(n)`, `say.list(items)` ("a, b and
   c", "a、b、c"), `say.words(n)`. A moment in the reader's own zone is
   `LocalTime` or, for a bare day after hydration, `readerDay` in `ui/when.ts`.
-  **A count is a phrase pair**, `count.move.one` and `count.move.other` in
-  `phrases.count.constants.ts`, read with `say.count("count.move", n)`.
-  English has a singular; the Japanese counts with a counter word (3手, 5人,
-  2局) and answers both forms alike. The gate also fails on `.toLocale*String(` (any locale, typed or the runtime's),
+  **Counts are ICU plurals.** Use `say("count.move", countValues(say.locale, n))`.
+  The number selects the branch and the formatted count keeps the reader's
+  thousands marks. Japanese uses its counter words (3手, 5人, 2局). The gate also fails on `.toLocale*String(` (any locale, typed or the runtime's),
   on a plural made by hand (`n === 1 ? "game" : "games"`, `+ "s"`), and on
   `countText(n)` with no locale (each counts against a pending path like a
   sentence). A new language is a row in `FORMATS`, which
@@ -1526,20 +1522,11 @@ account shares, and each kept deployment carries a copy.
     every page uses.
   - **A font cut into slices is never preloaded**: any `next/font/google` face
     but Geist and Geist Mono says `preload: false`.
-- **The site's words are packed once per layer, and the Japanese not at all.**
-  A module imported by both a server component and a client component is
-  compiled twice, and a route handler's bundle holds its own copies on top;
-  naming a module from the layout cannot make it one (a side-effect import,
-  `turbopackChunking` and `turbopackServerSideNestedAsyncChunking` were tried
-  and moved nothing). The Japanese is one file,
-  `jaText.generated.json.br`, read off disk by `jaText.data.ts` the first time
-  a reader of Japanese asks, by a path the tracer can follow, and imported by
-  nothing (`pageFunction.coverage.test.ts` fails by name for an import, a path
-  it cannot follow, a file that is not packed, or a page-reachable module
-  holding more than 300 kana). The file is Brotli at its best setting
-  (`src/lib/packed/pack.ts`); `pnpm i18n:text` leaves a file that already
-  unpacks to the right text alone, since Brotli's bytes can differ between
-  Node's builds.
+- **Messages are read off disk.** `messageData.ts` names the two offered
+  directories. The reader caches each language, and `jaText.data.ts` reads
+  the packed Japanese copy tables. `next.config.ts` replaces the server
+  loader with an empty module in the browser. The page and copy coverage
+  tests check that no authored tables or review records reach a function.
 - **Data a server needs is read from a packed file, never imported.** A big
   table a server reads sits in `src/lib/packed/` as a Brotli file, written by
   `pnpm data:pack` from the data the site already has, read by one reader that
@@ -1555,7 +1542,7 @@ account shares, and each kept deployment carries a copy.
   data, its one reader and its alias, and `pageFunction.coverage.test.ts` fails,
   naming the chain, when a page's server build imports the data again. A new row
   is a line in both.
-- What is still compiled twice is the English: the phrase catalogue, the copy
+- What is still compiled twice is the English: the copy
   tables beside data (`variants.constants.ts` and the like) and
   `puzzles.constants.ts`; moving them is the next lever if the ceiling closes
   in, with the kana pools and Meikyuu's levels behind them.
