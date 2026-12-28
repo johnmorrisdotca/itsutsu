@@ -5,7 +5,7 @@ import { openSetup, ready } from "./support";
 /**
  * EVERY BOARD FITS A PHONE, SIDEWAYS.
  *
- * The owner, 2026-09-21: "Make sure these boards fit on a mobile device."
+ * These boards must fit on a phone.
  *
  * The one that did not was the honeycomb. A hexagon board is a square array
  * sheared into a lattice, and `HEXAGON_TRANSFORM` fits the HEXAGON rather than

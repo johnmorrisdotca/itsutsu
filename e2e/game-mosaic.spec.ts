@@ -7,9 +7,8 @@ import { isPrefetch, ready, readyHere, winningSequence } from "./support";
  * browser, and offered as a file.
  *
  * The page asks the server for nothing while it does it: the spec counts the
- * requests the press sends and expects none. That is the whole of the owner's
- * condition for the feature — "don't do them on the server… I want to avoid
- * making features that… would waste server time" — so it is asserted, not
+ * requests the press sends and expects none. That is the whole of the condition
+ * for the feature, that it costs no server time, so it is asserted, not
  * assumed.
  */
 test("a finished game opens as one picture of every move, in a window, drawn in the browser and downloadable", async ({ page, request }) => {

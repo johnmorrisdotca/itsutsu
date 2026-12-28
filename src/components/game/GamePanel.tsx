@@ -75,13 +75,12 @@ export function GameSidebar({
         </div>
       ) : null}
       {/*
-        THE MOVES, THIRD, AND NOT LAST.
-        The owner asked for a practice board where "you get to click around on any
-        board and you get the moves list". The list already existed — and sat
-        at the bottom of a sidebar under the opponent, the controls, the
-        shared-game panel and the settings, about 1,200 pixels down a desk
-        screen and several screens down a phone. A record nobody can find is
-        the same as no record, which is what the ticket was really about.
+        THE MOVES, THIRD, AND NOT LAST. A practice board is one to click around on
+        with the move list in view. The list already existed — and sat at the
+        bottom of a sidebar under the opponent, the controls, the shared-game
+        panel and the settings, about 1,200 pixels down a desk screen and several
+        screens down a phone. A record nobody can find is the same as no record,
+        which is what the ticket was really about.
 
         Above the opponent because it is about the game in front of you, and
         the opponent is about the next one.

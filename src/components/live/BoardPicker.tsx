@@ -10,8 +10,8 @@ import { PickMark } from "./PickMark";
 import { PICK_BLOCKS, PICK_BLOCKS_ASIDE, PICK_BOARD_ASIDE, PICK_CARD, PICK_TILE, PICK_TILE_NAME } from "./picker.constants";
 
 /**
- * The board, as big blocks in a row. The owner: "for the board sizes, make it more
- * visual! Big blocks lined up with the numbers."
+ * The board, as big blocks in a row. Board sizes are visual: big blocks lined up
+ * with the numbers.
  *
  * THE BLOCK DRAWS THE BOARD, not only its number. A 9×9 and a 19×19 in
  * identical blocks with different digits teach nothing that the digits did
@@ -70,15 +70,14 @@ export function BoardPicker({
    * the same block, the same picture at its own density — because the reader
    * is about to play on it and hiding it told them nothing.
    *
-   * It used to be drawn with no pointer and no check mark, on the argument
-   * that a radio group of one is inert and should look it. The owner, with
-   * Checkers' single 8×8 beside Go's checked 19×19, read that as a board
-   * nobody had chosen: "if there is only one board, it should be checked...
-   * like boards with > 1 game type." He is right: the chosen style and the
-   * check are what say "this is the one", and a sole board is the one. So a
-   * sole option is drawn exactly as a chosen option among several — one
-   * design, on this picker, the opening picker and the game picker alike —
-   * and its radio is checked, so it is announced as chosen too.
+   * It used to be drawn with no pointer and no check mark, on the argument that
+   * a radio group of one is inert and should look it. But Checkers' single 8×8
+   * beside Go's checked 19×19 reads as a board nobody has chosen, and a sole
+   * board should be checked like any other. The chosen style and the check are
+   * what say "this is the one", and a sole board is the one. So a sole option
+   * is drawn exactly as a chosen option among several — one design, on this
+   * picker, the opening picker and the game picker alike — and its radio is
+   * checked, so it is announced as chosen too.
    *
    * Not `disabled`, which would grey it out. Greying says "this is off", and
    * the board is not off — it is the board.

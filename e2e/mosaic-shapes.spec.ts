@@ -3,11 +3,10 @@ import { expect, test, type Locator } from "@playwright/test";
 import { readyHere } from "./support";
 
 /**
- * The picture of every position in its two shapes. The owner, 2026-09-25, looking
- * at AlphaGo against Lee Sedol as one picture: a bar across the top naming the
- * game, a grid that ends on its last tile, and "a 1080P shape and a vertical
- * iPhone popular format shape". It starts on the shape the reader's screen is,
- * and the other is one press away.
+ * The picture of every position in its two shapes. A bar across the top naming
+ * the game, a grid that ends on its last tile, in a 1080p shape and a tall iPhone
+ * shape. It starts on the shape the reader's screen is, and the other is one
+ * press away.
  *
  * Driven on the famous games because they need no seat and no database rows:
  * the record is in the source, so the spec brings its own world.

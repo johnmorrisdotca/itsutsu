@@ -13,10 +13,9 @@ import type { Tab } from "@/lib/ui/tabs";
 export const PLAYERS_TABS: Tab[] = [
   { key: "members", label: "Members", kanji: "会員" },
   /*
-   * THE PEOPLE YOU PLAY, second — the owner, 2026-09-21: "We need Buddy LIst page."
-   * Second rather than last because it is the shortest list and the one a
-   * returning player wants: the members tab is two hundred names and this is
-   * the handful of them you came for.
+   * THE PEOPLE YOU PLAY, second. Second rather than last because it is the shortest
+   * list and the one a returning player wants: the members tab is two hundred names
+   * and this is the handful of them you came for.
    */
   { key: "buddies", label: "Buddies", kanji: "仲間" },
   { key: "ladder", label: "Ladder", kanji: "番付" },

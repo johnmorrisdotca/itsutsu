@@ -8,9 +8,9 @@ const under = namesPlayedUnder();
 /**
  * A seat posted for anyone reads as waiting, not as a game under way.
  *
- * The owner posted a seat meaning to wait, and the board told him "Your move — you
- * are Black" against an opponent who did not exist yet. Everything about it
- * was true and none of it was what was happening.
+ * A seat posted to wait on once got a board saying "Your move — you are Black"
+ * against an opponent who did not exist yet. Everything about it was true and none
+ * of it was what was happening.
  *
  * The board stays playable: opening before your opponent arrives is how the
  * elder turn-based sites worked, and the open-seat clock already handles a

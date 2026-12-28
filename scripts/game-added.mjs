@@ -1,9 +1,8 @@
 /**
  * Writes `src/lib/catalogue/gameAdded.data.ts`: the day each game arrived here.
  *
- * The owner, 2026-09-26: "Everyone feed should post a message when a new game is
- * introduced to the site. We can make it so that one message per day for
- * games... so sometimes we announce multi games per day in one message."
+ * The Everyone feed announces a new game, one message a day, sometimes covering
+ * several games.
  *
  * A game arrives with its picture — the New Game Gate refuses one without
  * `public/art/games/<key>.jpg` — so the day git first added that picture is

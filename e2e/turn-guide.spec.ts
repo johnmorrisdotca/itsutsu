@@ -3,11 +3,9 @@ import { expect, test, type Page } from "@playwright/test";
 /**
  * The turn guide, clicked through as a player would.
  *
- * The owner, on a Checkers board with a capture on offer: "there's no indicator that
- * my leading black should jump… the others are non-selectable and even greyed
- * out/dimmer ever so slightly." And on Othello: "when there's only 1 possible
- * move, or two, we might as well highlight the moves and dim the ones that
- * aren't possible."
+ * On a Checkers board with a capture on offer, the piece that must jump is marked
+ * and the others, which cannot be chosen, are slightly dimmed. On Othello, with only
+ * one or two possible moves, those are highlighted and the impossible ones dimmed.
  *
  * Every sequence starts from the real opening and was checked against the
  * engine first. The practice board is rendered on the client alone, so its

@@ -152,10 +152,9 @@ test.describe("just the board", () => {
   });
 
   /*
-   * One line, always. The owner: "Scrubber should always be only 1 line. meaning we
-   * might use < and > arrows just for the back and forward, keeping Play as
-   * text." It wrapped in a finished game's side column; measured at a desk's
-   * width, where the column is narrowest, and at a phone's.
+   * One line, always. The back and forward are arrows, with Play kept as text. It
+   * wrapped in a finished game's side column; measured at a desk's width, where the
+   * column is narrowest, and at a phone's.
    */
   for (const width of [1280, 390]) {
     test(`a finished game's scrubber buttons sit on one line at ${width} wide`, async ({ page }) => {

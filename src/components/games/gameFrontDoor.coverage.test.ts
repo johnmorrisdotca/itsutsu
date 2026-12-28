@@ -67,12 +67,11 @@ describe("a game's own page answers what was asked of it", () => {
      * them" — this repo's own checklist. A ladder is a list of opponents
      * wearing a ranking, and it named ten people and offered nothing.
      *
-     * THE OFFER MOVED WITH THE TABLE, which is the part worth pinning. The
-     * panel on a game's page is a SIDE-VIEW now — rank, player, rating, in a
-     * column 288px wide — because the owner said so in as many words: "it should be
-     * a side-view so not the real view you see in a full page obviously... less
-     * columns". A column of actions does not belong in that, so it lives on the
-     * whole ladder, which the side-view links to.
+     * THE OFFER MOVED WITH THE TABLE, which is the part worth pinning. The panel on
+     * a game's page is a SIDE-VIEW now — rank, player, rating, in a column 288px
+     * wide — with fewer columns than the full page. A column of actions does not
+     * belong in that, so it lives on the whole ladder, which the side-view links
+     * to.
      *
      * Both halves are checked, because either one alone is the failure: the
      * actions with nothing leading to them is a page nobody reaches, and the

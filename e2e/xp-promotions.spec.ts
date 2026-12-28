@@ -12,10 +12,9 @@ import { countScope } from "./support";
 /**
  * RECENT PROMOTIONS 昇級 — WHO WENT UP A LEVEL, READ FROM THE LEDGER.
  *
- * The owner: "BUG: Where is the recent promotions page?" This drives it the way a
- * reader reaches it: from the leaderboard's own link, then a filter chip, then a
- * level's link out of a line. Nothing sets an address by hand past the arrival,
- * and nothing reloads.
+ * The recent promotions page. This drives it the way a reader reaches it: from
+ * the leaderboard's own link, then a filter chip, then a level's link out of a
+ * line. Nothing sets an address by hand past the arrival, and nothing reloads.
  *
  * ITS OWN WORLD. Five members and their ledgers, made here and taken away here —
  * a spec must not assert anything about a row it did not create, and a

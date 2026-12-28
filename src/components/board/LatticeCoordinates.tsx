@@ -7,9 +7,8 @@ import { borderTiles } from "./latticeBorder";
  * THE COORDINATES OF A LATTICE BOARD, ON ITS BORDER TILES, IN THE SAME TYPE AS
  * EVERY OTHER BOARD'S.
  *
- * The owner, 2026-09-22: "my point about the font and colour and size stands where
- * it should be the same small size that you see on the edge of any of the
- * regular boards and this makes it subtle and doesn't stand out."
+ * Coordinates use the same small, subtle size, font and colour as the edge of the
+ * regular boards.
  *
  * So they are not SVG text. Text inside the board's SVG is scaled with the
  * lattice, so it would be six pixels on a phone and fourteen at a desk while

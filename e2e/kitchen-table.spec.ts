@@ -12,12 +12,12 @@ import { shownName } from "../src/lib/rating/shownName";
  * free seat AS HERSELF so the game counts for her, by finding her own name in a
  * list and tapping four words.
  *
- * Two screens, driven the way a reader drives them rather than by calling the
- * API directly, per AGENTS.md's "A Test That Does What A User Would Not Do" —
- * and NEITHER SCREEN HAS A TEXT BOX AT ALL now, so these specs type nothing
- * anywhere. That is asserted rather than assumed below: the owner's whole answer to
- * which account a name means was "everyone doesn't have to type anything", and a
- * text box creeping back would be the feature quietly losing its point.
+ * Two screens, driven the way a reader drives them rather than by calling the API
+ * directly, per AGENTS.md's "A Test That Does What A User Would Not Do" — and
+ * NEITHER SCREEN HAS A TEXT BOX AT ALL now, so these specs type nothing anywhere.
+ * That is asserted rather than assumed below: which account a name means is settled
+ * with nobody having to type anything, and a text box creeping back would be the
+ * feature quietly losing its point.
  *
  * The names are stamped in the FIRST word on purpose. The site prints a first
  * name and an initial, so a stamp in the surname would leave two specs both

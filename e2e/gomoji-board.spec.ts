@@ -83,10 +83,10 @@ test("the colour and the style chosen at set-up draw the preview and open the ga
 });
 
 /**
- * THE BORDER SURROUNDS THE PLAY AREA IN EVERY STYLE. The owner, 2026-09-26,
- * CRITICAL, on Gomoji Kana in Tiles: the border started at the board's left
- * edge and cut through the tiles, because the tiles stand centred and the
- * border did not. Measured on the page, not read off the numbers that drew it.
+ * THE BORDER SURROUNDS THE PLAY AREA IN EVERY STYLE. On Gomoji Kana in Tiles
+ * the border started at the board's left edge and cut through the tiles,
+ * because the tiles stand centred and the border did not. Measured on the page,
+ * not read off the numbers that drew it.
  */
 test("the play area's border stands around the tiles and stones in every style, at every length", async ({ page }) => {
   for (const [slug, size] of [["gomojiKana", 4], ["gomojiKana", 5], ["gomoji", 5]] as const) {

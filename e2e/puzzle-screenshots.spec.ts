@@ -272,14 +272,13 @@ test.describe("puzzle screenshots", () => {
         }
       } else if (scene.kind === "gomoji") {
         /*
-         * A TITLE PICTURE, NOT A POSITION. The owner, 2026-10-01: "a clearer GO MO JI
-         * in 3 lines, large tiles, for better visibility, on a nice board ... in 3
-         * colours: WHITE, YELLOW and GREEN." Three rows are played as a person
-         * plays them so the grid draws real stones, then the board's own stones
-         * are laid out two across and three down, each as large as the board
-         * allows and lettered GO / MO / JI, one colour to a row. The board, its
-         * felt, its stones and their shading are the game's; only this picture's
-         * stones are larger than any a player sees.
+         * A TITLE PICTURE, NOT A POSITION. The picture is GO MO JI in three lines of
+         * large tiles on a board, in white, yellow and green. Three rows are played
+         * as a person plays them so the grid draws real stones, then the board's own
+         * stones are laid out two across and three down, each as large as the board
+         * allows and lettered GO / MO / JI, one colour to a row. The board, its felt,
+         * its stones and their shading are the game's; only this picture's stones are
+         * larger than any a player sees.
          */
         const fillers = answersFor(scene.size, false).filter((word) => word !== puzzle.solution);
         for (const guess of fillers.slice(0, 2)) {
@@ -382,8 +381,8 @@ test.describe("puzzle screenshots", () => {
       } else if (scene.kind === "kumimoji") {
         // Tapped from the hand onto the table, as a player lays them; Fit and the pad are controls, not part of the picture.
         await page.addStyleTag({ content: '[data-testid="kumimoji-fit"], [data-testid="kumimoji-arrows"], [data-testid="kumimoji-pad"] { display: none !important; }' });
-        // On the default board, ruled as the default Reversi board is: the owner, 2026-09-26, "grid lines, and the default light brown board".
-        // The operator's colour is put back after the picture, since it is kept on the account every other scene reads.
+        // On the default board, ruled as the default Reversi board is: grid lines on the default light brown board. The
+        // operator's colour is put back after the picture, since it is kept on the account every other scene reads.
         feltBefore = await page.locator('[data-testid="felt-patches"] [aria-checked="true"]').first().getAttribute("data-testid");
         await page.getByTestId("felt-wood").click();
         await page.getByTestId("word-style-reversi").click();

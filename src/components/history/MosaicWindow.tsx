@@ -18,10 +18,9 @@ const MOSAIC_EXPAND_ICON =
 
 /**
  * THE WINDOW A WALLPAPER OPENS IN: a quiet press on the page, and a <dialog>
- * headed with the logo, what the picture is, and whose it is. The owner,
- * 2026-09-23: "images should be collapsed, or not be too obvious and when
- * clicked on, a modal would show the entire thing" — and 2026-09-26: "Have a
- * title for this Modal. also the Itsutsu branding".
+ * headed with the logo, what the picture is, and whose it is. Images stay
+ * collapsed and unobtrusive, and a click shows the whole thing in a modal with
+ * a title and the Itsutsu branding.
  *
  * Shared by a game's picture of every position (`MosaicDialog`) and a
  * member's crossword wallpaper (`KumimojiWallpaper`). What is inside is the

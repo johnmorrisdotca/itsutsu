@@ -15,9 +15,8 @@ import { hexagonRadius, inHexagon } from "@/lib/gomoku/rules/hexagon";
 /**
  * THE HEXAGON FILLS ITS FRAME, AND THE BOARD LISTS ARE IN ORDER.
  *
- * Both are the owner's, 2026-09-21, looking at the thirteen board: "Why is there
- * such a border around 13x13? If that's the largest, it shoud fill the page…
- * and the order of the Boards, on all pages should be numerical."
+ * Two rules: the largest board fills the page with no border around it, and
+ * boards are in numerical order on every page.
  *
  * The first is geometry and is checked here against the cells themselves
  * rather than against a number somebody wrote down: the hexagon's own span is

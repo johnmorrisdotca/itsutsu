@@ -369,13 +369,12 @@ export default async function PlayerPage({ params, searchParams }: PageProps<"/p
           of={{ player: wholeName, memberId: member?.id, here: !(offered && scope === RECORD_SCOPES.everywhere) }}
         />
         {/*
-          THEIR STANDING, UNDER THE RECORD AND AS PROMINENT AS IT. The name,
-          then the record, then the level and the XP — the owner's order for this
-          header. It was a badge on the name's line; it is a block now, and
-          `MemberLevel` holds the one argument about when there is nothing to
-          draw: `undefined` is a kept record with no member row and is not a
-          nought. A program's page draws it like anyone's — the owner: "i still
-          don't see Levels for all equally and bots don't have XP".
+          THEIR STANDING, UNDER THE RECORD AND AS PROMINENT AS IT. The name, then
+          the record, then the level and the XP — the order for this header. It
+          was a badge on the name's line; it is a block now, and `MemberLevel`
+          holds the one argument about when there is nothing to draw: `undefined`
+          is a kept record with no member row and is not a nought. A program's
+          page draws it like anyone's.
         */}
         {/*
           The badge's total — Everywhere, other sites' credit included — decided

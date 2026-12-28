@@ -9,15 +9,12 @@ import { pictureOf } from "./gamePicture";
  * The small board beside a game's name, in a list of games — THE ONE WAY a
  * game's picture is drawn.
  *
- * The owner, on /play: "it's all just text. very ugly and hard to scan. no icons or
- * images…" — and again on /games and a player's page: "Looks like we aren't
- * showing the icons for all the variant games in a family!… Strange how we
- * don't see icons in the Player pages, etc... that's a BUG too." Every game has
- * a screenshot of its own board, required by the New Game Gate, and a Reversi
- * board, a Halma star and a Hex grid tell themselves apart at forty pixels in a
- * way words do not. So this is the real board, cut to size once by
- * `pnpm art:thumbs` and served as a static file — see
- * scripts/make-game-thumbs.mjs for why not the optimiser.
+ * Lists of games in text alone are hard to scan, so every variant shows its icon,
+ * on /play, /games and player pages alike. Every game has a screenshot of its own
+ * board, required by the New Game Gate, and a Reversi board, a Halma star and a Hex
+ * grid tell themselves apart at forty pixels in a way words do not. So this is the
+ * real board, cut to size once by `pnpm art:thumbs` and served as a static file —
+ * see scripts/make-game-thumbs.mjs for why not the optimiser.
  *
  * A plain <img>, on purpose, like the rules page's board: the file is already
  * the size it is drawn at, so there is nothing for next/image to do but add a
@@ -25,13 +22,12 @@ import { pictureOf } from "./gamePicture";
  * shape before the picture arrives; `loading="lazy"` because a record page can
  * list fifty rows and a reader sees eight.
  *
- * AT ONE OF THE SITE'S THREE SIZES, never a class of its own: `size` is
- * "small" in a table, a ledger or a row of a list, "regular" on a card or a
- * tile (`PICTURE_PX`). It used to be named by where it sat — 48px on a card, 40
- * in a row, 24 in a table, 20 in a tag — then the owner asked for one regular size
- * everywhere, and then: "Tables keep small pictures". `className` is for
- * placing it — a margin, an alignment — and `gamePictures.coverage.test.ts`
- * refuses a size class there.
+ * AT ONE OF THE SITE'S THREE SIZES, never a class of its own: `size` is "small" in
+ * a table, a ledger or a row of a list, "regular" on a card or a tile
+ * (`PICTURE_PX`). It used to be named by where it sat — 48px on a card, 40 in a
+ * row, 24 in a table, 20 in a tag — then one regular size everywhere, with small
+ * pictures in tables. `className` is for placing it — a margin, an alignment — and
+ * `gamePictures.coverage.test.ts` refuses a size class there.
  *
  * DECORATIVE BY DEFAULT. Every list that draws this also prints the game's name
  * beside it, and a screen reader that hears "Gomoku board" and then "Gomoku"

@@ -20,18 +20,17 @@ const under = namesPlayedUnder();
  * A BROWSER HOLDING AN INVITE AND NO ACCOUNT, FOR THE WHOLE FILE
  * ─────────────────────────────────────────────────────────────────────────
  *
- * "is kept on the record" PLAYS A MOVE, and it was red on two of four runs
- * here for a reason that had nothing to do with phrases. The board carries a
- * player onward to their next waiting game the moment a move ends their turn
- * — `useAdvanceToNextGame`, which the owner asked for: "you play your move, then
- * the next game opens up" — and `/api/games/mine` builds that queue from the
- * request's seat cookies AND from the account. The suite signs in as the
- * operator, whose queue on a developer's machine holds the twenty-odd boards
- * four hundred other specs left waiting, so the stone below landed, the board
- * pushed itself to a stranger's game, and the phrase was tapped on somebody
- * else's board. Same fault, same diagnosis and same remedy as
- * `give-up-from-the-board.spec.ts` and `next-game.spec.ts`; see AGENTS.md,
- * "A Spec Should Bring Its Own World".
+ * "is kept on the record" PLAYS A MOVE, and it was red on two of four runs here
+ * for a reason that had nothing to do with phrases. The board carries a player
+ * onward to their next waiting game the moment a move ends their turn —
+ * `useAdvanceToNextGame` (you play your move and the next game opens) — and
+ * `/api/games/mine` builds that queue from the request's seat cookies AND from
+ * the account. The suite signs in as the operator, whose queue on a developer's
+ * machine holds the twenty-odd boards four hundred other specs left waiting, so
+ * the stone below landed, the board pushed itself to a stranger's game, and the
+ * phrase was tapped on somebody else's board. Same fault, same diagnosis and
+ * same remedy as `give-up-from-the-board.spec.ts` and `next-game.spec.ts`; see
+ * AGENTS.md, "A Spec Should Bring Its Own World".
  *
  * An invite identity is never bound to a member, so this file's queue is its
  * own seat cookies and nothing else — exactly the games it made. A phrase is

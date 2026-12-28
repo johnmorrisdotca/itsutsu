@@ -127,12 +127,11 @@ export async function PlayedHere({ variant, title }: { variant: string; title: s
   ]);
   const tagOf = (id: string | null | undefined) => (id ? tags.get(id) : undefined);
   /*
-   * NOT HIDDEN WHEN EMPTY. This used to `return null` here, which is the thing
-   * the owner objected to: "empty tables are fine! show the table. Show nothing has
-   * been played yet... and that's a change to have a link saying - be the first
-   * to play!" A reader learns the shape of what the site keeps, and a game
-   * nobody has played becomes an invitation instead of a silence. See Show The
-   * Data, Not The Way To It in AGENTS.md.
+   * NOT HIDDEN WHEN EMPTY. This used to `return null` here, but an empty table is
+   * shown, saying nothing has been played yet with a link to be the first to play.
+   * A reader learns the shape of what the site keeps, and a game nobody has played
+   * becomes an invitation instead of a silence. See Show The Data, Not The Way To
+   * It in AGENTS.md.
    */
   const total = counts.get(variant)?.played ?? played.length;
 

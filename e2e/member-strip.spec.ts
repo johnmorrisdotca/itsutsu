@@ -45,7 +45,7 @@ test.describe("the member's line under the masthead", () => {
   });
 
   test("sits the same distance under the header on every page, and not under the home page's hero", async ({ page }) => {
-    // The owner, 2026-09-24: "some pages there is more space between the bar and the subheader", and none on the home page.
+    // The space between the bar and the subheader is the same on every page, the home page included.
     const gaps: Record<string, number> = {};
     for (const path of ["/games", "/players", "/about", "/play", "/xp"]) {
       await page.goto(path);

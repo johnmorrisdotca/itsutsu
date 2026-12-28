@@ -3,10 +3,9 @@ import { describe, expect, it } from "vitest";
 import { borderTiles } from "./latticeBorder";
 
 /**
- * Where the coordinates of a lattice board go — derived from the array, so
- * the owner's observation about the honeycomb ("one side has 1 to 6 and the other
- * 7 to 12... because of the shape") comes out of the rule rather than being
- * drawn by hand.
+ * Where the coordinates of a lattice board go — derived from the array, so the
+ * honeycomb having 1 to 6 on one side and 7 to 12 on the other, because of its
+ * shape, comes out of the rule rather than being drawn by hand.
  */
 describe("the border tiles that carry a lattice board's coordinates", () => {
   it("numbers every row of the rhombus at both ends and letters every column top and bottom", () => {

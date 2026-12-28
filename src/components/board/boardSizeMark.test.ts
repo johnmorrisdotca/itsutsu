@@ -24,12 +24,10 @@ import { boardSizeMarkVoice, boardSizeNumeralPx } from "./boardSizeVoice";
  * attributes on the element, and the text inside it.
  *
  * THE NUMBER IS THE POINT OF THIS FILE. The mark had two forms, plain and
- * numbered, and the picker drew one of each — which is what the owner saw: "I
- * thought I already asked for the 9x9, 15x15 etc board images to also have a
- * set with the Number directly centered in the board… I see it's done for some
- * options but not consistently for all." So the tests below are over EVERY
- * size the site plays on rather than over a couple of them: a mark that comes
- * out without its number fails here whatever board it is drawing.
+ * numbered, and the picker drew one of each — so not every size had a numbered
+ * one. So the tests below are over EVERY size the site plays on rather than
+ * over a couple of them: a mark that comes out without its number fails here
+ * whatever board it is drawing.
  */
 function draw(side: number, words: BoardSizeMarkWords, size: PictureSize = "regular"): string {
   return renderWithMessages(createElement(BoardSizeMark, { side, size, words }));

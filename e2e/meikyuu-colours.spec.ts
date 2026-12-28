@@ -11,10 +11,8 @@ import { ready } from "./support";
  * MEIKYUU'S COLOURS: the border, the background and the maze, chosen from ready-made
  * sets or mixed from swatches, and always readable.
  *
- * The owner, 2026-10-02: "allow the user to change the colour for the border… the background
- * colour and even the colour of the maze. We have to be smart with colours that work
- * together and not make something that makes it very hard to see the thing, but it
- * allows kids and people to decorate their design even before and after playing."
+ * The border, background and maze colours can be changed, before and after playing, within
+ * combinations that keep the maze easy to see.
  *
  * Every case drives the controls a player presses (the chooser's swatches and sets), and
  * reads the colours the drawing really wears — computed in the browser — rather than the

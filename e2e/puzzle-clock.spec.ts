@@ -11,13 +11,13 @@ import { loadEveryWordList } from "./wordLists";
 /**
  * A COUNTDOWN ON A PUZZLE: Tortoise, Fox or Rabbit, chosen on its set-up.
  *
- * The owner, 2026-09-26: "a TURTLE mode, RABBIT mode and some other animal in
- * between... fast one being like 1 minute counter." This chooses the Rabbit by
- * pressing its chip, starts, and watches the minute run down — the clock IS the
- * subject, so the page's clock is driven (`page.clock`), and only once the page
- * says it is listening. Out of time, the puzzle ends unsolved and is kept among
- * the finished ones, never left in My games as going; a solve made inside the
- * minute is on the Rabbit's own fastest table and not the untimed one.
+ * There are Turtle and Rabbit speeds and one between, the fast one about a
+ * one-minute countdown. This chooses the Rabbit by pressing its chip, starts,
+ * and watches the minute run down — the clock IS the subject, so the page's
+ * clock is driven (`page.clock`), and only once the page says it is listening.
+ * Out of time, the puzzle ends unsolved and is kept among the finished ones,
+ * never left in My games as going; a solve made inside the minute is on the
+ * Rabbit's own fastest table and not the untimed one.
  */
 const SIZE = 4;
 const LEVEL = "easy";

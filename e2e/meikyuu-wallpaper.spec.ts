@@ -8,14 +8,12 @@ import { ready } from "./support";
 /**
  * A SOLVED MEIKYUU LEVEL'S WALLPAPER, and the full-screen view of it.
  *
- * The owner, 2026-10-02, with a screenshot of the window on an iPhone: the maze was
- * drawn tiny in the top-left corner of a large cream panel, "kind of silly. They
- * should be able to see full screen the game they played because it's a pretty
- * image." The cause was the picture's own scaling in Safari's engine
- * (`boardSnapshot.ts`), so it was found there, and what is held here is the
- * result in the picture itself: the board covers most of the canvas, centred,
- * under the title bar, in both shapes; and the picture opens full screen, closes
- * on Esc and downloads from there.
+ * On an iPhone the maze was once drawn tiny in the top-left corner of a large cream
+ * panel, when the finished game is a picture to see full screen. The cause was the
+ * picture's own scaling in Safari's engine (`boardSnapshot.ts`), so it was found
+ * there, and what is held here is the result in the picture itself: the board
+ * covers most of the canvas, centred, under the title bar, in both shapes; and the
+ * picture opens full screen, closes on Esc and downloads from there.
  *
  * Each case is a member of its own, made for it and taken away after. The Safari
  * engine is not in this repository's browser install, so that run is asked for

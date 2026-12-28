@@ -31,11 +31,11 @@
  */
 
 /**
- * NO TRAILER. The owner, 2026-09-17: "No co-authoring or AI ever." — no
- * `Co-Authored-By:` line on any commit, and he named scripted commits inside
- * release chains in the same breath. This constant used to hold an assistant's
- * name, so the one commit a session never writes by hand was the one that kept
- * adding it, release after release, after every hand-written commit had stopped.
+ * NO TRAILER. No `Co-Authored-By:` line and no AI credit on any commit, scripted
+ * commits inside release chains included. This constant used to hold an
+ * assistant's name, so the one commit a session never writes by hand was the one
+ * that kept adding it, release after release, after every hand-written commit
+ * had stopped.
  *
  * It stays a constant, empty, rather than being deleted: `RELEASE_CO_AUTHOR` in
  * the environment can still name a PERSON who shares a release, which is what a

@@ -4,20 +4,17 @@ import type { PictureSize } from "./games.types";
 /*
  * THE PICTURES ON THIS SITE COME IN THREE SIZES, AND ONLY THREE.
  *
- * Two, at first — regular and large — and then the owner, looking at a table whose
- * rows had grown to seventy pixels to hold a picture each: "Tables keep small
- * pictures". So SMALL is the size for a table, a ledger and a row in a list,
- * written as HALF of regular, the way large is written as twice it, so none of
- * the three is a number of its own. Regular stays on the set-up page's tiles,
- * on /games and a family's cards and at the head of a game's page; large stays
- * on the doorstep. `gamePictures.coverage.test.ts` says which surface takes
- * which.
+ * Two, at first — regular and large — and then tables' rows had grown to seventy
+ * pixels to hold a picture each, and tables keep small pictures. So SMALL is the
+ * size for a table, a ledger and a row in a list, written as HALF of regular, the
+ * way large is written as twice it, so none of the three is a number of its own.
+ * Regular stays on the set-up page's tiles, on /games and a family's cards and at
+ * the head of a game's page; large stays on the doorstep.
+ * `gamePictures.coverage.test.ts` says which surface takes which.
  *
- * The owner, 2026-09-15, on the set-up page, where the family tiles, the game chips
- * and the board tiles were three different sizes: he liked the board tile —
- * the 8×8 "Eight" — and asked for "one regular size everywhere", with the big
- * board on the page before a game kept as the large one, "exactly DOUBLE the
- * regular size, for symmetry". From multiple icon sizes to exactly two.
+ * Exactly two icon sizes. The regular one, the set-up page's board tile (the 8×8
+ * "Eight"), is used everywhere; the big board on the page before a game is the
+ * large one, exactly double the regular for symmetry.
  *
  * There were eight. A game's picture was 20, 24, 40 or 48 by where it sat, a
  * family's 56, an opening's 44, an opponent's stone 36, a board block 70 and
@@ -83,11 +80,9 @@ export const THUMB_FRAME_CLASS = "thumb-frame";
 
 /*
  * ONE RIGHT-HAND COLUMN AND ONE LARGE PICTURE, on a game's page, its rules page
- * and a puzzle's page. The owner, 2026-09-25: the rules page's picture was larger
- * than the game page's, the game page's right column was narrower than it, and
- * "the LHS and RHS dimensions are different. they should be EQUAL." The column
- * is one width everywhere; the picture is one size, the inside width of a panel
- * in that column, so it fits there as well as beside the heading.
+ * and a puzzle's page. The left and right dimensions match across these pages.
+ * The column is one width everywhere; the picture is one size, the inside width
+ * of a panel in that column, so it fits there as well as beside the heading.
  */
 export const GAME_SIDE_COLUMN = "lg:w-72 lg:shrink-0";
 export const GAME_PICTURE_BOX = "w-full sm:w-64 sm:shrink-0";

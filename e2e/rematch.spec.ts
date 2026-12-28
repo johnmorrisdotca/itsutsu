@@ -21,12 +21,12 @@ const under = namesPlayedUnder();
 /**
  * Playing that game again.
  *
- * The owner's report was "No rematch option!!!". What a finished game offered was a
- * fork labelled "Play from move 0" — which is what you do to a game still
- * being played — and one real Rematch button that was addressed to an email,
- * so it could never appear against a computer player. That is the case it is
- * most wanted for: a computer answers instantly, so wanting another game the
- * moment one ends is the ordinary thing rather than the rare one.
+ * A finished game must offer a rematch. What a finished game offered was a fork
+ * labelled "Play from move 0" — which is what you do to a game still being played —
+ * and one real Rematch button that was addressed to an email, so it could never
+ * appear against a computer player. That is the case it is most wanted for: a
+ * computer answers instantly, so wanting another game the moment one ends is the
+ * ordinary thing rather than the rare one.
  */
 test.describe("a finished game offers to be played again", () => {
   test("carries the board, the clock and the rules, and swaps the colours", async ({ browser, baseURL }) => {

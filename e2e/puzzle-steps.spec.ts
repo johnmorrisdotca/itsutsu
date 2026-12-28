@@ -8,9 +8,9 @@ import { freshPuzzleSeed, ready } from "./support";
 /**
  * A PUZZLE'S SCRUBBER, UNDER ITS BOARD.
  *
- * The owner, 2026-09-25: "the scrubber can probably go directly below the board…
- * full board width. controls below it. Hidden move list that can reveal when
- * opened." And the clock and Pause change places, so the button stays put.
+ * The scrubber goes directly below the board at its full width, with the
+ * controls below it and a hidden move list that opens. And the clock and Pause
+ * change places, so the button stays put.
  */
 const SIZE = 4;
 const LEVEL = "easy";

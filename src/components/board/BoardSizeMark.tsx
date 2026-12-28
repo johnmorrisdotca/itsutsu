@@ -26,14 +26,10 @@ import { boardSizeMarkVoice, boardSizeNumeralPx } from "./boardSizeVoice";
  * on it rather than a second board-size mark — `boardSizeMark.test.ts` lists
  * it as the one file that may, with the reason.
  *
- * The owner asked for the number in the picture — "if you don't have the size below
- * it in text it is incorporated directly in the image" — and it shipped as a
- * `form` prop: numbered where a board stood alone, plain among several. That
- * is what he came back to: "I thought I already asked for the 9x9, 15x15 etc
- * board images to also have a set with the Number directly centered in the
- * board… so that it's even more visible from the outside, and also the icon
- * alone tells you the size. I see it's done for some options but not
- * consistently for all."
+ * The number belongs in the picture when no size is written below it, and it
+ * shipped as a `form` prop: numbered where a board stood alone, plain among
+ * several. Every size needs its picture with the number centred in the board,
+ * consistently, so the icon alone tells the size.
  *
  * So the choice is gone rather than defaulted. A mark carries its size
  * wherever it is drawn, and no caller can ask for one that does not — which

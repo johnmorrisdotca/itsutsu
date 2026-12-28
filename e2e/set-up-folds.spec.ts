@@ -6,16 +6,13 @@ import { aComputerOpponent, chooseOpponent, openChoice, openRulesGroup, ready } 
 /**
  * A SETTLED CHOICE IS FOLDED DOWN TO WHAT IT IS, AND ONE TAP FROM BEING CHANGED.
  *
- * The owner, 2026-09-18, setting up a game he had mostly already settled: "we see a
- * lot of options again which we have to scroll through. We should actually
- * collapse certain sections, so that the user sees what was selected, and if
- * they want to change it, they tap it… Pro is selected… I wouldn't change it…
- * Same goes for The computer. Keep it closed to Guoshou."
+ * Setting up a game should not mean scrolling through options: sections fold, show
+ * what is chosen (Pro, and Guoshou under The computer) and open on a tap.
  *
- * THE FOLD THIS SCREEN USED TO HAVE WAS THROWN OUT FOR BEING UNREADABLE — one
- * grey line and a small ›, and the owner's words then were "where are the options to
- * change other settings? … so very hard to see". So the promise being kept here
- * is narrow and worth checking by eye rather than by structure:
+ * THE FOLD THIS SCREEN USED TO HAVE WAS THROWN OUT FOR BEING UNREADABLE — one grey
+ * line and a small ›, with the options to change other settings very hard to see. So
+ * the promise being kept here is narrow and worth checking by eye rather than by
+ * structure:
  *
  *  1. The closed row SAYS THE ANSWER. Not a heading, not a chevron: the name of
  *     the thing that is chosen, on screen, without opening anything.

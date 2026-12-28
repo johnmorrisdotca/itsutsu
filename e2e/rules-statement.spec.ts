@@ -17,11 +17,10 @@ const under = namesPlayedUnder();
  * the panel was still a FORM, so a board could be sat at with every rule of the
  * game still open beside it.
  *
- * Both halves are closed now, and by the same change. Every game is agreed on
- * the doorstep before it is written, so there is nothing left for a board to
- * ask — the owner's second sentence about the whole business was "we do not want to
- * see that Game board with all the settings on the side". The panel states, at
- * every stage, and folds what it states under a line saying what it is.
+ * Both halves are closed now, and by the same change. Every game is agreed on the
+ * doorstep before it is written, so there is nothing left for a board to ask — a
+ * board does not show all the settings beside it. The panel states, at every stage,
+ * and folds what it states under a line saying what it is.
  */
 test.describe("the rules beside a board", () => {
   /** Distinct per game, so two made in one millisecond are still two names. */

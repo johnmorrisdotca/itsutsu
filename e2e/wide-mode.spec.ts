@@ -7,11 +7,9 @@ import { TENKA_TERRITORIES, tenkaNeighbours } from "../src/lib/party/tenka/tenka
 import { ready } from "./support";
 
 /**
- * A WIDE GAME ON A DESK. The owner, 2026-09-29, at Tenka at a desk and in its "Just
- * the board": "some games on desktop should have full width/height option.
- * where once play starts the map/board can be wider/bigger… I don't think we
- * need some stuff like the Colour picker once the game has started… notice in
- * Modal mode it also doesn't even make sense to have the empty space."
+ * A WIDE GAME ON A DESK. On a desktop some games should have a full width and
+ * height option once play starts, so the map or board is bigger, without things
+ * like the colour picker, and the modal mode should not leave empty space.
  *
  * So, measured the way a reader would see it, at a laptop's window and a big
  * monitor's:

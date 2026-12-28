@@ -8,8 +8,8 @@ import { countText } from "../src/lib/rating/figures";
 /**
  * A link to a person carries their id, not their name.
  *
- * The owner, on his twelve-year-old daughter: "links can still be full name but
- * maybe links to people might need to be the guids?"
+ * Links may show a full name, but the address of a person, a child above all,
+ * should be a guid.
  *
  * WHAT THIS IS ACTUALLY GUARDING. `shownName` shipped at 0.121.0 and prints
  * "Sakura S." wherever a member is named — and the href under it read
@@ -79,13 +79,13 @@ test.describe("a member's address", () => {
    * AND THE PAGE SAYS WHERE THEY STAND
    * ─────────────────────────────────────────────────────────────────────────
    *
-   * Both directions. This used to assert that somebody with no XP got NO badge,
-   * on the argument that "Level 1 · Insert Coin" on a stranger who has never
-   * played is a badge about a default. The owner reversed it — "Everyone is level 1
-   * if 0xp." — because level 1 is where a person starts, and hiding it tells a
-   * new member the ladder does not include them. So the second case below visits
-   * somebody with nought and asserts the rung and the 0, which is the only test
-   * that can tell the rule apart from a page that forgot to ask.
+   * Both directions. This used to assert that somebody with no XP got NO badge, on
+   * the argument that "Level 1 · Insert Coin" on a stranger who has never played is
+   * a badge about a default. Everyone with 0 XP is level 1, because level 1 is
+   * where a person starts, and hiding it tells a new member the ladder does not
+   * include them. So the second case below visits somebody with nought and asserts
+   * the rung and the 0, which is the only test that can tell the rule apart from a
+   * page that forgot to ask.
    *
    * A program's page draws no rung at all — `awardXp` refuses one, so it is not
    * on this ladder. That is decided in `levelShown` and unit-tested there, rather

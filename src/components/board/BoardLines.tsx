@@ -25,10 +25,9 @@ const EDGE = { black: "#22231f", white: "#fffef9" } as const;
  * white — the same tiles as the board, so nothing is painted over anything.
  *
  * NO CORNER TILES. A real board splits each corner between the two colours,
- * because its two edges have to meet somewhere — but nothing here is in play
- * on the border at all, and the owner, looking at the four split tiles: "They are
- * never in play... those are really not needed." The rows are the board's
- * width, the columns its height, and the corners stay faint ground.
+ * because its two edges have to meet somewhere — but nothing here is in play on
+ * the border at all, so split tiles there are not needed. The rows are the
+ * board's width, the columns its height, and the corners stay faint ground.
  */
 function RhombusBorder({ size }: { size: number }) {
   /*

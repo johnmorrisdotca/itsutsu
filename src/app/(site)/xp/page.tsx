@@ -88,12 +88,11 @@ export default async function XpPage({ searchParams }: PageProps<"/xp">) {
   const from = startsAt(asked.from);
 
   /*
-   * HOW MUCH THE BOARD COUNTS, and WHO IT IS ABOUT. The owner, on the first: "we will
-   * show filters, that show worldwide XP with a justification that they have put
-   * in their time or mileage on other sites) and the Itsutsu only XP as well".
-   * On the second: "filters are the way to go". Both in the query, both
-   * remembered on the board's own keys, and both applied in the query itself,
-   * so the page, the total and every rank below are about the narrowed set.
+   * HOW MUCH THE BOARD COUNTS, and WHO IT IS ABOUT. Worldwide XP, justified by the
+   * time people have put in on other sites, can be told apart from Itsutsu-only XP,
+   * and filters are how to tell people from programs. Both in the query, both
+   * remembered on the board's own keys, and both applied in the query itself, so the
+   * page, the total and every rank below are about the narrowed set.
    */
   const [who, scope, say] = await Promise.all([xpWhoFor(asked), xpScopeFor(asked), currentTranslations()]);
 

@@ -10,9 +10,8 @@ const tidyAway = gamesMade();
 /**
  * GIVING THE OTHER PLAYER A START, BEFORE THE GAME EXISTS.
  *
- * The owner, in the same breath as asking for this screen in front of every way into
- * a game: "Or you're playing someone who's not very strong — you want to, in the
- * settings page, give yourself a handicap to help them out."
+ * Against somebody not very strong, you can give yourself a handicap on the settings
+ * page, to help them out.
  *
  * The engine has had handicaps since early on. `rulesFor` lays one over the
  * variant's spec for a single colour, the local board has had a panel of nine

@@ -122,12 +122,11 @@ function ChampionRow({ variant, champion, say }: { variant: string; champion: Va
  */
 export default async function ChampionsPage({ searchParams }: PageProps<"/champions">) {
   /*
-   * TWO READINGS OF ONE TABLE, the simple one first. The owner, 2026-09-24, on
-   * vint.ee's leaders page: "it's simple to read. I don't know if we have a
-   * page that is as simple to read. but I like that." The simple view is that
-   * page: one line a game, its leader and their rating (and XP, which every
-   * table of players carries), each game leading to its own standings. The
-   * full table, families and tiers and counts, is `?view=full`.
+   * TWO READINGS OF ONE TABLE, the simple one first. The simple view is
+   * modelled on vint.ee's leaders page, which is simple to read: one line a
+   * game, its leader and their rating (and XP, which every table of players
+   * carries), each game leading to its own standings. The full table, families
+   * and tiers and counts, is `?view=full`.
    */
   const say = await currentTranslations();
   const full = (await searchParams).view === "full";

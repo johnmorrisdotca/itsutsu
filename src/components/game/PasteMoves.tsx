@@ -14,8 +14,8 @@ import type { GamePanelProps } from "./game.types";
 /**
  * A GAME SOMEBODY PASTED IN, PLAYED OUT ON THE PRACTICE BOARD.
  *
- * The owner, 2026-09-21: "you can paste a moves list to view that game and browse
- * around. accept several published formats on that game."
+ * Paste a move list to view the game and browse it; several published formats are
+ * accepted.
  *
  * The reading is `readMoves`, which is pure and tested against a corpus of
  * ugly real lists; this is the box, the button, and what the screen says when

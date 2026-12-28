@@ -100,8 +100,7 @@ describe("a stranger arriving with Google and no code", () => {
   });
 
   /*
-   * The whole of what the owner asked for: "allow the site to open up to be
-   * self-registered without an invite code".
+   * The whole feature: anyone can register without an invite code.
    */
   it("becomes a member when the door is open, with no code at all", async () => {
     mode = "open";

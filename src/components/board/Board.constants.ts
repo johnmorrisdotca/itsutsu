@@ -260,14 +260,13 @@ export const GO_BOARD_RIM = (0.5 - EDGE_LINE_WIDTH / 2) / GO_SIDE;
 /**
  * THE LATTICE FITTED TO THE BOX BY THE SHAPE THAT IS ACTUALLY PLAYED ON.
  *
- * A square grid sheared into the lattice comes out `HEX_LATTICE.width` wide,
- * and for the connection game that whole width IS the board — a rhombus, every
- * cell of it in play. A HEXAGON is not: it is the middle two thirds of that
- * rhombus, with the four corners of the square array sealed off and hidden.
- * Fitting the rhombus to the box therefore left a hexagon filling two thirds
- * of the width and four sevenths of the height, floating in its own frame —
- * the owner, 2026-09-21, looking at the thirteen board: "Why is there such a border
- * around 13x13? If that's the largest, it shoud fill the page".
+ * A square grid sheared into the lattice comes out `HEX_LATTICE.width` wide, and
+ * for the connection game that whole width IS the board — a rhombus, every cell of
+ * it in play. A HEXAGON is not: it is the middle two thirds of that rhombus, with
+ * the four corners of the square array sealed off and hidden. Fitting the rhombus
+ * to the box therefore left a hexagon filling two thirds of the width and four
+ * sevenths of the height, floating in its own frame, a border around the largest
+ * board, which should fill the page.
  *
  * So the fit is given the shape's own span rather than the array's. `from` and
  * `to` are where that shape starts and ends across the sheared grid, in units

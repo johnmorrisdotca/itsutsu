@@ -4,12 +4,11 @@
  *
  * While a game is being played, the page keeps:
  *
- * - the wordmark, its Beta mark and the account menu — the way home and the
- *   way out of the account — with My games and its your-turn count between
- *   them, on one row. My games stays because every game left half way waits
- *   there ("Anything a person plays is kept … and waits in My games",
- *   AGENTS.md), and it is how the owner leaves one: the specs that keep a game
- *   left half way leave it that way "as the owner did";
+ * - the wordmark, its Beta mark and the account menu — the way home and the way
+ * out of the account — with My games and its your-turn count between them, on
+ * one row. My games stays because every game left half way waits there
+ * ("Anything a person plays is kept … and waits in My games", AGENTS.md), and
+ * it is how a game is left to come back to;
  * - the trail over the game (`GameTrailNav`), the way back to the game and its
  *   set-up;
  * - Report a problem, in the footer, since play is where a problem is met;

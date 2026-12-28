@@ -513,13 +513,12 @@ describe("a count of games said through a phrase is still the way into those gam
  * A PUZZLE'S TIME IS THE WAY INTO THAT SOLVE, AND A SCORE IS THE WAY INTO WHAT
  * IT WAS MADE OF.
  *
- * The owner, 2026-09-26, on a puzzle's standings — a points leaderboard, and the
- * fastest times such as "5x5 easy 2:41 …": "No way to view played
- * games.. clicking a name takes us to profile and no links to the Game Played
- * History viewer." Every time on that page was printed as plain text, and so
- * was every points figure, on a page whose whole subject is those numbers. The
- * checks above could not see it: a time is not a count of games, and a sum of
- * points is neither a record nor a table of them.
+ * A puzzle's standings, the points leaderboard and fastest times such as "5x5
+ * easy 2:41 …", had no way to view the games played: a name led to a profile and
+ * nothing led to the history viewer. Every time on that page was printed as
+ * plain text, and so was every points figure, on a page whose whole subject is
+ * those numbers. The checks above could not see it: a time is not a count of
+ * games, and a sum of points is neither a record nor a table of them.
  *
  * So, the same rule in its own terms:
  *

@@ -61,10 +61,9 @@ test.describe("when a shared game's rules settle", () => {
      *
      * This used to assert that the panel beside the board was a FORM until
      * somebody else arrived. There is no form there at any stage now: a game's
-     * rules are agreed on the doorstep before the game is written, and the owner's
-     * sentence about the board was "we do not want to see that Game board with all
-     * the settings on the side". A creator who got the clock wrong cancels a board
-     * with no stones on it and sets it up again.
+     * rules are agreed on the doorstep before the game is written, and the board
+     * does not show all the settings beside it. A creator who got the clock wrong
+     * cancels a board with no stones on it and sets it up again.
      *
      * The RULE this file is about has not changed and is still worth a case: the
      * settings route allows a change while nobody else is in the game and refuses

@@ -7,7 +7,7 @@ import { suiteOperator } from "./operator";
  * The address the tests sign in as, which this deployment's ADMIN_EMAILS lists:
  * the suite's test operator, never a real account. The setup makes its row;
  * `ensureMember` makes it again only for a run that skipped the setup, and
- * never edits it — `seedMember` here used to write "John Morris" and a blank
+ * never edits it — `seedMember` here used to write a fixed name and a blank
  * profile over the owner's own row every run.
  */
 const OPERATOR = suiteOperator().email;

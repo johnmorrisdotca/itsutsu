@@ -6,9 +6,8 @@ import { memberContext, removeMember } from "./members";
 import { ready } from "./support";
 
 /**
- * A SOLVED BIG MAZE IS STILL A MAP. The owner, 2026-10-06, on an iPhone, Huge level 1 (the cross, 4,736 cells), solved in 7:20: "After
- * finishing a game, we only see the zoomed up map and not the full map at all. We are stuck with the view I've screenshotted. Can't
- * move the map or zoom etc. the full screen also doesn't show it. This is a bug. Full screen should be more useful."
+ * A SOLVED BIG MAZE IS STILL A MAP. On an iPhone, after solving Huge level 1 (the cross, 4,736 cells), the whole map
+ * must be visible and still move and zoom, full screen too.
  *
  * The finished board was locked whole (every touch refused) and the zoom presses went with the line's presses, so a maze zoomed in to be
  * drawn stayed exactly where the last stroke left it, with nothing to move it by. Held here, on a phone's real touches and on a desk's

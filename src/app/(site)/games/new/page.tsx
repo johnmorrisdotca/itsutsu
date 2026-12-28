@@ -40,11 +40,11 @@ export async function generateMetadata(): Promise<Metadata> {
  * already pointing at them.
  *
  * AND IT IS WHERE A REMATCH LANDS, which is why the game being a choice here
- * matters beyond the lobby. A rematch knows the game, the board, the clock and
- * the opponent — but the game is a DEFAULT rather than an identity, because the
- * thing the owner asked for by name was "I want to definitely play Bob at Reversi,
- * but I want to try that variant". Sending a rematch to the address that names
- * a game would have settled the one field he wanted open.
+ * matters beyond the lobby. A rematch knows the game, the board, the clock and the
+ * opponent — but the game is a DEFAULT rather than an identity, because a person
+ * may want to play the same opponent at Reversi but try a variant. Sending a
+ * rematch to the address that names a game would have settled the one field to
+ * leave open.
  */
 async function SetUpAnyGamePage({ searchParams }: PageProps<"/games/new">) {
   const [asked, reader] = await Promise.all([searchParams, currentReader()]);

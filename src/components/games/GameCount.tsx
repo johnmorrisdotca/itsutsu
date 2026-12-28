@@ -15,12 +15,11 @@ import type { ReactNode } from "react";
 /**
  * A number of games, leading to those games.
  *
- * The twin of `GameName`, and the rule the owner has now had to state twice: "if
- * you see a W/L/T record, each number you see should be clickable". Under both
- * of them is one idea — any number that refers to games is a filter somebody
- * already ran. The page had the games in its hands to count them; printing the
- * total and dropping the query makes the reader rebuild by hand the question
- * the page has just answered.
+ * The twin of `GameName`, with the same rule: every number in a W/L/T record is
+ * clickable. Under both of them is one idea — any number that refers to games is
+ * a filter somebody already ran. The page had the games in its hands to count
+ * them; printing the total and dropping the query makes the reader rebuild by
+ * hand the question the page has just answered.
  *
  * So a count is not a label. "7" beside Lost is the way into those seven
  * losses, and it goes to the record filtered exactly as it was counted —

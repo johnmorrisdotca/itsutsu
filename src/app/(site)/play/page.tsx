@@ -87,11 +87,11 @@ export default async function MyGamesPage({ searchParams }: PageProps<"/play">) 
         title={say("nav.play")}
         kanji="対局"
         /*
-          The owner, 2026-09-24: the two links beside this heading were "probably
-          noise". All the games went: the header's Games is the same place. The
-          inbox stays only when something in it is unread, because this is the
-          one page that counts it (the count is kept off every other page for
-          what it costs); a link saying there is nothing new said nothing.
+          The two links beside this heading were mostly noise. All the games
+          went: the header's Games is the same place. The inbox stays only when
+          something in it is unread, because this is the one page that counts it
+          (the count is kept off every other page for what it costs); a link
+          saying there is nothing new said nothing.
         */
         aside={
           unread > 0 ? (

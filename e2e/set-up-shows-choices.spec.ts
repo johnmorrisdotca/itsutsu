@@ -21,11 +21,10 @@ const tidyAway = gamesMade();
 /**
  * THE SET-UP SCREEN SHOWS WHO YOU PLAY AND EVERY RULE, AND ITS BUTTON CONTINUES.
  *
- * The owner, on Halma: "BUG! Why can't I choose someone in this Halma page? We're not
- * given a chance to say ANYONE … Or say from Buddies list, or a Bot, a random Bot
- * or whatever other options the site has. … where are the options to change
- * other settings? … it's not Start the Game... button should be 'Continue'".
- * Then, having found them folded behind a small ›: "so very hard to see...".
+ * On Halma the set-up has to let a person choose anyone, a buddy, a bot, a random bot
+ * or the rest of the options, with other settings in plain sight rather than folded
+ * behind a small ›, and the button reading "Continue" where it does not start the
+ * game.
  *
  * So: on Halma, with nothing opened, every kind of opponent is chosen by clicking
  * its tile — a person named by a link (a Challenge), a buddy, a computer player
@@ -138,12 +137,11 @@ test.describe("who you play and every rule are on the set-up screen", () => {
        * what this test has always been about: no `more-settings` drawer, and
        * the whole game settled here.
        *
-       * WHAT "IN PLAIN SIGHT" MEANS HAS CHANGED, AND IT IS STILL A CHECK.
-       * Every group used to be open, and the owner, 2026-09-21: "ideally, one
-       * viewport/screen should be all the info, when collapsed. i dont like
-       * the user scrolling to the bottom a lot to have to click next or play."
-       * So a group that already has an answer arrives shut with the ANSWER ON
-       * ITS ROW — that is the difference from the fold this screen took out in
+       * WHAT "IN PLAIN SIGHT" MEANS HAS CHANGED, AND IT IS STILL A CHECK. Every
+       * group used to be open, but ideally one screen holds all the information
+       * when collapsed, with no long scroll to reach Next or Play. So a group
+       * that already has an answer arrives shut with the ANSWER ON ITS ROW —
+       * that is the difference from the fold this screen took out in
        * 2026-09-18, which said nothing about what it was hiding.
        *
        * What is asserted is therefore the answer rather than the control: the

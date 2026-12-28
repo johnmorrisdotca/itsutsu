@@ -6,12 +6,9 @@ import type { LatticeShape } from "./Board.constants";
 /**
  * WHERE A LATTICE BOARD'S COORDINATES GO: in the ring of tiles round its shape.
  *
- * The owner, 2026-09-22: "we should be adding the numbers or letters that we find
- * at the edge of the board, also centred nicely into these hexagonal borders
- * so that it's easy to identify" — and then, of the honeycomb: "one side of
- * the edges will have numbers like one through six and then the other side
- * will have numbers seven through 12... that just seems to be how it works
- * because of the shape."
+ * Numbers or letters are centred in the hexagonal borders, as at the edge of any
+ * board. On the honeycomb one side reads 1 to 6 and another 7 to 12, because of
+ * the shape.
  *
  * It is, and this is why. On a sheared array a row is a horizontal line of
  * cells and a column a slanted one, and every row and every column of the

@@ -3,13 +3,12 @@ import { expect, test, type Locator, type Page } from "@playwright/test";
 import { ready } from "./support";
 
 /**
- * THE METHOD PAGE'S "SHOW THE TURNS", DRAWN ON THE CUBE (`/learn/cube`). The owner,
- * step 1 ("Hold it white side down"): "clicking Show the turns doesn't show
- * anything but the codes. No arrows explaining visually what to do." So the
- * next turn is drawn on the cube with Kyuubu's own guide (the layer lit and an
- * arrow the way to drag it; for a turn of the whole cube, an arrow across the
- * cube), said beside it in code and words, and moves on when the reader makes
- * it. The turns are made as a reader makes them, by key, never by setting state.
+ * THE METHOD PAGE'S "SHOW THE TURNS", DRAWN ON THE CUBE (`/learn/cube`). Codes
+ * alone do not show what to do, so the next turn is drawn on the cube with Kyuubu's
+ * own guide (the layer lit and an arrow the way to drag it; for a turn of the whole
+ * cube, an arrow across the cube), said beside it in code and words, and moves on
+ * when the reader makes it. The turns are made as a reader makes them, by key,
+ * never by setting state.
  */
 test.use({ storageState: { cookies: [], origins: [] } });
 

@@ -7,11 +7,9 @@ import { chooseGame, chosenBoard, chosenOpponent, openMoreSettings, ready } from
 /**
  * EVERY WAY OF STARTING A GAME GOES THROUGH THE SETUP SCREEN FIRST.
  *
- * The owner, for the third time, looking at a computer player's page: "The Play
- * button for user takes us right to a game which is Gomoku and you have to
- * change the game, otherwise you're playing Gomoku with an accidental click (or
- * just clicking around). I keep telling you we need to take the user to the Game
- * settings page, the page BEFORE the game starts."
+ * Play on a computer player's page leads to the game settings page, the page
+ * before the game starts, never straight to a game of Gomoku that a stray click
+ * would begin.
  *
  * A previous round built that screen and wired ONE way in to it. These are the
  * rest. Each case CLICKS THE CONTROL A READER CLICKS and asserts where it lands
@@ -54,9 +52,8 @@ async function setUpScreen(page: Page) {
  * THE SECOND HALF OF THIS FILE'S RULE, added when the doorstep was. Each case
  * below already proved that a press lands on the setup screen rather than on a
  * board. What none of them said was what the screen SAYS before its button is
- * pressed — and for a long time the press went straight to a board, which is
- * the complaint the owner made four times: "we go straight to the game rather than
- * the Doorstep screen which confirms settings".
+ * pressed — and for a long time the press went straight to a board, when it should
+ * go to the Doorstep, which confirms the settings.
  *
  * That was answered with a second screen, and this followed every entry point
  * one press onto it. The second screen was saying what the first had just said,

@@ -24,11 +24,8 @@ const tidyAway = gamesMade();
 /**
  * A GAME IS STATED IN FULL BEFORE IT IS WRITTEN — AND NOW ON ONE SCREEN.
  *
- * The owner, having asked several times: "I still DO NOT, after asking many times,
- * see a secondary page, after pressing Start the game… we go straight to the
- * game rather than the Doorstep screen which confirms settings. We do not want
- * to see that Game board with all the settings on the side… show the settings
- * before the board, as the board means we're playing!!!!"
+ * Pressing Start goes to the Doorstep, which confirms the settings before any
+ * board is shown: a board means a game is being played.
  *
  * That was answered with a second page, /games/<game>/begin, and this file was
  * about the two of them. Then, 2026-09-21: "our game signup and starting

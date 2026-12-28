@@ -9,9 +9,8 @@ const under = namesPlayedUnder();
 /**
  * Giving a game up from the board a player is actually looking at.
  *
- * The owner, on a game his twelve-year-old was playing: "My daughter pressed
- * REsign in the TicTacToe game. Not working. Even the confirmation after
- * confirming the game doesn't end. BUG."
+ * Pressing Resign, and then confirming, has to end the game, in Tic-tac-toe as
+ * anywhere.
  *
  * THE COVERAGE GAP THIS CLOSES. `mygames.spec.ts` has "a game can be resigned
  * from the queue, and is then filed" — from /play, a list, where the
@@ -48,17 +47,16 @@ test.describe("giving up, from the board", () => {
      * A BROWSER HOLDING AN INVITE AND NO ACCOUNT, so the queue of games
      * waiting on this reader holds exactly the one game this test made.
      *
-     * It used to play as the operator, and was red on every fresh database
-     * with nothing wrong with resigning at all. The board carries a player
-     * onward to their next waiting game the moment a move ends their turn —
-     * `useAdvanceToNextGame`, which the owner asked for: "you play your move, then
-     * the next game opens up" — and the operator's queue part-way through a
-     * full run holds whatever the two hundred specs before this one left
-     * waiting. So the stone below landed, the board pushed itself to a
-     * stranger's game eight moves old, the resign still reached THIS game and
-     * ended it, and the banner the assertion then found was the other game's,
-     * correctly asking for a move. The trace said it in three lines: one
-     * `/api/games/mine`, one navigation, two game ids.
+     * It used to play as the operator, and was red on every fresh database with
+     * nothing wrong with resigning at all. The board carries a player onward to
+     * their next waiting game the moment a move ends their turn —
+     * `useAdvanceToNextGame` (you play your move and the next game opens) — and
+     * the operator's queue part-way through a full run holds whatever the two
+     * hundred specs before this one left waiting. So the stone below landed, the
+     * board pushed itself to a stranger's game eight moves old, the resign still
+     * reached THIS game and ended it, and the banner the assertion then found was
+     * the other game's, correctly asking for a move. The trace said it in three
+     * lines: one `/api/games/mine`, one navigation, two game ids.
      *
      * `/api/games/mine` reads the queue from the seat cookies on the request
      * and from the account, and an invite identity is never bound to a member

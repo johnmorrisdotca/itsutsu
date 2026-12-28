@@ -212,13 +212,11 @@ export function planRelease(input: PlanInput): PlanResult {
   /*
    * ONE FEATURE, ONE VERSION — so a minor takes exactly one `--summary`.
    *
-   * The owner, 2026-09-21, reading 0.221.0: "Why does v0.221.0 have more than 1
-   * feature to it? Did you miss the basic rule where each feature is a version
-   * increase? Look at all the other releases." That release carried five: a
-   * new game, the set-up screen, the move flow, the About page and the way a
-   * board is named. One number for five things tells a reader nothing about
-   * any of them, and it cannot be pointed at — there is no version that means
-   * "the one where Honeycomb arrived".
+   * Each feature is its own version. Release 0.221.0 carried five: a new game,
+   * the set-up screen, the move flow, the About page and the way a board is
+   * named. One number for five things tells a reader nothing about any of them,
+   * and it cannot be pointed at — there is no version that means "the one where
+   * Honeycomb arrived".
    *
    * It was never written down, so the tool allowed it and a session used it.
    * It is written here now, where a run that would break it is stopped rather

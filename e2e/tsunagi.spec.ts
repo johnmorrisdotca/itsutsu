@@ -316,10 +316,9 @@ test.describe("Tsunagi", () => {
 });
 
 /*
- * THE NEXT LEVEL IS THE LOWEST ONE NOT YET SOLVED. The owner, 2026-09-26, with a
- * screenshot of 5×5 level 10 solved and "Level 11 →" offered: 11 is not to be
- * offered until 1 to 10 are done. Level 10 at 8×8 is solved here by dragging,
- * on an account that has solved nothing else at 8×8.
+ * THE NEXT LEVEL IS THE LOWEST ONE NOT YET SOLVED. With 5×5 level 10 solved,
+ * level 11 is not to be offered until 1 to 10 are done. Level 10 at 8×8 is
+ * solved here by dragging, on an account that has solved nothing else at 8×8.
  */
 test.describe("Tsunagi's next level", () => {
   test.use({ viewport: { width: 1280, height: 1100 } });
@@ -482,11 +481,11 @@ test.describe("Tsunagi on a phone", () => {
 });
 
 /*
- * THE SIZES FIT THE PAGE AT EVERY WIDTH. The owner, 2026-09-26: beside the board of
- * levels, at narrower desk widths, the size tiles ran off the right edge and
- * "Bigger boards" was cut in half. Measured on both shelves at a phone, the
- * narrow desk widths he named, and a wide one: no sideways scroll, and every
- * tile and the shelf button inside the page and inside the set-up.
+ * THE SIZES FIT THE PAGE AT EVERY WIDTH. Beside the board of levels, at narrower
+ * desk widths, the size tiles once ran off the right edge and "Bigger boards" was
+ * cut in half. Measured on both shelves at a phone, the narrow desk widths, and a
+ * wide one: no sideways scroll, and every tile and the shelf button inside the page
+ * and inside the set-up.
  */
 for (const width of [390, 820, 1024, 1280]) {
   test(`the set-up's sizes fit the page at ${width}px, on both shelves`, async ({ page }) => {

@@ -5,11 +5,10 @@ import { ready } from "./support";
 /**
  * THE PRACTICE BOARD: ITS MOVES, A GAME PASTED INTO IT, AND WHAT IT SAYS IT IS.
  *
- * The owner, 2026-09-21: "Practice a board. you get to click around on any board
- * through game and you get the moves list... you can paste a moves list to
- * view that game and browse around. accept several published formats on that
- * game. be flexible for badly formatted moves. Also you need to know it's a
- * practice, not a real match."
+ * Practising a board: click around any game's board and get the move list, or
+ * paste a move list (several published formats, forgiving of badly formatted
+ * moves) to view the game and browse it. It has to be plain that it is practice,
+ * not a real match.
  *
  * This is the board that was already there — "Try the board" at
  * /games/<slug>/play — grown, rather than a second thing. The reading is

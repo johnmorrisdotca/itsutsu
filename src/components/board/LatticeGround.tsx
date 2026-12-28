@@ -5,12 +5,9 @@ import { HEX_LATTICE, LINE_WIDTH, type LatticeFit } from "./Board.constants";
 /**
  * THE WOOD UNDER A LATTICE BOARD, MARKED ALL THE WAY ACROSS.
  *
- * The owner, 2026-09-22, on the Chinese Checkers board: "it looks like a totally
- * different style than the other hexagonal or other designs… I feel like it
- * should look like a regular board with a star pattern in it… I would prefer
- * to see a board that has some sort of dots or markings on the entire board
- * yet we have a noticeable and playable star pattern. This would go for the
- * other patterns that we have as well where it's also an hex."
+ * Chinese Checkers, and the other hexagonal patterns, look like a regular board:
+ * dots or markings over the whole of it, with a noticeable, playable pattern on
+ * top.
  *
  * A go board rules every line, and a piece stands on some of them: the board
  * is the whole square and the game is what is played on it. The three boards

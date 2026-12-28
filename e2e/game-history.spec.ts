@@ -5,11 +5,9 @@ import { KEPT_OUTBOX_KEY } from "../src/lib/party/kept/keptOutbox";
 import { ready } from "./support";
 
 /**
- * EVERY GAME IN THE HISTORY, THE ONES PLAYED ON ONE SCREEN INCLUDED. The owner,
- * 2026-09-30: card games "don't seem to show up in my history with the other
- * games like Othello", "Should contain all games ever… Even those that aren't
- * completed or just passed around", "we should be allowed to view, resume",
- * and "Sometimes the games are played off-line".
+ * EVERY GAME IN THE HISTORY, THE ONES PLAYED ON ONE SCREEN INCLUDED. Card games
+ * belong in the history with Othello and the rest: all games ever, including
+ * those unfinished, passed around or played off-line, to view and resume.
  *
  * A card game started at its table is filed with the site as it starts, is on
  * My games › History, and opens from there to be carried on with. One started

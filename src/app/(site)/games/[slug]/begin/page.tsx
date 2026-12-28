@@ -48,9 +48,8 @@ export async function generateMetadata({ params }: PageProps<"/games/[slug]/begi
  * THE DOORSTEP, at /games/<game>/begin — what is about to be played, before
  * anything is written.
  *
- * The owner, after asking several times: "we go straight to the game rather than the
- * Doorstep screen which confirms settings… show the settings before the board,
- * as the board means we're playing!!!!"
+ * The settings are shown and confirmed on the Doorstep before any board is, because
+ * a board means a game is being played.
  *
  * IT RENDERS ENTIRELY FROM ITS OWN ADDRESS. Every rule the game will be played
  * under is in the query — see `SET_UP_PARAMS` and `draftParams` — so this page

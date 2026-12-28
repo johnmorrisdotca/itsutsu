@@ -15,9 +15,8 @@ import { removeGames } from "./tidy";
 /**
  * The games index says what has been played of every game, and who is best at it.
  *
- * The owner, on /games: "we see there are 2 captures games in this family... but
- * don't see links to the leaderboards or extended stats. The Top Winner of
- * these leaderboards... Could say 'TOP PLAYER: SO AND SO with 12-0 record'."
+ * A family on /games links to each game's leaderboard and extended stats, and
+ * names the top player with their record.
  *
  * THIS SPEC BRINGS ITS OWN WORLD. It picks two games that hold no finished
  * game and no standing on this database — checked, and failed loudly rather

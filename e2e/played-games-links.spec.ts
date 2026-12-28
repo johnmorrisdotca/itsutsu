@@ -13,12 +13,9 @@ import { loadEveryWordList } from "./wordLists";
 test.beforeAll(loadEveryWordList);
 
 /**
- * EVERY FIGURE ABOUT PLAYING LEADS TO THE PLAYING. The owner, 2026-09-26, on Hidden
- * Stones' standings — a points board and the fastest times ("5x5 easy 2:41
- * …"): "No way to view played games.. clicking a name takes us to
- * profile and no links to the Game Played History viewer. Look throughout all
- * our games pages, and make sure there are ways to view historic, played,
- * past, friend, etc games."
+ * EVERY FIGURE ABOUT PLAYING LEADS TO THE PLAYING. Every games page, Hidden Stones'
+ * standings included (a points board and the fastest times, "5x5 easy 2:41 …"), has
+ * a way to view the games played: historic, past, friends' and the rest.
  *
  * Each case CLICKS the figure a reader would click and asserts where it lands
  * and what that page says it was narrowed to. The spec brings its own world —

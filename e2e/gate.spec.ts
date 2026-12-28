@@ -142,10 +142,9 @@ test.describe("the pages that stay open", () => {
 
   test("the thank-you page is readable, and leads nobody to a player's page", async ({ page }) => {
     /*
-     * The owner, 2026-09-24: "Yes, all Thanks pages should be public." It is the
-     * one open page that names members, each because they asked to be. The
-     * player pages stay behind the invite, so a stranger reads the handles and
-     * is given no address under them.
+     * All Thanks pages are public. It is the one open page that names members,
+     * each because they asked to be. The player pages stay behind the invite, so
+     * a stranger reads the handles and is given no address under them.
      */
     await page.goto("/thanks");
     await expect(page).not.toHaveURL(/\/join/);

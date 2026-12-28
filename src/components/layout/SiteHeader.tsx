@@ -161,7 +161,7 @@ export async function SiteHeader({
           </p>
           <Bar hero />
         </header>
-        {/* No member line under the hero: the owner, 2026-09-24, "don't bother showing it in the Home page". */}
+        {/* No member line under the hero: the home page does not show it. */}
         <XpFlashToasts heldBy={xpHeldBy} />
       </>
     );
@@ -177,10 +177,10 @@ export async function SiteHeader({
       <div className="flex flex-col gap-2.5">
         <header data-chrome className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-b border-rule pb-5 sm:items-end sm:gap-y-4">
           {/*
-            The Beta mark on the wordmark's own row, beside it — the owner: "should be
-            same row inline". It widens the masthead's first row by the pill, so
-            where the bar was already a tight fit it wraps a line sooner; the
-            header spec measures that it never lands on the bar.
+            The Beta mark on the wordmark's own row, beside it, inline on the same
+            row. It widens the masthead's first row by the pill, so where the bar was
+            already a tight fit it wraps a line sooner; the header spec measures that
+            it never lands on the bar.
           */}
           <span className="order-1 flex items-center gap-2 sm:order-none">
             <Link href="/" aria-label={say("chrome.homeLink", { site: SITE_NAME })} className="block select-none">

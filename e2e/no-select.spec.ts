@@ -9,11 +9,10 @@ import { freshPuzzleSeed, ready } from "./support";
 /**
  * NOTHING YOU PRESS OR PLAY ON IS TEXT TO SELECT; WHAT YOU READ IS.
  *
- * The owner, 2026-09-28, with a screenshot of Kumimoji's play page where a drag had
- * painted the tray's heading, "37 in the bag", the board-style chips, Draw,
- * Trade, To hand, All back and the letters on the tiles blue: "Site wide:
- * Buttons and labels should usually not be selectable… when these are play
- * elements or buttons, they should not. FIX. MAJOR."
+ * A drag on Kumimoji's play page once painted the tray's heading, "37 in the bag",
+ * the board-style chips, Draw, Trade, To hand, All back and the letters on the
+ * tiles blue. Buttons, labels and play elements should not be selectable, anywhere
+ * on the site.
  *
  * Every case here does what a reader does to select — Select All from the
  * keyboard, a drag with the mouse, a triple click — and reads what the

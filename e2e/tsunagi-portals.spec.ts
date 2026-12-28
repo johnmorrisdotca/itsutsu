@@ -8,12 +8,11 @@ import { ready } from "./support";
 import { drawWithMouse, drawWithTouch, strokesOf } from "./tsunagiFinger";
 
 /*
- * THE LEVELS WITH PORTALS (Tsunagi 1.5.0, 2026-10-05). The owner asked "does Tsunagi have warps where you enter one side
- * and leave another?": it has wrap, which is the edges, and a portal is the same thing inside the board — two rings
- * alike, and a line that goes into one comes out of the other going the same way. A second set of levels, chosen by
- * "Portals" in the set-up's options, thirty-two a size. What is held here is that a person finds them, sees the two
- * rings, can ask where one goes (hover, or a tap), and solves a level by the drag a finger makes: by touch at a
- * phone's 390 and by mouse on a desk.
+ * THE LEVELS WITH PORTALS (Tsunagi 1.5.0, 2026-10-05). Tsunagi has wrap, which is the edges, and a portal is the same
+ * thing inside the board — two rings alike, and a line that goes into one comes out of the other going the same way. A
+ * second set of levels, chosen by "Portals" in the set-up's options, thirty-two a size. What is held here is that a
+ * person finds them, sees the two rings, can ask where one goes (hover, or a tap), and solves a level by the drag a
+ * finger makes: by touch at a phone's 390 and by mouse on a desk.
  *
  * The finger does not follow the line through a portal: it goes into the first ring, the line comes out of the
  * other by itself, and the finger is over the end of the line from then on (`dragFinger`). `tsunagiFinger.ts`

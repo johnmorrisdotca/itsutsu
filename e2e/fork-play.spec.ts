@@ -9,9 +9,8 @@ import { gamesMade } from "./tidy";
 const tidyAway = gamesMade();
 
 /**
- * PLAY FROM MOVE N, FOLLOWED ALL THE WAY. The owner, 2026-09-25: "Play from Move 5
- * button - not sure what it does - might not work well - needs some more
- * testing and might be Advanced Options perhaps at the bottom?"
+ * PLAY FROM MOVE N, FOLLOWED ALL THE WAY. The "Play from Move 5" button has to be
+ * clear about what it does, and is followed here to the end.
  *
  * `fork-visibility.spec.ts` says when it is offered. This says what it DOES,
  * by doing it the way a player would: scrub a finished game back to move 3,

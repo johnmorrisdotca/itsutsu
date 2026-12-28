@@ -13,11 +13,8 @@ import { BoardMasthead } from "./BoardMasthead";
 import type { BoardStory } from "./board.types";
 
 /**
- * ANY BOARD, OPENED ON ITS OWN. The owner, 2026-09-25, on /famous with one game's
- * board, scrubber and moves open among a page of cards: "we should be able to
- * mouse over the Container holding the Board, Scrubber, controls and there
- * should be a small button that allows us to Make only that Board/Controls a
- * Modal to view without distractions."
+ * ANY BOARD, OPENED ON ITS OWN. A small button on the board and its controls,
+ * shown on hover, opens just those as a modal to view without distractions.
  *
  * A small ⤢ in the box's corner, shown on hover (and always on a phone, which
  * has no hover), makes THIS box the modal: the same elements, fixed over the

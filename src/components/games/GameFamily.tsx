@@ -15,11 +15,11 @@ import { ALSO_LISTED_IN } from "@/lib/gomoku/familyShelves";
 /**
  * The other games in this game's family, on the game's own page.
  *
- * The last of the seven errands the owner listed on /rules/connect-six, and the one
- * that had nowhere to go: "Decide that this game isn't one I want to play, but
- * the Variant it mentions is." A rules page told you what Connect6 was and
- * offered you a board; if the answer was no, the page was a dead end and the
- * way on was the browser's back button.
+ * The last of seven errands on /rules/connect-six, and the one that had nowhere to
+ * go: "Decide that this game isn't one I want to play, but the Variant it mentions
+ * is." A rules page told you what Connect6 was and offered you a board; if the
+ * answer was no, the page was a dead end and the way on was the browser's back
+ * button.
  *
  * The code for it already existed twice — on /games/<slug>, under the board,
  * and on /champions/<slug>, under the ladder. The page every game name on this

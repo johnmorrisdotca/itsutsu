@@ -11,9 +11,8 @@ import { ready } from "./support";
 /**
  * A MEMBER'S FINISHED CROSSWORDS, AS ONE WALLPAPER.
  *
- * The owner, 2026-09-28: "every single game you play is saved and so you can have a
- * history of all the nice cool maps that you made… a wallpaper of all the cool
- * games you've played, similar to the other games where you have wallpapers."
+ * Every game played is saved, so there is a history of the maps made and a
+ * wallpaper of the games played, as other games have.
  *
  * Driven as a member would: the Kumimoji record, the press, the picture, the
  * other shape, the download — and read back from the file what was saved.

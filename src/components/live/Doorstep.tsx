@@ -19,12 +19,8 @@ import type { RulesDraft } from "./rulesDraft";
 /**
  * THE DOORSTEP. The page between the set-up screen's Continue and the board.
  *
- * The owner, having asked for it more times than anybody should have to: "I still DO
- * NOT, after asking many times, see a secondary page, after pressing Start the
- * game… we go straight to the game rather than the Doorstep screen which
- * confirms settings. We do not want to see that Game board with all the settings
- * on the side… show the settings before the board, as the board means we're
- * playing!!!!"
+ * Pressing Start goes to the Doorstep, which confirms the settings before any board
+ * is shown: a board means a game is being played.
  *
  * WHY THE EARLIER ANSWERS MISSED, since it is worth not repeating. "Settle the
  * rules before the game exists" was read as ONE screen, and the setup screen at

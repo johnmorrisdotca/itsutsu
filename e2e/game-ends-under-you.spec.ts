@@ -18,11 +18,10 @@ const tidyAway = gamesMade();
 /**
  * What a game does when it ends while you are sitting in front of it.
  *
- * The owner lost a game of Tournament Gomoku to the computer player Kyu and asked
- * "where's the rematch button and all the other things we should have in the
- * game page?" There was none — and the reason was not the rematch. A match has
- * one address in two presentations, and the SERVER picks between them from the
- * status when the page is rendered. Nothing ever told it to look again.
+ * A game lost to the computer player Kyu showed no rematch button and none of the
+ * rest of the game page. There was none — and the reason was not the rematch. A
+ * match has one address in two presentations, and the SERVER picks between them
+ * from the status when the page is rendered. Nothing ever told it to look again.
  *
  * So the board settled and the result banner read correctly, while everything
  * AROUND the board stayed as it had been drawn for a game in play: no rematch,

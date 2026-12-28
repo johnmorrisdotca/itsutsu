@@ -1,10 +1,10 @@
 import { expect, type Page } from "@playwright/test";
 
 /**
- * A SOLVED BIG BOARD IS STILL A MAP. The owner, 2026-10-06, on a phone, with a solved Meikyuu maze he could neither zoom nor move: the
- * boards looked at through the shared box (`TsunagiViewport`) must keep their pad, the wheel and two fingers once the puzzle says
- * "Solved". `name` is the box's name (`tsunagi`, `mahjong`, `picture`, `bridges`, `jirai`, `numbers`); the box's own `data-zoom` is what
- * is read, so it is the view and not a picture of it that is checked.
+ * A SOLVED BIG BOARD IS STILL A MAP. A solved Meikyuu maze on a phone could once neither zoom nor move, so the boards
+ * looked at through the shared box (`TsunagiViewport`) must keep their pad, the wheel and two fingers once the puzzle
+ * says "Solved". `name` is the box's name (`tsunagi`, `mahjong`, `picture`, `bridges`, `jirai`, `numbers`); the box's
+ * own `data-zoom` is what is read, so it is the view and not a picture of it that is checked.
  *
  * THE WIN'S COVER COMES FIRST. A solve made on the page lays its cover over the board and the pad under it (`WinCover`): a flash that
  * takes no press for 700 ms, then a card that takes every one, the wheel included. A reader presses See the board before moving the

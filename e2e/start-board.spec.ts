@@ -100,8 +100,7 @@ test.describe("choosing the board before the game exists", () => {
      * anybody — and since 0.158.7 the board is SHOWN rather than hidden, as one
      * block, checked like any chosen board. This case used to assert the
      * absence, which was the right claim when a one-option picker hid itself
-     * and is the wrong one now: the owner's words were "the Reversi games don't
-     * even have a board size… they should!"
+     * and is the wrong one now: a Reversi game should show its board size.
      *
      * The two halves are separate assertions because they are separate facts:
      * the board is stated, and it is the only one.
@@ -114,8 +113,8 @@ test.describe("choosing the board before the game exists", () => {
 
   test("draws every board block as the big number, one board or three, there and back", async ({ page }) => {
     /*
-     * The owner: "Remember I don't want the 9x9 size under every board... i want
-     * consistency. Like checkers, just the big number now. easier to read"
+     * No small "9x9" under every board: consistently just the big number, as in
+     * checkers, which is easier to read.
      *
      * Every block — Reversi's one, Domino Five's three — is the big numbered
      * picture and the board's name, with no "N×N" line under it, and every

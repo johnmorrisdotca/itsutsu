@@ -10,14 +10,13 @@ import { gamesMade, namesPlayedUnder } from "./tidy";
 /**
  * EVERY PAGE IS ONE WIDTH, AND ITS TEXT RUNS THAT WIDTH.
  *
- * The owner, 2026-09-24: "We can't have pages be one width on one page, and then
- * change width in other pages. It needs to be consistent." He had watched the
- * header jump sideways between the games list and the players list for
- * months, and text stop at half the page on the games list and the XP page,
- * and nothing caught either. This visits every route the site has at a desk's
- * width and measures what was drawn: the left and right edge of everything
- * under the masthead, and any wrapped paragraph held short of its box by a
- * `max-width` (see `pageWidth.ts` for exactly what is measured).
+ * Page width has to be the same from page to page. The header had jumped
+ * sideways between the games list and the players list for months, and text had
+ * stopped at half the page on the games list and the XP page, and nothing caught
+ * either. This visits every route the site has at a desk's width and measures
+ * what was drawn: the left and right edge of everything under the masthead, and
+ * any wrapped paragraph held short of its box by a `max-width` (see
+ * `pageWidth.ts` for exactly what is measured).
  *
  * A FAILURE NAMES THE PAGE, THE WIDTHS AND THE ELEMENT, so it can be fixed
  * from the report. The frame is `PAGE_WIDTH` in `src/components/layout/pageWidth.constants.ts`

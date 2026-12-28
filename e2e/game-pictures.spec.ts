@@ -12,11 +12,8 @@ import { removeGames } from "./tidy";
 /**
  * A game named in a list shows its picture, and a family's icon is one size.
  *
- * The owner, 2026-09-14: "Looks like we aren't showing the icons for all the variant
- * games in a family! Why is this when we do it in the other page. The size for
- * the Top Level Family size is better to be larger too, and should be
- * consistent between some pages. Strange how we don't see icons in the Player
- * pages, etc... that's a BUG too."
+ * Every variant in a family shows its icon on every page, the player pages included;
+ * the top-level family's picture is the larger size, consistently between pages.
  *
  * `gamePictures.coverage.test.ts` holds the source to the rule; this holds the
  * rendered page to it, the way a reader meets it: a family opened by clicking
@@ -26,15 +23,14 @@ import { removeGames } from "./tidy";
  */
 
 /**
- * The site's two picture sizes, as the browser draws them. The owner, 2026-09-15:
- * "from multiple icon sizes to exactly two, regular and large" — regular the
- * set-up page's board tile, large "exactly DOUBLE the regular size, for
- * symmetry". `PICTURE_PX` holds them; they are written out here so this
+ * The site's two picture sizes, as the browser draws them. There are exactly two,
+ * regular (the set-up page's board tile) and large, exactly double the regular
+ * for symmetry. `PICTURE_PX` holds them; they are written out here so this
  * measures the page rather than agreeing with the constant.
  */
 const REGULAR_PX = 70;
 const LARGE_PX = REGULAR_PX * 2;
-/** And for a table, a ledger or a row of a list — the owner: "Tables keep small pictures". */
+/** And for a table, a ledger or a row of a list, the picture stays small. */
 const SMALL_PX = REGULAR_PX / 2;
 
 /** Scrolled to, because the boards load lazily, and then asked whether the browser drew it. */

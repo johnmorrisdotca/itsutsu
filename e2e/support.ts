@@ -289,11 +289,10 @@ export async function startAndBegin(page: Page) {
 /**
  * Opens the rules beside a board, which are folded.
  *
- * The panel is one line plus a disclosure now. It was a form for a game nobody
- * had answered and a column of nine labelled rows for everybody else, and the owner's
- * word for that was "that Game board with all the settings on the side" — the
- * rules are agreed on the doorstep before the game is written, so the board says
- * what they are and does not lay them all out.
+ * The panel is one line plus a disclosure now. It was a form for a game nobody had
+ * answered and a column of nine labelled rows for everybody else, crowding the board
+ * with settings — the rules are agreed on the doorstep before the game is written, so
+ * the board says what they are and does not lay them all out.
  *
  * A spec that wants one of those rows opens the drawer, the way a reader does.
  * Its own helper rather than `openMoreSettings`, because that one waits on a

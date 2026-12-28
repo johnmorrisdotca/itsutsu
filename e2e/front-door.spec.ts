@@ -16,9 +16,8 @@ import { expect, test } from "@playwright/test";
 test.describe("the front door", () => {
   /*
    * THE HERO DOES NOT REPEAT THE HEADER. It carried Play, New game and Games
-   * under a header offering My games, New game and Games; the owner, 2026-09-29:
-   * "Home page seems to have redundant buttons?", then "remove dedenant.
-   * redesign it slightly yes." The hero keeps what only it leads to.
+   * under a header offering My games, New game and Games, which made redundant
+   * buttons. The hero keeps what only it leads to.
    */
   test("offers only what the header does not: the guides and a member's feed", async ({ page }) => {
     await page.goto("/");

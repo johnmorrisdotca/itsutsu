@@ -12,13 +12,10 @@ import type { SquareGuide, TurnGuide } from "./board.types";
  * What the board shows a player about their own turn, or null when it shows
  * nothing.
  *
- * The owner, on a Checkers board with a capture on offer: "there's no indicator that
- * my leading black should jump… for a forced play, the others are
- * non-selectable and even greyed out/dimmer ever so slightly." And then, on
- * Othello: "when there's only 1 possible move, or two, we might as well
- * highlight the moves and dim the ones that aren't possible. It's not cheating
- * or helping the player. it's just making game play faster since that's all
- * they can do."
+ * On a Checkers board with a forced capture, the piece that must jump is marked and
+ * the others are slightly dimmed. On Othello, with only one or two possible moves,
+ * those are highlighted and the rest dimmed. This helps no player: it only makes
+ * play faster.
  *
  * So two cases, and both read the engine's own answer (`turnChoices`) — nothing
  * here decides what is legal:

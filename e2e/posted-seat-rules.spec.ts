@@ -19,12 +19,11 @@ let made = 0;
  * the one he named — who the opponent is, what board it is on, how far along the
  * game is, is a matrix, and no cell of it should ever produce a hard crash.
  *
- * WHAT HAS CHANGED SINCE, AND WHY THIS FILE READS DIFFERENTLY NOW. These cases
- * used to walk that matrix by clicking the panel's own controls. There are none:
- * every game is agreed on the doorstep before it is written, and a board does not
- * re-offer its rules — the same sentence of the owner's that asked for the doorstep
- * asked for this ("we do not want to see that Game board with all the settings on
- * the side"). So the panel is a statement at every stage, including this one.
+ * WHAT HAS CHANGED SINCE, AND WHY THIS FILE READS DIFFERENTLY NOW. These cases used
+ * to walk that matrix by clicking the panel's own controls. There are none: every
+ * game is agreed on the doorstep before it is written, and a board does not
+ * re-offer its rules — a board does not show all the settings beside it. So the
+ * panel is a statement at every stage, including this one.
  *
  * The cases are kept rather than deleted, because the two things they really
  * guarded still need guarding and neither is about a select:

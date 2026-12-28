@@ -73,11 +73,11 @@ function gameCopy(variant: CatalogueFamily["games"][number]["variant"], locale: 
  * whole lobby to render none of it.
  *
  * The FIGURES are the same ones a member reads, from the same five reads —
- * the owner's "see some stuff" is what a stranger is here for, and a count of
- * finished games names nobody. Printing `0` here regardless of the real number
- * was once the falsest possible answer: production held 116 finished games,
- * and a stranger was told none of it had ever been played, on the one page
- * whose whole job is to invite them in.
+ * seeing some stuff is what a stranger is here for, and a count of finished
+ * games names nobody. Printing `0` here regardless of the real number was once
+ * the falsest possible answer: production held 116 finished games, and a
+ * stranger was told none of it had ever been played, on the one page whose
+ * whole job is to invite them in.
  *
  * The PEOPLE are not, and `forReader(…, false)` is where that is decided,
  * once, inside `strangerCatalogueStats`: no top player's name, no last game's

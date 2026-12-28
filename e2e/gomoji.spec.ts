@@ -75,7 +75,7 @@ test.describe("the word puzzle", () => {
   test.describe("on a phone, where the letter keys show under the grid", () => {
     test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
     test("the clock starts at the first letter tapped, not at the first guess sent", async ({ page }) => {
-      // The owner, on an iPhone mid-word: "clock doesn't start on iPhone with keyboard use."
+      // Typing on an iPhone's keyboard starts the clock.
       await page.goto(`${AT}/play?size=5&level=${LEVEL}&seed=${freshPuzzleSeed()}`);
       await ready(page, "puzzle-play");
       await expect(page.getByTestId("puzzle-pause")).toBeDisabled();
@@ -260,7 +260,7 @@ test.describe("the word puzzle", () => {
   });
 
   test("a letter already found green is green again as it is typed in that place, and nowhere else", async ({ page }) => {
-    // The owner, 2026-09-26: "if a letter is known green, placing that letter in the same column should start off green".
+    // A letter known to be green starts off green when placed in that column.
     const seed = freshPuzzleSeed();
     await page.goto(`${AT}/play?size=5&level=${LEVEL}&seed=${seed}`);
     await ready(page, "puzzle-play");
@@ -318,7 +318,7 @@ test.describe("the word puzzle", () => {
   });
 
   test("easy eight guesses, medium seven, hard six, at every length, on a board eight rows tall", async ({ page }) => {
-    // The owner, 2026-09-28: "make sure that the easiest ones to the hardest go from most rows to the least" — and the same at every length.
+    // The easiest level has the most rows and the hardest the fewest, at every length.
     for (const size of [4, 5, 6]) {
       for (const [level, guesses] of [["easy", 8], ["medium", 7], ["hard", 6]] as const) {
         expect(guessesFor(KIND, size, level, 0)).toBe(guesses);

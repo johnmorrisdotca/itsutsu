@@ -20,13 +20,11 @@ const SHOWN_MOST_PX = 1600;
  * shape's size, and does the rest in the browser — the shape, the drawing,
  * the download — asking the site for nothing.
  *
- * TWO WAYS OF BEING THERE. `auto` draws the picture by itself, at the size it
- * is shown, the moment it mounts and again whenever `redraw` changes — the owner,
- * 2026-09-23: "can't we already have it made every move… After I refresh, I
- * lost the image… so that they can always see it?" A refresh redraws it from
- * what the page already holds, so there is nothing to lose and nothing to
- * store. The full screen's worth, which is the costly one, is made only when
- * Download is pressed.
+ * TWO WAYS OF BEING THERE. `auto` draws the picture by itself, at the size it is
+ * shown, the moment it mounts and again whenever `redraw` changes — so it is
+ * there at every move and can always be seen. A refresh redraws it from what the
+ * page already holds, so there is nothing to lose and nothing to store. The full
+ * screen's worth, which is the costly one, is made only when Download is pressed.
  *
  * Without `auto` — the famous games' gallery, where a page holds a dozen long
  * Go games and drawing them all on arrival would be work nobody asked for —
@@ -172,9 +170,9 @@ export function MosaicPanel({
   return (
     <div className="flex flex-col gap-3">
       {/*
-        The picture first, in the middle of the window, and what to change about
-        it underneath — the owner, 2026-09-26: "Move the image to the middle of the
-        Modal. Move the landscape, portrait and download buttons below the image."
+        The picture first, in the middle of the window, and what to change about it
+        underneath, with the landscape, portrait and download buttons below the
+        image.
       */}
       {shown !== null ? (
         <button type="button" onClick={() => setFull(true)} className="mx-auto cursor-zoom-in rounded-lg focus-visible:ring-2 focus-visible:ring-moss focus-visible:outline-none" aria-label={words.fullScreen} data-testid="mosaic-picture-press">

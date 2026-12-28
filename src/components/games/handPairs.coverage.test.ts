@@ -9,14 +9,14 @@ import { code } from "./sourceScan";
  * A word and its kanji is ONE line in the reader's language, and it is drawn by
  * the components that know the rule.
  *
- * About two hundred places wrote "English 漢字" by hand: the English, a space,
- * and a `font-mincho` span holding the kanji. It was harmless while the site
- * had one language and became the whole fault the day it had two. A reader of
- * Japanese was shown the Japanese of the sentence AND the kanji beside it, the
- * same word said twice, and a reader of English was shown kanji where a
- * component would have chosen. AGENTS.md already says a label is one language
- * on one line (`OneName`); this is the gate that holds the rest to it
- * (ENJA-03, the owner, 2026-10-06: "every word on the site in English and Japanese").
+ * About two hundred places wrote "English 漢字" by hand: the English, a space, and a
+ * `font-mincho` span holding the kanji. It was harmless while the site had one
+ * language and became the whole fault the day it had two. A reader of Japanese was
+ * shown the Japanese of the sentence AND the kanji beside it, the same word said
+ * twice, and a reader of English was shown kanji where a component would have chosen.
+ * AGENTS.md already says a label is one language on one line (`OneName`); this is the
+ * gate that holds the rest to it (ENJA-03: every word on the site in English and
+ * Japanese).
  *
  * The rule is read from the source, like `gamePictures.coverage.test.ts`
  * beside it. A `font-mincho` span in a page or a component fails unless:

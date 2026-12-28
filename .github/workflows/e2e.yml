@@ -28,12 +28,11 @@ jobs:
     runs-on: ubuntu-latest
     # FOUR SHARDS, EACH ON ONE WORKER AGAINST ITS OWN DATABASE.
     #
-    # The suite is 176 spec files, about eight hundred cases, and it ran on
-    # ONE worker for a reason that still holds: every spec shares one database
-    # and parallel workers corrupt each other's fixtures (playwright.config.ts
-    # sets `workers: 1`, and says why). On a cold runner that was about fifty
-    # minutes a run, and the owner, waiting on one: "can we not increase the speed
-    # of these tests?"
+    # The suite is 176 spec files, about eight hundred cases, and it ran on ONE
+    # worker for a reason that still holds: every spec shares one database and
+    # parallel workers corrupt each other's fixtures (playwright.config.ts sets
+    # `workers: 1`, and says why). On a cold runner that was about fifty minutes a
+    # run, too long to wait on.
     #
     # Sharding is the answer that changes nothing about that rule. Each shard
     # is a job of its own — its own runner, its OWN service container below,

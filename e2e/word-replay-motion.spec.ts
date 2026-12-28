@@ -9,9 +9,9 @@ import { loadEveryWordList } from "./wordLists";
 test.beforeAll(loadEveryWordList);
 
 /**
- * A FINISHED WORD'S REPLAY LETS EACH STEP'S LETTERS ARRIVE. The owner, 2026-10-02:
- * when a step reveals a word, "quickly animate each of the N letters… quite
- * fast", and "going forwards vs backwards would reverse the animations too".
+ * A FINISHED WORD'S REPLAY LETS EACH STEP'S LETTERS ARRIVE. When a step reveals a
+ * word, each of its letters animates quickly, and going backwards reverses the
+ * animation.
  *
  * The case solves its own word (a miss, then the answer) and drives the
  * replay's buttons and scrubber as a reader does; it reloads nowhere. A

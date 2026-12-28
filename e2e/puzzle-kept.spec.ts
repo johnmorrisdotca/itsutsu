@@ -8,11 +8,11 @@ import { freshPuzzleSeed, ready } from "./support";
 /**
  * AN UNFINISHED PUZZLE IS KEPT, AND WAITS IN MY GAMES.
  *
- * The owner, 2026-09-24: "I started Numbers game, paused it, then clicked away...
- * why is it not showing up in my current games list?" This does exactly that —
- * a number, Pause, and a link in the site's own header — and then finds it on
- * /play, opens it where it was left, and finishes it, after which it is gone.
- * Each run uses a seed of its own, so a row another run kept is not this one.
+ * A game started, paused and left has to show in the current games list. This
+ * does that: a number, Pause, and a link in the site's own header — and then
+ * finds it on /play, opens it where it was left, and finishes it, after which it
+ * is gone. Each run uses a seed of its own, so a row another run kept is not this
+ * one.
  */
 const SIZE = 4;
 const LEVEL = "easy";

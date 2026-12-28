@@ -9,10 +9,10 @@ import { ALL_BOARD_SIZES, BOARD_SIZE_DISPLAY } from "@/lib/gomoku/gomoku.constan
 /**
  * EVERY BOARD BLOCK IS THE BIG NUMBER, AND NO SIZE LINE UNDER IT.
  *
- * The owner first asked "why do we show the size below icons in some places and
- * not others????" — Checkers' lone block was a big numbered board and its
- * name, Domino Five's blocks were a smaller board, "13×13" and a name. The
- * first answer put the "13×13" line under every block. He came back:
+ * The size once showed below icons in some places and not others: Checkers'
+ * lone block was a big numbered board and its name, Domino Five's blocks were a
+ * smaller board, "13×13" and a name. The first answer put the "13×13" line
+ * under every block. Then:
  *
  *   "Remember I don't want the 9x9 size under every board... i want
  *   consistency. Like checkers, just the big number now. easier to read"

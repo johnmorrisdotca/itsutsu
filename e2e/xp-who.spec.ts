@@ -7,11 +7,11 @@ import { removeXpMembers, seedProgram, seedXpMember, type SeededXpMember } from 
 /**
  * PEOPLE, COMPUTERS, EVERYONE — ON THE XP BOARD AND ON A RUNG.
  *
- * The programs stand on the ladder like anyone now, and the owner's answer to a
- * board that mixes the two: "filters are the way to go." The chips are the
- * players page's own, and every case here CLICKS them, the way a reader does;
- * nothing sets the address by hand except an arrival, which is how a known
- * starting state is reached, and nothing reloads.
+ * The programs stand on the ladder like anyone now, and filters are how a board
+ * that mixes the two is read. The chips are the players page's own, and every
+ * case here CLICKS them, the way a reader does; nothing sets the address by
+ * hand except an arrival, which is how a known starting state is reached, and
+ * nothing reloads.
  *
  * Two rows of its own, both above anything a development database holds —
  * the leaderboard spec seeds level 80 to be the top row, so 92 and 91 are the

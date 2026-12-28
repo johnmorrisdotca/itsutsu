@@ -8,10 +8,8 @@ import { PAGE_WIDTH } from "./Page";
 /**
  * ONE WIDTH FOR EVERY PAGE, AND TEXT THAT RUNS IT.
  *
- * The owner, 2026-09-24: "We can't have pages be one width on one page, and then
- * change width in other pages. It needs to be consistent." And, of text that
- * stops at half the page beside cards that run the whole of it: "it should be
- * full width, or there should be a reason for that."
+ * Pages are one width, the same from page to page. Text beside full-width cards
+ * runs the full width too, unless there is a reason not to.
  *
  * Both had been got wrong page by page for months, each for a reason that
  * made sense where it was written. `e2e/page-width.spec.ts` measures every

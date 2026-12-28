@@ -16,10 +16,8 @@ import { markOfOutcome } from "./resultMarks";
 /**
  * THE COVER OVER A FINISHED BOARD, the moment it is won.
  *
- * The owner, 2026-09-29, looking at a won Solitaire whose only sign of the win was
- * a panel beside the board: "If you win the game, there should be a Modal like
- * we see in Pause or whatever, that indicates you win." And: "Should apply to
- * most games."
+ * A win shows a modal, like Pause's, saying so, in most games, rather than only a
+ * panel beside the board.
  *
  * In Pause's place (`SolvePaused`), over the board and nothing else, so the
  * panel beside the board and the rest of the page stay usable; and in the

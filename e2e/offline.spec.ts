@@ -6,9 +6,8 @@ import { decodeCells } from "../src/lib/puzzles/puzzleCode";
 import { freshPuzzleSeed, playAt, ready } from "./support";
 
 /**
- * PLAYING WITH NO CONNECTION (public/sw.js). The owner, 2026-09-30: "Allow the
- * user to play certain games off-line", then "So the site needs an offline
- * mode."
+ * PLAYING WITH NO CONNECTION (public/sw.js). Certain games can be played
+ * off-line.
  *
  * Every other spec blocks the keeper (`playwright.config.ts`); this one lets
  * it run, opens a game once while online, and then takes the network away —

@@ -15,11 +15,9 @@ import { PUZZLE_DISPLAY } from "../src/lib/puzzles/puzzles.constants";
 import { freshPuzzleSeed, playSequence, ready } from "./support";
 
 /**
- * THE WIN, OVER THE BOARD IT WAS WON ON. The owner, 2026-09-29, at a won Solitaire
- * whose only sign of the win was a panel beside the board: "If you win the
- * game, there should be a Modal like we see in Pause or whatever, that
- * indicates you win." Then, at a solved Tsunagi: "we should 'flash' the
- * screen or something, to indicate the win."
+ * THE WIN, OVER THE BOARD IT WAS WON ON. Winning shows a modal like Pause's that
+ * says you win, and the screen flashes or otherwise marks it, rather than only a
+ * panel beside the board.
  *
  * So each case wins one kind of game the way a player does — a puzzle filled
  * in, a card game's last card played, a party table's last line drawn, a

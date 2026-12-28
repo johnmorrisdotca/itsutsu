@@ -20,13 +20,12 @@ export type PreviewRules = { variant: string; size: number; obstacles: string };
  * The board this game would be played on, drawn before anybody agrees to play it.
  *
  * ItsYourTurn has shown a sample board on its new-game screen since 1998, and
- * the owner, looking at it: "they show the board before creating the game.. we do
- * not". The set-up screen already names the game and draws its small mark, and
- * neither tells you what you are about to sit down at — and on this site that
- * is a bigger gap than on most, because forty-four games share one engine and
- * look nothing like each other. A hexagram, a 12×12 chequer, nineteen lines
- * crossing, a seven-column well with gravity: the rules text says all of it and
- * the picture says it faster.
+ * this site should too. The set-up screen already names the game and draws its
+ * small mark, and neither tells you what you are about to sit down at — and on
+ * this site that is a bigger gap than on most, because forty-four games share one
+ * engine and look nothing like each other. A hexagram, a 12×12 chequer, nineteen
+ * lines crossing, a seven-column well with gravity: the rules text says all of it
+ * and the picture says it faster.
  *
  * **It is built from the real settings, so it is the real board.** `createGame`
  * is the same function the game itself starts from, which is what stops this

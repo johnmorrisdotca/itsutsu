@@ -3,9 +3,8 @@ import { expect, test } from "@playwright/test";
 /**
  * The Everyone button, which did nothing.
  *
- * The owner found it: narrowed to People, clicking "Everyone 全員" left the page on
- * People. Not a dead button — a button asking for exactly the thing it was
- * offering to remove.
+ * Narrowed to People, clicking "Everyone 全員" left the page on People. Not a dead
+ * button — a button asking for exactly the thing it was offering to remove.
  *
  * A bare /players means "however I last asked", because the narrowing is
  * remembered — in a cookie then, on the account now. The bar wrote its links

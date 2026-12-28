@@ -9,8 +9,7 @@ import { gamesMade } from "./tidy";
 const tidyAway = gamesMade();
 
 /**
- * A STARRED GAME GOES TO THE TOP. The owner, 2026-09-25: "ability to favourite your
- * game, it moves to the top".
+ * A STARRED GAME GOES TO THE TOP. Favouriting a game moves it to the top.
  *
  * Two finished games of the member's own; the OLDER one is starred on its own
  * page, and the Completed tab then lists it first, in the Starred panel above

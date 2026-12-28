@@ -107,10 +107,9 @@ test.describe("a game's page answers the whole errand", () => {
     );
 
     /*
-     * THE TABLE IS ALWAYS DRAWN NOW, full or empty. It used to be replaced by
-     * a sentence when nobody had a standing, and the owner overruled that: "empty
-     * tables are fine! show the table. Show nothing has been played yet... and
-     * that's a change to have a link saying - be the first to play!" So the
+     * THE TABLE IS ALWAYS DRAWN NOW, full or empty. It used to be replaced by a
+     * sentence when nobody had a standing, but an empty table is shown, saying
+     * nothing has been played yet with a link to be the first to play. So the
      * headings are the thing to assert, and what is under them is what varies.
      */
     const table = ladder.getByTestId("ladder-side-view");

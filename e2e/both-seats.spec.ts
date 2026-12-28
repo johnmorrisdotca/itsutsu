@@ -75,10 +75,10 @@ test.describe("answering your own posted seat", () => {
 
   test("does not offer the poster their own seat on the board", async ({ page }) => {
     /*
-     * The half the refusal did not cover, and the one the owner saw: the server
-     * said no, and the lobby went on saying "Sit down with" the owner on
-     * the owner's own screen, against a seat he had posted himself. An offer the
-     * site will then reject is worse than no offer.
+     * The half the refusal did not cover, and the one that showed: the server
+     * said no, and the lobby went on saying "Sit down with" the owner on the
+     * screen of the person who had posted that very seat. An offer the site will
+     * then reject is worse than no offer.
      *
      * It had been excluded by the browser's seat cookies, which is the wrong
      * key — a seat belongs to the account on every device — so a seat posted

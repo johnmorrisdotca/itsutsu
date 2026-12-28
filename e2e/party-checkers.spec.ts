@@ -7,9 +7,8 @@ import { ready } from "./support";
 /**
  * CHINESE CHECKERS FOR A TABLE, PASSED ROUND ONE DEVICE, AND THE PARTY SHELF.
  *
- * The owner, 2026-09-28: "the Chinese checkers is a game for six people I believe
- * and we should also allow people to play that in a pass and play sort of
- * way", and "That's probably a new category, party games".
+ * Chinese checkers is a game for six, so it can be played pass and play, under
+ * party games.
  *
  * Driven as a table would drive it: from the game's own page, by pressing the
  * way in, choosing how many are playing, then tapping a piece and where it

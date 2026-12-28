@@ -456,11 +456,10 @@ test.describe("Kumimoji", () => {
   });
 
   /*
-   * THE TABLE IS A BOARD TO ITS EDGES, AND THE PAD MOVES IT. The owner, 2026-09-26:
-   * the table was "a Gomoku board of dots" on a pale ground that showed when
-   * it was panned or zoomed out; he wants the Reversi board by default, Gomoku
-   * as a choice, the board filling the view at any pan or zoom, and buttons to
-   * move and zoom it beside Fit.
+   * THE TABLE IS A BOARD TO ITS EDGES, AND THE PAD MOVES IT. A pale ground must not
+   * show when the table is panned or zoomed out: the Reversi board is the default,
+   * Gomoku as a choice, the board fills the view at any pan or zoom, and buttons to
+   * move and zoom it sit beside Fit.
    */
   test("the table is a Reversi board to its edges, Gomoku by choice, and the pad beside Fit moves and zooms it", async ({ page }) => {
     const { seed, word } = classicGame(freshPuzzleSeed());

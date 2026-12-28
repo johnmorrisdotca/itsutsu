@@ -111,13 +111,11 @@ export default async function Home() {
           )}
         </p>
         {/*
-          ONLY WHAT THE HEADER DOES NOT ALREADY OFFER. The hero carried Play,
-          New game and Games, the same three places as the header right above
-          it; the owner, 2026-09-29: "Home page seems to have redundant buttons?",
-          then "remove dedenant. redesign it slightly yes." What is left is what
-          only this page leads to: the door for somebody outside, the guides,
-          and a member's own feed. The games themselves are the families just
-          below.
+          ONLY WHAT THE HEADER DOES NOT ALREADY OFFER. The hero carried Play, New
+          game and Games, the same three places as the header right above it,
+          which made redundant buttons. What is left is what only this page leads
+          to: the door for somebody outside, the guides, and a member's own feed.
+          The games themselves are the families just below.
         */}
         <div className="flex flex-wrap justify-center gap-3" data-testid="front-door-ways">
           {reader.signedIn ? null : (

@@ -12,11 +12,8 @@ import { code, insideControl, namesPrinted } from "./sourceScan";
 /**
  * A game named in a list shows its picture, and every picture is one of three sizes.
  *
- * The owner, 2026-09-14, on /games and a player's page: "Looks like we aren't showing
- * the icons for all the variant games in a family! Why is this when we do it in
- * the other page. The size for the Top Level Family size is better to be larger
- * too, and should be consistent between some pages. Strange how we don't see
- * icons in the Player pages, etc... that's a BUG too."
+ * Every variant in a family shows its icon on every page, /games and player pages
+ * included, and the top-level family's picture is larger, consistently between pages.
  *
  * It is the dead-end rule's shape again. 0.137.0 put a board beside every game
  * in the lists that existed that night — /play, the record, the open seats, the
@@ -31,12 +28,11 @@ import { code, insideControl, namesPrinted } from "./sourceScan";
  *  - a game's name — through `GameName`, or printed by hand as a game's label —
  *    has no `<GameThumb` near it, and is not named below as a heading or a
  *    sentence;
- *  - any picture — a game's, a family's, a board's, an opening's, an
- *    opponent's stone, a rated tile's icon — is drawn at a size that is not
- *    "small", "regular" or "large", or small stops being exactly half of
- *    regular, or large exactly twice it. The owner, 2026-09-15: from multiple icon
- *    sizes to exactly two, the large one "exactly DOUBLE the regular size, for
- *    symmetry" — and then "Tables keep small pictures";
+ * - any picture — a game's, a family's, a board's, an opening's, an opponent's
+ * stone, a rated tile's icon — is drawn at a size that is not "small", "regular"
+ * or "large", or small stops being exactly half of regular, or large exactly twice
+ * it. The large one is exactly double the regular, for symmetry, and tables keep
+ * small pictures;
  *  - a surface draws a picture at a size other than the one its file is
  *    classified for in `SURFACE_SIZES`: small in a table, a ledger or a row of
  *    a list; regular on the set-up tiles, the catalogue's cards and a game
@@ -251,8 +247,7 @@ function sourcesUnder(dir: string): { path: string; source: string }[] {
 /**
  * WHICH SIZE EACH SURFACE DRAWS, by file and by the component drawn in it.
  *
- * The owner, 2026-09-15, of tables whose rows had grown to hold a regular picture:
- * "Tables keep small pictures". So:
+ * Tables keep small pictures, or their rows grow to hold a regular one. So:
  *
  *  - SMALL for a table, a ledger or a row in a list — a picture beside text in
  *    a row, where the row's height belongs to the text;

@@ -18,13 +18,10 @@ import { useCardCatchesUp, useResultCard } from "./useResultCard";
 /**
  * THE RESULT, OVER THE BOARD IT WAS PLAYED ON.
  *
- * The owner, with a finished Mini Reversi board in front of him and nothing on it
- * saying who had won: "the board sometimes it's not that obvious... like if there
- * were no more moves and you won... actually an overlay or banner or modal over
- * the game might be nice... where they just click OK or some game play options
- * like rematch right there... rather than having to hunt for it in the page. …
- * and they can just close it to enjoy the win screen to screenshot it without the
- * indicator."
+ * A finished board does not always make it plain who won, for instance when there
+ * are no more moves. An overlay over the game says so, with options such as
+ * rematch so nobody has to hunt for them, and it can be closed to screenshot the
+ * win without it.
  *
  * So: a card anchored over the lower part of the board, on a light wash that
  * leaves the final position readable behind it. It says who won and why, the

@@ -9,11 +9,11 @@ import type { TrailStep } from "./games.types";
 const STEP = "underline-offset-2 hover:underline";
 
 /**
- * THE TRAIL ABOVE EVERY PAGE UNDER A GAME: Games / the game / … The owner,
- * 2026-09-25, reading "Games / Gomoji Mot" on a game's page and then
- * "Gomoji Mot / Set up" and "Gomoji Mot / Set up / Play" under it: the root
- * was lost one step down. Each page wrote its own trail, and most began at the
- * game, so the way back to the catalogue went missing on every page but two.
+ * THE TRAIL ABOVE EVERY PAGE UNDER A GAME: Games / the game / … A game's page
+ * read "Games / Gomoji Mot" while "Gomoji Mot / Set up" and "Gomoji Mot / Set
+ * up / Play" under it lost the root one step down. Each page wrote its own
+ * trail, and most began at the game, so the way back to the catalogue went
+ * missing on every page but two.
  *
  * So it is drawn here, once, for games and puzzles alike. It always opens with
  * Games, which is also the one way onward a stranger can follow from a page

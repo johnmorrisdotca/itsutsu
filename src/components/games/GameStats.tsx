@@ -23,10 +23,8 @@ import type { FamilyStatsLineProps, GameStatsStripProps } from "./games.types";
 /**
  * WHAT HAS BEEN PLAYED OF A GAME, UNDER ITS NAME, IN EVERY VIEW OF /games.
  *
- * The owner, on the index: "we see there are 2 captures games in this family... but
- * don't see links to the leaderboards or extended stats. The Top Winner of
- * these leaderboards... Could say 'TOP PLAYER: SO AND SO with 12-0 record' -
- * something interesting."
+ * The index links each game's leaderboard and extended stats, and names the top
+ * player with their record.
  *
  * So each game carries a strip: how many games of it have been played, its top
  * player with their record on that ladder, when it was last played, and the

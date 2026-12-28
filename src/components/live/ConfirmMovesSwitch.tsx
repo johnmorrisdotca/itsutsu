@@ -6,10 +6,8 @@ import { MOVE_CONFIRM, type MoveConfirm } from "@/lib/preferences/turnFlow";
 /**
  * WHETHER A MOVE AGAINST THE COMPUTER WAITS FOR SUBMIT, SWITCHED ON THE BOARD.
  *
- * The owner, 2026-09-22, playing a computer: "if they are confident and don't want
- * the security of submitting a move and instead wanted it automatically
- * submitted on click then they should be allowed to go back to that model …
- * some users might want a real time experience."
+ * A confident player who does not want the safety of submitting a move can have it
+ * sent on the click, for play in real time.
  *
  * On the board rather than only in the settings, because the moment somebody
  * wants it is the moment they are playing, and a switch three pages away is one

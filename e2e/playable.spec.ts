@@ -8,9 +8,8 @@ const tidyAway = gamesMade();
 /**
  * Games that can actually be won, resigned and finished.
  *
- * The owner's words after playing his daughter: "Seems like you need some
- * playability tests." He was right, and two bugs got through for want of
- * them — both of which look like the site ignoring you.
+ * Playability tests. Two bugs got through for want of them — both of which look
+ * like the site ignoring you.
  *
  * A rematched game of noughts and crosses was UNWINNABLE: the rules asked for
  * five in a row on a three-by-three board. He put his winning move down and
@@ -118,10 +117,9 @@ test.describe("a game can be played to its end", () => {
 
   test("a game nobody could win is refused rather than written", async ({ request }) => {
     /*
-     * The owner's question after the bug: "Should there not be checks when a game
-     * starts about this sort of thing?" This is that check, asked of the
-     * door rather than of the function — a game that cannot be won is
-     * refused with a reason, not written and discovered six moves later.
+     * A check at the start of a game, asked of the door rather than of the
+     * function — a game that cannot be won is refused with a reason, not written
+     * and discovered six moves later.
      */
     const stamp = Date.now().toString(36);
     const refused = await request.post("/api/games/live", {

@@ -12,12 +12,10 @@ const tidyAway = gamesMade();
  * When the fork control is offered, on a finished game's replay and on a
  * live one's board.
  *
- * The owner, on a game he had just lost: "What is the point of the PLAY FROM MOVE
- * 26 button? Why do I want to play from the END where I lost??? ... It should
- * probably only show up when someone browses through their game history as
- * the game is going on... but not shown by a viewer as it forces another game
- * by the opponent." And earlier, the same complaint from the other direction:
- * "People think it's a rematch button."
+ * The "Play from move N" button makes no sense at the end of a lost game, and
+ * readers take it for a rematch button. It belongs to browsing back through the
+ * history of a game in progress, and is not for a viewer, since it forces another
+ * game on the opponent.
  *
  * Two rules follow, and both are tested here rather than assumed from the
  * predicate alone: a fork replays a position that could have gone

@@ -222,14 +222,14 @@ test.describe("how much of a record the page leads with", () => {
    *
    * THE COST THAT REMAINS, said here rather than found later. On a developer's
    * machine `/players/john-morris` is still the owner's real page: "here"
-   * counts his real games beside the seeded one, and for the length of a case
-   * his record shows one game he never played. It is unrated and written
+   * counts the real games beside the seeded one, and for the length of a case
+   * the record shows one game he never played. It is unrated and written
    * straight to the games table, so no ladder is recomputed from it and no
-   * Player or rating row moves. The assertions are made so that his history
+   * Player or rating row moves. The assertions are made so that this history
    * cannot decide them — the seeded game makes "here" at least one, and what
-   * narrowing takes away is the kept record however many games he has — where
-   * before, the first case passed on his local games rather than on any it
-   * made. The opponent's name is one only this file uses, so a run killed
+   * narrowing takes away is the kept record however many games there are —
+   * where before, the first case passed on the local games rather than on any
+   * it made. The opponent's name is one only this file uses, so a run killed
    * mid-case leaves a game the next run of this file clears before starting.
    */
   const LINKED_NAME = "John Morris";
@@ -338,15 +338,15 @@ test.describe("how much of a record the page leads with", () => {
       const noteBox = await note.boundingBox();
       /*
        * WHAT SITS BETWEEN, AND WHY THE NUMBER IS WHAT IT IS. The figures, then
-       * the standing the owner put under them (the level and XP block), then that
-       * standing's one link — "How this XP was earned", 0.197.0 — then the line
-       * saying every site is counted, then this warning. 200 held until the link
-       * arrived and measured 218.6 after it: the link is a 16px gap and a 16px
-       * line of small text, so the budget is 200 plus that one line. The link
-       * stays where it is, under the XP it explains; moved below this warning it
-       * would read as explaining the snapshot. Then the IP line arrived between
-       * the standing and that link — "0 IP", or what they have won and where it
-       * stands — and measured 254.6: a 16px gap and one line of it, so 40 more.
+       * the standing under them (the level and XP block), then that standing's
+       * one link — "How this XP was earned", 0.197.0 — then the line saying every
+       * site is counted, then this warning. 200 held until the link arrived and
+       * measured 218.6 after it: the link is a 16px gap and a 16px line of small
+       * text, so the budget is 200 plus that one line. The link stays where it
+       * is, under the XP it explains; moved below this warning it would read as
+       * explaining the snapshot. Then the IP line arrived between the standing
+       * and that link — "0 IP", or what they have won and where it stands — and
+       * measured 254.6: a 16px gap and one line of it, so 40 more.
        */
       expect(noteBox!.y - figuresBox!.y).toBeLessThan(200 + 32 + 40);
       /*

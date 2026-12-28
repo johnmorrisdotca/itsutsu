@@ -1,6 +1,5 @@
 /*
- * PLAYING WITH NO CONNECTION. The owner, 2026-09-30: "Allow the user to play
- * certain games off-line."
+ * PLAYING WITH NO CONNECTION. Certain games can be played off-line.
  *
  * Most of what is played here never asks the site anything once its page is
  * open: the practice board (both sides, or the computer, which thinks in the

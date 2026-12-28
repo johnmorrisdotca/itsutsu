@@ -10,11 +10,8 @@ import { gamesMade, namesPlayedUnder } from "./tidy";
 /**
  * WHEN A GAME ENDS, A CARD OVER THE BOARD SAYS WHO WON AND WHY.
  *
- * The owner, with a finished Mini Reversi board in front of him and nothing on it
- * saying who had won: "actually an overlay or banner or modal over the game might
- * be nice... where they just click OK or some game play options like rematch
- * right there... and they can just close it to enjoy the win screen to screenshot
- * it without the indicator."
+ * A finished board says who won in an overlay over the game, with options such as
+ * rematch, and it can be closed to screenshot the win without it.
  *
  * Tic-tac-toe, because it ends in five stones: black takes the top row. Every
  * stone is clicked by the player whose move it is, and each waits for the move to

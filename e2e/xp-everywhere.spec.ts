@@ -19,15 +19,14 @@ import { removeXpMembers, seedProgram, seedXpMember, type SeededXpMember } from 
  * IT BRINGS ITS OWN WORLD, INCLUDING A PROGRAM
  * ─────────────────────────────────────────────────────────────────────────
  *
- * One member standing on a known rung, one program, one name on the ladder
- * that nobody has claimed, and one standing at a game nobody else touches —
- * every row this asserts about is one it made. The program matters most: the
- * seven real ones are somebody else's rows, a development database may hold
- * none, and the claim about a program is that it stands on the ladder LIKE
- * ANYONE — its total in the cell and its rung beside its name, on every table
- * and on its own page. It read "–" for two releases; the owner, on the live site:
- * "i still don't see Levels for all equally and bots don't have XP". So the
- * program is seeded on a known rung, as the person is, and read the same way.
+ * One member standing on a known rung, one program, one name on the ladder that
+ * nobody has claimed, and one standing at a game nobody else touches — every row
+ * this asserts about is one it made. The program matters most: the seven real
+ * ones are somebody else's rows, a development database may hold none, and the
+ * claim about a program is that it stands on the ladder LIKE ANYONE — its total
+ * in the cell and its rung beside its name, on every table and on its own page.
+ * It read "–" for two releases. So the program is seeded on a known rung, as the
+ * person is, and read the same way.
  *
  * Every wait is on something PRESENT before anything is read: the row is
  * found by the id in the link on its name, so a figure is a statement about a
@@ -100,7 +99,7 @@ test.describe("XP on every stats table, and on a person's page", () => {
     await expect(bot, "the seeded program is not pinned to the first page").toHaveCount(1);
     await expect(mine.getByTestId("record-xp")).toHaveText(shown());
     await expect(mine.getByTestId("record-level")).toHaveAttribute("data-level", String(LEVEL));
-    // A program: its total and its rung, like anyone — the owner: "bots don't have XP" no longer.
+    // A program: its total and its rung, like anyone.
     await expect(bot.getByTestId("record-xp")).toHaveText(botShown());
     await expect(bot.getByTestId("record-level")).toHaveAttribute("data-level", String(PROGRAM_LEVEL));
 

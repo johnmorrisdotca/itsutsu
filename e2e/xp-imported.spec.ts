@@ -14,10 +14,8 @@ import { countScope } from "./support";
 /**
  * EVERYWHERE 通算 OR ITSUTSU ONLY 五 — ON THE XP BOARD AND ON A RUNG.
  *
- * The owner, 2026-09-14: people imported from other sites "should get that XP! but of
- * course, we will show filters, that show worldwide XP with a justification that
- * they have put in their time or mileage on other sites) and the Itsutsu only XP
- * as well".
+ * People imported from other sites get that XP, with filters showing worldwide XP,
+ * justified by the time they have put in elsewhere, and Itsutsu-only XP.
  *
  * IT BRINGS ITS OWN WORLD. A kept record whose whole total is credit imported
  * from another site, a person with the same kind of total earned here, and a

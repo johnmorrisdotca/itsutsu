@@ -8,11 +8,9 @@ import { suiteOperator } from "./operator";
 import { freshPuzzleSeed, ready } from "./support";
 
 /**
- * HOW A GAME ENDED, SAID PLAINLY AND MARKED. The owner, 2026-09-29, at a finished
- * Solitaire's page: "The box that talks about how it ended... that english is
- * also weird?", "let's show a checkmark for success/win/ an appropriate icon
- * for loss/fail/quit", and "bug: text wrapping for large numbers. Move 123 of
- * 131 but none for earler on".
+ * HOW A GAME ENDED, SAID PLAINLY AND MARKED. The box saying how a game ended uses
+ * plain English, a checkmark for a win and a fitting icon for a loss or quit, and
+ * large numbers ("Move 123 of 131") must not wrap.
  *
  * Each case brings its own solves, the operator's, and takes them away again.
  */

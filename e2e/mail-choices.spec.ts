@@ -6,10 +6,9 @@ import { ready } from "./support";
 import { removeMemberById, seedMember } from "./members";
 
 /**
- * WHAT A MEMBER HEARS ABOUT BY EMAIL, chosen where the owner asked for it: "on
- * signup and in profile". A row a kind under one switch for all of it, each at
- * its stated default until chosen — a finished game on, a your-turn off — and
- * kept on the account.
+ * WHAT A MEMBER HEARS ABOUT BY EMAIL, chosen on sign-up and in the profile. A
+ * row a kind under one switch for all of it, each at its stated default until
+ * chosen — a finished game on, a your-turn off — and kept on the account.
  *
  * It brings its own member, an adult with an address, signed in as nobody
  * else is, and reads what each press kept from that member's own row.

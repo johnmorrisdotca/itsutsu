@@ -59,8 +59,8 @@ const STALE_MS = 60 * 60 * 1000;
  * and the address is in a reserved example domain no real person can hold.
  * NEITHER MARK IS ENOUGH ALONE, and the stamp has proved it: the owner's real
  * row on this machine carries `invitedWith: "playwright"` — the suite used to
- * sign in as his address, and `ensureMember` stamps a row it makes — so the
- * stamp alone had every sweep here counting his games as the suite's. A
+ * sign in with that address, and `ensureMember` stamps a row it makes — so the
+ * stamp alone had every sweep here counting the owner's games as the suite's. A
  * computer player is refused outright as well.
  */
 const SUITE_MEMBER: Prisma.MemberWhereInput = {
@@ -338,9 +338,9 @@ export async function clearSeededMembers(): Promise<number> {
  *
  * **Never a key a member outside the suite also answers to.** `memberIdForName`
  * anchors a row to the first member whose name folds to its key, whoever that
- * is — so a spec that seeds a member called "John Morris" can put its own id on
- * the owner's rating row. A name held outside the suite breaks the tie toward
- * keeping the row.
+ * is — so a spec that seeds a member with the owner's name can put its own id
+ * on the owner's rating row. A name held outside the suite breaks the tie
+ * toward keeping the row.
  */
 export async function clearSeededRatings(): Promise<number> {
   process.loadEnvFile(".env");

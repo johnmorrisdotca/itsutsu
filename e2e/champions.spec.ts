@@ -83,10 +83,9 @@ test.describe("champions", () => {
   });
 
   /*
-   * The owner, 2026-09-24, on vint.ee's leaders page: "it's simple to read… I like
-   * that. and a drilldown page is simple too." Simple is what /champions opens
-   * on — Game, Leader, Rating and XP — and the full table is one press away and
-   * back again.
+   * The model is vint.ee's leaders page, easy to read with a simple drilldown.
+   * Simple is what /champions opens on — Game, Leader, Rating and XP — and the
+   * full table is one press away and back again.
    */
   test("opens simply, a line a game, and switches to the full table and back", async ({ page }) => {
     await page.goto("/champions");

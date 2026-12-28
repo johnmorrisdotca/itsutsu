@@ -16,11 +16,11 @@ import { removeXpMembers, seedXpMember, type SeededXpMember } from "./xpMembers"
  * ─────────────────────────────────────────────────────────────────────────
  *
  * Two members, written straight to `Member.xp` rather than driven through the
- * award path: one standing on a high rung, and one with NOTHING. The second is
- * the case the rule changed for — the owner: "Everyone is level 1 if 0xp." — and a
- * development database whose members all happen to sit at nought would show that
- * answer on every row without this spec ever having made one. Seeded, so the
- * zero is a row this spec created and can name.
+ * award path: one standing on a high rung, and one with NOTHING. The second is the
+ * case the rule changed for — everyone with 0 XP is level 1 — and a development
+ * database whose members all happen to sit at nought would show that answer on
+ * every row without this spec ever having made one. Seeded, so the zero is a row
+ * this spec created and can name.
  *
  * `seedXpMember(1, …)` writes `xpForLevel(1)`, which is nought: the floor of the
  * first rung is where everybody starts.

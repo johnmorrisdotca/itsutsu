@@ -4,13 +4,12 @@ import { type MadeRows, measuredRoutes, removeRouteRows, seedRouteRows } from ".
 import { gamesMade, namesPlayedUnder } from "./tidy";
 
 /**
- * EVERY PAGE UNDER A GAME OPENS ITS TRAIL WITH GAMES. The owner, 2026-09-25: a
- * game's page read "Games / Gomoji Mot", its set-up "Gomoji Mot / Set up" and
- * its board "Gomoji Mot / Set up / Play" — the way back to the catalogue lost
- * one step down. `gameTrail.coverage.test.ts` holds the source to it; this
- * walks what a browser draws, at every address under a game that
- * `e2e/siteRoutes.ts` measures, games and puzzles alike, and the set-up
- * screen with no game chosen.
+ * EVERY PAGE UNDER A GAME OPENS ITS TRAIL WITH GAMES. A game's page, its set-up
+ * and its board must all start from Games, so the way back to the catalogue is
+ * not lost a step down. `gameTrail.coverage.test.ts` holds the source to it;
+ * this walks what a browser draws, at every address under a game that
+ * `e2e/siteRoutes.ts` measures, games and puzzles alike, and the set-up screen
+ * with no game chosen.
  */
 
 // This run's own member, by a stamp, for the reason page-width.spec.ts gives.

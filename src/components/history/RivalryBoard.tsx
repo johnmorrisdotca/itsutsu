@@ -16,13 +16,13 @@ import { SECTION_TITLE } from "@/components/ui/ui.constants";
 /**
  * THE VERSUS SCREEN.
  *
- * The owner: "a big score to show this too. Above the List History of games. make
- * the site look more gaming oriented." So this is a scoreboard and not a table
- * row: two corners in the two colours the site already owns — moss for the
- * reader's side, shu for the other — meeting on a slant, a VS badge between two
- * numbers big enough to read across a room, and under them the one line worth
- * saying. It uses the site's tokens and nothing else, so it is right in both
- * themes, and its only motion is under `motion-safe:` and runs once.
+ * A big score sits above the list of games played, to look like a game. So this
+ * is a scoreboard and not a table row: two corners in the two colours the site
+ * already owns — moss for the reader's side, shu for the other — meeting on a
+ * slant, a VS badge between two numbers big enough to read across a room, and
+ * under them the one line worth saying. It uses the site's tokens and nothing
+ * else, so it is right in both themes, and its only motion is under
+ * `motion-safe:` and runs once.
  *
  * ─────────────────────────────────────────────────────────────────────────
  * EVERY NUMBER OPENS EXACTLY ITS GAMES

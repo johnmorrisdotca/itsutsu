@@ -26,14 +26,13 @@ import { currentTestModeReader } from "@/lib/testMode/testMode";
  * stands, and whether any of these people would give them a game. Each is the
  * same ladder read from a different seat, so they are one panel.
  *
- * A SIDE-VIEW, NOT THE TABLE. This began as the whole standings table in the
- * middle of the page, then as that table crammed into a 288px column, and the owner
- * named the mistake in both: "it should be a side-view so not the real view you
- * see in a full page obviously... less columns". So this is rank, player,
- * rating, twenty-five deep, and `/games/<slug>/standings` holds the records,
- * the tiers, the ladder against the programs and what a reader may do about any
- * of them. A sidebar leaderboard is a well-worn shape; the job here was to use
- * it rather than re-derive it.
+ * A SIDE-VIEW, NOT THE TABLE. This began as the whole standings table in the middle
+ * of the page, then as that table crammed into a 288px column, and both were
+ * mistakes: it is a side-view, with fewer columns than the full page. So this is
+ * rank, player, rating, twenty-five deep, and `/games/<slug>/standings` holds the
+ * records, the tiers, the ladder against the programs and what a reader may do
+ * about any of them. A sidebar leaderboard is a well-worn shape; the job here was
+ * to use it rather than re-derive it.
  *
  * AND IT DRAWS ITS TABLE EVEN WHEN NOBODY HAS PLAYED. That is the owner's rule and
  * it is the opposite of what this panel used to do — it printed a sentence of

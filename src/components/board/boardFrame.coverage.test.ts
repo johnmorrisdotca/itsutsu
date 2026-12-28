@@ -5,14 +5,10 @@ import { describe, expect, it } from "vitest";
 /**
  * EVERY BOARD IS THE SAME BOARD, AND THE SET-UP PREVIEW IS ALWAYS A LIVE ONE.
  *
- * The owner, 2026-09-24, with Numbers chosen on the set-up screen: a screenshot of
- * one 9×9 sat where every game draws its wooden board at the chosen size.
- * "Each image is supposed to change based on size and type… the rest of the
- * board should look like the rest of the boards", and "The effect of having
- * the same size and look is that when the user clicks at anything the board
- * and page doesn't shift". Then: "Why did it not follow the rules of every
- * single other board. This must not have been written down somewhere." It
- * was not. This is where it is written down, and held:
+ * With Numbers chosen on the set-up screen, one 9×9 picture once sat where every
+ * game draws its wooden board at the chosen size. Each image changes with size and
+ * type, the rest of the board looks like the rest of the boards, and the page does
+ * not shift on a click. This is where that rule is written down, and held:
  *
  * - the frame — wood, rim, coordinates, shadow — is drawn by `BoardFrame`
  *   alone, and `Board` and every puzzle grid are drawn inside it;

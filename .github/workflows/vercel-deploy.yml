@@ -29,9 +29,8 @@ jobs:
   # the unit tests, the audit and the build one after another — 5.3 minutes,
   # five of them `quality:check` in a line. None of them needs another's output,
   # so each is a job of its own on its own runner and the slowest sets the pace.
-  # the owner, 2026-09-22: "we should have goal to have the fastest deploy times
-  # possible with means shards and testing and making sure things happen in
-  # parallel." See AGENTS.md, "Deploys Are Fast By Design".
+  # Deploys have to be as fast as they can be, with sharded tests and work in
+  # parallel. See AGENTS.md, "Deploys Are Fast By Design".
   #
   # One matrix rather than five copies of the setup, so the steps every check
   # shares are written once. `needs: verify` below waits for every leg, and
@@ -245,12 +244,10 @@ jobs:
           VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
 
       # KEEP THE LIVE DEPLOYMENT AND THE ONE BEFORE IT. Every deployment Vercel keeps is
-      # counted against the account's Functions Storage and Deployment Storage,
-      # and this project deploys on every push to main, so the old ones piled up
-      # until the Hobby account was at 144 GB of a 10 GB allowance (2026-09-15).
-      # the owner: "we don't need to keep deployments!!", and then "really you should
-      # be keeping 1 previous backup, no?" — so the release before the live one
-      # stays, as an instant rollback, and nothing older.
+      # counted against the account's Functions Storage and Deployment Storage, and this
+      # project deploys on every push to main, so the old ones piled up until the Hobby
+      # account was at 144 GB of a 10 GB allowance (2026-09-15). The release before the
+      # live one stays, as an instant rollback, and nothing older.
       #
       # ONE ADDRESS PER CALL, NEVER A LIST AND NEVER THE PROJECT NAME. On
       # 2026-09-15 `vercel remove itsutsu --safe` sat for ten minutes at no CPU

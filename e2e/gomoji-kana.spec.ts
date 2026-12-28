@@ -103,7 +103,7 @@ test.describe("the kana word puzzle", () => {
   });
 
   test("the clock starts at the first kana typed on the keys, not at the first guess sent", async ({ page }) => {
-    // The owner, on an iPhone mid-word: "clock doesn't start on iPhone with keyboard use."
+    // Typing on an iPhone's keyboard starts the clock.
     await page.goto(`${PLAY}&size=4&level=easy&seed=${freshPuzzleSeed()}`);
     await ready(page, "puzzle-play");
     await expect(page.getByTestId("puzzle-pause")).toBeDisabled();
@@ -133,7 +133,7 @@ test.describe("the kana word puzzle", () => {
     test.use({ viewport: { width: 390, height: HIGH }, hasTouch: true, isMobile: true });
 
     test("the kana typed stay on the screen with the keys, and the page moves once, not per key", async ({ page }) => {
-      // The owner, on an iPhone at five kana: "Why don't we see the chars we type?"
+      // On an iPhone at five kana, the characters typed must show.
       await page.goto(`${PLAY}&size=5&level=easy&seed=${freshPuzzleSeed()}`);
       await ready(page, "puzzle-play");
       const row = page.locator('[data-testid="word-tile"][data-row="1"]');
@@ -165,7 +165,7 @@ test.describe("the kana word puzzle", () => {
     });
 
     test("小 and ゛゜ say what they will make of the last kana, and are dimmed when nothing", async ({ page }) => {
-      // The owner: "no way to enter ga vs Ka and po and little Tsu".
+      // There must be a way to enter が as well as か, ぽ, and the small っ.
       await page.goto(`${PLAY}&size=4&level=medium&seed=${freshPuzzleSeed()}`);
       await ready(page, "puzzle-play");
       const small = page.getByTestId("kana-key-small");

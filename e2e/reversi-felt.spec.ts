@@ -8,10 +8,9 @@ import { gamesMade } from "./tidy";
 const tidyAway = gamesMade();
 
 /**
- * THE COLOUR OF A REVERSI BOARD. The owner, 2026-09-25: "All Reversi boards:
- * Introduce a beautiful colour patch row, where you can choose from all the
- * known variant colours of green, blue, red… on game creation and even mid-game
- * is OK."
+ * THE COLOUR OF A REVERSI BOARD. Every Reversi board has a row of colour
+ * patches with the known variant colours (green, blue, red and so on), at game
+ * creation and mid-game.
  *
  * Chosen on the patches under the set-up screen's preview, kept on the
  * account, found on the board the game is played on, changed there mid-game,

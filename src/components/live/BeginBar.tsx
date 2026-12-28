@@ -16,12 +16,11 @@ import { doorstepCopy, setUpCopy, signInToPlay, startPress } from "./live.consta
  * THE BOTTOM OF THE SET-UP SCREEN: who will be sitting where, and the one
  * press that writes the game.
  *
- * Lifted out of `SetUpGame.tsx` when that file passed the File Size Gate, and
- * a responsibility rather than an offcut: everything above it is CHOOSING and
- * everything here is the act. It is also the part the owner's 2026-09-21 note was
- * about — "in mobile, the buttons are small, targets are hard to hit.
- * probably full width buttons make more sense" — so the button is `lead`,
- * which is fingertip-sized and fills the column on a phone.
+ * Lifted out of `SetUpGame.tsx` when that file passed the File Size Gate, and a
+ * responsibility rather than an offcut: everything above it is CHOOSING and
+ * everything here is the act. It is also the part that small buttons make hard
+ * targets on a phone, so the button is `lead`, which is fingertip-sized and fills
+ * the column on a phone.
  */
 export function BeginBar({
   sitting,
@@ -137,10 +136,9 @@ export function BeginBar({
         </div>
       ) : null}
       {/*
-        YOUR PIECES' COLOUR: the owner, 2026-09-29, "allow people to select their
-        Marble colour when they lay their first move, or at Options setup".
-        Optional — the first circle is the game's own stones — and changeable
-        on the board at the first move or any time after.
+        YOUR PIECES' COLOUR: chosen at the first move or in the set-up options.
+        Optional — the first circle is the game's own stones — and changeable on
+        the board at the first move or any time after.
       */}
       {pieceColour !== null ? (
         <div className="flex flex-wrap items-center gap-2 text-xs" data-testid="set-up-piece-colour">

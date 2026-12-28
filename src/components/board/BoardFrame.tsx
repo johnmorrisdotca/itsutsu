@@ -104,15 +104,12 @@ function RowLabels({ size, theme, flipped, inset, lattice, shape }: LabelStripPr
  * THE BOARD ITSELF, WITHOUT WHAT IS PLAYED ON IT: the coordinate strips, the
  * square of wood in its frame, and the playing area inset from its rim.
  *
- * It was the outside of `Board`. The puzzles' preview on the set-up screen
- * drew a picture of its own instead — a thumbnail in a box of a different
- * size — and the owner, 2026-09-24: "the board should be the same colour at least
- * for the background… the inside of the board could be white because it's a
- * place where people write. But the rest of the board should look like the
- * rest of the boards", and "The effect of having the same size and look is
- * that when the user clicks at anything the board and page doesn't shift".
- * So the frame is one component: `Board` draws lines and stones inside it,
- * and `PuzzleBoardPreview` draws a grid to write in inside the same one, at
+ * It was the outside of `Board`. The puzzles' preview on the set-up screen drew a
+ * picture of its own instead — a thumbnail in a box of a different size — but
+ * every board has the same background colour, size and look, with white only
+ * inside where people write, so that nothing on the page shifts when the user
+ * clicks. So the frame is one component: `Board` draws lines and stones inside
+ * it, and `PuzzleBoardPreview` draws a grid to write in inside the same one, at
  * the same size, with the same coordinates.
  *
  * `children` is the playing area, already inset by `inset` and clipped (see
@@ -212,12 +209,11 @@ export function BoardFrame({
           background: theme.surface,
           /*
            * EVERY BOARD IS A SQUARE OF WOOD IN A FRAME, since 2026-09-22 — the
-           * rhombus included. Hex's paper used to be cut to the rhombus, so
-           * it was the one board on the site with no frame and no wood around
-           * its shape; the owner: "that other strange board that looks like a
-           * diamond shape that also is weird." It is a square board now with
-           * the rhombus drawn on it, the way the star and the honeycomb are,
-           * over the same faint lattice — see `LatticeGround`.
+           * rhombus included. Hex's paper used to be cut to the rhombus, so it
+           * was the one board on the site with no frame and no wood around its
+           * shape, which looked strange. It is a square board now with the
+           * rhombus drawn on it, the way the star and the honeycomb are, over
+           * the same faint lattice — see `LatticeGround`.
            *
            * The one board that is not square is a Gomoji's (`rows`), since
            * 2026-09-28: eight rows at every length, so a five-letter word's

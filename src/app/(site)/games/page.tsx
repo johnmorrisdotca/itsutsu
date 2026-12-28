@@ -35,17 +35,15 @@ export const dynamic = "force-dynamic";
  * text — and they are three VIEWS now, chosen in the query, because how a list
  * is laid out is a filter and not an identity.
  *
- * AND IT IS ONLY THE LIBRARY. The owner, 2026-09-24: "Play, New Game and Games is
- * confusing... we have 3 different tabs to play games"; "in Games there is a
- * Post a Seat button which seems to do a lot of what New Game does… Games page
- * has a FULL page of text before you get down to the different families."
- * Those are ItsYourTurn's and GoldToken's three pages, My Games, Start a Game
- * and the game list, and this page had grown a second way to start a game (a
- * one-line form with its own list of games, which had fallen out of step with
- * the set-up screen's families) and the waiting seats above the list it is
- * for. New game is the one place a game is set up, and the seats other
- * members have posted are on My games (`OpenSeatsSection`). What is left is a
- * heading, one line, the door to New game, and the families straight away.
+ * AND IT IS ONLY THE LIBRARY. Play, New game and Games read as three tabs for
+ * playing, and this page had a page of text above the families. ItsYourTurn and
+ * GoldToken have three pages, My Games, Start a Game and the game list, and this
+ * page had grown a second way to start a game (a one-line form with its own list
+ * of games, which had fallen out of step with the set-up screen's families) and
+ * the waiting seats above the list it is for. New game is the one place a game is
+ * set up, and the seats other members have posted are on My games
+ * (`OpenSeatsSection`). What is left is a heading, one line, the door to New
+ * game, and the families straight away.
  */
 async function GamesPage({ searchParams }: PageProps<"/games">) {
   const asked = await searchParams;
