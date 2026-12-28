@@ -175,11 +175,11 @@ export const STONE_SETS = {
 } as const satisfies Record<string, StoneSetTokens>;
 
 /**
- * The three views, in the owner's words. The traditional view draws each game the
- * way that game is drawn — the default, and what an account that never chose
- * gets. The Itsutsu view puts every game on the crossings of a go board, the
- * house style; the squares view is its mirror. `auto` is the stored key for
- * the first, kept so a choice already saved still reads.
+ * The three views. The traditional view draws each game the way that game is
+ * drawn — the default, and what an account that never chose gets. The Itsutsu
+ * view puts every game on the crossings of a go board, the house style; the
+ * squares view is its mirror. `auto` is the stored key for the first, kept so a
+ * choice already saved still reads.
  */
 export const GRID_STYLES = { auto: "auto", lines: "lines", cells: "cells" } as const satisfies Record<GridStyle, GridStyle>;
 
@@ -199,12 +199,12 @@ export const DEFAULT_APPEARANCE: Appearance = {
  * The size every board's coordinates are drawn at, and the ceiling the lattice
  * boards cap it with.
  *
- * 0.65rem is the size the square boards' strips have always used, and the owner
- * asked for the lattice boards to match it so the labels stay subtle. The
- * ceiling is for the one board where that size does not fit: Hex at 19 puts
- * its rows 8.8px apart on a phone-sized board, and a 0.65rem label is 10.4px
- * tall. `COORDINATE_FIT` is the share of a row a label may take, under one so
- * two rows have air between them rather than merely not overlapping.
+ * 0.65rem is the size the square boards' strips have always used, and the
+ * lattice boards match it so the labels stay subtle. The ceiling is for the one
+ * board where that size does not fit: Hex at 19 puts its rows 8.8px apart on a
+ * phone-sized board, and a 0.65rem label is 10.4px tall. `COORDINATE_FIT` is
+ * the share of a row a label may take, under one so two rows have air between
+ * them rather than merely not overlapping.
  */
 export const COORDINATE_REM = 0.65;
 export const COORDINATE_FIT = 0.88;

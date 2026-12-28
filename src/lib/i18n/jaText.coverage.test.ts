@@ -30,13 +30,13 @@ import { IMPORTED_VOLUME_COPY_JA, XP_AWARD_COPY_JA } from "../xp/xpAwardCopy.ja.
 /*
  * THE JAPANESE A BROWSER AND A PAGE ARE GIVEN IS THE TEXT, AND ONLY THE TEXT.
  *
- * Each sentence of Japanese is authored beside what it literally says in
- * English (`back`), who read it (`review`) and what a person still has to
- * decide (`ask`), so the owner can see what he publishes without reading it. Those
- * strings used to travel with the sentences: `LocaleProvider` imported the whole
- * dictionary and every client component that drew a game's rules reached the
- * sibling tables, so every browser downloaded the Japanese, and the review notes
- * on it, to read English; and every page's function carried the same.
+ * Each sentence of Japanese is authored beside what it literally says in English
+ * (`back`), who read it (`review`) and what a person still has to decide (`ask`),
+ * so the owner can see what is published without reading it. Those strings used to
+ * travel with the sentences: `LocaleProvider` imported the whole dictionary and
+ * every client component that drew a game's rules reached the sibling tables, so
+ * every browser downloaded the Japanese, and the review notes on it, to read
+ * English; and every page's function carried the same.
  *
  * Now a reader's words are one generated file of text alone
  * (`jaText.generated.json.br`), read by a server for a reader of Japanese and handed

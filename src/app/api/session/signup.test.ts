@@ -157,8 +157,8 @@ describe("a stranger arriving with a code", () => {
   /*
    * A browser redeeming a code with no Google identity behind it USED to make no
    * member row — a pass for this browser and nothing more — and so it was let in
-   * under every mode, closed included. The owner chose to give those players a full
-   * account, so the code makes a member now: an account with no address.
+   * under every mode, closed included. Those players get a full account, so the
+   * code makes a member now: an account with no address.
    *
    * Which makes it the same question the Google branch above asks, and it gets
    * the same answer. `closed` means nobody new, and a code that still made members

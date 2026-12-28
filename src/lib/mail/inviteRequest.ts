@@ -16,8 +16,8 @@ export { inviteRequestMail };
  * Reading is open and playing needs an invitation, and until now the only person
  * who could not start was somebody who arrived knowing nobody: /join offered "I
  * have an invite" and no way to ask. It does — to `CONTACT_ADDRESS`, which
- * forwards to him, with Reply-To set to the visitor so answering is pressing
- * Reply.
+ * forwards to the owner, with Reply-To set to the visitor so answering is
+ * pressing Reply.
  *
  * AND IT MUST NOT BE A WAY TO SPEND HIS LIMITS. "Also prevent spam bots making
  * requests and breaking my limits." A form anybody can reach is one a script

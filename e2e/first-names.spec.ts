@@ -5,9 +5,8 @@ import { seedMember } from "./members";
 /**
  * A person is shown by their first name.
  *
- * The owner's twelve-year-old daughter signed up and the site put her full name on
- * the board, in the record, and in every list on it. His words: "We shouldn't
- * show her full name. Just her first name I think."
+ * A child signed up and the site put her full name on the board, in the record,
+ * and in every list on it. Only the first name is to be shown.
  *
  * What this does NOT claim, and the test says so out loud below: the full name
  * is still in the address of a player's page. Addressing people by id instead

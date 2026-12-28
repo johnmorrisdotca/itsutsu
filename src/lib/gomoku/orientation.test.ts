@@ -9,9 +9,9 @@ import type { GameSettings, Stone } from "./gomoku.types";
 /**
  * A board is drawn from the side of the person looking at it.
  *
- * The owner, opening Halma: the board feels backwards. It was — his camp was the
- * far corner, because every board was drawn the same way round for everybody
- * regardless of which seat they were in.
+ * Halma's board felt backwards. It was — the player's camp was the far corner,
+ * because every board was drawn the same way round for everybody regardless of
+ * which seat they were in.
  *
  * The tests that matter here are the last two. The first few name games and
  * would keep passing if the rule were a table of variants somebody wrote out;

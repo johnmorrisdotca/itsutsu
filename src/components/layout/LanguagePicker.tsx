@@ -16,8 +16,8 @@ import { useSitePathname } from "@/lib/stranger/useSitePathname";
  * page itself. Pressing one also remembers the choice (`chooseLanguage`): the
  * cookie, and the account of a member.
  *
- * PLAIN ANCHORS, NOT `next/link`, AND THAT IS THE WHOLE BUG. The owner, on 0.126.0
- * in production: "BUG: Can't change back to ENG from JP."
+ * PLAIN ANCHORS, NOT `next/link`, AND THAT IS THE WHOLE BUG. On 0.126.0 in
+ * production it was impossible to change back to English from Japanese.
  *
  * With a `Link` the click is a client-side navigation, and the App Router
  * answers out of its own client cache, which holds what it rendered BEFORE the

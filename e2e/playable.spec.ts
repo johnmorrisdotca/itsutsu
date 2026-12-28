@@ -12,7 +12,7 @@ const tidyAway = gamesMade();
  * like the site ignoring you.
  *
  * A rematched game of noughts and crosses was UNWINNABLE: the rules asked for
- * five in a row on a three-by-three board. He put his winning move down and
+ * five in a row on a three-by-three board. A winning move was put down and
  * nothing happened, because on that board nothing ever could.
  *
  * And a member who was challenged into a game could not resign it. They never

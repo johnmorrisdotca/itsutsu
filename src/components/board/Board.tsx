@@ -226,9 +226,9 @@ export function Board({
         */}
       {/*
         * THE WOOD IS MARKED ALL THE WAY ACROSS on a lattice board, under
-        * whatever the game draws: the star's holes, the honeycomb's
-        * cells, Hex's lines. Two kinds of board on this site and no more —
-        * the go-style square and this — which is what the owner asked for.
+        * whatever the game draws: the star's holes, the honeycomb's cells,
+        * Hex's lines. Two kinds of board on this site and no more — the
+        * go-style square and this — by design.
         */}
       {hexSkew ? (
         <LatticeGround size={size} theme={theme} fit={latticeFitFor(shape, size)} />
@@ -291,10 +291,10 @@ export function Board({
               mark={overlays.get(index) ?? null}
               unslant={hexSkew}
               /*
-                A camp is tinted on the CELL: a square on a square board,
-                and on the lattice the hexagon tile itself (`BoardLines`),
-                because a square painted over a hexagon spills onto its
-                neighbours — the "painting issue" the owner saw on the star.
+                A camp is tinted on the CELL: a square on a square board, and on
+                the lattice the hexagon tile itself (`BoardLines`), because a
+                square painted over a hexagon spills onto its neighbours — the
+                "painting issue" seen on the star.
               */
               camp={spec.camps ? campOf(size, point) : null}
               isKing={spec.checkers ? kings.has(index) : false}

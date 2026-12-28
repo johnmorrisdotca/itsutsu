@@ -22,12 +22,12 @@ import type { ImportedClassKind, ImportedXpRules, ImportedXpType } from "./impor
  * APPROVED is the amounts. Paying them on production is a separate word from
  * the owner, and nothing here does it.
  *
- * Every price is a row of `XP_EVENT_SPECS`, the site's one table of prices; what
- * is here is only what is peculiar to importing. `IMPORTED_XP_CANDIDATES` keeps
- * the settings the owner chose between, so a change of mind is a one-line change to
- * `IMPORTED_XP_SETTING`, and re-running the payer pays only what the new one adds
- * — it can never take back what an earlier one paid. The per-person figures for
- * every row are printed by `importedXpOptions.play.test.ts`.
+ * Every price is a row of `XP_EVENT_SPECS`, the site's one table of prices; what is
+ * here is only what is peculiar to importing. `IMPORTED_XP_CANDIDATES` keeps the
+ * candidate settings, so a change of mind is a one-line change to
+ * `IMPORTED_XP_SETTING`, and re-running the payer pays only what the new one adds —
+ * it can never take back what an earlier one paid. The per-person figures for every
+ * row are printed by `importedXpOptions.play.test.ts`.
  */
 
 /** The type keys, for a caller that must not spell one as a literal. */
@@ -153,12 +153,11 @@ const SITE_WIN = XP_EVENT_SPECS.gameWon.points;
  * THE SETTINGS THE OWNER CHOSE BETWEEN, AND THE ONE HE CHOSE.
  *
  * - `approved`: ordinary games at the site's rates with no daily cap, tournaments
- *   at 1.5 times, years on a site, and the milestones at one game.
- * - `tournamentsOnce` and `tournamentsTwice`: the same at 1 and 2 times, the
- *   two ends of what he said, so the knock-on of his choice is visible.
- * - `siteRatesOnly`: games and wins at the site's rates and nothing else — the
- *   baseline he first asked about, "what Chibi and Kyokosan would be under our
- *   current rules".
+ * at 1.5 times, years on a site, and the milestones at one game. -
+ * `tournamentsOnce` and `tournamentsTwice`: the same at 1 and 2 times, the two
+ * ends of the range, so the knock-on of the choice is visible. - `siteRatesOnly`:
+ * games and wins at the site's rates and nothing else — the baseline, "what Chibi
+ * and Kyokosan would be under our current rules".
  */
 export const IMPORTED_XP_CANDIDATES = {
   approved: { game: SITE_GAME, win: SITE_WIN, tournamentMultiple: 1.5, years: true, gameMilestones: true },
@@ -169,7 +168,7 @@ export const IMPORTED_XP_CANDIDATES = {
 
 export type ImportedXpCandidate = keyof typeof IMPORTED_XP_CANDIDATES;
 
-/** The setting in force: the owner's, approved 2026-09-14. */
+/** The setting in force: approved 2026-09-14. */
 export const IMPORTED_XP_SETTING: ImportedXpCandidate = "approved";
 
 export const IMPORTED_XP_RULES: ImportedXpRules = IMPORTED_XP_CANDIDATES[IMPORTED_XP_SETTING];

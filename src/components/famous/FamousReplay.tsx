@@ -19,9 +19,8 @@ import { BoardFocus } from "@/components/board/BoardFocus";
 /**
  * A FAMOUS GAME, STEPPED THROUGH: the board at any move, the scrubber a finished
  * game has (`ReplayScrubber`) and the list of moves (`PlayedMoves`), each move a
- * place to go. The famous games showed pictures and no moves; he asked for the
- * record and the scrubber the practice pages use, and for no second one to be
- * built.
+ * place to go. The famous games showed pictures and no moves; they use the
+ * record and the scrubber of the practice pages, with no second one built.
  *
  * Folded until asked for, one card at a time: a page of twenty games does not
  * replay twenty boards for a reader who came for one. The replay is the

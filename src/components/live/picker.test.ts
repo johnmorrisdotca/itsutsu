@@ -21,12 +21,11 @@ import { MOST_GAMES_ON_A_SHELF } from "./picker.constants";
  * rules were lifted out of the component to where they can be asked
  * directly. Two regressions are guarded, and both have happened:
  *
- *  - A picker whose open family is state initialised from a prop is correct
- *    on the default game and wrong on every screen that arrives with a
- *    different one already chosen.
- *  - A picker where the open family and the chosen game are two separate
- *    pieces of state can show one family's games over another family's
- *    boards. That one shipped, and the owner found it in a minute.
+ * - A picker whose open family is state initialised from a prop is correct on
+ * the default game and wrong on every screen that arrives with a different one
+ * already chosen. - A picker where the open family and the chosen game are two
+ * separate pieces of state can show one family's games over another family's
+ * boards. That one shipped, and it showed within a minute.
  */
 describe("which family the picker opens on", () => {
   it("opens on the family holding the chosen game, for every game there is", () => {

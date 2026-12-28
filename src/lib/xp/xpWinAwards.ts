@@ -32,11 +32,11 @@ export function winAwards(
        neither of them is a buddy beaten. */
     if (opponent.buddy === true) awards.push({ type: XP_EVENTS.wonVsBuddy, subject: game.id });
 
-    /* ── BEATING SOMEBODY BETTER THAN YOU ───────────────────────────────
-       The owner's rule. One band or none, from both ratings as they stood; keyed
-       on the game, so one game pays one band. It is only ever ADDED: a win
-       over somebody weaker pays every award above and nothing less. After
-       the finish, because it rides the day's allowance like the rest. */
+    /* ── BEATING SOMEBODY BETTER THAN YOU ─────────────────────────────── One
+       band or none, from both ratings as they stood; keyed on the game, so one
+       game pays one band. It is only ever ADDED: a win over somebody weaker pays
+       every award above and nothing less. After the finish, because it rides the
+       day's allowance like the rest. */
     /* Only on a game the ladder counts, and true only: null is "not known". */
     const upset = game.ladderCounts === true ? upsetAwardFor(opponent.ratings) : null;
     if (upset !== null) awards.push({ type: upset, subject: game.id });

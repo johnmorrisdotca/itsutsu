@@ -10,10 +10,9 @@ import { lineWords, streakWords } from "./rivalryWords";
 /**
  * "You" is said to one of the two and to nobody else.
  *
- * The controller's rule, and the reason both halves are tested: a page narrowed
- * to two other people, or a match somebody is watching, reads both names —
- * "Dan leads John M. 3–2" — because "You lead Dan" there would be a sentence
- * about the wrong person.
+ * The reason both halves are tested: a page narrowed to two other people, or a
+ * match somebody is watching, reads both names — "Dan leads John M. 3–2" —
+ * because "You lead Dan" there would be a sentence about the wrong person.
  */
 
 const en = translatorFor("en");

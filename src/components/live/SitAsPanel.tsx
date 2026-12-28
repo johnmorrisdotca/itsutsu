@@ -18,9 +18,9 @@ import { refusalText } from "@/lib/api/refusalText";
 const ORDINAL: readonly PhraseKey[] = ["live.wordFirst", "live.wordSecond", "live.wordThird", "live.wordFourth"];
 
 /**
- * The other seat, taken with four words instead of a link — the kitchen
- * table. The owner is signed in on the iPad; his daughter FINDS HER NAME and taps
- * her four words, and takes the free seat AS HERSELF, so the game counts for her.
+ * The other seat, taken with four words instead of a link — the kitchen table.
+ * The owner is signed in on the iPad; a child FINDS HER NAME and taps her four
+ * words, and takes the free seat AS HERSELF, so the game counts for her.
  *
  * NOTHING IS TYPED ANYWHERE ON THIS SCREEN. It used to have one text box, for the
  * name, which is gone: people find their name, the four words match up with it,

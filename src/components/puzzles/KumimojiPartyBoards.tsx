@@ -93,9 +93,9 @@ export function PartyBoard({ game, at, theme, overTable = null }: { game: PartyG
 }
 
 /**
- * ALL TABLES: every player's crossword and hand side by side, the zoom out
- * the owner asked for. A press on a table opens it: your own, on your turn, back
- * to your desk (`onOwn`); anybody else's large, read-only, with a way back.
+ * ALL TABLES: every player's crossword and hand side by side, a zoom out. A
+ * press on a table opens it: your own, on your turn, back to your desk
+ * (`onOwn`); anybody else's large, read-only, with a way back.
  */
 export function KumimojiPartyAll({ game, theme, own = null, onOwn, onClose }: { game: PartyGame; theme: BoardThemeTokens; own?: number | null; onOwn?: () => void; onClose?: () => void }) {
   const say = usePageTranslations();

@@ -26,12 +26,12 @@ export const dynamic = "force-dynamic";
  * conversation that made it.
  *
  * It used to be open to every member, on the argument that a board only one
- * person can write to is a list rather than a board. The owner has since decided
- * otherwise and it is his site: the board is the operator's, and it is shut
- * to everybody else — the page and the Server Functions it writes through
- * alike, because a page that is hidden while its writes still answer is worse
- * than either. Requests still arrive the way they always did, in
- * conversation; what has changed is who can see they were written down.
+ * person can write to is a list rather than a board. That is no longer so: the
+ * board is the operator's, and it is shut to everybody else — the page and the
+ * Server Functions it writes through alike, because a page that is hidden while
+ * its writes still answer is worse than either. Requests still arrive the way
+ * they always did, in conversation; what has changed is who can see they were
+ * written down.
  *
  * The rows live on Sumilabu, and a load reads only the view's own scope —
  * the unfinished rows unless `?show=` asks for done, dropped or everything

@@ -138,8 +138,8 @@ describe("every event can explain itself", () => {
     const { points } = XP_EVENT_SPECS[type];
     expect(points).toBeGreaterThan(0);
     expect(Number.isInteger(points)).toBe(true);
-    // The owner's rule from the curve, applied to the awards as well: a number
-    // ending in 0 or 5 reads as a decision rather than as arithmetic.
+    // The rule from the curve, applied to the awards as well: a number ending
+    // in 0 or 5 reads as a decision rather than as arithmetic.
     expect(points % 5).toBe(0);
   });
 
@@ -331,7 +331,7 @@ describe("what is priced and not yet paid", () => {
     // Which leaves `comeback`, refused in writing. Every other kind in the
     // catalogue is paid by something.
     //
-    // The owner's package of 2026-09-14 added fifteen: the milestones at one game on
+    // The package of 2026-09-14 added fifteen: the milestones at one game on
     // `recordPlayed`, and the anniversaries on the first visit of a day.
     //
     // The Numbers family added `puzzleSolved`, paid by `POST /api/puzzles/solved`.

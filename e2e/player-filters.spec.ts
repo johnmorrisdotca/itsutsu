@@ -320,10 +320,10 @@ test.describe("what the page remembers", () => {
   test("does not remember the two switches, only who", async () => {
     /*
      * REVERSED AT THE OWNER'S "no player standings": "Settled ratings" and "Seen
-     * lately" were kept on his account from an earlier visit and opened his
-     * list empty. They are questions asked on the day and either can empty a
-     * small list, so a bare address opens with them off. The click-driven
-     * version of this is `members-narrowing.spec.ts`.
+     * lately" were kept on the account from an earlier visit and opened the list
+     * empty. They are questions asked on the day and either can empty a small
+     * list, so a bare address opens with them off. The click-driven version of
+     * this is `members-narrowing.spec.ts`.
      */
     await page.goto("/players?who=computers&active=1");
     await page.goto("/players");

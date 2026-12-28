@@ -85,9 +85,9 @@ export type DirectoryEntry = {
    *
    * Carried on the row because the list is where it was missing. A kept record
    * had a member row so the site could list them at all, and the list read the
-   * Itsutsu columns alone, so Chibi appeared as somebody who had never played
-   * a game while his own page showed fourteen thousand. The two were reading
-   * different halves of the same person.
+   * Itsutsu columns alone, so Chibi appeared as somebody who had never played a
+   * game while that player's own page showed fourteen thousand. The two were
+   * reading different halves of the same person.
    *
    * Games only. There is no rating here and there will not be one: another
    * site's is on another scale, against other players, and was never
@@ -184,12 +184,12 @@ import { showsPresence } from "@/lib/social/childRules";
  * own ordered read — that is the whole point of it — and then needs exactly this
  * to turn what it read into rows. A second copy of the member-first-name-after
  * lookup below is the last thing this file needs; it is the one that printed the
- * zeros the owner saw.
+ * zeros on the page.
  */
 export async function toDirectory(members: MemberRow[]): Promise<DirectoryEntry[]> {
   /*
    * FOUND BY THE MEMBER, WITH THE NAME AS THE FALLBACK — and this is the
-   * function that printed the zeros the owner saw.
+   * function that printed the zeros on the page.
    *
    * The directory asked for each member's record under `playerKey(member.name)`,
    * their name TODAY. A rating is keyed by the name it was EARNED under, and

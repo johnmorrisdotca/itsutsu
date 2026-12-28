@@ -98,13 +98,13 @@ export function applyRulesChange(current: RulesDraft, next: Partial<RulesDraft>)
    * the site offers — and that is what the board picker draws.
    *
    * So for every variant with no declared sizes, the two disagreed, and the
-   * draft could hold a board the picker had no block for. Coming from Halma
-   * at 8×8 to Gomoku left the size at 8: the header read "Gomoku 五目並べ ·
-   * 8×8 Eight", the row showed 9, 13, 15 and 19, and NOT ONE of them had a
-   * tick on it. A screen with no answer marked anywhere is the same fault
-   * the owner reported one layer down — the parts disagreeing about which game
-   * this is — and it was reachable before a family click could change the
-   * game, just harder to walk into.
+   * draft could hold a board the picker had no block for. Coming from Halma at
+   * 8×8 to Gomoku left the size at 8: the header read "Gomoku 五目並べ · 8×8
+   * Eight", the row showed 9, 13, 15 and 19, and NOT ONE of them had a tick on
+   * it. A screen with no answer marked anywhere is the same fault found one
+   * layer down — the parts disagreeing about which game this is — and it was
+   * reachable before a family click could change the game, just harder to walk
+   * into.
    *
    * `sizeForVariant` is left alone on purpose: it guards what may be WRITTEN,
    * and a stored 16×16 gomoku game is a real game that should keep its board.

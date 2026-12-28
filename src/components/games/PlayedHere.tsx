@@ -50,10 +50,9 @@ import { closedToReader } from "@/lib/social/childReach";
  * shipped — it put real members' names, their games and links to their pages
  * on a page anybody who guessed the address could read.
  *
- * Which is the same concern the owner spent a night on from the other side. He
- * asked for his twelve-year-old's surname off the site's lists, and this was
- * handing it to strangers in a link: the page showed "Sakura S." and the href
- * beside it read /players/sakura-sample.
+ * Which is the same concern from the other side. A child's surname is kept off
+ * the site's lists, and this was handing it to strangers in a link: the page
+ * showed "Sakura S." and the href beside it read /players/sakura-sample.
  *
  * Signed in, the panel is what it was. Signed out, the rules are still the
  * rules — which is what an open page was always for.
@@ -91,11 +90,10 @@ export async function PlayedHere({ variant, title }: { variant: string; title: s
    * else to finish the errand".
    *
    * It lives HERE rather than on the ladder beside it, and that is a decision.
-   * The ladder is a side-view now — rank, player, rating, in a 288px column,
-   * because the owner asked for one in those words — and a column of actions does
-   * not belong in it. This panel is in the wide column and is literally the
-   * people who played this game, which is what the criterion names. Both asks
-   * are kept rather than one traded against the other.
+   * The ladder is a side-view now — rank, player, rating, in a 288px column, and
+   * a column of actions does not belong in it. This panel is in the wide column
+   * and is literally the people who played this game, which is what the criterion
+   * names. Both asks are kept rather than one traded against the other.
    *
    * One row per PERSON, not per game: the same two people playing five games
    * is one decision a reader makes about each of them, not ten.

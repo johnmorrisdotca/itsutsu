@@ -68,7 +68,7 @@ test("each entry is a step to go back to, looked at but not written on, and noth
  * PICKED UP AGAIN, THE STEPS ARE STILL THERE. It was a kept puzzle: the run carried
  * the grid and not its steps, so Continue opened it with one step and nothing to
  * scrub. Played, paused, left by the site's own navigation and picked up from My
- * games, as he did.
+ * games, as a player does.
  */
 test("a puzzle picked up again from My games still has every step to go back through", async ({ page }) => {
   const seed = freshPuzzleSeed();

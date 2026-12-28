@@ -109,12 +109,12 @@ export const PARTY_DISPLAY: Record<PartyKind, VariantCopy> = {
       "Kalah is the one most sets sold as Mancala in North America follow, and the quicker to learn. Oware is the older and deeper game, played in tournaments across West Africa and the Caribbean: choose it once both players know Kalah.",
   },
   /*
-   * TENKA, 2026-09-28: the classic game of world conquest, which the owner asked
-   * for by the name of the best-known boxed version of it. That name, its
-   * art and its wording are its owner's and appear nowhere here; the rules
-   * of a game are nobody's. So it has a name of its own, from 天下取り
-   * (tenka-tori, "taking the realm") — what Japan's warlords of the sixteenth
-   * century set out to do — and maps of the world and of Europe.
+   * TENKA, 2026-09-28: the classic game of world conquest, known by the name of
+   * the best-known boxed version of it. That name, its art and its wording are
+   * its owner's and appear nowhere here; the rules of a game are nobody's. So it
+   * has a name of its own, from 天下取り (tenka-tori, "taking the realm") — what
+   * Japan's warlords of the sixteenth century set out to do — and maps of the
+   * world and of Europe.
    */
   tenka: {
     label: "Tenka",

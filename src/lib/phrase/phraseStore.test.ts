@@ -159,8 +159,8 @@ describe("verifyPhraseFor", () => {
   });
 
   /*
-   * The property the owner asked for, at the level that decides a seat: set in one
-   * order, entered in another, and it is her.
+   * The property that matters, at the level that decides a seat: set in one order,
+   * entered in another, and it is the same member.
    */
   it("accepts the same four words in any order", async () => {
     await setPhrase(SAKURA, WORDS);
@@ -223,7 +223,8 @@ describe("verifyPhraseFor", () => {
    * people may both go by the same name, and the development database has
    * exactly that pair today. The old lookup was a `findFirst`, which answers
    * "which of these two?" with whichever row the database happened to hand back:
-   * her own words would have signed her in as him about half the time.
+   * her own words would have signed her in as the other member about half the
+   * time.
    */
   describe("when two members share a name", () => {
     const ONE = "tw1nsjdxxxxxxxxx";

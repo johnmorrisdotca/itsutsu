@@ -45,10 +45,10 @@ describe("the shape of the curve", () => {
   });
 
   it("prices every level in a number somebody chose", () => {
-    // The owner's rule from UmaKuma: a cost ending in 0 or 5 reads as a decision,
-    // where 1,447 reads as a machine's arithmetic.
-    // All but one: Level 100's own rung takes the four that make the top exactly
-    // 999,999, which is the owner's number and outranks the rounding. See the header.
+    // The rule from UmaKuma: a cost ending in 0 or 5 reads as a decision, where 1,447
+    // reads as a machine's arithmetic. All but one: Level 100's own rung takes the
+    // four that make the top exactly 999,999, which is the owner's number and
+    // outranks the rounding. See the header.
     const top = XP_LEVELS - 2;
     XP_LEVEL_COST.forEach((cost, index) => {
       if (index !== top) expect(cost % 5, `the rung into level ${index + 2}`).toBe(0);
@@ -87,8 +87,8 @@ describe("the shape of the curve", () => {
 
   it("reaches Level 100 at exactly 999,999 XP, and Level 100 is the last rung", () => {
     // `XP_LEVEL_COST` holds the price of EACH rung; `xpForLevel` is the running total,
-    // and it is the running total that must be his number. If this moves, the climb
-    // table in XP_DESIGN.md is no longer true and has to be recomputed.
+    // and it is the running total that must be the chosen number. If this moves, the
+    // climb table in XP_DESIGN.md is no longer true and has to be recomputed.
     expect(XP_LEVELS).toBe(100);
     expect(xpForLevel(100)).toBe(999_999);
     expect(xpLevelFor(999_999)).toBe(100);

@@ -61,10 +61,10 @@ describe("phraseMatches", () => {
   });
 
   /*
-   * The property the owner asked for three times, proved at the level that decides
-   * it: a phrase set in one order is entered in another and matches. Both sides
-   * go through canonicalPhrase, which is the single normaliser — this test is
-   * what would fail if a second one ever appeared.
+   * The property that matters, proved at the level that decides it: a phrase set
+   * in one order is entered in another and matches. Both sides go through
+   * canonicalPhrase, which is the single normaliser — this test is what would fail
+   * if a second one ever appeared.
    */
   it("matches the same four words tapped in a different order", async () => {
     const set = canonicalPhrase(["zebra", "acid", "mango", "flock"]);

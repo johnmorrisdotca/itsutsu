@@ -3,11 +3,10 @@ import { expect, test } from "@playwright/test";
 /**
  * The front door, after the lobby became two pages.
  *
- * Two things the owner found looking at it: the hero offered Play, Rules and Learn
- * and never mentioned the catalogue — the page a first-time visitor actually
- * wants, reachable only from the navigation. And Play carried 遊ぶ while
- * everything beside it carried nothing, which read as deliberate while Play
- * stood alone and as an oddity next to Games.
+ * Two faults in it: the hero offered Play, Rules and Learn and never mentioned the
+ * catalogue — the page a first-time visitor actually wants, reachable only from
+ * the navigation. And Play carried 遊ぶ while everything beside it carried nothing,
+ * which read as deliberate while Play stood alone and as an oddity next to Games.
  *
  * Since 2026-09-29 the hero no longer repeats the header at all: the catalogue
  * is the families just below it, and the header carries My games, Games and

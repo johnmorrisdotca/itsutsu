@@ -45,7 +45,7 @@ import { boardSizeMarkVoice, boardSizeNumeralPx } from "./boardSizeVoice";
  *
  * `side` is the board; `size` is the picture, one of the site's three — regular
  * in the set-up block, large on the doorstep, twice it. The block's 70px is the
- * size the owner chose for every picture on the site.
+ * size for every picture on the site.
  */
 export function BoardSizeMark({ side, size, words, className = "", numeral }: BoardSizeMarkProps) {
   const say = usePageTranslations();

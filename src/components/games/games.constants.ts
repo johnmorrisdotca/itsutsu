@@ -19,7 +19,7 @@ import type { PictureSize } from "./games.types";
  * There were eight. A game's picture was 20, 24, 40 or 48 by where it sat, a
  * family's 56, an opening's 44, an opponent's stone 36, a board block 70 and
  * the doorstep's board 112. Each was a sound local answer, and together they
- * were the thing the owner saw.
+ * were what a reader saw.
  *
  * REGULAR IS THE BOARD TILE'S 70px, read from the code rather than guessed: it
  * was `BOARD_MARK_PX`, the 48px mark plus the 16px size line and 6px gap the

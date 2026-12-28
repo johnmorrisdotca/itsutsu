@@ -8,9 +8,9 @@ import { WORDLIST } from "../src/lib/phrase/wordlist.constants";
 import { shownName } from "../src/lib/rating/shownName";
 
 /**
- * The kitchen table: one iPad, the owner signed in, and his daughter taking the
- * free seat AS HERSELF so the game counts for her, by finding her own name in a
- * list and tapping four words.
+ * The kitchen table: one iPad, the owner signed in, and a child taking the free
+ * seat AS HERSELF so the game counts for her, by finding her own name in a list
+ * and tapping four words.
  *
  * Two screens, driven the way a reader drives them rather than by calling the API
  * directly, per AGENTS.md's "A Test That Does What A User Would Not Do" — and
@@ -120,14 +120,14 @@ test.describe("four words are how you get back to your games", () => {
 
     const johnPage = await johnContext.newPage();
     /*
-     * He takes black first, which the comment above assumed and nothing did.
-     * Creating a game through the API binds NEITHER seat — a seat is bound by
-     * a challenge or by somebody following its link — so both were free, and
+     * The owner takes black first, which the comment above assumed and nothing
+     * did. Creating a game through the API binds NEITHER seat — a seat is bound
+     * by a challenge or by somebody following its link — so both were free, and
      * the panel rightly refuses to sit anybody down until it is told which
-     * chair they mean. The button stayed disabled for two minutes and the
-     * spec read it as the phrase being rejected.
+     * chair they mean. The button stayed disabled for two minutes and the spec
+     * read it as the phrase being rejected.
      *
-     * Following his own seat link is what a person does, and it leaves white
+     * Following one's own seat link is what a person does, and it leaves white
      * as the only free seat, which is the situation this test is about.
      */
     await johnPage.goto(`/games/gomoku/match/${game.id}/seat/${game.blackToken}`);
@@ -140,7 +140,8 @@ test.describe("four words are how you get back to your games", () => {
     /*
      * THE WAY BACK, BEFORE THE WAY THERE. A wrong tap has to be undoable or the
      * list is a trap — and per AGENTS.md a one-directional test finds
-     * one-directional bugs. So: tap him, change her mind, and the list is back.
+     * one-directional bugs. So: tap the name, change one's mind, and the list
+     * is back.
      */
     await tapName(johnPage, john.name);
     await johnPage.getByTestId("sit-as-who").click();
@@ -164,11 +165,11 @@ test.describe("four words are how you get back to your games", () => {
      *
      * Second, and this is the sharper claim: THIS tab is now bound to her seat.
      * `resolveSeat` prefers the seat cookie this claim just set over the owner's own
-     * signed-in account, exactly the way it prefers a scanned seat link over
-     * the account that scanned it — so reloading this same tab now shows the
-     * board from HER side, and the opponent on screen has flipped to him. If
-     * the claim had silently failed, this tab would still be his and would
-     * show no opponent line change at all.
+     * signed-in account, exactly the way it prefers a scanned seat link over the
+     * account that scanned it — so reloading this same tab now shows the board from
+     * HER side, and the opponent on screen has flipped to him. If the claim had
+     * silently failed, this tab would still be the owner's and would show no
+     * opponent line change at all.
      */
     await expect(johnPage.getByTestId("sit-as-open")).toHaveCount(0);
     await expect(johnPage.getByTestId("opponent-line")).toContainText(shownName(john.name));
@@ -201,14 +202,14 @@ test.describe("four words are how you get back to your games", () => {
 
     const johnPage = await johnContext.newPage();
     /*
-     * He takes black first, which the comment above assumed and nothing did.
-     * Creating a game through the API binds NEITHER seat — a seat is bound by
-     * a challenge or by somebody following its link — so both were free, and
+     * The owner takes black first, which the comment above assumed and nothing
+     * did. Creating a game through the API binds NEITHER seat — a seat is bound
+     * by a challenge or by somebody following its link — so both were free, and
      * the panel rightly refuses to sit anybody down until it is told which
-     * chair they mean. The button stayed disabled for two minutes and the
-     * spec read it as the phrase being rejected.
+     * chair they mean. The button stayed disabled for two minutes and the spec
+     * read it as the phrase being rejected.
      *
-     * Following his own seat link is what a person does, and it leaves white
+     * Following one's own seat link is what a person does, and it leaves white
      * as the only free seat, which is the situation this test is about.
      */
     await johnPage.goto(`/games/gomoku/match/${game.id}/seat/${game.blackToken}`);

@@ -114,7 +114,8 @@ test.describe("a live page's own hand-backs keep the document", () => {
       const game = (await started.json()) as { id: string; blackToken: string };
       mine(game.id);
 
-      // The owner takes black by his own link, then comes back to the game the usual way: from /play.
+      // The owner takes black by the owner's seat link, then comes back to the game the usual way:
+      // from /play.
       const page = await johnContext.newPage();
       await page.goto(`/games/gomoku/match/${game.id}/seat/${game.blackToken}`);
       await page.goto("/play");
@@ -123,7 +124,7 @@ test.describe("a live page's own hand-backs keep the document", () => {
       await ready(page, "shared-game");
       await ready(page, "sit-as-closed");
 
-      // He hands the iPad over, and she sits down as herself.
+      // The owner hands the iPad over, and she sits down as herself.
       await page.getByTestId("sit-as-open").click();
       const list = page.getByTestId("sit-as-members");
       await expect(list).toBeVisible();
@@ -131,7 +132,8 @@ test.describe("a live page's own hand-backs keep the document", () => {
       for (const word of words) await tapWord(page, word);
       await page.getByTestId("sit-as-submit").click();
 
-      // Seated: nothing offers the seat any more, and this tab plays her side against him.
+      // Seated: nothing offers the seat any more, and this tab plays her side against the
+      // owner.
       await expect(page.getByTestId("opponent-line")).toContainText(shownName(john.name));
       await expect(page.getByTestId("sit-as-open")).toHaveCount(0);
       await kept("the board somebody sat down at");

@@ -6,9 +6,9 @@ import "server-only";
  * NOBODY TYPES ANYTHING. To claim a seat at the kitchen table, people find their
  * name and their four words match up with it. Nobody types anything to find it.
  *
- * That is not only a convenience. This feature exists so his twelve-year-old can
- * take her own seat on his iPad, and the word picker was built with no text box
- * on purpose — she taps words rather than typing a password. Asking her to type a
+ * That is not only a convenience. This feature exists so a child can take her own
+ * seat on a parent's iPad, and the word picker was built with no text box on
+ * purpose — she taps words rather than typing a password. Asking her to type a
  * name first was a keyboard in the middle of a design that had removed one.
  *
  * AND IT DISSOLVES THE UNIQUENESS PROBLEM RATHER THAN SOLVING IT. Claiming used

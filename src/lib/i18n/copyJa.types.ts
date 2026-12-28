@@ -7,10 +7,10 @@ import type { Review } from "./messageReview";
  * English keeps the names, the numbers and the fields that are not words).
  *
  * Every sentence carries `back`, what the Japanese literally says read back
- * into English, for the same reason the phrase table's drafted file does:
- * the owner does not read Japanese and both sites publish it under his name.
- * A line is a tuple, `["日本語", "literal English"]`, so a table of two
- * hundred rule bullets stays one line a bullet.
+ * into English, for the same reason the phrase table's drafted file does: the
+ * owner does not read Japanese and both sites publish it in the owner's name. A
+ * line is a tuple, `["日本語", "literal English"]`, so a table of two hundred rule
+ * bullets stays one line a bullet.
  */
 
 /** Who read an entry: the phrase table's own `Review`, so a sibling table is stamped the way a phrase is. */

@@ -169,16 +169,16 @@ export const WORD_TILE =
 export const WORD_TILE_EMPTY = "surface-light border-rule bg-white text-ink";
 export const WORD_TILE_TYPED = "surface-light border-ink-soft bg-white text-ink";
 /*
- * The `dark:` colours are chosen for a reader who cannot tell green from grey
- * or orange from yellow, and `wordTileColours.coverage.test.ts` holds them to
- * it. The owner's ticket, 2026-11-02: the dark theme's moss, ochre, kana yellow and
- * muted grey came out as green against grey 10 to 19 apart and orange against
- * yellow 9 to 18 apart (CIE Lab distance, Machado's simulation of protanopia,
- * deuteranopia and tritanopia), where the light theme's are 31 or more. Hue is
- * what those readers lose, so the four are told apart by LIGHTNESS as well: a
- * dark grey for not in the word, a mid mint, a deeper orange, a bright yellow.
- * Each pair is at least 31 apart in all three, and each letter reads at 4.5:1.
- * The light theme keeps the site's own tokens.
+ * The `dark:` colours are chosen for a reader who cannot tell green from grey or
+ * orange from yellow, and `wordTileColours.coverage.test.ts` holds them to it. On
+ * 2026-11-02 the dark theme's moss, ochre, kana yellow and muted grey came out as
+ * green against grey 10 to 19 apart and orange against yellow 9 to 18 apart (CIE
+ * Lab distance, Machado's simulation of protanopia, deuteranopia and tritanopia),
+ * where the light theme's are 31 or more. Hue is what those readers lose, so the
+ * four are told apart by LIGHTNESS as well: a dark grey for not in the word, a mid
+ * mint, a deeper orange, a bright yellow. Each pair is at least 31 apart in all
+ * three, and each letter reads at 4.5:1. The light theme keeps the site's own
+ * tokens.
  */
 export const WORD_TILE_MARK: Record<"hit" | "near" | "kin" | "miss", string> = {
   hit: "border-moss bg-moss text-ivory dark:border-[#79ac8c] dark:bg-[#79ac8c]",

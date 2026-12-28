@@ -18,11 +18,11 @@ import type { SetUpSectionProps } from "./setUp.types";
  *
  * A GROUP IS STILL A HEADING; A SETTLED CHOICE IS A ROW SAYING WHAT IT IS.
  * `SetUpFold` folds the choices that already have an answer — the opening, the
- * opponent, the ratings, the handicap — down to one row that prints the answer
- * and the way to change it (the owner again, 2026-09-18, on a screen he had mostly
- * already settled). That is not what this comment was written against: the fold
- * it was written against said nothing at all about what it was hiding. This
- * component is still what heads a group of them, and folds nothing itself.
+ * opponent, the ratings, the handicap — down to one row that prints the answer and
+ * the way to change it (for a screen mostly already settled). That is not what
+ * this comment was written against: the fold it was written against said nothing
+ * at all about what it was hiding. This component is still what heads a group of
+ * them, and folds nothing itself.
  */
 export function SetUpSection({ title, kanji, testId, children }: SetUpSectionProps) {
   const heading = useId();

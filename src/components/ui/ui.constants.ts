@@ -14,12 +14,11 @@ export const BUTTON_BASE =
 /*
  * A CONTROL A CHILD TAPS ON AN IPAD, which the ordinary button is not.
  *
- * `BUTTON_BASE` is a mouse-sized control: 1.5 units of vertical padding on
- * 14px text comes out around thirty pixels tall. The owner has said twice that the
- * buttons on the four-words screens are too small, and that screen is the one
- * his twelve-year-old uses — dozens of taps to find four words and her own
- * name, on glass, with a fingertip. Forty-eight pixels is the size a fingertip
- * actually hits.
+ * `BUTTON_BASE` is a mouse-sized control: 1.5 units of vertical padding on 14px
+ * text comes out around thirty pixels tall. The buttons on the four-words screens
+ * are easily too small, and that screen is one a twelve-year-old uses — dozens of
+ * taps to find four words and her own name, on glass, with a fingertip.
+ * Forty-eight pixels is the size a fingertip actually hits.
  *
  * A SIBLING OF `BUTTON_BASE` AND NOT A MODIFIER ON IT. Both set padding and
  * text size, and Tailwind decides between conflicting utilities by their order
@@ -71,10 +70,10 @@ export const PLAY_SURFACE = "play-surface";
 export const SELECTABLE = "select-text";
 
 /*
- * ROOM THAT DOES NOT DEPEND ON THE LANGUAGE. The owner, on a game's goal panel and
- * controls moving when English became Japanese: the words change width, the
- * board and the presses must not. The set-up screen's `PICK_TILE` is the model,
- * and `e2e/language-steady.spec.ts` is what holds it.
+ * ROOM THAT DOES NOT DEPEND ON THE LANGUAGE. A game's goal panel and controls must
+ * not move when English becomes Japanese: the words change width, the board and
+ * the presses must not. The set-up screen's `PICK_TILE` is the model, and
+ * `e2e/language-steady.spec.ts` is what holds it.
  *
  * A MINIMUM, NEVER A FIXED SIZE, so a translation longer than the room wraps or
  * grows rather than being cut off.

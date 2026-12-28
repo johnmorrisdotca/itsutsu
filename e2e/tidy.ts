@@ -86,13 +86,13 @@ const SUITE_MEMBER: Prisma.MemberWhereInput = {
  * enough: one member was at five times even the relieved limit.
  *
  * **Narrow twice over, and the second mark is the important one.** The rule
- * this file has always kept is that sweeping by age alone would eventually
- * take away a game somebody was playing on the dev site, and that is still
- * true — so age is never the only test. A game is only a candidate if one of
- * its seats belongs to a member this suite made — `SUITE_MEMBER`, both marks,
- * because the stamp alone matched the owner's own row and would have taken his
- * unfinished games. Age is the second mark, not the first: it keeps this off a
- * game being played right now, including the suite's own while it runs.
+ * this file has always kept is that sweeping by age alone would eventually take
+ * away a game somebody was playing on the dev site, and that is still true — so
+ * age is never the only test. A game is only a candidate if one of its seats
+ * belongs to a member this suite made — `SUITE_MEMBER`, both marks, because the
+ * stamp alone matched the owner's own row and would have taken unfinished
+ * games. Age is the second mark, not the first: it keeps this off a game being
+ * played right now, including the suite's own while it runs.
  *
  * Order matters, and it is the reason this runs before `clearSeededMembers`.
  * Nothing has a foreign key to Member, so a seat is a plain id string: clear

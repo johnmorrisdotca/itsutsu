@@ -60,10 +60,10 @@ function ChampionRow({ variant, champion, say }: { variant: string; champion: Va
           <td className="py-1.5 pr-3">
             {/*
               The champion's level beside their name and their XP after the
-              rating, exactly as every table of people draws them: a champion
-              is a person on a stats table, and the owner asked for XP on all of
-              those. The level goes through `levelShown` from the total
-              `fetchChampions` read — null for a name with nobody behind it.
+              rating, exactly as every table of people draws them: a champion is
+              a person on a stats table, and all of those show XP. The level
+              goes through `levelShown` from the total `fetchChampions` read —
+              null for a name with nobody behind it.
             */}
             <span className="flex min-w-0 items-baseline gap-2">
               <PlayerLink name={champion.leader.name} memberId={champion.leader.memberId} tag={withoutLevel(champion.leader.tag ?? undefined)} />
@@ -172,7 +172,7 @@ export default async function ChampionsPage({ searchParams }: PageProps<"/champi
                 <th className="py-1 pr-3">{say("players.colGame")}</th>
                 <th className="py-1 pr-3">{say("players.colChampion")}</th>
                 <th className="py-1 pr-3">{say("players.colRating")}</th>
-                {/* Directly after Rating, where the owner put it on every stats table. */}
+                {/* Directly after Rating, as on every stats table. */}
                 <th className="py-1 pr-3" title={say("points.board.xpTitle", { site: SITE_NAME })}>
                   {say("players.colXp")}
                 </th>

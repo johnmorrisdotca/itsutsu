@@ -175,9 +175,9 @@ export function gameAwards(game: FinishedGame, side: PlayedSideFacts): XpAward[]
     awards.push({ type: XP_EVENTS.longGame, subject: game.id });
   }
 
-  /* The owner asked for the weekend. Once a weekend and not once a game, which is
-     what the ISO week as the subject says — otherwise it would be a second
-     `gameFinished` with a calendar in front of it.
+  /* Once a weekend and not once a game, which is what the ISO week as the subject
+     says — otherwise it would be a second `gameFinished` with a calendar in front
+     of it.
 
      A week is a non-empty string or it is nothing: an empty subject here would
      mean "once ever", so a caller that had nothing to say must not be read as

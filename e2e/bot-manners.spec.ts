@@ -115,10 +115,10 @@ test.describe("a computer player's manners", () => {
 
   test("says thank you at the move it ended on, not before the first stone", async () => {
     /*
-     * The owner found this on his own game: the record groups what was said by the
-     * move it was said at, and the computer's goodbye was filed under BEFORE
-     * THE FIRST STONE — so a reader saw a program thanking them for a game
-     * that had not started, sitting above a message of their own from move 42.
+     * The record groups what was said by the move it was said at, and the
+     * computer's goodbye was filed under BEFORE THE FIRST STONE — so a reader saw
+     * a program thanking them for a game that had not started, sitting above a
+     * message of their own from move 42.
      *
      * The greeting genuinely belongs there and stays there. Both are asserted
      * together, because the fix is only right if it moved one and not the

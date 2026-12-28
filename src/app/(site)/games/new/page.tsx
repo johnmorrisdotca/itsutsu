@@ -23,12 +23,11 @@ export async function generateMetadata(): Promise<Metadata> {
 /**
  * Setting a game up when no game has been chosen yet, at /games/new.
  *
- * The game itself is the first thing on the screen, which is the piece that
- * was missing. Everything else was already here: /games/<game>/new settles a
- * game somebody has already picked, and settles it properly. But there was no
- * way to say "I want a game" without first saying which — so the way in from
- * the lobby stayed a sentence with a dropdown in it, and the owner's word for that
- * was very bad design.
+ * The game itself is the first thing on the screen, which is the piece that was
+ * missing. Everything else was already here: /games/<game>/new settles a game
+ * somebody has already picked, and settles it properly. But there was no way to
+ * say "I want a game" without first saying which — so the way in from the lobby
+ * stayed a sentence with a dropdown in it, which was bad design.
  *
  * The two screens are one screen. This is it with the game still to choose;
  * the other is it with the game named by the address, where offering to change

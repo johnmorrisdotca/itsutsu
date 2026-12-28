@@ -28,14 +28,14 @@
  * lives: the page fills it from `PLAYER_SESSION_DAYS`, so the sentence cannot
  * drift from the cookie.
  *
- * THE WORDS ARE PHRASES NOW (ENJA-11). The sentences this comment calls "these"
- * live in `phrases.privacy.constants.ts` in English and, beside their literal
- * back-translation, in `ja.drafted.privacy.constants.ts` in Japanese; this file
- * keeps the order of the page, each section's anchor and the kanji beside its
- * heading, which do not change with the reader. The English is still the text
- * the owner approved and the one the test reads, and the Japanese page says so at its
- * head: the English version governs. A sentence here is changed in the phrase
- * file, its Japanese in the same change, and the date below moves.
+ * THE WORDS ARE PHRASES NOW (ENJA-11). The sentences this comment calls "these" live
+ * in `phrases.privacy.constants.ts` in English and, beside their literal
+ * back-translation, in `ja.drafted.privacy.constants.ts` in Japanese; this file keeps
+ * the order of the page, each section's anchor and the kanji beside its heading,
+ * which do not change with the reader. The English is still the approved text and the
+ * one the test reads, and the Japanese page says so at its head: the English version
+ * governs. A sentence here is changed in the phrase file, its Japanese in the same
+ * change, and the date below moves.
  */
 
 import type { OutlineSection } from "@/components/layout/documentOutline";

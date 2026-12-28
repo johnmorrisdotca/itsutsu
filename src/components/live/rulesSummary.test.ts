@@ -28,7 +28,7 @@ const plain = { obstacles: "none", opening: "free", handicap: NO_HANDICAP, headS
 
 describe("describeRules", () => {
   it("names the board a game is actually played on, not the number in the row", () => {
-    // The case the owner found: stored 9, drawn 16.
+    // The case: stored 9, drawn 16.
     const line = describeRules({ ...plain, variant: "halma", size: 9 }, say);
     expect(line, "the label repeated a size Halma does not have").toContain("16×16");
     expect(line).not.toContain("9×9");
@@ -48,8 +48,8 @@ describe("describeRules", () => {
   it("still says what the game is, and adds the board's own name", () => {
     const line = describeRules({ ...plain, variant: "halma", size: 9 }, say);
     expect(line).toContain("Halma");
-    // 16 is "Sixteen 十六路" in the size table; 9 is "Mini", which is what
-    // the owner saw and what made the two halves visibly disagree.
+    // 16 is "Sixteen 十六路" in the size table; 9 is "Mini", which is what made
+    // the two halves visibly disagree.
     expect(line).toContain("Sixteen");
     expect(line).not.toContain("Mini");
   });

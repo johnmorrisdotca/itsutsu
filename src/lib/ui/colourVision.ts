@@ -1,12 +1,12 @@
 /**
  * HOW FAR APART TWO COLOURS ARE FOR A READER WHO SEES COLOUR DIFFERENTLY.
  *
- * A colour is run through Machado, Oliveira and Fernandes's matrix for
- * protanopia, deuteranopia or tritanopia (2009, full severity, on linear sRGB),
- * and two colours' distance is CIE76 in Lab: the straight-line distance, where
- * about 2 is the least a trained eye can see and 30 or more is two colours
- * nobody takes for one. It is the measure the owner's ticket of 2026-11-02 used, so a
- * number read here is the number the ticket quotes.
+ * A colour is run through Machado, Oliveira and Fernandes's matrix for protanopia,
+ * deuteranopia or tritanopia (2009, full severity, on linear sRGB), and two colours'
+ * distance is CIE76 in Lab: the straight-line distance, where about 2 is the least a
+ * trained eye can see and 30 or more is two colours nobody takes for one. It is the
+ * measure the ticket of 2026-11-02 used, so a number read here is the number the
+ * ticket quotes.
  *
  * It is a check, run by tests, and is imported by nothing a page loads.
  */

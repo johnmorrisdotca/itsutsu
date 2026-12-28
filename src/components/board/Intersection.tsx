@@ -127,11 +127,11 @@ export function Intersection({
         * is a circle again. HEX_LATTICE's inverse, exactly — the board's own
         * fitting scale is uniform and never made a circle into anything else.
         *
-        * A piece the turn guide holds back is dimmed here, whole: it is still
-        * on the board and still the player's, only not a move this turn. "Ever
-        * so slightly", in the owner's words — at 45% a black man all but vanished
-        * into the dark squares of the ink board, which is dimming it off the
-        * board rather than out of the choice.
+        * A piece the turn guide holds back is dimmed here, whole: it is still on
+        * the board and still the player's, only not a move this turn. Ever so
+        * slightly: at 45% a black man all but vanished into the dark squares of
+        * the ink board, which is dimming it off the board rather than out of the
+        * choice.
         */}
       <span
         className="pointer-events-none absolute inset-0 flex items-center justify-center"

@@ -7,11 +7,12 @@ import { ready } from "./support";
 /**
  * GO SAYS WHAT A BEGINNER NEEDS TOLD, in a first game.
  *
- * He was winning; the computer had passed; he played into his own group's eye
- * and lost it all with the next stone. Nothing on the board had said the game
- * could end, or that the stone was fatal. This drives the board a player uses:
- * the other side has passed, so the help says so; the player clicks a point
- * that leaves their stone one liberty, and the help warns before it is sent.
+ * A player was winning; the computer had passed; a stone played into that
+ * group's own eye and lost it all with the next stone. Nothing on the board had
+ * said the game could end, or that the stone was fatal. This drives the board a
+ * player uses: the other side has passed, so the help says so; the player
+ * clicks a point that leaves their stone one liberty, and the help warns before
+ * it is sent.
  *
  * IT BRINGS ITS OWN WORLD: two members nobody else has met and one game. The
  * stones before the subject are played through the move API with each seat's

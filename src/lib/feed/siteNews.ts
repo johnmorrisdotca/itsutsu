@@ -50,13 +50,13 @@ export type NewsGame = {
  * WHETHER A GAME COULD BE A GAME'S FIRST, as the feed means it: two different
  * members in the seats, and at least one of them a person.
  *
- * Not a game against yourself at one screen — that is how a new game gets
- * tried out before anybody else has seen it, and "played for the first time"
- * would then be a sentence about the owner testing his own work. Not two programs
- * either: a ladder-filling batch is not anybody playing. `siteNewsWrite.ts`
- * asks the database the same question about every earlier game, so the first
- * game that passes this is the one announced, and a practice game before it
- * does not take its place.
+ * Not a game against yourself at one screen — that is how a new game gets tried
+ * out before anybody else has seen it, and "played for the first time" would then
+ * be a sentence about the owner testing the site. Not two programs either: a
+ * ladder-filling batch is not anybody playing. `siteNewsWrite.ts` asks the
+ * database the same question about every earlier game, so the first game that
+ * passes this is the one announced, and a practice game before it does not take
+ * its place.
  */
 export function mayBeFirstGame(game: NewsGame): boolean {
   const { blackMemberId: black, whiteMemberId: white } = game;

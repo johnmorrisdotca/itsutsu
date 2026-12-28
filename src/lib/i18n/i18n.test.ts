@@ -45,9 +45,9 @@ describe("saying something", () => {
 });
 
 /*
- * The owner's rule: the kanji stays put whatever language is chosen, and the
- * English half beside it is the half that switches. These are the cases that
- * rule does not state and cannot survive without.
+ * The kanji stays put whatever language is chosen, and the English half beside
+ * it is the half that switches. These are the cases that rule does not state
+ * and cannot survive without.
  */
 describe("LOCALE + JP", () => {
   it("leaves English exactly as it was", () => {

@@ -40,7 +40,7 @@ describe("remembering how somebody likes the players page narrowed", () => {
   it("opens with the kind of player last chosen, and never with a switch left on", () => {
     /*
      * THE OWNER'S PAGE AT 0.187.3. "Settled ratings" and "Seen lately" had been
-     * pressed on some earlier visit, were kept on his account, and a bare
+     * pressed on some earlier visit, were kept on the account, and a bare
      * /players opened with both on: "0 of 11 listed" over empty headings, and
      * "no player standings". Either switch alone can empty the list on a site
      * this size, so neither is kept; who is.

@@ -98,7 +98,8 @@ test.describe("the games index", () => {
     await ready(page, "set-up-game");
 
     const tabs = page.getByTestId("set-up-family");
-    // Every family, the ones with a game two people can play first and then the puzzles (0.285.2: the owner wanted Numbers on this screen too).
+    // Every family, the ones with a game two people can play first and then the puzzles (0.285.2: Numbers is on this
+    // screen too).
     const offered = [
       ...GAME_FAMILIES.filter((family) => boardGamesOf(family).length > 0),
       // Less a shelf kept off this screen (`notOnSetUp`: the Other family, 2026-09-25).

@@ -104,7 +104,7 @@ export const FAMILY_MOST_GAMES = 8;
  * (a family page is `/games/<slug>/family`, keyed by the GAME), so nothing a
  * reader could have bookmarked breaks. Only the ledger remembers these. (The
  * one exception, `/games/dominoes`, a family page of its own for two days, was
- * left to 404 on the owner's no-redirects rule; see the Tiles row in
+ * left to 404 on the no-redirects rule; see the Tiles row in
  * `families.data.ts`.)
  *
  * Nothing is removed from here once it is in it. A key retired today has rows

@@ -26,15 +26,14 @@ import { xpDayKey } from "./xpDay";
  * "ON IMPORT WE WILL CALCULATE AND ASSIGN XP"
  * ─────────────────────────────────────────────────────────────────────────
  *
- * The owner's words, and this is where they are kept. A kept record is imported by a
- * commit to `legacyPlayers.data.ts` (and, for a person with no account, a
- * migration making their kept-record row). There is no import at run time to
- * hook, so the import's last step is running this — `payImportedXpForEveryone`,
- * through `importedXpPay.play.test.ts` — which is safe to run after every such
- * commit: a record already paid pays nothing, a record whose figures grew pays
- * the growth, and a record that now comes to less is reported, never clawed
- * back. A future import that does run inside the site calls `payImportedXp` for
- * the one member it touched.
+ * A kept record is imported by a commit to `legacyPlayers.data.ts` (and, for a
+ * person with no account, a migration making their kept-record row). There is no
+ * import at run time to hook, so the import's last step is running this —
+ * `payImportedXpForEveryone`, through `importedXpPay.play.test.ts` — which is safe
+ * to run after every such commit: a record already paid pays nothing, a record whose
+ * figures grew pays the growth, and a record that now comes to less is reported,
+ * never clawed back. A future import that does run inside the site calls
+ * `payImportedXp` for the one member it touched.
  *
  * ─────────────────────────────────────────────────────────────────────────
  * WHAT IT DOES NOT WRITE, AND WHY

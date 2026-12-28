@@ -17,10 +17,10 @@ import type { RulesDraft } from "./rulesDraft";
  * LONGER DOES BEFORE CHANGING IT BACK.
  * ──────────────────────────────────────────────────────────────────────────
  *
- * The owner asked for the doorstep four times. Each earlier answer improved the
- * screen where a game is CHOSEN and left the press that starts it going
- * straight to a board — "settle the rules before the game exists" reads as one
- * screen and is two — so this gate pinned the press to `Doorstep.tsx`.
+ * Each earlier answer improved the screen where a game is CHOSEN and left the
+ * press that starts it going straight to a board — "settle the rules before the
+ * game exists" reads as one screen and is two — so this gate pinned the press
+ * to `Doorstep.tsx`.
  *
  * What it pinned was the LOCATION rather than the promise, and the location turned
  * out to cost a screen. The two screens were stating the same rules a press apart:

@@ -146,11 +146,10 @@ test.describe("a game's page answers the whole errand", () => {
      * somewhere else to finish the errand."
      *
      * ON PLAYED HERE, NOT ON THE LADDER, and that is a decision rather than an
-     * accident. The ladder beside it is a side-view — rank, player, rating, in
-     * a 288px column — because the owner asked for one in those words, and a column
-     * of actions does not belong in it. Played here is in the wide column and
-     * is literally the people who played this game, which is what the
-     * criterion names. Both of his asks are kept; neither is traded away.
+     * accident. The ladder beside it is a side-view — rank, player, rating, in a
+     * 288px column — and a column of actions does not belong in it. Played here is
+     * in the wide column and is literally the people who played this game, which is
+     * what the criterion names. Both asks are kept; neither is traded away.
      *
      * A count rather than a fixed number: who has played gomoku here depends
      * on rows this spec did not create, and a name with no member row behind

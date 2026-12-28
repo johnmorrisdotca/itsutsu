@@ -2,10 +2,10 @@
  * Plays computer against computer, as real games somebody can open and watch.
  *
  * Every measured table of bot strength so far — the ladder report, the
- * specialists' own series — was played in memory inside a test and thrown
- * away. The numbers were real and the games were not: there was nothing to
- * click into, nothing to step through, and no way to see WHY one player beats
- * another. The owner asked three times for the games themselves.
+ * specialists' own series — was played in memory inside a test and thrown away.
+ * The numbers were real and the games were not: there was nothing to click
+ * into, nothing to step through, and no way to see WHY one player beats
+ * another. The games themselves are what is needed.
  *
  * So these are ordinary rows. They are created the way a live game is created,
  * played by the same code that answers a real request, and read afterwards by

@@ -95,7 +95,7 @@ test("a grid solved before its answer was kept shows it solved, worked out from 
     select: { id: true },
   });
   try {
-    // Opened as the owner opened his: from the list of his own solves.
+    // Opened from the list of one's own solves.
     await page.goto(`/games/${PUZZLE_SLUGS.numberPlace}/me`);
     await page.locator(`[data-testid="puzzle-own-solve-time"][data-solve="${old.id}"]`).click();
     await expect(page).toHaveURL(new RegExp(`/me/${old.id}$`));

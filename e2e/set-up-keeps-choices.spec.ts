@@ -155,7 +155,7 @@ test.describe("the set-up screen keeps its choices", () => {
       expect(asked, "choosing a game asked the server").toEqual([]);
       expect(await documentMark(page)).toBe("same document");
 
-      // THE RELOAD, which is the owner's complaint.
+      // THE RELOAD, which is where the fault was.
       await page.reload();
       await ready(page, "set-up-game");
       await expect(chosenGame(page)).toHaveAttribute("data-variant", "checkers");

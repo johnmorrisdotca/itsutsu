@@ -10,13 +10,12 @@ import { PHRASE_LENGTH } from "@/lib/phrase/phrase";
  * Nothing in the ticket changes when a word is moved, and nothing here asks
  * the ticket to.
  *
- * What moving is FOR is the person. Four words arranged into an order you
- * find memorable is most of how you remember them — "yo-yo zebra" is a
- * picture, "zebra yo-yo" is two words — and sliding a word into place is
- * simply satisfying, which matters on a screen a child uses. The owner asked for
- * it twice. Do not remove the feature as pointless on the grounds that the
- * order does not matter: it does not matter to the hash, and it matters to
- * her.
+ * What moving is FOR is the person. Four words arranged into an order you find
+ * memorable is most of how you remember them — "yo-yo zebra" is a picture,
+ * "zebra yo-yo" is two words — and sliding a word into place is simply
+ * satisfying, which matters on a screen a child uses. Do not remove the feature
+ * as pointless on the grounds that the order does not matter: it does not matter
+ * to the hash, and it matters to her.
  *
  * So there are two lists. The ticket's `slots` say WHICH words are kept and
  * are the only authority on that. The arrangement says WHERE each is shown,

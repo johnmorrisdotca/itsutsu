@@ -3,9 +3,8 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 /**
  * A record follows the person, not the spelling.
  *
- * The owner, looking at the Players page on 0.129.1: "Why does [a member] has 0 games
- * played???" She had seven. Nothing was lost and no migration was needed — the
- * question was wrong.
+ * The Players page on 0.129.1 showed 0 games played for a member who had seven.
+ * Nothing was lost and no migration was needed — the question was wrong.
  *
  * A game stores the names as they were PLAYED, so every one of hers says
  * her full name. She renamed to a nickname, the page asked for a record
@@ -81,7 +80,8 @@ describe("a member who has renamed", () => {
   it("had no record at all when asked for by their new name — the bug", async () => {
     stored = [asBlack("a", true), asBlack("b", false)];
 
-    // No member id: exactly what the page used to ask, and the answer the owner saw.
+    // No member id: exactly what the page used to ask, and the answer the page
+    // showed.
     const record = await fetchPlayerRecord("Sakuchan");
 
     expect(record.games, "this is the reported bug, kept as the thing being fixed").toBe(0);

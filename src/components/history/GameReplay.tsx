@@ -338,10 +338,9 @@ export function GameReplay({
         </div>
 
         {/*
-          The record itself, which this page did not have. A scrubber says
-          WHERE you are and the list says WHAT was played — the owner asked twice
-          where the moves had gone, and the answer was that only a practice
-          game ever showed them.
+          The record itself, which this page did not have. A scrubber says WHERE
+          you are and the list says WHAT was played — the moves seemed to be
+          missing, because only a practice game ever showed them.
 
           Each one is a position to go to, because on a finished game that is
           what a move is: the whole point of reading a record is stopping at

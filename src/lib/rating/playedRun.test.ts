@@ -20,12 +20,11 @@ import { extendStreak, streakFrom, type Streak, type StreakOutcome } from "./str
  * Two of its rules are the ones a fresh implementation gets wrong, and both are
  * real rows on production:
  *
- *   - MEMBER ID ONLY. A decided game between "Meijin" and "Hidemasa Tamenoki"
- *     carries both seats' ids null, played before those member rows existed. A
- *     name fallback reads 60 games where the count says 59.
- *   - A GAME AGAINST YOURSELF IS ONE GAME, from the black seat. The owner has
- *     played himself; a naive pass over the seats gives him a win and a loss
- *     out of one game.
+ * - MEMBER ID ONLY. A decided game between "Meijin" and "Hidemasa Tamenoki"
+ * carries both seats' ids null, played before those member rows existed. A name
+ * fallback reads 60 games where the count says 59. - A GAME AGAINST YOURSELF IS
+ * ONE GAME, from the black seat. The owner has played both seats of a game; a
+ * naive pass over the seats gives one player a win and a loss out of one game.
  */
 
 /**
@@ -563,8 +562,8 @@ describe("the XP a decided game asks for", () => {
   });
 
   it("asks once for a game against yourself, from the black seat", async () => {
-    // The owner has played himself. Two calls would pay him for a win and for a loss
-    // out of one game, and move his total twice for one row.
+    // The owner has played both seats of a game. Two calls would pay one person for
+    // a win and for a loss out of one game, and move one total twice for one row.
     member("solo");
 
     await recordPlayed(game("solo", "solo", "black", "self"));
@@ -579,8 +578,8 @@ describe("the XP a decided game asks for", () => {
       "gameWon",
       "firstWinAtVariant",
     ]);
-    // And nothing about the other seat, because the other seat is him. A win
-    // over yourself is a win over nobody.
+    // And nothing about the other seat, because the other seat is the same
+    // person. A win over yourself is a win over nobody.
     expect(asked[0].types).not.toContain("wonVsPerson");
   });
 

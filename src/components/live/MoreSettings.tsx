@@ -12,14 +12,14 @@ import { SettingWords } from "./SettingWords";
  * that says what they currently are.
  *
  * WHY IT EXISTS, in numbers, because it was a measurement rather than a
- * preference. The set-up screen's two dropdowns became a picture of every
- * family and a row of board blocks, which is what the owner asked for and is 470
- * pixels taller than what it replaced. On an iPad in Safari the Start button
- * then sat below the fold — a screen where you cannot reach the button that
- * starts the game is worse than the dropdowns it replaced, and no amount of
- * trimming the pickers closed a gap that size. The five controls underneath
- * were about 230 pixels of the panel and none of them is the question the
- * screen exists to ask, so they are the ones that fold.
+ * preference. The set-up screen's two dropdowns became a picture of every family
+ * and a row of board blocks, which is wanted and is 470 pixels taller than what
+ * it replaced. On an iPad in Safari the Start button then sat below the fold — a
+ * screen where you cannot reach the button that starts the game is worse than
+ * the dropdowns it replaced, and no amount of trimming the pickers closed a gap
+ * that size. The five controls underneath were about 230 pixels of the panel and
+ * none of them is the question the screen exists to ask, so they are the ones
+ * that fold.
  *
  * CLOSED BY DEFAULT, AND HONEST ABOUT IT. A `<details>`, so a reader who has
  * not tapped it is told by the browser that there is something closed here —

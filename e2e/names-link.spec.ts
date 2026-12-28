@@ -21,9 +21,9 @@ const tidyAway = gamesMade();
  *
  * A standing rule, the twin of "every game name leads to that game", and the
  * same kind of rule: obeyed in one list, forgotten in the next list somebody
- * writes, and nobody notices until they click a name and nothing happens.
- * The owner found it on a finished game's header, where both players were named
- * and neither was a link.
+ * writes, and nobody notices until they click a name and nothing happens. It
+ * showed on a finished game's header, where both players were named and neither
+ * was a link.
  *
  * The test walks the rendered pages rather than checking that a component is
  * imported, because a name printed by a page that never calls the component
@@ -77,7 +77,7 @@ test.describe("a person's name leads to their page", () => {
     await page.goto(`/games/gomoku/match/${game.id}`);
     const header = page.getByRole("heading", { level: 1 });
     await expect(header).toContainText(shownName(me.name));
-    // Both names in the header are links, which is what the owner reported missing.
+    // Both names in the header are links, which were once missing.
     const named = header.getByTestId("player-name");
     await expect(named).toHaveCount(2);
     await expect(named.first()).toHaveAttribute("href", /\/players\//);

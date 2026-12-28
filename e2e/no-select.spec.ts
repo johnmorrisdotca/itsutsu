@@ -15,14 +15,13 @@ import { freshPuzzleSeed, ready } from "./support";
  * on the site.
  *
  * Every case here does what a reader does to select — Select All from the
- * keyboard, a drag with the mouse, a triple click — and reads what the
- * browser selected, because a computed style is a claim about the page and
- * the selection is the thing the owner saw. The computed styles are asked as well,
- * on every control and every element of every play surface, so a surface a
- * gesture happened to miss is still held. And the other half is asked every
- * time: the rules, a move list, a member's name and a text box are still
- * text, since a fix that made the whole site unselectable would pass the
- * first half and break reading.
+ * keyboard, a drag with the mouse, a triple click — and reads what the browser
+ * selected, because a computed style is a claim about the page and the selection
+ * is the thing a reader sees. The computed styles are asked as well, on every
+ * control and every element of every play surface, so a surface a gesture happened
+ * to miss is still held. And the other half is asked every time: the rules, a move
+ * list, a member's name and a text box are still text, since a fix that made the
+ * whole site unselectable would pass the first half and break reading.
  *
  * At a desk and at 390 pixels, since the phone is where a stray long press
  * or drag selects things, and the tray sits differently there.

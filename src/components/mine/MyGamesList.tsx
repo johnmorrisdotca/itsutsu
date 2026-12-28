@@ -89,7 +89,7 @@ import type { NameTag } from "@/lib/xp/nameTag.types";
  * So `?all=finished` is a page of twenty with the true count above it and the
  * way on to the older ones, rather than every finished game anybody has ever
  * played. It has to be: the whole-group read was costing 571 rows on the site
- * owner's own account, on the page he opens daily.
+ * owner's own account, on a page opened daily.
  *
  * ONE GROUP AT A TIME, and the way back is a link. Opening everything at once
  * is the page this cap exists to prevent; and a group that could be opened and

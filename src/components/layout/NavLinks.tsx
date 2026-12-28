@@ -23,9 +23,8 @@ export const NAV = [
    * and grew a section every time somebody played — so everything under the
    * queue sank a little further every week.
    *
-   * The owner's call on the wording, and it is the better one: Play already means
-   * going to play your games, so it points at them. Games is the catalogue,
-   * which is what the word says. Neither needed a new phrase.
+   * Play already means going to play your games, so it points at them. Games is
+   * the catalogue, which is what the word says. Neither needed a new phrase.
    *
    * And there is no kanji in the bar at all now. Play carried 遊ぶ while Rules,
    * Learn, Players and About beside it carried nothing — which read as
@@ -37,11 +36,10 @@ export const NAV = [
    * site's own voice and stays.
    */
   /*
-   * "MY GAMES", WHICH IS WHAT THE PAGE IS CALLED. The owner, 2026-09-24: "Play, New
-   * Game and Games is confusing... we have 3 different tabs to play games...
-   * I don't know what is what." They are ItsYourTurn's and GoldToken's three:
-   * My Games, Start a Game and the list of games. The tab said Play and the page
-   * said My games, and Play was also the word on every button that starts one.
+   * "MY GAMES", WHICH IS WHAT THE PAGE IS CALLED. Play, New game and Games read as
+   * three tabs for playing. They are ItsYourTurn's and GoldToken's three: My Games,
+   * Start a Game and the list of games. The tab said Play and the page said My
+   * games, and Play was also the word on every button that starts one.
    */
   { href: "/play", phrase: "nav.play" },
   { href: "/games", phrase: "nav.games" },
@@ -151,14 +149,14 @@ export function NavLinks() {
               }`}
             >
               {/*
-                No kanji here any more. Play was the last entry carrying one and
-                the owner asked for it to go, so the branch that drew them went with
-                it rather than sitting unused and untyped — every remaining entry
-                is one word, Admin included.
+                No kanji here any more. Play was the last entry carrying one and it
+                went, so the branch that drew them went with it rather than sitting
+                unused and untyped — every remaining entry is one word, Admin
+                included.
 
                 One word each, in the reader's own language: a Japanese reader
                 gets 遊ぶ where an English reader gets Play. That is the same
-                decision, not a reversal of it — what he took out of the bar was
+                decision, not a reversal of it — what came out of the bar was
                 two scripts at once, and there is still only ever one here.
               */}
               {say(item.phrase)}

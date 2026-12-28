@@ -30,9 +30,9 @@ import type { PuzzleKind } from "@/lib/puzzles/puzzles.types";
  * already in progress, where a row of board pictures would crowd out the
  * board it is about.
  *
- * `pictures` is the screen whose entire job is choosing — /games/new, where
- * the owner's word for the dropdown was UGLY and the games have forty board
- * photographs between them that were going unused.
+ * `pictures` is the screen whose entire job is choosing — /games/new, where a
+ * dropdown is ugly and the games have forty board photographs between them that
+ * were going unused.
  */
 export const RULES_CHOOSERS = { select: "select", pictures: "pictures" } as const;
 
@@ -168,9 +168,9 @@ export function RulesForm({
    * thing that decides whether these groups are folded at all.
    *
    * WHY THE HANDICAP GROUP FOLDS NOW, HAVING DELIBERATELY NOT FOLDED BEFORE. It
-   * used to be open always, because the owner could not find it when everything
-   * sat behind one grey line, and the note here said a fold over a fold would hide
-   * it again. That reasoning was about a fold whose closed row said NOTHING. A row
+   * used to be open always, because nobody could find it when everything sat
+   * behind one grey line, and the note here said a fold over a fold would hide it
+   * again. That reasoning was about a fold whose closed row said NOTHING. A row
    * reading "No head start · No handicap · CHANGE" is the group in plain sight, in
    * one line instead of eleven; the two instructions only conflict for a fold that
    * hides what it holds, and this one prints it.

@@ -11,10 +11,10 @@ import { COUNTRY_PHRASE } from "./countryPhrases.constants";
  *
  * The profile form has promised for a long time that "city, country and the
  * time where you are show beside your name on the players page", and the
- * country never did — the owner set his to Canada and his mother's to Japan and
- * neither appeared anywhere. The field it is stored in is free text and
- * always has been, so this reads what people actually wrote rather than
- * asking them to pick from a list they have already been past.
+ * country never did — one player was set to Canada and another to Japan and
+ * neither appeared anywhere. The field it is stored in is free text and always
+ * has been, so this reads what people actually wrote rather than asking them to
+ * pick from a list they have already been past.
  *
  * A flag emoji is two regional indicator letters, so once the country is a
  * code the flag needs no table of its own. Anything that cannot be resolved

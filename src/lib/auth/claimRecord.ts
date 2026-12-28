@@ -30,13 +30,13 @@ import type { OperatorActor } from "./operatorLog.types";
  * somebody claims it". The site draws those as the one dash left in the XP
  * column — "a name nobody has claimed".
  *
- * WHAT IT IS NOT. The two kept records from other sites — Chibi and Kyokosan —
- * are member rows marked `unclaimableBecause: "kept-record"`, and the owner's rule
- * (2026-09-09) is that such a row can never be claimed, by anybody, by any
- * route. Their names are reserved, so nothing is ever recorded under them.
- * A guest who came in with an invite code is already a member (0.203.0), and
- * keeps that same id when they add an address or four words; joining two
- * member accounts is a merge, which this does not do.
+ * WHAT IT IS NOT. The two kept records from other sites — Chibi and Kyokosan — are
+ * member rows marked `unclaimableBecause: "kept-record"`, and the rule is that
+ * such a row can never be claimed, by anybody, by any route. Their names are
+ * reserved, so nothing is ever recorded under them. A guest who came in with an
+ * invite code is already a member (0.203.0), and keeps that same id when they add
+ * an address or four words; joining two member accounts is a merge, which this
+ * does not do.
  *
  * THE RULE THE OWNER DECIDED, AND WHERE IT IS KEPT:
  *

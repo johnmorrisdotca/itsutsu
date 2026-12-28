@@ -134,12 +134,12 @@ describe("boardSizeNumeralPx", () => {
 /**
  * ONE DRAWING OF THE BOARD-SIZE MARK, EVERYWHERE.
  *
- * The inconsistency the owner reported was not a component drawing the wrong thing;
- * it was two ways of drawing the same thing and a caller picking between them.
- * Deleting the second form fixes today's picker, and this is what keeps a
- * third from arriving: a file that draws a little board of its own out of the
- * shared gradient is a second board-size mark waiting to disagree with this
- * one, so every file that names the lattice is listed here with its reason.
+ * The inconsistency was not a component drawing the wrong thing; it was two ways of
+ * drawing the same thing and a caller picking between them. Deleting the second
+ * form fixes today's picker, and this is what keeps a third from arriving: a file
+ * that draws a little board of its own out of the shared gradient is a second
+ * board-size mark waiting to disagree with this one, so every file that names the
+ * lattice is listed here with its reason.
  */
 describe("the lattice is drawn in one place", () => {
   const ALLOWED = [

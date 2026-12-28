@@ -94,12 +94,12 @@ export function TurnBanner({
    * A seat posted for anyone, before anybody has answered it.
    *
    * This said "Your move — you are Black", which is true and is not what is
-   * happening: the owner posted a seat meaning to wait, and got something that
-   * read as a game already under way against an opponent who did not exist.
-   * The board stays playable, because opening before your opponent arrives is
-   * how the elder turn-based sites worked and is a thing somebody may want to
-   * do — but it is offered rather than announced, and the sentence says what
-   * the game is actually doing.
+   * happening: somebody who posted a seat meaning to wait got something that
+   * read as a game already under way against an opponent who did not exist. The
+   * board stays playable, because opening before your opponent arrives is how
+   * the elder turn-based sites worked and is a thing somebody may want to do —
+   * but it is offered rather than announced, and the sentence says what the
+   * game is actually doing.
    */
   /*
    * A GAME PROPOSED TO SOMEBODY, BEFORE THEY HAVE ANSWERED.

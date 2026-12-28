@@ -7,13 +7,13 @@ const keys = Object.keys(english);
 /**
  * The review sheet, built from the dictionaries themselves.
  *
- * The owner does not read Japanese. That makes a page he can hand to somebody who
- * does the difference between publishing text he has checked and publishing
- * text he has been told about — so the page has to be the text that actually
- * ships, not a copy of it somebody kept up to date. Building it from the same
- * modules the site renders from is what makes that true by construction, and
- * `japanese.coverage.test.ts` fails the build when the file on disk and this
- * function disagree.
+ * The owner does not read Japanese. That makes a page that can be handed to
+ * somebody who does the difference between publishing text that has been checked
+ * and publishing text the owner has only been told about — so the page has to be
+ * the text that actually ships, not a copy of it somebody kept up to date.
+ * Building it from the same modules the site renders from is what makes that
+ * true by construction, and `japanese.coverage.test.ts` fails the build when the
+ * file on disk and this function disagree.
  */
 
 /** Where a phrase is met, and how often — which is the order to review in. */

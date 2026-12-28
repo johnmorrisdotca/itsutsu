@@ -13,7 +13,7 @@ import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG } from "@/components/ui/ui.con
  * starts a game of Gomoku. Play leads to the game settings page, the page before
  * the game starts.
  *
- * He is right about more than the accident. A press of this knew ONE thing — a
+ * There is more to it than the accident. A press of this knew ONE thing — a
  * person, or a game to repeat, or a position — and filled the rest in from
  * defaults nobody had been shown: the game was always freestyle, the board was
  * whatever the schema said, the clock was whatever was left over. So the only

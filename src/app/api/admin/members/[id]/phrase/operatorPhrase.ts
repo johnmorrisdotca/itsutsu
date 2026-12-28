@@ -18,10 +18,9 @@ import { setPhrase } from "@/lib/phrase/phraseStore";
  *
  * IT REVERSES A DECISION THAT WAS WRITTEN DOWN ELSEWHERE. `pickTicket.ts` and
  * `/api/me/phrase/draw` both said, in as many words, that a parent setting a
- * child's words was ruled out by name — because a credential an adult can set
- * stops proving it is her. The owner asked for it anyway; both comments now say so,
- * because a rule stated in one place and contradicted by what ships is worse
- * than no rule.
+ * child's words was ruled out by name — because a credential an adult can set stops
+ * proving it is her. It is allowed anyway; both comments now say so, because a rule
+ * stated in one place and contradicted by what ships is worse than no rule.
  *
  * What that older rule was really protecting is untouched: one MEMBER still
  * cannot drive another member's pick. The ticket is bound to the member the

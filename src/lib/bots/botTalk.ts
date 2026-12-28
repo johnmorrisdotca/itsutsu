@@ -10,12 +10,12 @@ import { botInSeat } from "./bots";
 /**
  * The computer players' manners.
  *
- * The owner played a game of draughts against Dan, said hello and thank you with
- * the buttons that sit under every board, and Dan said nothing — not at the
- * start and not at the end. They are meant to be players in
- * their own right: they hold a seat, they carry a rating, they have a page.
- * Silence made them feel like a mechanism instead of an opponent, and this is
- * the cheapest place to keep that from being true.
+ * In a game of draughts against Dan, a player said hello and thank you with the
+ * buttons that sit under every board, and Dan said nothing — not at the start
+ * and not at the end. They are meant to be players in their own right: they hold
+ * a seat, they carry a rating, they have a page. Silence made them feel like a
+ * mechanism instead of an opponent, and this is the cheapest place to keep that
+ * from being true.
  *
  * They say exactly two things, at the two moments a person would say them,
  * and both come from the same list of phrases a person is offered. Nothing
@@ -66,10 +66,10 @@ async function say(
    *
    * It was always null, which is right for a greeting and was wrong for
    * everything else: the record groups what was said by the move it was said
-   * at, so "Good game, thank you" filed itself under BEFORE THE FIRST STONE
-   * and the reader saw a computer thanking them for a game that had not
-   * started. The owner spotted it on his own game — the bot's goodbye sat above
-   * move 42 while his own, at move 56, sat where it belonged.
+   * at, so "Good game, thank you" filed itself under BEFORE THE FIRST STONE and
+   * the reader saw a computer thanking them for a game that had not started. It
+   * showed in a real game — the bot's goodbye sat above move 42 while the
+   * player's, at move 56, sat where it belonged.
    */
   at: number | null,
 ): Promise<void> {

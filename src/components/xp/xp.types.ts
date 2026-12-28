@@ -99,11 +99,10 @@ export type LevelNameProps = {
  * Somebody's standing on a page ABOUT them: the level and the total.
  *
  * `xp` is optional because the absence and a nought are different facts —
- * `MemberLevel`'s own comment sets out all three answers and why one of them
- * draws nothing. A lookup that did not select the column hands `undefined`, and
- * that must not become a `0` on the way here: since the owner settled that nought is
- * level 1, a defaulted `0` would print a real standing for somebody nobody
- * asked about.
+ * `MemberLevel`'s own comment sets out all three answers and why one of them draws
+ * nothing. A lookup that did not select the column hands `undefined`, and that must
+ * not become a `0` on the way here: since nought is level 1, a defaulted `0` would
+ * print a real standing for somebody nobody asked about.
  */
 /**
  * Whose ledger an award is drawn on: the reader's own (`/me`), or a player's

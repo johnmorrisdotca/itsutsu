@@ -4,10 +4,10 @@ import "server-only";
  * Taking a seat as somebody else on a device where somebody else is signed in.
  *
  * THE KITCHEN TABLE, which is the whole reason this feature exists. One iPad,
- * the owner signed in on it, and his twelve-year-old taking the other seat AS
- * HERSELF — so the game is rated, is in her record, and moves her standing on
- * the ladder. She proves it is her with four words; this is what happens after
- * the words are right.
+ * the owner signed in on it, and a child taking the other seat AS HERSELF — so
+ * the game is rated, is in her record, and moves her standing on the ladder.
+ * She proves it is her with four words; this is what happens after the words
+ * are right.
  *
  * WHAT IT IS NOT, and the distinction is the point rather than a nicety. Hot
  * seat — two people at one screen — shares a single token between both seats

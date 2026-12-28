@@ -24,7 +24,7 @@ const tidyAway = gamesMade();
  *
  * Both used to create a game on the press and land on its board, which was
  * defensible for a rematch — it is the same game again, so there is nothing to
- * ask — right up until the owner said what he actually wanted from it:
+ * ask — except that a rematch is a confirmation:
  *
  *   "If you choose to rematch someone for a game, then in that screen you're
  *   just confirming the rules, etc... since player and game are chosen. Perhaps
@@ -142,8 +142,7 @@ test.describe("playing a finished game again", () => {
     await expect(page.getByTestId("set-up-again")).toContainText("White");
     /*
      * THE FIELD THE OWNER ASKED FOR. A rematch that locked the game because its
-     * address named one would have failed at the one thing he wanted this screen
-     * for.
+     * address named one would have failed at the one thing this screen is for.
      */
     await expect(page.getByTestId("shared-rules-variant")).toBeVisible();
 
@@ -186,10 +185,10 @@ test.describe("playing a finished game again", () => {
     expect(next.moveTimeMs, "and the clock").toBe(86_400_000);
     expect(next.allowResign, "and the rules, including the ones that are off").toBe(false);
     /*
-     * And the line length, which this form has no row for. A freestyle game
-     * agreed at three in a row that came back needing five would be unwinnable
-     * on the board it was played on — the shape of bug the owner found in a rematched
-     * game of noughts and crosses.
+     * And the line length, which this form has no row for. A freestyle game agreed at
+     * three in a row that came back needing five would be unwinnable on the board it
+     * was played on — the shape of bug once met in a rematched game of noughts and
+     * crosses.
      */
     expect(next.winLength, "and the line length nobody was asked about").toBe(3);
     // Colours swapped: they had white, so they are black now.

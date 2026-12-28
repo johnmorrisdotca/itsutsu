@@ -186,8 +186,8 @@ describe("POST /api/games/[id]/sit-as", () => {
 
   /*
    * A full name reaches the seat and must not reach the SCREEN. The owner had the
-   * site changed to print a first name and an initial because his daughter plays
-   * here, and this answer is rendered on a device signed in as somebody else.
+   * site changed to print a first name and an initial because a child plays here,
+   * and this answer is rendered on a device signed in as somebody else.
    */
   it("says who sat down by their shown name, never the full one", async () => {
     const said = (await (await sitAs({ memberId: HER_ID, words: WORDS })).json()) as { name?: string };

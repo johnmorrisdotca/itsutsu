@@ -18,10 +18,10 @@ const under = namesPlayedUnder();
 const tidyAway = gamesMade();
 
 /*
- * This file was called "starting a game is one sentence" and tested a one-line
- * form in the lobby with dropdowns in it. The owner called that very bad design and
- * asked for a screen where the game, the board, the pace and the opponent are
- * all settled before anything exists. The sentence is gone.
+ * This file was called "starting a game is one sentence" and tested a one-line form
+ * in the lobby with dropdowns in it. That was bad design, and what replaces it is a
+ * screen where the game, the board, the pace and the opponent are all settled
+ * before anything exists. The sentence is gone.
  *
  * The INTENTIONS it carried are not, and they still live here:
  *  - asking for a game nobody is asking for posts a seat, and it is a real game

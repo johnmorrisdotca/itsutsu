@@ -28,11 +28,11 @@
  * IT BRINGS ITS OWN WORLD AND TAKES IT AWAY AGAIN
  * ─────────────────────────────────────────────────────────────────────────
  *
- * Two members with generated ids and generated names, a game between them, and
- * a `finally` that deletes the members, the game, the moves and every XpEvent it
+ * Two members with generated ids and generated names, a game between them, and a
+ * `finally` that deletes the members, the game, the moves and every XpEvent it
  * wrote. **It must never touch a real row**: the local database is shared, it
- * holds the owner's own member row, and XP written onto it would be XP he did not
- * earn — so nothing here reads or writes a member it did not create.
+ * holds the owner's own member row, and XP written onto it would be XP the owner
+ * did not earn — so nothing here reads or writes a member it did not create.
  */
 import { afterAll, describe, expect, it } from "vitest";
 

@@ -116,12 +116,12 @@ test.describe("about", () => {
   /*
    * THE GRAPH, and the thing about it that is easy to get wrong.
    *
-   * The owner asked for graphs as well as paragraphs. Its first draft drew every
+   * There are graphs as well as paragraphs. The graph's first draft drew every
    * pairing in one list, so "Kyu over Razryad" appeared twice with nothing to
    * say which game each was — and its caption asserted the top two grades come
-   * out level, which is true of the live move budget and is NOT what these
-   * bars show. A figure that disagrees with its own caption is worse than none,
-   * so the sentence is computed from the bars and this is what says so.
+   * out level, which is true of the live move budget and is NOT what these bars
+   * show. A figure that disagrees with its own caption is worse than none, so
+   * the sentence is computed from the bars and this is what says so.
    */
   test("draws each step of the computer ladder, and says nothing its own bars deny", async ({ page }) => {
     await page.goto("/about/programs");

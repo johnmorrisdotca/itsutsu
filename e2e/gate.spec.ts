@@ -110,10 +110,10 @@ test.describe("the pages that stay open", () => {
 
   test("the games, the rules and the learning are readable without an invite", async ({ page }) => {
     /*
-     * READING IS OPEN, PLAYING IS GATED — the owner's rule, and what these are.
-     * /rules and /rules/<game> used to be the open pair; a game is one address
-     * with its facets underneath now, so the catalogue, a game, and what that
-     * game IS are what a stranger may read.
+     * READING IS OPEN, PLAYING IS GATED — and what these are. /rules and
+     * /rules/<game> used to be the open pair; a game is one address with its
+     * facets underneath now, so the catalogue, a game, and what that game IS
+     * are what a stranger may read.
      */
     for (const path of [
       "/games",
@@ -164,10 +164,10 @@ test.describe("the pages that stay open", () => {
      * onto the rules page broke that the day it went out — real members' names,
      * their games, and links to their pages, on an address anybody could guess.
      *
-     * It was the same concern the owner had raised from the other side. He asked for
-     * his twelve-year-old's surname off the site's lists, and this handed it to
-     * strangers in a link: the page read "Sakura S." and the href beside it
-     * read /players/sakura-sample.
+     * It was the same concern the owner had raised from the other side. A child's
+     * surname is kept off the site's lists, and this handed it to strangers in a
+     * link: the page read "Sakura S." and the href beside it read
+     * /players/sakura-sample.
      *
      * Checked against the MARKUP rather than the rendered text, because that is
      * where the address lived. A signed-out reader must not be able to read a

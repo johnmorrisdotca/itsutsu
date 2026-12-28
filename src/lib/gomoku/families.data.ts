@@ -177,10 +177,10 @@ export const GAME_FAMILIES: GameFamily[] = [
     blurb: "Puzzles for one: a grid or a board, a few givens, and an answer to work out. Solve it on your own, against the clock.",
     /*
      * TOBIISHI 飛び石 (2026-10-05) is the eighth, and the shelf is full. Peg solitaire is a puzzle for one with a
-     * board you take pegs from, which is what the owner asked for on Small boards (shown there as a guest,
-     * `ALSO_LISTED_IN`): a puzzle's home must be a family of puzzles (`puzzles.coverage.test.ts`: a puzzle's
-     * ladder and record would show a blank on a board game's shelf), and this one and Logic puzzles are the two
-     * with room or near it. Logic puzzles is full at eight, so it is here, and the next puzzle needs a shelf.
+     * board you take pegs from, which Small boards has (shown there as a guest, `ALSO_LISTED_IN`): a puzzle's
+     * home must be a family of puzzles (`puzzles.coverage.test.ts`: a puzzle's ladder and record would show a
+     * blank on a board game's shelf), and this one and Logic puzzles are the two with room or near it. Logic
+     * puzzles is full at eight, so it is here, and the next puzzle needs a shelf.
      */
     games: ["numberPlace", "jigsaw", "diagonal", "sumCages", "moreOrLess", "towers", "meikyuu", "tobiishi"],
   },
@@ -222,13 +222,13 @@ export const GAME_FAMILIES: GameFamily[] = [
      * levels (2026-10-01) are numbered boards the same for everybody, as
      * Tsunagi's are, beside the boards it makes.
      *
-     * Tsunagi, Mahjong Solitaire and the cube joined it on 2026-10-01 (the owner,
-     * the regroup that dissolved Tiles and Other): Tsunagi, our Numberlink,
-     * is the logic puzzle that lived in Other, as the note above said it was;
-     * Mahjong Solitaire is a reasoning game of free pairs and the cube a
-     * puzzle of turns worked out a stage at a time. A `firstOfFamily` paid
-     * under `mahjong`, `cubes` or `tiles` counts as this family met
-     * (`FAMILY_ABSORBED`). Eight, the most a shelf shows.
+     * Tsunagi, Mahjong Solitaire and the cube joined it on 2026-10-01 (the
+     * regroup that dissolved Tiles and Other): Tsunagi, our Numberlink, is the
+     * logic puzzle that lived in Other, as the note above said it was; Mahjong
+     * Solitaire is a reasoning game of free pairs and the cube a puzzle of turns
+     * worked out a stage at a time. A `firstOfFamily` paid under `mahjong`,
+     * `cubes` or `tiles` counts as this family met (`FAMILY_ABSORBED`). Eight,
+     * the most a shelf shows.
      */
     title: "Logic puzzles",
     kanji: "理詰め",
@@ -334,14 +334,13 @@ export const GAME_FAMILIES: GameFamily[] = [
     key: "tables",
     /*
      * TABLES 双六. Backgammon and its relatives (2026-10-01). The owner's late father
-     * played thousands of games of them on two play-by-mail sites, and his kept
-     * record on the Honors roll named every one of them as a game not played
-     * here. They are played by Sugoroku (`@johnmorrisdotca/sugoroku`), the open-source
-     * package made for them, and each is a game of its own, as Renju is Gomoku's
-     * and Oware is Mancala's: they differ in where the checkers start, how many
-     * there are, what wins, and how many dice are thrown. A match length, the
-     * cube and the Crawford rule are not another game but the way one is played,
-     * chosen at its set-up.
+     * played thousands of games of them on two play-by-mail sites, and the kept record
+     * on the Honors roll named every one of them as a game not played here. They are
+     * played by Sugoroku (`@johnmorrisdotca/sugoroku`), the open-source package made
+     * for them, and each is a game of its own, as Renju is Gomoku's and Oware is
+     * Mancala's: they differ in where the checkers start, how many there are, what
+     * wins, and how many dice are thrown. A match length, the cube and the Crawford
+     * rule are not another game but the way one is played, chosen at its set-up.
      *
      * "Tables" is the old name of the whole family of games played on this board —
      * the Romans' tabula gave it — and 双六 (sugoroku) is the Japanese word for
@@ -368,12 +367,12 @@ export const GAME_FAMILIES: GameFamily[] = [
     /*
      * DICE 賽子. A family for the games played with dice alone.
      *
-     * It was a shelf of its own until 2026-10-01, when the owner folded its three
-     * games into Party games. It came back on 2026-10-31 with Pig, Ten Thousand, Liar's
-     * Dice and Sayu, because the board row asks for a Dice family and seven dice
-     * games cannot sit on a shelf of eight beside Party games' own four: the
-     * fold was three games with nowhere better to be, and now there is a shelf.
-     * `dice` no longer leads to `party` in `FAMILY_ABSORBED`.
+     * It was a shelf of its own until 2026-10-01, when its three games were folded into
+     * Party games. It came back on 2026-10-31 with Pig, Ten Thousand, Liar's Dice and
+     * Sayu, because the board row asks for a Dice family and seven dice games cannot
+     * sit on a shelf of eight beside Party games' own four: the fold was three games
+     * with nowhere better to be, and now there is a shelf. `dice` no longer leads to
+     * `party` in `FAMILY_ABSORBED`.
      *
      * Its games are party games, played round one device and never
      * recorded, so it counts towards no award (`RECORDED_FAMILIES`), has a page of
@@ -439,8 +438,8 @@ export const GAME_FAMILIES: GameFamily[] = [
      * Oware for two; and Tenka, world conquest for two to six.
      */
     /*
-     * 2026-10-01 (the owner): Dots and Boxes went to Small boards, Superghost to
-     * Word games, and Mexican Train came in from the dissolved Tiles family.
+     * 2026-10-01: Dots and Boxes went to Small boards, Superghost to Word games,
+     * and Mexican Train came in from the dissolved Tiles family.
      */
     games: ["mancala", "tenka", "mexicanTrain", "gunjin"],
     notOnSetUp:

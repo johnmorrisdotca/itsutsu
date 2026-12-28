@@ -38,14 +38,14 @@ import { countsOnLadder } from "./countsOnLadder";
  * counts:
  *
  * - **A game counts when it is finished and its result is not `abandoned`.**
- *   Called off before the first stone is not a result; nothing is recorded.
- * - **BY MEMBER ID ONLY, never by name.** Production carries a decided game
- *   between "Meijin" and "Hidemasa Tamenoki" with both seats' ids null,
- *   recorded before those member rows existed. A name fallback pulls it into a
- *   total it was never bound to — 60 where the count says 59.
- * - **A game against yourself is one game, counted from the black seat.** Both
- *   seats carry the one id, and a naive pass over the seats counts it twice.
- *   The owner has played himself; that game is why his record reads 14 played.
+ * Called off before the first stone is not a result; nothing is recorded. -
+ * **BY MEMBER ID ONLY, never by name.** Production carries a decided game
+ * between "Meijin" and "Hidemasa Tamenoki" with both seats' ids null, recorded
+ * before those member rows existed. A name fallback pulls it into a total it
+ * was never bound to — 60 where the count says 59. - **A game against yourself
+ * is one game, counted from the black seat.** Both seats carry the one id, and
+ * a naive pass over the seats counts it twice. The owner has played both seats
+ * of a game, which is why that record reads 14 played.
  *
  * Nothing here tests `rated`, `isHotSeat` or `isRateable`. None of those is
  * part of what PLAYED counts, and adding one would narrow this set away from

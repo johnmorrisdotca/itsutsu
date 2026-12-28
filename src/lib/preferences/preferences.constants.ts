@@ -41,12 +41,12 @@ export const PREFERENCE_SPECS = {
    * shipped on a cookie because there was nowhere honest for it to go.
    *
    * ITS TWO SWITCHES WERE KEPT BESIDE IT, as `playersSettled` and
-   * `playersActive`, until the owner's list opened empty at 0.187.3 — "no player
+   * `playersActive`, until the members list opened empty at 0.187.3 — "no player
    * standings" — on switches pressed some earlier visit. They are questions
    * asked on the day and are carried by the address alone now; see
    * `rememberedFilter.ts`. Removed from the registry rather than left declared
-   * and unread: a preference `/api/me` would accept and nothing would honour
-   * is a promise with nothing behind it. A value an account still holds under
+   * and unread: a preference `/api/me` would accept and nothing would honour is
+   * a promise with nothing behind it. A value an account still holds under
    * either name is a key the registry does not know, which it ignores.
    */
   playersWho: { options: DIRECTORY_WHO_LIST, fallback: NO_FILTER.who },
@@ -187,9 +187,9 @@ export const PREFERENCE_SPECS = {
   moveFormat: { options: MOVE_FORMAT_CHOICES, fallback: "itsutsu" },
 
   /*
-   * How a Gomoji grid is drawn: Reversi discs, Gomoku stones or letter
-   * tiles. See `wordStyles.ts`. Reversi until chosen otherwise, the look the owner
-   * settled on before asking for the choice.
+   * How a Gomoji grid is drawn: Reversi discs, Gomoku stones or letter tiles. See
+   * `wordStyles.ts`. Reversi until chosen otherwise, the look used before there
+   * was a choice.
    */
   wordStyle: { options: WORD_STYLE_LIST, fallback: WORD_STYLES.reversi },
 

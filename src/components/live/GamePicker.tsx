@@ -51,11 +51,11 @@ const STEPS: Record<string, number> = { ArrowRight: 1, ArrowLeft: -1, ArrowDown:
  * categories. Row two the games of the open family, each with the board it is
  * actually played on, its name and what it is.
  *
- * Thirty-nine games as thirty-nine tiles would be the long scrolling page
- * the owner has asked more than once not to be given. Two rows is a screenful, and
- * it reaches any game in two actions — one, when the family is already open,
- * which it is on arrival because the open family is the chosen game's own.
- * The dropdown took two. Nothing here is slower than what it replaces.
+ * Thirty-nine games as thirty-nine tiles would be the long scrolling page nobody
+ * should be given. Two rows is a screenful, and it reaches any game in two actions
+ * — one, when the family is already open, which it is on arrival because the open
+ * family is the chosen game's own. The dropdown took two. Nothing here is slower
+ * than what it replaces.
  *
  * THE NAMES HERE ARE NOT LINKS, and that is the rule kept rather than broken.
  * "If you see a name of a game, it's clickable" has one exception already
@@ -251,12 +251,11 @@ export function GamePicker({
             >
               <FamilyMark family={entry.title} size="regular" />
               {/*
-                One language, one line, under the mark. The kanji used to
-                follow the name from a laptop up, and "Pieces and twists" took
-                two lines in its tile; the owner asked for the label under an icon
-                to be English on one row. For a Japanese reader `OneName` gives
-                the kanji as the whole label, so this never hides their only
-                copy of the name.
+                One language, one line, under the mark. The kanji used to follow
+                the name from a laptop up, and "Pieces and twists" took two lines
+                in its tile; the label under an icon is English on one row. For a
+                Japanese reader `OneName` gives the kanji as the whole label, so
+                this never hides their only copy of the name.
               */}
               <span className={PICK_TILE_NAME}>
                 <OneName en={entry.title} kanji={entry.kanji} wrap />

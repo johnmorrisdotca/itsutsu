@@ -6,10 +6,10 @@
  * which makes the word game our own; the reader chooses among three styles:
  * Othello, Gomoku and Tiles.
  *
- *  - REVERSI: a disc filling each square, on the wood, ruled as a Reversi
- *    board is. The default, as the one he settled on.
- *  - GOMOKU: a stone on each crossing, the lines running between them.
- *  - TILES: a square letter tile in each cell, as the game was first drawn.
+ * - REVERSI: a disc filling each square, on the wood, ruled as a Reversi board
+ * is. The default, as the one settled on. - GOMOKU: a stone on each crossing,
+ * the lines running between them. - TILES: a square letter tile in each cell,
+ * as the game was first drawn.
  *
  * Named Reversi, as this site names the game, not Othello, a trademark. A member
  * who chose the old key reads the fallback, which is the same style.

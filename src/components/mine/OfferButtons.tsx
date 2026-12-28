@@ -19,11 +19,11 @@ import { refusalOr } from "@/lib/api/refusalText";
  *
  * NOTHING ASKS "ARE YOU SURE" HERE, and that is a decision rather than an
  * omission. `ConfirmButton` exists for things that cannot be taken back, and
- * none of these three is one: declining costs nobody anything and the offer
- * can be made again, withdrawing is somebody taking back their own question,
- * and accepting starts a game that can then be given up like any other. A
- * question in front of "Decline" would make refusing feel like a thing with
- * consequences, which is exactly what the owner asked for it not to be.
+ * none of these three is one: declining costs nobody anything and the offer can
+ * be made again, withdrawing is somebody taking back their own question, and
+ * accepting starts a game that can then be given up like any other. A question
+ * in front of "Decline" would make refusing feel like a thing with
+ * consequences, which is exactly what it must not be.
  *
  * A refusal is SAID. The three routes answer 409 to an offer somebody has
  * already answered — two tabs, or the other person withdrawing while this page

@@ -34,7 +34,7 @@ import { CountryMark } from "./CountryMark";
  *
  * What it PRINTS is the first name; where it GOES is unchanged. The owner's
  * daughter is twelve and her full name was on every list on the site. The
- * address still carries the whole name, and that is a separate decision he has
+ * address still carries the whole name, and that is a separate decision,
  * flagged and not yet made — see `shownName`.
  *
  * AND WHAT THEY ARE, BESIDE IT, THE SAME ON EVERY PAGE. The flag and the kind

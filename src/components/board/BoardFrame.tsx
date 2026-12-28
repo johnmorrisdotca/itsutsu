@@ -162,8 +162,8 @@ export function BoardFrame({
   const insetDown = oblong ? inset / aspect : inset;
   /*
    * A LATTICE BOARD'S COORDINATES ARE ON ITS BORDER TILES (`LatticeCoordinates`),
-   * so it gets no strips and no gutter for them: the letters and numbers are
-   * on the board, where the owner asked for them. The square boards keep theirs.
+   * so it gets no strips and no gutter for them: the letters and numbers are on
+   * the board, where they belong. The square boards keep theirs.
    */
   const stripsOutside = coordinates && !lattice;
   const gutter = stripsOutside ? LABEL_GUTTER : "0px";

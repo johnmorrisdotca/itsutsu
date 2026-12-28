@@ -22,8 +22,9 @@ const under = namesPlayedUnder();
 
 /**
  * Whose record the `/me` cases read and seed: the suite's test operator. It was
- * the owner's address written out, which seeded computer-pool figures onto his
- * real `Player` row and then zeroed its computer columns on the way out.
+ * the owner's address written out, which seeded computer-pool figures onto the
+ * owner's real `Player` row and then zeroed its computer columns on the way
+ * out.
  */
 const OPERATOR_EMAIL = suiteOperator().email;
 

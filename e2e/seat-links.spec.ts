@@ -64,12 +64,12 @@ test.describe("seat links", () => {
 
   test("stop entirely once a stone is down, whoever is sitting opposite", async ({ browser, request }) => {
     /*
-     * The stronger rule, and the one that covers what the per-seat one
-     * cannot. A computer player never follows a link, so its seat is never
-     * stamped and read as free for ever — the owner found both QR codes on screen
-     * in a game he was already playing against Kyu. More generally: once play
-     * has begun there is nobody left to invite, and a link still on screen is
-     * only a credential for somebody to read over your shoulder.
+     * The stronger rule, and the one that covers what the per-seat one cannot. A
+     * computer player never follows a link, so its seat is never stamped and read
+     * as free for ever — both QR codes showed on screen in a game already under
+     * way against Kyu. More generally: once play has begun there is nobody left
+     * to invite, and a link still on screen is only a credential for somebody to
+     * read over your shoulder.
      */
     const started = await request.post("/api/games/live", {
       data: { blackName: under(`Poster ${Date.now().toString(36)}`), whiteName: "", size: 9 },

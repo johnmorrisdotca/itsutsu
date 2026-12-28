@@ -9,10 +9,10 @@ import { suiteOperator } from "./operator";
  * The computer players are findable.
  *
  * Their member rows are written the first time anything needs them, and until
- * this page wrote them nothing anybody visits did — so they existed in the
- * code and not in the database, and the directory that ought to have listed
- * them had nothing to list. The owner looked for them on /players and on the
- * operator's members list and found neither.
+ * this page wrote them nothing anybody visits did — so they existed in the code
+ * and not in the database, and the directory that ought to have listed them had
+ * nothing to list. They showed neither on /players nor on the operator's
+ * members list.
  *
  * THIS FILE WAS RED ON ITS OWN SECOND RUN, and the cause was not the
  * computer players. The last case asks for `/players?who=people`, and the page

@@ -42,17 +42,17 @@ import type { XpEventType } from "./xp.types";
  * two seats are held to different standards for two different reasons:
  *
  * - **The OPPONENT must be established** (twenty rated games or more). This is
- *   the guard against farming, and it is the load-bearing one. A newcomer sits
- *   at the starting 1600 whatever their strength, so "beat somebody rated above
- *   you" over a provisional opponent is "beat somebody new" — which is the exact
- *   opposite of what the owner asked to reward.
- * - **The WINNER must be rated at all** (four rated games or more). Not
- *   established: a winner cannot farm by being new, so holding them to twenty
- *   games would only delay the award for the members the early levels are for.
- *   But an unrated winner's figure is the 1600 everybody starts on and nobody
- *   earned, and a gap measured off it is not a gap. Provisional is a rating that
- *   has moved in answer to real results; it is noisy, and noise here costs
- *   nothing, because the bonus is capped and can never be negative.
+ * the guard against farming, and it is the load-bearing one. A newcomer sits at
+ * the starting 1600 whatever their strength, so "beat somebody rated above you"
+ * over a provisional opponent is "beat somebody new" — which is the exact
+ * opposite of what this rewards. - **The WINNER must be rated at all** (four
+ * rated games or more). Not established: a winner cannot farm by being new, so
+ * holding them to twenty games would only delay the award for the members the
+ * early levels are for. But an unrated winner's figure is the 1600 everybody
+ * starts on and nobody earned, and a gap measured off it is not a gap.
+ * Provisional is a rating that has moved in answer to real results; it is noisy,
+ * and noise here costs nothing, because the bonus is capped and can never be
+ * negative.
  *
  * Either rating missing — no `Player` row, or a read that failed — is null, and
  * null pays nothing. It is never read as 1600: that would be a plausible rating

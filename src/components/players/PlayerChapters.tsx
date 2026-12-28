@@ -139,9 +139,8 @@ export async function PlayerChapters({
                 is right about something that answers at once, and asking a
                 person for a game is asking.
 
-                And it leads to the setup screen rather than into a game, which
-                is the whole of this change and the very button the owner was looking
-                at when he asked for it a third time.
+                And it leads to the setup screen rather than into a game, which is
+                the whole of this change and the very button in question.
               */}
               {member === undefined || member === null ? null : (
                 <ChallengeButton memberId={member.id} />

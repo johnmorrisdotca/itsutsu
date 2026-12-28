@@ -7,11 +7,11 @@ import { gamePath } from "../src/lib/gomoku/slugs";
 /**
  * An imported record names our games as links, and only our games.
  *
- * The owner, with a screenshot of his ItsYourTurn REGULAR GAMES table where
- * Anti-Checkers, Backgammon, Checkers, Crowded Checkers and Halma 10x10 were
- * all italic and unlinked: "why does our site not have links for
- * Anti-Checkers, Checkers, Halma 10x10, crowded, etc?" Checkers and Halma had
- * been games here for releases; nothing had told the alias table.
+ * For instance an ItsYourTurn REGULAR GAMES table where Anti-Checkers,
+ * Backgammon, Checkers, Crowded Checkers and Halma 10x10 were all italic and
+ * unlinked: "why does our site not have links for Anti-Checkers, Checkers,
+ * Halma 10x10, crowded, etc?" Checkers and Halma had been games here for
+ * releases; nothing had told the alias table.
  *
  * THE RECORD IS CODE, NOT A ROW. A kept record is a transcription in
  * `legacyPlayers.data.ts` — there is no table to write one into, so there is

@@ -85,8 +85,8 @@ export function GameSettingsPanel({ session, actions }: GamePanelProps) {
    * third place the same fact appears — and it pays a control's height to say
    * what a clause says, while promising an interaction it will not honour.
    *
-   * The owner's call, made on purpose rather than slipped in under a refactor:
-   * the test that pinned the old behaviour was rewritten with it.
+   * Made on purpose rather than slipped in under a refactor: the test that
+   * pinned the old behaviour was rewritten with it.
    */
   const settled = [
     // "8×8" and not "8×8 eight": the size names are for choosing between

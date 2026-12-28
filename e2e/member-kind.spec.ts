@@ -15,9 +15,9 @@ const OPERATOR = suiteOperator().email;
 /**
  * What kind of member somebody is, and what may be done about them.
  *
- * Two things the owner reported together, and they belong together: the operator's
- * own row could not say it was the operator, and the one control it offered
- * that made no sense — shutting yourself — answered 200 and did nothing.
+ * Two faults that belong together: the operator's own row could not say it was the
+ * operator, and the one control it offered that made no sense — shutting yourself
+ * — answered 200 and did nothing.
  */
 test.describe("a member's row says what kind of member they are", () => {
   test("the operator is badged as the operator, on their own row", async ({ page }) => {

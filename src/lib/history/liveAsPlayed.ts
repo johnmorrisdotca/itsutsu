@@ -26,14 +26,14 @@ import type { CreationAsked } from "./liveRequest";
  * ordering is why a clock travels with a fork at all, after a three-day-a-move
  * game once forked into a five-minute one.
  *
- * **THE VARIANT.** A rematch and a fork take their rules from the game they
- * came from and send no variant at all — so the request's `variant` falls back
- * to the schema's default of freestyle, whose `winLength` is null, and the line
- * length then fell all the way through to five. That made a rematched game of
- * noughts and crosses UNWINNABLE: three in a row on a three-by-three board,
- * needing five in a row to win. The owner found it playing his daughter — he put his
- * winning move down and nothing happened, because on that board nothing ever
- * could. `playedAs` is the fix: ask the MERGED game what it is, not the request.
+ * **THE VARIANT.** A rematch and a fork take their rules from the game they came
+ * from and send no variant at all — so the request's `variant` falls back to the
+ * schema's default of freestyle, whose `winLength` is null, and the line length then
+ * fell all the way through to five. That made a rematched game of noughts and
+ * crosses UNWINNABLE: three in a row on a three-by-three board, needing five in a
+ * row to win. In a real game a winning move was put down and nothing happened,
+ * because on that board nothing ever could. `playedAs` is the fix: ask the MERGED
+ * game what it is, not the request.
  *
  * **THE LINE LENGTH — the same bug one step further along, and the fix above
  * did not reach it.** That fix asks the variant's spec, which settles every

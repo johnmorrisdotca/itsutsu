@@ -37,11 +37,10 @@ import { ALL_BOARD_SIZES, BOARD_SIZE_DISPLAY } from "@/lib/gomoku/gomoku.constan
  */
 
 /**
- * Files that draw a board-size mark AND print the size in text beside it,
- * each with its reason. Empty today, and the owner has said what he wants instead;
- * a line belongs here only for a place where the picture cannot carry the
- * number, and then that caller passes `words="beside"` so the size is still
- * heard once.
+ * Files that draw a board-size mark AND print the size in text beside it, each
+ * with its reason. Empty today, a line belongs here only for a place where the
+ * picture cannot carry the number, and then that caller passes `words="beside"` so
+ * the size is still heard once.
  */
 const SIZE_TEXT_BESIDE_MARK: Record<string, string> = {};
 

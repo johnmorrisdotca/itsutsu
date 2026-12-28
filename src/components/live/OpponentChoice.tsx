@@ -108,12 +108,12 @@ export function OpponentChoice({
           mark={<SeatMark kind="anyone" size="regular" />}
           title={postForAnyone(speaker)}
           /*
-           * WHAT IT MEANS, AND NOT WHERE IT WAITS. `postedWhere` — "It waits on
-           * the Games page until somebody takes it" — is said again, in full,
-           * in the seating sentence over the button, which now states the whole
-           * game. Two lines a screen apart saying one thing is the repetition
-           * the owner named on 2026-09-21, and this tile is the one that can afford
-           * to lose it: the sentence below is the statement, this is the choice.
+           * WHAT IT MEANS, AND NOT WHERE IT WAITS. `postedWhere` — "It waits on the
+           * Games page until somebody takes it" — is said again, in full, in the
+           * seating sentence over the button, which now states the whole game. Two
+           * lines a screen apart saying one thing is repetition, and this tile is
+           * the one that can afford to lose it: the sentence below is the
+           * statement, this is the choice.
            */
           line={say("setup.anyoneMeans")}
           // A posted seat is whoever takes it, so there is no grade to measure.

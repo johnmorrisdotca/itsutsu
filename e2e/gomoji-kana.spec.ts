@@ -14,11 +14,11 @@ import { loadEveryWordList } from "./wordLists";
 test.beforeAll(loadEveryWordList);
 
 /**
- * Gomoji in kana (docs/plans/other/WORD-04-kana.md): a word of kana found
- * in six guesses, coloured by the owner's rules — green, orange, yellow for the
- * column, grey, and an arrow for the wrong size or mark — after a free first
- * word that is grey everywhere, on easy and medium. Typed on the kana keys, as
- * a phone is used, or in romaji on the desk; JMdict is credited on the page.
+ * Gomoji in kana (docs/plans/other/WORD-04-kana.md): a word of kana found in
+ * six guesses, coloured by these rules — green, orange, yellow for the column,
+ * grey, and an arrow for the wrong size or mark — after a free first word that
+ * is grey everywhere, on easy and medium. Typed on the kana keys, as a phone is
+ * used, or in romaji on the desk; JMdict is credited on the page.
  */
 const KIND = "gomojiKana";
 // Its address from before 2026-09-28, which leads on to the one Gomoji (`formerAddresses.ts`).

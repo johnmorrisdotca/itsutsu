@@ -58,12 +58,12 @@ import type { ImportedVolumeType } from "../xp/xpAwardCopy.constants";
  * THE TEXT OF THE JAPANESE, TAKEN OUT OF THE FILES IT IS AUTHORED IN.
  *
  * Every sentence of Japanese is written beside its back-translation, its review
- * stamp and its open questions, so that the owner can see what he would publish and
- * a reviewer can mark what they have read. A browser needs none of that, and a
- * page's function does not either, so this reads the authored files and keeps
- * the sentences: `pnpm i18n:text` writes the result into the one generated
- * file a reader is given (`jaText.generated.json.br`), and
- * `jaText.coverage.test.ts` fails when that is not what this makes.
+ * stamp and its open questions, so that the owner can see what would be published
+ * and a reviewer can mark what they have read. A browser needs none of that, and a
+ * page's function does not either, so this reads the authored files and keeps the
+ * sentences: `pnpm i18n:text` writes the result into the one generated file a
+ * reader is given (`jaText.generated.json.br`), and `jaText.coverage.test.ts` fails
+ * when that is not what this makes.
  *
  * Reads the authored files, so it is for the tests and that one command only:
  * a page or a browser module that imports it ships the back-translations

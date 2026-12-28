@@ -16,11 +16,11 @@ import { ENDINGS_MOST, ENDINGS_OUTCOMES, type EndingsOutcome } from "./endings.c
  * on the client side.
  *
  * The server's whole part is this one read, and only when somebody presses the
- * button: the player's finished games of one game, newest first, with their
- * moves. No picture is made here and none is kept — the browser replays each
- * game to its last position and draws the mosaic itself, with the same
- * renderer as a single game's (`lib/record/mosaic.ts`). The owner asked whether the
- * images would have to be stored; they do not, because the moves already are.
+ * button: the player's finished games of one game, newest first, with their moves.
+ * No picture is made here and none is kept — the browser replays each game to its
+ * last position and draws the mosaic itself, with the same renderer as a single
+ * game's (`lib/record/mosaic.ts`). The images do not have to be stored, because the
+ * moves already are.
  */
 export async function fetchEndings(memberId: string, variant: string, outcome: EndingsOutcome): Promise<GameDetail[]> {
   const seated: Prisma.GameWhereInput[] = [{ blackMemberId: memberId }, { whiteMemberId: memberId }];

@@ -4,8 +4,8 @@ import type { Page } from "@playwright/test";
  * What a page's width looks like to somebody reading it, measured in the
  * browser rather than read from the source.
  *
- * Two things are measured, because the owner has found both by eye, over and over,
- * and nothing caught either:
+ * Two things are measured, because both have been found by eye, over and over,
+ * with nothing to catch either:
  *
  * - THE FRAME: the left and right edges of everything the page draws under
  *   the site's header — every block of text, every card, border, picture and

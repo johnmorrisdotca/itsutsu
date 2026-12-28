@@ -6,10 +6,10 @@ import { COUNTRY_ALIASES, COUNTRY_CODES } from "./countries.constants";
 /**
  * The flag beside somebody's name.
  *
- * The profile form promised that a member's country shows on the players
- * page, and it never did — the owner had set his own to Canada and his mother's to
- * Japan and neither appeared. The field is free text, so this has to read
- * what people wrote rather than what a form would have made them pick.
+ * The profile form promised that a member's country shows on the players page, and
+ * it never did — one player was set to Canada and another to Japan and neither
+ * appeared. The field is free text, so this has to read what people wrote rather
+ * than what a form would have made them pick.
  */
 describe("countryFrom", () => {
   it("finds the two the owner set, which is where this came from", () => {

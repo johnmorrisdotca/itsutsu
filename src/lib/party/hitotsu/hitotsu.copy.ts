@@ -5,14 +5,14 @@ import type { VariantCopy } from "../../gomoku/variants.constants";
  * HITOTSU 一つ, 2026-09-30. Uno and party Uno versions: the base game and some of
  * its most popular variants.
  *
- * The boxed game he named is a trademark, and its deck's look is its owner's;
- * the play of a colour-card shedding game is nobody's. So the game here has a
- * name and a deck of its own. 一つ (hitotsu) is "one" in Japanese — the word
- * the table calls as a player goes down to their last card, as the boxed game
- * calls its own name, and a sibling of the site's own name, 五つ (itsutsu),
- * "five". The deck is four colours, each marked with one of the five elements
- * as well as its colour — 火 fire red, 土 earth yellow, 木 wood green, 水
- * water blue — so no card is told by colour alone; the wilds carry all four.
+ * The boxed game is a trademark, and its deck's look is its owner's; the play
+ * of a colour-card shedding game is nobody's. So the game here has a name and a
+ * deck of its own. 一つ (hitotsu) is "one" in Japanese — the word the table calls
+ * as a player goes down to their last card, as the boxed game calls its own
+ * name, and a sibling of the site's own name, 五つ (itsutsu), "five". The deck is
+ * four colours, each marked with one of the five elements as well as its colour
+ * — 火 fire red, 土 earth yellow, 木 wood green, 水 water blue — so no card is told
+ * by colour alone; the wilds carry all four.
  */
 export const HITOTSU_DISPLAY: VariantCopy = {
   label: "Hitotsu",

@@ -143,8 +143,8 @@ describe("the zone a day is reckoned in", () => {
   it("is what a member with no zone was actually losing", () => {
     /*
      * THE BUG, AS A CASE. Both instants are Saturday the 12th in UTC and they
-     * straddle midnight in Vancouver, where the owner is — so with no zone on
-     * the row the site saw one day and he had lived two. His day rolled at
+     * straddle midnight in Vancouver, local time — so with no zone on the row
+     * the site saw one day and the player had lived two. The day rolled at
      * 17:00, which is exactly what xpDay.ts's header warned about.
      */
     const beforeMidnightThere = new Date("2026-09-12T05:00:00.000Z");

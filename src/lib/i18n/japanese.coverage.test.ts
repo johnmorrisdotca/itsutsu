@@ -10,18 +10,18 @@ import { renderedSource, withoutComments } from "./rendered";
 /**
  * The Japanese gate.
  *
- * The site's owner does not read Japanese, and Japanese is the site's own
- * voice and his family's. That makes one distinction load-bearing above every
- * other check here: **which of these words are his, and which did a machine
- * write?** His are already published, already read, and carry no risk. A
- * machine's are text he would be putting out in a language he cannot check.
+ * The site's owner does not read Japanese, and Japanese is the site's own voice
+ * and a family's. That makes one distinction load-bearing above every other
+ * check here: **which of these words are a person's, and which did a machine
+ * write?** A person's are already published, already read, and carry no risk. A
+ * machine's are text put out in a language the owner cannot check.
  *
  * So the two live in separate files and this refuses to let them blur — a key
- * claimed by both, or by neither, fails the build. And because the only way
- * he can act on the risky half is to hand somebody a page, the review sheet is
+ * claimed by both, or by neither, fails the build. And because the only way to
+ * act on the risky half is to hand somebody a page, the review sheet is
  * generated from the same modules the site renders from and checked here, so
- * the page he hands over is the text that actually ships rather than a copy of
- * it that somebody was supposed to keep current.
+ * the page handed over is the text that actually ships rather than a copy of it
+ * that somebody was supposed to keep current.
  *
  * Regenerate with: `WRITE_JAPANESE_REVIEW=1 pnpm vitest run src/lib/i18n`
  */
@@ -172,7 +172,7 @@ describe("who has read the Japanese a machine wrote", () => {
    * WHEN THIS FAILS for a phrase you just added: run `japanese-reviewer` over
    * it, apply its fixes, and stamp the entry with `review: { by: "agent", on }`
    * (today's date). If the reviewer cannot decide, leave `review` out and give
-   * the entry an `ask` that tells the owner what he has to choose.
+   * the entry an `ask` that tells the owner what there is to choose.
    */
   it("leaves no phrase drafted without a question to answer", () => {
     const unaccounted = drafted.filter((key) => {
@@ -263,7 +263,7 @@ describe("the review sheet somebody is handed", () => {
   });
 
   /*
-   * The point of the whole file: what he hands a Japanese reader has to be
+   * The point of the whole file: what is handed to a Japanese reader has to be
    * what the site actually says. A sheet that has drifted is worse than none,
    * because it gets approved and the site keeps saying something else.
    */
@@ -315,8 +315,8 @@ describe("the review sheet somebody is handed", () => {
 
   /*
    * The Review column, and the lines a person has to act on first. The sheet is
-   * the only thing the owner can hand a reader, so what is unread, who read what,
-   * and what waits for a decision have to be on it and at the top of it.
+   * the only thing that can be handed to a reader, so what is unread, who read
+   * what, and what waits for a decision have to be on it and at the top of it.
    */
   it("shows who read each phrase, and lists what waits for a person first", () => {
     const sheet = readFileSync(REVIEW_FILE, "utf8");

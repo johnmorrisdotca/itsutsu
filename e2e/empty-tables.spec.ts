@@ -29,7 +29,7 @@ test.describe("a game nobody has played yet", () => {
     // And it says what no rows means, rather than leaving a reader to guess.
     await expect(page.getByTestId("ladder-side-view-empty")).toContainText("Nobody holds a standing");
 
-    // The invitation, which is the change the owner asked for by name.
+    // The invitation, which is the point of the change.
     const beFirst = page.getByTestId("ladder-be-first");
     await expect(beFirst).toBeVisible();
     await expect(beFirst).toHaveAttribute("href", "/games/misere-five/play");

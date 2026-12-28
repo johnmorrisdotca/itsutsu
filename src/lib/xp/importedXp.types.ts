@@ -27,7 +27,7 @@ export type ImportedXpType =
   | "importedGames"
   /** Games won in an ordinary class, on top of finishing them. */
   | "importedWins"
-  /** Tournament games finished, which the owner asked to be worth more. */
+  /** Tournament games finished, which are worth more. */
   | "importedTournamentGames"
   /** Tournament games won. */
   | "importedTournamentWins"

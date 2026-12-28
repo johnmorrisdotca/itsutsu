@@ -22,12 +22,12 @@ import { xpLevelFor } from "./xpCurve";
  *
  *   "Everyone is level 1 if 0xp."
  *
- * He is right, and the reason is worth keeping because it is the general case of
- * a mistake this file made: **a level is not a claim about somebody's play, it
- * is where they stand on a ladder everybody is on.** Level 1 is called Insert
- * Coin precisely because it is where a person starts. Hiding it does not spare a
- * reader a meaningless badge; it tells them the ladder does not include them,
- * which is the one thing it must not say to somebody who has just arrived.
+ * The reason is worth keeping because it is the general case of a mistake this
+ * file made: **a level is not a claim about somebody's play, it is where they
+ * stand on a ladder everybody is on.** Level 1 is called Insert Coin precisely
+ * because it is where a person starts. Hiding it does not spare a reader a
+ * meaningless badge; it tells them the ladder does not include them, which is
+ * the one thing it must not say to somebody who has just arrived.
  *
  * So the silence is gone and, with it, the trap the old rule set: a member with
  * nought was INDISTINGUISHABLE from a member whose XP nobody had read. That

@@ -15,12 +15,12 @@ import { gamePath } from "@/lib/gomoku/slugs";
 /**
  * DOES EACH RUNG BEAT THE ONE BELOW IT? The ladder's whole claim, drawn.
  *
- * The owner asked for graphs on the About page as well as paragraphs, and this is
- * the one the measurement can actually answer. The table beside it says how
- * each grade did against the whole field; this asks the narrower and more
- * interesting question — whether the ORDER is real — by plotting one bar per
- * step of the ladder: how often the higher grade beat the grade directly below
- * it, at each game that has been measured.
+ * The About page has graphs as well as paragraphs, and this is the one the
+ * measurement can actually answer. The table beside it says how each grade did
+ * against the whole field; this asks the narrower and more interesting question —
+ * whether the ORDER is real — by plotting one bar per step of the ladder: how
+ * often the higher grade beat the grade directly below it, at each game that has
+ * been measured.
  *
  * FIFTY PER CENT IS THE LINE THAT MATTERS, and it is drawn. A bar at half is
  * two grades that are the same player, which is exactly what the top two turn

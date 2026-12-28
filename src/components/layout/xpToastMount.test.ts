@@ -86,9 +86,9 @@ describe("the toast host is mounted once", () => {
 
 describe("the toasts arrive without being asked for", () => {
   it("fetches nothing and polls nothing", () => {
-    // The owner's standing rule, and the design's: the flash is written by the
-    // awarder and read by the next server render. The only request this whole
-    // mechanism makes is the Server Function that clears it, after the fact.
+    // The design's rule: the flash is written by the awarder and read by the
+    // next server render. The only request this whole mechanism makes is the
+    // Server Function that clears it, after the fact.
     const wrapper = readFileSync("src/components/layout/XpToasts.tsx", "utf8");
     expect(wrapper).not.toMatch(/\bfetch\(/);
     expect(wrapper).not.toMatch(/setInterval|setTimeout/);

@@ -100,10 +100,10 @@ describe("what pressing Start asks for", () => {
   });
 
   /*
-   * The line length is the reason `carry` exists. A freestyle game agreed at
-   * three in a row is a real game somebody played, and a changed rematch of one
-   * that came back needing five would be unwinnable on the board it was played
-   * on — the shape of bug the owner found in a rematched game of noughts and crosses.
+   * The line length is the reason `carry` exists. A freestyle game agreed at three in
+   * a row is a real game somebody played, and a changed rematch of one that came back
+   * needing five would be unwinnable on the board it was played on — the shape of bug
+   * once met in a rematched game of noughts and crosses.
    */
   it("carries what the form has no row for, when it is no longer a plain rematch", () => {
     const { body } = creationFor({

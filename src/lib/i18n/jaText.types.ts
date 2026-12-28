@@ -18,8 +18,8 @@ import type { PartyTablesAuthored, PuzzleTablesAuthored } from "./jaText.build";
  *
  * The Japanese is authored with its back-translation, its review stamp and its
  * open questions beside every sentence (`dictionaries/*.ja.*`, `xpAwardCopy.ja`,
- * `levelNames.ja`), because the owner cannot read it and has to see what he would
- * publish. None of that is for a reader: a back-translation is English, it is
+ * `levelNames.ja`), because the owner cannot read it and has to see what would be
+ * published. None of that is for a reader: a back-translation is English, it is
  * several times the size of the Japanese it explains, and a page that carried it
  * sent every browser, and every page's function, the whole review sheet.
  *

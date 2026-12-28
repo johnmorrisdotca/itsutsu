@@ -11,7 +11,7 @@ import { PAIRED_NAME, code, inside, insideControl, isGameName, namesPrinted } fr
 /**
  * Nothing is a dead end, and this is what keeps it that way.
  *
- * Two rules, in the owner's words:
+ * Two rules:
  *
  *   "If you see a name of a game, it's clickable."
  *   "If you see a W/L/T record, each number you see should be clickable —

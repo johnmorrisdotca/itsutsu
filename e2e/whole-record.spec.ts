@@ -11,15 +11,15 @@ import { countScope } from "./support";
 /**
  * Whose account this file's visits are remembered on.
  *
- * Four cases below open `/players?who=everyone`, and the players filter is
- * kept on the signed-in account rather than in a cookie — so each of those
- * visits writes `playersWho` onto the operator. That is the suite's own test
- * identity (e2e/operator.ts), never "the first address in ADMIN_EMAILS", which
- * on a developer's machine was the site owner's real row and put these visits
- * onto his players page. The column is still read once before anything runs
- * and put back as it was found, the bargain `computer-players.spec.ts` makes:
- * the operator's row is shared by every session on this machine, and a filter
- * left on it narrows the players page under somebody else's spec. See
+ * Four cases below open `/players?who=everyone`, and the players filter is kept
+ * on the signed-in account rather than in a cookie — so each of those visits
+ * writes `playersWho` onto the operator. That is the suite's own test identity
+ * (e2e/operator.ts), never "the first address in ADMIN_EMAILS", which on a
+ * developer's machine was the site owner's real row and put these visits onto
+ * that players page. The column is still read once before anything runs and put
+ * back as it was found, the bargain `computer-players.spec.ts` makes: the
+ * operator's row is shared by every session on this machine, and a filter left
+ * on it narrows the players page under somebody else's spec. See
  * `keptPreferences` for why it is the column that is read and not the registry.
  */
 const OPERATOR = suiteOperator().email;
@@ -47,8 +47,8 @@ test.describe("a combined record", () => {
     /*
      * THE COMPLAINT, IN ONE ASSERTION. Chibi's own page said 14,606 and the
      * members table beside it said 0, because the table counted games played
-     * HERE and he played none — fourteen thousand of them were on two sites
-     * that closed before this one opened.
+     * HERE and none had been — fourteen thousand of them were on two sites that
+     * closed before this one opened.
      *
      * Read off the page rather than written down, so the two are held to each
      * other rather than both to a number in a test that would go stale.
@@ -204,26 +204,25 @@ test.describe("how much of a record the page leads with", () => {
   /*
    * THE ONE THING OF THE SITE OWNER'S THIS FILE STILL BORROWS: HIS NAME.
    *
-   * These cases need a player with a record from before this site AND a game
-   * here. The only record from before this site that belongs beside a live
-   * player is the one `legacyPlayers.data.ts` links by the literal
-   * `linkedKey: "john morris"`, and that file is a static array compiled into
-   * the server — nothing a spec can set or seed points the lookup at a record
-   * of its own. A test-only record would be a change to `src/`, and a second
-   * the owner's account made to carry his would be a second record of him on his own
-   * site, which is what he asked to have removed.
+   * These cases need a player with a record from before this site AND a game here.
+   * The only record from before this site that belongs beside a live player is the
+   * one `legacyPlayers.data.ts` links by the literal `linkedKey: "john morris"`, and
+   * that file is a static array compiled into the server — nothing a spec can set or
+   * seed points the lookup at a record of its own. A test-only record would be a
+   * change to `src/`, and a second the owner's account made to carry the same name
+   * would be a second record of one person, which must not exist.
    *
-   * So the name stays, and nothing else of his is used: no address, and no
-   * member made, read or written. The page is reached by the name, because
-   * the link is keyed by the name. Each case plays its OWN finished game under
-   * it and takes that game away again, and that game is what makes this the
-   * page these cases are about — a chapter here beside the kept one — on any
-   * database, including a fresh one where he has no row at all.
+   * So the name stays, and nothing else belonging to that person is used: no
+   * address, and no member made, read or written. The page is reached by the
+   * name, because the link is keyed by the name. Each case plays its OWN
+   * finished game under it and takes that game away again, and that game is
+   * what makes this the page these cases are about — a chapter here beside the
+   * kept one — on any database, including a fresh one with no such row at all.
    *
    * THE COST THAT REMAINS, said here rather than found later. On a developer's
    * machine `/players/john-morris` is still the owner's real page: "here"
    * counts the real games beside the seeded one, and for the length of a case
-   * the record shows one game he never played. It is unrated and written
+   * the record shows one game they never played. It is unrated and written
    * straight to the games table, so no ladder is recomputed from it and no
    * Player or rating row moves. The assertions are made so that this history
    * cannot decide them — the seeded game makes "here" at least one, and what
@@ -306,8 +305,8 @@ test.describe("how much of a record the page leads with", () => {
        * Narrowing has to actually narrow: a toggle that changes the address and
        * not the figure is the shape of a filter that quietly does nothing. And
        * what it took away is the kept record — over a thousand games, whatever
-       * this database holds here — rather than "less than before", which his
-       * own history here would satisfy on its own.
+       * this database holds here — rather than "less than before", which the
+       * history already here would satisfy on its own.
        */
       expect(everywhere - here).toBeGreaterThan(1000);
     } finally {
@@ -395,11 +394,11 @@ test.describe("how much of a record the page leads with", () => {
  * A record from before this site was built as a kind of PERSON — its own data
  * file, its own page component, its own badge, its own tab order — when it is
  * really a SOURCE. Chibi has records from ItsYourTurn and GoldToken; a member
- * here has those and Itsutsu; Itsutsu is simply the source we run, and the
- * only one that updates. Building it as a category is why the same numbers
- * kept coming out differently depending on which bucket a row fell into: the
- * members table read Chibi as nought, and his page had no scope control while
- * a live member's did.
+ * here has those and Itsutsu; Itsutsu is simply the source we run, and the only
+ * one that updates. Building it as a category is why the same numbers kept
+ * coming out differently depending on which bucket a row fell into: the members
+ * table read Chibi as nought, and that page had no scope control while a live
+ * member's did.
  */
 test.describe("one page shape", () => {
   test("a kept record gets the same page as anybody else", async ({ page }) => {
@@ -426,9 +425,9 @@ test.describe("one page shape", () => {
   test("opens on the tab where the playing actually happened", async ({ page }) => {
     /*
      * Ordered by what somebody has rather than by what sort of row they are.
-     * Chibi never played here, so opening him on an empty Itsutsu table with
-     * his real record a click away would open on the least of him. This used
-     * to be the difference between two page components.
+     * Chibi never played here, so opening that page on an empty Itsutsu table
+     * with the real record a click away would open on the least of it. This
+     * used to be the difference between two page components.
      */
     await page.goto("/players/chibi");
     await expect(page.getByTestId("legacy-source")).toHaveAttribute("data-site", "ItsYourTurn.com");

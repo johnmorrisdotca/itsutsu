@@ -6,10 +6,10 @@ import { countryFrom, countryNameIn } from "@/lib/social/countries";
 /**
  * Where somebody is, beside their name.
  *
- * The profile form has told members for a long time that their country shows
- * on the players page. It did not show anywhere at all: the field was written
- * and stored and then never read. The owner found it by setting his own to Canada
- * and his mother's to Japan and seeing neither.
+ * The profile form has told members for a long time that their country shows on
+ * the players page. It did not show anywhere at all: the field was written and
+ * stored and then never read. Setting one player to Canada and another to Japan
+ * showed neither.
  *
  * The flag is the whole point — it is read at a glance, in any language, and
  * on a turn-based site where a game takes a week it is most of what tells you

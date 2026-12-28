@@ -15,7 +15,8 @@ async function choose(page: import("@playwright/test").Page, locale: string) {
 /**
  * Choosing a language, and choosing back.
  *
- * The owner, on 0.126.0 in production: "BUG: Can't change back to ENG from JP."
+ * On 0.126.0 in production it was impossible to change back to English from
+ * Japanese.
  *
  * WHY IT SURVIVED A CAREFUL REVIEW, which is the part worth keeping. The i18n
  * work was verified thoroughly and in ONE DIRECTION: `?lang=es` sets the
@@ -42,13 +43,13 @@ test.describe("the language a reader chooses", () => {
    * a language lived only in a cookie the identity behind them could not
    * matter — the browser context was thrown away and took the cookie with it.
    *
-   * A language now lands on the ACCOUNT of whoever is signed in, and the
-   * suite is signed in as the operator, which on a developer's machine is
-   * the owner's own row. Left as they were, cases three and four end on Japanese —
-   * so the run would have written Japanese onto his account, every spec after
-   * these would have rendered in a language he does not read, and so would
-   * his own site. AGENTS.md says it in one line: a spec must not assert
-   * anything about a row it did not create, and it must not edit one either.
+   * A language now lands on the ACCOUNT of whoever is signed in, and the suite is
+   * signed in as the operator, which on a developer's machine is the owner's own
+   * row. Left as they were, cases three and four end on Japanese — so the run
+   * would have written Japanese onto the owner's account, every spec after these
+   * would have rendered in a language the owner does not read, and so would the
+   * live site. AGENTS.md says it in one line: a spec must not assert anything
+   * about a row it did not create, and it must not edit one either.
    *
    * An invite-only browser holds a session and no address, so
    * `currentEmail()` answers null and there is no account for any of this to
@@ -81,8 +82,8 @@ test.describe("the language a reader chooses", () => {
     await expect(page.locator("html")).toHaveAttribute("lang", "ja");
 
     /*
-     * THE ASSERTION THIS FILE EXISTS FOR. Everything above it was already
-     * true when the owner reported the bug.
+     * THE ASSERTION THIS FILE EXISTS FOR. Everything above it was already true
+     * when the bug showed.
      */
     await page.getByTestId("language-picker").locator('[data-locale="en"]').click();
     await expect(current(page), "a reader who chose Japanese could not choose back").toHaveAttribute(

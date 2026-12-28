@@ -20,11 +20,11 @@
  * 140 pixels because every list draws them at the site's regular picture size,
  * 70 CSS pixels, and a phone shows two device pixels for each: 140 is crisp at
  * 70 on a retina screen. It was 96, for lists that drew them at 40–48, until
- * the owner asked for one regular size everywhere (2026-09-15). No list draws a
- * thumbnail at the large size — the doorstep's large pictures are drawn, not
- * cut — so 140 is the most any screen asks of these files. A whole board
- * scaled down reads as a KIND of board — green cells, a star, a hex grid —
- * which is what makes a queue scannable.
+ * every picture became one regular size. No list draws a thumbnail at the large
+ * size — the doorstep's large pictures are drawn, not cut — so 140 is the most
+ * any screen asks of these files. A whole board scaled down reads as a KIND of
+ * board — green cells, a star, a hex grid — which is what makes a queue
+ * scannable.
  *
  * sharp is reached through Next's own copy. It is not a dependency of this
  * project, and it does not need to be: Next depends on it for exactly this

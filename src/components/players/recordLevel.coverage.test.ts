@@ -322,10 +322,9 @@ describe("the XP total is one column, drawn by recordTrailing", () => {
 
   it("is on unless a caller switches it off, and sorts only through the declared slot", () => {
     /*
-     * ON BY DEFAULT since the owner asked why some tables had it and others did
-     * not: a switch that is off unless remembered is how one table came to
-     * carry the column and the rest did not. `xpColumn.coverage.test.ts`
-     * holds every `xp: false` to a reason.
+     * ON BY DEFAULT because a switch that is off unless remembered is how one
+     * table came to carry the column and the rest did not.
+     * `xpColumn.coverage.test.ts` holds every `xp: false` to a reason.
      */
     const source = read(TRAILING);
     expect(source).toMatch(/columns\.xp !== false \? <XpCell/);

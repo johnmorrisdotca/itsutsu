@@ -10,7 +10,7 @@ import { PHRASE_LENGTH } from "../src/lib/phrase/phrase";
  * does: the Members tab, the Words link on a row, the modal, four candidates
  * tapped, Save. Not by calling the route — per AGENTS.md's "A Test That Does
  * What A User Would Not Do", a spec that posted a ticket would have tested the
- * ticket and left the one thing the owner asked for undriven.
+ * ticket and left the one thing that matters undriven.
  *
  * IT PROVES THE WRITE THREE WAYS, because each says something the others do
  * not: the member's ROW carries a hash and a date (so it went through
@@ -97,7 +97,8 @@ test.describe("the operator sets a member's four words", () => {
       expect(words).toHaveLength(PHRASE_LENGTH);
 
       // Refused until the operator says they wrote the words down for her:
-      // after this they cannot be shown to anybody, including to him.
+      // after this they cannot be shown to anybody, including the person they
+      // belong to.
       await expect(modal.getByTestId("member-words-save")).toBeDisabled();
       await modal.getByTestId("member-words-acknowledge").check();
       await modal.getByTestId("member-words-save").click();

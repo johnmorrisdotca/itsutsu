@@ -280,10 +280,10 @@ export async function awardCourtesy({
 /**
  * Pay somebody for taking their seat on a device that is not theirs.
  *
- * THE SIT-AS ROUTE, NOT THE SEAT-LINK ONE, and the two are different doors.
- * `POST /api/games/[id]/sit-as` is the four words: the owner is signed in on the
- * iPad, his daughter taps her words and the board becomes hers, as herself. That
- * is the thing the award names — "you took your seat on another device" — and the
+ * THE SIT-AS ROUTE, NOT THE SEAT-LINK ONE, and the two are different doors. `POST
+ * /api/games/[id]/sit-as` is the four words: the owner is signed in on the iPad,
+ * a child taps her words and the board becomes hers, as herself. That is the
+ * thing the award names — "you took your seat on another device" — and the
  * feature nothing on the site celebrated.
  *
  * The seat-token route is somebody following a link they were sent, which is

@@ -337,7 +337,7 @@ test.describe("the word puzzle", () => {
    * THE OWNER'S MUSTY, 2026-09-26: a five-letter word at medium, found on the
    * seventh guess — the one medium gives beyond hard — answered "Not a grid of
    * that size." and was never kept. The solved route capped an answer at six
-   * guesses of five letters. Played the way he played it, by typing.
+   * guesses of five letters. Played as a person plays it, by typing.
    */
   test("a word found on medium's last guess is kept and paid, not refused", async ({ page }) => {
     const seed = freshPuzzleSeed();

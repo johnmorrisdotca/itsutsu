@@ -25,12 +25,12 @@ import { BOT_NAME_COUNTRIES } from "@/lib/bots/botNames";
  * to. What an operator wants of one is whether it is being played and whether it
  * is winning, which is four facts the members list does not carry.
  *
- * THE KEPT RECORDS ARE NOT HERE, and that is a decision rather than an
- * oversight — `ADMIN_BOTS_COPY.keptRecordsNote` says so on the page, because
- * the operator is the person most likely to go looking. They are PEOPLE whose
- * record from before this site is kept: the controls on the Members list are
- * the ones you point at a person, two rows do not make a tab, and the badge
- * already tells them apart. The split the owner asked for is people from programs.
+ * THE KEPT RECORDS ARE NOT HERE, and that is a decision rather than an oversight —
+ * `ADMIN_BOTS_COPY.keptRecordsNote` says so on the page, because the operator is
+ * the person most likely to go looking. They are PEOPLE whose record from before
+ * this site is kept: the controls on the Members list are the ones you point at a
+ * person, two rows do not make a tab, and the badge already tells them apart. The
+ * split that matters is people from programs.
  *
  * SERVER-RENDERED, AND ONLY WHEN THE TAB IS OPEN. A tab here is an address
  * (`/admin/bots`), so nothing on this page is fetched while the operator

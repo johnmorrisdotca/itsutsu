@@ -163,11 +163,11 @@ export function LadderSideView({
     <div className="flex flex-col gap-2">
       {/*
         Not `RecordTable`: this is deliberately a REDUCED form, three columns
-        wide, and the record columns live at /games/<game>/standings where
-        there is room to read them. It shares the table and heading classes so
-        the two look like one family, which is all it should share — a
-        side-view that grew the shared columns would be the full table in a
-        narrow space, which is what the owner asked it not to be.
+        wide, and the record columns live at /games/<game>/standings where there
+        is room to read them. It shares the table and heading classes so the two
+        look like one family, which is all it should share — a side-view that
+        grew the shared columns would be the full table in a narrow space, which
+        it must not be.
       */}
       {/* Three columns and still a table: a long player name is enough to push a phone sideways. */}
       <div className={TABLE_SCROLL}>

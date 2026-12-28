@@ -12,13 +12,13 @@ import { CARD_ARROW_CLASS } from "./ui.constants";
  *
  * DRAWN AT REST, FAINTLY, ON EVERY DEVICE; firmed up — filled, full strength —
  * when the card's link is hovered or focused. Not hidden until hover, which is
- * what was asked for and would have been wrong on the iPad the owner plays on with
- * his daughter: a touch screen has no hover, so a hint that exists only on
- * hover is a hint the iPad never gets. iOS's own lists keep their disclosure
- * chevron visible at all times, which is the convention that reader already
- * knows. Detecting a coarse pointer instead was rejected as a heuristic that
- * an iPad with a trackpad and a touchscreen laptop both get wrong. The card
- * being tappable is the part that matters on touch; the chevron says so.
+ * what was asked for and would have been wrong on the iPad played on at the
+ * kitchen table: a touch screen has no hover, so a hint that exists only on hover
+ * is a hint the iPad never gets. iOS's own lists keep their disclosure chevron
+ * visible at all times, which is the convention that reader already knows.
+ * Detecting a coarse pointer instead was rejected as a heuristic that an iPad with
+ * a trackpad and a touchscreen laptop both get wrong. The card being tappable is
+ * the part that matters on touch; the chevron says so.
  *
  * Keyboard readers get the same thing as pointer readers: `card-focus` fires
  * on the stretched link's `:focus-visible`, and the card's ring is drawn by

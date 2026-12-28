@@ -33,14 +33,14 @@ import type { FamilyStatsLineProps, GameStatsStripProps } from "./games.types";
  * result, each of the top player's three numbers to their rated games at this
  * game on THAT ladder, won, lost or drawn.
  *
- * A game nobody has played keeps the strip's place and says so, with the way
- * in — the board for a member, the door for a stranger, worded for the
- * stranger — and NOTHING ELSE. A top-player chip reading "no rated games" and
- * a standings link under "nobody has played this" are three ways of saying one
- * thing, and on thirty-odd unplayed games they were the clutter the owner's rule
- * about empty tables is not asking for. A game that HAS been played with no
- * rated game among them keeps the chip, because there it says something the
- * count beside it does not. See Show The Data, Not The Way To It in AGENTS.md.
+ * A game nobody has played keeps the strip's place and says so, with the way in
+ * — the board for a member, the door for a stranger, worded for the stranger —
+ * and NOTHING ELSE. A top-player chip reading "no rated games" and a standings
+ * link under "nobody has played this" are three ways of saying one thing, and on
+ * thirty-odd unplayed games they were the clutter the rule about empty tables is
+ * not asking for. A game that HAS been played with no rated game among them
+ * keeps the chip, because there it says something the count beside it does not.
+ * See Show The Data, Not The Way To It in AGENTS.md.
  *
  * The standings link is drawn once per game per view: here, unless the view
  * already offers one beside the strip (`standings={false}` — the plain list's

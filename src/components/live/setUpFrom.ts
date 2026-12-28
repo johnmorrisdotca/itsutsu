@@ -399,13 +399,13 @@ function draftOf(origin: {
 /**
  * WHAT COMES WITH A GAME AND HAS NO ROW ON THIS FORM.
  *
- * The line length is the one that matters and the reason this exists: a
- * freestyle game agreed at three in a row is a real game somebody played, and
- * a rematch of it that changed the clock would otherwise have come back needing
- * five — unwinnable on the board it was played on, which is exactly the shape
- * of bug the owner found in a rematched game of noughts and crosses. The seed comes
- * too, so a variant that scatters obstacles scatters them the same way, and a
- * rematch on a different board would not be a rematch.
+ * The line length is the one that matters and the reason this exists: a freestyle
+ * game agreed at three in a row is a real game somebody played, and a rematch of it
+ * that changed the clock would otherwise have come back needing five — unwinnable
+ * on the board it was played on, which is exactly the shape of bug once met in a
+ * rematched game of noughts and crosses. The seed comes too, so a variant that
+ * scatters obstacles scatters them the same way, and a rematch on a different board
+ * would not be a rematch.
  */
 function carriedFrom(origin: {
   seed: number;

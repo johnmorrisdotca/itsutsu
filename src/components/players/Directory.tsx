@@ -50,7 +50,7 @@ import { currentTestModeReader } from "@/lib/testMode/testMode";
  * step over. A kept record has a member row so the site can list them at all,
  * and this table read the Itsutsu columns alone — so Chibi, fourteen thousand
  * games on two sites before this one existed, appeared as somebody who had
- * never played. His own page said 14,606 the whole time.
+ * never played. That player's own page said 14,606 the whole time.
  *
  * THE RATING DOES NOT REACH BACK, and that is the one column that must not.
  * Games and wins add up; ratings do not — another site's is on another scale,

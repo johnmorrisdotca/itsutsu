@@ -19,11 +19,11 @@ import { ready } from "./support";
  * THE MEMBERS LIST MUST NEVER BE EMPTY BECAUSE OF A NARROWING NOBODY IS
  * LOOKING AT.
  *
- * The owner, at 0.187.3, signed in as himself on /players: "no player standings".
- * The Members tab had "Settled ratings" and "Seen lately" both switched on,
- * read "0 of 11 listed", and drew its headings over nothing. He had not
- * switched them on that visit. The page had REMEMBERED them on his account
- * from some earlier click, and a bare /players reopened them.
+ * At 0.187.3 a signed-in member on /players saw "no player standings". The
+ * Members tab had "Settled ratings" and "Seen lately" both switched on, read "0
+ * of 11 listed", and drew its headings over nothing. Neither was switched on
+ * during that visit. The page had REMEMBERED them on the account from some
+ * earlier click, and a bare /players reopened them.
  *
  * The two switches are questions somebody asks on the day — who is about
  * now, whose rating means something yet — and on a site this size either one
@@ -164,7 +164,7 @@ test.describe("narrowing the members list", () => {
   });
 
   test("does not keep either switch: the Members tab opens with both off", async ({ browser, baseURL }) => {
-    // The owner's page, reproduced: both switches pressed, then the list opened again.
+    // That page, reproduced: both switches pressed, then the list opened again.
     await freshReader(browser, baseURL!, "forgets");
     await page.goto("/players?who=everyone");
     await ready(page, "tabs");

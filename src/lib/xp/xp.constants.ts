@@ -223,13 +223,12 @@ export const XP_EVENT_SPECS: Record<XpEventType, XpEventSpec> = {
     kanji: "十連勝",
   },
 
-  /* ── Beating somebody better than you ───────────────────────────────────
-     The owner's rule. One of the three, never two, chosen by `xpUpset.ts` from both
-     ratings as they stood going into the game — the gap, and for the top band
-     the opponent's own standing too. Priced as bands rather than worked out from
-     the gap, so the most a win can add is the top price. Capped and riding the
-     allowance because they are paid per game: two friends could otherwise
-     trade them, and the cap is what bounds that. */
+  /* ── Beating somebody better than you ─────────────────────────────────── One of
+     the three, never two, chosen by `xpUpset.ts` from both ratings as they stood
+     going into the game — the gap, and for the top band the opponent's own standing
+     too. Priced as bands rather than worked out from the gap, so the most a win can
+     add is the top price. Capped and riding the allowance because they are paid per
+     game: two friends could otherwise trade them, and the cap is what bounds that. */
 
   upsetWin: {
     points: 100,
@@ -281,13 +280,13 @@ export const XP_EVENT_SPECS: Record<XpEventType, XpEventSpec> = {
   },
   /* A family won is 300 — twice `firstOfFamily` — a figure chosen for balance. Winning
      every game in a family is far harder than playing one game of it, so the 20 it
-     first paid, the owner's "double" a first win, left the harder feat paying less
-     than the easier one; twice a family met makes it plainly the bigger achievement.
-     NOT paid for a family of one game (Hex, Go): that is no completion, its one win is
-     already paid by `firstWinAtVariant` and `firstOfFamily`, and 300 more would make a
-     single win worth about 510 XP. `familyToWin` in `xpGame.ts` is that rule, live and
-     in the replay alike. Every family on the table today can be won;
-     `xp.coverage.test.ts` adds the ceiling up from the table. */
+     first paid, double a first win, left the harder feat paying less than the easier
+     one; twice a family met makes it plainly the bigger achievement. NOT paid for a
+     family of one game (Hex, Go): that is no completion, its one win is already paid
+     by `firstWinAtVariant` and `firstOfFamily`, and 300 more would make a single win
+     worth about 510 XP. `familyToWin` in `xpGame.ts` is that rule, live and in the
+     replay alike. Every family on the table today can be won; `xp.coverage.test.ts`
+     adds the ceiling up from the table. */
   everyVariantWonInFamily: {
     points: 300,
     kanji: "一族制覇",
@@ -628,11 +627,11 @@ export const XP_FULL_BOARD_TYPES: readonly XpEventType[] = [
  * WHETHER THE FULL-BOARD AWARDS ARE FOR PEOPLE ONLY. THE OWNER'S TO DECIDE, AND
  * DECIDED HERE IN ONE LINE.
  *
- * Asked of him on 2026-09-14 and not yet answered. Until he does, they are what
- * every other award about games is — a fact about play that a program earns
- * too — since AGENTS.md says a people-only award is the owner's to ask for, not ours
- * to add. A program can hold a full board: the active-game limit does not apply
- * to one. `xp.coverage.test.ts` checks both answers.
+ * Open since 2026-09-14. Until it is answered, they are what every other award about
+ * games is — a fact about play that a program earns too — since AGENTS.md says a
+ * people-only award is the owner's to ask for, not ours to add. A program can hold a
+ * full board: the active-game limit does not apply to one. `xp.coverage.test.ts`
+ * checks both answers.
  */
 export const XP_FULL_BOARD_PEOPLE_ONLY = false;
 

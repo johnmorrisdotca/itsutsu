@@ -12,10 +12,10 @@ import { openSetUpPage } from "./support";
  *
  * So this presses every family, and in each the first game and the last, and on
  * each game its first board and its last, at a phone's width, a tablet's and a
- * desk's — and asks two things after every press: the chooser ends where it
- * ended before, and every tile on the screen (family, game, board size) is the
- * one box. It does not ask for a height in pixels: a number here would be a
- * copy of the stylesheet, and what the owner asked for is that it does not CHANGE.
+ * desk's — and asks two things after every press: the chooser ends where it ended
+ * before, and every tile on the screen (family, game, board size) is the one box.
+ * It does not ask for a height in pixels: a number here would be a copy of the
+ * stylesheet, and what matters is that it does not CHANGE.
  */
 
 /** Where the chooser ends, and the sizes of every tile on it. */

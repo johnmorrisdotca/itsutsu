@@ -5,8 +5,8 @@ import { useState } from "react";
 /**
  * A request's detail, shown short until somebody wants the whole of it.
  *
- * There was no ticket — he had asked and it had lived in a chat window — but the
- * need is plain the moment you open the page. A detail here is a summary of a
+ * There was no ticket — the request had lived in a chat window — but the need is
+ * plain the moment you open the page. A detail here is a summary of a
  * conversation nobody else was in, so the gate requires it to say more than its
  * title, and the good ones run to several paragraphs. Thirty of those in a column
  * is a board you scroll past rather than read.

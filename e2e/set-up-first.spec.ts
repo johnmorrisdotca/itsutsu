@@ -6,10 +6,10 @@ import { openSetUpPage } from "./support";
 /**
  * Nothing is settled at a board.
  *
- * The owner's objection, twice: he wants the game, the board, the pace and the
- * opponent locked in before he ever lands on something that looks like a
- * board. The screen that does that already existed at /games/<game>/new — what
- * did not was a way to reach it that meant what it said.
+ * The game, the board, the pace and the opponent are locked in before anybody
+ * lands on something that looks like a board. The screen that does that already
+ * existed at /games/<game>/new — what did not was a way to reach it that meant
+ * what it said.
  *
  * The word "Play" was attached to the control that does NOT start a game. It
  * led to a scratch board, and a scratch board becomes a real game the moment a

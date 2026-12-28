@@ -25,12 +25,12 @@
  *   TEST_SEASON_RUN=1 TEST_SEASON_GAMES=2000 pnpm exec vitest run src/lib/sim/testSeason.play.test.ts --disable-console-intercept
  *
  * LOCAL ONLY, BY NAME, NEVER A FLAG — matching `bots:play` / `bots:play:prod`'s
- * own reasoning in AGENTS.md. There is no `:prod` variant in this file: one
- * would be a SEPARATE script, needing a Neon branch and a dump first, run
- * only by the owner on his own word, exactly as `bots:play:prod` and the imported-
- * XP payer's production runner already are. This file only ever reaches
- * whatever `DATABASE_URL` already points at, and prints the host before
- * writing a single move.
+ * own reasoning in AGENTS.md. There is no `:prod` variant in this file: one would
+ * be a SEPARATE script, needing a Neon branch and a dump first, run only by the
+ * owner, on the owner's own word, exactly as `bots:play:prod` and the imported- XP
+ * payer's production runner already are. This file only ever reaches whatever
+ * `DATABASE_URL` already points at, and prints the host before writing a single
+ * move.
  *
  * NEVER through the site's own API — AGENTS.md's "Bulk Play Runs Here, Never
  * Through the Site", word for word: a season of games through the deployed

@@ -21,12 +21,12 @@ import { readyMark, useHydrated } from "@/lib/ui/hydrated";
  * has no time to reveal, so its date stays plain text rather than a button that
  * opens onto nothing.
  *
- * THE NOTES OPEN ONLY WHEN THERE IS MORE TO READ. The owner asked why an Itsutsu
- * release cannot be opened when an UmaKuma one can: most of ours are one
- * line, and the row already shows it. A patch carrying several fixes has the
- * rest folded under its title; a release with nothing more has no arrow,
- * rather than one that opens onto nothing. The fold is the title alone, not
- * the whole row, so the date's button is never a button inside a button.
+ * THE NOTES OPEN ONLY WHEN THERE IS MORE TO READ. An Itsutsu release is not
+ * always openable as an UmaKuma one is: most of ours are one line, and the row
+ * already shows it. A patch carrying several fixes has the rest folded under its
+ * title; a release with nothing more has no arrow, rather than one that opens
+ * onto nothing. The fold is the title alone, not the whole row, so the date's
+ * button is never a button inside a button.
  *
  * `running` is printed only when it differs from the release's own number —
  * that happens whenever a patch has shipped since, and saying so is more

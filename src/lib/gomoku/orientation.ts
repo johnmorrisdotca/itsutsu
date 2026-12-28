@@ -5,11 +5,10 @@ import type { GameSettings, Stone } from "./gomoku.types";
  * Which way round a board is drawn for the person looking at it.
  *
  * Every board game a person has played puts their own men nearest them. This
- * site drew every board the same way round for everybody, so in the games
- * that set pieces out before the first move, one of the two players was
- * always looking at it from behind. The owner found it in Halma, where the camps
- * are corners and being in the far one is obvious the moment the board
- * appears.
+ * site drew every board the same way round for everybody, so in the games that
+ * set pieces out before the first move, one of the two players was always
+ * looking at it from behind. It showed in Halma, where the camps are corners and
+ * being in the far one is obvious the moment the board appears.
  *
  * It is not a Halma rule and not a table of variants. It is one question —
  * does my colour start on the far side of the board — asked of the starting

@@ -81,9 +81,9 @@ describe("settingsAsPlayed — the position wins over the request", () => {
  * `variant` falls back to the schema's default of freestyle — whose spec says
  * null for the line length, because the length is a thing two players agree.
  * Read from the request, that is nothing at all, and the length fell through to
- * five: three in a row on a three-by-three board, needing five to win. The owner
- * found it playing his daughter — he put his winning move down and nothing
- * happened, because on that board nothing ever could.
+ * five: three in a row on a three-by-three board, needing five to win. In a real
+ * game a winning move was put down and nothing happened, because on that board
+ * nothing ever could.
  */
 describe("settingsAsPlayed — the line length", () => {
   it("takes the length a variant fixes for itself, whatever anybody sent", () => {

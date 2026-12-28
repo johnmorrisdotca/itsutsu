@@ -47,14 +47,13 @@ export const ROW_FAMILIES: Family[] = [...SET_UP_FAMILIES, ...PUZZLE_SHELVES];
  * Which family the picker's second row is showing: the one holding the game
  * that is chosen, and nothing else.
  *
- * IT USED TO TAKE A SECOND ARGUMENT, and that argument was the bug the owner
- * found. The row of families was a BROWSE — clicking one opened its games
- * and left the chosen game alone — so the screen could hold two answers to
- * "which game is this" at once. He was on Hex at 13×13, clicked Drops, and
- * got the eight drop games under a heading that still read "Hex ヘックス ·
- * 13×13 Medium" over a board row still offering Hex's 11, 13 and 19. Every
- * part was doing as it was told. The boards follow the chosen game, and the
- * chosen game was still Hex.
+ * IT USED TO TAKE A SECOND ARGUMENT, and that argument was the bug. The row of
+ * families was a BROWSE — clicking one opened its games and left the chosen
+ * game alone — so the screen could hold two answers to "which game is this" at
+ * once. On Hex at 13×13, clicking Drops gave the eight drop games under a
+ * heading that still read "Hex ヘックス · 13×13 Medium" over a board row still
+ * offering Hex's 11, 13 and 19. Every part was doing as it was told. The boards
+ * follow the chosen game, and the chosen game was still Hex.
  *
  * The fix is not to push the boards into step with the open family. It is
  * that there was never anything for them to be out of step WITH: a family

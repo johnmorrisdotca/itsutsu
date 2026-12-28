@@ -9,12 +9,12 @@ export type SeatPickMember = {
   /**
    * The member's opaque id, and THE WHOLE POINT OF THE LIST.
    *
-   * A tap carries this rather than the name it printed, so nothing downstream
-   * has to turn a string back into an account. That is what makes two members
-   * of one name two rows a person chooses between instead of one name
-   * the server has to guess at — and it is why display names here do not need
-   * to be unique, and can stay what the owner says they are: advice about how you
-   * appear to others, not an identifier.
+   * A tap carries this rather than the name it printed, so nothing downstream has
+   * to turn a string back into an account. That is what makes two members of one
+   * name two rows a person chooses between instead of one name the server has to
+   * guess at — and it is why display names here do not need to be unique, and can
+   * stay what they are meant to be: advice about how you appear to others, not an
+   * identifier.
    */
   id: string;
   /**

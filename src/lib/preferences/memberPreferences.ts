@@ -11,14 +11,13 @@ import type { PreferencePatch, Preferences } from "./preferences.types";
  * Where the registry keeps its answers: one JSON column on the member, and
  * NO QUERY OF ITS OWN.
  *
- * One column rather than a row per preference, because appearance is read on
- * nearly every page and a member/key/value table would put a join on each of
- * them for a store whose whole contents fit in a sentence. And the column is
- * read by riding the signed-in member's row — the read every server-rendered
- * page already makes to say who is here, kept for the rest of the request — so a
- * page that asks for a preference pays nothing it was not paying. The owner's rule,
- * now a rule rather than a preference: nothing here adds a query to a page that
- * did not have one.
+ * One column rather than a row per preference, because appearance is read on nearly
+ * every page and a member/key/value table would put a join on each of them for a
+ * store whose whole contents fit in a sentence. And the column is read by riding
+ * the signed-in member's row — the read every server-rendered page already makes to
+ * say who is here, kept for the rest of the request — so a page that asks for a
+ * preference pays nothing it was not paying. The rule: nothing here adds a query to
+ * a page that did not have one.
  *
  * THE SIGNED-IN MEMBER'S, NOT AN ADDRESS'S. Every reader here was handed the
  * reader's address, which a member who came in with an invite code does not have

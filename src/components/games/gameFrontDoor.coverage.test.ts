@@ -5,10 +5,10 @@ import { describe, expect, it } from "vitest";
 /**
  * A game's page is the front door, and this is what keeps it one.
  *
- * The owner, standing on the old /rules/connect-six, listed what a game's page owes
- * a reader: the rules, who is best at it, the standings, his own record at it,
- * a way to challenge the people who played it, the games already played, and
- * a way to start one. "That should all be done through the Game page."
+ * What a game's page owes a reader: the rules, who is best at it, the standings,
+ * their own record at it, a way to challenge the people who played it, the games
+ * already played, and a way to start one. "That should all be done through the Game
+ * page."
  *
  * THE FRONT DOOR IS NOW THE GAME'S OWN PAGE, at /games/<slug>, and that is
  * what this file had to be re-pointed at. It used to be the RULES page, and
@@ -113,11 +113,11 @@ describe("the ladder does not break the build it sits in", () => {
 
   it("shows nothing about people to a reader with no invite", () => {
     /*
-     * A GAME'S PAGE IS OPEN WITHOUT AN INVITE, and that is exactly why this
-     * check matters more than it did. The owner's rule is that reading is open and
-     * playing is gated, so /games/<slug> is now reachable by anybody — while
-     * a ladder is members' names, their ratings and their records, which is
-     * the site's data rather than its documentation.
+     * A GAME'S PAGE IS OPEN WITHOUT AN INVITE, and that is exactly why this check
+     * matters more than it did. The rule is that reading is open and playing is
+     * gated, so /games/<slug> is now reachable by anybody — while a ladder is
+     * members' names, their ratings and their records, which is the site's data
+     * rather than its documentation.
      *
      * `PlayerName` prints "Sakura S." and links to /players/sakura-sample, so
      * the whole name is still in the markup: a ladder drawn for a stranger
@@ -131,9 +131,9 @@ describe("the ladder does not break the build it sits in", () => {
      * panel was hidden from members while the test called it privacy. A test
      * that pins an implementation pins its bugs too; this one states the rule.
      *
-     * What a stranger gets instead of the table is a sentence and the door.
-     * An empty table would be the dishonest version of the owner's empty-table rule:
-     * it would say nobody has played this game, when people have.
+     * What a stranger gets instead of the table is a sentence and the door. An empty
+     * table would be the dishonest version of the empty-table rule: it would say
+     * nobody has played this game, when people have.
      */
     const source = read(LADDER);
     expect(source, "the ladder asks who is reading").toContain("currentSession()");

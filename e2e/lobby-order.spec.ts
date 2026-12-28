@@ -9,11 +9,11 @@ const tidyAway = gamesMade();
 /**
  * Starting a game is never buried by having played games.
  *
- * "Your games" grows without limit as somebody plays, and it used to sit
- * above the panel that starts one — so the primary action moved further down
- * the page every week, and the owner found the dropdown a full scroll below the
- * fold. That is the same complaint that made the start panel one sentence in
- * the first place, arriving by a different route.
+ * "Your games" grows without limit as somebody plays, and it used to sit above
+ * the panel that starts one — so the primary action moved further down the page
+ * every week, and the dropdown ended up a full scroll below the fold. That is
+ * the same complaint that made the start panel one sentence in the first place,
+ * arriving by a different route.
  *
  * The test measures where things are rather than asserting an order in the
  * markup, because "above the fold" is the actual promise and a reordered

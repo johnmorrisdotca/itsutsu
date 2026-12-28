@@ -5,13 +5,13 @@ import type { SugorokuKind } from "./sugoroku.constants";
 
 /**
  * THE BACKGAMMON GAMES, 2026-10-01. The owner's late father played thousands of
- * games of them on two play-by-mail sites, and his kept record is on this site
+ * games of them on two play-by-mail sites, and the kept record is on this site
  * (the Honors roll): every backgammon name in it said there was no game here.
  * They are played by Sugoroku (`@johnmorrisdotca/sugoroku`), the package made
  * for the purpose, whose docs/VARIANTS.md says how each variant was read and
  * from which pages, checked 2026-10-01 — ItsYourTurn.com's backgammon help and
- * tournament FAQ, GoldToken.com's rules page (from the Internet Archive's
- * copy of 2024-10-09), bkgm.com's pages on each variant, and Wikipedia.
+ * tournament FAQ, GoldToken.com's rules page (from the Internet Archive's copy
+ * of 2024-10-09), bkgm.com's pages on each variant, and Wikipedia.
  *
  * "Backgammon" and the others are generic names of the games. The names the
  * two sites printed for them with a match length, and their levels and

@@ -9,9 +9,9 @@ import type { Tab } from "@/lib/ui/tabs";
  * thirty-four screens, so most of what this page says was written for readers
  * who would never reach it.
  *
- * The owner's standing rule is tabs rather than a long page for anything with
- * several sections, and Admin, /me and /players already follow it. This is the
- * page that most needed it and had it least.
+ * The standing rule is tabs rather than a long page for anything with several
+ * sections, and Admin, /me and /players already follow it. This is the page
+ * that most needed it and had it least.
  *
  * A CHAPTER IS DECLARED ON THE SECTION, never worked out from its title here.
  * A grouping that matched on titles would put a section in the wrong chapter —

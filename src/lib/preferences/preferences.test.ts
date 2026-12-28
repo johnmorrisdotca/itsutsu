@@ -75,10 +75,10 @@ describe("reading stored preferences", () => {
 
   it("no longer keeps the players page's two switches", () => {
     /*
-     * `playersSettled` and `playersActive` were registry rows until the owner's
-     * members list opened empty on switches pressed an earlier visit. An
-     * account still holding them holds keys the registry does not know: read
-     * past, and refused by name if anybody asks to set one.
+     * `playersSettled` and `playersActive` were registry rows until the members
+     * list opened empty on switches pressed an earlier visit. An account still
+     * holding them holds keys the registry does not know: read past, and
+     * refused by name if anybody asks to set one.
      */
     expect(cleanPreferences({ playersSettled: true, playersActive: true })).toEqual({});
     expect(acceptPreferences({ playersSettled: true }).ok).toBe(false);
@@ -236,8 +236,8 @@ describe("a change as the database lays it over the column", () => {
 });
 
 describe("noticing whether a write would change anything", () => {
-  // The same link followed twice must not cost a write: the owner's rule is that
-  // nothing here adds a query to a page that did not have one.
+  // The same link followed twice must not cost a write: the rule is that nothing
+  // here adds a query to a page that did not have one.
   it("says nothing changed when the change is what is already kept", () => {
     const stored = { playersWho: DIRECTORY_WHO.people, xpWho: DIRECTORY_WHO.computers };
     expect(sameStored(stored, mergePreferences(stored, { playersWho: DIRECTORY_WHO.people }))).toBe(true);

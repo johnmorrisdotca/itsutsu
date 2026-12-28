@@ -39,9 +39,9 @@ export function settleFromRecord(state: GameState, detail: GameDetail): GameStat
  * board stayed as it was — no rematch, no heading naming the two players, no
  * applause, no verdict, a composer for a game nobody can speak into again.
  *
- * The owner found it on a game he lost to a computer player, which is the ordinary
- * way to meet it: a program answers at once, so most games here end with the
- * losing move arriving on a page the loser is looking at.
+ * Losing a game to a computer player is the ordinary way to meet it: a program
+ * answers at once, so most games here end with the losing move arriving on a page
+ * the loser is looking at.
  *
  * Resigning was the one ending that worked, because `ResignButton` calls
  * `router.refresh()` for itself. Every other ending — their winning move, your

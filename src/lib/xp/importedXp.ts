@@ -43,8 +43,8 @@ import { XP_EVENT_SPECS, XP_RESULT_MILESTONES, XP_YEAR_AWARDS, wholeYearsBetween
  * breakdown "as far as it was recorded", which is the only place a count per
  * game exists, so the milestones at one game read those. Chibi's ItsYourTurn
  * regular games say `detailComplete: false` — the detail sums to less than the
- * record — so his milestones are UNDERSTATED, never overstated: the safe
- * direction, and the only one a partial breakdown allows.
+ * record — so that record's milestones are UNDERSTATED, never overstated: the
+ * safe direction, and the only one a partial breakdown allows.
  */
 
 /**
@@ -54,12 +54,11 @@ import { XP_EVENT_SPECS, XP_RESULT_MILESTONES, XP_YEAR_AWARDS, wholeYearsBetween
  * was verified.
  *
  * There is no verification anywhere in this code — no column, no flag, no claim
- * flow. What there is, is curation: every kept record is transcribed by hand
- * into `legacyPlayers.data.ts`, from the source site's own pages, and reaches
- * the site only through a reviewed commit. That review IS the verification this
- * site has, so every record in the file is eligible, which is what the owner said is
- * true today. If a real verification step is ever added, this is the one place
- * it is asked.
+ * flow. What there is, is curation: every kept record is transcribed by hand into
+ * `legacyPlayers.data.ts`, from the source site's own pages, and reaches the site
+ * only through a reviewed commit. That review IS the verification this site has, so
+ * every record in the file is eligible, which is true today. If a real verification
+ * step is ever added, this is the one place it is asked.
  *
  * A record with no games at all earns nothing because it claims nothing — not
  * because it is refused.

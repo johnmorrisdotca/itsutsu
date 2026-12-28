@@ -67,7 +67,7 @@ describe("what a kept record is worth", () => {
 
   it("pays Chibi's fourteen thousand games in full, from the class records", () => {
     const chibi = findLegacyPlayer("chibi")!;
-    // The controller's figures, checked: 13,029 / 7,131 ordinary; 1,577 / 698 tournament.
+    // The figures, checked: 13,029 / 7,131 ordinary; 1,577 / 698 tournament.
     expect(importedXpFor([chibi], IMPORTED_XP_CANDIDATES.siteRatesOnly).total).toBe(14_606 * 25 + 7_829 * 50);
     expect(importedXpFor([chibi], VOLUME_ONLY).total).toBe(13_029 * 25 + 7_131 * 50 + Math.round(1_577 * 37.5) + 698 * 75);
   });

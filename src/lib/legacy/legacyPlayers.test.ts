@@ -23,7 +23,7 @@ describe("legacy records", () => {
   /**
    * A kept record has its own address, but the first place anybody looks for
    * somebody's history is that person's own page. Until linkedKey was set on
-   * the owner's record it existed and appeared nowhere he would look.
+   * the owner's record it existed and appeared nowhere anybody would look.
    */
   it("shows a kept record on the live account it belongs to", () => {
     const linked = findLinkedLegacies("john morris");
@@ -60,7 +60,7 @@ describe("legacy records", () => {
       "GoldToken.com",
     ]);
 
-    // The owner was Incognito on one site and under his full name on the other.
+    // The owner was Incognito on one site and under a full name on the other.
     const john = findLegacyPlayer("jmorris");
     expect(john?.sources.map((source) => source.site)).toEqual([
       "ItsYourTurn.com",
@@ -135,11 +135,11 @@ describe("legacy records", () => {
 /**
  * Folding takes away an address, never a record.
  *
- * The site owner found two pages with his own name at the top and asked for
- * one of them gone. The half that is safe to do — one person, one page — is
- * done. The half that is not is guarded here: these rows are hand-transcribed
- * from sites that no longer exist, so a fold that left one unreachable would
- * not be tidying up, it would be the only copy going out with the address.
+ * The site owner found two pages with one name at the top and asked for one of
+ * them gone. The half that is safe to do — one person, one page — is done. The
+ * half that is not is guarded here: these rows are hand-transcribed from sites
+ * that no longer exist, so a fold that left one unreachable would not be
+ * tidying up, it would be the only copy going out with the address.
  */
 describe("a folded record", () => {
   it("sends its old address to the live account, not to a second page", () => {

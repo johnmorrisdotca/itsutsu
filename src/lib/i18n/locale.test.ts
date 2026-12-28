@@ -80,14 +80,14 @@ describe("which language to answer in", () => {
   });
 
   /*
-   * THE CASE THE ACCOUNT SOURCE COULD NOT SHIP WITHOUT, and it is 0.126.0's
-   * bug waiting to be reintroduced by a better-behaved route. A member whose
-   * account says Japanese clicks English. The gate writes the new language
-   * into the cookie and redirects; the account still says Japanese for one
-   * more request. If the account wins that argument, the page they changed
-   * the language on is the one page that does not change — and since it will
-   * be true of the next page, and the one after, it reads as permanent. The owner
-   * could not get out of Japanese, which he does not read.
+   * THE CASE THE ACCOUNT SOURCE COULD NOT SHIP WITHOUT, and it is 0.126.0's bug
+   * waiting to be reintroduced by a better-behaved route. A member whose account
+   * says Japanese clicks English. The gate writes the new language into the
+   * cookie and redirects; the account still says Japanese for one more request.
+   * If the account wins that argument, the page they changed the language on is
+   * the one page that does not change — and since it will be true of the next
+   * page, and the one after, it reads as permanent. A reader of English could not
+   * get out of Japanese.
    *
    * So a click has a source of its own, above the account, true for exactly
    * one request. It cannot be folded into `remembered`: that cookie lasts a

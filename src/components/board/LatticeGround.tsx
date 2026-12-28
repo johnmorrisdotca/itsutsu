@@ -34,10 +34,10 @@ import { HEX_LATTICE, LINE_WIDTH, type LatticeFit } from "./Board.constants";
  * "this wood is a board". Half the stroke and a third of the opacity is what
  * reads as texture rather than as a second grid.
  *
- * ONE MARKING, THE CELL'S OUTLINE, because the three boards are drawn one
- * way now — see the lattice branch of `BoardLines`. A first draft gave the
- * star and the rhombus dots and the honeycomb cells, and the owner, with the three
- * side by side, asked why boards with the same moves looked so different.
+ * ONE MARKING, THE CELL'S OUTLINE, because the three boards are drawn one way now
+ * — see the lattice branch of `BoardLines`. A first draft gave the star and the
+ * rhombus dots and the honeycomb cells, and with the three side by side, boards
+ * with the same moves looked very different.
  */
 
 

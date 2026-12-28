@@ -102,14 +102,13 @@ export function seatIsFree(
      * Who holds each seat, where a member holds it — and REQUIRED for the same
      * reason `offeredAt` is, because forgetting them is what went wrong.
      *
-     * A seat bound to a member id belongs to that member whether or not they
-     * have ever opened the game: a computer player never follows a link, so its
-     * seat is never stamped, and a challenged person is named before they
-     * arrive. Read only by the stamp, both of those seats said "still waiting
-     * for somebody" — so a game against a computer printed a QR code for the
-     * computer's chair (the owner, with a screenshot, 2026-09-18), and a challenge
-     * printed the OTHER PERSON'S seat key on the challenger's own board, which
-     * is the credential for resigning as them.
+     * A seat bound to a member id belongs to that member whether or not they have
+     * ever opened the game: a computer player never follows a link, so its seat is
+     * never stamped, and a challenged person is named before they arrive. Read
+     * only by the stamp, both of those seats said "still waiting for somebody" —
+     * so a game against a computer printed a QR code for the computer's chair, and
+     * a challenge printed the OTHER PERSON'S seat key on the challenger's own
+     * board, which is the credential for resigning as them.
      *
      * `standInSeat.ts` has asked this question correctly since it was written —
      * "an unstamped seat with a member on it belongs to that member" — and this

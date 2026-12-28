@@ -18,8 +18,8 @@ import type { OnlineBoardProps } from "./online.types";
  * KUMIMOJI AT A TABLE ON SEVERAL DEVICES: on the reader's own turn, the same
  * desk the pass-and-play turn is (`KumimojiPartyTurn`), what they lay and lift
  * staying on this device until Draw, Done or Resign sends it to the table;
- * otherwise every player's table and hand, face up — all hands are visible,
- * the owner's word (2026-09-29) — as the pass screen's All tables shows them.
+ * otherwise every player's table and hand, face up — all hands are visible, by
+ * the rule — as the pass screen's All tables shows them.
  *
  * The words are checked here, in this browser, with the word list loaded
  * here; the server takes this page's word for them and checks only that the

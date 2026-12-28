@@ -134,13 +134,12 @@ export function describeRules(rules: RulesLike, say: Say): string {
   /*
    * The board that is drawn, not the number in the row.
    *
-   * The engine snaps a size the variant does not offer as it builds a state,
-   * so the board a player looks at is always one the game actually has. The
-   * row is not snapped retrospectively, and rows written before anything
-   * snapped on the way in still carry impossible numbers — a Halma game
-   * stored at 9 while sixteen columns are drawn in front of it, which is
-   * exactly what the owner found. Saying the row's number would be describing a
-   * board nobody can see.
+   * The engine snaps a size the variant does not offer as it builds a state, so
+   * the board a player looks at is always one the game actually has. The row is
+   * not snapped retrospectively, and rows written before anything snapped on
+   * the way in still carry impossible numbers — a Halma game stored at 9 while
+   * sixteen columns are drawn in front of it, which is exactly the fault.
+   * Saying the row's number would be describing a board nobody can see.
    *
    * Games written since have their size settled on the way in, so for those
    * this changes nothing. It is here for the ones written before, and for the

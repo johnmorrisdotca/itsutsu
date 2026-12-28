@@ -15,7 +15,7 @@ export const LEGACY_PLAYERS: LegacyPlayer[] = [
     kind: "remembered",
     location: "Canada",
     possessive: "his",
-    // One man on two sites: he joined ItsYourTurn in 2001 and GoldToken in
+    // One person on two sites: joined ItsYourTurn in 2001 and GoldToken in
     // 2003, and played on both. One row, one page, both chapters.
     sources: [
       {
@@ -230,15 +230,15 @@ export const LEGACY_PLAYERS: LegacyPlayer[] = [
     name: "John Morris",
     kind: "elsewhere",
     /*
-     * Staged for removal at the site owner's request, 2026-09-09. He found
-     * two pages for the owner on his own site and asked for one of them gone.
+     * Staged for removal: the site had two pages for one person, and only one
+     * is wanted.
      *
      * Folded rather than deleted, deliberately and for now: this row is 127
-     * lines of hand-transcribed record from ItsYourTurn and GoldToken, 2001
-     * to 2007, and it exists nowhere else — not in the database, not at the
-     * source sites, both of which it outlived. Deleting it would not merge
-     * two accounts, because there is only ever one; it would throw away the
-     * record. So the address goes now and the record stays, on his page.
+     * lines of hand-transcribed record from ItsYourTurn and GoldToken, 2001 to
+     * 2007, and it exists nowhere else — not in the database, not at the source
+     * sites, both of which it outlived. Deleting it would not merge two
+     * accounts, because there is only ever one; it would throw away the record.
+     * So the address goes now and the record stays, on that person's page.
      */
     folded: {
       since: "2026-09-09",

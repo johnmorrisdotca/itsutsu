@@ -24,7 +24,7 @@ import { PICK_BLOCKS, PICK_BLOCKS_ASIDE, PICK_BOARD_ASIDE, PICK_CARD, PICK_TILE,
  * drawn, and it carries the size as a big numeral in every block.
  *
  * The blocks sit in a row of four places — there are at most four of them —
- * because a stack of four is a list and the owner asked for a row.
+ * because a stack of four is a list and this is a row.
  *
  * `beside` is the one exception, and it is not a second design: from a tablet
  * up, where the preview of the board stands next to them, the same blocks go
@@ -129,14 +129,12 @@ export function BoardPicker({
                 "8×8" line under the picture — in a game with one board or a
                 game with four.
 
-                It was two drawings. A lone board got the big numbered mark
-                and its name; a board among several got a smaller mark, a
-                "13×13" line and its name. The owner saw the two side by side and
-                asked why the size sat under the icon in some places and not
-                others; the first answer put the line under every block, and
-                he came back: "Remember I don't want the 9x9 size under every
-                board... i want consistency. Like checkers, just the big
-                number now. easier to read"
+                It was two drawings. A lone board got the big numbered mark and
+                its name; a board among several got a smaller mark, a "13×13"
+                line and its name. Side by side, the size sat under the icon in
+                some places and not others; the first answer put the line under
+                every block, but consistency means no "9x9" under any board, just
+                the big number, as in checkers, which is easier to read.
 
                 So the number in the picture IS the size, for everyone who can
                 see it, and the mark says it in words for everyone who cannot
@@ -146,9 +144,8 @@ export function BoardPicker({
                 beside it says the size a second time.
 
                 The regular picture size, so every block is the same height by
-                construction and the Start button does not move from one game
-                to the next. This block's 70px is the size the owner chose for every
-                picture on the site.
+                construction and the Start button does not move from one game to the
+                next. This block's 70px is the size for every picture on the site.
               */}
               <BoardSizeMark side={size} size="regular" words="none" numeral={numerals?.[size]} />
               {/*
@@ -166,13 +163,12 @@ export function BoardPicker({
               ) : null}
               {/*
                 THE CHECK, ALONE OR AMONG SEVERAL. It used to be dropped from a
-                lone block, on the argument that a tick on the only thing in
-                the row marks it out from nothing — and the owner, with Checkers'
-                one 8×8 beside Go's checked 19×19, read exactly that: a sole
-                board that looked unchosen. "if there is only one board, it
+                lone block, on the argument that a tick on the only thing in the
+                row marks it out from nothing — and Checkers' one 8×8 beside Go's
+                checked 19×19 looked unchosen. "if there is only one board, it
                 should be checked... like boards with > 1 game type." A sole
-                option is drawn as a chosen option is, one design, and its
-                radio is checked the same way, so it is announced the same way.
+                option is drawn as a chosen option is, one design, and its radio
+                is checked the same way, so it is announced the same way.
               */}
               <PickMark className="absolute top-1.5 right-1.5 size-5" />
             </label>

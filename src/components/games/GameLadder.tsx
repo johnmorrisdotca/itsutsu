@@ -20,11 +20,10 @@ import { currentTestModeReader } from "@/lib/testMode/testMode";
 /**
  * Where everybody stands at one game, in the side column of that game's page.
  *
- * Four of the seven things the owner asked a game's page to do, and they are four
- * because he listed them separately rather than because they are four
- * questions: who is best at it, where everybody stands, where the reader
- * stands, and whether any of these people would give them a game. Each is the
- * same ladder read from a different seat, so they are one panel.
+ * Four of the things a game's page has to do: who is best at it, where everybody
+ * stands, where the reader stands, and whether any of these people would give
+ * them a game. Each is the same ladder read from a different seat, so they are
+ * one panel.
  *
  * A SIDE-VIEW, NOT THE TABLE. This began as the whole standings table in the middle
  * of the page, then as that table crammed into a 288px column, and both were
@@ -34,13 +33,13 @@ import { currentTestModeReader } from "@/lib/testMode/testMode";
  * about any of them. A sidebar leaderboard is a well-worn shape; the job here was
  * to use it rather than re-derive it.
  *
- * AND IT DRAWS ITS TABLE EVEN WHEN NOBODY HAS PLAYED. That is the owner's rule and
- * it is the opposite of what this panel used to do — it printed a sentence of
- * apology where the headings should have been. "empty tables are fine! show
- * the table. Show nothing has been played yet... and that's a change to have a
- * link saying - be the first to play!" Thirty-nine of the games here have
- * barely been touched; shown this way each of them is an invitation instead of
- * a regret. See Show The Data, Not The Way To It in AGENTS.md.
+ * AND IT DRAWS ITS TABLE EVEN WHEN NOBODY HAS PLAYED. That is the rule and it is
+ * the opposite of what this panel used to do — it printed a sentence of apology
+ * where the headings should have been. "empty tables are fine! show the table.
+ * Show nothing has been played yet... and that's a change to have a link saying -
+ * be the first to play!" Thirty-nine of the games here have barely been touched;
+ * shown this way each of them is an invitation instead of a regret. See Show The
+ * Data, Not The Way To It in AGENTS.md.
  *
  * `connection()` because a game's page is PRERENDERED — all forty of them, and
  * rightly, since what a game is does not depend on who is asking. A database

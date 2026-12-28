@@ -187,11 +187,11 @@ test.describe("a game that ends while you are looking at it", () => {
     baseURL,
   }) => {
     /*
-     * The case the owner actually met. Of the rated games here with two bound seats,
-     * only a handful are between two people — so a rematch that does not work
-     * against a program works almost nowhere. A computer player has no address
-     * at all, which is why this asks for the game again by NAMING THE GAME
-     * rather than by addressing its other player.
+     * The common case. Of the rated games here with two bound seats, only a handful
+     * are between two people — so a rematch that does not work against a program
+     * works almost nowhere. A computer player has no address at all, which is why
+     * this asks for the game again by NAMING THE GAME rather than by addressing its
+     * other player.
      */
     const stamp = Date.now().toString(36);
     const me = { email: `botagain-${stamp}@example.test`, name: `BotAgain${stamp}` };

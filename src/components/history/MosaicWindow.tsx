@@ -29,9 +29,9 @@ const MOSAIC_EXPAND_ICON =
  * fetches what it draws then and only then.
  *
  * `thumb`: a small picture to open it from instead of the quiet link — the
- * famous games' cards, where the owner asked for the pictures in a window, each
- * small one carrying an expand icon (2026-09-25). Esc closes it, as every
- * <dialog> opened with `showModal` does, and so does Close.
+ * famous games' cards, where the pictures open in a window, each small one
+ * carrying an expand icon. Esc closes it, as every <dialog> opened with
+ * `showModal` does, and so does Close.
  */
 export function MosaicWindow({
   id,

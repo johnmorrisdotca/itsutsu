@@ -20,11 +20,10 @@ const SEAT_COOKIE_DAYS = 30;
 /**
  * Taking a seat as somebody else, on a device somebody else is signed in on.
  *
- * THE KITCHEN TABLE. The owner is signed in on the iPad; his daughter taps her four
- * words and takes the other seat AS HERSELF, so the game is rated, is in her
- * record, and moves her standing. Two accounts, one tablet, and a game that
- * counts for both — which is the whole feature, and is what hot seat
- * deliberately is not.
+ * THE KITCHEN TABLE. The owner is signed in on the iPad; a child taps four words
+ * and takes the other seat AS HERSELF, so the game is rated, is in her record, and
+ * moves her standing. Two accounts, one tablet, and a game that counts for both —
+ * which is the whole feature, and is what hot seat deliberately is not.
  *
  * WHO AND THEN THE WORDS, which is a username and a password. The words cannot
  * find a member on their own: every row's hash is salted, so there is nothing to

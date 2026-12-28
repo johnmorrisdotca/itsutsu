@@ -157,12 +157,12 @@ describe("the members directory's sortable headings", () => {
 
   it("presses XP on the index that answers it", () => {
     /*
-     * The column the owner asked for by name. Its sort has to be the directory's own
-     * `xp` word on the column the cell prints — `Member.xpEverywhere` since
-     * imported experience, because the badge counts another site's credit
-     * (`XP_BADGE_SCOPE`) and a table must sort by what it shows. If the badge's
-     * scope is ever changed to Itsutsu only, this is where that shows up.
-     * `paging.coverage.test.ts` checks the index is really in the schema.
+     * Its sort has to be the directory's own `xp` word on the column the cell prints
+     * — `Member.xpEverywhere` since imported experience, because the badge counts
+     * another site's credit (`XP_BADGE_SCOPE`) and a table must sort by what it
+     * shows. If the badge's scope is ever changed to Itsutsu only, this is where
+     * that shows up. `paging.coverage.test.ts` checks the index is really in the
+     * schema.
      */
     expect(by.xp).toBe("xp");
     const column = DIRECTORY_SORT_SPEC.columns.find((one) => one.param === "xp");

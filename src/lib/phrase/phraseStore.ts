@@ -10,12 +10,12 @@ import "server-only";
  *
  * That is stated so plainly because this project has now been bitten twice by
  * the other thing. The record bug fixed in 0.132.0 orphaned five games and a
- * rating — the owner's daughter's — because a person's record was found by their
- * NAME and she renamed herself. A member who sets a phrase keeps the same id,
- * the same games and the same ladder standing, because there is nothing in here
- * that could move any of them. If a future change finds itself creating a
- * member or re-keying one to give somebody a credential, that is the same
- * half-migration happening a third time and it should stop there.
+ * rating — a child's — because a person's record was found by their NAME and she
+ * renamed herself. A member who sets a phrase keeps the same id, the same games
+ * and the same ladder standing, because there is nothing in here that could move
+ * any of them. If a future change finds itself creating a member or re-keying
+ * one to give somebody a credential, that is the same half-migration happening a
+ * third time and it should stop there.
  *
  * `phraseStore.test.ts` asserts the shape of the write rather than only the
  * outcome, so "it worked" over a `create` cannot pass.
@@ -230,13 +230,12 @@ export async function phraseStatus(memberId: string): Promise<PhraseStatus | nul
  * the dangerous one is somebody signing in as somebody else. `take: 2` is
  * enough to know there is more than one without reading the table.
  *
- * This guard is permanent, not a stopgap for a constraint that never came.
- * The owner decided the handle question by dissolving it: a person PICKS their name
- * from a list, and the pick carries the member id, so the seat never turns a
- * string into an account at all — see `claimantRow`. A display name stays
- * advice about how you appear, never an identifier, and two members may share
- * one for ever. Wherever a string still reaches this module, the string has to
- * be allowed to mean "I cannot tell".
+ * This guard is permanent, not a stopgap for a constraint that never came. The
+ * handle question is dissolved: a person PICKS their name from a list, and the pick
+ * carries the member id, so the seat never turns a string into an account at all —
+ * see `claimantRow`. A display name stays advice about how you appear, never an
+ * identifier, and two members may share one for ever. Wherever a string still
+ * reaches this module, the string has to be allowed to mean "I cannot tell".
  */
 export async function verifyPhraseFor(
   name: string,

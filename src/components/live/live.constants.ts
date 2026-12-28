@@ -48,12 +48,12 @@ export const POLL_MS = 15_000;
  *
  * THREE SECONDS, the owner's number: offered five, and shown that three is about a
  * second and a half's wait on average for about 1,200 asks an hour from a board
- * that waits the whole hour, he said "Ok 3". Every ask is still a paid function
- * call, though almost all of them answer 304 — one small read. A board asks
- * fast only while it waits on the OTHER seat; on its own reader's turn nothing
- * can arrive but a remark, and it asks at `POLL_MS`. So a 20-minute game
- * between two present players is about 480 asks from the two boards, where
- * fifteen seconds made 160.
+ * that waits the whole hour, three were accepted. Every ask is still a paid
+ * function call, though almost all of them answer 304 — one small read. A board
+ * asks fast only while it waits on the OTHER seat; on its own reader's turn
+ * nothing can arrive but a remark, and it asks at `POLL_MS`. So a 20-minute game
+ * between two present players is about 480 asks from the two boards, where fifteen
+ * seconds made 160.
  *
  * Above `POLL_RELIEF_FLOOR_MS`, so the suite's relief can only bring it down
  * to the floor, as `pollCadence.test.ts` holds.

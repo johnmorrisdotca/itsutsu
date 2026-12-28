@@ -189,7 +189,7 @@ export const BOT_PROFILES: Record<BotTier, BotProfile> = {
   rafaDuarte: {
     tier: "rafaDuarte",
     name: "Rafa Duarte",
-    // Portuguese is the script his name is already in. Null rather than a
+    // Portuguese is the script that name is already in. Null rather than a
     // repeat of it — see BotProfile.native.
     native: null,
     strength: "Medium, attacking",

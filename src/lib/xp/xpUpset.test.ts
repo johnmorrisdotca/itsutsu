@@ -15,8 +15,8 @@ import {
 } from "./xpUpset";
 
 /**
- * The owner's rule — beating somebody better than you pays more, and nothing ever
- * takes XP away — asserted as the table of cases it is.
+ * The rule — beating somebody better than you pays more, and nothing ever takes
+ * XP away — asserted as the table of cases it is.
  *
  * The cases that matter most are the ZEROS. A bonus that paid over a newcomer
  * would be the way to farm the ladder, and a bonus that paid off a missing

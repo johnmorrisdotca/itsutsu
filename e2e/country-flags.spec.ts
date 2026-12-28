@@ -11,11 +11,10 @@ import { ready, watchForCrashes } from "./support";
 /**
  * The flag beside somebody's name.
  *
- * The profile form has told members for a long time that "city, country and
- * the time where you are show beside your name on the players page". The
- * country showed nowhere at all — it was written, stored, and never read.
- * The owner found it by setting his own to Canada and his mother's to Japan and
- * seeing neither.
+ * The profile form has told members for a long time that "city, country and the
+ * time where you are show beside your name on the players page". The country
+ * showed nowhere at all — it was written, stored, and never read. Setting one
+ * player to Canada and another to Japan showed neither.
  */
 test.describe("where somebody is", () => {
   test("stands beside their name on their own page, in words", async ({ page }) => {
@@ -152,8 +151,8 @@ test.describe("where somebody is", () => {
 
   test("gives every computer player their flag as well", async ({ page }) => {
     /*
-     * The owner asked for this: they are players in their own right, so they get
-     * what every other player gets.
+     * They are players in their own right, so they get what every other player
+     * gets.
      *
      * Read from the ladder rather than written down. This test said three
      * players and all of them Japanese, which was true of the ladder it was

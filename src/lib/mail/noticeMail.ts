@@ -19,12 +19,12 @@ import { MAIL_KINDS } from "./mailStop";
  * sends: nothing a person typed is ever put into markup.
  *
  * A YOUR-TURN NOTICE LINKS TO YOUR GAMES, NOT TO THE GAME. It knows the game's
- * id and the seat, and not which game it is — and a game's own address is
- * built from its variant's slug (`gamePath` in `slugs.ts`), which is not in the
+ * id and the seat, and not which game it is — and a game's own address is built
+ * from its variant's slug (`gamePath` in `slugs.ts`), which is not in the
  * event. A link assembled out of what is to hand would be a guess at an
  * address, and a wrong one 404s from inside an email nobody can correct. Your
- * games is where a turn is found anyway: the owner's rule for this site is that
- * nobody should ever have to hunt for whose move it is.
+ * games is where a turn is found anyway: the rule for this site is that nobody
+ * should ever have to hunt for whose move it is.
  *
  * A GAME-OVER NOTICE SAYS THE GAME, when it could be read (`GameOverSummary`):
  * who won and why in the result card's own words, the score where the game

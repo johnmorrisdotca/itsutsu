@@ -105,15 +105,13 @@ function asFetchPlayedTalliesWould(games: readonly Row[], ids: readonly string[]
  * The games that have caught a fresh implementation of this before, all of them
  * real rows on one of the two databases:
  *
- *   - a game with BOTH SEATS UNBOUND — "Meijin" against "Hidemasa Tamenoki",
- *     played before those member rows existed. A name fallback pulls it into a
- *     total it was never bound to;
- *   - a game AGAINST YOURSELF, which the owner has played. Both seats carry the one
- *     id, and a naive pass over the seats gives him a win and a loss out of one
- *     game;
- *   - a game with ONE seat bound and the other loose, which is most of the
- *     development database;
- *   - and a DRAW, which is its own result rather than a loss for both.
+ * - a game with BOTH SEATS UNBOUND — "Meijin" against "Hidemasa Tamenoki", played
+ * before those member rows existed. A name fallback pulls it into a total it was
+ * never bound to; - a game AGAINST YOURSELF, which the owner has played. Both seats
+ * carry the one id, and a naive pass over the seats gives one player a win and a
+ * loss out of one game; - a game with ONE seat bound and the other loose, which is
+ * most of the development database; - and a DRAW, which is its own result rather
+ * than a loss for both.
  */
 const WORLD: Row[] = [
   { blackMemberId: "a", whiteMemberId: "b", winner: "black" },

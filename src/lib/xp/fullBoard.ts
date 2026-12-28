@@ -36,12 +36,12 @@ import type { BoardDay, BoardGame, BoardStone } from "./fullBoard.types";
  * normally does not break a day, as long as the board was full at some point in it.
  *
  * **KEPT UP** is judged on the member's own turns only, which is the fairness
- * the owner asked for: at the day's end, no game had been waiting on this member's
- * move for more than twenty-four hours. A slow opponent can never cost anybody
- * anything, because a game waiting on THEM is not looked at. And resigning or
- * abandoning a game is not a way to clear one: a game that ended during the day
- * without a move, after sitting on the member's turn for more than a day, breaks
- * the day exactly as if it were still waiting.
+ * wanted: at the day's end, no game had been waiting on this member's move for
+ * more than twenty-four hours. A slow opponent can never cost anybody anything,
+ * because a game waiting on THEM is not looked at. And resigning or abandoning a
+ * game is not a way to clear one: a game that ended during the day without a move,
+ * after sitting on the member's turn for more than a day, breaks the day exactly
+ * as if it were still waiting.
  *
  * **MOVED** is at least one move by the member that day in a game that counts,
  * so a day nobody played is never a day kept.

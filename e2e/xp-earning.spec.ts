@@ -159,9 +159,9 @@ test.describe("the zone a member's days are counted in", () => {
 
   test("replaces a guess from the country with what the device measures", async ({ browser, baseURL }) => {
     /*
-     * The owner's own case, end to end. His country is Canada, Canada's guess is
-     * Toronto, and he is in Vancouver. A measurement beats an inference, so the
-     * guess must give way to his browser the first time he opens a page.
+     * One case end to end: the country is Canada, Canada's guess is Toronto, and
+     * the browser is in Vancouver. A measurement beats an inference, so the
+     * guess must give way to the browser the first time a page is opened.
      */
     const visitor = await seedVisitorWithZone("guess", "America/Toronto", 1, "Canada");
     made.push(visitor);

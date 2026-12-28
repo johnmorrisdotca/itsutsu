@@ -28,7 +28,7 @@ import type { RulesDraft } from "./rulesDraft";
  * until the button. It is two screens. One where you CHOOSE and one where you
  * READ BACK. A rematch arrives at setup with every field filled in and therefore
  * already reads like a confirmation — which is precisely why the work looked
- * finished while the thing he kept hitting, a fresh game, was untouched.
+ * finished while the common case, a fresh game, was untouched.
  *
  * SO THIS STATES AND DOES NOT ASK. No select, no toggle, no picker: prose, a
  * short table of the same facts, and two controls — go on, or go back. Anything

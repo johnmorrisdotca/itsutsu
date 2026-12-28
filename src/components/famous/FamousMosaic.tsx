@@ -13,12 +13,12 @@ import { MOSAIC_COPY } from "@/lib/record/mosaic.constants";
 
 /**
  * One famous game's picture of every position, in a window. The pictures were
- * drawn inline under each card, and he had asked for windows — a small picture
- * with an expand icon, the picture full size on a press, Close and Esc to come
- * back. So the card's own small picture of the final position (`thumb`) is the
- * press, and the picture is made in the reader's browser only then: a gallery of
- * long Go games costs nothing until one of them is wanted, and nothing on the
- * server ever.
+ * drawn inline under each card, and they belong in windows: a small picture with
+ * an expand icon, the picture full size on a press, Close and Esc to come back.
+ * So the card's own small picture of the final position (`thumb`) is the press,
+ * and the picture is made in the reader's browser only then: a gallery of long
+ * Go games costs nothing until one of them is wanted, and nothing on the server
+ * ever.
  */
 export function FamousMosaic({ game, thumb }: { game: FamousGame; thumb: ReactNode }) {
   const say: Translator = useTranslations();

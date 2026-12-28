@@ -32,11 +32,11 @@ import { TABLE_SCROLL } from "@/components/ui/ui.constants";
 /**
  * ONE TABLE OF RECORDS, USED EVERYWHERE ONE IS SHOWN.
  *
- * `PlayerRecord.tsx` already held the four counts. What every page invented
- * for itself was everything AROUND them: five pages put the same five facts in
- * four column orders, spelled the counts two ways — `W L D` on three of them
- * and `Won · Lost · Drawn` on a fourth — and one of them was not a table at
- * all but a list of cards. The owner, who owns the site:
+ * `PlayerRecord.tsx` already held the four counts. What every page invented for
+ * itself was everything AROUND them: five pages put the same five facts in four
+ * column orders, spelled the counts two ways — `W L D` on three of them and
+ * `Won · Lost · Drawn` on a fourth — and one of them was not a table at all but
+ * a list of cards. The site's rule:
  *
  *   "Stats tables have to look the same… the Players page has another table…
  *    they have to render stats the same. needs to be consistent. Make sure we
@@ -120,9 +120,9 @@ import { TABLE_SCROLL } from "@/components/ui/ui.constants";
  * The XP TOTAL is a column, because it is the opposite kind of thing: a figure
  * read down the page, ordered by, and indexed for it (`Member_xp_idx`, pressed
  * through `SortableHead` like every other sortable heading here). A total hidden
- * inside the subject cell could not be sorted by at all, which is the half of
- * the owner's sentence that a badge alone does not answer — he called this a
- * leaderboard, and a leaderboard is a thing you order.
+ * inside the subject cell could not be sorted by at all, which is the half a
+ * badge alone does not answer: this is a leaderboard, and a leaderboard is a
+ * thing you order.
  *
  * ─────────────────────────────────────────────────────────────────────────
  * WHAT THE COLUMN COST, MEASURED, BECAUSE THERE WAS NO SLACK TO SPEND
@@ -186,17 +186,16 @@ import { TABLE_SCROLL } from "@/components/ui/ui.constants";
  * column is only switched off where it would be MEANINGLESS on that table —
  * never because it is inconvenient:
  *
- * - `tier` off wherever the rows are not ratings.
- * - `joined` off anywhere the subject is not a person with a join date.
- * - `rating` off on a table whose rows have no single rating to show — a
- *   player's own by-game breakdown counts every finished game, rated or not,
- *   across both pools, and no one rating belongs to such a row. A column of
- *   dashes is not a smaller truth, it is a column that says nothing.
- * - `xp` off only on a table whose rows are not people — the same by-game
- *   breakdown, and a per-site total — since nobody is on the row to have
- *   earned anything. On by default everywhere else, and
- *   `xpColumn.coverage.test.ts` holds every `xp: false` to a written reason:
- *   this column was added to one table and not the rest, and the owner asked why.
+ * - `tier` off wherever the rows are not ratings. - `joined` off anywhere the
+ * subject is not a person with a join date. - `rating` off on a table whose rows
+ * have no single rating to show — a player's own by-game breakdown counts every
+ * finished game, rated or not, across both pools, and no one rating belongs to
+ * such a row. A column of dashes is not a smaller truth, it is a column that says
+ * nothing. - `xp` off only on a table whose rows are not people — the same
+ * by-game breakdown, and a per-site total — since nobody is on the row to have
+ * earned anything. On by default everywhere else, and `xpColumn.coverage.test.ts`
+ * holds every `xp: false` to a written reason: this column was added to one table
+ * and not the rest, which was wrong.
  *
  * ─────────────────────────────────────────────────────────────────────────
  * EVERY ROW IS THE SAME HEIGHT, AND IT TAKES BOTH OF THESE

@@ -27,9 +27,8 @@ import { TABLE_SCROLL } from "@/components/ui/ui.constants";
  *
  * `RecordTable` owns every table of RECORDS on this site and it should: the
  * ladder, the members list, the computer players and every per-game standing
- * draw the same ten columns in the same order, and the owner asked for that
- * consistency by name. It does not fit here, and the reason is its own argument
- * rather than a preference.
+ * draw the same ten columns in the same order, for consistency. It does not fit
+ * here, and the reason is its own argument rather than a preference.
  *
  * Its columns are `played · W · L · D · win rate · streak · rating · tier ·
  * joined`, and a caller may switch off exactly three of them — tier, joined and
