@@ -72,8 +72,8 @@ scopes now ask it directly.
 - **Kept and found again**: the table keeps the game in this browser after
   every move, and its row in `PARTY_KIND_TABLES` names the card that waits on
   My games > Pass and play while one is going.
-- **In the history** (2026-09-30, the owner: "Should contain all games ever… Even
-  those that aren't completed or just passed around"): the store is given a
+- **In the history** (all games ever, also those that were not finished or
+  only passed round): the store is given a
   `KeptRecordRules` (`keptRules.ts`) and files the game with the site when it
   starts, ends or is put away, and when its page is left — through the
   device's queue (`keptOutbox.ts`), so a game played offline is filed once the
@@ -168,10 +168,8 @@ until a challenge nobody can answer, so every round ends and every game does.
 
 ## Tenka 天下: a game of chance on a map
 
-The owner, 2026-09-28, asking for the classic world-conquest game by the name of
-its best-known boxed version: "Pass and play first… it should work just like
-the real [one], but if there are copyright issues, we change obviously the
-Name, the map can just use the modern map and be more Modern". The rules of a
+The classic world-conquest game, pass and play first. It plays as the
+boxed one does, with a name of our own and a modern map. The rules of a
 game are nobody's; its name, art and wording are, and none of them is used
 anywhere here. Tenka is from 天下取り, tenka-tori, "taking the realm".
 
@@ -211,7 +209,7 @@ anywhere here. Tenka is from 天下取り, tenka-tori, "taking the realm".
   conquest, and between a quarter and a half of those with four to six are
   decided by the count at round 60 — escalating card sets make armies of thousands that the dice
   wear down slowly.
-- **The maps** (Tenka 2.0.0, 2026-10-02: "I only want equal to the original").
+- **The maps** (Tenka 2.0.0: only maps equal to the original).
   The world is the classic board as a graph: forty-two territories in six
   continents (North America 5, South America 2, Europe 5, Africa 3, Asia 7,
   Australia 2), eighty-three pairs that touch by land or are joined across the
@@ -259,10 +257,9 @@ anywhere here. Tenka is from 天下取り, tenka-tori, "taking the realm".
 
 ## Yacht 五つ賽: the first dice game, and the Dice shelf
 
-The owner, 2026-09-30: "Did we create a dice rolling game [where] you just roll a
-dice and have fun that way?" None existed; Tenka's battle dice were the only
-dice on the site. Yacht is the dice game everybody knows, under the name it
-was printed with before a company boxed it (that boxed name appears nowhere).
+The site had no simple dice game; Tenka's battle dice were the only dice on
+the site. Yacht is the dice game everybody knows, under the name it was
+printed with before a company boxed it (that boxed name appears nowhere).
 
 - **Rules** (`src/lib/party/yacht/`): five dice, up to three rolls a turn,
   holding any dice between rolls; then the dice go into one empty box of the
@@ -288,7 +285,7 @@ was printed with before a company boxed it (that boxed name appears nowhere).
   not one the site draws. Tap a die to hold it; tap the tray or Roll to
   throw. The dice's sound is made in the browser and is off until turned on
   (`diceSound.ts`); Korokoro's own die sound is never asked for.
-- **The Dice family was folded into Party games on 2026-10-01** (the owner). It had
+- **The Dice family was folded into Party games on 2026-10-01**. It had
   been a shelf of its own (`key: "dice"`, `/games/dice`, mark `Dice`) because
   Party games then showed eight; Yacht, Pachisi and Dice War are now at home
   in Party games, seven with Dots and Boxes, Superghost, Mancala and Tenka.
@@ -307,9 +304,9 @@ one.
 
 ## Pachisi 二十五: the race game of the cross and circle
 
-The owner, relayed 2026-09-30: "I think Parcheesi was another one from the past."
-It is here under its own old name, Pachisi (key and address `pachisi`): the
-boxed Western game's name is its owner's, as Tenka's and Yacht's are.
+It is here under its own old name, Pachisi (key and address `pachisi`):
+the boxed Western game's name is its owner's, as Tenka's and Yacht's
+are.
 
 - **Rules** (`src/lib/party/pachisi/`): the Western form with two dice. Four
   pawns each; a pawn comes out on a 5 or two dice adding to five, goes round a
@@ -371,9 +368,9 @@ now use `PartyDie` (`src/components/party/PartyDie.tsx`), a six-sided
 
 ## Dice War 賽合戦: the simplest dice game
 
-The owner, 2026-10-01: "Dice game: war? Or higher number? Something super simple
-with just rolling dice and keeping score." Everybody rolls, the highest total
-scores a point, and a tie for the highest is war.
+The simplest there is: roll the dice and keep the score. Everybody
+rolls, the highest total scores a point, and a tie for the highest is
+war.
 
 - **Rules** are Korokoro's (`@johnmorrisdotca/korokoro`, `diceWar.ts`, 1.15.0):
   two to eight players, any of them a computer; 1 to 10 dice of 2 to 1000 sides
@@ -418,13 +415,13 @@ scores a point, and a tie for the highest is war.
 
 ## The plain dice tables: Pig, Ten Thousand, Liar's Dice, Sayu (2026-10-31)
 
-Board row `dice-games-a-dice-family-to-roll-against-the-computer-or-friends-with-nothing-of`.
-The owner, 2026-09-29: "several misc. dice rolling games… a bare bones basic one, and
-then some of the commercial clones." With Yacht, Dice War and Pachisi they make
-the **Dice** family again (`key: "dice"`, `/games/dice`, its mark `Dice`), seven
-games on a shelf of eight, out of `FAMILY_ABSORBED`, and in no award's count, since
-nothing of them is recorded. Party games keeps Mancala, Tenka, Mexican Train and
-Gunjin at home, with Chinese Checkers as a guest.
+Board row
+`dice-games-a-dice-family-to-roll-against-the-computer-or-friends-with-nothing-of`.
+Several dice games: a basic one, then our own versions of well-known ones. With Yacht,
+Dice War and Pachisi they make the **Dice** family again (`key: "dice"`, `/games/dice`,
+its mark `Dice`), seven games on a shelf of eight, out of `FAMILY_ABSORBED`, and in no
+award's count, since nothing of them is recorded. Party games keeps Mancala, Tenka,
+Mexican Train and Gunjin at home, with Chinese Checkers as a guest.
 
 - **Nothing is at stake.** What a game counts (points, dice, counters) exists
   inside that one game, starts level for everybody, and is never bought, carried
@@ -489,8 +486,7 @@ computer beyond what its sums allow; one die at Pig rather than two.
 
 ## Mancala: two rule sets as two boards
 
-Mancala (board row mancala-kalah-oware-pass-and-play; the owner, 2026-09-28: "I
-think more games is nice") is the third party game, for two passing one
+Mancala (board row mancala-kalah-oware-pass-and-play) is the third party game, for two passing one
 device. It offers the two best-known sowing games, and was added as rows,
 not a second mechanism:
 
@@ -578,11 +574,11 @@ not a second mechanism:
 
 ## Gunjin 軍人: hidden-rank games for two (2026-10-05)
 
-The owner, 2026-10-05: "The Stratego games should be pass and play, right? unless with a computer." Ticket
-`gunjin-hidden-piece-military-chess-on-the-site-pass-and-play-against-the-compute`. The games are the
-open-source Gunjin package's (`@johnmorrisdotca/gunjin`, MIT; github.com/johnmorrisdotca/gunjin), a
-party game (`PartyKind` `gunjin`) at home in Party games, which it fills: six home games and Chinese
-Checkers as a guest make eight.
+Games like Stratego, pass and play or against a computer. Ticket
+`gunjin-hidden-piece-military-chess-on-the-site-pass-and-play-against-the-compute`. The
+games are the open-source Gunjin package's (`@johnmorrisdotca/gunjin`, MIT;
+github.com/johnmorrisdotca/gunjin), a party game (`PartyKind` `gunjin`) at home in Party
+games, which it fills: six home games and Chinese Checkers as a guest make eight.
 
 - **Four boards, each its own game**, chosen at the set-up as Mancala chooses Kalah or Oware. A board's
   "size" is its squares (56, 72, 81, 100), which no two share: Luzhanqi Mini (7×8), Salpakan (9×8), Gunjin

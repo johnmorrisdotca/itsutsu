@@ -1,9 +1,9 @@
 # Privacy: what the site keeps, who sees it, and what a child needs
 
-The owner, 2026-09-24, on finding that UmaKuma has a privacy page and Itsutsu does
-not: "this is absolutely mandatory. we need this asap." Five tickets, one file
-each, in the order to take them. The first is built on the branch that adds
-this folder; the rest are filed on the live board with `Plan:` pointing here.
+UmaKuma has a privacy page and Itsutsu had none. It is mandatory, and comes
+first. Five tickets, one file each, in the order to take them. The first is
+built on the branch that adds this folder; the rest are filed on the live
+board with `Plan:` pointing here.
 
 Each plan is written so an agent can implement it without asking: what to
 read first, every file that changes, the tests, the acceptance list, and what
@@ -91,10 +91,10 @@ GoldToken.com LLC):
   absence of analytics or advertising packages. IYT's page has no date and
   GT's says it may change without notice; ours dates every change.
 
-## Decisions taken without the owner, for him to reverse
+## Decisions the owner can reverse
 
-Filed on the board as "Decisions to review: privacy" so he can reverse any
-of them later (memory: decide, then file for review).
+Filed on the board as "Decisions to review: privacy" so that any of them can be
+reversed later.
 
 1. The page is English, with kanji pairs on headings like About. A Japanese
    translation is drafted for review only when a reader can be found for it;

@@ -9,9 +9,9 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 <!-- END:nextjs-agent-rules -->
 
 This file holds the rules. **Why** each rule exists (the incident, the
-measurement, the owner's words) is in `docs/AGENTS_BACKGROUND.md` under the same
-heading: read it there before arguing with a rule, and put a new rule's story
-there, not here.
+measurement) is in `docs/AGENTS_BACKGROUND.md` under the same heading: read
+it there before arguing with a rule, and put a new rule's story there, not
+here.
 
 <!-- procedures:start -->
 ## Making a change and shipping it (read this first)
@@ -50,7 +50,7 @@ the main checkout, whose `.env` holds the live board token:
 ```sh
 cd /Users/john/Projects/itsutsu
 pnpm task:prod
-pnpm task:prod add "<what a person gets, 120 characters or fewer>" --kind feature --detail "<what is wanted in the owner's own words, where to look, what done looks like>" --by "<your name>"
+pnpm task:prod add "<what a person gets, 120 characters or fewer>" --kind feature --detail "<what is wanted, in plain words, where to look, what done looks like>" --by "<your name>"
 pnpm task:prod grade <key> --priority normal --effort medium
 pnpm task:prod claim <key> --by "<your name>"
 ```
@@ -1371,8 +1371,8 @@ pnpm task:prod grade <id> --priority high|normal|low --effort small|medium|large
 - **The title** is at most 120 characters (longer is refused) and says what a
   person gets, not how it is built: "Meikyuu can be coloured", not "add a
   palette module".
-- **The detail** holds the rest: what is wrong or wanted, the constraints the
-  owner gave in his own words, where to look, and what done looks like. A
+- **The detail** holds the rest: what is wrong or wanted, the constraints that
+  were given, where to look, and what done looks like. A
   stranger reading only the row should be able to do the work.
 - **One row per deliverable.** Two things that ship as two versions are two rows.
 - **Grade it** when the owner says how urgent it is; leave it ungraded rather
@@ -1621,7 +1621,7 @@ board.)
 - Outside data (the famous games' sources, the records kept from other sites)
   carries the date it was last checked.
 - **A new rule goes in this file in one to three lines, under the heading it
-  belongs to; its story (the incident, the measurement, the owner's words) goes in
+  belongs to; its story (the incident, the measurement) goes in
   `docs/AGENTS_BACKGROUND.md` under the same heading.** A change to the
   procedures block is made in the README's copy too.
 

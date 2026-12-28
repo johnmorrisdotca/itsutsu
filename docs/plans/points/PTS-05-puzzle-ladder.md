@@ -1,9 +1,9 @@
 # PTS-05 The puzzle ladder: every puzzle priced on one scale
 
-The owner, 2026-10-05, approved "Option B" from the pricing audit: puzzle IP on one
-ladder, 50 for the smallest and easiest offering of a puzzle, about 100 for a
-standard one, 150 for the hardest, and 200 for the top of the three families of
-256 fixed levels. It replaces the per-kind weights of PTS-01 (`PUZZLE_IP_WEIGHT`,
+This is Option B of the pricing audit, approved: puzzle IP on one ladder, 50
+for the smallest and easiest offering of a puzzle, about 100 for a standard
+one, 150 for the hardest, and 200 for the top of the three families of 256
+fixed levels. It replaces the per-kind weights of PTS-01 (`PUZZLE_IP_WEIGHT`,
 removed) that scaled each puzzle's own points and left a Number Place 16x16 at
 280 IP, a Picture logic 20x20 at 400 and a Cube 2x2 at 44.
 

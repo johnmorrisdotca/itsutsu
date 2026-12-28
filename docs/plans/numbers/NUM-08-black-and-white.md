@@ -5,9 +5,9 @@ Built after NUM-07, on its branch.
 
 ## Why
 
-The owner, 2026-09-24: "Yes to all 3 of these." The stone puzzle of the three, and
-the one that belongs most to a site about five in a row: here three in a row
-is the thing you may not make.
+The stone puzzle of the three that were chosen, and the one that belongs
+most to a site about five in a row: here three in a row is the thing you
+may not make.
 
 ## The decision
 

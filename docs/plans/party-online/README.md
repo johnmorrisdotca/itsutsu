@@ -7,12 +7,11 @@ browser-tested, and so are Kumimoji's pass and play with its own computer
 player (the owner decided its two questions, below), Superghost, Mancala, Tenka
 and Mexican Train (2026-09-30), Hitotsu (2026-09-30) and Gunjin (2026-10-05, with each seat sent only its own view of the game).**
 
-The owner, 2026-09-28: "all our Pass and Play games should ultimately get an agent
-to make the Multi-device (invite a buddy / bot). so that they can be played on
-multi-devices." Until now every party table was kept only in the browser it is
-played in (`keptInBrowser.ts`): one phone, passed round. This is the one layer
-that puts the same tables on several devices, each player on their own, and
-the order the games join it.
+Every pass-and-play game should in the end also be played on several devices,
+with a friend or a bot. Until now every party table was kept only in the
+browser it is played in (`keptInBrowser.ts`): one phone, passed round. This is
+the one layer that puts the same tables on several devices, each player on
+their own, and the order the games join it.
 
 ## What a player sees
 
@@ -199,7 +198,7 @@ it.
   told it does not exist (404), so a table's names are not a spectator's.
 - **A buddy invited by name** must be a person (`listable`), not ignoring the
   host, and reachable by the host (`mayReachMember`).
-- **Under 13, the stricter rule** (`childRules.ts`, the owner 2026-09-24):
+- **Under 13, the stricter rule** (`childRules.ts`):
   - a member under 13 cannot make a table with a link seat (the set-up does not
     offer it and the route refuses it) — the table equivalent of not emailing
     invitations;
@@ -260,9 +259,9 @@ it.
    the table (Black 1, White 1, Black 2, White 2), a move is a stone, a pass or
    a resignation, and a seat may be one of the site's Go programs.
 4. **Done: Kumimoji pass and play, with its computer player**
-   (`onlineKumimoji.ts`, `e2e/party-online-kumimoji.spec.ts`). The owner decided
-   both questions on 2026-09-29, in his words: **"yes, all hands visible and
-   browser checks to save $$$."** So:
+   (`onlineKumimoji.ts`, `e2e/party-online-kumimoji.spec.ts`). Both
+   questions are decided: all hands are visible, and the browser does the
+   checking, which costs nothing. So:
    - **Every seat sees every hand**, as on one device. There is no redacted
      view; the table state is sent whole, as for every other game.
    - **The browser checks the words, and the server takes its word for

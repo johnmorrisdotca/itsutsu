@@ -23,15 +23,14 @@
 
 Part of `numbers-a-new-family-of-puzzles-starting-with-sudoku`, released on
 its own because it **needs a migration**: two tables, `PuzzleRace` and
-`PuzzleSolve`. Needs NUM-02 on `main`, the owner's word, a Neon branch and a
+`PuzzleSolve`. Needs NUM-02 on `main`, the owner's yes, a Neon branch and a
 dump first (AGENTS.md "Back It Up Before You Migrate It"), and its own push
 with nothing else in it.
 
 ## Why
 
-The owner: "if we want to make it 2 person, we could give each person the same
-puzzle and time them, where they should do it in one sitting with a client
-side timer, etc... should cost me nothing, no server calculations."
+Two people get the same puzzle and are timed, in one sitting, with a timer
+in the browser. It must cost nothing: no work on the server.
 
 ## The decision
 

@@ -33,7 +33,7 @@ puzzles the package also has are not on the site yet (see "Not done").
 
 | Decision | What | Where |
 | --- | --- | --- |
-| A size is the package's word for how big a maze is | `size` 1 to 4 is small, medium, large, huge (`sizeOf`: under 150, 800 and 4,000 cells, then more). A maze has no side, so the number is only the size's place; the set-up draws it as the big number on the tile like every size. 256 levels each, 1,024 in all (the owner, 2026-10-02: "make the numbers of puzzles more normal numbers... things like 132 or 256") | `meikyuu/sizes.ts`, `meikyuu/levelCounts.ts` |
+| A size is the package's word for how big a maze is | `size` 1 to 4 is small, medium, large, huge (`sizeOf`: under 150, 800 and 4,000 cells, then more). A maze has no side, so the number is only the size's place; the set-up draws it as the big number on the tile like every size. 256 levels each, 1,024 in all | `meikyuu/sizes.ts`, `meikyuu/levelCounts.ts` |
 | A level is its place in its size | The seed IS the level's number in its size (`inSize`), as Tsunagi's is (`fixedLevels`), in the package's order: by a score of how hard a maze is to play (`level.score`, 0 to 100), and none has a lower effort than the one before. The level's third of its size is its easy, medium or hard (86, 85 and 85 levels), and the difficulty marks under a level are its score in fifths. The easy third is no longer trivial: every level has traps, forks and dead ends to get wrong (the package's `isTooEasy`, `easyFloorAt`) | `meikyuu/levels.ts`, `puzzleAddress.ts` |
 | The recipe is the puzzle | `givens` is the level's recipe (`square:12x9:wilson:to-goal:48213`, 45 characters at most): a maze is rebuilt from it in every browser and on the server, never stored as a drawing | `meikyuu/way.ts` |
 | The answer is the line | One character a step: the place of the next cell among the neighbours of the one before (base 36), from the start; 5,009 characters at the longest (a colossal maze; 2,434 before them). A kept run is the same code, half written, with its stones after a `~` (see "Stones"). `mostCells` is 6,000: the longest answer and room after it for a kept run's stones | `meikyuu/steps.ts`, `puzzles.constants.ts` |
@@ -51,7 +51,10 @@ puzzles the package also has are not on the site yet (see "Not done").
 
 ## Tall levels 縦 (2026-10-05)
 
-The owner, 2026-10-02: "Create a whole level of Vertical maps... a vertical container that fits most mobiles... On mobile they can be played vertically. On desktop they can be rotated to horizontal based on screen resolution detection or offer desktop users a choice." The package's second list (`@johnmorrisdotca/meikyuu/levels/tall`): 1,536 portrait mazes, two columns to three rows, in six sizes of 256 (6×9, 8×12, 10×15, 12×18, 16×24, 20×30; squares, hexagons and triangles), ordered by score like the rest.
+Upright mazes that fill a phone's screen; on a desk they are turned on their side, or the player
+chooses. The package's second list (`@johnmorrisdotca/meikyuu/levels/tall`): 1,536 portrait mazes,
+two columns to three rows, in six sizes of 256 (6×9, 8×12, 10×15, 12×18, 16×24, 20×30; squares,
+hexagons and triangles), ordered by score like the rest.
 
 | Decision | What | Where |
 | --- | --- | --- |
@@ -83,7 +86,7 @@ Held by `levels.test.ts` (the sizes and counts, every colossal level made, answe
 
 ## Stones 石 (2026-10-05)
 
-Board row `meikyuu-lay-a-stone-to-block-a-dead-end-only-next-to-your-line`. The owner, 2026-10-05: "an option to allow marking or blocking a route... you can lay a stone which prevents the path to be used... a helper to let you know that a given path is exhausted/useless/dead end... I chose marbles as I didn't want people to start painting the map and just placing anywhere... it has to be a carefully placed item that you must lay adjacent to your existing path." The package (2.1) has the rules (`stones.ts`): a stone goes on an open passage cell beside the line (within two cells along the passages of a cell of the line, not through another stone), never on the line, the start or the goal, while stones are left, and not once the maze is solved; the line cannot enter it; a tap on it takes it up.
+Board row `meikyuu-lay-a-stone-to-block-a-dead-end-only-next-to-your-line`. A player can mark a dead end by laying a stone, which closes that way. The stone has to go beside the line already drawn, so it is placed with care and the map is not painted over. The package (2.1) has the rules (`stones.ts`): a stone goes on an open passage cell beside the line (within two cells along the passages of a cell of the line, not through another stone), never on the line, the start or the goal, while stones are left, and not once the maze is solved; the line cannot enter it; a tap on it takes it up.
 
 | Decision | What | Where |
 | --- | --- | --- |
@@ -98,7 +101,7 @@ Held by `look.test.ts`, `levels.test.ts` (a run's text), the package's `stones.t
 
 ## Getting about a big maze (touch, 2026-10-05)
 
-The owner, 2026-10-02: "the ability for mobile users to easily navigate from the top of the map to a bottom... allow users to zoom out enough that they can see the body easily on the left and right hand sides." The package's 2.0 board is built for it, and the site wires its own buttons to it:
+On a phone it must be easy to get from the top of a maze to the bottom, and to zoom out until the whole width shows. The package's 2.0 board is built for it, and the site wires its own buttons to it:
 
 - **Zoom out and in** are the site's own − and + (`MeikyuuHandle.zoomOut`, `zoomIn`). Zoom out first shrinks the maze to a little past its fit, and then widens the **page beside the board**, a step at a time to 72 px each side; Zoom in brings it back first; **Fit** puts it all back. The package leaves page beside the box, but the wood round it is the site's, so the wood follows the gutter (`data-gutter` on the board, observed in `MeikyuuBoard`): at the most, 62 px of page shows on each side of the wood on a 390 px phone, which is what a swipe scrolls the page by.
 - **Only the maze's box takes touches.** `touch-action: none` is the package's, on `.mk-box` alone; the board's host is `pan-y pinch-zoom`, and nothing of the site's sets it (`e2e/meikyuu-touch.spec.ts` walks the board's ancestors and fails on any `none` outside the box). A swipe on the wood or the margin is the page's.
@@ -108,7 +111,7 @@ The owner, 2026-10-02: "the ability for mobile users to easily navigate from the
 
 ## Finishing a size (2026-10-05)
 
-The owner, 2026-10-02: "are any levels locked? I like the small levels being all playable I think but encouraging people to finish them all." So nothing is locked, and the encouragement is progress you can see (`meikyuu/completion.ts`, pure, tested):
+Every level can be played from the start, and people are encouraged to finish them all. So nothing is locked, and the encouragement is progress you can see (`meikyuu/completion.ts`, pure, tested):
 
 - **"N of 256 solved" for every size**, on the set-up (one row a size on show, four whichever shape is chosen, so nothing changes height: `MeikyuuProgress` under the size tiles) and on the front door (every one of the ten sizes: `MeikyuuProgressLine`). The account's solves are the one read the page already makes (`meikyuuSolvedBy` returns every size; the front door reads it at request time in a Suspense of its own, so its prerendered shell stays prerendered and a stranger costs no read), this browser's are added once it has hydrated, and a level solved in both counts once. A stranger or a new member sees the rows at nought: an empty table is data.
 - **A whole size is marked and cheered in a line, never a window.** The row gets a ✓ and its bar turns moss; the preview's caption says "Every small level is solved: all 256. Well done!"; and the solve that finishes a size says so under the level (`meikyuu-size-done`, only when this solve is the one that made it whole, `completesSize`). The board of levels stays open, every level can still be looked at and played again.
@@ -116,8 +119,7 @@ The owner, 2026-10-02: "are any levels locked? I like the small levels being all
 
 ## Over a solid 立体 (2026-10-05, package 2.2)
 
-Ticket `meikyuu-3d-a-maze-over-the-whole-surface-of-a-cube-a-sphere-and-triangle-solids`. The owner: "a 3d meikyuu where we have globes and squares and triangles that you
-can rotate... and solve the puzzle in 3 dimensions", and then that he was not asking for Rubik-style layer turns (a separate ticket, `meikyuu-twisty-...`).
+Ticket `meikyuu-3d-a-maze-over-the-whole-surface-of-a-cube-a-sphere-and-triangle-solids`. A maze on a globe, a cube or a triangle solid that you turn to solve it in three dimensions. It has no Rubik-style layer turns (a separate ticket, `meikyuu-twisty-...`).
 A maze over the whole SURFACE of a cube, a sphere (a football of hexagons and twelve pentagons), an octahedron or an icosahedron, looked at from outside one
 side at a time and turned to follow the line. The package makes a fifth solid, a tetrahedron; the site does not offer it, because a shape has at most four
 boards (decision to review below).

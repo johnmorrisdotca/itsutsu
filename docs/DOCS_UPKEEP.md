@@ -40,7 +40,7 @@ review on a schedule to catch what slipped.
 
 ## Standing conventions
 
-- **No attributions, anywhere.** The owner, 2026-09-24: no mention of Claude, AI or
+- **No attributions, anywhere.** No mention of Claude, AI or
   any assistant in commits, pull request titles or bodies, code, docs or site
   copy. That means no `Co-Authored-By` trailers, no "Generated with" footers
   and no session links. The scheduled review checks its own pull request for
@@ -104,7 +104,7 @@ The README is Itsutsu's main technical doc, so it is mapped by section.
 | `docs/plans/*` | agents | the tickets the plan covers; a plan is finished when its tickets are done, then it is kept as history |
 | `docs/research/*` | The owner, agents | the site it describes; each page carries the date it was read, and is re-read before a game or language it names is built |
 | `AGENTS.md` | agents | a rule changes; the agent that changes the rule changes the file |
-| `docs/AGENTS_BACKGROUND.md` | agents | a rule is added to `AGENTS.md` or changed there: its story (the incident, the measurement, the owner's words) goes here under the same heading, and only the rule goes in `AGENTS.md` |
+| `docs/AGENTS_BACKGROUND.md` | agents | a rule is added to `AGENTS.md` or changed there: its story (the incident, the measurement) goes here under the same heading, and only the rule goes in `AGENTS.md` |
 | `AGENTS.md`, "Function Size" | agents | `src/lib/functionSizeGate.mjs`, `scripts/check-function-sizes.mjs`, `scripts/function-sizes.baseline.json`, `src/lib/pageFunction.coverage.test.ts`, `src/lib/pageFunctionGraph.ts`, `next.config.ts` (the tracing lists) |
 | `AGENTS.md`, "Nothing Moves When The Language Does" | agents | `e2e/language-steady.spec.ts`, `e2e/playSurvey.ts`, the `ROOM_FOR_*` constants in `src/components/ui/ui.constants.ts` |
 | `AGENTS.md`, "Playing Offline" | agents | `public/sw.js`, `src/lib/offline/`, `src/components/offline/`, `playwright.config.ts` (`serviceWorkers`) |
@@ -220,7 +220,7 @@ request runs no Actions minutes, because prose-only pull requests skip CI here.
 ## Outside data
 
 Some of what the site shows was copied from somewhere else, and that somewhere
-can change or vanish. The owner, 2026-09-24: outside data is re-checked on a
+can change or vanish. Outside data is re-checked on a
 schedule, and each source shows the date it was last checked, so anybody can
 see how fresh or stale it is.
 
@@ -259,8 +259,6 @@ requests and hand them to that session. They never push to `main`.
 - Plan written at 0.270.2 (2026-09-24). No scheduled review has run yet.
 
 ## Decisions
-
-The owner, 2026-09-24:
 
 1. The re-read step is a rule in `AGENTS.md`: adopted.
 2. Checks 1, 2, 3 and 5 are to be built as failing tests, and check 4 as an

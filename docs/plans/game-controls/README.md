@@ -3,12 +3,9 @@
 **Status: first commit landed as 0.495.0 (2026-10-02); Resign at the hot-seat tables is the second; a live game's front door and the practice board's Resign are the third.** Board row:
 `every-game-in-progress-offers-the-same-controls-continue-new-game-and-resign-in`.
 
-The owner, 2026-10-02, looking at Tenka's front door (a lone "Continue →") and its
-table (a small "New game" in a corner): "Where is the option to start a new
-game, rather than Continue/Resume? Where is the quit game or lose button, aka
-Resign? The New Game button is probably it, but not obvious. We have to be
-consistent for all games where there is an ongoing game. Right now it's
-disparate/different per family and variant."
+Tenka's front door had a lone "Continue →" and its table a small "New game" in
+a corner, so starting again and resigning were hard to find, and each family
+did it in its own way. Every game in progress offers the same controls.
 
 ## The standard
 
@@ -59,10 +56,9 @@ Continue or its own New game question, and Resume stays the word for a clock.
 - The patience games and the cube used to give up on one press with no
   question. They ask now.
 - The puzzle set-up's "Resume" is Continue, and it is a note of its own above
-  the set-up (`SetUpKept`), never one of the Start presses. The owner, 2026-10-06,
-  after choosing a 2×2 at the Cube's set-up and pressing the Continue first in
-  the column: "it starts with a 3x3 game. It's confusing to offer a continue
-  when I think I was setting up a new game." So it says "You have one in
+  the set-up (`SetUpKept`), never one of the Start presses. Somebody who
+  chose a 2×2 at the Cube's set-up and pressed the Continue first in the
+  column got an older 3×3 game. So it says "You have one in
   progress" (or how many, with a link to My games), names the run it resumes
   ("Continue your 3×3 · Easy · 1:23 so far", `keptRunDetail`, the line My games
   uses), and the Start presses below begin exactly what is chosen. A pass-and-play
@@ -71,8 +67,8 @@ Continue or its own New game question, and Resume stays the word for a clock.
 
 ## Resign at a table round one device (second commit)
 
-The owner, 2026-10-02: "add Resign to the hot-seat (pass-and-play, kept-in-browser)
-party and card tables." The rule, the same for every one of them
+The pass-and-play party and card tables, which are kept in the browser, have
+Resign too. The rule, the same for every one of them
 (`src/lib/party/resign.ts`; the row is `TableEnding`):
 
 - **The player to move resigns**, after a question that names them: "Resign

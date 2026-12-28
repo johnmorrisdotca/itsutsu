@@ -6,7 +6,7 @@ styles it reuses.
 
 ## Why
 
-The owner, 2026-09-25, setting the rules himself (on the row):
+The rules, as the board row gives them:
 
 > green = exact; orange = right kana, wrong place; yellow = same consonant
 > family (same gojūon column/row group), wrong kana; grey = not in the word.
@@ -21,9 +21,8 @@ The owner, 2026-09-25, setting the rules himself (on the row):
 
 **Source**: JMdict (the Electronic Dictionary Research and Development Group,
 EDRDG), `JMdict_e.gz`, the kana reading (`reb`) of every entry. Every reading of
-the right length may be guessed; the answers are the commonest, chosen by a rule
-(the owner, 2026-09-25: "a programmatic way to narrow down words to best words… and
-shouldn't be too much larger than english"). `scripts/word-lists-ja.mjs`
+the right length may be guessed; the answers are the commonest, chosen by a
+rule. `scripts/word-lists-ja.mjs`
 ranks each reading: textbook-common (`ichi1`) first, then its newspaper band
 (`nf01` is the 500 commonest, `nf02` the next 500; `spec1` counts as band 12,
 `gai1` 16, `spec2` 30), then more marks before fewer. Easy is the first 900 at
@@ -36,8 +35,7 @@ so each length is its own module, loaded when a puzzle of that length opens; a
 3-kana game carries about 50 KB.
 
 **Licence, read 2026-09-25 at https://www.edrdg.org/edrdg/licence.html**
-(the owner, 2026-09-25: "JMdict, monthly refresh sounds good"; UmaKuma already uses
-it, and its own refresh gap is on UmaKuma's board):
+(refreshed once a month; UmaKuma already uses it, and its own refresh gap is on UmaKuma's board):
 CC BY-SA 4.0, with EDRDG's own conditions:
 
 1. Attribution on the pages that show the words, naming JMdict and EDRDG and
@@ -50,7 +48,7 @@ CC BY-SA 4.0, with EDRDG's own conditions:
    on the 1st of each month, writes the lists again from the newest release,
    and if they changed pushes them to a `data/jmdict-YYYY-MM` branch and fails
    on purpose as the reminder. It opens no pull request and never pushes to
-   main (the owner, 2026-09-25: "don't make any prs without my permission"), as
+   main, as
    UmaKuma's EDRDG refresh does; an agent lands the branch through the ordinary
    release, so it costs no deployment of its own.
    A game already played keeps its word, because its record stores the word.
@@ -65,8 +63,7 @@ alphabet is about seventy symbols against twenty-six, and more than half the
 *Since 2026-09-25 six is hard's count; medium gives seven and easy every row
 the board leaves after the free word (`src/lib/puzzles/gomoji/layout.ts`).*
 
-**A free grey word** (the owner, 2026-09-25: "have a REAL word that is completely
-grey. that tells the user a lot."): on easy and medium the puzzle opens with a
+**A free grey word**: on easy and medium the puzzle opens with a
 real word already played as its first row, every place grey — none of its kana
 is in the word and none shares the family of the word's kana in its place. It
 is drawn from the accepted list by the puzzle's own seed, so everybody with the
@@ -98,7 +95,7 @@ never an arrow.
 
 **Yellow is about this place**: the word's kana HERE is in the guessed kana's
 family, and a yellow says nothing about the rest of the word. Decided here, for
-review: the owner wrote "same consonant family, wrong kana", and read against this
+review: the rule says "same consonant family, wrong kana", and read against this
 place it tells a player something orange cannot, which kana row to try next.
 
 ## Typing it

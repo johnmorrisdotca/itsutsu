@@ -1,17 +1,14 @@
 # Hitotsu: the colour-card game, with its house rules
 
-**Status: built 2026-09-30 on branch `cloud-uno-style-08jmb8`.** The owner,
-2026-09-30: "since we have built card games now, we should build Uno and party
-Uno versions. Build out some of the most popular variants of Uno to add to the
-base one."
+**Status: built 2026-09-30 on branch `cloud-uno-style-08jmb8`.** A shedding
+game like Uno, with its most popular variants.
 
-Hitotsu 一つ for two to eight round one phone or tablet, with a computer in any
-seat, or on several devices, at `/games/hitotsu/pass-and-play`; its front door
-and rules at `/games/hitotsu`; at home in Table cards 場札 (`/games/table-cards`), with the trick-taking
-games. It had a family of its own, Colour cards 色札, until 2026-10-01, when the owner
-folded it into Tricks ("Uno type and Tricks games should be combined"); Crazy
-Eights, which it grew out of, stays at home in Cards and is no longer listed
-on Hitotsu's shelf.
+Hitotsu 一つ for two to eight round one phone or tablet, with a computer in any seat, or on
+several devices, at `/games/hitotsu/pass-and-play`; its front door and rules at
+`/games/hitotsu`; at home in Table cards 場札 (`/games/table-cards`), with the trick-taking
+games. It had a family of its own, Colour cards 色札, until 2026-10-01, when it was folded
+into Tricks; Crazy Eights, which it grew out of, stays at home in Cards and is no longer
+listed on Hitotsu's shelf.
 
 ## The name and the deck
 
@@ -27,12 +24,11 @@ deck the family card games share.
 
 ## The package: @johnmorrisdotca/hitotsu
 
-The owner, 2026-09-30: "I'll make hitotsu", then "release v1 as that's why i made
-them repos". The game is its own open-source package,
-`@johnmorrisdotca/hitotsu` (MIT, John Morris), in its own repository,
-github.com/johnmorrisdotca/hitotsu, whose Pages workflow publishes its demo.
-Nothing of it is kept here. Each version is a GitHub release carrying the
-built package, and the site's `package.json` names that file, pinned:
+The game is its own open-source package, `@johnmorrisdotca/hitotsu` (MIT,
+John Morris), in its own repository, github.com/johnmorrisdotca/hitotsu,
+whose Pages workflow publishes its demo. Nothing of it is kept here. Each
+version is a GitHub release carrying the built package, and the site's
+`package.json` names that file, pinned:
 `https://github.com/johnmorrisdotca/hitotsu/releases/download/v1.0.1/johnmorrisdotca-hitotsu-1.0.1.tgz`,
 with its integrity in `pnpm-lock.yaml`. Everything under `src/` and `e2e/`
 imports it by that name. The package holds everything that is the game, the

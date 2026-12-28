@@ -6,9 +6,8 @@ puzzle builders.
 
 ## Why
 
-The owner, 2026-09-24, with three puzzles joining Numbers: "we need to add more
-articles in our About page as well. And update counts in our articles. And
-make sure our images are correct."
+With three puzzles joining Numbers, the About page needs more articles, the
+counts in its articles brought up to date, and correct images.
 
 ## What is there now
 

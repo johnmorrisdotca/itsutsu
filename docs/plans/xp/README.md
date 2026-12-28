@@ -58,4 +58,4 @@ Gate in `AGENTS.md`), one per ticket, with `Plan: docs/plans/xp/…` as the firs
 words of every detail so the plan is found from the row. Write each row's key
 into the table above once it exists.
 
-Asked by the owner, 2026-09-12, verbatim in `XP_DESIGN.md`'s opening section.
+What was asked for is at the end of `XP_DESIGN.md`.

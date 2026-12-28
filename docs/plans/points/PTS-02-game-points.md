@@ -11,8 +11,8 @@ game earned in XP and rating.
 
 ## How a game is priced: its maximum, and a share of it for each result
 
-The owner, 2026-09-25: "a table of maximum weights per game… and then we work back
-what someone scores for a victory or a loss or a complex result".
+A table gives the most each game can pay, and what a win, a loss or another
+result scores is worked back from it.
 
 **Every game has a maximum**, the most one game of it can pay: 100 times its
 weight in the table below, so Gomoku on 15×15 is 100, Go on 19×19 is 150 and
@@ -33,8 +33,7 @@ outcome, the reason and, where the rules keep one, the score).
 | Drawn, for any reason | 50% each | |
 | Abandoned, cancelled, or an offer never accepted | 0% | 0% |
 
-Two guards on top, the owner's "use your experience to guide me" answered with
-the first draft he asked for:
+Two guards on top, as a first draft:
 
 - **The opponent's strength, in a rated game.** The win is multiplied by
   1 + 0.5 × (1 − 2E), where E is the winner's expected score before the game

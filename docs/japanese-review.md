@@ -5959,10 +5959,11 @@ written, braces and spelling both, or the sentence loses the word it was about.
 
 ## 3. Already on the site — nothing to check (11)
 
-These are **the owner's own words**, published on the English site as the kanji
-beside a heading. Nothing was translated: the kanji that sat next to "Rules"
-becomes the heading itself for a Japanese reader, because for that reader the
-English half was the redundant one. Listed for completeness, not for review.
+These were chosen by hand and are already published on the English site as
+the kanji beside a heading. Nothing was translated: the kanji that sat next
+to "Rules" becomes the heading itself for a Japanese reader, because for that
+reader the English half was the redundant one. Listed for completeness, not
+for review.
 
 | English on the site | Japanese | Where it already appears |
 | --- | --- | --- |

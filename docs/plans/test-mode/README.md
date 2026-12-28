@@ -1,15 +1,11 @@
 # Test Mode: 1000 simulated members, hidden everywhere but the operator's own switch
 
-The owner, 2026-09-25, on the player-journeys projection (`docs/plans/points/README.md`'s
-neighbour): "seed these 1000 users, so that we can actually have them play, as a new
-type, regular human, bot and then some other type that can't be seen by the general
-public, and doesn't cost me anything but a little bit of db space, and the rest is
-just my CPU time in my local machines… This is where the Site has its first Site
-Wide modes... in Test mode, all the Test Users are available in all my scoreboards,
-etc. And this can also be seen in production... so we do all the calculations and
-test runs locally and can push the stats to Production to be viewed in prod if I
-have my internal Test Mode turned on... in Test mode site runs normally but Admin
-can see the Test users."
+The player-journeys projection (`docs/plans/points/README.md`'s neighbour)
+becomes 1,000 seeded members who really play. They are a new kind of member,
+beside people and bots, that the public never sees. They cost a little database
+space and nothing else: the games are calculated on a local machine and the
+results are sent to production. With Test Mode on, an admin sees them on every
+scoreboard, in production too; for everybody else the site runs as normal.
 
 This document is Part B of that request. Part A (`src/lib/sim/`, `/admin/player-journeys`)
 is the pure, in-memory projection this reuses for the 18 roles the 1000 test members
@@ -30,22 +26,21 @@ gap is a decision to review rather than an oversight.
 
 ## No schema change: Test is a kind, like Seeded and Kept record
 
-The owner, 2026-09-25, when the first draft added a `Member.isTest` column and a
-migration: "why introduce a new column and database change, rather than just
-adding a Type". What kind of row a member is already lives in
-`unclaimableBecause` (`seed`, `kept-record`, `computer`) and `botTier`, and
-`memberKind()` reads them into one of the kinds every list badges. A test member
-is one more value there, `UNCLAIMABLE_REASONS.test`, and one more kind,
-`MEMBER_KINDS.test` ("Test 試験"), so it lands with no migration and no backup
-step, and badges itself wherever a kind is drawn.
+The first draft added a `Member.isTest` column and a migration, where a new type
+is enough. What kind of row a member is already lives in `unclaimableBecause`
+(`seed`, `kept-record`, `computer`) and `botTier`, and `memberKind()` reads them
+into one of the kinds every list badges. A test member is one more value there,
+`UNCLAIMABLE_REASONS.test`, and one more kind, `MEMBER_KINDS.test` ("Test 試験"),
+so it lands with no migration and no backup step, and badges itself wherever a
+kind is drawn.
 
 The column went live first, in 0.351.0 (migration
 `20260926022200_test_mode_member_flag`), before the change of mind reached it.
-The owner: "Obviously remove isTest if it's not needed." It comes out in two pushes,
-because the deploy applies migrations before the new build is live and the
-build before it still selects the column: first the schema and the code stop
-naming it, then, once that is live, `20260926100000_drop_test_mode_member_flag`
-drops it, after a Neon branch and a DS1 dump.
+`isTest` is not needed, so it comes out in two pushes, because the deploy
+applies migrations before the new build is live and the build before it still
+selects the column: first the schema and the code stop naming it, then, once
+that is live, `20260926100000_drop_test_mode_member_flag` drops it, after a
+Neon branch and a DS1 dump.
 
 `hiddenMembersWhere` writes the null out — `OR: [{ unclaimableBecause: null },
 { unclaimableBecause: { not: "test" } }]` — because `NOT (col = 'test')` is NULL
@@ -185,7 +180,7 @@ reason is written in the coverage test's `EXCEPTIONS`.
 - `src/lib/social/childReach.ts` — who a child member may reach. Deliberately
   UNTOUCHED until reviewed with the owner rather than converted reflexively: this is a
   safety rule (`children-default-to-stricter`, per standing instruction), and
-  changing what a child's reachability query returns is his call, not a
+  changing what a child's reachability query returns is the owner's call, not a
   refactor's side effect.
 - `src/lib/xp/importedXpPay.ts` — the imported-XP payer. Out of scope by
   construction: it only ever touches kept records from other sites, which a
@@ -288,7 +283,7 @@ warning, so forgetting something can only ever leave a run on the tester's own
 database. `TEST_SEASON_RUN=1 pnpm exec vitest run
 src/lib/sim/testSeason.play.test.ts` plays locally; a `:prod` variant is a
 separate pnpm script, needs a Neon branch and a dump first (AGENTS.md, "Back It
-Up Before You Migrate It"), and is run only by the owner, on his word, the same
+Up Before You Migrate It"), and is run only when the owner asks for it, the same
 restriction `bots:play:prod` and the imported-XP payer's production runner
 already carry.
 

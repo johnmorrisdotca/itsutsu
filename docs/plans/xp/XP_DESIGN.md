@@ -11,21 +11,16 @@ moved after the file was written; say so in the board row and follow the code.
 
 ## Rebalanced to a 999,999 top, 2026-09-13
 
-The ladder below is the second one. The first topped out at 68,155 XP, and the owner
-read it and said so:
+The ladder below is the second one. The first topped out at 68,155 XP and was
+too generous. The rules the second one meets:
 
-> "Also the increments are way too generous. Need to get harder after 10, 20 etc"
-> "Level 100 should probably be 10,000,000" / "Or maybe 9,999,999" / "Or 999,999"
-> "So see which one can be easier. Maybe 999,999"
-> "So a rebalancing is needed to achieve that"
-> "If you beat someone better than you with a high rank you earn more XP. You can never lose XP of course."
-> "If you have your first win in any sort of variant, you should earn something like five or 10 and the last variant you complete in a group should earn you even more perhaps double that."
-
-And, answering the three questions the first draft of this ladder put to him:
-
-> "you need 999,999 to get to the top level (which is Level 100 right?)"
-> "winning a while famly? i dunno, look at balance and determine"
-> "rebalance history? if necessary sure, otherwise I can drop a level I don't mind. ITS is new so ok for all to be low if that's what the case is."
+- Level 100 is the top, and it takes 999,999 XP.
+- The climb gets harder after Level 10 and again after Level 20.
+- Beating somebody ranked above you pays more.
+- XP is never lost.
+- A first win at any variant pays a little, and completing a family pays more.
+- History is repriced only if it must be. Levels may drop: the site is new,
+  so low levels for everybody are fine.
 
 What changed, each argued in its own section below:
 
@@ -37,12 +32,12 @@ What changed, each argued in its own section below:
   each price and the reason for it.
 - **Beating somebody better than you pays more**, in three capped bands, and
   never over a newcomer. See "Beating somebody better than you".
-- **A first win at a game pays 10**, the owner's number, and **a family won pays 300**,
-  the balance he left to us, never for a family of one game.
+- **A first win at a game pays 10**, and **a family won pays 300**, a price
+  set for balance, never for a family of one game.
 - **Nothing can take XP away**, and that is now a gated rule rather than a fact
   nobody checked. See "Nothing can take XP away".
 - **History is not repriced.** Rows already in the ledger keep what they paid and
-  everybody's level drops, which the owner chose. See "What a rebalance does to rows
+  everybody's level drops, on purpose. See "What a rebalance does to rows
   already paid" before anybody writes an `UPDATE`.
 
 ## What UmaKuma does, and what of it survives the trip
@@ -195,8 +190,8 @@ adds:
 | `wonVsBuddy` | 40 | 15 | game id | 6/day | On top again. Beating a friend is the point of a family site. |
 | `upsetWin` | 100 | new | game id | 3/day | On top, for an established opponent rated at least 100 above you: doubles the won game. |
 | `bigUpsetWin` | 250 | new | game id | 2/day | Instead, at 200 above. |
-| `giantKilled` | 750 | new | game id | 1/day | Instead, at 300 above **and** an opponent rated 1,700 or more — the owner's "high rank". See "Beating somebody better than you". |
-| `revengeWin` | 150 | 30 | `<opponentId>:<variant>` | — | The owner's "winning after losing to a friend". Once per rivalry per game. |
+| `giantKilled` | 750 | new | game id | 1/day | Instead, at 300 above **and** an opponent rated 1,700 or more, which is a high rank here. See "Beating somebody better than you". |
+| `revengeWin` | 150 | 30 | `<opponentId>:<variant>` | — | Winning after losing to a friend. Once per rivalry per game. |
 | `longGame` | 25 | 10 | game id | 6/day | Past `XP_LONG_GAME_MOVES` (60). |
 | `comeback` | 150 | 30 | game id | — | Priced and **not paid** — see "What must not be guessed". |
 | `winStreak3` | 75 | 25 | game id | — | Modest on purpose: see rule 4 above. |
@@ -211,14 +206,13 @@ most of them have barely been played. XP is the site's tour guide.
 | Type | Points | Was | Subject | Cap | Why this many |
 |---|---|---|---|---|---|
 | `firstOfVariant` | 50 | 25 | variant key | — | 39 × 50 = 1,950. Twice a finish for trying one new thing. |
-| `firstWinAtVariant` | 10 | 20 | variant key | — | 39 × 10 = 390. **The owner's "five or 10", and 10 rather than 5**: at 5 a first win at a game you had never beaten would pay half of simply looking in for the day, and it fires at most thirty-nine times in a life, so the dearer of his two is still a small ceiling. |
+| `firstWinAtVariant` | 10 | 20 | variant key | — | 39 × 10 = 390. **10 rather than 5**: at 5 a first win at a game you had never beaten would pay half of simply looking in for the day, and it fires at most thirty-nine times in a life, so the dearer of the two is still a small ceiling. |
 | `firstOfFamily` | 150 | 50 | family key | — | 11 × 150 = 1,650. A family is a bigger step than a sibling variant. |
-| `everyVariantWonInFamily` | 300 | new | family key | — | 8 × 300 = 2,400. Twice `firstOfFamily`: winning every game in a family is far harder than playing one of it, so it has to pay plainly more — the 20 first priced, the owner's "double" a first win, left the harder feat paying less. **Not paid for a family of one game** (Hex, Checkers, Go): that is no completion, its one win is already paid by `firstWinAtVariant` and `firstOfFamily`, and 300 more would make one win worth about 510 XP. `familyToWin` decides, live and in the replay. |
+| `everyVariantWonInFamily` | 300 | new | family key | — | 8 × 300 = 2,400. Twice `firstOfFamily`: winning every game in a family is far harder than playing one of it, so it has to pay plainly more — the 20 first priced, double a first win, left the harder feat paying less. **Not paid for a family of one game** (Hex, Checkers, Go): that is no completion, its one win is already paid by `firstWinAtVariant` and `firstOfFamily`, and 300 more would make one win worth about 510 XP. `familyToWin` decides, live and in the replay. |
 | `everyFamilyPlayed` | 2,000 | 200 | `""` | — | All eleven. |
 | `everyVariantPlayed` | 5,000 | 500 | `""` | — | All thirty-nine. Level 1 to level 13 on its own. |
 
-**A family won was left to us, and it is 300.** The owner: "winning a while famly? i
-dunno, look at balance and determine". The first draft paid 20, his "double" a
+**A family won is 300, chosen for balance.** The first draft paid 20, double a
 first win, which made winning every game in a family pay less than playing one
 game of it (150). At 300 it is twice a family met and plainly the bigger feat,
 and the eight families that can be won come to 2,400 XP.
@@ -311,8 +305,8 @@ leaderboard is where it would be visible.
 
 ## Beating somebody better than you
 
-The owner: *"If you beat someone better than you with a high rank you earn more XP.
-You can never lose XP of course."* The rule is `src/lib/xp/xpUpset.ts`, pure and
+Beating somebody better than you, with a high rank, earns more XP, and XP is
+never lost. The rule is `src/lib/xp/xpUpset.ts`, pure and
 tested beside its source; `xpGame.ts` adds its answer to a win over a person.
 
 **Three bands, each a priced award.** One of them or none, never two, keyed on
@@ -427,10 +421,8 @@ the backfill refuses to write on top of, and one with it is history rewritten.
 rows when this was decided, all from the backfill at the old amounts (the owner
 1,335, a member 200, Chibi 25, Kyokosan 25). They keep what they paid, nothing
 is cleared, and the backfill is not re-run. Everybody's level drops on the new
-curve — the owner's own 1,335 XP was level 12 and is now level 7 — and he chose
-that, in his words: *"rebalance history? if necessary sure, otherwise I can drop
-a level I don't mind. ITS is new so ok for all to be low if that's what the case
-is."*
+curve — the owner's own 1,335 XP was level 12 and is now level 7 — and that was
+accepted: the site is new, so it is fine for every level to be low.
 
 **The option nobody took**, kept written down only so that it is a known path
 rather than an improvisation, should anybody ever want history paid at new
@@ -469,16 +461,16 @@ ninety-nine rows, one per level-up, and their plain sum is the total to level 10
 Total to reach Level 100 — the top, and the last rung: **999,999 XP.** There is no
 Level 101.
 
-**Exactly 999,999, and how.** The owner: "you need 999,999 to get to the top level".
-Every other cost ends in 0 or 5 — the generator's rounding, which reads as a
+**Exactly 999,999, and how.** The top level needs 999,999. Every other cost ends
+in 0 or 5 — the generator's rounding, which reads as a
 number somebody chose — so the rounded table lands on 999,995, and **Level 100's
 own rung takes the last four**: it costs 61,404, the one cost that does not end
-in 0 or 5. The rounding is a convenience and his number is the requirement, so
+in 0 or 5. The rounding is a convenience and 999,999 is the requirement, so
 where they disagree the last rung gives way. `xpCurve.test.ts` asserts
 `xpForLevel(100)` is 999,999, `xpLevelFor(999_999)` is 100 and
 `xpLevelFor(999_998)` is 99.
 
-**Three parts, and each boundary is a step the owner named.**
+**Three parts, and each boundary is a named step.**
 
 - **Reaching levels 2-10 is a flat ramp** — 50, 100, up to 450. 2,250 XP in all,
   0.23% of the ladder: twenty-two won games. Quick and legible, because a ladder
@@ -527,11 +519,12 @@ reaching that level, `xpForLevel` — and not the price of that one rung, which 
 | 75 | 237,045 | 33,945 | 2,370 | 1,185 | about four years | about seventeen years | eleven months |
 | **100 — the top** | **999,999** | 68,155 | 10,000 | 5,000 | **about nineteen years** | about seventy-seven years | **about four years** |
 
-### The trade, which the owner asked to see
+### The trade
 
-He asked which of 10,000,000, 9,999,999 and 999,999 is easier. **999,999 is — by
-a factor of ten — and it still makes level 100 a lifetime's standing at these
-prices.** That is stated rather than hidden. Four decisions fall out of the table:
+Three tops were compared: 10,000,000, 9,999,999 and 999,999. **999,999 is the
+easiest — by a factor of ten — and it still makes level 100 a lifetime's standing
+at these prices.** That is stated rather than hidden. Four decisions fall out of
+the table:
 
 1. **The first ten levels are a fortnight for a committed member and a few weeks
    for a casual one.** Unchanged in feel from the first ladder, on purpose.
@@ -1055,41 +1048,33 @@ click under it. A member's XP belongs on their page, not behind a link. And an
 empty table is data: a member with no XP yet gets the headings, the shape, and
 "be the first" as a link — `/join` for a stranger, worded as an invitation.
 
-## What was asked for, in the owner's words
+## What was asked for
 
-Kept verbatim because the catalogue above is an interpretation of it, and the
-next person to read this should be able to check the interpretation rather than
-inherit it.
+Kept because the catalogue above is an interpretation of it, and the next
+person to read this should be able to check the interpretation.
 
-> "Study the XP system of UmaKuma. We want the XP system for this website
-> ITSUTSU too. Go over all the things people do. We give them points for
-> everything like: logging in · playing a game · points for every new game type
-> played · for every variant · winning over a friend · winning after losing to a
-> friend · getting a winning streak · coming back after a vacation · playing on
-> the weekend · think of other reasons that are fun · look at the reasons in
-> UmaKuma · adding your first buddy · since this is a gaming site, it might be
-> easier to come up with all the reasons · have the same nice-looking toasts
-> coming from the top when the points happen · have a new page, XP leaderboard,
-> to see your rankings compared to other users · XP levels can go to 100 (64 if
-> you are having issues) · XP levels all have gaming names, should be from video
-> game consoles to terms to video games — retro games, modern ones, best
-> sellers, etc. — think of as many cool terms, from cool all the way to coolest
-> ever; it's a little judgement call sure, but list out all 100 names, in order;
-> sometimes you might want to go XXX 1, XXX 2, XXX 3 but they should be spaced
-> out · fill out any things that I've missed · this should be built now."
+- An XP system like UmaKuma's, with points for everything people do: signing
+  in, playing a game, every new type of game and every variant, winning over a
+  friend, winning after losing to a friend, a winning streak, coming back after
+  a break, playing at the weekend, adding a first buddy, and other reasons that
+  are fun.
+- The same toasts from the top of the page when points are earned.
+- A page with an XP leaderboard, and XP and its history on a person's profile.
+- 100 levels (64 if that is easier), each named after a console, a term or a
+  video game, old or new, from cool to coolest. A name may come back with a
+  number, spaced out.
+- Anything that was missed, filled in.
 
-And: *"You will show XP in a person's profile, XP history, etc."*
+The rebalance that followed is under "Rebalanced to a 999,999 top" at the head
+of this file.
 
-And on 2026-09-13, having read the first ladder, the rebalance — quoted in full
-under "Rebalanced to a 999,999 top" at the head of this file.
-
-**Every item in that list is in the catalogue.** The additions — "fill out any
-things that I've missed" — are: the tour bonuses for every variant and every
+**Every item in that list is in the catalogue.** The additions are: the tour
+bonuses for every variant and every
 family, the computer grades and the specialists, the courtesy awards on
 `TimeGift` and `Applause`, `challengeSent`/`challengeAnswered`,
 `rematchPlayed`, `forkPlayed`, `longGame`, `comeback`, and the identity five.
 
 **100 levels, not 64.** The names file is specified at exactly one hundred rows,
 and nothing about the arithmetic made 64 the easier answer. The first ladder
-reached level 100 at three committed years; the rebalanced one, at the owner's
-999,999, reaches it at about nineteen — see "The trade, which the owner asked to see".
+reached level 100 at three committed years; the rebalanced one, at 999,999,
+reaches it at about nineteen — see "The trade".

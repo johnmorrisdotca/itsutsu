@@ -1,8 +1,7 @@
 # Numbers: a family of puzzles beside the games
 
 **2026-10-01: two puzzles moved out.** Hidden Stones and Black and White
-went to Logic puzzles on the owner's word ("Hidden Stones isn't really a numbers
-game", "black and white is a logic puzzle i guess"): neither has a number in
+went to Logic puzzles: neither has a number in
 it. Numbers holds six now, and the six are their own open-source package,
 Kazu 数 (`@johnmorrisdotca/kazu`).
 
@@ -32,16 +31,12 @@ one or two guesses; its `provedByGuessing`), not by counting every answer, and m
 (`cellTextStyle`). The keypad is the same 9-a-row grid of keys (three rows for 26); the keyboard types a letter up to P. The server's check is Kazu's
 O(cells) restating of the rules. `e2e/number-place-colossus.spec.ts` plays it at 390 and 1280.
 
-The owner, 2026-09-24: "adding a new category to the site. Numbers... for
-introducing Sudoku. Then we have to merge one group; I think merge Races +
-Territory… If there is another number type of game we can add like Sudoku,
-that would be great… Sudoku is a one person thing, but if we want to make it
-2 person, we could give each person the same puzzle and time them… should
-cost me nothing, no server calculations. This would be HIGH. And then we
-have to update docs and about info. And then… make new images too… there's
-another game… where you find all the cats… since this is an itsutsu site,
-no cats, should be something else like find the Black stone, and give it a
-nice name."
+A new category, Numbers, brings in Sudoku, so Races and Territory become one
+family to make room. A second number puzzle joins if there is a good one, and
+so does a hidden-object puzzle, with a black stone in place of the usual
+cats. Sudoku is for one person; for two, each gets the same puzzle and is
+timed, with no work on the server. The documents, the About page and its
+images are brought up to date with it.
 
 Twelve rows, in order. Each plan file says what to read, every file that
 changes, the tests, the acceptance list, and what not to do. If a plan and
@@ -62,8 +57,7 @@ row and follow the code's gates.
 | `black-and-white-joins-the-numbers-family` | `NUM-08-black-and-white.md` | NUM-07 |
 | `about-a-numbers-chapter-with-an-article-for-each-puzzle` | `NUM-09-about-numbers.md` | the three above; the cloud agent's |
 
-The last four came from the owner's yes on 2026-09-24 to three more puzzles, which
-fills the shelf at eight.
+The last four are three more puzzles, which fills the shelf at eight.
 
 | `number-place-at-16-16-the-giant-size` | `NUM-10-giant-number-place.md` | NUM-07, NUM-08 |
 | `puzzle-leaderboards-as-prominent-as-puzzlemadness-s` | `NUM-11-puzzle-leaderboards.md` | **a migration** (a stored `points` column) |

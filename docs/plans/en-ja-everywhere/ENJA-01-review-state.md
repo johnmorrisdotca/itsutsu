@@ -7,8 +7,8 @@ Kind: chore. Priority high. Needs nothing.
 
 `ja.drafted.constants.ts` says an entry leaves only when a Japanese reader has
 read it. No reader was found, so all 179 are still unread, and the file cannot
-say which have been checked by anything. The owner, 2026-10-06, made the
-`japanese-reviewer` agent his reader (see this folder's README).
+say which have been checked by anything. The `japanese-reviewer` agent is now
+that reader (see this folder's README).
 
 ## Do
 

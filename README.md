@@ -80,7 +80,7 @@ the main checkout, whose `.env` holds the live board token:
 ```sh
 cd /Users/john/Projects/itsutsu
 pnpm task:prod
-pnpm task:prod add "<what a person gets, 120 characters or fewer>" --kind feature --detail "<what is wanted in the owner's own words, where to look, what done looks like>" --by "<your name>"
+pnpm task:prod add "<what a person gets, 120 characters or fewer>" --kind feature --detail "<what is wanted, in plain words, where to look, what done looks like>" --by "<your name>"
 pnpm task:prod grade <key> --priority normal --effort medium
 pnpm task:prod claim <key> --by "<your name>"
 ```

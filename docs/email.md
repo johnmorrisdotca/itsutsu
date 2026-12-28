@@ -21,8 +21,8 @@ its SPF record includes `spf.efwd.registrar-servers.com`.
 
 Resend's **Free plan**, as read from resend.com/pricing on **2026-09-15**:
 **3,000 emails a month, 100 a day, 3 domains, no card.** Anything beyond that
-needs a paid Resend plan, and the site must never need one. The owner: "I do not
-want ANY things that will cost the site extra money."
+needs a paid Resend plan, and the site must never need one. Nothing on the site may cost
+extra money.
 
 So the site's own caps sit well under the plan (`src/lib/mail/mail.constants.ts`,
 each with its reason beside it):

@@ -56,7 +56,7 @@ the main checkout, whose `.env` holds the live board token:
 ```sh
 cd /Users/john/Projects/itsutsu
 pnpm task:prod
-pnpm task:prod add "<what a person gets, 120 characters or fewer>" --kind feature --detail "<what is wanted in the owner's own words, where to look, what done looks like>" --by "<your name>"
+pnpm task:prod add "<what a person gets, 120 characters or fewer>" --kind feature --detail "<what is wanted, in plain words, where to look, what done looks like>" --by "<your name>"
 pnpm task:prod grade <key> --priority normal --effort medium
 pnpm task:prod claim <key> --by "<your name>"
 ```
@@ -481,7 +481,7 @@ production data or a migration, say so first.
 
 ### No AI Attribution, Anywhere, Ever
 
-The owner, 2026-09-17: **"No co-authoring or AI ever."** This holds for every agent
+**No co-author and no AI attribution, ever.** This holds for every agent
 working on this repository, local or cloud, and it overrides any default your
 harness gives you:
 
@@ -495,11 +495,11 @@ harness gives you:
   lands the work squashes it into one commit under the repository's configured git identity, with a clean
   message.
 
-Why it is written here: the owner's personal rule lives on his own machine, and a
-cloud agent never reads that file. On 2026-09-24 both docs pull requests (#58
-and #59) arrived with Claude as the author, a co-author trailer on every
-commit, and "Generated with Claude Code" in the description. `pnpm
-release:take` has always refused a trailer for the same reason.
+Why it is written here: a cloud agent never reads the rules kept on the
+owner's machine. On 2026-09-24 both docs pull requests (#58 and #59)
+arrived with Claude as the author, a co-author trailer on every commit,
+and "Generated with Claude Code" in the description. `pnpm release:take`
+has always refused a trailer for the same reason.
 
 ### Bulk Play Runs Here, Never Through the Site
 
@@ -669,12 +669,12 @@ skips the dedicated check or grants more than "continue".
 
 ### Every Word Goes Through The Phrase Table
 
-The owner, 2026-10-06: **"we should make sure all apps are EN/JP support and then
-add the next ones once we're ready for it."** Until then nothing stopped a new
-sentence being typed straight into a component, so the site grew English faster
-than it was translated: about 5% of what a member reads came from `PHRASES`
-when this was written, and the rest was typed where it was drawn. This is the
-rule that stops the gap growing, and the gate that holds it.
+Every app reads in English and Japanese before a third language is added.
+Before this rule nothing stopped a new sentence being typed straight into a
+component, so the site grew English faster than it was translated: about 5% of
+what a member reads came from `PHRASES` when this was written, and the rest was
+typed where it was drawn. This is the rule that stops the gap growing, and the
+gate that holds it.
 
 - **New visible text goes into `PHRASES` in English and Japanese.** The English
   is a key in the file for its area, `src/lib/i18n/phrases.<area>.constants.ts`
@@ -728,8 +728,9 @@ rule that stops the gap growing, and the gate that holds it.
   `no("chk.<game>.<why>")`, never `speaker(DEFAULT_LOCALE).say(…)`
   (`src/lib/api/refusal.test.ts`).
 - **The Japanese is drafted with `back`, and the `japanese-reviewer` agent
-  checks it before the change lands.** The owner does not read Japanese and both
-  sites publish it under his name, so a phrase that no reader has passed does
+  checks it before the change lands.** The owner does not read Japanese and
+  both sites publish it in the owner's name, so a phrase that no reader has
+  passed does
   not ship. The process, and each ticket's part in it, is
   `docs/plans/en-ja-everywhere/README.md`.
 - **A reader is given the Japanese as text alone, and `pnpm i18n:text` makes
@@ -843,7 +844,7 @@ that is missing any of them fails the build rather than shipping quietly.
   origin, board advice, and at least three rule bullets; `rulesPageFor` must fill every
   section. If the game is our version of a published game, set `inspiredBy` — see
   `RULES_ATTRIBUTION`.
-- **It reads in Japanese.** The owner, 2026-10-06: every word on the site in English and
+- **It reads in Japanese:** every word on the site in English and
   Japanese. `VARIANT_COPY_JA` (`src/lib/i18n/dictionaries/variants.ja.constants.ts`, one
   file per family, `Record<RuleVariant, …>` so a game without one does not compile)
   holds the tagline, the origin, one line for each English rule bullet and the board
@@ -861,8 +862,8 @@ that is missing any of them fails the build rather than shipping quietly.
   HOME — its family page, its siblings, the family's counts and figures, and the XP
   for a family all read the home. It may also be shown on another family's shelf for
   discovery, through `ALSO_LISTED_IN`, with the reason beside it: the same game, never
-  a copy, saying "also under" its home wherever it is shown. The owner, 2026-09-15: "a
-  family is a way of finding a game, not a filing cabinet" — and a shelf, not a
+  a copy, saying "also under" its home wherever it is shown. A family is a way of
+  finding a game, not a filing cabinet, and a shelf, not a
   complete list, so list only what a person looking there would want to find.
 - **It decides its names on other sites.** A kept record prints the source site's own
   name for a game, and `GAME_ALIASES` in `src/lib/legacy/gameAliases.ts` is what turns
@@ -875,17 +876,15 @@ that is missing any of them fails the build rather than shipping quietly.
   for each game's key or address, and five games had none when it first ran.
 - **It says the day it arrived.** `pnpm games:added` dates every game from the day git
   first added its picture, into `src/lib/catalogue/gameAdded.data.ts`, and the Everyone
-  feed announces each day's new games in one line (the owner, 2026-09-26: "post a message
-  when a new game is introduced to the site"). Run it once the picture is committed.
+  feed announces each day's new games in one line. Run it once the picture is committed.
   `gameAdded.coverage.test.ts` fails the build for a game with no date — and the
   table is a `Record<GameKey, …>`, so a new key without one does not compile either.
 - **Its words are read at every end.** Its copy (set-up, play, every ending:
   win, loss, give up, out of time, draw, its finished page and its record) has
   been read on a real screen at a phone's width and a desk's, and uses the
   words in `docs/plans/plain-english/GLOSSARY.md`. Text built from data counts
-  too: a size and a level joined into "draw 1 easy" is nobody's English (the owner,
-  2026-09-29: "Did we NOT have an English review to prevent crap words like
-  this???"). `src/lib/i18n/plainEnglish.coverage.test.ts` fails the build on
+  too: a size and a level joined into "draw 1 easy" is nobody's English.
+  `src/lib/i18n/plainEnglish.coverage.test.ts` fails the build on
   any label the glossary retired, read from the glossary itself.
 
 TypeScript already forces the `VARIANT_SPECS` and `RULE_VARIANT_DISPLAY` rows, because
@@ -948,23 +947,21 @@ and a free game earn nothing and are never sent. It earns no XP.
 `houseki.coverage.test.ts` plays every level's recorded winning plan through that
 check. The reasoning, and how to add another, is in `docs/plans/houseki/README.md`.
 **A language or a word list is a setting of a game, never a game of its own.**
-The owner, 2026-09-28, at five Gomoji cards on one shelf (English, Kana, French,
-German, Pop): "just have 1 and allow language selection", then "this is the
-correct way we should handle our language variants or corpus variants." So a
+Gomoji once had five cards on one shelf (English, Kana, French, German, Pop);
+it is one game with a choice of language. So a
 new language or corpus for an existing game is a choice on that game's set-up
 (as Kumimoji chooses English or Japanese), with one card, one front door and
 one family entry; records, fastest tables and kept runs may stay apart
 underneath.
 A word puzzle's list in any language comes from a real dictionary of that
 language, with a frequency count only ranking it: a count of film subtitles
-alone once made RUDD a French word (the owner, 2026-09-26), and
+alone once made RUDD a French word, and
 `wordLists.coverage.test.ts` in Kotoba (`@johnmorrisdotca/kotoba`, where the
 lists live since 2026-09-30) holds the words that got through.
 
-**Every board is the same board, and a preview is always a live one.** The owner,
-2026-09-24, finding a screenshot where every game draws its wooden board:
-"Why did it not follow the rules of every single other board. This must not
-have been written down somewhere." It was not; this is where it is. The wood,
+**Every board is the same board, and a preview is always a live one.** A screen
+once drew its own board because this was written down nowhere; this is where it
+is. The wood,
 the rim, the coordinates and the shadow are `BoardFrame`, and `Board` and every
 puzzle grid (`PuzzleBoard`: white paper inside the same wood) are drawn inside
 it. A size picture is `BoardSizeMark` in `BoardPicker`, nothing else. The
@@ -976,15 +973,14 @@ Before a new kind of thing that draws a board, a size or a preview ships, find
 the component that already draws it and use that.
 
 Inside that frame, Tsunagi's board is the package's own drawing and nothing of
-the site's (the owner, 2026-10-01: "bridges for Tsunagi don't look like the ones in
-Itsutsu... are bridges rendered differently per consumer?"): `TsunagiGrid` lays
+the site's: `TsunagiGrid` lays
 `tsunagiDrawing(layout, { surface: true })` on `PuzzleBoard` and brings only the
 colours for the wood (`tsunagiBoardLook`), the words and the pressing. A spec
 finds what is on the board by the drawing's own classes (`.tsu-line`,
 `.tsu-marble`, `.tsu-bridge`). Held by `tsunagiOneDrawing.coverage.test.ts`.
 
 **And nothing on the set-up screen changes height when something is chosen.**
-The owner, 2026-09-24: "We cannot have the heights change in Mobile or Desktop."
+Heights stay the same on a phone and on a desk.
 A family, a game and a board size are one tile (`PICK_TILE`, fixed width and
 height); a shelf shows at most eight games and a game or puzzle offers at most
 four boards (`picker.test.ts`); the games' panel, the preview's caption and the
@@ -994,8 +990,7 @@ puzzle's own settings sit under a heading below, where a game's opponent is.
 widths and fails if the chooser ends anywhere else.
 
 **Anything a person plays is kept until it is finished, and waits in My
-games.** The owner, 2026-09-24, having paused a puzzle and clicked away: "why is it
-not showing up in my current games list?… that seems like a BIG MISS". Games
+games.** A paused puzzle was once missing from the list of current games. Games
 were always kept; the puzzles lived only in their tab, and the Are-you-there
 note said so as though it were a feature. A new kind of play answers, before it
 ships: what happens when the player leaves half way, and where do they find it
@@ -1005,10 +1000,9 @@ paused or left, none while it is played) and listed by `MyPuzzleRuns`; held by
 
 ### Every Game In Progress Offers The Same Controls
 
-The owner, 2026-10-02, at Tenka's front door (a lone "Continue →") and table (a
-small New game in a corner): "Where is the option to start a new game, rather
-than Continue/Resume? Where is the quit game or lose button, aka Resign? … We
-have to be consistent for all games where there is an ongoing game." A front
+Tenka's front door had only a lone "Continue →" and its table a small New game
+in a corner, so there was no plain way to start again or to resign. Every game
+in progress offers the same controls. A front
 door with a game in progress is `GameInProgressOffer`: **Continue →** and a
 labelled **New game** that says what happens to the one in progress. Under the
 board is one row, `GameEnding` (`src/components/play/`): **Resign** against
@@ -1020,11 +1014,10 @@ yet on them, and why, is `docs/plans/game-controls/README.md`.
 
 ### Nothing Is A Dead End
 
-Two rules, in the owner's words, and one principle underneath them.
+Two rules, and one principle underneath them.
 
-- **"If you see a name of a game, it's clickable."**
-- **"If you see a W/L/T record, each number you see should be clickable —
-  when it's for this site."**
+- **The name of a game is always a link.**
+- **Each number in a W/L/T record is a link, when the record is for this site.**
 
 The principle: **any number that refers to games links to a page showing
 exactly that set of games.** A count is a filter, not a display. "7 games of
@@ -1086,16 +1079,13 @@ board and Wikipedia and had no way to the record or the ladder.
 **And a game named in a list shows its picture.** A card, a row or a table
 cell that names a game draws that game's board beside the name, through
 `GameThumb`, and a family's icon is drawn on every page that shows a family.
-The owner: "Looks like we aren't showing the icons for all the variant games in a
-family!… Strange how we don't see icons in the Player pages, etc... that's a
-BUG too."
+A family without the icons of all its games, or a player page without them, is a bug.
 
 **Every picture is one of three sizes: small for tables and lists, regular, and
-large = 2× regular.** The owner, 2026-09-15, on a set-up page drawing family tiles,
-game chips and board tiles at three sizes: from multiple icon sizes to exactly
-two, with the large one "exactly DOUBLE the regular size, for symmetry" — and
-then, of tables whose rows had grown to hold a regular picture: "Tables keep
-small pictures". Regular is the set-up page's board tile, 70px, and stays on
+large = 2× regular.** The set-up page once drew family tiles, game chips and
+board tiles at three sizes of their own. The large size is exactly double the
+regular one, for symmetry, and tables keep small pictures, so that their rows
+do not grow. Regular is the set-up page's board tile, 70px, and stays on
 the set-up tiles and chips, /games and a family's cards, and the family icon
 heading a game page's panel. Small is half of it, 35px, for every table, ledger
 and row of a list. Large is the doorstep's board. Both are written from regular
@@ -1125,9 +1115,8 @@ with its count and why none of its spans is a pair.
 
 ### Every Game Offers Just The Board
 
-The owner, 2026-09-28: "all games should offer the standalone modal option/mode
-where it's in a modal with just bare minimum stuff (like scrubber) and a few
-buttons." `BareBoard` (`src/components/layout/BareBoard.tsx`, with `bare.ts`
+Every game can open in a modal with only its board, the scrubber and a few
+buttons. `BareBoard` (`src/components/layout/BareBoard.tsx`, with `bare.ts`
 and the `data-bare` rules in `globals.css`) is that mode: the page's column
 becomes a modal holding the board, the scrubber where the game has one, and
 only the presses play needs; Close sits top right and Esc leaves, because a
@@ -1137,10 +1126,9 @@ is not finished until it does; a coverage check holds it (board row
 every-game-offers-the-just-the-board-mode). The same goes for the desktop
 board size (Regular, Large, Full), remembered per kind of device.
 
-**The modal has no dead half, and a wide board is laid out wide.** The owner,
-2026-09-29, at Tenka on a desk: "some games on desktop should have full
-width/height option… notice in Modal mode it also doesn't even make sense to
-have the empty space." Whatever holds a board's column (`data-bare-board`) is
+**The modal has no dead half, and a wide board is laid out wide.** On a desk,
+Tenka's modal left half its width empty. Whatever holds a board's column
+(`data-bare-board`) is
 one column in the modal, so hidden side matter leaves no empty column. A board
 wider than it is tall declares itself (`data-scale-wide` on that column; Tenka's
 map is the one, and `boardScale.ts` says which others were judged and why not):
@@ -1149,8 +1137,7 @@ width at Regular and past it at the other two — and the modal is as wide as
 the map, as large as the window's height allows. Set-up furniture goes once
 play starts: a table's colour choice is one small control, the place's marble
 and "Change colour", that opens the picker when asked (`PartySeatColour`).
-And nothing in the modal scrolls on a desk (the owner: "is so big we see
-scrollbars in desktop. It should probably be slightly less."): from a laptop's
+And nothing in the modal scrolls on a desk: from a laptop's
 width the board is sized from the window's height, and what would run past its
 foot goes beside it inside the modal — a puzzle's controls in the column they
 take at Large and Full, the practice board's and Block Five's side column, a
@@ -1172,8 +1159,8 @@ its list to the catalogue, so a new play joins it.
 
 ### Nothing Moves When The Language Does
 
-The owner, 2026-10-31, switching Colour Chains from English to Japanese: the board,
-the goal panel and the controls jumped, because the words around them are a
+When Colour Chains was switched from English to Japanese, the board, the
+goal panel and the controls jumped, because the words around them are a
 different width. The board and the presses stay where they are; the words
 around them change.
 
@@ -1202,10 +1189,9 @@ around them change.
 
 ### Playing Offline
 
-The owner, 2026-09-30: "Allow the user to play certain games off-line", then "So
-the site needs an offline mode." The practice board, every pass-and-play
-table, the card and party games at one device and every puzzle solved alone
-ask nothing of the site once their page is open, so what makes them play on a
+The site has an offline mode. The practice board, every pass-and-play table,
+the card and party games at one device and every puzzle solved alone ask
+nothing of the site once their page is open, so what makes them play on a
 train is keeping the page. `public/sw.js` (the keeper) does that, registered
 by `OfflineKeeper` in the root layout, in a production build only.
 
@@ -1230,20 +1216,17 @@ by `OfflineKeeper` in the root layout, in a production build only.
 
 ### Every Table Of Players Shows XP, And The Programs Are Players
 
-The owner, 2026-09-14, looking at a site where the members list had an XP column
-and nothing else did: **"Make sure all STATS tables actually show the userXP
-in them too… after the Rating column… This means everywhere in the site. why
-are some pages now showing it???"** It was the third time a column had been
-added to one table and not the rest, and nothing failed, because nothing
-knew that "a table of players' records" was a kind of thing with a rule.
+Every table of player statistics shows XP, after the Rating column. The
+members list once had an XP column and nothing else did. It was the
+third time a column had been added to one table and not the rest, and
+nothing failed, because nothing knew that "a table of players' records"
+was a kind of thing with a rule.
 
-Then, at 0.178.0, looking at a site where every program read "–" and drew no
-level: **"i still don't see Levels for all equally and bots don't have XP"**.
-That dash was a reading of his earlier "Everyone is level 1 if 0xp." as
-"everyone who is a person", carried through the awarder, the standing rule,
-the board, the rungs and the backfill. He has said the opposite, and added
-how the two kinds of player differ: **"people will have to earn XP through
-other means which the Robots don't do."**
+Then, at 0.178.0, every program on the site read "–" and drew no level. That
+dash came from reading "everyone is Level 1 at nought" as "everyone who is a
+person", carried through the awarder, the standing rule, the board, the rungs
+and the backfill. The rule is the opposite: everyone includes the programs.
+What differs is that people can also earn XP in ways a program does not.
 
 The rule, and where it is kept:
 
@@ -1268,7 +1251,7 @@ The rule, and where it is kept:
 - **`RecordTable` draws the XP column unless a caller says `xp: false`**, and
   the only honest reason to is that the rows are not players — a person's
   by-game breakdown, a per-site total. The column sits directly after
-  Rating, where the owner put it. The one dash left is a name nobody has claimed,
+  Rating. The one dash left is a name nobody has claimed,
   which has no member behind it to have earned anything.
 - **A table built from rating rows reads the total in one query per page**,
   never one per row: `xpByMemberId` in `src/lib/xp/xpOfMembers.ts`, over the
@@ -1277,13 +1260,9 @@ The rule, and where it is kept:
   — level number and name, the total, the distance to the next rung — through
   `MemberLevel`, for a program as for a person.
 
-**Credit for another site is experience too, and it is kept apart.** The owner,
-2026-09-14: **"people that are imported from other sites should get that XP!
-but of course, we will show filters, that show worldwide XP with a
-justification that they have put in their time or mileage on other sites) and
-the Itsutsu only XP as well.. this means on import we will calculate and assign
-XP for people too. another reason to use ITS site since we give you credit for
-other experience."** The rule, and where it is kept:
+**Credit for another site is experience too, and it is kept apart.** A person
+whose record is imported from another site gets XP for it, and filters show
+the worldwide XP and the Itsutsu XP apart. The rule, and where it is kept:
 
 - **Two totals, three columns.** `Member.xp` is Itsutsu only and stays what it
   was — `awardXp` is its one writer. `Member.xpImported` is the credit for a kept
@@ -1314,9 +1293,9 @@ other experience."** The rule, and where it is kept:
   detail. Anniversaries of membership pay the same year awards here. Games come
   from a class's `record`; milestones from its `detail`, which understates where
   `detailComplete` is false — the safe direction.
-- **Eligibility is one function**, `importedXpEligible`: there is no verification
-  in this code, and the owner said "all people on the site right now are verified",
-  so every curated record is eligible.
+- **Eligibility is one function**, `importedXpEligible`: there is no
+  verification in this code, and everybody on the site was verified when it
+  was written, so every curated record is eligible.
 - **"On import" means the payer runs after the import.** A record is imported by
   a commit to `legacyPlayers.data.ts`; its last step is
   `XP_IMPORTED=1 pnpm exec vitest run src/lib/xp/importedXpPay.play.test.ts`
@@ -1356,13 +1335,8 @@ click under it; the last few games belong there too. A link is the way to MORE
 of something already on the page — never the page's answer to the question it
 exists to answer.
 
-**And an empty table is data.** This is the owner's, and it is the half that gets
-got wrong:
-
-> "empty tables are fine! show the table. Show nothing has been played yet…
-> and that's a change to have a link saying - be the first to play!"
-
-So an empty panel **shows its headings and its shape**, says plainly that
+**And an empty table is data.** This is the half that gets missed. An empty
+panel **shows its headings and its shape**, says plainly that
 nobody has played this game here yet, and offers the way in as a link — BE THE
 FIRST TO PLAY. It does not hide itself, and it does not replace itself with a
 sentence apologising for the absence.
@@ -1402,8 +1376,8 @@ session, because the member's view of it proves nothing about theirs.
 
 ### Open Pages Are Kept For Strangers
 
-The owner, 2026-10-07, with the Hobby account at 7h51m of its 4h of Fluid Active CPU
-in 30 days and Itsutsu's own 2h25m of it mostly crawlers and passers-by on the
+On 2026-10-07 the Hobby account was at 7h51m of its 4h of Fluid Active CPU in
+30 days and Itsutsu's own 2h25m of it mostly crawlers and passers-by on the
 open pages (in twelve hours: `/join` 87 invocations and 16 s of CPU,
 `/games/[slug]` 35 and 10 s, its rules 37 and 7 s, `/` 31 and 7 s): every page
 was a server render, a cold start (20% of them) and a few queries per visit,
@@ -1486,16 +1460,15 @@ history retention is **six hours** since the org moved to Neon's Free plan on
   outlives the window. The Free plan allows 10 branches a project and bills
   nothing; on Launch each one past ten cost $1.50 a branch-month, and twenty
   had piled up before 2026-09-15, when they were pruned to `main` and three
-  `before-*`. About three is the number to keep. The owner: "we will almost never
-  need backups... store them on DiskStation server... so just keep a few
-  going?" The Free plan also pauses a project that uses its 100 compute-hours
-  in a month, so nothing may wake the database on a timer (the owner's global "Money
-  watch").
+  `before-*`. About three is the number to keep. A backup is almost never
+  needed, so a few are enough, kept on the DiskStation. The Free plan also
+  pauses a project that uses its 100 compute-hours
+  in a month, so nothing may wake the database on a timer (the money rule for every project).
 - **No full dumps since 2026-12-24.** Until then each change also sent a dump of
   the whole database to the DiskStation. A dump is read out uncompressed and
-  counts against the plan's monthly transfer, and another site of the owner's
-  went down twice when that ran out. The owner: "don't do full backups as that
-  wastes our limits... back up strategically". The dumps already on DS1 stay.
+  counts against the plan's monthly transfer, and another site on the account
+  went down twice when that ran out. So only what a change could damage is
+  saved. The dumps already on DS1 stay.
 - **`main` is unprotected**, so nothing at the Neon end refuses a destructive
   operation on it.
 
@@ -1629,15 +1602,13 @@ somebody started it, and a reader should know that before starting again.
 
 ### Work Starts With A Ticket
 
-The owner, 2026-10-02, to the agent that had started work without one: **"Did you not
-follow the standard rules of our site which is you make tickets before doing any
-work?"** The board is where a request lives, so every piece of work has a row
-before the first file is touched: a feature, a fix, a chore, a follow-up that a
-review or a failed run turns up, and each task handed to a sub-agent. A request
-made in conversation becomes a row first; an agent is never started on a task
-that has no row. Work that already shipped without one gets a row after the
-fact, closed against the release that carried it, so the board matches the
-changelog.
+A ticket is made before any work starts. The board is where a request lives, so
+every piece of work has a row before the first file is touched: a feature, a
+fix, a chore, a follow-up that a review or a failed run turns up, and each task
+handed to a sub-agent. A request made in conversation becomes a row first; an
+agent is never started on a task that has no row. Work that already shipped
+without one gets a row after the fact, closed against the release that carried
+it, so the board matches the changelog.
 
 **How to write one** (`pnpm task:prod add` for the live board, `pnpm task add`
 for the development board; see the Board Gate for the rest of the commands):
@@ -1650,8 +1621,8 @@ pnpm task:prod grade <id> --priority high|normal|low --effort small|medium|large
 - **The title** is at most 120 characters (longer is refused) and says what a
   person gets, not how it is built: "Meikyuu can be coloured", not "add a
   palette module".
-- **The detail** holds the rest: what is wrong or wanted, the constraints the
-  owner gave in his own words, where to look, and what done looks like. A
+- **The detail** holds the rest: what is wrong or wanted, the constraints that
+  were given, where to look, and what done looks like. A
   stranger reading only the row should be able to do the work.
 - **One row per deliverable.** Two things that ship as two versions are two rows.
 - **Grade it** when the owner says how urgent it is; leave it ungraded rather
@@ -1675,11 +1646,9 @@ job, because a red shard skips the deploy and reads as a wait.
 
 ### Deploys Are Fast By Design
 
-**A standing goal, not a one-off tuning.** The owner, 2026-09-22: "we should have
-goal to have the fastest deploy times possible with means shards and testing
-and making sure things happen in parallel. Make that happen and make that part
-of our documentation and instructions for the agents so that it's always
-thinking about better performance." So every change to how this project is
+**A standing goal, not a one-off tuning.** Deploys are as fast as they can be:
+sharded, with checks running at the same time. So every change to how this
+project is
 checked, built or released is judged by one number as well as by whether it
 works: **how long from `git push` to the site reading the new version.**
 
@@ -1749,16 +1718,14 @@ below before trusting it — these numbers move):
 
 ### Fewer Pushes
 
-The owner, 2026-09-23, to every project: "let's make sure UK, ITS, SumiLabu, WazaDB
-all think about less pushes and even though some are public, really try to
-crack down on this metric." Itsutsu used 20,813 Actions minutes in September
-2026, and that costs nothing: this repository is public and its workflows run
-on standard GitHub-hosted runners, which are free for a public repository
-(`e2e.yml` says why they must stay on one, and a private repository or a larger
-runner would bill; see the owner's "Money watch"). What a push does cost is time and
-a shared allowance: it starts nineteen jobs (five checks and fourteen browser
-shards, then the deploy) against GitHub's twenty at once, takes about fifteen
-minutes to reach the site, and spends one of the Vercel team's hundred
+Every project pushes as seldom as it can, a public one too. Itsutsu used 20,813
+Actions minutes in September 2026, and that costs nothing: this repository is public
+and its workflows run on standard GitHub-hosted runners, which are free for a public
+repository (`e2e.yml` says why they must stay on one, and a private repository or a
+larger runner would bill; see the money rule for every project). What a push does
+cost is time and a shared allowance: it starts nineteen jobs (five checks and
+fourteen browser shards, then the deploy) against GitHub's twenty at once, takes
+about fifteen minutes to reach the site, and spends one of the Vercel team's hundred
 deployments a day, shared by every project. The count of pushes is the cost.
 
 - **Batch finished work into one push**: at most about one an hour while
@@ -1780,11 +1747,10 @@ deployments a day, shared by every project. The count of pushes is the cost.
 
 ### Function Size
 
-The owner, 2026-09-23, after UmaKuma's server functions reached 278 MB and failed to
-deploy: "is this something that will never grow like that again? ... should be
-part of our tests for all our sites." Every function Vercel runs counts
-against the Functions Storage the whole account shares, and each kept
-deployment carries a copy.
+UmaKuma's server functions once reached 278 MB and failed to deploy, so
+every site tests the size of its functions. Every function Vercel runs
+counts against the Functions Storage the whole account shares, and each
+kept deployment carries a copy.
 
 - **Jisho's words are fetched in the browser, on a tap, and nowhere else.** The kana Gomoji's quiet "what this guess
   means" line (`guessMeaning.ts`) imports `@johnmorrisdotca/jisho/words` inside `typeof window !== "undefined"`, so no
@@ -1909,10 +1875,9 @@ A **minor** (the default) is something a player would notice — a game, an
 opening, a page, a capability — and needs EXACTLY ONE `--summary`, written
 for the person reading `/releases`, not for whoever picks the ticket up next.
 
-**One feature, one version.** The owner, 2026-09-21, reading 0.221.0 — a new game,
-a rewritten set-up screen, a move flow, an About page and a board-naming
-change, all under one number: "Did you miss the basic rule where each feature
-is a version increase? Look at all the other releases." The number is what a
+**One feature, one version.** 0.221.0 carried a new game, a rewritten set-up
+screen, a move flow, an About page and a board-naming change, all under one
+number. The number is what a
 reader points at, and a release carrying five things names none of them. The
 tool refuses a minor with a second `--summary`; **a patch may carry several**,
 because a night of small fixes is one release by nature and nobody points at
@@ -1945,7 +1910,7 @@ not a release commit.
 
 **The tool commits the release; there is no commit step to remember.** It
 writes `package.json` and `CHANGELOG.md` and commits exactly those two, as
-`0.x.y — <first summary>` and no trailer of any kind (the owner: "No co-authoring or AI ever"), so the commit the push
+`0.x.y — <first summary>` and no trailer of any kind, so the commit the push
 carries is the one that names the version. It used to stop at writing, and
 the step it printed went straight to the push. On 2026-09-14 that step was
 followed to the letter: the merge `4c96876` reached `main` at 0.173.3 with
@@ -1971,8 +1936,8 @@ changelog never mentioning it passed every gate there was.
 
 The cost is not tidiness. **The version and the changelog are how the site's
 owner knows something shipped.** A night of real fixes went out unversioned,
-and from the outside that is indistinguishable from a night where nothing was
-deployed — which is exactly what he concluded, and said.
+and from the outside that is indistinguishable from a night where nothing
+was deployed.
 
 **THE NUMBER IS NEVER WRITTEN ON THE BRANCH.** A session working in a
 worktree does not know what will land before it, so a number written into
@@ -2002,7 +1967,7 @@ in the map in the same commit, or nothing will ever prompt anybody to re-read
 it. Pages on the site are code and are held by their coverage tests; a count of
 the site is read from the site, never typed into a sentence. No doc, commit or
 pull request mentions Claude, AI or any assistant: no trailers, footers or
-session links (the owner, 2026-09-24). Outside data (the famous games' sources, the
+session links. Outside data (the famous games' sources, the
 records kept from other sites) carries the date it was last checked.
 
 ### Nothing Answers What It Cannot Answer
@@ -2055,8 +2020,7 @@ Itsutsu's block on this Mac is **6700–6799**, from the table in the owner's gl
 `CLAUDE.md` ("Local ports: one block of 100 per project"): the dev server on
 6700, and every worktree's dev server and e2e server on the next free port from
 6701 up. **Never a 66xx port**: 6600–6699 is Onibako's, whose Docker stack runs
-live on this machine (the owner, 2026-09-24: "ITS needs to get out of Onibako
-stuff"). The shared local Postgres stays on 55434, and a throwaway Postgres
+live on this machine. The shared local Postgres stays on 55434, and a throwaway Postgres
 container for a worktree (the checklist's step 2) takes a free port from this
 block too, checked with `lsof -nP -iTCP:<port> -sTCP:LISTEN`, as does the Linux
 browser of step 4. A `next dev` without a port is a bug — pass `WEB_PORT` or
@@ -2093,10 +2057,9 @@ divides whichever cadence the board is on by it, never faster than every two
 and a half seconds, so the two-seat specs do not wait out a production poll for
 every move the other seat makes. There are two cadences since 2026-09-26:
 fifteen seconds (`POLL_MS`), and three (`POLL_FAST_MS`) while the player the
-board waits on was seen on the site in the last two minutes — the owner, playing a
-friend phone to phone: "Waiting 15 seconds is too long", then "don't you know
-if they've accessed the site within the past minute or two? That tells you
-they are active", then "Ok 3". It is the one exception to "no client polling
+board waits on was seen on the site in the last two minutes — because waiting
+fifteen seconds is too long between two people who are both there, and three
+seconds is not. It is the one exception to "no client polling
 faster than about fifteen seconds", and it is kept that narrow: a game in play,
 a board looked at and awake, the other seat's member present, never a
 computer player. At the suite's relief both come out at the floor, so a spec
@@ -2457,10 +2420,10 @@ own record, being badged on your own row.
 
 It was true from the day the suite was written and never showed once, because
 the default `ADMIN_EMAILS` is the site owner's own address and the shared
-development database has held his real Member row for months. **The suite was
-leaning on a row no fixture had ever made.** The first fresh database it met
-turned that into twenty-odd failures, in files testing something else entirely,
-none of which named the cause.
+development database has held the owner's real Member row for months. **The
+suite was leaning on a row no fixture had ever made.** The first fresh database
+it met turned that into twenty-odd failures, in files testing something else
+entirely, none of which named the cause.
 
 This is the database-litter rule from the other end. That one says a spec must
 not assert anything about a row it did not create. This says the same thing
@@ -2475,11 +2438,12 @@ create-only, with a deliberately empty `update`, for that reason. **A fixture
 that repairs a missing row must not also edit a present one.**
 
 **And the row it signs in as must be nobody's.** The suite used to sign in as
-the first `ADMIN_EMAILS` entry, which on a developer's machine is the owner, so
-every spec signed in as the operator wrote to his real row: a test city and bio
-from the profile specs, his zone moved by a test Chromium, games against Dan on
-his ladder row, his name on a seat another spec claimed. Create-only protected
-nothing, because the writes came through the API as him. The operator is now
+the first `ADMIN_EMAILS` entry, which on a developer's machine is the owner,
+so every spec signed in as the operator wrote to a real row: a test city and
+bio from the profile specs, a zone moved by a test Chromium, test games on its
+ladder row, its name on a seat another spec claimed. Create-only protected
+nothing, because the writes came through the API as that member. The operator
+is now
 `operator@example.test` (`suiteOperator()` in `e2e/operator.ts`, overridable by
 `E2E_OPERATOR_EMAIL` within `@example.test`), its row is swept and remade each
 run, and `auth.setup.ts` refuses to start when that address is not in
@@ -2509,8 +2473,8 @@ Ask Vercel's API instead, which loads no page:
 must print `READY` and the sha you pushed. It is a check, never a wait: not in a
 loop, not on a timer. One load of `/games` was about 2.9 seconds of server
 render with database reads, billed as Fluid Active CPU, and on 2026-09-15 the
-Vercel account stood at 6h29m of that against an allowance of 4h. The owner: "we
-have to stop doing things like that that will eat up CPU time." Do not try to
+Vercel account stood at 6h29m of that against an allowance of 4h. Checks that
+load the live site eat up that time. Do not try to
 get round the challenge with headers or a changed user agent: it is there on
 purpose.
 
@@ -2521,14 +2485,11 @@ run's: the run also carries the e2e job, which takes about thirty minutes and
 says nothing about whether the site is live. When `deploy` has finished, make
 the one call above.
 
-Nor is a superseded deployment kept: after each production deploy the
-`Remove superseded deployments` step in `vercel-deploy.yml` removes every
-deployment but the live one and the one before it (the instant rollback, the owner:
-"really you should be keeping 1 previous backup, no?"), because Vercel counts
-them all against the
-account's storage, which had reached 144 GB of a 10 GB allowance on 2026-09-15
-(the owner: "we don't need to keep deployments!!") — so that step is not one to
-soften, skip or make optional.
+Nor is a superseded deployment kept: after each production deploy the `Remove superseded
+deployments` step in `vercel-deploy.yml` removes every deployment but the live one and the
+one before it (the instant rollback), because Vercel counts them all against the account's
+storage, which had reached 144 GB of a 10 GB allowance on 2026-09-15 — so that step is not
+one to soften, skip or make optional.
 
 The same distinction decides the two concurrency groups, which are deliberately
 opposite. `vercel-deploy.yml` cancels in progress, because **a superseded

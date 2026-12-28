@@ -1,8 +1,7 @@
 # Dominoes: a family, opened with Mexican Train
 
 **Status: built 2026-09-29 on branch `dominoes`** (board row
-`mexican-train-dominoes-a-family-game`, HIGH). The owner, 2026-09-29: "Mexican
-Train DOminos family game. Options you can decide."
+`mexican-train-dominoes-a-family-game`, HIGH). The options are ours to choose.
 
 Mexican Train for two to eight round one phone or tablet, with a computer in
 any seat, at `/games/mexican-train/pass-and-play`; its front door and rules at
@@ -85,13 +84,13 @@ and four players), `PARTY_RULES`, `PARTY_SLUGS` (`mexican-train`), and in
 
 ## The family
 
-Dominoes ドミノ was a family of its own (key `dominoes`, 2026-09-29) with a page
-at `/games/dominoes`. On 2026-10-01 it became part of **Tiles** 牌
-(`GAME_FAMILIES`, key `tiles`) with Mahjong Solitaire and the cube, on the owner's
-word ("Adjust: mahjong and Dominoes stuff... as Tiles games"), and the same
-day Tiles was dissolved and Mexican Train went to Party games. The key
-`dominoes` is `FAMILY_ABSORBED` into `party`; no ledger row can hold it, since
-a party game is never recorded. Mexican Train is a party game at home in Party games, set up at its own table from its own page, and its family page is `/games/party`.
+Dominoes ドミノ was a family of its own (key `dominoes`, 2026-09-29) with a page at
+`/games/dominoes`. On 2026-10-01 it became part of **Tiles** 牌 (`GAME_FAMILIES`,
+key `tiles`) with Mahjong Solitaire and the cube, and the same day Tiles was
+dissolved and Mexican Train went to Party games. The key `dominoes` is
+`FAMILY_ABSORBED` into `party`; no ledger row can hold it, since a party game is
+never recorded. Mexican Train is a party game at home in Party games, set up at
+its own table from its own page, and its family page is `/games/party`.
 
 ## Tests
 

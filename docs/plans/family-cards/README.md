@@ -1,9 +1,8 @@
 # The family card games: Hearts, Big Two, President, Go Fish, Crazy Eights
 
-The owner, 2026-09-29, HIGH: "top 5 family card games, like Hearts, Big 2,
-President/AKA A-hole, Go Fish? You can suggest the most popular other games
-that I'm missing." The deck they are played with, and Solitaire beside them in
-the Cards family, are `docs/plans/cards/README.md`.
+The five best-known family card games. The deck they are played with,
+and Solitaire beside them in the Cards family, are
+`docs/plans/cards/README.md`.
 
 Board row: `family-card-games-hearts-big-2-president-go-fish-and-crazy-eights`.
 
@@ -54,14 +53,14 @@ Beside it, the table's felt is chosen on the square patches every board offers (
 | Hitotsu | `HitotsuCardDrawing`, from its own package | the package's own deck |
 | Tenka | Toranpu's back and the Tenka package's territory card, through `TenkaDressed.tsx` (0.499.0) | yes |
 
-The faces were left alone on purpose. One component draws every card on the
-site (`PlayingCard`), its faces are the Itsutsu deck the owner chose (kanji courts,
-the brand's five stones on the ace of spades, "drawn by us"), and the back
-already offers Toranpu's three. Swapping the faces to Toranpu's English or
-plain design would change fourteen tables and the pictures taken of them in one
-move, which is a decision about the brand's deck and not a refactor. If the owner
-wants Toranpu's faces they belong beside the back choice, as a deck choice
-(`CardBackPicker`'s row), loaded in the browser only like the rest.
+The faces were left alone on purpose. One component draws every card on the site
+(`PlayingCard`), its faces are the Itsutsu deck (kanji courts, the brand's five
+stones on the ace of spades, drawn by us), and the back already offers Toranpu's
+three. Swapping the faces to Toranpu's English or plain design would change
+fourteen tables and the pictures taken of them in one move, which is a decision
+about the brand's deck and not a refactor. If the owner wants Toranpu's faces
+they belong beside the back choice, as a deck choice (`CardBackPicker`'s row),
+loaded in the browser only like the rest.
 
 ## The table
 
@@ -178,7 +177,7 @@ Four players in two partnerships with the twenty-four cards from nine to ace (`s
 
 ## Cribbage (2026-09-30)
 
-The two-player game (`src/lib/cardGames/cribbage/`, `cribbageAdapter.tsx`), shelved in Tricks: it is not a trick-taking game, but it is played a card at a time round the table, and Cards was full at eight. Worth the owner's look when he reviews the shelves.
+The two-player game (`src/lib/cardGames/cribbage/`, `cribbageAdapter.tsx`), shelved in Tricks: it is not a trick-taking game, but it is played a card at a time round the table, and Cards was full at eight. Worth another look at the next review of the shelves.
 
 - **A hand**: six each, two laid to the dealer's crib (the other player first), the starter cut (a jack is two to the dealer), then the pegging and the show. Seat one deals the first hand, and the deal alternates.
 - **The pegging** scores fifteen, thirty-one, pairs (2, 6, 12) and runs in any order. A go is not a press: when neither player can lay a card, whoever played last scores one and the count starts again, and the last card of all scores one. The table writes the count and what the last card scored.

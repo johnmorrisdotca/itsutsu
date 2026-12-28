@@ -1,16 +1,14 @@
 # IP, Itsutsu Points: one score for ability, beside XP for experience
 
-The owner, 2026-09-25: "we need a site-wide scoring system like that puzzlemaddness..."
+The site has one scoring system for everything played on it.
 
 Row: `site-wide-points-one-score-for-everything-played-with-all-time-and-monthly-board`.
 
 ## XP and IP are two different things, on purpose
 
-The owner, 2026-09-25: "XP and Points or (IP - Itsutsu Points) should be different
-enough to justify… there has to be a reason for people want to collect
-either/both. XP is site wide experience and maturity, like in D&D etc... and IP
-aka Points is only about games. Pure ability." And: "Yes, ALL games count
-towards IP", the puzzles included.
+The two have to be different enough that people have a reason to collect each.
+XP is experience and maturity across the whole site. IP is only about games,
+and only about ability; every game counts towards it, the puzzles included.
 
 | | XP, experience 経験 | IP, Itsutsu Points 点 |
 |---|---|---|
@@ -22,8 +20,7 @@ towards IP", the puzzles included.
 
 Nothing in IP pays for turning up. Anything that does belongs to XP.
 
-**Every game has an IP leaderboard.** The owner, 2026-09-25: "EVERY game in every
-family is also going to have a Leaderboard. So IP matters." Three levels, each
+**Every game has an IP leaderboard.** Three levels, each
 all time and this month, as each puzzle's points board is today:
 
 - **Each game's own board**, on its page beside its ratings: who has won the
@@ -88,9 +85,8 @@ who plays a few words a day.
    kind, size and level, from 50 to 150 (200 for the families of 256 levels),
    rather than by a weight on its own points.* The puzzle's own board keeps its
    own points, unchanged.
-2. **Games: a maximum per game, and each result a share of it** (the owner: "a
-   table of maximum weights per game… and then we work back what someone
-   scores"). The maximum is 100 for Gomoku on 15×15, from 10 for tic-tac-toe
+2. **Games: a maximum per game, and each result a share of it**. The maximum is
+   100 for Gomoku on 15×15, from 10 for tic-tac-toe
    to 150 for the biggest boards (it was 200 for Go on 19×19, until 150 became the ceiling, PTS-05). A win pays 100% of it, a draw 50% each, a loss
    nothing but up to 20% for a close score, and time, resigning and head starts
    have shares of their own. Both tables are in PTS-02.

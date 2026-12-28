@@ -6,8 +6,8 @@ change the same puzzle files.
 
 ## Why
 
-The owner, 2026-09-24, choosing three more puzzles for Numbers after the research
-(Sum Cages, Towers, Black and White): "Yes to all 3 of these." Numbers goes to
+Three more puzzles were chosen for Numbers after the research: Sum Cages,
+Towers, and Black and White. Numbers goes to
 eight with the three, the most a shelf holds (`picker.test.ts`).
 
 ## The decision

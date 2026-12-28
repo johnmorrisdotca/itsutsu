@@ -5,8 +5,8 @@ NUM-02 on `main`.
 
 ## Why
 
-The owner: "If there is another number type of game we can add like Sudoku, that
-would be great." The family has room for eight, and a second number puzzle
+A second number puzzle beside Sudoku was wanted. The family has room for
+eight, and a second number puzzle
 makes Numbers a shelf rather than a single card.
 
 ## The decision

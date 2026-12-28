@@ -1,9 +1,8 @@
 # Every word in English and Japanese, before any third language
 
-The owner, 2026-10-06: "we should make sure all apps are EN/JP support and then add
-the next ones once we're ready for it." Then: "focus only in Itsutsu and
-Umakuma for now. the others can go later, if you correctly document the
-process or work needed."
+Every app reads in English and Japanese before the next languages are added.
+Itsutsu and UmaKuma come first; the others follow later, from a written
+description of the work.
 
 So this plan does three things:
 
@@ -17,13 +16,12 @@ LANG-00 is the add-language skill here (ENJA-15) plus the picker work.
 
 ## How Japanese is verified
 
-The owner does not read Japanese, and both sites publish Japanese under his name.
-Until now the rule was "an entry leaves the drafted file only when a Japanese
-reader has read it". No reader was found, so nothing left it: 179 drafted
-phrases on Itsutsu and 4,886 on UmaKuma, all unread.
+The owner does not read Japanese, and both sites publish it in the owner's
+name. Until now the rule was "an entry leaves the drafted file only when a
+Japanese reader has read it". No reader was found, so nothing left it: 179
+drafted phrases on Itsutsu and 4,886 on UmaKuma, all unread.
 
-The owner, 2026-10-06: "you have a japanese expert language agent that handles the
-verificatio for me." That agent is `japanese-reviewer`
+An agent that is expert in Japanese now does the checking. It is `japanese-reviewer`
 (`~/.claude/agents/japanese-reviewer.md` on the owner's Mac). It checks the following for every string:
 
 - grammar and natural phrasing
@@ -176,7 +174,7 @@ before starting.
 | Onibako | Vite dashboard, no mechanism, about 265 inline items, English email alerts | Small to medium | Only if wanted: it is a one-operator tool |
 | Sumilabu dashboard | 7 components, no mechanism; `en-US` formatting in `ics.ts`, `board/rules.ts`, `reports/image.ts` | Small | Low value (operator tool). Make its formatting locale-neutral at most |
 | rest-in-pieces | 2-component playground | Small | Optional |
-| Yukikuma | Expo prototype, superseded by UmaKuma | None | Deleted from the Mac on 2026-10-06 (the owner: "not used. it's the old Umakuma"); its history stays at github.com/spxis/yukikuma. No ticket |
+| Yukikuma | Expo prototype, superseded by UmaKuma | None | Deleted from the Mac on 2026-10-06; its history stays at github.com/spxis/yukikuma. No ticket |
 | address-plus | A library: no UI | None | No ticket |
 
 ### The packages (`@johnmorrisdotca/…`)

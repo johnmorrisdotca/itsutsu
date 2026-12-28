@@ -6,9 +6,9 @@ the Numbers family.
 
 ## Why
 
-The owner: "merge Races + Territory to mix Go, Halma, etc.. find a good merged
-name, if possible. Could still be territory or Races & territory, you can
-decide, since we have max 8 items per family [and eight families]."
+Races and Territory become one family, for Go, Halma and the like, with
+one good name if there is one. A family holds at most eight games, and
+there are eight families.
 
 ## The decision
 

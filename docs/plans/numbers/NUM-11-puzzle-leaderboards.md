@@ -5,9 +5,9 @@ feature, HIGH. About row: `about-sites-worth-knowing-add-puzzlemadness`.
 
 ## Why
 
-The owner, 2026-09-24, on PuzzleMadness (puzzlemadness.co.uk): "I want
-leaderboards, which we have... but these are so prominent and easy to read…
-Find out how they score these."
+PuzzleMadness (puzzlemadness.co.uk) shows its leaderboards prominently, and
+they are easy to read. Ours should be as good. The question is how that site
+scores them.
 
 ## What PuzzleMadness does (read 2026-09-24)
 

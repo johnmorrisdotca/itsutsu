@@ -1,11 +1,11 @@
 # Eleven more languages, as vint.ee offers them
 
-The owner, 2026-09-24: vint.ee offers Belarusian, Chinese, Estonian, English, French,
-Italian, Japanese, Mongolian, Russian, Spanish, Swedish, Turkish and
-Vietnamese. "I think we should aim to support all these languages too."
+Vint.ee offers Belarusian, Chinese, Estonian, English, French, Italian,
+Japanese, Mongolian, Russian, Spanish, Swedish, Turkish and Vietnamese.
+The aim is to support all of them too.
 
 Row: `plan-the-eleven-more-languages-vint-ee-offers-from-russian-and-estonian-to-vietn`.
-**Waits on `docs/plans/en-ja-everywhere/` (the owner, 2026-10-06): every word on
+**Waits on `docs/plans/en-ja-everywhere/`: every word on
 Itsutsu and UmaKuma in English and Japanese first, then the next language.**
 That plan makes a new language a full translation instead of a frame, and its
 ENJA-15 skill is how each language below is added. For Japanese, the reader
@@ -111,7 +111,7 @@ for the footer it becomes a paragraph.
 
 ## Decisions for the owner before the first build
 
-- **Chinese: both, Simplified first. Decided by the owner, 2026-09-25 ("Ok").**
+- **Chinese: both, Simplified first. Decided.**
   The big international game sites offer both as two entries (Lichess lists
   中文 and 繁體中文; Chess.com 中文(简体) and 中文(繁體)); Wikipedia keeps one
   text and converts it for display. So Chinese is two languages in the picker:
