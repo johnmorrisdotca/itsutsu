@@ -17,7 +17,7 @@ const under = namesPlayedUnder();
  * button's `router.refresh()` redraws the very list it sits in. Nothing
  * exercised the other place the same button appears, which is the board in
  * `SharedGame` — the place a player actually reaches for it, and the place
- * the owner's daughter did. There the page is a live client session holding its own
+ * a child did. There the page is a live client session holding its own
  * state, so "the server ended the game" and "the screen says so" are two
  * different claims, and only one of them was being made.
  *
