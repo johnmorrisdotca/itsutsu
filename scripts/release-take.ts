@@ -18,7 +18,7 @@
  * with proper nouns keeping their capitals:
  * `0.173.5 — the member filter refuses, two dates move, and a gate holds the line`,
  * `0.173.1 — Play apart renders the shared rules panel instead of copying it`.
- * The title takes it exactly as written: lower-casing would mangle Hex, the owner,
+ * The title takes it exactly as written: lower-casing would mangle Hex,
  * XP or `release:take`, which the tool cannot tell from an ordinary first word.
  * The changelog bullet capitalises the first letter instead, but only when the
  * first word is plain lower-case letters, so `/releases` keeps its capitalised

@@ -106,7 +106,7 @@ export function releaseCommitMessage(version: string, summaries: readonly string
   // The summary continues the dash, so the convention is lower case with proper
   // nouns keeping their capitals: `0.173.3 — the Paired gate sees every name, and
   // the six number faults`. It goes in exactly as written. Changing case here
-  // would mangle Hex, the owner, XP or an identifier, which this cannot tell from an
+  // would mangle Hex, XP or an identifier, which this cannot tell from an
   // ordinary first word. The CHANGELOG.md bullet made from the same line is
   // capitalised instead: see `changelogBullet` in release-take.ts.
   const subject = lines.length === 0 ? version : `${version} — ${lines[0]!.replace(/\.$/, "")}`;

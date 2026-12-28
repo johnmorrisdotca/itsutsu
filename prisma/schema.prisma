@@ -145,8 +145,7 @@ model Game {
   /// A challenge, a rematch and a fork against a known person used to BIND
   /// that person's seat at the moment the game was written — they were in a
   /// game they had never agreed to, and it was on their record if it was ever
-  /// played out. The owner, about a fork from a position: "the opponent should get
-  /// the option to refuse the game… no penalties for refusing."
+  /// played out. An opponent can refuse a game, and refusing costs them nothing.
   ///
   /// So the other seat is OFFERED and not bound. The member id goes here
   /// rather than onto `whiteMemberId`, which is the whole mechanism: every
@@ -335,8 +334,7 @@ model InviteCode {
 /// clicks. There is deliberately no opposite: a game nobody marks stays
 /// quiet rather than showing a score against it.
 /// A finished game a member has starred, so it is listed first among their
-/// games (the owner, 2026-09-25: "ability to favourite your game, it moves to the
-/// top"). Only a game they sat in; gone with the game or the member.
+/// games. Only a game they sat in; gone with the game or the member.
 model GameFavourite {
   memberId  String
   member    Member   @relation(fields: [memberId], references: [id], onDelete: Cascade)
@@ -727,8 +725,8 @@ model Member {
   /// denormalised from the XpEvent rows whose type is imported (see
   /// `IMPORTED_XP_TYPES` in src/lib/xp/importedXp.constants.ts).
   ///
-  /// KEPT APART FROM `xp`, which stays the Itsutsu total. The owner: "we will show
-  /// filters, that show worldwide XP ... and the Itsutsu only XP as well". A sum
+  /// KEPT APART FROM `xp`, which stays the Itsutsu total, so the filters
+  /// can show worldwide XP and Itsutsu-only XP. A sum
   /// of its own rows, checkable the way `xp` is, and written only by the
   /// importer (`importedXpPay.ts`), in the transaction that writes those rows.
   xpImported Int @default(0)
@@ -902,10 +900,8 @@ model XpEvent {
 /// in its window with one query (`feedNews.ts`); nothing here is recomputed
 /// when a page is read.
 ///
-/// The owner, 2026-09-26: "announce when a game has its first player, or someone
-/// beats the others and gets first place, or a hard bot gets beaten, a first
-/// loss, a first win, etc... for all users. Best time, new records being
-/// broken on the site."
+/// News covers a game's first player, a new first place, a hard bot beaten, a
+/// first win or loss, a best time and a record broken, for every member.
 model SiteNews {
   id       String  @id @default(cuid())
   /// A key of SITE_NEWS in src/lib/feed/siteNews.constants.ts. A string rather
@@ -979,7 +975,7 @@ model AutoMatchRequest {
 /// only members who came in by Google could have or be on — a member who joined
 /// with an invite code has no address, so could neither ignore anybody nor be
 /// ignored. An id is who somebody is; an address is only how some of them sign in.
-/// A MESSAGE FROM ONE MEMBER TO ANOTHER, off the board (the owner, 2026-09-08).
+/// A MESSAGE FROM ONE MEMBER TO ANOTHER, off the board.
 /// The ignore list applies in full: a member who is ignored cannot send, and
 /// nothing from a member the reader has ignored is shown — both decided in
 /// `messages.ts`, the one place these rows are written or read.
@@ -997,7 +993,7 @@ model DirectMessage {
   @@index([fromId, createdAt])
 }
 
-/// WHAT HAPPENED WHILE A MEMBER WAS AWAY (the owner, 2026-09-16, after
+/// WHAT HAPPENED WHILE A MEMBER WAS AWAY (after
 /// ItsYourTurn's messages inbox): a game finished, a challenge arrived or was
 /// answered, somebody took a posted seat, a note came in. Written at the moment
 /// each happens, read only when the member opens /inbox — never polled — and
@@ -1268,9 +1264,8 @@ model PuzzleRun {
 }
 
 /// How many times a member has started a Tsunagi level from an empty board:
-/// the first line drawn on a fresh board, and again after each Restart. The owner,
-/// 2026-09-26: "Keep a count of the player's attempts at each level and show
-/// it beside the level." A level is its size and number, the same board for
+/// the first line drawn on a fresh board, and again after each Restart.
+/// The count is shown beside the level. A level is its size and number, the same board for
 /// everybody (`tsunagi/levels.ts`). One row a member and level, counted up by
 /// one write a start; a visitor's count is kept in their browser instead.
 model TsunagiAttempt {
