@@ -17,9 +17,8 @@ import { Row } from "./MyGameRow";
  * ways to the rest. Split out of `MyGamesList.tsx` when /play became tabs, which
  * is the queue and the tabs; this is one list inside them.
  *
- * THE COUNT IS BIG. The owner, 2026-09-25: "the counts are too subtle. Their Move 3
- * is too subtle. we should probably see a larger (3) somewhere… either a badge
- * or larger number." So it is the largest thing in the heading.
+ * THE COUNT IS BIG. A subtle count is missed, so it is the largest thing in the
+ * heading.
  */
 export async function Group({
   group,

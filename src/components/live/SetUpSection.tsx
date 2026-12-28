@@ -11,11 +11,10 @@ import type { SetUpSectionProps } from "./setUp.types";
  * ONE GROUP OF CHOICES ON THE SET-UP SCREEN, under a heading that says what it
  * is: who you play, the rules, a handicap.
  *
- * The owner, finding the opponent and every rule behind a grey line and a small ›:
- * "Why can't I choose someone in this Halma page? … where are the options to
- * change other settings? … so very hard to see..." They were all there, folded.
- * So a long form is made readable the ordinary way — a heading over each group
- * and a rule between them — rather than by hiding most of it.
+ * With the opponent and every rule behind a grey line and a small ›, they could
+ * not be found, though all were there, folded. So a long form is made readable the
+ * ordinary way — a heading over each group and a rule between them — rather than
+ * by hiding most of it.
  *
  * A GROUP IS STILL A HEADING; A SETTLED CHOICE IS A ROW SAYING WHAT IT IS.
  * `SetUpFold` folds the choices that already have an answer — the opening, the

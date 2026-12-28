@@ -24,12 +24,12 @@ import { pairedText, stoneName } from "@/lib/gomoku/seatWords";
 /**
  * WHAT THE DOORSTEP SAYS, IN SENTENCES.
  *
- * The owner: "show the settings before the board, as the board means we're
- * playing!!!!" — and the page that does it has to READ like a confirmation
- * rather than like a second form. A form is a list of controls; a confirmation
- * is a paragraph somebody can take in at a glance and either accept or go back
- * from. So the facts arrive here as prose, and the same facts are laid out as a
- * short table underneath for anybody who wants to check one of them.
+ * Settings are shown before the board, as the board means a game is being
+ * played, and the page that does it has to READ like a confirmation rather than
+ * like a second form. A form is a list of controls; a confirmation is a
+ * paragraph somebody can take in at a glance and either accept or go back from.
+ * So the facts arrive here as prose, and the same facts are laid out as a short
+ * table underneath for anybody who wants to check one of them.
  *
  * PURE, AND ITS OWN MODULE, for the reason every rule in this codebase is: the
  * interesting part is not the rendering. It is which facts can be stated and

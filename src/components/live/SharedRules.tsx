@@ -23,9 +23,8 @@ import { describeHeadStart } from "@/lib/gomoku/headStartWords";
 /**
  * THE RULES BESIDE A BOARD: A STATEMENT, FOLDED SMALL.
  *
- * The owner, in the same breath as asking for the doorstep: "We do not want to see
- * that Game board with all the settings on the side… the board means we're
- * playing!!!!"
+ * A game board does not carry all the settings on its side: the board means a game
+ * is being played.
  *
  * TWO THINGS WENT WRONG HERE AND ONLY ONE HAD BEEN FIXED. The panel used to be
  * a FORM for a game nobody had answered yet, which is how the rules of a posted

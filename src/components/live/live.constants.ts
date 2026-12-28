@@ -58,12 +58,11 @@ export const POLL_MS = 15_000;
  * Above `POLL_RELIEF_FLOOR_MS`, so the suite's relief can only bring it down
  * to the floor, as `pollCadence.test.ts` holds.
  *
- * A DEFAULT, like `POLL_MS`: the owner again, the same day, "Can we make that an
- * admin site level config tweak? So have a default that admin can change
- * live?" The operator sets both on the site panel (`livePollFast`, 2 to 15
- * seconds, and `livePollOrdinary`, 15 to 60, in `site.constants.ts`); a board
- * reads them when its page loads (`liveBoardIntervals`), and these two numbers
- * are what it uses when nobody has said, or the settings cannot be read.
+ * A DEFAULT, like `POLL_MS`: an admin can change it live for the whole site. The
+ * operator sets both on the site panel (`livePollFast`, 2 to 15 seconds, and
+ * `livePollOrdinary`, 15 to 60, in `site.constants.ts`); a board reads them when
+ * its page loads (`liveBoardIntervals`), and these two numbers are what it uses
+ * when nobody has said, or the settings cannot be read.
  */
 export const POLL_FAST_MS = 3_000;
 
@@ -71,14 +70,14 @@ export const POLL_FAST_MS = 3_000;
  * How recently a seat's member must have been seen for their opponent's board
  * to count them as here — see `POLL_FAST_MS`.
  *
- * TWO MINUTES, from the owner's "within the past minute or two". "Seen" is
+ * TWO MINUTES, for "within the past minute or two". "Seen" is
  * `Member.lastSeenAt`, stamped at most once a minute (`TOUCH_EVERY_MS` in
  * `memberRow.ts`) by any page they load and by their own board's asks — so
  * somebody sitting on a board asking every fifteen seconds is stamped every
  * minute and a quarter at worst, well inside the window, and stays here for as
  * long as they sit there. Somebody who puts the phone down stops asking, and
- * two minutes later is not here: the next answer to their opponent's board
- * says so, because presence is part of the game's version (`gameVersion.ts`).
+ * two minutes later is not here: the next answer to their opponent's board says
+ * so, because presence is part of the game's version (`gameVersion.ts`).
  *
  * A computer player is never here — its moves are made in the browser that
  * asked for them — and nor is a seat with no member behind it.
@@ -243,8 +242,8 @@ export const setUpCopy = (say: Say) => {
    * THE BUTTON AT THE BOTTOM, named for what it does — and what it does has
    * changed twice.
    *
-   * It used to write a game and land on a board, and the owner: "it's not Start the
-   * Game... button should be 'Continue the Game' or 'Continue' or 'Game Setup'
+   * It used to write a game and land on a board, but the button does not start the
+   * game, so it reads 'Continue the Game' or 'Continue' or 'Game Setup'
    * - something smart." So it became Continue, to a page that stated the game
    * and began it on a press of its own.
    *

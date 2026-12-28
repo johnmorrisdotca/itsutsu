@@ -181,11 +181,10 @@ const GAME_FOR_SET_UP = {
  *
  * The screen opens as a CONFIRMATION: every rule is the one that game was
  * played under, the opponent is the one who played it, and the colour is the
- * other one — a rematch swaps, because black moves first and in a
- * five-in-a-row that is worth measuring. Nothing is locked. The owner's whole
- * reason for wanting this screen in front of a rematch was "I want to
- * definitely play Bob at Reversi, but I want to try that variant, and change
- * some rules", and a screen that would not let him is a screen that failed at
+ * other one — a rematch swaps, because black moves first and in a five-in-a-row
+ * that is worth measuring. Nothing is locked. The whole reason for this screen
+ * in front of a rematch is to play the same person but try a variant and change
+ * some rules, and a screen that would not allow that is a screen that failed at
  * the one thing it was asked for.
  */
 async function fromFinishedGame(

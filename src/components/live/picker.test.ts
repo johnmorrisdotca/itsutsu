@@ -221,13 +221,12 @@ describe("what the set-up screen keeps room for", () => {
 });
 
 /*
- * ONE LIST OF FAMILIES, WHEREVER A GAME IS CHOSEN. The owner, 2026-09-24, with the
- * old "post a seat" form's dropdown open on /games: "the Dropdown doesn't even
- * reflect the correct 8 sections! we need tests for that." That form built its
- * own list — board-game families only, grouped its own way — beside the set-up
+ * ONE LIST OF FAMILIES, WHEREVER A GAME IS CHOSEN. The old "post a seat" form's
+ * dropdown on /games did not reflect the eight sections. That form built its own
+ * list — board-game families only, grouped its own way — beside the set-up
  * screen's row of families, and nothing compared the two. It is gone, New game
- * being the one place a game is set up; these hold the row to the catalogue,
- * and fail the build if a second chooser grows its own list again.
+ * being the one place a game is set up; these hold the row to the catalogue, and
+ * fail the build if a second chooser grows its own list again.
  */
 /** The shape the old form had: an <optgroup> per family, labelled with the family and listing its games. */
 const GROUPS_GAMES_BY_FAMILY = (source: string) => /<optgroup/.test(source) && /family\.(title|games|kanji)/.test(source);

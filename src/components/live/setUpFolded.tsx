@@ -17,13 +17,12 @@ import { recapWords } from "./setUpWords";
  * recap of the whole screen — the same calls, the same rendering — moved onto
  * the rows they describe.
  *
- * That is the repetition the owner named on 2026-09-21: "don't repeat info too
- * much". The screen was printing "Free opening · Resigning allowed · No clock
- * · Rated" in a line at the bottom while every one of those controls stood
- * open six inches above it, and then the doorstep said it a third time. Said
- * once, on the row that holds the control, it is a summary rather than an
- * echo — and it is what lets both groups arrive folded without hiding
- * anything, which is the whole of `SetUpFold`'s rule.
+ * Information is not repeated. The screen was printing "Free opening ·
+ * Resigning allowed · No clock · Rated" in a line at the bottom while every one
+ * of those controls stood open six inches above it, and then the doorstep said
+ * it a third time. Said once, on the row that holds the control, it is a
+ * summary rather than an echo — and it is what lets both groups arrive folded
+ * without hiding anything, which is the whole of `SetUpFold`'s rule.
  */
 export function foldedWords({
   settled,

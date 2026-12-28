@@ -8,11 +8,11 @@ import type { BotTurn } from "@/lib/gomoku/opponent.types";
 /**
  * WHAT A BEGINNER AT GO NEEDS TOLD, read off the position.
  *
- * The owner, 2026-09-23, his first game of Go: he was winning at move 102 — his big
- * group had two eyes, and the computer had passed twice — and then played into
- * one of his own eyes, and the computer took the whole group with the next
- * stone and the game with it. Nothing on the page had said the game could end,
- * or that the move was fatal. The rules knew both; the board said neither.
+ * In a first game of Go a player was winning at move 102 — the big group had two
+ * eyes, and the computer had passed twice — and then played into one of those eyes,
+ * and the computer took the whole group with the next stone and the game with it.
+ * Nothing on the page had said the game could end, or that the move was fatal. The
+ * rules knew both; the board said neither.
  *
  * Everything here is a reading of the engine's own rules — the group, its
  * liberties, the last move — and decides nothing: the engine still says what is

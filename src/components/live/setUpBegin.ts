@@ -60,9 +60,8 @@ export function setUpBegin({
   random: boolean;
 }): { begin: BeginAction; sitting: string } {
   /*
-   * WHAT THE BUTTON WILL DO, worked out here — which is the change the owner asked
-   * for on 2026-09-21: "our game signup and starting process seems to have one
-   * too many screens… too much repeat info on the multi-screens."
+   * WHAT THE BUTTON WILL DO, worked out here — so that starting a game takes no
+   * more screens than it needs and repeats no information.
    *
    * There were two screens saying the same thing. This one settled the rules
    * and carried them to /games/<game>/begin, which printed those rules again,
@@ -75,12 +74,11 @@ export function setUpBegin({
    * theirs and unread. `waiting` is NOT that case, and it stopped going there on
    * 2026-09-22. A seat this screen matches is one whose rules are exactly what
    * the reader just chose (`matchSeat` compares the whole of the game), and the
-   * button already says who is sitting there; the doorstep after it printed
-   * the same rules and the same name a third time. Three presses, on the two
-   * routes whose rules a reader never gets to choose — the owner: "no game or
-   * process should take 3 screens/clicks". So Begin sits down, and if the seat
-   * has gone in the meantime it makes the game it would have made instead,
-   * and says so.
+   * button already says who is sitting there; the doorstep after it printed the
+   * same rules and the same name a third time. Three presses, on the two routes
+   * whose rules a reader never gets to choose — and no game or process should
+   * take three screens or clicks. So Begin sits down, and if the seat has gone
+   * in the meantime it makes the game it would have made instead, and says so.
    *
    * `creationFor` is the same function the doorstep asked, with the same
    * arguments, so the request is byte for byte the one that was sent before —

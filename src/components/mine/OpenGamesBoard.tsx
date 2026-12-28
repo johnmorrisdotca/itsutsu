@@ -33,13 +33,12 @@ import { MEMBER_KINDS } from "@/lib/auth/memberKind";
 const COLUMNS = 8;
 
 /**
- * THE WAITING ROOM: every seat somebody has posted, across every game, in one
- * table — the owner, pointing at ItsYourTurn's: "We don't have a specific waiting room
- * do we?" A waiting room is "let me choose my opponent", so every row is a real
- * person: the game and its rules, the time limit in words, the player with their
- * level, rating, XP and country, and a Sit down that states the seat's game
- * before anybody is sat at it. Sorted by game name, so one game's seats sit
- * together. See `waitingRoom.ts` for the three decisions and why.
+ * THE WAITING ROOM: every seat somebody has posted, across every game, in one table,
+ * as ItsYourTurn has. A waiting room is "let me choose my opponent", so every row is a
+ * real person: the game and its rules, the time limit in words, the player with their
+ * level, rating, XP and country, and a Sit down that states the seat's game before
+ * anybody is sat at it. Sorted by game name, so one game's seats sit together. See
+ * `waitingRoom.ts` for the three decisions and why.
  *
  * `games` is the page the board shows — narrowed by the filter and cut to
  * `OPEN_GAMES_SHOWN`, newest first. `shown` is how many seats matched the filter

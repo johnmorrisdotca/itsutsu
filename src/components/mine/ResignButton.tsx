@@ -13,12 +13,12 @@ import { refusalText } from "@/lib/api/refusalText";
 /**
  * Gives a game up — or calls it off, when there is nothing to give up.
  *
- * The owner found the wrong word: a game with no moves in it offered "Resign" as
- * its only action, and resigning means giving up something under way. Before
- * the first stone nothing is. So the same button says Cancel instead, and it
- * is a different door on the server rather than a flag on the same one:
- * calling off costs nobody anything, and the thing that costs nothing must
- * not be reachable by accident from the thing that does.
+ * The wrong word: a game with no moves in it offered "Resign" as its only
+ * action, and resigning means giving up something under way. Before the first
+ * stone nothing is. So the same button says Cancel instead, and it is a
+ * different door on the server rather than a flag on the same one: calling off
+ * costs nobody anything, and the thing that costs nothing must not be reachable
+ * by accident from the thing that does.
  *
  * The seat is proved by the cookie the request carries, so nothing is passed
  * but the id; the server checks the claim, and checks the emptiness for

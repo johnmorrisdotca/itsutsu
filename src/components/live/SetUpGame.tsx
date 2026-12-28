@@ -65,19 +65,18 @@ import type { SetUpParam } from "./setUp.types";
  *
  *  - THE OPPONENT ONLY — a player's page, a challenge, the computer players
  *    tab. They are named and selected; the game and the rules are the choice.
- *  - THE OPPONENT, THE GAME AND THE RULES — a rematch. Everything is filled in
- *    and the screen reads as a confirmation: one press accepts it, and every
- *    field is still a field. That is the owner's "I want to definitely play Bob at
- *    Reversi, but I want to try that variant, and change some rules."
+ * - THE OPPONENT, THE GAME AND THE RULES — a rematch. Everything is filled in and
+ * the screen reads as a confirmation: one press accepts it, and every field is
+ * still a field. So you can play the same person at Reversi, but try a variant and
+ * change some rules.
  *  - AND A POSITION — a fork. The board, the game and the opening come with the
  *    position and are not offered, because a Reversi position is not a Halma
  *    one; the clock and whether it counts are this game's own.
  *
- * EVERY CHOICE IS ON THE SCREEN, under a heading, and none of it folds. The owner,
- * with the opponent and every rule behind one grey line: "Why can't I choose
- * someone in this Halma page? … so very hard to see..." — see `RulesForm`'s
- * `sections`. And every choice is in the address, so a reload, Back and a copied
- * link keep it — see `setUpKept.ts`.
+ * EVERY CHOICE IS ON THE SCREEN, under a heading, and none of it folds. With the
+ * opponent and every rule behind one grey line, nobody could see how to choose
+ * someone — see `RulesForm`'s `sections`. And every choice is in the address, so a
+ * reload, Back and a copied link keep it — see `setUpKept.ts`.
  */
 export function SetUpGame({
   defaults,
@@ -424,12 +423,11 @@ export function SetUpGame({
                 />
               ) : null,
             /*
-              A HANDICAP: the owner, "you're playing someone who's not very strong —
-              you want to, in the settings page, give yourself a handicap to help
-              them out." Not on a fork, whose position was played under whatever
-              handicap its game had. The head start for the weaker player — free
-              turns, and the game's own traditional head start — comes first in
-              the group, above the harder rules for the stronger one.
+              A HANDICAP: against somebody not very strong, you give yourself a
+              handicap to help them out. Not on a fork, whose position was played
+              under whatever handicap its game had. The head start for the weaker
+              player — free turns, and the game's own traditional head start — comes
+              first in the group, above the harder rules for the stronger one.
             */
             handicap:
               fork === null ? (
@@ -455,11 +453,10 @@ export function SetUpGame({
            * words that used to sit over the Continue button as a recap — the
            * same call, the same rendering — moved onto the rows they describe.
            *
-           * That is the repetition the owner named on 2026-09-21: "don't repeat
-           * info too much". The screen was saying "Free opening · Resigning
-           * allowed · No clock · Rated" in a line at the bottom while every
-           * one of those controls stood open six inches above it, and then
-           * the doorstep said it a third time. Said once, on the row that
+           * Information is not repeated. The screen was saying "Free opening ·
+           * Resigning allowed · No clock · Rated" in a line at the bottom while
+           * every one of those controls stood open six inches above it, and
+           * then the doorstep said it a third time. Said once, on the row that
            * holds the control, it is a summary rather than an echo.
            */
           folded={foldedWords({ settled, refused, opponent: fork !== null ? opponent : chosen, fork, random, say })}

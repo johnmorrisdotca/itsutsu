@@ -78,11 +78,11 @@ describe("what pressing Start asks for", () => {
   });
 
   /*
-   * And the moment something IS changed it stops claiming to be one. This is
-   * the owner's case: "I want to definitely play Bob at Reversi, but I want to try
-   * that variant, and change some rules." Asking for a rematch and a different
-   * variant in one request would be a way of quietly not being a rematch, which
-   * the route is right to refuse; so it asks for what it actually is.
+   * And the moment something IS changed it stops claiming to be one. This is the
+   * case of playing the same person at a variant with some rules changed. Asking
+   * for a rematch and a different variant in one request would be a way of quietly
+   * not being a rematch, which the route is right to refuse; so it asks for what
+   * it actually is.
    */
   it("becomes an ordinary challenge once a rule is changed", () => {
     const { body, repeat } = creationFor({

@@ -28,10 +28,10 @@ import { myGamesCopy } from "./mine.copy";
  * is where it waits: the puzzle, its size and level, the time so far, and the way
  * back to the very grid, opened where it was left.
  *
- * In the panel every group of games has (`GroupHeading`, the game rows' card),
- * since the owner, 2026-09-25, found the tab in a plain box of its own. The runs are
- * read once by `MyGamesList`, which also counts them on the tab. An empty panel
- * keeps its heading and says so, with the way to a puzzle.
+ * In the panel every group of games has (`GroupHeading`, the game rows' card), not
+ * in a plain box of its own. The runs are read once by `MyGamesList`, which also
+ * counts them on the tab. An empty panel keeps its heading and says so, with the way
+ * to a puzzle.
  */
 export async function MyPuzzleRuns({ runs, races = [] }: { runs: Awaited<ReturnType<typeof runsOf>>; races?: Awaited<ReturnType<typeof racesWaitingOn>> }) {
   const say = await currentTranslations();

@@ -9,12 +9,9 @@ import { BUTTON_BASE, BUTTON_QUIET, BUTTON_STRONG } from "@/components/ui/ui.con
 /**
  * OFFERING SOMEBODY A GAME — WHICH MEANS GOING TO SETTLE ONE, NOT STARTING ONE.
  *
- * This used to POST a game and land you on the board. That is the exact thing
- * the owner has now asked to be rid of three times: "The Play button for user takes
- * us right to a game which is Gomoku and you have to change the game, otherwise
- * you're playing Gomoku with an accidental click (or just clicking around). I
- * keep telling you we need to take the user to the Game settings page, the page
- * BEFORE the game starts."
+ * This used to POST a game and land you on the board. That is wrong: a stray click
+ * starts a game of Gomoku. Play leads to the game settings page, the page before
+ * the game starts.
  *
  * He is right about more than the accident. A press of this knew ONE thing — a
  * person, or a game to repeat, or a position — and filled the rest in from
@@ -70,10 +67,9 @@ export function ChallengeButton({
    * opponent, colours swapped.
    *
    * It goes to the setup screen at /games/new rather than the one that names a
-   * game, so the game itself is still a field. That is deliberate and it is
-   * the owner's: "Perhaps you want to switch over to a variant — you need this page
-   * so that you can say, I want to definitely play Bob at Reversi, but I want to
-   * try that variant, and change some rules."
+   * game, so the game itself is still a field. That is deliberate because you may
+   * want to switch to a variant: play the same person, but try the variant and
+   * change some rules.
    */
   rematch?: string;
   /**

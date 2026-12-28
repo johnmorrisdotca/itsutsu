@@ -5,13 +5,13 @@ import type { Asking } from "@/components/ui/ui.types";
  * Holding the advance while a question is on the screen.
  *
  * `useAdvanceToNextGame` carries a player to their next waiting game the moment
- * a move ends their turn — the owner asked for it: "you play your move, then the
- * next game opens up". It happens a moment AFTER the move, because it is a
- * POST, a redraw and then a read of the queue, which on a CI trace was about
- * three hundred milliseconds. Somebody who plays a stone and reaches straight
- * for Resign or Cancel opens the confirm inside that window, and the navigation
- * took the board, the button and the question away together: the trace said
- * "element was detached from the DOM" and named the resign dialog.
+ * a move ends their turn — you play your move and the next game opens. It
+ * happens a moment AFTER the move, because it is a POST, a redraw and then a
+ * read of the queue, which on a CI trace was about three hundred milliseconds.
+ * Somebody who plays a stone and reaches straight for Resign or Cancel opens the
+ * confirm inside that window, and the navigation took the board, the button and
+ * the question away together: the trace said "element was detached from the DOM"
+ * and named the resign dialog.
  *
  * A question is a sentence somebody is in the middle of reading, so nothing
  * moves while one is up. What happens when it comes down depends on HOW:

@@ -22,14 +22,12 @@ const ORDINAL: readonly PhraseKey[] = ["live.wordFirst", "live.wordSecond", "liv
  * table. The owner is signed in on the iPad; his daughter FINDS HER NAME and taps
  * her four words, and takes the free seat AS HERSELF, so the game counts for her.
  *
- * NOTHING IS TYPED ANYWHERE ON THIS SCREEN. It used to have one text box, for
- * the name, and the owner's answer to the whole question of which account a name
- * means removed it: "let them find their name. Once they find their name, the
- * four words will match up with them. And everyone doesn't have to type anything
- * when finding their name." So step one is a list of names to tap, and what a tap
- * carries is the member's id — not the name it printed, which is why two members
- * called the same thing are now two rows to choose between rather than a string
- * the server would have to guess at.
+ * NOTHING IS TYPED ANYWHERE ON THIS SCREEN. It used to have one text box, for the
+ * name, which is gone: people find their name, the four words match up with it,
+ * and nobody types anything to find it. So step one is a list of names to tap,
+ * and what a tap carries is the member's id — not the name it printed, which is
+ * why two members called the same thing are now two rows to choose between rather
+ * than a string the server would have to guess at.
  *
  * NOT A SEARCH BOX. A list, tapped. Filtering as you type is a keyboard wearing a
  * list, and this screen exists for somebody who should not need one.
@@ -172,8 +170,8 @@ export function SitAsPanel({
         /*
          * STEP ONE, AND ON ITS OWN. Everybody who could sit down, in order, as
          * buttons big enough for a fingertip. A wrong tap costs one attempt —
-         * the owner: "If we pick the wrong user, obviously it's not going to work" —
-         * so there is nothing printed beside a name to tell two of them apart.
+         * picking the wrong person simply does not work — so there is nothing
+         * printed beside a name to tell two of them apart.
          */
         <ul className="flex flex-wrap gap-2" data-testid="sit-as-members">
           {members.map((member) => (

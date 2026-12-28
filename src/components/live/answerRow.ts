@@ -3,9 +3,8 @@ import type { CSSProperties } from "react";
 /**
  * WHERE EACH ANSWER SITS IN A ROW OF ANSWERS, AND WHERE ITS CHOICES OPEN.
  *
- * The owner, 2026-09-22, having opened the handicap and watched it jump to a line of
- * its own: "Handicap, when clicked moves to 2nd row! Should keep that column!!!
- * same with Rules... I HATE the UI moving unnecessarily... keep the columns."
+ * Opening Handicap or Rules once made it jump to a line of its own. Each keeps its
+ * column: the page must not move unnecessarily.
  *
  * So a row of answers is one grid, and every answer in it — each a `SetUpFold`
  * — is laid over the WHOLE of it (a subgrid spanning every column and every

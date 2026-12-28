@@ -39,22 +39,17 @@ const STEPS: Record<string, number> = { ArrowRight: 1, ArrowLeft: -1, ArrowDown:
 /**
  * Choosing the game, as two rows rather than a dropdown.
  *
- * The owner asked for the dropdown to go — "we should show all the families of
- * board images with text… much better than a dropdown" — and then, when the
- * room it would take was put to him, decided the shape himself: "list out the
- * families with icons… and clicking on a family changes the row below it with
- * the variants of that family."
+ * No dropdown: the families are listed with their icons and names, and clicking
+ * a family changes the row below it to that family's variants.
  *
  * So: MASTER AND DETAIL, in two rows.
  *
- *   Row one   every family, always, each with the mark /games draws for it.
- *             It never scrolls and never collapses, because seeing the whole
- *             of the choice is the point of it. Eleven of them wrapped onto a
- *             second line at a desk; eight fit on one since the merge of
- *             2026-09-22, which is what the owner was after in asking for "less
- *             categories".
- *   Row two   the games of the open family, each with the board it is
- *             actually played on, its name and what it is.
+ * Row one every family, always, each with the mark /games draws for it. It
+ * never scrolls and never collapses, because seeing the whole of the choice is
+ * the point of it. Eleven of them wrapped onto a second line at a desk; eight
+ * fit on one since the merge of 2026-09-22, which is the point of having fewer
+ * categories. Row two the games of the open family, each with the board it is
+ * actually played on, its name and what it is.
  *
  * Thirty-nine games as thirty-nine tiles would be the long scrolling page
  * the owner has asked more than once not to be given. Two rows is a screenful, and

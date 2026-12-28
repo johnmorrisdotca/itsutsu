@@ -145,13 +145,12 @@ export function RulesForm({
    * after the board, then these rules, then a handicap.
    *
    * They used to fold behind one grey line, "The rest of the rules", to keep the
-   * Start button above an iPad's fold. The owner, on Halma: "Why can't I choose
-   * someone in this Halma page? … where are the options to change other
-   * settings?" — and, having found them, "so very hard to see...". A button a
-   * reader can reach is worth nothing if the choices above it cannot be seen, so
-   * nothing here folds; the page is long, and its headings are what make it
-   * readable. The opponent comes first because it is the question people come
-   * with after the game: who.
+   * Start button above an iPad's fold. On Halma that left nobody able to see how
+   * to choose an opponent or change other settings. A button a reader can reach
+   * is worth nothing if the choices above it cannot be seen, so nothing here
+   * folds; the page is long, and its headings are what make it readable. The
+   * opponent comes first because it is the question people come with after the
+   * game: who.
    *
    * The caller's own controls arrive here rather than being reached for, because
    * they live on that screen rather than in these rules. Either may be null

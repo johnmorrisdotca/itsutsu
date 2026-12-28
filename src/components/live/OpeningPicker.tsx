@@ -13,8 +13,7 @@ import type { OpeningPickerProps } from "./picker.types";
 import { openingsOffered } from "./rulesDraft";
 
 /**
- * The opening, as tiles rather than a dropdown — the same ask the owner made of the
- * game and the board: "UGLY dropdown… much better than a dropdown."
+ * The opening, as tiles rather than a dropdown — as for the game and the board.
  *
  * Each tile is the rule drawn small (`OpeningMark`), its name and the one line
  * `OPENING_DISPLAY` already carries for it. Same mechanism as the board blocks:
@@ -39,15 +38,14 @@ export function OpeningPicker({ value, variant, size, onChange, disabled = false
   const only = offered.length === 1;
 
   /*
-   * ONE OPENING IS A CHOSEN OPENING, drawn as one. A game with a single
-   * opening — Reversi, Halma — was shown as a plain card with no radio and no
-   * check, a fact rather than a picker of one. That is the sole-board fault
-   * the owner reported on Checkers ("if there is only one board, it should be
-   * checked... like boards with > 1 game type") wearing an opening: beside a
-   * game whose chosen opening carries the check, the lone card read as
-   * unchosen. So a sole opening is the same tile as a chosen opening among
-   * three — the chosen style, the check, a radio group of one that is checked
-   * and announced as such — and `data-only` still says which case it is.
+   * ONE OPENING IS A CHOSEN OPENING, drawn as one. A game with a single opening
+   * — Reversi, Halma — was shown as a plain card with no radio and no check, a
+   * fact rather than a picker of one. That is the sole-board fault wearing an
+   * opening: beside a game whose chosen opening carries the check, the lone
+   * card read as unchosen. So a sole opening is the same tile as a chosen
+   * opening among three — the chosen style, the check, a radio group of one
+   * that is checked and announced as such — and `data-only` still says which
+   * case it is.
    */
   const tiles = (
     <fieldset className="flex min-w-0 flex-col gap-1.5" data-testid="shared-rules-opening">

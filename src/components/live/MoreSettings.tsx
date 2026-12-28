@@ -33,11 +33,11 @@ import { SettingWords } from "./SettingWords";
  * `data-card-link`, which a summary is not, so the arrow here reports OPEN
  * (a quarter turn) and the row reports POINTED AT. Two signs, two facts.
  *
- * THE SUMMARY IS THE POINT, not a label on a drawer. The owner's rule for a
+ * THE SUMMARY IS THE POINT, not a label on a drawer. The rule for a
  * confirmation is one press to accept with everything still changeable: the
  * line is the "sees", the tap is the "changeable". So a rematch that arrives
- * with a five-minute clock and no resigning says so without being opened,
- * and the words come from the same value the controls are bound to — see
+ * with a five-minute clock and no resigning says so without being opened, and
+ * the words come from the same value the controls are bound to — see
  * `describeSettings` — so the line cannot describe a game other than the one
  * the button would start.
  */

@@ -41,12 +41,11 @@ export function megabytes(bytes: number): string {
 }
 
 /**
- * KEEP EVERY GAME OFFLINE, like a region saved in a maps app. The owner,
- * 2026-09-30: "it helps to allow a user to save offline stuff, like Google
- * Maps did… Curious if that's useful for our itsutsu too. Or if it's
- * automatic." Both: a game is kept on this device the first time it is opened,
- * with nothing to press; this keeps all of them at once, before a flight, with
- * how far it has got and what it came to, and takes them away again.
+ * KEEP EVERY GAME OFFLINE, like a region saved in a maps app. Saving offline is
+ * both automatic and on request: a game is kept on this device the first time
+ * it is opened, with nothing to press; this keeps all of them at once, before a
+ * flight, with how far it has got and what it came to, and takes them away
+ * again.
  *
  * Drawn only where the keeper is running (a production build, a browser that
  * can), since a button that keeps nothing is a promise it cannot keep.

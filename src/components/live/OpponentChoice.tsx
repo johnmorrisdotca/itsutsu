@@ -82,10 +82,9 @@ export function OpponentChoice({
 
   return (
     /*
-     * ONE ROW OF ANSWERS FROM A TABLET UP — the posted seat, then each list,
-     * side by side, and whichever list is open as a band under them. See
-     * `ANSWER_ROW`: the owner asked for "1 row with 3 columns… and can open up when
-     * clicking things that have more room needed".
+     * ONE ROW OF ANSWERS FROM A TABLET UP — the posted seat, then each list, side
+     * by side, and whichever list is open as a band under them. See `ANSWER_ROW`:
+     * one row of three columns that opens up where more room is needed.
      */
     <fieldset className={`min-w-0 ${ANSWER_ROW_OPPONENT}`} style={answerColumns(answers)} data-testid="set-up-with">
       {/* Named for a screen reader; the section heading above it says it to the eye. */}
@@ -304,11 +303,10 @@ function Run({
   );
 
   /*
-   * A RUN HOLDING THE CHOSEN OPPONENT FOLDS DOWN TO THEM — the owner, 2026-09-18:
-   * "Same goes for The computer. Keep it closed to Guoshou and only change if I
-   * click to expand it." Written about the run rather than about the computers,
-   * because it is the same fact either way: this list is answered, that one is
-   * not, and the run somebody chose from is the one worth showing them.
+   * A RUN HOLDING THE CHOSEN OPPONENT FOLDS DOWN TO THEM, and opens only on a
+   * click. This holds for any run, the computers or not, because it is the same
+   * fact either way: this list is answered, that one is not, and the run somebody
+   * chose from is the one worth showing them.
    *
    * WHETHER ANYBODY IS CHOSEN DECIDES HOW THIS OPENS, AND NOTHING AFTER THAT.
    *

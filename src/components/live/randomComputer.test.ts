@@ -16,11 +16,11 @@ const RANDOM_COMPUTER_WORDS = randomComputerWords(translatorFor("en"));
 /**
  * A COMPUTER PLAYER DRAWN AT RANDOM.
  *
- * The owner: "or a Bot, a random Bot or whatever other options the site has." Three
- * promises, each tested here: it is a choice offered beside the programs it is
- * drawn from, never a default; it survives the address as "random" rather than
- * as whichever program a first draw happened to pick; and it is drawn once, as
- * the game is created, from the programs that play that game.
+ * A random bot is one of the options. Three promises, each tested here: it is a
+ * choice offered beside the programs it is drawn from, never a default; it survives
+ * the address as "random" rather than as whichever program a first draw happened to
+ * pick; and it is drawn once, as the game is created, from the programs that play
+ * that game.
  */
 
 const halma = variantFor("halma") as RuleVariant;

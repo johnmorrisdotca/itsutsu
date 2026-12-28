@@ -14,11 +14,10 @@ const say = translatorFor("en");
 /**
  * The line above a board describes that board.
  *
- * The owner opened a game of Halma against Meijin and read "Halma ハルマ · 9×9
- * Mini" over a board sixteen columns wide. Both halves were doing what they
- * were told: the engine snaps a size the variant does not offer as it builds
- * the state, so the board was right, and the label was reading the number in
- * the row, which was 9.
+ * A game of Halma against Meijin once read "Halma ハルマ · 9×9 Mini" over a board
+ * sixteen columns wide. Both halves were doing what they were told: the engine
+ * snaps a size the variant does not offer as it builds the state, so the board
+ * was right, and the label was reading the number in the row, which was 9.
  *
  * Rows written since the size is settled on the way in cannot say 9 for a
  * game of Halma. Two in production still do, because they were written

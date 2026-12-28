@@ -8,9 +8,8 @@ import type { GroupWords, OpponentGroupKind, RatedTile, SeatMarkKind } from "./p
 /**
  * The look of the pickers on the set-up screen.
  *
- * The owner, looking at /games/new: "however UGLY dropdown… we should show all the
- * families of board images with text… for the board sizes, make it more
- * visual! Big blocks lined up with the numbers."
+ * No dropdown: /games/new shows the families of board images with text, and board
+ * sizes are big blocks lined up with the numbers.
  *
  * Both pickers are the same mechanism — a hidden radio inside a label that is
  * itself the target — so the classes that say "this is a thing you pick" and
@@ -62,13 +61,12 @@ export const PICK_CARD = `${PICK_BASE} ${PICK_RESTING} ${PICK_CHOSEN}`;
 /**
  * THE ONE TILE: a family, a game and a board size are all this box.
  *
- * The owner, 2026-09-24, with the set-up screen jumping as he clicked: "The Board
- * size boxes should all have same height and even same width. Game boxes should
- * also be consistent… redesigned to be as wide as the Family boxes… where we
- * have the icon and the Text below on one line." Three shapes had grown up
- * side by side — a family tile, a wide game card with its name beside the
- * picture, and a size block that stretched to fill whatever row it was in —
- * so the same screen drew three sizes of box, and the height of each row
+ * Board size boxes are all the same height and width, and game boxes are
+ * consistent with them and as wide as the family boxes, with the icon and the
+ * text below on one line, so the screen does not jump on a click. Three shapes
+ * had grown up side by side — a family tile, a wide game card with its name
+ * beside the picture, and a size block that stretched to fill whatever row it was
+ * in — so the same screen drew three sizes of box, and the height of each row
  * depended on which game was open.
  *
  * So one box, fixed in both directions: the regular 70px picture, and under it
@@ -167,10 +165,9 @@ export const PICK_CHIP_SHUT =
  *
  * Three across below 390px (three rows of the eight), four across from 390px
  * (two rows, the width the board sizes already use: a Mahjong or Cube shelf of
- * two games had stood in a 496px panel, the owner 2026-10-01: "Large space not
- * necessary for games"), four across from 640px (two rows), eight across from
- * a laptop (one). `MOST_GAMES_ON_A_SHELF` is the
- * eight, and `picker.test.ts` fails when a family grows past it.
+ * two games had stood in a 496px panel), four across from 640px (two rows),
+ * eight across from a laptop (one). `MOST_GAMES_ON_A_SHELF` is the eight, and
+ * `picker.test.ts` fails when a family grows past it.
  */
 export const PICK_TILE_GRID =
   "grid grid-cols-3 gap-1.5 min-[390px]:grid-cols-4 sm:grid-cols-[repeat(4,6.75rem)] lg:grid-cols-[repeat(8,6.75rem)]";
@@ -204,11 +201,9 @@ export const PICK_BLOCKS =
 /**
  * THE BOARD AND THE BOARDS IT COULD BE, SIDE BY SIDE FROM A TABLET UP.
  *
- * The owner, 2026-09-22, with Halma 16×16 open on a laptop: "rightnow we have extra
- * height since we have Board size row... that row could just be a side panel
- * next to the large Board… and it's also better since you can see the board
- * and sizes side by side, rather than like now, where the board sizes are
- * lower and almost off screen."
+ * On a laptop the board sizes are a side panel next to the large board, as for
+ * Halma 16×16: a row of their own adds height, pushes them nearly off screen and
+ * keeps board and sizes from being seen side by side.
  *
  * Both halves of that matter and only one of them is about height. The sizes
  * were a full-width row a screen below the preview, so choosing a board meant
@@ -306,23 +301,20 @@ export const PICK_TILES = "grid grid-cols-1 gap-2 md:grid-cols-3";
 /**
  * THE ANSWERED ROWS, SIDE BY SIDE FROM A TABLET UP.
  *
- * The owner, 2026-09-22, with the set-up screen open on a laptop: "seems like WHo
- * You Play 3 rows can just be 1 row with 3 columns. or at least condensed to
- * the 1 row and can open up when clicking things that have more room needed.
- * like a 2nd row for changing the Player (human) or Bot (bot). Same with Rules
- * and Handicap - can probably be 1 row with 2 columns."
+ * On a laptop, Who You Play is one row of three columns, which opens a second row
+ * where more room is needed, such as for choosing the person or the bot. Rules
+ * and Handicap are one row of two columns.
  *
  * Every band here was already a one-line answer — a chosen tile, "6 to choose
  * from", "No clock · Rated" — drawn the width of the panel. At a desk that is a
  * line of text in a band of empty paper, three times over.
  *
  * EACH ANSWER KEEPS ITS COLUMN, OPEN OR SHUT. The first version made an open
- * fold span the row, and the answers beside it closed up — the owner opened the
- * handicap and watched it jump to a line of its own: "Should keep that
- * column!!! … I HATE the UI moving unnecessarily". Now every button stays where
- * it is and an open answer's choices appear on a line under the row. How is in
- * `answerRow.ts`; the classes here only turn the row into a grid and let each
- * answer be laid over it.
+ * fold span the row, and the answers beside it closed up — the handicap jumped
+ * to a line of its own when opened, and the page must not move unnecessarily.
+ * Now every button stays where it is and an open answer's choices appear on a
+ * line under the row. How is in `answerRow.ts`; the classes here only turn the
+ * row into a grid and let each answer be laid over it.
  *
  * Below 768px everything stacks exactly as it did, because a phone's column is
  * already the width of one answer.

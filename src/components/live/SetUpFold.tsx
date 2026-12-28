@@ -12,21 +12,17 @@ import type { SetUpFoldProps } from "./setUp.types";
 /**
  * A CHOICE ALREADY MADE, FOLDED DOWN TO WHAT IT IS.
  *
- * The owner, 2026-09-18, on setting up a game he had mostly already settled — a
- * rematch above all: "we see a lot of options again which we have to scroll
- * through. We should actually collapse certain sections, so that the user sees
- * what was selected, and if they want to change it, they tap it… Pro is
- * selected… I wouldn't change it… Same goes for The computer. Keep it closed to
- * Guoshou and only change if I click to expand it."
+ * Setting up a game mostly already settled, a rematch above all, should not
+ * mean scrolling through options: sections collapse, show what was selected
+ * (Pro, or Guoshou under The computer) and open on a tap.
  *
  * ─────────────────────────────────────────────────────────────────────────
  * THIS SCREEN HAS FOLDED BEFORE AND IT WAS WRONG, SO READ WHY THIS DIFFERS
  * ─────────────────────────────────────────────────────────────────────────
  *
- * Every choice here used to sit behind one grey line and a small ›, and the owner's
- * words then were the opposite of these: "Why can't I choose someone in this
- * Halma page? … where are the options to change other settings? … so very hard
- * to see". Folding was taken out for that, and `SetUpSection` still says so.
+ * Every choice here used to sit behind one grey line and a small ›, and nobody
+ * could see how to choose an opponent or change other settings. Folding was taken
+ * out for that, and `SetUpSection` still says so.
  *
  * The difference is not how much is hidden but what the closed state SAYS. That
  * fold hid a heading behind a heading: you could not tell what was inside, or

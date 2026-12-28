@@ -15,10 +15,10 @@ const NONE = "none";
 /**
  * A HEAD START FOR THE WEAKER PLAYER, SETTLED BEFORE THE GAME EXISTS.
  *
- * The other half of the Handicap group, and above the harder rules because it
- * is the one people reach for: the owner chose "Free moves + traditional" — turns in
- * hand at the start for every game, and the game's own custom where it has one,
- * Go's handicap stones, Othello's corners, draughts' odds of a man.
+ * The other half of the Handicap group, and above the harder rules because it is the
+ * one people reach for: it is free moves plus traditional: turns in hand at the
+ * start for every game, and the game's own custom where it has one, Go's handicap
+ * stones, Othello's corners, draughts' odds of a man.
  *
  * ONLY WHAT THE GAME CAN GIVE. Free turns up to the game's own most, which is
  * measured so a head start never decides the game; where a game offers none,

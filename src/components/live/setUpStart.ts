@@ -12,10 +12,9 @@ import type { SetUpAgain, SetUpFork, SetUpOpponent } from "./setUp.types";
  *
  * A REMATCH IS ONLY A REMATCH WHILE IT IS UNCHANGED. The creation route takes
  * everything about a rematch from the game being repeated and nothing from the
- * request, deliberately: "anything the caller could send instead would be a way
- * of it quietly not being one." That is right, and it is also exactly what the owner
- * asked to be able to do — "I want to definitely play Bob at Reversi, but I want
- * to try that variant, and change some rules."
+ * request, deliberately: "anything the caller could send instead would be a way of
+ * it quietly not being one." That is right, and yet people should be able to play
+ * the same person at a variant and change some rules.
  *
  * Both hold, because they are two different games. So: while the form still
  * describes the game it was filled in from, this asks for a REMATCH and the

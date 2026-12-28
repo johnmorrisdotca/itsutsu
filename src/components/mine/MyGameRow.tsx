@@ -138,12 +138,12 @@ export async function Row({
       data-stale={item.stale}
     >
       {/*
-        The row leads to the game and the names lead to the people, so the
-        row's link is stretched under the card and the names sit above it —
-        the same construction the record table uses, because a link inside a
-        link is not a thing a browser will render. The button at the far end
-        says so in words — Your move, or Open: the owner's "you play your move, then
-        the next game opens up" starts with seeing which rows are doors.
+        The row leads to the game and the names lead to the people, so the row's
+        link is stretched under the card and the names sit above it — the same
+        construction the record table uses, because a link inside a link is not a
+        thing a browser will render. The button at the far end says so in words —
+        Your move, or Open: playing one game after another starts with seeing which
+        rows are doors.
       */}
       <Link href={href} data-card-link="" className="absolute inset-0 rounded-lg" aria-label={say("mine.rowAria", { black, white })} />
       {/*
@@ -234,9 +234,9 @@ export async function Row({
       */}
       <span className="ml-auto flex max-w-full min-w-0 shrink-0 items-center gap-2" data-width-reason="the row's own controls, at the end of the line; max-w-full only keeps a question opened here (Resign) inside the card on a phone">
         {/*
-          WHAT THE GAME EARNED, on a finished game's row: the owner, 2026-09-25, "For
-          all completed games… show the XP Earned… these tables will be much more
-          interesting." Large enough to read at a glance, like a score.
+          WHAT THE GAME EARNED, on a finished game's row: every completed game shows
+          the XP earned, which makes these tables more interesting. Large enough to
+          read at a glance, like a score.
         */}
         {/*
           AND WHAT IT DID TO THE READER'S RATING AT THIS GAME, "+12" or "−8", where

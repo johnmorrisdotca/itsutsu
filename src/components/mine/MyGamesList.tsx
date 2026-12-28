@@ -410,7 +410,7 @@ export async function MyGamesList({
       {/* The party tables on several devices, a panel of their own: a table's turn goes round several people. */}
       {view === "going" && tables !== null ? <MyTables tables={tables.going} finished={false} tags={tables.tags} /> : null}
       {view === "going" ? openSeats : null}
-      {/* The starred games first, on the first page: the owner, "favourite your game, it moves to the top". */}
+      {/* The starred games first, on the first page: a favourite game moves to the top. */}
       {/*
         ONE LIST OF EVERYTHING FINISHED. Games, tables, games round one screen and
         puzzles are rows of one list, newest first (`completed.ts`), under the games
