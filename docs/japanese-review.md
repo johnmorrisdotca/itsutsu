@@ -16,8 +16,8 @@ menu and the footer are on every screen, so they come first. If you only have
 time for the top of the table, the top of the table is the part that matters.
 
 **What it says back** is a literal reading of the Japanese returned to English.
-It is there so the site's owner, who does not read Japanese, can see for
-himself whether the meaning drifted. If that column does not match the English
+It is there so the site's owner, who does not read Japanese, can see
+whether the meaning drifted. If that column does not match the English
 beside it, the Japanese is wrong whatever anybody thinks of its style.
 
 ## 1. Waiting for a decision or a native read — start here (124)
