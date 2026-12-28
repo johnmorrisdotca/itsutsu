@@ -9,10 +9,10 @@ import { translatorFor } from "@/lib/i18n/translations";
 import { sizeWordIn } from "@/lib/puzzles/sizeWord";
 
 /**
- * A FRONT DOOR NAMES EVERY BOARD ITS SET-UP OFFERS. The owner, 2026-09-26:
- * Tsunagi's said "4×4, 5×5, 6×6, 7×7 · easy, medium, hard" while its set-up
- * offered 8×8 and 9×9 behind "Bigger boards". The line is `offeredLine`, the
- * boards are `sizesOffered`, and the set-ups read the same list.
+ * A FRONT DOOR NAMES EVERY BOARD ITS SET-UP OFFERS. Tsunagi's once said "4×4,
+ * 5×5, 6×6, 7×7 · easy, medium, hard" while its set-up offered 8×8 and 9×9
+ * behind "Bigger boards". The line is `offeredLine`, the boards are
+ * `sizesOffered`, and the set-ups read the same list.
  */
 describe("the line under a puzzle's description", () => {
   it("names every board the set-up offers, in order, and every level, for every puzzle", () => {

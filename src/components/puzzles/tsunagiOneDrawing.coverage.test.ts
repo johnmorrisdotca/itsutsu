@@ -4,11 +4,10 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
 /**
- * TSUNAGI'S BOARD IS DRAWN IN ONE PLACE, AND IT IS THE PACKAGE. The owner, 2026-10-01: "bridges for Tsunagi don't look like
- * the ones in Itsutsu... are bridges rendered differently per consumer? Is it part of a repo?" They were: the site kept
- * a drawing of its own beside the package's, and each changed without the other. Now the site brings the wood, its
- * colours for it and the words, and the package draws the rest. This reads the source and fails if a second drawing
- * comes back, whichever file it arrives in.
+ * TSUNAGI'S BOARD IS DRAWN IN ONE PLACE, AND IT IS THE PACKAGE. Bridges once looked different from one consumer to
+ * another: the site kept a drawing of its own beside the package's, and each changed without the other. Now the site
+ * brings the wood, its colours for it and the words, and the package draws the rest. This reads the source and fails if
+ * a second drawing comes back, whichever file it arrives in.
  */
 const DIR = join(process.cwd(), "src/components/puzzles");
 const tsunagiFiles = readdirSync(DIR).filter((name) => /^tsunagi/i.test(name) && /\.tsx?$/.test(name) && !name.endsWith(".test.ts"));

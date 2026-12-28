@@ -13,10 +13,10 @@ import type { BotTier, SearchBudget } from "./opponent.types";
 import type { RockRules } from "@johnmorrisdotca/narabe/rules/rocks.types";
 
 /**
- * THE OBSTACLE PLAYTEST (board row an-obstacle-family-…). The owner, 2026-09-16:
- * "PLAYTEST FIRST, finalize over time" — make the rocks tunable, play every
- * combination with the computer players on this machine, and name only the
- * two or three that play well. This is the playing.
+ * THE OBSTACLE PLAYTEST (board row an-obstacle-family-…). Playtest first and
+ * finalize over time: make the rocks tunable, play every combination with the
+ * computer players on this machine, and name only the two or three that play
+ * well. This is the playing.
  *
  * Every game is two equal players, one grade on both seats, so what is
  * measured is the BOARD, not the players. For each combination it prints how

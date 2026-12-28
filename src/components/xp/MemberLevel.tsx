@@ -51,11 +51,11 @@ import type { MemberLevelProps } from "./xp.types";
  *    of columns and XP is not among them, so a row from it does not know. A
  *    page handed one must not print a standing, and must not print nought
  *    either: that would be a claim about somebody made out of a missing read.
- *  - **`0` — asked, and there is nothing earned.** `levelShown` answers **1**,
- *    and this draws "Lv 1 · Insert Coin", a total of 0 and the fifty to go.
- *    The owner settled it — "Everyone is level 1 if 0xp." — and he is right: level
- *    1 is named Insert Coin because it is where a person starts, so hiding it
- *    tells somebody who has just arrived that the ladder does not include them.
+ * - **`0` — asked, and there is nothing earned.** `levelShown` answers **1**, and
+ * this draws "Lv 1 · Insert Coin", a total of 0 and the fifty to go. Everyone with
+ * 0 XP is level 1: level 1 is named Insert Coin because it is where a person
+ * starts, so hiding it tells somebody who has just arrived that the ladder does
+ * not include them.
  *  - **Anything else — a standing, shown.**
  *
  * That reversal is exactly why the TYPE still has to keep `undefined` apart from
@@ -64,10 +64,9 @@ import type { MemberLevelProps } from "./xp.types";
  * here rather than the raw curve so the rung and the total cannot disagree.
  *
  * A program's page draws this block like anyone's. It used to draw none, on a
- * reading of "Everyone is level 1 if 0xp." as "everyone who is a person"; the owner
- * has since said the opposite — "i still don't see Levels for all equally and
- * bots don't have XP" — and a program earns from its games and stands where
- * its total puts it.
+ * reading of "Everyone is level 1 if 0xp." as "everyone who is a person"; that is
+ * wrong: levels are for all equally, bots included, and a program earns from its
+ * games and stands where its total puts it.
  *
  * ─────────────────────────────────────────────────────────────────────────
  * A CLIENT COMPONENT, FOR TWO REASONS
@@ -133,7 +132,7 @@ export function MemberLevel({ xp, imported = null, testId = "member-level" }: Me
             {/* Written the way every count on the site is written — see `countText`. */}
             {countText(xp, say.locale)}
           </Link>
-          {/* The owner's "justification that they have put in their time or mileage on other sites". */}
+          {/* The justification: they have put in their time or mileage on other sites. */}
           {imported === null ? null : <ImportedXpNote note={importedNoteText(say, imported)} testId={`${testId}-imported`} />}
         </dd>
       </div>

@@ -41,13 +41,12 @@ import { sayRefusal } from "@/lib/api/refusalText";
  * AND AN EMPTY LEDGER IS DATA
  * ─────────────────────────────────────────────────────────────────────────
  *
- * The owner's rule, verbatim: *"empty tables are fine! show the table. Show nothing
- * has been played yet… and that's a change to have a link saying - be the first
- * to play!"* So a member with no awards gets the headings, their level-1
- * standing, and a line saying where XP comes from with the way to go and earn
- * some. It does not hide itself and it does not apologise — the shape of what
- * this site keeps is worth showing before there is anything in it, and the
- * ledger is empty for every member on the site today.
+ * An empty table is shown, saying nothing has been played yet with a link to be the
+ * first to play. So a member with no awards gets the headings, their level-1
+ * standing, and a line saying where XP comes from with the way to go and earn some.
+ * It does not hide itself and it does not apologise — the shape of what this site
+ * keeps is worth showing before there is anything in it, and the ledger is empty
+ * for every member on the site today.
  *
  * The stranger's case does not arise here: `/me` redirects a signed-out reader
  * to `/join` before this renders. The leaderboard on `/xp` is where the

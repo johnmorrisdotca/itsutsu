@@ -84,9 +84,8 @@ export type RecentGame = {
  * The last few games of one kind, for the page that explains that kind.
  *
  * A rules page had a staged screenshot and a line of prose, and the games
- * people had actually played were a small text link below four blocks of
- * rules. The owner, on that page: "where are the played games????" — and there
- * were four of them, filed, one click away and invisible.
+ * people had actually played were a small text link below four blocks of rules.
+ * Yet there were four of them, filed, one click away and invisible.
  *
  * Finished games only. A game still being played belongs to the two people
  * playing it; a rules page is somewhere to read about the game, and an

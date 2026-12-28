@@ -11,9 +11,9 @@ import { NOT_A_REFUSED_OFFER } from "./offers";
 import { ENDINGS_MOST, ENDINGS_OUTCOMES, type EndingsOutcome } from "./endings.constants";
 
 /**
- * A PLAYER'S END POSITIONS, as the moves that reach them. The owner, 2026-09-23: a
- * Reversi champion "would love to have a mosaic of all their end games where
- * they win (or lose)… download all from the client side."
+ * A PLAYER'S END POSITIONS, as the moves that reach them. For instance a Reversi
+ * champion's mosaic of all the end games they won (or lost), downloaded entirely
+ * on the client side.
  *
  * The server's whole part is this one read, and only when somebody presses the
  * button: the player's finished games of one game, newest first, with their

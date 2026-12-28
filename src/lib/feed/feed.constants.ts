@@ -2,11 +2,9 @@
  * The feed's vocabulary: its two tabs, the kinds of line it draws, and how far
  * back it reads. Compared through these, never through a literal.
  *
- * The owner, 2026-09-25: "Feeds for your own activity like Duolingo has, where you
- * see pretty much a stream of what you've been doing (games played, started,
- * won, xp earned, etc)… And seeing your buddies feeds are nice too… And for
- * the general public a public feed of games being complete might be good.
- * Whatever falls under safe to post. So no 13 year olds then."
+ * A feed of your own activity, as Duolingo has (games played, started and won, XP
+ * earned and so on), buddies' feeds, and a public feed of completed games for
+ * everyone, holding only what is safe to post: nothing from 13-year-olds.
  */
 
 /** Where the feed lives. Member-only: `src/proxy.ts` does not list it as open. */

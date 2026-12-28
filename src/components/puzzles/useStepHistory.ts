@@ -5,9 +5,8 @@ import { useCallback, useState } from "react";
 /**
  * EVERY STATE A PUZZLE'S GRID HAS BEEN IN, TO STEP BACK THROUGH.
  *
- * The owner, 2026-09-25, at a puzzle with nothing to review: "we have no scrubber…
- * the scrubber can probably go directly below the board… full board width.
- * controls below it. Hidden move list that can reveal when opened."
+ * A puzzle has a scrubber directly below the board at its full width, with the
+ * controls below it and a hidden move list that opens.
  *
  * The solve components keep only the grid as it is now, so this keeps each
  * grid it has been: a new state is noticed while rendering (the pattern React

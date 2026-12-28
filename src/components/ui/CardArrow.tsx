@@ -3,13 +3,12 @@ import { CARD_ARROW_CLASS } from "./ui.constants";
 /**
  * The round chevron that says a card opens.
  *
- * The owner asked for it in these words: "a nice round chevron pointing right in a
- * circle, to take us to that game." It sits at the right edge of a card whose
- * whole face is a link — see STRETCHED_CARD in ui.constants.ts — and it is an
- * AFFORDANCE, not a destination: it is `aria-hidden`, it is not itself a link,
- * and a click on it lands on the card's stretched face like a click anywhere
- * else. A chevron that went somewhere of its own would be a second link to the
- * same place, or worse, to a different one.
+ * A round chevron pointing right in a circle, to take us to that game. It sits at
+ * the right edge of a card whose whole face is a link — see STRETCHED_CARD in
+ * ui.constants.ts — and it is an AFFORDANCE, not a destination: it is
+ * `aria-hidden`, it is not itself a link, and a click on it lands on the card's
+ * stretched face like a click anywhere else. A chevron that went somewhere of its
+ * own would be a second link to the same place, or worse, to a different one.
  *
  * DRAWN AT REST, FAINTLY, ON EVERY DEVICE; firmed up — filled, full strength —
  * when the card's link is hovered or focused. Not hidden until hover, which is

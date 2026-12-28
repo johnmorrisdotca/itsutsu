@@ -276,9 +276,8 @@ export async function settleEnded(id: string, now = new Date()): Promise<boolean
 /**
  * Calls off a game nothing has happened in.
  *
- * Resigning is the wrong word for a board with no stones on it. The owner put it
- * plainly: a game with no moves offered "Resign" as its only action, and
- * resigning implies giving something up that was under way. Nothing was.
+ * Resigning is the wrong word for a board with no stones on it. Resigning
+ * implies giving something up that was under way. Nothing was.
  *
  * SO IT COSTS NOBODY ANYTHING. No winner, no loser, and no rating write of
  * any kind — not a resignation quietly corrected afterwards, but a path that

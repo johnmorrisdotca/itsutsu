@@ -5,12 +5,10 @@ import type { MyGameGroup } from "./myGames";
 /**
  * MY GAMES, AS TABS.
  *
- * The owner, 2026-09-25, at /play with every group stacked down one page: "Lately
- * Finished table is horrible idea. to place it above games that are still
- * going. in IYT, it's just a link to see 'View Recently Completed games' at
- * the bottom of the page… we can use Tabs and have a Completed games tab" —
- * and of the hot-seat games, "what is at this screen?… it's really a
- * different mode and not really attached to my Gaming account… new tab".
+ * With every group stacked down one page at /play, a Lately Finished table sat
+ * above games still going. As in IYT, completed games belong apart, in a
+ * Completed tab; and hot-seat games, a different mode not really attached to the
+ * gaming account, have a tab of their own.
  *
  * So views of one page. Going is the plain address, because it is what the
  * page is for.

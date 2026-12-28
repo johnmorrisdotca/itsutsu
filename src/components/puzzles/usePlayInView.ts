@@ -6,10 +6,9 @@ import { useEffect, useRef } from "react";
 const MARGIN = 8;
 
 /**
- * THE ROW BEING TYPED AND THE KEYS BOTH ON THE SCREEN WHILE A WORD IS TYPED.
- * The owner, 2026-09-25, on an iPhone, the board at full width and the keys under
- * it: "Why don't we see the chars we type?" — the row being typed had gone
- * above the top while the keys filled the view.
+ * THE ROW BEING TYPED AND THE KEYS BOTH ON THE SCREEN WHILE A WORD IS TYPED. On
+ * an iPhone, with the board at full width and the keys under it, the row being
+ * typed once went above the top while the keys filled the view.
  *
  * The whole board and the whole keyboard do not fit one phone screen together
  * (at 390×664 they are about 720 pixels), so the page keeps the two that

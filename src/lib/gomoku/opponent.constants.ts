@@ -467,8 +467,7 @@ export const TIER_SPECS: Record<BotTier, TierSpec> = {
   /*
    * Kenji Arakawa and Li Wenjing: the best attack and the best defence.
    *
-   * John asked for "bots that are super good at defending the best defense...
-   * and ones that are the most offensive best attack", and these are those —
+   * The bots that are best at defence and the ones that are best at attack:
    * Meijin's knobs and 国手's, pointed.
    *
    * ONE HONEST LIMIT, measured rather than assumed. A style shows least at the

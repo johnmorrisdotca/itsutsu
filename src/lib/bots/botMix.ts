@@ -18,11 +18,10 @@ import type {
 /**
  * A mixed batch of computer games: who plays what, decided by a seed.
  *
- * The owner, on seeing that 28 of the 39 games had never once been played here:
- * "we should get our general purpose bots to play all these games… it's OK to
- * play something a bot likes or was training for, but also some other bots
- * can play games they don't like. Just mix it up a bit. the undefeated bots
- * should try the other variants a few times… random is great."
+ * For when most games have never been played here (28 of 39 at one count): the
+ * general-purpose bots play them all, a bot sometimes playing a game it does
+ * not like, the undefeated ones trying other variants a few times, with plenty
+ * of randomness.
  *
  * So the plan has two halves, and both are drawn at random:
  *

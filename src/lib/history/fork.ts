@@ -1,11 +1,11 @@
 /**
  * Whether a fork control belongs on the screen showing this position.
  *
- * A fork replays a position that could have gone differently — by definition
- * an earlier one. At the final move there is nothing to replay differently,
- * and beside "Play again" it reads as a second rematch button, which is the
- * mix-up the owner named twice: "People think it's a rematch button." So it only
- * appears once a reader has scrubbed back at least one move.
+ * A fork replays a position that could have gone differently — by definition an
+ * earlier one. At the final move there is nothing to replay differently, and
+ * beside "Play again" it reads as a second rematch button, and people take it
+ * for a rematch button. So it only appears once a reader has scrubbed back at
+ * least one move.
  *
  * And it is only for somebody who played the game. A spectator forking a
  * game would bind a new game to a player who was never asked — `seated`

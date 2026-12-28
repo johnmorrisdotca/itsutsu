@@ -50,13 +50,12 @@ export const GAME_FAMILIES: GameFamily[] = [
   {
     key: "flips",
     /*
-     * FLIPS AND CAPTURES, WHICH WERE TWO SHELVES. The owner, 2026-09-22: "Flips and
-     * Captures are kind of the same concept - so same family might be best."
-     * They are: in both, a stone you have already played stops being yours
-     * because of what the other side does next — bracketed and turned in
-     * Reversi, bracketed and lifted in Ninuki. A reader who liked one wants
-     * the other, and two shelves of two and six was the catalogue filing
-     * rather than helping.
+     * FLIPS AND CAPTURES, WHICH WERE TWO SHELVES. Flips and Captures are the same
+     * concept, so one family: in both, a stone you have already played stops being
+     * yours because of what the other side does next — bracketed and turned in
+     * Reversi, bracketed and lifted in Ninuki. A reader who liked one wants the
+     * other, and two shelves of two and six was the catalogue filing rather than
+     * helping.
      *
      * THE KEY STAYS `flips`, and that is the whole of the care this merge
      * needed. The key is what the XP ledger writes for `firstOfFamily`, so a
@@ -92,13 +91,13 @@ export const GAME_FAMILIES: GameFamily[] = [
      * here — they were reachable only through the family each one is scored by,
      * which is not how anybody looks for them.
      *
-     * AND THE QUEUE AND TWIST GAMES CAME HERE TOO. The owner, 2026-09-22: "We can
-     * probably merge Pieces/Twists with Strange Boards as one family." They
-     * belong: a board you may only fill two squares of at a time, and a board
-     * that rotates a quarter of itself after every stone, are boards that do
-     * not behave in exactly the sense this shelf means. `strange-boards` keeps
-     * the key — `pieces-and-twists` has no rows at all on the live XP ledger,
-     * so nothing is paid twice either way and the busier key is the safer one.
+     * AND THE QUEUE AND TWIST GAMES CAME HERE TOO. Pieces/Twists and Strange
+     * Boards are one family. They belong: a board you may only fill two squares
+     * of at a time, and a board that rotates a quarter of itself after every
+     * stone, are boards that do not behave in exactly the sense this shelf means.
+     * `strange-boards` keeps the key — `pieces-and-twists` has no rows at all on
+     * the live XP ledger, so nothing is paid twice either way and the busier key
+     * is the safer one.
      *
      * AND THE ROCK GAMES, 2026-09-26: Scattered Rocks and Rockfall, the two
      * the obstacle playtest named, sit beside Obstacle Five. The shelf was
@@ -119,13 +118,13 @@ export const GAME_FAMILIES: GameFamily[] = [
   {
     key: "territory",
     /*
-     * GO AND HEX, WHICH WERE A SHELF EACH HOLDING ONE GAME. The owner, 2026-09-22:
-     * "Territory/Connections (for Go and Hex) could be same family as well."
-     * Both ask the same question and neither asks for a line: put stones down
-     * and never move them, and win by what you have CLAIMED when nobody can
-     * usefully add another — more of the board in Go, a path across it in Hex.
-     * A family of one game is also a shelf nobody browses, and two of them
-     * sitting next to each other was the clearest case on the page.
+     * GO AND HEX, WHICH WERE A SHELF EACH HOLDING ONE GAME. Territory/Connections
+     * is one family for Go and Hex. Both ask the same question and neither asks
+     * for a line: put stones down and never move them, and win by what you have
+     * CLAIMED when nobody can usefully add another — more of the board in Go, a
+     * path across it in Hex. A family of one game is also a shelf nobody browses,
+     * and two of them sitting next to each other was the clearest case on the
+     * page.
      *
      * `territory` keeps the key. Neither old key has a single row on the live
      * ledger, so this one was free either way.
@@ -239,16 +238,15 @@ export const GAME_FAMILIES: GameFamily[] = [
   {
     key: "pencil",
     /*
-     * PENCIL PUZZLES 鉛筆. The owner, 2026-10-05: "Pencil puzzles", the name of a new
-     * shelf for the grid puzzles of Kazu (`@johnmorrisdotca/kazu`): draw the
-     * rectangles, place the bulbs, draw one loop, shade the repeats, add up the runs,
-     * number the regions, and clear the mines of Jirai (`@johnmorrisdotca/jirai`).
-     * Four shipped first ("ship four now"); Akari, Loop and Hitori followed once Kazu
-     * 1.3.0 made them as hard as a pencil puzzle should be, which makes seven games and
-     * no guests, on a shelf that shows at most eight. Hitofude (2026-10-30) fills it: a grid
-     * worked out and drawn on, with one answer, and Logic puzzles beside it was already full.
-     * Nothing here is a game between two colours, and each
-     * is a `PuzzleKind` (`src/lib/puzzles/pencil/`), with one answer a pencil finds.
+     * PENCIL PUZZLES 鉛筆. "Pencil puzzles" is the shelf for the grid puzzles of Kazu
+     * (`@johnmorrisdotca/kazu`): draw the rectangles, place the bulbs, draw one loop, shade
+     * the repeats, add up the runs, number the regions, and clear the mines of Jirai
+     * (`@johnmorrisdotca/jirai`). Four shipped first ("ship four now"); Akari, Loop and
+     * Hitori followed once Kazu 1.3.0 made them as hard as a pencil puzzle should be, which
+     * makes seven games and no guests, on a shelf that shows at most eight. Hitofude
+     * (2026-10-30) fills it: a grid worked out and drawn on, with one answer, and Logic
+     * puzzles beside it was already full. Nothing here is a game between two colours, and
+     * each is a `PuzzleKind` (`src/lib/puzzles/pencil/`), with one answer a pencil finds.
      *
      * 鉛筆 (enpitsu) is the plain word for a pencil, which is the word the whole
      * pastime goes by in English and the thing these are all solved with. Chosen
@@ -392,10 +390,8 @@ export const GAME_FAMILIES: GameFamily[] = [
   {
     key: "party",
     /*
-     * PARTY GAMES. The owner, 2026-09-28, of Kumimoji's pass and play for up to
-     * eight: "That's probably a new category, party games, and then the
-     * Chinese checkers is a game for six people I believe and we should also
-     * allow people to play that in a pass and play sort of way."
+     * PARTY GAMES. Kumimoji's pass and play for up to eight and Chinese
+     * checkers, a game for six, played the same way, belong to party games.
      *
      * A SHELF WITH NO GAME AT HOME IN IT, and the first. Every game here
      * already has a family that says what KIND of game it is, and a party is
@@ -453,13 +449,13 @@ export const GAME_FAMILIES: GameFamily[] = [
   {
     key: "word-games",
     /*
-     * WORD GAMES 言葉遊び. Other (2026-09-25, the owner: "a special OTHER category"
-     * for a word puzzle of our own) became Solo games the same day as Dice
-     * joined Party games, and on 2026-10-01 Word games, when the owner regrouped:
-     * Tsunagi went to Logic puzzles, and what is left is the games made of
-     * letters. Gomoji, Kumimoji (a crossword of your own tiles, alone or up
-     * to eight round one device), Koushi (words swapped into a lattice) and
-     * Superghost, the word game for two to eight from Party games.
+     * WORD GAMES 言葉遊び. Other (a special category for a word puzzle of our own,
+     * 2026-09-25) became Solo games the same day as Dice joined Party games, and
+     * on 2026-10-01 Word games, in a regrouping: Tsunagi went to Logic puzzles,
+     * and what is left is the games made of letters. Gomoji, Kumimoji (a
+     * crossword of your own tiles, alone or up to eight round one device), Koushi
+     * (words swapped into a lattice) and Superghost, the word game for two to
+     * eight from Party games.
      *
      * The key was `other`; it is `word-games` now, and `other` is
      * `FAMILY_ABSORBED` into it, so a `firstOfFamily` row paid under it

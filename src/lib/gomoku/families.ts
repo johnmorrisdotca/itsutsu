@@ -89,10 +89,8 @@ export const FAMILY_MOST_GAMES = 8;
 /**
  * THE FAMILIES THAT WERE FOLDED INTO OTHERS, and the one they went to.
  *
- * Three shelves became one each on 2026-09-22, on the owner's reading of the set-up
- * screen: "Less categories… merge Pieces/Twists with Strange Boards as one
- * family… Territory/Connections (for Go and Hex) could be same family as
- * well… Flips and Captures are kind of the same concept."
+ * Three shelves became one each on 2026-09-22, for fewer categories on the set-up
+ * screen: Pieces/Twists with Strange Boards, Go with Hex, and Flips with Captures.
  *
  * THIS TABLE EXISTS BECAUSE A KEY IS A THING SOMEBODY HAS BEEN PAID UNDER.
  * `firstOfFamily` writes the family's key into the XP ledger and is paid once

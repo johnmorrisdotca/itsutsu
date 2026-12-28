@@ -4,11 +4,10 @@
  * the column is a string, and this map is what keeps it honest, as
  * `XP_EVENTS` does for the ledger.
  *
- * The owner, 2026-09-26: "announce when a game has its first player, or someone
- * beats the others and gets first place, or a hard bot gets beaten, a first
- * loss, a first win, etc... for all users. Best time, new records being broken
- * on the site. Buddies are people you know, but everyone allows you to learn
- * about people you don't know."
+ * Announced for all users: a game's first player, a new first place, a hard bot
+ * beaten, a first win or loss, best times and records broken. Buddies are
+ * people you know, and the Everyone feed lets you learn about people you do
+ * not.
  *
  * Each is written ONCE, at the moment it happens, riding a write that was
  * already happening (a game ending, a result being rated, a solve being kept).

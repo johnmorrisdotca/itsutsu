@@ -149,8 +149,8 @@ describe("a member who signs in again", () => {
 
 describe("the zone a sign-in assigns", () => {
   it("fills an empty column from the country, on the write it was already making", async () => {
-    /* The owner's own case: country Canada, zone "", so every day was reckoned in UTC
-       and rolled over at five in the afternoon where he lives. */
+    /* The case: country Canada, zone "", so every day was reckoned in UTC and rolled
+       over at five in the afternoon local time. */
     known(YESTERDAY, { timeZone: "", country: "Canada" });
     await admitMember({ email: "aki@example.com", name: "Aki", picture: "p" });
     expect(updates.at(0)?.timeZone).toBe("America/Toronto");

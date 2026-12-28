@@ -106,9 +106,9 @@ export type TierSpec = {
    */
   defence?: number;
   /**
-   * A player whose style CHANGES during the game — the owner: "one that is totally
-   * randomly strong... each move we don't know if they will do a string of
-   * attacks or defense".
+   * A player whose style CHANGES during the game — one that is randomly strong, so
+   * that nobody knows on any move whether a string of attacks or of defence is
+   * coming.
    *
    * A list of `defence` weights it moves between, and `moodMoves` is how many
    * turns it holds one before taking the next. Runs rather than a coin flip at

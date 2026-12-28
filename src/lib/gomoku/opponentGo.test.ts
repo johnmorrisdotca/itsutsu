@@ -8,10 +8,10 @@ import type { Cell, GameState, Stone } from "./gomoku.types";
 /**
  * THE COMPUTER DOES NOT FILL ITS OWN GROUND AT GO.
  *
- * The owner, 2026-09-23, on 9x9: White covered nearly the whole board, filling
- * ground it had already walled in, instead of passing. A stone there changes
- * the area count by nothing, so it tied with passing and was chosen half the
- * time. It is not offered any more; with nothing useful left, the pass is.
+ * On 9x9, White once covered nearly the whole board, filling ground it had
+ * already walled in, instead of passing. A stone there changes the area count
+ * by nothing, so it tied with passing and was chosen half the time. It is not
+ * offered any more; with nothing useful left, the pass is.
  */
 
 function position(stones: [number, number, Stone][], toPlay: Stone, size = 5): GameState {

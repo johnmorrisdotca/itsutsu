@@ -13,10 +13,9 @@ import type { GameState } from "./gomoku.types";
 /*
  * STYLE IS NOT STRENGTH, AND THIS FILE EXISTS TO KEEP THEM APART.
  *
- * The owner, on why a roster of personalities is worth having: "in real life, you
- * can have a defensive mood, or style... and an attacking controlling style...
- * so we could have bots that are super good at defending the best defense...
- * and ones that are the most offensive best attack."
+ * Why a roster of personalities is worth having: in real life you can have a
+ * defensive mood or style, or an attacking, controlling one, so there are bots
+ * that are best at defence and others that are best at attack.
  *
  * The knob is one number — how much taking your point is worth against making
  * its own — and it costs nothing, because both halves were already being

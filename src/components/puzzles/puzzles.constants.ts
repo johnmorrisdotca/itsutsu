@@ -194,25 +194,25 @@ export const WORD_KEY =
 /**
  * THE GRID'S WIDTH: the column's, on a phone as on a desk, like every board. It
  * was capped on phones (17rem, 13.5rem for kana) so Enter stayed on one screen;
- * the owner, 2026-09-25, on an iPhone: "the board looks bad. Should fill screen
- * too like the other boards." The board comes first; the keys sit under it and the
- * page scrolls to them. Its letters are never selectable, nor are the keys under
- * it: a drag or a double-click there is play, not text to copy.
+ * which looked bad: it should fill the screen like the other boards. The board
+ * comes first; the keys sit under it and the page scrolls to them. Its letters are
+ * never selectable, nor are the keys under it: a drag or a double-click there is
+ * play, not text to copy.
  */
 export const WORD_GRID_BOX = "w-full select-none";
 
 /**
- * A LETTER'S SIZE IS ITS SQUARE'S. The owner, 2026-09-28, with a two-word game on
- * his iPhone: "the letters are too big or squares are too small" — the letters
- * were a fixed 20 pixels, and a Futago's squares had come down to fifteen. So
- * a letter or kana is drawn at `WORD_LETTER_OF_SQUARE` of its square's side,
- * read from the grid's own width (`cqw`, the grid being the letters'
- * container), and never larger than the 24 pixels a desk's board drew before —
- * so its box, the height a line of it takes included, sits inside its stone or
- * tile at every size. `e2e/gomoji-letters.spec.ts` measures it. That cap grows
- * with the board when the reader asks for a Large or Full one (`--board-grow`,
- * set by `BoardScale`; 1 everywhere else), so a bigger square gets a bigger
- * letter rather than the same 24 pixels.
+ * A LETTER'S SIZE IS ITS SQUARE'S. On an iPhone a two-word game once had letters
+ * too big for its squares: the letters were a fixed 20 pixels, and a Futago's
+ * squares had come down to fifteen. So a letter or kana is drawn at
+ * `WORD_LETTER_OF_SQUARE` of its square's side, read from the grid's own width
+ * (`cqw`, the grid being the letters' container), and never larger than the 24
+ * pixels a desk's board drew before — so its box, the height a line of it takes
+ * included, sits inside its stone or tile at every size.
+ * `e2e/gomoji-letters.spec.ts` measures it. That cap grows with the board when
+ * the reader asks for a Large or Full one (`--board-grow`, set by `BoardScale`; 1
+ * everywhere else), so a bigger square gets a bigger letter rather than the same
+ * 24 pixels.
  */
 export const WORD_LETTER_OF_SQUARE = 0.58;
 
@@ -298,9 +298,9 @@ export function tsunagiBoardLook(theme: BoardThemeTokens): TsunagiBoardLook {
 }
 
 /**
- * The largest a marble's number is written, as a share of the board's width: the owner, 2026-09-28, wanted a 16 on a 12×12
- * board to sit inside its marble as a 3 does on a 4×4, and a small board's big marble keeps its number at an ordinary
- * size rather than a poster's.
+ * The largest a marble's number is written, as a share of the board's width: a 16 on a 12×12 board sits inside its
+ * marble as a 3 does on a 4×4, and a small board's big marble keeps its number at an ordinary size rather than a
+ * poster's.
  */
 export const tsunagiLargestNumber = (side: number): number => side * 0.045;
 

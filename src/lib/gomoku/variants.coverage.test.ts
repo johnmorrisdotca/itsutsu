@@ -211,7 +211,7 @@ describe("every game is finished, not just playable", () => {
   });
 
   it("shows no more than eight games on any shelf", () => {
-    // The owner: "I want to have MAX 8 items per family". Guests count: they are on the shelf.
+    // At most 8 items per family. Guests count: they are on the shelf.
     for (const family of GAME_FAMILIES) {
       const shown = gamesShownIn(family).map((game) => game.variant);
       expect(shown.length, `${family.title} shows ${shown.length}: ${shown.join(", ")}`).toBeLessThanOrEqual(

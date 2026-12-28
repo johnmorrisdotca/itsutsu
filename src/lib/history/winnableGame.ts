@@ -6,11 +6,10 @@ import type { Said } from "@/lib/api/refusal.types";
 /**
  * Whether a game could be won at all, asked before it is written.
  *
- * The owner, after his winning move did nothing: "Should there not be checks when a
- * game starts about this sort of thing? seems buggy." He is right, and the
- * check belongs here rather than in each route. A rematch stored a
- * three-by-three board that needed FIVE in a row — unwinnable, and nothing
- * objected, so it was played for six moves before anybody could tell.
+ * Checked when a game starts, so that a winning move cannot do nothing. The check
+ * belongs here rather than in each route. A rematch stored a three-by-three board
+ * that needed FIVE in a row — unwinnable, and nothing objected, so it was played
+ * for six moves before anybody could tell.
  *
  * The rule this repo already has covers it: a guard that cannot answer must
  * not answer quietly. A game nobody can win is exactly that — it plays, it

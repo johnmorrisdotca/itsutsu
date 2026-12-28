@@ -140,9 +140,10 @@ export const MOVE_COPY = {
 } as const;
 
 /**
- * STONES, in the plain English of the glossary (`docs/plans/plain-english/GLOSSARY.md`): one word for the marble, "Stone", and "Stones left" for how many more
- * may be laid. The owner, who asked for them: "a helper to let you know that a given path is exhausted/useless/dead end... it has to be a carefully placed item that
- * you must lay adjacent to your existing path." So the words say where one goes (beside the line), and that it is a helper and not a pen.
+ * STONES, in the plain English of the glossary (`docs/plans/plain-english/GLOSSARY.md`): one word for the marble,
+ * "Stone", and "Stones left" for how many more may be laid. Stones are a helper for marking a path as a dead end, each
+ * laid next to your existing path. So the words say where one goes (beside the line), and that it is a helper and not a
+ * pen.
  */
 export const STONE_COPY = {
   press: "Stone",

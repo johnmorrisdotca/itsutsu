@@ -1,9 +1,8 @@
 /**
  * A GAME PROPOSED TO A PERSON IS AN OFFER UNTIL THEY ACCEPT IT.
  *
- * The owner, about a game forked out of a position — "PLAY FROM MOVE 26" — where
- * the other player is handed a board they never agreed to: "the opponent
- * should get the option to refuse the game… no penalties for refusing."
+ * A game forked out of a position hands the other player a board they never
+ * agreed to, so they may refuse it, with no penalty.
  *
  * A challenge, a rematch and a fork against a known person are ONE case in
  * the creation route: all three bind the other seat at the moment the row is

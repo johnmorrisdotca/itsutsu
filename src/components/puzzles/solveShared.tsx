@@ -85,13 +85,11 @@ export function useSolve(
   const router = useRouter();
   const say = usePageTranslations();
   /*
-   * A RUN OPENED WHERE IT WAS LEFT is running the moment it opens, with its
-   * time so far carried in. It used to open covered and paused, waiting for a
-   * Resume; the owner, 2026-09-25, having pressed Continue in My games: "why is the
-   * Game paused??? The fact we just clicked to enter the game should mean it's
-   * Resumed, no?" Continue is the resume. This page is only ever drawn in the
-   * browser (`PuzzlePlayClient`, `ssr: false`), so reading the clock here
-   * cannot differ between a server and a browser.
+   * A RUN OPENED WHERE IT WAS LEFT is running the moment it opens, with its time so
+   * far carried in. It used to open covered and paused, waiting for a Resume; but
+   * clicking to enter a game means it is resumed. Continue is the resume. This page
+   * is only ever drawn in the browser (`PuzzlePlayClient`, `ssr: false`), so
+   * reading the clock here cannot differ between a server and a browser.
    */
   const [carriedMs] = useState(keeping.resumed?.elapsedMs ?? 0);
   /* In a race the clock is the server's, started at Start; here it is read from then rather than from the first entry. */

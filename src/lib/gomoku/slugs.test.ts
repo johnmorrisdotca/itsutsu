@@ -127,10 +127,10 @@ describe("the way to the setup screen", () => {
   });
 
   /*
-   * A REMATCH LEAVES THE GAME OUT OF THE PATH ON PURPOSE. /games/new is where
-   * the game is still a choice, which is the whole of the owner's "I want to play
-   * Bob at Reversi, but I want to try that variant" — a rematch that locked the
-   * game because its address named one could not offer that.
+   * A REMATCH LEAVES THE GAME OUT OF THE PATH ON PURPOSE. /games/new is where the
+   * game is still a choice, which is so that you can play the same person at
+   * Reversi but try a variant — a rematch that locked the game because its
+   * address named one could not offer that.
    */
   it("leaves a rematch's game out of the path, so the game can still be changed", () => {
     expect(setUpLink({ rematch: "g1" })).toBe("/games/new?rematch=g1");

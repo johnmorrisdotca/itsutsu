@@ -394,15 +394,10 @@ export function PuzzleSetUp({
       </SetUpSection>
 
       {/*
-        TWO BIG BUTTONS, AND NOTHING TO READ. The owner, 2026-09-25, at the two
-        buttons this had — "Solve a 10×10…" and, under a heading of its own
-        with a paragraph, "Race a friend at 10×10": "Confused: are both these
-        buttons just a Play button?… should be Play Alone and Play a Friend…
-        we waste so much space with text… these buttons could be side by side
-        or above one another. big buttons". Both start the puzzle; the button
-        is the choice of who you play. Then, the same day, at a game's set-up
-        saying Begin beside these: "it should always be PLAY and START" — so
-        they read Start alone and Start with a friend (`startPress`).
+        TWO BIG BUTTONS, AND NOTHING TO READ. The two are Play Alone and Play a
+        Friend, without the space text wastes. Both start the puzzle; the button
+        is the choice of who you play. A game's set-up always says Play and
+        Start, so they read Start alone and Start with a friend (`startPress`).
       */}
       <div className={SET_UP_PLAY_COLUMN} data-testid="puzzle-play-buttons">
         <Link

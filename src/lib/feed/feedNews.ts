@@ -140,9 +140,8 @@ export function openingDay(added: Readonly<Record<string, string>>): string | nu
 }
 
 /**
- * THE GAMES THAT ARRIVED, ONE LINE A DAY. The owner, 2026-09-26: "one message per
- * day for games... so sometimes we announce multi games per day in one
- * message."
+ * THE GAMES THAT ARRIVED, ONE LINE A DAY. One message a day, which sometimes
+ * announces several games.
  *
  * Dated at noon UTC on its day, which is that same day in every zone from
  * eleven hours behind to eleven ahead, so the line sits under the day it names.

@@ -155,7 +155,7 @@ describe("Japanese a machine wrote", () => {
     }
   });
 
-  /* The owner, 2026-10-06 (TERMS.md): the computer is コンピュータ, one word, in every phrase. */
+  /* Per TERMS.md, the computer is コンピュータ, one word, in every phrase. */
   it("says a computer as コンピュータ, never コンピューター", () => {
     for (const key of drafted) expect(japanese.drafted[key]?.text ?? "", key).not.toMatch(/コンピューター/);
   });

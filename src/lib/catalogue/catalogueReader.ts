@@ -4,13 +4,12 @@ import type { CatalogueStats, GameStats, TopPlayerShown } from "./catalogue.type
  * WHAT A READER WITH NO SESSION IS SHOWN OF THE CATALOGUE'S FIGURES — THE ONE
  * PLACE IT IS DECIDED.
  *
- * The owner's rule for strangers is "browse the site, the games, the rules etc...
- * see some stuff", and his rule for the open pages is that they name nobody:
- * he took his twelve-year-old's surname off every list, and
- * `e2e/gate.spec.ts` ("and show nothing anybody wrote, which is what open
- * means here") fails when /games carries a `/players/` link or a player's
- * name to a reader with no session. The figures are one thing and the people
- * are another, so a stranger gets every figure and none of the names.
+ * Strangers may browse the site, the games and the rules, and the open pages name
+ * nobody: a child's surname is on no list, and `e2e/gate.spec.ts` ("and show
+ * nothing anybody wrote, which is what open means here") fails when /games
+ * carries a `/players/` link or a player's name to a reader with no session. The
+ * figures are one thing and the people are another, so a stranger gets every
+ * figure and none of the names.
  *
  * What stays, and why each is safe:
  *

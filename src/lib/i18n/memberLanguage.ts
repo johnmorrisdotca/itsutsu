@@ -10,9 +10,9 @@ import { languageAsPreferences, languageFrom } from "./languagePreference";
 /**
  * The language on a member's account, and the one place a choice is kept.
  *
- * The owner: "I think language is another cross device thing." So it is kept where
- * the players filter is kept — the preferences registry, one JSON column on
- * the member — and read back on every device that signs in.
+ * Language is a cross-device choice. So it is kept where the players filter is
+ * kept — the preferences registry, one JSON column on the member — and read back
+ * on every device that signs in.
  *
  * NO QUERY OF ITS OWN, AND NO NEW ONE ON ANY PAGE. Both halves ride the
  * signed-in member's row, the single row every server-rendered page already

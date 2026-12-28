@@ -224,9 +224,9 @@ export const CARD_GAME_DISPLAY: Record<CardGameKind, VariantCopy> = {
       "Always two players: one person against the computer, or two people turning cards on one device. Choose how many turns the game may last: 50 for a quick one, 100 for the usual game, 200 for a long one, or 1000 to play it out. When the turns run out, the player holding more cards wins.",
   },
   /*
-   * STACK UP, 2026-11-02. The owner: a card game "in the manner of Skip-Bo", with our own name and
-   * art. The rules are Toranpu's (its own 162-card deck of 1 to 12 and wilds, four building
-   * piles, a stock pile and four discard piles each, a stalemate ending so a game can end).
+   * STACK UP, 2026-11-02. A card game in the manner of Skip-Bo, with our own name and art. The
+   * rules are Toranpu's (its own 162-card deck of 1 to 12 and wilds, four building piles, a stock
+   * pile and four discard piles each, a stalemate ending so a game can end).
    */
   stackUp: {
     label: "Stack Up",

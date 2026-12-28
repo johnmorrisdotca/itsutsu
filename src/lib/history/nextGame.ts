@@ -36,9 +36,9 @@ export function nextWaiting<T extends Waiting & { game: { id: string; variant?: 
   yourMove: readonly T[],
   exclude?: string,
   /**
-   * The same game only, Pente to Pente — the owner's "next SIMILAR game", which is
-   * what makes a session of twelve boards bearable: one set of rules in your
-   * head at a time. Undefined asks for the next waiting game of any kind.
+   * The same game only, Pente to Pente — the next similar game, which is what
+   * makes a session of twelve boards bearable: one set of rules in your head at a
+   * time. Undefined asks for the next waiting game of any kind.
    */
   sameAs?: string,
 ): T | null {
@@ -87,9 +87,9 @@ export function carriesOnwardFrom(
 /**
  * Whether this player is moved on at all, rather than left where they are.
  *
- * The owner asked for the advance to be the default and to be refusable: "players
- * should NEVER have to hunt for the game that is waiting for a move... unless
- * they choose an option in the settings."
+ * The advance is the default and can be turned off: players never have to hunt
+ * for the game that is waiting for a move, unless they choose that in the
+ * settings.
  *
  * THE SETTINGS NOW EXIST, and this reads them. It used to answer true for
  * everybody, with a note saying the opt-out was waiting on a preferences

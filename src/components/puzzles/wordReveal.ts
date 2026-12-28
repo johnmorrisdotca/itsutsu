@@ -3,10 +3,9 @@ import { useState } from "react";
 import type { CSSProperties } from "react";
 
 /**
- * A REPLAY THAT STEPS BY WORD LETS THE WORD'S LETTERS ARRIVE, quickly. The owner,
- * 2026-10-02: when a step reveals a whole word, "quickly animate each of the N
- * letters… quite fast", since the reader is scrubbing through many words, and
- * "going forwards vs backwards would reverse the animations too".
+ * A REPLAY THAT STEPS BY WORD LETS THE WORD'S LETTERS ARRIVE, quickly. When a
+ * step reveals a whole word, each letter animates quickly, since the reader is
+ * scrubbing through many words, and going backwards reverses the animation.
  *
  * One helper for every replay that steps by word (`WordReplay` is the one
  * today): `useStepMotion` says which way the last move went, and `revealAttrs`
