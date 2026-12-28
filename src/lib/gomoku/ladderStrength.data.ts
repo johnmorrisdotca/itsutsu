@@ -20,7 +20,7 @@ export const LADDER_STRENGTH: LadderStrengthTable = {
     "gamesPerPairing": 20,
     "nodesPerMove": 4000,
     "measuredOn": "2026-09-26",
-    "fingerprint": "f56f50aca1256218",
+    "fingerprint": "7603ccd839a46971",
     "tiers": [
       "razryad",
       "kyu",
@@ -107,7 +107,7 @@ export const LADDER_STRENGTH: LadderStrengthTable = {
     "gamesPerPairing": 20,
     "nodesPerMove": 4000,
     "measuredOn": "2026-09-26",
-    "fingerprint": "f56f50aca1256218",
+    "fingerprint": "7603ccd839a46971",
     "tiers": [
       "razryad",
       "kyu",
@@ -194,7 +194,7 @@ export const LADDER_STRENGTH: LadderStrengthTable = {
     "gamesPerPairing": 20,
     "nodesPerMove": 4000,
     "measuredOn": "2026-09-26",
-    "fingerprint": "f56f50aca1256218",
+    "fingerprint": "7603ccd839a46971",
     "tiers": [
       "razryad",
       "kyu",
@@ -281,7 +281,7 @@ export const LADDER_STRENGTH: LadderStrengthTable = {
     "gamesPerPairing": 20,
     "nodesPerMove": 4000,
     "measuredOn": "2026-09-26",
-    "fingerprint": "f56f50aca1256218",
+    "fingerprint": "7603ccd839a46971",
     "tiers": [
       "razryad",
       "kyu",
@@ -368,7 +368,7 @@ export const LADDER_STRENGTH: LadderStrengthTable = {
     "gamesPerPairing": 20,
     "nodesPerMove": 4000,
     "measuredOn": "2026-09-26",
-    "fingerprint": "f56f50aca1256218",
+    "fingerprint": "7603ccd839a46971",
     "tiers": [
       "razryad",
       "kyu",
@@ -455,7 +455,7 @@ export const LADDER_STRENGTH: LadderStrengthTable = {
     "gamesPerPairing": 20,
     "nodesPerMove": 4000,
     "measuredOn": "2026-09-26",
-    "fingerprint": "f56f50aca1256218",
+    "fingerprint": "7603ccd839a46971",
     "tiers": [
       "razryad",
       "kyu",
@@ -542,7 +542,7 @@ export const LADDER_STRENGTH: LadderStrengthTable = {
     "gamesPerPairing": 20,
     "nodesPerMove": 4000,
     "measuredOn": "2026-09-26",
-    "fingerprint": "f56f50aca1256218",
+    "fingerprint": "7603ccd839a46971",
     "tiers": [
       "razryad",
       "kyu",
@@ -629,7 +629,7 @@ export const LADDER_STRENGTH: LadderStrengthTable = {
     "gamesPerPairing": 20,
     "nodesPerMove": 4000,
     "measuredOn": "2026-09-26",
-    "fingerprint": "f56f50aca1256218",
+    "fingerprint": "7603ccd839a46971",
     "tiers": [
       "razryad",
       "kyu",
@@ -716,7 +716,7 @@ export const LADDER_STRENGTH: LadderStrengthTable = {
     "gamesPerPairing": 20,
     "nodesPerMove": 4000,
     "measuredOn": "2026-09-26",
-    "fingerprint": "f56f50aca1256218",
+    "fingerprint": "7603ccd839a46971",
     "tiers": [
       "razryad",
       "kyu",
@@ -803,7 +803,7 @@ export const LADDER_STRENGTH: LadderStrengthTable = {
     "gamesPerPairing": 20,
     "nodesPerMove": 4000,
     "measuredOn": "2026-09-26",
-    "fingerprint": "f56f50aca1256218",
+    "fingerprint": "7603ccd839a46971",
     "tiers": [
       "razryad",
       "kyu",
@@ -890,7 +890,7 @@ export const LADDER_STRENGTH: LadderStrengthTable = {
     "gamesPerPairing": 20,
     "nodesPerMove": 4000,
     "measuredOn": "2026-09-26",
-    "fingerprint": "f56f50aca1256218",
+    "fingerprint": "7603ccd839a46971",
     "tiers": [
       "razryad",
       "kyu",
@@ -977,7 +977,7 @@ export const LADDER_STRENGTH: LadderStrengthTable = {
     "gamesPerPairing": 20,
     "nodesPerMove": 4000,
     "measuredOn": "2026-09-26",
-    "fingerprint": "f56f50aca1256218",
+    "fingerprint": "7603ccd839a46971",
     "tiers": [
       "razryad",
       "kyu",
@@ -1064,7 +1064,7 @@ export const LADDER_STRENGTH: LadderStrengthTable = {
     "gamesPerPairing": 20,
     "nodesPerMove": 4000,
     "measuredOn": "2026-09-26",
-    "fingerprint": "f56f50aca1256218",
+    "fingerprint": "7603ccd839a46971",
     "tiers": [
       "razryad",
       "kyu",
@@ -1151,7 +1151,7 @@ export const LADDER_STRENGTH: LadderStrengthTable = {
     "gamesPerPairing": 20,
     "nodesPerMove": 4000,
     "measuredOn": "2026-09-26",
-    "fingerprint": "f56f50aca1256218",
+    "fingerprint": "7603ccd839a46971",
     "tiers": [
       "razryad",
       "kyu",
