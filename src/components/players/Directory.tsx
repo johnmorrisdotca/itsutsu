@@ -181,10 +181,8 @@ function directoryRow(
      * since the badge, so the column costs no read at all.
      *
      * `levelShown` and `xpShown` decide together, and anyone with nought is
-     * Level 1 with a total of 0: the owner's "Everyone is level 1 if 0xp." — and
-     * everyone includes the programs, since he said so looking at a list that
-     * dashed them: "i still don't see Levels for all equally and bots don't
-     * have XP". Said once in `levelShown.ts` rather than here.
+     * Level 1 with a total of 0: and everyone includes the programs, so no list
+     * dashes them. Said once in `levelShown.ts` rather than here.
      */
     level: levelShown(entry),
     xp: xpShown(entry),

@@ -88,13 +88,12 @@ function RatingCell({ rating, say }: { rating: ShownRating | null; say: Say }) {
 /**
  * WHAT THIS MEMBER HAS EARNED, LEADING TO THE BOARD THAT RANKS IT.
  *
- * The owner asked for this by name: *"I love our leaderboard that have your win loss
- * tie record should also show your experience points and site level."* The LEVEL
- * was already here — a compact badge in the subject cell, beside the name, since
- * 0.166.0 — and the TOTAL is this column. Two halves of one standing, and they
- * are drawn in two places for a reason `RecordTable`'s head sets out: a level is
- * part of how the site refers to a person, and a total is a figure compared down
- * a column, added up and sorted by.
+ * A leaderboard with a win, loss and tie record shows experience points and site
+ * level too. The LEVEL was already here — a compact badge in the subject cell,
+ * beside the name, since 0.166.0 — and the TOTAL is this column. Two halves of one
+ * standing, and they are drawn in two places for a reason `RecordTable`'s head sets
+ * out: a level is part of how the site refers to a person, and a total is a figure
+ * compared down a column, added up and sorted by.
  *
  * ─────────────────────────────────────────────────────────────────────────
  * WHERE THE NUMBER LEADS, AND WHY IT IS THE SAME PLACE EVERYWHERE
@@ -125,9 +124,9 @@ function RatingCell({ rating, say }: { rating: ShownRating | null; say: Say }) {
  * ─────────────────────────────────────────────────────────────────────────
  *
  * A person who has earned nothing prints `0`, and it links like any other total:
- * the owner settled that nought is level 1, and a `0` in a column of tabular figures
- * is a fact about them where an em dash would read as "not known" — which is
- * what a dash means in the rating and streak cells of the very same row.
+ * nought is level 1, and a `0` in a column of tabular figures is a fact about them
+ * where an em dash would read as "not known" — which is what a dash means in the
+ * rating and streak cells of the very same row.
  *
  * `null` is the other thing entirely, and on this column it has two causes. The
  * usual one is a PROGRAM, which `awardXp` refuses by name and which therefore
@@ -139,13 +138,12 @@ function RatingCell({ rating, say }: { rating: ShownRating | null; say: Say }) {
  * unexplained blank beside Meijin's two hundred games reads as a bug, and this
  * one is an answer.
  *
- * THE TABLES OF PROGRAMS KEEP THE COLUMN, DASHES AND ALL. They switched it off
- * for a while on the argument that a column of dashes says nothing — and the owner
- * answered that argument when he asked for XP on every stats table and said
- * what a program's cell should read: "–", never 0 and never "Lv 1". A dash says
- * nothing is there, where a 0 would claim a fact; and a table of programs that
- * carries the same columns as the table of people beside it is one table, which
- * is the whole reason `RecordTable` exists.
+ * THE TABLES OF PROGRAMS KEEP THE COLUMN, DASHES AND ALL. They switched it off for
+ * a while on the argument that a column of dashes says nothing — but every stats
+ * table carries XP, and a program's cell reads "–", never 0 and never "Lv 1". A
+ * dash says nothing is there, where a 0 would claim a fact; and a table of
+ * programs that carries the same columns as the table of people beside it is one
+ * table, which is the whole reason `RecordTable` exists.
  */
 export function XpCell({ say, xp, blankBecause }: { say: Say; xp: number | null; blankBecause?: PhraseKey }) {
   if (xp === null) {
@@ -245,10 +243,8 @@ export function trailingHeadings({
       ) : null}
       {columns.xp !== false ? (
         /*
-         * DIRECTLY AFTER RATING, which is where the owner put it: "display directly
-         * after the Played column... never mind after the Rating column for
-         * now." It sat after Tier for two releases; the head of `RecordTable.tsx`
-         * has the order and the argument.
+         * DIRECTLY AFTER RATING, which is its place. It sat after Tier for two
+         * releases; the head of `RecordTable.tsx` has the order and the argument.
          *
          * "XP" and not "XP 経験", which every other heading on this table would
          * also have to grow for the pairing to read as the site's rather than as

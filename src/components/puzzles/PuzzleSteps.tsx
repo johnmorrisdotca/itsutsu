@@ -28,12 +28,10 @@ function findChange<V>(before: readonly V[], after: readonly V[]): { index: numb
 /**
  * THE SCRUBBER UNDER A PUZZLE'S BOARD, AND ITS STEPS FOLDED BELOW IT.
  *
- * Full width of the board, the controls under it (`ReplayScrubber`, the one
- * every replay on the site uses), and the list of entries shut until opened —
- * the owner, 2026-09-25: "full board width. controls below it. Hidden move list that
- * can reveal when opened. keep the page simple and as minimal as possible."
- * Drawn from the start, the same height throughout, so nothing moves when the
- * first entry is made.
+ * Full width of the board, the controls under it (`ReplayScrubber`, the one every
+ * replay on the site uses), and the list of entries shut until opened, keeping the
+ * page as simple and minimal as possible. Drawn from the start, the same height
+ * throughout, so nothing moves when the first entry is made.
  */
 export function PuzzleSteps<V>({
   steps,

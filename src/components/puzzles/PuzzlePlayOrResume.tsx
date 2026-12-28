@@ -11,12 +11,11 @@ import { latestRunOf } from "@/lib/puzzles/server/puzzleRuns";
  * already has one going, with a New game under it that says the one in
  * progress stays where it is (`GameInProgressOffer`, the same for every game).
  *
- * The owner, 2026-09-25: "If the user clicks away, and views this page, should be
- * RESUME, since they have already started a game." It opens the grid they
- * left, where it was left (the same address My games' Continue uses), and
- * reads Continue: Resume is the word for un-pausing a clock. New game starts
- * another and leaves that one in My games. Read at request time, in its own
- * Suspense section with the plain Play as its fallback, so the page's shell
+ * Somebody who has started a game and clicked away is offered it again. It opens
+ * the grid they left, where it was left (the same address My games' Continue
+ * uses), and reads Continue: Resume is the word for un-pausing a clock. New game
+ * starts another and leaves that one in My games. Read at request time, in its
+ * own Suspense section with the plain Play as its fallback, so the page's shell
  * stays prerendered and a stranger's view costs no read.
  */
 export async function PuzzlePlayOrResume({ kind }: { kind: PuzzleKind }) {

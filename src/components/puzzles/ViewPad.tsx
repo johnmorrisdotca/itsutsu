@@ -32,19 +32,19 @@ export type PadKey = "in" | "out" | "up" | "down" | "left" | "right";
  * the whole again; `fitted` says whether it is showing now. `testId` names the
  * game: `<testId>-fit`, `<testId>-pad`, `<testId>-pad-in` and so on.
  *
- * THE ARROWS ARE OUT OF SIGHT until asked for. The owner, 2026-09-28: a phone is
- * dragged and pinched and a desk has a mouse and a wheel, so the pad is "really
- * minimal use case" and should be "out of sight by default". Arrows, beside
- * Fit, shows and hides it, and this browser remembers which (`ARROWS_KEPT`).
+ * THE ARROWS ARE OUT OF SIGHT until asked for. A phone is dragged and pinched
+ * and a desk has a mouse and a wheel, so the pad is a minimal use and is out of
+ * sight by default. Arrows, beside Fit, shows and hides it, and this browser
+ * remembers which (`ARROWS_KEPT`).
  *
  * Over the box's corner, where Kumimoji has empty table to spare; or `inline`,
  * a row of its own under the box, where a Tsunagi board fills its box to the
  * edge and a pad over it would cover cells a line has to be drawn through.
  *
  * TURN, in the corner beside them where a board can be turned (`onTurn`,
- * Kumimoji's table: the owner, 2026-09-28, turning the table with every tile kept
- * upright). It is a way of looking, like Fit and the arrows, so it sits with
- * them, over table already given to them, and nothing under the box moves.
+ * Kumimoji's table: turning the table with every tile kept upright). It is a way
+ * of looking, like Fit and the arrows, so it sits with them, over table already
+ * given to them, and nothing under the box moves.
  */
 export function ViewPad({
   fitted,

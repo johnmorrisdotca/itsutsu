@@ -146,10 +146,9 @@ export async function ComputerPlayers({ entries }: { entries: DirectoryEntry[] }
        * program stands where its total puts it, Level 1 at nought like anyone:
        * this table used to draw a dash and no badge for every program, on a
        * reading of "Everyone is level 1 if 0xp." as "everyone who is a person",
-       * and the owner has since said the opposite — "i still don't see Levels for
-       * all equally and bots don't have XP". A program earns from its games
-       * under the same rules as a person, and the split of what only a person
-       * can earn is XP_PEOPLE_ONLY, stated in the catalogue.
+       * which is wrong: levels are for all equally, bots included. A program
+       * earns from its games under the same rules as a person, and the split of
+       * what only a person can earn is XP_PEOPLE_ONLY, stated in the catalogue.
        */
       level: levelShown(entry),
       xp: xpShown(entry),

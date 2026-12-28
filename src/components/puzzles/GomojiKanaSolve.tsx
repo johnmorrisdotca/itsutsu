@@ -192,10 +192,10 @@ export function GomojiKanaSolve({
     [closed],
   );
   /*
-   * The first kana typed starts the clock, on the keys under the board as on
-   * a desk's keyboard. It started at the first guess sent, so on a phone a
-   * player typing their first word watched 0:00 and a Pause they could not
-   * press — the owner, 2026-09-25: "clock doesn't start on iPhone with keyboard use."
+   * The first kana typed starts the clock, on the keys under the board as on a desk's
+   * keyboard. It started at the first guess sent, so on a phone a player typing their
+   * first word watched 0:00 and a Pause they could not press — as if the clock did
+   * not start from an iPhone's keyboard.
    */
   const kana = useCallback(
     (typed: string) => {

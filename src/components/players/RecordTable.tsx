@@ -82,18 +82,17 @@ import { TABLE_SCROLL } from "@/components/ui/ui.constants";
  *   ordering that is the same sentence on every page — and it is what settles
  *   the disagreement, since the ladder had rating second and the members list
  *   had it seventh.
- * - **XP DIRECTLY AFTER RATING**, because the owner put it there — "display
- *   directly after the Played column... never mind after the Rating column for
- *   now" — and because it is the site's other conclusion. Everything to the
- *   left of the rating is what happened at the board and the rating is what the
- *   site concluded from it; experience is what the site has recorded of the
- *   whole membership — games, yes, but also turning up, filling in a profile,
- *   making a buddy. It cannot sit among the game figures without reading as one
- *   of them, and it cannot come before the rating without putting the site's
- *   smaller conclusion in front of its main one. It sat after Tier for two
- *   releases, on the argument that Tier belongs against the rating it
- *   qualifies; the owner's placement wins, and the two conclusions now stand
- *   together with the rating's caveat one column further on.
+ * - **XP DIRECTLY AFTER RATING**, where it shows directly after Rating, because
+ * it is the site's other conclusion. Everything to the left of the rating is
+ * what happened at the board and the rating is what the site concluded from it;
+ * experience is what the site has recorded of the whole membership — games,
+ * yes, but also turning up, filling in a profile, making a buddy. It cannot sit
+ * among the game figures without reading as one of them, and it cannot come
+ * before the rating without putting the site's smaller conclusion in front of
+ * its main one. It sat after Tier for two releases, on the argument that Tier
+ * belongs against the rating it qualifies; the placement after Rating wins, and
+ * the two conclusions now stand together with the rating's caveat one column
+ * further on.
  * - **TIER after them**, because it says how much that rating can be trusted.
  *   One column away from the rating is still beside it: on most tables of
  *   people the two are read together, and on the tables that carry no tier the
@@ -105,10 +104,9 @@ import { TABLE_SCROLL } from "@/components/ui/ui.constants";
  * THE LEVEL IS A MARK IN THE SUBJECT CELL; THE XP TOTAL IS A COLUMN
  * ─────────────────────────────────────────────────────────────────────────
  *
- * The owner asked for both by name — *"I love our leaderboard that have your win loss
- * tie record should also show your experience points and site level"* — and they
- * are drawn in two different places, which is the decision this section is here
- * to argue rather than an inconsistency.
+ * Leaderboards with a win, loss and tie record show experience points and site level
+ * too, and they are drawn in two different places, which is the decision this section
+ * is here to argue rather than an inconsistency.
  *
  * A member's LEVEL goes beside their NAME, in the cell the name is already in, as
  * `LevelName`'s compact badge. A level is not a figure compared DOWN a column the

@@ -49,11 +49,10 @@ export { playedScopeNote } from "./recordScopeWords";
  * A page may add a column of its own on either side; what it may not do is
  * spell these ones differently.
  *
- * Every one of these numbers is a way into the games it counted — the owner's rule,
- * stated twice: "if you see a W/L/T record, each number you see should be
- * clickable". Doing it here rather than in each table is the whole reason this
- * module was worth writing: one change, and the directory, the ladder, the
- * standings and a player's own page all obey it at once.
+ * Every one of these numbers is a way into the games it counted — every number in a
+ * W/L/T record is clickable. Doing it here rather than in each table is the whole
+ * reason this module was worth writing: one change, and the directory, the ladder,
+ * the standings and a player's own page all obey it at once.
  */
 
 /** The four counts as links, in one place, so no table invents its own. */

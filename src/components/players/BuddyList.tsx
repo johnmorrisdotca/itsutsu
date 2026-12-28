@@ -24,10 +24,9 @@ import { gamesWithEach } from "@/lib/social/buddyGames";
  * every other list of people on this site lives, and the account screen points at
  * it rather than drawing a second copy that would drift.
  *
- * TWO CLICKS TO A BOARD, which is the rule this page was built under — the owner,
- * the same day: "no game or process should take 3 screens/clicks." Press the
- * offer beside a name and the set-up screen arrives already against them;
- * press Begin and you are playing. Nothing between.
+ * TWO CLICKS TO A BOARD, because no game or process should take three screens or
+ * clicks. Press the offer beside a name and the set-up screen arrives already
+ * against them; press Begin and you are playing. Nothing between.
  *
  * AND IT SAYS WHAT IS ALREADY GOING. A buddy list that only offered NEW games
  * would be the one list on the site that hides what you have with somebody —
@@ -67,8 +66,8 @@ export async function BuddyList({ memberId }: { memberId: string }) {
     <div className="flex flex-col gap-3" data-testid="buddy-list">
       <p className="text-sm text-muted">{say("players.buddyCount", { ...countValues(say.locale, buddies.length) })}</p>
       {/*
-        The table's size and the table's name: the owner, 2026-09-26, "Buddies has
-        totally different name formatting. Larger font and no flags etc..."
+        The table's size and the table's name: names are formatted here as on
+        every other table, flags and all.
       */}
       <ul className="flex flex-col text-sm">
         {buddies.map((buddy) => {

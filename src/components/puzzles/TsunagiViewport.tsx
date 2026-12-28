@@ -58,16 +58,16 @@ export type PinFrame = { left: number; top: number; side: number; width: number;
 export type Pinned = { inset: number; render: (frame: PinFrame) => ReactNode };
 
 /**
- * A BIG TSUNAGI BOARD, LOOKED AT THROUGH A BOX. The owner, 2026-09-26: boards bigger
- * than a phone comfortably shows, "never page scrolling while dragging: use the
- * zoom and pan pad and Fit that Kumimoji has, and nudge the view when a line is
- * dragged near its edge." From `TSUNAGI_ZOOM_FROM` up, the board is drawn up to
- * three times the box's width and looked at through it: Kumimoji's pad and Fit
- * (`ViewPad`), the wheel zooming about the pointer and never the page, and a
- * line dragged to within `EDGE` of the box's side moving the view that way — the
- * line then carries on under the finger, as though the finger had moved. The
- * board is drawn at the size it is shown, not stretched, so its lines stay
- * crisp. Below 10×10 this is the board alone, as it always was.
+ * A BIG TSUNAGI BOARD, LOOKED AT THROUGH A BOX. For boards bigger than a phone
+ * comfortably shows. The page never scrolls while dragging; there is Kumimoji's zoom
+ * and pan pad and Fit; and a line dragged near the edge nudges the view. From
+ * `TSUNAGI_ZOOM_FROM` up, the board is drawn up to three times the box's width and
+ * looked at through it: Kumimoji's pad and Fit (`ViewPad`), the wheel zooming about
+ * the pointer and never the page, and a line dragged to within `EDGE` of the box's
+ * side moving the view that way — the line then carries on under the finger, as
+ * though the finger had moved. The board is drawn at the size it is shown, not
+ * stretched, so its lines stay crisp. Below 10×10 this is the board alone, as it
+ * always was.
  *
  * TWO FINGERS MOVE THE VIEW (2026-10-05, the 20×20 to 30×30 boards): a second finger down on a touch screen
  * ends any line being drawn, as a lift does, and the two fingers together pinch the board's zoom and drag it,

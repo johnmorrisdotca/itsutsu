@@ -17,12 +17,10 @@ import type { TsunagiFill, TsunagiMarks } from "./puzzles.constants";
 import { TsunagiGrid } from "./TsunagiGrid";
 
 /**
- * THE CHOSEN LEVEL'S OWN BOARD, in the set-up's preview box. The owner, 2026-09-26:
- * "the board should be a preview that changes with each choice: the chosen
- * level's board drawn in the preview box" — the rule every set-up keeps, that a
- * preview is always a live one (`PuzzleBoardPreview`, `BoardPreview`), in the
- * one box (`SET_UP_PREVIEW_BOX`) so the page never moves when a level or a size
- * is chosen.
+ * THE CHOSEN LEVEL'S OWN BOARD, in the set-up's preview box. The preview changes
+ * with each choice, which is the rule every set-up keeps, that a preview is always
+ * a live one (`PuzzleBoardPreview`, `BoardPreview`), in the one box
+ * (`SET_UP_PREVIEW_BOX`) so the page never moves when a level or a size is chosen.
  *
  * The level is drawn as it will be played (`TsunagiGrid`, pressing nothing),
  * in the reader's board colour, marks and fill: its marbles, and whatever it

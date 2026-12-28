@@ -146,14 +146,13 @@ export function PuzzleSetUp({
   // Jirai's way to play is in the address until a seed says it, as Suido's kind of board is.
   const jiraiWay = kind === "jirai" ? jirai.variant : undefined;
   /*
-   * WHAT IS CHOSEN IS IN THE ADDRESS, so a reload opens on it. The owner,
-   * 2026-09-26: "selected Board Size is not preserved on reload" — the choice
-   * lived only in this component, and a reload began again at the default.
-   * The address already said what a set-up opens on (`puzzleAsked`); now each
-   * choice writes it back, with the browser's own `replaceState` — no request,
-   * no render on the server, and no new entry in the history for Back to walk
-   * through. The first render writes nothing: an address nobody changed stays
-   * as it was typed.
+   * WHAT IS CHOSEN IS IN THE ADDRESS, so a reload opens on it. The board size
+   * survives a reload. The choice once lived only in this component, and a
+   * reload began again at the default. The address already said what a set-up
+   * opens on (`puzzleAsked`); now each choice writes it back, with the
+   * browser's own `replaceState` — no request, no render on the server, and no
+   * new entry in the history for Back to walk through. The first render writes
+   * nothing: an address nobody changed stays as it was typed.
    */
   const shownSize = sized === undefined ? size : null;
   const query = puzzleQuery({ size: shownSize ?? spec.defaultSize, level, seed: null, checks, hints, strict, headStart: headStart && offersHeadStart(kind, level) && played === "find", words: count, dodge: dodging, backwards: turned, gameLength, language, doubleSet, diagonals, players, clock, bonus, pipes, squares, jirai: jiraiWay, anyDeal: kind === "solitaire" && anyDeal });
@@ -222,14 +221,11 @@ export function PuzzleSetUp({
         different height for every puzzle.
       */}
       {/*
-        OPTIONS ON THE LEFT, THE TWO PLAY BUTTONS BIG ON THE RIGHT, from a
-        tablet up; one column on a phone, the buttons under the options. The owner,
-        2026-09-25: "we have the 3 rows of options... and 2 rows of Play
-        buttons... and the RHS is empty. LHS could be options... and RHS could
-        be LARGER play buttons." Then, the same day, finding the buttons
-        centred in that column rather than starting at its top: "probably best
-        to always TOP ALIGN TOP RIGHT the PLAY buttons" — `SET_UP_PLAY_COLUMN`,
-        shared rather than a class typed here, so the alignment is decided once.
+        OPTIONS ON THE LEFT, THE TWO PLAY BUTTONS BIG ON THE RIGHT, from a tablet
+        up; one column on a phone, the buttons under the options. That fills the
+        right-hand side, and the Play buttons are always aligned to the top right:
+        `SET_UP_PLAY_COLUMN`, shared rather than a class typed here, so the
+        alignment is decided once.
       */}
       <div className={SET_UP_OPTIONS_AND_PLAY}>
       <SetUpSection title={say("pset.options")} kanji="設定" testId="puzzle-settings">
@@ -318,11 +314,10 @@ export function PuzzleSetUp({
           <HeadStartChips kind={kind} size={size} level={level} chosen={headStart} onChoose={setHeadStart} words={count} dodge={dodging} backwards={turned} />
         ) : null}
         {/*
-          HOW THE GRID IS DRAWN, chosen here as well as under the keyboard.
-          The owner, 2026-09-26: "where is the Reversi / Gomoku / Tiles options in
-          our Options (it's only currently in the actual Play page)?" The same
-          choice as the play page's (`useWordStyle`): it redraws the preview at
-          once and is kept on the account, so the game opens the way it was set.
+          HOW THE GRID IS DRAWN, chosen here as well as under the keyboard. The
+          same choice as the play page's (`useWordStyle`): it redraws the preview
+          at once and is kept on the account, so the game opens the way it was
+          set.
         */}
         {spec.wordGrid === undefined ? null : (
           <>

@@ -173,10 +173,9 @@ export async function PuzzleFrontDoor({ kind }: { kind: PuzzleKind }) {
 
           {/*
             KUMIMOJI SHOWS ITSELF: pictures of real play and a hand to try, in
-            the reader's browser. The owner, 2026-09-28: "update and improve the
-            landing page for the game… Provide screenshots and do some cool
-            things." Both are static or browser-only, so the page stays
-            prerendered and costs nothing per view.
+            the reader's browser. The landing page has screenshots and things to
+            try. Both are static or browser-only, so the page stays prerendered
+            and costs nothing per view.
           */}
           {kind === PUZZLE_KINDS.kumimoji ? (
             <>

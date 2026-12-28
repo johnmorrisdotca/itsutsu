@@ -153,10 +153,9 @@ function TsunagiSetUpFor({
   return (
     <section className="flex flex-col gap-5" data-testid="puzzle-set-up" data-kind="tsunagi" data-set={set} {...readyMark(hydrated)}>
       {/*
-        THE PREVIEW AND THE LEVEL PICKER, THE SIZES BESIDE THEM OR UNDER THEM. The owner, 2026-09-26: at
-        narrower desk widths the tiles ran off the right edge, "Bigger boards"
-        cut in half. The row wraps, so where the two do not fit side by side
-        the sizes go under the board, and their column never gives up width
+        THE PREVIEW AND THE LEVEL PICKER, THE SIZES BESIDE THEM OR UNDER THEM. At narrower desk widths
+        the tiles once ran off the right edge, "Bigger boards" cut in half. The row wraps, so where the
+        two do not fit side by side the sizes go under the board, and their column never gives up width
         it needs (`shrink-0`): nothing is ever clipped.
       */}
       <div className={`${PICK_BOARD_ROW} py-2 md:flex-wrap`}>

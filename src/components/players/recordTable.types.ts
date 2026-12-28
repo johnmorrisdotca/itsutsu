@@ -46,19 +46,18 @@ export type RecordColumns = {
    * What each person has earned on the site.
    *
    * ON BY DEFAULT, like `rating` and unlike `rank`, `tier` and `joined` — and it
-   * was off by default until the owner asked why some tables showed it and others
-   * did not: *"Make sure all STATS tables actually show the userXP in them
-   * too… This means everywhere in the site. why are some pages now showing
-   * it???"* A switch that is off unless somebody remembers it is exactly how
-   * one table came to have the column and the rest did not, three times over.
-   * So a table of PEOPLE gets the column without asking, and only a table whose
-   * rows are not people — a player's own by-game breakdown, a per-site total —
-   * switches it off, with `xp: false` and the reason beside it.
-   * `xpColumn.coverage.test.ts` holds every `xp: false` to that.
+   * was off by default which left some stats tables without XP when every one of
+   * them, everywhere on the site, should show it. A switch that is off unless
+   * somebody remembers it is exactly how one table came to have the column and
+   * the rest did not, three times over. So a table of PEOPLE gets the column
+   * without asking, and only a table whose rows are not people — a player's own
+   * by-game breakdown, a per-site total — switches it off, with `xp: false` and
+   * the reason beside it. `xpColumn.coverage.test.ts` holds every `xp: false` to
+   * that.
    *
-   * The tables of programs keep the column: every cell is a dash, and that is
-   * the answer the owner gave for a program — "–", never 0 and never "Lv 1" — on a
-   * table that otherwise reads exactly like the members list.
+   * The tables of programs keep the column: every cell is a dash, and that is the
+   * answer for a program — "–", never 0 and never "Lv 1" — on a table that
+   * otherwise reads exactly like the members list.
    */
   xp?: boolean;
   /**
@@ -143,9 +142,8 @@ export type RecordTableRow = {
    * folded name. It is drawn as a mark in the subject cell and NOT a column; the
    * head of `RecordTable.tsx` says why.
    *
-   * A PROGRAM HAS ONE LIKE ANYONE: it earns from its games under the same
-   * rules as a person and stands where its total puts it — the owner's "i still
-   * don't see Levels for all equally and bots don't have XP".
+   * A PROGRAM HAS ONE LIKE ANYONE: it earns from its games under the same rules
+   * as a person and stands where its total puts it.
    */
   level?: number | null;
   /**

@@ -9,13 +9,10 @@ import type { BoardThemeTokens } from "@/components/board/board.types";
  * A PUZZLE'S GRID ON A BOARD: the wood, the frame and the rim every game's
  * board has (`BoardFrame`), with the grid inside it on white paper.
  *
- * The owner, 2026-09-24: "the inside of the board could be white because it's a
- * place where people write. But the rest of the board should look like the
- * rest of the boards." Then, 2026-09-25, finding no row numbers or column
- * letters on Gomoji's board beside a real Gomoku board's: "Do this for all
- * the boards" — so every puzzle grid now carries the same coordinates a
- * game's board does (`BoardFrame`'s own drawing, never a second one), the
- * whole side lettered and numbered as the board itself is sized.
+ * The inside of a puzzle board is white, as a place to write, and the rest
+ * looks like the other boards. Every puzzle grid carries the same coordinates a
+ * game's board does (`BoardFrame`'s own drawing, never a second one), the whole
+ * side lettered and numbered as the board itself is sized.
  *
  * `theme` defaults to the reader's plain board wood: every puzzle but Gomoji
  * draws it that way. Gomoji reads the reader's own felt-or-wood choice

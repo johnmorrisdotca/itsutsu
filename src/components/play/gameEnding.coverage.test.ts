@@ -13,15 +13,11 @@ const GAME_ENDING_COPY = gameEndingCopy(translatorFor("en"));
  * EVERY GAME IN PROGRESS OFFERS THE SAME CONTROLS: Continue and New game on its
  * front door, Resign (or Give up) and New game under its board.
  *
- * The owner, 2026-10-02, at Tenka's front door, which showed a lone "Continue →",
- * and its table, where the only way to start over was a small button in a
- * corner: "Where is the option to start a new game, rather than Continue/
- * Resume? Where is the quit game or lose button, aka Resign? … We have to be
- * consistent for all games where there is an ongoing game. Right now it's
- * disparate/different per family and variant." Fourteen tables had fourteen
- * copies of a New game button and its question, a puzzle's door said Resume,
- * the patience games gave up without asking, and one table's Resign was called
- * Give up.
+ * Every game with one under way offers the same ways to start a new game and to
+ * quit or resign, across every family and variant. Fourteen tables had fourteen
+ * copies of a New game button and its question, a puzzle's door said Resume, the
+ * patience games gave up without asking, and one table's Resign was called Give
+ * up.
  *
  * A surface somebody plays on is found by what it does, the way
  * `idleWatch.coverage.test.ts` finds one: it asks "are you still there"

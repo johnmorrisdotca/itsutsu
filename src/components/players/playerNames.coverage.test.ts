@@ -8,11 +8,10 @@ import { code } from "@/components/games/sourceScan";
 /**
  * ONE WAY TO DRAW A PERSON'S NAME: `PlayerName`.
  *
- * The owner, 2026-09-25, at an XP board that named programs with no BOT mark while
- * the players page marked them, and Meijin unmarked on My games: "if it's a
- * bot, it NEEDS the bot tag after the name. seems like you're not using
- * Components to display a name. All names should be code reuse… the name
- * shows the name, flag, role, etc… we can't be inconsistent in pages."
+ * An XP board once named programs with no BOT mark while the players page marked
+ * them, and Meijin was unmarked on My games. Every bot needs the BOT tag after its
+ * name, and every name is shown by the shared components (name, flag, role and so
+ * on) so pages stay consistent.
  *
  * `PlayerName` draws the name, its link, the flag and the kind badge. So the
  * three pieces it is made of — the shortened name, the flag and the badge — are

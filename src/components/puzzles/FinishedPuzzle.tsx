@@ -68,10 +68,8 @@ const readOnly = true;
 
 /**
  * A FINISHED PUZZLE, REPLAYED AS IT WAS SOLVED, in a box that opens on its own
- * (`BoardFocus`). The owner, 2026-09-25: "Drilldown into solved puzzles doesn't
- * work. Sudoku I couldn't see a game." — and 2026-09-26, on a past solve:
- * "viewing past game shows no scrubber and doesn't have the option to View As
- * a Modal."
+ * (`BoardFocus`). A solved puzzle, Sudoku included, can be opened to see the
+ * game, with a scrubber and the option to view it as a modal.
  *
  * The grid each kind is solved on, read-only, with the scrubber and the folded
  * list of steps the live solve has (`PuzzleSteps`), opening at the end. A word

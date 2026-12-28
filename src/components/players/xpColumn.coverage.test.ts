@@ -6,8 +6,7 @@ import { describe, expect, it } from "vitest";
 /**
  * EVERY TABLE OF PEOPLE'S RECORDS SHOWS XP, AND THIS IS WHAT KEEPS IT THAT WAY.
  *
- * The owner, on 2026-09-14, looking at a site where the members list had the column
- * and nothing else did:
+ * For a site where the members list had the column and nothing else did:
  *
  *   "Make sure all STATS tables actually show the userXP in them too… never
  *    mind after the Rating column for now. This means everywhere in the site.
@@ -203,11 +202,10 @@ describe("every RecordTable shows the XP column unless it says why not", () => {
  */
 const HAND_BUILT_WITHOUT_XP: Record<string, string> = {
   /*
-   * `LadderSideView` on a game's page: rank, player, rating and nothing else,
-   * because the owner asked for exactly that — "it should be a side-view so not the
-   * real view you see in a full page obviously... less columns". The whole
-   * ladder one link under it carries the column. The same file's
-   * `StandingsTable` is a `RecordTable` and is held by the checks above.
+   * `LadderSideView` on a game's page: rank, player, rating and nothing else, a
+   * side-view with fewer columns than the full page. The whole ladder one link
+   * under it carries the column. The same file's `StandingsTable` is a
+   * `RecordTable` and is held by the checks above.
    */
   "src/components/players/Standings.tsx": "a side-view the owner asked to keep to three columns; the whole ladder has XP",
 };
@@ -252,12 +250,12 @@ describe("a table built by hand with a person's rating on it has XP after the ra
 describe("a person's own page shows their standing where a stranger reads it", () => {
   it("draws MemberLevel under the record figures, from the member row", () => {
     /*
-     * The header the owner asked for: "the Name of the person, Stats/Record and XP
-     * + XP level Name". The name is the `<h1>`, the record is `PlayerFigures`,
-     * and the standing follows it — after, not inside the heading, and from
-     * the member row untouched so that a member whose XP was never read draws
-     * nothing rather than a nought. `recordLevel.coverage.test.ts` holds the
-     * component itself to its three answers.
+     * The header: the person's name, the record, then XP and the level name. The
+     * name is the `<h1>`, the record is `PlayerFigures`, and the standing follows
+     * it — after, not inside the heading, and from the member row untouched so
+     * that a member whose XP was never read draws nothing rather than a nought.
+     * `recordLevel.coverage.test.ts` holds the component itself to its three
+     * answers.
      *
      * Since imported experience, the total is the badge's (`xpForBadge`, which
      * counts another site's credit) and is still undefined — never a nought —
@@ -286,13 +284,12 @@ describe("a person's own page shows their standing where a stranger reads it", (
 
 /**
  * A PROGRAM'S CELL SHOWS ITS XP. It read "–" for two releases, on a reading of
- * "Everyone is level 1 if 0xp." as "everyone who is a person"; the owner, on the
- * live site: "i still don't see Levels for all equally and bots don't have XP".
- * So the rule that decides a standing takes a total and nothing about what
- * kind of member holds it, the awarder pays a program from its games, and the
- * board and the rungs list programs among everybody. This reads the source of
- * those four places so the old exclusion cannot come back in one of them
- * without failing here.
+ * "Everyone is level 1 if 0xp." as "everyone who is a person"; but levels are
+ * for all equally, bots included. So the rule that decides a standing takes a
+ * total and nothing about what kind of member holds it, the awarder pays a
+ * program from its games, and the board and the rungs list programs among
+ * everybody. This reads the source of those four places so the old exclusion
+ * cannot come back in one of them without failing here.
  */
 describe("a program stands where its total puts it, like anyone", () => {
   it("the standing rule takes a total and no engine name", () => {

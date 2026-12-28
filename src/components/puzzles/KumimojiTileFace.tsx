@@ -13,12 +13,11 @@ export function wildStyle(face: TileFaceOf, style: CSSProperties): CSSProperties
 /**
  * THE INSIDE OF A TILE, in the tray, on the table and under the finger.
  *
- * A Japanese tile shows the other forms it plays as small in its top corner:
- * ゆ with ゅ, は with ば and ぱ, お with を. The WILD is the site's own mark:
- * the owner, 2026-09-28, "it should be the LOGO or Itsutsu kanji or the 5 dots
- * kanji in a cool design" — the 五 of 五つ in charcoal and ivory, over the five
- * stones of the logo. Once given a letter it shows that letter and stays
- * charcoal, so a wild is never mistaken for a tile of the set.
+ * A Japanese tile shows the other forms it plays as small in its top corner: ゆ
+ * with ゅ, は with ば and ぱ, お with を. The WILD is the site's own mark: the 五 of
+ * 五つ in charcoal and ivory, over the five stones of the logo. Once given a
+ * letter it shows that letter and stays charcoal, so a wild is never mistaken
+ * for a tile of the set.
  */
 export function TileFace({ face }: { face: TileFaceOf }) {
   return (

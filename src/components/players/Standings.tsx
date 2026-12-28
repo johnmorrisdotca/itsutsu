@@ -129,12 +129,10 @@ export function StandingsTable({
  * The same ladder as a SIDE-VIEW: rank, player, rating, and nothing else.
  *
  * Not the full table squeezed into a narrow column — a reduced form of it,
- * which is how a leaderboard beside a page works everywhere and what the owner
- * asked for when the first attempt reached for a wider column instead:
- * "it should be a side-view so not the real view you see in a full page
- * obviously... less columns". The record columns, the tier and whatever else
- * belongs to the whole ladder live at /games/<game>/standings, where there is
- * room to read them.
+ * which is how a leaderboard beside a page works everywhere a side-view with
+ * fewer columns than the full page, not a wider column. The record columns, the
+ * tier and whatever else belongs to the whole ladder live at
+ * /games/<game>/standings, where there is room to read them.
  *
  * THE EMPTY TABLE IS THE POINT, not the case to look past. The headings are drawn
  * whether or not there is a row under them — a reader learns the shape of what this

@@ -19,12 +19,12 @@ import { FILTER_CHIP, FILTER_CHIP_OFF, WHO_DISPLAY } from "./WhoFilter";
  * SAYING WHAT THE MEMBERS LIST IS NARROWED TO, AND TAKING EACH OFF.
  *
  * The bar above already shows each switch pressed, and the count says "3 of 11
- * listed". The owner read a page with both switches pressed and "0 of 11 listed"
- * and still saw "no player standings" — a pressed chip reads as decoration, and
- * a count as a count. So a narrowed list says it in words, names each
- * narrowing, and puts the way to take THAT ONE off beside it, the way /history
- * does in chips above its filters. The empty list says the same things where a
- * reader's eye already is: in the table, under its headings.
+ * listed". A page with both switches pressed and "0 of 11 listed" still reads as
+ * "no player standings": a pressed chip reads as decoration, and a count as a
+ * count. So a narrowed list says it in words, names each narrowing, and puts the
+ * way to take THAT ONE off beside it, the way /history does in chips above its
+ * filters. The empty list says the same things where a reader's eye already is:
+ * in the table, under its headings.
  *
  * Every link keeps the rest of the address — the sort, the other narrowings —
  * through `filterBarHref`, the bar's own builder, so taking one off never quietly

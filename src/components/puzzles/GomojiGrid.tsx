@@ -337,12 +337,10 @@ function GridLines({ cols, tall, size, rows, left, top, style, theme }: { cols: 
 
 /**
  * THE PLAY AREA'S OWN DARK BORDER, in every style — Reversi's squares, Tiles'
- * letters on the board's own colour, Gomoku's crossings — as heavy as the
- * outer line of a real board of that style. The owner, 2026-09-25, first about the
- * Gomoku style beside a real Gomoku board, then: "Add the Border for the
- * Reversi mode as well", with Tiles' own white box given up for the board's
- * plain colour in the same finding — so the border is what marks the play
- * area out on every style now, not a box.
+ * letters on the board's own colour, Gomoku's crossings — as heavy as the outer
+ * line of a real board of that style. Tiles has the board's plain colour rather
+ * than a white box of its own, so the border is what marks the play area out on
+ * every style now, not a box.
  *
  * IN THE GOMOKU STYLE ONLY, its four corners also carry the star-point dots a
  * real Gomoku board marks its bearings with — the first guess row's two

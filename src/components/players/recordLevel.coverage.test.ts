@@ -20,13 +20,12 @@ import { describe, expect, it } from "vitest";
  *   every surface on this site did until 0.164.0 — the toasts, the ledger and
  *   this table's own callers. `LevelName` carries the link to `/xp/levels/<n>`
  *   and is the only thing that may put a level on screen.
- * - **A level printed for something that has no standing.** Nought IS level 1
- *   for a person — the owner: "Everyone is level 1 if 0xp." — but a PROGRAM is not on
- *   this ladder at all, and `xpLevelFor` cannot know that: handed a bot's nought
- *   it answers 1 and badges Meijin with a rung it can never climb. `levelShown`
- *   is the rule, it is handed the whole member so the rule and not the caller decides, and a
- *   caller reaching past it to `xpLevelFor` — or handing it `entry.xp` alone —
- *   has skipped it.
+ * - **A level printed for something that has no standing.** Nought IS level 1 for a person —
+ * everyone with 0 XP is level 1 — but a PROGRAM is not on this ladder at all, and
+ * `xpLevelFor` cannot know that: handed a bot's nought it answers 1 and badges Meijin with a
+ * rung it can never climb. `levelShown` is the rule, it is handed the whole member so the
+ * rule and not the caller decides, and a caller reaching past it to `xpLevelFor` — or
+ * handing it `entry.xp` alone — has skipped it.
  *
  * Crude on purpose, in the shape this codebase already checks `.tsx` files with:
  * read the source and look for the shape that goes wrong. These components are
@@ -216,11 +215,11 @@ describe("a person's public page shows their standing through MemberLevel", () =
   it("draws the standing in the header, under the record, as a block of its own", () => {
     /*
      * "Show The Data, Not The Way To It" decides that it is on the page at all;
-     * the owner decided where: "a better header with the Name of the person,
-     * Stats/Record and XP + XP level Name" — in that order. So the tag follows
-     * the title (`<PageTitle>`, which is where the h1 is drawn since every
-     * page's title became one thing) and the record figures, inside the
-     * profile section, and is not a badge on the heading's line any more.
+     * its place is in the header: the person's name, the record, then XP and
+     * the level name, in that order. So the tag follows the title
+     * (`<PageTitle>`, which is where the h1 is drawn since every page's title
+     * became one thing) and the record figures, inside the profile section, and
+     * is not a badge on the heading's line any more.
      * `xpColumn.coverage.test.ts` holds it to following `PlayerFigures`.
      */
     const source = read(PAGE);
@@ -296,12 +295,11 @@ describe("a person's public page shows their standing through MemberLevel", () =
 /**
  * THE XP TOTAL IS A COLUMN, DRAWN IN ONE PLACE, ON THE TABLES THAT CAN FILL IT.
  *
- * The twin of the level checks above for the other half of the owner's sentence —
- * "should also show your experience points and site level". The level is a
- * badge beside the name; the total is a column, because it is sorted by. What
- * can go wrong with it is the same three things that go wrong with any figure
- * here: printed by hand somewhere, leading nowhere, or shown on a table whose
- * rows cannot know it.
+ * The twin of the level checks above for experience points beside the site level.
+ * The level is a badge beside the name; the total is a column, because it is
+ * sorted by. What can go wrong with it is the same three things that go wrong
+ * with any figure here: printed by hand somewhere, leading nowhere, or shown on a
+ * table whose rows cannot know it.
  */
 describe("the XP total is one column, drawn by recordTrailing", () => {
   const TRAILING = "src/components/players/recordTrailing.tsx";
@@ -337,10 +335,10 @@ describe("the XP total is one column, drawn by recordTrailing", () => {
 
   it("is on the members directory and both tables of programs, from xpShown", () => {
     /*
-     * The programs' tables print a dash on every line, and that is the owner's
-     * answer for a program — "–", never 0 and never "Lv 1" — on a table that
-     * otherwise reads exactly like the members list. `xpShown` decides the
-     * dash, handed the whole entry so the rule and not the caller decides.
+     * The programs' tables print a dash on every line, and that is the answer
+     * for a program — "–", never 0 and never "Lv 1" — on a table that otherwise
+     * reads exactly like the members list. `xpShown` decides the dash, handed
+     * the whole entry so the rule and not the caller decides.
      */
     for (const path of WITH_LEVELS) {
       const source = read(path);

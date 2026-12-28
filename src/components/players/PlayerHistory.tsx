@@ -22,12 +22,12 @@ function openableBy(entry: HistoryEntry, memberId: string, readerId: string | nu
 }
 
 /**
- * EVERY GAME SOMEBODY HAS PLAYED, ON THEIR PAGE. The owner, 2026-09-30: "Be able
- * to browse the history of all your friends as well" — a buddy's page, reached
- * from the Buddies tab of Players or from their name anywhere, carries the same
- * History that My games gives a member of their own (`everyGame.ts`): every
- * kind of game, going or over, the card and party games filed from one device
- * among them, each opening to watch or look back at.
+ * EVERY GAME SOMEBODY HAS PLAYED, ON THEIR PAGE. Friends' histories can be
+ * browsed too: a buddy's page, reached from the Buddies tab of Players or from
+ * their name anywhere, carries the same History that My games gives a member of
+ * their own (`everyGame.ts`): every kind of game, going or over, the card and
+ * party games filed from one device among them, each opening to watch or look
+ * back at.
  *
  * Read from their side, so "Your move" reads "Their move"; on the reader's
  * own page it is the reader's history, in their words. Behind the invite like

@@ -21,10 +21,9 @@ export type NewGameOnTheDoor = { ends: () => void } | { keeps: string };
  * press AND a plainly labelled New game under it that says what happens to the
  * one in progress.
  *
- * The owner, 2026-10-02, at Tenka's front door, which showed a lone "Continue →":
- * "Where is the option to start a new game, rather than Continue/Resume?"
- * Fourteen tables each had their own offer, a puzzle had "Resume →" and "Or
- * start a new one", and a live game had neither. They are this now.
+ * A front door offering only "Continue →" leaves no way to start a new game.
+ * Fourteen tables each had their own offer, a puzzle had "Resume →" and "Or start
+ * a new one", and a live game had neither. They are this now.
  *
  * - `ends`: the game is kept only in this browser, one to a kind of game, so
  *   starting another ends it. New game asks first (it names what is lost),

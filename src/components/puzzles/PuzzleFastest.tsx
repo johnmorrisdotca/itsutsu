@@ -88,11 +88,11 @@ export async function PuzzleFastest({ kind, title, whole = false }: { kind: Puzz
  * into the replay. Every puzzle's table is this one, so they all read alike; the
  * guesses column is drawn only for a word.
  *
- * NOTHING ON IT IS A DEAD END (the owner, the same day: "No way to view played
- * games"). A time opens that solve (`SolveTime`), and so do its points and its
- * Replay; a name opens the player; and a size and level opens every solve at
- * it, fastest first, in the puzzle's record — the whole of the list these
- * three are the head of. An empty size keeps its row, with the way in.
+ * NOTHING ON IT IS A DEAD END: every played game can be viewed. A time opens
+ * that solve (`SolveTime`), and so do its points and its Replay; a name opens
+ * the player; and a size and level opens every solve at it, fastest first, in
+ * the puzzle's record — the whole of the list these three are the head of. An
+ * empty size keeps its row, with the way in.
  */
 export function FastestTable({
   kind,

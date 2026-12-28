@@ -31,10 +31,8 @@ const NOTHING = () => undefined;
 const NONE: ReadonlyMap<string, number> = new Map();
 
 /**
- * A FINISHED GOMOJI, REPLAYED GUESS BY GUESS. The owner, 2026-09-25: "I want the
- * ability to see the keyboard even after the game. we should also have the
- * History Scrubber here so we can replay the words chosen, with the keyboard
- * visible."
+ * A FINISHED GOMOJI, REPLAYED GUESS BY GUESS. The keyboard stays visible after
+ * the game, with the history scrubber replaying the words chosen.
  *
  * The board, the scrubber a finished game has (`ReplayScrubber`), and the
  * keyboard read-only — each at the step being looked at: step 0 is the board

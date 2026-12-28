@@ -34,13 +34,12 @@ export function tableTheme(appearance: Appearance): BoardThemeTokens {
 }
 
 /**
- * WHICH BOARD THE TABLE IS. The owner, 2026-09-26: the table was "a Gomoku board of
- * dots"; he wants "the Reversi board (squares) as the default, with Gomoku a
- * choice, as Gomoji offers board styles". So it reads the same choice Gomoji's
- * grid does (`useWordStyle`, kept on the account): Gomoku rules lines through
- * the squares' middles, so a tile sits on a crossing; anything else is the
- * Reversi board, ruled on the squares' edges. Gomoji's third style, Tiles, is
- * what every Kumimoji tile already is, so it reads as Reversi here.
+ * WHICH BOARD THE TABLE IS. The Reversi board (squares) is the default, with Gomoku
+ * a choice, as Gomoji offers board styles. So it reads the same choice Gomoji's
+ * grid does (`useWordStyle`, kept on the account): Gomoku rules lines through the
+ * squares' middles, so a tile sits on a crossing; anything else is the Reversi
+ * board, ruled on the squares' edges. Gomoji's third style, Tiles, is what every
+ * Kumimoji tile already is, so it reads as Reversi here.
  */
 export type TableBoard = "reversi" | "gomoku";
 
