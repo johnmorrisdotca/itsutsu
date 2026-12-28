@@ -13,12 +13,12 @@ import type { BoardDay, BoardGame, BoardStone } from "./fullBoard.types";
 /**
  * A FULL BOARD, KEPT MOVING — DECIDED WITHOUT A DATABASE OR A CLOCK.
  *
- * The owner: "awards for playing 20 games at a time first time. award for clearing
- * out your 20 games in 1 day (since they're moving games along) having 20 games
- * for 1 week straight and making moves every day 15 day award. 30 day award 60
- * 120 250 500 1000 if a user is clearing out all possible games in a day when
- * maxxed out they deserve credit... of course, they could be waiting for
- * others, so gotta figure out a way to be fair, and also not a loophole."
+ * Awards for playing 20 games at a time for the first time, for clearing all 20 in
+ * one day (since they are moving games along), and for having 20 games for a week
+ * straight and moving every day, with milestones at 15, 30, 60, 120, 250, 500 and
+ * 1000 days. Clearing every possible game in a day when at the maximum deserves
+ * credit, though they could be waiting for others, so it has to be fair and not a
+ * loophole.
  *
  * Every function here takes the games, the member, the day and the zone, so
  * each rule is checked against a table of cases rather than against a clock.

@@ -146,12 +146,11 @@ export const XP_EVENT_SPECS: Record<XpEventType, XpEventSpec> = {
     points: 100,
     kanji: "帰還",
   },
-  /* A year of membership, and the milestones at five and ten. The owner approved
-     them, 2026-09-14, as the same awards a kept record earns for its years on
-     another site: "every year on a site gives you something like 1000? with a 5
-     year membership bonus 10000? and a 10 year membership 25000?" — applied to
-     Itsutsu itself so that a member who never played anywhere else is not worse
-     off. They count only with a hundred games played here (`XP_YEAR_AWARDS`). */
+  /* A year of membership, and the milestones at five and ten. The same awards a
+     kept record earns for its years on another site (about 1000 a year, 10000 at
+     five years and 25000 at ten), applied to Itsutsu itself so that a member who
+     never played anywhere else is not worse off. They count only with a hundred
+     games played here (`XP_YEAR_AWARDS`). */
   yearHere: {
     points: 1000,
     kanji: "一周年",
@@ -280,17 +279,15 @@ export const XP_EVENT_SPECS: Record<XpEventType, XpEventSpec> = {
     points: 5000,
     kanji: "全種",
   },
-  /* A family won is 300 — twice `firstOfFamily` — and the balance the owner left to us
-     ("winning a while famly? i dunno, look at balance and determine"). Winning
-     every game in a family is far harder than playing one game of it, so the 20
-     it first paid, the owner's "double" a first win, left the harder feat paying less
-     than the easier one; twice a family met makes it plainly the bigger
-     achievement. NOT paid for a family of one game (Hex, Go): that is
-     no completion, its one win is already paid by `firstWinAtVariant` and
-     `firstOfFamily`, and 300 more would make a single win worth about 510 XP.
-     `familyToWin` in `xpGame.ts` is that rule, live and in the replay alike.
-     Every family on the table today can be won; `xp.coverage.test.ts` adds
-     the ceiling up from the table. */
+  /* A family won is 300 — twice `firstOfFamily` — a figure chosen for balance. Winning
+     every game in a family is far harder than playing one game of it, so the 20 it
+     first paid, the owner's "double" a first win, left the harder feat paying less
+     than the easier one; twice a family met makes it plainly the bigger achievement.
+     NOT paid for a family of one game (Hex, Go): that is no completion, its one win is
+     already paid by `firstWinAtVariant` and `firstOfFamily`, and 300 more would make a
+     single win worth about 510 XP. `familyToWin` in `xpGame.ts` is that rule, live and
+     in the replay alike. Every family on the table today can be won;
+     `xp.coverage.test.ts` adds the ceiling up from the table. */
   everyVariantWonInFamily: {
     points: 300,
     kanji: "一族制覇",
@@ -327,15 +324,13 @@ export const XP_EVENT_SPECS: Record<XpEventType, XpEventSpec> = {
     kanji: "競解",
   },
 
-  /* ── Milestones at one game ─────────────────────────────────────────────
-     The owner, 2026-09-14: "we can also give awards for EACH variant, like 10 WINS,
-     100 WINS, 250 wins, 500 wins, 1000 wins - having them also be really
-     rewarding. also we should be nice to people with losses maybe. like 100
-     losses bonus or something funny. not as much points but something to show
-     appreciation for helping out the winners lol". Keyed on the game, once per
+  /* ── Milestones at one game ───────────────────────────────────────────── Awards
+     for each variant, at 10, 100, 250, 500 and 1000 wins, made really rewarding,
+     with something to be nice about losses too, such as at 100 losses: not as many
+     points, but appreciation for helping the winners. Keyed on the game, once per
      game per member, uncapped because each can happen only once. A fact about
-     finished games, so the programs earn them too. The amounts are the
-     controller's proposal, AWAITING THE OWNER'S YES. */
+     finished games, so the programs earn them too. The amounts are a proposal,
+     awaiting the owner's yes. */
 
   wins10: {
     points: 250,
@@ -386,18 +381,16 @@ export const XP_EVENT_SPECS: Record<XpEventType, XpEventSpec> = {
     kanji: "引分名人",
   },
 
-  /* ── A full board, kept moving ──────────────────────────────────────────
-     The owner, 2026-09-14: "awards for playing 20 games at a time first time. award
-     for clearing out your 20 games in 1 day (since they're moving games along)
-     having 20 games for 1 week straight and making moves every day 15 day award.
-     30 day award 60 120 250 500 1000 if a user is clearing out all possible games
-     in a day when maxxed out they deserve credit... of course, they could be
-     waiting for others, so gotta figure out a way to be fair, and also not a
-     loophole". Judged from stored move times on a member's first action of a new
-     day — see `fullBoard.ts` — and uncapped, since each is once a day at most.
-     "1,000 the first time, then 100 a day" is paid as a Clean Sweep every day
-     and First Clean Sweep once on top of the first, so the first day comes to
-     1,000 and a re-judged day can never pay the first-time amount twice. */
+  /* ── A full board, kept moving ────────────────────────────────────────── Awards
+     for playing 20 games at a time for the first time, for clearing all 20 in one
+     day, and for having 20 games for a week straight and moving every day, with
+     milestones at 15, 30, 60, 120, 250, 500 and 1000 days; clearing every possible
+     game in a day at the maximum deserves credit, without being a loophole. Judged
+     from stored move times on a member's first action of a new day — see
+     `fullBoard.ts` — and uncapped, since each is once a day at most. "1,000 the
+     first time, then 100 a day" is paid as a Clean Sweep every day and First Clean
+     Sweep once on top of the first, so the first day comes to 1,000 and a re-judged
+     day can never pay the first-time amount twice. */
 
   fullHouse: {
     points: 500,
@@ -574,16 +567,15 @@ export const XP_LONG_GAME_MOVES = 60;
 /**
  * WHAT ONLY A PERSON CAN EARN.
  *
- * The owner, settling how the computer players stand on the ladder: they earn from
- * their games like anyone, and "people will have to earn XP through other
- * means which the Robots don't do." So the split is stated rather than left to
- * fall out of what a program happens never to trigger: every award here is
- * for an act a program never performs — arriving, signing in, keeping a
- * streak of days, having a buddy, asking for or answering a game, giving
- * time, applauding, filling in a profile, claiming a seat elsewhere. `awardXp`
- * holds these back from a member with an engine name and says why; the
- * backfill plans none of them for one. Everything not here is a fact about a
- * finished game, and a program earns it under the same rules as a person.
+ * Computer players earn from their games like anyone, and people also earn XP
+ * through other means which programs do not. So the split is stated rather than
+ * left to fall out of what a program happens never to trigger: every award here is
+ * for an act a program never performs — arriving, signing in, keeping a streak of
+ * days, having a buddy, asking for or answering a game, giving time, applauding,
+ * filling in a profile, claiming a seat elsewhere. `awardXp` holds these back from
+ * a member with an engine name and says why; the backfill plans none of them for
+ * one. Everything not here is a fact about a finished game, and a program earns it
+ * under the same rules as a person.
  *
  * Not a place to invent new people-only awards: that is the owner's to ask for.
  * `xp.coverage.test.ts` holds every type to one side of this line or the

@@ -3,9 +3,8 @@
  *
  * A page that gathers several distinct sections shows one at a time, and each
  * section is a page of its own: so its tab is a PATH segment, never a query.
- * The owner, 2026-09-26: "Should we be using paths or query strings?… Yes sweep to
- * make Paths. No backwards compatibility needed." — his standing rule, identity
- * in the path and filters in the query. /admin/settings, /me/profile,
+ * Identity is in the path and filters are in the query, with no backwards
+ * compatibility for old query addresses: /admin/settings, /me/profile,
  * /players/bots, /players/<name>/goldtoken. What narrows one list (who, show,
  * month, sort) stays in the query.
  *

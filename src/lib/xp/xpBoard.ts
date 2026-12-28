@@ -37,10 +37,10 @@ import { XP_SCOPE_DEFAULT, xpAboveWhere, xpOnBoardWhere, xpTotalIn } from "./xpS
  *
  * **Programs are on it, like anyone.** This query used to keep `botTier: null`,
  * with the awarder refusing programs at the other end, so that the board could
- * not open on a row of bots. The owner reversed that — "i still don't see Levels
- * for all equally and bots don't have XP" — so a program earns from its games
- * and stands where its total puts it. Whether a reader wants people, programs
- * or everyone is the page's filter to offer, never this query's to decide.
+ * not open on a row of bots. Levels are for all equally, bots included, so a
+ * program earns from its games and stands where its total puts it. Whether a
+ * reader wants people, programs or everyone is the page's filter to offer, never
+ * this query's to decide.
  *
  * **Everywhere or Itsutsu only is the page's to offer too.** Under Everywhere the
  * board ranks by `Member.xpEverywhere`, which carries the credit for another site's

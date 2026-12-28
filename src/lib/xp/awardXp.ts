@@ -126,11 +126,11 @@ async function payAwards({
   /* ── THE COMPUTER PLAYERS CLIMB LIKE ANYONE, FROM THEIR GAMES ─────────── This
      used to refuse a member with a `botTier` outright. A program is paid under
      the same rules as a person, from the same game-end writes — and held back
-     from exactly the awards that are for acts a program never performs, which the
-     owner put the other way round: "people will have to earn XP through other
-     means which the Robots don't do." That list is XP_PEOPLE_ONLY, stated in the
-     catalogue; a people-only award asked for a program is refused here with its
-     reason, so nothing can reach one through a path that forgot to ask. */
+     from exactly the awards that are for acts a program never performs, since
+     people have to earn XP through other means which programs do not. That list
+     is XP_PEOPLE_ONLY, stated in the catalogue; a people-only award asked for a
+     program is refused here with its reason, so nothing can reach one through a
+     path that forgot to ask. */
   const held = member.botTier === null ? [] : awards.filter((award) => !earnableByProgram(award.type));
   const earnable = awards.filter((award) => !held.includes(award));
   const paid = await payEarnable({ member, awards: earnable, now, about });

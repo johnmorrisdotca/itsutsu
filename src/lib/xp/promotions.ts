@@ -71,11 +71,11 @@ import type { Promotion, PromotionBatch, PromotionsCursor } from "./promotions.t
  *   — the one every level badge on the site reads — and a batch carrying credit
  *   is MARKED: dated by the payment, and named as play on another site.
  *
- * Marked rather than left out. Leaving it out would give Everywhere a badge on
- * one rung and a list of promotions that never reaches it, on the one view whose
- * claim is that it counts that credit — and the owner asked for the credit to be shown
- * "with a justification", not hidden. It is the backfill's rule above applied to
- * the other kind of payment that is not play on the day it is dated.
+ * Marked rather than left out. Leaving it out would give Everywhere a badge on one
+ * rung and a list of promotions that never reaches it, on the one view whose claim is
+ * that it counts that credit — and the credit is to be shown with a justification, not
+ * hidden. It is the backfill's rule above applied to the other kind of payment that is
+ * not play on the day it is dated.
  *
  * A batch holding both kinds of row would need two writers committing for one
  * member in the same millisecond. It is marked, since credit is in it, which errs

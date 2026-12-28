@@ -13,14 +13,11 @@ import type { ImportedClassKind, ImportedXpRules, ImportedXpType } from "./impor
 /**
  * WHAT IMPORTED EXPERIENCE IS WORTH — APPROVED BY THE OWNER, 2026-09-14.
  *
- * The owner, on the XP board: "people that are imported from other sites should get
- * that XP! ... another reason to use ITS site since we give you credit for other
- * experience." On the amounts: "if we don't have tournament points, add
- * categories for that... they are worth more points perhaps... and every year on
- * a site gives you something like 1000? with a 5 year membership bonus 10000? and
- * a 10 year membership 25000?" And on the package the controller put to him:
- * "If the numbers seem like a good balance, then yes... Tournaments should be 1.5
- * or 2x" — 1.5 is enough, so 1.5 is the setting.
+ * People imported from other sites get that XP, another reason to use this site,
+ * since it gives credit for other experience. Where there are no tournament points
+ * there are categories for that, worth perhaps more, and each year on a site is
+ * worth about 1000, with a bonus of 10000 at five years and 25000 at ten.
+ * Tournaments are multiplied by 1.5.
  *
  * APPROVED is the amounts. Paying them on production is a separate word from
  * the owner, and nothing here does it.

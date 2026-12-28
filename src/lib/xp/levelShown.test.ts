@@ -7,9 +7,9 @@ import { XP_LEVELS, xpForLevel, xpLevelFor } from "./xpCurve";
  * THE RULE THAT DECIDES WHETHER A STANDING GOES BESIDE A NAME, AND WHAT IT IS.
  *
  * Every case here used to be about the SILENCE, because nought answered null.
- * The owner reversed that — "Everyone is level 1 if 0xp." — so the cases below are
- * about the two things now left to get wrong: a program wearing a rung it can
- * never climb, and nonsense being floored to a plausible level.
+ * Everyone with 0 XP is level 1, so the cases below are about the two things now
+ * left to get wrong: a program wearing a rung it can never climb, and nonsense
+ * being floored to a plausible level.
  *
  * The two functions are tested together on purpose. They are one fact seen twice
  * and a row showing `Lv 1` beside a dash would be that fact contradicting

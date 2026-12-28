@@ -3,12 +3,10 @@ import type { JourneyRole } from "./journeys.types";
 /**
  * THE ROLES A PROJECTED SITE OF 1000 PLAYERS IS MADE OF.
  *
- * The owner, 2026-09-25: "an Artifact that explains and projects a site full of
- * 1000 users, and their XP vs IP journey. You would have people of all
- * abilities. The elite, the occasional player, the daily gamer, the full
- * participant, the only board games, the only Gomoku, the only word games,
- * the experimenter, etc... come up with 10-20 roles and get it to map out the
- * projected scores."
+ * Projects a site of 1000 users and their XP against IP journeys, with people
+ * of all abilities in 10 to 20 roles: the elite, the occasional player, the
+ * daily gamer, the full participant, only board games, only Gomoku, only word
+ * games, the experimenter and so on.
  *
  * Every number below is a modelling assumption, not a fact read from
  * anywhere real — there is no population of 1000 Itsutsu members to measure.

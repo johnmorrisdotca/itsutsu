@@ -576,9 +576,9 @@ describe("the replay pays the weekend once a weekend", () => {
 
 describe("the replay pays nobody it should not", () => {
   it("pays a computer player its game awards like anyone, and never joined", () => {
-    // The owner: bots have XP, and "people will have to earn XP through other
-    // means which the Robots don't do" — the replay pays a program what its
-    // finished games are worth and plans no people-only award for it.
+    // Bots have XP, and people earn some through means that bots do not: the
+    // replay pays a program what its finished games are worth and plans no
+    // people-only award for it.
     const made = plan({
       members: [member("a"), member("kyu", { botTier: "kyu" })],
       games: [beat("kyu", "a", "2026-02-01T00:00:00Z")],

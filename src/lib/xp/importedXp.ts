@@ -50,8 +50,8 @@ import { XP_EVENT_SPECS, XP_RESULT_MILESTONES, XP_YEAR_AWARDS, wholeYearsBetween
 /**
  * WHO EARNS IMPORTED EXPERIENCE. ONE FUNCTION, AND THE RULE IS WRITTEN HERE.
  *
- * The owner, 2026-09-14: "if you are verified... all people on the site right now
- * are verified."
+ * Imported XP counts for verified people, and everybody on the site on 2026-09-14
+ * was verified.
  *
  * There is no verification anywhere in this code — no column, no flag, no claim
  * flow. What there is, is curation: every kept record is transcribed by hand

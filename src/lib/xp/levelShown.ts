@@ -40,9 +40,8 @@ import { xpLevelFor } from "./xpCurve";
  *
  * This module used to answer `null` for a member with an engine name, and
  * `awardXp` refused to pay one, so every computer player read "–" on every
- * table and its page drew no standing at all. That was a reading of the owner's
- * "Everyone is level 1 if 0xp." as "everyone who is a person", and he has
- * since said the opposite, looking at the live site:
+ * table and its page drew no standing at all. That was wrong: levels are for
+ * all equally, bots included.
  *
  *   "i still don't see Levels for all equally and bots don't have XP"
  *

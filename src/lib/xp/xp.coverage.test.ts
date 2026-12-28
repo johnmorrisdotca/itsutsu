@@ -191,11 +191,11 @@ describe("the economy holds its shape", () => {
     // today can reach 750 less than somebody who started yesterday. The climb
     // table is the XP owner's to redo either way.
     //
-    // 22,840 since the races joined Territory on 2026-09-24 (the owner: "merge
-    // Races + Territory", to make room under the cap of eight for a family
-    // of number puzzles): one fewer family to meet (−150) and one fewer to
-    // win (−300). The same direction as the last merge, and the same note:
-    // the ledger keeps what was paid, and the climb table is still to redo.
+    // 22,840 since the races joined Territory on 2026-09-24 (Races and
+    // Territory merged, to make room under the cap of eight for a family of
+    // number puzzles): one fewer family to meet (−150) and one fewer to win
+    // (−300). The same direction as the last merge, and the same note: the
+    // ledger keeps what was paid, and the climb table is still to redo.
     //
     // 23,040 since the Numbers family opened with Number Place the same day:
     // a family met (+150) and a first solve of one puzzle (+50). A puzzle has
@@ -555,11 +555,11 @@ describe("a stored flash, read back", () => {
 });
 
 /**
- * WHO MAY EARN WHAT. The owner: the programs earn from their games like anyone, and
- * "people will have to earn XP through other means which the Robots don't do."
- * So every award is on one side of the line: for an act only a person performs,
- * or a fact about a finished game. A new award has to be sorted the day it is
- * priced, and this is what makes forgetting fail.
+ * WHO MAY EARN WHAT. The programs earn from their games like anyone, and people
+ * also earn XP through means which programs do not. So every award is on one side
+ * of the line: for an act only a person performs, or a fact about a finished game.
+ * A new award has to be sorted the day it is priced, and this is what makes
+ * forgetting fail.
  */
 describe("every award is either people-only or a game result", () => {
   const XP_EVENT_TYPES = Object.keys(XP_EVENT_SPECS) as XpEventType[];

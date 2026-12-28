@@ -10,11 +10,10 @@ import { prisma } from "@/lib/prisma";
 /**
  * TEST MODE: THE ONE RULE.
  *
- * The owner, 2026-09-25: "in Test mode, all the Test Users are available in all my
- * scoreboards, etc. And this can also be seen in production... so we do all
- * the calculations and test runs locally and can push the stats to
- * Production to be viewed in prod if I have my internal Test Mode turned
- * on... in Test mode site runs normally but Admin can see the Test users."
+ * In Test mode the test users appear in all scoreboards, in production too, so
+ * calculations and test runs are done locally and their stats pushed to
+ * production. The site otherwise runs normally, and only the admin sees the test
+ * users.
  *
  * Three things follow from that sentence, and they are the whole design:
  *

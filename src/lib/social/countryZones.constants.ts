@@ -3,8 +3,7 @@ import type { MemberCountryCode } from "./countries.constants";
 /**
  * ONE REPRESENTATIVE TIME ZONE PER COUNTRY, FOR GUESSING WHEN A MEMBER'S DAY ENDS.
  *
- * The owner: "For timezones assign on signup etc. if a country is assigned choose
- * the best guess."
+ * At sign-up, a chosen country sets the best guess at the time zone.
  *
  * The reason it exists: `Member.timeZone` is `@default("")` and almost nobody
  * has ever opened their profile to set it, so every one of those members had

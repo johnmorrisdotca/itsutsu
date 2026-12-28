@@ -143,9 +143,8 @@ function refuseUnconfigured(pathname: string): NextResponse {
 
 
 /**
- * READING IS OPEN, PLAYING IS GATED — the owner's rule, in his words: "strangers
- * should be able to browse the site, the games, the rules etc... see some
- * stuff... they need to register to play."
+ * READING IS OPEN, PLAYING IS GATED — strangers can browse the site, the games
+ * and the rules, and need to register to play.
  *
  * These are matched WHOLE rather than by prefix, and that is the entire point
  * of the list existing. A prefix entry for "/games" opens everything beneath

@@ -3,9 +3,8 @@ import type { Say } from "@/lib/i18n/messages.types";
 /**
  * THE PEOPLE HELPING TEST ITSUTSU, THANKED BY NAME.
  *
- * The owner, 2026-09-24: both sites are in beta and are being tested by people who
- * give their time for nothing, and they should see a place where that is
- * credited, "so that they see an area where I will be giving them credit".
+ * Both sites are in beta and are tested by people who give their time for nothing,
+ * and they should see a place where that is credited.
  *
  * A tester is listed here BECAUSE THEY ASKED TO BE, under the name they play by
  * here, and is taken off the day they ask. Nobody is added from a list of

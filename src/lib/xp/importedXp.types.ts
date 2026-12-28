@@ -3,9 +3,8 @@
  * another site, from the records kept of them in `legacyPlayers.data.ts`.
  *
  * Kept apart from `xp.types.ts` on purpose, and the separation is the rule
- * rather than tidiness. The owner, 2026-09-14: people imported from other sites
- * "should get that XP! but of course, we will show filters, that show
- * worldwide XP ... and the Itsutsu only XP as well". So there are two totals,
+ * rather than tidiness. People imported from other sites get that XP, with
+ * filters showing worldwide XP and Itsutsu-only XP. So there are two totals,
  * and nothing may be able to confuse an award from one with an award from the
  * other. An imported type is never an `XpEventType`: `awardXp` cannot be asked
  * for one, `XP_EVENT_SPECS` has no row for one, and `Member.xp` — the Itsutsu

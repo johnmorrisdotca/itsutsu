@@ -49,10 +49,10 @@ export function winAwards(
     awards.push({ type: XP_EVENTS.firstWinAtVariant, subject: variant });
 
     /* ── THE TURN-AROUND ───────────────────────────────────────────────────
-       The owner's "winning after losing to a friend". Once per rivalry per game —
-       `<opponentId>:<variant>` — so it is the turn-around that pays and not
-       every win after it. Against a person only: a computer grade is beaten
-       rather than avenged, and `gradeBeaten` is what pays for that. */
+       Winning after losing to a friend. Once per rivalry per game —
+       `<opponentId>:<variant>` — so it is the turn-around that pays and not every
+       win after it. Against a person only: a computer grade is beaten rather than
+       avenged, and `gradeBeaten` is what pays for that. */
     if (person && opponent.beatenMeBefore === true) {
       awards.push({ type: XP_EVENTS.revengeWin, subject: `${opponent.id}:${variant}` });
     }

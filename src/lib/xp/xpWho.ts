@@ -6,13 +6,13 @@ import { DIRECTORY_WHO, DIRECTORY_WHO_LIST, type DirectoryWho } from "@/lib/rati
 /**
  * WHO THE XP BOARD IS ABOUT: people, the computer players, or everyone.
  *
- * The programs stand on the ladder like anyone now, and the owner's answer to a
- * board that mixes the two was "filters are the way to go". This is the same
- * three-way choice the players page offers — the same words, the same chips,
- * the same values — and it is carried the same way: in the query, never the
- * path, with no redirect to a cleaned-up address (a redirect is what lets a
- * client-side cache answer a click with a stale page; see AGENTS.md, "A Test
- * That Does What A User Would Not Do").
+ * The programs stand on the ladder like anyone now, and filters are how a board
+ * that mixes the two is read. This is the same three-way choice the players
+ * page offers — the same words, the same chips, the same values — and it is
+ * carried the same way: in the query, never the path, with no redirect to a
+ * cleaned-up address (a redirect is what lets a client-side cache answer a
+ * click with a stale page; see AGENTS.md, "A Test That Does What A User Would
+ * Not Do").
  *
  * REMEMBERED ON ITS OWN KEY. The board and the rungs are one thing and share
  * one memory (`xpWho`); the players page has its own (`playersWho`). Choosing

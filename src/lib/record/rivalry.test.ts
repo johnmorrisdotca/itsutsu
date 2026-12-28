@@ -14,9 +14,9 @@ const NOW = new Date("2026-09-14T12:00:00Z");
 const DAY = 24 * 60 * 60 * 1000;
 
 /**
- * A game between John and Dan, `daysAgo` before NOW, from JOHN's side:
- * "win" puts the owner on black and black winning, and so on. `seat` swaps the
- * colours without changing who won, so both colours are exercised.
+ * A game between the reader and Dan, `daysAgo` before NOW, from the reader's
+ * side: "win" puts the reader on black and black winning, and so on. `seat`
+ * swaps the colours without changing who won, so both colours are exercised.
  */
 function game(
   outcome: "win" | "loss" | "draw",

@@ -8,12 +8,11 @@ import { xpForBadge, type XpTotals } from "./xpScope";
 /**
  * THE XP TOTAL FOR A PAGE OF RATING ROWS, IN ONE READ.
  *
- * The owner's rule for the stats tables was that every one of them shows XP, and it
- * came with a "why": *"why are some pages now showing it???"* The tables that
- * did not were the ones built from RATING rows — the site ladder is `Player`
- * rows and a game's standings are `PlayerVariantRating` rows, both keyed by the
- * folded name a record was earned under — and XP lives on `Member`. Those
- * tables read no member row at all, so the column had nothing to fill it from.
+ * Every stats table shows XP. The tables that did not were the ones built from
+ * RATING rows — the site ladder is `Player` rows and a game's standings are
+ * `PlayerVariantRating` rows, both keyed by the folded name a record was earned
+ * under — and XP lives on `Member`. Those tables read no member row at all, so the
+ * column had nothing to fill it from.
  *
  * This is the read that fills it, and its shape is the whole point:
  *

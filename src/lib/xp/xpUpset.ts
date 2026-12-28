@@ -6,10 +6,9 @@ import type { XpEventType } from "./xp.types";
 /**
  * Beating somebody better than you, and what it adds.
  *
- * The owner's rule, in his words: *"If you beat someone better than you with a high
- * rank you earn more XP. You can never lose XP of course."* This is the whole of
- * it, pure, handed the two ratings as they stood and answering which award — if
- * any — the win adds on top of what winning already paid.
+ * Beating someone ranked well above you earns more XP, and XP is never lost. This
+ * is the whole of it, pure, handed the two ratings as they stood and answering
+ * which award — if any — the win adds on top of what winning already paid.
  *
  * ─────────────────────────────────────────────────────────────────────────
  * THREE BANDS, EACH A PRICED AWARD, NOT A MULTIPLIER

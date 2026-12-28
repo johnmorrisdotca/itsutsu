@@ -128,8 +128,8 @@ describe("flagOf", () => {
 });
 
 /**
- * A country in a reader's own language. The owner, 2026-10-06: "発祥：Japan" must read "発祥：日本". The names are the
- * `countries.*` phrases, so Japanese comes from the packed file and the English from the catalogue.
+ * A country in a reader's own language. "発祥：Japan" must read "発祥：日本". The names are the `countries.*` phrases,
+ * so Japanese comes from the packed file and the English from the catalogue.
  */
 describe("a country named in the reader's language", () => {
   it("is the Japanese name for a reader of Japanese, and the English one for everybody else", async () => {

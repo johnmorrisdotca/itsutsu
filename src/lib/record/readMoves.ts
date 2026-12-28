@@ -201,11 +201,10 @@ function readSgf(text: string, size: number, say: Say): MovesRead {
 }
 
 /**
- * ANOTHER SITE'S LIST, READ BY THAT SITE'S OWN RULES. The owner, 2026-09-23, with a
- * game open on each: bring a game over from ItsYourTurn or GoldToken to look
- * at here. The site cannot fetch them — ItsYourTurn's games need its login and
- * GoldToken's robots.txt closes its game pages — so the player copies the move
- * list from their own screen and pastes it.
+ * ANOTHER SITE'S LIST, READ BY THAT SITE'S OWN RULES. The aim is to bring a game
+ * over from ItsYourTurn or GoldToken to look at here. The site cannot fetch them —
+ * ItsYourTurn's games need its login and GoldToken's robots.txt closes its game
+ * pages — so the player copies the move list from their own screen and pastes it.
  *
  * Each site letters its columns straight through the alphabet, I included,
  * where this site skips I as a Go board does; and GoldToken counts its rows

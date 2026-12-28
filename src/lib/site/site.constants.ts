@@ -75,36 +75,34 @@ export const SITE_SETTING_SPECS = {
   registration: { kind: "choice", options: REGISTRATION_MODES, fallback: "invite-only" },
   /*
    * A line on the door, in the operator's own words — "Beta, ask the owner for a
-   * code", "Open to all this weekend". 280 characters because it is a notice
-   * and not a page; a longer explanation belongs on /about, which is open.
-   * WazaDB's announcement banner is the same idea sitewide; the door is where
-   * this site needs it, because the door is the page that currently explains
-   * nothing about why it is asking.
+   * code", "Open to all this weekend". 280 characters because it is a notice and
+   * not a page; a longer explanation belongs on /about, which is open. WazaDB's
+   * announcement banner is the same idea sitewide; the door is where this site
+   * needs it, because the door is the page that currently explains nothing about
+   * why it is asking.
    */
   joinNotice: { kind: "note", maxLength: 280, fallback: "" },
   /*
-   * HOW OFTEN A LIVE BOARD ASKS FOR THE OTHER SIDE'S MOVE, in seconds — the owner,
-   * 2026-09-26: "Can we make that an admin site level config tweak? So have a
-   * default that admin can change live?" The defaults are `POLL_FAST_MS` and
-   * `POLL_MS` in `live.constants.ts`, whose notes carry the reasoning;
-   * `site.test.ts` holds these two to them.
+   * HOW OFTEN A LIVE BOARD ASKS FOR THE OTHER SIDE'S MOVE, in seconds — set live
+   * by an admin for the whole site. The defaults are `POLL_FAST_MS` and `POLL_MS`
+   * in `live.constants.ts`, whose notes carry the reasoning; `site.test.ts` holds
+   * these two to them.
    *
    * The fast one is used only while the player a board waits on is on the site.
    * The fast setting is bounded to two through fifteen seconds. Two seconds
    * limits the request rate and fifteen matches the ordinary minimum.
    *
-   * The ordinary one is never under fifteen, which is the owner's standing cost rule
-   * ("no client polling faster than about 15 s") and not a number this panel
-   * may undo; a minute is as slow as a board can be and still look live.
+   * The ordinary one is never under fifteen, which is the standing cost rule (no
+   * client polling faster than about 15 s) and not a number this panel may undo; a
+   * minute is as slow as a board can be and still look live.
    */
   livePollFast: { kind: "seconds", min: 2, max: 15, fallback: 3 },
   livePollOrdinary: { kind: "seconds", min: 15, max: 60, fallback: 15 },
   /*
-   * WHETHER GAME EMAILS GO AT ALL — the owner, 2026-09-26: "Let's have a master
-   * switch in the admin page to turn off emails aka toggle." It was a constant
-   * in code (`NOTICES.sending`) so that nobody could flip it without reading
-   * why it was off; the why now sits beside the switch as its confirmation, and
-   * every flip is in the operator log like any other setting.
+   * WHETHER GAME EMAILS GO AT ALL — a master switch on the admin page. It was a
+   * constant in code (`NOTICES.sending`) so that nobody could flip it without
+   * reading why it was off; the why now sits beside the switch as its
+   * confirmation, and every flip is in the operator log like any other setting.
    *
    * OFF until the operator turns it on, and off whenever the store cannot be
    * read (`gameEmailsOn`): silence is the safe answer. What it switches is only
@@ -182,10 +180,8 @@ export const MAINTENANCE_ON = "on";
 /**
  * THE GROUPS OF THE ADMIN'S SITE PANEL, in the order they are drawn: who may
  * get in, what the door says, how often a live board asks, and the modes the
- * whole site can be in. The owner,
- * 2026-09-25: a "vertical and more condensed control panel type of look",
- * after WazaDB's grouped settings. `modes` holds the shutter today; Test mode
- * joins it.
+ * whole site can be in. Vertical and condensed, after WazaDB's grouped
+ * settings. `modes` holds the shutter today; Test mode joins it.
  */
 export const SITE_PANEL_GROUPS = [
   { key: "access", label: "Access", kanji: "入口" },

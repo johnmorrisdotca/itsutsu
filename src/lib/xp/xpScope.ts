@@ -5,10 +5,8 @@ import { RECORD_SCOPES, RECORD_SCOPE_LIST, type RecordScope } from "@/lib/rating
 /**
  * HOW MUCH EXPERIENCE A TOTAL COUNTS: EVERYWHERE, OR ITSUTSU ONLY.
  *
- * The owner, 2026-09-14: people imported from other sites "should get that XP! but of
- * course, we will show filters, that show worldwide XP with a justification that
- * they have put in their time or mileage on other sites) and the Itsutsu only XP
- * as well".
+ * People imported from other sites get that XP, with filters showing worldwide XP,
+ * justified by the time or mileage they have put in there, and Itsutsu-only XP.
  *
  * The same two answers the players page gives about a record — the same words,
  * the same chips, the same values — because they are the same question asked of

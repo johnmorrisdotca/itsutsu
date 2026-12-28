@@ -20,10 +20,9 @@ import type {
 /**
  * TWO PEOPLE'S RECORD AGAINST EACH OTHER, AND THE ONE THING WORTH SAYING ABOUT IT.
  *
- * The owner, looking at two games of Ninuki-renju between himself and Dan: "It would
- * be good to see Rivalry stats... before and after a game... like 'You and Dan
- * have never played this before' or 'haven't played in 2 years...' or 'You've
- * lost to Dan 3 times in a row...' or 'You guys are tied 4-4'."
+ * Rivalry stats before and after a game, such as "You and Dan have never played this
+ * before", "haven't played in 2 years", "You've lost to Dan 3 times in a row" or
+ * "You're tied 4-4".
  *
  * Pure, the way the engine is: hand it the games and it answers, and nothing
  * here reads a request or a database. `rivalryRead.ts` is the one read that
@@ -129,8 +128,8 @@ function daysBetween(earlier: Date, later: Date): number {
  *
  *  1. **Never played at all** → `never`. The strongest fact there is, so it
  *     beats "never played this game", which would also be true.
- *  2. **Played, but never this game** → `neverGame`. The owner's "never played this
- *     before". Only when a game was asked about.
+ * 2. **Played, but never this game** → `neverGame`. "Never played this before".
+ * Only when a game was asked about.
  *  3. **A long gap** — at least `RIVALRY_LONG_GAP_DAYS` (180) since their last
  *     game of ANY kind → `gap`, in whole years once it is 365 days, otherwise
  *     whole months. Not after a game: the game just filed is the last one, so
