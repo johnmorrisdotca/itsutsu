@@ -7,4 +7,4 @@
  *
  *   pnpm screenshots:puzzles
  */
-export const PUZZLE_ART_FINGERPRINT = "f5d54303453f981e";
+export const PUZZLE_ART_FINGERPRINT = "cf3e299a66449941";
