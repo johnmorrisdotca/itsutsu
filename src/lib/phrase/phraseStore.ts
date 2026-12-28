@@ -220,11 +220,10 @@ export async function phraseStatus(memberId: string): Promise<PhraseStatus | nul
  * is shaped the way it is. `Member.name` carries no unique constraint — only
  * `email` does — so "the member called X" is a question the database may not be
  * able to answer. A `findFirst` here answered it anyway, with whichever row came
- * back first, and that row is arbitrary: two members who both go by "the owner
- * Morris" and the words of either one would have signed somebody in as the
- * other. There are no duplicate names on production today, so nothing was
- * broken; the development database has a pair, so nothing was preventing it
- * either.
+ * back first, and that row is arbitrary: two members who both go by "Sam Lee"
+ * and the words of either one would have signed somebody in as the other. There
+ * are no duplicate names on production today, so nothing was broken; the
+ * development database has a pair, so nothing was preventing it either.
  *
  * So an ambiguous name REFUSES. Silence is the safe answer to "which of these
  * two did you mean" and an arbitrary row is the dangerous one, and on a sign-in
@@ -307,11 +306,10 @@ export type SeatPhraseOutcome =
  * device left you stuck, which is exactly the case it was built for.
  *
  * So an account with no words yet takes the four it is given. **First words
- * win**, and the risk of that is one the owner has weighed and accepted in terms
- * worth keeping: "the risk is low. all games are logged. you can claim a Lost
- * user as we can know when a user is lost... or the opponent can vouch for
- * them." The exposure is bounded by design — it can only ever happen ONCE per
- * account, and only to an account that has never set words.
+ * win**, and the risk of that is accepted as low: all games are logged, a lost
+ * user can be claimed because we can know when one is lost, and the opponent can
+ * vouch for them. The exposure is bounded by design — it can only ever happen
+ * ONCE per account, and only to an account that has never set words.
  *
  * THE OPERATOR IS CARVED OUT, and that is not a hedge. "Low risk" stops being
  * true for the one account that can read every address on the site and move

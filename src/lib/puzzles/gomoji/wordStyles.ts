@@ -2,10 +2,9 @@
  * HOW A GOMOJI GRID IS DRAWN, chosen by the player and kept on the account
  * (`wordStyle` in the preferences registry).
  *
- * The owner, 2026-09-25: "SHOULDNT our WORD Drop game use Gomoku pebbles with the
- * LETTERS INSIDE? doesn't that make it unique?", then "The Othello Tiles seem
- * appropriate. also then the board should look like Othello board.", then
- * "allow user to choose 3 styles. Othello, Gomoku, Tiles".
+ * Letters sit inside Gomoku pebbles or Othello tiles, on a board that matches,
+ * which makes the word game our own; the reader chooses among three styles:
+ * Othello, Gomoku and Tiles.
  *
  *  - REVERSI: a disc filling each square, on the wood, ruled as a Reversi
  *    board is. The default, as the one he settled on.

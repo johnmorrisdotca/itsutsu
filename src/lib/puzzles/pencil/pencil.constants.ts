@@ -10,14 +10,13 @@ import type { PencilKind } from "./pencil.types";
  * share of it. Akari, Loop and Hitori were held back until Kazu 1.3.0 made them as
  * hard as they should be, and came back with extra hard (2026-10-05).
  *
- * NAMES. The owner, 2026-10-05: ordinary Japanese words stay ("it's weird that we can't
- * have a game called Shikaku? that is a basic Japanese word"), and a coined name
- * becomes plain English: Kakuro is Cross Sums and Fillomino is Regions, each saying
- * on its rules page, and nowhere else, what it is known as elsewhere. The Japanese
- * beside a name is a plain word for the thing, never a publisher's title for it, as
- * Sudoku's is ナンプレ and not 数独. Each says what it is our version of (`inspiredBy`)
- * without the coined name, because the puzzles are made here by Kazu's code, none of
- * them reproducing a published grid. See `RULES_ATTRIBUTION`.
+ * NAMES. Ordinary Japanese words such as Shikaku stay, and a coined name becomes plain
+ * English: Kakuro is Cross Sums and Fillomino is Regions, each saying on its rules
+ * page, and nowhere else, what it is known as elsewhere. The Japanese beside a name is
+ * a plain word for the thing, never a publisher's title for it, as Sudoku's is ナンプレ and
+ * not 数独. Each says what it is our version of (`inspiredBy`) without the coined name,
+ * because the puzzles are made here by Kazu's code, none of them reproducing a
+ * published grid. See `RULES_ATTRIBUTION`.
  */
 /** Every level the Pencil puzzles make (Kazu 1.3.0): extra hard is the site's first (2026-10-05). */
 const FOUR_LEVELS: readonly PuzzleLevel[] = ["easy", "medium", "hard", "extra-hard"];

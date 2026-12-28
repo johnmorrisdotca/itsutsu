@@ -8,11 +8,10 @@ import { PUZZLE_SPECS } from "../puzzles/puzzles.constants";
 import { puzzleQuery } from "../puzzles/puzzleAddress";
 
 /**
- * EVERY GAME, KEPT FOR OFFLINE AT ONCE: the addresses "Keep every game
- * offline" hands the keeper (`KeepAllOffline`). The owner, 2026-09-30, of Google
- * Maps' saved regions: "Curious if that's useful for our itsutsu too. Or if
- * it's automatic." Both: a game is kept the first time it is opened, and this
- * keeps the rest in one go, before a flight.
+ * EVERY GAME, KEPT FOR OFFLINE AT ONCE: the addresses "Keep every game offline"
+ * hands the keeper (`KeepAllOffline`). Like Google Maps' saved regions, and
+ * automatic too: a game is kept the first time it is opened, and this keeps the
+ * rest in one go, before a flight.
  *
  * Where each is played with nothing asked of the site: every game's practice
  * board, the tables of the games played round one device, every party game's

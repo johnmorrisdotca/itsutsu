@@ -1,14 +1,13 @@
 import { freshSeed, JIRAI_SEED_BLOCK, type Random } from "../random";
 
 /**
- * THE WAYS TO PLAY JIRAI, SAID BY THE SEED. The owner, 2026-09-28: "just have 1 and
- * allow language selection" — a variant of a game's rules that is the same game
- * is a setting on its set-up, never a card of its own. Jirai (Minesweeper)
- * counts mines round a square under four sets of neighbours, on a rectangle or a
- * shape cut from it; those are its settings, and they are fixed for a puzzle by
- * its seed, because a kept run, a race and an address carry a puzzle's kind,
- * size, level and seed and nothing else (the same reason a Suido network's seeds
- * sit in a block, `suido/seed.ts`).
+ * THE WAYS TO PLAY JIRAI, SAID BY THE SEED. A variant of a game's rules that is the
+ * same game is a setting on its set-up, never a card of its own. Jirai
+ * (Minesweeper) counts mines round a square under four sets of neighbours, on a
+ * rectangle or a shape cut from it; those are its settings, and they are fixed for
+ * a puzzle by its seed, because a kept run, a race and an address carry a puzzle's
+ * kind, size, level and seed and nothing else (the same reason a Suido network's
+ * seeds sit in a block, `suido/seed.ts`).
  *
  * The classic board (eight neighbours, a rectangle) is every ordinary seed. Each
  * other way to play has a block of a million seeds of its own

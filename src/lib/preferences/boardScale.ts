@@ -1,12 +1,10 @@
 /**
  * HOW BIG A BOARD IS DRAWN ON A WIDE SCREEN: Regular, Large or Full.
  *
- * The owner, 2026-09-28, with a 16×16 Number Place in a narrow column in the middle
- * of a wide screen: "Desktop should get the offer to have multiple sizes...
- * like regular and full or large.. giving the user more real estate. and
- * hopefully make the boxes bigger too." Then, the same day: "Desktop sizing
- * must be offered for ALL games (unless there's an issue). must have memory
- * when on similar devices."
+ * A desktop offers board sizes, such as regular and full, for every game unless
+ * there is an issue, so that a 16×16 Number Place is not left in a narrow column in
+ * the middle of a wide screen with small boxes. Each kind of device remembers the
+ * choice.
  *
  * - REGULAR 標準 (hyōjun, "the standard size") is the board every page drew
  *   before there was a choice, left exactly as it was.
@@ -53,9 +51,9 @@ export const BOARD_SCALE_LIST = [BOARD_SCALES.regular, BOARD_SCALES.large, BOARD
 export type BoardScale = (typeof BOARD_SCALE_LIST)[number];
 
 /**
- * KINDS OF SCREEN, EACH WITH A CHOICE OF ITS OWN. The owner: "must have memory when
- * on similar devices" — so a laptop and a big monitor each keep their own
- * size, and every screen of the same kind on the account shares it.
+ * KINDS OF SCREEN, EACH WITH A CHOICE OF ITS OWN. Similar devices remember, so a
+ * laptop and a big monitor each keep their own size, and every screen of the same
+ * kind on the account shares it.
  *
  * Told apart by the width of the window, in CSS pixels, because that is what
  * the board is drawn into: a 27-inch monitor with its browser at half width is

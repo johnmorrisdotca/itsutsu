@@ -192,13 +192,13 @@ describe("the members with a settled rating", () => {
 /**
  * SETTLED MEANS THE RATING THE PAGE PRINTS HAS SETTLED.
  *
- * The members list prints `ratingShown`: the ladder rating where there is
- * one, and otherwise the rating earned against the computer players, marked
- * as such, with that pool's tier. This filter asked about the ladder alone —
- * so a program with twenty-nine games, whose settled rating the list prints
- * beside its name, was left out of "Settled ratings", and so was every person
- * who has only played the programs. On a site where nobody has twenty games
- * against another person yet, that is everybody: the owner's "0 of 11 listed".
+ * The members list prints `ratingShown`: the ladder rating where there is one,
+ * and otherwise the rating earned against the computer players, marked as such,
+ * with that pool's tier. This filter asked about the ladder alone — so a
+ * program with twenty-nine games, whose settled rating the list prints beside
+ * its name, was left out of "Settled ratings", and so was every person who has
+ * only played the programs. On a site where nobody has twenty games against
+ * another person yet, that is everybody: a list reading "0 of 11 listed".
  */
 describe("the members whose SHOWN rating has settled", () => {
   it("lists a computer player whose rating against the programs has settled", async () => {

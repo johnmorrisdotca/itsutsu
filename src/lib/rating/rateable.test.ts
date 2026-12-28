@@ -186,8 +186,7 @@ describe("gameRatingRefusal", () => {
 });
 
 /**
- * A HANDICAP GAME MOVES NOBODY'S RATING. The owner, asked whether a game with a
- * handicap should move both players' ratings: "Fine don't".
+ * A HANDICAP GAME MOVES NOBODY'S RATING.
  */
 describe("gameRatingRefusal and a handicap", () => {
   const people = { hotSeat: false, blackName: "Aki", whiteName: "Sumi" };

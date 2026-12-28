@@ -5,12 +5,10 @@ import { blend, distance, shade } from "./colourMath";
 /**
  * THE COLOURS A PLAYER MAY GIVE THEIR OWN PIECES.
  *
- * The owner, 2026-09-29: "just like other sites, we should allow the changing of
- * colors after start of game… allow people to select their Marble colour when
- * they lay their first move, or at Options setup… unlike IYT, we just do
- * colours, nice colours, and no patterns for now. I like Deep Red, Blue,
- * green, etc... colours that work in the boards and should be optional
- * completely."
+ * As on other sites, colours can change after a game starts, chosen at the first
+ * move or in the set-up options. Unlike IYT it is only colours, nice ones that
+ * work on the boards (deep red, blue, green and so on), no patterns for now, and
+ * entirely optional.
  *
  * Solid colours only, each a stone shaded the way the board's own stones are
  * (light at the top left, dark at the rim), with its name, its kanji, the ink a

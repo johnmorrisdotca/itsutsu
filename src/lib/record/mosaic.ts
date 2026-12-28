@@ -121,10 +121,10 @@ export function mosaicLayout(count: number, width: number, height: number): { co
 const FULL_GRID_SIDE = 0.85;
 
 /**
- * A FULL GRID, ENDING ON ITS LAST TILE. The owner, 2026-09-25: "can we not end the
- * screenshot at the final bottom right frame?" — a last row half empty read as
- * a picture that stopped. So `shown` is always `columns × rows`, at most
- * `count`, and the last position lands in the bottom right corner.
+ * A FULL GRID, ENDING ON ITS LAST TILE. The picture ends at the final bottom right
+ * frame: a last row half empty read as a picture that stopped. So `shown` is
+ * always `columns × rows`, at most `count`, and the last position lands in the
+ * bottom right corner.
  *
  * Every column count is tried with as many whole rows as `count` fills. Of the
  * grids whose tiles are nearly as big as the loosest layout's, the one showing

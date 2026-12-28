@@ -1,10 +1,8 @@
 /**
- * THE COLOURS A MEIKYUU BOARD MAY WEAR. The owner, 2026-10-02: "allow the user to
- * change the colour for the border of the app or basically for the board they
- * are playing in, the background colour and even the colour of the maze. We
- * have to be smart with colours that work together and not make something that
- * makes it very hard to see the thing, but it allows kids and people to
- * decorate their design even before and after playing."
+ * THE COLOURS A MEIKYUU BOARD MAY WEAR. The border (of the board being played),
+ * the background and the maze colours can be changed, before and after playing,
+ * within combinations that keep the maze easy to see, so that children and others
+ * can decorate their design.
  *
  * Three independent choices, each from a short curated list (never a free
  * picker, so nothing here is a colour nobody looked at):

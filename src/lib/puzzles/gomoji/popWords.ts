@@ -5,15 +5,15 @@ import { POP_ANSWERS, POP_CATEGORIES } from "@johnmorrisdotca/kotoba/pop-answers
  * POP GOMOJI'S WORDS: the answers, each with the category the puzzle shows as
  * its clue, and what may be guessed.
  *
- * The owner, 2026-09-26: a pop-culture Gomoji, "each word with its category shown
- * as the clue… guesses accepted from the dictionary lists and the corpus,
- * lengths 3-7". The answers are a person's list (`scripts/pop-corpus.txt`,
- * written into `words.pop.data.ts`); a guess is any of them, or any word of
- * the English dictionary at its length — Gomoji's own lists at four to six
- * letters, and at three and seven a file of their own (`words.pop.guesses.data.ts`)
- * fetched only when such a puzzle is played (`loadPopGuesses`), so no other
- * Gomoji carries it. Asked about a three- or seven-letter guess before that
- * file is here, this refuses rather than guessing, as the kana lists do.
+ * A pop-culture Gomoji, each word with its category shown as the clue, guesses
+ * accepted from the dictionary lists and the corpus, lengths 3 to 7. The answers
+ * are a person's list (`scripts/pop-corpus.txt`, written into `words.pop.data.ts`);
+ * a guess is any of them, or any word of the English dictionary at its length —
+ * Gomoji's own lists at four to six letters, and at three and seven a file of their
+ * own (`words.pop.guesses.data.ts`) fetched only when such a puzzle is played
+ * (`loadPopGuesses`), so no other Gomoji carries it. Asked about a three- or
+ * seven-letter guess before that file is here, this refuses rather than guessing,
+ * as the kana lists do.
  */
 
 /** The lengths whose dictionary guesses are Pop Gomoji's own file rather than Gomoji's English lists. */

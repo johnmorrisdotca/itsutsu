@@ -1,12 +1,12 @@
 import type { PuzzleKind, PuzzleLevel } from "@/lib/puzzles/puzzles.types";
 
 /**
- * THE PUZZLE LADDER: what one solve is worth in IP before help is taken off.
- * Every puzzle is priced on one scale, 50 for the smallest and easiest offering
- * of a kind, up to 150 for its biggest and hardest (200 for the three families
- * of 256 fixed levels). The owner, 2026-10-05: puzzle points "on one ladder", so a
- * Number Place and a Gomoji and a maze are worth what they ask, not what each
- * one's own scoring happens to print.
+ * THE PUZZLE LADDER: what one solve is worth in IP before help is taken off. Every
+ * puzzle is priced on one scale, 50 for the smallest and easiest offering of a
+ * kind, up to 150 for its biggest and hardest (200 for the three families of 256
+ * fixed levels). Puzzle points are on one ladder, so a Number Place and a Gomoji
+ * and a maze are worth what they ask, not what each one's own scoring happens to
+ * print.
  *
  * HOW THE RUNGS WERE SET. A kind's size rungs run from 50 at the smallest size
  * it offers to 125 at the largest, spaced geometrically by the work a size

@@ -30,18 +30,16 @@ import type { OrdinaryLevel, PuzzleClock, PuzzleKind, PuzzleLevel, PuzzleSpec } 
  * template they already have — one template, read once, is the reason the
  * shape was kept rather than a puzzle getting a page of its own.
  *
- * NAMES A PLAYER ALREADY KNOWS. The owner, 2026-09-24, of "Number Place", "More or
- * Less" and the rest: "those names need work… wth is number place? sudoku?",
- * and then "do best guesses for names. I can change later." So a puzzle goes
- * by the English name people search for — Sudoku, Killer Sudoku, Futoshiki,
- * Skyscrapers — where that name is in common use. The kanji stays ours:
- * 数独 is Nikoli's trademark in Japan, so the Japanese name is ナンプレ, the
- * word Japanese publishers use. A puzzle whose name belongs to somebody
- * (Queens is LinkedIn's; Takuzu and Binairo are trademarks in the EU) keeps a
- * name of our own. Each still says what it is our version of (`inspiredBy`),
- * because the puzzle is made here by our own code. See `RULES_ATTRIBUTION`.
- * The addresses did not follow the rename (`PUZZLE_SLUGS`): links already
- * sent, a race's included, keep working.
+ * NAMES A PLAYER ALREADY KNOWS. Names such as "Number Place" or "More or Less" do
+ * not say what the puzzle is, so a puzzle goes by the English name people search
+ * for — Sudoku, Killer Sudoku, Futoshiki, Skyscrapers — where that name is in
+ * common use. The kanji stays ours: 数独 is Nikoli's trademark in Japan, so the
+ * Japanese name is ナンプレ, the word Japanese publishers use. A puzzle whose name
+ * belongs to somebody (Queens is LinkedIn's; Takuzu and Binairo are trademarks in
+ * the EU) keeps a name of our own. Each still says what it is our version of
+ * (`inspiredBy`), because the puzzle is made here by our own code. See
+ * `RULES_ATTRIBUTION`. The addresses did not follow the rename (`PUZZLE_SLUGS`):
+ * links already sent, a race's included, keep working.
  */
 export const PUZZLE_KINDS = {
   numberPlace: "numberPlace",
@@ -554,11 +552,11 @@ export const PUZZLE_SPECS: Record<PuzzleKind, PuzzleSpec> = {
 
 /** Whether a puzzle is drawn on the board itself in the player's board colour, rather than on white paper. */
 /**
- * EVERY BOARD A PUZZLE'S SET-UP OFFERS: its tiles, or, for a puzzle whose
- * tiles are a shelf, every size the shelves turn to. The owner, 2026-09-26: Tsunagi's
- * front door said "4×4, 5×5, 6×6, 7×7" while its set-up offered 8×8 and 9×9
- * behind "Bigger boards". The front door, the rules page and the set-up read
- * this one list, and `sizesOffered.test.ts` holds them to it.
+ * EVERY BOARD A PUZZLE'S SET-UP OFFERS: its tiles, or, for a puzzle whose tiles are a
+ * shelf, every size the shelves turn to. Tsunagi's front door once said "4×4, 5×5,
+ * 6×6, 7×7" while its set-up offered 8×8 and 9×9 behind "Bigger boards". The front
+ * door, the rules page and the set-up read this one list, and `sizesOffered.test.ts`
+ * holds them to it.
  */
 export function sizesOffered(kind: PuzzleKind): readonly number[] {
   const spec = PUZZLE_SPECS[kind];

@@ -6,11 +6,10 @@ import { describe, expect, it } from "vitest";
 /**
  * A LABEL THE GLOSSARY RETIRED DOES NOT COME BACK.
  *
- * The owner, 2026-09-29, at a finished Solitaire reading "How it ended: Solved /
- * Puzzle: draw 1 · Easy / Help: None", hours after two hundred labels had been
- * renamed: "Did we NOT have an English review to prevent crap words like
- * this???" There was one, and nothing held it: the next game built beside it
- * reached for the old words again.
+ * A finished Solitaire once read "How it ended: Solved / Puzzle: draw 1 · Easy /
+ * Help: None", hours after two hundred labels had been renamed. There was an
+ * English review, and nothing held it: the next game built beside it reached for
+ * the old words again.
  *
  * So the list of retired words is read from the glossary itself
  * (`docs/plans/plain-english/GLOSSARY.md`), every table with a "Was" or a "No

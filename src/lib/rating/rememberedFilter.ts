@@ -13,12 +13,11 @@ import { NO_FILTER, readDirectoryFilter, type DirectoryFilter, type DirectoryWho
  * WHO IS KEPT. THE TWO SWITCHES ARE NOT.
  * ─────────────────────────────────────────────────────────────────────────
  *
- * All three answers were kept until 0.187.3, when the owner opened /players signed
- * in as himself and read "0 of 11 listed" over empty headings: "no player
- * standings". "Settled ratings" and "Seen lately" had been pressed on some
- * earlier visit and a bare address reopened both. Nothing on the page was
- * wrong about what it was showing; it was showing a narrowing he was no longer
- * asking for.
+ * All three answers were kept until 0.187.3, when /players, opened signed in, read
+ * "0 of 11 listed" over empty headings: "no player standings". "Settled ratings"
+ * and "Seen lately" had been pressed on some earlier visit and a bare address
+ * reopened both. Nothing on the page was wrong about what it was showing; it was
+ * showing a narrowing no longer being asked for.
  *
  * The line between what is kept and what is not is the line a games site
  * draws. People, Computers or Everyone is a VIEW — which list somebody reads,

@@ -195,12 +195,11 @@ export const PREFERENCE_SPECS = {
 
   /*
    * The colours a Meikyuu board wears: the wood round it, the paper under the
-   * maze, and the maze's own ink. The owner, 2026-10-02: "allow the user to change
-   * the colour for the border… the background colour and even the colour of the
-   * maze… smart with colours that work together." Three rows, so a ready-made
+   * maze, and the maze's own ink. The border, background and maze colours can be
+   * changed, within combinations that work together. Three rows, so a ready-made
    * set is three choices and a player's own mix is the same three. Every
-   * combination is drawn readable (`meikyuu/look.ts`); the board of paper and
-   * ink it has always had until chosen otherwise. Kept on this device too
+   * combination is drawn readable (`meikyuu/look.ts`); the board of paper and ink
+   * it has always had until chosen otherwise. Kept on this device too
    * (`meikyuuLookStore.ts`), for a reader with no account.
    */
   meikyuuFrame: { options: FRAME_LIST, fallback: DEFAULT_LOOK.frame },
@@ -214,10 +213,10 @@ export const PREFERENCE_SPECS = {
   tsunagiMarks: { options: ["colours", "numbers"] as const, fallback: "colours" },
 
   /*
-   * Whether every cell a Tsunagi line runs through holds a marble of its
-   * colour, or the line alone. The owner, 2026-09-26: "Tsunagi still looks like the
-   * other games" — so a finished board is a full board of marbles joined by
-   * their lines. Marbles until turned off; the level is the same either way.
+   * Whether every cell a Tsunagi line runs through holds a marble of its colour, or
+   * the line alone. So that Tsunagi looks like the other games, a finished board is
+   * a full board of marbles joined by their lines. Marbles until turned off; the
+   * level is the same either way.
    */
   tsunagiFill: { options: ["marbles", "lines"] as const, fallback: "marbles" },
 
@@ -230,10 +229,9 @@ export const PREFERENCE_SPECS = {
   tsunagiExplosions: { options: ["on", "soft", "off"] as const, fallback: "on" },
 
   /*
-   * Whether a Tsunagi level offers Cheat, which draws one unfinished line.
-   * The owner, 2026-09-26: offered only when "Allow cheating" was chosen before the
-   * game started; "Then maybe that is OK". A solve that used it is kept as
-   * helped (`solveHelp.ts`). Off until chosen.
+   * Whether a Tsunagi level offers Cheat, which draws one unfinished line. Offered
+   * only when "Allow cheating" was chosen before the game started. A solve that
+   * used it is kept as helped (`solveHelp.ts`). Off until chosen.
    */
   tsunagiCheats: { options: ["off", "allowed"] as const, fallback: "off" },
 

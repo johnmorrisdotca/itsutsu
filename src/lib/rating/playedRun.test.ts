@@ -469,7 +469,7 @@ describe("the games the ladder counts, which are the only ones an upset is paid 
   const counted = { rated: true, hotSeat: false, handicap: NO_HANDICAP, headStart: NO_HEAD_START, blackName: "Sakura", whiteName: "Taro" };
 
   it("does not count a game with a handicap on either colour", () => {
-    // The owner, asked whether a handicap game should move both players' ratings: "Fine don't".
+    // A handicap game moves neither player's rating.
     expect(countsOnLadder({ ...counted, handicap: { ...NO_HANDICAP, stone: STONES.black, doubleThree: true } })).toBe(
       false,
     );

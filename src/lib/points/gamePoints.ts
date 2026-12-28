@@ -3,10 +3,9 @@ import type { RuleVariant, Stone } from "@/lib/gomoku/gomoku.types";
 
 /**
  * WHAT A FINISHED GAME PAYS IN IP, ITSUTSU POINTS: the most one game of it can be
- * worth, and a share of that for each way a game ends. The owner, 2026-09-25: "a
- * table of maximum weights per game… and then we work back what someone scores
- * for a victory or a loss or a complex result" — and, of games having scored
- * nothing until now, "it's something we should've done from the beginning".
+ * worth, and a share of that for each way a game ends. A table of maximum weights
+ * per game, from which the score for a victory, a loss or a complex result is
+ * worked back.
  *
  * THE MAXIMUM is 100 times the game's weight, to no more than 150: Gomoku on
  * 15×15 is 1.0, and the weight says how much a game asks, how long it runs and
@@ -120,12 +119,12 @@ function paid(value: number): number {
 
 /**
  * EACH RESULT AS A SHARE OF THE MAXIMUM, winner and loser. IP is ability and
- * nothing else — the owner, 2026-09-25: "XP is site wide experience and maturity,
- * like in D&D… and IP aka Points is only about games. Pure ability" — so a loss
- * pays nothing for having taken part (that is XP's), and only a close score
- * earns the loser anything. A game given up early, or won on the clock, pays
- * the winner less; a head start or a handicap in the winner's favour takes a
- * quarter off the win; and a game nobody finished pays nobody.
+ * nothing else — XP is site-wide experience and maturity, as in D&D, and IP
+ * (points) is only about games, pure ability — so a loss pays nothing for having
+ * taken part (that is XP's), and only a close score earns the loser anything. A
+ * game given up early, or won on the clock, pays the winner less; a head start or
+ * a handicap in the winner's favour takes a quarter off the win; and a game
+ * nobody finished pays nobody.
  */
 export const RESULT_SHARES = {
   /** Won on the board: a line, captures, territory, discs, the camp, a blocked side. */

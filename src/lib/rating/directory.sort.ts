@@ -136,11 +136,10 @@ export const DIRECTORY_SORT_SPEC: SortSpec<DirectorySortField> = {
     },
     {
       /*
-       * WHAT THEY HAVE EARNED, which the owner asked to see on this table by name:
-       * "should also show your experience points and site level". A column on
-       * `Member` with its own index, `Member_xp_idx` — the same index the XP
-       * leaderboard's own default order runs on, so this sort costs the database
-       * nothing it was not already built to answer.
+       * WHAT THEY HAVE EARNED, shown on this table as experience points and site
+       * level. A column on `Member` with its own index, `Member_xp_idx` — the same
+       * index the XP leaderboard's own default order runs on, so this sort costs
+       * the database nothing it was not already built to answer.
        *
        * Most first, because the interesting end of a total is the top. There is
        * no separate `level` word here, unlike `XP_BOARD_SORT_SPEC`: this table has

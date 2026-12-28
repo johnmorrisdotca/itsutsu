@@ -9,10 +9,10 @@ import { YOTSUGO_MORE_GUESSES } from "./yotsugo";
  *
  * THE ROWS, THE SAME AT EVERY LENGTH. One word has EASY 8, MEDIUM 7 and HARD 6
  * rows at every length, in every language (`LEVEL_ROWS`). Before, four letters at
- * hard had five: a short word was thought easier to find. The owner, the same day:
- * "yes short words aren't really easier to find" — a short word reveals fewer
- * letters a guess, and many four-letter words differ from each other by one
- * letter, so it needs its guesses as much as any.
+ * hard had five: a short word was thought easier to find. Short words are not
+ * really easier to find: a short word reveals fewer letters a guess, and many
+ * four-letter words differ from each other by one letter, so it needs its guesses
+ * as much as any.
  *
  * A KANA WORD'S FREE GREY WORD (`free`) is one of those rows, on top, on easy
  * and medium: it is played for the player, so kana easy is the grey word and

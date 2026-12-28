@@ -8,9 +8,8 @@ import type { Point } from "@/lib/gomoku/gomoku.types";
 /**
  * A MOVES LIST SOMEBODY PASTED IN, READ BACK INTO POINTS.
  *
- * The owner, 2026-09-21: "you can paste a moves list to view that game and browse
- * around. accept several published formats on that game. be flexible for badly
- * formatted moves."
+ * A pasted move list opens the game to browse, accepting several published
+ * formats and being flexible with badly formatted moves.
  *
  * The lists people actually have came out of forum posts, emails and the
  * export buttons of five different sites, and none of them agree. So this is

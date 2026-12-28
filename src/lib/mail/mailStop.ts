@@ -30,12 +30,12 @@ import type { Preferences } from "../preferences/preferences.types.ts";
  */
 
 /**
- * THE EMAILS A MEMBER CAN BE SENT, each a record rather than a switch. The owner,
- * 2026-09-16, pointing at GoldToken: a row per kind with a plain sentence
- * under it, and a default stated deliberately — the rare ones on, anything
- * chatty off. And the part worth taking from GoldToken's small print: a kind
- * carries a rule as well as a state, so a your-turn email is never sent to
- * somebody who is on the site to see the board for themselves.
+ * THE EMAILS A MEMBER CAN BE SENT, each a record rather than a switch. As
+ * GoldToken does: a row per kind with a plain sentence under it, and a default
+ * stated deliberately — the rare ones on, anything chatty off. And the part worth
+ * taking from GoldToken's small print: a kind carries a rule as well as a state,
+ * so a your-turn email is never sent to somebody who is on the site to see the
+ * board for themselves.
  *
  * - `preference`: the registry row that says this kind is on or off, whose
  *   fallback is the default (`preferences.constants.ts`).

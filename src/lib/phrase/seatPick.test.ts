@@ -64,10 +64,10 @@ describe("seatPickList", () => {
   });
 
   /*
-   * A tap carries the id, which is the whole reason this list exists: two
-   * members called the same thing are two rows to choose between rather than one
-   * string the server would have to guess at. They print identically and that is
-   * fine — the owner: "If we pick the wrong user, obviously it's not going to work."
+   * A tap carries the id, which is the whole reason this list exists: two members
+   * called the same thing are two rows to choose between rather than one string the
+   * server would have to guess at. They print identically and that is fine, and
+   * picking the wrong one simply does not work.
    */
   it("gives two members with the same name two separate rows, each with its own id", async () => {
     rows = [

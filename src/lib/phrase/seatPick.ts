@@ -3,10 +3,8 @@ import "server-only";
 /**
  * The names a person may tap at a seat.
  *
- * NOBODY TYPES ANYTHING. The owner, on how somebody claims their own seat at the
- * kitchen table: "let them find their name. Once they find their name, the four
- * words will match up with them. And everyone doesn't have to type anything when
- * finding their name."
+ * NOBODY TYPES ANYTHING. To claim a seat at the kitchen table, people find their
+ * name and their four words match up with it. Nobody types anything to find it.
  *
  * That is not only a convenience. This feature exists so his twelve-year-old can
  * take her own seat on his iPad, and the word picker was built with no text box

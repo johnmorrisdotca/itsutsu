@@ -31,8 +31,8 @@ describe("puzzle codes fit the routes", () => {
    * A word puzzle hands in every guess it made, not the one word, so its
    * longest answer is the most guesses its most generous level gives, each a
    * word long. The check above measured the word alone, and passed while every
-   * medium solve found on the seventh guess was refused (the owner's MUSTY,
-   * 2026-09-26: "Not a grid of that size", solved and never kept).
+   * medium solve found on the seventh guess was refused (MUSTY, 2026-09-26:
+   * "Not a grid of that size", solved and never kept).
    */
   it("at every word puzzle, size and level, every guess the level gives fits what the solved route accepts", () => {
     for (const kind of PUZZLE_KIND_LIST) {

@@ -16,13 +16,13 @@ import { playerKey } from "./playerKey";
  * computer players, marked as such. So "settled" is: twenty games among
  * people; or, with fewer than four there, twenty against the programs.
  *
- * This asked about the ladder alone until 0.187.3, on the reasoning that the
- * old `PlayerProfile.tier` was the ladder's — written before the rating column
+ * This asked about the ladder alone until 0.187.3, on the reasoning that the old
+ * `PlayerProfile.tier` was the ladder's — written before the rating column
  * learned to show the other pool. It left out every computer player, whose
- * settled rating the list prints, and every person who has only played them.
- * On a site where nobody has twenty games against another person yet that is
- * everybody, which is how the owner's list read "0 of 11 listed". The precedence
- * is checked against `tierShown` at every boundary by `directorySettled.test.ts`.
+ * settled rating the list prints, and every person who has only played them. On a
+ * site where nobody has twenty games against another person yet that is
+ * everybody, which is how the list read "0 of 11 listed". The precedence is
+ * checked against `tierShown` at every boundary by `directorySettled.test.ts`.
  */
 export const SETTLED_AS_SHOWN: Prisma.PlayerWhereInput = {
   OR: [

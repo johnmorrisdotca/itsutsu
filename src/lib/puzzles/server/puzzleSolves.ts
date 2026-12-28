@@ -239,9 +239,9 @@ export type OwnWord = {
 export const OWN_WORDS_SHOWN = 50;
 
 /**
- * A member's Gomoji words, newest first, the found and the not found alike —
- * the history the owner asked for: "the history of guesses/words that the user has
- * ever played? with score?" One indexed query, and how many there are in all.
+ * A member's Gomoji words, newest first, the found and the not found alike — the
+ * history of the words the user has ever played, with scores. One indexed query,
+ * and how many there are in all.
  */
 export async function ownWordsOf(
   memberId: string,

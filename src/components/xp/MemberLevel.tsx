@@ -20,13 +20,11 @@ import type { MemberLevelProps } from "./xp.types";
 /**
  * SOMEBODY'S STANDING, WHERE A STRANGER MEETS THEM — AND PROMINENT.
  *
- * The level and the total together, for a page ABOUT a person rather than a
- * list of them. It was a small badge on the line that names the person, and
- * the owner, looking at that page, asked for more: *"View Person should always show
- * this prominent info as well... looks like we should be displaying a better
- * header with the Name of the person, Stats/Record and XP + XP level Name."*
- * So it is a block of its own now, under the record and beside nothing: the
- * level number AND its name, the total, and how far the next rung is, with the
+ * The level and the total together, for a page ABOUT a person rather than a list of
+ * them. It was a small badge on the line that names the person, but a page about a
+ * person shows this prominently, in a header with their name, record, XP, level and
+ * level name. So it is a block of its own now, under the record and beside nothing:
+ * the level number AND its name, the total, and how far the next rung is, with the
  * bar the reader's own XP tab already draws for the same fact.
  *
  * ─────────────────────────────────────────────────────────────────────────
